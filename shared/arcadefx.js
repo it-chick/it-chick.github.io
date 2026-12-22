@@ -175,6 +175,8 @@ AFX.MUGI["stress.normal"] = 3976; AFX.MUGI["stress.timeattack"] = 8026; AFX.MUGI
    Time Attack: 60 s of aiming at a strong human pace, 2 s to read a sentence and pop = 30 sentences × up to 350
    (100 + 200 streak + 50 quick) = 10,500; Endless has no end. Board keys keep the hub's names (pop.relaxed, pop). */
 AFX.MUGI["pop.relaxed"] = 3401; AFX.MUGI["pop"] = 10501; AFX.MUGI["pop.endless"] = 99999;
+/* Preposition Pop: the same rules and scores */
+AFX.MUGI["prep.relaxed"] = 3401; AFX.MUGI["prep"] = 10501; AFX.MUGI["prep.endless"] = 99999;
 /* Kana Keys (Dec 2026 rebuild, arcade/kanakeys.js): Normal 20 words × (100 + up to 100 quick) + 20 a streak step (max +200):
    4,000 + 2,900 = 6,900. Time Attack: 90 s of typing at a strong human pace, 3 s a word = 30 words, each 100 + 50 quick
    (half the hint time left), + the streak (2,900 for the first 20 + 200 × 10): 4,500 + 4,900 = 9,400. Endless has no end.
@@ -212,7 +214,7 @@ AFX.add = function(st, key, score){
 /* Arcade prizes: every page with the Arcade's effects also gets shared/prizes.js (tickets), from next to this file */
 (function(){ try {
   var me = document.currentScript && document.currentScript.src; if (!me) return;
-  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=7");
+  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=8");
   var go = function(){ if (root.ICAPrizes || document.querySelector('script[src*="prizes.js"]')) return; var s = document.createElement("script"); s.src = src; document.head.appendChild(s); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 } catch(err){} })();
