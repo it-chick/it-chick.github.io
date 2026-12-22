@@ -1741,7 +1741,7 @@ ICA.addUnit({
     checked:"2026-11"}
   ],
   terms:[
-   {id:"ravensteins-laws", term:"Ravenstein’s laws of migration", def:"Generalizations about migration that E. G. Ravenstein drew from census data in 1885 and 1889. They say that most migrants move short distances, often in steps, and that each stream has a counter-stream. Long-distance migrants, he found, head for big centers, and economic motives dominate.", codex:"push-pull-theories"},
+   {id:"ravensteins-laws", term:"Ravenstein’s laws of migration", def:"Generalizations about migration that E. G. Ravenstein drew from census data in 1885 and 1889. They say that most migrants move short distances, often in steps, and that each stream has a counter-stream. Long-distance migrants, he found, head for big centers of trade and industry.", codex:"push-pull-theories"},
    {id:"step-migration", term:"Step migration", def:"Moving in stages, for example from a village to a nearby town and later to a big city, rather than in one long move.", codex:"push-pull-theories"},
    {id:"intervening-obstacles", term:"Intervening obstacles", def:"In Everett Lee’s 1966 model, the things between origin and destination that make moving harder, such as distance, cost, borders, visa rules or a dangerous route.", codex:"push-pull-theories"},
    {id:"neoclassical-migration-theory", term:"Neoclassical migration theory", def:"The economic theory that people move from low-wage to high-wage places when the expected gain is bigger than the cost of moving. The theory adds that, over time, this narrows wage gaps.", codex:"economic-migration-theories"},
