@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v283"></script>
-<script src="../shared/engine.js?v=v283"></script>
+<script src="../shared/catalog.js?v=v284"></script>
+<script src="../shared/engine.js?v=v284"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/prizes.js?v=7"></script>
 <script src="props.js?v=145"></script>
@@ -295,6 +295,8 @@ function capstone(c){
    an outline ("Date · Device · …", "Title… Aim… Limitation…" or one heading per line) is shown above the box AND
    put into the empty box as editable lines; a one-line prompt is shown above the box. Once the learner has typed
    (even emptied the box), their own text is kept and the box is never refilled. */
+/* a course whose examples use invented people or places says so at the top of every lesson (owner, 22 Dec 2026) */
+function trackNote(t){ return '<p class="small" role="note" style="margin:10px 0 0;padding:10px 12px;border:1.5px solid var(--gold);border-radius:10px;background:var(--goldTint)"><b>About the examples:</b> '+md(t.note)+'</p>'; }
 /* Guess first: the right answer was option A far too often, so the order is mixed (stable per question, so it doesn't jump around) */
 function hookOrder(hk){
   if (hk.options.some(function(o){ return /^\s*\(?[a-dA-D1-4][).]\s/.test(String(o)); }) || /\b(option|answer) [A-D]\b|\(\s*[a-d]\s*\)/.test(String(hk.reveal || ""))) return hk.options.map(function(o, j){ return j; });   /* labelled options keep their order */
@@ -436,7 +438,7 @@ function lesson(id, part){
   curPart = part || curPart || "learn";
   var st = ICA.load(); st.last = {lesson:id, ts:Date.now()}; st.trackSeen = st.trackSeen || {}; st.trackSeen[u.track] = st.last.ts; ICA.save();   /* trackSeen: "Your tracks" puts recent courses first */
   var parts = PART.filter(function(p){ return p[0] !== "read" || hasRead(l); }).map(function(p){ return p[0] === "learn" && l.guide ? ["learn","Guide"] : p; });
-  var h = '<div class="stack"><a href="#'+u.id+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div class="lhead"><span class="chip '+t.cls+'">Unit '+u.n+' · Lesson '+l.n+' of '+u.lessons.length+'</span><h1>'+esc(l.title)+'</h1>'+(l.goals && !cardMode() ? '<ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul>' : '')+'</div>';
+  var h = '<div class="stack"><a href="#'+u.id+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div class="lhead"><span class="chip '+t.cls+'">Unit '+u.n+' · Lesson '+l.n+' of '+u.lessons.length+'</span><h1>'+esc(l.title)+'</h1>'+(l.goals && !cardMode() ? '<ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul>' : '')+(t.note && !cardMode() ? trackNote(t) : '')+'</div>';
   h += (cardMode() ? readChip(l) : readCard(l)) + '<div class="partnav"><div class="tabs" role="tablist" style="--n:'+parts.length+'">'+parts.map(function(p){ return '<button role="tab" data-part="'+p[0]+'" aria-selected="'+(p[0]===curPart)+'">'+(partDone(l,p[0]) ? '<span class="ck" aria-label="done">✓</span>' : '')+p[1]+'</button>'; }).join("")+'</div></div><div id="part" class="sec"></div>';
   h += '<button class="report" data-report="Lesson: '+esc(l.title)+' ('+curPart+')">Report a mistake in this lesson</button></div>';
   app.innerHTML = h;
@@ -568,7 +570,7 @@ function deck(l, el){
     var c = cards[i], h = "";
     if (c.k === "intro"){
       h = ICA.mugi("hello", '<p><b>Let’s learn: '+esc(l.title)+'</b></p><p class="small">'+cards.length+' short cards. Tap <b>Next</b> or swipe. You can stop any time. I’ll remember where you were.</p>', {cls:"mpop", say:["Tap Next or swipe. You can stop any time. I’ll remember where you were."]}) +
-        (l.goals ? '<div><span class="eyebrow">By the end, you’ll be able to</span><ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '');
+        (l.goals ? '<div><span class="eyebrow">By the end, you’ll be able to</span><ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '') + (ICA.tracks[ICA.unitById[l.unit].track].note ? trackNote(ICA.tracks[ICA.unitById[l.unit].track]) : '');
     } else if (c.k === "hook"){
       var hk = l.hook, picked = s.hook;
       h = ICA.mugi("think", '<span class="eyebrow">Guess first</span><p><b>'+md(hk.q)+'</b></p><p class="small muted">No pressure: guessing before you learn helps it stick, even when the guess is wrong.</p>', {cls:"mpop", say:["No pressure: guessing before you learn helps it stick, even when the guess is wrong."]}) +
