@@ -1,7 +1,7 @@
-/* Social Science Primers · History Unit 2 (Unit 10) · Big changes: farming, cities and empires (Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · History Unit 2 (Unit 10) · Big changes: farming, cities and empires (Dec 2026: 13 lessons, one idea each) */
 ICA.addUnit({
   id:"e2u10", track:"e2", n:10, title:"Big changes: farming, cities and empires", icon:"🏺",
-  blurb:"Twelve lessons on the biggest changes in the human past, up to about 1500 CE. Follow our species out of Africa, see farming begin in many places on its own, and weigh what it gave and what it cost. Meet the first cities, states and writing systems, the empires that held huge lands together, and the religions and trade routes that crossed them. Then study the Mongol Empire, scholarship in the Islamic world, the Black Death, and states in the Americas and Africa on their own terms.",
+  blurb:"Thirteen lessons on the biggest changes in the human past, up to about 1500 CE. Follow our species out of Africa, see farming begin in many places on its own, and weigh what it gave and what it cost. Meet the first cities, states and writing systems, the empires that held huge lands together, and the religions and trade routes that crossed them. Then study the Mongol Empire, the Turkic world, scholarship in the Islamic world, the Black Death, and states in the Americas and Africa on their own terms.",
   goals:[
     "Describe how Homo sapiens spread and how farming began in several places on its own. Give dates as ranges and say where experts disagree",
     "Explain what farming changed and what it cost, and how the first cities, states and writing systems appeared in several regions",
@@ -517,7 +517,7 @@ ICA.addUnit({
     ]},
     {h:"Comparing the toolkits, and why empires ended", body:[
       {table:[["Tool","Persia","Qin and Han","Rome"],["Roads and messages","Royal Road with relay stations","Roads, canals, post stations","Paved roads across the empire"],["Officials","Satraps, with royal inspectors","Officials appointed from the center","Governors and local city leaders"],["Shared rules","Local laws allowed; tribute required","One script, currency and measures","Roman law; citizenship widened over time"],["Beliefs","Royal religion; local gods tolerated","Legalism, then Confucian values","Emperor worship and many local gods; later Christianity"]]},
-      "Other empires used similar tools. The kingdom of **Aksum**, in today’s Ethiopia and Eritrea, minted its own coins and controlled Red Sea trade from about the 100s to the 600s CE. The Inca, as Lesson 11 shows, ran an empire in the Andes with about 30,000 km of roads, according to UNESCO.",
+      "Other empires used similar tools. The kingdom of **Aksum**, in today’s Ethiopia and Eritrea, minted its own coins and controlled Red Sea trade from about the 100s to the 600s CE. The Inca, as Lesson 12 shows, ran an empire in the Andes with about 30,000 km of roads, according to UNESCO.",
       "Why did empires end? Historians name many causes: costly wars at the edges, revolts, disputes over who would rule next, heavy taxes, epidemics, climate shifts and attacks from outside. They often disagree about which mattered most. For the end of Roman rule in the west, scholars have argued for centuries. Some stress outside invasions, others weak government inside, and others describe a slow **transformation** rather than a sudden “fall”.",
       {key:"Empires held together through a mix of force, money, roads, officials, shared rules and beliefs. When that mix failed, they broke apart, usually for several reasons at once."}
     ]},
@@ -746,7 +746,7 @@ ICA.addUnit({
     {h:"What else moved: ideas and diseases", body:[
       "Trade routes carried far more than goods. Buddhist monks traveled with Silk Road caravans. Muslim scholars, Ibn Battuta among them, traveled with Saharan and Indian Ocean merchants. Numerals, crops, recipes, music, medicine and art moved too.",
       {ex:"A blue-and-white porcelain bowl is found at Kilwa, on the coast of today’s Tanzania.\n**Where it was made:** in China, probably at Jingdezhen.\n**What made it blue:** cobalt, often brought to China from Persia.\n**How it reached Kilwa:** by ship across the Indian Ocean, through several ports.\n**What it shows:** one object joined China, Persia and East Africa, and a Swahili family that wanted fine imported goods.", label:"Example: one bowl, three regions"},
-      "Diseases moved as well. Crowded caravans and ships carried germs between populations that had never met them. Lesson 10 shows how plague spread along these same routes in the 1300s."
+      "Diseases moved as well. Crowded caravans and ships carried germs between populations that had never met them. Lesson 11 shows how plague spread along these same routes in the 1300s."
     ]},
     {h:"Where you’ll see this: the same routes today", body:[
       {h:"Cobalt, then and now"},
@@ -795,7 +795,7 @@ ICA.addUnit({
       ["Blue-and-white bowl at Kilwa","Goods joined China, Persia and East Africa","Chinese porcelain, Persian cobalt, Swahili buyers."],
       ["Paper in Samarkand by the 700s","Technologies moved west from China","Paper-making spread to Baghdad soon after."],
       ["Buddhist monks with caravans","Religions traveled with traders","Monks and merchants used the same routes."],
-      ["Plague in the 1300s","Diseases spread along trade routes","Lesson 10 follows this story."]]},
+      ["Plague in the 1300s","Diseases spread along trade routes","Lesson 11 follows this story."]]},
     {id:"e2u10-l7-x6", after:6, type:"explain", q:"A textbook map shows only one “Silk Road” from China to Rome. Explain what it leaves out, using the lesson.", size:"3–5 sentences", model:"There was no single road: the Silk Roads were many land routes between oasis towns, and the name was only invented in 1877. Most goods moved in relays, not in one journey from China to Rome. The map also leaves out the Indian Ocean sea routes and the trans-Saharan routes, which linked Africa, Arabia, India and China. And it leaves out what else moved: religions, paper, ideas, enslaved people and diseases.", points:["Says it was many routes, not one","Mentions relay trade or the 1877 name","Names another network left out","Mentions things besides goods that moved"]}
    ],
    apply:{intro:"These tasks help you see long-distance exchange in objects and places you can find.",
@@ -829,7 +829,7 @@ ICA.addUnit({
     {h:"The steppe and its peoples", body:[
       {lead:"The Eurasian steppe is a belt of grassland stretching from today’s Hungary and Ukraine to Mongolia and northeast China."},
       "For thousands of years, the steppe was home to [[pastoralism|pastoralists]] who herded horses, sheep, goats, cattle and camels. They moved between seasonal pastures and lived in felt tents. Children learned to ride very young. Skilled riders using short, powerful bows made formidable armies.",
-      "Steppe peoples traded with, raided and sometimes conquered the farming states around them. The Xiongnu confederation pressured Han China in the 100s BCE, as Lesson 7 mentioned. Turkic peoples built large states from the 500s CE. Steppe and farming worlds were linked by trade in horses, grain, cloth and metal.",
+      "Steppe peoples traded with, raided and sometimes conquered the farming states around them. The Xiongnu confederation pressured Han China in the 100s BCE, as Lesson 7 mentioned. Turkic peoples built large states from the 500s CE. Lesson 9 tells their story. Steppe and farming worlds were linked by trade in horses, grain, cloth and metal.",
       "In the late 1100s, the peoples of what is now Mongolia were divided into many rival groups. Alliances shifted, and feuds and raids were common."
     ]},
     {h:"From Temüjin to Chinggis Khan", body:[
@@ -926,6 +926,598 @@ ICA.addUnit({
    sources:[{t:"Langer, L. N. (2023), The Rus′ Principalities, in Biran, M. & Kim, H. (eds.), The Cambridge History of the Mongol Empire, Vol. I, Cambridge University Press", url:"https://doi.org/10.1017/9781316337424.020"},{t:"Chang, N. (2014), review of H. U. Vogel, Marco Polo Was in China (2012), Reviews in History 1667", url:"https://reviews.history.ac.uk/review/1667/print/"},{t:"Berger, E. et al., World History: Cultures, States, and Societies to 1500, The Mamluk Sultanate (open textbook)", url:"https://uen.pressbooks.pub/worldhistory1/chapter/the-mamluk-sultanate/"},{t:"Morgan, D. O. (1990), Čengīz Khan, Encyclopaedia Iranica V/2", url:"https://www.iranicaonline.org/articles/chinggis-khan"},{t:"Jackson, P., Golden Horde, Encyclopaedia Iranica", url:"https://www.iranicaonline.org/articles/golden-horde"},{t:"William of Rubruck, The Journey of William of Rubruck to the Eastern Parts of the World, 1253–55 (trans. after W. W. Rockhill, 1900), Silk Road Seattle, University of Washington", url:"https://depts.washington.edu/silkroad/texts/rubruck.html"},{t:"Sasaki, R. J. (2015), The Origins of the Lost Fleet of the Mongol Empire, Texas A&M University Press", url:"https://muse.jhu.edu/book/38210"},{t:"OpenStax (2022), World History Volume 1, sections 14.2 Chinggis Khan and the Early Mongol Empire and 14.3 The Mongol Empire Fragments (peer-reviewed open textbook)", url:"https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire"},{t:"The Metropolitan Museum of Art, Safe Conduct Pass (Paiza) with Inscription in Phakpa Script, Yuan dynasty, late 13th century", url:"https://www.metmuseum.org/art/collection/search/39624"}]
   },
   /* ===================== LESSON 9 · Scholarship in the Islamic world ===================== */
+  /* ---------- new Dec 2026 ---------- */
+{
+ "id": "e2u10-l13",
+ "title": "The Turkic world and the peoples of the steppe",
+ "minutes": 90,
+ "hook": {
+  "q": "The word for “year” is *yıl* in Turkish, *yil* in Uzbek and *jyl* in Kazakh. In which of these places is it *sıl*, from the same language family?",
+  "options": [
+   "Hungary, in central Europe",
+   "Iran, south of the Caspian Sea",
+   "Sakha, in northeastern Siberia",
+   "Tibet, in the Himalayas"
+  ],
+  "answer": 2,
+  "reveal": "**Sakha, in northeastern Siberia.** Sakha is a Turkic language, like Turkish, Uzbek and Kazakh. Today more than 170 million people speak a Turkic language, across much of Europe and Asia. This lesson follows the states and peoples behind that map, and looks at what a shared language does and does not tell us."
+ },
+ "goals": [
+  "Explain what the Orkhon inscriptions are and why it matters that Turkic rulers wrote their own history",
+  "Place the main Turkic-speaking states in order, from the first Türk khaganate to the early Ottomans",
+  "Describe how Turkic and Persian speakers shared cities, courts and books in Central Asia",
+  "Explain why a shared language family is not the same as shared ancestry",
+  "Give a fair account of Timur that includes both his massacres and his building, and say why his memory differs from place to place"
+ ],
+ "learn": [
+  {
+   "h": "Two stories on one stone",
+   "body": [
+    {
+     "lead": "In 731, a prince named Kül Tegin died in what is now Mongolia. His brother, Bilge Khagan, ruled a Turkic empire there, and the next year a tall stone was put up in Kül Tegin’s memory."
+    },
+    "On most of the stone, the text is in Turkic, in a script of short, straight strokes. The ruler speaks to his own people. He mourns his brother. He says he made the poor rich. He also warns them. In the past, he says, Turks trusted China’s pleasant words and gifts. The sons of their nobles ended up enslaved there.",
+    "The west side is in Chinese, and it says entirely different things. The Danish scholar Vilhelm Thomsen, who worked out how to read the Turkic script in the 1890s, pointed this out.",
+    "This stone, and a second one for Bilge Khagan himself, are the best-known [[orkhon-inscriptions|Orkhon inscriptions]]. Most earlier accounts of steppe peoples were written by their neighbors. Here, a steppe court tells its own story. Like other royal texts, it also aims to make the ruler look good and keep his people loyal."
+   ]
+  },
+  {
+   "h": "A language family, not one bloodline",
+   "body": [
+    {
+     "lead": "In English, **Turkish** usually means the language and people of Türkiye. **Turkic** means a whole family of related languages."
+    },
+    "[[turkic-languages|Turkic languages]] include Turkish, Azerbaijani, Turkmen, Uzbek, Uyghur, Kazakh, Kyrgyz, Tatar, Bashkir, Chuvash (in Russia’s Volga region) and Sakha. Compare three everyday words (all spellings are in Latin letters here):",
+    {
+     "table": [
+      [
+       "Word",
+       "Five Turkic languages",
+       "Persian: **not** Turkic"
+      ],
+      [
+       "Day",
+       "Turkish *gün*, Uzbek *kun*, Kazakh *kün*, Sakha *kün*, Chuvash *kun*",
+       "*ruz*"
+      ],
+      [
+       "Moon, month",
+       "Turkish *ay*, Uzbek *oy*, Kazakh *ay*, Sakha *ıy*, Chuvash *uyăkh*",
+       "*mâh*"
+      ],
+      [
+       "Year",
+       "Turkish *yıl*, Uzbek *yil*, Kazakh *jyl*, Sakha *sıl*, Chuvash *śul*",
+       "*sâl*"
+      ]
+     ]
+    },
+    {
+     "ex": "**Compare one word.** “Day” is almost the same in all five Turkic languages. The Persian word is completely different.\n**Look for a pattern.** In “year”, Turkish begins with *y*, Kazakh with *j* and Sakha with *s*.\n**What it shows:** these languages come from one older language, and their sounds changed in different ways as speakers moved apart.\n**What it does not show:** who anybody’s grandparents were.",
+     "label": "Example: what three words can tell you"
+    },
+    "In 2015, a team led by the geneticist Bayazit Yunusbayev compared the DNA of 22 Turkic-speaking populations. Most of them share most of their ancestry with their neighbors who speak other languages. Many also have a smaller share that links them to southern Siberia and Mongolia.",
+    "The team’s explanation is that Turkic-speaking newcomers often passed on their **language** without replacing the people already there.",
+    {
+     "fig": "<svg viewBox=\"0 0 340 330\"><defs><marker id=\"e2u10-l13-ar\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">How a language can spread</text><rect class=\"d-gold\" x=\"20\" y=\"32\" width=\"300\" height=\"72\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"56\" text-anchor=\"middle\">1. Newcomers arrive</text><text class=\"s\" x=\"170\" y=\"76\" text-anchor=\"middle\">A smaller group takes power</text><text class=\"s\" x=\"170\" y=\"93\" text-anchor=\"middle\">and speaks a Turkic language.</text><path class=\"d-ink\" d=\"M170 106 L170 128\" stroke-width=\"2\" marker-end=\"url(#e2u10-l13-ar)\"/><rect class=\"d-sage\" x=\"20\" y=\"132\" width=\"300\" height=\"72\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"156\" text-anchor=\"middle\">2. Families mix, languages meet</text><text class=\"s\" x=\"170\" y=\"176\" text-anchor=\"middle\">Local people use the new language</text><text class=\"s\" x=\"170\" y=\"193\" text-anchor=\"middle\">at court, in the army, at market.</text><path class=\"d-ink\" d=\"M170 206 L170 228\" stroke-width=\"2\" marker-end=\"url(#e2u10-l13-ar)\"/><rect class=\"d-lup\" x=\"20\" y=\"232\" width=\"300\" height=\"86\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"256\" text-anchor=\"middle\">3. Generations later</text><text class=\"s\" x=\"170\" y=\"277\" text-anchor=\"middle\">Language: mostly from the newcomers</text><text class=\"s\" x=\"170\" y=\"294\" text-anchor=\"middle\">Ancestry: mostly from the local people</text></svg>",
+     "alt": "Three boxes joined by downward arrows, titled How a language can spread. One: newcomers arrive; a smaller group takes power and speaks a Turkic language. Two: families mix and languages meet; local people use the new language at court, in the army and at market. Three: generations later, the language is mostly from the newcomers and the ancestry is mostly from the local people.",
+     "cap": "A simplified model. Real cases took centuries and differed from place to place."
+    }
+   ]
+  },
+  {
+   "h": "States of the steppe",
+   "body": [
+    "A Turkic ruler’s highest title was [[khagan]], and his state is called a khaganate. The table gives the main states with Turkic rulers. Most ruled people of many languages, and scholars are unsure how to classify the Khazars’ own language.",
+    {
+     "table": [
+      [
+       "State",
+       "Main lands",
+       "One thing to remember"
+      ],
+      [
+       "First Türk khaganate, 550s–600s",
+       "Mongolia to the western steppe",
+       "It soon divided into an eastern and a western part"
+      ],
+      [
+       "Second Türk khaganate, 682–745",
+       "Mongolia",
+       "The Orkhon inscriptions"
+      ],
+      [
+       "Uyghur khaganate, 744–840",
+       "Mongolia",
+       "Its rulers adopted Manichaeism"
+      ],
+      [
+       "Khazar khaganate, 600s–900s",
+       "North of the Caucasus",
+       "Its rulers adopted Judaism"
+      ],
+      [
+       "Karakhanids, 900s–early 1200s",
+       "Tarim Basin to the Oxus River",
+       "First Muslim Turkic dynasty of Central Asia"
+      ],
+      [
+       "Seljuks, 1000s–about 1300",
+       "Iran, Iraq, Anatolia",
+       "Turkic rulers, Persian literature"
+      ],
+      [
+       "Timurids, about 1370–1507",
+       "Central Asia, Iran",
+       "Massacres and monuments"
+      ],
+      [
+       "Ottomans, about 1300–1922",
+       "Anatolia, the Balkans, the Middle East",
+       "Unit 11 continues their story"
+      ]
+     ]
+    },
+    "Books often call the first two states *Göktürk*. In the inscriptions, the people are simply *Türk*.",
+    "The **Uyghurs** replaced the Türks in 744 and built a capital, Karabalghasun, on the Orkhon River. In the 750s and 760s, their army helped save China’s Tang dynasty from a huge rebellion, and the Tang paid them in silk. Their ruler Mouyu made Manichaeism, a religion brought by Sogdian merchants (Lesson 7), the faith of the state. In 840, Kyrgyz forces destroyed the khaganate. Many Uyghurs moved to the oases around Turfan and founded a kingdom of Buddhists, Manichaeans and Christians.",
+    "The **Khazars** grew rich from trade and from the tribute of about 25 subject peoples. Their rulers adopted Judaism, probably in the 800s. The geographer Ibn Rusta says that the chief ruler and some leaders were Jewish. Other Khazars, he says, kept a religion like that of the Turks. Historians still debate when, why and how widely this happened."
+   ]
+  },
+  {
+   "h": "The Karakhanids: a new faith and new books",
+   "body": [
+    "In the 900s, Satuq Bughra Khan, a prince from the Kashgar area, became a Muslim and then took power in Kashgar. Medieval writers say that 200,000 tents of Turks later converted. Nobody can check that number. In 999, his successors, the **Karakhanids**, took over the rich cities between the Oxus and Syr Darya rivers.",
+    "Two authors of the 1000s then did something new:",
+    {
+     "table": [
+      [
+       "",
+       "Yusuf of Balasagun",
+       "Mahmud al-Kashgari"
+      ],
+      [
+       "Book",
+       "*Kutadgu Bilig*, “Wisdom of Royal Glory”",
+       "*Diwan Lughat al-Turk*, a dictionary of the Turkic dialects"
+      ],
+      [
+       "Finished",
+       "1069–1070, in Kashgar",
+       "1070s, in Baghdad"
+      ],
+      [
+       "Language",
+       "Turkic verse",
+       "Turkic words explained in Arabic"
+      ],
+      [
+       "What it does",
+       "Advises a ruler on good government",
+       "Records words, poems, proverbs and a map"
+      ]
+     ]
+    },
+    "Al-Kashgari wanted Arabic readers to respect Turkic, at a time when Turkic rulers held power in Baghdad. He called the speech of the Oghuz the “lightest” dialect, and complained that they had forgotten Turkic words after mixing with Persians."
+   ]
+  },
+  {
+   "h": "The Seljuks and Anatolia",
+   "body": [
+    "The **Seljuks** were a family from the Oghuz, a group of Turkic peoples. They became Muslim, and in the 1000s conquered Iran and Iraq. In 1071, near Manzikert in eastern Anatolia, Sultan Alp Arslan defeated the Byzantine army and captured the emperor, Romanos IV. He then let the emperor go, in return for land and a ransom. Romanos’s own rivals then removed and killed him.",
+    "After Manzikert, more Turkic-speaking groups moved into Anatolia. A branch of the Seljuks founded the Sultanate of **Rum**. The name means “Rome”, because this had been Roman and Byzantine land. Greeks, Armenians, Georgians and Kurds already lived in Anatolia and along its borders. A Kurdish dynasty, the Marwanids, ruled around Diyarbakır and Lake Van until 1085. Under Seljuk rule, Christians and Jews could keep their religion, but their communities had to make regular payments.",
+    "Anatolia did not become Turkish-speaking in one battle. Language and religion changed over centuries, through migration, war, marriage and daily contact."
+   ]
+  },
+  {
+   "h": "Neighbors: Turkic and Persian speakers",
+   "body": [
+    "Turkic nomads on the steppe and Persian speakers in the towns were never two separate worlds. The people around Samarkand once spoke **Sogdian**, an Iranian language. The Uyghurs took over its script, which was later used for Mongolian too. From the 700s, Persian, a related language, gradually replaced Sogdian in cities such as Bukhara and Samarkand. The Persian of Central Asia is called **Tajik** today. It is the national language of Tajikistan, and people still speak it in both cities.",
+    "For centuries, Turkic was the usual language of rulers and soldiers, and Persian the high language of literature. The Seljuks supported Persian writers, and some Karakhanid rulers wrote Persian poems themselves. Words moved both ways. Persian took *otaq*, “room”, from Turkic. Ottoman Turkish took more than 600 words from Persian. City Uzbek even lost some of its Turkic vowels through contact with Persian speakers.",
+    "The poet **Ali-Shir Navai** (1441–1501) wrote in both languages in Herat, in today’s Afghanistan. He helped to make [[chaghatay]], the Turkic of Central Asia, a great literary language. It is an ancestor of modern Uzbek.",
+    {
+     "key": "Central Asia’s history was made by Turkic and Persian speakers together. Many people belonged to both worlds."
+    }
+   ]
+  },
+  {
+   "h": "Timur: massacres and monuments",
+   "body": [
+    "**Timur** was born in the 1320s or 1330s in today’s Uzbekistan. His people, the Barlas, were Mongol by origin and Turkic in culture. He was not a descendant of Chinggis Khan, so he could not call himself khan. Instead, he put one of Chinggis’s descendants on the throne, ruled in his name, and married into the family.",
+    {
+     "table": [
+      [
+       "Year",
+       "What Timur’s armies did"
+      ],
+      [
+       "1387",
+       "In **Isfahan** (Iran), a revolt broke out after the city had surrendered. Timur had a huge part of the population killed. Reports range from 70,000 to 200,000 dead; the true number is unknown."
+      ],
+      [
+       "1398",
+       "They took **Delhi**, killed many of its people and left it in ruins."
+      ],
+      [
+       "1402",
+       "Near **Ankara**, they defeated the Ottomans and captured Sultan Bayezid I."
+      ]
+     ]
+    },
+    "Timur also spared artists and builders from conquered cities, and sent them to Samarkand to work for him. The great Bibi Khanum Mosque comes from this time. He died in 1405, on his way to attack China.",
+    "His descendants, the **Timurids**, fought over his lands, but they also paid for books, painting, buildings and science. His grandson Ulugh Beg opens the next lesson.",
+    {
+     "h": "Who remembers what"
+    },
+    "In the Soviet period, Moscow discouraged research on Timur. In Samarkand, official celebrations in the late 1960s honored the poets Navai and Jami and the astronomer Ulugh Beg instead. After independence in 1991, Uzbekistan made Timur a national symbol. In 1996 it celebrated 660 years since his birth.",
+    "Supporters see a state-builder who made Samarkand great. People who study Isfahan or Delhi meet the same man as a destroyer. A fair account keeps both sets of facts and names who chose to stress which."
+   ]
+  },
+  {
+   "h": "New khanates, and the rise of the Ottomans",
+   "body": [
+    "In the 1400s, a khan named Abulkhayr led a group of steppe peoples called **Uzbeks**. Around 1460, the leaders Janibek and Kerei broke away and moved east. Their followers became known as **Kazakhs**, from a Turkic word that can mean “freebooters”, people outside a ruler’s control. In 1501, Abulkhayr’s grandson Shibani Khan took Samarkand from the Timurids.",
+    "So Timur was not an Uzbek in the sense of his own time: Uzbeks drove out his family. But today’s Uzbek nation comes from many groups, including the older Turkic and Persian speakers of the region. Modern nations are usually younger, and more mixed, than their heroes.",
+    "In the west, the Mongols defeated the Seljuks of Rum in 1243, and the sultanate broke into small states. One was led by a man named Osman. His followers, the **Ottomans**, had a base in Europe by 1354 and won at Kosovo, in the Balkans, in 1389."
+   ]
+  },
+  {
+   "h": "Where you’ll see this: settings, news and city squares",
+   "body": [
+    {
+     "table": [
+      [
+       "Where",
+       "What to look for",
+       "Link to the lesson"
+      ],
+      [
+       "The language list on a phone or computer",
+       "Türkçe, o‘zbek, қазақ тілі, кыргызча, ئۇيغۇرچە",
+       "Related languages in three alphabets: Latin, Cyrillic and Arabic"
+      ],
+      [
+       "News stories",
+       "“Turkish” and “Turkic”",
+       "The first is about Türkiye; the second is about the whole family"
+      ],
+      [
+       "DNA test ads and online arguments",
+       "“Pure” descent from one ancient people",
+       "Language spread further than ancestry did"
+      ],
+      [
+       "Statues",
+       "Rulers and poets chosen as national symbols",
+       "Ask who chose this person, when, and what is left out"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "body": [
+    {
+     "table": [
+      [
+       "Misconception",
+       "Closer to the truth"
+      ],
+      [
+       "Turkic and Turkish mean the same thing.",
+       "Turkish is one language in the Turkic family."
+      ],
+      [
+       "All Turkic speakers descend from one ancient people.",
+       "They share a language family. Most share more ancestry with their neighbors than with distant Turkic speakers."
+      ],
+      [
+       "Steppe peoples left no writing of their own.",
+       "The Orkhon inscriptions are from the 730s, and the Uyghurs and Karakhanids wrote many books."
+      ],
+      [
+       "Turkic peoples became Muslim all at once.",
+       "It took centuries. Many Uyghurs in Turfan were still Buddhist long after the Karakhanids became Muslim."
+      ],
+      [
+       "Timur was either a hero or a monster.",
+       "He ordered massacres and he paid for great buildings. Both are well documented."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Key terms",
+   "body": [
+    {
+     "terms": [
+      "orkhon-inscriptions",
+      "turkic-languages",
+      "khagan",
+      "chaghatay",
+      "khanate"
+     ]
+    }
+   ]
+  }
+ ],
+ "try": [
+  {
+   "id": "e2u10-l13-x1",
+   "after": 0,
+   "type": "mcq",
+   "q": "What makes the Orkhon inscriptions so useful to historians of the steppe?",
+   "options": [
+    {
+     "t": "They are neutral reports, written without any political purpose.",
+     "why": "They are royal texts. The ruler praises himself and warns his people to stay loyal."
+    },
+    {
+     "t": "They let a steppe court tell its own story in its own language.",
+     "ok": true,
+     "why": "Right. Most earlier accounts of steppe peoples came from their neighbors."
+    },
+    {
+     "t": "They give exactly the same text in Turkic and in Chinese.",
+     "why": "The two texts are completely different. Each court told its own story."
+    },
+    {
+     "t": "They are the oldest writing in the world.",
+     "why": "They date from the 730s CE. Writing in Mesopotamia is about 4,000 years older."
+    }
+   ]
+  },
+  {
+   "id": "e2u10-l13-x2",
+   "after": 1,
+   "type": "mcq",
+   "q": "A phone set to Bashkir, a language of Russia, shows *kön* for “day”, *ay* for “month” and *yıl* for “year” (in Latin letters). What is the best conclusion?",
+   "options": [
+    {
+     "t": "Bashkir is probably a Turkic language.",
+     "ok": true,
+     "why": "Right. All three words fit the pattern in the table."
+    },
+    {
+     "t": "Bashkir is a dialect of Persian.",
+     "why": "Persian has *ruz*, *mâh* and *sâl*, which are completely different."
+    },
+    {
+     "t": "Bashkirs and Turks in Türkiye have the same ancestors.",
+     "why": "Words show that languages are related. They do not show ancestry."
+    },
+    {
+     "t": "Bashkirs moved to Russia from Türkiye.",
+     "why": "Related languages come from a shared older language. They do not have to come from today’s Türkiye."
+    }
+   ]
+  },
+  {
+   "id": "e2u10-l13-x3",
+   "after": 2,
+   "type": "match",
+   "q": "Match each state to a fact about it.",
+   "pairs": [
+    [
+     "Second Türk khaganate",
+     "Its rulers put up the Orkhon inscriptions",
+     "The stones date from the 730s."
+    ],
+    [
+     "Uyghur khaganate",
+     "It helped the Tang and made Manichaeism the state religion",
+     "It ruled from 744 to 840."
+    ],
+    [
+     "Khazar khaganate",
+     "Its rulers adopted Judaism",
+     "How many ordinary people did the same is debated."
+    ],
+    [
+     "Karakhanids",
+     "The first Muslim Turkic dynasty of Central Asia",
+     "They ruled Kashgar and later Samarkand."
+    ]
+   ]
+  },
+  {
+   "id": "e2u10-l13-x4",
+   "after": 5,
+   "type": "spot",
+   "q": "A travel blog says this about Central Asia. Tap the sentences that the lesson shows to be wrong.",
+   "ask": "wrong",
+   "parts": [
+    {
+     "t": "In the Middle Ages, Turkic speakers never lived in or ruled cities.",
+     "flag": true,
+     "why": "The Karakhanids ruled cities such as Kashgar and Samarkand, and the Uyghurs built a capital."
+    },
+    " ",
+    {
+     "t": "Persian gradually replaced Sogdian in Bukhara and Samarkand.",
+     "flag": false,
+     "why": "This matches the lesson."
+    },
+    " ",
+    {
+     "t": "Navai wrote in both Turkic and Persian.",
+     "flag": false,
+     "why": "This is correct. Many educated people used both languages."
+    },
+    " ",
+    {
+     "t": "The two languages never influenced each other.",
+     "flag": true,
+     "why": "Words moved both ways, and Persian speakers even changed the vowels of city Uzbek."
+    },
+    " ",
+    {
+     "t": "The Seljuks, who were Turkic, supported Persian writers.",
+     "flag": false,
+     "why": "This is correct."
+    }
+   ]
+  },
+  {
+   "id": "e2u10-l13-x5",
+   "after": 7,
+   "type": "order",
+   "q": "Put these events in order, from earliest to latest.",
+   "items": [
+    {
+     "t": "The Uyghur khaganate helps the Tang dynasty against a rebellion",
+     "why": "In the 750s and 760s."
+    },
+    {
+     "t": "Alp Arslan defeats the Byzantines at Manzikert",
+     "why": "1071."
+    },
+    {
+     "t": "Timur’s army destroys Delhi",
+     "why": "1398."
+    },
+    {
+     "t": "Kazakh leaders break away from Abulkhayr’s Uzbeks",
+     "why": "Around 1460."
+    },
+    {
+     "t": "Shibani Khan takes Samarkand from the Timurids",
+     "why": "1501."
+    }
+   ]
+  },
+  {
+   "id": "e2u10-l13-x6",
+   "after": 7,
+   "type": "sort",
+   "q": "Does each sentence tell us about **language**, or about **ancestry**?",
+   "buckets": [
+    "Language",
+    "Ancestry"
+   ],
+   "items": [
+    {
+     "t": "The Sakha and Turkish words for “day” are very close.",
+     "b": 0,
+     "why": "This compares words."
+    },
+    {
+     "t": "Turkic-speaking groups share much of their DNA with their neighbors.",
+     "b": 1,
+     "why": "DNA is evidence about ancestors."
+    },
+    {
+     "t": "Persian took the word *otaq* from Turkic.",
+     "b": 0,
+     "why": "This is about a borrowed word."
+    },
+    {
+     "t": "Many Turkic-speaking groups have a small share of links to southern Siberia and Mongolia.",
+     "b": 1,
+     "why": "This is about ancestors, from genetic evidence."
+    },
+    {
+     "t": "Chaghatay is an ancestor of modern Uzbek.",
+     "b": 0,
+     "why": "“Ancestor” here means an older form of a language, not a person."
+    }
+   ]
+  },
+  {
+   "id": "e2u10-l13-x7",
+   "after": 7,
+   "type": "explain",
+   "q": "A visitor sees a statue of Timur in Uzbekistan and asks: “Is he a hero or a villain?” Write a fair answer.",
+   "size": "4–5 sentences",
+   "model": "Timur’s armies killed huge numbers of people, for example in Isfahan in 1387 and in Delhi in 1398, and he was responsible. He also brought builders and artists to Samarkand, many of them from cities he had conquered, and his descendants supported art and science. In the Soviet period, Moscow discouraged research on him. After 1991, Uzbekistan’s government chose him as a symbol of the new state. So the statue tells us about the 1990s as well as the 1300s, and people whose cities he destroyed may see him very differently.",
+   "points": [
+    "Names at least one massacre and says Timur was responsible",
+    "Mentions building, art or science in Samarkand",
+    "Explains that a government chose him as a symbol after 1991",
+    "Notes that memory differs from place to place"
+   ]
+  }
+ ],
+ "apply": {
+  "intro": "These tasks use free websites and the language settings on any phone or computer.",
+  "tasks": [
+   {
+    "t": "Read a stone’s own words",
+    "how": [
+     "Search for “Orkhon inscriptions translation Thomsen” and open a free copy of the English translation.",
+     "Read one or two paragraphs.",
+     "Answer: who is speaking, to whom, what they want the reader to do, and what they might leave out."
+    ],
+    "write": "Passage… speaker… audience… purpose… what may be left out…"
+   },
+   {
+    "t": "Compare a family of languages",
+    "how": [
+     "Open a free online dictionary or translation tool.",
+     "Look up “stone”, “water” and “two” in Turkish, Kazakh, Uzbek and one language that is not Turkic.",
+     "Note which words look related and any sound that changes in a regular way."
+    ],
+    "write": "Word… Turkish… Kazakh… Uzbek… other language… pattern…"
+   },
+   {
+    "t": "Compare two accounts of Timur",
+    "how": [
+     "Find two short descriptions of Timur from different countries. Use museum pages, encyclopedias or tourism pages.",
+     "Note whether each one mentions Isfahan or Delhi, and whether each mentions Samarkand’s buildings.",
+     "Note who published each page, and for whom."
+    ],
+    "write": "Source 1: massacres?… buildings?… published by… Source 2: …"
+   }
+  ],
+  "proof": "Notes on one passage from the inscriptions, with speaker and purpose. Three words compared in four languages. Two accounts of Timur compared on what they include."
+ },
+ "read": [
+  {
+   "book": "owh1",
+   "where": "Chapter 13, section 13.2 “The Seljuk Migration and the Call from the East” and Chapter 17, section 17.1 “The Ottomans and the Mongols”",
+   "note": "Read them after this lesson. Section 13.2 covers the Seljuks and Manzikert; section 17.1 covers Timur, the Timurids and the first Ottomans."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Ross, E. D. (1930), The Orkhon Inscriptions: Being a Translation of Professor Vilhelm Thomsen’s Final Danish Rendering, Bulletin of the School of Oriental Studies 5(4)",
+   "url": "https://peachv.org/images/Steppe/SteppeTurkOrkhonInscriptions.pdf"
+  },
+  {
+   "t": "Yunusbayev, B. et al. (2015), The Genetic Legacy of the Expansion of Turkic-Speaking Nomads across Eurasia, PLoS Genetics 11(4): e1005068",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4405460"
+  },
+  {
+   "t": "Encyclopaedia Iranica, Ilak-khanids (Karakhanids) (peer-reviewed reference work)",
+   "url": "https://iranicaonline.org/articles/ilak-khanids"
+  },
+  {
+   "t": "Encyclopaedia Iranica, Turkic-Iranian contacts i. Linguistic",
+   "url": "https://www.iranicaonline.org/articles/turkic-iranian-contacts-i-linguistic/"
+  },
+  {
+   "t": "Schönig, C. (2004), On some unclear, doubtful and contradictory passages in Maḥmūd al-Kāšγarī’s “Dīwān Luγāt at-Turk”, Türk Dilleri Araştırmaları 14: 3–56",
+   "url": "https://www.geschkult.fu-berlin.de/e/turkologie/institut/mitarbeiter/professor/Textdateien/Kashgari.pdf"
+  },
+  {
+   "t": "Olsson, J. T. (2013), Coup d’état, Coronation and Conversion: Some Reflections on the Adoption of Judaism by the Khazar Khaganate, Journal of the Royal Asiatic Society 23(4): 495–526",
+   "url": "https://doi.org/10.1017/S1356186313000266"
+  },
+  {
+   "t": "Waugh, D. C., The Uighurs, Silk Road Seattle, University of Washington (draws on Mackerras 1990 and UNESCO’s History of Civilizations of Central Asia, vol. IV)",
+   "url": "https://depts.washington.edu/silkroad/exhibit/uighurs/essay.html"
+  },
+  {
+   "t": "OpenStax (2022), World History Volume 1, sections 13.2 The Seljuk Migration and the Call from the East and 17.1 The Ottomans and the Mongols (peer-reviewed open textbook)",
+   "url": "https://openstax.org/books/world-history-volume-1/pages/17-1-the-ottomans-and-the-mongols"
+  },
+  {
+   "t": "Malikov, A. (2018), The politics of memory in Samarkand in post-Soviet period, International Journal of Modern Anthropology 2(11): 127–145",
+   "url": "https://ajol.info/index.php/ijma/article/view/170862/160281"
+  }
+ ]
+},
   {id:"e2u10-l9", title:"Scholarship in the Islamic world, and how knowledge traveled", minutes:85,
    hook:{q:"The word “algorithm”, used today for computer instructions, comes from what?", options:["A Greek word for “number”","The name of a ninth-century mathematician who worked in Baghdad","A Latin word for “rule”","An English engineer of the 1800s"], answer:1, reveal:"**From the name of a ninth-century mathematician in Baghdad.** Muhammad ibn Musa al-Khwarizmi wrote books on arithmetic and on algebra. When his work was translated into Latin, his name became *Algoritmi*, and the word grew from there. The word “algebra” comes from the title of his book too. This lesson looks at scholarship in the Islamic world and how knowledge moved between regions."},
    goals:[
@@ -1178,7 +1770,7 @@ ICA.addUnit({
       "Mesoamerica means central and southern Mexico and northern Central America. After the Olmec centers (Lesson 4), several great cities and states rose there.",
       {list:[
         "**Teotihuacan**, near today’s Mexico City, was one of the largest cities in the world in the first centuries CE, with huge pyramids and planned avenues. It declined in the 500s and 600s CE.",
-        "**The Maya** built many city-states in southern Mexico, Guatemala and Belize. In the Classic period (about 250–900 CE), cities such as Tikal and Calakmul were ruled by kings who recorded their deeds in a full writing system. Maya scholars used a number system with a sign for zero and kept very exact calendars. Many southern lowland cities were abandoned in the 800s and 900s; historians debate why (Lesson 12). Maya cities continued in the north, and millions of Maya people live in the region today.",
+        "**The Maya** built many city-states in southern Mexico, Guatemala and Belize. In the Classic period (about 250–900 CE), cities such as Tikal and Calakmul were ruled by kings who recorded their deeds in a full writing system. Maya scholars used a number system with a sign for zero and kept very exact calendars. Many southern lowland cities were abandoned in the 800s and 900s; historians debate why (Lesson 13). Maya cities continued in the north, and millions of Maya people live in the region today.",
         "**The Mexica** (often called Aztecs) founded Tenochtitlan on an island in Lake Texcoco, by tradition in 1325. In 1428 they formed the Triple Alliance with Texcoco and Tlacopan. The alliance’s armies conquered much of central Mexico and forced conquered towns to pay heavy tribute in food, cloth, feathers and captives. Tenochtitlan had causeways, canals, markets and raised fields called *chinampas*."
       ]}
     ]},
@@ -1298,9 +1890,9 @@ ICA.addUnit({
       {list:[
         "**Many centers, not one.** Farming, cities, states and writing began independently in several regions (Lessons 2 and 4). No single region invented “civilization” and gave it to the rest.",
         "**Surpluses and power.** Stored food made cities and states possible. Whoever controlled surpluses, through taxes, tribute or labor, gained power (Lessons 3–5).",
-        "**Force and its victims.** Empires were built by named rulers and their armies, through conquest, enslavement and forced moves (Lessons 5, 8 and 11).",
-        "**Connection.** Trade routes and empires moved goods, religions, ideas and people across long distances (Lessons 6–9).",
-        "**Disease and environment.** Farming, crowding and trade created the conditions for epidemics, and climate shaped what was possible (Lessons 3, 10 and 11)."
+        "**Force and its victims.** Empires were built by named rulers and their armies, through conquest, enslavement and forced moves (Lessons 5, 8 and 12).",
+        "**Connection.** Trade routes and empires moved goods, religions, ideas and people across long distances (Lessons 6–10).",
+        "**Disease and environment.** Farming, crowding and trade created the conditions for epidemics, and climate shaped what was possible (Lessons 3, 11 and 12)."
       ]},
       {key:"Across this unit, big changes began in many places, rested on surpluses and power, spread through connection and conquest, and carried costs that fell on specific people."}
     ]},
@@ -1345,12 +1937,12 @@ ICA.addUnit({
     {h:"What comes next", body:[
       "This unit ended around 1450–1500. By then, Afro-Eurasia was linked by land and sea, and the Americas and Oceania had their own large networks. But the two hemispheres had little or no contact with each other.",
       "Unit 11, “The modern world: revolutions, industry and global trade”, begins there. It starts with the ocean voyages that linked the world after 1450. Plants, animals and diseases crossed between the two halves of the world, and huge numbers of Indigenous people in the Americas died. Then it covers new empires, the Atlantic slave trade and resistance to it, new ideas and political revolutions, and the Industrial Revolution. It ends with nationalism, the new imperialism and the first globalization before 1914.",
-      {table:[["Lesson","Main idea of this unit"],["1–3","Our species spread across the world; farming began in many centers, with gains and costs"],["4–5","Cities, states and writing began in many places; empires held land by force and good organization"],["6–9","Religions, trade, the Mongols and scholars connected distant regions"],["10–11","Plague followed the trade routes; the Americas and Africa had long histories of their own"],["12","Patterns, debates and how to test big claims"]]},
+      {table:[["Lesson","Main idea of this unit"],["1–3","Our species spread across the world; farming began in many centers, with gains and costs"],["4–5","Cities, states and writing began in many places; empires held land by force and good organization"],["6–10","Religions, trade, the Mongols, Turkic peoples and scholars connected distant regions"],["11–12","Plague followed the trade routes; the Americas and Africa had long histories of their own"],["13","Patterns, debates and how to test big claims"]]},
       "The patterns from this unit continue: connection and conquest, surpluses and power, disease and environment. Keep asking who acted, what the evidence shows and who is left out.",
     ]},
     {h:"Where you’ll see this: big claims on your screen", body:[
       "Big stories about the past are popular online and on streaming services. Some are careful; some are not.",
-      {table:[["Where","Example","Use the five questions"],["Streaming series","In 2022, the series *Ancient Apocalypse* suggested that a lost advanced civilization taught ancient peoples to build. In December 2022, the Society for American Archaeology wrote an open letter to Netflix saying the series disparaged archaeologists, echoed racist ideas, and should be labeled science fiction, not a documentary.","What is the evidence? Who is left out? Compare the false claims about Great Zimbabwe in Lesson 11."],["Short videos","“The civilization that destroyed itself”","Is it a range or an exact story? Do experts disagree?"],["Wikipedia","Each article has a history page and a talk page, where editors argue about sources","You can see a debate as it happens."],["Google Scholar","A free search engine for research papers","Check whether a famous study has later critics, as the 2024 Rapa Nui studies do."]]},
+      {table:[["Where","Example","Use the five questions"],["Streaming series","In 2022, the series *Ancient Apocalypse* suggested that a lost advanced civilization taught ancient peoples to build. In December 2022, the Society for American Archaeology wrote an open letter to Netflix saying the series disparaged archaeologists, echoed racist ideas, and should be labeled science fiction, not a documentary.","What is the evidence? Who is left out? Compare the false claims about Great Zimbabwe in Lesson 12."],["Short videos","“The civilization that destroyed itself”","Is it a range or an exact story? Do experts disagree?"],["Wikipedia","Each article has a history page and a talk page, where editors argue about sources","You can see a debate as it happens."],["Google Scholar","A free search engine for research papers","Check whether a famous study has later critics, as the 2024 Rapa Nui studies do."]]},
       "Yali’s question, from this lesson’s opening scene, still appears online in many forms. When it does, ask who gives the answer, what evidence they use, and who is left out."
     ]},
     {h:"Common misconceptions", body:[
@@ -1427,7 +2019,7 @@ ICA.addUnit({
     {id:"e2u10-cp05", lesson:"e2u10-l5", level:3, q:"An empire collects grain from farmers, keeps a road network with runners, and moves conquered villages to new lands. Which pair of lessons best explains it, and what must a careful writer add?", options:[
       {t:"Lessons 4 and 5: surpluses fund the state; the writer must name which rulers ordered the forced moves.", ok:true, why:"Right. Surpluses and imperial tools explain it; responsibility for forced moves must be named."},
       {t:"Lessons 1 and 2: it is about foragers; nothing more is needed.", why:"Foragers did not collect taxes or build road networks."},
-      {t:"Lesson 9 only: it is about scholarship.", why:"Nothing here is about scholarship."},
+      {t:"Lesson 10 only: it is about scholarship.", why:"Nothing here is about scholarship."},
       {t:"Lessons 4 and 5: the writer should simply say “villages were moved to new lands” without naming anyone, to stay neutral and fair.", why:"Passive voice hides the actor, which the unit avoids."}]},
     {id:"e2u10-cp06", lesson:"e2u10-l6", level:1, q:"A ruler adopts a new religion, and over the next two centuries most of the population gradually follows. Which way of spreading does this show?", options:[
       {t:"Migration", why:"No group moved; the ruler changed faith."},
@@ -1442,8 +2034,8 @@ ICA.addUnit({
     {id:"e2u10-cp08", lesson:"e2u10-l8", level:3, q:"A plague moved quickly from Central Asia to the Black Sea in the 1340s. Which two lessons together best explain why?", options:[
       {t:"Lessons 1 and 4: early humans and writing", why:"Neither explains fast movement across Eurasia in the 1340s."},
       {t:"Lessons 2 and 6: farming centers and religion", why:"These do not explain the routes the disease used."},
-      {t:"Lessons 8 and 10: Mongol rule kept routes busy, and plague traveled along them.", ok:true, why:"Right. Mongol-era trade, travel and armies helped carry the disease west."},
-      {t:"Lessons 11 and 12: Africa and the Americas", why:"The plague of the 1340s did not reach the Americas."}]},
+      {t:"Lessons 8 and 11: Mongol rule kept routes busy, and plague traveled along them.", ok:true, why:"Right. Mongol-era trade, travel and armies helped carry the disease west."},
+      {t:"Lessons 12 and 13: Africa and the Americas", why:"The plague of the 1340s did not reach the Americas."}]},
     {id:"e2u10-cp09", lesson:"e2u10-l9", level:1, q:"Which word came into English from the name of a scholar who worked in Baghdad?", options:[
       {t:"Algorithm", ok:true, why:"Right. It comes from al-Khwarizmi, through the Latin form Algoritmi."},
       {t:"Zero", why:"Zero came through Arabic *sifr*, but not from a scholar’s name."},
@@ -1454,18 +2046,233 @@ ICA.addUnit({
       {t:"As scapegoating, with responsibility on the council and the mob", ok:true, why:"Right. The unit names the authorities and townspeople who acted."},
       {t:"As a medical response, like quarantine", why:"Attacking people is not a health measure."},
       {t:"As something all Europeans did", why:"This blames a whole people; specific authorities and groups acted."}]},
-    {id:"e2u10-cp11", lesson:"e2u10-l11", level:3, q:"A museum label calls Cahokia “a primitive village before America was discovered.” Which revision follows Lessons 11 and 12 best?", options:[
+    {id:"e2u10-cp11", lesson:"e2u10-l11", level:3, q:"A museum label calls Cahokia “a primitive village before America was discovered.” Which revision follows Lessons 12 and 13 best?", options:[
       {t:"“Cahokia was a primitive tribe’s village.”", why:"Still uses ranking words."},
       {t:"“Cahokia was a European colony.”", why:"Cahokia was built by Indigenous Mississippian peoples, centuries before Europeans."},
       {t:"“Little is known, so it should not be described.”", why:"Archaeology tells a great deal about Cahokia."},
       {t:"“Cahokia, near today’s St. Louis, was the largest town north of Mexico, at its height about 1050–1150 CE.”", ok:true, why:"Right. It removes ranking words and uses evidence and dates."}]},
-    {id:"e2u10-cp12", lesson:"e2u10-l12", level:3, q:"A video claims: “Because of its geography, Eurasia was always going to dominate the world.” Using Lessons 2 and 12, what is the best critique?", options:[
+    {id:"e2u10-cp12", lesson:"e2u10-l12", level:3, q:"A video claims: “Because of its geography, Eurasia was always going to dominate the world.” Using Lessons 2 and 13, what is the best critique?", options:[
       {t:"Geography played no role at all in history.", why:"The unit shows that geography and crops mattered; the problem is treating them as deciding everything."},
       {t:"It treats geography as fate. Farming began in many places, and people’s choices, politics and luck also shaped what happened.", ok:true, why:"Right. Independent centers and human decisions undercut a geography-only story."},
       {t:"Eurasia had no domesticated plants.", why:"The Fertile Crescent and China were early centers."},
       {t:"The video is right, because Diamond proved it in 1997 and no historian has disagreed with him since then.", why:"Diamond’s argument is influential but strongly debated."}]}
   ],
   codex:[
+{
+ "id": "turkic-peoples-and-states",
+ "title": "Turkic peoples and states",
+ "aka": [
+  "Turkic world",
+  "Göktürks",
+  "Türk khaganate",
+  "Turkic languages"
+ ],
+ "tags": [
+  "history",
+  "Central Asia",
+  "languages"
+ ],
+ "summary": "Turkic-speaking states ruled from Mongolia to Anatolia from the 500s CE. Their languages form one family, but their speakers have many different ancestors.",
+ "levels": {
+  "starter": [
+   "**Turkic** is the name of a language family. Turkish, Azerbaijani, Uzbek, Kazakh, Kyrgyz, Uyghur, Tatar and Sakha all belong to it. More than 170 million people speak a Turkic language today.",
+   "The first large state to use the name *Türk* began in Mongolia in the 500s CE. Later states included the Uyghurs, Khazars, Karakhanids, Seljuks, Timurids and Ottomans. In the 730s, rulers in Mongolia put up stones with long texts in Turkic, the Orkhon inscriptions.",
+   "Turkic-speaking states usually ruled people of many languages and religions. In Central Asia, Turkic and Persian speakers often lived in the same cities.",
+   {
+    "key": "Turkic is a language family. A shared language does not mean one shared ancestry."
+   }
+  ],
+  "builder": [
+   {
+    "table": [
+     [
+      "State",
+      "Dates (approx.)",
+      "Religion of the rulers"
+     ],
+     [
+      "Türk khaganates",
+      "550s–745",
+      "Tengri, the sky god, and others"
+     ],
+     [
+      "Uyghur khaganate",
+      "744–840",
+      "Manichaeism from the 760s"
+     ],
+     [
+      "Khazar khaganate",
+      "600s–900s",
+      "Judaism, probably from the 800s"
+     ],
+     [
+      "Karakhanids",
+      "900s–early 1200s",
+      "Islam"
+     ],
+     [
+      "Seljuks",
+      "1000s–about 1300",
+      "Islam"
+     ]
+    ]
+   },
+   "**Literature.** *Kutadgu Bilig* (1069–1070) by Yusuf of Balasagun is a long poem of advice for a ruler. Mahmud al-Kashgari’s dictionary (1070s) explains Turkic words to readers of Arabic.",
+   "**Turkic and Persian.** Persian was the high literary language for many Turkic-speaking courts. The Persian speech of Bukhara and Samarkand took in Turkic features, and Uzbek took in Persian ones."
+  ],
+  "pro": [
+   "**Genetic evidence.** Yunusbayev and colleagues (*PLoS Genetics*, 2015) sampled 22 Turkic-speaking populations. Most share most of their ancestry with neighbors who speak other languages. Western groups also share an excess of long DNA segments with populations of southern Siberia and Mongolia. Their estimated mixing dates fall roughly in the 800s–1600s. The authors see this as support for “elite dominance”: language spread with limited replacement of people. They note that Mongol expansion may explain part of the signal.",
+   "**Reading the inscriptions.** The Kül Tegin text (732) is a royal message with a political aim. Chen Hao (2020) argues that one side of the stone was added later, about 740, in the voice of Bilge Khagan’s younger son. This is one scholar’s proposal.",
+   "**Khazar Judaism.** The sources are few, and some were shaped to support the ruling family. Ibn Rusta reports that the chief ruler and some leaders were Jewish, while others kept a religion like that of the Turks. The date and extent are debated."
+  ]
+ },
+ "related": [
+  "mongol-empire",
+  "premodern-trade-networks",
+  "timur-and-the-timurids"
+ ],
+ "read": [
+  {
+   "book": "owh1",
+   "where": "Chapter 13, section 13.2 “The Seljuk Migration and the Call from the East”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Yunusbayev et al., The Genetic Legacy of the Expansion of Turkic-Speaking Nomads across Eurasia, PLoS Genetics (2015)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4405460"
+  },
+  {
+   "t": "Encyclopaedia Iranica: Ilak-khanids",
+   "url": "https://iranicaonline.org/articles/ilak-khanids"
+  },
+  {
+   "t": "Chen Hao, On the Authorship of the Old Turkic Inscriptions, Journal of the Royal Asiatic Society 30(4) (2020)",
+   "url": "https://doi.org/10.1017/S1356186320000164"
+  },
+  {
+   "t": "Encyclopaedia Iranica: Khazars",
+   "url": "https://www.iranicaonline.org/articles/khazars/"
+  },
+  {
+   "t": "Smithsonian Institution, The Sogdians: Sogdian Language and Its Scripts",
+   "url": "https://sogdians.si.edu/sidebars/sogdian-language"
+  },
+  {
+   "t": "Encyclopaedia Iranica: Tajik ii. Tajik Persian",
+   "url": "https://www.iranicaonline.org/articles/tajik-ii-tajiki-persian/"
+  },
+  {
+   "t": "Hillenbrand, C., Marwānids, Encyclopaedia of Islam (1991)",
+   "url": "https://archive.org/details/marwanids-ei"
+  }
+ ],
+ "checked": "2026-12"
+},
+{
+ "id": "timur-and-the-timurids",
+ "title": "Timur and the Timurids",
+ "aka": [
+  "Tamerlane",
+  "Amir Temur",
+  "Timurid Empire"
+ ],
+ "tags": [
+  "history",
+  "Central Asia",
+  "memory"
+ ],
+ "summary": "Timur (died 1405) conquered from Central Asia to Delhi and Ankara and ordered massacres. He and his descendants also made Samarkand and Herat centers of art and science. His memory is still debated.",
+ "levels": {
+  "starter": [
+   "**Timur**, called Tamerlane in Europe, was a conqueror from today’s Uzbekistan. He died in 1405. He was not descended from Chinggis Khan, so he ruled in the name of a khan who was.",
+   "His armies killed very large numbers of people, for example in Isfahan (1387) and Delhi (1398). He sent artists and builders from conquered cities to Samarkand, his capital.",
+   "His descendants, the **Timurids**, ruled until the early 1500s. They paid for poetry, painting, buildings and astronomy.",
+   {
+    "key": "The massacres and the monuments are both part of the record. One does not cancel the other."
+   }
+  ],
+  "builder": [
+   {
+    "table": [
+     [
+      "Date",
+      "Event"
+     ],
+     [
+      "1387",
+      "Massacre at Isfahan after a revolt"
+     ],
+     [
+      "1391",
+      "Victory over Tokhtamish of the Golden Horde"
+     ],
+     [
+      "1398",
+      "Attack on Delhi"
+     ],
+     [
+      "1402",
+      "Victory over the Ottoman sultan Bayezid I near Ankara"
+     ],
+     [
+      "1405",
+      "Timur dies on the way to China"
+     ],
+     [
+      "1409",
+      "His son Shah Rukh comes out on top after a struggle over the lands"
+     ],
+     [
+      "1501",
+      "Shibani Khan’s Uzbeks take Samarkand"
+     ]
+    ]
+   },
+   "**Two languages.** Persian and Chaghatay Turkic were both written at Timurid courts. Ali-Shir Navai (1441–1501) wrote in both.",
+   "**Numbers.** Reports of deaths at Isfahan range from 70,000 to 200,000. Historians cannot confirm such figures."
+  ],
+  "pro": [
+   "**Legitimacy.** After the Mongol conquests, only a male-line descendant of Chinggis Khan could claim the title of khan. Timur kept Chinggisid khans on the throne, married a woman of that family and used the title “royal son-in-law”.",
+   "**Memory.** Azim Malikov (2018) studied public memory in Samarkand. In the 1960s, celebrations of the city stressed Navai, Jami and Ulugh Beg, and Moscow reacted sharply against research on Timur. After 1991 the state made Timur a central figure, with a large anniversary in 1996. Use this as a case of how governments choose heroes.",
+   "**Nation and dynasty.** The Uzbeks of about 1500 were the Timurids’ enemies. Today’s Uzbek nation includes descendants of many earlier groups, so modern national names do not fit medieval people neatly."
+  ]
+ },
+ "related": [
+  "turkic-peoples-and-states",
+  "mongol-empire",
+  "scholarship-islamic-world"
+ ],
+ "read": [
+  {
+   "book": "owh1",
+   "where": "Chapter 17, section 17.1 “The Ottomans and the Mongols”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "OpenStax, World History Volume 1, section 17.1 The Ottomans and the Mongols",
+   "url": "https://openstax.org/books/world-history-volume-1/pages/17-1-the-ottomans-and-the-mongols"
+  },
+  {
+   "t": "Malikov, A., The politics of memory in Samarkand in post-Soviet period (2018)",
+   "url": "https://ajol.info/index.php/ijma/article/view/170862/160281"
+  },
+  {
+   "t": "McChesney, R. D., Central Asia vi. In the 16th–18th Centuries, Encyclopaedia Iranica",
+   "url": "https://iranicaonline.org/articles/central-asia-vi"
+  },
+  {
+   "t": "Encyclopaedia Iranica: Isfahan (medieval period; siege of 1387)",
+   "url": "https://www.iranicaonline.org/?p=3928"
+  },
+  {
+   "t": "The Metropolitan Museum of Art, The Art of the Timurid Period (ca. 1370–1507)",
+   "url": "https://www.metmuseum.org/essays/the-art-of-the-timurid-period-ca-1370-1507"
+  }
+ ],
+ "checked": "2026-12"
+},
     {id:"early-human-journeys", title:"Early humans and their journeys", aka:["Homo sapiens origins","out of Africa","peopling of the world"], tags:["history","deep past"], summary:"Homo sapiens appears in Africa about 300,000 years ago and spread to every continent except Antarctica, meeting and mixing with other humans. Every date is a debated range.",
      levels:{
       starter:["Our species, *Homo sapiens*, first appears in Africa about **300,000 years ago**. The oldest fossils found so far come from Jebel Irhoud in Morocco. For most of our history, other kinds of human lived at the same time, such as Neanderthals in Europe and western Asia and Denisovans in Asia.","From Africa, people slowly spread across the world. They reached Australia by boat at least 45,000 to 50,000 years ago, the Americas at least about 21,000 years ago (a debated date), and the far Pacific islands only in the last thousand years.","On the way, our ancestors had children with Neanderthals and Denisovans. Many people today carry a little of their DNA.",{key:"Our species began in Africa and spread everywhere over tens of thousands of years. The exact dates keep changing as new evidence is found."}],
@@ -1538,6 +2345,30 @@ ICA.addUnit({
      sources:[{t:"UNESCO World Heritage: Qhapaq Ñan, Andean Road System", url:"https://whc.unesco.org/en/list/1459"},{t:"The Metropolitan Museum of Art: The Empires of the Western Sudan: Mali Empire", url:"https://www.metmuseum.org/essays/the-empires-of-the-western-sudan-mali-empire"}], checked:"2026-12"}
   ],
   terms:[
+{
+ "id": "orkhon-inscriptions",
+ "term": "Orkhon inscriptions",
+ "def": "Stone monuments from the 730s in the Orkhon Valley of Mongolia, with long texts in Turkic in the name of the Türk rulers.",
+ "codex": "turkic-peoples-and-states"
+},
+{
+ "id": "turkic-languages",
+ "term": "Turkic languages",
+ "def": "A family of related languages spoken from Türkiye to northeastern Siberia. Turkish, Uzbek, Kazakh and Sakha are examples.",
+ "codex": "turkic-peoples-and-states"
+},
+{
+ "id": "khagan",
+ "term": "Khagan",
+ "def": "The highest title for a ruler among Turkic and other steppe peoples. His state is called a khaganate.",
+ "codex": "turkic-peoples-and-states"
+},
+{
+ "id": "chaghatay",
+ "term": "Chaghatay",
+ "def": "The Turkic literary language of Central Asia from about the 1400s, used by the poet Navai. Modern Uzbek developed from it.",
+ "codex": "timur-and-the-timurids"
+},
     {id:"hominin", term:"Hominin", def:"A human or a close human relative, after our line split from the line of chimpanzees. Neanderthals and *Homo erectus* are hominins.", codex:"early-human-journeys"},
     {id:"homo-sapiens", term:"Homo sapiens", def:"Our own species. It first appears in Africa about 300,000 years ago and is now the only living kind of human.", codex:"early-human-journeys"},
     {id:"paleolithic", term:"Paleolithic", def:"The Old Stone Age: the very long period when all people lived by foraging and made tools of stone, bone and wood, before farming.", codex:"early-human-journeys"},
@@ -1582,6 +2413,156 @@ ICA.addUnit({
     {id:"tawantinsuyu", term:"Tawantinsuyu", def:"The Inca name for their state, meaning “the four parts together”. From the 1400s it stretched along the Andes from today’s Ecuador to Chile.", codex:"americas-and-africa-before-1500"}
   ],
   bank:[
+{
+ "id": "e2u10-q73",
+ "lesson": "e2u10-l13",
+ "level": 1,
+ "q": "What are the Orkhon inscriptions?",
+ "options": [
+  {
+   "t": "Letters from Sogdian merchants to their families",
+   "why": "Those were paper letters found near Dunhuang (Lesson 7)."
+  },
+  {
+   "t": "A dictionary of Turkic words explained in Arabic",
+   "why": "That is Mahmud al-Kashgari’s book, from the 1070s."
+  },
+  {
+   "t": "Laws that Chinggis Khan had carved in stone",
+   "why": "The stones are almost 500 years older than Chinggis Khan’s empire."
+  },
+  {
+   "t": "Stones with Turkic texts from the 730s",
+   "ok": true,
+   "why": "Correct. They speak in the name of the Türk rulers in Mongolia."
+  }
+ ]
+},
+{
+ "id": "e2u10-q74",
+ "lesson": "e2u10-l13",
+ "level": 1,
+ "q": "Which state’s rulers adopted Judaism?",
+ "options": [
+  {
+   "t": "The Khazar khaganate",
+   "ok": true,
+   "why": "Correct. How widely the religion spread among ordinary Khazars is debated."
+  },
+  {
+   "t": "The Uyghur khaganate",
+   "why": "Its rulers adopted Manichaeism."
+  },
+  {
+   "t": "The Karakhanid state",
+   "why": "Its rulers became Muslim in the 900s."
+  },
+  {
+   "t": "The Seljuk sultanate",
+   "why": "The Seljuks were Muslim."
+  }
+ ]
+},
+{
+ "id": "e2u10-q75",
+ "lesson": "e2u10-l13",
+ "level": 2,
+ "q": "Hana reads: “Kazakh and Turkish are related, so Kazakhs and Turks must have the same ancestors.” What is the best reply?",
+ "options": [
+  {
+   "t": "Correct, because a language can only pass from parents to children.",
+   "why": "People also learn languages from rulers, neighbors and marriage partners."
+  },
+  {
+   "t": "Wrong, because Kazakh and Turkish are not related.",
+   "why": "Both are Turkic languages."
+  },
+  {
+   "t": "Not proven, because a language can spread to people with other ancestors.",
+   "ok": true,
+   "why": "Correct. Most Turkic-speaking groups share most of their ancestry with their neighbors."
+  },
+  {
+   "t": "Nobody can know, because DNA has never been studied in these populations.",
+   "why": "It has. A 2015 study compared 22 Turkic-speaking populations."
+  }
+ ]
+},
+{
+ "id": "e2u10-q76",
+ "lesson": "e2u10-l13",
+ "level": 2,
+ "q": "Why did Timur rule in the name of a khan from another family?",
+ "options": [
+  {
+   "t": "He was too young to rule when he took power.",
+   "why": "He was an adult commander. The reason was descent, not age."
+  },
+  {
+   "t": "He was not a descendant of Chinggis Khan.",
+   "ok": true,
+   "why": "Correct. Only Chinggis Khan’s descendants could claim the title of khan."
+  },
+  {
+   "t": "The Ottoman sultan had ordered him to do so.",
+   "why": "The Ottomans had no power over him. He defeated them in 1402."
+  },
+  {
+   "t": "He wanted to hide his part in the massacres.",
+   "why": "His role was no secret. The reason was the prestige of Chinggis Khan’s family."
+  }
+ ]
+},
+{
+ "id": "e2u10-q77",
+ "lesson": "e2u10-l13",
+ "level": 3,
+ "q": "Which piece of evidence best supports the claim that Turkic and Persian speakers in Central Asia shared one cultural world?",
+ "options": [
+  {
+   "t": "Timur’s army defeated the Ottomans near Ankara in 1402.",
+   "why": "This is about war between two states ruled by Turkic speakers."
+  },
+  {
+   "t": "The Uyghurs received silk from the Tang dynasty in return for military help.",
+   "why": "This shows a link between the steppe and China."
+  },
+  {
+   "t": "The Chinese and Turkic texts on Kül Tegin’s stone are different.",
+   "why": "This shows two courts with different stories, and neither text is Persian."
+  },
+  {
+   "t": "Navai wrote in both languages, and each language borrowed words from the other.",
+   "ok": true,
+   "why": "Correct. Bilingual writers and borrowed words show long, close contact."
+  }
+ ]
+},
+{
+ "id": "e2u10-q78",
+ "lesson": "e2u10-l13",
+ "level": 3,
+ "q": "A museum label says: “Timur, the great builder of Samarkand, died in 1405.” The facts are true. What is the main problem?",
+ "options": [
+  {
+   "t": "It leaves out the massacres he ordered in cities such as Isfahan.",
+   "ok": true,
+   "why": "Correct. A true sentence can still mislead when it leaves out half the record."
+  },
+  {
+   "t": "It should say that he was a khan and a descendant of Chinggis Khan.",
+   "why": "He was neither. That would add a mistake."
+  },
+  {
+   "t": "It should not mention buildings, because they are not important in history.",
+   "why": "The buildings are part of the record. The problem is what is missing."
+  },
+  {
+   "t": "It should give one exact number for the people he killed.",
+   "why": "No exact number is known. Medieval figures cannot be checked."
+  }
+ ]
+},
 
     {id:"e2u10-q01", lesson:"e2u10-l1", level:1, q:"What is a **hominin**?", options:[
       {t:"A human or close human relative after our line split from chimpanzees", ok:true, why:"Correct. The word covers our species and extinct relatives such as Neanderthals and *Homo erectus*."},

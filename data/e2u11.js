@@ -1,7 +1,7 @@
-/* Social Science Primers · History · Unit 11 (e2u11) · The modern world: revolutions, industry and global trade (Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · History · Unit 11 (e2u11) · The modern world: revolutions, industry and global trade (Dec 2026: 14 lessons, one idea each) */
 ICA.addUnit({
   id:"e2u11", track:"e2", n:11, title:"The modern world: revolutions, industry and global trade", icon:"⚙️",
-  blurb:"Twelve lessons on how the world became connected between about 1400 and 1914. Follow the voyages that linked the oceans, the Columbian Exchange and its terrible death toll, and the great empires of the time. Learn the scale and human cost of the Atlantic slave trade. See how enslaved people resisted and how slavery ended. Then meet new ideas in science and politics, the age of revolutions, and the factories of the Industrial Revolution. Last come nationalism, the new empires and the first globalization.",
+  blurb:"Fourteen lessons on how the world became connected between about 1400 and 1914. Follow the voyages that linked the oceans, the Renaissance and Reformation, the Columbian Exchange and its terrible death toll, and the great empires of the time. See how the peoples of Eastern Europe and the Balkans lived between empires. Learn the scale and human cost of the Atlantic slave trade. See how enslaved people resisted and how slavery ended. Then meet new ideas in science and politics, the age of revolutions, and the factories of the Industrial Revolution. Last come nationalism, the new empires and the first globalization.",
   goals:[
     "Describe the voyages that connected the world after 1400 and the Columbian Exchange. Give the population collapse in the Americas as a range with its sources, and name who was responsible",
     "Compare the main empires of the period in Asia, the Middle East, Africa and the Americas. Explain how American silver linked them",
@@ -35,10 +35,10 @@ ICA.addUnit({
       {lead:"In 1400, no one could sail around the world. By 1600, ships did it, and goods from every continent met in a few busy ports."},
       "Unit 10 of the Social Science Primers showed how farming, cities, empires and trade routes grew over thousands of years. This unit, Unit 11, follows the next five centuries, from about 1400 to 1914. In those years the world’s regions became tightly connected for the first time. People, plants, diseases, silver and ideas crossed oceans. Huge empires rose. Millions of Africans were enslaved and shipped across the Atlantic. Revolutions spread new ideas about rights. Factories and steam engines changed how people worked. By 1914, a few powers ruled much of the world.",
       "Historians often call the years from about 1450 to 1750 the [[early-modern-period|early modern period]]. The name comes from European history, and like every [[periodization|period label]] (Unit 9), it is only a convenience. The dates are not fixed, and the label fits some regions better than others. After about 1750, many historians speak of the **modern** period.",
-      {table:[["Lessons","Topic"],["1–3","Voyages, the Columbian Exchange and early modern empires"],["4–5","The Atlantic slave trade, resistance and abolition"],["6–7","New ideas and the age of revolutions"],["8–9","The Industrial Revolution and the movements it produced"],["10–12","Nationalism, the new imperialism and the first globalization"]]},
+      {table:[["Lessons","Topic"],["1–4","Voyages, the Renaissance and Reformation, the Columbian Exchange and early modern empires"],["5","Eastern Europe and the Balkans"],["6–7","The Atlantic slave trade, resistance and abolition"],["8–9","New ideas and the age of revolutions"],["10–11","The Industrial Revolution and the movements it produced"],["12–14","Nationalism, the new imperialism and the first globalization"]]},
       "Unit 12 then covers the 20th century. As in Unit 9, keep asking three questions about every account you read: who made it, what evidence it uses, and whose voices are missing.",
       {h:"Your turn 1"},
-      "Write one sentence in your notes: what do you think connected the world more, ships or ideas? Keep the sentence. You will come back to it in lesson 12."
+      "Write one sentence in your notes: what do you think connected the world more, ships or ideas? Keep the sentence. You will come back to it in lesson 14."
     ]},
     {h:"The Indian Ocean: a busy world before 1500", body:[
       "Long before European ships arrived, the Indian Ocean was the busiest sea trading area on Earth. Merchants from Gujarat in India, from Arabia and Persia, from the Swahili cities of East Africa, from China and from the Malay world all traded there. Together with the overland [[silk-roads|Silk Roads]] (Unit 10), these sea routes had linked Asia, Africa and Europe for centuries.",
@@ -52,7 +52,7 @@ ICA.addUnit({
       "The voyages were not mainly about conquest or settlement. Their aim was to show the power and wealth of the Ming and to draw rulers into China’s **tribute system**. In that system, foreign rulers sent gifts to the emperor and received gifts and trade rights in return. The fleets did use force at times, for example in a conflict in Sri Lanka. Historians disagree about how much force mattered. Geoff Wade argues that the fleets used force to control ports and sea routes, a kind of early “maritime colonialism”, and he points to battles in Sumatra and Sri Lanka. Other historians stress diplomacy, gifts and tribute, the purposes that the Ming records themselves give.",
       "The giraffes from East Africa (see the start of this lesson) arrived within this system. Foreign rulers sent rare gifts, and the court treated them as signs of the emperor’s good rule.",
       "After Zheng He died, the court stopped the voyages. Officials argued about their cost, and the empire faced threats on its northern land border. Historians debate how much this mattered. Private Chinese trade with Southeast Asia continued, often against the law, and the Ming reopened legal foreign trade in 1567.",
-      {ex:"A textbook says: “After 1433, China closed itself to the world.”\n\n1. Check the claim against the evidence. The state voyages ended, but Chinese merchants kept sailing to Southeast Asia.\n2. Check later events. The Ming legalized private overseas trade in 1567, and Chinese demand for silver later drew in goods from across the world (lesson 3).\n3. A fairer sentence: “After 1433, the Ming government stopped its great state voyages, but private trade continued.”\n\nCommon mistake: treating one government decision as the behavior of a whole country.", label:"Example: checking a big claim"}
+      {ex:"A textbook says: “After 1433, China closed itself to the world.”\n\n1. Check the claim against the evidence. The state voyages ended, but Chinese merchants kept sailing to Southeast Asia.\n2. Check later events. The Ming legalized private overseas trade in 1567, and Chinese demand for silver later drew in goods from across the world (lesson 4).\n3. A fairer sentence: “After 1433, the Ming government stopped its great state voyages, but private trade continued.”\n\nCommon mistake: treating one government decision as the behavior of a whole country.", label:"Example: checking a big claim"}
     ]},
     {h:"Portugal and Spain sail into the Atlantic", body:[
       "At the other end of Eurasia, two small kingdoms on the Iberian Peninsula began to send ships south and west. Their rulers wanted direct access to the spices and gold that reached Europe only through Muslim and Venetian middlemen. They also wanted to spread Christianity and to win advantage over their rivals.",
@@ -77,7 +77,7 @@ ICA.addUnit({
       "**Answer to Your turn 2.** Wealth appears most often: spices, gold and trade without middlemen. Religion (spreading Christianity) and power (rivalry with other kingdoms) also appear. Historians usually say all three worked together.",
       "Older textbooks said that Columbus “discovered America”. Most historians now avoid this phrase. Millions of people already lived in the Americas, in towns, cities and farming villages. Their ancestors had arrived many thousands of years earlier. Norse sailors had also reached North America around the year 1000.",
       "So historians prefer words such as **contact**, **encounter** or **arrival**. These words describe a meeting between peoples, not a finding of empty land. The word choice is about more than politeness. “Discovery” puts one group at the center of the story and treats everyone else as scenery. This habit has a name: [[eurocentrism]].",
-      "Contact also had a cost that the old word hides. Columbus and the Spanish crown claimed the Taíno people’s land. From 1495, Columbus sent captured Taíno people to Spain to be sold, and Spanish settlers forced Taíno people to work in mines and on farms. Lesson 2 describes what followed.",
+      "Contact also had a cost that the old word hides. Columbus and the Spanish crown claimed the Taíno people’s land. From 1495, Columbus sent captured Taíno people to Spain to be sold, and Spanish settlers forced Taíno people to work in mines and on farms. Lesson 3 describes what followed.",
       {ex:"Original: “In 1498 Vasco da Gama discovered the sea route to India.”\n\n1. Ask who already knew the route. Arab, Gujarati and Swahili sailors had used it for centuries.\n2. Ask what was new. It was new for Portuguese ships to sail from Europe around Africa to India.\n3. Rewrite: “In 1498 Vasco da Gama became the first European known to sail from Europe to India around Africa. A local pilot guided his ships across the Indian Ocean.”\n\nCommon mistake: replacing “discovered” with another word that still erases local knowledge, such as “opened up”.", label:"Example: rewriting a biased sentence"},
       {tip:"When you read about this period, notice whose names appear. Lapulapu, the Taíno and the pilot who guided da Gama are part of the same events as Magellan, Columbus and da Gama."}
     ]},
@@ -130,7 +130,7 @@ ICA.addUnit({
       {t:"Because Columbus did not reach any land in the Americas", why:"He did reach the Caribbean islands, and later the coasts of Central and South America."},
       {t:"Because millions of people already lived there", ok:true, why:"Right. “Contact” or “encounter” describes a meeting of peoples, not the finding of empty land."},
       {t:"Because the word is too hard for students", why:"The issue is accuracy, not difficulty. The word gives a false picture of the event."},
-      {t:"Because historians think the voyages had no lasting effects on the Americas, Europe or anywhere else", why:"The voyages had huge effects, as lesson 2 shows. The problem is the word, not the importance of the event."}
+      {t:"Because historians think the voyages had no lasting effects on the Americas, Europe or anywhere else", why:"The voyages had huge effects, as lesson 3 shows. The problem is the word, not the importance of the event."}
     ]},
     {id:"e2u11-l1-x6", after:7, type:"explain", q:"A friend says: “Before Columbus and da Gama, the world’s oceans were empty and unknown.” Explain, using two examples from this lesson, why this is not accurate.", size:"3–4 sentences", model:"The oceans were not empty. The Indian Ocean already had busy trade between India, Arabia, East Africa, Southeast Asia and China, run by Asian and African merchants who used the monsoon winds. Zheng He’s Ming fleets crossed it with hundreds of ships between 1405 and 1433, decades before da Gama. Da Gama even needed a local pilot to cross it. What was new after 1492 was that the Atlantic and the Americas became linked to these older networks.", points:["Mentions Indian Ocean trade run by Asian and African merchants","Uses Zheng He’s voyages as evidence","Notes local knowledge, such as da Gama’s pilot","Says what was actually new (linking the Atlantic and the Americas)"]}
    ],
@@ -157,6 +157,605 @@ ICA.addUnit({
    sources:[{t:"Church, S. K. (2004), The Giraffe of Bengal: A Medieval Encounter in Ming China, The Medieval History Journal 7(1): 1–37", url:"https://doi.org/10.1177/097194580400700101"},{t:"Wade, G., trans. (2005), Southeast Asia in the Ming Shi-lu, NUS Press: Yongle year 12, month 9, day 7 (September 20, 1414)", url:"https://epress.nus.edu.sg/msl/reign/yong-le/year-12-month-9-day-7"},{t:"Wade, G. (2005), The Zheng He Voyages: A Reassessment, Journal of the Malaysian Branch of the Royal Asiatic Society 78(1): 37–58 (working-paper version, Asia Research Institute, NUS)", url:"https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps04_031.pdf"},{t:"Sen, T. (2016), The Impact of Zheng He’s Expeditions on Indian Ocean Interactions, Bulletin of SOAS 79(3): 609–636", url:"https://doi.org/10.1017/S0041977X16001038"},{t:"Beaujard, P. (2019), The Portuguese in the Indian Ocean, in The Worlds of the Indian Ocean: A Global History, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108341219.024"},{t:"Dickason, O. P. (1992), review of J. B. Russell, Inventing the Flat Earth: Columbus and Modern Historians (Praeger, 1991), Canadian Historical Review 73(4): 610–611", url:"https://muse.jhu.edu/article/574366/summary"},{t:"Monmonier, M. (2004), Rhumb Lines and Map Wars: A Social History of the Mercator Projection, University of Chicago Press", url:"https://www.press.uchicago.edu/ucp/books/book/chicago/R/bo3634012.html"},{t:"OpenStax (2022), World History Volume 2, 5.2 Crossing the Atlantic", url:"https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic"}]
   },
   /* ===================== LESSON 2 · The Columbian Exchange ===================== */
+  /* ---------- new Dec 2026 ---------- */
+{
+ "id": "e2u11-l13",
+ "title": "Renaissance and Reformation: new art, old texts and a divided church",
+ "minutes": 80,
+ "hook": {
+  "q": "In 1523 a university in Bavaria arrested a young scholar for Lutheran ideas. A printed letter in his defense went through 14 editions. Who wrote it?",
+  "options": [
+   "A German prince",
+   "A Dominican friar",
+   "A noblewoman",
+   "A Swiss merchant"
+  ],
+  "answer": 2,
+  "reveal": "**A noblewoman, Argula von Grumbach.** She challenged the professors of Ingolstadt to debate the Bible with her. They never answered her arguments. The biographer Peter Matheson calls her the first Protestant woman writer. This lesson looks at two great movements in Europe, the Renaissance and the Reformation, and at the wider world around them."
+ },
+ "goals": [
+  "Explain what humanists wanted, and how printing helped new ideas to spread",
+  "Describe links between Renaissance Italy, Byzantium and the Islamic world, and compare Europe with other centers of art at the time",
+  "Compare Catholic and Protestant beliefs fairly, and explain how the Catholic Church reformed itself",
+  "Describe the cost of the religious wars, and explain what early toleration laws allowed and what they did not"
+ ],
+ "learn": [
+  {
+   "h": "A Venetian painter at the sultan’s court",
+   "body": [
+    {
+     "lead": "In 1479, Sultan Mehmed II asked the government of Venice for a painter who could make portraits. Venice sent its most famous one, Gentile Bellini."
+    },
+    "Mehmed had conquered Constantinople in 1453 and made it his capital. He was very interested in European portraits. Venice said yes, because it wanted trade and peace with the Ottoman Empire.",
+    "Bellini stayed for about a year and a half. A portrait of the sultan, dated 1480, still survives. Mehmed looks to one side under a stone arch. Three golden crowns on each side probably stand for lands that he ruled. After Mehmed’s death, his son seems to have sold the picture in the bazaar.",
+    "The painting now belongs to the National Gallery in London. It is damaged, and parts were repainted in the 1800s. So read it with care, as Unit 9 taught.",
+    "It also asks a question. If a masterpiece of the Italian Renaissance was painted in Istanbul for a Muslim ruler, whose Renaissance was it?"
+   ]
+  },
+  {
+   "h": "Old texts, new ideas",
+   "body": [
+    {
+     "lead": "“Renaissance” means rebirth. It is the usual name for a movement in art and learning that began in Italy in the 1300s and spread across Europe until about 1600."
+    },
+    "Italy was divided into rich city-states, such as Florence and Venice. Merchants, rulers and popes paid artists and scholars, partly to show their own power. Money from trade and banking made this possible.",
+    "Scholars called humanists searched for old Greek and Roman books. **[[renaissance-humanism|Humanism]]** taught that people could live better by studying the philosophy, history and literature of the ancient world. Most humanists were devout Christians. In northern Europe, Desiderius Erasmus used the same methods to study early Christian texts. He wanted a simpler and more sincere faith.",
+    "Painters studied bodies, light and space. They learned to use mathematics to make a flat surface look deep.",
+    "From the 1450s, printing with metal type carried texts and pictures much further. Unit 9, Lesson 8, told the longer story of printing, which began in East Asia."
+   ]
+  },
+  {
+   "h": "A connected world, and other centers",
+   "body": [
+    "Europe’s scholars did not work alone. Some of their Greek books came through Arabic translations and Muslim Spain, with new ideas added on the way (Unit 10, Lesson 10). Christian universities read the philosopher Ibn Rushd of Córdoba. Greek scholars from Byzantium taught in Italy and brought manuscripts. How much this mattered is debated (Unit 9, Lesson 7).",
+    "Art and learning were flowering in other places too.",
+    {
+     "table": [
+      [
+       "Place",
+       "When",
+       "What was made there"
+      ],
+      [
+       "Samarkand and Herat, under the Timurids",
+       "About 1370–1507",
+       "Tiled buildings, books and painting. In Herat, the poet Alisher Navoi wrote in Chagatai, a Turkic language, and not only in Persian."
+      ],
+      [
+       "Istanbul, under the Ottomans",
+       "1500s",
+       "The architect Mimar Sinan, of Armenian origin, designed more than 300 buildings, bridges and other works."
+      ],
+      [
+       "Korea, under King Sejong",
+       "1418–1450",
+       "Rain gauges, water clocks and hangul, an alphabet for ordinary people, introduced in 1446"
+      ],
+      [
+       "China, under the Ming",
+       "1368–1644",
+       "Fine porcelain from Jingdezhen, painting and a large market in printed books"
+      ]
+     ]
+    },
+    "These centers had costs as well. Timur brought skilled workers to Samarkand from the lands he had conquered.",
+    {
+     "key": "The Italian Renaissance was one important center in a connected world. It was not the only one, and it did not grow alone."
+    }
+   ]
+  },
+  {
+   "h": "1517: an argument about forgiveness",
+   "body": [
+    {
+     "lead": "In 1517, a friar was selling indulgences near Wittenberg, in Germany. A monk and professor there, Martin Luther, was angry."
+    },
+    "An **[[indulgence]]** was a way to reduce the time that a soul would suffer after death before reaching heaven. The Church taught that good acts could earn one, and money given to the Church counted as a good act. Luther feared that people would trust a payment more than God’s mercy. He wrote 95 short arguments, the Ninety-five Theses, and sent them to the archbishop. The famous story says that he also nailed them to a church door. Some historians doubt it.",
+    "Luther hoped to reform the Church, not to split it. But printers spread his words quickly, and neither side gave way. In 1521 the pope excommunicated him, which means that he was put out of the Church. This was the start of the **[[reformation|Reformation]]**.",
+    "Other reformers went further, or in other directions. John Calvin led change in Geneva, and his ideas reached France, Scotland, the Netherlands and Hungary. In 1534 King Henry VIII cut the English church off from Rome, mainly because the pope would not end his marriage."
+   ]
+  },
+  {
+   "h": "A divided church",
+   "body": [
+    {
+     "fig": "<svg viewBox=\"0 0 340 412\"><rect class=\"d-gold\" x=\"60\" y=\"12\" width=\"220\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"33\" text-anchor=\"middle\">Western church in 1500,</text><text x=\"170\" y=\"51\" text-anchor=\"middle\">led by the pope</text><path class=\"d-ink\" d=\"M170 62 L170 76 L24 76 L24 325 M24 107 L44 107 M24 163 L44 163 M24 219 L44 219 M24 275 L44 275 M24 325 L44 325\" stroke-width=\"2\" fill=\"none\"/><rect class=\"d-sage\" x=\"44\" y=\"86\" width=\"284\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"56\" y=\"104\">Catholic Church</text><text class=\"s\" x=\"56\" y=\"121\">Reformed itself from 1545</text><rect class=\"d-soft\" x=\"44\" y=\"142\" width=\"284\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"56\" y=\"160\">Lutheran churches, from 1517</text><text class=\"s\" x=\"56\" y=\"177\">Northern Germany, Scandinavia</text><rect class=\"d-soft\" x=\"44\" y=\"198\" width=\"284\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"56\" y=\"216\">Reformed (Calvinist) churches</text><text class=\"s\" x=\"56\" y=\"233\">Switzerland, Scotland, Netherlands</text><rect class=\"d-soft\" x=\"44\" y=\"254\" width=\"284\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"56\" y=\"272\">Anabaptists, from the 1520s</text><text class=\"s\" x=\"56\" y=\"289\">Small groups; adult baptism</text><rect class=\"d-soft\" x=\"44\" y=\"304\" width=\"284\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"56\" y=\"322\">Church of England, from 1534</text><text class=\"s\" x=\"56\" y=\"339\">The monarch became its head</text><rect class=\"d-panel\" x=\"12\" y=\"362\" width=\"316\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"380\" text-anchor=\"middle\">The Orthodox churches of the east had</text><text class=\"s\" x=\"170\" y=\"396\" text-anchor=\"middle\">separated from Rome centuries before.</text></svg>",
+     "alt": "A tree diagram. At the top is the western church in 1500, led by the pope. Five branches come from it. They are the Catholic Church, which reformed itself from 1545; Lutheran churches from 1517, in northern Germany and Scandinavia; Reformed or Calvinist churches in Switzerland, Scotland and the Netherlands; Anabaptists from the 1520s, small groups who baptized adults; and the Church of England from 1534, with the monarch as its head. A note says that the Orthodox churches of the east had separated from Rome centuries before.",
+     "cap": "One western church became several. Each saw itself as faithful to true Christianity."
+    },
+    "Believers on every side were serious about the same question: how can a person be saved?",
+    {
+     "table": [
+      [
+       "Question",
+       "Catholic teaching (Council of Trent)",
+       "Luther’s teaching"
+      ],
+      [
+       "How is a person saved?",
+       "By God’s grace, through faith together with good works",
+       "By God’s grace, through faith alone"
+      ],
+      [
+       "Where is true teaching found?",
+       "In the Bible and in the tradition of the Church",
+       "In the Bible alone"
+      ],
+      [
+       "Who may marry?",
+       "Priests, monks and nuns do not marry",
+       "Ministers may marry. Luther, once a monk, married Katharina von Bora, once a nun."
+      ]
+     ]
+    },
+    "The Catholic Church also changed from within. Many Catholics had wanted reform before Luther. At the **[[council-of-trent|Council of Trent]]**, which opened in 1545, bishops made their teaching clear and attacked abuses. They banned the sale of indulgences, limited each bishop to one area, and improved the training of priests. New orders grew fast. The Jesuits opened schools for boys, and the Ursuline nuns taught girls. Historians call all this the **[[catholic-reformation|Catholic Reformation]]**, or the Counter-Reformation."
+   ]
+  },
+  {
+   "h": "Women and ordinary people",
+   "body": [
+    "Print gave Argula von Grumbach a public voice in 1523. It did not protect her. The authorities punished her husband and told him to keep her quiet. Opponents said that she was neglecting her family.",
+    "For other women, the results were mixed. Protestants praised marriage and wanted girls to read the Bible. But they closed convents, where some women had been able to study and lead. In Catholic lands, orders such as the Ursulines gave women new work as teachers.",
+    "Most ordinary people had little choice. After the Peace of Augsburg in 1555, each prince in the Holy Roman Empire chose between Catholic and Lutheran worship, and his people had to follow or move away. In 1524–1525, many German peasants had risen against their lords, and some used the new religious ideas to demand fair treatment. The lords’ armies crushed them and killed tens of thousands. Luther first asked both sides for peace, but then supported the lords."
+   ]
+  },
+  {
+   "h": "Wars of religion and their cost",
+   "body": [
+    {
+     "lead": "For over a hundred years, rulers fought wars in which religion, power and land were mixed together."
+    },
+    {
+     "table": [
+      [
+       "Where and when",
+       "What happened"
+      ],
+      [
+       "England, 1550s and later",
+       "Mary I, a Catholic, had hundreds of Protestants executed. Later, Protestant Elizabeth I persecuted Catholics whom she saw as a danger."
+      ],
+      [
+       "France, 1562–1598",
+       "Catholics and French Calvinists, called Huguenots, fought eight civil wars. In the St. Bartholomew’s Day massacre of 1572, Catholics killed thousands of Huguenots."
+      ],
+      [
+       "The Netherlands, 1568–1609",
+       "Calvinist rebels fought the armies of the Catholic king of Spain."
+      ],
+      [
+       "Holy Roman Empire, 1618–1648",
+       "In the Thirty Years’ War, at least 5 million people died: about a fifth of the population."
+      ]
+     ]
+    },
+    "The historian Peter Wilson argues that the Thirty Years’ War was not mainly about religion. In this view, it was a struggle over power inside the Empire. Alliances crossed religious lines: Catholic France fought on the Protestant side.",
+    "Both Catholic and Protestant rulers also attacked smaller groups, such as the Anabaptists. Many Anabaptists refused to fight in any army."
+   ]
+  },
+  {
+   "h": "Early steps toward toleration",
+   "body": [
+    {
+     "lead": "Some states tried another way. They wrote rules that let different churches exist side by side."
+    },
+    {
+     "table": [
+      [
+       "Law",
+       "What it allowed",
+       "Limits"
+      ],
+      [
+       "[[edict-of-torda|Edict of Torda]], Transylvania, 1568",
+       "Preachers could explain the Gospel in their own way. A community could keep the preacher it liked.",
+       "It did not cover Orthodox Romanians, who were told to follow a Protestant bishop."
+      ],
+      [
+       "[[warsaw-confederation|Warsaw Confederation]], Poland-Lithuania, 1573",
+       "Nobles of different churches promised to keep the peace with each other. From 1576, new kings swore to respect it.",
+       "It mainly protected nobles."
+      ],
+      [
+       "Edict of Nantes, France, 1598",
+       "Huguenots could worship.",
+       "Catholicism stayed the official religion. A later king cancelled the law in 1685."
+      ],
+      [
+       "Peace of Westphalia, 1648",
+       "Calvinism was accepted beside the Catholic and Lutheran churches. Princes could no longer choose their people’s faith.",
+       "Only these three churches were included."
+      ]
+     ]
+    },
+    "Muslim rulers had their own systems. Spain expelled its Jews in 1492 and, from 1609, people whose families had once been Muslim. Some of the Jews settled in the Ottoman Empire. Non-Muslims there could keep their religion, but they did not have equal status.",
+    {
+     "ex": "Many websites say: “In 1568 the Edict of Torda gave equal rights to four religions.”\n\n1. **Check the text.** The historian Mihály Balázs read the law. It protects preachers and communities, but it does not list any churches.\n2. **Look for the list.** Balázs finds it first in a law of 1595, 27 years later. That law names the Catholic, Lutheran, Calvinist and “Arian” (Unitarian) churches.\n3. **Ask who is missing.** Orthodox Romanians, a large group, are not on the list.\n\nA fairer sentence: “In 1568 Transylvania protected free preaching, and by 1595 it recognized four churches.”\n\n**Common mistake:** reading a later law back into an earlier one.",
+     "label": "Example: checking a famous claim"
+    },
+    "**[[religious-toleration|Toleration]]** in this period usually meant accepting a group in order to keep the peace. It did not mean equal rights for everyone. Still, a state could survive with more than one church."
+   ]
+  },
+  {
+   "h": "Is “Renaissance” a fair label?",
+   "body": [
+    "Italian humanists used the idea of rebirth to praise themselves. The Swiss historian Jacob Burckhardt made the label famous in the 1800s. Since then, historians have argued about it.",
+    {
+     "table": [
+      [
+       "Reasons to be careful with it",
+       "Reasons to keep it"
+      ],
+      [
+       "It suggests that Europe was “dead” before, which is not true.",
+       "People at the time really did feel that they were bringing the ancient world back."
+      ],
+      [
+       "It fits rich, educated men best. In the 1970s Joan Kelly asked: did women have a Renaissance? Kelly’s answer was no. Many scholars now say “a limited yes”.",
+       "It helps us to see the links between art, books and politics in one period."
+      ],
+      [
+       "It can make Europe look like the only place with new ideas.",
+       "It is used for other places too, such as the “Timurid Renaissance”."
+      ]
+     ]
+    },
+    "Some historians prefer the wider term [[early-modern-period|early modern]]. You can use “Renaissance”, as long as you say where, when and for whom."
+   ]
+  },
+  {
+   "h": "Where you’ll see this",
+   "body": [
+    {
+     "table": [
+      [
+       "Where",
+       "What to look for"
+      ],
+      [
+       "Museum websites",
+       "Many museums show Renaissance and Timurid works online for free. Read the notes on who paid for each work."
+      ],
+      [
+       "Fonts on your phone",
+       "Italic letters and many book fonts go back to printers in Renaissance Italy."
+      ],
+      [
+       "Viral posts",
+       "Cheap pamphlets, with short texts and rude pictures, spread the Reformation’s arguments. Social media raises similar questions about truth and speed."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "body": [
+    {
+     "table": [
+      [
+       "Misconception",
+       "Closer to the truth"
+      ],
+      [
+       "The Renaissance was Europe waking up by itself.",
+       "It built on Greek, Roman, Arabic and Byzantine learning, and other regions had great centers too."
+      ],
+      [
+       "Humanists were against religion.",
+       "Most were devout Christians who wanted to improve themselves and the Church."
+      ],
+      [
+       "Luther planned to start a new church.",
+       "He first wanted to reform the Catholic Church from inside."
+      ],
+      [
+       "Only Protestants wanted reform.",
+       "Many Catholics did too. The Council of Trent changed a great deal."
+      ],
+      [
+       "Toleration laws gave everyone freedom of religion.",
+       "They covered some groups and left others out."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Key terms",
+   "body": [
+    {
+     "terms": [
+      "renaissance-humanism",
+      "indulgence",
+      "reformation",
+      "council-of-trent",
+      "catholic-reformation",
+      "edict-of-torda",
+      "warsaw-confederation",
+      "religious-toleration"
+     ]
+    }
+   ]
+  }
+ ],
+ "try": [
+  {
+   "id": "e2u11-l13-x1",
+   "after": 0,
+   "type": "mcq",
+   "q": "Kenji wants to use the 1480 portrait to describe exactly what Mehmed II looked like. What is the best warning to give him?",
+   "options": [
+    {
+     "t": "Parts of the painting were repainted in the 1800s",
+     "ok": true,
+     "why": "Right. Some of what we see was added centuries later, so details of the face are not safe evidence."
+    },
+    {
+     "t": "Bellini never met the sultan and worked from other people’s descriptions",
+     "why": "Bellini worked at Mehmed’s court for about a year and a half."
+    },
+    {
+     "t": "Venetian painters in that period did not paint portraits of living people",
+     "why": "Venetian painters did make portraits. Mehmed asked Venice for a portrait painter."
+    },
+    {
+     "t": "The painting has no date, so it could come from any century",
+     "why": "The painting is dated 1480."
+    }
+   ]
+  },
+  {
+   "id": "e2u11-l13-x2",
+   "after": 2,
+   "type": "match",
+   "q": "Match each person to what they are known for in this lesson.",
+   "pairs": [
+    [
+     "Mimar Sinan",
+     "Designing more than 300 works in the Ottoman Empire",
+     "He was the chief architect, and he was of Armenian origin."
+    ],
+    [
+     "Alisher Navoi",
+     "Poetry in Chagatai Turkic, in Herat",
+     "He showed that a Turkic language could be used for great literature."
+    ],
+    [
+     "King Sejong",
+     "A new alphabet for ordinary Koreans",
+     "Hangul was introduced in 1446."
+    ],
+    [
+     "Desiderius Erasmus",
+     "Using humanist methods to study early Christian texts",
+     "He was a leading figure of northern, or Christian, humanism."
+    ]
+   ]
+  },
+  {
+   "id": "e2u11-l13-x3",
+   "after": 4,
+   "type": "sort",
+   "q": "Which side taught each idea in the 1500s: the Catholic Church at Trent, or Luther?",
+   "buckets": [
+    "Catholic Church (Trent)",
+    "Luther"
+   ],
+   "items": [
+    {
+     "t": "Both the Bible and Church tradition are sources of true teaching.",
+     "b": 0,
+     "why": "Trent confirmed both."
+    },
+    {
+     "t": "The Bible alone is the source of true teaching.",
+     "b": 1,
+     "why": "This is often called “scripture alone”."
+    },
+    {
+     "t": "Faith alone is enough for a person to be saved.",
+     "b": 1,
+     "why": "Luther taught that people cannot earn their own salvation."
+    },
+    {
+     "t": "Faith and good works belong together in salvation.",
+     "b": 0,
+     "why": "Trent confirmed that both are needed."
+    },
+    {
+     "t": "Ministers of the church may marry.",
+     "b": 1,
+     "why": "Luther himself married Katharina von Bora."
+    }
+   ]
+  },
+  {
+   "id": "e2u11-l13-x4",
+   "after": 6,
+   "type": "order",
+   "q": "Put these events in order, from first to last.",
+   "items": [
+    {
+     "t": "Bellini paints Sultan Mehmed II",
+     "why": "1480."
+    },
+    {
+     "t": "Luther writes the Ninety-five Theses",
+     "why": "1517."
+    },
+    {
+     "t": "The Council of Trent opens",
+     "why": "1545."
+    },
+    {
+     "t": "The St. Bartholomew’s Day massacre takes place in France",
+     "why": "1572."
+    },
+    {
+     "t": "The Thirty Years’ War begins",
+     "why": "1618."
+    }
+   ]
+  },
+  {
+   "id": "e2u11-l13-x5",
+   "after": 6,
+   "type": "number",
+   "q": "Peter Wilson estimates that at least 5 million people died in the Holy Roman Empire during the Thirty Years’ War, about one fifth of the population. About how many million people lived there before the war?",
+   "answer": 25,
+   "tol": 0.5,
+   "unit": "million",
+   "why": "If 5 million is one fifth, the whole is 5 × 5 = **25 million**.",
+   "wrongs": [
+    {
+     "v": 1,
+     "tol": 0,
+     "why": "That is one fifth of 5 million. Here, 5 million is already the fifth."
+    },
+    {
+     "v": 20,
+     "tol": 0.4,
+     "why": "That is about how many were left after the war: 25 − 5."
+    },
+    {
+     "v": 10,
+     "tol": 0.4,
+     "why": "You added 5 and 5. Multiply 5 million by 5, because there are five fifths in the whole."
+    }
+   ],
+   "hint2": "One fifth is 5 million. How many fifths make the whole?"
+  },
+  {
+   "id": "e2u11-l13-x6",
+   "after": 7,
+   "type": "spot",
+   "q": "A student wrote this about early toleration laws. Tap the parts that are wrong.",
+   "ask": "is wrong",
+   "parts": [
+    "In 1568, the Edict of Torda ",
+    {
+     "t": "protected preachers in Transylvania",
+     "flag": false,
+     "why": "Correct. Preachers could explain the Gospel in their own way."
+    },
+    ". The law ",
+    {
+     "t": "listed four equal religions",
+     "flag": true,
+     "why": "The list appears in a law of 1595, not in 1568."
+    },
+    ". In 1573, the Warsaw Confederation ",
+    {
+     "t": "mainly protected nobles",
+     "flag": false,
+     "why": "Correct. It was an agreement among the nobles of Poland-Lithuania."
+    },
+    ". In 1598, the Edict of Nantes ",
+    {
+     "t": "made France a Protestant country",
+     "flag": true,
+     "why": "Catholicism stayed the official religion. Huguenots were allowed to worship."
+    },
+    ". In 1648, the Peace of Westphalia ",
+    {
+     "t": "added Calvinism to the accepted churches",
+     "flag": false,
+     "why": "Correct. It joined the Catholic and Lutheran churches."
+    },
+    "."
+   ]
+  },
+  {
+   "id": "e2u11-l13-x7",
+   "after": 8,
+   "type": "explain",
+   "q": "Should a world history course keep the word “Renaissance”? Give your view, with one reason for it and one point from the other side.",
+   "size": "4–5 sentences",
+   "model": "I would keep the word, but with clear limits. It is useful because Italian scholars and artists at the time really believed that they were bringing ancient learning back, and the word links their art, books and politics. On the other hand, it can suggest that Europe was the only place with new ideas. In the same period, Herat, Istanbul, Korea and Ming China also had great artists and scholars. So a course should write “the Italian Renaissance”, give dates, and say who was left out, such as most women and poor people. (A good answer can also choose to drop the word, if it gives a reason and answers the other side.)",
+   "points": [
+    "States a clear view",
+    "Gives a reason with an example from the lesson",
+    "Presents a point from the other side fairly",
+    "Says where, when or for whom the label fits"
+   ]
+  }
+ ],
+ "apply": {
+  "intro": "These tasks use public museum pages and public sources. They never ask about your own beliefs.",
+  "tasks": [
+   {
+    "t": "Compare two works of art from the same century",
+    "how": [
+     "On the free website of any large museum, find one work from Italy and one from Herat, Istanbul, Korea or China, both made between 1400 and 1600.",
+     "For each work, note who made it, who paid for it, what it is made of and what it was for.",
+     "Write one thing that the two works share and one real difference. Don’t say which one is better."
+    ],
+    "write": "Work 1… work 2… made by… paid for by… used for… shared… different…"
+   },
+   {
+    "t": "Read a toleration law with three questions",
+    "how": [
+     "Choose one law from the table in this lesson, or another one from any region.",
+     "Find a description of it from a university, a museum, an archive or a reference work.",
+     "Answer: whom did it protect, whom did it leave out, and how long did it last?"
+    ],
+    "write": "Law… date… protected… left out… lasted until… source…"
+   }
+  ],
+  "proof": "Notes on two works of art from the same period, with maker, buyer and purpose. Notes on one toleration law, with its limits."
+ },
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 5 “Foundations of the Atlantic World”, section 5.1 “The Protestant Reformation”",
+   "note": "Read it after this lesson. It has extracts from the Ninety-five Theses. One caution: it says that the Peace of Westphalia made nearly a thousand parts of the Holy Roman Empire independent. In fact, the Empire continued until 1806."
+  },
+  {
+   "book": "owh2",
+   "where": "Chapter 4 “The Islamic World”, section 4.2 “The Ottoman Empire”, and Chapter 2, section 2.3 “Exchange in East Asia”",
+   "note": "For Mimar Sinan, and for King Sejong and hangul."
+  }
+ ],
+ "sources": [
+  {
+   "t": "OpenStax, World History Volume 2, from 1400 (2022), section 5.1 The Protestant Reformation",
+   "url": "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
+  },
+  {
+   "t": "National Gallery, London, Gentile Bellini, The Sultan Mehmet II (1480)",
+   "url": "https://www.nationalgallery.org.uk/paintings/gentile-bellini-the-sultan-mehmet-ii"
+  },
+  {
+   "t": "The Metropolitan Museum of Art, The Art of the Timurid Period (ca. 1370–1507)",
+   "url": "https://www.metmuseum.org/essays/the-art-of-the-timurid-period-ca-1370-1507"
+  },
+  {
+   "t": "Balázs, M. (2013), Tolerant Country – Misunderstood Laws: Interpreting Sixteenth-Century Transylvanian Legislation Concerning Religion, Hungarian Historical Review 2(1)",
+   "url": "https://hunghist.org/83-articles/146-2013-1-balazs"
+  },
+  {
+   "t": "Wilson, P. H. (2018), lecture on the Thirty Years’ War, Gresham College (transcript)",
+   "url": "https://www.gresham.ac.uk/sites/default/files/2018-05-23_PeterWilson_ThirtyYearsWar-T.pdf"
+  },
+  {
+   "t": "University of Cambridge, Remembering the Reformation: Forgetting and Remembering the Reformation’s First Female Pamphleteer (Argula von Grumbach)",
+   "url": "https://remref.hist.cam.ac.uk/node/65.html"
+  },
+  {
+   "t": "Muir, E. W. (2023), On the Renaissance: Reflecting on the History of Rebirth, Perspectives on History, American Historical Association",
+   "url": "https://historians.org/perspectives-article/on-the-renaissance-reflecting-on-the-history-of-rebirth-december-2023"
+  },
+  {
+   "t": "Ptaszyński, M. (2024), Nietolerancyjna konfederacja warszawska [The Intolerant Warsaw Confederation], Kwartalnik Historyczny 131(2): 215–243 (in Polish; abstract)",
+   "url": "https://doaj.org/article/877d3ebd59c44647a21c01593a136d39"
+  },
+  {
+   "t": "Wasiak, K. (2022), Fight for Religious Tolerance during the First Polish Interregnum (1572–1573), Codrul Cosminului 28(2): 253–268",
+   "url": "https://codrulcosminului.usv.ro/wp-content/uploads/2022/12/Article.1.Vol_.28-2.pdf"
+  }
+ ]
+},
   {id:"e2u11-l2", title:"The Columbian Exchange and the catastrophe in the Americas", minutes:85,
    hook:{q:"Chili peppers are central to cooking in India, Thailand, Korea, Ethiopia and many other places. Where did chili peppers first grow?", options:["South Asia","The Americas","East Africa","China"], answer:1, reveal:"**The Americas.** Chili peppers, like potatoes, tomatoes, maize and cacao, were first grown by farmers in the Americas. They spread around the world only after 1492. This movement of plants, animals and diseases between the hemispheres is called the Columbian Exchange. This lesson follows what moved each way, and the terrible human cost that came with it."},
    goals:[
@@ -175,7 +774,7 @@ ICA.addUnit({
     ]},
     {h:"Two halves of the world meet", body:[
       {lead:"For thousands of years, the Americas and Afro-Eurasia developed separately. After 1492, their plants, animals and germs met."},
-      "The historian Alfred Crosby called this meeting the [[columbian-exchange|Columbian Exchange]], in a book of that name published in 1972. The term covers everything living that crossed the Atlantic after Columbus: crops, animals, weeds and diseases. People moved too, many of them by force, and lessons 4 and 5 look at that.",
+      "The historian Alfred Crosby called this meeting the [[columbian-exchange|Columbian Exchange]], in a book of that name published in 1972. The term covers everything living that crossed the Atlantic after Columbus: crops, animals, weeds and diseases. People moved too, many of them by force, and lessons 6 and 7 look at that.",
       "Why were the two halves so different? People had reached the Americas many thousands of years earlier, but after that the two regions had almost no contact. Each developed its own crops and animals. Farmers in the Americas grew maize, potatoes and beans. Farmers in Afro-Eurasia grew wheat, rice and barley and kept cattle, horses, pigs and sheep.",
       {h:"Your turn 1"},
       "Before you read on, list five foods that you ate this week. For each one, guess whether it first grew in the Americas or in Afro-Eurasia. You will check your list in the next part."
@@ -317,14 +916,14 @@ ICA.addUnit({
       "The Tokugawa government banned Christianity. Under the third shogun, Iemitsu, it expelled Portuguese traders in 1639. Dutch traders had to stay on the small island of Dejima in Nagasaki harbor. Later writers called this policy *sakoku*, “closed country”. Many historians now question that phrase. Japan kept trading with Chinese and Dutch merchants at Nagasaki. It traded with Korea through the island of Tsushima, and with the Ryukyu Kingdom through the Satsuma domain. It also traded with the Ainu people in the north. Trade was controlled, not ended."
     ]},
     {h:"Iberian empires and trading companies", body:[
-      "Spain built a land empire in the Americas (lesson 2) and in 1571 founded Manila as the capital of its rule in the Philippines. Portugal built a chain of fortified trading posts: Goa in India (1510), Malacca (1511) and Macau in China (from 1557). In the 1500s Portugal also began to colonize Brazil, where its sugar plantations came to depend on enslaved Africans (lesson 4).",
+      "Spain built a land empire in the Americas (lesson 3) and in 1571 founded Manila as the capital of its rule in the Philippines. Portugal built a chain of fortified trading posts: Goa in India (1510), Malacca (1511) and Macau in China (from 1557). In the 1500s Portugal also began to colonize Brazil, where its sugar plantations came to depend on enslaved Africans (lesson 6).",
       "Around 1600, Dutch and English merchants formed new kinds of business: the English East India Company (1600) and the Dutch East India Company, or VOC (1602). Each was a [[joint-stock-company|joint-stock company]], owned by many investors who shared profits and risks. Their governments gave them powers that we usually think belong to states: to build forts, keep armies, make treaties and wage war.",
-      "These companies used those powers. In 1621 the VOC’s governor-general, Jan Pieterszoon Coen, led the conquest of the Banda Islands in present-day Indonesia, the world’s only source of nutmeg at the time. VOC forces killed, enslaved or drove out most of the islands’ people. The company then ran nutmeg plantations with enslaved workers. Historians writing in *The Cambridge World History of Genocide* describe these events as genocide. The English company later conquered much of India, starting with Bengal after the Battle of Plassey in 1757. Lesson 11 returns to company rule.",
+      "These companies used those powers. In 1621 the VOC’s governor-general, Jan Pieterszoon Coen, led the conquest of the Banda Islands in present-day Indonesia, the world’s only source of nutmeg at the time. VOC forces killed, enslaved or drove out most of the islands’ people. The company then ran nutmeg plantations with enslaved workers. Historians writing in *The Cambridge World History of Genocide* describe these events as genocide. The English company later conquered much of India, starting with Bengal after the Battle of Plassey in 1757. Lesson 13 returns to company rule.",
       "Compare this with the opening scene. In 1616 the company’s envoy had to ask the Mughal emperor for permission to trade. By 1757 it had an army strong enough to defeat the ruler of Bengal.",
       {key:"A trading company with its own army could be both a business and a conquering power. Its shareholders received the profits."}
     ]},
     {h:"Silver: the metal that linked the world", body:[
-      "In 1545, Spanish colonists began mining silver at Potosí, in the Andes of present-day Bolivia. With mines in Mexico, it made Spain’s colonies the world’s largest source of silver. Lesson 2 described the forced Indigenous labor behind it.",
+      "In 1545, Spanish colonists began mining silver at Potosí, in the Andes of present-day Bolivia. With mines in Mexico, it made Spain’s colonies the world’s largest source of silver. Lesson 3 described the forced Indigenous labor behind it.",
       "Why did so much of it go to China? In the 1500s the Ming government began collecting more and more taxes in silver instead of in grain or labor. China’s economy was huge, and its demand for silver raised the metal’s value there. Merchants could buy silver cheaply in the Americas and exchange it for Chinese silk and porcelain, which sold for high prices in Europe and the Americas.",
       "In 1571, Spain founded Manila. From then until 1815, Spanish ships called [[manila-galleon|Manila galleons]] crossed the Pacific between Acapulco in Mexico and Manila. Chinese merchants met them in Manila. In 1995 the historians Dennis Flynn and Arturo Giráldez argued that world trade began in 1571. For the first time, all the continents where people lived were linked by steady, direct trade.",
       {fig:'<svg viewBox="0 0 340 320"><defs><marker id="e2u11-l3-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="10" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="34" text-anchor="middle">Potosí and Mexico</text><text class="s" x="85" y="54" text-anchor="middle">silver mined</text><rect class="d-soft" x="180" y="10" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="34" text-anchor="middle">Seville, Europe</text><text class="s" x="255" y="54" text-anchor="middle">silver arrives</text><rect class="d-lup" x="10" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="85" y="156" text-anchor="middle">Manila</text><text class="s" x="85" y="176" text-anchor="middle">from 1571</text><rect class="d-soft" x="180" y="132" width="150" height="56" rx="8" stroke-width="2"/><text x="255" y="156" text-anchor="middle">India, Middle East</text><text class="s" x="255" y="176" text-anchor="middle">trade routes</text><rect class="d-gold" x="70" y="250" width="200" height="60" rx="10" stroke-width="2"/><text x="170" y="276" text-anchor="middle">China</text><text class="s" x="170" y="296" text-anchor="middle">taxes paid in silver</text><path class="d-ink" d="M162 38 L176 38" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M85 68 L85 128" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M255 68 L255 128" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M100 190 L140 246" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><path class="d-ink" d="M240 190 L200 246" stroke-width="2" marker-end="url(#e2u11-l3-ar)"/><text class="s" x="96" y="104">galleons</text><text class="s" x="96" y="118">via Acapulco</text></svg>', alt:"A flow diagram of silver. Silver mined at Potosí and in Mexico goes two ways. One arrow goes to Seville in Europe, then on through India and the Middle East. Another goes by galleon via Acapulco to Manila, from 1571. Both routes end in China, where taxes were paid in silver.", cap:"Two main routes carried American silver to China. Japanese silver also flowed there."},
@@ -408,6 +1007,732 @@ ICA.addUnit({
    sources:[{t:"Flynn, D. O. and Giráldez, A. (1995), Born with a “Silver Spoon”: The Origin of World Trade in 1571, Journal of World History 6(2): 201–221 (reprinted in Metals and Monies in an Emerging Global Economy, Routledge)", url:"https://www.taylorfrancis.com/chapters/edit/10.4324/9781315249094-13/born-silver-spoon-origin-world-trade-1571-dennis-flynn-arturo-gir%C3%A1ldez"},{t:"Dhont, F. (2023), Genocide in the Spice Islands: The Dutch East India Company and the Destruction of the Banda Archipelago Civilisation in 1621, in The Cambridge World History of Genocide, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108765480.009"},{t:"Brophy, D. (2023), The Qing Extermination of the Zünghars: An Early Modern Genocide?, in The Cambridge World History of Genocide, vol. 2, Cambridge University Press", url:"https://doi.org/10.1017/9781108765480.013"},{t:"Gelderblom, O., de Jong, A. and Jonker, J. (2013), The Formative Years of the Modern Corporation: The Dutch East India Company VOC, 1602–1623, Journal of Economic History 73(4): 1050–1076", url:"https://doi.org/10.1017/S0022050713000879"},{t:"Mishra, R. (2014), Diplomacy at the Edge: Split Interests in the Roe Embassy to the Mughal Court, Journal of British Studies 53(1): 5–28", url:"https://doi.org/10.1017/jbr.2013.208"},{t:"Buchanan, B. J. (2012), review of D. Streusand, Islamic Gunpowder Empires: Ottomans, Safavids, and Mughals, Technology and Culture 53(4): 923–925", url:"https://doi.org/10.1353/tech.2012.0147"},{t:"Association for Asian Studies, Education About Asia: Japan and the World, 1450–1770: Was Japan a Closed Country?", url:"https://www.asianstudies.org/eaa/japan-and-the-world-1450-1770-was-japan-a-closed-country/"},{t:"NOAA Physical Sciences Laboratory: Manila galleon logbooks and Pacific climate", url:"https://psl.noaa.gov/spotlight/12012001/"},{t:"OpenStax (2022), World History Volume 2, 4.2 The Ottoman Empire, 4.3 The Safavid Empire and 2.1 India and International Connections", url:"https://openstax.org/books/world-history-volume-2/pages/4-2-the-ottoman-empire"},{t:"Spate, O. H. K. (1979; ANU E Press ed. 2004), The Spanish Lake, ch. 4 (Manila galleon routes and crossing times)", url:"https://press.anu.edu.au/publications/spanish-lake"}]
   },
   /* ===================== LESSON 4 · The Atlantic slave trade ===================== */
+  /* ---------- new Dec 2026 ---------- */
+{
+ "id": "e2u11-l14",
+ "title": "Eastern Europe and the Balkans, between empires",
+ "minutes": 85,
+ "hook": {
+  "q": "In 1764–1765, Poland-Lithuania counted its Jewish population. About what share of all the world’s Jews lived there at that time?",
+  "options": [
+   "Perhaps 1 in 50",
+   "Perhaps 1 in 20",
+   "Perhaps 1 in 10",
+   "Perhaps 1 in 3"
+  ],
+  "answer": 3,
+  "reveal": "**Perhaps 1 in 3.** The YIVO Encyclopedia gives about 750,000 people. Thirty years later, their state was gone. Russia, Prussia and Austria had divided it. This lesson is about the lands between large empires, from the Baltic Sea to the Balkans. Their peoples often remember the same events in very different ways."
+ },
+ "goals": [
+  "Use the city of Plovdiv to show how many states and communities can shape one place",
+  "Explain where the Cyrillic alphabet came from, and why three countries claim the heritage of Kyivan Rus",
+  "Describe the strengths and limits of the Polish-Lithuanian Commonwealth and of the Cossack Hetmanate",
+  "Give a fair account of Ottoman rule in the Balkans, and explain the debate about the word “yoke”",
+  "Compare how serfdom and slavery ended in different parts of the region"
+ ],
+ "learn": [
+  {
+   "h": "One house on an old wall",
+   "body": [
+    {
+     "lead": "In 1847, in the city of Plovdiv, a master builder named Hadji Georgi Stanchovski finished a grand house for the Kuyumdzhioglu family."
+    },
+    "It had twelve rooms with carved wooden ceilings and more than 130 windows. Its east side was built on the city’s ancient defense wall.",
+    "The city was then in the Ottoman Empire. Later, in independent Bulgaria, the house became a girls’ school, a hat factory and a flour store. Today it is a museum. The city has layers too.",
+    {
+     "table": [
+      [
+       "Age",
+       "Name and rulers",
+       "What is left"
+      ],
+      [
+       "Thracian",
+       "A hill town of an ancient Balkan people",
+       "Early walls and layers on the hill of Nebet Tepe"
+      ],
+      [
+       "Macedonian, from the 340s BCE",
+       "Philippopolis, “city of Philip”, after Philip II, the father of Alexander the Great",
+       "Later layers of the walls"
+      ],
+      [
+       "Roman",
+       "A major city of the province of Thrace",
+       "A theater, a stadium, a synagogue floor, and a church with large mosaics from the 300s CE"
+      ],
+      [
+       "Byzantine and Bulgarian, to the 1300s",
+       "The two states fought over it many times",
+       "Christian graves above the ruined church"
+      ],
+      [
+       "Ottoman, from the late 1300s",
+       "Filibe. The government rebuilt it and settled people from Anatolia there",
+       "Mosques, including one still used in the center"
+      ],
+      [
+       "National Revival, 1700s–1800s",
+       "Still Ottoman. Orthodox merchants grew rich",
+       "Painted houses in the Old Town"
+      ]
+     ]
+    },
+    "In the 1800s, Bulgarians, Turks, Greeks, Armenians, Jews and Roma all lived in the city. Greek and Bulgarian speakers shared one Orthodox Church, and Plovdiv was a center of their dispute over who should lead it."
+   ]
+  },
+  {
+   "h": "Medieval states with long memories",
+   "body": [
+    {
+     "lead": "Three medieval states still matter here today."
+    },
+    {
+     "table": [
+      [
+       "State",
+       "Main years",
+       "Why people remember it"
+      ],
+      [
+       "First Bulgarian Empire",
+       "681–1018",
+       "It became Christian in the 860s and was a center of Slavic writing."
+      ],
+      [
+       "Second Bulgarian Empire",
+       "1185–1396",
+       "It began with a revolt against Byzantium. Ottoman armies ended it."
+      ],
+      [
+       "[[kyivan-rus|Kyivan Rus]]",
+       "Late 800s to the 1200s",
+       "A very large kingdom, ruled from Kyiv. It became Christian in 988–989."
+      ]
+     ]
+    },
+    {
+     "fig": "<svg viewBox=\"0 0 340 330\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Who ruled when</text><text class=\"s\" x=\"32\" y=\"44\">First Bulgarian Empire: 681–1018</text><rect class=\"d-gold\" x=\"32\" y=\"50\" width=\"82\" height=\"15\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"80\" y=\"87\">Kyivan Rus: about 880–1240</text><rect class=\"d-sage\" x=\"80\" y=\"93\" width=\"88\" height=\"15\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"205\" y=\"130\" text-anchor=\"end\">Second Bulgarian Empire: 1185–1396</text><rect class=\"d-gold\" x=\"154\" y=\"136\" width=\"51\" height=\"15\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"323\" y=\"173\" text-anchor=\"end\">Ottoman rule in Bulgaria: 1396–1878</text><rect class=\"d-rose\" x=\"205\" y=\"179\" width=\"118\" height=\"15\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"302\" y=\"216\" text-anchor=\"end\">Poland-Lithuania: 1569–1795</text><rect class=\"d-lup\" x=\"247\" y=\"222\" width=\"55\" height=\"15\" rx=\"4\" stroke-width=\"2\"/><text class=\"s\" x=\"299\" y=\"259\" text-anchor=\"end\">Cossack Hetmanate: 1648–1782</text><rect class=\"d-sage\" x=\"267\" y=\"265\" width=\"32\" height=\"15\" rx=\"4\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M12 298 H328\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M12 294 V302\" stroke-width=\"2\"/><text class=\"s\" x=\"14\" y=\"318\" text-anchor=\"start\">600</text><path class=\"d-ink\" d=\"M85 294 V302\" stroke-width=\"2\"/><text class=\"s\" x=\"85\" y=\"318\" text-anchor=\"middle\">900</text><path class=\"d-ink\" d=\"M158 294 V302\" stroke-width=\"2\"/><text class=\"s\" x=\"158\" y=\"318\" text-anchor=\"middle\">1200</text><path class=\"d-ink\" d=\"M231 294 V302\" stroke-width=\"2\"/><text class=\"s\" x=\"231\" y=\"318\" text-anchor=\"middle\">1500</text><path class=\"d-ink\" d=\"M304 294 V302\" stroke-width=\"2\"/><text class=\"s\" x=\"304\" y=\"318\" text-anchor=\"middle\">1800</text></svg>",
+     "alt": "A timeline from 600 to 1900 CE. First Bulgarian Empire, 681 to 1018. Kyivan Rus, about 880 to 1240. Second Bulgarian Empire, 1185 to 1396. Ottoman rule in Bulgaria, 1396 to 1878. Poland-Lithuania, 1569 to 1795. Cossack Hetmanate, 1648 to 1782.",
+     "cap": "The states in this lesson. The last three existed at the same time."
+    },
+    "**The alphabet.** In the mid-800s, two brothers from Thessaloniki, Cyril and Methodius, made an alphabet for Slavic languages, called Glagolitic. Their students later found safety in Bulgaria and taught at Ohrid and Preslav. The **[[cyrillic-alphabet|Cyrillic alphabet]]** was made at Preslav around 900. It used Greek letters and added signs for Slavic sounds. Ohrid is in North Macedonia today, and both Bulgarians and Macedonians honor its school.",
+    "**Who owns Rus?** Its rulers came from Scandinavia and became Slavic. After the Mongols invaded (Unit 10), Moscow grew strong in the northeast. Lithuania and Poland took much of the west and south.",
+    {
+     "list": [
+      "Russian tradition stresses the line of rulers and the church that moved from Kyiv to Moscow. Moscow’s princes claimed to be the only true heirs.",
+      "Ukrainian tradition stresses Kyiv itself, and the states that followed on Ukrainian land.",
+      "Belarusian tradition stresses Polotsk, a strong principality in today’s Belarus, and the Grand Duchy of Lithuania, which kept much of the law of Rus."
+     ]
+    },
+    "In a 2021 essay, Russia’s president, Vladimir Putin, used Rus to argue that Russians and Ukrainians are one people. The historian Christian Raffensperger rejects that argument, and writes that Rus is the root of all three countries."
+   ]
+  },
+  {
+   "h": "Poland-Lithuania: a republic of nobles",
+   "body": [
+    {
+     "lead": "In 1569, Poland and Lithuania joined in one state, the [[polish-lithuanian-commonwealth|Polish-Lithuanian Commonwealth]]. They shared a king and a parliament, but each kept its own laws and army."
+    },
+    {
+     "table": [
+      [
+       "What was unusual",
+       "The limits"
+      ],
+      [
+       "From 1573, nobles elected each king, and he had to promise to respect their rights.",
+       "Nobles were only 5–8% of the people."
+      ],
+      [
+       "In parliament, one member could stop everything. This was the **[[liberum-veto|liberum veto]]**, first used in 1652.",
+       "It often blocked decisions."
+      ],
+      [
+       "Jews had legal protection and ran many of their own affairs. The Council of Four Lands met from about 1580.",
+       "Jews faced false accusations and attacks. Some towns, such as Warsaw, did not let them live there."
+      ],
+      [
+       "Grain from big estates was sold across Europe.",
+       "[[serfdom|Serfs]] had to work without pay on the lord’s land."
+      ]
+     ]
+    },
+    "The state’s neighbors used its weakness. Russia, Prussia and Austria took land in the [[partitions-of-poland|partitions]] of 1772, 1793 and 1795. Austria did not join the second one. In 1791, reformers passed a new constitution, but it lasted less than fifteen months.",
+    "Poles celebrate the constitution on May 3. Lithuanians have more mixed feelings."
+   ]
+  },
+  {
+   "h": "Cossacks, Kyiv and a growing Russia",
+   "body": [
+    {
+     "lead": "The Cossacks were free soldiers and farmers on the southern steppe. Many had run away from lords."
+    },
+    "In 1648, **Bohdan Khmelnytsky** led them in a revolt against Polish rule. They created their own state, the **[[cossack-hetmanate|Cossack Hetmanate]]**, led by a hetman. In 1654, Khmelnytsky swore loyalty to the Russian tsar in return for help.",
+    {
+     "table": [
+      [
+       "Memory",
+       "How Khmelnytsky is often seen"
+      ],
+      [
+       "Ukrainian",
+       "A builder of the nation. Some writers blame him for turning to Moscow."
+      ],
+      [
+       "Russian",
+       "An ally who brought Orthodox Slavs together again"
+      ],
+      [
+       "Polish",
+       "A rebel who opened a time of war and great loss"
+      ],
+      [
+       "Jewish",
+       "The leader of forces that murdered thousands of Jews"
+      ]
+     ]
+    },
+    {
+     "ex": "How many Jews died because of the revolt that began in 1648?\n\n1. **Old numbers.** Some estimates reached hundreds of thousands.\n2. **A check.** The historian Shaul Stampfer found that only about 40,000 Jews lived in the region, so these were impossible.\n3. **A new estimate.** Stampfer suggests that up to 18,000–20,000 died. Rebels murdered many of them. Others died of hunger or disease as they fled. Nobody can count each group.\n4. **What it means.** 20,000 ÷ 40,000 = **up to about half of the community.**\n\n**Common mistake:** thinking that a lower number makes the crime small.",
+     "label": "Example: checking a death toll"
+    },
+    "In 1667, Russia and Poland divided the Hetmanate between them. In 1764, Catherine II of Russia ended the office of hetman. By the 1780s her government had closed its regiments and brought in serfdom.",
+    "Catherine also took Crimea, the home of the Crimean Tatars, in 1783, and the largest part of Poland-Lithuania."
+   ]
+  },
+  {
+   "h": "Ottoman rule in the Balkans",
+   "body": [
+    {
+     "lead": "Ottoman sultans ruled much of the Balkans for 400 to 500 years."
+    },
+    {
+     "table": [
+      [
+       "Topic",
+       "Daily life",
+       "The harder side"
+      ],
+      [
+       "Religion",
+       "Christians and Jews kept their faith and many of their own courts and schools (the [[millet-system|millet system]], Lesson 4).",
+       "Islam came first in law. Others paid an extra tax and were not equal."
+      ],
+      [
+       "The [[devshirme]]",
+       "Some villages were exempt. A few boys asked to join, and a few rose to the top.",
+       "The state took Christian boys from their parents and made them Muslims. Most families had no choice."
+      ],
+      [
+       "Conversion",
+       "Many people in Bosnia and Albania slowly became Muslims.",
+       "Non-Muslims paid more tax, and this pushed poor villages most. Belief, status, weak churches and pressure also mattered. Historians debate the mix."
+      ],
+      [
+       "Towns",
+       "Muslims, Christians and Jews traded in the same markets. Many Jews expelled from Spain settled in Salonica (Thessaloniki).",
+       "Neighbors could be friendly but unequal."
+      ],
+      [
+       "Revolts",
+       "Many regions had long quiet periods.",
+       "Ottoman armies punished rebels, and sometimes whole villages. In the 1800s, new Christian states drove out many Muslims."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "The argument about the “yoke”",
+   "body": [
+    {
+     "lead": "A yoke is a wooden bar on the neck of a working animal. In Bulgaria and nearby countries, “the Turkish yoke” became the usual name for Ottoman rule."
+    },
+    {
+     "list": [
+      "**For strong words.** The Bulgarian historian Valery Kolev (2015) defends the term “Turkish slavery”. A king’s letter of 1444 already used similar words.",
+      "**Against them.** Edin Hajdarpašić (2008) argues that the “yoke” story treats Balkan Muslims as foreigners and leaves out Jews.",
+      "**Against the opposite story too.** Hajdarpašić also warns that calling the empire a model of tolerance hides real inequality."
+     ]
+    },
+    "Memories differ too:",
+    {
+     "table": [
+      [
+       "Community",
+       "What is often stressed"
+      ],
+      [
+       "Bulgarian",
+       "The loss of the state in 1396, survival, and the Revival"
+      ],
+      [
+       "Serbian",
+       "The Battle of Kosovo in 1389, and the move of many families north in 1690"
+      ],
+      [
+       "Greek",
+       "The fall of Constantinople in 1453, and the role of the church and merchants"
+      ],
+      [
+       "Bosniak (Bosnian Muslim)",
+       "A time of cities, learning and high office"
+      ],
+      [
+       "Turkish",
+       "A great empire, and later the pain of families forced to leave the Balkans"
+      ],
+      [
+       "Sephardic Jewish",
+       "A safe place after Spain. Then, in 1943, Nazi Germany sent most of Salonica’s Jews to be murdered."
+      ],
+      [
+       "Roma",
+       "Centuries of slavery in Moldavia and Wallachia, and its end in the 1850s"
+      ]
+     ]
+    },
+    {
+     "tip": "“Ottoman rule” is a neutral phrase. With “yoke” or “golden age”, ask who is speaking."
+    }
+   ]
+  },
+  {
+   "h": "Between Vienna and Istanbul",
+   "body": [
+    "The **Habsburgs** ruled from Vienna. After an Ottoman army failed to take the city in 1683, Habsburg armies pushed south and won most of Hungary by 1699. In 1690, tens of thousands of Serbs moved north with their church leader, and Emperor Leopold I promised them religious rights.",
+    "So the Habsburgs ruled many peoples, from Czechs and Hungarians to Croats and Romanians. Unit 12, Lesson 1, shows how their empire went to war in 1914."
+   ]
+  },
+  {
+   "h": "How serfdom and slavery ended",
+   "body": [
+    {
+     "lead": "A serf was tied to a lord’s land. A slave was a person’s property. The region had both."
+    },
+    {
+     "table": [
+      [
+       "Where",
+       "When it ended",
+       "On what terms"
+      ],
+      [
+       "Estonia, Courland and Livonia (Russian Empire)",
+       "1816–1819",
+       "Serfs became free but got no land."
+      ],
+      [
+       "Austrian lands",
+       "1848",
+       "The revolutions of that year ended it."
+      ],
+      [
+       "Russia",
+       "1861",
+       "About 22 million serfs on private estates became free. They had to pay for their land over many years."
+      ],
+      [
+       "Moldavia and Wallachia (today in Romania and Moldova)",
+       "1843–1856",
+       "Enslaved Roma became free in stages. The state paid private owners."
+      ]
+     ]
+    },
+    "From at least 1385, princes, monasteries and nobles in these two lands owned Roma people. They could sell them or give them away.",
+    {
+     "key": "Ask two questions about any “liberation”: who got the land, and who got the money?"
+    }
+   ]
+  },
+  {
+   "h": "What came next",
+   "body": [
+    "In the 1800s, national movements challenged these empires. Lesson 12 covers Greece and Serbia. In Bulgaria the end of Ottoman rule was violent. Historians still argue about the numbers.",
+    {
+     "table": [
+      [
+       "What happened",
+       "Who did it",
+       "Estimated deaths"
+      ],
+      [
+       "Spring 1876: a Bulgarian revolt. Some Muslims were killed, Roma among them.",
+       "Bulgarian rebels",
+       "From about 115 (a US consul) to 500 (the Ottoman government)"
+      ],
+      [
+       "Spring 1876: the revolt was crushed. Civilians were murdered in many places, including Batak.",
+       "Ottoman forces, many of them irregular troops",
+       "From 12,000 (a British diplomat) to 15,000 (the US consul). In Batak alone, 1,000 to 8,000"
+      ],
+      [
+       "1877–1878: Russia fought the Ottomans and won. Bulgarian civilians were killed, above all at Stara Zagora, and about 100,000 fled.",
+       "Ottoman troops under Suleyman Pasha, by Bulgarian accounts. Turkish accounts stress Russian killings of Muslims in the same town.",
+       "For the whole war, from about 2,100 (Karpat) to 150,000 (Daskalov)"
+      ],
+      [
+       "The same war: Muslim civilians were killed, and hundreds of thousands fled.",
+       "Russian troops, including Cossacks, Bulgarian fighters, and some Christian neighbors",
+       "From about 100,000 to 500,000, including hunger, cold and disease"
+      ]
+     ]
+    },
+    "In 2021, the historian Krzysztof Popek compared these estimates. He found that no exact count is possible, but that clearly more Muslims than Bulgarians died in the war.",
+    "In 1878, the Treaty of Berlin created a Bulgarian principality and a separate region, Eastern Rumelia, whose assembly met in Plovdiv. Some Muslims returned, but many never did. The two lands united in 1885.",
+    "The Kuyumdzhioglu house had not moved. Built in Ottoman Filibe, it now stood in Bulgaria."
+   ]
+  },
+  {
+   "h": "Where you’ll see this",
+   "body": [
+    {
+     "table": [
+      [
+       "Where",
+       "What to look for"
+      ],
+      [
+       "Your phone’s keyboard settings",
+       "Cyrillic keyboards for Bulgarian, Ukrainian, Kazakh, Mongolian and more"
+      ],
+      [
+       "Map apps",
+       "Several names for one city: Lviv, Lwów, Lvov, Lemberg"
+      ],
+      [
+       "News and speeches",
+       "Leaders use Rus or the Ottoman past to support claims today."
+      ],
+      [
+       "Family history sites",
+       "Old records may say “Russia” for a town that is in Poland now."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "body": [
+    {
+     "table": [
+      [
+       "Misconception",
+       "Closer to the truth"
+      ],
+      [
+       "Cyril invented the Cyrillic alphabet.",
+       "He made Glagolitic. Cyrillic was made later, in Bulgaria."
+      ],
+      [
+       "Kyivan Rus was simply early Russia.",
+       "Ukraine, Russia and Belarus all have roots in it."
+      ],
+      [
+       "Slavery in modern times existed only outside Europe.",
+       "Roma people were enslaved in Moldavia and Wallachia until the 1850s."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Key terms",
+   "body": [
+    {
+     "terms": [
+      "kyivan-rus",
+      "cyrillic-alphabet",
+      "polish-lithuanian-commonwealth",
+      "liberum-veto",
+      "partitions-of-poland",
+      "cossack-hetmanate",
+      "serfdom",
+      "devshirme",
+      "millet-system"
+     ]
+    }
+   ]
+  }
+ ],
+ "try": [
+  {
+   "id": "e2u11-l14-x1",
+   "after": 0,
+   "type": "order",
+   "q": "You are digging down through Plovdiv in your imagination. Put the city’s layers in order, from the oldest to the newest.",
+   "items": [
+    {
+     "t": "A Thracian settlement on the hills",
+     "why": "The Thracians were there before the Macedonians came."
+    },
+    {
+     "t": "Philippopolis, named after a Macedonian king",
+     "why": "Philip II took the place in the 340s BCE."
+    },
+    {
+     "t": "A Roman theater, and later a church with mosaics",
+     "why": "The church dates from the 300s CE."
+    },
+    {
+     "t": "Filibe, with its mosques",
+     "why": "Ottoman rule began in the late 1300s."
+    },
+    {
+     "t": "The Kuyumdzhioglu house",
+     "why": "1847, in the National Revival period."
+    }
+   ]
+  },
+  {
+   "id": "e2u11-l14-x2",
+   "after": 1,
+   "type": "mcq",
+   "q": "A news site writes: “The Cyrillic alphabet was invented in Moscow by Saint Cyril.” What is the best correction?",
+   "options": [
+    {
+     "t": "It was made in Bulgaria around 900, and named in honor of Cyril.",
+     "ok": true,
+     "why": "Right. Cyril had made an earlier alphabet, Glagolitic. Moscow was not yet a center of power."
+    },
+    {
+     "t": "It was made in Kyiv in 988, when Rus became a Christian kingdom.",
+     "why": "Rus used Cyrillic after it became Christian, but the alphabet was already about a century old."
+    },
+    {
+     "t": "It was made in Constantinople by Greek monks who disliked Glagolitic.",
+     "why": "It took many Greek letters, but it was made at Preslav, in Bulgaria."
+    },
+    {
+     "t": "It was made in Moscow, but by the students of Cyril and Methodius.",
+     "why": "The students went to Bulgaria, not to Moscow."
+    }
+   ]
+  },
+  {
+   "id": "e2u11-l14-x3",
+   "after": 2,
+   "type": "number",
+   "q": "In 1764–1765, about 750,000 of the 11 million people in Poland-Lithuania were Jews. What percentage is that? Round to the nearest whole number.",
+   "answer": 7,
+   "tol": 0.5,
+   "unit": "%",
+   "why": "750,000 ÷ 11,000,000 × 100 ≈ 6.8, so about **7%**. In many towns the share was far higher, up to half.",
+   "wrongs": [
+    {
+     "v": 15,
+     "tol": 0.5,
+     "why": "You divided 11 million by 750,000. Divide the part by the total."
+    },
+    {
+     "v": 0.07,
+     "tol": 0.01,
+     "why": "That is the decimal form. Multiply by 100 to get a percentage."
+    },
+    {
+     "v": 68,
+     "tol": 1,
+     "why": "The decimal point is one place too far to the right. Check: 10% of 11 million is 1.1 million, which is more than 750,000."
+    }
+   ],
+   "hint2": "Divide 750,000 by 11,000,000. Then multiply by 100."
+  },
+  {
+   "id": "e2u11-l14-x4",
+   "after": 3,
+   "type": "match",
+   "q": "Match each person or group to what they did.",
+   "pairs": [
+    [
+     "Bohdan Khmelnytsky",
+     "Led a revolt in 1648 and swore loyalty to the tsar in 1654",
+     "He was the first leader of the Hetmanate."
+    ],
+    [
+     "Catherine II",
+     "Ended the office of hetman in 1764",
+     "She also took part in dividing Poland-Lithuania."
+    ],
+    [
+     "Shaul Stampfer",
+     "Checked old death tolls against the size of the population",
+     "This showed that the highest numbers were impossible."
+    ],
+    [
+     "The nobles of Poland-Lithuania",
+     "Elected their kings from 1573",
+     "They were only 5–8% of the people."
+    ]
+   ]
+  },
+  {
+   "id": "e2u11-l14-x5",
+   "after": 5,
+   "type": "sort",
+   "q": "Is each sentence a **neutral description** of Ottoman rule, or does it use **loaded words** that already judge it?",
+   "buckets": [
+    "Neutral description",
+    "Loaded words"
+   ],
+   "items": [
+    {
+     "t": "Bulgaria was under Ottoman rule from 1396 to 1878.",
+     "b": 0,
+     "why": "It gives dates and a neutral name."
+    },
+    {
+     "t": "The nation slept for five dark centuries under the yoke.",
+     "b": 1,
+     "why": "“Slept”, “dark” and “yoke” all judge the period."
+    },
+    {
+     "t": "The empire was a golden age of perfect harmony.",
+     "b": 1,
+     "why": "“Golden age” and “perfect” also judge. They hide inequality."
+    },
+    {
+     "t": "Non-Muslims paid an extra tax and could keep their religion.",
+     "b": 0,
+     "why": "It states two facts, one hard and one better."
+    },
+    {
+     "t": "Ottoman irregular troops killed civilians in Batak in 1876.",
+     "b": 0,
+     "why": "A neutral sentence can state a terrible fact. It names who did what."
+    }
+   ]
+  },
+  {
+   "id": "e2u11-l14-x6",
+   "after": 7,
+   "type": "spot",
+   "q": "A student wrote this about the end of serfdom and slavery. Tap the parts that are wrong.",
+   "ask": "is wrong",
+   "parts": [
+    "In 1816–1819, serfs in Estonia, Courland and Livonia became free, ",
+    {
+     "t": "but they got no land",
+     "flag": false,
+     "why": "Correct. They still depended on the landowners."
+    },
+    ". In the Austrian lands, serfdom lasted ",
+    {
+     "t": "until 1848",
+     "flag": false,
+     "why": "Correct. It ended with the revolutions of that year."
+    },
+    ". In Russia, the 1861 law ",
+    {
+     "t": "gave the serfs their land for free",
+     "flag": true,
+     "why": "They had to pay for it over many years."
+    },
+    ". In Moldavia and Wallachia, Roma people ",
+    {
+     "t": "were serfs, not slaves",
+     "flag": true,
+     "why": "They were enslaved. Owners could sell them or give them away."
+    },
+    ". When private owners lost their slaves, ",
+    {
+     "t": "the state paid the owners",
+     "flag": false,
+     "why": "Correct. The payment went to owners, not to the freed people."
+    },
+    "."
+   ]
+  },
+  {
+   "id": "e2u11-l14-x7",
+   "after": 8,
+   "type": "explain",
+   "q": "A travel blog says: “For 500 years the Balkans suffered under the Turkish yoke, until freedom came in 1878.” Rewrite this as a fair paragraph. Keep the hard facts, and add what is missing.",
+   "size": "4–5 sentences",
+   "model": "The Ottoman Empire ruled the Bulgarian lands from the late 1300s to 1878. Christians and Jews could keep their religion, but they paid an extra tax and were not equal to Muslims, and for a long time the state took some Christian boys from their families. In towns such as Plovdiv, different communities also shared markets for centuries. In 1876, Ottoman irregular troops murdered thousands of Bulgarian civilians after a revolt. In the war of 1877–1878, civilians on both sides were killed. Russian and Bulgarian forces killed or drove out many Muslims. So 1878 brought freedom to some people and loss to others.",
+   "points": [
+    "Uses a neutral name for the period",
+    "Keeps real inequality or violence, and names who was responsible",
+    "Mentions everyday life or coexistence",
+    "Includes what happened to Muslims in 1877–1878, and who did it"
+   ]
+  }
+ ],
+ "apply": {
+  "intro": "These tasks use public maps and museum pages. They never ask about your own family or origin.",
+  "tasks": [
+   {
+    "t": "Find the layers of one city",
+    "how": [
+     "Choose a city anywhere in the world that has had more than one name or ruler.",
+     "On the website of a museum, a city archive or UNESCO, find at least three periods of its past.",
+     "Make a small table like the one for Plovdiv: age, rulers, and what is left. Add one community that used to live there, or still does."
+    ],
+    "write": "City… age 1… age 2… age 3… community… source…"
+   },
+   {
+    "t": "Compare two memories of one person",
+    "how": [
+     "Choose a historical leader who is honored in one country and criticized in another.",
+     "Find one page from each side, for example from a national museum, a university or a government.",
+     "Write down two facts that both pages accept. Then write down one word in each page that shows its point of view."
+    ],
+    "write": "Person… page 1… page 2… shared facts… word 1… word 2…"
+   }
+  ],
+  "proof": "A table of at least three layers of one city, with a source. Notes on two views of one person: shared facts, and words that show a point of view."
+ },
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 4 “The Islamic World”, section 4.2 “The Ottoman Empire”",
+   "note": "Read it after this lesson for the empire as a whole. Compare its words for Ottoman rule with the debate here."
+  }
+ ],
+ "sources": [
+  {
+   "t": "UNESCO Tentative Lists, The Ancient Plovdiv (Bulgaria, 2004), and the 2018 entry on the Bishop’s Basilica and mosaics of Philippopolis (whc.unesco.org/fr/listesindicatives/6287)",
+   "url": "https://whc.unesco.org/en/tentativelists/1948"
+  },
+  {
+   "t": "Popek, K. (2021), Liberation and exile: The fate of civilians during the Russo-Turkish War of 1877–1878 in Bulgarian and Turkish historiography, Prace Historyczne 148(3): 515–533",
+   "url": "https://doi.org/10.4467/20844069PH.21.035.14011"
+  },
+  {
+   "t": "Koyuncu, A. (2013), The Population of the Eastern Rumelia Prior to the Russo-Ottoman War of 1877–1878 (in Turkish), Avrasya Etüdleri 44: 177–208 (gives the estimates of Turan and McCarthy)",
+   "url": "https://dergipark.org.tr/en/download/article-file/422104"
+  },
+  {
+   "t": "Butterwick, R. (2021), The Constitution of 3 May 1791: Testament of the Polish-Lithuanian Commonwealth, Polish History Museum (University College London repository)",
+   "url": "https://discovery.ucl.ac.uk/10127078/8/Konstytucja_en_www.pdf"
+  },
+  {
+   "t": "YIVO Encyclopedia of Jews in Eastern Europe, Poland before 1795",
+   "url": "https://yivoencyclopedia.org/article.aspx/Poland/Poland_before_1795"
+  },
+  {
+   "t": "Glaser, A. M. (ed.) (2015), Stories of Khmelnytsky: Competing Literary Legacies of the 1648 Ukrainian Cossack Uprising, Stanford University Press (introduction)",
+   "url": "https://www.sup.org/books/history/stories-khmelnytsky/excerpt/introduction"
+  },
+  {
+   "t": "Hajdarpašić, E. (2008), Out of the Ruins of the Ottoman Empire: Reflections on the Ottoman Legacy in South-eastern Europe, Middle Eastern Studies 44(5): 715–734",
+   "url": "https://remotesupport.luc.edu/media/lucedu/history/pdfs/Edin_Hajdarpasic_Ottoman_Legacy.pdf"
+  },
+  {
+   "t": "O’Rourke, S. (2017), The Emancipation of the Serfs in Europe, in The Cambridge World History of Slavery, vol. 4, Cambridge University Press",
+   "url": "https://eprints.whiterose.ac.uk/124853/1/The_Emancipaton_of_Sefs_in_Europe_.pdf"
+  },
+  {
+   "t": "Council of Europe, Factsheets on Romani History: Wallachia and Moldavia",
+   "url": "https://rm.coe.int/wallachia-and-moldavia-factsheets-on-romani-history/16808b19be"
+  },
+  {
+   "t": "Raffensperger, C. (2022), article on Kyivan Rus, Ukraine and Russia, Origins, Ohio State University",
+   "url": "https://origins.osu.edu/read/kyiv-rus-ukraine-russia"
+  }
+ ]
+},
   {id:"e2u11-l4", title:"The Atlantic slave trade: scale, systems and human cost", minutes:90,
    hook:{q:"From 1501 to 1866, about 10.7 million enslaved Africans arrived alive in the Americas. Which region received the most?", options:["The United States","Brazil","Mexico","Canada"], answer:1, reveal:"**Brazil**, with about 4.8 to 4.9 million people, nearly half of all those who arrived. The mainland of North America, later the United States, received about 388,000, under 4 percent. The figures come from the Trans-Atlantic Slave Trade Database (SlaveVoyages). This lesson explains who ran the trade, how large it was, and what it meant for the people forced into it."},
    goals:[
@@ -421,7 +1746,7 @@ ICA.addUnit({
       {lead:"In his autobiography, published in London in 1789, Olaudah Equiano described the day his childhood ended."},
       "He wrote that he was born in Essaka, an Igbo village in today’s southeastern Nigeria. When he was about eleven, kidnappers seized him and his sister while the two children were alone in the family compound.",
       "The kidnappers soon separated the two children. Equiano was sold several times on a journey of months to the coast. There he was put on a European slave ship.",
-      "He survived the crossing to Barbados and was later sold to a British naval officer. He bought his own freedom in 1766 and became a leading campaigner against the trade (lesson 5).",
+      "He survived the crossing to Barbados and was later sold to a British naval officer. He bought his own freedom in 1766 and became a leading campaigner against the trade (lesson 7).",
       "The historian Vincent Carretta found a baptism record and a navy record that give Equiano’s birthplace as Carolina, so some scholars question whether he was born in Africa. Others argue that his account fits what is known of Igbo life. Either way, his book gave British readers an account of the trade from the side of the people it was done to.",
       "This lesson gives the numbers of the Atlantic slave trade. Behind each number was a person like Equiano."
     ]},
@@ -461,7 +1786,7 @@ ICA.addUnit({
       "Textbooks often describe a [[triangular-trade|triangular trade]]. Ships left Europe with cloth, guns, metal goods and alcohol. On the African coast, traders exchanged these goods for captives. Ships then crossed the Atlantic, a voyage called the [[middle-passage|Middle Passage]]. In the Americas, captains sold the survivors and loaded sugar, tobacco or cotton for the voyage back to Europe.",
       {fig:'<svg viewBox="0 0 340 320"><defs><marker id="e2u11-l4-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-soft" x="110" y="10" width="120" height="50" rx="8" stroke-width="2"/><text x="170" y="40" text-anchor="middle">Europe</text><rect class="d-sage" x="10" y="196" width="130" height="50" rx="8" stroke-width="2"/><text x="75" y="226" text-anchor="middle">The Americas</text><rect class="d-gold" x="200" y="196" width="130" height="50" rx="8" stroke-width="2"/><text x="265" y="226" text-anchor="middle">West Africa</text><path class="d-ink" d="M210 62 L258 190" stroke-width="2" marker-end="url(#e2u11-l4-ar)"/><path class="d-rose" d="M198 221 L146 221" stroke-width="3" marker-end="url(#e2u11-l4-ar)"/><path class="d-ink" d="M80 192 L128 66" stroke-width="2" marker-end="url(#e2u11-l4-ar)"/><text class="s" x="246" y="112">cloth, guns,</text><text class="s" x="246" y="128">metal goods</text><text class="s" x="12" y="112">sugar, tobacco,</text><text class="s" x="12" y="128">cotton</text><text class="s" x="170" y="270" text-anchor="middle">Middle Passage: enslaved people</text><text class="s" x="170" y="300" text-anchor="middle">Also direct routes: Brazil ↔ Angola</text></svg>', alt:"A triangle of arrows. Europe to West Africa: cloth, guns, metal goods. West Africa to the Americas, a thick arrow marked Middle Passage: enslaved people. The Americas to Europe: sugar, tobacco, cotton. A note says there were also direct routes between Brazil and Angola.", cap:"The “triangular trade” model. Many voyages, especially to Brazil, went directly between the Americas and Africa."},
       "The triangle is a simplification. Much of the trade to Brazil ran directly between Brazilian ports, such as Rio de Janeiro and Salvador, and Angola or the Bight of Benin. Ships carried Brazilian tobacco and rum to Africa and returned with captives. Historians call this the South Atlantic system.",
-      "Profits flowed to many places. They went to shipowners, merchants, insurers and bankers in European cities, to planters in the Americas, and to the governments that taxed sugar and tobacco. Historians still debate how much these profits contributed to Europe’s later industrial growth (lesson 8)."
+      "Profits flowed to many places. They went to shipowners, merchants, insurers and bankers in European cities, to planters in the Americas, and to the governments that taxed sugar and tobacco. Historians still debate how much these profits contributed to Europe’s later industrial growth (lesson 10)."
     ]},
     {h:"What enslaved people lived through", body:[
       "Behind every number is a person with a name, a family and a home. Most names are lost, because traders recorded people as cargo. The voyage records that survive rarely give a name at all.",
@@ -476,7 +1801,7 @@ ICA.addUnit({
       "Almost half of all captives went to Brazil, yet very few of them were ever able to write their own stories. One who did was Mahommah Gardo Baquaqua.",
       {table:[["When","What happened"],["1820s or about 1830","Born in Djougou, a trading town in today’s Benin, to a Muslim family. The exact year is unknown."],["About 1845","Captured, taken to the coast and shipped to Pernambuco, in northeast Brazil"],["1845–1847","Enslaved by a baker, then put to work on a trading ship from Rio de Janeiro"],["1847","His ship sails to New York. With help from local abolitionists, he escapes."],["1854","His life story is published in Detroit, written and edited from his words by the abolitionist Samuel Moore"]]},
       "Historians describe his book as the only known life story written by a person who had been enslaved in Brazil.",
-      "Enslaved people were not only victims. They built families and communities under extreme limits. They kept and reshaped languages, religions, music and foods from West and Central Africa. Religions such as Candomblé in Brazil and Vodou in Haiti, and many foods and musical forms across the Americas, grew from these traditions. Lesson 5 looks at how they resisted.",
+      "Enslaved people were not only victims. They built families and communities under extreme limits. They kept and reshaped languages, religions, music and foods from West and Central Africa. Religions such as Candomblé in Brazil and Vodou in Haiti, and many foods and musical forms across the Americas, grew from these traditions. Lesson 7 looks at how they resisted.",
       {tip:"The SlaveVoyages site also has an African Names Database, built from records of people freed from slave ships in the 1800s. It gives some of the people back their names."}
     ]},
     {h:"Where you’ll see this: memory and data", body:[
@@ -582,12 +1907,12 @@ ICA.addUnit({
         "**Nat Turner’s rebellion**, Virginia, 1831.",
         "**The Malê revolt**, Salvador, Brazil, 1835, led by enslaved and free Muslim Africans."
       ]},
-      "Samuel Sharpe, from the opening scene, was among those executed after the Christmas Rebellion. His plan began as a strike, a form of protest that workers would use again in the industrial world (lesson 9).",
-      "The greatest revolt of all, in the French colony of Saint-Domingue from 1791, destroyed slavery there and created the independent state of Haiti in 1804. Lesson 7 tells that story. For enslavers everywhere, Haiti became a warning. For enslaved people, it became a hope.",
+      "Samuel Sharpe, from the opening scene, was among those executed after the Christmas Rebellion. His plan began as a strike, a form of protest that workers would use again in the industrial world (lesson 11).",
+      "The greatest revolt of all, in the French colony of Saint-Domingue from 1791, destroyed slavery there and created the independent state of Haiti in 1804. Lesson 9 tells that story. For enslavers everywhere, Haiti became a warning. For enslaved people, it became a hope.",
       {key:"Abolition was not a gift from above. Enslaved people’s resistance made slavery costly and dangerous, and it pushed governments to act."}
     ]},
     {h:"Abolitionist movements", body:[
-      "Organized campaigns against slavery grew in the late 1700s. They drew on religious beliefs, Enlightenment ideas of natural rights (lesson 6) and the testimony of people who had been enslaved.",
+      "Organized campaigns against slavery grew in the late 1700s. They drew on religious beliefs, Enlightenment ideas of natural rights (lesson 8) and the testimony of people who had been enslaved.",
       {list:[
         "**Early religious protest.** In 1688, Quakers in Germantown, Pennsylvania, wrote one of the first known protests against slavery in the English colonies.",
         "**Black writers and organizers.** In London, Ottobah Cugoano published *Thoughts and Sentiments on the Evil of Slavery* (1787). Olaudah Equiano’s autobiography (1789) became a bestseller. They and others worked together as the Sons of Africa.",
@@ -605,14 +1930,14 @@ ICA.addUnit({
       "Abolition came in two steps in most places: first the trade was banned, then slavery itself. Dates differ by country.",
       {fig:'<svg viewBox="0 0 340 400"><line class="d-ink" x1="70" y1="16" x2="70" y2="388" stroke-width="2"/><circle class="d-gold" cx="70" cy="30" r="6" stroke-width="2"/><text x="86" y="26">1794</text><text class="s" x="86" y="42">France abolishes (restored 1802)</text><circle class="d-rose" cx="70" cy="80" r="6" stroke-width="2"/><text x="86" y="76">1804</text><text class="s" x="86" y="92">Haiti: independence, no slavery</text><circle class="d-soft" cx="70" cy="130" r="6" stroke-width="2"/><text x="86" y="126">1807–1808</text><text class="s" x="86" y="142">Britain and US ban the trade</text><circle class="d-sage" cx="70" cy="180" r="6" stroke-width="2"/><text x="86" y="176">1833–1838</text><text class="s" x="86" y="192">British colonies: Act, then apprenticeship</text><circle class="d-sage" cx="70" cy="230" r="6" stroke-width="2"/><text x="86" y="226">1848</text><text class="s" x="86" y="242">France abolishes again</text><circle class="d-sage" cx="70" cy="280" r="6" stroke-width="2"/><text x="86" y="276">1863, 1865</text><text class="s" x="86" y="292">Dutch colonies; United States</text><circle class="d-sage" cx="70" cy="330" r="6" stroke-width="2"/><text x="86" y="326">1886</text><text class="s" x="86" y="342">Cuba (Spanish colony)</text><circle class="d-lup" cx="70" cy="376" r="6" stroke-width="2"/><text x="86" y="372">1888</text><text class="s" x="86" y="388">Brazil, the last in the Americas</text></svg>', alt:"A timeline of abolition running down the page. In 1794, France ended slavery; Napoleon brought it back in 1802. In 1804, Haiti became independent without slavery. In 1807 and 1808, Britain and the United States banned the slave trade. In British colonies, the Act came in 1833 and apprenticeship lasted to 1838. In 1848, France ended slavery again. The Dutch colonies followed in 1863 and the United States in 1865. Cuba, a Spanish colony, ended it in 1886. Brazil, the last in the Americas, ended it in 1888.", cap:"Ending slavery in the Americas took almost a century, from Haiti to Brazil."},
       "Brazil ended its slave trade in 1850 under British pressure. Its law of 1871 freed children born to enslaved mothers, and the Golden Law of May 13, 1888 ended slavery.",
-      "In Britain’s case, the Slavery Abolition Act of 1833 took effect on August 1, 1834. Formerly enslaved people over six were made unpaid “apprentices” tied to the estates, until full freedom in 1838. Parliament voted £20 million to compensate the owners, as the UK National Archives and UCL’s Legacies of British Slavery project record. This is called [[compensated-emancipation|compensated emancipation]]. Haiti, too, was made to pay its former colonizer, as lesson 7 explains.",
+      "In Britain’s case, the Slavery Abolition Act of 1833 took effect on August 1, 1834. Formerly enslaved people over six were made unpaid “apprentices” tied to the estates, until full freedom in 1838. Parliament voted £20 million to compensate the owners, as the UK National Archives and UCL’s Legacies of British Slavery project record. This is called [[compensated-emancipation|compensated emancipation]]. Haiti, too, was made to pay its former colonizer, as lesson 9 explains.",
       {ex:"Question: who gained and who lost from the British Act of 1833?\n\n1. List the groups: enslaved people, slave owners, British taxpayers, abolitionists.\n2. For each, ask what the law gave and what it took. Enslaved people gained legal freedom, but only after unpaid apprenticeship and with no land or money. Owners received £20 million. Taxpayers paid. Abolitionists won their main goal but criticized the apprenticeship.\n3. Conclude: the Act ended slavery in law, and its terms protected owners’ wealth.\n\nCommon mistake: judging a law only by its title, without reading its terms.", label:"Example: reading the terms of abolition"}
     ]},
     {h:"Why did abolition happen? A debate", body:[
       "Historians agree on the dates. They disagree about the main causes.",
       {table:[["Explanation","Main argument","Main criticism"],["Humanitarian","Religious and moral campaigners changed public opinion and Parliament.","Leaves out enslaved people and economic interests."],["Economic decline (Eric Williams, *Capitalism and Slavery*, 1944)","Slavery became less profitable, so British elites abandoned it.","Seymour Drescher (*Econocide*, 1977) showed that British slavery still made money when it ended."],["Resistance","Revolts such as Haiti and the Christmas Rebellion of 1831–32 made slavery dangerous and costly.","Revolts were often crushed; the link to each law is debated."]]},
       "Most historians now combine these explanations. Resistance, mass campaigns, changing ideas and economic interests all played a part, in different mixes in different countries.",
-      "Freedom in law did not bring equality. Many freed people stayed tied to plantations as poorly paid workers or sharecroppers. Planters and colonial governments brought in [[indentured-labour|indentured laborers]], mostly from India and China, to replace them (lesson 12). Racist laws and ideas continued for generations."
+      "Freedom in law did not bring equality. Many freed people stayed tied to plantations as poorly paid workers or sharecroppers. Planters and colonial governments brought in [[indentured-labour|indentured laborers]], mostly from India and China, to replace them (lesson 14). Racist laws and ideas continued for generations."
     ]},
     {h:"Where you’ll see this: petitions, boycotts and records", body:[
       {table:[["Then","Now"],["Petitions with hundreds of thousands of names, sent to Parliament","Online petitions. On the UK Parliament’s petitions website, petitions with enough signatures get a response from the government and can be debated in Parliament."],["Refusing to buy sugar grown by enslaved people","Consumer boycotts, and campaigns that ask buyers to check where products come from"],["Compensation records kept by the British state","UCL’s Legacies of British Slavery project, which records who received compensation in the 1830s"],["The news of freedom reaching enslaved people in Texas on June 19, 1865","Juneteenth, a US federal holiday since 2021"]]}
@@ -740,7 +2065,7 @@ ICA.addUnit({
       {list:[
         "In Istanbul, İbrahim Müteferrika received permission from the Ottoman sultan in 1727 to print books in Ottoman Turkish. His press printed works on history, geography and science from 1729.",
         "In Japan, rangaku scholars studied Dutch books on medicine, the stars and maps, as the warm-up question described.",
-        "In the Americas, rebels used Enlightenment ideas against European rulers (lesson 7). In Saint-Domingue, Black rebels took the idea of rights for all more seriously than the French government did."
+        "In the Americas, rebels used Enlightenment ideas against European rulers (lesson 9). In Saint-Domingue, Black rebels took the idea of rights for all more seriously than the French government did."
       ]},
       {ex:"Claim: “The Enlightenment was a purely European event that others later copied.”\n\n1. Find evidence against it: Müteferrika’s press in Istanbul; rangaku in Japan; revolutionaries in Haiti and Latin America who changed the ideas.\n2. Find what is true in the claim: many core texts were written in Europe.\n3. Write a balanced sentence: “Many key Enlightenment texts were written in Europe. But its ideas were debated, changed and extended in many places. Sometimes people took them further than their authors meant.”\n\nCommon mistake: jumping to the opposite claim, that Europe played no special role.", label:"Example: testing a big claim"},
       {h:"Istanbul’s first Ottoman Turkish press"},
@@ -751,7 +2076,7 @@ ICA.addUnit({
       "Enlightenment writers spoke of universal rights, but most did not apply them to everyone.",
       {list:[
         "**Women.** Rousseau argued that women should be educated mainly to please and serve men. Mary Wollstonecraft answered him in *A Vindication of the Rights of Woman* (1792). In France, Olympe de Gouges wrote a *Declaration of the Rights of Woman and of the Female Citizen* (1791). The revolutionary government executed her in 1793.",
-        "**Slavery.** Locke owned shares in the Royal African Company, which traded enslaved Africans (lesson 4). A 2025 study argues that the shares came to him from other people, probably as payment for his work, not as a direct investment, and that he later sold them all. Many thinkers condemned slavery in principle but did little against it. Some, such as Diderot and the authors of Raynal’s *History of the Two Indies*, attacked it strongly.",
+        "**Slavery.** Locke owned shares in the Royal African Company, which traded enslaved Africans (lesson 6). A 2025 study argues that the shares came to him from other people, probably as payment for his work, not as a direct investment, and that he later sold them all. Many thinkers condemned slavery in principle but did little against it. Some, such as Diderot and the authors of Raynal’s *History of the Two Indies*, attacked it strongly.",
         "**Race.** Some leading thinkers wrote racist ideas. David Hume, in a footnote to his essay “Of National Characters” (1753 edition), claimed that non-white people were naturally inferior. Kant also wrote about a hierarchy of races in the 1770s and 1780s. Scholars disagree about what this means for his philosophy. Pauline Kleingeld (2007) argues that he dropped the hierarchy in the 1790s and condemned colonial injustice. Charles Mills argued that racist ideas were central to his thought. Later writers built on such claims to create [[scientific-racism|scientific racism]], which used the language of science to justify slavery and colonial rule."
       ]},
       "Historians do not agree on how to judge this. Some argue that the Enlightenment’s ideas of equal rights gave later movements, from abolitionists to anti-colonial leaders, their strongest arguments. Others argue that its ideas of reason and progress were also used to rank peoples and justify empire. Both can be true at once.",
@@ -986,7 +2311,7 @@ ICA.addUnit({
         "**The Americas.** British mills needed raw cotton. From the early 1800s, most of it came from the southern United States, where enslaved people grew and picked it. The historian Sven Beckert calls this system “war capitalism”: industry built on land taken from Indigenous peoples and on enslaved labor.",
         "**Britain.** Mills in Lancashire spun and wove the cotton with machines, and sold the cloth around the world, including in India."
       ]},
-      "So the new factories were not separate from slavery and empire. They were connected to them through the raw material they used and the markets they sold to. Lesson 11 returns to what this meant for Indian weavers.",
+      "So the new factories were not separate from slavery and empire. They were connected to them through the raw material they used and the markets they sold to. Lesson 13 returns to what this meant for Indian weavers.",
       {h:"When the cotton stopped: Lancashire, 1861–1865"},
       "During the US Civil War (1861–1865), the Union navy blockaded the ports of the Southern states, and little raw cotton reached Britain. In 1861 many Southern planters and officials had also held back cotton on purpose, hoping to pressure Britain to support the Confederacy. Many Lancashire mills closed or cut hours, and many thousands of workers lost all or part of their pay. Historians call this the Lancashire Cotton Famine.",
       {table:[["Date","Event"],["December 31, 1862","At a meeting in Manchester’s Free Trade Hall, workers vote to support the Union and the end of slavery, though the blockade had cost many of them their work."],["January 19, 1863","President Abraham Lincoln writes to the “working-men of Manchester”, praising their stand."],["Today","A monument in Manchester shows words from both the workers’ message and Lincoln’s letter."]]},
@@ -1373,7 +2698,7 @@ ICA.addUnit({
       {lead:"Empires were old. What changed after about 1870 was the speed and scale of conquest."},
       "[[imperialism|Imperialism]] means extending a state’s power over other peoples. Historians use the term [[new-imperialism|new imperialism]] for the rapid expansion of European powers, the United States and Japan from about 1870 to 1914. In those years they took control of most of Africa, Southeast Asia and the Pacific islands. Some ruled directly as [[colonialism|colonies]]; others controlled weaker states through loans and treaties, a form called [[informal-empire|informal empire]].",
       {table:[["Motives (as leaders stated them or as historians identify them)","Means"],["Raw materials: rubber, cotton, palm oil, copper, gold","Steamships and railways"],["Markets and places to invest","The telegraph, for fast orders from capitals"],["Strategic bases and rivalry between powers","Quinine, a drug that reduced deaths from malaria among European troops"],["National prestige","Machine guns, such as the Maxim gun (1884)"],["Missionary work and the claim of a “civilizing mission”, based on racist ideas","Local soldiers recruited into colonial armies"]]},
-      "The claim of a “civilizing mission” was how many colonizers described their aims. Historians quote it to explain their thinking, not to accept it. It rested on the false belief that colonized peoples were inferior, the [[scientific-racism|scientific racism]] that lesson 6 described.",
+      "The claim of a “civilizing mission” was how many colonizers described their aims. Historians quote it to explain their thinking, not to accept it. It rested on the false belief that colonized peoples were inferior, the [[scientific-racism|scientific racism]] that lesson 8 described.",
       {h:"Your turn 1"},
       "As you read, note for each case who made the decisions: a government, a ruler, a company or an army officer. You will use your notes in the last part."
     ]},
@@ -1543,7 +2868,7 @@ ICA.addUnit({
         "**Exporters of food and raw materials** grew rich, such as Argentina, Australia and Canada. They sold wheat, beef and wool to Europe, often from land taken from Indigenous peoples.",
         "**Workers in Europe** gained from cheap imported food. But farmers in Europe faced falling prices, and many emigrated.",
         "**Colonies** were often made to produce one or two export crops, such as cotton, rubber or cocoa, which left them exposed when world prices fell.",
-        "**Industrial and non-industrial regions** moved further apart. The [[great-divergence|Great Divergence]] of lesson 8 grew wider."
+        "**Industrial and non-industrial regions** moved further apart. The [[great-divergence|Great Divergence]] of lesson 10 grew wider."
       ]},
       "Governments disagreed about trade. Britain followed [[free-trade|free trade]] after repealing its tariffs on grain, the Corn Laws, in 1846. Germany raised tariffs in 1879, and the United States kept high tariffs to protect its new industries. International Relations, Unit 23, and Economics, Units 13–16, explain the arguments on each side.",
       "The first globalization ended with World War I in 1914. War closed borders and cut trade, and most countries suspended the gold standard. World trade then took decades to recover: in 1950 its share of world output was still below the 1913 level, and only by 1973 was it well above it. Unit 12 tells that story."
@@ -1592,7 +2917,7 @@ ICA.addUnit({
       {t:"“Which date is the most important?”", why:"Dates matter, but they do not tell you whether an account is fair or accurate."},
       {t:"“Which country is to blame for everything?”", why:"The unit looks for the specific people behind each event."}
     ]},
-    {id:"e2u11-l12-x6", after:7, type:"explain", q:"Explain how events from at least two earlier lessons of this unit prepared the way for the first globalization of 1870–1914.", size:"4–5 sentences", model:"The voyages and the silver trade of lessons 1 to 3 had already linked every inhabited continent by 1571. The Industrial Revolution of lesson 8 produced steamships, railways and telegraphs. These made trade and migration much cheaper and faster after 1870. The end of slavery (lesson 5) led planters and colonial governments to hire indentured workers from India and China. The new empires of lesson 11 gave a few powers control of large regions, which they organized around exports. Together these made a world economy with very uneven gains.", points:["Links at least two earlier lessons to the first globalization","Mentions technology from industrialization","Mentions labor or migration systems (for example indenture after abolition)","Notes that gains were uneven"]}
+    {id:"e2u11-l12-x6", after:7, type:"explain", q:"Explain how events from at least two earlier lessons of this unit prepared the way for the first globalization of 1870–1914.", size:"4–5 sentences", model:"The voyages and the silver trade of lessons 1 to 4 had already linked every inhabited continent by 1571. The Industrial Revolution of lesson 10 produced steamships, railways and telegraphs. These made trade and migration much cheaper and faster after 1870. The end of slavery (lesson 7) led planters and colonial governments to hire indentured workers from India and China. The new empires of lesson 13 gave a few powers control of large regions, which they organized around exports. Together these made a world economy with very uneven gains.", points:["Links at least two earlier lessons to the first globalization","Mentions technology from industrialization","Mentions labor or migration systems (for example indenture after abolition)","Notes that gains were uneven"]}
    ],
    apply:{
     intro:"These tasks close the unit by using what you learned on real sources.",
@@ -1654,13 +2979,13 @@ ICA.addUnit({
       {t:"The Royal Society in London", why:"This is in Europe, so it supports her claim."},
       {t:"Montesquieu’s *The Spirit of the Laws*", why:"This is a French work, so it does not correct her claim."}
     ]},
-    {id:"e2u11-cp07", lesson:"e2u11-l7", level:3, q:"A podcast says the French Revolution “ended slavery because of its ideals”. Which account combines lessons 5 and 7 best?", options:[
+    {id:"e2u11-cp07", lesson:"e2u11-l7", level:3, q:"A podcast says the French Revolution “ended slavery because of its ideals”. Which account combines lessons 7 and 9 best?", options:[
       {t:"France abolished it in 1794 under pressure from revolt, restored it in 1802 and ended it in 1848.", ok:true, why:"Right. It shows the role of enslaved people’s revolt and the reversal."},
       {t:"France never abolished slavery at any point.", why:"France abolished it twice, in 1794 and 1848."},
       {t:"The rebels ended slavery in all French colonies in 1789, with no pressure from the colonies or the people held there.", why:"The 1789 Declaration did not end slavery in the colonies. France ended it in 1794, under pressure."},
       {t:"Slavery ended in France’s colonies because Britain asked it to in 1807.", why:"Britain banned its own trade in 1807; French abolition followed different events."}
     ]},
-    {id:"e2u11-cp08", lesson:"e2u11-l8", level:2, q:"Kenji says British cotton mills prove that industry grew from “British genius alone”. Which fact from lessons 4 and 8 together challenges this most?", options:[
+    {id:"e2u11-cp08", lesson:"e2u11-l8", level:2, q:"Kenji says British cotton mills prove that industry grew from “British genius alone”. Which fact from lessons 6 and 10 together challenges this most?", options:[
       {t:"Watt patented his engine in 1769.", why:"This is a British invention, so it does not challenge his claim."},
       {t:"Steam railways opened in 1825 and 1830 and carried the mills’ cloth to the ports.", why:"This is another British development; it does not show outside links."},
       {t:"Their cotton was grown by enslaved people in the US South.", ok:true, why:"Right. British factories depended on enslaved labor in the Americas."},
@@ -1672,13 +2997,13 @@ ICA.addUnit({
       {t:"The United States, from the Haymarket protesters in Chicago in 1886", why:"Haymarket was a labor rally; it did not create state insurance."},
       {t:"Germany, from the conservative Bismarck in the 1880s", ok:true, why:"Right. Bismarck introduced health, accident and old-age insurance partly to weaken the socialists."}
     ]},
-    {id:"e2u11-cp10", lesson:"e2u11-l10", level:3, q:"Fatima reads that the Meiji government “unified an ancient nation” and also “absorbed the Ryukyu Kingdom in 1879”. Using lessons 8 and 10, what is the best interpretation?", options:[
+    {id:"e2u11-cp10", lesson:"e2u11-l10", level:3, q:"Fatima reads that the Meiji government “unified an ancient nation” and also “absorbed the Ryukyu Kingdom in 1879”. Using lessons 10 and 12, what is the best interpretation?", options:[
       {t:"The two statements cannot both be true.", why:"They can: Japan had older shared traditions and also expanded and built its nation after 1868."},
       {t:"It drew on old traditions, but built the nation and its borders after 1868.", ok:true, why:"Right. Nation-building and industrialization went together, and the borders were not fixed."},
       {t:"Japan had no national government before 1945.", why:"The Meiji state was a strong national government from 1868."},
       {t:"The Ryukyu Kingdom joined Japan in 1603.", why:"It was absorbed in 1879, as Okinawa Prefecture."}
     ]},
-    {id:"e2u11-cp11", lesson:"e2u11-l11", level:3, q:"A history textbook says: “The famine of 1876–78 in India was caused by drought; nothing could have been done.” Using lessons 11 and 12, which response is most accurate?", options:[
+    {id:"e2u11-cp11", lesson:"e2u11-l11", level:3, q:"A history textbook says: “The famine of 1876–78 in India was caused by drought; nothing could have been done.” Using lessons 13 and 14, which response is most accurate?", options:[
       {t:"Agree: drought is a natural event, so no policy mattered.", why:"The record documents policy choices, and many historians argue that they made the famine deadlier."},
       {t:"Disagree: there was no drought at all.", why:"A drought did trigger the crop failures."},
       {t:"Drought triggered it, but many historians argue that Lytton’s policies made it far deadlier.", ok:true, why:"Right. Global markets and documented policy choices shaped who died."},
@@ -1692,9 +3017,272 @@ ICA.addUnit({
     ]}
   ],
   codex:[
+{
+ "id": "eastern-europe-between-empires",
+ "title": "Eastern Europe between empires (about 1569–1861)",
+ "aka": [
+  "Polish-Lithuanian Commonwealth",
+  "Cossack Hetmanate",
+  "partitions of Poland"
+ ],
+ "tags": [
+  "history",
+  "early modern",
+  "Eastern Europe",
+  "Eurasia"
+ ],
+ "summary": "Poland-Lithuania, the Cossack Hetmanate and the empires that divided them, with the history of serfdom in the region.",
+ "levels": {
+  "starter": [
+   "From 1569, Poland and Lithuania formed one large state, the Commonwealth. Its nobles elected the king. It had one of the largest Jewish communities in the world. Most peasants were serfs.",
+   "In 1648, Cossacks led by Bohdan Khmelnytsky revolted and set up their own state, the Hetmanate. Rebel forces murdered thousands of Jews. Russia slowly took over the Hetmanate. In 1772, 1793 and 1795, Russia, Prussia and Austria divided the Commonwealth.",
+   {
+    "key": "Poles, Ukrainians, Lithuanians, Belarusians, Russians and Jews remember these states in different ways."
+   }
+  ],
+  "builder": [
+   "**The Commonwealth.** Nobles were 5–8% of the people. Each elected king swore to respect their rights. From 1652, one member could stop parliament. The Constitution of May 3, 1791 tried to repair the state, and it was in force for less than fifteen months.",
+   "**The Hetmanate.** It existed from 1648 to 1782. The agreement of 1654 put it under the tsar, and its rights were reduced each time a new hetman was chosen. The treaty of 1667 divided it between Poland and Russia.",
+   "**Serfdom.** Lords in the Russian Empire could demand three to six days of work a week. The law of 1861 freed about 22 million serfs on private estates. The government paid the lords, and the peasants repaid the government over about fifty years."
+  ],
+  "pro": [
+   "The agreement of 1654 is one of the most debated events in the region. The Encyclopedia of Ukraine calls the Hetmanate “nominally” a vassal of Muscovy. Soviet leaders celebrated the 300th anniversary in 1954 as a reunion. Read each account for its date and its purpose.",
+   "Shaul Stampfer’s work on 1648 is a good model of demographic criticism. The size of the population sets an upper limit on the number of deaths.",
+   "Historians use the phrase “second serfdom” for the harder serfdom of Eastern Europe. Shane O’Rourke (2017) links it partly to the military needs of the Russian state, as well as to the grain trade."
+  ]
+ },
+ "related": [
+  "early-modern-empires",
+  "reformation-and-toleration",
+  "nationalism-and-nation-states"
+ ],
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 4, section 4.2 “The Ottoman Empire” (for the southern neighbor of these states)"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Butterwick, R. (2021), The Constitution of 3 May 1791, Polish History Museum",
+   "url": "https://discovery.ucl.ac.uk/10127078/8/Konstytucja_en_www.pdf"
+  },
+  {
+   "t": "Encyclopedia of Ukraine, Hetman state",
+   "url": "https://www.encyclopediaofukraine.com/pages%5CH%5CE%5CHetmanstate.htm"
+  },
+  {
+   "t": "O’Rourke, S. (2017), The Emancipation of the Serfs in Europe, Cambridge World History of Slavery, vol. 4",
+   "url": "https://eprints.whiterose.ac.uk/124853/1/The_Emancipaton_of_Sefs_in_Europe_.pdf"
+  }
+ ],
+ "checked": "2026-12"
+},
+{
+ "id": "ottoman-balkans",
+ "title": "The Balkans under Ottoman rule",
+ "aka": [
+  "Ottoman yoke",
+  "Turkish yoke",
+  "Rumelia",
+  "Filibe"
+ ],
+ "tags": [
+  "history",
+  "early modern",
+  "Balkans",
+  "Eurasia"
+ ],
+ "summary": "What Ottoman rule meant for people in the Balkans, and why historians argue about words such as “yoke” and “tolerance”.",
+ "levels": {
+  "starter": [
+   "The Ottoman Empire ruled much of the Balkans from the late 1300s to the 1800s. Christians and Jews could keep their religion and run many of their own affairs. They also paid an extra tax and were not equal to Muslims.",
+   "The state took some Christian boys to be soldiers or officials. It punished revolts with force. At the same time, people of different religions shared towns and markets.",
+   {
+    "key": "Neither “five centuries of darkness” nor “perfect tolerance” is a fair summary."
+   }
+  ],
+  "builder": [
+   "**One city.** Boykov’s study of Ottoman tax registers shows that the central government rebuilt Filibe (Plovdiv) and brought settlers from Anatolia. By the 1800s, rich Orthodox families led the city’s Christian community, and Greek and Bulgarian speakers argued over the church.",
+   "**Devshirme.** It was a forced levy. A 2022 study by Ivana Đordić adds details from the 1500s and 1600s: some villages were exempt, some Muslims were taken too, and some boys asked to join.",
+   "**The end.** Greece, Serbia and Bulgaria became separate states in the 1800s. In 1876, Ottoman irregular troops murdered thousands of Bulgarian civilians. In 1877–1878, Ottoman forces killed many Bulgarian civilians, and Russian and Bulgarian forces killed or drove out even more Muslims."
+  ],
+  "pro": [
+   "Bulgarian historians disagree about names. Valery Kolev (2015) defends “Turkish slavery” as an old and fitting term. Stefan Detchev (2024) describes a national story in which Bulgarians “survived the Ottoman domination”, and newer research that stresses Ottoman reforms.",
+   "Edin Hajdarpašić (2008) points out that Bosnian Muslim writers built an opposite story of a glorious age. Hajdarpašić sees both as national projects. The early Turkish Republic, for its part, also turned away from the Ottoman past.",
+   "A careful method is to ask about one place, one group and one century at a time."
+  ]
+ },
+ "related": [
+  "early-modern-empires",
+  "nationalism-and-nation-states",
+  "eastern-europe-between-empires"
+ ],
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 4, section 4.2 “The Ottoman Empire”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Hajdarpašić, E. (2008), Out of the Ruins of the Ottoman Empire, Middle Eastern Studies 44(5)",
+   "url": "https://remotesupport.luc.edu/media/lucedu/history/pdfs/Edin_Hajdarpasic_Ottoman_Legacy.pdf"
+  },
+  {
+   "t": "Detchev, S. (2024), Bulgarian Historiography after 1989, Contemporary European History 33(3): 902–908",
+   "url": "https://www.cambridge.org/core/product/2F61D3BAAE75B7B7E25105D12F21D1E5"
+  },
+  {
+   "t": "Kolev, V. (2015), article on the term “Turkish slavery” (in Bulgarian), History 23(2): 170–179",
+   "url": "https://journals.azbuki.bg/history/otnovo-za-termina-tursko-robstvo/pdf"
+  },
+  {
+   "t": "Boykov, G. (2004), Demographic Features of Ottoman Upper Thrace: A Case Study on Filibe, Tatar Pazarcık and İstanimaka (1472–1614), Bilkent University (abstract)",
+   "url": "https://repository.bilkent.edu.tr/items/2bd9c50f-10a3-4115-80a9-7c6121cd4902/full"
+  },
+  {
+   "t": "Kukić, L. and Arslantas, Y. (2025), Peasants into Muslims: Poverty and Conversions to Islam in Ottoman Bosnia, Economic History Review",
+   "url": "https://ehs.org.uk/article/peasants-into-muslims-poverty-and-conversions-to-islam-in-ottoman-bosnia/"
+  },
+  {
+   "t": "Supplement to the London Gazette, September 19, 1876, p. 5143 (British report on the killings of 1876, with Batak)",
+   "url": "https://thegazette.co.uk/London/issue/24365/page/5143/data.pdf"
+  },
+  {
+   "t": "Bulgarian News Agency (BTA), April 1876 Uprising: Backgrounder (compares the death estimates)",
+   "url": "https://www.bta.bg/en/news/culture/1109471-april-1876-uprising-backgrounder"
+  },
+  {
+   "t": "Đordić, I. (2022), Devshirme as a Desirable Practice, Pro tempore 17: 393–401 (abstract)",
+   "url": "https://hrcak.srce.hr/en/clanak/435213"
+  }
+ ],
+ "checked": "2026-12"
+},
+{
+ "id": "renaissance-and-its-world",
+ "title": "The Renaissance and other centers of its time",
+ "aka": [
+  "Italian Renaissance",
+  "Timurid Renaissance"
+ ],
+ "tags": [
+  "history",
+  "early modern",
+  "art",
+  "Eurasia"
+ ],
+ "summary": "What the Italian Renaissance was, how it was linked to Byzantium and the Islamic world, and why historians debate the label.",
+ "levels": {
+  "starter": [
+   "The Renaissance was a movement in art and learning that began in Italy in the 1300s. Scholars called humanists studied ancient Greek and Roman books. Rich cities, rulers and popes paid artists.",
+   "It was not the only center of its time. Samarkand and Herat, Istanbul, Korea and Ming China also had famous artists, scholars and builders.",
+   {
+    "key": "Say where, when and for whom when you use the word “Renaissance”."
+   }
+  ],
+  "builder": [
+   "**Links.** Venice sent Gentile Bellini to the court of Sultan Mehmed II in 1479. Christian universities read Averroes (Ibn Rushd). Greek scholars from Byzantium taught in Italy.",
+   "**Timurid centers.** Timur made Samarkand his capital in 1370 and brought craftsmen there from conquered lands. Herat later became the capital. Its arts reached a high point under Sultan Husain Baiqara (ruled 1470–1506).",
+   "**After the Timurids.** The Shaibanids, Ottomans, Safavids and Mughals all took up parts of this tradition."
+  ],
+  "pro": [
+   "In a 2023 essay for the American Historical Association, Edward Muir describes the term as loose and flattering to the people who invented it. Jacob Burckhardt gave it its classic form in the 1800s. Alternatives such as “late medieval” and “early modern” are more neutral, but Muir finds them bland.",
+   "Joan Kelly’s question of the 1970s, whether women had a Renaissance, changed the field. The usual answer has moved from “no” to “a limited yes”, as scholars have published many texts by women of the period.",
+   "The word travels. People speak of a Timurid Renaissance and a Harlem Renaissance. Each use praises a period, so ask who chose the word, and why."
+  ]
+ },
+ "related": [
+  "scholarship-islamic-world",
+  "historiography-and-revision",
+  "reformation-and-toleration"
+ ],
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 5, section 5.1 “The Protestant Reformation” (the part on humanism)"
+  }
+ ],
+ "sources": [
+  {
+   "t": "The Metropolitan Museum of Art, The Art of the Timurid Period (ca. 1370–1507)",
+   "url": "https://www.metmuseum.org/essays/the-art-of-the-timurid-period-ca-1370-1507"
+  },
+  {
+   "t": "Muir, E. W. (2023), On the Renaissance, Perspectives on History, American Historical Association",
+   "url": "https://historians.org/perspectives-article/on-the-renaissance-reflecting-on-the-history-of-rebirth-december-2023"
+  },
+  {
+   "t": "National Gallery, London, Gentile Bellini, The Sultan Mehmet II (1480)",
+   "url": "https://www.nationalgallery.org.uk/paintings/gentile-bellini-the-sultan-mehmet-ii"
+  }
+ ],
+ "checked": "2026-12"
+},
+{
+ "id": "reformation-and-toleration",
+ "title": "The Reformation, religious wars and early toleration",
+ "aka": [
+  "Protestant Reformation",
+  "Catholic Reformation",
+  "Counter-Reformation"
+ ],
+ "tags": [
+  "history",
+  "early modern",
+  "religion"
+ ],
+ "summary": "How western Christianity divided after 1517, how the Catholic Church reformed itself, what the wars cost, and what early toleration laws did and did not do.",
+ "levels": {
+  "starter": [
+   "In 1517 Martin Luther attacked the sale of indulgences. He taught that faith alone saves. By the end of the century, western Christianity was divided into Catholic, Lutheran, Reformed, Anglican and Anabaptist churches.",
+   "The Catholic Church reformed itself at the Council of Trent, which opened in 1545. It banned the sale of indulgences and improved the training of priests.",
+   {
+    "key": "Religious wars killed millions. Some states then wrote rules for living with more than one church."
+   }
+  ],
+  "builder": [
+   "**Who chose?** The Peace of Augsburg (1555) let princes in the Holy Roman Empire choose Catholic or Lutheran worship for their lands. The Peace of Westphalia (1648) added Calvinism and took this power away from the princes.",
+   "**Cost.** Peter Wilson estimates that at least 5 million people died in the Empire in 1618–1648, about a fifth of its people. The population reached its old level again only around 1713.",
+   "**Toleration.** Transylvania protected free preaching in 1568. Nobles in Poland-Lithuania agreed in 1573 to keep the peace between churches, and kings swore to it from 1576. Historians often call it exceptionally tolerant. Maciej Ptaszyński (2024) questions that view. UNESCO added the Warsaw document to its Memory of the World register in 2003."
+  ],
+  "pro": [
+   "Famous laws often carry later legends. Mihály Balázs (2013) shows that the 1568 law of Torda does not list any churches. The first list of four “received” religions comes from 1595. A law of 1570 had already ordered the punishment of heresy, and Romanians were told to follow a Protestant bishop.",
+   "Wilson rejects the idea that the Thirty Years’ War was mainly religious, and points to the political structure of the Empire. Other historians give religion more weight. Describe the debate; don’t choose one cause without evidence.",
+   "Present each church by its own beliefs. “Counter-Reformation” stresses the answer to Protestants. “Catholic Reformation” stresses reform that had its own Catholic roots. Many historians use both terms."
+  ]
+ },
+ "related": [
+  "renaissance-and-its-world",
+  "sovereignty",
+  "early-modern-empires"
+ ],
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 5, section 5.1 “The Protestant Reformation”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Balázs, M. (2013), Tolerant Country – Misunderstood Laws, Hungarian Historical Review 2(1)",
+   "url": "https://hunghist.org/83-articles/146-2013-1-balazs"
+  },
+  {
+   "t": "Wilson, P. H. (2018), lecture on the Thirty Years’ War, Gresham College (transcript)",
+   "url": "https://www.gresham.ac.uk/sites/default/files/2018-05-23_PeterWilson_ThirtyYearsWar-T.pdf"
+  },
+  {
+   "t": "OpenStax, World History Volume 2, section 5.1 The Protestant Reformation",
+   "url": "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
+  }
+ ],
+ "checked": "2026-12"
+},
     {id:"columbian-exchange", title:"The Columbian Exchange and the population collapse in the Americas", aka:["Great Dying","Columbian Exchange"], tags:["history","early modern","Americas"], summary:"The movement of plants, animals, diseases and people between the Americas and Afro-Eurasia after 1492, and the collapse of Indigenous populations that came with conquest.",
      levels:{
-      starter:["Before 1492, the Americas and Afro-Eurasia had developed separately for thousands of years. After Columbus’s voyage, plants, animals and germs crossed the Atlantic in both directions. The historian Alfred Crosby called this the **Columbian Exchange** in 1972.","From the Americas came maize, potatoes, cassava, tomatoes, chili peppers, cacao and tobacco. From Afro-Eurasia came wheat, sugarcane, coffee, horses, cattle and pigs, and also diseases such as smallpox, measles and influenza.","For the peoples of the Americas, the exchange was a catastrophe. A 2019 study estimated that about 60 million people lived there in 1492, and that about 90 percent of the population was lost in the following century.",{key:"The exchange changed diets everywhere. Its deadliest part was disease, made worse by conquest, forced labor and enslavement."},"Use this entry with lesson 2 of Unit 11."],
+      starter:["Before 1492, the Americas and Afro-Eurasia had developed separately for thousands of years. After Columbus’s voyage, plants, animals and germs crossed the Atlantic in both directions. The historian Alfred Crosby called this the **Columbian Exchange** in 1972.","From the Americas came maize, potatoes, cassava, tomatoes, chili peppers, cacao and tobacco. From Afro-Eurasia came wheat, sugarcane, coffee, horses, cattle and pigs, and also diseases such as smallpox, measles and influenza.","For the peoples of the Americas, the exchange was a catastrophe. A 2019 study estimated that about 60 million people lived there in 1492, and that about 90 percent of the population was lost in the following century.",{key:"The exchange changed diets everywhere. Its deadliest part was disease, made worse by conquest, forced labor and enslavement."},"Use this entry with lesson 3 of Unit 11."],
       builder:["**Estimates.** No one counted the population of the Americas in 1492. Published estimates have ranged from very low figures (Kroeber, 1939) to about 112 million (Dobyns). Koch and colleagues (2019) combined more than a hundred regional estimates and gave a central figure of 60.5 million, with a middle range of about 45 to 78 million. OpenStax *World History* gives about 75 million.","**Responsibility.** Disease killed most victims, but it did not act alone. The Spanish crown granted colonists Indigenous labor through the encomienda. Conquistadors such as Hernán Cortés (Tenochtitlan, 1521) and Francisco Pizarro (the Inca Empire, from 1532) waged wars of conquest. From the 1570s, colonial officials used the mita to force Indigenous men into the silver mines of Potosí; UNESCO records about 13,500 mita workers there in the 1600s. War, hunger, overwork and displacement made people far more likely to die of disease.","**Effects elsewhere.** American crops spread across Africa, Asia and Europe. Maize and cassava became staples in Africa; sweet potatoes and maize spread in China. Historians debate how much these crops added to population growth.","**How to write about it.** Name the actors where the record shows them, give the scale as a range with its source, and list causes together: epidemics, war, forced labor, enslavement and famine. Avoid phrases such as “millions died after contact”, which hide who acted.","**A check for any source.** Does it give a range or a single number? Does it say where the number comes from? Does it explain the deaths only by disease? Does it include Indigenous accounts, such as the Nahuatl-language records of the conquest of Mexico?"],
       pro:["**Debates.** Historians such as David Jones criticize the idea of “virgin soil epidemics” because it can present the deaths as a biological accident and hide the social conditions created by conquest. Scholars also debate the word **genocide**: some apply it to the whole process, others to particular campaigns of killing and removal, and others prefer terms such as “the Great Dying”.","**Earth-system effects.** Koch and colleagues argued that the regrowth of forests on abandoned farmland took up carbon dioxide and contributed to cooling around 1600. Other scientists debate how large this effect was.","**Contemporary critics.** Bartolomé de las Casas, who had held an encomienda, condemned Spanish cruelty in *A Short Account of the Destruction of the Indies* (1552). The Spanish crown’s New Laws of 1542 banned the enslavement of Indigenous people, but colonists resisted them and forced labor continued in other forms.","**Reading figures.** Always ask for the range, the method and the date of an estimate, and check whether a source names those responsible.","**Regional variety.** The timing and size of the collapse varied by region. The Caribbean islands, the first places of sustained contact, suffered the earliest and most complete losses. Some highland and remote populations recovered sooner. Regional studies often disagree with hemisphere-wide estimates.","**Long-term effects.** Historians link the collapse to the growth of African slavery in the Americas, as colonists sought new workers, and to the spread of European settlement onto lands that had been farmed and managed by Indigenous peoples for thousands of years."]},
      related:["early-modern-empires","atlantic-slavery-and-abolition"], read:[{book:"owh2", where:"Chapter 5, section 5.2 “Crossing the Atlantic”, and Chapter 6, section 6.1 “European Colonization in the Americas”"}],
@@ -1715,55 +3303,145 @@ ICA.addUnit({
      sources:[{t:"SlaveVoyages: Trans-Atlantic Slave Trade Estimates", url:"https://legacy.slavevoyages.org/assessment/estimates"},{t:"NEH, Humanities magazine (2010): Gross Injustice", url:"https://www.neh.gov/humanities/2010/septemberoctober/feature/gross-injustice"},{t:"UCL Legacies of British Slavery: Context", url:"https://www.ucl.ac.uk/lbs/project/context/"}], checked:"2026-12"},
     {id:"science-and-enlightenment", title:"The Scientific Revolution and the Enlightenment", aka:["Age of Reason","Scientific Revolution"], tags:["history","ideas","early modern"], summary:"New ways of studying nature (about 1540–1700) and the 1700s movement for reason, rights and toleration, with their global roots and their exclusions.",
      levels:{
-      starter:["Between about 1540 and 1700, scholars in Europe changed how nature was studied. They relied on observation, experiment and mathematics. Copernicus argued that the Earth goes around the Sun (1543); Galileo used a telescope (1609–10); Newton explained motion and gravity (1687).","In the 1700s, the **Enlightenment** applied this confidence in reason to government and society. Thinkers argued for natural rights, government by consent, separation of powers and religious toleration.","These ideas built on older knowledge from the Islamic world, India and China, and they were taken up and changed in many places, from Istanbul to Edo to Port-au-Prince.",{key:"The Enlightenment promised rights to all, but most of its thinkers excluded women, enslaved people and colonized peoples."},"Use this entry with lesson 6 of Unit 11, and with Political Science, Unit 17, for the social contract."],
+      starter:["Between about 1540 and 1700, scholars in Europe changed how nature was studied. They relied on observation, experiment and mathematics. Copernicus argued that the Earth goes around the Sun (1543); Galileo used a telescope (1609–10); Newton explained motion and gravity (1687).","In the 1700s, the **Enlightenment** applied this confidence in reason to government and society. Thinkers argued for natural rights, government by consent, separation of powers and religious toleration.","These ideas built on older knowledge from the Islamic world, India and China, and they were taken up and changed in many places, from Istanbul to Edo to Port-au-Prince.",{key:"The Enlightenment promised rights to all, but most of its thinkers excluded women, enslaved people and colonized peoples."},"Use this entry with lesson 8 of Unit 11, and with Political Science, Unit 17, for the social contract."],
       builder:["**Earlier roots.** Ibn al-Haytham’s *Book of Optics* tested ideas by experiment. Astronomers at Maragha and Ibn al-Shatir developed planetary models; some of Copernicus’s tools resemble theirs. Indian mathematicians developed place-value numerals with zero, and the Kerala school worked with infinite series.","**Spread.** Scientific societies (Royal Society 1660; French Academy 1666), journals, letters, the *Encyclopédie* (1751–1772) and a growing public sphere of coffeehouses, salons and newspapers spread new ideas. İbrahim Müteferrika printed books in Istanbul from 1729. Japanese rangaku scholars published the *Kaitai Shinsho* in 1774.","**Key texts.** Locke, *Two Treatises* (1689); Montesquieu, *The Spirit of the Laws* (1748); Rousseau, *The Social Contract* (1762); Smith, *The Wealth of Nations* (1776); Kant, “What Is Enlightenment?” (1784).","**Institutions mattered.** Scientists shared results so others could test them, through letters, journals and societies. This made knowledge public and open to checking, an idea still central to science today.","**Women in science.** Some women took part despite being excluded from universities and societies. Émilie du Châtelet translated Newton’s *Principia* into French with her own commentary (published 1759). Maria Sibylla Merian studied and drew insects in Suriname (1705).","**Religion.** Many scientists, including Newton, were deeply religious. Conflicts such as Galileo’s trial were about authority and interpretation, not a simple war between science and faith."],
       pro:["**Was it a revolution?** Steven Shapin (1996) argued that the change was gradual, varied and tied to older ideas. Others defend the term because the period changed scientific institutions and methods decisively.","**Exclusions.** Wollstonecraft (1792) and Olympe de Gouges (1791) demanded rights for women; the French revolutionary government executed de Gouges in 1793. Locke held shares in the Royal African Company. Hume added a racist footnote to “Of National Characters” (1753 edition), and Kant wrote about a hierarchy of races, though Pauline Kleingeld (2007) argues that he gave it up in the 1790s. Such claims fed later scientific racism.","**Interpretations.** Some historians see Enlightenment universalism as the source of later emancipation movements; others stress its role in justifying empire. Sebastian Conrad (2012) argues for a global history of the Enlightenment, shaped by connections and by people outside Europe who used and changed its ideas.","**Reading primary sources.** When you read an Enlightenment text, ask who the author meant by “men” or “the people”. Many texts that speak of universal rights were written by people who accepted slavery or the exclusion of women. Others, such as Condorcet, argued for extending rights more widely.","**Spread through translation.** Ideas changed as they were translated. Rangaku scholars chose which Dutch books to translate; Ottoman, Persian and Arabic readers met European ideas through their own debates about reform. Historians increasingly study these exchanges in both directions."]},
      related:["age-of-revolutions","social-contract-theories","adam-smith"], read:[{book:"owh2", where:"Chapter 7, sections 7.1 “The Enlightenment” and 7.2 “The Exchange of Ideas in the Public Sphere”"}],
      sources:[{t:"OpenStax, World History Volume 2, 7.1 The Enlightenment", url:"https://openstax.org/books/world-history-volume-2/pages/7-1-the-enlightenment"},{t:"Stanford Encyclopedia of Philosophy: Enlightenment", url:"https://plato.stanford.edu/entries/enlightenment/"}], checked:"2026-12"},
     {id:"age-of-revolutions", title:"The age of revolutions (1770s–1820s)", aka:["Atlantic revolutions","Haitian Revolution","Latin American independence"], tags:["history","revolution","Atlantic world"], summary:"The American, French, Haitian and Latin American revolutions: causes, key documents, and who gained and who did not.",
      levels:{
-      starter:["Between the 1770s and the 1820s, revolutions changed the governments of most of the Atlantic world. They are called the **Atlantic revolutions**.","The **American Revolution** (1775–1783) created the United States. The **French Revolution** (from 1789) ended absolute monarchy and declared the rights of man. The **Haitian Revolution** (1791–1804) ended slavery in Saint-Domingue and created Haiti. Wars in **Spanish America** (1808–1826) created many new states, and Brazil separated from Portugal in 1822.","All spoke of liberty and rights, but they gave rights to different groups.",{key:"For each revolution, ask: who led it, who gained rights, and who was left out?"},"Use this entry with lesson 7 of Unit 11. The key documents are the US Declaration of Independence (1776), the French Declaration of the Rights of Man and of the Citizen (1789) and Haiti’s Declaration of Independence (1804)."],
+      starter:["Between the 1770s and the 1820s, revolutions changed the governments of most of the Atlantic world. They are called the **Atlantic revolutions**.","The **American Revolution** (1775–1783) created the United States. The **French Revolution** (from 1789) ended absolute monarchy and declared the rights of man. The **Haitian Revolution** (1791–1804) ended slavery in Saint-Domingue and created Haiti. Wars in **Spanish America** (1808–1826) created many new states, and Brazil separated from Portugal in 1822.","All spoke of liberty and rights, but they gave rights to different groups.",{key:"For each revolution, ask: who led it, who gained rights, and who was left out?"},"Use this entry with lesson 9 of Unit 11. The key documents are the US Declaration of Independence (1776), the French Declaration of the Rights of Man and of the Citizen (1789) and Haiti’s Declaration of Independence (1804)."],
       builder:["**Causes.** Long-term: Enlightenment ideas, war debts after the Seven Years’ War (1756–1763), and unequal rights and slavery. Short-term triggers: tax laws, France’s debt crisis of 1789, Napoleon’s invasion of Spain in 1808.","**Limits.** The US Constitution protected slavery (the three-fifths clause; the slave trade allowed until 1808). French women did not gain the vote until 1944, and Napoleon restored slavery in 1802. In Spanish America, criollo elites gained most; many Indigenous communities lost land.","**Haiti.** About 500,000 enslaved people, 40,000 white people and 30,000 free people of color lived in Saint-Domingue around 1789 (OpenStax). The revolt began in August 1791. Toussaint Louverture led it; Napoleon’s forces seized him in 1802 and he died in prison in 1803. Dessalines declared independence on January 1, 1804.","**France.** The Estates-General met in May 1789; the Bastille fell on July 14; the Declaration of the Rights of Man followed in August. France became a republic in 1792. During the Terror (1793–1794), revolutionary courts officially sentenced about 17,000 people to death (16,594 in the usual count), and many more died in prisons and in the Vendée war. Napoleon took power in 1799.","**Spanish America.** Napoleon’s invasion of Spain in 1808 broke the link between the colonies and the crown. Criollo-led councils took power. Hidalgo’s call to revolt (1810), Bolívar’s and San Martín’s campaigns, and the Battle of Ayacucho (1824) ended Spanish rule on the mainland. Brazil became an independent empire in 1822.","**Who gained.** Mostly men with property, and in Spanish America mostly criollo elites. In Haiti, formerly enslaved people."],
       pro:["**The indemnity.** In 1825 Charles X demanded 150 million francs, backed by warships, as the price of recognition. It was reduced to 90 million in 1838 and paid off in 1878; the loans taken to pay it were paid off in the 20th century (National Library of France). Historians and economists debate its long-term effect on Haiti’s development.","**Connections.** The revolutions influenced one another: French aid to the Americans deepened France’s debt; the French Revolution’s language was taken further in Saint-Domingue; Haiti’s president Pétion supplied Bolívar in 1816 on condition that he free enslaved people.","**Interpretations.** Older accounts centered the American and French cases. Historians now place Haiti at the center of the age of revolutions as the one revolution that ended slavery and colonial rule together.","**Contested numbers.** Death tolls for the Terror, the Vendée war, the Haitian Revolution and the Latin American wars are uncertain. Give official figures with their source and say what they leave out.","**Comparative questions.** Why did slavery end in Haiti in 1804 but survive in the United States until 1865 and in Brazil until 1888? Historians point to who led each revolution, how dependent elites were on slavery, and how the wars were fought. Comparing cases this way is one of the main tools of historical explanation."]},
      related:["science-and-enlightenment","atlantic-slavery-and-abolition","nationalism-and-nation-states"], read:[{book:"owh2", where:"Chapter 7, section 7.3 “Revolutions: America, France, and Haiti”, and Chapter 8 “Revolutions in Latin America”"}],
      sources:[{t:"National Library of France (BnF): Haiti’s independence debt", url:"https://heritage.bnf.fr/france-ameriques/en/haiti-independence-debt-article"},{t:"OpenStax, World History Volume 2, 7.3 Revolutions: America, France, and Haiti", url:"https://openstax.org/books/world-history-volume-2/pages/7-3-revolutions-america-france-and-haiti"}], checked:"2026-12"},
     {id:"industrial-revolution", title:"The Industrial Revolution", aka:["industrialization","Great Divergence"], tags:["history","economy","industry"], summary:"The shift to machine production powered by coal and steam, which began in Britain around the 1760s, the debate about why it began there, and how it spread.",
      levels:{
-      starter:["For most of history, energy came from muscle, wind, water and wood. From about the 1760s, in Britain, machines driven first by water and then by coal-fired steam engines began to make goods in factories. This is the **Industrial Revolution**.","Key steps include Newcomen’s steam engine (1712), Watt’s improved engine (1769), Arkwright’s mill at Cromford (1771) and steam railways (1825, 1830).","Industry spread to Belgium, France, the German states and the United States, and later to Russia, India, Egypt and Japan.",{key:"Industrialization raised output per person far above anything in earlier history, and changed work, cities and the environment."},"Use this entry with lesson 8 of Unit 11. The economic side of these questions is explained in Economics, Units 13–16."],
+      starter:["For most of history, energy came from muscle, wind, water and wood. From about the 1760s, in Britain, machines driven first by water and then by coal-fired steam engines began to make goods in factories. This is the **Industrial Revolution**.","Key steps include Newcomen’s steam engine (1712), Watt’s improved engine (1769), Arkwright’s mill at Cromford (1771) and steam railways (1825, 1830).","Industry spread to Belgium, France, the German states and the United States, and later to Russia, India, Egypt and Japan.",{key:"Industrialization raised output per person far above anything in earlier history, and changed work, cities and the environment."},"Use this entry with lesson 10 of Unit 11. The economic side of these questions is explained in Economics, Units 13–16."],
       builder:["**A global industry.** Cotton was the leading early industry. Parliament restricted Indian cloth imports with the Calico Acts (1700, 1721). Raw cotton came mainly from the US South, grown by enslaved people; Sven Beckert calls this “war capitalism”.","**Why Britain?** Robert Allen (2009): high wages and cheap coal made labor-saving machines profitable. Joel Mokyr (2009): an “industrial Enlightenment” of useful knowledge. North and Weingast (1989): institutions after 1688. Kenneth Pomeranz (2000): coal and colonies released Britain from land and energy limits; his book made the term “Great Divergence” widely used. Eric Williams (1944): slavery’s profits. Nicholas Crafts (2010) called Allen’s and Mokyr’s accounts “complementary rather than competing”.","**Spread.** Japan’s Meiji government built model factories such as the Tomioka Silk Mill (1872), with French machinery; UNESCO notes it helped make Japan the leading exporter of raw silk.","**Before and after.** Before industrialization, most people farmed and most goods were made by hand at home or in small workshops. After it, more people worked for wages in factories, mines and mills, at a pace set by clocks and machines, and more lived in cities.","**The Second Industrial Revolution.** From about 1870, steel, chemicals, electricity, the telephone and oil-powered engines created new industries. Germany and the United States led it, often through large companies and research laboratories."],
       pro:["**Timing of divergence.** Pomeranz placed the Great Divergence after about 1750, comparing Britain with China’s Yangzi Delta. Other economic historians, using wage and output data, argue that northwest Europe was already ahead earlier. The debate turns on data quality and on which regions are compared.","**Slavery and industry.** Estimates of slave-trade profits as a share of British investment are often small, which some use against Williams. Others argue that the relevant link is broader: slave-grown cotton, colonial markets and credit networks.","**Environment.** Industrial pollution produced early environmental conflicts, such as the campaign led by Tanaka Shōzō over the Ashio copper mine in Japan, and began the long rise in atmospheric carbon dioxide.","**India’s textile industry.** Historians debate how far British policy, as opposed to machine competition, caused the decline of Indian handloom weaving in the 1800s. Both played a part; the Calico Acts show that protection helped British industry at the start, and colonial rule later shaped India’s trade.","**Measuring growth.** British growth rates in the early Industrial Revolution were slower than older accounts suggested. Economic historians such as Crafts revised them downward in the 1980s. Faster growth came after about 1830, as steam power spread. The revision changed the picture from a sudden “take-off” to a gradual acceleration."]},
      related:["industrial-society-and-labor","first-globalization"], read:[{book:"owh2", where:"Chapter 6, section 6.3 “Capitalism and the First Industrial Revolution”, and Chapter 9, section 9.1 “The Second Industrial Revolution”"}],
      sources:[{t:"Crafts (2010), Explaining the First Industrial Revolution: Two Views, CAGE working paper, University of Warwick", url:"https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/10.2010_craftsindustrial.pdf"},{t:"UNESCO World Heritage: Tomioka Silk Mill and Related Sites", url:"https://whc.unesco.org/en/list/1449/"}], checked:"2026-12"},
     {id:"industrial-society-and-labor", title:"Industrial society: work, labor movements and socialism", aka:["labor movement","trade unions","Factory Acts","socialism"], tags:["history","labor","ideologies"], summary:"Living and working conditions in industrial cities, child labor laws, the rise of labor movements, and the main socialist and reform responses.",
      levels:{
-      starter:["Industry drew people into fast-growing cities, where housing, water and sewers lagged behind. Factory workers often worked twelve or more hours a day, and children worked in mills and mines.","Workers organized **labor unions**, cooperatives and political movements. Governments passed the first labor laws, such as Britain’s Factory Act of 1833 and Mines Act of 1842.","Thinkers and movements offered different answers: utopian socialism, Marxist socialism, anarchism, social democracy, Christian social teaching and liberal or conservative reform.",{key:"Many workers’ rights common today, such as limits on hours and bans on child labor, were won through long struggles in the 1800s."},"Use this entry with lesson 9 of Unit 11. Political Science, Unit 17, compares the ideologies in more depth."],
+      starter:["Industry drew people into fast-growing cities, where housing, water and sewers lagged behind. Factory workers often worked twelve or more hours a day, and children worked in mills and mines.","Workers organized **labor unions**, cooperatives and political movements. Governments passed the first labor laws, such as Britain’s Factory Act of 1833 and Mines Act of 1842.","Thinkers and movements offered different answers: utopian socialism, Marxist socialism, anarchism, social democracy, Christian social teaching and liberal or conservative reform.",{key:"Many workers’ rights common today, such as limits on hours and bans on child labor, were won through long struggles in the 1800s."},"Use this entry with lesson 11 of Unit 11. Political Science, Unit 17, compares the ideologies in more depth."],
       builder:["**The 1833 Act** (UK National Archives): no children under nine in textile mills; at most nine hours a day for ages 9–13 and twelve for ages 13–18; no night work for children; two hours of school a day; four inspectors.","**Labor milestones.** Combination Acts repealed (1824); Tolpuddle (1834); Chartism (from 1838); Rochdale cooperative (1844); Haymarket (1886) and the call for May Day demonstrations (1889); the London match workers’ strike (1888); silk workers’ strikes in Kōfu, Japan (1886).","**Ideas.** Marx and Engels, *The Communist Manifesto* (1848); Marx, *Capital*, vol. 1 (1867); Pope Leo XIII, *Rerum Novarum* (1891). Bismarck’s social insurance: health (1883), accident (1884), old age (1889).","**Beyond Britain.** Labor movements grew in many countries: Germany’s Social Democratic Party became a mass party; American unions formed federations; in Japan, women silk workers in Kōfu struck in 1886, and unions formed in the late 1890s before a police law of 1900 restricted them.","**Women workers.** Women and girls made up much of the textile workforce in Britain, the United States and Japan. They organized strikes such as the London match workers’ strike of 1888, and they were often paid less than men for similar work.","**Cooperatives.** The Rochdale shop of 1844 shared profits among its members; cooperatives spread to farming, banking and housing worldwide."],
       pro:["**The standard of living debate.** Optimists stress rising real wages and cheaper goods; pessimists stress urban mortality, long hours and the loss of skilled trades. Most recent estimates suggest British real wages rose slowly until about the middle of the 1800s and faster afterward, with large differences between groups. Charles Feinstein (1998) estimated a rise of less than 15 percent in working-class living standards between the 1780s and the 1850s.","**Ideologies compared fairly.** Supporters of socialism saw common ownership as a way to end exploitation; critics argued it would weaken incentives and concentrate power. Social democrats sought reform through elections and unions; critics on each side said it went too far or not far enough. Political Science, Unit 17, compares these ideologies in detail.","**Enforcement.** Early laws were weakly enforced, which is one reason unions and reformers kept campaigning.","**Sources.** Government inquiries, factory inspectors’ reports, workers’ autobiographies, union records and novels all describe industrial work. Each has a purpose: inquiries were often designed to support or block a law, and novels shaped public feeling. Historians compare them.","**Long-term outcomes.** Limits on hours, bans on child labor, accident insurance and legal unions spread across industrial countries between the 1830s and the 1920s. The International Labour Organization, founded in 1919, set international standards. Unit 12 continues this story.","**Debates today.** Historians still argue about how much unions, laws and economic growth each contributed to better conditions."]},
      related:["industrial-revolution","karl-marx","political-ideologies"], read:[{book:"owh2", where:"Chapter 10, sections 10.2 “Life in the Industrial City” and 10.5 “Regulation, Reform, and Revolutionary Ideologies”"}],
      sources:[{t:"UK National Archives: 1833 Factory Act", url:"https://www.nationalarchives.gov.uk/education/resources/1833-factory-act/"},{t:"OpenStax, World History Volume 2, 10.5 Regulation, Reform, and Revolutionary Ideologies", url:"https://openstax.org/books/world-history-volume-2/pages/10-5-regulation-reform-and-revolutionary-ideologies"}], checked:"2026-12"},
     {id:"nationalism-and-nation-states", title:"Nationalism and the making of nation-states in the 1800s", aka:["unification of Italy","unification of Germany","nation-building","Tanzimat"], tags:["history","nationalism","19th century"], summary:"How nationalism spread after the French Revolution, how Italy and Germany were unified, how nationalism challenged empires, and how it took shape outside Europe.",
      levels:{
-      starter:["After the French Revolution, many people came to believe that sovereignty belonged to the nation and that each nation should have its own state.","Greece won independence from the Ottoman Empire (recognized 1830). Italy was unified as a kingdom in 1861 and Germany as an empire in 1871, mainly by one strong kingdom each, through diplomacy and wars.","New states then worked at **nation-building**: schools, a shared language, army service, flags and holidays.","Nationalism also grew outside Europe: in Meiji Japan, the Philippines, India, Egypt and China.",{key:"Nationalism could free peoples from empires, and it could also exclude minorities and justify wars."},"Use this entry with lesson 10 of Unit 11, and with International Relations, Unit 21, for definitions."],
+      starter:["After the French Revolution, many people came to believe that sovereignty belonged to the nation and that each nation should have its own state.","Greece won independence from the Ottoman Empire (recognized 1830). Italy was unified as a kingdom in 1861 and Germany as an empire in 1871, mainly by one strong kingdom each, through diplomacy and wars.","New states then worked at **nation-building**: schools, a shared language, army service, flags and holidays.","Nationalism also grew outside Europe: in Meiji Japan, the Philippines, India, Egypt and China.",{key:"Nationalism could free peoples from empires, and it could also exclude minorities and justify wars."},"Use this entry with lesson 12 of Unit 11, and with International Relations, Unit 21, for definitions."],
       builder:["**Debate on origins.** Modernists such as Ernest Gellner and Benedict Anderson (1983) link nations to industry, mass schooling and print. Anthony D. Smith argues that older ethnic communities and myths shaped many nations. International Studies, Unit 6, explains this debate.","**Empires respond.** The Ottoman Tanzimat (1839–1876) promised equal treatment for all subjects; Austria became Austria-Hungary in 1867; Russia pursued Russification.","**Outside Europe.** The Meiji state built national schools and conscription (1873) and absorbed the Ryukyu Kingdom (1879). José Rizal’s writings inspired the Philippine Revolution of 1896. The Indian National Congress was founded in 1885. Urabi’s movement in Egypt (1879–1882) ended with British occupation.","**Two ways of building nations.** Some nations were built mainly by states from above, through schools, armies and symbols, as in Italy, Germany and Meiji Japan. Others grew from movements against foreign rule, as in Greece, the Philippines and, later, India. Many cases mixed both.","**Symbols.** Many national flags, anthems and holidays were created or given new meaning in the 1800s. Dating a symbol is a simple way to see nation-building at work.","**The 1848 revolutions.** Uprisings in France, the German and Italian states and the Austrian Empire demanded constitutions and national rights. Most failed within a year, but they spread national ideas widely."],
       pro:["**Language as evidence.** Linguists’ estimates of how many Italians spoke standard Italian in 1861 range from about 2.5 percent (De Mauro) to about 10 percent (Castellani). Pietro Trifone (2017) reached 30 to 35 percent by also counting people with partial Italian. The figure is often used to show how much nation-building followed unification.","**Quotations.** “We have made Italy; now we must make Italians” is usually attributed to Massimo d’Azeglio, but historians note that the exact wording is uncertain.","**Two faces.** The same principle of national self-determination supported independence movements and justified forced assimilation and territorial expansion. Historians therefore study nationalism case by case, asking who defined the nation and who was left out.","**Minorities.** National unification often turned regional or minority languages into “dialects” and pressed speakers to adopt the national standard. The Ryukyuan and Ainu peoples in Japan, Poles and Danes in the German Empire, and many groups in the Russian Empire experienced this pressure.","**Avoid hindsight.** Many people in the 1800s identified first with a town, region, religion or ruler, not a nation. Historians try to recover these older loyalties instead of reading today’s national identities back into the past.","**Civic and ethnic ideas.** Some nationalists defined the nation by shared citizenship and laws; others by shared descent, language or religion. International Studies, Unit 6, calls these civic and ethnic nationalism. Most real movements mixed the two."]},
      related:["age-of-revolutions","new-imperialism","theories-of-nationalism"], read:[{book:"owh2", where:"Chapter 7, section 7.4 “Nationalism, Liberalism, Conservatism, and the Political Order”"}],
      sources:[{t:"OpenStax, World History Volume 2, 7.4 Nationalism, Liberalism, Conservatism, and the Political Order", url:"https://openstax.org/books/world-history-volume-2/pages/7-4-nationalism-liberalism-conservatism-and-the-political-order"}], checked:"2026-12"},
     {id:"new-imperialism", title:"The new imperialism and colonial rule (about 1870–1914)", aka:["Scramble for Africa","Berlin Conference","Congo Free State","colonial famines"], tags:["history","empire","colonialism"], summary:"The rapid colonial expansion of about 1870–1914: motives and means, the Berlin Conference, documented atrocities and their perpetrators, resistance, and debates about effects.",
      levels:{
-      starter:["From about 1870 to 1914, European powers, the United States and Japan took control of most of Africa, Southeast Asia and the Pacific. Historians call this the **new imperialism**.","At the **Berlin Conference** (1884–1885), fourteen states, with no African representatives, set rules for claiming African land. By 1914 only Ethiopia and Liberia were independent.","Colonial rule was enforced by violence, and some colonial governments committed mass atrocities. Colonized peoples resisted, as at the Battle of Adwa (1896), where Ethiopia defeated Italy.",{key:"Name who decided, who benefited and who paid, and give contested figures as ranges."},"Use this entry with lesson 11 of Unit 11. For the 20th-century end of these empires, see Unit 12 and International Relations, Unit 21, on decolonization."],
+      starter:["From about 1870 to 1914, European powers, the United States and Japan took control of most of Africa, Southeast Asia and the Pacific. Historians call this the **new imperialism**.","At the **Berlin Conference** (1884–1885), fourteen states, with no African representatives, set rules for claiming African land. By 1914 only Ethiopia and Liberia were independent.","Colonial rule was enforced by violence, and some colonial governments committed mass atrocities. Colonized peoples resisted, as at the Battle of Adwa (1896), where Ethiopia defeated Italy.",{key:"Name who decided, who benefited and who paid, and give contested figures as ranges."},"Use this entry with lesson 13 of Unit 11. For the 20th-century end of these empires, see Unit 12 and International Relations, Unit 21, on decolonization."],
       builder:["**Berlin.** The conference ran from November 15, 1884 to February 26, 1885. It recognized Leopold II’s Congo state, declared free navigation on the Congo and Niger, and set the rule of effective occupation. The German Foreign Office’s Political Archive notes that it drew no specific borders.","**Congo Free State (1885–1908).** Leopold II’s administration, the Force Publique and concession companies such as ABIR enforced rubber quotas with violence. Estimates of population loss range from about 1 to 10 million; officials made no reliable count of the population at the time.","**Southwest Africa (1904–1908).** German troops under Lothar von Trotha killed Herero and Nama people and held survivors in camps. Germany recognized the genocide in 2021 and pledged €1.1 billion.","**India, 1876–1878.** The government of Viceroy Lytton kept exports and taxes going and cut relief (the “Temple wage”); estimates of deaths range from about 6 to 10 million.","**Motives and means.** Leaders and writers gave reasons such as raw materials, markets, strategic bases, national prestige and a claimed “civilizing mission”, which rested on racist ideas. Steamships, railways, the telegraph, quinine against malaria and machine guns made conquest faster and cheaper.","**Asia and the Pacific.** Britain imposed opium trade on China through the Opium Wars (1839–1842, 1856–1860) and replaced company rule in India with Crown rule in 1858. France took Indochina; the Netherlands fought the Aceh War; American businessmen backed by US Marines overthrew Hawaiʻi’s queen in 1893. The United States fought a war against Filipino independence forces (1899–1902) in which as many as 200,000 Filipino civilians died. Russia conquered Central Asia (Tashkent 1865; Geok Tepe 1881). Japan took Taiwan (1895) and Korea (1910)."],
       pro:["**Resistance.** Menelik II at Adwa (1896); Samori Touré (to 1898); Yaa Asantewaa (1900); Maji Maji (1905–1907); the Aceh War (1873–1904); the Philippine–American War (from 1899); the New Zealand Wars (1845–1872).","**Effects debated.** Acemoglu, Johnson and Robinson (2001) link extractive colonial institutions to later poverty; Nunn (2008) links slave-trade losses to later income; Rodney (1972) argued colonial economies served Europe; others stress variation and local agency.","**Against the balance sheet.** Most historians reject weighing infrastructure against atrocities: the projects served colonial ends, colonized people did not choose them, and atrocities are not offset by construction. Historians debate the size and form of long-term effects, not whether documented atrocities happened.","**Sources and silences.** Colonial archives record the views of administrators, who often described resistance as “disorder”. Historians use oral histories, local-language sources, photographs and court records to recover colonized people’s experiences, and they read colonial records against their grain.","**Writing with accountability.** Name the government, ruler, company or officer responsible; give figures as ranges with the reason for uncertainty; say where historians disagree about causes or numbers; avoid passive phrases such as “millions perished” where the record shows who acted.","**Comparisons.** Colonial rule differed between empires and within them. Comparing cases helps explain why some colonies faced settler land seizure, others forced cash-crop growing, and others indirect rule through local leaders."]},
      related:["nationalism-and-nation-states","first-globalization","decolonization"], read:[{book:"owh2", where:"Chapter 9, sections 9.2 “Motives and Means of Imperialism”, 9.3 “Colonial Empires” and 9.4 “Exploitation and Resistance”"}],
      sources:[{t:"German Federal Foreign Office, Political Archive: General Act of the Berlin Conference", url:"https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"},{t:"NPR (2021): Germany officially recognizes it committed genocide in present-day Namibia", url:"https://www.npr.org/2021/05/28/1001233776/germany-officially-recognizes-it-committed-genocide-in-present-day-namibia"},{t:"Environment & Society Portal: Famines in India, Government response", url:"https://www.environmentandsociety.org/exhibitions/famines-india/government-response"}], checked:"2026-12"},
     {id:"first-globalization", title:"The first globalization (about 1870–1914)", aka:["first wave of globalization","mass migration 1846–1940"], tags:["history","globalization","migration"], summary:"The fast growth of trade, investment and migration from about 1870 to 1914: its technologies, its three great migration systems, its uneven gains and its end in 1914.",
      levels:{
-      starter:["From about 1870 to 1914, trade, investment and migration between continents grew faster than ever before. Steamships, the Suez Canal (1869), the telegraph and railways made the world smaller. Most major economies joined the gold standard.","Tens of millions of people migrated: from Europe to the Americas, from India and southern China to Southeast Asia and the Indian Ocean, and from northeast Asia and Russia to Manchuria and Siberia.","The first globalization ended with World War I in 1914.",{key:"Globalization is not new, and it can go backward."},"Use this entry with lesson 12 of Unit 11. Migration Studies (International Studies, Units 19–22) explains migration in more depth.","Its gains were very uneven, and it depended on peace between the great powers."],
+      starter:["From about 1870 to 1914, trade, investment and migration between continents grew faster than ever before. Steamships, the Suez Canal (1869), the telegraph and railways made the world smaller. Most major economies joined the gold standard.","Tens of millions of people migrated: from Europe to the Americas, from India and southern China to Southeast Asia and the Indian Ocean, and from northeast Asia and Russia to Manchuria and Siberia.","The first globalization ended with World War I in 1914.",{key:"Globalization is not new, and it can go backward."},"Use this entry with lesson 14 of Unit 11. Migration Studies (International Studies, Units 19–22) explains migration in more depth.","Its gains were very uneven, and it depended on peace between the great powers."],
       builder:["**Prices.** Kevin O’Rourke and Jeffrey Williamson (*Globalization and History*, 1999) showed that commodity prices converged across oceans as transport costs fell.","**Migration.** Adam McKeown (2004) estimated, for 1846–1940: 55–58 million from Europe to the Americas; 48–52 million from India and southern China to Southeast Asia, the Indian Ocean rim and the South Pacific; 46–51 million from northeast Asia and Russia to Manchuria, Siberia, Central Asia and Japan.","**Indenture and exclusion.** British colonial governments organized Indian indentured migration from the 1830s to 1917. The United States passed the Chinese Exclusion Act (1882); Australia passed the Immigration Restriction Act (1901). Historians call this race-based line a global color line.","**Technologies.** Steamships and refrigerated ships, the Suez Canal (1869), the transatlantic telegraph cable (1866) and railways across continents cut the cost and time of moving goods, people and information.","**The gold standard.** By about 1900 most major economies fixed their currencies to gold. This made exchange rates stable for trade and investment, but it also limited governments’ ability to respond to downturns.","**Who gained.** Exporters of food and raw materials, such as Argentina, Canada and Australia, grew rich, often on land taken from Indigenous peoples. Workers in Europe gained from cheap food, while European farmers faced falling prices. Many colonies were tied to one or two export crops."],
       pro:["**Uneven gains.** Settler economies such as Argentina, Canada and Australia grew rich on exports, often on land taken from Indigenous peoples. European farmers faced falling prices; many emigrated. Colonies were often tied to one or two export crops.","**Trade policy.** Britain kept free trade after repealing the Corn Laws (1846); Germany (1879) and the United States used tariffs to protect industry.","**Comparisons.** World trade as a share of output was still below its 1913 level in 1950 and well above it only by 1973 (WTO), which shows that globalization can reverse. Historians also debate whether 1571 or 1870 is the better starting date for a global economy; the answer depends on what is being measured.","**Migration as a two-way process.** Return migration was common: many Italian, Chinese and Indian migrants went home or moved back and forth. Remittances, the money migrants sent home, linked villages to the world economy.","**Ending.** World War I cut trade and migration, and most countries suspended the gold standard. Many returned to gold in the 1920s and left again during the Great Depression of the 1930s. Restrictions on migration tightened in the 1920s. The collapse shows that globalization depends on political choices and on peace.","**Exclusion.** Race-based laws such as the US Chinese Exclusion Act (1882) and Australia’s Immigration Restriction Act (1901) show that the age of open borders was open mainly for Europeans."]},
      related:["industrial-revolution","new-imperialism","migration-in-history"], read:[{book:"owh2", where:"Chapter 10, section 10.4 “Communities in Diaspora”"}],
      sources:[{t:"McKeown, Global Migration, 1846–1940, Journal of World History 15:2 (2004)", url:"https://www.doi.org/10.1353/JWH.2004.0026"},{t:"OpenStax, World History Volume 2, 10.4 Communities in Diaspora", url:"https://openstax.org/books/world-history-volume-2/pages/10-4-communities-in-diaspora"}], checked:"2026-12"}
   ],
   terms:[
+{
+ "id": "kyivan-rus",
+ "term": "Kyivan Rus",
+ "def": "A large medieval kingdom with its capital at Kyiv, from the late 800s to the 1200s. Ukraine, Russia and Belarus all have roots in it.",
+ "codex": "eastern-europe-between-empires"
+},
+{
+ "id": "cyrillic-alphabet",
+ "term": "Cyrillic alphabet",
+ "def": "An alphabet made in Bulgaria around 900 from Greek letters and extra signs for Slavic sounds. Many languages use it today, including Bulgarian, Ukrainian, Russian and Kazakh.",
+ "codex": "ottoman-balkans"
+},
+{
+ "id": "polish-lithuanian-commonwealth",
+ "term": "Polish-Lithuanian Commonwealth",
+ "def": "The joint state of Poland and Lithuania from 1569 to 1795. Its nobles elected the king.",
+ "codex": "eastern-europe-between-empires"
+},
+{
+ "id": "liberum-veto",
+ "term": "Liberum veto",
+ "def": "A rule in the parliament of Poland-Lithuania that let one member stop its work.",
+ "codex": "eastern-europe-between-empires"
+},
+{
+ "id": "partitions-of-poland",
+ "term": "Partitions of Poland",
+ "def": "The three steps (1772, 1793 and 1795) in which Russia, Prussia and Austria divided Poland-Lithuania between them. Austria did not take part in 1793.",
+ "codex": "eastern-europe-between-empires"
+},
+{
+ "id": "cossack-hetmanate",
+ "term": "Cossack Hetmanate",
+ "def": "A Cossack state in Ukraine, begun in 1648 under Bohdan Khmelnytsky. The Russian Empire ended it in steps between 1764 and 1782.",
+ "codex": "eastern-europe-between-empires"
+},
+{
+ "id": "serfdom",
+ "term": "Serfdom",
+ "def": "A system in which peasants were tied to a lord’s land and owed the lord work or payments. They could not leave freely.",
+ "codex": "eastern-europe-between-empires"
+},
+{
+ "id": "renaissance-humanism",
+ "term": "Humanism (Renaissance)",
+ "def": "A movement of scholars in Europe from the 1300s to the 1500s. They studied ancient Greek and Roman texts in order to improve people and society.",
+ "codex": "renaissance-and-its-world"
+},
+{
+ "id": "indulgence",
+ "term": "Indulgence",
+ "def": "In Catholic teaching, a reduction of the suffering that a soul must go through after death before heaven. The sale of indulgences started Luther’s protest in 1517.",
+ "codex": "reformation-and-toleration"
+},
+{
+ "id": "reformation",
+ "term": "Reformation",
+ "def": "The movement that began with Martin Luther in 1517 and divided western Christianity into Catholic and several Protestant churches.",
+ "codex": "reformation-and-toleration"
+},
+{
+ "id": "council-of-trent",
+ "term": "Council of Trent",
+ "def": "Meetings of Catholic bishops that opened in 1545. They made Catholic teaching clear and corrected abuses.",
+ "codex": "reformation-and-toleration"
+},
+{
+ "id": "catholic-reformation",
+ "term": "Catholic Reformation",
+ "def": "The Catholic Church’s own reforms in the 1500s and its answer to Protestantism. Also called the Counter-Reformation.",
+ "codex": "reformation-and-toleration"
+},
+{
+ "id": "edict-of-torda",
+ "term": "Edict of Torda",
+ "def": "A law of 1568 in Transylvania that protected preachers and let communities keep the preacher they wanted. It did not cover everyone.",
+ "codex": "reformation-and-toleration"
+},
+{
+ "id": "warsaw-confederation",
+ "term": "Warsaw Confederation",
+ "def": "An agreement of 1573 in Poland-Lithuania. Nobles of different churches promised to keep the peace with each other.",
+ "codex": "reformation-and-toleration"
+},
+{
+ "id": "religious-toleration",
+ "term": "Religious toleration",
+ "def": "Allowing people to follow a religion that the state or the majority does not share. In early laws, it did not usually mean equal rights.",
+ "codex": "reformation-and-toleration"
+},
     {id:"early-modern-period", term:"Early modern period", def:"A label historians use for roughly 1450 to 1750. It comes from European history, and its dates are not fixed.", codex:"early-modern-empires"},
     {id:"caravel", term:"Caravel", def:"A small, fast Portuguese sailing ship of the 1400s that could sail closer to the wind than older ships."},
     {id:"treaty-of-tordesillas", term:"Treaty of Tordesillas (1494)", def:"An agreement in which Spain and Portugal divided the lands they might claim outside Europe along a line in the Atlantic. The people who lived there were not asked.", codex:"early-modern-empires"},
@@ -1816,6 +3494,306 @@ ICA.addUnit({
     {id:"chinese-exclusion-act", term:"Chinese Exclusion Act (1882)", def:"A US law that banned most Chinese workers from entering the United States, one of several race-based laws of the period that closed doors to Asian migrants.", codex:"first-globalization"}
   ],
   bank:[
+{
+ "id": "e2u11-q79",
+ "lesson": "e2u11-l14",
+ "level": 1,
+ "q": "Where was the Cyrillic alphabet made?",
+ "options": [
+  {
+   "t": "In Kyiv, the capital of Rus",
+   "why": "Rus used the alphabet later, after it became Christian."
+  },
+  {
+   "t": "In Moscow, under the first Russian tsars",
+   "why": "The alphabet is several centuries older than the Russian tsars."
+  },
+  {
+   "t": "In Preslav, in medieval Bulgaria",
+   "ok": true,
+   "why": "Correct. It was made there around 900."
+  },
+  {
+   "t": "In Athens, by Greek teachers",
+   "why": "Many letters are Greek, but the alphabet was made in Bulgaria for Slavic writing."
+  }
+ ]
+},
+{
+ "id": "e2u11-q80",
+ "lesson": "e2u11-l14",
+ "level": 1,
+ "q": "Which three states divided Poland-Lithuania in the late 1700s?",
+ "options": [
+  {
+   "t": "Russia, Prussia and Austria",
+   "ok": true,
+   "why": "Correct. They took its land in 1772, 1793 and 1795."
+  },
+  {
+   "t": "Russia, Sweden and the Ottoman Empire",
+   "why": "All three were neighbors at some time, but only Russia took part in the partitions."
+  },
+  {
+   "t": "France, Prussia and Austria",
+   "why": "France did not take part."
+  },
+  {
+   "t": "Britain, Russia and Prussia",
+   "why": "Britain did not take part."
+  }
+ ]
+},
+{
+ "id": "e2u11-q81",
+ "lesson": "e2u11-l14",
+ "level": 2,
+ "q": "Tomás finds a birth record from 1870. It says “Warsaw, Russian Empire”. What best explains this?",
+ "options": [
+  {
+   "t": "The clerk made a mistake, because Warsaw has always been in Poland",
+   "why": "The city was Polish in culture, but there was no independent Polish state in 1870."
+  },
+  {
+   "t": "After the partitions there was no Polish state, and Russia came to rule Warsaw",
+   "ok": true,
+   "why": "Correct. Old records use the name of the state that ruled at the time."
+  },
+  {
+   "t": "The Cossack Hetmanate had taken Warsaw and joined it to Russia in 1654",
+   "why": "The Hetmanate was in Ukraine, and it had ended by 1782."
+  },
+  {
+   "t": "Poland had chosen to join Russia in order to end serfdom",
+   "why": "The neighbors divided the state. It was not a free choice."
+  }
+ ]
+},
+{
+ "id": "e2u11-q82",
+ "lesson": "e2u11-l14",
+ "level": 2,
+ "q": "A museum label says: “In 1855, the slaves were freed and compensation was paid.” The label is about Roma in Moldavia. What important fact does it hide?",
+ "options": [
+  {
+   "t": "The Roma were serfs, so the word “slaves” is wrong",
+   "why": "They were enslaved. They could be sold or given away."
+  },
+  {
+   "t": "The money came from the Ottoman sultan as a gift",
+   "why": "The lesson says that the state paid."
+  },
+  {
+   "t": "Slavery had already ended there in 1385",
+   "why": "1385 is the date of an early record of enslaved Roma in Wallachia."
+  },
+  {
+   "t": "The money went to the owners, not to the people who were freed",
+   "ok": true,
+   "why": "Correct. “Compensation was paid” does not say who received it."
+  }
+ ]
+},
+{
+ "id": "e2u11-q83",
+ "lesson": "e2u11-l14",
+ "level": 3,
+ "q": "A politician says: “Our state is the only heir of Kyivan Rus, so its old lands are ours.” Which answer fits the lesson best?",
+ "options": [
+  {
+   "t": "Rus never existed as a real state, so no country can have any link to it",
+   "why": "Rus was a real and very large kingdom."
+  },
+  {
+   "t": "Three countries have roots in Rus, and history alone does not decide today’s borders",
+   "ok": true,
+   "why": "Correct. Ukraine, Russia and Belarus all have roots in Rus, so none is its only heir. Today’s borders rest on law and treaties."
+  },
+  {
+   "t": "The claim is right if the state can show that its rulers came from the Rus royal family",
+   "why": "A family line is one tradition. It does not decide who owns land today."
+  },
+  {
+   "t": "Only Scandinavia can claim Rus, because its first rulers came from there and kept their language",
+   "why": "The rulers became Slavic, and today’s heritage is shared by three East Slavic countries."
+  }
+ ]
+},
+{
+ "id": "e2u11-q84",
+ "lesson": "e2u11-l14",
+ "level": 3,
+ "q": "Mei reads two books. One calls Ottoman rule “the yoke”. The other calls it “a model of tolerance”. What is the best next step?",
+ "options": [
+  {
+   "t": "Ask what each book says about one place, one group and one century, and what it leaves out",
+   "ok": true,
+   "why": "Correct. Both labels are too wide for 500 years. Small questions can be checked."
+  },
+  {
+   "t": "Choose the older book, because its writer was closer in time to the events that it describes",
+   "why": "Older books can carry the national feelings of their own time."
+  },
+  {
+   "t": "Take the middle: the empire was half cruel and half kind, in every place and at all times",
+   "why": "An average is not evidence. Conditions changed by place and period."
+  },
+  {
+   "t": "Reject both books, because writers with strong opinions never use any real evidence",
+   "why": "Both may contain good evidence. The label is the problem, so check the facts."
+  }
+ ]
+},
+{
+ "id": "e2u11-q73",
+ "lesson": "e2u11-l13",
+ "level": 1,
+ "q": "What did humanists in Renaissance Italy want to study?",
+ "options": [
+  {
+   "t": "The texts of ancient Greece and Rome",
+   "ok": true,
+   "why": "Correct. They believed that these texts could help people live better."
+  },
+  {
+   "t": "The sea routes to India and China",
+   "why": "Sailors and merchants studied routes. That was the topic of Lesson 1."
+  },
+  {
+   "t": "Ways to replace Christianity with a new religion",
+   "why": "Most humanists were devout Christians."
+  },
+  {
+   "t": "The laws of the Ottoman Empire",
+   "why": "Venice traded with the Ottomans, but humanism was about ancient texts."
+  }
+ ]
+},
+{
+ "id": "e2u11-q74",
+ "lesson": "e2u11-l13",
+ "level": 1,
+ "q": "What did the Council of Trent decide about indulgences?",
+ "options": [
+  {
+   "t": "They could be sold only by the pope himself",
+   "why": "Trent did not keep the sale for the pope. It banned the sale."
+  },
+  {
+   "t": "The Church would stop teaching about them completely",
+   "why": "The teaching stayed. The selling was forbidden."
+  },
+  {
+   "t": "Every Catholic had to buy one each year",
+   "why": "There was no such rule."
+  },
+  {
+   "t": "The Church kept them but banned their sale",
+   "ok": true,
+   "why": "Correct. This answered one of the complaints of 1517, while keeping the teaching."
+  }
+ ]
+},
+{
+ "id": "e2u11-q75",
+ "lesson": "e2u11-l13",
+ "level": 2,
+ "q": "In 1560, a prince in the Holy Roman Empire becomes Lutheran. Under the Peace of Augsburg (1555), what happens to the people in his lands?",
+ "options": [
+  {
+   "t": "Each family may choose any church it likes",
+   "why": "The choice belonged to the prince, not to each family."
+  },
+  {
+   "t": "They have to follow the church that the prince chooses",
+   "ok": true,
+   "why": "Correct. The Peace gave this choice to rulers. People who refused could only move away."
+  },
+  {
+   "t": "They stay Catholic, because only the pope can change a land’s religion",
+   "why": "The Peace gave Lutheran princes the right to change the religion of their lands."
+  },
+  {
+   "t": "They must join a Calvinist church",
+   "why": "Calvinism was accepted in the Empire only in 1648."
+  }
+ ]
+},
+{
+ "id": "e2u11-q76",
+ "lesson": "e2u11-l13",
+ "level": 2,
+ "q": "Which fact best supports the claim that the Italian Renaissance was connected to the Islamic world?",
+ "options": [
+  {
+   "t": "Florence and Venice were both rich city-states",
+   "why": "This is about Italy only. It shows no connection."
+  },
+  {
+   "t": "Luther’s writings were printed in thousands of copies",
+   "why": "This is about printing and the Reformation in Germany."
+  },
+  {
+   "t": "Christian universities read the philosopher Ibn Rushd of Córdoba",
+   "ok": true,
+   "why": "Correct. A Muslim scholar’s work was part of teaching in Christian Europe."
+  },
+  {
+   "t": "King Sejong introduced a new alphabet in Korea",
+   "why": "This shows another center of learning, but not a link between Italy and the Islamic world."
+  }
+ ]
+},
+{
+ "id": "e2u11-q77",
+ "lesson": "e2u11-l13",
+ "level": 3,
+ "q": "Peter Wilson argues that the Thirty Years’ War was not mainly about religion. Which fact supports this argument most directly?",
+ "options": [
+  {
+   "t": "At least 5 million people died in the Empire",
+   "why": "This shows the cost of the war, not its cause."
+  },
+  {
+   "t": "Catholic France fought on the Protestant side",
+   "ok": true,
+   "why": "Correct. If religion had decided everything, France would have joined the Catholic side."
+  },
+  {
+   "t": "The war began about a hundred years after Luther’s Ninety-five Theses",
+   "why": "The date alone doesn’t tell us what the war was about."
+  },
+  {
+   "t": "Catholics, Lutherans and Calvinists all lived in the Empire",
+   "why": "This would support a religious explanation better than Wilson’s."
+  }
+ ]
+},
+{
+ "id": "e2u11-q78",
+ "lesson": "e2u11-l13",
+ "level": 3,
+ "q": "A museum label says: “In 1573 Poland-Lithuania gave everyone full religious equality.” Which correction fits the lesson best?",
+ "options": [
+  {
+   "t": "The date is wrong: the agreement was made in 1648",
+   "why": "1573 is correct. 1648 is the Peace of Westphalia."
+  },
+  {
+   "t": "The agreement ended all Christian worship except the Catholic kind",
+   "why": "It did the opposite: it protected people of different churches."
+  },
+  {
+   "t": "It was a promise of peace that mainly protected nobles",
+   "ok": true,
+   "why": "Correct. It was important, but it did not give equal rights to everyone."
+  },
+  {
+   "t": "The agreement was never signed, so it had no effect on anyone",
+   "why": "It was adopted in 1573, and UNESCO lists the document in its Memory of the World register."
+  }
+ ]
+},
     {id:"e2u11-q01", lesson:"e2u11-l1", level:1, q:"What do historians usually mean by the “early modern period”?", options:[
       {t:"Roughly 1450 to 1750, a label taken from European history", ok:true, why:"Right. It is a convenient label with no fixed dates, and it fits some regions better than others."},
       {t:"The years after 1914, when historians say the modern world truly began", why:"The years after 1914 are usually called the 20th century or the contemporary period. Unit 12 covers them."},
@@ -2077,13 +4055,13 @@ ICA.addUnit({
     {id:"e2u11-q44", lesson:"e2u11-l8", level:1, q:"What does the term “Great Divergence” describe?", options:[
       {t:"The split between the Catholic and Protestant churches in Europe in the 1500s and 1600s", why:"That was the Reformation, a different topic."},
       {t:"When western Europe’s economies pulled ahead of Asia’s richest regions", ok:true, why:"Right. Pomeranz’s 2000 book made the term widely used."},
-      {t:"The division of Africa at the Berlin Conference", why:"That is a topic of lesson 11, not the Great Divergence."},
+      {t:"The division of Africa at the Berlin Conference", why:"That is a topic of lesson 13, not the Great Divergence."},
       {t:"The separation of Brazil from Portugal", why:"That was Brazil’s independence in 1822."}
     ]},
     {id:"e2u11-q45", lesson:"e2u11-l8", level:2, q:"What were the Calico Acts of 1700 and 1721?", options:[
       {t:"British laws limiting imports of Indian cotton cloth", ok:true, why:"Right. They show that protection, not only invention, helped British industry grow."},
       {t:"Indian laws that banned British cloth", why:"The Acts were passed by the British Parliament against Indian cloth."},
-      {t:"Laws that ended child labor", why:"Child labor laws came later, from 1833 on (lesson 9)."},
+      {t:"Laws that ended child labor", why:"Child labor laws came later, from 1833 on (lesson 11)."},
       {t:"Treaties that opened Japan to trade", why:"Japan’s treaties with Western powers came in the 1850s."}
     ]},
     {id:"e2u11-q46", lesson:"e2u11-l8", level:2, q:"How did the Meiji government help start industry in Japan?", options:[
@@ -2149,7 +4127,7 @@ ICA.addUnit({
     {id:"e2u11-q56", lesson:"e2u11-l10", level:1, q:"What was the Tanzimat?", options:[
       {t:"Ottoman reforms of 1839–1876 promising equal treatment", ok:true, why:"Right. Reformers hoped a shared Ottoman identity would hold the empire together."},
       {t:"A Japanese law on conscription that created a national army", why:"Japan introduced conscription in 1873, but that was not the Tanzimat."},
-      {t:"A treaty dividing Africa", why:"The Berlin Conference (lesson 11) is a different topic."},
+      {t:"A treaty dividing Africa", why:"The Berlin Conference (lesson 13) is a different topic."},
       {t:"A Russian policy of Russification", why:"Russification was a Russian policy. The Tanzimat was Ottoman."}
     ]},
     {id:"e2u11-q57", lesson:"e2u11-l10", level:2, q:"What do “modernist” scholars of nationalism, such as Gellner and Anderson, argue?", options:[

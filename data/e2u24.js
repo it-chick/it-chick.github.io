@@ -1141,6 +1141,685 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Collective action problems ===================== */
+  /* ---------- new Dec 2026 ---------- */
+{
+ "id": "e2u24-l13",
+ "title": "Understanding today’s wars",
+ "minutes": 85,
+ "hook": {
+  "q": "The International Court of Justice (ICJ) has cases under the Genocide Convention linked to both the war in Ukraine and the war in Gaza. As of December 2026, what had it finally decided about who committed genocide?",
+  "options": [
+   "It had found one state guilty in each case",
+   "Nothing final in either case",
+   "It had rejected both cases",
+   "It had ruled on Gaza but not on Ukraine"
+  ],
+  "answer": 1,
+  "reveal": "**Nothing final in either case.** The Court had given urgent orders in both, but those are not final rulings. Headlines often miss that difference. This lesson gives you seven questions for any current war, then uses them on Ukraine, Gaza and Sudan."
+ },
+ "goals": [
+  "Use seven questions to build a short, dated briefing on any current war",
+  "Tell a UN vote, an urgent court order, an arrest warrant and a final judgment apart",
+  "Report casualty figures with their source, date and limits",
+  "Describe the wars in Ukraine, Gaza and Sudan with documented facts, and attribute what is disputed",
+  "Follow war news with care for yourself and for people on all sides"
+ ],
+ "learn": [
+  {
+   "h": "Two votes in one hall",
+   "body": [
+    {
+     "lead": "On March 2, 2022, the UN General Assembly met in an emergency special session in New York. Six days earlier, Russia had launched its full-scale invasion of Ukraine."
+    },
+    "Ninety-six countries had put forward one text. It called for an end to the use of force and for Russian troops to leave. Abdulla Shahid, the Assembly’s president, announced the result: 141 states in favor and 5 against. Another 35 abstained.",
+    "On December 12, 2023, the Assembly voted on another war. By 153 votes to 10, with 23 abstentions, it demanded a humanitarian ceasefire in Gaza and the release of all hostages. Two proposed changes would have named Hamas. Each won more yes votes than no votes, but not the two-thirds needed.",
+    "Neither vote stopped the fighting. But both left a public record: who voted, for what, and when."
+   ]
+  },
+  {
+   "h": "Seven questions for any war",
+   "body": [
+    "Use the same seven questions every time, in the same order. Write a sentence or two for each.",
+    {
+     "fig": "<svg viewBox=\"0 0 340 392\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">A briefing card for any war</text><rect class=\"d-lup\" x=\"20\" y=\"34\" width=\"300\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"60\">1. Who is fighting, and who helps?</text><rect class=\"d-lup\" x=\"20\" y=\"82\" width=\"300\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"108\">2. How did it begin?</text><rect class=\"d-gold\" x=\"20\" y=\"130\" width=\"300\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"156\">3. What does each side say it wants?</text><rect class=\"d-sage\" x=\"20\" y=\"178\" width=\"300\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"204\">4. What have the UN and courts said?</text><rect class=\"d-rose\" x=\"20\" y=\"226\" width=\"300\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"252\">5. What is the human cost? Who counts?</text><rect class=\"d-gold\" x=\"20\" y=\"274\" width=\"300\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"300\">6. What is disputed, and by whom?</text><rect class=\"d-lup\" x=\"20\" y=\"322\" width=\"300\" height=\"42\" rx=\"8\" stroke-width=\"2\"/><text x=\"34\" y=\"348\">7. Where do things stand today?</text><text class=\"s\" x=\"170\" y=\"384\" text-anchor=\"middle\">Put a source and a date on every line.</text></svg>",
+     "alt": "A card with seven boxes, from top to bottom. One: who is fighting, and who helps? Two: how did it begin? Three: what does each side say it wants? Four: what have the UN and courts said? Five: what is the human cost, and who counts? Six: what is disputed, and by whom? Seven: where do things stand today? A note says to put a source and a date on every line.",
+     "cap": "Questions 3 and 6 are about claims, so name who makes them. The others are about the record."
+    },
+    "Two rules keep the card fair. **State documented facts plainly** and name who did what. **Attribute disputed claims** to the people who make them. Fairness doesn’t mean pretending that a well-documented event is in doubt."
+   ]
+  },
+  {
+   "h": "What a vote, an order and a warrant mean",
+   "body": [
+    "Question 4 causes the most confusion. “The UN says” can mean five different things:",
+    {
+     "table": [
+      [
+       "Record",
+       "What it is",
+       "What it is not"
+      ],
+      [
+       "[[general-assembly|General Assembly]] resolution",
+       "What a majority of states recommends",
+       "A binding order or a court ruling"
+      ],
+      [
+       "ICJ [[provisional-measures|provisional measures]]",
+       "A binding, urgent order while a case goes on",
+       "A decision on who broke the law"
+      ],
+      [
+       "ICJ [[advisory-opinion|advisory opinion]]",
+       "The Court’s legal answer to a UN body’s question",
+       "A binding judgment against a state"
+      ],
+      [
+       "ICC [[icc-arrest-warrant|arrest warrant]]",
+       "Judges see reasonable grounds to believe a person committed a crime",
+       "A conviction"
+      ],
+      [
+       "[[commission-of-inquiry|Commission of inquiry]] report",
+       "Findings by independent experts chosen by a UN body",
+       "A court judgment"
+      ]
+     ]
+    },
+    "The ICJ ({{international-courts|Unit 23}}) judges **states**. The ICC tries **individuals**."
+   ]
+  },
+  {
+   "h": "Case 1: Russia’s war against Ukraine",
+   "body": [
+    {
+     "table": [
+      [
+       "Question",
+       "The record, as of December 2026"
+      ],
+      [
+       "1. Who is fighting?",
+       "Russia’s armed forces against Ukraine’s. The United States and European states have armed Ukraine. Iran and North Korea have supplied weapons to Russia."
+      ],
+      [
+       "2. How did it begin?",
+       "Russia took and annexed Crimea in 2014, and fighting with Russian-backed forces began in eastern Ukraine. On February 24, 2022, Russia launched a full-scale invasion. Later that year it claimed to annex four more regions."
+      ],
+      [
+       "4. UN votes",
+       "The Assembly deplored Russia’s aggression (141–5) and condemned the annexations (143–5). Russia vetoed action in the Security Council."
+      ],
+      [
+       "4. ICJ",
+       "In March 2022 it ordered Russia to suspend its military operations. Russia did not."
+      ],
+      [
+       "4. ICC",
+       "Warrants for President Vladimir Putin (2023, deportation of children) and senior commanders (2024, strikes on the power system). Russia rejects the ICC’s authority."
+      ],
+      [
+       "4. UN investigators",
+       "In 2026 a commission of inquiry found that Russian authorities had committed crimes against humanity by deporting Ukrainian children. It also reported that Ukraine had detained some people irregularly and used violence against conscientious objectors when calling up soldiers."
+      ],
+      [
+       "5. Civilians killed",
+       "Almost 18,000 from February 2022 to October 2026, and almost 58,000 injured (UN human rights monitors). Casualties rose sharply in 2026, mainly because of Russian missile and drone attacks."
+      ],
+      [
+       "5. In areas Russia occupies",
+       "The UN verified 108 civilians killed from June to November 2026 and said the real number is probably much higher. Ukrainian strikes killed at least 12 civilians there in October."
+      ],
+      [
+       "5. Inside Russia",
+       "Russian authorities reported 59 civilians killed by Ukrainian attacks in October 2026. UN monitors said they could not check this figure themselves."
+      ],
+      [
+       "7. Today",
+       "The war continues. Talks led by the United States have brought no peace agreement. In December both governments agreed to short holiday pauses."
+      ]
+     ]
+    },
+    "Questions 3 and 6 are about claims:",
+    {
+     "table": [
+      [
+       "Issue",
+       "Russia’s government says",
+       "Ukraine’s government says"
+      ],
+      [
+       "What the war is about",
+       "It acted in self-defense and to protect people in Donetsk and Luhansk. The growth of NATO, the Western military alliance, threatens it.",
+       "It is resisting an unprovoked war of aggression. Every state may choose its own alliances."
+      ],
+      [
+       "Land",
+       "Crimea and four other regions are now Russian.",
+       "These regions are Ukrainian under international law."
+      ],
+      [
+       "Genocide claims",
+       "Ukraine committed genocide in the east.",
+       "That is false, and was used as an excuse to invade. Ukraine took this to the ICJ."
+      ],
+      [
+       "To end the war",
+       "All of Donetsk, and legal limits on NATO",
+       "Security guarantees against another attack"
+      ]
+     ]
+    },
+    "**Not decided:** in 2024 the ICJ agreed to decide one question: is there credible evidence that Ukraine committed genocide in the east? It has not ruled yet. It can’t judge Russia’s use of force in this case. Scholars also argue about NATO. Some say its enlargement helped cause the war. Others reply that Russia’s leaders chose to invade."
+   ]
+  },
+  {
+   "h": "Case 2: Gaza and the Israeli–Palestinian conflict",
+   "body": [
+    {
+     "table": [
+      [
+       "Question",
+       "The record, as of December 2026"
+      ],
+      [
+       "1. Who is fighting?",
+       "Israel’s armed forces against Hamas and other Palestinian armed groups. The United States is Israel’s main arms supplier, followed by Germany. Iran has given Hamas money and weapons."
+      ],
+      [
+       "2. How did it begin?",
+       "The conflict over land and statehood is much older ({{israeli-palestinian-conflict}}). Israel has occupied Palestinian territory since 1967. On October 7, 2023, Hamas and other groups attacked Israel, killed about 1,200 people and took 251 hostages. Israel then began its military campaign in Gaza."
+      ],
+      [
+       "4. UN votes",
+       "The Assembly demanded a ceasefire and the release of all hostages (153–10). The United States vetoed several ceasefire texts in the Security Council."
+      ],
+      [
+       "4. ICJ",
+       "In 2024 it ordered Israel to prevent genocidal acts and let aid in. In a separate advisory opinion, it said that Israel’s presence in the occupied territory is unlawful. Israel rejects that opinion."
+      ],
+      [
+       "4. ICC",
+       "Warrants in 2024 for Benjamin Netanyahu, then prime minister, and former minister Yoav Gallant (including starvation as a method of war) and for Hamas commander Mohammed Deif (including murder and hostage-taking). Hamas later confirmed Deif’s death. Israel rejects the ICC’s authority."
+      ],
+      [
+       "4. UN investigators",
+       "In 2024 a commission of inquiry found that Hamas and other groups had committed war crimes. It found that Israel had committed war crimes and crimes against humanity. Israel rejected the report."
+      ],
+      [
+       "5. Killed in Israel",
+       "About 1,200 people in the attack of October 7, 2023, most of them civilians (Israeli authorities)."
+      ],
+      [
+       "5. Killed in Gaza",
+       "74,903 people from October 7, 2023, to December 14, 2026 (Gaza’s Ministry of Health, quoted by the UN). Of the 74,237 it had identified by October, 21,976 were children."
+      ],
+      [
+       "5. Living in Gaza",
+       "About 1.4 million people, 65% of the population, are in tents or makeshift shelters."
+      ],
+      [
+       "5. West Bank",
+       "The UN recorded 483 attacks by Israeli settlers linked to the 2026 olive harvest, a record. Israeli forces have also killed Palestinians there. Palestinian attackers have killed Israelis, including two soldiers in October 2026. The ICJ’s opinion said that Israel’s settlements break international law."
+      ],
+      [
+       "7. Today",
+       "A ceasefire began on October 10, 2025, and all hostages have been released. Israeli attacks have continued: the ministry reports 1,783 people killed since then. Israeli troops hold most of Gaza, and Prime Minister Gadi Eisenkot says they will stay for a long time. Hamas has offered to store its weapons but not to destroy them."
+      ]
+     ]
+    },
+    "Questions 3 and 6 are about claims:",
+    {
+     "table": [
+      [
+       "Issue",
+       "Israel’s government says",
+       "Palestinian positions"
+      ],
+      [
+       "What the war is about",
+       "It is defending itself against Hamas, not fighting the Palestinian people. It says it strikes military targets.",
+       "Hamas calls October 7 a “necessary step” against occupation. It says its fighters did not aim at civilians."
+      ],
+      [
+       "Land",
+       "Its leaders cite security and oppose a Palestinian state.",
+       "The Palestinian Authority, Hamas’s rival, seeks a state on the 1967 lines, with East Jerusalem as its capital."
+      ],
+      [
+       "Genocide claims",
+       "The charge is false. The aim was to defeat Hamas and free hostages.",
+       "Palestinian leaders say Israel has committed genocide in Gaza. South Africa took this claim to the ICJ."
+      ],
+      [
+       "To end the war",
+       "Hamas must disarm first",
+       "Hamas says Israel must withdraw from Gaza"
+      ]
+     ]
+    },
+    "Check claims against the record. Both sides say they do not target civilians, but UN investigators found war crimes by both.",
+    "**Not decided:** the ICJ has not ruled on whether Israel committed genocide. Written arguments run until May 2029. A UN commission of inquiry concluded in 2025 that it did; Israel rejected the report. How many of the dead in Gaza were fighters is also disputed."
+   ]
+  },
+  {
+   "h": "Sudan: the war with fewer headlines",
+   "body": [
+    "Sudan’s army and the Rapid Support Forces (RSF), a paramilitary force, took power together in a coup in 2021. They fell out over joining their forces and handing power to civilians. They have been at war since April 2023.",
+    {
+     "table": [
+      [
+       "Question",
+       "The record, as of December 2026"
+      ],
+      [
+       "Who helps?",
+       "UN experts found reports that the United Arab Emirates armed the RSF credible. The UAE denies it. The army has received weapons from Iran and Türkiye."
+      ],
+      [
+       "Human cost",
+       "UN aid officials estimate more than 200,000 deaths. The UN reported in August that 8.6 million people had fled their homes and more than 19.5 million faced acute hunger."
+      ],
+      [
+       "UN findings",
+       "UN investigators found “hallmarks of genocide” in the RSF’s attacks on the Zaghawa and Fur communities in El Fasher. The UN rights chief said that **both** sides, the army and the RSF, had used explosive weapons in crowded areas."
+      ],
+      [
+       "Today",
+       "There is no truce. The army’s leader rejects one imposed from outside, and the RSF is advancing in the southeast."
+      ]
+     ]
+    },
+    "This war gets less coverage than the other two. That doesn’t mean less suffering."
+   ]
+  },
+  {
+   "h": "How to follow the news",
+   "body": [
+    {
+     "list": [
+      "**Wait.** First reports are often wrong.",
+      "**Look for the count.** Who counted, what, and until when?",
+      "**Watch the verbs.** “Struck” with no actor hides who fired.",
+      "**Check pictures.** Old or unrelated video often returns with a new caption. Use [[lateral-reading|lateral reading]].",
+      "**Read across borders.** Compare one outlet from each side with one from elsewhere."
+     ]
+    },
+    {
+     "ex": "**Draft 1:** “75,000 civilians killed in Gaza.”\nWho counted? Gaza’s Ministry of Health, under the Hamas-run authorities. UN agencies use its figures; Israel’s government has disputed them.\n**Better:** “Gaza’s Ministry of Health had recorded 74,903 people killed by December 14, 2026. Its total doesn’t separate civilians from fighters.”\n\n**Draft 2:** “18,000 people killed in Ukraine.”\nWho counted? UN human rights monitors, who include only civilian deaths they can verify.\n**Better:** “UN monitors had recorded almost 18,000 civilians killed in Ukraine by October 2026. Soldiers are not included.” (For soldiers, see UCDP’s figures in Lesson 2.)",
+     "label": "Example: fixing two figures"
+    }
+   ]
+  },
+  {
+   "h": "Looking after yourself and others",
+   "body": [
+    "You or a classmate may have family in one of these places. Some habits help:",
+    {
+     "list": [
+      "Choose one or two times a day for war news, and turn off autoplay for video.",
+      "If the news affects your sleep or work, talk to someone you trust or a health professional.",
+      "Don’t ask people to answer for a government or an armed group because of their nationality, religion or name.",
+      "Ask “How are you and your family?” before “What do you think?”",
+      "You can care about civilians on every side."
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Where you’ll see this",
+   "body": [
+    {
+     "table": [
+      [
+       "Where",
+       "What to look for"
+      ],
+      [
+       "Social media",
+       "Maps and videos with no date, place or source"
+      ],
+      [
+       "Map apps and websites",
+       "Dotted borders, or borders that change with the country you are in"
+      ],
+      [
+       "UN websites",
+       "Free situation reports from OCHA, the UN’s humanitarian office, with sources in the notes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "body": [
+    {
+     "table": [
+      [
+       "Misconception",
+       "Closer to the truth"
+      ],
+      [
+       "An arrest warrant means the person is guilty.",
+       "It means judges found reasonable grounds. Guilt needs a trial."
+      ],
+      [
+       "A ceasefire means that peace has come.",
+       "It stops or limits fighting. The dispute remains, and people may still be killed."
+      ],
+      [
+       "If one side broke the law, the other side is free to do so.",
+       "The rules of war bind every side (Lesson 3)."
+      ]
+     ]
+    },
+    {
+     "key": "For any war, ask the same seven questions. Put a source and a date on each answer, and say who makes each disputed claim."
+    }
+   ]
+  },
+  {
+   "h": "Key terms",
+   "body": [
+    {
+     "terms": [
+      "ceasefire",
+      "annexation",
+      "military-occupation",
+      "commission-of-inquiry",
+      "icc-arrest-warrant",
+      "provisional-measures",
+      "advisory-opinion"
+     ]
+    }
+   ]
+  }
+ ],
+ "try": [
+  {
+   "id": "e2u24-l13-x1",
+   "after": 2,
+   "type": "sort",
+   "q": "What kind of record is each one?",
+   "buckets": [
+    "Recommendation by states",
+    "Step by a court",
+    "Finding by UN investigators"
+   ],
+   "items": [
+    {
+     "t": "The 141–5 vote on Ukraine, March 2, 2022",
+     "b": 0,
+     "why": "A General Assembly resolution shows what most states think. It doesn’t bind like a court order."
+    },
+    {
+     "t": "The March 2022 order that Russia suspend its military operations",
+     "b": 1,
+     "why": "This was an ICJ provisional measures order: binding and urgent, but not a final ruling."
+    },
+    {
+     "t": "The report on Hamas-led attacks and Israel’s conduct, June 2024",
+     "b": 2,
+     "why": "A UN commission of inquiry wrote it. Its members are independent experts, not judges."
+    },
+    {
+     "t": "The 153–10 vote on a ceasefire in Gaza, December 12, 2023",
+     "b": 0,
+     "why": "This too was a General Assembly resolution."
+    },
+    {
+     "t": "The 2024 warrants for Benjamin Netanyahu and Mohammed Deif",
+     "b": 1,
+     "why": "ICC judges issued them. A warrant is an early step, before any trial."
+    },
+    {
+     "t": "The UN experts’ report on killings in El Fasher, Sudan, 2026",
+     "b": 2,
+     "why": "The UN fact-finding mission on Sudan wrote it. It found “hallmarks of genocide”, but it is not a court."
+    }
+   ]
+  },
+  {
+   "id": "e2u24-l13-x2",
+   "after": 2,
+   "type": "number",
+   "q": "In December 2023, a proposed change to the Gaza resolution would have named Hamas as holding the hostages. It got 89 votes for and 61 against, with 20 abstentions. It needed two-thirds of the yes and no votes. Abstentions don’t count. What **percentage** did it get? Round to one decimal place.",
+   "answer": 59.3,
+   "tol": 0.1,
+   "unit": "%",
+   "why": "Yes and no votes together: 89 + 61 = 150. Then 89 ÷ 150 × 100 = 59.33…, so about **59.3%**. Two-thirds is about 66.7%, so the change failed even though most voters supported it.",
+   "wrongs": [
+    {
+     "v": 52.4,
+     "tol": 0.15,
+     "why": "You divided by 170, which includes the 20 abstentions. In the Assembly, abstentions don’t count as votes."
+    },
+    {
+     "v": 145.9,
+     "tol": 0.2,
+     "why": "You divided the yes votes by the no votes. Divide by the total of both: 150."
+    }
+   ],
+   "hint2": "Add the yes and no votes first. Then divide 89 by that total."
+  },
+  {
+   "id": "e2u24-l13-x3",
+   "after": 4,
+   "type": "order",
+   "q": "Put these events in the order they happened.",
+   "items": [
+    {
+     "t": "Israel takes the West Bank and Gaza in a war with its Arab neighbors",
+     "why": "1967. The territory has been at the center of the conflict since then."
+    },
+    {
+     "t": "Russia annexes Crimea",
+     "why": "2014, eight years before the full-scale invasion."
+    },
+    {
+     "t": "Russia launches its full-scale invasion of Ukraine",
+     "why": "February 24, 2022."
+    },
+    {
+     "t": "Hamas and other groups attack Israel and take hostages",
+     "why": "October 7, 2023."
+    },
+    {
+     "t": "A ceasefire begins in Gaza",
+     "why": "October 10, 2025. Deadly strikes continued after it."
+    }
+   ]
+  },
+  {
+   "id": "e2u24-l13-x4",
+   "after": 5,
+   "type": "mcq",
+   "q": "Hana writes: “Both sides in Sudan have harmed civilians, so nothing more can be said.” What is the best improvement?",
+   "options": [
+    {
+     "t": "Name who did what, with a source for each finding",
+     "ok": true,
+     "why": "Right. For example, UN investigators tied the killings in El Fasher to the RSF. The UN rights chief also reported explosive weapons in crowded areas by both sides."
+    },
+    {
+     "t": "Leave out the army, because only the RSF was investigated",
+     "why": "The UN rights chief reported on both sides. Leaving one out hides part of the record."
+    },
+    {
+     "t": "Say that the facts can’t be known until the war is over",
+     "why": "Investigators have already documented many events. Some facts are uncertain, but not all."
+    },
+    {
+     "t": "Replace “both sides” with “some people”",
+     "why": "That is even less clear. It hides who was responsible."
+    }
+   ]
+  },
+  {
+   "id": "e2u24-l13-x5",
+   "after": 6,
+   "type": "spot",
+   "q": "This post is about an invented war between Norland and Sudmark. Tap the parts that you should not repeat without checking.",
+   "ask": "needs checking or a source",
+   "parts": [
+    {
+     "t": "Norland’s parliament voted on May 4 to send troops.",
+     "flag": false,
+     "why": "This names the actor, the act and the date. It is easy to confirm in a public record."
+    },
+    " ",
+    {
+     "t": "Everyone knows Sudmark started it.",
+     "flag": true,
+     "why": "“Everyone knows” is not a source. Ask what happened first, and who says so."
+    },
+    " ",
+    {
+     "t": "Sudmark’s health ministry reported 40 deaths by May 10.",
+     "flag": false,
+     "why": "The figure has a source and a date. You may still want a second source."
+    },
+    " ",
+    {
+     "t": "The real number is ten times higher.",
+     "flag": true,
+     "why": "Higher according to whom? No source or method is given."
+    },
+    " ",
+    {
+     "t": "This video shows the attack.",
+     "flag": true,
+     "why": "There is no place, date or origin. Old video is often shared again with a new caption."
+    },
+    " ",
+    {
+     "t": "Norland says it acted in self-defense; Sudmark denies attacking first.",
+     "flag": false,
+     "why": "A disputed point, with each claim given to the side that makes it."
+    },
+    " ",
+    {
+     "t": "The world court found Norland guilty after issuing an urgent order.",
+     "flag": true,
+     "why": "An urgent order (provisional measures) is not a decision on who broke the law."
+    }
+   ]
+  },
+  {
+   "id": "e2u24-l13-x6",
+   "after": 6,
+   "type": "match",
+   "q": "Match each figure with who counts it.",
+   "pairs": [
+    [
+     "Almost 18,000 civilians killed in Ukraine by October 2026",
+     "UN human rights monitors",
+     "They count civilian deaths that they can verify."
+    ],
+    [
+     "74,903 people killed in Gaza by December 14, 2026",
+     "Gaza’s Ministry of Health",
+     "The UN quotes the figure and names the ministry as its source."
+    ],
+    [
+     "About 1,200 people killed on October 7, 2023",
+     "Israeli authorities",
+     "They say that most of the dead were civilians."
+    ],
+    [
+     "More than 200,000 deaths in Sudan by December 2026",
+     "Estimate by UN aid officials",
+     "It is an estimate, not a list of confirmed deaths."
+    ]
+   ]
+  },
+  {
+   "id": "e2u24-l13-x7",
+   "after": 4,
+   "type": "explain",
+   "q": "A friend says: “The world court has already ruled on genocide in Gaza.” Explain what the ICJ has and has not done, as of December 2026. Include each side’s position.",
+   "size": "4–5 sentences",
+   "model": "The International Court of Justice has not ruled on whether Israel committed genocide. In 2024 it issued provisional measures. These are binding, urgent orders to protect rights while the case goes on. They told Israel, among other things, to prevent genocidal acts and let aid in. South Africa argues that Israel has committed genocide in Gaza. Israel’s government rejects this and says it is defending itself against Hamas. A UN commission of inquiry concluded in 2025 that genocide had taken place, but a commission is not a court. The written arguments run until 2029.",
+   "points": [
+    "Says that there is no final ruling",
+    "Explains that provisional measures are urgent orders while a case goes on",
+    "Gives South Africa’s claim and Israel’s answer, each with attribution",
+    "Uses a date, such as “as of December 2026”"
+   ]
+  }
+ ],
+ "apply": {
+  "intro": "Work slowly, and stop if a topic is too close to home. You can choose any current war for the first task, and you don’t have to share your notes.",
+  "tasks": [
+   {
+    "t": "Write a one-page briefing card",
+    "how": [
+     "Choose a current war that you know little about, such as the one in Sudan or in Myanmar.",
+     "Answer the seven questions in one or two sentences each.",
+     "Use at least one UN page and one news report. Put a source and a date on every line.",
+     "Underline each disputed claim, and check that you say who makes it."
+    ],
+    "write": "War… 1. Who… 2. Began… 3. Each side wants… 4. UN and courts… 5. Human cost, counted by… 6. Disputed… 7. Today (date)…"
+   },
+   {
+    "t": "Compare two reports of one event",
+    "how": [
+     "Find one event from this week in two news outlets based in different countries. Choose text, not video.",
+     "Note who does the action in each headline, and which figures have a source.",
+     "Write one sentence that states only what both reports support."
+    ],
+    "write": "Event… Outlet A says… Outlet B says… Actor named?… Sources for figures… What both support…"
+   }
+  ],
+  "proof": "A dated briefing card on one war, with a source on every line. One sentence that two different reports both support."
+ },
+ "read": [
+  {
+   "book": "eir",
+   "where": "Chapter 11 “Protecting People”",
+   "note": "Read it after this lesson: it adds the debate about when outsiders should act to protect civilians."
+  }
+ ],
+ "sources": [
+  {
+   "t": "UN Office of the President of the General Assembly, Briefing by the spokesperson, 2 March 2022 (vote on resolution ES-11/1)",
+   "url": "https://www.un.org/pga/76/2022/03/02/press-briefing-by-spokesperson-2-march-2022"
+  },
+  {
+   "t": "UN Meetings Coverage GA/12572, 12 December 2023 (Assembly vote on a humanitarian ceasefire in Gaza, with failed amendments)",
+   "url": "https://press.un.org/en/2023/ga12572.doc.htm"
+  },
+  {
+   "t": "UN News, 17 November 2026: civilian casualties in Ukraine (UN Human Rights Monitoring Mission in Ukraine)",
+   "url": "https://news.un.org/en/story/2026/11/1168828"
+  },
+  {
+   "t": "Kyiv Independent, 10 December 2026: UN report on civilian casualties, June to November 2026",
+   "url": "https://kyivindependent.com/civilian-casualties-in-ukrainian-controlled-territory-rose-76-year-on-year-from-june-to-november-un-says/"
+  },
+  {
+   "t": "OCHA, Humanitarian Situation Report, occupied Palestinian territory, 17 December 2026",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+  },
+  {
+   "t": "UN News, 12 June 2024: findings of the UN Commission of Inquiry on the October 7 attacks and Israel’s conduct in Gaza",
+   "url": "https://news.un.org/en/story/2024/06/1150946"
+  },
+  {
+   "t": "UN News, 21 November 2024: ICC arrest warrants for Benjamin Netanyahu, Yoav Gallant and Mohammed Deif",
+   "url": "https://news.un.org/en/story/2024/11/1157286"
+  },
+  {
+   "t": "The Presidency, Republic of South Africa, 2 June 2026: statement on the ICJ order in South Africa v. Israel (time limits for written arguments)",
+   "url": "https://www.gov.za/news/media-statements/presidency-notes-icj-order-south-africa-and-israel-case-02-jun-2026"
+  },
+  {
+   "t": "UN News, February 2026: UN fact-finding mission and High Commissioner for Human Rights on El Fasher, Sudan",
+   "url": "https://news.un.org/en/story/2026/02/1167044"
+  }
+ ]
+},
   {id:"e2u24-l5", title:"Collective action problems", minutes:85,
    hook:{q:"Families around a lake all fish in it. Each family is better off catching a little more, but if every family does, the fish die out. What do social scientists call this kind of situation?", options:["A tragedy of the commons","A balance of power","Soft power","A commitment problem"], answer:0, reveal:"**A tragedy of the commons.** Each user gains from taking more, while the cost is shared by all. It is one kind of collective action problem: a situation where everyone would gain from cooperating, but each does better by holding back. This lesson explains these problems with a group project, a table of numbers and a lake. It ends with how communities, and states, can solve them."},
    goals:[
@@ -1555,6 +2234,143 @@ ICA.addUnit({
      {t:"Securitization, and neighbors free riding on a global public good", ok:true, why:"Yes. Calling climate an existential threat to justify emergency measures is securitization. The neighbors enjoy a shared benefit without paying for it: free riding."}]}
   ],
   codex:[
+{
+ "id": "understanding-current-wars",
+ "title": "Understanding a current war: seven questions",
+ "aka": [
+  "war briefing",
+  "conflict briefing",
+  "following war news"
+ ],
+ "tags": [
+  "international relations",
+  "war",
+  "media",
+  "research skills"
+ ],
+ "summary": "A repeatable method for a fair, dated briefing on any current war, and how to read UN votes, court steps and casualty figures.",
+ "levels": {
+  "starter": [
+   "News about a war can feel like a flood. A fixed list of questions helps you slow down and see what you know, what is claimed and what is missing.",
+   {
+    "ol": [
+     "**Who is fighting**, and who helps them?",
+     "**How did it begin?**",
+     "**What does each side say it wants?**",
+     "**What have the UN and courts said?**",
+     "**What is the human cost**, and who counts it?",
+     "**What is disputed**, and by whom?",
+     "**Where do things stand today?**"
+    ]
+   },
+   "Write one or two sentences for each question. Add a source and a date to every line. If you can’t find an answer, write “not known”. That is useful too.",
+   "State documented facts plainly, and name who did what. Give disputed claims to the people who make them: “the government says…”, “the armed group says…”.",
+   {
+    "key": "Use the same questions for every war. It is the simplest protection against judging one side more strictly than another."
+   }
+  ],
+  "builder": [
+   "**Reading question 4.** “The UN says” can hide very different records.",
+   {
+    "table": [
+     [
+      "Record",
+      "Weight"
+     ],
+     [
+      "Security Council decision",
+      "Can bind all member states"
+     ],
+     [
+      "General Assembly resolution",
+      "A recommendation, though it shows how many states agree"
+     ],
+     [
+      "ICJ provisional measures",
+      "Binding and urgent, but not a ruling on who is right"
+     ],
+     [
+      "ICJ judgment",
+      "Final and binding on the states in the case"
+     ],
+     [
+      "ICC arrest warrant",
+      "Reasonable grounds to believe; not a conviction"
+     ],
+     [
+      "Commission of inquiry",
+      "Expert findings; not a court"
+     ]
+    ]
+   },
+   "**Reading question 5.** Look for four things: who counted, what they counted, the date, and what is left out. Some counts include only civilians. Some include fighters. Some list only verified deaths, and others are estimates. Two honest sources can give different numbers because they count different things.",
+   {
+    "ex": "Ukraine: UN monitors had recorded almost 18,000 civilians killed by October 2026. Soldiers are not included.\nGaza: the Ministry of Health had recorded 74,903 people killed by December 14, 2026. Civilians and fighters are not separated.\nThese two numbers measure different things, so they can’t be compared directly.",
+    "label": "Example: two counts that differ"
+   },
+   "**Reading question 7.** Ceasefires, front lines and court cases change quickly. Write “as of” with the month and year, and check again before you repeat it.",
+   {
+    "tip": "The unit’s last lesson has six more questions for any single news story: {{reading-world-news}}."
+   }
+  ],
+  "pro": [
+   "**False balance and false certainty.** There are two opposite errors. False balance treats a well-documented event as one opinion among others. False certainty reports an open legal or factual question as settled. A careful briefing sorts each sentence into one of three groups: documented, attributed or unknown.",
+   "**Standards of proof differ.** ICC judges issue a warrant on “reasonable grounds to believe”, and they convict only when guilt is proved “beyond reasonable doubt”. Commissions of inquiry commonly use “reasonable grounds to conclude”. So a commission can reach a conclusion years before a court does, on a lower standard, and the two are not in conflict.",
+   "**Genocide in law.** The 1948 [[genocide-convention|Genocide Convention]] requires intent to destroy a national, ethnic, racial or religious group, in whole or in part, as such. Intent is hard to prove. That is one reason why ICJ cases take years, and why war crimes and crimes against humanity are often easier to establish. Those crimes are also among the gravest in law.",
+   "**Labels.** Words such as *invasion*, *occupation*, *annexation* and *terrorist* have legal or political weight. Use them plainly where the record supports them: the General Assembly, for example, deplored Russia’s “aggression” against Ukraine. Where a label is contested, say who uses it.",
+   "**Coverage and attention.** The amount of news about a war is a poor guide to its scale. Access for journalists, the interests of large states and the ties of audiences abroad all shape coverage. Sudan’s war, with an estimated 200,000 or more deaths by December 2026, is a clear case.",
+   {
+    "warn": "Figures and case stages here are as of December 2026. Check the source pages before you quote them."
+   }
+  ]
+ },
+ "related": [
+  "war-and-conflict",
+  "international-courts",
+  "reading-world-news",
+  "israeli-palestinian-conflict",
+  "refugees-and-displacement"
+ ],
+ "sources": [
+  {
+   "t": "OCHA: Humanitarian Situation Report, occupied Palestinian territory (17 December 2026)",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026"
+  },
+  {
+   "t": "UN News: civilian casualties in Ukraine (17 November 2026)",
+   "url": "https://news.un.org/en/story/2026/11/1168828"
+  },
+  {
+   "t": "UN News: Security Council briefing on Sudan (24 August 2026)",
+   "url": "https://news.un.org/en/story/2026/08/1168188"
+  },
+  {
+   "t": "ICJ: press release on the judgment of 2 February 2024, Ukraine v. Russian Federation",
+   "url": "https://icj-cij.org/node/203516"
+  },
+  {
+   "t": "ICJ: summary of the advisory opinion of 19 July 2024 on the occupied Palestinian territory",
+   "url": "https://www.icj-cij.org/node/204176"
+  },
+  {
+   "t": "International Criminal Court: arrest warrants against Sergei Shoigu and Valery Gerasimov (25 June 2024)",
+   "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-sergei-kuzhugetovich-shoigu-and"
+  },
+  {
+   "t": "UN in Ukraine: Commission of Inquiry findings on deported children (12 March 2026)",
+   "url": "https://ukraine.un.org/en/node/311741"
+  },
+  {
+   "t": "UN: Commission of Inquiry report on genocide in the Gaza Strip (16 September 2025)",
+   "url": "https://www.un.org/unispal/document/israel-has-committed-genocide-in-the-gaza-strip-un-commission-finds-16sep25/"
+  },
+  {
+   "t": "SIPRI: Trends in International Arms Transfers, 2025 (March 2026)",
+   "url": "https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf"
+  }
+ ],
+ "checked": "2026-12"
+},
    {id:"war-and-conflict", title:"War and armed conflict", aka:["armed conflict","civil war","interstate war","conflict data"], tags:["international relations","war","data"],
     summary:"How researchers define and count wars and armed conflicts, the main kinds, and what the data shows about trends.",
     levels:{
@@ -2009,6 +2825,30 @@ ICA.addUnit({
     ], checked:"2026-11"}
   ],
   terms:[
+{
+ "id": "ceasefire",
+ "term": "Ceasefire",
+ "def": "An agreement or announcement to stop fighting, for a set time or without an end date. It does not settle the dispute, and it can be broken.",
+ "codex": "understanding-current-wars"
+},
+{
+ "id": "annexation",
+ "term": "Annexation",
+ "def": "When a state declares that another territory is now part of its own. Taking territory by force is against the UN Charter, and most states do not recognize such claims.",
+ "codex": "understanding-current-wars"
+},
+{
+ "id": "military-occupation",
+ "term": "Military occupation",
+ "def": "When a state’s armed forces control territory that is not its own. Under the law of war, the occupying state has duties toward the people who live there.",
+ "codex": "understanding-current-wars"
+},
+{
+ "id": "icc-arrest-warrant",
+ "term": "Arrest warrant (ICC)",
+ "def": "An order by judges of the International Criminal Court to arrest a person. It means there are reasonable grounds to believe the person committed a crime. It is not a conviction.",
+ "codex": "international-courts"
+},
    {id:"war", term:"War", def:"Organized, political and sustained armed violence between groups, at least one usually a state. UCDP counts a war when a conflict causes at least 1,000 battle-related deaths in one calendar year.", codex:"war-and-conflict"},
    {id:"interstate-war", term:"Interstate war", def:"A war fought between the governments of two or more states, such as the Iran–Iraq War of 1980–1988.", codex:"war-and-conflict"},
    {id:"civil-war", term:"Civil war", def:"Armed conflict inside a country between its government and one or more organized armed groups; UCDP calls it intrastate conflict. Most conflicts since 1946 have been of this kind.", codex:"war-and-conflict"},
@@ -2046,6 +2886,156 @@ ICA.addUnit({
    {id:"think-tank", term:"Think tank", def:"An organization that researches public policy and tries to influence it. Funding comes from governments, foundations, companies or individuals, so check who pays.", codex:"reading-world-news"}
   ],
   bank:[
+{
+ "id": "e2u24-q73",
+ "lesson": "e2u24-l13",
+ "level": 1,
+ "q": "What does an ICC arrest warrant show?",
+ "options": [
+  {
+   "t": "The person was convicted at a trial in The Hague",
+   "why": "A warrant comes before any trial. Only a trial can end in a conviction."
+  },
+  {
+   "t": "Judges see reasonable grounds to believe the person committed a crime",
+   "ok": true,
+   "why": "Correct. It is an early step in a case, and guilt must still be proved at trial."
+  },
+  {
+   "t": "The Security Council has voted to punish the person’s home state",
+   "why": "ICC judges issue warrants, and the ICC deals with individuals, not states."
+  },
+  {
+   "t": "Most UN member states consider the person guilty",
+   "why": "States don’t vote on ICC warrants. Judges decide."
+  }
+ ]
+},
+{
+ "id": "e2u24-q74",
+ "lesson": "e2u24-l13",
+ "level": 1,
+ "q": "Which two forces have been fighting for control of Sudan since April 2023?",
+ "options": [
+  {
+   "t": "The army and the Rapid Support Forces (RSF)",
+   "ok": true,
+   "why": "Correct. The RSF is a paramilitary force. The two took power together in a coup in 2021."
+  },
+  {
+   "t": "The governments of Sudan and South Sudan",
+   "why": "South Sudan became independent in 2011. This war is between two forces inside Sudan."
+  },
+  {
+   "t": "The army and a UN peacekeeping force",
+   "why": "UN peacekeepers are not a side in this war."
+  },
+  {
+   "t": "Two rival political parties and their voters",
+   "why": "The two sides are armed forces with their own commanders, not parties in an election."
+  }
+ ]
+},
+{
+ "id": "e2u24-q75",
+ "lesson": "e2u24-l13",
+ "level": 2,
+ "q": "Which sentence reports the death toll in Gaza most accurately?",
+ "options": [
+  {
+   "t": "“About 75,000 civilians have been killed in Gaza, according to the UN’s own count.”",
+   "why": "The UN quotes Gaza’s Ministry of Health, and the total doesn’t separate civilians from fighters."
+  },
+  {
+   "t": "“Nobody can say anything about the number of deaths in Gaza.”",
+   "why": "There is a published count with a named source. Its limits should be stated, not used to dismiss it."
+  },
+  {
+   "t": "“Gaza’s Ministry of Health had recorded 74,903 deaths by December 14, 2026.”",
+   "ok": true,
+   "why": "Correct. It gives the source, the figure and the date, and claims no more than the source does."
+  },
+  {
+   "t": "“Some 74,903 people died in Gaza, mostly soldiers of the two armies.”",
+   "why": "The source doesn’t say this. It counts people killed in Gaza and doesn’t separate civilians from fighters."
+  }
+ ]
+},
+{
+ "id": "e2u24-q76",
+ "lesson": "e2u24-l13",
+ "level": 2,
+ "q": "In March 2022 the ICJ ordered Russia to suspend its military operations in Ukraine. What kind of decision was this?",
+ "options": [
+  {
+   "t": "An advisory opinion requested by the General Assembly",
+   "why": "Ukraine brought this case itself. Advisory opinions answer questions from UN bodies."
+  },
+  {
+   "t": "A final judgment that ended the case",
+   "why": "The case was still going on in December 2026."
+  },
+  {
+   "t": "A recommendation that Russia was free to ignore",
+   "why": "Provisional measures are legally binding, although Russia did not obey this order."
+  },
+  {
+   "t": "A binding, urgent order while the case went on",
+   "ok": true,
+   "why": "Correct. These orders are called provisional measures. They don’t decide who is right in the end."
+  }
+ ]
+},
+{
+ "id": "e2u24-q77",
+ "lesson": "e2u24-l13",
+ "level": 3,
+ "q": "Tomás is writing a briefing. Which sentence should he attribute to the side that says it, because it is a disputed claim?",
+ "options": [
+  {
+   "t": "Russia launched a full-scale invasion of Ukraine on February 24, 2022.",
+   "why": "This is a documented fact. It can be stated plainly."
+  },
+  {
+   "t": "NATO’s growth forced Russia to act.",
+   "ok": true,
+   "why": "Correct. This is an argument about causes. Russia’s government makes it, Ukraine rejects it and scholars disagree, so he should name who says it."
+  },
+  {
+   "t": "Hamas and other groups took hostages on October 7, 2023.",
+   "why": "This is a documented fact. It can be stated plainly."
+  },
+  {
+   "t": "The General Assembly voted 153 to 10 for a ceasefire in Gaza in December 2023.",
+   "why": "This is in the UN’s public voting record. It can be stated plainly."
+  }
+ ]
+},
+{
+ "id": "e2u24-q78",
+ "lesson": "e2u24-l13",
+ "level": 3,
+ "q": "One report says 18,000 were killed in a war. Another says 75,000 were killed in a different war. Priya wants to say which war is deadlier. What should she check first?",
+ "options": [
+  {
+   "t": "Which report was shared by more people online",
+   "why": "Popularity says nothing about how the deaths were counted."
+  },
+  {
+   "t": "Which of the two wars gets more attention in her own country’s news",
+   "why": "Coverage is a poor guide to scale, as Sudan’s war shows."
+  },
+  {
+   "t": "Whether both counts include the same groups and the same period",
+   "ok": true,
+   "why": "Correct. One count may include only verified civilian deaths and the other all deaths. Then they can’t be compared directly."
+  },
+  {
+   "t": "Whether the numbers have been rounded to the nearest thousand",
+   "why": "Rounding changes little here. What was counted matters far more."
+  }
+ ]
+},
    /* ---- Lesson 1 · What counts as armed conflict ---- */
    {id:"e2u24-q01", lesson:"e2u24-l1", level:1, q:"In UCDP’s definitions, what is the minimum for a state-based armed conflict to be recorded in a given year?", options:[
      {t:"At least 25 battle-related deaths in one calendar year", ok:true, why:"That is UCDP’s threshold for a state-based armed conflict, which must have a government on at least one side."},

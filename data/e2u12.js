@@ -1,7 +1,7 @@
-/* Social Science Primers · History primer, Unit 4 (display Unit 12) · The 20th century and how it shapes today (Dec 2026: 12 lessons, one idea each; closes the History primer and the Social Science Primers track) */
+/* Social Science Primers · History primer, Unit 4 (display Unit 12) · The 20th century and how it shapes today (Dec 2026: 14 lessons, one idea each; closes the History primer and the Social Science Primers track) */
 ICA.addUnit({
   id:"e2u12", track:"e2", n:12, title:"The 20th century and how it shapes today", icon:"📻",
-  blurb:"Twelve lessons that close the History primer. Follow the 20th century from the First World War through revolutions, the Great Depression, the Second World War and the Holocaust. Then see the United Nations, decolonization, the Cold War, movements for equal rights, economic change and the end of the Cold War. The last lesson asks how the century shapes borders, institutions and memory today, and looks ahead to the Economics primer.",
+  blurb:"Fourteen lessons that close the History primer. Follow the 20th century from the First World War through revolutions, the Great Depression, the Second World War and the Holocaust. Then see the United Nations, decolonization, the Cold War, movements for equal rights, economic change, longer lives and more schooling, and life in the Soviet bloc before and after its end. The last lesson asks how the century shapes borders, institutions and memory today, and looks ahead to the Economics primer.",
   goals:[
     "Explain why the two world wars began, how far they spread and what they cost. Name the governments and leaders who were responsible, and the debates that remain",
     "Describe the Russian Revolution, fascism, Nazism and communism fairly. Give each one’s aims and the harm each one caused",
@@ -36,7 +36,7 @@ ICA.addUnit({
       "Your country’s borders, its flag and its seat at the United Nations probably date from the 1900s. So do the internet, passenger flights and the idea of universal human rights. Many families also carry memories of war, migration, revolution or independence from that century.",
       "This is Unit 12 of the Social Science Primers, the last unit of the History primer. Unit 9 showed how historians work with sources and evidence. Unit 10 covered farming, cities and empires. Unit 11 covered revolutions, industry and global trade up to about 1914. This unit continues from there.",
       "The British historian Eric Hobsbawm called the years from 1914 to 1991 the **[[short-twentieth-century|short twentieth century]]**. His book *The Age of Extremes* (1994) argued that the period began with the First World War and ended with the breakup of the Soviet Union. Other historians date the century differently. The label is a tool for thinking, not a fact.",
-      {table:[["Lessons","Topic"],["1–3","The First World War, new revolutions and ideologies, and the Great Depression"],["4–6","The Second World War, the Holocaust and other mass atrocities, and the United Nations"],["7–9","Decolonization, the Cold War, and movements for civil rights and women’s rights"],["10–12","Economic change, the end of the Cold War, and how the century shapes today"]]},
+      {table:[["Lessons","Topic"],["1–3","The First World War, new revolutions and ideologies, and the Great Depression"],["4–6","The Second World War, the Holocaust and other mass atrocities, and the United Nations"],["7–9","Decolonization, the Cold War, and movements for civil rights and women’s rights"],["10–11","Economic change, health and schooling"],["12–14","The end of the Cold War, the Soviet bloc and after, and how the century shapes today"]]},
       {tip:"This unit is an introduction. For a deeper, more political account of the same years, with the debates between historians, go to **International Studies, Unit 1** (Global political history since 1900). This unit links to it where it helps."}
     ]},
     {h:"How the war began", body:[
@@ -525,7 +525,7 @@ ICA.addUnit({
       "The figure of six million comes from many kinds of evidence. Unit 9 explained how historians combine sources. Here they include German government and SS records, railway timetables, prewar and postwar census data, the records of postwar trials, and the testimony of survivors, rescuers and perpetrators.",
       {table:[["Victims of Nazi Germany and its allies (USHMM estimates)","Number"],["Jews","Six million"],["Soviet prisoners of war","About 3.3 million"],["Non-Jewish Poles","About 1.8 million"],["Serb civilians (murdered by the Ustaša regime in Croatia)","More than 310,000"],["People with disabilities","250,000 to 300,000"],["Roma","At least 250,000, possibly up to 500,000"]]},
       {ex:"In 1933 about 9 million Jews lived in Europe (USHMM). About 6 million were murdered.\n\n6 ÷ 9 × 100 ≈ **67%**, or about two in every three.\n\nThis is a share of Europe’s Jews as a whole. In some countries, such as Poland, the share was far higher. In others it was lower. Sometimes local people or governments protected Jews. Sometimes Germany did not occupy the country.\n\n**Common mistake:** using 9 − 6 = 3 and saying “3% survived”. Three million is a number of people, not a percentage.", label:"Example: what share were murdered?"},
-      {warn:"Some people deny that the Holocaust happened or claim the numbers are invented. This is [[historical-negationism|denial]], not a historical debate. The evidence is overwhelming and comes from the perpetrators’ own records as well as from survivors. Lesson 12 and Unit 9 discuss misuse of history."},
+      {warn:"Some people deny that the Holocaust happened or claim the numbers are invented. This is [[historical-negationism|denial]], not a historical debate. The evidence is overwhelming and comes from the perpetrators’ own records as well as from survivors. Lesson 14 and Unit 9 discuss misuse of history."},
       {h:"One buried archive"},
       "The *Oyneg Shabes* archive is one of these sources. Its members wanted the world to hear, one day, what they could not cry out to the world at the time.",
       {table:[["Part of the archive","Found"],["First part","September 1946"],["Second part","December 1950"],["Third part","Never found"]]}
@@ -754,7 +754,7 @@ ICA.addUnit({
     {h:"New states working together", body:[
       "In April 1955, 29 governments from Asia and Africa met at the **[[bandung-conference|Bandung Conference]]** in Indonesia. Burma, India, Indonesia, Pakistan and Sri Lanka set it up. The delegates called for an end to colonial rule. They asked states to respect each other’s borders and to work together.",
       "In September 1961, leaders of 25 countries met in Belgrade, Yugoslavia, and founded the **[[non-aligned-movement|Non-Aligned Movement]]**. Its members wanted to stay out of the Cold War blocs (Lesson 8). Its founding leaders included Tito (Yugoslavia), Nehru (India), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana).",
-      "Independence was a beginning, not an end. New states kept colonial borders (Lesson 12). Many had economies built to export raw materials. Many faced conflict inside their borders. Scholars still debate how much later problems came from colonial rule and how much from choices made after independence ({{african-statehood-debates}}).",
+      "Independence was a beginning, not an end. New states kept colonial borders (Lesson 14). Many had economies built to export raw materials. Many faced conflict inside their borders. Scholars still debate how much later problems came from colonial rule and how much from choices made after independence ({{african-statehood-debates}}).",
       {key:"Empires ended through a mix of mass movements, war, negotiation and outside pressure. The path in each place shaped what came after."}
     ]},
     {h:"Where you’ll see this", body:[
@@ -1098,13 +1098,13 @@ ICA.addUnit({
     {h:"Planned economies", body:[
       "In the Soviet Union and Eastern Europe, the state owned almost all factories and farms. Planners in ministries decided what to produce, how much and at what price, in five-year plans. In 1949 the Soviet Union and its Eastern European allies created an organization for trade among themselves, often called Comecon.",
       "Planned economies built heavy industry, roads and power plants quickly, and in the 1950s and 1960s they grew fast. They also gave most people jobs, housing and basic health care. But from the 1970s growth slowed. Factories had little reason to save resources or make goods people wanted, and shortages of consumer goods were common. People waited years for a car or an apartment.",
-      "Economic historians see this slowdown as one cause of the reforms of the 1980s and of the end of the Cold War (Lesson 11)."
+      "Economic historians see this slowdown as one cause of the reforms of the 1980s and of the end of the Cold War (Lesson 12)."
     ]},
     {h:"China’s reforms, and a new global economy", body:[
       "In December 1978, China’s Communist Party, under the leadership of Deng Xiaoping, began a policy of **[[reform-and-opening|reform and opening]]**. Farm families were allowed to sell part of their crops at market prices. Special Economic Zones, such as Shenzhen from 1980, invited foreign investment. China joined the World Trade Organization in 2001. The farmers of Xiaogang, in the opening scene, had started family farming before the policy allowed it.",
       "China’s economy grew at around 10% a year for three decades. A 2022 report by the World Bank, China’s Ministry of Finance and the Development Research Center of China’s State Council estimated that close to 800 million people in China moved out of extreme poverty in that time. The Communist Party kept full political control.",
       {fig:'<svg viewBox="0 0 340 412"><text x="170" y="20" text-anchor="middle">Turning points in the world economy</text><path class="d-ink" d="M60 36 L60 400" stroke-width="2" fill="none"/><circle class="d-inkf" cx="60" cy="52" r="5"/><text x="50" y="56" text-anchor="end">1948</text><text x="74" y="56">Marshall Plan aid begins</text><circle class="d-inkf" cx="60" cy="100" r="5"/><text x="50" y="104" text-anchor="end">1960s</text><text x="74" y="96">Postwar boom; Japan grows</text><text x="74" y="114">about 10% a year</text><circle class="d-inkf" cx="60" cy="152" r="5"/><text x="50" y="156" text-anchor="end">1971</text><text x="74" y="148">US ends dollar–gold link;</text><text x="74" y="166">fixed rates end soon after</text><circle class="d-inkf" cx="60" cy="204" r="5"/><text x="50" y="208" text-anchor="end">1973</text><text x="74" y="208">First oil shock</text><circle class="d-inkf" cx="60" cy="252" r="5"/><text x="50" y="256" text-anchor="end">1978</text><text x="74" y="256">China: reform and opening</text><circle class="d-inkf" cx="60" cy="300" r="5"/><text x="50" y="304" text-anchor="end">1982</text><text x="74" y="296">Debt crisis begins</text><text x="74" y="314">in Mexico</text><circle class="d-inkf" cx="60" cy="348" r="5"/><text x="50" y="352" text-anchor="end">1991</text><text x="74" y="352">India’s economic reforms</text><circle class="d-inkf" cx="60" cy="388" r="5"/><text x="50" y="392" text-anchor="end">1995</text><text x="74" y="392">World Trade Organization</text></svg>', alt:"A timeline from top to bottom. In 1948, Marshall Plan aid begins. In the 1960s, the postwar boom: Japan grows about 10 percent a year. In 1971, the US ends the dollar’s link to gold. Fixed exchange rates end soon after. In 1973, the first oil shock. In 1978, China’s reform and opening. In 1982, the debt crisis begins in Mexico. In 1991, India’s economic reforms. In 1995, the World Trade Organization is founded.", cap:"Booms, shocks and reforms moved the centers of economic growth."},
-      "India, after a balance-of-payments crisis, opened its economy in 1991, under Prime Minister P. V. Narasimha Rao and Finance Minister Manmohan Singh. In 1995 the GATT became the **World Trade Organization**. Trade, investment and production chains spread across borders. Lesson 11 looks at this new wave of globalization.",
+      "India, after a balance-of-payments crisis, opened its economy in 1991, under Prime Minister P. V. Narasimha Rao and Finance Minister Manmohan Singh. In 1995 the GATT became the **World Trade Organization**. Trade, investment and production chains spread across borders. Lesson 12 looks at this new wave of globalization.",
       {key:"Growth moved around the world in the late 20th century: from the postwar boom in Europe, North America and Japan to the rise of East Asia and China, with shocks and crises along the way."}
     ]},
     {h:"Where you’ll see this", body:[
@@ -1154,6 +1154,562 @@ ICA.addUnit({
    sources:[{t:"World Bank (2022), press release: Lifting 800 Million People Out of Poverty – New Report Looks at Lessons from China’s Experience", url:"https://www.worldbank.org/en/news/press-release/2022/04/01/lifting-800-million-people-out-of-poverty-new-report-looks-at-lessons-from-china-s-experience"},{t:"US Department of State, Office of the Historian: Oil Embargo, 1973–1974", url:"https://history.state.gov/milestones/1969-1976/oil-embargo"},{t:"Levinson, M. (2006), The Box: How the Shipping Container Made the World Smaller and the World Economy Bigger, Princeton University Press (summary: Harvard Business School Working Knowledge)", url:"https://hbswk.hbs.edu/archive/the-box"},{t:"Sims, J. and Romero, J. (2013), Latin American Debt Crisis of the 1980s, Federal Reserve History", url:"https://www.federalreservehistory.org/essays/latin-american-debt-crisis"},{t:"Meng, G. (2024), Introduction of the Household Responsibility System in Contemporary China, SOAS School of Law, Gender and Media Working Paper 6", url:"https://soas-repository.worktribe.com/OutputFile/357882"}]
   },
   /* ===================== LESSON 11 · The end of the Cold War and after ===================== */
+  /* ---------- new Dec 2026 ---------- */
+{
+ "id": "e2u12-l13",
+ "title": "Living longer: health, science and schooling",
+ "minutes": 80,
+ "hook": {
+  "q": "In 1974 the World Health Organization started a program to vaccinate the world’s children. At that time, about what share of babies worldwide could get routine vaccines?",
+  "options": [
+   "Fewer than 5%",
+   "About 25%",
+   "About 50%",
+   "About 85%"
+  ],
+  "answer": 0,
+  "reveal": "**Fewer than 5%.** In April 2024 the WHO reported that 84% of babies got all three doses of the vaccine against diphtheria, tetanus and whooping cough. A study led by the WHO estimates that vaccines have saved about 154 million lives since 1974. This lesson looks at how people came to live longer and learn to read in the 20th century, who was left out, and why the gains can be lost."
+ },
+ "goals": [
+  "Explain why people lived longer by the end of the 20th century, using at least three causes",
+  "Describe how smallpox was ended, and give fair credit to the people and countries involved",
+  "Compare literacy campaigns in Türkiye and Soviet Central Asia, including their costs",
+  "Explain why health gains were uneven, and how they can be lost"
+ ],
+ "learn": [
+  {
+   "h": "The cook who hid his arm",
+   "body": [
+    {
+     "lead": "In 1977, a van stopped at a hospital in Merca, on the coast of Somalia. The driver was looking for the camp where people with smallpox were kept apart. He had two sick children with him."
+    },
+    "Ali Maow Maalin, a 23-year-old hospital cook, jumped in to show the way. The driver asked if he was vaccinated, and Maalin told him not to worry. In fact, he was not vaccinated. He had even worked for the vaccination program, but he was afraid of the needle. When his own turn came, he had held his arm as if he had already had the shot.",
+    "About 15 minutes near the children was enough. Nine days later, Maalin fell ill with smallpox. Health workers vaccinated the 50 houses around his home, and then 54,777 people in two weeks. Nobody else caught the disease from him.",
+    "He recovered. He was the last person in the world to catch smallpox naturally. Later he worked against polio, and he told his own story to parents who were unsure about vaccines. He died in Merca in July 2013, still a polio officer.",
+    "Behind his story is a great change of the 20th century: far fewer people died young. How did that happen, and for whom?"
+   ]
+  },
+  {
+   "h": "Why people began to live longer",
+   "body": [
+    {
+     "lead": "In 1900, average life expectancy in the United States was 47 years. By 2015 it was 79."
+    },
+    "[[life-expectancy|Life expectancy]] is an average, and deaths of babies and small children pull it down sharply. So most of the early gain came from children who no longer died of infections. Unit 7, Lesson 6, showed how this fall in deaths changed populations. Here we ask what caused it.",
+    {
+     "table": [
+      [
+       "Cause",
+       "What changed",
+       "Example"
+      ],
+      [
+       "Clean water and sewers",
+       "Fewer people drank water with germs in it",
+       "Piped water cut cholera and typhoid fever in industrial cities from the late 1800s"
+      ],
+      [
+       "Hygiene at home and at work",
+       "People learned how germs spread",
+       "Washing hands and boiling babies’ bottles"
+      ],
+      [
+       "Vaccines",
+       "The body learns to fight a disease before meeting it",
+       "Salk’s polio vaccine, licensed in the United States in 1955"
+      ],
+      [
+       "Antibiotics",
+       "Many infections could be cured",
+       "Penicillin, mass-produced during the Second World War"
+      ]
+     ]
+    },
+    "A **[[vaccine]]** prevents an illness. An **[[antibiotic]]** treats an infection caused by bacteria. It does not work on viruses, such as flu or smallpox.",
+    "Two of the four causes are not medicines. City engineers, teachers and parents saved lives too. Better food also helped (see the Green Revolution, Unit 8, Lesson 6).",
+    {
+     "ex": "The WHO and UNICEF estimate that about 4.9 million children under five died in 2024. How can you make that number clear?\n\n**Per day:** 4,900,000 ÷ 366 days ≈ **13,400 children a day**.\n**By region:** 58% of the deaths were in sub-Saharan Africa. 0.58 × 4.9 million ≈ **2.8 million**.\n**Over time:** the yearly number has fallen by more than half since 2000.\n\nAll three are true together: the number is very high, very uneven and much lower than before.\n\n**Common mistake:** choosing only one of the three. “Millions still die” and “deaths have halved” are both correct, and each one alone misleads.",
+     "label": "Example: one number, three ways to read it"
+    }
+   ]
+  },
+  {
+   "h": "How smallpox was ended",
+   "body": [
+    {
+     "lead": "Smallpox killed an estimated 300 million people in the 20th century, more than all the century’s wars. Some estimates are higher."
+    },
+    "In May 1958, at a World Health Organization meeting in Minneapolis, the Soviet deputy health minister **Viktor Zhdanov** asked the world to end smallpox everywhere. The Soviet Union had ended it at home by 1936. But travelers could always bring it back. Zhdanov argued that ending it once would cost less than vaccinating every country forever.",
+    "Members agreed in 1959, but they gave almost no money. The program became serious only in 1967, after member states approved a larger budget by a very narrow vote. In that year smallpox still killed about two million people. An American doctor, **D. A. Henderson**, led the program from Geneva.",
+    {
+     "table": [
+      [
+       "Who",
+       "What they gave"
+      ],
+      [
+       "Soviet Union",
+       "Most of the vaccine: nearly 1.7 billion of about 2 billion donated doses"
+      ],
+      [
+       "United States",
+       "Money, staff and about 190 million doses, mostly for West and Central Africa. The US government paid Henderson’s salary."
+      ],
+      [
+       "World Health Organization",
+       "One plan, shared rules and a neutral place for rivals to work together"
+      ],
+      [
+       "Countries with smallpox",
+       "Most of the workers: over 150,000 people, most of them local"
+      ]
+     ]
+    },
+    "At first, the plan was to vaccinate everyone. That proved impossible in many places. So teams changed their method. They looked for each case, then vaccinated the people around it. This is called **[[surveillance-and-containment|surveillance and containment]]**. The workers in Merca did the same around Maalin’s home. In India in late 1974, more than 130,000 health workers visited about 100 million homes in six days, and repeated this every month.",
+    {
+     "fig": "<svg viewBox=\"0 0 340 372\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">Surveillance and containment</text><circle class=\"d-soft\" cx=\"170\" cy=\"150\" r=\"116\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"170\" cy=\"150\" r=\"78\" stroke-width=\"2\"/><circle class=\"d-rose\" cx=\"170\" cy=\"150\" r=\"34\" stroke-width=\"2\"/><text x=\"170\" y=\"147\" text-anchor=\"middle\">1. Sick</text><text x=\"170\" y=\"163\" text-anchor=\"middle\">person</text><text class=\"s\" x=\"170\" y=\"94\" text-anchor=\"middle\">2. Vaccinate</text><text class=\"s\" x=\"170\" y=\"109\" text-anchor=\"middle\">the people nearby</text><text class=\"s\" x=\"170\" y=\"54\" text-anchor=\"middle\">3. Keep looking</text><text class=\"s\" x=\"170\" y=\"66\" text-anchor=\"middle\">for new cases</text><rect class=\"d-panel\" x=\"14\" y=\"282\" width=\"312\" height=\"78\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"303\" text-anchor=\"middle\">The virus meets only protected people,</text><text class=\"s\" x=\"170\" y=\"322\" text-anchor=\"middle\">so it has nowhere to go and dies out.</text><text class=\"s\" x=\"170\" y=\"341\" text-anchor=\"middle\">Not everyone needs a vaccine first.</text></svg>",
+     "alt": "Three circles, one inside the other. The center is a sick person. The middle ring is the people nearby, who are vaccinated. The outer ring is the wider area, where workers keep looking for new cases. A note says that the virus meets only protected people, so it dies out, and that not everyone needs a vaccine first.",
+     "cap": "Find each case, vaccinate around it, and keep looking."
+    },
+    "The disease was gone from South Asia by the mid-1970s. The last natural cases were in the Horn of Africa. In 1980 the WHO declared smallpox ended. It is still the only human disease that people have fully wiped out.",
+    "The success had a harder side. The historian Paul Greenough studied the last stage in South Asia, in 1973–1975. Greenough found that some American doctors working for the WHO put pressure on local health officials and used force on people who refused. In Greenough’s view, this helped in the short term but left anger behind, and it may have hurt later vaccination campaigns."
+   ]
+  },
+  {
+   "h": "Learning to read",
+   "body": [
+    {
+     "lead": "In the same century, many states tried to teach a whole population to read. Two of them also changed the alphabet."
+    },
+    {
+     "table": [
+      [
+       "What to compare",
+       "Türkiye",
+       "Soviet Uzbekistan"
+      ],
+      [
+       "New alphabet",
+       "A 1928 law replaced Arabic letters with Latin ones.",
+       "Arabic letters gave way to Latin in 1928–1929, then to Cyrillic in 1940. A 1993 law, after independence, chose Latin again."
+      ],
+      [
+       "Schools",
+       "“Nation’s Schools” for adults opened. In principle, classes were compulsory.",
+       "A decree on primary school for all came in 1930. Across Central Asia, it became real only in the 1960s."
+      ],
+      [
+       "Reported results",
+       "Among soldiers leaving the army, 17% could read in 1926 and 75% in 1936.",
+       "Reported adult literacy was 78.7% in 1939 and 99.7% in 1970."
+      ],
+      [
+       "Costs",
+       "People who already read well had to start again. Many went on using the old letters in private.",
+       "Each change made older books harder for young people to read. The state also attacked religion and silenced critics."
+      ]
+     ]
+    },
+    "Girls gained a lot, but not easily. In 1926–1927, fewer than 1% of Turkmen girls went to school. By 1930 it was 9% in the countryside. In 1927 the Communist Party in Uzbekistan began the **[[hujum]]**, a campaign of public unveiling and new rights for women. Some women welcomed it, and others were pushed into it. Some men murdered women who had unveiled or asked for a divorce. By the late 1930s, Stalin’s state had sent millions of people to prison camps, and open resistance was over.",
+    "So these campaigns opened doors, and governments also used them to control people.",
+    {
+     "tip": "Be careful with literacy figures. Ask who counted, and what “can read” meant: signing a name, or reading a newspaper? Governments also like to report success."
+    }
+   ]
+  },
+  {
+   "h": "Science, rivalry and shared knowledge",
+   "body": [
+    "The Cold War pushed science forward. The Soviet Union put the first satellite into space in 1957 and the first person, Yuri Gagarin, in 1961. He took off from Baikonur, in today’s Kazakhstan. The United States landed people on the Moon in 1969.",
+    "Biology changed too. In 1953, James Watson and Francis Crick described the double-helix shape of DNA, the molecule that carries inherited information. They relied partly on X-ray images made by Rosalind Franklin and Raymond Gosling. Franklin’s part was little known for years. Today, knowledge of DNA helps doctors test for and treat some inherited diseases.",
+    "Science also depended on sharing. Jonas Salk’s polio vaccine was never patented. When a journalist asked in 1955 who owned it, Salk said that the people did."
+   ]
+  },
+  {
+   "h": "Who was left out, and who was harmed",
+   "body": [
+    {
+     "lead": "The gains reached some people decades before others."
+    },
+    "Money, roads, war and discrimination all mattered. In 2024, children born in countries affected by conflict or weak government were nearly three times more likely to die before the age of five. Unit 4, Lesson 6, explains how income and living conditions shape health inside a country.",
+    "Some people were harmed in the name of science. From 1932 to 1972, the US Public Health Service ran the **[[tuskegee-study|Tuskegee study]]** in Alabama.",
+    {
+     "list": [
+      "It followed 600 Black men: 399 with syphilis and 201 without it.",
+      "Officials told the men that they were being treated for “bad blood”. They did not ask for [[informed-consent|informed consent]].",
+      "By 1943, penicillin was the usual treatment for syphilis. The men were not offered it.",
+      "The study stopped only after a news report in 1972. The government paid 10 million dollars in a legal settlement in 1974. President Bill Clinton apologized in 1997."
+     ]
+    },
+    {
+     "key": "Progress was real, and it was not shared equally. Ask of every gain: who got it first, who waited, and who paid for it?"
+    }
+   ]
+  },
+  {
+   "h": "What can be lost again",
+   "body": [
+    {
+     "lead": "Germs do not remember old victories. When protection falls, diseases return."
+    },
+    "In 1976, the whole Soviet Union reported just 198 cases of diphtheria, a throat infection that can kill. Then protection slipped. Too few children were fully vaccinated, and many adults had lost their protection. When the Soviet Union broke up, vaccine supplies failed in some new states, and many people moved. Tajikistan’s civil war drove families into Uzbekistan and Kyrgyzstan, and the disease went with them.",
+    "From 1990, the former Soviet states reported over 140,000 cases and more than 4,000 deaths. Mass vaccination, with help from the WHO and UNICEF, brought the epidemic under control.",
+    "Measles tells a similar story. The Americas were the first region in the world to end its regular spread. The region lost that status in November 2025, after long outbreaks in Canada. Canada has since stopped that chain of infection. In November 2026, the Pan American Health Organization announced that the United States, Mexico and Bolivia had lost theirs too. It named gaps in vaccination, poor access to health care, false information and doubts about vaccines.",
+    "Child deaths are still falling worldwide, but since 2015 the fall has slowed by more than 60%."
+   ]
+  },
+  {
+   "h": "Where you’ll see this",
+   "body": [
+    {
+     "table": [
+      [
+       "Where",
+       "What to look for"
+      ],
+      [
+       "Your vaccination record",
+       "A paper card or an app. The diseases on it were common causes of child death a century ago."
+      ],
+      [
+       "Tap water reports",
+       "Many water suppliers publish test results online. Clean water is still public health work."
+      ],
+      [
+       "Consent forms",
+       "When an app, a clinic or a study asks for your agreement, it follows rules made stronger after abuses such as Tuskegee."
+      ],
+      [
+       "Health claims online",
+       "Check the date, the source and the comparison. A fall that has slowed is still a fall."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "body": [
+    {
+     "table": [
+      [
+       "Misconception",
+       "Closer to the truth"
+      ],
+      [
+       "People live longer only because of modern medicine.",
+       "Clean water, sewers, hygiene and better food also saved very many lives."
+      ],
+      [
+       "One country ended smallpox.",
+       "The Soviet Union, the United States, the WHO and over 150,000 mostly local workers did it together."
+      ],
+      [
+       "Everyone in the world had to be vaccinated to end smallpox.",
+       "Teams found each case and vaccinated the people around it."
+      ],
+      [
+       "Once a disease is under control, it stays that way.",
+       "Diphtheria came back in the 1990s and measles in the 2020s, when protection fell."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Key terms",
+   "body": [
+    {
+     "terms": [
+      "life-expectancy",
+      "vaccine",
+      "antibiotic",
+      "surveillance-and-containment",
+      "hujum",
+      "tuskegee-study",
+      "informed-consent"
+     ]
+    }
+   ]
+  }
+ ],
+ "try": [
+  {
+   "id": "e2u12-l13-x1",
+   "after": 1,
+   "type": "sort",
+   "q": "Does each step mainly **prevent** people from getting an infection, or **treat** people who already have one?",
+   "buckets": [
+    "Prevents infection",
+    "Treats infection"
+   ],
+   "items": [
+    {
+     "t": "A city filters its drinking water.",
+     "b": 0,
+     "why": "Germs are removed before anyone drinks them."
+    },
+    {
+     "t": "A nurse gives a healthy baby a measles vaccine.",
+     "b": 0,
+     "why": "The body learns to fight measles before meeting it."
+    },
+    {
+     "t": "A doctor gives penicillin to a soldier with an infected wound.",
+     "b": 1,
+     "why": "The infection is already there. The antibiotic kills the bacteria."
+    },
+    {
+     "t": "A parent boils a baby’s bottle before filling it.",
+     "b": 0,
+     "why": "Heat kills germs before they reach the baby."
+    },
+    {
+     "t": "A clinic gives antibiotics to a patient with syphilis.",
+     "b": 1,
+     "why": "Syphilis is caused by bacteria, so an antibiotic can cure it."
+    }
+   ]
+  },
+  {
+   "id": "e2u12-l13-x2",
+   "after": 2,
+   "type": "number",
+   "q": "From 1967 to 1984, countries gave 465 million doses of smallpox vaccine to the WHO’s shared fund. The Soviet Union gave 298 million of them. What percentage is that? Round to the nearest whole number.",
+   "answer": 64,
+   "tol": 1,
+   "unit": "%",
+   "why": "298 ÷ 465 × 100 ≈ **64%**. The Soviet Union also gave about 1.4 billion doses directly to other countries.",
+   "wrongs": [
+    {
+     "v": 156,
+     "tol": 1,
+     "why": "You divided 465 by 298. Divide the part by the total."
+    },
+    {
+     "v": 36,
+     "tol": 1,
+     "why": "That is the share from all the other countries together."
+    },
+    {
+     "v": 167,
+     "tol": 1,
+     "why": "That is 465 − 298, the number of doses (in millions) from other countries, not a percentage."
+    }
+   ],
+   "hint2": "Divide the Soviet doses by all the doses, then multiply by 100."
+  },
+  {
+   "id": "e2u12-l13-x3",
+   "after": 2,
+   "type": "order",
+   "q": "Put these steps in the end of smallpox in order, from first to last.",
+   "items": [
+    {
+     "t": "The Soviet Union ends smallpox inside its own borders",
+     "why": "By 1936."
+    },
+    {
+     "t": "Viktor Zhdanov proposes a worldwide campaign",
+     "why": "May 1958, at a WHO meeting in Minneapolis."
+    },
+    {
+     "t": "The larger, better-funded program begins, led by D. A. Henderson",
+     "why": "1967."
+    },
+    {
+     "t": "Ali Maow Maalin falls ill in Somalia",
+     "why": "1977: the last natural case."
+    },
+    {
+     "t": "The WHO declares that smallpox has ended",
+     "why": "1980."
+    }
+   ]
+  },
+  {
+   "id": "e2u12-l13-x4",
+   "after": 3,
+   "type": "mcq",
+   "q": "Aylin reads: “Reported literacy in Soviet Uzbekistan reached 99.7% in 1970.” Which question would help her most in judging this figure?",
+   "options": [
+    {
+     "t": "Who counted, and what did “literate” mean?",
+     "ok": true,
+     "why": "Right. The result depends on the test used, and the government that ran the schools also reported the result."
+    },
+    {
+     "t": "Which other Soviet republic reported a higher figure in the same year?",
+     "why": "A comparison may be interesting, but if both figures were counted in the same way, it does not test this one."
+    },
+    {
+     "t": "Was the Latin alphabet easier to learn than the Cyrillic one?",
+     "why": "The alphabet may affect learning, but the question here is how reading was measured."
+    },
+    {
+     "t": "How many people lived in Uzbekistan at that time?",
+     "why": "A percentage does not depend on the size of the population."
+    }
+   ]
+  },
+  {
+   "id": "e2u12-l13-x5",
+   "after": 5,
+   "type": "spot",
+   "q": "A student wrote this about the Tuskegee study. Tap the parts that are wrong.",
+   "ask": "is wrong",
+   "parts": [
+    "The study began in ",
+    {
+     "t": "1932",
+     "flag": false,
+     "why": "Correct. It ran from 1932 to 1972."
+    },
+    ". It was run by ",
+    {
+     "t": "a private drug company",
+     "flag": true,
+     "why": "It was run by the US Public Health Service, a government body."
+    },
+    ". It followed ",
+    {
+     "t": "600 Black men",
+     "flag": false,
+     "why": "Correct: 399 with syphilis and 201 without."
+    },
+    ". ",
+    {
+     "t": "The men had given informed consent",
+     "flag": true,
+     "why": "They had not. They were told that they were being treated for “bad blood”."
+    },
+    ". By 1943 penicillin was the usual treatment, but ",
+    {
+     "t": "the men were not offered it",
+     "flag": false,
+     "why": "Correct. This is one of the main reasons why the study is seen as a serious abuse."
+    },
+    "."
+   ]
+  },
+  {
+   "id": "e2u12-l13-x6",
+   "after": 6,
+   "type": "match",
+   "q": "Match each problem to the example that shows it.",
+   "pairs": [
+    [
+     "Old protection wears off or falls",
+     "Diphtheria in the former Soviet Union, 1990s",
+     "Many adults were no longer protected, and too few children were fully vaccinated."
+    ],
+    [
+     "People do not know what is done to them",
+     "The Tuskegee study, 1932–1972",
+     "The men were misled about their illness and their treatment."
+    ],
+    [
+     "A good aim is pushed through by force",
+     "The last stage of the smallpox campaign in South Asia, 1973–1975",
+     "Greenough found pressure on officials and force used on people who refused."
+    ],
+    [
+     "A scientist’s part gets little credit",
+     "Rosalind Franklin’s X-ray images of DNA",
+     "Watson and Crick relied partly on them, but her part was little known for years."
+    ]
+   ]
+  },
+  {
+   "id": "e2u12-l13-x7",
+   "after": 6,
+   "type": "explain",
+   "q": "A friend says, “The 20th century was only wars and disasters.” Use this lesson to give a fair answer. Include one gain and one problem.",
+   "size": "4–5 sentences",
+   "model": "The century had terrible wars, but it also brought some of the greatest improvements in human history. For example, smallpox killed an estimated 300 million people in the century, and then a worldwide campaign ended it by 1977. The Soviet Union and the United States worked on it together, even though they were rivals, and most of the workers were local people. But the gains were uneven and sometimes unfair. In the Tuskegee study, the US Public Health Service left Black men with syphilis untreated for decades. So a fair history of the century needs both the gains and the harm.",
+   "points": [
+    "Gives a real gain with a date or a figure",
+    "Says who achieved it",
+    "Gives a real problem and names who was responsible",
+    "Keeps both sides in the conclusion"
+   ]
+  }
+ ],
+ "apply": {
+  "intro": "These tasks use public information. You don’t need to share anything about your own health.",
+  "tasks": [
+   {
+    "t": "Follow one health number over time",
+    "how": [
+     "Choose a country. On a free data site from an international organization, such as the World Bank, the WHO or UNICEF, find its under-five mortality rate.",
+     "Write down the figure for the earliest year, for 1990 or 2000, and for the latest year.",
+     "Describe the change in one sentence. Then name one thing that the number does not show, such as differences between regions."
+    ],
+    "write": "Country… earliest year and rate… middle year and rate… latest year and rate… my sentence… what it does not show…"
+   },
+   {
+    "t": "Find the people behind a public health success",
+    "how": [
+     "Choose a vaccine, a water system or a literacy campaign in any country.",
+     "Find a museum, archive or official page about it.",
+     "List who is named on the page. Then ask who did the daily work, and whether the page names them."
+    ],
+    "write": "Topic… page… people named… people who did the daily work… who is missing…"
+   }
+  ],
+  "proof": "Notes on one health figure at three dates, with its limits. Notes on who is named, and who is missing, on one page about a public health success."
+ },
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 15, section 15.3 “Science and Technology for Today’s World”",
+   "note": "Read it after this lesson. It covers vaccines, DNA, smallpox and AIDS."
+  },
+  {
+   "book": "osecon",
+   "where": "Chapter 13, section 13.3 “Public Goods” (part “Positive Externalities in Public Health Programs”)",
+   "note": "A short account of why people live longer, from an economics textbook."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Manela, E. (2010), A Pox on Your Narrative: Writing Disease Control into Cold War History, Diplomatic History 34(2)",
+   "url": "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/manela/files/manela-pox-dh.pdf"
+  },
+  {
+   "t": "Greenough, P. (1995), Intimidation, Coercion and Resistance in the Final Stages of the South Asian Smallpox Eradication Campaign, 1973–1975, Social Science & Medicine 41(5): 633–645 (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7502097/"
+  },
+  {
+   "t": "Vitek, C. R. and Wharton, M. (1998), Diphtheria in the Former Soviet Union: Reemergence of a Pandemic Disease, Emerging Infectious Diseases 4(4)",
+   "url": "https://wwwnc.cdc.gov/eid/article/4/4/98-0404_article"
+  },
+  {
+   "t": "Yılmaz, H. (2011), Learning to Read (Again): The Social Experiences of Turkey’s 1928 Alphabet Reform, International Journal of Middle East Studies 43(4): 677–697",
+   "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/learning-to-read-again-the-social-experiences-of-turkeys-1928-alphabet-reform/F313C1942EB18220E9FD9B2B417D5601"
+  },
+  {
+   "t": "Nazarova (2026), Script Reform, Human Capital and Social Change: Evidence From Uzbekistan, Economics of Transition and Institutional Change (University of Essex repository)",
+   "url": "https://repository.essex.ac.uk/44001/1/Econ%20of%20Transit%20and%20Inst%20Chang%20-%202026%20-%20Nazarova%20-%20Script%20Reform%20Human%20Capital%20and%20Social%20Change%20Evidence%20From%20Uzbekistan.pdf"
+  },
+  {
+   "t": "Hamilton College, Central Asian History: Keller, Soviet Central Asians 3 (schools, women and the hujum)",
+   "url": "https://academics.hamilton.edu/central-asian-history/keller-soviet-central-asians-3"
+  },
+  {
+   "t": "WHO and UNICEF (March 18, 2026), Progress in reducing child deaths slows as 4.9 million children die before age five",
+   "url": "https://www.who.int/news/item/18-03-2026-progress-in-reducing-child-deaths-slows-as-4.9-million-children-die-before-age-five"
+  },
+  {
+   "t": "US Centers for Disease Control and Prevention, The Untreated Syphilis Study at Tuskegee Timeline",
+   "url": "https://cdc.gov/tuskegee/about/timeline.html"
+  },
+  {
+   "t": "Pan American Health Organization (November 17, 2026), PAHO urges countries to step up efforts to stop measles outbreaks",
+   "url": "https://paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards"
+  }
+ ]
+},
   {id:"e2u12-l11", title:"The end of the Cold War, globalization and the internet", minutes:80,
    hook:{q:"East Germany’s government built the Berlin Wall in August 1961. It was opened on November 9, 1989. For about how many years did it stand?", options:["About 8 years","About 18 years","About 28 years","About 48 years"], answer:2, reveal:"**About 28 years.** A whole generation of East Germans grew up behind it. Then, in a few months of 1989, communist governments across Eastern Europe fell, mostly without bloodshed. Two years later the Soviet Union itself broke up. This lesson explains how the Cold War ended, and how globalization and the internet shaped the 1990s."},
    goals:[
@@ -1190,7 +1746,7 @@ ICA.addUnit({
     {h:"The end of the Soviet Union", body:[
       "Inside the Soviet Union, more openness allowed national movements to grow. The three Baltic republics, Lithuania, Latvia and Estonia, demanded independence. In August 1991, hard-line communist leaders tried to remove Gorbachev in a coup. It failed within days, partly because crowds in Moscow, led by Boris Yeltsin, resisted.",
       "The Baltic Way of 1989, in the opening scene, was the best-known protest of the Baltic movements. Lithuania, Latvia and Estonia became fully independent in 1991.",
-      "After the coup, republic after republic declared independence. On December 25, 1991, Gorbachev resigned. On December 26, the Soviet Union formally ended. Fifteen independent states took its place, the largest being Russia. This was the **[[dissolution-of-the-soviet-union|dissolution of the Soviet Union]]**.",
+      "After the coup, republic after republic declared independence. On December 25, 1991, Gorbachev resigned. On December 26, the Soviet Union formally ended. Fifteen independent states took its place, the largest being Russia. The next lesson follows them. This was the **[[dissolution-of-the-soviet-union|dissolution of the Soviet Union]]**.",
       "Why did the Cold War end, and so peacefully? Historians give several answers, and most combine them:",
       {list:[
         "**Economic weakness:** the Soviet planned economy could not keep up.",
@@ -1266,6 +1822,662 @@ ICA.addUnit({
    sources:[{t:"CERN, A short history of the Web", url:"https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"},{t:"International Telecommunication Union (2025), Facts and Figures 2025: Internet use", url:"https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"},{t:"Lithuanian National Commission for UNESCO, The Baltic Way (Memory of the World)", url:"https://unesco.lt/images/THE_BALTIC_WAY.pdf"},{t:"Amnesty International, The 1989 Tiananmen crackdown", url:"https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/"}]
   },
   /* ===================== LESSON 12 · How the 20th century shapes today, and a send-off ===================== */
+  /* ---------- new Dec 2026 ---------- */
+{
+ "id": "e2u12-l14",
+ "title": "Life in the Soviet bloc, and what came after",
+ "minutes": 85,
+ "hook": {
+  "q": "In a 2025 poll in Romania, 48% of people said life had been better under communism. In the same poll, how many said there had been less freedom then?",
+  "options": [
+   "About 21%",
+   "About 41%",
+   "About 61%",
+   "About 81%"
+  ],
+  "answer": 3,
+  "reveal": "**About 81%.** Together the two figures pass 100%, so many people must have held both views. This lesson looks at both sides of that memory, and at what happened after 1991."
+ },
+ "goals": [
+  "Describe everyday life under communist rule, with evidence of real gains and real repression",
+  "Explain how Yugoslavia, Albania, Romania and Bulgaria differed",
+  "Compare the paths of eight countries after 1990, using dated figures",
+  "Describe the wars and unresolved conflicts that followed the Soviet breakup, and present the arguments about EU and NATO enlargement fairly"
+ ],
+ "learn": [
+  {
+   "h": "A typewriter in an English closet",
+   "body": [
+    {
+     "lead": "A Bulgarian reader named Zhani bought a house in England and found an old typewriter in a closet. It was a Maritsa, made in Plovdiv, Bulgaria."
+    },
+    "Zhani described the find in 2019, in a comment on a Bulgarian news site: “I was glad, but also sad, because I know that all this is gone.”",
+    "The anthropologist Kristen Ghodsee tells the factory’s story. It began production in 1968, employed about 2,500 to 3,000 people and exported about 90% of its machines.",
+    "In the late 1990s the factory was privatized and then closed. More than 2,500 people lost their jobs. This lesson follows the world that made the Maritsa, and what came after it."
+   ]
+  },
+  {
+   "h": "Work, homes and schools",
+   "body": [
+    "After 1945, communist parties backed by Moscow ruled the **[[satellite-state|satellite states]]** of Eastern Europe. Each built a [[command-economy|command economy]], in which the state planned production. Many lives improved, but within limits.",
+    {
+     "table": [
+      [
+       "Area",
+       "What many people gained",
+       "The limits"
+      ],
+      [
+       "Jobs",
+       "Almost everyone had work, and losing a job was rare",
+       "No independent unions, except Poland’s Solidarity in 1980–1981"
+      ],
+      [
+       "Homes",
+       "From the 1950s, millions of families moved into new apartments with low rents",
+       "Waits of ten years or more for some, and poor building quality"
+      ],
+      [
+       "Schools",
+       "Free education, with more places for workers’ and farmers’ children",
+       "Political lessons, and too few university places"
+      ],
+      [
+       "Health",
+       "Free care, vaccination and more doctors",
+       "Unofficial payments and poor supplies; in the mid-1970s Soviet officials stopped publishing life expectancy"
+      ],
+      [
+       "Childcare",
+       "Public nurseries and paid leave helped most women to have paid jobs",
+       "Women still did most of the housework, and few held top posts"
+      ],
+      [
+       "Shops",
+       "Basic food was cheap",
+       "Queues and shortages; party officials had special shops"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Control, and ways around it",
+   "body": [
+    {
+     "lead": "One party held power. It controlled the news, the courts and most careers."
+    },
+    {
+     "list": [
+      "**Secret police** watched citizens. By 1988, East Germany’s Stasi had about 91,000 full-time staff and 189,000 unofficial informants, in a country of about 16 million people.",
+      "**Censors** checked books, films and news.",
+      "**Travel** to the West usually needed permission, and many people were refused.",
+      "**Faith** was restricted. Governments closed churches, mosques and synagogues, watched the clergy and taught atheism. Even so, Poland’s Catholic Church stayed strong, and Central Asian families kept Muslim customs."
+     ]
+    },
+    "People found ways around the rules. They told political jokes, listened to foreign radio and typed banned texts to pass to friends, a practice called **[[samizdat]]**. Workers protested too, as at a tobacco depot in Plovdiv in May 1953."
+   ]
+  },
+  {
+   "h": "Not one system",
+   "body": [
+    {
+     "table": [
+      [
+       "Country",
+       "What was different"
+      ],
+      [
+       "Yugoslavia",
+       "Its leader, Tito, broke with Stalin in 1948. From the 1960s, many citizens worked in the West. Tito’s government also jailed opponents."
+      ],
+      [
+       "Albania",
+       "Enver Hoxha’s government broke with Yugoslavia, then the Soviet Union, then China. In 1967 it closed all places of worship. Hardly anyone could leave."
+      ],
+      [
+       "Romania",
+       "Nicolae Ceaușescu refused to join the invasion of Czechoslovakia in 1968. At home, a 1966 decree banned most abortions, and thousands of women died after unsafe ones. In the 1980s the government cut food and heating to repay foreign debt."
+      ],
+      [
+       "Kazakhstan, in the Soviet Union",
+       "The Soviet military tested nuclear weapons near Semipalatinsk from 1949 to 1989. The poet Olzhas Suleimenov led a mass movement against the tests, and the site closed in 1991."
+      ]
+     ]
+    },
+    {
+     "h": "Bulgaria: names taken away"
+    },
+    "In the winter of 1984–1985, Todor Zhivkov’s government forced more than 800,000 Turks to take Bulgarian names. It had already renamed many other Muslims, including Pomaks (Bulgarian-speaking Muslims). Police and soldiers put down protests. At least 30 people were killed, and some estimates are far higher. More than 1,000 were jailed or sent to the Belene camp. Speaking Turkish in public was banned. The government called all this the **[[revival-process|“Revival Process”]]**.",
+    "In May 1989, about 60,000 people joined protests and hunger strikes. Zhivkov’s government then drove more than 300,000 people into Türkiye by late August; estimates run from about 320,000 to 360,000. The party removed Zhivkov that November, and a law of March 1990 let people take back their names. Up to 200,000 had returned by late 1991. In 2012 Bulgaria’s parliament called the expulsion [[ethnic-cleansing|ethnic cleansing]]."
+   ]
+  },
+  {
+   "h": "Chornobyl, 1986",
+   "body": [
+    {
+     "lead": "On April 26, 1986, a reactor exploded at the Chornobyl (in Russian, Chernobyl) nuclear plant in Soviet Ukraine."
+    },
+    "Soviet leaders moved the people of nearby Pripyat out the next day. But they told the public nothing until April 28, after Sweden had detected radiation. On May 1, the public celebrations in Kyiv went ahead.",
+    "The World Health Organization (WHO) reports that 134 workers had severe radiation sickness, and 28 of them died within three months. About 115,000 people were evacuated. By 2005, more than 6,000 people exposed as children or teenagers had developed thyroid cancer; 15 of those cases were fatal. Estimates of all later deaths vary widely.",
+    "The secrecy gave many people a reason to demand [[glasnost-perestroika|*glasnost*]], or openness."
+   ]
+  },
+  {
+   "h": "Fifteen new states and a hard decade",
+   "body": [
+    "The Soviet Union ended in December 1991 (Lesson 12). Fifteen states took its place.",
+    {
+     "fig": "<svg viewBox=\"0 0 340 376\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">One state becomes fifteen, 1991</text><rect class=\"d-lup\" x=\"14\" y=\"32\" width=\"312\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"53\" text-anchor=\"middle\">Baltic states: 3</text><text class=\"s\" x=\"170\" y=\"72\" text-anchor=\"middle\">Estonia, Latvia, Lithuania</text><rect class=\"d-gold\" x=\"14\" y=\"92\" width=\"312\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"113\" text-anchor=\"middle\">Eastern Europe: 3</text><text class=\"s\" x=\"170\" y=\"132\" text-anchor=\"middle\">Belarus, Moldova, Ukraine</text><rect class=\"d-rose\" x=\"14\" y=\"152\" width=\"312\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\">Across Europe and Asia: 1</text><text class=\"s\" x=\"170\" y=\"192\" text-anchor=\"middle\">Russia</text><rect class=\"d-sage\" x=\"14\" y=\"212\" width=\"312\" height=\"52\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"233\" text-anchor=\"middle\">South Caucasus: 3</text><text class=\"s\" x=\"170\" y=\"252\" text-anchor=\"middle\">Armenia, Azerbaijan, Georgia</text><rect class=\"d-soft\" x=\"14\" y=\"272\" width=\"312\" height=\"70\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"293\" text-anchor=\"middle\">Central Asia: 5</text><text class=\"s\" x=\"170\" y=\"312\" text-anchor=\"middle\">Kazakhstan, Kyrgyzstan, Tajikistan,</text><text class=\"s\" x=\"170\" y=\"329\" text-anchor=\"middle\">Turkmenistan, Uzbekistan</text><text class=\"s\" x=\"170\" y=\"364\" text-anchor=\"middle\">3 + 3 + 1 + 3 + 5 = 15 states</text></svg>",
+     "alt": "Five boxes list the fifteen states that replaced the Soviet Union in 1991. Baltic states: Estonia, Latvia and Lithuania. Eastern Europe: Belarus, Moldova and Ukraine. Across Europe and Asia: Russia. South Caucasus: Armenia, Azerbaijan and Georgia. Central Asia: Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan.",
+     "cap": "The groups are geographical. The states chose very different paths."
+    },
+    "Old trade links broke. Governments freed prices, and in many countries inflation destroyed people’s savings. Bulgaria had [[hyperinflation]] in 1997.",
+    "States also sold their factories, a policy called **[[privatization]]**. Supporters said that private owners would run them better. Critics said that fast sales with weak laws let insiders take the best companies cheaply, as Russia’s “oligarchs” did.",
+    "In Russia, life expectancy fell by more than five years between 1990 and 1994. Alcohol and stress are among the likely causes. A 2009 study in *The Lancet* also blamed mass privatization, but John Earle and Scott Gehlbach retested its data and found the link unreliable.",
+    "Many people left Bulgaria, Moldova, Tajikistan and other countries to find work. Their [[remittances]] helped families, but many towns shrank."
+   ]
+  },
+  {
+   "h": "Eight paths compared",
+   "body": [
+    {
+     "table": [
+      [
+       "Country",
+       "GDP per person, 1990 → 1995 → 2024",
+       "Life expectancy, 1990 → 1995 → 2023",
+       "Path"
+      ],
+      [
+       "Estonia",
+       "$19,200 → $14,700 → $41,200",
+       "69.9 → 67.8 → 79.2",
+       "Fast reform; NATO and EU in 2004"
+      ],
+      [
+       "Poland",
+       "$12,800 → $14,200 → $45,200",
+       "70.6 → 72.0 → 78.6",
+       "Fast price reform, slower sales; NATO in 1999, EU in 2004"
+      ],
+      [
+       "Bulgaria",
+       "$15,000 → $13,600 → $34,200",
+       "71.3 → 71.0 → 75.6",
+       "Late reform, crisis in 1996–1997; NATO in 2004, EU in 2007"
+      ],
+      [
+       "Ukraine",
+       "$22,800 → $11,000 → $16,400",
+       "70.4 → 67.1 → 73.4",
+       "Slow reform; attacked by Russia from 2014"
+      ],
+      [
+       "Russia",
+       "$29,600 → $18,400 → $41,900",
+       "69.3 → 64.0 → 73.2",
+       "Fast privatization, then oil income; power held by one leader since 2000"
+      ],
+      [
+       "Georgia",
+       "$12,900 → $3,800 → $24,100",
+       "68.7 → 69.4 → 74.5",
+       "Wars, then large reforms after 2003"
+      ],
+      [
+       "Kazakhstan",
+       "$16,800 → $10,600 → $36,000",
+       "65.7 → 63.7 → 74.4",
+       "Oil income; one leader until 2019"
+      ],
+      [
+       "Uzbekistan",
+       "$4,200 → $3,100 → $11,000",
+       "65.8 → 64.7 → 72.4",
+       "Slow change; one leader until 2016, then wider reform"
+      ]
+     ]
+    },
+    "The unit is the international dollar in 2021 prices, adjusted for inflation and local prices ([[purchasing-power-parity|PPP]]). World Bank and UN data, through Our World in Data; rounded. Figures for 1990 are rough.",
+    "Averages hide who gained. In 2016 the European Bank for Reconstruction and Development (EBRD) found that 23% of people in post-communist countries had lower incomes than in 1989."
+   ]
+  },
+  {
+   "h": "Joining the EU and NATO",
+   "body": [
+    "Poland, Hungary and the Czech Republic joined NATO in 1999, and seven more states in 2004. Eight former communist states joined the EU in 2004, Bulgaria and Romania in 2007 and Croatia in 2013. As of December 2026, Ukraine and Moldova are among the candidates to join the EU.",
+    {
+     "table": [
+      [
+       "",
+       "Arguments for",
+       "Arguments against"
+      ],
+      [
+       "EU",
+       "A large market, money for roads and schools, and stronger courts and rights",
+       "Many workers left, some regions gained little, and governments gave up some control"
+      ],
+      [
+       "NATO",
+       "The new members asked to join, and they had the right to choose. Many remembered Soviet rule and wanted protection. The scholar Alexander Lanoszka defended enlargement in 2020.",
+       "The US diplomat George Kennan warned in 1997 that it would strengthen anti-Western feeling in Russia and harm democracy there. Russia’s governments call it a threat and a broken promise."
+      ]
+     ]
+    },
+    "The “promise” is disputed. In 1990, during talks on Germany, Western leaders spoke about NATO not moving east. No treaty said so. Scholars also disagree about whether enlargement made conflict more likely or protected the new members."
+   ]
+  },
+  {
+   "h": "Wars and unresolved conflicts",
+   "body": [
+    "Some wars left a **[[breakaway-state|breakaway state]]**: a place that runs itself, but that few or no states recognize.",
+    {
+     "table": [
+      [
+       "Place",
+       "What happened",
+       "As of December 2026"
+      ],
+      [
+       "Karabakh",
+       "Most people in this region of Azerbaijan were Armenians. A war ended in 1994 with Armenian forces in control. By then, more than 600,000 Azerbaijanis had been driven from their homes, and over 400,000 Armenians had fled from Azerbaijan to Armenia. Azerbaijan took back much of the land in 2020. After a nine-month blockade, it took the rest in September 2023. More than 100,000 Armenians, almost the whole population, fled.",
+       "Azerbaijan controls it. The two leaders signed a peace declaration in Washington in August 2025, but no final treaty. Azerbaijan says Armenia’s constitution claims its land and must change first. Armenia’s government denies this, but published a new draft in November 2026."
+      ],
+      [
+       "Transnistria (Moldova)",
+       "Separatists helped by Russian troops fought Moldova in 1992.",
+       "It runs itself, with Russian troops present. No UN member recognizes it."
+      ],
+      [
+       "Abkhazia and South Ossetia (Georgia)",
+       "Separatists won wars in the early 1990s, and about 270,000 people, most of them Georgians, had to leave Abkhazia. Russia and Georgia fought a war in August 2008.",
+       "Russia and a few other states recognize them. Georgia and most states call them Georgian land."
+      ],
+      [
+       "Tajikistan",
+       "A civil war between the government and an opposition alliance, 1992–1997, killed an estimated 50,000 people or more.",
+       "A deal in June 1997, helped by the UN, Russia and Iran, ended the war."
+      ],
+      [
+       "Chechnya (Russia)",
+       "Russia’s government fought two wars, from 1994 and 1999, to stop independence. The first alone may have killed up to 100,000 people. In the second, Russian forces bombed the capital, Grozny, for three months. Armed groups linked to Chechen separatists took civilians hostage, as at the Beslan school in 2004, where hundreds of people died.",
+       "It is part of Russia, under a leader loyal to Moscow."
+      ]
+     ]
+    },
+    "For Russia’s war against Ukraine, see International Relations, Unit 24, Lesson 10. For Yugoslavia’s wars, see Lessons 5 and 12 here."
+   ]
+  },
+  {
+   "h": "Remembering it",
+   "body": [
+    "In a 2019 survey by the Pew Research Center, 74% of Poles said that most people were better off economically than under communism. More than half of people in Bulgaria, Ukraine and Russia said the opposite. More than six in ten Russians called the end of the Soviet Union a great misfortune.",
+    {
+     "ex": "**The figures:** in 2025, INSCOP polled Romanians for a state institute that studies communist crimes. 48.4% said life was better then, 34.7% said it was worse, and 80.9% said there was less freedom.\n\n**A careless reading:** “Half of Romanians want the dictatorship back.” Nobody was asked that.\n\n**A careful reading:** “More Romanians said life was better than said it was worse, but about four in five also said they had been less free.”",
+     "label": "Example: reading a poll about the past"
+    },
+    "People who miss the period often name steady work, cheap homes and close neighbors. Those memories are real. So are those of people who lost their names or their freedom.",
+    {
+     "key": "The same system gave many people security and took away their freedom. The years after 1991 brought freedom to some, hardship to many and war to others."
+    }
+   ]
+  },
+  {
+   "h": "Where you’ll see this",
+   "body": [
+    {
+     "table": [
+      [
+       "Where",
+       "What to notice"
+      ],
+      [
+       "Online maps",
+       "Dashed lines around Abkhazia or Transnistria mark a disputed status."
+      ],
+      [
+       "Street-level photos",
+       "Similar concrete apartment blocks stand in Tallinn, Plovdiv and Tashkent."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Common misconceptions",
+   "body": [
+    {
+     "table": [
+      [
+       "Misconception",
+       "Closer to the truth"
+      ],
+      [
+       "Life was the same in every communist country.",
+       "Yugoslavs could work in West Germany while Albanians could hardly leave."
+      ],
+      [
+       "Every country became richer soon after 1991.",
+       "Most became poorer first. Ukraine’s output per person in 2024 was still below its 1990 level."
+      ],
+      [
+       "People who miss those times must support dictatorship.",
+       "In the Romanian poll of 2025, many of them must also have said that there was less freedom."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h": "Key terms",
+   "body": [
+    {
+     "terms": [
+      "satellite-state",
+      "command-economy",
+      "samizdat",
+      "revival-process",
+      "ethnic-cleansing",
+      "privatization",
+      "hyperinflation",
+      "breakaway-state"
+     ]
+    }
+   ]
+  }
+ ],
+ "try": [
+  {
+   "id": "e2u12-l14-x1",
+   "after": 2,
+   "type": "sort",
+   "q": "Is each one evidence of a gain in daily life, or evidence of control by the state?",
+   "buckets": [
+    "Gain in daily life",
+    "Control by the state"
+   ],
+   "items": [
+    {
+     "t": "A family moves from a shared room to its own new apartment",
+     "b": 0,
+     "why": "New housing was one of the changes that people valued most."
+    },
+    {
+     "t": "An office worker is told to report on colleagues",
+     "b": 1,
+     "why": "Informants helped the secret police to watch people."
+    },
+    {
+     "t": "A farmer’s daughter studies medicine without paying fees",
+     "b": 0,
+     "why": "Free education opened careers to more children of workers and farmers."
+    },
+    {
+     "t": "An editor removes a page before a novel is printed",
+     "b": 1,
+     "why": "This is censorship."
+    },
+    {
+     "t": "A nurse leaves a child at a public nursery during a shift",
+     "b": 0,
+     "why": "Childcare helped many women to have paid jobs."
+    },
+    {
+     "t": "An engineer’s request to visit relatives in the West is refused",
+     "b": 1,
+     "why": "Governments limited travel to the West."
+    }
+   ]
+  },
+  {
+   "id": "e2u12-l14-x2",
+   "after": 3,
+   "type": "match",
+   "q": "Match each country to the policy that made it different.",
+   "pairs": [
+    [
+     "Yugoslavia",
+     "Many citizens could take jobs in Western Europe",
+     "From the 1960s, Tito’s government allowed far more travel than the others."
+    ],
+    [
+     "Albania",
+     "All places of worship were closed",
+     "Hoxha’s government did this in 1967."
+    ],
+    [
+     "Romania",
+     "Most abortions were banned by decree",
+     "Ceaușescu’s government did this in 1966, to raise the birth rate."
+    ],
+    [
+     "Bulgaria",
+     "Turks were forced to change their names",
+     "Zhivkov’s government did this in the winter of 1984–1985."
+    ]
+   ]
+  },
+  {
+   "id": "e2u12-l14-x3",
+   "after": 4,
+   "type": "order",
+   "q": "Put these events in order, from the earliest to the latest.",
+   "items": [
+    {
+     "t": "Tito breaks with Stalin",
+     "why": "1948."
+    },
+    {
+     "t": "Albania’s government closes all places of worship",
+     "why": "1967."
+    },
+    {
+     "t": "The government of Bulgaria forces most of the country’s Turks to take new names",
+     "why": "The winter of 1984–1985."
+    },
+    {
+     "t": "The Chornobyl reactor explodes",
+     "why": "April 1986."
+    },
+    {
+     "t": "Bulgaria’s government drives more than 300,000 people into Türkiye",
+     "why": "The summer of 1989."
+    },
+    {
+     "t": "The Soviet Union ends",
+     "why": "December 1991."
+    }
+   ]
+  },
+  {
+   "id": "e2u12-l14-x4",
+   "after": 6,
+   "type": "number",
+   "q": "Use the table. Georgia’s GDP per person was about $12,900 in 1990 and about $3,800 in 1995. By what percent did it fall? Round to a whole number.",
+   "answer": 71,
+   "tol": 1,
+   "unit": "%",
+   "why": "12,900 − 3,800 = 9,100. Then 9,100 ÷ 12,900 × 100 ≈ **71%**. Wars, lost trade and high inflation all hit Georgia in these years.",
+   "wrongs": [
+    {
+     "v": 29,
+     "tol": 1,
+     "why": "That is the share that remained (3,800 ÷ 12,900). The question asks how much was lost."
+    },
+    {
+     "v": 239,
+     "tol": 2,
+     "why": "You divided by the new number. A percent change always divides by the starting number, 12,900."
+    }
+   ],
+   "hint2": "Find the difference first. Then divide it by the 1990 figure."
+  },
+  {
+   "id": "e2u12-l14-x5",
+   "after": 7,
+   "type": "mcq",
+   "q": "Which sentence reports the NATO debate most fairly?",
+   "options": [
+    {
+     "t": "“NATO took over Eastern Europe, and that explains every war since then.”",
+     "why": "This leaves out that the new members asked to join, and it treats one debated cause as the only one."
+    },
+    {
+     "t": "“Everyone agrees that NATO’s enlargement was a complete success, because so many countries wanted to join.”",
+     "why": "Many countries did want to join. But scholars and officials disagree about the results."
+    },
+    {
+     "t": "“New members asked to join for protection; critics warned that it would increase tension with Russia.”",
+     "ok": true,
+     "why": "Right. It gives each side’s main reason in words that the side could accept."
+    },
+    {
+     "t": "“Both sides have an opinion, so there are no facts to check here, only feelings.”",
+     "why": "There are facts to check, such as who joined, when, and what the documents of 1990 say."
+    }
+   ]
+  },
+  {
+   "id": "e2u12-l14-x6",
+   "after": 8,
+   "type": "spot",
+   "q": "Read this short post about Karabakh, written in December 2026. Tap the parts that are wrong or misleading.",
+   "ask": "is wrong or misleading",
+   "parts": [
+    {
+     "t": "Armenian forces won control of Karabakh in 1994, and many Azerbaijanis were driven out.",
+     "flag": false,
+     "why": "Correct. They left Karabakh and the districts around it."
+    },
+    " ",
+    {
+     "t": "Azerbaijan took the rest of it in September 2023.",
+     "flag": false,
+     "why": "Correct."
+    },
+    " ",
+    {
+     "t": "Most of the Armenian population stayed.",
+     "flag": true,
+     "why": "Wrong. More than 100,000 people, almost the whole Armenian population, fled to Armenia."
+    },
+    " ",
+    {
+     "t": "The two leaders signed a peace declaration in Washington in August 2025.",
+     "flag": false,
+     "why": "Correct. It was a declaration, not a treaty."
+    },
+    " ",
+    {
+     "t": "So a final peace treaty is now in force.",
+     "flag": true,
+     "why": "Wrong. As of December 2026, no final treaty had been signed."
+    }
+   ]
+  },
+  {
+   "id": "e2u12-l14-x7",
+   "after": 9,
+   "type": "explain",
+   "q": "A friend says: “My grandmother misses communism, so it can’t have been so bad.” Write a fair reply that respects the grandmother’s memory and also uses historical evidence.",
+   "size": "4–6 sentences",
+   "model": "Your grandmother’s memory is real evidence. Many people had steady work, a cheap apartment and free schooling, and in a 2025 poll 48% of Romanians said that life was better then. But one person’s memory can’t describe everyone’s life. In the same years, secret police watched citizens, and in 1984 and 1985 Bulgaria’s government forced Turks to change their names. About 81% of the Romanians in that poll also said there was less freedom. I would ask what your grandmother misses most, because it may be the security and not the government.",
+   "points": [
+    "Treats the memory as real evidence",
+    "Gives a gain with a detail",
+    "Gives an example of repression and names who was responsible",
+    "Explains that one memory or one poll can’t speak for everyone"
+   ]
+  }
+ ],
+ "apply": {
+  "intro": "These tasks use public sources. You don’t need to share anything about your own family.",
+  "tasks": [
+   {
+    "t": "Read the history of an everyday object",
+    "how": [
+     "Choose a product made in a communist country: a car, a camera, a toy, a radio or a typewriter.",
+     "Find it in an online museum collection.",
+     "Note who made it, who could buy it, and how long people waited for it, if the page says so. Then find out what happened to the factory after 1989."
+    ],
+    "write": "Object… made by… who could buy it… what happened to the factory… what the page leaves out…"
+   },
+   {
+    "t": "Follow one country’s path",
+    "how": [
+     "Choose one of the fifteen states that is not in the lesson’s table.",
+     "On a free data site, such as the World Bank’s, find its life expectancy for 1990, the mid-1990s and the latest year.",
+     "Write two sentences: one that describes the change, and one that names something the numbers do not show."
+    ],
+    "write": "Country… 1990… mid-1990s… latest year… my two sentences…"
+   }
+  ],
+  "proof": "Notes on one everyday object and its factory. Three dated figures for one country, with their limits."
+ },
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 14, section 14.5 “A New World Order”",
+   "note": "Read it again after this lesson, and look for what it says about life after 1991."
+  }
+ ],
+ "sources": [
+  {
+   "t": "Amnesty International (2023), Armenia/Azerbaijan, EUR 55/7254/2023 (displacement in the first Karabakh war)",
+   "url": "https://amnesty.org/es/documents/eur55/7254/2023/en"
+  },
+  {
+   "t": "Human Rights Watch, World Report 2001: Russian Federation (Grozny)",
+   "url": "https://hrw.org/wr2k1/europe/russian.html"
+  },
+  {
+   "t": "Ghodsee, K. (2021), Typewriters: Memento Corrumpi and the Contemporary Legacies of “Robber-Swindler” Privatization in Bulgaria, Slavic and East European Journal 65(3): 539–564",
+   "url": "https://kristenghodsee.scholars.harvard.edu/resource/ghodseeplovdivtyepwriterspdf"
+  },
+  {
+   "t": "Kamusella, T., Between Politics and Objectivity: The Non-Remembrance of the 1989 Ethnic Cleansing of Turks in Communist Bulgaria",
+   "url": "https://core.ac.uk/download/475136031.pdf"
+  },
+  {
+   "t": "Bulgarian News Agency (BTA), December 29, 1989: “Revival Process” Officially Ends",
+   "url": "https://www.bta.bg/en/news/1035440-december-29-1989-revival-process-officially-ends"
+  },
+  {
+   "t": "Stasi Records Archive, Frequently asked questions (staff and informants)",
+   "url": "https://bstu.bund.de/en/faqs/"
+  },
+  {
+   "t": "World Health Organization, Radiation: The Chernobyl accident",
+   "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-chernobyl-accident"
+  },
+  {
+   "t": "Earle, J. S. and Gehlbach, S. (2010), “Mass Privatisation and the Post-Communist Mortality Crisis”: Is There Really a Relationship?, UCL Centre for Comparative Economics Working Paper 105",
+   "url": "https://discovery-pp.ucl.ac.uk/id/eprint/19253/1/19253.pdf"
+  },
+  {
+   "t": "European Bank for Reconstruction and Development (2016), Transition Report 2016–17: Transition for All",
+   "url": "https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-2016/Transition-Report-2016-17.pdf"
+  },
+  {
+   "t": "World Bank data, through Our World in Data, GDP per capita, 1990–2024",
+   "url": "https://ourworldindata.org/grapher/gdp-per-capita-worldbank"
+  },
+  {
+   "t": "Pew Research Center (2019), Political and economic changes since the fall of communism",
+   "url": "https://www.pewresearch.org/global/2019/10/14/political-and-economic-changes-since-the-fall-of-communism/"
+  },
+  {
+   "t": "United States Holocaust Memorial Museum, Refugees from Nagorno-Karabakh face uncertain future one year after fleeing",
+   "url": "https://www.ushmm.org/genocide-prevention/blog/refugees-from-nagorno-karabakh-face-uncertain-future-one-year-after-fleeing"
+  },
+  {
+   "t": "Lanoszka, A. (2020), Thank goodness for NATO enlargement, International Politics (argues for enlargement and answers its critics)",
+   "url": "https://link.springer.com/article/10.1057/s41311-020-00234-8"
+  }
+ ]
+},
   {id:"e2u12-l12", title:"How the 20th century shapes today, and a send-off", minutes:80,
    hook:{q:"Germany’s surrender in 1945 took effect late on May 8, Central European Time. On which day does Russia celebrate Victory Day?", options:["May 8","May 9","August 15","September 2"], answer:1, reveal:"**May 9.** When the surrender took effect, it was already May 9 in Moscow. So much of Western Europe marks the end of the war in Europe on May 8, and Russia and several other former Soviet states on May 9. In East Asia, other dates matter: August 15 and September 2 or 3. The same war is remembered on different days and in different ways. This last lesson looks at how the 20th century shapes borders, institutions and memory today. Then it closes the History primer."},
    goals:[
@@ -1331,7 +2543,7 @@ ICA.addUnit({
         "**Listen to people who remember differently.** State their view the way they would, before you disagree."
       ]},
       "**Where next?** The **Economics primer** (Units 13–16 of the Social Science Primers) comes next in this track. It explains scarcity, markets, the whole economy and money, which you saw at work in the Great Depression and the boom after 1945. If you want more history, **International Studies, Unit 1, Global political history since 1900**, goes deeper into the years of this unit, with the debates between historians.",
-      "The 20th century was a time of great cruelty and great progress. Leaders chose wars and policies that killed tens of millions of people. In the same hundred years, ordinary people won votes, rights and independence. Vaccines, clean water and better medicine meant that far more children lived to grow up. Far more people learned to read. Health workers from many countries, including rivals in the Cold War, ended smallpox, a disease that had killed people for centuries.",
+      "The 20th century was a time of great cruelty and great progress. Leaders chose wars and policies that killed tens of millions of people. In the same hundred years, ordinary people won votes, rights and independence. Vaccines, clean water and better medicine meant that far more children lived to grow up. Far more people learned to read. Health workers from many countries, including rivals in the Cold War, ended smallpox, a disease that had killed people for centuries (Lesson 11).",
       "Both sides of the century are true, and both were made by people’s decisions. Knowing that can help you make careful decisions of your own. Good luck with whatever you study next."
     ]},
     {h:"Common misconceptions", body:[
@@ -1434,13 +2646,273 @@ ICA.addUnit({
       {t:"China, where the Party kept power", ok:true, why:"Right. China, Vietnam, Laos, Cuba and North Korea kept communist party rule."},
       {t:"Czechoslovakia, after the Velvet Revolution", why:"Communist rule ended there in 1989."},
       {t:"East Germany, after the Wall opened", why:"Communist rule ended there and Germany reunified in 1990."}]},
-    {id:"e2u12-cp12", lesson:"e2u12-l12", level:3, q:"A news site writes: “The Japanese committed the Nanjing massacre, so Japanese people today must apologize.” Using Lessons 4 and 12, what is the best correction?", options:[
+    {id:"e2u12-cp12", lesson:"e2u12-l12", level:3, q:"A news site writes: “The Japanese committed the Nanjing massacre, so Japanese people today must apologize.” Using Lessons 4 and 14, what is the best correction?", options:[
       {t:"Say that the massacre is disputed by historians and may not have happened at all", why:"Historians agree a mass atrocity took place; only the number is disputed."},
       {t:"Name Imperial Japan’s army; don’t blame a whole people", ok:true, why:"Right. Accountability names who did it; it does not blame people born later or a whole nation."},
       {t:"Remove all mention of who was responsible", why:"The record shows who did it; hiding the actor is also inaccurate."},
       {t:"Average the death estimates and report one exact number", why:"Estimates that count different things can’t be averaged. Give the range and the sources."}]}
   ],
   codex:[
+{
+ "id": "life-in-the-soviet-bloc",
+ "title": "Everyday life in the Soviet bloc",
+ "aka": [
+  "life under communism",
+  "satellite states",
+  "Eastern bloc society"
+ ],
+ "tags": [
+  "history",
+  "20th century",
+  "Cold War"
+ ],
+ "summary": "What daily life was like under communist rule in Eastern Europe and the Soviet Union: security, shortages, control and resistance.",
+ "levels": {
+  "starter": [
+   "From the late 1940s to 1989, communist parties ruled much of Eastern Europe, as they already ruled the Soviet Union. Almost everyone had a job. Education and health care were free, and millions of families moved into new apartments.",
+   "People also queued for goods and waited years for a home or a car. One party controlled the news and the courts. Secret police watched citizens, and travel to the West was limited.",
+   "Many people found small ways around the rules. They told jokes, listened to foreign radio and passed on banned texts, called *samizdat*.",
+   {
+    "key": "Security and control came from the same system. A fair account describes both."
+   }
+  ],
+  "builder": [
+   "**Countries differed.** Yugoslavia left Stalin’s bloc in 1948 and later let many citizens work in the West. Albania became one of the most closed states in the world and closed all places of worship in 1967. Romania kept some distance from Moscow in foreign policy, but it had harsh control at home.",
+   "**Minorities.** In 1984 and 1985, Todor Zhivkov’s government in Bulgaria forced Turks to take Bulgarian names. In 1989 it drove more than 300,000 people into Türkiye. Bulgaria’s parliament condemned this in 2012.",
+   "**Chornobyl.** The reactor accident of April 26, 1986, in Soviet Ukraine led to the evacuation of about 115,000 people. Soviet leaders were slow to tell the public, and trust in the government fell.",
+   "**How to study it.** Compare several kinds of evidence: party files, secret police files, statistics, objects, and interviews with people who were there."
+  ],
+  "pro": [
+   "Each kind of source has its own bias. Party reports often described success, because officials were judged by results. Secret police files recorded suspicion, and informants had their own reasons for what they said. Oral history gives detail about feelings and habits, but memories change with later life.",
+   "Reports of trouble can say more than they mean to. In a May 1953 report from a tobacco depot in Plovdiv, the authorities describe women demanding to be put on the list for work. The complaint suggests that these workers took the promise of work for all seriously, and that it was not always kept.",
+   "Objects are sources too. Kristen Ghodsee’s 2021 study of the Plovdiv typewriter factory follows one product from its West German design, bought under license, to its export under Western brand names and the sale of the factory. In Ghodsee’s reading, objects like these can carry anger about the 1990s as well as nostalgia.",
+   "Tomasz Kamusella argues that the 1989 expulsion from Bulgaria has been largely left out of public memory and of many histories of the period."
+  ]
+ },
+ "related": [
+  "cold-war-ends-1989-1991",
+  "after-the-soviet-union",
+  "economic-systems",
+  "history-and-memory"
+ ],
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 14, section 14.5 “A New World Order”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Kamusella, T., Between Politics and Objectivity: The Non-Remembrance of the 1989 Ethnic Cleansing of Turks in Communist Bulgaria",
+   "url": "https://core.ac.uk/download/475136031.pdf"
+  },
+  {
+   "t": "Report on disturbances at the tobacco depot in Plovdiv, May 7, 1953 (English translation, Wilson Center collection)",
+   "url": "https://digitalarchive.umd.edu/document/report-disturbances-tobacco-depot-plovdiv-bulgaria"
+  },
+  {
+   "t": "Ghodsee, K. (2021), Typewriters, Slavic and East European Journal 65(3)",
+   "url": "https://kristenghodsee.scholars.harvard.edu/resource/ghodseeplovdivtyepwriterspdf"
+  },
+  {
+   "t": "World Health Organization, Radiation: The Chernobyl accident",
+   "url": "https://www.who.int/news-room/questions-and-answers/item/radiation-the-chernobyl-accident"
+  }
+ ],
+ "checked": "2026-12"
+},
+{
+ "id": "after-the-soviet-union",
+ "title": "After the Soviet Union: new states since 1991",
+ "aka": [
+  "post-Soviet states",
+  "post-communist transition",
+  "shock therapy",
+  "frozen conflicts"
+ ],
+ "tags": [
+  "history",
+  "20th century",
+  "economy",
+  "Eurasia"
+ ],
+ "summary": "How fifteen new states and their neighbors changed after 1991: economic collapse and recovery, new alliances, wars and memory.",
+ "levels": {
+  "starter": [
+   "In December 1991 the Soviet Union became fifteen independent states. Most of them had a very hard decade. Factories closed, prices rose fast and savings lost their value. In several countries, people also lived shorter lives.",
+   "Later, most economies grew again, but the paths were very different. Estonia, Latvia and Lithuania joined the EU and NATO. In Central Asia, Kazakhstan’s economy grew with oil income. Ukraine recovered slowly, and Russia attacked it from 2014.",
+   "Some places had wars in the 1990s, including Karabakh, Transnistria, Abkhazia, South Ossetia, Tajikistan and Chechnya.",
+   {
+    "key": "There was no single “after communism”. Ask which country, which years and which people."
+   }
+  ],
+  "builder": [
+   "**Prices and property.** Governments freed prices and sold state firms. Some moved fast, a policy often called shock therapy. Others moved slowly. Poland freed prices quickly but sold its large firms more slowly than Russia did.",
+   "**Income.** In World Bank figures (2021 international dollars), GDP per person in Ukraine fell from about 22,800 in 1990 to about 11,000 in 1995. Poland’s rose from about 12,800 in 1990 to about 45,200 in 2024.",
+   "**Health.** Life expectancy in Russia fell from 69.3 years in 1990 to 63.8 in 1994. By 2023 it was 73.2.",
+   "**Alliances.** Many states in Central and Eastern Europe joined NATO and the EU between 1999 and 2013. Supporters stressed free choice and protection. Critics warned about tension with Russia.",
+   "**Karabakh.** As of December 2026, Azerbaijan controls the region. Almost all of its Armenian population fled in September 2023. The two governments have a peace declaration from August 2025, but no signed final treaty."
+  ],
+  "pro": [
+   "**A debate about method.** In 2009, David Stuckler, Lawrence King and Martin McKee reported in *The Lancet* that mass privatization was linked to higher death rates among men. John Earle and Scott Gehlbach (2010) recoded the data and allowed for time lags and for each country’s own trend. The link then became weak or disappeared. The case shows how much a result can depend on the way policies are coded.",
+   "**A debate about averages.** The EBRD’s Transition Report 2016–17 found that only 44% of people in post-communist countries had seen their incomes catch up with the G7 average over the long term. It found that 23% had lower incomes than in 1989. It also reported that the gap in life satisfaction with other countries had closed, partly because satisfaction had fallen in Germany and Italy.",
+   "**A caution about 1990.** Output in a planned economy was measured with prices set by the state. It included goods that few people wanted to buy. Many economists therefore think that the measured fall was larger than the fall in living standards.",
+   "**A caution about words.** “Frozen conflict” is a common name for places such as Transnistria. Critics of the term point out that Karabakh was called frozen until the wars of 2020 and 2023."
+  ]
+ },
+ "related": [
+  "life-in-the-soviet-bloc",
+  "cold-war-ends-1989-1991",
+  "post-cold-war-order",
+  "memory-of-the-20th-century",
+  "remittances"
+ ],
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 14, section 14.5 “A New World Order”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "European Bank for Reconstruction and Development (2016), Transition Report 2016–17",
+   "url": "https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/office-of-the-chief-economist/transition-report-archive/transition-report-2016/Transition-Report-2016-17.pdf"
+  },
+  {
+   "t": "Earle, J. S. and Gehlbach, S. (2010), UCL Centre for Comparative Economics Working Paper 105",
+   "url": "https://discovery-pp.ucl.ac.uk/id/eprint/19253/1/19253.pdf"
+  },
+  {
+   "t": "Our World in Data, Life expectancy (UN and other data)",
+   "url": "https://ourworldindata.org/grapher/life-expectancy"
+  }
+ ],
+ "checked": "2026-12"
+},
+{
+ "id": "smallpox-eradication",
+ "title": "The end of smallpox",
+ "aka": [
+  "smallpox eradication",
+  "Intensified Eradication Program"
+ ],
+ "tags": [
+  "history",
+  "20th century",
+  "health",
+  "Cold War"
+ ],
+ "summary": "How a Soviet proposal, American leadership, the WHO and over 150,000 mostly local workers ended smallpox by 1977, and what the campaign cost.",
+ "levels": {
+  "starter": [
+   "Smallpox killed an estimated 300 million people in the 20th century. In 1958 Viktor Zhdanov, the Soviet deputy health minister, asked the World Health Organization to end it everywhere. A larger program began in 1967, led by the American doctor D. A. Henderson.",
+   "Teams looked for each case and vaccinated the people around it. The last person to catch smallpox naturally was Ali Maow Maalin, a hospital cook in Merca, Somalia, in 1977. The WHO declared the disease ended in 1980.",
+   {
+    "key": "Two Cold War rivals, one international organization and a very large number of local workers did this together."
+   }
+  ],
+  "builder": [
+   "**Money and vaccine.** The Soviet Union gave nearly 1.7 billion of about 2 billion donated doses. The United States was the largest giver of money to the WHO, and it paid Henderson’s salary. The whole program cost about 98 million dollars. About a third came from the WHO and other international bodies.",
+   "**Method.** Vaccinating everyone proved impractical. “Surveillance and containment” meant finding outbreaks early and vaccinating people within a set distance.",
+   "**Coercion.** Methods ranged from persuasion to legal pressure and, in rare cases, vaccination by force. Paul Greenough (1995) describes American doctors using intimidation in South Asia in 1973–1975."
+  ],
+  "pro": [
+   "The historian Erez Manela uses the campaign to question the usual story of the Cold War. In Manela’s account, superpower cooperation inside international organizations belongs in that history too. The article also shows how fragile the program was: in 1959 the members agreed to the plan but gave it no special funds, and the 1966 budget vote passed by the narrowest margin in the WHO’s history up to then.",
+   "Greenough’s work raises a question that is still open for global health: what is lost when experts from outside impose a good aim? Greenough argues that force worked in the short term but may have soured later vaccination campaigns.",
+   "Smallpox had features that helped: a stable vaccine that worked well and visible symptoms. Be careful about using it as a model for other diseases. The OpenStax world history textbook calls it an aggressive campaign that is not easily repeated."
+  ]
+ },
+ "related": [
+  "postwar-economy",
+  "cold-war-ends-1989-1991",
+  "research-ethics"
+ ],
+ "read": [
+  {
+   "book": "owh2",
+   "where": "Chapter 15, section 15.3 “Science and Technology for Today’s World”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "Manela, E. (2010), A Pox on Your Narrative: Writing Disease Control into Cold War History, Diplomatic History 34(2)",
+   "url": "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/manela/files/manela-pox-dh.pdf"
+  },
+  {
+   "t": "Greenough, P. (1995), Intimidation, Coercion and Resistance in the Final Stages of the South Asian Smallpox Eradication Campaign, 1973–1975, Social Science & Medicine 41(5) (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7502097/"
+  },
+  {
+   "t": "University of Michigan Library, Smallpox Eradication in India, 1972–1977 (online exhibit)",
+   "url": "https://apps.lib.umich.edu/online-exhibits/exhibits/show/smallpox-eradication-india/indian-engages-pandemic/surveillance-containment-searc"
+  },
+  {
+   "t": "Global Polio Eradication Initiative (2018), Remembering Ali Maalin",
+   "url": "https://polioeradication.org/news/remembering-ali-maalin/"
+  }
+ ],
+ "checked": "2026-12"
+},
+{
+ "id": "health-and-schooling-gains",
+ "title": "Longer lives and wider schooling in the 20th century",
+ "aka": [
+  "life expectancy gains",
+  "literacy campaigns"
+ ],
+ "tags": [
+  "history",
+  "20th century",
+  "health",
+  "education"
+ ],
+ "summary": "What made people live longer and learn to read, who waited, who was harmed, and how gains can be lost.",
+ "levels": {
+  "starter": [
+   "In the 20th century, clean water, hygiene, vaccines and antibiotics cut deaths from infections, above all among children. In the United States, average life expectancy rose from 47 years in 1900 to 79 in 2015.",
+   "Many states also ran large literacy campaigns. Türkiye changed its alphabet in 1928. Uzbekistan changed its alphabet three times in the century.",
+   {
+    "key": "The gains were real and uneven, and they need constant work."
+   }
+  ],
+  "builder": [
+   "**Vaccines.** The WHO’s immunization program began in 1974, when fewer than 5% of babies had access to routine vaccines. A 2024 study led by the WHO credits vaccines with about 154 million lives saved over 50 years, about 94 million of them by the measles vaccine.",
+   "**Loss.** From 1990, the former Soviet states reported over 140,000 cases of diphtheria and more than 4,000 deaths. Causes included gaps in vaccination, adults without protection, economic crisis and migration.",
+   "**Abuse.** In the Tuskegee study (1932–1972), the US Public Health Service watched 399 Black men with syphilis without offering them treatment."
+  ],
+  "pro": [
+   "Read literacy figures as claims. Uzbekistan’s reported adult literacy of 78.7% in 1939 stands beside evidence that Central Asian republics reached universal primary schooling only in the 1960s. The definition of “literate” matters, and so does who reported it.",
+   "Hale Yılmaz shows that Türkiye’s alphabet reform was less sudden in daily life than in law. Attendance at the Nation’s Schools was compulsory in principle, but enforcement was limited, and the Ottoman script stayed in private use for a long time.",
+   "Averages hide timing. A national figure may rise while regions, women or minorities wait for decades. Look for figures by region, sex and income."
+  ]
+ },
+ "related": [
+  "smallpox-eradication",
+  "rights-movements",
+  "world-population-trends"
+ ],
+ "read": [
+  {
+   "book": "osecon",
+   "where": "Chapter 13, section 13.3 “Public Goods”"
+  }
+ ],
+ "sources": [
+  {
+   "t": "WHO (April 24, 2024), Global immunization efforts have saved at least 154 million lives over the past 50 years",
+   "url": "https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years"
+  },
+  {
+   "t": "Vitek, C. R. and Wharton, M. (1998), Diphtheria in the Former Soviet Union: Reemergence of a Pandemic Disease, Emerging Infectious Diseases 4(4)",
+   "url": "https://wwwnc.cdc.gov/eid/article/4/4/98-0404_article"
+  },
+  {
+   "t": "Yılmaz, H. (2011), Learning to Read (Again), International Journal of Middle East Studies 43(4)",
+   "url": "https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/learning-to-read-again-the-social-experiences-of-turkeys-1928-alphabet-reform/F313C1942EB18220E9FD9B2B417D5601"
+  }
+ ],
+ "checked": "2026-12"
+},
     {id:"colonial-soldiers-world-wars", title:"Colonial soldiers and workers in the world wars", aka:["colonial troops","Indian Army in the First World War","Chinese Labour Corps","carriers in East Africa"], tags:["history","20th century","empire"], summary:"Empires recruited millions of soldiers, laborers and carriers from their colonies for both world wars, some as volunteers and many by pressure or force.",
      levels:{
       starter:["The two world wars were fought by empires. Britain, France and other powers ruled colonies in Africa, Asia, the Caribbean and the Pacific, and they used those colonies’ people.","Millions of men from colonies fought as soldiers. Many more worked as laborers, building roads and trenches, unloading ships or carrying supplies on their heads where there were no roads. Some volunteered, for pay or adventure. Many others were pressured or forced.","Their stories were often left out of later memorials and textbooks. Today museums in many countries are adding them back.",{key:"The world wars were world wars partly because empires brought colonial soldiers and workers into them."}],
@@ -1506,6 +2978,65 @@ ICA.addUnit({
      sources:[{t:"AHG/Res. 16(I) Border Disputes Among African States (OAU, 1964)", url:"https://citizenshiprightsafrica.org/ahgres-16i-border-disputes-among-african-states/"},{t:"United Nations: Decolonization", url:"https://www.un.org/en/global-issues/decolonization"}], checked:"2026-12"}
   ],
   terms:[
+{
+ "id": "satellite-state",
+ "term": "Satellite state",
+ "def": "A country that is independent by law but controlled in practice by a stronger one. The term is often used for the communist states of Eastern Europe under Soviet influence.",
+ "codex": "life-in-the-soviet-bloc"
+},
+{
+ "id": "samizdat",
+ "term": "Samizdat",
+ "def": "Banned or uncensored texts that people in the Soviet Union and Eastern Europe copied by hand or typewriter and passed to each other. The Russian word means “self-published”.",
+ "codex": "life-in-the-soviet-bloc"
+},
+{
+ "id": "revival-process",
+ "term": "Revival Process",
+ "def": "The Bulgarian communist government’s name for its campaign of 1984–1989 to force Turks to give up their names, language and customs. It ended with the expulsion of more than 300,000 people to Türkiye in 1989.",
+ "codex": "life-in-the-soviet-bloc"
+},
+{
+ "id": "privatization",
+ "term": "Privatization",
+ "def": "Moving companies, land or services from state ownership to private owners, by selling them or giving them away.",
+ "codex": "after-the-soviet-union"
+},
+{
+ "id": "breakaway-state",
+ "term": "Breakaway state",
+ "def": "A territory that has separated from a state and governs itself, but that few or no other states recognize. Transnistria is an example. Scholars also say “de facto state”.",
+ "codex": "after-the-soviet-union"
+},
+{
+ "id": "vaccine",
+ "term": "Vaccine",
+ "def": "A substance that teaches the body to fight a disease before the person meets it. It prevents illness; it does not cure it.",
+ "codex": "health-and-schooling-gains"
+},
+{
+ "id": "antibiotic",
+ "term": "Antibiotic",
+ "def": "A medicine that kills bacteria or stops them from growing, such as penicillin. It does not work against viruses."
+},
+{
+ "id": "surveillance-and-containment",
+ "term": "Surveillance and containment",
+ "def": "A way to stop a disease: look for every case quickly, then vaccinate the people around it so that the disease cannot spread.",
+ "codex": "smallpox-eradication"
+},
+{
+ "id": "hujum",
+ "term": "Hujum",
+ "def": "A campaign begun by the Communist Party in Soviet Uzbekistan in 1927, with public unveilings and new rights for women. It used pressure, and some men answered with violence against women.",
+ "codex": "health-and-schooling-gains"
+},
+{
+ "id": "tuskegee-study",
+ "term": "Tuskegee study",
+ "def": "A US Public Health Service study in Alabama, 1932–1972. It watched 399 Black men with syphilis without informed consent and without offering them treatment.",
+ "codex": "health-and-schooling-gains"
+},
     {id:"short-twentieth-century", term:"Short twentieth century", def:"Eric Hobsbawm’s name for the years 1914 to 1991, from the First World War to the breakup of the Soviet Union. Other historians date the century differently."},
     {id:"colonial-troops", term:"Colonial troops", def:"Soldiers and workers recruited by an empire from its colonies, some as volunteers and many under pressure or by force. Millions served in the two world wars.", codex:"colonial-soldiers-world-wars"},
     {id:"influenza-pandemic-1918", term:"1918 influenza pandemic", def:"A worldwide flu outbreak in 1918–1919. The CDC estimates it killed at least 50 million people. Troop movements helped it spread."},
@@ -1548,6 +3079,306 @@ ICA.addUnit({
     {id:"colonial-borders", term:"Colonial borders", def:"Borders drawn by colonial powers that most new states kept at independence. In 1964 the Organization of African Unity agreed to respect the borders that existed at independence.", codex:"memory-of-the-20th-century"}
   ],
   bank:[
+{
+ "id": "e2u12-q79",
+ "lesson": "e2u12-l14",
+ "level": 1,
+ "q": "What was *samizdat*?",
+ "options": [
+  {
+   "t": "The state plan that set how much each factory had to make",
+   "why": "That was part of the command economy."
+  },
+  {
+   "t": "Banned texts copied and shared by hand",
+   "ok": true,
+   "why": "Correct. People typed or copied them and passed them to friends."
+  },
+  {
+   "t": "A shop where party officials could buy goods that others could not",
+   "why": "Such shops existed, but that is not what the word means."
+  },
+  {
+   "t": "A permit that a citizen needed before a trip to the West",
+   "why": "Permission to travel was needed, but *samizdat* means “self-published” texts."
+  }
+ ]
+},
+{
+ "id": "e2u12-q80",
+ "lesson": "e2u12-l14",
+ "level": 1,
+ "q": "What did Todor Zhivkov’s government do in the summer of 1989?",
+ "options": [
+  {
+   "t": "It opened its border so that East Germans could reach Austria",
+   "why": "Hungary’s government did that."
+  },
+  {
+   "t": "It closed every mosque and church in the country",
+   "why": "Albania’s government did that, in 1967."
+  },
+  {
+   "t": "It gave Turks back the names that it had taken from them",
+   "why": "People won back that right only after Zhivkov had lost power."
+  },
+  {
+   "t": "It drove more than 300,000 people into Türkiye",
+   "ok": true,
+   "why": "Correct. Most of them were Turks who had been forced to change their names a few years earlier."
+  }
+ ]
+},
+{
+ "id": "e2u12-q81",
+ "lesson": "e2u12-l14",
+ "level": 2,
+ "q": "A country’s GDP per person was $20,000 in 1990, $10,000 in 1995 and $24,000 in 2024. Which statement is correct?",
+ "options": [
+  {
+   "t": "It fell by half, and by 2024 it was 20% above its 1990 level",
+   "ok": true,
+   "why": "Correct. 10,000 is half of 20,000, and 24,000 is 4,000 (20%) more than 20,000."
+  },
+  {
+   "t": "It fell by 100%, because the number for 1990 is twice the number for 1995",
+   "why": "A fall of 100% would leave nothing. The fall is 10,000 ÷ 20,000, or 50%."
+  },
+  {
+   "t": "It rose by 240% between 1990 and 2024",
+   "why": "24,000 is 240% of the 1995 figure, not the rise from 1990."
+  },
+  {
+   "t": "Every person in the country was 20% richer in 2024 than in 1990",
+   "why": "GDP per person is an average. It does not show how income is shared."
+  }
+ ]
+},
+{
+ "id": "e2u12-q82",
+ "lesson": "e2u12-l14",
+ "level": 2,
+ "q": "Dmitri reads that a region “has its own government and police, but no UN member recognizes it as a state”. Which place in the lesson fits this description?",
+ "options": [
+  {
+   "t": "Chechnya",
+   "why": "Chechnya is part of Russia. It lost its independence in the wars."
+  },
+  {
+   "t": "Karabakh in December 2026",
+   "why": "Azerbaijan controls Karabakh. The Armenian authorities there no longer exist."
+  },
+  {
+   "t": "Transnistria",
+   "ok": true,
+   "why": "Correct. It has run itself since the war of 1992, but no UN member recognizes it."
+  },
+  {
+   "t": "Estonia",
+   "why": "Estonia is a recognized state and a member of the UN, the EU and NATO."
+  }
+ ]
+},
+{
+ "id": "e2u12-q83",
+ "lesson": "e2u12-l14",
+ "level": 3,
+ "q": "One study finds that mass privatization raised death rates. A second study uses the same data with different coding and finds no reliable link. What should a careful writer say?",
+ "options": [
+  {
+   "t": "That the second study is right, because newer research always replaces older research",
+   "why": "A newer study is not automatically better. The methods need to be compared."
+  },
+  {
+   "t": "That the link is disputed, and why the studies differ",
+   "ok": true,
+   "why": "Correct. The disagreement and its reason, the coding of the data, are both useful to a reader."
+  },
+  {
+   "t": "That nothing can be known about why death rates rose in the 1990s",
+   "why": "Other causes, such as alcohol and heart disease, are supported by many studies."
+  },
+  {
+   "t": "That privatization caused the deaths, because the first study was in a famous journal",
+   "why": "A famous journal does not settle a question. Other researchers tested the claim."
+  }
+ ]
+},
+{
+ "id": "e2u12-q84",
+ "lesson": "e2u12-l14",
+ "level": 3,
+ "q": "Ana wants to know whether daily life improved in Bulgaria in the 1960s. Which set of sources gives the strongest evidence?",
+ "options": [
+  {
+   "t": "Speeches by party leaders about the success of the five-year plan",
+   "why": "Leaders had a reason to describe success."
+  },
+  {
+   "t": "One long interview with a person who was jailed for political reasons",
+   "why": "This is valuable evidence of repression, but one person can’t show how most people lived."
+  },
+  {
+   "t": "Recent social media posts with photos of toys and sweets from the period",
+   "why": "They show what people like to remember now, more than how most people lived then."
+  },
+  {
+   "t": "Housing records, health statistics and interviews with several kinds of people",
+   "ok": true,
+   "why": "Correct. Different kinds of evidence can confirm or correct each other."
+  }
+ ]
+},
+{
+ "id": "e2u12-q73",
+ "lesson": "e2u12-l13",
+ "level": 1,
+ "q": "Who asked the World Health Organization in 1958 to end smallpox worldwide?",
+ "options": [
+  {
+   "t": "D. A. Henderson, of the United States",
+   "why": "Henderson led the larger program from Geneva, but the proposal came earlier from someone else."
+  },
+  {
+   "t": "Viktor Zhdanov, of the Soviet Union",
+   "ok": true,
+   "why": "Correct. He was the Soviet deputy health minister."
+  },
+  {
+   "t": "Jonas Salk, of the United States",
+   "why": "Salk developed a polio vaccine."
+  },
+  {
+   "t": "Ali Maow Maalin, of Somalia",
+   "why": "Maalin was the last person to catch smallpox naturally, in 1977."
+  }
+ ]
+},
+{
+ "id": "e2u12-q74",
+ "lesson": "e2u12-l13",
+ "level": 1,
+ "q": "What does an antibiotic do?",
+ "options": [
+  {
+   "t": "It treats infections caused by viruses, such as flu",
+   "why": "Antibiotics do not work on viruses."
+  },
+  {
+   "t": "It teaches the body to fight a disease in advance",
+   "why": "That describes a vaccine."
+  },
+  {
+   "t": "It removes germs from a city’s drinking water",
+   "why": "Filters and chemicals do that. An antibiotic is a medicine."
+  },
+  {
+   "t": "It treats infections caused by bacteria",
+   "ok": true,
+   "why": "Correct. Penicillin is one example."
+  }
+ ]
+},
+{
+ "id": "e2u12-q75",
+ "lesson": "e2u12-l13",
+ "level": 2,
+ "q": "A health team finds one case of a dangerous disease in a village. It has only 500 doses of vaccine for a district of 80,000 people. Following the method that ended smallpox, what should it do first?",
+ "options": [
+  {
+   "t": "Vaccinate the people around the sick person and look for more cases",
+   "ok": true,
+   "why": "Correct. This is surveillance and containment. It works even when there is not enough vaccine for everyone."
+  },
+  {
+   "t": "Wait until there are 80,000 doses, so that everyone is treated equally",
+   "why": "Waiting gives the disease time to spread."
+  },
+  {
+   "t": "Send one dose to each village in the district, so that every village has some protection",
+   "why": "Doses spread thinly would not stop the outbreak where it is."
+  },
+  {
+   "t": "Give all the doses to the sick person’s doctor to use as a cure",
+   "why": "A vaccine is mainly for prevention. It is not a cure to give in many doses."
+  }
+ ]
+},
+{
+ "id": "e2u12-q76",
+ "lesson": "e2u12-l13",
+ "level": 2,
+ "q": "In Türkiye, some people who read well in 1927 had trouble reading a newspaper in 1930. What is the best explanation?",
+ "options": [
+  {
+   "t": "Newspapers were banned after the republic was founded",
+   "why": "Newspapers went on. They were printed in a different alphabet."
+  },
+  {
+   "t": "The army had closed the schools for adults",
+   "why": "The state opened Nation’s Schools for adults at this time."
+  },
+  {
+   "t": "A 1928 law had changed the alphabet",
+   "ok": true,
+   "why": "Correct. Latin letters replaced Arabic ones, so skilled readers had to learn again."
+  },
+  {
+   "t": "Turkish had been replaced by another language in schools",
+   "why": "The language was still Turkish. The letters changed."
+  }
+ ]
+},
+{
+ "id": "e2u12-q77",
+ "lesson": "e2u12-l13",
+ "level": 3,
+ "q": "In 1976 the Soviet Union reported 198 cases of diphtheria. In the 1990s, the former Soviet states reported over 140,000. Which explanation fits the evidence in the lesson best?",
+ "options": [
+  {
+   "t": "The vaccine had never worked, and the low figures of the 1970s were false",
+   "why": "Mass vaccination had cut cases sharply, and it later ended the epidemic too."
+  },
+  {
+   "t": "Gaps in vaccination, adults without protection, a broken supply system and migration came together",
+   "ok": true,
+   "why": "Correct. The researchers name several causes that acted at the same time."
+  },
+  {
+   "t": "Tajikistan’s civil war alone caused the epidemic in all fifteen countries",
+   "why": "The war helped spread it in Central Asia. But about three quarters of the cases were in Russia."
+  },
+  {
+   "t": "Doctors started to count cases for the first time after 1991",
+   "why": "Cases were counted before 1991. That is how we know the figure for 1976."
+  }
+ ]
+},
+{
+ "id": "e2u12-q78",
+ "lesson": "e2u12-l13",
+ "level": 3,
+ "q": "A headline says: “Fall in child deaths slows by 60%.” Priya concludes that more children are dying each year than before. What is wrong with her conclusion?",
+ "options": [
+  {
+   "t": "A slower fall is still a fall, so deaths are lower than before",
+   "ok": true,
+   "why": "Correct. The number is still going down, but less quickly. That is a serious warning, but it is not a rise."
+  },
+  {
+   "t": "The figure of 60% means that child deaths have fallen by 60%",
+   "why": "The 60% describes the change in speed, not the change in deaths."
+  },
+  {
+   "t": "Child deaths cannot be counted, so no headline about them can be right",
+   "why": "They are estimated from surveys and records. The estimates have limits, but they are useful."
+  },
+  {
+   "t": "Headlines about health always make things look worse than they are, so she should ignore them",
+   "why": "She should read the figure with care, not ignore it."
+  }
+ ]
+},
     {id:"e2u12-q01", lesson:"e2u12-l1", level:1, q:"What did Eric Hobsbawm mean by the “short twentieth century”?", options:[
       {t:"The years 1900 to 1950, when most change happened", why:"Hobsbawm’s period is 1914–1991, not 1900–1950."},
       {t:"1914 to 1991, from the First World War to the end of the Soviet Union", ok:true, why:"Correct. His book *The Age of Extremes* (1994) used these dates. It is a label for thinking, not a fixed fact."},
