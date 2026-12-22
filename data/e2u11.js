@@ -446,7 +446,7 @@ ICA.addUnit({
         "**France**, the **Netherlands** and **Denmark** also ran many voyages. So did merchants in the **United States** and in Spanish **Cuba**. In the Netherlands, the Dutch West India Company and private merchants took part."
       ]},
       "Europeans rarely captured people inland themselves. They bought captives at the coast from African rulers and merchants, who took them in wars and raids or through courts and debts. Some states, such as Dahomey and the Asante kingdom, grew powerful partly from this trade. Others objected. In 1526, King Afonso I of Kongo wrote to the king of Portugal to complain that Portuguese traders, helped by some of his own people, were seizing his free subjects. He asked that his officials check every captive, to make sure that no free Kongolese person was sold.",
-      {key:"Responsibility lay with the people who ran and profited from the system: European and American states, companies, merchants and planters, and the African rulers and merchants who sold captives. It does not lie with whole peoples."},
+      {key:"Responsibility lay with the people who ran and profited from the system: European and American states, companies, merchants and planters, and the African rulers and merchants who sold captives."},
       "European and American demand for labor drove the system. Planters in the Americas wanted workers for sugar, tobacco, rice, coffee and later cotton. Colonial laws, navies and courts protected the trade for centuries."
     ]},
     {h:"How large was it? The SlaveVoyages database", body:[
@@ -484,7 +484,7 @@ ICA.addUnit({
       "Online, numbers about the slave trade are often misquoted, for example in the claim that most captives went to the United States. You can check such claims yourself in the database."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Most enslaved Africans were taken to the United States.","About 388,000 of about 10.7 million arrived in mainland North America. Brazil and the Caribbean received far more."],["Europeans captured most people themselves.","Most captives were sold at the coast by African rulers and merchants. European and American demand, money and laws drove the system."],["The trade was a simple triangle.","Many voyages, above all to Brazil, went straight between the Americas and Africa."],["Africa as a whole sold Africans.","Particular rulers and merchants did. Others resisted. Blaming whole peoples is inaccurate."],["We know the exact death toll.","Estimates of deaths at sea range from about 1.5 to 2 million, and deaths before embarkation are poorly recorded."]]}
+      {table:[["Misconception","Closer to the truth"],["Most enslaved Africans were taken to the United States.","About 388,000 of about 10.7 million arrived in mainland North America. Brazil and the Caribbean received far more."],["Europeans captured most people themselves.","Most captives were sold at the coast by African rulers and merchants. European and American demand, money and laws drove the system."],["The trade was a simple triangle.","Many voyages, above all to Brazil, went straight between the Americas and Africa."],["Africa as a whole sold Africans.","Particular rulers and merchants did. Others resisted."],["We know the exact death toll.","Estimates of deaths at sea range from about 1.5 to 2 million, and deaths before embarkation are poorly recorded."]]}
     ]},
     {h:"Key terms", body:[
       {terms:["chattel-slavery","asiento","triangular-trade","middle-passage"]}
@@ -510,7 +510,7 @@ ICA.addUnit({
       " ",
       {t:"Portuguese, British, French, Dutch and other merchants carried them across the Atlantic.", flag:false, why:"This names the carriers accurately."},
       " ",
-      {t:"African rulers and merchants sold many captives at the coast.", flag:false, why:"This is accurate and names particular actors, not whole peoples."},
+      {t:"African rulers and merchants sold many captives at the coast.", flag:false, why:"This is accurate and names particular actors."},
       " ",
       {t:"Every voyage followed the same triangle through Europe.", flag:true, why:"Many voyages went directly between Brazil and Africa."},
       " ",
@@ -1549,7 +1549,7 @@ ICA.addUnit({
       "The first globalization ended with World War I in 1914. War closed borders and cut trade, and most countries suspended the gold standard. World trade then took decades to recover: in 1950 its share of world output was still below the 1913 level, and only by 1973 was it well above it. Unit 12 tells that story."
     ]},
     {h:"Where you’ll see this: cables and clocks", body:[
-      {table:[["What you see","How it links to this lesson"],["Messages and videos from another continent","Most data between continents still travels through cables on the sea floor, the successors of the telegraph cables first laid in the 1850s."],["The time on your phone","In 1884, at a conference in Washington, D.C., to which 26 countries were invited, delegates chose Greenwich, in London, as the prime meridian. World time zones are still counted from it."],["Fruit and meat from far away","Refrigerated ships, which carried frozen meat from New Zealand to Britain by 1882, began the long-distance food trade you see in supermarkets."]]}
+      {table:[["What you see","How it links to this lesson"],["Messages and videos from another continent","Most data between continents still travels through cables on the sea floor, the successors of the telegraph cables first laid in the 1850s."],["The time on your phone","In 1884, at a conference in Washington, D.C., delegates from 25 countries chose Greenwich, in London, as the prime meridian. World time zones are still counted from it."],["Fruit and meat from far away","Refrigerated ships, which carried frozen meat from New Zealand to Britain by 1882, began the long-distance food trade you see in supermarkets."]]}
     ]},
     {h:"Looking back: Unit 11 in one view", body:[
       "This unit followed five centuries in which the world became one connected system.",
@@ -1590,7 +1590,7 @@ ICA.addUnit({
       {t:"“Which empire was the greatest?”", why:"Ranking empires does not help you judge evidence or responsibility."},
       {t:"“Who decided, who benefited and who paid?”", ok:true, why:"Right. These questions apply to voyages, slavery, industry and empire alike."},
       {t:"“Which date is the most important?”", why:"Dates matter, but they do not tell you whether an account is fair or accurate."},
-      {t:"“Which country is to blame for everything?”", why:"The unit names specific actors and avoids blaming whole peoples."}
+      {t:"“Which country is to blame for everything?”", why:"The unit looks for the specific people behind each event."}
     ]},
     {id:"e2u11-l12-x6", after:7, type:"explain", q:"Explain how events from at least two earlier lessons of this unit prepared the way for the first globalization of 1870–1914.", size:"4–5 sentences", model:"The voyages and the silver trade of lessons 1 to 3 had already linked every inhabited continent by 1571. The Industrial Revolution of lesson 8 produced steamships, railways and telegraphs. These made trade and migration much cheaper and faster after 1870. The end of slavery (lesson 5) led planters and colonial governments to hire indentured workers from India and China. The new empires of lesson 11 gave a few powers control of large regions, which they organized around exports. Together these made a world economy with very uneven gains.", points:["Links at least two earlier lessons to the first globalization","Mentions technology from industrialization","Mentions labor or migration systems (for example indenture after abolition)","Notes that gains were uneven"]}
    ],
@@ -1640,7 +1640,7 @@ ICA.addUnit({
       {t:"“Africans sold themselves.”", why:"This is false and blames victims."},
       {t:"“Mistakes were made in the Atlantic.”", why:"This hides every actor."},
       {t:"“Everyone who lived in Europe and Africa at the time was equally guilty of the trade, whatever they did.”", why:"This blames whole peoples instead of the actors the record names."},
-      {t:"“Merchants from Portugal, Britain and other states bought captives from some African rulers.”", ok:true, why:"Right. It names the carriers, the states and the sellers without blaming whole peoples."}
+      {t:"“Merchants from Portugal, Britain and other states bought captives from some African rulers.”", ok:true, why:"Right. It names the carriers, the states and the sellers."}
     ]},
     {id:"e2u11-cp05", lesson:"e2u11-l5", level:3, q:"Two museum labels describe Britain’s 1833 Act. Label A: “Parliament freed 800,000 slaves.” Label B: “After revolts and campaigns, Parliament ended slavery, paying owners £20 million and keeping freed people as unpaid apprentices until 1838.” Which is more complete, and why?", options:[
       {t:"A, because shorter labels are always clearer and more accurate for museum visitors", why:"Clarity matters, but A leaves out resistance and the terms of abolition."},
@@ -1958,7 +1958,7 @@ ICA.addUnit({
       {t:"“Africa lost millions of people to the Americas.”", why:"This hides who captured, sold, shipped and bought people."},
       {t:"“Slavery happened in the Atlantic world for centuries, as part of the history of trade between the continents.”", why:"This names no actors at all."},
       {t:"“All Europeans and all Africans were equally guilty.”", why:"This blames whole peoples, which is wrong. Responsibility lay with particular states, companies and people."},
-      {t:"“State-backed European merchants bought captives from African rulers and sold them.”", ok:true, why:"Right. It names the states, merchants, sellers and buyers without blaming whole peoples."}
+      {t:"“State-backed European merchants bought captives from African rulers and sold them.”", ok:true, why:"Right. It names the states, merchants, sellers and buyers."}
     ]},
     {id:"e2u11-q25", lesson:"e2u11-l5", level:1, q:"What was a maroon community?", options:[
       {t:"A free settlement founded by people who had escaped slavery", ok:true, why:"Right. Palmares in Brazil and the Jamaican Maroons are examples."},
@@ -2245,7 +2245,7 @@ ICA.addUnit({
     {id:"e2u11-q72", lesson:"e2u11-l12", level:3, q:"Lin is writing a summary of Unit 11 and wants to avoid a one-sided story. Which plan fits the unit best?", options:[
       {t:"Tell the story only through European inventors and explorers.", why:"This leaves out most of the world’s people and the record of coercion and resistance."},
       {t:"List every war with no causes or sources.", why:"A list of wars without causes, actors or evidence is not a historical account."},
-      {t:"Say that everyone was equally responsible for everything.", why:"The unit names specific actors and avoids both blaming whole peoples and spreading blame vaguely."},
+      {t:"Say that everyone was equally responsible for everything.", why:"The unit names specific actors. Spreading blame over everyone hides them."},
       {t:"Use several regions, name who decided and paid, and give ranges.", ok:true, why:"Right. These are the habits the whole unit practiced."}
     ]}
   ]
