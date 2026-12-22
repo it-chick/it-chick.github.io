@@ -1,7 +1,7 @@
 /* Track 2 · Unit 11 · Code quality and AI coding tools */
 ICA.addUnit({
   id:"t2u10", track:"t2", n:11, title:"Code quality and AI coding tools", icon:"🧹",
-  blurb:"The last unit of the track: habits that turn code that works into code people can trust. Choose clear names, split code into small functions and write comments that explain why. Check your code with tests, and keep projects tidy and secrets safe. Then learn to use AI coding tools carefully: how to ask, how to check what they give you, and when not to use them. Every lesson shows an example first, then asks you to improve real code yourself.",
+  blurb:"Habits that turn code that works into code people can trust. Choose clear names, split code into small functions and write comments that explain why. Check your code with tests, and keep projects tidy and secrets safe. Then learn to use AI coding tools carefully: how to ask, how to check what they give you, and when not to use them. Every lesson shows an example first, then asks you to improve real code yourself.",
   goals:[
     "Make code easier to read with clear names, small functions, comments that explain why, and docstrings",
     "Write `assert` tests in the Python Lab and pytest tests on a computer, choose edge cases, and explain what passing tests can and can’t prove",
@@ -27,7 +27,7 @@ ICA.addUnit({
    learn:[
     {h:"Code is read more than it is written", body:[
       {lead:"A program is a message to the computer. It is also a message to every person who reads it later, including you."},
-      "This is the last unit of Making with Code. You can already write programs that work. This unit is about the habits that make code **good**: easy to read, checked by tests, tidy and safe. The second half is about AI coding tools: how to ask them for help, how to check what they give you, and when not to use them.",
+      "You can already write programs that work, and in the next unit you’ll build an app of your own. This unit is about the habits that make code **good**: easy to read, checked by tests, tidy and safe. The second half is about AI coding tools: how to ask them for help, how to check what they give you, and when not to use them.",
       "Think about a recipe card. The kitchen only needs the steps in the right order. But the person who cooks it next month needs more: clear names for the ingredients, steps short enough to follow, and a note that says why you rest the dough. Code is the same. The computer runs messy code just as happily as tidy code. But **people** have to read it to fix it, change it or trust it.",
       "Python has an official style guide called **[[pep8|PEP 8]]**. (A PEP, short for Python Enhancement Proposal, is a document about one part of how Python works or how to write it.) PEP 8 starts from an observation by Guido van Rossum, who created Python: code is read much more often than it is written. You write a line once. Then you, your teammates and your future self read it every time something needs changing.",
       "So **[[code-quality|code quality]]** isn’t about looking clever. Good code is:",

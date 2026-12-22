@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v287"></script>
-<script src="../shared/engine.js?v=v287"></script>
+<script src="../shared/catalog.js?v=v288"></script>
+<script src="../shared/engine.js?v=v288"></script>
 <style>
 /* Codex (Dec 2026 phone redesign): an index of titles in collapsed course drawers, and one entry at a time.
    Phones show the index OR the entry; from 1000 px wide both sit side by side. Nothing sticky but the search box. */
@@ -159,7 +159,7 @@ mark{background:var(--goldTint);color:inherit;border-radius:3px;padding:0 2px}
 (function(){
 var esc = ICA.esc, md = ICA.md, app = document.getElementById("app"), bar;
 var LV = [["starter","Starter","Never done it"],["builder","Builder","Can do it with help"],["pro","Pro","Can teach it"]];
-var SPINE = {t1:"t1", t5:"t2", t2:"t2", t3:"t3", t4:"t4", a1:"a1", d1:"d1"};
+var SPINE = {t1:"t1", t5:"t2", t6:"t2", t2:"t2", t3:"t3", t4:"t4", a1:"a1", d1:"d1"};
 var CHEV = '<svg class="chev" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var q = "", filt = "all", view = "entries", letter = "", limit = 40, open = {}, listY = 0, cur = null;
 var byUnit = {}, unitsOf = {}, trackIds = [], bodyCache = {}, built = false, cx, idx, read, body;

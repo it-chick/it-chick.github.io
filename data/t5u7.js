@@ -639,7 +639,8 @@ ICA.addUnit({
     ]},
     {h:"The whole track on one page", body:[
       {table:[["Unit","The habit","Where it is in your guide"],["1. What AI is good at, and where it trips up","Choose the right tool for the job","Use it for / not for"],["2. Asking clearly, and working in rounds","Say what must stay, and give your own material","The saved request"],["3. Checking what comes back","Compare with a source, and own the result","The ✋ checkpoints"],["4. Privacy, rules and honesty","Take private details out, and say how you used AI","Never put in / What we tell people"],["5. Everyday work with AI","Protect the exceptions, and reuse what works","The check for “not”, “only”, “must”"],["6. Choosing tools, and talking about AI at work","Test fairly, count all the costs, listen to doubts","Last tested, next review, your reader’s questions"]]},
-      "None of these habits depends on one product. They will still be useful when today’s tools have new names."
+      "None of these habits depends on one product. They will still be useful when today’s tools have new names.",
+      "Would you like to make a small app with an AI tool? Making with Code, Unit 13, shows you how to stay in charge of the code. Start with {{app-ai-brief}}. If you’re new to code, do the first units of that course before it."
     ]},
     {h:"Where you’ll see this", body:[
       {list:["**On the wall:** instructions next to a fire extinguisher are a guide for a person in a hurry.","**On your first day in a job:** the best page you get is often the one that a former beginner wrote.","**Online:** help pages often end with “Last updated”. Check that date before you follow the steps."]}

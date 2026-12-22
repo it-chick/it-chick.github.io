@@ -1417,7 +1417,7 @@ ICA.addUnit({
     ]},
     {h:"Where to go next", body:[
       {list:[
-        "**To build things:** Making with Code starts with how websites work (Unit 1), then HTML and CSS, JavaScript (Unit 4) and Python (Unit 8), with labs that run in your browser.",
+        "**To build things:** Making with Code starts with how websites work (Unit 1), then HTML and CSS, JavaScript (Unit 4) and Python (Unit 8), with labs that run in your browser. In Unit 12, you build an app of your own.","**To see how IT works in an organization:** How Modern IT Works follows the systems behind an office, from networks and servers to security and support. You don’t need to write code.",
         "**To work with data:** Data Literacy covers tidy data (Unit 2), statistics, R, and databases and SQL (Unit 10).",
         "**To study or research:** Research Skills covers finding and judging sources, citing, and using AI honestly in research (Unit 9).",
         "**To keep these skills current:** the details in this track (menus, product names, AI features) will change. The ideas won’t: layers, data types, keys, shared responsibility, checking output. When something new appears, ask which layer it belongs to, what data it uses, and who is responsible for it."
