@@ -19,10 +19,13 @@ ICA.addTrack({id:"d1", n:12, name:"Visual Design", icon:"🎨", cls:"d1", electi
    (labs/write.html; lesson links {lab:"write", tool:"…", task:"…", …}). */
 ICA.addTrack({id:"w1", n:13, name:"Writing Craft", icon:"🖋️", cls:"w1", elective:true, blurb:"Clear, strong writing for real life: sentences, words, paragraphs and structure; revising; emails, instructions, summaries, persuasion and writing for screens; then personal essays, fiction and poetry, and a final portfolio.", basis:"Federal Plain Language Guidelines · Writing for Success · open writing and creative-writing textbooks"});
 
+/* Working with AI (Dec 2026), in the group "Tech". preview:true hides it until the owner approves it. */
+ICA.addTrack({id:"t5", preview:true, tip:"Starts from zero. Digital Foundations Unit 12 is a gentle introduction.", n:14, name:"Working with AI", icon:"🤝", cls:"t2", elective:true, blurb:"Using AI well, safely and honestly in everyday work and life: asking clearly, checking what comes back, protecting private information, and knowing when not to use it. No coding, and no AI account needed.", basis:"OECD and European Union AI Literacy Framework (2026) · UNESCO AI Competency Framework for Students · NIST AI Risk Management Framework"});
+
 /* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
    Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */
 ICA.GROUPS = [
-  {id:"tech",  label:"Tech",         tracks:["t1","t2","t3"]},
+  {id:"tech",  label:"Tech",         tracks:["t1","t5","t2","t3"]},
   {id:"lang",  label:"Languages",    tracks:["e5","e6","e3"]},
   {id:"expr",  label:"Expression",   tracks:["w1","a1","d1"]},
   {id:"study", label:"Study skills", tracks:["e1","t4"]},

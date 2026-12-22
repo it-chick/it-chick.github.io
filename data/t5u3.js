@@ -1,0 +1,2932 @@
+/* Working with AI · Unit 3 · Checking what comes back */
+ICA.addUnit({
+  id:"t5u3",
+  track:"t5",
+  n:3,
+  title:"Checking what comes back",
+  icon:"🤝",
+  blurb:"AI drafts look finished before anyone has checked them. Learn to check facts, sources and summaries in a few minutes, and to notice when a question needs a person instead.",
+  goals:[
+    "Say who is responsible for an AI-assisted text, and give each step a name",
+    "Check the claims, numbers, dates and sources that matter most",
+    "Find what a summary dropped, and whose voice is missing",
+    "Use a short routine that works when you are busy or tired",
+    "Recognize health, law and money questions that need a qualified person"
+  ],
+  read:[
+    {
+      book:"nistgai",
+      where:"Section 2 “Overview of Risks Unique to or Exacerbated by GAI”: 2.2 “Confabulation,” 2.6 “Harmful Bias and Homogenization” and 2.7 “Human-AI Configuration”",
+      note:"Written for organizations. The three short sections match this unit."
+    }
+  ],
+  checkpoint:["t5u3-q02", "t5u3-q04", "t5u3-q08", "t5u3-q11", "t5u3-q15", "t5u3-q18", "t5u3-q20", "t5u3-q23", "t5u3-q26", "t5u3-q30", "t5u3-q33", "t5u3-q36"],
+  cpBank:[
+    {
+      id:"t5u3-cp01",
+      lesson:"t5u3-l1",
+      level:1,
+      q:"A museum’s website chatbot says that children enter free. The ticket desk says they don’t. Who has to answer for the chatbot’s words?",
+      options:[
+        {t:"The software company, since it built the chatbot", why:"The visitor’s contact is with the museum."},
+        {t:"The visitor, since chatbots are known to be wrong", why:"It is reasonable to believe an organization’s own site."},
+        {t:"The museum, since the chatbot speaks on its website", ok:true, why:"Visitors can’t be expected to know which part of the site to believe."},
+        {t:"The ticket desk, since the staff there are people", why:"They gave the right rule. The mistake was on the site."}
+      ]
+    },
+    {
+      id:"t5u3-cp02",
+      lesson:"t5u3-l2",
+      level:1,
+      q:"Which part of this sentence is a **checkable claim**: “Our lovely garden, planted in 1987, is a pleasant place to relax”?",
+      options:[
+        {t:"“our lovely garden”", why:"This is an opinion."},
+        {t:"“a pleasant place”", why:"People can disagree, and no record will settle it."},
+        {t:"“to relax”", why:"This describes a use, not a fact to check."},
+        {t:"“planted in 1987”", ok:true, why:"A year is right or wrong, and a record can show which."}
+      ]
+    },
+    {
+      id:"t5u3-cp03",
+      lesson:"t5u3-l6",
+      level:1,
+      q:"Which sign of a high-stakes question is in this example? “If I sign on Monday, I can’t cancel.”",
+      options:[
+        {t:"It is about a large group", why:"The example is about one person and one contract."},
+        {t:"It is hard to undo", ok:true, why:"After Monday, a mistake can’t be corrected easily."},
+        {t:"It uses technical words", why:"The words are simple. The result is serious."},
+        {t:"It needs a fast answer", why:"Time matters here, but it isn’t one of the three signs."}
+      ]
+    },
+    {
+      id:"t5u3-cp04",
+      lesson:"t5u3-l2",
+      level:2,
+      q:"A choir’s record says: “Concert tickets sold: Friday 180, Saturday 240.” An AI draft says, “420 people came to our concerts.” What is wrong?",
+      options:[
+        {t:"The sum should be 440, so the total is too low", why:"180 + 240 = 420. The sum is right."},
+        {t:"The two days should never be added together", why:"You can add tickets. The word “people” is the problem."},
+        {t:"Tickets sold are not the same as people who came", ok:true, why:"Some people don’t come, and some may have bought tickets for both days."},
+        {t:"The draft should say “about 400,” to be careful", why:"Rounding doesn’t change what was counted."}
+      ]
+    },
+    {
+      id:"t5u3-cp05",
+      lesson:"t5u3-l3",
+      level:2,
+      q:"Dmitri’s AI draft cites a real article by a real author. The article is about cats, and the claim is about dogs. Which kind of failure is this?",
+      options:[
+        {t:"The source exists, but it doesn’t say that", ok:true, why:"Only opening the article shows this problem."},
+        {t:"The source doesn’t exist in any library", why:"It does exist, so a title search would not find the problem."},
+        {t:"The source exists, but its details are wrong", why:"Nothing is wrong with the title or the author."},
+        {t:"The source is fine, since both are animals", why:"A study of cats doesn’t support a claim about dogs."}
+      ]
+    },
+    {
+      id:"t5u3-cp06",
+      lesson:"t5u3-l4",
+      level:2,
+      q:"The original says: “In a small trial, some students slept better without phones in the bedroom.” Which summary is the fairest?",
+      options:[
+        {
+          t:"“Removing phones from the bedroom improves the sleep of students everywhere.”",
+          why:"“Small trial” and “some” are gone, and “everywhere” is new."
+        },
+        {
+          t:"“In one small trial, some students slept better without a phone in the room.”",
+          ok:true,
+          why:"It keeps who, how many and where the result comes from."
+        },
+        {t:"“Students should not keep their phones in the bedroom if they want to sleep.”", why:"A result became advice."},
+        {t:"“A trial has shown that phones are the main cause of bad sleep in students.”", why:"The original doesn’t say anything about the main cause."}
+      ]
+    },
+    {
+      id:"t5u3-cp07",
+      lesson:"t5u3-l5",
+      level:2,
+      q:"Ana has one minute, not three, before an AI-drafted message goes to 300 parents. It has a date, a place and a thank-you line. What is the best use of the minute?",
+      options:[
+        {t:"Read the whole message slowly from the first word to the last", why:"It feels careful, but reading alone doesn’t show whether a date is right."},
+        {t:"Ask the AI tool to look for mistakes in its own message", why:"The tool doesn’t have the school calendar."},
+        {t:"Make the thank-you line warmer, since parents will notice it", why:"A kind line won’t help if the date is wrong."},
+        {t:"Compare the date and the place with the school calendar", ok:true, why:"These two claims would cost 300 families the most if they were wrong."}
+      ]
+    },
+    {
+      id:"t5u3-cp08",
+      lesson:"t5u3-l3",
+      level:2,
+      q:"Selin’s report says, “Two thirds of customers prefer paper bags (Market Study, 2025).” She opens the study: 41% prefer paper, and 26% have no preference. What should happen to the sentence?",
+      options:[
+        {t:"It should say that 41% prefer paper bags", ok:true, why:"The source is good, and the claim has to match it."},
+        {t:"It should stay, since 41% and 26% make about two thirds", why:"People with no preference don’t prefer paper."},
+        {t:"It should stay, with a different study in the brackets", why:"That looks for support for a number she now knows is wrong."},
+        {t:"It should lose the number and say “most customers”", why:"41% is less than half, so “most” is wrong as well."}
+      ]
+    },
+    {
+      id:"t5u3-cp09",
+      lesson:"t5u3-l5",
+      level:3,
+      q:"An assistant writes a summary of a 200-page safety report. Goran, who has 25 years of experience, reads the summary and says that nothing looks wrong. Which risk remains?",
+      options:[
+        {
+          t:"None, because 25 years of experience protects him from the tool’s mistakes",
+          why:"In the X-ray study, long experience helped but didn’t protect the doctors."
+        },
+        {t:"The summary may be too short to include in the company’s yearly records", why:"Length isn’t a safety risk."},
+        {
+          t:"Something important may be missing, and the summary won’t show it",
+          ok:true,
+          why:"This joins two lessons: we miss what a tool doesn’t mention, and summaries drop limits."
+        },
+        {t:"Goran may know the subject too well to understand a simple summary", why:"Knowledge helps him. The danger is trusting what is on the page."}
+      ]
+    },
+    {
+      id:"t5u3-cp10",
+      lesson:"t5u3-l1",
+      level:3,
+      q:"A charity’s AI-written page says, “Your gift is tax-free.” Tax rules are different in each country where it has donors. Two people worked on the page, and each thought that the other had checked it. What is the best repair?",
+      options:[
+        {t:"Add “AI-generated” at the top, and leave the line as it is", why:"A label doesn’t tell donors whether the claim is true for them."},
+        {t:"Ask both people to be more careful the next time they work together", why:"Good intentions already failed once. Nobody has the job yet."},
+        {
+          t:"Ask the AI tool to list the tax rules for every country in the world",
+          why:"The answers depend on the donor, and nobody at the charity could check them all."
+        },
+        {
+          t:"Name one checker, and have a tax adviser approve that line",
+          ok:true,
+          why:"It fixes the missing role, and it sends a high-stakes claim to a qualified person."
+        }
+      ]
+    },
+    {
+      id:"t5u3-cp11",
+      lesson:"t5u3-l4",
+      level:3,
+      q:"An AI summary of a staff survey says, “Staff are happy with the new schedule (82%).” The survey asked 50 people. All nine who said no work at night. What should the manager do first?",
+      options:[
+        {t:"Accept the result, because 82% is a large majority of the staff", why:"It is a large majority, and the nine who said no still share one problem."},
+        {
+          t:"Talk to the night staff, because the result hides one clear pattern",
+          ok:true,
+          why:"The number is right. The voice that needs a decision is missing."
+        },
+        {t:"Reject the survey, because 50 people is too few for a percentage", why:"41 of 50 is 82%. The number is fine."},
+        {t:"Ask the tool for a warmer summary, so that the night staff feel included", why:"Warmer words don’t change their schedule."}
+      ]
+    },
+    {
+      id:"t5u3-cp12",
+      lesson:"t5u3-l6",
+      level:3,
+      q:"Nadia asks an AI tool about a pain in her leg. It answers with three possible causes and a link to a real health service page. She has checked that the page exists. What matters most now?",
+      options:[
+        {t:"A second link, so that two pages support the answer", why:"More pages still describe people in general, not Nadia."},
+        {t:"A search for each of the three causes, to choose the best one", why:"Choosing is the hard part. In the 2026 study, most people chose wrongly."},
+        {
+          t:"A professional who can ask what she left out",
+          ok:true,
+          why:"The page is real, but the answer depends on details about her that the tool didn’t ask for."
+        },
+        {
+          t:"A newer AI tool, since the first one gave three causes and not one",
+          why:"One confident cause would not be safer. The missing details are the problem."
+        }
+      ]
+    }
+  ],
+  lessons:[
+    {
+      id:"t5u3-l1",
+      title:"Your name is on it: who is responsible",
+      minutes:50,
+      goals:[
+        "Say who answers for an AI-assisted message, and why it can’t be the tool",
+        "Find the promises in a draft before you send it",
+        "Give every step of a shared task to a named person",
+        "Correct a mistake in words that own it"
+      ],
+      hook:{
+        q:"An airline’s website chatbot tells a customer that it’s possible to ask for a discount after buying a ticket. Another page on the same website says it isn’t. The customer follows the chatbot, and the airline refuses to pay. In 2024, a Canadian tribunal had to decide. What did it say?",
+        options:[
+          "The customer should have trusted the other page",
+          "The airline must pay, because the chatbot is part of its website",
+          "The company that built the chatbot must pay"
+        ],
+        answer:1,
+        reveal:"**The airline had to pay.** The tribunal said that a company is responsible for everything on its website, whether the words come from an ordinary page or from a chatbot. The same idea applies to a one-person shop, and to an email you send this afternoon."
+      },
+      learn:[
+        {
+          h:"The answer on the airline’s website",
+          body:[
+            {lead:"In November 2022, Jake Moffatt’s grandmother died, and Moffatt needed to fly from Vancouver to Toronto."},
+            "The chatbot on Air Canada’s website answered a question about bereavement fares, which are cheaper tickets for people who travel after a death in the family. It said that a customer could ask for the discount within 90 days of buying a ticket. Moffatt bought flights that day and had a screenshot of the answer.",
+            "The airline refused the request. Its bereavement page said the discount could not be claimed after the trip. The chatbot’s own answer even had a link to that page. In February 2023 the airline agreed that the chatbot’s words were misleading, but it still did not pay.",
+            "Moffatt went to the Civil Resolution Tribunal in British Columbia, which decides small claims. According to the tribunal, the airline argued that it was not responsible for information from its chatbot. The tribunal did not accept this. It found that the airline had not taken enough care to make the chatbot accurate.",
+            {
+              table:[
+                ["What the airline had to pay", "Canadian dollars"],
+                ["The difference between the price paid and the bereavement fare", "$650.88"],
+                ["Interest", "$36.14"],
+                ["Tribunal fees", "$125.00"],
+                ["**Total**", "**$812.02**"]
+              ]
+            },
+            "The amount is small. The question behind it is bigger: when a machine writes the words, who answers for them?"
+          ]
+        },
+        {
+          h:"Why it can’t be the tool",
+          body:[
+            "This was one decision by one tribunal in one Canadian province. Courts in other places don’t have to follow it, and laws differ. But the everyday rule behind it is old. If you send something, publish it or hand it over, people will come to you with their questions.",
+            "An AI tool can’t take that place. It can’t say sorry and mean it, pay money back or lose a customer. It produces text. A person decides that the text is good enough to use.",
+            "This is **[[ai-accountability|accountability]]**: a named person or organization answers for the result, whatever tool helped to make it.",
+            {
+              fig:"<svg viewBox=\"0 0 340 340\"><defs><marker id=\"t5u3a1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-panel\" x=\"16\" y=\"6\" width=\"308\" height=\"38\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\">The tool produces a draft</text><rect class=\"d-gold\" x=\"16\" y=\"60\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"83\" text-anchor=\"middle\">A person checks it</text><text class=\"s\" x=\"170\" y=\"101\" text-anchor=\"middle\">and can change it or say no</text><rect class=\"d-lup\" x=\"16\" y=\"132\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"155\" text-anchor=\"middle\">The person sends it</text><text class=\"s\" x=\"170\" y=\"173\" text-anchor=\"middle\">under their name, or the organization’s</text><rect class=\"d-sage\" x=\"16\" y=\"204\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"227\" text-anchor=\"middle\">A reader trusts it and acts</text><text class=\"s\" x=\"170\" y=\"245\" text-anchor=\"middle\">buys, travels, pays, waits</text><rect class=\"d-rose\" x=\"16\" y=\"276\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"299\" text-anchor=\"middle\">Something was wrong</text><text class=\"s\" x=\"170\" y=\"317\" text-anchor=\"middle\">The question goes to the sender, not the tool</text><path class=\"d-ink\" d=\"M170 44 V58\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/><path class=\"d-ink\" d=\"M170 116 V130\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/><path class=\"d-ink\" d=\"M170 188 V202\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/><path class=\"d-ink\" d=\"M170 260 V274\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3a1)\"/></svg>",
+              alt:"Five steps from top to bottom. The tool produces a draft. A person checks it and can change it or say no. The person sends it under their name or the organization’s. A reader trusts it and acts. If something was wrong, the question goes to the sender, not to the tool.",
+              cap:"The second box is the last place where a mistake costs almost nothing."
+            },
+            "The company that makes a tool has duties too, and lawmakers are still working on them. That doesn’t help your reader on the day the message is wrong."
+          ]
+        },
+        {
+          h:"A name for every step",
+          body:[
+            "When you work alone, the rule is simple: you sent it, so you answer for it. In a team, it is easy to lose track. One person asks the tool, another copies the answer, and a third presses Send. Each one thinks that somebody else checked.",
+            "So give each step a name before the work starts.",
+            {
+              table:[
+                ["Step", "The question to settle", "At Kwame’s library"],
+                ["Allow", "Who decides that AI may be used for this task?", "The branch manager"],
+                ["Draft", "Who writes the request and gives the facts?", "Kwame"],
+                ["Check", "Who compares the draft with the facts?", "Hana, who knows the building"],
+                ["Send", "Whose name is on it, and who gets the replies?", "Kwame"]
+              ]
+            },
+            "One person can hold several roles. For a small notice, Kwame can do the last three himself. What matters is that no step belongs to “everyone.”"
+          ]
+        },
+        {
+          h:"Example: the facts nobody gave it",
+          body:[
+            "Kwame Mensah organizes events at a public library. He gives an AI assistant the facts and asks for a notice.",
+            {
+              ex:"Write a short, friendly notice for our library’s repair afternoon. Saturday, February 6, 2027, from 1:00 to 4:00 p.m., in the ground-floor meeting room. Volunteers will help people repair small household items and clothes. It is free.",
+              label:"The request"
+            },
+            {
+              ex:"Bring it back to life! Join our free Repair Afternoon on Saturday, February 6, 2027, from 1:00 to 4:00 p.m. in the ground-floor meeting room. Our expert volunteers will fix your small household items and clothes while you enjoy tea and coffee. All spare parts are provided. Everyone is welcome, and free parking is available!",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "The date, time and room are right, and the opening is cheerful. Now look for [[ai-filled-detail|filled-in details]]: facts that Kwame never gave.",
+            {
+              table:[
+                ["In the draft", "What Kwame knows"],
+                ["“expert volunteers”", "They are neighbors who like repairing things."],
+                ["“will fix”", "They will **help** people try. Some items can’t be repaired."],
+                ["“tea and coffee”", "No drinks are allowed in that room."],
+                ["“All spare parts are provided”", "Nobody agreed to buy parts."],
+                ["“free parking”", "The parking lot costs money on Saturdays."]
+              ]
+            },
+            "Each addition is common in event notices, and that is why the tool produced it. Each one is also a promise. Picture a visitor who pays for parking and brings a broken lamp that needs a new part. That visitor will want to talk to Kwame."
+          ]
+        },
+        {
+          h:"Your turn 1: find the promises",
+          body:[
+            {h:"Your turn 1"},
+            "Dilnoza Karimova is the office manager at a language school. A parent asks what happens if a child misses a class. The school’s rule is: *“If you tell us 24 hours before, we offer one make-up class each term, if there is space. We don’t give refunds for missed classes.”*",
+            {
+              ex:"Dear parent, thank you for your message! Don’t worry, we understand that children get ill. If your child misses a class, we will arrange a make-up class at a time that suits you. If no class is available, you will receive a refund within 14 days. Kind regards, The School Office",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "On paper, list every promise in the draft. Next to each one, write *in our rule* or *not in our rule*. Then write a correct reply in three or four sentences.",
+            "A model is at the start of the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 1",
+          body:[
+            {
+              table:[
+                ["Promise", "In the rule?"],
+                ["“we will arrange a make-up class”", "Only in part: one each term, if there is space, with 24 hours’ notice"],
+                ["“at a time that suits you”", "No"],
+                ["“you will receive a refund”", "No. The rule says the opposite."],
+                ["“within 14 days”", "No. The number is invented."]
+              ]
+            },
+            {
+              ex:"Dear Mrs. Aydın, thank you for asking. If you tell us at least 24 hours before the class, we can offer one make-up class each term, if there is space. We’re sorry that we can’t give refunds for missed classes. Please call or write to the office as early as you can. Dilnoza Karimova, School Office",
+              label:"A model reply"
+            },
+            "The model is less sweet than the AI draft, and it is true. It also has Dilnoza’s name on it. Signing with a real name tells the parent who to ask. It is also a reminder to read the text once more."
+          ]
+        },
+        {
+          h:"When a mistake gets out",
+          body:[
+            "Sooner or later, something wrong will leave your desk. The first words matter. Compare these.",
+            {
+              table:[
+                ["Hides the person", "Owns the mistake"],
+                ["“The system generated an incorrect date.”", "“I sent you the wrong date.”"],
+                ["“Our AI assistant made an error.”", "“We gave you wrong information, and we’re sorry.”"],
+                ["“There was some confusion about the price.”", "“The price in our message was wrong. This is the right one.”"]
+              ]
+            },
+            "You can say that an AI tool was involved, if it helps the reader. Say it as a fact about your process, not as an excuse. A useful correction has four short parts: what was wrong, what is right, what you will do, and how to reach you. For the apology itself, see {{apologizing-well}}.",
+            {h:"Your turn 2"},
+            "Kwame’s notice went out with the free parking line. Eleven people have signed up. The number 4 bus stops outside, and there is a free bicycle rack. Write his correction in five sentences or fewer. A model is at the start of the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 2",
+          body:[
+            {
+              ex:"Our notice about the Repair Afternoon on February 6 said that parking is free. That was wrong, and I’m sorry: the parking lot costs money on Saturdays. The number 4 bus stops outside the library, and there is a free bicycle rack at the door. If you have questions, call me at the front desk. Kwame Mensah",
+              label:"A model correction"
+            },
+            "Did yours give the right fact in plain words, offer something useful, and avoid blaming the software? Then it does the job.",
+            {h:"Where you’ll see this"},
+            {
+              list:[
+                "**Shop and bank chatbots.** Keep a screenshot when a chatbot tells you something that affects your money. It helped Moffatt.",
+                "**Email apps** that suggest a full reply with one tap. “Sure, that works for me!” is a promise too.",
+                "**Automatic replies on your own organization’s website.** Ask who checks them, and when they last did.",
+                "**Shared documents** where nobody is sure who wrote a paragraph."
+              ]
+            }
+          ]
+        },
+        {
+          h:"Common mistakes",
+          body:[
+            {
+              table:[
+                ["Mistake", "Better"],
+                ["“The AI wrote it, so it isn’t my mistake.”", "Your reader got it from you. You answer for it."],
+                ["Checking only the facts you gave", "Look hardest for facts you **didn’t** give."],
+                ["“Somebody must have checked this.”", "Write down who checks, by name."],
+                ["Adding “may contain errors” and sending it unread", "A warning doesn’t check anything. Read it, then send it."]
+              ]
+            },
+            {h:"Key terms"},
+            {terms:["ai-accountability", "ai-assistant", "hallucination"]}
+          ]
+        }
+      ],
+      try:[
+        {
+          id:"t5u3-l1-x1",
+          after:1,
+          type:"mcq",
+          q:"Mateo owns a bicycle shop. A customer comes in with an email from the shop that says “free brake check with every repair.” An AI assistant wrote that line, and nobody noticed. Who should answer the customer?",
+          options:[
+            {t:"The company that makes the AI assistant", why:"The customer has no contact with that company. The email came from the shop."},
+            {t:"Nobody, because no person chose those words", why:"A person chose to send them. That is the choice that counts."},
+            {
+              t:"Mateo, because the email came from his shop",
+              ok:true,
+              why:"The customer received a promise from the shop. How the shop wrote the email doesn’t change that."
+            },
+            {t:"The customer, who should have checked the price list", why:"It is reasonable to believe an email from the shop itself."}
+          ]
+        },
+        {
+          id:"t5u3-l1-x3",
+          after:2,
+          type:"match",
+          q:"Ingrid’s charity uses AI to draft a monthly letter to donors. Match each step with the question it settles.",
+          pairs:[
+            ["Allow", "May we use AI for this letter at all?", "Someone must decide this before the work starts."],
+            ["Draft", "Which facts go into the request?", "The drafter supplies the facts, so they need the right ones."],
+            ["Check", "Does the letter match our records?", "This person compares the text with the source."],
+            ["Send", "Who answers when a donor calls?", "The name on the letter gets the calls."]
+          ]
+        },
+        {
+          id:"t5u3-l1-x2",
+          after:3,
+          type:"spot",
+          q:"Mateo gave an assistant three facts for a customer message: the bicycle is ready, the total is $64, and the shop closes at 6:00 p.m. Tap the parts that are **facts or promises he never gave**.",
+          ask:"was never in Mateo’s facts",
+          parts:[
+            "Hello! ",
+            {t:"Your bicycle is ready to collect.", flag:false, why:"This was one of Mateo’s three facts."},
+            " ",
+            {t:"The total is $64.", flag:false, why:"Mateo gave this price."},
+            " ",
+            {
+              t:"We have also cleaned and oiled the chain free of charge.",
+              flag:true,
+              why:"Mateo said nothing about the chain. If it isn’t clean, the customer will be annoyed."
+            },
+            " ",
+            {t:"We’re open until 6:00 p.m.", flag:false, why:"This matches the closing time he gave."},
+            " ",
+            {
+              t:"All our repairs come with a 12-month guarantee.",
+              flag:true,
+              why:"A guarantee can cost the shop money. The tool added a line that is common in shop emails."
+            },
+            " Thank you!"
+          ]
+        },
+        {
+          id:"t5u3-l1-x5",
+          after:3,
+          type:"sort",
+          q:"Dilnoza’s facts were: *“Parents’ evening, March 18, 5:00 p.m., Room 2.”* Sort the lines from the AI draft.",
+          buckets:["From her facts", "Added by the tool"],
+          items:[
+            {t:"“on March 18”", b:0, why:"She gave this date."},
+            {t:"“light refreshments will be served”", b:1, why:"A common line in invitations, but nobody planned any food."},
+            {t:"“in Room 2”", b:0, why:"She gave this room."},
+            {t:"“each meeting takes 15 minutes”", b:1, why:"The number is invented, and parents will plan around it."},
+            {t:"“starting at 5:00 p.m.”", b:0, why:"She gave this time."},
+            {t:"“interpreters are available”", b:1, why:"This is a serious promise to a parent who needs one."}
+          ]
+        },
+        {
+          id:"t5u3-l1-x4",
+          after:6,
+          type:"mcq",
+          q:"A clinic sent patients the wrong opening hours. Which first sentence owns the mistake?",
+          options:[
+            {
+              t:"“Due to a technical issue, some information may have been incorrect.”",
+              why:"“Some information” and “may” hide what happened. The reader still doesn’t know what was wrong."
+            },
+            {
+              t:"“Our AI tool unfortunately produced the wrong opening hours on Monday.”",
+              why:"It is open about the tool, but it gives the blame to software. The clinic sent the message."
+            },
+            {t:"“Please ignore our last message and check the opening hours again.”", why:"It doesn’t say what was wrong or who is responsible."},
+            {t:"“We sent you the wrong opening hours on Monday, and we’re sorry.”", ok:true, why:"It says who did it, what was wrong and when."}
+          ]
+        },
+        {
+          id:"t5u3-l1-x6",
+          after:1,
+          type:"explain",
+          q:"A coworker says, “If the AI gets it wrong, that’s the AI company’s problem.” Explain why that doesn’t work for a message you send to a customer.",
+          model:"The customer got the message from us, not from the AI company, and acted because they trusted us. The tool only produced a draft. One of us read it, or should have, and chose to send it. That was the moment to stop the mistake. The tool can’t apologize or pay money back, so the customer will come to us. The company that makes the tool may have duties too, but that is a separate question.",
+          points:["Says the reader trusted the sender", "Says a person chose to send it", "Says the tool can’t put things right"],
+          size:"3–4 sentences"
+        }
+      ],
+      apply:{
+        intro:"Use a real situation from work, study or a club. Change the names.",
+        tasks:[
+          {
+            t:"Write a “who does what” line",
+            how:[
+              "Think of one message that a group sends often: a reminder, a newsletter, a reply to customers.",
+              "Name the person for each step: allow, draft, check, send. One person can have several steps.",
+              "Mark any step that belongs to nobody at the moment."
+            ],
+            write:"Message… allow… draft… check… send… the step with no name…"
+          },
+          {
+            t:"Find the promises",
+            how:[
+              "Take a message you received this month from an organization.",
+              "List each promise in it: a time, a price, a service, a “we will.”",
+              "Ask of each one: who would have to keep it?"
+            ],
+            write:"Promise 1… who keeps it… Promise 2… who keeps it…"
+          }
+        ],
+        proof:"One line that names a person for all four steps of a shared message, and a list of promises from one real message."
+      },
+      read:[
+        {
+          book:"nistgai",
+          where:"Section 2.7 “Human-AI Configuration”",
+          note:"A short official description of what can go wrong when people work with AI output, including trusting it too much."
+        }
+      ],
+      sources:[
+        {
+          t:"Civil Resolution Tribunal of British Columbia (February 14, 2024), Moffatt v. Air Canada, 2024 BCCRT 149 (the decision)",
+          url:"https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do"
+        },
+        {
+          t:"CTV News (February 2024), Air Canada’s chatbot gave a B.C. man the wrong information. Now, the airline has to pay for the mistake",
+          url:"https://bc.ctvnews.ca/air-canada-s-chatbot-gave-a-b-c-man-the-wrong-information-now-the-airline-has-to-pay-for-the-mistake-1.6769454"
+        },
+        {t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024)", url:"https://doi.org/10.6028/NIST.AI.600-1"}
+      ]
+    },
+    {
+      id:"t5u3-l2",
+      title:"Checking facts, numbers and dates",
+      minutes:60,
+      goals:[
+        "Mark every claim in a draft that can be checked",
+        "Choose the right place to check each one",
+        "Recalculate totals and percentages, and ask what was counted",
+        "Catch the usual date mistakes, such as a weekday that doesn’t match"
+      ],
+      hook:{
+        q:"In early 2025, an ad for an AI tool showed it writing a shop’s text about Gouda cheese. The text said Gouda is 50 to 60 percent of the world’s cheese consumption, which cheese experts called wrong. According to the company, where did the number come from?",
+        options:["A website that was wrong", "The AI tool made it up", "The shop owner typed it in"],
+        answer:0,
+        reveal:"**A website that was wrong.** The company said that its tool did not invent the number: it took it from a web page. So “it has a source” is not the end of a check. You also need to ask where the source got it."
+      },
+      learn:[
+        {
+          h:"The cheese number that almost made the big game",
+          body:[
+            {
+              lead:"In early 2025, Google made 50 short ads for the Super Bowl, the biggest American football game of the year. Each one showed a small business from a different US state."
+            },
+            "The Wisconsin ad was about a cheese shop. It showed Google’s AI assistant, Gemini, writing a description of Gouda. The text said that Gouda makes up 50 to 60 percent of the world’s cheese consumption. A travel blogger saw the ad online before the game and wrote that this was false.",
+            "Reporters asked an expert. Andrew Novakovic, an agricultural economist at Cornell University, said that Gouda may be the cheese most traded between countries. It is almost certainly not the cheese people eat most.",
+            "A Google executive answered that the number was not a hallucination, because several websites had it. A spokesperson later said that the tool had used a website that was wrong. The company changed the ad, and the shop took the number off its site.",
+            "There was one more surprise. The Verge, a technology news site, reported that the same description had been on the shop’s own website since 2020, before Gemini existed. So it isn’t clear how much the tool really wrote.",
+            "Notice what this means for you. An ad like that passes through many hands, and the number still got through. It was exact, it sounded like a fact, and it was on the web. This lesson gives you a way to catch the next one."
+          ]
+        },
+        {
+          h:"First, mark what can be checked",
+          body:[
+            "You can’t check a whole page at once, so don’t try. Read once with a pen, or with your cursor, and mark each **claim**: a statement that is either right or wrong. Leave opinions and friendly phrases alone.",
+            {
+              table:[
+                ["Mark these", "Leave these"],
+                ["Numbers, prices, percentages", "“We had a wonderful day.”"],
+                ["Dates, times, weekdays, deadlines", "“Please feel free to call.”"],
+                ["Names, job titles, places", "“This is an exciting project.”"],
+                ["Rules (“you must,” “it is free”)", "The order of the paragraphs"],
+                ["Superlatives: *first, only, largest, most*", "Tone and word choice"]
+              ]
+            },
+            "**Superlatives** need extra care. “The oldest library in the region” is easy to write and hard to prove. Somebody would have to compare every library in the region."
+          ]
+        },
+        {
+          h:"Then choose where to check",
+          body:[
+            "Each claim has a best place to check it. Often, that place is closer than the web.",
+            {
+              fig:"<svg viewBox=\"0 0 340 226\"><defs><marker id=\"t5u3b1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"6\" y=\"6\" width=\"150\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"81\" y=\"29\" text-anchor=\"middle\">Is the claim</text><text class=\"s\" x=\"81\" y=\"46\" text-anchor=\"middle\">about us?</text><path class=\"d-ink\" d=\"M156 33 H192\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3b1)\"/><text class=\"s\" x=\"173\" y=\"27\" text-anchor=\"middle\">yes</text><rect class=\"d-sage\" x=\"194\" y=\"6\" width=\"140\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"264\" y=\"29\" text-anchor=\"middle\">Our own records:</text><text class=\"s\" x=\"264\" y=\"46\" text-anchor=\"middle\">calendar, price list</text><path class=\"d-ink\" d=\"M81 60 V84\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3b1)\"/><text class=\"s\" x=\"98\" y=\"77\" text-anchor=\"middle\">no</text><rect class=\"d-gold\" x=\"6\" y=\"86\" width=\"150\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"81\" y=\"109\" text-anchor=\"middle\">Can I find who</text><text class=\"s\" x=\"81\" y=\"126\" text-anchor=\"middle\">counted or decided it?</text><path class=\"d-ink\" d=\"M156 113 H192\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3b1)\"/><text class=\"s\" x=\"173\" y=\"107\" text-anchor=\"middle\">yes</text><rect class=\"d-lup\" x=\"194\" y=\"86\" width=\"140\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"264\" y=\"109\" text-anchor=\"middle\">Read that page</text><text class=\"s\" x=\"264\" y=\"126\" text-anchor=\"middle\">and compare</text><path class=\"d-ink\" d=\"M81 140 V164\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3b1)\"/><text class=\"s\" x=\"98\" y=\"157\" text-anchor=\"middle\">no</text><rect class=\"d-rose\" x=\"6\" y=\"166\" width=\"328\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"189\" text-anchor=\"middle\">Only copies of copies?</text><text class=\"s\" x=\"170\" y=\"206\" text-anchor=\"middle\">Cut it, or write the sentence without the number</text></svg>",
+              alt:"Two questions. First, is the claim about us? If yes, check our own records, such as the calendar or price list. If no, can I find who counted or decided it? If yes, read that page and compare. If no, and there are only copies of copies, cut the claim or write the sentence without the number.",
+              cap:"The last box is a good result. A sentence without a number is better than a sentence with a false one."
+            },
+            "For claims about the world, Digital Foundations taught [[lateral-reading|lateral reading]]: leave the page and see what others say. For numbers, add one more question: **who counted this, and when?** Five websites with the same figure may all have copied one page. That is one source, not five.",
+            "Asking the same AI tool “Are you sure?” is not a check. It produces another answer in the same way ({{ai-chatbot-accuracy}})."
+          ]
+        },
+        {
+          h:"Example: a number that means something else",
+          body:[
+            "Ingrid Lund runs the volunteers for a food bank. She needs one paragraph for a funder. Her own records say:",
+            {
+              table:[
+                ["January to March 2026", "Figure"],
+                ["Food parcels given out in January", "212"],
+                ["Food parcels given out in February", "238"],
+                ["Food parcels given out in March", "270"],
+                ["Food in all parcels together", "10,800 kg"],
+                ["Parcels in January to March 2025, total", "600"]
+              ]
+            },
+            {
+              ex:"From January to March 2026, our food bank helped 720 households, a 25% increase on the same months in 2025. Each parcel contained an average of 15 kg of food. Demand grew every month, making us one of the busiest food banks in the area.",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "Ingrid checks each claim with a calculator and her table.",
+            {
+              list:[
+                "**720:** 212 + 238 + 270 = 720. The sum is right, but the word is wrong. She counted *parcels*. A household that came three times got three parcels, so 720 parcels may be 300 households.",
+                "**25%:** 720 − 600 = 120 more parcels. 120 ÷ 600 = 0.20, so the increase is **20%**.",
+                "**15 kg:** 10,800 ÷ 720 = 15. Right.",
+                "**Grew every month:** 212, 238, 270. Right.",
+                "**“One of the busiest in the area”:** nobody compared. Cut it."
+              ]
+            },
+            {
+              ex:"From January to March 2026, our food bank gave out 720 food parcels, 20% more than in the same months of 2025. The average parcel held 15 kg of food. The number rose every month.",
+              label:"Ingrid’s version"
+            },
+            "The wrong word was the most serious problem. “720 households” could have doubled the number of families, or more. Ingrid would have to explain that to the funder later. After every number, ask: **720 *what*?** For more on percentages, see {{percentages-rates}}."
+          ]
+        },
+        {
+          h:"Your turn 1: check a price",
+          body:[
+            {h:"Your turn 1"},
+            "Mateo Rojas repairs bicycles. A customer needs three tires at $28 each and one and a half hours of work at $40 an hour. Sales tax is 10%. Mateo’s first price, with a different tire, was $176 in total. He asks an AI assistant to write the message.",
+            {
+              ex:"Hi Bohdan, here is your new price. Three tires: $84. Labor: $60. Subtotal: $144. With 10% tax, the total is $154.40. That saves you 15% on our first price! This offer is valid until Friday, February 28, 2027. Mateo",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "Check every number with a calculator, and the date with a calendar. Write down what is wrong and the correct figure. A model is at the start of the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 1",
+          body:[
+            {
+              table:[
+                ["Claim", "Check", "Result"],
+                ["Tires $84", "3 × $28", "Right"],
+                ["Labor $60", "1.5 × $40", "Right"],
+                ["Subtotal $144", "$84 + $60", "Right"],
+                ["Total $154.40", "$144 + $14.40 = $158.40", "**Wrong** by $4"],
+                ["Saves 15%", "$176 − $158.40 = $17.60. $17.60 ÷ $176 = 10%", "**Wrong:** 10%"],
+                ["Friday, February 28, 2027", "The calendar says Sunday", "**Wrong:** ask which one is meant"]
+              ]
+            },
+            "The first three lines are right. That makes it easy to trust the fourth. Errors often come late in a chain of steps, so check the last line first.",
+            "You can’t repair the date alone. Mateo has to decide: Friday the 26th, or Sunday the 28th?"
+          ]
+        },
+        {
+          h:"Dates: small, common, expensive",
+          body:[
+            "A wrong date sends real people to a locked door. Four checks catch most of these mistakes.",
+            {
+              table:[
+                ["Check", "Example"],
+                ["Do the weekday and the date match?", "“Tuesday, March 9, 2027” is right. “Friday, March 9, 2027” is not."],
+                ["Can the format be read two ways?", "03/04/2027 is March 4 in some countries and April 3 in others. Write the month as a word."],
+                ["Is it relative?", "“Next Friday” changes meaning after a few days. Write the date."],
+                ["Is “now” really now?", "“The current fee is $20” may come from an old page. Add when you checked it."]
+              ]
+            },
+            "If people join from different places, name the time zone or the city too: “3:00 p.m. in Tashkent.”",
+            {h:"Your turn 2"},
+            "Improve this line from a sample AI draft. The meeting is online, and members live in three countries: *“Our next meeting is on 05/06/2027 at 6:00. The current membership fee is $15.”* The meeting is on June 5, in the evening, Sofia time. The treasurer confirmed the fee on May 20."
+          ]
+        },
+        {
+          h:"Check Your turn 2",
+          body:[
+            {
+              ex:"Our next meeting is on Saturday, June 5, 2027, at 6:00 p.m. in Sofia. The membership fee is $15 (checked with our treasurer on May 20, 2027).",
+              label:"A model"
+            },
+            "The month is a word, the weekday matches, *p.m.* is there, and the city tells members how to work out their own time. The fee has a date and a person behind it.",
+            {h:"Where you’ll see this"},
+            {
+              list:[
+                "**AI summaries above search results,** which often give one exact number. Open the page under it, and ask who counted.",
+                "**Product descriptions** in online shops: weights, sizes, “the most popular.” Smooth writing makes them easy to believe: the [[fluency-trap|fluency trap]] from Unit 1.",
+                "**Meeting notes made by an app,** where “fifteen” may become “fifty.”",
+                "**Your own old documents.** An assistant connected to your files may use last year’s price list."
+              ]
+            }
+          ]
+        },
+        {
+          h:"Common mistakes",
+          body:[
+            {
+              table:[
+                ["Mistake", "Better"],
+                ["Checking only the numbers that look strange", "Wrong numbers usually look normal. Mark them all."],
+                ["Counting websites that agree", "Find the one that did the counting."],
+                ["Checking the sum but not the word", "Ask “720 what?”"],
+                ["Rounding a wrong number to make it look safer", "“About half” is still wrong. Cut it or find the source."]
+              ]
+            },
+            "For charts and statistics made by AI from your own data, go on to {{checking-ai-data-work}}.",
+            {h:"Key terms"},
+            {terms:["checkable-claim", "lateral-reading", "percentage-point", "hallucination"]}
+          ]
+        }
+      ],
+      try:[
+        {
+          id:"t5u3-l2-x1",
+          after:1,
+          type:"sort",
+          q:"Kwame is reading an AI draft about his library. Sort the phrases.",
+          buckets:["Mark it and check it", "No check needed"],
+          items:[
+            {t:"“opened in 1924”", b:0, why:"A date is right or wrong. The library’s own history file will say."},
+            {t:"“a warm and friendly place”", b:1, why:"This is a description. Nobody can check it with a record."},
+            {t:"“the first library in the city”", b:0, why:"A superlative. It needs proof, or it goes out."},
+            {t:"“open until 8:00 p.m. on Thursdays”", b:0, why:"People will plan around this time."},
+            {t:"“we hope to see you soon”", b:1, why:"A friendly phrase, not a claim."},
+            {t:"“membership is free for students”", b:0, why:"This is a rule about money, so check the current one."}
+          ]
+        },
+        {
+          id:"t5u3-l2-x2",
+          after:2,
+          type:"mcq",
+          q:"An AI draft says that 38% of people in Ana’s city cycle to work. She finds the same figure on six blogs. None of them says who counted. What should she do?",
+          options:[
+            {
+              t:"Use the figure, because six different websites have the same number",
+              why:"Copies agree with each other. That isn’t evidence that the first one was right."
+            },
+            {t:"Write “nearly 40%,” so that a small mistake doesn’t matter as much", why:"Rounding hides the problem. The real figure could be 8%."},
+            {t:"Look for the survey behind it, or leave the figure out", ok:true, why:"The six blogs may all have copied one page. The survey is what counts."},
+            {t:"Ask the AI tool to confirm it, and use it if the tool says yes", why:"The tool may have learned from the same blogs."}
+          ]
+        },
+        {
+          id:"t5u3-l2-x3",
+          after:3,
+          type:"number",
+          q:"A community garden had 160 members last year and has 200 this year. An AI draft says “a 20% increase.” What is the right percentage?",
+          answer:25,
+          tol:0.5,
+          unit:"%",
+          why:"200 − 160 = 40 more members. 40 ÷ 160 = 0.25, so the increase is **25%**. Divide by the *old* number.",
+          wrongs:[
+            {v:20, tol:0.5, why:"That is 40 ÷ 200. It divides by the new number, and so did the draft. An increase is measured from where you started."},
+            {v:40, tol:0.5, why:"40 is the number of new members, not the percentage."},
+            {v:80, tol:0.5, why:"That is 160 ÷ 200: last year’s members as a share of this year’s."}
+          ],
+          hint2:"Find the difference first. Then divide it by last year’s number."
+        },
+        {
+          id:"t5u3-l2-x4",
+          after:4,
+          type:"spot",
+          q:"A language school’s record says: *“Spring course: 48 students enrolled, 42 finished. Fee $120.”* Tap the parts of this sample AI text that **the record doesn’t support**.",
+          ask:"isn’t supported by the record",
+          parts:[
+            "Our spring course was a great success. ",
+            {t:"48 students enrolled", flag:false, why:"This matches the record."},
+            ", and ",
+            {t:"48 students finished the course", flag:true, why:"The record says 42 finished. The draft mixed two different counts."},
+            ". ",
+            {t:"The fee was $120", flag:false, why:"This matches the record."},
+            ", so ",
+            {
+              t:"the school received $5,040 in fees",
+              flag:true,
+              why:"$5,040 is 42 × $120. If all 48 enrolled students paid, it is $5,760. The record doesn’t say who paid, so ask."
+            },
+            ". Thank you to our teachers!"
+          ]
+        },
+        {
+          id:"t5u3-l2-x5",
+          after:6,
+          type:"match",
+          q:"Match each date problem with the best fix.",
+          pairs:[
+            ["“04/05/2027”", "Write the month as a word", "It could be April 5 or May 4."],
+            [
+              "“Friday, June 12, 2027” (a Saturday)",
+              "Ask which one is right: the weekday or the date",
+              "You can’t guess. The person who set the date has to say."
+            ],
+            ["“see you next Tuesday”", "Give the full date", "The words mean something different a week later."],
+            ["“the current price is $30”", "Add the day you checked it", "“Current” gets old without anyone noticing."]
+          ]
+        },
+        {
+          id:"t5u3-l2-x6",
+          after:3,
+          type:"explain",
+          q:"Ingrid’s draft said “720 households,” and her table said 720 parcels. A friend says, “The number is right, so what’s the problem?” Explain it to the friend.",
+          model:"The number is right, but it counts something else. She counted parcels, and one family can get a parcel every month. If 240 families each came three times, that is 720 parcels and only 240 households. The funder would think she helped many more families than she can show. A number needs the right word after it, or it gives false information.",
+          points:["Says parcels and households are different counts", "Explains that one household can get several parcels", "Says how the reader would be misled"],
+          size:"3–4 sentences"
+        }
+      ],
+      apply:{
+        intro:"You need one short text with facts in it. It can be a notice, a news item or a page from an organization. It doesn’t need to come from an AI tool.",
+        tasks:[
+          {
+            t:"Mark and check",
+            how:[
+              "Choose a text of about 100 to 200 words with at least two numbers and one date.",
+              "Mark every claim. Leave out opinions and friendly phrases.",
+              "Check three of them. For each one, write where you checked and what you found."
+            ],
+            write:"Claim 1… where I checked… result… Claim 2… Claim 3…"
+          },
+          {
+            t:"Ask “what?” and “who counted?”",
+            how:["Choose one number from the text.", "Write what exactly was counted, and who counted it. If the text doesn’t say, write that."],
+            write:"The number… it counts… counted by… the text doesn’t say…"
+          }
+        ],
+        proof:"Three checked claims with the place you checked each one, and one number with its “what” and “who.”"
+      },
+      read:[
+        {
+          book:"wlsf",
+          where:"Part III, Chapter 7 “Go Upstream to Find the Source”",
+          note:"Written before AI chat tools, and still the best short guide to finding who said something first."
+        }
+      ],
+      sources:[
+        {
+          t:"Fortune (February 9, 2025), report on Google’s Super Bowl ad and the Gouda figure",
+          url:"https://fortune.com/2025/02/09/google-gemini-ai-super-bowl-ad-cheese-gouda/"
+        },
+        {
+          t:"CNN (February 6, 2025), Google’s AI-generated Super Bowl cheese ad has some holes (at WRAL)",
+          url:"https://www.wral.com/archive/21846618/"
+        },
+        {
+          t:"Android Central (February 8, 2025), on The Verge’s report that the text was on the shop’s website in 2020",
+          url:"https://www.androidcentral.com/apps-software/googles-incorrect-gemini-response-was-actually-faked-entirely-for-super-bowl-ad"
+        },
+        {t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024), section 2.2 on false content", url:"https://doi.org/10.6028/NIST.AI.600-1"}
+      ]
+    },
+    {
+      id:"t5u3-l3",
+      title:"Invented sources, quotes and links",
+      minutes:60,
+      goals:[
+        "Name three ways a source in an AI answer can fail",
+        "Test a book, a report or a link with four short questions",
+        "Compare a claim and a quote with the page they came from",
+        "Decide what happens to a claim when its source fails"
+      ],
+      hook:{
+        q:"In May 2025, two big US newspapers printed a summer reading list. It named well-known, real authors. How many of the books on it did not exist?",
+        options:["None, but some had the wrong date", "One or two", "Ten"],
+        answer:2,
+        reveal:"**Ten.** That was more than half of the list. The invented titles stood next to the names of real writers. A real name next to a source proves very little. You have to look for the source itself."
+      },
+      learn:[
+        {
+          h:"Ten books nobody wrote",
+          body:[
+            {
+              lead:"In May 2025, readers of the Chicago Sun-Times and The Philadelphia Inquirer opened a special summer section. It had tips, ideas and a list of books for the holidays."
+            },
+            "One was a novel by Min Jin Lee called *Nightshade Market*. Another was *The Last Algorithm* by Andy Weir. Both writers are real and well known. Neither had written those books. Lee told her readers online that she had not written it and was not going to.",
+            "The section did not come from either newsroom. A company that sells ready-made pages to newspapers had supplied it, and a freelance writer had put it together. He said that he had used AI for research, had not checked the results, and was completely at fault. The company said its rules did not allow AI-made material, and it stopped working with him. Both papers took the section out of their digital editions.",
+            "Look at the chain. A writer, a supplier and two newspapers each passed the list on. Anyone with a library catalog could have stopped it, with one search for each title."
+          ]
+        },
+        {
+          h:"It happens in serious work too",
+          body:[
+            "In July 2025, an Australian government department published a 237-page report about its computer system for welfare rules. The consulting company Deloitte had written it for about 440,000 Australian dollars.",
+            "Chris Rudge, a researcher in health and welfare law at the University of Sydney, read it and found references that did not exist. One was a book that a professor at his own university had supposedly written. There was also an invented quote from a court judgment.",
+            {
+              table:[
+                ["When", "What happened"],
+                ["July 2025", "The report is published."],
+                ["Late August 2025", "A newspaper reports the problems that Rudge found."],
+                ["Early October 2025", "A corrected version appears. It says that a generative AI tool was used."],
+                ["October 2025", "Deloitte agrees to pay back the last part of its fee."]
+              ]
+            },
+            "The department said that some footnotes and references had been wrong. Deloitte said that the corrections did not change the report’s findings. Readers can’t judge that easily, and that is the damage: one false footnote makes people doubt the true ones.",
+            "The word for this is a [[hallucinated-citation|hallucinated citation]]. Digital Foundations explained why it happens ({{ai-chatbot-accuracy}}). Here we look at what to do on a normal working day."
+          ]
+        },
+        {
+          h:"Three ways a source can fail",
+          body:[
+            "Most people look only for the first kind. The third is the hardest to see.",
+            {
+              table:[
+                ["Kind", "What you find", "Example"],
+                ["**It doesn’t exist**", "No library, shop or website has it", "A real author, an invented title"],
+                ["**The details are wrong**", "It exists, but the year, author, page or link is different", "A 2012 book listed as 2020"],
+                ["**It doesn’t say that**", "It exists, and it says something else", "A survey about wishes, reported as a result"]
+              ]
+            },
+            "A tool with web search makes the first kind less common. The third kind stays, because the page is real and the link works. A working link proves that a page exists. It doesn’t prove what the page says."
+          ]
+        },
+        {
+          h:"Four questions for every source",
+          body:[
+            {
+              fig:"<svg viewBox=\"0 0 340 358\"><defs><marker id=\"t5u3c1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"16\" y=\"6\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\">1. Does it exist?</text><text class=\"s\" x=\"170\" y=\"47\" text-anchor=\"middle\">Search the exact title, in quotation marks</text><rect class=\"d-lup\" x=\"16\" y=\"78\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"101\" text-anchor=\"middle\">2. Are the details right?</text><text class=\"s\" x=\"170\" y=\"119\" text-anchor=\"middle\">Author, year, page, link</text><rect class=\"d-gold\" x=\"16\" y=\"150\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\">3. Does it say this?</text><text class=\"s\" x=\"170\" y=\"191\" text-anchor=\"middle\">Open it. Find the sentence.</text><rect class=\"d-gold\" x=\"16\" y=\"222\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"245\" text-anchor=\"middle\">4. Is it the right one to use?</text><text class=\"s\" x=\"170\" y=\"263\" text-anchor=\"middle\">First-hand? Still current?</text><rect class=\"d-sage\" x=\"16\" y=\"294\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"317\" text-anchor=\"middle\">Four times yes: keep it</text><text class=\"s\" x=\"170\" y=\"335\" text-anchor=\"middle\">Any no: repair it, or cut the claim</text><path class=\"d-ink\" d=\"M170 62 V76\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3c1)\"/><path class=\"d-ink\" d=\"M170 134 V148\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3c1)\"/><path class=\"d-ink\" d=\"M170 206 V220\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3c1)\"/><path class=\"d-ink\" d=\"M170 278 V292\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3c1)\"/></svg>",
+              alt:"Four questions from top to bottom. One, does it exist? Search the exact title in quotation marks. Two, are the details right: author, year, page and link? Three, does it say this? Open it and find the sentence. Four, is it the right one to use: is it first-hand and still current? If the answer is yes four times, keep it. If any answer is no, repair it or cut the claim.",
+              cap:"If the first answer is no, stop there. A book that doesn’t exist has no page number to check."
+            },
+            "Where to search depends on the source. For books, use a library catalog. For research papers, use a scholarly search engine or the DOI, the paper’s permanent number ({{doi-identifiers}}). For laws and court cases, use the official site. For a web link, open it and read the address as well as the page.",
+            "For a quote, copy five or six unusual words and search for them in quotation marks. Then read the sentences around them."
+          ]
+        },
+        {
+          h:"Example: Kwame checks a reading list",
+          body:[
+            "Kwame wants a small book table for the repair afternoon. He asks an assistant for four books. (All the books and authors here are invented for this lesson.)",
+            {
+              ex:"1. *The Patient Repairer*, Lidia Marchetti (2018)\n2. *Mending Together*, Samuel Okoro (2021)\n3. *A Small History of the Needle*, Aigerim Bekova (2015)\n4. *Fix It First*, Samuel Okoro (2020)",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "He searches each exact title in the library catalog.",
+            {
+              table:[
+                ["Title", "What the catalog shows", "Decision"],
+                ["*The Patient Repairer*", "Marchetti, 2018", "Keep"],
+                ["*Mending Together*", "No results. Okoro has two other books.", "Cut"],
+                ["*A Small History of the Needle*", "Bekova, 2015. For readers aged 6 to 9.", "Move to the children’s table"],
+                ["*Fix It First*", "Okoro, 2012, not 2020", "Correct the year"]
+              ]
+            },
+            "Only one of the four lines could go on the poster as it was. Book 2 is the dangerous one: the author is real, and he does write about repairs. Book 3 shows why question 4 is there. It exists, but it isn’t right for this table."
+          ]
+        },
+        {
+          h:"Your turn 1: does it say that?",
+          body:[
+            {h:"Your turn 1"},
+            "Dilnoza is writing to the city about bicycle parking near the school. An assistant gives her this paragraph with a source.",
+            {
+              ex:"Safer parking increases cycling by 61% (City Cycling Report, 2026, page 14). As the report puts it, “Safe parking is the best way to get people onto bicycles.”",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "The report is real in our example, and she opens it. This is page 14:",
+            {
+              ex:"We asked 310 people who already cycle at least once a month. Of these, 61% said they would cycle more often if there were safer places to park. We did not measure whether people cycled more after new parking was built.",
+              label:"Page 14 of the report (invented for this lesson)"
+            },
+            "Answer the first three questions for the claim and for the quote. Then write one sentence that Dilnoza can safely send. A model is at the start of the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 1",
+          body:[
+            {
+              list:[
+                "**Does it exist? Are the details right?** Yes: the report, the year and the page are correct.",
+                "**Does it say this?** No. 61% is the share of people who *said they would* cycle more. It isn’t an increase in cycling. The page even says that nobody measured that.",
+                "**The quote?** It isn’t on the page. If a search of the whole report doesn’t find it, cut it."
+              ]
+            },
+            {
+              ex:"In the City Cycling Report (2026, page 14), 61% of the 310 regular cyclists asked said they would cycle more often if there were safer places to park.",
+              label:"A sentence she can send"
+            },
+            "Her new sentence is less dramatic, and it still supports her request. If someone at the city opens page 14, they will find exactly what she wrote."
+          ]
+        },
+        {
+          h:"When a source fails, look at the claim",
+          body:[
+            "It is tempting to find another source and put it in the empty place. That is the wrong order: it starts from the answer and looks for support. Go back to the claim and ask if it is still true.",
+            {
+              table:[
+                ["What you find", "What to do"],
+                ["The claim is right, and a good source says so", "Use the good source, and cite the page you read"],
+                ["A good source says something weaker", "Rewrite the claim to match"],
+                ["You find nothing", "Cut the claim, or say openly that you couldn’t confirm it"]
+              ]
+            },
+            "Check sources that people give you, too. A coworker’s list may come from an AI tool, and they may not think to tell you. Lawyers have learned this in public: in June 2025, the High Court in London gave a judgment about court documents that named cases which did not exist. Ask, “Did you open these?” before you put your name under them.",
+            {h:"Your turn 2"},
+            "Go back to Kwame’s list. Another visitor asks for *Mending Together* by name, because she saw it on an old draft of the poster. Write what Kwame should say, in two or three sentences.",
+            {
+              ex:"“I’m sorry, that title was a mistake in our draft: I can’t find any book with that name. Samuel Okoro did write *Fix It First*, and we have it here. Would you like to see it?”",
+              label:"Check Your turn 2: a model"
+            }
+          ]
+        },
+        {
+          h:"Where you’ll see this",
+          body:[
+            {
+              list:[
+                "**Reading lists and travel tips** in magazines, blogs and newsletters.",
+                "**School and university work,** where an invented reference can break the rules even if it was an accident.",
+                "**Search tools with footnotes.** The small numbers look like proof. Open one before you trust the rest.",
+                "**Quotes in pictures** on social media, with a famous face and no source."
+              ]
+            },
+            {h:"Common mistakes"},
+            {
+              table:[
+                ["Mistake", "Better"],
+                ["“The author is real, so the book is real.”", "Search the title."],
+                ["“The link opens, so it’s fine.”", "Find the sentence on the page."],
+                ["Citing a page you haven’t read", "Cite only what you opened"],
+                ["Fixing the footnote and keeping the claim", "Check the claim first"]
+              ]
+            },
+            {h:"Key terms"},
+            {terms:["hallucinated-citation", "source-support", "hallucination", "doi"]}
+          ]
+        }
+      ],
+      try:[
+        {
+          id:"t5u3-l3-x1",
+          after:2,
+          type:"sort",
+          q:"What went wrong with each source?",
+          buckets:["It doesn’t exist", "The details are wrong", "It doesn’t say that"],
+          items:[
+            {
+              t:"The exact title gives no results in any catalog, though the author is real.",
+              b:0,
+              why:"A real name with an invented title is the classic pattern."
+            },
+            {t:"The paper is real, but it was published in 2016, not 2021.", b:1, why:"The source can stay, with the right year."},
+            {
+              t:"The link opens a real page about bus fares. It never mentions the claim about trains.",
+              b:2,
+              why:"A real page doesn’t help if it says nothing about your claim."
+            },
+            {
+              t:"The report describes 40 volunteers. The AI answer says “most people.”",
+              b:2,
+              why:"The source exists, but the claim is much bigger than the source."
+            },
+            {t:"The journal has no such issue, and nobody has heard of the article.", b:0, why:"Invented papers often have journal names that sound right."},
+            {t:"The quote is real, but another person said it.", b:1, why:"The words exist. The name is wrong."}
+          ]
+        },
+        {
+          id:"t5u3-l3-x2",
+          after:3,
+          type:"order",
+          q:"Priya’s AI draft names a report. Put her checks in a sensible order.",
+          items:[
+            {t:"Search for the exact title in quotation marks", why:"If it doesn’t exist, nothing else matters."},
+            {t:"Compare the author, year and page", why:"Now she knows which report it is."},
+            {t:"Open it and find the sentence behind the claim", why:"This is where most hidden problems appear."},
+            {t:"Ask whether it is first-hand and still current", why:"A real, correct source can still be a poor choice."},
+            {t:"Keep the claim, rewrite it or cut it", why:"The decision comes last, when she knows what the source says."}
+          ]
+        },
+        {
+          id:"t5u3-l3-x3",
+          after:4,
+          type:"mcq",
+          q:"Lucas finds that a book in his AI list doesn’t exist. The author is real and has written other books. What is the best next step?",
+          options:[
+            {t:"Look at the author’s real books, and choose one only if it fits", ok:true, why:"He starts from what exists and judges it himself."},
+            {t:"Keep the title on the list, because the author probably plans to write it", why:"There is no sign of that. The tool put likely words together."},
+            {t:"Ask the tool for the book’s ISBN, to be sure that it exists", why:"The tool can invent a number as easily as a title."},
+            {t:"Keep the author’s name, and write “various books” after it", why:"That hides the problem and tells readers nothing."}
+          ]
+        },
+        {
+          id:"t5u3-l3-x4",
+          after:5,
+          type:"spot",
+          q:"The source says: *“In our survey of 95 shop owners, 52% said that sales were about the same after the street closed to cars. 30% said that sales went up.”* Tap the parts of the sample AI text that **the source doesn’t support**.",
+          ask:"isn’t supported by the source",
+          parts:[
+            {t:"The survey asked 95 shop owners.", flag:false, why:"The source says this."},
+            " ",
+            {t:"Sales rose for 52% of them", flag:true, why:"52% said that sales were about the same."},
+            ", and ",
+            {t:"30% reported higher sales.", flag:false, why:"This matches the source."},
+            " ",
+            {
+              t:"Closing the street therefore brought new customers to the area.",
+              flag:true,
+              why:"The survey asked about sales, not about new customers, and it doesn’t show the cause."
+            }
+          ]
+        },
+        {
+          id:"t5u3-l3-x5",
+          after:7,
+          type:"mcq",
+          q:"Mei’s report says, “Most residents want longer library hours,” with a source. She opens it: 48% wanted longer hours, 35% didn’t, and 17% weren’t sure. What should she do?",
+          options:[
+            {t:"Keep “most,” because more people wanted it than didn’t", why:"“Most” means more than half. 48% is the largest group, but not most."},
+            {t:"Search for another survey in which more than half said yes", why:"That looks for support for an answer she has already chosen."},
+            {
+              t:"Write “48% of the residents asked wanted longer hours”",
+              ok:true,
+              why:"The source is good, and it says something weaker. The claim changes to match it."
+            },
+            {t:"Remove the source, and keep the sentence as a general opinion", why:"Now readers can’t check a claim that she knows is wrong."}
+          ]
+        },
+        {
+          id:"t5u3-l3-x6",
+          after:2,
+          type:"explain",
+          q:"Your friend says, “This AI tool shows links, so I don’t need to check its sources.” Explain what a working link proves and what it doesn’t.",
+          model:"A working link proves that the page exists. It doesn’t prove that the page says what the answer says. The tool may have mixed up two pages, left out a limit or turned “people said they would” into “people did.” The page itself may also be wrong. So open the link, find the sentence behind the claim, and compare the two. That is quick, and it catches most of these mistakes.",
+          points:["Says a link shows only that the page exists", "Gives one way the answer can differ from the page", "Says to open it and find the sentence"],
+          size:"3–4 sentences"
+        }
+      ],
+      apply:{
+        intro:"You can use any text that names sources: a news article, a leaflet, a school handout or an AI answer.",
+        tasks:[
+          {
+            t:"Check two sources with four questions",
+            how:[
+              "Choose two sources that the text names: a book, a report, a study or a link.",
+              "For each one, answer the four questions. If it doesn’t exist, stop there.",
+              "Write your decision: keep, repair or cut."
+            ],
+            write:"Source 1… exists? details? says this? right one? decision… Source 2…"
+          },
+          {
+            t:"Follow one quote home",
+            how:[
+              "Choose a famous quote that you like.",
+              "Search for a few of its words in quotation marks. Look for the book, speech or letter it came from, not a page of quotes.",
+              "Write what you found, even if you found nothing."
+            ],
+            write:"The quote… first place I can find it… who said it… how sure I am…"
+          }
+        ],
+        proof:"Two sources checked with the four questions, and one quote traced as far back as you could."
+      },
+      read:[{book:"wlsf", where:"Part III, Chapter 7 “Go Upstream to Find the Source”", note:"How to move from a copy to the original."}],
+      sources:[
+        {
+          t:"Associated Press (May 2025), Fictional fiction: A newspaper’s summer book list recommends nonexistent books (at the Free Speech Center, Middle Tennessee State University)",
+          url:"https://firstamendment.mtsu.edu/post/fictional-fiction-newspapers-summer-book-list-recommends-nonexistent-books-blame-ai/"
+        },
+        {
+          t:"NPR (May 20, 2025), How an AI-generated summer reading list got published in major newspapers",
+          url:"https://www.npr.org/2025/05/20/nx-s1-5405022/fake-summer-reading-list-ai"
+        },
+        {
+          t:"Fortune (October 7, 2025), report on Deloitte’s refund to the Australian government",
+          url:"https://fortune.com/2025/10/07/deloitte-ai-australia-government-report-hallucinations-technology-290000-refund/"
+        },
+        {
+          t:"Associated Press (October 7, 2025), Deloitte to partially refund Australian government for report with apparent AI-generated errors (at CTV News)",
+          url:"https://www.ctvnews.ca/business/article/deloitte-to-partially-refund-australian-government-for-report-with-apparent-ai-generated-errors/"
+        },
+        {
+          t:"High Court of England and Wales, Divisional Court (June 6, 2025), Ayinde v London Borough of Haringey and Al-Haroun v Qatar National Bank [2025] EWHC 1383 (Admin)",
+          url:"https://www.judiciary.uk/judgments/ayinde-v-london-borough-of-haringey-and-al-haroun-v-qatar-national-bank/"
+        }
+      ]
+    },
+    {
+      id:"t5u3-l4",
+      title:"What got lost: missing context and bias",
+      minutes:60,
+      goals:[
+        "Compare a summary with its original and find what was dropped",
+        "Spot when “some people, once” has become “everyone, always”",
+        "Notice whose voice is missing from a summary",
+        "Put the important limits back in one short sentence"
+      ],
+      hook:{
+        q:"Researchers asked AI tools to summarize scientific papers. Some of the requests told the tools to stay accurate and avoid mistakes. What happened to those summaries, compared with a simple request?",
+        options:["They had more claims that were too broad", "There was no difference", "They had fewer claims that were too broad"],
+        answer:0,
+        reveal:"**More.** In that study, asking for accuracy went with about twice the odds of a claim that was too broad. The researchers don’t know why. For us, the lesson is practical: you can’t order accuracy in the request. You have to compare the summary with the original."
+      },
+      learn:[
+        {
+          h:"When “it did” becomes “it does”",
+          body:[
+            {lead:"In 2025, two researchers published a study about a small change with large effects."},
+            "Uwe Peters, at Utrecht University, and Benjamin Chin-Yee, at Western University and the University of Cambridge, collected 4,900 summaries of scientific papers. Ten AI models had written them. Then they compared each summary with the paper.",
+            "They were not looking for invented facts. They looked for claims that had grown. A paper might say that a treatment *helped* the patients in one study. The summary said that it *helps* patients. Only the end of one word changes, and a result about some people becomes a rule about everybody.",
+            "Many of the summaries did this. In one part of the study, AI summaries were compared with summaries that experts had written of the same medical papers. The odds of a claim that was too broad were almost five times as high in the AI summaries. The experts’ summaries were about as careful as the papers.",
+            "The study has limits, and we should keep them. Most of the papers were about medicine. The models were tested in 2024 and early 2025. Results differed a lot between models, and some did about as well as the original texts."
+          ]
+        },
+        {
+          h:"Five things that get lost",
+          body:[
+            "A summary has to leave things out. That is its job. The trouble starts when it drops a detail that changes what you would do. Check these five first. (Unit 5 has a full lesson on the exceptions: {{ai-summaries-exceptions}}.)",
+            {
+              table:[
+                ["Lost detail", "Original", "Summary"],
+                ["**Who**", "“adults over 60 at two clinics”", "“patients”"],
+                ["**How sure**", "“may help,” “we don’t know if”", "“helps”"],
+                ["**When and where**", "“during the three months of the trial”", "(nothing)"],
+                ["**The exception**", "“except on public holidays”", "(nothing)"],
+                ["**Who said it**", "“the company says”", "(stated as a fact)"]
+              ]
+            },
+            "This is **[[lost-nuance|lost nuance]]**: each sentence may be close to true, but the limits are gone.",
+            {
+              fig:"<svg viewBox=\"0 0 340 262\"><rect class=\"d-lup\" x=\"10\" y=\"8\" width=\"320\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\">In our trial, calls helped some</text><text x=\"170\" y=\"47\" text-anchor=\"middle\">patients over 60 at two clinics.</text><text class=\"s\" x=\"170\" y=\"78\" text-anchor=\"middle\">“in our trial” is dropped</text><rect class=\"d-gold\" x=\"30\" y=\"88\" width=\"280\" height=\"34\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"110\" text-anchor=\"middle\">Calls help some patients over 60.</text><text class=\"s\" x=\"170\" y=\"142\" text-anchor=\"middle\">“some” and “over 60” are dropped</text><rect class=\"d-gold\" x=\"60\" y=\"152\" width=\"220\" height=\"34\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"174\" text-anchor=\"middle\">Calls help patients.</text><text class=\"s\" x=\"170\" y=\"206\" text-anchor=\"middle\">a result becomes advice</text><rect class=\"d-rose\" x=\"60\" y=\"216\" width=\"220\" height=\"38\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"240\" text-anchor=\"middle\">Call every patient.</text></svg>",
+              alt:"A sentence gets shorter in four steps. First: In our trial, calls helped some patients over 60 at two clinics. Second: Calls help some patients over 60. Third: Calls help patients. Fourth: Call every patient. At each step a limit is dropped, until a result has become advice.",
+              cap:"Each step looks small. Together they turn one result into an order for everyone."
+            }
+          ]
+        },
+        {
+          h:"Example: a study for the clinic",
+          body:[
+            "Amina Yusuf is the front-desk coordinator at a small clinic. A doctor forwards a short study and asks for two lines for the staff meeting.",
+            {
+              ex:"We followed 86 adults aged 60 to 75 at two city clinics for three months. Those who received a phone call the day before missed 8% of their appointments. Those who received no call missed 15%. We do not know whether the effect lasts longer, or whether text messages would work as well.",
+              label:"The original (invented for this lesson)"
+            },
+            {
+              ex:"Phone reminders cut missed appointments by almost half. Clinics should call every patient the day before a visit. Text messages are a good low-cost alternative.",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "Amina puts the two texts next to each other and goes through the summary one sentence at a time.",
+            {
+              table:[
+                ["Summary", "What was lost"],
+                ["“cut missed appointments by almost half”", "True for this group (15% to 8%). *Who* and *when* are gone."],
+                ["“Clinics should call every patient”", "The study gives a result. It gives no advice, and it had no younger patients."],
+                ["“Text messages are a good alternative”", "The study says that nobody knows this yet."]
+              ]
+            },
+            {
+              ex:"In one three-month study of 86 patients aged 60 to 75, those who got a phone call the day before missed 8% of appointments, and the others missed 15%. The study didn’t test text messages or younger patients.",
+              label:"Amina’s two lines"
+            },
+            "Her version is a little longer. It also saves the clinic from planning text messages because of a study that never tested them."
+          ]
+        },
+        {
+          h:"Your turn 1: put the limits back",
+          body:[
+            {h:"Your turn 1"},
+            "Mateo reads about a new chain oil. Compare the test with the summary.",
+            {
+              ex:"We tested the oil on 12 bicycles ridden in dry weather for six weeks. On 9 of them, the chain showed less wear than with our old oil. The maker supplied the oil for free. We have not yet tested it in rain.",
+              label:"The original (invented for this lesson)"
+            },
+            {ex:"Tests show that this oil reduces chain wear on bicycles.", label:"Sample AI answer (written for this lesson)"},
+            "Use the five lost details. Which are missing? Then rewrite the summary in one or two sentences, so that a customer in a rainy city isn’t misled. A model is at the start of the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 1",
+          body:[
+            {
+              list:[
+                "**Who:** 12 bicycles, and it worked on 9 of them.",
+                "**When and where:** six weeks, dry weather.",
+                "**How sure:** rain was not tested.",
+                "**Who said it:** the maker gave the oil for free. That doesn’t make the test wrong, but a reader would want to know."
+              ]
+            },
+            {
+              ex:"In a six-week test on 12 bicycles in dry weather, 9 chains showed less wear with this oil. It hasn’t been tested in rain, and the maker supplied it for free.",
+              label:"A model"
+            },
+            "You don’t have to keep every detail. Ask which ones would change the reader’s decision. For a customer who rides in the rain, the last sentence of the original matters most."
+          ]
+        },
+        {
+          h:"Whose voice is missing?",
+          body:[
+            "A summary can keep every number and still be unfair. Many voices saying the same thing are easy to summarize. One voice saying something different is easy to lose.",
+            "Kwame’s library asked visitors about opening on Sundays. Forty people wrote comments. He asked an assistant for a summary.",
+            {
+              ex:"Visitors are excited about Sunday opening and praised the friendly staff. A few people mentioned practical details.",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "What were the “practical details”? He goes back to the comments.",
+            {
+              list:[
+                "Two wheelchair users wrote that the only door open on Sundays has steps.",
+                "Three people wrote that no bus runs on Sunday in their area.",
+                "One staff member asked who had agreed to work on Sundays."
+              ]
+            },
+            "Six of the forty comments, and they are the ones that need a decision. Popular opinions are pleasant to read. The rare ones often tell you what will go wrong.",
+            "AI tools also learn from text that shows some groups, languages and places more than others. So a “normal” family, name or holiday in an answer may be normal for only some of your readers. Data Literacy explains this as [[algorithmic-bias|algorithmic bias]]. In a summary, two questions help: **who is affected and not mentioned?** And **who is described, but never quoted?**",
+            {h:"Your turn 2"},
+            "Write a fairer summary of the library comments in two or three sentences. Keep the good news, and name the problems."
+          ]
+        },
+        {
+          h:"Check Your turn 2",
+          body:[
+            {
+              ex:"Most of the 40 comments welcomed Sunday opening. Two wheelchair users pointed out that the Sunday entrance has steps, and three people have no Sunday bus. One staff member asked who will work on those days.",
+              label:"A model"
+            },
+            "Compare: the first summary would have ended the discussion. This one starts it.",
+            {h:"How to compare without reading everything twice"},
+            {
+              ol:[
+                "Search the original for the small words that carry limits: *but, except, only, unless, may, some, until, not*.",
+                "For each one, ask if the limit is still in the summary.",
+                "Look at the last lines of the original. Limits are often there.",
+                "Ask who is missing."
+              ]
+            },
+            "If you can’t open the original, you can’t do this check. Then don’t pass the summary on as if you had read the text."
+          ]
+        },
+        {
+          h:"Where you’ll see this",
+          body:[
+            "News is one place to be careful. In 2025, journalists from 22 public broadcasters in 18 countries checked more than 3,000 answers about the news from four AI assistants. The European Broadcasting Union published the results, and the BBC led the work.",
+            {
+              table:[
+                ["What the journalists found", "Share of answers"],
+                ["At least one serious problem", "45%"],
+                ["Serious problems with sources", "31%"],
+                ["Major problems with accuracy", "20%"]
+              ]
+            },
+            "The four tools did not do equally well. The study asked about news only, so it doesn’t tell us how they do other jobs. You will meet the same problem in other places:",
+            {
+              list:[
+                "**Summaries of long email threads,** where one person’s “no” disappears.",
+                "**Review summaries in online shops.** “Customers love it” may hide ten broken zippers.",
+                "**Meeting summaries,** which often keep the decision and lose the condition."
+              ]
+            },
+            {h:"Common mistakes"},
+            {
+              table:[
+                ["Mistake", "Better"],
+                ["“Nothing in the summary is false, so it’s fine.”", "Ask what is missing, too."],
+                ["Telling the tool to “be accurate” and trusting the result", "Compare it with the original."],
+                ["Adding every detail back", "Keep the ones that change a decision."],
+                ["Reading only what most people said", "Read the few who disagree."]
+              ]
+            },
+            {h:"Key terms"},
+            {terms:["lost-nuance", "overgeneralization-ai", "algorithmic-bias", "hedging"]}
+          ]
+        }
+      ],
+      try:[
+        {
+          id:"t5u3-l4-x1",
+          after:1,
+          type:"match",
+          q:"Match each change with the detail that was lost.",
+          pairs:[
+            ["“students in one school” → “teenagers”", "Who", "A result about one school became a claim about an age group."],
+            ["“may reduce costs” → “reduces costs”", "How sure", "The doubt in “may” is gone."],
+            ["“free, except on Mondays” → “free”", "The exception", "Someone will come on a Monday and have to pay."],
+            ["“the seller says it is waterproof” → “it is waterproof”", "Who said it", "A seller’s claim became a fact."],
+            ["“in the summer of 2024” → (nothing)", "When and where", "Readers will think it is always true."]
+          ]
+        },
+        {
+          id:"t5u3-l4-x2",
+          after:0,
+          type:"mcq",
+          q:"A study says: “In our test, the app helped 30 nurses at one hospital finish their notes faster.” Which summary keeps the limits?",
+          options:[
+            {t:"“The app saved time for 30 nurses in a test at one hospital.”", ok:true, why:"It keeps who, where and the past tense."},
+            {t:"“The app helps nurses finish their notes faster.”", why:"The present tense and “nurses” turn one test into a general rule."},
+            {t:"“Hospitals should give this app to their nurses.”", why:"The study reported a result. It gave no advice."},
+            {t:"“The app has now been proven to save time for nurses in hospitals.”", why:"One test with 30 people at one hospital proves much less than this."}
+          ]
+        },
+        {
+          id:"t5u3-l4-x3",
+          after:2,
+          type:"spot",
+          q:"The original says: *“The pool is free for children under 6, except on Sundays. We hope to reopen the sauna in May, if the repairs are finished.”* Tap the parts of the sample AI summary that **lost a limit**.",
+          ask:"lost an important limit",
+          parts:[
+            "Pool news: ",
+            {t:"children under 6 swim for free", flag:true, why:"“Except on Sundays” is gone. A family will learn this at the ticket desk."},
+            ", and ",
+            {t:"the sauna will reopen in May", flag:true, why:"“We hope” and “if the repairs are finished” are gone. A hope became a promise."},
+            ". ",
+            {t:"The sauna is being repaired", flag:false, why:"The original says this."},
+            ", so ",
+            {t:"it is closed at the moment", flag:false, why:"“Reopen” tells us that it is closed now."},
+            "."
+          ]
+        },
+        {
+          id:"t5u3-l4-x4",
+          after:5,
+          type:"sort",
+          q:"Ingrid summarizes 50 comments from volunteers. Which details should stay in a short summary?",
+          buckets:["Keep it", "It can go"],
+          items:[
+            {t:"Four drivers say the van’s brakes feel weak.", b:0, why:"Only four people, but somebody could get hurt."},
+            {t:"Many people like the new coffee.", b:1, why:"Pleasant, but it changes no decision."},
+            {t:"One volunteer can’t enter the storage room with her wheelchair.", b:0, why:"One voice, and it shows a barrier that others don’t see."},
+            {t:"Three people wrote “great team!”", b:1, why:"Thank them. It doesn’t need space in a short summary."},
+            {t:"Most people can’t work on December 24.", b:0, why:"This changes the schedule."},
+            {t:"Someone prefers a blue logo.", b:1, why:"One small preference with no effect on the work."}
+          ]
+        },
+        {
+          id:"t5u3-l4-x5",
+          after:7,
+          type:"mcq",
+          q:"An online shop shows an AI summary of 200 reviews: “Customers love this child’s car seat.” What should a parent look for first?",
+          options:[
+            {t:"The number of reviews, since 200 is enough to be sure", why:"Two hundred reviews can include five about a broken belt."},
+            {t:"A second AI summary, to see if the two agree", why:"Both may lose the same rare reports."},
+            {
+              t:"Reviews with one or two stars, especially about safety",
+              ok:true,
+              why:"The rare bad reports matter most here. A summary of “most customers” can hide them."
+            },
+            {t:"The longest positive review, because it has the most detail", why:"It may be useful, but it won’t show what went wrong for others."}
+          ]
+        },
+        {
+          id:"t5u3-l4-x6",
+          after:1,
+          type:"explain",
+          q:"A coworker says, “I checked the summary, and every sentence in it is true.” Explain why that check isn’t enough. Use a small example of your own.",
+          model:"A summary can be true in every sentence and still mislead, because of what it leaves out. For example, a museum’s page says, “Free entry on Fridays, except in August.” A summary that says “Free entry on Fridays” isn’t a lie, but a family who comes in August will have to pay. So I also need to go back to the original, look for words such as “except,” “only” and “may,” and ask if the reader would do something different.",
+          points:["Says that true sentences can still mislead", "Gives an example with a lost limit", "Says to compare with the original"],
+          size:"3–5 sentences"
+        }
+      ],
+      apply:{
+        intro:"Any text with a summary will do: a news story and its headline, a study and a news report, or a product page and its reviews.",
+        tasks:[
+          {
+            t:"Compare a headline with its story",
+            how:[
+              "Choose a news story about a study, a new rule or a survey.",
+              "Write down the headline. Then read the story and look for the five lost details.",
+              "Rewrite the headline so that it keeps the most important limit."
+            ],
+            write:"Headline… lost: who / how sure / when and where / exception / who said it… my headline…"
+          },
+          {
+            t:"Find the missing voice",
+            how:[
+              "Read a story or a summary about a decision that affects a group of people.",
+              "Write who is quoted and who is only described.",
+              "Write one question you would ask the missing person."
+            ],
+            write:"Quoted… only described… my question…"
+          }
+        ],
+        proof:"A headline rewritten with its most important limit, and one missing voice with a question."
+      },
+      read:[
+        {
+          book:"nistgai",
+          where:"Section 2.6 “Harmful Bias and Homogenization”",
+          note:"A short official description of how AI output can favor some groups and views."
+        }
+      ],
+      sources:[
+        {
+          t:"Peters, U. and Chin-Yee, B. (2025), Generalization bias in large language model summarization of scientific research, Royal Society Open Science (authors’ version)",
+          url:"https://arxiv.org/abs/2504.00025v1"
+        },
+        {
+          t:"Utrecht University (2025), Most leading chatbots routinely exaggerate science findings",
+          url:"https://www.uu.nl/en/news/most-leading-chatbots-routinely-exaggerate-science-findings"
+        },
+        {
+          t:"European Broadcasting Union (October 22, 2025), AI’s systemic distortion of news is consistent across languages and territories",
+          url:"https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste"
+        },
+        {
+          t:"European Broadcasting Union and BBC (2025), News Integrity in AI Assistants (report)",
+          url:"https://www.ebu.ch/research/open/report/news-integrity-in-ai-assistants"
+        }
+      ]
+    },
+    {
+      id:"t5u3-l5",
+      title:"The three-minute check",
+      minutes:60,
+      goals:[
+        "Explain why careful, experienced people miss mistakes when a tool suggests an answer",
+        "Do a three-step check on a short AI draft",
+        "Decide when three minutes is enough and when it isn’t",
+        "Keep a simple record of what your checks find"
+      ],
+      hook:{
+        q:"In a study published in 2023, radiologists read breast X-rays with suggestions from what they were told was an AI system. Some suggestions were wrong. The most experienced doctors had worked for more than 15 years on average. How did they do on the X-rays with wrong suggestions?",
+        options:["They were hardly affected", "They got fewer than half of them right", "They refused to use the system"],
+        answer:1,
+        reveal:"**They got 45.5% right,** compared with 82% when the suggestion was right. Doctors with little experience fell from almost 80% to under 20%. Experience helped, but it wasn’t enough. A check has to be a habit, not a feeling."
+      },
+      learn:[
+        {
+          h:"The expert and the wrong suggestion",
+          body:[
+            {lead:"In 2023, the journal *Radiology* published an experiment with 27 radiologists, doctors who read medical images."},
+            "Each of them looked at 50 mammograms, which are X-rays of the breast. For each image they had to choose a category that says how worrying it is. Next to it they saw a suggestion. They were told that it came from an AI system.",
+            "The first ten suggestions were right, so the system looked reliable. After that, 12 of the 40 suggestions were wrong on purpose.",
+            {
+              table:[
+                ["Group", "Right answers with a good suggestion", "Right answers with a wrong suggestion"],
+                ["Little experience", "almost 80%", "under 20%"],
+                ["Most experience", "82%", "45.5%"]
+              ]
+            },
+            "These were trained doctors, doing the job they were trained for. Many still moved toward the answer on the screen. The experiment was small: only five doctors were in the most experienced group. It also wasn’t a normal working day. But similar results are common enough to have a name."
+          ]
+        },
+        {
+          h:"Automation bias",
+          body:[
+            "**[[automation-bias|Automation bias]]** is our habit of giving too much weight to a computer’s suggestion. It shows up in two ways.",
+            {list:["**We accept something wrong,** because the tool said it.", "**We miss something important,** because the tool didn’t mention it."]},
+            "In 2012, a review in a medical informatics journal put together 74 earlier studies, from health care, flying and other fields. In four of the health studies, wrong advice from a system made a wrong decision about 26% more likely than no advice. Hard tasks, a heavy workload and little time made the habit stronger. The problem is hard to see because a good tool is usually right. After a while, checking feels like a waste of time.",
+            "“Be careful” is hard to follow, because it doesn’t say what to do. A short, fixed routine is easier. It doesn’t depend on how you feel at 4:45 on a Friday."
+          ]
+        },
+        {
+          h:"The routine",
+          body:[
+            "Set a timer if you like. The time matters less than the order.",
+            {
+              fig:"<svg viewBox=\"0 0 340 358\"><defs><marker id=\"t5u3e1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"16\" y=\"6\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\">Before you read: your own answer</text><text class=\"s\" x=\"170\" y=\"47\" text-anchor=\"middle\">One line: what do I expect to see?</text><rect class=\"d-gold\" x=\"16\" y=\"78\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"101\" text-anchor=\"middle\">Minute 1: Match</text><text class=\"s\" x=\"170\" y=\"119\" text-anchor=\"middle\">Compare it with what you asked for and gave</text><rect class=\"d-gold\" x=\"16\" y=\"150\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\">Minute 2: Mark and trace</text><text class=\"s\" x=\"170\" y=\"191\" text-anchor=\"middle\">Check the three riskiest claims at the source</text><rect class=\"d-gold\" x=\"16\" y=\"222\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"245\" text-anchor=\"middle\">Minute 3: Read as the reader</text><text class=\"s\" x=\"170\" y=\"263\" text-anchor=\"middle\">What is missing? What could hurt someone?</text><rect class=\"d-sage\" x=\"16\" y=\"294\" width=\"308\" height=\"56\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"317\" text-anchor=\"middle\">Send it, fix it, or stop</text><text class=\"s\" x=\"170\" y=\"335\" text-anchor=\"middle\">Stop if you can’t check a risky claim</text><path class=\"d-ink\" d=\"M170 62 V76\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3e1)\"/><path class=\"d-ink\" d=\"M170 134 V148\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3e1)\"/><path class=\"d-ink\" d=\"M170 206 V220\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3e1)\"/><path class=\"d-ink\" d=\"M170 278 V292\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3e1)\"/></svg>",
+              alt:"Five steps from top to bottom. Before you read, write one line: what do I expect to see? Minute one, match: compare it with what you asked for and gave. Minute two, mark and trace: check the three riskiest claims at the source. Minute three, read as the reader: what is missing, and what could hurt someone? Then send it, fix it or stop. Stop if you can’t check a risky claim.",
+              cap:"The first box takes a few seconds. It gives you something to compare with the screen."
+            },
+            {
+              table:[
+                ["Step", "What you look for", "Lesson"],
+                ["Before", "Your own answer, before the tool’s answer can influence you", "This one"],
+                ["Match", "Facts and promises that you never gave", "1"],
+                ["Mark and trace", "Numbers, dates, names, sources", "2 and 3"],
+                ["Read as the reader", "Lost limits, missing people, a wrong tone", "4"]
+              ]
+            },
+            "“Riskiest” means the claims that would cost the most if they were wrong. A price is riskier than an adjective. Someone’s name is riskier than a comma."
+          ]
+        },
+        {
+          h:"Your turn 1: a city council report",
+          body:[
+            {h:"Your turn 1"},
+            "Kwame needs a short item for the library’s noticeboard about a city council report. Linden Falls and its report are invented. First, read the original once. Then use the routine on the summary. It has **four mistakes**.",
+            {
+              ex:"The Transport Committee proposes closing Mill Street to cars on Saturdays, from April 3 to September 25, 2027, as a trial. Buses, and residents with a permit, may still use the street. The trial would cost $48,000, of which a state grant would pay $30,000. In a survey of 412 residents, 58% supported the trial, 27% opposed it and 15% were not sure. Shop owners on Mill Street were divided. The council will vote on January 12, 2027.",
+              label:"The original report"
+            },
+            {
+              ex:"Good news for walkers! The council has approved the closing of Mill Street to cars on Saturdays from April 3 to September 25, 2027. Buses and residents with a permit can still use the street. The trial will cost the city $48,000. In a survey of 412 residents, 58% supported the idea, and shop owners on Mill Street are in favor too. The council meets on January 21, 2027.",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "Write down the four mistakes and the correct information. A model is at the start of the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 1",
+          body:[
+            {
+              table:[
+                ["In the summary", "In the report", "Kind of mistake"],
+                ["“has approved”", "The committee *proposes* it. The vote comes later.", "A plan became a fact"],
+                ["“will cost the city $48,000”", "A state grant would pay $30,000, so the city’s part is $18,000.", "A right number with a wrong meaning"],
+                ["“shop owners … are in favor too”", "They were divided.", "A missing voice"],
+                ["“January 21”", "January 12", "Two digits changed places"]
+              ]
+            },
+            "The street, the dates of the trial, the 58% and the permit rule are all correct. (The summary also leaves out the 27% who opposed the trial. That isn’t false, but a fair notice would include them.) That is normal. Mistakes are easier to miss when they stand between true sentences.",
+            "The first one is the most serious. A resident who reads “has approved” won’t go to the meeting on January 12. For that reader, the summary takes away a chance to speak."
+          ]
+        },
+        {
+          h:"How much checking is enough?",
+          body:[
+            "Three minutes is right for many everyday texts, but not for all of them. Ask two questions: what happens if it’s wrong, and can I undo it?",
+            {
+              table:[
+                ["The text", "Enough checking"],
+                ["Ideas for a party theme", "Read it. No check needed."],
+                ["A notice, a reply, a short summary", "The three-minute check"],
+                ["A contract, a funding report, a price list", "A full check, line by line, and a second person"],
+                ["Medicine, legal deadlines, someone’s job", "AI output isn’t the source. Go to a qualified person (Lesson 6)."]
+              ]
+            },
+            "Long texts need more time, or less text. If you have a 12-page AI report and three minutes, you can’t check it. Ask for one page, or send only the part you checked.",
+            {h:"Your turn 2"},
+            "Choose the right level for each: **(a)** ten name ideas for a football team; **(b)** an email that tells 90 families about a new pick-up time; **(c)** a table of prices that will be printed for a year.",
+            {
+              ex:"(a) Just read it: nobody is hurt by a bad idea. Someone should search the winning name before printing shirts.\n(b) The three-minute check. The time is the riskiest claim, so check it first.\n(c) A full check with a second person. A printed mistake stays for a year.",
+              label:"Check Your turn 2: a model"
+            }
+          ]
+        },
+        {
+          h:"Keep a small record",
+          body:[
+            "If you use a tool every week for the same job, write down what your checks find. This is a small **[[ai-audit|audit]]**: a regular look at the tool’s mistakes, so you can see a pattern.",
+            {
+              ex:"March 4, parents’ email: invented a refund rule\nMarch 11, parents’ email: fine\nMarch 18, schedule notice: wrong weekday\nMarch 25, schedule notice: wrong weekday\nPattern: check weekdays first. Put the full dates in the request.",
+              label:"Example: Dilnoza’s record for one month"
+            },
+            "Four lines told her where to look, and what to change in her request. A record also helps on the day when someone asks, “Can we trust this for the exam schedule?” She can answer with facts."
+          ]
+        },
+        {
+          h:"Where you’ll see this",
+          body:[
+            {
+              list:[
+                "**Maps and routes.** Drivers follow the arrow into a closed road because the screen says so.",
+                "**Spelling and grammar suggestions.** One tap accepts a change of meaning.",
+                "**“Suggested answer” buttons** in customer service software.",
+                "**Decisions about people,** such as job applications sorted by a score. Unit 6 looks at these ({{ai-decisions-about-people}}).",
+                "**Automatic flags** at work, such as a message that an invoice “looks fine.” Nobody looks at the ones without a flag."
+              ]
+            },
+            {h:"Common mistakes"},
+            {
+              table:[
+                ["Mistake", "Better"],
+                ["“I know this subject well, so I’ll notice.”", "With a wrong suggestion, even the most experienced doctors missed more than half. Use the routine."],
+                ["Reading the draft first, then deciding what you think", "Write your own line first."],
+                ["Checking everything a little", "Check the three riskiest claims properly."],
+                ["Asking a second AI tool to do the whole check", "It may point to a place to look. The source decides."]
+              ]
+            },
+            {h:"Key terms"},
+            {terms:["automation-bias", "ai-audit", "checkable-claim", "lost-nuance"]}
+          ]
+        }
+      ],
+      try:[
+        {
+          id:"t5u3-l5-x1",
+          after:1,
+          type:"sort",
+          q:"Automation bias shows up in two ways. Which one is it?",
+          buckets:["Accepted something wrong", "Missed something important"],
+          items:[
+            {t:"Tomás follows the map into a street that is closed for repairs.", b:0, why:"The screen gave a wrong route, and he accepted it."},
+            {t:"The software marks no problems in an invoice, so nobody sees that it was paid twice.", b:1, why:"No warning appeared, so nobody looked."},
+            {t:"Mei changes a correct name because the spell-checker suggests another one.", b:0, why:"She accepted a wrong suggestion."},
+            {t:"The AI summary doesn’t mention a deadline, and the team misses it.", b:1, why:"The tool left it out, and the team didn’t look further."},
+            {
+              t:"A clerk types in the category that the system suggests, although the letter says something else.",
+              b:0,
+              why:"The clerk had the right information and followed the screen."
+            }
+          ]
+        },
+        {
+          id:"t5u3-l5-x2",
+          after:2,
+          type:"order",
+          q:"Put the parts of the check in order.",
+          items:[
+            {t:"Write one line about what you expect", why:"After you read the draft, your own answer is harder to find."},
+            {t:"Compare the draft with what you asked for and gave", why:"This finds invented facts and promises quickly."},
+            {t:"Trace the three riskiest claims to their source", why:"Now you know which claims matter most."},
+            {t:"Read it once as the person who will receive it", why:"This shows what is missing or unkind."},
+            {t:"Send it, fix it or stop", why:"You decide with evidence, not with a feeling."}
+          ]
+        },
+        {
+          id:"t5u3-l5-x3",
+          after:2,
+          type:"spot",
+          q:"The facts: *“The swimming pool closes for cleaning from Monday, March 15, to Friday, March 19. The gym stays open. Members with a yearly card get one extra week.”* Tap the **mistakes** in the sample AI notice.",
+          ask:"is a mistake",
+          parts:[
+            {t:"The pool will be closed from March 15 to March 19", flag:false, why:"The dates match."},
+            " ",
+            {t:"for cleaning", flag:false, why:"The reason matches."},
+            ". ",
+            {t:"The gym will also be closed", flag:true, why:"The facts say that the gym stays open."},
+            ". ",
+            {t:"All members will receive one extra week", flag:true, why:"Only members with a yearly card get it. A limit was lost."},
+            ". ",
+            {t:"The pool opens again on Friday, March 19", flag:true, why:"The pool is still closed on Friday. The facts don’t say which day it opens."},
+            "."
+          ]
+        },
+        {
+          id:"t5u3-l5-x4",
+          after:2,
+          type:"mcq",
+          q:"Bohdan has three minutes to check an AI reply to a customer. Which three claims should he trace first?",
+          options:[
+            {t:"The price, the delivery date and the return rule", ok:true, why:"If any of these is wrong, the customer loses money or time."},
+            {t:"The greeting, the closing line and the length of the email", why:"These affect the tone. None of them can cost the customer money."},
+            {t:"The first three sentences, whatever they contain", why:"Position in the text doesn’t show how risky a claim is."},
+            {t:"The three claims that sound least likely to be true", why:"Wrong claims often sound likely. Choose by what a mistake would cost."}
+          ]
+        },
+        {
+          id:"t5u3-l5-x5",
+          after:5,
+          type:"mcq",
+          q:"Hana’s manager sends a 15-page AI report and says, “Please check it before the meeting in five minutes.” What is the most useful answer?",
+          options:[
+            {t:"“Done, it looks good,” after reading the headings quickly", why:"People will rely on a check that didn’t happen."},
+            {t:"“I’ll ask another AI tool to check all of it for us”", why:"That may find some problems, but it isn’t a check against the sources."},
+            {
+              t:"“I can check the three figures on page 1. I can’t confirm the rest by then.”",
+              ok:true,
+              why:"It says exactly what was checked, and nobody will think that the whole report was."
+            },
+            {
+              t:"“No, because a report from an AI tool can never be used in a serious meeting”",
+              why:"It can, after a real check, or with a clear note about what is unconfirmed."
+            }
+          ]
+        },
+        {
+          id:"t5u3-l5-x6",
+          after:2,
+          type:"explain",
+          q:"Why does the routine start with writing down **your own** answer, before you read the tool’s draft? Use the radiologists in your answer.",
+          model:"After you see a suggestion, it pulls you toward it. The radiologists had the skill to read the X-rays, but with a wrong suggestion on the screen, even the most experienced ones got more than half of them wrong. If I write one line first, such as “the vote is on January 12, not decided yet,” I have something to compare with. When the draft says something else, I notice the difference and check it, and I don’t just agree with the screen.",
+          points:["Says a suggestion influences what we think", "Uses the result of the study", "Says that your own line gives you something to compare"],
+          size:"3–5 sentences"
+        }
+      ],
+      apply:{
+        intro:"Make the routine yours. A small card near your screen is enough.",
+        tasks:[
+          {
+            t:"Write your own check card",
+            how:[
+              "Choose one kind of text that you write or receive often.",
+              "Write the three riskiest claims for that kind of text, and where you would check each one.",
+              "Add one line for the reader: who could be hurt by a mistake?"
+            ],
+            write:"My text… risky claim 1 and where I check it… claim 2… claim 3… the reader…"
+          },
+          {
+            t:"Test it once",
+            how:[
+              "Use your card on any short text with facts in it: a notice, an email or a news item.",
+              "Write your own line first.",
+              "Record what you found, even if it was nothing."
+            ],
+            write:"What I expected… what I found… what I would change on my card…"
+          }
+        ],
+        proof:"A check card with three risky claims and their sources, and one test of it."
+      },
+      read:[
+        {book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"It describes automation bias as one of the risks of generative AI."},
+        {
+          book:"wlsf",
+          where:"Part I, Chapter 3 “Building a Fact-Checking Habit by Checking Your Emotions”",
+          note:"On why a habit works better than good intentions."
+        }
+      ],
+      sources:[
+        {
+          t:"Radiological Society of North America (May 2, 2023), press release on Dratsch, T. and others, Automation Bias in Mammography, Radiology",
+          url:"https://www.rsna.org/media/press/i/2432"
+        },
+        {
+          t:"Dratsch, T. and others (2023), Automation Bias in Mammography: The Impact of Artificial Intelligence BI-RADS Suggestions on Reader Performance, Radiology (record at Vrije Universiteit Amsterdam)",
+          url:"https://research.vu.nl/en/publications/automation-bias-in-mammography-the-impact-of-artificial-intellige/"
+        },
+        {
+          t:"Goddard, K., Roudsari, A. and Wyatt, J. C. (2012), Automation bias: a systematic review of frequency, effect mediators, and mitigators, Journal of the American Medical Informatics Association 19(1): 121–127",
+          url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3240751"
+        }
+      ]
+    },
+    {
+      id:"t5u3-l6",
+      title:"When a small mistake is a big problem: health, law and money",
+      minutes:60,
+      goals:[
+        "Recognize a high-stakes question by three signs",
+        "Use an AI tool to prepare for an expert, not to replace one",
+        "Explain why a good answer in general can be wrong for you",
+        "Find the right person or official page for a serious question"
+      ],
+      hook:{
+        q:"In a study published in 2026, people in the UK read short stories about someone who feels ill. They had to say what might be wrong. Some could use an AI chatbot, and others used anything they liked, such as a web search. On its own, the chatbot software named a right condition in about 95% of cases. How did the people using it do?",
+        options:["About as well as the software alone", "Better than the software alone", "Much worse: about one in three"],
+        answer:2,
+        reveal:"**About one in three,** at best. The people without the chatbot did better at this. The software had the medical facts. Much of the problem was in the conversation: people left out details, and the answers mixed good and bad ideas. A tool that does well in a test may still not help *you* with *your* question."
+      },
+      learn:[
+        {
+          h:"The man who replaced his salt",
+          body:[
+            {lead:"In August 2025, a medical journal described a 60-year-old man who came to a hospital and said that his neighbor was poisoning him."},
+            "He had read that table salt is bad for your health. Table salt is sodium chloride. He wanted to remove the chloride from his diet, so he asked ChatGPT what could replace it. He told the doctors that bromide was one of the answers. He bought sodium bromide online and ate it in place of salt for about three months.",
+            "Bromide is not a food. It built up in his body. He was very thirsty, but he was afraid of the water that the hospital gave him. Then he began to hallucinate: to see or hear things that weren’t there. The doctors found the cause and treated him. After about three weeks in the hospital, he was well enough to go home.",
+            "The doctors were careful about what they didn’t know. They never saw his chat, so they couldn’t say exactly what he had asked, or what the tool had answered. When they asked an older version of the same tool a similar question, bromide was in the answer. The tool said that it depended on the context. It gave no clear health warning, and it didn’t ask *why* he wanted to know. A doctor would probably have asked. The company told reporters that its services don’t replace professional advice.",
+            "For some cleaning jobs, bromide can probably replace chloride. So the answer had a true part. It answered a question about chemistry, and he had a question about dinner."
+          ]
+        },
+        {
+          h:"Three signs of a high-stakes question",
+          body:[
+            "This is **[[high-stakes-use|high-stakes use]]**: using AI where a small mistake can do serious harm. Health, law and money are the usual areas. The topic alone doesn’t decide it, though. “What is a mortgage?” is a safe question. Look for these three signs.",
+            {
+              table:[
+                ["Sign", "Ask yourself", "Example"],
+                ["**It’s hard to undo**", "Can I go back if it’s wrong?", "Taking a tablet, signing a contract, missing a deadline"],
+                [
+                  "**It depends on details about you**",
+                  "Would the answer change for another person or country?",
+                  "Your other medicines, your visa, your local tax rules"
+                ],
+                ["**You can’t check it yourself**", "Would I notice a mistake?", "A dose, a legal term, a clause in a foreign language"]
+              ]
+            },
+            "One sign means: be careful, and check on an official page. Two or three mean: the tool may help you prepare, but the answer has to come from somewhere else.",
+            {
+              fig:"<svg viewBox=\"0 0 340 243\"><defs><marker id=\"t5u3f1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"6\" y=\"6\" width=\"150\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"81\" y=\"29\" text-anchor=\"middle\">Is it urgent, or is</text><text class=\"s\" x=\"81\" y=\"46\" text-anchor=\"middle\">someone in danger?</text><path class=\"d-ink\" d=\"M156 33 H192\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3f1)\"/><text class=\"s\" x=\"173\" y=\"27\" text-anchor=\"middle\">yes</text><rect class=\"d-rose\" x=\"194\" y=\"6\" width=\"140\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"264\" y=\"29\" text-anchor=\"middle\">Call your local</text><text class=\"s\" x=\"264\" y=\"46\" text-anchor=\"middle\">emergency number</text><path class=\"d-ink\" d=\"M81 60 V84\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3f1)\"/><text class=\"s\" x=\"98\" y=\"77\" text-anchor=\"middle\">no</text><rect class=\"d-gold\" x=\"6\" y=\"86\" width=\"150\" height=\"71\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"81\" y=\"109\" text-anchor=\"middle\">Does it have two or</text><text class=\"s\" x=\"81\" y=\"126\" text-anchor=\"middle\">three of the signs</text><text class=\"s\" x=\"81\" y=\"143\" text-anchor=\"middle\">in the table above?</text><path class=\"d-ink\" d=\"M156 121.5 H192\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3f1)\"/><text class=\"s\" x=\"173\" y=\"115.5\" text-anchor=\"middle\">yes</text><rect class=\"d-lup\" x=\"194\" y=\"86\" width=\"140\" height=\"71\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"264\" y=\"109\" text-anchor=\"middle\">Ask a qualified</text><text class=\"s\" x=\"264\" y=\"126\" text-anchor=\"middle\">person. AI can help</text><text class=\"s\" x=\"264\" y=\"143\" text-anchor=\"middle\">with the questions.</text><path class=\"d-ink\" d=\"M81 157 V181\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t5u3f1)\"/><text class=\"s\" x=\"98\" y=\"174\" text-anchor=\"middle\">no</text><rect class=\"d-sage\" x=\"6\" y=\"183\" width=\"328\" height=\"54\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"206\" text-anchor=\"middle\">Use AI to learn the words,</text><text class=\"s\" x=\"170\" y=\"223\" text-anchor=\"middle\">then check on an official page</text></svg>",
+              alt:"Two questions. First, is it urgent, or is someone in danger? If yes, call your local emergency number. If no, does it have two or three of the signs in the table above? If yes, ask a qualified person; AI can help you write the questions. If no, use AI to learn the words, then check on an official page.",
+              cap:"The first question comes before everything else. In an emergency, don’t type. Call."
+            }
+          ]
+        },
+        {
+          h:"Why a good answer can be wrong for you",
+          body:[
+            "Return to the study in the opening question. Researchers led by a team at the University of Oxford gave 1,298 adults in the UK short stories about symptoms. The results appeared in *Nature Medicine* in February 2026.",
+            {
+              table:[
+                ["Who answered", "Named a condition that fits"],
+                ["The AI models alone, given the whole story", "94.9% of cases"],
+                ["People using those models", "fewer than 34.5%"],
+                ["People using their usual sources", "better than the people using the models"]
+              ]
+            },
+            "When people had to choose what to *do*, such as resting at home or calling an ambulance, the chatbot groups did about as well as the others. The tools didn’t help.",
+            "Why the gap? People often described only part of the problem. They didn’t know which detail was important, and the answers often mixed right and wrong ideas. In one pair of chats, two people described the same dangerous headache. Only one of them said that it had started suddenly. That person was told to get emergency care. The other was told to lie down in a dark room.",
+            "The study has limits. The stories were invented, nobody was really ill, and the models were from 2024. But the main point is about conversations, not software versions: **an expert knows what to ask you.**"
+          ]
+        },
+        {
+          h:"What AI can do here",
+          body:[
+            "You don’t have to stay away from AI when something is serious. Use it before and after the expert.",
+            {
+              table:[
+                ["Area", "Useful", "Leave to a person or an official page"],
+                ["**Health**", "Explain a word such as *anemia*. List questions for a visit.", "Doses, stopping a medicine, “is this serious?”"],
+                ["**Law**", "Explain *deposit* or *notice period*. Make a timeline of events.", "Deadlines, signing, what to say in court"],
+                ["**Money**", "Explain *fixed rate*. List the costs to ask about.", "Tax rules for your case, loans, investments"]
+              ]
+            },
+            {h:"Example: the clinic’s leaflet"},
+            "Amina’s clinic wants a simple leaflet for patients who are going to have a small operation. She asks an assistant for a first draft. She doesn’t include any patient’s details.",
+            {
+              ex:"Before your procedure: Do not eat for 6 hours. You may drink water. Stop taking blood-thinning tablets two days before. Bring a list of your medicines. Ask someone to take you home.",
+              label:"Sample AI answer (written for this lesson)"
+            },
+            "Four of the lines sound sensible. One of them could seriously hurt someone. Blood-thinning tablets help to prevent strokes, and only the patient’s own doctor or nurse can say if and when to stop them. Even the sensible lines are not Amina’s to approve: the right number of hours depends on the operation.",
+            {
+              ex:"**Do not stop any of your medicines unless your doctor or nurse tells you to.** If you take blood-thinning tablets, call us at least one week before.",
+              label:"What the clinic’s nurse wrote"
+            },
+            "Amina keeps the friendly layout from the draft. The nurse writes the medical lines and signs the final version. The tool saved time on the easy part, and a qualified person did the serious part."
+          ]
+        },
+        {
+          h:"Your turn 1: turn an answer into questions",
+          body:[
+            {h:"Your turn 1"},
+            "Mateo wants to borrow money for a bigger workshop. He is about to type: *“Should I take this loan of $20,000 at 7% for five years?”* The tool doesn’t know his income, his country’s rules or the text of the contract.",
+            "Write a better request, one that helps him prepare for a meeting with the bank. Then write three questions that he should take with him. A model is at the start of the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 1",
+          body:[
+            {
+              ex:"I am going to meet a bank about a small business loan. In simple words, explain *fixed rate*, *early repayment fee* and *total cost of credit*. Then list the questions a small-business owner should ask before signing. Do not tell me which loan to choose.",
+              label:"A model request"
+            },
+            {
+              list:[
+                "What is the total amount I will have paid at the end, with all the fees?",
+                "What happens if I pay late, or if I want to pay it back early?",
+                "Can the rate change? If it can, when and by how much?"
+              ]
+            },
+            "The request asks for words and questions, which he can check with the bank. The decision stays with him, and with someone who can read the real contract. In many places, a small-business center or a consumer advice office will also look at a contract with you, often for free."
+          ]
+        },
+        {
+          h:"Your turn 2: where should it go?",
+          body:[
+            {h:"Your turn 2"},
+            "For each question, choose: **(A)** AI is fine, then a quick check; **(B)** an official page or a qualified person; **(C)** call for help now.",
+            {
+              ol:[
+                "What does “tenant” mean in my rental contract?",
+                "My daughter swallowed some cleaning liquid. What do I do?",
+                "How many days do I have to appeal this parking fine?",
+                "Can I take this cold medicine with my blood pressure tablets?",
+                "What documents do people usually bring to a first meeting with an accountant?"
+              ]
+            },
+            "Decide before you look at the answers in the next part."
+          ]
+        },
+        {
+          h:"Check Your turn 2",
+          body:[
+            {
+              table:[
+                ["Question", "Choice", "Why"],
+                ["1. *Tenant*", "A", "A common word. A dictionary will confirm it."],
+                ["2. Cleaning liquid", "C", "Call your local emergency number or poison center now."],
+                ["3. Parking fine", "B", "A missed deadline can’t be undone, and it depends on the place. The date is usually on the letter."],
+                ["4. Two medicines", "B", "A pharmacist can answer it, and usually without an appointment."],
+                ["5. Accountant", "A", "A list to prepare with. The accountant’s office can add to it."]
+              ]
+            },
+            {h:"Where you’ll see this"},
+            {
+              list:[
+                "**Search results** for symptoms, with an AI summary at the top. Look for the health service’s own page.",
+                "**Bank and insurance apps** with a chat window. Ask for important answers in writing from a person.",
+                "**Immigration and tax questions** in online groups, where people paste AI answers about another country’s rules.",
+                "**Family chats.** You may be the one who says, “Let’s call the pharmacist.”"
+              ]
+            }
+          ]
+        },
+        {
+          h:"Common mistakes",
+          body:[
+            {
+              table:[
+                ["Mistake", "Better"],
+                ["“It passed a medical exam, so it can advise me.”", "An exam gives all the details. You may not know which ones matter."],
+                ["Asking “Is this safe?”", "Ask a pharmacist, and bring the packet."],
+                ["Not mentioning your country", "Laws and medicine names differ. Use your own country’s official page."],
+                ["Hiding from your doctor that you asked an AI tool", "Say it. In the salt case, it helped to explain the illness."]
+              ]
+            },
+            "None of this means that experts are always right, or easy to reach. If you wait weeks for an appointment, good questions make a short visit more useful. That is something a tool can help you write today.",
+            {h:"Key terms"},
+            {terms:["high-stakes-use", "automation-bias", "ai-accountability"]}
+          ]
+        }
+      ],
+      try:[
+        {
+          id:"t5u3-l6-x1",
+          after:1,
+          type:"sort",
+          q:"Which questions are **high-stakes**?",
+          buckets:["High-stakes", "Ordinary"],
+          items:[
+            {t:"“How much of this medicine can I give a two-year-old?”", b:0, why:"Hard to undo, it depends on the child, and most of us can’t check it."},
+            {t:"“What does *interest* mean?”", b:1, why:"A general word that you can check in a dictionary."},
+            {t:"“Can I sign this contract without telling my landlord?”", b:0, why:"It depends on the contract and the law where you are."},
+            {t:"“What are some easy dinners without salt?”", b:1, why:"Ordinary cooking ideas. If a doctor has given you a diet, follow that."},
+            {t:"“Do I have to pay tax on money from my sister abroad?”", b:0, why:"Tax rules depend on your country and your case."},
+            {t:"“How do I politely ask the bank for a meeting?”", b:1, why:"This is about wording. You can judge the result yourself."}
+          ]
+        },
+        {
+          id:"t5u3-l6-x2",
+          after:0,
+          type:"mcq",
+          q:"In the bromide case, which part of the answer was **missing**, according to the doctors’ own test?",
+          options:[
+            {t:"A question about why he wanted to replace chloride", ok:true, why:"The reason changes everything: cleaning and eating need different answers."},
+            {t:"A true fact about chemistry and cleaning products", why:"That part was there. It answered another question."},
+            {t:"A long list of other chemicals that he could buy online", why:"More names without the context would not have made him safer."},
+            {t:"A sentence that the answer depended on the context", why:"The tool did say that. It was too general to help."}
+          ]
+        },
+        {
+          id:"t5u3-l6-x3",
+          after:2,
+          type:"mcq",
+          q:"In the *Nature Medicine* study, the software alone did very well, and people using it didn’t. What is the best explanation?",
+          options:[
+            {t:"The people were too old to use a chatbot on a computer", why:"They were adults of many ages, chosen to be similar to the UK population."},
+            {t:"The tools gave worse answers on purpose to normal users", why:"Software has no such purpose. The information it received was different."},
+            {
+              t:"People left out details that the software alone had been given",
+              ok:true,
+              why:"The software alone had the complete story. Real conversations didn’t."
+            },
+            {t:"The people didn’t read the answers that the chatbots gave", why:"Nothing in the lesson says this. The answers themselves mixed right and wrong ideas."}
+          ]
+        },
+        {
+          id:"t5u3-l6-x4",
+          after:3,
+          type:"spot",
+          q:"Dilnoza asks for help with a letter for staff about a new health insurance plan. Tap the lines that **must come from a qualified person or the official document**.",
+          ask:"needs an expert or the official document",
+          parts:[
+            "Dear all, ",
+            {t:"we have a new health insurance plan from May 1", flag:false, why:"Dilnoza knows this date from the school’s own contract."},
+            ". ",
+            {t:"You can stop paying for your private insurance now", flag:true, why:"Somebody could lose their cover. It depends on each person’s plan."},
+            ". ",
+            {t:"The new plan covers all existing illnesses", flag:true, why:"This has to come from the insurance document, word for word."},
+            ". ",
+            {t:"Please bring your questions to the meeting on April 16", flag:false, why:"An ordinary invitation. She can check the date herself."},
+            ". ",
+            {t:"You won’t have to pay tax on this benefit", flag:true, why:"Tax rules depend on the country and the person."},
+            "."
+          ]
+        },
+        {
+          id:"t5u3-l6-x5",
+          after:4,
+          type:"mcq",
+          q:"Carlos has a doctor’s appointment next week. Which request to an AI tool is the best preparation?",
+          options:[
+            {t:"“Which blood pressure medicine is best for a man of 58?”", why:"The answer depends on his health and his other medicines."},
+            {
+              t:"“Tell me if my doctor’s advice about my blood pressure is wrong.”",
+              why:"The tool hasn’t examined him. He can ask the doctor to explain, or see a second doctor."
+            },
+            {t:"“How can I lower my blood pressure without seeing a doctor?”", why:"This replaces the visit instead of preparing for it."},
+            {
+              t:"“List questions people often ask before starting a new blood pressure medicine.”",
+              ok:true,
+              why:"It gives him questions. The doctor gives the answers."
+            }
+          ]
+        },
+        {
+          id:"t5u3-l6-x6",
+          after:2,
+          type:"explain",
+          q:"A friend says, “This chatbot passed a medical exam, so I’ll ask it about my chest pain.” What would you say? Explain it in a friendly way.",
+          model:"First, chest pain can be an emergency, so call for help now, and we can talk about chatbots later. An exam question gives all the important details. In real life, you have to choose what to say, and you may leave out the thing that matters. In one large study, people with a chatbot found the right problem only about a third of the time. A doctor or nurse knows what to ask you, and can examine you.",
+          points:["Puts getting help first", "Says an exam gives all the details, and real life doesn’t", "Says that an expert asks the right questions"],
+          size:"3–5 sentences"
+        }
+      ],
+      apply:{
+        intro:"Use an invented person for these tasks. Don’t write about your own health, legal or money problems here.",
+        tasks:[
+          {
+            t:"Prepare for an expert",
+            how:[
+              "Imagine a friend who has to see a doctor, a lawyer or a bank next week. Invent the details.",
+              "Write a request to an AI tool that asks for words and questions, not for a decision.",
+              "Write three questions for the expert yourself, without a tool."
+            ],
+            write:"The person and the visit… the request… question 1… question 2… question 3…"
+          },
+          {
+            t:"Make a short list of real contacts",
+            how:[
+              "Find the official health information page, the consumer or legal advice service, and the tax office page for the place where you live.",
+              "Write their names and addresses on paper or in your phone, with the emergency number and the poison center.",
+              "Tell one other person in your home where the list is."
+            ],
+            write:"Emergency number… health page… advice service… tax office…"
+          }
+        ],
+        proof:"One request that asks for questions and not for a decision, and a list of official contacts for the place where you live."
+      },
+      read:[{book:"nistgai", where:"Section 2.2 “Confabulation”", note:"On confident false answers, with health as one of the examples."}],
+      sources:[
+        {
+          t:"Bean, A. M. and others (2026), Reliability of LLMs as medical assistants for the general public: a randomized preregistered study, Nature Medicine 32(2): 609–615 (with a publisher correction of April 17, 2026)",
+          url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC12920132/"
+        },
+        {
+          t:"Eichenberger, A., Thielke, S. and Van Buskirk, A. (2025), A Case of Bromism Influenced by Use of Artificial Intelligence, Annals of Internal Medicine: Clinical Cases 4(8)",
+          url:"https://doi.org/10.7326/aimcc.2024.1260"
+        },
+        {
+          t:"Live Science (August 2025), report on the bromism case in Annals of Internal Medicine: Clinical Cases",
+          url:"https://www.livescience.com/health/food-diet/man-sought-diet-advice-from-chatgpt-and-ended-up-with-bromide-intoxication"
+        },
+        {t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024), section 2.2", url:"https://doi.org/10.6028/NIST.AI.600-1"}
+      ]
+    }
+  ],
+  bank:[
+    {
+      id:"t5u3-q01",
+      lesson:"t5u3-l1",
+      level:1,
+      q:"What does **accountability** mean in this lesson?",
+      options:[
+        {t:"A tool keeps a record of everything that it has written", why:"That is a log. It may help, but it doesn’t answer to anyone."},
+        {t:"A named person or organization answers for the result", ok:true, why:"This is true whichever tool helped to make it."},
+        {t:"A manager counts how often the staff use AI tools at work", why:"Counting use says nothing about who answers for a mistake."},
+        {t:"The maker of a tool pays for every mistake made with it", why:"Makers may have duties, but the sender still answers to the reader."}
+      ]
+    },
+    {
+      id:"t5u3-q02",
+      lesson:"t5u3-l1",
+      level:1,
+      q:"In the 2024 Air Canada case, why did the tribunal say the airline was responsible?",
+      options:[
+        {t:"The customer had paid extra for help from the chatbot", why:"The chatbot was an ordinary part of the site. Payment for it played no part."},
+        {t:"Canadian law did not allow companies to use chatbots", why:"The decision didn’t ban chatbots. It was about the care taken with this one."},
+        {
+          t:"The chatbot was part of the airline’s own website",
+          ok:true,
+          why:"A company answers for all the information on its site, wherever the words come from."
+        },
+        {t:"The airline had never written down its real policy", why:"It had a page with the real policy. The chatbot said something else."}
+      ]
+    },
+    {
+      id:"t5u3-q03",
+      lesson:"t5u3-l1",
+      level:2,
+      q:"Yusuf’s AI draft says, “We deliver to all areas.” Yusuf never told the tool where he delivers. What should he do first?",
+      options:[
+        {
+          t:"Compare the line with the areas he really delivers to",
+          ok:true,
+          why:"He knows the facts, and the tool doesn’t. The line may be a promise he can’t keep."
+        },
+        {t:"Keep the line, since most shops say something like this", why:"That is why the tool produced it. It says nothing about his shop."},
+        {t:"Ask the same tool whether the line is correct", why:"The tool has no information about his delivery areas."},
+        {t:"Send it, and correct it if a customer complains", why:"By then a customer has already relied on it."}
+      ]
+    },
+    {
+      id:"t5u3-q04",
+      lesson:"t5u3-l1",
+      level:2,
+      q:"Three people work on a newsletter: one drafts with AI, one designs it and one sends it. A wrong date goes out. What would most likely have prevented this?",
+      options:[
+        {t:"A line at the bottom that says “may contain errors”", why:"This warns readers, but it doesn’t find the wrong date."},
+        {t:"One named person whose job is to check the facts", ok:true, why:"When everyone thinks someone else checked, nobody has."},
+        {t:"A rule that the designer also uses an AI tool", why:"More tools don’t give anyone the job of checking."},
+        {t:"A longer and more polite request to the AI tool", why:"Politeness and length don’t show whether a date is right."}
+      ]
+    },
+    {
+      id:"t5u3-q05",
+      lesson:"t5u3-l1",
+      level:3,
+      q:"A hotel’s chatbot offers a guest free breakfast. The hotel’s breakfast costs $12. The guest has a screenshot. The hotel wants to be fair and keep trust. Which reply is best?",
+      options:[
+        {
+          t:"“Our chatbot is only a guide. The correct price is on the hotel’s breakfast page.”",
+          why:"This is close to the airline’s argument. The guest was right to trust the hotel’s site."
+        },
+        {
+          t:"“The company that makes the chatbot has been told, and it will contact you soon.”",
+          why:"The guest booked with the hotel. This sends them to a stranger."
+        },
+        {t:"“We can’t find this offer, so breakfast will be $12 as usual.”", why:"The guest has a screenshot. This denies the mistake."},
+        {
+          t:"“That was our mistake. Your breakfast is free, and we’ve corrected the chatbot.”",
+          ok:true,
+          why:"It owns the mistake, helps this guest and stops the next case."
+        }
+      ]
+    },
+    {
+      id:"t5u3-q06",
+      lesson:"t5u3-l1",
+      level:3,
+      q:"Leila’s team adds this line to every email: “Written with AI. Please check all details yourself.” What is the main problem?",
+      options:[
+        {t:"It asks the reader to do a check that is the sender’s job", ok:true, why:"Readers often can’t check: they don’t have the sender’s records."},
+        {t:"It tells readers about AI, which a team should always keep private", why:"Saying that AI helped can be right. Unit 4 looks at when to do it."},
+        {t:"It is too short to protect the team against every complaint", why:"Length isn’t the issue. The facts are still unchecked."},
+        {t:"It makes the emails sound less friendly than they did before", why:"Tone matters less than sending facts that nobody checked."}
+      ]
+    },
+    {
+      id:"t5u3-q07",
+      lesson:"t5u3-l2",
+      level:1,
+      q:"Which phrase from a draft needs a check?",
+      options:[
+        {t:"“we look forward to meeting you”", why:"A polite phrase isn’t right or wrong."},
+        {t:"“a relaxed and pleasant evening”", why:"This is a description, not a fact with a record."},
+        {t:"“thank you for your kind message”", why:"There is nothing here to check."},
+        {t:"“the largest market in the region”", ok:true, why:"A superlative is a claim about every market in the region."}
+      ]
+    },
+    {
+      id:"t5u3-q08",
+      lesson:"t5u3-l2",
+      level:1,
+      q:"Five websites give the same figure, and none of them says who counted it. What does this show?",
+      options:[
+        {t:"The figure has been checked five times", why:"None of them says that it checked anything."},
+        {t:"They may all have copied one page", ok:true, why:"Agreement between copies is still only one source."},
+        {t:"The figure is an average of five studies", why:"No study is named."},
+        {t:"The figure is probably too low to be true", why:"Nothing here tells you whether it is low or high."}
+      ]
+    },
+    {
+      id:"t5u3-q09",
+      lesson:"t5u3-l2",
+      level:2,
+      q:"A café sold 50 lunches a day last year and 60 this year. An AI draft says sales rose by 10%. What is right?",
+      options:[
+        {t:"They rose by 10%", why:"10 is the number of extra lunches, not the percentage."},
+        {t:"They rose by 17%", why:"That divides by the new number: 10 ÷ 60."},
+        {t:"They rose by 20%", ok:true, why:"60 − 50 = 10, and 10 ÷ 50 = 20%."},
+        {t:"They rose by 83%", why:"That is 50 ÷ 60, last year’s share of this year’s sales."}
+      ]
+    },
+    {
+      id:"t5u3-q10",
+      lesson:"t5u3-l2",
+      level:2,
+      q:"An AI draft invites people to a talk on “Monday, May 14, 2027.” The calendar shows that May 14 is a Friday. What should Hana do?",
+      options:[
+        {t:"Ask the organizer which one is right", ok:true, why:"Either the weekday or the date is wrong. Only the organizer knows which."},
+        {t:"Change Monday to Friday, because dates are more exact", why:"The date may be the mistake. This could send people on the wrong day."},
+        {t:"Delete the weekday, so nothing disagrees", why:"The conflict disappears, but the date may still be wrong."},
+        {t:"Keep both, so readers can choose the day", why:"Some readers will come on the wrong day."}
+      ]
+    },
+    {
+      id:"t5u3-q11",
+      lesson:"t5u3-l2",
+      level:3,
+      q:"A clinic’s record shows 900 visits in May. An AI draft for the yearly report says, “We treated 900 patients in May.” The sum is correct. What is the best change?",
+      options:[
+        {t:"Write “about 900 patients,” because the exact figure may be wrong", why:"The number was fine. The word “patients” is the problem."},
+        {
+          t:"Write “900 visits,” or find out how many different patients came",
+          ok:true,
+          why:"One patient can visit several times. The word has to match what was counted."
+        },
+        {t:"Leave it, because every visit was made by a patient", why:"Then a patient who came four times is counted as four people."},
+        {t:"Write “nearly 1,000 patients,” which is easier to remember", why:"This keeps the wrong word and makes the number less exact."}
+      ]
+    },
+    {
+      id:"t5u3-q12",
+      lesson:"t5u3-l2",
+      level:3,
+      q:"Tarek asks an AI tool with web search how many people in his country own a bicycle. It gives a figure and a link. The linked page is a bicycle shop’s blog that names no source. Which conclusion is fair?",
+      options:[
+        {t:"The figure is reliable, because the tool gave a real and working link", why:"The Gouda number was on real websites too."},
+        {t:"The figure is invented, because blogs can’t be trusted", why:"The blog may have copied a good survey. He doesn’t know yet."},
+        {t:"The figure is fine for work, but not for a school report", why:"A false number causes trouble in both places."},
+        {
+          t:"The figure is unproven, so he should look for who counted it",
+          ok:true,
+          why:"A link shows where the tool found the number. It doesn’t show that the number is right."
+        }
+      ]
+    },
+    {
+      id:"t5u3-q13",
+      lesson:"t5u3-l3",
+      level:1,
+      q:"In the 2025 summer reading list, what made the invented books hard to notice?",
+      options:[
+        {t:"They were hidden on the last page", why:"The list was printed openly in a special section."},
+        {t:"They had no descriptions or titles", why:"The titles were there, and they sounded believable."},
+        {t:"They were written in another language", why:"The list was in English, like the newspapers."},
+        {t:"They had the names of real authors", ok:true, why:"A familiar name makes people less likely to search for the title."}
+      ]
+    },
+    {
+      id:"t5u3-q14",
+      lesson:"t5u3-l3",
+      level:1,
+      q:"What is the fastest way to test whether a book exists?",
+      options:[
+        {t:"Search for its author’s name in a web browser", why:"The author may be real while the title is not."},
+        {t:"Search for its exact title in a library catalog", ok:true, why:"A catalog lists real books, so an invented title gives no result."},
+        {t:"Ask the AI tool how sure it is about the title", why:"It produces another likely answer. It doesn’t look at a shelf."},
+        {t:"Read the description, and decide if it sounds like a real book", why:"Invented descriptions sound real. That is the problem."}
+      ]
+    },
+    {
+      id:"t5u3-q15",
+      lesson:"t5u3-l3",
+      level:2,
+      q:"An AI answer links to a health ministry page. The link works, and the page is about vaccines. What should Fatima check next?",
+      options:[
+        {t:"Whether the page has a modern and clear design", why:"Design says nothing about the claim."},
+        {t:"Whether the AI tool gives the same link again", why:"The same link twice is still an unread page."},
+        {t:"Whether the page says what the answer claims", ok:true, why:"The page exists. Question 3 is still open."},
+        {t:"Whether other people have shared the same page", why:"Sharing doesn’t show what the page says."}
+      ]
+    },
+    {
+      id:"t5u3-q16",
+      lesson:"t5u3-l3",
+      level:2,
+      q:"A draft has the quote “Water is the first medicine,” with the name of a famous doctor. Omar finds it only on pages of quotes. What should he do?",
+      options:[
+        {t:"Leave it out, or say that he couldn’t confirm who said it", ok:true, why:"Pages of quotes copy each other. None of them shows the original."},
+        {t:"Keep it, because so many different pages have it", why:"Copies aren’t separate evidence."},
+        {t:"Keep the words, and write “a doctor once said”", why:"That still claims that a doctor said it."},
+        {t:"Give the largest page of quotes as the source", why:"A large page can copy a mistake too."}
+      ]
+    },
+    {
+      id:"t5u3-q17",
+      lesson:"t5u3-l3",
+      level:3,
+      q:"A consultant finds that three of 60 references in her AI-assisted report don’t exist. She replaces them with three real papers on the same topic, without reading them. What is the main problem?",
+      options:[
+        {t:"Three new papers make the list too long to read", why:"The list has the same length as before."},
+        {t:"She doesn’t know if the new papers support her claims", ok:true, why:"She fixed the footnotes and left the claims unchecked."},
+        {t:"Real papers may not be used in an AI-assisted report", why:"They may, and they should be read first."},
+        {t:"She should have deleted all 60 references, to be completely safe", why:"The other references may be good. Each one needs a check."}
+      ]
+    },
+    {
+      id:"t5u3-q18",
+      lesson:"t5u3-l3",
+      level:3,
+      q:"A volunteer gives Ingrid a list of eight studies for a funding request. “I checked them,” he says. Two of them turn out to be invented. Based on this lesson, which statement is fairest?",
+      options:[
+        {
+          t:"The volunteer alone is responsible, because he said that he had checked them",
+          why:"He made a mistake. But the request goes out under Ingrid’s name."
+        },
+        {
+          t:"Nobody is responsible, because invented studies look the same as real ones",
+          why:"They look alike, and a search for the title shows the difference."
+        },
+        {
+          t:"The funder is responsible for finding false studies in the requests it gets",
+          why:"A funder may find them, but that is a cost for Ingrid, not a plan."
+        },
+        {
+          t:"Ingrid is responsible for what she sends, and she should ask how he checked",
+          ok:true,
+          why:"The request goes out under her name. Passing on someone’s research doesn’t pass on the duty."
+        }
+      ]
+    },
+    {
+      id:"t5u3-q19",
+      lesson:"t5u3-l4",
+      level:1,
+      q:"A study found that a method **helped** 40 people. A summary says that it **helps** people. What changed?",
+      options:[
+        {t:"A guess about the future became a result", why:"The study reported something that had happened."},
+        {t:"A long sentence was made shorter, and nothing else", why:"The meaning changed as well as the length."},
+        {t:"The summary added a fact that the study denied", why:"Nothing was denied. The claim grew."},
+        {t:"A result about one group became a general rule", ok:true, why:"The present tense drops both the group and the study."}
+      ]
+    },
+    {
+      id:"t5u3-q20",
+      lesson:"t5u3-l4",
+      level:1,
+      q:"Which small word most often warns you that a limit is coming?",
+      options:[
+        {t:"*and*", why:"It usually adds more of the same."},
+        {t:"*except*", ok:true, why:"It introduces a case where the rule doesn’t apply."},
+        {t:"*very*", why:"It makes a word stronger. It doesn’t limit it."},
+        {t:"*because*", why:"It gives a reason, not a limit."}
+      ]
+    },
+    {
+      id:"t5u3-q21",
+      lesson:"t5u3-l4",
+      level:2,
+      q:"The original says, “Members may borrow the projector if they book two days before.” The summary says, “Members can borrow the projector.” What should be put back?",
+      options:[
+        {t:"The word “may,” in place of “can”", why:"Here both words mean permission."},
+        {t:"The history of the projector", why:"The original doesn’t give any."},
+        {t:"The need to book two days before", ok:true, why:"Without it, a member will come on the day and leave with nothing."},
+        {t:"The names of all the members", why:"These aren’t in the original and don’t matter."}
+      ]
+    },
+    {
+      id:"t5u3-q22",
+      lesson:"t5u3-l4",
+      level:2,
+      q:"Aigerim can read only an AI summary of a report. The report itself is behind a paywall. She wants to mention it in a meeting. What is the most honest way?",
+      options:[
+        {t:"“I’ve seen only a summary of this report, so I can’t confirm the details.”", ok:true, why:"Her listeners know how much weight to give it."},
+        {t:"“The report proves this,” because a summary always keeps the main result and its limits", why:"She doesn’t know what the summary dropped."},
+        {t:"“Experts agree on this,” without naming the report at all", why:"This hides the source and makes the claim bigger."},
+        {t:"“I read the report last week,” to avoid a long explanation", why:"That is untrue, and one question will show it."}
+      ]
+    },
+    {
+      id:"t5u3-q23",
+      lesson:"t5u3-l4",
+      level:3,
+      q:"A city asks 500 people about closing a road to cars. The AI summary says, “Residents support the plan.” In the data, 70% agree, but all 12 people who use the road to reach the hospital disagree. What is the best summary?",
+      options:[
+        {
+          t:"“Residents support the plan, although a small number of people have some concerns.”",
+          why:"“Some concerns” hides who they are and why it matters."
+        },
+        {
+          t:"“70% support the plan. All 12 people who use the road to reach the hospital oppose it.”",
+          ok:true,
+          why:"It gives the main result, and the voice that needs a decision."
+        },
+        {
+          t:"“The plan is disputed, and the people of the city are divided about closing the road.”",
+          why:"70% is clear support. This goes too far the other way."
+        },
+        {t:"“Residents oppose the plan, because it blocks the way to the hospital.”", why:"That turns 12 people into everyone."}
+      ]
+    },
+    {
+      id:"t5u3-q24",
+      lesson:"t5u3-l4",
+      level:3,
+      q:"In the 2025 study by Peters and Chin-Yee, asking tools to be accurate went with **more** claims that were too broad. What is a fair conclusion for daily work?",
+      options:[
+        {
+          t:"Never ask an AI tool for accuracy, because it always makes things worse",
+          why:"The study tested three requests on certain models. “Always” is too broad."
+        },
+        {
+          t:"AI tools can’t summarize, so people should write every summary",
+          why:"Results differed between models, and some did about as well as the originals."
+        },
+        {t:"Use the newest tool, because newer models keep all the limits", why:"In the study, newer models often did worse, not better."},
+        {t:"Compare the summary with the original, whatever your request said", ok:true, why:"The request is no guarantee. The comparison is the check."}
+      ]
+    },
+    {
+      id:"t5u3-q25",
+      lesson:"t5u3-l5",
+      level:1,
+      q:"What is **automation bias**?",
+      options:[
+        {t:"Unfair results from data that leaves some groups out", why:"That is algorithmic bias. The problem there is in the system, not in how we use it."},
+        {t:"A dislike of machines among people with long experience", why:"It is almost the opposite: too much trust, and experience doesn’t remove it."},
+        {t:"A computer’s habit of repeating the same mistakes", why:"Tools can repeat mistakes, but this term describes people."},
+        {t:"Giving too much weight to a computer’s suggestion", ok:true, why:"It makes us accept wrong suggestions, and miss what the tool doesn’t mention."}
+      ]
+    },
+    {
+      id:"t5u3-q26",
+      lesson:"t5u3-l5",
+      level:1,
+      q:"In the three-minute check, what comes **before** you read the draft?",
+      options:[
+        {t:"Correcting the spelling and the punctuation", why:"You can’t correct a draft that you haven’t read, and spelling isn’t the main risk."},
+        {t:"Writing one line about what you expect", ok:true, why:"It gives you something to compare with the draft."},
+        {t:"Asking the tool how confident it is", why:"Its answer is more output. It isn’t a check."},
+        {t:"Sending the draft to a coworker for a quick look", why:"A second person helps with important texts, after your own check."}
+      ]
+    },
+    {
+      id:"t5u3-q27",
+      lesson:"t5u3-l5",
+      level:2,
+      q:"Yuki has an AI-written invitation for 60 people. Which mistake would be the riskiest?",
+      options:[
+        {t:"A sentence that is a little too long", why:"It is less pleasant to read, but nobody loses anything."},
+        {t:"The word “lovely” used twice", why:"This is style. Fix it if there is time."},
+        {t:"The wrong street address", ok:true, why:"Sixty people could go to the wrong place."},
+        {t:"A greeting that is slightly formal", why:"A small matter of tone."}
+      ]
+    },
+    {
+      id:"t5u3-q28",
+      lesson:"t5u3-l5",
+      level:2,
+      q:"For a month, Omar writes down every mistake he finds in AI drafts. Most of them are wrong phone numbers. What is the best use of this record?",
+      options:[
+        {t:"Check phone numbers first, and give the right ones in the request", ok:true, why:"The pattern shows where to look and what to change."},
+        {
+          t:"Stop checking everything except the phone numbers",
+          why:"Other mistakes will still happen. The record shows what to check first, not what to check only."
+        },
+        {t:"Delete the drafts, so that nobody sees the mistakes", why:"The record is useful because it shows them."},
+        {t:"Choose a tool that writes longer and more careful emails", why:"Length has nothing to do with the phone numbers."}
+      ]
+    },
+    {
+      id:"t5u3-q29",
+      lesson:"t5u3-l5",
+      level:3,
+      q:"An experienced accountant says, “After 20 years, I see a wrong number at once. I don’t need a routine.” Which answer uses the evidence best?",
+      options:[
+        {
+          t:"“Research proves that experienced people make more mistakes than new people do.”",
+          why:"They made fewer than the beginners in that study. This turns the result around."
+        },
+        {
+          t:"“In one study, very experienced doctors also followed wrong suggestions. Let’s keep the routine short.”",
+          ok:true,
+          why:"It uses the finding fairly, and offers something easy to do."
+        },
+        {t:"“Then you can skip it. The routine is only for people who are new to the work.”", why:"Experience helped, but it didn’t prevent the problem."},
+        {
+          t:"“That study was about doctors, so it can’t tell us anything about other jobs.”",
+          why:"It is only one study, but researchers have studied this problem in other kinds of work, too."
+        }
+      ]
+    },
+    {
+      id:"t5u3-q30",
+      lesson:"t5u3-l5",
+      level:3,
+      q:"A team’s AI tool has been right 50 times in a row. Someone suggests that they stop checking. What is the best reply?",
+      options:[
+        {
+          t:"“Fifty right answers prove that the tool doesn’t make mistakes.”",
+          why:"It shows that mistakes are rare in these cases, not that they can’t happen."
+        },
+        {t:"“Then a mistake is due soon, so we should stop using this tool for our work now.”", why:"Fifty right answers don’t make the next one wrong."},
+        {t:"“Let’s check only when the answer looks strange to one of us.”", why:"Wrong answers often look normal. That is the difficulty."},
+        {
+          t:"“That is when we stop looking. Let’s keep checking the claims that cost most.”",
+          ok:true,
+          why:"The first right answers made the radiologists trust the system, too."
+        }
+      ]
+    },
+    {
+      id:"t5u3-q31",
+      lesson:"t5u3-l6",
+      level:1,
+      q:"Which question has all three signs of a high-stakes question?",
+      options:[
+        {t:"“What does the word *cardiologist* mean?”", why:"You can check this in any dictionary."},
+        {t:"“Can I stop taking my heart tablets this week?”", ok:true, why:"It is hard to undo, it depends on you, and you can’t check it yourself."},
+        {t:"“What should I wear to a meeting at a bank?”", why:"A wrong choice is easy to live with."},
+        {t:"“How do I write ‘thank you’ to my doctor?”", why:"This is about wording, and you can judge it."}
+      ]
+    },
+    {
+      id:"t5u3-q32",
+      lesson:"t5u3-l6",
+      level:1,
+      q:"Someone in your home is suddenly very ill. What is the first step?",
+      options:[
+        {t:"Describe the problem to a chatbot", why:"It may ask nothing, or answer too calmly."},
+        {t:"Search for the symptoms online", why:"Reading takes time that the person may not have."},
+        {t:"Call your local emergency number", ok:true, why:"Help has to come first. A chat costs time."},
+        {t:"Write a list of questions for a doctor", why:"That is good preparation for an ordinary visit, not for this."}
+      ]
+    },
+    {
+      id:"t5u3-q33",
+      lesson:"t5u3-l6",
+      level:2,
+      q:"Leyla got a letter about her visa. An AI tool says that she has 60 days to answer. What should she do?",
+      options:[
+        {
+          t:"Find the deadline in the letter, and confirm it with the immigration office",
+          ok:true,
+          why:"The letter and the office decide. The tool may be describing another country or an old rule."
+        },
+        {t:"Trust the 60 days, because legal deadlines are the same everywhere", why:"They differ from country to country, and between kinds of letters."},
+        {t:"Ask the tool twice more, and use the number that comes up most often", why:"The same mistake can come up three times."},
+        {
+          t:"Answer after 50 days, to keep a safe distance from the deadline that the tool gave",
+          why:"If the real deadline is 30 days, she is already too late."
+        }
+      ]
+    },
+    {
+      id:"t5u3-q34",
+      lesson:"t5u3-l6",
+      level:2,
+      q:"Which request keeps the decision with the right person?",
+      options:[
+        {
+          t:"“Read my whole rental contract, and tell me, yes or no, if I should sign it.”",
+          why:"That asks the tool for the decision, and it shares a private document."
+        },
+        {
+          t:"“Explain these three words from my rental contract in simple English.”",
+          ok:true,
+          why:"She learns the words. The decision to sign stays with her and an adviser."
+        },
+        {t:"“Tell me how to break my rental contract without paying.”", why:"The answer depends on local law and on the exact contract."},
+        {t:"“Write to my landlord and accept the new contract for me.”", why:"This makes a legal promise before she understands it."}
+      ]
+    },
+    {
+      id:"t5u3-q35",
+      lesson:"t5u3-l6",
+      level:3,
+      q:"A pharmacy wants a chatbot that tells customers which medicines they can take together. In tests with complete questions, it was right 96% of the time. What should the pharmacy ask next?",
+      options:[
+        {
+          t:"Can the score reach 97% or 98% before the chatbot goes online?",
+          why:"One more point in the same kind of test says nothing about real customers."
+        },
+        {t:"Do the customers like the way that the chatbot writes?", why:"A friendly style can make a wrong answer easier to believe."},
+        {t:"Is the chatbot cheaper than two hours of a pharmacist’s time?", why:"Cost matters, but only after they know if it is safe."},
+        {
+          t:"How well does it do when real customers ask in their own words?",
+          ok:true,
+          why:"In the 2026 study, this was where the good test results disappeared."
+        }
+      ]
+    },
+    {
+      id:"t5u3-q36",
+      lesson:"t5u3-l6",
+      level:3,
+      q:"Sione says, “AI gave me a dangerous answer about medicine, so nobody should use it for anything about health.” Which reply is the fairest?",
+      options:[
+        {
+          t:"“It can help you understand words and prepare questions. Treatment needs a professional.”",
+          ok:true,
+          why:"It separates the useful part from the dangerous part."
+        },
+        {t:"“You’re right. Even asking what a medical word means is too dangerous.”", why:"You can check the meaning of a word. The risk is low."},
+        {
+          t:"“You probably asked the question badly. A better request would have given a safe answer.”",
+          why:"Clear requests help, but they don’t make the tool a doctor. It also blames Sione."
+        },
+        {t:"“All sources make mistakes, so AI is as good as asking a pharmacist.”", why:"A pharmacist asks about you, and is responsible for the advice."}
+      ]
+    }
+  ],
+  codex:[
+    {
+      id:"checking-ai-output",
+      title:"Checking AI output: claims, sources and gaps",
+      aka:["verify AI answers", "fact-check AI", "AI summary mistakes", "fake references"],
+      tags:["AI", "fact-checking", "work"],
+      summary:"What to check in an AI draft or summary, where to check it, and what to do when a claim or a source fails.",
+      levels:{
+        starter:[
+          "An AI draft can be fluent, polite and wrong. The mistakes don’t look different from the rest of the text, so you need to know where to look.",
+          {
+            list:[
+              "**Facts and promises you never gave.** Tools add what is common in such texts: free parking, a refund, a guarantee.",
+              "**Numbers, dates and names.** Compare them with your own records. Do the sums again.",
+              "**Sources, quotes and links.** Open them, and find the sentence.",
+              "**Missing limits.** Look for *except, only, may, unless* in the original."
+            ]
+          },
+          "If you can’t confirm a claim, cut it or say openly that you couldn’t confirm it. A sentence without a number is better than a sentence with a false one.",
+          "Don’t ask the same tool whether its answer is right. That gives you another answer, not a check.",
+          {key:"You send it, so you answer for it. Check what would cost the reader most."}
+        ],
+        builder:[
+          "**Mark first, then check.** Read once and mark each [[checkable-claim|checkable claim]]: numbers, prices, dates, names, rules, and words such as *first* and *largest*. Leave opinions and polite phrases.",
+          {
+            table:[
+              ["Claim", "Where to check"],
+              ["About you or your organization", "Calendar, price list, minutes, the person who decided"],
+              ["About the world", "Whoever counted it or made the rule"],
+              ["A total or a percentage", "A calculator. For a change, divide by the old number."],
+              ["A date", "A calendar: do the weekday and the date match?"]
+            ]
+          },
+          "**Ask what was counted.** 720 parcels are not 720 households. A right number with a wrong word is a false claim.",
+          "**Four questions for a source.** Does it exist? Are the details right? Does it say this? Is it the right one to use? A working link answers only the first.",
+          "**Five details that summaries lose:** who, how sure, when and where, the exception, and who said it. Then ask who is affected and not mentioned.",
+          {
+            table:[
+              ["You find", "Do this"],
+              ["A good source that says so", "Keep the claim, and cite what you read"],
+              ["A good source that says less", "Rewrite the claim to match"],
+              ["Nothing", "Cut it, or say that it is unconfirmed"]
+            ]
+          },
+          "Start from the claim when a source fails. Looking for a new source that fits the old sentence is the wrong order."
+        ],
+        pro:[
+          "**Why checks have to be made outside the tool.** A language model produces likely text. NIST uses the word *confabulation* for confident content that is false, and lists it among the main risks of generative AI. Web search lowers the number of invented sources, but the tool can still misread a real page. It can also repeat a page that is wrong: in 2025, a false figure about Gouda cheese in a Google ad came, according to the company, from a website.",
+          "**Documented cases.** In May 2025, a summer reading list in two US newspapers had ten invented books by real authors. In October 2025, Deloitte agreed to repay part of its fee for a report to an Australian government department, after a researcher found references that didn’t exist and an invented court quote.",
+          "**Summaries.** Peters and Chin-Yee (2025) compared 4,900 AI summaries with the scientific texts. Many turned a limited result into a general claim. Compared with expert-written summaries of the same medical papers, the odds were about five times as high. Requests for accuracy did not help. Results differed between models, and most of the texts were medical.",
+          "**News answers.** In the 2025 study by the European Broadcasting Union and the BBC, 45% of more than 3,000 answers had at least one serious problem. Sources were the most common one (31%).",
+          "**For teams.** Name one person who checks. Keep the sources that you opened next to the final text, so that a second person can repeat the check. For data and charts, see {{checking-ai-data-work}}. For academic work, see {{ai-research-policies}}."
+        ]
+      },
+      related:["three-minute-ai-check", "automation-bias-explained", "ai-chatbot-accuracy", "lateral-reading", "checking-ai-data-work"],
+      read:[{book:"wlsf", where:"Part III, Chapter 7 “Go Upstream to Find the Source”"}],
+      sources:[
+        {t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024)", url:"https://doi.org/10.6028/NIST.AI.600-1"},
+        {
+          t:"Peters and Chin-Yee (2025), Generalization bias in large language model summarization of scientific research",
+          url:"https://arxiv.org/abs/2504.00025v1"
+        },
+        {
+          t:"European Broadcasting Union and BBC (2025), News Integrity in AI Assistants",
+          url:"https://www.ebu.ch/research/open/report/news-integrity-in-ai-assistants"
+        }
+      ],
+      checked:"2026-12"
+    },
+    {
+      id:"automation-bias-explained",
+      title:"Automation bias: why we trust the screen",
+      aka:["over-reliance on AI", "trusting computers too much", "overreliance"],
+      tags:["AI", "psychology", "work"],
+      summary:"Why people accept wrong suggestions from a computer and miss what it doesn’t mention, what studies found, and what helps.",
+      levels:{
+        starter:[
+          "**[[automation-bias|Automation bias]]** is giving too much weight to a computer’s suggestion. You have seen it when a driver follows a map into a closed road.",
+          "It works in two ways. We accept something wrong because the tool said it. Or we miss something important because the tool didn’t mention it.",
+          "It isn’t laziness, and it isn’t only for beginners. In one study with X-rays, very experienced doctors also followed wrong suggestions. Tools are usually right, so checking begins to feel like a waste of time. That is when a mistake gets through.",
+          "The simplest protection takes a few seconds. **Write down your own answer before you read the tool’s answer.** Then you have something to compare.",
+          {key:"Decide first. Look second. Check the difference."}
+        ],
+        builder:[
+          "Two kinds of mistake need two kinds of protection.",
+          {
+            table:[
+              ["Kind", "Example", "What helps"],
+              ["Accepting something wrong", "The spell-checker changes a correct name, and you agree", "Your own answer first; a check at the source"],
+              ["Missing something", "The software shows no warning, so nobody opens the invoice", "Look at some cases without a warning, too"]
+            ]
+          },
+          "**What makes it stronger:** little time, many tasks at once, little knowledge of the subject, and a tool that has been right many times.",
+          "**What helps in daily work:**",
+          {
+            list:[
+              "Write one line about what you expect before you read a draft.",
+              "Trace the three riskiest claims, and don’t skim all of them.",
+              "Give one named person the job of checking. Studies suggest that people who feel responsible for the result make fewer of these mistakes.",
+              "Keep a short record of mistakes. It shows that they happen, and where.",
+              "For important work, let the second person decide before they see the first person’s answer."
+            ]
+          },
+          "**What isn’t enough:** a general reminder to be careful, or a line such as “AI can make mistakes” on every page. It doesn’t tell anyone what to check.",
+          "A related problem is the opposite one: ignoring a useful tool after one mistake. The aim is trust that fits the evidence. A record of right and wrong answers helps with both."
+        ],
+        pro:[
+          "**The X-ray study.** Dratsch and others (*Radiology*, 2023) asked 27 radiologists to rate 50 mammograms with suggestions that were presented as coming from an AI system. After ten correct suggestions, 12 of the next 40 were wrong on purpose. Doctors with little experience chose the right category in almost 80% of cases with a correct suggestion, and in under 20% with a wrong one. The most experienced group went from 82% to 45.5%.",
+          "Its limits: only five doctors were in the most experienced group, and it was an experiment, not normal clinical work with patients. It measured agreement with the right category, not harm.",
+          "**The review.** Goddard, Roudsari and Wyatt (*Journal of the American Medical Informatics Association*, 2012) reviewed 74 earlier studies. Pooling four health studies, they found a 26% higher risk of a wrong decision when a system gave wrong advice, compared with no advice. The studies differed a lot, so the figure is rough. Feeling responsible reduced mistakes, but attempts to create that feeling from outside had mixed results. The review is older than today’s chat tools, which are far more fluent. Use it to understand the problem, not to predict a number for a new tool.",
+          "**For people who design work.** The authors of the X-ray study suggest showing how sure the system is, teaching users how it reaches a result, and making sure that users feel responsible for their own decisions. NIST’s profile for generative AI lists automation bias and over-reliance under “Human-AI Configuration.”",
+          "A “human in the loop” is a real safeguard only if that person has time, information and permission to disagree. If someone must approve 300 suggestions an hour, the approval is a formality."
+        ]
+      },
+      related:["three-minute-ai-check", "checking-ai-output", "ai-high-stakes-topics", "nudges-and-biases"],
+      read:[{book:"nistgai", where:"Section 2.7 “Human-AI Configuration”"}],
+      sources:[
+        {
+          t:"Radiological Society of North America (May 2, 2023), press release on Automation Bias in Mammography",
+          url:"https://www.rsna.org/media/press/i/2432"
+        },
+        {t:"Goddard, Roudsari and Wyatt (2012), Automation bias: a systematic review, JAMIA 19(1)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3240751"},
+        {t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024)", url:"https://doi.org/10.6028/NIST.AI.600-1"}
+      ],
+      checked:"2026-12"
+    },
+    {
+      id:"three-minute-ai-check",
+      title:"The three-minute check",
+      aka:["quick AI check", "AI checklist", "check card"],
+      tags:["AI", "checklist", "work"],
+      summary:"A short routine for everyday AI drafts: your own answer first, then match, trace three claims and read as the reader.",
+      levels:{
+        starter:[
+          "Use this for a notice, a reply or a short summary.",
+          {
+            ol:[
+              "**Before you read:** write one line about what you expect.",
+              "**Match:** compare the draft with what you asked for and gave. Did the tool add a fact or a promise?",
+              "**Mark and trace:** choose the three riskiest claims, and check each one at its source.",
+              "**Read as the reader:** what is missing? What could hurt or confuse someone?",
+              "**Decide:** send it, fix it or stop."
+            ]
+          },
+          "The riskiest claims are the ones that cost the most if they are wrong: a price, a date, a name, a rule. Start there. If you have only one minute, do step 3.",
+          "Stop when you can’t check a risky claim. Take it out, or ask someone who knows.",
+          {key:"Three claims checked properly are better than twenty checked a little."}
+        ],
+        builder:[
+          "**Choose the level first.** Ask what happens if it’s wrong, and whether you can undo it.",
+          {
+            table:[
+              ["Text", "Check"],
+              ["Ideas, titles, practice", "Read it"],
+              ["Notices, replies, short summaries", "The three-minute check"],
+              ["Contracts, reports, price lists", "Line by line, with a second person"],
+              ["Medicine, legal deadlines, decisions about people", "A qualified person, not AI output"]
+            ]
+          },
+          "**Make a card for each kind of text.** The risky claims are different, and so are the places to check them.",
+          {
+            ex:"Emails to parents\n1. Date and weekday → school calendar\n2. Price or refund → fee rules, page 2\n3. Child’s class and teacher → class list\nReader: a parent in a hurry, reading on a phone",
+            label:"Example: a check card for a school office"
+          },
+          "**When the time isn’t enough,** say what you checked: “I confirmed the three figures on page 1. The rest is unconfirmed.” That is more useful than “looks good.” Or ask for a shorter text.",
+          "**Keep one line for each check:** the date, the kind of text, what you found. After a month, look for a pattern, and change your request or your card. This is a small [[ai-audit]]."
+        ],
+        pro:[
+          "**Why this order.** Your own answer comes first because a suggestion on the screen pulls people toward it ({{automation-bias-explained}}). Matching comes next because it needs no search, and it catches a common mistake: details that nobody gave. Tracing comes third, when you know which claims matter. Reading as the receiver comes last, because it needs a text whose facts are settled.",
+          "**What it can’t do.** The routine is a sample, not proof. It was designed for this course from the research on automation bias and on AI mistakes; it has not been tested as a method. Three traced claims can be right while a fourth is wrong. For long or high-stakes texts, every claim needs a source, and a second person should check without seeing the first person’s notes.",
+          "**A record that a team can use.** For repeated work, note the tool and version, the task, who checked, how many texts were checked, and how many had a serious mistake. “Two serious mistakes in 40 emails” is a fact that a team can discuss. A new version of the tool, a new kind of text or a new language means starting the count again.",
+          "**When to change the process.** If the same mistake comes back, checking harder is the expensive answer. Put the right facts in the request, give the tool your document to work from, or do that part without AI. If checks take longer than writing the text yourself, stop using the tool for that task."
+        ]
+      },
+      related:["checking-ai-output", "automation-bias-explained", "ai-high-stakes-topics"],
+      sources:[
+        {
+          t:"Radiological Society of North America (May 2, 2023), press release on Automation Bias in Mammography",
+          url:"https://www.rsna.org/media/press/i/2432"
+        },
+        {t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024)", url:"https://doi.org/10.6028/NIST.AI.600-1"}
+      ],
+      checked:"2026-12"
+    },
+    {
+      id:"ai-high-stakes-topics",
+      title:"AI and high-stakes questions: health, law and money",
+      aka:["AI medical advice", "AI legal advice", "AI financial advice", "chatbot health questions"],
+      tags:["AI", "health", "law", "money"],
+      summary:"How to recognize a question that is too serious for an AI answer, and how AI can still help you prepare for an expert.",
+      levels:{
+        starter:[
+          {warn:"If someone is in danger, call your local emergency number. Don’t type the problem into a chatbot first."},
+          "Some mistakes are small. Others can hurt your health, your rights or your savings. Before you use an AI answer, look for three signs.",
+          {
+            list:[
+              "**It’s hard to undo:** a tablet, a signature, a missed deadline.",
+              "**It depends on you:** your other medicines, your country, your contract.",
+              "**You can’t check it:** you wouldn’t notice a mistake."
+            ]
+          },
+          "With two or three signs, the answer should come from a doctor, a pharmacist, a lawyer, an adviser or an official page.",
+          "AI can still help. Ask it to explain a word, or to list questions for your appointment. Then take the questions with you.",
+          {key:"Use AI to prepare the question. Get the answer from someone who can ask you things and is responsible for the advice."}
+        ],
+        builder:[
+          "**Safer requests** ask for words, questions and structure. **Risky requests** ask for a decision.",
+          {
+            table:[
+              ["Risky", "Safer"],
+              ["“Can I take these two medicines together?”", "“What should I ask a pharmacist about taking two medicines?”"],
+              ["“Should I sign this contract?”", "“Explain *notice period* and *deposit* in simple words.”"],
+              ["“Which loan is best for me?”", "“What costs should I compare when I look at loans?”"]
+            ]
+          },
+          "**Say where you live** when you ask about rules, and then check your country’s official page. Laws, tax rules and even medicine names differ, and an answer may describe another country without telling you.",
+          "**Leave out private details.** You can ask about a kind of contract without pasting yours.",
+          "**At work,** a qualified person approves the serious lines. In a clinic, the nurse signs the medical part of a leaflet, and the office can write the rest. In a shop, the accountant confirms the tax line.",
+          "**Tell the professional** that you used an AI tool, and what it said. It helps them to understand your question, and sometimes your problem.",
+          "Experts can be expensive or hard to reach. Look for free help first: a pharmacist, a health phone line, a consumer advice office, a legal aid service, or the tax office’s own help page."
+        ],
+        pro:[
+          "**The conversation is part of the system.** Bean and others (*Nature Medicine*, 2026) gave 1,298 adults in the UK invented medical stories. The AI models alone, with the full story, named a fitting condition in 94.9% of cases. People using the same models did so in fewer than 34.5%, and the control group, who used their usual sources, did better. For choosing what to do, there was no clear difference between the groups.",
+          "People often gave incomplete information, and the models offered a mix of right and wrong conditions. The authors conclude that tests with exam questions don’t predict what happens with real users. Limits: invented cases, ten common conditions, three models from 2024, and English speakers in one country.",
+          "**One case.** In August 2025, doctors described a man of 60 who had replaced table salt with sodium bromide for about three months after a chat with ChatGPT, and who needed about three weeks in the hospital. The doctors did not have his chat, so the exact answer is unknown. A single case shows that something can happen, not how often.",
+          "**Responsibility.** Makers of general AI tools usually say in their terms that the output is not professional advice. A doctor, a pharmacist or a lawyer has duties to you, and in many countries you can complain to an official body. Some software is approved as a medical device in some countries. That approval is for a named product and a named use, not for chat tools in general.",
+          "**In organizations,** decide in advance which topics the tool may not answer, and what it should show instead: a phone number, a person, an official page. Test it with real users’ words. Test questions written by experts are too complete."
+        ]
+      },
+      related:["checking-ai-output", "automation-bias-explained", "ai-chatbot-accuracy", "ai-privacy-disclosure"],
+      read:[{book:"nistgai", where:"Section 2.2 “Confabulation”"}],
+      sources:[
+        {
+          t:"Bean and others (2026), Reliability of LLMs as medical assistants for the general public, Nature Medicine 32(2)",
+          url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC12920132/"
+        },
+        {
+          t:"Eichenberger, A., Thielke, S. and Van Buskirk, A. (2025), A Case of Bromism Influenced by Use of Artificial Intelligence, Annals of Internal Medicine: Clinical Cases 4(8)",
+          url:"https://doi.org/10.7326/aimcc.2024.1260"
+        },
+        {
+          t:"Live Science (August 2025), report on the bromism case",
+          url:"https://www.livescience.com/health/food-diet/man-sought-diet-advice-from-chatgpt-and-ended-up-with-bromide-intoxication"
+        },
+        {t:"NIST AI 600-1: Generative Artificial Intelligence Profile (2024)", url:"https://doi.org/10.6028/NIST.AI.600-1"}
+      ],
+      checked:"2026-12"
+    }
+  ],
+  terms:[
+    {
+      id:"ai-accountability",
+      term:"Accountability (for AI output)",
+      def:"Being the named person or organization that answers for a result, whatever tool helped to make it.",
+      codex:"checking-ai-output"
+    },
+    {
+      id:"checkable-claim",
+      term:"Checkable claim",
+      def:"A statement that is either right or wrong, and that a record or a source can settle: a number, a date, a name or a rule.",
+      codex:"checking-ai-output"
+    },
+    {
+      id:"source-support",
+      term:"Source support",
+      def:"Whether a source really says what a text claims. A source can exist and still not support the claim next to it.",
+      codex:"checking-ai-output"
+    },
+    {
+      id:"lost-nuance",
+      term:"Lost nuance",
+      def:"What happens when a summary drops a limit that matters, such as who, how sure, when or except. Each sentence may be true, and the whole still misleads.",
+      codex:"checking-ai-output"
+    },
+    {
+      id:"overgeneralization-ai",
+      term:"Overgeneralization",
+      def:"Turning a result about some people, once, into a claim about everyone, always.",
+      codex:"checking-ai-output"
+    },
+    {
+      id:"automation-bias",
+      term:"Automation bias",
+      def:"Giving too much weight to a computer’s suggestion. We accept its mistakes, or we miss what it doesn’t mention.",
+      codex:"automation-bias-explained"
+    },
+    {
+      id:"ai-audit",
+      term:"Audit (of an AI tool)",
+      def:"A regular look at a tool’s results, with a record of its mistakes, to see patterns and decide what to change.",
+      codex:"three-minute-ai-check"
+    },
+    {
+      id:"high-stakes-use",
+      term:"High-stakes use",
+      def:"Using AI where a small mistake can do serious harm, for example in health, law or money.",
+      codex:"ai-high-stakes-topics"
+    }
+  ]
+});
