@@ -1,5 +1,5 @@
 /* Working with AI · Unit 5 · Everyday work with AI */
-ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"🤝",
+ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"🗂️",
  blurb:"Real tasks, with real mess: meeting notes, price quotes, long notices, hard emails, a small spreadsheet, templates and messages in other languages. In each lesson you do the work yourself, look at a sample AI answer with ordinary mistakes, and learn the check that finds them. You don’t need an AI account.",
  goals:["Turn messy notes into a list of decisions, actions and open questions","Compare offers with different terms on equal totals","Shorten a text and keep the exceptions that readers need","Write difficult messages without invented promises","Test formulas and write checklists that people can use","Make templates for messages and requests, with an owner and a check","Choose the right amount of checking for a translation"],
  read:[{book:"bcs", where:"Chapter 9, “Text, E-mail, and Netiquette”", note:"Everyday messages at work."},{book:"wss", where:"Chapter 10, Section 10.5 “Auditing Formulas and Fixing Errors”"}],

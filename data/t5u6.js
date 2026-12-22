@@ -4,7 +4,7 @@ ICA.addUnit({
   track:"t5",
   n:6,
   title:"Choosing tools, and talking about AI at work",
-  icon:"🤝",
+  icon:"⚖️",
   blurb:"How to decide whether an AI tool is worth using, and how to talk about it with other people. You run a small, fair test and add up the hidden costs. You practice answering a worried coworker and a very eager one, look at decisions that affect people’s lives, and make a plan to keep your own skills.",
   goals:[
     "Test an AI tool on your own work, with a pass bar set in advance and a clock",

@@ -4,7 +4,7 @@ ICA.addUnit({
   track:"t5",
   n:4,
   title:"Privacy, rules and honesty",
-  icon:"🤝",
+  icon:"🔒",
   blurb:"How to use AI at work without giving away what isn’t yours, breaking a rule or misleading a reader. You learn what never to paste and how to take out private details. Then you read settings and policies, limit what AI may do for you, say openly how you used it, and respect other people’s work. Along the way, you make three workplace drafts safe to share.",
   goals:[
     "Decide quickly what is safe to put into an AI tool, and what must stay out",

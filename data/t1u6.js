@@ -1064,6 +1064,7 @@ ICA.addUnit({
       "Open any AI chatbot you can use and ask it: “Who first described the illusory truth effect, and in what year?” (Lesson 2 explained the effect.) No chatbot? Search the same question in Google or Bing and use the AI summary at the top of the results. If there is no AI summary either, skip to Your turn 2. Write down the AI’s answer. Then check it **outside** the chatbot: search the names and the year it gave you, and find a source that isn’t a chatbot. Don’t type anything personal into the chatbot. The answer is on the next card."
     ]},
     {h:"Checking an AI answer", body:[
+      "This lesson teaches the basic check. When you use AI at work, {{three-minute-ai-check}} gives you a quick routine for a whole page.",
       "**Check your answer to Your turn 1.** Encyclopedias and psychology textbooks say the effect was first described by **Lynn Hasher, David Goldstein and Thomas Toppino in 1977**. If your chatbot agreed, good, but you only know that because you checked. If it gave other names or another year, you’ve just caught a mistake.",
       "AI tools are useful for ideas, explanations and drafts. Check an answer whenever it matters:",
       {ol:[

@@ -700,7 +700,7 @@ ICA.addUnit({
         "An **[[ai-disclosure|AI disclosure]]** is a short note that says what you used and how.",
         {ex:"I used AI.", label:"Before: too vague"},
         {ex:"I used an AI assistant to suggest three subject lines and to check my draft against my checklist. I wrote the email myself and checked every fact.", label:"After: what the tool did, and what I did"},
-        "A useful note names the tool (or says “an AI assistant”), says what it did, and says what you did yourself. Put it where your rules say: at the end, in a footnote, or in a cover message."
+        "A useful note names the tool (or says “an AI assistant”), says what it did, and says what you did yourself. Put it where your rules say: at the end, in a footnote, or in a cover message. For notes at work and in a team, see {{ai-at-work-disclosure}}."
       ]},
       {h:"Write a disclosure note", body:[
         {h:"Your turn 1"},

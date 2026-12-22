@@ -1,6 +1,6 @@
 /* Working with AI · Unit 1 · What AI is good at, and where it trips up */
 ICA.addUnit({
-  id:"t5u1", track:"t5", n:1, title:"What AI is good at, and where it trips up", icon:"🤝",
+  id:"t5u1", track:"t5", n:1, title:"What AI is good at, and where it trips up", icon:"🔮",
   blurb:"Start here, even if you have never used an AI tool. You learn what these tools really produce, which jobs they do well, and four ways in which they go wrong. You meet the “yes-man” problem, and you practice choosing between AI, a search, a spreadsheet and a person. No account needed: every example is printed in the lesson.",
   goals:[
     "Explain in plain words how an AI tool produces an answer, and why good style isn’t proof",

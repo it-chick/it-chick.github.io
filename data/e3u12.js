@@ -2731,7 +2731,7 @@ ICA.addUnit({
           h:"Checking a translation: back-translation and the dictionary",
           body:[
             "**Answers to Your turn 1.** 1 [昨日]{きのう}、母に電話しました。 2 [田中]{たなか}さんは何時に来ますか。 (or just 何時に来ますか。) 3 日本語が[好]{す}きで、毎日勉強しています。 Clear subjects and “my” drop out, and a name replaces あなた.",
-            "Two quick checks help, and each one catches different problems.",
+            "Two quick checks help, and each one catches different problems. ({{ai-across-languages}} has more checks, for any language.)",
             {
               list:[
                 "**[[back-translation|Back-translation]]** (round-trip translation): translate the tool’s Japanese back into English, if possible with a different tool, and compare it with what you meant. If the meaning changed, something went wrong.",

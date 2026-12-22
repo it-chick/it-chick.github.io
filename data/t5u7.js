@@ -1,6 +1,6 @@
 /* Working with AI · Unit 7 · Final project: a responsible workflow */
 ICA.addUnit({
-  id:"t5u7", track:"t5", n:7, title:"Final project: a responsible workflow", icon:"🤝",
+  id:"t5u7", track:"t5", n:7, title:"Final project: a responsible workflow", icon:"🛠️",
   blurb:"Bring the whole track together in one small, useful project. You choose a real task, map which steps stay human, write privacy and checking rules, test the plan on old work, and finish with a one-page guide that a coworker could follow. Kwame, a librarian, builds a complete model beside you. You don’t need an AI account, and ready-made settings are included.",
   goals:[
     "Choose a small, repeated task where AI help makes sense, and explain why",

@@ -1246,7 +1246,8 @@ ICA.addUnit({
         "**“Longer prompts are always better.”** Clear prompts are better: the right context, not everything you know.",
         "**“Everyone uses AI, so disclosure doesn’t matter.”** Readers, teachers and employers still need to know what they’re trusting.",
         "**“The AI understands what it writes.”** It produces likely text. It can be useful without understanding, and wrong without noticing."
-      ]}
+      ]},
+      "To go further, the course Working with AI starts from here. {{ai-strengths-and-limits}} and {{what-not-to-paste}} are two good places to look first."
     ]}
    ],
    try:[
@@ -2457,7 +2458,7 @@ ICA.addUnit({
       "Keep a copy of prompts that worked well."
      ]
     },
-    related:["ai-in-everyday-apps","ai-privacy-disclosure","ai-chatbot-accuracy","ai-coding-tools"],
+    related:["ai-in-everyday-apps","ai-privacy-disclosure","ai-chatbot-accuracy","ai-coding-tools","clear-ai-requests"],
     sources:[{t:"NCSC: AI and cyber security: what you need to know", url:"https://www.ncsc.gov.uk/guidance/ai-and-cyber-security-what-you-need-to-know"},{t:"GitHub Docs: Best practices for using GitHub Copilot", url:"https://docs.github.com/en/copilot/get-started/best-practices"}], checked:"2026-11"},
 
    {id:"ai-privacy-disclosure", title:"AI tools: what you share, and saying when you used them", aka:["AI privacy","pasting into AI","AI training data","human review","AI disclosure","AI policy","on-device processing"], tags:["ai","privacy","ethics"],

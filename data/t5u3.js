@@ -4,7 +4,7 @@ ICA.addUnit({
   track:"t5",
   n:3,
   title:"Checking what comes back",
-  icon:"🤝",
+  icon:"🔍",
   blurb:"AI drafts look finished before anyone has checked them. Learn to check facts, sources and summaries in a few minutes, and to notice when a question needs a person instead.",
   goals:[
     "Say who is responsible for an AI-assisted text, and give each step a name",

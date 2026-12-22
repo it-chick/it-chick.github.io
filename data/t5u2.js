@@ -4,7 +4,7 @@ ICA.addUnit({
   track:"t5",
   n:2,
   title:"Asking clearly, and working in rounds",
-  icon:"🤝",
+  icon:"💬",
   blurb:"A tool can only work with what you give it, and it fills every gap with something typical. In this unit you learn to ask clearly, show small examples, divide big tasks, and use your own documents. Then you judge a draft, steer it in rounds, and test your ideas without asking for a yes. Every request has a sample answer to judge, so you don’t need an AI account.",
   goals:[
     "Write a request with a goal, an audience, context and limits",
