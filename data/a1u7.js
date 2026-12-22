@@ -87,8 +87,8 @@ ICA.addUnit({
     ]},
     {h:"After the recording", body:[
       "Play your take once. Check off only the rubric points you can really hear. Then leave it. You will come back to it at the end of the unit.",
-      "Notice one more thing: how did your body feel just before you pressed Record? Many people feel a little tense even when the situation is invented. That is normal, and lesson 10 has ways to work with it.",
-      {tip:"Your takes stay in this browser on this device; the Speaking Lab doesn’t upload them. The pace meter is different: in some browsers (Chrome, for example), its speech-to-text sends your voice to the browser maker’s servers. To avoid that, choose **Record** instead of **Pace** on devices that offer that choice. Where there is no such choice, keep real situations out of the lab: use invented names and details, or your device’s own voice recorder."}
+      "Notice one more thing: how did your body feel just before you pressed Record? You may feel a little tense even when it’s only practice. That is normal, and lesson 10 has ways to work with it.",
+      {tip:"Your takes stay in this browser on this device; the Speaking Lab doesn’t upload them. The pace meter is different: in some browsers (Chrome, for example), its speech-to-text sends your voice to the browser maker’s servers. To avoid that, choose **Record** instead of **Pace** on devices that offer that choice. Where there is no such choice, keep real situations out of the lab: use made-up names and details, or your device’s own voice recorder."}
     ]},
     {h:"What makes a conversation difficult", body:[
       {lead:"Most conversations are easy. Some make our stomach tighten before we even start."},
@@ -103,14 +103,14 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-soft" x="10" y="10" width="320" height="66" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">“What happened?”</text><text class="s" x="170" y="58" text-anchor="middle">facts, meanings, blame</text><rect class="d-rose" x="10" y="92" width="320" height="66" rx="10" stroke-width="2"/><text x="170" y="118" text-anchor="middle">Feelings</text><text class="s" x="170" y="140" text-anchor="middle">hurt, anger, worry, on both sides</text><rect class="d-gold" x="10" y="174" width="320" height="66" rx="10" stroke-width="2"/><text x="170" y="200" text-anchor="middle">Identity</text><text class="s" x="170" y="222" text-anchor="middle">what this says about me</text></svg>', alt:"Three stacked boxes. Top: the “What happened?” conversation, about facts, meanings and blame. Middle: the Feelings conversation, about hurt, anger and worry on both sides. Bottom: the Identity conversation, about what the situation says about me.", cap:"Three conversations run at the same time. Most people prepare only for the top one."}
     ]},
     {h:"The three conversations in one example", body:[
-      "Lucía runs a small bakery with her brother Mateo. He keeps changing prices without telling her. Before she talks to him, these thoughts go through her head:",
+      "Imagine Lucía, who runs a small bakery with her brother Mateo. He keeps changing prices without telling her. Before she talks to him, these thoughts go through her head:",
       {ex:"“He changed the prices again on Tuesday, and two customers complained.” (What happened?)\n“He probably thinks I’m too slow to decide.” (What happened? She is guessing his intention.)\n“I’m angry, and also a bit hurt.” (Feelings)\n“Maybe I’m not a good business partner if he doesn’t ask me.” (Identity)", label:"Lucía’s thoughts, sorted"},
       "Notice the second thought. It looks like a fact, but it is a guess about what Mateo meant. Stone and his co-authors warn that we often treat our guesses about other people’s intentions as facts. Lesson 3 shows how to separate the two.",
       "If Lucía prepares only the facts about prices, the anger and the worry about being a good partner will still be there. They may come out in her tone, in sarcasm, or in a sudden “You always do this!”"
     ]},
     {h:"Your turn 1: which conversation?", body:[
       {h:"Your turn 1"},
-      "Mei is a nurse. A colleague, Ravi, left the patient handover notes incomplete twice this week. In your notes, write **W** (What happened?), **F** (Feelings) or **I** (Identity) for each of Mei’s thoughts.",
+      "Suppose Mei is a nurse. A colleague, Ravi, left the patient handover notes incomplete twice this week. In your notes, write **W** (What happened?), **F** (Feelings) or **I** (Identity) for each of Mei’s thoughts.",
       {ol:["“On Monday and Wednesday, the notes for two patients had no medication times.”","“I felt anxious all morning.”","“If I complain, people will think I’m difficult to work with.”","“Ravi just doesn’t care about the night shift.”","“I was also annoyed, because I had to call him at home.”","“A good colleague would let it go.”"]},
       "The answers are at the start of the next part."
     ]},
@@ -141,7 +141,7 @@ ICA.addUnit({
     {h:"Say it in your own words", body:[
       "Explaining an idea out loud is a good way to check that you understand it.",
       {h:"Your turn 2"},
-      {lab:"speak", task:"a1u7-l1-s1", t:"Your turn 2: the three conversations", prompt:"In about 45 seconds, explain to a friend the three conversations inside a hard conversation. Name each one and give one short example for each, from Lucía’s story or your own invented example.", seconds:45, textLabel:"Your card (say it in your own words)", text:"**Say, in your own words (about 45 seconds):**\n\n1. Hard conversations are really three conversations.\n\n2. The “What happened?” conversation, with one example.\n\n3. The Feelings conversation, with one example.\n\n4. The Identity conversation, with one example.", rubric:["I said that a hard conversation has three conversations inside it","I named and explained the “What happened?” conversation","I named and explained the Feelings conversation","I named and explained the Identity conversation","I gave an example for each one"], model:"Hard conversations are really three conversations at once."},
+      {lab:"speak", task:"a1u7-l1-s1", t:"Your turn 2: the three conversations", prompt:"In about 45 seconds, explain to a friend the three conversations inside a hard conversation. Name each one and give one short example for each, from Lucía’s story or one you make up.", seconds:45, textLabel:"Your card (say it in your own words)", text:"**Say, in your own words (about 45 seconds):**\n\n1. Hard conversations are really three conversations.\n\n2. The “What happened?” conversation, with one example.\n\n3. The Feelings conversation, with one example.\n\n4. The Identity conversation, with one example.", rubric:["I said that a hard conversation has three conversations inside it","I named and explained the “What happened?” conversation","I named and explained the Feelings conversation","I named and explained the Identity conversation","I gave an example for each one"], model:"Hard conversations are really three conversations at once."},
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -227,7 +227,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"One conflict, five answers", body:[
-      {lead:"Hana and Sione are the only two designers in a small agency. Only one of them can take the last week of December off. Both want it."},
+      {lead:"Imagine Hana and Sione, the only two designers in a small agency. Only one of them can take the last week of December off. Both want it."},
       "Here are five ways Sione could answer when Hana raises it:",
       {ex:"1 “I asked first, so the week is mine. End of story.”\n2 “Oh, you take it. It’s fine, really.”\n3 “Let’s not talk about it now. Maybe the boss will decide.”\n4 “How about you take Monday to Wednesday, and I take Thursday and Friday?”\n5 “That week matters to both of us. Can we each say why, and look for an answer that works for both?”", label:"Five answers to the same problem"},
       "Each answer is a different **conflict style**. By the end of this lesson, you will be able to name all five and say when each one fits."
@@ -371,7 +371,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Prepare, don’t script", body:[
-      {lead:"Ines shares an apartment with Yusuf. For a month, Yusuf’s partner has stayed over almost every night. Ines feels crowded, and she pays half the bills for what is now a home for three."},
+      {lead:"Suppose Ines shares an apartment with Yusuf. For a month, Yusuf’s partner has stayed over almost every night. Ines feels crowded, and she pays half the bills for what is now a home for three."},
       "Ines wants to talk to Yusuf. If she goes in without preparing, she may say what she feels in the moment: “You’ve basically moved her in without asking me!” If she writes a full script, she may sound like she is reading a speech.",
       "This lesson shows a middle way: short notes on a **preparation card**, and one prepared opening sentence. The notes keep you clear. Because you are not reading a script, you can listen."
     ]},
@@ -515,7 +515,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Two ways to say it", body:[
-      {lead:"Aiko sits next to Leon at work. Leon takes long, loud phone calls at his desk. Aiko can’t hear her own calls with customers."},
+      {lead:"Picture Aiko, who sits next to Leon at work. Leon takes long, loud phone calls at his desk. Aiko can’t hear her own calls with customers."},
       {ex:"Version A: “Leon, you’re so inconsiderate. You’re always on loud calls, and you never think about anyone else.”\n\nVersion B: “Leon, when you take long calls at your desk, I can’t hear my customers on my calls. Could you use the phone booth for the long ones?”", label:"Two versions"},
       "Version A attacks who Leon **is**. He will probably defend himself: “I’m not inconsiderate! What about your coffee breaks?” Version B describes what he **does** and what it changes for Aiko. It ends with a clear request. Leon may still feel a little embarrassed, but he has something he can do."
     ]},
@@ -681,7 +681,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
       {ol:["E. Possible rewrite: “You told the waiter to hurry up three times and didn’t say thank you.”","O.","E. Possible rewrite: “He stayed three extra hours to help a colleague on Thursday.”","O.","E. Possible rewrite: “The new intern hasn’t started the task I gave her on Monday.”"]},
-      "Your invented details will differ. Check that each rewrite could be confirmed by a camera or a calendar."
+      "Your details will differ. Check that each rewrite could be confirmed by a camera or a calendar."
     ]},
     {h:"Requests, not demands", body:[
       "A good [[nvc-request|request]] is specific, positive (what to do, not what to stop) and possible right now. “Would you be willing to…?” is a common start.",
@@ -801,7 +801,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Why “no” is hard", body:[
-      {lead:"Wanjiru teaches at an elementary school. For the third year in a row, the principal asks her to run the after-school club. She is exhausted, and she has started an evening course."},
+      {lead:"Imagine Wanjiru, a teacher at an elementary school. For the third year in a row, the principal asks her to run the after-school club. She is exhausted, and she has started an evening course."},
       "Many people find it hard to say no. We want to be liked. We feel guilty. We worry about the relationship, or about our job. In some families and workplaces, saying no directly feels rude.",
       "But a yes you don’t mean has costs too. You may do the task badly, feel resentful, or cancel at the last minute. Lesson 2 called this the risk of accommodating while you feel angry.",
       {key:"An honest, kind no is often better for both people than a resentful yes."}
@@ -942,7 +942,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Two apologies", body:[
-      {lead:"Kalani promised to pick up her friend Noor at the airport at midnight. She forgot. Noor waited an hour, alone, then paid for a taxi."},
+      {lead:"Say Kalani promised to pick up her friend Noor at the airport at midnight, and she forgot. Noor waited an hour, alone, then paid for a taxi."},
       {ex:"Apology A: “I’m sorry if you were upset. But you know how busy I’ve been. Anyway, you got home fine, right?”\n\nApology B: “I forgot to pick you up last night. You waited alone for an hour and paid for a taxi, and that’s my fault. I’m really sorry. I put the reminder on the wrong day. I’d like to pay you back for the taxi. From now on, I’ll confirm the day before.”", label:"Two apologies for the same mistake"},
       "Apology A uses the word “sorry”, but it doubts Noor’s feelings (“if you were upset”), gives an excuse (“busy”) and makes the problem small. Apology B says what happened, takes responsibility, explains without excusing, and offers to repair."
     ]},
@@ -1083,7 +1083,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Vague and specific", body:[
-      {lead:"Mariana leads a sales team. Tomasz is good with clients, but his presentations run about 20 minutes over the time planned."},
+      {lead:"Imagine Mariana leads a sales team. Tomasz is good with clients, but his presentations run about 20 minutes over the time planned."},
       {ex:"Vague: “Tomasz, you need to be more professional with time.”\n\nSpecific: “Tomasz, in Tuesday’s meeting with the hospital group, the presentation ran 25 minutes over. Two of their managers left before your pricing slide, and they were the ones who decide. What do you think happened with the timing?”", label:"Two ways to give the same feedback"},
       "The vague version is a judgment (“not professional”). Tomasz may feel hurt, and he still doesn’t know what to change. The specific version says when, what he did, and what it changed. Then it asks for his view."
     ]},
@@ -1222,7 +1222,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Why feedback is hard to hear", body:[
-      {lead:"Olga works in customer support. In her review, her manager, Hiroshi, says her emails to customers are “a bit cold”. Olga feels her face get hot."},
+      {lead:"Picture Olga, who works in customer support. In her review, her manager, Hiroshi, says her emails to customers are “a bit cold”. Olga feels her face get hot."},
       "Stone and Heen make a simple point: the receiver decides what to do with feedback. You can’t control how well people give it. You **can** learn to receive it well, even when it is badly given.",
       "That doesn’t mean you must accept everything. It means you understand it first, and then decide."
     ]},
@@ -1363,7 +1363,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"A heated moment", body:[
-      {lead:"Esperanza works at the front desk of a busy clinic. Mr. Novak has waited ninety minutes. He walks up to the desk and raises his voice."},
+      {lead:"Suppose Esperanza works at the front desk of a busy clinic. Mr. Novak has waited ninety minutes. He walks up to the desk and raises his voice."},
       {ex:"Mr. Novak: “This is ridiculous! I’ve been sitting here for an hour and a half!”\n\nVersion A, Esperanza: “Sir, calm down. Everyone has to wait. It’s not my fault.”\n\nVersion B, Esperanza (quietly, slowly): “You’ve been waiting an hour and a half. That’s a long time, and I can see you’re frustrated. Let me check where you are on the list right now.”", label:"Two answers"},
       "Version A is not rude on paper, but each sentence pushes back. Mr. Novak will probably get louder. Version B doesn’t agree that anyone did something wrong. It names what happened, names the feeling, and offers an action."
     ]},
@@ -1512,7 +1512,7 @@ ICA.addUnit({
       "Plan for three possible turns too: **pushback** (an “and” sentence, or a calm repeat), **heat** (a lower voice, an acknowledgment, or a break), and **your own part** (a short, real apology if you contributed)."
     ]},
     {h:"A worked plan: Ines and Yusuf", body:[
-      "In lesson 3, Ines prepared to talk with her roommate Yusuf about his partner staying over most nights. Here is her full plan.",
+      "Remember our practice case from lesson 3? Ines prepared to talk with her roommate Yusuf about his partner staying over most nights. Here is her full plan.",
       {ex:"Open: “Can we talk about how we share the apartment? I think we’ve seen the last month differently.”\nWhat happened and its impact: Maya has stayed 24 of 30 nights. Water bill up 40%. I feel crowded, and I’m worried about money. My part: I didn’t say anything for a month.\nListen: “How has it been for you?” Paraphrase what he says.\nSolve: my interests are fair bills, the bathroom before work, quiet evenings. Options: Maya pays a share; bathroom schedule; two guest-free nights.\nNext step: try it for a month, check on the 1st.\nIf pushback (“You never said anything!”): “That’s true, and I’m sorry I waited. I’m saying it now because it matters to me.”\nIf heat: “I don’t want to argue. Can we take a break and talk again after dinner?”", label:"Ines’s conversation map"},
       "The whole plan fits on one phone screen. Only the opening is written word for word. The rest is short notes."
     ]},
@@ -1552,7 +1552,7 @@ ICA.addUnit({
       "Then play your **starting** take from lesson 1 and this **final** take, one after the other (the Speaking Lab shows them side by side). In your notes, compare them with the six rubric lines. Write two things that improved and one thing to keep practicing. A model comparison is in the next part."
     ]},
     {h:"Compare the two takes", body:[
-      {ex:"Start: I began with “So, the numbers are always late,” which sounded like blame. No request: I just said it was “a problem”. I didn’t ask for Jordan’s view. My voice got fast at the end.\nFinal: I opened with the topic, gave the three Fridays and the late report, said I felt stressed, and asked for numbers by Thursday noon or a plan if that’s hard. I asked “How does Thursday look on your side?” My voice was slower and steadier.\nImproved: specific facts instead of “always”; a clear request.\nKeep practicing: I still said “but” once; I want to use “and”.", label:"Model comparison (one learner’s notes)"},
+      {ex:"Start: I began with “So, the numbers are always late,” which sounded like blame. No request: I just said it was “a problem”. I didn’t ask for Jordan’s view. My voice got fast at the end.\nFinal: I opened with the topic, gave the three Fridays and the late report, said I felt stressed, and asked for numbers by Thursday noon or a plan if that’s hard. I asked “How does Thursday look on your side?” My voice was slower and steadier.\nImproved: specific facts instead of “always”; a clear request.\nKeep practicing: I still said “but” once; I want to use “and”.", label:"Model comparison (example notes)"},
       "Every comparison is different. Small, specific changes are real progress. If a take sounds worse in some way, that is useful too: it shows what to practice next."
     ]},
     {h:"Keeping the skill", body:[
@@ -1667,7 +1667,7 @@ ICA.addUnit({
       {key:"Say no to the request, not to the person."}],
      builder:["Four ways to answer a request: **passive** (a reluctant yes), **aggressive** (an attack), **passive-aggressive** (yes in words, no in actions) and **assertive** (clear about your needs while respecting theirs).",
       "William Ury, in *The Power of a Positive No* (2007), suggests a three-part structure, “Yes! No. Yes?”: say yes to your own interests, give a clear, matter-of-fact no, then make a proposal the other person might accept. His template: “Because I stand for X, I say No to Y, and I propose Z.” Only offer what you are willing to do.",
-      "Over-explaining weakens a no, because each reason is something to argue with. Invented excuses damage trust."],
+      "Over-explaining weakens a no, because each reason is something to argue with. Made-up excuses damage trust."],
      pro:["Buy time only when you really need it, and give a time: “Let me check and tell you by three.” When someone pushes, acknowledge them and repeat the same answer without new excuses. Assertiveness trainers call this the “broken record”, a phrase linked to Manuel J. Smith’s *When I Say No, I Feel Guilty* (1975). The same rule works the other way: when you hear a no, accept it; asking again and again is pressure.",
       "A personal limit (a boundary) says what **you** will do, not what the other person must do: “I don’t answer work calls after nine.” It protects you; it is not a punishment.",
       "Indirect refusals (“That might be difficult”) are clear among people who share the habit, but can sound like a maybe to others. Add a clarity check. With someone who has power over you, naming the choice often works better than a flat no: “I can do two of these three this week. Which two matter most?”",

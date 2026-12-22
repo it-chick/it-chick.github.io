@@ -49,7 +49,7 @@ ICA.addUnit({
         "**参考文献**: the sources you used (see {{japanese-references}})."
       ]},
       "The written style matters. A レジュメ is written, so it uses [[dearu-tai|である体]] or short noun-ending lines (*体言止め*, ending on a noun, such as 「調査の目的」), with bullets (・). Your talk is spoken, in [[desu-masu-tai|です・ます体]]. Don’t write the レジュメ as a script in full です・ます sentences: listeners then try to read and listen at once.",
-      {ex:"〇〇演習　第5回\n発表者：チェン・ウェイ（経済学部3年）\n\n大学生のアルバイトと学業の両立\n\n1. 背景と目的\n・多くの大学生がアルバイトをしている\n・目的：アルバイト時間と学業への影響を調べる\n2. 方法\n・本学の学生100名へのアンケート調査\n3. 結果\n・学年が上がるにつれて、アルバイト時間は減少\n4. 論点\n・なぜ減少するのか（就職活動か、卒業研究か）\n\n参考文献\n山本花子（2020）『大学生の生活時間』〇〇出版", mono:true, label:"Example: the top of a レジュメ (invented)"},
+      {ex:"〇〇演習　第5回\n発表者：チェン・ウェイ（経済学部3年）\n\n大学生のアルバイトと学業の両立\n\n1. 背景と目的\n・多くの大学生がアルバイトをしている\n・目的：アルバイト時間と学業への影響を調べる\n2. 方法\n・本学の学生100名へのアンケート調査\n3. 結果\n・学年が上がるにつれて、アルバイト時間は減少\n4. 論点\n・なぜ減少するのか（就職活動か、卒業研究か）\n\n参考文献\n山本花子（2020）『大学生の生活時間』〇〇出版", mono:true, label:"Example: the top of a レジュメ (practice data)"},
       {warn:"Habits differ between fields and ゼミ (some want B4 paper, a set font size or a slide deck instead). Ask your teacher or a [先輩]{せんぱい} (a senior student) for a past レジュメ and copy its format."}
     ]},
     {h:"The shape of a talk", body:[
@@ -709,7 +709,7 @@ ICA.addUnit({
       {tip:"Put the important things where they are seen: the topic in the 件名, the purpose in the first lines. A professor should be able to tell from the first three lines what you need and by when."}
     ]},
     {h:"A model email", body:[
-      "Leila is a third-year student who wants to discuss her graduation thesis topic with her supervisor ([[shidou-kyouin|[指導教員]{しどうきょういん}]]). Read it once for the parts, then once for the keigo.",
+      "Imagine Leila, a third-year student who wants to discuss her graduation thesis topic with her supervisor ([[shidou-kyouin|[指導教員]{しどうきょういん}]]). Read her email once for the parts, then once for the keigo.",
       {ex:"件名：卒業論文のテーマについてのご相談（経済学部3年　レイラ・ハサン）\n\n山田先生\n\nお世話になっております。\n経済学部経済学科3年のレイラ・ハサンです。\n\n卒業論文のテーマについてご相談したく、ご連絡いたしました。\n\n現在、「地方都市における外国人住民の就労」をテーマに考えておりますが、調査の対象をどこまで絞るべきか迷っております。\nつきましては、15分ほどお時間をいただけないでしょうか。\n\n来週は、以下の時間であれば伺うことができます。\n・月曜日　13時～17時\n・水曜日　10時～12時\n\nご都合のよい日時をお知らせいただけますと幸いです。なお、オフィスアワーに伺うことも可能です。\n\nお忙しいところ恐れ入りますが、どうぞよろしくお願いいたします。\n\n――――――――――\nレイラ・ハサン\n〇〇大学　経済学部経済学科3年\n学籍番号：E2304512\nメール：e2304512@〇〇.ac.jp", mono:true, label:"Model email: asking for a meeting"},
       {list:[
         "**ご相談したく、ご連絡いたしました**: ご相談する is ご〜する (謙譲語Ⅰ), because the consulting goes toward the professor. ご連絡いたしました is ご〜いたす, which is both 謙譲語Ⅰ (the message goes to the professor) and 謙譲語Ⅱ (polite to her reader), as in lesson 3. 〜したく is a written way of saying 〜したいと思って (“because I would like to…”).",

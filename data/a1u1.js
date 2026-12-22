@@ -1084,7 +1084,7 @@ ICA.addUnit({
       ]},
     ]},
     {h:"One team, four habits", body:[
-      {ex:"Chidi (in Lagos), Camila (in São Paulo), Ji-woo (in Seoul) and Ethan (in Toronto) start a project on video. In the first meeting, Ethan asks, “Any concerns?” and hears silence, so he moves on. Later he learns that Ji-woo had a serious concern about the timeline, and Camila had several ideas. Ji-woo prefers to raise problems one to one. Camila was waiting for a pause that never came.\n\nIn the second meeting, Ethan tries three changes. He sends the agenda a day early. He asks each person by name for one risk. And he adds, “You can also message me after the call.” This time all the concerns come out.", label:"Example: one team, four habits"},
+      {ex:"Imagine that Chidi (in Lagos), Camila (in São Paulo), Ji-woo (in Seoul) and Ethan (in Toronto) start a project on video. In the first meeting, Ethan asks, “Any concerns?” and hears silence, so he moves on. Later he learns that Ji-woo had a serious concern about the timeline, and Camila had several ideas. Ji-woo prefers to raise problems one to one. Camila was waiting for a pause that never came.\n\nIn the second meeting, Ethan tries three changes. He sends the agenda a day early. He asks each person by name for one risk. And he adds, “You can also message me after the call.” This time all the concerns come out.", label:"Example: one team, four habits"},
       "Ethan didn’t need a theory about each country. He needed to notice that silence didn’t mean agreement, and to give more than one way to speak up."
     ]},
     {h:"Your turn 1: plain international English", body:[
@@ -1240,7 +1240,7 @@ ICA.addUnit({
       ]},
       "Respect isn’t the same as agreeing or staying quiet. You can say “I disagree” clearly and respectfully. Unit 7 of this track covers difficult conversations, and Unit 11 covers disagreement and debate.",
       {h:"Your turn 1"},
-      "Read this short talk from a team meeting. In your notes, list each ethical problem you find and say whether it is about honesty, respect or responsibility.",
+      "Imagine Marco gives this short talk in a team meeting. In your notes, list each ethical problem you find and say whether it is about honesty, respect or responsibility.",
       {ex:"Marco: “Quick update on the newsletter. Readers love it: we got some really nice emails. Opening rates are basically fine. The delay last month was the design team’s fault, as usual; you know how slow they are. Anyway, I came up with the idea of a weekly tips section, which should double our readers.”\n\n(Facts Marco knows: there were 3 positive emails and 15 complaints. Opening rates fell from 40% to 25%. The delay happened because Marco sent the text late. The tips idea came from Farah in last week’s meeting.)", label:"Your turn 1: Marco’s update"},
       "The answers are at the start of the next part."
     ]},
@@ -1383,7 +1383,7 @@ ICA.addUnit({
       "So the goal is not zero fillers. It is **fewer, and in the right places**. Too many fillers can make listeners lose the thread or think you are unsure. A silent pause usually does the same job more calmly.",
       {table:[["Keep","Cut or replace with a pause"],["An occasional “um” while you search for a word","Fillers at the start of almost every sentence"],["“So,” to start a new part","“Like” or “you know” in the middle of key facts"],["“Well,” before a careful answer","A filler right before your main point, which weakens it"]]},
       {h:"Your turn 1"},
-      "Read this transcript of the opening of a self-introduction. In your notes, (a) count the fillers, (b) mark the two that do the most damage, and (c) rewrite the opening with pauses (…) in their place.",
+      "Imagine that Daniel opens his self-introduction like this. In your notes, (a) count the fillers, (b) mark the two that do the most damage, and (c) rewrite the opening with pauses (…) in their place.",
       {ex:"“Um, so, hi, I’m, like, Daniel, and, um, I basically work in, you know, logistics, kind of, um, at a warehouse? And, so, yeah, I joined the club because, um, I, like, want to get better at, um, speaking, basically.”", label:"Your turn 1: Daniel’s opening"},
       "The answers are at the start of the next part."
     ]},
@@ -1425,7 +1425,7 @@ ICA.addUnit({
       "If your after-take is only a little better, that is real progress. Change in speaking comes from many small takes, not one big leap."
     ]},
     {h:"Daniel’s after-take: who he is", body:[
-      "Here is a model after-take by Daniel, whose opening you edited in Your turn 1. Compare it with his starting opening: “Um, so, hi, I’m, like, Daniel…”",
+      "Here is a model after-take for Daniel, whose opening you edited in Your turn 1. Compare it with his starting opening: “Um, so, hi, I’m, like, Daniel…”",
       {ex:"“Hi, everyone. I’m Daniel. I work in logistics, at a warehouse near the port. That means I spend my days making sure things arrive where they should, on time. Some days it’s furniture, some days it’s bananas. Last week it was two thousand rubber ducks for a charity race, which I think is my favorite delivery so far.\n\nI’ve been there for six years. I started by loading trucks, and now I plan the routes for a team of twenty drivers and packers. I like the job because every day is a small puzzle, and when the puzzle works, people get what they need.”", label:"Model after-take, part 1"}
     ]},
     {h:"Daniel’s after-take: what he enjoys and why he joined", body:[

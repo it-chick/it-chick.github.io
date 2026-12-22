@@ -890,7 +890,7 @@ ICA.addUnit({
                 ["c) Undamaged", "1 − 0.08", "0.92"]
               ]
             },
-            "Many real questions involve two things at once: a reminder and attendance, a vaccine and an infection, a course format and a pass. A [[crosstab|two-way table]] of counts is the clearest way to handle them. Here are 1,000 clinic appointments (invented data):",
+            "Many real questions involve two things at once: a reminder and attendance, a vaccine and an infection, a course format and a pass. A [[crosstab|two-way table]] of counts is the clearest way to handle them. Here are 1,000 clinic appointments (practice data):",
             {
               table:[
                 ["", "Attended", "Missed", "Total"],
@@ -1012,7 +1012,7 @@ ICA.addUnit({
         {
           id:"t3u11-l2-x9",
           type:"number",
-          q:"A survey finds that 0.35 of adults in a town own a dog (invented). What is the probability that a randomly chosen adult does **not** own a dog?",
+          q:"Suppose a survey finds that 0.35 of adults in a town own a dog. What is the probability that a randomly chosen adult does **not** own a dog?",
           answer:0.65,
           tol:0.001,
           unit:"",
@@ -1026,7 +1026,7 @@ ICA.addUnit({
         {
           id:"t3u11-l2-x10",
           type:"number",
-          q:"A gym records 400 members (invented): 150 swim and use weights, 90 swim only, 100 use weights only, and 60 do neither. What is the **marginal** probability that a randomly chosen member swims? Give a decimal.",
+          q:"Suppose a gym records 400 members: 150 swim and use weights, 90 swim only, 100 use weights only, and 60 do neither. What is the **marginal** probability that a randomly chosen member swims? Give a decimal.",
           answer:0.6,
           tol:0.001,
           unit:"",
@@ -1042,7 +1042,7 @@ ICA.addUnit({
         {
           id:"t3u11-l2-x2",
           type:"number",
-          q:"A college records 200 students’ results by course format (invented): online 80 students (60 passed, 20 failed); in person 120 students (96 passed, 24 failed). A student is picked at random. What is **P(online or failed)**?",
+          q:"Imagine a college records 200 students’ results by course format: online 80 students (60 passed, 20 failed); in person 120 students (96 passed, 24 failed). A student is picked at random. What is **P(online or failed)**?",
           answer:0.52,
           tol:0.001,
           unit:"",
@@ -1148,7 +1148,7 @@ ICA.addUnit({
             },
             "Look at the first and last lines. Only 8% of reminded appointments were missed. Yet 44% of missed appointments had a reminder. Both are true. Swapping what you condition on changes the answer completely. In a courtroom, this swap is called the prosecutor’s fallacy.",
             {h:"Your turn 1"},
-            "A garden club has 120 members (invented). 40 grow tomatoes, and 30 of those also grow beans. In all, 50 members grow beans. Work these out with your calculator, then compare with the answers on the next card.",
+            "Picture a garden club with 120 members. 40 grow tomatoes, and 30 of those also grow beans. In all, 50 members grow beans. Work these out with your calculator, then compare with the answers on the next card.",
             {ex:"a) P(beans | tomatoes)\nb) P(tomatoes | beans)\nc) P(beans), for any member", label:"Your turn 1", mono:true}
           ]
         },
@@ -1346,7 +1346,7 @@ ICA.addUnit({
         {
           id:"t3u11-l2-x5",
           type:"mcq",
-          q:"A café looks at 200 orders (invented). 50 used oat milk, and 20 of those also included cake. Of the 150 orders without oat milk, 60 included cake. What can you say about “oat milk” and “cake”?",
+          q:"Say a café looks at 200 orders. 50 used oat milk, and 20 of those also included cake. Of the 150 orders without oat milk, 60 included cake. What can you say about “oat milk” and “cake”?",
           options:[
             {
               t:"They are independent in these data: 40% of orders include cake, with or without oat milk.",
@@ -1465,7 +1465,7 @@ ICA.addUnit({
               ]
             },
             "A discrete random variable is described by its [[probability-distribution|probability distribution]] (Lesson 1). That is a list of every possible value with its probability. Each probability is between 0 and 1, and together they add up to exactly 1.",
-            "A small bakery recorded how many custom cakes were ordered per day over 200 days (invented data). It uses the shares as probabilities:",
+            "A small bakery recorded how many custom cakes were ordered per day over 200 days (practice data). It uses the shares as probabilities:",
             {
               table:[
                 ["Cakes ordered (x)", "Probability P(x)"],
@@ -1549,10 +1549,10 @@ ICA.addUnit({
             {h:"Answer to Your turn 3"},
             {ex:"Average prize per spin = 8 × 1/5 = 1.60\nExpected gain          = 1.60 − 2 = −0.40 per game", label:"Answer", mono:true},
             "Over 100 games you would pay 200 and win about 20 prizes worth 160, losing about 40. If you got +6, you used the gain on a win (8 − 2) without weighting it by its chance.",
-            "Lotteries work the same way. Here is an **invented**, simplified lottery: pick 6 numbers from 49; a ticket costs 2; matching all 6 wins 5,000,000 and matching exactly 3 wins 10. There are 13,983,816 equally likely sets of 6 numbers. The chance of matching exactly 3 is about 0.01765, roughly 1 in 57. (It comes from counting the ways to match exactly 3 of the 6; you don’t need to do that count here.)",
+            "Lotteries work the same way. Imagine a simplified lottery: pick 6 numbers from 49; a ticket costs 2; matching all 6 wins 5,000,000 and matching exactly 3 wins 10. There are 13,983,816 equally likely sets of 6 numbers. The chance of matching exactly 3 is about 0.01765, roughly 1 in 57. (It comes from counting the ways to match exactly 3 of the 6; you don’t need to do that count here.)",
             {
               ex:"Jackpot: 5,000,000 × 1/13,983,816\n           ≈ 0.3576\nThree:     10 × 0.01765 ≈ 0.1765\nPrizes on average       ≈ 0.5341\nE(gain) = 0.5341 − 2    ≈ −1.47\n          per ticket",
-              label:"An invented lottery",
+              label:"A simplified lottery",
               mono:true
             },
             "Real lotteries have more prize levels and jackpots that change, but the pattern is typical: on average, a large share of the ticket price isn’t paid back. That doesn’t make playing silly for everyone, since people buy fun and hope. Expected value tells you the price of that hope.",
@@ -1564,7 +1564,7 @@ ICA.addUnit({
         {
           id:"t3u11-l3-x1",
           type:"number",
-          q:"Over a long season, a soccer team’s goals per match have this distribution (invented): 0 goals 0.25, 1 goal 0.35, 2 goals 0.25, 3 goals 0.15. What is the expected number of goals per match?",
+          q:"Suppose that over a long season, a soccer team’s goals per match have this distribution: 0 goals 0.25, 1 goal 0.35, 2 goals 0.25, 3 goals 0.15. What is the expected number of goals per match?",
           answer:1.3,
           tol:0.001,
           unit:"goals",
@@ -1715,7 +1715,7 @@ ICA.addUnit({
         {
           h:"Insurance: paying for less spread",
           body:[
-            "Insurance turns expected value around. Suppose (invented figures) phone insurance costs 60 a year, and there is a 5% chance in a year that the phone needs a 600 repair.",
+            "Insurance turns expected value around. Suppose (practice figures) phone insurance costs 60 a year, and there is a 5% chance in a year that the phone needs a 600 repair.",
             {
               table:[
                 ["Choice", "Expected cost", "Spread (SD)", "Worst case"],
@@ -2288,7 +2288,7 @@ ICA.addUnit({
         {
           h:"The Binomial chances challenge",
           body:[
-            "Now the first real Data Lab challenge of this unit. A seed packet claims that 90% of its seeds sprout, and Ana plants 20. The challenge asks you to **store** three answers with `<-` (Lesson 3), then print one of them. Three tips:",
+            "Now the first real Data Lab challenge of this unit. Imagine a seed packet that claims 90% of its seeds sprout, and Ana plants 20. The challenge asks you to **store** three answers with `<-` (Lesson 3), then print one of them. Three tips:",
             {
               list:[
                 "The box starts with two note lines (they begin with `#`), then the three names, each followed by `<-`. Finish each of those three lines, then add a fourth line, `at_most_14`, to print it.",
@@ -2468,7 +2468,7 @@ ICA.addUnit({
         {
           h:"Assume the claim, then ask how surprising",
           body:[
-            {lead:"A seed packet claims that 90% of its seeds sprout. Ana plants 20, and only 14 sprout. Bad luck, or a false claim?"},
+            {lead:"Imagine a seed packet that claims 90% of its seeds sprout. Ana plants 20, and only 14 sprout. Bad luck, or a false claim?"},
             "You can’t prove anything from one packet. But you can ask a sharp question: **if the claim were true**, how often would 14 or fewer sprout? If each seed sprouts independently with p = 0.9, then the count is X ~ B(20, 0.9), with mean 20 × 0.9 = 18 and SD √(20 × 0.9 × 0.1) = 1.34.",
             {
               ex:"P(X ≤ 14) = 0.0113\n=BINOM.DIST(14,20,0.9,TRUE)\npbinom(14, 20, 0.9)\n\nAbout 1 packet in 90 would do this badly\nif the claim were true.",
@@ -2886,7 +2886,7 @@ ICA.addUnit({
           {
             t:"Your own area questions",
             how:[
-              "Pick something that is roughly normal and has a known mean and SD, or use these invented commute times: mean 34 minutes, SD 5.",
+              "Pick something that is roughly normal and has a known mean and SD, or use these practice commute times: mean 34 minutes, SD 5.",
               "In the Data Lab, store them first: `m <- 34` and `s <- 5`. Then use `pnorm(…, m, s)` for three questions: a left area (under 30 minutes), a right area (over 45) and a between area (30 to 40).",
               "Check one answer with a z-score and the table in the lesson."
             ],
@@ -2993,10 +2993,10 @@ ICA.addUnit({
                 ["Sums and averages of many independent values", "Counts of rare events, near zero"]
               ]
             },
-            "One warning sign is a model that predicts impossible values. Suppose a clinic’s waiting times (invented) have mean 13.1 minutes and SD 9.0. A normal model would put `pnorm(0, 13.1, 9)` = 0.073, or 7.3% of waits, **below zero minutes**. That is nonsense. Waiting times have a long right tail, and the normal model doesn’t fit.",
+            "One warning sign is a model that predicts impossible values. Suppose a clinic’s waiting times have mean 13.1 minutes and SD 9.0. A normal model would put `pnorm(0, 13.1, 9)` = 0.073, or 7.3% of waits, **below zero minutes**. That is nonsense. Waiting times have a long right tail, and the normal model doesn’t fit.",
             "A second check uses the 68–95–99.7 rule: count the share of your data within 1, 2 and 3 SDs of the mean. Shares far from 68%, 95% and 99.7% mean the shape isn’t normal. Real data also often have more extreme values than a normal curve predicts, so treat normal areas far out in the tails (beyond about 3 SDs) with extra care.",
             {h:"Your turn 3"},
-            "In the Data Lab, type and run `pnorm(0, 13.1, 9)`. You should see `[1] 0.07275776`. Then try a model for adult heights (invented): mean 165 cm, SD 7. Type `pnorm(0, 165, 7)`. You should see `[1] 3.785123e-123`. R writes very small numbers this way: `e-123` means the decimal point moves 123 places to the left, so the number is practically 0. The model predicts no negative heights, so there is no warning sign here.",
+            "In the Data Lab, type and run `pnorm(0, 13.1, 9)`. You should see `[1] 0.07275776`. Then try a practice model for adult heights: mean 165 cm, SD 7. Type `pnorm(0, 165, 7)`. You should see `[1] 3.785123e-123`. R writes very small numbers this way: `e-123` means the decimal point moves 123 places to the left, so the number is practically 0. The model predicts no negative heights, so there is no warning sign here.",
             {key:"NORM.INV and qnorm turn an area to the left into a value. Use them for cut-offs and targets, but only after checking that a normal model fits the data."}
           ]
         }
@@ -3350,7 +3350,7 @@ ICA.addUnit({
       id:"t3u11-cp03",
       lesson:"t3u11-l8",
       level:1,
-      q:"A library’s records for 250 borrowers (invented): 100 are students, and 60 of those students borrowed e-books. In all, 90 borrowers borrowed e-books. Which fraction is **P(e-book | student)**?",
+      q:"Imagine a library’s records for 250 borrowers: 100 are students, and 60 of those students borrowed e-books. In all, 90 borrowers borrowed e-books. Which fraction is **P(e-book | student)**?",
       options:[
         {t:"60 ÷ 250", why:"That is the joint probability P(student and e-book). “Given student” makes the 100 students the denominator."},
         {t:"60 ÷ 90", why:"That is P(student | e-book): of the e-book borrowers, the share who are students. The condition is reversed."},
@@ -3480,7 +3480,7 @@ ICA.addUnit({
       id:"t3u11-cp11",
       lesson:"t3u11-l13",
       level:3,
-      q:"Adults’ weights have SD 15 kg (invented). For 12 people chosen independently, what is the SD of their **total** weight, the number an elevator engineer cares about?",
+      q:"Suppose adults’ weights have SD 15 kg. For 12 people chosen independently, what is the SD of their **total** weight, the number an elevator engineer cares about?",
       options:[
         {t:"About 4.3 kg", why:"That is 15 ÷ √12, the SD of their **average** weight. For a total, the SD grows with √n."},
         {t:"180 kg", why:"That is 15 × 12. Spreads don’t simply add: high and low weights partly cancel."},
@@ -4261,7 +4261,7 @@ ICA.addUnit({
       id:"t3u11-q11",
       lesson:"t3u11-l8",
       level:2,
-      q:"A survey of 400 adults (invented): of 200 under 40, 50 cycle to work; of 200 aged 40 or over, 30 cycle. What is **P(cycles | under 40)**?",
+      q:"Imagine a survey of 400 adults: of 200 under 40, 50 cycle to work; of 200 aged 40 or over, 30 cycle. What is **P(cycles | under 40)**?",
       options:[
         {t:"0.25", ok:true, why:"Look only at the 200 people under 40: 50 of them cycle. 50 ÷ 200 = 0.25."},
         {t:"0.125", why:"0.125 is 50 ÷ 400, the joint probability P(under 40 and cycles)."},
@@ -4693,7 +4693,7 @@ ICA.addUnit({
       id:"t3u11-q40",
       lesson:"t3u11-l12",
       level:2,
-      q:"In an invented population, newborn weights are normal with mean 3.4 kg and SD 0.5 kg. Below what weight are the lightest 5%?",
+      q:"Suppose newborn weights in a population are normal with mean 3.4 kg and SD 0.5 kg. Below what weight are the lightest 5%?",
       options:[
         {t:"About 2.58 kg", ok:true, why:"`=NORM.INV(0.05,3.4,0.5)`: z = −1.645, so 3.4 − 1.645 × 0.5 ≈ 2.58 kg."},
         {t:"About 2.42 kg", why:"That uses z = −1.96, which leaves 2.5% below, not 5%."},
@@ -4793,7 +4793,7 @@ ICA.addUnit({
       id:"t3u11-q47",
       lesson:"t3u11-l1",
       level:2,
-      q:"A clinic recorded 240 first visits last year, and 18 of the patients did not come back for their follow-up. What is the best estimate of the chance that a new patient misses the follow-up?",
+      q:"Suppose a clinic recorded 240 first visits last year, and 18 of the patients did not come back for their follow-up. What is the best estimate of the chance that a new patient misses the follow-up?",
       options:[
         {t:"0.075", ok:true, why:"Relative frequency = 18 ÷ 240 = 0.075. Past cases give an estimate of the chance for a similar new case."},
         {t:"0.18", why:"That treats 18 as a percentage. It is a count: divide it by the 240 visits."},
@@ -4920,7 +4920,7 @@ ICA.addUnit({
       id:"t3u11-q56",
       lesson:"t3u11-l2",
       level:2,
-      q:"A table of 500 shoppers (invented) has these inside cells: paid by card and used a bag 180; paid by card, no bag 120; paid cash and used a bag 80; paid cash, no bag 120. What is P(used a bag), the marginal probability?",
+      q:"Suppose a table of 500 shoppers has these inside cells: paid by card and used a bag 180; paid by card, no bag 120; paid cash and used a bag 80; paid cash, no bag 120. What is P(used a bag), the marginal probability?",
       options:[
         {t:"0.52", ok:true, why:"Add the bag cells first: 180 + 80 = 260. Then 260 ÷ 500 = 0.52."},
         {t:"0.36", why:"0.36 is 180 ÷ 500, the joint probability P(card and bag). Cash shoppers with bags count too."},
@@ -5199,7 +5199,7 @@ ICA.addUnit({
       id:"t3u11-q76",
       lesson:"t3u11-l12",
       level:2,
-      q:"Delivery times (invented) have mean 2 days and SD 1.5 days. A normal model says 9% of deliveries take less than 0 days. What does this suggest?",
+      q:"Suppose delivery times have mean 2 days and SD 1.5 days. A normal model says 9% of deliveries take less than 0 days. What does this suggest?",
       options:[
         {
           t:"A normal model fits badly: the times have a floor at 0 and are probably skewed",

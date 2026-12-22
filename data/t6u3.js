@@ -72,7 +72,7 @@ ICA.addUnit({
             "Servers keep a **[[it-server-log|log]]**: a list of events with the time of each one. What does a server do when nobody is there? Read one day from the file server of a community center, and look for the answer.",
             {
               ex:"01:00  Backup started\n02:40  Backup finished: 0 errors\n03:00  Disk check: disk 2 of 4 is slow\n08:52  First file opened\n10:15  41 files open\n14:07  Access refused: volunteer09, folder “Finance”\n16:30  Storage 91% full\n22:15  Last file closed",
-              label:"Invented example: one day in a server log (shortened)",
+              label:"Example: one day in a server log (shortened)",
               mono:true
             },
             "Before you study any single line, look at the shape of the day. The night is full of work: copies and health checks. People use the server from about nine in the morning. A server is “not in use” for very few hours, and those hours are when it looks after itself.",
@@ -126,7 +126,7 @@ ICA.addUnit({
             "People expect a server that is 30% too busy to be 30% slower. It gets much worse than that, because the unanswered requests form a line, and the line keeps growing.",
             {
               ex:"The server can answer 20 requests a second.\nBetween 9:00 and 9:01, 26 arrive every second.\nToo many: 26 − 20 = 6 a second.\nAfter 60 seconds: 6 × 60 = 360 waiting.\nThe last person waits 360 ÷ 20 = 18 seconds.",
-              label:"Invented example: registration opens at 9:00",
+              label:"Example: registration opens at 9:00",
               mono:true
             },
             "Many people don’t wait 18 seconds. They press “reload,” and each reload is a new request. The line grows again. This is why ticket sites and exam-results pages often fail in the first few minutes, and why some of them put you in a numbered waiting room.",
@@ -398,7 +398,7 @@ ICA.addUnit({
             "Touch the bottom of a laptop after an hour of video. It is warm, because almost all the electricity that a computer uses ends up as heat. A server is no different, but it runs day and night, in a cabinet with many others.",
             {
               ex:"Six servers use 350 watts each: 6 × 350 = 2,100 watts.\nA small electric room heater uses about 1,500 watts.\nSo the cabinet heats the room like 1.4 heaters that never switch off.",
-              label:"Invented example: one small cabinet",
+              label:"Example: one small cabinet",
               mono:true
             },
             "Now imagine that room with the door closed and no cooling in summer. A computer that gets too hot first slows down. Then it switches itself off to save its parts. Disks may be damaged.",
@@ -422,7 +422,7 @@ ICA.addUnit({
           h:"Your turn 1: a server room in a basement",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a community center keeps its file server in a basement room. You visit the room on a wet day and make these notes.",
+            "**Practice case:** a community center keeps its file server in a basement room. You visit the room on a wet day and make these notes.",
             {
               ex:"One air conditioner. It is on, and the room feels cool.\nThe cabinet stands on the floor, near the lowest corner.\nA water pipe crosses the ceiling, above the cabinet.\nCardboard boxes in front of the cabinet’s air holes.\nTemperature alarm: yes. It beeps in the room.\nDoor: locked. Smoke alarm: tested in May.",
               label:"Your notes"
@@ -738,7 +738,7 @@ ICA.addUnit({
         {
           h:"Example: replacing an old file server",
           body:[
-            "**Practice case (invented):** a community center has a file server that is nine years old. The director asks a fair question: “Do we buy another one, or do we rent?” This table compares the two over five years. All the prices are invented.",
+            "**Practice case:** a community center has a file server that is nine years old. The director asks a fair question: “Do we buy another one, or do we rent?” This table compares the two over five years. The prices are practice figures.",
             {
               table:[
                 ["Over five years", "Buy", "Rent"],
@@ -765,7 +765,7 @@ ICA.addUnit({
             },
             {
               ex:"An exam-results site needs 10 servers in August and 2 in the other months.\nRent: $45 a month for each server. Buy: about $30 a month each, over its life.\n\nBuy 10 for the whole year: 10 × 30 × 12 = $3,600\nRent 2 all year: 2 × 45 × 12 = $1,080\nRent 8 more for August: 8 × 45 = $360\nRent in total: $1,440",
-              label:"Invented example: a jumpy need",
+              label:"Example: a jumpy need",
               mono:true
             },
             "Each rented server costs half as much again as a bought one, and renting still wins easily. The bought servers would do almost nothing for eleven months. The word for this give-and-take is [[cloud-elasticity|elasticity]]. If all ten servers were busy all year, buying would win: $3,600 against $5,400."
@@ -915,7 +915,7 @@ ICA.addUnit({
           id:"t6u3-l3-x3",
           after:2,
           type:"number",
-          q:"Compare over four years (invented prices). A shop can buy a server for $3,000, plus $40 a month for electricity and parts. Or it can rent one for $110 a month. How much does the cheaper choice save over the four years, before staff time?",
+          q:"Compare over four years (practice prices). A shop can buy a server for $3,000, plus $40 a month for electricity and parts. Or it can rent one for $110 a month. How much does the cheaper choice save over the four years, before staff time?",
           answer:360,
           tol:0,
           unit:"dollars",
@@ -1002,7 +1002,7 @@ ICA.addUnit({
             t:"A five-year table",
             how:[
               "Choose something that people buy or rent: photo storage, a car, tools, a printer, a music collection.",
-              "Make two columns. Write the first payment, the regular payments and the repairs for five years. If you don’t know a price, invent one and write “invented.”",
+              "Make two columns. Write the first payment, the regular payments and the repairs for five years. If you don’t know a price, make a guess and write “my guess.”",
               "Add a row for time: who looks after it, and for how many hours a month?",
               "Say whether the need is steady or jumpy, and make a choice. Add one thing that would change your mind."
             ],
@@ -1085,7 +1085,7 @@ ICA.addUnit({
             "There is a sum behind this. When a service needs every part of a chain, the parts’ downtimes add up.",
             {
               ex:"The internet line works 99% of the time.\nThe booking service works 99.9% of the time.\nThe front desk needs both: 0.99 × 0.999 = 0.989, or 98.9%.\nThe chain is weaker than its weakest part.",
-              label:"Invented example: a chain",
+              label:"Example: a chain",
               mono:true
             },
             "Two parts that can do the **same** job work the other way. If each one fails 1% of the time, and they fail for different reasons, both are down together only 0.01 × 0.01 of the time. That is 99.99% uptime from two ordinary parts. Having a spare that can take over is called redundancy. The switch from one part to the other is a **[[it-failover|failover]]**.",
@@ -1096,7 +1096,7 @@ ICA.addUnit({
           h:"Your turn 1: the café",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a café gets its internet from an office across the street. This is the path of a card payment:",
+            "**Practice case:** a café gets its internet from an office across the street. This is the path of a card payment:",
             {
               ex:"Two tills → one card reader → one switch → one cable across the street → the router in the office → one internet line → the payment company",
               label:"The path of a payment",
@@ -1157,7 +1157,7 @@ ICA.addUnit({
           h:"Your turn 2: how independent?",
           body:[
             {h:"Your turn 2"},
-            "Each of these invented organizations says that it has “two of everything.” Are the two really independent? What do they share?",
+            "Imagine three organizations. Each one says that it has “two of everything.” Are the two really independent? What do they share?",
             {
               ol:[
                 "A shop has two internet lines from two companies. Both come through one pipe under the street.",
@@ -1435,7 +1435,7 @@ ICA.addUnit({
             "Professionals write these as RPO and RTO, for *recovery point objective* and *recovery time objective*. The objective is what you promise. The bad day shows what you can really do.",
             {
               ex:"Director: “I don’t want to lose anything, and it should be back at once.”\nIT manager: “I can get close to that. It costs about as much as a second IT person. What can the café lose?”\nDirector: “The café? A day would be fine.”\nIT manager: “And the class registrations, in September?”\nDirector: “…An hour. No more.”",
-              label:"Invented example: a useful conversation at a community center"
+              label:"Example: a useful conversation at a community center"
             },
             "“Nothing, ever” isn’t an answer that anyone can build. “An hour in September, a day for the café” is."
           ]
@@ -1487,7 +1487,7 @@ ICA.addUnit({
         {
           h:"Example: a Friday test",
           body:[
-            "**Practice case (invented):** a community center copies its file server every night at 1 a.m. to a second machine. The report says “0 errors” every morning. On a slow Friday in February, the IT manager asks a coworker for a test: “Pretend that the file server is gone. Get me five files.” The manager chooses the files. The coworker uses only the backup and a separate laptop.",
+            "**Practice case:** a community center copies its file server every night at 1 a.m. to a second machine. The report says “0 errors” every morning. On a slow Friday in February, the IT manager asks a coworker for a test: “Pretend that the file server is gone. Get me five files.” The manager chooses the files. The coworker uses only the backup and a separate laptop.",
             {
               table:[
                 ["File", "Result"],
@@ -1506,7 +1506,7 @@ ICA.addUnit({
           h:"Your turn 2: read the plan",
           body:[
             {h:"Your turn 2"},
-            "**Practice case (invented):** this is the backup plan of a music school. Find four problems, and write one question or fix for each.",
+            "**Practice case:** this is the backup plan of a music school. Find four problems, and write one question or fix for each.",
             {
               ex:"1. The school’s shared drive is copied every night to a disk in the office.\n2. A live copy in the cloud updates every minute.\n3. If the backup fails, an email goes to the former office manager, who left in June.\n4. The backup has never been needed, so it has never been tried.\n5. The student list is copied weekly, on Sunday. New students sign up every day.",
               label:"Backup plan"
@@ -1791,7 +1791,7 @@ ICA.addUnit({
             },
             {
               ex:"A rented server: $30 a month, busy or not.\nA serverless function: $0.0004 for each run.\n\n2,000 runs a month: 2,000 × 0.0004 = $0.80\n200,000 runs a month: 200,000 × 0.0004 = $80\nSame price as the server at 30 ÷ 0.0004 = 75,000 runs",
-              label:"Invented example: when is it cheaper?",
+              label:"Example: when is it cheaper?",
               mono:true
             },
             "So “serverless is cheaper” is true for rare jobs and false for busy ones. There are two more costs. The first run after a quiet time may be slow, because the provider has to get everything ready. And the code is often written for one provider, so moving away takes work."
@@ -1820,7 +1820,7 @@ ICA.addUnit({
           h:"Your turn 1: what does this message mean?",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a community center uses an online booking system. Its director asks the company behind the system about the rush of registrations in September. A developer answers in a hurry, and forgets that the director isn’t technical:",
+            "**Practice case:** a community center uses an online booking system. Its director asks the company behind the system about the rush of registrations in September. A developer answers in a hurry, and forgets that the director isn’t technical:",
             {
               ex:"“Hi! No worries about September. We’re on containers in two zones, orchestrated, so we just scale out for the rush. The DB is managed, with replicas. Reminders are serverless, so they won’t slow anything down. Cheers, [name]”",
               label:"The developer’s message"
@@ -1915,7 +1915,7 @@ ICA.addUnit({
           id:"t6u3-l6-x2",
           after:2,
           type:"number",
-          q:"A serverless function costs $0.0005 for each run (an invented price). A shop runs it 12,000 times a month. A small server that could do the same work costs $25 a month. How much does the shop save with the function?",
+          q:"Suppose that a serverless function costs $0.0005 for each run. A shop runs it 12,000 times a month. A small server that could do the same work costs $25 a month. How much does the shop save with the function?",
           answer:19,
           tol:0.01,
           unit:"dollars",
@@ -2063,7 +2063,7 @@ ICA.addUnit({
       title:"Reading a cloud bill",
       minutes:60,
       hook:{
-        q:"Here is an invented example. A community center’s cloud bill went from $91.96 in April to $386.10 in June. The website looked the same, and nobody had bought anything. Where did most of the extra money go?",
+        q:"Imagine a community center. Its cloud bill went from $91.96 in April to $386.10 in June. The website looked the same, and nobody had bought anything. Where did most of the extra money go?",
         options:[
           "The provider raised its prices",
           "More visitors came to the site",
@@ -2088,7 +2088,7 @@ ICA.addUnit({
             },
             "You go to the IT manager and ask, “Did we buy something?” Often, the honest answer is, “No. I think I forgot something.”",
             "Perhaps every payment above $500 needs the director’s approval. This one is below the limit, so the card pays it, and no one is asked. That is how most cloud surprises work. Nobody decides to spend the money. The system simply doesn’t ask.",
-            "**Practice case (invented):** the bill in this lesson belongs to a community center, and it has round prices. Real bills have more lines and stranger names, but they are built in the same way. This one is for the website only. The center’s backups are with another provider and have their own bill."
+            "**Practice case:** the bill in this lesson belongs to a community center, and it has round prices. Real bills have more lines and stranger names, but they are built in the same way. This one is for the website only. The center’s backups are with another provider and have their own bill."
           ]
         },
         {
@@ -2120,7 +2120,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 346\"><defs><marker id=\"t6u3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"120\" y=\"12\" width=\"14\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"140\" y=\"23\" text-anchor=\"start\">April</text><rect class=\"d-gold\" x=\"200\" y=\"12\" width=\"14\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"220\" y=\"23\" text-anchor=\"start\">June</text><text class=\"s\" x=\"112\" y=\"64\" text-anchor=\"end\">Website server</text><rect class=\"d-lup\" x=\"120\" y=\"44\" width=\"43.2\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"169.2\" y=\"55\" text-anchor=\"start\">$36</text><rect class=\"d-gold\" x=\"120\" y=\"61\" width=\"43.2\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"169.2\" y=\"72\" text-anchor=\"start\">$36</text><text class=\"s\" x=\"112\" y=\"110\" text-anchor=\"end\">Test server</text><text class=\"s\" x=\"126\" y=\"101\" text-anchor=\"start\">$0</text><rect class=\"d-gold\" x=\"120\" y=\"107\" width=\"172.8\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"298.79999999999995\" y=\"118\" text-anchor=\"start\">$144</text><text class=\"s\" x=\"112\" y=\"156\" text-anchor=\"end\">Storage</text><rect class=\"d-lup\" x=\"120\" y=\"136\" width=\"12.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"138\" y=\"147\" text-anchor=\"start\">$10</text><rect class=\"d-gold\" x=\"120\" y=\"153\" width=\"12.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"138\" y=\"164\" text-anchor=\"start\">$10</text><text class=\"s\" x=\"112\" y=\"202\" text-anchor=\"end\">Old snapshots</text><rect class=\"d-lup\" x=\"120\" y=\"182\" width=\"6.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"132\" y=\"193\" text-anchor=\"start\">$5</text><rect class=\"d-gold\" x=\"120\" y=\"199\" width=\"72.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"198\" y=\"210\" text-anchor=\"start\">$60</text><text class=\"s\" x=\"112\" y=\"248\" text-anchor=\"end\">Data out</text><rect class=\"d-lup\" x=\"120\" y=\"228\" width=\"4.3\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"130.32\" y=\"239\" text-anchor=\"start\">$3.60</text><rect class=\"d-gold\" x=\"120\" y=\"245\" width=\"86.4\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"212.39999999999998\" y=\"256\" text-anchor=\"start\">$72</text><text class=\"s\" x=\"112\" y=\"294\" text-anchor=\"end\">Support</text><rect class=\"d-lup\" x=\"120\" y=\"274\" width=\"34.8\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"160.8\" y=\"285\" text-anchor=\"start\">$29</text><rect class=\"d-gold\" x=\"120\" y=\"291\" width=\"34.8\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"160.8\" y=\"302\" text-anchor=\"start\">$29</text><path class=\"d-ink\" d=\"M120 38 L120 314\" stroke-width=\"1.5\" fill=\"none\"/><text class=\"s\" x=\"170\" y=\"336\" text-anchor=\"middle\">With 10% tax: $91.96 in April, $386.10 in June</text></svg>",
               alt:"A bar chart that compares April and June, before tax. Website server: 36 dollars in both months. Test server: 0 in April, 144 in June. Storage: 10 in both. Old snapshots: 5 and 60. Data out: 3.60 and 72. Support: 29 in both. With 10 percent tax, the totals are 91.96 and 386.10 dollars.",
-              cap:"Three of the six lines explain the whole change (invented bill)."
+              cap:"Practice bill: three of the six lines explain the whole change."
             },
             "Three lines grew: 144 + 60 + 72 = $276. That is almost 79% of the June subtotal. The other three lines are exactly the same as before. So the question isn’t “Why is the cloud so expensive?” It is “What happened on these three lines?”"
           ]
@@ -2170,7 +2170,7 @@ ICA.addUnit({
           h:"Data that leaves",
           body:[
             "Many providers let you bring data in for free and charge when it goes out. This is called an **[[it-egress-fee|egress fee]]** (*egress* means “way out”). A visitor who looks at your page causes a little of it. A popular video causes a lot.",
-            "The same fee can appear on the day you leave. If you have 20,000 GB of files with a provider, moving all of them out at $0.09 per GB would cost $1,800 (20,000 × 0.09, at our invented price). That makes it harder to change, and regulators have noticed. The UK’s competition authority described these fees in 2025 as one of the reasons why few customers switch. In the European Union, a law called the Data Act ends charges for switching providers from January 12, 2027. Some companies have already dropped the fee for customers who leave. Ask for the current rule in writing."
+            "The same fee can appear on the day you leave. If you have 20,000 GB of files with a provider, moving all of them out at $0.09 per GB would cost $1,800 (20,000 × 0.09, with the price from our practice bill). That makes it harder to change, and regulators have noticed. The UK’s competition authority described these fees in 2025 as one of the reasons why few customers switch. In the European Union, a law called the Data Act ends charges for switching providers from January 12, 2027. Some companies have already dropped the fee for customers who leave. Ask for the current rule in writing."
           ]
         },
         {
@@ -2462,7 +2462,7 @@ ICA.addUnit({
           h:"Your turn 1: three calls for help",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** you do IT support for a community center with three buildings and an online booking system. It is Tuesday at 10 a.m. Where is the fault: one computer, the center’s network, or the provider? What should you check next?",
+            "**Practice case:** you do IT support for a community center with three buildings and an online booking system. It is Tuesday at 10 a.m. Where is the fault: one computer, the center’s network, or the provider? What should you check next?",
             {
               ol:[
                 "The bookkeeper can’t open the finance program. Everything else works on that computer. A coworker at the next desk is using the finance program at this moment.",
@@ -2506,7 +2506,7 @@ ICA.addUnit({
             "People can wait surprisingly well if they know what is happening. The worst message is none. The second worst is a promise about something that you don’t control: “It will be back in ten minutes.” Promise the next **update** in its place. You can keep that promise.",
             {
               ex:"Online booking isn’t working this morning. The problem is at our booking company, and they are repairing it.\n\nClasses run as normal. If you have booked, please come. To book a new place, write your name and phone number on the list at the front desk.\n\nNext update here at 11:30.",
-              label:"Invented example: a notice for the front desk"
+              label:"Example: a notice for the front desk"
             },
             {h:"Your turn 2"},
             "Imagine this sign on a café’s door: “Sorry!!! System down due to a global DNS incident at our cloud vendor. Back soon!” Rewrite it for a customer who wants a coffee. Decide what the café can still do."
@@ -2525,7 +2525,7 @@ ICA.addUnit({
         {
           h:"Unit practice: choose a setup and defend the cost",
           body:[
-            "Now use the whole unit. **Practice cases (invented):** here are three organizations and a price list.",
+            "Now use the whole unit. **Practice cases:** here are three organizations and a price list.",
             {
               table:[
                 ["Organization", "What it needs"],
@@ -2545,7 +2545,7 @@ ICA.addUnit({
             },
             {
               table:[
-                ["Price list (invented)", "Per month"],
+                ["Practice price list", "Per month"],
                 ["Website service, all included, no care needed", "$18"],
                 [
                   "Ready-made appointment service: two zones, hourly backups, restore within four hours, you choose the country",
@@ -2909,7 +2909,7 @@ ICA.addUnit({
       id:"t6u3-cp09",
       lesson:"t6u3-l6",
       level:2,
-      q:"A tax office’s form is used 300 times a month, except in April, when it is used 90,000 times. Each serverless run costs $0.0004, and a server would cost $30 a month (invented prices). Leave out everything else. What is true?",
+      q:"A tax office’s form is used 300 times a month, except in April, when it is used 90,000 times. Each serverless run costs $0.0004, and a server would cost $30 a month (practice prices). Leave out everything else. What is true?",
       options:[
         {t:"The server is cheaper in every month of the year", why:"In a quiet month, 300 runs cost 12 cents."},
         {t:"The function is cheaper in every month of the year", why:"In April, 90,000 × 0.0004 = $36, which is more than $30."},
@@ -3104,7 +3104,7 @@ ICA.addUnit({
               ["Finished service", "Common needs, such as a calendar", "Needs that no product covers"]
             ]
           },
-          "To compare the cost, divide the monthly price of a server by the price of one run. With an invented price of $30 a month and $0.0004 a run, the server becomes cheaper above 75,000 runs a month.",
+          "To compare the cost, divide the monthly price of a server by the price of one run. Suppose that a server costs $30 a month and one run costs $0.0004. Then the server becomes cheaper above 75,000 runs a month.",
           "Containers are temporary. Keep nothing important inside one: put data in a database or in storage outside. Changes are made in the image, and new containers are started from it. That keeps every copy the same, and it makes going back to an older version easy.",
           "A serverless function may answer slowly the first time after a quiet period, because the provider must prepare it. For a nightly report, nobody notices. For a payment page, people do.",
           "Other words describe a place. **Hybrid**: some of it is in your building, some in the cloud. **Multi-cloud**: more than one provider. **Edge**: the work is done near the user or the device, for speed or because the line may fail."
@@ -3130,7 +3130,7 @@ ICA.addUnit({
       summary:"Every line is a quantity times a price. Look for things that are forgotten, kept too long or sent out, and set an alert.",
       levels:{
         starter:[
-          "A cloud bill looks difficult, but every line is built in the same way: how much × what price. A small server for 720 hours at $0.05 an hour costs $36. (All prices here are invented.)",
+          "A cloud bill looks difficult, but every line is built in the same way: how much × what price. A small server for 720 hours at $0.05 an hour costs $36. (These are practice prices.)",
           "You pay for what is switched **on**, even if nobody uses it. It is like leaving the lights on in an empty room.",
           "Three things cause most surprises on a small bill:",
           {

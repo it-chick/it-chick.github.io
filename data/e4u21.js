@@ -32,7 +32,7 @@ ICA.addUnit({
       "That power has limits. States have signed treaties that restrict what they may do at their borders. They must let their own citizens come home. They may not send refugees back to persecution (Lesson 6 explains this rule). And [[human-rights|human rights]] law, such as the ban on torture and the rights of children, applies at the border too ({{human-rights-regime}}).",
       {key:"A border is a line, a filter and an institution. Controlling it is a power of the state, and international law sets limits on that power."},
       {h:"Your turn 1"},
-      "Open your notes app. For each invented action by Country B, write **allowed** (B may decide this) or **not allowed** (international law forbids it), with one reason. The answers are at the start of the next part.",
+      "Open your notes app. For each action by an imaginary Country B, write **allowed** (B may decide this) or **not allowed** (international law forbids it), with one reason. The answers are at the start of the next part.",
       {ol:[
         "B decides to issue 5,000 work visas next year.",
         "B stops one of its own citizens from flying home.",
@@ -45,7 +45,7 @@ ICA.addUnit({
       "Here is a puzzle at the center of migration law. The [[universal-declaration-human-rights|Universal Declaration of Human Rights]] (1948) says in Article 13: “Everyone has the right to leave any country, including his own, and to return to his country.” The International Covenant on Civil and Political Rights (1966) is a binding treaty, and its Article 12 protects both rights.",
       "But no treaty gives a general right to **enter** another country. You may leave home, and you may always go back. Whether you may go anywhere else is, in most cases, up to the other state.",
       "Article 14 of the Declaration adds one important point: “Everyone has the right to seek and to enjoy in other countries asylum from persecution.” This is a right to **seek** protection. It is not a right to be admitted wherever you choose. Lessons 5 to 7 explain what it means in practice.",
-      {ex:"Rahel is a citizen of one country and wants to work in another.\nHer own state may not stop her leaving without a good legal reason, and it must let her return.\nThe other state may require a visa, set conditions or say no.\nIf Rahel were fleeing persecution, that state could still decide whether to admit her for work. But it would not be allowed to send her back to danger.", label:"Example: the right to leave meets the power to admit"},
+      {ex:"Imagine Rahel, a citizen of one country who wants to work in another.\nHer own state may not stop her leaving without a good legal reason, and it must let her return.\nThe other state may require a visa, set conditions or say no.\nIf Rahel were fleeing persecution, that state could still decide whether to admit her for work. But it would not be allowed to send her back to danger.", label:"Example: the right to leave meets the power to admit"},
       {h:"Your turn 2"},
       "In your notes, write which right each case is about: **leaving**, **returning**, **entering** or **seeking asylum**. Then write whether the state involved may say no. The answers are at the start of the next part.",
       {ol:[
@@ -70,13 +70,13 @@ ICA.addUnit({
       "**Inside the country.** Permission to stay often has conditions: a time limit, a type of work, a date to renew. In some countries, employers, landlords or banks must check a person’s status. That is why some scholars say the border now follows people inside the country.",
       {h:"Your turn 3"},
       "Read Amara’s story. In your notes, list each check (a to e) and write its zone: **before travel**, **at the line** or **inside**. The answers are at the start of the next part.",
-      {ex:"Amara moves from her home country to Country K for a two-year job.\n(a) She applies online for a work visa.\n(b) At check-in, the airline agent scans her visa.\n(c) On arrival, an officer takes her fingerprints and stamps her passport.\n(d) A month later, her landlord asks to see her residence card.\n(e) After two years, she renews her permit at an immigration office.", label:"Your turn 3: Amara’s trip"}
+      {ex:"Imagine that Amara moves from her home country to Country K for a two-year job.\n(a) She applies online for a work visa.\n(b) At check-in, the airline agent scans her visa.\n(c) On arrival, an officer takes her fingerprints and stamps her passport.\n(d) A month later, her landlord asks to see her residence card.\n(e) After two years, she renews her permit at an immigration office.", label:"Your turn 3: Amara’s trip"}
     ]},
     {h:"Who does the checking?", body:[
       "**Answer to Your turn 3.** (a) Before travel. (b) Before travel: the airline checks because of carrier sanctions. (c) At the line. (d) Inside the country. (e) Inside the country. Three of the five checks happen away from the line itself.",
       "Amara’s story shows a change that researchers have studied since the 1990s. The state still makes the rules, but many people now carry them out for it: airline staff, private security firms, employers, landlords and university offices.",
       "Supporters say this spreads the work and catches problems early, before a long and costly journey. Critics point to risks. Staff without legal training may refuse people who have every right to travel or rent. And some studies of landlord checks have found that people who look or sound foreign can face [[discrimination]], even when they hold the right papers.",
-      {ex:"Two airline passengers in Lagos are flying to the same country.\nOne holds a valid visa, so the agent lets her board.\nThe other’s visa expired yesterday, so the agent refuses him. The airline would be fined if it carried him.\nNo border officer was involved, yet a border decision was made.", label:"Example: a border decision at a check-in desk"},
+      {ex:"Imagine two airline passengers in Lagos who are flying to the same country.\nOne holds a valid visa, so the agent lets her board.\nThe other’s visa expired yesterday, so the agent refuses him. The airline would be fined if it carried him.\nNo border officer was involved, yet a border decision was made.", label:"Example: a border decision at a check-in desk"},
       {tip:"When you read a migration debate, ask which right or which zone is involved: leaving, returning, entering, seeking asylum, or checks inside the country. People often argue past each other because they mean different things."}
     ]},
     {h:"Common mistakes", body:[
@@ -174,9 +174,9 @@ ICA.addUnit({
       {table:[["Kind","What it is for","Example"],["Short-stay visit","Tourism, business meetings, family visits","A Schengen visa: up to 90 days in any 180"],["Study","A course at a school or university","A student visa tied to a place on a course"],["Work","A job, often with a named employer","A temporary skilled-worker visa"],["Family","Joining a spouse, parent or child","A family reunion visa"]]},
       "Many people never need a visa for short trips, because their country has a **visa waiver** with the destination. Some destinations ask visa-free travelers to get **online travel permission** before they fly. Examples are the United States’ ESTA, Canada’s eTA and the United Kingdom’s ETA. It is quicker than a visa, but it is still a check before travel.",
       "For longer stays, a visa is often only the first step. Once inside, people usually need a [[residence-permit|residence permit]]. It sets out how long they may stay and what they may do: work, study or live with family.",
-      {ex:"Mei, Javier and Nour land at the same airport.\nMei has a student visa. She must collect a residence card within a few weeks.\nJavier’s passport lets him visit for up to 90 days without a visa, but he may not take a job.\nNour has a work visa sponsored by a hospital. Her permission to stay is linked to that job.\nSame flight, same line, three different sets of rules.", label:"Example: one plane, three statuses"},
+      {ex:"Imagine that Mei, Javier and Nour land at the same airport.\nMei has a student visa. She must collect a residence card within a few weeks.\nJavier’s passport lets him visit for up to 90 days without a visa, but he may not take a job.\nNour has a work visa sponsored by a hospital. Her permission to stay is linked to that job.\nSame flight, same line, three different sets of rules.", label:"Example: one plane, three statuses"},
       {h:"Your turn 2"},
-      "Invented Country K has these rules for visitors from three countries:",
+      "Country K, an imaginary country, has these rules for visitors from three countries:",
       {table:[["Traveler’s passport","Short visit (up to 90 days)","Work"],["Country A","No visa, but online travel permission first","Work visa needed"],["Country B","Visa needed before travel","Work visa needed"],["Country C","No visa and no permission needed","Work visa needed"]]},
       "In your notes, write what each person needs before travel: (1) Hana, with a passport from A, visiting for two weeks. (2) Oluwaseun, with a passport from B, visiting for a family wedding. (3) Ana, with a passport from C, taking a one-year job. The answers are at the start of the next part."
     ]},
@@ -190,9 +190,9 @@ ICA.addUnit({
       "Several private companies publish **passport indexes**. They rank passports by how many destinations their holders can enter without getting a visa first. This course doesn’t copy the rankings, because they change several times a year. The pattern behind them changes more slowly.",
       "A 2015 study by Steffen Mau and colleagues looked at visa rules over several decades. It found that travel became easier mainly for citizens of richer countries. Many people from poorer countries still faced as many visa requirements as before. The authors called this the **global mobility divide**.",
       "To compare passports fairly, turn the counts into percentages. A **percentage** is the part divided by the whole, times 100.",
-      {ex:"An invented index counts 198 destinations.\nPassport A can enter 150 of them without a visa first.\nShare: 150 ÷ 198 × 100 = 75.75…, so about 75.8%.", label:"Example: a share of destinations", mono:true},
+      {ex:"Suppose an index counts 198 destinations.\nPassport A can enter 150 of them without a visa first.\nShare: 150 ÷ 198 × 100 = 75.75…, so about 75.8%.", label:"Example: a share of destinations", mono:true},
       {h:"Your turn 3"},
-      "Passport B, in the same invented index, can enter **41** of the 198 destinations without a visa first. Work out its share, and the gap between Passport A and Passport B. Round to one decimal place. The answer is at the start of the next part.",
+      "Passport B, in the same index, can enter **41** of the 198 destinations without a visa first. Work out its share, and the gap between Passport A and Passport B. Round to one decimal place. The answer is at the start of the next part.",
       "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `150` and tap **Enter**. In A2 type `41` and tap **Enter**. In A3 type `198` and tap **Enter**. In A4 type `=A1/A3*100` and tap **Enter**. In A5 type `=A2/A3*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
       {lab:"practice", t:"Your turn 3: two passports compared (practice sheet)"}
     ]},
@@ -231,7 +231,7 @@ ICA.addUnit({
       {t:"Citizenship of the new country", why:"Citizenship is a different status. Students don’t need it to study."},
       {t:"Online travel permission", why:"That is a quick check before travel for visa-free visitors on short trips. Mei already has a visa and is staying for two years."}
     ]},
-    {id:"e4u21-l6-x2", after:3, type:"number", q:"In an invented index of 198 destinations, Passport C can enter 112 without a visa first. What percentage of the destinations is that? Round to one decimal place.", answer:56.6, tol:0.1, unit:"%", why:"112 ÷ 198 = 0.5656…, and 0.5656 × 100 = 56.56…, so about **56.6%**.", wrongs:[
+    {id:"e4u21-l6-x2", after:3, type:"number", q:"Suppose that in an index of 198 destinations, Passport C can enter 112 without a visa first. What percentage of the destinations is that? Round to one decimal place.", answer:56.6, tol:0.1, unit:"%", why:"112 ÷ 198 = 0.5656…, and 0.5656 × 100 = 56.56…, so about **56.6%**.", wrongs:[
       {v:176.8, tol:0.2, why:"That divides the wrong way round (198 ÷ 112 × 100). Put the part on top: 112 ÷ 198."},
       {v:0.57, tol:0.01, why:"You divided correctly but stopped one step early. Multiply by 100 to get a percentage."},
       {v:86, tol:0.1, why:"That is 198 − 112, the number of destinations that need a visa. The question asks for a share of the whole."}
@@ -298,14 +298,14 @@ ICA.addUnit({
     ]},
     {h:"Three babies, three rules", body:[
       "Here is how the rules play out for real countries. Laws change, so always check the current version.",
-      {ex:"Three babies are born on the same day.\nLina is born in Canada to visiting parents from Japan. Canada’s jus soli makes her Canadian. Japan’s jus sanguinis passes on her parents’ Japanese nationality too, if they register her within three months.\nKenji is born in Japan to Brazilian parents who work there. Japan has no jus soli, so he isn’t Japanese at birth. Brazil passes citizenship to children of Brazilians born abroad, with registration.\nAmara is born in Ireland. Whether she is Irish depends on her parents: a parent must be Irish or have lived there legally for long enough.", label:"Example: three babies, three rules"}
+      {ex:"Imagine three babies born on the same day.\nLina is born in Canada to visiting parents from Japan. Canada’s jus soli makes her Canadian. Japan’s jus sanguinis passes on her parents’ Japanese nationality too, if they register her within three months.\nKenji is born in Japan to Brazilian parents who work there. Japan has no jus soli, so he isn’t Japanese at birth. Brazil passes citizenship to children of Brazilians born abroad, with registration.\nAmara is born in Ireland. Whether she is Irish depends on her parents: a parent must be Irish or have lived there legally for long enough.", label:"Example: three babies, three rules"}
     ]},
     {h:"Rules change over time", body:[
       "Birth rules are political choices, and they change. The United Kingdom ended automatic citizenship for children born there in **1983**. Australia followed in **1986**, and New Zealand in **2006**. India narrowed its rule in two steps, in **1987** and **2004**. In Ireland, a 2004 referendum ended automatic citizenship for children born from **2005** to parents without enough residence.",
       "Germany moved the other way. From **2000**, children born there to long-settled foreign parents could become German. A **2024** reform shortened the residence a parent needs to five years.",
       "In the United States, citizenship by birth comes from the Fourteenth Amendment to the Constitution (**1868**). A January 2025 executive order tried to deny it to children whose parents were in the country unlawfully or only temporarily. Supporters of the order said the amendment had never meant to cover those children. On June 30, 2026, in *Trump v. Barbara*, the Supreme Court decided 6–3 that such children are citizens at birth, so the order can’t be applied. Debate about the rule continues in politics.",
       {h:"Your turn 2"},
-      "Here are three invented countries:",
+      "Here are three imaginary countries:",
       {list:[
         "**Country A** gives citizenship to every child born on its territory. It does **not** pass citizenship to children born abroad.",
         "**Country B** passes citizenship from parent to child, wherever the child is born. Birth in B alone isn’t enough.",
@@ -345,7 +345,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u21-l2-x9", after:1, type:"mcq", q:"Invented Country Q gives citizenship to a child born there only if a parent has lived there legally for at least five years. Which approach is this?", options:[
+    {id:"e4u21-l2-x9", after:1, type:"mcq", q:"Imagine that Country Q gives citizenship to a child born there only if a parent has lived there legally for at least five years. Which approach is this?", options:[
       {t:"Conditional jus soli", ok:true, why:"Right. Birth in the country counts, but only when a condition about the parents is met."},
       {t:"Unconditional jus soli", why:"Unconditional jus soli gives citizenship to almost every child born there, whatever the parents’ status."},
       {t:"Pure jus sanguinis", why:"Under pure jus sanguinis, birth in the country doesn’t count at all; only the parents’ citizenship does."},
@@ -363,7 +363,7 @@ ICA.addUnit({
       {t:"It declined to decide the question.", why:"The Court did decide it, on June 30, 2026."},
       {t:"It removed the Fourteenth Amendment from the Constitution.", why:"Courts can’t remove parts of the Constitution. The Court applied the amendment."}
     ]},
-    {id:"e4u21-l2-x2", after:4, type:"mcq", q:"In an invented case, a child is born in Country A, which grants citizenship only by descent. The parents are citizens of Country B, which grants citizenship only to children born on its own territory. What is the risk?", options:[
+    {id:"e4u21-l2-x2", after:4, type:"mcq", q:"In an imaginary case, a child is born in Country A, which grants citizenship only by descent. The parents are citizens of Country B, which grants citizenship only to children born on its own territory. What is the risk?", options:[
       {t:"The child may be left stateless.", ok:true, why:"Right. Neither country’s rule covers the child: A has no jus soli and B has no jus sanguinis, so neither law reaches the child. Many countries have safeguards (the 1961 Statelessness Convention asks for them), but gaps like this are a real cause of statelessness."},
       {t:"The child automatically gets both citizenships.", why:"That would happen if both rules applied. Here neither does."},
       {t:"The child gets Country A’s citizenship because they were born there.", why:"Country A grants citizenship only by descent, and the parents are not A’s citizens."},
@@ -385,7 +385,7 @@ ICA.addUnit({
        "Mark where jus soli or jus sanguinis explains each citizenship. Keep it private."
      ], write:"Who… born where… citizenship(s)… which rule explains it…"}
     ],
-    proof:"Notes on one country’s birth rule, with a source and date. If you like, a family or fictional citizenship map."
+    proof:"Notes on one country’s birth rule, with a source and date. If you like, a family or imaginary citizenship map."
    },
    read:[
     {book:"imis", where:"Chapter 22 “Citizenship & Migration”", note:"Save it for when you finish Lesson 4: it adds the research debates about how citizenship rules shape migrants’ inclusion."}
@@ -393,7 +393,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Becoming a citizen later ===================== */
   {id:"e4u21-l7", title:"Becoming a citizen later: naturalization, dual citizenship and denizens", minutes:70,
-   hook:{q:"Ana and Ravi have both lived legally in the same country for six years, with good jobs and the local language. Ana becomes a citizen; Ravi decides not to apply. What is the most likely reason?", options:["Ravi’s first country would take away his citizenship if he naturalized","Ravi has lived there too long to apply","Only people born in the country can apply","Citizenship is given by lottery"], answer:0, reveal:"**Probably his first country’s rules.** Some countries take away citizenship from people who become citizens elsewhere, and some new countries ask applicants to give up their first citizenship. Ravi may prefer to keep the citizenship he was born with and stay a permanent resident. This lesson explains how adults become citizens, why some hold two citizenships, and the position of long-term residents who never become citizens."},
+   hook:{q:"Imagine Ana and Ravi. They have both lived legally in the same country for six years, with good jobs and the local language. Ana becomes a citizen; Ravi decides not to apply. What is the most likely reason?", options:["Ravi’s first country would take away his citizenship if he naturalized","Ravi has lived there too long to apply","Only people born in the country can apply","Citizenship is given by lottery"], answer:0, reveal:"**Probably his first country’s rules.** Some countries take away citizenship from people who become citizens elsewhere, and some new countries ask applicants to give up their first citizenship. Ravi may prefer to keep the citizenship he was born with and stay a permanent resident. This lesson explains how adults become citizens, why some hold two citizenships, and the position of long-term residents who never become citizens."},
    goals:[
      "Describe typical naturalization requirements, and check a simple residence rule with numbers",
      "Explain dual citizenship and why countries accept or restrict it",
@@ -414,7 +414,7 @@ ICA.addUnit({
       "Requirements change with politics. Germany’s 2024 reform cut the usual residence period from eight years to five. It also added a fast route after three years for people with exceptional integration. The German parliament abolished that fast route in October 2025, and the five-year rule stayed.",
       "Many rules count **days of presence**, not only years. Time spent abroad may not count.",
       {h:"Your turn 1"},
-      "An invented country requires **1,095 days** of presence during the last **1,825 days** (five years). Lucía arrived **1,460** days ago. Since then she has made three trips abroad, of **40**, **25** and **60** days. How many days of presence does she have, and does she qualify? The answer is at the start of the next part.",
+      "An imaginary country requires **1,095 days** of presence during the last **1,825 days** (five years). Lucía arrived **1,460** days ago. Since then she has made three trips abroad, of **40**, **25** and **60** days. How many days of presence does she have, and does she qualify? The answer is at the start of the next part.",
       "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `1460` and tap **Enter**. In A2 type `=40+25+60` and tap **Enter**. In A3 type `=A1-A2` and tap **Enter**. In A4 type `=A3-1095` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
       {lab:"practice", t:"Your turn 1: counting days of presence (practice sheet)"}
     ]},
@@ -462,12 +462,12 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u21-l2-x3", after:1, type:"number", q:"An invented country requires 1,825 days of lawful residence for naturalization, but days spent on a student permit count as half. Priya spent 730 days on a student permit, then 1,095 days on a work permit. How many **more** days of lawful residence does she need?", answer:365, tol:0, unit:"days", why:"Student days count half: 730 ÷ 2 = 365. Work days count in full: 1,095. Total counted = 365 + 1,095 = 1,460. Needed: 1,825 − 1,460 = **365 more days**.", wrongs:[
+    {id:"e4u21-l2-x3", after:1, type:"number", q:"An imaginary country requires 1,825 days of lawful residence for naturalization, but days spent on a student permit count as half. Priya spent 730 days on a student permit, then 1,095 days on a work permit. How many **more** days of lawful residence does she need?", answer:365, tol:0, unit:"days", why:"Student days count half: 730 ÷ 2 = 365. Work days count in full: 1,095. Total counted = 365 + 1,095 = 1,460. Needed: 1,825 − 1,460 = **365 more days**.", wrongs:[
       {v:0, why:"That counts the student days in full (730 + 1,095 = 1,825). The rule says student days count as half."},
       {v:730, why:"That ignores the student days altogether (1,825 − 1,095). They count, but only at half value."},
       {v:1460, why:"That is the number of days that count so far, not the number still needed."}
     ], hint2:"First halve the student days, then add the work days, then subtract from 1,825."},
-    {id:"e4u21-l2-x1", after:1, type:"sort", q:"Which rule gives each child (or adult) citizenship in these invented cases?", buckets:["Jus soli","Jus sanguinis","Naturalization"], items:[
+    {id:"e4u21-l2-x1", after:1, type:"sort", q:"Which rule gives each child (or adult) citizenship in these cases?", buckets:["Jus soli","Jus sanguinis","Naturalization"], items:[
       {t:"Lucía is born to visiting parents in a country that makes every child born there a citizen.", b:0, why:"Birth on the territory alone is the test: right of the soil."},
       {t:"Kenji is born abroad. His mother’s country passes citizenship to her children wherever they are born.", b:1, why:"Citizenship comes from a parent, whatever the birthplace: right of blood."},
       {t:"Aigerim becomes a citizen after eight years of lawful residence and a language test.", b:2, why:"Gaining citizenship as an adult through an application is naturalization."},
@@ -548,9 +548,9 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 440"><rect class="d-lup" x="8" y="8" width="324" height="60" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">1. Outside their country</text><text class="s" x="170" y="52" text-anchor="middle">of nationality (or former home, if stateless)</text><text class="s" x="170" y="84" text-anchor="middle">and</text><rect class="d-lup" x="8" y="92" width="324" height="60" rx="8" stroke-width="2"/><text x="170" y="116" text-anchor="middle">2. A well-founded fear</text><text class="s" x="170" y="136" text-anchor="middle">real fear, supported by the facts</text><text class="s" x="170" y="168" text-anchor="middle">and</text><rect class="d-lup" x="8" y="176" width="324" height="60" rx="8" stroke-width="2"/><text x="170" y="200" text-anchor="middle">3. Of being persecuted</text><text class="s" x="170" y="220" text-anchor="middle">serious harm, by the state or others</text><text class="s" x="170" y="252" text-anchor="middle">and</text><rect class="d-gold" x="8" y="260" width="324" height="76" rx="8" stroke-width="2"/><text x="170" y="284" text-anchor="middle">4. For one of five reasons</text><text class="s" x="170" y="304" text-anchor="middle">race · religion · nationality ·</text><text class="s" x="170" y="322" text-anchor="middle">particular social group · political opinion</text><text class="s" x="170" y="352" text-anchor="middle">and</text><rect class="d-sage" x="8" y="360" width="324" height="72" rx="8" stroke-width="2"/><text x="170" y="384" text-anchor="middle">5. No protection at home</text><text class="s" x="170" y="404" text-anchor="middle">unable or, because of the fear,</text><text class="s" x="170" y="422" text-anchor="middle">unwilling to use it</text></svg>', alt:"Five boxes stacked down the page, joined by the word and. 1: outside their country of nationality, or former home if stateless. 2: a well-founded fear, meaning real fear supported by the facts. 3: of being persecuted, meaning serious harm, by the state or others. 4: for one of five reasons: race, religion, nationality, particular social group and political opinion. 5: no protection at home: the person is unable to use it or, because of the fear, unwilling.", cap:"The 1951 refugee definition as five tests. All five must be met."},
       "Persecution is not defined in the Convention. It is usually read as serious harm, such as threats to life or freedom. It can come from the state, or from others such as armed groups when the state can’t or won’t protect. “Particular social group” has been read in many countries to include, for example, groups defined by sexual orientation.",
       "Refugee status is **declaratory**. A person is a refugee as soon as they meet the definition. When a state recognizes them, it confirms this fact; it doesn’t create it. This matters for the Convention’s most important rule, **non-refoulement**: no sending a refugee back to danger. Lesson 6 is about that rule.",
-      {ex:"Sara, a journalist, writes about corruption. Police threaten to jail her. She crosses into a neighboring state.\n1. Outside her country? Yes.\n2. Well-founded fear? Yes: the threats are real and match reports on her country.\n3. Persecution? Yes: jail for her work is serious harm.\n4. A Convention reason? Yes: political opinion.\n5. Protection at home? No: the police are the threat.\nAll five tests are met.", label:"Example: the five tests, one by one"},
+      {ex:"Imagine Sara, a journalist who writes about corruption. Police threaten to jail her. She crosses into a neighboring state.\n1. Outside her country? Yes.\n2. Well-founded fear? Yes: the threats are real and match reports on her country.\n3. Persecution? Yes: jail for her work is serious harm.\n4. A Convention reason? Yes: political opinion.\n5. Protection at home? No: the police are the threat.\nAll five tests are met.", label:"Example: the five tests, one by one"},
       {h:"Your turn 1"},
-      "Apply the five tests to these two invented cases in your notes. For each, say whether all five are met, and if not, which test fails. The answers are at the start of the next part.",
+      "Apply the five tests to these two imaginary cases in your notes. For each, say whether all five are met, and if not, which test fails. The answers are at the start of the next part.",
       {ol:[
         "Daniel leaves his country because a drought destroyed his farm. Nobody threatens him.",
         "Leila belongs to a religious minority. Armed men attack her community and the police refuse to help. She crosses into a neighboring state."
@@ -686,7 +686,7 @@ ICA.addUnit({
       "The rule doesn’t force a state to give asylum or citizenship. It forbids one thing: sending a person into danger. In practice, though, a person who can’t be sent back must be allowed to stay safely while their case is decided.",
       "UNHCR and many lawyers call non-refoulement the **cornerstone** of refugee protection. A cornerstone is the stone a building rests on. Without this rule, the other rights in the Convention would mean little, because a refugee could simply be sent back to danger.",
       {key:"Whatever a state decides about admitting someone, it must not send them back to persecution."},
-      {ex:"Country R refuses Amir a work visa: allowed. R may decide who works there.\nAmir then asks for asylum, saying he fears prison and torture at home. R puts him on the next flight home without hearing him: not allowed. R must first look at his claim.", label:"Example: refusing a visa is not the same as returning someone to danger"}
+      {ex:"Suppose Country R refuses Amir a work visa: allowed. R may decide who works there.\nAmir then asks for asylum, saying he fears prison and torture at home. R puts him on the next flight home without hearing him: not allowed. R must first look at his claim.", label:"Example: refusing a visa is not the same as returning someone to danger"}
     ]},
     {h:"Four features of the rule", body:[
       "Four features make the rule strong:",
@@ -697,7 +697,7 @@ ICA.addUnit({
         "**No penalty for irregular entry.** Article 31 says refugees who come directly from danger and report to the authorities without delay should not be punished for entering without permission. Many refugees can’t get a visa before they flee."
       ]},
       {h:"Your turn 1"},
-      "In your notes, write **refoulement** (forbidden) or **not refoulement** for each invented action, with the feature that decides it. The answers are at the start of the next part.",
+      "In your notes, write **refoulement** (forbidden) or **not refoulement** for each action, with the feature that decides it. The answers are at the start of the next part.",
       {ol:[
         "A coastguard tows a boat of people who say they fear persecution back to the country they fled.",
         "A state hands an asylum seeker to a neighbor that is known to send such people straight home to danger.",
@@ -711,7 +711,7 @@ ICA.addUnit({
       "Human rights law adds protection with **no exceptions**. Article 3 of the UN Convention against Torture bans returning anyone to a real risk of torture. The UN Human Rights Committee reads the International Covenant on Civil and Political Rights in a similar way. The European Court of Human Rights does the same with the European Convention (*Soering v. UK*, 1989; *Chahal v. UK*, 1996).",
       "So human rights law protects **everyone**, including people who are not refugees, from return to torture. That is why a refusal of refugee status doesn’t, on its own, make a return lawful.",
       {h:"Your turn 2"},
-      "In your notes, say which rule protects each invented person, and whether any exception could allow return. The answer is at the start of the next part.",
+      "In your notes, say which rule protects each person, and whether any exception could allow return. The answer is at the start of the next part.",
       {ol:[
         "Mina is a recognized refugee. She was convicted of a very serious crime and is judged a danger to the community. At home she faces a real risk of torture.",
         "Paolo’s asylum claim was refused because his danger isn’t linked to a Convention reason. At home he faces a real risk of torture."
@@ -733,7 +733,7 @@ ICA.addUnit({
         "Does the state have control over them at that moment: on a ship, at a fence, at an airport?"
       ]},
       {h:"Your turn 3"},
-      "Write 3–5 sentences in your notes about this invented case. Country P intercepts a boat at sea and plans to send everyone on board to Country T, which has agreed to take them. Reports say T sometimes deports people to their home countries without hearing their claims. Check your text against this list:",
+      "Write 3–5 sentences in your notes about this imaginary case. Country P intercepts a boat at sea and plans to send everyone on board to Country T, which has agreed to take them. Reports say T sometimes deports people to their home countries without hearing their claims. Check your text against this list:",
       {list:[
         "It applies all three questions.",
         "It names the risk of chain refoulement.",
@@ -825,15 +825,15 @@ ICA.addUnit({
       "Asylum claims are unusual legal cases. The key events usually happened in another country, often with no witnesses or documents. Decision-makers rely on two main kinds of evidence. One is the applicant’s own **testimony**. The other is **country of origin information**: reports on human rights and conditions in the country.",
       "So **credibility** is central: is the account detailed, consistent and believable? But trauma can affect memory. Interpreters can make mistakes. People may find it hard to talk about sexual violence or sexuality to a stranger. UNHCR’s guidance asks decision-makers to give applicants the **benefit of the doubt** when their account is generally credible. It also asks for trained interviewers and interpreters, and interviewers of the same gender when the applicant asks.",
       {h:"Your turn 1"},
-      "Read this invented interview summary. In your notes, list two things that support Ravi’s credibility and one thing that needs care. The answer is at the start of the next part.",
+      "Read this practice interview summary. In your notes, list two things that support Ravi’s credibility and one thing that needs care. The answer is at the start of the next part.",
       {ex:"Ravi says he was arrested twice after a protest in 2024, and describes the police station in detail.\nHis account of the protest matches a human rights report on his country.\nHe gives the date of the second arrest as March in his first interview and April in his second.\nHe says he was beaten, and he becomes very upset when asked about it.", label:"Your turn 1: Ravi’s interview"}
     ]},
     {h:"Reading a recognition rate", body:[
       "**Answer to Your turn 1.** Support: the detailed description of the police station, and the match with the human rights report. Needs care: the date changed from March to April. Under UNHCR guidance, a small slip like this, from a person describing traumatic events, shouldn’t sink an account that is otherwise detailed and consistent with country information.",
       "News stories often report a **recognition rate**: the share of decisions that gave protection. The same system can produce very different rates, depending on what is counted.",
-      {ex:"An invented asylum office makes 4,000 first decisions in one year.\nRefugee status: 1,300. Other protection: 500. Refused: 2,200.\nRefugee rate: 1,300 ÷ 4,000 × 100 = 32.5%\nTotal protection rate: (1,300 + 500) ÷ 4,000 × 100 = 45%", label:"Example: two rates from the same decisions", mono:true},
+      {ex:"Suppose an asylum office makes 4,000 first decisions in one year.\nRefugee status: 1,300. Other protection: 500. Refused: 2,200.\nRefugee rate: 1,300 ÷ 4,000 × 100 = 32.5%\nTotal protection rate: (1,300 + 500) ÷ 4,000 × 100 = 45%", label:"Example: two rates from the same decisions", mono:true},
       {h:"Your turn 2"},
-      "Another invented office makes **2,500** first decisions: **600** refugee status, **400** other protection and **1,500** refusals. Work out the refugee rate and the total protection rate. The answer is at the start of the next part.",
+      "Suppose another office makes **2,500** first decisions: **600** refugee status, **400** other protection and **1,500** refusals. Work out the refugee rate and the total protection rate. The answer is at the start of the next part.",
       "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `600` and tap **Enter**. In A2 type `400` and tap **Enter**. In A3 type `2500` and tap **Enter**. In A4 type `=A1/A3*100` and tap **Enter**. In A5 type `=(A1+A2)/A3*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
       {lab:"practice", t:"Your turn 2: two recognition rates (practice sheet)"}
     ]},
@@ -884,7 +884,7 @@ ICA.addUnit({
       {t:"Accept the claim without considering any evidence.", why:"Evidence still matters: the benefit of the doubt applies to accounts that are generally credible."},
       {t:"Ask the police of the country she fled to confirm her story.", why:"Contacting the alleged persecutor could put her and her family in danger. It also breaks confidentiality."}
     ]},
-    {id:"e4u21-l4-x9", after:3, type:"number", q:"An invented asylum office makes 800 first decisions: 180 refugee status, 100 other protection, and the rest refused. What is the **total protection rate** (refugee status plus other protection)?", answer:35, tol:0.1, unit:"%", why:"Protection decisions: 180 + 100 = 280. Rate: 280 ÷ 800 × 100 = **35%**.", wrongs:[
+    {id:"e4u21-l4-x9", after:3, type:"number", q:"Suppose an asylum office makes 800 first decisions: 180 refugee status, 100 other protection, and the rest refused. What is the **total protection rate** (refugee status plus other protection)?", answer:35, tol:0.1, unit:"%", why:"Protection decisions: 180 + 100 = 280. Rate: 280 ÷ 800 × 100 = **35%**.", wrongs:[
       {v:22.5, tol:0.1, why:"That is the refugee rate only (180 ÷ 800 × 100). The question asks for both kinds of protection."},
       {v:12.5, tol:0.1, why:"That is other protection only (100 ÷ 800 × 100). Add the refugee decisions."},
       {v:65, tol:0.1, why:"That is the refusal rate (520 ÷ 800 × 100). The question asks for the share that got protection."}
@@ -895,7 +895,7 @@ ICA.addUnit({
       {t:"Someone who belongs to a religious minority", why:"Religion is one of the five reasons for protection, not a reason to exclude."},
       {t:"Someone who has no passport", why:"Lacking documents is common for refugees and is no reason for exclusion."}
     ]},
-    {id:"e4u21-l4-x3", after:4, type:"sort", q:"Which kind of protection fits each invented case best?", buckets:["Refugee status","Complementary protection","Temporary protection"], items:[
+    {id:"e4u21-l4-x3", after:4, type:"sort", q:"Which kind of protection fits each case best?", buckets:["Refugee status","Complementary protection","Temporary protection"], items:[
       {t:"An opposition activist faces prison and torture for her political views.", b:0, why:"Persecution for political opinion: the 1951 definition applies."},
       {t:"A man would face a real risk of indiscriminate violence from armed conflict at home, with no sign he is targeted for a Convention reason.", b:1, why:"This matches EU subsidiary protection: a serious threat from indiscriminate violence in armed conflict."},
       {t:"Hundreds of thousands arrive within weeks from a war. A region gives all of them a fixed-term status without individual interviews.", b:2, why:"Fast, group-based, time-limited protection for mass arrivals: temporary protection."},
@@ -944,7 +944,7 @@ ICA.addUnit({
     {h:"Resettlement in numbers", body:[
       "Each year UNHCR estimates how many refugees need resettlement. For 2025 it said **more than 2.9 million**. In June 2026 it reported that departures with its help fell from **more than 116,000** in 2024 to **about 37,000** in 2025. It said the fall came from pauses in admissions, stricter criteria and backlogs in destination countries. For 2027 it estimates **2.4 million** people in need.",
       "To compare two years, use the **percentage change**: the new number minus the old one, divided by the old one, times 100.",
-      {ex:"An invented program resettles 500 refugees one year and 400 the next.\nChange: 400 − 500 = −100.\nPercentage change: −100 ÷ 500 × 100 = −20%.\nThe minus sign shows a fall: departures fell by 20%.", label:"Example: percentage change", mono:true},
+      {ex:"Suppose a program resettles 500 refugees one year and 400 the next.\nChange: 400 − 500 = −100.\nPercentage change: −100 ÷ 500 × 100 = −20%.\nThe minus sign shows a fall: departures fell by 20%.", label:"Example: percentage change", mono:true},
       {h:"Your turn 1"},
       "Use the rounded figures: 2.9 million in need in 2025, 37,000 departures in 2025 and 116,000 in 2024. Work out (1) what percentage of the 2025 need was met, and (2) the percentage change in departures from 2024 to 2025. Round both to one decimal place. The answers are at the start of the next part.",
       "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `37000` and tap **Enter**. In A2 type `2900000` and tap **Enter**. In A3 type `116000` and tap **Enter**. In A4 type `=A1/A2*100` and tap **Enter**. In A5 type `=(A1-A3)/A3*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
@@ -954,13 +954,13 @@ ICA.addUnit({
       "**Answer to Your turn 1.** (1) 37,000 ÷ 2,900,000 × 100 = 1.27…, so about **1.3%** of the need was met. (2) (37,000 − 116,000) ÷ 116,000 × 100 = −68.10…, so a fall of about **68.1%**. The minus sign shows a fall. Because the figures are rounded, treat these as close estimates.",
       "Because resettlement places are so few, states and UNHCR try to add **complementary pathways**: other legal routes to a third country. They include family reunion visas, and work and study schemes open to refugees.",
       "One pathway is **community sponsorship**. A group of residents agrees to support a refugee family’s arrival, with housing, schooling and help finding work. Canada has used this model since the late 1970s, and several other countries have copied it.",
-      {ex:"A group of neighbors in a small town raises money and finds an apartment.\nThey meet a refugee family at the airport, help register the children at school and help the parents find jobs.\nThe state still decides who may come, but the community shares the work of settling in.", label:"Example: community sponsorship"}
+      {ex:"Picture a group of neighbors in a small town who raise money and find an apartment.\nThey meet a refugee family at the airport, help register the children at school and help the parents find jobs.\nThe state still decides who may come, but the community shares the work of settling in.", label:"Example: community sponsorship"}
     ]},
     {h:"When no solution comes: protracted situations", body:[
       "When none of the solutions happens, refugees can spend many years, even decades, in exile. UNHCR calls a situation [[protracted-refugee-situation|protracted]] when **25,000 or more** refugees from the same country have been in exile in one **low- or middle-income** host country for at least **five years in a row**. All three conditions must be met.",
       "Many refugee situations meet that test. Danger continues at home, local integration is limited, and resettlement places are scarce.",
       {h:"Your turn 2"},
-      "In your notes, decide which of these invented situations UNHCR would call protracted, and why:",
+      "In your notes, decide which of these practice situations UNHCR would call protracted, and why:",
       {table:[["Situation","Refugees from one country","Years in exile","Host country income"],["1","60,000","9","Middle"],["2","15,000","12","Low"],["3","200,000","2","Low"],["4","30,000","6","High"]]},
       "The answer is at the start of the next part."
     ]},
@@ -976,7 +976,7 @@ ICA.addUnit({
       ]},
       "Its main idea is more predictable **responsibility-sharing**. States, businesses, cities and others make pledges at a **Global Refugee Forum**, held every four years (2019 and 2023 so far).",
       {h:"Your turn 3"},
-      "In your notes, match each invented action to one of the four objectives (1 to 4). The answer is at the start of the next part.",
+      "In your notes, match each action to one of the four objectives (1 to 4). The answer is at the start of the next part.",
       {list:[
         "(a) A development bank helps a host country build schools for refugee and local children.",
         "(b) A host country lets refugees work and open businesses.",
@@ -995,7 +995,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u21-l9-x1", after:2, type:"number", q:"In an invented year, 400,000 refugees in one region need resettlement and 18,000 are resettled. What percentage of the need was met?", answer:4.5, tol:0.05, unit:"%", why:"18,000 ÷ 400,000 = 0.045, and 0.045 × 100 = **4.5%**.", wrongs:[
+    {id:"e4u21-l9-x1", after:2, type:"number", q:"Suppose that in one year, 400,000 refugees in one region need resettlement and 18,000 are resettled. What percentage of the need was met?", answer:4.5, tol:0.05, unit:"%", why:"18,000 ÷ 400,000 = 0.045, and 0.045 × 100 = **4.5%**.", wrongs:[
       {v:0.045, tol:0.001, why:"You divided correctly but stopped one step early. Multiply by 100 to get a percentage."},
       {v:2222, tol:5, why:"That divides the wrong way round (400,000 ÷ 18,000 × 100). Put the part on top."},
       {v:95.5, tol:0.05, why:"That is the share **not** resettled (100 − 4.5)."}
@@ -1056,7 +1056,7 @@ ICA.addUnit({
       "The political scientist Jef Huysmans wrote a 2000 article on the European Union. He described how migration came to be linked with crime, terrorism and threats to welfare and identity. Measures that often follow security framing include walls, military patrols at sea or on land, large biometric databases and detention.",
       "To study this, look at the [[framing]]: which words are used, who is speaking, and what action the words seem to call for.",
       {h:"Your turn 1"},
-      "Two invented headlines describe the same event. In your notes, list the security words in A, and write what action each headline seems to call for. The answer is at the start of the next part.",
+      "Imagine two headlines about the same event. In your notes, list the security words in A, and write what action each headline seems to call for. The answer is at the start of the next part.",
       {ex:"A: “Border under siege: thousands storm the frontier as army rushes in”\nB: “Thousands of families wait at border crossing as aid groups ask for faster processing”", label:"Your turn 1: two headlines, one event"}
     ]},
     {h:"Two sides of the security debate", body:[
@@ -1082,7 +1082,7 @@ ICA.addUnit({
       "[[immigration-detention|Immigration detention]] means holding people for migration reasons, such as checking identity, deciding claims or carrying out a removal. It is not punishment for a crime. People in detention may never have been charged with any offense.",
       "UNHCR’s 2012 Detention Guidelines say that seeking asylum is not unlawful. Detention of asylum seekers should be a last resort, and it must be lawful, necessary and proportionate in each case. UNHCR’s position is that children should not be detained for immigration reasons. The Global Compact for Migration (Lesson 10) also commits states to use detention only as a last resort.",
       "**Alternatives to detention** range from registration and regular reporting to **case management**, in which a caseworker helps people understand and follow the procedure. Governments and UN agencies have tried such programs in several regions.",
-      {ex:"Two invented ways to handle the same person, whose claim was refused:\nDetention: she is held in a center for months while the authorities arrange her removal.\nAn alternative: she lives in the community, reports to an office every week and meets a caseworker who explains her options, including return.\nBoth aim to keep track of her. They differ in cost and in the harm they may cause.", label:"Example: detention and an alternative"}
+      {ex:"Imagine two ways to handle the same person, whose claim was refused:\nDetention: she is held in a center for months while the authorities arrange her removal.\nAn alternative: she lives in the community, reports to an office every week and meets a caseworker who explains her options, including return.\nBoth aim to keep track of her. They differ in cost and in the harm they may cause.", label:"Example: detention and an alternative"}
     ]},
     {h:"Weighing the evidence", body:[
       {table:[["Policy","Arguments made in favor","Arguments made against"],["Externalization","Deters dangerous journeys and smuggling; shares work with transit countries; keeps orderly control","Shifts responsibility to poorer states; risks return to danger and abuse; hard to monitor"],["Detention","Confirms identity; stops people disappearing before removal; protects public safety in some cases","Harms mental health, especially children’s; costly; alternatives often work"]]},
@@ -1130,7 +1130,7 @@ ICA.addUnit({
       " ",
       {t:"Describing migration mainly as a security threat is called securitization.", flag:false, why:"Accurate: that is the term from international relations, applied to borders as border securitization."}
     ]},
-    {id:"e4u21-l10-x1", after:3, type:"sort", q:"Sort each invented policy: externalization, detention, or neither?", buckets:["Externalization","Immigration detention","Neither"], items:[
+    {id:"e4u21-l10-x1", after:3, type:"sort", q:"Sort each policy: externalization, detention, or neither?", buckets:["Externalization","Immigration detention","Neither"], items:[
       {t:"A country pays a neighbor’s coastguard to stop boats from leaving.", b:0, why:"Acting beyond its own border to prevent departures: externalization."},
       {t:"People whose claims were refused are held in a closed center until their flights home.", b:1, why:"Holding people for a migration reason, here removal: immigration detention."},
       {t:"Asylum claims are handled in centers in another country, run by the destination state.", b:0, why:"Offshore processing is a form of externalization."},
@@ -1193,7 +1193,7 @@ ICA.addUnit({
       "The International Labour Organization (ILO), a UN agency, estimated that **167.7 million** international migrants were in the labor force in 2022. That is about 4.7 percent of all workers in the world. About two-thirds of them (68.4 percent) worked in high-income countries (ILO, December 2024). Migrant workers are especially common in care work, construction, farming, domestic work and hotels and restaurants.",
       "A **share of the labor force** tells you how important migrant workers are in one country. Divide the number of migrant workers by the number of all workers, and multiply by 100.",
       {h:"Your turn 1"},
-      "An invented country has **2,400,000** workers, of whom **360,000** are international migrants. What share of its workers are migrants? The answer is at the start of the next part.",
+      "An imaginary country has **2,400,000** workers, of whom **360,000** are international migrants. What share of its workers are migrants? The answer is at the start of the next part.",
       "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `360000` and tap **Enter**. In A2 type `2400000` and tap **Enter**. In A3 type `=A1/A2*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
       {lab:"practice", t:"Your turn 1: migrant share of workers (practice sheet)"}
     ]},
@@ -1236,7 +1236,7 @@ ICA.addUnit({
       ]},
       {warn:"Before you repeat a claim that a country has “abolished kafala”, check three things: the date, the official source, and which workers are covered, including domestic workers."},
       "Many workers pay large fees to recruitment agents before they leave home, and start work in debt. The ILO’s **fair recruitment** principles say workers should not be charged recruitment fees: the employer should pay.",
-      {ex:"Kenji pays a recruitment agent a fee of $1,500.\nAfter food and rent, he can save $150 a month from his wage.\nMonths to repay: 1,500 ÷ 150 = 10 months of saving before he earns anything for his family.", label:"Example: a recruitment debt", mono:true},
+      {ex:"Suppose Kenji pays a recruitment agent a fee of $1,500.\nAfter food and rent, he can save $150 a month from his wage.\nMonths to repay: 1,500 ÷ 150 = 10 months of saving before he earns anything for his family.", label:"Example: a recruitment debt", mono:true},
       {h:"Your turn 3"},
       "Sione pays a fee of **$2,000** and can save **$160** a month. How many months will it take him to repay the fee? The answer is at the start of the next part.",
       "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=2000/160` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
@@ -1328,7 +1328,7 @@ ICA.addUnit({
     {h:"The European Union", body:[
       "The most developed example is the **European Union**. EU citizens may live, work and study in other member states. The rights have been built up since the Treaty of Rome (1957). A key law is a 2004 directive. For stays of more than three months, a person must work, study or have enough money and health insurance.",
       "The same rights extend to Iceland, Liechtenstein and Norway (through the European Economic Area) and to Switzerland (through its own agreements). The United Kingdom’s free movement with the EU ended on December 31, 2020, after it left the EU.",
-      {ex:"Piotr, a Polish citizen, takes a job in Spain. He doesn’t need a work permit.\nAmina, a Moroccan citizen who lives legally in France, wants a job in Belgium. EU free movement doesn’t cover her as a non-EU citizen; she must follow Belgium’s rules for third-country nationals.", label:"Example: who is covered"},
+      {ex:"Suppose Piotr, a Polish citizen, takes a job in Spain. He doesn’t need a work permit.\nAmina, a Moroccan citizen who lives legally in France, wants a job in Belgium. EU free movement doesn’t cover her as a non-EU citizen; she must follow Belgium’s rules for third-country nationals.", label:"Example: who is covered"},
       {h:"Your turn 1"},
       "In your notes, write whether each person has EU free movement rights in 2026, and why. The answers are at the start of the next part.",
       {ol:[
@@ -1402,7 +1402,7 @@ ICA.addUnit({
       {t:"Whether the protocol is part of the Schengen area", why:"Schengen is a European border-free area; it has nothing to do with protocols elsewhere."},
       {t:"Whether the UN Security Council has approved it", why:"Regional free-movement protocols don’t need Security Council approval."}
     ]},
-    {id:"e4u21-l11-x2", after:4, type:"number", q:"An invented regional protocol needs 15 ratifications to enter into force and has 6. What percentage of the needed ratifications does it have?", answer:40, tol:0.1, unit:"%", why:"6 ÷ 15 = 0.4, and 0.4 × 100 = **40%**.", wrongs:[
+    {id:"e4u21-l11-x2", after:4, type:"number", q:"Suppose a regional protocol needs 15 ratifications to enter into force and has 6. What percentage of the needed ratifications does it have?", answer:40, tol:0.1, unit:"%", why:"6 ÷ 15 = 0.4, and 0.4 × 100 = **40%**.", wrongs:[
       {v:250, tol:0.5, why:"That divides the wrong way round (15 ÷ 6 × 100). Put the part on top."},
       {v:0.4, tol:0.01, why:"You divided correctly but stopped one step early. Multiply by 100."},
       {v:60, tol:0.1, why:"That is the share still missing (9 of 15). The question asks for the share it has."}
@@ -1445,7 +1445,7 @@ ICA.addUnit({
       "In September 2026, IFAD, a UN agency, reported **$728.6 billion** sent to low- and middle-income countries in **2025**. It estimated that about 220 million migrants support about 1.1 billion family members.",
       "Some countries depend on remittances much more than others. One way to see this is remittances as a **share of GDP**, the total value of what an economy produces in a year. In 2024 the share was about 45 percent in Tajikistan and 38 percent in Tonga.",
       {h:"Your turn 1"},
-      "An invented country has a GDP of **$12 billion** and receives **$3 billion** in remittances. What share of GDP are remittances? The answer is at the start of the next part.",
+      "An imaginary country has a GDP of **$12 billion** and receives **$3 billion** in remittances. What share of GDP are remittances? The answer is at the start of the next part.",
       "Use a calculator or the practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `3` and tap **Enter**. In A2 type `12` and tap **Enter**. In A3 type `=A1/A2*100` and tap **Enter**. When you’re done, tap **‹ Back to the lesson** to come back to this card.",
       {lab:"practice", t:"Your turn 1: remittances as a share of GDP (practice sheet)"}
     ]},
@@ -1461,7 +1461,7 @@ ICA.addUnit({
     ]},
     {h:"What sending money costs", body:[
       "Sending money abroad has two costs: a **fee** and an [[exchange-rate-margin|exchange-rate margin]]. The margin is the gap between the market exchange rate and the less favorable rate the provider gives. Both are usually measured as a percentage of a standard $200 transfer. The route between two countries is called a **corridor**.",
-      {fig:'<svg viewBox="0 0 340 360"><defs><marker id="e4u21-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="70" y="8" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="38" text-anchor="middle">Sender pays $200</text><path class="d-ink" d="M170 60 L170 80" stroke-width="2" marker-end="url(#e4u21-l5-a)"/><rect class="d-rose" x="8" y="84" width="156" height="66" rx="8" stroke-width="2"/><text x="86" y="110" text-anchor="middle">Fee</text><text class="s" x="86" y="132" text-anchor="middle">$8 (4%)</text><rect class="d-rose" x="176" y="84" width="156" height="66" rx="8" stroke-width="2"/><text x="254" y="110" text-anchor="middle">Exchange margin</text><text class="s" x="254" y="132" text-anchor="middle">$4 (2%)</text><path class="d-ink" d="M170 152 L170 172" stroke-width="2" marker-end="url(#e4u21-l5-a)"/><rect class="d-sage" x="40" y="176" width="260" height="58" rx="8" stroke-width="2"/><text x="170" y="202" text-anchor="middle">Family receives the value</text><text x="170" y="222" text-anchor="middle">of $188</text><rect class="d-panel" x="8" y="252" width="324" height="98" rx="8" stroke-width="1.5"/><text x="170" y="276" text-anchor="middle">Total cost: $12 = 6% of $200</text><text class="s" x="170" y="300" text-anchor="middle">World average (World Bank): 6.36%</text><text class="s" x="170" y="320" text-anchor="middle">SDG target by 2030: under 3%,</text><text class="s" x="170" y="338" text-anchor="middle">and no corridor above 5%</text></svg>', alt:"A flow from top to bottom. The sender pays $200. Two cost boxes: a fee of $8 (4 percent) and an exchange-rate margin of $4 (2 percent). The family receives the value of $188. A panel at the bottom shows the total cost: $12, which is 6 percent of $200. The World Bank’s world average is 6.36 percent. The SDG target by 2030 is under 3 percent, with no corridor above 5 percent.", cap:"An invented $200 transfer. Fee plus exchange-rate margin is the true cost."},
+      {fig:'<svg viewBox="0 0 340 360"><defs><marker id="e4u21-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="70" y="8" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="38" text-anchor="middle">Sender pays $200</text><path class="d-ink" d="M170 60 L170 80" stroke-width="2" marker-end="url(#e4u21-l5-a)"/><rect class="d-rose" x="8" y="84" width="156" height="66" rx="8" stroke-width="2"/><text x="86" y="110" text-anchor="middle">Fee</text><text class="s" x="86" y="132" text-anchor="middle">$8 (4%)</text><rect class="d-rose" x="176" y="84" width="156" height="66" rx="8" stroke-width="2"/><text x="254" y="110" text-anchor="middle">Exchange margin</text><text class="s" x="254" y="132" text-anchor="middle">$4 (2%)</text><path class="d-ink" d="M170 152 L170 172" stroke-width="2" marker-end="url(#e4u21-l5-a)"/><rect class="d-sage" x="40" y="176" width="260" height="58" rx="8" stroke-width="2"/><text x="170" y="202" text-anchor="middle">Family receives the value</text><text x="170" y="222" text-anchor="middle">of $188</text><rect class="d-panel" x="8" y="252" width="324" height="98" rx="8" stroke-width="1.5"/><text x="170" y="276" text-anchor="middle">Total cost: $12 = 6% of $200</text><text class="s" x="170" y="300" text-anchor="middle">World average (World Bank): 6.36%</text><text class="s" x="170" y="320" text-anchor="middle">SDG target by 2030: under 3%,</text><text class="s" x="170" y="338" text-anchor="middle">and no corridor above 5%</text></svg>', alt:"A flow from top to bottom. The sender pays $200. Two cost boxes: a fee of $8 (4 percent) and an exchange-rate margin of $4 (2 percent). The family receives the value of $188. A panel at the bottom shows the total cost: $12, which is 6 percent of $200. The World Bank’s world average is 6.36 percent. The SDG target by 2030 is under 3 percent, with no corridor above 5 percent.", cap:"An example of a $200 transfer. Fee plus exchange-rate margin is the true cost."},
       "The UN Sustainable Development Goals include a target ([[sustainable-development-goals|SDG]] 10.c): by 2030, cut remittance costs to **less than 3 percent** and remove corridors costing more than 5 percent. The World Bank’s Remittance Prices Worldwide database put the world average at **6.36 percent** in its latest published report (September 2025). So the world is still far from the target. IFAD’s 2026 report found digital services cheaper on average (about 4.6 percent) than non-digital ones (about 7.3 percent)."
     ]},
     {h:"Working out the margin in dollars", body:[
@@ -1474,7 +1474,7 @@ ICA.addUnit({
     ]},
     {h:"Comparing providers", body:[
       "**Answer to Your turn 2.** The family gets 200 × 48.5 = 9,700 pesos instead of 10,000: 300 pesos less, which is 300 ÷ 50 = **$6**. Total cost: $6 + $6 = **$12**. As a percentage: 12 ÷ 200 × 100 = **6%**, twice the SDG target.",
-      {ex:"Sione sends $200 a month to his parents.\nProvider A: a $5 fee, and a rate 3% worse than the market. Cost: $5 + $6 = $11 (5.5%).\nProvider B: a $9 fee, at the market rate. Cost: $9 (4.5%).\nThe provider with the lower fee is not the cheaper one. Over a year, B saves him 12 × $2 = $24.", label:"Example: the lowest fee isn’t always the cheapest"},
+      {ex:"Suppose Sione sends $200 a month to his parents.\nProvider A: a $5 fee, and a rate 3% worse than the market. Cost: $5 + $6 = $11 (5.5%).\nProvider B: a $9 fee, at the market rate. Cost: $9 (4.5%).\nThe provider with the lower fee is not the cheaper one. Over a year, B saves him 12 × $2 = $24.", label:"Example: the lowest fee isn’t always the cheapest"},
       {h:"Your turn 3"},
       "Mei sends **$300** a month. Provider X charges a **$3** fee and a margin of **4%**. Provider Y charges a **$10** fee and a margin of **1%**. Which is cheaper, and by how much over a year? Work it out in your notes or on a calculator. The answer is at the start of the next part."
     ]},

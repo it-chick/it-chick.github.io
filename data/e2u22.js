@@ -53,7 +53,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="30" y="10" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="33" text-anchor="middle">Assumptions</text><text class="s" x="170" y="52" text-anchor="middle">“States want to survive”</text><path class="d-ink" d="M170 66 L170 88" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-gold" x="30" y="90" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Mechanism</text><text class="s" x="170" y="132" text-anchor="middle">fear → arming → more fear</text><path class="d-ink" d="M170 146 L170 168" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-sage" x="30" y="170" width="280" height="54" rx="8" stroke-width="2"/><text x="170" y="193" text-anchor="middle">Expectations</text><text class="s" x="170" y="212" text-anchor="middle">what we should see if it is right</text><path class="d-ink" d="M170 226 L170 248" stroke-width="2" marker-end="url(#e2u22-l1-a)"/><rect class="d-rose" x="30" y="250" width="280" height="40" rx="8" stroke-width="2"/><text x="170" y="275" text-anchor="middle">Check against evidence</text><path class="d-ink" d="M312 270 L330 270 L330 37 L313 37" fill="none" stroke-width="2" marker-end="url(#e2u22-l1-a)"/></svg>', alt:"Four boxes stacked top to bottom: assumptions, mechanism, expectations, check against evidence. An arrow loops from the evidence box back up to the assumptions box.", cap:"The working parts of a theory. When evidence does not fit, scholars revise the theory, limit what it claims, or look for a better one."},
       "A good theory explains a lot with a little. It fits the evidence across many cases, and it tells you what would prove it wrong. Kenneth Waltz, whom you will meet in Lesson 3, stressed one more limit. A theory of the whole system explains broad, repeated patterns, such as why powerful states keep balancing one another. It does not try to predict what one government will do next Tuesday.",
       {h:"Your turn 2"},
-      "Here is a small invented theory, in mixed-up order. In your notes, label each sentence **assumption**, **mechanism** or **expectation**. The answer is at the start of the next part.",
+      "Here is a small practice theory, in mixed-up order. In your notes, label each sentence **assumption**, **mechanism** or **expectation**. The answer is at the start of the next part.",
       {ol:[
         "So we should see fewer wars between countries that trade a lot with each other.",
         "Governments want to stay in power.",
@@ -73,7 +73,7 @@ ICA.addUnit({
       "**Judging** is [[normative-theory|normative theory]]: arguments about what is just or right. Examples are when war can be justified, or what rich countries owe poor ones. Normative claims are not “unscientific opinions”. People can argue them carefully, with reasons and consistency. But evidence alone cannot settle them.",
       {tip:"A quick test for any sentence about world politics: does it say what **is** (explaining), what something **means** (understanding) or what **ought** to be (judging)? Many news articles mix all three in one paragraph."},
       {h:"Your turn 3"},
-      "These sentences come from one invented news article about a border dispute. In your notes, write **is**, **means** or **ought** for each. The answers are at the start of the next part.",
+      "These sentences come from one imaginary news article about a border dispute. In your notes, write **is**, **means** or **ought** for each. The answers are at the start of the next part.",
       {ol:[
         "“Both armies moved troops closer to the border after the election.”",
         "“For villagers on both sides, the old bridge is a symbol of shared history.”",
@@ -123,7 +123,7 @@ ICA.addUnit({
       {t:"Theories can’t be judged at all, so it makes no difference what realism leaves out.", why:"Theories can be judged: by how well their expectations fit the evidence, how much they explain and what they miss."}
     ]},
     {id:"e2u22-l1-x7", after:1, type:"explain", q:"A classmate says, ‘Realism ignores most of what happens inside countries, so it’s a bad theory.’ Use the map analogy to explain why simplifying can be a strength. Then explain what makes a theory good, apart from being simple.", size:"4–5 sentences", model:"A theory is like a metro map. It leaves out almost everything, such as streets and real distances. That is exactly why it helps you find your route. Realism deliberately sets aside what happens inside countries. It focuses on power and security between them. That isn’t a flaw in itself. A theory states its assumptions, a mechanism and expectations, so it can be tested against what happens. A good theory explains a lot with a little. It fits the evidence across many cases and says what would prove it wrong. The fair question is whether its simplification hides something that matters for the question asked.", points:["Uses the map analogy: leaving things out makes a map useful", "Explains that simplifying focuses attention", "Mentions that a theory can be tested through its expectations", "Gives a test of a good theory, such as fitting many cases or saying what would prove it wrong"]},
-    {id:"e2u22-l1-x8", after:1, type:"mcq", q:"Invented theory: “Leaders fear looking weak at home. So after an attack, they hit back hard. So we should see stronger responses in the months before an election.” Which sentence could evidence check most directly?", options:[
+    {id:"e2u22-l1-x8", after:1, type:"mcq", q:"Suppose a theory says: “Leaders fear looking weak at home. So after an attack, they hit back hard. So we should see stronger responses in the months before an election.” Which sentence could evidence check most directly?", options:[
       {t:"“We should see stronger responses in the months before an election.”", ok:true, why:"Right. This is the expectation. You could collect cases and compare responses before and after elections. If there is no difference, the theory is in trouble."},
       {t:"“Leaders fear looking weak at home.”", why:"This is the assumption, the starting point. It is hard to observe fear directly, which is why theories state expectations that can be seen."},
       {t:"“So after an attack, they hit back hard.”", why:"This is part of the mechanism, the chain of cause and effect. The expectation turns it into something you can count and compare."},
@@ -308,7 +308,7 @@ ICA.addUnit({
       ]},
       "[[realism|Realism]] is a family of theories that share these starting points. Its members disagree about **why** states seek power: because of human nature, or because of the anarchic system itself.",
       {h:"Your turn 1"},
-      "An invented defense minister says three things. In your notes, write which of the four realist starting points each one shows best. The answers are at the start of the next part.",
+      "An imaginary defense minister says three things. In your notes, write which of the four realist starting points each one shows best. The answers are at the start of the next part.",
       {ol:[
         "“Our neighbor is friendly today. Who knows who will rule there in ten years?”",
         "“If we lose our independence, nothing else we want will matter.”",
@@ -331,7 +331,7 @@ ICA.addUnit({
       "Morgenthau used the [[national-interest|national interest]] as a guide. Leaders should pursue their country’s real interests with care. They should not go on crusades to remake the world in their own image. He wrote that **prudence**, weighing the results of actions, is the highest virtue in politics.",
       "This was not a call for ruthless policy. Morgenthau was an early and outspoken critic of the US war in Vietnam. In his view, it served no vital US interest. E. H. Carr, a British historian and diplomat, made a similar case in *The Twenty Years’ Crisis* (1939). Hopes for peace through law alone, he wrote, had ignored the realities of power.",
       {h:"Your turn 2"},
-      "An invented president wants to invade a distant country to spread her country’s political system there. Write 3–4 sentences in your notes giving Morgenthau’s likely advice. Checklist: (1) use the words “national interest”; (2) mention prudence; (3) say why he would be wary of a crusade. A model answer is at the start of the next part."
+      "An imaginary president wants to invade a distant country to spread her country’s political system there. Write 3–4 sentences in your notes giving Morgenthau’s likely advice. Checklist: (1) use the words “national interest”; (2) mention prudence; (3) say why he would be wary of a crusade. A model answer is at the start of the next part."
      ]},
     {h:"Neorealism: it’s the structure", body:[
       "**Answer to Your turn 2 (a model).** Morgenthau would ask first whether the invasion serves the national interest, such as the country’s security. Prudence means weighing the likely costs, risks and results before acting. A crusade to spread a political system mixes ideals with interests. In his view, that leads to wars without limits and to failure, as he argued about Vietnam.",
@@ -347,7 +347,7 @@ ICA.addUnit({
      ]},
     {h:"Polarity in numbers", body:[
       {h:"Your turn 3"},
-      "Here are invented shares of military spending among the great powers in three systems:",
+      "Here are practice figures for shares of military spending among the great powers in three systems:",
       {table:[
         ["System","Shares of great-power military spending"],
         ["System 1","45%, 40%, 8%, 7%"],
@@ -397,7 +397,7 @@ ICA.addUnit({
       {t:"It doesn’t matter, because the structure of the system decides everything.", why:"That sounds more like a crude reading of neorealism. Morgenthau, a classical realist, put great weight on leaders’ choices and prudence."},
       {t:"She should first ask the United Nations to become a world government.", why:"Morgenthau did not expect a world government. His advice was about prudence within anarchy."}
     ]},
-    {id:"e2u22-l2-x11", after:3, type:"sort", q:"Invented systems. Is each one closer to bipolar or multipolar?", buckets:["Bipolar","Multipolar"], items:[
+    {id:"e2u22-l2-x11", after:3, type:"sort", q:"Two of these systems are for practice, and two are from history. Is each one closer to bipolar or multipolar?", buckets:["Bipolar","Multipolar"], items:[
       {t:"Two great powers each spend about 40% of the great-power total; three smaller ones share the rest.", b:0, why:"Two powers far ahead of the others make a bipolar system."},
       {t:"Five great powers each spend between 17% and 23% of the total.", b:1, why:"Several great powers of similar size make a multipolar system."},
       {t:"Europe before 1914, with Britain, France, Germany, Russia and Austria-Hungary as great powers.", b:1, why:"Several great powers of broadly similar weight: the classic multipolar example."},
@@ -438,14 +438,14 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u22-l2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="8" y="20" width="148" height="60" rx="8" stroke-width="2"/><text x="82" y="45" text-anchor="middle">A arms for safety</text><text class="s" x="82" y="64" text-anchor="middle">ships, missiles, allies</text><rect class="d-gold" x="184" y="20" width="148" height="60" rx="8" stroke-width="2"/><text x="258" y="45" text-anchor="middle">B can’t read A</text><text class="s" x="258" y="64" text-anchor="middle">defense or attack?</text><rect class="d-rose" x="184" y="190" width="148" height="60" rx="8" stroke-width="2"/><text x="258" y="215" text-anchor="middle">B arms too</text><text class="s" x="258" y="234" text-anchor="middle">“just in case”</text><rect class="d-lup" x="8" y="190" width="148" height="60" rx="8" stroke-width="2"/><text x="82" y="215" text-anchor="middle">A feels less safe</text><text class="s" x="82" y="234" text-anchor="middle">and arms more</text><path class="d-ink" d="M158 50 L182 50" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><path class="d-ink" d="M258 82 L258 188" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><path class="d-ink" d="M182 220 L158 220" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><path class="d-ink" d="M82 188 L82 82" stroke-width="2" marker-end="url(#e2u22-l2-a)"/><text x="170" y="130" text-anchor="middle">Both end up</text><text x="170" y="148" text-anchor="middle">less secure</text><text class="s" x="170" y="280" text-anchor="middle">No one has to want war for the spiral to turn.</text></svg>', alt:"Four boxes in a loop. A arms for safety. B cannot tell whether this is defense or attack. B arms too, just in case. A feels less safe and arms more, which leads back to the start. In the middle: both end up less secure.", cap:"The security dilemma spiral. The trap is uncertainty: weapons that defend can usually also attack."},
       {ex:"Before 1914, Britain’s security depended on its navy controlling the seas around it. Germany began building a large modern fleet in the 1890s and 1900s, partly for prestige and to strengthen its hand in diplomacy. British leaders read the fleet as a direct threat. After Britain launched HMS *Dreadnought* in 1906, both countries raced to build similar ships. Each step seemed defensive to the side taking it and dangerous to the other. Historians still debate how much the race added to the causes of the war of 1914. But it is the textbook example of the spiral.", label:"Example: the naval race"},
       {h:"Your turn 1"},
-      "Invented case: Island State buys four fast patrol boats “to stop smugglers”. Its neighbor, Coast State, notices that the boats can also carry missiles. In your notes, write the next three steps of a possible spiral, one line each. The answer is at the start of the next part."
+      "Imagine this case: Island State buys four fast patrol boats “to stop smugglers”. Its neighbor, Coast State, notices that the boats can also carry missiles. In your notes, write the next three steps of a possible spiral, one line each. The answer is at the start of the next part."
      ]},
     {h:"Making the dilemma milder", body:[
       "**Answer to Your turn 1 (a model).** (1) Coast State can’t tell whether the boats are for smugglers or for attack, so it buys patrol boats and coastal missiles “just in case”. (2) Island State sees those missiles as a new threat and buys more boats. (3) Both spend more and feel less safe than before, though neither planned an attack.",
       "Robert Jervis (1978) showed when the dilemma is milder. It eases when **defensive weapons can be told apart from offensive ones**, or when defense has the advantage. A wall along your own border is hard to use for an invasion. A fleet of long-range bombers is not.",
       "This is one reason arms-control talks often focus on which kinds of weapons are allowed. Openness helps too. Inspections, shared data and advance notice of military exercises make it easier to read the other side’s intentions. Unit 24 covers this topic under [[deterrence]] and [[arms-race|arms races]].",
       {h:"Your turn 2"},
-      "In your notes, sort these invented purchases into **easier to read as defensive** and **harder to read**, with a reason for each. The answers are at the start of the next part.",
+      "In your notes, sort these imaginary purchases into **easier to read as defensive** and **harder to read**, with a reason for each. The answers are at the start of the next part.",
       {ol:[
         "Anti-aircraft guns fixed around the capital city",
         "Long-range missiles that can reach the neighbor’s cities",
@@ -459,7 +459,7 @@ ICA.addUnit({
       "The other choice is **[[bandwagoning]]**: joining the rising power instead, hoping to share in its success or avoid its anger. Stephen Walt studied alliances in *The Origins of Alliances* (1987). He found that states balance more often than they bandwagon.",
       "Walt also found that states balance against **threats**, not only against raw power. In his view, a threat has four parts: how much power a state has, how near it is, how much offensive capability it has, and how hostile its intentions seem.",
       {h:"Your turn 3"},
-      "Invented case: Norland and Southland are equally strong. Norland is far away and friendly. Southland is next door, has just bought landing ships and calls its neighbor’s land “ours by history”. In your notes, write which one Walt expects the neighbor to balance against. Name the parts of threat that decide it. The answer is at the start of the next part."
+      "Imagine this case: Norland and Southland are equally strong. Norland is far away and friendly. Southland is next door, has just bought landing ships and calls its neighbor’s land “ours by history”. In your notes, write which one Walt expects the neighbor to balance against. Name the parts of threat that decide it. The answer is at the start of the next part."
      ]},
     {h:"How much power is enough?", body:[
       "**Answer to Your turn 3.** The neighbor should balance against **Southland**. Their power is equal, so power alone can’t decide. But Southland is near, has offensive capability (the landing ships) and shows hostile intentions (the claim to the neighbor’s land).",
@@ -506,7 +506,7 @@ ICA.addUnit({
       {t:"Both states spend more and feel less secure than when they started.", why:"The tragic outcome: no one wanted conflict, yet everyone is worse off."}
     ]},
     {id:"e2u22-l2-x8", after:1, type:"explain", q:"Two neighboring states, A and B, have no quarrel. State A buys new missiles purely for defense. Explain how the security dilemma could still leave both less safe, and one condition that makes the dilemma milder.", size:"3–5 sentences", model:"The security dilemma, John Herz’s term, is that steps one state takes to make itself safer can make others feel less safe. In an anarchy, B can’t be sure what A intends, today or in ten years, so the new missiles look like a possible threat. B arms in response; A then sees B arming and buys more. Neither wanted conflict, but both end up less secure and spending more. Robert Jervis showed the dilemma is milder when defensive weapons can be told apart from offensive ones, or when defense has the advantage.", points:["Defines the security dilemma", "Explains that B can’t be sure of A’s intentions", "Describes the spiral that leaves both less secure", "Gives a condition that makes it milder, such as telling defensive from offensive weapons"]},
-    {id:"e2u22-l2-x5", after:2, type:"sort", q:"Invented example: a large state, Norland, is growing fast and stationing troops near its borders. Is each neighbor balancing or bandwagoning?", buckets:["Balancing","Bandwagoning"], items:[
+    {id:"e2u22-l2-x5", after:2, type:"sort", q:"Example: a large state, Norland, is growing fast and stationing troops near its borders. Is each neighbor balancing or bandwagoning?", buckets:["Balancing","Bandwagoning"], items:[
       {t:"Eastmark doubles its defense budget and buys air-defense systems.", b:0, why:"Building up your own strength against a rising threat is internal balancing."},
       {t:"Southvale signs a military alliance with two other worried neighbors.", b:0, why:"Teaming up against the rising power is external balancing."},
       {t:"Westria joins Norland’s new alliance, hoping to share in its success.", b:1, why:"Siding with the rising power is bandwagoning."},
@@ -584,7 +584,7 @@ ICA.addUnit({
       ]},
       "This tradition is sometimes called **liberal internationalism**. After the League failed to stop the aggression of the 1930s, critics called its supporters “idealists” (Lesson 2). Liberal theory came back in a more careful, evidence-based form from the 1970s. That is what most IR courses mean by liberalism today.",
       {h:"Your turn 1"},
-      "Invented case: Arland and Belmar trade heavily. A joint river commission sets fishing quotas every year. Both have elected parliaments, and voters in both oppose war. In your notes, write which of liberalism’s three things each detail shows: **interdependence**, **institutions** or **what happens inside states**. The answer is at the start of the next part."
+      "Imagine this case: Arland and Belmar trade heavily. A joint river commission sets fishing quotas every year. Both have elected parliaments, and voters in both oppose war. In your notes, write which of liberalism’s three things each detail shows: **interdependence**, **institutions** or **what happens inside states**. The answer is at the start of the next part."
      ]},
     {h:"Complex interdependence", body:[
       "**Answer to Your turn 1.** Heavy trade: **interdependence**. The river commission that sets quotas: an **institution**. Elected parliaments and voters who oppose war: **what happens inside states**.",
@@ -598,7 +598,7 @@ ICA.addUnit({
       "Keohane and Nye also made a point realists liked: interdependence is often **unequal**, and unequal dependence is a source of power. They separated **sensitivity** from **vulnerability**. Sensitivity is how quickly and how much a change abroad hurts you. Vulnerability is how costly it is to adjust, if you can adjust at all.",
       {ex:"In October 1973, Arab oil-exporting states cut production and placed an embargo on the United States and some other countries that had supported Israel in that month’s war. Oil prices roughly quadrupled within months. Importing countries were highly **sensitive**. Their **vulnerability** depended on what they could do about it. Countries with other energy sources or stored reserves adjusted more easily than those without. Interdependence did not end conflict; it changed which tools of pressure mattered.", label:"Example: the 1973 oil crisis"},
       {h:"Your turn 2"},
-      "Invented figures. A gas supplier stops deliveries for a month. Read the table and, in your notes, rank the three countries from **most** to **least vulnerable**, with one reason each. The answer is at the start of the next part.",
+      "Practice figures. A gas supplier stops deliveries for a month. Read the table and, in your notes, rank the three countries from **most** to **least vulnerable**, with one reason each. The answer is at the start of the next part.",
       {table:[
         ["Country","Gas from this supplier","Days of stored gas","Other suppliers?"],
         ["P","90% of its gas","10 days","None nearby"],
@@ -661,7 +661,7 @@ ICA.addUnit({
       {t:"It removes anarchy, because the secretariat is now a world government.", why:"A secretariat is not a government above states. Neoliberal institutionalists accept anarchy. They explain cooperation within it."},
       {t:"It guarantees that every country gains equally from the agreement.", why:"Institutions don’t guarantee equal gains. Disputes about who gains more are exactly what realists highlight."}
     ]},
-    {id:"e2u22-l3-x9", after:4, type:"sort", q:"Which job does each feature of an invented fisheries agreement mainly do?", buckets:["Provides information","Lowers the cost of deals","Links issues and reputations"], items:[
+    {id:"e2u22-l3-x9", after:4, type:"sort", q:"Which job does each feature of an imaginary fisheries agreement mainly do?", buckets:["Provides information","Lowers the cost of deals","Links issues and reputations"], items:[
       {t:"Inspectors count the catch on every boat in the shared sea.", b:0, why:"Counting the catch shows who keeps the quotas: information."},
       {t:"A standing commission meets each spring to set the year’s quotas.", b:1, why:"A regular forum means no one has to build a new negotiation each year."},
       {t:"A country caught cheating loses its vote on next year’s trade talks.", b:2, why:"Cheating in one area now costs something in another: issue linkage."},
@@ -692,10 +692,10 @@ ICA.addUnit({
     {h:"Absolute versus relative gains", body:[
       {lead:"A deal can make you richer and still leave you worried."},
       "Realists answered the liberal case for cooperation with a sharp objection. In 1988 Joseph Grieco argued that states worry about more than **[[absolute-gains|absolute gains]]**: am I better off than before? They also worry about **[[relative-gains|relative gains]]**: am I better off **compared with them**? A deal that helps both sides but helps a rival more may still be rejected. Today’s economic gain could become tomorrow’s military edge.",
-      {ex:"Invented figures. Before a trade deal, countries A and B each have an income of 100. After it, A has 110 and B has 130.\n\nAbsolute gains: A +10, B +30. Both gained, so a liberal expects both to welcome the deal.\n\nRelative gains: A’s share of their combined income.\nBefore: 100 ÷ 200 = 0.50, or 50%.\nAfter: 110 ÷ 240 ≈ 0.46, or about 46%.\nIf A sees B as a rival, a realist expects A to hesitate.", label:"Example: the same deal, two ways to score it", mono:true},
+      {ex:"Practice figures. Before a trade deal, countries A and B each have an income of 100. After it, A has 110 and B has 130.\n\nAbsolute gains: A +10, B +30. Both gained, so a liberal expects both to welcome the deal.\n\nRelative gains: A’s share of their combined income.\nBefore: 100 ÷ 200 = 0.50, or 50%.\nAfter: 110 ÷ 240 ≈ 0.46, or about 46%.\nIf A sees B as a rival, a realist expects A to hesitate.", label:"Example: the same deal, two ways to score it", mono:true},
       {fig:'<svg viewBox="0 0 340 170"><text x="10" y="22">Before the deal</text><rect class="d-lup" x="30" y="32" width="140" height="34" stroke-width="1.5"/><rect class="d-gold" x="170" y="32" width="140" height="34" stroke-width="1.5"/><text x="100" y="54" text-anchor="middle">A 50%</text><text x="240" y="54" text-anchor="middle">B 50%</text><text x="10" y="100">After the deal</text><rect class="d-lup" x="30" y="110" width="129" height="34" stroke-width="1.5"/><rect class="d-gold" x="159" y="110" width="151" height="34" stroke-width="1.5"/><text x="94" y="132" text-anchor="middle">A 46%</text><text x="234" y="132" text-anchor="middle">B 54%</text><text class="s" x="170" y="164" text-anchor="middle">Both grew, but A’s share of the total shrank</text></svg>', alt:"Two bars showing shares of combined income. Before the deal: A 50 percent, B 50 percent. After the deal: A 46 percent, B 54 percent. A note says both grew, but A’s share of the total shrank.", cap:"Absolute gains ask “did I grow?” Relative gains ask “did my share grow?”"},
       {h:"Your turn 1"},
-      "Invented figures. Countries E and F each have an income of 50. After a deal, E has 60 and F has 90. In your notes, work out (a) each country’s absolute gain and (b) E’s share of the combined income after the deal, as a percentage. The answer is at the start of the next part.",
+      "Practice figures. Countries E and F each have an income of 50. After a deal, E has 60 and F has 90. In your notes, work out (a) each country’s absolute gain and (b) E’s share of the combined income after the deal, as a percentage. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 1: absolute and relative gains (practice sheet)"},
       "Tap **Clear the sheet** (tap it again if it asks). Then tap A1, type `=60-50` in the bar and tap **Enter**. Tap A2, type `=90-50` and tap **Enter**. Tap A3, type `=60/(60+90)` and tap **Enter**. Finally, tap A3 and set **Show as** to **Percent** (if you can’t see **Show as**, scroll down). Use your browser’s Back button to return."
      ]},
@@ -704,7 +704,7 @@ ICA.addUnit({
       "The debate led to a useful middle ground. Relative gains matter most **between rivals and on security issues**. They matter less between close allies. Duncan Snidal (1991) added that they also matter less when many countries take part, because no single rival gains much.",
       "The ozone treaty fits this middle ground. It had almost every country as a member, and it gave no one a military advantage. So it was hard for any government to argue that a rival was gaining too much from it.",
       {h:"Your turn 2"},
-      "In your notes, mark each invented deal **relative gains matter a lot** or **relative gains matter little**, with a reason. The answers are at the start of the next part.",
+      "In your notes, mark each imaginary deal **relative gains matter a lot** or **relative gains matter little**, with a reason. The answers are at the start of the next part.",
       {ol:[
         "Two rival states agree to share jet-engine technology.",
         "Forty countries agree on common rules for sending parcels.",
@@ -733,7 +733,7 @@ ICA.addUnit({
       ]},
       {key:"The democratic peace is one of the strongest patterns in IR research. But why it holds, and how far, is still argued over."},
       {h:"Your turn 3"},
-      "Read this invented blog paragraph. In your notes, copy (a) the main claim, (b) the evidence offered for it, and (c) one critique from this lesson that shows the claim goes too far. The answer is at the start of the next part.",
+      "Read this practice blog paragraph. In your notes, copy (a) the main claim, (b) the evidence offered for it, and (c) one critique from this lesson that shows the claim goes too far. The answer is at the start of the next part.",
       {ex:"“Democracy guarantees peace. A study of wars since 1816 found almost no wars between established democracies. So if every country became a democracy tomorrow, war would end for good.”", label:"Your turn 3: the paragraph"}
      ]},
     {h:"Liberalism’s critics, and its reply", body:[
@@ -752,7 +752,7 @@ ICA.addUnit({
      ]}
    ],
    try:[
-    {id:"e2u22-l3-x3", after:1, type:"number", q:"Invented figures. Countries C and D each start with an income of 200. A deal raises C to 230 and D to 270. What share of the two countries’ combined income does C have after the deal? Give a percentage to the nearest whole number.", answer:46, tol:0.6, unit:"%", why:"Combined income after the deal: 230 + 270 = 500. C’s share: 230 ÷ 500 = 0.46 = 46%. Before the deal it was 200 ÷ 400 = 50%. So C gained in absolute terms (+30) but lost relative position, which is exactly the situation where a realist expects hesitation.", wrongs:[
+    {id:"e2u22-l3-x3", after:1, type:"number", q:"Practice figures. Countries C and D each start with an income of 200. A deal raises C to 230 and D to 270. What share of the two countries’ combined income does C have after the deal? Give a percentage to the nearest whole number.", answer:46, tol:0.6, unit:"%", why:"Combined income after the deal: 230 + 270 = 500. C’s share: 230 ÷ 500 = 0.46 = 46%. Before the deal it was 200 ÷ 400 = 50%. So C gained in absolute terms (+30) but lost relative position, which is exactly the situation where a realist expects hesitation.", wrongs:[
       {v:50, tol:0.6, why:"50% was C’s share before the deal (200 ÷ 400). The question asks about after the deal."},
       {v:54, tol:0.6, why:"54% is D’s share (270 ÷ 500). C’s share is 230 ÷ 500."},
       {v:15, tol:0.6, why:"15% is C’s growth (30 ÷ 200), an absolute gain. The question asks for C’s share of the combined total."},
@@ -838,7 +838,7 @@ ICA.addUnit({
       "Wendt argued that the modern states system has been mostly **Lockean**: states are rarely wiped off the map. He also argued that some regions have moved toward a **Kantian** culture. That is how constructivists explain the change between France and Germany. The two were enemies in three wars between 1870 and 1945. Now both are still armed, yet war between them is unthinkable.",
       {key:"For constructivists, the same material facts can lead to very different behavior, depending on shared identities and understandings."},
       {h:"Your turn 2"},
-      "Three invented pairs of neighbors. In your notes, name the culture of anarchy for each (Hobbesian, Lockean or Kantian), with a reason. The answers are at the start of the next part.",
+      "Imagine three pairs of neighbors. In your notes, name the culture of anarchy for each (Hobbesian, Lockean or Kantian), with a reason. The answers are at the start of the next part.",
       {ol:[
         "Their citizens cross the border freely, and disputes go to a joint court.",
         "Each government’s official maps show the other country as part of its own land, and both plan for conquest.",
@@ -974,7 +974,7 @@ ICA.addUnit({
       ]},
       {ex:"Under the 1961 Vienna Convention on Diplomatic Relations, the host country’s police cannot enter an embassy without the ambassador’s consent. Diplomats cannot be tried in the host country’s courts unless their own government gives up that protection. Governments keep these rules even with countries they dislike, because they want their own diplomats protected. For the English School, everyday rules like these show a society of states at work.", label:"Example: why embassies are protected"},
       {h:"Your turn 2"},
-      "Invented news items. In your notes, name which of Bull’s five institutions each one shows. The answers are at the start of the next part.",
+      "Imagine reading these news items. In your notes, name which of Bull’s five institutions each one shows. The answers are at the start of the next part.",
       {ol:[
         "Two governments that are not on speaking terms still let their ambassadors meet in secret.",
         "A court ruling settles where the sea border between two countries lies, and both accept it.",
@@ -1003,7 +1003,7 @@ ICA.addUnit({
       ]},
       "Both sides want order. They disagree about whether outside states may act inside another state’s borders, and when. Each position has a real risk. Pluralists worry that a right to intervene will be abused by strong states. Solidarists worry that strict non-intervention leaves people unprotected.",
       {h:"Your turn 3"},
-      "Invented case: a government is attacking its own people in one region, and thousands are fleeing. Write 3–5 sentences in your notes comparing how a pluralist and a solidarist would see it. Checklist: (1) state each view fairly; (2) give each side’s main worry; (3) don’t decide who is right, but say what evidence or conditions might matter. A model answer is at the start of the next part."
+      "Imagine this case: a government is attacking its own people in one region, and thousands are fleeing. Write 3–5 sentences in your notes comparing how a pluralist and a solidarist would see it. Checklist: (1) state each view fairly; (2) give each side’s main worry; (3) don’t decide who is right, but say what evidence or conditions might matter. A model answer is at the start of the next part."
      ]},
     {h:"The expansion story and its critics", body:[
       "**Answer to Your turn 3 (a model).** A pluralist would stress sovereignty and non-intervention. Outside states should push through diplomacy and aid, not force, because a right to intervene can be abused by the strong. A solidarist would argue that international society should protect people from mass atrocities, even inside a state’s borders. Their worry is that doing nothing leaves people to die. What might matter: how large the killing is, whether the UN Security Council agrees, and whether action would make things better or worse.",
@@ -1078,7 +1078,7 @@ ICA.addUnit({
       "Cox did not say problem-solving theory is useless. It is often exactly what a manager or a minister needs. His point was that it hides its own starting point: it treats the present order as natural.",
       "The lenses in this lesson and the next share Cox’s starting point but look at different things. Marxist lenses look at **class and the world economy**. Feminist lenses look at **gender**. Postcolonial lenses (Lesson 10) look at **empire and its legacies**.",
       {h:"Your turn 1"},
-      "Two invented report titles. In your notes, write whether each is **problem-solving** or **critical**. Then write one critical question you could ask about the first one. The answer is at the start of the next part.",
+      "Here are two practice report titles. In your notes, write whether each is **problem-solving** or **critical**. Then write one critical question you could ask about the first one. The answer is at the start of the next part.",
       {ol:[
         "“How to speed up customs checks at our container ports”",
         "“Who profits from the global shipping system, and how did it come to work this way?”"
@@ -1096,7 +1096,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 372"><defs><marker id="e2u22-l5-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><circle class="d-gold" cx="170" cy="150" r="140" stroke-width="2"/><circle class="d-lup" cx="170" cy="150" r="92" stroke-width="2"/><circle class="d-rose" cx="170" cy="150" r="44" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Periphery</text><text x="170" y="84" text-anchor="middle">Semi-periphery</text><text x="170" y="155" text-anchor="middle">Core</text><path class="d-ink" d="M300 132 L218 132" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><path class="d-ink" d="M218 170 L300 170" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><path class="d-ink" d="M20 316 L58 316" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><text class="s" x="66" y="320">inward: raw materials, low-wage</text><text class="s" x="66" y="335">work and profits flow to the core</text><path class="d-ink" d="M58 352 L20 352" stroke-width="2" marker-end="url(#e2u22-l5-a)"/><text class="s" x="66" y="356">outward: high-value goods, loans, tech</text></svg>', alt:"Three nested circles: the core in the center, the semi-periphery around it and the periphery on the outside. One arrow points inward toward the core, another points outward. A legend explains that raw materials, low-wage work and profits flow inward to the core, while high-value goods, loans and technology flow outward.", cap:"Core and periphery in world-systems theory. Countries can move between zones over time; the semi-periphery has features of both."},
       "The [[core-periphery|core–periphery]] picture explains a pattern that realism ignores: why the gap between rich and poor regions can last even when no army is involved. Cox, drawing on the Italian Marxist Antonio Gramsci, added the idea of **[[hegemony]]**. Hegemony here means leadership that rests on force, and also on making one group’s interests look like common sense to everyone.",
       {h:"Your turn 2"},
-      "Invented figures for one country’s exports last year, in millions of dollars:",
+      "Practice figures for one country’s exports last year, in millions of dollars:",
       {table:[
         ["Export","Value (million $)"],
         ["Cocoa beans","560"],
@@ -1124,8 +1124,8 @@ ICA.addUnit({
         "In October 2000 the UN Security Council adopted **Resolution 1325** on Women, Peace and Security. It recognized women’s roles in preventing and settling conflict. Feminist researchers and activists had pushed for this step."
       ]},
       {h:"Your turn 3"},
-      "Read this invented case. Then write 3–4 sentences in your notes using a gendered lens. Checklist: (1) ask Enloe’s question; (2) name one kind of work or experience the official talks leave out; (3) say how ideas of “toughness” might shape the talks. A model answer is at the start of the next part.",
-      {ex:"After a civil war, twelve negotiators meet to agree on a ceasefire. All twelve are army officers. During the war, local women’s groups arranged food deliveries and short local truces between villages. The talks focus on dividing territory and on which side looks stronger.", label:"Your turn 3: the case"}
+      "Read this practice case. Then write 3–4 sentences in your notes using a gendered lens. Checklist: (1) ask Enloe’s question; (2) name one kind of work or experience the official talks leave out; (3) say how ideas of “toughness” might shape the talks. A model answer is at the start of the next part.",
+      {ex:"Suppose that after a civil war, twelve negotiators meet to agree on a ceasefire. All twelve are army officers. During the war, local women’s groups arranged food deliveries and short local truces between villages. The talks focus on dividing territory and on which side looks stronger.", label:"Your turn 3: the case"}
      ]},
     {h:"Gender as a structure, and debates", body:[
       "**Answer to Your turn 3 (a model).** Where are the women? They are not at the table, although women’s groups kept people fed and arranged local truces during the war. That work, and knowledge of what villages need, is left out of the talks. If the negotiators fear looking weak, they may focus on territory and toughness. Then they may miss food, safety and return home, which matter most to ordinary people.",
@@ -1199,7 +1199,7 @@ ICA.addUnit({
         "**Gayatri Chakravorty Spivak** wrote “Can the Subaltern Speak?” (1988). The [[subaltern]] are the most marginalized people in a colonial society. She asked whether they can be heard when others always speak for them."
       ]},
       {h:"Your turn 1"},
-      "Read this invented travel article. In your notes, copy the phrases that picture the place as **exotic, backward or unchanging**, as Said described. Leave out the plain facts. The answer is at the start of the next part.",
+      "Read this imaginary travel article. In your notes, copy the phrases that picture the place as **exotic, backward or unchanging**, as Said described. Leave out the plain facts. The answer is at the start of the next part.",
       {ex:"“The market opens at seven every morning. Step inside and you enter a mysterious world where nothing has changed for a thousand years. The simple villagers seem to live outside history. Buses from the capital take about two hours.”", label:"Your turn 1: the article"}
      ]},
     {h:"Postcolonial critiques of IR", body:[
@@ -1228,7 +1228,7 @@ ICA.addUnit({
       ]},
       "**Critiques.** Critics say poststructuralism can slide into a view where every account is as good as any other, and that its claims are hard to test. Defenders reply that they don’t deny facts. They show how facts are selected and framed, which affects which policies feel possible.",
       {h:"Your turn 3"},
-      "Read this invented speech. In your notes, list the pairs of opposite words it uses for “us” and “them”. Then write one sentence on what action the pairs make seem natural. The answer is at the start of the next part.",
+      "Read this imaginary speech. In your notes, list the pairs of opposite words it uses for “us” and “them”. Then write one sentence on what action the pairs make seem natural. The answer is at the start of the next part.",
       {ex:"“We are a peaceful, modern nation. They are a violent, backward regime. Our soldiers defend; their fighters terrorize. The choice is between order and chaos.”", label:"Your turn 3: the speech"}
      ]},
     {h:"Both cases through these lenses", body:[
@@ -1311,7 +1311,7 @@ ICA.addUnit({
         "Recognize many forms of **agency** (the power to act and shape events). These include resistance, norm-making and local visions of order."
       ]},
       {h:"Your turn 1"},
-      "Three invented statements. In your notes, write which of the six points each one **follows** or **breaks**, with a reason. The answers are at the start of the next part.",
+      "Here are three practice statements. In your notes, write which of the six points each one **follows** or **breaks**, with a reason. The answers are at the start of the next part.",
       {ol:[
         "“Our nation’s culture is uniquely harmonious, so the whole world should copy our model.”",
         "“To understand order in Southeast Asia, start with ASEAN’s own habits as well as European history.”",
@@ -1359,7 +1359,7 @@ ICA.addUnit({
       "Good analysts move between lenses, test each against the evidence, and notice when two lenses together explain more than either alone. In 1962, realism explains the bargain, but constructivism explains why the missiles felt intolerable. In the ozone case, liberalism explains the institution, and a Marxist lens explains the fight over who paid.",
       "When you read about any event, try three questions: **Which lens is this writer using? What would a different lens notice? Whose voice is missing?** Unit 24 comes back to these questions for reading world news.",
       {h:"Your turn 3"},
-      "Invented event: three countries share a river, and the upstream country starts building a large dam. Write 4–5 sentences in your notes comparing **two** lenses of your choice. Checklist: (1) name both lenses; (2) give each lens’s first question; (3) say what evidence each would look for; (4) say what each might miss; (5) don’t declare one the winner. A model answer is at the start of the next part."
+      "Imagine this event: three countries share a river, and the upstream country starts building a large dam. Write 4–5 sentences in your notes comparing **two** lenses of your choice. Checklist: (1) name both lenses; (2) give each lens’s first question; (3) say what evidence each would look for; (4) say what each might miss; (5) don’t declare one the winner. A model answer is at the start of the next part."
      ]},
     {h:"What to take away", body:[
       "**Answer to Your turn 3 (a model, using realism and liberalism).** A realist asks who gains power: the upstream country can now control water that its neighbors need. The realist would look at the three countries’ armies, alliances and threats. A liberal asks which rules and channels could help: a river commission, shared data on water flow, or a treaty. The liberal would look for existing agreements and trade ties. The realist might miss chances for a deal that helps all three; the liberal might miss how unequal the countries’ positions are.",
@@ -1470,17 +1470,17 @@ ICA.addUnit({
      {t:"A is problem-solving theory and B is critical theory", ok:true, why:"Right. Problem-solving theory takes the world as given and helps it run smoothly. Critical theory asks how the order arose, whom it serves and how it might change."},
      {t:"A is critical theory and B is problem-solving theory", why:"This is the wrong way round. Asking who benefits and how the order could change is what makes a theory critical."},
      {t:"both are normative theory, so evidence can’t help", why:"Neither report mainly argues what ought to be, and both can use evidence. Cox’s distinction is about whether a theory accepts or questions the existing order."}]},
-   {id:"e2u22-cp08", lesson:"e2u22-l5", level:2, q:"A researcher finds that in a parliament’s security debates, members who stress refugees’ suffering are mocked as “emotional”, while those who count missiles are called “serious”. Which lens is she using?", options:[
+   {id:"e2u22-cp08", lesson:"e2u22-l5", level:2, q:"Imagine a researcher finds that in a parliament’s security debates, members who stress refugees’ suffering are mocked as “emotional”, while those who count missiles are called “serious”. Which lens is she using?", options:[
      {t:"Feminist IR", ok:true, why:"Yes. Asking how ideas of toughness and emotion decide what counts as serious security talk is a gendered lens, like Carol Cohn’s study of nuclear strategists’ language."},
      {t:"World-systems theory", why:"World-systems theory looks at core, semi-periphery and periphery in the global economy. It does not look at whose voices count in security debates."},
      {t:"The English School", why:"The English School studies the shared rules of a society of states. It doesn’t focus on gendered ideas of strength and emotion."},
      {t:"Neorealism", why:"Neorealism explains state behavior by the structure of the system. It sets language and gender aside."}]},
-   {id:"e2u22-cp09", lesson:"e2u22-l8", level:3, q:"Invented case. Country A is offered the same trade deal with its close ally B and with its rival C. Both partners would gain more than A. A signs with B but hesitates with C. Which explanation fits the “middle ground” the unit describes?", options:[
+   {id:"e2u22-cp09", lesson:"e2u22-l8", level:3, q:"Imagine this case. Country A is offered the same trade deal with its close ally B and with its rival C. Both partners would gain more than A. A signs with B but hesitates with C. Which explanation fits the “middle ground” the unit describes?", options:[
      {t:"A cares only about absolute gains", why:"If A cared only about absolute gains, it would sign both deals, since it gains from each. Its hesitation with C shows it compares gains."},
      {t:"Relative gains matter most between rivals and on security issues, and much less between close allies", ok:true, why:"Right. Grieco’s relative-gains concern is strongest with a rival, whose extra gain could become a military edge. Between allies it matters less."},
      {t:"The democratic peace requires A to sign only with democracies", why:"The democratic peace is about wars between democracies, not which trade deals to sign. Nothing says B is a democracy and C is not."},
      {t:"Under complex interdependence, military force matters most", why:"Complex interdependence says the opposite: force plays little role among closely linked states. It doesn’t explain the difference between B and C."}]},
-   {id:"e2u22-cp10", lesson:"e2u22-l8", level:3, q:"A study finds that pairs of democracies in its data never fought each other. But most of those pairs were also allies facing a shared enemy. What is the most careful conclusion?", options:[
+   {id:"e2u22-cp10", lesson:"e2u22-l8", level:3, q:"Suppose a study finds that pairs of democracies in its data never fought each other. But most of those pairs were also allies facing a shared enemy. What is the most careful conclusion?", options:[
      {t:"This proves democracies are more peaceful in general", why:"The democratic peace is about pairs of democracies. Evidence that democracies are more peaceful in general is much weaker and disputed."},
      {t:"The shared enemy disproves the democratic peace completely", why:"An alternative explanation is a reason for caution, not a disproof. The pattern is strong; the question is why it holds."},
      {t:"The pattern holds, but a shared enemy may explain part of it, so correlation alone can’t show democracy causes the peace", ok:true, why:"Correct. This is Farber and Gowa’s point: another cause may be at work. Correlation is not causation, and IR theories describe tendencies that need careful testing."},
@@ -2224,7 +2224,7 @@ ICA.addUnit({
      {t:"The leader of a single country", why:"In everyday speech “regime” can mean a government, but Krasner’s definition is about rules in an issue area."}
    ]},
    /* ---- e2u22-l8 ---- */
-   {id:"e2u22-q21", lesson:"e2u22-l8", level:3, q:"Invented figures. A deal raises country P’s income from 100 to 120 and country Q’s from 100 to 160. P’s leaders reject it, saying Q will gain too much. Which concept explains their reasoning?", options:[
+   {id:"e2u22-q21", lesson:"e2u22-l8", level:3, q:"Practice figures. A deal raises country P’s income from 100 to 120 and country Q’s from 100 to 160. P’s leaders reject it, saying Q will gain too much. Which concept explains their reasoning?", options:[
      {t:"Relative gains: P gains, but its share of the total falls", ok:true, why:"Right. P’s share of the pair’s combined income falls from 50% to about 43%. 120 ÷ 280 ≈ 43%. Worrying about position compared with a rival is the realist relative-gains concern (Grieco, 1988)."},
      {t:"Absolute gains: P would end up worse off than it was before the deal", why:"P would be better off in absolute terms (120 instead of 100). The objection is about relative position."},
      {t:"The democratic peace", why:"Nothing here concerns democracy or war between democracies."},

@@ -71,7 +71,7 @@ ICA.addUnit({
     {h:"One post can change type as it travels", body:[
       "**Check your answer to Your turn 2.** **Dihydrogen monoxide is water** (H₂O: two hydrogen atoms and one oxygen atom). The joke lists true but scary-sounding facts about it (“found in tumors”, “can kill if inhaled”) and asks people to ban it. It fools people because the chemical name sounds dangerous and every fact is technically true. That makes it satire that works like **misleading content**.",
       "You usually can’t see why someone posted something. The same content can also change type as it moves from person to person. Three things matter: **who** made or shared it and why, **the content itself**, and **the person who receives it** and decides what it means.",
-      {ex:"1. A humor website posts: “Council to replace all street lights with candles to save money.” Its regular readers know it’s a joke. (Satire.)\n2. Someone takes a screenshot that crops off the site’s name and posts it to a local group. (Now it has lost its context.)\n3. Hundreds of residents share it, worried and angry. They believe it. (Misinformation.)\n4. A page that wants to stir up anger against the council keeps posting it, knowing it’s false. (Disinformation.)\n5. Mei sees it in her feed, from a friend she trusts. (Mei is the person who receives it: she must decide what it means. Her friend’s trust is not evidence.)", label:"Example: one post, three categories"},
+      {ex:"1. Imagine a humor website posts: “Council to replace all street lights with candles to save money.” Its regular readers know it’s a joke. (Satire.)\n2. Someone takes a screenshot that crops off the site’s name and posts it to a local group. (Now it has lost its context.)\n3. Hundreds of residents share it, worried and angry. They believe it. (Misinformation.)\n4. A page that wants to stir up anger against the council keeps posting it, knowing it’s false. (Disinformation.)\n5. Mei sees it in her feed, from a friend she trusts. (Mei is the person who receives it: she must decide what it means. Her friend’s trust is not evidence.)", label:"Example: one post, three categories"},
       "This is why the most useful habit is to **judge the claim, not the person sharing it**. Your friend who shared the candle story isn’t a liar. They were fooled, as anyone can be. “Is this true?” is a more useful question than “Who is lying?”",
       {h:"Two old cases"},
       {list:[
@@ -79,8 +79,8 @@ ICA.addUnit({
         "**A staged photo.** In 1917 two young cousins in England photographed themselves with “fairies”. Lesson 5 uses their famous photo for practice, so the ending stays a surprise until then."
       ]},
       {h:"Your turn 3"},
-      "Here is a headline and the article under it. Write a new headline that matches what the article really says. Use 12 words or fewer.",
-      {ex:"Headline: “Coffee CURES cancer, scientists say!”\nArticle: One laboratory study found that a substance in coffee slowed the growth of cancer cells in mice. The researchers say studies in people are needed.", label:"A false connection", mono:true},
+      "Imagine this headline and the article under it. Write a new headline that matches what the article really says. Use 12 words or fewer.",
+      {ex:"Headline: “Coffee CURES cancer, scientists say!”\nArticle: One laboratory study found that a substance in coffee slowed the growth of cancer cells in mice. The researchers say studies in people are needed.", label:"Practice headline: a false connection", mono:true},
       "A model answer comes right after the next question."
     ]},
     {h:"Common misconceptions", body:[
@@ -153,7 +153,7 @@ ICA.addUnit({
       "Open the social app or news app you use most. Look at the first 10 posts and write down two numbers: how many came from accounts you **chose to follow**, and how many the app **chose for you**. Look for labels such as **Suggested for you**, **Recommended**, **For you** or **Sponsored**. The card after the next question explains what the numbers mean."
     ]},
     {h:"Feeds, share counts and repetition", body:[
-      "**Check your answer to Your turn 1.** There is no right number. Most people find that the app chose a large share of their first 10 posts. The rest of this section explains how it chooses.",
+      "**Check your answer to Your turn 1.** There is no right number. You may find that the app chose a large share of your first 10 posts. The rest of this section explains how it chooses.",
       {list:[
         "**Ranking by reactions.** Many apps use a [[recommendation-algorithm|recommendation algorithm]]: automatic rules that pick and order what you see. Many of these rules favor posts that people react to strongly, with likes, comments and shares. Posts that cause anger or amazement tend to do well. (The Codex entry {{attention-design}} explains how apps compete for your attention.)",
         "**Share counts.** A post with thousands of shares *feels* checked. It isn’t. A share count measures attention, not accuracy. Psychologists call this pull **social proof**: we copy what many others seem to do.",
@@ -173,7 +173,7 @@ ICA.addUnit({
       "Write down one claim you heard recently and believed without checking, because it fit what you already thought. Then write its **opposite**. Ask: would I have checked the opposite? If yes, spend a short time searching for the original claim now. Write what you find."
     ]},
     {h:"Filter bubbles and echo chambers: what the research says", body:[
-      "**Check your answer to Your turn 3.** There is no single right answer. A good note has three parts: the claim, its opposite, and what your quick search found. Many people find that the claim they believed was “partly true” or had no clear source.",
+      "**Check your answer to Your turn 3.** There is no single right answer. A good note has three parts: the claim, its opposite, and what your quick search found. You may find that the claim you believed was “partly true” or had no clear source.",
       "Two ideas are often used to explain misinformation:",
       {list:[
         "A [[filter-bubble|filter bubble]] is the idea that apps personalize what you see so much that you stop meeting different views, without noticing.",
@@ -283,7 +283,7 @@ ICA.addUnit({
         ["**T**race to the original","Follow claims, quotes, photos and videos back to where they first appeared.","Was it reported correctly, in its original context?"]
       ]},
       "You don’t always need all four moves. Often “Find better coverage” settles it quickly. If a dramatic claim is true, reliable news organizations or official bodies are usually reporting it. If none are, that tells you something too.",
-      {ex:"Kenji sees a post: “The Northwind Institute for Natural Health says drinking seawater prevents colds.”\n\nStop: he doesn’t know this institute, and the claim is surprising.\nInvestigate: he searches the institute’s name. An encyclopedia entry and a news article describe it as a marketing group paid for by a company that sells mineral supplements.\nFind better coverage: he searches the claim itself. Health services and a fact-checking site say there’s no good evidence, and that drinking seawater is harmful.\nTrace: the original “study” is a blog post on the company’s own site.\nHe doesn’t share it.", label:"Example: SIFT on one post (invented names)"},
+      {ex:"Imagine Kenji sees a post: “The Northwind Institute for Natural Health says drinking seawater prevents colds.”\n\nStop: he doesn’t know this institute, and the claim is surprising.\nInvestigate: he searches the institute’s name. An encyclopedia entry and a news article describe it as a marketing group paid for by a company that sells mineral supplements.\nFind better coverage: he searches the claim itself. Health services and a fact-checking site say there’s no good evidence, and that drinking seawater is harmful.\nTrace: the original “study” is a blog post on the company’s own site.\nHe doesn’t share it.", label:"Example: SIFT on one post"},
       {key:"SIFT in one line: pause, find out who’s behind it, see what better sources say, and trace it to the original."},
       {h:"Your turn 3"},
       "A friend posts: “The Great Wall of China is the only human-made thing you can see from the Moon!” Run SIFT. Write one line for each move, then a verdict: true, false or unverified. Search for the claim itself for **F**, for example `great wall visible from moon`. For **T**, if you can, find when the claim first appeared. The answer comes after the practice questions that follow."
@@ -300,7 +300,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u6-l2-x2", after:0, type:"mcq", q:"Priya arrives on a website for the “Global Council on Healthy Childhood”. It looks professional, has a `.org` address and mentions research. What’s the best first move to judge it?", options:[
+    {id:"t1u6-l2-x2", after:0, type:"mcq", q:"Imagine Priya arrives on a website for the “Global Council on Healthy Childhood”. It looks professional, has a `.org` address and mentions research. What’s the best first move to judge it?", options:[
       {t:"Search for the organization’s name in a new tab", ok:true, why:"That’s lateral reading: seeing what independent sources say about it, which is much harder to fake than the site itself."},
       {t:"Read its About page carefully", why:"The About page is the organization describing itself. That’s vertical reading, the habit that misled experts in the Stanford study."},
       {t:"Check that the site has no spelling mistakes", why:"Many unreliable sites are well written. Good spelling tells you little about who is behind it."},
@@ -314,10 +314,10 @@ ICA.addUnit({
       {t:"Counting how many studies the site mentions", b:0, why:"This is still judging from the page itself. A site can choose only the studies that suit it, or describe them wrongly."},
       {t:"Checking whether news organizations have reported on the group’s funding", b:1, why:"This is independent coverage of who is behind the source."}
     ]},
-    {id:"t1u6-l2-x3", after:2, type:"spot", q:"Lucía searches “Northwind Health Foundation” to find out who’s behind it. Tap the results that are good first taps for that purpose.", ask:"is a good first tap for checking who’s behind it", parts:[
-      {t:"Sponsored · northwindhealth.org: Join the movement for natural health!", flag:false, why:"This is an ad paid for by the organization itself. It will tell you only what they want you to hear."},
+    {id:"t1u6-l2-x3", after:2, type:"spot", q:"Imagine Lucía searches “Northwind Health Foundation” to find out who’s behind it. Tap the results that are good first taps for that purpose.", ask:"is a good first tap for checking who’s behind it", parts:[
+      {t:"Sponsored · northwindhealth.example: Join the movement for natural health!", flag:false, why:"This is an ad paid for by the organization itself. It will tell you only what they want you to hear."},
       "\n", {t:"Northwind Health Foundation – Wikipedia", flag:true, why:"An encyclopedia entry is a quick, independent overview. It often covers funding and disputes, and it has references to follow."},
-      "\n", {t:"About us | northwindhealth.org", flag:false, why:"This is the organization describing itself. It is useful later, but it’s vertical reading, not an independent view."},
+      "\n", {t:"About us | northwindhealth.example", flag:false, why:"This is the organization describing itself. It is useful later, but it’s vertical reading, not an independent view."},
       "\n", {t:"Investigation: Who funds the Northwind Health Foundation? – a national newspaper", flag:true, why:"Independent reporting about the organization is exactly what lateral reading looks for."},
       "\n", {t:"10 SHOCKING facts Northwind doesn’t want you to know – viralbuzz.example", flag:false, why:"This is a clickbait list on an unknown site. It may be as unreliable as the thing you’re checking."}
     ], why:"Click restraint means scanning all the results first. Then you choose independent, well-known sources about the organization."},
@@ -640,7 +640,7 @@ ICA.addUnit({
       "Open one of your own photos in your phone’s gallery app and find its details. **Google Photos:** open the photo, tap **More** (⋮), then look at the details. **iPhone Photos** or **Samsung Gallery:** open the photo and swipe up, or tap the **i** (ⓘ) button. Write down three details you can see, and whether there is a **How this was made** section. The card after the practice questions explains what’s normal."
     ]},
     {h:"Common misconceptions", body:[
-      "**Check your answer to Your turn 3.** Most people see the date and time, the camera or phone model, the file size, and sometimes a place on a map. That is the photo’s [[metadata]]. Most people don’t see a **How this was made** section, because few phones add Content Credentials yet. Remember that the place and date can be removed or changed, so they are clues, not proof.",
+      "**Check your answer to Your turn 3.** You might see the date and time, the camera or phone model, the file size, and sometimes a place on a map. That is the photo’s [[metadata]]. You probably won’t see a **How this was made** section, because few phones add Content Credentials yet. Remember that the place and date can be removed or changed, so they are clues, not proof.",
       {list:[
         "**“I can always tell AI from real.”** Tools improve every year. Trace the source instead.",
         "**“An AI detector settles it.”** Detectors can be wrong in both directions.",
@@ -708,10 +708,10 @@ ICA.addUnit({
       ]},
       {tip:"If a search gives poor results, change the words, not just their order. Borrow words from the best result so far."},
       {h:"Your turn 1"},
-      "Do two searches and compare them. First search `why is coffee bad for you`. Scroll past any AI summary at the top, and write down the names of the first three websites (not ads). Then search `coffee health effects evidence review` and do the same. Which list has more health services, universities or medical journals? The card after the next question explains what most people find."
+      "Do two searches and compare them. First search `why is coffee bad for you`. Scroll past any AI summary at the top, and write down the names of the first three websites (not ads). Then search `coffee health effects evidence review` and do the same. Which list has more health services, universities or medical journals? The card after the next question explains what you might find."
     ]},
     {h:"Search operators", body:[
-      "**Check your answer to Your turn 1.** Results change by country and by day, so your lists will differ from other people’s. Most people find that the neutral search shows **more health services, universities and research reviews**, and the loaded one shows **more pages that list worries**. The words you choose steer what you find.",
+      "**Check your answer to Your turn 1.** Results change by country and by day, so your lists will differ from other people’s. You may find that the neutral search shows **more health services, universities and research reviews**, and the loaded one shows **more pages that list worries**. The words you choose steer what you find.",
       "A [[search-operator|search operator]] is a symbol or word that gives the search engine a precise instruction. A few work in all the main engines.",
       {fig:'<svg viewBox="0 0 340 300"><text x="170" y="20" text-anchor="middle">One search, five parts</text><rect class="d-gold" x="8" y="34" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="59" text-anchor="middle" font-family="monospace">"food storage"</text><text class="s" x="174" y="51">exact phrase, in</text><text class="s" x="174" y="66">this order</text><rect class="d-panel" x="8" y="86" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="111" text-anchor="middle" font-family="monospace">guidance</text><text class="s" x="174" y="103">an ordinary keyword</text><text class="s" x="174" y="118">(the kind of page)</text><rect class="d-lup" x="8" y="138" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="163" text-anchor="middle" font-family="monospace">site:who.int</text><text class="s" x="174" y="155">only pages on this</text><text class="s" x="174" y="170">website or domain</text><rect class="d-sage" x="8" y="190" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="215" text-anchor="middle" font-family="monospace">filetype:pdf</text><text class="s" x="174" y="207">only files of this</text><text class="s" x="174" y="222">type (here, PDFs)</text><rect class="d-rose" x="8" y="242" width="156" height="40" rx="6" stroke-width="2"/><text x="86" y="267" text-anchor="middle" font-family="monospace">-recipe</text><text class="s" x="174" y="259">leave out pages</text><text class="s" x="174" y="274">with this word</text></svg>', alt:"The search \"food storage\" guidance site:who.int filetype:pdf -recipe is split into five parts. The first is an exact phrase in quotes. The second is an ordinary keyword. Third, site: limits the search to one website. Fourth, filetype: limits it to PDFs. Fifth, a minus sign leaves out pages containing a word.", cap:"Each part narrows the results. Type them together on one line, with spaces between parts and no space after a colon."},
       {table:[
@@ -862,10 +862,10 @@ ICA.addUnit({
         "Ask what the piece wants you to do: understand, agree, or buy?"
       ]},
       {h:"Your turn 3"},
-      "Open the home page of a news site you use. Label the first ten items as **news**, **analysis**, **opinion** or **sponsored**. Write down where you found each label. The card after the next question says what most people find."
+      "Open the home page of a news site you use. Label the first ten items as **news**, **analysis**, **opinion** or **sponsored**. Write down where you found each label. The card after the next question says what you might find."
     ]},
     {h:"Common misconceptions", body:[
-      "**Check your answer to Your turn 3.** Most people find mostly news, one or two opinion pieces, and at least one sponsored item, often near the bottom or among “recommended” links. Sponsored labels are often the smallest text on the page. If you found an item with no label at all, that is worth noticing too.",
+      "**Check your answer to Your turn 3.** You may find mostly news, one or two opinion pieces, and at least one sponsored item, often near the bottom or among “recommended” links. Sponsored labels are often the smallest text on the page. If you found an item with no label at all, that is worth noticing too.",
       {list:[
         "**“If it’s published in a journal, it’s proven.”** Peer review checks quality; later research can still overturn it. And some “journals” barely review at all.",
         "**“Primary sources are always better.”** They’re needed for checking, but a single primary source can mislead without context. Good reviews often give the fuller picture.",
@@ -895,7 +895,7 @@ ICA.addUnit({
       {t:"The researchers’ friends read it", why:"Reviewers are experts chosen by the journal’s editor, often without names. They are not the authors’ friends."},
       {t:"It was posted online for anyone to comment on", why:"That describes a preprint or public comments, not formal peer review."}
     ]},
-    {id:"t1u6-l4-x7", after:2, type:"mcq", q:"Oluwaseun sees a headline: “New study proves walking backwards doubles brain power.” The link goes to a preprint posted last week. What’s the most accurate way to describe it?", options:[
+    {id:"t1u6-l4-x7", after:2, type:"mcq", q:"Imagine Oluwaseun sees a headline: “New study proves walking backwards doubles brain power.” The link goes to a preprint posted last week. What’s the most accurate way to describe it?", options:[
       {t:"An early result not yet peer-reviewed", ok:true, why:"Wait for review and for other studies before treating it as settled. A preprint hasn’t been checked by reviewers yet, and “proves” overstates even a reviewed single study."},
       {t:"Settled science, because it’s a study", why:"Being a study isn’t enough. This one hasn’t even been peer-reviewed."},
       {t:"Definitely false, because preprints are fake", why:"Preprints are a normal way to share early research. They just haven’t been reviewed yet."},
@@ -939,7 +939,7 @@ ICA.addUnit({
         "**Who counted, and how?** A survey of a website’s own visitors isn’t a survey of the public."
       ]},
       "[[cherry-picking|Cherry-picking]] means choosing only the data that supports a point and leaving out the rest, like a fruit seller who shows you only the best cherries. A common form is choosing the starting point. The starting point of a comparison is called the **baseline**.",
-      {ex:"A post says: “Rail passenger numbers SOARED 40% this year!”\n\nCompared with what? Last year, when lines were closed for months of repairs.\nOver a longer period? Numbers this year are about the same as three years ago.\nVerdict: a true number, a misleading picture. An honest headline: “Passenger numbers recover after last year’s closures”.", label:"Example: a true number, a false picture (invented figures)"},
+      {ex:"Imagine a post says: “Rail passenger numbers SOARED 40% this year!”\n\nCompared with what? Last year, when lines were closed for months of repairs.\nOver a longer period? Numbers this year are about the same as three years ago.\nVerdict: a true number, a misleading picture. An honest headline: “Passenger numbers recover after last year’s closures”.", label:"Example: a true number, a false picture (practice figures)"},
       {list:["**One study:** quoting the one study that found a big effect, and ignoring twenty that found none.","**One place:** reporting one small area where crime doubled, while crime in the whole city fell.","**One measure:** a company reports its best figure (sales) and leaves out a worse one (profit)."]}
     ]},
     {h:"Percentage points and percent change", body:[
@@ -968,7 +968,7 @@ ICA.addUnit({
       {ex:"1\n25.0", label:"Expected output", mono:true},
       "The first line is the change in **percentage points**: 1. The second line is the **percent change**: 25.0, which means 25%. Python shows `25.0` because dividing always gives a number with a decimal point. If you see an error, check that every `(` has a matching `)`.",
       "Health headlines often use **relative risk**: how many times bigger the risk is. “Eating X doubles your risk of Y!” sounds alarming. But double what? **Absolute risk** is the real chance, such as 2 in 10,000. The absolute difference tells you how many extra people are affected.",
-      {ex:"A rare condition affects 1 in 10,000 people. In people who eat a certain food every day, it affects 2 in 10,000.\n\nRelative risk: 2 ÷ 1 = 2, twice the risk, “a 100% increase”.\nAbsolute difference: 2 − 1 = 1 extra case per 10,000 people.\nAs percentages: from 0.01% to 0.02%, a rise of 0.01 percentage points.\n\nAll three statements are true. Only the absolute figure tells you how much it matters to you.", label:"Example: “doubles your risk” (invented figures)"},
+      {ex:"Suppose a rare condition affects 1 in 10,000 people. In people who eat a certain food every day, it affects 2 in 10,000.\n\nRelative risk: 2 ÷ 1 = 2, twice the risk, “a 100% increase”.\nAbsolute difference: 2 − 1 = 1 extra case per 10,000 people.\nAs percentages: from 0.01% to 0.02%, a rise of 0.01 percentage points.\n\nAll three statements are true. Only the absolute figure tells you how much it matters to you.", label:"Example: “doubles your risk” (practice figures)"},
       {key:"When you see a percentage or “times the risk”, ask for the starting number. Big relative changes in small numbers are still small numbers."},
       {h:"Your turn 2"},
       "Check the example with code. Then calculate a new one: a bus ticket price goes from 2 to 3 (dollars or any money). What is the percent change?",
@@ -980,7 +980,7 @@ ICA.addUnit({
       {ex:"2.0\n1\n50.0", label:"Expected output", mono:true},
       "`2.0` is the relative risk (twice the risk). `1` is the absolute difference (1 extra case per 10,000). `50.0` is the ticket’s percent change: up 50%.",
       "Charts turn numbers into shapes, and our eyes compare shapes. A chart’s [[chart-axis|axis]] is the line at the side or bottom that carries the scale. On a bar chart, the side axis shows the values, and the bars start from its lowest number. Change where the axis starts, and you change the picture, even when every number is correct.",
-      {fig:'<svg viewBox="0 0 340 452"><text x="170" y="18" text-anchor="middle">Axis starts at 490: looks huge</text><path class="d-ink" d="M70 40 L70 180 L300 180" fill="none" stroke-width="2"/><text class="s" x="64" y="45" text-anchor="end">525</text><text class="s" x="64" y="184" text-anchor="end">490</text><rect class="d-rose" x="100" y="60" width="70" height="120" stroke-width="2"/><rect class="d-lup" x="200" y="140" width="70" height="40" stroke-width="2"/><text x="135" y="54" text-anchor="middle">520</text><text x="235" y="134" text-anchor="middle">500</text><text class="s" x="135" y="198" text-anchor="middle">Library A</text><text class="s" x="235" y="198" text-anchor="middle">Library B</text><path class="d-soft" d="M8 216 L332 216" stroke-width="1" stroke-dasharray="4 4"/><text x="170" y="240" text-anchor="middle">Axis starts at 0: about the same</text><path class="d-ink" d="M70 262 L70 402 L300 402" fill="none" stroke-width="2"/><text class="s" x="64" y="267" text-anchor="end">600</text><text class="s" x="64" y="406" text-anchor="end">0</text><rect class="d-rose" x="100" y="281" width="70" height="121" stroke-width="2"/><rect class="d-lup" x="200" y="285" width="70" height="117" stroke-width="2"/><text x="135" y="275" text-anchor="middle">520</text><text x="235" y="279" text-anchor="middle">500</text><text class="s" x="135" y="420" text-anchor="middle">Library A</text><text class="s" x="235" y="420" text-anchor="middle">Library B</text><text class="s" x="170" y="444" text-anchor="middle">Average daily visitors (invented)</text></svg>', alt:"Two bar charts of the same data: Library A has 520 daily visitors and Library B has 500. In the top chart the axis starts at 490, so A’s bar looks three times as tall as B’s. In the bottom chart the axis starts at 0, and the bars look almost equal, which matches the real 4% difference.", cap:"Same numbers, different picture. Bars should start at zero, because we compare their lengths."},
+      {fig:'<svg viewBox="0 0 340 452"><text x="170" y="18" text-anchor="middle">Axis starts at 490: looks huge</text><path class="d-ink" d="M70 40 L70 180 L300 180" fill="none" stroke-width="2"/><text class="s" x="64" y="45" text-anchor="end">525</text><text class="s" x="64" y="184" text-anchor="end">490</text><rect class="d-rose" x="100" y="60" width="70" height="120" stroke-width="2"/><rect class="d-lup" x="200" y="140" width="70" height="40" stroke-width="2"/><text x="135" y="54" text-anchor="middle">520</text><text x="235" y="134" text-anchor="middle">500</text><text class="s" x="135" y="198" text-anchor="middle">Library A</text><text class="s" x="235" y="198" text-anchor="middle">Library B</text><path class="d-soft" d="M8 216 L332 216" stroke-width="1" stroke-dasharray="4 4"/><text x="170" y="240" text-anchor="middle">Axis starts at 0: about the same</text><path class="d-ink" d="M70 262 L70 402 L300 402" fill="none" stroke-width="2"/><text class="s" x="64" y="267" text-anchor="end">600</text><text class="s" x="64" y="406" text-anchor="end">0</text><rect class="d-rose" x="100" y="281" width="70" height="121" stroke-width="2"/><rect class="d-lup" x="200" y="285" width="70" height="117" stroke-width="2"/><text x="135" y="275" text-anchor="middle">520</text><text x="235" y="279" text-anchor="middle">500</text><text class="s" x="135" y="420" text-anchor="middle">Library A</text><text class="s" x="235" y="420" text-anchor="middle">Library B</text><text class="s" x="170" y="444" text-anchor="middle">Average daily visitors (practice data)</text></svg>', alt:"Two bar charts of the same data: Library A has 520 daily visitors and Library B has 500. In the top chart the axis starts at 490, so A’s bar looks three times as tall as B’s. In the bottom chart the axis starts at 0, and the bars look almost equal, which matches the real 4% difference.", cap:"Same numbers, different picture. Bars should start at zero, because we compare their lengths."},
       "A [[truncated-axis|truncated axis]] starts above zero. On a **bar chart**, that misleads, because we judge bars by their length. The UK Office for National Statistics’ chart guidance says a bar chart’s axis should always start at zero. On a **line chart**, starting above zero can be fine, and can help show a trend, as long as the axis is clearly labeled.",
       "Other tricks to watch for:", {list:["No axis labels or units.","Uneven time steps, such as 2010, 2015, 2016 and 2017 spaced evenly.","Two different side axes on one chart, or 3D effects.","**Running totals** that add each year to the last. They can only go up, so they don’t prove growth."]},
       {tip:"Before reading a chart’s message, read its labels: title, axes, units, start values, time period and source. It is quick to do."},
@@ -1013,19 +1013,19 @@ ICA.addUnit({
       {v:20, tol:0, why:"That divides by the new value (1 ÷ 5). Percent change divides by the starting value: 1 ÷ 4 = 25%."},
       {v:125, tol:0, why:"125% would mean the new value is 125% *of* the old one (5 ÷ 4). The increase is 25%."}
     ], hint2:"Divide the change by the starting value, then multiply by 100."},
-    {id:"t1u6-l5-x3", after:3, type:"number", q:"A headline says a habit “doubles the risk” of a condition. The risk goes from 3 in 10,000 people to 6 in 10,000. How many **extra cases per 10,000 people** is that?", answer:3, tol:0, unit:"extra cases per 10,000", why:"Absolute difference: 6 − 3 = 3 extra cases in every 10,000 people. “Doubles” is the relative change (6 ÷ 3 = 2).", wrongs:[
+    {id:"t1u6-l5-x3", after:3, type:"number", q:"Suppose a headline says a habit “doubles the risk” of a condition. The risk goes from 3 in 10,000 people to 6 in 10,000. How many **extra cases per 10,000 people** is that?", answer:3, tol:0, unit:"extra cases per 10,000", why:"Absolute difference: 6 − 3 = 3 extra cases in every 10,000 people. “Doubles” is the relative change (6 ÷ 3 = 2).", wrongs:[
       {v:100, tol:0, why:"100% is the relative increase (doubling). The question asks for the absolute number of extra cases: 6 − 3 = 3."},
       {v:2, tol:0, why:"2 is the ratio (“twice the risk”). The number of extra cases is 6 − 3 = 3 per 10,000."},
       {v:6, tol:0, why:"6 is the total with the habit. The *extra* cases are 6 − 3 = 3."}
     ]},
-    {id:"t1u6-l5-x4", after:4, type:"spot", q:"A post about a city’s buses. January is the quietest month of the year for buses, but the post doesn’t say so. The city’s transport report says average daily riders rose from 10,000 in January to 10,300 in June. Tap the parts that mislead.", ask:"is misleading", parts:[
+    {id:"t1u6-l5-x4", after:4, type:"spot", q:"Imagine a post about a city’s buses. January is the quietest month of the year for buses, but the post doesn’t say so. The city’s transport report says average daily riders rose from 10,000 in January to 10,300 in June. Tap the parts that mislead.", ask:"is misleading", parts:[
       {t:"Bus ridership SOARS 300%!", flag:true, why:"From 10,000 to 10,300 is a rise of 300 riders, which is 3%, not 300%. The headline confuses the number of extra riders with a percentage."},
       " ", {t:"Bar chart: side axis runs from 9,900 to 10,350,", flag:true, why:"On a bar chart, starting the axis near the data makes a 3% change look enormous. Bars should start at zero."},
       " ", {t:"since January.", flag:true, why:"January is the quietest month, and the post hides that. Choosing the lowest month as the baseline is cherry-picking. A fair comparison would use June last year."},
       " ", {t:"Average daily riders rose from 10,000 to 10,300.", flag:false, why:"This matches the report. Here the numbers themselves are stated correctly."},
       " ", {t:"Source: City transport report, page 4.", flag:false, why:"Naming a source you can check is good practice, and it’s how you could spot the other problems."}
     ], why:"An honest summary: ridership rose about 3% between January and June; compare with last June for a fair picture."},
-    {id:"t1u6-l5-x5", after:4, type:"mcq", q:"A study finds that towns with more cafés have more dentists per person. A headline says: “Coffee shops are creating demand for dentists.” What’s the best response?", options:[
+    {id:"t1u6-l5-x5", after:4, type:"mcq", q:"Suppose a study finds that towns with more cafés have more dentists per person. A headline says: “Coffee shops are creating demand for dentists.” What’s the best response?", options:[
       {t:"It’s a correlation; a third factor such as the town’s wealth or size could drive both", ok:true, why:"Richer, bigger towns tend to have more of many services, cafés and dentists included. The study shows they go together, not that one causes the other."},
       {t:"It must be true, because coffee stains teeth", why:"A believable story isn’t evidence of a cause. The study didn’t test cause."},
       {t:"It proves dentists open cafés", why:"That reverses the direction without any more evidence than before."},
@@ -1149,7 +1149,7 @@ ICA.addUnit({
   ],
   checkpoint:["t1u6-q02","t1u6-q05","t1u6-q11","t1u6-q14","t1u6-q19","t1u6-q23","t1u6-q29","t1u6-q30","t1u6-q34","t1u6-q38","t1u6-q41","t1u6-q44"],
   cpBank:[
-    {id:"t1u6-cp01", lesson:"t1u6-l1", level:1, q:"A headline says “Scientists warn: coffee is deadly”. The article itself says that drinking a moderate amount of coffee is fine for most adults. Which of Wardle’s types is this?", options:[
+    {id:"t1u6-cp01", lesson:"t1u6-l1", level:1, q:"Imagine a headline that says “Scientists warn: coffee is deadly”. The article itself says that drinking a moderate amount of coffee is fine for most adults. Which of Wardle’s types is this?", options:[
       {t:"Fabricated content", why:"Fabricated content is made up entirely. Here the article is real; only the headline misrepresents it."},
       {t:"Satire", why:"Satire is a joke not meant to fool anyone. This headline is presented as serious news."},
       {t:"Imposter content", why:"Imposter content pretends to come from a real source. Nothing suggests a fake source here."},
@@ -1173,7 +1173,7 @@ ICA.addUnit({
       {t:"Reverse-search a clear still frame with two tools", ok:true, why:"Reverse-searching a screenshot of a distinctive frame can find earlier copies. Using two tools helps, because they search different parts of the web."},
       {t:"Check whether the hands of people in the video look normal", why:"Looking for glitches tells little, and most misleading videos are real ones in the wrong context."}
     ]},
-    {id:"t1u6-cp05", lesson:"t1u6-l5", level:2, q:"A survey finds that support for a new park rose from 20% to 30% of residents. Which headline describes the change correctly?", options:[
+    {id:"t1u6-cp05", lesson:"t1u6-l5", level:2, q:"Suppose a survey finds that support for a new park rose from 20% to 30% of residents. Which headline describes the change correctly?", options:[
       {t:"“Support up 10%”", why:"The difference is 10 percentage points. As a percent change, it is 10 ÷ 20 = 50%, not 10%."},
       {t:"“Support up 10 percentage points”", ok:true, why:"30% − 20% = 10 percentage points. A percent change would be 50%, so saying “points” makes it clear."},
       {t:"“Support up 50 percentage points”", why:"This mixes the two ideas. It rose 10 percentage points, which is a 50% increase."},
@@ -1185,19 +1185,19 @@ ICA.addUnit({
       {t:"It’s a filter bubble, so she should delete all of her social media accounts", why:"Repetition making a claim feel true has its own name. Deleting her accounts doesn’t check the claim."},
       {t:"Repetition makes it feel true; she should look for better coverage", ok:true, why:"This is the illusory truth effect. Searching for what reliable sources say about the claim is a quick check."}
     ]},
-    {id:"t1u6-cp07", lesson:"t1u6-l9", level:2, q:"A post cites a study in the “International Journal of Advanced Global Medicine”. Kemal has never heard of it, and its website promises publication within two days for a fee. What is the best next step?", options:[
+    {id:"t1u6-cp07", lesson:"t1u6-l9", level:2, q:"Imagine a post cites a study in the “International Journal of Advanced Global Medicine”. Kemal has never heard of it, and its website promises publication within two days for a fee. What is the best next step?", options:[
       {t:"Trust it, because any journal article has been peer reviewed", why:"Some journals charge authors and do little or no real review. A journal name alone guarantees nothing."},
       {t:"Read laterally about the journal to check its peer review", ok:true, why:"An impressive name and fast, paid publication are signs of a possible predatory journal. What others say about it is the check."},
       {t:"Reject it, because all journals that charge authors are fake", why:"Charging is not proof of fraud on its own. Lateral reading tells him whether the journal does real review."},
       {t:"Judge it by how professional the journal’s website looks", why:"Good design costs little. Historians in the Stanford study were often fooled by exactly this."}
     ]},
-    {id:"t1u6-cp08", lesson:"t1u6-l2", level:2, q:"A post claims that a major airline went out of business overnight and all flights are canceled. What is the quickest useful check?", options:[
+    {id:"t1u6-cp08", lesson:"t1u6-l2", level:2, q:"Suppose a post claims that a major airline went out of business overnight and all flights are canceled. What is the quickest useful check?", options:[
       {t:"Read the comments under the post to see what other people think", why:"Comments show reactions, not evidence. Many people may simply be repeating the claim."},
       {t:"Ask a chatbot whether it is true", why:"A chatbot can produce confident but wrong answers, and it may not know very recent news."},
       {t:"Study the post’s account page and profile photo closely", why:"That is vertical reading. Checking the claim against reliable coverage is faster and stronger."},
       {t:"Search for the claim and see if reliable news outlets are reporting it", ok:true, why:"This is Find better coverage. A dramatic event like this would be widely reported if true; if nobody reliable reports it, that is a useful sign."}
     ]},
-    {id:"t1u6-cp09", lesson:"t1u6-l5", level:3, q:"A study finds that people who wear fitness trackers are fitter than people who don’t. An ad says: “Wearing our tracker makes you fit.” What is the main problem with that claim?", options:[
+    {id:"t1u6-cp09", lesson:"t1u6-l5", level:3, q:"Suppose a study finds that people who wear fitness trackers are fitter than people who don’t. An ad says: “Wearing our tracker makes you fit.” What is the main problem with that claim?", options:[
       {t:"Already-fit people may simply be more likely to buy trackers", ok:true, why:"The study shows a correlation. Fit people choosing trackers would produce the same pattern, so it doesn’t show the tracker causes fitness."},
       {t:"None; if two things go together, one must cause the other", why:"Going together is correlation. Causation needs stronger evidence, such as a well-designed experiment."},
       {t:"The study must be fake, because correlations are always meaningless", why:"Correlations can be real and useful. They just don’t prove what causes what."},
@@ -1215,7 +1215,7 @@ ICA.addUnit({
       {t:"It’s fake, because it has no Content Credentials", why:"Most images online have no credentials. Their absence tells you almost nothing."},
       {t:"It’s unverified, so it shouldn’t be shared as true yet", ok:true, why:"None of these clues settles it. Unverified is an honest result: wait, ask where it came from, and look for other coverage."}
     ]},
-    {id:"t1u6-cp12", lesson:"t1u6-l1", level:3, q:"A fake account invents a post saying the town’s dam will burst tonight, to cause panic. Rhea’s frightened neighbor believes it and forwards it to her street group. How should each be described?", options:[
+    {id:"t1u6-cp12", lesson:"t1u6-l1", level:3, q:"Imagine a fake account makes up a post saying the town’s dam will burst tonight, to cause panic. Rhea’s frightened neighbor believes it and forwards it to her street group. How should each be described?", options:[
       {t:"Both are disinformation, because the content is false in both cases", why:"Being false isn’t enough for disinformation: that needs an intent to deceive or harm. The neighbor believes the post, so her forward is misinformation."},
       {t:"The original post is disinformation; the neighbor’s forward is misinformation", ok:true, why:"Intent can change as content travels. The account made it up to cause panic (disinformation). The neighbor shares it sincerely, believing it (misinformation)."},
       {t:"Both are misinformation, because nobody can ever know anyone’s intent", why:"Intent is often hard to see, but here we are told the account invented the post to cause panic. That makes the original disinformation."},
@@ -1369,7 +1369,7 @@ ICA.addUnit({
         ["Find better coverage","Search the claim itself; look for reputable news, official bodies, expert consensus, fact-checks."],
         ["Trace","Follow links upstream; find the full quote, the original study, the first upload of a photo."]
       ]},
-      {ex:"Claim: “A new law bans dogs from all parks from next month.”\nStop: surprising and emotional, so check.\nInvestigate: the post is from a page created last week.\nFind: no news coverage; the council’s website lists a proposal to require dogs on leashes in two parks.\nTrace: the original is a council consultation document.\nVerdict: misleading; a limited proposal described as a total ban.", label:"Example (invented)"},
+      {ex:"Claim: “A new law bans dogs from all parks from next month.”\nStop: surprising and emotional, so check.\nInvestigate: the post is from a page created last week.\nFind: no news coverage; the council’s website lists a proposal to require dogs on leashes in two parks.\nTrace: the original is a council consultation document.\nVerdict: misleading; a limited proposal described as a total ban.", label:"Example: checking a practice claim"},
       "Each move is quick. The point is to spend your limited attention where it counts.",
       "Match the effort to the stakes. For a casual meme, Stop and a quick Find may be enough. For something you’ll cite, rely on or act on (a health decision, a donation, a big purchase), use all four moves."
      ],
@@ -1754,7 +1754,7 @@ ICA.addUnit({
       "NIST’s *Generative AI Profile* (NIST AI 600-1, July 2024) calls the problem **confabulation**: “the production of confidently stated but erroneous or false content”, known colloquially as hallucinations or fabrications. It links it to how the models are trained, by predicting the next word.",
       "Two documented examples:",
       {list:[
-        "**Invented case law (2023).** In the US case *Mata v. Avianca*, a federal judge in New York fined two lawyers and their firm $5,000 after they filed a brief citing non-existent cases generated by ChatGPT. When asked whether the cases were real, the chatbot had said they were.",
+        "**Made-up case law (2023).** In the US case *Mata v. Avianca*, a federal judge in New York fined two lawyers and their firm $5,000 after they filed a brief citing non-existent cases generated by ChatGPT. When asked whether the cases were real, the chatbot had said they were.",
         "**News answers (2025).** A study coordinated by the European Broadcasting Union and led by the BBC, with 22 public broadcasters in 18 countries, assessed over 3,000 answers from four AI assistants: 45% had at least one significant issue, 31% serious sourcing problems and 20% major accuracy problems."
       ]},
       {ol:[
@@ -1983,7 +1983,7 @@ ICA.addUnit({
      {t:"Manipulated content", why:"Manipulated content is edited. Nothing in the video was changed; only the caption is wrong."},
      {t:"Satire", why:"Nothing suggests a joke. The caption presents it as today’s news."}
    ]},
-   {id:"t1u6-q47", lesson:"t1u6-l1", level:3, q:"A headline says “Phones are destroying children’s sleep, study shows”. The article says one survey found a small link between evening screen time and slightly later bedtimes. What is the best way to describe the problem?", options:[
+   {id:"t1u6-q47", lesson:"t1u6-l1", level:3, q:"Imagine a headline that says “Phones are destroying children’s sleep, study shows”. The article says one survey found a small link between evening screen time and slightly later bedtimes. What is the best way to describe the problem?", options:[
      {t:"False connection: the headline claims much more than the article", ok:true, why:"The headline doesn’t match the content. “Destroying” and “shows” overstate a small link from one survey."},
      {t:"Imposter content: someone is pretending to be a news site", why:"Nothing suggests a fake source. The problem is the gap between headline and article."},
      {t:"Malinformation: true information used to harm", why:"The survey result is true, but the issue here is an exaggerated headline, not harm to a person."},
@@ -2221,13 +2221,13 @@ ICA.addUnit({
      {t:"`130.0`", why:"That would be 130 ÷ 100 × 100. The code subtracts 100 first, inside the parentheses."},
      {t:"`0.3`", why:"That is the result before `* 100`. The code multiplies by 100 at the end."}
    ]},
-   {id:"t1u6-q59", lesson:"t1u6-l5", level:3, q:"A chart shows a city’s total number of electric cars since 2015, added up year by year. The line always goes up. A post says: “Electric car sales are booming every year!” What is the problem?", options:[
+   {id:"t1u6-q59", lesson:"t1u6-l5", level:3, q:"Suppose a chart shows a city’s total number of electric cars since 2015, added up year by year. The line always goes up. A post says: “Electric car sales are booming every year!” What is the problem?", options:[
      {t:"A running total can only go up, so it can’t show whether yearly sales grew", ok:true, why:"Each year adds to the total. Even if sales fell, the line would still rise. You need the yearly numbers."},
      {t:"Line charts must always start at zero", why:"Line charts can start above zero if clearly labeled. The problem is what is being counted."},
      {t:"There is no problem: the line goes up", why:"A rising running total doesn’t show rising yearly sales."},
      {t:"Electric cars can’t be counted", why:"They can. The issue is showing a running total as if it were yearly growth."}
    ]},
-   {id:"t1u6-q38", lesson:"t1u6-l5", level:3, q:"A headline says a food “triples your risk” of a rare illness. The risk goes from 1 in 100,000 to 3 in 100,000. What’s the most useful way to describe it?", options:[
+   {id:"t1u6-q38", lesson:"t1u6-l5", level:3, q:"Suppose a headline says a food “triples your risk” of a rare illness. The risk goes from 1 in 100,000 to 3 in 100,000. What’s the most useful way to describe it?", options:[
      {t:"About 2 extra cases per 100,000: a big rise in a tiny risk", ok:true, why:"Absolute risk shows how much it matters: 3 − 1 = 2 per 100,000. It’s a large relative increase in a very small risk."},
      {t:"A 300% chance of getting ill", why:"That misreads relative risk as a probability. The actual chance is 3 in 100,000."},
      {t:"Nothing changed", why:"The risk did rise; it’s just still very small."},

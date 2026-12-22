@@ -698,7 +698,7 @@ ICA.addUnit({
   ],
   checkpoint:["e4u26-q02","e4u26-q06","e4u26-q08","e4u26-q11","e4u26-q15","e4u26-q17","e4u26-q20","e4u26-q24","e4u26-q29","e4u26-q33","e4u26-q38","e4u26-q42"],
   cpBank:[
-   {id:"e4u26-cp01", lesson:"e4u26-l1", level:1, q:"In an invented country, one large party absorbs rival factions and wins every national election. Smaller parties survive mainly by pressing it from the margins. Which concept from the lesson describes this?", options:[
+   {id:"e4u26-cp01", lesson:"e4u26-l1", level:1, q:"In an imaginary country, one large party absorbs rival factions and wins every national election. Smaller parties survive mainly by pressing it from the margins. Which concept from the lesson describes this?", options:[
      {t:"Hindutva", why:"Hindutva is an ideology of Hindu nationalism, not a description of a party system."},
      {t:"The Congress system", ok:true, why:"Yes. Rajni Kothari described a dominant “party of consensus” with opposition “parties of pressure” at its margins."},
      {t:"The establishment", why:"In Pakistan, “the establishment” means the army leadership and intelligence services."},
@@ -708,7 +708,7 @@ ICA.addUnit({
      {t:"The July Charter: a reform program", why:"The July Charter is Bangladesh’s 2025 reform program, unrelated to military business."},
      {t:"Panchsheel: principles of peaceful coexistence", why:"Panchsheel is the 1954 India–China set of principles."},
      {t:"Siddiqa’s Milbus, which gives the army a stake in steering politics", ok:true, why:"Right. Siddiqa coined Milbus for military capital used for officers’ benefit and kept off the defense budget."}]},
-   {id:"e4u26-cp03", lesson:"e4u26-l1", level:3, q:"Two indices downgrade an invented country’s democracy. Its government calls them biased. Months later, the ruling party loses its majority in an election. Which approach follows the lesson’s advice?", options:[
+   {id:"e4u26-cp03", lesson:"e4u26-l1", level:3, q:"Two indices downgrade an imaginary country’s democracy. Its government calls them biased. Months later, the ruling party loses its majority in an election. Which approach follows the lesson’s advice?", options:[
      {t:"Conclude that the election proves the indices were simply wrong", why:"One election result does not settle whether the indices’ methods are sound or what the trend means."},
      {t:"Separate what the indices measure, how sound their methods are, and what trends mean", ok:true, why:"Yes. People can agree on the first question and still disagree on the third, as in the debate about India."},
      {t:"Accept the government’s view, because governments always know their own countries best", why:"A government’s objection is a position to report and weigh, not proof."},
@@ -728,7 +728,7 @@ ICA.addUnit({
      {t:"BIMSTEC includes Pakistan as a full member, so it lets India and Pakistan cooperate without SAARC’s deadlock", why:"BIMSTEC leaves Pakistan out; it links five SAARC members with Myanmar and Thailand."},
      {t:"India and Pakistan jointly agreed in 2016 to move all regional cooperation to BIMSTEC", why:"Pakistan blames India for blocking SAARC; there was no joint decision."},
      {t:"BIMSTEC leaves out Pakistan; India says SAARC cannot work while Pakistan backs cross-border terrorism", ok:true, why:"Right. This attributes the claim to India’s government; Pakistan blames India for the stall, and some analysts add that India prefers forums it can shape."}]},
-   {id:"e4u26-cp07", lesson:"e4u26-l3", level:1, q:"A donor report calls a Pacific state “tiny, remote and too isolated to stand alone”, counting only its land area. Whose argument most directly challenges this view?", options:[
+   {id:"e4u26-cp07", lesson:"e4u26-l3", level:1, q:"Suppose a donor report calls a Pacific state “tiny, remote and too isolated to stand alone”, counting only its land area. Whose argument most directly challenges this view?", options:[
      {t:"Hau‘ofa’s “Our Sea of Islands”: count the ocean and its connections", ok:true, why:"Yes. Hau‘ofa contrasted “islands in a far sea” with “a sea of islands” linked by voyaging, kinship and migration."},
      {t:"Dumont d’Urville’s division of the region into Melanesia, Micronesia and Polynesia", why:"That colonial scheme, with racial rankings, is part of the outside view Hau‘ofa criticized."},
      {t:"Deutsch’s security community", why:"Deutsch’s concept concerns expectations of peaceful change, not how to see island states."},
@@ -738,7 +738,7 @@ ICA.addUnit({
      {t:"The new Pacific diplomacy: islanders as authors of regional plans", ok:true, why:"Right. Fry and Tarte use the Vessel Day Scheme as an example of this shift."},
      {t:"Open regionalism: lowering barriers to all outsiders without discrimination", why:"The island states are raising the price of access, not lowering barriers."},
      {t:"The Compacts of Free Association", why:"The Compacts are US agreements with three Micronesian states, not a joint fishing scheme."}]},
-   {id:"e4u26-cp09", lesson:"e4u26-l3", level:3, q:"A Pacific leader says she prefers “Blue Pacific” to “Indo-Pacific”. Drawing on Lessons 3 and 4, which analysis is strongest?", options:[
+   {id:"e4u26-cp09", lesson:"e4u26-l3", level:3, q:"Suppose a Pacific leader says she prefers “Blue Pacific” to “Indo-Pacific”. Drawing on Lessons 3 and 4, which analysis is strongest?", options:[
      {t:"The two labels describe the same space, so the choice is only a matter of style", why:"Lesson 4 warns that a regional label is never neutral."},
      {t:"Blue Pacific centers islanders’ identity; some Indo-Pacific maps place them at the edge", ok:true, why:"Yes. Asking who drew a label, where its edges are and what it does shows why island governments prefer their own frame."},
      {t:"“Blue Pacific” is a US military term for the Indo-Pacific Command’s area", why:"Pacific leaders adopted the Blue Pacific narrative themselves from 2017."},
@@ -1233,7 +1233,7 @@ ICA.addUnit({
      {t:"India, Pakistan, Bangladesh, Myanmar, Thailand, Nepal, Bhutan and Sri Lanka", why:"Myanmar and Thailand are BIMSTEC members but in Southeast Asia, not SAARC."},
      {t:"India, China, Pakistan, Nepal, Bhutan, Bangladesh, Sri Lanka and the Maldives", why:"China is an East Asian state, not a SAARC member."},
      {t:"The members of the Indian Ocean Rim alone", why:"That is a different, much wider grouping."}]},
-   {id:"e4u26-q02", lesson:"e4u26-l1", level:2, q:"A news report says “V-Dem classifies India as an electoral autocracy, so India no longer holds elections.” What is wrong with this?", options:[
+   {id:"e4u26-q02", lesson:"e4u26-l1", level:2, q:"Suppose a news report says “V-Dem classifies India as an electoral autocracy, so India no longer holds elections.” What is wrong with this?", options:[
      {t:"An electoral autocracy still holds multiparty elections", ok:true, why:"Right: the category concerns their fairness and wider freedoms. India held a general election with more than 960 million eligible voters in 2024."},
      {t:"Nothing: V-Dem says India has abolished national elections", why:"V-Dem says no such thing."},
      {t:"V-Dem only measures economic growth", why:"V-Dem measures democracy across many dimensions."},
@@ -1287,8 +1287,8 @@ ICA.addUnit({
    {id:"e4u26-q12", lesson:"e4u26-l2", level:1, q:"What does SAGAR stand for?", options:[
      {t:"Security and Growth for All in the Region", ok:true, why:"Right: announced in Mauritius in March 2015."},
      {t:"South Asian Growth and Aid Regime", why:"Not a real program."},
-     {t:"Strategic Alliance for Greater Asian Resilience", why:"India avoids alliances; this is invented."},
-     {t:"Sea Area Governance and Rules", why:"Invented; SAGAR is about security and growth in the Indian Ocean region."}]},
+     {t:"Strategic Alliance for Greater Asian Resilience", why:"India avoids alliances, and this isn’t what SAGAR stands for."},
+     {t:"Sea Area Governance and Rules", why:"This isn’t what the letters stand for; SAGAR is about security and growth in the Indian Ocean region."}]},
    {id:"e4u26-q13", lesson:"e4u26-l2", level:2, q:"Which statement about the Line of Actual Control is accurate?", options:[
      {t:"It separates Indian and Chinese forces", ok:true, why:"Right; each side reads its exact course differently, one reason incidents occur."},
      {t:"It is a treaty boundary both sides ratified in 1914", why:"China never accepted the 1914 McMahon Line, and the LAC is not a treaty line."},
@@ -1386,7 +1386,7 @@ ICA.addUnit({
      {t:"India founded APEC", why:"India is not a member; APEC was founded by twelve other economies in 1989."},
      {t:"APEC formally banned the term Asia-Pacific after India asked to join", why:"APEC still uses it."},
      {t:"India left APEC in 2018", why:"India was never a member."}]},
-   {id:"e4u26-q32", lesson:"e4u26-l4", level:3, q:"Hana reads a 2025 speech by a Southeast Asian minister that uses “Asia-Pacific” throughout and never says “Indo-Pacific”. What is the best analytical response?", options:[
+   {id:"e4u26-q32", lesson:"e4u26-l4", level:3, q:"Suppose Hana reads a 2025 speech by a Southeast Asian minister that uses “Asia-Pacific” throughout and never says “Indo-Pacific”. What is the best analytical response?", options:[
      {t:"Treat it as possible evidence, and check other texts before concluding", ok:true, why:"Right: labels can signal positions, but one speech is thin evidence; check the speaker’s other texts and context."},
      {t:"Conclude the minister supports China, since China prefers “Asia-Pacific”", why:"Overreads one word choice."},
      {t:"Ignore it: words never matter", why:"Regional labels often carry meaning."},

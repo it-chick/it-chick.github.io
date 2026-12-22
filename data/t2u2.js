@@ -341,7 +341,7 @@ ICA.addUnit({
         ["`pt-BR`","Portuguese as used in Brazil (language + region)"],
         ["`sw`","Swahili"]
       ]},
-      "Lucía’s bakery page is in Spanish. If it says `lang=\"en\"`, a screen reader tries to read the Spanish words with English pronunciation, which can be hard to understand. With `lang=\"es\"`, it switches to a Spanish voice. The same setting helps browsers offer translation and choose correct hyphenation, and it helps search engines show the page to the right readers.",
+      "Imagine Lucía’s bakery, with a page in Spanish. If the page says `lang=\"en\"`, a screen reader tries to read the Spanish words with English pronunciation, which can be hard to understand. With `lang=\"es\"`, it switches to a Spanish voice. The same setting helps browsers offer translation and choose correct hyphenation, and it helps search engines show the page to the right readers.",
       "If one phrase is in a different language, mark just that phrase:",
       {code:'<p>Our motto: <span lang="fr">joie de vivre</span>.</p>', lang:"html"},
       "`<span>` is an element with no meaning of its own. It only marks a few words, so that you can give them an attribute. Lesson 8 says more about it.",
@@ -704,7 +704,7 @@ ICA.addUnit({
         ["`<q>`","A short quotation inside a sentence. Browsers add the quotation marks for you"],
         ["`<cite>`","The title of a work: a book, film, article or song"]
       ]},
-      {code:'<blockquote>\n  <p>The best cake I have had all year.</p>\n</blockquote>\n<p>From <cite>Hilltown Weekly</cite>. As Mei put it,\n  <q>worth the walk</q>.</p>', lang:"html", weblab:"wl-scratch"},
+      {code:'<blockquote>\n  <p>The best cake I have had all year.</p>\n</blockquote>\n<p>From <cite>Hilltown Weekly</cite>. As Mei put it,\n  <q>worth the walk</q>.</p>', lang:"html", label:"Practice text", weblab:"wl-scratch"},
       {h:"Your turn 3"},
       {ol:[
         "Type the code from the box above into the **HTML** tab on your Blank page.",

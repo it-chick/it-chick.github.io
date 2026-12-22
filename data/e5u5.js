@@ -119,7 +119,7 @@ ICA.addUnit({
       {t:"I’m going to make a bath before dinner.", why:"*Make a bath* is not used. To prepare the water, we say *run a bath*."},
       {t:"I’m going to take a bath before dinner.", why:"Also used in the UK, but *have a bath* is the more typical UK choice. *Take a bath* is the usual US phrase."}
     ]},
-    {id:"e5u5-l1-x6", type:"number", q:"This is an invented example for practice. In a practice collection of 2,000,000 words, *heavy rain* appears 46 times and *strong rain* appears 2 times. How many times more often does *heavy rain* appear than *strong rain*?", answer:23, tol:0, unit:"times", why:"Divide 46 by 2 to get 23. Both phrases come from the same collection, so you can compare the raw counts directly. In a real search, read the example lines too, because some hits may use the words in other ways.", wrongs:[
+    {id:"e5u5-l1-x6", type:"number", q:"In a practice collection of 2,000,000 words, *heavy rain* appears 46 times and *strong rain* appears 2 times. How many times more often does *heavy rain* appear than *strong rain*?", answer:23, tol:0, unit:"times", why:"Divide 46 by 2 to get 23. Both phrases come from the same collection, so you can compare the raw counts directly. In a real search, read the example lines too, because some hits may use the words in other ways.", wrongs:[
       {v:44, tol:0, why:"You subtracted (46 − 2). The question asks how many times more often, which is a division."},
       {v:48, tol:0, why:"You added the two counts. Divide instead to find how many times larger one is."},
       {v:0.04, tol:0.01, why:"You divided 2 by 46. That tells you how large *strong rain* is compared with *heavy rain*. Turn it around."}
@@ -542,7 +542,7 @@ ICA.addUnit({
       {t:"Could you open the window, please?", why:"A question with *could* is an indirect request. It is more polite."},
       {t:"I was wondering if you could open the window.", why:"The past tense and a longer frame put more distance, so it is very polite."}
     ]},
-    {id:"e5u5-l4-x7", type:"number", q:"This is an invented example for practice. In a practice collection of text, *commence* appears 12 times per million words and *start* appears 600 times per million words. How many times more often does *start* appear than *commence*?", answer:50, tol:0, unit:"times", why:"Both numbers are rates per million words, so you can compare them directly. 600 ÷ 12 = 50. In a real collection, the text types would also show where each word is used.", wrongs:[
+    {id:"e5u5-l4-x7", type:"number", q:"In a practice collection of text, *commence* appears 12 times per million words and *start* appears 600 times per million words. How many times more often does *start* appear than *commence*?", answer:50, tol:0, unit:"times", why:"Both numbers are rates per million words, so you can compare them directly. 600 ÷ 12 = 50. In a real collection, the text types would also show where each word is used.", wrongs:[
       {v:588, tol:0, why:"You subtracted (600 − 12). The question asks how many times more often, which is a division."},
       {v:7200, tol:0, why:"You multiplied 600 by 12. Divide to compare the two rates."},
       {v:0.02, tol:0.005, why:"You divided 12 by 600. That compares *commence* with *start*. Turn it around."}
@@ -577,7 +577,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 ===================== */
   {id:"e5u5-l5", title:"Loanwords and false friends", minutes:60,
-   hook:{q:"Emma, an English speaker, is visiting Madrid. She wants to say that she feels embarrassed, so she tells her new friends in Spanish, “Estoy muy embarazada.” They look very surprised. What did she just tell them?", options:["She is very embarrassed","She is very pregnant","She is very angry","She is very lost"], answer:1, reveal:"**She is very pregnant.** Spanish *embarazada* means “pregnant.” It looks like English *embarrassed*, but the meaning is different. A word like this is called a false friend. Below, you meet false friends from many languages, see where some English words came from, and learn to explain a false friend kindly."},
+   hook:{q:"Imagine Emma, an English speaker who is visiting Madrid. She wants to say that she feels embarrassed, so she tells her new friends in Spanish, “Estoy muy embarazada.” They look very surprised. What did she just tell them?", options:["She is very embarrassed","She is very pregnant","She is very angry","She is very lost"], answer:1, reveal:"**She is very pregnant.** Spanish *embarazada* means “pregnant.” It looks like English *embarrassed*, but the meaning is different. A word like this is called a false friend. Below, you meet false friends from many languages, see where some English words came from, and learn to explain a false friend kindly."},
    goals:[
      "Explain what a loanword and a false friend are, with examples from several languages",
      "Recognize common false friends, such as Spanish *embarazada*, German *Gift*, French *actuellement* and Italian *camera*, and give the English word to use",

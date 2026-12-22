@@ -46,7 +46,7 @@ ICA.addUnit({
         "A [[data-breach|data breach]] is when information stored by a company, such as its list of customers’ email addresses and passwords, is stolen.",
         "[[credential-stuffing|Credential stuffing]] is when a program takes email and password pairs from a breach and tries them on many other websites. It only works where someone used the same password in more than one place."
       ]},
-      {ex:"1. Years ago, Tomás joined a hobby forum. He used the same password as for his email.\n2. The forum has a data breach. Its list of email addresses and passwords is sold online.\n3. A program tries Tomás’s email address and that old password on dozens of popular services. This is credential stuffing.\n4. It works on his email, because the password is the same and there is no second check.\n5. The attacker adds a hidden rule in his email settings that sends copies of his mail to them. Then they use “Forgot password?” to take over his shopping account.\n6. Finally, they message his contacts from his account and ask for urgent help with money.", label:"Example: one reused password, five problems"},
+      {ex:"1. Imagine Tomás, who joined a hobby forum years ago. He used the same password as for his email.\n2. The forum has a data breach. Its list of email addresses and passwords is sold online.\n3. A program tries Tomás’s email address and that old password on dozens of popular services. This is credential stuffing.\n4. It works on his email, because the password is the same and there is no second check.\n5. The attacker adds a hidden rule in his email settings that sends copies of his mail to them. Then they use “Forgot password?” to take over his shopping account.\n6. Finally, they message his contacts from his account and ask for urgent help with money.", label:"Example: one reused password, five problems"},
       {fig:'<svg viewBox="0 0 340 372"><defs><marker id="t1u3-l1-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-gold" x="20" y="8" width="190" height="40" rx="8" stroke-width="2"/><text x="115" y="33" text-anchor="middle">1–2 Forum breached</text><path class="d-ink" d="M115,49 L115,69" stroke-width="2" marker-end="url(#t1u3-l1-mk)"/><rect class="d-panel" x="20" y="72" width="190" height="40" rx="8" stroke-width="2"/><text x="115" y="97" text-anchor="middle">3 Password tried</text><path class="d-ink" d="M115,113 L115,133" stroke-width="2" marker-end="url(#t1u3-l1-mk)"/><rect class="d-rose" x="20" y="136" width="190" height="40" rx="8" stroke-width="2"/><text x="115" y="161" text-anchor="middle">4 Email opened</text><path class="d-ink" d="M115,177 L115,197" stroke-width="2" marker-end="url(#t1u3-l1-mk)"/><rect class="d-rose" x="20" y="200" width="190" height="40" rx="8" stroke-width="2"/><text x="115" y="225" text-anchor="middle">5 Hidden rule, resets</text><path class="d-ink" d="M115,241 L115,261" stroke-width="2" marker-end="url(#t1u3-l1-mk)"/><rect class="d-rose" x="20" y="264" width="190" height="40" rx="8" stroke-width="2"/><text x="115" y="289" text-anchor="middle">6 Scam to contacts</text><text class="s" x="222" y="90">stopped by a</text><text class="s" x="222" y="106">unique password</text><text class="s" x="222" y="154">stopped by a</text><text class="s" x="222" y="170">second check</text><text class="s" x="222" y="218">found by checking</text><text class="s" x="222" y="234">email settings</text><text class="s" x="222" y="282">stopped by calling</text><text class="s" x="222" y="298">to check</text><text class="s" x="170" y="334" text-anchor="middle">Each habit breaks the chain at one step.</text><text class="s" x="170" y="354" text-anchor="middle">Any one of them helps.</text></svg>', alt:"Six steps in a column: forum breached, password tried, email opened, hidden rule and password resets, scam messages to contacts. Beside the steps: a unique password stops step 3, a second check stops step 4, checking email settings finds step 5, and calling to check stops step 6.", cap:"One reused password leads to five problems. Each habit breaks the chain at a different step."},
       "Look at where the chain could have been broken:",
       {list:[
@@ -64,7 +64,7 @@ ICA.addUnit({
         "**Trust:** chat apps and social media, because people trust messages from you there.",
         "**Things you can’t replace:** online photo storage, work or school accounts."
       ]},
-      "**What to expect:** most people end up with 8 to 15 accounts. If your email is not at the top, move it there. You will use this list in every lesson of this unit."
+      "**What to expect:** you may end up with about 8 to 15 accounts. If your email is not at the top, move it there. You will use this list in every lesson of this unit."
     ]},
     {h:"The habits that stop most attacks", body:[
       "Government security agencies publish basic advice for the public, and it is very similar from country to country. In the United States, CISA (the Cybersecurity and Infrastructure Security Agency) runs a campaign called **Secure Our World** with four steps. Use strong passwords and a password manager (an app that remembers them for you). Turn on multifactor authentication (another name for two-step verification). Recognize and report phishing (fake messages that try to trick you; Lesson 2 explains). Update software. Notice what is **not** on the list: changing every password on a schedule, or avoiding public Wi-Fi completely (Lessons 3 and 11 explain why). The UK NCSC’s **Top tips for staying secure online** cover the same ground and add backups and “three random words” for passwords.",
@@ -84,7 +84,7 @@ ICA.addUnit({
         "**Same password as another account?** Yes, No or Not sure.",
         "**Second check on?** Yes, No or Not sure. (If a code or a phone prompt is needed when you sign in on a new device, it is on.)"
       ]},
-      "Count the accounts with “Yes” or “Not sure” in the first column. **What to expect:** for most people starting this unit, it is at least half. That is normal. Lessons 3 to 6 fix these, one account at a time, starting with email."
+      "Count the accounts with “Yes” or “Not sure” in the first column. **What to expect:** it may be half of them or more. Don’t worry. Lessons 3 to 6 fix these, one account at a time, starting with email."
     ]},
     {h:"Look at your main account’s security page", body:[
       "Big account providers have a **security page** that shows how you sign in, which devices are signed in, and the phone number and email used to get you back in. Looking at it is a quick health check.",
@@ -434,13 +434,13 @@ ICA.addUnit({
         "**Google Password Manager:** tap **Checkup** (or **Password Checkup**).",
         "**Apple Passwords:** tap **Security**."
       ]},
-      "Write the numbers it shows for **reused**, **weak** and **compromised** (leaked) passwords. **What to expect:** most people see at least a few reused passwords. Don’t try to fix them all today. Circle the ones that match your top accounts from Lesson 1."
+      "Write the numbers it shows for **reused**, **weak** and **compromised** (leaked) passwords. **What to expect:** you may see a few reused passwords. Don’t try to fix them all today. Circle the ones that match your top accounts from Lesson 1."
     ]},
     {h:"Has my email been in a breach?", body:[
       "[Have I Been Pwned](https://haveibeenpwned.com/) is a free service that collects data from public breaches. You type your email address and it lists the known breaches that included it. (“Pwned” is internet slang for “taken over”.) The NCSC mentions it as one option, and many password managers offer a similar check.",
       {h:"Your turn 3"},
       "Type **haveibeenpwned.com** into your browser yourself. Enter your main email address (**never a password**) and read the results.",
-      "**What to expect:** many people see one or more breaches, often of sites they forgot they joined. Each one shows the company’s name, the date and what leaked (for example email addresses and passwords). If no breach is found, the page says so.",
+      "**What to expect:** you may see one or more breaches, perhaps of sites you forgot you joined. Each one shows the company’s name, the date and what leaked (for example email addresses and passwords). If no breach is found, the page says so.",
       "If your address shows up, don’t panic: it is very common. It means some details you gave that site are out there. Then:",
       {ol:[
         "Change the password for that service if you still use it.",
@@ -644,7 +644,7 @@ ICA.addUnit({
     ]},
     {h:"Why a fake site gets nothing", body:[
       "Each passkey is tied to the **exact website** it was made for. When a page asks for a passkey, your device checks the real address first. Your device does this check, not your eyes. A fake site at a look-alike address simply has no passkey to ask for.",
-      {fig:'<svg viewBox="0 0 340 428"><defs><marker id="t1u3-l3-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="47.2" y="8" width="245.6" height="84" rx="12" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Real website</text><text class="s" x="170" y="50" text-anchor="middle">northwindbank.com</text><text class="s" x="170" y="68" text-anchor="middle">public key (can only</text><text class="s" x="170" y="84" text-anchor="middle">check an answer)</text><path class="d-ink" d="M113.3,95 L113.3,175" stroke-width="2" marker-end="url(#t1u3-l3-mk)"/><text class="s" x="103.9" y="130" text-anchor="end">1. fresh</text><text class="s" x="103.9" y="146" text-anchor="end">puzzle</text><path class="d-ink" d="M207.8,177 L207.8,97" stroke-width="2" marker-end="url(#t1u3-l3-mk)"/><text class="s" x="217.2" y="118">2. answer</text><text class="s" x="217.2" y="142">3. site checks it:</text><text class="s" x="217.2" y="158">signed in</text><rect class="d-lup" x="47.2" y="180" width="245.6" height="104" rx="12" stroke-width="2"/><text x="170" y="202" text-anchor="middle">Your device</text><text class="s" x="170" y="222" text-anchor="middle">private key (stays here)</text><text class="s" x="170" y="240" text-anchor="middle">used after your face,</text><text class="s" x="170" y="256" text-anchor="middle">fingerprint or PIN</text><text class="s" x="170" y="274" text-anchor="middle">checks the real web address</text><path class="d-ink" d="M170,287 L170,355" stroke-width="2" stroke-dasharray="6 5"/><text class="s" x="160.6" y="318" text-anchor="end">asks for</text><text class="s" x="160.6" y="334" text-anchor="end">a passkey…</text><text class="s" x="179.4" y="310">no passkey for this</text><text class="s" x="179.4" y="326">address: nothing</text><text class="s" x="179.4" y="342">is sent</text><rect class="d-rose" x="47.2" y="358" width="245.6" height="60" rx="12" stroke-width="2"/><text x="170" y="382" text-anchor="middle">Fake look-alike</text><text class="s" x="170" y="402" text-anchor="middle">n0rthwindbank.com</text></svg>', alt:"The real website, at the top, holds the public key; your device, below it, holds the private key. The website sends a puzzle, the device returns an answer and the site checks it. Below the device, a fake look-alike website asks for a passkey, but the device has none for that address, so nothing is sent.", cap:"A passkey answers puzzles only for the exact website it was made for. A fake site gets nothing."},
+      {fig:'<svg viewBox="0 0 340 428"><defs><marker id="t1u3-l3-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="47.2" y="8" width="245.6" height="84" rx="12" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Real website</text><text class="s" x="170" y="50" text-anchor="middle">northwindbank.example</text><text class="s" x="170" y="68" text-anchor="middle">public key (can only</text><text class="s" x="170" y="84" text-anchor="middle">check an answer)</text><path class="d-ink" d="M113.3,95 L113.3,175" stroke-width="2" marker-end="url(#t1u3-l3-mk)"/><text class="s" x="103.9" y="130" text-anchor="end">1. fresh</text><text class="s" x="103.9" y="146" text-anchor="end">puzzle</text><path class="d-ink" d="M207.8,177 L207.8,97" stroke-width="2" marker-end="url(#t1u3-l3-mk)"/><text class="s" x="217.2" y="118">2. answer</text><text class="s" x="217.2" y="142">3. site checks it:</text><text class="s" x="217.2" y="158">signed in</text><rect class="d-lup" x="47.2" y="180" width="245.6" height="104" rx="12" stroke-width="2"/><text x="170" y="202" text-anchor="middle">Your device</text><text class="s" x="170" y="222" text-anchor="middle">private key (stays here)</text><text class="s" x="170" y="240" text-anchor="middle">used after your face,</text><text class="s" x="170" y="256" text-anchor="middle">fingerprint or PIN</text><text class="s" x="170" y="274" text-anchor="middle">checks the real web address</text><path class="d-ink" d="M170,287 L170,355" stroke-width="2" stroke-dasharray="6 5"/><text class="s" x="160.6" y="318" text-anchor="end">asks for</text><text class="s" x="160.6" y="334" text-anchor="end">a passkey…</text><text class="s" x="179.4" y="310">no passkey for this</text><text class="s" x="179.4" y="326">address: nothing</text><text class="s" x="179.4" y="342">is sent</text><rect class="d-rose" x="47.2" y="358" width="245.6" height="60" rx="12" stroke-width="2"/><text x="170" y="382" text-anchor="middle">Fake look-alike</text><text class="s" x="170" y="402" text-anchor="middle">n0rthwindbank.example</text></svg>', alt:"The real website, at the top, holds the public key; your device, below it, holds the private key. The website sends a puzzle, the device returns an answer and the site checks it. Below the device, a fake look-alike website asks for a passkey, but the device has none for that address, so nothing is sent.", cap:"A passkey answers puzzles only for the exact website it was made for. A fake site gets nothing."},
       "Security agencies call passkeys and security keys **phishing-resistant**, because there is nothing you could be tricked into typing or reading out.",
       {warn:"There is one gap. Most services keep your old password next to the passkey, and a fake page can simply show a password box. **If a page asks for your password when you normally use a passkey, stop.** That is the warning sign. Go to the site or app yourself instead."},
       {h:"Your turn 1 · on paper or in a notes app"},
@@ -680,7 +680,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u3-l3-x5", after:1, type:"mcq", q:"Lucía taps a link in a convincing email and arrives on `northwind-bank-secure.com`, a copy of her bank’s sign-in page. She normally signs in with a passkey. What happens?", options:[
+    {id:"t1u3-l3-x5", after:1, type:"mcq", q:"Lucía taps a link in a convincing email and arrives on `northwind-bank-secure.example`, a copy of her bank’s sign-in page. She normally signs in with a passkey. What happens?", options:[
       {t:"Her device has no passkey for that address to use.", ok:true, why:"Passkeys are tied to the exact website they were made for, and the device checks the address. A look-alike address gets nothing."},
       {t:"The fake site receives her passkey and can use it on the real bank.", why:"The private key never leaves her device or password manager, and it only answers puzzles for the real address."},
       {t:"The fake site receives her fingerprint.", why:"Her fingerprint only unlocks her own device. It is never sent to any website, real or fake."},
@@ -709,7 +709,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Reading web addresses ===================== */
   {id:"t1u3-l4", title:"Reading web addresses", minutes:70,
-   hook:{q:"Riverside Clinic’s real website is riversideclinic.org. Which of these addresses belongs to the clinic?", options:["`riversideclinic.org.appointments-online.com`","`riverside-clinic.org`","`book.riversideclinic.org`","`secure-forms.net/riversideclinic.org`"], answer:2, reveal:"**`book.riversideclinic.org`.** It ends in `riversideclinic.org`, and `book` is a part the clinic chose. The others only contain the clinic’s name somewhere. This lesson teaches one method that finds the real owner of any address: read the right part, from the right. (Riverside Clinic, Northwind Bank and every address in this lesson are made up.)"},
+   hook:{q:"Imagine Riverside Clinic’s real website is riversideclinic.example. Which of these addresses belongs to the clinic?", options:["`riversideclinic.example.appointments-online.example`","`riverside-clinic.example`","`book.riversideclinic.example`","`secure-forms.example/riversideclinic.example`"], answer:2, reveal:"**`book.riversideclinic.example`.** It ends in `riversideclinic.example`, and `book` is a part the clinic chose. The others only contain the clinic’s name somewhere. This lesson teaches one method that finds the real owner of any address: read the right part, from the right. (Riverside Clinic, Northwind Bank and the addresses in this lesson are just for practice.)"},
    goals:[
      "Name the parts of a web address: scheme, host name, domain, subdomain and path",
      "Find the real domain of any address by reading from the right",
@@ -719,62 +719,62 @@ ICA.addUnit({
    learn:[
     {h:"The parts of a web address", body:[
       {lead:"A web address looks like one long string, but it has parts. Only one part tells you who runs the site."},
-      "A web address is also called a [[url|URL]]. Here are its parts, using `https://login.northwindbank.com/account/settings`:",
+      "A web address is also called a [[url|URL]]. Here are its parts, using `https://login.northwindbank.example/account/settings`:",
       {list:[
         "The **scheme** is `https://`. It says how your browser connects. It says nothing about who owns the site.",
-        "The [[host-name|host name]] is everything after `https://` up to the next single `/`: here, `login.northwindbank.com`.",
-        "The [[domain|domain]] is the end of the host name: here, `northwindbank.com`. Someone registered and paid for it. **It tells you who runs the site.**",
-        "The **ending** is the last part, such as `.com`, `.org`, `.net` or a country ending like `.de` or `.jp`.",
+        "The [[host-name|host name]] is everything after `https://` up to the next single `/`: here, `login.northwindbank.example`.",
+        "The [[domain|domain]] is the end of the host name: here, `northwindbank.example`. For a real site, someone registered and paid for it. **It tells you who runs the site.**",
+        "The **ending** is the last part, such as `.com`, `.org`, `.net` or a country ending like `.de` or `.jp`. Here it’s `.example`, an ending kept for practice: nobody can own a site with it.",
         "A [[subdomain]] is anything to the left of the domain, such as `login.`. Only the domain’s owner can make these.",
         "The **path** is everything after the first single `/`: `/account/settings`. It is just a page name and can say anything."
       ]},
-      {fig:'<svg viewBox="0 0 340 298"><text class="s" x="204" y="20" text-anchor="middle">host name</text><path class="d-ink" d="M100.1,64 L100.1,28 L307.9,28 L307.9,64" fill="none" stroke-width="2"/><text x="231.4" y="50" text-anchor="middle">real domain</text><path class="d-ink" d="M154.9,66 L154.9,58 L306,58 L306,66" fill="none" stroke-width="3"/><rect class="d-panel" x="30.2" y="68" width="68" height="40" rx="6" stroke-width="2"/><text x="64.2" y="93" text-anchor="middle">https://</text><rect class="d-soft" x="98.2" y="68" width="54.8" height="40" rx="6" stroke-width="2"/><text x="125.6" y="93" text-anchor="middle">login.</text><rect class="d-rose" x="153" y="68" width="111.4" height="40" rx="6" stroke-width="2"/><text x="208.7" y="93" text-anchor="middle">northwindbank</text><rect class="d-rose" x="264.4" y="68" width="45.3" height="40" rx="6" stroke-width="2"/><text x="287.1" y="93" text-anchor="middle">.com</text><text class="s" x="64.2" y="126" text-anchor="middle">scheme</text><text class="s" x="125.6" y="126" text-anchor="middle">subdomain</text><text class="s" x="208.7" y="126" text-anchor="middle">name</text><text class="s" x="287.1" y="126" text-anchor="middle">ending</text><rect class="d-lup" x="42.5" y="144" width="141.7" height="40" rx="6" stroke-width="2"/><text x="113.3" y="169" text-anchor="middle">/account/settings</text><rect class="d-sage" x="184.2" y="144" width="113.3" height="40" rx="6" stroke-width="2"/><text x="240.8" y="169" text-anchor="middle">?tab=security</text><text class="s" x="113.3" y="202" text-anchor="middle">path (page)</text><text class="s" x="240.8" y="202" text-anchor="middle">extra details</text><text x="170" y="232" text-anchor="middle">Read the host name from the right,</text><text x="170" y="250" text-anchor="middle">up to the first single “/”:</text><text x="170" y="268" text-anchor="middle">the ending (.com), then the name</text><text x="170" y="286" text-anchor="middle">just before it = who owns the site</text></svg>', alt:"The address https://login.northwindbank.com/account/settings?tab=security split over two rows: scheme, subdomain, domain name and ending, then the path and some extra details after a question mark. The host name is login.northwindbank.com and the real domain is northwindbank.com.", cap:"Only the real domain says who runs the site. Everything to its left, and everything after the first single slash, can say anything."}
+      {fig:'<svg viewBox="0 0 340 298"><text class="s" x="204" y="20" text-anchor="middle">host name</text><path class="d-ink" d="M85.8,64 L85.8,28 L322.3,28 L322.3,64" fill="none" stroke-width="2"/><text x="230.5" y="50" text-anchor="middle">real domain</text><path class="d-ink" d="M140.6,66 L140.6,58 L320.4,58 L320.4,66" fill="none" stroke-width="3"/><rect class="d-panel" x="15.9" y="68" width="68" height="40" rx="6" stroke-width="2"/><text x="49.9" y="93" text-anchor="middle">https://</text><rect class="d-soft" x="83.9" y="68" width="54.8" height="40" rx="6" stroke-width="2"/><text x="111.3" y="93" text-anchor="middle">login.</text><rect class="d-rose" x="138.7" y="68" width="111.4" height="40" rx="6" stroke-width="2"/><text x="194.4" y="93" text-anchor="middle">northwindbank</text><rect class="d-rose" x="250.1" y="68" width="74" height="40" rx="6" stroke-width="2"/><text x="287.1" y="93" text-anchor="middle">.example</text><text class="s" x="49.9" y="126" text-anchor="middle">scheme</text><text class="s" x="111.3" y="126" text-anchor="middle">subdomain</text><text class="s" x="194.4" y="126" text-anchor="middle">name</text><text class="s" x="287.1" y="126" text-anchor="middle">ending</text><rect class="d-lup" x="42.5" y="144" width="141.7" height="40" rx="6" stroke-width="2"/><text x="113.3" y="169" text-anchor="middle">/account/settings</text><rect class="d-sage" x="184.2" y="144" width="113.3" height="40" rx="6" stroke-width="2"/><text x="240.8" y="169" text-anchor="middle">?tab=security</text><text class="s" x="113.3" y="202" text-anchor="middle">path (page)</text><text class="s" x="240.8" y="202" text-anchor="middle">extra details</text><text x="170" y="232" text-anchor="middle">Read the host name from the right,</text><text x="170" y="250" text-anchor="middle">up to the first single “/”:</text><text x="170" y="268" text-anchor="middle">the ending (.example), then the name</text><text x="170" y="286" text-anchor="middle">just before it = who owns the site</text></svg>', alt:"The address https://login.northwindbank.example/account/settings?tab=security split over two rows: scheme, subdomain, domain name and ending, then the path and some extra details after a question mark. The host name is login.northwindbank.example and the real domain is northwindbank.example.", cap:"Only the real domain says who runs the site. Everything to its left, and everything after the first single slash, can say anything."}
     ]},
     {h:"Find the real domain: read from the right", body:[
       "Use these steps on any address:",
       {ol:[
         "Find the **host name**: the part after `https://` and before the next single `/`.",
         "Start at the **right-hand end** of the host name. That is the ending (`.com`, `.net`, `.de`…).",
-        "The word just to the **left** of the ending, together with the ending, is the real domain: `northwindbank.com`.",
+        "The word just to the **left** of the ending, together with the ending, is the real domain: `northwindbank.example`.",
         "Some countries use two-part endings such as `.co.uk`, `.com.au` or `.co.jp`. Then the real domain has three parts: `northwind.co.uk`.",
         "Ignore everything further left (subdomains) and everything after the first single `/` (the path). Neither proves anything."
       ]},
       {table:[
         ["Address","Real domain","Verdict"],
-        ["`https://help.northwindbank.com/cards`","northwindbank.com","The bank’s own site (a help subdomain)."],
-        ["`https://northwindbank.com.account-check.net/login`","account-check.net","Not the bank. “northwindbank.com” is only a subdomain someone else made."],
-        ["`https://northwind-bank-secure.com`","northwind-bank-secure.com","Not the bank. Extra words make a completely different domain."],
-        ["`https://secure.example-pay.com/northwindbank.com`","example-pay.com","Not the bank. The bank’s name is only in the path."]
+        ["`https://help.northwindbank.example/cards`","northwindbank.example","The bank’s own site (a help subdomain)."],
+        ["`https://northwindbank.example.account-check.example/login`","account-check.example","Not the bank. “northwindbank.example” is only a subdomain someone else made."],
+        ["`https://northwind-bank-secure.example`","northwind-bank-secure.example","Not the bank. Extra words make a completely different domain."],
+        ["`https://secure.quick-pay.example/northwindbank.example`","quick-pay.example","Not the bank. The bank’s name is only in the path."]
       ]},
       {h:"Your turn 1 · on paper"},
       "Write the real domain of each address. Cover the next section until you finish.",
       {ol:[
-        "`https://www.greenleaf-library.org/events`",
-        "`https://greenleaf-library.org.events-tickets.info/pay`",
-        "`https://tickets.greenleaf-library.org/`",
-        "`https://shop.example.co.uk/greenleaf-library.org`"
+        "`https://www.greenleaf-library.example/events`",
+        "`https://greenleaf-library.example.events-tickets.example/pay`",
+        "`https://tickets.greenleaf-library.example/`",
+        "`https://shop.example.co.uk/greenleaf-library.example`"
       ]}
     ]},
     {h:"Check your answers, then let code split an address", body:[
       {table:[
         ["Address","Real domain"],
-        ["1","greenleaf-library.org (www is a subdomain)"],
-        ["2","events-tickets.info (not the library)"],
-        ["3","greenleaf-library.org (tickets is a subdomain)"],
+        ["1","greenleaf-library.example (www is a subdomain)"],
+        ["2","events-tickets.example (not the library)"],
+        ["3","greenleaf-library.example (tickets is a subdomain)"],
         ["4","example.co.uk (two-part ending; the library’s name is only in the path)"]
       ]},
       "A computer finds the parts the same way: it cuts the text at certain characters. In Python, `.split(\"/\")` cuts a piece of text at every `/` and shows the pieces as a list in square brackets. `.split(\".\")` cuts at every dot.",
-      {code:['print("https://northwindbank.com.account-check.net/login".split("/"))','print("northwindbank.com.account-check.net".split("."))'].join("\n"), lang:"py", label:"split.py", pylab:"pl-hello"},
+      {code:['print("https://northwindbank.example.account-check.example/login".split("/"))','print("northwindbank.example.account-check.example".split("."))'].join("\n"), lang:"py", label:"split.py", pylab:"pl-hello"},
       {h:"Your turn 2"},
       "Tap **Try in Python Lab** above the code and run it. Then try typing the two lines yourself: press **Clear** first. Watch the quotes: use the Lab’s own `\"` key, and put the dot straight after the closing quote. You should see:",
-      {ex:"['https:', '', 'northwindbank.com.account-check.net', 'login']\n['northwindbank', 'com', 'account-check', 'net']", label:"Expected output", mono:true},
-      "The first line cut at every `/`. The third piece is the host name. (The empty piece `''` is the gap between the two slashes.) The second line cut the host name at every dot. Now read it from the right: `net`, then `account-check`. The real domain is **account-check.net**, not the bank.",
-      "Change the text in both lines to `https://help.northwindbank.com/cards` and `help.northwindbank.com`, then run again. **What to expect:** the last list is `['help', 'northwindbank', 'com']`. From the right: `com`, then `northwindbank`. This one is the bank."
+      {ex:"['https:', '', 'northwindbank.example.account-check.example', 'login']\n['northwindbank', 'example', 'account-check', 'example']", label:"Expected output", mono:true},
+      "The first line cut at every `/`. The third piece is the host name. (The empty piece `''` is the gap between the two slashes.) The second line cut the host name at every dot. Now read it from the right: `example`, then `account-check`. The real domain is **account-check.example**, not the bank.",
+      "Change the text in both lines to `https://help.northwindbank.example/cards` and `help.northwindbank.example`, then run again. **What to expect:** the last list is `['help', 'northwindbank', 'example']`. From the right: `example`, then `northwindbank`. This one is the bank."
     ]},
     {h:"Tricks with addresses", body:[
       {list:[
         "**[[lookalike-domain|Look-alike]] characters.** `rn` looks like `m`, `vv` like `w`, `0` like `o`, `1` or `I` like `l`. Some letters from other alphabets look the same as English ones; browsers sometimes show such addresses in a coded form starting with `xn--`.",
-        "**Extra words.** `northwindbank-login.com`, `northwindbank-support.com` and `northwindbank.help` are all different domains, and may belong to anyone.",
+        "**Extra words.** `northwindbank-login.example`, `northwindbank-support.example` and `northwindbank.test` are all different domains. On the web, names like these may belong to anyone.",
         "**Link text vs real link.** The words you tap can show one address while the link goes somewhere else.",
         "**[[url-shortener|Short links]].** Link-shortening services turn a long address into a short one. Real organizations use them too, so they aren’t proof of a scam, but you can’t see where they go. Go to the organization’s site or app yourself instead.",
         "**The padlock.** A padlock or `https://` means the connection is scrambled ([[https|HTTPS]]). It does **not** mean the site is honest. Scam sites use HTTPS too."
@@ -792,26 +792,26 @@ ICA.addUnit({
    try:[
     {id:"t1u3-l4-x1", after:2, type:"spot", q:"A text links to this address. Tap the parts that are warning signs.", ask:"is a warning sign", mono:true, parts:[
       {t:"https://", flag:false, why:"HTTPS only means the connection is scrambled. Scam sites use it too, so it is neither a warning sign nor proof of safety."},
-      {t:"northwindbank.com", flag:true, why:"This looks like the bank’s domain, but here it is only a subdomain on the left. Someone else chose these letters."},
+      {t:"northwindbank.example", flag:true, why:"This looks like the bank’s domain, but here it is only a subdomain on the left. Someone else chose these letters."},
       ".",
-      {t:"account-check.net", flag:true, why:"This is the real domain: the end of the host name, just before the first single slash. It has nothing to do with the bank."},
+      {t:"account-check.example", flag:true, why:"This is the real domain: the end of the host name, just before the first single slash. It has nothing to do with the bank."},
       {t:"/login", flag:false, why:"The path is just a page name. It can say anything, so it doesn’t tell you who runs the site either way."}
-    ], why:"Read the host name from the right: `.net`, then `account-check`. That is who owns this site."},
-    {id:"t1u3-l4-x2", after:3, type:"mcq", q:"Northwind Bank’s real domain is `northwindbank.com`. Which of these addresses belong to the bank? Choose all that apply.", options:[
-      {t:"`https://help.northwindbank.com/lost-card`", ok:true, why:"The host name ends in `northwindbank.com`; `help` is a subdomain the bank chose."},
-      {t:"`https://www.northwindbank.com/login`", ok:true, why:"`www` is a common subdomain, and the domain is `northwindbank.com`."},
-      {t:"`https://northwindbank.com.help-desk.info/login`", why:"The real domain is `help-desk.info`. “northwindbank.com” is only a subdomain someone else added."},
-      {t:"`https://northwind-bank.com/login`", why:"A hyphen makes a completely different domain, which could belong to anyone."},
-      {t:"`https://northwlndbank.com/login`", why:"Look closely: an `l` replaces the `i` in “wind”. A look-alike domain is a different domain."},
-      {t:"`https://secure-pay.net/northwindbank.com`", why:"The bank’s name appears only in the path. The domain is `secure-pay.net`."}
+    ], why:"Read the host name from the right: `.example`, then `account-check`. That is who owns this site."},
+    {id:"t1u3-l4-x2", after:3, type:"mcq", q:"Northwind Bank’s real domain is `northwindbank.example`. Which of these addresses belong to the bank? Choose all that apply.", options:[
+      {t:"`https://help.northwindbank.example/lost-card`", ok:true, why:"The host name ends in `northwindbank.example`; `help` is a subdomain the bank chose."},
+      {t:"`https://www.northwindbank.example/login`", ok:true, why:"`www` is a common subdomain, and the domain is `northwindbank.example`."},
+      {t:"`https://northwindbank.example.help-desk.example/login`", why:"The real domain is `help-desk.example`. “northwindbank.example” is only a subdomain someone else added."},
+      {t:"`https://northwind-bank.example/login`", why:"A hyphen makes a completely different domain, which could belong to anyone."},
+      {t:"`https://northwlndbank.example/login`", why:"Look closely: an `l` replaces the `i` in “wind”. A look-alike domain is a different domain."},
+      {t:"`https://secure-pay.example/northwindbank.example`", why:"The bank’s name appears only in the path. The domain is `secure-pay.example`."}
     ]},
-    {id:"t1u3-l4-x10", after:3, type:"sort", q:"Read each host name from the right. Is its real domain `northwindbank.com`?", buckets:["The bank’s domain","A different domain"], items:[
-      {t:"`app.northwindbank.com`", b:0, why:"From the right: `com`, then `northwindbank`. `app` is a subdomain the bank chose."},
-      {t:"`northvvindbank.com`", b:1, why:"Two `v` letters stand in for a `w`. It is a look-alike, so a different domain."},
-      {t:"`northwindbank.co`", b:1, why:"The ending is `.co`, not `.com`. A different ending makes a different domain."},
-      {t:"`cards.help.northwindbank.com`", b:0, why:"However many subdomains there are, the end is still `northwindbank.com`."},
-      {t:"`northwindbank.com-secure.net`", b:1, why:"The dash after `com` is part of the name `com-secure`. From the right: `net`, then `com-secure`."},
-      {t:"`xn--northwndbank-6ok.com`", b:1, why:"`xn--` shows a coded address that uses letters from another alphabet. It is not the bank’s domain."}
+    {id:"t1u3-l4-x10", after:3, type:"sort", q:"Read each host name from the right. Is its real domain `northwindbank.example`?", buckets:["The bank’s domain","A different domain"], items:[
+      {t:"`app.northwindbank.example`", b:0, why:"From the right: `example`, then `northwindbank`. `app` is a subdomain the bank chose."},
+      {t:"`northvvindbank.example`", b:1, why:"Two `v` letters stand in for a `w`. It is a look-alike, so a different domain."},
+      {t:"`northwindbank.test`", b:1, why:"The ending is `.test`, not `.example`. A different ending makes a different domain."},
+      {t:"`cards.help.northwindbank.example`", b:0, why:"However many subdomains there are, the end is still `northwindbank.example`."},
+      {t:"`northwindbank.example-secure.example`", b:1, why:"The dash is part of the name `example-secure`. From the right: `example`, then `example-secure`."},
+      {t:"`xn--northwndbank-6ok.example`", b:1, why:"`xn--` shows a coded address that uses letters from another alphabet. It is not the bank’s domain."}
     ]}
    ],
    apply:{intro:"Make reading addresses a habit before you tap.", tasks:[
@@ -862,9 +862,9 @@ ICA.addUnit({
     ]},
     {h:"Emails: names, addresses and attachments", body:[
       "Every email has a **display name** and an **address**. The display name is just text the sender typed. The address after the `@` shows the domain the email came from. It is much harder to fake convincingly, though it can use a look-alike domain (Lesson 7).",
-      {ex:"From: Northwind Bank Security <alerts@northwind-bank-support.com>\nTo: you\nSubject: Unusual sign-in attempt – action required\n\nDear Customer,\nWe detected an unusual sign-in. To avoid suspension, verify your details within 24 hours:\n[ Verify my account ]\nAttachment: Statement_Oct.html", label:"Example: what’s wrong here?", mono:true},
+      {ex:"From: Northwind Bank Security <alerts@northwind-bank-support.example>\nTo: you\nSubject: Unusual sign-in attempt – action required\n\nDear Customer,\nWe detected an unusual sign-in. To avoid suspension, verify your details within 24 hours:\n[ Verify my account ]\nAttachment: Statement_Oct.html", label:"Practice email: what’s wrong here?", mono:true},
       {list:[
-        "The display name says the bank, but the address’s domain is `northwind-bank-support.com`, not `northwindbank.com`.",
+        "The display name says the bank, but the address’s domain is `northwind-bank-support.example`, not `northwindbank.example`.",
         "“Dear Customer” is general. (A greeting with your name isn’t proof of safety, though: names leak in breaches.)",
         "It uses urgency and a threat: 24 hours, then suspension.",
         "A button hides where it goes.",
@@ -917,7 +917,7 @@ ICA.addUnit({
    try:[
     {id:"t1u3-l4-x3", after:1, type:"spot", q:"Fatima receives this email. Tap every part that is a warning sign.", ask:"is a warning sign", parts:[
       "From: ", {t:"Northwind Bank", flag:false, why:"A display name matching the bank isn’t a warning sign by itself. It just isn’t proof, because anyone can type any display name. Check the address."},
-      " <alerts@", {t:"northwind-bank-support.com", flag:true, why:"The sender’s domain isn’t `northwindbank.com`. A look-alike domain is a classic phishing sign."},
+      " <alerts@", {t:"northwind-bank-support.example", flag:true, why:"The sender’s domain isn’t `northwindbank.example`. A look-alike domain is a classic phishing sign."},
       ">\nTo: ", {t:"fatima.k@example.com", flag:false, why:"It is her real address, which is normal. Scammers often have real addresses from breaches, so it proves nothing either way."},
       "\nSubject: ", {t:"Final notice: account suspension", flag:true, why:"The subject line uses a threat and urgency, to make her act before thinking."},
       "\n\n", {t:"Dear valued customer,", flag:true, why:"It is a general greeting. Her bank normally knows her name. (A greeting with her name wouldn’t prove it is real, though.)"},
@@ -929,7 +929,7 @@ ICA.addUnit({
       {t:"ParcelPost:", flag:false, why:"A sender name is shown on many real texts. It isn’t a warning sign by itself, though it can be faked, so it isn’t proof either."},
       " Your parcel is on hold ", {t:"due to an unpaid fee of 1.45", flag:true, why:"A tiny fee seems harmless, which is the point: the real aim is your card details."},
       ". ", {t:"Pay within 12 hours", flag:true, why:"A short deadline creates urgency so you don’t stop to check."},
-      " or it will be returned: ", {t:"parcelpost.redelivery-fee.top/p/88", flag:true, why:"The real domain is `redelivery-fee.top`, not the delivery company’s. “parcelpost” is only a subdomain."},
+      " or it will be returned: ", {t:"parcelpost.redelivery-fee.example/p/88", flag:true, why:"The real domain is `redelivery-fee.example`, not the delivery company’s. “parcelpost” is only a subdomain."},
       ". ", {t:"Reply STOP to opt out.", flag:false, why:"Real marketing texts include this too, so it isn’t a warning sign. (Don’t reply to a suspected scam, though; replying shows your number is active.)"}
     ], why:"If Mei is expecting a parcel, she can check it on the store’s or courier’s own site or app, not through this link."},
     {id:"t1u3-l4-x5", after:2, type:"spot", q:"A message arrives in a chat app from an unknown number. Tap the warning signs.", ask:"is a warning sign", parts:[
@@ -1033,7 +1033,7 @@ ICA.addUnit({
         "**Android:** **Settings → Security & privacy → Privacy → Permission manager → Location** (names vary by phone maker; you can also search Settings for “permission”).",
         "**iPhone:** **Settings → Privacy & Security → Location Services**."
       ]},
-      "Find one app set to **Allow all the time** (Android) or **Always** (iPhone) that doesn’t need it. Change it to **Allow only while using the app** or **While Using the App**. **What to expect:** the list shows each app with its setting. Most people find at least one app with more access than it needs."
+      "Find one app set to **Allow all the time** (Android) or **Always** (iPhone) that doesn’t need it. Change it to **Allow only while using the app** or **While Using the App**. **What to expect:** the list shows each app with its setting. You may find an app with more access than it needs."
     ]}
    ],
    try:[
@@ -1310,7 +1310,7 @@ ICA.addUnit({
       ]},
       {h:"Your turn 1 · easiest on a computer"},
       "Check your main email for forwarding and filters. On a phone, open your browser, go to the address above, then turn on the desktop view: in **Chrome**, tap **⋮** and check **Desktop site**; in **Safari**, tap the page menu in the address bar (the **ᴀA** icon, or **⋯** on newer versions) and choose **Request Desktop Website**.",
-      "**What to expect:** forwarding says **Disable forwarding** is selected (Gmail) or forwarding is off, and every filter or rule is one you made yourself. Most people have none. If you find forwarding to an address you don’t know, write the address down, then follow the plan in this lesson."
+      "**What to expect:** forwarding says **Disable forwarding** is selected (Gmail) or forwarding is off, and every filter or rule is one you made yourself. You may have none. If you find forwarding to an address you don’t know, write the address down, then follow the plan in this lesson."
     ]},
     {h:"See who is signed in", body:[
       "Your account’s security page lists every device and browser that is signed in, usually with the place and time it was last used.",
@@ -1572,28 +1572,28 @@ ICA.addUnit({
     summary:"How to split a web address into its parts and find the real domain that tells you who runs the site.",
     levels:{
      starter:[
-      "A [[url|URL]] is a web address, like `https://login.northwindbank.com/account?tab=security`. It has parts, and only one of them tells you who runs the site: the **real domain**.",
+      "A [[url|URL]] is a web address, like `https://login.northwindbank.example/account?tab=security`. It has parts, and only one of them tells you who runs the site: the **real domain**.",
       {ol:[
-        "Find the **host name**: the bit between `https://` and the next single `/`. Here: `login.northwindbank.com`.",
-        "Read it from the **right**: the ending `.com`, then the name just before it, `northwindbank`. Together, `northwindbank.com` is the real [[domain]].",
+        "Find the **host name**: the bit between `https://` and the next single `/`. Here: `login.northwindbank.example`.",
+        "Read it from the **right**: the ending `.example`, then the name just before it, `northwindbank`. Together, `northwindbank.example` is the real [[domain]].",
         "Anything to the left (`login.`) is a [[subdomain]], chosen by the domain’s owner. Anything after the first `/` is just a page name."
       ]},
-      "So `northwindbank.com.account-check.net` belongs to `account-check.net`, not the bank. (All names here are made up.)",
+      "So `northwindbank.example.account-check.example` belongs to `account-check.example`, not the bank. (All names here are just for practice.)",
       "You don’t need to understand every part. Learning to spot the real domain is enough to catch most fake links, and it takes only a few seconds once you’ve practiced."
      ],
      builder:[
       {table:[
         ["Part","Example","Can a scammer choose it freely?"],
         ["Scheme","`https://`","Yes: any site can have HTTPS"],
-        ["Subdomain","`login.`, `secure.`, `northwindbank.com.`","Yes, on their own domain"],
-        ["Domain name and ending","`account-check.net`","Only one they’ve registered"],
+        ["Subdomain","`login.`, `secure.`, `northwindbank.example.`","Yes, on their own domain"],
+        ["Domain name and ending","`account-check.example`","Only one they’ve registered"],
         ["Path","`/northwindbank/login`","Yes"],
         ["Query","`?user=you`","Yes"]
       ]},
       "Watch for these tricks:",
       {list:[
         "**Two-part endings**: in `northwind.co.uk`, the ending is `.co.uk`, so the real domain is `northwind.co.uk`.",
-        "**Extra words**: `northwindbank-secure.com` is a different domain from `northwindbank.com`.",
+        "**Extra words**: `northwindbank-secure.example` is a different domain from `northwindbank.example`.",
         "**Look-alike characters**: `rn` for `m`, `0` for `o`, `l` for `i`.",
         "**Shorteners**: short links hide the destination entirely.",
         "**Link text vs target**: the visible words of a link can differ from where it goes. Hover or press and hold to see the real target."
@@ -1604,7 +1604,7 @@ ICA.addUnit({
      pro:[
       "Formally, a URL has a scheme, an authority (host and optional port, and historically optional user information), a path, an optional query after `?`, and an optional fragment after `#`. The fragment is never sent to the server. The host is read right to left in the Domain Name System: the top-level domain, then the registered name, then any number of subdomains.",
       "Knowing where the registered part begins requires the **Public Suffix List**, a community-maintained list of endings under which people can register names (`.com`, `.co.uk`, `.github.io` and thousands more). Browsers use it to decide what counts as the same site, and it’s why `.co.uk` behaves like a single ending.",
-      "Two more tricks: an `@` in the authority (`https://northwindbank.com@evil.example/`) makes everything before it user information, so the real host is after the `@`; many browsers warn about this form or hide it from the address bar. **Internationalized domain names** allow non-Latin letters; attackers can mix look-alike letters from other scripts (a homograph attack). Browsers defend by showing suspicious mixed-script names in their encoded **punycode** form, which begins with `xn--`.",
+      "Two more tricks: an `@` in the authority (`https://northwindbank.example@evil.example/`) makes everything before it user information, so the real host is after the `@`; many browsers warn about this form or hide it from the address bar. **Internationalized domain names** allow non-Latin letters; attackers can mix look-alike letters from other scripts (a homograph attack). Browsers defend by showing suspicious mixed-script names in their encoded **punycode** form, which begins with `xn--`.",
       {tip:"Passkeys and password managers check the domain for you, character by character. They’re far more reliable than eyes at catching look-alikes."},
       "Finally, remember that redirects can chain: a link on a legitimate domain may forward to another site, so it’s the address you finally land on that matters when you sign in."
      ]
@@ -2362,9 +2362,9 @@ ICA.addUnit({
      {t:"The websites delete them automatically", why:"Websites don’t know the phone was lost. He can remove old passkeys himself in each account."}
    ]},
    /* ---- Lesson 7 (t1u3-l4) · Reading web addresses ---- */
-   {id:"t1u3-q28", lesson:"t1u3-l4", level:2, q:"What is the real domain in `https://login.northwindbank.co.uk.verify-id.com/start`?", options:[
-     {t:"verify-id.com", ok:true, why:"Read the host name from the right: `.com`, then `verify-id`. Everything to the left is a subdomain."},
-     {t:"northwindbank.co.uk", why:"Here it is only part of the subdomain. Whoever owns `verify-id.com` chose those letters."},
+   {id:"t1u3-q28", lesson:"t1u3-l4", level:2, q:"What is the real domain in `https://login.northwindbank.example.verify-id.example/start`?", options:[
+     {t:"verify-id.example", ok:true, why:"Read the host name from the right: `.example`, then `verify-id`. Everything to the left is a subdomain."},
+     {t:"northwindbank.example", why:"Here it is only part of the subdomain. Whoever owns `verify-id.example` chose those letters."},
      {t:"login.northwindbank", why:"These are subdomains on the left; they prove nothing."},
      {t:"start", why:"`/start` is the path, after the first single slash. It is just a page name."}
    ]},
@@ -2374,10 +2374,10 @@ ICA.addUnit({
      {t:"The site has been checked and approved by your country’s government", why:"No such check is implied by the padlock."},
      {t:"The site can’t contain malware", why:"HTTPS protects the connection; it doesn’t vouch for the content."}
    ]},
-   {id:"t1u3-q55", lesson:"t1u3-l4", level:1, q:"In `https://shop.greenleaf.org/cart`, which part is the path?", options:[
+   {id:"t1u3-q55", lesson:"t1u3-l4", level:1, q:"In `https://shop.greenleaf.example/cart`, which part is the path?", options:[
      {t:"`/cart`", ok:true, why:"The path is everything after the first single slash. It is just a page name."},
      {t:"`shop.`", why:"That is a subdomain, part of the host name."},
-     {t:"`greenleaf.org`", why:"That is the domain, which tells you who runs the site."},
+     {t:"`greenleaf.example`", why:"That is the domain, which tells you who runs the site."},
      {t:"`https://`", why:"That is the scheme, which says how the browser connects."}
    ]},
    {id:"t1u3-q56", lesson:"t1u3-l4", level:2, q:"Why is the real domain of `www.northwind.co.uk` three parts long (`northwind.co.uk`) instead of two?", options:[
@@ -2386,11 +2386,11 @@ ICA.addUnit({
      {t:"It is a look-alike domain", why:"Nothing here imitates another name. It is a normal two-part ending."},
      {t:"The domain is only `co.uk`", why:"`co.uk` is the ending, used by many companies. The name before it is what identifies the owner."}
    ]},
-   {id:"t1u3-q57", lesson:"t1u3-l4", level:2, q:"In the Python Lab, what does `print(\"www.greenleaf.org\".split(\".\"))` show?", options:[
-     {t:"`['www', 'greenleaf', 'org']`", ok:true, why:"`.split(\".\")` cuts the text at every dot and shows the pieces as a list. From the right: `org`, then `greenleaf`."},
-     {t:"`['www.greenleaf.org']`", why:"That would be the result with nothing to cut. Here there are two dots, so there are three pieces."},
-     {t:"`['www', 'greenleaf.org']`", why:"`.split` cuts at every dot, including the second one."},
-     {t:"`greenleaf.org`", why:"`.split` doesn’t find the domain for you; it shows all the pieces. You read the domain from the right."}
+   {id:"t1u3-q57", lesson:"t1u3-l4", level:2, q:"In the Python Lab, what does `print(\"www.greenleaf.example\".split(\".\"))` show?", options:[
+     {t:"`['www', 'greenleaf', 'example']`", ok:true, why:"`.split(\".\")` cuts the text at every dot and shows the pieces as a list. From the right: `example`, then `greenleaf`."},
+     {t:"`['www.greenleaf.example']`", why:"That would be the result with nothing to cut. Here there are two dots, so there are three pieces."},
+     {t:"`['www', 'greenleaf.example']`", why:"`.split` cuts at every dot, including the second one."},
+     {t:"`greenleaf.example`", why:"`.split` doesn’t find the domain for you; it shows all the pieces. You read the domain from the right."}
    ]},
    {id:"t1u3-q58", lesson:"t1u3-l4", level:2, q:"A text that says it is from your bank contains a short link such as `https://sho.rt/3xYz`. What can you tell about where it goes?", options:[
      {t:"Nothing: you can’t see the destination, so open the bank’s app yourself", ok:true, why:"Short links hide the real address. Real organizations use them too, so the safe move is a route you already trust."},
@@ -2399,7 +2399,7 @@ ICA.addUnit({
      {t:"It is safe if it starts with `https://`", why:"HTTPS only means the connection is encrypted. Scam sites use it too."}
    ]},
    /* ---- Lesson 8 (t1u3-l9) · Spotting phishing and scams ---- */
-   {id:"t1u3-q30", lesson:"t1u3-l9", level:3, q:"Hana gets an email from “Northwind Bank” <service@northwind-bank-help.com> saying her account will be closed in 24 hours unless she verifies it. What is the clearest sign it is phishing?", options:[
+   {id:"t1u3-q30", lesson:"t1u3-l9", level:3, q:"Hana gets an email from “Northwind Bank” <service@northwind-bank-help.example> saying her account will be closed in 24 hours unless she verifies it. What is the clearest sign it is phishing?", options:[
      {t:"The sender’s domain isn’t the bank’s, and there is a deadline", ok:true, why:"The address after `@` shows a look-alike domain, and the 24-hour deadline is a classic pressure trick."},
      {t:"The display name says “Northwind Bank”", why:"Display names can say anything; that is why you check the address instead. On its own it isn’t a sign either way."},
      {t:"It was sent to her correct email address, which only her bank knows", why:"Scammers often have real addresses from breaches; this proves nothing."},

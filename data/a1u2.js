@@ -30,19 +30,19 @@ ICA.addUnit({
       {lead:"Before you learn anything new, record where you are today. At the end of the unit you will do the same task again and hear the difference."},
       "The task is short. You will hear a talk of about one minute, at a community meeting. Then you will tell someone, out loud, what it said. You have 60 seconds.",
       {list:["Play **Clip 1** once. Don’t pause it, and don’t read the transcript yet: it comes after the recording.","You may write a few words while you listen, if you like.","Open the Speaking Lab and record your summary. Speak as if you were telling a friend who missed the meeting.","Save the recording. Don’t try to make it perfect. A baseline is useful because it is honest."]},
-      {ex:"Clip 1 plays here. It is a talk by Dalia, who runs a repair café at a community center. Listen once, then record.", label:"Clip 1 (audio)", listen:"a1u2-l1-a1"},
+      {ex:"Clip 1 plays here. Imagine that Dalia runs a repair café at a community center and gives this short talk. Listen once, then record.", label:"Clip 1 (audio)", listen:"a1u2-l1-a1"},
       {lab:"speak", task:"a1u2-l1-s0", prompt:"Baseline. You just heard Dalia’s talk (Clip 1). A friend missed the meeting. Tell them what Dalia said, in 60 seconds or less.", seconds:60, rubric:["I said the main point near the start","I gave the change correctly (the new hours and when they start)","I said what help Dalia needs and why","My numbers were right","I used my own words, not a list of her sentences","I finished within 60 seconds"]},
       "Keep this recording. You will need it in Lesson 11."
     ]},
     {h:"Clip 1: the transcript", body:[
       "Now read the talk you heard. Check what you caught and what you missed. Don’t record again: the first take is your baseline.",
       {ex:"Dalia: Good evening, everyone. I’m Dalia, and I run the Saturday repair café at the Elm Street community center. Since we started last spring, our volunteers have fixed about four hundred things. Lamps, bikes, toasters, jeans, even a cello.\n\nTonight I want to tell you about one change, and ask for one kind of help. The change is our hours. From March, we’ll be open from ten in the morning until two, not one to five, because the center needs the hall in the afternoon.\n\nThe help we need is people who can fix phones and laptops. They’re now about half of what people bring in, and only two of our volunteers can repair them. You don’t need to be an expert. If you’ve ever replaced a phone screen or a laptop battery, we’d love to have you.\n\nOur goal is the same as always: fewer things thrown away, and more people who know how to fix them. If you’re interested, come and talk to me after the meeting. Thank you.", label:"Transcript of Clip 1"},
-      "Dalia tells you her plan in one sentence: “one change, and one kind of help”. A listener who catches that sentence has a frame for the rest. Many people remember the cello and forget the new hours. That is normal, and the lessons ahead will help."
+      "Dalia tells you her plan in one sentence: “one change, and one kind of help”. A listener who catches that sentence has a frame for the rest. It is easy to remember the cello and forget the new hours. That is normal, and the lessons ahead will help."
     ]},
     {h:"Hearing and listening are not the same", body:[
       "**Hearing** is what your ears and brain do with sound. It happens without effort. You hear the fridge, the traffic and the person at the next table, whether you want to or not.",
       "**Listening** is something you do on purpose. The International Listening Association defines it as “the process of receiving, constructing meaning from, and responding to spoken and/or nonverbal messages”. Notice the three verbs. You take the message in, you work out what it means, and you respond.",
-      {ex:"Kofi is cooking. His sister Ama says from the other room: “Can you pick up Grandma on Thursday? My car’s at the garage.”\nKofi: “Mm-hm.”\n\nOn Thursday, Grandma waits at the bus stop. Kofi says, “I heard you, but I didn’t really take it in.”", label:"Example: heard, but not listened"},
+      {ex:"Imagine Kofi is cooking. His sister Ama says from the other room: “Can you pick up Grandma on Thursday? My car’s at the garage.”\nKofi: “Mm-hm.”\n\nOn Thursday, Grandma waits at the bus stop. Kofi says, “I heard you, but I didn’t really take it in.”", label:"Example: heard, but not listened"},
       "Kofi heard every word. He did not build the meaning (“I need to drive on Thursday”), and his “Mm-hm” was a response to the sound, not to the message. Ama had no way of knowing that.",
       "Listening is the part of [[comm-feedback|feedback]] that the speaker cannot see. Unit 1 described communication as two people building meaning together ([[transactional-model]]). Listening is the listener’s half of that work."
     ]},
@@ -184,7 +184,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Four places a barrier can start", body:[
-      {lead:"Rana is on a video call about her team’s new schedule. The neighbor is drilling. She skipped lunch. Her manager’s first words were “We need to talk about Fridays”, and she is already worried. Ten minutes later, she can’t say what was decided."},
+      {lead:"Imagine Rana on a video call about her team’s new schedule. The neighbor is drilling. She skipped lunch. Her manager’s first words were “We need to talk about Fridays”, and she is already worried. Ten minutes later, she can’t say what was decided."},
       "Rana met several **barriers** at once. A [[listening-barrier]] is anything that blocks one of the steps of listening. Unit 1 called this [[comm-noise|noise]]. It helps to sort barriers by where they start, because each place needs a different fix.",
       {table:[["Where","Examples","A typical fix"],["Outside","Drilling, bad audio, a busy café, phone alerts","Change the place, the device or the settings"],["Body","Hunger, tiredness, pain, poor hearing","Plan the time; look after your body; use captions"],["Mind","Worry, strong feelings, assumptions, planning a reply","Notice the thought, then return to the speaker"],["Between people","Status, dislike, different language or culture","Separate the person from the message; ask"]]},
       "Rana had an outside barrier (drilling), a body barrier (hunger) and a mind barrier (worry). None of them was her manager’s fault, and none of them was a lack of English."
@@ -902,7 +902,7 @@ ICA.addUnit({
       {list:["**A missing comparison.** “Crime fell 10%.” Compared with when? Did it fall everywhere? A [[missing-comparison]] can make any number sound impressive.","**A missing source.** “Studies show…” Which studies? Who paid for them?","**The other side.** Every policy has costs. Did the speaker mention any?","**Vague words.** *Up to*, *as much as*, *many experts*, *some people say*, *results*. These [[weasel-words|weasel words]] sound precise but promise little."]},
       "Selection is a gap too. A speaker may pick only the facts that help them, which the Digital Foundations track calls [[cherry-picking]]. And remember Unit 1 of the Social Science Primers: two things moving together does not prove one causes the other ({{correlation-causation}}).",
       {h:"Your turn 1"},
-      "Read this short pitch. In your notes, write (a) the main claim, (b) each piece of evidence, and (c) two things that are missing.",
+      "Imagine you hear this short pitch. In your notes, write (a) the main claim, (b) each piece of evidence, and (c) two things that are missing.",
       {ex:"Speaker at a gym: “Our new program is the best way to get fit. My client Joanna lost eighteen pounds in a month! Many experts recommend interval training. And up to 70% of our members say they feel more energetic. Sign up today.”", label:"Your turn 1: the gym pitch"},
       "The answers are at the start of the next part."
     ]},
@@ -926,7 +926,7 @@ ICA.addUnit({
       "Here is a neutral local question. You will hear one speaker for and one against. Your task is to report both fairly, as a critical listener: claim, evidence, and what is missing on each side. You don’t give your own view.",
       {h:"Your turn 3"},
       "Clip 1 plays below. At a town meeting, two residents speak about a plan to charge for parking in the town center. Listen once. Then record a fair summary of about one minute.",
-      {ex:"Clip 1 plays here: two residents, Nomvula and Ignacio, speak at a town meeting. Listen once, then record your summary.", label:"Clip 1 (audio)", listen:"a1u2-l7-a1"},
+      {ex:"Clip 1 plays here. Imagine a town meeting where two residents, Nomvula and Ignacio, speak. Listen once, then record your summary.", label:"Clip 1 (audio)", listen:"a1u2-l7-a1"},
       {lab:"speak", task:"a1u2-l7-s1", prompt:"Summarize both speakers at the town meeting (Clip 1) fairly, in about one minute. For each one, give the claim, the evidence, and one thing that is missing. Don’t give your own view.", seconds:75, rubric:["I gave each speaker’s claim correctly","I named each speaker’s evidence and what kind it was","I named one thing missing for each side","I used the same fairness for both sides","I didn’t give my own opinion","I finished within about a minute"], model:"Two residents spoke, one for the charge and one against. Here is each side."},
       "A model answer is at the start of the next part."
     ]},
@@ -1051,7 +1051,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Chidi: Quick one, everyone. The fire drill’s been moved to tomorrow at eleven, not Friday. When the alarm goes, take the back stairs, not the front ones. They’re painting the front stairs this week.", label:"Transcript of Clip 1"},
-      "**Model answer to Your turn 1.** Most listeners catch these words: *fire drill, moved, tomorrow, eleven, not Friday, alarm, back stairs, not front, painting*. In one sentence: “The fire drill is tomorrow at 11, not Friday, and we use the back stairs because the front ones are being painted.”",
+      "**Model answer to Your turn 1.** You may have caught these words: *fire drill, moved, tomorrow, eleven, not Friday, alarm, back stairs, not front, painting*. In one sentence: “The fire drill is tomorrow at 11, not Friday, and we use the back stairs because the front ones are being painted.”",
       "You didn’t need *’s been*, *at*, *when the*, *they’re*. The stressed words were enough to rebuild the message. If you missed “eleven”, that is the one detail to check by asking."
     ]},
     {h:"Asking for repetition, well", body:[
@@ -1460,7 +1460,7 @@ ICA.addUnit({
     ]},
     {h:"Practice: plan, then speak", body:[
       {h:"Your turn 1"},
-      "Clip 1 plays below. Rosa, a librarian, speaks at a neighborhood meeting. Listen once and make a planning card with no more than **30 words**: the main point, three details and the ending. Then record your summary from the card.",
+      "Clip 1 plays below. Imagine Rosa, a librarian, speaking at a neighborhood meeting. Listen once and make a planning card with no more than **30 words**: the main point, three details and the ending. Then record your summary from the card.",
       {ex:"Clip 1 plays here: Rosa talks about a new library service. Listen once and make your planning card.", label:"Clip 1 (audio)", listen:"a1u2-l11-a1"},
       {lab:"speak", task:"a1u2-l11-s1", prompt:"Summarize Rosa’s talk about the library of things (Clip 1) in 60 seconds or less, from your planning card.", seconds:60, rubric:["I started with the main point","I gave two or three key details correctly","My numbers and dates were right","I said how the talk ended (her request)","I kept Rosa’s views as hers","I finished within 60 seconds"], model:"Rosa’s talk was about a new service at the library. It starts soon."},
       "A model card and summary are at the start of the next part."
@@ -1476,7 +1476,7 @@ ICA.addUnit({
       ]},
     {h:"Practice: compare two summaries", body:[
       {h:"Your turn 2"},
-      "Two learners summarized Rosa’s talk. Use the rubric. In your notes, say which summary is stronger, and give **two** specific reasons.",
+      "Here are two summaries of Rosa’s talk. Use the rubric. In your notes, say which summary is stronger, and give **two** specific reasons.",
       {ex:"Summary A: “So Rosa started by saying hello, and she said she’s from the library, the Northside branch, and then she said they’re starting something new, and it’s, um, like you can borrow drills and sewing machines and a pressure washer and tents and a telescope, and she said it’s a good idea because tools are expensive…”\n\nSummary B: “Rosa from the Northside library announced a ‘library of things’ starting in April. People can borrow tools and other objects for a week, free with a library card. They have about sixty items and want two hundred by the end of the year. She asked people to donate unused tools.”", label:"Your turn 2: two summaries"},
       "The answers are at the start of the next part."
     ]},
@@ -1485,7 +1485,7 @@ ICA.addUnit({
     ]},
     {h:"Your after-take", body:[
       "Now repeat the task from Lesson 1, under the same conditions. This is your **after-take**.",
-      {list:["Play Lesson 1’s Clip 1, Dalia’s talk about the repair café, **once**. It is below.","Use the method: purpose, frame, short notes, 15 seconds to plan.","Record your summary in 60 seconds or less.","Don’t listen to your baseline until you have recorded the new take."]},
+      {list:["Play Lesson 1’s Clip 1, Dalia’s practice talk about the repair café, **once**. It is below.","Use the method: purpose, frame, short notes, 15 seconds to plan.","Record your summary in 60 seconds or less.","Don’t listen to your baseline until you have recorded the new take."]},
       "You may remember some of Dalia’s talk from Lesson 1. That’s fine. Focus on what the method changes: the main point first, every number right, and a clear ending.",
       {h:"Your turn 3"},
       {ex:"Clip 1 from Lesson 1 plays here again: Dalia’s talk about the repair café. Listen once, plan for 15 seconds, then record.", label:"Lesson 1, Clip 1 (audio)", listen:"a1u2-l1-a1"},
@@ -1899,7 +1899,7 @@ ICA.addUnit({
      {t:"As exact laws that apply to every talk", why:"They came from 1950s tests and vary with the talk and listener."},
      {t:"As rough, historical figures that show how much listeners can lose", ok:true, why:"They are a useful warning, not precise constants."},
      {t:"As proof that listening can’t be improved", why:"Nichols’s point was the opposite: listening can be trained."},
-     {t:"As invented numbers with no study behind them", why:"They came from real tests, reported in the Harvard Business Review. They are just old and approximate."}]},
+     {t:"As made-up numbers with no study behind them", why:"They came from real tests, reported in the Harvard Business Review. They are just old and approximate."}]},
    {id:"a1u2-q05", lesson:"a1u2-l1", level:3, q:"Before a parent–teacher meeting, Kwabena decides: “I’ll listen to report this to my wife: the main point and two details.” Why does this help?", options:[
      {t:"It gives his attention a clear job.", ok:true, why:"A purpose tells spare thinking time what to look for, which reduces drifting."},
      {t:"It means he doesn’t need to listen to the rest.", why:"He still listens to everything; the purpose guides what he keeps."},

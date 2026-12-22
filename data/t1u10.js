@@ -167,7 +167,7 @@ ICA.addUnit({
        ]
       },
       {
-       "ex": "Priya chairs a community garden. She has 10 minutes at the residents’ meeting.\n\nAudience: about 40 neighbors, mixed ages, in a hall. Most have walked past the garden; few have worked in it.\nThey care about: their free time, fresh food, a tidy street.\nPurpose (persuasive): at least six people sign up to volunteer on Saturdays.\n\nNotice what is missing: the garden’s whole history, the full budget and the planting calendar. They interest Priya, but they don’t serve the purpose.",
+       "ex": "Imagine Priya, who chairs a community garden. She has 10 minutes at the residents’ meeting.\n\nAudience: about 40 neighbors, mixed ages, in a hall. Most have walked past the garden; few have worked in it.\nThey care about: their free time, fresh food, a tidy street.\nPurpose (persuasive): at least six people sign up to volunteer on Saturdays.\n\nNotice what is missing: the garden’s whole history, the full budget and the planting calendar. They interest Priya, but they don’t serve the purpose.",
        "label": "Example: an audience and purpose card"
       },
       {
@@ -208,7 +208,7 @@ ICA.addUnit({
       },
       "A test: could someone who heard your talk repeat the message to a friend in one breath? If you can’t write it in one sentence, the talk probably has two messages. Choose one, or plan two talks.",
       {
-       "warn": "A main message is a claim, so it must be true. The rows above are invented examples of the *shape* of a message. In a real talk, every finding or number in your message needs evidence you can show or name."
+       "warn": "A main message is a claim, so it must be true. The rows above only show the *shape* of a message. In a real talk, every finding or number in your message needs evidence you can show or name."
       },
       {
        "h": "Your turn 2"
@@ -535,7 +535,7 @@ ICA.addUnit({
        ]
       },
       {
-       "ex": "Priya’s talk is persuasive, so she uses a shorter form of the first order: the problem, then the solution, then the next step.\n\nOpening: “Last Saturday the garden gate was locked by 11.”\nPoint 1: Saturdays are at risk: only four regular volunteers.\nPoint 2: Six more people, two hours a month each, would cover it.\nPoint 3: No experience needed, and volunteers take food home.\nClose: “Six of us can keep it open. Sign up on the sheet by the door tonight.”",
+       "ex": "Imagine Priya’s talk about her community garden. It’s persuasive, so she uses a shorter form of the first order: the problem, then the solution, then the next step.\n\nOpening: “Last Saturday the garden gate was locked by 11.”\nPoint 1: Saturdays are at risk: only four regular volunteers.\nPoint 2: Six more people, two hours a month each, would cover it.\nPoint 3: No experience needed, and volunteers take food home.\nClose: “Six of us can keep it open. Sign up on the sheet by the door tonight.”",
        "label": "Example: a shape for a 10-minute talk"
       },
       {
@@ -1638,17 +1638,17 @@ ICA.addUnit({
       "A slide full of sentences sets up a competition. The audience reads ahead (people read faster than you speak), stops listening, and finishes before you do. You become a narrator reading aloud, facing the screen instead of the room.",
       "Research on learning from words and pictures points the same way. In experiments by Richard Mayer and colleagues, people generally learned better from spoken words plus relevant pictures. They learned less well when the spoken words were also printed on screen. Microsoft’s rehearsal tool, Speaker Coach, even warns presenters who read their slide text aloud.",
       {
-       "ex": "Before: a slide titled “Volunteering” with nine bullet points copied from the garden’s handbook, each a full sentence.\n\nAfter: the headline “Two hours a month keeps the garden open”, a photo of three volunteers at work, and nothing else. Priya says the details aloud; the nine bullet points move to a one-page handout people can take home.",
+       "ex": "Before: imagine a slide titled “Volunteering” with nine bullet points copied from the garden’s handbook, each a full sentence.\n\nAfter: the headline “Two hours a month keeps the garden open”, a photo of three volunteers at work, and nothing else. Priya says the details aloud; the nine bullet points move to a one-page handout people can take home.",
        "label": "Example: from document to slide"
       },
       "This doesn’t mean “no words”. Headlines, labels, key numbers and short lists help, especially for people who are deaf, hard of hearing or listening in a second language. Write a **headline sentence** that states the slide’s point, show the evidence, and keep the paragraphs for your notes or a handout.",
       {
        "h": "Your turn 3"
       },
-      "Here is a text-heavy slide from a library talk. Rewrite it in your notes app: one **headline sentence**, one **visual** (describe it in a few words), and the details you would move to the speaker notes.",
+      "Imagine this text-heavy slide in a library talk. Rewrite it in your notes app: one **headline sentence**, one **visual** (describe it in a few words), and the details you would move to the speaker notes.",
       {
        "ex": "Title: Opening hours\n• The library is currently open from 9:00 to 17:00 on weekdays.\n• Many people have told us that they cannot visit during the working day.\n• We surveyed 200 members in March.\n• 64% of them said they would visit on weekday evenings.\n• We are therefore proposing to open until 20:00 on Tuesdays and Thursdays.\n• This would need two extra staff hours each evening.",
-       "label": "Text-heavy slide",
+       "label": "Practice slide: too much text",
        "mono": true
       }
      ]
@@ -1932,14 +1932,14 @@ ICA.addUnit({
       "The **source** is the website that holds the picture and its license, such as Wikimedia Commons or Flickr. A search engine, such as Google Images, only helps you find pictures, so it is never the source. Click through from the search result to the picture’s own page, and name that site in your credit.",
       {
        "ex": "Photo: “Garden plot in spring” by K. Osei, Wikimedia Commons, CC BY 4.0",
-       "label": "Example: a one-line image credit",
+       "label": "Example: a one-line credit for a practice picture",
        "mono": true
       },
       "For your own photo, a short “Photo: your name” is enough. If you use an AI-generated image, say so in the credit, for example “Image made with an AI tool”. Never use one in place of real evidence, such as a “photo” of an event that didn’t happen ({{ai-generated-content}}).",
       {
        "h": "Your turn 1"
       },
-      "Write a one-line credit for this picture in your notes app. Then read on. You found it on Openverse. Its page says: title “Bus stop at dawn”, by Lucía Romero, from Flickr, license CC BY-SA 4.0."
+      "Write a one-line credit for this picture in your notes app. Then read on. Imagine you found it on Openverse and its page says: title “Bus stop at dawn”, by Lucía Romero, from Flickr, license CC BY-SA 4.0."
      ]
     },
     {
@@ -2158,7 +2158,7 @@ ICA.addUnit({
        "ms": [
         "For your own photo: **Insert → Pictures** and choose your device.",
         "Other sources under **Insert → Pictures** (such as stock images or online pictures) vary by version and subscription. For any image found online, open its source page and check the license before using it.",
-        "Add a small credit line under the picture, for example “Photo: “Garden plot in spring” by K. Osei, Wikimedia Commons, CC BY 4.0”."
+        "Add a small credit line under the picture, in this shape: “Photo: “Title” by Author, Wikimedia Commons, CC BY 4.0”."
        ],
        "libre": [
         "Find an openly licensed image (for example on Wikimedia Commons or Openverse) and note its title, author and license. Download it.",
@@ -2256,7 +2256,7 @@ ICA.addUnit({
       {
        "h": "Your turn 1"
       },
-      "A repair café counted its visitors each month. In May it moved to the market square. In your notes app, write: (a) the one point a slide chart should make; (b) the chart type; (c) the headline; (d) what you would highlight.",
+      "Imagine a repair café that counted its visitors each month. In May it moved to the market square. In your notes app, write: (a) the one point a slide chart should make; (b) the chart type; (c) the headline; (d) what you would highlight.",
       {
        "table": [
         [

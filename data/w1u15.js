@@ -65,7 +65,7 @@ ICA.addUnit({
       ]},
       {h:"Score an email", body:[
         {h:"Your turn 1"},
-        "Jonas wrote this email to the people who work in his building. Give it a level for **part 1 (reader and purpose)** and for **part 3 (sentences)**. For each level, write one piece of evidence: something you can point to in the text.",
+        "Imagine that Jonas wrote this email to the people who work in his building. Give it a level for **part 1 (reader and purpose)** and for **part 3 (sentences)**. For each level, write one piece of evidence: something you can point to in the text.",
         {ex:"Subject: Question\n\nHi all, I hope this finds you well. As you may know, there have been a number of discussions regarding the situation with the bicycles that are being left in the back corridor by staff members during the working day. After consideration of the fire safety implications, it has been decided that going forward the leaving of bicycles in that location can no longer be permitted. The new bicycle rack, which has been installed outside next to the side door, should be used by everyone from the end of the week. Thanks so much! Jonas", label:"Jonas’s email"},
         "Use paper or a notes app. The answers are at the start of the next part."
       ]},
@@ -102,8 +102,8 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
-        {ex:"Piece: my Unit 8 guide to the tool library.\nStart: reader and purpose 3 · structure 2 (the opening hours are in the middle of a paragraph about rules) · sentences 3 · words and tone 3 · form 1 (the borrowing steps are one long paragraph) · accuracy 3.\nWeakest part: form for the genre.\nChange: I turned the borrowing paragraph into five numbered steps, one action in each.\nRubric fix: form 3. Structure is now 3 as well, because the hours have their own line.", label:"A model: one learner’s notes"},
-        "One change lifted two parts. That happens often, because the parts overlap. Notice also what the learner didn’t do: start again. Small changes, each checked against the rubric, are how the pieces in this unit will improve.",
+        {ex:"Piece: my Unit 8 guide to the tool library.\nStart: reader and purpose 3 · structure 2 (the opening hours are in the middle of a paragraph about rules) · sentences 3 · words and tone 3 · form 1 (the borrowing steps are one long paragraph) · accuracy 3.\nWeakest part: form for the genre.\nChange: I turned the borrowing paragraph into five numbered steps, one action in each.\nRubric fix: form 3. Structure is now 3 as well, because the hours have their own line.", label:"A model: example notes"},
+        "One change lifted two parts. That happens often, because the parts overlap. Notice also what this writer didn’t do: start again. Small changes, each checked against the rubric, are how the pieces in this unit will improve.",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["Choosing a level from a general feeling","Write the evidence first, then choose the level"],["Checking all six parts in one reading","Read again for each one or two parts"],["Adding up the score and stopping","Read the profile: fix any 1 first"],["Treating the readability grade as the score","Use it as evidence for sentences only"],["Reviewing right after you finish","Take a break, or ask someone to score two parts"]]}
       ]},
@@ -207,6 +207,7 @@ ICA.addUnit({
         "Aim for six to ten pieces, or as many as you can find. Don’t choose yet. A model is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
+        "Imagine that Kwame listed his pieces like this:",
         {ex:"U1 place (final) · description · 3 · words: “nice” twice · yes\nU3 flat review (final) · review · 3 · form: no price · yes\nU7 double booking (final) · email · 3 · accuracy: two dates · yes\nU8 tool library guide (final) · guide · 3 · structure · yes\nU10 standing desk (final) · request · 2 · reader: ask is late · yes\nU12 small true moment (final) · essay · 2 · reflection is thin · after changes (my brother’s name)\nU13 last bus (final) · story · 3 · ending · yes\nU14 poem (final) · poem · 3 · line breaks · yes", label:"A model inventory (Kwame’s)", mono:true},
         "Kwame’s list already shows choices. His essay needs a privacy change before it can go in. His Unit 10 request has the most room to grow. His story and poem are both creative, so he will probably choose only one of them."
       ]},
@@ -240,6 +241,7 @@ ICA.addUnit({
         "Write plans for your other two pieces too, in your notes. A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
+        "Suppose Ayşe wants to volunteer at a café. Her plan might look like this:",
         {ex:"Reader: the owner of a small café where I want to volunteer.\nOutline: 1. who I am · 2. my experience at the market · 3. what I can do · 4. thanks.\nChanges, biggest first: 1. Start with what I am asking for: two mornings a week (reader and purpose). 2. Join paragraphs 1 and 2 (structure). 3. Replace “various tasks” with three real tasks (words).\nLeave alone: the friendly closing line.", label:"A model plan (Ayşe’s)", mono:true},
         "The outline shows the problem at once: the ask isn’t in any of the four lines. Ayşe’s first change fixes the biggest part, and her last change fixes the smallest.",
         {h:"Common mistakes"},
@@ -319,7 +321,7 @@ ICA.addUnit({
         "Unit 6 has more on each step: {{revision-strategies}} and {{proofreading-techniques}}."
       ]},
       {h:"A model: Arash’s request", body:[
-        "Arash chose his Unit 10 request for a standing desk. His plan was to move the ask to the start (reader and purpose), cut the story about his old office (structure), and check the price (accuracy). These are short extracts.",
+        "Imagine that Arash chose his Unit 10 request for a standing desk. His plan was to move the ask to the start (reader and purpose), cut the story about his old office (structure), and check the price (accuracy). These are short extracts.",
         {ex:"Dear Ms. Reyes,\n\nAt my old office we had standing desks, and I found that I felt much better in the afternoons. Since I joined this team, I have had some back pain, which my doctor says is common. I have looked at some options online. I was wondering if it might be possible to perhaps get one.", label:"Before (extract)"},
         {ex:"Dear Ms. Reyes,\n\nCould the team buy one standing desk converter for my desk? The model I found costs $189 and fits our current desks.\n\nI sit for most of the day, and standing for part of it helps my back. Two other people on the team have said they would like to try it too, so we could share it.", label:"After (extract)"},
         {list:["**Reader and purpose:** the ask is now the first sentence, with a price. Ms. Reyes knows at once what to decide.","**Structure:** the old office story is gone. It explained his feelings, not her decision.","**Words and tone:** “I was wondering if it might be possible to perhaps” became “Could the team.” It is still polite.","**Accuracy:** he checked the price on the store’s page and wrote it as a number.","**Privacy:** he left out his doctor. “Helps my back” is enough for this reader."]}
@@ -446,7 +448,7 @@ ICA.addUnit({
       ]},
       {h:"Show instead of explaining", body:[
         {h:"Your turn 1"},
-        "In your notes, revise the end of this short essay. Keep the scene. Cut or change the sentence that explains the feeling, and add one exact action or detail if it helps.",
+        "Imagine that Marisol has written this short essay. In your notes, revise the end. Keep the scene. Cut or change the sentence that explains the feeling, and add one exact action or detail if it helps.",
         {ex:"My father stood at the gate until my train pulled out. In his hand was my ticket stub; he had forgotten to give it back. I realized then that he was very sad that I was leaving and that he would miss me a lot.", label:"The end of Marisol’s essay"},
         "A model is at the start of the next part."
       ]},
@@ -471,7 +473,7 @@ ICA.addUnit({
         "A piece can always change. It is ready for your portfolio when:",
         {list:["no part of the rubric is at 1, and most parts are at 3;","your named reader could use it or understand it without asking you anything;","new changes make it different, not better."]},
         "The last sign is the hardest to see. If you keep swapping one good word for another good word, stop. Save the version, mark it ★ best in the lab, and move on.",
-        {warn:"**Don’t revise away your English.** Some learners replace clear sentences with longer, rarer words to sound “more native.” That usually makes the writing harder to read. Every kind of English is welcome here, as long as the reader understands it."}
+        {warn:"**Don’t revise away your English.** It can be tempting to replace clear sentences with longer, rarer words to sound “more native.” That usually makes the writing harder to read. Every kind of English is welcome here, as long as the reader understands it."}
       ]},
       {h:"Revise your free choice", body:[
         {h:"Your turn 3"},
@@ -549,7 +551,7 @@ ICA.addUnit({
       {h:"Before you post", body:[
         "Lesson 2 checked your pieces for private details. Public sharing needs a second check, because public text is easy to copy and hard to take back. People take screenshots, and some sites keep copies of pages. Deleting your post may not delete those copies.",
         {list:["**Your own details:** a [[pen-name|pen name]] (a name you write under) or a first name only is fine. Leave out where you live, work and spend your days.","**Other people:** ask before you publish anything that would let readers recognize them, especially health, family or money.","**Work:** never post anything that came from your job and isn’t public.","**Comments:** decide before you post whether you want comments on, off or checked first."]},
-        {ex:"Before: “My manager at Pellow Dental on Mill Street, Mr. Okafor, made me cry on Tuesday.”\n\nAfter: “A manager I once had made me cry on a Tuesday.”", label:"Before and after: the same moment, shared safely"},
+        {ex:"Before: “My manager at [name of the clinic] on [name of the street], Mr. [full name], made me cry on Tuesday.”\n\nAfter: “A manager I once had made me cry on a Tuesday.”", label:"Before and after: the same moment, shared safely (the brackets stand for real names)"},
         "The after version keeps the moment and the feeling. It drops the details that would let readers find a real person."
       ]},
       {h:"Your rights as a writer", body:[
@@ -583,7 +585,8 @@ ICA.addUnit({
       ]},
       {h:"Check a submission", body:[
         {h:"Your turn 2"},
-        {ex:"The Lantern Quarterly (an invented magazine)\n· Short stories up to 2,000 words.\n· We read in March and September only.\n· Send a .docx file. Don’t put your name on the story itself.\n· We don’t take work that has appeared online, including on personal blogs.\n· Simultaneous submissions are welcome. Tell us at once if your story is accepted elsewhere.\n· We don’t accept work written by AI tools.", label:"The guidelines"},
+        "Imagine a magazine called *The Lantern Quarterly*, with these guidelines:",
+        {ex:"The Lantern Quarterly\n· Short stories up to 2,000 words.\n· We read in March and September only.\n· Send a .docx file. Don’t put your name on the story itself.\n· We don’t take work that has appeared online, including on personal blogs.\n· Simultaneous submissions are welcome. Tell us at once if your story is accepted elsewhere.\n· We don’t accept work written by AI tools.", label:"The guidelines"},
         "Laila wants to send a 1,800-word story in June, as a PDF with her name at the top. She posted an early version on her blog last year, and she asked an AI tool to write the ending. In your notes, list every problem and what she could do.",
         "Answers are at the start of the next part."
       ]},
@@ -604,6 +607,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
+        "Suppose the writer is called Tomasz. His note might look like this:",
         {ex:"“Last Stop, 11:52” is a very short story about a bus driver and a girl who runs to catch the last bus. I wrote it for readers who take night buses too.\n© 2026 Tomasz W. All rights reserved.\nI wrote and revised the story myself. I used the Writing Lab’s text checks and a spell checker.", label:"A model author’s note"},
         "Each line has one job: what the piece is, the rights, and the tools. The writer uses a first name and an initial only.",
         {h:"Common mistakes"},
@@ -690,6 +694,7 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
+        "Imagine that Tomasz sends his story “Last Stop, 11:52” to a writing group with this note:",
         {ex:"This is a very short story (500 words) for readers who like quiet endings. It is nearly finished: I have revised it twice.\n\nMy questions:\n1. Is it clear why the driver waits for the girl?\n2. Where, if anywhere, did you get bored?\n3. Does the last line feel earned, or too sudden?\n\nPlease don’t mark typos yet. I will proofread last.", label:"A model feedback request (Tomasz’s)"},
         "Each question points at one place in the story, so readers know what to look for. “What do you think?” would get general answers; these questions get useful ones."
       ]},
@@ -814,10 +819,11 @@ ICA.addUnit({
         "Don’t judge by length: more words can mean better details or just padding. And don’t write the task again to get a better result. The timer makes this version show what you now do naturally."
       ]},
       {h:"A model: Priyanka’s two pieces", body:[
+        "Imagine that Priyanka did the same comparison. Here are parts of her two pieces, and her scores:",
         {ex:"The station is very big and busy. There are many people and many trains. It is noisy and sometimes dirty but I like it. There are stores and cafés. In the morning it is very crowded. It is an important place in my city and I go there every day.", label:"Unit 1 (extract)"},
         {ex:"At 7:40 the station floor shakes as the express pulls in. Doors open, and three hundred people walk the same way at once, like water through a gate. Near platform 4, a woman sells sweet tea from a steel urn; her line is longer than the ticket line. If you are new, stand by the clock until the crowd thins. Then follow the yellow signs: everyone else is following the people in front.", label:"Unit 15 (extract)"},
         {table:[["Part","Unit 1 → Unit 15"],["Reader and purpose","2 → 3: now written for a newcomer, with advice"],["Structure and flow","2 → 3: one order, a morning arrival"],["Sentences","2 → 3: varied lengths; each names who does what"],["Words and tone","1 → 3: “big,” “busy,” “many” became exact details"],["Form for the genre","2 → 3: shows the place instead of telling"],["Accuracy and finish","3 → 2: “platform 4” here, “Platform Four” in another part"]]},
-        "Her blind comparison: her friend chose the new piece “because I could smell the tea.” Priyanka also noticed that accuracy went down a level. She was writing fast, and she says so. An honest comparison is more convincing than a perfect one."
+        "In her blind comparison, a friend chose the new piece “because I could smell the tea.” Priyanka also noticed that accuracy went down a level. She was writing fast, and she says so. An honest comparison is more convincing than a perfect one."
       ]},
       {h:"Your portfolio note, again", body:[
         "In lesson 1 you wrote a short note to open your portfolio. You now have three revised pieces, and a clearer idea of what you do well. A **[[portfolio-introduction|portfolio introduction]]** tells a reader what is in the portfolio, who wrote it and what to look for.",
@@ -826,8 +832,9 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
+        "Suppose Tomasz has finished his portfolio. His new note might say:",
         {ex:"I write practical things for my neighborhood and very short stories for fun.\n\nThis portfolio has three pieces: a request to my building manager for a bike rack, a 500-word story about the last bus of the night, and a short essay about learning to swim at 40.\n\nI am best at getting to the point: in all three pieces the main idea is in the first two sentences. Next, I want to write longer stories without losing that speed.\n\nTomasz", label:"A model portfolio introduction"},
-        "Compare it with a typical starting note: “I like writing and I want to improve my English writing skills.” The new note names the pieces, gives evidence for a strength, and sets a specific next step. Look at your two notes the same way."
+        "Compare it with a vague starting note: “I like writing and I want to improve my English writing skills.” The new note names the pieces, gives evidence for a strength, and sets a specific next step. Look at your two notes the same way."
       ]},
       {h:"Keeping the habit", body:[
         {lead:"The track ends here. Your writing doesn’t have to."},
@@ -840,7 +847,7 @@ ICA.addUnit({
         "A short plan is easier to keep than a plan for a year. Here is one example; change it to fit your life.",
         {table:[["Week","What you do"],["1","Three 15-minute sessions. Use the lab’s Freewrite prompts, and log each one."],["2","Choose one freewrite and turn it into a short piece."],["3","Revise it with the rubric. Share it with one reader or your group."],["4","Look at your log. Keep what worked, change what didn’t, and plan the next four weeks."]]},
         "Also plan for bad weeks. Decide on a **minimum**: five minutes, or three sentences. On a bad day, the minimum still counts.",
-        {tip:"If you miss a week, don’t try to make up the time. Restart with the minimum. Many people stop because they feel behind, not because they don’t want to write."}
+        {tip:"If you miss a week, don’t try to make up the time. Restart with the minimum. It’s easy to stop because you feel behind, even when you still want to write."}
       ]},
       {h:"Your writing plan", body:[
         {h:"Your turn 3"},

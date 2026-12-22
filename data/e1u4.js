@@ -404,7 +404,7 @@ ICA.addUnit({
         "**percent or percentage points?** If a rate goes from 20% to 30%, it has risen by **10 percentage points**, which is a **50% increase** (10 is half of 20). Say which one you mean.",
         "**“the data show” or “the data shows”?** Both are used in academic English today. Many fields and style guides prefer the plural; choose one and stay consistent."
       ]},
-      {listen:"e1u4-l3-a1", ex:"Yến, a master’s student in information engineering, presents her data:\n“This graph shows the share of students who cycle to campus, from 2019 to 2024. It rose steadily, from 12% to 18%, and then leveled off. That’s an increase of six percentage points.”", label:"Example (invented data)"}
+      {listen:"e1u4-l3-a1", ex:"Yến, a master’s student in information engineering, presents her data:\n“This graph shows the share of students who cycle to campus, from 2019 to 2024. It rose steadily, from 12% to 18%, and then leveled off. That’s an increase of six percentage points.”", label:"Example (practice data)"}
     ]},
     {h:"Notes, rehearsal and your voice", body:[
       {list:[
@@ -821,7 +821,7 @@ ICA.addUnit({
   ],
   checkpoint:["e1u4-q02","e1u4-q05","e1u4-q11","e1u4-q14","e1u4-q19","e1u4-q23","e1u4-q26","e1u4-q30","e1u4-q33","e1u4-q37","e1u4-q41","e1u4-q44"],
   cpBank:[
-   {id:"e1u4-cp01", lesson:"e1u4-l1", level:1, q:"A lecturer says: “Take the case of Lagos, where the population doubled in twenty years.” What is this signpost telling you?", options:[
+   {id:"e1u4-cp01", lesson:"e1u4-l1", level:1, q:"Suppose a lecturer says: “Take the case of Lagos, where the population doubled in twenty years.” What is this signpost telling you?", options:[
      {t:"A definition is coming: write it down word for word, in full", why:"Definitions are signaled by “By X, I mean…” or “X refers to…”. “Take the case of…” introduces something else."},
      {t:"An example is coming: note it briefly beside its point", ok:true, why:"“Take the case of…” signals an example, like “For example…”. Note it in a few words beside the point it supports."},
      {t:"An aside is coming: you can skip it completely", why:"Asides are signaled by “By the way…” or “Incidentally…”. An example supports the main line, so it is worth a short note."},

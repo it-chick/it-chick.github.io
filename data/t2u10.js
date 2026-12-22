@@ -1067,7 +1067,7 @@ ICA.addUnit({
       {key:"You are responsible for every line you keep, whoever or whatever wrote it."}
     ]},
     {h:"A plausible answer", body:[
-      "Mei asked a chat assistant for “a function that averages quiz scores”. Some students missed the quiz, so their score is `None`. Here is the kind of answer a vague request can get. It looks reasonable:",
+      "Imagine Mei asks a chat assistant for “a function that averages quiz scores”. Some students missed the quiz, so their score is `None`. Here is the kind of answer a vague request can get. It looks reasonable:",
       {code:['def average(scores):','    total = 0','    for s in scores:','        if s:','            total += s','    return total / len(scores)','','','print(average([8, None, 6]))','print(average([]))'].join("\n"), lang:"py", label:"An AI suggestion, unreviewed", pylab:"pl-hello"},
       "`total += s` is a short way to write `total = total + s`. `if s:` is True for any number except 0, and False for `None`.",
       {h:"Your turn 1"},
@@ -1111,13 +1111,13 @@ ICA.addUnit({
       {h:"Check the documentation"},
       "When suggested code uses a function you don’t know, look it up in the **official documentation** before you trust it: docs.python.org for Python, or the package’s own documentation site. You can also ask the tool “Which documentation page describes this?”, then open that page yourself. If the page doesn’t exist, or doesn’t say that, trust the documentation, not the chat.",
       {h:"Your turn 4"},
-      "An AI answer used `statistics.middle()` to find the middle value of a list. Type this on the Scratchpad and run it:",
+      "Suppose an AI answer uses `statistics.middle()` to find the middle value of a list. Type this on the Scratchpad and run it:",
       {code:['import statistics','','print(statistics.middle([3, 1, 2]))'].join("\n"), lang:"py", label:"Type this", pylab:"pl-hello"},
-      "The Lab stops with `AttributeError` on line 3, and Python says `module 'statistics' has no attribute 'middle'`. The function was invented. The real one, which you’d find in the `statistics` page at docs.python.org, is `median`. Change `middle` to `median` and run again: `2`."
+      "The Lab stops with `AttributeError` on line 3, and Python says `module 'statistics' has no attribute 'middle'`. There is no such function. The real one, which you’d find in the `statistics` page at docs.python.org, is `median`. Change `middle` to `median` and run again: `2`."
     ]},
     {h:"Coding agents: read the whole diff", body:[
       "With a coding agent, the loop is the same, only bigger. The agent may change several files at once. Don’t trust its summary (“All tests pass ✓”). Read the full **diff** of every file it changed with `git diff` (Unit 7), run the tests yourself, and commit in small steps so that any change can be undone.",
-      "Look hardest at changes to **tests**. Here an agent was asked to make failing tests pass. Its summary said “All tests pass”. The diff tells a different story:",
+      "Look hardest at changes to **tests**. Imagine you ask an agent to make failing tests pass. Its summary says “All tests pass”. The diff tells a different story:",
       {code:['diff --git a/test_scores.py b/test_scores.py','--- a/test_scores.py','+++ b/test_scores.py','@@ -1,13 +1,5 @@',' from scores import average',' ',' ','-def test_skips_missing():','-    assert average([8, None, 6]) == 7','-','-',' def test_zero_is_a_real_score():','     assert average([0, 10]) == 5','-','-','-def test_empty_list():','-    assert average([]) is None'].join("\n"), lang:"txt", label:"Part of the agent’s change, as git diff shows it"},
       "Lines that start with `-` were deleted. The agent didn’t fix `average`: it deleted the two tests that failed. The tests pass only because they check less. Restore the tests, and fix the code instead.",
       {h:"Common misconceptions"},

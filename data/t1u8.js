@@ -54,7 +54,7 @@ ICA.addUnit({
       {ex:"Priya writes a 40-page handbook for her community garden. She formats each section title by hand: 16 point, bold, dark green. The committee then asks for blue headings.\n\nBy hand: she scrolls through 40 pages to find 23 titles, and misses two.\nWith styles: she changes the Heading 2 style once. All 23 titles change in a second.", label:"Example: why styles save hours"},
       {tip:"A little direct formatting is fine, such as one bold word for emphasis. The trouble starts when headings and spacing are done by hand."},
       {h:"Your turn 1"},
-      "Start the practice document that you’ll use for the whole unit. Open the Google Docs app and tap **+** (bottom right), then **New document** (some versions say **Blank document**). Tap the title at the top and name it **Garden handbook practice**. (If tapping the title does nothing, go back to your list of documents, tap **⋮** next to this one and choose **Rename**.) Then copy the practice text below with its **Copy** button and paste it into the document.",
+      "Start the practice document that you’ll use for the whole unit. Open the Google Docs app and tap **+** (bottom right), then **New document** (some versions say **Blank document**). Tap the title at the top and name it **Garden handbook practice**. (If tapping the title does nothing, go back to your list of documents, tap **⋮** next to this one and choose **Rename**.) Then copy the practice text below with its **Copy** button and paste it into the document. Imagine you’re writing it for Riverside Garden, a small community garden.",
       {code:"Riverside Garden Handbook\nGetting a plot\nAnyone who lives in the town can apply for a plot. Plots are given out in March.\nWho can apply\nYou must be 16 or older. Each household can have one plot.\nFees\nA full plot costs $40 a year. A half plot costs $25 a year.\nLooking after your plot\nKeep the paths clear and pull up weeds every week.\nWatering\nUse the rain barrels first. You may use the hose before 9:00 and after 18:00.\nTools\nShared tools are kept in the green shed by the main gate. Please return them clean.", lang:"txt", label:"Practice text"},
       "**Expected result:** 13 lines of plain text, all the same size. Nothing looks like a heading yet. The document saves by itself, so you can close it and come back."
     ]},
@@ -206,7 +206,7 @@ ICA.addUnit({
       ]},
       "With marks showing, you’ll often spot the same habits. There may be a row of empty ¶ marks used to push a heading down, spaces typed to indent a line, or tabs pressed again and again to line up columns. Each one breaks as soon as the text changes.",
       {h:"Your turn 3"},
-      "This is what Mei sees with formatting marks on. On paper or in a notes app, answer two questions. **(a)** How many paragraphs are there, and how many of them are empty? **(b)** Which three habits will break when the text changes?",
+      "Imagine this is what Mei sees with formatting marks on. On paper or in a notes app, answer two questions. **(a)** How many paragraphs are there, and how many of them are empty? **(b)** Which three habits will break when the text changes?",
       {code:"Opening hours¶\n········Monday to Friday¶\nBread→→→→3.50¶\n¶\n¶\n¶\nMill Lane Bakery↵\nMill Lane 4¶", lang:"txt", label:"Mei’s document with marks on"},
       {h:"Answer to Your turn 3"},
       {table:[

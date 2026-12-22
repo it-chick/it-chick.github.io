@@ -45,7 +45,7 @@ ICA.addUnit({
       "Before you learn anything new, make one design. In lesson 12 you will do the same task again, and the lab will let you compare the two versions. Don’t study first. Do what feels right today.",
       {lab:"design", tool:"poster", task:"d1u5-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: a type-only poster",
        prompt:"Make an A4 poster for a storytelling evening using only text: no pictures, shapes or symbols. Choose typefaces, weights, sizes and colors that suit the event, and make the day, time and place easy to find. Work quickly and don’t polish. Then save.",
-       text:"**Starting task: a type-only poster.**\n\nThe Eastside Library holds an evening of folk tales from around the world, told aloud by local storytellers. Make an A4 poster for the library entrance and nearby cafés.\n\n**Title:** “Stories After Dark”\n**Line 2:** “Folk tales from around the world, told aloud”\n**When:** “Friday, November 6 · 7–9 p.m.”\n**Where:** “Eastside Library, upstairs reading room”\n**Extra:** “Ages 10 and up · Free entry · Hot chocolate”\n\n**The rule:** use **only text**. Add it with **＋ Heading** and **＋ Text**. You may change the typeface, weight, size, color, capitals and the page background, but add no pictures, shapes or symbols. The type must do all the work.\n\nThere is no wrong answer. In lesson 12 you will make this poster again and compare.",
+       text:"**Starting task: a type-only poster.**\n\nImagine that the Eastside Library holds an evening of folk tales from around the world, told aloud by local storytellers. Make an A4 poster for the library entrance and nearby cafés.\n\n**Title:** “Stories After Dark”\n**Line 2:** “Folk tales from around the world, told aloud”\n**When:** “Friday, November 6 · 7–9 p.m.”\n**Where:** “Eastside Library, upstairs reading room”\n**Extra:** “Ages 10 and up · Free entry · Hot chocolate”\n\n**The rule:** use **only text**. Add it with **＋ Heading** and **＋ Text**. You may change the typeface, weight, size, color, capitals and the page background, but add no pictures, shapes or symbols. The type must do all the work.\n\nThere is no wrong answer. In lesson 12 you will make this poster again and compare.",
        rubric:["Every fact from the brief is on my poster","I used only text, with no pictures, shapes or symbols","The title can be read from across a room","The typefaces suit a storytelling evening","The day, time and place are easy to find together","I saved my poster in the lab"]},
       "Tap a text block, then use **Typeface**, **Weight** and **Size** beside the page (on a phone, below it). If you get stuck, tap **?** for help. When you finish, check only the rubric points that are really true."
     ]},
@@ -81,10 +81,10 @@ ICA.addUnit({
        prompt:"In the Type tester, compare the weights of three typefaces: Inter, Jost and Bebas Neue. Move the Weight slider from its lowest to its highest number for each one, and note what changes and what stays the same.",
        text:"**One family, many weights.**\n\n**Steps:**\nFirst, choose **Inter** in the row of typefaces. Set the size to about 28 px so you can see the letters well.\nThen move the **Weight** slider slowly from the lowest number to the highest. Watch the letters. Note the lowest and highest numbers.\nNext, do the same with **Jost**. Do the letter shapes change, or only their thickness?\nAfter that, choose **Bebas Neue**. What does the Weight slider say? Why?\nFinally, type your own name in **Your own text** and look at it in Inter at 400 and at 800.\n\nWrite three short notes: the weight range of each typeface, one thing that changed as the weight went up, and one thing that stayed the same.",
        rubric:["I tried the full weight range of Inter and of Jost","I noted the lowest and highest weight of each typeface","I noticed that Bebas Neue has only one weight","I wrote one thing that changed and one thing that stayed the same","I looked at my own name in two weights"]},
-      "What many people notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What many people notice in Your turn 1.**",
+      "**What you might notice in Your turn 1.**",
       {list:[
         "**Inter** goes from 300 to 900 in the lab, and **Jost** from 300 to 900 too. Both are variable fonts, so the slider moves smoothly.",
         "As the weight goes up, the strokes get thicker, the holes inside letters (like the inside of *o*) get smaller, and the words take more space. Heavy weights can make small letters crowded.",
@@ -113,7 +113,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u5-l1-s2", start:"card-business", textLabel:"Your brief", t:"Your turn 3: one family, a clear card",
        prompt:"Improve the business card using only the Inter family. Use weight, size and capitals to make the name read first, the job second and the contact details last. Don’t change the typeface or add pictures.",
-       text:"**One family, a clear card.**\n\nRosa repairs and restores bicycles. Her card uses one typeface, Inter. Her name is already bold, but the job line and the contact lines are almost the same size and weight, so nothing tells you what to read second.\n\n**Your task:** keep **Inter** for every line. Use only **weight**, **size**, **CAPITALS** and **Tracking** (the space between letters) to make:\n1. her name read first, even more clearly than now (bigger or heavier),\n2. “Bicycle repair and restoration” read second, clearly different from the contacts,\n3. the address and contacts read last, but still clearly.\n\n**Tips:** try the name in a heavy weight (700–800). Try the job line in capitals with a little tracking. Keep the contact lines regular (400) and at least 8 points.\n\n**Don’t** change the typeface, add pictures or move to a second family.",
+       text:"**One family, a clear card.**\n\nOur practice client, Rosa, repairs and restores bicycles. Her card uses one typeface, Inter. Her name is already bold, but the job line and the contact lines are almost the same size and weight, so nothing tells you what to read second.\n\n**Your task:** keep **Inter** for every line. Use only **weight**, **size**, **CAPITALS** and **Tracking** (the space between letters) to make:\n1. her name read first, even more clearly than now (bigger or heavier),\n2. “Bicycle repair and restoration” read second, clearly different from the contacts,\n3. the address and contacts read last, but still clearly.\n\n**Tips:** try the name in a heavy weight (700–800). Try the job line in capitals with a little tracking. Keep the contact lines regular (400) and at least 8 points.\n\n**Don’t** change the typeface, add pictures or move to a second family.",
        rubric:["Every line still uses Inter","The name is the first thing I notice","The job line reads second, through a different weight, size or capitals","The contact details are quiet but still easy to read","I used no more than three weights"]},
       "When you finish, use **Squint test** to check the order. A model is at the start of the next part."
     ]},
@@ -476,7 +476,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"1. Old-style serif: the text inside a paperback novel. Angled stress in the o, small x-height.\n2. Modern serif: a fashion magazine title. Very thick and hair-thin strokes.\n3. Slab serif: a hardware store sign. Block serifs as thick as the letters.\n4. Sans serif (grotesque): a bus stop schedule. Plain, even letters.\n5. Script: a bakery’s name on a paper bag. Joined letters like brush writing.\n6. Display: a cinema poster headline. Tall, narrow capitals.\n7. Monospace: a store receipt. The prices line up in columns.\nNot sure: a phone app’s buttons. No serifs, but I couldn’t tell grotesque from humanist.\nMost common: sans serif, on signs, screens and packaging.", label:"Model answer to Your turn 2"},
-      "Most people find that **sans serifs are everywhere** on signs, screens and packaging, while **serifs** appear most in books and newspapers. Receipts are a good place to find monospace, because they were printed by machines that gave every character the same width."
+      "You will probably find that **sans serifs are everywhere** on signs, screens and packaging, while **serifs** appear most in books and newspapers. Receipts are a good place to find monospace, because they were printed by machines that gave every character the same width."
     ]},
     {h:"One word, four groups", body:[
       {h:"Your turn 3"},
@@ -988,14 +988,14 @@ ICA.addUnit({
        prompt:"In the Pairing bench, try at least five pairs, including one that shows a warning. Then choose the best pair for the article about the little library, and write why, using the words concord, contrast or conflict.",
        text:"**Find a pair for an article.**\n\nThe article on the bench is about a little library box on a neighborhood street. The tone should be warm and friendly, and the text easy to read.\n\n**Steps:**\nFirst, open **Pairing bench**. Tap **🎲 Try a good pair** three times and read the article each time.\nThen choose your own pairs in **Heading typeface** and **Body typeface**. Try **Inter** for headings with **Open Sans** for the body. What does the tip say?\nNext, try **Pacifico** as the **body** typeface. Read the tip.\nAfter that, choose the pair you think suits the article best.\nFinally, write two sentences: your pair, and why it works (concord or contrast, shared mood, clear roles).",
        rubric:["I tried at least five pairs","I saw the warning for two similar sans serifs","I saw what happens with a script as body text","I chose one pair for the article","I explained my choice with concord, contrast or conflict"]},
-      "What many people find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What many people find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "**Inter with Open Sans** gets a warning: two different sans serifs can look like a mistake. That is **conflict**.",
         "**Pacifico as body text** gets a warning too: a script is hard to read in paragraphs.",
-        "For a warm, friendly article, many people choose **Zilla Slab with Inter** (sturdy and friendly), or **EB Garamond for both** (concord, bookish and warm). **Inter with EB Garamond** gives quiet contrast."
+        "For a warm, friendly article, you might choose **Zilla Slab with Inter** (sturdy and friendly), or **EB Garamond for both** (concord, bookish and warm). **Inter with EB Garamond** gives quiet contrast."
       ]},
       "The bench’s tips follow simple rules, so treat them as a second opinion. **Pacifico** heading with **Bebas Neue** body gets only the “hard to read in paragraphs” tip, but two loud faces also fight each other. And the bench counts Zilla Slab simply as a serif, so **Zilla Slab with Baskervville** gets the “two different serifs” warning, even though a slab and a transitional serif are clearly different groups (lesson 3). When the tip and your eyes disagree, use what this lesson teaches.",
       {ex:"My pair: Zilla Slab for headings, Inter for the body.\nWhy: this is contrast. A slab and a sans are clearly different, but both are sturdy and plain, so they share a mood. The slab heading feels friendly and local; the sans body stays out of the way.", label:"Model answer to Your turn 1"}
@@ -1187,7 +1187,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"1. Atkinson Hyperlegible: I, l and 1 all look different, 0 has a slash, and rn and m stay apart.\n2. Open Sans: its apertures are open, but I and l are both plain bars.\n3. Inter: it is very clear at a distance, but I and l look alike.\n4. Comic Relief: I and l are distinct and the x-height is large, but the uneven strokes look a little blotchy when small.\n5. Jost: the x-height is smaller, the round, geometric c, e and o look alike when small, and I and l look alike.\nTrouble in Jost: “cl” can look like “d”. The small x-height and very round shapes make the letters run together.", label:"Model answer to Your turn 1"},
-      "Your order may differ in the middle, and that is fine: Open Sans, Inter and Comic Relief are close. Most people put **Atkinson Hyperlegible** first. It was designed for exactly this test. Notice that “most legible” is not the same as “best for every job”: you might still choose Jost for a short headline, where its look matters and the tricky characters don’t appear."
+      "Your order may differ in the middle, and that is fine: Open Sans, Inter and Comic Relief are close. You may well put **Atkinson Hyperlegible** first. It was designed for exactly this test. Notice that “most legible” is not the same as “best for every job”: you might still choose Jost for a short headline, where its look matters and the tricky characters don’t appear."
     ]},
     {h:"Myth check", body:[
       {h:"Your turn 2"},
@@ -1227,7 +1227,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Atkinson Hyperlegible: 4.0 m (read from the far end of the room).\nBebas Neue: 3.4 m.\nBodoni Moda: 2.6 m.\nPacifico: 2.1 m.\nWhy: Atkinson has a large x-height and distinct 1 and l. Bebas Neue is bold and tall, but its narrow capitals run together at a distance. Bodoni’s hair-thin lines disappear first. Pacifico’s joined script letters blur into one shape.", label:"Model answer to Your turn 3"},
+      {ex:"Imagine these results from one test:\nAtkinson Hyperlegible: 4.0 m (read from the far end of the room).\nBebas Neue: 3.4 m.\nBodoni Moda: 2.6 m.\nPacifico: 2.1 m.\nWhy: Atkinson has a large x-height and distinct 1 and l. Bebas Neue is bold and tall, but its narrow capitals run together at a distance. Bodoni’s hair-thin lines disappear first. Pacifico’s joined script letters blur into one shape.", label:"Model answer to Your turn 3"},
       "Your numbers will differ with your screen and your eyes. The **order** is what matters. Sturdy, open letters with distinct shapes travel furthest. This is why wayfinding signs in stations and airports use plain, sturdy sans serifs."
     ]},
     {h:"Design for real readers", body:[
@@ -1412,7 +1412,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u5-l8-s2", start:"social-square", textLabel:"Your brief", t:"Your turn 3: an opening post without stereotypes",
        prompt:"Turn the square post into an opening announcement for a dumpling restaurant. Choose type that fits the owner’s own words (warm, modern, family-run) and avoid stereotyped “Asian-style” lettering. Keep the facts easy to read.",
-       text:"**An opening post without stereotypes.**\n\nLin Wei and her parents are opening a dumpling restaurant. She says: “We want it to feel **warm, modern and family-run**. Please, no fake chopstick letters.”\n\n**Replace the text with:**\n**Name:** “Lin’s Dumplings”\n**Line 2:** “Handmade every morning by our family”\n**Opening:** “Opens Friday, May 8 · 11 a.m.”\n**Where:** “24 Orchard Street”\n\nThe post starts with three text blocks, so add the address with **＋ Text**.\n\n**Your task:** choose typefaces from the lab that fit **her three words**. Use one or two typefaces. You may change the colors and keep or change the picture.\n\n**Note:** if the restaurant wanted its Chinese name too, you would need a typeface made for Chinese. The lab’s Japanese typeface draws some characters differently from Chinese, so leave the Chinese name out here.",
+       text:"**An opening post without stereotypes.**\n\nImagine Lin Wei, who is opening a dumpling restaurant with her parents. She says: “We want it to feel **warm, modern and family-run**. Please, no fake chopstick letters.”\n\n**Replace the text with:**\n**Name:** “Lin’s Dumplings”\n**Line 2:** “Handmade every morning by our family”\n**Opening:** “Opens Friday, May 8 · 11 a.m.”\n**Where:** “24 Orchard Street”\n\nThe post starts with three text blocks, so add the address with **＋ Text**.\n\n**Your task:** choose typefaces from the lab that fit **her three words**. Use one or two typefaces. You may change the colors and keep or change the picture.\n\n**Note:** if the restaurant wanted its Chinese name too, you would need a typeface made for Chinese. The lab’s Japanese typeface draws some characters differently from Chinese, so leave the Chinese name out here.",
        rubric:["The type fits the words warm, modern and family-run","I used no lettering that imitates brush strokes or chopsticks","I used no more than two typefaces","The opening day, time and place are easy to read","The personality is mainly in the name; the details are calm"]},
       "A model is at the start of the next part."
     ]},
@@ -1537,7 +1537,7 @@ ICA.addUnit({
     ]},
     {h:"Read the labels", body:[
       {h:"Your turn 1"},
-      "Practice telling the kinds of “free” apart. Here are five notes like the ones you see on font download pages. The fonts are invented, but the notes are typical.",
+      "Practice telling the kinds of “free” apart. Here are five practice notes, like the ones you see on font download pages.",
       {ol:[
         "“**Breeze Sans.** Free for personal use. For commercial use, buy a license.”",
         "“**Harbor Serif Demo.** Includes A–Z only. The full version has numbers and accents.”",
@@ -1595,7 +1595,7 @@ ICA.addUnit({
       "All 15 typefaces in the Design Lab use the OFL, so you may use them for real commercial work. Make a sign for a small business with them.",
       {lab:"design", tool:"poster", task:"d1u5-l9-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: an open-font market sign",
        prompt:"Make an A4 sign for a honey stall at a farmers’ market, using one or two typefaces from the lab. In your notes, write which typefaces you used, their license, and why you may use them for a paying client.",
-       text:"**An open-font market sign.**\n\nAma Owusu sells honey from her own bees at the Saturday farmers’ market. She will pay you to design a sign for her stall, to print at A4.\n\n**Text:**\n“Ama’s Honey”\n“Raw honey from bees in Hillside Valley”\n“Small jar $6 · Large jar $10”\n“Taste before you buy!”\n\n**Your task:** choose one or two typefaces that suit a small, natural, friendly business, and set the sign so the name and prices can be read from 3 meters away. You may add shapes and symbols.\n\n**In your notes, write:**\nWhich typefaces you used.\nTheir license. Scroll to the very bottom of the lab, below the rubric and Saved versions, and find the line “15 free fonts under the SIL Open Font License”.\nOne sentence on why the OFL lets you use them for a paying client.",
+       text:"**An open-font market sign.**\n\nImagine Ama Owusu, who sells honey from her own bees at the Saturday farmers’ market. She will pay you to design a sign for her stall, to print at A4.\n\n**Text:**\n“Ama’s Honey”\n“Raw honey from bees in Hillside Valley”\n“Small jar $6 · Large jar $10”\n“Taste before you buy!”\n\n**Your task:** choose one or two typefaces that suit a small, natural, friendly business, and set the sign so the name and prices can be read from 3 meters away. You may add shapes and symbols.\n\n**In your notes, write:**\nWhich typefaces you used.\nTheir license. Scroll to the very bottom of the lab, below the rubric and Saved versions, and find the line “15 free fonts under the SIL Open Font License”.\nOne sentence on why the OFL lets you use them for a paying client.",
        rubric:["I used no more than two typefaces","The typefaces suit a small, natural, friendly business","The name and prices are large enough to read from 3 meters","I wrote down the typefaces and their license","I explained why the OFL allows commercial use"]},
       "A model is at the start of the next part."
     ]},
@@ -1705,11 +1705,11 @@ ICA.addUnit({
     ]},
     {h:"A font note for a client", body:[
       {h:"Your turn 1"},
-      "Test open typefaces with a client’s real text in the Type Studio.",
+      "Test open typefaces with a client’s menu text in the Type Studio.",
       {lab:"design", tool:"type", task:"d1u5-l11-s1", textLabel:"Your brief", t:"Your turn 1: a font note for a client",
-       prompt:"In the Type tester, test at least four typefaces with a bakery’s real menu text. Check the accents and symbols, the weights and the look at the real size. Then write a short font note for the client.",
-       text:"**A font note for a client.**\n\nMariana runs a small bakery, Panadería Sol, and wants a menu board in Spanish and English. She asks you: “Which fonts can we use, and are we allowed to?”\n\n**Real text:**\n“Panadería Sol · Pan dulce · Empanadas de piña · Café con leche €2,50 · Niños: 50% off”\n\n**Steps:**\nFirst, open the **Type tester**. Type or paste the real text into **Your own text**. Set **Size** to about 28 px.\nThen try at least four typefaces. Look closely at **í**, **ñ**, **é**, **€** and **%**. Do they match the other letters?\nNext, choose two candidates: one for the bakery’s name and one for the menu items. For each, move the **Weight** slider. Which weights does it have?\nFinally, write a font note for Mariana: the two typefaces, the weights each one has, what you checked in the characters, and their license. To find the license, scroll to the very bottom of the lab.",
-       rubric:["I tested the client’s real text, with its accents and symbols","I compared at least four typefaces","I checked which weights my two candidates have","My note names the license and says whether the bakery may use the fonts","I gave a reason from the job for each choice"]},
+       prompt:"In the Type tester, test at least four typefaces with a bakery’s menu text. Check the accents and symbols, the weights and the look at the real size. Then write a short font note for the client.",
+       text:"**A font note for a client.**\n\nOur practice client, Mariana, runs a small bakery, Panadería Sol, and wants a menu board in Spanish and English. She asks you: “Which fonts can we use, and are we allowed to?”\n\n**Menu text:**\n“Panadería Sol · Pan dulce · Empanadas de piña · Café con leche €2,50 · Niños: 50% off”\n\n**Steps:**\nFirst, open the **Type tester**. Type or paste the menu text into **Your own text**. Set **Size** to about 28 px.\nThen try at least four typefaces. Look closely at **í**, **ñ**, **é**, **€** and **%**. Do they match the other letters?\nNext, choose two candidates: one for the bakery’s name and one for the menu items. For each, move the **Weight** slider. Which weights does it have?\nFinally, write a font note for Mariana: the two typefaces, the weights each one has, what you checked in the characters, and their license. To find the license, scroll to the very bottom of the lab.",
+       rubric:["I tested the client’s menu text, with its accents and symbols","I compared at least four typefaces","I checked which weights my two candidates have","My note names the license and says whether the bakery may use the fonts","I gave a reason from the job for each choice"]},
       "A model note is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -1859,14 +1859,14 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u5-l10-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 1: five typefaces, one headline",
        prompt:"Make an audition page: set the same festival headline five times, each in a typeface from a different group. In your notes, write each one’s group and two adjectives. Then mark the one you would choose with a star, and write why.",
-       text:"**Five typefaces, one headline.**\n\nA town holds a lantern festival by the river in autumn. Families float paper lanterns, there is music and street food, and the evening is calm and magical.\n\n**Headline:** “Lanterns on the River”\n\n**Steps:**\nFirst, tap **＋ Heading** and type the headline. Drag it to the top of the page.\nThen add the next one the same way. A new heading appears almost on top of the last one, so drag each one down before you add the next. Make all five about the **same size**, and leave a gap between them.\nNext, set each one in a typeface from a **different group**: for example Pacifico (script), Zilla Slab (slab), Bodoni Moda (modern serif), Bebas Neue (display) and Jost (geometric sans).\nAfter that, write in your notes, for each one: the **group** and **two adjectives** for its voice. You don’t need to put these on the page.\nFinally, mark your choice with a star symbol (**＋ Symbol**). If the lab says “Blocks overlap”, make that headline narrower so the star fits beside it, or put the star just above it. Select the star and check its contrast under **Color**; choose a darker color if it fails. Write one sentence in your notes about why you chose it.",
+       text:"**Five typefaces, one headline.**\n\nPicture a town that holds a lantern festival by the river in autumn. Families float paper lanterns, there is music and street food, and the evening is calm and magical.\n\n**Headline:** “Lanterns on the River”\n\n**Steps:**\nFirst, tap **＋ Heading** and type the headline. Drag it to the top of the page.\nThen add the next one the same way. A new heading appears almost on top of the last one, so drag each one down before you add the next. Make all five about the **same size**, and leave a gap between them.\nNext, set each one in a typeface from a **different group**: for example Pacifico (script), Zilla Slab (slab), Bodoni Moda (modern serif), Bebas Neue (display) and Jost (geometric sans).\nAfter that, write in your notes, for each one: the **group** and **two adjectives** for its voice. You don’t need to put these on the page.\nFinally, mark your choice with a star symbol (**＋ Symbol**). If the lab says “Blocks overlap”, make that headline narrower so the star fits beside it, or put the star just above it. Select the star and check its contrast under **Color**; choose a darker color if it fails. Write one sentence in your notes about why you chose it.",
        rubric:["The same headline appears five times at about the same size, with no overlaps","Each uses a typeface from a different group","My notes give each one’s group and two adjectives","I marked one choice with a star that is easy to see","My reason comes from the festival’s mood and from legibility"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {table:[["Typeface (group)","Two adjectives"],["Pacifico (script)","Cheerful, handmade"],["Zilla Slab (slab serif)","Sturdy, friendly"],["Bodoni Moda (modern serif)","Elegant, formal"],["Bebas Neue (display)","Loud, sporty"],["Jost (geometric sans)","Clean, modern"]]},
       {ex:"My choice: Bodoni Moda, in a regular weight, large.\nWhy: the festival is calm and magical. Bodoni’s fine lines feel elegant and a little old, like the glow of paper lanterns. At poster size its thin strokes stay visible. For the details, I would pair it with a calm sans such as Open Sans (lesson 6).", label:"Model answer to Your turn 1"},
-      "Many people choose Bodoni Moda or Pacifico for this festival. **Bebas Neue** usually feels too loud and sporty, and **Zilla Slab** too practical, though both are good typefaces for other jobs. If you chose differently, check that your reason comes from the **mood of the event** and that the headline is still easy to read."
+      "You might choose Bodoni Moda or Pacifico for this festival. **Bebas Neue** usually feels too loud and sporty, and **Zilla Slab** too practical, though both are good typefaces for other jobs. If you chose differently, check that your reason comes from the **mood of the event** and that the headline is still easy to read."
     ]},
     {h:"Test with people", body:[
       {h:"Your turn 2"},
@@ -1878,11 +1878,11 @@ ICA.addUnit({
         "Then tell them it is a calm, magical lantern festival, and ask: **“Which one fits best?”**",
         "Compare their answers with your adjectives and your choice. Did anything surprise you?"
       ]},
-      "A model of what testers often say is at the start of the next part."
+      "A model of what testers might say is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {table:[["Typeface","What testers often say"],["Pacifico","A party, a café opening, a children’s event"],["Zilla Slab","A fair, a farmers’ market, a workshop"],["Bodoni Moda","A fashion show, a concert, a gala"],["Bebas Neue","A sports match, a sale, an action film"],["Jost","A tech or design event, a modern store"]]},
-      "Testers usually agree more than you expect, which shows that typeface personality is shared. When they disagree with you, take it seriously: **your audience’s first impression is the one that counts.** If two of three testers chose a different typeface than you did, look again at that one."
+      {table:[["Typeface","What testers might say"],["Pacifico","A party, a café opening, a children’s event"],["Zilla Slab","A fair, a farmers’ market, a workshop"],["Bodoni Moda","A fashion show, a concert, a gala"],["Bebas Neue","A sports match, a sale, an action film"],["Jost","A tech or design event, a modern store"]]},
+      "Your testers may agree more than you expect, because many people hear a similar voice in a typeface. When they disagree with you, take it seriously: **your audience’s first impression is the one that counts.** If two of three testers chose a different typeface than you did, look again at that one."
     ]},
     {h:"One audition, three events", body:[
       {h:"Your turn 3"},
@@ -1986,7 +1986,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u5-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: a type-only poster",
        prompt:"Make the storytelling poster again, using only text. Choose typefaces for the job and the mood, pair them clearly, keep every fact legible, and use only open fonts from the lab. Then save, and compare it with your starting poster.",
-       text:"**Final task: a type-only poster.**\n\nThe Eastside Library holds an evening of folk tales from around the world, told aloud by local storytellers. Make an A4 poster for the library entrance and nearby cafés.\n\n**Title:** “Stories After Dark”\n**Line 2:** “Folk tales from around the world, told aloud”\n**When:** “Friday, November 6 · 7–9 p.m.”\n**Where:** “Eastside Library, upstairs reading room”\n**Extra:** “Ages 10 and up · Free entry · Hot chocolate”\n\n**The rule:** use **only text**. Add it with **＋ Heading** and **＋ Text**. You may change the typeface, weight, size, color, capitals and the page background, but add no pictures, shapes or symbols.\n\n**This time:** write three adjectives for the mood first. Audition at least three typefaces for the title. Use one family or a clear pair. Check the small text for legibility.",
+       text:"**Final task: a type-only poster.**\n\nImagine that the Eastside Library holds an evening of folk tales from around the world, told aloud by local storytellers. Make an A4 poster for the library entrance and nearby cafés.\n\n**Title:** “Stories After Dark”\n**Line 2:** “Folk tales from around the world, told aloud”\n**When:** “Friday, November 6 · 7–9 p.m.”\n**Where:** “Eastside Library, upstairs reading room”\n**Extra:** “Ages 10 and up · Free entry · Hot chocolate”\n\n**The rule:** use **only text**. Add it with **＋ Heading** and **＋ Text**. You may change the typeface, weight, size, color, capitals and the page background, but add no pictures, shapes or symbols.\n\n**This time:** write three adjectives for the mood first. Audition at least three typefaces for the title. Use one family or a clear pair. Check the small text for legibility.",
        rubric:["Every fact from the brief is on my poster, in text only","I wrote three adjectives for the mood before I chose any typeface","I tried at least three typefaces for the title, and the one I kept fits my adjectives","I used one family or a clear pair, each with its own job","The smallest line is still easy to read at its real size","The day, time and place are easy to find together, and I saved my poster"]},
       "The **Before and after** panel shows your starting poster and your new one together. When you finish, save, then drag the slider to compare them."
     ]},
@@ -2005,12 +2005,12 @@ ICA.addUnit({
         "**Licenses:** Could you hand this poster to a paying client? (Yes: all lab fonts are open.)",
         "**Biggest change:** What is the single biggest difference between your two posters, and why did you make it?"
       ]},
-      "If your first poster was already strong, that’s fine. You can now **explain** why it works, which helps you repeat it. What many people notice is at the start of the next part."
+      "If your first poster was already strong, that’s fine. You can now **explain** why it works, which helps you repeat it. What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What many people notice in Your turn 3.**",
+      "**What you might notice in Your turn 3.**",
       {list:[
-        "**Fewer typefaces:** many first posters used three or more. The new one uses one family or a clear pair.",
+        "**Fewer typefaces:** your first poster may have used three or more. The new one uses one family or a clear pair.",
         "**A clear first read:** the title is now much larger or heavier than everything else.",
         "**Calmer facts:** the day, time and place are plain, grouped and easy to find.",
         "**Reasons:** you can say why each typeface is there."
@@ -2366,7 +2366,7 @@ ICA.addUnit({
      ],
      builder:[
       "Start with three adjectives from the brief. Pick five candidates that differ clearly: for example a script, a slab, a modern serif, a display face and a geometric sans. Keep the words, size and color the same, so only the typeface changes.",
-      "Testers usually agree more than you expect, because typeface personality is shared. When they disagree with you, take their first impression seriously: it is the impression the design will make.",
+      "Testers may agree more than you expect, because many people hear a similar voice in a typeface. When they disagree with you, take their first impression seriously: it is the impression the design will make.",
       "After choosing the headline typeface, pair it with a calm text typeface for the details and check legibility at the smallest size and the license."
      ],
      pro:[

@@ -76,7 +76,7 @@ ICA.addUnit({
       level:1,
       q:"A library worker’s account can open every reader’s loan history. When may the worker open one?",
       options:[
-        {t:"Whenever the library is quiet, for practice", why:"Practice is possible with invented records."},
+        {t:"Whenever the library is quiet, for practice", why:"Practice is possible with test records."},
         {t:"When a friend asks what a neighbor is reading", why:"This is exactly what readers trust the library not to do."},
         {t:"At any time, since the account was given these rights", why:"The rights show what’s possible. They aren’t a reason."},
         {t:"When a task needs it, such as a reader’s own question", ok:true, why:"There’s a reason that the worker could explain later."}
@@ -186,7 +186,7 @@ ICA.addUnit({
       id:"t6u7-cp09",
       lesson:"t6u7-l7",
       level:3,
-      q:"An article from 2026 says, “Support jobs will shrink, so nobody should train for them.” The same forecast shows thousands of openings each year. Which reply is fairest?",
+      q:"Imagine a 2026 article that says, “Support jobs will shrink, so nobody should train for them.” The forecast behind it also shows thousands of openings each year. Which reply is fairest?",
       options:[
         {
           t:"“The article is wrong, because openings prove that the job is growing.”",
@@ -290,7 +290,7 @@ ICA.addUnit({
             {
               lead:"You have just sat down at the help desk, and four people already want your help. Who gets it first?"
             },
-            "**Practice case (invented):** a community center has three buildings: the main building, a classroom building and a café building. It has 24 staff and many volunteers. The IT team is two people, you and your manager. This is your list on Monday morning:",
+            "**Practice case:** a community center has three buildings: the main building, a classroom building and a café building. It has 24 staff and many volunteers. The IT team is two people, you and your manager. This is your list on Monday morning:",
             {
               table:[
                 ["From", "Message"],
@@ -431,7 +431,7 @@ ICA.addUnit({
             "Neither of you did anything terrible. The system failed: there was no record. Next time, have an answer ready:",
             {
               ex:"“Oh no, stripes. I want to get that right, and I’ll forget it if I don’t write it down. Could you send it to the help desk with a photo of a badge? Then my manager can see it too, if I’m out.”",
-              label:"Invented example: a kind way to ask for a ticket"
+              label:"Example: a kind way to ask for a ticket"
             },
             "This gives a reason, and the reason is about helping your coworker. “You have to submit a ticket” is also true, but it sounds like a closed door."
           ]
@@ -683,15 +683,15 @@ ICA.addUnit({
         {
           h:"One problem, two tickets",
           body:[
-            "**Practice case (invented):** you work at the help desk of a community center with three buildings. On Thursday afternoon, a class list won’t print. The teacher is tired, and writes this:",
+            "**Practice case:** you work at the help desk of a community center with three buildings. On Thursday afternoon, a class list won’t print. The teacher is tired, and writes this:",
             {
               ex:"Subject: HELP\n\nThe printer is broken AGAIN. This happens every single time. I have a class!! Please fix it.",
-              label:"Invented example: ticket A"
+              label:"Example: ticket A"
             },
             "You can’t start. Which printer? Broken how? When is the class? You have to write back, and the teacher is now on a bus. The same facts could look like this:",
             {
               ex:"Subject: Can’t print class lists on laptop 4 (room 2), needed by 5:45 today\n\nI’m trying to print tonight’s class list from laptop 4. Since 3:40 today, it says “Printer not found.” It worked on Tuesday. Laptop 5, next to it, prints normally. I restarted laptop 4 once, and I got the same message. My class starts at 6:00, so I need the list by 5:45.",
-              label:"Invented example: ticket B"
+              label:"Example: ticket B"
             },
             "Ticket B isn’t written by a technical person. It has no technical words. But you already know a lot: the printer works, the room’s network works, and the trouble is on one laptop."
           ]
@@ -738,7 +738,7 @@ ICA.addUnit({
               textLabel:"What the coordinator told you",
               t:"Your turn 1: the coordinator’s ticket",
               prompt:"Write the ticket that the coordinator could send next time. Give it a subject line, and use the six answers. Leave out guesses and exclamation marks.",
-              text:"**Facts from the phone call (invented)**\n\nTrying to: add a room for Saturday’s spring market in the booking system.\n\nMessage after clicking Save: “You don’t have permission to edit this booking.”\n\nToday, 11:15, on the coordinator’s own laptop, two times.\n\nAll other bookings are visible. Another coordinator added a room this morning.\n\nThe market starts Saturday at 9:00. The room must be booked by Friday noon.",
+              text:"**Practice case: facts from the phone call**\n\nTrying to: add a room for Saturday’s spring market in the booking system.\n\nMessage after clicking Save: “You don’t have permission to edit this booking.”\n\nToday, 11:15, on the coordinator’s own laptop, two times.\n\nAll other bookings are visible. Another coordinator added a room this morning.\n\nThe market starts Saturday at 9:00. The room must be booked by Friday noon.",
               rubric:[
                 "The subject line names the system and the problem",
                 "The exact message is there, in quotation marks",
@@ -786,7 +786,7 @@ ICA.addUnit({
             "Find two facts, one feeling and one guess in this message. Then write the one question that you would ask first.",
             {
               ex:"I am honestly losing patience. Somebody clearly deleted my photos of the summer party. The folder is there but it’s EMPTY. I opened it last Friday and everything was fine. I promised the pictures to the families.",
-              label:"Invented example: an angry message"
+              label:"Example: an angry message"
             }
           ]
         },
@@ -1072,7 +1072,7 @@ ICA.addUnit({
               alt:"Four pairs of boxes. If one person has the problem on one device only, look first at that device or its settings. If one person has it on every device, look at their account or permissions. If everyone in one room or building has it, look at what they share: Wi-Fi, cable or power. If everyone in every building has it, look at the service itself or its supplier.",
               cap:"This tells you where to look first. It doesn’t prove the cause."
             },
-            "Here is an invented example. A booking system won’t open for a coworker in finance. You ask one thing: “Could you try it on your phone, with mobile data?” If it opens there, the coworker’s account and the booking system are both fine. The problem is in the work computer or in the building’s network. That is half of the search, done in one minute."
+            "Imagine that a booking system won’t open for a coworker in finance. You ask one thing: “Could you try it on your phone, with mobile data?” If it opens there, the coworker’s account and the booking system are both fine. The problem is in the work computer or in the building’s network. That is half of the search, done in one minute."
           ]
         },
         {
@@ -1119,10 +1119,10 @@ ICA.addUnit({
           h:"Your turn 1: choose the next question",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** you work at the help desk of a community center with three buildings. An accounting teacher calls you from the classroom building, ten minutes before class.",
+            "**Practice case:** you work at the help desk of a community center with three buildings. An accounting teacher calls you from the classroom building, ten minutes before class.",
             {
               ex:"**Teacher:** The booking system says I have no classes. The whole evening list is empty!\n\n**You:** That’s a bad surprise. Can you see it on your phone?\n\n**Teacher:** Wait… yes. On my phone, it’s all there.\n\n**You:** Good. So your classes are safe. Which computer are you on?\n\n**Teacher:** Laptop 7. The teacher next door has laptop 8, and hers is fine.",
-              label:"Invented example: the call"
+              label:"Example: the call"
             },
             "Answer three questions. What do you now know is working? Where is the problem? What would you ask next?"
           ]
@@ -1427,14 +1427,14 @@ ICA.addUnit({
         {
           h:"Example: the read-only file",
           body:[
-            "Here is an invented example. Someone in finance is excellent with numbers and wants to finish a report. The file opens, but it can’t be changed. The help desk could answer in two ways.",
+            "Imagine someone in finance who is excellent with numbers and wants to finish a report. The file opens, but it can’t be changed. The help desk could answer in two ways.",
             {
               ex:"“It’s a lock file issue. Another session has the workbook open with write access, so you’re getting a read-only instance. You just need to wait till the handle is released.”",
-              label:"Invented example: correct, and no help"
+              label:"Example: correct, and no help"
             },
             {
               ex:"“Your report is fine, and nothing is lost. The program lets only one person change this file at a time, like a library book that someone has borrowed. The director’s computer has it now. I’ll ask the director to close it, and you should be able to type in about five minutes.”",
-              label:"Invented example: the same facts in three steps"
+              label:"Example: the same facts in three steps"
             },
             "The second answer isn’t simplified until it’s wrong. It says what is happening, who has the file, and when it will change. The listener can explain it to a coworker next week, and that is a good test of any explanation."
           ]
@@ -1462,7 +1462,7 @@ ICA.addUnit({
             "A coworker’s mailbox is full, and this answer is in the ticket. The facts are correct. Rewrite it in three steps, in 40 to 80 words.",
             {
               ex:"“Your mailbox has hit its quota, so inbound mail is bouncing. Obviously you need to archive or purge. Just sort by size and get rid of the big stuff.”",
-              label:"Invented example: the first answer"
+              label:"Example: the first answer"
             },
             "Two facts to help you: a full mailbox can’t receive new messages, and the people who wrote to the coworker got a notice that their mail wasn’t delivered. The old messages are safe."
           ]
@@ -1522,7 +1522,7 @@ ICA.addUnit({
               prompt:"Explain the problem on the card to a coworker in about 40 seconds. Say what it means for them, give a simple picture, and say what happens next and when. Your coworker is standing outside in the rain.",
               seconds:40,
               textLabel:"Your card",
-              text:"**The situation (invented):** A coworker’s new staff card doesn’t open the door of the café building.\n\n**Facts you know:**\n\n- The card is fine. It was added to the list of cards this morning.\n\n- Each door keeps its own copy of the list. This door hasn’t received the new copy yet.\n\n- The café manager is inside, and can open the door now.\n\n- Your manager will send the new list again. It should work by 10:30.",
+              text:"**Practice case:** A coworker’s new staff card doesn’t open the door of the café building.\n\n**Facts you know:**\n\n- The card is fine. It was added to the list of cards this morning.\n\n- Each door keeps its own copy of the list. This door hasn’t received the new copy yet.\n\n- The café manager is inside, and can open the door now.\n\n- Your manager will send the new list again. It should work by 10:30.",
               rubric:[
                 "I said first how my coworker can get in now",
                 "I explained the cause with a picture or in plain words",
@@ -1806,10 +1806,10 @@ ICA.addUnit({
                 ["Check", "How do you know that it worked?"]
               ]
             },
-            "Here is an invented example. A teacher’s class list was empty on one shared laptop, and the help desk found out why:",
+            "Suppose that a teacher’s class list was empty on one shared laptop, and the help desk found out why:",
             {
               ex:"**Title:** Booking system shows no classes (empty list) on a shared laptop\n\n**Symptom:** The teacher’s list is empty on one laptop. The same teacher sees the classes on a phone.\n\n**Cause:** The person before them chose one building in the filter. The browser remembers it.\n\n**Fix:** 1. Look for “Filter” at the top of the list. 2. Choose “All buildings.” 3. Reload the page.\n\n**Check:** The teacher sees tonight’s class.\n\n**Written by** the help desk, February 9. **Seen:** 1 time.",
-              label:"Invented example: a fix note"
+              label:"Example: a fix note"
             },
             "The title uses the words that a teacher would use. Next time, somebody will search for “no classes.” Nobody will search for “persistent filter state.” When many notes like this are collected in one searchable place, you have a [[knowledge-base|knowledge base]]."
           ]
@@ -1835,7 +1835,7 @@ ICA.addUnit({
             "You work at a help desk, and you find this note from two years ago:",
             {
               ex:"“Projector room 2. Same as last time. Did the usual, OK now. Password is on the yellow paper. (Same teacher again!!)”",
-              label:"Invented example: the old note"
+              label:"Example: the old note"
             },
             "You ask your manager, who remembers it. The projector showed “No signal.” The cable behind it had worked loose, because people move the table. Your manager pushed the cable in, turned the projector off and on, and saw the laptop’s picture. The yellow paper is still there.",
             "Write a better note with four parts. Then say what should happen to the yellow paper."
@@ -1880,7 +1880,7 @@ ICA.addUnit({
             },
             {
               ex:"“A coworker in finance can’t open the finance archive on the old file server (FILES-01) since 8:30. Message: “Access denied.” It’s the same on two computers. Other people can open other folders there. I haven’t changed any permissions, because you decide those for the archive. She needs one file for a call at 11:00. I told her that you or I would call by 10:00.”",
-              label:"Invented example: a handover to your manager"
+              label:"Example: a handover to your manager"
             },
             "Your manager sees “same on two computers” and thinks of the account. The work can start at once.",
             "After the handover, you have one more job. Tell your coworker who has the problem now."
@@ -1905,7 +1905,7 @@ ICA.addUnit({
           h:"Your turn 2: write the handover",
           body:[
             {h:"Your turn 2"},
-            "**Practice case (invented):** you work at the help desk of a community center with a café. The card reader there has stopped. Use the notes below, and write a handover to your manager.",
+            "**Practice case:** you work at the help desk of a community center with a café. The card reader there has stopped. Use the notes below, and write a handover to your manager.",
             {
               lab:"write",
               tool:"draft",
@@ -1914,7 +1914,7 @@ ICA.addUnit({
               textLabel:"Your notes",
               t:"Your turn 2: the café’s card reader",
               prompt:"Write a handover to your manager about the café’s card reader. Your manager should be able to start without calling the café. Include each result, what wasn’t tried, and what was promised.",
-              text:"**Your notes (invented)**\n\nSince 11:40, card reader shows NO CONNECTION. Both tills.\n\nCafé manager takes cash. Lunch starts at 12:30, about 60 customers.\n\nWi-Fi for guests works. The café manager’s own phone works.\n\nRestarted reader 1: same message.\n\nMoved reader 1 to the other till’s cable: same.\n\nDidn’t touch the gray network box on the wall. Its label says “ask the IT manager.”\n\nCalled the payment company: no known problems today.\n\nTold the café manager: news by 12:10.",
+              text:"**Practice case: your notes**\n\nSince 11:40, card reader shows NO CONNECTION. Both tills.\n\nCafé manager takes cash. Lunch starts at 12:30, about 60 customers.\n\nWi-Fi for guests works. The café manager’s own phone works.\n\nRestarted reader 1: same message.\n\nMoved reader 1 to the other till’s cable: same.\n\nDidn’t touch the gray network box on the wall. Its label says “ask the IT manager.”\n\nCalled the payment company: no known problems today.\n\nTold the café manager: news by 12:10.",
               rubric:[
                 "The first sentence says what is wrong and who is affected",
                 "Each test has a result",
@@ -1941,7 +1941,7 @@ ICA.addUnit({
             "You can ask for a problem to be passed on. Do it with facts, and without a threat:",
             {
               ex:"“Thank you for trying. This has stopped us three times this month, on the 3rd, the 10th and the 17th. Could someone look at why it keeps coming back? Who has it next, and when will I hear from them?”",
-              label:"Invented example: a polite push"
+              label:"Example: a polite push"
             },
             "Dates are stronger than “always.” At the end, ask for a **person** and a **time**."
           ]
@@ -2172,7 +2172,7 @@ ICA.addUnit({
                 ["Ticket 0240 says that a coworker’s account is damaged, so you open it", "Yes. The task needs it"],
                 ["You’re curious about what the coworker earns", "No. Being curious isn’t a task"],
                 ["The coworker is your friend, and you want to know if they are ill", "No. Ask your friend"],
-                ["You want to test a report, and the coworker’s record is the first one", "No. Use an invented record, or ask for one"]
+                ["You want to test a report, and the coworker’s record is the first one", "No. Use a test record, or ask for one"]
               ]
             },
             "Unit 1 of this track shows how to limit what each account can open. This lesson is about the part that no setting can do for you."
@@ -2197,7 +2197,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 308\"><defs><marker id=\"t6f-u7l6\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">Who opened this staff record?</text><rect class=\"d-sage\" x=\"8\" y=\"30\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"49\" text-anchor=\"start\">Mon 9:12  finance</text><text class=\"s\" x=\"18\" y=\"67\" text-anchor=\"start\">changed the address</text><text class=\"s\" x=\"322\" y=\"49\" text-anchor=\"end\">ticket 0231</text><rect class=\"d-sage\" x=\"8\" y=\"84\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"103\" text-anchor=\"start\">Tue 14:05  help desk</text><text class=\"s\" x=\"18\" y=\"121\" text-anchor=\"start\">repaired the account</text><text class=\"s\" x=\"322\" y=\"103\" text-anchor=\"end\">ticket 0240</text><rect class=\"d-rose\" x=\"8\" y=\"138\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"157\" text-anchor=\"start\">Tue 21:47  front desk 2</text><text class=\"s\" x=\"18\" y=\"175\" text-anchor=\"start\">viewed only</text><text class=\"s\" x=\"322\" y=\"157\" text-anchor=\"end\">no ticket</text><rect class=\"d-sage\" x=\"8\" y=\"192\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"211\" text-anchor=\"start\">Thu 10:30  finance</text><text class=\"s\" x=\"18\" y=\"229\" text-anchor=\"start\">viewed the contract date</text><text class=\"s\" x=\"322\" y=\"211\" text-anchor=\"end\">ticket 0252</text><text class=\"s\" x=\"170\" y=\"262\" text-anchor=\"middle\">The line with no ticket needs a question:</text><text class=\"s\" x=\"170\" y=\"280\" text-anchor=\"middle\">“What was this for?”</text><text class=\"s\" x=\"170\" y=\"298\" text-anchor=\"middle\">There may be a good answer. The log lets you ask.</text></svg>",
               alt:"An access log with four lines for one staff record. Monday 9:12, finance changed the address, ticket 0231. Tuesday 14:05, the help desk repaired the account, ticket 0240. Tuesday 21:47, front desk 2, viewed only, no ticket. Thursday 10:30, finance viewed the contract date, ticket 0252. A note says that the line with no ticket needs a question: what was this for?",
-              cap:"An invented log. It protects the person in the record, and it protects honest staff too."
+              cap:"A sample log. A log like this protects the person in the record, and it protects honest staff too."
             },
             "At the help desk, you’ll be glad of the log. If someone asks why you opened that account, the ticket number answers for you."
           ]
@@ -2224,7 +2224,7 @@ ICA.addUnit({
           h:"Your turn 1: may I?",
           body:[
             {h:"Your turn 1"},
-            "You work at the help desk of a community center. For each invented situation, decide: go on, stop, or ask someone first?",
+            "You work at the help desk of a community center. Imagine these five situations. For each one, decide: go on, stop, or ask someone first?",
             {
               ol:[
                 "You repair the director’s email. The subject line of a message says “Possible job cuts, private.”",
@@ -2244,7 +2244,7 @@ ICA.addUnit({
                 ["Situation", "A good decision"],
                 ["1 The subject line", "Stop reading. Finish the repair with the list of messages closed. Don’t tell anyone what you saw"],
                 ["2 The surprise party", "Stop. The coordinator’s days off aren’t yours to share. You can suggest that the coworker asks the coordinator’s team"],
-                ["3 The test booking", "Go on, with an invented booking. If that isn’t possible, open the one from the ticket"],
+                ["3 The test booking", "Go on, with a test booking. If that isn’t possible, open the one from the ticket"],
                 [
                   "4 The teacher’s folder",
                   "Ask first. Call the teacher. If nobody can reach her, the person responsible decides, and you write it down"
@@ -2272,7 +2272,7 @@ ICA.addUnit({
             },
             {
               ex:"“I believe you, and I do this with everyone, including the director. I’m going to hang up and call you on the number in our list. It takes one minute, and it keeps your account safe.”",
-              label:"Invented example: a kind way to say no for now"
+              label:"Example: a kind way to say no for now"
             },
             "The rule needs to be the same for important people. An attacker may say that they are important, and that there’s no time."
           ]
@@ -2280,7 +2280,7 @@ ICA.addUnit({
         {
           h:"When the boss asks",
           body:[
-            "Here is an invented example. The director writes to you: “The café manager is off sick. Can you give me access to her email? I need the bakery’s order.” The need is real.",
+            "Imagine that the director writes to you: “The café manager is off sick. Can you give me access to her email? I need the bakery’s order.” The need is real.",
             "Don’t say yes or no by yourself. Look for the smallest thing that solves the problem. Could the café manager forward one message? Could the bakery send the order again? If access is the only way, get a written approval under your organization’s own rules. Open the mailbox for one task, with an end date, and make sure that the café manager is told.",
             "Laws about reading staff messages differ from country to country. So do workplace rules. A new support worker should know *who* to ask."
           ]
@@ -2292,7 +2292,7 @@ ICA.addUnit({
             "This arrives in your help desk’s inbox at 4:55 p.m. from an address that you haven’t seen before. List what worries you, and write a reply of three or four sentences.",
             {
               ex:"“Hi, it’s your accounting teacher! New phone and I’m locked out of everything, writing from my private mail. Class starts in 5 min!! Please reset my password and send it here. The director knows about it. Thanks, you’re the best!”",
-              label:"The message (invented)"
+              label:"Example: the message"
             }
           ]
         },
@@ -2719,7 +2719,7 @@ ICA.addUnit({
             "Read this ad. Which requirements are essential? What would you ask at the interview?",
             {
               ex:"**IT support assistant, public library network.** You’ll be the first contact for staff in six libraries. You must communicate clearly, keep good notes and be able to travel between sites. You should be comfortable with common office programs. Nice to have: experience with a ticket system, a basic IT certificate, a second language. Some Saturdays. One-year contract.",
-              label:"The ad (invented)"
+              label:"Example: the ad"
             }
           ]
         },
@@ -2742,13 +2742,13 @@ ICA.addUnit({
           h:"One morning at the desk: five tickets",
           body:[
             {h:"Your turn 2"},
-            "Would you like this work? Try it. **Practice case (invented):** you work at the help desk of a community center with three buildings. It is 9:00 a.m., and five tickets are waiting. Choose an order, and write a first reply to each.",
+            "Would you like this work? Try it. **Practice case:** you work at the help desk of a community center with three buildings. It is 9:00 a.m., and five tickets are waiting. Choose an order, and write a first reply to each.",
             {
               lab:"write",
               tool:"draft",
               task:"t6u7-l7-s1",
               words:[150, 340],
-              textLabel:"Five tickets (invented)",
+              textLabel:"Practice case: five tickets",
               t:"Your turn 2: five tickets, five moods",
               prompt:"Write your order (for example 3, 1, 5…). Then write a first reply to each ticket, in two to four sentences. Answer the feeling once, ask or say one useful thing, and tell the person what happens next.",
               text:"**1 · The events coordinator (in a hurry)**\n\n“Badge printer eats paper!!! Need 40 volunteer badges by NOON. Help!!”\n\n**2 · A finance worker (frightened)**\n\n“I think I’ve done something stupid. A page asked for my email password and I typed it. The page looks wrong now. I’m so sorry.”\n\n**3 · A teacher (annoyed)**\n\n“Projector in room 2, again. Third time I’ve written. Does anyone read these? My class is at 6:00 tonight.”\n\n**4 · The director (polite and vague)**\n\n“My computer seems a bit slow. No rush at all. Thank you.”\n\n**5 · A volunteer (embarrassed, from a private address)**\n\n“Sorry to bother you, I know you’re busy with important things. I forgot my password. Silly old me. I need the visitor list tomorrow.”",
@@ -3618,7 +3618,7 @@ ICA.addUnit({
       id:"t6u7-q39",
       lesson:"t6u7-l7",
       level:2,
-      q:"A news story says, “Europe has 10 million IT workers, so there are 10 million help desk jobs.” What is wrong?",
+      q:"Imagine a news story that says, “Europe has 10 million IT workers, so there are 10 million help desk jobs.” What is wrong?",
       options:[
         {t:"The figure counts all kinds of ICT specialists", ok:true, why:"Support is only one of the groups in the figure."},
         {t:"The figure is too small, because Europe has more IT workers", why:"The size isn’t the mistake. The group is."},
@@ -3906,7 +3906,7 @@ ICA.addUnit({
               ["Information about a neighbor or friend", "No. Don’t even say whether the person is in the system"]
             ]
           },
-          "Use invented records for tests. If a real one is needed, use the one from the ticket.",
+          "Use made-up records for tests. If a real one is needed, use the one from the ticket.",
           "Make the check the same for everybody, the director included. Attackers often say that they are important and in a hurry."
         ],
         pro:[

@@ -187,7 +187,7 @@ ICA.addUnit({
     ]},
     {h:"Merton’s responses in practice", body:[
       "Two responses are easy to mix up, because both reject the goal and the means. **Retreatism** stops there: the person drops out and builds nothing new. **Rebellion** goes further: the person sets **new** goals and new ways to reach them, and often works to get others to follow.",
-      {ex:"In an invented country, everyone is told that a good life means owning a home.\n\n• Ines saves part of her pay every month. Goal yes, means yes: conformity.\n• Kofi sells fake designer bags to raise a deposit fast. Goal yes, means no: innovation.\n• Ravi no longer believes he will ever own a home, but he never misses a shift. Ritualism.", label:"Example: one goal, three responses"},
+      {ex:"In an imaginary country, everyone is told that a good life means owning a home.\n\n• Ines saves part of her pay every month. Goal yes, means yes: conformity.\n• Kofi sells fake designer bags to raise a deposit fast. Goal yes, means no: innovation.\n• Ravi no longer believes he will ever own a home, but he never misses a shift. Ritualism.", label:"Example: one goal, three responses"},
       {h:"Your turn 1"},
       "In your notes app, name Merton’s response for each person. The goal in their society is a well-paid career. The answers are at the start of the next part.",
       {ol:[
@@ -201,7 +201,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** (1) Aiko: retreatism, rejecting both goal and means. (2) Musa: conformity. (3) Elena: innovation, accepting the goal but using illegal means. (4) Joon: rebellion, replacing the goals and means with new ones.",
       "Researchers in Chicago in the 1920s and 1930s noticed something. Crime stayed high in certain neighborhoods even when the people living there changed. So they studied the neighborhood as well as the people.",
       "**[[social-disorganization|Social disorganization theory]]** says crime is more likely where poverty and frequent moving weaken ties between neighbors. People don’t know each other, so informal control is weak. Nobody tells the teenagers on the corner to go home.",
-      {ex:"Two invented neighborhoods have the same average income.\n\n• In Greenfield, most families have lived there for 15 years. Neighbors know each other’s children.\n• In Riverside, half the residents move every two years. Few people know their neighbors.\n\nThe theory predicts more crime in Riverside, because fewer people can use informal sanctions.", label:"Example: same income, different ties"},
+      {ex:"Imagine two neighborhoods with the same average income.\n\n• In Greenfield, most families have lived there for 15 years. Neighbors know each other’s children.\n• In Riverside, half the residents move every two years. Few people know their neighbors.\n\nThe theory predicts more crime in Riverside, because fewer people can use informal sanctions.", label:"Example: same income, different ties"},
       "A common critique is that the theory can make poor areas sound like the problem. The same researchers stressed conditions, such as poverty and poor housing, not the character of residents."
     ]},
     {h:"Conflict ideas: who makes the rules", body:[
@@ -225,7 +225,7 @@ ICA.addUnit({
       "The textbook files control theory under symbolic interactionism. Other books put it elsewhere. Focus on its question: what holds people back?",
       {h:"Your turn 3"},
       "Apply all three lenses to one case. In your notes app, write 3 to 5 sentences. A model answer follows.",
-      {ex:"Graffiti appears on trains in a city. Most of it is done by young people from two low-income districts. Fines for graffiti are high. Fines for companies that break safety rules on the same trains are low.", label:"Your turn 3: the case"},
+      {ex:"Imagine a city where graffiti appears on trains. Most of it is done by young people from two low-income districts. Fines for graffiti are high. Fines for companies that break safety rules on the same trains are low.", label:"Your turn 3: the case"},
       {list:[
         "One sentence uses a functionalist idea (strain, or what deviance does for society).",
         "One sentence uses a conflict idea (who makes the rules, who is punished).",
@@ -252,13 +252,13 @@ ICA.addUnit({
       ["Tomás leaves his job and home and lives withdrawn from mainstream society, chasing neither money nor a career.","Retreatism","He has rejected both the goal and the approved means."],
       ["Priya joins a movement that wants to replace a profit-based economy with a cooperative one.","Rebellion","She rejects the existing goals and means and works to replace them with new ones."]
     ], why:"Merton’s question is always the same: does the person accept society’s goals, and do they accept the approved ways of reaching them?"},
-    {id:"e2u3-l6-x2", after:3, type:"mcq", q:"In an invented town, crime is highest in the district where rents are lowest and people move most often. When families there change, crime stays high. Which theory fits this pattern best?", options:[
+    {id:"e2u3-l6-x2", after:3, type:"mcq", q:"In an imaginary town, crime is highest in the district where rents are lowest and people move most often. When families there change, crime stays high. Which theory fits this pattern best?", options:[
       {t:"Social disorganization theory", ok:true, why:"Right. Crime stays with the place, not with the people. The theory explains this through weak ties between neighbors, which make informal control harder."},
       {t:"Differential association", why:"That theory is about learning from close friends. It doesn’t explain why crime stays high when the residents change."},
       {t:"Merton’s ritualism", why:"Ritualism is a response to strain: giving up the goal but following the rules. It says nothing about districts."},
       {t:"The power elite", why:"Mills’s idea is about who shapes the rules at the top of society, not about crime in one district."}
     ]},
-    {id:"e2u3-l6-x3", after:4, type:"mcq", q:"Two invented cases: a store worker steals 500 dollars from the till and goes to prison. A company underpays its workers by 500,000 dollars in total and pays a fine. Which lens asks most directly why the two cases are treated so differently?", options:[
+    {id:"e2u3-l6-x3", after:4, type:"mcq", q:"Compare two cases: a store worker steals 500 dollars from the till and goes to prison. A company underpays its workers by 500,000 dollars in total and pays a fine. Which lens asks most directly why the two cases are treated so differently?", options:[
       {t:"Conflict theory", ok:true, why:"Right. Conflict theorists ask whose acts become crimes and whose crimes are punished hardest. This is the white-collar crime question Sutherland raised."},
       {t:"Control theory", why:"Control theory asks why people follow rules. It doesn’t focus on unequal punishment."},
       {t:"Strain theory", why:"Strain theory explains why people might break rules to reach a goal. It doesn’t ask why punishments differ."},
@@ -293,7 +293,7 @@ ICA.addUnit({
       {lead:"The last lesson asked why people break rules. Labeling theory asks a different question: what happens after others react?"},
       "**[[labeling-theory|Labeling theory]]** is an interactionist idea. It says the reaction to an act, and the name people give it, can matter more than the act itself. Howard Becker (1963) put it this way: deviant behavior is “behavior that people so label”.",
       "Many people break small rules at some point. Most are never caught, and nothing changes. A few are caught and publicly named. Labeling theory asks whether that name changes their path.",
-      {ex:"Ana and Bea, both 16, take a lipstick from a store without paying.\n\n• Ana is not caught. She feels guilty and never does it again.\n• Bea is caught. The store calls the police, her school hears about it, and classmates call her “the thief”.\n\nSame act. Labeling theory predicts that Bea’s path is now more likely to include more rule-breaking, because of the reaction.", label:"Example: same act, different reaction"}
+      {ex:"Imagine that Ana and Bea, both 16, take a lipstick from a store without paying.\n\n• Ana is not caught. She feels guilty and never does it again.\n• Bea is caught. The store calls the police, her school hears about it, and classmates call her “the thief”.\n\nSame act. Labeling theory predicts that Bea’s path is now more likely to include more rule-breaking, because of the reaction.", label:"Example: same act, different reaction"}
     ]},
     {h:"Primary and secondary deviance", body:[
       "Edwin Lemert (1951) split deviance into two kinds:",
@@ -303,7 +303,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 406"><defs><marker id="e2u3-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="8" y="8" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="30" text-anchor="middle">1 Primary deviance</text><text class="s" x="116" y="49" text-anchor="middle">one act, self-image unchanged</text><path class="d-ink" d="M116 62 L116 84" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-gold" x="8" y="86" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="108" text-anchor="middle">2 Others react</text><text class="s" x="116" y="127" text-anchor="middle">a label: “troublemaker”</text><path class="d-ink" d="M116 140 L116 162" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-rose" x="8" y="164" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="186" text-anchor="middle">3 Stigma</text><text class="s" x="116" y="205" text-anchor="middle">fewer chances, new company</text><path class="d-ink" d="M116 218 L116 240" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-lup" x="8" y="242" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="264" text-anchor="middle">4 Self-concept shifts</text><text class="s" x="116" y="283" text-anchor="middle">“maybe that is who I am”</text><path class="d-ink" d="M116 296 L116 318" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-rose" x="8" y="320" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="342" text-anchor="middle">5 Secondary deviance</text><text class="s" x="116" y="361" text-anchor="middle">acts that fit the label</text><path class="d-ink" d="M226 346 L252 346 L252 112 L228 112" fill="none" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#e2u3-l1-a)"/><text class="s" x="260" y="214">the</text><text class="s" x="260" y="230">label is</text><text class="s" x="260" y="246">confirmed</text><text class="s" x="170" y="396" text-anchor="middle">the loop can be broken at any step</text></svg>', alt:"Five boxes stacked top to bottom. Primary deviance leads others to react with a label. The label brings stigma and fewer opportunities. The person’s self-concept shifts, and secondary deviance follows. A dashed arrow runs from secondary deviance back up to the label, which it seems to confirm.", cap:"Labeling theory: a reaction to one act can start a loop that produces more of the behavior it condemns."},
       {h:"Your turn 1"},
-      "Read Chen’s story. In your notes app, write the step numbers that show (a) primary deviance, (b) the label, (c) closed doors and new company, and (d) secondary deviance. The answers are at the start of the next part.",
+      "Imagine Chen, a teenager, and read his story. In your notes app, write the step numbers that show (a) primary deviance, (b) the label, (c) closed doors and new company, and (d) secondary deviance. The answers are at the start of the next part.",
       {ol:[
         "At 15, Chen sprays a tag on a wall once.",
         "He still sees himself as an ordinary student.",
@@ -317,7 +317,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** (a) Steps 1 and 2: one act, self-image unchanged. (b) Step 3. (c) Steps 4 and 5: some doors close and new company opens. (d) Step 6: he accepts the label, and more deviance follows.",
       "Erving Goffman (1963) called a mark of disgrace a **[[stigma]]**. A stigma spoils a person’s identity in others’ eyes. A criminal record is a strong stigma. So is a label such as “addict”.",
       "A stigma can become a **[[master-status|master status]]**, a term from Unit 2. That is a status that overshadows all the others. Someone may be a parent, a skilled welder and a good neighbor. Once they are known as an “ex-prisoner”, many people see only that.",
-      {ex:"Marta left prison two years ago. She has applied for 40 jobs. Each form asks: “Do you have a criminal record?” She answers honestly and gets no interviews.\n\nHer record has become a master status. Employers see “ex-prisoner” before “experienced cook”. Labeling theorists worry that this makes it harder to live without crime.", label:"Example: a record as master status"},
+      {ex:"Imagine Marta, who left prison two years ago. She has applied for 40 jobs. Each form asks: “Do you have a criminal record?” She answers honestly and gets no interviews.\n\nHer record has become a master status. Employers see “ex-prisoner” before “experienced cook”. Labeling theorists worry that this makes it harder to live without crime.", label:"Example: a record as master status"},
       "Some governments limit when employers can ask about criminal records. Researchers still debate how well these rules work, and what side effects they have.",
       {h:"Your turn 2"},
       "Labels shape how we see people. In your notes app, rewrite each phrase so that it describes a person first and an act or a situation second. The answers come after the next heading.",
@@ -336,7 +336,7 @@ ICA.addUnit({
         "**[[predictive-policing|Predictive policing]]** uses past crime records to decide where police should patrol."
       ]},
       "Supporters say these tools can be more consistent than human judgment, which also has biases. Critics worry that a tool can turn old patterns into new labels. This is a form of [[algorithmic-bias|algorithmic bias]].",
-      {ex:"1. Police have patrolled District A more than District B for years.\n2. More patrols find more offenses, so records show more crime in A.\n3. A program trained on those records sends even more patrols to A.\n4. The new patrols find more offenses in A, and the records look like proof.\n\nResearchers have shown this kind of loop with computer simulations. The records can grow even if real crime in A and B is the same.", label:"Example: a feedback loop"},
+      {ex:"Imagine a city with two districts.\n1. Police have patrolled District A more than District B for years.\n2. More patrols find more offenses, so records show more crime in A.\n3. A program trained on those records sends even more patrols to A.\n4. The new patrols find more offenses in A, and the records look like proof.\n\nResearchers have shown this kind of loop with computer simulations. The records can grow even if real crime in A and B is the same.", label:"Example: a feedback loop"},
       "There is also a debate about what “fair” means. In 2016 the news organization ProPublica studied one risk tool used in a Florida county. It found that Black defendants who were **not** arrested again had been wrongly scored “high risk” about twice as often as white defendants. The tool’s maker replied that its scores were equally accurate for both groups. Later research showed that when two groups have different arrest rates, a score usually can’t meet both kinds of fairness at the same time.",
       {h:"Your turn 3"},
       "In your notes app, write 3 to 5 sentences: how could a risk score work like a label? A model answer follows.",
@@ -381,7 +381,7 @@ ICA.addUnit({
       {t:"This is a formal positive sanction.", why:"Nothing here is a reward, and the colleagues’ talk is informal."},
       {t:"This is strain theory.", why:"Strain theory explains rule-breaking through a gap between goals and means. It doesn’t describe how a label takes over someone’s identity."}
     ]},
-    {id:"e2u3-l7-x2", after:3, type:"mcq", q:"A city sends more police patrols to the areas with the most recorded crime. A year later, recorded crime has risen in those areas and fallen elsewhere. What is the most careful conclusion?", options:[
+    {id:"e2u3-l7-x2", after:3, type:"mcq", q:"Suppose a city sends more police patrols to the areas with the most recorded crime. A year later, recorded crime has risen in those areas and fallen elsewhere. What is the most careful conclusion?", options:[
       {t:"Part of the change may come from where police looked, so records alone can’t show it.", ok:true, why:"Right. The records can’t show on their own whether real crime changed. More patrols find more offenses. This is the feedback loop: the records can confirm where police already were, as well as where crime is."},
       {t:"Crime moved into those areas from the rest of the city, and the new records prove it.", why:"The records count offenses that police found or were told about. Sending more police somewhere changes what is found."},
       {t:"The patrols failed, because crime went up.", why:"Recorded crime may rise simply because more offenses are found. That doesn’t show real crime rose."},
@@ -445,7 +445,7 @@ ICA.addUnit({
         "**Definitions differ.** Countries define offenses such as burglary or assault differently. Treat comparisons between countries with care."
       ]},
       {h:"Your turn 2"},
-      "Read this invented table for one country. In your notes app, answer the three questions. The answers come after the next heading.",
+      "Read this practice table for one country. In your notes app, answer the three questions. The answers come after the next heading.",
       {table:[
         ["Year","Police-recorded thefts","Survey estimate of thefts"],
         ["2022","40,000","400,000"],
@@ -470,10 +470,10 @@ ICA.addUnit({
         "Did the **way of counting** change?",
         "If someone is blamed, what **evidence** links them to the change?"
       ]},
-      {ex:"Headline: “Burglaries up 25% in Northport!”\n\n1. Count or rate? A count: 800 to 1,000.\n2. Source? Police records.\n3. Period? One year.\n4. Counting change? The article doesn’t say. Check the police notes.\n5. Blame? None.\n\nVerdict: a real rise in recorded burglaries. We don’t yet know if burglary itself rose, or if the town’s population grew.", label:"Example: five questions"},
+      {ex:"Imagine this headline: “Burglaries up 25% in Northport!”\n\n1. Count or rate? A count: 800 to 1,000.\n2. Source? Police records.\n3. Period? One year.\n4. Counting change? The article doesn’t say. Check the police notes.\n5. Blame? None.\n\nVerdict: recorded burglaries did rise. We don’t yet know if burglary itself rose, or if the town’s population grew.", label:"Example: five questions"},
       {h:"Your turn 3"},
       "For each sentence below, write in your notes app: **supported** or **not supported** by the evidence given, and why. The answers follow.",
-      {ex:"(1) Recorded assaults in Eastvale rose from 300 to 330 last year.\n(2) The town’s population grew from 60,000 to 66,000.\n(3) This proves Eastvale has become more violent.\n(4) The rise is caused by young people.", label:"Your turn 3: a short news report"}
+      {ex:"(1) Recorded assaults in Eastvale rose from 300 to 330 last year.\n(2) The town’s population grew from 60,000 to 66,000.\n(3) This proves Eastvale has become more violent.\n(4) The rise is caused by young people.", label:"Your turn 3: a practice news report"}
     ]},
     {h:"Common misconceptions", body:[
       "**Answer to Your turn 3.** (1) Supported: a plain description of a count. (2) Supported: useful context. (3) Not supported: the rate stayed the same, 500 per 100,000 in both years (300 ÷ 60,000 and 330 ÷ 66,000). (4) Not supported: no evidence about who committed the assaults is given.",
@@ -504,7 +504,7 @@ ICA.addUnit({
       {v:600, tol:0.5, why:"That is the rise in the count. Divide it by the starting count to get a percentage."},
       {v:125, tol:0.1, why:"That is the new figure as a percentage of the old one (3,000 ÷ 2,400). The rise is 125% − 100% = 25%."}
     ], hint2:"Subtract the old count from the new one, then divide by the old count."},
-    {id:"e2u3-l1-x6", after:3, type:"spot", q:"A local news story reports on crime figures. Tap every claim that is **not supported** by the evidence given.", ask:"is an unsupported or misleading claim", parts:[
+    {id:"e2u3-l1-x6", after:3, type:"spot", q:"Imagine this local news story about crime figures. Tap every claim that is **not supported** by the evidence given.", ask:"is an unsupported or misleading claim", parts:[
       "“",
       {t:"Police in Port Ellis recorded 6,000 offenses this year, up from 5,000 last year.", flag:false, why:"This is a plain description of the recorded counts. Reporting it is fine."},
       " ",
@@ -559,7 +559,7 @@ ICA.addUnit({
       "Wealth can be **negative**: someone who owes more than they own has negative net worth. Many young people with student loans start adult life this way.",
       "Wealth divides people more deeply than income. It cushions shocks, it can earn more income, and it can be inherited. An OECD study (2018) looked at a range of rich countries. On average, the richest 10% of households held **52%** of all household wealth. The least wealthy 60% held a little over 12%. Wealth was about twice as concentrated as income.",
       {h:"Your turn 1"},
-      "Work out the wealth of two invented people in your notes app. The answers are at the start of the next part.",
+      "Work out the wealth of two imaginary people in your notes app. The answers are at the start of the next part.",
       {ol:[
         "Tomás has savings of 4,000 and a motorbike worth 3,000. He owes 6,500 on a credit card. He earns 2,000 a month.",
         "Hana owns a laptop worth 1,000 and has savings of 2,000. She owes 9,000 on a student loan."
@@ -579,7 +579,7 @@ ICA.addUnit({
       "Caste-like systems have existed in many places. Apartheid South Africa ranked people by law, using racial categories. In feudal Japan, some groups were treated as outcastes from birth. Their descendants (often called buraku people) still face discrimination in some areas.",
       {ex:"The textbook says India’s caste system has been “officially dismantled”. More precisely, India’s 1950 Constitution abolished “untouchability” and banned caste discrimination. It did not abolish caste itself. Caste still shapes many marriages and social networks, and caste discrimination continues. The state lists Scheduled Castes and other groups for reserved places in education, government jobs and legislatures.", label:"Textbook check: caste in India today"},
       {h:"Your turn 2"},
-      "Place each invented society on a scale from **closed** to **open**. Write one reason for each in your notes app. The answers come after the next heading.",
+      "Place each imaginary society on a scale from **closed** to **open**. Write one reason for each in your notes app. The answers come after the next heading.",
       {ol:[
         "In Society P, your family’s group decides your job. Marrying outside the group is forbidden.",
         "In Society Q, about a third of adults are in a different class from their parents. Children of rich families are still more likely to be rich.",
@@ -593,7 +593,7 @@ ICA.addUnit({
       {ex:"Lina trained as an engineer in her home country. After moving abroad, she drives a taxi while her qualifications are checked.\n\nEducation: high. Occupation: lower. Income: lower.\n\nShe has low status consistency. Many migrants are in this position for a time.", label:"Example: low status consistency"},
       "Class also shows in everyday choices. Thorstein Veblen (1899) wrote about **[[conspicuous-consumption|conspicuous consumption]]**: buying things that others can see, mainly to show status. A large logo, an expensive car parked where everyone can see it, or a vacation photo posted online can all signal class.",
       {h:"Your turn 3"},
-      "Write 3 to 5 sentences about an invented person with low status consistency. A model answer follows.",
+      "Write 3 to 5 sentences about an imaginary person with low status consistency. A model answer follows.",
       {list:[
         "Give the person’s education, occupation and income.",
         "Say which measures are high and which are low.",
@@ -667,7 +667,7 @@ ICA.addUnit({
         "**[[intragenerational-mobility|Intragenerational mobility]]** is change within one person’s life. A hotel cleaner who becomes the hotel’s manager 20 years later has moved up within one life."
       ]},
       "Mobility can also be **downward**. A miner who loses his job at 50 and takes lower-paid work has moved down within his life.",
-      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u3-l9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="8" y="8" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="31" text-anchor="middle">Grandparents</text><text class="s" x="106" y="50" text-anchor="middle">rice farmers</text><path class="d-ink" d="M106 66 L106 100" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-gold" x="8" y="104" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="127" text-anchor="middle">Parents</text><text class="s" x="106" y="146" text-anchor="middle">factory workers</text><path class="d-ink" d="M106 162 L106 196" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-lup" x="8" y="200" width="196" height="92" rx="10" stroke-width="2"/><text x="106" y="222" text-anchor="middle">Mei</text><text class="s" x="106" y="242" text-anchor="middle">clerk at 20</text><path class="d-ink" d="M106 248 L106 266" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><text class="s" x="106" y="282" text-anchor="middle">manager at 45</text><text class="s" x="214" y="80">intergenerational</text><text class="s" x="214" y="96">(parents → child)</text><text class="s" x="214" y="176">intergenerational</text><text class="s" x="214" y="192">(parents → child)</text><text class="s" x="214" y="252">intragenerational</text><text class="s" x="214" y="268">(within one life)</text></svg>', alt:"Three stacked boxes. Grandparents were rice farmers. An arrow labeled intergenerational leads to parents, factory workers. Another intergenerational arrow leads to Mei, who was a clerk at 20 and a manager at 45; the arrow inside her box is labeled intragenerational, within one life.", cap:"Mei’s family over three generations. Factories opening and farms using machines also moved many families at once: structural mobility."},
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e2u3-l9-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="8" y="8" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="31" text-anchor="middle">Grandparents</text><text class="s" x="106" y="50" text-anchor="middle">rice farmers</text><path class="d-ink" d="M106 66 L106 100" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-gold" x="8" y="104" width="196" height="56" rx="10" stroke-width="2"/><text x="106" y="127" text-anchor="middle">Parents</text><text class="s" x="106" y="146" text-anchor="middle">factory workers</text><path class="d-ink" d="M106 162 L106 196" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><rect class="d-lup" x="8" y="200" width="196" height="92" rx="10" stroke-width="2"/><text x="106" y="222" text-anchor="middle">Mei</text><text class="s" x="106" y="242" text-anchor="middle">clerk at 20</text><path class="d-ink" d="M106 248 L106 266" stroke-width="2" marker-end="url(#e2u3-l9-a)"/><text class="s" x="106" y="282" text-anchor="middle">manager at 45</text><text class="s" x="214" y="80">intergenerational</text><text class="s" x="214" y="96">(parents → child)</text><text class="s" x="214" y="176">intergenerational</text><text class="s" x="214" y="192">(parents → child)</text><text class="s" x="214" y="252">intragenerational</text><text class="s" x="214" y="268">(within one life)</text></svg>', alt:"Three stacked boxes. Grandparents were rice farmers. An arrow labeled intergenerational leads to parents, factory workers. Another intergenerational arrow leads to Mei, who was a clerk at 20 and a manager at 45; the arrow inside her box is labeled intragenerational, within one life.", cap:"Imagine Mei’s family over three generations. Factories opening and farms using machines also moved many families at once: structural mobility."},
       {ex:"Mei’s grandparents grew rice. Her parents worked in a factory. Mei started as a clerk and became a manager.\n\n• From her grandparents to her parents: upward intergenerational mobility.\n• From her parents to Mei: upward intergenerational mobility.\n• Mei, from clerk to manager: upward intragenerational mobility.", label:"Example: one family, three generations"}
     ]},
     {h:"When the economy moves", body:[
@@ -692,7 +692,7 @@ ICA.addUnit({
       "The OECD’s report *A Broken Social Elevator?* (2018) found low mobility between generations in many countries. It spoke of **sticky floors**, where children of poor families tend to stay low, and **sticky ceilings**, where children of rich families tend to stay high. It estimated that, on average across OECD countries, it could take about **4.5 generations** for the descendants of a low-income family to reach average income.",
       "More unequal countries tend to have less mobility between generations. The economist Alan Krueger called this pattern the **Great Gatsby curve** (2012). It is a correlation. It doesn’t show which one causes the other.",
       {h:"Your turn 2"},
-      "Read this invented table. Each row follows 100 children whose parents were in the **poorest fifth** of their country. In your notes app, answer the questions. The answers come after the next heading.",
+      "Read this imaginary table. Each row follows 100 children whose parents were in the **poorest fifth** of their country. In your notes app, answer the questions. The answers come after the next heading.",
       {table:[
         ["Country","Still in poorest fifth as adults","Reached richest fifth as adults"],
         ["Country P","35 of 100","8 of 100"],
@@ -818,7 +818,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 280"><text class="s" x="170" y="16" text-anchor="middle">GNI per person, US$ (from July 1, 2026)</text><rect class="d-gold" x="20" y="28" width="60" height="58" stroke-width="2"/><rect class="d-lup" x="20" y="90" width="60" height="58" stroke-width="2"/><rect class="d-sage" x="20" y="152" width="60" height="58" stroke-width="2"/><rect class="d-rose" x="20" y="214" width="60" height="58" stroke-width="2"/><text x="94" y="54">High</text><text class="s" x="94" y="72">more than 14,375</text><text x="94" y="116">Upper-middle</text><text class="s" x="94" y="134">4,636 to 14,375</text><text x="94" y="178">Lower-middle</text><text class="s" x="94" y="196">1,176 to 4,635</text><text x="94" y="240">Low</text><text class="s" x="94" y="258">1,175 or less</text></svg>', alt:"Four stacked blocks, from top to bottom. High income: more than 14,375 US dollars of GNI per person. Upper-middle: 4,636 to 14,375. Lower-middle: 1,176 to 4,635. Low: 1,175 or less.", cap:"The World Bank’s four income groups for fiscal year 2027. The blocks are not drawn to scale."},
       "GNI per capita is an **average**. It can rise while many people stay poor, because it says nothing about how income is shared. It also says nothing about health or schooling.",
       {h:"Your turn 1"},
-      "Use the table to place each invented country in an income group. Write your answers in your notes app. The answers are at the start of the next part.",
+      "Use the table to place each imaginary country in an income group. Write your answers in your notes app. The answers are at the start of the next part.",
       {ol:[
         "Country A: GNI per capita of US$980",
         "Country B: US$4,700",
@@ -837,7 +837,7 @@ ICA.addUnit({
       "UNDP puts countries into four groups: very high (0.800 and above), high (0.700 to 0.799), medium (0.550 to 0.699) and low (below 0.550)."
     ]},
     {h:"Same income, different lives", body:[
-      {ex:"Two invented countries have the same income per person, about 6,000 dollars (adjusted for prices).\n\n• Country E: life expectancy 76 years. Children can expect 14 years of school; adults have 10 on average. HDI about 0.73 (high).\n• Country F: life expectancy 62 years. Children can expect 10 years of school; adults have 5 on average. HDI about 0.56 (medium).\n\nSame income, different lives. Public health and schools can make the difference.", label:"Example: same income, different HDI"},
+      {ex:"Two imaginary countries have the same income per person, about 6,000 dollars (adjusted for prices).\n\n• Country E: life expectancy 76 years. Children can expect 14 years of school; adults have 10 on average. HDI about 0.73 (high).\n• Country F: life expectancy 62 years. Children can expect 10 years of school; adults have 5 on average. HDI about 0.56 (medium).\n\nSame income, different lives. Public health and schools can make the difference.", label:"Example: same income, different HDI"},
       "The HDI also has limits. It is an average too, so it hides inequality inside a country. It doesn’t measure unpaid work, freedom or safety."
     ]},
     {h:"Poverty lines", body:[
@@ -870,7 +870,7 @@ ICA.addUnit({
       ]},
       "Describe poor people with respect. People in poverty save, migrate, start businesses and organize. Describing whole regions only through suffering is inaccurate.",
       {h:"Your turn 3"},
-      "Read this invented country profile. Then write 3 to 5 sentences in your notes app: what does its income group show, and what does it hide? A model answer follows.",
+      "Read this imaginary country profile. Then write 3 to 5 sentences in your notes app: what does its income group show, and what does it hide? A model answer follows.",
       {table:[
         ["Measure","Country G"],
         ["GNI per capita","US$5,200 (upper-middle income)"],
@@ -916,7 +916,7 @@ ICA.addUnit({
       {v:82.5, tol:0.01, why:"That’s per person per month (495 ÷ 6). Divide by 30 as well to get a daily figure."},
       {v:0.36, tol:0.01, why:"You divided the number of people by the daily household income. Divide the income by the people: 16.50 ÷ 6."}
     ], hint2:"Divide the monthly amount by 30, then by the number of people."},
-    {id:"e2u3-l3-x7", after:6, type:"spot", q:"A short news item reports on a country’s economy. Tap every claim that is **not supported** or is misleading.", ask:"is an unsupported or misleading claim", parts:[
+    {id:"e2u3-l3-x7", after:6, type:"spot", q:"Imagine this short news item about a country’s economy. Tap every claim that is **not supported** or is misleading.", ask:"is an unsupported or misleading claim", parts:[
       {t:"The country’s GNI per capita rose by 8% last year, according to the national statistics office.", flag:false, why:"A clear figure with a source. Fine to report."},
       " ",
       {t:"So every family in the country is now 8% better off.", flag:true, why:"GNI per capita is an average. It can rise while many households stay the same or get poorer."},
@@ -972,7 +972,7 @@ ICA.addUnit({
       "Critics call the theory **ethnocentric**: it treats Western countries as the model for everyone. It also assumes all countries start from the same place, and it says little about colonial history.",
       {h:"Your turn 1"},
       "Read the case. In your notes app, write two sentences: how would modernization theory explain the problem, and what would it recommend? The answer is at the start of the next part.",
-      {ex:"Valdora (an invented country) earns most of its export income from raw cocoa beans. Most farms are small and use few machines. There are few factories, and most chocolate is made abroad.", label:"Your turn 1: the case"}
+      {ex:"Valdora (an imaginary country) earns most of its export income from raw cocoa beans. Most farms are small and use few machines. There are few factories, and most chocolate is made abroad.", label:"Your turn 1: the case"}
     ]},
     {h:"Dependency theory", body:[
       "**Answer to Your turn 1 (wording can vary).** Modernization theory would say Valdora is at an early stage, with too little investment, technology and industry. It would recommend investing in machines, schools and factories, for example to make chocolate at home, so the economy can “take off”.",
@@ -995,7 +995,7 @@ ICA.addUnit({
       "Unlike classic dependency theory, it expects that countries **can** change position. A periphery country can rise to the semi-periphery, and a core country can decline. But the system as a whole stays unequal.",
       "The main critique: it looks so closely at the world economy that culture, local politics and people’s own choices fade from view. Critics also say it is hard to test, because placing a country in a zone is partly a judgment.",
       {h:"Your turn 2"},
-      "Here is an invented breakdown of where the money goes when a bag of coffee sells for 10.00 in a rich country. Cell A1 will show the grower’s share as a percentage of the price. Cell A2 will show the share kept by roasting and the store together.",
+      "Here is a practice breakdown of where the money goes when a bag of coffee sells for 10.00 in a rich country. Cell A1 will show the grower’s share as a percentage of the price. Cell A2 will show the share kept by roasting and the store together.",
       {table:[
         ["Step (and where it happens)","Share of 10.00"],
         ["Growing the beans (periphery country)","0.90"],
@@ -1014,7 +1014,7 @@ ICA.addUnit({
       {lab:"practice", t:"Formula Lab: Practice sheet"}
     ]},
     {h:"Weighing the evidence", body:[
-      "**Answer to Your turn 2.** (1) A1 shows **9**: the grower gets 9% of the price. (2) A2 shows **72**: roasting and the store keep 72%. (3) Most of the value is added and kept in the core, where the brand, the roasting and the sale happen. The periphery supplies the raw material and keeps a small share. These numbers are invented, but real studies of coffee find a similar pattern.",
+      "**Answer to Your turn 2.** (1) A1 shows **9**: the grower gets 9% of the price. (2) A2 shows **72**: roasting and the store keep 72%. (3) Most of the value is added and kept in the core, where the brand, the roasting and the sale happen. The periphery supplies the raw material and keeps a small share. These are practice numbers, but real studies of coffee find a similar pattern.",
       "So which theory is right? Most researchers today combine them:",
       {list:[
         "**Modernization** ideas help explain why investment in schools, health and infrastructure matters.",
@@ -1129,8 +1129,8 @@ ICA.addUnit({
         "Members often **marry within the group**."
       ]},
       {h:"Your turn 2"},
-      "Read the invented case. In your notes app, name the minority group and the dominant group, and give two features from Wagley and Harris’s list that the case shows. The answers come after the next heading.",
-      {ex:"In the invented country of Merin, the Toli people are 55% of the population. Most Toli speak their own language at home. The Vara people are 45%. Only Vara may own land in the capital, and almost all judges and ministers are Vara. Toli children are born Toli and can’t change it, and they learn early that some jobs are “not for them”.", label:"Your turn 2: the case"}
+      "Read the imaginary case. In your notes app, name the minority group and the dominant group, and give two features from Wagley and Harris’s list that the case shows. The answers come after the next heading.",
+      {ex:"In the imaginary country of Merin, the Toli people are 55% of the population. Most Toli speak their own language at home. The Vara people are 45%. Only Vara may own land in the capital, and almost all judges and ministers are Vara. Toli children are born Toli and can’t change it, and they learn early that some jobs are “not for them”.", label:"Your turn 2: the case"}
     ]},
     {h:"Patterns of relations between groups", body:[
       "**Answer to Your turn 2.** The Toli are the minority group, even though they are the larger group: they have less power and face unequal treatment. The Vara are the dominant group. Features shown: unequal treatment (land and top jobs), involuntary membership (born Toli), a visible cultural trait (their language), and awareness of their lower position (some jobs are “not for them”).",
@@ -1248,7 +1248,7 @@ ICA.addUnit({
       "A 2019 review looked at about 100 field experiments in nine countries in Europe and North America. It found hiring discrimination against non-white groups in all nine. The size of the gap differed a lot between countries.",
       "These studies show discrimination **at the first step**: being invited to an interview. They don’t show what happens at later steps, and they don’t show that every employer discriminates.",
       {h:"Your turn 2"},
-      "Read an invented result: Group A sent 1,000 applications and got 96 callbacks. Group B sent 1,000 identical applications and got 64. Cells A1 and A2 will show each group’s callback rate as a percentage. Cell A3 will show how many times as many callbacks Group A got.",
+      "Read this practice result: Group A sent 1,000 applications and got 96 callbacks. Group B sent 1,000 identical applications and got 64. Cells A1 and A2 will show each group’s callback rate as a percentage. Cell A3 will show how many times as many callbacks Group A got.",
       "In your notes app, write the callback rate for each group, and how many times as many callbacks Group A got. Then write one thing the result does **not** show. The answers come after the next heading.",
       "Open the practice sheet with the button under these steps. Use your browser’s Back button to return here. On the sheet:",
       {ol:[
@@ -1274,7 +1274,7 @@ ICA.addUnit({
       "W. E. B. Du Bois (1868–1963) did some of the first careful studies of race. *The Philadelphia Negro* (1899) used a house-to-house survey to show that problems in a Black neighborhood came from social conditions, not biology. In *The Souls of Black Folk* (1903) he described **[[double-consciousness|double consciousness]]**: “always looking at one’s self through the eyes of others”. See the Codex page {{w-e-b-du-bois|W. E. B. Du Bois}}.",
       {h:"Your turn 3"},
       "Read the case, then write 3 to 5 sentences in your notes app. A model answer follows.",
-      {ex:"In an invented town, people from the Ama minority make up 20% of adults but only 3% of town council employees.", label:"Your turn 3: the case"},
+      {ex:"In an imaginary town, people from the Ama minority make up 20% of adults but only 3% of town council employees.", label:"Your turn 3: the case"},
       {list:[
         "Suggest one possible cause at the level of a belief or attitude.",
         "Suggest one possible cause at the level of an action.",
@@ -1304,7 +1304,7 @@ ICA.addUnit({
       {t:"A landlord telling a caller the apartment is taken after hearing his accent.", b:2, why:"Acting to deny someone housing because of their group is discrimination."},
       {t:"Disliking a neighboring ethnic group without ever having met its members.", b:1, why:"An attitude formed before experience is the root meaning of prejudice (pre-judging)."}
     ], why:"Belief, attitude, action and system are four different things, and each needs a different response."},
-    {id:"e2u3-l4-x6", after:3, type:"spot", q:"A blog post summarizes a hiring study. Tap every claim that **doesn’t follow** from the study described.", ask:"doesn’t follow from the study", parts:[
+    {id:"e2u3-l4-x6", after:3, type:"spot", q:"Imagine this blog post about a hiring study. Tap every claim that **doesn’t follow** from the study described.", ask:"doesn’t follow from the study", parts:[
       {t:"Researchers sent 2,400 résumés to real job ads in three cities.", flag:false, why:"A clear description of the study design. Fine."},
       " ",
       {t:"Each pair of résumés was identical except for the applicant’s name, which signaled ethnicity.", flag:false, why:"This is what makes a field experiment powerful: the name is the only difference."},
@@ -1492,9 +1492,9 @@ ICA.addUnit({
       "The **[[gender-pay-gap|gender pay gap]]** usually compares the **median** earnings of all working women and all working men. It is written as a share of men’s earnings:",
       {ex:"Pay gap = (men’s median − women’s median) ÷ men’s median × 100\n\nMen: 2,500 a month. Women: 2,100 a month.\n(2,500 − 2,100) ÷ 2,500 × 100\n= 400 ÷ 2,500 × 100\n= 16%", label:"Example: a pay gap", mono:true},
       "This raw gap compares all women with all men, across all jobs. It is **not** the same as paying a woman less than a man for the same job. That is a different measure, and it is illegal in many countries.",
-      {fig:'<svg viewBox="0 0 340 226"><text class="s" x="170" y="18" text-anchor="middle">Median monthly pay (illustration)</text><rect class="d-lup" x="20" y="30" width="300" height="36" rx="6" stroke-width="2"/><text x="170" y="53" text-anchor="middle">Men: 2,500</text><rect class="d-sage" x="20" y="76" width="252" height="36" rx="6" stroke-width="2"/><text x="146" y="99" text-anchor="middle">Women: 2,100</text><rect class="d-rose" x="272" y="76" width="48" height="36" rx="6" stroke-width="2"/><text class="s" x="296" y="99" text-anchor="middle">16%</text><text x="20" y="146">The 16% gap has two parts:</text><text class="s" x="28" y="170">• differences in jobs, hours, experience</text><text class="s" x="28" y="192">• an unexplained part, which can</text><text class="s" x="40" y="210">include discrimination</text></svg>', alt:"Two horizontal bars. Men’s median pay is 2,500 and fills the whole width. Women’s median pay is 2,100; the missing part, marked 16%, is the gap. Below: the 16% gap has two parts, differences in jobs, hours and experience, and an unexplained part, which can include discrimination.", cap:"The raw pay gap, and the two kinds of reasons researchers look for. Invented numbers."},
+      {fig:'<svg viewBox="0 0 340 226"><text class="s" x="170" y="18" text-anchor="middle">Median monthly pay (illustration)</text><rect class="d-lup" x="20" y="30" width="300" height="36" rx="6" stroke-width="2"/><text x="170" y="53" text-anchor="middle">Men: 2,500</text><rect class="d-sage" x="20" y="76" width="252" height="36" rx="6" stroke-width="2"/><text x="146" y="99" text-anchor="middle">Women: 2,100</text><rect class="d-rose" x="272" y="76" width="48" height="36" rx="6" stroke-width="2"/><text class="s" x="296" y="99" text-anchor="middle">16%</text><text x="20" y="146">The 16% gap has two parts:</text><text class="s" x="28" y="170">• differences in jobs, hours, experience</text><text class="s" x="28" y="192">• an unexplained part, which can</text><text class="s" x="40" y="210">include discrimination</text></svg>', alt:"Two horizontal bars. Men’s median pay is 2,500 and fills the whole width. Women’s median pay is 2,100; the missing part, marked 16%, is the gap. Below: the 16% gap has two parts, differences in jobs, hours and experience, and an unexplained part, which can include discrimination.", cap:"The raw pay gap, and the two kinds of reasons researchers look for. Practice numbers."},
       {h:"Your turn 2"},
-      "In an invented country, men’s median monthly pay is 3,000 and women’s is 2,610. Men’s pay goes in cell A1, women’s in A2, and the pay gap formula in A3.",
+      "In an imaginary country, men’s median monthly pay is 3,000 and women’s is 2,610. Men’s pay goes in cell A1, women’s in A2, and the pay gap formula in A3.",
       "In your notes app, write the pay gap, and one thing it doesn’t tell you. The answer comes after the next heading.",
       "Open the practice sheet with the button under these steps. Use your browser’s Back button to return here. On the sheet:",
       {ol:[
@@ -1522,7 +1522,7 @@ ICA.addUnit({
         "For each dollar of labor income men earn worldwide, women earn about 51 cents (ILO, 2023)."
       ]},
       {h:"Your turn 3"},
-      "Read this invented time-use table for one country. In your notes app, answer the questions. The answers come after the next heading.",
+      "Read this practice time-use table for one country. In your notes app, answer the questions. The answers come after the next heading.",
       {table:[
         ["Hours per day","Women","Men"],
         ["Paid work","3.5","6.0"],
@@ -1567,12 +1567,12 @@ ICA.addUnit({
       {t:"Biological sex makes women more aggressive than men.", why:"The behavior was identical; only the label changed. That points to social expectations, not biology."},
       {t:"The glass ceiling.", why:"The glass ceiling is a barrier to top positions. This case is about how one act is judged in a meeting."}
     ]},
-    {id:"e2u3-l5-x2", after:1, type:"number", q:"In one country, women’s median monthly earnings are 3,060 and men’s are 3,600. What is the gender pay gap, as a **percentage of men’s earnings**?", answer:15, tol:0.1, unit:"%", why:"Difference: 3,600 − 3,060 = 540. Gap: 540 ÷ 3,600 = 0.15 = **15%**. Pay gaps are conventionally expressed relative to men’s earnings.", wrongs:[
+    {id:"e2u3-l5-x2", after:1, type:"number", q:"In an imaginary country, women’s median monthly earnings are 3,060 and men’s are 3,600. What is the gender pay gap, as a **percentage of men’s earnings**?", answer:15, tol:0.1, unit:"%", why:"Difference: 3,600 − 3,060 = 540. Gap: 540 ÷ 3,600 = 0.15 = **15%**. Pay gaps are conventionally expressed relative to men’s earnings.", wrongs:[
       {v:17.65, tol:0.1, why:"You divided by women’s earnings (540 ÷ 3,060). The convention is to divide by men’s: 540 ÷ 3,600."},
       {v:85, tol:0.1, why:"That’s women’s earnings as a share of men’s (3,060 ÷ 3,600). The gap is what’s left: 100 − 85 = 15."},
       {v:540, tol:0.5, why:"That’s the difference in money. Divide by men’s earnings to turn it into a percentage."}
     ], hint2:"Find the difference, divide by men’s earnings, then multiply by 100."},
-    {id:"e2u3-l5-x5", after:2, type:"spot", q:"A news summary discusses the gender pay gap. Tap every claim that is **not supported** or goes beyond the evidence.", ask:"is unsupported or goes beyond the evidence", parts:[
+    {id:"e2u3-l5-x5", after:2, type:"spot", q:"Imagine this news summary about the gender pay gap. Tap every claim that is **not supported** or goes beyond the evidence.", ask:"is unsupported or goes beyond the evidence", parts:[
       {t:"Official statistics show women’s median hourly pay is 12% below men’s.", flag:false, why:"A clear statistic with a source type. Fine."},
       " ",
       {t:"So women are paid 12% less than men for doing exactly the same job.", flag:true, why:"The raw gap compares all women with all men across different jobs, hours and experience. It is not the same measure as unequal pay for identical work."},
@@ -1651,7 +1651,7 @@ ICA.addUnit({
      {t:"sexual orientation", why:"Sexual orientation is who someone is attracted to. Kai’s appearance tells you nothing about that."},
      {t:"sex", why:"Sex refers to physical differences such as anatomy and chromosomes. Nail polish and hairstyle are social choices."},
      {t:"gender expression", ok:true, why:"Yes. Gender expression is outward presentation, such as clothes and hair. Knowing it doesn’t tell you a person’s identity or orientation."}]},
-   {id:"e2u3-cp09", lesson:"e2u3-l8", level:3, q:"Police in a city patrol Neighborhood A, where most residents belong to an ethnic minority, far more often than Neighborhood B. Recorded drug offenses are higher in A. Which conclusion is most careful?", options:[
+   {id:"e2u3-cp09", lesson:"e2u3-l8", level:3, q:"Suppose police in a city patrol Neighborhood A, where most residents belong to an ethnic minority, far more often than Neighborhood B. Recorded drug offenses are higher in A. Which conclusion is most careful?", options:[
      {t:"Residents of A commit more drug offenses, and the police records prove it", why:"Police records count crimes known to police. More patrols find more offenses, so the records may reflect where police look."},
      {t:"Recorded figures partly reflect where police look. A routine with unequal effects can be systemic even if no one intends harm", ok:true, why:"Right. Recorded crime depends on policing (the dark figure is larger where police look less). Systemic racism is about unequal effects built into routines, not only intentions."},
      {t:"The officers must be personally prejudiced, since that is the only way such a gap can appear", why:"Systemic racism can produce unequal effects without individual prejudice. And the data alone can’t show what officers feel."},
@@ -2568,7 +2568,7 @@ ICA.addUnit({
      {t:"Arrest rates don’t affect risk scores.", why:"Scores are often built from arrest records, so arrest rates matter a lot."}
    ]},
    /* ---- Crime statistics (e2u3-l8) ---- */
-   {id:"e2u3-q05", lesson:"e2u3-l8", level:3, q:"A town’s recorded sexual offenses doubled in two years, but the national victim survey shows no rise. Police had also changed how they record reports. What is the most reasonable conclusion?", options:[
+   {id:"e2u3-q05", lesson:"e2u3-l8", level:3, q:"Suppose a town’s recorded sexual offenses doubled in two years, but the national victim survey shows no rise. Police had also changed how they record reports. What is the most reasonable conclusion?", options:[
      {t:"The rise may mostly reflect changes in reporting or recording.", ok:true, why:"The figures can’t be read as a doubling of offenses. When recording practice changes and the survey shows no rise, recorded crime is measuring counting as much as crime. The UK ONS reported exactly this kind of effect."},
      {t:"Sexual offenses definitely doubled; the survey must be wrong.", why:"Victim surveys capture unreported crime, so a mismatch is a reason for caution, not for dismissing the survey."},
      {t:"Recorded crime and surveys always agree, so there must be a calculation error.", why:"They often diverge because they measure different things in different ways."},
@@ -2777,7 +2777,7 @@ ICA.addUnit({
      {t:"The first is amalgamation, and the second is pluralism, because both groups still exist.", why:"Neither label fits. No new blended group forms in the first, and the second destroys a group’s language instead of respecting it."},
      {t:"Both are expulsion.", why:"No one is forced to leave a territory."}
    ]},
-   {id:"e2u3-q67", lesson:"e2u3-l4", level:2, q:"Researchers find that in one city, people who are seen as belonging to a certain racial group are refused apartments more often, though the group has no biological basis. Which idea explains why the category still has real effects?", options:[
+   {id:"e2u3-q67", lesson:"e2u3-l4", level:2, q:"Suppose researchers find that in one city, people who are seen as belonging to a certain racial group are refused apartments more often, though the group has no biological basis. Which idea explains why the category still has real effects?", options:[
      {t:"The Thomas theorem", ok:true, why:"Right. If people define a situation as real, it is real in its consequences. Landlords act on the category, so it shapes real outcomes, even though it is socially constructed."},
      {t:"Amalgamation", why:"Amalgamation is groups blending into a new group. It doesn’t explain why a constructed category has effects."},
      {t:"The contact hypothesis", why:"The contact hypothesis is about how contact can reduce prejudice."},
@@ -2808,7 +2808,7 @@ ICA.addUnit({
      {t:"Feeling loyal to two countries at the same time", why:"That describes dual or transnational ties. Du Bois meant seeing oneself through the eyes of a society that looks down on you."},
      {t:"Being aware of two theoretical perspectives at once", why:"Double consciousness is about identity under racism, not theory."}
    ]},
-   {id:"e2u3-q35", lesson:"e2u3-l11", level:3, q:"A field experiment sends matched applications to 500 restaurant jobs in one city. Applications with names common in one ethnic minority get fewer callbacks. Which conclusion goes too far?", options:[
+   {id:"e2u3-q35", lesson:"e2u3-l11", level:3, q:"Suppose a field experiment sends matched applications to 500 restaurant jobs in one city. Applications with names common in one ethnic minority get fewer callbacks. Which conclusion goes too far?", options:[
      {t:"Every employer in the country discriminates in hiring.", ok:true, why:"Right, this goes too far. The study shows an average gap among 500 employers in one city and one industry. It can’t label every employer in the country."},
      {t:"There is evidence of discrimination at the callback stage among these employers.", why:"This is a fair conclusion. Matched applications make the name the only difference."},
      {t:"The study says little about pay after people are hired.", why:"This is a fair limit. The method measures callbacks, not later steps."},
@@ -2882,13 +2882,13 @@ ICA.addUnit({
      {t:"Kingsley Davis and Wilbert Moore (1945)", why:"They wrote about stratification."},
      {t:"Edwin Lemert (1951)", why:"Lemert distinguished primary and secondary deviance."}
    ]},
-   {id:"e2u3-q42", lesson:"e2u3-l12", level:3, q:"A study finds that a company pays men and women the same for each job, yet its overall median pay gap is 20%. What is the most likely explanation?", options:[
+   {id:"e2u3-q42", lesson:"e2u3-l12", level:3, q:"Suppose a study finds that a company pays men and women the same for each job, yet its overall median pay gap is 20%. What is the most likely explanation?", options:[
      {t:"Women and men are concentrated in different jobs and levels.", ok:true, why:"For example, there may be fewer women in senior, higher-paid roles. A raw gap can come from occupational segregation and the glass ceiling even when equal pay for equal work is respected."},
      {t:"The figures must be wrong, because equal pay for each job means no overall gap.", why:"The two measures are different; equal pay per job can coexist with a raw gap."},
      {t:"Women are paid less for doing identical jobs.", why:"The study found equal pay for each job, so that’s ruled out here."},
      {t:"The company must be breaking equal pay law.", why:"Equal pay law is about pay for the same or equal work, and the study found that was met. The gap comes from who holds which jobs."}
    ]},
-   {id:"e2u3-q43", lesson:"e2u3-l12", level:2, q:"A researcher finds that older women from ethnic minorities earn less than both older white women and younger minority women. Adding up the separate age, gender and ethnicity gaps doesn’t explain the difference. Which concept is she using?", options:[
+   {id:"e2u3-q43", lesson:"e2u3-l12", level:2, q:"Suppose a researcher finds that older women from ethnic minorities earn less than both older white women and younger minority women. Adding up the separate age, gender and ethnicity gaps doesn’t explain the difference. Which concept is she using?", options:[
      {t:"Intersectionality", ok:true, why:"Right. She looks at how age, gender and ethnicity combine, instead of studying each one alone."},
      {t:"Structural mobility", why:"That is about whole groups moving between classes as the economy changes."},
      {t:"Amalgamation", why:"That is groups blending into a new group."},

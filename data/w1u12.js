@@ -25,7 +25,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · True stories, small subjects ===================== */
   {id:"w1u12-l1", title:"True stories, small subjects", minutes:70,
-   hook:{q:"Femi wants to write a personal essay about his grandmother. Which plan gives him the best start?", options:["Her whole life, from childhood to old age, in about 800 words, with the main events in order","One afternoon when she taught him to bargain at the market","A list of her best qualities, kind, strong, funny and wise, with an example of each"], answer:1,
+   hook:{q:"Imagine that Femi wants to write a personal essay about his grandmother. Which plan gives him the best start?", options:["Her whole life, from childhood to old age, in about 800 words, with the main events in order","One afternoon when she taught him to bargain at the market","A list of her best qualities, kind, strong, funny and wise, with an example of each"], answer:1,
      reveal:"**One afternoon at the market.** A whole life in 800 words can only be a summary, and a summary moves too fast for readers to feel anything. A list of qualities tells readers what to think without showing them. One small moment lets Femi slow down, show his grandmother in action, and think about why it still matters. This lesson shows how to find moments like that."},
    goals:["Explain what a personal essay is, and how it differs from a diary, an autobiography and a memoir","Name the two parts of a personal essay: what happened and what it means","Turn a big topic into one small moment","Write an essay question that gives you something to explore"],
    learn:[
@@ -58,10 +58,10 @@ ICA.addUnit({
       "The American writer and teacher Vivian Gornick named the two parts of personal writing in her 2001 book “The Situation and the Story.” The **situation** is what happened: the events, the place, the people. The **story** is the emotional experience underneath: what the writer feels and comes to understand. Together they are called [[situation-and-story|the situation and the story]].",
       "A piece with only the situation reads like a report: this happened, then this. A piece with only the story reads like advice: life is short, be kind. A personal essay needs both, woven together.",
       {fig:'<svg viewBox="0 0 340 214"><defs><marker id="w12a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-panel" x="8" y="8" width="154" height="84" rx="8" stroke-width="2"/><text x="85" y="32" text-anchor="middle" font-weight="bold">What happened</text><text class="s" x="85" y="52" text-anchor="middle">the situation:</text><text class="s" x="85" y="68" text-anchor="middle">events, place,</text><text class="s" x="85" y="84" text-anchor="middle">people</text><rect class="d-lup" x="178" y="8" width="154" height="84" rx="8" stroke-width="2"/><text x="255" y="32" text-anchor="middle" font-weight="bold">What it means</text><text class="s" x="255" y="52" text-anchor="middle">the story:</text><text class="s" x="255" y="68" text-anchor="middle">what you come</text><text class="s" x="255" y="84" text-anchor="middle">to understand</text><path class="d-ink" d="M85 92 L150 136" stroke-width="2" marker-end="url(#w12a1)"/><path class="d-ink" d="M255 92 L190 136" stroke-width="2" marker-end="url(#w12a1)"/><rect class="d-gold" x="70" y="140" width="200" height="66" rx="8" stroke-width="2"/><text x="170" y="166" text-anchor="middle" font-weight="bold">A personal essay</text><text class="s" x="170" y="186" text-anchor="middle">both, woven together</text></svg>', alt:"A diagram. On the left, a box: What happened, the situation: events, place, people. On the right, a box: What it means, the story: what you come to understand. Arrows from both boxes meet in a box below: A personal essay, both, woven together.", cap:"A personal essay needs what happened and what it means."},
-      "Daniyar wrote about moving to a new country. Here is his first draft:",
+      "Imagine that Daniyar is writing about moving to a new country. Here is his first draft:",
       {ex:"I moved to Canada when I was 24. At first everything was hard. The language was difficult and the weather was cold. I missed my family. Slowly I made friends and found a job. Now I am happy here. Moving to a new country teaches you a lot about yourself.", label:"Before: a whole period, and a lesson anyone could write"},
       {ex:"On my third day in Canada, the bus driver said something I didn’t understand. He said it again, louder. Behind me, a line of people waited in the snow. I held out my open hand with all my coins on it. The driver took two and pushed the rest gently back.\n\nI was ashamed then. Now I think of that driver often. He didn’t sigh or roll his eyes. He took what he needed and let me sit down. I have tried to be that person for newcomers at my own job. I don’t always manage it.", label:"After: one moment, and what it means to him"},
-      "The second version is about one minute at a bus stop. It has fewer facts and more meaning. It also ends with something true and a little uncomfortable (“I don’t always manage it”), which makes readers trust the writer."
+      "The second version is about one minute at a bus stop. It has fewer facts and more meaning. It also ends with a small, uncomfortable admission (“I don’t always manage it”). A line like that can make readers trust a writer."
     ]},
     {h:"Think small", body:[
       "The most common problem in a first personal essay is a subject that is too big. “My childhood” or “My year in Seoul” covers hundreds of days. In 800 words you can only summarize them, and a summary carries little feeling. A small subject lets you slow down and show one moment fully.",
@@ -95,11 +95,11 @@ ICA.addUnit({
        prompt:"Choose one of your three small moments. Freewrite about it for five minutes. Start with “I remember…” and write everything you can see, hear, smell and feel. Don’t stop or fix anything. When the timer ends, mark the one detail you like best.",
        text:"**Five minutes in one moment.**\n\nChoose one of the three moments you circled in Your turn 1.\n\n**Your job:** write without stopping for five minutes. Begin with “I remember…” and, if you get stuck, write those words again and keep going.\n\nWrite what you saw, heard, smelled, touched and tasted. Write what people said, as well as you remember it. Don’t fix spelling or grammar.\n\nWhen the timer ends, read it once and mark the one detail you like best, for example with [*].",
        rubric:["I wrote for the full five minutes","I stayed with one moment","I wrote at least three things I could see, hear, smell, touch or taste","I marked the detail I like best"]},
-      "What people often find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What people often find in Your turn 2.**",
-      {list:["The first minute is often summary (“It was a hot day and I was nervous”). Details start to come in the second or third minute, once the writer stops planning.","Sounds and smells often come back later than pictures, and they are often the strongest details.","The detail people mark is usually small and specific: the color of a plastic bag, a word someone said, a cold coin in the hand.","Some people discover that a different moment is more interesting. That is useful too. Switch if you want to."]},
+      "**What you might find in Your turn 2.**",
+      {list:["Your first minute may be summary (“It was a hot day and I was nervous”). Details may start to come in the second or third minute, once you stop planning.","Sounds and smells may come back later than pictures, and they can be the strongest details.","The detail you mark may be small and specific: the color of a plastic bag, a word someone said, a cold coin in the hand.","You may discover that a different moment is more interesting. That is useful too. Switch if you want to."]},
       "Keep the freewrite. In lesson 2 you will use details like these to build a scene."
     ]},
     {h:"Big topic, small moment", body:[
@@ -193,7 +193,7 @@ ICA.addUnit({
       "Details can also start a whole essay. In “Old China” (1823), Charles Lamb starts with the painted figures on his teacups. From there he moves to a remembered talk with his cousin Bridget about the years when they had little money and every small purchase felt like an event. One object carried a whole story."
     ]},
     {h:"Lucía’s first English class: before and after", body:[
-      "Lucía wrote about her first English class as an adult.",
+      "Suppose Lucía writes about her first English class as an adult.",
       {ex:"My first English class was very stressful. I was nervous because I was the oldest student, and I was afraid to speak. The teacher was nice, though, and she helped me feel better. In the end it was a good experience.", label:"Before: all summary"},
       {ex:"The classroom had twelve desks, and eleven of them were filled with teenagers. I took the last one, by the radiator, which clicked every few seconds like a clock.\n\nThe teacher asked us to say our names and one thing we liked. When it was my turn, my mouth went dry. “I like… cooking?” I said, as if I were asking permission.\n\n“Me too,” she said. “What do you cook?” And for the next two minutes, I forgot I was speaking English.", label:"After: a scene"},
       "The revision never says “nervous,” “stressful” or “nice.” Readers see the full room, hear the clicking radiator, and feel the dry mouth. The teacher’s kindness is in what she does: a real question. The last line shows the change. The scene is longer, but it covers only a few minutes."
@@ -206,7 +206,7 @@ ICA.addUnit({
     ]},
     {h:"Scene or summary?", body:[
       {h:"Your turn 1"},
-      "Read this passage. On paper, label each numbered sentence **scene** or **summary**.",
+      "Read this practice passage. On paper, label each numbered sentence **scene** or **summary**.",
       {ex:"(1) For most of my childhood, we spent August at my aunt’s farm.\n(2) The days were long and mostly the same.\n(3) One morning, my cousin Ade woke me by dropping a live frog on my pillow.\n(4) It sat there, breathing, its throat going in and out.\n(5) The rest of that August went by in swimming and chores.\n(6) After that summer, Ade and I wrote to each other for ten years.", label:"Tevita’s passage"},
       "Answers are at the start of the next part."
     ]},
@@ -323,7 +323,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Reflection: what it means now ===================== */
   {id:"w1u12-l3", title:"Reflection: what it means now", minutes:65,
-   hook:{q:"Chidi’s essay is about the summer his family’s store closed. Which ending is strongest?", options:["“And that summer taught me, more than anything else in my life, that hard work always pays off in the end.”","“In conclusion, life has its ups and downs, and as I learned that summer, we must all accept them.”","“The building sells phones now. I still can’t decide if my father failed, or knew when to stop.”"], answer:2,
+   hook:{q:"Imagine that Chidi is writing an essay about the summer his family’s store closed. Which ending is strongest?", options:["“And that summer taught me, more than anything else in my life, that hard work always pays off in the end.”","“In conclusion, life has its ups and downs, and as I learned that summer, we must all accept them.”","“The building sells phones now. I still can’t decide if my father failed, or knew when to stop.”"], answer:2,
      reveal:"**The ending about the building that sells phones.** It returns to a real place, says what is true now, and shows Chidi still thinking. The first ending gives a lesson that the story doesn’t prove: the store closed despite hard work. The “in conclusion” ending could end any essay at all. This lesson shows how to write reflection that grows out of your story."},
    goals:["Tell apart the you in the story and the you who is writing","Use four kinds of reflection: then, now, still wondering and something larger","Replace a tacked-on moral with honest thinking","Place reflection where it helps: at the start, in the middle or at the end"],
    learn:[
@@ -342,7 +342,7 @@ ICA.addUnit({
       {key:"Reflection is honest thinking, not a lesson for the reader."}
     ]},
     {h:"Amir’s video calls: before and after", body:[
-      "Amir wrote about teaching his father to use video calls. Here is his first draft:",
+      "Picture another writer, Amir, who is writing about teaching his father to use video calls. Here is his first draft:",
       {ex:"Last winter I taught my father to use video calls. It was difficult because he kept pressing the wrong buttons. I had to explain many times. Finally he learned, and now he calls my sister every week. This experience taught me that patience is very important and that you are never too old to learn.", label:"Before: summary and a moral"},
       {ex:"The first time, he held the phone so close to his face that my sister could see only one eye. “Is it working?” he shouted, the way he used to shout into the old phone in the hall.\n\nI explained the green button four times that afternoon. By the fourth time, I was explaining it the way he once explained long division to me: slowly, then less slowly, then with a sigh.\n\nI thought I was teaching him something. Now I’m less sure who was learning. He calls my sister every Sunday. He still holds the phone too close, and she has stopped telling him.", label:"After: a scene, then reflection"},
       "The revision has the same events. But the reflection now grows from details: the sigh he learned from his father, the phone still too close. Readers work out the meaning about patience and families themselves. Amir never has to say “patience is important.”"
@@ -371,8 +371,8 @@ ICA.addUnit({
       {tip:"It is fine to end with what you still don’t know. “I still can’t decide…” is often more honest, and more interesting, than a neat answer."}
     ]},
     {h:"Ending on an image", body:[
-      "Another strong way to end is to return to a detail from the story and let it carry the meaning. Amir’s essay ends with his father holding the phone too close. Daniyar’s could end with the coins in his hand.",
-      {ex:"Ending on a statement: My grandmother taught me to be brave.\nEnding on an image: I still bargain for tomatoes the way she did: one hand on the scale, smiling, not saying a word.", label:"Two endings for Femi’s essay"},
+      "Another strong way to end is to return to a detail from the story and let it carry the meaning. Amir’s essay ends with his father holding the phone too close. Daniyar’s, from lesson 1, could end with the coins in his hand.",
+      {ex:"Ending on a statement: My grandmother taught me to be brave.\nEnding on an image: I still bargain for tomatoes the way she did: one hand on the scale, smiling, not saying a word.", label:"Two possible endings for Femi’s essay (lesson 1)"},
       "An image at the end works when readers have already seen it in the essay. Its meaning has grown as they read. A brand-new image at the end often confuses them.",
       "You can also mix the two: one sentence of reflection, then the image. The Articulation track’s {{story-shape|shape of a spoken story}} ends in a similar way, with a short point."
     ]},
@@ -386,19 +386,19 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "Here is the model market scene from lesson 2, with reflection added in **bold**.",
+      "Here is the practice market scene from lesson 2, with reflection added in **bold**.",
       {ex:"…He walked fast, peeling an orange as he went, and handed me half without turning around. **I didn’t know then whether to trust him. I followed because I had no better plan.**\n\nTen minutes later, I could see the blue roof of the bus station. When I turned to thank him, he was already walking back into the crowd.\n\n**I have been lost in many cities since, and I have always found my way with a map. I have never again been helped by someone who expected nothing. I think about that boy whenever a tourist stops me in my own city, holding out a phone with a map on it. I try to walk them there. I usually don’t think to offer them half an orange.**", label:"A model with reflection added"},
-      {list:["**Then:** “I didn’t know then whether to trust him” shows the experiencing self.","**Now:** the last paragraph shows what the narrating self knows and does today.","**Grown from details:** the orange returns in the last line.","**No moral:** it never says “kindness matters.” The small admission at the end (“I usually don’t think to…”) makes it honest.","Your reflection will be different. Check it against the rubric."]}
+      {list:["**Then:** “I didn’t know then whether to trust him” shows the experiencing self.","**Now:** the last paragraph shows what the narrating self knows and does today.","**Grown from details:** the orange returns in the last line.","**No moral:** it never says “kindness matters.” The small admission at the end (“I usually don’t think to…”) keeps it from sounding like a lesson.","Your reflection will be different. Check it against the rubric."]}
     ]},
     {h:"Then, now, still wondering", body:[
       {h:"Your turn 3"},
       "Choose one of your own small moments from lesson 1. On paper, write three sentences:",
       {ol:["“At the time, I thought…”","“Now I think…” or “Now I know…”","“I still wonder…”"]},
-      "You can use these three lines as notes for the reflection in your final piece in lesson 5. What people often find is at the start of the next part."
+      "You can use these three lines as notes for the reflection in your final piece in lesson 5. What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What people often find in Your turn 3.**",
-      {list:["The “then” sentence is often easiest, because the memory is clear.","The “now” sentence is often where the essay really is. Some people find they think something quite different from what they expected.","The “still wonder” sentence is often the strongest ending. It keeps the essay open, as an attempt should be.","If all three sentences sound the same, the moment may not have changed you much. Try another moment."]}
+      "**What you might find in Your turn 3.**",
+      {list:["The “then” sentence may be the easiest, if the memory is clear.","The “now” sentence may be where the essay really is. You may find that you think something quite different from what you expected.","The “still wonder” sentence may be the strongest ending. It keeps the essay open, as an attempt should be.","If all three sentences sound the same, the moment may not have changed you much. Try another moment."]}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["A tacked-on moral (“This taught me…”)","Specific, honest thinking that could end only this essay"],["A lesson bigger than the story","Stay close to what this moment shows; use “maybe” for larger ideas"],["No reflection at all","Add what you thought then, and what you think now"],["A lecture after every scene","A sentence in the middle, a few at the end"],["A neat answer you don’t believe","Say what you still don’t know"],["A brand-new image in the last line","Return to a detail readers already know"]]}
@@ -492,16 +492,16 @@ ICA.addUnit({
       {tip:"Write a hard paragraph first in your strongest language, then write it again in English. Don’t translate word for word. Ask: how would I say this to a friend in English?"}
     ]},
     {h:"Dressed-up writing: before and after", body:[
-      "Many writers, in any language, think a personal essay needs special “literary” words. The result often sounds like no one at all. Grace wrote about leaving her village for the city:",
+      "Many writers, in any language, think a personal essay needs special “literary” words. The result often sounds like no one at all. Imagine that Grace writes about leaving her village for the city:",
       {ex:"The resplendent dawn illuminated the tranquil village as I embarked upon my momentous journey to the bustling metropolis. My heart was a tempest of emotions, and tears cascaded down my cheeks like a waterfall of sorrow.", label:"Before: dressed up"},
       {ex:"At five in the morning, the village was still dark. My mother walked me to the bus with a bag of boiled eggs, still warm. I cried for the first hour. Then I ate all six eggs.", label:"After: plain and exact"},
-      "The second version has no rare words. But it has a time, a person, a specific gift and a small, funny truth at the end. That last line is voice: only Grace would notice and admit it.",
+      "The second version has no rare words. But it has a time, a person, a specific gift and a small, funny admission at the end. That last line is voice: it sounds like one particular person.",
       {table:[["Dressed-up","Plain and exact"],["embarked upon my journey","got on the bus"],["a tempest of emotions","I didn’t know if I was happy or sad"],["tears cascaded down my cheeks","I cried for the first hour"],["the bustling metropolis","the city"]]},
       "Watch for [[cliche|clichés]] too (“tears like a waterfall,” “my heart skipped a beat”). They are the opposite of voice: phrases everyone has already used."
     ]},
     {h:"Undress a paragraph", body:[
       {h:"Your turn 1"},
-      "On paper, rewrite this paragraph in plain, exact words. Keep the meaning. Add one specific detail that could be true; this is practice.",
+      "On paper, rewrite this practice paragraph in plain, exact words. Keep the meaning. Add one specific detail that could be true; this is practice.",
       {ex:"My father was an extraordinarily magnanimous individual who always endeavored to assist those less fortunate than himself. His benevolence knew no bounds, and his heart was as vast as the ocean. Every day, he would commence his labors at an exceedingly early hour.", label:"Mateo’s paragraph"},
       "An example is at the start of the next part."
     ]},
@@ -521,11 +521,11 @@ ICA.addUnit({
        prompt:"Tap “Bring in a draft” and choose your starting piece or your scene with reflection. Listen to it read aloud. Type [me] after each sentence that sounds like you, and [not me] after each one that sounds like a textbook, a card or a translation. Then rewrite two of the [not me] sentences so they sound like you.",
        text:"**Listen for your voice.**\n\nTap “Bring in a draft” and choose one of your pieces: “Starting task: a small true moment” (Unit 12 · Lesson 1) or “Your turn 2: add reflection” (Unit 12 · Lesson 3).\n\n**Your job:**\n\nFirst, listen to it read aloud once, without stopping.\nTyping stops the reading, so mark from memory: after each sentence that sounded like you, type [me]. After each one that didn’t, type [not me]. Then listen again to check your marks.\nNext, rewrite two of the [not me] sentences in plain, exact words, the way you would say them to a friend.\nFinally, listen once more, and delete the [me] and [not me] marks.",
        rubric:["I listened to my piece at least twice","I marked sentences that sound like me and ones that don’t","I rewrote two sentences in plain, exact words","I removed at least one cliché or dressed-up phrase, if I had one","I deleted the [me] and [not me] marks at the end"]},
-      "What people often find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What people often find in Your turn 2.**",
-      {list:["The [not me] sentences are often the openings and the endings, where writers try hardest to sound impressive or wise.","Sentences with details are usually [me]. Sentences that sum up feelings are often [not me].","Some writers find their English voice is simpler than their voice in their first language, and like it better.","A computer voice reads without feeling, so a sentence that still sounds good from it is usually a strong sentence."]}
+      "**What you might find in Your turn 2.**",
+      {list:["Your [not me] sentences may be the opening and the ending, where it is tempting to sound impressive or wise.","Sentences with details may be [me]. Sentences that sum up feelings may be [not me].","If English isn’t your first language, your English voice may be simpler than your other voice. You may even like it better.","A computer voice reads without feeling, so a sentence that still sounds good from it is usually a strong sentence."]}
     ]},
     {h:"Humor, distance and hard subjects", body:[
       "Two more choices shape your voice: how light you are, and how close you stand to your subject.",
@@ -545,7 +545,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Version 1:\nHi Ms. Ruiz, I locked myself out of Apartment 4B at about 7 p.m. today. My keys are inside, on the kitchen table. Could you or someone from the building office bring the spare key? I will wait in the lobby until it comes. Thank you.\n\nVersion 2:\nThe door clicked shut behind me at seven, and I heard my keys land on the kitchen table: a small, satisfied sound, like a cat finishing its dinner. I stood in the hallway in one sock, holding a bag of trash, and wondered how to explain this to the building manager for the second time this year.", label:"A model in two voices (Version 1 is to Ms. Ruiz, the building manager)"},
-      {list:["**Version 1** is clear and short. It has the facts, the request and nothing else. That is the right voice for a note.","**Version 2** has a time, a sound, a strange comparison (the keys like a cat), one sock and a small, funny admission at the end.","**Both are honest.** Only the choices changed: what to notice, how close to stand, how light to be."]}
+      {list:["**Version 1** is clear and short. It has the facts, the request and nothing else. That is the right voice for a note.","**Version 2** has a time, a sound, a strange comparison (the keys like a cat), one sock and a small, funny admission at the end.","**Both tell about the same moment.** Only the choices changed: what to notice, how close to stand, how light to be."]}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Rare words to sound “literary”","Plain words and exact details"],["Clichés (“my heart skipped a beat”)","An image of your own, or a plain statement"],["Copying another writer’s style","Notice what they do, then write as yourself"],["Apologizing for your English","Clear, simple English is a strong voice"],["Jokes at someone else’s pain","Laugh at yourself and at situations"],["Writing about a raw, painful event before you are ready","Choose another moment for now; you can come back later"]]}
@@ -613,7 +613,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Writing about real people fairly ===================== */
   {id:"w1u12-l5", title:"Writing about real people fairly", minutes:70,
-   hook:{q:"Kemal is writing about the year his older brother stopped speaking to him. What is the fairest approach?", options:["Leave his brother out of the essay completely, even where the story needs him","Make his brother the villain, because it is Kemal’s own story to tell","Tell his side, show his brother’s actions, and don’t guess his motives"], answer:2,
+   hook:{q:"Imagine that Kemal is writing about the year his older brother stopped speaking to him. What is the fairest approach?", options:["Leave his brother out of the essay completely, even where the story needs him","Make his brother the villain, because it is Kemal’s own story to tell","Tell his side, show his brother’s actions, and don’t guess his motives"], answer:2,
      reveal:"**Tell his side fairly, without guessing his brother’s motives.** Kemal can’t tell this story without his brother, so leaving him out isn’t possible. But Kemal doesn’t know what was in his brother’s mind. He can show what his brother did and said, give him his best possible reason, and keep private details private. This lesson shows how to write about real people in a way you could defend if they read it."},
    goals:["Explain the nonfiction promise, and how to signal uncertainty, changed names and combined events","Write fair portraits that show actions instead of labels","Protect other people’s privacy, and know when to ask before you share","Write and compare your final piece"],
    learn:[
@@ -628,13 +628,13 @@ ICA.addUnit({
       "Memory isn’t a video recording. Since the British psychologist Frederic Bartlett published his memory experiments in 1932, psychologists have shown that people rebuild a memory when they recall it, and often fill gaps without noticing. Two people at the same dinner may remember it very differently, and both may be sincere.",
       "So the promise isn’t “every detail is exact.” It is “I am telling it as truly as I can, and I will tell you when I am unsure.”",
       {list:["**Signal uncertainty:** “I remember it as…,” “My sister says it was June; I remember snow.”","**Don’t invent events, people or words** and present them as true. Lesson 2’s [[reconstructed-dialogue|reconstructed dialogue]] gives the sense of real words; it doesn’t create new ones.","**Say when you change things.** If you change names, combine several people into one ([[composite-character|a composite character]]) or tell events from two summers as one, say so in a short note at the start or end."]},
-      {ex:"Some names and details in this essay have been changed. The two summers I spent on the farm are told here as one.", label:"A short note to readers"},
+      {ex:"Some names and details in this essay have been changed. The two summers I spent on the farm are told here as one.", label:"Example: a short note to readers"},
       {fig:'<svg viewBox="0 0 340 344"><defs><marker id="w12a5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-panel" x="10" y="8" width="180" height="54" rx="8" stroke-width="2"/><text x="100" y="31" text-anchor="middle">Is it true, as far</text><text x="100" y="50" text-anchor="middle">as I remember?</text><path class="d-ink" d="M190 35 H210" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="200" y="27" text-anchor="middle">no</text><rect class="d-rose" x="214" y="12" width="116" height="46" rx="8" stroke-width="2"/><text class="s" x="272" y="31" text-anchor="middle">Cut it, or say</text><text class="s" x="272" y="48" text-anchor="middle">you aren’t sure</text><path class="d-ink" d="M100 62 V76" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="112" y="74">yes</text><rect class="d-panel" x="10" y="80" width="180" height="54" rx="8" stroke-width="2"/><text x="100" y="103" text-anchor="middle">Is it my story</text><text x="100" y="122" text-anchor="middle">to tell?</text><path class="d-ink" d="M190 107 H210" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="200" y="99" text-anchor="middle">no</text><rect class="d-rose" x="214" y="84" width="116" height="46" rx="8" stroke-width="2"/><text class="s" x="272" y="103" text-anchor="middle">Tell only</text><text class="s" x="272" y="120" text-anchor="middle">your part</text><path class="d-ink" d="M100 134 V148" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="112" y="146">yes</text><rect class="d-panel" x="10" y="152" width="180" height="54" rx="8" stroke-width="2"/><text x="100" y="175" text-anchor="middle">Have I protected</text><text x="100" y="194" text-anchor="middle">their privacy?</text><path class="d-ink" d="M190 179 H210" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="200" y="171" text-anchor="middle">no</text><rect class="d-rose" x="214" y="156" width="116" height="46" rx="8" stroke-width="2"/><text class="s" x="272" y="175" text-anchor="middle">Change details,</text><text class="s" x="272" y="192" text-anchor="middle">ask, or cut it</text><path class="d-ink" d="M100 206 V220" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="112" y="218">yes</text><rect class="d-panel" x="10" y="224" width="180" height="54" rx="8" stroke-width="2"/><text x="100" y="247" text-anchor="middle">Is the portrait fair</text><text x="100" y="266" text-anchor="middle">if they read it?</text><path class="d-ink" d="M190 251 H210" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="200" y="243" text-anchor="middle">no</text><rect class="d-rose" x="214" y="228" width="116" height="46" rx="8" stroke-width="2"/><text class="s" x="272" y="247" text-anchor="middle">Show actions,</text><text class="s" x="272" y="264" text-anchor="middle">not labels</text><path class="d-ink" d="M100 278 V292" stroke-width="2" marker-end="url(#w12a5)"/><text class="s" x="112" y="290">yes</text><rect class="d-sage" x="10" y="296" width="180" height="42" rx="8" stroke-width="2"/><text x="100" y="322" text-anchor="middle" font-weight="bold">Share it</text></svg>', alt:"A flow chart with four questions in a column. Is it true, as far as I remember? If no: cut it, or say you aren’t sure. Is it my story to tell? If no: tell only your part. Have I protected their privacy? If no: change details, ask, or cut it. Is the portrait fair if they read it? If no: show actions, not labels. If all four answers are yes: share it.", cap:"Four questions to ask before a real person goes into your essay."}
     ]},
     {h:"Fair portraits", body:[
       "It is easy to make people in your story into heroes or villains. Real people are more mixed, and readers know it. A one-sided portrait makes readers trust the writer less.",
       {list:["**Show actions instead of labels.** “My selfish aunt” is a judgment. “My aunt took the last piece of cake and said she was saving it for me” shows something, and readers can judge.","**Don’t guess at motives as if they were facts.** “She did it to hurt me” claims to know someone’s mind. “I thought she did it to hurt me” is honest.","**Give people their best possible reason.** “Maybe he was frightened too” makes your essay fairer and often more interesting.","**Be as honest about yourself.** Include your own mistakes. Readers trust a narrator who isn’t always right."]},
-      "Marisol wrote about an aunt who lived with her family for a year.",
+      "Imagine that Marisol is writing about an aunt who lived with her family for a year.",
       {ex:"My aunt Rosa was a cold, selfish woman who made our lives miserable. She criticized everything my mother did, just to feel superior.", label:"Before: labels and guesses"},
       {ex:"My aunt Rosa reorganized our kitchen on her first morning. By lunch, the spices were in alphabetical order, and my mother couldn’t find the salt. “I am only helping,” Rosa said, and I believed she meant it. Years later, my mother told me Rosa had just lost her own house. I think now that our kitchen was the only thing she could still control.", label:"After: actions, and a possible reason"},
       "The revision still shows the trouble Rosa caused. But it shows what she did, lets her speak, and offers a reason without claiming to be certain (“I think now”). Readers believe this version more, and Rosa could read it without feeling attacked.",
@@ -642,7 +642,7 @@ ICA.addUnit({
     ]},
     {h:"Find the unfair lines", body:[
       {h:"Your turn 1"},
-      "Read Olga’s draft about a former roommate. On paper, mark each numbered sentence **fair** or **unfair**. Then rewrite the unfair ones.",
+      "Suppose Olga is writing about a former roommate. Read her draft. On paper, mark each numbered sentence **fair** or **unfair**. Then rewrite the unfair ones.",
       {ex:"(1) My roommate Dana was the laziest person I have ever met.\n(2) For three months, the dishes she used stayed in the sink until I washed them.\n(3) She obviously did it to make me angry.\n(4) One night I found a note on the fridge: “Sorry. Exams. Will do them Friday.”\n(5) She didn’t do them on Friday.\n(6) Everyone who knew her agreed she was selfish.", label:"Olga’s draft"},
       "Answers are at the start of the next part."
     ]},
@@ -672,24 +672,25 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"A model final piece", body:[
+      "Imagine that Femi has now written the essay about his grandmother from lesson 1. It might look like this:",
       {ex:"My grandmother never raised her voice at the market. That was the first thing I noticed, the summer I was eleven and finally allowed to carry the basket.\n\nAt the tomato stall, the seller named a price. My grandmother said nothing. She picked up one tomato, turned it slowly in her hand, and put it back. Then she picked up another. The seller named a lower price. She smiled at him, the way she smiled at babies on the bus, and put a coin in his hand.\n\n“You didn’t even argue,” I said on the way home.\n\n“Why argue?” she said. “He knows what they’re worth. I only had to wait.”", label:"A model final piece, part 1: the scene"},
     ]},
     {h:"A model final piece, continued", body:[
       {ex:"My mother says it was onions, not tomatoes. She may be right. I remember tomatoes, the coin, and how heavy the basket was.\n\nAt the time, I thought she was playing a trick. Now I think she was doing something I still find hard: staying quiet long enough for other people to be fair. I have tried it in meetings, with mixed results. I usually speak too soon.\n\nI still buy tomatoes the way she did. I pick one up, turn it slowly, and put it back. The sellers in my city never lower their prices. But I have started to like the waiting.", label:"A model final piece, part 2: memory and reflection (about 215 words in all)"},
     ]},
     {h:"Why the model works", body:[
-      {list:["**One moment, as a scene:** it has one stall, one price and one coin.","**It has two lines of reconstructed dialogue,** and both are short and believable.","**The nonfiction promise:** the writer admits that their mother remembers it differently.","**Reflection:** then (“a trick”), now (“staying quiet long enough”), and an honest admission (“I usually speak too soon”).","**Voice:** it uses plain words, one comparison only this writer would make (babies on the bus), and gentle humor about meetings.","**Fair to everyone:** the seller is not a fool, and the grandmother is not a saint.","**It ends on an image** readers already know: turning a tomato."]},
-      "Your piece will be different. Check it against the rubric, not against this model."
+      {list:["**One moment, as a scene:** it has one stall, one price and one coin.","**It has two lines of reconstructed dialogue,** and both are short and believable.","**A way to handle memory:** the line about onions shows how a writer can admit that two people remember a moment differently.","**Reflection:** then (“a trick”), now (“staying quiet long enough”), and a small admission (“I usually speak too soon”).","**Voice:** it uses plain words, one fresh comparison (babies on the bus), and gentle humor about meetings.","**Fair to everyone:** the seller is not a fool, and the grandmother is not a saint.","**It ends on an image** readers already know: turning a tomato."]},
+      "This model was written for practice, so nothing in it had to happen. In your own piece, every event must be one you remember. Check your piece against the rubric, not against this model."
     ]},
     {h:"Compare your two pieces", body:[
       {h:"Your turn 3"},
       "Open your final piece in the lab and tap “⇄ Before and after” at the top of the task. “Both texts” shows your starting piece beside it, and “Changes marked” shows what changed. Then answer on paper or in notes:",
       {ol:["How much time does each version cover: years, a day, a few minutes?","Find the scene in each version. Where does time slow down?","Underline the reflection in each version. Is there a tacked-on moral in either one?","Read both aloud. Which sounds more like you?","Check the people in each version. Is anyone labeled instead of shown?"]},
-      "What many people notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What many people notice in Your turn 3.**",
-      {list:["Starting pieces often cover a longer stretch of time. Final pieces usually focus on one scene.","Starting pieces often end with a sentence like “It was an important experience for me.” Final pieces more often end with an image or an open question.","Some final pieces are longer, because the scene has details. Some are shorter, because the summary was cut. Both are fine.","People in the final pieces are more often shown doing and saying things, and less often described with labels.","Many writers say the final piece sounds more like them, even with simpler words."]},
+      "**What you might notice in Your turn 3.**",
+      {list:["Your starting piece may cover a longer stretch of time. Your final piece may focus on one scene.","Your starting piece may end with a sentence like “It was an important experience for me.” Your final piece may end with an image or an open question.","Your final piece may be longer, because the scene has details, or shorter, because you cut the summary. Both are fine.","In your final piece, you may show people doing and saying things more, and label them less.","The final piece may sound more like you, even with simpler words."]},
       "Whatever you found, you can now take a true moment, write it as a scene, think about it on the page, and share it fairly. Unit 13 turns to fiction, where you can use the same scene skills for stories you invent."
     ]},
     {h:"Common mistakes", body:[
@@ -699,7 +700,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"w1u12-l5-x1", after:1, type:"mcq", q:"Which choice keeps the nonfiction promise?", options:[
-      {t:"Adding a dramatic car accident that didn’t happen, to make the essay more exciting", why:"An invented event presented as true breaks the promise."},
+      {t:"Adding a dramatic car accident that didn’t happen, to make the essay more exciting", why:"The accident never happened, so presenting it as true breaks the promise."},
       {t:"Giving a friend a speech about her feelings that she never made", why:"That invents words and opinions she never shared."},
       {t:"Changing a coworker’s name, and saying in a note that names have been changed", ok:true, why:"A change readers are told about keeps the promise, and protects the coworker."},
       {t:"Telling events from three different years as one evening, with no note", why:"Compressing time can be fine, but readers should be told."}]},
@@ -739,11 +740,11 @@ ICA.addUnit({
       ["Two summers are told as one","Add a short note saying so","The change is noted, and readers forgive what they are told."],
       ["“My lazy brother”","Show what he did instead","This is fair: it shows actions, not labels."],
       ["The writer isn’t sure it happened in June","“I remember it as June”","True writing says when the writer is unsure."]]},
-    {id:"w1u12-l5-x8", after:9, type:"mcq", q:"In the model final piece, why does the writer include “My mother says it was onions, not tomatoes”?", options:[
-      {t:"To show that the mother has a bad memory", why:"The writer says “She may be right.” It isn’t an attack."},
-      {t:"To keep the nonfiction promise by admitting that memories differ", ok:true, why:"It tells readers the writer is honest about what they remember, which makes them trust the rest."},
-      {t:"To add a second subject to the essay", why:"It is one sentence about memory, not a new subject."},
-      {t:"Because every personal essay must include at least one other person’s view of events", why:"There is no such rule. Here it serves honesty."}]}
+    {id:"w1u12-l5-x8", after:9, type:"mcq", q:"The model final piece has the line “My mother says it was onions, not tomatoes.” What does a line like this do in a true essay?", options:[
+      {t:"It shows that the mother has a bad memory", why:"The writer says “She may be right.” It isn’t an attack."},
+      {t:"It helps keep the nonfiction promise by admitting that memories differ", ok:true, why:"In a true essay, it tells readers where a memory is uncertain, which helps them trust the rest."},
+      {t:"It adds a second subject to the essay", why:"It is one sentence about memory, not a new subject."},
+      {t:"It follows a rule that every essay must include another person’s view of events", why:"There is no such rule. A line like this serves honesty."}]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later. Don’t paste private or confidential text into online tools.",
      tasks:[
@@ -801,7 +802,7 @@ ICA.addUnit({
       {t:"Write personal essays only in Zulu", why:"He can if he wants to, but simple English is no reason to stop."}]},
     {id:"w1u12-cp09", lesson:"w1u12-l5", level:2, q:"Which choice keeps the nonfiction promise?", options:[
       {t:"Inventing a brother to make the story richer", why:"It presents an invented person as real."},
-      {t:"Making up a quote that sounds like something a friend might say", why:"Invented words presented as real."},
+      {t:"Making up a quote that sounds like something a friend might say", why:"It presents words nobody said as real."},
       {t:"Combining two people into one without telling readers", why:"Changes should be noted."},
       {t:"Writing “I remember it as winter, but my cousin says spring.”", ok:true, why:"It signals honestly that memories differ."}]},
     {id:"w1u12-cp10", lesson:"w1u12-l5", level:2, q:"Which sentence presents a guess about a motive as a fact?", options:[
@@ -898,7 +899,7 @@ ICA.addUnit({
       {t:"A claim and the evidence for it", why:"That is the shape of persuasive writing."}]},
     {id:"w1u12-q02", lesson:"w1u12-l1", level:1, q:"What is creative nonfiction?", options:[
       {t:"True writing that uses story tools such as scenes, details and voice", ok:true, why:"Personal essays and memoirs belong to it."},
-      {t:"Invented stories that feel true", why:"That is fiction."},
+      {t:"Made-up stories that feel true", why:"That is fiction."},
       {t:"News reports about real events", why:"News reports are nonfiction, but they keep the writer’s story and voice out."},
       {t:"Poems about the writer’s own life and family, and no other kind of writing", why:"It is too narrow. Creative nonfiction is mostly prose."}]},
     {id:"w1u12-q03", lesson:"w1u12-l1", level:2, q:"Kwame’s draft covers five years of playing in a band, in 800 words. What would help most?", options:[

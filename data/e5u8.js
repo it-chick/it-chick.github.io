@@ -578,7 +578,7 @@ ICA.addUnit({
     ]},
     {h:"News and policy language", body:[
       "News headlines have their own grammar, often called headlinese. Passive headlines drop *be* and keep the past participle: *Man shot, Three hurt in crash, Mayor questioned*. These are passives with no *be* and no agent. Active headlines use the present tense for past events: *Driver hits cyclist*. The space is short, and the receiver is often the story.",
-      "Headlines show how choice of subject changes the picture. Both of these are true descriptions of the same invented event.",
+      "Headlines show how choice of subject changes the picture. Suppose these two describe the same event, and both are true.",
       {table:[["Headline","Who is first"],["*Pedestrian struck by car*","The pedestrian. A car, not a driver, is the agent."],["*Driver hits pedestrian*","The driver."],["*Cyclist injured in collision*","The cyclist. The collision has no doer."],["*Two vehicles collide*","The vehicles. The people disappear."]]},
       "Reporters often do not know who did something when they publish, so a passive can be accurate. Reporters also choose a subject for brevity and for the angle. Psychology experiments suggest that such choices can matter. In one well-known study, Fausey and Boroditsky (2010) found that English speakers gave more blame and higher fines when an accident was described with a doer (*she ignited the napkin*) than without one (*the napkin ignited*). Results depend on the wording and the case, so treat this as a reason to read carefully, not a law.",
       "Policy and corporate language use the same tools. *Decisions will be reviewed*, *Layoffs are expected* and *An error occurred* tell the reader what will happen and not who decides. A reader can ask who will review, who expects the layoffs and who made the error.",
@@ -627,7 +627,7 @@ ICA.addUnit({
       ["The vase broke.","A non-agentive verb","The verb *break* here has no room for a doer."],
       ["The situation developed.","A vague subject","*The situation* takes the place of a person or group."]
     ]},
-    {id:"e5u8-l5-x4", type:"spot", q:"Cheska is reading an invented incident report about a storm. Tap each sentence where **a person or group must have acted, but is not named**.", ask:"leaves out a doer who must exist", parts:[
+    {id:"e5u8-l5-x4", type:"spot", q:"Cheska is reading an incident report about a storm. Tap each sentence where **a person or group must have acted, but is not named**.", ask:"leaves out a doer who must exist", parts:[
       {t:"The gate was left open.", flag:true, why:"A person left it open, and the report does not say who."}, " ", {t:"Rain fell for two days.", flag:false, why:"No person is needed. Rain is a natural event."}, " ", {t:"The warning was sent late.", flag:true, why:"Someone sent it. The report does not say who or why it was late."}, " ", {t:"The river rose by two meters.", flag:false, why:"A natural event with no person needed."}, " ", {t:"Residents were told to stay home.", flag:true, why:"Someone told them. The report does not say who."}
     ]},
     {id:"e5u8-l5-x5", type:"number", q:"How many of these six sentences do **not** name the doer? 1) The window was broken. 2) Mei broke the window. 3) The window broke. 4) The window was broken by a child. 5) There was a breakage. 6) A child broke the window.", answer:3, tol:0, unit:"sentences", why:"Sentences 1, 3 and 5 do not name the doer. In sentence 1, the passive has no agent. In 3, *broke* has no doer. In 5, the verb became a noun. Sentences 2, 4 and 6 name Mei or the child.", wrongs:[
@@ -1125,7 +1125,7 @@ ICA.addUnit({
      ["*There was a failure of oversight.*","Right. The verb *fail* became a noun, and no doer is named."],
      ["*We missed the deadline.*","*We* is the doer."],
      ["*Mei broke the window.*","*Mei* is the doer."]]),
-   Q("e5u8-q44","e5u8-l5",3,"Two headlines describe one invented event: *Pedestrian struck by car* and *Driver hits pedestrian*. What is the best comment?",0,[
+   Q("e5u8-q44","e5u8-l5",3,"Suppose two headlines describe the same event: *Pedestrian struck by car* and *Driver hits pedestrian*. What is the best comment?",0,[
      ["Both can be true; they put different people first","Right. The grammar of each places a different person or thing as the subject."],
      ["Only the first headline is grammatical English","Both are grammatical."],
      ["Only the second headline is accurate","Both can describe the same event accurately."],

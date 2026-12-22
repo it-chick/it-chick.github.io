@@ -46,7 +46,7 @@ ICA.addUnit({
       "Before you learn anything new, recolor one design. In lesson 11 you will do the same task again, and the Design Lab will show the two versions side by side. Don’t study first. Do what feels right today.",
       {lab:"design", tool:"poster", task:"d1u4-l1-s0", start:"social-square", textLabel:"Your brief", t:"Starting task: recolor the Repair Café post",
        prompt:"Recolor the square Repair Café post. Change only the colors: the background, the text, and the picture at the top. Make it feel welcoming and make every line easy to read. Work quickly, then save.",
-       text:"**Starting task: recolor the Repair Café post.**\n\nA repair café is a free event where volunteers help people fix broken things: lamps, clothes, bicycles, toasters. The library hall hosts one every month. The organizers want a square post for social media.\n\n**Your task:** the lab opens their post. Keep the words, sizes and positions. Change only the **colors**:\n\n· the page background (under **Page and grid**, tap **Background**)\n· the color of each text block (tap the text, then **Color**)\n· the picture at the top (tap it, then choose under **Pattern colors**: **Grays only**, **Custom** two colors, or **My palette** if you made one in the Color Studio)\n\n**Aim:** the post should feel friendly and welcoming, and every line should be easy to read on a phone.\n\nThere is no wrong answer. In lesson 11 you will recolor the same post again and compare.",
+       text:"**Starting task: recolor the Repair Café post.**\n\nA repair café is a free event where volunteers help people fix broken things: lamps, clothes, bicycles, toasters. Imagine a library hall that hosts one every month. The organizers want a square post for social media.\n\n**Your task:** the lab opens their post. Keep the words, sizes and positions. Change only the **colors**:\n\n· the page background (under **Page and grid**, tap **Background**)\n· the color of each text block (tap the text, then **Color**)\n· the picture at the top (tap it, then choose under **Pattern colors**: **Grays only**, **Custom** two colors, or **My palette** if you made one in the Color Studio)\n\n**Aim:** the post should feel friendly and welcoming, and every line should be easy to read on a phone.\n\nThere is no wrong answer. In lesson 11 you will recolor the same post again and compare.",
        rubric:["Every line of text is easy to read","The colors feel friendly and welcoming","One color leads and the others support it","The date and time are easy to find","I saved my design in the lab"]},
       "Tap a text block to select it. Its **Color** choices appear beside the page (on a phone, below it): **Basic colors**, **Used on this page** and **Custom color**. If you get stuck, tap **?** for help. When you finish, check only the rubric points that are true for you, and keep your design."
     ]},
@@ -94,7 +94,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Step 3: the gray on black looks lighter than the gray on white.\n\nStep 4: to make them look equal, I made the gray on black darker. At #6E6E6E they looked about the same to me. That is a big change: the two codes are clearly different.\n\nStep 5: the beige on orange looked bluish and gray; on blue it looked warmer, almost pink.", label:"Model answer to Your turn 2"},
-      "Your number will be different, because people see slightly differently and screens differ. Most people need a clearly darker gray on the dark side. That is the point: **equal codes don’t always look equal**, and the effect is strong enough to matter on a real poster or screen."
+      "Your number will be different, because people see slightly differently and screens differ. You will probably need a clearly darker gray on the dark side. That is the point: **equal codes don’t always look equal**, and the effect is strong enough to matter on a real poster or screen."
     ]},
     {h:"Color constancy", body:[
       "Here is the opposite surprise. A white sheet of paper sends back yellowish light under a warm lamp and bluish light in the shade. Yet you still see it as white. The brain estimates the light in the scene and partly removes it. This is **[[color-constancy|color constancy]]**.",
@@ -111,11 +111,11 @@ ICA.addUnit({
         "Compare the two photos side by side. Describe the color of the paper in each.",
         "Optional: open the **Color Studio** in the Design Lab, go to **Palette from a photo**, and choose each photo. The lab finds its main colors. Tap a color under **Your palette** to read its code. The photo stays on your device."
       ]},
-      "What people usually find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"To my eyes, the paper looked white in both places.\n\nDaylight photo: white, slightly blue. The Color Studio found #E8ECEF as the main color.\nLamp photo: clearly yellow-orange. The main color was #E9C99A.", label:"Example result for Your turn 3"},
-      "Your codes will differ, and some phones correct the color very well. Most people find that the lamp photo looks warmer than the room did. Your brain corrected the light; the camera corrected only some of it. When you take photos for a design, check their colors, and fix the white balance in a photo app if needed."
+      "Your codes will differ, and some phones correct the color very well. You will probably find that the lamp photo looks warmer than the room did. Your brain corrected the light; the camera corrected only some of it. When you take photos for a design, check their colors, and fix the white balance in a photo app if needed."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Choosing a color from a tiny swatch on a white screen","Test it at real size, next to the real neighboring colors"],["Thinking a color code always looks the same","The same code can look lighter, darker or tinted beside other colors"],["Trusting photos for exact colors","Check white balance; cameras guess the light"],["Checking a print design only on screen","Look at a print in the light where people will see it"],["Thinking color is only in the object","Light, object and viewer all count, and viewers differ"]]}
@@ -224,7 +224,7 @@ ICA.addUnit({
         "Make a copy of the photo and turn it black and white. In most phone photo editors, you can lower **Saturation** to the minimum, or choose a black-and-white filter. If your version looks different, look for a filter called “Mono” or “Black & White”.",
         "Check your notes on lighter and darker against the black-and-white copy."
       ]},
-      "What people often notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Three blue things: a navy towel, a sky-blue cup and a faded denim book cover.\n\nValue: cup lightest, book in the middle, towel darkest.\nSaturation: cup most vivid, towel fairly strong, book the most grayish.\n\nIn the black-and-white copy, the cup and the book looked closer in value than I expected. The cup’s bright color made it seem lighter than it is.", label:"Example result for Your turn 1"},
@@ -582,7 +582,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"My guess: cool palette for the clinic, warm palette for the festival.\n\nFive people asked. Clinic: four chose the cool palette (“clean”, “quiet”), one chose the gray-blue (“serious, not childish”). Festival: all five chose the warm palette (“hot food”, “fun”).\n\nSurprise: two people said the cool palette felt “cold” and a bit unfriendly for a clinic. One suggested adding a warm accent.", label:"Example result for Your turn 2"},
+      {ex:"My guess: cool palette for the clinic, warm palette for the festival.\n\nImagine that five people answered like this. Clinic: four chose the cool palette (“clean”, “quiet”), one chose the gray-blue (“serious, not childish”). Festival: all five chose the warm palette (“hot food”, “fun”).\n\nSurprise: two people said the cool palette felt “cold” and a bit unfriendly for a clinic. One suggested adding a warm accent.", label:"Example result for Your turn 2"},
       "Five people are not a scientific study, and your results may differ. That is fine. A small check like this catches surprises early, and the reasons people give are often more useful than their votes. Professional designers run the same kind of test, with more people from the real audience."
     ]},
     {h:"Using mood honestly", body:[
@@ -600,7 +600,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u4-l4-s1", start:"flyer-plain", textLabel:"Your brief", t:"Your turn 3: one flyer, two moods",
        prompt:"Recolor the garden open day flyer twice: once calm and restful, once lively and festive. Change only colors. Save each version, then ask one or two people which feels which, and why.",
-       text:"**One flyer, two moods.**\n\nThe Riverside Community Garden holds an open day. The lab opens their plain flyer.\n\n**Version 1: calm and restful.** For a quiet garden where people come to relax. Change the background, the text colors and the picture’s colors only. Save with **☆ Save version**.\n\n**Version 2: lively and festive.** For a busy day with children’s activities and music. Recolor again and save.\n\n**Rules for both:** every line stays easy to read (the Poster Desk shows the contrast under **Color**), and one color leads.\n\n**Then:** show both versions to one or two people. Ask which feels calm and which feels lively, and why. Write their words.",
+       text:"**One flyer, two moods.**\n\nImagine that the Riverside Community Garden holds an open day. The lab opens their plain flyer.\n\n**Version 1: calm and restful.** For a quiet garden where people come to relax. Change the background, the text colors and the picture’s colors only. Save with **☆ Save version**.\n\n**Version 2: lively and festive.** For a busy day with children’s activities and music. Recolor again and save.\n\n**Rules for both:** every line stays easy to read (the Poster Desk shows the contrast under **Color**), and one color leads.\n\n**Then:** show both versions to one or two people. Ask which feels calm and which feels lively, and why. Write their words.",
        rubric:["Version 1 feels calm and Version 2 feels lively","Only colors changed; words and layout stayed the same","Every line passes the contrast check shown under Color","One color leads in each version","I asked at least one person and wrote down their words"]},
       "To recolor the picture, make a palette in the Color Studio first and save it. Leave it on screen in the Color Studio, because **My palette** in the Poster Desk shows the palette that is on screen there. Then tap the picture and, under **Pattern colors**, choose **My palette**. A model is at the start of the next part."
     ]},
@@ -727,7 +727,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Conventions:\n1. Traffic lights: red stop, green go. Also position: red is at the top.\n2. Phone battery: red when low. Also the number and the empty bar.\n3. Banking app: spending in red, money in green. Also the minus sign.\n4. Recycling bins in my town: blue for paper, yellow for plastic. Also the words and pictures on the lid.\n5. Weather map: blue cold, red hot. Also the numbers.\n\nTraditions: gold and red decorations at our New Year; white clothes for a family member’s naming ceremony.\n\nThe person I asked comes from another city. Their recycling bins use different colors for paper and plastic. Their grandmother wore dark colors, not white, for ceremonies.", label:"Example result for Your turn 1"},
-      "Most people find that nearly every convention also has a backup: a word, a sign, a shape or a position. That is good design, and it is why people who see colors differently can still use them. Many also find that recycling colors and similar local systems differ from one town to the next."
+      "You will probably find that nearly every convention also has a backup: a word, a sign, a shape or a position. That is good design, and it is why people who see colors differently can still use them. You may also find that recycling colors and similar local systems differ from one town to the next."
     ]},
     {h:"Traditions: examples, not rules", body:[
       "Color traditions in ceremonies are real and meaningful, but they belong to communities, not to whole continents. Two examples show how they vary and change:",
@@ -745,7 +745,7 @@ ICA.addUnit({
     ]},
     {h:"Plan your color research", body:[
       {h:"Your turn 2"},
-      "A food bank in a large, diverse city is making a poster to invite families to a free weekly grocery pick-up. The volunteer team speaks many languages, and the families come from many backgrounds. The team leader, Nasrin, says: “Let’s use green, because green means fresh food everywhere.”",
+      "Imagine that a food bank in a large, diverse city is making a poster to invite families to a free weekly grocery pick-up. The volunteer team speaks many languages, and the families come from many backgrounds. The team leader, Nasrin, says: “Let’s use green, because green means fresh food everywhere.”",
       {ol:[
         "Is Nasrin’s claim safe? Write one or two sentences.",
         "Write **four questions** you would ask a few families and volunteers before choosing colors.",
@@ -773,12 +773,12 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u4-l5-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a poster for many neighbors",
        prompt:"Design an A4 poster for a neighborhood food fair that welcomes everyone. Before choosing colors, ask at least two people what feels welcoming to them. Make sure the meaning doesn’t depend on color alone, and every line passes the contrast check.",
-       text:"**A poster for many neighbors.**\n\nThe Maple Street community center holds a food fair. Neighbors from many backgrounds bring dishes to share.\n\n**Must include:** Neighborhood Food Fair · Taste dishes from 20 home cooks · Saturday, September 12 · 12 to 4 p.m. · Maple Street Community Center · Free entry · Everyone welcome\n\n**Before you design:** ask at least two people which colors feel welcoming and festive to them, and whether any colors would feel wrong for a food event. Write their answers in your notes.\n\n**Design:** choose a palette in the Color Studio based on what you heard, save it, and use it here. Add one symbol from **＋ Symbol** that supports the message (for example Cake, Bread or Heart).\n\n**Check:** every line passes the contrast check shown under **Color**.",
+       text:"**A poster for many neighbors.**\n\nImagine that the Maple Street community center holds a food fair. Neighbors from many backgrounds bring dishes to share.\n\n**Must include:** Neighborhood Food Fair · Taste dishes from 20 home cooks · Saturday, September 12 · 12 to 4 p.m. · Maple Street Community Center · Free entry · Everyone welcome\n\n**Before you design:** ask at least two people which colors feel welcoming and festive to them, and whether any colors would feel wrong for a food event. Write their answers in your notes.\n\n**Design:** choose a palette in the Color Studio based on what you heard, save it, and use it here. Add one symbol from **＋ Symbol** that supports the message (for example Cake, Bread or Heart).\n\n**Check:** every line passes the contrast check shown under **Color**.",
        rubric:["I asked at least two people before choosing colors","My colors follow what they told me, not a stereotype","The message is clear in words and a symbol, not only in color","Every line passes the contrast check","Every fact from the brief is on the poster"]},
       "Look at the **＋ Symbol** list in the lab to see which symbols are available. The contrast line under **Color** checks the color behind the **middle** of a text block. If a line of text crosses two colors, for example half on a circle and half on the page, test the other color too, in the Color Studio’s **Contrast checker**. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"What I heard: Lina said warm colors like orange and yellow feel like a party. Tomás said gold and red feel festive, but too much red reminds him of warning signs. Both liked a light background.\n\nPalette: warm cream background (#FFF4E0), deep red-brown for the title (#7A2E1F), dark teal for the facts (#1F4E5A, 8.39 : 1), a golden yellow (#F2B33D) for a large circle behind half of the title, and a small orange accent.\n\nThe title is partly on the cream and partly on the gold. The Poster Desk said 8.61 : 1, but that was against the cream only. In the Contrast checker, #7A2E1F on #F2B33D gives 5.04 : 1, so it passes on the gold too.\n\nSymbol: a large Cake symbol in dark teal beside the title.\n\nAll text passes AA. The title, the cake and the words “Everyone welcome” carry the message even in black and white.", label:"Model answer to Your turn 3"},
+      {ex:"Imagine these answers: Lina said warm colors like orange and yellow feel like a party. Tomás said gold and red feel festive, but too much red reminds him of warning signs. Both liked a light background.\n\nPalette: warm cream background (#FFF4E0), deep red-brown for the title (#7A2E1F), dark teal for the facts (#1F4E5A, 8.39 : 1), a golden yellow (#F2B33D) for a large circle behind half of the title, and a small orange accent.\n\nThe title is partly on the cream and partly on the gold. The Poster Desk said 8.61 : 1, but that was against the cream only. In the Contrast checker, #7A2E1F on #F2B33D gives 5.04 : 1, so it passes on the gold too.\n\nSymbol: a large Cake symbol in dark teal beside the title.\n\nAll text passes AA. The title, the cake and the words “Everyone welcome” carry the message even in black and white.", label:"Model answer to Your turn 3"},
       "Your colors will be different, because the people you asked are different. That is the point. What matters is the process: ask, choose, back up with words and symbols, and check contrast."
     ]},
     {h:"Common mistakes", body:[
@@ -920,17 +920,17 @@ ICA.addUnit({
         "For your test, write which color changed most, and how: duller, darker, bluer, yellower?",
         "Which color changed least?"
       ]},
-      "What people usually find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Test B on an office inkjet printer.\nVivid green: changed most. It printed as a duller, darker grass green.\nVivid blue: printed more purple and less bright.\nBeige: very close to the screen, a little darker.", label:"Example result for Your turn 2"},
-      "Most people find that the **vivid** colors change most and the **soft** colors change least. Vivid screen colors are near the edge of the screen’s gamut, and often outside the printer’s. Soft, muted colors are inside both gamuts, so they travel well. On two screens, people usually notice differences in brightness and in how blue or yellow the whites look."
+      "You will probably find that the **vivid** colors change most and the **soft** colors change least. Vivid screen colors are near the edge of the screen’s gamut, and often outside the printer’s. Soft, muted colors are inside both gamuts, so they travel well. On two screens, you may notice differences in brightness and in how blue or yellow the whites look."
     ]},
     {h:"Make a color spec sheet", body:[
       {h:"Your turn 3"},
-      "Designers often hand over a short **color spec sheet**, so everyone uses the same colors. Make one for an invented business.",
+      "Designers often hand over a short **color spec sheet**, so everyone uses the same colors. Make one for an imaginary business.",
       {lab:"design", tool:"poster", task:"d1u4-l6-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a color spec sheet",
-       prompt:"Make an A4 color spec sheet for an invented bakery: three swatches, each with its name, HEX code, RGB numbers and what it is used for. Check that your text colors pass the contrast check.",
+       prompt:"Make an A4 color spec sheet for an imaginary bakery: three swatches, each with its name, HEX code, RGB numbers and what it is used for. Check that your text colors pass the contrast check.",
        text:"**A color spec sheet for Golden Crumb Bakery.**\n\nGolden Crumb is a small neighborhood bakery. Make a one-page sheet that tells a printer, a web designer and a sign maker exactly which colors to use.\n\n**Step 1.** In the Color Studio, choose three colors that suit a warm, friendly bakery: one dark color for text, one main color and one light background. Save the palette.\n\n**Step 2.** On the poster, add a title: “Golden Crumb Bakery: colors”.\n\n**Step 3.** For each color, add a large square in that color (**＋ Shape**), and beside it:\n· a name, such as “Crust Brown”\n· the HEX code\n· the RGB numbers (convert by hand or copy from the Color Studio)\n· what it is for: text, main color or background\n\n**Step 4.** Add one line at the bottom: “For print, ask the printer to match these colors on our paper.”\n\nMake sure Grid is on, so the swatches and labels line up. A very light swatch disappears on a white page: under **Page and grid**, tap **Background** and give the page a light gray (for example #E6E6E6).",
        rubric:["Three swatches, each with a name, HEX code, RGB numbers and a use","The HEX and RGB numbers match each other","The swatches and labels line up on the grid","All text passes the contrast check shown under Color","The sheet includes a note for print"]},
       "A model is at the start of the next part."
@@ -1076,7 +1076,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u4-l7-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: fix an app screen",
        prompt:"The booking screen has several low-contrast colors. Fix every one so that all text passes AA and the main button is easy to find. Keep the layout. Change only colors. Save, and note each change with its new ratio.",
-       text:"**Fix the booking screen.**\n\nThe lab opens a booking screen for Lantern Noodle Bar. Several colors fail WCAG 2.2.\n\n**Step 1.** Tap each text block and read the line under **Color**: “Contrast with what’s behind it”. Write down each block that fails.\n\n**Step 2.** Fix them. Ideas:\n· the gray **Reserve** button: give it a strong, dark fill and light text, or a light fill and dark text. Tap the button once to select its **shape** and change its **Fill**. To change the word, tap it again or use **✎ Edit text**. The top bar works the same way.\n· the gray details line and the **Cancel** link: darken them\n· check the white title on the dark top bar too\n\n**Step 3.** Keep it looking like the same app: same layout, and one main color for the button.\n\n**Step 4.** In your notes, list each change: block, old color, new color, new ratio.",
+       text:"**Fix the booking screen.**\n\nThe lab opens a booking screen for our practice restaurant, Lantern Noodle Bar. Several colors fail WCAG 2.2.\n\n**Step 1.** Tap each text block and read the line under **Color**: “Contrast with what’s behind it”. Write down each block that fails.\n\n**Step 2.** Fix them. Ideas:\n· the gray **Reserve** button: give it a strong, dark fill and light text, or a light fill and dark text. Tap the button once to select its **shape** and change its **Fill**. To change the word, tap it again or use **✎ Edit text**. The top bar works the same way.\n· the gray details line and the **Cancel** link: darken them\n· check the white title on the dark top bar too\n\n**Step 3.** Keep it looking like the same app: same layout, and one main color for the button.\n\n**Step 4.** In your notes, list each change: block, old color, new color, new ratio.",
        rubric:["Every text block now passes AA (4.5 : 1, or 3 : 1 if large)","The Reserve button is the most noticeable thing on the screen","Cancel is readable but quieter than Reserve","Only colors changed; the layout stayed the same","I listed each change with its new ratio"]},
       "Text sizes on this screen are in pixels. Remember: 24 px and up, or 18.66 px and up in bold, counts as large text. A model is at the start of the next part."
     ]},
@@ -1433,7 +1433,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u4-l9-s2", start:"card-business", textLabel:"Your brief", t:"Your turn 3: brand a business card",
        prompt:"Recolor Rosa’s business card for her bicycle repair shop with a palette you build: a background, a text color, a main color and an accent. Every text pair passes contrast, one color leads, and the accent is small.",
-       text:"**Brand a business card.**\n\nRosa Delgado runs Spoke & Chain, a small bicycle repair and restoration shop. She wants her cards to feel friendly, skilled and a little bit bold.\n\n**Step 1.** In the Color Studio, build a palette for her with four roles: background, text, main color, accent. Start from a harmony, or from a photo of bicycles, tools or a workshop that you took yourself. A harmony rarely gives a good off-white or a near-black, so make the palette your own:\n· tap a color and type a new code under **Change color**, for example an off-white for the background\n· tap **＋ Add my own colors** for any color that is missing\n· tap a color you don’t need and tap **Remove**\nTap **♥ Save this palette**, and leave it on screen: the Poster Desk shows it under **My palette**.\n\n**Step 2.** In the Poster Desk, recolor the card: the background, the name, the tagline under the name (“Bicycle repair and restoration”) and the contact details.\n\n**Step 3.** Add **one** shape or symbol in the main color, and **one small** touch of the accent. There is a **Bicycle** and a **Wrench** under **＋ Symbol**. The name block is as wide as the card, so a symbol beside it shows a red “Blocks overlap” outline. Make the name block narrower first (drag its side handle), or put the symbol in an empty corner.\n\n**Step 4.** Check every text block’s contrast under **Color**.\n\n**Step 5.** In your notes, list your four colors with their codes and roles.",
+       text:"**Brand a business card.**\n\nOur practice client is Rosa Delgado. She runs Spoke & Chain, a small bicycle repair and restoration shop. She wants her cards to feel friendly, skilled and a little bit bold.\n\n**Step 1.** In the Color Studio, build a palette for her with four roles: background, text, main color, accent. Start from a harmony, or from a photo of bicycles, tools or a workshop that you took yourself. A harmony rarely gives a good off-white or a near-black, so make the palette your own:\n· tap a color and type a new code under **Change color**, for example an off-white for the background\n· tap **＋ Add my own colors** for any color that is missing\n· tap a color you don’t need and tap **Remove**\nTap **♥ Save this palette**, and leave it on screen: the Poster Desk shows it under **My palette**.\n\n**Step 2.** In the Poster Desk, recolor the card: the background, the name, the tagline under the name (“Bicycle repair and restoration”) and the contact details.\n\n**Step 3.** Add **one** shape or symbol in the main color, and **one small** touch of the accent. There is a **Bicycle** and a **Wrench** under **＋ Symbol**. The name block is as wide as the card, so a symbol beside it shows a red “Blocks overlap” outline. Make the name block narrower first (drag its side handle), or put the symbol in an empty corner.\n\n**Step 4.** Check every text block’s contrast under **Color**.\n\n**Step 5.** In your notes, list your four colors with their codes and roles.",
        rubric:["The card uses a planned palette with four roles","Every text block passes the contrast check","One color clearly leads, and the accent is small","The colors suit a friendly, skilled repair shop","I listed my colors with codes and roles"]},
       "Make sure Grid is on, so any shape you add lines up with the text. A model is at the start of the next part."
     ]},
@@ -1529,7 +1529,7 @@ ICA.addUnit({
       "You will work in three steps: recolor the post three ways, test the versions on your own, and test them with people. In lesson 11, you make a final version and compare it with your starting design from lesson 1."
     ]},
     {h:"Step 1: three directions", body:[
-      "The Repair Café post has a picture, a title, a short line and a date. Recolor it three times, each in a clearly different direction. For example:",
+      "The post for our practice client, the Repair Café, has a picture, a title, a short line and a date. Recolor it three times, each in a clearly different direction. For example:",
       {list:[
         "**A: calm and tidy.** An analogous or monochrome palette with a neutral background and one small accent.",
         "**B: bold and confident.** A dark background with light text, and a complementary accent for the date.",
@@ -1573,7 +1573,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Five-second test (3 people): A: 2 of 3 found the date. B: 3 of 3. C: 3 of 3.\nMost welcoming: A 1 vote, B 0 votes, C 2 votes.", label:"Example results with people"},
+      {ex:"Five-second test (3 people): A: 2 of 3 found the date. B: 3 of 3. C: 3 of 3.\nMost welcoming: A 1 vote, B 0 votes, C 2 votes.", label:"Practice results from three people"},
       {ex:"I chose C. All three versions pass contrast, but B felt “like a hardware store ad” to two people, and A was a little too quiet: one person missed the date. C was clear in every test and felt the most welcoming. I will keep C’s palette for the final post.", label:"Example choice and reason"},
       "Your table will be different. What matters is that the choice rests on results as well as taste. If two versions tie, choose the one that fits the brief best: here, “friendly and welcoming”."
     ]},
@@ -1643,8 +1643,8 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Back to the start", body:[
-      {lead:"At the start of this unit, you recolored the Repair Café post with what you already knew. Now you do it again, with everything you learned."},
-      "You have a chosen version from lesson 10 and the results that support it. In this lesson you work in three steps: make the final post, compare it with your starting post, and give feedback on another learner’s recolor.",
+      {lead:"At the start of this unit, you recolored a post for our practice client, the Repair Café, with what you already knew. Now you do it again, with everything you learned."},
+      "You have a chosen version from lesson 10 and the results that support it. In this lesson you work in three steps: make the final post, compare it with your starting post, and give feedback on someone else’s recolor.",
       {key:"Change only the colors. Then any difference between the start and the end comes from color."}
     ]},
     {h:"Your final post", body:[
@@ -1658,7 +1658,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Started from my saved version C.\n\nBackground: warm cream #FFF7EC.\nTitle “Repair Café”: deep blue-gray #1B3A4B, 11.27 : 1.\nLine “Bring something broken…”: #4A5A63, 6.74 : 1.\nDate line: rust #B8461B, 5.03 : 1. Same size and weight as before.\nPicture: My palette from my tools photo: blue-grays, cream, a little rust and a soft gold.\n\nGrayscale: the title is darkest and biggest, the date is still clear. Deuteranopia: the rust date stays distinct from the cream.", label:"Model answer to Your turn 1"},
-      "Compare this with the starting post: there, the date was orange on cream at 2.79 : 1, which fails even for large text. Many people’s starting designs have a problem like this, because the orange looks bright on a laptop. Your final version may look completely different from this model. Check it against the rubric."
+      "Compare this with the starting post: there, the date was orange on cream at 2.79 : 1, which fails even for large text. Your starting design may have a problem like this, because the orange looks bright on a laptop. Your final version may look completely different from this model. Check it against the rubric."
     ]},
     {h:"Compare before and after", body:[
       {h:"Your turn 2"},
@@ -1676,7 +1676,7 @@ ICA.addUnit({
     ]},
     {h:"Feedback on someone else’s colors", body:[
       {h:"Your turn 3"},
-      "Dara, a learner in another group, recolored the same post and asks for feedback.",
+      "Imagine that Dara, another learner, recolored the same post and asks for feedback.",
       {fig:'<svg viewBox="0 0 340 212"><rect x="70" y="6" width="200" height="200" fill="#c62828"/><text x="86" y="52" font-weight="bold" style="fill:#ffffff;font-size:24px">Repair</text><text x="86" y="80" font-weight="bold" style="fill:#ffffff;font-size:24px">Café</text><path d="M206 30 H236 L250 72 H192 Z" fill="#7b1fa2"/><rect x="217" y="72" width="8" height="40" fill="#fdd835"/><rect x="199" y="112" width="44" height="8" fill="#fdd835"/><text x="86" y="146" style="fill:#f4a6a6;font-size:13px">Bring something broken.</text><text x="86" y="163" style="fill:#f4a6a6;font-size:13px">We fix it together.</text><text x="86" y="190" font-weight="bold" style="fill:#43a047;font-size:13px">Sun, June 7 · 1–4 p.m.</text></svg>', alt:"A square post on a strong red background. Top left: Repair Café in large white letters. Top right: a lamp with a purple shade and a yellow stand. Below: two lines in pale pink, Bring something broken. We fix it together. At the bottom: the date in bold green, which is hard to see on the red.", cap:"Dara’s recolor. Background #C62828, title #FFFFFF, line #F4A6A6, date #43A047."},
       {ol:[
         "Type Dara’s color pairs into the Color Studio’s **Contrast checker** and write the ratios.",

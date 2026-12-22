@@ -62,10 +62,10 @@ ICA.addUnit({
       "The image at the bottom never says *lonely*. The reader feels it, because one cup means one person. That is [[showing-and-telling|showing, not telling]], which Unit 3 introduced."
     ]},
     {h:"Ifeoma’s poem: before and after", body:[
-      "Ifeoma moved to a new city for work. Here is her first draft of a poem about it:",
+      "Imagine that Ifeoma has moved to a new city for work. Here is her first draft of a poem about it:",
       {ex:"Missing Home\n\nI miss my home so much.\nIt was beautiful and warm.\nNow I feel lonely and sad.\nI want to go back one day.", label:"Before"},
       {ex:"New Balcony\n\nI planted my mother’s chili seeds\nin a yogurt tub.\nEvery morning I check the soil\nthe way she checked the sky.", label:"After"},
-      "The first draft names feelings and ideas: *miss, beautiful, warm, lonely, sad, home*. Each one is true, but the reader has nothing to see.",
+      "The first draft names feelings and ideas: *miss, beautiful, warm, lonely, sad, home*. The feelings are clear, but the reader has nothing to see.",
       "The second draft has no feeling words at all. It gives a plant, a yogurt tub, the soil and the sky. The last line links the speaker to her mother through one small daily habit, and the reader feels the distance between them. The poem also got shorter. Images often do more with fewer words."
     ]},
     {h:"Climb down the ladder", body:[
@@ -354,7 +354,7 @@ ICA.addUnit({
     ]},
     {h:"Short lines", body:[
       "Short lines do the opposite. They slow the reader down, and each word gets more weight:",
-      {ex:"The nurse\non the fourth floor\nturns off\none light\nat a time,\nas if the dark\nmight wake\nsomeone.", label:"Short lines (an example written for this lesson)"},
+      {ex:"The nurse\non the fourth floor\nturns off\none light\nat a time,\nas if the dark\nmight wake\nsomeone.", label:"Short lines (written for this lesson)"},
       "Read it aloud with a small pause at each line end. The poem moves as carefully as the nurse does."
     ]},
     {h:"Break a sentence into lines", body:[
@@ -559,11 +559,11 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Use paper or a notes app. Choose a haiku or a pantun you wrote in Your turn 1.",
       {ol:["If you know another language, write the same poem in it. Don’t translate word by word; keep the images and the shape.","If English is your only language, write a second English version that follows the form strictly. Use an exact rhyme scheme, or a season word and a cut. Put it next to your first, looser version.","Compare the two. What did the form make you change? What got lost, and what did you gain?"]},
-      "What people often notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What people often notice in Your turn 3.**",
-      {list:["Rhymes almost never survive translation. Most people keep the images and find new rhymes, or give up rhyme in one version.","Some words have no match, such as a word for a kind of rain or a family relation. Those words are often the heart of the poem.","A strict version usually changes some words. Sometimes it gets stiffer; sometimes the search finds a better image.","Translators of poems face the same choices. Gertrude Bell kept Hafiz’s images and changed his form. Others keep the form and change the words."]},
+      "**What you might notice in Your turn 3.**",
+      {list:["Rhymes almost never survive translation. You may keep the images and find new rhymes, or give up rhyme in one version.","Some words have no match, such as a word for a kind of rain or a family relation. Those words are often the heart of the poem.","A strict version usually changes some words. Sometimes it gets stiffer; sometimes the search finds a better image.","Translators of poems face the same choices. Gertrude Bell kept Hafiz’s images and changed his form. Others keep the form and change the words."]},
       "There is no right answer. Noticing what a form asks of you is the skill."
     ]},
     {h:"Common mistakes", body:[
@@ -671,10 +671,10 @@ ICA.addUnit({
       "On paper or in a notes app, read Whitman’s poem from lesson 3 aloud, twice. Then answer these questions.",
       {ex:"When I heard the learn’d astronomer,\nWhen the proofs, the figures, were ranged in columns before me,\nWhen I was shown the charts and diagrams, to add, divide, and measure them,\nWhen I sitting heard the astronomer where he lectured with much applause in the lecture-room,\nHow soon unaccountable I became tired and sick,\nTill rising and gliding out I wander’d off by myself,\nIn the mystical moist night-air, and from time to time,\nLook’d up in perfect silence at the stars.", label:"“When I Heard the Learn’d Astronomer” (Walt Whitman, 1865)"},
       {ol:["Paraphrase it in one or two sentences.","Who is the speaker? Where are they at the start and the end?","Where is the turn? Which word marks it?","Which two words or sounds change after the turn?","Does the poem say science is bad? Give one reason from the words."]},
-      "What many readers notice is at the start of the next part."
+      "One possible reading is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {list:["**1. Paraphrase:** The speaker listens to a famous astronomer’s lecture full of numbers and charts, gets tired, goes outside alone, and looks at the stars in silence.","**2. Speaker:** the speaker is an *I* in the audience. They are inside a lecture room at the start, and outside under the night sky at the end.","**3. The turn** comes in line 5, *How soon unaccountable I became tired and sick*. If you named *Till* (line 6), that is right too: *How soon* starts the change of feeling, and *Till* starts the movement out of the room. Either word is a good answer if you can say what changes there.","**4. Changes:** the crowded *proofs, figures, charts, diagrams* give way to soft sounds (*mystical moist night-air*), and *applause* gives way to *perfect silence*.","**5. Science:** many readers say no. The speaker doesn’t argue with the astronomer’s facts; the poem prefers looking at the stars directly to hearing them measured. Some readers find more criticism in *learn’d* and *much applause*. Either answer works if you point to the words."]}
+      {list:["**1. Paraphrase:** The speaker listens to a famous astronomer’s lecture full of numbers and charts, gets tired, goes outside alone, and looks at the stars in silence.","**2. Speaker:** the speaker is an *I* in the audience. They are inside a lecture room at the start, and outside under the night sky at the end.","**3. The turn** comes in line 5, *How soon unaccountable I became tired and sick*. If you named *Till* (line 6), that is right too: *How soon* starts the change of feeling, and *Till* starts the movement out of the room. Either word is a good answer if you can say what changes there.","**4. Changes:** the crowded *proofs, figures, charts, diagrams* give way to soft sounds (*mystical moist night-air*), and *applause* gives way to *perfect silence*.","**5. Science:** you can answer no. The speaker doesn’t argue with the astronomer’s facts; the poem prefers looking at the stars directly to hearing them measured. You may find more criticism in *learn’d* and *much applause*. Either answer works if you point to the words."]}
     ]},
     {h:"Writing about a poem", body:[
       "You may write about a poem for a class, a book club or a review. Use the same pattern as any argument: a point, evidence from the poem, and an explanation of how the evidence supports the point.",
@@ -708,11 +708,11 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Open your final poem in the lab and tap **⇄ Before and after** at the top of the task. **Both texts** shows the two poems side by side, and **Changes marked** marks each word you added or cut. Then answer on paper or in notes:",
       {ol:["Count the feeling words (*sad, happy, lonely, beautiful*) in each poem.","Count the images in each poem. Which senses do they use?","Read the last line of each poem aloud. Which one ends on an image?","Look at the line endings. How many end on *the*, *a*, *of* or *and* in each?","What is one thing from your starting poem that you are glad you kept?"]},
-      "What many people notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What many people notice in Your turn 3.**",
-      {list:["The starting poem often named feelings and used general words. The final poem usually has fewer feeling words and more images.","Many starting poems ended with an explanation or a moral. Many final poems end on an image.","Line breaks in the starting poem often followed the sentences or the screen. In the final poem they are more often choices.","Some final poems are shorter. Cutting is part of writing poems, as it is for every kind of writing.","Many people find one fresh phrase in the starting poem worth keeping. First drafts often have real energy."]},
+      "**What you might notice in Your turn 3.**",
+      {list:["Your starting poem may name feelings and use general words. Your final poem may have fewer feeling words and more images.","Your starting poem may end with an explanation or a moral. Does your final poem end on an image?","Line breaks in your starting poem may follow the sentences or the screen. In your final poem, they may be choices.","Your final poem may be shorter. Cutting is part of writing poems, as it is for every kind of writing.","You may find one fresh phrase in your starting poem worth keeping. First drafts often have real energy."]},
       "Whatever you found, you can now build a poem from images, sound and lines, write in forms from several traditions, and read poems closely. Unit 15 brings your writing from the whole track together in a portfolio."
     ]},
     {h:"Common mistakes", body:[

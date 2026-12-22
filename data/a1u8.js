@@ -1204,8 +1204,8 @@ ICA.addUnit({
       "Rounding must stay honest. “Almost half” is fine for 47 percent. It is not fine for 38 percent. For names, dates and numbers people must write down, see {{names-numbers-spelling}}."
     ]},
     {h:"Example: from page to voice", body:[
-      "Hana wrote a report about a survey of her housing cooperative. Now she must present the results at the members’ meeting.",
-      {ex:"Written: “Of the 1,947 households surveyed, 24.6% reported that the frequency of maintenance responses was unsatisfactory, while the most frequently cited priority for future investment was the replacement of the laundry facilities.”\n\nSpoken: “We heard from almost two thousand households. Thank you! Two things stood out. First, about one in four of you are unhappy with how long repairs take. Second, your top wish is clear: new washing machines.”", label:"Example: Hana’s survey results"},
+      "Imagine Hana has written a report about a survey of her housing cooperative. Now she must present the results at the members’ meeting.",
+      {ex:"Written: “Of the 1,947 households surveyed, 24.6% reported that the frequency of maintenance responses was unsatisfactory, while the most frequently cited priority for future investment was the replacement of the laundry facilities.”\n\nSpoken: “We heard from almost two thousand households. Thank you! Two things stood out. First, about one in four of you are unhappy with how long repairs take. Second, your top wish is clear: new washing machines.”", label:"Example: Hana’s survey results (practice figures)"},
       "The spoken version has more sentences but fewer words in each. It rounds the numbers honestly, uses “you”, signposts the two findings and ends each sentence on its key words: “repairs take”, “new washing machines”."
     ]},
     {h:"Rewrite for the ear", body:[
@@ -1272,7 +1272,7 @@ ICA.addUnit({
       ["“Prior to the commencement of the session”","“Before we start”","It uses everyday words."],
       ["“The implementation of the change”","“When we make the change”","It uses a verb instead of a heavy noun."],
       ["“As indicated above”","“As I said a minute ago”","Listeners have no page to look up at."]]},
-    {id:"a1u8-l9-x4", after:2, type:"mcq", q:"A report says 1,947 of 8,012 members voted. What is the best way to say this in a short talk?", options:[
+    {id:"a1u8-l9-x4", after:2, type:"mcq", q:"Suppose a report says 1,947 of 8,012 members voted. What is the best way to say this in a short talk?", options:[
       {t:"“One thousand, nine hundred and forty-seven out of eight thousand and twelve members voted.”", why:"It is exact, but hard to take in by ear."},
       {t:"“About one in four members voted.”", ok:true, why:"1,947 ÷ 8,012 is about 24 percent: honest, and easy to picture."},
       {t:"“Almost half of the members voted.”", why:"That isn’t honest: it is about a quarter."},
@@ -1463,6 +1463,7 @@ ICA.addUnit({
       "An example is at the start of the next part. If you get stuck on a line, look back at the lesson for that step."
     ]},
     {h:"Check Your turn 1", body:[
+      "Imagine Kwame, who is planning a 3-minute talk for his colleagues. Here is his planning card.",
       {ex:"Listeners and situation: about 20 colleagues at a lunchtime talk; mixed teams; a few already volunteer; most are busy. Meeting room, after lunch, 3 minutes.\nPurpose: After my talk, at least five colleagues will book one volunteering morning this year.\nCentral idea: “Try volunteering just once this year. It’s easy to start, it’s good for you, and it helps more than you expect.”\nPattern: topics (three reasons), strongest last.\nOpening: can-sorting story at the food bank · “So here’s my invitation…” · preview of three reasons.\nPoint 1: easy to start · short slots, no training · “my only skill was reading the date on a can”.\nTransition: “So starting is easy. But what do you get out of it?”\nPoint 2: good for you · the bus driver and the student.\nTransition: “My last reason is the most important.”\nPoint 3: helps more than you expect · 8 people, 2,000 cans, Monday food parcels.\nClosing: “So, to sum up” · three reasons in the same key words · back to the cans · book a morning before Friday.\nTime check: 25 + 45 + 45 + 45 + 20 = 180 s.", label:"Example: Kwame’s planning card"},
       {ex:"“Last spring… sorting cans… laughed… three new friends.”\nVOLUNTEER ONCE: easy · good for you · helps\n1. EASY: one morning, no training; date on a can\n2. GOOD FOR YOU: bus driver + student\n3. HELPS: 8 people → 2,000 cans → Monday parcels\n(PAUSE)\n“…gone back every month. Just once. Book before Friday.”", label:"Kwame’s speaking card (about 40 words)", mono:true}
     ]},
@@ -2058,7 +2059,7 @@ ICA.addUnit({
      {t:"“Notwithstanding the aforementioned delays, completion is anticipated in Q2.”", why:"It uses page words and a short form."},
      {t:"“Completion, following delays caused by the supplier, which we discussed last time, is now expected in spring.”", why:"A long clause comes before the verb."},
      {t:"“Q2 completion (see above).”", why:"It is a written note, not speech."}]},
-   {id:"a1u8-q51", lesson:"a1u8-l9", level:2, q:"A survey found that 38 percent of members want longer opening hours. Which spoken version is honest?", options:[
+   {id:"a1u8-q51", lesson:"a1u8-l9", level:2, q:"Suppose a survey finds that 38 percent of members want longer opening hours. Which spoken version is honest?", options:[
      {t:"“Almost half of you want longer hours.”", why:"38 percent is not almost half."},
      {t:"“Most of you want longer hours.”", why:"38 percent is not most."},
      {t:"“Nearly everyone wants longer hours.”", why:"That is far from the real figure."},

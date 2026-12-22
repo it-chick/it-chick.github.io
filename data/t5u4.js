@@ -41,7 +41,7 @@ ICA.addUnit({
       id:"t5u4-cp02",
       lesson:"t5u4-l2",
       level:2,
-      q:"In a request, a coworker changes “Dr. Sofia Brandt” (an invented name) to “S. B., our only heart specialist.” What would you tell them?",
+      q:"In a request, a coworker changes “Dr. Sofia Brandt” to “S. B., our only heart specialist.” What would you tell them?",
       options:[
         {t:"The clue still points to the doctor, so drop it", ok:true, why:"“Our only heart specialist” works like a name for anyone who knows the clinic."},
         {t:"It is safe now, because the full name is gone", why:"Initials and a unique job are strong clues."},
@@ -274,10 +274,10 @@ ICA.addUnit({
         {
           h:"Example: a busy Monday at a clinic",
           body:[
-            "Imagine that you work at the front desk of a small clinic. The doctor is ill, and 14 patients must be moved to another day. You want a kind, clear message, fast. Here is a first idea, with an invented patient.",
+            "Imagine that you work at the front desk of a small clinic. The doctor is ill, and 14 patients must be moved to another day. You want a kind, clear message, fast. Here is a first idea.",
             {
               ex:"Write a text message to Mrs. Jovana Ilić, born 4 May 1961, telling her that her diabetes check on Tuesday at 9:40 is canceled because the doctor is ill.",
-              label:"Invented example: the first request (don’t send this one)"
+              label:"Example: the first request (don’t send this one)"
             },
             "The message needs none of that. The name and the birth date identify a patient, and “diabetes check” says something about her health. So stop, and ask for the shape of the message instead.",
             {
@@ -356,7 +356,7 @@ ICA.addUnit({
             },
             {
               ex:"Hi [name], I made a mistake this morning and want to tell you right away. At about 10:15 I pasted an email from a customer into a free AI chat. It had the customer’s name and phone number, but no payment details. I have deleted the chat. What should I do next?",
-              label:"Invented example: a calm message to a manager"
+              label:"Example: a calm message to a manager"
             },
             "If you manage people, remember this message. A person who is thanked for telling you will tell you again. A person who is shamed may hide the next one."
           ]
@@ -441,7 +441,7 @@ ICA.addUnit({
           id:"t5u4-l1-x4",
           after:4,
           type:"spot",
-          q:"A shop owner wants help with a polite payment reminder. Tap the parts of the request that should come out before it is sent. (The customer and the details are invented.)",
+          q:"A shop owner wants help with a polite payment reminder. Tap the parts of the request that should come out before it is sent.",
           ask:"should come out",
           parts:[
             "Write a polite reminder ",
@@ -481,7 +481,7 @@ ICA.addUnit({
             {
               t:"Hidden columns and other sheets go with it",
               ok:true,
-              why:"The file can contain names and notes that aren’t on the screen. Copying two invented rows would be enough."
+              why:"The file can contain names and notes that aren’t on the screen. Copying two made-up rows would be enough."
             },
             {t:"The formula will stop working in your own file", why:"Adding a copy to a chat doesn’t change your file."}
           ]
@@ -595,7 +595,7 @@ ICA.addUnit({
         {
           h:"Four moves",
           body:[
-            "Taking out private details is called [[redaction]]. For everyday writing help, four moves are enough. Do them in your own file, **before** you open the AI tool. The details in the table are invented.",
+            "Taking out private details is called [[redaction]]. For everyday writing help, four moves are enough. Do them in your own file, **before** you open the AI tool. The table shows an example of each one.",
             {
               table:[
                 ["Move", "What you do", "Before → after"],
@@ -617,7 +617,7 @@ ICA.addUnit({
             "Imagine that you manage the office of a language school. A parent is upset, and you want help with a calm reply.",
             {
               ex:"Hello, this is Soo-jin Park, Min-ho’s mother. Min-ho was moved from Level 3 to Level 2 on Tuesday without a word to us. His father lost his job in June, and Min-ho has been anxious since then. This is the second time your school has forgotten to inform us. I want an explanation. 010-5550-198",
-              label:"Invented example: the parent’s email (all names and details are invented)"
+              label:"Practice email: a message from a parent"
             },
             {
               ex:"Help me write a reply to a parent at a language school. The student was moved to a lower class, and we did not tell the family first. It is the second time we forgot to inform them. The parent is upset and wants an explanation. The reply should apologize, avoid excuses and offer a phone call. Use [PARENT] and [STUDENT]. About 80 words.",
@@ -638,7 +638,7 @@ ICA.addUnit({
             "Imagine that you own a small bicycle repair shop. A delivery went wrong, and you want help with a firm, polite message to the supplier. Here are your quick notes:",
             {
               ex:"Order 88213 from Velopart, 24 brake sets at 11.40 each (our special price, don’t tell others!). Arrived Friday, 9 sets missing. Spoke to Jonas in sales, he was rude, I think he drinks. Need the 9 sets by Thursday or a refund. My customer Dr. Achterberg is waiting for her cargo bike.",
-              label:"Invented example: the shop owner’s notes (all names and details are invented)"
+              label:"Practice text: the shop owner’s notes"
             },
             "Write a safe request for an AI tool. Use the four moves: drop, swap, blur, check. Keep everything that the message needs.",
             "A model is at the start of the next part."
@@ -692,7 +692,7 @@ ICA.addUnit({
             "Imagine that you organize the volunteers at a food bank. This is your draft to one of them:",
             {
               ex:"Dear Beatriz, two people saw you take food home on Saturday, November 14. I know that you and the twins have had a hard autumn since the fire. But you are our youngest team leader and the others look up to you. We need to talk. Can you come on Monday at 4? [your name]",
-              label:"Invented example: the draft (all names and details are invented)"
+              label:"Practice text: the draft"
             },
             "You want a second opinion on the tone. Can the four moves make this draft safe? If not, what general question could you ask?",
             "A model is at the start of the next part."
@@ -789,7 +789,7 @@ ICA.addUnit({
           id:"t5u4-l2-x3",
           after:2,
           type:"match",
-          q:"Match each change with the move it shows. (The people are invented.)",
+          q:"Match each change with the move it shows.",
           pairs:[
             ["“Ms. Oyelaran” becomes [CUSTOMER]", "Swap", "A label takes the place of the name."],
             ["“at 9:40 on 3 June” becomes “one morning”", "Blur", "The detail is still there, but it is less exact."],
@@ -801,7 +801,7 @@ ICA.addUnit({
           id:"t5u4-l2-x4",
           after:3,
           type:"spot",
-          q:"A mechanic has cleaned a request, but some clues are still there. Tap the parts that could point to a real person. (The customer is invented.)",
+          q:"A mechanic has cleaned a request, but some clues are still there. Tap the parts that could point to a real person.",
           ask:"points to a person",
           parts:[
             "Write a short text to ",
@@ -854,7 +854,7 @@ ICA.addUnit({
           id:"t5u4-l2-x7",
           after:6,
           type:"explain",
-          q:"A friend removes the name from a message and says, “Done, now it’s anonymous.” Explain in your own words why this may not be enough. Use one example of your own, about an invented person.",
+          q:"A friend removes the name from a message and says, “Done, now it’s anonymous.” Explain in your own words why this may not be enough. Use one example of your own, about an imaginary person.",
           model:"A name is only one way to recognize someone. Other facts can point to the same person when you put them together. For example, “the only dentist in our village, who just came back from Peru” has no name, but every neighbor knows who it is. So look for clues as well, and make them general or take them out.",
           points:[
             "Says that other facts can identify a person",
@@ -866,20 +866,20 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Practice the four moves on an invented message. Don’t use a real one, even an old one.",
+        intro:"Practice the four moves on a practice message. Don’t use a real one, even an old one.",
         tasks:[
           {
-            t:"Invent it, then make it safe",
+            t:"Make it up, then make it safe",
             how:[
-              "Write a short message from an invented customer, student or neighbor. Include a name, a date, a phone number and one unusual fact.",
+              "Write a short message from an imaginary customer, student or neighbor. Include a name, a date, a phone number and one unusual fact.",
               "Copy it, and use the four moves on the copy: drop, swap, blur, check.",
               "Write the request that you would send to an AI tool, or to a helpful stranger.",
               "Look at the first version again. Which facts did the task really need?"
             ],
-            write:"My invented message… My safe request… What I dropped, swapped and blurred… The clue that was hardest to notice…"
+            write:"My practice message… My safe request… What I dropped, swapped and blurred… The clue that was hardest to notice…"
           }
         ],
-        proof:"An invented message, a safe request made from it, and one clue that you nearly missed."
+        proof:"A practice message, a safe request made from it, and one clue that you nearly missed."
       },
       read:[
         {
@@ -954,7 +954,7 @@ ICA.addUnit({
                 "**Training** means that chats are used to improve future models. A **[[training-opt-out|training opt-out]]** is a setting that says no to this."
               ]
             },
-            "Many people turn training off and then believe that nothing is stored. Only the answer to question 3 has changed."
+            "It’s easy to turn training off and then believe that nothing is stored. Only the answer to question 3 has changed."
           ]
         },
         {
@@ -1013,10 +1013,10 @@ ICA.addUnit({
           h:"Your turn 1: read a settings page",
           body:[
             {h:"Your turn 1"},
-            "Most settings pages look a little like this one. This page is invented, and so is its tool.",
+            "This is a practice page for an imaginary tool, but most settings pages look a little like it.",
             {
               ex:"**AI chat · Your data (personal plan) · Updated November 3, 2026**\n\n**Chat history: ON.** Chats are saved for 12 months. Deleted chats are removed from our systems within 45 days.\n\n**Help improve this tool: ON.** We use your chats and files to train our models. Turning this off applies to new chats only.\n\n**Private chat.** Not saved in your history and not used for training. We keep a copy for 14 days for safety checks.\n\n**Review.** Trained staff read a small number of chats. Reviewed chats are stored for 24 months, separately from your account.",
-              label:"Invented example: a settings page"
+              label:"Example: a settings page"
             },
             "Answer in your notes:",
             {
@@ -1183,7 +1183,7 @@ ICA.addUnit({
           id:"t5u4-l3-x5",
           after:5,
           type:"spot",
-          q:"Read this invented privacy text. Tap the parts that limit the promise.",
+          q:"Read this practice privacy text. Tap the parts that limit the promise.",
           ask:"limits the promise",
           parts:[
             {t:"You are in control of your data.", flag:false, why:"This is a friendly general sentence. It makes no exact promise, and it adds no limit."},
@@ -1304,7 +1304,7 @@ ICA.addUnit({
           "No, city staff may not use generative AI at all"
         ],
         answer:2,
-        reveal:"**No, free tools need approval too.** The policy says that free tools must go through a review, and that staff may use only approved AI. That makes sense: the risk is in the information, not in the price. This surprises many people, and it is a good reason to read a policy before you need it. This lesson shows how to read one quickly with six questions."
+        reveal:"**No, free tools need approval too.** The policy says that free tools must go through a review, and that staff may use only approved AI. That makes sense: the risk is in the information, not in the price. This may surprise you, and it is a good reason to read a policy before you need it. This lesson shows how to read one quickly with six questions."
       },
       goals:[
         "Find six answers in any AI policy",
@@ -1393,7 +1393,7 @@ ICA.addUnit({
             "Imagine that you work at a public library. Today, a new policy arrived. Read it once, quickly, the way you would at work.",
             {
               ex:"**Using AI tools at our library** · From January 5\n\n1. Staff may use the AI assistant in our office software for drafts, summaries and ideas. Staff may not use other AI tools for library work unless the systems team agrees in writing.\n2. Staff must not enter information about members, including names, card numbers and what people borrow.\n3. A staff member must read and correct every text before it is published.\n4. AI must not be used to decide who receives a service or a refund.\n5. Staff should tell readers when a public text was mostly written with AI.",
-              label:"Invented example: a one-page policy"
+              label:"Example: a one-page policy"
             },
             "Can you do these things? Write **yes**, **no** or **ask**, and the number of the rule.",
             {
@@ -1421,7 +1421,7 @@ ICA.addUnit({
                 ["5. Book club recording", "Ask", "The policy doesn’t mention recordings. Rule 2 may apply too, because members’ names and voices are in it"]
               ]
             },
-            "Number 5 is the hard one. The policy says “summaries,” so many people answer yes. But the people in the recording are members, and nobody has said whether they agreed. When a new situation falls between two rules, ask."
+            "Number 5 is the hard one. The policy says “summaries,” so it’s easy to answer yes. But the people in the recording are members, and nobody has said whether they agreed. When a new situation falls between two rules, ask."
           ]
         },
         {
@@ -1709,7 +1709,7 @@ ICA.addUnit({
           h:"Your turn 1: set the access",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a small repair shop finds an agent that promises to “run your shop’s inbox while you sleep.” The owner and a mechanic agree on one job for the first week: find emails that ask for a repair quote, and prepare draft answers. The agent asks for five permissions. For each one, write **yes**, **limit** or **no**, with a reason.",
+            "**Practice case:** a small repair shop finds an agent that promises to “run your shop’s inbox while you sleep.” The owner and a mechanic agree on one job for the first week: find emails that ask for a repair quote, and prepare draft answers. The agent asks for five permissions. For each one, write **yes**, **limit** or **no**, with a reason.",
             {
               ol:["Read all email in the shop’s account", "Create drafts", "Send email without asking", "Delete email", "Open the folder “Customers and payments”"]
             },
@@ -2023,11 +2023,11 @@ ICA.addUnit({
                 ["Check", "What was checked, and what wasn’t?", "“All numbers were compared with our records. The translation hasn’t been checked”"]
               ]
             },
-            "The last part is the one that people forget, and it is the one that helps most. “Not checked yet” is a very useful thing to say. It tells the next person where to look.",
+            "The last part is easy to forget, and it is the one that helps most. “Not checked yet” is a very useful thing to say. It tells the next person where to look.",
             {ex:"This report was created with the help of AI.", label:"Before: true, but not useful"},
             {
               ex:"An AI assistant made the first draft of the volunteer section from our notes. I corrected it and compared every number with the shift records. The budget section was written by hand.",
-              label:"After: a useful note on a funding report (invented example)"
+              label:"After: a useful note on a funding report"
             },
             "The first note leaves the reader with a worry and no information. The second one says where AI was used, where it wasn’t, and who stands behind the numbers."
           ]
@@ -2039,7 +2039,7 @@ ICA.addUnit({
             "Imagine that you work at a library and are sending a two-page summary to the director. This is what happened:",
             {
               ex:"• You collected 48 comment cards from readers and typed them up without names.\n• You asked the library’s AI assistant to group the comments into themes. It gave five.\n• You read all 48 cards again. You moved four of them and joined two themes, so now there are four.\n• You wrote the summary yourself.\n• You didn’t check the percentages in the table. The assistant calculated them before you moved the cards.",
-              label:"Invented example: what you did"
+              label:"Example: what you did"
             },
             "Write a note of two to four sentences for the end of the summary. Then look again: is there something that you should do **before** you send it?",
             "A model is at the start of the next part."
@@ -2059,7 +2059,7 @@ ICA.addUnit({
         {
           h:"In a team: a simple log",
           body:[
-            "When several people work on one document, notes at the end aren’t enough. Somebody uses AI for a table, somebody else trusts the table, and nobody knows that it was never checked. A small shared table prevents this. Here is an invented example, for a clinic’s leaflet.",
+            "When several people work on one document, notes at the end aren’t enough. Somebody uses AI for a table, somebody else trusts the table, and nobody knows that it was never checked. A small shared table prevents this. For example, this one is for a clinic’s leaflet.",
             {
               table:[
                 ["Part", "What AI did", "Checked by", "Still open"],
@@ -2084,10 +2084,10 @@ ICA.addUnit({
           h:"Your turn 2: fill in the log",
           body:[
             {h:"Your turn 2"},
-            "**Practice case (invented):** an office manager and two teachers at a school are making a welcome booklet for new families. This is their chat.",
+            "**Practice case:** an office manager and two teachers at a school are making a welcome booklet for new families. This is their chat.",
             {
               ex:"Office manager: Fees page is done. I typed it myself from the price list.\nTeacher A: I let the AI assistant write “What to bring on the first day.” Looks great!\nOffice manager: Did anyone read it?\nTeacher A: I looked at it quickly.\nTeacher B: The assistant shortened the rules page. I compared it with the full rules, and it had dropped the part about allergies. I put it back.\nTeacher A: Super. Are we ready to print?",
-              label:"Invented example: the team chat"
+              label:"Example: the team chat"
             },
             "Make a log with three rows: fees, first day, rules. Use the four columns. Then answer Teacher A’s last question.",
             "A model is at the start of the next part."
@@ -2122,7 +2122,7 @@ ICA.addUnit({
             },
             {
               ex:"“Thanks for telling me. It’s fine that the assistant wrote it. Could you ask the teacher who welcomes the families every September to read it?”",
-              label:"Invented example: the office manager’s reply to Teacher A"
+              label:"Example: the office manager’s reply to Teacher A"
             }
           ]
         },
@@ -2422,7 +2422,7 @@ ICA.addUnit({
                 ["5. Paragraph", "Check", "Shortening a text doesn’t make it yours. Find the website, and then ask, quote with credit, or write a new paragraph"]
               ]
             },
-            "Number 5 is the most common one in real offices. It has passed through two people and a tool, and now it looks like nobody’s. But somebody wrote it."
+            "Number 5 can easily happen in a real office. It has passed through two people and a tool, and now it looks like nobody’s. But somebody wrote it."
           ]
         },
         {
@@ -2438,7 +2438,7 @@ ICA.addUnit({
               ]
             },
             {h:"Your turn 2"},
-            "Here is an invented example. Someone at a bicycle shop writes this request: “Make a poster for our spring sale in the exact style of the artist who painted the wall in our street. Use the photo of her painting.” Write a better request, or a better plan."
+            "Imagine that someone at a bicycle shop writes this request: “Make a poster for our spring sale in the exact style of the artist who painted the wall in our street. Use the photo of her painting.” Write a better request, or a better plan."
           ]
         },
         {
@@ -2678,7 +2678,7 @@ ICA.addUnit({
       id:"t5u4-q03",
       lesson:"t5u4-l1",
       level:2,
-      q:"A school office manager wants help with a reply to a parent whose child was late five times. Which request is safest? (The names are invented.)",
+      q:"A school office manager wants help with a reply to a parent whose child was late five times. Which request is safest?",
       options:[
         {t:"“Write a kind reply to Mrs. Aydın about Kerem’s five late mornings.”", why:"It names a parent and a child."},
         {t:"“Here is Mrs. Aydın’s full email. Please answer it for me kindly.”", why:"The whole email may contain more private details than the name."},
@@ -3041,11 +3041,11 @@ ICA.addUnit({
       id:"t5u4-q30",
       lesson:"t5u4-l5",
       level:3,
-      q:"A clinic tests an agent on five invented bookings, and all are correct. The manager wants to connect it to the real calendar tonight. What is the best next step?",
+      q:"A clinic tests an agent on five practice bookings, and all are correct. The manager wants to connect it to the real calendar tonight. What is the best next step?",
       options:[
         {t:"Connect it tonight, since five out of five is perfect", why:"Five easy cases say little about a full calendar."},
         {t:"Test it on a copy of a real, busy week", ok:true, why:"It has the size and the mess of the real job, and no patient is affected."},
-        {t:"Test the same five invented bookings again", why:"The same easy test gives the same easy answer."},
+        {t:"Test the same five practice bookings again", why:"The same easy test gives the same easy answer."},
         {t:"Connect it, and tell it in the chat to be careful", why:"An instruction in a chat can be lost or ignored. Limits on access can’t."}
       ]
     },
@@ -3181,7 +3181,7 @@ ICA.addUnit({
       id:"t5u4-q41",
       lesson:"t5u4-l7",
       level:3,
-      q:"A blog says, “The UK has ended copyright for computer-made works.” Its source is the March 2026 government report. What is wrong?",
+      q:"Suppose a blog says, “The UK has ended copyright for computer-made works.” Its source is the March 2026 government report. What is wrong?",
       options:[
         {t:"The report was about privacy, not copyright", why:"It was about copyright and AI."},
         {t:"The report says that all AI-assisted works lose protection", why:"It says that works with human creativity would stay protected."},
@@ -3263,7 +3263,7 @@ ICA.addUnit({
           "Deleting is useful, but it may not remove every copy at once. That is why step 3 matters. Some privacy laws give an organization only a few days to report a serious problem, and it can’t report what it doesn’t know.",
           {
             ex:"“Hi [name], I pasted a customer’s name and phone number into a free AI chat at 10:15. I have deleted the chat. What should I do next?”",
-            label:"Invented example: a calm report"
+            label:"Example: a calm report"
           }
         ],
         pro:[
@@ -3311,7 +3311,7 @@ ICA.addUnit({
           },
           {
             ex:"Before: “Mrs. Park says Min-ho was moved to Level 2 on Tuesday.”\nAfter: “A parent is upset because we moved a student to a lower class without telling the family.”",
-            label:"Invented example (the names are invented too)"
+            label:"Example"
           },
           "Put the real names back at the end, in your own email program.",
           {key:"A name is only one way to recognize a person. Look for clues too, such as “our only…” or “the newest…”."}
@@ -3400,7 +3400,7 @@ ICA.addUnit({
           "“Can we use AI?” is too wide. Name the task, the tool, the information and the check:",
           {
             ex:"“May I use our office AI assistant for first drafts of event notices? No member details would go in, and I would read each one before it is published.”",
-            label:"Invented example"
+            label:"Example"
           },
           {h:"If there is no policy"},
           {
@@ -3513,14 +3513,14 @@ ICA.addUnit({
           {list:["**Tool:** what was used", "**Job:** what it did", "**Me:** what I did", "**Check:** what was checked, and what wasn’t"]},
           {
             ex:"An AI assistant made a first draft of page 2 from our notes. I corrected it and compared the dates with the calendar. The prices haven’t been checked yet.",
-            label:"Invented example"
+            label:"Example"
           },
           "Put the note where the reader will see it: at the end, or in the message that comes with the work.",
           "You don’t need a note for a spell-check. You need one if a rule asks for it, if people will rely on AI-made content, or if the reader would feel misled later.",
           {key:"“Not checked yet” is one of the most useful things that you can write."}
         ],
         builder:[
-          "For a team, use one shared table beside the document. Here is an invented example:",
+          "For a team, use one shared table beside the document. For example, a school’s table could look like this:",
           {
             table:[
               ["Part", "What AI did", "Checked by", "Still open"],

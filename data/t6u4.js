@@ -80,7 +80,7 @@ ICA.addUnit({
             "Imagine an ordinary community center with three buildings. Its heating, its email and its help desk all make decisions every day. Which of these things are AI? The table sorts them by one question: where does the decision come from?",
             {
               table:[
-                ["What it is", "Where the decision comes from", "Invented example"],
+                ["What it is", "Where the decision comes from", "Example"],
                 ["[[it-rule-based|Rule-based]] program", "A person wrote the rule", "The heating goes off at 10 p.m."],
                 ["Learned model", "A model found the pattern in examples", "The email service moves junk mail to a spam folder"],
                 ["A person", "Someone looks and decides", "A technician reads a request and sets up an account"]
@@ -98,7 +98,7 @@ ICA.addUnit({
             "Imagine that you help a community center choose new door locks. A seller sends this brochure, and you read it before anyone spends money.",
             {
               ex:"**The AI door system.** Our intelligent system opens your doors at 8 a.m. and closes them at 9 p.m., seven days a week. It recognizes each staff card and compares it with your list. It learns your visitors’ habits to predict busy hours. Difficult cases are reviewed by our remote team.",
-              label:"Invented example: the brochure"
+              label:"Example: the brochure"
             },
             "The brochure makes four claims. For each one, decide: rule, learned model, or person? Then compare."
           ]
@@ -383,7 +383,7 @@ ICA.addUnit({
           body:[
             "The oldest method is a recipe. A person who knows the job writes the steps, and the computer follows them.",
             "Think of a booking system for evening classes. Its developer could write this rule for reminders:",
-            {ex:"IF a class starts in 24 hours AND the person has not canceled, THEN send a reminder.", label:"Invented example: a rule in plain words"},
+            {ex:"IF a class starts in 24 hours AND the person has not canceled, THEN send a reminder.", label:"Example: a rule in plain words"},
             "You can read the rule, test it, and explain it to a customer. If something goes wrong, you know where to look. That is a real strength.",
             "Now try to write the rules for “Is there a cat in this photo?” Two ears? Some cats are asleep on them. Fur? So has a rug. People know a cat when they see one, but they can’t write down how they know. Rules stop working where we can’t explain our own knowledge."
           ]
@@ -396,7 +396,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 236\"><defs><marker id=\"t6f-u4-2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><path class=\"d-ink\" d=\"M280 112 L314 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M280 112 L280 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M280 112 L246 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M170 46 L280 92\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M170 112 L204 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M170 112 L170 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M170 112 L136 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M170 46 L170 92\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M60 112 L94 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M60 112 L60 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M60 112 L26 158\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M170 46 L60 92\" stroke-width=\"1.5\"/><circle class=\"d-gold\" cx=\"170\" cy=\"34\" r=\"12\" stroke-width=\"2\"/><circle class=\"d-lup\" cx=\"60\" cy=\"102\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"26\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"60\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"94\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-lup\" cx=\"170\" cy=\"102\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"136\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"170\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"204\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-lup\" cx=\"280\" cy=\"102\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"246\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"280\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"314\" cy=\"166\" r=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"8\" y=\"20\" text-anchor=\"start\">Now</text><text class=\"s\" x=\"330\" y=\"60\" text-anchor=\"end\">1 move: 3 positions</text><text class=\"s\" x=\"170\" y=\"200\" text-anchor=\"middle\">2 moves: 3 × 3 = 9 positions</text><text class=\"s\" x=\"170\" y=\"222\" text-anchor=\"middle\">3 moves: 27 · 4 moves: 81</text></svg>",
               alt:"A tree. One position at the top leads to three positions, and each of those leads to three more, which makes nine. After three moves there are 27 and after four moves there are 81.",
-              cap:"A small invented game with three choices at every turn."
+              cap:"A small game with three choices at every turn."
             },
             "The tree grows by multiplication, and that is the weakness of search. In chess there are about 35 possible moves at each turn. Four moves ahead makes 35 × 35 × 35 × 35, or about 1.5 million positions. In Go there are about 250 choices, so the same four moves make about 3.9 billion.",
             "Deep Blue was built for this work. Its makers reported an average of about 126 million positions a second in its long searches. It still couldn’t see the end of the game, so it needed a way to judge a position in the middle. Its builders gave it about 8,000 features to look for, such as whether the king was safe. They chose how much each one should count, mostly by hand."
@@ -442,7 +442,7 @@ ICA.addUnit({
           h:"Your turn 1: five jobs at a community center",
           body:[
             {h:"Your turn 1"},
-            "Here is an invented example: five wishes from the staff of a community center. Choose rules, search or learning for each one, and write a short reason.",
+            "Imagine five wishes from the staff of a community center. Choose rules, search or learning for each one, and write a short reason.",
             {
               ol:[
                 "Send a door-card warning if a card is used after midnight.",
@@ -686,7 +686,7 @@ ICA.addUnit({
         {
           h:"Who decides the label?",
           body:[
-            "**Practice case (invented):** a community center has one email address for help. Two kinds of messages arrive: computer problems, which go to IT support, and room requests, which go to the events team. In Lesson 4 you will train a small sorter for them. First, somebody must label old messages.",
+            "**Practice case:** a community center has one email address for help. Two kinds of messages arrive: computer problems, which go to IT support, and room requests, which go to the events team. In Lesson 4 you will train a small sorter for them. First, somebody must label old messages.",
             "Three people label the same four messages: one from IT support, one from the events team, and the IT manager.",
             {
               table:[
@@ -741,7 +741,7 @@ ICA.addUnit({
             "Good datasets come with a short description, a bit like the label on food. Imagine that a company offers a community center a tool that counts visitors from camera pictures. Here is its data card.",
             {
               ex:"**Visitor counter: data card.** 20,000 pictures from the entrances of four shopping malls in one city. Taken in June and July, 10 a.m. to 6 p.m. Each picture labeled once, by one worker: the number of people. Pictures with more than 30 people were removed because they were hard to count.",
-              label:"Invented example: the data card"
+              label:"Example: the data card"
             },
             "The center has evening classes, a youth club, and a very full hall on concert nights. Find three gaps, and predict a mistake for each one."
           ]
@@ -865,7 +865,7 @@ ICA.addUnit({
           id:"t6u4-l3-x6",
           after:7,
           type:"spot",
-          q:"This is part of another invented data card. Tap the parts that should worry a buyer.",
+          q:"Imagine that a seller shows you part of another data card. Tap the parts that should worry a buyer.",
           ask:"should worry a buyer",
           parts:[
             {t:"12,000 recordings of phone calls", flag:false, why:"The size alone is not a problem."},
@@ -987,7 +987,7 @@ ICA.addUnit({
         {
           h:"Guessing a number: soup at the café",
           body:[
-            "Here is an invented example. A small café next to some classrooms sells soup in the evening. More classes mean more hungry people. These are its numbers for five evenings.",
+            "Imagine a small café next to some classrooms. It sells soup in the evening. More classes mean more hungry people. These are its numbers for five evenings.",
             {table:[["Evening classes", "Bowls sold"], ["2", "14"], ["3", "19"], ["4", "22"], ["5", "29"], ["6", "31"]]},
             "Suppose that you do the shopping for this café, and you want a simple rule to plan it. You try three rules. For each evening, you write down how far the rule was from the truth, and then you take the average. This is the **average miss**.",
             {
@@ -1010,10 +1010,10 @@ ICA.addUnit({
         {
           h:"Choosing a group: scores for words",
           body:[
-            "Now the second kind of question. **Practice case (invented):** a community center gets IT problems and room requests at the same email address. Here are eight old messages with labels.",
+            "Now the second kind of question. **Practice case:** a community center gets IT problems and room requests at the same email address. Here are eight old messages with labels.",
             {
               ex:"IT: I forgot my password\nIT: The printer is not working\nIT: My laptop is slow\nIT: The laptop screen is black\n\nRooms: Can we book a room for Friday\nRooms: Please cancel my room on Monday\nRooms: We need a bigger room\nRooms: Can I change my booking to Friday",
-              label:"Invented training data: eight labeled messages"
+              label:"Practice data: eight labeled messages"
             },
             "The training method is counting:",
             {
@@ -1281,7 +1281,7 @@ ICA.addUnit({
         {
           h:"The test for our classifier",
           body:[
-            "In Lesson 4, you trained a model with eight invented messages to a community center: four IT problems and four room requests. On those eight, it gets every answer right. Now here are ten new ones, also invented. (Above zero is IT, below zero is Rooms, and unknown words count 0.)",
+            "In Lesson 4, you trained a model with eight practice messages to a community center: four IT problems and four room requests. On those eight, it gets every answer right. Now here are ten new ones. (Above zero is IT, below zero is Rooms, and unknown words count 0.)",
             {
               table:[
                 ["New message", "Total", "Result"],
@@ -1304,7 +1304,7 @@ ICA.addUnit({
         {
           h:"Overfitting: learning the answers by heart",
           body:[
-            "Remember the invented café from Lesson 4, which sells more soup when there are more evening classes. Our rule was 6 + 4 × classes. Here is a different model, which we’ll call *memory*. It says, “Find the old evening with the same number of classes and repeat its number.”",
+            "Remember the small café from Lesson 4, which sells more soup when there are more evening classes. Our rule was 6 + 4 × classes. Here is a different model, which we’ll call *memory*. It says, “Find the old evening with the same number of classes and repeat its number.”",
             "On the five old evenings, memory is perfect: a miss of zero. Then come five new evenings.",
             {
               table:[
@@ -1360,7 +1360,7 @@ ICA.addUnit({
             "This time every label is right. But all four IT messages come from the basement, and all four room requests are about the first floor.",
             {
               ex:"IT: Basement printer is not working\nIT: Basement laptop is slow\nIT: Basement password not working\nIT: Basement screen is black\n\nRooms: First floor room for Friday\nRooms: Cancel first floor room\nRooms: Bigger room on the first floor\nRooms: First floor booking for Monday",
-              label:"Invented training data: eight correct examples with a hidden problem"
+              label:"Practice data: eight correct examples with a hidden problem"
             },
             "Count the scores. *Basement* gets +4, and *first* and *floor* get −4 each. The strongest words in the model are now the words for the two floors. *Printer* gets only +1.",
             "Test it on new messages with the same habit (IT in the basement, rooms on the first floor), and it gets 4 out of 4. Then the two floors change places:",
@@ -1877,8 +1877,8 @@ ICA.addUnit({
           body:[
             "You could give every word its own number. But then “rebooking,” a new name or a spelling mistake would have no number. You could give every letter a number instead. Then nothing is unknown, but every text becomes very long.",
             "Most language models use something between the two. A **[[it-token|token]]** is a piece of text from a fixed list: often a whole short word, sometimes part of a word, and sometimes one letter or sign.",
-            "Where does the list come from? One common method counts pairs. We ran it on six words that a booking system might use. The numbers are invented, and they show how often each word appeared.",
-            {ex:"book 6 · booking 5 · booked 3 · room 6 · rooms 4 · opening 3", label:"Invented training data: our tiny text"},
+            "Where does the list come from? One common method counts pairs. We ran it on six words that a booking system might use. The practice numbers show how often each word appeared.",
+            {ex:"book 6 · booking 5 · booked 3 · room 6 · rooms 4 · opening 3", label:"Practice data: our tiny text"},
             "Start with single letters. Find the pair of neighbors that appears most often, and join it. Then do it again.",
             {
               table:[
@@ -1940,7 +1940,7 @@ ICA.addUnit({
             "The idea is old and simple: you can tell a lot about a word from its neighbors. Here are twelve short sentences.",
             {
               ex:"I drink hot tea with milk\nHot coffee with milk please\nDrink hot coffee in the café\nTea or coffee with milk\nA hot drink of tea\nCoffee with a hot drink lid\nType your password on the screen\nA new password for my laptop\nType a new password\nThe laptop screen is new\nType on the laptop screen\nA laptop needs a new password",
-              label:"Invented training data: twelve sentences"
+              label:"Practice data: twelve sentences"
             },
             "For each of four words, count the sentences that also contain *hot, drink, milk, screen, type* or *new*.",
             {
@@ -2188,7 +2188,7 @@ ICA.addUnit({
       title:"How a language model writes, and why it makes things up",
       minutes:65,
       hook:{
-        q:"A tiny language model learns from eight invented notices. One of them says, “The health room is closed on Monday.” You start a sentence with “The health room is…” What will the model most likely write next?",
+        q:"A tiny language model learns from eight short notices. One of them says, “The health room is closed on Monday.” You start a sentence with “The health room is…” What will the model most likely write next?",
         options:[
           "closed, because the notice says so",
           "open, because that word follows “is” most often",
@@ -2218,10 +2218,10 @@ ICA.addUnit({
         {
           h:"Build a language model by counting",
           body:[
-            "**Practice case (invented):** eight notices from a community center. In this example, all of them are true.",
+            "**Practice case:** eight notices from a community center. In this example, all of them are true.",
             {
               ex:"The café is open on Monday\nThe café is open on Friday\nThe café is closed on Sunday\nThe health room is closed on Monday\nThe studio is open on Friday\nThe studio is open on Saturday\nThe youth club is open on Friday\nThe art class is full on Monday",
-              label:"Invented training data: all the text our model will ever read"
+              label:"Practice data: all the text our model will ever read"
             },
             "Training is one question, asked many times: **after this word, which word came next?**",
             {
@@ -2570,7 +2570,7 @@ ICA.addUnit({
           h:"Your turn 1: what would it learn?",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a community center collects people’s choices for its new assistant. The center’s rule is this: *You get your money back if you cancel at least 48 hours before the class.* Someone asks, “My class is tomorrow morning. Can I get my money back if I cancel now?”",
+            "**Practice case:** a community center collects people’s choices for its new assistant. The center’s rule is this: *You get your money back if you cancel at least 48 hours before the class.* Someone asks, “My class is tomorrow morning. Can I get my money back if I cancel now?”",
             {
               table:[
                 ["Answer", "Text"],
@@ -2615,7 +2615,7 @@ ICA.addUnit({
             "When you use a chatbot on a shop’s website, you aren’t alone with the model. The shop has written its own instructions first. They are called the **[[it-system-prompt|system prompt]]**, and you usually don’t see them.",
             {
               ex:"You answer questions about our shoe shop. Be friendly and brief. Never promise a refund. If the customer is angry, offer to call a person.",
-              label:"Invented example: a system prompt"
+              label:"Example: a system prompt"
             },
             {
               table:[
@@ -2962,7 +2962,7 @@ ICA.addUnit({
             "You can’t hear or see the difference reliably, and you don’t need to. Decide *before* a strange call comes what you will do.",
             {
               ex:"If a call or video asks for money, a code or a secret, we hang up. Then we call the person back on the number we already have. Nobody is angry about being checked.",
-              label:"Invented example: a family rule"
+              label:"Example: a family rule"
             },
             "The same rule works in an office. If “the director” phones and wants a payment today, the bookkeeper hangs up and calls the director back. A good director asks everyone to do this, even when the call is real."
           ]

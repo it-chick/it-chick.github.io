@@ -215,7 +215,7 @@ ICA.addUnit({
       "**Expected result:** a note with an address that ends in `@users.noreply.github.com`. From now on, commits you make on GitHub’s website also use this address."
     ]},
     {h:"Tell Git who you are", body:[
-      "On a computer, you tell Git your name and email with `git config`. You do this **once per computer**. Here is what Amara typed:",
+      "On a computer, you tell Git your name and email with `git config`. You do this **once per computer**. Imagine Amara, who runs a garden club’s website. Here is what she typed:",
       {code:'git config --global user.name "Amara Mensah"\ngit config --global user.email "12345678+amara-m@users.noreply.github.com"\ngit config --global init.defaultBranch main', lang:"sh", label:"Three commands, one per line"},
       "Each line prints nothing when it works. Silence is success here. What each part means:",
       {list:[
@@ -303,7 +303,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Your first commits (id l2) ===================== */
   {id:"t2u7-l2", title:"Your first commits", minutes:85,
-   hook:{q:"Amara edits `index.html` in her code editor, saves it, and closes the editor. She hasn’t typed any Git command. Does her repository’s history now hold the new version?", options:["Yes: Git records a version every time you save","Yes, but only after a minute or so","No: Git records a version only when she makes a commit","No: Git only records versions on GitHub"], answer:2, reveal:"No. Saving changes the file in her folder, and nothing else. Git records a version only when she chooses: first she picks what goes in (`git add`), then she saves the snapshot with a message (`git commit`). This lesson shows those steps on a computer, one command at a time, and the same ideas on GitHub’s website for your phone."},
+   hook:{q:"Imagine Amara edits `index.html` in her code editor, saves it, and closes the editor. She hasn’t typed any Git command. Does her repository’s history now hold the new version?", options:["Yes: Git records a version every time you save","Yes, but only after a minute or so","No: Git records a version only when she makes a commit","No: Git only records versions on GitHub"], answer:2, reveal:"No. Saving changes the file in her folder, and nothing else. Git records a version only when she chooses: first she picks what goes in (`git add`), then she saves the snapshot with a message (`git commit`). This lesson shows those steps on a computer, one command at a time, and the same ideas on GitHub’s website for your phone."},
    goals:[
      "Describe the working tree, the staging area and the repository, and which commands move work between them",
      "Start a repository with `git init`, read `git status`, stage with `git add` and commit with `git commit -m`",
@@ -325,7 +325,7 @@ ICA.addUnit({
       "GitHub’s website hides the staging area: when you tap **Commit changes**, it stages and commits in one step. On a computer you do the two steps yourself."
     ]},
     {h:"Start a repository", body:[
-      "Amara starts a repository for her garden club’s website. In her terminal, she makes a folder with [[mkdir|`mkdir`]], moves into it with [[cd|`cd`]] (both from Unit 6), then runs [[git-init|`git init`]]:",
+      "Picture Amara starting a repository for her garden club’s website. In her terminal, she makes a folder with [[mkdir|`mkdir`]], moves into it with [[cd|`cd`]] (both from Unit 6), then runs [[git-init|`git init`]]:",
       {code:"mkdir garden-club\ncd garden-club\ngit init", lang:"sh", label:"Three commands, one per line"},
       {code:"$ git init\nInitialized empty Git repository in /home/amara/garden-club/.git/", lang:"txt", label:"Output", cap:"Your folder’s path will be different. `mkdir` and `cd` print nothing when they work. (In PowerShell, `mkdir` prints a short table about the new folder. That’s fine too.)"},
       "`git init` creates the hidden `.git` folder. That’s all: no files are touched, and nothing is saved yet. Next, ask Git what it sees. **[[git-status|`git status`]] is the command you’ll run most.** It is always safe, it changes nothing, and it usually tells you what to do next.",
@@ -513,7 +513,7 @@ ICA.addUnit({
       "First, a short form of `git status` that you will see in this lesson. `git status --short` gives one line per file. ` M` (a space, then M) means “modified, not staged”. `M ` (M, then a space) means “modified and staged”. `??` means “untracked”."
     ]},
     {h:"Throw away edits: git restore", body:[
-      "Amara added a test line to `index.html` and saved it. She doesn’t want it. First she looks at what changed:",
+      "Suppose Amara added a test line to `index.html` and saved it. She doesn’t want it. First she looks at what changed:",
       {code:"$ git status --short\n M index.html\n$ git diff\ndiff --git a/index.html b/index.html\nindex 55884a7..b0fa9a4 100644\n--- a/index.html\n+++ b/index.html\n@@ -10,3 +10,4 @@\n   <p><a href=\"about.html\">About us</a></p>\n </body>\n </html>\n+  <p>TEST TEST</p>", lang:"txt", label:"Output"},
       "The diff shows exactly one added line. She is sure, so she restores the file:",
       {code:"$ git restore index.html\n$ git status\nOn branch main\nnothing to commit, working tree clean", lang:"txt", label:"Output"},
@@ -671,7 +671,7 @@ ICA.addUnit({
     {h:"Why branches?", body:[
       {lead:"A branch lets you try something without putting the working version at risk."},
       "Two **Your turn** tasks **need a computer** (the `garden-club` repository).",
-      "Picture the garden club’s live website. GitHub Pages publishes it from the `main` branch, as in Unit 5. Amara wants to build an events page, which will take a few evenings. Meanwhile someone reports a typo on the home page that should be fixed today. If she does everything on `main`, a half-built events page could go live together with the typo fix.",
+      "Picture the live website of Amara’s garden club. GitHub Pages publishes it from the `main` branch, as in Unit 5. Amara wants to build an events page, which will take a few evenings. Meanwhile someone reports a typo on the home page that should be fixed today. If she does everything on `main`, a half-built events page could go live together with the typo fix.",
       "With branches she keeps the two apart:",
       {list:[
         "`main` always holds the working site. The typo fix is committed there and goes live.",
@@ -814,7 +814,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · Merge conflicts (id l8) ===================== */
   {id:"t2u7-l8", title:"Merge conflicts", minutes:75,
-   hook:{q:"On one branch, Amara changes the meeting time sentence to “Sunday at 8:30”. On another branch, Kenji changes the same sentence to “Saturday at 10:00”. What does Git do when the branches are merged?", options:["It keeps the newer change","It keeps the version on `main`","It stops and asks a person to choose","It deletes both changes"], answer:2, reveal:"It stops and asks. Git can combine changes to different lines on its own, but it can’t know which of two different sentences is right. So it marks the spot in the file and waits for you. This is a merge conflict. It sounds alarming, but it is a normal part of working with branches, and you fix it with your editor and two commands. This lesson walks through one on a computer and one on GitHub’s website."},
+   hook:{q:"Imagine two people working on a club’s website. On one branch, Amara changes the meeting time sentence to “Sunday at 8:30”. On another branch, Kenji changes the same sentence to “Saturday at 10:00”. What does Git do when the branches are merged?", options:["It keeps the newer change","It keeps the version on `main`","It stops and asks a person to choose","It deletes both changes"], answer:2, reveal:"It stops and asks. Git can combine changes to different lines on its own, but it can’t know which of two different sentences is right. So it marks the spot in the file and waits for you. This is a merge conflict. It sounds alarming, but it is a normal part of working with branches, and you fix it with your editor and two commands. This lesson walks through one on a computer and one on GitHub’s website."},
    goals:[
      "Say when Git can merge on its own and when a conflict happens",
      "Read the conflict markers `<<<<<<<`, `=======` and `>>>>>>>`",
@@ -1010,7 +1010,7 @@ ICA.addUnit({
       {warn:"Treat tokens and private SSH keys like passwords. Never paste them into a repository, a chat, a forum post or an AI tool. If you ever make a token, give it an expiry date and only the access it needs (GitHub calls these **fine-grained** tokens), and keep it in a [[password-manager|password manager]]. Only type your GitHub details into github.com itself, and be suspicious of any message that asks you for a token."}
     ]},
     {h:"Put your local repository on GitHub", body:[
-      "To put `garden-club` on GitHub, Amara first creates an **empty** repository there. Empty matters: the history is coming from her computer, so GitHub must not make its own first commit.",
+      "Imagine Amara wants to put `garden-club` on GitHub. She first creates an **empty** repository there. Empty matters: the history is coming from her computer, so GitHub must not make its own first commit.",
       {h:"Your turn 1"},
       {ol:[
         "Open **github.com/new**. Name the repository `garden-club`.",
@@ -1126,7 +1126,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · Pull, push and working together (id l9) ===================== */
   {id:"t2u7-l9", title:"Pull, push and working together", minutes:80,
-   hook:{q:"Amara runs `git fetch`. It downloads two new commits that Kenji pushed. Do the files in her folder change?", options:["Yes: fetch copies Kenji’s changes into her files","No: fetch only downloads the commits; her files change when she merges them","Yes, but only the files Kenji changed","No: fetch only checks whether there are new commits, and downloads nothing"], answer:1, reveal:"No. `git fetch` downloads the new commits into her repository, but leaves her branch and her files alone. `git pull` does a fetch and then a merge, and the merge is what changes her files. This lesson is about the everyday rhythm of working with others: pull first, work, then push. You’ll also meet a rejected push on purpose, so the first real one doesn’t worry you."},
+   hook:{q:"Suppose Amara runs `git fetch`. It downloads two new commits that Kenji pushed. Do the files in her folder change?", options:["Yes: fetch copies Kenji’s changes into her files","No: fetch only downloads the commits; her files change when she merges them","Yes, but only the files Kenji changed","No: fetch only checks whether there are new commits, and downloads nothing"], answer:1, reveal:"No. `git fetch` downloads the new commits into her repository, but leaves her branch and her files alone. `git pull` does a fetch and then a merge, and the merge is what changes her files. This lesson is about the everyday rhythm of working with others: pull first, work, then push. You’ll also meet a rejected push on purpose, so the first real one doesn’t worry you."},
    goals:[
      "Follow the daily loop: pull, commit, push",
      "Tell `git fetch` from `git pull`, and read “ahead” and “behind” in `git status`",
@@ -1372,7 +1372,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"From a computer, and common misconceptions", body:[
-      "On a computer, the only new step is pushing a branch. Amara pushed one to GitHub:",
+      "On a computer, the only new step is pushing a branch. Say Amara pushes one to GitHub:",
       {code:"$ git push -u origin fix-menu-link\nTo https://github.com/amara-m/garden-club.git\n * [new branch]      fix-menu-link -> fix-menu-link\nbranch 'fix-menu-link' set up to track 'origin/fix-menu-link'.", lang:"txt", label:"Output", cap:"Tested with a stand-in for GitHub; the address has been replaced. GitHub itself also prints a few lines starting with `remote:`, including a link for opening a pull request."},
       {h:"Your turn 5 · needs a computer"},
       {ol:[
@@ -1455,7 +1455,7 @@ ICA.addUnit({
         "A `/` at the end, such as `drafts/`, matches a folder and everything in it.",
         "`*` matches any characters, so `*.log` matches every file whose name ends in `.log`."
       ]},
-      "Here is Amara’s folder before and after she saved that `.gitignore`. `git status --short` lists untracked files with `??`:",
+      "Imagine Amara’s project folder. Here it is before and after she saved that `.gitignore`. `git status --short` lists untracked files with `??`:",
       {code:"$ git status --short\n?? .DS_Store\n?? .env\n?? Thumbs.db\n?? drafts/\n$ git status --short\n?? .gitignore", lang:"txt", label:"Output", cap:"After: only `.gitignore` itself is listed. Commit it like any other file, so everyone on the project ignores the same things."},
       "To find out why a file is ignored, ask Git. It prints the file name and line number of the rule:",
       {code:"$ git check-ignore -v .env\n.gitignore:6:.env\t.env", lang:"txt", label:"Output", cap:"Line 6 of `.gitignore`, the rule `.env`, matches the file `.env`."},

@@ -50,7 +50,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       "Look for three printed or screen designs around you this week: a food package, a flyer, a website’s first screen, a sign or a post.",
       {ol:["For each design, name the main image.", "Write the job or jobs it does, using the table in “The jobs an image does”.", "Write one sentence: does the image do its job well? If not, what would work better?"]},
-      "Examples of what learners find are at the start of the next part."
+      "Examples of what you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"1. Rice package: a photo of a cooked bowl of rice with vegetables. Jobs: show the product, set a mood (fresh, homemade). Works well, though the vegetables aren’t in the bag, so the small text “serving suggestion” matters.\n2. Gym flyer: a stock photo of a very fit model. Jobs: set a mood. It doesn’t show the real gym, its classes or its members. A photo of a real class would prove more.\n3. Train station sign: a symbol of a person in a wheelchair next to an arrow. Jobs: explain and lead the eye. Works well: clear at a distance and understood across languages.", label:"Examples for Your turn 2"},
@@ -141,16 +141,16 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Choose one ordinary object or scene: a cup on a table, a bicycle, a plant, a doorway. Take five photos of it with your phone, each one different:",
       {ol:["Your first instinct: just take it.", "Closer: fill the frame with the subject.", "With the grid on: subject on a third, horizon on a third line.", "From a very different angle: high, or low.", "With a calm area left for a headline."]},
-      "Look at the five photos side by side. Choose the best one and write one sentence about why. What other learners often find is at the start of the next part."
+      "Look at the five photos side by side. Choose the best one and write one sentence about why. What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.** The first instinct is rarely the best. It is usually taken from standing height, from too far away, with the subject in the center and something messy at the edge.",
-      "Most people choose the closer photo or the one with a new angle. A low angle makes an ordinary bicycle look heroic; a view from above makes a table of food look like a plan. If you chose your first photo, look at its edges and background again. If it is still the best, that is useful to know: you already see well.",
+      "**What you might find in Your turn 1.** The first instinct is rarely the best. It is usually taken from standing height, from too far away, with the subject in the center and something messy at the edge.",
+      "You may choose the closer photo or the one with a new angle. A low angle makes an ordinary bicycle look heroic; a view from above makes a table of food look like a plan. If you chose your first photo, look at its edges and background again. If it is still the best, that is useful to know: you already see well.",
       "Keep these photos. You can use them in later tasks."
     ]},
     {h:"Place a photo on the thirds", body:[
       {h:"Your turn 2"},
-      {lab:"design", tool:"poster", task:"d1u8-l2-s2", start:"social-square", textLabel:"Your brief", t:"Your turn 2: a photo on the thirds", prompt:"Use one of your own photos in a square post. Check its composition with the Thirds overlay, and put the words in its copy space.", text:"**A square post with your photo.**\n\nThe page opens as a square post for a repair café, with a pattern picture at the top.\n\n1. Tap the picture, then **📷 Use your photo** in its settings. Choose one of your photos from Your turn 1.\n2. Tap **Thirds** above the page. Where is your subject? On a line, near a crossing, or in the center?\n3. The lab fills the picture box with your photo and cuts off what doesn’t fit, evenly from both sides. To move your subject onto a thirds line, tap the picture and find **Crop** in its settings:\n   - Raise **Zoom photo** a little, for example to 130%, so the photo has room to move inside its box.\n   - Slide **Position X** and **Position Y**: low numbers show more of the photo’s left or top, high numbers more of its right or bottom. Watch the subject move against the Thirds lines.\n   - Or tap **✋ Drag photo in frame** and drag the photo itself. On a phone this is often the easiest way, because you watch the page while you drag. Tap it again when you are done, so dragging moves the whole block again.\n   - **Reset crop** takes you back to the start. It doesn’t turn off ✋ Drag photo in frame.\n   - Leave **Placeholder picture** alone: tapping a pattern replaces your photo (**↶ Undo** brings it back).\n   You can also drag the blue handles to make the box taller or wider, and watch what you gain and lose.\n4. Move the headline and the other text into the calmest part of the post: the copy space. Make sure **Grid** is on, so the text lines up.\n5. Save.", rubric:["My subject is easy to find in the first second", "The subject is on or near a thirds line, or I chose the center for a reason I can name", "Nothing important is cut off at the edges of the picture", "The text is in a calm area and doesn’t cover the subject", "I checked the post with the Thirds overlay and saved it"]},
+      {lab:"design", tool:"poster", task:"d1u8-l2-s2", start:"social-square", textLabel:"Your brief", t:"Your turn 2: a photo on the thirds", prompt:"Use one of your own photos in a square post. Check its composition with the Thirds overlay, and put the words in its copy space.", text:"**A square post with your photo.**\n\nThe page opens as a square practice post for a repair café, with a pattern picture at the top.\n\n1. Tap the picture, then **📷 Use your photo** in its settings. Choose one of your photos from Your turn 1.\n2. Tap **Thirds** above the page. Where is your subject? On a line, near a crossing, or in the center?\n3. The lab fills the picture box with your photo and cuts off what doesn’t fit, evenly from both sides. To move your subject onto a thirds line, tap the picture and find **Crop** in its settings:\n   - Raise **Zoom photo** a little, for example to 130%, so the photo has room to move inside its box.\n   - Slide **Position X** and **Position Y**: low numbers show more of the photo’s left or top, high numbers more of its right or bottom. Watch the subject move against the Thirds lines.\n   - Or tap **✋ Drag photo in frame** and drag the photo itself. On a phone this is often the easiest way, because you watch the page while you drag. Tap it again when you are done, so dragging moves the whole block again.\n   - **Reset crop** takes you back to the start. It doesn’t turn off ✋ Drag photo in frame.\n   - Leave **Placeholder picture** alone: tapping a pattern replaces your photo (**↶ Undo** brings it back).\n   You can also drag the blue handles to make the box taller or wider, and watch what you gain and lose.\n4. Move the headline and the other text into the calmest part of the post: the copy space. Make sure **Grid** is on, so the text lines up.\n5. Save.", rubric:["My subject is easy to find in the first second", "The subject is on or near a thirds line, or I chose the center for a reason I can name", "Nothing important is cut off at the edges of the picture", "The text is in a calm area and doesn’t cover the subject", "I checked the post with the Thirds overlay and saved it"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -227,20 +227,20 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Put one object near a window: a piece of fruit, a mug or a plant. Turn off the room lights. Take three photos, moving yourself and the object, not the window:",
       {ol:["Light from the **front**: your back to the window.", "Light from the **side**: the window to the left or right of the object.", "Light from the **back**: the window behind the object."]},
-      "Then hold a sheet of white paper opposite the window, just outside the frame, and take the side-light photo again. Compare all four. Write which one shows the shape best, and what the paper did. What most people find is at the start of the next part."
+      "Then hold a sheet of white paper opposite the window, just outside the frame, and take the side-light photo again. Compare all four. Write which one shows the shape best, and what the paper did. What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What most people find in Your turn 1.** Front light shows the object clearly but flat, like a catalog photo. Side light gives it shape: one side bright, the other in shadow, with texture visible. Back light makes the object dark, unless the phone brightens it, and then the window turns plain white.",
-      "The white paper lightens the shadow side a little. Photographers call this “filling” the shadow. Most people choose side light with the paper as the best of the four. It is the same setup many food and product photographers use, just bigger."
+      "**What you might find in Your turn 1.** Front light shows the object clearly but flat, like a catalog photo. Side light gives it shape: one side bright, the other in shadow, with texture visible. Back light makes the object dark, unless the phone brightens it, and then the window turns plain white.",
+      "The white paper lightens the shadow side a little. Photographers call this “filling” the shadow. You may choose side light with the paper as the best of the four. It is the same setup many food and product photographers use, just bigger."
     ]},
     {h:"The color of your light", body:[
       {h:"Your turn 2"},
       {lab:"design", tool:"color", task:"d1u8-l3-s2", textLabel:"Your brief", t:"Your turn 2: what color is your light?", prompt:"Photograph one white or pale object in two kinds of light, then use Palette from a photo to compare the colors the camera recorded.", text:"**What color is your light?**\n\n1. Take two photos of the same white or pale object, such as a plate or a sheet of paper. Take one in daylight near a window, and one under a warm lamp in the evening. If your phone lets you, turn off any filter.\n2. In the Color Studio, find **Palette from a photo** and tap **📷 Choose a photo**. Choose the daylight photo. Write down the main colors it finds.\n3. Do the same with the lamp photo.\n4. Compare the two palettes. Are the “whites” really white? Which one is warmer (more orange), and which is cooler (more blue)?\n\nThe photo stays on your device. The lab keeps only the colors.", rubric:["I photographed the same object in two kinds of light", "I made a palette from each photo", "I compared the main colors and named the warmer and the cooler one", "I can explain what white balance does"]},
-      "What learners usually see is at the start of the next part."
+      "What you might see is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners usually see in Your turn 2.** The white object is rarely pure white in either photo. Under a warm lamp, its colors lean to cream or orange. In daylight, they lean to light gray or a little blue, especially in shade.",
-      "The phone’s white balance has already corrected some of this. If it had corrected everything, the two palettes would match. They usually don’t, and many people prefer a little warmth in evening photos: it keeps the mood of the lamp. White balance is a choice, not only a correction."
+      "**What you might see in Your turn 2.** The white object is rarely pure white in either photo. Under a warm lamp, its colors lean to cream or orange. In daylight, they lean to light gray or a little blue, especially in shade.",
+      "The phone’s white balance has already corrected some of this. If it had corrected everything, the two palettes would match. They usually don’t, and you may prefer a little warmth in evening photos: it keeps the mood of the lamp. White balance is a choice, not only a correction."
     ]},
     {h:"Tame a bright background", body:[
       {h:"Your turn 3"},
@@ -401,19 +401,19 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Use your phone to see both kinds of image.",
       {ol:["Open a web page with plain text, such as a news article. Zoom in with two fingers as far as you can. Look at the edges of the letters.", "Take a screenshot of the same text. Open the screenshot in your photo app, and zoom in as far as you can on the same letters.", "Write one sentence for each: what do the letter edges look like?"]},
-      "What most people see is at the start of the next part."
+      "What you might see is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What most people see in Your turn 1.** On the web page, the letters stay smooth as you zoom. The browser draws them again from the font’s outlines at each size.",
+      "**What you might see in Your turn 1.** On the web page, the letters stay smooth as you zoom. The browser draws them again from the font’s outlines at each size.",
       "In the screenshot, the letters soon turn soft and then show small squares. The screenshot froze the text into pixels at your screen’s size. That is why a screenshot of text is a poor way to share it, and why Unit 6 asked for real text instead of [[images-of-text|images of text]]."
     ]},
     {h:"Shapes and photos in the lab", body:[
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u8-l5-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: zoom in on a symbol and a photo", prompt:"Put a symbol and a small photo side by side, zoom in on both, then export the page and zoom in on the exported file.", text:"**Zoom in on a symbol and a photo.**\n\n1. Tap **＋ Symbol** and choose the **Camera** symbol. Make it small, about the size of a thumbnail.\n2. Tap **📷 Your photo** and add any photo. Make its box about the same small size.\n3. Zoom the whole page with **Zoom − 100% +** above the page (not **Zoom photo** under Crop). Go to 200%, the most it allows. Look at the edges of the symbol and the details of the photo. Both probably still look sharp. The next part explains why.\n4. Tap **⤓ Export PNG** (on a phone, **⤓ PNG**). Open the PNG file in your phone’s or computer’s photo viewer. Zoom far in on the symbol and on the photo there.\n5. Back in the lab, drag the symbol to an empty part of the page (it grows from its center), then make it big with its **Size** slider. Look at its edges again.\n6. Add one text block to the page with two sentences: what you saw in the lab, and what you saw in the exported PNG. Save.", rubric:["My page has a small symbol and a small photo", "I zoomed the page in the lab, then zoomed in on both in the exported PNG", "I made the symbol big in the lab and looked at its edges", "My two sentences explain the difference using the words raster and vector", "I saved the page"]},
-      "What learners usually see is at the start of the next part."
+      "What you might see is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners usually see in Your turn 2.** In the lab, at 200%, the symbol and the photo both look sharp, for different reasons. The symbol is drawn again from its paths at every size. The photo is not: the lab keeps a copy of up to 1600 pixels on its longest side and shows it at screen size. A thumbnail-size box needs only a few hundred of those pixels, so even at 200% there are pixels to spare.",
+      "**What you might see in Your turn 2.** In the lab, at 200%, the symbol and the photo both look sharp, for different reasons. The symbol is drawn again from its paths at every size. The photo is not: the lab keeps a copy of up to 1600 pixels on its longest side and shows it at screen size. A thumbnail-size box needs only a few hundred of those pixels, so even at 200% there are pixels to spare.",
       "In the exported PNG, the photo has only as many pixels as its small box on the page. Zoom far in, and it turns soft, then blocky. The symbol gets soft too: exporting turned everything, symbol and text included, into a fixed grid of pixels. Back in the lab, the big symbol stayed crisp, because the lab drew it again from its paths. That is why designers keep the editable original, not only the export.",
       "Softness is about pixels compared with size. A small photo looks fine on a phone, because the screen shows it small. Print it large or show it full-screen on a big TV, and the softness appears. Lesson 6 shows how to work out how far a photo can go."
     ]},
@@ -486,10 +486,10 @@ ICA.addUnit({
     {h:"Find your photo’s size", body:[
       {h:"Your turn 1"},
       {ol:["Open three photos on your phone: one from the main camera, one screenshot and one photo someone sent you in a messaging app.", "For each, find the pixel dimensions and the file size.", "Work out the largest print at 300 ppi for the camera photo, in inches and in centimeters."]},
-      "What learners often find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.** The camera photo is the largest, often 12 MP or more. The screenshot matches the phone’s screen, for example 1170 × 2532 pixels. The photo from a messaging app is often much smaller than the original, because many apps shrink photos to send them faster.",
+      "**What you might find in Your turn 1.** The camera photo is the largest, often 12 MP or more. The screenshot matches the phone’s screen, for example 1170 × 2532 pixels. The photo from a messaging app is often much smaller than the original, because many apps shrink photos to send them faster.",
       {ex:"Camera photo: 4032 × 3024 pixels, 2.8 MB.\nAt 300 ppi: 4032 ÷ 300 ≈ 13.4 in (34 cm), and 3024 ÷ 300 ≈ 10.1 in (25.6 cm).", label:"Example"},
       "So if a friend sends you a photo for a printed flyer, ask for the original file, not the copy in the chat."
     ]},
@@ -570,10 +570,10 @@ ICA.addUnit({
     {h:"Your camera’s format", body:[
       {h:"Your turn 1"},
       {ol:["Find out which format your phone camera uses. On an iPhone, open **Settings › Camera › Formats**: High Efficiency means HEIC, Most Compatible means JPEG. On Android, look in the camera app’s settings for an option such as **Picture format** or **HEIF pictures**; names differ between makers.", "Open one recent photo and check its details. Does the file name end in .HEIC, .JPG or something else?", "Decide: would you change the setting? Write one reason."]},
-      "What learners often find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.** Many iPhones are set to High Efficiency, so their photos are HEIC. Many Android phones save JPEG, and some offer HEIF as an option.",
+      "**What you might find in Your turn 1.** Many iPhones are set to High Efficiency, so their photos are HEIC. Many Android phones save JPEG, and some offer HEIF as an option.",
       "Either choice is fine for most people. HEIC saves space on the phone. JPEG is easier when you often move photos to other computers or upload them to websites. What matters is knowing what you have, and converting copies before they go on the web."
     ]},
     {h:"PNG or JPEG?", body:[
@@ -588,7 +588,7 @@ ICA.addUnit({
     ]},
     {h:"What does an export weigh?", body:[
       {h:"Your turn 3"},
-      {lab:"design", tool:"poster", task:"d1u8-l7-s3", start:"social-square", textLabel:"Your brief", t:"Your turn 3: what does an export weigh?", prompt:"Put your photo in the square post, export it as a PNG, and compare its file size with your original photo. Then choose formats for four uses.", text:"**What does an export weigh?**\n\n1. Tap the picture in the post, then **📷 Use your photo**.\n2. Tap **⤓ Export PNG**. Find the file and note its pixel size and file size. Note the file size of your original photo too.\n3. The lab exports PNG, which is lossless. Think about why the PNG may be bigger than your photo file.\n4. Add a small text block to the post with your answers: which format would you use (a) to post it on a social app, (b) on the repair café’s website, (c) to send it to a printer, (d) for the café’s logo on its own?\n5. Save.", rubric:["I exported the post and noted its pixel size and file size", "I compared it with my original photo’s file size", "My note gives a format for each of the four uses", "Each choice has a short reason", "I saved the post"]},
+      {lab:"design", tool:"poster", task:"d1u8-l7-s3", start:"social-square", textLabel:"Your brief", t:"Your turn 3: what does an export weigh?", prompt:"Put your photo in the square post, export it as a PNG, and compare its file size with your original photo. Then choose formats for four uses.", text:"**What does an export weigh?**\n\n1. Tap the picture in the post, then **📷 Use your photo**.\n2. Tap **⤓ Export PNG**. Find the file and note its pixel size and file size. Note the file size of your original photo too.\n3. The lab exports PNG, which is lossless. Think about why the PNG may be bigger than your photo file.\n4. Add a small text block to the post with your answers: which format would you use (a) to post it on a social app, (b) on the website of our practice client, a repair café, (c) to send it to a printer, (d) for the café’s logo on its own?\n5. Save.", rubric:["I exported the post and noted its pixel size and file size", "I compared it with my original photo’s file size", "My note gives a format for each of the four uses", "Each choice has a short reason", "I saved the post"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -657,7 +657,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Found on Wikimedia Commons: a photo of a vegetable stall.\nTitle: “Vegetables at the Saturday market”. Author: the uploader’s own account, with many other market photos. Source: Wikimedia Commons. License: CC BY-SA 4.0.\nChecks: own work, uploaded by the author. No faces; one store sign with a name, which I will crop out.\nScreenshot saved, with today’s date.\nCredit: Photo: “Vegetables at the Saturday market” by [author], Wikimedia Commons, CC BY-SA 4.0, cropped", label:"Example for Your turn 1"},
+      {ex:"Imagine these notes about a photo of a vegetable stall on Wikimedia Commons.\nTitle: “Vegetables at the Saturday market”. Author: the uploader’s own account, with many other market photos. Source: Wikimedia Commons. License: CC BY-SA 4.0.\nChecks: own work, uploaded by the author. No faces; one store sign with a name, which I will crop out.\nScreenshot saved, with today’s date.\nCredit: Photo: “Vegetables at the Saturday market” by [author], Wikimedia Commons, CC BY-SA 4.0, cropped", label:"Example for Your turn 1"},
       "Because the photo is cropped, the credit says “cropped”. Because it is BY-SA, if you share the cropped photo on its own as a new image, it must carry the same license. Using it as one part of a poster is usually treated differently; Creative Commons’ FAQ explains this case, and Unit 1 introduced it."
     ]},
     {h:"License one of your photos", body:[
@@ -742,7 +742,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"City sports center website, 12 photos.\nActive and in charge: young, slim adults in every photo, most running or lifting weights. Instructors: all young men.\nPassive: none.\nMissing: older people, children, people in wheelchairs, larger bodies, women instructors. The center runs classes for all of them.\nAdvice: photograph the real classes, including the seniors’ swim and the wheelchair basketball team. Show at least one woman instructor leading a class.", label:"Example for Your turn 1"},
+      {ex:"Imagine a city sports center’s website with 12 photos.\nActive and in charge: young, slim adults in every photo, most running or lifting weights. Instructors: all young men.\nPassive: none.\nMissing: older people, children, people in wheelchairs, larger bodies, women instructors. The center runs classes for all of them.\nAdvice: photograph the real classes, including the seniors’ swim and the wheelchair basketball team. Show at least one woman instructor leading a class.", label:"Example for Your turn 1"},
       "If you found the set fair, look one level deeper: are the same people always in the same roles?"
     ]},
     {h:"Rewrite the brief", body:[
@@ -843,12 +843,12 @@ ICA.addUnit({
       "Keep each one under about 25 words. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Photo: a bicycle with a flat tire leaning on a brick wall, in low evening sun.\n1. Personal post: “My old green bicycle with a flat front tire, leaning on the brick wall at sunset.”\n2. News story (“Bike repair café opens on Station Road”): “A bicycle with a flat tire waits for repair outside the new café.”", label:"Model for Your turn 2"},
+      {ex:"Photo: a bicycle with a flat tire leaning on a brick wall, in low evening sun.\n1. Personal post: “My old green bicycle with a flat front tire, leaning on the brick wall at sunset.”\n2. News story (imagine the headline “Bike repair café opens on Station Road”): “A bicycle with a flat tire waits for repair outside the new café.”", label:"Model for Your turn 2"},
       "The personal alt describes the picture as a picture. The news alt connects it to the story. Neither starts with “Photo of”."
     ]},
     {h:"A post that is a picture of text", body:[
       {h:"Your turn 3"},
-      {lab:"design", tool:"poster", task:"d1u8-l10-s3", start:"social-square", textLabel:"Your brief", t:"Your turn 3: a post with alt text", prompt:"Make a square announcement post with a photo and short text, export it, and write the alt text and the post’s own text.", text:"**A post with alt text.**\n\nThe repair café has news: **New: bike repairs!** Every first Sunday, 1 to 4 p.m., at the Library hall. Bring your bike; volunteers help you fix it.\n\n1. Change the post’s words to this news. Keep the text short and big.\n2. Replace the picture with your own photo (**📷 Use your photo**), ideally of a bicycle or a tool.\n3. Tap **⤓ Export PNG**.\n4. Add a text block **below** the post area or write in your notes: (a) the alt text for the PNG, using the decision tree; (b) the post’s own text, with the date, time and place in real text.\n5. Save.", rubric:["The post’s message is short and easy to read", "My alt text includes the words in the image, or the important parts", "My alt text adds what the photo shows, briefly, without “Image of”", "The post’s own text repeats the key information as real text", "I exported the PNG and saved the page"]},
+      {lab:"design", tool:"poster", task:"d1u8-l10-s3", start:"social-square", textLabel:"Your brief", t:"Your turn 3: a post with alt text", prompt:"Make a square announcement post with a photo and short text, export it, and write the alt text and the post’s own text.", text:"**A post with alt text.**\n\nImagine that a repair café has news: **New: bike repairs!** Every first Sunday, 1 to 4 p.m., at the Library hall. Bring your bike; volunteers help you fix it.\n\n1. Change the post’s words to this news. Keep the text short and big.\n2. Replace the picture with your own photo (**📷 Use your photo**), ideally of a bicycle or a tool.\n3. Tap **⤓ Export PNG**.\n4. Add a text block **below** the post area or write in your notes: (a) the alt text for the PNG, using the decision tree; (b) the post’s own text, with the date, time and place in real text.\n5. Save.", rubric:["The post’s message is short and easy to read", "My alt text includes the words in the image, or the important parts", "My alt text adds what the photo shows, briefly, without “Image of”", "The post’s own text repeats the key information as real text", "I exported the PNG and saved the page"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
@@ -979,7 +979,7 @@ ICA.addUnit({
       "An example shot list is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Story: “Saturday soup” (my neighbor teaches me her lentil soup).\nMust-have:\n1. Wide: her small kitchen, both of us at the stove, window light from the left.\n2. Detail: her hand adding cumin from a small brass spoon, close and from the side.\n3. Moment: two full bowls on the table, steam visible, her hands passing the bread.\nExtras: the dry lentils in a glass jar; the handwritten recipe card; the empty pot afterwards.\nConsent: she agreed to photos of her hands and the kitchen for my design course and the newsletter, but not her face.", label:"Example shot list for Your turn 1"},
+      {ex:"Imagine this story: “Saturday soup” (my neighbor Hülya teaches me her lentil soup).\nMust-have:\n1. Wide: her small kitchen, both of us at the stove, window light from the left.\n2. Detail: her hand adding cumin from a small brass spoon, close and from the side.\n3. Moment: two full bowls on the table, steam visible, her hands passing the bread.\nExtras: the dry lentils in a glass jar; the handwritten recipe card; the empty pot afterwards.\nConsent: she agreed to photos of her hands and the kitchen for my design course and the newsletter, but not her face.", label:"Example shot list for Your turn 1"},
       "Notice how the consent shaped the plan. When someone prefers not to show their face, hands and objects can still tell the story."
     ]},
     {h:"Choose and prepare", body:[
@@ -1044,7 +1044,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Page: A4, 6-column grid, 36 pt margins.\nTop: the lead photo across all six columns, the detail of the cumin spoon, cropped to 3:2.\nHeadline under it: “Saturday soup”, then a one-line standfirst: “My neighbor Hülya teaches me the lentil soup her mother made.”\nBelow: two smaller photos side by side, three columns each: the kitchen (wide) and the two bowls (moment), both cropped to 4:3.\nCaptions: small, directly under each photo, e.g. “Cumin goes in last, warmed in the spoon first.”\nCredit: “Photos: [your name]” at the bottom right, small.\nWarmth: all three edited a little warmer to match the evening light.", label:"Model for Your turn 1"},
+      {ex:"This model uses the practice soup story from lesson 12.\nPage: A4, 6-column grid, 36 pt margins.\nTop: the lead photo across all six columns, the detail of the cumin spoon, cropped to 3:2.\nHeadline under it: “Saturday soup”, then a one-line standfirst: “My neighbor Hülya teaches me the lentil soup her mother made.”\nBelow: two smaller photos side by side, three columns each: the kitchen (wide) and the two bowls (moment), both cropped to 4:3.\nCaptions: small, directly under each photo, e.g. “Cumin goes in last, warmed in the spoon first.”\nCredit: “Photos: [your name]” at the bottom right, small.\nWarmth: all three edited a little warmer to match the evening light.", label:"Model for Your turn 1"},
       "The model doesn’t use the wide photo as the lead, because the detail is the most striking picture. Rules like “wide first” are starting points. Check your page against the rubric, then compare."
     ]},
     {h:"Compare the two versions", body:[
@@ -1055,7 +1055,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Start: three photos the same size in a row, all taken standing, from about two meters. Two were of the same stall. Captions at the bottom of the page in one block. No credit.\nFinal: a lead detail photo, a wide and a moment below; captions under each photo; credit line; alt text in my notes.\nBiggest difference: planning the three shots before shooting.", label:"Example comparison from a learner"}
+      {ex:"Start: three photos the same size in a row, all taken standing, from about two meters. Two were of the same stall. Captions at the bottom of the page in one block. No credit.\nFinal: a lead detail photo, a wide and a moment below; captions under each photo; credit line; alt text in my notes.\nBiggest difference: planning the three shots before shooting.", label:"Example comparison"}
     ]},
     {h:"Test with a reader", body:[
       {h:"Your turn 3"},
@@ -1064,7 +1064,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Five-second test: my friend said “someone learning to cook soup with a neighbor”. Exactly right.\nStill hard: getting good light in my kitchen in the evening.", label:"Example test from a learner"},
+      {ex:"Five-second test: my friend said “someone learning to cook soup with a neighbor”. Exactly right.\nStill hard: getting good light in my kitchen in the evening.", label:"Example test"},
       "If your reader couldn’t say what the story was about, look at the lead image and the headline first. They carry most of the message in five seconds."
     ]},
     {h:"Where to go next", body:[

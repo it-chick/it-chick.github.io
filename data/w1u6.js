@@ -38,8 +38,8 @@ ICA.addUnit({
       {h:"Your starting draft", body:[
         "Before you learn anything new, revise one short message the way you would today. In lesson 6 you will revise the same message again, and the Writing Lab will show the two versions side by side.",
         {lab:"write", tool:"draft", task:"w1u6-l1-s0", start:"persuade-weak", textLabel:"Your brief", words:[60,180], t:"Starting task: Riley’s request",
-         prompt:"The lab opens a short request that Riley wrote to a manager, Sam. Revise and edit it so Sam can say yes quickly. Use only the facts in the brief. Don’t spend long on it. The lab saves automatically.",
-         text:"**Starting task: Riley’s request.**\n\nRiley works in a small office and wants a standing desk: a desk that moves up and down, so you can sit or stand. Riley’s draft to the manager, Sam, is in the lab. It is vague and full of apologies.\n\n**What Riley knows:**\nRiley spends about seven hours a day at the desk, entering orders.\nRiley’s back is often stiff by mid-afternoon.\nAn adjustable desk frame costs about $320, and the office has an equipment budget for this year.\nTwo people on Riley’s team already use one.\nThe equipment budget closes on the 30th, so Sam would need to approve it before then.\nRiley can fill out the equipment request form today.\n\n**Your job:** rewrite the email so Sam knows what Riley wants, why, and what Sam needs to do. Keep it friendly. Write it the way you would today: there is no wrong answer.",
+         prompt:"Imagine that Riley wrote a short request to a manager, Sam. The lab opens it. Revise and edit it so Sam can say yes quickly. Use only the facts in the brief. Don’t spend long on it. The lab saves automatically.",
+         text:"**Starting task: Riley’s request.**\n\nImagine Riley, who works in a small office and wants a standing desk: a desk that moves up and down, so you can sit or stand. Riley’s draft to the manager, Sam, is in the lab. It is vague and full of apologies.\n\n**What Riley knows:**\nRiley spends about seven hours a day at the desk, entering orders.\nRiley’s back is often stiff by mid-afternoon.\nAn adjustable desk frame costs about $320, and the office has an equipment budget for this year.\nTwo people on Riley’s team already use one.\nThe equipment budget closes on the 30th, so Sam would need to approve it before then.\nRiley can fill out the equipment request form today.\n\n**Your job:** rewrite the email so Sam knows what Riley wants, why, and what Sam needs to do. Keep it friendly. Write it the way you would today: there is no wrong answer.",
          rubric:["The request is in the first two sentences","I used at least two reasons from the brief","I said what Sam needs to do, and by when","I cut the apologies and the extra “maybe” words","The email still sounds friendly","I used only facts from the brief"]},
         "Keep your draft. You will listen to it in lesson 3, ask for feedback on it in lesson 4 and revise it again in lesson 6."
       ]},
@@ -56,7 +56,7 @@ ICA.addUnit({
         {warn:"**A myth:** “Revising means fixing mistakes.” Fixing mistakes is proofreading. Revising means seeing the text again: adding, cutting, moving and rewriting whole parts. In a 1980 study, Nancy Sommers reported that the experienced adult writers she studied made more of these big changes, while the student writers mostly changed words and phrases."}
       ]},
       {h:"Before and after: a revised message", body:[
-        "Noor runs a book club. Here is her first draft, and the same email after she revised it. She hasn’t edited or proofread it yet.",
+        "Suppose Noor runs a book club. Here is her first draft, and the same email after she revised it. She hasn’t edited or proofread it yet.",
         {ex:"Hi all,\n\nAs you know, the book club has been meeting at the library for three years now, and it has been a great place for us. Lots of us have said how much we like it there.\n\nUnfortunately the library is closing for repairs. The library has told us it is closing for repairs. So we need a new place.\n\nAnyway, my apartment is free. Let me know.\n\nNoor", label:"Before: a first draft"},
         {ex:"Hi all,\n\nOur next meeting, on Thursday, May 14, at 7 p.m., will be at my apartment, because the library is closed for repairs until June.\n\nCan you come? Please reply by Monday so I know how many chairs to borrow. I’ll send my address to everyone who replies.\n\nNoor", label:"After: revised (not yet edited)"},
         {list:["**Purpose:** the first draft never said what members should do. The revision asks them to reply by Monday.","**Content added:** she added the date, the time and how long the library is closed. Members would ask about all three.","**Content cut:** she cut the history of the club, and the sentence about repairs that repeats the one before it.","**Order:** the news (where we meet next) moved to the first sentence."]},
@@ -94,7 +94,7 @@ ICA.addUnit({
       ]},
       {h:"Revise a chat message", body:[
         {h:"Your turn 3"},
-        "Kwame sends this to a group chat with two coworkers. Revise it in notes or on paper. Keep it short, because it is a chat. Fix the purpose, content and order; don’t worry about small things.",
+        "Suppose Kwame sends this to a group chat with two coworkers. Revise it in notes or on paper. Keep it short, because it is a chat. Fix the purpose, content and order; don’t worry about small things.",
         {ex:"hey so I was looking at the calendar and realized I booked the dentist ages ago for that same afternoon, totally forgot, so annoying 😩 anyway can someone else open the store on Saturday? I can do Sunday instead", label:"Kwame’s message"},
         {ex:"Kwame’s Saturday shift is the whole day, from 9 a.m., on Saturday, June 6. Kwame can work all day on Sunday, June 7, in return.", label:"Facts Kwame left out"},
         "A model is at the start of the next part."
@@ -224,8 +224,8 @@ ICA.addUnit({
         "Notes for checking are at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        "Open **Versions** and tap **Compare with now** on the version you saved before cutting. What many people find:",
-        {list:["Cutting one whole sentence or paragraph first makes 10% easy. Single words alone rarely get there.","The Check tool finds the filler phrases quickly. Some of the hedges it marks are honest, so they stay.","Reading the cut version once often brings back one thing: a reason, a name or a “thanks.”","The cut version usually reads faster, and the main point is easier to find."]}
+        "Open **Versions** and tap **Compare with now** on the version you saved before cutting. What you might find:",
+        {list:["Cutting one whole sentence or paragraph first makes 10% easy. Single words alone rarely get there.","The Check tool finds the filler phrases quickly. Some of the hedges it marks are honest, so they stay.","Reading the cut version once may bring back one thing: a reason, a name or a “thanks.”","The cut version usually reads faster, and the main point is easier to find."]}
       ]},
       {h:"Cut an announcement", body:[
         {h:"Your turn 3"},
@@ -327,8 +327,8 @@ ICA.addUnit({
         "If your device has no voice, read the text aloud yourself, slowly. A model is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        {ex:"“I wanted to ask if you could approve a standing desk for me from this year’s equipment budget which closes on the 30th so it would need to be approved before then if that is possible. [!]”\n\nThe voice runs out of breath: it is one sentence of 36 words.\nFixed: “Could you approve a standing desk for me from this year’s equipment budget? The budget closes on the 30th.”\n\n“Two people in on my team already use one. [!]”\nThere is an extra word: “in.”\nFixed: “Two people on my team already use one.”", label:"A model: marks in one learner’s draft"},
-        "Most people find one long sentence and one small slip. If you found none, try a slower speed, or read it aloud yourself."
+        {ex:"“I wanted to ask if you could approve a standing desk for me from this year’s equipment budget which closes on the 30th so it would need to be approved before then if that is possible. [!]”\n\nThe voice runs out of breath: it is one sentence of 36 words.\nFixed: “Could you approve a standing desk for me from this year’s equipment budget? The budget closes on the 30th.”\n\n“Two people in on my team already use one. [!]”\nThere is an extra word: “in.”\nFixed: “Two people on my team already use one.”", label:"A model: marks in a draft"},
+        "You might find one long sentence and one small slip. If you found none, try a slower speed, or read it aloud yourself."
       ]},
       {h:"Proofread in passes", body:[
         "**Proofreading** is the last check, for surface errors. It works best in **[[proofreading-pass|passes]]**: read the text several times, and look for one kind of error each time. When you look for everything at once, you see less.",
@@ -474,7 +474,7 @@ ICA.addUnit({
       ]},
       {h:"Give feedback on a draft", body:[
         {h:"Your turn 2"},
-        "Malik asks you: “Is it clear what readers should do? Is anything too long?” Read his draft, then write four short comments in notes or on paper: one thing that works (exactly), two reader-response comments, and one suggestion.",
+        "Imagine that Malik, a volunteer at a repair café, asks you: “Is it clear what readers should do? Is anything too long?” Read his draft, then write four short comments in notes or on paper: one thing that works (exactly), two reader-response comments, and one suggestion.",
         {ex:"Repair Café\n\nMany people throw away things that could be fixed. This is bad for the environment and it wastes money. At our Repair Café, volunteers help you fix small things like lamps, clothes, bikes and toasters. The volunteers are very skilled. Some of them have been fixing things for over 40 years! Our first Repair Café was a great success and 30 people came. Bring your broken item and we will try to fix it for free. It is at the community center.", label:"Malik’s draft for a neighborhood newsletter"},
         "Model comments are at the start of the next part."
       ]},
@@ -491,7 +491,7 @@ ICA.addUnit({
       {h:"Use feedback on a scene", body:[
         "For a long text with many comments, a **feedback log** helps: a list of comments with your decision and the reason. Then thank your readers and tell them what you changed. They will read for you again.",
         {h:"Your turn 3"},
-        "A writer asked two readers about a short scene: “Does the scene work? Where did you lose interest?” Here are their comments:",
+        "Suppose a writer asked two readers about a short scene: “Does the scene work? Where did you lose interest?” Here are their comments:",
         {ol:["Reader A: “Mara is ‘nervous,’ ‘scared,’ ‘shy,’ ‘relieved,’ ‘embarrassed’ and ‘happy.’ It reads like a list of feelings, and I started to skim.”","Reader B: “I couldn’t picture the office at all.”","Reader A: “Could Mara be a man? I’d find it more relatable.”","Reader B: “The last line tells me she was proud. I’d rather see something she does.”"]},
         "On paper, decide act, test or decline for each comment, with a reason. Then revise the scene in the lab.",
         {lab:"write", tool:"draft", task:"w1u6-l4-s3", start:"story-telling-not-showing", textLabel:"Your brief", words:[80,220], t:"Your turn 3: use feedback on a scene",
@@ -609,13 +609,13 @@ ICA.addUnit({
       ]},
       {h:"Judge a suggested rewrite", body:[
         {h:"Your turn 2"},
-        "Kofi asked an AI assistant to “make this more professional.” Compare the two versions. In notes or on paper, list every change and write **accept** or **reject**, with one reason each.",
+        "Suppose Kofi asked an AI assistant to “make this more professional.” Compare the two versions. In notes or on paper, list every change and write **accept** or **reject**, with one reason each.",
         {ex:"Hi Mr. Petrov, thank you for fixing the gate last week. The latch still sticks a little when it rains, though it may just need oil. Could you take a look when you’re next in the building? No rush. Kofi", label:"Kofi’s message"},
         {ex:"Dear Mr. Petrov,\n\nI hope this message finds you well. Thank you for your excellent work on the gate repair completed on Wednesday, May 6. Unfortunately, the latch is still not functioning correctly in wet weather and will need to be replaced. I would appreciate it if you could address this matter at your earliest convenience.\n\nBest regards,\nKofi", label:"The suggested rewrite"},
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 2", body:[
-        {table:[["Change","Decision","Why"],["“on Wednesday, May 6”","Reject","An invented date. Kofi wrote “last week.”"],["“will need to be replaced”","Reject","Kofi thought it may need oil. Now it sounds like a costly repair."],["“at your earliest convenience”","Reject","Kofi wrote “No rush.” This adds pressure."],["“I hope this message finds you well”","Reject","A phrase that adds nothing for this reader."],["“Dear… Best regards”","Either","Fine if the relationship is formal. “Hi” matched Kofi’s tone."]]},
+        {table:[["Change","Decision","Why"],["“on Wednesday, May 6”","Reject","The tool made up this date. Kofi wrote “last week.”"],["“will need to be replaced”","Reject","Kofi thought it may need oil. Now it sounds like a costly repair."],["“at your earliest convenience”","Reject","Kofi wrote “No rush.” This adds pressure."],["“I hope this message finds you well”","Reject","A phrase that adds nothing for this reader."],["“Dear… Best regards”","Either","Fine if the relationship is formal. “Hi” matched Kofi’s tone."]]},
         "Kofi’s original was already clear, polite and true. The rewrite is longer and sounds more formal, but it changes two facts and the tone. “More professional” is a vague request, so the tool guessed. A clearer prompt would have helped. Still, the checking is Kofi’s job."
       ]},
       {h:"Ask for one job", body:[
@@ -704,7 +704,7 @@ ICA.addUnit({
       ]},
       {h:"Write a disclosure note", body:[
         {h:"Your turn 1"},
-        {ex:"Alma wrote a report for her evening course. On November 2, 2026, she used an AI tool called WordWren (model WW-3, made by Hollow Pine AI, at wordwren.example.com). Her prompt was “Suggest a clearer title for a report on evening library hours.” She also asked it to list questions a reader might ask. Her course allows this if students say how they used AI and cite it in MLA style.", label:"The situation (the tool and the company are invented)"},
+        {ex:"Suppose Alma wrote a report for her evening course. On November 2, 2026, she used an AI tool called WordWren (model WW-3, made by Hollow Pine AI, at wordwren.example.com). Her prompt was “Suggest a clearer title for a report on evening library hours.” She also asked it to list questions a reader might ask. Her course allows this if students say how they used AI and cite it in MLA style.", label:"Practice case: Alma’s report"},
         "Write a disclosure note for Alma, one or two sentences, in notes or on paper. Keep the situation: you will need it again in Your turn 2.",
         "A model is at the start of the next part."
       ]},
@@ -716,13 +716,13 @@ ICA.addUnit({
         "If you write for a course or for publication, you may also need an **[[ai-citation|AI citation]]**. If you don’t, you can skip to “Your final revision.”",
         "Each style guide has its own format, and the formats changed in 2025. Many library guides still show older ones, so check the style guide’s current page and your course rules.",
         "**MLA**, a style used in many language and literature courses, doesn’t treat the tool as the author. The entry starts with what was made, including your prompt:",
-        {ex:"“List five questions new volunteers might ask” prompt. QuillMate, model QM-2, Brightfield Labs, 14 Oct. 2026, quillmate.example.com.", label:"An MLA entry (invented tool; the name QuillMate goes in italics)"},
+        {ex:"“List five questions new volunteers might ask” prompt. QuillMate, model QM-2, Brightfield Labs, 14 Oct. 2026, quillmate.example.com.", label:"Practice MLA entry (the tool name, QuillMate, goes in italics)"},
         {table:[["Part","In this entry"],["What was made, with the prompt","“List five questions new volunteers might ask” prompt"],["The tool (the container)","QuillMate"],["The model","model QM-2"],["The company","Brightfield Labs"],["The date it was made","14 Oct. 2026"],["The link","quillmate.example.com"]]},
         "The tool is the container, like a website that holds a page. In the text, a short form of the title is enough: (“List five questions”)."
       ]},
       {h:"One APA example", body:[
         "**APA**, a style used in many science and social science courses, names the company as the author, because AI can’t be an author. The prompt isn’t part of the reference. Instead, you say how you used the tool in your text, for example in the Method section of a report.",
-        {ex:"Brightfield Labs. (2026, October 14). *Questions new volunteers might ask* [Generative AI chat]. QuillMate/QM-2. https://qm.example.com/s/4821", label:"An APA reference for one chat (invented tool)"},
+        {ex:"Brightfield Labs. (2026, October 14). *Questions new volunteers might ask* [Generative AI chat]. QuillMate/QM-2. https://qm.example.com/s/4821", label:"Practice APA reference for one chat"},
         "The title in italics is one you write to describe the chat. The link is the chat’s share link, if the tool gives one. For other cases, see [APA Style’s page on citing generative AI](https://apastyle.apa.org/blog/cite-generative-ai-references)."
       ]},
       {h:"Write an MLA entry", body:[
@@ -739,7 +739,7 @@ ICA.addUnit({
         {h:"Your turn 3"},
         {lab:"write", tool:"draft", task:"w1u6-l1-s0-after", start:"persuade-weak", textLabel:"Your brief", words:[60,180], t:"Final task: Riley’s request, again",
          prompt:"Revise and edit Riley’s request again, using the whole unit: the five revision questions, cutting, reading aloud and your checklist. Use only the facts in the brief. When you finish, tap ⇄ Before and after to compare with your starting version.",
-         text:"**Final task: Riley’s request, again.**\n\nRiley wants a standing desk: a desk that moves up and down, so you can sit or stand. Riley’s draft to the manager, Sam, is in the lab.\n\n**What Riley knows:**\nRiley spends about seven hours a day at the desk, entering orders.\nRiley’s back is often stiff by mid-afternoon.\nAn adjustable desk frame costs about $320, and the office has an equipment budget for this year.\nTwo people on Riley’s team already use one.\nThe equipment budget closes on the 30th, so Sam would need to approve it before then.\nRiley can fill out the equipment request form today.\n\n**This time:**\nFirst, answer the five revision questions on paper.\nThen revise it: put the request first, then the reasons, then the next step.\nNext, cut what does no work, and listen to it read aloud.\nFinally, go through your checklist.\n\nYou may ask a person for feedback. You don’t need AI. If you use it, add a one-line note at the end saying what it did.",
+         text:"**Final task: Riley’s request, again.**\n\nImagine Riley again, the office worker from lesson 1. Riley wants a standing desk: a desk that moves up and down, so you can sit or stand. Riley’s draft to the manager, Sam, is in the lab.\n\n**What Riley knows:**\nRiley spends about seven hours a day at the desk, entering orders.\nRiley’s back is often stiff by mid-afternoon.\nAn adjustable desk frame costs about $320, and the office has an equipment budget for this year.\nTwo people on Riley’s team already use one.\nThe equipment budget closes on the 30th, so Sam would need to approve it before then.\nRiley can fill out the equipment request form today.\n\n**This time:**\nFirst, answer the five revision questions on paper.\nThen revise it: put the request first, then the reasons, then the next step.\nNext, cut what does no work, and listen to it read aloud.\nFinally, go through your checklist.\n\nYou may ask a person for feedback. You don’t need AI. If you use it, add a one-line note at the end saying what it did.",
          rubric:["The request and the deadline are in the first two sentences","I used at least two reasons from the brief, and added no new facts","There are no apologies or stacked hedges, and it still sounds friendly","No sentence is longer than 25 words","I listened to it (or read it aloud) and went through my checklist","I compared it with my starting version"]},
         "A model is at the start of the next part."
       ]},
@@ -751,7 +751,7 @@ ICA.addUnit({
         "Your version may be different from the model and still work well. Check it against the rubric, not against the model.",
         "Open your final request in the lab and tap **⇄ Before and after** at the top of the task. **Both texts** shows your two versions, with the word counts and the text checks for both. **Changes marked** shows what you added and cut. Then answer in notes or on paper:",
         {ol:["Where is the request in each version?","What did you add, cut and move?","If you listened in lesson 3, what did reading aloud catch?","If you wrote a checklist, which line found the most?","If Sam had ten seconds, which version would get a yes? Why?","What will you do differently next time you revise?"]},
-        "**What many people notice:** the starting version often kept Riley’s order and only softened the words. The final version usually moves the request to the top, adds the deadline, and cuts the apologies. It often ends up shorter, even with two reasons added.",
+        "**What you might notice:** your starting version may keep Riley’s order and only soften the words. Your final version may move the request to the top, add the deadline, and cut the apologies. It may end up shorter, even with two reasons added.",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["Using AI where your own work is required","Check the rules first, and say how you used it"],["A note that says only “I used AI”","Say what the tool did, and what you did"],["Copying a 2023 format from an old guide","Check the style guide’s current page"],["Listing the tool as the author","In APA, the company is the author; in MLA, there is no author"],["Judging your final version against the model","Check it against the rubric and your first draft"]]}
       ]},

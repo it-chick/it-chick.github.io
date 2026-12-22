@@ -1005,7 +1005,7 @@ ICA.addUnit({
       {warn:"A private window is useful on a shared computer, so the next person doesn’t see your history or stay signed in to your accounts. It doesn’t make you invisible. Delete any files you downloaded before you leave."},
       {h:"Your turn 3"},
       "Count your open tabs. In Chrome on a phone, the number is in the square next to the address bar; in Safari on iPhone, tap the tabs button (two squares) and scroll. Write the number down. Close every tab you don’t need, then write the new number.",
-      "**What you should have:** two numbers, the second one smaller. People often find dozens of forgotten tabs."
+      "**What you should have:** two numbers, the second one smaller. You may find tabs you had forgotten."
     ]},
     {h:"Common misconceptions", body:[
       {list:[

@@ -48,7 +48,7 @@ ICA.addUnit({
    id:"t6u5-cp03",
    lesson:"t6u5-l6",
    level:1,
-   q:"A newspaper writes: “The attack on the company began on Sunday, when the files were locked.” What would a security person add?",
+   q:"Imagine that a newspaper writes: “The attack on the company began on Sunday, when the files were locked.” What would a security person add?",
    options:[
     {t:"“It probably began earlier. Locking the files is the last step.”", ok:true, why:"Attackers often spend days or weeks inside before that."},
     {t:"“It began when the newspaper wrote about it for the first time.”", why:"The report comes after the event."},
@@ -96,7 +96,7 @@ ICA.addUnit({
    id:"t6u5-cp07",
    lesson:"t6u5-l7",
    level:2,
-   q:"The news reports a weakness in a small PDF tool, **versions 1.4 to 1.8**; version 1.9 fixes it. The parts list of a school’s report program says: “print module 3.2 (contains PDF tool 1.9)”. What does the school do?",
+   q:"Suppose that the news reports a weakness in a small PDF tool, **versions 1.4 to 1.8**; version 1.9 fixes it. The parts list of a school’s report program says: “print module 3.2 (contains PDF tool 1.9)”. What does the school do?",
    options:[
     {t:"Notes that it checked, and that this program has the fixed version", ok:true, why:"1.9 has the fix. Writing it down saves the next person the same search."},
     {t:"Removes the program at once, because the PDF tool is in the news", why:"The weak versions are 1.4 to 1.8. The school has 1.9."},
@@ -225,7 +225,7 @@ ICA.addUnit({
     {
      h:"Practice case: what does a community center have?",
      body:[
-      "**Practice case (invented):** a community center with three buildings, evening classes, a café and a youth club. Ask four people there, “What would hurt us if it was stolen, changed or stopped?”, and you could get these answers. Look at the first column: the answers are about payments, people and trust.",
+      "Imagine a community center with three buildings, evening classes, a café and a youth club. Ask four people there, “What would hurt us if it was stolen, changed or stopped?”, and you could get these answers. Look at the first column: the answers are about payments, people and trust.",
       {
        table:[
         ["What we have", "Who said it", "What an attacker could do", "One habit that helps"],
@@ -481,7 +481,7 @@ ICA.addUnit({
     {
      h:"Three goals, three questions",
      body:[
-      "Security protects three things about information, often called the [[cia-triad|CIA triad]]. Unit 3 of Digital Foundations explains them for one person ({{cia-triad}}). For an organization, turn each goal into a question that you can ask in a meeting. The examples come from our invented practice case, a community center with three buildings.",
+      "Security protects three things about information, often called the [[cia-triad|CIA triad]]. Unit 3 of Digital Foundations explains them for one person ({{cia-triad}}). For an organization, turn each goal into a question that you can ask in a meeting. The examples come from our practice case, a community center with three buildings.",
       {
        table:[
         ["Goal", "Question", "At the community center"],
@@ -504,7 +504,7 @@ ICA.addUnit({
       "A stolen list makes the news. A stopped system makes everyone shout. Wrong data makes no noise at all, and people continue to use it.",
       {
        ex:"The door system of a community center has a list of staff cards. One line is changed by mistake: a card that should open the café door now opens the health room too. No alarm rings. No screen is dark. The system does exactly what the wrong list says.",
-       label:"Invented example: a quiet problem"
+       label:"Example: a quiet problem"
       },
       "You met an integrity problem in Lesson 1. The false bank account was a small change to a true invoice, and it cost $120 million.",
       "Three habits protect integrity: **only a few people can change important data**, the system **keeps a record of each change**, and someone **compares it with another source** now and then. For example, a finance officer can compare ten supplier accounts with paper invoices every month. It takes about a quarter of an hour, and it can show a changed number before the next payment goes out."
@@ -513,7 +513,7 @@ ICA.addUnit({
     {
      h:"Not every system needs the same",
      body:[
-      "If you ask, “How important is it?”, people say “very” about everything. Ask about each goal instead, and use three words: low, medium, high. This is an **[[it-impact-rating|impact rating]]**: how bad would it be if this goal failed? Here are ratings for the invented community center.",
+      "If you ask, “How important is it?”, people say “very” about everything. Ask about each goal instead, and use three words: low, medium, high. This is an **[[it-impact-rating|impact rating]]**: how bad would it be if this goal failed? Here are ratings for our practice center.",
       {
        table:[
         ["System", "Confidentiality", "Integrity", "Availability"],
@@ -831,7 +831,7 @@ ICA.addUnit({
     {
      h:"Practice case: a community center on one page",
      body:[
-      "Take our invented practice case again: a community center with three buildings, an IT manager and one IT support person. Write the six jobs on a sheet of paper, and under each one, write what the center really does. Use green for “we do this”, yellow for “partly” and red for “no”.",
+      "Take our practice case again: a community center with three buildings, an IT manager and one IT support person. Write the six jobs on a sheet of paper, and under each one, write what the center really does. Use green for “we do this”, yellow for “partly” and red for “no”.",
       {
        table:[
         ["Job", "What we do now", "Color"],
@@ -888,7 +888,7 @@ ICA.addUnit({
       "Imagine a language school that describes its security like this. Which job is missing? Write one sentence about what could happen, and one small action for next week.",
       {
        ex:"“The director approved a security plan and a small budget. We keep a list of all computers and apps. Everyone has two-step sign-in, and updates are automatic. We have a printed plan with phone numbers for emergencies. We make copies every night, and we test them each term.”",
-       label:"Invented example: the school’s description"
+       label:"Example: the school’s description"
       }
      ]
     },
@@ -1144,7 +1144,7 @@ ICA.addUnit({
       },
       {
        ex:"“Hi, I made a mistake at about 9:40. I opened a link in an email about a package and typed my work password. I’ve closed the page and haven’t changed anything yet. I’m at the front desk, extension 12.”",
-       label:"Invented example: a report that helps"
+       label:"Example: a report that helps"
       },
       "Look at what it contains: the time, what happened, what was typed, what hasn’t been done, and where the person is. There is no long apology, and none is needed."
      ]
@@ -1171,7 +1171,7 @@ ICA.addUnit({
       "Imagine that a manager at a furniture store is upset and wants to send this to all staff:",
       {
        ex:"“Yesterday someone in Sales AGAIN opened a dangerous email. This was completely unnecessary. Everyone knows the rules. The next person who clicks will talk to me personally.”",
-       label:"Invented example: the manager’s draft"
+       label:"Example: the manager’s draft"
       },
       "Rewrite it in three to five sentences. Keep the facts, protect the person, and make it easy to report. There is a model in the next part."
      ]
@@ -1405,7 +1405,7 @@ ICA.addUnit({
     {
      h:"Three habits",
      body:[
-      "Unit 1 showed how a workplace gives out rights by [[it-role|role]] ({{it-accounts-and-roles}}). Least privilege adds three habits. The examples come from our invented practice case, a community center with a café and a youth club.",
+      "Unit 1 showed how a workplace gives out rights by [[it-role|role]] ({{it-accounts-and-roles}}). Least privilege adds three habits. The examples come from our practice case, a community center with a café and a youth club.",
       {
        table:[
         ["Habit", "At the community center"],
@@ -1924,7 +1924,7 @@ ICA.addUnit({
      id:"t6u5-l6-x7",
      after:3,
      type:"explain",
-     q:"A newspaper writes, “One careless click destroyed a health service.” Explain why this isn’t a fair description of what happened in Ireland.",
+     q:"Imagine that a newspaper writes, “One careless click destroyed a health service.” Explain why this isn’t a fair description of what happened in Ireland.",
      size:"4–5 sentences",
      model:"One file did start the attack, but it took eight weeks and many open doors to become a disaster. The first computer’s antivirus hadn’t been updated for over a year, and the network had few walls inside. Several people saw signs in the last week, but nobody had the job of putting them together. The official review looks at the organization, not at one person. If we blame the click, we fix nothing, because someone will always click one day.",
      points:["Accepts that a file started it", "Names at least two conditions that made it big", "Mentions the signs or the long time inside", "Says why blaming one person doesn’t help"]
@@ -2001,7 +2001,7 @@ ICA.addUnit({
      h:"A list of ingredients",
      body:[
       "A jar of jam has a label. If you’re allergic to nuts, you don’t need to call the factory. Software can have a label too: a **[[it-sbom|software bill of materials]]**, or SBOM. It lists the parts and their version numbers.",
-      {ex:"Product: booking program, version 4.6\nParts:\n  page builder 7.2\n  date picker 2.1\n  mail sender 3.0\n    contains: log writer 2.7", label:"Invented example: a short parts list", mono:true},
+      {ex:"Product: booking program, version 4.6\nParts:\n  page builder 7.2\n  date picker 2.1\n  mail sender 3.0\n    contains: log writer 2.7", label:"Example: a short parts list", mono:true},
       "When news of a weakness arrives, you search the lists. That takes an hour, where it used to take weeks. SBOMs already existed in 2021, but the board found nobody who had used them to find Log4j. Many lists were incomplete. Since then, several governments have published advice on making better ones.",
       "Most people will never read an SBOM. What you can do is ask a supplier: **“If a part of your product has a weakness, how will you know, and how will we?”**"
      ]
@@ -2010,7 +2010,7 @@ ICA.addUnit({
      h:"Your turn 1: find the weak part",
      body:[
       {h:"Your turn 1"},
-      "Here is an invented example. The news says: **The log writer, versions 2.3 to 2.6, has a serious weakness. Version 2.7 fixes it.** A sports center has these four products. Which ones have a problem? What do you do about each?",
+      "Imagine that the news says: **The log writer, versions 2.3 to 2.6, has a serious weakness. Version 2.7 fixes it.** A sports center has these four products. Which ones have a problem? What do you do about each?",
       {
        table:[
         ["Product", "Parts on its list"],
@@ -2308,10 +2308,10 @@ ICA.addUnit({
     {
      h:"Practice case: a community center’s plan",
      body:[
-      "**Practice case (invented):** a community center with three buildings. The servers and staff computers are in the main building. The café and the classrooms have their own buildings, and email, bookings and finance are in the cloud. The plan uses roles. In a real one, write a name and a phone number next to each role. Then ask someone outside IT to read it. If they ask, “What does ‘the server’ mean?”, change the line.",
+      "This community center has three buildings. The servers and staff computers are in the main building. The café and the classrooms have their own buildings, and email, bookings and finance are in the cloud. The plan uses roles. In a real one, write a name and a phone number next to each role. Then ask someone outside IT to read it. If they ask, “What does ‘the server’ mean?”, change the line.",
       {
        ex:"**INCIDENT PLAN: COMMUNITY CENTER** · printed copies: front desk, IT office, and at home with the director, the finance officer, the IT manager and the IT support person\n\n**1 Use this when** files have strange names, a screen asks for money, or an account does things its owner didn’t do. Anyone may start this plan.\n\n**2 First 15 minutes** Unplug both red cables in the basement (servers, staff computers). The café, the doors and the classrooms keep working. The IT manager or the IT support person may do this without asking. Don’t switch anything off. Take photos of screens. Write down times.\n\n**3 Who decides** IT steps: the IT manager (backup: the IT support person). Closing, money, public: the director (backup: the finance officer). If a note asks for money, don’t answer it. Call the police and the security company first.\n\n**4 How we talk** By phone. Not by email or shared documents until IT says they are safe. Numbers are on the back.\n\n**5 Keep working** Front desk: “paper day” folder. Café: cash and the card reader. Health room: today’s list on paper.\n\n**6 Tell people** Only the director speaks for the center. First message within 2 hours, next one at a fixed time. The director asks the lawyer the same day whom we must inform, and by when.\n\n**7 Get back** Order: safe accounts, bookings, finance, old files. Restore only onto clean machines, from a cloud copy made before the break-in. Meet after one week: what will we change?\n\n**Owner of this plan:** the IT manager. **Tested:** every September.",
-       label:"Invented example: a one-page incident plan"
+       label:"Example: a one-page incident plan"
       },
       "Why a lawyer in part 6? Many countries have rules about personal data. In the European Union, for example, an organization that learns of a breach normally has 72 hours to tell the data protection authority, unless a risk to people is unlikely. Find the rule for your place now, not at 6 a.m."
      ]
@@ -2323,7 +2323,7 @@ ICA.addUnit({
       "Imagine a dance school with this plan. Find five weak points and repair each one. You may invent sensible details.",
       {
        ex:"“In case of a cyber incident: Turn off all computers. Inform the responsible people by email. Decide whether customers should be told. Restore the backup as fast as possible. The full plan is on the shared drive, in the folder IT/Plans.”",
-       label:"Invented example: the dance school’s plan"
+       label:"Example: the dance school’s plan"
       }
      ]
     },
@@ -2350,7 +2350,7 @@ ICA.addUnit({
       "People who don’t hear anything start to guess. An early message can be short. Four parts are enough: **what happened, what it means for you, what we’re doing, when you’ll hear more.** Say what you don’t know, too.",
       {
        ex:"“This morning, someone attacked the computers in our main building. We have disconnected them. Classes and the café are open today, and we’ll sign people in on paper. We don’t know yet whether any personal information was copied. We are working with a security company and the police. I’ll write again at 6 p.m. today, even if there is nothing new. [name], director”",
-       label:"Invented example: the community center’s first message"
+       label:"Example: the community center’s first message"
       },
       "The message doesn’t say “Your data is safe”, because nobody knows that yet. If it turned out to be wrong, people wouldn’t believe the next message."
      ]
@@ -2385,7 +2385,7 @@ ICA.addUnit({
        textLabel:"Your brief",
        t:"A one-page incident plan",
        prompt:"Write a one-page incident plan for a small organization. Use the seven parts. Someone who is new, alone and worried must be able to follow it.",
-       text:"**Write a one-page incident plan.**\n\nUse a place you know (roles, no real names), or this one:\n\n**A small music school (invented).** 6 teachers, 1 office worker, 1 owner, 180 students. One office computer with the student list and the bills. Lesson times are in an online calendar. Copies of the office computer go to an online service every night. A computer company two streets away helps when asked. The Wi-Fi box is on the wall behind the piano in Room 1.\n\n**The seven parts**\n\n1. When do we use this? Who may start it?\n\n2. First 15 minutes\n\n3. Who decides what? Who is the backup?\n\n4. How do we talk to each other?\n\n5. How do we keep working?\n\n6. What do we tell people, who speaks, and when?\n\n7. How do we get back, and when do we talk about what to change?\n\nEnd with: where the printed copies are, who owns the plan, and when it is tested.",
+       text:"**Write a one-page incident plan.**\n\nUse a place you know (roles, no real names), or this one:\n\n**Practice case: a small music school.** 6 teachers, 1 office worker, 1 owner, 180 students. One office computer with the student list and the bills. Lesson times are in an online calendar. Copies of the office computer go to an online service every night. A computer company two streets away helps when asked. The Wi-Fi box is on the wall behind the piano in Room 1.\n\n**The seven parts**\n\n1. When do we use this? Who may start it?\n\n2. First 15 minutes\n\n3. Who decides what? Who is the backup?\n\n4. How do we talk to each other?\n\n5. How do we keep working?\n\n6. What do we tell people, who speaks, and when?\n\n7. How do we get back, and when do we talk about what to change?\n\nEnd with: where the printed copies are, who owns the plan, and when it is tested.",
        rubric:[
         "It says which signs start the plan, and who may start it",
         "The first steps disconnect the problem and don’t switch computers off",
@@ -2564,7 +2564,7 @@ ICA.addUnit({
     q:"Just before 5 a.m. on May 7, 2021, an employee of a US fuel pipeline found a ransom note on a screen. The pipeline was 5,500 miles (about 8,900 km) long. Who gave the order to stop it?",
     options:["The president of the company, after a long meeting", "A supervisor in the control room, within about an hour", "The FBI, the next day", "A computer, automatically"],
     answer:1,
-    reveal:"**A supervisor, in about an hour.** At Colonial Pipeline, every worker had the right to stop work if safety was in danger. They had that right before the bad morning came. Today it’s your turn. You’ll get five cards, five decisions and their consequences. The attack is invented, nobody is in danger, and mistakes here are cheap."
+    reveal:"**A supervisor, in about an hour.** At Colonial Pipeline, every worker had the right to stop work if safety was in danger. They had that right before the bad morning came. Today it’s your turn. You’ll get five cards, five decisions and their consequences. This is only practice, nobody is in danger, and mistakes here are cheap."
    },
    goals:[
     "Make five decisions in a practice emergency, and see what follows from each",
@@ -2585,8 +2585,8 @@ ICA.addUnit({
     {
      h:"The game",
      body:[
-      "This is a **[[it-tabletop-exercise|tabletop exercise]]**: a team talks through an invented emergency, and no real computer is touched. Teams often use a pile of cards. Here you have five.",
-      "**Practice case (invented):** a community center with three buildings. The servers and staff computers are in the main building. Two red cables in the basement connect them to the network. The café and the classrooms have their own buildings. **You are the IT support person.** The others are the IT manager, the director, the finance officer and the volunteer leader. Go back to the center’s plan in Lesson 8 and read it once. You may use it.",
+      "This is a **[[it-tabletop-exercise|tabletop exercise]]**: a team talks through a practice emergency, and no real computer is touched. Teams often use a pile of cards. Here you have five.",
+      "**Practice case:** a community center with three buildings. The servers and staff computers are in the main building. Two red cables in the basement connect them to the network. The café and the classrooms have their own buildings. **You are the IT support person.** The others are the IT manager, the director, the finance officer and the volunteer leader. Go back to the center’s plan in Lesson 8 and read it once. You may use it.",
       {
        list:[
         "Read a card. **Choose A, B, C or D before you go on.** Write it down with one reason.",
@@ -3554,7 +3554,7 @@ ICA.addUnit({
    level:1,
    q:"What is a tabletop exercise?",
    options:[
-    {t:"A team talks through an invented emergency", ok:true, why:"No real system is touched, so mistakes are cheap."},
+    {t:"A team talks through a practice emergency", ok:true, why:"No real system is touched, so mistakes are cheap."},
     {t:"A test in which experts attack the company’s real computers at night", why:"This is a different, technical kind of test."},
     {t:"A course where people learn to repair broken computers", why:"It is about decisions, not about repairs."},
     {t:"A meeting where the boss reads the plan aloud to all employees", why:"Listening isn’t practice. People have to decide."}
@@ -3729,7 +3729,7 @@ ICA.addUnit({
        "The team **responds**: it blocks the page and protects the others."
       ]
      },
-     {ex:"“I clicked a link at 9:40 and typed my password. I’m at the front desk.” “Thank you for calling so fast. Let’s fix it.”", label:"Invented example: a good report and a good answer"},
+     {ex:"“I clicked a link at 9:40 and typed my password. I’m at the front desk.” “Thank you for calling so fast. Let’s fix it.”", label:"Example: a good report and a good answer"},
      "For requests about money, add one habit: call the person on a number you already have. Never use the number in the message.",
      {key:"Report when you wonder. You don’t need to be sure."}
     ],
@@ -3807,7 +3807,7 @@ ICA.addUnit({
      "**Zero trust** adds a second idea. Being inside the building proves nothing. Think of a hotel: you came through the main door, and your card still opens only your room.",
      {
       ex:"The account of a volunteer leader opens the volunteers’ list and the events calendar. It doesn’t open the finance program. If someone steals the password, the money is safe.",
-      label:"Invented example: a narrow account"
+      label:"Example: a narrow account"
      },
      {key:"Ask about every account: if someone stole this tonight, what could they reach?"}
     ],
@@ -3953,7 +3953,7 @@ ICA.addUnit({
       ol:["When do we use this?", "What do we do in the first 15 minutes?", "Who decides?", "How do we talk to each other?", "How do we keep working?", "What do we tell people?", "How do we get back?"]
      },
      "The most useful first step is usually small: pull out the network cable, or turn off Wi-Fi, and leave the computer on. Then call the person on the page.",
-     "A plan becomes useful with practice, like a fire drill. Sit together with coffee and an invented problem. Ask, “What do we do now?” Nobody touches a real system.",
+     "A plan becomes useful with practice, like a fire drill. Sit together with coffee and imagine a problem. Ask, “What do we do now?” Nobody touches a real system.",
      {key:"Give people permission to act before the emergency. During it, there is no time to ask."}
     ],
     builder:[
@@ -4098,7 +4098,7 @@ ICA.addUnit({
   {
    id:"it-tabletop-exercise",
    term:"Tabletop exercise",
-   def:"A practice in which a team talks through an invented emergency and makes decisions. No real system is touched.",
+   def:"An exercise in which a team imagines an emergency, talks through it and makes decisions. No real system is touched.",
    codex:"it-incident-planning"
   }
  ]

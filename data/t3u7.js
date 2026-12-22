@@ -1629,7 +1629,7 @@ ICA.addUnit({
           body:[
             {lead:"Most real data arrives as a file, and the most common kind is a CSV file."},
             "One Apply option **needs a computer**.",
-            "A **[[csv|CSV]]** file (comma-separated values) is plain text: one line per row, values separated by commas, and a first line that gives the column names (Track 1, Unit 9). Here is `walks.csv`, an invented record of a walking club’s outings. Walk 13 has an empty `minutes` value: someone forgot to time it.",
+            "A **[[csv|CSV]]** file (comma-separated values) is plain text: one line per row, values separated by commas, and a first line that gives the column names (Track 1, Unit 9). Imagine a walking club that records its outings in a file, `walks.csv`. Walk 13 has an empty `minutes` value: someone forgot to time it.",
             {
               ex:"id,route,km,minutes,weather\n1,River,4.2,52,Sunny\n2,Hill,3.5,61,Cloudy\n3,Park,2.0,27,Sunny\n4,River,5.1,66,Rain\n5,Hill,4.8,83,Sunny\n6,Park,2.5,31,Cloudy\n7,River,3.8,47,Cloudy\n8,Hill,2.9,49,Rain\n9,Park,1.8,25,Rain\n10,River,6.0,74,Sunny\n11,Hill,4.1,70,Cloudy\n12,Park,3.0,38,Sunny\n13,River,4.5,,Rain",
               label:"walks.csv",
@@ -1760,7 +1760,7 @@ ICA.addUnit({
             },
             "Check the spelling and the working directory. On Linux, in Posit Cloud and in the Data Lab, capitals count: `Walks.csv` isn’t `walks.csv`. Windows and macOS usually ignore capitals in file names, but matching the name exactly keeps your script working everywhere.",
             {h:"Your turn 4"},
-            "Open the Lab challenge below. Tap `survey.csv` above the box to look inside: 12 people, with their group, age, hours of study, score and an answer. Read it into `d` with `read.csv(\"survey.csv\")`, then store the number of rows in `n_people` and the mean age in `avg_age`. Press **Check**. If you get stuck, press **Hint**.",
+            "Open the Lab challenge below. Tap `survey.csv` above the box to look inside: practice data on 12 people, with their group, age, hours of study, score and an answer. Read it into `d` with `read.csv(\"survey.csv\")`, then store the number of rows in `n_people` and the mean age in `avg_age`. Press **Check**. If you get stuck, press **Hint**.",
             {lab:"dl-r-csv", t:"Challenge: Read a CSV. Read survey.csv, count its rows and take a mean"}
           ]
         },
@@ -1948,7 +1948,7 @@ ICA.addUnit({
       title:"Picking rows with a condition",
       minutes:95,
       hook:{
-        q:"`walks` has 13 rows. You run `walks$km >= 5`. How many TRUE/FALSE answers does R print?",
+        q:"Our practice data, `walks`, has 13 rows. You run `walks$km >= 5`. How many TRUE/FALSE answers does R print?",
         options:["2, one for each long walk", "13, one for each row", "5, one for each column", "1, the answer for the whole column"],
         answer:1,
         reveal:"R prints **13** answers, one for each row. A comparison on a column asks the question of every value, as it did with vectors in Lesson 4. Put those 13 answers in the rows part of `walks[ , ]`, and R keeps only the rows marked TRUE. This lesson shows that, the easier `subset()`, how to join two conditions, and a trap with missing values."
@@ -2457,7 +2457,7 @@ ICA.addUnit({
       title:"Summaries and fair group comparisons",
       minutes:85,
       hook:{
-        q:"In the walking club’s data, Park walks have the lowest mean time: about 30 minutes, against about 60 for River walks. Is Park the quickest route to walk?",
+        q:"In our practice walking club’s data, Park walks have the lowest mean time: about 30 minutes, against about 60 for River walks. Is Park the quickest route to walk?",
         options:[
           "Yes: the lowest mean time means the quickest route",
           "Not necessarily: Park walks may simply be shorter",
@@ -2533,7 +2533,7 @@ ICA.addUnit({
                 "`na.rm = TRUE` comes last. `tapply()` passes it on to `mean()`. Without it, River’s mean would be `NA`, because walk 13 is a River walk."
               ]
             },
-            "Always check how many values are in each group. `table(walks$route)` shows 4, 4 and 5 walks, and one River walk has no time. With so few walks, these means describe this club’s walks only.",
+            "Always check how many values are in each group. `table(walks$route)` shows 4, 4 and 5 walks, and one River walk has no time. With so few walks, these means describe these practice walks only.",
             {h:"Your turn 2"},
             "Under the `walks` lines, find the **median** time for each route, and the mean **distance** (km) for each route.",
             {ex:" Hill  Park River \n 65.5  29.0  59.0 \n Hill  Park River \n3.825 2.325 4.720 ", label:"Expected output", mono:true},
@@ -2576,7 +2576,7 @@ ICA.addUnit({
               ]
             },
             "Now the story is different. Hill walks take about 17 minutes per km. The flat routes take about 12 to 13, and River is no slower than Park. Totals and averages answer different questions. Before you compare groups, ask whether they differ in size, length or time observed. If they do, compare a rate (Unit 1, {{percentages-rates|rates}}).",
-            "And with four or five walks per route, these numbers describe this club’s walks. They aren’t firm facts about routes in general (Unit 7 covers {{standard-error-ci|uncertainty}}).",
+            "And with four or five walks per route, these numbers describe our practice club’s walks. They aren’t firm facts about routes in general (Unit 7 covers {{standard-error-ci|uncertainty}}).",
             {h:"Your turn 4"},
             "Under the `walks` lines, add the `pace` column as above. Then find the **median** pace for each route, rounded to 1 decimal, and the pace of the slowest walk with `max(walks$pace, na.rm = TRUE)`, rounded to 1 decimal.",
             {ex:" Hill  Park River \n 17.2  13.1  12.4 \n[1] 17.4", label:"Expected output", mono:true},
@@ -2698,7 +2698,7 @@ ICA.addUnit({
       title:"Base R charts",
       minutes:85,
       hook:{
-        q:"You run `hist(walks$minutes)` with nothing else inside the parentheses. What title does R put on the chart?",
+        q:"With our practice data, you run `hist(walks$minutes)` with nothing else inside the parentheses. What title does R put on the chart?",
         options:["No title", "“Histogram of walks$minutes”", "“minutes”", "“Walking club”"],
         answer:1,
         reveal:"R writes **“Histogram of walks$minutes”**: it builds the title from your code, and the x-axis label is `walks$minutes` too. That is fine while you explore, but nobody else wants to read code on a chart. This lesson draws four kinds of chart with one function each, and adds a title, axis labels and colors with arguments."
@@ -2946,7 +2946,7 @@ ICA.addUnit({
       title:"Correlation and a first straight line",
       minutes:95,
       hook:{
-        q:"For the walking club, `cor(km, minutes)` is 0.89. What does that tell you?",
+        q:"For our practice walking club, `cor(km, minutes)` is 0.89. What does that tell you?",
         options:[
           "Each extra km adds 0.89 minutes",
           "The points on a scatterplot lie fairly close to a rising straight line",

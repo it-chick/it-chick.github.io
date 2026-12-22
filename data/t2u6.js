@@ -227,7 +227,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Flags change what ls shows", body:[
-      "Here is what Amara sees on her Linux laptop, in her home folder. Your list will show your own folders.",
+      "Imagine Amara, who has a Linux laptop. Here is what she sees in her home folder. Your list will show your own folders.",
       {code:['$ ls',' Documents   Downloads  \'Garden club\'   Pictures','$ ls -a',' .   ..   .bashrc   Documents   Downloads  \'Garden club\'   Pictures'].join("\n"), lang:"txt", label:"What you see (Linux)", cap:"Linux puts quote marks around a name with spaces, so you can see where it ends. A Mac shows the name without quotes."},
       {list:[
         "`-a` (all) adds **[[hidden-file|hidden files]]**: names that start with a dot, such as `.bashrc`. They aren’t secret. They are usually settings files, left out of normal lists to keep them short. `-a` also shows two special names, `.` and `..`, which Lesson 4 explains.",
@@ -331,7 +331,7 @@ ICA.addUnit({
       "A **[[path]]** is the list of folders you pass through to reach something, with a **separator** between the names. On Linux, ChromeOS, Android and Macs, the separator is `/`, and the root is just `/`. So `/home/amara/Documents` means: start at the root, go into `home`, then `amara`, then `Documents`.",
       {fig:'<svg viewBox="0 0 340 352"><rect class="d-panel" x="10" y="12" width="80" height="26" rx="6" stroke-width="1.5"/><text x="50" y="30" text-anchor="middle">/ (root)</text><path class="d-ink" d="M30,38 L30,65 L40,65" stroke-width="1.5" fill="none"/><rect class="d-panel" x="40" y="52" width="70" height="26" rx="6" stroke-width="1.5"/><text x="75" y="70" text-anchor="middle">home</text><text class="s" x="120" y="70">On a Mac: /Users</text><path class="d-ink" d="M60,78 L60,105 L70,105" stroke-width="1.5" fill="none"/><rect class="d-lup" x="70" y="92" width="110" height="26" rx="6" stroke-width="1.5"/><text x="125" y="110" text-anchor="middle">amara (~)</text><path class="d-ink" d="M90,118 L90,265 M90,145 L100,145 M90,225 L100,225 M90,265 L100,265" stroke-width="1.5" fill="none"/><rect class="d-gold" x="100" y="132" width="110" height="26" rx="6" stroke-width="2.5"/><text x="155" y="150" text-anchor="middle">Documents</text><text x="216" y="150">◀ you are here</text><path class="d-ink" d="M120,158 L120,185 L130,185" stroke-width="1.5" fill="none"/><rect class="d-panel" x="130" y="172" width="90" height="26" rx="6" stroke-width="1.5"/><text x="175" y="190" text-anchor="middle">recipes</text><rect class="d-panel" x="100" y="212" width="100" height="26" rx="6" stroke-width="1.5"/><text x="150" y="230" text-anchor="middle">Pictures</text><rect class="d-panel" x="100" y="252" width="110" height="26" rx="6" stroke-width="1.5"/><text x="155" y="270" text-anchor="middle">Downloads</text><text x="10" y="306">Absolute path, from the root:</text><text class="s" x="10" y="322">/home/amara/Documents/recipes</text><text x="10" y="340">Relative path, from Documents: recipes</text></svg>', alt:"A folder tree. At the top is the root, written as a slash. Inside it is home (on a Mac this is /Users). Inside home is amara, marked with a tilde as the home folder. Inside amara are Documents, Pictures and Downloads; Documents is highlighted with the label you are here, and it contains recipes. Below, the absolute path from the root is /home/amara/Documents/recipes, and the relative path from Documents is just recipes.", cap:"The file system as a tree. An absolute path starts at the root; a relative path starts where you are."},
       "Each account has a **[[home-directory|home folder]]** for its own files: `/home/amara` on Linux and ChromeOS, `/Users/amara` on a Mac. In Termux it is `/data/data/com.termux/files/home`. The shell has a nickname for your home folder: `~` (a tilde). So `~/Documents` means “Documents inside my home folder”, whoever you are.",
-      "**Windows** works the same way, with two differences. Each drive has its own root, such as `C:\\`, and the separator is a backslash `\\`. Amara’s home folder there is `C:\\Users\\amara`. PowerShell also accepts `/` and understands `~`."
+      "**Windows** works the same way, with two differences. Each drive has its own root, such as `C:\\`, and the separator is a backslash `\\`. For Amara, our practice user, the home folder there is `C:\\Users\\amara`. PowerShell also accepts `/` and understands `~`."
     ]},
     {h:"Where am I? pwd", body:[
       "A shell always has one folder it is “standing in”, called the **[[working-directory|working directory]]**. Think of it as the room you are in. When you say “the box on the table”, people know which table, because they know which room.",
@@ -430,7 +430,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Moving around (new) ===================== */
   {id:"t2u6-l7", title:"Moving around: cd, .. and Tab", minutes:65,
-   hook:{q:"Amara’s shell is in the folder `/home/amara/Documents`. She types `cd ..` and presses Enter, then types `cd ..` again. Where is she now?", options:["/home/amara/Documents (cd .. does nothing)","/home","/ (the very top)","/home/amara/Documents/.."], answer:1, reveal:"She’s in `/home`. In a path, `..` means “the folder one level up”, called the parent. The first `cd ..` moves from Documents up to `/home/amara`; the second moves up again to `/home`. This lesson shows how to move around the tree by name, and how to let the shell do most of the typing."},
+   hook:{q:"Suppose Amara’s shell is in the folder `/home/amara/Documents`. She types `cd ..` and presses Enter, then types `cd ..` again. Where is she now?", options:["/home/amara/Documents (cd .. does nothing)","/home","/ (the very top)","/home/amara/Documents/.."], answer:1, reveal:"She’s in `/home`. In a path, `..` means “the folder one level up”, called the parent. The first `cd ..` moves from Documents up to `/home/amara`; the second moves up again to `/home`. This lesson shows how to move around the tree by name, and how to let the shell do most of the typing."},
    goals:[
      "Move to another folder with `cd`, and check where you are with `pwd`",
      "Use the shortcuts `..`, `.`, `~` and `/` in paths",
@@ -583,7 +583,7 @@ ICA.addUnit({
       {ol:[
         "Type the four lines above, one at a time, and press [[kbd:Enter]] after each.",
         "Type `ls`. What do you expect a new folder to contain?",
-        "**Paper version:** write what `pwd` and `ls` will show for Amara. Check on the next card."
+        "**Paper version:** write what `pwd` and `ls` will show for Amara, our practice user. Check on the next card."
       ]}
     ]},
     {h:"Making folders: mkdir", body:[

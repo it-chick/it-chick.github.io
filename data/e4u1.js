@@ -68,7 +68,7 @@ ICA.addUnit({
       ]},
       {fig:'<svg viewBox="0 0 340 300"><rect class="d-panel" x="60" y="10" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">The new imperialism</text><text class="s" x="170" y="50" text-anchor="middle">about the 1870s to 1914</text><path class="d-ink" d="M170 60 L170 270 M163 145 L177 145 M163 235 L177 235" stroke-width="2" fill="none"/><rect class="d-gold" x="8" y="110" width="155" height="70" rx="8" stroke-width="2"/><text x="85" y="132" text-anchor="middle">Economic</text><text class="s" x="85" y="152" text-anchor="middle">materials, markets,</text><text class="s" x="85" y="170" text-anchor="middle">money to invest</text><rect class="d-lup" x="177" y="110" width="155" height="70" rx="8" stroke-width="2"/><text x="254" y="132" text-anchor="middle">Strategic</text><text class="s" x="254" y="152" text-anchor="middle">routes and rivals</text><text class="s" x="254" y="170" text-anchor="middle">(Suez, India)</text><rect class="d-rose" x="8" y="200" width="155" height="70" rx="8" stroke-width="2"/><text x="85" y="222" text-anchor="middle">Ideological</text><text class="s" x="85" y="242" text-anchor="middle">“civilizing mission”,</text><text class="s" x="85" y="260" text-anchor="middle">racial theories</text><rect class="d-sage" x="177" y="200" width="155" height="70" rx="8" stroke-width="2"/><text x="254" y="222" text-anchor="middle">Local crises</text><text class="s" x="254" y="242" text-anchor="middle">frontier events</text><text class="s" x="254" y="260" text-anchor="middle">pull capitals in</text><text class="s" x="170" y="292" text-anchor="middle">Most historians combine several of these.</text></svg>', alt:"A box at the top labeled the new imperialism, about the 1870s to 1914, joined by a line to four boxes below. Economic: materials, markets and money to invest. Strategic: routes and rivals, such as Suez and India. Ideological: the civilizing mission and racial theories. Local crises: frontier events that pull capitals in. A note says most historians combine several of these.", cap:"Four families of explanation. They are tools to test on a case, not rival teams."},
       {h:"Your turn 2"},
-      "Which explanation does each quotation use? Write **economic**, **strategic**, **ideological** or **local crisis** in your notes. The quotations are invented, in the style of the time. The answers are at the start of the next part.",
+      "Which explanation does each quotation use? Write **economic**, **strategic**, **ideological** or **local crisis** in your notes. They are practice quotations, written in the style of the time. The answers are at the start of the next part.",
       {ol:[
         "“If we do not take this harbor, our rivals will, and our ships to India will be at their mercy.”",
         "“Our factories need cotton and rubber, and our banks need new places to lend.”",
@@ -109,7 +109,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u1-l1-x9", after:2, type:"mcq", q:"In 1900 a foreign company owns a country’s main railway, its banks lend to the government, and foreign “advisers” work in the finance ministry. The country still has its own ruler and laws. Which idea from this lesson fits best?", options:[
+    {id:"e4u1-l1-x9", after:2, type:"mcq", q:"Suppose that in 1900 a foreign company owns a country’s main railway, its banks lend to the government, and foreign “advisers” work in the finance ministry. The country still has its own ruler and laws. Which idea from this lesson fits best?", options:[
       {t:"Informal empire", ok:true, why:"Right. Outsiders steer the country through money and advisers, but there is no annexation. That is control short of formal rule."},
       {t:"A colony under formal rule", why:"A colony is annexed and run by the outside power’s own officials. Here the local ruler and laws remain."},
       {t:"The scramble for Africa", why:"The scramble was the rush to claim African land from about 1880. This case is about control without claiming land."},
@@ -180,7 +180,7 @@ ICA.addUnit({
       "In 1900 the Boxers, an anti-foreign and anti-Christian movement backed by the Qing court, surrounded the foreign embassies in Beijing. An eight-nation force, including Japan and Russia, broke the siege. The Boxer Protocol (1901) imposed another huge indemnity and allowed foreign troops in the capital. Revolution broke out in 1911. The Republic of China was proclaimed on January 1, 1912.",
       "Chinese political writing later called the years from 1839 to 1949 a **“century of humiliation”**. In *Never Forget National Humiliation* (2012), the political scientist Zheng Wang shows how this memory is taught in China today, and why it matters for China’s foreign policy.",
       {h:"Your turn 1"},
-      "Each clause below is invented, in the style of the unequal treaties. In your notes, name the feature each one shows: **extraterritoriality**, **fixed tariffs**, **most-favored-nation clause** or **indemnity**. The answers are at the start of the next part.",
+      "These are practice clauses, written in the style of the unequal treaties. In your notes, name the feature that each one shows: **extraterritoriality**, **fixed tariffs**, **most-favored-nation clause** or **indemnity**. The answers are at the start of the next part.",
       {ol:[
         "“China shall pay 21 million silver dollars to cover the costs of the war.”",
         "“Duties on British cotton cloth shall not exceed five percent of its value.”",
@@ -224,8 +224,8 @@ ICA.addUnit({
       "Other scholars add a wider view. The Ottoman privileges for foreigners were abolished by the Treaty of Lausanne in 1923. In *Civilization and Empire* (2009), Shogo Suzuki argues that Japan learned both faces of European international society: equality among its members, and empire over others.",
       "Critics at the time saw the ranking clearly. At the first Pan-African Conference in London in 1900, W. E. B. Du Bois declared that “the problem of the twentieth century is the problem of the color-line”.",
       {h:"Your turn 3"},
-      "Here is an invented kingdom. Code it with Gong’s five conditions. For each condition, write **met** or **not met** with the fact. Then predict: will the powers agree to give up their consular courts? The answer is at the start of the next part.",
-      {ex:"Kingdom of Marvan, 1890 (invented)\n• Foreign merchants have been attacked twice, and no one was punished.\n• It has a standing army and a working tax office.\n• Its new criminal code is published, but judges still follow secret palace orders.\n• It has ambassadors in London, Paris and Berlin.\n• It banned slavery in 1885.", label:"Your turn 3: the case"}
+      "Imagine a kingdom called Marvan. Code it with Gong’s five conditions. For each condition, write **met** or **not met** with the fact. Then predict: will the powers agree to give up their consular courts? The answer is at the start of the next part.",
+      {ex:"Kingdom of Marvan, 1890\n• Foreign merchants have been attacked twice, and no one was punished.\n• It has a standing army and a working tax office.\n• Its new criminal code is published, but judges still follow secret palace orders.\n• It has ambassadors in London, Paris and Berlin.\n• It banned slavery in 1885.", label:"Your turn 3: practice case"}
     ]},
     {h:"An alliance and a war, 1902–1905", body:[
       "**Answer to Your turn 3.** (1) Protecting foreigners: not met, since attacks went unpunished. (2) Organized government: met. (3) Trusted courts and published laws: not met; the code is published, but the courts are not independent. (4) Regular diplomacy: met. (5) European norms: met, slavery is banned. Prediction: the powers would probably keep their consular courts, pointing to conditions 1 and 3.",
@@ -259,7 +259,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u1-l1-x2", after:0, type:"mcq", q:"In 1880 a British sailor is accused of assault in Shanghai. Under the treaties then in force, which court tries him?", options:[
+    {id:"e4u1-l1-x2", after:0, type:"mcq", q:"Suppose that in 1880 a British sailor is accused of assault in Shanghai. Under the treaties then in force, which court tries him?", options:[
       {t:"A British consular court, not a Chinese one", ok:true, why:"Right. That is extraterritoriality: people from treaty powers were tried by their own consuls’ courts, one of the main features of the unequal treaties."},
       {t:"A Chinese magistrate’s court, as for anyone in China", why:"That is what sovereignty would normally mean, but the unequal treaties removed people from treaty powers from Chinese courts."},
       {t:"A court in Japan, since Japan was the nearest power", why:"Japan had no say over British sailors. The treaties gave each power its own consular court."},
@@ -337,7 +337,7 @@ ICA.addUnit({
     {h:"A total war", body:[
       "The war soon became a [[total-war|total war]]. Governments mobilized whole societies as well as armies. They ran factories and rationed food, conscripted millions of men and used propaganda. Women took over jobs in factories and offices. Navies blockaded ports to cut off the enemy’s food. So the line between soldiers and civilians blurred.",
       {h:"Your turn 1"},
-      "For each invented measure from 1916, write which part of society the government is mobilizing: **the economy**, **the people** or **ideas**. Then write one sentence on why measures like these make a war “total”. The answers are at the start of the next part.",
+      "Imagine a country at war in 1916. For each measure, write which part of society the government is mobilizing: **the economy**, **the people** or **ideas**. Then write one sentence on why measures like these make a war “total”. The answers are at the start of the next part.",
       {ol:[
         "Steel factories must now make shells instead of railway tracks.",
         "All men aged 18 to 41 must report for military service.",
@@ -406,7 +406,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u1-l2-x1", after:1, type:"mcq", q:"In 1916 a government rations bread, sends women to work in shell factories, censors newspapers and blockades its enemy’s ports to cut off food. Which idea do these measures show?", options:[
+    {id:"e4u1-l2-x1", after:1, type:"mcq", q:"Suppose that in 1916 a government rations bread, sends women to work in shell factories, censors newspapers and blockades its enemy’s ports to cut off food. Which idea do these measures show?", options:[
       {t:"Total war", ok:true, why:"Right. Total war mobilizes the whole society and economy, and blurs the line between soldiers and civilians."},
       {t:"Informal empire", why:"Informal empire is control over another country through money and pressure (Lesson 1). These measures mobilize the government’s own society for war."},
       {t:"An unequal treaty", why:"An unequal treaty is an agreement forced on a weaker state (Lesson 2). Nothing here is a treaty."},
@@ -421,7 +421,7 @@ ICA.addUnit({
       {t:"The Allies set reparations at 132 billion gold marks", why:"1921."},
       {t:"The Treaty of Lausanne replaces the Treaty of Sèvres", why:"1923, after Turkey’s war of independence."}
     ]},
-    {id:"e4u1-l2-x12", after:5, type:"mcq", q:"A blog post says: “Germany was crushed by paying 132 billion gold marks.” What is the best correction?", options:[
+    {id:"e4u1-l2-x12", after:5, type:"mcq", q:"Suppose a blog post says: “Germany was crushed by paying 132 billion gold marks.” What is the best correction?", options:[
       {t:"132 billion was only the headline bill; much less was expected or paid", ok:true, why:"Right. About 50 billion was expected and a little over 20 billion paid. Say which figure you mean: demanded (1921), expected (Sally Marks’s reading of the bonds) or paid (by 1932)."},
       {t:"Germany paid nothing at all, so reparations did not matter", why:"Germany did pay, a little over 20 billion by the usual count, and the bill mattered politically."},
       {t:"Germany paid more than 132 billion, because of interest", why:"Payments ended in 1932, far below the headline figure."},
@@ -477,7 +477,7 @@ ICA.addUnit({
       "The League of Nations began work in Geneva on January 10, 1920. Its founding document, the Covenant, was part of the peace treaties. In Article 10, members promised to respect each other’s territory and independence. In Article 16, they promised to cut trade with any member that went to war in breach of the Covenant.",
       {fig:'<svg viewBox="0 0 340 350"><defs><marker id="u1m3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path class="d-inkf" d="M0,0L8,4L0,8z"/></marker></defs><text x="170" y="20" text-anchor="middle">Alliance: some states vs a named rival</text><path class="d-ink" d="M80 70 L120 70" stroke-width="2" fill="none"/><circle class="d-sage" cx="60" cy="70" r="20" stroke-width="2"/><circle class="d-sage" cx="140" cy="70" r="20" stroke-width="2"/><text x="60" y="75" text-anchor="middle">A</text><text x="140" y="75" text-anchor="middle">B</text><path class="d-ink" d="M165 70 L240 70" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><circle class="d-rose" cx="270" cy="70" r="20" stroke-width="2"/><text x="270" y="75" text-anchor="middle">C</text><text class="s" x="270" y="112" text-anchor="middle">outside rival</text><text class="s" x="100" y="112" text-anchor="middle">allies</text><text x="170" y="160" text-anchor="middle">Collective security: all vs any aggressor</text><path class="d-ink" d="M170 190 L198 278" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><path class="d-ink" d="M227 236 L212 278" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><path class="d-ink" d="M113 236 L187 287" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><path class="d-ink" d="M135 299 L183 299" stroke-width="2" fill="none" marker-end="url(#u1m3)"/><circle class="d-sage" cx="170" cy="190" r="18" stroke-width="2"/><circle class="d-sage" cx="227" cy="236" r="18" stroke-width="2"/><circle class="d-rose" cx="205" cy="299" r="18" stroke-width="2"/><circle class="d-sage" cx="135" cy="299" r="18" stroke-width="2"/><circle class="d-sage" cx="113" cy="236" r="18" stroke-width="2"/><text class="s" x="270" y="304">aggressor</text><text class="s" x="170" y="340" text-anchor="middle">The aggressor can be any member, even a founder.</text></svg>', alt:"Top: an alliance. Two allied states, A and B, are joined, with an arrow pointing at C, an outside rival. Bottom: collective security. Five member states form a ring. One of them is marked as the aggressor, and arrows from all the others point at it. A note says the aggressor can be any member, even a founder.", cap:"An alliance faces a known outsider. Collective security is aimed at whoever breaks the rules."},
       {h:"Your turn 1"},
-      "Is each invented pact **collective security** or an **alliance**? Write the answer and a reason in your notes. The answers are at the start of the next part.",
+      "Imagine these four pacts. Is each one **collective security** or an **alliance**? Write the answer and a reason in your notes. The answers are at the start of the next part.",
       {ol:[
         "Three countries promise to defend each other if their big neighbor to the east attacks.",
         "Forty countries promise to cut trade with any member that invades another member.",
@@ -764,7 +764,7 @@ ICA.addUnit({
     {h:"One event, three schools", body:[
       {ex:"**Task:** Show how the three schools read one event: the Truman Doctrine of March 1947.\n1. First I state the event neutrally. Truman asked Congress for aid to Greece and Turkey, to support “free peoples” resisting armed minorities or outside pressure.\n2. The orthodox reading: a defensive answer to Soviet pressure on Turkey and to a communist-led uprising in Greece.", label:"Example: one event, three schools"}, {ex:"3. The revisionist reading, following Williams: talk of freedom built support at home for an open, US-led world economy, and overstated Moscow’s role in Greece.\n4. The post-revisionist reading, following Gaddis (1972): both sides acted from fear. Washington’s sweeping language raised the stakes; Soviet moves in Eastern Europe made the fear understandable.", label:"Example, continued"}, {ex:"**Result:** three lines in your notes, each naming the school and an author (“a revisionist reading would say…”), then the evidence it relies on.\n**Common mistake:** treating the newest school as the winner. Each school still has defenders.", label:"Example, continued"},
       {h:"Your turn 2"},
-      "Which school does each invented sentence belong to: **orthodox**, **revisionist** or **post-revisionist**? Write your answers in your notes. The answers are at the start of the next part.",
+      "Which school does each practice sentence belong to: **orthodox**, **revisionist** or **post-revisionist**? Write your answers in your notes. The answers are at the start of the next part.",
       {ol:[
         "“Stalin’s grab for Eastern Europe left Washington no choice but to resist.”",
         "“Each side read the other’s defensive moves as aggression, and fear fed on fear.”",
@@ -948,7 +948,7 @@ ICA.addUnit({
       {t:"The Soviet Union had no veto in 1950", why:"The five great powers had permanent seats and a veto from 1945 (Lesson 5)."},
       {t:"China used its own veto to cancel the Soviet one", why:"A veto cannot cancel another veto; any permanent member’s no vote blocks a decision."}
     ]},
-    {id:"e4u1-l9-x2", after:2, type:"mcq", q:"In 1965 a US official argues: “If South Vietnam falls, Laos, Cambodia and Thailand will soon follow.” Which idea is he using?", options:[
+    {id:"e4u1-l9-x2", after:2, type:"mcq", q:"Imagine a US official in 1965 who argues: “If South Vietnam falls, Laos, Cambodia and Thailand will soon follow.” Which idea is he using?", options:[
       {t:"The domino theory", ok:true, why:"Right. Eisenhower’s “falling domino” principle (1954) held that one country falling to communism would bring down its neighbors."},
       {t:"Mutually assured destruction", why:"MAD is about nuclear forces that could destroy each other (Lesson 6), not about countries falling one by one."},
       {t:"Collective security", why:"Collective security is a promise by all members to act against any aggressor (Lesson 4). The official is predicting a chain of falls."},
@@ -1156,7 +1156,7 @@ ICA.addUnit({
       "How many died? Historians’ estimates range from about 200,000 to 2 million, and between 12 and 20 million people were displaced. Ian Talbot and Gurharpal Singh’s *The Partition of India* (2009) surveys the evidence. Yasmin Khan’s *The Great Partition* (2007) shows how badly prepared the process was. Hundreds of princely states, ruled by local princes under British protection, had to join one side. The contest over Kashmir led to war in 1947–48 and remains unresolved as of December 2026. In 1971 East Pakistan became independent as Bangladesh.",
       {warn:"When historians give a wide range, it is because records are poor and sources disagree. Report the range and who gives it; don’t pick the number that suits an argument."},
       {h:"Your turn 2"},
-      "Which of these invented sentences report the partition death toll well, and which do not? Write **good** or **weak** for each, with a reason. The answers are at the start of the next part.",
+      "Which of these practice sentences report the partition death toll well, and which do not? Write **good** or **weak** for each, with a reason. The answers are at the start of the next part.",
       {ol:[
         "“Partition killed exactly 1 million people.”",
         "“Estimates of deaths range from about 200,000 to 2 million (Talbot and Singh, 2009).”",
@@ -1276,7 +1276,7 @@ ICA.addUnit({
       "The [[non-aligned-movement|Non-Aligned Movement]] followed. Leaders of 25 countries met in Belgrade, Yugoslavia, on September 1–6, 1961. Its founding leaders included Tito (Yugoslavia), Nehru (India), Nasser (Egypt), Sukarno (Indonesia) and Nkrumah (Ghana). Non-alignment did not mean neutrality or passivity. Members wanted freedom to choose their own course, to oppose colonialism and racism, and to push for disarmament.",
       "In 1964 developing countries formed the **Group of 77** at the first UN Conference on Trade and Development (UNCTAD). UNCTAD’s first head was the Argentine economist Raúl Prebisch. Prebisch and Hans Singer had argued (1950) that the **terms of trade** of raw-material exporters tend to get worse over time. The terms of trade compare what a country’s exports buy with what it must pay for imports. If coffee prices fall while machine prices rise, a coffee exporter must sell more coffee to buy the same machine.",
       {h:"Your turn 2"},
-      "An invented example. In 1950 a coffee-exporting country had to sell **100** bags of coffee to buy one tractor. By 1970 it had to sell **160** bags for the same tractor. By what percentage did the price of a tractor, counted in coffee, rise? Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Type `100` in A1 and `160` in A2, tapping **Enter** after each. In A3 type `=(A2-A1)/A1*100`. Always start a formula with `=`. Tap **Back to the lesson** to return. Then write: did this country’s terms of trade get better or worse? The answer is at the start of the next part.",
+      "Suppose that in 1950 a coffee-exporting country had to sell **100** bags of coffee to buy one tractor. By 1970 it had to sell **160** bags for the same tractor. By what percentage did the price of a tractor, counted in coffee, rise? Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Type `100` in A1 and `160` in A2, tapping **Enter** after each. In A3 type `=(A2-A1)/A1*100`. Always start a formula with `=`. Tap **Back to the lesson** to return. Then write: did this country’s terms of trade get better or worse? The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: terms of trade (practice sheet)"}
     ]},
     {h:"A New International Economic Order", body:[
@@ -1346,7 +1346,7 @@ ICA.addUnit({
       {t:"Only communist states attended.", why:"Most participants weren’t communist, and several were allied with the United States."},
       {t:"Latin American states led it.", why:"Bandung was an Asian-African conference; Latin American states did not take part."}
     ]},
-    {id:"e4u1-l4-x7", after:3, type:"mcq", q:"In 1974 a minister from a copper-exporting country tells the UN: “We must own our mines, and the price of copper must stop falling against the price of the machines we import.” Which program is she speaking for?", options:[
+    {id:"e4u1-l4-x7", after:3, type:"mcq", q:"Imagine that in 1974 a minister from a copper-exporting country tells the UN: “We must own our mines, and the price of copper must stop falling against the price of the machines we import.” Which program is she speaking for?", options:[
       {t:"The New International Economic Order", ok:true, why:"Right. Permanent sovereignty over natural resources and fairer prices for raw materials were central NIEO demands."},
       {t:"Structural adjustment", why:"Structural adjustment (1980s–90s) pushed privatization and open markets, close to the opposite."},
       {t:"The Marshall Plan", why:"The Marshall Plan was US aid for Europe’s recovery after 1948 (Lesson 6)."},
@@ -1416,7 +1416,7 @@ ICA.addUnit({
       "Francis Fukuyama wrote the essay “The End of History?” (1989) and the book *The End of History and the Last Man* (1992). He argued that liberal democracy had no serious rival left as an idea of how to govern. That is the [[end-of-history|“end of history”]]: the end of the great contest of ideologies, not the end of events, wars or conflict.",
       "Samuel Huntington replied with “The Clash of Civilizations?” (1993) and a 1996 book. He argued that the main conflicts of the future would run along the borders between civilizations, defined largely by religion and culture. The [[clash-of-civilizations|clash of civilizations]] argument drew heavy criticism. Edward Said’s “The Clash of Ignorance” (2001) attacked its picture of civilizations as solid blocks. Quantitative studies, such as Bruce Russett, John Oneal and Michaelene Cox (2000), found little evidence that conflicts between civilizations had become more common.",
       {h:"Your turn 2"},
-      "Whose argument does each invented sentence fit: **Fukuyama**, **Huntington** or **neither**? Write your answers in your notes. The answers are at the start of the next part.",
+      "Whose argument does each practice sentence fit: **Fukuyama**, **Huntington** or **neither**? Write your answers in your notes. The answers are at the start of the next part.",
       {ol:[
         "“No other model of government now offers a serious challenge to liberal democracy.”",
         "“The next great wars will be fought between the West and other civilizations.”",
@@ -1445,7 +1445,7 @@ ICA.addUnit({
       "Dani Rodrik’s *The Globalization Paradox* (2011) argued that countries face a **trilemma**: a choice in which you can have any two of three goals, but not all three.",
       {fig:'<svg viewBox="0 0 340 326"><text x="170" y="26" text-anchor="middle">Hyperglobalization</text><path class="d-ink" d="M170 40 L40 236 L300 236 Z" stroke-width="2" fill="none"/><circle class="d-gold" cx="170" cy="40" r="9" stroke-width="2"/><circle class="d-sage" cx="40" cy="236" r="9" stroke-width="2"/><circle class="d-lup" cx="300" cy="236" r="9" stroke-width="2"/><text x="40" y="262" text-anchor="middle">Democratic</text><text x="40" y="278" text-anchor="middle">politics</text><text x="300" y="262" text-anchor="middle">National</text><text x="300" y="278" text-anchor="middle">sovereignty</text><text class="s" x="96" y="132" text-anchor="end">Global</text><text class="s" x="96" y="148" text-anchor="end">federalism</text><text class="s" x="244" y="132">“Golden</text><text class="s" x="244" y="148">straitjacket”</text><text class="s" x="170" y="262" text-anchor="middle">Bretton Woods</text><text class="s" x="170" y="278" text-anchor="middle">compromise</text><text class="s" x="170" y="304" text-anchor="middle">Rodrik (2011): you can have any two corners,</text><text class="s" x="170" y="320" text-anchor="middle">but not all three at once.</text></svg>', alt:"A triangle with three corners: hyperglobalization at the top, democratic politics at bottom left and national sovereignty at bottom right. Each side is labeled with the combination you get by choosing its two corners. Hyperglobalization with democracy gives global federalism. Hyperglobalization with national sovereignty gives the golden straitjacket, where governments follow the markets’ rules. Democracy with national sovereignty gives the Bretton Woods compromise, with limited globalization. A note says that, according to Rodrik in 2011, you can have any two corners but not all three at once.", cap:"Rodrik’s trilemma. The “golden straitjacket” is the journalist Thomas Friedman’s phrase for governments that follow markets’ rules."},
       {h:"Your turn 3"},
-      "Use the trilemma diagram. For each invented government, write which **two corners** it keeps and which **one** it gives up. The answers are at the start of the next part.",
+      "Use the trilemma diagram. For each imaginary government, write which **two corners** it keeps and which **one** it gives up. The answers are at the start of the next part.",
       {ol:[
         "Country A keeps strict controls on money crossing its borders, so its voters can choose their own economic policy.",
         "Country B lets global markets set its rules: low taxes on capital, few controls, whatever voters prefer.",
@@ -1529,7 +1529,7 @@ ICA.addUnit({
     {h:"Iraq, 2003", body:[
       "In March 2003 the United States, Britain and others invaded Iraq without a new Security Council resolution that clearly authorized force. They said Iraq had weapons of mass destruction; none were found. The war’s legality and wisdom were widely disputed, including among US allies. Long insurgencies followed in Iraq and in Afghanistan. The group calling itself the Islamic State seized much of Iraq and Syria in 2014. The Taliban returned to power in Afghanistan in August 2021 as the last US forces left.",
       {h:"Your turn 1"},
-      "Some of these invented sentences state a fact that can be checked. Others make a disputed claim that needs to be attributed (“critics argue…”) or backed by evidence. Write **fact** or **disputed** for each, with a reason. The answers are at the start of the next part.",
+      "Some of these practice sentences state a fact that can be checked. Others make a disputed claim that needs to be attributed (“critics argue…”) or backed by evidence. Write **fact** or **disputed** for each, with a reason. The answers are at the start of the next part.",
       {ol:[
         "“The United States and Britain invaded Iraq in March 2003.”",
         "“The invasion of Iraq was illegal.”",
@@ -1665,12 +1665,12 @@ ICA.addUnit({
   ],
   checkpoint:["e4u1-q07","e4u1-q02","e4u1-q11","e4u1-q14","e4u1-q17","e4u1-q19","e4u1-q20","e4u1-q24","e4u1-q28","e4u1-q31","e4u1-q39","e4u1-q43"],
   cpBank:[
-   {id:"e4u1-cp01", lesson:"e4u1-l6", level:1, q:"A treaty signed with Qing China says: “Any privilege China grants to another foreign power shall also be granted to us.” Which feature of the unequal treaties is this?", options:[
+   {id:"e4u1-cp01", lesson:"e4u1-l6", level:1, q:"Imagine a treaty with Qing China that says: “Any privilege China grants to another foreign power shall also be granted to us.” Which feature of the unequal treaties is this?", options:[
      {t:"A clause granting extraterritoriality", why:"Extraterritoriality meant foreigners were tried by their own consuls’ courts. This clause is about sharing privileges, not about courts."},
      {t:"A clause demanding a war indemnity", why:"An indemnity is a payment the loser makes after a war, like the one in the Treaty of Shimonoseki. This clause moves no money."},
      {t:"A most-favored-nation clause", ok:true, why:"Right. A most-favored-nation clause meant a privilege won by one power went to all the others with the same clause, which spread the treaties’ burdens."},
      {t:"A clause creating a leased territory", why:"Leased territories, like those seized in 1898, were pieces of coast held by one power. This clause covers all privileges, not one piece of land."}]},
-   {id:"e4u1-cp02", lesson:"e4u1-l6", level:2, q:"In 1890 a European diplomat explains why his government will not give up its consular courts in an Asian kingdom. Which reason applies the “standard of civilization” as Gerrit Gong describes it?", options:[
+   {id:"e4u1-cp02", lesson:"e4u1-l6", level:2, q:"Imagine that in 1890 a European diplomat explains why his government will not give up its consular courts in an Asian kingdom. Which reason applies the “standard of civilization” as Gerrit Gong describes it?", options:[
      {t:"The kingdom’s population and army are too small for it to count as a great power", why:"Gong’s test was about how a state was governed and treated foreigners, not its size. Small Siam could and did renegotiate its treaties."},
      {t:"The kingdom has no published laws or trusted courts to protect foreigners", ok:true, why:"Right. Trusted courts and published laws that protected foreigners’ lives and property were core parts of the test, which is why Japan and Siam reformed their legal systems."},
      {t:"The kingdom has not yet joined the League of Nations and signed its Covenant", why:"The League began work only in 1920, so it could not be a test in 1890."},
@@ -1705,7 +1705,7 @@ ICA.addUnit({
      {t:"Which Soviet official gave the movement its orders?", why:"This assumes the puppet picture is true. Westad’s point is that local actors were not simply run by their patrons."},
      {t:"Why did Portugal decide to grant independence freely?", why:"This repeats the misconception that independence was simply granted. Portugal’s colonies won independence in 1974–75 after long wars and a revolution in Lisbon."},
      {t:"Which civilization did the movement belong to?", why:"That is Huntington’s post-Cold War frame, and it does not help explain a 1960s anticolonial war with superpower support."}]},
-   {id:"e4u1-cp09", lesson:"e4u1-l12", level:2, q:"In 1961 a leader says: “We join neither bloc, and we will choose our own course.” In the 2020s India’s leaders describe working with many partners without joining blocs. What links the two?", options:[
+   {id:"e4u1-cp09", lesson:"e4u1-l12", level:2, q:"Imagine a leader in 1961 who says: “We join neither bloc, and we will choose our own course.” In the 2020s India’s leaders describe working with many partners without joining blocs. What links the two?", options:[
      {t:"Both describe the hub-and-spokes alliance system", why:"Hub and spokes describes separate US alliances in the Asia-Pacific. Both speakers reject joining a bloc."},
      {t:"Both are examples of détente between the superpowers", why:"Détente was a relaxation of tension between the United States and the Soviet Union, not a choice by other states to stay outside blocs."},
      {t:"India’s “strategic autonomy” has roots in non-alignment", ok:true, why:"Right. The lesson traces strategic autonomy back to non-alignment: freedom to choose one’s own course without joining a bloc, while staying active in world affairs."},
@@ -1715,7 +1715,7 @@ ICA.addUnit({
      {t:"A fits the East Asian developmental state; B fits import substitution", ok:true, why:"Right. Both models used state intervention, but East Asian states such as South Korea under Park tied support to export performance, while import substitution aimed at the home market."},
      {t:"Both fit the World Bank’s “markets plus some intervention” view equally", why:"The World Bank view stressed sound fundamentals. The key difference here is export discipline versus home-market protection, which that label hides."},
      {t:"Neither is state intervention, because loans are a normal market tool", why:"Directing cheap credit to chosen industries is a clear case of state intervention, as Amsden and Wade describe."}]},
-   {id:"e4u1-cp11", lesson:"e4u1-l5", level:2, q:"In 2005 a finance minister in Seoul says: “We hold huge foreign currency reserves so we never again need outside loans with strict conditions.” Which event is she most likely thinking of?", options:[
+   {id:"e4u1-cp11", lesson:"e4u1-l5", level:2, q:"Imagine a finance minister in Seoul in 2005 who says: “We hold huge foreign currency reserves so we never again need outside loans with strict conditions.” Which event is she most likely thinking of?", options:[
      {t:"The 2008 global financial crisis", why:"She speaks in 2005, before 2008. The lesson links reserve-building to an earlier crisis, when the IMF lent to Asian states on strict terms."},
      {t:"Mexico’s 1982 debt crisis", why:"That crisis hit Latin America and Africa. South Korea’s own experience of strict IMF conditions came later."},
      {t:"The New International Economic Order of 1974", why:"The NIEO was a set of demands at the UN, not a crisis that forced countries to borrow on strict terms."},
@@ -2592,7 +2592,7 @@ ICA.addUnit({
       {t:"The UN Security Council vetoed it", why:"Article 5 is part of NATO’s treaty, not a UN decision."},
       {t:"It was used to authorize the invasion of Iraq in 2003", why:"Article 5 was invoked after 9/11; the Iraq invasion had no new Security Council authorization and was not an Article 5 action."}
     ]},
-    {id:"e4u1-q45", lesson:"e4u1-l12", level:3, q:"A headline says: “China is now the world’s biggest economy.” Another says the United States is. Before deciding, what should Tomás check first?", options:[
+    {id:"e4u1-q45", lesson:"e4u1-l12", level:3, q:"Suppose a headline says: “China is now the world’s biggest economy.” Another says the United States is. Before deciding, what should Tomás check first?", options:[
       {t:"How GDP was measured, which source and which year", ok:true, why:"Right. Market exchange rates and purchasing power rank countries differently, so both headlines can be accurate for their own measure."},
       {t:"Which country has more people", why:"Population is not the size of an economy."},
       {t:"Which headline appeared first", why:"Being first doesn’t make a headline more accurate."},

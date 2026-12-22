@@ -65,10 +65,10 @@ ICA.addUnit({
       "The French sociologist {{emile-durkheim|Émile Durkheim}} argued that sociology studies **[[social-fact|social facts]]**. These are laws, morals, values, customs, beliefs, fashions and rituals. They exist before any one person and outside any one person, and they shape how people act. A custom of taking off shoes at the door is a social fact: you didn’t invent it, yet it guides you.",
       "In *Suicide* (1897), Durkheim compared official statistics. He found that suicide rates differed steadily between groups, year after year. Something that looks completely private still followed social patterns. You will see why he thought this happened in Lesson 3.",
       "Here is the careful part. A pattern describes a **group**. It tells you what is more common or less common. It never tells you what one person will do.",
-      {ex:"Town A: 50 of 200 young graduates moved abroad last year.\n50 ÷ 200 = 0.25, or 25%.\n\nTown B: 30 of 60 young graduates moved abroad.\n30 ÷ 60 = 0.5, or 50%.\n\nMoving abroad is twice as common in Town B. But Sione, a graduate in Town B, may stay. The pattern is about the group.", label:"Example: a pattern in two towns (invented numbers)", mono:true},
+      {ex:"Town A: 50 of 200 young graduates moved abroad last year.\n50 ÷ 200 = 0.25, or 25%.\n\nTown B: 30 of 60 young graduates moved abroad.\n30 ÷ 60 = 0.5, or 50%.\n\nMoving abroad is twice as common in Town B. But Sione, a graduate in Town B, may stay. The pattern is about the group.", label:"Example: a pattern in two towns (practice numbers)", mono:true},
       "People also act, resist and change their societies. Sociologists call this capacity **[[agency]]**. Social structures shape and limit choices, but they don’t remove them. And explaining a pattern is not the same as blaming or excusing anyone.",
       {h:"Your turn 3"},
-      "The case: in one invented city, 36 of 120 women in a survey said they had left paid work to care for a family member. So did 18 of 90 men. In your notes, write the two percentages. Then answer in one sentence: can you tell from this whether Ana, a woman in that city, will leave her job? The answer is at the start of the next part.",
+      "The case: in one imaginary city, 36 of 120 women in a survey said they had left paid work to care for a family member. So did 18 of 90 men. In your notes, write the two percentages. Then answer in one sentence: can you tell from this whether Ana, a woman in that city, will leave her job? The answer is at the start of the next part.",
       "Use a calculator, or open the Formula Lab practice sheet. If the sheet isn’t empty, tap **Clear the sheet** twice. Tap A1, type `=36/120` and tap **Enter**. In A2 type `=18/90`. Expected: **0.3** and **0.2**. To see them as percentages, select A1 and set **Show as** to **Percent** (on a phone, **Show as** is below the keys, so scroll down to find it). Do the same for A2. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 3: two percentages (practice sheet)"}
     ]},
@@ -197,7 +197,7 @@ ICA.addUnit({
       "At the same time, the Enlightenment, a movement of the 1700s, spread trust in reason and science. If science could explain nature, people asked, could it also explain society?",
       {fig:'<svg viewBox="0 0 340 452"><defs><marker id="e2u1-l2-cha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-lup" x="20" y="8" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="31" text-anchor="middle">Industrialization</text><text class="s" x="170" y="51" text-anchor="middle">factories and wage work</text><rect class="d-lup" x="20" y="74" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="97" text-anchor="middle">Urbanization</text><text class="s" x="170" y="117" text-anchor="middle">crowded, fast-growing cities</text><rect class="d-lup" x="20" y="140" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="163" text-anchor="middle">Political revolutions</text><text class="s" x="170" y="183" text-anchor="middle">kings and church challenged</text><path class="d-ink" d="M170 200 L170 234" stroke-width="2" fill="none" marker-end="url(#e2u1-l2-cha)"/><rect class="d-gold" x="20" y="240" width="300" height="104" rx="10" stroke-width="1.5"/><text x="170" y="264" text-anchor="middle">Two new questions</text><text class="s" x="170" y="290" text-anchor="middle">What holds society together</text><text class="s" x="170" y="307" text-anchor="middle">when old ties weaken?</text><text class="s" x="170" y="331" text-anchor="middle">Why is it changing so fast?</text><path class="d-ink" d="M170 348 L170 382" stroke-width="2" fill="none" marker-end="url(#e2u1-l2-cha)"/><rect class="d-sage" x="20" y="388" width="300" height="56" rx="10" stroke-width="1.5"/><text x="170" y="411" text-anchor="middle">A science of society</text><text class="s" x="170" y="431" text-anchor="middle">Comte names it sociology, 1838</text></svg>', alt:"Three boxes stacked at the top: Industrialization (factories and wage work), Urbanization (crowded, fast-growing cities) and Political revolutions (kings and church challenged). An arrow leads down to a box of two new questions: what holds society together when old ties weaken, and why is it changing so fast? Another arrow leads to the last box: a science of society, which Comte named sociology in 1838.", cap:"Three changes in 19th-century Europe raised two questions. Sociology began as an attempt to answer them."},
       {h:"Your turn 1"},
-      "Read three invented scenes from the 1840s. In your notes, write which change each one shows, and one question it might raise about society. The answers are at the start of the next part.",
+      "Imagine three scenes from the 1840s. In your notes, write which change each one shows, and one question it might raise about society. The answers are at the start of the next part.",
       {ol:[
         "Anna’s village has 300 people. Her cousin writes from the capital, which has grown to 900,000.",
         "Josef no longer weaves at home. He works 12 hours a day at a mill, for a wage, with 200 others.",
@@ -486,7 +486,7 @@ ICA.addUnit({
       "The two lenses are often used together. Functionalism asks what a festival does for a town. Conflict theory asks who is priced out of it. Each answer is incomplete alone.",
       {h:"Your turn 3"},
       "Write 3–4 sentences about this case. Check your answer against the list below. A model is at the start of the next part.",
-      {ex:"A city builds a new tram line through an older neighborhood. Travel to the city center becomes faster. Within three years, rents near the stops have risen sharply.", label:"Your turn 3: the case"},
+      {ex:"Imagine a city that builds a new tram line through an older neighborhood. Travel to the city center becomes faster. Within three years, rents near the stops have risen sharply.", label:"Your turn 3: the case"},
       {list:[
         "One functionalist point (a manifest or latent function)",
         "One conflict-theory point (who gains and who pays)",
@@ -578,7 +578,7 @@ ICA.addUnit({
     ]},
     {h:"Finding a hidden gap", body:[
       {h:"Your turn 2"},
-      "This invented table counts the 60 senior doctors at one hospital by gender and ethnic group.",
+      "This practice table counts the 60 senior doctors at one hospital by gender and ethnic group.",
       {table:[
         ["Gender","Majority ethnic group","Minority ethnic groups"],
         ["Men","10","20"],
@@ -828,9 +828,9 @@ ICA.addUnit({
       ]},
       "When a hidden third variable drives both, the correlation is **[[spurious-correlation|spurious]]**. A third variable like this is also called a **[[confounder]]**.",
       {fig:'<svg viewBox="0 0 340 302"><defs><marker id="e2u1-l4-tva" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-gold" x="80" y="8" width="180" height="54" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Hot weather</text><text class="s" x="170" y="50" text-anchor="middle">the hidden third variable</text><rect class="d-lup" x="6" y="166" width="120" height="54" rx="10" stroke-width="2"/><text x="66" y="191" text-anchor="middle">Ice cream</text><text x="66" y="208" text-anchor="middle">sales</text><rect class="d-lup" x="214" y="166" width="120" height="54" rx="10" stroke-width="2"/><text x="274" y="191" text-anchor="middle">Sunscreen</text><text x="274" y="208" text-anchor="middle">sales</text><path class="d-ink" d="M130 64 L72 162" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-tva)"/><path class="d-ink" d="M210 64 L268 162" stroke-width="2" fill="none" marker-end="url(#e2u1-l4-tva)"/><text class="s" x="92" y="112" text-anchor="end">causes</text><text class="s" x="248" y="112">causes</text><path class="d-rose" d="M130 193 L210 193" stroke-width="2" fill="none" stroke-dasharray="6 5"/><text class="s" x="170" y="184" text-anchor="middle">correlated</text><text class="s" x="170" y="244" text-anchor="middle">but neither causes the other</text><text class="s" x="170" y="276" text-anchor="middle">Example adapted from the</text><text class="s" x="170" y="293" text-anchor="middle">Australian Bureau of Statistics</text></svg>', alt:"Hot weather at the top, labeled the hidden third variable, has arrows labeled causes pointing down to Ice cream sales and to Sunscreen sales. A dashed line between the two sales boxes is labeled correlated but neither causes the other.", cap:"A spurious correlation. The two sales figures move together because both respond to the weather."},
-      {ex:"Finding: neighborhoods with more cafés have lower crime rates.\n\nAssociation: yes.\nTime order: unclear. Did cafés come first, or did cafés open where crime was already low?\nThird variable: neighborhood wealth may bring both more cafés and less recorded crime.\n\nVerdict: a correlation, not proof of cause.", label:"Example: the three tests"},
+      {ex:"Imagine this finding: neighborhoods with more cafés have lower crime rates.\n\nAssociation: yes.\nTime order: unclear. Did cafés come first, or did cafés open where crime was already low?\nThird variable: neighborhood wealth may bring both more cafés and less recorded crime.\n\nVerdict: a correlation, not proof of cause.", label:"Example: the three tests"},
       {h:"Your turn 1"},
-      "A news story says: “Children who eat dinner with their family most days get better grades.” In your notes, write (a) one explanation where the direction runs the other way, and (b) one possible third variable. Models are at the start of the next part."
+      "Imagine a news story that says: “Children who eat dinner with their family most days get better grades.” In your notes, write (a) one explanation where the direction runs the other way, and (b) one possible third variable. Models are at the start of the next part."
     ]},
     {h:"Writing accurate claims", body:[
       "**Answer to Your turn 1 (models).** (a) Other direction: children who already do well at school may be happier to sit and talk at family meals. (b) Third variable: parents with regular working hours may have time both for family dinners and for helping with homework. Family income could also drive both.",
@@ -842,7 +842,7 @@ ICA.addUnit({
         ["“This proves…”","“This study found a link between…”"]
       ]},
       {h:"Your turn 2"},
-      "Rewrite these two headlines so that they report a correlation accurately. Write them in your notes. Models are at the start of the next part.",
+      "Rewrite these two practice headlines so that they report a correlation accurately. Write them in your notes. Models are at the start of the next part.",
       {ol:[
         "“Coffee makes you live longer”",
         "“Playing sport as a child leads to a higher salary”"
@@ -877,7 +877,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u1-l4-x6", after:1, type:"mcq", q:"A study finds that neighborhoods with more cafés have lower crime rates. Ana concludes that opening cafés reduces crime. What is the most important thing she has overlooked?", options:[
+    {id:"e2u1-l4-x6", after:1, type:"mcq", q:"Suppose a study finds that neighborhoods with more cafés have lower crime rates. Ana concludes that opening cafés reduces crime. What is the most important thing she has overlooked?", options:[
       {t:"A third variable, such as neighborhood wealth, may explain both.", ok:true, why:"Right. Wealthier areas may attract cafés and also have lower recorded crime for many other reasons. The correlation may be spurious."},
       {t:"The sample of neighborhoods was too large.", why:"A larger sample generally makes a correlation more trustworthy, not less. The problem is reading it as cause."},
       {t:"Correlations can never tell researchers anything useful about crime.", why:"Correlations are useful evidence and often the first step. They just don’t prove cause on their own."},
@@ -890,7 +890,7 @@ ICA.addUnit({
       {v:3333, tol:2, why:"You divided the population by the number of thefts (40,000 ÷ 12). Divide thefts by population instead."},
       {v:20, tol:0.5, why:"That’s Town B’s rate. Town A’s rate uses 12 thefts and 40,000 residents."}
     ], hint2:"Divide the number of thefts by the population, then multiply by 100,000."},
-    {id:"e2u1-l4-x3", after:4, type:"spot", q:"Read this news report. Tap each part that contains a **reasoning or research flaw**.", ask:"contains a reasoning or research flaw", parts:[
+    {id:"e2u1-l4-x3", after:4, type:"spot", q:"Read this practice news report. Tap each part that contains a **reasoning or research flaw**.", ask:"contains a reasoning or research flaw", parts:[
       "“A new study shows that ",
       {t:"people who own pets are happier.", flag:false, why:"Reporting that the study found an association is fine in itself. The problems come in how it was gathered and interpreted."},
       " Researchers asked ",
@@ -991,13 +991,13 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u1-l5-x7", after:1, type:"mcq", q:"A website asks visitors, “Do you support the new cycling lanes?” and receives 50,000 votes, 80% saying no. Why is this weak evidence of what the city’s population thinks?", options:[
+    {id:"e2u1-l5-x7", after:1, type:"mcq", q:"Suppose a website asks visitors, “Do you support the new cycling lanes?” and receives 50,000 votes, 80% saying no. Why is this weak evidence of what the city’s population thinks?", options:[
       {t:"Visitors chose themselves. So the sample may have too many people with strong views or special interests.", ok:true, why:"Yes. A self-selected sample isn’t random; however large it is, it may not reflect the population."},
       {t:"50,000 is too small a number to mean anything.", why:"50,000 is a large number. The problem is who answered, not how many."},
       {t:"Online surveys can never be useful.", why:"Online surveys with properly drawn samples can be very useful. The issue is the self-selection."},
       {t:"The question uses jargon nobody understands.", why:"The question is simple and clear. The weakness lies in the sample."}
     ]},
-    {id:"e2u1-l5-x8", after:1, type:"explain", q:"A radio station invites listeners to text in, and 20,000 say they support a new tax. A research team asks 1,000 randomly chosen adults, and only 35% support it. Explain which result you would trust more, and why.", size:"3–4 sentences", model:"I would trust the random sample more. In a random sample, everyone in the population has the same chance of being picked, so the sample tends to keep the population’s mix. The radio poll is self-selected. Only people who listen to that station and feel strongly enough to text take part. So whole groups may be missing, however many replies there are. How people are chosen matters more than how many. I would still check the response rate, because non-response can bias even a random sample.", points:["Chooses the random sample", "Explains that everyone has the same chance of being picked", "Explains why a self-selected sample can miss whole groups", "States that how people are chosen matters more than how many"]},
+    {id:"e2u1-l5-x8", after:1, type:"explain", q:"Suppose a radio station invites listeners to text in, and 20,000 say they support a new tax. A research team asks 1,000 randomly chosen adults, and only 35% support it. Explain which result you would trust more, and why.", size:"3–4 sentences", model:"I would trust the random sample more. In a random sample, everyone in the population has the same chance of being picked, so the sample tends to keep the population’s mix. The radio poll is self-selected. Only people who listen to that station and feel strongly enough to text take part. So whole groups may be missing, however many replies there are. How people are chosen matters more than how many. I would still check the response rate, because non-response can bias even a random sample.", points:["Chooses the random sample", "Explains that everyone has the same chance of being picked", "Explains why a self-selected sample can miss whole groups", "States that how people are chosen matters more than how many"]},
     {id:"e2u1-l5-x3", after:2, type:"number", q:"Aoi, a graduate student, sends a questionnaire to 1,200 randomly chosen households. 300 complete it. What is the **response rate**, as a percentage?", answer:25, tol:0.1, unit:"%", why:"Response rate = completed ÷ invited × 100 = 300 ÷ 1,200 × 100 = 25%. A low response rate is a warning sign. Suppose the 900 who didn’t reply differ from those who did. Then the results may be biased, even though the original sample was random.", wrongs:[
       {v:0.25, tol:0.001, why:"That’s the proportion (300 ÷ 1,200). Multiply by 100 to get a percentage."},
       {v:400, tol:0.5, why:"You divided 1,200 by 300. The response rate is completed questionnaires divided by questionnaires sent."},
@@ -1192,7 +1192,7 @@ ICA.addUnit({
       "New tools bring new risks. Before you paste interview notes into an online AI chatbot or translation tool, remove names and identifying details, and check what the tool does with what you type. Some tools keep it or use it to train their systems.",
       {h:"Your turn 2"},
       "Rewrite this interview quote so that it protects the speaker’s confidentiality. Keep its meaning. A model is at the start of the next part.",
-      {ex:"“I’m Joseph, the head nurse on the night shift at St. Mary’s in Riverton. Since the new manager came in 2024, I haven’t had a single full weekend off.”", label:"Your turn 2: the quote (invented)"}
+      {ex:"“I’m Joseph, the head nurse on the night shift at St. Mary’s in Riverton. Since the new manager came in 2024, I haven’t had a single full weekend off.”", label:"Your turn 2: a practice quote"}
     ]},
     {h:"Deception, debriefing and ethics review", body:[
       "**Answer to Your turn 2 (a model).** “A senior nurse at a city hospital said: ‘Since the new manager came, I haven’t had a single full weekend off.’” The name, the exact job, the hospital, the town and the year are gone. The meaning stays.",
@@ -1205,7 +1205,7 @@ ICA.addUnit({
         "participants get a **[[debriefing]]** afterwards, where the researcher tells them what the study was really about."
       ]},
       {h:"Your turn 3"},
-      "Read this invented plan. In your notes, list three things that must change before it can go ahead. The answers are at the start of the next part.",
+      "Read this practice plan. In your notes, list three things that must change before it can go ahead. The answers are at the start of the next part.",
       {ex:"Lina wants to study stress among 16-year-olds at a local school. She will hand out a survey in class without asking parents or the school. The survey will say it is about “sport”, though it is really about family problems. She will start next week and apply for ethics review afterwards.", label:"Your turn 3: the plan"}
     ]},
     {h:"Honest research and value neutrality", body:[
@@ -1297,7 +1297,7 @@ ICA.addUnit({
      {t:"Symbolic interactionism", why:"Interactionism could explore what housework means to each partner. But Nadia’s question is about gender inequality."},
      {t:"Feminist theory", ok:true, why:"Yes. Feminist theory puts gender at the center and studies how inequality is produced, including who does unpaid care at home."},
      {t:"Positivism", why:"Positivism is an approach to evidence (finding laws through observation), not a lens that focuses on gender."}]},
-   {id:"e2u1-cp09", lesson:"e2u1-l8", level:3, q:"A report finds that, across 300 towns, those with more public parks have lower rates of heart disease. An official says: “Kwame lives in a town with many parks, so his heart is healthy. And building parks will cut heart disease.” What is the best criticism?", options:[
+   {id:"e2u1-cp09", lesson:"e2u1-l8", level:3, q:"Suppose a report finds that, across 300 towns, those with more public parks have lower rates of heart disease. An official says: “Kwame lives in a town with many parks, so his heart is healthy. And building parks will cut heart disease.” What is the best criticism?", options:[
      {t:"Nothing is wrong: a pattern across 300 towns proves both claims", why:"A pattern across many towns shows an association. It doesn’t prove cause, and it never tells you about one person."},
      {t:"The claim about Kwame is fair, but the claim about building parks is not", why:"Group rates describe averages; they never predict what is true of one individual, so the claim about Kwame is not fair either."},
      {t:"The only problem is the sample: 300 towns is too few to show a pattern", why:"300 towns is plenty to show a pattern. The real problems are applying a group rate to one person and treating correlation as cause."},
@@ -1585,7 +1585,7 @@ ICA.addUnit({
      builder:[
       "Feminist theory is a family of approaches. Your textbook places it within the conflict tradition and cites Janet Saltzman Chafetz’s model of the forces that maintain gender inequality. Dorothy E. Smith argued that sociology should start from women’s everyday experience, which male-centered research had overlooked, and developed institutional ethnography. Feminist analysis works at both levels: macro (laws, pay gaps, political representation) and micro (who does unpaid care, who is interrupted).",
       "Crenshaw’s 1989 article, “Demarginalizing the Intersection of Race and Sex: A Black Feminist Critique of Antidiscrimination Doctrine, Feminist Theory and Antiracist Politics”, published in the *University of Chicago Legal Forum*, argued that a “single-axis” approach, treating race and sex separately, erased the experiences of Black women. Patricia Hill Collins, in *Black Feminist Thought* (1990), described intersecting systems of oppression as a “matrix of domination”.",
-      {ex:"An employer’s records show many women in senior roles and many staff from minority ethnic groups. Separately, neither category looks excluded. An intersectional check asks how many senior staff are women from minority ethnic groups, and may find almost none.", label:"Example: why combine categories?"},
+      {ex:"Suppose an employer’s records show many women in senior roles and many staff from minority ethnic groups. Separately, neither category looks excluded. An intersectional check asks how many senior staff are women from minority ethnic groups, and may find almost none.", label:"Example: why combine categories?"},
       "Feminist researchers also made unpaid work visible. Housework, childcare and care for older relatives were long left out of economic and sociological analysis; time-use surveys in many countries now measure them."
      ],
      pro:[
@@ -1759,7 +1759,7 @@ ICA.addUnit({
      ],
      builder:[
       "**Random assignment** is what makes experiments powerful: putting people into groups by chance makes the groups similar on average in every way, including ways the researcher didn’t measure.",
-      {ex:"A charity wants to know whether a reminder text increases attendance at free health checks. It randomly assigns 2,000 people who booked appointments: half get a text the day before, half don’t. If attendance is higher in the text group, the reminder is the most likely cause, because random assignment balanced everything else.", label:"Example: a simple field experiment"},
+      {ex:"Say a charity wants to know whether a reminder text increases attendance at free health checks. It randomly assigns 2,000 people who booked appointments: half get a text the day before, half don’t. If attendance is higher in the text group, the reminder is the most likely cause, because random assignment balanced everything else.", label:"Example: a simple field experiment"},
       "**Correspondence (audit) studies** are a widely used field experiment in sociology. Researchers send employers or landlords pairs of applications that are identical except for one detail, such as a name associated with a particular ethnic group, and compare the responses. Studies of this kind have been run in many countries.",
       "Your textbook describes a 1971 US study in which stickers supporting the Black Panther Party were placed on students’ cars, after which the drivers received many traffic tickets.",
       "The control group matters because many things change over time anyway. Without one, you can’t tell whether an improvement came from the change you made or from something else that happened at the same time, such as a new school year or better weather."
@@ -2207,7 +2207,7 @@ ICA.addUnit({
      {t:"Erving Goffman, in 1959", why:"Goffman developed dramaturgy, not intersectionality."},
      {t:"Auguste Comte, in 1838", why:"Comte popularized the word sociology, not intersectionality."}
    ]},
-   {id:"e2u1-q24", lesson:"e2u1-l7", level:3, q:"A city survey finds that, on average, women feel as safe on night buses as men do, and older riders feel as safe as younger riders. Fatima suspects a problem is still hidden. What analysis would best test her suspicion?", options:[
+   {id:"e2u1-q24", lesson:"e2u1-l7", level:3, q:"Suppose a city survey finds that, on average, women feel as safe on night buses as men do, and older riders feel as safe as younger riders. Fatima suspects a problem is still hidden. What analysis would best test her suspicion?", options:[
      {t:"Compare combined groups, such as older women, with other riders.", ok:true, why:"Comparing combined groups is an intersectional analysis. A gap can hide where categories combine, even when each category looks equal on its own."},
      {t:"Look only at the average for all riders.", why:"An overall average would hide even more than the separate comparisons."},
      {t:"Ask one bus driver whether there is a problem.", why:"One person’s opinion can’t test whether a gap exists in the data."},
@@ -2250,7 +2250,7 @@ ICA.addUnit({
      {t:"A definition used only by surgeons", why:"In research, “operational” means how a concept is put into practice as a measure."},
      {t:"A summary of a study’s results", why:"Results come after measurement. An operational definition is set before."}
    ]},
-   {id:"e2u1-q31", lesson:"e2u1-l8", level:3, q:"A study finds that cities with more public libraries have lower crime rates. Which headline reports this most accurately?", options:[
+   {id:"e2u1-q31", lesson:"e2u1-l8", level:3, q:"Suppose a study finds that cities with more public libraries have lower crime rates. Which headline reports this most accurately?", options:[
      {t:"“Cities with more libraries have lower crime rates, study finds”", ok:true, why:"Right. It reports the correlation without claiming cause. City wealth or public spending could explain both."},
      {t:"“Libraries cut crime”", why:"That claims cause. A correlation alone can’t show that libraries cause lower crime."},
      {t:"“Build libraries to stop crime, study proves”", why:"One correlational study can’t prove cause, and “proves” overstates any single study."},
@@ -2280,7 +2280,7 @@ ICA.addUnit({
      {t:"Choosing only participants who share the researcher’s opinions", why:"That would bias the study."},
      {t:"Changing the hypothesis after seeing the data so it always looks confirmed", why:"That undermines honest testing."}
    ]},
-   {id:"e2u1-q36", lesson:"e2u1-l8", level:3, q:"A study finds that people who volunteer report higher happiness. Kenji concludes, “Volunteering makes people happy.” Which alternative explanation shows a problem of time order?", options:[
+   {id:"e2u1-q36", lesson:"e2u1-l8", level:3, q:"Suppose a study finds that people who volunteer report higher happiness. Kenji concludes, “Volunteering makes people happy.” Which alternative explanation shows a problem of time order?", options:[
      {t:"Happier people may be more likely to start volunteering in the first place.", ok:true, why:"This is reverse causation: without knowing which came first, the direction of cause is unclear."},
      {t:"The study may have measured happiness with a standard scale.", why:"Using a standard scale is good practice, not a time-order problem."},
      {t:"Volunteering and happiness are both variables.", why:"That’s true but doesn’t challenge the causal claim."},
@@ -2384,19 +2384,19 @@ ICA.addUnit({
      {t:"Both rates are the same, because both districts had accidents.", why:"The rates are 30 and 20 per 100,000, so they differ."},
      {t:"A’s rate is 3 per 100,000 and B’s is 2.", why:"Those are the rates per 10,000. Per 100,000 they are ten times bigger: 30 and 20."}
    ]},
-   {id:"e2u1-q53", lesson:"e2u1-l8", level:1, q:"Across many towns, the more hours people spend commuting, the fewer hours they spend on hobbies. What kind of correlation is this?", options:[
+   {id:"e2u1-q53", lesson:"e2u1-l8", level:1, q:"Suppose that across many towns, the more hours people spend commuting, the fewer hours they spend on hobbies. What kind of correlation is this?", options:[
      {t:"Negative: one goes up as the other goes down", ok:true, why:"Right. Commuting hours and hobby hours move in opposite directions."},
      {t:"Positive: both go up together", why:"In a positive correlation both rise together. Here one rises while the other falls."},
      {t:"Spurious: it must be caused by a third variable", why:"A correlation may or may not be spurious. The question asks about its direction, which is negative."},
      {t:"No correlation, because the two never change", why:"They do change, in opposite directions. That is a correlation."}
    ]},
-   {id:"e2u1-q54", lesson:"e2u1-l8", level:3, q:"A report says: “Our online poll of 5,000 readers proves that everyone everywhere prefers working from home.” Which two problems does this claim have?", options:[
+   {id:"e2u1-q54", lesson:"e2u1-l8", level:3, q:"Imagine a report that says: “Our online poll of 5,000 readers proves that everyone everywhere prefers working from home.” Which two problems does this claim have?", options:[
      {t:"A self-selected sample, and overgeneralization", ok:true, why:"Right. Readers who chose to answer may not represent anyone else, and one poll can’t prove anything about “everyone everywhere”."},
      {t:"Too small a sample, and a spurious correlation", why:"5,000 is not small, and the claim isn’t about two variables moving together. The problems are who answered and how far the claim reaches."},
      {t:"Low reliability, and a double-barreled question", why:"Nothing here shows inconsistent measurement or a question that asks two things."},
      {t:"No problems, because 5,000 answers is a lot", why:"How people are chosen matters more than how many, and “everyone everywhere” goes far beyond the data."}
    ]},
-   {id:"e2u1-q55", lesson:"e2u1-l8", level:3, q:"In one country, towns with more hospitals also have more deaths each year. Which explanation is most likely?", options:[
+   {id:"e2u1-q55", lesson:"e2u1-l8", level:3, q:"Suppose that in one country, towns with more hospitals also have more deaths each year. Which explanation is most likely?", options:[
      {t:"Town size: bigger towns have both more hospitals and more deaths.", ok:true, why:"Right. Population size is a third variable that drives both counts. Comparing death rates, not counts, would remove most of this effect."},
      {t:"Hospitals cause the deaths, so towns with more of them are less safe.", why:"That reads a correlation as cause and ignores the obvious third variable: how many people live there."},
      {t:"Deaths cause hospitals to be built.", why:"That reverses the direction, but it still ignores the third variable: town size."},

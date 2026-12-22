@@ -73,7 +73,7 @@ ICA.addUnit({
         "**The ask again, with a deadline**, if the email is longer than a few lines.",
         "**A close and your name**, plus a [[signature|signature]]: a short block with how to reach you, which the app can add for you."
       ]},
-      {ex:"Subject: Garden schedule for November: can you take Nov 14?\n\nHi Sione,\n\nCould you take the watering shift on Saturday, November 14, 9:00–11:00? Fatima is away that weekend.\n\nThe gate key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday, November 11.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 555-0123", label:"Example: one ask, easy to answer"},
+      {ex:"Subject: Garden schedule for November: can you take Nov 14?\n\nHi Sione,\n\nCould you take the watering shift on Saturday, November 14, 9:00–11:00? Fatima is away that weekend.\n\nThe gate key is in the usual box and the hose is fixed. If you can’t, just reply “no” and I’ll ask someone else.\n\nPlease let me know by Wednesday, November 11.\n\nThanks,\nAna\nOakfield Community Garden · schedule coordinator · 555-0123", label:"Sample email: one ask, easy to answer"},
       "Notice what makes it easy. The ask is in the subject and the first line. The context is two sentences. Saying no is easy, and there is a deadline.",
       "Keep your signature short: name, role or group, and one or two ways to reach you. Leave out big images and details you wouldn’t want forwarded to strangers, such as a home address.",
       {h:"Your turn 2"},
@@ -251,7 +251,7 @@ ICA.addUnit({
       "**Delete:** Kenji’s note about Tomás’s back operation. It is private health information, and Hana doesn’t need it to book a hall.",
       "**Keep:** the date, the time, the booking code and the deadline.",
       "**Add at the top**, something like: “Hana, could you book the hall for Saturday, December 12, 10:00–14:00? The code is below. It must be booked by Wednesday, December 9.”",
-      "Many people find it easier to write a fresh email with the three facts than to clean up a long thread. That is fine too."
+      "You may find it easier to write a fresh email with the three facts than to clean up a long thread. That is fine too."
     ]},
     {h:"Attachments or links?", body:[
       "An [[attachment]] is a file sent inside the email. Each recipient gets their **own copy**. A [[share-link]] points everyone to **one copy** stored in cloud storage. The owner decides who can open it, and whether they can view, comment or edit. Unit 2 explains those settings: {{sharing-permissions}}.",
@@ -502,7 +502,7 @@ ICA.addUnit({
       "Open your Spam or Junk folder. In the Gmail app: **☰ → Spam**. In the Outlook app: open the folder list and tap **Junk Email**. In iPhone Mail: **Mailboxes → Junk**. Look at the newest 20 messages. Write down how many are real mail you wanted. If you find one, mark it **Not spam** (or **Not junk**)."
     ]},
     {h:"Answer to Your turn 2", body:[
-      "Most people find zero or one real email. Either answer is fine. If you found one, it is now back in your inbox, and the filter is less likely to catch that sender again.",
+      "You may find no real email, or one. Either answer is fine. If you found one, it is now back in your inbox, and the filter is less likely to catch that sender again.",
       "If you found several, the sender may be new to you, or their emails look like bulk mail. Adding the sender to your contacts often helps."
     ]},
     {h:"Out-of-office replies", body:[
@@ -918,7 +918,7 @@ ICA.addUnit({
       ]},
       "Then send short notes: a few lines with the decisions and actions. Send them by email, or keep them in a shared document everyone can find (Lesson 10 helps you choose).",
       {h:"Your turn 2"},
-      "Here is what happened in the cleanup meeting. Write the notes: the decisions, then the actions, each with a person, a task and a date.",
+      "Imagine this happened in the cleanup meeting. Write the notes: the decisions, then the actions, each with a person, a task and a date.",
       {ex:"They chose Saturday, January 16, 10:00–12:00. Ana said she would ask the city office for 40 bags by January 9. Sione offered to bring gloves. They agreed to use both a flyer and the group chat. Fatima will make the flyer by January 6, and Kenji will post it in the chat.", label:"What happened"}
     ]},
     {h:"Answer to Your turn 2", body:[
@@ -1208,7 +1208,7 @@ ICA.addUnit({
         ["Shared drives (Google) and team sites (Microsoft Teams, SharePoint)","Files belong to the organization or team, not one person, so they stay when someone leaves."]
       ]},
       "That last row is the safest home for group files. A [[shared-drive]] is storage that belongs to a team or organization, not one person.",
-      {ex:"A neighborhood group keeps its member list, accounts and grant forms in the treasurer’s personal Google Drive. The treasurer moves away. Months later, she closes the account. The files, and every link to them, disappear.\n\nBetter: before handing over, the treasurer transfers ownership of each file to the new treasurer, who accepts. Or the group keeps its files in an account or shared drive that belongs to the group, with at least two people able to manage it.", label:"Example: when the owner leaves"},
+      {ex:"Imagine a neighborhood group that keeps its member list, accounts and grant forms in the treasurer’s personal Google Drive. The treasurer moves away. Months later, she closes the account. The files, and every link to them, disappear.\n\nBetter: before handing over, the treasurer transfers ownership of each file to the new treasurer, who accepts. Or the group keeps its files in an account or shared drive that belongs to the group, with at least two people able to manage it.", label:"Example: when the owner leaves"},
       "So for anything a group depends on, ask early: **whose account is this in, and what happens if they leave?** Work files belong in your organization’s shared spaces, not a personal account.",
       {h:"Your turn 3"},
       "List two or three files your household, team or group depends on. For each one, find the owner. In the Google Drive app, tap **⋮** next to the file → **Details** (on some versions **Details & activity**) and look for **Owner**. In OneDrive, a file is always stored in its owner’s account. If the file is in your own **Files** list, you own it. If someone shared it with you, tap **Shared** at the bottom of the OneDrive app. Each file there shows who shared it, and that is usually the owner. Names vary by version. If you can’t see a name, tap **⋯ → Details** or **Manage access** and look for the owner. Write a line for each: file, owner, what happens if they leave, and one safer step."
@@ -1352,7 +1352,7 @@ ICA.addUnit({
       ]},
       "Decisions made in chat get buried under newer messages, and free plans may hide old ones. When a chat reaches a decision, write it where it lasts (a shared plan or a decisions list), then post a link back in the chat.",
       {h:"Your turn 3"},
-      "After 40 messages in the #choir channel, the group agreed: rehearsals move from Tuesday to Wednesday, 19:00–21:00, starting January 13, 2027, because the hall is booked on Tuesdays. Write two things in your notes: (1) the line for the choir’s shared decisions list, (2) the short chat message that points people to it."
+      "Imagine that, after 40 messages in the #choir channel, your group agreed: rehearsals move from Tuesday to Wednesday, 19:00–21:00, starting January 13, 2027, because the hall is booked on Tuesdays. Write two things in your notes: (1) the line for the choir’s shared decisions list, (2) the short chat message that points people to it."
     ]},
     {h:"Answer to Your turn 3", body:[
       {ex:"(1) Decisions list\n2026-12-16 · Rehearsals move to Wednesdays, 19:00–21:00, from January 13, 2027. Reason: the hall is booked on Tuesdays. Agreed in #choir.\n\n(2) Chat message\nDecision recorded: rehearsals move to Wednesdays from January 13. Details in the decisions list: [link]", label:"A model answer", mono:true},

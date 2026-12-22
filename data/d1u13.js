@@ -48,7 +48,7 @@ ICA.addUnit({
       "Before you learn anything new, plan one short animation. In lesson 10 you will do the same task again, and the Design Lab will show the two versions side by side. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u13-l1-s0", start:"social-square", textLabel:"Your brief", t:"Starting task: an animated announcement",
        prompt:"Plan a short animated announcement for phone stories as three frames. Save each frame as a version, and mark the last frame ★ best. Work quickly and don’t polish.",
-       text:"**Starting task: an animated announcement, planned as frames.**\n\nNgozi Eze runs a free Repair Café in the library hall. Volunteers fix lamps, bikes, clothes and toys. After a break, the café is starting again, and Ngozi wants a short animated announcement for phone stories (tall, 9:16).\n\nThe lab opens the café’s square post. Under **Page and grid**, set **Format** to **Story (1080 × 1920 px)**. The blocks stretch to fit; move and resize them as you like. Tap **Safe zones**: the shaded bands at the top and bottom are where phone apps put their own buttons and names, so keep words out of them.\n\n**It must say:** Repair Café · Sunday, June 7 · 1 to 4 p.m. · Library hall · Free.\n\nTo leave a block out of a frame, select it and tap **Hide**, beside **🗑 Delete**. It stays under **Layers**: tap its name there to select it again, and tap **Hide** again to bring it back.\n\n**Your task:** plan the animation as three moments.\n1. Make the first moment. Tap **☆ Save**, and type **Frame 1** in the version’s name box.\n2. Change the page into the next moment. Save it as **Frame 2**.\n3. Make the last moment, the one that stays on screen. It must show the whole message. Save it as **Frame 3**, and tap **☆ Mark best** on it.\n\nIn a note on paper, write what moves between the frames. Work quickly; you will plan this announcement again in lesson 10.",
+       text:"**Starting task: an animated announcement, planned as frames.**\n\nOur practice client is Ngozi Eze, who runs a free Repair Café in the library hall. Volunteers fix lamps, bikes, clothes and toys. After a break, the café is starting again, and Ngozi wants a short animated announcement for phone stories (tall, 9:16).\n\nThe lab opens the café’s square post. Under **Page and grid**, set **Format** to **Story (1080 × 1920 px)**. The blocks stretch to fit; move and resize them as you like. Tap **Safe zones**: the shaded bands at the top and bottom are where phone apps put their own buttons and names, so keep words out of them.\n\n**It must say:** Repair Café · Sunday, June 7 · 1 to 4 p.m. · Library hall · Free.\n\nTo leave a block out of a frame, select it and tap **Hide**, beside **🗑 Delete**. It stays under **Layers**: tap its name there to select it again, and tap **Hide** again to bring it back.\n\n**Your task:** plan the animation as three moments.\n1. Make the first moment. Tap **☆ Save**, and type **Frame 1** in the version’s name box.\n2. Change the page into the next moment. Save it as **Frame 2**.\n3. Make the last moment, the one that stays on screen. It must show the whole message. Save it as **Frame 3**, and tap **☆ Mark best** on it.\n\nIn a note on paper, write what moves between the frames. Work quickly; you will plan this announcement again in lesson 10.",
        rubric:["Each frame has one main message, and the three frames tell a short story in order","The last frame shows the whole message: what, when, where and that it is free","With Safe zones on, no key words are in the shaded bands","All text shows ✓ for contrast in the lab","Nothing in my plan flashes, and each movement has a job","I saved three frames and marked the last one ★ best"]},
       "Keep your first version, even if you don’t like it. It shows where you started."
     ]},
@@ -105,10 +105,10 @@ ICA.addUnit({
         "Keep going for 8 to 12 pages: up to a high point, then down again.",
         "Hold the stack with one hand and flip the corners with your thumb, from the back to the front. Then film it with your phone if you like."
       ]},
-      "Notice what happens if the drawings are far apart, or very close together. Common findings are at the start of the next part."
+      "Notice what happens if the drawings are far apart, or very close together. Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners often find in Your turn 2.**",
+      "**What you might find in Your turn 2.**",
       {list:[
         "Where the drawings are far apart, the ball seems to jump or move fast. Where they are close together, it moves slowly.",
         "A ball that moves the same distance on every page looks mechanical. Real balls slow down near the top. Lesson 2 calls this **easing**.",
@@ -131,7 +131,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u13-l1-s3", start:"app-screen", textLabel:"Your brief", t:"Your turn 3: three keyframes for a button",
        prompt:"Plan the feedback for a Reserve button as three keyframes: ready, pressed and booked. Save each one as a named version, then compare the first and the last.",
-       text:"**Three keyframes for a button.**\n\nThe lab opens a booking screen for Lantern Noodle Bar. When someone taps **Reserve**, the button should react, then show that the table is booked.\n\n1. **Key 1, Ready.** Select the gray Reserve pill and set its **Fill** to #1F5F5B. Tap the pill again to select its word, and make the word white (#FFFFFF). Tap **☆ Save** and name the version **Key 1 Ready**.\n2. **Key 2, Pressed.** Select the pill again. Set its **Fill** to a darker #174845, its **Width** to 330 and then its **X** to 30, so it looks pressed in a little. (Type them in this order: the word on the pill then stays centered.) Save as **Key 2 Pressed**.\n3. **Key 3, Booked.** Set the pill’s **Fill** to #2E7D4F and its **Width** and **X** back to 350 and 20. Tap the word on the pill (if the pill is still selected, one more tap selects the word), and change it to **Booked for 7:30 p.m.** Save as **Key 3 Booked**.\n4. Under **Saved versions**, use **Compare with…** to compare Key 1 with Key 3.\n\nOn paper, write one line under each key: what moves, and why.",
+       text:"**Three keyframes for a button.**\n\nThe lab opens a booking screen for another practice client, Lantern Noodle Bar. When someone taps **Reserve**, the button should react, then show that the table is booked.\n\n1. **Key 1, Ready.** Select the gray Reserve pill and set its **Fill** to #1F5F5B. Tap the pill again to select its word, and make the word white (#FFFFFF). Tap **☆ Save** and name the version **Key 1 Ready**.\n2. **Key 2, Pressed.** Select the pill again. Set its **Fill** to a darker #174845, its **Width** to 330 and then its **X** to 30, so it looks pressed in a little. (Type them in this order: the word on the pill then stays centered.) Save as **Key 2 Pressed**.\n3. **Key 3, Booked.** Set the pill’s **Fill** to #2E7D4F and its **Width** and **X** back to 350 and 20. Tap the word on the pill (if the pill is still selected, one more tap selects the word), and change it to **Booked for 7:30 p.m.** Save as **Key 3 Booked**.\n4. Under **Saved versions**, use **Compare with…** to compare Key 1 with Key 3.\n\nOn paper, write one line under each key: what moves, and why.",
        rubric:["I saved three versions named Key 1 Ready, Key 2 Pressed and Key 3 Booked","The pressed key changes only a little (shade and size), not a big jump","The last key says what happened in words, not only with a color","The words on the button show ✓ for contrast in every key","I wrote what moves and why under each key"]},
       "A model is at the start of the next part."
     ]},
@@ -267,7 +267,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u13-l2-s3", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a photo that eases in",
        prompt:"Plan the restaurant photo sliding in from the right with ease-out, as four keyframes with exact X positions. Save each keyframe as a named version.",
-       text:"**A photo that eases in.**\n\nWhen the Lantern Noodle Bar screen opens, the photo slides in from the right edge and settles in its place. The move takes about 300 ms. You will plan it as four frames, the same time apart, with **ease-out**.\n\nSelect the photo. Its **X** is 20 now, which is where it must end.\n\n1. Set **X** to **390**, so the photo starts just past the right edge. It leaves the page, so you can’t tap it there any more: to select it again, tap **Picture: mosaic** under **Layers**. Save as **Key 1 · 0 ms**.\n2. Set **X** to **130**. Save as **Key 2 · 100 ms**.\n3. Set **X** to **34**. Save as **Key 3 · 200 ms**.\n4. Set **X** to **20**. Save as **Key 4 · 300 ms**.\n\nThen, on paper, work out the **linear** positions for the same four frames (start 390, end 20, equal gaps). Compare the two sets of gaps.",
+       text:"**A photo that eases in.**\n\nImagine this motion for the Lantern Noodle Bar app. When the booking screen opens, the photo slides in from the right edge and settles in its place. The move takes about 300 ms. You will plan it as four frames, the same time apart, with **ease-out**.\n\nSelect the photo. Its **X** is 20 now, which is where it must end.\n\n1. Set **X** to **390**, so the photo starts just past the right edge. It leaves the page, so you can’t tap it there any more: to select it again, tap **Picture: mosaic** under **Layers**. Save as **Key 1 · 0 ms**.\n2. Set **X** to **130**. Save as **Key 2 · 100 ms**.\n3. Set **X** to **34**. Save as **Key 3 · 200 ms**.\n4. Set **X** to **20**. Save as **Key 4 · 300 ms**.\n\nThen, on paper, work out the **linear** positions for the same four frames (start 390, end 20, equal gaps). Compare the two sets of gaps.",
        rubric:["I saved four versions with X at 390, 130, 34 and 20","The gaps get smaller from one key to the next (ease-out)","Only the photo moves; everything else stays still","I worked out the linear positions on paper","I can say why ease-out suits something entering the screen"]},
       "The answer is at the start of the next part."
     ]},
@@ -386,10 +386,10 @@ ICA.addUnit({
         "Tap **▶** to play it. Then tap the back button and choose **Save Animation Video** if you want to keep a video. In the free version, the saved video carries a small ibisPaint watermark, and custom canvas sizes and sound need Premium; the set animation sizes are enough here."
       ]},
       {tip:"No ibisPaint X? Make it as a paper flipbook, or use a free computer app with a timeline and onion skin, such as Krita or Pencil2D (both need a computer). On Windows and Mac, ibisPaint X’s free mode is limited to one hour a day, so Krita is better for long sessions."},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "A ball with even spacing floats like a balloon. With wide gaps near the ground and small gaps near the top, it suddenly looks heavy and real. That is slow in and slow out.",
         "A small squash on impact makes the bounce feel soft and lively. Too much squash looks like jelly: that is exaggeration going too far.",
@@ -401,7 +401,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u13-l10-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a list that arrives in order",
        prompt:"Plan a short stagger for the booking screen: the name, the details and the booking lines fade in one after another, as three keyframes. Save each keyframe as a named version.",
-       text:"**A list that arrives in order.**\n\nWhen the Lantern Noodle Bar screen opens, three text blocks should fade in one after another: the name, then the details line, then the booking lines (Date, Time, People). Each fade takes 200 ms, and each one starts 100 ms after the one before. This is follow through and overlapping action, used as a short stagger. The photo, the top bar and the button stay still.\n\n**Set up.** Select the details line (“Open today until 10 p.m. …”). Its gray #777777 shows **4.48 (just under 4.5)**. Set its color to #595959 so it shows ✓.\n\n1. **Key 1 · 0 ms.** Select the name and drag its **Opacity** to 0%. Do the same for the details line and the booking lines. They disappear from the page; to select one again, tap its name under **Layers**. Tap **☆ Save** and name it **Key 1 · 0 ms**.\n2. **Key 2 · 200 ms.** The name has finished its fade: set its **Opacity** to 100%. The details started 100 ms ago, so they are halfway: set their **Opacity** to 50%. The booking lines are just starting: leave them at 0%. Save as **Key 2 · 200 ms**.\n3. **Key 3 · 400 ms.** Set the details and the booking lines to 100%. Check that every text block shows ✓ for contrast. Save as **Key 3 · 400 ms** and tap **☆ Mark best**.\n4. Under **Saved versions**, use **Compare with…** to compare Key 1 with Key 3.\n\nOn paper, draw a timeline from 0 to 400 ms with one bar for each block, from the moment it starts to fade in to the moment it is solid.",
+       text:"**A list that arrives in order.**\n\nThis is our practice screen for Lantern Noodle Bar again. When it opens, three text blocks should fade in one after another: the name, then the details line, then the booking lines (Date, Time, People). Each fade takes 200 ms, and each one starts 100 ms after the one before. This is follow through and overlapping action, used as a short stagger. The photo, the top bar and the button stay still.\n\n**Set up.** Select the details line (“Open today until 10 p.m. …”). Its gray #777777 shows **4.48 (just under 4.5)**. Set its color to #595959 so it shows ✓.\n\n1. **Key 1 · 0 ms.** Select the name and drag its **Opacity** to 0%. Do the same for the details line and the booking lines. They disappear from the page; to select one again, tap its name under **Layers**. Tap **☆ Save** and name it **Key 1 · 0 ms**.\n2. **Key 2 · 200 ms.** The name has finished its fade: set its **Opacity** to 100%. The details started 100 ms ago, so they are halfway: set their **Opacity** to 50%. The booking lines are just starting: leave them at 0%. Save as **Key 2 · 200 ms**.\n3. **Key 3 · 400 ms.** Set the details and the booking lines to 100%. Check that every text block shows ✓ for contrast. Save as **Key 3 · 400 ms** and tap **☆ Mark best**.\n4. Under **Saved versions**, use **Compare with…** to compare Key 1 with Key 3.\n\nOn paper, draw a timeline from 0 to 400 ms with one bar for each block, from the moment it starts to fade in to the moment it is solid.",
        rubric:["I saved three versions: Key 1 · 0 ms, Key 2 · 200 ms and Key 3 · 400 ms","In Key 2, the name is solid, the details are half faded in, and the booking lines are not there yet","Only the three text blocks change; the photo, the top bar and the button stay still","In Key 3, every text block shows ✓ for contrast","My timeline shows three bars of the same length, each starting 100 ms after the one before"]},
       "A model is at the start of the next part."
     ]},
@@ -418,10 +418,10 @@ ICA.addUnit({
         "Find one moment where two or more things move at once. Is it still clear what to look at (staging)?",
         "Write which principle you would like to use in your own work, and where."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What learners often find in Your turn 3.**",
+      "**What you might find in Your turn 3.**",
       {list:[
         "Cartoons use almost all twelve: squash on every landing, anticipation before every jump, and arcs for arms and heads.",
         "App screens use far fewer: mostly timing, easing, staging and a short stagger. A bounce, if any, is small and rare.",
@@ -560,7 +560,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u13-l3-s2", start:"social-square", textLabel:"Your brief", t:"Your turn 2: a three-beat reveal",
        prompt:"Plan a three-beat reveal for a phone story: the headline first, then the promise, then the details. Save each beat as a named version, and write a hold time for each.",
-       text:"**A three-beat reveal.**\n\nNgozi wants the Repair Café story to build line by line.\n\n**Set up.** Under **Page and grid**, set **Format** to **Story (1080 × 1920 px)**. Set **Background** to #1D3B3A. Make the headline and the second line #FBF7F0, and the date line #F2B84B. Change the headline to **Repair Café is back** with **✎ Edit text**, and set its **Size** to 96 so it fits on one line. Select the date line and set its **Size** to 48 and its **Y** to 1440, so it stays above the bottom band (tap **Safe zones** to check). Check that every text block shows ✓ for contrast.\n\n**Beat 1.** Select the second line and drag its **Opacity** to 0%. Do the same for the date line. They are now at the start of their fade-in, so they disappear from the page. To select one again, tap its name under **Layers**. Tap **☆ Save** and name it **Beat 1**.\n\n**Beat 2.** Set the second line’s **Opacity** back to 100%. Save as **Beat 2**.\n\n**Beat 3.** Set the date line’s **Opacity** to 100%. This is the hold frame. Save as **Beat 3** and tap **☆ Mark best**.\n\nOn paper, write a hold time for each beat: count every word on screen in that beat, divide by 3 and add 1 second.",
+       text:"**A three-beat reveal.**\n\nImagine that Ngozi wants the Repair Café story to build line by line.\n\n**Set up.** Under **Page and grid**, set **Format** to **Story (1080 × 1920 px)**. Set **Background** to #1D3B3A. Make the headline and the second line #FBF7F0, and the date line #F2B84B. Change the headline to **Repair Café is back** with **✎ Edit text**, and set its **Size** to 96 so it fits on one line. Select the date line and set its **Size** to 48 and its **Y** to 1440, so it stays above the bottom band (tap **Safe zones** to check). Check that every text block shows ✓ for contrast.\n\n**Beat 1.** Select the second line and drag its **Opacity** to 0%. Do the same for the date line. They are now at the start of their fade-in, so they disappear from the page. To select one again, tap its name under **Layers**. Tap **☆ Save** and name it **Beat 1**.\n\n**Beat 2.** Set the second line’s **Opacity** back to 100%. Save as **Beat 2**.\n\n**Beat 3.** Set the date line’s **Opacity** to 100%. This is the hold frame. Save as **Beat 3** and tap **☆ Mark best**.\n\nOn paper, write a hold time for each beat: count every word on screen in that beat, divide by 3 and add 1 second.",
        rubric:["I saved three versions named Beat 1, Beat 2 and Beat 3","Each beat adds one idea, in the order headline, promise, details","Beat 3 shows the whole message and is marked ★ best","Every text block shows ✓ for contrast in Beat 3","I wrote a hold time for each beat, and Beat 3’s is the longest"]},
       "A model is at the start of the next part."
     ]},
@@ -577,10 +577,10 @@ ICA.addUnit({
         "Which move does it use most: fade, slide, reveal, scale or swap? Does the move fit the mood?",
         "Write one change that would make it easier to read."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What learners often find in Your turn 3.**",
+      "**What you might find in Your turn 3.**",
       {list:[
         "Lyric videos often hold each line well, because the music sets the pace. Ads often move faster than people can read, especially the small print at the end.",
         "Good examples use one or two kinds of move throughout. Weaker ones use a new effect on every line, which draws the eye to the effect instead of the words.",
@@ -697,7 +697,7 @@ ICA.addUnit({
     ]},
     {h:"Rewrite a crowded slide", body:[
       {h:"Your turn 1"},
-      "Here is a slide from Farid’s talk to his neighbors about a shared tool library.",
+      "Imagine this slide in Farid’s talk to his neighbors about a shared tool library.",
       {ex:"Title: Tool library update\n• We now have 85 tools\n• Most borrowed: ladders, drills and a pressure washer\n• Borrowing is free for members\n• Members have saved money by borrowing instead of buying\n• We need two more volunteers on Saturdays\n• Opening hours: Saturdays 10–1", label:"Farid’s slide"},
       {ol:[
         "Decide the one point of this slide for his neighbors. Write it as a headline sentence of 12 words or fewer.",
@@ -728,7 +728,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u13-l4-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: a claim slide with one big number",
        prompt:"Design one slide for Ngozi’s talk to the library board: a claim headline, one big number as evidence, and a short label. Check contrast, run the squint test and save.",
-       text:"**A claim slide with one big number.**\n\nNgozi will ask the library board to keep the hall free for the Repair Café. Her strongest fact: volunteers repaired 312 items this year.\n\n**Set up.** Under **Page and grid**, set **Format** to **Slide or thumbnail 16:9 (1920 × 1080)**, the usual shape for slides. Make sure **Grid** is on, and set **Margin** to about 100.\n\n1. Add a heading with **＋ Heading**: **We kept 312 things out of the trash this year**. Place it at the top margin, across most of the width.\n2. Add the number **312** with **＋ Heading**, very large (about 380 px). This is the focal point. A new heading starts very wide, so set its **Width** to about 700; otherwise it covers the label and the lab draws a red dashed outline.\n3. Add a short label with **＋ Text** beside or under the number: **lamps, bikes, toys and clothes repaired by volunteers**.\n4. Optional: add a symbol with **＋ Symbol**, such as **Wrench**, small and quiet. A new symbol may start in a pale color, so set its color to match the text, such as #1D3B3A.\n5. Use dark text on a light background, or the reverse. Every text block must show ✓ for contrast.\n6. Tap **Squint test**. The number should stand out first, then the headline.\n7. Tap **☆ Save** and name it **Big number**.",
+       text:"**A claim slide with one big number.**\n\nSuppose Ngozi is going to ask the library board to keep the hall free for the Repair Café. Her strongest fact: volunteers repaired 312 items this year.\n\n**Set up.** Under **Page and grid**, set **Format** to **Slide or thumbnail 16:9 (1920 × 1080)**, the usual shape for slides. Make sure **Grid** is on, and set **Margin** to about 100.\n\n1. Add a heading with **＋ Heading**: **We kept 312 things out of the trash this year**. Place it at the top margin, across most of the width.\n2. Add the number **312** with **＋ Heading**, very large (about 380 px). This is the focal point. A new heading starts very wide, so set its **Width** to about 700; otherwise it covers the label and the lab draws a red dashed outline.\n3. Add a short label with **＋ Text** beside or under the number: **lamps, bikes, toys and clothes repaired by volunteers**.\n4. Optional: add a symbol with **＋ Symbol**, such as **Wrench**, small and quiet. A new symbol may start in a pale color, so set its color to match the text, such as #1D3B3A.\n5. Use dark text on a light background, or the reverse. Every text block must show ✓ for contrast.\n6. Tap **Squint test**. The number should stand out first, then the headline.\n7. Tap **☆ Save** and name it **Big number**.",
        rubric:["The headline is a sentence that makes a claim, not a topic","One big number is the clear focal point in the squint test","The label says in a few words what the number means","Text lines up on the grid, with the same margins on all sides","Every text block shows ✓ for contrast","I saved the slide as Big number"]},
       "A model is at the start of the next part."
     ]},
@@ -756,10 +756,10 @@ ICA.addUnit({
         "Write a claim headline on slides 2 to 4. Sketch the evidence as rough boxes.",
         "Photograph your page."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What learners often find in Your turn 3.**",
+      "**What you might find in Your turn 3.**",
       {list:[
         "Claim headlines are harder to write than topic titles. That is useful: if you can’t write the claim, you may not know the slide’s point yet.",
         "Drawing the same margins five times shows quickly which slides are overcrowded.",
@@ -873,7 +873,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u13-l5-s1", start:"social-square", textLabel:"Your brief", t:"Your turn 1: check a square post",
        prompt:"Check the Repair Café square post: turn on Safe zones, fix anything in the shaded border, fix the contrast of the date line, and save.",
-       text:"**Check a square post.**\n\nThe lab opens Ngozi’s square post for the Repair Café.\n\n1. Tap **Safe zones**. A thin shaded border appears. No words should be inside it.\n2. Select the date line. Read the contrast line under **Color**. The orange on cream shows **⚠ 2.79 : 1**: it fails even for large text.\n3. Change the date line’s color to a darker orange, such as #B5532A. It should now show ✓.\n4. Add **Free** to the date line with **✎ Edit text**: **Sunday, June 7 · 1 to 4 p.m. · Library hall · Free**. If it no longer fits on one line, let it wrap, and tap **↧ Make room below** if anything overlaps.\n5. Tap **Squint test**. The name should stand out first.\n6. Tap **☆ Save** and name the version **Square**.",
+       text:"**Check a square post.**\n\nThe lab opens a practice post, a square one for Ngozi’s Repair Café.\n\n1. Tap **Safe zones**. A thin shaded border appears. No words should be inside it.\n2. Select the date line. Read the contrast line under **Color**. The orange on cream shows **⚠ 2.79 : 1**: it fails even for large text.\n3. Change the date line’s color to a darker orange, such as #B5532A. It should now show ✓.\n4. Add **Free** to the date line with **✎ Edit text**: **Sunday, June 7 · 1 to 4 p.m. · Library hall · Free**. If it no longer fits on one line, let it wrap, and tap **↧ Make room below** if anything overlaps.\n5. Tap **Squint test**. The name should stand out first.\n6. Tap **☆ Save** and name the version **Square**.",
        rubric:["With Safe zones on, no words are in the shaded border","The date line shows ✓ for contrast","The post says it is free","The name stands out first in the squint test","I saved the version as Square"]},
       "A model is at the start of the next part."
     ]},
@@ -1026,10 +1026,10 @@ ICA.addUnit({
         "For each of the four, say why: subject size, number of words, contrast, background.",
         "Which one would you click, and did the thumbnail or the title decide it?"
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "The fastest are usually one big face or object with a plain background and zero to three large words.",
         "The hardest have many small objects, long text, or text in a thin font over a busy photo.",
@@ -1055,7 +1055,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u13-l6-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: a thumbnail that reads small",
        prompt:"Design a 16:9 thumbnail for a Repair Café video about fixing a wobbly chair. Keep the bottom-right corner clear. Pass the shrink test, then save.",
-       text:"**A thumbnail that reads small.**\n\nThe Repair Café filmed a three-minute video: Oluwaseun shows how to fix a wobbly chair with glue and clamps. The video will appear in lists on phones.\n\n**Set up.** Under **Page and grid**, set **Format** to **Slide or thumbnail 16:9 (1920 × 1080)**. Keep the bottom-right corner clear, where many sites show the video’s length.\n\n1. Take a photo of any chair, or of a hand holding a tool, with your phone now. Tap **📷 Your photo** and choose it. (The pattern pictures under **＋ Image** show no subject, so they can’t pass this task.) Set the photo’s **X** to 960, **Y** to 0, **Width** to 960 and **Height** to 1080, so it fills the right half. Then use **Fill the frame** and **Zoom photo** to crop in close.\n2. Set **Background** to a dark color, such as #1D3B3A.\n3. Add **Fix a wobbly chair** with **＋ Heading**, very large (about 240 px), in a light color. Four words or fewer. Set its **X** to 72, **Y** to 100 and **Width** to 860, so the words stay left of the photo. They take three lines.\n4. Check the words’ contrast: ✓.\n5. Shrink test: tap **Zoom −** until it stops. On a phone, the page is then about 150 px wide, close to the 160 px of a phone list. Can you still read the words and see the subject?\n6. Tap **☆ Save** and name it **Thumbnail**.",
+       text:"**A thumbnail that reads small.**\n\nImagine that the Repair Café has filmed a three-minute video: Oluwaseun shows how to fix a wobbly chair with glue and clamps. The video will appear in lists on phones.\n\n**Set up.** Under **Page and grid**, set **Format** to **Slide or thumbnail 16:9 (1920 × 1080)**. Keep the bottom-right corner clear, where many sites show the video’s length.\n\n1. Take a photo of any chair, or of a hand holding a tool, with your phone now. Tap **📷 Your photo** and choose it. (The pattern pictures under **＋ Image** show no subject, so they can’t pass this task.) Set the photo’s **X** to 960, **Y** to 0, **Width** to 960 and **Height** to 1080, so it fills the right half. Then use **Fill the frame** and **Zoom photo** to crop in close.\n2. Set **Background** to a dark color, such as #1D3B3A.\n3. Add **Fix a wobbly chair** with **＋ Heading**, very large (about 240 px), in a light color. Four words or fewer. Set its **X** to 72, **Y** to 100 and **Width** to 860, so the words stay left of the photo. They take three lines.\n4. Check the words’ contrast: ✓.\n5. Shrink test: tap **Zoom −** until it stops. On a phone, the page is then about 150 px wide, close to the 160 px of a phone list. Can you still read the words and see the subject?\n6. Tap **☆ Save** and name it **Thumbnail**.",
        rubric:["One subject fills much of the frame","Four words or fewer, very large, showing ✓ for contrast","The bottom-right corner has no words or faces","I can read the words and see the subject in the shrink test","The thumbnail shows what the video really contains","I saved it as Thumbnail"]},
       "A model is at the start of the next part."
     ]},
@@ -1081,10 +1081,10 @@ ICA.addUnit({
         "Sketch each one with its own picture and up to four words.",
         "Hold the page at arm’s length. Can you tell the three apart, and see that they belong together?"
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What learners often find in Your turn 3.**",
+      "**What you might find in Your turn 3.**",
       {list:[
         "A shared color panel or a fixed word position does most of the work. Too many shared parts make the three look identical.",
         "The pictures need different shapes or colors, or the three blur together at arm’s length.",
@@ -1206,10 +1206,10 @@ ICA.addUnit({
         "Film one medium shot, one close-up and one detail shot, 3 to 5 seconds each. Hold still for a second at the start and end of each.",
         "Play them back. Check: is the subject on a grid line or crossing point? Is there headroom? Is the light on the face or object? Can you hear the speaker clearly?"
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners often find in Your turn 2.**",
+      "**What you might find in Your turn 2.**",
       {list:[
         "The first try is often shaky. Resting the phone on something makes the biggest difference.",
         "Close-ups and details look better than expected; wide shots on a phone often show too much clutter.",
@@ -1245,7 +1245,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u13-l7-s3", start:"social-square", textLabel:"Your brief", t:"Your turn 3: design an open caption",
        prompt:"Design one frame of a Repair Café video with an open caption: two short lines in a box, above the bottom safe-zone band, away from the subject. Check contrast and save.",
-       text:"**Design an open caption.**\n\nOluwaseun’s chair-repair video is vertical. You will design the caption style on one frame, so every caption in the video can follow it.\n\n1. Under **Page and grid**, set **Format** to **Story (1080 × 1920 px)**. Tap **Safe zones**.\n2. Select the picture and make it fill the page: **X** 0, **Y** 0, **Width** 1080, **Height** 1920. It stands for the video. Delete the three text blocks, or keep them only if they don’t overlap your caption.\n3. Add a box with **＋ Shape**: a rectangle about 900 × 190 at **X** 90, **Y** 1300, with a dark **Fill** such as #1D3B3A. Its bottom edge must stay above the shaded bottom band.\n4. Add the caption with **＋ Text**, on top of the box, in two lines: **We glue the loose leg first,** / **then clamp it overnight.** Use a plain sans serif, about 52 px, weight 600, light color (#FBF7F0), centered. If the text is hidden, select the box and tap **↓ Send backward**.\n5. Check that the caption shows ✓ for contrast.\n6. Save as **Caption frame**.",
+       text:"**Design an open caption.**\n\nImagine that Oluwaseun’s chair-repair video is vertical. You will design the caption style on one frame, so every caption in the video can follow it.\n\n1. Under **Page and grid**, set **Format** to **Story (1080 × 1920 px)**. Tap **Safe zones**.\n2. Select the picture and make it fill the page: **X** 0, **Y** 0, **Width** 1080, **Height** 1920. It stands for the video. Delete the three text blocks, or keep them only if they don’t overlap your caption.\n3. Add a box with **＋ Shape**: a rectangle about 900 × 190 at **X** 90, **Y** 1300, with a dark **Fill** such as #1D3B3A. Its bottom edge must stay above the shaded bottom band.\n4. Add the caption with **＋ Text**, on top of the box, in two lines: **We glue the loose leg first,** / **then clamp it overnight.** Use a plain sans serif, about 52 px, weight 600, light color (#FBF7F0), centered. If the text is hidden, select the box and tap **↓ Send backward**.\n5. Check that the caption shows ✓ for contrast.\n6. Save as **Caption frame**.",
        rubric:["The caption has two short lines, broken where a speaker would pause","The caption is on a solid box and shows ✓ for contrast","The box is above the shaded bottom band with Safe zones on","The caption doesn’t cover the main subject","I saved the frame as Caption frame"]},
       "A model is at the start of the next part."
     ]},
@@ -1360,10 +1360,10 @@ ICA.addUnit({
         "Note anything that still moves a lot. Was it essential, like a video you chose to play, or decoration?",
         "Turn the setting off again, if you prefer."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "The phone’s own system changes most: apps open with a fade instead of a zoom, and screens change with a quick cross-fade.",
         "Some apps and sites follow the setting; others ignore it and keep their slides, zooms and moving backgrounds.",
@@ -1388,7 +1388,7 @@ ICA.addUnit({
     ]},
     {h:"Audit a page for motion", body:[
       {h:"Your turn 2"},
-      "Read this description of a club’s home page, written by Dmitri before it goes live.",
+      "Imagine that Dmitri wrote this description of a club’s home page before it went live. Read it.",
       {ex:"1. A full-width background video of a crowd dancing plays and loops forever.\n2. The headline “Join the club!” flashes white and black, five times a second.\n3. A banner of member photos slides sideways every 4 seconds, forever, with no buttons.\n4. When you tap “Join”, the button turns dark green for 0.1 seconds.\n5. As you scroll, the background moves at half speed (parallax), and the photos slide in from the sides.\n6. A short loading spinner shows while the sign-up form is sent.", label:"Dmitri’s page"},
       {ol:[
         "For each numbered part, decide: fine, or a problem?",
@@ -1409,7 +1409,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u13-l8-s3", start:"social-square", textLabel:"Your brief", t:"Your turn 3: the still version",
        prompt:"Make the still version of the Repair Café story: one frame with the whole message, no flashing and nothing that depends on motion. Then write a reduced-motion plan for the animated version.",
-       text:"**The still version.**\n\nNgozi’s animated story will reach people who have reduced motion turned on, and people who only see a screenshot. Make the one frame that works for all of them.\n\n1. Use **Start from a saved version…** to open **Beat 3** from lesson 4, or your **Story** from lesson 6. If you have neither, set **Format** to **Story (1080 × 1920 px)** and build it.\n2. Make sure no block is hidden and every text block’s **Opacity** is 100%, and that the frame shows: Repair Café · Bring something broken. Leave with it fixed. · Sunday, June 7 · 1 to 4 p.m. · Library hall · Free.\n3. Tap **Safe zones**. No words in the shaded bands.\n4. Check that every text block shows ✓ for contrast.\n5. Save as **Still version**.\n\nOn paper, write a reduced-motion plan: for each movement in your animation, write what replaces it (a short fade, an instant change, or nothing).",
+       text:"**The still version.**\n\nImagine who will see Ngozi’s animated story: some people have reduced motion turned on, and some only see a screenshot. Make the one frame that works for all of them.\n\n1. Use **Start from a saved version…** to open **Beat 3** from lesson 4, or your **Story** from lesson 6. If you have neither, set **Format** to **Story (1080 × 1920 px)** and build it.\n2. Make sure no block is hidden and every text block’s **Opacity** is 100%, and that the frame shows: Repair Café · Bring something broken. Leave with it fixed. · Sunday, June 7 · 1 to 4 p.m. · Library hall · Free.\n3. Tap **Safe zones**. No words in the shaded bands.\n4. Check that every text block shows ✓ for contrast.\n5. Save as **Still version**.\n\nOn paper, write a reduced-motion plan: for each movement in your animation, write what replaces it (a short fade, an instant change, or nothing).",
        rubric:["The frame shows the whole message, with every text block at 100% opacity","With Safe zones on, no words are in the shaded bands","Every text block shows ✓ for contrast","Nothing in the frame needs motion to make sense","My reduced-motion plan replaces each big movement with a fade, a cut or nothing","I saved the frame as Still version"]},
       "A model is at the start of the next part."
     ]},
@@ -1503,7 +1503,7 @@ ICA.addUnit({
     ]},
     {h:"Plan the announcement", body:[
       {h:"Your turn 1"},
-      "Ngozi’s brief is the same as in lesson 1: a short animated announcement for phone stories, saying that the Repair Café is back. It must say: Repair Café · Sunday, June 7 · 1 to 4 p.m. · Library hall · Free.",
+      "Ngozi is our practice client again, and her brief is the same as in lesson 1: a short animated announcement for phone stories, saying that the Repair Café is back. It must say: Repair Café · Sunday, June 7 · 1 to 4 p.m. · Library hall · Free.",
       "Write a plan on paper with five parts:",
       {ol:[
         "**Beats:** 3 to 4 beats, one idea each. The last beat holds the whole message.",
@@ -1617,12 +1617,12 @@ ICA.addUnit({
         "**A free computer app** (needs a computer): Krita or Pencil2D, both with a timeline and onion skin. In Krita, **File → Render Animation** saves the frames as a video, a GIF or a row of images."
       ]},
       "Then play it twice with the sound off. Does every beat hold long enough to read? Does anything flash? If so, remove it. Pause on the last frame: is it the whole message?",
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
-        "Holds that looked long on paper feel short when the animation plays. Most people make the last beat longer after the first viewing.",
+        "Holds that looked long on paper may feel short when the animation plays. You may want to make the last beat longer after the first viewing.",
         "Fades are easier to make than slides, and they look calm. One slide, used once, is enough to add life.",
         "In a slide app, the transition time adds to each slide’s time, so the whole animation runs a little longer than the timing sheet. That is fine."
       ]}
@@ -1637,12 +1637,12 @@ ICA.addUnit({
         "Ask one more question: “Was anything too fast, or hard to read?”",
         "Choose one change that would fix what they missed. Write it down."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners often find in Your turn 2.**",
+      "**What you might find in Your turn 2.**",
       {list:[
-        "The test person usually remembers the name and the day, and sometimes forgets the place. If that happens, make the place bigger or give it its own line.",
+        "The test person may remember the name and the day but forget the place. If that happens, make the place bigger or give it its own line.",
         "People rarely say “the hold was too short”. They say “it went too fast” or “I missed the end”. Both mean: hold the last beat longer.",
         "Explaining before you play it spoils the test. The person then hears the message from you, not from the animation."
       ]},

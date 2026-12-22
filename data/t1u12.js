@@ -549,7 +549,7 @@ ICA.addUnit({
       "That makes data an asset, like money or equipment. [[critical-data|Critical data]] is data an organization can’t work without, or whose loss or leak would cause serious harm: customer accounts, medical records, payroll. **Non-critical data** can be recreated or done without, such as a copy of a web page saved for speed. Which is which decides what gets the strongest protection and the most frequent backups.",
       "Some organizations collect so much data, so fast, that ordinary tools can’t store or analyze it. This is called [[big-data|big data]]: every card payment in a country, or every reading from thousands of sensors.",
       {h:"Your turn 1"},
-      "Oluwaseun’s bakery bakes 60 cinnamon buns every day. Here is the cash register data for two weeks:",
+      "Imagine Oluwaseun’s bakery bakes 60 cinnamon buns every day. Here is the cash register data for two weeks:",
       {table:[
         ["Day","Buns baked","Buns sold"],
         ["Saturday, week 1","60","60 (sold out by 11:00)"],
@@ -559,7 +559,7 @@ ICA.addUnit({
       ]},
       "Work out on paper or with a calculator: how many buns were left over on the two Mondays together? And on the two Saturdays?",
       {ex:"Mondays: (60 − 38) + (60 − 41) = 22 + 19 = 41 buns left over.\nSaturdays: 0 left over, and customers arriving after 11:00 found none.\nInformation: “Bake fewer on Mondays and more on Saturdays.”", label:"Expected answer", mono:true},
-      "The numbers are data. The sentence at the end is information. These records are also critical: they are her tax records too."
+      "The numbers are data. The sentence at the end is information. These records are also critical: they are his tax records too."
     ]},
     {h:"Structured, semi-structured and unstructured data", body:[
       "How data is organized decides what you can easily do with it. There are three broad kinds:",
@@ -646,7 +646,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Find the data you already have, and decide what needs protecting.", tasks:[
-     {t:"List your critical data and its copies", how:["Write down five kinds of data that matter to you or a group you help: photos, contacts, a club’s membership list, invoices, study notes.","Mark each one critical or non-critical: could it be recreated if it were lost?","For each critical one, write where its copies are: this phone, a computer, a cloud service, an external drive.","Check it against the 3-2-1 rule. Expected for most people: photos are in one cloud service and on one phone, which is two copies on one kind of storage. That is a gap to fix (Unit 2, Lesson 10)."], write:"Your list, with copies, and one gap you found"}
+     {t:"List your critical data and its copies", how:["Write down five kinds of data that matter to you or a group you help: photos, contacts, a club’s membership list, invoices, study notes.","Mark each one critical or non-critical: could it be recreated if it were lost?","For each critical one, write where its copies are: this phone, a computer, a cloud service, an external drive.","Check it against the 3-2-1 rule. For example, you may find that your photos are in one cloud service and on one phone, which is two copies on one kind of storage. That is a gap to fix (Unit 2, Lesson 10)."], write:"Your list, with copies, and one gap you found"}
    ], proof:"You’ve turned data into information, read and written JSON, found the structured data inside a photo, and checked where your critical data is kept."},
    read:[
      {book:"wss", where:"Chapter 13 “Understanding and Using Databases”, Section 13.1 “What Is a Database?”: “The Role of Databases in an Organization” and “Data Collection and Storage in Organizations”"}
@@ -654,7 +654,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · Flat files and relational databases ===================== */
   {id:"t1u12-l9", title:"Flat files and relational databases", minutes:80,
-   hook:{q:"Ana moves to a new home. Her old address appears in 14 rows of a community library’s loans spreadsheet, and a volunteer updates 9 of them. What’s the real problem?", options:["The spreadsheet has too many rows","Her address was stored many times, so the copies can disagree","Spreadsheets can’t store addresses properly","Nothing: 9 out of 14 is good enough"], answer:1, reveal:"**The same fact was stored many times.** When information is copied into every row, every copy has to change together, and the missed copies end up disagreeing. Relational databases fix this by storing each fact once, in its own table, and linking to it. In this lesson you split a table yourself and see how the links work."},
+   hook:{q:"Imagine Ana moves to a new home. Her old address appears in 14 rows of a community library’s loans spreadsheet, and a volunteer updates 9 of them. What’s the real problem?", options:["The spreadsheet has too many rows","Her address was stored many times, so the copies can disagree","Spreadsheets can’t store addresses properly","Nothing: 9 out of 14 is good enough"], answer:1, reveal:"**The same fact was stored many times.** When information is copied into every row, every copy has to change together, and the missed copies end up disagreeing. Relational databases fix this by storing each fact once, in its own table, and linking to it. In this lesson you split a table yourself and see how the links work."},
    goals:[
      "Explain the three kinds of trouble that repeated data causes in a flat file",
      "Split a flat table into linked tables, and explain tables, rows and columns",
@@ -665,7 +665,7 @@ ICA.addUnit({
     {h:"Flat files: one big table", body:[
       {lead:"The simplest way to store records is one table. That works well, until the same facts start repeating."},
       "A [[flat-file|flat file]] is a single table in one file, such as a spreadsheet or a CSV file (Unit 9). For a reading list or a household budget it’s perfect: there’s nothing to set up.",
-      "Problems start when several kinds of thing share one table, as in this library’s flat file of loans:",
+      "Problems start when several kinds of thing share one table, as in this practice flat file of a library’s loans:",
       {table:[
         ["Member","Member phone","Book","Due"],
         ["Ana Silva","0161 496 0012","Rice and Rain","5 Dec"],
@@ -806,7 +806,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Reading a SELECT query", body:[
-      "Here is the library’s members table. All the queries in this lesson use it.",
+      "Here is our practice library’s members table. All the queries in this lesson use it.",
       {table:[
         ["member_id","name","phone","town"],
         ["M07","Ana Silva","0161 496 0012","Suva"],
@@ -1005,7 +1005,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 9 · The cloud ===================== */
   {id:"t1u12-l11", title:"The cloud: IaaS, PaaS, SaaS and who does what", minutes:85,
-   hook:{q:"Fatima’s small business uses an online accounting service. A former employee still has a working account and downloads the customer list. Whose job was it to stop that?", options:["The accounting service’s, because it runs everything","Fatima’s: removing old accounts is always the customer’s job","Nobody’s: it can’t be prevented","Her internet provider’s"], answer:1, reveal:"**Fatima’s.** In the cloud, the provider runs some layers and the customer the rest. Your data, your accounts and your settings always stay with you. This lesson explains what makes something “the cloud”, the three service models (IaaS, PaaS and SaaS), and who is responsible for what."},
+   hook:{q:"Imagine Fatima’s small business uses an online accounting service. A former employee still has a working account and downloads the customer list. Whose job was it to stop that?", options:["The accounting service’s, because it runs everything","Fatima’s: removing old accounts is always the customer’s job","Nobody’s: it can’t be prevented","Her internet provider’s"], answer:1, reveal:"**Fatima’s.** In the cloud, the provider runs some layers and the customer the rest. Your data, your accounts and your settings always stay with you. This lesson explains what makes something “the cloud”, the three service models (IaaS, PaaS and SaaS), and who is responsible for what."},
    goals:[
      "Name the five characteristics of cloud computing, and work out what elastic, pay-per-use pricing costs",
      "Tell IaaS, PaaS and SaaS apart, with everyday examples",
@@ -1046,7 +1046,7 @@ ICA.addUnit({
       {ex:"Priya runs a small dance school.\nParents book classes in an online booking system she pays for each month: SaaS. She never thinks about servers.\nHer nephew Tomás builds the school a custom schedule app and runs it on an app-hosting platform that looks after the servers: PaaS.\nThe city’s dance festival rents virtual machines to run its own ticketing software, which its IT team installs and keeps updated: IaaS.", label:"Example: one person, three models"},
       {h:"Your turn 2"},
       "List six online services that you, your household, your school, work or a group use: email, file storage, video calls, a booking or payments app, a website builder, a learning platform. Label each one SaaS, PaaS or IaaS, using the quick test: **Do you just sign in and use it?** SaaS. **Do you upload your own code and never see a server?** PaaS. **Do you set up and update the operating system yourself?** IaaS.",
-      "Expected: for most people, all six are SaaS. That’s normal. Every SaaS app runs on something, though: the provider’s own data centers, or PaaS and IaaS rented from a bigger cloud company."
+      "Expected: all six may well be SaaS. That’s normal. Every SaaS app runs on something, though: the provider’s own data centers, or PaaS and IaaS rented from a bigger cloud company."
     ]},
     {h:"Who is responsible for what", body:[
       "Moving to the cloud doesn’t hand over all the responsibility. Cloud providers describe a [[shared-responsibility-model|shared responsibility model]]: the provider looks after some layers and the customer looks after the rest. The further you move from IaaS toward SaaS, the more the provider runs, but some things always stay with you.",
@@ -1058,7 +1058,7 @@ ICA.addUnit({
         "**The provider’s: the physical layer** in every cloud model: buildings, power, cooling, hardware and the network inside the data center.",
         "**Depends on the model:** the operating system and the application. In IaaS you keep the operating system updated; in PaaS and SaaS the provider does."
       ]},
-      {ex:"Oluwaseun’s bakery uses an online accounting service (SaaS).\nOne morning the service is down for everyone. That’s the provider’s problem to fix; her part is having an offline copy of this month’s invoices so she can keep working.\nA month later, a folder of invoices that she shared with “anyone with the link” shows up in search results. That one is hers: sharing settings are always the customer’s job.", label:"Example: whose problem?"},
+      {ex:"Imagine Oluwaseun’s bakery uses an online accounting service (SaaS).\nOne morning the service is down for everyone. That’s the provider’s problem to fix; his part is having an offline copy of this month’s invoices so he can keep working.\nA month later, a folder of invoices that he shared with “anyone with the link” shows up in search results. That one is his: sharing settings are always the customer’s job.", label:"Example: whose problem?"},
       {h:"Your turn 3"},
       "Do one part of your share now. Open the account that holds your most important data (email or cloud storage) and check that two-step verification is on. Paths change, but as of November 2026: **Google:** open myaccount.google.com, then **Security & sign-in** (older screens: **Security**). **Microsoft:** open account.microsoft.com, then **Security**. **Apple (iPhone):** **Settings → [your name] → Sign-In & Security**. Unit 3, Lesson 5 shows how to turn it on.",
       "Expected: you see **2-Step Verification** or **Two-Factor Authentication** marked **On**. If it says Off, turn it on before you go on."
@@ -1192,8 +1192,8 @@ ICA.addUnit({
       ]},
       {warn:"Asking “are you sure?” isn’t a check. The tool may simply confirm its own mistake. Check against something outside it: the source document, a calculator, an expert or a trusted reference."},
       {h:"Your turn 2"},
-      "Here is a short source and an AI summary of it. For each point of the summary, find the sentence in the source that supports it. Count how many points the source **fully** supports.",
-      {ex:"The council met on November 3. It agreed to keep the Eastside library open, but to close it on Mondays from January to save money. Opening hours on other days stay the same. The council will ask residents for their views on a mobile library van in the spring. No decision was made on the swimming pool roof, which will be discussed again in February.", label:"The source"},
+      "Imagine a town council publishes this short report, and an AI tool summarizes it. For each point of the summary, find the sentence in the report (the source) that supports it. Count how many points the source **fully** supports.",
+      {ex:"The council met on November 3. It agreed to keep the Eastside library open, but to close it on Mondays from January to save money. Opening hours on other days stay the same. The council will ask residents for their views on a mobile library van in the spring. No decision was made on the swimming pool roof, which will be discussed again in February.", label:"Practice source"},
       {ol:[
         "The Eastside library will stay open.",
         "From January, it will close on Mondays and Tuesdays.",
@@ -1319,7 +1319,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 11 · Putting it together ===================== */
   {id:"t1u12-l5", title:"Putting it together: how an app really works", minutes:120,
-   hook:{q:"Mei taps **Reserve** in her library’s app. Roughly how many separate systems are involved before she sees “Reserved”?", options:["One: the app on her phone does everything","Several: the app, the internet, servers running the library’s code, a database, and often more","Two: her phone and the library building","Only the app and her phone’s storage, because the catalog is saved on the phone"], answer:1, reveal:"**Several.** The app on her phone is only the visible tip. Her tap becomes a request that crosses the internet to servers in a data center. There, code checks the rules and a database records the reservation. A reply travels back, usually in under a second. This last lesson follows that journey and ties the whole track together. It ends with a Tech+-style review."},
+   hook:{q:"Imagine Mei taps **Reserve** in her library’s app. Roughly how many separate systems are involved before she sees “Reserved”?", options:["One: the app on her phone does everything","Several: the app, the internet, servers running the library’s code, a database, and often more","Two: her phone and the library building","Only the app and her phone’s storage, because the catalog is saved on the phone"], answer:1, reveal:"**Several.** The app on her phone is only the visible tip. Her tap becomes a request that crosses the internet to servers in a data center. There, code checks the rules and a database records the reservation. A reply travels back, usually in under a second. This last lesson follows that journey and ties the whole track together. It ends with a Tech+-style review."},
    goals:[
      "Follow one action in an everyday app from the front end, through the back end and the database, and back",
      "Explain front end, back end and API in plain words, and why important checks must happen on the back end",

@@ -213,8 +213,8 @@ ICA.addUnit({
         {
           h:"What happens to the missing parts",
           body:[
-            "**Practice case (invented):** you run a small bicycle repair shop. A customer is waiting for a bike, and you want to send them a message. You type one line.",
-            {ex:"Write a message to a customer about their bike repair.", label:"Invented example: the request"},
+            "**Practice case:** you run a small bicycle repair shop. A customer is waiting for a bike, and you want to send them a message. You type one line.",
+            {ex:"Write a message to a customer about their bike repair.", label:"Example: the request"},
             {
               ex:"Hi there! Great news: your bike is ready for pickup. Our team has given it a full service, and it’s riding like new. You can collect it any time during opening hours, 9 to 6, Monday to Saturday. All our repairs come with a 30-day guarantee. Thank you for choosing us!",
               label:"Sample AI answer (written for this lesson)"
@@ -259,7 +259,7 @@ ICA.addUnit({
           body:[
             {
               ex:"Write a text message to a regular customer. Goal: they choose today between a loan bike and waiting.\nFacts: their bike isn’t ready because a brake part is late. The supplier expects to deliver it on Thursday, but that isn’t certain. They need a bike for a trip on Friday. We can lend them a similar bike for free.\nTone: warm and direct. One short apology.\nUnder 80 words. Don’t promise that the repair will be done by Friday.",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"Hi! I’m sorry, your bike isn’t ready yet. A brake part is late and will arrive on Thursday. I know you have a trip on Friday, so here are two options. You can borrow a similar bike from us for free, or you can wait and see if yours is ready in time. Which would you prefer? Please reply today so I can get the loan bike ready for you.",
@@ -274,7 +274,7 @@ ICA.addUnit({
           h:"Your turn: a notice for the waiting room",
           body:[
             {h:"Your turn"},
-            "**Practice case (invented):** you work at the front desk of a small clinic. The waiting room needs a notice, and your first idea is: “Write a notice about our phones.”",
+            "**Practice case:** you work at the front desk of a small clinic. The waiting room needs a notice, and your first idea is: “Write a notice about our phones.”",
             "These are the facts. From Monday, March 1, the clinic’s phone line opens at 8:00 instead of 9:00. The busiest time is before 10:00. People who only want test results should call after 14:00. The phone number is the same. Many patients are older, and some read English as a second language.",
             "Write a better request with a goal, an audience, context and limits. Then write down one detail that a tool might invent if you forget to mention it."
           ]
@@ -501,10 +501,10 @@ ICA.addUnit({
         {
           h:"The problem: a different answer each time",
           body:[
-            "**Practice case (invented):** you run the office of a language school. Parents write to the school every day, and you want to sort the messages into groups. The messages below are invented, because real ones don’t belong in a tool ({{ai-privacy-disclosure}}).",
+            "**Practice case:** you run the office of a language school. Parents write to the school every day, and you want to sort the messages into groups. These are practice messages, because real ones don’t belong in a tool ({{ai-privacy-disclosure}}).",
             {
               ex:"Sort these messages by topic.\n1. Can my son move to the Tuesday class?\n2. I think I paid twice this month.\n3. My daughter has a cold and won’t come today.",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"1. This parent is asking about a possible schedule change for their son.\n2. Billing / Payment Issue\n3. Health-related absence notification",
@@ -520,7 +520,7 @@ ICA.addUnit({
             "Giving a tool a few finished samples is called [[example-prompting|prompting with examples]]. In research you will also see *few-shot prompting*.",
             {
               ex:"Sort each message into one group: Schedule, Payment, Absence or Other. Answer in the same format as the examples.\n\nMessage: What time does the Friday class end? → Schedule\nMessage: Please send me a receipt for March. → Payment\nMessage: We’re away next week, so my son will miss two lessons. → Absence\n\nMessage: Can my son move to the Tuesday class? →\nMessage: I think I paid twice this month. →\nMessage: My daughter has a cold and won’t come today. →\nMessage: My daughter is sick today. Can I also pay in two parts? →",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"Message: Can my son move to the Tuesday class? → Schedule\nMessage: I think I paid twice this month. → Payment\nMessage: My daughter has a cold and won’t come today. → Absence\nMessage: My daughter is sick today. Can I also pay in two parts? → Absence",
@@ -528,7 +528,7 @@ ICA.addUnit({
             },
             "The format is now the same every time. But look at the last line. That parent asked *two* things. If the message goes only to Absence, nobody will answer the question about paying.",
             "The tool followed your pattern exactly: one message, one group. All your examples were easy ones. So add one difficult example:",
-            {ex:"Message: My son is ill, and I also need a new invoice. → Absence + Payment", label:"Invented example: the sample you add"},
+            {ex:"Message: My son is ill, and I also need a new invoice. → Absence + Payment", label:"Example: the sample you add"},
             "Now the pattern includes messages with two topics. One well-chosen example fixed what a long explanation might have missed.",
             {key:"Choose examples for the cases where a person might hesitate, not only for the easy ones."}
           ]
@@ -539,7 +539,7 @@ ICA.addUnit({
             "A tool can’t tell which features of your example matter to you. It may copy all of them. Imagine a bike shop that uses one old quote as an example and asks for a new one.",
             {
               ex:"Write a quote for replacing two tires: 64 in total. Follow this example:\n“Hello! New chain and fitting: 48 in total. Ready in two days. This includes a free safety check. Thanks, the bike shop”",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"“Hello! Two new tires and fitting: 64 in total. Ready in two days. This includes a free safety check. Thanks, the bike shop”",
@@ -565,10 +565,10 @@ ICA.addUnit({
           h:"Your turn: examples for an events list",
           body:[
             {h:"Your turn"},
-            "**Practice case (invented):** you make the monthly events list for a public library. Community groups send you messy messages. You want each event on one line, in this order: day, time, name, room, cost. This message arrives:",
+            "**Practice case:** you make the monthly events list for a public library. Community groups send you messy messages. You want each event on one line, in this order: day, time, name, room, cost. This message arrives:",
             {
               ex:"hi!! so the knitting circle is happening again, same room as always (Room 3), its on Wednesday the 10th, we start at half past five in the evening. no charge of course :) people can bring their own wool",
-              label:"Invented example: the message"
+              label:"Example: the message"
             },
             "On paper, write a request with **two** examples of finished lines. Make the examples different from each other in one useful way. Then predict one thing the tool might copy by mistake."
           ]
@@ -714,7 +714,7 @@ ICA.addUnit({
           type:"explain",
           q:"A new mechanic wants a tool to write repair notes in the shop’s style. The plan is to paste five real notes with customers’ names and phone numbers. Give the mechanic better advice, and say why.",
           size:"3–5 sentences",
-          model:"Examples are a good idea here, because a style is easier to show than to describe. But please don’t paste real customers’ names and numbers, because they are private and the notes don’t need them. You could write two or three invented notes, with blanks for the bike, the price and the date. The notes should be different from each other, so one could be a simple job and one a job with a problem. Then check that no old fact appears in the new note.",
+          model:"Examples are a good idea here, because a style is easier to show than to describe. But please don’t paste real customers’ names and numbers, because they are private and the notes don’t need them. You could write two or three sample notes, with blanks for the bike, the price and the date. The notes should be different from each other, so one could be a simple job and one a job with a problem. Then check that no old fact appears in the new note.",
           points:[
             "Keeps what is good about the plan: examples show style",
             "Says to remove or invent private details",
@@ -724,13 +724,13 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Use invented details. You don’t need an AI tool.",
+        intro:"Use made-up details. You don’t need an AI tool.",
         tasks:[
           {
             t:"Make a small set of examples",
             how:[
               "Choose something you write again and again, such as a reminder, a label or a short update.",
-              "Write two finished samples with invented details. Make them different in one useful way.",
+              "Write two finished samples with made-up details. Make them different in one useful way.",
               "Give them to a person, without any explanation, and ask them to write a third.",
               "What did they copy that you didn’t intend? Change the samples."
             ],
@@ -794,12 +794,12 @@ ICA.addUnit({
         {
           h:"One big request",
           body:[
-            "**Practice case (invented):** you organize the volunteers for a food bank, and you have a report to write. The organization that gives the money asks three questions: How many food parcels did you give out? What changed? What was difficult? These are your notes:",
+            "**Practice case:** you organize the volunteers for a food bank, and you have a report to write. The organization that gives the money asks three questions: How many food parcels did you give out? What changed? What was difficult? These are your notes:",
             {
               ex:"January: 412 parcels, 48 volunteers, 610 hours\nFebruary: 389 parcels, 45 volunteers, hours not recorded. Started evening pickup.\nMarch: 455 parcels (35 of them for the school breakfast club), 51 volunteers, 655 hours. Van broken for nine days.",
-              label:"Invented example: your notes"
+              label:"Example: your notes"
             },
-            {ex:"Write our report for January to March from these notes.", label:"Invented example: the request"},
+            {ex:"Write our report for January to March from these notes.", label:"Example: the request"},
             {
               ex:"This quarter, our 144 dedicated volunteers gave 1,265 hours of their time and shared more than 1,300 food parcels with local families. Thanks to our new evening pickup, our work grew every month. We are proud of what our community has achieved together.",
               label:"Sample AI answer (written for this lesson)"
@@ -844,15 +844,15 @@ ICA.addUnit({
           body:[
             {
               ex:"Put the facts from these notes in a table: month, parcels, volunteers, hours. If something isn’t in the notes, write “not recorded”. Don’t calculate anything.",
-              label:"Invented example: the request for step 1"
+              label:"Example: the request for step 1"
             },
             {ex:"January | 412 | 48 | 610\nFebruary | 389 | 45 | not recorded\nMarch | 455 | 51 | 655", label:"Sample AI answer (written for this lesson)"},
             "Check each cell. Every number is right, and the missing hours are marked. But the notes said more: the school breakfast club, the evening pickup and the van. Your four columns had no place for them. So the next request repairs the step:",
-            {ex:"Add a fifth column called Notes. Put in it everything else the notes say about each month.", label:"Invented example: step 1 again"},
+            {ex:"Add a fifth column called Notes. Put in it everything else the notes say about each month.", label:"Example: step 1 again"},
             "Now the table is complete. In step 2 you use a calculator: 412 + 389 + 455 = 1,256. You decide not to add the volunteers. You will write “between 45 and 51 volunteers each month.” Only someone who knows the food bank could make that decision.",
             {
               ex:"Plan the report. Write one line for each question, using only the table and my total of 1,256.\n1 How many parcels? 2 What changed? 3 What was difficult?",
-              label:"Invented example: the request for step 3"
+              label:"Example: the request for step 3"
             },
             {
               ex:"1. 1,256 parcels in three months, 35 of them for the school breakfast club.\n2. Evening pickup started in February.\n3. Funding was limited and demand was high.",
@@ -880,7 +880,7 @@ ICA.addUnit({
           h:"Your turn: a repair day at the library",
           body:[
             {h:"Your turn"},
-            "**Practice case (invented):** a library wants to hold a repair day, and you are planning it. Visitors bring broken lamps, chairs and clothes, and volunteers help fix them. Your first idea is: “Plan a repair day for our library.”",
+            "**Practice case:** a library wants to hold a repair day, and you are planning it. Visitors bring broken lamps, chairs and clothes, and volunteers help fix them. Your first idea is: “Plan a repair day for our library.”",
             "You have a list of 14 volunteers with their skills and free times, two rooms with different sizes, and a rule that electrical items must be tested by a qualified person.",
             "On paper, divide the task into four or five steps. For each one, write the job, who does it (you or a tool) and the check. Mark one decision that only a person should make."
           ]
@@ -1103,8 +1103,8 @@ ICA.addUnit({
           h:"What your material changes",
           body:[
             "Without material, a chatbot answers from patterns in its training. When you paste a text or attach a file, the answer can be based on that text. This is called [[grounding-ai|grounding]], and the text you give is the [[ai-source-material|source material]]. Some tools do it automatically by searching the web or your files first.",
-            "Here is the difference. **Practice case (invented):** you work at a clinic, and its website needs a short “questions and answers” page about canceling appointments. First you ask without any material:",
-            {ex:"Write a short answer for our clinic’s website: How do I cancel an appointment?", label:"Invented example: the request"},
+            "Here is the difference. **Practice case:** you work at a clinic, and its website needs a short “questions and answers” page about canceling appointments. First you ask without any material:",
+            {ex:"Write a short answer for our clinic’s website: How do I cancel an appointment?", label:"Example: the request"},
             {
               ex:"Please call us at least 24 hours before your appointment. Late cancellations may be charged a fee.",
               label:"Sample AI answer (written for this lesson)"
@@ -1138,11 +1138,11 @@ ICA.addUnit({
             "For the next try, copy only the current leaflet. It contains no patient information, and anyone can pick it up in the waiting room.",
             {
               ex:"To cancel or change an appointment, use the online form or call us at least 48 hours before. You don’t need to give a reason. If you feel too ill to come, call as soon as you can.",
-              label:"Invented example: the leaflet, January 2027"
+              label:"Example: the leaflet, January 2027"
             },
             {
               ex:"Answer the four questions below for our website. Use only the leaflet text. After each answer, copy the sentence you used. If the leaflet doesn’t answer a question, write “Not in the text.”\n1 How do I cancel? 2 Do I have to say why? 3 What if I’m ill that morning? 4 Is there a fee if I don’t come?",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"1. Use the online form or call at least 48 hours before. (“…use the online form or call us at least 48 hours before.”)\n2. No. (“You don’t need to give a reason.”)\n3. Call as soon as you can. There is no fee. (“If you feel too ill to come, call as soon as you can.”)\n4. Not in the text.",
@@ -1168,7 +1168,7 @@ ICA.addUnit({
           h:"Your turn: three documents",
           body:[
             {h:"Your turn"},
-            "**Practice case (invented):** you run a bike shop. A customer writes: “How much is a brake service? And if I bring the bike on Thursday morning, can I have it back the same day?” You have three documents:",
+            "**Practice case:** you run a bike shop. A customer writes: “How much is a brake service? And if I bring the bike on Thursday morning, can I have it back the same day?” You have three documents:",
             {
               list:[
                 "**A.** Price list 2025: “Brake service: 30.”",
@@ -1400,14 +1400,14 @@ ICA.addUnit({
         {
           h:"A first try that is too quick",
           body:[
-            "**Practice case (invented):** a library needs a notice for a seed swap. People bring seeds from their gardens and exchange them. You are writing the notice, and you start too quickly:",
-            {ex:"Write a notice for our community event.", label:"Invented example: the request"},
+            "**Practice case:** a library needs a notice for a seed swap. People bring seeds from their gardens and exchange them. You are writing the notice, and you start too quickly:",
+            {ex:"Write a notice for our community event.", label:"Example: the request"},
             {
               ex:"Join us for a wonderful community event! There will be something for everyone, with fun activities, refreshments and great company. Don’t miss it!",
               label:"Sample AI answer (written for this lesson)"
             },
-            "It could be a notice for almost anything. Many people now write something like this:",
-            {ex:"Make it better and more exciting.", label:"Invented example: weak feedback"},
+            "It could be a notice for almost anything. It’s tempting to write something like this now:",
+            {ex:"Make it better and more exciting.", label:"Example: weak feedback"},
             {
               ex:"Get ready for an UNFORGETTABLE day! Our amazing community event is back and bigger than ever, with thrilling activities for the whole family!",
               label:"Sample AI answer (written for this lesson)"
@@ -1442,7 +1442,7 @@ ICA.addUnit({
             "The first draft of the seed swap notice is on the wrong path. Don’t repair it. Start again, with everything in one message:",
             {
               ex:"Write a notice for the library door. Goal: people who garden come and bring seeds.\nFacts: Seed Swap, Saturday, April 10, 14:00–16:00, Room 2. Free. Bring seeds in envelopes with the plant’s name on them. You can come without seeds. The main door is closed for repairs; use the side door.\nUnder 70 words, plain and friendly. Don’t add facts.",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"Seed Swap at the library! Saturday, April 10, 14:00–16:00, Room 2. Free. Bring seeds from your garden and take home something new. Please put them in envelopes with the plant’s name. No seeds? You’re still welcome. Register at the front desk. Note: the main door is closed for repairs, so please use the side door.",
@@ -1451,7 +1451,7 @@ ICA.addUnit({
             "Judge it. *Facts:* “Register at the front desk” is invented. *Goal:* clear. *Order:* people standing at the closed door need the line about the side door first. *Wording:* fine. So name two problems and protect the rest:",
             {
               ex:"Two changes. 1. Delete the sentence about registering; nobody has to register. 2. Move the sentence about the side door to the top, because the notice hangs on the closed door. Keep everything else exactly the same.",
-              label:"Invented example: clear feedback"
+              label:"Example: clear feedback"
             },
             {
               ex:"Main door closed for repairs: please use the side door. Seed Swap at the library! Saturday, April 10, 14:00–17:00, Room 2. Free. Bring seeds from your garden and take home something new. Please put them in envelopes with the plant’s name. No seeds? You’re still welcome.",
@@ -1483,7 +1483,7 @@ ICA.addUnit({
           h:"Your turn 1: judge and steer",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a language school asked a tool for a message to parents. The facts: the school is closed on Monday, February 22; Monday’s classes move to Thursday, February 25, at the same times; parents don’t need to reply.",
+            "**Practice case:** a language school asked a tool for a message to parents. The facts: the school is closed on Monday, February 22; Monday’s classes move to Thursday, February 25, at the same times; parents don’t need to reply.",
             {
               ex:"Dear parents, we hope this message finds you well! We are writing to share some exciting news about our schedule. As you may know, our school always tries to offer the best learning experience. The school will be closed on Monday, February 22. Classes will move to later in the week. Please confirm by email.",
               label:"Sample AI answer (written for this lesson)"
@@ -1513,7 +1513,7 @@ ICA.addUnit({
               words:[90, 320],
               t:"Your turn 2: improve a weak request in three rounds",
               prompt:"Work through the three rounds in the brief. Write your new request, then your feedback on the sample draft, then the final notice.",
-              text:"**The weak request:** “Write a notice about our garden event.”\n\n**The facts (invented):** Open Day at the community garden · Saturday, May 15, 10:00–13:00 · free · tea for everyone, but bring your own cup · children come with an adult · use the main gate, because the river gate is closed · in heavy rain, we move to Sunday, May 16, at the same time.\n\n**Round 1.** Write a clear request: goal, audience, context, limits.\n\n**Round 2.** Here is a sample AI answer, written for this lesson:\n\n“Come to our Garden Open Day on Saturday, May 15, from 10:00 to 13:00! Explore our beautiful garden and enjoy free tea and cake. All ages are welcome. The event takes place rain or shine. Find us at the community garden.”\n\nCompare it with the facts. Write feedback with the two or three most important changes.\n\n**Round 3.** Finish the notice by hand, in 70 words or fewer.",
+              text:"**The weak request:** “Write a notice about our garden event.”\n\n**The facts:** Open Day at the community garden · Saturday, May 15, 10:00–13:00 · free · tea for everyone, but bring your own cup · children come with an adult · use the main gate, because the river gate is closed · in heavy rain, we move to Sunday, May 16, at the same time.\n\n**Round 1.** Write a clear request: goal, audience, context, limits.\n\n**Round 2.** Here is a sample AI answer, written for this lesson:\n\n“Come to our Garden Open Day on Saturday, May 15, from 10:00 to 13:00! Explore our beautiful garden and enjoy free tea and cake. All ages are welcome. The event takes place rain or shine. Find us at the community garden.”\n\nCompare it with the facts. Write feedback with the two or three most important changes.\n\n**Round 3.** Finish the notice by hand, in 70 words or fewer.",
               rubric:[
                 "My request has a goal, readers, facts and limits",
                 "My feedback starts with wrong or missing facts",
@@ -1671,7 +1671,7 @@ ICA.addUnit({
           {
             t:"Optional: use an assistant for the rounds",
             how:[
-              "Use only public or invented facts. Keep your list of facts beside you.",
+              "Use only public or made-up facts. Keep your list of facts beside you.",
               "Stop after three rounds, and finish by hand. Write down what changed without your request."
             ]
           }
@@ -1742,14 +1742,14 @@ ICA.addUnit({
         {
           h:"The Saturday problem",
           body:[
-            "**Practice case (invented):** you organize the volunteers for a food bank. The Saturday evening shift had eleven people, and now it has six. Before you open any tool, you write on paper:",
+            "**Practice case:** you organize the volunteers for a food bank. The Saturday evening shift had eleven people, and now it has six. Before you open any tool, you write on paper:",
             {
               ex:"Possible causes: the shift is too long; people are tired in winter; nobody says thank you.\nMy favorite idea: two short shifts instead of one long one.\nWhat I know: most people left in the last two months.",
-              label:"Invented example: your own list"
+              label:"Example: your own list"
             },
             {
               ex:"Here is my thinking about losing volunteers on Saturday evenings: [the list]. Don’t solve the problem and don’t rewrite my list.\n1. Which three questions should I answer before I decide?\n2. Which possible cause have I missed?\n3. What is the strongest reason against two short shifts?",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"1. Did people leave at about the same time, and what else changed then? Did they leave the food bank or only this shift? Did anyone ask them why?\n2. New volunteers may not know whom to ask for help. Studies show that 70% of volunteers leave because of poor communication.\n3. Two shifts need more people in total and an extra handover. With only six volunteers, this could make the shortage worse.",
@@ -1773,7 +1773,7 @@ ICA.addUnit({
             "People like their own plans. It helps to imagine that the plan has already failed and to look for reasons. This exercise is often called a [[ai-premortem|premortem]]. Here it is for the food bank:",
             {
               ex:"Imagine it’s three months from now. We changed to two short shifts, and it failed. Give four likely reasons. For each one, give an early sign I could watch for.",
-              label:"Invented example: the request"
+              label:"Example: the request"
             },
             {
               ex:"1. Too few people for both shifts. Early sign: empty places in the second week.\n2. Confusion at the handover. Early sign: tasks done twice.\n3. People travel a long way for a short shift. Early sign: complaints about travel.\n4. The budget for extra paid staff runs out. Early sign: overtime costs.",
@@ -1798,7 +1798,7 @@ ICA.addUnit({
           h:"Your turn: automatic replies",
           body:[
             {h:"Your turn"},
-            "**Practice case (invented):** a mechanic wants every message to a bike shop to get an automatic reply written by AI, day and night, because customers hate waiting. The shop gets about 20 messages a day. Some ask for prices, some are complaints, and some say that a brake has failed.",
+            "**Practice case:** a mechanic wants every message to a bike shop to get an automatic reply written by AI, day and night, because customers hate waiting. The shop gets about 20 messages a day. Some ask for prices, some are complaints, and some say that a brake has failed.",
             "First write your own list: two good things about the plan and two worries. Then write one request to a tool that asks for missing questions, and one that asks how the plan could fail. Last, name one person you would ask."
           ]
         },
@@ -2473,7 +2473,7 @@ ICA.addUnit({
           },
           {
             ex:"“Two changes. 1. Delete the sentence about registering. 2. Move the address to the top. Keep everything else exactly the same.”",
-            label:"Invented example: clear feedback"
+            label:"Example: clear feedback"
           },
           "After each round, check two things: did the change happen, and did anything else change? A tool usually writes the whole text again, so a correct time or price can change without a warning.",
           "**Watch the small words.** “Expected on Thursday” can become “arrives on Thursday,” and “we might need” can become “we need.” These changes make promises you didn’t make.",
@@ -2510,7 +2510,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "Sometimes it’s easier to show than to explain. If you want ten lines in the same format, give the tool two or three finished lines and ask it to continue. This is called [[example-prompting|prompting with examples]].",
-          {ex:"Message: Please send me a receipt. → Payment\nMessage: My son is ill today. → Absence\nMessage: What time does class end? →", label:"Invented example: sorting messages"},
+          {ex:"Message: Please send me a receipt. → Payment\nMessage: My son is ill today. → Absence\nMessage: What time does class end? →", label:"Example: sorting messages"},
           "Examples are good at showing **shape**: layout, length, tone and categories. They are weak at showing what is **true**. A perfect format can still have a wrong fact in it.",
           "The tool can’t see which parts of a sample matter to you. It may copy an old price, a name or the same first word every time. So use blanks for facts, such as [price], and make the samples different from each other.",
           {key:"Invent your examples. Don’t paste real people’s messages."}
@@ -2537,7 +2537,7 @@ ICA.addUnit({
           "**Checking what they teach.** Cover your instructions and read only the samples. List every rule that a stranger could learn from them: “All events are free.” “Every reply offers a refund.” Remove the rules you don’t want.",
           {
             ex:"Example given: “New chain: 48 in total. Ready in two days. Includes a free safety check.”\nNew quote: “Two new tires: 64 in total. Ready in two days. Includes a free safety check.”\nThe price is new. The other two promises came from the old job.",
-            label:"Invented example: facts that came along"
+            label:"Example: facts that came along"
           },
           "Read the result twice: once for the format, and once for facts from the old case.",
           "If the result still goes wrong, look at the samples before you write longer instructions. Often one new sample of the difficult case fixes the problem. If the samples and the instructions disagree, change one of them, because the tool may follow either."

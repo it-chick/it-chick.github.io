@@ -212,7 +212,7 @@ ICA.addUnit({
    learn:[
     {h:"Why some paragraphs feel bumpy", body:[
       {lead:"A paragraph can be made of clear, correct sentences and still feel bumpy."},
-      "Read this notice from a community center:",
+      "Imagine this notice at a community center:",
       {ex:"The Riverside Community Center is starting a pottery class. Twelve students is the class limit. Wednesday evenings from 6 to 8 is when it meets. Clay, tools and firing are all included in the $60 fee.", label:"Before"},
       "Every sentence is correct. But each one after the first **starts with something new**: twelve students, Wednesday evenings, clay and tools. The reader has to hold each new fact in mind until the end of the sentence shows how it links to the class. Now read this:",
       {ex:"The Riverside Community Center is starting a pottery class. The class meets on Wednesday evenings from 6 to 8, and it has room for twelve students. The $60 fee includes clay, tools and firing.", label:"After"},
@@ -236,7 +236,7 @@ ICA.addUnit({
     ]},
     {h:"Smooth a bumpy paragraph", body:[
       {h:"Your turn 1"},
-      "Rewrite this paragraph from a town newsletter so that each sentence starts with old information. Keep all the facts. Write in your notes or on paper.",
+      "Imagine this paragraph in a town newsletter. Rewrite it so that each sentence starts with old information. Keep all the facts. Write in your notes or on paper.",
       {ex:"Our town opened a tool library in March. Drills, ladders and garden tools are among its 300 items. A free library card is needed to borrow anything. Seven days is the usual loan time. A team of volunteers checks and repairs every tool when it comes back.", label:"The paragraph"},
       "Then write the topic string of your version: the first few words of each sentence, in a column. A model is at the start of the next part."
     ]},
@@ -720,7 +720,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"write", tool:"outline", task:"w1u4-l5-s1", start:"webpage-wall", words:[170,260], textLabel:"Your brief", t:"Your turn 1: break the wall",
        prompt:"Break the community garden page into short paragraphs with one job each. Start each paragraph with its point. You may reorder paragraphs so the most useful information comes early. Keep every fact.",
-       text:"**Break the wall.**\n\nThe editor has the welcome page of a community garden’s website. Everything is in one long paragraph. On a phone, it fills more than a whole screen.\n\n**Your task:**\n1. Split the text into **short paragraphs**, each with **one job**: what the garden is, how to join, cost, members’ jobs, workshops, opening times.\n2. Start each paragraph with its point.\n3. Open **Outline** and read the first sentences alone. Move paragraphs if a different order would help a new visitor.\n4. Break up any sentence that is longer than about 25 words.\n\nKeep every fact. Don’t add headings yet: Unit 5 covers those.",
+       text:"**Break the wall.**\n\nThe editor has a practice text: the welcome page of a community garden’s website. Everything is in one long paragraph. On a phone, it fills more than a whole screen.\n\n**Your task:**\n1. Split the text into **short paragraphs**, each with **one job**: what the garden is, how to join, cost, members’ jobs, workshops, opening times.\n2. Start each paragraph with its point.\n3. Open **Outline** and read the first sentences alone. Move paragraphs if a different order would help a new visitor.\n4. Break up any sentence that is longer than about 25 words.\n\nKeep every fact. Don’t add headings yet: Unit 5 covers those.",
        rubric:["Each paragraph has one job","No paragraph has more than five sentences","Each paragraph starts with its point","Read alone, my first sentences tell a visitor what the garden offers and how to join","Every fact from the starting text is still there"]},
       "A model is at the start of the next part."
     ]},

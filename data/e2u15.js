@@ -44,12 +44,12 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 380"><defs><marker id="e2u15-l1-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-sage" x="110" y="12" width="120" height="44" rx="10" stroke-width="2"/><text x="170" y="39" text-anchor="middle">Households</text><rect class="d-lup" x="110" y="324" width="120" height="44" rx="10" stroke-width="2"/><text x="170" y="351" text-anchor="middle">Firms</text><rect class="d-panel" x="6" y="148" width="132" height="84" rx="10" stroke-width="1.5"/><text x="72" y="174" text-anchor="middle">Market for</text><text x="72" y="192" text-anchor="middle">goods and</text><text x="72" y="210" text-anchor="middle">services</text><rect class="d-panel" x="202" y="148" width="132" height="84" rx="10" stroke-width="1.5"/><text x="268" y="174" text-anchor="middle">Market for</text><text x="268" y="192" text-anchor="middle">work, land</text><text x="268" y="210" text-anchor="middle">and capital</text><path class="d-ink" d="M112 50 Q60 70 60 144" fill="none" stroke-width="2.5" marker-end="url(#e2u15-l1-ar)"/><text class="s" x="80" y="100">spending</text><path class="d-ink" d="M60 236 Q60 310 110 330" fill="none" stroke-width="2.5" marker-end="url(#e2u15-l1-ar)"/><text class="s" x="84" y="282">sales</text><text class="s" x="84" y="298">revenue</text><path class="d-ink" d="M230 330 Q280 310 280 236" fill="none" stroke-width="2.5" marker-end="url(#e2u15-l1-ar)"/><text class="s" x="256" y="282" text-anchor="end">wages, rent,</text><text class="s" x="256" y="298" text-anchor="end">profits</text><path class="d-ink" d="M280 144 Q280 70 228 50" fill="none" stroke-width="2.5" marker-end="url(#e2u15-l1-ar)"/><text class="s" x="262" y="100" text-anchor="end">income</text></svg>', alt:"A circle of arrows. Households at the top send spending to the market for goods and services on the left, which passes it to firms at the bottom as sales revenue. Firms send wages, rent and profits through the market for work, land and capital on the right, which returns to households as income. Money flows counterclockwise around the circle.", cap:"The simplest circular flow. Money goes around one way; goods, services and work go around the other way."},
       "Follow the money around the circle. Households spend money in the goods market. That money becomes the firms’ sales revenue. Firms pay it out as wages, rent and profits in the factor market. Those payments become households’ income, which they spend again.",
       "Real things go the other way. Firms send goods and services to households. Households send their work to firms.",
-      {ex:"Lucía drives a bus in Lima. Each month the bus company pays her a wage: money flows from a firm to a household, and her work flows from her to the firm.\nShe spends part of her wage at a market stall that sells fruit. Money flows from a household to a firm, and fruit flows the other way.\nThe stall owner pays her helper and keeps the rest as profit. Both are household income again, so the circle continues.", label:"Example: one wage around the circle"}
+      {ex:"Suppose Lucía drives a bus in Lima. Each month the bus company pays her a wage: money flows from a firm to a household, and her work flows from her to the firm.\nShe spends part of her wage at a market stall that sells fruit. Money flows from a household to a firm, and fruit flows the other way.\nThe stall owner pays her helper and keeps the rest as profit. Both are household income again, so the circle continues.", label:"Example: one wage around the circle"}
     ]},
     {h:"Spending is income", body:[
       "The circle shows one of the most useful ideas in economics. **Every purchase is also someone’s income.** When you pay for a haircut, the money becomes income for the hairdresser and the salon owner. It may also pay rent to the building’s owner and taxes to the government.",
       "So add up all the spending on new goods and services in a country in a year. Then add up all the income earned from producing them. The two totals are the same. Both totals also equal the value of everything produced. Lesson 2 shows that statisticians use exactly this idea to measure an economy in three ways.",
-      {ex:"An imaginary island economy has one year of activity:\nHouseholds spend 70 million rupees on food, clothes and services.\nThe island government buys 20 million rupees of road repairs.\nFirms buy 10 million rupees of new fishing boats.\nTotal spending = 70 + 20 + 10 = 100 million rupees.\nThat 100 million is paid out as wages, rent, profits and taxes on production, so total income is also 100 million rupees.", label:"Example: spending equals income (invented figures)"},
+      {ex:"An imaginary island economy has one year of activity:\nHouseholds spend 70 million rupees on food, clothes and services.\nThe island government buys 20 million rupees of road repairs.\nFirms buy 10 million rupees of new fishing boats.\nTotal spending = 70 + 20 + 10 = 100 million rupees.\nThat 100 million is paid out as wages, rent, profits and taxes on production, so total income is also 100 million rupees.", label:"Example: spending equals income (practice figures)"},
       {key:"For the whole economy, total spending on new goods and services, total income from producing them, and the value of what is produced are three views of one total."},
       {h:"Your turn 1"},
       "Another imaginary economy. Households spend 450 billion naira, firms spend 120 billion on new machines and buildings, and the government buys 130 billion of services. In your notes, write the total spending and the total income. The answers are at the start of the next part."
@@ -105,7 +105,7 @@ ICA.addUnit({
       ["Firms → households, through the goods market","Goods and services","Real things flow from firms to the households that buy them."],
       ["Households → firms, through the factor market","Work, land and capital","Households supply the factors that firms use to produce."]
     ]},
-    {id:"e2u15-l1-x3", after:2, type:"number", q:"Invented figures. In one year, households in a small country spend 340 million euros on new goods and services. Firms spend 90 million on new equipment. The government buys 70 million of services. Ignoring trade, what is the country’s total **income** from producing these things?", answer:500, tol:0, unit:"million euros", why:"Total spending = 340 + 90 + 70 = **500 million euros**. Every euro spent on new goods and services is someone’s income, so total income is also 500 million.", wrongs:[
+    {id:"e2u15-l1-x3", after:2, type:"number", q:"Practice figures. In one year, households in a small country spend 340 million euros on new goods and services. Firms spend 90 million on new equipment. The government buys 70 million of services. Ignoring trade, what is the country’s total **income** from producing these things?", answer:500, tol:0, unit:"million euros", why:"Total spending = 340 + 90 + 70 = **500 million euros**. Every euro spent on new goods and services is someone’s income, so total income is also 500 million.", wrongs:[
       {v:340, why:"340 is household spending only. Firms’ and the government’s spending also become someone’s income."},
       {v:1000, why:"You counted the same money twice, once as spending and once as income. They are two views of the same 500 million, not two separate amounts."},
       {v:430, why:"You left out government spending. Payments to teachers or builders are income too."}
@@ -166,8 +166,8 @@ ICA.addUnit({
     {h:"Final goods and value added", body:[
       "A [[final-goods|final good or service]] is bought by its last user: a family buying shoes, a firm buying a new delivery van, a government buying a bridge. An [[intermediate-goods|intermediate good]] is used up to make something else: the leather in the shoes, the flour in bread, the fuel a taxi burns.",
       "If we added up every sale, we would count the leather twice: once when the tannery sells it, and again inside the price of the shoes. To avoid this **double counting**, statisticians add up [[value-added|value added]]: what each producer sells, minus what it bought from other producers.",
-      {fig:'<svg viewBox="0 0 340 318"><rect class="d-sage" x="40" y="200" width="120" height="60" stroke-width="2"/><text x="100" y="226" text-anchor="middle">Cocoa farm</text><text class="s" x="100" y="246" text-anchor="middle">adds 20</text><rect class="d-gold" x="40" y="110" width="120" height="90" stroke-width="2"/><text x="100" y="150" text-anchor="middle">Chocolate</text><text x="100" y="168" text-anchor="middle">maker</text><text class="s" x="100" y="188" text-anchor="middle">adds 30</text><rect class="d-lup" x="40" y="50" width="120" height="60" stroke-width="2"/><text x="100" y="76" text-anchor="middle">Shop</text><text class="s" x="100" y="96" text-anchor="middle">adds 20</text><path class="d-ink" d="M170 50 H184 V260 H170" fill="none" stroke-width="2"/><text x="194" y="142">Final price</text><text x="194" y="160">of chocolate:</text><text x="194" y="178">20 + 30 + 20</text><text x="194" y="196">= 70</text><text class="s" x="40" y="286">Adding every sale: 20 + 50 + 70 = 140.</text><text class="s" x="40" y="304">That counts some value twice.</text><text x="40" y="30">Value added (invented, in cedis)</text></svg>', alt:"A stack of three blocks. At the bottom, the cocoa farm adds 20. In the middle, the chocolate maker adds 30. At the top, the shop adds 20. A bracket beside the stack says the final price of the chocolate is 20 plus 30 plus 20, which is 70. A note below says that adding every sale, 20 plus 50 plus 70, gives 140, which is double counting.", cap:"Each producer’s value added stacks up to the price of the final good."},
-      {ex:"A cocoa farm in Ghana sells beans to a chocolate maker for 20 cedis. The maker sells chocolate bars to a shop for 50 cedis. The shop sells them to customers for 70 cedis.\nFarm: value added 20 (it bought nothing in this simple example).\nChocolate maker: 50 − 20 = 30.\nShop: 70 − 50 = 20.\nGDP contribution = 20 + 30 + 20 = **70 cedis**, the price of the final chocolate.", label:"Example: value added (invented figures)"},
+      {fig:'<svg viewBox="0 0 340 318"><rect class="d-sage" x="40" y="200" width="120" height="60" stroke-width="2"/><text x="100" y="226" text-anchor="middle">Cocoa farm</text><text class="s" x="100" y="246" text-anchor="middle">adds 20</text><rect class="d-gold" x="40" y="110" width="120" height="90" stroke-width="2"/><text x="100" y="150" text-anchor="middle">Chocolate</text><text x="100" y="168" text-anchor="middle">maker</text><text class="s" x="100" y="188" text-anchor="middle">adds 30</text><rect class="d-lup" x="40" y="50" width="120" height="60" stroke-width="2"/><text x="100" y="76" text-anchor="middle">Shop</text><text class="s" x="100" y="96" text-anchor="middle">adds 20</text><path class="d-ink" d="M170 50 H184 V260 H170" fill="none" stroke-width="2"/><text x="194" y="142">Final price</text><text x="194" y="160">of chocolate:</text><text x="194" y="178">20 + 30 + 20</text><text x="194" y="196">= 70</text><text class="s" x="40" y="286">Adding every sale: 20 + 50 + 70 = 140.</text><text class="s" x="40" y="304">That counts some value twice.</text><text x="40" y="30">Practice: value added, in cedis</text></svg>', alt:"A stack of three blocks. At the bottom, the cocoa farm adds 20. In the middle, the chocolate maker adds 30. At the top, the shop adds 20. A bracket beside the stack says the final price of the chocolate is 20 plus 30 plus 20, which is 70. A note below says that adding every sale, 20 plus 50 plus 70, gives 140, which is double counting.", cap:"Each producer’s value added stacks up to the price of the final good."},
+      {ex:"A cocoa farm in Ghana sells beans to a chocolate maker for 20 cedis. The maker sells chocolate bars to a shop for 50 cedis. The shop sells them to customers for 70 cedis.\nFarm: value added 20 (it bought nothing in this simple example).\nChocolate maker: 50 − 20 = 30.\nShop: 70 − 50 = 20.\nGDP contribution = 20 + 30 + 20 = **70 cedis**, the price of the final chocolate.", label:"Example: value added (practice figures)"},
       {h:"Your turn 1"},
       "A cotton farm sells cotton to a weaver for 15 pesos. The weaver sells cloth to a tailor for 40 pesos. The tailor sells a shirt to a customer for 100 pesos. In your notes, write each producer’s value added and the total. The answers are at the start of the next part."
     ]},
@@ -184,10 +184,10 @@ ICA.addUnit({
         "**Government purchases (G)**: governments buying goods and services, such as teachers’ work, medicines and roads.",
         "**Net exports (X − M)**: exports (goods and services sold abroad) minus imports (goods and services bought from abroad). See [[net-exports]]."
       ]},
-      {ex:"GDP = C + I + G + (X − M).\n\nAn invented country, in billions of rupees:\nC = 620, I = 210, G = 170, X = 250, M = 300.\nGDP = 620 + 210 + 170 + (250 − 300).\n    = 1,000 − 50.\n    = 950.", label:"Example: the expenditure approach", mono:true},
+      {ex:"GDP = C + I + G + (X − M).\n\nAn imaginary country, in billions of rupees:\nC = 620, I = 210, G = 170, X = 250, M = 300.\nGDP = 620 + 210 + 170 + (250 − 300).\n    = 1,000 − 50.\n    = 950.", label:"Example: the expenditure approach", mono:true},
       "Why are imports subtracted? Not because imports are bad. Imported goods are already inside C, I and G. A family that buys an imported television adds to C, but the television was produced abroad. Subtracting imports takes that foreign production out again, so GDP counts only what was produced at home.",
       {h:"Your turn 2"},
-      "An invented country, in billions of euros: C = 300, I = 90, G = 110, X = 160, M = 140. Work out GDP with the formula. You can use a calculator or the practice sheet (type `=300+90+110+160-140` in a cell). Write the answer in your notes. The answer is at the start of the next part.",
+      "An imaginary country, in billions of euros: C = 300, I = 90, G = 110, X = 160, M = 140. Work out GDP with the formula. You can use a calculator or the practice sheet (type `=300+90+110+160-140` in a cell). Write the answer in your notes. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: GDP from spending (practice sheet)"}
     ]},
     {h:"The income approach, and why the three agree", body:[
@@ -222,7 +222,7 @@ ICA.addUnit({
       {t:"Kenji buys shares in a railway company", why:"Buying shares changes who owns part of a company. Nothing new is produced."},
       {t:"A student receives a government grant", why:"A grant is a transfer payment. GDP counts what the student later buys with it, not the grant itself."}
     ]},
-    {id:"e2u15-l2-x2", after:1, type:"number", q:"Invented figures. A tea farm sells leaves to a factory for 60 shillings. The factory sells packed tea to a supermarket for 150 shillings. The supermarket sells it to shoppers for 210 shillings. What do these activities add to **GDP**?", answer:210, tol:0, unit:"shillings", why:"Value added: farm 60; factory 150 − 60 = 90; supermarket 210 − 150 = 60. Total 60 + 90 + 60 = **210 shillings**, the price of the final tea.", wrongs:[
+    {id:"e2u15-l2-x2", after:1, type:"number", q:"Practice figures. A tea farm sells leaves to a factory for 60 shillings. The factory sells packed tea to a supermarket for 150 shillings. The supermarket sells it to shoppers for 210 shillings. What do these activities add to **GDP**?", answer:210, tol:0, unit:"shillings", why:"Value added: farm 60; factory 150 − 60 = 90; supermarket 210 − 150 = 60. Total 60 + 90 + 60 = **210 shillings**, the price of the final tea.", wrongs:[
       {v:420, why:"420 adds every sale (60 + 150 + 210). The leaves and the packed tea are counted twice."},
       {v:60, why:"60 is only the farm’s value added (or the supermarket’s). Add every stage."},
       {v:150, why:"150 is the factory’s selling price, an intermediate sale. GDP counts value up to the final sale."}
@@ -235,7 +235,7 @@ ICA.addUnit({
       {t:"A couple buys a newly built apartment", b:1, why:"New homes count as investment, not consumption, in the national accounts."},
       {t:"Visitors from abroad pay for hotel rooms and guided tours", b:3, why:"Services sold to people from other countries are exports, even though the tourists buy them inside the country."}
     ]},
-    {id:"e2u15-l2-x4", after:3, type:"number", q:"Invented figures, in billions of naira: consumption 5,400, investment 1,300, government purchases 900, exports 1,700, imports 2,100. What is GDP?", answer:7200, tol:0, unit:"billion naira", why:"GDP = C + I + G + (X − M) = 5,400 + 1,300 + 900 + (1,700 − 2,100) = 7,600 − 400 = **7,200 billion naira**.", wrongs:[
+    {id:"e2u15-l2-x4", after:3, type:"number", q:"Practice figures, in billions of naira: consumption 5,400, investment 1,300, government purchases 900, exports 1,700, imports 2,100. What is GDP?", answer:7200, tol:0, unit:"billion naira", why:"GDP = C + I + G + (X − M) = 5,400 + 1,300 + 900 + (1,700 − 2,100) = 7,600 − 400 = **7,200 billion naira**.", wrongs:[
       {v:11400, why:"You added imports instead of subtracting them. Imports are taken away because they were produced abroad."},
       {v:9300, why:"You added exports but did not subtract imports."},
       {v:7600, why:"7,600 is C + I + G only. Add net exports, which here are −400."}
@@ -294,11 +294,11 @@ ICA.addUnit({
     ]},
     {h:"Real GDP with a base year", body:[
       "To build real GDP, statisticians choose a [[base-year|base year]]: a reference year whose prices are used to value every other year’s output. In the base year itself, nominal GDP and real GDP are the same.",
-      {ex:"An invented economy makes rice and haircuts. The base year is 2020. Prices are in rupees.\n\n2020: 500 bags of rice at 40, and 200 haircuts at 50.\nNominal 2020 = 500 × 40 + 200 × 50 = 30,000.\nReal 2020 (base year) = 30,000.\n\n2025: 550 bags at 50, and 220 haircuts at 60.\nNominal 2025 = 550 × 50 + 220 × 60 = 40,700.\nReal 2025 = 550 × 40 + 220 × 50 = 33,000 (quantities of 2025, prices of 2020).", label:"Example: real GDP at base-year prices", mono:true},
+      {ex:"An imaginary economy makes rice and haircuts. The base year is 2020. Prices are in rupees.\n\n2020: 500 bags of rice at 40, and 200 haircuts at 50.\nNominal 2020 = 500 × 40 + 200 × 50 = 30,000.\nReal 2020 (base year) = 30,000.\n\n2025: 550 bags at 50, and 220 haircuts at 60.\nNominal 2025 = 550 × 50 + 220 × 60 = 40,700.\nReal 2025 = 550 × 40 + 220 × 50 = 33,000 (quantities of 2025, prices of 2020).", label:"Example: real GDP at base-year prices", mono:true},
       "Nominal GDP rose from 30,000 to 40,700. But most of that rise came from higher prices. Valued at 2020 prices, output rose only from 30,000 to 33,000.",
-      {fig:'<svg viewBox="0 0 340 260"><text x="10" y="22">Invented economy (rupees)</text><line class="d-ink" x1="40" y1="220" x2="330" y2="220" stroke-width="1.5"/><rect class="d-soft" x="60" y="132" width="60" height="88" stroke-width="1.5"/><text x="90" y="124" text-anchor="middle">30,000</text><text class="s" x="90" y="240" text-anchor="middle">2020</text><text class="s" x="90" y="254" text-anchor="middle">nominal = real</text><rect class="d-gold" x="170" y="101" width="60" height="119" stroke-width="1.5"/><text x="200" y="93" text-anchor="middle">40,700</text><text class="s" x="200" y="240" text-anchor="middle">2025</text><text class="s" x="200" y="254" text-anchor="middle">nominal</text><rect class="d-sage" x="250" y="123" width="60" height="97" stroke-width="1.5"/><text x="280" y="115" text-anchor="middle">33,000</text><text class="s" x="280" y="240" text-anchor="middle">2025</text><text class="s" x="280" y="254" text-anchor="middle">real</text><text class="s" x="10" y="50">The gap between the two 2025 bars</text><text class="s" x="10" y="66">is the effect of higher prices.</text></svg>', alt:"Three bars. 2020, where nominal equals real: 30,000. 2025 nominal: 40,700. 2025 real: 33,000. A note says the gap between the two 2025 bars is the effect of higher prices.", cap:"Nominal GDP rose much more than real GDP, because prices rose."},
+      {fig:'<svg viewBox="0 0 340 260"><text x="10" y="22">Imaginary economy (rupees)</text><line class="d-ink" x1="40" y1="220" x2="330" y2="220" stroke-width="1.5"/><rect class="d-soft" x="60" y="132" width="60" height="88" stroke-width="1.5"/><text x="90" y="124" text-anchor="middle">30,000</text><text class="s" x="90" y="240" text-anchor="middle">2020</text><text class="s" x="90" y="254" text-anchor="middle">nominal = real</text><rect class="d-gold" x="170" y="101" width="60" height="119" stroke-width="1.5"/><text x="200" y="93" text-anchor="middle">40,700</text><text class="s" x="200" y="240" text-anchor="middle">2025</text><text class="s" x="200" y="254" text-anchor="middle">nominal</text><rect class="d-sage" x="250" y="123" width="60" height="97" stroke-width="1.5"/><text x="280" y="115" text-anchor="middle">33,000</text><text class="s" x="280" y="240" text-anchor="middle">2025</text><text class="s" x="280" y="254" text-anchor="middle">real</text><text class="s" x="10" y="50">The gap between the two 2025 bars</text><text class="s" x="10" y="66">is the effect of higher prices.</text></svg>', alt:"Three bars. 2020, where nominal equals real: 30,000. 2025 nominal: 40,700. 2025 real: 33,000. A note says the gap between the two 2025 bars is the effect of higher prices.", cap:"Nominal GDP rose much more than real GDP, because prices rose."},
       {h:"Your turn 1"},
-      "Another invented economy makes bread and bus rides, with base year 2020 (prices in euros). In 2020: 1,000 loaves at 3 and 500 rides at 2. In 2025: 1,100 loaves at 4 and 600 rides at 2.50. In your notes, work out nominal GDP for both years and real GDP for 2025. The answers are at the start of the next part."
+      "Another imaginary economy makes bread and bus rides, with base year 2020 (prices in euros). In 2020: 1,000 loaves at 3 and 500 rides at 2. In 2025: 1,100 loaves at 4 and 600 rides at 2.50. In your notes, work out nominal GDP for both years and real GDP for 2025. The answers are at the start of the next part."
     ]},
     {h:"Using a price index", body:[
       "**Answers to Your turn 1.** Nominal 2020 = 1,000 × 3 + 500 × 2 = **4,000**. Nominal 2025 = 1,100 × 4 + 600 × 2.50 = **5,900**. Real 2025 = 1,100 × 3 + 600 × 2 = **4,500** (2025 quantities at 2020 prices).",
@@ -312,7 +312,7 @@ ICA.addUnit({
       {ex:"Growth rate = (new value − old value) ÷ old value × 100.\n\nReal GDP, rice-and-haircuts economy:\n(33,000 − 30,000) ÷ 30,000 × 100 = 10%.\n\nNominal GDP, same economy:\n(40,700 − 30,000) ÷ 30,000 × 100 ≈ 35.7%.", label:"Example: a growth rate", mono:true},
       "[[economic-growth|Economic growth]] in the news almost always means the growth rate of **real** GDP. If a report says “the economy grew 3%”, it means real GDP was 3% higher than in the period before.",
       {h:"Your turn 2"},
-      "Real GDP in an invented country was 800 billion pesos last year and 824 billion this year. What was the growth rate? Use the formula, a calculator or the practice sheet (type `=(824-800)/800*100`). The answer is at the start of the next part.",
+      "Say a country’s real GDP was 800 billion pesos last year and is 824 billion this year. What was the growth rate? Use the formula, a calculator or the practice sheet (type `=(824-800)/800*100`). The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: a growth rate (practice sheet)"}
     ]},
     {h:"A quick shortcut, and its limits", body:[
@@ -336,23 +336,23 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u15-l3-x1", after:0, type:"mcq", q:"An invented country grows exactly the same harvest and makes exactly the same goods as last year, but every price is 6% higher. What happens?", options:[
+    {id:"e2u15-l3-x1", after:0, type:"mcq", q:"An imaginary country grows exactly the same harvest and makes exactly the same goods as last year, but every price is 6% higher. What happens?", options:[
       {t:"Nominal GDP rises about 6%; real GDP does not change", ok:true, why:"Right. Nominal GDP includes the price rise. Real GDP uses fixed prices, so with the same quantities it stays the same."},
       {t:"Real GDP rises about 6%; nominal GDP does not change", why:"This is the wrong way round. Nominal GDP follows prices; real GDP follows quantities."},
       {t:"Both rise about 6%", why:"Real GDP values output at fixed base-year prices, so a price rise alone does not change it."},
       {t:"Neither changes", why:"Nominal GDP is measured at current prices, so it rises when prices rise."}
     ]},
-    {id:"e2u15-l3-x2", after:1, type:"number", q:"Invented economy, base year 2020. In 2020, apples cost 2 and bicycles cost 100. In 2024 it makes 1,500 apples (price 3) and 40 bicycles (price 130). What is **real** GDP in 2024, at 2020 prices?", answer:7000, tol:0, unit:"", why:"Real GDP uses 2024 quantities and 2020 prices: 1,500 × 2 + 40 × 100 = 3,000 + 4,000 = **7,000**.", wrongs:[
+    {id:"e2u15-l3-x2", after:1, type:"number", q:"Practice figures, with base year 2020. In 2020, apples cost 2 and bicycles cost 100. In 2024 the economy makes 1,500 apples (price 3) and 40 bicycles (price 130). What is **real** GDP in 2024, at 2020 prices?", answer:7000, tol:0, unit:"", why:"Real GDP uses 2024 quantities and 2020 prices: 1,500 × 2 + 40 × 100 = 3,000 + 4,000 = **7,000**.", wrongs:[
       {v:9700, why:"9,700 is nominal GDP for 2024 (1,500 × 3 + 40 × 130). Real GDP uses base-year prices."},
       {v:3000, why:"3,000 is only the apples. Add the bicycles at their 2020 price."},
       {v:102, why:"You added the prices instead of multiplying each quantity by its base-year price."}
     ]},
-    {id:"e2u15-l3-x3", after:2, type:"number", q:"An invented country’s nominal GDP this year is 1,500 billion pesos. Its GDP deflator is 125 (base year = 100). What is real GDP, in base-year pesos?", answer:1200, tol:0, unit:"billion pesos", why:"Real GDP = nominal ÷ (deflator ÷ 100) = 1,500 ÷ 1.25 = **1,200 billion pesos**.", wrongs:[
+    {id:"e2u15-l3-x3", after:2, type:"number", q:"Suppose a country’s nominal GDP this year is 1,500 billion pesos. Its GDP deflator is 125 (base year = 100). What is real GDP, in base-year pesos?", answer:1200, tol:0, unit:"billion pesos", why:"Real GDP = nominal ÷ (deflator ÷ 100) = 1,500 ÷ 1.25 = **1,200 billion pesos**.", wrongs:[
       {v:1875, why:"You multiplied by 1.25 instead of dividing. To remove price rises, divide."},
       {v:1125, why:"You subtracted 25% of 1,500. Dividing by 1.25 is not the same as taking away 25%."},
       {v:12, why:"You divided by 125 without turning it into 1.25 first."}
     ]},
-    {id:"e2u15-l3-x4", after:3, type:"number", q:"Real GDP in an invented country was 2,000 billion rand last year and 2,050 billion rand this year. What was the real growth rate, in percent?", answer:2.5, tol:0.01, unit:"%", why:"(2,050 − 2,000) ÷ 2,000 × 100 = 50 ÷ 2,000 × 100 = **2.5%**.", wrongs:[
+    {id:"e2u15-l3-x4", after:3, type:"number", q:"Say a country’s real GDP was 2,000 billion rand last year and is 2,050 billion rand this year. What was the real growth rate, in percent?", answer:2.5, tol:0.01, unit:"%", why:"(2,050 − 2,000) ÷ 2,000 × 100 = 50 ÷ 2,000 × 100 = **2.5%**.", wrongs:[
       {v:50, why:"50 is the change in billions, not the growth rate. Divide by the old value and multiply by 100."},
       {v:2.44, tol:0.01, why:"You divided by the new value (2,050). Growth rates divide by the old value."},
       {v:102.5, tol:0.01, why:"102.5 is this year as a percentage of last year. Subtract 100 to get the growth rate."}
@@ -363,7 +363,7 @@ ICA.addUnit({
       {t:"Subtract last year’s real GDP from this year’s", why:"This gives the change in real output."},
       {t:"Divide the change by last year’s real GDP and multiply by 100", why:"This turns the change into a percentage growth rate."}
     ]},
-    {id:"e2u15-l3-x6", after:4, type:"spot", q:"A news paragraph about an invented country, where prices rose 40% last year. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
+    {id:"e2u15-l3-x6", after:4, type:"spot", q:"A news paragraph about an imaginary country, where prices rose 40% last year. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"Nominal GDP rose 47% last year.", flag:false, why:"A plain statement of a nominal figure. Nothing wrong with reporting it."},
       " ",
       {t:"So the economy produced almost half as much again as the year before.", flag:true, why:"Wrong. Most of the 47% is higher prices. Real growth was about 1.47 ÷ 1.40 − 1 = 5%."},
@@ -407,10 +407,10 @@ ICA.addUnit({
       {lead:"A big economy is not the same as a rich one."},
       "Total GDP tells you the size of an economy. It is useful for some questions, such as how much tax a government could raise in total, or how large a market is. But a country with many people will usually have a large GDP even if most people are poor.",
       "To compare living standards, economists divide GDP by the number of people. The result is [[gdp-per-capita|GDP per person]], also called GDP per capita (see [[per-capita]]).",
-      {ex:"Country A: GDP 800 billion, population 40 million.\nGDP per person = 800,000,000,000 ÷ 40,000,000 = 20,000.\n\nCountry B: GDP 200 billion, population 5 million.\nGDP per person = 200,000,000,000 ÷ 5,000,000 = 40,000.\n\nA’s economy is four times larger, but B produces twice as much per person.", label:"Example: GDP per person (invented figures, one currency)", mono:true},
+      {ex:"Country A: GDP 800 billion, population 40 million.\nGDP per person = 800,000,000,000 ÷ 40,000,000 = 20,000.\n\nCountry B: GDP 200 billion, population 5 million.\nGDP per person = 200,000,000,000 ÷ 5,000,000 = 40,000.\n\nA’s economy is four times larger, but B produces twice as much per person.", label:"Example: GDP per person (practice figures, one currency)", mono:true},
       "Growth works the same way. If real GDP grows 3% in a year but the population grows 2%, real GDP per person grows only about 1% (exactly 1.03 ÷ 1.02 − 1 ≈ 0.98%). When a population grows fast, the economy has to grow fast just for the average person to stay level.",
       {h:"Your turn 1"},
-      "An invented country has real GDP of 3,600 billion pesos and 120 million people. Another has 450 billion pesos and 9 million people. In your notes, work out GDP per person for each, and say which is higher. The answers are at the start of the next part."
+      "Suppose one country has real GDP of 3,600 billion pesos and 120 million people. Another has 450 billion pesos and 9 million people. In your notes, work out GDP per person for each, and say which is higher. The answers are at the start of the next part."
     ]},
     {h:"Comparing countries with different money", body:[
       "**Answers to Your turn 1.** First country: 3,600 billion ÷ 120 million = **30,000 pesos** per person. Second: 450 billion ÷ 9 million = **50,000 pesos** per person. The smaller economy has the higher GDP per person.",
@@ -423,7 +423,7 @@ ICA.addUnit({
     ]},
     {h:"An average can hide a lot", body:[
       "GDP per person is an **average** (a mean). It says nothing about how income is shared. In one country, a few people may earn a great deal while most earn very little. Another country may have more equal incomes. Both can have the same GDP per person.",
-      {ex:"Five households in an invented village earn (in thousands of euros a year): 10, 12, 15, 18 and 95.\nMean (average) = (10 + 12 + 15 + 18 + 95) ÷ 5 = 150 ÷ 5 = 30.\nMedian (the middle value when sorted) = 15.\n\nFour of the five households earn less than the mean. One high income pulls the mean up.", label:"Example: mean and median"},
+      {ex:"Five households in an imaginary village earn (in thousands of euros a year): 10, 12, 15, 18 and 95.\nMean (average) = (10 + 12 + 15 + 18 + 95) ÷ 5 = 150 ÷ 5 = 30.\nMedian (the middle value when sorted) = 15.\n\nFour of the five households earn less than the mean. One high income pulls the mean up.", label:"Example: mean and median"},
       "That is why many reports also give **median** household income: the income of the household in the middle. They also give measures of inequality such as the [[gini-coefficient|Gini coefficient]], which you met in Sociology ({{measuring-inequality|Unit 3}}).",
       {tip:"When you see “income per person rose 3%”, ask: did it rise for most people, or mostly for those at the top? The average alone cannot tell you."}
     ]},
@@ -456,17 +456,17 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u15-l4-x1", after:0, type:"number", q:"An invented country has GDP of 1,200 billion yen and a population of 8 million. What is its GDP per person, in yen?", answer:150000, tol:0, unit:"yen", why:"1,200 billion ÷ 8 million = 1,200,000,000,000 ÷ 8,000,000 = **150,000 yen** per person.", wrongs:[
+    {id:"e2u15-l4-x1", after:0, type:"number", q:"An imaginary country has GDP of 1,200 billion yen and a population of 8 million. What is its GDP per person, in yen?", answer:150000, tol:0, unit:"yen", why:"1,200 billion ÷ 8 million = 1,200,000,000,000 ÷ 8,000,000 = **150,000 yen** per person.", wrongs:[
       {v:150, why:"You divided 1,200 by 8 without the billions and millions. A billion is a thousand millions, so multiply by 1,000."},
       {v:150000000, why:"You divided by 8 thousand instead of 8 million. Check the zeros: 8 million is 8,000,000."},
       {v:9600, why:"You multiplied instead of dividing. GDP per person is GDP divided by population."}
     ]},
-    {id:"e2u15-l4-x2", after:0, type:"number", q:"An invented country’s real GDP grows 2.5% in a year, while its population grows 3%. Using the quick shortcut, by about how much does real GDP per person change, in percent?", answer:-0.5, tol:0.05, unit:"%", why:"Per-person growth ≈ GDP growth − population growth = 2.5 − 3 = **−0.5%**. The economy grew, but not as fast as the number of people, so the average person has a little less. (Exact: 1.025 ÷ 1.03 − 1 ≈ −0.49%.)", wrongs:[
+    {id:"e2u15-l4-x2", after:0, type:"number", q:"Suppose a country’s real GDP grows 2.5% in a year, while its population grows 3%. Using the quick shortcut, by about how much does real GDP per person change, in percent?", answer:-0.5, tol:0.05, unit:"%", why:"Per-person growth ≈ GDP growth − population growth = 2.5 − 3 = **−0.5%**. The economy grew, but not as fast as the number of people, so the average person has a little less. (Exact: 1.025 ÷ 1.03 − 1 ≈ −0.49%.)", wrongs:[
       {v:0.5, tol:0.05, why:"The sign is wrong. The population grew faster than GDP, so GDP per person fell."},
       {v:5.5, tol:0.05, why:"You added population growth. More people means the output is shared among more, so subtract."},
       {v:2.5, tol:0.05, why:"2.5% is total GDP growth. Take away population growth to get growth per person."}
     ]},
-    {id:"e2u15-l4-x3", after:2, type:"mcq", q:"Two invented countries have the same GDP per person. In Country X, median household income is close to the mean. In Country Y, median income is far below the mean. What does this suggest?", options:[
+    {id:"e2u15-l4-x3", after:2, type:"mcq", q:"Two imaginary countries have the same GDP per person. In Country X, median household income is close to the mean. In Country Y, median income is far below the mean. What does this suggest?", options:[
       {t:"Income is shared much more unequally in Country Y", ok:true, why:"Right. A median far below the mean means a few very high incomes are pulling the average up."},
       {t:"Country Y produces less per person than Country X does", why:"They have the same GDP per person. The difference is in how income is shared, not in total output."},
       {t:"Country X has more unpaid work", why:"Mean and median income say nothing directly about unpaid work."},
@@ -486,7 +486,7 @@ ICA.addUnit({
       ["How well off is the household in the middle?","Median household income","The median is not pulled up by a few very high incomes."],
       ["How do incomes, health and education compare?","Human Development Index","The HDI combines income with life expectancy and education."]
     ]},
-    {id:"e2u15-l4-x6", after:5, type:"spot", q:"A speech about an invented country. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
+    {id:"e2u15-l4-x6", after:5, type:"spot", q:"A speech about an imaginary country. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"Our GDP is the third largest in the region,", flag:false, why:"A statement about total size. Fine, if it is true."},
       " ",
       {t:"so our people are the third richest in the region.", flag:true, why:"Wrong. Total GDP does not tell you income per person. A country with many people can have a large GDP and low income per person."},
@@ -602,7 +602,7 @@ ICA.addUnit({
       {t:"Nurses take a training course in new procedures", b:1, why:"Training builds workers’ skills: human capital."},
       {t:"Shops start using a new, faster system to track stock", b:2, why:"A better way of organizing work is a kind of technology."}
     ]},
-    {id:"e2u15-l5-x4", after:3, type:"mcq", q:"An invented country keeps adding more and more machines, but its number of workers, their skills and its technology stay the same. What does the idea of diminishing returns predict?", options:[
+    {id:"e2u15-l5-x4", after:3, type:"mcq", q:"Suppose a country keeps adding more and more machines, but its number of workers, their skills and its technology stay the same. What does the idea of diminishing returns predict?", options:[
       {t:"Each extra machine adds less output than the one before, so growth slows", ok:true, why:"Correct. With the same workers and methods, extra machines are used less and less, so they add less and less."},
       {t:"Output grows faster and faster", why:"That would need rising returns. With fixed workers and technology, returns to extra capital fall."},
       {t:"Output stops growing at once", why:"Extra machines still add something at first; they just add less each time."},
@@ -657,7 +657,7 @@ ICA.addUnit({
     {h:"Productivity for a whole economy", body:[
       "**Answer to Your turn 1.** Hours = 10 × 36 = 360. Productivity = 1,800 ÷ 360 = **5 calls per hour**.",
       "For a whole economy, output is real GDP, and input is the total hours worked by everyone in jobs.",
-      {ex:"An invented economy: real GDP 900 billion pesos.\n50 million workers, each working 1,600 hours a year.\nTotal hours = 50 million × 1,600 = 80 billion hours.\nProductivity = 900 billion ÷ 80 billion = 11.25 pesos of output per hour.", label:"Example: productivity of a whole economy", mono:true},
+      {ex:"An imaginary economy: real GDP 900 billion pesos.\n50 million workers, each working 1,600 hours a year.\nTotal hours = 50 million × 1,600 = 80 billion hours.\nProductivity = 900 billion ÷ 80 billion = 11.25 pesos of output per hour.", label:"Example: productivity of a whole economy", mono:true},
       "Why per hour and not per worker? Working hours differ a lot between countries and over time. In some countries many people work part-time; in others the normal working week is long. Output per worker would make long-hours countries look more productive than they are. Output per hour compares like with like.",
       "Productivity growth is a rate, like GDP growth. If output per hour grows 2% a year, the rule of 70 from Lesson 5 says it doubles in about 35 years. Over a working life, that is the difference between a parent’s and a child’s standard of living.",
       {tip:"Statistics offices and the OECD publish labor productivity as “GDP per hour worked”. When you see a ranking, check whether it is per hour or per worker."}
@@ -678,8 +678,8 @@ ICA.addUnit({
       ]},
       "Some growth cannot be explained by more machines and more skills. Economists call this part [[total-factor-productivity|total factor productivity]]. It mostly comes from better technology and better ways of working.",
       "There is one more source. Productivity is very different in different parts of an economy. When workers move from a low-productivity activity to a high-productivity one, average productivity rises, even if nothing changes inside each activity. Much of the fast growth in East Asia came this way, as people moved from small farms into factories and modern services.",
-      {ex:"An invented economy has 100 workers, all working the same hours.\nFarm output per hour: 2. Factory output per hour: 6.\n\nBefore: 60 on farms, 40 in factories.\nAverage = (60 × 2 + 40 × 6) ÷ 100 = 3.6.\n\nAfter: 30 on farms, 70 in factories.\nAverage = (30 × 2 + 70 × 6) ÷ 100 = 4.8.\n\nAverage productivity rose by a third, with no change inside farms or factories.", label:"Example: moving to more productive work", mono:true},
-      {fig:'<svg viewBox="0 0 340 250"><text x="10" y="22">Workers per 100 (invented)</text><text class="s" x="10" y="50">Before</text><rect class="d-sage" x="70" y="36" width="150" height="28" stroke-width="1.5"/><text x="145" y="55" text-anchor="middle">Farms 60</text><rect class="d-lup" x="220" y="36" width="100" height="28" stroke-width="1.5"/><text x="270" y="55" text-anchor="middle">Factories 40</text><text class="s" x="70" y="84">average output per hour: 3.6</text><text class="s" x="10" y="124">After</text><rect class="d-sage" x="70" y="110" width="75" height="28" stroke-width="1.5"/><text x="107" y="129" text-anchor="middle">Farms 30</text><rect class="d-lup" x="145" y="110" width="175" height="28" stroke-width="1.5"/><text x="232" y="129" text-anchor="middle">Factories 70</text><text class="s" x="70" y="158">average output per hour: 4.8</text><text class="s" x="10" y="198">Farm work: 2 per hour</text><text class="s" x="10" y="216">Factory work: 6 per hour</text><text class="s" x="10" y="234">Only the mix of jobs changed.</text></svg>', alt:"Two horizontal bars of 100 workers. Before: 60 on farms and 40 in factories, average output per hour 3.6. After: 30 on farms and 70 in factories, average output per hour 4.8. Notes say farm work produces 2 per hour, factory work 6 per hour, and only the mix of jobs changed.", cap:"Moving workers into more productive activities raises the average."}
+      {ex:"An imaginary economy has 100 workers, all working the same hours.\nFarm output per hour: 2. Factory output per hour: 6.\n\nBefore: 60 on farms, 40 in factories.\nAverage = (60 × 2 + 40 × 6) ÷ 100 = 3.6.\n\nAfter: 30 on farms, 70 in factories.\nAverage = (30 × 2 + 70 × 6) ÷ 100 = 4.8.\n\nAverage productivity rose by a third, with no change inside farms or factories.", label:"Example: moving to more productive work", mono:true},
+      {fig:'<svg viewBox="0 0 340 250"><text x="10" y="22">Workers per 100 (practice figures)</text><text class="s" x="10" y="50">Before</text><rect class="d-sage" x="70" y="36" width="150" height="28" stroke-width="1.5"/><text x="145" y="55" text-anchor="middle">Farms 60</text><rect class="d-lup" x="220" y="36" width="100" height="28" stroke-width="1.5"/><text x="270" y="55" text-anchor="middle">Factories 40</text><text class="s" x="70" y="84">average output per hour: 3.6</text><text class="s" x="10" y="124">After</text><rect class="d-sage" x="70" y="110" width="75" height="28" stroke-width="1.5"/><text x="107" y="129" text-anchor="middle">Farms 30</text><rect class="d-lup" x="145" y="110" width="175" height="28" stroke-width="1.5"/><text x="232" y="129" text-anchor="middle">Factories 70</text><text class="s" x="70" y="158">average output per hour: 4.8</text><text class="s" x="10" y="198">Farm work: 2 per hour</text><text class="s" x="10" y="216">Factory work: 6 per hour</text><text class="s" x="10" y="234">Only the mix of jobs changed.</text></svg>', alt:"Two horizontal bars of 100 workers. Before: 60 on farms and 40 in factories, average output per hour 3.6. After: 30 on farms and 70 in factories, average output per hour 4.8. Notes say farm work produces 2 per hour, factory work 6 per hour, and only the mix of jobs changed.", cap:"Moving workers into more productive activities raises the average."}
     ]},
     {h:"Hard to measure", body:[
       "Productivity is easy to measure for chairs or loaves. It is much harder for many services. How do you measure the output of a teacher, a doctor or a software designer? Statistics offices often measure services by what they cost, which can hide real improvements.",
@@ -778,10 +778,10 @@ ICA.addUnit({
     {h:"What counts as a recession?", body:[
       "A common rule of thumb says a recession is **two quarters in a row of falling real GDP**. (A quarter is three months.) This is sometimes called a “technical recession”. It is simple and easy to check, so news reports use it often, especially in countries without an official dating body.",
       {table:[["Quarter","Real GDP growth on the previous quarter"],["Q1","+0.4%"],["Q2","−0.2%"],["Q3","+0.1%"],["Q4","−0.3%"],["Q1 next year","−0.5%"],["Q2 next year","+0.2%"]]},
-      {ex:"In the invented table, Q2 alone fell, then Q3 rose, so that is not two in a row.\nQ4 and Q1 of the next year both fell: two quarters in a row.\nBy the rule of thumb, a technical recession covered Q4 and Q1. The peak was Q3 and the trough was Q1 of the next year.", label:"Example: reading quarterly growth"},
+      {ex:"In this practice table, Q2 alone fell, then Q3 rose, so that is not two in a row.\nQ4 and Q1 of the next year both fell: two quarters in a row.\nBy the rule of thumb, a technical recession covered Q4 and Q1. The peak was Q3 and the trough was Q1 of the next year.", label:"Example: reading quarterly growth"},
       "The rule has weaknesses. A very sharp fall that lasts only one quarter does not count. Two small falls, while jobs keep growing, do count. And quarterly GDP figures are often revised later (Lesson 12), so a technical recession can appear or disappear after the fact.",
       {h:"Your turn 1"},
-      "Quarterly real GDP growth in an invented country: Q1 −0.1%, Q2 +0.3%, Q3 −0.6%, Q4 −1.2%, next Q1 −0.2%, next Q2 +0.5%. In your notes, write which quarters form a technical recession, and name the peak and the trough. The answers are at the start of the next part."
+      "Quarterly real GDP growth in an imaginary country: Q1 −0.1%, Q2 +0.3%, Q3 −0.6%, Q4 −1.2%, next Q1 −0.2%, next Q2 +0.5%. In your notes, write which quarters form a technical recession, and name the peak and the trough. The answers are at the start of the next part."
     ]},
     {h:"Who decides, and how", body:[
       "**Answers to Your turn 1.** Q3, Q4 and the next Q1 all fell: three quarters in a row, so a technical recession. The **peak** was Q2 (the last quarter before the falls) and the **trough** was the next Q1 (the last fall before growth returned).",
@@ -794,7 +794,7 @@ ICA.addUnit({
     {h:"Recessions and depressions", body:[
       "There is no agreed definition of an [[economic-depression|economic depression]]. The word means a very deep and long downturn. The best-known case is the [[great-depression|Great Depression]] of the 1930s, when output fell sharply and unemployment rose to very high levels in many countries for several years.",
       "Most recessions are much smaller. Real GDP may fall by a few percent, and the economy recovers within one or two years. But some recessions leave lasting damage, especially after financial crises, such as the [[global-financial-crisis|global financial crisis]] of 2008.",
-      {ex:"Two invented recessions.\nRecession A: real GDP falls from 1,000 to 970 over two quarters, then recovers within a year. Depth: (970 − 1,000) ÷ 1,000 × 100 = −3%.\nRecession B: real GDP falls from 1,000 to 880 over three years, and unemployment stays very high. Depth: −12%.\nA is a typical recession. B is deep and long enough that many people would call it a depression.", label:"Example: depth and duration"},
+      {ex:"Imagine two recessions.\nRecession A: real GDP falls from 1,000 to 970 over two quarters, then recovers within a year. Depth: (970 − 1,000) ÷ 1,000 × 100 = −3%.\nRecession B: real GDP falls from 1,000 to 880 over three years, and unemployment stays very high. Depth: −12%.\nA is a typical recession. B is deep and long enough that many people would call it a depression.", label:"Example: depth and duration"},
     ]},
     {h:"What causes recessions?", body:[
       "Recessions start in different ways. Economists group the causes into a few kinds of **shock**: a sudden event that changes spending or production.",
@@ -831,7 +831,7 @@ ICA.addUnit({
       {t:"−2.5%, +1.8%, +0.9%, +0.6%, +0.5%", why:"Only one quarter fell, even though it fell sharply. The rule of thumb needs two in a row."},
       {t:"+0.1%, +0.1%, 0.0%, +0.2%, +0.3%", why:"Growth of 0.0% is flat, not a fall. No quarter fell here."}
     ]},
-    {id:"e2u15-l7-x3", after:1, type:"number", q:"An invented country’s real GDP was 500 billion at the peak and 485 billion at the trough. By what percentage did real GDP fall from peak to trough? (Give a negative number.)", answer:-3, tol:0.01, unit:"%", why:"(485 − 500) ÷ 500 × 100 = −15 ÷ 500 × 100 = **−3%**.", wrongs:[
+    {id:"e2u15-l7-x3", after:1, type:"number", q:"Say a country’s real GDP was 500 billion at the peak and 485 billion at the trough. By what percentage did real GDP fall from peak to trough? (Give a negative number.)", answer:-3, tol:0.01, unit:"%", why:"(485 − 500) ÷ 500 × 100 = −15 ÷ 500 × 100 = **−3%**.", wrongs:[
       {v:3, tol:0.01, why:"The size is right, but it is a fall, so the answer is negative."},
       {v:-15, tol:0.01, why:"−15 is the fall in billions, not a percentage. Divide by 500 and multiply by 100."},
       {v:-3.09, tol:0.01, why:"You divided by the trough (485). Percentage changes divide by the starting value, the peak."}
@@ -842,7 +842,7 @@ ICA.addUnit({
       ["Japan","Cabinet Office (ESRI)","Japan’s government dates its cycle using a monthly index of activity."],
       ["Brazil","CODACE at the Getulio Vargas Foundation","A committee of economists dates Brazil’s cycle."]
     ]},
-    {id:"e2u15-l7-x5", after:2, type:"mcq", q:"In an invented country, real GDP falls in one quarter, then rises a little in the next. But jobs, incomes and factory output fall sharply for eight months across most industries. Using the NBER’s approach, what is the best conclusion?", options:[
+    {id:"e2u15-l7-x5", after:2, type:"mcq", q:"Imagine that real GDP falls in one quarter, then rises a little in the next. But jobs, incomes and factory output fall sharply for eight months across most industries. Using the NBER’s approach, what is the best conclusion?", options:[
       {t:"It can be a recession, because the fall is deep, widespread and lasts more than a few months", ok:true, why:"Right. The NBER weighs depth, diffusion and duration across many measures, rather than two quarters of GDP."},
       {t:"It cannot be a recession, because GDP did not fall for two quarters in a row", why:"That is the rule of thumb. The NBER does not require two falling quarters of GDP."},
       {t:"It is a depression, because jobs fell", why:"A depression means a very deep and long downturn. Eight months of falling activity is more like a recession."},
@@ -913,10 +913,10 @@ ICA.addUnit({
     {h:"Calculating the rates", body:[
       "**Answers to Your turn 1.** (1) Mei: **employed** (work for profit). (2) Oluwaseun: **unemployed** (all three tests). (3) Ana: **outside the labor force** (not looking for paid work; her unpaid care is real work, but it is not counted as employment). (4) Dmitri: **outside the labor force** for now, because he is not available to start soon.",
       "Two rates are calculated from these groups: the [[unemployment-rate|unemployment rate]] and the [[labour-force-participation-rate|participation rate]].",
-      {ex:"Labor force = employed + unemployed.\nUnemployment rate = unemployed ÷ labor force × 100.\nParticipation rate = labor force ÷ working-age population × 100.\n\nAn invented town: 8,000 people of working age.\nEmployed 4,950; unemployed 550; outside the labor force 2,500.\nLabor force = 4,950 + 550 = 5,500.\nUnemployment rate = 550 ÷ 5,500 × 100 = 10%.\nParticipation rate = 5,500 ÷ 8,000 × 100 = 68.75%.", label:"Example: the two rates", mono:true},
+      {ex:"Labor force = employed + unemployed.\nUnemployment rate = unemployed ÷ labor force × 100.\nParticipation rate = labor force ÷ working-age population × 100.\n\nAn imaginary town: 8,000 people of working age.\nEmployed 4,950; unemployed 550; outside the labor force 2,500.\nLabor force = 4,950 + 550 = 5,500.\nUnemployment rate = 550 ÷ 5,500 × 100 = 10%.\nParticipation rate = 5,500 ÷ 8,000 × 100 = 68.75%.", label:"Example: the two rates", mono:true},
       "The unemployment rate divides by the labor force, **not** by the whole population. A 10% unemployment rate does not mean that 10% of all people have no job. Most people without a job are students, retirees or carers, who are outside the labor force.",
       {h:"Your turn 2"},
-      "An invented country has 25,000 people of working age: 14,800 employed, 1,200 unemployed and 9,000 outside the labor force. Work out the unemployment rate and the participation rate. You can use the practice sheet: type `=1200/(14800+1200)*100` in one cell and `=(14800+1200)/25000*100` in another. The answers are at the start of the next part.",
+      "Picture a country with 25,000 people of working age: 14,800 employed, 1,200 unemployed and 9,000 outside the labor force. Work out the unemployment rate and the participation rate. You can use the practice sheet: type `=1200/(14800+1200)*100` in one cell and `=(14800+1200)/25000*100` in another. The answers are at the start of the next part.",
       {lab:"practice", t:"Your turn 2: unemployment and participation rates (practice sheet)"}
     ]},
     {h:"Where the numbers come from", body:[
@@ -932,7 +932,7 @@ ICA.addUnit({
         "**[[underemployment|Time-related underemployment]]**: people who work part-time but want and could take more hours. They count as employed.",
         "**Informal work.** In many low-income countries, few people can afford to have no work at all. They take whatever informal work they can find, often for very low pay. Measured unemployment can then be low even when good jobs are scarce. Lesson 4 showed that almost 58% of workers worldwide hold informal jobs."
       ]},
-      {ex:"In the invented town above, 200 of the 550 unemployed people give up looking.\nUnemployed = 350; labor force = 5,300.\nUnemployment rate = 350 ÷ 5,300 × 100 ≈ 6.6%.\nThe rate fell from 10% to about 6.6%, but nobody found a job.", label:"Example: when the rate falls for a bad reason", mono:true},
+      {ex:"In the town above, 200 of the 550 unemployed people give up looking.\nUnemployed = 350; labor force = 5,300.\nUnemployment rate = 350 ÷ 5,300 × 100 ≈ 6.6%.\nThe rate fell from 10% to about 6.6%, but nobody found a job.", label:"Example: when the rate falls for a bad reason", mono:true},
       "Because of these gaps, the ILO also publishes wider measures of **labor underutilization**. They add underemployed people and the “potential labor force” (people who want work and are looking but not available, or available but not looking). Analysts read the unemployment rate together with the participation rate and these wider measures. You can explore them in {{measuring-unemployment}}."
     ]},
     {h:"Common misconceptions", body:[
@@ -951,12 +951,12 @@ ICA.addUnit({
       {t:"Ahmed is on two weeks’ paid vacation from his job", b:0, why:"People with a job who are away for a short time still count as employed."},
       {t:"Lin, a full-time student, is not looking for work", b:2, why:"Not looking, so outside the labor force."}
     ]},
-    {id:"e2u15-l8-x2", after:3, type:"number", q:"An invented region: 864 thousand people are employed and 36 thousand are unemployed. What is the unemployment rate, in percent?", answer:4, tol:0.01, unit:"%", why:"Labor force = 864 + 36 = 900 thousand. Unemployment rate = 36 ÷ 900 × 100 = **4%**.", wrongs:[
+    {id:"e2u15-l8-x2", after:3, type:"number", q:"Suppose 864 thousand people in a region are employed and 36 thousand are unemployed. What is the unemployment rate, in percent?", answer:4, tol:0.01, unit:"%", why:"Labor force = 864 + 36 = 900 thousand. Unemployment rate = 36 ÷ 900 × 100 = **4%**.", wrongs:[
       {v:4.17, tol:0.01, why:"You divided by the employed (864) only. Divide by the whole labor force: employed plus unemployed."},
       {v:36, tol:0.01, why:"36 thousand is the number of unemployed people, not a rate."},
       {v:96, tol:0.01, why:"96% is the share of the labor force that is employed. The unemployment rate is the other 4%."}
     ]},
-    {id:"e2u15-l8-x3", after:3, type:"number", q:"An invented country has 80 million people of working age. 57.6 million are employed and 2.4 million are unemployed. What is the labor force participation rate, in percent?", answer:75, tol:0.01, unit:"%", why:"Labor force = 57.6 + 2.4 = 60 million. Participation rate = 60 ÷ 80 × 100 = **75%**.", wrongs:[
+    {id:"e2u15-l8-x3", after:3, type:"number", q:"Suppose a country has 80 million people of working age. 57.6 million are employed and 2.4 million are unemployed. What is the labor force participation rate, in percent?", answer:75, tol:0.01, unit:"%", why:"Labor force = 57.6 + 2.4 = 60 million. Participation rate = 60 ÷ 80 × 100 = **75%**.", wrongs:[
       {v:72, tol:0.01, why:"72% is the employed divided by the working-age population. The labor force also includes the unemployed."},
       {v:4, tol:0.01, why:"4% is the unemployment rate (2.4 ÷ 60 × 100), not the participation rate."},
       {v:3, tol:0.01, why:"You divided the jobless by everyone of working age. For participation, use the whole labor force on top."}
@@ -967,13 +967,13 @@ ICA.addUnit({
       {t:"Country B’s figure must be wrong, because it is so much higher than A’s", why:"Higher does not mean wrong. The two figures measure different things."},
       {t:"Both are survey figures, so they compare perfectly", why:"Only Country B’s figure comes from a survey."}
     ]},
-    {id:"e2u15-l8-x5", after:5, type:"mcq", q:"In an invented country, the unemployment rate falls from 9% to 7% in a year when almost no new jobs appear. Which explanation fits best?", options:[
+    {id:"e2u15-l8-x5", after:5, type:"mcq", q:"Say a country’s unemployment rate falls from 9% to 7% in a year when almost no new jobs appear. Which explanation fits best?", options:[
       {t:"Many unemployed people stopped looking for work and left the labor force", ok:true, why:"Correct. Discouraged workers leave the labor force, so the rate falls without anyone finding work. Check the participation rate."},
       {t:"The working-age population grew", why:"A larger population alone does not lower the share of the labor force that is unemployed."},
       {t:"Inflation fell", why:"Inflation is measured separately. It does not change how jobless people are counted."},
       {t:"More people started part-time jobs they don’t want", why:"That would need new jobs, which the question rules out. It would also show up as underemployment."}
     ]},
-    {id:"e2u15-l8-x6", after:5, type:"spot", q:"A news paragraph about an invented low-income country. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
+    {id:"e2u15-l8-x6", after:5, type:"spot", q:"A news paragraph about an imaginary low-income country. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"The labor force survey found an unemployment rate of 3%.", flag:false, why:"A plain report of a survey figure. Fine."},
       " ",
       {t:"This shows that almost everyone who wants a good job has one.", flag:true, why:"Wrong. Many people may be in low-paid informal work or underemployed. A low rate can hide a shortage of good jobs."},
@@ -1015,7 +1015,7 @@ ICA.addUnit({
    learn:[
     {h:"Not all unemployment is the same", body:[
       {lead:"Two people can both be unemployed for completely different reasons."},
-      "Amara finished her nursing degree last month. Hospitals are hiring, and she has two interviews next week. Dmitri worked for 20 years in a coal mine that closed. There are jobs in his country, but they are in cities far away and need skills he does not have. Lucía lost her job at a hotel when a recession cut tourism. When the economy recovers, the hotel will hire again.",
+      "Imagine three people without a job. Amara finished her nursing degree last month. Hospitals are hiring, and she has two interviews next week. Dmitri worked for 20 years in a coal mine that closed. There are jobs in his country, but they are in cities far away and need skills he does not have. Lucía lost her job at a hotel when a recession cut tourism. When the economy recovers, the hotel will hire again.",
       "All three are unemployed under the ILO rules from Lesson 8. But the causes are different, and so are the likely cures. Economists sort unemployment into three main kinds by cause: **frictional**, **structural** and **cyclical**.",
       "In real life the kinds can overlap. A recession can speed up changes that were coming anyway, such as a shift to online shopping. Then some jobs lost in the recession do not come back when it ends. So a person who first looked cyclically unemployed can turn out to be structurally unemployed."
     ]},
@@ -1047,8 +1047,8 @@ ICA.addUnit({
     {h:"The natural rate of unemployment", body:[
       "**Answers to Your turn 1.** (1) **Cyclical**: the job will come back when demand recovers. (2) **Structural**: technology has removed the job for good. (3) **Frictional**: time spent finding a good match. (4) **Frictional**: moving and looking takes time, and jobs exist.",
       "Frictional and structural unemployment exist even in good times. So economists talk about a [[natural-rate-of-unemployment|natural rate of unemployment]]. This is the rate when there is no cyclical unemployment. In other words, the natural rate is frictional plus structural.",
-      {ex:"An invented country:\nFrictional unemployment ≈ 2% of the labor force.\nStructural unemployment ≈ 3%.\nNatural rate ≈ 2% + 3% = 5%.\n\nIn a recession, the actual rate is 8%.\nCyclical unemployment ≈ actual − natural = 8% − 5% = 3%.", label:"Example: the parts of unemployment", mono:true},
-      {fig:'<svg viewBox="0 0 340 280"><text x="10" y="20">Unemployment (% of labor force, invented)</text><line class="d-ink" x1="40" y1="236" x2="320" y2="236" stroke-width="1.5"/><rect class="d-sage" x="70" y="196" width="80" height="40" stroke-width="1.5"/><rect class="d-gold" x="70" y="136" width="80" height="60" stroke-width="1.5"/><text x="110" y="128" text-anchor="middle">5%</text><rect class="d-sage" x="210" y="196" width="80" height="40" stroke-width="1.5"/><rect class="d-gold" x="210" y="136" width="80" height="60" stroke-width="1.5"/><rect class="d-rose" x="210" y="76" width="80" height="60" stroke-width="1.5"/><text x="250" y="68" text-anchor="middle">8%</text><text class="s" x="110" y="256" text-anchor="middle">Normal year</text><text class="s" x="250" y="256" text-anchor="middle">Recession</text><text class="s" x="110" y="221" text-anchor="middle">frictional 2</text><text class="s" x="110" y="171" text-anchor="middle">structural 3</text><text class="s" x="250" y="221" text-anchor="middle">frictional 2</text><text class="s" x="250" y="171" text-anchor="middle">structural 3</text><text class="s" x="250" y="111" text-anchor="middle">cyclical 3</text><text class="s" x="10" y="274">Natural rate = frictional + structural</text></svg>', alt:"Two stacked bars. A normal year: frictional 2% plus structural 3%, total 5%. A recession: frictional 2%, structural 3% and cyclical 3%, total 8%. A note says the natural rate equals frictional plus structural.", cap:"In a recession, cyclical unemployment is added on top of the natural rate."},
+      {ex:"An imaginary country:\nFrictional unemployment ≈ 2% of the labor force.\nStructural unemployment ≈ 3%.\nNatural rate ≈ 2% + 3% = 5%.\n\nIn a recession, the actual rate is 8%.\nCyclical unemployment ≈ actual − natural = 8% − 5% = 3%.", label:"Example: the parts of unemployment", mono:true},
+      {fig:'<svg viewBox="0 0 340 280"><text x="10" y="20">Practice figures: unemployment rate, %</text><line class="d-ink" x1="40" y1="236" x2="320" y2="236" stroke-width="1.5"/><rect class="d-sage" x="70" y="196" width="80" height="40" stroke-width="1.5"/><rect class="d-gold" x="70" y="136" width="80" height="60" stroke-width="1.5"/><text x="110" y="128" text-anchor="middle">5%</text><rect class="d-sage" x="210" y="196" width="80" height="40" stroke-width="1.5"/><rect class="d-gold" x="210" y="136" width="80" height="60" stroke-width="1.5"/><rect class="d-rose" x="210" y="76" width="80" height="60" stroke-width="1.5"/><text x="250" y="68" text-anchor="middle">8%</text><text class="s" x="110" y="256" text-anchor="middle">Normal year</text><text class="s" x="250" y="256" text-anchor="middle">Recession</text><text class="s" x="110" y="221" text-anchor="middle">frictional 2</text><text class="s" x="110" y="171" text-anchor="middle">structural 3</text><text class="s" x="250" y="221" text-anchor="middle">frictional 2</text><text class="s" x="250" y="171" text-anchor="middle">structural 3</text><text class="s" x="250" y="111" text-anchor="middle">cyclical 3</text><text class="s" x="10" y="274">Natural rate = frictional + structural</text></svg>', alt:"Two stacked bars. A normal year: frictional 2% plus structural 3%, total 5%. A recession: frictional 2%, structural 3% and cyclical 3%, total 8%. A note says the natural rate equals frictional plus structural.", cap:"In a recession, cyclical unemployment is added on top of the natural rate."},
       "The word “natural” can mislead. The natural rate is not fixed like a law of nature. It depends on how quickly people find jobs, how well training matches the jobs on offer, the ages of workers, and rules about hiring, firing and benefits. It differs between countries and changes over time.",
       "It also cannot be measured directly. Economists estimate it with models, and different estimates for the same country can differ by a percentage point or more. So the figure for cyclical unemployment is always an estimate too."
     ]},
@@ -1081,7 +1081,7 @@ ICA.addUnit({
       {t:"Doing nothing, because his unemployment is frictional and short", why:"His job is gone for good and he lacks the skills for available jobs, so it is structural, and it may last a long time."},
       {t:"Waiting for the next economic boom", why:"A boom brings back cyclical jobs, not jobs lost to a lasting change."}
     ]},
-    {id:"e2u15-l9-x3", after:4, type:"number", q:"In an invented country, economists estimate the natural rate of unemployment at 4.5%. During a recession the actual rate is 7.0%. About how much of the unemployment rate is cyclical, in percentage points?", answer:2.5, tol:0.01, unit:"percentage points", why:"Cyclical ≈ actual − natural = 7.0 − 4.5 = **2.5 percentage points**.", wrongs:[
+    {id:"e2u15-l9-x3", after:4, type:"number", q:"Suppose economists estimate a country’s natural rate of unemployment at 4.5%. During a recession the actual rate is 7.0%. About how much of the unemployment rate is cyclical, in percentage points?", answer:2.5, tol:0.01, unit:"percentage points", why:"Cyclical ≈ actual − natural = 7.0 − 4.5 = **2.5 percentage points**.", wrongs:[
       {v:11.5, tol:0.01, why:"You added the two rates. Cyclical unemployment is the part above the natural rate, so subtract."},
       {v:4.5, tol:0.01, why:"4.5 is the natural rate itself: frictional plus structural."},
       {v:-2.5, tol:0.01, why:"The actual rate is above the natural rate, so cyclical unemployment is positive."}
@@ -1137,16 +1137,16 @@ ICA.addUnit({
     {h:"Measuring inflation with a basket", body:[
       "Statistics offices measure inflation for households with a [[consumer-price-index|consumer price index]] (CPI). They follow the prices of a **basket**. This is a long list of goods and services that typical households buy. Examples are rice, bread, rent, bus fares, school fees, phone plans and haircuts. Each month, staff and computer systems collect thousands of prices from shops, websites and service providers.",
       "Not every item counts equally. Each item has a **weight**: its share of household spending, taken from household spending surveys. If households spend far more on rent than on salt, a rise in rents moves the CPI much more.",
-      {fig:'<svg viewBox="0 0 340 300"><text x="10" y="22">An invented CPI basket (weights)</text><rect class="d-sage" x="10" y="36" width="96" height="30" stroke-width="1.5"/><text class="s" x="116" y="56">Food 30%</text><rect class="d-lup" x="10" y="74" width="80" height="30" stroke-width="1.5"/><text class="s" x="100" y="94">Housing 25%</text><rect class="d-gold" x="10" y="112" width="48" height="30" stroke-width="1.5"/><text class="s" x="68" y="132">Transport 15%</text><rect class="d-rose" x="10" y="150" width="32" height="30" stroke-width="1.5"/><text class="s" x="52" y="170">Energy 10%</text><rect class="d-soft" x="10" y="188" width="64" height="30" stroke-width="1.5"/><text class="s" x="84" y="208">Other goods and services 20%</text><text class="s" x="10" y="246">Weights come from what households spend.</text><text class="s" x="10" y="264">A big price rise for an item with a large</text><text class="s" x="10" y="282">weight moves the index most.</text></svg>', alt:"A bar chart of an invented CPI basket. Food 30%, housing 25%, transport 15%, energy 10%, other goods and services 20%. A note says weights come from what households spend, and a big price rise for an item with a large weight moves the index most.", cap:"The CPI weights each item by its share of household spending."},
+      {fig:'<svg viewBox="0 0 340 300"><text x="10" y="22">A practice CPI basket (weights)</text><rect class="d-sage" x="10" y="36" width="96" height="30" stroke-width="1.5"/><text class="s" x="116" y="56">Food 30%</text><rect class="d-lup" x="10" y="74" width="80" height="30" stroke-width="1.5"/><text class="s" x="100" y="94">Housing 25%</text><rect class="d-gold" x="10" y="112" width="48" height="30" stroke-width="1.5"/><text class="s" x="68" y="132">Transport 15%</text><rect class="d-rose" x="10" y="150" width="32" height="30" stroke-width="1.5"/><text class="s" x="52" y="170">Energy 10%</text><rect class="d-soft" x="10" y="188" width="64" height="30" stroke-width="1.5"/><text class="s" x="84" y="208">Other goods and services 20%</text><text class="s" x="10" y="246">Weights come from what households spend.</text><text class="s" x="10" y="264">A big price rise for an item with a large</text><text class="s" x="10" y="282">weight moves the index most.</text></svg>', alt:"A bar chart of a practice CPI basket. Food 30%, housing 25%, transport 15%, energy 10%, other goods and services 20%. A note says weights come from what households spend, and a big price rise for an item with a large weight moves the index most.", cap:"The CPI weights each item by its share of household spending."},
       "The cost of the basket in the base year is set to 100. If the same basket costs 6.5% more now, the index is 106.5. The inflation rate is the percentage change in the index, usually over 12 months.",
       {ex:"Inflation rate = (index now − index a year ago) ÷ index a year ago × 100.\n\nBasket cost: 2,000 pesos in the base year (index 100).\nSame basket a year later: 2,130 pesos (index 106.5).\nInflation = (106.5 − 100) ÷ 100 × 100 = 6.5%.", label:"Example: inflation from a price index", mono:true},
       {h:"Your turn 1"},
-      "An invented country’s CPI was 118.0 a year ago and is 124.5 now. What is the inflation rate, to one decimal place? Write the answer in your notes. It is at the start of the next part."
+      "Suppose a country’s CPI was 118.0 a year ago and is 124.5 now. What is the inflation rate, to one decimal place? Write the answer in your notes. It is at the start of the next part."
     ]},
     {h:"Weights, and why your inflation may differ", body:[
       "**Answer to Your turn 1.** (124.5 − 118.0) ÷ 118.0 × 100 = 6.5 ÷ 118 × 100 ≈ **5.5%**. Note that you divide by 118, not 100, because the index is no longer at its base value.",
       "Because of weights, overall inflation is a weighted average of the price changes of the items:",
-      {ex:"Food (weight 30%) rises 10%: 0.30 × 10 = 3.0.\nEnergy (weight 10%) rises 20%: 0.10 × 20 = 2.0.\nEverything else (weight 60%) rises 2%: 0.60 × 2 = 1.2.\nOverall inflation ≈ 3.0 + 2.0 + 1.2 = 6.2%.", label:"Example: a weighted average (invented)", mono:true},
+      {ex:"Food (weight 30%) rises 10%: 0.30 × 10 = 3.0.\nEnergy (weight 10%) rises 20%: 0.10 × 20 = 2.0.\nEverything else (weight 60%) rises 2%: 0.60 × 2 = 1.2.\nOverall inflation ≈ 3.0 + 2.0 + 1.2 = 6.2%.", label:"Example: a weighted average (practice figures)", mono:true},
       "The CPI reflects an average household. Poorer households usually spend a larger share of their budget on food and energy. So when food and energy prices jump, their own inflation rate can be much higher than the headline figure. Older people, renters and car owners may also face different rates.",
       "Many central banks also watch [[core-inflation|core inflation]], which leaves out food and energy because their prices jump up and down a lot. Core inflation shows the slower, underlying trend. But food and energy are real costs for households, so the headline rate matters too."
     ]},
@@ -1179,12 +1179,12 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u15-l10-x1", after:1, type:"number", q:"An invented country’s CPI rises from 216.0 to 230.4 in a year. What is the inflation rate, in percent, to one decimal place?", answer:6.7, tol:0.05, unit:"%", why:"(230.4 − 216.0) ÷ 216.0 × 100 = 14.4 ÷ 216 × 100 ≈ **6.7%**.", wrongs:[
+    {id:"e2u15-l10-x1", after:1, type:"number", q:"Suppose a country’s CPI rises from 216.0 to 230.4 in a year. What is the inflation rate, in percent, to one decimal place?", answer:6.7, tol:0.05, unit:"%", why:"(230.4 − 216.0) ÷ 216.0 × 100 = 14.4 ÷ 216 × 100 ≈ **6.7%**.", wrongs:[
       {v:14.4, tol:0.05, why:"14.4 is the rise in index points. Divide it by the starting index, 216, and multiply by 100."},
       {v:130.4, tol:0.05, why:"You subtracted 100 from the new index. That shows the rise since the base year, not over the last year."},
       {v:6.25, tol:0.02, why:"You divided by the new index (230.4). Percentage changes divide by the old value."}
     ]},
-    {id:"e2u15-l10-x2", after:2, type:"number", q:"An invented basket: food (weight 25%) rises 12%, energy (weight 15%) rises 30%, and everything else (weight 60%) rises 3%. What is overall inflation, in percent?", answer:9.3, tol:0.05, unit:"%", why:"0.25 × 12 = 3.0; 0.15 × 30 = 4.5; 0.60 × 3 = 1.8. Total = 3.0 + 4.5 + 1.8 = **9.3%**.", wrongs:[
+    {id:"e2u15-l10-x2", after:2, type:"number", q:"A practice basket: food (weight 25%) rises 12%, energy (weight 15%) rises 30%, and everything else (weight 60%) rises 3%. What is overall inflation, in percent?", answer:9.3, tol:0.05, unit:"%", why:"0.25 × 12 = 3.0; 0.15 × 30 = 4.5; 0.60 × 3 = 1.8. Total = 3.0 + 4.5 + 1.8 = **9.3%**.", wrongs:[
       {v:15, tol:0.05, why:"15 is the simple average of 12, 30 and 3. The CPI weights each price change by its share of spending."},
       {v:45, tol:0.05, why:"You added the three price changes. Multiply each by its weight first."},
       {v:7.5, tol:0.05, why:"You left out one group. Add all three weighted changes: 3.0 + 4.5 + 1.8."}
@@ -1209,7 +1209,7 @@ ICA.addUnit({
       {t:"Neither of them, because inflation affects borrowers and lenders the same", why:"When inflation is a surprise, lenders lose and borrowers with fixed-rate loans gain."},
       {t:"Both gain, because everything is more valuable", why:"Prices rising does not make things more valuable in real terms; it makes money worth less."}
     ]},
-    {id:"e2u15-l10-x6", after:6, type:"spot", q:"A short report on an invented economy. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
+    {id:"e2u15-l10-x6", after:6, type:"spot", q:"A short report on an imaginary economy. Tap each claim that **gets it wrong**.", ask:"gets it wrong", parts:[
       {t:"Inflation fell from 7% to 4% this year,", flag:false, why:"A plain description of two inflation rates."},
       " ",
       {t:"so prices in the shops are now lower than last year.", flag:true, why:"Wrong. 4% inflation means prices are still rising, just more slowly. Lower prices would be deflation."},
@@ -1265,7 +1265,7 @@ ICA.addUnit({
       "A **demand shock** shifts aggregate demand: total spending rises or falls at every price level.",
       {table:[["Shock","Output and jobs","Prices"],["Spending rises (confidence, exports or government spending rise)","Output rises; unemployment falls","Inflation rises (demand-pull)"],["Spending falls (fear, falling exports, tighter credit)","Output falls; unemployment rises (cyclical)","Inflation falls"]]},
       "With demand shocks, output and prices move **in the same direction**. Unemployment moves the other way. So in a boom, unemployment is low and inflation tends to rise. In a recession caused by falling demand, unemployment is high and inflation tends to fall. This pattern is the basis of the Phillips curve, later in this lesson.",
-      {ex:"Households in an invented country become worried about their jobs and cut spending.\nAggregate demand falls.\nFirms sell less, so they produce less and cut jobs: real GDP falls and cyclical unemployment rises.\nWith weak sales, firms raise prices less: inflation falls.", label:"Example: a fall in demand"}
+      {ex:"Households in an imaginary country become worried about their jobs and cut spending.\nAggregate demand falls.\nFirms sell less, so they produce less and cut jobs: real GDP falls and cyclical unemployment rises.\nWith weak sales, firms raise prices less: inflation falls.", label:"Example: a fall in demand"}
     ]},
     {h:"Supply shocks", body:[
       "A **supply shock** shifts aggregate supply: firms can produce less (or more) at every price level.",
@@ -1314,7 +1314,7 @@ ICA.addUnit({
       {t:"A trading partner’s recession cuts its imports from us", b:0, why:"Our exports, part of total spending, fall: AD."},
       {t:"A drought destroys a large part of the harvest", b:1, why:"Less can be produced: AS."}
     ]},
-    {id:"e2u15-l11-x2", after:1, type:"mcq", q:"Firms in an invented country become pessimistic and cancel many investment plans. According to the AD/AS model, what is most likely?", options:[
+    {id:"e2u15-l11-x2", after:1, type:"mcq", q:"Firms in an imaginary country become pessimistic and cancel many investment plans. According to the AD/AS model, what is most likely?", options:[
       {t:"Output falls, unemployment rises and inflation falls", ok:true, why:"Right. Lower investment cuts aggregate demand. With a demand shock, output and prices move in the same direction, both down."},
       {t:"Output falls and inflation rises", why:"That is the pattern of a bad supply shock, not a fall in demand."},
       {t:"Output rises and inflation falls", why:"Lower spending reduces output; it doesn’t raise it."},
@@ -1326,7 +1326,7 @@ ICA.addUnit({
       {t:"A new technology that lowers production costs", why:"That is a good supply shock: output rises and prices fall or rise more slowly."},
       {t:"A fall in exports to trading partners", why:"Falling demand lowers output and inflation together."}
     ]},
-    {id:"e2u15-l11-x4", after:3, type:"mcq", q:"An invented country’s currency loses 20% of its value against other currencies. Which pair of effects is most likely?", options:[
+    {id:"e2u15-l11-x4", after:3, type:"mcq", q:"Suppose a country’s currency loses 20% of its value against other currencies. Which pair of effects is most likely?", options:[
       {t:"Exports rise and imported goods become more expensive", ok:true, why:"Right. A weaker currency makes exports cheaper abroad and imports dearer at home, which supports demand but raises prices."},
       {t:"Exports fall and imported goods become cheaper", why:"That is what a stronger currency tends to do."},
       {t:"Nothing changes, because exchange rates only affect tourists", why:"Exchange rates affect the prices of all traded goods and services."},
@@ -1385,14 +1385,14 @@ ICA.addUnit({
     {h:"First estimates and revisions", body:[
       "Users want numbers quickly. But the full data take months to arrive: tax records, company surveys and trade figures come in slowly. So statistics offices publish **early estimates** first, and improve them later. A very early one is often called a [[flash-estimate|flash estimate]].",
       "A [[data-revision|data revision]] is a change to a figure that was already published. Revisions are a normal part of good statistics, not a sign of error. The US Bureau of Economic Analysis, for example, makes regular updates to recent quarters, annual updates, and occasional comprehensive updates that bring in new methods and data. Each published version is called a [[data-vintage|vintage]].",
-      {fig:'<svg viewBox="0 0 340 262"><defs><marker id="e2u15-l12-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text x="10" y="22">One quarter’s GDP growth (invented)</text><path class="d-ink" d="M30 40 V254" stroke-width="2" marker-end="url(#e2u15-l12-ar)"/><circle class="d-inkf" cx="30" cy="60" r="5"/><text x="46" y="56">Flash estimate: −0.1%</text><text class="s" x="46" y="74">about a month after the quarter</text><circle class="d-inkf" cx="30" cy="114" r="5"/><text x="46" y="110">Second estimate: +0.1%</text><text class="s" x="46" y="128">more survey data</text><circle class="d-inkf" cx="30" cy="168" r="5"/><text x="46" y="164">Annual update: +0.2%</text><text class="s" x="46" y="182">tax records arrive</text><circle class="d-inkf" cx="30" cy="222" r="5"/><text x="46" y="218">Comprehensive update: +0.3%</text><text class="s" x="46" y="236">new methods, years later</text></svg>', alt:"A vertical timeline of one quarter’s GDP growth, with invented figures. Flash estimate, about a month after the quarter: minus 0.1%. Second estimate, with more survey data: plus 0.1%. Annual update, when tax records arrive: plus 0.2%. Comprehensive update, with new methods, years later: plus 0.3%.", cap:"An invented example: the same quarter’s growth across four vintages. A fall became a rise."},
-      "Revisions matter. In the invented example, the first estimate showed a fall in GDP; later vintages showed growth. A “technical recession” in the first figures (Lesson 7) can disappear after revisions, or appear. That is one reason official dating bodies wait.",
+      {fig:'<svg viewBox="0 0 340 262"><defs><marker id="e2u15-l12-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><text x="10" y="22">Practice figures: quarterly GDP growth</text><path class="d-ink" d="M30 40 V254" stroke-width="2" marker-end="url(#e2u15-l12-ar)"/><circle class="d-inkf" cx="30" cy="60" r="5"/><text x="46" y="56">Flash estimate: −0.1%</text><text class="s" x="46" y="74">about a month after the quarter</text><circle class="d-inkf" cx="30" cy="114" r="5"/><text x="46" y="110">Second estimate: +0.1%</text><text class="s" x="46" y="128">more survey data</text><circle class="d-inkf" cx="30" cy="168" r="5"/><text x="46" y="164">Annual update: +0.2%</text><text class="s" x="46" y="182">tax records arrive</text><circle class="d-inkf" cx="30" cy="222" r="5"/><text x="46" y="218">Comprehensive update: +0.3%</text><text class="s" x="46" y="236">new methods, years later</text></svg>', alt:"A vertical timeline of one quarter’s GDP growth, with practice figures. Flash estimate, about a month after the quarter: minus 0.1%. Second estimate, with more survey data: plus 0.1%. Annual update, when tax records arrive: plus 0.2%. Comprehensive update, with new methods, years later: plus 0.3%.", cap:"Practice figures: the same quarter’s growth across four vintages. A fall became a rise."},
+      "Revisions matter. In the diagram, the first estimate showed a fall in GDP; later vintages showed growth. A “technical recession” in the first figures (Lesson 7) can disappear after revisions, or appear. That is one reason official dating bodies wait.",
       {tip:"When you quote an economic figure, give its source, the period it covers and the release date. If you compare figures, use the same vintage."}
     ]},
     {h:"Seasonal adjustment", body:[
       "Many economic series rise and fall with the seasons. Shops sell more before major holidays. Farm work peaks at harvest. Tourism rises in the holiday season. Unemployment often jumps when students finish school and start looking for jobs.",
       "These patterns repeat every year, so they tell us little about the direction of the economy. [[seasonal-adjustment|Seasonal adjustment]] is a statistical method that removes the usual seasonal pattern, so that one month or quarter can be compared with the one before. Statistics offices use standard software for this. One example is X-13ARIMA-SEATS from the US Census Bureau. Another is JDemetra+, which Eurostat recommends for official statistics in the European Union.",
-      {ex:"Shop sales in an invented country (millions of rupees):\nNovember 400, December 520, January 360.\nUnadjusted, December looks like a boom and January a crash.\nWith seasonal adjustment, the usual holiday rise and January fall are removed.\nAdjusted: November 410, December 415, January 418.\nAfter adjustment, sales grew slowly and steadily.", label:"Example: what seasonal adjustment shows"},
+      {ex:"Shop sales in an imaginary country (millions of rupees):\nNovember 400, December 520, January 360.\nUnadjusted, December looks like a boom and January a crash.\nWith seasonal adjustment, the usual holiday rise and January fall are removed.\nAdjusted: November 410, December 415, January 418.\nAfter adjustment, sales grew slowly and steadily.", label:"Example: what seasonal adjustment shows"},
       "There is a second way to avoid seasonal effects: compare with the **same period a year earlier**. That is why many reports give year-on-year changes. Both methods are fine, but don’t compare an adjusted figure with an unadjusted one."
     ]},
     {h:"Which comparison? Three growth rates", body:[
@@ -1417,7 +1417,7 @@ ICA.addUnit({
         "**Period**: why does the comparison start where it does? A start date chosen to make things look good is a kind of [[cherry-picking|cherry-picking]].",
         "**Context**: how does the number compare with other countries, earlier years and other measures? For example, read unemployment with participation, or GDP with GDP per person."
       ]},
-      {ex:"Headline: “Economy grows 4%: best result in years!”.\nSource: statistics office flash estimate, released yesterday (may be revised).\nMeasure: real GDP, seasonally adjusted, total (not per person).\nComparison: annualized; the quarter-on-quarter rate was about 1%.\nContext: the previous quarter fell 1.5%, so output is about where it was six months ago.\nVerdict: true but incomplete. The economy is recovering, not booming.", label:"Example: checking a headline (invented)"},
+      {ex:"Imagine this headline: “Economy grows 4%: best result in years!”.\nSource: statistics office flash estimate, released yesterday (may be revised).\nMeasure: real GDP, seasonally adjusted, total (not per person).\nComparison: annualized; the quarter-on-quarter rate was about 1%.\nContext: the previous quarter fell 1.5%, so output is about where it was six months ago.\nVerdict: true but incomplete. The economy is recovering, not booming.", label:"Example: checking a headline"},
       {key:"Economic numbers are careful estimates, not exact facts. Read the release notes, compare like with like, and expect revisions."}
     ]},
     {h:"Looking back, and ahead", body:[
@@ -1450,12 +1450,12 @@ ICA.addUnit({
       {v:0.2, tol:0.05, why:"You divided by four. Annualizing goes the other way: about four times the quarterly rate, with compounding."},
       {v:36, tol:0.2, why:"You used 1.08 instead of 1.008. A quarterly growth rate of 0.8% is 0.008 as a decimal."}
     ]},
-    {id:"e2u15-l12-x4", after:3, type:"number", q:"An invented country’s unemployment rate rises from 6% to 7.5%. By what **percentage** did the rate increase?", answer:25, tol:0.01, unit:"%", why:"(7.5 − 6) ÷ 6 × 100 = 1.5 ÷ 6 × 100 = **25%**. The rise is also 1.5 percentage points.", wrongs:[
+    {id:"e2u15-l12-x4", after:3, type:"number", q:"Suppose a country’s unemployment rate rises from 6% to 7.5%. By what **percentage** did the rate increase?", answer:25, tol:0.01, unit:"%", why:"(7.5 − 6) ÷ 6 × 100 = 1.5 ÷ 6 × 100 = **25%**. The rise is also 1.5 percentage points.", wrongs:[
       {v:1.5, tol:0.01, why:"1.5 is the change in percentage points. The question asks for the percentage increase in the rate."},
       {v:20, tol:0.01, why:"You divided by the new rate (7.5). Percentage changes divide by the old value."},
       {v:7.5, tol:0.01, why:"7.5% is the new rate, not the change."}
     ]},
-    {id:"e2u15-l12-x5", after:5, type:"spot", q:"A news story about an invented country. Tap each sentence that **needs a correction or a warning**.", ask:"needs a correction or a warning", parts:[
+    {id:"e2u15-l12-x5", after:5, type:"spot", q:"A news story about an imaginary country. Tap each sentence that **needs a correction or a warning**.", ask:"needs a correction or a warning", parts:[
       {t:"According to the statistics office’s flash estimate, released today,", flag:false, why:"Good practice: it names the source, the kind of estimate and the date."},
       " ",
       {t:"sales jumped 30% in December compared with November, proving a boom.", flag:true, why:"December usually has holiday shopping. Without adjustment for the season, a December jump proves nothing."},
@@ -1506,12 +1506,12 @@ ICA.addUnit({
      {t:"An injection: export spending", ok:true, why:"Right. Spending by people from abroad on local goods and services counts as exports, which add to the circle."},
      {t:"A transfer payment", why:"The visitors receive goods and services in return, so this is a sale, not a transfer."},
      {t:"Saving by households", why:"The visitors are spending, not saving, and they are not the country’s households."}]},
-   {id:"e2u15-cp02", lesson:"e2u15-l2", level:2, q:"Invented figures. A fisher sells fish to a restaurant for 300 pesos. A farmer sells vegetables to the same restaurant for 100. The restaurant sells meals to diners for 800. Neither the fisher nor the farmer bought anything. What do these activities add to GDP?", options:[
+   {id:"e2u15-cp02", lesson:"e2u15-l2", level:2, q:"Practice figures. A fisher sells fish to a restaurant for 300 pesos. A farmer sells vegetables to the same restaurant for 100. The restaurant sells meals to diners for 800. Neither the fisher nor the farmer bought anything. What do these activities add to GDP?", options:[
      {t:"1,200 pesos", why:"This adds every sale, so the fish and vegetables are counted twice: once alone and again inside the meals."},
      {t:"400 pesos", why:"400 is only the restaurant’s value added (800 − 300 − 100). Add the fisher’s and the farmer’s too."},
      {t:"800 pesos", ok:true, why:"Correct. Value added: fisher 300 + farmer 100 + restaurant 400 = 800, the value of the final meals."},
      {t:"500 pesos", why:"This subtracts only the fish. The restaurant also bought vegetables, and the producers’ value added must be included."}]},
-   {id:"e2u15-cp03", lesson:"e2u15-l4", level:3, q:"In an invented country, nominal GDP grew 8% last year, prices rose 5%, and the population grew 3%. Roughly how did real GDP **per person** change?", options:[
+   {id:"e2u15-cp03", lesson:"e2u15-l4", level:3, q:"Suppose a country’s nominal GDP grew 8% last year, prices rose 5%, and the population grew 3%. Roughly how did real GDP **per person** change?", options:[
      {t:"It grew about 8%", why:"8% is nominal growth. It includes the price rise and ignores population growth."},
      {t:"It grew about 3%", why:"About 3% is real GDP growth (8 − 5). It still needs to be divided among 3% more people."},
      {t:"It stayed about the same", ok:true, why:"Right. Real growth ≈ 8 − 5 = 3%, and per-person growth ≈ 3 − 3 = 0%. Output grew only as fast as the population."},
@@ -1521,7 +1521,7 @@ ICA.addUnit({
      {t:"A family grows vegetables in its garden and eats them", why:"Food grown and eaten at home is mostly not counted, so measured GDP barely changes."},
      {t:"A parent stops paid work to care for a newborn at home", why:"Paid work stops, so measured GDP falls, though unpaid care is valuable."},
      {t:"A new vaccine is invented, made in local factories and sold widely", why:"This raises GDP and also makes people better off, so it doesn’t fit the question."}]},
-   {id:"e2u15-cp05", lesson:"e2u15-l10", level:2, q:"In an invented country, prices rise steadily by 7% a year. Using the rule of 70, about how long until the price level doubles?", options:[
+   {id:"e2u15-cp05", lesson:"e2u15-l10", level:2, q:"Suppose a country’s prices rise steadily by 7% a year. Using the rule of 70, about how long until the price level doubles?", options:[
      {t:"About 7 years", why:"This confuses the rate with the time. Divide 70 by the rate."},
      {t:"About 10 years", ok:true, why:"Correct. 70 ÷ 7 = 10 years. The rule of 70 works for prices as well as for GDP."},
      {t:"About 14 years", why:"14 years is the doubling time at 5% a year, not 7%."},
@@ -1536,7 +1536,7 @@ ICA.addUnit({
      {t:"No technical recession after all; this is one reason dating bodies wait for revised data", ok:true, why:"Correct. With only one falling quarter, the rule of thumb is not met, and committees such as the NBER weigh revised data on many measures."},
      {t:"The statistics office made an error and its data should be ignored", why:"Revisions are normal: later estimates use more complete data."},
      {t:"A recession is now certain, because revisions always point down", why:"Revisions can go either way; here it went up."}]},
-   {id:"e2u15-cp08", lesson:"e2u15-l8", level:2, q:"A survey of an invented village finds 500 people of working age: 300 employed, 20 unemployed and 180 outside the labor force. What is the unemployment rate?", options:[
+   {id:"e2u15-cp08", lesson:"e2u15-l8", level:2, q:"Say a survey of a village finds 500 people of working age: 300 employed, 20 unemployed and 180 outside the labor force. What is the unemployment rate?", options:[
      {t:"About 6.7%", why:"This divides by the employed only (20 ÷ 300). The base is the labor force: 320."},
      {t:"4%", why:"This divides by the whole working-age population (20 ÷ 500). The unemployment rate uses the labor force."},
      {t:"6.25%", ok:true, why:"Right. Labor force = 300 + 20 = 320. 20 ÷ 320 × 100 = 6.25%."},
@@ -1556,7 +1556,7 @@ ICA.addUnit({
      {t:"Output falls and inflation rises", why:"That is a bad supply shock, such as an oil price jump."},
      {t:"Output and inflation both fall", why:"That pattern comes from a fall in demand, not from cheaper inputs."},
      {t:"Nothing changes, because oil is imported", why:"Imported oil is an input for transport and factories, so its price affects costs at home."}]},
-   {id:"e2u15-cp12", lesson:"e2u15-l12", level:3, q:"Every July, an invented country’s unadjusted unemployment rate jumps when students finish school. This July it rose from 6% to 7.5%. A post says, “Unemployment up 25%: the economy is collapsing!” What is the best response?", options:[
+   {id:"e2u15-cp12", lesson:"e2u15-l12", level:3, q:"Imagine a country where the unadjusted unemployment rate jumps every July, when students finish school. This July it rose from 6% to 7.5%. A post says, “Unemployment up 25%: the economy is collapsing!” What is the best response?", options:[
      {t:"The post is right, because a 25% rise always signals a collapse", why:"The 25% describes the rate’s change, but a July jump happens every year here, so it may be the season."},
      {t:"Check the adjusted rate or last July’s; part of the 1.5-point (25%) rise may be seasonal", ok:true, why:"Correct. The arithmetic is right, but the comparison ignores the usual July pattern."},
      {t:"The post is wrong, because the rise is 1.5% and not 25%", why:"The rise is 1.5 percentage points, which is a 25% increase in the rate. The problem is the season, not the arithmetic."},
@@ -1856,7 +1856,7 @@ ICA.addUnit({
      {t:"Investment, taxes and exports", why:"Taxes are a leakage. The matching injection is government spending."},
      {t:"Investment, government spending and exports", ok:true, why:"Right. Each adds spending to the circle: firms buying equipment, the government buying services, and foreign buyers buying exports."},
      {t:"Consumption, saving and investment", why:"Saving is a leakage, and household consumption is part of the main circle, not an injection from outside it."}]},
-   {id:"e2u15-q04", lesson:"e2u15-l1", level:2, q:"Invented figures. A country’s households spend 800 billion yen, firms invest 150 billion and the government buys 250 billion of goods and services. Ignoring trade, what is total income from producing these things?", options:[
+   {id:"e2u15-q04", lesson:"e2u15-l1", level:2, q:"Practice figures. A country’s households spend 800 billion yen, firms invest 150 billion and the government buys 250 billion of goods and services. Ignoring trade, what is total income from producing these things?", options:[
      {t:"800 billion yen", why:"That is household spending only. Investment and government purchases are also someone’s income."},
      {t:"1,200 billion yen", ok:true, why:"Correct. Total spending is 800 + 150 + 250 = 1,200 billion yen, and every yen spent is someone’s income."},
      {t:"2,400 billion yen", why:"This counts the same money twice. Spending and income are two views of one total."},
@@ -1882,12 +1882,12 @@ ICA.addUnit({
      {t:"Putting money in a savings account or a pension fund for later years", why:"Saving is not spending on goods; it is a leakage from the circular flow."},
      {t:"Spending on new machines, buildings, software and homes", ok:true, why:"Correct. Investment in GDP means new physical and digital capital that helps produce more later, plus new homes."},
      {t:"Government spending on schools", why:"That is government purchases (G), not investment by firms and households."}]},
-   {id:"e2u15-q09", lesson:"e2u15-l2", level:2, q:"Invented figures. A sawmill buys logs for 200 pesos and sells planks for 500 pesos to a furniture maker. The furniture maker sells a table for 900 pesos. What is the furniture maker’s value added?", options:[
+   {id:"e2u15-q09", lesson:"e2u15-l2", level:2, q:"Practice figures. A sawmill buys logs for 200 pesos and sells planks for 500 pesos to a furniture maker. The furniture maker sells a table for 900 pesos. What is the furniture maker’s value added?", options:[
      {t:"900 pesos", why:"900 is the table’s price. Value added subtracts what the maker bought from other producers."},
      {t:"400 pesos", ok:true, why:"Right. 900 − 500 = 400 pesos: the value the furniture maker added to the planks."},
      {t:"300 pesos", why:"300 is the sawmill’s value added (500 − 200), not the furniture maker’s."},
      {t:"700 pesos", why:"This subtracts the logs (900 − 200) instead of the planks the furniture maker actually bought."}]},
-   {id:"e2u15-q10", lesson:"e2u15-l2", level:2, q:"Invented figures, in billions: C = 700, I = 250, G = 200, X = 150, M = 300. What is GDP?", options:[
+   {id:"e2u15-q10", lesson:"e2u15-l2", level:2, q:"Practice figures, in billions: C = 700, I = 250, G = 200, X = 150, M = 300. What is GDP?", options:[
      {t:"1,600 billion", why:"This adds imports instead of subtracting them."},
      {t:"1,150 billion", why:"This is C + I + G only. Net exports (150 − 300 = −150) must be added."},
      {t:"1,000 billion", ok:true, why:"Correct. 700 + 250 + 200 + (150 − 300) = 1,150 − 150 = 1,000 billion."},
@@ -1913,12 +1913,12 @@ ICA.addUnit({
      {t:"They are equal", ok:true, why:"Right. Real GDP uses base-year prices, and in the base year those are also the current prices."},
      {t:"Nominal GDP is always higher", why:"Only after prices rise does nominal GDP move above real GDP."},
      {t:"Real GDP is zero", why:"Real GDP in the base year is the value of that year’s output, not zero."}]},
-   {id:"e2u15-q15", lesson:"e2u15-l3", level:2, q:"An invented country’s nominal GDP rose 9% last year, and prices rose 4%. What is the best quick estimate of real growth?", options:[
+   {id:"e2u15-q15", lesson:"e2u15-l3", level:2, q:"Say a country’s nominal GDP rose 9% last year, and prices rose 4%. What is the best quick estimate of real growth?", options:[
      {t:"About 13%", why:"Adding inflation goes the wrong way. Higher prices explain part of the nominal rise, so take them out."},
      {t:"About 5%", ok:true, why:"Correct. Real growth is roughly nominal growth minus inflation: 9 − 4 = 5%. The exact figure is 1.09 ÷ 1.04 − 1 ≈ 4.8%."},
      {t:"About 9%", why:"9% is nominal growth, which still includes the price rise."},
      {t:"About 2.25%", why:"This divides 9 by 4. Real growth is roughly the difference, not the ratio."}]},
-   {id:"e2u15-q16", lesson:"e2u15-l3", level:2, q:"An invented country’s GDP deflator is 150 (base year = 100) and its nominal GDP is 600 billion. What is real GDP?", options:[
+   {id:"e2u15-q16", lesson:"e2u15-l3", level:2, q:"Suppose a country’s GDP deflator is 150 (base year = 100) and its nominal GDP is 600 billion. What is real GDP?", options:[
      {t:"900 billion", why:"This multiplies by 1.5. To remove price rises, divide."},
      {t:"300 billion", why:"This takes away 50% of 600. Dividing by 1.5 is not the same as subtracting half."},
      {t:"400 billion", ok:true, why:"Right. 600 ÷ 1.5 = 400 billion in base-year prices."},
@@ -1944,7 +1944,7 @@ ICA.addUnit({
      {t:"About 9% of world GDP", ok:true, why:"Correct. The ILO estimated 16.4 billion hours a day of unpaid care work, worth about 9% of world GDP at a minimum wage."},
      {t:"About 50% of world GDP", why:"Too high for this estimate. The ILO figure was about 9%; other methods give other values."},
      {t:"Nothing, because it is not work", why:"Unpaid care is work: it takes time and produces valuable services. It is left out of GDP because it is not sold."}]},
-   {id:"e2u15-q21", lesson:"e2u15-l4", level:2, q:"Five invented workers earn 20, 22, 24, 26 and 158 (thousand pesos a year). Which statement is true?", options:[
+   {id:"e2u15-q21", lesson:"e2u15-l4", level:2, q:"Suppose five workers earn 20, 22, 24, 26 and 158 (thousand pesos a year). Which statement is true?", options:[
      {t:"The mean is 50 and the median is 24", ok:true, why:"Right. Mean = 250 ÷ 5 = 50. Median = the middle value, 24. One very high income pulls the mean far above most workers."},
      {t:"The mean and the median are both 24", why:"The median is 24, but the mean is (20 + 22 + 24 + 26 + 158) ÷ 5 = 50."},
      {t:"The mean is 24 and the median is 50", why:"These are swapped. The median is the middle value; the mean is the total divided by five."},
@@ -1954,7 +1954,7 @@ ICA.addUnit({
      {t:"It does not change, because exactly the same cleaning is done each week", why:"The cleaning is the same, but GDP only counted it when it was paid."},
      {t:"It falls, because a paid service has become unpaid work", ok:true, why:"Correct. GDP counted the paid service. The same work done without pay is left out, so measured GDP falls."},
      {t:"It is impossible to say", why:"GDP rules are clear: paid services count, unpaid household work does not."}]},
-   {id:"e2u15-q23", lesson:"e2u15-l4", level:3, q:"After a big earthquake, an invented country spends heavily on rebuilding, and GDP grows 5% that year. A commentator says, “The earthquake was good for the economy.” What is the best reply?", options:[
+   {id:"e2u15-q23", lesson:"e2u15-l4", level:3, q:"Imagine that after a big earthquake, a country spends heavily on rebuilding, and GDP grows 5% that year. A commentator says, “The earthquake was good for the economy.” What is the best reply?", options:[
      {t:"The commentator is right, because GDP rose", why:"GDP counts the rebuilding, but not the loss of homes and roads. People are not better off than before the earthquake."},
      {t:"GDP counts rebuilding but not the destruction, so a rise does not mean people are better off", ok:true, why:"Right. GDP measures new production in a period. It does not subtract the loss of things that already existed."},
      {t:"GDP must have fallen after such a big earthquake, so the reported 5% growth figure is wrong", why:"Rebuilding is new production, so GDP can rise after a disaster. The issue is what GDP means, not whether the figure is wrong."},
@@ -1975,7 +1975,7 @@ ICA.addUnit({
      {t:"A nurse’s training and experience", ok:true, why:"Right. Human capital is the knowledge, skills and health of workers."},
      {t:"Oil under the ground", why:"Oil is a natural resource, not human capital."},
      {t:"A factory’s robots", why:"Robots are machines, so they are physical capital."}]},
-   {id:"e2u15-q27", lesson:"e2u15-l5", level:2, q:"An invented economy’s GDP per person grows 5% a year. Using the rule of 70, about how long until it doubles?", options:[
+   {id:"e2u15-q27", lesson:"e2u15-l5", level:2, q:"Suppose an economy’s GDP per person grows 5% a year. Using the rule of 70, about how long until it doubles?", options:[
      {t:"About 5 years", why:"That would need growth of about 14% a year (70 ÷ 14 = 5)."},
      {t:"About 14 years", ok:true, why:"Correct. 70 ÷ 5 = 14 years."},
      {t:"About 20 years", why:"20 years is 100 ÷ 5, which ignores compounding. Use 70, not 100."},
@@ -1985,7 +1985,7 @@ ICA.addUnit({
      {t:"Because machines always break down after a few years, so firms must keep spending to replace the old ones", why:"Machines do wear out, but the key idea in the model is diminishing returns."},
      {t:"Because governments tax investment", why:"Taxes are not the reason in the model. The reason is diminishing returns to capital."},
      {t:"Because population always falls", why:"The model does not assume a falling population."}]},
-   {id:"e2u15-q29", lesson:"e2u15-l5", level:3, q:"Kwame compares two invented countries with the same GDP per person today. Country R grows 1.5% a year; Country S grows 3.5% a year. If these rates continue for 40 years, roughly how will they compare?", options:[
+   {id:"e2u15-q29", lesson:"e2u15-l5", level:3, q:"Kwame compares two imaginary countries with the same GDP per person today. Country R grows 1.5% a year; Country S grows 3.5% a year. If these rates continue for 40 years, roughly how will they compare?", options:[
      {t:"About the same, because 2 percentage points is a small gap", why:"Compound growth makes small gaps large. S doubles about every 20 years; R about every 47 years."},
      {t:"S will be about 4 times richer than today, R about 1.8 times, so S will be roughly twice as rich as R", ok:true, why:"Correct. 1.035 to the power 40 ≈ 3.96; 1.015 to the power 40 ≈ 1.81. S ends up about 2.2 times as rich as R."},
      {t:"S will be about 80% richer than R, because the gap of 2 points a year × 40 years adds up to about 80%", why:"Adding up yearly gaps ignores compounding. Worked out properly, S ends about 2.2 times as rich as R, that is, about 120% richer."},
@@ -2016,7 +2016,7 @@ ICA.addUnit({
      {t:"A port installs faster cranes, so the same dock workers load more containers each hour", ok:true, why:"Right. More output from the same hours of work is higher productivity."},
      {t:"The population grows and more people find jobs in the country’s shops, offices and factories", why:"More workers raise total output, not output per hour."},
      {t:"Workers give up a public holiday", why:"An extra working day adds hours, not output per hour."}]},
-   {id:"e2u15-q35", lesson:"e2u15-l6", level:3, q:"Over 20 years, an invented country’s average productivity rises fast. Studies show that productivity inside farms and inside factories hardly changed. What is the most likely explanation?", options:[
+   {id:"e2u15-q35", lesson:"e2u15-l6", level:3, q:"Imagine that over 20 years, a country’s average productivity rises fast. Studies show that productivity inside farms and inside factories hardly changed. What is the most likely explanation?", options:[
      {t:"Workers moved from farm work into factory and service jobs that produce more per hour", ok:true, why:"Correct. Changing the mix of jobs raises the average, even with no change inside each activity."},
      {t:"Workers worked much longer hours", why:"Longer hours raise total output, not output per hour."},
      {t:"The statistics must be wrong, because average productivity can’t rise if no sector improves", why:"It can: the average depends on how many people work in each activity."},
@@ -2037,7 +2037,7 @@ ICA.addUnit({
      {t:"Any single month in which the unemployment rate rises by more than a very small amount", why:"The NBER needs a significant, widespread and lasting decline, not one month’s change in one measure."},
      {t:"A big fall in activity, spread across the economy, that lasts more than a few months", ok:true, why:"Right. This is the NBER’s own wording."},
      {t:"A year in which inflation is above 10%", why:"High inflation is a different problem. A recession is about falling activity."}]},
-   {id:"e2u15-q39", lesson:"e2u15-l7", level:2, q:"Quarterly real GDP growth in an invented country: +0.6%, −0.3%, −0.4%, −0.1%, +0.2%. Using the rule of thumb, when was the trough?", options:[
+   {id:"e2u15-q39", lesson:"e2u15-l7", level:2, q:"Quarterly real GDP growth in an imaginary country: +0.6%, −0.3%, −0.4%, −0.1%, +0.2%. Using the rule of thumb, when was the trough?", options:[
      {t:"The second quarter", why:"The second quarter was the first fall. The trough is the last quarter of falling output."},
      {t:"The fourth quarter", ok:true, why:"Correct. Output fell in the second, third and fourth quarters, then grew again, so the fourth quarter was the lowest point."},
      {t:"The first quarter", why:"The first quarter was the peak: the last quarter before output started falling."},
@@ -2047,7 +2047,7 @@ ICA.addUnit({
      {t:"Because governments must approve the dates first", why:"The NBER is a private research organization; its committee does not need government approval."},
      {t:"Because recessions can only be dated once the next recession begins", why:"They date each turning point once the evidence is clear, usually within months, not years."},
      {t:"Because they use only yearly data", why:"The NBER uses monthly and quarterly data. The delay is about waiting for clear, revised evidence."}]},
-   {id:"e2u15-q41", lesson:"e2u15-l7", level:3, q:"In an invented country, the price of imported fuel doubles. Transport and factory costs jump, firms cut production, and real GDP falls for three quarters. What kind of shock started this recession?", options:[
+   {id:"e2u15-q41", lesson:"e2u15-l7", level:3, q:"Suppose the price of a country’s imported fuel doubles. Transport and factory costs jump, firms cut production, and real GDP falls for three quarters. What kind of shock started this recession?", options:[
      {t:"A demand shock, because people bought less", why:"People may buy less later, but the trigger was a jump in firms’ costs."},
      {t:"A supply shock, because a key input became much more expensive", ok:true, why:"Right. Higher input costs made firms produce less, like the oil price rises of the 1970s."},
      {t:"A financial crisis, because firms had to pay much more for their fuel", why:"Nothing in the scenario involves banks or lending."},
@@ -2068,7 +2068,7 @@ ICA.addUnit({
      {t:"The working-age population, ages 15 to 64", why:"That base is used for the participation rate, not the unemployment rate."},
      {t:"The labor force: employed plus unemployed", ok:true, why:"Right. Unemployment rate = unemployed ÷ labor force × 100."},
      {t:"The number of employed people", why:"Dividing by the employed only gives a slightly higher, incorrect figure."}]},
-   {id:"e2u15-q45", lesson:"e2u15-l8", level:2, q:"An invented city has 450,000 employed and 50,000 unemployed people. What is its unemployment rate?", options:[
+   {id:"e2u15-q45", lesson:"e2u15-l8", level:2, q:"Say a city has 450,000 employed and 50,000 unemployed people. What is its unemployment rate?", options:[
      {t:"About 11.1%", why:"This divides by the employed only (50,000 ÷ 450,000). Use the labor force, 500,000."},
      {t:"10%", ok:true, why:"Correct. Labor force = 500,000. 50,000 ÷ 500,000 × 100 = 10%."},
      {t:"50%", why:"This is not a share of anything in the question. Divide the unemployed by the labor force."},
@@ -2078,7 +2078,7 @@ ICA.addUnit({
      {t:"Employed, and also time-related underemployed", ok:true, why:"Right. One hour of paid work counts as employment, and wanting and being able to work more hours is underemployment."},
      {t:"Outside the labor force", why:"He works for pay, so he is in the labor force."},
      {t:"Not counted at all, because taxi work is informal", why:"Informal workers who work for pay are counted as employed in labor force surveys."}]},
-   {id:"e2u15-q47", lesson:"e2u15-l8", level:3, q:"In an invented country, 100,000 discouraged workers start looking for work again, but none finds a job yet. What happens to the unemployment rate and the participation rate?", options:[
+   {id:"e2u15-q47", lesson:"e2u15-l8", level:3, q:"In an imaginary country, 100,000 discouraged workers start looking for work again, but none finds a job yet. What happens to the unemployment rate and the participation rate?", options:[
      {t:"Both fall", why:"People joining the labor force raise participation, not lower it."},
      {t:"Unemployment rate rises; participation rate rises", ok:true, why:"Correct. They now count as unemployed, so the labor force and the number unemployed both grow, and both rates rise."},
      {t:"Unemployment rate falls; participation rate rises", why:"Adding unemployed people to the labor force raises, not lowers, the unemployment rate."},
@@ -2104,7 +2104,7 @@ ICA.addUnit({
      {t:"Structural, because a lasting change in technology and habits removed the jobs", ok:true, why:"Correct. The jobs will not come back when the economy grows, so new skills or moves may be needed."},
      {t:"Cyclical, because newspapers sell fewer copies and fewer adverts during recessions", why:"The cause here is a lasting move to online news, not a temporary fall in spending."},
      {t:"Seasonal, because printing slows in summer", why:"Nothing in the case is about seasons."}]},
-   {id:"e2u15-q52", lesson:"e2u15-l9", level:2, q:"Economists estimate an invented country’s natural rate at 5%. The actual rate is 6.2%. About how much cyclical unemployment is there?", options:[
+   {id:"e2u15-q52", lesson:"e2u15-l9", level:2, q:"Suppose economists estimate a country’s natural rate at 5%. The actual rate is 6.2%. About how much cyclical unemployment is there?", options:[
      {t:"11.2 percentage points", why:"This adds the two rates. Cyclical is the part above the natural rate."},
      {t:"6.2 percentage points", why:"6.2% is the whole unemployment rate, which includes frictional and structural unemployment."},
      {t:"1.2 percentage points", ok:true, why:"Right. 6.2 − 5 = 1.2 percentage points, as an estimate."},
@@ -2130,7 +2130,7 @@ ICA.addUnit({
      {t:"Prices are still rising, but more slowly", ok:true, why:"Right. This is disinflation: prices rise 2% a year instead of 6%."},
      {t:"Prices are unchanged", why:"Inflation of 2% means prices are still rising, by 2% a year."},
      {t:"Prices are rising faster than before", why:"A lower inflation rate means slower price rises, not faster."}]},
-   {id:"e2u15-q57", lesson:"e2u15-l10", level:2, q:"An invented CPI is 150 one year and 159 the next. What is the inflation rate?", options:[
+   {id:"e2u15-q57", lesson:"e2u15-l10", level:2, q:"Suppose the CPI is 150 one year and 159 the next. What is the inflation rate?", options:[
      {t:"9%", why:"9 is the rise in index points. Divide by the starting index, 150."},
      {t:"59%", why:"59 is the rise since the base year (100), not over the last year."},
      {t:"6%", ok:true, why:"Correct. (159 − 150) ÷ 150 × 100 = 6%."},
@@ -2140,12 +2140,12 @@ ICA.addUnit({
      {t:"So that items households spend more on move the index more", ok:true, why:"Right. Weights come from household spending surveys, so rent counts more than salt."},
      {t:"So that every item counts equally", why:"That is the opposite: weights make items count unequally, by their share of spending."},
      {t:"To remove food and energy prices from the index, because they change so often", why:"That describes core inflation. Weights apply to all items in the basket."}]},
-   {id:"e2u15-q59", lesson:"e2u15-l10", level:3, q:"After a drought and a rise in world oil prices, an invented country has rising prices and falling output at the same time. What kind of inflation is this mainly?", options:[
+   {id:"e2u15-q59", lesson:"e2u15-l10", level:3, q:"Suppose that after a drought and a rise in world oil prices, a country has rising prices and falling output at the same time. What kind of inflation is this mainly?", options:[
      {t:"Demand-pull, because people are spending too much", why:"Falling output does not fit too much spending. The trigger here is higher costs."},
      {t:"Cost-push, because key inputs became more expensive", ok:true, why:"Correct. Higher food and energy costs push prices up and production down at the same time."},
      {t:"Deflation, because output fell in the same period as the drought", why:"Prices are rising, so this is inflation, not deflation."},
      {t:"Hyperinflation, because two shocks came together", why:"Hyperinflation means extremely fast price rises, often over 50% a month. Nothing suggests that here."}]},
-   {id:"e2u15-q60", lesson:"e2u15-l10", level:3, q:"Unexpected inflation of 10% hits an invented country. Pedro has cash savings; Grace has a large fixed-interest home loan; Wen receives a pension that is not adjusted for prices. Who is likely to gain, compared with what they expected?", options:[
+   {id:"e2u15-q60", lesson:"e2u15-l10", level:3, q:"Unexpected inflation of 10% hits an imaginary country. Pedro has cash savings; Grace has a large fixed-interest home loan; Wen receives a pension that is not adjusted for prices. Who is likely to gain, compared with what they expected?", options:[
      {t:"Pedro, because his savings are safe in cash", why:"Cash loses purchasing power when prices rise, so Pedro loses."},
      {t:"Wen, because pensions are steady", why:"A fixed pension buys less when prices rise, so Wen loses."},
      {t:"Grace, because she repays a fixed amount of money that now buys less", ok:true, why:"Right. Unexpected inflation lowers the real value of fixed debts, so borrowers like Grace gain and lenders lose."},
@@ -2161,7 +2161,7 @@ ICA.addUnit({
      {t:"Rising prices together with weak or falling output and high unemployment", ok:true, why:"Right. It often follows a bad supply shock, such as the oil shocks of the 1970s."},
      {t:"Fast growth with low inflation", why:"That is the opposite of stagflation."},
      {t:"Extremely fast price rises of over 50% a month, with money losing its value", why:"That is hyperinflation."}]},
-   {id:"e2u15-q63", lesson:"e2u15-l11", level:2, q:"In an invented country, the government greatly raises spending while factories are already busy. What does the AD/AS model predict?", options:[
+   {id:"e2u15-q63", lesson:"e2u15-l11", level:2, q:"Suppose a government greatly raises spending while factories are already busy. What does the AD/AS model predict?", options:[
      {t:"Output rises a little and inflation rises", ok:true, why:"Correct. Aggregate demand rises; with firms near their limit, much of the extra spending pushes up prices (demand-pull)."},
      {t:"Output falls and inflation falls", why:"More spending raises aggregate demand, so output and prices tend to rise, not fall."},
      {t:"Output falls and inflation rises", why:"That pattern comes from a bad supply shock, not a rise in demand."},
@@ -2171,12 +2171,12 @@ ICA.addUnit({
      {t:"That unemployment and inflation are never related", why:"They accepted a short-run link; they denied a lasting trade-off."},
      {t:"That once people expect higher inflation, the trade-off ends in the long run and joblessness returns to its natural rate", ok:true, why:"Right. Expectations adjust, so keeping unemployment below the natural rate brings ever higher inflation."},
      {t:"That supply shocks cannot affect inflation", why:"Their argument was about expectations, not about ruling out supply shocks."}]},
-   {id:"e2u15-q65", lesson:"e2u15-l11", level:3, q:"An invented country’s currency falls sharply. Exporters report more orders, while fuel and food imports become much more expensive. What is the most likely combined effect?", options:[
+   {id:"e2u15-q65", lesson:"e2u15-l11", level:3, q:"Suppose a country’s currency falls sharply. Exporters report more orders, while fuel and food imports become much more expensive. What is the most likely combined effect?", options:[
      {t:"Higher demand for exports supports output and jobs, while dearer imports push inflation up", ok:true, why:"Correct. A weaker currency raises aggregate demand through exports and adds cost-push inflation through imports."},
      {t:"Output and inflation both fall", why:"More export orders raise demand, and dearer imports raise prices, so neither is likely to fall."},
      {t:"Only tourists are affected", why:"Exchange rates change the prices of all traded goods and services, including travel."},
      {t:"Inflation falls, because imports cost more and people buy far fewer of them, so total spending drops", why:"Dearer imports raise prices, so they push inflation up, not down."}]},
-   {id:"e2u15-q66", lesson:"e2u15-l11", level:3, q:"In one year, an invented country has unemployment rising from 5% to 8% and inflation rising from 3% to 9%. A commentator says, “The Phillips curve proves this cannot happen.” What is the best reply?", options:[
+   {id:"e2u15-q66", lesson:"e2u15-l11", level:3, q:"Imagine a year in which a country has unemployment rising from 5% to 8% and inflation rising from 3% to 9%. A commentator says, “The Phillips curve proves this cannot happen.” What is the best reply?", options:[
      {t:"The commentator is right, so the data must be wrong", why:"Rising inflation with rising unemployment is possible. It happened in the 1970s."},
      {t:"A bad supply shock or rising expectations can raise both at once; the simple curve fits demand shocks", ok:true, why:"Right. This is stagflation. The simple Phillips curve pattern fits demand shocks, not bad supply shocks."},
      {t:"This must be a demand shock, because inflation rose", why:"A demand rise would lower unemployment. Rising unemployment with rising inflation points to a supply shock or expectations."},

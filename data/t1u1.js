@@ -179,7 +179,7 @@ ICA.addUnit({
       intro:"Use the four-jobs model on the world around you.",
       tasks:[
         {t:"Make a four-jobs map of your device", how:["In a note, write four headings: Input, Processing, Storage, Output.","Under each heading, list every part of your device you can find. Include buttons, sensors and wireless connections.","Mark any part that does two jobs, such as a touchscreen.","Compare with this list for a typical phone. Input: touchscreen, microphone, cameras, buttons, fingerprint or face sensor. Processing: the processor. Storage: the built-in storage, a memory card if it has one. Output: screen, speaker, vibration, the headphone or charging port if it carries sound."], write:"Your four-jobs map."},
-        {t:"Count the computers in your day", how:["Over one day, note every device you use that runs software: phone, TV, car, the card reader in a store, a ticket gate, your router.","Next to each one, write one input and one output.","In the evening, count them. Most people find at least six."], write:"Your list, with one input and one output for each."}
+        {t:"Count the computers in your day", how:["Over one day, note every device you use that runs software: phone, TV, car, the card reader in a store, a ticket gate, your router.","Next to each one, write one input and one output.","In the evening, count them. You may find six or more."], write:"Your list, with one input and one output for each."}
       ],
       proof:"Your device’s model and operating system version. A four-jobs map with at least two parts under each heading. Your list of the computers you used in one day."
     },
@@ -263,7 +263,7 @@ ICA.addUnit({
           "**Chrome on Android or iPhone:** the number inside the square button is your tab count. Tap it to see them all, and close one with its **×**.",
           "**On a computer:** count the tabs along the top of the browser window. Close one with its **×**."
         ]},
-        "**Check:** write down the number before and after. The number after should be smaller. Many people find more than 20 tabs they had forgotten. Each one can use some of the device’s RAM."
+        "**Check:** write down the number before and after. The number after should be smaller. You may find tabs you had forgotten. Each one can use some of the device’s RAM."
       ]}
     ],
     try:[
@@ -467,7 +467,7 @@ ICA.addUnit({
           "**Mac:** **Apple menu → System Settings → Bluetooth**.",
           "**Chromebook:** select the time (bottom-right), then **Settings → Bluetooth**."
         ]},
-        "**What you should have:** a number, which can be 0. Many people find old headphones or a car they no longer use.",
+        "**What you should have:** a number, which can be 0. You may find old headphones or a car you no longer use.",
         {h:"Your turn 2, part 2 · Wi-Fi"},
         {list:[
           "**iPhone:** **Settings → Wi-Fi**. The connected network has a blue check mark.",
@@ -478,7 +478,7 @@ ICA.addUnit({
         ]}
       ]},
       {h:"Reading a real spec sheet", body:[
-        "A [[spec-sheet|spec sheet]] (specifications) is the list of parts on a store page or a box. It can look hard, but you now know most of the words. Here is a typical example (made up):",
+        "A [[spec-sheet|spec sheet]] (specifications) is the list of parts on a store page or a box. It can look hard, but you now know most of the words. Here is an example, much like one you’d see in a store:",
         {ex:"Processor:  8-core, up to 4.4 GHz\nMemory:     16 GB RAM\nStorage:    512 GB SSD\nGraphics:   Integrated\nDisplay:    14-inch, 1920 × 1200\nPorts:      2 × USB-C (charging + display),\n            1 × USB-A, HDMI, headphone jack\nWireless:   Wi-Fi 6E, Bluetooth 5.3\nBattery:    up to 12 hours (maker’s claim)\nWeight:     1.4 kg\nOS:         Windows 11 Home", label:"A spec sheet", mono:true},
         "Two lines need a word of explanation:",
         {list:[
@@ -987,7 +987,7 @@ ICA.addUnit({
           "**Remove apps you no longer use.** Fewer apps means fewer things to update and fewer things that could go wrong."
         ]},
         "Your system helps too. On Android, installing from outside Google Play needs a special permission called “install unknown apps”, and **Google Play Protect** scans apps. On a Mac, **System Settings → Privacy & Security** controls whether apps can come only from the App Store, or also from developers Apple has identified. Windows uses **Microsoft Defender SmartScreen** to warn about unknown downloads. Take these warnings seriously.",
-        {ex:"Two apps called “Wikipedia” appear in the store.\nApp 1: developer **Wikimedia Foundation**, millions of downloads, recent reviews mention the latest update.\nApp 2: developer **Wiki Tools Pro**, a few hundred downloads, reviews complain about ads.\nAmara chooses App 1. Wikipedia is run by the Wikimedia Foundation, so its name as the developer is the strongest clue.", label:"Example: checking the developer"},
+        {ex:"Imagine two apps called “Wikipedia” appear in the store.\nApp 1: developer **Wikimedia Foundation**, millions of downloads, recent reviews mention the latest update.\nApp 2: developer **Wiki Tools Pro**, a few hundred downloads, reviews complain about ads.\nAmara chooses App 1. Wikipedia is run by the Wikimedia Foundation, so its name as the developer is the strongest clue.", label:"Example: checking the developer"},
         {h:"Your turn 1"},
         "Install one free app from your official store, checking it first. This lesson uses the **Wikipedia** app, the free encyclopedia’s own app. If you’d rather not, choose any free app you will really use, such as a dictionary, and check it the same way.",
         {list:[
@@ -1246,7 +1246,7 @@ ICA.addUnit({
           "**Android:** **Settings → Storage** (Samsung: **Settings → Device care → Storage**). Tap a category, such as **Apps** or **Images**, to see what is inside. Names vary by maker.",
           "**On a computer:** use your row in the table above."
         ]},
-        "**What you should find:** the name and size of the biggest app or category. For most people it is photos and videos, or a messaging app full of videos people sent them. Write it down. Don’t delete anything you are not sure about."
+        "**What you should find:** the name and size of the biggest app or category. It may be photos and videos, or a messaging app full of videos people sent them. Write it down. Don’t delete anything you are not sure about."
       ]},
       {h:"See what’s using your device", body:[
         "When a device is slow, hot, noisy or losing battery fast, look before you guess. Every system has a tool that shows what is running and how much of each resource it uses. On Windows it is called [[task-manager|Task Manager]]. Each running program is listed as a **process**.",
@@ -1637,7 +1637,7 @@ ICA.addUnit({
          {table:[["","Integrated GPU","Dedicated GPU"],["Where","Inside the main chip","Separate chip or card"],["Memory","Shares system RAM","Has its own fast video memory (VRAM)"],["Good for","Everyday work, video, light editing","Gaming, 3D, heavy video, AI"],["Downsides","Less power","Cost, heat, battery life"]]},
          "For everyday study and work, an integrated GPU is enough. If a course or job needs a particular design, video or AI program, check its stated graphics requirements before buying.",
          "A quick sign of which you have: Windows Task Manager’s **Performance** tab names the graphics processor (on Macs with Apple silicon the GPU is part of the chip shown in **About This Mac**; Intel-based Macs list **Graphics** separately). Many laptops with a dedicated GPU list both an integrated and a dedicated one.",
-         "For most learners the GPU is something to notice, not something to shop for."
+         "For everyday study and work, the GPU is something to notice, not something to shop for."
        ],
        pro:[
          "Architecturally, a GPU has thousands of simple arithmetic units organized to run the same instruction across many data items at once (often called SIMD or SIMT). That suits **data-parallel** work: pixels, vertices, matrix multiplication. It is poor at branching, sequential logic, which stays on the CPU. This is an example of **heterogeneous computing**, where different processors handle the work they are best at.",

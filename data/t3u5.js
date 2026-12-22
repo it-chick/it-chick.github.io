@@ -18,7 +18,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Seeing a distribution ===================== */
   {id:"t3u5-l1", title:"Seeing a distribution: dot plots and frequency tables", minutes:95,
-   hook:{q:"Fifteen patients waited at a walk-in clinic. Their mean wait was 13 minutes. How many of them do you think waited longer than 13 minutes?", options:["About half (7 or 8)","Only 5","All of them","You can’t tell without seeing the values"], answer:3, reveal:"**You can’t tell from the mean alone.** In this lesson’s data, only 5 of the 15 waited longer than 13 minutes, and one person waited 41 minutes. The mean is one number; it hides how the values are spread out. This lesson shows you how to see every value at once: dot plots, frequency tables and histograms."},
+   hook:{q:"Suppose fifteen patients waited at a walk-in clinic. Their mean wait was 13 minutes. How many of them do you think waited longer than 13 minutes?", options:["About half (7 or 8)","Only 5","All of them","You can’t tell without seeing the values"], answer:3, reveal:"**You can’t tell from the mean alone.** In this lesson’s data, only 5 of the 15 waited longer than 13 minutes, and one person waited 41 minutes. The mean is one number; it hides how the values are spread out. This lesson shows you how to see every value at once: dot plots, frequency tables and histograms."},
    goals:[
      "Say what a distribution is, and draw and read a dot plot",
      "Build a frequency table by hand, with a clear rule for values on a boundary",
@@ -30,7 +30,7 @@ ICA.addUnit({
       {lead:"One number tells you about one person. A distribution shows the whole group: every value, and how often each one turns up."},
       "You need paper, a calculator and somewhere to type formulas.",
       "When you measure one thing for many cases, you get a list of numbers. The thing you measure is a [[variable]], such as the waiting time of each patient at a clinic one morning. The [[distribution]] of that variable is the pattern the numbers make: **which values occur, and how often**.",
-      "The simplest picture of a distribution is a **dot plot**: a number line with one dot for each case. When a value appears twice, the second dot goes on top of the first. Here are 15 waiting times in minutes (invented data, used all through this unit): 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41.",
+      "The simplest picture of a distribution is a **dot plot**: a number line with one dot for each case. When a value appears twice, the second dot goes on top of the first. Here are 15 waiting times in minutes (practice data, used all through this unit): 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41.",
       {fig:'<svg viewBox="0 0 340 130"><text x="170" y="18" text-anchor="middle">Waiting times of 15 patients</text><circle class="d-lup" cx="46.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="60" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="66.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="73.3" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="73.3" cy="68" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="80" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="86.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="93.3" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="100" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="100" cy="68" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="113.3" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="120" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="140" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="166.7" cy="76" r="3.3" stroke-width="1.5"/><circle class="d-lup" cx="293.3" cy="76" r="3.3" stroke-width="1.5"/><path class="d-ink" d="M20 84 L320 84" stroke-width="1.5"/><path class="d-ink" d="M20 84 L20 89" stroke-width="1"/><text class="s" x="20" y="103" text-anchor="middle">0</text><path class="d-ink" d="M53.3 84 L53.3 89" stroke-width="1"/><path class="d-ink" d="M86.7 84 L86.7 89" stroke-width="1"/><text class="s" x="86.7" y="103" text-anchor="middle">10</text><path class="d-ink" d="M120 84 L120 89" stroke-width="1"/><path class="d-ink" d="M153.3 84 L153.3 89" stroke-width="1"/><text class="s" x="153.3" y="103" text-anchor="middle">20</text><path class="d-ink" d="M186.7 84 L186.7 89" stroke-width="1"/><path class="d-ink" d="M220 84 L220 89" stroke-width="1"/><text class="s" x="220" y="103" text-anchor="middle">30</text><path class="d-ink" d="M253.3 84 L253.3 89" stroke-width="1"/><path class="d-ink" d="M286.7 84 L286.7 89" stroke-width="1"/><text class="s" x="286.7" y="103" text-anchor="middle">40</text><path class="d-ink" d="M320 84 L320 89" stroke-width="1"/><text class="s" x="170" y="122" text-anchor="middle">minutes waited</text><path class="d-rose" d="M293.3 62 L293.3 44" stroke-width="1.5"/><text class="s" x="289.3" y="38" text-anchor="end">far from the rest</text></svg>', alt:"A dot plot of 15 waiting times on a line from 0 to 45 minutes. Fourteen dots cluster between 4 and 22 minutes, with small stacks at 8 and 12. One dot is alone at 41 minutes, labeled far from the rest.", cap:"A dot plot shows every value. You can already see the cluster, the spread and one value far from the rest."},
       "Even this small picture answers questions that one average can’t. Most people waited between about 5 and 20 minutes. Nobody waited less than 4. One person waited much longer than anyone else. Only 5 people waited longer than the mean of 13 minutes.",
       "Statisticians describe a distribution with four things: its **shape**, its **center** (a typical value), its **spread** (how far apart the values are) and any **unusual values**. This lesson is about seeing the distribution. The next lessons give you words and numbers for each of the four things.",
@@ -75,7 +75,7 @@ ICA.addUnit({
     ]},
     {h:"From a table to a histogram", body:[
       "A [[histogram-chart|histogram]] draws a frequency table. Each bin gets a bar, and the height of the bar is the count. The bars touch, because the bins follow each other along the number line with no gaps.",
-      "Here are the times 60 visitors spent at a museum exhibit (invented data), counted in bins 10 minutes wide:",
+      "Here are the times 60 visitors spent at a museum exhibit (practice data), counted in bins 10 minutes wide:",
       {table:[["Minutes","Visitors","Running total"],["0 to under 10","16","16"],["10 to under 20","27","43"],["20 to under 30","11","54"],["30 to under 40","3","57"],["40 to under 50","1","58"],["50 to under 60","1","59"],["60 to under 70","1","60"]]},
       "The **running total** adds up the counts as you go down. It tells you how many visitors stayed less than the top of each bin. For example, 54 visitors stayed less than 30 minutes.",
       {fig:'<svg viewBox="0 0 340 250"><text x="170" y="16" text-anchor="middle">Time 60 visitors spent at an exhibit</text><rect class="d-lup" x="36" y="110.4" width="41.1" height="89.6" stroke-width="1.5"/><text class="s" x="56.5" y="104.4" text-anchor="middle">16</text><rect class="d-lup" x="77.1" y="48.8" width="41.2" height="151.2" stroke-width="1.5"/><text class="s" x="97.7" y="42.8" text-anchor="middle">27</text><rect class="d-lup" x="118.3" y="138.4" width="41.1" height="61.6" stroke-width="1.5"/><text class="s" x="138.8" y="132.4" text-anchor="middle">11</text><rect class="d-lup" x="159.4" y="183.2" width="41.2" height="16.8" stroke-width="1.5"/><text class="s" x="180" y="177.2" text-anchor="middle">3</text><rect class="d-lup" x="200.6" y="194.4" width="41.1" height="5.6" stroke-width="1.5"/><text class="s" x="221.2" y="188.4" text-anchor="middle">1</text><rect class="d-lup" x="241.7" y="194.4" width="41.2" height="5.6" stroke-width="1.5"/><text class="s" x="262.3" y="188.4" text-anchor="middle">1</text><rect class="d-lup" x="282.9" y="194.4" width="41.1" height="5.6" stroke-width="1.5"/><text class="s" x="303.4" y="188.4" text-anchor="middle">1</text><path class="d-ink" d="M36 200 L324 200" stroke-width="1.5"/><path class="d-ink" d="M36 200 L36 205" stroke-width="1"/><text class="s" x="36" y="219" text-anchor="middle">0</text><path class="d-ink" d="M77.1 200 L77.1 205" stroke-width="1"/><text class="s" x="77.1" y="219" text-anchor="middle">10</text><path class="d-ink" d="M118.3 200 L118.3 205" stroke-width="1"/><text class="s" x="118.3" y="219" text-anchor="middle">20</text><path class="d-ink" d="M159.4 200 L159.4 205" stroke-width="1"/><text class="s" x="159.4" y="219" text-anchor="middle">30</text><path class="d-ink" d="M200.6 200 L200.6 205" stroke-width="1"/><text class="s" x="200.6" y="219" text-anchor="middle">40</text><path class="d-ink" d="M241.7 200 L241.7 205" stroke-width="1"/><text class="s" x="241.7" y="219" text-anchor="middle">50</text><path class="d-ink" d="M282.9 200 L282.9 205" stroke-width="1"/><text class="s" x="282.9" y="219" text-anchor="middle">60</text><path class="d-ink" d="M324 200 L324 205" stroke-width="1"/><text class="s" x="324" y="219" text-anchor="middle">70</text><text class="s" x="170" y="238" text-anchor="middle">minutes (bins 10 wide)</text><path class="d-ink" d="M36 200 L36 40" stroke-width="1"/><text class="s" x="30" y="52" text-anchor="end">27</text><text class="s" x="30" y="204" text-anchor="end">0</text><text class="s" x="330" y="70" text-anchor="end">long tail</text><text class="s" x="330" y="86" text-anchor="end">to the right →</text></svg>', alt:"A histogram of 60 exhibit visit times with bins 10 minutes wide. Bar heights: 16 for 0 to 10 minutes, 27 for 10 to 20, 11 for 20 to 30, 3 for 30 to 40, then 1 each for 40 to 50, 50 to 60 and 60 to 70. The tallest bar is near the left and a long, low tail stretches to the right.", cap:"Most visits were short, with a long tail of a few long visits. This is a right-skewed distribution."},
@@ -204,7 +204,7 @@ ICA.addUnit({
       "The first two lines are the quiz from Your turn 1. The last two are the swim class: a mean of 149.8 cm and a median of 149 cm. Nobody in the class is close to 149 cm. Now type one more line yourself at the end: `print(statistics.mean(kids))`. Run it again. The new last line should be `129.6`: a useful center for the children."
     ]},
     {h:"Outliers: look before you act", body:[
-      "An [[outlier]] is a value far from the rest of the distribution, like the 41-minute wait in the clinic data. Lesson 6 gives a standard rule for flagging one. For now, think about what to do when you find one. An outlier can be:",
+      "An [[outlier]] is a value far from the rest of the distribution, like the 41-minute wait at our practice clinic. Lesson 6 gives a standard rule for flagging one. For now, think about what to do when you find one. An outlier can be:",
       {list:[
         "**A mistake**: a typing error (410 instead of 41), a mix-up of units (seconds recorded as minutes), or a test entry. Fix it if you can confirm the right value. If you can’t, remove it and say so.",
         "**From a different group**: for example, a patient who was waiting for a different service. It may belong in a separate summary.",
@@ -273,7 +273,7 @@ ICA.addUnit({
       "You need a calculator with a square root key.",
       "Here are two tiny data sets with the same mean, 5. Set A is 1, 5, 9. Set B is 4, 5, 6. The red lines show how far each value is from the mean.",
       {fig:'<svg viewBox="0 0 340 250"><text x="30" y="24">A: 1, 5, 9   mean 5</text><path class="d-soft" d="M170 34 L170 76" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-rose" d="M170 56 L58 56" stroke-width="2"/><text class="s" x="114" y="50" text-anchor="middle">−4</text><circle class="d-lup" cx="58" cy="70" r="6" stroke-width="1.5"/><circle class="d-lup" cx="170" cy="70" r="6" stroke-width="1.5"/><path class="d-rose" d="M170 56 L282 56" stroke-width="2"/><text class="s" x="226" y="50" text-anchor="middle">+4</text><circle class="d-lup" cx="282" cy="70" r="6" stroke-width="1.5"/><path class="d-ink" d="M30 80 L310 80" stroke-width="1.5"/><path class="d-ink" d="M30 80 L30 85" stroke-width="1"/><text class="s" x="30" y="99" text-anchor="middle">0</text><path class="d-ink" d="M58 80 L58 85" stroke-width="1"/><path class="d-ink" d="M86 80 L86 85" stroke-width="1"/><text class="s" x="86" y="99" text-anchor="middle">2</text><path class="d-ink" d="M114 80 L114 85" stroke-width="1"/><path class="d-ink" d="M142 80 L142 85" stroke-width="1"/><text class="s" x="142" y="99" text-anchor="middle">4</text><path class="d-ink" d="M170 80 L170 85" stroke-width="1"/><path class="d-ink" d="M198 80 L198 85" stroke-width="1"/><text class="s" x="198" y="99" text-anchor="middle">6</text><path class="d-ink" d="M226 80 L226 85" stroke-width="1"/><path class="d-ink" d="M254 80 L254 85" stroke-width="1"/><text class="s" x="254" y="99" text-anchor="middle">8</text><path class="d-ink" d="M282 80 L282 85" stroke-width="1"/><path class="d-ink" d="M310 80 L310 85" stroke-width="1"/><text class="s" x="310" y="99" text-anchor="middle">10</text><text x="330" y="24" text-anchor="end">SD = 4</text><text x="30" y="154">B: 4, 5, 6   mean 5</text><path class="d-soft" d="M170 164 L170 206" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-rose" d="M170 186 L142 186" stroke-width="2"/><text class="s" x="156" y="180" text-anchor="middle">−1</text><circle class="d-lup" cx="142" cy="200" r="6" stroke-width="1.5"/><circle class="d-lup" cx="170" cy="200" r="6" stroke-width="1.5"/><path class="d-rose" d="M170 186 L198 186" stroke-width="2"/><text class="s" x="184" y="180" text-anchor="middle">+1</text><circle class="d-lup" cx="198" cy="200" r="6" stroke-width="1.5"/><path class="d-ink" d="M30 210 L310 210" stroke-width="1.5"/><path class="d-ink" d="M30 210 L30 215" stroke-width="1"/><text class="s" x="30" y="229" text-anchor="middle">0</text><path class="d-ink" d="M58 210 L58 215" stroke-width="1"/><path class="d-ink" d="M86 210 L86 215" stroke-width="1"/><text class="s" x="86" y="229" text-anchor="middle">2</text><path class="d-ink" d="M114 210 L114 215" stroke-width="1"/><path class="d-ink" d="M142 210 L142 215" stroke-width="1"/><text class="s" x="142" y="229" text-anchor="middle">4</text><path class="d-ink" d="M170 210 L170 215" stroke-width="1"/><path class="d-ink" d="M198 210 L198 215" stroke-width="1"/><text class="s" x="198" y="229" text-anchor="middle">6</text><path class="d-ink" d="M226 210 L226 215" stroke-width="1"/><path class="d-ink" d="M254 210 L254 215" stroke-width="1"/><text class="s" x="254" y="229" text-anchor="middle">8</text><path class="d-ink" d="M282 210 L282 215" stroke-width="1"/><path class="d-ink" d="M310 210 L310 215" stroke-width="1"/><text class="s" x="310" y="229" text-anchor="middle">10</text><text x="330" y="154" text-anchor="end">SD = 1</text></svg>', alt:"Two dot plots on a 0 to 10 scale with a dashed line at the mean of 5. Set A has dots at 1, 5 and 9, with red lines showing deviations of minus 4 and plus 4; its SD is 4. Set B has dots at 4, 5 and 6, with deviations of minus 1 and plus 1; its SD is 1.", cap:"Same mean, different spread. The SD summarizes the lengths of the red deviation lines."},
-      "The simplest measure of spread is the [[range-stat|range]]: the largest value minus the smallest. Set A has range 9 − 1 = 8. Set B has range 6 − 4 = 2. For the 15 clinic waits from Lesson 1, the range is 41 − 4 = **37** minutes.",
+      "The simplest measure of spread is the [[range-stat|range]]: the largest value minus the smallest. Set A has range 9 − 1 = 8. Set B has range 6 − 4 = 2. For our practice clinic’s 15 waits from Lesson 1, the range is 41 − 4 = **37** minutes.",
       "The range is easy to explain, but it depends on just two values: the two most extreme ones. Remove the 41-minute wait, and the clinic range falls from 37 to 18, less than half. The range also tends to grow when you collect more data, because you have more chances to meet an extreme value. So report it together with another measure, not on its own.",
       {lab:"fl-minmax", t:"Practice: the range with MAX and MIN (Formula Lab)"}
     ]},
@@ -429,7 +429,7 @@ ICA.addUnit({
       "65% and 95%: close to the rule’s 68% and 95%. These heights have a roughly symmetric, single-peaked shape, so the rule works well."
     ]},
     {h:"When the rule fails", body:[
-      "The rule is only for roughly normal data. Use it on skewed data and it gives nonsense. Take the clinic waits: mean 13.1 minutes, SD 9.0 minutes.",
+      "The rule is only for roughly normal data. Use it on skewed data and it gives nonsense. Take our practice clinic’s waits: mean 13.1 minutes, SD 9.0 minutes.",
       {list:[
         "Mean − 2 SD is 13.1 − 18.1 = −5 minutes. Nobody waits a negative time.",
         "13 of the 15 waits (87%) are within 1 SD of the mean, not 68%.",
@@ -445,7 +445,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t3u5-l1-x5", after:3, type:"number", q:"Reaction times in a large study are roughly normal with mean 250 milliseconds and SD 30 milliseconds. About what **percentage** of people have reaction times between 190 and 310 milliseconds?", answer:95, tol:0.5, unit:"%", why:"190 is 250 − 60 and 310 is 250 + 60. That’s 2 standard deviations either side of the mean (60 ÷ 30 = 2), and the 68–95–99.7 rule says about 95% of values fall within 2 SD.", wrongs:[
+    {id:"t3u5-l1-x5", after:3, type:"number", q:"Suppose reaction times in a large study are roughly normal with mean 250 milliseconds and SD 30 milliseconds. About what **percentage** of people have reaction times between 190 and 310 milliseconds?", answer:95, tol:0.5, unit:"%", why:"190 is 250 − 60 and 310 is 250 + 60. That’s 2 standard deviations either side of the mean (60 ÷ 30 = 2), and the 68–95–99.7 rule says about 95% of values fall within 2 SD.", wrongs:[
       {v:68, tol:0.5, why:"68% is the share within **1** SD (220 to 280). Here the interval reaches 60 ms either side, which is 2 SD."},
       {v:99.7, tol:0.2, why:"99.7% is the share within **3** SD (160 to 340). This interval is 2 SD either side."},
       {v:47.5, tol:0.5, why:"47.5% is the share between the mean and 2 SD on one side only. The interval covers both sides."}
@@ -509,7 +509,7 @@ ICA.addUnit({
     {h:"Finding quartiles by hand", body:[
       {ex:"4 minutes:  8 calls at or below (1 2 2 3 3 3 4 4)    8 ÷ 20 = 40%\n12 minutes: 17 calls at or below (all except 15 19 26)  17 ÷ 20 = 85%", label:"Answers to Your turn 1", mono:true},
       "The textbook used in this course (OpenStax *Introductory Statistics*, Section 2.3) finds quartiles in a way that is easy on paper: find the median, then find the median of each half. When the number of values is odd, the median itself is left out of both halves.",
-      {ex:"Clinic waits, sorted (15 values):\n4 6 7 8 8 9 10 | 11 | 12 12 14 15 18 22 41\n\nMedian: the 8th value = 11\nLower half (the 7 values below it): 4 6 7 8 8 9 10\n   → Q1 = its middle value = 8\nUpper half (the 7 values above it): 12 12 14 15 18 22 41\n   → Q3 = 15\nIQR = 15 − 8 = 7", label:"Example: an odd number of values", mono:true},
+      {ex:"Clinic waits, sorted (15 values):\n4 6 7 8 8 9 10 | 11 | 12 12 14 15 18 22 41\n\nMedian: the 8th value = 11\nLower half (the 7 values below it): 4 6 7 8 8 9 10\n   → Q1 = its middle value = 8\nUpper half (the 7 values above it): 12 12 14 15 18 22 41\n   → Q3 = 15\nIQR = 15 − 8 = 7", label:"Example (practice data): an odd number of values", mono:true},
       "With an even number of values, the data split cleanly into two halves:",
       {ex:"Eight test scores, sorted: 52 60 63 67 | 70 74 81 95\nMedian = (67 + 70) ÷ 2 = 68.5\nLower half: 52 60 63 67  → Q1 = (60 + 63) ÷ 2 = 61.5\nUpper half: 70 74 81 95  → Q3 = (74 + 81) ÷ 2 = 77.5\nIQR = 77.5 − 61.5 = 16", label:"Example: an even number of values", mono:true},
       {tip:"Sort first, every time. Most mistakes with medians and quartiles come from forgetting to sort."},
@@ -603,7 +603,7 @@ ICA.addUnit({
     {h:"The five-number summary", body:[
       {lead:"Five numbers can tell the main story of a data set: where it starts, where its quarters fall, and where it ends."},
       "You need paper and a pencil for one drawing.",
-      "The [[five-number-summary|five-number summary]] lists the minimum, Q1, the median, Q3 and the maximum. For the 15 clinic waits (with the textbook quartiles from Lesson 5) it is:",
+      "The [[five-number-summary|five-number summary]] lists the minimum, Q1, the median, Q3 and the maximum. For our practice clinic’s 15 waits (with the textbook quartiles from Lesson 5) it is:",
       {table:[["Part","Clinic waits (minutes)"],["Minimum","4"],["Q1","8"],["Median","11"],["Q3","15"],["Maximum","41"]]},
       "Read it like a story: about a quarter of the patients waited 8 minutes or less, half waited 11 or less, about three quarters waited 15 or less, and the longest wait was 41. With only 15 values the fractions are rough. (Count them: 5 of the 15 waited 8 minutes or less.)",
       "The gaps between the five numbers say something about shape. From Q3 to the maximum is 26 minutes; from the minimum to Q1 is only 4. A long stretch at the top is a sign of right skew.",
@@ -715,7 +715,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Choosing a summary ===================== */
   {id:"t3u5-l9", title:"Choosing a summary that fits the data", minutes:90,
-   hook:{q:"You delete the one 41-minute wait from the 15 clinic waits. Which summary do you think will change the most?", options:["The median","The interquartile range (IQR)","The standard deviation","None of them will change much"], answer:2, reveal:"**The standard deviation.** It falls from 9.0 to 4.9 minutes, almost half. The median moves from 11 to 10.5, and the IQR hardly changes. You will check this yourself in a moment. Summaries that hardly react to a few extreme values are called robust, and this lesson shows when to use them."},
+   hook:{q:"You delete the one 41-minute wait from our practice clinic’s 15 waits. Which summary do you think will change the most?", options:["The median","The interquartile range (IQR)","The standard deviation","None of them will change much"], answer:2, reveal:"**The standard deviation.** It falls from 9.0 to 4.9 minutes, almost half. The median moves from 11 to 10.5, and the IQR hardly changes. You will check this yourself in a moment. Summaries that hardly react to a few extreme values are called robust, and this lesson shows when to use them."},
    goals:[
      "Show, with numbers, which summaries react strongly to one extreme value",
      "Choose the right pair to report: mean with SD, or median with IQR",
@@ -742,7 +742,7 @@ ICA.addUnit({
     {h:"Which pair to report", body:[
       "A center and a spread belong together. These pairs match:",
       {table:[["The data look like…","Report","Why"],["Roughly symmetric, no strong outliers","Mean and SD","Uses all the information; for roughly normal data the 68–95–99.7 rule helps readers"],["Skewed, or with outliers","Median and IQR (or the two quartiles)","Both are robust; they describe the typical case"],["Only a few values","The values themselves, or a dot plot","With five numbers, a summary hides more than it shows"]]},
-      {ex:"Clinic waits (15 patients): median 11 minutes (quartiles 8 and 15); one patient waited 41 minutes.\nExam scores (120 students, roughly symmetric): mean 64.8 (SD 11.2).", label:"Example: two honest summaries (invented data)", mono:true},
+      {ex:"Clinic waits (15 patients): median 11 minutes (quartiles 8 and 15); one patient waited 41 minutes.\nExam scores (120 students, roughly symmetric): mean 64.8 (SD 11.2).", label:"Example: two honest summaries (practice data)", mono:true},
       {tip:"When readers might not know your data are skewed, give both centers: “mean 13.1, median 11”. The gap itself tells them there is a long tail."},
       {h:"Your turn 2"},
       "The 20 call lengths are skewed right. Run this program to see both pairs. `q[0]` means the first item in the list `q`, and `q[2]` the third, because Python counts list places from 0.",
@@ -862,7 +862,7 @@ ICA.addUnit({
       "The parentheses make the spreadsheet subtract before it divides. `A2` has no `$`, so it changes to A3, A4… as you copy down; `$D$1` and `$D$2` stay the same. The function `=STANDARDIZE(A2,$D$1,$D$2)` does the same calculation.",
       {lab:"fl-abs", t:"Practice: lock a cell with $ before copying down (Formula Lab)"},
       {h:"Your turn 3"},
-      "Your Lesson 1 clinic sheet uses column D for the bins, so start a new sheet (in the Practice sheet: clear it, then tap **+ Row** four times). Type the 15 waits in A2:A16: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. In D1 type `=AVERAGE(A2:A16)` and in D2 type `=STDEV.S(A2:A16)`. In B2 type `=(A2-$D$1)/$D$2` and copy it down to B16 (in the Practice sheet: select B2, type 14 in the **rows** box, and tap **Copy down ↓**).",
+      "Your Lesson 1 clinic sheet uses column D for the bins, so start a new sheet (in the Practice sheet: clear it, then tap **+ Row** four times). Type our practice clinic’s 15 waits in A2:A16: 4, 6, 7, 8, 8, 9, 10, 11, 12, 12, 14, 15, 18, 22, 41. In D1 type `=AVERAGE(A2:A16)` and in D2 type `=STDEV.S(A2:A16)`. In B2 type `=(A2-$D$1)/$D$2` and copy it down to B16 (in the Practice sheet: select B2, type 14 in the **rows** box, and tap **Copy down ↓**).",
       {lab:"practice", t:"Your turn 3: a column of z-scores (practice sheet)"},
       {ex:"B2   (the 4):    −1.011…\nB10  (the 12):   −0.125…\nB16  (the 41):    3.085…", label:"Expected result", mono:true},
       "Now type `=AVERAGE(B2:B16)` in an empty cell. It shows 0, or a tiny number written with an e, such as 1.18424e-16 (other apps may show 1.18E-16). The e-16 means “move the decimal point 16 places to the left”, so this is 0.000000000000000118…: a number extremely close to 0. It is a rounding leftover. The z-scores of any data set average to zero. This makes a good check: if yours don’t, a reference slipped when you copied the formula down."
@@ -928,7 +928,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 9 · Comparing groups ===================== */
   {id:"t3u5-l10", title:"Comparing two groups fairly", minutes:85,
-   hook:{q:"District A fixes reported streetlights in a mean of 6.4 days, District B in 9.1 days. District A’s SD is 5.1 days and B’s is 3.8. Is it fair to say A’s repair times are “more unpredictable”?", options:["Yes: A’s SD is bigger","Not yet: one very slow repair could be making A’s SD big","No: the SDs are too close to compare","Yes: a smaller mean always comes with a bigger SD"], answer:1, reveal:"**Not yet.** In this lesson’s data, one repair in District A took 21 days. Without it, A’s SD is only 2.2 days, smaller than B’s. Comparing groups fairly means comparing the same four things you use for one distribution, with summaries that suit the data. This lesson shows how."},
+   hook:{q:"Imagine a city where District A fixes reported streetlights in a mean of 6.4 days, and District B in 9.1 days. District A’s SD is 5.1 days and B’s is 3.8. Is it fair to say A’s repair times are “more unpredictable”?", options:["Yes: A’s SD is bigger","Not yet: one very slow repair could be making A’s SD big","No: the SDs are too close to compare","Yes: a smaller mean always comes with a bigger SD"], answer:1, reveal:"**Not yet.** In this lesson’s data, one repair in District A took 21 days. Without it, A’s SD is only 2.2 days, smaller than B’s. Comparing groups fairly means comparing the same four things you use for one distribution, with summaries that suit the data. This lesson shows how."},
    goals:[
      "Compare two groups by center, spread, shape and unusual values, on one shared scale",
      "Use side-by-side boxplots and matching summaries",
@@ -939,7 +939,7 @@ ICA.addUnit({
     {h:"Same four features, one shared scale", body:[
       {lead:"Comparing groups is where describing data becomes useful: are waits longer at one clinic, or repairs slower in one district?"},
       "To compare groups, compare the same four features you use for one distribution: **center**, **spread**, **shape** and **unusual values**. Draw the groups on the **same scale**, and use the same summaries and the same quartile method for both.",
-      "A city recorded how many days it took to repair 12 reported streetlight faults in each of two districts (invented data):",
+      "A city recorded how many days it took to repair 12 reported streetlight faults in each of two districts (practice data):",
       {ex:"District A: 2 3 3 4 4 5 5 6 7 8 9 21\nDistrict B: 3 5 6 7 8 8 9 10 11 12 14 16", label:"The data (already sorted)", mono:true},
       {ex:"District A (12 values, so the halves have 6 each):\nLower half: 2 3 3 4 4 5   Upper half: 5 6 7 8 9 21\nMedian = (5 + 5) ÷ 2 = 5\nQ1 = (3 + 4) ÷ 2 = 3.5    Q3 = (7 + 8) ÷ 2 = 7.5\nIQR = 4.   Fences: 3.5 − 6 = −2.5 and 7.5 + 6 = 13.5\nThe 21-day repair is beyond the upper fence.", label:"Example: District A by the textbook method", mono:true},
       {h:"Your turn 1"},
@@ -1005,7 +1005,7 @@ ICA.addUnit({
       {t:"Every repair in B took longer than every repair in A.", b:1, why:"The groups overlap a lot: A’s 21-day repair is the slowest of all, and B’s fastest took 3 days."},
       {t:"One repair in A was unusually slow and is worth investigating.", b:0, why:"21 days is beyond A’s upper fence (13.5), so it’s a potential outlier worth checking."}
     ]},
-    {id:"t3u5-l10-x2", after:4, type:"mcq", q:"Town North had 120 bicycle thefts last year and Town South had 60. North has 200,000 people and South has 50,000. Which comparison is fairest?", options:[
+    {id:"t3u5-l10-x2", after:4, type:"mcq", q:"Suppose Town North had 120 bicycle thefts last year and Town South had 60. North has 200,000 people and South has 50,000. Which comparison is fairest?", options:[
       {t:"Compare thefts per 1,000 people: North 0.6, South 1.2", ok:true, why:"Right. The towns are very different sizes, so compare rates. 120 ÷ 200,000 × 1,000 = 0.6 and 60 ÷ 50,000 × 1,000 = 1.2. South has twice the rate, though half the thefts."},
       {t:"North has twice as many thefts, so North has the bigger problem", why:"North also has four times as many people. Counts can’t be compared fairly when the groups are different sizes."},
       {t:"They can’t be compared, because the towns are different sizes", why:"They can, using rates per person or per 1,000 people."},
@@ -1031,7 +1031,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Scatterplots and r ===================== */
   {id:"t3u5-l5", title:"Scatterplots and Pearson’s r", minutes:85,
-   hook:{q:"Six learners recorded their hours of practice per week and their test scores. The learner who practiced most scored highest, and the one who practiced least scored lowest. Can one number describe how closely scores follow practice?", options:["No: you can only describe it in words","Yes: a number from −1 to +1","Yes: the mean score","Yes: the number of learners"], answer:1, reveal:"**Yes: a number from −1 to +1.** It is called Pearson’s r, the correlation coefficient. For these six learners it is 0.95: a strong, rising, straight-line pattern. This lesson shows how to read a scatterplot and how r is built from the z-scores you met in Lesson 8."},
+   hook:{q:"Suppose six learners recorded their hours of practice per week and their test scores. The learner who practiced most scored highest, and the one who practiced least scored lowest. Can one number describe how closely scores follow practice?", options:["No: you can only describe it in words","Yes: a number from −1 to +1","Yes: the mean score","Yes: the number of learners"], answer:1, reveal:"**Yes: a number from −1 to +1.** It is called Pearson’s r, the correlation coefficient. For these six learners it is 0.95: a strong, rising, straight-line pattern. This lesson shows how to read a scatterplot and how r is built from the z-scores you met in Lesson 8."},
    goals:[
      "Describe a scatterplot by direction, form, strength and unusual points",
      "Calculate Pearson’s r from z-scores by hand",
@@ -1064,7 +1064,7 @@ ICA.addUnit({
         "Add the products and divide by n − 1 (n is the number of cases)."
       ]},
       "Why multiply? Look at the four regions in the figure. A point above average on both variables (top right) gives + × + = +. A point below average on both (bottom left) gives − × − = +. Points in the other two regions give negative products. If most points are top right and bottom left, the products add up to a large positive number, and r is close to +1.",
-      {ex:"Hours (x):  1     2     3     4     5     6     mean 3.5, SD 1.87\nScore (y): 52    58    55    66    70    72     mean 62.2, SD 8.30\nz of x:  −1.34 −0.80 −0.27  0.27  0.80  1.34\nz of y:  −1.22 −0.50 −0.86  0.46  0.94  1.18\nproduct:  1.64  0.40  0.23  0.12  0.76  1.58   sum 4.73\nr = 4.73 ÷ (6 − 1) = 0.946", label:"Example (invented data)", mono:true},
+      {ex:"Hours (x):  1     2     3     4     5     6     mean 3.5, SD 1.87\nScore (y): 52    58    55    66    70    72     mean 62.2, SD 8.30\nz of x:  −1.34 −0.80 −0.27  0.27  0.80  1.34\nz of y:  −1.22 −0.50 −0.86  0.46  0.94  1.18\nproduct:  1.64  0.40  0.23  0.12  0.76  1.58   sum 4.73\nr = 4.73 ÷ (6 − 1) = 0.946", label:"Example (practice data)", mono:true},
       {warn:"Use the sample SD for the z-scores when you divide by n − 1. If you make the z-scores with the population SD (STDEV.P) instead, the sum of products comes out bigger (5.68 here), and dividing by 5 gives 1.14: impossible, because r is never above 1."},
       {h:"Your turn 2"},
       "Four cases have these z-scores (already worked out with the sample SD). Multiply each pair, add the four products, and divide by n − 1. Give r to two decimal places. Compare with the answer on the next card.",
@@ -1221,7 +1221,7 @@ ICA.addUnit({
       {t:"Whether there is a strong curved relationship", b:1, why:"A strong curve can have r near 0. Only a plot shows it."},
       {t:"Whether one outlier is driving the result", b:1, why:"r can’t show this; Anscombe’s set IV has r = 0.82 created by a single point."}
     ]},
-    {id:"t3u5-l5-x5", after:4, type:"spot", q:"Kenji is checking a news article about a study of 300 towns. Tap each sentence that misreads the correlation.", ask:"misreads the correlation", parts:[
+    {id:"t3u5-l5-x5", after:4, type:"spot", q:"Imagine Kenji is checking a news article about a study of 300 towns. Tap each sentence that misreads the correlation.", ask:"misreads the correlation", parts:[
       {t:"“Towns with more cafés per resident had higher average incomes (r = 0.6).”", flag:false, why:"A fair description of a positive correlation, with r reported."},
       "\n",
       {t:"“So opening cafés makes towns richer.”", flag:true, why:"Correlation read as cause. Richer towns may attract more cafés (reverse direction), or a third factor such as tourism may drive both."},
@@ -1305,7 +1305,7 @@ ICA.addUnit({
      {t:"r can’t be used with heights measured in centimeters", why:"Units don’t affect r at all. The issue is the narrow range of heights."},
      {t:"The relationship is probably negative instead", why:"r near 0 doesn’t point to a negative link. It means no straight-line pattern within these data."},
      {t:"A narrow range of heights usually shrinks r", ok:true, why:"r depends on the range you look at. Measuring only very tall players hides a pattern that may exist across all players."}]},
-   {id:"t3u5-cp11", lesson:"t3u5-l11", level:3, q:"Across 60 days, umbrella sales and the number of traffic accidents in a city have r = 0.7. A blogger says umbrellas make people drive badly. What is the strongest objection?", options:[
+   {id:"t3u5-cp11", lesson:"t3u5-l11", level:3, q:"Suppose that across 60 days, umbrella sales and the number of traffic accidents in a city have r = 0.7. A blogger says umbrellas make people drive badly. What is the strongest objection?", options:[
      {t:"An r of 0.7 is too weak to mean anything", why:"0.7 is a fairly strong straight-line pattern. The problem is what drives it, not its size."},
      {t:"Rainy days bring both: check whether the link remains on days with the same weather", ok:true, why:"Rain is a likely third variable that raises both umbrella sales and accidents. Compare days with similar weather before any claim about cause."},
      {t:"With only 60 days, r can’t be trusted at all", why:"60 days can show a clear pattern. Even a reliable r can’t show cause on its own."},
@@ -1355,7 +1355,7 @@ ICA.addUnit({
         "Center: the [[mean-stat|mean]] or the [[median-stat|median]] (see {{averages-misleading}}).",
         "Spread: the [[range-stat|range]] (largest minus smallest), the [[standard-deviation|standard deviation]] (typical distance from the mean) or the [[interquartile-range|interquartile range]] (width of the middle half)."
       ]},
-      "Example: 15 clinic waits (4 to 41 minutes) have mean 13.1 and median 11, range 37, SD 9.0 and IQR 7. Remove the one 41-minute wait and the range and SD roughly halve, while the median and IQR barely move.",
+      "Example (practice data): 15 clinic waits (4 to 41 minutes) have mean 13.1 and median 11, range 37, SD 9.0 and IQR 7. Remove the one 41-minute wait and the range and SD roughly halve, while the median and IQR barely move.",
       {key:"Mean with SD for roughly symmetric data; median with IQR for skewed data or data with outliers."},
       "Why it matters: two classes can have the same average score while one has everyone close together and the other has a huge gap between strong and struggling students. Center alone can’t tell them apart."
      ],
@@ -1414,7 +1414,7 @@ ICA.addUnit({
      starter:[
       "A [[boxplot]] draws the [[five-number-summary|five-number summary]]: minimum, Q1, median, Q3 and maximum. The **box** runs from Q1 to Q3, with a line at the median; **whiskers** reach out toward the smallest and largest values.",
       "Most software also marks unusual values separately. Values more than 1.5 × IQR beyond the box are drawn as individual points: potential [[outlier|outliers]].",
-      "Example: clinic waits with Q1 = 8, median 11 and Q3 = 15. The IQR is 7, so the fences are 8 − 10.5 = −2.5 and 15 + 10.5 = 25.5. The whiskers reach 4 and 22, and the 41-minute wait is drawn as a separate point.",
+      "Example (practice data): clinic waits with Q1 = 8, median 11 and Q3 = 15. The IQR is 7, so the fences are 8 − 10.5 = −2.5 and 15 + 10.5 = 25.5. The whiskers reach 4 and 22, and the 41-minute wait is drawn as a separate point.",
       {key:"Boxplots are excellent for comparing groups side by side on one scale."},
       "Read a boxplot from the middle out: the median line, then the box (the middle half), then the whiskers, then any points."
      ],
@@ -1472,7 +1472,7 @@ ICA.addUnit({
     levels:{
      starter:[
       "To compare groups (two clinics, two classes, two districts), compare the same four features you use for one distribution: **center**, **spread**, **shape** and **unusual values**, on one shared scale.",
-      "Side-by-side [[boxplot|boxplots]] make this quick. Example: streetlight repairs took a median of 5 days in District A and 8.5 days in District B, with similar IQRs (4 and 5 days), and one very slow 21-day repair in A.",
+      "Side-by-side [[boxplot|boxplots]] make this quick. Example (practice data): streetlight repairs took a median of 5 days in District A and 8.5 days in District B, with similar IQRs (4 and 5 days), and one very slow 21-day repair in A.",
       "A difference matters more when it is large compared with the spread inside each group.",
       {key:"A difference between groups is a description, not an explanation. Ask what else differs between them."},
       "Always give the number of cases in each group. A difference between two groups of 6 is much less trustworthy than the same difference between two groups of 600."
@@ -1506,7 +1506,7 @@ ICA.addUnit({
       "Always look at the **scatterplot** too. A strong curve can have r near 0, and one unusual point can create or destroy a correlation.",
       "Anscombe’s quartet (1973) is four small data sets with the same means, SDs and r (0.82) but completely different scatterplots.",
       {key:"A [[correlation]] is not [[causation]]. See {{correlation-causation}}."},
-      "Example: six learners’ weekly practice hours and test scores give r = 0.95, a strong positive straight-line pattern. Adding one learner who practiced a lot but scored very low drops r to −0.12."
+      "Example (practice data): six learners’ weekly hours of practice and test scores give r = 0.95, a strong positive straight-line pattern. Adding one learner who practiced a lot but scored very low drops r to −0.12."
      ],
      builder:[
       "**Definition.** Convert x and y to z-scores (using the sample SD), multiply each pair, add the products and divide by n − 1. Points above or below average on **both** variables push r up; points above on one and below on the other push it down.",
@@ -1856,7 +1856,7 @@ ICA.addUnit({
      {t:"North is four times as variable, because its SD is four times larger.", why:"The SD is dominated by a few long waits. The IQRs (6 and 7) show the middle halves are similarly spread."},
      {t:"The clinics can’t be compared because they have different shapes.", why:"Different shapes are exactly why you compare medians and IQRs and describe the tail."}
    ]},
-   {id:"t3u5-q34", lesson:"t3u5-l10", level:3, q:"A report finds that students at schools with breakfast clubs score higher, on average, than students at schools without. What’s the most careful conclusion from this comparison alone?", options:[
+   {id:"t3u5-q34", lesson:"t3u5-l10", level:3, q:"Suppose a report finds that students at schools with breakfast clubs score higher, on average, than students at schools without. What’s the most careful conclusion from this comparison alone?", options:[
      {t:"Other differences between the schools could explain it.", ok:true, why:"Examples are funding or the students’ backgrounds. A group comparison describes a difference; confounders could drive both breakfast clubs and scores. Showing cause needs a design that rules them out."},
      {t:"Breakfast clubs raise test scores.", why:"That’s a causal claim the comparison can’t support on its own."},
      {t:"Breakfast clubs make no difference.", why:"The data don’t show that either; they show a difference whose cause is unknown."},
@@ -1942,7 +1942,7 @@ ICA.addUnit({
      {t:"Small data sets can’t have high correlations.", why:"The sets have only 11 points each and r ≈ 0.82."},
      {t:"Correlation proves causation when r is above 0.8.", why:"No value of r proves causation."}
    ]},
-   {id:"t3u5-q42", lesson:"t3u5-l11", level:3, q:"Across 50 countries, a blog reports r = 0.7 between the number of public libraries per person and life expectancy. What’s the best response?", options:[
+   {id:"t3u5-q42", lesson:"t3u5-l11", level:3, q:"Suppose a blog reports, across 50 countries, r = 0.7 between the number of public libraries per person and life expectancy. What’s the best response?", options:[
      {t:"It’s a correlation; national wealth could drive both.", ok:true, why:"It doesn’t show that libraries lengthen anyone’s life. A third variable (national wealth) is a plausible cause of both, and correlations between group averages don’t describe individuals."},
      {t:"Using a library more will make you live longer.", why:"That turns a group-level correlation into an individual causal claim, which the data can’t support."},
      {t:"r = 0.7 means 70% of life expectancy is explained by libraries.", why:"r isn’t a percentage, and correlation isn’t explanation."},
@@ -1954,7 +1954,7 @@ ICA.addUnit({
      {t:"Report only r = 0.95 and delete the point without comment.", why:"Silent deletion hides a decision; the point might be real and important."},
      {t:"Average the two values of r.", why:"An average of 0.95 and −0.12 means nothing; it doesn’t describe either version of the data."}
    ]},
-   {id:"t3u5-q44", lesson:"t3u5-l11", level:3, q:"In a study of 200 adults, people who walk more have lower blood pressure (r = −0.4). Tomás says this proves walking lowers blood pressure. What is the strongest objection?", options:[
+   {id:"t3u5-q44", lesson:"t3u5-l11", level:3, q:"Suppose that in a study of 200 adults, people who walk more have lower blood pressure (r = −0.4). Tomás says this proves walking lowers blood pressure. What is the strongest objection?", options:[
      {t:"Other factors, such as age, could affect both.", ok:true, why:"Overall health matters too, and people with health problems may walk less, so the direction and cause are unclear. A correlation can come from a third variable or reverse causation. Showing that walking lowers blood pressure needs an experiment or careful control of these factors."},
      {t:"A negative r means there is no relationship.", why:"Negative r means one variable tends to fall as the other rises: here a moderate relationship."},
      {t:"r = −0.4 is too small to mean anything.", why:"A moderate correlation in 200 people is worth attention; the problem is the causal claim, not the size."},

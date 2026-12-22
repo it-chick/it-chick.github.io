@@ -420,10 +420,10 @@ ICA.addUnit({
     ]},
     {h:"Rewrite a dense report", body:[
       {h:"Your turn 2"},
-      "Now work on a whole text. The Writing Lab opens with a short report from a library. Its sentences are long and full of hidden verbs.",
+      "Now work on a whole text. The Writing Lab opens with a short practice report from a library. Its sentences are long and full of hidden verbs.",
       {lab:"write", tool:"check", task:"w1u2-l3-s1", start:"report-dense", words:[80,150], textLabel:"Your brief", t:"Your turn 2: rewrite a dense report",
        prompt:"Rewrite the library’s pilot report so each action is a verb with a clear character. Keep every finding and the recommendation. Use the Check tool to find nouns made from verbs (the lab calls them Heavy nouns), and free the ones that hide who does what.",
-       text:"**Rewrite a dense report.**\n\nA library tried staying open later in the evenings. The report is correct, but it is slow to read: almost every action is a noun.\n\n**Your task:** rewrite the report in **80 to 150 words**.\n\n**Keep:**\n- what the pilot was, where and when\n- who used the study rooms more, and how full they were\n- what users liked, and what some users didn’t like\n- what the project team recommends\n\n**Steps:**\n1. Open the **Check** tool and look at the nouns made from verbs (the lab calls them **Heavy nouns**).\n2. For each sentence, ask: who are the characters, and what do they do?\n3. Rewrite with characters as subjects and actions as verbs.\n4. Split any sentence that is still very long.\n\nYou can keep a few nouns if they name a thing, such as *the pilot* or *the board*.",
+       text:"**Rewrite a dense report.**\n\nIn this practice report, a library tried staying open later in the evenings. The report is correct, but it is slow to read: almost every action is a noun.\n\n**Your task:** rewrite the report in **80 to 150 words**.\n\n**Keep:**\n- what the pilot was, where and when\n- who used the study rooms more, and how full they were\n- what users liked, and what some users didn’t like\n- what the project team recommends\n\n**Steps:**\n1. Open the **Check** tool and look at the nouns made from verbs (the lab calls them **Heavy nouns**).\n2. For each sentence, ask: who are the characters, and what do they do?\n3. Rewrite with characters as subjects and actions as verbs.\n4. Split any sentence that is still very long.\n\nYou can keep a few nouns if they name a thing, such as *the pilot* or *the board*.",
        rubric:["Every finding and the recommendation are still there","Each sentence says who does what","I changed at least five hidden verbs into real verbs","I kept nouns only where they name a thing or link back","My version is shorter than the original report"]},
       "A model is at the start of the next part."
     ]},
@@ -445,10 +445,10 @@ ICA.addUnit({
         "Write a version with a strong verb next to it.",
         "Choose **one** that you would keep as a noun, and write why."
       ]},
-      "What many people find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What many people find in Your turn 3.**",
+      "**What you might find in Your turn 3.**",
       {list:[
         "Banks, phone companies and offices often write *make a payment* (pay), *provide confirmation* (confirm), *upon receipt of* (when we receive) and *in the event of* (if).",
         "Tickets and signs often have *no admittance* (you can’t enter) or *the use of phones is prohibited* (don’t use your phone).",
@@ -631,7 +631,7 @@ ICA.addUnit({
         "**Your key tip:** find its bar. Is it short, and is it near the start or the end of a paragraph?"
       ]},
       {ex:"To buy a ticket at Central Station, use the green machines on the left of the main hall. They take cards and cash, and you can switch the screen to six languages. Choose your stop, then the number of people. Keep your ticket. You need it to open the gate at the end of your trip, not only at the start. Platforms 1 to 4 are upstairs; platforms 5 to 9 are down the ramp past the café.", label:"Part of a model answer"},
-      "This model’s sentences have 18, 14, 8, 3, 18 and 17 words. The shortest sentence, *Keep your ticket*, is the tip most visitors forget."
+      "This model’s sentences have 18, 14, 8, 3, 18 and 17 words. The shortest sentence, *Keep your ticket*, is a tip that visitors can easily miss."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["One long sentence that does three jobs","One main idea per sentence"],["Conditions and exceptions before the main idea","Main idea first, then the conditions"],["Only short sentences","Join some with because, but, so, when"],["Every sentence the same length","Mix short, medium and a few longer ones"],["Chasing a better readability score","Use the score as a flag; judge clarity yourself"]]}
@@ -830,7 +830,7 @@ ICA.addUnit({
         "**Stiff words are gone:** *prior to* became *before*, *the aforementioned date* became *in time*, and *Should you have any questions, do not hesitate to contact* became *Questions? Please contact*.",
         "**96 words instead of 119**, and the longest sentence has 22 words instead of 34."
       ]},
-      "**What many people notice:** the first rewrite kept the original order and many of its official words. The second puts the deadline and the fee first and speaks to the member as *you*. Many people also kept fewer passives the second time, and could explain each one they kept."
+      "**What you may notice:** your first rewrite may keep the original order and many of its official words. Your second may put the deadline and the fee first and speak to the member as *you*. You may also have fewer passives the second time, and a reason for each one you kept."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Ending on a weak phrase: “…, as far as I know.”","Move it to the front, and end on the news"],["Mixing -ing forms, nouns and to + verb in a list","Give every item the same shape"],["Reading a written text aloud to listeners as it is","Rewrite for the ear: short, signposted, key fact repeated"],["Only reading silently when you check","Read aloud, or let the lab read it to you"],["Treating “no preposition at the end” as a rule","Choose the natural order"]]}

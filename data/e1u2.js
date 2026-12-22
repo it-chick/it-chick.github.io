@@ -421,7 +421,7 @@ ICA.addUnit({
         ["What the results mean","Present simple","These findings suggest that…"]
       ]},
       {h:"Reporting what sources say"},
-      "Here fields really differ. In the humanities (and MLA style), writers usually use the **present**: “Okafor argues that…”. In the social and natural sciences (and APA style), writers usually use the **past** or **present perfect**: “Okafor (2021) found that…”, “Researchers have studied…”. (Okafor is an invented name for these examples.) Unit 3 covers [[reporting-verb|reporting verbs]] and their tenses in more detail in {{using-sources-in-language}}.",
+      "Here fields really differ. In the humanities (and MLA style), writers usually use the **present**: “Okafor argues that…”. In the social and natural sciences (and APA style), writers usually use the **past** or **present perfect**: “Okafor (2021) found that…”, “Researchers have studied…”. (Okafor is a practice author.) Unit 3 covers [[reporting-verb|reporting verbs]] and their tenses in more detail in {{using-sources-in-language}}.",
       {h:"Past simple or present perfect?"},
       "Use the **past simple** with a finished time: “In 2019, the government introduced a new tax.” Use the **present perfect** for a period that continues to now, or with no time given: “Since 2015, the government **has introduced** three reforms.” “Since 2015, the government introduced…” is a common error.",
       {warn:"Use the present simple for “general facts” carefully. If a claim is new or disputed, report it as a finding of a particular study (“Kim and Osei (2022) found that…”) rather than as a fact everyone accepts. Whatever tenses you choose, keep them consistent within a section."}
@@ -487,7 +487,7 @@ ICA.addUnit({
       {t:"The error was happened during data entry.", why:"“Happen” is like “occur”: it has no object and no passive. Write “The error happened…”."},
       {t:"The error is occurred during data entry.", why:"Again, “occur” has no passive form. Use the past simple active: “occurred”."}
     ]},
-    {id:"e1u2-l3-x8", type:"mcq", q:"A news report says: “Hundreds of residents were evicted last month.” What important question does the passive leave unanswered?", options:[
+    {id:"e1u2-l3-x8", type:"mcq", q:"Imagine a news report says: “Hundreds of residents were evicted last month.” What important question does the passive leave unanswered?", options:[
       {t:"Who evicted them?", ok:true, why:"The passive lets the writer leave out the actor. Here the actor (a landlord, a company, the city?) is the key fact for judging responsibility."},
       {t:"When did it happen?", why:"The sentence says “last month”."},
       {t:"How many people were affected?", why:"The sentence says “hundreds of residents”, so an approximate number is given."},
@@ -722,7 +722,7 @@ ICA.addUnit({
         ["Limiting phrases","in this sample, to some extent, under these conditions","They say where the claim applies."]
       ]},
       {warn:"**“Likely” has two patterns.** “Rents are likely to rise” and “It is likely that rents will rise” are correct everywhere. “Likely” is also used as an adverb (“Rents will likely rise”), especially in North American English; some UK editors prefer “will probably rise” or “will most likely rise”. All of these are correct; the main error to avoid is “Rents are likely rise” (missing “to”)."},
-      "A hedge can also come from **distancing**: “It has been suggested that…”, “According to Mensah (2020)…” (an invented example). These show that a claim comes from others and is not yet settled."
+      "A hedge can also come from **distancing**: “It has been suggested that…”, “According to Mensah (2020)…”. These show that a claim comes from others and is not yet settled."
     ]},
     {h:"A scale of certainty", body:[
       "Hedges and boosters fall on a scale. This is a rough guide: the exact strength of each word depends on the sentence and the field.",
@@ -1340,7 +1340,7 @@ ICA.addUnit({
      {t:"In 2018, the city has built four new clinics.", why:"“In 2018” is a finished time, so use the past simple: “built”."},
      {t:"Since 2018, the city is building four new clinics.", why:"The present progressive doesn’t fit “since 2018”; use “has built” or “has been building”."}
    ]},
-   {id:"e1u2-q25", lesson:"e1u2-l3", level:3, q:"A company report says: “Unfortunately, 300 jobs were lost this year.” Why might a critical reader object to the passive here?", options:[
+   {id:"e1u2-q25", lesson:"e1u2-l3", level:3, q:"Imagine a company report says: “Unfortunately, 300 jobs were lost this year.” Why might a critical reader object to the passive here?", options:[
      {t:"It hides who made the decision: the company cut the jobs.", ok:true, why:"The agentless passive makes the loss sound like something that just happened. Naming the actor shows responsibility: “The company cut 300 jobs.”"},
      {t:"The passive is always grammatically wrong in a company report.", why:"The passive is correct English and often useful."},
      {t:"“Lost” cannot be used in the passive.", why:"“Lose” takes an object, so it has a normal passive."},

@@ -42,7 +42,7 @@ ICA.addUnit({
       {key:"A web page isn’t sent as a page. It’s sent as files, and the browser builds the page from them."}
     ]},
     {h:"Your first look at HTML", body:[
-      "The first file the server sends is written in [[html|HTML]]. HTML is a way of marking text so a browser knows what each part **is**. Here is a complete, tiny piece of HTML. It has two lines:",
+      "The first file the server sends is written in [[html|HTML]]. HTML is a way of marking text so a browser knows what each part **is**. Here is a complete, tiny piece of HTML for our practice site, a community garden. It has two lines:",
       {code:'<h1>Green Corner Garden</h1>\n<p>We grow vegetables together every weekend.</p>', lang:"html", label:"Two lines of HTML", weblab:"wl-first-page"},
       "The words in angle brackets `< >` are **[[tag|tags]]**. They are instructions for the browser, and visitors never see them. Read line 1 from left to right:",
       {ol:[
@@ -375,7 +375,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 458"><text class="s" x="10" y="18">1. HTML only</text><rect class="d-panel" x="10" y="26" width="320" height="104" rx="6" stroke-width="1.5"/><text x="22" y="56" font-weight="700">Café Luna</text><text x="22" y="82">Fresh bread every morning.</text><rect class="d-soft" x="22" y="96" width="172" height="24" rx="3" stroke-width="1.5"/><text x="108" y="113" text-anchor="middle">Say good morning</text><text class="s" x="10" y="158">2. HTML + CSS</text><rect class="d-panel" x="10" y="166" width="320" height="112" rx="6" stroke-width="1.5"/><rect class="d-rose" x="10" y="166" width="320" height="36" rx="6" stroke-width="1.5"/><text x="26" y="190" font-weight="700">Café Luna</text><text x="26" y="226">Fresh bread every morning.</text><rect class="d-lup" x="26" y="238" width="180" height="30" rx="12" stroke-width="2"/><text x="116" y="258" text-anchor="middle">Say good morning</text><text class="s" x="10" y="306">3. HTML + CSS + JavaScript, after a tap</text><rect class="d-panel" x="10" y="314" width="320" height="136" rx="6" stroke-width="1.5"/><rect class="d-rose" x="10" y="314" width="320" height="36" rx="6" stroke-width="1.5"/><text x="26" y="338" font-weight="700">Café Luna</text><text x="26" y="374">Fresh bread every morning.</text><rect class="d-lup" x="26" y="386" width="180" height="30" rx="12" stroke-width="2"/><text x="116" y="406" text-anchor="middle">Say good morning</text><rect class="d-gold" x="20" y="422" width="140" height="20" rx="4" stroke-width="1"/><text x="26" y="437">Good morning!</text></svg>', alt:"The same café page three times. 1, HTML only: a bold heading Café Luna, the line Fresh bread every morning, and a plain gray button saying Say good morning. 2, HTML plus CSS: the heading is in a colored band. The button is rounded and colored. 3, HTML plus CSS plus JavaScript after a tap: the same styled page. A new line under the button reads Good morning!, highlighted.", cap:"Each language adds something; none of them replaces the others."}
     ]},
     {h:"HTML: say what each part is", body:[
-      "Here is the content of a tiny café page. You already know `<h1>` and `<p>` from Lesson 1.",
+      "Imagine a tiny café. Here is the content of its page. You already know `<h1>` and `<p>` from Lesson 1.",
       {code:'<h1>Café Luna</h1>\n<p>Fresh bread every morning.</p>\n<p id="msg">Hello!</p>\n<button id="btn">Say good morning</button>', lang:"html", label:"The café page (HTML)", weblab:"wl-scratch"},
       {list:[
         "`<button>…</button>` makes a button. The words between the tags are its label.",
@@ -524,7 +524,7 @@ ICA.addUnit({
    learn:[
     {h:"Three files, one page", body:[
       {lead:"On a real site, the three languages usually go in three separate files. Two lines in the HTML join them."},
-      "In Lesson 3 you put CSS inside a `<style>` element and JavaScript inside a `<script>` element, all in one HTML file. That works, and it’s how the Web Lab joins its boxes. On a real site, the CSS and JavaScript usually go in files of their own, next to the HTML:",
+      "In Lesson 3 you put CSS inside a `<style>` element and JavaScript inside a `<script>` element, all in one HTML file. That works, and it’s how the Web Lab joins its boxes. On a real site, the CSS and JavaScript usually go in files of their own, next to the HTML. Here is our practice café page again:",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <title>Café Luna</title>\n  <link rel="stylesheet" href="style.css">\n  <script src="script.js" defer><\/script>\n</head>\n<body>\n  <h1>Café Luna</h1>\n  <p>Fresh bread every morning.</p>\n  <p id="msg">Hello!</p>\n  <button id="btn">Say good morning</button>\n</body>\n</html>', lang:"html", label:"index.html"},
       "The café content from Lesson 3 is now in the `<body>`, the part visitors see. The `<head>` above it holds information **about** the page: the page’s title on the browser tab, the text encoding, and the two lines that join the files. Unit 2 explains every line of the head. For now, look at lines 6 and 7:",
       {list:[
@@ -1062,7 +1062,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Build it for real: three files", body:[
-      "Time to make the café page from Lesson 4 as three real files, and see them work together. Here are the three files. Each code box has a **Copy** button.",
+      "Time to make our practice café page from Lesson 4 as three real files, and see them work together. Here are the three files. Each code box has a **Copy** button.",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n  <meta charset="utf-8">\n  <title>Café Luna</title>\n  <link rel="stylesheet" href="style.css">\n  <script src="script.js" defer><\/script>\n</head>\n<body>\n  <h1>Café Luna</h1>\n  <p>Fresh bread every morning.</p>\n  <p id="msg">Hello!</p>\n  <button id="btn">Say good morning</button>\n</body>\n</html>', lang:"html", label:"index.html"},
       {code:'h1 { color: #8a3b12; }\nbutton { background: gold; }', lang:"css", label:"style.css"},
       {code:'const btn = document.querySelector("#btn");\nconst msg = document.querySelector("#msg");\n\nbtn.addEventListener("click", () => {\n  msg.textContent = "Good morning!";\n});', lang:"js", label:"script.js"},

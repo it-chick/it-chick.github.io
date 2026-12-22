@@ -352,7 +352,7 @@ ICA.addUnit({
       },
       {h:"Why 46, and what the order is for",
         body:[
-          "**Answer to Your turn 2.** *a, ka, sa, ta, na, ha, ma, ya, ra, wa*. Many learners say it as a chant until it sticks.",
+          "**Answer to Your turn 2.** *a, ka, sa, ta, na, ha, ma, ya, ra, wa*. Try saying it as a chant until it sticks.",
           "The order matters. Japanese dictionaries, phone contacts and class lists are sorted in [五十音]{ごじゅうおん} order, the way English uses ABC. To find a word in a dictionary, you need this row order, then the vowel order inside each row.",
           "Why “fifty” when only 46 are used? The grid has 50 places (10 rows × 5 columns), but a few places are empty or out of use. The や row has only や, ゆ, よ, and the わ row today has only わ and を. Two old kana, ゐ and ゑ, were dropped from everyday spelling after the Second World War. ん stands outside the grid. That leaves **46 basic hiragana**, and katakana has the same 46 sounds."
         ]

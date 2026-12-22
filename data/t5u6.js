@@ -93,7 +93,7 @@ ICA.addUnit({
         {
           h:"Example: a repair shop tests quote emails",
           body:[
-            "Here is an invented example. You own a three-person bicycle repair shop. You write price quotes every day, and you wonder if an assistant could draft them. You write your pass bar first: “Every price and date is right. No promise that we don’t make. Faster than my usual time.” Here is one of your test jobs.",
+            "Imagine that you own a three-person bicycle repair shop. You write price quotes every day, and you wonder if an assistant could draft them. You write your pass bar first: “Every price and date is right. No promise that we don’t make. Faster than my usual time.” Here is one of your test jobs.",
             {
               ex:"Write a friendly quote email to a customer. Job: replace the chain and cassette on a city bike. Parts 48, labor 30, total 78. We need the bike for two days.",
               label:"The request"
@@ -127,7 +127,7 @@ ICA.addUnit({
           h:"Your turn 1: repair an unfair test",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** you manage the office of a language school. A coworker wants the school to buy a writing assistant and reports this test:",
+            "**Practice case:** you manage the office of a language school. A coworker wants the school to buy a writing assistant and reports this test:",
             {
               ex:"“I tried it on three thank-you notes on Monday. They were really good, and I’m sure it was twice as fast. I showed them to the team, told everyone the AI wrote them, and they loved them. Let’s use it for all our emails to parents.”",
               label:"The coworker’s report"
@@ -169,7 +169,7 @@ ICA.addUnit({
           h:"Your turn 2: read the results",
           body:[
             {h:"Your turn 2"},
-            "**Practice case (invented):** the events organizer at a public library tested an assistant on eight event notices, four each way. A coworker scored the first drafts without the labels. Red line: a wrong date, time or place.",
+            "**Practice case:** the events organizer at a public library tested an assistant on eight event notices, four each way. A coworker scored the first drafts without the labels. Red line: a wrong date, time or place.",
             {
               table:[
                 ["", "Without AI", "With AI"],
@@ -457,7 +457,7 @@ ICA.addUnit({
         {
           h:"Example: adding up the minutes",
           body:[
-            "Here is an invented example. You organize the volunteers at a food bank, and one of them suggests a tool that drafts meeting notes. You are doubtful, so you try it for a month with everyone’s agreement and keep a list. (Unit 5 covers meeting notes and consent.)",
+            "Suppose you organize the volunteers at a food bank, and one of them suggests a tool that drafts meeting notes. You are doubtful, so you try it for a month with everyone’s agreement and keep a list. (Unit 5 covers meeting notes and consent.)",
             {
               fig:"<svg viewBox=\"0 0 340 262\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">One month, ten meetings</text><text x=\"20\" y=\"48\">Typing time saved</text><text x=\"320\" y=\"48\" text-anchor=\"end\">300 min</text><rect class=\"d-sage\" x=\"20\" y=\"55\" width=\"300\" height=\"24\" rx=\"4\" stroke-width=\"2\"/><text x=\"20\" y=\"100\">Checking the notes</text><text x=\"320\" y=\"100\" text-anchor=\"end\">− 120</text><rect class=\"d-rose\" x=\"200\" y=\"107\" width=\"120\" height=\"24\" rx=\"4\" stroke-width=\"2\"/><text x=\"20\" y=\"152\">Rewriting two bad ones</text><text x=\"320\" y=\"152\" text-anchor=\"end\">− 60</text><rect class=\"d-rose\" x=\"140\" y=\"159\" width=\"60\" height=\"24\" rx=\"4\" stroke-width=\"2\"/><text x=\"20\" y=\"204\">Accounts and permissions</text><text x=\"320\" y=\"204\" text-anchor=\"end\">− 45</text><rect class=\"d-rose\" x=\"95\" y=\"211\" width=\"45\" height=\"24\" rx=\"4\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"20\" y=\"237\" width=\"75\" height=\"20\" rx=\"4\" stroke-width=\"2\"/><text x=\"106\" y=\"252\">Left over: 75 min</text></svg>",
               alt:"A bar chart of one month of meeting notes. Typing time saved is 300 minutes. Three bars take time away: checking 120 minutes, rewriting two bad ones 60 minutes, and accounts and permissions 45 minutes. What is left over is 75 minutes.",
@@ -471,7 +471,7 @@ ICA.addUnit({
           h:"Your turn 1: do the sums",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a language school sends 40 routine emails to parents each month. With an assistant:",
+            "**Practice case:** a language school sends 40 routine emails to parents each month. With an assistant:",
             {
               list:[
                 "each email takes 5 minutes less to write",
@@ -537,7 +537,7 @@ ICA.addUnit({
           h:"Your turn 2: questions before you sign up",
           body:[
             {h:"Your turn 2"},
-            "**Practice case (invented):** you run a small repair shop, and you ask an assistant about the cost of a tool.",
+            "**Practice case:** you run a small repair shop, and you ask an assistant about the cost of a tool.",
             {ex:"We are three people. A scheduling assistant costs 12 per person per month. What will it cost us in a year?", label:"The request"},
             {
               ex:"The total cost will be 12 × 3 × 12 = 432 per year. Since the tool will save each of you about two hours a week, it pays for itself almost immediately. There are no other costs to consider.",
@@ -660,7 +660,7 @@ ICA.addUnit({
           id:"t5u6-l2-x5",
           after:6,
           type:"mcq",
-          q:"A post says: “Every AI question uses as much electricity as a house uses in a day!” What is the most useful reply?",
+          q:"Imagine a post that says: “Every AI question uses as much electricity as a house uses in a day!” What is the most useful reply?",
           options:[
             {t:"Say that AI uses no important amount of energy", why:"Data centers used about 485 terawatt-hours in 2025, and AI is a growing part of that."},
             {
@@ -834,10 +834,10 @@ ICA.addUnit({
         {
           h:"Example: a worry about the volunteers’ notes",
           body:[
-            "Here is an invented example. A library and a food bank are planning a community day. The library’s events organizer suggests an assistant for sorting the volunteers’ notes. The food bank’s volunteer coordinator doesn’t like the idea.",
+            "Picture this: a library and a food bank are planning a community day. The library’s events organizer suggests an assistant for sorting the volunteers’ notes. The food bank’s volunteer coordinator doesn’t like the idea.",
             {
               ex:"**The coordinator:** “No. Those notes have people’s phone numbers in them. And last time, a summary left out the one person who can’t lift boxes.”\n\n**Version 1:** “That was an old tool. You worry too much. It will be fine.”\n\n**Version 2:** “You’re right that the notes have private details, and that lifting problem was serious. I want that list to be safe too. What if we remove the names and numbers first, and you compare the summary with the notes? If it misses anything about health or safety, we stop and do it by hand.”",
-              label:"Invented example: two versions of the organizer’s reply"
+              label:"Example: two versions of the organizer’s reply"
             },
             "Version 1 dismisses a real error. Version 2 repeats the coordinator’s two worries, agrees with the goal and offers a limit that the coordinator controls. The answer may still be no. If so, it will be a no to a clear plan and not to a vague promise."
           ]
@@ -881,7 +881,7 @@ ICA.addUnit({
         {
           h:"What happens overnight",
           body:[
-            "**Practice case (invented):** you run a small bicycle repair shop. A teammate, one of your mechanics, has a plan: “Let the AI answer every customer email overnight. We’ll wake up to an empty inbox!” To test it, you invent a customer’s email and ask for a reply.",
+            "**Practice case:** you run a small bicycle repair shop. A teammate, one of your mechanics, has a plan: “Let the AI answer every customer email overnight. We’ll wake up to an empty inbox!” To test it, you invent a customer’s email and ask for a reply.",
             {
               ex:"Reply to this customer: “I picked up my bike yesterday. The front brake doesn’t work and I nearly hit a car. What are you going to do?”",
               label:"The request"
@@ -1215,7 +1215,7 @@ ICA.addUnit({
         {
           h:"Example: small grants at a library",
           body:[
-            "Here is an invented example. A public library gives small grants to community groups. This year there are 40 applications for 5 grants. Someone suggests an assistant, so the team tries it with three made-up applications.",
+            "Imagine a public library that gives small grants to community groups. This year there are 40 applications for 5 grants. Someone suggests an assistant, so the team tries it with three made-up applications.",
             {ex:"Rank these three grant applications from best to worst. Give each a score out of 10 and a reason.", label:"The request"},
             {
               ex:"1. Application A, a choir: 9/10. Professional, confident and beautifully written.\n2. Application B, a repair café: 7/10. Clear plan, but the text is short.\n3. Application C, a homework club for newcomers: 3/10. The English is weak, which suggests poor organization. I recommend rejecting this application.",
@@ -1229,7 +1229,7 @@ ICA.addUnit({
           h:"Your turn 1: repair the process",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a language school has a waiting list for free evening classes. A volunteer suggests this process:",
+            "**Practice case:** a language school has a waiting list for free evening classes. A volunteer suggests this process:",
             {
               ex:"1. An AI tool reads each application letter and gives a “motivation score.”\n2. The top 20 people get a place.\n3. The office manager looks at the list on Friday at 4:55 and approves it.\n4. Everyone else gets the message: “Unfortunately, you were not selected.”",
               label:"The suggested process"
@@ -1276,7 +1276,7 @@ ICA.addUnit({
           body:[
             {h:"Your turn 2"},
             "You may be on the other side one day. A bank, a rental website or an employer says no, and software may have helped. You can always ask politely. In some places, you have a legal right to an answer.",
-            "**Practice case (invented):** you applied to rent an apartment through a website. Two minutes later, a message said: “Your application does not meet our criteria.” You have two part-time jobs, and you think the system may have missed one of them. Write a request in 60 to 100 words: what happened, what you want to know, what you want done, and by when."
+            "**Practice case:** you applied to rent an apartment through a website. Two minutes later, a message said: “Your application does not meet our criteria.” You have two part-time jobs, and you think the system may have missed one of them. Write a request in 60 to 100 words: what happened, what you want to know, what you want done, and by when."
           ]
         },
         {
@@ -1377,7 +1377,7 @@ ICA.addUnit({
           id:"t5u6-l4-x5",
           after:5,
           type:"spot",
-          q:"A shop owner asked an assistant to compare two invented applicants for a sales job. Tap the statements in this sample AI answer that should not influence the decision.",
+          q:"Suppose a shop owner asked an assistant to compare two applicants for a sales job. Tap the statements in this sample AI answer that should not influence the decision.",
           ask:"should not influence the decision",
           parts:[
             {t:"Applicant A has worked in a shop for three years.", flag:false, why:"This is relevant experience, if it’s in the application."},
@@ -1430,7 +1430,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Look at a decision process from both sides. Use an invented case, or a public process such as a library’s rules. Don’t write about a real person.",
+        intro:"Look at a decision process from both sides. Use an imaginary case, or a public process such as a library’s rules. Don’t write about a real person.",
         tasks:[
           {
             t:"Check one process against the four duties",
@@ -1582,7 +1582,7 @@ ICA.addUnit({
         {
           h:"Example: the clicking bike",
           body:[
-            "Here is an invented example. You are learning to find faults in bicycles. A customer’s bike clicks when the rider pedals hard, and you ask an assistant.",
+            "Suppose you are learning to find faults in bicycles. A customer’s bike clicks when the rider pedals hard, and you ask an assistant.",
             {ex:"A bike clicks when the rider pedals hard. What is wrong with it?", label:"The request"},
             {
               ex:"The problem is the bottom bracket, the part that the pedals turn around. Replace it, and the clicking will stop.",
@@ -1597,7 +1597,7 @@ ICA.addUnit({
           h:"Your turn 1: a skill map",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** you manage the office of a language school, and you use an assistant for many tasks. Decide for each: **protect**, **let go** or **learn**. Give a short reason.",
+            "**Practice case:** you manage the office of a language school, and you use an assistant for many tasks. Decide for each: **protect**, **let go** or **learn**. Give a short reason.",
             {
               ol:[
                 "Calling a worried parent and finding the right words",
@@ -1654,8 +1654,8 @@ ICA.addUnit({
           h:"Your turn 2: read a headline calmly",
           body:[
             {h:"Your turn 2"},
-            "Here is an invented headline that sounds like many real ones:",
-            {ex:"“New AI beats doctors: 95% correct! Will you ever need a clinic again?”", label:"Invented headline"},
+            "Imagine this headline. It sounds like many real ones:",
+            {ex:"“New AI beats doctors: 95% correct! Will you ever need a clinic again?”", label:"Practice headline"},
             "Write four questions you would ask before you believe it or share it."
           ]
         },
@@ -1990,7 +1990,7 @@ ICA.addUnit({
       id:"t5u6-cp10",
       lesson:"t5u6-l4",
       level:3,
-      q:"A company tests a hiring tool on 200 old applications. It agrees with past managers 97% of the time. The company calls the tool fair. What is missing?",
+      q:"Suppose a company tests a hiring tool on 200 old applications. It agrees with past managers 97% of the time. The company calls the tool fair. What is missing?",
       options:[
         {t:"A check on whether the past decisions were fair", ok:true, why:"Yes. A tool can agree perfectly with unfair decisions."},
         {t:"A score of 100%, because anything less is unfair", why:"Full agreement with unfair decisions would be worse."},
@@ -2093,8 +2093,8 @@ ICA.addUnit({
           "The price of a tool is only one line of the bill. You also pay with time: learning it, checking what it writes, fixing mistakes and keeping it up to date. Other people may pay too, for example when they have to read a long AI-written message.",
           "A printer is a good comparison. The machine is cheap, and then you buy ink for years. With AI, the “ink” is mostly your checking time.",
           {
-            ex:"An assistant saves 200 minutes a month in writing. Checking takes 80, rewriting takes 60 and updating takes 20. The real saving is 40 minutes.",
-            label:"Invented example: the real saving"
+            ex:"Suppose an assistant saves 200 minutes a month in writing. Checking takes 80, rewriting takes 60 and updating takes 20. The real saving is 40 minutes.",
+            label:"Example: the real saving"
           },
           "Before you depend on a tool, ask how you would leave it. Can you take your files with you? Can someone still do the task without it?",
           {key:"Real saving = time saved − checking − fixing − upkeep."}
@@ -2440,7 +2440,7 @@ ICA.addUnit({
       id:"t5u6-q11",
       lesson:"t5u6-l2",
       level:3,
-      q:"A report says: “Staff said the assistant saved them 30 minutes a day, so the office gained 30 minutes of output per person.” What is the best criticism?",
+      q:"Suppose a report says: “Staff said the assistant saved them 30 minutes a day, so the office gained 30 minutes of output per person.” What is the best criticism?",
       options:[
         {t:"Thirty minutes is too short to make any real difference in an office", why:"It could matter a lot. The problem is the missing evidence."},
         {t:"Reports about time should never use numbers", why:"Numbers are useful when we know how they were collected."},
@@ -2697,7 +2697,7 @@ ICA.addUnit({
       id:"t5u6-q29",
       lesson:"t5u6-l5",
       level:3,
-      q:"A newspaper writes: “AI makes doctors worse, study proves.” It means the Polish study. What is the best correction?",
+      q:"Suppose a newspaper writes: “AI makes doctors worse, study proves.” It means the Polish study. What is the best correction?",
       options:[
         {t:"“The study was wrong, because AI always improves medical examinations.”", why:"The study’s result stands, and “always” has no support."},
         {

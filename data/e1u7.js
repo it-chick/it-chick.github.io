@@ -28,7 +28,7 @@ ICA.addUnit({
     {h:"A report is not an impressions essay", body:[
       {lead:"Imagine two people back from the same trip. One says “It was wonderful, I’ll never forget it.” The other says “The new train line cut the journey by forty minutes, and here are the schedules.” Both are honest; only the second is a report."},
       "In Japanese universities, a **[[repooto|レポート]]** (*repōto*) is a written assignment that answers a question using evidence and logical reasoning. It is the most common kind of writing you will do. Examples are weekly short reports, a [期末]{きまつ}レポート at the end of a course, and later perhaps a [卒業]{そつぎょう}[論文]{ろんぶん} (*sotsugyō ronbun*, or 卒論 *sotsuron*). This is the graduation thesis that many, but not all, departments require in the final year. After that comes the [修士]{しゅうし}[論文]{ろんぶん} for a master’s degree.",
-      "Many learners (and many Japanese first-year students) first write something closer to a **[感想文]{かんそうぶん}**: a piece about personal impressions and feelings, the kind Japanese students write at school about books they read. Nothing is wrong with a 感想文. It answers a different question (“How did you feel?”).",
+      "In a first report, it’s easy to write something closer to a **[感想文]{かんそうぶん}**: a piece about personal impressions and feelings, the kind Japanese students write at school about books they read. Nothing is wrong with a 感想文. It answers a different question (“How did you feel?”).",
       {table:[["","感想文 (impressions essay)","レポート (report)"],["Answers…","How did I feel? What did I learn?","A question about the topic"],["Based on…","Personal experience and feelings","Sources, data and reasoning"],["Typical ending","～と思いました。～したいです。","～といえる。～と考えられる。"],["Style","Often です・ます","Usually [[dearu-tai|である体]]"]]},
       {ex:"✗ この授業を受けて、とても勉強になったと思いました。\n✓ 本レポートでは、大学生のアルバイト時間と学業成績の関係を検討する。", label:"The same course, two kinds of writing"},
       "The first sentence reports a feeling. The second announces what the report will examine ([検討]{けんとう}する, “examine”). Notice also the style: です・ます and ～と思いました in the first; である-style plain forms in the second. Unit 5 covers the styles themselves ({{desu-masu-and-dearu}}).",
@@ -146,7 +146,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e1u7-l2", title:"Structure, outlines and paragraphs", minutes:55,
-   hook:{q:"In a Japanese report, how do you usually show that a new [段落]{だんらく} (paragraph) begins?", options:["Leave a blank line, and nothing else","Start the first line one character in ([一字下]{いちじさ}げ)","Put a number in front of it","Write its first sentence in bold"], answer:1, reveal:"**One character in.** In Japanese reports, theses and handwritten essays, a new paragraph starts on a new line, one full character in from the left: [一字下]{いちじさ}げ (*ichiji sage*). Blogs and web pages often use blank lines instead, which is why many learners are unsure. Some report templates use both a blank line and the indent; a blank line alone is less usual. This lesson covers the three-part structure of a report, outlines, and how a Japanese paragraph is built."},
+   hook:{q:"In a Japanese report, how do you usually show that a new [段落]{だんらく} (paragraph) begins?", options:["Leave a blank line, and nothing else","Start the first line one character in ([一字下]{いちじさ}げ)","Put a number in front of it","Write its first sentence in bold"], answer:1, reveal:"**One character in.** In Japanese reports, theses and handwritten essays, a new paragraph starts on a new line, one full character in from the left: [一字下]{いちじさ}げ (*ichiji sage*). Blogs and web pages often use blank lines instead, so it’s easy to be unsure. Some report templates use both a blank line and the indent; a blank line alone is less usual. This lesson covers the three-part structure of a report, outlines, and how a Japanese paragraph is built."},
    goals:[
      "Plan a report in three parts, 序論・本論・結論 (or はじめに・本論・おわりに), and give each part its job",
      "Use standard phrases for stating the aim, previewing the structure and concluding",
@@ -180,14 +180,14 @@ ICA.addUnit({
       "A **[[danraku|段落]]** (*danraku*, paragraph) is a unit of meaning: **one paragraph, one topic** (一つの段落に一つの話題). Academic writing guides describe its parts like this:",
       {list:["**[[chuushinbun|中心文]]** (*chūshinbun*): the sentence that states the paragraph’s point, like the [[topic-sentence|topic sentence]] in English. In academic writing it usually comes first.","**[支持文]{しじぶん}** (*shijibun*): supporting sentences, giving evidence, examples, explanation or citations.","Often a closing sentence that sums up or links to the next paragraph."]},
       {table:[["Part","Sentence"],["中心文","アルバイトの長時間化は、学習時間の減少につながる可能性がある。"],["支持文 1","佐藤（2021）の調査では、週20時間以上働く学生は、そうでない学生に比べて授業外の学習時間が短かった。"],["支持文 2","また、深夜のアルバイトは睡眠不足を招き、授業への集中を妨げると指摘されている（田中 2019）。"],["まとめ","したがって、アルバイトの時間だけでなく、時間帯にも注目する必要がある。"]]},
-      "(The sources here are invented for the example.) Read only the first sentence and you know what the paragraph argues. The rest supports it. The paragraph’s closing 「したがって」 links the evidence to a conclusion, and 「また」 adds a second piece of evidence. These 接続詞 are the signposts from Unit 6 ({{japanese-signposts}}).",
+      "(These are practice sources.) Read only the first sentence and you know what the paragraph argues. The rest supports it. The paragraph’s closing 「したがって」 links the evidence to a conclusion, and 「また」 adds a second piece of evidence. These 接続詞 are the signposts from Unit 6 ({{japanese-signposts}}).",
       "Some Japanese writing, especially essays and newspaper columns, builds up to its point at the end of a paragraph. That is a real style, not an error. But in reports and theses, guides recommend the point first, because readers skim: they read the first sentence of each paragraph to follow the argument."
     ]},
     {h:"Paragraphs on the page", body:[
       "Two layout rules matter, and both are widely agreed:",
       {ol:["**Indent one character (一字下げ)** at the start of each paragraph. In Word or Google Docs, type one full-width space (全角スペース) or set a first-line indent of one character in the paragraph settings. Headings are not indented.","**Start a new line only at the end of a paragraph.** Inside a paragraph, sentences follow each other on the same line, with no spaces between them after 「。」."]},
       "The second rule catches many people who write mostly in chat apps, where every sentence goes on its own line. In a report, a new line tells the reader “new topic”. If every sentence starts a new line, the reader can’t see the topics at all.",
-      {ex:"✗\n睡眠不足は成績に影響する可能性がある。\n中村（2020）は、睡眠時間が短い学生ほど得点が低い傾向を報告している。\nしたがって、睡眠時間の確保が重要である。\n\n✓\n　睡眠不足は成績に影響する可能性がある。中村（2020）は、睡眠時間が短い学生ほど得点が低い傾向を報告している。したがって、睡眠時間の確保が重要である。", label:"Chat-style lines, then one paragraph (source invented)"},
+      {ex:"✗\n睡眠不足は成績に影響する可能性がある。\n中村（2020）は、睡眠時間が短い学生ほど得点が低い傾向を報告している。\nしたがって、睡眠時間の確保が重要である。\n\n✓\n　睡眠不足は成績に影響する可能性がある。中村（2020）は、睡眠時間が短い学生ほど得点が低い傾向を報告している。したがって、睡眠時間の確保が重要である。", label:"Chat-style lines, then one paragraph (practice source)"},
       "In the first version, each sentence looks like a separate topic and there is no indent. In the second, the indent shows where the paragraph starts, and the three sentences form one unit: point, evidence, conclusion.",
       "How long is a paragraph? Guides avoid exact numbers. But a one-sentence paragraph is usually too short to make and support a point. A paragraph that fills a whole page usually holds more than one topic. If you can’t state a paragraph’s point in one sentence, split it.",
       {tip:"To check structure, make a reverse outline ([[reverse-outline]]): copy only the first sentence of each paragraph into a list. If the list reads like a summary of your argument, your paragraphs work. If two items say the same thing, or one says nothing, revise."}
@@ -219,7 +219,7 @@ ICA.addUnit({
       {t:"夜の図書館は静かで、とても勉強しやすい。", why:"A personal impression, and off the point: the evidence is about numbers of users, not quietness."},
       {t:"次に、図書館の歴史について述べる。", why:"This announces a different topic. The supporting sentences are not about history."}
     ]},
-    {id:"e1u7-l2-x4", type:"spot", q:"Fatima’s paragraph should be about one topic: sleep and academic results. Tap each sentence that **breaks the paragraph’s unity or doesn’t belong in a report**. Some sentences are fine. (The sources are invented.)", ask:"doesn’t belong", parts:[
+    {id:"e1u7-l2-x4", type:"spot", q:"Fatima’s paragraph should be about one topic: sleep and academic results. Tap each sentence that **breaks the paragraph’s unity or doesn’t belong in a report**. Some sentences are fine. (These are practice sources.)", ask:"doesn’t belong", parts:[
       "　",
       {t:"睡眠不足は、学業成績の低下と関係している可能性がある。", flag:false, why:"A clear 中心文 stating the paragraph’s point, with a cautious ending."},
       {t:"中村（2020）は、平均睡眠時間が6時間未満の学生は試験の得点が低い傾向にあると報告している。", flag:false, why:"Evidence with a citation, directly supporting the point."},
@@ -295,8 +295,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="u7a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-soft" x="40" y="10" width="260" height="72" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Source: 山田（2020）p. 15</text><text class="s" x="170" y="54" text-anchor="middle">大学の学びは、問いを持つ</text><text class="s" x="170" y="72" text-anchor="middle">ことから始まる。</text><path class="d-ink" d="M110 84 L80 118" stroke-width="2" marker-end="url(#u7a3)"/><path class="d-ink" d="M230 84 L260 118" stroke-width="2" marker-end="url(#u7a3)"/><rect class="d-lup" x="6" y="122" width="160" height="196" rx="8" stroke-width="2"/><text x="86" y="144" text-anchor="middle">直接引用</text><text class="s" x="86" y="164" text-anchor="middle">exact words in 「」</text><text class="s" x="14" y="196">山田（2020）は、</text><text class="s" x="14" y="216">「大学の学びは、問いを</text><text class="s" x="14" y="236">持つことから始まる」</text><text class="s" x="14" y="256">（p. 15）と述べている。</text><rect class="d-sage" x="174" y="122" width="160" height="196" rx="8" stroke-width="2"/><text x="254" y="144" text-anchor="middle">間接引用</text><text class="s" x="254" y="164" text-anchor="middle">your words, no 「」</text><text class="s" x="182" y="196">山田（2020）による</text><text class="s" x="182" y="216">と、大学での学習の</text><text class="s" x="182" y="236">出発点は、自ら問いを</text><text class="s" x="182" y="256">立てることだという。</text><text class="s" x="86" y="296" text-anchor="middle">source shown</text><text class="s" x="254" y="296" text-anchor="middle">source shown</text></svg>', alt:"A source sentence by 山田 (2020), page 15: 大学の学びは、問いを持つことから始まる。 Arrows lead to two boxes. Left, direct quotation: the exact words inside 「」 with the page number, ending と述べている. Right, indirect quotation: the idea restated in different words with ～によると…という, and no 「」. Both show the source.", cap:"Both kinds of 引用 show the source. Only a direct quotation uses 「」 and the exact words."}
     ]},
     {h:"Direct quotation with 「」", body:[
-      "A **[[chokusetsu-inyou|直接引用]]** (*chokusetsu in’yō*, direct quotation; Research Skills calls it a [[direct-quotation|direct quotation]]) copies the source’s words exactly and puts them in 「」.",
-      {ex:"山田（2020）は、「大学の学びは、問いを持つことから始まる」（p. 15）と述べている。", label:"A short direct quotation"},
+      "A **[[chokusetsu-inyou|直接引用]]** (*chokusetsu in’yō*, direct quotation; Research Skills calls it a [[direct-quotation|direct quotation]]) copies the source’s words exactly and puts them in 「」. For practice, imagine a book about university study by a writer called 山田 (Yamada).",
+      {ex:"山田（2020）は、「大学の学びは、問いを持つことから始まる」（p. 15）と述べている。", label:"Example: a short direct quotation (practice source)"},
       "The conventions most Japanese guides agree on:",
       {list:["**Copy exactly**: the same kanji, kana, punctuation and even mistakes. If the original has an error, keep it and add （ママ） (“as in the original”) after it.","**Drop the final 「。」 of the original** when the quotation is inside your sentence before と: 「～始まる」と述べている, not 「～始まる。」と述べている.","**「」 inside a quotation becomes 『』.** If the original says 学生は「正解」を探しすぎている, you write 「学生は『正解』を探しすぎている」.","**Show omissions** with （中略） or with 「……」. Don’t change the meaning by what you leave out.","**Give the page** for a direct quotation. Common forms are （p. 15）, （15頁） or, inside the citation, （山田 2020: 15）. Your field’s style decides which."]},
       "If you add emphasis that isn’t in the original, say so, for example （[傍点]{ぼうてん}は[引用者]{いんようしゃ}による） (“dots for emphasis added by the quoter”). 引用者 means you, the person quoting.",
@@ -305,7 +305,7 @@ ICA.addUnit({
     {h:"Long quotations: the block", body:[
       "When a quotation is long, guides recommend setting it apart as a **block quotation** ([[block-quotation]]; ブロック引用 or 独立引用). Guides differ on the exact threshold (often “more than two or three lines”) and on the indent, but the usual shape is:",
       {list:["a blank line before and after the block","the whole block indented, often by two characters","no 「」 around it (the layout already shows it is quoted)","the source and page after it, or in the sentence that introduces it"]},
-      {ex:"山田（2020）は、大学での学び方について次のように述べている。\n\n　　高校までの学習では、多くの場合、答えはあらかじめ用意されている。しかし大学では、答えのない問いに取り組むことが求められる。そのためにはまず、自分で問いを立てる力が必要である。（山田 2020: 15）\n\nこの指摘は、本レポートの問いにも関わる。", label:"A block quotation, introduced and followed by the writer’s own sentences"},
+      {ex:"山田（2020）は、大学での学び方について次のように述べている。\n\n　　高校までの学習では、多くの場合、答えはあらかじめ用意されている。しかし大学では、答えのない問いに取り組むことが求められる。そのためにはまず、自分で問いを立てる力が必要である。（山田 2020: 15）\n\nこの指摘は、本レポートの問いにも関わる。", label:"Example: a block quotation (practice source), introduced and followed by the writer’s own sentences"},
       "Notice the writer’s sentence before the block (次のように述べている, “states as follows”) and after it (この指摘は…). A block never stands alone: you introduce it and then say what it shows."
     ]},
     {h:"Indirect quotation: in your own words", body:[
@@ -324,7 +324,7 @@ ICA.addUnit({
     {h:"孫引き: quoting what you only saw quoted", body:[
       "**[[magobiki|孫引き]]** (*magobiki*, literally “grandchild citing”) means quoting a source that you only saw quoted in another source, and citing the original as if you had read it. Research Skills calls this a [[secondary-citation|secondary citation]].",
       "It is risky: the second writer may have shortened, mistranslated or misread the original, and you pass the mistake on. Japanese teachers dislike it, so:",
-      {ol:["**Find and read the original** if you can. Libraries, CiNii Research or NDL Search (Unit 6, {{finding-japanese-research}}) may have it.","If you can’t, **show both sources**. Formats vary; one common way is: 鈴木（1985）は「読書は思考の土台である」と述べている（山田 2020: 34 より[再引用]{さいいんよう}）。","List the source you actually read (山田 2020) in your references. Follow your teacher’s style for whether the original is listed too."]},
+      {ol:["**Find and read the original** if you can. Libraries, CiNii Research or NDL Search (Unit 6, {{finding-japanese-research}}) may have it.","If you can’t, **show both sources**. Formats vary; one common way, with an imaginary book by 鈴木, is: 鈴木（1985）は「読書は思考の土台である」と述べている（山田 2020: 34 より[再引用]{さいいんよう}）。","List the source you actually read (山田 2020) in your references. Follow your teacher’s style for whether the original is listed too."]},
       "The same logic applies to Wikipedia and AI answers: they can point you to sources, but cite the source you checked, not the summary. AI tools also invent references that look real ([[hallucinated-citation]]).",
       {key:"Mark quoted words with 「」 and give the page; report ideas in your own words with the source; choose the reporting verb deliberately; read the original instead of 孫引き."}
     ]},
@@ -361,7 +361,7 @@ ICA.addUnit({
       {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと感じている。", why:"感じている reports a feeling. The study identified a problem; it didn’t describe an emotion."},
       {t:"李（2022）は、調査票が日本語のみで作成されていたため、多くの外国人住民が回答できなかったと提唱している。", why:"提唱する is for proposing a theory or concept, not for pointing out a problem in a survey."}
     ]},
-    {id:"e1u7-l3-x5", type:"spot", q:"Aya has read only 田中（2018）. She found the 鈴木（1975） quotation inside 田中’s book. Tap each sentence with a **citing problem**. Some sentences are fine. (The sources are invented.)", ask:"citing problem", parts:[
+    {id:"e1u7-l3-x5", type:"spot", q:"Aya has read only 田中（2018）. She found the 鈴木（1975） quotation inside 田中’s book. Tap each sentence with a **citing problem**. Some sentences are fine. (These are practice sources.)", ask:"citing problem", parts:[
       "　",
       {t:"田中（2018）によると、大学生の読書時間は減少傾向にあるという。", flag:false, why:"An indirect quotation with ～によると…という and the source: fine."},
       {t:"また、本を読まない学生は文章力が低いらしい。", flag:true, why:"らしい is spoken hearsay, and there is no source. Either cite where this comes from, with ～という or ～とされる, or leave it out."},
@@ -432,7 +432,7 @@ ICA.addUnit({
       {ex:"…と報告されている[3]。\n…と報告されている3)。", label:"Two numbered forms you may see in science papers"}
     ]},
     {h:"Reference entries: one common pattern", body:[
-      "Here is one common pattern in Japanese humanities and social sciences. Its key marks: 『』 for books and journal names, 「」 for articles and chapters. (The works are invented.)",
+      "Here is one common pattern in Japanese humanities and social sciences. Its key marks: 『』 for books and journal names, 「」 for articles and chapters. (These are practice sources.)",
       {table:[["Type","Example entry"],["Book","山田花子（2020）『大学で学ぶということ』〇〇出版。"],["Journal article","佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。"],["Chapter in an edited book","田中一郎（2019）「地域の図書館の役割」鈴木明編『学びの場を考える』〇〇書房、23–41頁。"],["Web page","〇〇市（2024）「外国人住民のための生活ガイド」https://www.example.jp/guide（2026年10月1日閲覧）"]]},
       "Look at what is fixed and what varies. Fixed in almost every Japanese style: author, year, title, where it appeared (publisher, or journal with volume, issue and pages). For web pages, add the URL with the date you viewed it ([閲覧日]{えつらんび} or 参照日). What varies: whether the year goes in parentheses or at the end, commas or periods between parts, 頁 or pp., and whether 『』「」 are used at all.",
       "For comparison, entries in the style of SIST 02 put the parts in a fixed order, separated by periods and commas. They look roughly like this (check the guide itself before using it):",
@@ -478,7 +478,7 @@ ICA.addUnit({
       {t:"[長谷川]{はせがわ}", why:"Sorted by its reading は, after な. Sorting by the kanji 長 (ちょう) would wrongly put it in the た row."},
       {t:"[渡辺]{わたなべ}", why:"わ is the last row of the 五十音."}
     ]},
-    {id:"e1u7-l4-x2", type:"mcq", q:"In the common Japanese humanities and social-science pattern, which reference entry uses the brackets correctly? (The works are invented.)", options:[
+    {id:"e1u7-l4-x2", type:"mcq", q:"In the common Japanese humanities and social-science pattern, which reference entry uses the brackets correctly? (These are practice sources.)", options:[
       {t:"佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。", ok:true, why:"The article title is in 「」 and the journal name in 『』: articles in 「」, books and journals in 『』."},
       {t:"佐藤健（2021）『大学生の学習時間とアルバイト』「〇〇大学教育研究紀要」第12号、45–60頁。", why:"The marks are swapped: the journal is the larger publication and takes 『』, the article inside it takes 「」."},
       {t:"佐藤健（2021）『大学生の学習時間とアルバイト』『〇〇大学教育研究紀要』第12号、45–60頁。", why:"An article is not a book. With 『』 on both, the reader can’t tell the article from the journal."},
@@ -510,7 +510,7 @@ ICA.addUnit({
       {t:"二〇二三年の調査では、回答者の三十八パーセントがオンライン授業を希望した。", why:"Kanji numerals are the usual choice in 縦書き. In horizontal writing, statistics are normally in Arabic digits."},
       {t:"2023年の調査では、回答者の三十八%がオンライン授業を希望した。", why:"Kanji numerals mixed with Arabic digits and a % sign: inconsistent and hard to read."}
     ]},
-    {id:"e1u7-l4-x7", type:"spot", q:"Kofi’s teacher asked for the common humanities pattern with 、。 throughout. Tap each part of his reference list that **breaks the pattern or is inconsistent**. Some parts are fine. (The works are invented.)", ask:"problem", parts:[
+    {id:"e1u7-l4-x7", type:"spot", q:"Kofi’s teacher asked for the common humanities pattern with 、。 throughout. Tap each part of his reference list that **breaks the pattern or is inconsistent**. Some parts are fine. (These are practice sources.)", ask:"problem", parts:[
       {t:"山田花子（2020）『大学で学ぶということ』〇〇出版。", flag:false, why:"Author, year in parentheses, book title in 『』, publisher, 。: fine."},
       "\n",
       {t:"佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号，45–60頁．", flag:true, why:"This entry uses ，． while the rest uses 、。. Use one pair throughout, here 、。."},
@@ -620,7 +620,7 @@ ICA.addUnit({
       {t:"Use the tool to check language, but leave out the note because the changes were small", why:"The policy asks for disclosure. Small or not, the use should be stated."},
       {t:"Ask the tool for a reference list on his topic and copy it into his report", why:"That is content, not language checking, and AI tools often invent references that don’t exist. Find and read real sources."}
     ]},
-    {id:"e1u7-l5-x5", type:"spot", q:"Maria’s teacher asked for 、。 and である style. Tap each sentence that **needs fixing** before she submits. Some sentences are fine. (The source is invented.)", ask:"needs fixing", parts:[
+    {id:"e1u7-l5-x5", type:"spot", q:"Maria’s teacher asked for 、。 and である style. Tap each sentence that **needs fixing** before she submits. Some sentences are fine. (中村 2022 is a practice source.)", ask:"needs fixing", parts:[
       "　",
       {t:"本レポートでは、大学図書館の夜間開館について検討する。", flag:false, why:"Clear aim, である style, 、。: fine."},
       {t:"結論から言うと、夜間開館は必要だと思います。", flag:true, why:"です・ます (思います) in an である-style report, and ～と思う is personal. For example: 結論から述べると、夜間開館は必要であると考えられる。"},
@@ -767,7 +767,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Part","Example"],["中心文","アルバイトの長時間化は、学習時間の減少につながる可能性がある。"],["支持文","佐藤（2021）の調査では、週20時間以上働く学生は、授業外の学習時間が短かった。"],["支持文","また、深夜のアルバイトは睡眠不足を招くと指摘されている（田中 2019）。"],["Closing","したがって、アルバイトの時間帯にも注目する必要がある。"]]},
-      "(Sources invented.) Test a paragraph by reading only its first sentence: does it say what the paragraph shows? Then check every other sentence supports that point. A sentence on a different topic goes to another paragraph.",
+      "(These are practice sources.) Test a paragraph by reading only its first sentence: does it say what the paragraph shows? Then check every other sentence supports that point. A sentence on a different topic goes to another paragraph.",
       "In a word processor, indent by typing one full-width space or by setting a one-character first-line indent. Headings are not indented. Avoid pressing Enter after every sentence, a habit from chat apps that hides the structure.",
       "Link paragraphs with 接続詞 at their start: まず・次に・最後に, 第一に・第二に, さらに・また, 一方・しかし, 以上のように. Avoid spoken openers (でも, だから, sentence-initial なので). A reverse outline (the first sentence of every paragraph, listed) shows whether the argument flows.",
       "Length: no fixed number, but a one-sentence paragraph rarely makes and supports a point, and a paragraph that fills a page usually holds two topics. If you can’t state a paragraph’s point in one sentence, split it."
@@ -785,7 +785,7 @@ ICA.addUnit({
    {id:"quoting-in-japanese", title:"Quoting and reporting sources in Japanese", aka:["引用","直接引用","間接引用","孫引き","ブロック引用"], tags:["academic Japanese","writing","sources"], summary:"Direct quotation with 「」, 『』 inside quotations, block quotations, indirect quotation with ～によると and ～と述べている, reporting verbs and their tense, 孫引き, and the conditions for quotation in Japanese copyright law.",
     levels:{
      starter:[
-      "**引用** (*in’yō*) means using someone else’s words or ideas with the source shown. A **直接引用** copies the exact words inside 「」: 山田（2020）は、「大学の学びは、問いを持つことから始まる」（p. 15）と述べている。 A **間接引用** reports the idea in your own words, without 「」 but with the source: 山田（2020）によると、～という。",
+      "**引用** (*in’yō*) means using someone else’s words or ideas with the source shown. A **直接引用** copies the exact words inside 「」. With a practice source: 山田（2020）は、「大学の学びは、問いを持つことから始まる」（p. 15）と述べている。 A **間接引用** reports the idea in your own words, without 「」 but with the source: 山田（2020）によると、～という。",
       "Most citing in reports is indirect. Quote word for word only when the exact words matter. Either way, the source must be shown, or it is plagiarism.",
       "Reporting verbs such as 述べる (state), 指摘する (point out) and 主張する (argue) tell the reader what the source did. Quoting what you only saw quoted in another book (孫引き) is avoided: read the original, or show both sources.",
       {key:"Exact words go in 「」 with a page; ideas in your own words still need the source."}
@@ -816,7 +816,7 @@ ICA.addUnit({
       {key:"Find your rules, follow one format consistently, and make the list match the citations in the text."}
      ],
      builder:[
-      {table:[["Type","Example (invented works)"],["Book","山田花子（2020）『大学で学ぶということ』〇〇出版。"],["Article","佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。"],["Chapter","田中一郎（2019）「地域の図書館の役割」鈴木明編『学びの場を考える』〇〇書房、23–41頁。"],["Web page","〇〇市（2024）「外国人住民のための生活ガイド」URL（2026年10月1日閲覧）"]]},
+      {table:[["Type","Example (practice sources)"],["Book","山田花子（2020）『大学で学ぶということ』〇〇出版。"],["Article","佐藤健（2021）「大学生の学習時間とアルバイト」『〇〇大学教育研究紀要』第12号、45–60頁。"],["Chapter","田中一郎（2019）「地域の図書館の役割」鈴木明編『学びの場を考える』〇〇書房、23–41頁。"],["Web page","〇〇市（2024）「外国人住民のための生活ガイド」URL（2026年10月1日閲覧）"]]},
       "In the text, write 山田（2020）は… or （山田 2020）, and add a page as （山田 2020: 45）. For two authors, write 山田・佐藤（2019）. For three or more, many styles use 山田ほか（2018）. Sciences often use numbers instead: …と報告されている[3]。 with a list in citation order.",
       "Some teachers separate **引用文献** (works cited) from **参考文献** (works consulted); others use one list. Either way, every citation must appear in the list with matching author and year.",
       "五十音順 goes by reading, so check readings you are unsure of (the book’s 奥付, the journal’s site, or NDL Search). Sorting by another reading of the first kanji puts names such as 長谷川 (はせがわ) in the wrong place.",

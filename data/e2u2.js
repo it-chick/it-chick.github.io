@@ -75,7 +75,7 @@ ICA.addUnit({
       {h:"What people say and what people do"},
       "Societies don’t always live up to their own values. Sociologists call what a society **says** it values **[[ideal-culture|ideal culture]]**, and what people **actually do** **real culture**. A country may value equal chances for every child, while children’s futures still depend on their parents’ money. The gap is worth studying, because it shows tension and change.",
       {h:"Your turn 2"},
-      "Here is an invented town survey. Work out the two percentages, then the gap between them. The answer is on the next card.",
+      "Here is a practice survey of one town. Work out the two percentages, then the gap between them. The answer is on the next card.",
       {table:[
         ["Question (500 adults asked)","Answered yes"],
         ["“Is eating vegetables every day important?”","390"],
@@ -245,7 +245,7 @@ ICA.addUnit({
       "The answers are on the next card."
     ]},
     {h:"Common mistakes", body:[
-      "**Answer to Your turn 3.** (1) 4 + 1 = 5 people got a sanction: 5 ÷ 25 × 100 = **20%**. (2) 1 ÷ 25 × 100 = **4%**. (3) Most rule-breakers faced nothing, and formal sanctions were rare. Where this norm is kept, it is kept mainly by informal sanctions and by people’s own sense of the rule. (These numbers are invented; a real study would need many more rides.)",
+      "**Answer to Your turn 3.** (1) 4 + 1 = 5 people got a sanction: 5 ÷ 25 × 100 = **20%**. (2) 1 ÷ 25 × 100 = **4%**. (3) Most rule-breakers faced nothing, and formal sanctions were rare. Where this norm is kept, it is kept mainly by informal sanctions and by people’s own sense of the rule. (These are practice numbers; a real study would need many more rides.)",
       {list:[
         "**“Laws are always about right and wrong.”** Some laws carry little moral weight, such as parking rules. Some strong mores are not laws, such as keeping a friend’s secret.",
         "**“Informal means weak.”** Being left out by friends can hurt more than a small fine.",
@@ -278,7 +278,7 @@ ICA.addUnit({
       {t:"Classmates roll their eyes when Kenji checks his phone during a presentation", b:2, why:"This is disapproval (negative) shown informally. Small signals like this enforce most everyday norms."},
       {t:"A city gives a community group a certificate for its clean-up project", b:1, why:"A reward (positive) given officially by an authority (formal)."}
     ]},
-    {id:"e2u2-l6-x2", after:3, type:"number", q:"In an invented study, observers count **80** people who cross a street against the red light. **6** of them get a ticket from the police. What percentage got a formal sanction?", answer:7.5, tol:0.05, unit:"%", why:"6 ÷ 80 = 0.075, and 0.075 × 100 = **7.5%**. Most people who broke this law faced no formal sanction, so the law is kept mainly by habit, safety and informal pressure.", wrongs:[
+    {id:"e2u2-l6-x2", after:3, type:"number", q:"Suppose that in a study, observers count **80** people who cross a street against the red light. **6** of them get a ticket from the police. What percentage got a formal sanction?", answer:7.5, tol:0.05, unit:"%", why:"6 ÷ 80 = 0.075, and 0.075 × 100 = **7.5%**. Most people who broke this law faced no formal sanction, so the law is kept mainly by habit, safety and informal pressure.", wrongs:[
       {v:13.3, tol:0.1, why:"You divided 80 by 6. Put the part (6) on top and the whole (80) on the bottom."},
       {v:0.075, tol:0.001, why:"That’s the proportion. Multiply by 100 to turn it into a percentage."},
       {v:92.5, tol:0.05, why:"That’s the share who did **not** get a ticket (74 of 80)."},
@@ -334,7 +334,7 @@ ICA.addUnit({
         "**Relativism as a method:** set aside your judgment while you try to understand. This is standard good practice in research.",
         "**Relativism as a moral position:** no practice can ever be judged from outside. Many scholars reject this, because it would stop anyone criticizing serious harm."
       ]},
-      {ex:"A researcher studies a farming village where families want many children. She learns that there are no pensions, so adult children support their parents in old age. Having many children makes sense in that setting. She also reports that many girls leave school early, which limits their choices. She has explained the practice first. Then she has described its effects with evidence.", label:"Example: understand, then evaluate"},
+      {ex:"Imagine a researcher who studies a farming village where families want many children. She learns that there are no pensions, so adult children support their parents in old age. Having many children makes sense in that setting. She also reports that many girls leave school early, which limits their choices. She has explained the practice first. Then she has described its effects with evidence.", label:"Example: understand, then evaluate"},
       "People inside every culture also debate their own practices. So “the culture” rarely speaks with one voice. A careful study reports who supports a practice, who opposes it, and why."
     ]},
     {h:"Two views on judging other cultures", body:[
@@ -357,7 +357,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 250"><defs><marker id="e2u2-l7-cs1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M30 210 L330 210" stroke-width="2" fill="none" marker-end="url(#e2u2-l7-cs1)"/><path class="d-ink" d="M30 210 L30 14" stroke-width="2" fill="none" marker-end="url(#e2u2-l7-cs1)"/><text class="s" x="40" y="16">how good it feels</text><text x="180" y="238" text-anchor="middle">time in the new place →</text><path class="d-ink" d="M40 60 C 80 40 100 50 130 120 C 150 170 170 180 200 160 C 240 130 270 80 320 70" stroke-width="3" fill="none"/><text class="s" x="70" y="38" text-anchor="middle">honeymoon</text><text class="s" x="160" y="200" text-anchor="middle">frustration</text><text class="s" x="244" y="152" text-anchor="middle">adjustment</text><text class="s" x="290" y="58" text-anchor="middle">adaptation</text></svg>', alt:"A curve over time. It starts high (honeymoon), drops to a low point (frustration), rises (adjustment) and levels off high again (adaptation).", cap:"The common “U-curve” model of culture shock. Many people’s experience doesn’t follow this neat shape."},
       "Research has found that this neat curve fits some people and not others. Language skills, friends and support, discrimination, the reason for moving (study, work or escaping danger) and earlier experience all change how people adjust. Many people also feel **reverse culture shock** when they return home and find their own culture unfamiliar.",
       {h:"Your turn 3"},
-      "An invented survey asks the same 200 international students, at three points in their first year, whether they “often feel homesick”.",
+      "Imagine a survey that asks the same 200 international students, at three points in their first year, whether they “often feel homesick”.",
       {table:[
         ["Month","Said “often homesick”"],
         ["Month 1","20%"],
@@ -836,7 +836,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e2u2-l9-sf1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-rose" x="20" y="8" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="31" text-anchor="middle">A false belief</text><text class="s" x="150" y="51" text-anchor="middle">“The bank will fail.”</text><path class="d-ink" d="M150 66 L150 90" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/><rect class="d-lup" x="20" y="92" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="115" text-anchor="middle">People act on it</text><text class="s" x="150" y="135" text-anchor="middle">everyone takes their money out</text><path class="d-ink" d="M150 150 L150 174" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/><rect class="d-gold" x="20" y="176" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="199" text-anchor="middle">The belief comes true</text><text class="s" x="150" y="219" text-anchor="middle">the bank runs out of cash</text><path class="d-ink" d="M150 234 L150 258" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/><rect class="d-sage" x="20" y="260" width="260" height="56" rx="10" stroke-width="2"/><text x="150" y="283" text-anchor="middle">“We were right!”</text><text class="s" x="150" y="303" text-anchor="middle">the result seems to prove it</text><path class="d-ink" d="M282 288 L318 288 L318 36 L286 36" stroke-width="2" fill="none" marker-end="url(#e2u2-l9-sf1)"/></svg>', alt:"Four boxes in a loop. A false belief (“the bank will fail”) leads people to act on it (everyone takes their money out), so the belief comes true (the bank runs out of cash), and the result seems to prove it (“we were right!”). An arrow returns to the top.", cap:"Merton’s self-fulfilling prophecy. The result seems to prove the belief, which makes the next false belief easier to believe."},
       "Expectations in classrooms have been studied too. In *Pygmalion in the Classroom* (1968), Robert Rosenthal and Lenore Jacobson reported that when teachers were told some students would “bloom”, those students’ test scores later rose more. Later reviews found that teacher-expectation effects are real but usually small, and they vary a lot. Treat famous findings like this: interesting, influential, and often weaker than the headline.",
       {h:"Your turn 3"},
-      "A news headline says: **“Study proves teachers’ expectations decide children’s futures.”** The study it reports found that teacher expectations had a small effect on some students’ test scores over one school year. In your notes, write 2 to 3 sentences: what is the claim, what does the evidence show, and where does the headline go too far? A model answer is on the next card."
+      "Imagine this news headline: **“Study proves teachers’ expectations decide children’s futures.”** Suppose the study behind it found that teacher expectations had a small effect on some students’ test scores over one school year. In your notes, write 2 to 3 sentences: what is the claim, what does the evidence show, and where does the headline go too far? A model answer is on the next card."
     ]},
     {h:"Common mistakes", body:[
       "**Answer to Your turn 3 (a model).** The headline claims that expectations **decide** children’s futures. The evidence shows a **small** effect on **some** students’ scores over **one** year. The headline goes too far in three ways: “proves”, “decide” and “futures” all claim much more than a small, short-term effect.",
@@ -902,7 +902,7 @@ ICA.addUnit({
         "An **[[ascribed-status|ascribed status]]** is one you don’t choose: your age, your birth order, the family you were born into.",
         "An **[[achieved-status|achieved status]]** is one you gain through your own actions or choices: graduate, electrician, city council member, parent."
       ]},
-      {fig:'<svg viewBox="0 0 340 342"><path class="d-ink" d="M145 165 L106 116" stroke-width="2" fill="none"/><path class="d-ink" d="M195 165 L234 116" stroke-width="2" fill="none"/><path class="d-ink" d="M130 198 L116 200" stroke-width="2" fill="none"/><path class="d-ink" d="M210 198 L224 200" stroke-width="2" fill="none"/><path class="d-ink" d="M170 236 L170 282" stroke-width="2" fill="none"/><circle class="d-gold" cx="170" cy="196" r="40" stroke-width="2"/><text x="170" y="201" text-anchor="middle">Amara</text><rect class="d-sage" x="14" y="64" width="110" height="52" rx="10" stroke-width="2"/><text x="69" y="87" text-anchor="middle">nurse</text><text class="s" x="69" y="105" text-anchor="middle">achieved</text><rect class="d-sage" x="216" y="64" width="110" height="52" rx="10" stroke-width="2"/><text x="271" y="87" text-anchor="middle">mother</text><text class="s" x="271" y="105" text-anchor="middle">achieved</text><rect class="d-lup" x="6" y="174" width="110" height="52" rx="10" stroke-width="2"/><text x="61" y="197" text-anchor="middle">daughter</text><text class="s" x="61" y="215" text-anchor="middle">ascribed</text><rect class="d-sage" x="224" y="174" width="110" height="52" rx="10" stroke-width="2"/><text x="279" y="197" text-anchor="middle">student</text><text class="s" x="279" y="215" text-anchor="middle">achieved</text><rect class="d-lup" x="115" y="282" width="110" height="52" rx="10" stroke-width="2"/><text x="170" y="305" text-anchor="middle">aged 34</text><text class="s" x="170" y="323" text-anchor="middle">ascribed</text><path class="d-ink" d="M124 82 Q170 36 216 82" stroke-width="3" fill="none" stroke-dasharray="7 5"/><text x="170" y="42" text-anchor="middle">role conflict</text></svg>', alt:"Amara in the center, linked to five statuses: nurse, mother and student (achieved), daughter and her age (ascribed). A dashed line between nurse and mother is labeled role conflict.", cap:"Amara’s status set. Each status carries its own roles. Tension between two statuses, such as nurse and mother, is role conflict (explained below)."},
+      {fig:'<svg viewBox="0 0 340 342"><path class="d-ink" d="M145 165 L106 116" stroke-width="2" fill="none"/><path class="d-ink" d="M195 165 L234 116" stroke-width="2" fill="none"/><path class="d-ink" d="M130 198 L116 200" stroke-width="2" fill="none"/><path class="d-ink" d="M210 198 L224 200" stroke-width="2" fill="none"/><path class="d-ink" d="M170 236 L170 282" stroke-width="2" fill="none"/><circle class="d-gold" cx="170" cy="196" r="40" stroke-width="2"/><text x="170" y="201" text-anchor="middle">Amara</text><rect class="d-sage" x="14" y="64" width="110" height="52" rx="10" stroke-width="2"/><text x="69" y="87" text-anchor="middle">nurse</text><text class="s" x="69" y="105" text-anchor="middle">achieved</text><rect class="d-sage" x="216" y="64" width="110" height="52" rx="10" stroke-width="2"/><text x="271" y="87" text-anchor="middle">mother</text><text class="s" x="271" y="105" text-anchor="middle">achieved</text><rect class="d-lup" x="6" y="174" width="110" height="52" rx="10" stroke-width="2"/><text x="61" y="197" text-anchor="middle">daughter</text><text class="s" x="61" y="215" text-anchor="middle">ascribed</text><rect class="d-sage" x="224" y="174" width="110" height="52" rx="10" stroke-width="2"/><text x="279" y="197" text-anchor="middle">student</text><text class="s" x="279" y="215" text-anchor="middle">achieved</text><rect class="d-lup" x="115" y="282" width="110" height="52" rx="10" stroke-width="2"/><text x="170" y="305" text-anchor="middle">aged 34</text><text class="s" x="170" y="323" text-anchor="middle">ascribed</text><path class="d-ink" d="M124 82 Q170 36 216 82" stroke-width="3" fill="none" stroke-dasharray="7 5"/><text x="170" y="42" text-anchor="middle">role conflict</text></svg>', alt:"Amara in the center, linked to five statuses: nurse, mother and student (achieved), daughter and her age (ascribed). A dashed line between nurse and mother is labeled role conflict.", cap:"Imagine Amara, a nurse, and her status set. Each status carries its own roles. Tension between two statuses, such as nurse and mother, is role conflict (explained below)."},
       {h:"Your turn 1"},
       "In your notes app, write six statuses you hold right now. Mark each one **A** (ascribed) or **Ach** (achieved). An example is on the next card."
     ]},
@@ -1085,7 +1085,7 @@ ICA.addUnit({
       {t:"Because she eventually learned to speak perfectly, so isolation had no effect.", why:"She learned many words but never fully mastered grammar. The problem with the evidence is confounding, not a complete recovery."},
       {t:"Because case studies are never allowed in sociology.", why:"Case studies are a recognized method. They can suggest ideas but can’t, alone, establish general causes."}
     ]},
-    {id:"e2u2-l4-x3", after:1, type:"spot", q:"A magazine article reports on twins. Tap each claim that the evidence can’t support.", ask:"goes beyond the evidence", parts:[
+    {id:"e2u2-l4-x3", after:1, type:"spot", q:"Imagine this magazine article about twins. Tap each claim that the evidence can’t support.", ask:"goes beyond the evidence", parts:[
       {t:"Two identical twins, separated as babies and reunited at 35, both turned out to love the same brand of toothpaste.", flag:false, why:"This is just a reported fact about one pair. Interesting, but not yet a claim about anything else."},
       " ",
       {t:"This proves that personality is 100% genetic.", flag:true, why:"One coincidence in one pair proves nothing about everyone. Even large twin studies estimate genetic *contributions* to variation in a population, never 100%. Environments clearly matter."},
@@ -1160,7 +1160,7 @@ ICA.addUnit({
       "Socialization continues all through the **life course**, the stages from birth to old age. Many societies mark the move from one stage to the next with a ceremony, or **rite of passage**: a quinceañera at 15 in many Latin American families, Japan’s Coming of Age Day for young adults, a graduation, a wedding, a retirement party.",
       "Before people take on a new role, they often practice it. This is **[[anticipatory-socialization|anticipatory socialization]]**: preparing for a role before you hold it. A student nurse training on hospital wards, a teenager practicing for a first job interview, and a couple taking a class before their baby is born are all examples.",
       {h:"Your turn 2"},
-      "An invented diary study asks teenagers how many hours a week they spend with each agent. Here are one teenager’s totals.",
+      "Imagine a diary study that asks teenagers how many hours a week they spend with each agent. Here are one teenager’s totals.",
       {table:[
         ["Agent","Hours per week"],
         ["School","30"],
@@ -1221,7 +1221,7 @@ ICA.addUnit({
       {t:"The family", why:"This happens at school, not at home."},
       {t:"A peer group", why:"The teacher, not friends, is teaching the norm here."}
     ]},
-    {id:"e2u2-l11-x2", after:2, type:"number", q:"An invented survey asks **250** new employees which agent taught them most about their job. **95** say “colleagues”. What percentage is that?", answer:38, tol:0.5, unit:"%", why:"95 ÷ 250 = 0.38, and 0.38 × 100 = **38%**. More than a third learned most from colleagues: the workplace as an agent of socialization.", wrongs:[
+    {id:"e2u2-l11-x2", after:2, type:"number", q:"Suppose a survey asks **250** new employees which agent taught them most about their job. **95** say “colleagues”. What percentage is that?", answer:38, tol:0.5, unit:"%", why:"95 ÷ 250 = 0.38, and 0.38 × 100 = **38%**. More than a third learned most from colleagues: the workplace as an agent of socialization.", wrongs:[
       {v:0.38, tol:0.005, why:"That’s the proportion. Multiply by 100 to turn it into a percentage."},
       {v:263, tol:1, why:"You divided 250 by 95, then multiplied by 100. Put the part (95) on top and the whole (250) on the bottom."},
       {v:62, tol:0.5, why:"That’s the share who did **not** say colleagues (155 of 250)."},
@@ -1609,7 +1609,7 @@ ICA.addUnit({
   ],
   checkpoint:["e2u2-q04","e2u2-q02","e2u2-q06","e2u2-q16","e2u2-q12","e2u2-q20","e2u2-q27","e2u2-q23","e2u2-q31","e2u2-q35","e2u2-q39","e2u2-q43"],
   cpBank:[
-   {id:"e2u2-cp01", lesson:"e2u2-l1", level:1, q:"In a city survey, most residents say recycling is “very important”. Yet most household garbage in the city goes unsorted. Which idea describes this gap?", options:[
+   {id:"e2u2-cp01", lesson:"e2u2-l1", level:1, q:"Suppose that in a city survey, most residents say recycling is “very important”. Yet most household garbage in the city goes unsorted. Which idea describes this gap?", options:[
      {t:"Cultural lag", why:"Cultural lag is the delay between new material culture (a new technology) and the norms that govern it. Here the gap is between stated values and actual behavior."},
      {t:"Xenocentrism", why:"Xenocentrism is the belief that another culture is better than your own. Nothing here compares cultures."},
      {t:"Ideal culture versus real culture", ok:true, why:"Yes. Ideal culture is what a society says it values (recycling); real culture is what people actually do (not sorting garbage)."},
@@ -2703,7 +2703,7 @@ ICA.addUnit({
      {t:"The preparatory stage", why:"The preparatory stage is imitation without understanding of roles. Announcing a role shows she is taking it on."},
      {t:"The generalized other", why:"Taking the viewpoint of society as a whole comes later."}
    ]},
-   {id:"e2u2-q31", lesson:"e2u2-l4", level:3, q:"A website says: “Twins separated at birth both became firefighters, which proves careers are genetic.” What is the main problem with this claim?", options:[
+   {id:"e2u2-q31", lesson:"e2u2-l4", level:3, q:"Imagine a website that says: “Twins separated at birth both became firefighters, which proves careers are genetic.” What is the main problem with this claim?", options:[
      {t:"One case can’t establish a general rule about careers.", ok:true, why:"You need large studies with comparison groups. Even those estimate contributions, not total causes. Single cases are weak evidence. Twin studies describe variation in populations, not fixed destinies."},
      {t:"Twins can never be studied scientifically, so the story means nothing.", why:"Twin studies are a legitimate method. The problem is drawing a sweeping conclusion from one case."},
      {t:"Careers are entirely random.", why:"That is a different overclaim. Careers reflect many social and personal factors."},
@@ -2807,7 +2807,7 @@ ICA.addUnit({
      {t:"Cultural relativism", why:"Cultural relativism is a way of understanding other cultures in their own context. The question is about features found in every society."},
      {t:"Real culture", why:"Real culture is what people actually do, compared with what they say. The question is about features found everywhere."}
    ]},
-   {id:"e2u2-q48", lesson:"e2u2-l1", level:3, q:"A travel blog says: “The language of this island has no word for ‘hurry’, so people there can’t understand deadlines.” What is the best response?", options:[
+   {id:"e2u2-q48", lesson:"e2u2-l1", level:3, q:"Imagine a travel blog that says: “The language of this island has no word for ‘hurry’, so people there can’t understand deadlines.” What is the best response?", options:[
      {t:"Lacking a word doesn’t mean lacking the idea, and evidence doesn’t support the claim.", ok:true, why:"Right. The blog relies on the strong version of the Sapir–Whorf hypothesis. Evidence supports only small effects of language on thought. People can understand ideas their language has no single word for."},
      {t:"The blog is right: language decides what people can think.", why:"That is the strong (determinist) version, which researchers reject."},
      {t:"The blog is right, because the weak version says the same thing.", why:"The weak version says language can nudge some attention and memory. It doesn’t say people can’t understand an idea."},
@@ -2843,7 +2843,7 @@ ICA.addUnit({
      {t:"Cultural imperialism", why:"Cultural imperialism is forcing one culture on another people. Nothing is being forced here."},
      {t:"Ideal culture versus real culture", why:"That is a gap between what a society says it values and what people do. Kwame’s problem is feeling out of place at home."}
    ]},
-   {id:"e2u2-q54", lesson:"e2u2-l7", level:3, q:"A study finds that international students who had friends and spoke the local language adjusted faster than the usual culture shock model predicts. What does this suggest?", options:[
+   {id:"e2u2-q54", lesson:"e2u2-l7", level:3, q:"Suppose a study finds that international students who had friends and spoke the local language adjusted faster than the usual culture shock model predicts. What does this suggest?", options:[
      {t:"The phases are a common pattern, not a fixed schedule; support and skills matter.", ok:true, why:"Right. Support and skills change how people adjust. Research finds the neat curve fits some people and not others, and factors such as language and support matter."},
      {t:"These students did not really move to a new culture.", why:"They did. They had resources that helped them adjust."},
      {t:"Culture shock only affects people who can’t speak the local language, so these students skipped it.", why:"Language skills help, but people who speak the language can still feel culture shock."},

@@ -306,7 +306,7 @@ ICA.addUnit({
         {
           id: "t3u6-l1-x2",
           type: "match",
-          q: "Mei measures the commute time of 400 randomly chosen workers. Then, in a simulation, she draws 2,000 samples of 400 from an invented city and records each sample’s mean. Match each histogram to what it is.",
+          q: "Mei measures the commute time of 400 randomly chosen workers. Then, in a simulation, she draws 2,000 samples of 400 from a computer-made city and records each sample’s mean. Match each histogram to what it is.",
           pairs: [
             [
               "A histogram of every worker’s commute in the city",
@@ -476,7 +476,7 @@ ICA.addUnit({
             {
               lead: "Dice are symmetric, which makes things easy. Most real data aren’t."
             },
-            "Waiting times are a classic [[skewness|skewed]] case: most waits are short, a few are very long. This invented help desk has waiting times with a mean of 4 minutes and an SD of 4 minutes. Again, the figure shows 10,000 simulated samples per panel:",
+            "Waiting times are a classic [[skewness|skewed]] case: most waits are short, a few are very long. Imagine a help desk whose waiting times have a mean of 4 minutes and an SD of 4 minutes. Again, the figure shows 10,000 simulated samples per panel:",
             {
               fig: "<svg viewBox=\"0 0 340 416\"><text x=\"8\" y=\"22\">One waiting time</text><text class=\"s\" x=\"332\" y=\"22\" text-anchor=\"end\">SD 3.96</text><rect class=\"d-sage\" x=\"30\" y=\"36\" width=\"9.1\" height=\"78\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"39.1\" y=\"49.1\" width=\"9.1\" height=\"64.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"48.1\" y=\"57.7\" width=\"9.1\" height=\"56.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"57.2\" y=\"60\" width=\"9.1\" height=\"54\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"66.2\" y=\"68.1\" width=\"9.1\" height=\"45.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"75.3\" y=\"72.5\" width=\"9.1\" height=\"41.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"84.4\" y=\"78.1\" width=\"9.1\" height=\"35.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"93.4\" y=\"83.1\" width=\"9.1\" height=\"30.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"102.5\" y=\"85.1\" width=\"9.1\" height=\"28.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"111.6\" y=\"90.9\" width=\"9.1\" height=\"23.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"120.6\" y=\"92\" width=\"9.1\" height=\"22\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"129.7\" y=\"94.2\" width=\"9.1\" height=\"19.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"138.8\" y=\"96.5\" width=\"9.1\" height=\"17.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"147.8\" y=\"100.3\" width=\"9.1\" height=\"13.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"156.9\" y=\"99.6\" width=\"9.1\" height=\"14.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"165.9\" y=\"103.9\" width=\"9.1\" height=\"10.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"175\" y=\"102.3\" width=\"9.1\" height=\"11.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"184.1\" y=\"105.1\" width=\"9.1\" height=\"8.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"193.1\" y=\"105\" width=\"9.1\" height=\"9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"202.2\" y=\"106\" width=\"9.1\" height=\"8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"211.2\" y=\"107.7\" width=\"9.1\" height=\"6.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"220.3\" y=\"107.5\" width=\"9.1\" height=\"6.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"229.4\" y=\"109.5\" width=\"9.1\" height=\"4.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"238.4\" y=\"109.8\" width=\"9.1\" height=\"4.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"247.5\" y=\"110.7\" width=\"9.1\" height=\"3.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"256.6\" y=\"110.3\" width=\"9.1\" height=\"3.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"265.6\" y=\"110.6\" width=\"9.1\" height=\"3.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"274.7\" y=\"111.2\" width=\"9.1\" height=\"2.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"283.8\" y=\"111.7\" width=\"9.1\" height=\"2.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"292.8\" y=\"112.1\" width=\"9.1\" height=\"1.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"301.9\" y=\"112.5\" width=\"9.1\" height=\"1.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"310.9\" y=\"112.4\" width=\"9.1\" height=\"1.6\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M30 114 L320 114\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M30 114 L30 118\" stroke-width=\"1\"/><text class=\"s\" x=\"30\" y=\"131\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M102.5 114 L102.5 118\" stroke-width=\"1\"/><text class=\"s\" x=\"102.5\" y=\"131\" text-anchor=\"middle\">4</text><path class=\"d-ink\" d=\"M175 114 L175 118\" stroke-width=\"1\"/><text class=\"s\" x=\"175\" y=\"131\" text-anchor=\"middle\">8</text><path class=\"d-ink\" d=\"M247.5 114 L247.5 118\" stroke-width=\"1\"/><text class=\"s\" x=\"247.5\" y=\"131\" text-anchor=\"middle\">12</text><path class=\"d-ink\" d=\"M320 114 L320 118\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"131\" text-anchor=\"middle\">16</text><path class=\"d-ink\" d=\"M102.5 30 L102.5 114\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"8\" y=\"150\">Mean of 5 waits</text><text class=\"s\" x=\"332\" y=\"150\" text-anchor=\"end\">SD 1.78</text><rect class=\"d-sage\" x=\"30\" y=\"241.7\" width=\"9.1\" height=\"0.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"39.1\" y=\"235.9\" width=\"9.1\" height=\"6.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"48.1\" y=\"219.3\" width=\"9.1\" height=\"22.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"57.2\" y=\"195.3\" width=\"9.1\" height=\"46.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"66.2\" y=\"182\" width=\"9.1\" height=\"60\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"75.3\" y=\"169.2\" width=\"9.1\" height=\"72.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"84.4\" y=\"164\" width=\"9.1\" height=\"78\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"93.4\" y=\"172.1\" width=\"9.1\" height=\"69.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"102.5\" y=\"176.8\" width=\"9.1\" height=\"65.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"111.6\" y=\"187.4\" width=\"9.1\" height=\"54.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"120.6\" y=\"200.1\" width=\"9.1\" height=\"41.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"129.7\" y=\"209.1\" width=\"9.1\" height=\"32.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"138.8\" y=\"216.9\" width=\"9.1\" height=\"25.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"147.8\" y=\"223.9\" width=\"9.1\" height=\"18.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"156.9\" y=\"229.1\" width=\"9.1\" height=\"12.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"165.9\" y=\"234.2\" width=\"9.1\" height=\"7.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"175\" y=\"236.8\" width=\"9.1\" height=\"5.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"184.1\" y=\"238.7\" width=\"9.1\" height=\"3.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"193.1\" y=\"239\" width=\"9.1\" height=\"3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"202.2\" y=\"240\" width=\"9.1\" height=\"2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"211.2\" y=\"241.1\" width=\"9.1\" height=\"0.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"220.3\" y=\"241.4\" width=\"9.1\" height=\"0.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"229.4\" y=\"241.5\" width=\"9.1\" height=\"0.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"238.4\" y=\"241.7\" width=\"9.1\" height=\"0.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"247.5\" y=\"241.8\" width=\"9.1\" height=\"0.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"256.6\" y=\"241.8\" width=\"9.1\" height=\"0.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"274.7\" y=\"241.9\" width=\"9.1\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"310.9\" y=\"241.9\" width=\"9.1\" height=\"0.1\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M30 242 L320 242\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M30 242 L30 246\" stroke-width=\"1\"/><text class=\"s\" x=\"30\" y=\"259\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M102.5 242 L102.5 246\" stroke-width=\"1\"/><text class=\"s\" x=\"102.5\" y=\"259\" text-anchor=\"middle\">4</text><path class=\"d-ink\" d=\"M175 242 L175 246\" stroke-width=\"1\"/><text class=\"s\" x=\"175\" y=\"259\" text-anchor=\"middle\">8</text><path class=\"d-ink\" d=\"M247.5 242 L247.5 246\" stroke-width=\"1\"/><text class=\"s\" x=\"247.5\" y=\"259\" text-anchor=\"middle\">12</text><path class=\"d-ink\" d=\"M320 242 L320 246\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"259\" text-anchor=\"middle\">16</text><path class=\"d-ink\" d=\"M102.5 158 L102.5 242\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text x=\"8\" y=\"278\">Mean of 30 waits</text><text class=\"s\" x=\"332\" y=\"278\" text-anchor=\"end\">SD 0.73</text><rect class=\"d-sage\" x=\"57.2\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"66.2\" y=\"368.9\" width=\"4.5\" height=\"1.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"70.8\" y=\"366\" width=\"4.5\" height=\"4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"75.3\" y=\"358.7\" width=\"4.5\" height=\"11.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"79.8\" y=\"343.7\" width=\"4.5\" height=\"26.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"84.4\" y=\"330.9\" width=\"4.5\" height=\"39.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"88.9\" y=\"311.9\" width=\"4.5\" height=\"58.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"93.4\" y=\"299\" width=\"4.5\" height=\"71\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"98\" y=\"292\" width=\"4.5\" height=\"78\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"102.5\" y=\"300.4\" width=\"4.5\" height=\"69.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"107\" y=\"314.7\" width=\"4.5\" height=\"55.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"111.6\" y=\"323.7\" width=\"4.5\" height=\"46.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"116.1\" y=\"337.2\" width=\"4.5\" height=\"32.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"120.6\" y=\"350.1\" width=\"4.5\" height=\"19.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"125.2\" y=\"355.6\" width=\"4.5\" height=\"14.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"129.7\" y=\"362.7\" width=\"4.5\" height=\"7.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"134.2\" y=\"365.8\" width=\"4.5\" height=\"4.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"138.8\" y=\"368.4\" width=\"4.5\" height=\"1.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"143.3\" y=\"368.9\" width=\"4.5\" height=\"1.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"147.8\" y=\"369.5\" width=\"4.5\" height=\"0.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"152.3\" y=\"369.8\" width=\"4.5\" height=\"0.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"156.9\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"165.9\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"170.5\" y=\"369.9\" width=\"4.5\" height=\"0.1\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M30 370 L320 370\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M30 370 L30 374\" stroke-width=\"1\"/><text class=\"s\" x=\"30\" y=\"387\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M102.5 370 L102.5 374\" stroke-width=\"1\"/><text class=\"s\" x=\"102.5\" y=\"387\" text-anchor=\"middle\">4</text><path class=\"d-ink\" d=\"M175 370 L175 374\" stroke-width=\"1\"/><text class=\"s\" x=\"175\" y=\"387\" text-anchor=\"middle\">8</text><path class=\"d-ink\" d=\"M247.5 370 L247.5 374\" stroke-width=\"1\"/><text class=\"s\" x=\"247.5\" y=\"387\" text-anchor=\"middle\">12</text><path class=\"d-ink\" d=\"M320 370 L320 374\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"387\" text-anchor=\"middle\">16</text><path class=\"d-ink\" d=\"M102.5 286 L102.5 370\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><text class=\"s\" x=\"175\" y=\"408\" text-anchor=\"middle\">minutes (dashed line: true mean, 4)</text></svg>",
               alt: "Three histograms of waiting times on the same scale, 0 to 16 minutes, with a dashed line at the true mean of 4. One waiting time: tallest bar at 0, a long tail to the right, SD 3.96. Mean of 5 waits: a hump left of 4 with a clear tail to the right, SD 1.78. Mean of 30 waits: a narrow, nearly symmetric bell around 4, SD 0.73.",
@@ -817,7 +817,7 @@ ICA.addUnit({
           {
             t: "Check a claim about a sample",
             how: [
-              "Read this invented news paragraph: “Sleep app users sleep better! Last month, 2,400 users of a sleep app answered a pop-up survey in the app, and 68% said they sleep better since they started using it.”",
+              "Imagine you read this in the news: “Sleep app users sleep better! Last month, 2,400 users of a sleep app answered a pop-up survey in the app, and 68% said they sleep better since they started using it.”",
               "Answer three questions in a sentence each: Is it a random sample, or did people choose to take part? Could the observations be clustered, or come from only one kind of person? Are there at least 10 “yes” and 10 “no” (n × p and n × (1 − p))?",
               "Write one sentence saying whether the central limit theorem helps here, and why or why not.",
               "Check your answers: the users chose to answer, so the sample is self-selected. They are all users of one app, probably the ones who like it. The condition holds easily: 2,400 × 0.68 = 1,632 and 2,400 × 0.32 = 768. So the CLT says the share would vary little from sample to sample, but it can’t fix who answered. 68% may be far from the truth for all users."
@@ -841,7 +841,7 @@ ICA.addUnit({
       title: "Confidence intervals for a mean",
       minutes: 90,
       hook: {
-        q: "Lucía weighs 12 loaves from a bakery batch. Their average is 495.5 g. What is the best way to report what this says about the whole batch?",
+        q: "Imagine Lucía weighs 12 loaves from a bakery batch. Their average is 495.5 g. What is the best way to report what this says about the whole batch?",
         options: [
           "“The batch’s mean weight is 495.5 g.”",
           "“The batch’s mean weight is probably between about 492 g and 499 g.”",
@@ -875,8 +875,8 @@ ICA.addUnit({
             },
             "Lesson 1 used σ, the population SD, because we had built the population. In practice you replace it with **s**, the SD of your sample, and estimate the [[standard-error|standard error]] of the mean as **s ÷ √n**.",
             {
-              ex: "Lucía checks a bakery’s 500 g loaves. She weighs 12 loaves picked at random from the day’s batch (invented data):\n497 489 502 494 486 499 505 492 496 488 501 497\n\nMean        x̄ = 495.5 g\nSample SD   s = 5.90 g\nSE          s ÷ √n = 5.90 ÷ √12 = 5.90 ÷ 3.464 = 1.70 g",
-              label: "Example (invented data)",
+              ex: "Lucía checks a bakery’s 500 g loaves. She weighs 12 loaves picked at random from the day’s batch (practice data):\n497 489 502 494 486 499 505 492 496 488 501 497\n\nMean        x̄ = 495.5 g\nSample SD   s = 5.90 g\nSE          s ÷ √n = 5.90 ÷ √12 = 5.90 ÷ 3.464 = 1.70 g",
+              label: "Example (practice data)",
               mono: true
             },
             "The two spreads answer different questions. Mixing them up is one of the most common errors in reports and charts:",
@@ -981,7 +981,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "Does it matter? A simulation answers. We drew 100,000 samples of 12 from an invented normal population and built two intervals from each. With the t multiplier (2.201), 94.9% captured the true mean. With 1.96 and s, only 92.4% did: the intervals were too narrow, so “95%” would have been a false promise.",
+            "Does it matter? A simulation answers. We drew 100,000 samples of 12 from a simulated normal population and built two intervals from each. With the t multiplier (2.201), 94.9% captured the true mean. With 1.96 and s, only 92.4% did: the intervals were too narrow, so “95%” would have been a false promise.",
             "You don’t need a printed table. `=T.INV.2T(0.05,11)` gives the 95% multiplier for 11 df in Excel, Google Sheets, LibreOffice Calc and the Formula Lab (“2T” means two tails: 0.05 is split between both ends). In R, `qt(0.975, 11)` gives the same number.",
             {
               h: "Your turn 2"
@@ -1233,7 +1233,7 @@ ICA.addUnit({
             {
               lead: "In a simulation we can do what real life never allows: know the true value, and check."
             },
-            "Below, an invented population of loaves has a true mean of 497 g and SD 6 g. We drew 20 samples of 12 loaves and built a 95% t-interval from each, as in Lesson 3.",
+            "Below, a simulated population of loaves has a true mean of 497 g and SD 6 g. We drew 20 samples of 12 loaves and built a 95% t-interval from each, as in Lesson 3.",
             {
               fig: "<svg viewBox=\"0 0 340 326\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">20 samples of 12 loaves</text><path class=\"d-ink\" d=\"M180 30 L180 274\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><path class=\"d-ink\" d=\"M164 40 L245.4 40\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"204.7\" cy=\"40\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M136.1 52 L223.2 52\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"179.6\" cy=\"52\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M78.6 64 L267.6 64\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"173.1\" cy=\"64\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-rose\" d=\"M94.3 76 L173.2 76\" stroke-width=\"3\"/><circle class=\"d-rose\" cx=\"133.7\" cy=\"76\" r=\"3\" stroke-width=\"1.5\"/><text class=\"s\" x=\"89.3\" y=\"80\" text-anchor=\"end\">misses</text><path class=\"d-ink\" d=\"M129.5 88 L236.8 88\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"183.1\" cy=\"88\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M112.4 100 L221.4 100\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"166.9\" cy=\"100\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M93.7 112 L211.1 112\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"152.4\" cy=\"112\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M132.1 124 L252.7 124\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"192.4\" cy=\"124\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M111.1 136 L227.4 136\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"169.2\" cy=\"136\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M139.3 148 L241.6 148\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"190.4\" cy=\"148\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M68.1 160 L254.7 160\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"161.4\" cy=\"160\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M103.4 172 L199.3 172\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"151.3\" cy=\"172\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M114.6 184 L226.7 184\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"170.7\" cy=\"184\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M115.7 196 L255.8 196\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"185.7\" cy=\"196\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M114.2 208 L225.3 208\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"169.7\" cy=\"208\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M108.1 220 L269.8 220\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"189\" cy=\"220\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M90.3 232 L280.1 232\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"185.2\" cy=\"232\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M91.8 244 L205 244\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"148.4\" cy=\"244\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M120 256 L190 256\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"155\" cy=\"256\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M74.3 268 L192.3 268\" stroke-width=\"2\"/><circle class=\"d-inkf\" cx=\"133.3\" cy=\"268\" r=\"3\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M40 282 L320 282\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M40 282 L40 286\" stroke-width=\"1\"/><text class=\"s\" x=\"40\" y=\"299\" text-anchor=\"middle\">489</text><path class=\"d-ink\" d=\"M110 282 L110 286\" stroke-width=\"1\"/><text class=\"s\" x=\"110\" y=\"299\" text-anchor=\"middle\">493</text><path class=\"d-ink\" d=\"M180 282 L180 286\" stroke-width=\"1\"/><text class=\"s\" x=\"180\" y=\"299\" text-anchor=\"middle\">497</text><path class=\"d-ink\" d=\"M250 282 L250 286\" stroke-width=\"1\"/><text class=\"s\" x=\"250\" y=\"299\" text-anchor=\"middle\">501</text><path class=\"d-ink\" d=\"M320 282 L320 286\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"299\" text-anchor=\"middle\">505</text><text class=\"s\" x=\"180\" y=\"318\" text-anchor=\"middle\">grams (dashed line: true mean, 497)</text></svg>",
               alt: "Twenty horizontal interval lines stacked vertically, each with a dot for its sample mean, against a dashed vertical line at the true mean of 497 grams. Nineteen intervals cross the dashed line. One, the fourth from the top, lies entirely to the left of it and is highlighted and labeled misses.",
@@ -1251,7 +1251,7 @@ ICA.addUnit({
             {
               h: "Your turn 1"
             },
-            "Run the experiment yourself, with 1,000 samples instead of 20. `rnorm(12, mean = 497, sd = 6)` draws 12 random loaves from the invented population (Unit 6, Lesson 13). The curly brackets `{ }` hold several lines that `replicate()` runs together; it keeps the result of the last line. That line is TRUE when the interval contains 497.",
+            "Run the experiment yourself, with 1,000 samples instead of 20. `rnorm(12, mean = 497, sd = 6)` draws 12 random loaves from the simulated population (Unit 6, Lesson 13). The curly brackets `{ }` hold several lines that `replicate()` runs together; it keeps the result of the last line. That line is TRUE when the interval contains 497.",
             {
               code: "set.seed(4)\nhits <- replicate(1000, {\n  x <- rnorm(12, mean = 497, sd = 6)\n  ci <- t.test(x)$conf.int\n  ci[1] < 497 & 497 < ci[2]\n})\nmean(hits)",
               lang: "r",
@@ -1364,8 +1364,8 @@ ICA.addUnit({
           body: [
             "For a percentage, the standard error comes from Lesson 2: √(p̂ × (1 − p̂) ÷ n). Here p̂ (“p-hat”) is the proportion in the sample, used in place of the unknown p. The large-sample 95% interval is p̂ ± 1.96 × SE.",
             {
-              ex: "A random sample of 400 residents: 240 (60%) support a new bike lane.\n\nSE      = √(0.60 × 0.40 ÷ 400) = 0.0245\nMargin  = 1.96 × 0.0245 = 0.048, that is 4.8 points\n95% CI  = 55.2% to 64.8%",
-              label: "Example (invented)",
+              ex: "Suppose a city asks a random sample of 400 residents, and 240 (60%) support a new bike lane.\n\nSE      = √(0.60 × 0.40 ÷ 400) = 0.0245\nMargin  = 1.96 × 0.0245 = 0.048, that is 4.8 points\n95% CI  = 55.2% to 64.8%",
+              label: "Example",
               mono: true
             },
             "That ± 4.8 points is exactly the [[margin-of-error|margin of error]] that polls report ({{survey-sampling}}). It needs a random sample and the success–failure condition from Lesson 2: at least 10 “yes” and 10 “no” answers. For small samples, or percentages near 0% or 100%, better methods exist. The **Wilson** interval is a common one; here it gives 55.1% to 64.7%, almost the same.",
@@ -1503,7 +1503,7 @@ ICA.addUnit({
         {
           id: "t3u6-l2-x6",
           type: "spot",
-          q: "A news story reports an invented poll. Tap each sentence that misreads or overstates the interval.",
+          q: "Imagine a news story about a poll. Tap each sentence that misreads or overstates the interval.",
           ask: "misreads the interval",
           parts: [
             {
@@ -1545,7 +1545,7 @@ ICA.addUnit({
           {
             t: "Read an interval in the news",
             how: [
-              "Read this invented news paragraph: “41% of adults in the city use a public library at least once a month, says a new survey of 1,050 randomly chosen adults. The margin of error is ±3 percentage points at 95% confidence. The survey was done online, in English only.”",
+              "Imagine this news paragraph: “41% of adults in the city use a public library at least once a month, says a new survey of 1,050 randomly chosen adults. The margin of error is ±3 percentage points at 95% confidence. The survey was done online, in English only.”",
               "Write the result as “about X, plausibly from Y to Z”, and say what the confidence level is.",
               "Check the margin in the practice sheet with `=1.96*SQRT(0.41*0.59/1050)`. Is it close to 3 percentage points?",
               "Name one problem the interval does *not* cover (for example who was left out, or who didn’t answer).",
@@ -1611,10 +1611,10 @@ ICA.addUnit({
             {
               lead: "A hypothesis test asks one narrow question: would these data be surprising if nothing interesting were going on?"
             },
-            "Amara’s team writes a new onboarding guide for a booking system. Does it help? 24 volunteers are randomly assigned, 12 to the old guide and 12 to the new one. Each is timed doing the same task (invented data):",
+            "Imagine Amara’s team writes a new onboarding guide for a booking system. Does it help? 24 volunteers are randomly assigned, 12 to the old guide and 12 to the new one. Each is timed doing the same task (practice data):",
             {
               ex: "Old guide: 18 22 15 25 20 17 24 19 28 16 21 23\n           mean 20.67 min, SD 3.92\nNew guide: 17 14 19 15 18 22 13 16 19 21 15 17\n           mean 17.17 min, SD 2.76\n\nDifference in means (old − new): 3.50 minutes",
-              label: "Example (invented data)",
+              label: "Example (practice data)",
               mono: true
             },
             "The new group was faster on average. But even with two identical guides, two random groups of 12 would differ a little. Is a gap of 3.5 minutes bigger than that chance wobble? A test answers with three steps:",
@@ -1889,7 +1889,7 @@ ICA.addUnit({
           "They compared the two medians"
         ],
         answer: 1,
-        reveal: "**They divided the difference by its standard error and looked up a curve.** That ratio is the t statistic, and the curve is the t distribution from Lesson 3. For Amara’s guides, this shortcut gives p = 0.020, almost the same as shuffling. This lesson builds the t-test by hand, in a spreadsheet and in R."
+        reveal: "**They divided the difference by its standard error and looked up a curve.** That ratio is the t statistic, and the curve is the t distribution from Lesson 3. For our practice data, Amara’s guides, this shortcut gives p = 0.020, almost the same as shuffling. This lesson builds the t-test by hand, in a spreadsheet and in R."
       },
       goals: [
         "Calculate the standard error of a difference in means and the t statistic",
@@ -2170,7 +2170,7 @@ ICA.addUnit({
           {
             t: "Shuffle and t-test on the same data",
             how: [
-              "Use the two groups you collected in Lesson 5’s Apply task, or these invented ones: bus journeys on route A (22, 25, 19, 30, 27, 24, 26, 23) and route B (28, 31, 26, 33, 29, 35, 30, 27) in minutes.",
+              "Use the two groups you collected in Lesson 5’s Apply task, or this practice data: bus journeys on route A (22, 25, 19, 30, 27, 24, 26, 23) and route B (28, 31, 26, 33, 29, 35, 30, 27) in minutes.",
               "In the R scratchpad, run `t.test(a, b)` and your shuffle code from Lesson 5 on the same two groups.",
               "Compare the two p-values. For the bus data, both are well below 0.05 (the t-test gives t = −3.37, p = 0.005)."
             ],
@@ -2226,7 +2226,7 @@ ICA.addUnit({
             {
               lead: "A one-sample t-test compares one mean with a fixed value, such as the weight printed on a label."
             },
-            "Lucía’s loaves (Lesson 3) should average 500 g. H₀: the batch’s true mean is 500 g. H₁: it isn’t. The t statistic has the same shape as before: (estimate − what H₀ says) ÷ standard error.",
+            "Back to our practice data: Lucía’s loaves (Lesson 3) should average 500 g. H₀: the batch’s true mean is 500 g. H₁: it isn’t. The t statistic has the same shape as before: (estimate − what H₀ says) ÷ standard error.",
             {
               ex: "t = (495.5 − 500) ÷ 1.703 = −2.64, df = 11, p = 0.023\n\nCompare Lesson 4: the 95% CI (491.8 to 499.2) excludes 500,\nbut the 99% CI (490.2 to 500.8) includes it.\nSo p must lie between 0.01 and 0.05. It does: 0.023.",
               label: "Example",
@@ -2259,7 +2259,7 @@ ICA.addUnit({
         {
           h: "Paired data: the same people twice",
           body: [
-            "A [[paired-t-test|paired t-test]] is for two measurements on the same people or things: before and after, left and right, twin and twin. Sione times 8 people’s typing speed before and after a week of practice (invented):",
+            "A [[paired-t-test|paired t-test]] is for two measurements on the same people or things: before and after, left and right, twin and twin. Suppose Sione times 8 people’s typing speed before and after a week of practice:",
             {
               fig: "<svg viewBox=\"0 0 340 280\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Typing speed of 8 people</text><path class=\"d-soft\" d=\"M70 200 L270 200\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><text class=\"s\" x=\"62\" y=\"204\" text-anchor=\"end\">40</text><path class=\"d-soft\" d=\"M70 140 L270 140\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><text class=\"s\" x=\"62\" y=\"144\" text-anchor=\"end\">50</text><path class=\"d-soft\" d=\"M70 80 L270 80\" stroke-width=\"1\" stroke-dasharray=\"2 3\"/><text class=\"s\" x=\"62\" y=\"84\" text-anchor=\"end\">60</text><path class=\"d-ink\" d=\"M100 40 L100 236\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M240 40 L240 236\" stroke-width=\"1.5\"/><path class=\"d-lup\" d=\"M100 212 L240 194\" stroke-width=\"2.5\"/><circle class=\"d-lup\" cx=\"100\" cy=\"212\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"240\" cy=\"194\" r=\"4\" stroke-width=\"1.5\"/><path class=\"d-lup\" d=\"M100 170 L240 158\" stroke-width=\"2.5\"/><circle class=\"d-lup\" cx=\"100\" cy=\"170\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"240\" cy=\"158\" r=\"4\" stroke-width=\"1.5\"/><path class=\"d-lup\" d=\"M100 128 L240 110\" stroke-width=\"2.5\"/><circle class=\"d-lup\" cx=\"100\" cy=\"128\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"240\" cy=\"110\" r=\"4\" stroke-width=\"1.5\"/><path class=\"d-rose\" d=\"M100 194 L240 200\" stroke-width=\"2.5\"/><circle class=\"d-rose\" cx=\"100\" cy=\"194\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-rose\" cx=\"240\" cy=\"200\" r=\"4\" stroke-width=\"1.5\"/><path class=\"d-lup\" d=\"M100 80 L240 56\" stroke-width=\"2.5\"/><circle class=\"d-lup\" cx=\"100\" cy=\"80\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"240\" cy=\"56\" r=\"4\" stroke-width=\"1.5\"/><path class=\"d-lup\" d=\"M100 158 L240 140\" stroke-width=\"2.5\"/><circle class=\"d-lup\" cx=\"100\" cy=\"158\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"240\" cy=\"140\" r=\"4\" stroke-width=\"1.5\"/><path class=\"d-lup\" d=\"M100 110 L240 98\" stroke-width=\"2.5\"/><circle class=\"d-lup\" cx=\"100\" cy=\"110\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"240\" cy=\"98\" r=\"4\" stroke-width=\"1.5\"/><path class=\"d-lup\" d=\"M100 182 L240 158\" stroke-width=\"2.5\"/><circle class=\"d-lup\" cx=\"100\" cy=\"182\" r=\"4\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"240\" cy=\"158\" r=\"4\" stroke-width=\"1.5\"/><text x=\"100\" y=\"256\" text-anchor=\"middle\">Before</text><text x=\"240\" y=\"256\" text-anchor=\"middle\">After</text><text class=\"s\" x=\"8\" y=\"34\">words per minute</text><text class=\"s\" x=\"170\" y=\"274\" text-anchor=\"middle\">7 lines rise; 1 falls (41 to 40)</text></svg>",
               alt: "Two vertical axes, Before and After, from 35 to 65 words per minute. Eight lines join each person’s before and after speeds. Seven lines rise slightly; one falls from 41 to 40. The lines start at very different heights, from 38 to 60.",
@@ -2267,7 +2267,7 @@ ICA.addUnit({
             },
             {
               ex: "Before: 38 45 52 41 60 47 55 43\nAfter:  41 47 55 40 64 50 57 47\nChange:  3  2  3 −1  4  3  2  4   mean 2.5, SD 1.60\n\nPaired:  t = 2.5 ÷ (1.60 ÷ √8) = 4.41, df = 7, p = 0.003\n         95% CI for the mean change: 1.2 to 3.8 words per minute\nWrongly treated as two independent groups: p = 0.53",
-              label: "Example (invented data)",
+              label: "Example (practice data)",
               mono: true
             },
             "Why such a big difference? People differ from each other by more than 20 words per minute (38 to 60 before), but each person changed by only a few. Pairing removes the person-to-person differences and tests the changes directly: it is a one-sample t-test on the changes, with H₀ “the mean change is 0”. Ignoring the pairing buries a clear improvement in noise.",
@@ -2504,7 +2504,7 @@ ICA.addUnit({
           {
             t: "Morning and evening pulse",
             how: [
-              "Rafa counted his resting pulse (beats per minute) every morning and every evening for 8 days (invented). Mornings: 58, 66, 61, 70, 63, 59, 67, 64. Evenings on the same days: 64, 67, 66, 74, 64, 65, 69, 71.",
+              "Suppose Rafa counted his resting pulse (beats per minute) every morning and every evening for 8 days. Mornings: 58, 66, 61, 70, 63, 59, 67, 64. Evenings on the same days: 64, 67, 66, 74, 64, 65, 69, 71.",
               "Write H₀ and H₁ before you look, and decide: two-sided or one-sided?",
               "Clear the practice sheet. Type the mornings in A1 to A8 and the evenings in B1 to B8. In C1 type `=B1-A1` and copy it down 7 rows. Then type the five formulas from Your turn 2 in E1 to E5: the mean and SD of the changes, t, the paired p-value (type 1) and the unpaired one (type 3). (In R: `t.test(evening, morning, paired = TRUE)`.)",
               "Compare the paired and the unpaired p-values.",
@@ -2515,7 +2515,7 @@ ICA.addUnit({
           {
             t: "Check a label",
             how: [
-              "Weigh 8 to 10 items that have the same printed weight (eggs from one box, tea bags, chocolates), on a kitchen scale. Or use these invented tea bags (label 2.0 g): 2.1, 1.9, 2.0, 1.8, 2.0, 1.9, 1.9, 2.0.",
+              "Weigh 8 to 10 items that have the same printed weight (eggs from one box, tea bags, chocolates), on a kitchen scale. Or use these practice weights for tea bags (label 2.0 g): 2.1, 1.9, 2.0, 1.8, 2.0, 1.9, 1.9, 2.0.",
               "Run a one-sample t-test against the label value: in R, `t.test(x, mu = 2)`; or in the sheet, compute t and use T.DIST.2T.",
               "For the tea bags you should get mean 1.95 g, t = −1.53, df = 7, p = 0.17: not significant at α = 0.05, and the 95% interval (1.87 to 2.03 g) includes the label’s 2.0 g. Write one sentence with the mean, the 95% interval and the p-value."
             ],
@@ -2570,7 +2570,7 @@ ICA.addUnit({
             {
               lead: "A chi-square test compares the table you observed with the table you would expect if two categorical variables were unrelated."
             },
-            "A library asks a random sample of 300 members their age group and how they prefer to be contacted (invented data). The result is a two-way table, or [[crosstab]] ({{crosstabs}}):",
+            "A library asks a random sample of 300 members their age group and how they prefer to be contacted (practice data). The result is a two-way table, or [[crosstab]] ({{crosstabs}}):",
             {
               table: [
                 [
@@ -2921,7 +2921,7 @@ ICA.addUnit({
           {
             t: "A café’s table",
             how: [
-              "A café records 200 orders (invented): before noon, 50 coffee, 30 tea, 20 juice; after noon, 35 coffee, 25 tea, 40 juice.",
+              "Suppose a café records 200 orders: before noon, 50 coffee, 30 tea, 20 juice; after noon, 35 coffee, 25 tea, 40 juice.",
               "In the practice sheet, build the observed table, the totals and the expected counts as in Your turn 1. Then the six contributions and χ², as in Your turn 2.",
               "Find the p-value with `=CHISQ.TEST(…)`. You should get χ² ≈ 9.77, df = 2, p ≈ 0.0076.",
               "Which cells contribute most? Write one sentence about what differs between morning and afternoon orders, without claiming a cause."
@@ -2987,7 +2987,7 @@ ICA.addUnit({
             },
             {
               ex: "x̄ = 3.5, ȳ = 62.17, sx = 1.871, sy = 8.305, r = 0.946\n\nSlope      b = r × sy ÷ sx = 0.946 × 8.305 ÷ 1.871 = 4.20\nIntercept  a = ȳ − b × x̄ = 62.17 − 4.20 × 3.5 = 47.47",
-              label: "Example (invented data)",
+              label: "Example (practice data)",
               mono: true
             },
             "sx and sy are the SDs of hours and scores. The line always passes through the point of means (3.5, 62.17).",
@@ -3794,7 +3794,7 @@ ICA.addUnit({
           body: [
             "The simplest fix is the [[bonferroni-correction|Bonferroni correction]]: with m tests, call a result significant only if p < α ÷ m. For 20 tests: 0.05 ÷ 20 = 0.0025. That keeps the FWER at or below 5%, whatever the relationship between the tests.",
             "**Holm’s method** (step by step) is a little less strict, and also keeps the FWER at or below 5%. Sort the p-values from smallest to largest. Compare the smallest with 0.05 ÷ m, the next with 0.05 ÷ (m − 1), then 0.05 ÷ (m − 2), and so on. Stop at the first p-value that fails: it and every larger one are not significant.",
-            "Example (invented): Hana’s team tests a new reading program on 10 outcomes, decided in advance. Their p-values, smallest first:",
+            "Suppose Hana’s team tests a new reading program on 10 outcomes, decided in advance. Their p-values, smallest first:",
             {
               ex: "Bonferroni: is p below 0.005?\nHolm: is p below its limit,\n0.05 ÷ (11 − rank)?\n\nRank  p      Bonf.  Holm\n1     0.001  yes    0.0050 yes\n2     0.004  yes    0.0056 yes\n3     0.006  no     0.0063 yes\n4     0.019  no     0.0071 stop\n5     0.031  no     no\n6     0.044  no     no\n7–10  0.09   no     no\n      to 0.78",
               label: "Hana’s 10 p-values",
@@ -4026,12 +4026,12 @@ ICA.addUnit({
         }
       ],
       apply: {
-        intro: "Correct an invented set of results. The second task is optional.",
+        intro: "Correct a practice set of results. The second task is optional.",
         tasks: [
           {
             t: "Correct a trial’s results",
             how: [
-              "A trial reports 6 pre-planned outcomes with p = 0.001, 0.009, 0.011, 0.025, 0.2 and 0.6 (invented).",
+              "Suppose a trial reports 6 pre-planned outcomes with p = 0.001, 0.009, 0.011, 0.025, 0.2 and 0.6.",
               "In the practice sheet, set up the p-values and ranks as in Your turn 3, with m = 6. Use `=A1<0.05/6`, `=A1<0.05/(7-B1)` and `=A1<=B1*0.05/6`.",
               "Count the results for each method. You should get Bonferroni 1, Holm 3 and BH 4.",
               "Write one report sentence that says how many outcomes were tested, which correction you used and why."
@@ -4556,7 +4556,7 @@ ICA.addUnit({
       levels: {
         starter: [
           "A sample gives you an estimate, such as an average loaf weight of 495.5 g. The [[standard-error|standard error]] (SE) says how much that estimate would typically change if you took another sample. For a mean it is **s ÷ √n**: the sample’s SD divided by the square root of the sample size.",
-          "A [[confidence-interval|confidence interval]] turns that into a range: estimate ± about 2 SEs. Lucía’s 12 loaves give 491.8 g to 499.2 g at 95% confidence.",
+          "A [[confidence-interval|confidence interval]] turns that into a range: estimate ± about 2 SEs. In our practice data, Lucía’s 12 loaves give 491.8 g to 499.2 g at 95% confidence.",
           "The 95% describes the **method**: intervals made this way capture the true value in about 95% of samples. A simulation of 20 samples typically shows about 19 hits and 1 miss.",
           {
             warn: "Don’t confuse the SE (precision of an average) with the SD (spread of individual values). And remember that an interval covers only chance in who was sampled, not bias."
@@ -4658,7 +4658,7 @@ ICA.addUnit({
         starter: [
           "A hypothesis test asks: **if nothing interesting were going on, how surprising would these data be?**",
           "You start with a [[null-hypothesis|null hypothesis]] (H₀), such as “the new guide makes no difference”. You measure how far the data are from what H₀ predicts with a [[test-statistic|test statistic]], such as the difference between two group averages. Then you work out how often a difference that big would happen by chance if H₀ were true. That share is the [[p-value]].",
-          "You can find it by shuffling. If the guide makes no difference, the labels “old” and “new” are arbitrary, so deal everyone’s times into new random groups thousands of times. In Amara’s data, only 2.1% of shuffles gave a gap as big as the real 3.5 minutes: p ≈ 0.021.",
+          "You can find it by shuffling. If the guide makes no difference, the labels “old” and “new” are arbitrary, so deal everyone’s times into new random groups thousands of times. In Amara’s practice data, only 2.1% of shuffles gave a gap as big as the real 3.5 minutes: p ≈ 0.021.",
           {
             key: "A small p-value says the data fit poorly with H₀. It doesn’t say how big or important the effect is."
           }
@@ -4780,7 +4780,7 @@ ICA.addUnit({
               ]
             ]
           },
-          "**Spreadsheets.** `T.TEST(range1, range2, tails, type)` in Excel, Google Sheets and LibreOffice Calc (semicolons in LibreOffice), and `TTEST(…)` with the same arguments in Numbers. tails is 1 or 2; type is 1 = paired, 2 = equal variances (pooled), 3 = unequal variances (Welch). The result is the p-value. Welch’s df is usually not a whole number, and apps may handle it slightly differently, so the last digits can differ (LibreOffice Calc uses the fractional df; for Amara’s data every version gives 0.020). There’s no one-sample type: compute t, then `T.DIST.2T(ABS(t), df)` (Numbers: `TDIST(ABS(t), df, 2)`).",
+          "**Spreadsheets.** `T.TEST(range1, range2, tails, type)` in Excel, Google Sheets and LibreOffice Calc (semicolons in LibreOffice), and `TTEST(…)` with the same arguments in Numbers. tails is 1 or 2; type is 1 = paired, 2 = equal variances (pooled), 3 = unequal variances (Welch). The result is the p-value. Welch’s df is usually not a whole number, and apps may handle it slightly differently, so the last digits can differ (LibreOffice Calc uses the fractional df; for Amara’s practice data every version gives 0.020). There’s no one-sample type: compute t, then `T.DIST.2T(ABS(t), df)` (Numbers: `TDIST(ABS(t), df, 2)`).",
           "**Software defaults.** R’s `t.test(x, y)` is Welch unless `var.equal = TRUE`. Python’s `scipy.stats.ttest_ind` is pooled unless `equal_var=False`. Always check which one you ran.",
           "**Conditions.** Independent observations; a roughly normal sampling distribution (fine for symmetric data without outliers, and increasingly fine for larger n by the central limit theorem); and a question about means.",
           "**Which test?** Decide from the design, not the results: the same cases measured twice, paired; one group against a benchmark, one-sample; two separate groups, Welch. Trying several and reporting the smallest p is a form of [[p-hacking]].",

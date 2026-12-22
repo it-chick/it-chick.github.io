@@ -1851,8 +1851,8 @@ ICA.addUnit({
     {
      "lead": "A Bulgarian reader named Zhani bought a house in England and found an old typewriter in a closet. It was a Maritsa, made in Plovdiv, Bulgaria."
     },
-    "Zhani described the find in 2019, in a comment on a Bulgarian news site: “I was glad, but also sad, because I know that all this is gone.”",
-    "The anthropologist Kristen Ghodsee tells the factory’s story. It began production in 1968, employed about 2,500 to 3,000 people and exported about 90% of its machines.",
+    "Zhani described the find in a comment on a 2019 photo essay on the Bulgarian site Pod Tepeto. The anthropologist Kristen Ghodsee quotes it: “I was glad, but also sad, because I know that all this is gone.”",
+    "Ghodsee also tells the factory’s story. It began production in 1968, employed about 2,500 to 3,000 people and exported about 90% of its machines.",
     "In the late 1990s the factory was privatized and then closed. More than 2,500 people lost their jobs. This lesson follows the world that made the Maritsa, and what came after it."
    ]
   },
@@ -2601,7 +2601,7 @@ ICA.addUnit({
       {t:"She has described Nazism correctly but not Italian fascism", why:"Nazism also kept private ownership under state direction."},
       {t:"She has confused fascism with liberal democracy", why:"Liberal democracy does not aim to abolish private property either."},
       {t:"Nothing; fascists and communists had the same goals", why:"Their goals were opposed: nation and, for Nazis, race, versus class."}]},
-    {id:"e2u12-cp03", lesson:"e2u12-l3", level:2, q:"In an invented country, a bank crisis makes the central bank cut the money supply, prices fall, and debts become harder to repay. Which period does this most resemble?", options:[
+    {id:"e2u12-cp03", lesson:"e2u12-l3", level:2, q:"In an imaginary country, a bank crisis makes the central bank cut the money supply, prices fall, and debts become harder to repay. Which period does this most resemble?", options:[
       {t:"The postwar boom of the 1950s and 1960s", why:"The boom had growth and rising prices, not falling money and prices."},
       {t:"The oil shock of 1973", why:"The oil shock brought rising prices, not falling ones."},
       {t:"The early Great Depression in the US", ok:true, why:"Right. Money and prices fell by nearly 30% from 1930 to 1933, making debts heavier."},
@@ -2621,17 +2621,17 @@ ICA.addUnit({
       {t:"It was still a colony in 1945, before becoming independent", ok:true, why:"Right. In 1960 alone, 17 new members joined, most of them newly independent African states."},
       {t:"The UN did not accept any members until 1960", why:"The UN had 51 members from 1945."},
       {t:"It refused to sign the Universal Declaration of Human Rights", why:"The UDHR was a General Assembly declaration, not a condition of membership."}]},
-    {id:"e2u12-cp07", lesson:"e2u12-l7", level:3, q:"An invented colony has many European settlers who own most of the farmland, and the ruling country calls it part of its homeland. Using Lessons 7 and 9, which path is most likely?", options:[
+    {id:"e2u12-cp07", lesson:"e2u12-l7", level:3, q:"An imaginary colony has many European settlers who own most of the farmland, and the ruling country calls it part of its homeland. Using Lessons 7 and 9, which path is most likely?", options:[
       {t:"A quick, negotiated handover after one election", why:"This was more common where there were few settlers, as in Ghana."},
       {t:"Independence granted automatically at the founding of the UN in 1945", why:"Very few colonies became independent in 1945, and none automatically."},
       {t:"No movement for independence at all", why:"Settler colonies such as Algeria and Kenya had strong movements."},
       {t:"A long struggle, possibly a war, and a minority that resists majority rule", ok:true, why:"Right. Algeria, Kenya and Rhodesia fit this pattern, as did South Africa’s white minority rule until 1994."}]},
-    {id:"e2u12-cp08", lesson:"e2u12-l8", level:2, q:"In about 1970, a state buys weapons from the Soviet Union, takes aid from the United States and attends Non-Aligned Movement summits. How should it be classified?", options:[
+    {id:"e2u12-cp08", lesson:"e2u12-l8", level:2, q:"Imagine that in about 1970 a state buys weapons from the Soviet Union, takes aid from the United States and attends Non-Aligned Movement summits. How should it be classified?", options:[
       {t:"As a member of the Warsaw Pact", why:"Buying weapons does not make a state a Warsaw Pact member."},
       {t:"As non-aligned, using both sides while staying out of the blocs", ok:true, why:"Right. Many non-aligned states took help from both superpowers."},
       {t:"As a NATO member", why:"Taking US aid does not make a state a NATO member."},
       {t:"As impossible, since no state in the Cold War ever dealt with both sides", why:"Many states, such as India and Egypt, dealt with both."}]},
-    {id:"e2u12-cp09", lesson:"e2u12-l9", level:1, q:"In an invented country, a 1950 law gives all adults the vote, but local officials make some groups pass hard reading tests first. Which US case from the lesson is most similar?", options:[
+    {id:"e2u12-cp09", lesson:"e2u12-l9", level:1, q:"In an imaginary country, a 1950 law gives all adults the vote, but local officials make some groups pass hard reading tests first. Which US case from the lesson is most similar?", options:[
       {t:"New Zealand’s Electoral Act of 1893", why:"That law gave women the vote; the lesson does not describe tests there."},
       {t:"Black women in the US South after 1920", ok:true, why:"Right. A right on paper was blocked in practice by local rules."},
       {t:"The Beijing Platform for Action", why:"That was an international plan, not a local voting barrier."},

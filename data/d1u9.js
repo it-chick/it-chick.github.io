@@ -881,7 +881,7 @@ ICA.addUnit({
     ]},
     {h:"Find the problems", body:[
       {h:"Your turn 1"},
-      "A town council made this graphic for its newsletter. Find **four** problems, and write a fix for each.",
+      "Imagine that a town council made this graphic for its newsletter. Find **four** problems, and write a fix for each.",
       {fig:'<svg viewBox="0 0 340 250"><rect class="d-panel" x="6" y="6" width="328" height="238" rx="6" stroke-width="1.5"/><text x="170" y="32" text-anchor="middle" font-weight="bold">Recycling is BOOMING!</text><path class="d-ink" d="M24 170 H150" stroke-width="2"/><text x="22" y="186" class="s">axis starts at 60%</text><rect class="d-soft" x="40" y="146" width="36" height="24" stroke-width="2"/><rect class="d-sage" x="96" y="74" width="36" height="96" stroke-width="2"/><text x="58" y="140" text-anchor="middle" class="s">62%</text><text x="114" y="68" text-anchor="middle" class="s">68%</text><text x="58" y="204" text-anchor="middle" class="s">2015</text><text x="114" y="204" text-anchor="middle" class="s">2025</text><rect class="d-lup" x="196" y="132" width="16" height="36" rx="4" stroke-width="2"/><rect class="d-lup" x="246" y="60" width="64" height="108" rx="12" stroke-width="2"/><text x="204" y="186" text-anchor="middle" class="s">2015</text><text x="278" y="186" text-anchor="middle" class="s">2025</text><text x="252" y="214" text-anchor="middle" class="s">bottles collected</text><text x="252" y="230" text-anchor="middle" class="s">(2 × more)</text></svg>', alt:"A newsletter graphic titled Recycling is BOOMING. On the left, a bar chart with an axis that starts at 60 percent: a short bar for 62 percent in 2015 and a very tall bar for 68 percent in 2025. On the right, two bottles for bottles collected, 2 times more: the 2025 bottle is about four times wider and three times taller than the 2015 bottle. Only the years 2015 and 2025 are shown. There is no source line.", cap:"A town’s recycling graphic. What would you change?"},
       "Answers are at the start of the next part."
     ]},
@@ -910,7 +910,7 @@ ICA.addUnit({
     ]},
     {h:"Redraw a picture honestly", body:[
       {h:"Your turn 2"},
-      "A bike shop sold **200** bikes in 2024 and **300** in 2025. Its poster shows a bicycle picture for each year, and the 2025 bicycle is drawn **1.5 times as wide and 1.5 times as tall**.",
+      "Imagine a bike shop that sold **200** bikes in 2024 and **300** in 2025. Its poster shows a bicycle picture for each year, and the 2025 bicycle is drawn **1.5 times as wide and 1.5 times as tall**.",
       {ol:[
         "Work out how many times bigger the 2025 bicycle **looks** (its area compared with the 2024 one).",
         "Work out the lie factor: the percent increase in the picture’s area divided by the percent increase in sales.",
@@ -926,7 +926,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u9-l6-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: an honest stat panel",
        prompt:"Make a square stat panel with three key numbers for a repair café, each with a symbol of the same size, a short label, and a source line.",
-       text:"**An honest stat panel.**\n\nA repair café wants a square post with its numbers for 2026:\n\n- **412** items brought in\n- **287** items fixed (that is **70%**)\n- **1.2 metric tons** of things kept out of the trash\n\n**Source line:** Source: Riverside Repair Café volunteer log, January–December 2026.\n\n1. Under **Page and grid**, set **Format** to **Square post**, and **Columns** to **3**. Make sure **Grid** is on.\n2. Add a headline that says what the numbers show, without overselling.\n3. In each column, put one symbol (for example **Wrench**, **Check mark** and **Leaf**), the number very large, and a short label under it.\n4. **Make all three symbols the same size.** Size shows importance here, not amount.\n5. Put the source line at the bottom, small but readable. Save.",
+       text:"**An honest stat panel.**\n\nImagine a repair café that wants a square post with its numbers for 2026:\n\n- **412** items brought in\n- **287** items fixed (that is **70%**)\n- **1.2 metric tons** of things kept out of the trash\n\n**Source line:** Source: Riverside Repair Café volunteer log, January–December 2026.\n\n1. Under **Page and grid**, set **Format** to **Square post**, and **Columns** to **3**. Make sure **Grid** is on.\n2. Add a headline that says what the numbers show, without overselling.\n3. In each column, put one symbol (for example **Wrench**, **Check mark** and **Leaf**), the number very large, and a short label under it.\n4. **Make all three symbols the same size.** Size shows importance here, not amount.\n5. Put the source line at the bottom, small but readable. Save.",
        rubric:["The three numbers are the largest text on the page","The three symbols are the same size","Each number has a label that says what it counts","The headline matches the data and doesn’t oversell","There is a source line with a date range"]},
       "A model is at the start of the next part."
     ]},
@@ -1043,7 +1043,7 @@ ICA.addUnit({
     ]},
     {h:"Plan an Isotype chart", body:[
       {h:"Your turn 1"},
-      "One Saturday, a library counted how its visitors arrived: **12 walked**, **8 came by bike** and **14 came by bus**.",
+      "Imagine that one Saturday, a library counted how its visitors arrived: **12 walked**, **8 came by bike** and **14 came by bus**.",
       {ol:[
         "If each symbol stands for **2 people**, how many symbols does each row need?",
         "If each symbol stands for **4 people**, how many does each row need? What do you do with a remainder?",
@@ -1076,7 +1076,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u9-l7-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: an Isotype chart",
        prompt:"Build an Isotype chart of how visitors came to the library, with rows of same-size symbols, a key, a title and a source line.",
-       text:"**An Isotype chart: how visitors came to the library.**\n\nData from one Saturday: **14** came by bus, **12** walked, **8** came by bike. **Each symbol = 2 visitors.**\n\n1. Under **Page and grid**, set **Format** to **Square post**. Make sure **Grid** is on, and set **Columns** to **8**, so each symbol gets its own column.\n2. **Bus row:** ＋ Symbol, choose **Bus**, Size about 90. Then **⧉ Duplicate** it and move each copy one column to the right, until the row has **7** buses.\n3. **Walk row:** below it, **6 Person** symbols. **Bike row:** below that, **4 Bicycle** symbols. All symbols the same size, every row starting at the same left edge.\n4. Give each row a short label at its left or above it, and one color for all the symbols.\n5. Add a title, the key “Each symbol = 2 visitors”, and a source line: “Library door count, one Saturday in May”. Save.",
+       text:"**An Isotype chart: how visitors came to the library.**\n\nPractice data from one Saturday: **14** came by bus, **12** walked, **8** came by bike. **Each symbol = 2 visitors.**\n\n1. Under **Page and grid**, set **Format** to **Square post**. Make sure **Grid** is on, and set **Columns** to **8**, so each symbol gets its own column.\n2. **Bus row:** ＋ Symbol, choose **Bus**, Size about 90. Then **⧉ Duplicate** it and move each copy one column to the right, until the row has **7** buses.\n3. **Walk row:** below it, **6 Person** symbols. **Bike row:** below that, **4 Bicycle** symbols. All symbols the same size, every row starting at the same left edge.\n4. Give each row a short label at its left or above it, and one color for all the symbols.\n5. Add a title, the key “Each symbol = 2 visitors”, and a source line: “Library door count, one Saturday in May”. Save.",
        rubric:["Each row has the right number of symbols (7, 6 and 4)","All symbols are the same size","All rows start at the same left edge","The key says what one symbol stands for","There is a title and a source line"]},
       "A model is at the start of the next part."
     ]},
@@ -1359,7 +1359,7 @@ ICA.addUnit({
         "A **short alt text** that names the graphic and its main point: “Diagram: renting a bike in three steps.”",
         "A **[[long-description|long description]]** nearby, in the page text, a caption or a linked page, with the details: the steps, the numbers, the routes."
       ]},
-      {ex:"Short: Isotype chart of how 34 visitors came to the library on Saturday; most came by bus.\nLong: 14 visitors came by bus, 12 walked and 8 came by bike. Each symbol stands for 2 visitors. Source: library door count, one Saturday in May.", label:"A short and a long description"},
+      {ex:"Short: Isotype chart of how 34 visitors came to the library on Saturday; most came by bus.\nLong: 14 visitors came by bus, 12 walked and 8 came by bike. Each symbol stands for 2 visitors. Source: library door count, one Saturday in May.", label:"Example: a short and a long description of the practice chart from lesson 7"},
       "For charts, a small table of the data is often the best long description. Data Literacy explains this in {{annotation-charts|Titles, annotation and accessible charts}}. For maps, give the route in words too: “From the gate, take the right-hand path; the café is the second building.”"
     ]},
     {h:"Write four text alternatives", body:[
@@ -1524,7 +1524,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Message: after looking, a reader knows what they may leave, what they may not leave, to check dates, and that the fridge is cleaned on Fridays.\nIcon set: solid style, one dark color, all the same size. Rule 1 Price tag (the label with the date), rule 2 Warning (no raw meat, fish or eggs), rule 3 Calendar (check the date), rule 4 People (volunteers clean on Fridays), contact Speech bubble. The Calendar has two short upright line pegs at the top, but it is mostly solid, so it fits.\nWeak pictures: the Price tag and the Warning are only loose associations, and lesson 1 showed that a lone Water drop is too open for “cleaning”. So every symbol gets its rule in words right beside it, and the key word of each rule is bold: “sealed and dated”, “No”, “Check the date”, “every Friday”.\nLayout: A4, 6 columns. Title and subtitle across the top. Four numbered rules as rows: a big number, a symbol in column 1, the words in columns 2–6. Contact line at the bottom.\nHierarchy: 1 title, 2 the four symbols and the rule words, 3 the contact line.\nAccessibility: symbols at least 3 : 1, text at least 4.5 : 1. Online: alt text “Community fridge rules” with the four rules as page text.", label:"Model plan"},
-      "Notice that the model chooses symbols from the lab’s solid group, so the set looks like one family, and that it admits which pictures are weak and lets the words carry them. A line set would work just as well. The mistake is mixing them, as many starting versions did."
+      "Notice that the model chooses symbols from the lab’s solid group, so the set looks like one family, and that it admits which pictures are weak and lets the words carry them. A line set would work just as well. The mistake is mixing them. Check whether your starting version does that."
     ]},
     {h:"Make the explainer again", body:[
       "Now return to the task from the very start of this unit. Use your plan. The lab will show your starting version beside this one.",
@@ -1553,7 +1553,7 @@ ICA.addUnit({
       "An example comparison is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Start: a star, a heart, a cup and a clock in four colors and sizes, the rules in one block of text, the title not much bigger than the rules. My tester remembered “something about food” and the Friday cleaning.\nFinal: one solid set in one color and size, numbered rows with the picture next to each rule, a clear title. My tester remembered all four rules after ten seconds.\nBiggest difference: one icon family and a picture next to each rule.\nStill to improve: the warning triangle says “careful”, not “no meat”. I would draw my own icon for rule 2 in Inkscape, in the same solid style.", label:"Example comparison from a learner"},
+      {ex:"Start: a star, a heart, a cup and a clock in four colors and sizes, the rules in one block of text, the title not much bigger than the rules. My tester remembered “something about food” and the Friday cleaning.\nFinal: one solid set in one color and size, numbered rows with the picture next to each rule, a clear title. My tester remembered all four rules after ten seconds.\nBiggest difference: one icon family and a picture next to each rule.\nStill to improve: the warning triangle says “careful”, not “no meat”. I would draw my own icon for rule 2 in Inkscape, in the same solid style.", label:"Example comparison"},
       "The last line of the example is a sign of real progress: seeing that a symbol is not quite right, and knowing how to fix it. Lessons 2, 3 and 8 give you the skills to draw your own."
     ]},
     {h:"Going further", body:[

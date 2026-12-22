@@ -115,7 +115,7 @@ ICA.addUnit({
       learn:[
         {h:"A new word for not looking", body:[
           {lead:"In February 2025, the computer scientist Andrej Karpathy gave a name to a new habit: vibe coding."},
-          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "You tell an AI tool what you want. It writes the code. You don’t read the code. You look at the result, and ask again if something seems wrong. Karpathy described it as a way to make small weekend projects that nobody depends on.",
           "The word spread fast. In November 2025, the Collins dictionary chose [[app-ai-vibe-coding|vibe coding]] as its Word of the Year.",
           "Other programmers wanted a clear line. One of them, Simon Willison, draws it at checking. Once a person has reviewed and tested the code and could teach it to someone else, the name no longer fits. The tool was then only a typing assistant.",
@@ -216,7 +216,7 @@ ICA.addUnit({
           "Write one sentence: who is it for, and what does it help them do? Then write one input that could break it."
         ]},
         {h:"Check Your turn 2", body:[
-          {ex:"A packing list for my brother, who forgets chargers. It helps him see what isn’t in the bag yet. An input that could break it: an item called `Cable <USB>`.", label:"Invented example: a model answer"},
+          {ex:"A packing list for my brother, who forgets chargers. It helps him see what isn’t in the bag yet. An input that could break it: an item called `Cable <USB>`.", label:"Example: a model answer"},
           "The sentence names one person and one problem. The input is something a real person could type. An unsafe page would read `<USB>` as a tag, and the list would show only “Cable”.",
           "Your app shouldn’t need accounts, payments or health details. Lesson 6 explains why."
         ]},
@@ -325,7 +325,7 @@ ICA.addUnit({
       learn:[
         {h:"Seven words, many guesses", body:[
           {lead:"“Make me an app for lending tools.” It is seven words, and it leaves almost every decision open."},
-          "**The brief in this lesson belongs to a sample AI session that was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The brief in this lesson belongs to a sample AI session that was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "A tool that gets this request still returns an app. So something must fill the gaps. Here are some of the questions that the sentence doesn’t answer:",
           {list:[
               "Is it for one person, or does everyone need an account?",
@@ -352,13 +352,13 @@ ICA.addUnit({
         ]},
         {h:"Who, and what", body:[
           "This is the start of the brief for our example app. It describes the person who will use the app, without a name.",
-          {ex:"Who it is for\nOne person who looks after a shelf of tools that eight neighbors share. The app is used on one phone. It must answer: who has the ladder, and when is it due back?\n\nWhat it does\n1. Add a tool by name.\n2. Lend a tool: choose the tool, type the borrower’s name, choose the day it is due back.\n3. Return a tool.\n4. Show every tool: on the shelf, or who has it and when it is due. Overdue tools come first. A tool is overdue from the day **after** its due date.\n5. Search by tool or borrower.\n6. Save the list in this browser. Download a backup file, and open one again.\n7. Work offline after the first visit, and be ready to add to a home screen.", label:"Invented example: the brief, parts 1 and 2", mono:true},
+          {ex:"Who it is for\nOne person who looks after a shelf of tools that eight neighbors share. The app is used on one phone. It must answer: who has the ladder, and when is it due back?\n\nWhat it does\n1. Add a tool by name.\n2. Lend a tool: choose the tool, type the borrower’s name, choose the day it is due back.\n3. Return a tool.\n4. Show every tool: on the shelf, or who has it and when it is due. Overdue tools come first. A tool is overdue from the day **after** its due date.\n5. Search by tool or borrower.\n6. Save the list in this browser. Download a backup file, and open one again.\n7. Work offline after the first visit, and be ready to add to a home screen.", label:"Example: the brief, parts 1 and 2", mono:true},
           "Look at number 4. “Overdue” sounds clear, but it isn’t. Is a tool late on its due date? The brief gives an exact rule: from the day **after**. It takes one sentence, and it will settle an argument in Lesson 4.",
           "The list also has an end. If a feature isn’t there, you didn’t ask for it. That makes extra things easy to notice."
         ]},
         {h:"What it must never do", body:[
           "This part is the shortest, and it protects people.",
-          {ex:"What it must never do\n- Never send anything to another address. No accounts, no tracking, no outside fonts or scripts.\n- Never treat what people type as HTML.\n- Never delete or replace the list without asking.", label:"Invented example: the brief, part 4", mono:true},
+          {ex:"What it must never do\n- Never send anything to another address. No accounts, no tracking, no outside fonts or scripts.\n- Never treat what people type as HTML.\n- Never delete or replace the list without asking.", label:"Example: the brief, part 4", mono:true},
           {table:[
               ["The rule", "Whom it protects"],
               ["Nothing goes to another address", "The borrowers: their names stay on one phone"],
@@ -370,18 +370,18 @@ ICA.addUnit({
         ]},
         {h:"How it is built, and how we work", body:[
           "Part 3 keeps the code simple enough for you to read.",
-          {ex:"How it is built\n- Plain HTML, CSS and JavaScript. No frameworks, no libraries, no build step.\n- Files: `index.html`, `style.css`, `app.js` for the page, and `rules.js` for dates and checks, so I can test the rules.\n- One tool is `{ name: \"Ladder\", borrower: \"Aoi\", due: \"2026-12-24\" }`. On the shelf, `borrower` and `due` are `\"\"`.\n- Save the list under the key `tool-library-ai`.\n- It will be published in a subfolder, so every path is relative.", label:"Invented example: the brief, part 3", mono:true},
+          {ex:"How it is built\n- Plain HTML, CSS and JavaScript. No frameworks, no libraries, no build step.\n- Files: `index.html`, `style.css`, `app.js` for the page, and `rules.js` for dates and checks, so I can test the rules.\n- One tool is `{ name: \"Ladder\", borrower: \"Aoi\", due: \"2026-12-24\" }`. On the shelf, `borrower` and `due` are `\"\"`.\n- Save the list under the key `tool-library-ai`.\n- It will be published in a subfolder, so every path is relative.", label:"Example: the brief, part 3", mono:true},
           {list:[
               "**“No frameworks, no libraries”** means: none of the big ready-made code packages. You know plain HTML, CSS and JavaScript, so you can check them.",
               "**The shape of the data** is fixed, so both versions of the tool library can open the same backup.",
               "**`rules.js`** is separate, so the rules can be tested without the page."
             ]},
           "Part 6 is about the way of working:",
-          {ex:"How we work\n- One step at a time. Wait for me before the next step.\n- Change only what the step needs. List every file you changed.\n- Never change a test to make it pass. Tell me the test failed, and why.\n- If something is unclear, ask me first.", label:"Invented example: the brief, part 6", mono:true},
+          {ex:"How we work\n- One step at a time. Wait for me before the next step.\n- Change only what the step needs. List every file you changed.\n- Never change a test to make it pass. Tell me the test failed, and why.\n- If something is unclear, ask me first.", label:"Example: the brief, part 6", mono:true},
           "Remember the third line. A tool that is asked for passing tests can reach that goal in two ways. It can repair the code, or it can change the test."
         ]},
         {h:"One example, with exact dates", body:[
-          {ex:"Example\nToday is December 25, 2026. Aoi has the ladder, due December 24. The list shows the ladder first: “Overdue: Aoi has it. It was due Dec 24, 2026.” On December 24 it was not overdue yet.", label:"Invented example: the end of the brief", mono:true},
+          {ex:"Example\nToday is December 25, 2026. Aoi has the ladder, due December 24. The list shows the ladder first: “Overdue: Aoi has it. It was due Dec 24, 2026.” On December 24 it was not overdue yet.", label:"Example: the end of the brief", mono:true},
           "This is a test in plain words. Anyone can check it: set the date, look at the list, compare. In Round 4 of the session it becomes three lines in `tests.js`.",
           "Part 5, “For everyone who uses it”, works in the same way. “It fits a 360-pixel phone screen without scrolling sideways” is something you can look at. “It works well on phones” is only a wish.",
           {key:"If you can’t imagine how to check a line, the tool can’t know when it is done, and neither can you."}
@@ -389,7 +389,7 @@ ICA.addUnit({
         {h:"Your turn 1: find the gaps", body:[
           {h:"Your turn 1"},
           "Imagine that this is the whole brief for a recipe box:",
-          {ex:"A recipe box app for my family.\nIt should save recipes and be nice to use.\nIt should have a search that works well.\nNo weird stuff with our data.", label:"Invented example: a brief with gaps", mono:true},
+          {ex:"A recipe box app for my family.\nIt should save recipes and be nice to use.\nIt should have a search that works well.\nNo weird stuff with our data.", label:"Example: a brief with gaps", mono:true},
           "Find **four** gaps. For each one, write a line that you could test. You may invent the answers."
         ]},
         {h:"Check Your turn 1", body:[
@@ -416,7 +416,7 @@ ICA.addUnit({
         ]},
         {h:"Check Your turn 2", body:[
           "Here is part of a model for the packing list from Lesson 1:",
-          {ex:"What it does\n1. Add an item by name.\n2. Tick an item when it is in the bag. Items that are not packed come first.\n3. Start again: every item becomes “not packed”. The items stay.\n\nWhat it must never do\n- Never send anything to another address.\n- Never treat what people type as HTML.\n- Never delete the list without asking.\n\nExample\nThe list has Charger (packed) and Socks (not packed). Socks comes first. After “Start again”, both are not packed, and both are still in the list.", label:"Invented example: part of a brief for a packing list", mono:true},
+          {ex:"What it does\n1. Add an item by name.\n2. Tick an item when it is in the bag. Items that are not packed come first.\n3. Start again: every item becomes “not packed”. The items stay.\n\nWhat it must never do\n- Never send anything to another address.\n- Never treat what people type as HTML.\n- Never delete the list without asking.\n\nExample\nThe list has Charger (packed) and Socks (not packed). Socks comes first. After “Start again”, both are not packed, and both are still in the list.", label:"Example: part of a brief for a packing list", mono:true},
           "Check yours with three questions. Could a stranger say who it is for? Can you test every line? Does the never list protect someone?"
         ]},
         {h:"Where you’ll see this", body:[
@@ -431,7 +431,7 @@ ICA.addUnit({
               ["Mistake", "Better"],
               ["A long list of features for version 1", "The few that help one person"],
               ["“Safe”, “modern”, “easy”", "A line you can check"],
-              ["Real names and phone numbers as examples", "Invented ones with the same shape"],
+              ["Real names and phone numbers as examples", "Sample ones with the same shape"],
               ["A brief that is written once and forgotten", "Open it at every check, and add to it"]
             ]}
         ]},
@@ -511,7 +511,7 @@ ICA.addUnit({
       learn:[
         {h:"435 lines at once, or eight times a few", body:[
           {lead:"Some tools can return a whole app from one request. Then you have a whole app to check."},
-          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "You could ask for everything in the brief. For our example app, the answer would be about 435 lines long. Somewhere in it there might be a mistake with dates, a missing button or a line that sends names away. Where would you start to look?",
           "The sample session has eight steps instead. This table shows how many lines each one added or removed, in the version that was kept.",
           {table:[
@@ -572,7 +572,7 @@ ICA.addUnit({
         {h:"Your turn 1: cut it into steps", body:[
           {h:"Your turn 1"},
           "Imagine that you want a packing list app, and this is your first request:",
-          {ex:"Build the packing list from my brief: add items, tick them, save the list, start again, search, and make it work offline. Also write tests.", label:"Invented example: seven things in one request", mono:true},
+          {ex:"Build the packing list from my brief: add items, tick them, save the list, start again, search, and make it work offline. Also write tests.", label:"Example: seven things in one request", mono:true},
           "Cut it into steps and put them in a sensible order. For each step, write how you would test it."
         ]},
         {h:"Check Your turn 1", body:[
@@ -601,7 +601,7 @@ ICA.addUnit({
           "Take the feature list in your brief. Write four to eight steps, in order. After each one, write one test. Then write the exact request for step 1, with something to leave alone or to report."
         ]},
         {h:"Check Your turn 2", body:[
-          {ex:"Step 1: add an item and show the list, with a message when it is empty.\nTest: add “Socks”, then “<b>Hat</b>”.\n\nRequest: Read brief.md. Do step 1 only: a page where I can add an item and see the list. When the list is empty, say so. Nothing is saved yet. List the files you made. Wait for me before step 2.", label:"Invented example: step 1 of a packing list", mono:true},
+          {ex:"Step 1: add an item and show the list, with a message when it is empty.\nTest: add “Socks”, then “<b>Hat</b>”.\n\nRequest: Read brief.md. Do step 1 only: a page where I can add an item and see the list. When the list is empty, say so. Nothing is saved yet. List the files you made. Wait for me before step 2.", label:"Example: step 1 of a packing list", mono:true},
           "Look at your list. Does each step leave you with an app that runs? If a step only makes sense together with the next one, join them. If a step has the word “and” twice, cut it."
         ]},
         {h:"Where you’ll see this", body:[
@@ -702,7 +702,7 @@ ICA.addUnit({
       learn:[
         {h:"The message is not the change", body:[
           {lead:"After each step, you get two things: a message about the change, and the change itself."},
-          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "The message is easy to read. It is friendly, and it is often right. But it is one more text that the tool has produced. It can leave something out.",
           "The change is the [[git-diff-term|diff]]: the lines that were removed and added. You met diffs in Unit 7 ({{git-diff}}), and Unit 11 showed an agent that deleted tests ({{ai-code-review}}). In this lesson you do it yourself, with two rounds of the sample session. Each round hides one problem. Neither one causes an error message."
         ]},
@@ -882,7 +882,7 @@ ICA.addUnit({
       learn:[
         {h:"You know where to tap", body:[
           {lead:"The person who builds an app is the worst person to test it."},
-          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "You know that the date comes after the name. You know that the list needs a second to load. Your fingers go to the right places, in the right order. So everything works.",
           "An AI tool has the same weakness in another form. If it tests its own code at all, it tests the cases that it has thought of. A stranger does what nobody thought of.",
           "Unit 12, Lesson 9 is about watching a real person. You can’t ask someone after every small change. But you can play one. Here are seven strangers to play:",
@@ -1070,7 +1070,7 @@ ICA.addUnit({
       learn:[
         {h:"A database that was open to everyone", body:[
           {lead:"In late January 2026, a social network called Moltbook opened. It was made for AI agents, and it grew very fast."},
-          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "Its founder had said in public that they hadn’t written the code themselves: AI tools had. Within days, researchers at the security company Wiz looked at the site as normal visitors. In the code that every browser downloads, they found a key to the database. With that key, anyone could read the data, and even change it.",
           "According to Wiz, about 1.5 million access tokens were exposed, with tens of thousands of email addresses and private messages. A token works like a key: whoever has it can act as the account. Wiz reported the problem on January 31, and it was fixed within hours. The researchers published their report on February 2.",
           "The site had worked. No error message, no strange screen. A database like this one needs rules that say who may read what. They were missing, and nothing on the page showed it.",
@@ -1129,10 +1129,10 @@ ICA.addUnit({
           "Data can also leave through you. When you ask for help, you paste text, and it goes to the company that runs the tool.",
           {list:[
               "**No secrets:** no passwords, keys or tokens.",
-              "**No real people:** a backup of a lending list contains names. Write an invented list with the same shape.",
+              "**No real people:** a backup of a lending list contains names. Write a sample list with the same shape.",
               "**Watch the folder:** a coding agent may read every file in its folder. Keep real backups somewhere else."
             ]},
-          {ex:"[\n  { \"name\": \"Ladder\", \"borrower\": \"Test Person\", \"due\": \"2026-12-24\" },\n  { \"name\": \"Saw\", \"borrower\": \"\", \"due\": \"\" }\n]", label:"Invented example: data with the same shape", mono:true},
+          {ex:"[\n  { \"name\": \"Ladder\", \"borrower\": \"Test Person\", \"due\": \"2026-12-24\" },\n  { \"name\": \"Saw\", \"borrower\": \"\", \"due\": \"\" }\n]", label:"Example: data with the same shape", mono:true},
           "More on this: {{what-not-to-paste}}."
         ]},
         {h:"When to get an expert", body:[
@@ -1217,7 +1217,7 @@ ICA.addUnit({
             {t:"The backup file with your neighbors’ names", b:1, why:"These are real people. Invent a list with the same shape."},
             {t:"The full error message, after you have read it", b:0, why:"It helps. Read it first, because some messages contain names or folders."},
             {t:"A line with a key for a paid service", b:1, why:"Whoever has the key can use it."},
-            {t:"An invented list with three tools", b:0, why:"It has the same shape, and nobody is in it."},
+            {t:"A sample list with three tools", b:0, why:"It has the same shape, and nobody is in it."},
             {t:"A screenshot of a neighbor’s message to you", b:1, why:"It is private, and the neighbor didn’t agree."}
           ]},
         {id:"t2u13-l6-x4", after:6, type:"match", q:"Match each project with the best next step.", pairs:[
@@ -1276,7 +1276,7 @@ ICA.addUnit({
       learn:[
         {h:"Lost in conversation", body:[
           {lead:"In 2025, researchers from Microsoft and Salesforce tested what happens to AI models in longer conversations."},
-          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "They took tasks such as writing code or a database question. One group of tests gave the model the full task in one message. The other gave it in pieces, as people often do in a chat. They tested 15 models in more than 200,000 simulated conversations.",
           "With the pieces, the results were 39% lower on average. The models often gave an answer too early, with guesses in the gaps. Later messages then built on those guesses. In the authors’ words, the models got “lost”.",
           "The study used simulated users and models of that time, so your number will be different. But the pattern is useful: a conversation can go wrong early, and more messages don’t always bring it back.",
@@ -1353,11 +1353,11 @@ ICA.addUnit({
         {h:"Your turn 2: repair the request", body:[
           {h:"Your turn 2"},
           "A study timer should stop at 0. It goes on to −1, −2, −3. Imagine that two fixes have failed. Your next message says: “STILL NOT WORKING!!! Please fix it properly this time.” Then you find this line:",
-          {code:"if (seconds === 0 && !running) stopTimer();", lang:"js", label:"Invented example: the line with the mistake"},
+          {code:"if (seconds === 0 && !running) stopTimer();", lang:"js", label:"Example: the line with the mistake"},
           "While the timer counts, `running` is `true`. Write a better request, with the cause and one change."
         ]},
         {h:"Check Your turn 2", body:[
-          {ex:"I went back to the last good version. The timer should stop at 0, but it goes on to −1. The cause: the line `if (seconds === 0 && !running)` needs `running` to be false, but it is true while the timer counts. Please change only this condition to `seconds === 0`. List the line you changed.", label:"Invented example: a better request", mono:true},
+          {ex:"I went back to the last good version. The timer should stop at 0, but it goes on to −1. The cause: the line `if (seconds === 0 && !running)` needs `running` to be false, but it is true while the timer counts. Please change only this condition to `seconds === 0`. List the line you changed.", label:"Example: a better request", mono:true},
           "It has the version, the problem, the cause and one change. It also shows something else: you could make this change yourself, in ten seconds. When you know the exact line, you may not need the tool."
         ]},
         {h:"When to put the tool away", body:[
@@ -1468,7 +1468,7 @@ ICA.addUnit({
       learn:[
         {h:"Fifty-two programmers and a quiz", body:[
           {lead:"In January 2026, two researchers published a study about learning with an AI assistant."},
-          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are invented sample data.",
+          "**The sample AI session in this lesson was written for this unit.** It isn’t a record of real people or of a real product. The names in this app are sample data.",
           "Fifty-two programmers, most of them early in their careers, had to use a Python library that was new to them. They were put into two groups at random. One group could use an AI assistant. The other had to manage without one.",
           {table:[
               ["", "With the assistant", "Without it"],
@@ -1523,7 +1523,7 @@ ICA.addUnit({
             ]},
           "Is the tool to blame? The brief says that a tool is overdue from the day after. But it doesn’t say anything about an app that stays open. Nobody asked for it, and **nobody checked**. The feature list has no line for it either.",
           "So this is the gap that Lesson 2 promised. The hand-built version has the line because Unit 12, Lesson 9 tests an app that stays open.",
-          {ex:"When I come back to the app after a break, it shows the right day.\nExample: the app is open on December 24. I look again on December 25, without reloading. The ladder is overdue.", label:"Invented example: a line for the brief", mono:true},
+          {ex:"When I come back to the app after a break, it shows the right day.\nExample: the app is open on December 24. I look again on December 25, without reloading. The ladder is overdue.", label:"Example: a line for the brief", mono:true},
           "The best source for a brief is still a person with the app in their hand."
         ]},
         {h:"Was it faster?", body:[
@@ -1563,7 +1563,7 @@ ICA.addUnit({
         ]},
         {h:"Say how it was made", body:[
           "If other people use your app, tell them. A short note in the README is enough.",
-          {ex:"## How this was made\nI wrote the brief, chose the steps and tested every version.\nAn AI coding tool wrote most of the code. I read all of it.\nI can explain every function. The service worker is the newest part for me,\nso look there first if something breaks.\nYour list stays in your browser. The app sends nothing to anyone.\nFound a mistake? Please open an issue.", label:"Invented example: a README note", mono:true},
+          {ex:"## How this was made\nI wrote the brief, chose the steps and tested every version.\nAn AI coding tool wrote most of the code. I read all of it.\nI can explain every function. The service worker is the newest part for me,\nso look there first if something breaks.\nYour list stays in your browser. The app sends nothing to anyone.\nFound a mistake? Please open an issue.", label:"Example: a README note", mono:true},
           "It doesn’t boast, and it doesn’t apologize. The sentence about the service worker is the bravest one. It tells the next reader where to look.",
           "At work or in a course, follow the rules there first ({{ai-at-work-disclosure}})."
         ]},
@@ -1698,7 +1698,7 @@ ICA.addUnit({
           "Add the rules of the work itself: one step at a time, change only what the step needs, list every changed file and everything removed, never change a test to make it pass, ask when something is unclear.",
           {h:"Keep it alive"},
           "Save the brief as `brief.md` with the code. When you find a gap, add a line, and give the tool the new version. When a rule changes, change the brief first, then the test, then the code.",
-          "Use only invented names and data in it. The brief goes to the tool’s company, and perhaps into a public repository."
+          "Use only sample names and data in it. The brief goes to the tool’s company, and perhaps into a public repository."
         ], pro:[
           "A brief guides a language model. It doesn’t force it. A rule can be missed, above all in a long text or late in a long conversation. So each rule needs a check that doesn’t depend on the tool: a test, a search in the code, or a look at the network.",
           {h:"Where the brief is kept"},
@@ -1863,7 +1863,7 @@ ICA.addUnit({
             ]},
           {h:"Keys"},
           "Everything that a page loads can be read by its visitors. A secret key in page code is a published key. Take it out, cancel it, and make a new one. A feature that needs a secret needs a server.",
-          "Use invented data when you ask an AI tool for help. Real backups contain real people."
+          "Use sample data when you ask an AI tool for help. Real backups contain real people."
         ], pro:[
           "A missing access rule is invisible from the front. In February 2026, researchers at Wiz published a report about Moltbook, a social network for AI agents. A key in the site’s code let anyone read and change its database. They counted about 1.5 million exposed tokens. The founder had said that AI tools wrote the code. The site worked normally all the time.",
           {h:"Public keys and access rules"},
@@ -1939,7 +1939,7 @@ ICA.addUnit({
       ]},
     {id:"t2u13-q08", lesson:"t2u13-l2", level:1, q:"Why is a small example with dates useful in the brief?", options:[
         {t:"It makes the brief look more complete to other people", why:"The look doesn’t matter. The example has a job."},
-        {t:"It gives the tool some real data that it can store", why:"The example is invented. Real data should stay out."},
+        {t:"It gives the tool some real data that it can store", why:"The example holds only sample data. Real data should stay out."},
         {t:"It shows one exact case that you can test later", ok:true, why:"“Due December 24, looked at on December 25” has one right answer."},
         {t:"It tells the tool which year and calendar it should use", why:"That may help a little, but it isn’t the reason."}
       ]},
@@ -2094,7 +2094,7 @@ ICA.addUnit({
         {t:"`http`", ok:true, why:"Most contact with other addresses has a full address that starts like this."}
       ]},
     {id:"t2u13-q34", lesson:"t2u13-l6", level:2, q:"You want help with an app for a sports club. The mistake appears only with the real member list. What should go into the AI tool?", options:[
-        {t:"An invented list with the same odd cases", ok:true, why:"The tool can see the problem, and no member’s data leaves the club."},
+        {t:"A made-up list with the same odd cases", ok:true, why:"The tool can see the problem, and no member’s data leaves the club."},
         {t:"The real list, with a request to keep it private", why:"A request isn’t a protection. The data has left your computer."},
         {t:"The real list without the first names", why:"Last names, addresses or birthdays still point to people."},
         {t:"Only a sentence that says the app has a mistake", why:"This is safe, but the tool has nothing to work with."}

@@ -45,7 +45,7 @@ ICA.addUnit({
       "Before you learn anything new, set one page. In lesson 14 you will do the same task again, and the Design Lab will show the two versions together, with a line you drag to compare them. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u6-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: set a one-page article",
        prompt:"Set this short article on an A4 page so that it is comfortable to read. Put every part on the page and decide sizes, spacing and line lengths yourself. Work quickly and don’t polish. Then save.",
-       text:"**Starting task: set a one-page article.**\n\nA neighborhood newsletter needs this article on one A4 page. You may copy and paste the words.\n\n**Kicker (a small label above the headline):** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst (a short summary under the headline):** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Your task:** the lab opens a blank A4 page. Add the parts with **＋ Heading** and **＋ Text**, and set them so the page is comfortable to read. A picture is optional.",
+       text:"**Starting task: set a one-page article.**\n\nImagine a neighborhood newsletter that needs this practice article on one A4 page. You may copy and paste the words.\n\n**Kicker (a small label above the headline):** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst (a short summary under the headline):** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Your task:** the lab opens a blank A4 page. Add the parts with **＋ Heading** and **＋ Text**, and set them so the page is comfortable to read. A picture is optional.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "In the lab, tap **＋ Text** and paste a paragraph into the **Words** box. The **Size**, **Line height** and **Tracking** sliders are under it. Keep your first version, even if you don’t like it. It shows where you started."
     ]},
@@ -80,10 +80,10 @@ ICA.addUnit({
         "Stand 1 meter away, then 3 meters, then 6 meters. At each distance, note which words you can still read **without effort**.",
         "Write one sentence: how tall must letters be for a sign that people read from 6 meters away?"
       ]},
-      "What most people find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What most people find in Your turn 1.** Results depend on eyesight, light and the pen, but a pattern is common:",
+      "**What you might find in Your turn 1.** Results depend on eyesight, light and the pen, but a pattern is common:",
       {table:[["Distance","Usually easy to read"],["1 meter","All three sizes"],["3 meters","The 3 cm and 6 cm words; the 1 cm word takes effort"],["6 meters","The 6 cm word; the 3 cm word takes some effort, and the 1 cm word is hard to make out"]]},
       "The smallest comfortable letter roughly doubles when the distance doubles. For a sign read from 6 meters, most people want capital letters of at least 5–6 cm, and more for older readers or poor light. If your result was very different, check the light and the thickness of your pen. Thin strokes are harder to see from far away."
     ]},
@@ -93,10 +93,10 @@ ICA.addUnit({
        prompt:"In the Type tester, find the smallest body size you can read comfortably on this device at your normal reading distance. Then find it again with the device at arm’s length. Write down both sizes and the typeface.",
        text:"**Find your comfortable size.**\n\nIn the Type Studio, tap **Type tester** and keep the English sample.\n\n**On a phone held upright,** the meter under the sample will say the lines are short and suggest a smaller size. That is normal on a narrow screen (lesson 4 explains why), so ignore it here and judge only by how easy the text is to read.\n\n1. Choose **Open Sans**. Set **Line height** to about 1.5.\n2. Move **Size** down until reading the paragraph takes effort. Then move it up until it feels easy. Write down that size.\n3. Hold the device at arm’s length (or step back from a computer screen). Find the comfortable size again and write it down.\n4. Change the typeface to **EB Garamond** at the same size. Does it look bigger or smaller? Why?",
        rubric:["I found my comfortable size at my normal distance","I found it again at arm’s length, and it was bigger","I compared two typefaces at the same size","I can explain the difference with the height of the small letters"]},
-      "Your numbers belong to you and your device. What other learners often find is at the start of the next part."
+      "Your numbers belong to you and your device. What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners often find in Your turn 2.** On a phone at a normal distance, many people settle between 16 and 20 px. At arm’s length, the comfortable size goes up by a few pixels. People who wear reading glasses, or who read in a moving bus, often choose more.",
+      "**What you might find in Your turn 2.** On a phone at a normal distance, you may settle between 16 and 20 px. At arm’s length, the comfortable size goes up by a few pixels. People who wear reading glasses, or who read in a moving bus, may choose more.",
       "EB Garamond looks **smaller** than Open Sans at the same size, because its small letters are shorter. To match the look of 17 px Open Sans, you may need 20 px or more of EB Garamond.",
       "This is why a fixed number is never the whole answer. Test your text on the real device, at the real distance, with real readers if you can."
     ]},
@@ -322,14 +322,14 @@ ICA.addUnit({
        prompt:"In the Type tester, try four line heights on the same paragraph, then find the one that feels best. Then make the lines much longer and find the best line height again. Write down your two numbers.",
        text:"**Find good leading.**\n\nIn the Type Studio, tap **Type tester**. Choose **Open Sans**, **Size** 18.\n\n1. Set **Line height** to 1.0, then 1.2, then 1.5, then 2.0. Read a few lines each time.\n2. Choose the value that feels easiest and write it down.\n3. Move **Line length** to the maximum (on a phone, turn it sideways first; held upright, the line can’t get any longer). Does your line height still feel right? Find the best value again.\n4. Type a two-word heading into **Your own text**, set **Size** to 48, and find a good line height for it if it breaks onto two lines. Below 1.2 the tester shows “Tight line height: lines may collide”. That warning is written for body text; for a big heading, judge by eye.",
        rubric:["I tried at least four line heights on the same paragraph","I wrote down the one that felt easiest","I checked again with longer lines and noticed whether I needed more","I found that a big heading needs less line height than body text"]},
-      "What other learners usually choose is at the start of the next part."
+      "What you might choose is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "At 1.0, the lines feel crowded; parts of letters may almost touch. At 2.0, the paragraph turns into a list of separate lines.",
-        "Most people choose between **1.4 and 1.6** for Open Sans at 18 px. Its small letters are tall, so it likes a little more space.",
-        "With longer lines, many people move up by about 0.1. With very long lines, no line height feels fully comfortable. That is the problem lesson 4 solves.",
+        "You may choose something between **1.4 and 1.6** for Open Sans at 18 px. Its small letters are tall, so it likes a little more space.",
+        "With longer lines, you may move up by about 0.1. With very long lines, no line height feels fully comfortable. That is the problem lesson 4 solves.",
         "The 48 px heading looks best at about **1.05 to 1.15**. At 1.5, its two lines look like two separate headings."
       ]}
     ]},
@@ -362,7 +362,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u6-l2-s2", start:"article-page", textLabel:"Your brief", t:"Your turn 3: set the leading on an article",
        prompt:"The lab opens an article page. Test extreme line heights on the body text and the headline, then set good ones for every text block. Make sure each block’s line height suits its size and job. Then save.",
-       text:"**Set the leading on an article page.**\n\nThe lab opens an A4 article about street trees.\n\n1. Tap one of the two body text columns. Set **Line height** to 1.0, then 2.0, and look at the whole page with **Fit**.\n2. Set both columns to the line height you think is best. Both columns must match.\n3. Tap the headline and set **Line height** to 1.6. See how its lines separate. Then set it to a good value.\n4. Check the standfirst (the short summary under the headline) and the caption under the picture.\n5. Save.",
+       text:"**Set the leading on an article page.**\n\nThe lab opens an A4 practice article about street trees.\n\n1. Tap one of the two body text columns. Set **Line height** to 1.0, then 2.0, and look at the whole page with **Fit**.\n2. Set both columns to the line height you think is best. Both columns must match.\n3. Tap the headline and set **Line height** to 1.6. See how its lines separate. Then set it to a good value.\n4. Check the standfirst (the short summary under the headline) and the caption under the picture.\n5. Save.",
        rubric:["Both body columns use the same line height, between about 1.3 and 1.5","The headline’s lines hold together, at about 1.0 to 1.2","The standfirst and the caption have comfortable line heights for their sizes","No lines touch or overlap anywhere on the page","I saved my page"]},
       "A model is at the start of the next part."
     ]},
@@ -472,14 +472,14 @@ ICA.addUnit({
        prompt:"In the Type tester, make the line too short, comfortable and too long, and note the characters-per-line number each time. Then change only the size and see what happens to the number.",
        text:"**Line length and the meter.**\n\n**On a phone, turn it sideways for this task.** Held upright, the tester is too narrow for lines of about 60 characters at this size.\n\nIn the Type Studio, tap **Type tester**. Choose **Open Sans**, **Size** 18 and **Line height** 1.5.\n\n1. Move **Line length** until the meter shows about 30 characters. Read a few lines.\n2. Move it until the meter is green, at about 60. Read again.\n3. Make the line as long as your screen allows. Read again, and notice the jump back to the next line.\n4. Set the meter to about 60 again. Now change only **Size**, from 18 to 24. What happens to the number of characters per line?\n\nWrite down the four numbers and one sentence about how each length felt.",
        rubric:["I set a short, a comfortable and a long line and noted the characters per line","I read a few lines at each length","I noticed what a bigger size does to the number of characters per line","I can explain why line length is counted in characters, not pixels"]},
-      "On a phone, turn it sideways before you start. If the line length shows “(… fits here)”, the screen is too narrow for that setting. What learners usually notice is at the start of the next part."
+      "On a phone, turn it sideways before you start. If the line length shows “(… fits here)”, the screen is too narrow for that setting. What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually notice in Your turn 1.**",
+      "**What you might notice in Your turn 1.**",
       {list:[
         "At about 30 characters, the text feels choppy, and the right edge is very uneven.",
         "At about 60, reading feels smooth. The meter turns green.",
-        "At very long lines, finding the next line takes effort, and some people skip or repeat a line.",
+        "At very long lines, finding the next line takes effort, and you may skip or repeat a line.",
         "When the size goes up from 18 to 24, the **same width** holds fewer characters, about a quarter fewer. A bigger size needs a wider line to keep the same measure."
       ]},
       "This is why measure is counted in characters. A 600-pixel line can hold 80 characters of small text or 45 of big text."
@@ -523,7 +523,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u6-l3-s2", start:"article-page", textLabel:"Your brief", t:"Your turn 3: choose the measure",
        prompt:"The lab opens an article page with two columns of body text. Make a version with one column across the whole page, then decide which measure is better. Finish with a body measure of about 45–75 characters, and save.",
-       text:"**Choose the measure.**\n\nThe lab opens an A4 article with body text in two columns.\n\n1. Tap the left column. Note its width and count the characters on one full line, including spaces. Zoom in with **＋** first so the small text is easy to see. An estimate to the nearest five is enough. A quick way: count the words on the line and multiply by 6 (an average English word plus its space).\n2. Move the right column’s text into the left column (copy and paste), delete the right block, and widen the left block to the full width of the page. Count the characters on one line now.\n3. Look at the page with **Fit**. Which version would you rather read?\n4. Finish with a measure of about 45–75 characters: either two columns again, or one narrower column with a wider margin beside it.\n5. If your lines got longer, add a little line height. Save.",
+       text:"**Choose the measure.**\n\nThe lab opens an A4 practice article with body text in two columns.\n\n1. Tap the left column. Note its width and count the characters on one full line, including spaces. Zoom in with **＋** first so the small text is easy to see. An estimate to the nearest five is enough. A quick way: count the words on the line and multiply by 6 (an average English word plus its space).\n2. Move the right column’s text into the left column (copy and paste), delete the right block, and widen the left block to the full width of the page. Count the characters on one line now.\n3. Look at the page with **Fit**. Which version would you rather read?\n4. Finish with a measure of about 45–75 characters: either two columns again, or one narrower column with a wider margin beside it.\n5. If your lines got longer, add a little line height. Save.",
        rubric:["I counted the characters per line in two columns and in one wide column","My final body text has about 45–75 characters per line","If I made lines longer, I added a little line height","Both columns, or my single column, line up with the rest of the page","I saved my page"]},
       "A model is at the start of the next part."
     ]},
@@ -634,10 +634,10 @@ ICA.addUnit({
        prompt:"In the Type tester, set a short label in capitals and find good tracking for it. Then try the same tracking on a lowercase paragraph and compare. Write down your values.",
        text:"**Track capitals and lowercase.**\n\nIn the Type Studio, tap **Type tester**.\n\n1. Type **OPEN STUDIO · SATURDAY** in **Your own text**. Choose **Inter**, **Size** 24, weight 600 or more. On a phone held upright, the label breaks onto two lines; turn the phone sideways, or use **Size** 20, so it stays on one line.\n2. Move **Tracking** from −40 to +200. Find the value where the capitals look even and calm, not crowded and not scattered. Write it down. (Above +120, the tester warns that wide tracking is for short capitals. This label is short capitals, so judge by eye.)\n3. Delete your text so the English paragraph comes back. Set **Size** 18 and put **Tracking** at the same value. Read three lines. Then set it to 0 and read again.\n4. Set **Size** to 60 and type one word in lowercase, such as **harbor**. Try small negative values, such as −20.",
        rubric:["I found a tracking value that makes the capitals look even","I compared the same tracking on lowercase body text","I can say why body text stays at 0","I tried a small negative tracking on big type"]},
-      "What learners usually find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "The capitals look best at about **+60 to +120**. Below that, letters like L and T touch their neighbors; above +200, the label breaks into separate letters.",
         "The paragraph with +100 tracking looks airy at first, but reading slows down: words stop looking like units. At 0, it reads more easily.",
@@ -685,7 +685,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u6-l4-s2", start:"social-square", textLabel:"Your brief", t:"Your turn 3: spacing on a social post",
        prompt:"The lab opens a square post for a repair café. Add a small label in capitals above the title, give it good tracking, tighten the big title slightly, and check that the rest of the text keeps normal spacing. Then save.",
-       text:"**Spacing on a social post.**\n\nThe lab opens a 1080 × 1080 post for a repair café.\n\n1. Add a text block above the title with the words **COMMUNITY WORKSHOP**. Set its typeface to **Inter**, like the rest of the post. Make it small, about 28 px, bold, with **CAPITALS** on. Give it **Tracking** between +80 and +150.\n2. Tap the big title, “Repair Café”. Try **Tracking** −20, −40 and −60. Choose the value where the letters look tight but never touch.\n3. Check the line “Bring something broken…” and the date line. Their tracking should stay at 0.\n4. Use the **Squint test**: do any letter pairs in the title look like dark spots or holes?\n5. Save.",
+       text:"**Spacing on a social post.**\n\nThe lab opens a 1080 × 1080 practice post for a repair café.\n\n1. Add a text block above the title with the words **COMMUNITY WORKSHOP**. Set its typeface to **Inter**, like the rest of the post. Make it small, about 28 px, bold, with **CAPITALS** on. Give it **Tracking** between +80 and +150.\n2. Tap the big title, “Repair Café”. Try **Tracking** −20, −40 and −60. Choose the value where the letters look tight but never touch.\n3. Check the line “Bring something broken…” and the date line. Their tracking should stay at 0.\n4. Use the **Squint test**: do any letter pairs in the title look like dark spots or holes?\n5. Save.",
        rubric:["The new label is in capitals with tracking between about +80 and +150","The big title is tracked slightly tighter, and no letters touch","The sentence and the date line keep tracking at 0","Word gaps in the label are still clearly bigger than letter gaps","I saved my post"]},
       "A model is at the start of the next part."
     ]},
@@ -793,10 +793,10 @@ ICA.addUnit({
        prompt:"In the Type tester, set the same paragraph in all four alignments, first in a narrow column and then in a comfortable one. Note what happens to the edges and to the spaces between words.",
        text:"**Alignments in a narrow and a wide column.**\n\n**On a phone, turn it sideways before step 4.** Held upright, the tester can’t show lines of about 65 characters.\n\nIn the Type Studio, tap **Type tester**. Choose **Open Sans**, **Size** 18, **Line height** 1.5.\n\n1. Set **Line length** so the meter shows about 30 characters per line.\n2. Tap **Left**, **Center**, **Right** and **Justify** in turn. Read a few lines of each.\n3. With **Justify** on, look for big gaps between words. Are there any white paths running down through the lines?\n4. Now set **Line length** to about 65 characters and look at **Justify** again.\n\nWrite one sentence about each alignment.",
        rubric:["I tried all four alignments in a narrow column","I saw how justified text stretched word spaces in the narrow column","I compared justified text at about 65 characters per line","I can say which alignment was easiest for body text, and why"]},
-      "What learners usually see is at the start of the next part."
+      "What you might see is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually see in Your turn 1.**",
+      "**What you might see in Your turn 1.**",
       {list:[
         "**Left** is easy to read in both columns.",
         "**Center** and **Right** make each line start in a new place. Reading feels slow after two or three lines.",
@@ -974,10 +974,10 @@ ICA.addUnit({
         "For each level, write which tools make it different: size, weight, case, color, space, position or typeface.",
         "Count the clearly different styles. Did any two levels look almost the same?"
       ]},
-      "What learners usually find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually find in Your turn 1.** A typical news article uses four to six styles:",
+      "**What you might find in Your turn 1.** A typical news article uses four to six styles:",
       {table:[["Level","Usual tools"],["Kicker","Small, capitals, tracking, a color"],["Headline","Biggest size, bold, sometimes a different typeface"],["Standfirst","Between headline and body in size, sometimes lighter"],["Byline and captions","Small, often gray or italic"],["Subheadings","Bold, body size or one step bigger, space above"],["Body","Regular, comfortable size and leading"]]},
       "Many news sites give the byline and the caption the same style, because both are “small notes”. That keeps the number of styles low. If two levels looked almost the same in your example, ask whether that was on purpose."
     ]},
@@ -990,7 +990,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u6-l6-s1", start:"article-page", textLabel:"Your brief", t:"Your turn 2: a clear article hierarchy",
        prompt:"The lab opens an article page. Add a byline and two subheadings, then give every level a clear style. Use space so each subheading belongs to the text below it. Keep the number of styles to six or fewer. Then save.",
-       text:"**A clear article hierarchy.**\n\nThe lab opens an A4 article about street trees.\n\n1. Add a byline under the standfirst: **By Tomás Rivera**.\n2. Add two subheadings with **＋ Text**, one at the top of each body column. Left column: **Cooler, cleaner streets**. Right column: **How you can help**. Each one will overlap its column at first; select the subheading and tap **↧ Make room below** to move the text under it down.\n3. Give the subheadings one style: for example, bold, one step bigger than the body, or the body size in bold.\n4. Each subheading is at the top of its column, under the caption. Keep it close to its own column (a few points below it) and leave more space above it, between it and the caption. That way it belongs to the text below.\n5. Use the **Squint test**: the headline should stand out first, then the standfirst. Small subheadings may disappear in the blur, so turn it off and check that each subheading is still easy to spot in its column.\n6. Count your styles: six or fewer. Save.",
+       text:"**A clear article hierarchy.**\n\nThe lab opens an A4 practice article about street trees.\n\n1. Add a byline under the standfirst: **By Tomás Rivera**.\n2. Add two subheadings with **＋ Text**, one at the top of each body column. Left column: **Cooler, cleaner streets**. Right column: **How you can help**. Each one will overlap its column at first; select the subheading and tap **↧ Make room below** to move the text under it down.\n3. Give the subheadings one style: for example, bold, one step bigger than the body, or the body size in bold.\n4. Each subheading is at the top of its column, under the caption. Keep it close to its own column (a few points below it) and leave more space above it, between it and the caption. That way it belongs to the text below.\n5. Use the **Squint test**: the headline should stand out first, then the standfirst. Small subheadings may disappear in the blur, so turn it off and check that each subheading is still easy to spot in its column.\n6. Count your styles: six or fewer. Save.",
        rubric:["I added the byline and two subheadings","Both subheadings use exactly the same style","Each subheading is closer to the text below it than to anything above it","With the Squint test on, the headline stands out first; with it off, both subheadings are easy to spot","The page uses six or fewer clearly different text styles","I saved my page"]},
       "A model is at the start of the next part."
     ]},
@@ -1188,7 +1188,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u6-l7-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 2: a café price list",
        prompt:"Make an A4 price list for a community café. Use the right dashes and quotation marks, set the prices so they line up, and write the opening hours clearly. Then save.",
-       text:"**A café price list.**\n\nThe Corner Café is run by volunteers. Make an A4 price list to put on its counter.\n\n**Title:** The Corner Café\n**Drinks:** Coffee 2.50 · Tea 1.80 · Hot chocolate 2.90 · Fresh lemonade 3.20\n**Food:** Soup of the day 4.50 · Cheese sandwich 3.75 · Fruit cake 2.20 · Sweet potato pie 12.00 (whole pie)\n**Hours:** Monday to Friday, 8 a.m. to 3 p.m.\n**Quote at the bottom:** It’s not about the coffee — it’s about the company. (from a regular customer)\n\n**Rules:**\n- Put the item names in one text block and the prices in another block to its right, set **flush right**, so the prices line up. Choosing **Red Hat Mono** for the prices makes every digit the same width.\n- Use an en dash for the hours: Monday–Friday, 8 a.m.–3 p.m.\n- Use curly quotation marks around the quote, a curly apostrophe in “It’s”, and an em dash.\n- Add a currency symbol if you like, but use it the same way for every price.\n- For an italic quote, check **Italic**. Most of the lab’s typefaces have a true italic; **EB Garamond** has a warm, bookish one that suits a quote.",
+       text:"**A café price list.**\n\nImagine the Corner Café, run by volunteers. Make an A4 price list to put on its counter.\n\n**Title:** The Corner Café\n**Drinks:** Coffee 2.50 · Tea 1.80 · Hot chocolate 2.90 · Fresh lemonade 3.20\n**Food:** Soup of the day 4.50 · Cheese sandwich 3.75 · Fruit cake 2.20 · Sweet potato pie 12.00 (whole pie)\n**Hours:** Monday to Friday, 8 a.m. to 3 p.m.\n**Quote at the bottom:** It’s not about the coffee — it’s about the company. (from a regular customer)\n\n**Rules:**\n- Put the item names in one text block and the prices in another block to its right, set **flush right**, so the prices line up. Choosing **Red Hat Mono** for the prices makes every digit the same width.\n- Use an en dash for the hours: Monday–Friday, 8 a.m.–3 p.m.\n- Use curly quotation marks around the quote, a curly apostrophe in “It’s”, and an em dash.\n- Add a currency symbol if you like, but use it the same way for every price.\n- For an italic quote, check **Italic**. Most of the lab’s typefaces have a true italic; **EB Garamond** has a warm, bookish one that suits a quote.",
        rubric:["Item names and prices line up row by row","The prices are flush right, so the decimal points line up","The hours use en dashes for both ranges","The quote has curly quotation marks, a curly apostrophe and an em dash","Every price is written in the same format","I saved my price list"]},
       "A model is at the start of the next part."
     ]},
@@ -1324,10 +1324,10 @@ ICA.addUnit({
         "In each, look for problems: words cut off, text overlapping, buttons too small for their labels, or text that didn’t grow at all.",
         "Take a screenshot of the best and the worst app. Then put your setting back."
       ]},
-      "What learners usually find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "Apps made by the phone’s maker usually grow well: lists get taller, and lines wrap.",
         "Some apps **don’t grow at all**. Their text is fixed, which is hard for readers who need it bigger.",
@@ -1482,10 +1482,10 @@ ICA.addUnit({
         prompt:"In the Type tester, open the Arabic sample. Find its starting edge and a comfortable line height, try tracking, and compare two alignments.",
         text:"**Arabic in the Type tester.**\n\nIn the Type Studio, tap **Type tester**, then tap **العربية** above the preview. The sample opens in Noto Naskh Arabic.\n\n1. Which edge do the lines start from? Which edge is ragged?\n2. Set **Size** 22. Try **Line height** 1.2, 1.5 and 1.8. Which is most comfortable? Compare with **English** at the same size.\n3. Move **Tracking** to +100 and look at the joins between letters. Some browsers break them; some ignore the setting. Set it back to 0.\n4. Tap **Left**, then **Right**. Which gives the lines a straight starting edge?\n\nWrite a sentence about each step.",
         rubric:["I noticed which edge the Arabic lines start from","I found a comfortable line height and compared it with English","I tried tracking on Arabic and set it back to 0","I compared left and right alignment and chose the one with a straight starting edge"]},
-       "What learners usually notice is at the start of the next part."
+       "What you might notice is at the start of the next part."
      ]},
      {h:"Check Your turn 1", body:[
-       "**What learners usually notice in Your turn 1.**",
+       "**What you might notice in Your turn 1.**",
        {list:[
          "**Arabic** lines start from the **right** edge, and the left edge is ragged.",
          "A comfortable line height is often about 1.6–1.8, more than for English at the same size: the letters reach high and low, and marks appear above and below.",
@@ -1527,7 +1527,7 @@ ICA.addUnit({
        {h:"Your turn 3"},
        {lab:"design", tool:"poster", task:"d1u6-l9-s4", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a notice in English and Arabic",
         prompt:"Make an A4 notice for a library in English and Arabic. Put each language on its own side with its own alignment, use a font made for Arabic, and give the Arabic enough line height and no tracking. Then save.",
-        text:"**A notice in English and Arabic.**\n\nThe Elm Street Library serves many families who read Arabic. Make an A4 notice for its front desk. Copy and paste the Arabic exactly.\n\n**English:**\nCommunity Library\nQuiet, please\nEveryone is welcome\n\n**Arabic:**\nمكتبة الحي\nيرجى الهدوء\nمرحبًا بالجميع\n\n**Rules:**\n- Put the English on the left half of the page, flush left, and the Arabic on the right half, flush right.\n- Use **Noto Naskh Arabic** for the Arabic. Choose any Latin font for the English.\n- Make the first line of each language the heading, with size or weight. Don’t use capitals, underlines or italics for this. Keep each heading on one line, so the English and Arabic lines can line up.\n- Set the Arabic tracking to 0 and its line height to at least 1.5.\n- Zoom in: do the Arabic letters join? Compare every word with the brief, letter by letter.",
+        text:"**A notice in English and Arabic.**\n\nSuppose the Elm Street Library serves many families who read Arabic. Make an A4 notice for its front desk. Copy and paste the Arabic exactly.\n\n**English:**\nCommunity Library\nQuiet, please\nEveryone is welcome\n\n**Arabic:**\nمكتبة الحي\nيرجى الهدوء\nمرحبًا بالجميع\n\n**Rules:**\n- Put the English on the left half of the page, flush left, and the Arabic on the right half, flush right.\n- Use **Noto Naskh Arabic** for the Arabic. Choose any Latin font for the English.\n- Make the first line of each language the heading, with size or weight. Don’t use capitals, underlines or italics for this. Keep each heading on one line, so the English and Arabic lines can line up.\n- Set the Arabic tracking to 0 and its line height to at least 1.5.\n- Zoom in: do the Arabic letters join? Compare every word with the brief, letter by letter.",
         rubric:["The Arabic is set in Noto Naskh Arabic, and its letters join","The English is flush left on the left, and the Arabic is flush right on the right","The Arabic has tracking 0 and a line height of at least 1.5","Each heading stands out by size or weight, not by capitals or underlines","The Arabic matches the brief letter by letter","I saved my notice"]},
        "A model is at the start of the next part."
      ]},
@@ -1650,12 +1650,12 @@ ICA.addUnit({
        prompt:"In the Type tester, set the Japanese and Hindi samples and find a comfortable line height for each. Then set one short line that mixes each script with English, and compare how the two scripts look side by side.",
        text:"**Japanese and Hindi, alone and mixed with English.**\n\nIn the Type Studio, tap **Type tester**. Above the preview, there are buttons for **English**, **日本語** (Japanese), **العربية** (Arabic) and **हिन्दी** (Hindi). Each one opens a sample in a matching Noto font. You tried Arabic in lesson 10, so this task uses the other two.\n\n1. Tap **日本語**. Set **Size** 20. Look at the characters-per-line meter: what does it say about the 45–75 guide? Find a comfortable **Line height**.\n2. Still in **日本語**, paste this line into **Your own text**: **週末マーケット Weekend Market 10:00–16:00** (“weekend market” in Japanese, then in English). Compare the English letters and the numbers with the Japanese characters. Which look bigger?\n3. Tap **हिन्दी**. Find the headline along the tops of the letters. Find a comfortable line height, and compare it with English at the same size.\n4. Still in **हिन्दी**, paste this line into **Your own text**: **खुला दिन Open Day 10:00** (“open day” in Hindi, then in English). How high do the English capitals reach, compared with the Hindi headline? Do the English small letters look smaller than the Hindi letters?\n\nWrite one or two sentences about each script, and one about each mixed line.",
        rubric:["I noticed that the 45–75 guide doesn’t apply directly to Japanese","I found the headline in Devanagari","I found comfortable line heights for Japanese and Hindi and compared them with English","I set a line mixing Japanese and English and compared the size and darkness of the two scripts","I set a line mixing Hindi and English and compared the two scripts"]},
-      "What learners usually notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually notice in Your turn 1.**",
+      "**What you might notice in Your turn 1.**",
       {list:[
-        "**Japanese:** the meter says that the 45–75 guide is for alphabets. Japanese characters each carry more, so lines hold fewer of them. Many people choose a line height of about 1.6–1.8 for Japanese body text.",
+        "**Japanese:** the meter says that the 45–75 guide is for alphabets. Japanese characters each carry more, so lines hold fewer of them. You may choose a line height of about 1.6–1.8 for Japanese body text.",
         "**Japanese mixed with English:** each Japanese character fills most of a square, so the English small letters look smaller beside it, even at the same size. The numbers are closer in size to the Japanese.",
         "**Hindi:** the headline joins each word. Line heights around 1.6 often feel right, more than for English at the same size.",
         "**Hindi mixed with English:** the tops of the English capitals reach about as high as the headline, but the English small letters look clearly smaller than the Hindi letters."
@@ -1694,10 +1694,10 @@ ICA.addUnit({
         "Check the alignment of each script. Does a right-to-left script start on the right?",
         "Choose the best and the weakest example, and write one sentence about each."
       ]},
-      "What learners often find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners often find in Your turn 2.**",
+      "**What you might find in Your turn 2.**",
       {list:[
         "**Packages and instruction sheets** often list many languages one after another, with each script in a different font. Some match well; others mix a strong Latin font with a thin fallback for another script.",
         "**Signs in transport hubs** often put the local script first and biggest, then one or two others. The best ones match weight and visual size, so no language looks like an afterthought.",
@@ -1709,7 +1709,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u6-l9-s2", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a welcome sign in four scripts",
        prompt:"Make an A4 welcome sign for a community center, with “Welcome” in English, Arabic, Japanese and Hindi. Use a font made for each script, balance their sizes and weights, and give each its right alignment. Then save.",
-       text:"**A welcome sign in four scripts.**\n\nThe Riverside Community Center welcomes neighbors who speak many languages. Make an A4 sign for its front door. Copy and paste the words exactly.\n\n**English:** Welcome\n**Arabic:** أهلاً وسهلاً\n**Japanese:** ようこそ\n**Hindi:** स्वागत है\n**Small text in English:** Riverside Community Center · Open every day, 9 a.m.–9 p.m.\n\n**Rules:**\n- Set each word in a font made for its script: **Noto Naskh Arabic**, **Noto Sans JP** and **Noto Sans Devanagari**. Choose any Latin font for the English.\n- No language should look less important than another. Adjust the sizes until they **look** the same size, even if the numbers differ.\n- Set the Arabic flush right, or center all four.\n- Use tracking 0 for Arabic and Hindi, and give them enough line height.\n- Check every word against the brief, letter by letter.",
+       text:"**A welcome sign in four scripts.**\n\nImagine that the Riverside Community Center welcomes neighbors who speak many languages. Make an A4 sign for its front door. Copy and paste the words exactly.\n\n**English:** Welcome\n**Arabic:** أهلاً وسهلاً\n**Japanese:** ようこそ\n**Hindi:** स्वागत है\n**Small text in English:** Riverside Community Center · Open every day, 9 a.m.–9 p.m.\n\n**Rules:**\n- Set each word in a font made for its script: **Noto Naskh Arabic**, **Noto Sans JP** and **Noto Sans Devanagari**. Choose any Latin font for the English.\n- No language should look less important than another. Adjust the sizes until they **look** the same size, even if the numbers differ.\n- Set the Arabic flush right, or center all four.\n- Use tracking 0 for Arabic and Hindi, and give them enough line height.\n- Check every word against the brief, letter by letter.",
        rubric:["Each word is set in a font made for its script","All four words look about the same size and weight","The Arabic is flush right, or all four are centered","Arabic and Hindi have tracking 0 and enough line height","Every word matches the brief exactly","I saved my sign"]},
       "A model is at the start of the next part."
     ]},
@@ -1845,15 +1845,15 @@ ICA.addUnit({
        prompt:"In the Type tester, set the sample paragraph with the WCAG 1.4.12 values for line height and letter spacing. Compare it with your usual settings, then check the line length and say whether a fixed-width box would still fit the text.",
        text:"**The WCAG spacing values.**\n\n**On a phone, turn it sideways for this task.** Held upright, the tester can’t show about 60 characters per line at 16 px.\n\nIn the Type Studio, tap **Type tester**. Choose **Open Sans**, **Size** 16, **Line height** 1.4, **Tracking** 0, and a **Line length** with about 60 characters per line.\n\n1. Note how many lines the paragraph takes, and the characters per line.\n2. Set **Line height** to 1.5 and **Tracking** to +120. These match the WCAG values for line height and letter spacing.\n3. Count the lines again. How many more lines does the paragraph take? What happened to the characters per line?\n4. Imagine this paragraph in a box with a fixed height that fitted the first version exactly. What would happen now?\n5. Switch to **Atkinson Hyperlegible**, a typeface designed for readers with low vision, and compare.",
        rubric:["I set the WCAG values: line height 1.5 and tracking +120","I counted how many more lines the paragraph needed","I noticed that the characters per line dropped","I can explain why fixed-height boxes fail this rule"]},
-      "What learners usually find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners usually find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "With tracking +120, each line holds about a fifth fewer characters: in Open Sans at 16 px, a line of about 63 characters drops to about 49. So the paragraph needs one or two more lines. With line height 1.5, each line is also taller.",
         "Together, the paragraph grows by about a quarter: in the same test, 6 lines became 7, and the paragraph got about 25% taller.",
         "A box with a fixed height would cut off the last lines or let them spill over other content. That fails 1.4.12.",
-        "Many readers find the spaced version slower but calmer. Some prefer it, which is why the rule lets them choose."
+        "You may find the spaced version slower but calmer. Some readers may prefer it, which is why the rule lets them choose."
       ]},
       "The design lesson: never size text boxes exactly to their text. Leave room, or let them grow."
     ]},
@@ -1988,7 +1988,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"type", task:"d1u6-l11-s1", textLabel:"Your brief", t:"Your turn 1: a type plan for the article",
        prompt:"Write a type plan for the tool library article from lesson 1. Use the Hierarchy builder for your sizes and the Type tester to check your body setting with the real text. Write the plan down.",
-       text:"**A type plan for the article.**\n\nThe article is “The library where you borrow a drill, not a book”, from lesson 1. It will be printed on A4.\n\n1. In the Type Studio, open **Type tester**. Under **Units**, choose **Print (pt)**: sizes are then in points, from 6 to 54 pt in half points, so a print size like 11.5 pt is possible. Paste one paragraph of the article into **Your own text**. Choose a typeface, size and line height for the body. Set the **Line length** so the meter is green. On a phone, turn it sideways for this step.\n2. Open **Hierarchy**. Make sure **Units** is still **Print (pt)**, and set **Body size** to the same body size in points. Choose a ratio that suits a printed article.\n3. Write your plan: body (typeface, size, line height, line length), headline, standfirst, kicker, byline, quote and information box, with alignment and the paragraph signal.\n4. Add the details: tracking for capitals, dashes and quotation marks.",
+       text:"**A type plan for the article.**\n\nThe practice article is “The library where you borrow a drill, not a book”, from lesson 1. It will be printed on A4.\n\n1. In the Type Studio, open **Type tester**. Under **Units**, choose **Print (pt)**: sizes are then in points, from 6 to 54 pt in half points, so a print size like 11.5 pt is possible. Paste one paragraph of the article into **Your own text**. Choose a typeface, size and line height for the body. Set the **Line length** so the meter is green. On a phone, turn it sideways for this step.\n2. Open **Hierarchy**. Make sure **Units** is still **Print (pt)**, and set **Body size** to the same body size in points. Choose a ratio that suits a printed article.\n3. Write your plan: body (typeface, size, line height, line length), headline, standfirst, kicker, byline, quote and information box, with alignment and the paragraph signal.\n4. Add the details: tracking for capitals, dashes and quotation marks.",
        rubric:["I tested my body setting with a real paragraph of the article","My body line length is in the green range","My other sizes come from one scale","My plan names alignment and one paragraph signal","My plan includes tracking for capitals and the right dashes and quotes"]},
       "A model plan is at the start of the next part."
     ]},
@@ -2092,7 +2092,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u6-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: set a one-page article",
        prompt:"Set the tool library article on an A4 page again, using your type plan and what you learned in this unit. Put every part on the page. Then save, and compare it with your starting version.",
-       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, check **Italic**. Most typefaces here have a true italic, but Pacifico, Bebas Neue, Comic Relief and the Noto faces stay upright. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
+       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1, with the same practice article. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, check **Italic**. Most typefaces here have a true italic, but Pacifico, Bebas Neue, Comic Relief and the Noto faces stay upright. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -2114,7 +2114,7 @@ ICA.addUnit({
       "An example comparison is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Start: the headline was 18 pt, only a little bigger than the body, centered. The body was one block across the whole page, 10 pt, about 110 characters per line, line height 1.2, with an empty line and an indent between paragraphs. No kicker style; the byline looked like body text. Straight quotes and hyphens in the hours.\nFinal: a type plan with one scale; two columns of about 55 characters; line height 1.4; space between paragraphs only; four clear levels; a tracked kicker; curly quotes and en dashes.\nBiggest difference: line length. The first version was tiring after two lines.\nStill hard: tracking the headline by eye. I tried −10, then went back to 0.", label:"Example comparison from a learner"},
+      {ex:"Start: the headline was 18 pt, only a little bigger than the body, centered. The body was one block across the whole page, 10 pt, about 110 characters per line, line height 1.2, with an empty line and an indent between paragraphs. No kicker style; the byline looked like body text. Straight quotes and hyphens in the hours.\nFinal: a type plan with one scale; two columns of about 55 characters; line height 1.4; space between paragraphs only; four clear levels; a tracked kicker; curly quotes and en dashes.\nBiggest difference: line length. The first version was tiring after two lines.\nStill hard: tracking the headline by eye. I tried −10, then went back to 0.", label:"Example comparison"},
       "If your two versions look similar, that is fine too: maybe you already set text well. Then look for the small things: the rag, the dashes, the space around the headline. Typography is mostly many small decisions, each made on purpose."
     ]},
     {h:"A reader test", body:[

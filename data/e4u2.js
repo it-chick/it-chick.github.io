@@ -59,7 +59,7 @@ ICA.addUnit({
       ]},
       "Yet Carr also called pure realism “sterile”. In his view, a politics of power alone gives people no goal and no reason to act. Sound thought, he argued, combines hopes with hard facts. Many scholars now read him as a critic of both one-sided positions, not as a simple power theorist.",
       {h:"Your turn 2"},
-      "In your notes, write which of Carr’s three kinds of power each invented example shows. The answers are at the start of the next part.",
+      "In your notes, write which of Carr’s three kinds of power each of these examples shows. The answers are at the start of the next part.",
       {ol:[
         "A government pays for a TV channel that broadcasts its view of the news in ten languages.",
         "A rich state lends money to a neighbor, on condition that the neighbor votes with it at the UN.",
@@ -86,7 +86,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e4u2-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="20" y="8" width="300" height="70" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">Structure</text><text class="s" x="170" y="50" text-anchor="middle">anarchy · similar units ·</text><text class="s" x="170" y="66" text-anchor="middle">how capabilities are spread</text><path class="d-ink" d="M170 80 L170 104" stroke-width="2" marker-end="url(#e4u2-l1-a)"/><rect class="d-gold" x="20" y="106" width="300" height="70" rx="8" stroke-width="2"/><text x="170" y="130" text-anchor="middle">Mechanism</text><text class="s" x="170" y="148" text-anchor="middle">competition: states copy what works;</text><text class="s" x="170" y="164" text-anchor="middle">those that don’t fall behind</text><path class="d-ink" d="M170 178 L170 202" stroke-width="2" marker-end="url(#e4u2-l1-a)"/><rect class="d-sage" x="20" y="204" width="300" height="70" rx="8" stroke-width="2"/><text x="170" y="228" text-anchor="middle">Outcome</text><text class="s" x="170" y="246" text-anchor="middle">balances of power form again,</text><text class="s" x="170" y="262" text-anchor="middle">even if no one plans them</text><text class="s" x="170" y="294" text-anchor="middle">A theory of patterns, not of one choice</text></svg>', alt:"Three stacked boxes joined by downward arrows. Structure: anarchy, similar units and how capabilities are spread. Mechanism: competition, in which states copy what works and those that don’t fall behind. Outcome: balances of power form again, even if no one plans them. A note says this is a theory of patterns, not of one choice.", cap:"Waltz’s structural theory (1979), from structure to outcome."},
       "Waltz insisted that this is a theory of international politics, not of **foreign policy**: one government’s choices. He made the point in an article titled “International Politics Is Not Foreign Policy” (1996). His theory explains patterns that recur, not why one leader chose one action.",
       {h:"Your turn 3"},
-      "In your notes, label each invented explanation of a war **first**, **second** or **third image**. The answers are at the start of the next part.",
+      "In your notes, label each practice explanation of a war **first**, **second** or **third image**. The answers are at the start of the next part.",
       {ol:[
         "“The war started because the president was proud and reckless.”",
         "“The war started because nothing above the two states could stop it, and each feared the other would strike first.”",
@@ -170,7 +170,7 @@ ICA.addUnit({
       "He then argues that no state can dominate the whole world, because of the “stopping power of water”. So the best goal is [[regional-hegemony|regional hegemony]]: being the only great power in your own region. A regional hegemon then works to stop a rival from becoming one elsewhere.",
       "Two more strategies follow. A worried state often prefers [[buck-passing]]: letting another state carry the cost of standing up to a threat. And a distant great power can act as an [[offshore-balancing|offshore balancer]]. It keeps its forces at home while local states contain a rising power, and steps in only if they fail.",
       {h:"Your turn 1"},
-      "In your notes, name Mearsheimer’s strategy in each invented case. The answers are at the start of the next part.",
+      "In your notes, name Mearsheimer’s strategy in each practice case. The answers are at the start of the next part.",
       {ol:[
         "Great power Westmark keeps its army at home while three states near a rising power hold it back. It plans to send forces only if they fail.",
         "Small state Lindor watches a rising neighbor but hopes that another neighbor, Varna, will spend the money to stand up to it.",
@@ -198,7 +198,7 @@ ICA.addUnit({
       ]},
       "The advice is opposite, and getting it wrong is costly either way. The classic warnings are 1914, when many historians see a spiral that no one controlled, and Munich in 1938, when concessions failed to stop Hitler’s Germany.",
       {h:"Your turn 2"},
-      "Invented case: Port State has doubled its navy in five years. Its leaders say the ships protect trade routes. In your notes, write (a) what the spiral model advises its neighbor to do, and the risk if that reading is wrong; (b) what the deterrence model advises, and the risk if that reading is wrong. The answers are at the start of the next part."
+      "Practice case: Port State has doubled its navy in five years. Its leaders say the ships protect trade routes. In your notes, write (a) what the spiral model advises its neighbor to do, and the risk if that reading is wrong; (b) what the deterrence model advises, and the risk if that reading is wrong. The answers are at the start of the next part."
     ]},
     {h:"Offense, defense and Jervis’s four worlds", body:[
       "**Answer to Your turn 2.** (a) Spiral model: reassure Port State, for example with talks or limits on both navies. If Port State is in fact aggressive, it may take reassurance as weakness and demand more. (b) Deterrence model: stand firm, for example with a stronger navy or an alliance. If Port State is in fact only insecure, firmness feeds the spiral and makes it more afraid.",
@@ -206,7 +206,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><text x="210" y="18" text-anchor="middle">Can attack and defense</text><text x="210" y="35" text-anchor="middle">forces be told apart?</text><text class="s" x="140" y="56" text-anchor="middle">No</text><text class="s" x="268" y="56" text-anchor="middle">Yes</text><text class="s" x="34" y="120" text-anchor="middle">Attack</text><text class="s" x="34" y="135" text-anchor="middle">has the</text><text class="s" x="34" y="150" text-anchor="middle">edge</text><text class="s" x="34" y="230" text-anchor="middle">Defense</text><text class="s" x="34" y="245" text-anchor="middle">has the</text><text class="s" x="34" y="260" text-anchor="middle">edge</text><rect class="d-rose" x="76" y="66" width="128" height="120" rx="8" stroke-width="2"/><text x="140" y="104" text-anchor="middle">Doubly</text><text x="140" y="122" text-anchor="middle">dangerous</text><text class="s" x="140" y="144" text-anchor="middle">strongest</text><text class="s" x="140" y="159" text-anchor="middle">dilemma</text><rect class="d-gold" x="208" y="66" width="128" height="120" rx="8" stroke-width="2"/><text x="272" y="104" text-anchor="middle">No dilemma,</text><text x="272" y="122" text-anchor="middle">but risky</text><text class="s" x="272" y="144" text-anchor="middle">aggressors show,</text><text class="s" x="272" y="159" text-anchor="middle">but are strong</text><rect class="d-gold" x="76" y="192" width="128" height="120" rx="8" stroke-width="2"/><text x="140" y="230" text-anchor="middle">Dilemma, but</text><text x="140" y="248" text-anchor="middle">manageable</text><text class="s" x="140" y="270" text-anchor="middle">defense is</text><text class="s" x="140" y="285" text-anchor="middle">cheap enough</text><rect class="d-sage" x="208" y="192" width="128" height="120" rx="8" stroke-width="2"/><text x="272" y="230" text-anchor="middle">Doubly</text><text x="272" y="248" text-anchor="middle">stable</text><text class="s" x="272" y="270" text-anchor="middle">safe without</text><text class="s" x="272" y="285" text-anchor="middle">threatening</text></svg>', alt:"A two-by-two grid. Columns ask whether attack and defense forces can be told apart: no or yes. Rows ask whether attack or defense has the edge. Attack edge and not distinguishable: doubly dangerous, the strongest dilemma. Attack edge and distinguishable: no dilemma, but risky, because aggressors show themselves but are strong. Defense edge and not distinguishable: a dilemma, but manageable. Defense edge and distinguishable: doubly stable, states can be safe without threatening others.", cap:"Jervis’s four worlds (1978). Arms control often tries to move states toward “doubly stable”."},
       "Arms control often tries to move rivals toward the doubly stable world. For example, it may limit the weapons best suited to attack and leave defensive ones.",
       {h:"Your turn 3"},
-      "Invented case: two neighbors each buy fast tanks and long-range missiles. Military experts agree that a surprise attack would win a war quickly. In your notes, answer Jervis’s two questions, then name the world. The answer is at the start of the next part."
+      "Practice case: two neighbors each buy fast tanks and long-range missiles. Military experts agree that a surprise attack would win a war quickly. In your notes, answer Jervis’s two questions, then name the world. The answer is at the start of the next part."
     ]},
     {h:"Cases from Asia, and easing the dilemma", body:[
       "**Answer to Your turn 3.** Attack has the edge, because a surprise attack would win quickly. The forces can’t be told apart, because fast tanks and long-range missiles can serve attack as well as defense. So this is the **doubly dangerous** world, the strongest form of the dilemma.",
@@ -280,7 +280,7 @@ ICA.addUnit({
         "**Perceived intentions**: whether its leaders seem hostile."
       ]},
       {h:"Your turn 1"},
-      "Read this invented table. Then write in your notes which state Coastland is more likely to balance against, and which sources of threat decide it. The answer is at the start of the next part.",
+      "Read this practice table. Then write in your notes which state Coastland is more likely to balance against, and which sources of threat decide it. The answer is at the start of the next part.",
       {table:[
         ["Source of threat","Northland","Southmark"],
         ["Aggregate power","Very large","Medium"],
@@ -294,7 +294,7 @@ ICA.addUnit({
       "Randall Schweller’s “Bandwagoning for Profit” (1994) replied that many states join the stronger side to **gain**, not out of fear. In his view, **satisfied** states want to keep the order as it is, so they resist a rising power. **Revisionist** states, which want to change the order, may see a rising power as a chance to gain.",
       "Asia-Pacific scholars added a third option. Kuik Cheng-Chwee (2008) described [[strategic-hedging|hedging]] by Malaysia and Singapore toward China. In his account, they combined engagement for economic gain with insurance, such as defense ties with other powers. The aim was not to bet everything on one outcome. Seminars still argue whether hedging is a new category or a mix of balancing and bandwagoning.",
       {h:"Your turn 2"},
-      "Invented case: small state Palmera faces a fast-rising neighbor. In your notes, label each policy **balancing**, **bandwagoning** or **hedging**. The answers are at the start of the next part.",
+      "Practice case: small state Palmera faces a fast-rising neighbor. In your notes, label each policy **balancing**, **bandwagoning** or **hedging**. The answers are at the start of the next part.",
       {ol:[
         "Palmera signs a defense treaty with two other worried neighbors.",
         "Palmera joins the neighbor’s new alliance, hoping for a share of the trade it controls.",
@@ -324,7 +324,7 @@ ICA.addUnit({
       "Two critiques of realism as a whole come up often. Jeffrey Legro and Andrew Moravcsik asked “Is Anybody Still a Realist?” (1999). They argued that realists had added so many factors from inside states, such as ideas and domestic groups, that realism lost what made it different from other theories.",
       "John Vasquez (1997) called the realist program “degenerating”. In Lakatos’s terms, this means it saves itself after each failed prediction by adding a new idea, instead of predicting new facts.",
       "Realists reply that the system still sets the limits within which the other factors work. They add that wars and great-power rivalries keep returning.",
-      {ex:"Invented case: Coastland faces a fast-growing neighbor, Highland. “Realism predicts Coastland will balance” means little until you say which realism.\n• Offensive realism: Coastland balances hard, or passes the buck to a stronger state.\n• Defensive realism: it balances only as much as it needs to and looks for reassurance.\n• Balance of threat: it depends on Highland’s nearness, offensive forces and stated intentions, not its size alone.\n• Neoclassical realism: it depends on whether Coastland’s divided elites can agree and raise the money.", label:"Example: deriving expectations from the realisms (1 of 2)"}
+      {ex:"Imagine that Coastland faces a fast-growing neighbor, Highland. “Realism predicts Coastland will balance” means little until you say which realism.\n• Offensive realism: Coastland balances hard, or passes the buck to a stronger state.\n• Defensive realism: it balances only as much as it needs to and looks for reassurance.\n• Balance of threat: it depends on Highland’s nearness, offensive forces and stated intentions, not its size alone.\n• Neoclassical realism: it depends on whether Coastland’s divided elites can agree and raise the money.", label:"Example: deriving expectations from the realisms (1 of 2)"}
     ]},
     {h:"From expectations to evidence", body:[
       {ex:"Next, turn each expectation into something you can observe: defense budgets, new alliances, troop positions, official statements, votes in parliament. Then name an observation that would separate the branches. For example: “Balance of threat: Coastland balances only after Highland moves offensive forces to the border. Evidence: deployment data, and Coastland’s defense reports before and after.”\n**Common mistake:** writing “realism explains Coastland’s balancing” after the event. If some branch can explain every outcome, the claim can’t be tested. That is Vasquez’s complaint.", label:"Example: deriving expectations from the realisms (2 of 2)"},
@@ -402,14 +402,14 @@ ICA.addUnit({
       "Andrew Moravcsik’s “Taking Preferences Seriously” (1997) set out the last strand. In his theory, a state represents groups inside it, such as businesses, unions and voters. Their **preferences**, meaning what they want, decide what the state wants. For Moravcsik, what states want matters more than how much power they have. The article itself names three variants of liberal theory: ideational, commercial and republican. In his view, they are all versions of one preference-based theory, so the strands in the table overlap.",
       "Robert Putnam (1988) described a [[two-level-game|two-level game]]. A negotiator bargains with foreign governments at one level. At the other level, any deal must win approval at home, from a parliament or voters. A negotiator can even use limits at home to win concessions abroad: “My parliament will never accept that.”",
       {h:"Your turn 1"},
-      "Invented case: at climate talks, Minister Okafor tells the other side: “My coalition partners will leave the government if I accept a coal ban before 2040.” In your notes, write (a) the two levels she is bargaining at, and (b) how her statement could help her get a better deal. The answer is at the start of the next part."
+      "Practice case: at climate talks, Minister Okafor tells the other side: “My coalition partners will leave the government if I accept a coal ban before 2040.” In your notes, write (a) the two levels she is bargaining at, and (b) how her statement could help her get a better deal. The answer is at the start of the next part."
     ]},
     {h:"Interdependence cuts both ways", body:[
       "**Answer to Your turn 1.** (a) Level one: the other governments at the talks. Level two: her coalition partners at home. (b) By showing that her hands are tied at home, she can push the others to offer more, for example a later date or help with the cost.",
       "Robert Keohane and Joseph Nye (1977) described [[complex-interdependence|complex interdependence]]: relations with many channels between societies, no fixed ranking of issues, and little role for military force. They separated two kinds of dependence. **Sensitivity** is how quickly and how much one country is affected by changes in another. **Vulnerability** is how costly it would be to break the tie and find other options.",
       "Interdependence is a source of **power** as well as restraint. Albert Hirschman made this case in 1945. A large economy can gain influence over small partners that depend on it more than it depends on them.",
       {h:"Your turn 2"},
-      "See Hirschman’s point with numbers. Invented case: small Country S exports goods worth 50 billion dollars a year, and 30 billion of that goes to big Country B. Country B exports 1,500 billion dollars a year, and 30 billion of that goes to S. It is the same trade flow, seen from both sides.",
+      "See Hirschman’s point with numbers. Suppose small Country S exports goods worth 50 billion dollars a year, and 30 billion of that goes to big Country B. Country B exports 1,500 billion dollars a year, and 30 billion of that goes to S. It is the same trade flow, seen from both sides.",
       "Open the Formula Lab practice sheet and tap **Clear the sheet** (if your sheet already has data, tap it again to confirm). In A1 type `30` and tap **Enter**. In A2 type `50`. In A3 type `=A1/A2*100`. Expected: **60**. In B1 type `30`. In B2 type `1500`. In B3 type `=B1/B2*100`. Expected: **2**. Use your browser’s Back button to return. In your notes, write one sentence on which country has more power over the other, and why. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: the same trade from both sides (practice sheet)"}
     ]},
@@ -510,7 +510,7 @@ ICA.addUnit({
       {ol:[
         "Two neighboring democracies have settled every border quarrel for a century without war.",
         "A democracy has fought three wars against non-democratic states in fifty years.",
-        "A study finds that democracies start wars, of any kind, less often than other states."
+        "Suppose a study finds that democracies start wars, of any kind, less often than other states."
       ]}
     ]},
     {h:"Why might democracies not fight each other?", body:[
@@ -561,7 +561,7 @@ ICA.addUnit({
       {t:"Hegemonic stability theory", why:"That theory is about who keeps the world economy stable, not about the kind of government and war."},
       {t:"Complex interdependence", why:"Kenji’s point concerns the kind of government and war, not interdependence."}
     ]},
-    {id:"e4u2-l8-x1", after:1, type:"mcq", q:"A researcher finds that two democracies in a crisis stepped back mainly because each leader feared losing the next election if the country went to war. Which explanation does this evidence support most?", options:[
+    {id:"e4u2-l8-x1", after:1, type:"mcq", q:"Suppose a researcher finds that two democracies in a crisis stepped back mainly because each leader feared losing the next election if the country went to war. Which explanation does this evidence support most?", options:[
       {t:"The institutions explanation: elections make costly wars hard to start", ok:true, why:"Fear of voters is a constraint from democratic institutions. Maoz and Russett tested this against the norms explanation."},
       {t:"The norms explanation: democracies expect each other to settle by compromise", why:"The norms account rests on shared habits of compromise. Here the leaders acted from fear of the voters, which is an institutional constraint."},
       {t:"Gartzke’s capitalist peace", why:"Gartzke points to markets and shared interests. This evidence is about elections."},
@@ -621,7 +621,7 @@ ICA.addUnit({
         "**Kantian**: states see each other as **friends**. They settle quarrels without war and help each other against threats."
       ]},
       {h:"Your turn 1"},
-      "In your notes, name the culture of anarchy that each invented relationship shows. The answers are at the start of the next part.",
+      "In your notes, name the culture of anarchy that each relationship shows. The answers are at the start of the next part.",
       {ol:[
         "Two states have argued over fishing rights for decades and sometimes seize each other’s boats. Neither questions the other’s independence.",
         "Two states have no army on their shared border and would never consider war with each other.",
@@ -642,7 +642,7 @@ ICA.addUnit({
     {h:"Two critics of Wendt", body:[
       "Critics pushed from both sides. Dale Copeland (2000), a realist, argued that states still cannot know each other’s **future** intentions. A friendly neighbor today might have different leaders in twenty years, so realist fears remain. Maja Zehfuss (2002) argued from the other side. In her view, Wendt treats the state’s identity as fixed too early and stays too close to the rationalists he criticized.",
       {h:"Your turn 2"},
-      "Invented case: two states have been friends for fifty years, with no army on their border. In your notes, write one sentence on how Wendt would explain why this peace lasts, and one sentence on Copeland’s reply. The answer is at the start of the next part."
+      "Imagine that two states have been friends for fifty years, with no army on their border. In your notes, write one sentence on how Wendt would explain why this peace lasts, and one sentence on Copeland’s reply. The answer is at the start of the next part."
     ]},
     {h:"Two kinds of constructivism, three logics of action", body:[
       "**Answer to Your turn 2.** Wendt: the two states hold a Kantian culture at the third degree; they accept peace as right, so it lasts even without force or calculation. Copeland: neither can know who will lead the other in the future, so each still has reason to worry about the other’s intentions.",
@@ -688,7 +688,7 @@ ICA.addUnit({
       {t:"A new member state adopts the organization’s customs because members are expected to.", b:1, why:"Following what fits one’s identity as a member is appropriateness."},
       {t:"A government delays a decision until it can see what rivals do, to keep its options open.", b:0, why:"Strategic calculation of outcomes is the logic of consequences."}
     ]},
-    {id:"e4u2-l3-x7", after:6, type:"mcq", q:"A researcher finds that Japan increased its defense efforts in periods when US commitment seemed weaker, and relied on the alliance when it seemed strong. Whose argument does this evidence most directly support?", options:[
+    {id:"e4u2-l3-x7", after:6, type:"mcq", q:"Suppose a researcher finds that Japan increased its defense efforts in periods when US commitment seemed weaker, and relied on the alliance when it seemed strong. Whose argument does this evidence most directly support?", options:[
       {t:"Jennifer Lind’s realist buck-passing account (2004)", ok:true, why:"Lind argued that Japan’s restraint tracked the reliability of its ally, as buck-passing predicts."},
       {t:"Katzenstein’s antimilitarist-norms account (1996)", why:"A norms account expects restraint to last whatever the ally does; this evidence points to calculation."},
       {t:"Copeland’s argument about states’ future intentions (2000)", why:"Copeland’s point is that states can’t know each other’s future intentions. It isn’t an account of Japan’s defense policy."},
@@ -770,7 +770,7 @@ ICA.addUnit({
     ]},
     {h:"Practice: a drought speech", body:[
       {h:"Your turn 3"},
-      "Invented case: a water minister tells parliament, “The drought threatens the very survival of our farming communities. I ask for powers to take water from cities without the usual hearings.” In your notes, name the securitizing actor, the referent object, the audience, the extraordinary measure, and the sector. The answers are at the start of the next part."
+      "Practice case: a water minister tells parliament, “The drought threatens the very survival of our farming communities. I ask for powers to take water from cities without the usual hearings.” In your notes, name the securitizing actor, the referent object, the audience, the extraordinary measure, and the sector. The answers are at the start of the next part."
     ]},
     {h:"Critiques, and desecuritization", body:[
       "**Answer to Your turn 3.** Actor: the water minister. Referent object: the farming communities. Audience: parliament (and the public). Extraordinary measure: taking water without the usual hearings. Sector: economic, because livelihoods are at stake; some would also say environmental.",
@@ -800,7 +800,7 @@ ICA.addUnit({
       {t:"Other states follow for legitimacy, to fit in and to be respected", why:"The cascade works through socialization."},
       {t:"The norm becomes taken for granted through law, professions and habit", why:"Internalization is the final stage: breaking the norm becomes hard even to imagine."}
     ]},
-    {id:"e4u2-l9-x1", after:1, type:"mcq", q:"A report says: “120 states have now joined the treaty, so the norm is internalized.” What is the main problem with this conclusion?", options:[
+    {id:"e4u2-l9-x1", after:1, type:"mcq", q:"Suppose a report says: “120 states have now joined the treaty, so the norm is internalized.” What is the main problem with this conclusion?", options:[
       {t:"A treaty shows acceptance in law; internalization must be shown in behavior", ok:true, why:"A count of states parties can show a cascade. Internalization is about behavior that states no longer question, which needs separate evidence."},
       {t:"120 states is still below the one-third tipping point for norms", why:"One third of the UN’s 193 members is about 64 states, so 120 is well above it."},
       {t:"Treaties have nothing to do with norms, so the count is irrelevant", why:"Treaties often write norms into law. The problem is treating the treaty count as proof of the last stage."},
@@ -854,7 +854,7 @@ ICA.addUnit({
         "**The great powers**: they manage the system, for example by keeping their quarrels in check."
       ]},
       {h:"Your turn 1"},
-      "In your notes, write which of Bull’s five institutions each invented news item shows. The answers are at the start of the next part.",
+      "In your notes, write which of Bull’s five institutions each practice news item shows. The answers are at the start of the next part.",
       {ol:[
         "Two countries exchange ambassadors again after ten years.",
         "A court ruling on a sea border is accepted by both states.",
@@ -888,7 +888,7 @@ ICA.addUnit({
     {h:"Two answers to one crisis", body:[
       "Both sides want order and both care about people. They disagree about what protects people best: firm rules of non-intervention, or a willingness to act together when a government commits atrocities against its own people. Real debates at the UN often follow this line.",
       {h:"Your turn 3"},
-      "Invented case: a government is attacking villages in one of its own regions. Several states propose sending troops to protect civilians, without that government’s consent. In your notes, write one sentence a pluralist would say, and one sentence a solidarist would say. The answer is at the start of the next part."
+      "Practice case: a government is attacking villages in one of its own regions. Several states propose sending troops to protect civilians, without that government’s consent. In your notes, write one sentence a pluralist would say, and one sentence a solidarist would say. The answer is at the start of the next part."
     ]},
     {h:"Expansion, revolt and East Asia", body:[
       "**Answer to Your turn 3 (a model).** Pluralist: “Sending troops without consent breaks sovereignty, and powerful states could use humanitarian reasons as cover for their own interests.” Solidarist: “When a government attacks its own people, the society of states shares a duty to protect them, even without that government’s consent.”",
@@ -909,7 +909,7 @@ ICA.addUnit({
       {t:"The great powers", why:"For Bull, the great powers managing the system is one of the five institutions."},
       {t:"War", why:"Bull counted war, fought under shared limits, as an institution that can uphold order."}
     ]},
-    {id:"e4u2-l10-x2", after:2, type:"mcq", q:"A study shows that people in many countries now see themselves as members of one global movement for animal welfare, with shared rules they try to make governments follow. Which level of Buzan’s triad does this evidence speak to?", options:[
+    {id:"e4u2-l10-x2", after:2, type:"mcq", q:"Suppose a study shows that people in many countries now see themselves as members of one global movement for animal welfare, with shared rules they try to make governments follow. Which level of Buzan’s triad does this evidence speak to?", options:[
       {t:"World society", ok:true, why:"Shared identities and rules among people and groups across borders, beyond states, are what Buzan calls world society."},
       {t:"International system", why:"An international system is about states in contact. This evidence is about people and groups."},
       {t:"International society", why:"International society is a society of states. This movement is made up of people and non-state groups."},
@@ -986,7 +986,7 @@ ICA.addUnit({
       {ex:"**The rules:** the World Trade Organization’s agreement on patents and other intellectual property, called TRIPS (1994).\n**Problem-solving question:** how can patent rules work so that poorer countries still get affordable medicines? Answers include compulsory licenses and the Doha Declaration on TRIPS and Public Health (2001).\n**Critical question:** how did global patent rules come about, and whom do they serve? Susan Sell (*Private Power, Public Law*, 2003) traced TRIPS to a committee of twelve US corporations, including drug, entertainment and computer firms. In her account, their preferences became international law.", label:"Example: patents and medicines (1 of 2)"},
       {ex:"**Cox’s three forces:** material capabilities are the firms’ patents and markets. Ideas include the belief that strong patents drive new inventions. Institutions are the WTO and its system for settling disputes.\n**How the order might change:** in June 2022, WTO members adopted a decision easing the rules for producing COVID-19 vaccines. Some campaign groups, such as Amnesty International, said it did far too little. Members later could not agree to extend it to tests and treatments.\n**Common mistake:** thinking “critical” means “negative”. Critical theory asks how an order came about and how it could change. It can use the same evidence as problem-solvers.", label:"Example: patents and medicines (2 of 2)"},
       {h:"Your turn 2"},
-      "Invented summary: in the 1990s, many governments opened their countries to free flows of money across borders. In your notes, sort these four items into Cox’s three forces (material capabilities, ideas, institutions). The answers are at the start of the next part.",
+      "Practice summary: in the 1990s, many governments opened their countries to free flows of money across borders. In your notes, sort these four items into Cox’s three forces (material capabilities, ideas, institutions). The answers are at the start of the next part.",
       {ol:["Large banks with money to invest abroad","The belief that open capital markets bring growth","IMF loan conditions that asked countries to open their markets","The wealth of the countries where those banks were based"]}
     ]},
     {h:"Post-structuralism: how words make dangers", body:[
@@ -1002,7 +1002,7 @@ ICA.addUnit({
     ]},
     {h:"Practice: two headlines", body:[
       {h:"Your turn 3"},
-      "Two invented headlines report the same event. In your notes, write what each one makes seem normal or dangerous. The answer is at the start of the next part.",
+      "Imagine two headlines that report the same event. In your notes, write what each one makes seem normal or dangerous. The answer is at the start of the next part.",
       {ex:"A: “Thousands of migrants flood across the border”\nB: “Thousands of families seek safety at the border”", label:"Your turn 3: two headlines", mono:true}
     ]},
     {h:"Critiques, and how these approaches differ", body:[
@@ -1080,7 +1080,7 @@ ICA.addUnit({
         "**Post-structural** and **postcolonial** feminists study how gender categories themselves are made. They warn against speaking for all women, as if women everywhere had the same experience."
       ]},
       {h:"Your turn 1"},
-      "In your notes, label each invented research question **liberal**, **standpoint** or **post-structural** feminist. The answers are at the start of the next part.",
+      "In your notes, label each practice research question **liberal**, **standpoint** or **post-structural** feminist. The answers are at the start of the next part.",
       {ol:[
         "What share of negotiators at peace talks since 1990 were women?",
         "What do women who run food stalls at a guarded border crossing know about how the security policy really works?",
@@ -1121,7 +1121,7 @@ ICA.addUnit({
       "More radical green thinkers question economic growth and even the sovereign state itself. They argue that problems such as climate change cross every border, so a system of separate states can’t solve them.",
       "Pacific voices bring the stakes home. For low-lying atoll states, rising seas raise questions about territory and even statehood. In 2023, Pacific Islands Forum leaders adopted a declaration on the continuity of statehood in the face of climate-related sea-level rise. It says a state continues to exist even if its land is lost. Critics call green theory utopian, or say it underrates what states can achieve through ordinary cooperation.",
       {h:"Your turn 3"},
-      "Invented case: Atoll State’s land may be under water within a century. It asks other states to agree that its sea zones and its statehood will continue anyway. In your notes, write 3–5 sentences comparing how a green theorist and a realist would read this request. Use this checklist:",
+      "Practice case: Atoll State’s land may be under water within a century. It asks other states to agree that its sea zones and its statehood will continue anyway. In your notes, write 3–5 sentences comparing how a green theorist and a realist would read this request. Use this checklist:",
       {list:["What the green theorist sees (who bears the harm, and who caused it)","What the green theorist proposes","What the realist sees (power and interest)","What the realist expects other states to do","One sentence on what each reading misses"]},
       "A model answer is at the start of the next part."
     ]},
@@ -1237,7 +1237,7 @@ ICA.addUnit({
     {h:"Subaltern realism and other voices", body:[
       "Other voices from Asia matter too. Mohammed Ayoob’s [[subaltern-realism|subaltern realism]] (2002) argued that for many postcolonial states, the main threats come from inside: weak institutions, armed groups and contested borders left by empire. So, in his view, a realism built for great powers misreads them. Indonesia’s “free and active” foreign policy, set out by Mohammad Hatta in a 1948 speech, is an early Asian statement of the thinking behind [[non-aligned-movement|non-alignment]].",
       {h:"Your turn 3"},
-      "Invented case: Riverland became independent in 1960. It has never been invaded, but it faces two armed groups in its border regions and a government that struggles to collect taxes. A great-power realist sees “no threat”. In your notes, write 2–3 sentences reading Riverland’s security through Ayoob’s subaltern realism. The answer is at the start of the next part."
+      "Practice case: Riverland became independent in 1960. It has never been invaded, but it faces two armed groups in its border regions and a government that struggles to collect taxes. A great-power realist sees “no threat”. In your notes, write 2–3 sentences reading Riverland’s security through Ayoob’s subaltern realism. The answer is at the start of the next part."
     ]},
     {h:"Using voices from many regions fairly", body:[
       "**Answer to Your turn 3 (a model).** For Ayoob, Riverland’s main security problem is inside: armed groups and a weak state that can’t collect taxes. A realism built for great powers looks only at threats from other states, so it misses this. Building a stronger state at home would be Riverland’s first security goal.",
@@ -2258,7 +2258,7 @@ ICA.addUnit({
      {t:"In a special issue of *Review of International Studies*", why:"It appeared in *International Relations of the Asia-Pacific*, a journal focused on the region."},
      {t:"In a special issue of *International Security*", why:"It appeared in *International Relations of the Asia-Pacific*, not in this journal."}
    ]},
-   {id:"e4u2-q38", lesson:"e4u2-l5", level:2, q:"In one country, a government discouraged university research that questioned its official foreign policy, so few scholars wrote theory. Which of Acharya and Buzan’s reasons for Western dominance does this example fit?", options:[
+   {id:"e4u2-q38", lesson:"e4u2-l5", level:2, q:"Imagine a country whose government discouraged university research that questioned its official foreign policy, so few scholars wrote theory. Which of Acharya and Buzan’s reasons for Western dominance does this example fit?", options:[
      {t:"Practical barriers, such as official disapproval", ok:true, why:"Acharya and Buzan listed official disapproval, along with scarce resources, few outlets and language, among the practical barriers."},
      {t:"A first-mover advantage enjoyed by Western scholars", why:"First-mover advantage is about Western scholars building the field first. The example is about a barrier at home."},
      {t:"Training of scholars in the United States", why:"The example says nothing about where scholars were trained."},

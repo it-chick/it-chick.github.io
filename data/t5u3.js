@@ -86,7 +86,7 @@ ICA.addUnit({
       id:"t5u3-cp06",
       lesson:"t5u3-l4",
       level:2,
-      q:"The original says: “In a small trial, some students slept better without phones in the bedroom.” Which summary is the fairest?",
+      q:"Suppose a study says: “In a small trial, some students slept better without phones in the bedroom.” Which summary is the fairest?",
       options:[
         {
           t:"“Removing phones from the bedroom improves the sleep of students everywhere.”",
@@ -117,7 +117,7 @@ ICA.addUnit({
       id:"t5u3-cp08",
       lesson:"t5u3-l3",
       level:2,
-      q:"A report says, “Two thirds of customers prefer paper bags (Market Study, 2025).” You open the study: 41% prefer paper, and 26% have no preference. What should happen to the sentence?",
+      q:"Suppose a report says, “Two thirds of customers prefer paper bags (Market Study, 2025).” You open the study: 41% prefer paper, and 26% have no preference. What should happen to the sentence?",
       options:[
         {t:"It should say that 41% prefer paper bags", ok:true, why:"The source is good, and the claim has to match it."},
         {t:"It should stay, since 41% and 26% make about two thirds", why:"People with no preference don’t prefer paper."},
@@ -258,7 +258,7 @@ ICA.addUnit({
           h:"A name for every step",
           body:[
             "When you work alone, the rule is simple: you sent it, so you answer for it. In a team, it is easy to lose track. One person asks the tool, another copies the answer, and a third presses Send. Each one thinks that somebody else checked.",
-            "So give each step a name before the work starts. Here is an invented example: a notice at a public library. For your own team, write people’s names in the last column.",
+            "So give each step a name before the work starts. Imagine that a public library needs a notice for an event. The table shows who does each step. For your own team, write people’s names in the last column.",
             {
               table:[
                 ["Step", "The question to settle", "Who does it"],
@@ -274,7 +274,7 @@ ICA.addUnit({
         {
           h:"Example: the facts nobody gave it",
           body:[
-            "**Practice case (invented):** you organize events at a public library, and you are planning a repair afternoon. You give an AI assistant the facts and ask for a notice.",
+            "**Practice case:** you organize events at a public library, and you are planning a repair afternoon. You give an AI assistant the facts and ask for a notice.",
             {
               ex:"Write a short, friendly notice for our library’s repair afternoon. Saturday, February 6, 2027, from 1:00 to 4:00 p.m., in the ground-floor meeting room. Volunteers will help people repair small household items and clothes. It is free.",
               label:"The request"
@@ -301,7 +301,7 @@ ICA.addUnit({
           h:"Your turn 1: find the promises",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** you work in the office of a language school. A parent asks what happens if a child misses a class. The school’s rule is: *“If you tell us 24 hours before, we offer one make-up class each term, if there is space. We don’t give refunds for missed classes.”*",
+            "**Practice case:** you work in the office of a language school. A parent asks what happens if a child misses a class. The school’s rule is: *“If you tell us 24 hours before, we offer one make-up class each term, if there is space. We don’t give refunds for missed classes.”*",
             {
               ex:"Dear parent, thank you for your message! Don’t worry, we understand that children get ill. If your child misses a class, we will arrange a make-up class at a time that suits you. If no class is available, you will receive a refund within 14 days. Kind regards, The School Office",
               label:"Sample AI answer (written for this lesson)"
@@ -588,7 +588,7 @@ ICA.addUnit({
         {
           h:"Example: a number that means something else",
           body:[
-            "**Practice case (invented):** you organize the volunteers at a food bank. You need one paragraph for a funder. Your own records say:",
+            "**Practice case:** you organize the volunteers at a food bank. You need one paragraph for a funder. Your own records say:",
             {
               table:[
                 ["January to March 2026", "Figure"],
@@ -624,7 +624,7 @@ ICA.addUnit({
           h:"Your turn 1: check a price",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a mechanic repairs bicycles. A customer needs three tires at $28 each and one and a half hours of work at $40 an hour. Sales tax is 10%. The first price, with a different tire, was $176 in total. The mechanic asks an AI assistant to write the message.",
+            "**Practice case:** a mechanic repairs bicycles. A customer needs three tires at $28 each and one and a half hours of work at $40 an hour. Sales tax is 10%. The first price, with a different tire, was $176 in total. The mechanic asks an AI assistant to write the message.",
             {
               ex:"Hi [customer’s name], here is your new price. Three tires: $84. Labor: $60. Subtotal: $144. With 10% tax, the total is $154.40. That saves you 15% on our first price! This offer is valid until Friday, February 28, 2027. [Mechanic’s name]",
               label:"Sample AI answer (written for this lesson)"
@@ -892,7 +892,7 @@ ICA.addUnit({
         {
           h:"Three ways a source can fail",
           body:[
-            "Most people look only for the first kind. The third is the hardest to see.",
+            "It’s easy to look only for the first kind. The third is the hardest to see.",
             {
               table:[
                 ["Kind", "What you find", "Example"],
@@ -919,7 +919,7 @@ ICA.addUnit({
         {
           h:"Example: checking a reading list",
           body:[
-            "**Practice case (invented):** you work at a library that is planning a repair afternoon, where people learn to mend things. You want a small table of books, and you ask an assistant for four. The books are invented for this lesson, and letters stand for the authors’ names.",
+            "**Practice case:** you work at a library that is planning a repair afternoon, where people learn to mend things. You want a small table of books, and you ask an assistant for four. For practice, the titles are made up, and letters stand for the authors’ names.",
             {
               ex:"1. *The Patient Repairer*, Author A (2018)\n2. *Mending Together*, Author B (2021)\n3. *A Small History of the Needle*, Author C (2015)\n4. *Fix It First*, Author B (2020)",
               label:"Sample AI answer (written for this lesson)"
@@ -941,7 +941,7 @@ ICA.addUnit({
           h:"Your turn 1: does it say that?",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** you are writing to the city about bicycle parking near a school. An assistant gives you this paragraph with a source.",
+            "**Practice case:** you are writing to the city about bicycle parking near a school. An assistant gives you this paragraph with a source.",
             {
               ex:"Safer parking increases cycling by 61% (City Cycling Report, 2026, page 14). As the report puts it, “Safe parking is the best way to get people onto bicycles.”",
               label:"Sample AI answer (written for this lesson)"
@@ -949,7 +949,7 @@ ICA.addUnit({
             "In this practice case, the report exists, and you open it. This is page 14:",
             {
               ex:"We asked 310 people who already cycle at least once a month. Of these, 61% said they would cycle more often if there were safer places to park. We did not measure whether people cycled more after new parking was built.",
-              label:"Page 14 of the report (invented for this lesson)"
+              label:"Practice text: page 14 of the report"
             },
             "Answer the first three questions for the claim and for the quote. Then write one sentence that you can safely send. A model is at the start of the next part."
           ]
@@ -1075,7 +1075,7 @@ ICA.addUnit({
           id:"t5u3-l3-x4",
           after:5,
           type:"spot",
-          q:"The source says: *“In our survey of 95 shop owners, 52% said that sales were about the same after the street closed to cars. 30% said that sales went up.”* Tap the parts of the sample AI text that **the source doesn’t support**.",
+          q:"Suppose a source says: *“In our survey of 95 shop owners, 52% said that sales were about the same after the street closed to cars. 30% said that sales went up.”* Tap the parts of the sample AI text that **the source doesn’t support**.",
           ask:"isn’t supported by the source",
           parts:[
             {t:"The survey asked 95 shop owners.", flag:false, why:"The source says this."},
@@ -1217,10 +1217,10 @@ ICA.addUnit({
         {
           h:"Example: a study for a clinic",
           body:[
-            "**Practice case (invented):** you work at the front desk of a small clinic. A doctor forwards a short study and asks you for two lines for the staff meeting.",
+            "**Practice case:** you work at the front desk of a small clinic. A doctor forwards a short study and asks you for two lines for the staff meeting.",
             {
               ex:"We followed 86 adults aged 60 to 75 at two city clinics for three months. Those who received a phone call the day before missed 8% of their appointments. Those who received no call missed 15%. We do not know whether the effect lasts longer, or whether text messages would work as well.",
-              label:"The original (invented for this lesson)"
+              label:"Practice text: the original"
             },
             {
               ex:"Phone reminders cut missed appointments by almost half. Clinics should call every patient the day before a visit. Text messages are a good low-cost alternative.",
@@ -1246,10 +1246,10 @@ ICA.addUnit({
           h:"Your turn 1: put the limits back",
           body:[
             {h:"Your turn 1"},
-            "Here is a test of a new chain oil for bicycles. Compare the test with the summary.",
+            "Imagine a test of a new chain oil for bicycles. Compare the test with the summary.",
             {
               ex:"We tested the oil on 12 bicycles ridden in dry weather for six weeks. On 9 of them, the chain showed less wear than with our old oil. The maker supplied the oil for free. We have not yet tested it in rain.",
-              label:"The original (invented for this lesson)"
+              label:"Practice text: the original"
             },
             {ex:"Tests show that this oil reduces chain wear on bicycles.", label:"Sample AI answer (written for this lesson)"},
             "Use the five lost details. Which are missing? Then rewrite the summary in one or two sentences, so that a customer in a rainy city isn’t misled. A model is at the start of the next part."
@@ -1277,7 +1277,7 @@ ICA.addUnit({
           h:"Whose voice is missing?",
           body:[
             "A summary can keep every number and still be unfair. Many voices saying the same thing are easy to summarize. One voice saying something different is easy to lose.",
-            "Here is an invented example. A library asked visitors about opening on Sundays, and forty people wrote comments. The library manager asked an assistant for a summary.",
+            "Imagine a library that asked visitors about opening on Sundays. Forty people wrote comments, and the library manager asked an assistant for a summary.",
             {
               ex:"Visitors are excited about Sunday opening and praised the friendly staff. A few people mentioned practical details.",
               label:"Sample AI answer (written for this lesson)"
@@ -1369,7 +1369,7 @@ ICA.addUnit({
           id:"t5u3-l4-x2",
           after:0,
           type:"mcq",
-          q:"A study says: “In our test, the app helped 30 nurses at one hospital finish their notes faster.” Which summary keeps the limits?",
+          q:"Suppose a study says: “In our test, the app helped 30 nurses at one hospital finish their notes faster.” Which summary keeps the limits?",
           options:[
             {t:"“The app saved time for 30 nurses in a test at one hospital.”", ok:true, why:"It keeps who, where and the past tense."},
             {t:"“The app helps nurses finish their notes faster.”", why:"The present tense and “nurses” turn one test into a general rule."},
@@ -1553,10 +1553,10 @@ ICA.addUnit({
           h:"Your turn 1: a city council’s report",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a library needs a short item for its noticeboard about a city council’s report. First, read the original once. Then use the routine on the summary. It has **four mistakes**.",
+            "**Practice case:** a library needs a short item for its noticeboard about a city council’s report. First, read the original once. Then use the routine on the summary. It has **four mistakes**.",
             {
               ex:"The Transport Committee proposes closing the main shopping street to cars on Saturdays, from April 3 to September 25, 2027, as a trial. Buses, and residents with a permit, may still use the street. The trial would cost $48,000, of which a state grant would pay $30,000. In a survey of 412 residents, 58% supported the trial, 27% opposed it and 15% were not sure. Shop owners on the street were divided. The council will vote on January 12, 2027.",
-              label:"A city council’s report (invented for practice)"
+              label:"Practice text: a city council’s report"
             },
             {
               ex:"Good news for walkers! The council has approved the closing of the main shopping street to cars on Saturdays from April 3 to September 25, 2027. Buses and residents with a permit can still use the street. The trial will cost the city $48,000. In a survey of 412 residents, 58% supported the idea, and shop owners on the street are in favor too. The council meets on January 21, 2027.",
@@ -1609,7 +1609,7 @@ ICA.addUnit({
             "If you use a tool every week for the same job, write down what your checks find. This is a small **[[ai-audit|audit]]**: a regular look at the tool’s mistakes, so you can see a pattern.",
             {
               ex:"March 4, parents’ email: invented a refund rule\nMarch 11, parents’ email: fine\nMarch 18, schedule notice: wrong weekday\nMarch 25, schedule notice: wrong weekday\nPattern: check weekdays first. Put the full dates in the request.",
-              label:"Invented example: a school office’s record for one month"
+              label:"Example: a school office’s record for one month"
             },
             "Four lines are enough to show the office where to look, and what to change in the request. A record also helps on the day when someone asks, “Can we trust this for the exam schedule?” You can answer with facts."
           ]
@@ -1845,7 +1845,7 @@ ICA.addUnit({
             },
             "When people had to choose what to *do*, such as resting at home or calling an ambulance, the chatbot groups did about as well as the others. The tools didn’t help.",
             "Why the gap? People often described only part of the problem. They didn’t know which detail was important, and the answers often mixed right and wrong ideas. In one pair of chats, two people described the same dangerous headache. Only one of them said that it had started suddenly. That person was told to get emergency care. The other was told to lie down in a dark room.",
-            "The study has limits. The stories were invented, nobody was really ill, and the models were from 2024. But the main point is about conversations, not software versions: **an expert knows what to ask you.**"
+            "The study has limits. The stories were written for the study, nobody was really ill, and the models were from 2024. But the main point is about conversations, not software versions: **an expert knows what to ask you.**"
           ]
         },
         {
@@ -1861,7 +1861,7 @@ ICA.addUnit({
               ]
             },
             {h:"Example: a clinic’s leaflet"},
-            "Here is an invented example. A clinic wants a simple leaflet for patients who are going to have a small operation. The office manager asks an assistant for a first draft, and doesn’t include any patient’s details.",
+            "Suppose a clinic wants a simple leaflet for patients who are going to have a small operation. The office manager asks an assistant for a first draft, and doesn’t include any patient’s details.",
             {
               ex:"Before your procedure: Do not eat for 6 hours. You may drink water. Stop taking blood-thinning tablets two days before. Bring a list of your medicines. Ask someone to take you home.",
               label:"Sample AI answer (written for this lesson)"
@@ -2052,7 +2052,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Use an invented person for these tasks. Don’t write about your own health, legal or money problems here.",
+        intro:"Use an imaginary person for these tasks. Don’t write about your own health, legal or money problems here.",
         tasks:[
           {
             t:"Prepare for an expert",
@@ -2353,7 +2353,7 @@ ICA.addUnit({
       id:"t5u3-q19",
       lesson:"t5u3-l4",
       level:1,
-      q:"A study found that a method **helped** 40 people. A summary says that it **helps** people. What changed?",
+      q:"Suppose a study found that a method **helped** 40 people. A summary says that it **helps** people. What changed?",
       options:[
         {t:"A guess about the future became a result", why:"The study reported something that had happened."},
         {t:"A long sentence was made shorter, and nothing else", why:"The meaning changed as well as the length."},
@@ -2401,7 +2401,7 @@ ICA.addUnit({
       id:"t5u3-q23",
       lesson:"t5u3-l4",
       level:3,
-      q:"A city asks 500 people about closing a road to cars. The AI summary says, “Residents support the plan.” In the data, 70% agree, but all 12 people who use the road to reach the hospital disagree. What is the best summary?",
+      q:"Suppose a city asks 500 people about closing a road to cars. The AI summary says, “Residents support the plan.” In the data, 70% agree, but all 12 people who use the road to reach the hospital disagree. What is the best summary?",
       options:[
         {
           t:"“Residents support the plan, although a small number of people have some concerns.”",
@@ -2595,7 +2595,7 @@ ICA.addUnit({
       id:"t5u3-q35",
       lesson:"t5u3-l6",
       level:3,
-      q:"A pharmacy wants a chatbot that tells customers which medicines they can take together. In tests with complete questions, it was right 96% of the time. What should the pharmacy ask next?",
+      q:"Suppose a pharmacy wants a chatbot that tells customers which medicines they can take together. In tests with complete questions, it was right 96% of the time. What should the pharmacy ask next?",
       options:[
         {
           t:"Can the score reach 97% or 98% before the chatbot goes online?",
@@ -2792,7 +2792,7 @@ ICA.addUnit({
           "**Make a card for each kind of text.** The risky claims are different, and so are the places to check them.",
           {
             ex:"Emails to parents\n1. Date and weekday → school calendar\n2. Price or refund → fee rules, page 2\n3. Child’s class and teacher → class list\nReader: a parent in a hurry, reading on a phone",
-            label:"Invented example: a check card for a school office"
+            label:"Example: a check card for a school office"
           },
           "**When the time isn’t enough,** say what you checked: “I confirmed the three figures on page 1. The rest is unconfirmed.” That is more useful than “looks good.” Or ask for a shorter text.",
           "**Keep one line for each check:** the date, the kind of text, what you found. After a month, look for a pattern, and change your request or your card. This is a small [[ai-audit]]."
@@ -2852,8 +2852,8 @@ ICA.addUnit({
           "Experts can be expensive or hard to reach. Look for free help first: a pharmacist, a health phone line, a consumer advice office, a legal aid service, or the tax office’s own help page."
         ],
         pro:[
-          "**The conversation is part of the system.** Bean and others (*Nature Medicine*, 2026) gave 1,298 adults in the UK invented medical stories. The AI models alone, with the full story, named a fitting condition in 94.9% of cases. People using the same models did so in fewer than 34.5%, and the control group, who used their usual sources, did better. For choosing what to do, there was no clear difference between the groups.",
-          "People often gave incomplete information, and the models offered a mix of right and wrong conditions. The authors conclude that tests with exam questions don’t predict what happens with real users. Limits: invented cases, ten common conditions, three models from 2024, and English speakers in one country.",
+          "**The conversation is part of the system.** Bean and others (*Nature Medicine*, 2026) gave 1,298 adults in the UK short medical stories written for the study. The AI models alone, with the full story, named a fitting condition in 94.9% of cases. People using the same models did so in fewer than 34.5%, and the control group, who used their usual sources, did better. For choosing what to do, there was no clear difference between the groups.",
+          "People often gave incomplete information, and the models offered a mix of right and wrong conditions. The authors conclude that tests with exam questions don’t predict what happens with real users. Limits: written stories and no real patients, ten common conditions, three models from 2024, and English speakers in one country.",
           "**One case.** In August 2025, doctors described a man of 60 who had replaced table salt with sodium bromide for about three months after a chat with ChatGPT, and who needed about three weeks in the hospital. The doctors did not have his chat, so the exact answer is unknown. A single case shows that something can happen, not how often.",
           "**Responsibility.** Makers of general AI tools usually say in their terms that the output is not professional advice. A doctor, a pharmacist or a lawyer has duties to you, and in many countries you can complain to an official body. Some software is approved as a medical device in some countries. That approval is for a named product and a named use, not for chat tools in general.",
           "**In organizations,** decide in advance which topics the tool may not answer, and what it should show instead: a phone number, a person, an official page. Test it with real users’ words. Test questions written by experts are too complete."

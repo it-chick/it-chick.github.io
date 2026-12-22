@@ -210,9 +210,9 @@ ICA.addUnit({
             {lead:"Think of a place where you work, study or meet other people. What would stop if its technology stopped?"},
             "You don’t need to know anything about IT to answer. If you have ever asked, “Is it broken, or is it me?”, you’re ready.",
             "Now walk through the building in your mind. At the entrance, there may be a door that opens with a card. On the front desk, there is a computer, a phone and a printer. If there is a café, it has a till (a cash register) and a card reader. Somewhere in a cupboard, a box with small green lights connects all of them.",
-            "Most people’s list ends about here: *computers, printers, Wi-Fi*. So ask a second question. What would people miss if it stopped? The teachers would miss the class lists. The café would miss its supplier’s website. Everybody would miss email.",
+            "Your list may end about here: *computers, printers, Wi-Fi*. So ask a second question. What would people miss if it stopped? The teachers would miss the class lists. The café would miss its supplier’s website. Everybody would miss email.",
             "None of those three is a machine in the room. The list is getting longer, and its most surprising lines are still to come.",
-            "Keep your place in mind. You’ll come back to it at the end of every lesson in this unit, and in lesson 7 you’ll draw a map of it. When a lesson needs an example that isn’t real, it will say so."
+            "Keep your place in mind. You’ll come back to it at the end of every lesson in this unit, and in lesson 7 you’ll draw a map of it."
           ]
         },
         {
@@ -220,7 +220,7 @@ ICA.addUnit({
           body:[
             "Think of the person who looks after an apartment building. Residents notice the elevator. The caretaker also thinks about the water pipes, the keys, the insurance and the date of the next fire check.",
             "An IT department is a caretaker for information and for the technology that carries it. The things it looks after are called **[[it-asset|assets]]**. An asset is anything that has value for the organization, so an asset can be a laptop, a program or a list of customers.",
-            "Assets fall into four groups. Here is an invented example: a community center with three buildings and 24 staff. Its full list has 184 lines.",
+            "Assets fall into four groups. Imagine a community center with three buildings and 24 staff. Its full list has 184 lines.",
             {
               table:[
                 ["Group", "In the example", "If nobody looks after it"],
@@ -255,7 +255,7 @@ ICA.addUnit({
         {
           h:"You can’t look after what you don’t know about",
           body:[
-            "The UK’s National Cyber Security Centre tells organizations to keep an accurate record of their assets. Its reason is short: things you know about are far easier to protect. The record is called an **[[it-asset-list|asset list]]**, or an inventory. Here is an invented example, with four lines from a community center’s list.",
+            "The UK’s National Cyber Security Centre tells organizations to keep an accurate record of their assets. Its reason is short: things you know about are far easier to protect. The record is called an **[[it-asset-list|asset list]]**, or an inventory. For example, these four lines could come from a community center’s list.",
             {
               table:[
                 ["What", "Where", "Who depends on it", "Date to remember"],
@@ -277,7 +277,7 @@ ICA.addUnit({
             "Imagine that you visit a café to make its asset list. You write this in your notebook.",
             {
               ex:"Two tills. One small card reader for payments, rented from a payment company. A tablet on the wall that shows the menu. The staff play music from the manager’s own phone. Everyone signs in to the tills as “cafe.” Food orders go to a supplier’s website, and only the manager has the password.",
-              label:"Invented example: notes from a café"
+              label:"Example: notes from a café"
             },
             "On paper, make a list with the four columns: *what, where, who depends on it, date or question.* Include at least one line that you can’t touch. Then mark the line that worries you most. A model is at the start of the next part."
           ]
@@ -527,7 +527,7 @@ ICA.addUnit({
         {
           h:"Follow one class list",
           body:[
-            "Here is an invented example. A teacher needs a list of names when an evening class begins. Follow how the list gets to the classroom.",
+            "Imagine a teacher who needs a list of names when an evening class begins. Follow how the list gets to the classroom.",
             {
               fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"t6u1f2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-panel\" x=\"20\" y=\"8\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\">People</text><text class=\"s\" x=\"170\" y=\"47\" text-anchor=\"middle\">the front desk types a new booking</text><path class=\"d-ink\" d=\"M170 60 V74\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-gold\" x=\"20\" y=\"76\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"98\" text-anchor=\"middle\">Hardware</text><text class=\"s\" x=\"170\" y=\"115\" text-anchor=\"middle\">a laptop and the network carry it</text><path class=\"d-ink\" d=\"M170 128 V142\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-lup\" x=\"20\" y=\"144\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"166\" text-anchor=\"middle\">Software</text><text class=\"s\" x=\"170\" y=\"183\" text-anchor=\"middle\">the booking system checks it and saves it</text><path class=\"d-ink\" d=\"M170 196 V210\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-sage\" x=\"20\" y=\"212\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"234\" text-anchor=\"middle\">Data</text><text class=\"s\" x=\"170\" y=\"251\" text-anchor=\"middle\">14 names, Room 2, 6:00 p.m.</text><path class=\"d-ink\" d=\"M170 264 V278\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-rose\" x=\"20\" y=\"280\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"302\" text-anchor=\"middle\">Process</text><text class=\"s\" x=\"170\" y=\"319\" text-anchor=\"middle\">at 5:00 p.m., somebody prints the list</text><text class=\"s\" x=\"170\" y=\"358\" text-anchor=\"middle\">The teacher has the right list</text></svg>",
               alt:"Five boxes in a chain. People: the front desk types a new booking. Hardware: a laptop and the network carry it. Software: the booking system checks it and saves it. Data: 14 names, Room 2, 6:00 p.m. Process: at 5:00 p.m., somebody prints the list. At the end, the teacher has the right list.",
@@ -551,7 +551,7 @@ ICA.addUnit({
           h:"Your turn 1: which part?",
           body:[
             {h:"Your turn 1"},
-            "Read three invented problems from a community center. For each one, name the part that failed first, and one fix.",
+            "Read three practice problems from a community center. For each one, name the part that failed first, and one fix.",
             {
               ol:[
                 "Bread is delivered to the café on Sundays, when it is closed. The closing day changed in the fall. Nobody has the job of telling the supplier.",
@@ -601,7 +601,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "Now write a line for this invented case: *“Someone must check that the hall heater is off in the evening.”* The last class ends at 9:00 p.m. A caretaker works until 9:30 on weekdays. On Saturdays, the events manager closes the building."
+            "Now write a line for this practice case: *“Someone must check that the hall heater is off in the evening.”* The last class ends at 9:00 p.m. A caretaker works until 9:30 on weekdays. On Saturdays, the events manager closes the building."
           ]
         },
         {
@@ -806,7 +806,7 @@ ICA.addUnit({
         {
           h:"Eight systems you’ll meet almost everywhere",
           body:[
-            "Workplaces look different from outside. Behind the front desk, they are surprisingly similar. Learn this table once, and you can find your way in a new job much faster. The middle column is an invented example, a community center.",
+            "Workplaces look different from outside. Behind the front desk, they are surprisingly similar. Learn this table once, and you can find your way in a new job much faster. As an example, the middle column shows a community center.",
             {
               table:[
                 ["The system’s job", "At a community center", "In other places"],
@@ -859,7 +859,7 @@ ICA.addUnit({
           h:"One official place for each fact",
           body:[
             "Imagine that you find four phone numbers for the same teacher: one in the booking system, one in the staff list, one in a coworker’s spreadsheet and one on a note by the phone. Two of them are old. Which one should you call?",
-            "The answer is to agree on one place that counts as official for each kind of fact. IT people call it the **[[it-system-of-record|system of record]]**. Other places may have copies. When two copies disagree, the official place wins, and corrections are made there first. Here is an invented example.",
+            "The answer is to agree on one place that counts as official for each kind of fact. IT people call it the **[[it-system-of-record|system of record]]**. Other places may have copies. When two copies disagree, the official place wins, and corrections are made there first. For example, a community center might agree on this.",
             {
               table:[
                 ["Fact", "Official place", "Who keeps it right"],
@@ -876,7 +876,7 @@ ICA.addUnit({
           h:"Your turn 1: a small hotel",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** a hotel has 20 rooms. It uses these things: a program for room bookings, a program that prints bills, a key-card machine, a website with a booking page, a shared calendar for cleaning, and a sheet of paper for staff phone numbers.",
+            "**Practice case:** a hotel has 20 rooms. It uses these things: a program for room bookings, a program that prints bills, a key-card machine, a website with a booking page, a shared calendar for cleaning, and a sheet of paper for staff phone numbers.",
             {
               ol:[
                 "Which one is the core system?",
@@ -903,7 +903,7 @@ ICA.addUnit({
           h:"Your turn 2: which number is right?",
           body:[
             {h:"Your turn 2"},
-            "**Practice case (invented):** a Spanish class moved from Room 2 to Room 5. The booking system says Room 5. The poster at the door says Room 2. A coworker’s spreadsheet says Room 2. An email from the teacher last week says Room 4.",
+            "**Practice case:** a Spanish class moved from Room 2 to Room 5. The booking system says Room 5. The poster at the door says Room 2. A coworker’s spreadsheet says Room 2. An email from the teacher last week says Room 4.",
             "Decide which room to tell a student, and write one message of two sentences to the team so that this doesn’t happen again.",
             {h:"Check Your turn 2"},
             {
@@ -1116,7 +1116,7 @@ ICA.addUnit({
         {
           h:"Example: one center’s roles",
           body:[
-            "Here is an invented example: the roles of a community center, on one page.",
+            "Imagine that a community center puts its roles on one page.",
             {
               table:[
                 ["Role", "Booking system", "Shared files", "Finance program"],
@@ -1136,7 +1136,7 @@ ICA.addUnit({
           h:"Five questions before you say yes",
           body:[
             "Imagine that you work in IT. An events manager comes to your desk in a hurry. “I have a new helper for the spring festival. Can you give her the same access as me? Just copy mine.”",
-            "It sounds easy. But the manager has worked there for six years, and his access has grown with every project. Five questions take two minutes. The answers here are invented.",
+            "It sounds easy. But the manager has worked there for six years, and his access has grown with every project. Five questions take two minutes. The conversation might go like this.",
             {
               table:[
                 ["Question", "The manager’s answer"],
@@ -1155,7 +1155,7 @@ ICA.addUnit({
           h:"Your turn 1: four requests",
           body:[
             {h:"Your turn 1"},
-            "Use the table of roles and the five questions. For each invented request, write *yes*, *no* or *ask first*, and add a few words.",
+            "Use the table of roles and the five questions. For each practice request, write *yes*, *no* or *ask first*, and add a few words.",
             {
               ol:[
                 "A teacher wants to see tonight’s class list for **her own** class.",
@@ -1392,7 +1392,7 @@ ICA.addUnit({
         {
           h:"Joining: a good first week",
           body:[
-            "Here is an invented example: a new teacher starts evening classes on Monday, January 25. This is how the first week should look. It is planned **before** the teacher arrives.",
+            "Imagine that a new teacher starts evening classes on Monday, January 25. This is how the first week should look. It is planned **before** the teacher arrives.",
             {
               ol:[
                 "**A week before:** the finance manager adds the name to the staff list and tells IT: “Teacher, from January 25.”",
@@ -1408,7 +1408,7 @@ ICA.addUnit({
         {
           h:"Moving: how access grows",
           body:[
-            "Here is an invented example. An employee started in a center’s café. Two years later she moved to the front desk, and last fall she became a helper in finance. Everyone is happy with her work. But look at her access.",
+            "Imagine an employee who started in a center’s café. Two years later she moved to the front desk, and last fall she became a helper in finance. Everyone is happy with her work. But look at her access.",
             {
               fig:"<svg viewBox=\"0 0 340 306\"><defs><marker id=\"t6u1f5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><text class=\"s\" x=\"14\" y=\"22\" text-anchor=\"start\">What she can open</text><rect class=\"d-gold\" x=\"14\" y=\"196\" width=\"96\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"62\" y=\"222.5\" text-anchor=\"middle\">Café</text><text class=\"s\" x=\"62\" y=\"262\" text-anchor=\"middle\">Year 1</text><text class=\"s\" x=\"62\" y=\"279\" text-anchor=\"middle\">café</text><rect class=\"d-gold\" x=\"122\" y=\"196\" width=\"96\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"222.5\" text-anchor=\"middle\">Café</text><rect class=\"d-lup\" x=\"122\" y=\"146\" width=\"96\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"172.5\" text-anchor=\"middle\">Front desk</text><text class=\"s\" x=\"170\" y=\"262\" text-anchor=\"middle\">Year 3</text><text class=\"s\" x=\"170\" y=\"279\" text-anchor=\"middle\">front desk</text><rect class=\"d-gold\" x=\"230\" y=\"196\" width=\"96\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"278\" y=\"222.5\" text-anchor=\"middle\">Café</text><rect class=\"d-lup\" x=\"230\" y=\"146\" width=\"96\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"278\" y=\"172.5\" text-anchor=\"middle\">Front desk</text><rect class=\"d-sage\" x=\"230\" y=\"96\" width=\"96\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"278\" y=\"122.5\" text-anchor=\"middle\">Finance</text><text class=\"s\" x=\"278\" y=\"262\" text-anchor=\"middle\">Year 4</text><text class=\"s\" x=\"278\" y=\"279\" text-anchor=\"middle\">finance</text><text class=\"s\" x=\"278\" y=\"64\" text-anchor=\"middle\">needs one,</text><text class=\"s\" x=\"278\" y=\"81\" text-anchor=\"middle\">has three</text></svg>",
               alt:"Three columns that grow. In year 1, an employee works in the café and has café access. In year 3, she works at the front desk and has café and front desk access. In year 4, she works in finance and has all three. She needs one and has three.",
@@ -1442,7 +1442,7 @@ ICA.addUnit({
           h:"Your turn 1: a last day at the café",
           body:[
             {h:"Your turn 1"},
-            "**Practice case (invented):** an assistant has helped to run a center’s café for five years. The last day is Friday, March 26, and work finishes at 5:00 p.m. The assistant has:",
+            "**Practice case:** an assistant has helped to run a center’s café for five years. The last day is Friday, March 26, and work finishes at 5:00 p.m. The assistant has:",
             {
               list:[
                 "a work account, with the café folder",
@@ -1477,7 +1477,7 @@ ICA.addUnit({
           h:"The monthly check: compare two lists",
           body:[
             "Even a good process misses someone. So choose a day, such as the first Monday of each month, and put two lists next to each other: the people who should have an account, and the accounts that are open.",
-            "Here is an invented example. There are 40 people on the first list and 47 accounts on the second. Seven accounts have no person. Before you call that a problem, look at each one.",
+            "Suppose that there are 40 people on the first list and 47 accounts on the second. Seven accounts have no person. Before you call that a problem, look at each one.",
             {
               table:[
                 ["Account without a person", "How many", "What to do"],
@@ -1708,7 +1708,7 @@ ICA.addUnit({
         {
           h:"Look at five years, not at the first bill",
           body:[
-            "Here is an invented example. A community center needs a booking system, and it has three offers. Your eye probably goes to the smallest first number. Look at the last row before you decide.",
+            "Imagine a community center that needs a booking system and has three offers. Your eye probably goes to the smallest first number. Look at the last row before you decide.",
             {
               table:[
                 ["", "Subscribe", "Buy", "Build"],
@@ -1745,7 +1745,7 @@ ICA.addUnit({
           h:"Your turn 1: choose a way",
           body:[
             {h:"Your turn 1"},
-            "For each invented case, choose *build*, *buy* or *subscribe*. Write one reason, and one question to ask before you decide.",
+            "For each practice case, choose *build*, *buy* or *subscribe*. Write one reason, and one question to ask before you decide.",
             {
               ol:[
                 "A bakery with four people wants to send a newsletter to its customers.",
@@ -1792,7 +1792,7 @@ ICA.addUnit({
           body:[
             {
               ex:"An events manager needs a quick survey about a spring festival. He finds a free tool, signs up with his private email and types in 60 volunteers’ names and phone numbers. It works in ten minutes. He is proud of it, and fairly so.",
-              label:"Invented example: a quick survey"
+              label:"Example: a quick survey"
             },
             "Suppose that you notice it by chance. Don’t tell him off. Ask three questions: *Who can see the list? What happens to it when you leave? What does the company do with the numbers?* An honest answer to all three is often “I don’t know.”",
             "Then look for a checked way to do the same job. The organization’s own online office programs may have a survey form. The questions can move there, and the list can be deleted from the free tool. People choose their own tools when the official way is slow or unknown. The best answer is a quick, friendly official way.",
@@ -1988,7 +1988,7 @@ ICA.addUnit({
           body:[
             "A **[[it-dependency|dependency]]** is something that another thing needs in order to work. A lamp depends on a switch, a wire and a power station. When the power station stops, the lamp is not broken, but the room is dark.",
             "If many things depend on one part, and there is no second one, that part is a **[[it-single-point-of-failure|single point of failure]]**. It can be a machine, a supplier, a password or a person.",
-            "**Practice case (invented):** a community center has three buildings. The main building has the offices, the old file server and an internet line. The café is across the street, and it uses the same line. The annex, two kilometers away, has classrooms and its own line. The booking system and email are online. You’ll use this case until the end of the lesson.",
+            "**Practice case:** a community center has three buildings. The main building has the offices, the old file server and an internet line. The café is across the street, and it uses the same line. The annex, two kilometers away, has classrooms and its own line. The booking system and email are online. You’ll use this case until the end of the lesson.",
             {
               fig:"<svg viewBox=\"0 0 340 330\"><defs><marker id=\"t6u1f7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-rose\" x=\"80\" y=\"8\" width=\"180\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"34.5\" text-anchor=\"middle\">Main building internet</text><path class=\"d-ink\" d=\"M120 52 L62 86\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><path class=\"d-ink\" d=\"M170 52 V86\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><path class=\"d-ink\" d=\"M220 52 L278 86\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><rect class=\"d-gold\" x=\"8\" y=\"88\" width=\"104\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"60\" y=\"110\" text-anchor=\"middle\">Office</text><text class=\"s\" x=\"60\" y=\"127\" text-anchor=\"middle\">computers</text><rect class=\"d-gold\" x=\"118\" y=\"88\" width=\"104\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"110\" text-anchor=\"middle\">Café building</text><text class=\"s\" x=\"170\" y=\"127\" text-anchor=\"middle\">café, youth club</text><rect class=\"d-panel\" x=\"228\" y=\"88\" width=\"104\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"280\" y=\"110\" text-anchor=\"middle\">Door list</text><text class=\"s\" x=\"280\" y=\"127\" text-anchor=\"middle\">updates</text><path class=\"d-ink\" d=\"M60 140 V176\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><path class=\"d-ink\" d=\"M170 140 V176\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><rect class=\"d-lup\" x=\"8\" y=\"178\" width=\"104\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"60\" y=\"198.5\" text-anchor=\"middle\">Bookings</text><text class=\"s\" x=\"60\" y=\"215.5\" text-anchor=\"middle\">and email,</text><text class=\"s\" x=\"60\" y=\"232.5\" text-anchor=\"middle\">from here</text><rect class=\"d-lup\" x=\"118\" y=\"178\" width=\"104\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"198.5\" text-anchor=\"middle\">Card reader</text><text class=\"s\" x=\"170\" y=\"215.5\" text-anchor=\"middle\">no card</text><text class=\"s\" x=\"170\" y=\"232.5\" text-anchor=\"middle\">payments</text><rect class=\"d-sage\" x=\"228\" y=\"178\" width=\"104\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"280\" y=\"198.5\" text-anchor=\"middle\">Doors</text><text class=\"s\" x=\"280\" y=\"215.5\" text-anchor=\"middle\">known cards</text><text class=\"s\" x=\"280\" y=\"232.5\" text-anchor=\"middle\">still work</text><rect class=\"d-sage\" x=\"20\" y=\"268\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"289\" text-anchor=\"middle\">The annex has its own internet line</text><text class=\"s\" x=\"170\" y=\"306\" text-anchor=\"middle\">classes there go on</text></svg>",
               alt:"A map of what depends on the main building’s internet line. The office computers need it to reach the booking system and email. The café building across the street needs it, so the card reader there depends on it too. The door system needs it to send new card lists to the annex, but known cards still open the doors. The annex has its own internet line, so classes there go on.",
@@ -2008,7 +2008,7 @@ ICA.addUnit({
         {
           h:"Practice case: a Thursday without bookings",
           body:[
-            "Here is the same invented center on a bad day. A new version of the booking system has a fault, and it stops for every customer. It isn’t the center’s mistake, and the center can’t repair it.",
+            "Now imagine the same center on a bad day. A new version of the booking system has a fault, and it stops for every customer. It isn’t the center’s mistake, and the center can’t repair it.",
             {
               table:[
                 ["Time", "What happened"],
@@ -2045,7 +2045,7 @@ ICA.addUnit({
           h:"Your turn 1: what still works?",
           body:[
             {h:"Your turn 1"},
-            "Back to the invented center. A digger cuts the internet cable at the main building at 11:00 a.m. The electricity is fine. Use the map from this lesson. For each line, write *works* or *doesn’t work*, and why.",
+            "Back to our practice center. A digger cuts the internet cable at the main building at 11:00 a.m. The electricity is fine. Use the map from this lesson. For each line, write *works* or *doesn’t work*, and why.",
             {
               ol:[
                 "The café across the street takes a card payment.",
@@ -2076,7 +2076,7 @@ ICA.addUnit({
         {
           h:"What must come back first?",
           body:[
-            "You can’t prepare everything equally well. Ask one question about each system: **how long can we manage without it?** The person who does the work should answer, not IT. Here are the invented center’s answers.",
+            "You can’t prepare everything equally well. Ask one question about each system: **how long can we manage without it?** The person who does the work should answer, not IT. Here are our practice center’s answers.",
             {
               table:[
                 ["System", "How long is fine?", "What we do in the meantime"],
@@ -2093,7 +2093,7 @@ ICA.addUnit({
         {
           h:"Practice: map a small clinic",
           body:[
-            "Now put the unit together. Here is a finished example, for an invented clinic with two doctors, a nurse and a front desk. Read it, and then make your own in Apply.",
+            "Now put the unit together. Here is a finished example. Imagine a small clinic with two doctors, a nurse and a front desk. Read its map, and then make your own in Apply.",
             {
               fig:"<svg viewBox=\"0 0 340 368\"><defs><marker id=\"t6u1f8\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"80\" y=\"8\" width=\"180\" height=\"48\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">★ Patient records</text><text class=\"s\" x=\"170\" y=\"45\" text-anchor=\"middle\">online, core system</text><rect class=\"d-gold\" x=\"8\" y=\"92\" width=\"100\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"58\" y=\"114\" text-anchor=\"middle\">Internet box</text><text class=\"s\" x=\"58\" y=\"131\" text-anchor=\"middle\">one, no spare</text><rect class=\"d-gold\" x=\"120\" y=\"92\" width=\"100\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"114\" text-anchor=\"middle\">Sign-in</text><text class=\"s\" x=\"170\" y=\"131\" text-anchor=\"middle\">two people</text><rect class=\"d-gold\" x=\"232\" y=\"92\" width=\"100\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"282\" y=\"114\" text-anchor=\"middle\">Supplier</text><text class=\"s\" x=\"282\" y=\"131\" text-anchor=\"middle\">call: 24 hours</text><path class=\"d-ink\" d=\"M58 92 L108 58\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f8)\"/><path class=\"d-ink\" d=\"M170 92 V58\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f8)\"/><path class=\"d-ink\" d=\"M282 92 L232 58\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f8)\"/><text class=\"s\" x=\"170\" y=\"166\" text-anchor=\"middle\">records need all three</text><rect class=\"d-sage\" x=\"8\" y=\"184\" width=\"154\" height=\"48\" rx=\"9\" stroke-width=\"2\"/><text x=\"85\" y=\"204\" text-anchor=\"middle\">Phone line</text><text class=\"s\" x=\"85\" y=\"221\" text-anchor=\"middle\">works without internet</text><rect class=\"d-sage\" x=\"178\" y=\"184\" width=\"154\" height=\"48\" rx=\"9\" stroke-width=\"2\"/><text x=\"255\" y=\"204\" text-anchor=\"middle\">Fridge alarm</text><text class=\"s\" x=\"255\" y=\"221\" text-anchor=\"middle\">own battery</text><rect class=\"d-rose\" x=\"8\" y=\"254\" width=\"324\" height=\"48\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"274\" text-anchor=\"middle\">Weak points</text><text class=\"s\" x=\"170\" y=\"291\" text-anchor=\"middle\">one internet box · one person knows the settings</text><rect class=\"d-panel\" x=\"8\" y=\"316\" width=\"324\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"342.5\" text-anchor=\"middle\">Paper plan: printed list, blank forms</text></svg>",
               alt:"A map of a small clinic. The core system, patient records, is online. It needs three things: the internet box, of which there is only one; the sign-in, managed by a doctor and the front desk; and the supplier, who can be called at any hour. The phone line works without the internet, and the fridge alarm has its own battery. The weak points are the single internet box and the fact that one person knows its settings. The paper plan is a list printed at 6 p.m. and blank forms.",
@@ -2234,7 +2234,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"This is the practice project for the unit. Choose a small clinic, shop, school or club. It can be real (without private details) or invented. Your lists from lessons 1, 3 and 4 will help.",
+        intro:"This is the practice project for the unit. Choose a small clinic, shop, school or club. It can be real (without private details), or you can make one up. Your lists from lessons 1, 3 and 4 will help.",
         tasks:[
           {
             t:"Draw the map",
@@ -3048,7 +3048,7 @@ ICA.addUnit({
               ["After five years", "$9,000", "$9,200"]
             ]
           },
-          "In this invented example, the subscription looks much cheaper in the first year. After five, they are almost equal. Then other questions decide: who installs updates, who can wait, who has the time.",
+          "In this example, the subscription looks much cheaper in the first year. After five, they are almost equal. Then other questions decide: who installs updates, who can wait, who has the time.",
           "**Change the program or the work?** A special version costs money again at each update. Often it is cheaper to change a habit.",
           "**Write an [[it-exit-plan|exit plan]].** Ask for a full export, open it in another program and compare ten entries with the screen. Do it once a year.",
           "**When a team uses a tool that nobody checked,** ask what it needed. A quick and friendly official way works better than a ban."

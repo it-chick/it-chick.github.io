@@ -47,7 +47,7 @@ ICA.addUnit({
       "Before you learn anything new, redesign one screen. In lesson 13 you will do the same task again, and compare the two versions in the Design Lab by dragging a line across them. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u12-l1-s0", start:"screen-cluttered", textLabel:"Your brief", t:"Starting task: a booking screen",
        prompt:"Redesign the booking screen of Lantern Noodle Bar so that people can book a table quickly. Work quickly and don’t polish. Then save.",
-       text:"**Starting task: a booking screen.**\n\nLantern Noodle Bar has a phone app. The owner, Mrs. Okafor, says: “People open this screen to book a table, but many tap the orange button, or give up.”\n\nThe lab opens the screen as it is now. It has a loud photo, a red “20% OFF” badge, three colored icons, a big orange “ORDER DELIVERY INSTEAD” button and a small gray **Reserve** button.\n\n**Keep:** the restaurant’s name, “Open today until 10 p.m. · 0.4 miles away”, the date, time and number of people, a **Reserve** button and a way to cancel.\n\n**You may** move, resize, recolor or delete anything else. A tap selects a shape; a second tap selects the words on it.\n\n**Your task:** make **Reserve** the part people notice and tap. Work quickly; you will redesign this screen again in lesson 13.",
+       text:"**Starting task: a booking screen.**\n\nOur practice client is Lantern Noodle Bar, a restaurant with a phone app. The owner, Mrs. Okafor, says: “People open this screen to book a table, but many tap the orange button, or give up.”\n\nThe lab opens the screen as it is now. It has a loud photo, a red “20% OFF” badge, three colored icons, a big orange “ORDER DELIVERY INSTEAD” button and a small gray **Reserve** button.\n\n**Keep:** the restaurant’s name, “Open today until 10 p.m. · 0.4 miles away”, the date, time and number of people, a **Reserve** button and a way to cancel.\n\n**You may** move, resize, recolor or delete anything else. A tap selects a shape; a second tap selects the words on it.\n\n**Your task:** make **Reserve** the part people notice and tap. Work quickly; you will redesign this screen again in lesson 13.",
        rubric:["Reserve is the clear focal point of the screen","The date, time and number of people are easy to find and read","Nothing else competes with Reserve: not the badge, the photo or another button","Reserve is at least 48 px tall and easy to reach with a thumb","All text shows ✓ for contrast in the lab","I saved my screen in the lab"]},
       "Keep your first version, even if you don’t like it. It shows where you started."
     ]},
@@ -122,10 +122,10 @@ ICA.addUnit({
         "Find your phone’s text size setting. It is usually under **Display** or **Accessibility**, called **Text size** or **Font size**. If your phone looks different, search the settings for “text size”. Make the text much bigger, open the app again and take a second screenshot.",
         "Compare the two screenshots. Did anything break, overlap or disappear? Then set the text size back."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**What learners often find in Your turn 2.**",
+      "**What you might find in Your turn 2.**",
       {list:[
         "The main action is usually the strongest color or the biggest shape on the screen, often at the bottom. On some screens there is no clear main action, and that makes the screen harder to use.",
         "Tapping often opens a new screen, shows a short message, or changes a color or an icon. Some taps show nothing at all, and that feels broken.",
@@ -284,7 +284,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l2-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a clear primary button",
        prompt:"Make Reserve a clear primary button with a label that says what happens, and turn Cancel into a quieter button that is still easy to tap. Then save.",
-       text:"**A clear primary button.**\n\nThe lab opens Lantern Noodle Bar’s booking screen. Its gray Reserve button looks switched off, and Cancel is a small gray word.\n\n1. Make sure **Grid** is on. Select the **Reserve** pill. Give it a strong **Fill**, such as #1F5F5B, and a **Height** of 56.\n2. Tap the pill again to select its word. Change the words to **Reserve table**, make them white, and set **Weight** to 600 and **Size** to 18. Check that the contrast line shows ✓.\n3. **Make room.** Reserve is at Y 740, so a second button under it would run off the bottom of the screen. Drag the Reserve pill up until its **Y** is 680; its word moves with it. (Typing **Y** 680 for the pill works too: its word moves with it, to Y 696.)\n4. **A second button:** tap **＋ Shape**, choose **Pill**, and set X 20, Y 748, **Width** 350, **Height** 48, with a pale **Fill** such as #E7F2F1. That leaves 12 px between the two pills and 48 px free at the bottom of the screen.\n5. Select the word **Cancel** and change it to **Back**, because nothing has been booked yet. Make it #1F5F5B, **Weight** 600, **Size** 16, and type **Y** 762 so that it is centered on the pale pill. (New shapes go behind text, so the word stays on top.)\n6. Run the **Squint test**. Reserve table should be the strongest button. Save.",
+       text:"**A clear primary button.**\n\nThe lab opens a practice booking screen for Lantern Noodle Bar. Its gray Reserve button looks switched off, and Cancel is a small gray word.\n\n1. Make sure **Grid** is on. Select the **Reserve** pill. Give it a strong **Fill**, such as #1F5F5B, and a **Height** of 56.\n2. Tap the pill again to select its word. Change the words to **Reserve table**, make them white, and set **Weight** to 600 and **Size** to 18. Check that the contrast line shows ✓.\n3. **Make room.** Reserve is at Y 740, so a second button under it would run off the bottom of the screen. Drag the Reserve pill up until its **Y** is 680; its word moves with it. (Typing **Y** 680 for the pill works too: its word moves with it, to Y 696.)\n4. **A second button:** tap **＋ Shape**, choose **Pill**, and set X 20, Y 748, **Width** 350, **Height** 48, with a pale **Fill** such as #E7F2F1. That leaves 12 px between the two pills and 48 px free at the bottom of the screen.\n5. Select the word **Cancel** and change it to **Back**, because nothing has been booked yet. Make it #1F5F5B, **Weight** 600, **Size** 16, and type **Y** 762 so that it is centered on the pale pill. (New shapes go behind text, so the word stays on top.)\n6. Run the **Squint test**. Reserve table should be the strongest button. Save.",
        rubric:["There is one primary button, and it is filled with a strong color","The label says what will happen (Reserve table)","Reserve is at least 48 px tall","The second button is quieter but still clearly a button","The two buttons have at least 8 px between them","Both labels show ✓ for contrast"]},
       "A model is at the start of the next part."
     ]},
@@ -453,7 +453,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l3-s1", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a field with a hint and an error",
        prompt:"Add a “Name for the booking” field to the booking screen, with a label, a hint, a clear edge and a helpful error message. Then save.",
-       text:"**A field with a hint and an error.**\n\nLantern Noodle Bar needs a name for each booking. Add a field for it between the details and Reserve. There is already room there.\n\n1. Make sure **Grid** is on.\n2. **Label:** tap **＋ Text** and type **Name for the booking**. Set **X** 20, **Y** 516, **Width** 350, **Size** 15, **Weight** 600, color #222222.\n3. **Hint:** add another text: **So the staff can find your table**. X 20, Y 540, Width 350, Size 14, color #555555.\n4. **The field:** tap **＋ Shape** and choose **Box**: X 20, Y 568, Width 350, **Height** 48, **Fill** #F4F4F4. Then tap **＋ Shape** again and choose **Line** (↔ Across) for the field’s bottom edge: **Length** 350, **Thickness** 2, color #767676, at X 20, Y 614.\n5. **The error:** imagine that someone tapped Reserve with the field empty. Make the line #B3261E. Tap **＋ Symbol**, choose **Warning**, **Size** 20, color #B3261E, at X 20, Y 628. Next to it, add a text: **Add a name so the staff can find your table**, X 48, Y 628, Width 322, Size 14, color #B3261E.\n6. Select each text and check that it shows ✓ for contrast. Save.",
+       text:"**A field with a hint and an error.**\n\nImagine that Lantern Noodle Bar needs a name for each booking. Add a field for it between the details and Reserve. There is already room there.\n\n1. Make sure **Grid** is on.\n2. **Label:** tap **＋ Text** and type **Name for the booking**. Set **X** 20, **Y** 516, **Width** 350, **Size** 15, **Weight** 600, color #222222.\n3. **Hint:** add another text: **So the staff can find your table**. X 20, Y 540, Width 350, Size 14, color #555555.\n4. **The field:** tap **＋ Shape** and choose **Box**: X 20, Y 568, Width 350, **Height** 48, **Fill** #F4F4F4. Then tap **＋ Shape** again and choose **Line** (↔ Across) for the field’s bottom edge: **Length** 350, **Thickness** 2, color #767676, at X 20, Y 614.\n5. **The error:** imagine that someone tapped Reserve with the field empty. Make the line #B3261E. Tap **＋ Symbol**, choose **Warning**, **Size** 20, color #B3261E, at X 20, Y 628. Next to it, add a text: **Add a name so the staff can find your table**, X 48, Y 628, Width 322, Size 14, color #B3261E.\n6. Select each text and check that it shows ✓ for contrast. Save.",
        rubric:["The label is above the field, where it stays visible","A short hint comes between the label and the field","The field has a clear bottom edge in a dark color, not a faint line","The field is at least 44 px tall","The error is next to the field, in words with an icon, and says how to fix it","Every text shows ✓ for contrast, and I saved a version"]},
       "A model is at the start of the next part."
     ]},
@@ -472,10 +472,10 @@ ICA.addUnit({
         "The button label says what will happen.",
         "You can see where each field is: it has a clear edge, not only a pale shape."
       ]},
-      "Then write the one change that would help most. Common findings are at the start of the next part."
+      "Then write the one change that would help most. Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What learners often find in Your turn 3.**",
+      "**What you might find in Your turn 3.**",
       {list:[
         "Placeholders used instead of labels, especially in short forms such as log-in boxes.",
         "Questions that the service doesn’t really need, such as a date of birth for a newsletter.",
@@ -581,15 +581,15 @@ ICA.addUnit({
         "On the third screen, answer the three questions: Where am I? Where can I go? How do I get back? For each one, write what told you: a title, a marked tab, an arrow, or nothing.",
         "Go back to the start without closing the app. Count the taps, and note anything that surprised you."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "Titles usually answer “Where am I?”, but some screens have no title, or a title that doesn’t match the button that led there.",
         "A tab bar answers “Where can I go?” at once, as long as the current tab is marked. Some deeper screens hide the tab bar, and people feel lost.",
         "The back arrow usually works. Some apps jump all the way back to the start instead of one step.",
-        "Sections behind a ☰ menu were the hardest to remember."
+        "Sections behind a ☰ menu may be the hardest to remember."
       ]},
       "Each question you couldn’t answer is a place where someone could get lost."
     ]},
@@ -607,7 +607,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l3-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a tab bar",
        prompt:"Add a back arrow and a tab bar with four sections to the booking screen. Show the current tab in more than color, and keep the tabs above the bottom 34 px. Then save.",
-       text:"**A tab bar.**\n\nLantern Noodle Bar’s app has four sections: **Home**, **Bookings**, **Messages** and **Profile**. People are now in **Bookings**.\n\n1. Make sure **Grid** is on. **Make room first:** drag the Reserve pill up to about **Y** 660; its word moves with it. (Typing **Y** 660 for the pill works too: its word moves with it, to Y 675.) Delete the word **Cancel**: the back arrow and the tabs are the ways out.\n2. **Back:** tap **＋ Symbol** and choose **Arrow left**. Make it white, **Size** 28, at X 16, Y 50 in the top bar. Move the words “Book a table” to X 56 and set their **Width** to 314, so the block ends at the screen’s right edge.\n3. **The bar:** tap **＋ Shape**, choose **Box**, and make it the full width and 90 px tall at the bottom: X 0, Y 754, **Width** 390, **Height** 90, with a pale **Fill** such as #F4F4F4. The bar’s color may run to the bottom edge, but its symbols and words must stay above the bottom 34 px (lesson 6 explains why).\n4. **Four tabs:** add four symbols, **House**, **Calendar**, **Speech bubble** and **Person**, **Size** 24, at Y 766 and X 37, 134, 232 and 329: one in the middle of each quarter of the bar. Under them, add four labels with **＋ Text**: Home, Bookings, Messages, Profile. Give each **Size** 12, **Line height** 1.2, **Width** 97 and **Alignment** Center, at Y 794 and X 0, 97, 195 and 292.\n5. **Current tab:** make the Calendar and the word Bookings #1F5F5B, and set Bookings to **Weight** 700. Make the other three symbols and labels #555555. Add a short **Box** above the Calendar: 48 × 4 px (4 px is the thinnest box the lab makes), #1F5F5B, at X 122, Y 754.\n6. Select each tab label and check that it shows ✓ for contrast. Save.",
+       text:"**A tab bar.**\n\nPicture the Lantern Noodle Bar app with four sections: **Home**, **Bookings**, **Messages** and **Profile**. People are now in **Bookings**.\n\n1. Make sure **Grid** is on. **Make room first:** drag the Reserve pill up to about **Y** 660; its word moves with it. (Typing **Y** 660 for the pill works too: its word moves with it, to Y 675.) Delete the word **Cancel**: the back arrow and the tabs are the ways out.\n2. **Back:** tap **＋ Symbol** and choose **Arrow left**. Make it white, **Size** 28, at X 16, Y 50 in the top bar. Move the words “Book a table” to X 56 and set their **Width** to 314, so the block ends at the screen’s right edge.\n3. **The bar:** tap **＋ Shape**, choose **Box**, and make it the full width and 90 px tall at the bottom: X 0, Y 754, **Width** 390, **Height** 90, with a pale **Fill** such as #F4F4F4. The bar’s color may run to the bottom edge, but its symbols and words must stay above the bottom 34 px (lesson 6 explains why).\n4. **Four tabs:** add four symbols, **House**, **Calendar**, **Speech bubble** and **Person**, **Size** 24, at Y 766 and X 37, 134, 232 and 329: one in the middle of each quarter of the bar. Under them, add four labels with **＋ Text**: Home, Bookings, Messages, Profile. Give each **Size** 12, **Line height** 1.2, **Width** 97 and **Alignment** Center, at Y 794 and X 0, 97, 195 and 292.\n5. **Current tab:** make the Calendar and the word Bookings #1F5F5B, and set Bookings to **Weight** 700. Make the other three symbols and labels #555555. Add a short **Box** above the Calendar: 48 × 4 px (4 px is the thinnest box the lab makes), #1F5F5B, at X 122, Y 754.\n6. Select each tab label and check that it shows ✓ for contrast. Save.",
        rubric:["There is a back arrow at the top left","The tab bar has four tabs, each with a symbol and a label","Each tab is at least 48 px tall and the tabs share the width evenly","The current tab is shown by weight and a bar, not only by color","Every tab label shows ✓ for contrast","The symbols and labels stay above the bottom 34 px, and Reserve is still visible above the bar"]},
       "A model is at the start of the next part."
     ]},
@@ -760,7 +760,7 @@ ICA.addUnit({
     ]},
     {h:"Fix three problems in the lab", body:[
       {h:"Your turn 2"},
-      "First, review Lantern Noodle Bar’s plain booking screen with the ten heuristics. Write down at least four problems, each with a heuristic and a severity from 0 to 4. Then fix three of them.",
+      "Our practice screen is the plain booking screen for Lantern Noodle Bar. First, review it with the ten heuristics. Write down at least four problems, each with a heuristic and a severity from 0 to 4. Then fix three of them.",
       {lab:"design", tool:"poster", task:"d1u12-l4-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: fix three heuristic problems",
        prompt:"Review the booking screen with the ten heuristics, list at least four problems, then fix the three most serious ones in the lab. Save.",
        text:"**Fix three heuristic problems.**\n\nThe lab opens Lantern Noodle Bar’s plain booking screen.\n\n1. Look at it as someone who wants a table for Friday. Write down at least **four** problems, each with the heuristic it breaks and a severity from 0 to 4.\n2. Fix the **three** most serious ones in the lab.\n3. Make sure **Grid** is on and the screen still looks tidy. Save.\n\n**Ideas for fixes:**\n\n- A way back: tap **＋ Symbol**, choose **Arrow left**, and put it in the top bar.\n- A Reserve button that doesn’t look disabled.\n- Date, time and people that look changeable: three rows, each with a label on the left, the value on the right and an **Arrow right** symbol, with a thin **Line** between the rows.\n- A clearer word than Cancel.",
@@ -888,10 +888,10 @@ ICA.addUnit({
         "Ask each person to reach the top corner on the far side with one hand. Is it easy?",
         "Write one design rule you learned from watching them."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often see in Your turn 1.**",
+      "**What you might see in Your turn 1.**",
       {list:[
         "Most people scroll with one thumb, but type with two thumbs or hold the phone in one hand and type with a finger of the other.",
         "Many people change grip in the middle of a task, for example when they reach for the top of the screen.",
@@ -923,7 +923,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l5-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: within thumb reach",
        prompt:"Rearrange the booking screen for one-handed use: the details and Reserve in the lower half, within thumb reach, and nothing important in the top corners or at the very bottom edge. Save.",
-       text:"**Within thumb reach.**\n\nThe lab opens Lantern Noodle Bar’s booking screen, 390 × 844 px. Imagine someone booking with one thumb on a crowded bus.\n\n1. Make sure **Grid** is on. Keep the top 50 px free of anything people must tap: that is where the phone’s status bar is.\n2. Make the photo shorter, about 150 px, so more of the details move up.\n3. Put the date, time and people in the lower middle of the screen.\n4. Make Reserve a strong pill, at least 48 px tall, and place it so that its bottom edge is at least 34 px above the bottom of the screen.\n5. Put Cancel as a quieter button or text **above** Reserve or beside the title, not under it, so that a slip of the thumb doesn’t cancel.\n6. Run the **Squint test**, then save.",
+       text:"**Within thumb reach.**\n\nThe lab opens the practice booking screen for Lantern Noodle Bar, 390 × 844 px. Imagine someone booking with one thumb on a crowded bus.\n\n1. Make sure **Grid** is on. Keep the top 50 px free of anything people must tap: that is where the phone’s status bar is.\n2. Make the photo shorter, about 150 px, so more of the details move up.\n3. Put the date, time and people in the lower middle of the screen.\n4. Make Reserve a strong pill, at least 48 px tall, and place it so that its bottom edge is at least 34 px above the bottom of the screen.\n5. Put Cancel as a quieter button or text **above** Reserve or beside the title, not under it, so that a slip of the thumb doesn’t cancel.\n6. Run the **Squint test**, then save.",
        rubric:["Nothing people must tap is in the top 50 px","The date, time and people are in the lower middle","Reserve is at least 48 px tall, with at least 34 px below it","Cancel is not right under Reserve","In the Squint test, Reserve is the strongest shape after the photo","I saved a version"]},
       "A model is at the start of the next part."
     ]},
@@ -933,7 +933,7 @@ ICA.addUnit({
     ]},
     {h:"Plan navigation for both", body:[
       {h:"Your turn 3"},
-      "A town library wants an app and a website with the same six sections: **Home, Search, My loans, Events, Opening hours, Account**.",
+      "Imagine a town library that wants an app and a website with the same six sections: **Home, Search, My loans, Events, Opening hours, Account**.",
       {ol:[
         "Sketch the **phone** version. A tab bar can hold four or five tabs. Which sections get a tab? Where do the others go?",
         "Sketch the **desktop** version, with all six sections visible.",
@@ -1069,10 +1069,10 @@ ICA.addUnit({
         "**If you want to try a screen reader**, first look up how to turn it off on your device. VoiceOver and TalkBack change how taps work while they are on.",
         "Write three things you noticed."
       ]},
-      "Common findings are at the start of the next part."
+      "Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "With the largest text, some apps grow neatly and others cut words off with “…” or let text overlap. Buttons with fixed heights often break first.",
         "With the keyboard, many websites show a clear focus ring. Some show nothing, so you lose your place at once.",
@@ -1096,7 +1096,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l6-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: fix the screen for access",
        prompt:"Find and fix the contrast and target-size problems on the booking screen, so that every text shows ✓ and every control is easy to tap. Save.",
-       text:"**Fix the screen for access.**\n\nThe lab opens Lantern Noodle Bar’s plain booking screen. It has at least four accessibility problems.\n\n1. Select each text block in turn and read the contrast line under **Color**. Write down every one that shows ⚠ or says “just under”.\n2. **Information line:** make it darker, such as #555555.\n3. **Reserve:** give the pill a dark **Fill**, such as #1F5F5B, and make its word white. The pill should also stand out clearly from the white page. Leave it where it is, at Y 740.\n4. **Make room for Cancel.** Cancel needs a tap area at least 44 px tall, but there are only 52 px under Reserve, and lesson 6 keeps Cancel away from under Reserve and out of the bottom 34 px. Put it **above** Reserve instead. Tap **＋ Shape**, choose **Pill**, and set X 20, Y 676, **Width** 350, **Height** 48, **Fill** #E7F2F1. Then select the word Cancel, make it #1F5F5B, **Size** 16, **Weight** 600, and type **Y** 690, so that it is centered on the pale pill.\n5. Check that nothing people must tap is smaller than 24 × 24 px.\n6. Select every text block again. All of them should show ✓. Save.",
+       text:"**Fix the screen for access.**\n\nLantern Noodle Bar is our practice client again. The lab opens its plain booking screen. It has at least four accessibility problems.\n\n1. Select each text block in turn and read the contrast line under **Color**. Write down every one that shows ⚠ or says “just under”.\n2. **Information line:** make it darker, such as #555555.\n3. **Reserve:** give the pill a dark **Fill**, such as #1F5F5B, and make its word white. The pill should also stand out clearly from the white page. Leave it where it is, at Y 740.\n4. **Make room for Cancel.** Cancel needs a tap area at least 44 px tall, but there are only 52 px under Reserve, and lesson 6 keeps Cancel away from under Reserve and out of the bottom 34 px. Put it **above** Reserve instead. Tap **＋ Shape**, choose **Pill**, and set X 20, Y 676, **Width** 350, **Height** 48, **Fill** #E7F2F1. Then select the word Cancel, make it #1F5F5B, **Size** 16, **Weight** 600, and type **Y** 690, so that it is centered on the pale pill.\n5. Check that nothing people must tap is smaller than 24 × 24 px.\n6. Select every text block again. All of them should show ✓. Save.",
        rubric:["Every text block shows ✓ for contrast","The Reserve pill is dark and stands out from the page","Cancel has a tap area at least 44 px tall","Nothing people must tap is smaller than 24 × 24 px","Reserve is still the main action","I saved a version"]},
       "A model is at the start of the next part."
     ]},
@@ -1250,10 +1250,10 @@ ICA.addUnit({
         "Group them: which ones are clearly the same component? Which look almost the same but not quite?",
         "Write down any button that doesn’t fit with the others."
       ]},
-      "This is a small **[[interface-inventory|interface inventory]]**, a list of every version of a part that exists. Teams often start a design system this way. Common findings are at the start of the next part."
+      "This is a small **[[interface-inventory|interface inventory]]**, a list of every version of a part that exists. Teams often start a design system this way. Some things you might find are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "Big apps usually have three or four kinds of button that repeat. Typically: a filled primary, an outlined or pale secondary, a text button, and sometimes a red one for deleting.",
         "Smaller apps often have near-duplicates: two greens, two corner styles, or a button that is 2 px taller on one screen.",
@@ -1277,7 +1277,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l7-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: a button family from tokens",
        prompt:"Make three button variants for the booking screen (primary, secondary and text) using only the tokens in the brief. Then save.",
-       text:"**A button family from tokens.**\n\nLantern Noodle Bar is starting a small design system. Use **only** these tokens:\n\n- color-primary **#1F5F5B** · color-on-primary **#FFFFFF** · color-secondary-bg **#E7F2F1**\n- color-text **#222222** · color-text-muted **#555555**\n- spacing: **8, 16, 24, 32** px · button height **52** (large) or **44** (small)\n\nThe screen needs three buttons. Make sure **Grid** is on.\n\n1. **Make room first.** Reserve is near the bottom, so there is no room under it for a second button. Drag the Reserve pill up until its **Y** is 600; its word moves with it. (Typing **Y** 600 for the pill works too: its word moves with it, to Y 615.)\n2. **Primary:** “Reserve table”. Select the Reserve pill: **Fill** #1F5F5B, **Height** 52. Its words: white, **Weight** 600, **Size** 17.\n3. **Secondary:** “Add a note”. Select the Reserve pill and tap **⧉ Duplicate in place**, so that the shape, width and corners match. Type **Y** 668 for the copy (16 px below Reserve) and give it **Fill** #E7F2F1. The copy has no words: tap **＋ Text**, type “Add a note”, and set X 20, **Width** 350, **Alignment** Center, Y 683, #1F5F5B, Weight 600, Size 17.\n4. **Text button:** select the word Cancel. Make it #1F5F5B, Weight 600, Size 16, and type Y 755. The empty space around it, from Y 744 to 788, is its tap area.\n5. Use only 8, 16, 24 or 32 px for the gaps between the buttons.\n6. Make the information line color-text-muted. Check that every label shows ✓. Save.",
+       text:"**A button family from tokens.**\n\nSuppose Lantern Noodle Bar is starting a small design system. Use **only** these tokens:\n\n- color-primary **#1F5F5B** · color-on-primary **#FFFFFF** · color-secondary-bg **#E7F2F1**\n- color-text **#222222** · color-text-muted **#555555**\n- spacing: **8, 16, 24, 32** px · button height **52** (large) or **44** (small)\n\nThe screen needs three buttons. Make sure **Grid** is on.\n\n1. **Make room first.** Reserve is near the bottom, so there is no room under it for a second button. Drag the Reserve pill up until its **Y** is 600; its word moves with it. (Typing **Y** 600 for the pill works too: its word moves with it, to Y 615.)\n2. **Primary:** “Reserve table”. Select the Reserve pill: **Fill** #1F5F5B, **Height** 52. Its words: white, **Weight** 600, **Size** 17.\n3. **Secondary:** “Add a note”. Select the Reserve pill and tap **⧉ Duplicate in place**, so that the shape, width and corners match. Type **Y** 668 for the copy (16 px below Reserve) and give it **Fill** #E7F2F1. The copy has no words: tap **＋ Text**, type “Add a note”, and set X 20, **Width** 350, **Alignment** Center, Y 683, #1F5F5B, Weight 600, Size 17.\n4. **Text button:** select the word Cancel. Make it #1F5F5B, Weight 600, Size 16, and type Y 755. The empty space around it, from Y 744 to 788, is its tap area.\n5. Use only 8, 16, 24 or 32 px for the gaps between the buttons.\n6. Make the information line color-text-muted. Check that every label shows ✓. Save.",
        rubric:["There are three clearly different button levels","The primary and secondary buttons have the same width and corners","Every color on the buttons is one of the tokens","The gaps between buttons are 8, 16, 24 or 32 px","Every label shows ✓ for contrast","I saved a version"]},
       "A model is at the start of the next part."
     ]},
@@ -1419,7 +1419,7 @@ ICA.addUnit({
     ]},
     {h:"Write three tasks", body:[
       {h:"Your turn 1"},
-      "You will test Lantern Noodle Bar’s booking screens. Write **three task scenarios**, on paper or in your notes.",
+      "You will test our practice screens, the booking screens for Lantern Noodle Bar. Write **three task scenarios**, on paper or in your notes.",
       {ol:[
         "One for making a booking.",
         "One for changing the time or the number of people.",
@@ -1567,7 +1567,8 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Tested with 3 people (my neighbor, a colleague, my uncle), on my phone.\n• 3 of 3 found Reserve table at once.\n• 2 of 3 tried to tap the date to change it; on my screen it is plain text. Severity 3.\n• 1 of 3 (my uncle, who uses large text) read the information line with difficulty. Severity 2.\n• On the confirmation screen, 2 of 3 said “Good, it’s done.” 1 asked whether a message would be sent too.\nFirst change: make the date, time and people look like rows you can tap, with an arrow.", label:"Example notes from a learner"},
+      "Imagine that three people tried the screens. The notes might look like this:",
+      {ex:"Tested with 3 people (my neighbor, a colleague, my uncle), on my phone.\n• 3 of 3 found Reserve table at once.\n• 2 of 3 tried to tap the date to change it; on my screen it is plain text. Severity 3.\n• 1 of 3 (my uncle, who uses large text) read the information line with difficulty. Severity 2.\n• On the confirmation screen, 2 of 3 said “Good, it’s done.” 1 asked whether a message would be sent too.\nFirst change: make the date, time and people look like rows you can tap, with an arrow.", label:"Example test notes"},
       "Notice that the most useful finding, people trying to tap the date, was something nobody would say if asked “Do you like it?”. It only appears when you watch."
     ]},
     {h:"After: from notes to fixes", body:[
@@ -1693,7 +1694,7 @@ ICA.addUnit({
       "Common examples are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**What learners often find in Your turn 1.**",
+      "**What you might find in Your turn 1.**",
       {list:[
         "**Visual interference** in cookie notices: a big Accept button and a small gray link for settings. Honest: Accept and Reject as equal buttons.",
         "**Preselection** at checkout: newsletter or insurance boxes already checked. Honest: all boxes unchecked.",
@@ -1710,7 +1711,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u12-l9-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 2: an honest choice",
        prompt:"Add an honest question about email news to the booking screen, with two equal choices and nothing chosen for the person. Keep Reserve as the main action. Save.",
-       text:"**An honest choice.**\n\nThe restaurant’s manager wants more people on its email list. She first asked for a checked box saying “Send me offers”. You suggest an honest version.\n\n1. Make sure **Grid** is on. Make Reserve a strong primary button, as in lesson 2. Make the information line #555555, as in lesson 7. Replace Cancel with a way back: delete the word Cancel, tap **＋ Symbol**, choose **Arrow left**, make it white, **Size** 28, at X 16, Y 50 in the top bar, and move “Book a table” to X 56.\n2. Above Reserve, add a short question with **＋ Text**: **Get news and offers by email?** Under it, one line explaining the benefit, such as “About two emails a month. Stop at any time.”\n3. Under the question, add **two pills of the same size and style**, side by side, each about 167 × 44, with a pale **Fill** such as #E7F2F1. Their words: **Yes, email me** and **No thanks**, both #1F5F5B, same size and weight.\n4. Don’t mark either one as chosen.\n5. Check that every text shows ✓ and that Reserve is still the strongest button. Save.",
+       text:"**An honest choice.**\n\nImagine that the restaurant’s manager wants more people on its email list. She first asked for a checked box saying “Send me offers”. You suggest an honest version.\n\n1. Make sure **Grid** is on. Make Reserve a strong primary button, as in lesson 2. Make the information line #555555, as in lesson 7. Replace Cancel with a way back: delete the word Cancel, tap **＋ Symbol**, choose **Arrow left**, make it white, **Size** 28, at X 16, Y 50 in the top bar, and move “Book a table” to X 56.\n2. Above Reserve, add a short question with **＋ Text**: **Get news and offers by email?** Under it, one line explaining the benefit, such as “About two emails a month. Stop at any time.”\n3. Under the question, add **two pills of the same size and style**, side by side, each about 167 × 44, with a pale **Fill** such as #E7F2F1. Their words: **Yes, email me** and **No thanks**, both #1F5F5B, same size and weight.\n4. Don’t mark either one as chosen.\n5. Check that every text shows ✓ and that Reserve is still the strongest button. Save.",
        rubric:["Nothing is chosen for the person","The two answers have the same size, style and color","The words are neutral, with no guilt or pressure","The benefit and how to stop are stated","Reserve is still the main action","Every text shows ✓ for contrast"]},
       "A model is at the start of the next part."
     ]},
@@ -1730,7 +1731,7 @@ ICA.addUnit({
     ]},
     {h:"Make canceling honest", body:[
       {h:"Your turn 3"},
-      "A gym app lets people join in two taps. Canceling works like this:",
+      "Imagine a gym app that lets people join in two taps. Canceling works like this:",
       {ol:[
         "Log in on a computer, because the app has no cancel option.",
         "Go to Settings › Account › Membership › Manage › More options.",
@@ -1996,7 +1997,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 11 · Practice: redesign one app screen ===================== */
   {id:"d1u12-l11", title:"Practice: redesign one app screen", minutes:80,
-   hook:{q:"You are about to redesign Lantern Noodle Bar’s cluttered booking screen again. What should you decide first?", options:["What people come to this screen to do, and what helps or blocks it","Which color the badge should be","Which of the three icons looks best"], answer:0,
+   hook:{q:"Lantern Noodle Bar is our practice client one more time. You are about to redesign its cluttered booking screen again. What should you decide first?", options:["What people come to this screen to do, and what helps or blocks it","Which color the badge should be","Which of the three icons looks best"], answer:0,
      reveal:"**What people come to do.** People open this screen to book a table. Every part either helps that, gets out of its way, or blocks it. In this lesson you plan, redesign the screen from lesson 1, compare the two versions, and test the new one with a person."},
    goals:[
      "Plan a screen redesign: its main task, hierarchy, components and accessibility",
@@ -2055,8 +2056,8 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Start: I noticed the photo, then the red badge, then the orange button. Reserve was small and gray. I made Reserve bigger, but kept the orange button the same, so they fought.\nFinal: I notice Reserve table first, then the details, then the name. Delivery is a quiet text link.\nHeuristics: one problem left: nothing tells people whether the table is indoors or outdoors (match with the real world, severity 1).\nTest: my sister tapped Reserve table at once. She first tried to change the time by tapping the time row, which worked in my plan.\nStill to improve: the photo is a pattern; a real photo of the food would help people choose.", label:"Example comparison from a learner"},
-      "The most useful line in the example is the first one: the learner saw that making one thing bigger was not enough while another thing still competed. That is hierarchy, learned through practice."
+      {ex:"Start: I noticed the photo, then the red badge, then the orange button. Reserve was small and gray. I made Reserve bigger, but kept the orange button the same, so they fought.\nFinal: I notice Reserve table first, then the details, then the name. Delivery is a quiet text link.\nHeuristics: one problem left: nothing tells people whether the table is indoors or outdoors (match with the real world, severity 1).\nTest: my sister tapped Reserve table at once. She first tried to change the time by tapping the time row, which worked in my plan.\nStill to improve: the photo is a pattern; a real photo of the food would help people choose.", label:"Example comparison"},
+      "The most useful line in the example is the first one: the writer saw that making one thing bigger was not enough while another thing still competed. That is hierarchy, learned through practice."
     ]},
     {h:"Going further", body:[
       "If you want to keep practicing:",

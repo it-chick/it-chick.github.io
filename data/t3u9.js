@@ -1,7 +1,7 @@
 /* Track 3 · Unit 10 · Databases and SQL */
 ICA.addUnit({
   id:"t3u9", track:"t3", n:10, title:"Databases and SQL", icon:"🗄️",
-  blurb:"Store data as linked tables and ask it questions in SQL. You will choose, filter, sort, count, group and join, using a small invented community-garden database you can query in your browser on a phone. Then you make your own tables, design tables that stay correct, and see how other database systems and real programs use SQL.",
+  blurb:"Store data as linked tables and ask it questions in SQL. You will choose, filter, sort, count, group and join, using a small practice database for a community garden that you can query in your browser on a phone. Then you make your own tables, design tables that stay correct, and see how other database systems and real programs use SQL.",
   goals:[
     "Explain tables, rows, columns, primary keys and foreign keys, and when a database beats a spreadsheet",
     "Write SELECT queries with WHERE, AND, OR, IN, BETWEEN and LIKE, and predict their results",
@@ -12,7 +12,7 @@ ICA.addUnit({
   ],
   read:[
     {book:"dcss", where:"Data Management with SQL for Social Scientists (an “alpha” lesson, still being developed): episodes “What is a relational database?”, “Using DB Browser for SQLite”, “The Select Statement”, “Missing Data”, “Aggregations”, “Creating tables and views” and “Joins”", note:"The lesson’s source is at github.com/datacarpentry/sql-socialsci. It uses a real (simplified) farm survey in DB Browser for SQLite."},
-    {book:"swc", where:"Software Carpentry’s lesson “Databases and SQL” (swcarpentry.github.io/sql-novice-survey): episodes “Selecting Data” to “Data Hygiene”", note:"A stable Carpentries lesson on SQLite, using an invented polar survey database."}
+    {book:"swc", where:"Software Carpentry’s lesson “Databases and SQL” (swcarpentry.github.io/sql-novice-survey): episodes “Selecting Data” to “Data Hygiene”", note:"A stable Carpentries lesson on SQLite, using a polar survey database made up for teaching."}
   ],
   lessons:[
   /* ===================== LESSON 1 · What a database is ===================== */
@@ -27,8 +27,8 @@ ICA.addUnit({
    learn:[
     {h:"The garden club’s problem", body:[
       {lead:"A community garden starts with one spreadsheet. It works well, until it doesn’t."},
-      "Picture an invented community garden. Members rent plots in three beds (North, South and East) and log every harvest. At first one sheet holds everything: who picked it, the year they joined, their bed, the crop and the weight.",
-      {ex:"member | joined | bed   | crop     | kg\nAma    | 2021   | North | beans    | 2.5\nAma    | 2021   | North | tomatoes | 4\nBilal  | 2024   | North | beans    | 1\nChen   | 2019   | South | kale     | 3.5", mono:true, label:"One big sheet (invented)"},
+      "Picture a community garden. Members rent plots in three beds (North, South and East) and log every harvest. At first one sheet holds everything: who picked it, the year they joined, their bed, the crop and the weight.",
+      {ex:"member | joined | bed   | crop     | kg\nAma    | 2021   | North | beans    | 2.5\nAma    | 2021   | North | tomatoes | 4\nBilal  | 2024   | North | beans    | 1\nChen   | 2019   | South | kale     | 3.5", mono:true, label:"One big sheet (practice data)"},
       "After a season, problems appear. Ama’s joining year and bed are typed again on every harvest she logs. One typo (“Amma”) creates a second Ama. If Ama moves to the South bed, every one of her rows must change. Missing one makes the sheet disagree with itself. And where do you record a new member who hasn’t harvested anything yet? There’s no row for them unless you invent a fake harvest.",
       "A database fixes this by giving each kind of thing its own table: one for members, one for plots, one for harvests. Each fact is stored once, and the tables are linked by ID numbers. Unit 2 gave the same advice for spreadsheets: split data into tables joined by a [[primary-key-sheet|key column]]. A database takes that idea all the way.",
       {key:"A database stores each fact once, in the table where it belongs, and links tables with keys. A question to the database puts the pieces back together when you need them."}
@@ -52,7 +52,7 @@ ICA.addUnit({
       {table:[["Relationship","Garden example","How it’s stored"],["One-to-many","One member, many harvests","The “many” table (harvests) holds the “one” table’s key (member_id)"],["Many-to-many","Members and work days: each member comes to many, each day has many members","A third, linking table with both keys (Lesson 10)"],["One-to-one","A member and a private emergency-contact record","Either table holds the other’s key; rare in practice"]]}
     ]},
     {h:"Meet the garden database", body:[
-      "Every example in this unit, and every SQL challenge in the app’s **Data Lab**, uses the same small, invented database. It has three tables: `members` (6 rows), `plots` (5 rows) and `harvests` (10 rows). You will look at them yourself now.",
+      "Every example in this unit, and every SQL challenge in the app’s **Data Lab**, uses the same small practice database. It has three tables: `members` (6 rows), `plots` (5 rows) and `harvests` (10 rows). You will look at them yourself now.",
       "The shortest useful query shows a whole table. `SELECT * FROM members;` means “show every column (`*`) of the table `members`”. The semicolon `;` ends the query. Lesson 2 explains each part. For now, type it exactly.",
       {h:"Your turn 1"},
       "The Data Lab has a blank page for SQL, the **SQL scratchpad**. It holds the garden database, and nothing you type there is checked or graded. Open it with the button below. To come back here, use your browser’s Back button.",
@@ -143,7 +143,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · SELECT and WHERE ===================== */
   {id:"t3u9-l2", title:"Your first queries: SELECT and WHERE", minutes:85,
-   hook:{q:"A SELECT query asks the garden database a question. Which of these can a SELECT query **not** do?", options:["Show only some columns","Show only some rows","Change the weights stored in the harvests table","Show the rows of a table you name"], answer:2, reveal:"**Change the stored data.** A SELECT query only reads: it builds a new result table and leaves the stored data as it was. So you can try any SELECT without fear. This lesson shows how to choose columns with `SELECT` and rows with `WHERE`, and how to read what SQLite tells you when something is wrong."},
+   hook:{q:"A SELECT query asks our practice garden database a question. Which of these can a SELECT query **not** do?", options:["Show only some columns","Show only some rows","Change the weights stored in the harvests table","Show the rows of a table you name"], answer:2, reveal:"**Change the stored data.** A SELECT query only reads: it builds a new result table and leaves the stored data as it was. So you can try any SELECT without fear. This lesson shows how to choose columns with `SELECT` and rows with `WHERE`, and how to read what SQLite tells you when something is wrong."},
    goals:[
      "Write `SELECT … FROM …` to choose columns, and read the result table",
      "Keep only some rows with `WHERE` and the comparison operators",
@@ -257,7 +257,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Combining conditions (new id t3u9-l6) ===================== */
   {id:"t3u9-l6", title:"Combining conditions: AND, OR, IN, BETWEEN, LIKE", minutes:85,
-   hook:{q:"Fatou wants the beans and kale harvests over 2 kg. She writes `WHERE crop = 'beans' OR crop = 'kale' AND kg > 2`. Does she get what she wanted?", options:["Yes, exactly those harvests","No: she also gets beans that weigh 2 kg or less","No: she gets only kale","No: SQLite stops with an error"], answer:1, reveal:"**No.** SQL works out `AND` before `OR`, just as multiplication comes before addition. So it reads her condition as “beans of any weight, or kale over 2 kg”, and the 1 kg beans slip in. Parentheses fix it. This lesson shows how to join conditions with AND, OR and NOT, three useful shortcuts (IN, BETWEEN and LIKE), and how to write text that contains an apostrophe."},
+   hook:{q:"In our practice garden, Fatou wants the beans and kale harvests over 2 kg. She writes `WHERE crop = 'beans' OR crop = 'kale' AND kg > 2`. Does she get what she wanted?", options:["Yes, exactly those harvests","No: she also gets beans that weigh 2 kg or less","No: she gets only kale","No: SQLite stops with an error"], answer:1, reveal:"**No.** SQL works out `AND` before `OR`, just as multiplication comes before addition. So it reads her condition as “beans of any weight, or kale over 2 kg”, and the 1 kg beans slip in. Parentheses fix it. This lesson shows how to join conditions with AND, OR and NOT, three useful shortcuts (IN, BETWEEN and LIKE), and how to write text that contains an apostrophe."},
    goals:[
      "Join conditions with `AND`, `OR` and `NOT`, and use parentheses to control the order",
      "Use `IN`, `BETWEEN` and `LIKE` with `%` and `_`",
@@ -371,7 +371,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Sorting and the top few (new id t3u9-l7) ===================== */
   {id:"t3u9-l7", title:"Sorting and the top few: ORDER BY, LIMIT, DISTINCT", minutes:85,
-   hook:{q:"You run `SELECT crop, kg FROM harvests LIMIT 3;` on the garden database. Which three harvests are you guaranteed to get?", options:["The three heaviest","The three lightest","The first three that were typed in","None in particular: without ORDER BY the order isn’t guaranteed"], answer:3, reveal:"**None in particular.** `LIMIT 3` keeps the first three rows of the result, but without `ORDER BY` a database may return rows in any order. SQLite’s documentation says the order is “undefined”. On this small table you’ll probably see the first three rows typed in, but nothing promises that. This lesson shows how to sort, how to keep the top few, how to list each value once, and how to name and calculate result columns."},
+   hook:{q:"You run `SELECT crop, kg FROM harvests LIMIT 3;` on our practice garden database. Which three harvests are you guaranteed to get?", options:["The three heaviest","The three lightest","The first three that were typed in","None in particular: without ORDER BY the order isn’t guaranteed"], answer:3, reveal:"**None in particular.** `LIMIT 3` keeps the first three rows of the result, but without `ORDER BY` a database may return rows in any order. SQLite’s documentation says the order is “undefined”. On this small table you’ll probably see the first three rows typed in, but nothing promises that. This lesson shows how to sort, how to keep the top few, how to list each value once, and how to name and calculate result columns."},
    goals:[
      "Sort a result with `ORDER BY`, `ASC` and `DESC`, using a second column to break ties",
      "Answer “top 3” questions with `ORDER BY … LIMIT`, and use `OFFSET`",
@@ -492,7 +492,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 · Counting and grouping ===================== */
   {id:"t3u9-l3", title:"Counting and grouping: COUNT, SUM, GROUP BY, HAVING", minutes:85,
-   hook:{q:"The harvests table has 10 rows and four different crops. How many rows does `SELECT crop, SUM(kg) FROM harvests GROUP BY crop;` return?", options:["1","4","10","An error: SUM needs a WHERE"], answer:1, reveal:"**4.** `GROUP BY crop` puts the rows into one group per crop, and `SUM(kg)` adds up the weights inside each group. Four crops, four rows. This lesson shows how to summarize a whole table, how to summarize each group, and how to keep only the groups you want."},
+   hook:{q:"In our practice garden database, the harvests table has 10 rows and four different crops. How many rows does `SELECT crop, SUM(kg) FROM harvests GROUP BY crop;` return?", options:["1","4","10","An error: SUM needs a WHERE"], answer:1, reveal:"**4.** `GROUP BY crop` puts the rows into one group per crop, and `SUM(kg)` adds up the weights inside each group. Four crops, four rows. This lesson shows how to summarize a whole table, how to summarize each group, and how to keep only the groups you want."},
    goals:[
      "Summarize a whole table with `COUNT`, `SUM`, `AVG`, `MIN` and `MAX`",
      "Use `GROUP BY` to get one summary row per group, following the GROUP BY rule",
@@ -608,7 +608,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 6 · NULL (new id t3u9-l8) ===================== */
   {id:"t3u9-l8", title:"Missing values: NULL", minutes:80,
-   hook:{q:"The garden has six members. One of them, Eitan, has no plot, so his plot_id is NULL. What does `SELECT COUNT(plot_id) FROM members;` return?", options:["6","5","1","An error, because of the NULL"], answer:1, reveal:"**5.** `COUNT(*)` counts rows (6), but `COUNT(plot_id)` counts only the rows where plot_id has a value, and NULL means “no value”. Missing values change counts, averages and even simple filters unless you know the rules. This lesson gives you those rules."},
+   hook:{q:"Our practice garden has six members. One of them, Eitan, has no plot, so his plot_id is NULL. What does `SELECT COUNT(plot_id) FROM members;` return?", options:["6","5","1","An error, because of the NULL"], answer:1, reveal:"**5.** `COUNT(*)` counts rows (6), but `COUNT(plot_id)` counts only the rows where plot_id has a value, and NULL means “no value”. Missing values change counts, averages and even simple filters unless you know the rules. This lesson gives you those rules."},
    goals:[
      "Explain what NULL means and why `= NULL` never finds anything",
      "Find missing values with `IS NULL` and `IS NOT NULL`, and avoid the `!=` trap",
@@ -715,7 +715,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Joining tables ===================== */
   {id:"t3u9-l4", title:"Joining tables", minutes:85,
-   hook:{q:"The members table has 6 rows and the harvests table has 10. If you combine them with `SELECT * FROM members, harvests;` and don’t say which rows belong together, how many rows come back?", options:["10","16","60","6"], answer:2, reveal:"**60.** Without a rule for matching, SQL pairs every member with every harvest: 6 × 10. Only 10 of those pairs are real (each harvest with its own grower). A join is how you tell the database which pairs to keep. This lesson shows how to write one, and how to check that it kept the right rows."},
+   hook:{q:"In our practice garden database, the members table has 6 rows and the harvests table has 10. If you combine them with `SELECT * FROM members, harvests;` and don’t say which rows belong together, how many rows come back?", options:["10","16","60","6"], answer:2, reveal:"**60.** Without a rule for matching, SQL pairs every member with every harvest: 6 × 10. Only 10 of those pairs are real (each harvest with its own grower). A join is how you tell the database which pairs to keep. This lesson shows how to write one, and how to check that it kept the right rows."},
    goals:[
      "Write an inner `JOIN … ON` that matches a foreign key to a primary key",
      "Use `table.column` names and short table aliases",
@@ -814,7 +814,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · Left joins and totals (new id t3u9-l9) ===================== */
   {id:"t3u9-l9", title:"Left joins, and checking totals after a join", minutes:85,
-   hook:{q:"Six members, one of them (Eitan) with no plot. How many rows does `SELECT m.name, p.bed FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id;` return?", options:["5","6","30","An error, because of the NULL"], answer:1, reveal:"**6.** A LEFT JOIN keeps every row of the first table, members, even when nothing in plots matches. Eitan appears with bed NULL. The inner join from Lesson 7 returned 5 rows and lost him without any warning. This lesson shows the LEFT JOIN, and a habit that catches lost or doubled rows: compare totals before and after a join."},
+   hook:{q:"Our practice garden has six members, one of them (Eitan) with no plot. How many rows does `SELECT m.name, p.bed FROM members AS m LEFT JOIN plots AS p ON m.plot_id = p.id;` return?", options:["5","6","30","An error, because of the NULL"], answer:1, reveal:"**6.** A LEFT JOIN keeps every row of the first table, members, even when nothing in plots matches. Eitan appears with bed NULL. The inner join from Lesson 7 returned 5 rows and lost him without any warning. This lesson shows the LEFT JOIN, and a habit that catches lost or doubled rows: compare totals before and after a join."},
    goals:[
      "Use `LEFT JOIN` to keep unmatched rows, and find them with `IS NULL`",
      "Know when a test belongs in `ON` and when in `WHERE` for a left join",
@@ -933,7 +933,7 @@ ICA.addUnit({
     {h:"Building a table in the Data Lab", body:[
       {lead:"So far you have only read tables. Two statements make your own: CREATE TABLE builds an empty table, and INSERT adds rows to it."},
       "The DB Browser tasks **need a computer** and are optional.",
-      "Suppose a member kept the garden’s monthly rainfall (invented numbers). This builds a table for it and fills it:",
+      "Suppose a member of our practice garden kept a record of the monthly rainfall. This builds a table for it and fills it:",
       {code:"CREATE TABLE rainfall (month TEXT, rain_mm INTEGER);\nINSERT INTO rainfall VALUES\n  ('2026-05', 62), ('2026-06', 48), ('2026-07', 21),\n  ('2026-08', 35), ('2026-09', 70);\nSELECT * FROM rainfall;", lang:"sql", label:"Three statements"},
       {code:"month    rain_mm\n2026-05  62\n2026-06  48\n2026-07  21\n2026-08  35\n2026-09  70", lang:"txt", label:"Output (5 rows)"},
       {list:[
@@ -1045,7 +1045,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Table design (new id t3u9-l10) ===================== */
   {id:"t3u9-l10", title:"Designing tables that stay correct", minutes:95,
-   hook:{q:"The garden starts monthly work days. Each member comes to many work days, and each work day has many members. Where should the database record who came to which day?", options:["A list of day dates typed into one cell of the members table","A column for each work day in the members table","A new table with one row per member per day","A list of member names typed into one cell of a work days table"], answer:2, reveal:"**A new table with one row per member per day.** A many-to-many link needs a table of its own, often called a linking table. Lists typed into one cell break the first rule of good design, and a column per day means changing the table every month. This lesson gives four plain rules for good tables, shows how to build a linking table, and how to let the database guard your rules for you."},
+   hook:{q:"Our practice garden starts monthly work days. Each member comes to many work days, and each work day has many members. Where should the database record who came to which day?", options:["A list of day dates typed into one cell of the members table","A column for each work day in the members table","A new table with one row per member per day","A list of member names typed into one cell of a work days table"], answer:2, reveal:"**A new table with one row per member per day.** A many-to-many link needs a table of its own, often called a linking table. Lists typed into one cell break the first rule of good design, and a column per day means changing the table every month. This lesson gives four plain rules for good tables, shows how to build a linking table, and how to let the database guard your rules for you."},
    goals:[
      "Apply four rules of good table design (normalization) and spot tables that break them",
      "Store a many-to-many link in a linking table with a two-column primary key",
@@ -1148,7 +1148,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 11 · Dialects and SQL injection (new id t3u9-l11) ===================== */
   {id:"t3u9-l11", title:"SQL elsewhere: dialects and SQL injection", minutes:85,
-   hook:{q:"A garden app asks for a member’s name, then pastes whatever is typed straight into an SQL query between single quotes. A new member types her name, `Siobhán O'Neill`, with an ordinary straight apostrophe. What happens?", options:["The search works normally","The query breaks: the apostrophe ends the text early","The app removes the apostrophe and finds her","The database deletes her record"], answer:1, reveal:"**The query breaks.** Pasted into `WHERE name = '…'`, the apostrophe in `O'Neill` closes the text early and the rest becomes broken SQL. An innocent name shows a real security hole: if typed text can change a query’s shape, someone can type text on purpose to change what it does. That’s **SQL injection**. This lesson first shows how other database systems write SQL a little differently, then how programs keep typed text safe."},
+   hook:{q:"Imagine a garden app that asks for a member’s name, then pastes whatever is typed straight into an SQL query between single quotes. A new member types her name, `Siobhán O'Neill`, with an ordinary straight apostrophe. What happens?", options:["The search works normally","The query breaks: the apostrophe ends the text early","The app removes the apostrophe and finds her","The database deletes her record"], answer:1, reveal:"**The query breaks.** Pasted into `WHERE name = '…'`, the apostrophe in `O'Neill` closes the text early and the rest becomes broken SQL. An innocent name shows a real security hole: if typed text can change a query’s shape, someone can type text on purpose to change what it does. That’s **SQL injection**. This lesson first shows how other database systems write SQL a little differently, then how programs keep typed text safe."},
    goals:[
      "Recognize common SQL dialect differences between SQLite, PostgreSQL, MySQL and SQL Server",
      "Translate a “top 3” query from SQL Server style to SQLite, and join text with `||`",

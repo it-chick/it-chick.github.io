@@ -33,7 +33,7 @@ ICA.addUnit({
         "**Posture and feet:** were you balanced, or rocking from foot to foot?",
         "**Space:** how far from the “visitor” did you stand?"
       ]},
-      "Write one short note for each point. Nobody else sees these notes. Most people are surprised the first time they watch themselves speak. That is normal, and it is why this unit asks you to look, not guess.",
+      "Write one short note for each point. Nobody else sees these notes. You may be surprised the first time you watch yourself speak. That is normal, and it is why this unit asks you to look, not guess.",
       {tip:"A mirror shows you everything at once, so it can feel like a lot. Choose one point to watch each time, such as “hands only” or “eyes only”."}
     ]},
     {h:"Six channels beyond words", body:[
@@ -830,7 +830,7 @@ ICA.addUnit({
     ]},
     {h:"When distance surprises us", body:[
       "When someone stands closer or further than we expect, we notice, and we judge. Judee Burgoon’s [[expectancy-violation|expectancy violations theory]], described in *Communication in Practice*, says that the result can be good or bad, depending on how we see the person. A close friend leaning in feels warm. A stranger leaning in feels threatening.",
-      {ex:"At a conference coffee break, Ana stands about half a meter from Kwame as they talk. Kwame steps back. Ana, without noticing, steps forward. Kwame steps back again. After five minutes, they have crossed half the room. Ana thinks, “He seems cold.” Kwame thinks, “She’s a bit pushy.” Both are friendly people with different habits.", label:"Example: the coffee-break dance"},
+      {ex:"Imagine Ana and Kwame talking at a conference coffee break. Ana stands about half a meter from Kwame. Kwame steps back. Ana, without noticing, steps forward. Kwame steps back again. After five minutes, they have crossed half the room. Ana thinks, “He seems cold.” Kwame thinks, “She’s a bit pushy.” Both are friendly people with different habits.", label:"Example: the coffee-break dance"},
       {h:"Your turn 1"},
       "In your notes, answer: (a) What could Ana do when Kwame steps back? (b) What could Kwame do or say? (c) What should neither of them conclude?",
       "The answers are at the start of the next part."
@@ -1022,7 +1022,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"“Okay, let’s look back at the week. First: what went well? (5 seconds) … Thanks. Second: what got in the way? (5 seconds) … Okay. And last: what should we try next week? (5 seconds) … Great. Let’s try the shared checklist for one week and talk again on Friday.”", label:"Model answer to Your turn 2"},
-      "If your silences were under three seconds, you are like most people at first. Record again and count “one, two, three, four, five” in your head. In real meetings, people often start talking at about second four."
+      "If your silences were under three seconds, that is fine for a first try. Record again and count “one, two, three, four, five” in your head. In real meetings, people often start talking at about second four."
     ]},
     {h:"Reading a silence", body:[
       {h:"Your turn 3"},
@@ -1462,10 +1462,10 @@ ICA.addUnit({
         "Vague words that needed hands: “here”, “there”, “like this”, “this big”.",
         "Restarts: “The sink is… no, the fridge is…”."
       ]},
-      {ex:"Take A (hands still): 7 mid-phrase “um”s, 2 vague words, 3 restarts.\nTake B (hands free): 3 mid-phrase “um”s, 5 vague words, 1 restart.", label:"Example: Sun-hee’s counts"},
-      "Sun-hee’s result matches the 1996 study: fewer pauses and restarts with free hands. But notice the other change. With free hands she used more vague words (“the table’s about here”). Her gestures helped her speak, but a listener who can’t see her would lose information.",
+      {ex:"Take A (hands still): 7 mid-phrase “um”s, 2 vague words, 3 restarts.\nTake B (hands free): 3 mid-phrase “um”s, 5 vague words, 1 restart.", label:"Practice data: Sun-hee’s counts"},
+      "Suppose Sun-hee gets these counts. They show the pattern the 1996 study found: fewer pauses and restarts with free hands. But notice the other change. With free hands she used more vague words (“the table’s about here”). Her gestures helped her speak, but a listener who can’t see her would lose information.",
       {key:"Let your hands help you find the words. Then make sure the words carry the facts."},
-      "Your result may be different. Some people show a big change, some show none. The study found an effect on average, not for every person. Either way, you now know something about your own speech."
+      "Your result may be different. You may see a big change, or none. The study found an effect on average, not for every person. Either way, you now know something about your own speech."
     ]},
     {h:"Plan a talk with body cues", body:[
       "Speakers often mark their notes with small cues for delivery. Here is a short way to write them:",
@@ -2020,7 +2020,7 @@ ICA.addUnit({
      {t:"To hide the background", why:"Sitting back usually shows more background."}]},
    /* ---- Lesson 10 ---- */
    {id:"a1u5-q55", lesson:"a1u5-l10", level:2, q:"In the two-take experiment, Ines had fewer mid-phrase “um”s with free hands. What does this most likely show?", options:[
-     {t:"Gestures helped her find words", ok:true, why:"This matches the 1996 study."},
+     {t:"Gestures helped her find words", ok:true, why:"The 1996 study found this pattern."},
      {t:"She is lying in take A", why:"Fillers aren’t signs of lying."},
      {t:"Gestures always make speech faster for everyone", why:"The effect is about fluency in spatial speech, and varies."},
      {t:"Her microphone worked better", why:"The setup was the same."}]},

@@ -47,7 +47,7 @@ ICA.addUnit({
       "Before you learn anything new, make one poster quickly, without any process. In lesson 12 you will make the same poster again, with research, many ideas, critique and saved versions. The Design Lab will then show the two side by side.",
       {lab:"design", tool:"poster", task:"d1u14-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: an open studios poster",
        prompt:"Make a poster for Kiln Street Open Studios in about 20 minutes, without research or sketches. Then save it.",
-       text:"**Starting task: an open studios poster.**\n\nAma Owusu coordinates Kiln Street Studios, a group of 18 artists who share an old pottery factory. Once a year they open their studios to the public. Ama says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and store windows.\n\n**Words to use:**\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:** make a poster that makes a neighbor stop, understand and want to come. Work quickly, in about 20 minutes. Use **＋ Text**, **＋ Shape**, **＋ Image** and **＋ Symbol** (there is a flag). Make sure **Grid** is on.\n\nWhen you finish, tap **☆ Save** and name the version **Starting poster**. Then tap **☆ Mark best** on it in **Saved versions**.",
+       text:"**Starting task: an open studios poster.**\n\nOur practice client is Ama Owusu. She coordinates Kiln Street Studios, a group of 18 artists who share an old pottery factory. Once a year they open their studios to the public. Ama says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and store windows.\n\n**Words to use:**\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:** make a poster that makes a neighbor stop, understand and want to come. Work quickly, in about 20 minutes. Use **＋ Text**, **＋ Shape**, **＋ Image** and **＋ Symbol** (there is a flag). Make sure **Grid** is on.\n\nWhen you finish, tap **☆ Save** and name the version **Starting poster**. Then tap **☆ Mark best** on it in **Saved versions**.",
        rubric:["The event name is the first thing people see","The days, dates and times are easy to find","“Free, and everyone is welcome” is easy to see","The poster feels open and friendly, not only for art experts","All text shows ✓ for contrast in the lab","I saved my poster as Starting poster and marked it ★ best"]},
       "Keep this version, even if you don’t like it. Later tasks open it by its name, **Starting poster**, and the last lesson compares your final poster with it."
     ]},
@@ -110,7 +110,7 @@ ICA.addUnit({
     ]},
     {h:"Read a workshop plan", body:[
       {h:"Your turn 2"},
-      "Read this plan from an invented bank. In your notes, write **two strengths** and **two weaknesses**, each with a reason from this lesson.",
+      "Read this plan from an imaginary bank. In your notes, write **two strengths** and **two weaknesses**, each with a reason from this lesson.",
       {ex:"Riverstone Bank: Innovation Day plan\n9:00 Welcome and energizer game\n9:30 “Empathize”: staff imagine they are customers and write their pain points on sticky notes\n11:00 “Define”: vote on the top three pain points\n12:00 Lunch\n13:00 “Ideate”: brainstorm 100 ideas\n15:00 “Prototype”: build the top idea from paper and tape\n16:30 “Test”: teams present to the managers, who vote on a winner\n17:00 Photos, and the winning idea goes to the IT department", label:"Your turn 2: a workshop plan"},
       "An example answer is at the start of the next part."
     ]},
@@ -206,7 +206,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Research ===================== */
   {id:"d1u14-l2", title:"Research: places, people and similar designs", minutes:80,
-   hook:{q:"Ama’s poster is a small job. How much research is worth doing before you design it?", options:["An hour or two: the place, a few people and a few similar posters","None: research is only for big projects","A full week of surveys and interviews"], answer:0,
+   hook:{q:"Imagine that Ama’s open studios poster is your next small job. How much research is worth doing before you design it?", options:["An hour or two: the place, a few people and a few similar posters","None: research is only for big projects","A full week of surveys and interviews"], answer:0,
      reveal:"**An hour or two.** A small job still has real people and a real wall. A short look at both saves you from designing the wrong poster well. This lesson shows four quick kinds of research, how to turn what you notice into insights, and how to put your findings on one page."},
    goals:[
      "Do quick research: at your desk, in the place, with people and with similar designs",
@@ -364,7 +364,7 @@ ICA.addUnit({
     ]},
     {h:"Words for two directions", body:[
       {h:"Your turn 1"},
-      "Before you collect any images, plan two clearly different directions for Ama’s poster in your notes. For each direction, write:",
+      "Ama is our practice client again. Before you collect any images, plan two clearly different directions for her poster in your notes. For each direction, write:",
       {ol:["Three **feeling words**.","One sentence that links the direction to the brief, using one insight from your research summary (lesson 2).","Two colors, described in words, such as “clay brown” or “sky blue”.","One kind of typeface for headings, such as a serif, a rounded sans or a bold geometric sans.","Two image ideas: what you would photograph, or which pattern you would use."]},
       "An example answer is at the start of the next part."
     ]},
@@ -382,7 +382,7 @@ ICA.addUnit({
     ]},
     {h:"Spot the problems", body:[
       {h:"Your turn 2"},
-      "Tomás made this moodboard for a community garden’s open day. The garden wants new volunteers of all ages. In your notes, find **four** problems, and write a fix for each.",
+      "Imagine that Tomás made this moodboard for a community garden’s open day. The garden wants new volunteers of all ages. In your notes, find **four** problems, and write a fix for each.",
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-panel" x="4" y="4" width="332" height="206" rx="8" stroke-width="2"/><rect class="d-gold" x="14" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="64" y="40" text-anchor="middle">famous photo</text><text class="s" x="64" y="58" text-anchor="middle">“use on poster!”</text><rect class="d-sage" x="120" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="170" y="40" text-anchor="middle">AI image:</text><text class="s" x="170" y="58" text-anchor="middle">“volunteers”</text><rect class="d-rose" x="226" y="14" width="100" height="62" stroke-width="1.5"/><text class="s" x="276" y="40" text-anchor="middle">pattern from</text><text class="s" x="276" y="58" text-anchor="middle">a sacred cloth</text><rect class="d-gold" x="14" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="40" y="88" width="20" height="20" stroke-width="1"/><rect class="d-sage" x="66" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="92" y="88" width="20" height="20" stroke-width="1"/><rect class="d-inkf" x="118" y="88" width="20" height="20" stroke-width="1"/><rect class="d-panel" x="144" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="170" y="88" width="20" height="20" stroke-width="1"/><rect class="d-gold" x="196" y="88" width="20" height="20" stroke-width="1"/><rect class="d-sage" x="222" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="248" y="88" width="20" height="20" stroke-width="1"/><rect class="d-inkf" x="274" y="88" width="20" height="20" stroke-width="1"/><rect class="d-rose" x="300" y="88" width="20" height="20" stroke-width="1"/><rect class="d-lup" x="14" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="64" y="165" text-anchor="middle">neon party</text><rect class="d-panel" x="120" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="170" y="165" text-anchor="middle">gray office</text><rect class="d-gold" x="226" y="122" width="100" height="78" stroke-width="1.5"/><text class="s" x="276" y="165" text-anchor="middle">old map</text></svg>', alt:"A moodboard. Top row: a famous photo with the note use on poster, an AI image labeled volunteers, and a pattern from a sacred cloth. Middle: a row of twelve color squares in many colors. Bottom row: three images labeled neon party, gray office and old map. There are no feeling words.", cap:"Tomás’s moodboard for a community garden open day."},
       "An answer is at the start of the next part."
     ]},
@@ -503,7 +503,7 @@ ICA.addUnit({
     {h:"Ways to make variety", body:[
       "Quick, small sketches, or **[[thumbnail-sketch|thumbnails]]** (Unit 1), are the cheapest way to make many ideas. One popular exercise is **[[crazy-eights|Crazy 8s]]**: fold a sheet of paper into eight panels and sketch one idea in each, about one minute per panel. It is described in the book *Sprint* (2016) by Jake Knapp, John Zeratsky and Braden Kowitz of Google Ventures, where each person sketches eight variations of their strongest idea in eight minutes. Many teams also use it for eight different ideas, as you will here.",
       "To make your ideas really different, change one **big** thing each time:",
-      {table:[["Change","Example for Ama’s poster"],["What leads","Type only; a big photo; a big symbol (the yellow flag)"],["Scale","One huge word; or many small things"],["Crop","Show a whole studio; or one hand with clay, very close"],["Color","Yellow on black; or soft clay colors"],["Words","“Open Studios”; or “Come in. It’s free.”"],["Layout","Centered; or one strong column on the left"]]},
+      {table:[["Change","Practice example: Ama’s poster"],["What leads","Type only; a big photo; a big symbol (the yellow flag)"],["Scale","One huge word; or many small things"],["Crop","Show a whole studio; or one hand with clay, very close"],["Color","Yellow on black; or soft clay colors"],["Words","“Open Studios”; or “Come in. It’s free.”"],["Layout","Centered; or one strong column on the left"]]},
       "Moving the same headline a little higher is not a new idea. It is a version of the same idea. Lesson 9 is about versions."
     ]},
     {h:"Eight in eight", body:[
@@ -831,7 +831,7 @@ ICA.addUnit({
     ]},
     {h:"Find the problem", body:[
       {h:"Your turn 1"},
-      "Here are six comments on Ama’s open studios poster. For each, write the **problem** that might be behind it, and **one question** you could ask to check.",
+      "Imagine that you get these six comments on Ama’s open studios poster. For each, write the **problem** that might be behind it, and **one question** you could ask to check.",
       {ol:["“Put a big photo of a painting on it.”","“Change the font to something fancier.”","“Can you add all 18 artists’ names?”","“Make the website bigger.”","“Yellow is a bit cheap.”","“I’d put a map on it.”"]},
       "Example answers are at the start of the next part."
     ]},
@@ -976,7 +976,7 @@ ICA.addUnit({
     {h:"Clients are partners", body:[
       {lead:"A client is anyone you design for: a friend, a club, a small business, a manager at work."},
       "Clients know their goals, their audience and their business. You know how design can reach those goals. A good project uses both kinds of knowledge. Most problems come from expectations that were never said out loud.",
-      "This lesson follows four invented clients: **Leila Rahimi**, who runs Margin Notes, a small bookstore; **Tavita Faleolo**, who leads a Pacific dance group; **Rafael Oliveira**, from a bicycle repair cooperative; and **Grace Mwangi**, who runs a catering business.",
+      "This lesson follows four practice clients: **Leila Rahimi**, who runs Margin Notes, a small bookstore; **Tavita Faleolo**, who leads a Pacific dance group; **Rafael Oliveira**, from a bicycle repair cooperative; and **Grace Mwangi**, who runs a catering business.",
       {warn:"This lesson describes pricing and agreements in general terms only. It is not legal, tax or financial advice. Rules differ between countries and change over time. For a real agreement, ask a qualified local adviser or a small-business advice service."}
     ]},
     {h:"The first conversation", body:[
@@ -1216,7 +1216,7 @@ ICA.addUnit({
     ]},
     {h:"Plan a short presentation", body:[
       {h:"Your turn 2"},
-      "Plan a three-minute presentation of your Kiln Street poster to Ama, using the five steps. In your notes, write one or two sentences for each step. For step 4, list three things in the order people will see them, each with a rationale. Then say it out loud once, with a timer.",
+      "Plan a three-minute presentation of your Kiln Street poster using the five steps. Imagine that Ama is listening. In your notes, write one or two sentences for each step. For step 4, list three things in the order people will see them, each with a rationale. Then say it out loud once, with a timer.",
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
@@ -1337,7 +1337,7 @@ ICA.addUnit({
     ]},
     {h:"Rename a messy folder", body:[
       {h:"Your turn 1"},
-      "Rafael’s bike co-op folder has these files. In your notes, rename each one with the pattern **project_item_vNN_YYYY-MM-DD**, using the dates in parentheses. Then list them in the order they will sort.",
+      "Imagine that Rafael’s bike co-op folder has these files. In your notes, rename each one with the pattern **project_item_vNN_YYYY-MM-DD**, using the dates in parentheses. Then list them in the order they will sort.",
       {ex:"flyer.png (made March 3, 2027)\nflyer NEW.png (March 5, 2027)\nflyer final.png (March 9, 2027)\nflyer final 2 (rafael changes).png (March 12, 2027)\nsticker.png (March 5, 2027)\nflyer printed version.pdf (March 14, 2027)", label:"Your turn 1: the folder", mono:true},
       "The answer is at the start of the next part."
     ]},
@@ -1355,7 +1355,7 @@ ICA.addUnit({
       ]},
       "Where you can, make **one main change per version**. Then, when you compare, you know which change made the difference (Unit 1’s [[iteration|iteration]]).",
       "A **[[changelog|changelog]]** is a short list of what changed in each version and why. One line each is enough:",
-      {ex:"v03 2027-09-21: “Come in. It’s free.” moved to the top, because two neighbors asked about cost.\nv04 2027-09-22: added “Families and children too”, because a parent asked.\nv05 2027-09-24: yellow date strip, to match the flags. Ama approved.", label:"A changelog", mono:true}
+      {ex:"v03 2027-09-21: “Come in. It’s free.” moved to the top, because two neighbors asked about cost.\nv04 2027-09-22: added “Families and children too”, because a parent asked.\nv05 2027-09-24: yellow date strip, to match the flags. Ama approved.", label:"Example: a changelog", mono:true}
     ]},
     {h:"Version history in apps", body:[
       "Many apps keep versions for you. Names and menus change between versions of each app, so if yours looks different, search its help for “version” or “history”.",
@@ -1538,7 +1538,7 @@ ICA.addUnit({
     {h:"Plan a small session", body:[
       "A co-design session for a poster can be 45 minutes with four to six people. Plan these parts:",
       {list:[
-        "**Who:** the people the design is for, especially those who are usually missed. Not only your friends. For Kiln Street: neighbors who have never visited.",
+        "**Who:** the people the design is for, especially those who are usually missed. Not only your friends. For Kiln Street, our practice client: neighbors who have never visited.",
         "**Thanks:** people give their time. Offer something fair: food, a voucher, a fee, or a clear benefit. This is a **[[participant-incentive|participant incentive]]**. Agree on it before the session.",
         "**Consent:** explain what you will do with their ideas, words and any photos, and that they can stop at any time ([[informed-consent|informed consent]]). Don’t photograph faces without permission. Don’t collect personal details you don’t need.",
         "**Access:** a step-free place, a time that suits people with jobs or children, large-print materials, and the languages people speak. Ask what people need.",
@@ -1567,8 +1567,8 @@ ICA.addUnit({
       "Notice the consent sentence: it says what happens to people’s words, and that they can stop. Also notice that the thanks is something people value, not an afterthought."
     ]},
     {h:"A co-designed round", body:[
-      "Here are invented results from such a session. You will use them to revise your poster.",
-      {ex:"Headline ranking: “Come in. It’s free.” came second. The favorite was a neighbor’s rewrite: “Come and see artists at work.”\nWords people used: “see how it’s made”, “can I touch?”, “just walk in”, “kids”.\nMoodboard cards chosen most: hands with clay, an open door, sunlight.\nSketches: four of five put the place, Kiln Street, near the top. Two said they didn’t know where it was.\nOne person (Mr. Arslan) asked whether the factory has stairs. It has a ramp at the side gate.", label:"Session results (invented)"},
+      "Imagine that your session gave these results. You will use them to revise your poster.",
+      {ex:"Headline ranking: “Come in. It’s free.” came second. The favorite was a neighbor’s rewrite: “Come and see artists at work.”\nWords people used: “see how it’s made”, “can I touch?”, “just walk in”, “kids”.\nMoodboard cards chosen most: hands with clay, an open door, sunlight.\nSketches: four of five put the place, Kiln Street, near the top. Two said they didn’t know where it was.\nOne person (Mr. Arslan) asked whether the factory has stairs. It has a ramp at the side gate.", label:"Practice data: session results"},
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u14-l9-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a co-designed round",
        prompt:"Open your newest Kiln Street poster and revise it using the co-design session results. Save it as “Co-design round” and compare it with the version you started from.",
@@ -1847,7 +1847,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"design", tool:"poster", task:"d1u14-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: an open studios poster",
        prompt:"Make the final Kiln Street poster, using your newest version and your feedback log. Save it as Final, and compare it with your starting poster from lesson 1.",
-       text:"**Final task: an open studios poster.**\n\nThis is the same task as in lesson 1. Ama Owusu coordinates Kiln Street Studios, a group of 18 artists in an old pottery factory. She says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and store windows.\n\n**Words to use** (you may use the neighbors’ headline from lesson 10 as well):\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:**\n1. Under **Start from a saved version…**, find the group **Your turn 3: a co-designed round** and open **Co-design round**. (Not a ★ version from an earlier task: those miss the later changes.) If you have none on this device, add the words above quickly.\n2. Make the “act” changes from your plan, one at a time. After each one, tap **☆ Save** and use the name from your plan, such as **Act 1 dates**.\n3. Do the final checks: read every line aloud, check the dates, and make sure all text and every symbol show ✓ for contrast (symbols need 3 : 1).\n4. Tap **☆ Save**, name the version **Final**, then tap **☆ Mark best** on it.\n5. Look at **Before and after**, and drag the line between your starting poster and this one.",
+       text:"**Final task: an open studios poster.**\n\nThis is the same task as in lesson 1. Our practice client, Ama Owusu, coordinates Kiln Street Studios, a group of 18 artists in an old pottery factory. She says: “Every year the same art lovers come. We want our neighbors to come too: families, and people who have never been inside an artist’s studio.”\n\nThe poster is A4, printed in color, for cafés, the library and store windows.\n\n**Words to use** (you may use the neighbors’ headline from lesson 10 as well):\nKiln Street Open Studios\n18 artists open their doors\nSaturday and Sunday, October 9 and 10\n11 a.m. to 5 p.m.\nFree, and everyone is welcome\nFollow the yellow flags\nMap and artists: kilnstreet.example\n\n**Your task:**\n1. Under **Start from a saved version…**, find the group **Your turn 3: a co-designed round** and open **Co-design round**. (Not a ★ version from an earlier task: those miss the later changes.) If you have none on this device, add the words above quickly.\n2. Make the “act” changes from your plan, one at a time. After each one, tap **☆ Save** and use the name from your plan, such as **Act 1 dates**.\n3. Do the final checks: read every line aloud, check the dates, and make sure all text and every symbol show ✓ for contrast (symbols need 3 : 1).\n4. Tap **☆ Save**, name the version **Final**, then tap **☆ Mark best** on it.\n5. Look at **Before and after**, and drag the line between your starting poster and this one.",
        rubric:["The event name, or the neighbors’ headline with the name close by, is the first thing people see","The days, dates and times are easy to find","“Free, and everyone is welcome” is easy to see","The poster feels open and friendly, not only for art experts","All text and symbols show ✓ for contrast in the lab","I saved my final poster as Final and marked it ★ best"]},
       "A model is at the start of the next part."
     ]},

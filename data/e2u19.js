@@ -53,9 +53,9 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 368"><defs><marker id="e2u19l1m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="10" y="8" width="320" height="104" rx="12" stroke-width="2"/><text x="24" y="32">1. Before voting day</text><text class="s" x="24" y="52">Fair rules and boundaries</text><text class="s" x="24" y="70">Accurate list of voters</text><text class="s" x="24" y="88">Candidates free to run and campaign</text><text class="s" x="24" y="104">Media free to report</text><path class="d-ink" d="M170 114V132" stroke-width="2" marker-end="url(#e2u19l1m)"/><rect class="d-lup" x="10" y="136" width="320" height="104" rx="12" stroke-width="2"/><text x="24" y="160">2. On voting day</text><text class="s" x="24" y="180">Every eligible person can vote</text><text class="s" x="24" y="198">Secret ballot, no pressure</text><text class="s" x="24" y="216">One person, one vote</text><text class="s" x="24" y="232">Observers can watch</text><path class="d-ink" d="M170 242V260" stroke-width="2" marker-end="url(#e2u19l1m)"/><rect class="d-gold" x="10" y="264" width="320" height="96" rx="12" stroke-width="2"/><text x="24" y="288">3. After voting day</text><text class="s" x="24" y="308">Honest, open count</text><text class="s" x="24" y="326">Complaints heard by a fair body</text><text class="s" x="24" y="344">Winners take office, losers accept</text></svg>', alt:"Three boxes in a column, joined by arrows. Before voting day: fair rules and boundaries, an accurate list of voters, candidates free to run and campaign, media free to report. On voting day: every eligible person can vote, secret ballot with no pressure, one person one vote, observers can watch. After voting day: an honest open count, complaints heard by a fair body, winners take office and losers accept.", cap:"An election can fail at any stage. Observers look at all three stages."},
       "Here are the main conditions, in plain words:",
       {table:[["Condition","What it means"],["Universal suffrage","Almost all adult citizens can vote. Lesson 2 tells this history."],["Equal vote","Each vote counts about the same. Lesson 5 shows how boundaries can break this."],["Secret ballot","Nobody can see how you voted, so nobody can punish or pay you for it."],["Real choice","Opponents can run, form parties and campaign."],["Free information","Media and citizens can report and criticize."],["Honest count","Votes are counted accurately, in the open, and the results are published."],["Fair complaints","A neutral body or court settles disputes."]]},
-      {ex:"Norland (an invented country) holds an election. The voter list leaves out about 1 in 10 adults in the north, where the opposition is strong. The main opposition leader is in prison on a charge that independent lawyers call weak. Voting day is calm, the ballot is secret and observers watch the count, which matches the results.\n\nStep 1: Before voting day. Two serious problems: a skewed voter list and a candidate kept out of the race.\nStep 2: Voting day. No major problems reported.\nStep 3: After voting day. The count looks honest.\n\nVerdict: the election was **not fully free and fair**, even though voting day went well. The problems happened earlier. A common mistake is to judge only by a peaceful voting day.", label:"Example: judging an election in stages"},
+      {ex:"Imagine that a country called Norland holds an election. The voter list leaves out about 1 in 10 adults in the north, where the opposition is strong. The main opposition leader is in prison on a charge that independent lawyers call weak. Voting day is calm, the ballot is secret and observers watch the count, which matches the results.\n\nStep 1: Before voting day. Two serious problems: a skewed voter list and a candidate kept out of the race.\nStep 2: Voting day. No major problems reported.\nStep 3: After voting day. The count looks honest.\n\nVerdict: the election was **not fully free and fair**, even though voting day went well. The problems happened earlier. A common mistake is to judge only by a peaceful voting day.", label:"Example: judging an election in stages"},
       {h:"Your turn 2"},
-      "Read about Southland (also invented). In your notes, sort each fact into **before**, **during** or **after** voting day. Then say whether it is a problem. (1) Government workers were told to photograph their ballots and show their bosses. (2) All parties got equal free time on public television. (3) The election commission published results polling station by polling station. (4) A court refused to hear any complaints. The answers are at the start of the next part."
+      "Read about Southland (also imaginary). In your notes, sort each fact into **before**, **during** or **after** voting day. Then say whether it is a problem. (1) Government workers were told to photograph their ballots and show their bosses. (2) All parties got equal free time on public television. (3) The election commission published results polling station by polling station. (4) A court refused to hear any complaints. The answers are at the start of the next part."
     ]},
     {h:"Who runs elections, and who watches", body:[
       "**Answers to Your turn 2.** (1) During voting day, and a serious problem: photographing ballots breaks the secret ballot and allows pressure. (2) Before, and a good sign: equal airtime helps fair competition. (3) After, and a good sign: station-by-station results let anyone check the count. (4) After, and a problem: if nobody hears complaints, mistakes and cheating can’t be fixed.",
@@ -69,7 +69,7 @@ ICA.addUnit({
       "**Election observers** watch and report. **Domestic observers** are citizens’ groups inside the country. **International observers** come from abroad. Examples are missions from the African Union, the European Union, the Organization of American States and the OSCE (a European security organization). Many of them follow the *Declaration of Principles for International Election Observation*, launched at the United Nations in 2005. Observers don’t decide who won. They describe what they saw and whether it met international standards.",
       "The secret ballot is younger than many people think. For centuries, people often voted out loud or by a show of hands, so landlords and employers could see their choices. In 1856, the colonies of Victoria and South Australia introduced printed ballot papers marked in private. Other countries copied the idea, which is why it was once called the “Australian ballot”.",
       {h:"Your turn 3"},
-      "Read this invented news report. In 3 sentences, say (1) which conditions on the checklist it shows, (2) whether each one is met, and (3) one more piece of information you would want before judging the election.",
+      "Read this imaginary news report. In 3 sentences, say (1) which conditions on the checklist it shows, (2) whether each one is met, and (3) one more piece of information you would want before judging the election.",
       {ex:"“Voting in Eastmark was peaceful, and turnout was high. Observers were allowed into all polling stations. However, two days before the vote, the government closed the country’s largest independent TV station, saying it had broken broadcasting rules.”", label:"Your turn 3: a news report"}
     ]},
     {h:"Check Your turn 3", body:[
@@ -111,7 +111,7 @@ ICA.addUnit({
       ["Domestic observers","A citizens’ group trains volunteers to watch polling stations","Domestic observers are groups from inside the country."],
       ["International observers","A regional organization sends a mission and publishes a report","These missions come from abroad. They compare the election with standards that most countries accept."]
     ]},
-    {id:"e2u19-l1-x5", after:3, type:"spot", q:"Tap the parts of this report that show a **problem** for a free and fair election.", ask:"a problem", parts:[
+    {id:"e2u19-l1-x5", after:3, type:"spot", q:"Riverland is an imaginary country. Tap the parts of this report on its election that show a **problem** for a free and fair election.", ask:"a problem", parts:[
       "Riverland’s election: ",
       {t:"all registered parties appeared on the ballot.", flag:false, why:"This supports real choice. It is fine."},
       " ",
@@ -161,7 +161,7 @@ ICA.addUnit({
       "**Answer to Your turn 1 (some examples).** Property rules were defended with the claim that only owners had a “stake” in the country; critics said all people are affected by laws. Literacy tests were defended as a way to ensure informed votes; critics showed they were often used to exclude certain groups. Age limits are still defended because young children can’t judge politics; the debate today is about where to draw the line.",
       "In Europe and the Americas, the vote first widened among men. France introduced voting by all adult men in 1848. In the United Kingdom, Reform Acts in 1832, 1867 and 1884 slowly lowered the property rules, but many working men still could not vote until 1918. In Argentina, a 1912 law (the Sáenz Peña Law) made voting secret and compulsory for adult male citizens.",
       "Supporters of a wider vote argued that people who obey laws and pay taxes should help choose who makes them. Opponents feared that poor voters would elect governments that took property. Over time, the arguments for wider suffrage won in most places.",
-      {ex:"In an invented country in 1880, 2,000,000 adults lived there, but only 400,000 men met the property rule.\n\nStep 1: Share of adults who could vote = 400,000 ÷ 2,000,000 = 0.2.\nStep 2: As a percentage, 0.2 × 100 = **20%**.\n\nSo 4 in 5 adults had no vote. A common mistake is to divide by the number of men only. That gives the share of **men** who could vote, not the share of **adults**.", label:"Example: what share of adults could vote?"}
+      {ex:"In an imaginary country in 1880, 2,000,000 adults lived there, but only 400,000 men met the property rule.\n\nStep 1: Share of adults who could vote = 400,000 ÷ 2,000,000 = 0.2.\nStep 2: As a percentage, 0.2 × 100 = **20%**.\n\nSo 4 in 5 adults had no vote. A common mistake is to divide by the number of men only. That gives the share of **men** who could vote, not the share of **adults**.", label:"Example: what share of adults could vote?"}
     ]},
     {h:"Votes for women: a world timeline", body:[
       "Women won the vote country by country. For decades, campaigners wrote petitions, organized marches and argued in newspapers. The dates below come from the Inter-Parliamentary Union (IPU) chronology of women’s suffrage. They are dates for national elections.",
@@ -205,7 +205,7 @@ ICA.addUnit({
       {t:"Voters must read a passage of the constitution aloud", b:2, why:"This is a literacy test, often used to exclude certain groups."},
       {t:"Voters must be at least 21 years old", b:3, why:"This is an age rule. Many countries later lowered it to 18."}
     ]},
-    {id:"e2u19-l2-x2", after:1, type:"number", q:"In an invented country in 1900, there are 3,000,000 adults. A property rule means only 450,000 of them can vote. What percentage of adults can vote?", answer:15, tol:0.1, unit:"%", why:"Share = 450,000 ÷ 3,000,000 = 0.15. As a percentage: 0.15 × 100 = **15%**. So 85% of adults have no vote.", wrongs:[
+    {id:"e2u19-l2-x2", after:1, type:"number", q:"In an imaginary country in 1900, there are 3,000,000 adults. A property rule means only 450,000 of them can vote. What percentage of adults can vote?", answer:15, tol:0.1, unit:"%", why:"Share = 450,000 ÷ 3,000,000 = 0.15. As a percentage: 0.15 × 100 = **15%**. So 85% of adults have no vote.", wrongs:[
       {v:85, tol:0.1, why:"85% is the share who **cannot** vote. The question asks for the share who can: 450,000 ÷ 3,000,000 = 15%."},
       {v:30, tol:0.1, why:"30% is the share of men, if about half of adults are men (450,000 ÷ 1,500,000). The question asks about all adults."},
       {v:0.15, tol:0.001, why:"0.15 is the share as a decimal. Multiply by 100 to give a percentage: 15%."}
@@ -240,7 +240,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Electoral systems ===================== */
   {id:"e2u19-l3", title:"Electoral systems: majority, proportional and mixed", minutes:80,
-   hook:{q:"Party A wins 42% of the votes in a national election. What is the largest share of seats in parliament it could win, without breaking any rules?", options:["42% of the seats, no more","About 50% of the seats","About 70% of the seats, or even more","It depends only on how many people voted"], answer:2, reveal:"**About 70% or more.** Under first past the post, a party can come first by a small margin in many districts. Then it wins most of them, even with well under half the votes. In this lesson’s invented example, 42% of the votes gives 70% of the seats. The rules that turn votes into seats are called the electoral system, and they matter as much as the votes."},
+   hook:{q:"Party A wins 42% of the votes in a national election. What is the largest share of seats in parliament it could win, without breaking any rules?", options:["42% of the seats, no more","About 50% of the seats","About 70% of the seats, or even more","It depends only on how many people voted"], answer:2, reveal:"**About 70% or more.** Under first past the post, a party can come first by a small margin in many districts. Then it wins most of them, even with well under half the votes. In this lesson’s practice election, 42% of the votes gives 70% of the seats. The rules that turn votes into seats are called the electoral system, and they matter as much as the votes."},
    goals:[
      "Define an electoral system and name its three main families",
      "Explain how first past the post, the two-round system and the alternative vote work",
@@ -296,7 +296,7 @@ ICA.addUnit({
     ]},
     {h:"What each system tends to do", body:[
       "**Answers to Your turn 2.** MMP: 10% of 120 = 12 seats in total, so D gets 12 − 2 = **10 list seats**. Parallel: 10% of the 60 list seats = **6 list seats**, plus 2 district seats = 8 seats in total.",
-      "Here is the invented country Norland, with 10 districts of equal size. Nationally, Party A wins 42% of the votes, Party B 33% and Party C 25%. A leads in 7 districts (45% to 30% to 25%), and B leads in 3 (40% to 35% to 25%). Party C comes third everywhere.",
+      "Here is the imaginary country Norland, with 10 districts of equal size. Nationally, Party A wins 42% of the votes, Party B 33% and Party C 25%. A leads in 7 districts (45% to 30% to 25%), and B leads in 3 (40% to 35% to 25%). Party C comes third everywhere.",
       {fig:'<svg viewBox="0 0 340 300"><text x="10" y="22">First past the post (10 seats)</text><text x="10" y="54">A</text><rect class="d-lup" x="34" y="38" width="196" height="24" rx="4" stroke-width="1.5"/><text x="240" y="55">7 seats</text><text x="10" y="88">B</text><rect class="d-sage" x="34" y="72" width="84" height="24" rx="4" stroke-width="1.5"/><text x="128" y="89">3 seats</text><text x="10" y="122">C</text><rect class="d-gold" x="34" y="106" width="3" height="24" stroke-width="1.5"/><text x="46" y="123">0 seats</text><text x="10" y="170">Proportional (largest remainder)</text><text x="10" y="202">A</text><rect class="d-lup" x="34" y="186" width="112" height="24" rx="4" stroke-width="1.5"/><text x="156" y="203">4 seats</text><text x="10" y="236">B</text><rect class="d-sage" x="34" y="220" width="84" height="24" rx="4" stroke-width="1.5"/><text x="128" y="237">3 seats</text><text x="10" y="270">C</text><rect class="d-gold" x="34" y="254" width="84" height="24" rx="4" stroke-width="1.5"/><text x="128" y="271">3 seats</text><text class="s" x="10" y="294">Votes: A 42%, B 33%, C 25%</text></svg>', alt:"Two bar charts for the same votes: A 42%, B 33%, C 25%. Under first past the post, A wins 7 seats, B 3 and C none. Under a proportional formula (largest remainder), A wins 4 seats, B 3 and C 3.", cap:"Norland: the same votes, two electoral systems. The proportional result uses the largest remainder formula. With the D’Hondt formula (Lesson 4), it would be A 5, B 3, C 2."},
       "Under FPTP, A wins **7 of 10 seats (70%)** with 42% of the votes, and C wins nothing with a quarter of the votes. Under PR, the seats are close to the votes, and no party has a majority, so a [[coalition-government|coalition]] is likely.",
       {table:[["","Plurality and majority","Proportional"],["Main aim","Clear winner; local member","Seats match votes"],["Often produces","Single-party governments","Coalition governments"],["Small parties","Often win few seats","Win seats more easily"],["Voters’ link","One member per district","Several members or a party list"]]},
@@ -415,7 +415,7 @@ ICA.addUnit({
       "The political scientist Gary Cox (1997) showed that Duverger’s logic works best **inside each district**. In a single-member district, there tend to be two serious candidates, but they can be different parties in different regions. Cox generalized this as the “M + 1 rule”: a district with M seats tends to have about M + 1 serious candidates or parties.",
       "Cause and effect may also run both ways. Some researchers argue that countries that already had many parties chose PR, because no party could be sure of winning under plurality rules.",
       {h:"Your turn 3"},
-      "In an invented country with FPTP, Party F wins 15% of the national vote but 20% of the seats. Party G wins 15% of the vote but only 1% of the seats. In 3 sentences, suggest (1) the most likely reason for the difference, (2) which Duverger effect hurts G, and (3) what this shows about Duverger’s law."
+      "In an imaginary country with FPTP, Party F wins 15% of the national vote but 20% of the seats. Party G wins 15% of the vote but only 1% of the seats. In 3 sentences, suggest (1) the most likely reason for the difference, (2) which Duverger effect hurts G, and (3) what this shows about Duverger’s law."
     ]},
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3 (a model).** F’s support is probably concentrated in one region, so it comes first in many districts there. G’s support is spread evenly, so it comes second or third almost everywhere. G suffers from the mechanical effect: its votes win few seats. This shows that Duverger’s law is a tendency: geography decides how many parties FPTP lets through."
@@ -522,8 +522,8 @@ ICA.addUnit({
       ]},
       "Each tool has limits. Geography alone can produce uneven results. In many countries, supporters of some parties live close together in cities, so they are “packed” even when nobody planned it. Political scientists Jowei Chen and Jonathan Rodden (2013) called this **unintentional gerrymandering**. Simulations help separate geography from design.",
       {h:"Your turn 3"},
-      "Read this invented case. In 3 sentences, say (1) which technique the map seems to use, (2) one innocent explanation, and (3) what evidence would help decide.",
-      {ex:"Lakeside has 12 districts with equal numbers of voters. The Green party won 48% of the votes but only 3 seats. Green voters are concentrated in the city. The new map cuts the city into 3 districts, where Green wins about 75% of the votes. Green’s other voters are spread across the other 9 districts. Green wins about 39% in each of them, so it loses all 9.", label:"Your turn 3: a case"}
+      "Read this practice case. In 3 sentences, say (1) which technique the map seems to use, (2) one innocent explanation, and (3) what evidence would help decide.",
+      {ex:"Suppose Lakeside has 12 districts with equal numbers of voters. The Green party won 48% of the votes but only 3 seats. Green voters are concentrated in the city. The new map cuts the city into 3 districts, where Green wins about 75% of the votes. Green’s other voters are spread across the other 9 districts. Green wins about 39% in each of them, so it loses all 9.", label:"Your turn 3: a case"}
     ]},
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3 (a model).** The map seems to pack Green voters into three city districts and crack its other voters across the rest. An innocent explanation is geography: Green voters are concentrated in the city, so any compact map might pack them. Simulated maps that follow the legal rules would help: if almost all of them give Green more than 3 seats, the real map was probably designed against it."
@@ -591,10 +591,10 @@ ICA.addUnit({
         "**Turnout of registered voters:** votes cast ÷ people on the voter list.",
         "**Turnout of the voting-age population:** votes cast ÷ all people old enough to vote. This includes people who never registered, and in some countries non-citizens who can’t vote."
       ]},
-      {ex:"In an invented country, 3,000,000 people are of voting age. 2,400,000 are registered. 1,560,000 vote.\n\nStep 1: Turnout of registered voters = 1,560,000 ÷ 2,400,000 = 0.65 = **65%**.\nStep 2: Turnout of the voting-age population = 1,560,000 ÷ 3,000,000 = 0.52 = **52%**.\n\nSame election, two numbers. Where registration is automatic, the two are close. Where people must register themselves, they can be far apart. A common mistake is to compare one country’s registered turnout with another’s voting-age turnout.", label:"Example: two kinds of turnout"},
+      {ex:"In an imaginary country, 3,000,000 people are of voting age. 2,400,000 are registered. 1,560,000 vote.\n\nStep 1: Turnout of registered voters = 1,560,000 ÷ 2,400,000 = 0.65 = **65%**.\nStep 2: Turnout of the voting-age population = 1,560,000 ÷ 3,000,000 = 0.52 = **52%**.\n\nSame election, two numbers. Where registration is automatic, the two are close. Where people must register themselves, they can be far apart. A common mistake is to compare one country’s registered turnout with another’s voting-age turnout.", label:"Example: two kinds of turnout"},
       {key:"Before you compare turnout figures, check what they divide by."},
       {h:"Your turn 1"},
-      "In another invented country, 5,000,000 people are of voting age, 4,500,000 are registered and 3,150,000 vote. In your notes, calculate both kinds of turnout. The answer is at the start of the next part."
+      "Now suppose that 5,000,000 people are of voting age, 4,500,000 are registered and 3,150,000 vote. In your notes, calculate both kinds of turnout. The answer is at the start of the next part."
     ]},
     {h:"The puzzle of voting", body:[
       "**Answer to Your turn 1.** Registered: 3,150,000 ÷ 4,500,000 = 0.70 = **70%**. Voting-age population: 3,150,000 ÷ 5,000,000 = 0.63 = **63%**.",
@@ -627,7 +627,7 @@ ICA.addUnit({
       ]},
       "Which view people take depends partly on values (freedom versus equal voice) and partly on evidence (whether policy really follows voters more than non-voters). Political science can test the evidence; the values are for citizens to weigh.",
       {h:"Your turn 3"},
-      "An invented country is debating compulsory voting. In 3 sentences, write (1) one evidence-based argument for it, (2) one argument against it, and (3) one question you would want research to answer before deciding. Keep this private."
+      "An imaginary country is debating compulsory voting. In 3 sentences, write (1) one evidence-based argument for it, (2) one argument against it, and (3) one question you would want research to answer before deciding. Keep this private."
     ]},
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3 (a model).** For: countries that enforce compulsory voting usually have much higher turnout, so voters look more like the whole population. Against: some people believe that choosing not to vote is part of freedom, and forced voters may know little about the choices. A useful research question: after compulsory voting starts, do governments’ policies change to reflect the views of people who did not vote before?"
@@ -640,7 +640,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u19-l6-x1", after:0, type:"number", q:"An invented country has 8,000,000 people of voting age. 6,400,000 are registered, and 4,160,000 vote. What is the turnout of **registered** voters?", answer:65, tol:0.1, unit:"%", why:"4,160,000 ÷ 6,400,000 = 0.65, so turnout of registered voters is **65%**. (Turnout of the voting-age population would be 4,160,000 ÷ 8,000,000 = 52%.)", wrongs:[
+    {id:"e2u19-l6-x1", after:0, type:"number", q:"An imaginary country has 8,000,000 people of voting age. 6,400,000 are registered, and 4,160,000 vote. What is the turnout of **registered** voters?", answer:65, tol:0.1, unit:"%", why:"4,160,000 ÷ 6,400,000 = 0.65, so turnout of registered voters is **65%**. (Turnout of the voting-age population would be 4,160,000 ÷ 8,000,000 = 52%.)", wrongs:[
       {v:52, tol:0.1, why:"52% is turnout of the voting-age population (÷ 8,000,000). The question asks about registered voters (÷ 6,400,000)."},
       {v:80, tol:0.1, why:"80% is the share of adults who are registered (6,400,000 ÷ 8,000,000), not turnout."},
       {v:35, tol:0.1, why:"35% is the share of registered voters who did **not** vote."}
@@ -724,7 +724,7 @@ ICA.addUnit({
         "**Leaders:** voters react to the people at the top, especially on television and social media."
       ]},
       "Since the 1970s, researchers have found that in many democracies fewer people feel a strong, lasting tie to one party. This is called **dealignment**. More voters switch parties between elections, and new parties can grow quickly.",
-      {ex:"Ana has voted for the same party all her life, as her parents did. This year the economy is weak, and she says the government “has not delivered”. She still votes for her party, which is in government, but she feels unsure.\n\nStep 1: Lifelong loyalty learned at home: **party identification**.\nStep 2: Judging the government by the economy: **retrospective voting**.\nStep 3: Her choice: party identification was stronger this time.\n\nIf her doubts continue, she might switch next time: that is how dealignment shows up in one voter. A common mistake is to treat these theories as rivals. Several can act on the same person.", label:"Example: two theories in one voter"},
+      {ex:"Suppose Ana has voted for the same party all her life, as her parents did. This year the economy is weak, and she says the government “has not delivered”. She still votes for her party, which is in government, but she feels unsure.\n\nStep 1: Lifelong loyalty learned at home: **party identification**.\nStep 2: Judging the government by the economy: **retrospective voting**.\nStep 3: Her choice: party identification was stronger this time.\n\nIf her doubts continue, she might switch next time: that is how dealignment shows up in one voter. A common mistake is to treat these theories as rivals. Several can act on the same person.", label:"Example: two theories in one voter"},
       {h:"Your turn 2"},
       "Which explanation fits each voter best? Write your answers in your notes. (1) Kenji votes against the government because unemployment rose. (2) Priya chooses the party with the strongest plan for clean air, the issue she cares most about. (3) Tomás votes for the party that most people in his farming region support. The answers are at the start of the next part."
     ]},
@@ -779,7 +779,7 @@ ICA.addUnit({
       {v:0.445, tol:0.001, why:"0.445 is the sum of the squares. Divide 1 by it."},
       {v:1.67, tol:0.02, why:"This is 1 ÷ 0.6, using only the largest party. Include all three squared shares."}
     ], hint2:"Square each share as a decimal, add the squares, then divide 1 by the total."},
-    {id:"e2u19-l7-x5", after:3, type:"mcq", q:"In an invented country, opposition parties are legal and win seats, but the same party has won every national election for 40 years. Which type of party system is this?", options:[
+    {id:"e2u19-l7-x5", after:3, type:"mcq", q:"In an imaginary country, opposition parties are legal and win seats, but the same party has won every national election for 40 years. Which type of party system is this?", options:[
       {t:"A dominant-party system", ok:true, why:"Right. Others compete, but one party keeps winning for decades."},
       {t:"A one-party state", why:"In a one-party state, other parties are not allowed. Here they are legal and win seats."},
       {t:"A two-party system", why:"In a two-party system, two parties take turns in power."},
@@ -817,7 +817,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** Answers will vary. For example, a national nurses’ association is professional and sectional; an environmental group campaigning for a national park is a cause group. Some groups mix both.",
       "In *The Logic of Collective Action* (1965), the economist Mancur Olson asked why some interests are well organized and others are not. His answer uses two ideas that the International Relations primer also uses: the [[collective-action-problem|collective action problem]] and the [[free-rider|free rider]].",
       "If a group wins a change in the law, everyone who shares the interest benefits, whether or not they helped. So each person is tempted to let others do the work. The bigger the group, and the smaller each person’s stake, the stronger this temptation.",
-      {ex:"A trade rule raises the price of sugar by 0.10 (in any currency) per kilogram. 50,000,000 shoppers each buy 20 kilograms a year. 500 producers share the gain.\n\nStep 1: Cost to each shopper = 0.10 × 20 = **2 a year**.\nStep 2: Total cost to all shoppers = 2 × 50,000,000 = 100,000,000.\nStep 3: If producers receive that amount, the gain for each = 100,000,000 ÷ 500 = **200,000 a year**.\n\nA shopper won’t spend an evening fighting a cost of 2 a year. A producer gaining 200,000 will pay lobbyists. So the small, concentrated group is better organized than the large, scattered one. A common mistake is to think the bigger group must be stronger.", label:"Example: concentrated gains, scattered costs (invented numbers)"},
+      {ex:"A trade rule raises the price of sugar by 0.10 (in any currency) per kilogram. 50,000,000 shoppers each buy 20 kilograms a year. 500 producers share the gain.\n\nStep 1: Cost to each shopper = 0.10 × 20 = **2 a year**.\nStep 2: Total cost to all shoppers = 2 × 50,000,000 = 100,000,000.\nStep 3: If producers receive that amount, the gain for each = 100,000,000 ÷ 500 = **200,000 a year**.\n\nA shopper won’t spend an evening fighting a cost of 2 a year. A producer gaining 200,000 will pay lobbyists. So the small, concentrated group is better organized than the large, scattered one. A common mistake is to think the bigger group must be stronger.", label:"Example: concentrated gains, scattered costs (practice numbers)"},
       "Olson’s solution: groups offer **selective incentives**, benefits that only members receive. A union may offer legal advice; a professional association may offer training, insurance or a journal. People join for these, and the political work is paid for along the way.",
       "Critics note that many large cause groups exist anyway, because people also join out of belief, identity or anger. New technology has also made it cheaper to organize. Olson’s idea still explains a lot about **who is easy to organize**."
     ]},
@@ -852,8 +852,8 @@ ICA.addUnit({
       ]},
       "The OECD, an organization of mostly high-income countries, adopted principles for transparency and integrity in lobbying in 2010 and revised them in 2024. Supporters of lobbying argue that it gives officials useful knowledge and lets affected people be heard. Critics argue that it gives well-funded interests an advantage. Most rules try to keep the first and limit the second.",
       {h:"Your turn 3"},
-      "Read this invented case. In 3 sentences, write (1) which ideas from this lesson it shows, (2) one argument that the meetings were useful, and (3) one rule that could make such meetings more open.",
-      {ex:"A ministry is writing new rules for food labels. Over six months, officials meet a food industry association 14 times and a consumer group twice. The consumer group says it had “no time and no staff” to ask for more meetings.", label:"Your turn 3: a case"}
+      "Read this practice case. In 3 sentences, write (1) which ideas from this lesson it shows, (2) one argument that the meetings were useful, and (3) one rule that could make such meetings more open.",
+      {ex:"Suppose a ministry is writing new rules for food labels. Over six months, officials meet a food industry association 14 times and a consumer group twice. The consumer group says it had “no time and no staff” to ask for more meetings.", label:"Your turn 3: a case"}
     ]},
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3 (a model).** The case shows insider lobbying and Olson’s point that concentrated, well-funded interests organize more easily than scattered ones (consumers). The meetings may have been useful because industry knows how labels are made and what changes cost. A register that publishes every meeting and its topic would let the public see the imbalance; a formal public consultation would give other groups a fair chance."
@@ -890,7 +890,7 @@ ICA.addUnit({
       ["Revolving door","A former minister becomes a lobbyist for the industry she regulated","Moving between government and lobbying jobs."],
       ["Regulatory capture","A safety agency starts making rules that mainly suit the companies it inspects","The regulator serves the regulated industry."]
     ]},
-    {id:"e2u19-l8-x5", after:3, type:"mcq", q:"In an invented country, the government meets one national employers’ federation and one national union federation every two years. Together they agree on wage guidelines and pension changes. Which model does this describe?", options:[
+    {id:"e2u19-l8-x5", after:3, type:"mcq", q:"In an imaginary country, the government meets one national employers’ federation and one national union federation every two years. Together they agree on wage guidelines and pension changes. Which model does this describe?", options:[
       {t:"Corporatism", ok:true, why:"Right. A few peak organizations negotiate policy with the government."},
       {t:"Pluralism", why:"Pluralism pictures many groups competing from outside, not a few partners at a table."},
       {t:"Regulatory capture", why:"Capture means a regulator serving an industry. Here, employers and workers bargain together."},
@@ -933,7 +933,7 @@ ICA.addUnit({
       ]},
       "Movements are not parties: they don’t run for office, though some later create parties. They also differ from interest groups, because they rely more on numbers and public action than on insider access. History has examples from every region:",
       {list:["Campaigns for women’s suffrage in many countries.","India’s independence movement. It used mass **[[civil-disobedience|civil disobedience]]**: openly and peacefully breaking laws seen as unjust, and accepting the penalty. The Salt March of 1930 is a famous example.","The anti-apartheid movement in South Africa, and the civil rights movement in the United States.","The Chipko movement to protect forests in India in the 1970s.","The Mothers of the Plaza de Mayo in Argentina. From 1977 they demanded news of their missing children."]},
-      {ex:"A group of fishing communities opposes a planned port. Over three years, they hold public meetings, march to the regional capital each spring, collect signatures, and wear the same blue scarves at every event.\n\nStep 1: Sustained campaign? Yes: three years of claims on authorities.\nStep 2: Repertoire? Meetings, marches and petitions, all familiar methods.\nStep 3: WUNC? Blue scarves show **unity**; marches show **numbers**; returning every year shows **commitment**.\n\nSo it fits Tilly’s description of a social movement. A common mistake is to call one large protest a movement: one event without a sustained campaign is not enough.", label:"Example: is it a social movement? (invented case)"}
+      {ex:"Suppose a group of fishing communities opposes a planned port. Over three years, they hold public meetings, march to the regional capital each spring, collect signatures, and wear the same blue scarves at every event.\n\nStep 1: Sustained campaign? Yes: three years of claims on authorities.\nStep 2: Repertoire? Meetings, marches and petitions, all familiar methods.\nStep 3: WUNC? Blue scarves show **unity**; marches show **numbers**; returning every year shows **commitment**.\n\nSo it fits Tilly’s description of a social movement. A common mistake is to call one large protest a movement: one event without a sustained campaign is not enough.", label:"Example: is it a social movement?"}
     ]},
     {h:"Why movements rise", body:[
       "People have complaints everywhere, but movements start only sometimes. Researchers give several reasons. They usually combine them:",
@@ -958,8 +958,8 @@ ICA.addUnit({
       ]},
       "Critics of online activity call some of it “slacktivism”: easy clicks that change little. Others reply that online tools lower the cost of joining and help movements grow quickly, though such movements can also fade quickly.",
       {h:"Your turn 3"},
-      "Read this invented case. Then write 3 sentences. (1) Which explanation of movements fits it best? (2) Which form of participation in the grid does it show? (3) What would you need to know to judge whether it succeeded?",
-      {ex:"For years, residents of Southport complained about polluted water, but nothing happened. Then a national election made water a top issue. Within months, a residents’ network organized public meetings, a petition and weekly gatherings outside city hall. The city announced a water plan a year later.", label:"Your turn 3: a case"}
+      "Read this practice case. Then write 3 sentences. (1) Which explanation of movements fits it best? (2) Which form of participation in the grid does it show? (3) What would you need to know to judge whether it succeeded?",
+      {ex:"Picture a town called Southport. For years, residents complained about polluted water, but nothing happened. Then a national election made water a top issue. Within months, a residents’ network organized public meetings, a petition and weekly gatherings outside city hall. The city announced a water plan a year later.", label:"Your turn 3: a case"}
     ]},
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3 (a model).** The grievance existed for years; what changed was the political opportunity created by the election, so the political opportunity explanation fits best. The case shows collective action, mostly outside official channels (gatherings and a petition), plus public meetings. To judge success, I would compare the city’s plan with what residents asked for, and check whether the plan was already being prepared before the campaign."
@@ -1050,7 +1050,7 @@ ICA.addUnit({
       "Even a perfect random sample won’t match the population exactly, because of chance. The **[[margin-of-error|margin of error]]** (Research Skills, Unit 8) says how far the result might differ from the true figure because of chance alone, usually with 95% confidence.",
       "For a simple random sample, and a result near 50%, a handy rule of thumb is:",
       {ex:"Margin of error (in percentage points) ≈ 100 ÷ √(sample size)\n\nFor 1,000 people: √1,000 ≈ 31.6, and 100 ÷ 31.6 ≈ 3.2 points.\nThe exact figure is about ±3.1 points.", label:"Rule of thumb", mono:true},
-      {ex:"A poll of 1,000 adults finds Party A on 46% and Party B on 43%.\n\nStep 1: Margin of error ≈ 100 ÷ √1,000 ≈ **±3 points**.\nStep 2: A could really be anywhere from about 43% to 49%; B from about 40% to 46%.\nStep 3: The ranges overlap a lot, so the 3-point lead is **not clear**. The margin of error on the gap between two parties is roughly twice as big as the margin on each one.\n\nA common mistake is to report that “A leads” as a fact. A careful report says the two parties are close.", label:"Example: is the lead real?"},
+      {ex:"Suppose a poll of 1,000 adults finds Party A on 46% and Party B on 43%.\n\nStep 1: Margin of error ≈ 100 ÷ √1,000 ≈ **±3 points**.\nStep 2: A could really be anywhere from about 43% to 49%; B from about 40% to 46%.\nStep 3: The ranges overlap a lot, so the 3-point lead is **not clear**. The margin of error on the gap between two parties is roughly twice as big as the margin on each one.\n\nA common mistake is to report that “A leads” as a fact. A careful report says the two parties are close.", label:"Example: is the lead real?"},
       "Three things follow from the rule:",
       {list:[
         "**Bigger samples help, but slowly.** To halve the margin of error, you need four times as many people: 4,000 instead of 1,000.",
@@ -1065,7 +1065,7 @@ ICA.addUnit({
       "The biggest problems in modern polls are often not chance. They are about **who answers** and **what is asked**.",
       "**Nonresponse.** In many countries, only a small share of people contacted agree to answer. If those who answer differ from those who don’t, the poll has **[[nonresponse-bias-term|nonresponse bias]]** (Research Skills, Unit 8).",
       "**[[poll-weighting|Weighting]].** Pollsters adjust their results so that the sample matches the population on known facts, such as age, sex, region and education. If a sample has too few young adults, each young adult’s answers count a little more.",
-      {ex:"In a country, 20% of adults are aged 18–29. In a poll of 1,000, only 100 respondents (10%) are in that group.\n\nStep 1: Weight = population share ÷ sample share = 20% ÷ 10% = **2**.\nStep 2: Each young respondent’s answers count twice.\n\nWeighting fixes the age mix, but only if the young people who answered think like those who didn’t. A common mistake is to think weighting can fix any biased sample.", label:"Example: a simple weight"},
+      {ex:"Suppose 20% of a country’s adults are aged 18–29. In a poll of 1,000, only 100 respondents (10%) are in that group.\n\nStep 1: Weight = population share ÷ sample share = 20% ÷ 10% = **2**.\nStep 2: Each young respondent’s answers count twice.\n\nWeighting fixes the age mix, but only if the young people who answered think like those who didn’t. A common mistake is to think weighting can fix any biased sample.", label:"Example: a simple weight"},
       "**Question wording.** Small changes in wording can change answers. A [[leading-question|leading question]] pushes people toward one answer. Order matters too, and people sometimes give the answer they think sounds good: [[social-desirability-bias|social desirability bias]]. (Research Skills, Unit 8 covers {{question-wording|question wording}} in detail.)",
       "**Turnout.** Before an election, pollsters must also guess who will actually vote, using models of **likely voters**. A wrong turnout model can move results by several points."
     ]},
@@ -1078,7 +1078,7 @@ ICA.addUnit({
       "A poll is a **snapshot** of opinion when it was taken, not a forecast. Opinions can change before voting day. Averages of many polls, from different companies, are usually more reliable than any single poll, but if all pollsters share the same problem, the average misses too.",
       {tip:"Before trusting a poll, look for six things. Who paid for it? How many people were asked, and how were they chosen? When was it done? What was the exact question? What is the margin of error? Good pollsters publish all of these."},
       {h:"Your turn 3"},
-      "Read this invented news report. In 3 sentences, say (1) what information is missing, (2) whether the headline is justified, and (3) how you would rewrite the headline.",
+      "Read this imaginary news report. In 3 sentences, say (1) what information is missing, (2) whether the headline is justified, and (3) how you would rewrite the headline.",
       {ex:"“Huge swing to the Greens! A poll for our website found that 58% of readers now support the Greens, up from 51% last month. More than 20,000 people took part.”", label:"Your turn 3: a report"}
     ]},
     {h:"Check Your turn 3", body:[
@@ -1157,7 +1157,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** Answers will vary. Perhaps a friend who follows politics explained an issue to you. Or perhaps you follow someone who sums up the news. That person acted as an opinion leader: the middle of the two-step flow.",
       "In 1963 the political scientist Bernard Cohen wrote about the press. He said the press often fails to tell people what to think, but “it is stunningly successful in telling its readers what to think about.” In 1968, Maxwell McCombs and Donald Shaw tested this in Chapel Hill, a US town. They compared the issues local media covered most with the issues undecided voters said were most important. The two lists matched closely. They published the study in 1972. They called the effect **[[agenda-setting|agenda-setting]]**. (International Studies, Unit 7 explains {{agenda-setting-theory|agenda-setting theory}} further.)",
       "A related effect is **[[priming]]**. The issues that get most attention become the standards people use to judge leaders. If news is full of stories about crime, people judge the government more by its record on crime.",
-      {ex:"For a month before an election, news in an invented country focuses on water shortages. Voters say water is now the most important issue (agenda-setting). In the election, voters judge the government mainly by its water record, rather than its record on schools or jobs (priming).\n\nA common mistake is to think agenda-setting means media changed people’s opinions on water. It means media made water seem more important. People may still disagree about what to do.", label:"Example: agenda-setting and priming"}
+      {ex:"For a month before an election, news in an imaginary country focuses on water shortages. Voters say water is now the most important issue (agenda-setting). In the election, voters judge the government mainly by its water record, rather than its record on schools or jobs (priming).\n\nA common mistake is to think agenda-setting means media changed people’s opinions on water. It means media made water seem more important. People may still disagree about what to do.", label:"Example: agenda-setting and priming"}
     ]},
     {h:"Framing", body:[
       "**[[framing-politics|Framing]]** in politics is choosing which parts of an issue to highlight, so that some causes, judgments and solutions seem more natural than others. Robert Entman (1993) wrote that to frame is to “select some aspects of a perceived reality and make them more salient” (more noticeable). The Sociology primer used [[framing]] for how movements describe their causes; here the focus is on media and political messages. International Studies, Unit 7 adds more kinds of {{framing-theory|media frames}}.",
@@ -1169,7 +1169,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 300"><rect class="d-panel" x="70" y="10" width="200" height="56" rx="10" stroke-width="2"/><text x="170" y="34" text-anchor="middle">One event</text><text class="s" x="170" y="54" text-anchor="middle">a factory closes; 800 jobs lost</text><path class="d-ink" d="M130 68L80 100" stroke-width="2"/><path class="d-ink" d="M210 68L260 100" stroke-width="2"/><rect class="d-lup" x="10" y="104" width="155" height="186" rx="10" stroke-width="2"/><text x="20" y="128">Frame A</text><text class="s" x="20" y="148">“Families face hard</text><text class="s" x="20" y="166">times”</text><text class="s" x="20" y="192">Cause: the company</text><text class="s" x="20" y="212">Focus: workers’ lives</text><text class="s" x="20" y="232">Solution: help for</text><text class="s" x="20" y="250">workers</text><rect class="d-gold" x="175" y="104" width="155" height="186" rx="10" stroke-width="2"/><text x="185" y="128">Frame B</text><text class="s" x="185" y="148">“Old industry gives</text><text class="s" x="185" y="166">way to new”</text><text class="s" x="185" y="192">Cause: changing</text><text class="s" x="185" y="212">markets</text><text class="s" x="185" y="232">Solution: training,</text><text class="s" x="185" y="250">new businesses</text></svg>', alt:"One event at the top: a factory closes and 800 jobs are lost. It branches into two frames. Frame A, “Families face hard times”: cause, the company; focus, workers’ lives; solution, help for workers. Frame B, “Old industry gives way to new”: cause, changing markets; solution, training and new businesses.", cap:"Both frames use true facts. Each makes a different cause and solution seem natural."},
       "Frames are not the same as lies. Every story must select something, so every story has a frame. The skill is to notice the frame and ask what another frame would show. Frames also don’t always work: people with strong views, or people who hear competing frames, are often less affected.",
       {h:"Your turn 2"},
-      "Write two headlines for the same invented fact: “A city raises bus fares by 10% to pay for new electric buses.” Make one headline stress cost to passengers and one stress cleaner air. In your notes, say whether these are equivalence or emphasis frames. The answer is at the start of the next part."
+      "Write two headlines for the same practice fact: “A city raises bus fares by 10% to pay for new electric buses.” Make one headline stress cost to passengers and one stress cleaner air. In your notes, say whether these are equivalence or emphasis frames. The answer is at the start of the next part."
     ]},
     {h:"A changing media environment", body:[
       "**Answer to Your turn 2.** For example: “Bus riders hit with 10% fare rise” and “City funds cleaner buses with modest fare change”. These are **emphasis frames**: both are true, and each stresses a different consideration.",
@@ -1189,7 +1189,7 @@ ICA.addUnit({
         "**How do I react?** Am I quick to accept it because it fits my side, or to reject it because it doesn’t?"
       ]},
       {h:"Your turn 3"},
-      "Read these two invented reports on the same event. In 3 sentences, name (1) the frame in each, (2) one fact each one leaves out, and (3) a neutral headline.",
+      "Read these two imaginary reports on the same event. In 3 sentences, name (1) the frame in each, (2) one fact each one leaves out, and (3) a neutral headline.",
       {ex:"Report 1: “Teachers walk out, leaving parents scrambling: schools closed across the region.”\nReport 2: “Teachers strike over class sizes of 45 pupils after talks fail.”", label:"Your turn 3: two reports"}
     ]},
     {h:"Check Your turn 3", body:[
@@ -1263,18 +1263,18 @@ ICA.addUnit({
       "Politicians and ordinary citizens can also differ. Political scientists call these **elite** and **mass** polarization. Politicians can move far apart while most voters stay in the middle.",
       {key:"“Polarization” covers several different things. Before agreeing that a country is polarized, ask which kind, among whom, and measured how."},
       {h:"Your turn 1"},
-      "Label each invented finding as ideological, affective or sorting, in your notes. (1) Fewer voters now say they are in the middle on taxes. (2) More people say they would be upset if a relative married a supporter of the other party. (3) Rural voters now mostly support one party and city voters the other, though their views on issues haven’t changed. The answer is at the start of the next part."
+      "Label each practice finding as ideological, affective or sorting, in your notes. (1) Fewer voters now say they are in the middle on taxes. (2) More people say they would be upset if a relative married a supporter of the other party. (3) Rural voters now mostly support one party and city voters the other, though their views on issues haven’t changed. The answer is at the start of the next part."
     ]},
     {h:"Measuring polarization", body:[
       "**Answer to Your turn 1.** (1) Ideological: opinions moved away from the middle. (2) Affective: feelings toward the other side. (3) Sorting: party support lines up with social groups.",
       "Researchers use several tools:",
       {table:[["What is measured","Example tool"],["Politicians’ positions","Scores built from how legislators vote. One example is DW-NOMINATE, made by Keith Poole and Howard Rosenthal for the US Congress."],["Citizens’ opinions","Survey questions placing people on scales, such as 0 (left) to 10 (right)"],["Feelings toward parties","“Feeling thermometers” from 0 (very cold) to 100 (very warm)"],["Social distance","Questions about being friends with, or having a relative marry, a supporter of another party"]]},
       "A common measure of affective polarization is a **gap**. Take how warmly people rate their own party, and subtract how warmly they rate other parties.",
-      {ex:"In an election survey, supporters rate their own party at **74** on a 0–100 thermometer on average, and other parties at **31**.\n\nStep 1: Affective gap = 74 − 31 = **43 points**.\nStep 2: Twenty years earlier, the figures were 70 and 42, a gap of 28.\nStep 3: Change = 43 − 28 = **15 points**: affective polarization rose.\n\nNotice that warmth toward the own party rose only 4 points. Most of the change came from colder feelings toward the other side. A common mistake is to compare the own-party score only.", label:"Example: an affective gap"},
-      {fig:'<svg viewBox="0 0 340 270"><text x="10" y="22">Earlier survey</text><text class="s" x="10" y="52">Own party</text><rect class="d-sage" x="96" y="38" width="168" height="22" rx="4" stroke-width="1.5"/><text x="272" y="54">70</text><text class="s" x="10" y="84">Other parties</text><rect class="d-gold" x="96" y="70" width="101" height="22" rx="4" stroke-width="1.5"/><text x="205" y="86">42</text><text class="s" x="96" y="112">gap: 28 points</text><text x="10" y="148">Later survey</text><text class="s" x="10" y="178">Own party</text><rect class="d-sage" x="96" y="164" width="178" height="22" rx="4" stroke-width="1.5"/><text x="282" y="180">74</text><text class="s" x="10" y="210">Other parties</text><rect class="d-gold" x="96" y="196" width="74" height="22" rx="4" stroke-width="1.5"/><text x="178" y="212">31</text><text class="s" x="96" y="238">gap: 43 points</text><text class="s" x="10" y="262">Feeling thermometer, 0 to 100 (invented data)</text></svg>', alt:"Two pairs of bars. Earlier survey: own party 70, other parties 42, a gap of 28 points. Later survey: own party 74, other parties 31, a gap of 43 points. The data are invented.", cap:"Affective polarization grows mainly when feelings toward the other side get colder."},
-      "Using measures like this, Boxell, Gentzkow and Shapiro studied twelve OECD countries over about four decades (*Review of Economics and Statistics*, 2024). Affective polarization rose most in the United States. It rose less in Switzerland, France, Denmark, Canada and New Zealand, and fell in Japan, Australia, Britain, Norway, Sweden and Germany. One country’s trend is not the world’s trend.",
+      {ex:"Imagine an election survey. Supporters rate their own party at **74** on a 0–100 thermometer on average, and other parties at **31**.\n\nStep 1: Affective gap = 74 − 31 = **43 points**.\nStep 2: Twenty years earlier, the figures were 70 and 42, a gap of 28.\nStep 3: Change = 43 − 28 = **15 points**: affective polarization rose.\n\nNotice that warmth toward the own party rose only 4 points. Most of the change came from colder feelings toward the other side. A common mistake is to compare the own-party score only.", label:"Example: an affective gap (practice figures)"},
+      {fig:'<svg viewBox="0 0 340 270"><text x="10" y="22">Earlier survey</text><text class="s" x="10" y="52">Own party</text><rect class="d-sage" x="96" y="38" width="168" height="22" rx="4" stroke-width="1.5"/><text x="272" y="54">70</text><text class="s" x="10" y="84">Other parties</text><rect class="d-gold" x="96" y="70" width="101" height="22" rx="4" stroke-width="1.5"/><text x="205" y="86">42</text><text class="s" x="96" y="112">gap: 28 points</text><text x="10" y="148">Later survey</text><text class="s" x="10" y="178">Own party</text><rect class="d-sage" x="96" y="164" width="178" height="22" rx="4" stroke-width="1.5"/><text x="282" y="180">74</text><text class="s" x="10" y="210">Other parties</text><rect class="d-gold" x="96" y="196" width="74" height="22" rx="4" stroke-width="1.5"/><text x="178" y="212">31</text><text class="s" x="96" y="238">gap: 43 points</text><text class="s" x="10" y="262">Feeling thermometer, 0 to 100 (practice data)</text></svg>', alt:"Two pairs of bars. Earlier survey: own party 70, other parties 42, a gap of 28 points. Later survey: own party 74, other parties 31, a gap of 43 points. These are practice figures.", cap:"Practice figures. Affective polarization grows mainly when feelings toward the other side get colder."},
+      "Now a real study. Using measures like this, Boxell, Gentzkow and Shapiro looked at twelve OECD countries over about four decades (*Review of Economics and Statistics*, 2024). Affective polarization rose most in the United States. It rose less in Switzerland, France, Denmark, Canada and New Zealand, and fell in Japan, Australia, Britain, Norway, Sweden and Germany. One country’s trend is not the world’s trend.",
       {h:"Your turn 2"},
-      "In another invented survey, people rate their own party at 68 and other parties at 40. Ten years later the figures are 66 and 46. In your notes, calculate both gaps and say whether affective polarization rose or fell. The answer is at the start of the next part."
+      "In another practice survey, people rate their own party at 68 and other parties at 40. Ten years later the figures are 66 and 46. In your notes, calculate both gaps and say whether affective polarization rose or fell. The answer is at the start of the next part."
     ]},
     {h:"Seeing more division than there is", body:[
       "**Answer to Your turn 2.** Earlier gap: 68 − 40 = **28**. Later gap: 66 − 46 = **20**. The gap shrank by 8 points, so affective polarization **fell**.",
@@ -1307,7 +1307,7 @@ ICA.addUnit({
       "The ideas connect. Duverger’s law links electoral systems to party systems. Party systems affect whether governments are coalitions (Unit 18). And media framing affects public opinion and how movements find members.",
       "Unit 20, the last unit of the Political Science primer, turns to the rules that protect all of this: rights, courts and the rule of law. Free elections, free media and the right to organize all depend on them.",
       {h:"Your turn 3"},
-      "Choose one idea from this unit that surprised you. In 3 sentences, write (1) the idea, (2) one real or invented example of it, and (3) how it connects to an idea from another lesson. Keep this private."
+      "Choose one idea from this unit that surprised you. In 3 sentences, write (1) the idea, (2) one real or imagined example of it, and (3) how it connects to an idea from another lesson. Keep this private."
     ]},
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3 (a model).** The idea: under first past the post, a party can win most seats with well under half the votes. Example: in Norland, 42% of the votes gave Party A 7 of 10 seats. Connection: this mechanical effect is part of Duverger’s law (Lesson 4), and it also explains why voters may vote strategically and why some countries have changed their electoral systems."
@@ -1344,7 +1344,7 @@ ICA.addUnit({
       ["Media","People increasingly choose outlets that share their views","Partisan media make it easier to hear one side; evidence on effects is mixed."],
       ["Institutions","A two-party, winner-take-all system turns politics into “us against them”","Electoral rules may shape how competition feels. This is debated."]
     ]},
-    {id:"e2u19-l12-x5", after:3, type:"mcq", q:"A study finds that people think 40% of the other party’s supporters hold an extreme view, when the true figure is 15%. Why does this matter?", options:[
+    {id:"e2u19-l12-x5", after:3, type:"mcq", q:"Imagine a study finds that people think 40% of the other party’s supporters hold an extreme view, when the true figure is 15%. Why does this matter?", options:[
       {t:"Believing the other side is extreme can reduce trust and compromise, which can deepen division.", ok:true, why:"Right. Misperceptions can feed affective polarization. Correcting them sometimes reduces dislike."},
       {t:"It proves the other party is extreme.", why:"The true figure is 15%. The belief is an overestimate."},
       {t:"It shows that surveys can’t measure opinions.", why:"The study used surveys to measure both the real and the perceived figures."},
@@ -1361,7 +1361,7 @@ ICA.addUnit({
   ],
   checkpoint:["e2u19-q02","e2u19-q09","e2u19-q15","e2u19-q20","e2u19-q27","e2u19-q34","e2u19-q39","e2u19-q45","e2u19-q51","e2u19-q57","e2u19-q63","e2u19-q69"],
   cpBank:[
-    {id:"e2u19-cp01", lesson:"e2u19-l1", level:1, q:"In Westvale (invented), voting day is calm, but a week earlier the only opposition newspaper was shut down. Which condition of a free and fair election is most clearly harmed?", options:[
+    {id:"e2u19-cp01", lesson:"e2u19-l1", level:1, q:"Imagine that in Westvale, voting day is calm, but a week earlier the only opposition newspaper was shut down. Which condition of a free and fair election is most clearly harmed?", options:[
       {t:"A secret ballot for every voter on voting day", why:"Nothing suggests voters’ choices could be seen. The problem happened before voting day."},
       {t:"Free information during the campaign", ok:true, why:"Right. Closing the opposition newspaper limits what voters can learn before they choose."},
       {t:"An honest and open count", why:"The case says nothing about the count, which happens after voting."},
@@ -1391,7 +1391,7 @@ ICA.addUnit({
       {t:"Applied a legal threshold", why:"Thresholds belong to PR systems and keep small parties out."},
       {t:"Produced a fair, proportional result", why:"52% of the votes winning 30% of the seats is far from proportional."}
     ]},
-    {id:"e2u19-cp06", lesson:"e2u19-l6", level:1, q:"Turnout rose after an invented country started sending every voter a letter listing whether their neighbors had voted. Which finding does this match?", options:[
+    {id:"e2u19-cp06", lesson:"e2u19-l6", level:1, q:"Turnout rose after an imaginary country started sending every voter a letter listing whether their neighbors had voted. Which finding does this match?", options:[
       {t:"Social pressure raises turnout", ok:true, why:"Right. Gerber, Green and Larimer (2008) found a similar effect."},
       {t:"Compulsory voting raises turnout", why:"Nothing here makes voting compulsory."},
       {t:"Turnout depends only on close races", why:"The letter changed turnout, so it doesn’t depend only on how close the race is."},
@@ -1421,13 +1421,13 @@ ICA.addUnit({
       {t:"1,600 people is too few to say anything at all", why:"It tells us the race is close, which is useful."},
       {t:"Headlines never frame poll results", why:"Choosing “clear lead” is a frame."}
     ]},
-    {id:"e2u19-cp11", lesson:"e2u19-l11", level:3, q:"For two months, news focuses on hospital waiting times. A poll then finds that health is voters’ top issue, though views on what to do are unchanged. Which reading fits Lessons 10 and 11?", options:[
+    {id:"e2u19-cp11", lesson:"e2u19-l11", level:3, q:"Suppose that for two months, news focuses on hospital waiting times. A poll then finds that health is voters’ top issue, though views on what to do are unchanged. Which reading fits Lessons 10 and 11?", options:[
       {t:"Framing changed people’s opinions on health policy", why:"Views on what to do did not change, so this is not a change of opinion."},
       {t:"Agenda-setting made health seem more important", ok:true, why:"Right. Coverage changed what people think about, not what they think should be done."},
       {t:"The poll must have used a leading question", why:"Nothing suggests the wording was leading; the result fits agenda-setting."},
       {t:"The hostile media effect created the result", why:"That effect is about partisans seeing bias, not issue importance."}
     ]},
-    {id:"e2u19-cp12", lesson:"e2u19-l12", level:3, q:"In an invented country, thermometer gaps rose from 20 to 38 points while issue opinions stayed similar, and religion and region now line up with party. What best describes this?", options:[
+    {id:"e2u19-cp12", lesson:"e2u19-l12", level:3, q:"In an imaginary country, thermometer gaps rose from 20 to 38 points while issue opinions stayed similar, and religion and region now line up with party. What best describes this?", options:[
       {t:"Ideological polarization driven by new issues", why:"Issue opinions stayed similar, so it isn’t mainly ideological."},
       {t:"Affective polarization plus partisan sorting", ok:true, why:"Right. Feelings moved apart and identities lined up with party, without bigger policy disagreement."},
       {t:"Lower polarization, since opinions didn’t change", why:"A bigger thermometer gap means more affective polarization."},
@@ -1697,7 +1697,7 @@ ICA.addUnit({
       {t:"Every year, on the same day in every country", why:"It says “periodic”, not yearly, and sets no common date."},
       {t:"Only for citizens who own property", why:"It says “universal and equal suffrage”, the opposite of a property rule."}
     ]},
-    {id:"e2u19-q03", lesson:"e2u19-l1", level:2, q:"Kofi reads that an election in an invented country had “no incidents on voting day”. What should he check before calling it free and fair?", options:[
+    {id:"e2u19-q03", lesson:"e2u19-l1", level:2, q:"Kofi reads that an election in an imaginary country had “no incidents on voting day”. What should he check before calling it free and fair?", options:[
       {t:"Whether opposition candidates could run and campaign, and whether the count was open", ok:true, why:"Right. Many problems happen before or after voting day, so a calm voting day is not enough."},
       {t:"Only how many people voted", why:"High turnout can happen in unfair elections too. It says nothing about choice or the count."},
       {t:"Whether the winning party got more than half the votes", why:"The size of the win doesn’t show whether the process was fair."},
@@ -1709,7 +1709,7 @@ ICA.addUnit({
       {t:"Officials count the ballots in front of observers.", why:"The count is public, but individual ballots are not linked to names. Secrecy is kept."},
       {t:"The voter list is published so people can check that their own names are on it.", why:"Publishing who may vote doesn’t show how anyone voted."}
     ]},
-    {id:"e2u19-q05", lesson:"e2u19-l1", level:3, q:"In an invented country, the government has never lost an election. Observers report free voting and an honest count, but also that opposition leaders are often arrested and TV stations are state-owned. How would many political scientists describe this regime?", options:[
+    {id:"e2u19-q05", lesson:"e2u19-l1", level:3, q:"In an imaginary country, the government has never lost an election. Observers report free voting and an honest count, but also that opposition leaders are often arrested and TV stations are state-owned. How would many political scientists describe this regime?", options:[
       {t:"An electoral autocracy, or competitive authoritarian regime", ok:true, why:"Right. Elections are held and the count may be honest, but the field is tilted so much that the government can’t really lose."},
       {t:"A full democracy, because the count was honest", why:"An honest count isn’t enough if opponents are arrested and the media are controlled."},
       {t:"A system with no elections at all", why:"Elections are held, so this isn’t a regime without elections."},
@@ -1781,7 +1781,7 @@ ICA.addUnit({
       {t:"First past the post", why:"FPTP has one vote for a district candidate and no list seats."},
       {t:"Single transferable vote", why:"STV uses ranked votes for candidates, not a separate party vote."}
     ]},
-    {id:"e2u19-q17", lesson:"e2u19-l3", level:3, q:"In an invented country using FPTP, Party X wins 39% of the votes and 61% of the seats. A commentator says this “proves the election was rigged”. What is the best response?", options:[
+    {id:"e2u19-q17", lesson:"e2u19-l3", level:3, q:"In an imaginary country using FPTP, Party X wins 39% of the votes and 61% of the seats. A commentator says this “proves the election was rigged”. What is the best response?", options:[
       {t:"FPTP often gives the leading party many more seats than votes, so this result alone doesn’t show cheating.", ok:true, why:"Right. Winning many districts by small margins produces this pattern under fair rules."},
       {t:"The result is impossible under FPTP, so cheating is certain.", why:"It is quite possible, as the Norland example shows."},
       {t:"Under FPTP, seats always match votes exactly.", why:"FPTP is not proportional. Seats and votes often differ a lot."},
@@ -1961,7 +1961,7 @@ ICA.addUnit({
       {t:"Parties must publish their programs and their lists of donors before every election.", why:"This is about parties, not former officials."},
       {t:"District sizes must be nearly equal.", why:"That is about boundaries (Lesson 5)."}
     ]},
-    {id:"e2u19-q47", lesson:"e2u19-l8", level:3, q:"A government publishes every meeting between ministers and outside groups. Researchers find that 80% of meetings on energy policy were with energy companies. Which conclusion is best supported?", options:[
+    {id:"e2u19-q47", lesson:"e2u19-l8", level:3, q:"Suppose a government publishes every meeting between ministers and outside groups. Researchers find that 80% of meetings on energy policy were with energy companies. Which conclusion is best supported?", options:[
       {t:"Some groups get more meetings, but meetings alone don’t prove the companies got what they wanted.", ok:true, why:"Right. Meeting counts show access. To show influence, you also need to compare decisions with what each side asked for."},
       {t:"The ministers were bribed.", why:"Meetings are legal. There is no evidence here of bribery."},
       {t:"Energy companies wrote the law.", why:"The data show meetings, not who wrote the law."},
@@ -2099,7 +2099,7 @@ ICA.addUnit({
       {t:"Affective polarization fell.", why:"A bigger gap means more affective polarization."},
       {t:"Ideological polarization rose.", why:"Thermometers measure feelings, not issue positions."}
     ]},
-    {id:"e2u19-q70", lesson:"e2u19-l12", level:2, q:"In an invented country, voters’ issue opinions haven’t changed, but city dwellers now almost all support Party A and rural people Party B. What is this?", options:[
+    {id:"e2u19-q70", lesson:"e2u19-l12", level:2, q:"In an imaginary country, voters’ issue opinions haven’t changed, but city dwellers now almost all support Party A and rural people Party B. What is this?", options:[
       {t:"Partisan sorting", ok:true, why:"Correct. Party support has lined up with a social group without opinions moving."},
       {t:"Ideological polarization", why:"Opinions didn’t move apart."},
       {t:"Gerrymandering", why:"Gerrymandering is about district lines, not who supports which party."},

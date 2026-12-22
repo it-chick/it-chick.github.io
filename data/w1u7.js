@@ -39,7 +39,7 @@ ICA.addUnit({
       "Before you learn anything new, write one email. In lesson 5 you will write the same email again, and the Writing Lab will show the two versions side by side. Don’t study first. Write what feels right today.",
       {lab:"write", tool:"draft", task:"w1u7-l1-s0", words:[80,200], textLabel:"Your brief", t:"Starting task: a double booking",
        prompt:"Write the email to Mr. Adeyemi, the hall manager. Use the facts in the brief. Write a subject line too. Work quickly and don’t polish. The lab saves automatically.",
-       text:"**Starting task: a double booking.**\n\nYou run a free drawing class for children. In January you booked the main room of the Riverside Community Hall for **Saturday, March 14, from 10 a.m. to 1 p.m.** You paid a **$60 deposit** (receipt number **2207**).\n\nYesterday the hall manager, Mr. Adeyemi, sent you one line: “There seems to be a double booking on the 14th. We will sort it out.” You have heard nothing since.\n\nToday is Thursday, March 5. Eighteen families have signed up for the class. If the room or the date changes, you must tell the families by **Wednesday, March 11**.\n\n**Your job:** write an email to Mr. Adeyemi. Write a subject line first, on its own line (start it with “Subject:”).\n\nThere is no wrong answer. In lesson 5 you will write this email again and compare.",
+       text:"**Starting task: a double booking.**\n\nImagine that you run a free drawing class for children. In January you booked the main room of the Riverside Community Hall for **Saturday, March 14, from 10 a.m. to 1 p.m.** You paid a **$60 deposit** (receipt number **2207**).\n\nYesterday the hall manager, Mr. Adeyemi, sent you one line: “There seems to be a double booking on the 14th. We will sort it out.” You have heard nothing since.\n\nToday is Thursday, March 5. Eighteen families have signed up for the class. If the room or the date changes, you must tell the families by **Wednesday, March 11**.\n\n**Your job:** write an email to Mr. Adeyemi. Write a subject line first, on its own line (start it with “Subject:”).\n\nThere is no wrong answer. In lesson 5 you will write this email again and compare.",
        rubric:["My email has a subject line","Mr. Adeyemi can tell what I want from the first two sentences","I asked for one clear thing, with a date","I used the facts from the brief: date, time, deposit, receipt","I wrote it quickly, the way I would today"]},
       "The lab saves your email automatically on this device. When you finish, tap **← Back to Unit 7 · Lesson 1**. You will not see a model now. Lesson 5 has one."
     ]},
@@ -90,7 +90,7 @@ ICA.addUnit({
       "Now write a whole email in the lab from someone else’s notes.",
       {lab:"write", tool:"draft", task:"w1u7-l1-s2", words:[50,130], textLabel:"Your brief", t:"Your turn 2: the book swap moves",
        prompt:"Write Mariam’s email to the book swap group from her notes. Write a subject line that gives the news, and put the change in the first two lines. Ask for helpers once, with a date.",
-       text:"**Write an email from notes.**\n\nMariam runs a monthly book swap for her neighborhood. She writes to the group’s email list. Here are her notes, in the order she thought of them:\n\n- the park has a festival on Saturday, June 6\n- so the swap moves to **Sunday, June 7**\n- same time: 2 to 4 p.m.\n- same place: the library garden\n- need 2 people to carry tables at 1:30 p.m., reply by Thursday\n- bring up to 5 books\n- children’s books welcome\n\n**Your job:** write Mariam’s email. Start with a “Subject:” line. Put the change first. Keep every fact.",
+       text:"**Write an email from notes.**\n\nImagine that Mariam runs a monthly book swap for her neighborhood. She writes to the group’s email list. Here are her notes, in the order she thought of them:\n\n- the park has a festival on Saturday, June 6\n- so the swap moves to **Sunday, June 7**\n- same time: 2 to 4 p.m.\n- same place: the library garden\n- need 2 people to carry tables at 1:30 p.m., reply by Thursday\n- bring up to 5 books\n- children’s books welcome\n\n**Your job:** write Mariam’s email. Start with a “Subject:” line. Put the change first. Keep every fact.",
        rubric:["The subject line gives the news, not only the topic","The new date is in the first two sentences","The time and place are clear","The request for helpers says what, when and reply by when","The reason for the change comes after the news","Every fact from the notes is there"]},
       "A model email is at the start of the next part."
     ]},
@@ -107,7 +107,7 @@ ICA.addUnit({
     ]},
     {h:"Untangle a thread", body:[
       {h:"Your turn 3"},
-      "Ibrahim volunteers at a community garden. A long email thread has the subject **“Re: Re: Fwd: Saturday”**. It started as a message about Saturday’s volunteer shifts. Now it has three topics:",
+      "Suppose Ibrahim volunteers at a community garden. A long email thread has the subject **“Re: Re: Fwd: Saturday”**. It started as a message about Saturday’s volunteer shifts. Now it has three topics:",
       {list:["Who works which shift this Saturday (all volunteers need to know)","Whether the group can spend $80 on paint for the shed (the treasurer decides)","Who has the key to the tool storeroom (one person needs to answer)"]},
       "On paper or in notes:",
       {ol:["Decide which topic can stay in this thread and which need new emails.","Write a new subject line for each email.","For each email, write the first sentence."]},
@@ -230,7 +230,7 @@ ICA.addUnit({
       "A **[[softener]]** is a word or phrase that makes a request or a criticism gentler: *could you*, *would you mind*, *please*, *I think*, *maybe*. One softener is polite. Five in a row hide the request.",
       {ex:"I was just wondering if maybe it might be possible to perhaps move the meeting at some point?", label:"Before: too many softeners"},
       {ex:"Could we move the meeting to Thursday?", label:"After: one softener, a clear request"},
-      "Many learners of English are taught that longer means more polite. Sometimes it does. But too many softeners can make the reader unsure what you want, or make the request sound unimportant. For most requests, **one** polite form plus a clear verb and a date is enough: “Could you…by Friday?” The grammar unit on modal verbs has more on polite forms ({{obligation-politeness-english}}).",
+      "You may have learned that longer means more polite. Sometimes it does. But too many softeners can make the reader unsure what you want, or make the request sound unimportant. For most requests, **one** polite form plus a clear verb and a date is enough: “Could you…by Friday?” The grammar unit on modal verbs has more on polite forms ({{obligation-politeness-english}}).",
       {table:[["Too soft","Clear and polite","Too blunt"],["I was wondering if you might possibly look at it…","Could you look at it by Friday?","Look at it."],["Sorry to bother you, but just maybe…","Would you mind checking the total?","Check the total."]]}
     ]},
     {h:"Match the reader’s style", body:[
@@ -241,7 +241,7 @@ ICA.addUnit({
     ]},
     {h:"Make a request clear", body:[
       {h:"Your turn 2"},
-      "Ama needs the monthly sales figures from her coworker Jonas two days earlier. Her draft is so soft that the request almost disappears. Rewrite it in the lab.",
+      "Imagine Ama, who needs the monthly sales figures from her coworker Jonas two days earlier. Her draft is so soft that the request almost disappears. Rewrite it in the lab.",
       {lab:"write", tool:"check", task:"w1u7-l2-s2", words:[30,100], textLabel:"Your brief", t:"Your turn 2: a request that is polite and clear",
        prompt:"Rewrite Ama’s email so the request is clear and still polite. Use one softener, not five. Cut the apologies. Keep it short and warm.",
        text:"**A request that is polite and clear.**\n\nAma writes a monthly report. Her coworker Jonas sends her the sales figures on the 5th of each month, and her report is due on the 6th. One day is not enough, so she would like the figures by the 3rd. Here is her draft:\n\n“Hi Jonas,\nI’m so sorry to bother you, and I know you are really busy, but I was just wondering if maybe it might possibly be OK to get the monthly sales figures a little bit earlier at some point? I kind of need them for my report, I think. Only if it’s not too much trouble, of course! Sorry again.\nThanks,\nAma”\n\n**Your job:** rewrite it so Jonas knows at once what Ama wants.\n\nFirst, tap **Copy the text from the brief**, then run the **Check** tool and look at the hedges and filler it marks.\nThen put the request in the first sentence, with one polite form (“Could you…?” or “Would it be possible…?”) and the date.\nNext, keep one short reason (the report is due on the 6th).\nFinally, end with a next step that makes the answer easy.",
@@ -270,7 +270,7 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       {ex:"Hi Mr. Halvorsen,\n\nThanks for letting me know. I agree the recycling room has been a mess lately.\n\nI took my recycling down on Sunday at 9 a.m. and sorted it into the bins. By then there were already flattened boxes on the floor, so I don’t think they were ours.\n\nI’m happy to help tidy the room this week. Would Wednesday evening work?\n\nBest,\n(your name)", label:"A model reply"},
       {list:["**It starts by agreeing** with the part that is true: the room is a mess. That lowers the heat.","**The facts are calm and specific**: Sunday, 9 a.m., and sorted into the bins. “I don’t think they were ours” is honest without accusing anyone.","**There is no blame word.** The reply doesn’t say “You assumed” or “You should check before you write.”","**The offer to help** turns a complaint into a plan."]},
-      "What did you change after listening? Many people find they cut a defensive word, such as “obviously” or “actually,” or a sentence that explains too much."
+      "What did you change after listening? You may have cut a defensive word, such as “obviously” or “actually,” or a sentence that explained too much."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Short replies like “Noted.” or “Fine.”","Add a few warm words: “Thanks, that’s clear.”"],["“You failed to…” or “You didn’t…”","Describe the problem: “I don’t see…” or “It looks like…”"],["Five softeners before the request","One polite form, a clear verb and a date"],["“ASAP” and “URGENT” in capitals","A clear time, and the reason if it helps"],["Sending an angry draft at once","Wait, read it as the reader, then send"],["Copying an AI rewrite without reading it","Check the meaning and the facts, and keep your own voice"]]}
@@ -562,7 +562,7 @@ ICA.addUnit({
     ]},
     {h:"Fix an angry complaint", body:[
       {h:"Your turn 3"},
-      "Roya’s gym showers have been broken for weeks, and she is right to complain. But her angry email is unlikely to get a fast fix. The lab opens it. On paper or in notes first:",
+      "Imagine that Roya’s gym showers have been broken for weeks. She is right to complain. But her angry email is unlikely to get a fast fix. The lab opens it. On paper or in notes first:",
       {ol:["List the words that attack people instead of describing the problem.","List the facts that are there, and one useful fact that is missing.","Write what Roya actually wants."]},
       {lab:"write", tool:"check", task:"w1u7-l4-s3", start:"complaint-angry", words:[50,140], textLabel:"Your brief", t:"Your turn 3: fix an angry complaint",
        prompt:"Rewrite Roya’s complaint so the gym can act on it: the problem in the subject line and the first line, the facts in order, one specific fix with a date, and no attacks on people.",
@@ -708,7 +708,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       {lab:"write", tool:"draft", task:"w1u7-l1-s0-after", words:[80,200], textLabel:"Your brief", t:"Final task: a double booking",
        prompt:"Write the email to Mr. Adeyemi again. Write a subject line that gives the point, put your request in the first two sentences, keep the tone firm and polite, ask for one clear thing with a date, and include the key facts. When you finish, tap ⇄ Before and after to compare with your starting email.",
-       text:"**Final task: a double booking.**\n\nYou run a free drawing class for children. In January you booked the main room of the Riverside Community Hall for **Saturday, March 14, from 10 a.m. to 1 p.m.** You paid a **$60 deposit** (receipt number **2207**).\n\nYesterday the hall manager, Mr. Adeyemi, sent you one line: “There seems to be a double booking on the 14th. We will sort it out.” You have heard nothing since.\n\nToday is Thursday, March 5. Eighteen families have signed up for the class. If the room or the date changes, you must tell the families by **Wednesday, March 11**.\n\n**Your job:** write an email to Mr. Adeyemi. Write a subject line first, on its own line (start it with “Subject:”).\n\n**This time, check:**\nThe subject line gives the topic and what you need.\nThe request is in the first two sentences.\nThe facts are there: date, time, deposit, receipt.\nYou say what you need by when, and why.\nYou say what you will accept if the room can’t be yours.\nThe tone is firm and polite: no blame words, no capitals, no threats.",
+       text:"**Final task: a double booking.**\n\nImagine that you run a free drawing class for children. In January you booked the main room of the Riverside Community Hall for **Saturday, March 14, from 10 a.m. to 1 p.m.** You paid a **$60 deposit** (receipt number **2207**).\n\nYesterday the hall manager, Mr. Adeyemi, sent you one line: “There seems to be a double booking on the 14th. We will sort it out.” You have heard nothing since.\n\nToday is Thursday, March 5. Eighteen families have signed up for the class. If the room or the date changes, you must tell the families by **Wednesday, March 11**.\n\n**Your job:** write an email to Mr. Adeyemi. Write a subject line first, on its own line (start it with “Subject:”).\n\n**This time, check:**\nThe subject line gives the topic and what you need.\nThe request is in the first two sentences.\nThe facts are there: date, time, deposit, receipt.\nYou say what you need by when, and why.\nYou say what you will accept if the room can’t be yours.\nThe tone is firm and polite: no blame words, no capitals, no threats.",
        rubric:["The subject line gives the topic and what I need","My request is in the first two sentences","The date, time, deposit and receipt number are all there","I asked for an answer by a date, and said why","I said what I would accept if the room isn’t free","The tone is firm and polite"]},
       "A model email is at the start of the next part."
     ]},
@@ -722,11 +722,11 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Open your final email in the lab and tap **⇄ Before and after** at the top of the task. **Both texts** shows your starting email and the new one, with the word counts and the text checks for both. **Changes marked** shows every word you added or cut. Some numbers may go up, such as repeated words: that can be fine when the repeats are key words like “room” or “March 14.” Then answer on paper or in notes:",
       {ol:["How did your subject line change?","Where is the request in each version: which sentence?","Did your tone change? Find one word or sentence that changed.","What facts did you add or drop?","If you were Mr. Adeyemi, which email would you answer first? Why?"]},
-      "What many people notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What many people notice in Your turn 3.**",
-      {list:["Starting subject lines are often a topic only (“Double booking” or “March 14”). Final ones usually add the action and the date.","In the starting email, the request often comes in the last paragraph, after the story. In the final one, it moves to the top.","Some starting emails were angry (“This is unacceptable”) or very soft (“Sorry to bother you, but I was wondering…”). The final ones are often firm and calm at the same time.","Many final emails plan for a no: another room, another date, or the deposit back. That makes the reply easier to write."]},
+      "**What you might notice in Your turn 3.**",
+      {list:["Your starting subject line may be a topic only (“Double booking” or “March 14”). Your final one may add the action and the date.","In your starting email, the request may come in the last paragraph, after the story. In the final one, it may move to the top.","Your starting email may sound angry (“This is unacceptable”) or very soft (“Sorry to bother you, but I was wondering…”). The final one can be firm and calm at the same time.","Your final email may plan for a no: another room, another date, or the deposit back. That makes the reply easier to write."]},
       "Whatever you found, you now have a way to write the messages most people write every day. Unit 8 goes on to plain language and instructions."
     ]},
     {h:"Common mistakes", body:[

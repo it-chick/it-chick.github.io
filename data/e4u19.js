@@ -35,7 +35,7 @@ ICA.addUnit({
       "Open your notes app. Write the five names: Lucía, Kenji’s grandmother, Amara, Sione and Fatima. Next to each, write **yes** or **no**: would you call this person a migrant? Add one short reason for each. There is no single right answer yet. Keep your list: you will check it against two official definitions in this lesson."
     ]},
     {h:"A field built from many subjects", body:[
-      "**Answer to Your turn 1.** People who do this task rarely agree, and that is the point. Many say yes for Sione and Kenji’s grandmother, and hesitate over Lucía (no border) or Amara (she plans to return). Your reasons probably used three things: crossing a border, how long someone stays, and why they moved. Official definitions use the same three things, but they draw the lines in different places.",
+      "**Answer to Your turn 1.** There is no single right answer, and that is the point. You may have said yes for Sione and Kenji’s grandmother, and hesitated over Lucía (no border) or Amara (she plans to return). Your reasons probably used three things: crossing a border, how long someone stays, and why they moved. Official definitions use the same three things, but they draw the lines in different places.",
       "[[migration-studies|Migration studies]] is the study of [[migration|human movement from place to place]]. It also studies what that movement means for the people who move, the people they leave and the people they join. No single subject owns it. Researchers from many subjects bring their own questions and methods. A field like this is called **interdisciplinary**.",
       {table:[["Subject","A typical question"],["Sociology","How do migrants and their children find a place in a new society?"],["Geography","Where do people move, along which routes, and why there?"],["Economics","How does moving change people’s earnings? What do sending and receiving places gain or lose?"],["Law","Who has the right to enter, stay or be protected? What do treaties require of states?"],["Politics","How do governments decide migration policy, and how do they work together or clash over it?"],["Anthropology","How do people keep family life, faith and culture going across borders?"],["History","How did past migrations shape today’s populations and cities?"],["Demography","How does migration change a population’s size and age structure?"]]}
     ]},
@@ -76,7 +76,7 @@ ICA.addUnit({
     ]},
     {h:"Why two numbers can both be right", body:[
       "Definitions are not a small technical detail. They decide the size of the numbers you read.",
-      {ex:"A speech says: “Migrants are less than 4% of the world’s people.”\nA report says: “About one person in eight is a migrant.”\n\nThe speech uses UN DESA’s international migrants: 304 million in 2024, 3.7% of the world.\nThe report uses a wider group that also counts people who moved inside their own country. A UN Development Programme report in 2009 estimated about 740 million internal migrants. Add those to the 2024 international figure and you get about a billion people, roughly one person in eight.\nThe two figures come from different years (2009 and 2024), so the total is only a rough guide. A careful report says so.", label:"Example: one word, two numbers"},
+      {ex:"Suppose a speech says: “Migrants are less than 4% of the world’s people.”\nA report says: “About one person in eight is a migrant.”\n\nThe speech uses UN DESA’s international migrants: 304 million in 2024, 3.7% of the world.\nThe report uses a wider group that also counts people who moved inside their own country. A UN Development Programme report in 2009 estimated about 740 million internal migrants. Add those to the 2024 international figure and you get about a billion people, roughly one person in eight.\nThe two figures come from different years (2009 and 2024), so the total is only a rough guide. A careful report says so.", label:"Example: one word, two numbers"},
       "Neither source is lying. They count different groups. So when two figures disagree, look for the definition before you decide that one of them is wrong.",
       {warn:"Don’t assume two sources mean the same thing by “migrant”. A figure of 304 million international migrants (UN DESA) and a claim about “migrants” in a speech may be counting quite different people. Always check which definition is in use."},
       {h:"Your turn 3"},
@@ -191,7 +191,7 @@ ICA.addUnit({
       "Three words describe the places involved. The [[country-of-origin|country of origin]] is the country a migrant comes from: their country of nationality or former usual residence. The [[country-of-destination|country of destination]] is where they are going or now live. A **country of transit** is one they pass through on the way.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e4u19-l1-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-panel" x="6" y="6" width="328" height="104" rx="12" stroke-width="1.5"/><text x="170" y="28" text-anchor="middle">Country A: country of origin</text><rect class="d-sage" x="20" y="42" width="96" height="40" rx="8" stroke-width="2"/><text x="68" y="67" text-anchor="middle">Village</text><rect class="d-sage" x="224" y="42" width="96" height="40" rx="8" stroke-width="2"/><text x="272" y="67" text-anchor="middle">City</text><path class="d-ink" d="M120 62 L218 62" stroke-width="2" marker-end="url(#e4u19-l1-ar)"/><text class="s" x="170" y="100" text-anchor="middle">internal migration: no border crossed</text><path class="d-ink" d="M170 112 L170 140" stroke-width="2" marker-end="url(#e4u19-l1-ar)"/><text class="s" x="180" y="131">emigration from A</text><rect class="d-gold" x="40" y="144" width="260" height="52" rx="8" stroke-width="2"/><text x="170" y="166" text-anchor="middle">Country B: transit</text><text class="s" x="170" y="184" text-anchor="middle">passed through; some stay for years</text><path class="d-ink" d="M170 198 L170 226" stroke-width="2" marker-end="url(#e4u19-l1-ar)"/><text class="s" x="180" y="217">immigration to C</text><rect class="d-lup" x="40" y="230" width="260" height="52" rx="8" stroke-width="2"/><text x="170" y="252" text-anchor="middle">Country C: destination</text><text class="s" x="170" y="270" text-anchor="middle">where the person now lives</text><text class="s" x="170" y="304" text-anchor="middle">Crossing a border to live elsewhere</text><text class="s" x="170" y="322" text-anchor="middle">makes it international migration.</text></svg>', alt:"Top panel: Country A, the country of origin, with an arrow from a village to a city labeled internal migration, no border crossed. An arrow leads down, labeled emigration from A, to Country B, transit, passed through, where some stay for years. Another arrow, labeled immigration to C, leads to Country C, the destination, where the person now lives.", cap:"One journey seen from several places. The same move is emigration from the country of origin and immigration to the country of destination."},
       {h:"Your turn 2"},
-      "Ana grew up in Bolivia. She worked for two years in Chile to save money. Then she moved to Spain, where she lives now. In your notes, write one line for each of the three countries. Say whether it is her country of origin, transit or destination, and whether that country would see her as an emigrant or an immigrant. The answers are at the start of the next part."
+      "Imagine Ana, who grew up in Bolivia. She worked for two years in Chile to save money. Then she moved to Spain, where she lives now. In your notes, write one line for each of the three countries. Say whether it is her country of origin, transit or destination, and whether that country would see her as an emigrant or an immigrant. The answers are at the start of the next part."
     ]},
     {h:"Transit is rarely simple", body:[
       "**Answers to Your turn 2.** **Bolivia** is her country of origin; Bolivia sees her as an emigrant. **Chile** was a country of transit. But she lived there for two years, so Chile’s statistics would have counted her as an immigrant (a long-term one) while she was there. **Spain** is her country of destination; Spain sees her as an immigrant.",
@@ -201,7 +201,7 @@ ICA.addUnit({
         "**Mexico.** Millions of people born in Mexico live in the United States, so Mexico is a large country of origin. People from Central America and elsewhere cross Mexico on their way north. Some of them stay and work in Mexico, and retirees and workers from other countries settle there too.",
         "**Morocco.** Many Moroccans live in Spain, France and other European countries. People from West and Central Africa cross Morocco on their way toward Europe. Many of them stay in Moroccan cities instead, and Morocco has run programs to give some of them legal status."
       ]},
-      {ex:"Oluwaseun leaves Nigeria and spends a year working in Ghana to save for the next stage. Then he moves on to the United Kingdom.\nSeen from Nigeria, he is an emigrant. In the United Kingdom he is an immigrant.\nGhana was a country of transit for him. For co-workers of his who decided to stay, Ghana became a country of destination.", label:"Example: one person, three viewpoints"},
+      {ex:"Imagine Oluwaseun, who leaves Nigeria and spends a year working in Ghana to save for the next stage. Then he moves on to the United Kingdom.\nSeen from Nigeria, he is an emigrant. In the United Kingdom he is an immigrant.\nGhana was a country of transit for him. For co-workers of his who decided to stay, Ghana became a country of destination.", label:"Example: one person, three viewpoints"},
       {key:"Most countries are countries of origin, transit and destination at the same time, for different people."},
       {h:"Your turn 3"},
       "Choose Mexico or Morocco. Write 3–5 sentences in your notes explaining why it is a country of origin, transit and destination at the same time. Use this checklist:", {ol:["One way it is a country of origin.","One way it is a country of transit.","One way it is a destination.","One sentence on why the label “transit country” on its own can mislead."]}, "A model answer is at the start of the next part."
@@ -215,7 +215,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u19-l6-x1", after:0, type:"number", q:"Invented figures. A census in a country of 50 million people finds 9 million living outside the province where they were born. What percentage of the population is that?", answer:18, tol:0.05, unit:"%", why:"Divide the part by the whole and multiply by 100: 9 ÷ 50 × 100 = **18%**.", wrongs:[
+    {id:"e4u19-l6-x1", after:0, type:"number", q:"Practice figures. A census in a country of 50 million people finds 9 million living outside the province where they were born. What percentage of the population is that?", answer:18, tol:0.05, unit:"%", why:"Divide the part by the whole and multiply by 100: 9 ÷ 50 × 100 = **18%**.", wrongs:[
       {v:0.18, tol:0.001, why:"That is the fraction (9 ÷ 50). Multiply by 100 to turn it into a percentage."},
       {v:555.6, tol:1, why:"You divided the whole by the part (50 ÷ 9 × 100). Put the part on top: 9 ÷ 50."},
       {v:82, tol:0.05, why:"That is the share who were **not** living outside their birth province (100 − 18)."}
@@ -298,7 +298,7 @@ ICA.addUnit({
       {key:"Kinds of migration are tools for seeing patterns, not labels that describe a whole person."},
       {h:"Your turn 1"},
       "Read this short story. In your notes, list **every** reason Rahim had for moving. Then write which one his visa shows.",
-      {ex:"Rahim’s family fishing business lost money for three years, as the catch got smaller. His younger sister needed money for school. A cousin who works in a port abroad told him that a shipping company was hiring. Rahim also wanted to see more of the world. He applied for a two-year work visa and left.", label:"Your turn 1: Rahim’s reasons"},
+      {ex:"Imagine Rahim. His family’s fishing business lost money for three years, as the catch got smaller. His younger sister needed money for school. A cousin who works in a port abroad told him that a shipping company was hiring. Rahim also wanted to see more of the world. He applied for a two-year work visa and left.", label:"Your turn 1: Rahim’s reasons"},
       "The answer is at the start of the next part."
     ]},
     {h:"Labor migration", body:[
@@ -332,7 +332,7 @@ ICA.addUnit({
       "**Answers to Your turn 2.** A sensible order, from choice to force, is Kenji, Lucía, Oluwaseun, then Fatima’s family. **Kenji** had a real choice between good options. **Lucía** chose to move, but had few other options. **Oluwaseun** is pushed by threats, and he also hopes for pay. **Fatima’s family** had to flee to stay safe. Your places may differ a little. What matters is your reasons.",
       "[[mixed-migration|Mixed migration]] describes people with different reasons and different legal situations who travel together along the same routes. They often use the same smugglers. They may include refugees, people seeking work, children traveling alone and victims of trafficking.",
       "Well-studied examples are routes across the Mediterranean Sea, the Bay of Bengal and Andaman Sea, and the Gulf of Aden. Another is the Darién region between Colombia and Panama. Because of mixed movements, officials cannot tell who needs protection just by looking. Each person’s situation has to be checked on its own.",
-      {ex:"One small boat carries 40 people. Some are fleeing persecution for their politics. Some lost their jobs and want work abroad. Two are teenagers traveling alone. One woman was tricked by a trafficker who promised her a job.\nThey share a route and a boat. They do not share a legal situation. Each one needs a different response.", label:"Example: one boat, many situations"}
+      {ex:"Imagine a small boat with 40 people on board. Some are fleeing persecution for their politics. Some lost their jobs and want work abroad. Two are teenagers traveling alone. One woman was tricked by a trafficker who promised her a job.\nThey share a route and a boat. They do not share a legal situation. Each one needs a different response.", label:"Example: one boat, many situations"}
     ]},
     {h:"Two views of “economic migrants”", body:[
       "The phrase “economic migrant” is common in politics and the news. People use it in two quite different ways, and it helps to know both.",
@@ -444,7 +444,7 @@ ICA.addUnit({
       {key:"The same move can be called “lifestyle”, “labor” or “migration” depending on who makes it. Ask who gets which word, and why."}
     ]},
     {h:"A small case: one shared house", body:[
-      "The Japanese course in this academy follows the people of **Kamome House**, an invented shared house in Shioura, an invented harbor town on the Sea of Japan. Here is what we know about some of them from the start of the story. Use it as a small case.",
+      "The Japanese course in this academy follows the people of **Kamome House**, a shared house in Shioura, a harbor town on the Sea of Japan. Here is what we know about some of them from the start of the story. Use it as a small case.",
       {table:[["Person","Where from","What we know"],["Ngô Hải Yến","Viet Nam","Worked four years at a software company in Japan. Now a master’s student in information engineering."],["Cheska Ibabao","Philippines","A master’s student. Her program is taught in English."],["Toby Whitlock","Australia","A master’s student in Japanese linguistics. Before that, he taught English in the Japanese countryside for two years."],["Rodrigo Mondragón","Mexico","Studies Japanese at a language school."],["Dr Amoako","Ghana","Has lived in Japan for twenty years. Teaches information science at the university. He doesn’t live in the house."]]}
     ]},
     {h:"Which kind of move brought each person?", body:[
@@ -566,7 +566,7 @@ ICA.addUnit({
     ]},
     {h:"Short stays slip through the count", body:[
       "Remember the UN time limits from Lesson 1: a long-term migrant stays at least a year; a short-term migrant stays three months to a year. Many countries publish only long-term figures. So circular migrants, who come and go, can be invisible in the main statistics, even after many years of work abroad.",
-      {ex:"Sione works on farms abroad for 6 months every year. He has done this for 7 years.\nTime abroad in total: 6 × 7 = 42 months, or 3.5 years.\nBut each stay is under a year, so he is never counted as a long-term migrant.", label:"Example: years abroad, never counted"},
+      {ex:"Suppose Sione works on farms abroad for 6 months every year. He has done this for 7 years.\nTime abroad in total: 6 × 7 = 42 months, or 3.5 years.\nBut each stay is under a year, so he is never counted as a long-term migrant.", label:"Example: years abroad, never counted"},
       "The UN’s revised recommendations of 2025 ask countries to count “temporary mobility” better, partly for this reason. Lesson 10 looks at more gaps in migration data.",
       {h:"Your turn 2"},
       "Tomás works on farms abroad for 5 months every year, and has done so for 6 years. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=5*6` and tap **Enter**. In A2 type `=A1/12`. Always start with `=`. Write both results in your notes. Then answer: is Tomás counted as a long-term migrant? Tap **Back to the lesson** to return. The answer is on the next card.",
@@ -593,7 +593,7 @@ ICA.addUnit({
       "Regularization is debated. Supporters say it lets people work openly, pay taxes and report abuse without fear. Critics say it may reward breaking the rules and encourage more irregular arrivals. Researchers have studied both effects, and the results depend on how each program was designed.",
       {warn:"Asylum seekers are a special case. A person who crosses a border without papers to ask for protection is using a right recognized in international law. Article 31 of the 1951 Refugee Convention says some refugees who enter or stay without permission should not be punished. They must come directly from a place where their life or freedom was threatened, report to the authorities without delay and show good cause. Lesson 7 explains who counts as a refugee."},
       {h:"Your turn 3"},
-      "Write 3–5 sentences in your notes about this invented person: Sari arrives with a one-year work permit tied to one employer. After ten months the company closes. She stays and takes cash jobs. Three years later, the country runs a regularization program, and she applies. Use this checklist:", {ol:["Her status on arrival.","When and how it changed.","What kind of route into irregular status this was.","What regularization could change."]}, "A model answer is at the start of the next part."
+      "Imagine Sari, who arrives with a one-year work permit tied to one employer. After ten months the company closes. She stays and takes cash jobs. Three years later, the country runs a regularization program, and she applies. Write 3–5 sentences in your notes about her status. Use this checklist:", {ol:["Her status on arrival.","When and how it changed.","What kind of route into irregular status this was.","What regularization could change."]}, "A model answer is at the start of the next part."
     ]},
     {h:"Common misconceptions", body:[
       "**Answer to Your turn 3 (a model).** Sari arrived with regular status, because she had a valid work permit. When the company closed, her permit, which was tied to that employer, no longer gave her the right to stay, so she slipped into irregular status. She lost her status without crossing any border, which is a common route. If the regularization program accepts her, she will have regular status again and can work openly.",
@@ -701,7 +701,7 @@ ICA.addUnit({
     {h:"“Expat” and “migrant”", body:[
       "**Answer to Your turn 2 (a model).** People who prefer “irregular” or “undocumented” argue that an action can break a law, but a person cannot be illegal. They add that “illegal” is often wrongly used for asylum seekers. People who keep “illegal” argue that the word is plain and accurate, and that softer words can hide that a rule was broken. “Undocumented” has a limit: some people with irregular status do hold documents, such as an expired visa. A description such as “people who entered without permission” states the facts in a way both sides could accept.",
       "Researchers have noticed that **“expat”** (short for [[expatriate|expatriate]]) tends to be used for professionals from richer countries, often white or Western. People doing the same thing from poorer countries are more often called “migrants” or “immigrants”. The move is the same; the word signals status.",
-      {ex:"A newspaper calls American engineers in Lisbon “expats” and Brazilian waiters in Lisbon “immigrants”.\nBoth groups moved from one country to another to work.\nBoth are international migrants in the UN statistics.\nThe different words follow income, job and origin, not the kind of move.", label:"Example: one city, two words"},
+      {ex:"Imagine a newspaper that calls American engineers in Lisbon “expats” and Brazilian waiters in Lisbon “immigrants”.\nBoth groups moved from one country to another to work.\nBoth are international migrants in the UN statistics.\nThe different words follow income, job and origin, not the kind of move.", label:"Example: one city, two words"},
       "Some people choose “expat” for themselves, and that is their right. The question researchers ask is whether a writer uses the same word for the same act, whoever does it."
     ]},
     {h:"Floods, waves and numbers", body:[
@@ -710,7 +710,7 @@ ICA.addUnit({
       {table:[["Instead of","Many researchers and style guides use","Why"],["“Illegal immigrant”, “illegals”","A person with irregular status, or the situation itself","Acts can break laws; the person is more than the act."],["“Flood” or “wave” of migrants","An increase in arrivals, with the number and the source","Facts instead of disaster images."],["“Expat” for some, “migrant” for others","The same word for everyone, or the specific status (student, worker)","The same move gets the same word."]]},
       "This course follows the style-guide view in its own writing and in the exercises below. That is a choice, not the end of the debate: as the two views above showed, some writers keep “illegal” on purpose, for reasons of their own.",
       {h:"Your turn 3"},
-      "Rewrite these three headlines in your notes. Keep the facts, but use specific, person-first words. Add a source where a number appears. The answers are at the start of the next part.",
+      "Rewrite these three practice headlines in your notes. Keep the facts, but use specific, person-first words. Add a source where a number appears. The answers are at the start of the next part.",
       {ol:[
         "“Flood of illegals swamps border town”",
         "“Wave of migrants: 900 land in one week” (the number comes from the coast guard)",
@@ -720,7 +720,7 @@ ICA.addUnit({
     {h:"Spot the claim and the evidence", body:[
       "**Answers to Your turn 3 (models).** (1) “More people arrive in border town without permission.” (2) “900 people arrive by boat in one week, coast guard says.” (3) “Newcomers from many countries settle in the city and the old port.” Your versions may differ. Check that each one has no water or war image, no label for people, and a source for any number.",
       "Careful reading goes beyond single words. When you read a story about migration, separate the **claims** (what the writer says is true) from the **evidence** (what supports it).",
-      {ex:"“Officials said 2,300 people arrived by boat last month, according to the interior ministry’s monthly figures. All of them sneaked across the border.”\n\nClaim 1: 2,300 people arrived. Evidence: the ministry’s monthly figures.\nClaim 2: all of them “sneaked” across. Evidence: none given, and the verb is loaded.", label:"Example: claims and evidence"},
+      {ex:"Imagine this news item: “Officials said 2,300 people arrived by boat last month, according to the interior ministry’s monthly figures. All of them sneaked across the border.”\n\nClaim 1: 2,300 people arrived. Evidence: the ministry’s monthly figures.\nClaim 2: all of them “sneaked” across. Evidence: none given, and the verb is loaded.", label:"Example: claims and evidence"},
       {key:"Ask two questions of every sentence about migrants: what does this word suggest, and what evidence supports this claim?"}
     ]},
     {h:"Common misconceptions", body:[
@@ -752,7 +752,7 @@ ICA.addUnit({
       {t:"“swarms of migrants at the port”", b:1, why:"An insect image that removes people’s individuality."},
       {t:"“about 300 people are waiting for asylum decisions, a court official said”", b:0, why:"A number, a situation and a source."}
     ]},
-    {id:"e4u19-l2-x5", after:4, type:"spot", q:"Tap each phrase in this news paragraph that the lesson’s advice on careful language would **change**.", ask:"should be changed", parts:[
+    {id:"e4u19-l2-x5", after:4, type:"spot", q:"Tap each phrase in this practice news paragraph that the lesson’s advice on careful language would **change**.", ask:"should be changed", parts:[
       "Officials said ",
       {t:"2,300 people", flag:false, why:"Fine: a specific number, linked to officials."},
       " arrived by boat last month, ",
@@ -791,7 +791,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 7 · Refugees and asylum seekers ===================== */
   {id:"e4u19-l3", title:"Refugees and asylum seekers", minutes:85,
-   hook:{q:"Elias fled his country after being jailed for his writing. He meets every part of the legal refugee definition, but no country has decided his case yet. Is he a refugee?", options:["No: only a government decision makes someone a refugee","Yes: he is a refugee as soon as he meets the definition","Only if he arrived with a valid visa","Only after he has lived abroad for a year"], answer:1, reveal:"**Yes.** UNHCR’s *Handbook* explains that a person is a refugee as soon as they meet the definition. A decision by a state or by UNHCR **declares** that fact; it does not create it. Until his case is decided, Elias is also an asylum seeker. This lesson takes the refugee definition apart, piece by piece, and shows how claims are decided."},
+   hook:{q:"Imagine Elias, who fled his country after being jailed for his writing. He meets every part of the legal refugee definition, but no country has decided his case yet. Is he a refugee?", options:["No: only a government decision makes someone a refugee","Yes: he is a refugee as soon as he meets the definition","Only if he arrived with a valid visa","Only after he has lived abroad for a year"], answer:1, reveal:"**Yes.** UNHCR’s *Handbook* explains that a person is a refugee as soon as they meet the definition. A decision by a state or by UNHCR **declares** that fact; it does not create it. Until his case is decided, Elias is also an asylum seeker. This lesson takes the refugee definition apart, piece by piece, and shows how claims are decided."},
    goals:[
      "State the 1951 Refugee Convention definition of a refugee and break it into its five parts",
      "Explain the 1967 Protocol, the declaratory nature of refugee status and the wider regional definitions",
@@ -835,9 +835,9 @@ ICA.addUnit({
       "States decide claims through **[[refugee-status-determination|refugee status determination]]** (RSD, Unit 21). Officials or courts look at the person’s account and the evidence about their country. In some large emergencies, people who flee a particular conflict are recognized as a group, without individual interviews. This is called *prima facie* recognition.",
       "Not every asylum seeker is recognized as a refugee. A refusal can mean the person’s situation doesn’t fit the five-part definition. For example, the danger they fled may not be linked to one of the five reasons. Some refused applicants receive another form of protection instead ([[complementary-protection]], Unit 21). A refusal is a legal finding about the definition. It isn’t proof that someone lied.",
       "Researchers and governments often report a **recognition rate**: the share of decisions in a year that grant refugee status. A **total protection rate** also counts other forms of protection.",
-      {ex:"An invented country made 2,000 asylum decisions last year.\n700 granted refugee status. 300 granted another form of protection. 1,000 were refusals.\n\nRecognition rate: 700 ÷ 2,000 × 100 = 35%.\nTotal protection rate: (700 + 300) ÷ 2,000 × 100 = 50%.", label:"Example: two rates from one table"},
+      {ex:"An imaginary country made 2,000 asylum decisions last year.\n700 granted refugee status. 300 granted another form of protection. 1,000 were refusals.\n\nRecognition rate: 700 ÷ 2,000 × 100 = 35%.\nTotal protection rate: (700 + 300) ÷ 2,000 × 100 = 50%.", label:"Example: two rates from one table"},
       {h:"Your turn 2"},
-      "Another invented country made 1,000 decisions: 420 refugee status, 130 another form of protection, 450 refusals. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=420/1000*100` and tap **Enter**. In A2 type `=(420+130)/1000*100`. Always start with `=`. Write both rates in your notes, and say in one sentence what the difference between them shows. Tap **Back to the lesson** to return. The answers are on the next card.",
+      "Another imaginary country made 1,000 decisions: 420 refugee status, 130 another form of protection, 450 refusals. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=420/1000*100` and tap **Enter**. In A2 type `=(420+130)/1000*100`. Always start with `=`. Write both rates in your notes, and say in one sentence what the difference between them shows. Tap **Back to the lesson** to return. The answers are on the next card.",
       {lab:"practice", t:"Your turn 2: recognition and protection rates (practice sheet)"}
     ]},
     {h:"What a refusal does and doesn’t show", body:[
@@ -880,7 +880,7 @@ ICA.addUnit({
       {t:"Refugees must declare their nationality at the border.", why:"“Declaratory” is about how status works in law, not about forms at the border."},
       {t:"Any person who declares themselves a refugee is one.", why:"A person must meet all five parts of the definition. Saying so doesn’t make it true; meeting the definition does."}
     ]},
-    {id:"e4u19-l3-x10", after:3, type:"number", q:"An invented country made 800 asylum decisions in a year: 240 granted refugee status, 160 granted another form of protection and 400 were refusals. What is the **recognition rate**, the share granted refugee status?", answer:30, tol:0.05, unit:"%", why:"Recognition rate = refugee decisions ÷ all decisions × 100 = 240 ÷ 800 × 100 = **30%**.", wrongs:[
+    {id:"e4u19-l3-x10", after:3, type:"number", q:"An imaginary country made 800 asylum decisions in a year: 240 granted refugee status, 160 granted another form of protection and 400 were refusals. What is the **recognition rate**, the share granted refugee status?", answer:30, tol:0.05, unit:"%", why:"Recognition rate = refugee decisions ÷ all decisions × 100 = 240 ÷ 800 × 100 = **30%**.", wrongs:[
       {v:50, tol:0.05, why:"That is the total protection rate: (240 + 160) ÷ 800 × 100. The recognition rate counts refugee status only."},
       {v:60, tol:0.05, why:"You divided by the refusals (240 ÷ 400). Divide by all 800 decisions."},
       {v:0.3, tol:0.01, why:"That is the fraction. Multiply by 100 to get a percentage."}
@@ -929,7 +929,7 @@ ICA.addUnit({
       "The Guiding Principles are not a treaty, but they draw on human rights and humanitarian law that is binding. Africa has gone further. The African Union’s **Kampala Convention** (adopted 2009, in force 2012) is the first binding treaty on internal displacement to cover a whole continent.",
       "The Internal Displacement Monitoring Centre (IDMC) counts IDPs worldwide. It reports displacement by conflict and violence separately from displacement by disasters such as floods, storms and earthquakes. Disasters force millions of people from their homes every year, most of them for a short time.",
       {h:"Your turn 1"},
-      "Kwame fled fighting and now lives in another region of his own country. His cousin Yusuf fled the same fighting across the border. In your notes, write two short lines: which legal word fits each man now, and who has the main duty to protect each one. The answers are at the start of the next part."
+      "Imagine Kwame, who fled fighting and now lives in another region of his own country. His cousin Yusuf fled the same fighting across the border. In your notes, write two short lines: which legal word fits each man now, and who has the main duty to protect each one. The answers are at the start of the next part."
     ]},
     {h:"Stateless people", body:[
       "**Answers to Your turn 1.** **Kwame** is an internally displaced person. His own government has the main duty to protect him. **Yusuf** is an asylum seeker if he has asked for protection, and a refugee if he meets the 1951 definition. The country he reached, helped by UNHCR, must protect him. At the least, it must not send him back to danger.",
@@ -944,7 +944,7 @@ ICA.addUnit({
       "Without nationality, people can be shut out of school, health care, legal work, bank accounts, marriage registration and travel. This can last for generations. Most Rohingya were left without nationality under Myanmar’s 1982 citizenship law. They are one of the largest stateless groups in the world. Many are also refugees in Bangladesh and elsewhere.",
       "UNHCR’s #IBelong campaign (2014–2024) aimed to end statelessness. It did not reach that goal. But over that decade about half a million stateless people gained a nationality, and several countries changed their laws. UNHCR reported 4.5 million stateless people at the end of 2025. It stresses that the true number is likely to be much higher, because many countries have no data.",
       {h:"Your turn 2"},
-      "Two invented countries. **Norland** gives nationality only to children born on its land. **Sudo** gives nationality only to children of its own citizens. In your notes, answer: (a) A child is born in Norland to parents from Sudo. How many nationalities can she have? (b) A child is born in Sudo to parents from Norland. How many? Give a reason for each. The answers are at the start of the next part."
+      "Two imaginary countries. **Norland** gives nationality only to children born on its land. **Sudo** gives nationality only to children of its own citizens. In your notes, answer: (a) A child is born in Norland to parents from Sudo. How many nationalities can she have? (b) A child is born in Sudo to parents from Norland. How many? Give a reason for each. The answers are at the start of the next part."
     ]},
     {h:"How the groups overlap", body:[
       "**Answers to Your turn 2.** (a) **Two**: Norland’s law gives her nationality because she was born there, and Sudo’s law gives her nationality through her parents. (b) **None**: Sudo’s law needs a parent from Sudo, and Norland’s law needs birth in Norland. This child is stateless because of a gap between two laws, though she has never moved.",
@@ -1059,7 +1059,7 @@ ICA.addUnit({
       "**Answers to Your turn 1.** (1) Stock: a count on one day. (2) Flow: people leaving during a year. (3) Stock: a share of residents on one date. (4) Flow: permits issued during a year (though they count documents, not people, as Lesson 10 shows).",
       "[[net-migration|Net migration]] is the difference between the two flows: **immigrants minus emigrants** over a period. It is positive when more people arrive than leave, and negative when more leave than arrive.",
       "**[[gross-migration|Gross migration]]** is the total movement: immigrants **plus** emigrants. It shows how much moving happened in all.",
-      {ex:"An imaginary country has 4.6 million people. In one year 85,000 people move in to live there and 62,000 of its residents move abroad.\nNet migration = 85,000 − 62,000 = **+23,000**.\nGross migration = 85,000 + 62,000 = **147,000**.", label:"Example (invented figures)"},
+      {ex:"An imaginary country has 4.6 million people. In one year 85,000 people move in to live there and 62,000 of its residents move abroad.\nNet migration = 85,000 − 62,000 = **+23,000**.\nGross migration = 85,000 + 62,000 = **147,000**.", label:"Example (practice figures)"},
       {h:"Your turn 2"},
       "Another imaginary country has 1.8 million people. In one year 54,000 people move in and 63,000 move out. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `54000` and tap **Enter**. In A2 type `63000`. In A3 type `=A1-A2` for net migration. In A4 type `=A1+A2` for gross migration. Write both results in your notes, with a sign (+ or −) for the net figure. Tap **Back to the lesson** to return. The answers are on the next card.",
       {lab:"practice", t:"Your turn 2: net and gross migration (practice sheet)"}
@@ -1106,7 +1106,7 @@ ICA.addUnit({
       {v:0.005, tol:0.0005, why:"That’s the raw fraction (23,000 ÷ 4,600,000). Multiply by 1,000 to get a rate per 1,000 people."},
       {v:50, tol:0.5, why:"Check the population: 4.6 million is 4,600,000, not 460,000."}
     ]},
-    {id:"e4u19-l4-x9", after:3, type:"number", q:"Invented figures. In one year a country has 72,000 births, 80,000 deaths and net migration of +20,000. By how many people does its population change?", answer:12000, tol:0, unit:"people", why:"Population change = births − deaths + net migration = 72,000 − 80,000 + 20,000 = **+12,000**. Without migration, the population would have fallen by 8,000.", wrongs:[
+    {id:"e4u19-l4-x9", after:3, type:"number", q:"Practice figures. In one year a country has 72,000 births, 80,000 deaths and net migration of +20,000. By how many people does its population change?", answer:12000, tol:0, unit:"people", why:"Population change = births − deaths + net migration = 72,000 − 80,000 + 20,000 = **+12,000**. Without migration, the population would have fallen by 8,000.", wrongs:[
       {v:-28000, why:"You took net migration away instead of adding it. Net migration of +20,000 adds people."},
       {v:-8000, why:"That is births minus deaths only. Add net migration: −8,000 + 20,000."},
       {v:172000, why:"You added all three numbers. Deaths reduce the population, so subtract them."}
@@ -1250,7 +1250,7 @@ ICA.addUnit({
       " ",
       {t:"These are exact head counts taken in 2024.", flag:true, why:"Inaccurate. They are estimates: 60 countries were fully reassessed and the rest extended from the 2020 edition."}
     ]},
-    {id:"e4u19-l11-x2", after:6, type:"mcq", q:"A report says “Immigration hit 900,000”. Which of the six questions does the headline leave **most** unclear?", options:[
+    {id:"e4u19-l11-x2", after:6, type:"mcq", q:"Suppose a report says “Immigration hit 900,000”. Which of the six questions does the headline leave **most** unclear?", options:[
       {t:"Stock or flow, and when: 900,000 living here, or arriving in one year, and which year?", ok:true, why:"Right. Without a period and a date, you can’t tell whether this is a flow over a year or a stock, or compare it with anything."},
       {t:"Whether the number is written in digits", why:"How a number is written doesn’t change what it measures."},
       {t:"Whether 900,000 is more than zero", why:"That is obvious. The useful questions are about what and when it counts."},
@@ -1437,7 +1437,7 @@ ICA.addUnit({
       "After the Second World War, growing economies recruited workers abroad on purpose. The United States’ **Bracero Program** (1942–1964) issued millions of short-term work contracts to Mexican farm workers. West Germany signed recruitment agreements with Italy (1955), Spain and Greece (1960), Türkiye (1961), Morocco (1963), Portugal (1964), Tunisia (1965) and Yugoslavia (1968). These [[guest-worker|guest workers]] (*Gastarbeiter*) were expected to rotate home.",
       "Recruitment stopped in 1973. Many workers returned. But many stayed, their families joined them, and their children and grandchildren are now part of German society. Other Western European countries had similar schemes with similar results.",
       "From the 1970s, oil wealth in the Gulf states (Saudi Arabia, Kuwait, the United Arab Emirates, Qatar, Bahrain and Oman) drew very large numbers of workers. At first they came mainly from other Arab countries such as Egypt and Yemen. Later, more and more came from South and South-East Asia. In 2024 international migrants were about two-thirds of the residents of Kuwait and about three-quarters in Qatar and the United Arab Emirates (UN DESA). Saudi Arabia had the third-largest number of international migrants of any country in 2024 (13.7 million). Most are on temporary contracts linked to an employer ([[kafala]], Unit 21).",
-      {ex:"A carpenter from Kerala in southern India works in the United Arab Emirates for eight years on renewed contracts. The money he sends home pays for his daughters’ schooling. Then he returns to open a workshop. Millions of similar stories link South Asia and the Gulf, one of the world’s largest migration corridors.", label:"A typical Gulf story (invented, based on research patterns)"},
+      {ex:"Imagine a carpenter from Kerala in southern India who works in the United Arab Emirates for eight years on renewed contracts. The money he sends home pays for his daughters’ schooling. Then he returns to open a workshop. Millions of similar stories link South Asia and the Gulf, one of the world’s largest migration corridors.", label:"Example: one path to the Gulf and back"},
       {h:"Your turn 2"},
       "In your notes, write two things:", {ol:["Two events in West Germany’s scheme that its planners did not expect.","One lesson for a country that runs a temporary worker scheme today."]}, "The answers are at the start of the next part."
     ]},
@@ -1579,7 +1579,7 @@ ICA.addUnit({
      {t:"He is already a refugee; recognition would declare that, not create it", ok:true, why:"Right. Refugee status is declaratory: a person is a refugee as soon as they meet the definition. Until his claim is decided, he is also an asylum seeker."},
      {t:"He can’t be a refugee at all, because he entered without papers", why:"Article 31 protects refugees who come straight from danger and report to the authorities without delay. They should not be punished for irregular entry."},
      {t:"He is an internally displaced person until he is recognized", why:"IDPs haven’t crossed an international border. Hamid has left his country."}]},
-   {id:"e4u19-cp07", lesson:"e4u19-l4", level:2, q:"Invented figures. A country of 2.5 million people has 30,000 immigrants and 42,500 emigrants in one year. What is its net migration rate per 1,000 people?", options:[
+   {id:"e4u19-cp07", lesson:"e4u19-l4", level:2, q:"Practice figures. A country of 2.5 million people has 30,000 immigrants and 42,500 emigrants in one year. What is its net migration rate per 1,000 people?", options:[
      {t:"+5 per 1,000", why:"More people left than arrived, so net migration is negative: 30,000 − 42,500 = −12,500."},
      {t:"−12.5 per 1,000", why:"−12,500 is the net migration itself. To get the rate, divide by the population and multiply by 1,000."},
      {t:"−0.5 per 1,000", why:"Check the calculation: −12,500 ÷ 2,500,000 × 1,000 = −5, not −0.5."},
@@ -1750,7 +1750,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Source","Strength","Weakness"],["Census","Covers everyone in principle; birthplace and citizenship","About every 10 years; may miss irregular migrants"],["Population register","Continuous; good for flows","Depends on people registering departures"],["Surveys","Reasons, jobs, earnings","Small samples"],["Administrative data","Timely; visas, permits, asylum claims","Counts documents and events, not people"]]},
-      "**Net migration rate** = net migration ÷ population × 1,000. Example (invented): 85,000 people arrive, 62,000 leave, and the population is 4.6 million. Net migration is +23,000, or 5 per 1,000.",
+      "**Net migration rate** = net migration ÷ population × 1,000. Example: 85,000 people arrive, 62,000 leave, and the population is 4.6 million. Net migration is +23,000, or 5 per 1,000.",
       "UN DESA’s International Migrant Stock 2024 combines national sources: 60 countries and areas were fully reassessed and the rest extrapolated from the 2020 edition. It uses country of birth where possible, otherwise citizenship, and refers to July 1. Key figures: 304 million (3.7%) in 2024, up from 154 million (2.9%) in 1990; 48% women and girls; Europe 94 million, Northern America 61 million.",
       "**Internal migration** is measured differently. Censuses ask where people lived a fixed number of years ago (often one or five), or where they lived before, and some countries use registers. Because countries draw their internal boundaries differently, internal migration rates are hard to compare.",
       "**Reference dates** matter: UN DESA’s stock refers to July 1 of each year, while UNHCR reports at mid-year and at the end of each year. Always quote the date the number refers to, not just the year a report came out."
@@ -2064,7 +2064,7 @@ ICA.addUnit({
      {t:"Close all borders to migrant workers", why:"The resolution concerned human rights and terminology, not closing borders."},
      {t:"Create the 1951 Refugee Convention", why:"That Convention was adopted in 1951, 24 years earlier."},
      {t:"Count internal migrants in every census", why:"The resolution wasn’t about census methods."}]},
-   {id:"e4u19-q14", lesson:"e4u19-l9", level:3, q:"A newspaper calls British professionals in Dubai “expats” and Indian construction workers in Dubai “migrants”. What would a migration researcher point out?", options:[
+   {id:"e4u19-q14", lesson:"e4u19-l9", level:3, q:"Suppose a newspaper calls British professionals in Dubai “expats” and Indian construction workers in Dubai “migrants”. What would a migration researcher point out?", options:[
      {t:"Both made the same kind of move; the words signal status", ok:true, why:"Right. The different words signal status, class or origin rather than a real difference in what they did. Researchers note that “expat” is often reserved for wealthier people from richer countries."},
      {t:"Expats are not counted in migration statistics", why:"Both groups are international migrants in UN statistics."},
      {t:"Construction workers are forced migrants, so “migrant” is correct", why:"Nothing in the case shows force. The point is the uneven use of words."},
@@ -2110,7 +2110,7 @@ ICA.addUnit({
      {t:"The 1954 Convention on stateless persons", why:"That treaty defines and protects stateless people."},
      {t:"The Kampala Convention", why:"That African treaty protects internally displaced people."},
      {t:"The AP Stylebook", why:"That is a writing guide for journalists, not a human rights text."}]},
-   {id:"e4u19-q65", lesson:"e4u19-l3", level:2, q:"Invented figures: 500 asylum decisions, of which 150 granted refugee status, 100 granted another form of protection and 250 were refusals. What is the **total protection rate**?", options:[
+   {id:"e4u19-q65", lesson:"e4u19-l3", level:2, q:"Practice figures: 500 asylum decisions, of which 150 granted refugee status, 100 granted another form of protection and 250 were refusals. What is the **total protection rate**?", options:[
      {t:"50%", ok:true, why:"Right. (150 + 100) ÷ 500 × 100 = 50%."},
      {t:"30%", why:"That is the recognition rate (refugee status only): 150 ÷ 500 × 100."},
      {t:"20%", why:"That is other protection only: 100 ÷ 500 × 100."},

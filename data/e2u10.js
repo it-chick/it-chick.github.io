@@ -73,7 +73,7 @@ ICA.addUnit({
     {h:"Life as foragers", body:[
       "For almost all of human history, people lived as [[hunter-gatherer|hunter-gatherers]], also called **foragers**. They got food by gathering plants, fishing and hunting, not by farming. This long period is often called the [[paleolithic|Paleolithic]], or Old Stone Age. The name comes from Greek words meaning “old stone”, because stone tools survive well.",
       "Foragers were not all the same. Some groups moved often, following animals and seasons. Others, near rich rivers or coasts, stayed in one place for much of the year. They made tools from stone, bone and wood. They used fire, sewed clothes, made shell beads and painted on cave walls. Cave paintings more than 40,000 years old are known from Indonesia, and cave art more than 30,000 years old from Europe. In South Africa, a pattern drawn with an ochre crayon in Blombos Cave is about 73,000 years old. Australia’s oldest dated rock painting, a kangaroo, is about 17,000 years old, and older art there has not yet been dated directly.",
-      {ex:"A researcher finds a burned hearth, fish bones, stone blades and shell beads in a rock shelter.\n**What the objects suggest:** people cooked here, ate fish and made tools on the spot.\n**What the beads suggest:** people used ornaments, which usually carry meaning, such as identity or status.\n**What the objects cannot tell us:** the language people spoke, their names or their beliefs.\n**How the date is found:** by testing the burned material and the layers around it, the methods from Unit 9.", label:"Example: reading a site without writing"},
+      {ex:"Say a researcher finds a burned hearth, fish bones, stone blades and shell beads in a rock shelter.\n**What the objects suggest:** people cooked here, ate fish and made tools on the spot.\n**What the beads suggest:** people used ornaments, which usually carry meaning, such as identity or status.\n**What the objects cannot tell us:** the language people spoke, their names or their beliefs.\n**How the date is found:** by testing the burned material and the layers around it, the methods from Unit 9.", label:"Example: reading a site without writing"},
       "Many peoples kept foraging long after farming began elsewhere. Some still forage today, often next to farming and wage work. Foraging was not a “stage” that everyone left behind. It was, and is, one successful way to live."
     ]},
     {h:"Where you’ll see this: the deep past in your news feed", body:[
@@ -154,7 +154,7 @@ ICA.addUnit({
       "The [[fertile-crescent|Fertile Crescent]] is a curved band of land in southwest Asia. It runs from the Levant (today’s Israel, Palestine, Jordan, Lebanon and Syria) through southeast Türkiye to Iraq and western Iran. People there began to cultivate wheat and barley about 11,000 years ago. Peas and lentils followed. Sheep and goats were domesticated, then cattle and pigs.",
       "Before farming was fully established, foragers in this region built something surprising. At **Göbekli Tepe**, in southeast Türkiye, they raised huge carved stone pillars, some up to 5.5 meters tall. UNESCO dates the site to between 9600 and 8200 BCE and says hunter-gatherer groups built it. Large gatherings and shared building came before full farming as well as after it.",
       "The process was slow. A 2014 review in the journal *PNAS* looked at this. It found that wheat and barley took about 2,000 to 4,000 years to change fully into forms that cannot spread their own seeds. People cultivated wild plants for a long time before those plants became domesticated.",
-      {ex:"An archaeologist finds charred grains of barley in two layers at one site.\n**Lower, older layer:** the base of each grain shows a smooth break. The plant dropped its seeds by itself. This is **wild** barley, gathered or planted.\n**Upper, younger layer:** most grains show a rough break. Someone had to thresh them off the stalk. This is **domesticated** barley.\n**What it shows:** the change happened at this site between the two layers. Dating the layers gives a range for when it happened.", label:"Example: wild or domesticated?"}
+      {ex:"Say an archaeologist finds charred grains of barley in two layers at one site.\n**Lower, older layer:** the base of each grain shows a smooth break. The plant dropped its seeds by itself. This is **wild** barley, gathered or planted.\n**Upper, younger layer:** most grains show a rough break. Someone had to thresh them off the stalk. This is **domesticated** barley.\n**What it shows:** the change happened at this site between the two layers. Dating the layers gives a range for when it happened.", label:"Example: wild or domesticated?"}
     ]},
     {h:"Many centers, no single inventor", body:[
       "For a long time, many books told the story as if farming began in the Middle East and spread to everyone else. Research since the 1990s shows something different. People in many regions domesticated local plants and animals on their own. A 2014 review led by Greger Larson counted **at least 11 regions** where this happened independently. Researchers call them [[center-of-domestication|centers of domestication]].",
@@ -268,7 +268,7 @@ ICA.addUnit({
       "Settled farming communities built lasting houses, storage pits and walls. They made pottery for cooking and storing food. **Çatalhöyük** in central Türkiye is one famous example. It was a large settlement of mud-brick houses, packed so close that people walked across the roofs. UNESCO dates its occupation to about 7400–6200 BCE.",
       "Populations grew. Researchers who study ancient populations see more young children in farming cemeteries than in earlier forager ones. Many think birth rates rose. Settled mothers could have children closer together. They did not have to carry small children over long distances. And soft grain foods made it easier to feed babies after breastfeeding.",
       "Not all early food producers settled. [[pastoralism|Pastoralists]] are people who live mainly from herding animals, such as cattle, sheep, goats, camels or llamas. Many moved with their herds between seasonal pastures. Pastoralism became a major way of life on grasslands and in dry lands from Africa to Central Asia, and it often worked alongside farming through trade.",
-      {ex:"**Forager band:** about 25 people. They move several times a year. A mother usually has a child every three to four years. Food comes from a wide area.\n**Farming village:** about 200 people. They stay all year. A mother may have a child every two years. Food comes from fields nearby and stored grain.\n**Result over centuries:** the farming population grows much faster, even if each person’s health is not better.\n(These numbers are invented to show the pattern. Real numbers varied by region.)", label:"Example: why farming populations grew"}
+      {ex:"**Forager band:** about 25 people. They move several times a year. A mother usually has a child every three to four years. Food comes from a wide area.\n**Farming village:** about 200 people. They stay all year. A mother may have a child every two years. Food comes from fields nearby and stored grain.\n**Result over centuries:** the farming population grows much faster, even if each person’s health is not better.\n(These are practice numbers, to show the pattern. Real numbers varied by region.)", label:"Example: why farming populations grew"}
     ]},
     {h:"What the skeletons say about health", body:[
       "People leave no diaries from this time, but their skeletons keep a record. [[bioarchaeology|Bioarchaeology]] is the study of human remains from archaeological sites. Bones and teeth show height, diet, disease, injury and periods of childhood hunger.",
@@ -705,7 +705,7 @@ ICA.addUnit({
       {lead:"People traded long before cities. Obsidian, a volcanic glass for sharp tools, traveled hundreds of kilometers between foragers."},
       "With cities and states came more demand for goods that were rare at home: metals, spices, fine cloth, horses, ivory and gold. Rulers wanted luxuries to show their power and to give as gifts. Merchants wanted profit. States wanted taxes on the trade that passed through their lands.",
       "Most long-distance trade before 1500 was **relay trade**. Few merchants traveled the whole way. Ibn Battuta made the whole journey himself, but most goods did not. Goods passed from trader to trader, town to town. Each one added a profit. A bale of silk might change hands many times between China and the Mediterranean.",
-      {ex:"A merchant buys silk for 10 coins. Five traders carry it onward, one after another. Each adds 20 percent before selling.\n**After trader 1:** 10 × 1.2 = 12 coins.\n**After trader 2:** 12 × 1.2 = 14.4.\n**After trader 3:** 17.28. **After trader 4:** 20.74. **After trader 5:** about 24.88.\n**Result:** the silk costs about 2.5 times its starting price at the end. That is why goods from far away were luxuries.\n(Invented numbers, to show how relay trade raises prices.)", label:"Example: how relay trade raises prices"},
+      {ex:"A merchant buys silk for 10 coins. Five traders carry it onward, one after another. Each adds 20 percent before selling.\n**After trader 1:** 10 × 1.2 = 12 coins.\n**After trader 2:** 12 × 1.2 = 14.4.\n**After trader 3:** 17.28. **After trader 4:** 20.74. **After trader 5:** about 24.88.\n**Result:** the silk costs about 2.5 times its starting price at the end. That is why goods from far away were luxuries.\n(Practice numbers, to show how relay trade raises prices.)", label:"Example: how relay trade raises prices"},
       {key:"Long-distance trade linked regions that never met directly. Goods moved by relays, and each stop added cost, taxes and contact."}
     ]},
     {h:"The Silk Roads", body:[
@@ -745,12 +745,12 @@ ICA.addUnit({
     ]},
     {h:"What else moved: ideas and diseases", body:[
       "Trade routes carried far more than goods. Buddhist monks traveled with Silk Road caravans. Muslim scholars, Ibn Battuta among them, traveled with Saharan and Indian Ocean merchants. Numerals, crops, recipes, music, medicine and art moved too.",
-      {ex:"A blue-and-white porcelain bowl is found at Kilwa, on the coast of today’s Tanzania.\n**Where it was made:** in China, probably at Jingdezhen.\n**What made it blue:** cobalt, often brought to China from Persia.\n**How it reached Kilwa:** by ship across the Indian Ocean, through several ports.\n**What it shows:** one object joined China, Persia and East Africa, and a Swahili family that wanted fine imported goods.", label:"Example: one bowl, three regions"},
+      {ex:"Imagine a blue-and-white porcelain bowl, found at Kilwa, on the coast of today’s Tanzania.\n**Where it was made:** in China, probably at Jingdezhen.\n**What made it blue:** cobalt, often brought to China from Persia.\n**How it reached Kilwa:** by ship across the Indian Ocean, through several ports.\n**What it shows:** one object joined China, Persia and East Africa, and perhaps a Swahili family that wanted fine imported goods.", label:"Example: one bowl, three regions"},
       "Diseases moved as well. Crowded caravans and ships carried germs between populations that had never met them. Lesson 11 shows how plague spread along these same routes in the 1300s."
     ]},
     {h:"Where you’ll see this: the same routes today", body:[
       {h:"Cobalt, then and now"},
-      "The blue on the Kilwa bowl came from cobalt. Most phone batteries contain cobalt too. Like a bale of silk, it passes through many hands on its way to you:",
+      "The blue on a bowl like this came from cobalt. Most phone batteries contain cobalt too. Like a bale of silk, it passes through many hands on its way to you:",
       {ol:[
         "**Mined:** according to the US Geological Survey, about three-quarters of the world’s mined cobalt in 2023 came from the Democratic Republic of the Congo.",
         "**Refined:** much of it is then refined in China.",
@@ -1670,7 +1670,7 @@ ICA.addUnit({
         "**Egypt and Syria under the Mamluks:** about one person in three died, according to the OpenStax textbook.",
         "**China:** Chinese records describe deadly epidemics in the 1330s, but whether they were plague is uncertain."
       ]},
-      {ex:"A town has **8,000** people before the plague. Historians estimate it lost between **30 and 50 percent**.\n**Low estimate:** 8,000 × 0.30 = 2,400 deaths, leaving 5,600 people.\n**High estimate:** 8,000 × 0.50 = 4,000 deaths, leaving 4,000 people.\n**How to report it:** “between about 2,400 and 4,000 deaths”, not one exact number.\n(Invented town, to show how a range works.)", label:"Example: turning a percentage range into numbers"},
+      {ex:"A town has **8,000** people before the plague. Historians estimate it lost between **30 and 50 percent**.\n**Low estimate:** 8,000 × 0.30 = 2,400 deaths, leaving 5,600 people.\n**High estimate:** 8,000 × 0.50 = 4,000 deaths, leaving 4,000 people.\n**How to report it:** “between about 2,400 and 4,000 deaths”, not one exact number.\n(Imaginary town, to show how a range works.)", label:"Example: turning a percentage range into numbers"},
       {key:"Death tolls for the Black Death are estimates. Report them as ranges, with whose estimate it is."}
     ]},
     {h:"How people responded, and who was blamed", body:[
@@ -1996,7 +1996,7 @@ ICA.addUnit({
   ],
   checkpoint:["e2u10-q02","e2u10-q08","e2u10-q15","e2u10-q20","e2u10-q27","e2u10-q33","e2u10-q40","e2u10-q45","e2u10-q51","e2u10-q57","e2u10-q63","e2u10-q69"],
   cpBank:[
-    {id:"e2u10-cp01", lesson:"e2u10-l1", level:1, q:"A new fossil site is dated “about 120,000 years ago, plus or minus 15,000 years”. What does the range tell you?", options:[
+    {id:"e2u10-cp01", lesson:"e2u10-l1", level:1, q:"Suppose a new fossil site is dated “about 120,000 years ago, plus or minus 15,000 years”. What does the range tell you?", options:[
       {t:"The scientists made a mistake.", why:"A range is normal for the deep past; it shows the method’s uncertainty."},
       {t:"The true age is probably between 105,000 and 135,000 years.", ok:true, why:"Right. Dates from physical evidence are estimates with margins."},
       {t:"The fossil is exactly 120,000 years old, and the other numbers are only printing errors.", why:"The “plus or minus” shows it is not exact."},
@@ -2006,7 +2006,7 @@ ICA.addUnit({
       {t:"Farming must have come from the Fertile Crescent.", why:"With no contact, a local origin is more likely."},
       {t:"The seeds are wild, because they are old.", why:"Age does not make seeds wild; the seed shape shows domestication."},
       {t:"People there must have been foragers who never planted anything, since farming came later.", why:"Domesticated seeds show people were planting."}]},
-    {id:"e2u10-cp03", lesson:"e2u10-l3", level:2, q:"In a cemetery, skeletons from the farming period show more tooth decay and signs of childhood hunger than earlier forager skeletons nearby. Which explanation fits the unit best?", options:[
+    {id:"e2u10-cp03", lesson:"e2u10-l3", level:2, q:"Suppose that in one cemetery, skeletons from the farming period show more tooth decay and signs of childhood hunger than earlier forager skeletons nearby. Which explanation fits the unit best?", options:[
       {t:"Farmers had better medicine, so they lived long enough to get cavities.", why:"Early farmers had no better medicine; the pattern fits diet and hunger."},
       {t:"Foragers ate only sugar.", why:"Foragers usually had more varied diets, not sugary ones."},
       {t:"A starchy, narrow diet and bad harvests affected the farmers.", ok:true, why:"Right. Bioarchaeologists link these signs to starchy crops and food shortages."},
@@ -2041,7 +2041,7 @@ ICA.addUnit({
       {t:"Zero", why:"Zero came through Arabic *sifr*, but not from a scholar’s name."},
       {t:"Quarantine", why:"Quarantine comes from Italian for “forty days”."},
       {t:"Caravan", why:"Caravan comes from Persian, not from a scholar’s name."}]},
-    {id:"e2u10-cp10", lesson:"e2u10-l10", level:2, q:"A town council in 1349 blames a minority group for the plague and allows a mob to attack them. How would the unit describe this?", options:[
+    {id:"e2u10-cp10", lesson:"e2u10-l10", level:2, q:"Imagine a town council in 1349 that blames a minority group for the plague and allows a mob to attack them. How would the unit describe this?", options:[
       {t:"As an unavoidable result of the disease, which no one in the town could have prevented", why:"The disease did not choose violence; people did."},
       {t:"As scapegoating, with responsibility on the council and the mob", ok:true, why:"Right. The unit names the authorities and townspeople who acted."},
       {t:"As a medical response, like quarantine", why:"Attacking people is not a health measure."},
@@ -2615,7 +2615,7 @@ ICA.addUnit({
       {t:"The review is wrong, because new research is always less reliable than older books written by experts with more experience.", why:"New research often uses better methods. It should be checked, not dismissed."},
       {t:"Farming began in more places after the older book was written.", why:"The past did not change. Our evidence about it did."},
       {t:"Newer evidence found more centers, and the count depends on how strict the definition is.", ok:true, why:"Correct. Research since the 1990s found independent centers in places like New Guinea, Africa and eastern North America."}]},
-    {id:"e2u10-q11", lesson:"e2u10-l2", level:3, q:"In one valley, archaeologists find that the farmers’ DNA is mostly from local foragers, but their crops came from a distant center. How did farming most likely reach this valley?", options:[
+    {id:"e2u10-q11", lesson:"e2u10-l2", level:3, q:"Suppose that in one valley, archaeologists find that the farmers’ DNA is mostly from local foragers, but their crops came from a distant center. How did farming most likely reach this valley?", options:[
       {t:"Farmers from the distant center moved in and replaced the locals.", why:"Then the DNA would mostly come from the newcomers."},
       {t:"Local people adopted crops and methods from neighbors.", ok:true, why:"Correct. Local ancestry with outside crops points to ideas and crops spreading, not people."},
       {t:"The crops were domesticated independently in the valley.", why:"The crops came from a distant center, so they were not local domesticates."},
@@ -2641,7 +2641,7 @@ ICA.addUnit({
       {t:"Settled life and grain foods allowed more births, and land fed more people.", ok:true, why:"Correct. Shorter gaps between births and more food per area let populations grow."},
       {t:"Farmers stopped getting sick from animals.", why:"The opposite: living with animals spread zoonotic diseases."},
       {t:"Foragers moved into farming villages in large numbers because they were forced to by written laws.", why:"There were no such laws then. Population growth came mainly from births."}]},
-    {id:"e2u10-q16", lesson:"e2u10-l3", level:2, q:"Graves from a later farming period show a few people buried with many valuable objects and most with few. What is a reasonable reading?", options:[
+    {id:"e2u10-q16", lesson:"e2u10-l3", level:2, q:"Suppose graves from a later farming period show a few people buried with many valuable objects and most with few. What is a reasonable reading?", options:[
       {t:"Everyone in the village was equally rich.", why:"The differences in grave goods suggest the opposite."},
       {t:"The graves prove the village had a king.", why:"Differences suggest inequality, but a king is a much stronger claim needing more evidence."},
       {t:"Some people or families probably had more wealth or status.", ok:true, why:"Correct. This is the usual reading, though how it happened is debated."},
@@ -2651,7 +2651,7 @@ ICA.addUnit({
       {t:"He is right: every farming society in every region had a king and a ruling class within about a century.", why:"Some farming communities stayed fairly equal for a long time."},
       {t:"He is wrong: farming reduced inequality everywhere.", why:"Grave goods and stored wealth show inequality often grew."},
       {t:"Inequality existed only among foragers, never among farmers.", why:"Inequality appears among both, in different forms."}]},
-    {id:"e2u10-q18", lesson:"e2u10-l3", level:3, q:"A study of one valley finds early farmers there were *taller* than the foragers before them. How should a historian treat this?", options:[
+    {id:"e2u10-q18", lesson:"e2u10-l3", level:3, q:"Suppose a study of one valley finds early farmers there were *taller* than the foragers before them. How should a historian treat this?", options:[
       {t:"As proof that the 2011 review was completely wrong", why:"One case does not overturn a pattern from many studies."},
       {t:"As a mistake to ignore", why:"Exceptions are real evidence. The reviews themselves say not every case declined."},
       {t:"As proof that farming improved people’s health everywhere, so the earlier studies can be set aside", why:"One valley cannot show what happened everywhere."},

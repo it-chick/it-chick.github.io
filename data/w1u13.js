@@ -244,7 +244,7 @@ ICA.addUnit({
     ]},
     {h:"Put a tale in order", body:[
       {h:"Your turn 3"},
-      "Here is a short trickster tale, invented for this lesson. Its six events are out of order. On paper, put them in order (write the letters). Then mark the **want**, the **obstacle** and the **turning point**.",
+      "Here is a short trickster tale, written for this lesson. Its six events are out of order. On paper, put them in order (write the letters). Then mark the **want**, the **obstacle** and the **turning point**.",
       {ol:["(A) Sparrow tells Buffalo she heard a bigger buffalo boasting at the far river that nobody could beat him. Buffalo storms off to find him.","(B) In the dry season, the only water left is a small pool, and Buffalo guards it day and night.","(C) Sparrow drinks, then calls all the small animals of the plain to drink before Buffalo comes back.","(D) Sparrow is thirsty and asks politely for one sip. Buffalo laughs and says the pool is his.","(E) Sparrow notices that Buffalo talks all day about how strong he is.","(F) Sparrow creeps in at night, but Buffalo sleeps with one eye open and chases her into the thorns."]},
       "Answers are at the start of the next part."
     ]},

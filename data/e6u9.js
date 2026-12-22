@@ -33,7 +33,7 @@ ICA.addUnit({
       "A [[we-language-attitude|language attitude]] is a feeling or an opinion about a language, a variety or an accent. The word *attitude* matters here. An attitude is something a person holds. It is not something a variety has.",
       "In most cases, the opinion is really about a group of people. A listener hears an accent and thinks of the people who are linked with it in the listener’s society. The listener then gives the speaker the traits of that group. Linguists call a quick judgment of this kind [[accent-bias]]. Unit 1 of How English Works noted that linguistics finds no support for judging intelligence or skill from an accent ({{accents-dialects-variation}}).",
       "Where do attitudes come from? They come from family talk, school, films, news, jokes and the history of a place. A society gives some groups more power than others, and the accents of the powerful groups often get more respect. The respect follows the power. It does not follow how clear, regular or beautiful the accent is.",
-      {ex:"This is a private task, and nobody will check it. Think of an accent that you hear often in films or on the news. Notice whether you have a first feeling about the people who speak it. Do not give it a score, and do not write it down for anyone. Ask only one question: where could this feeling have come from? A film, a teacher, a friend, an advertisement? Many learners find that the feeling has a source outside the speakers themselves.", label:"A private moment of noticing"},
+      {ex:"This is a private task, and nobody will check it. Think of an accent that you hear often in films or on the news. Notice whether you have a first feeling about the people who speak it. Do not give it a score, and do not write it down for anyone. Ask only one question: where could this feeling have come from? A film, a teacher, a friend, an advertisement? You may find that the feeling has a source outside the speakers themselves.", label:"A private moment of noticing"},
       "This lesson never asks you to rate a recording or a real speaker. It describes what researchers did, and it lets you think about your own reactions privately."
     ]},
     {h:"The matched-guise technique", body:[
@@ -390,7 +390,7 @@ ICA.addUnit({
     {h:"Fair wording and fair reading", body:[
       {lead:"A good requirement names a skill that can be checked."},
       {table:[["Requirement","Problem","Fairer wording"],["“Native speaker of English”","It is a label of origin, and it does not state a skill","“English at level C1 or higher, shown by a test or an interview”"],["“Must be from a named country”","It can be a code for passport or appearance. Visa rules may limit work in some places, and that can be stated openly","“Right to work in this country”"],["“Must sound like a native speaker”","It requires one accent, and clear speech does not need one","“Clear, well-organized speech that learners can follow”"],["“Experienced teacher”","Good, if it says what experience","“Two years of teaching teenagers”"]]},
-      "The wordings in this table are invented examples for practice. They are not taken from any real advertisement. A fair requirement describes the work. It can be checked in an interview or a sample lesson, and it can be met by people from many places.",
+      "The wordings in this table are for practice. They do not come from a published advertisement. A fair requirement describes the work. It can be checked in an interview or a sample lesson, and it can be met by people from many places.",
       "Employers have reasons, and a fair reader listens to them. A school may feel pressure from customers. A teacher may bring valuable features, such as a certain accent as a model or knowledge of a culture. Naming a feature is better than assuming it from a label. Then people can ask whether a given person has the feature, and whether the job needs it.",
       "When you read a claim about hiring, ask four questions. Who was studied? What was measured? What does the result show? What does it not show? These questions work for any study in this course."
     ]}
@@ -416,7 +416,7 @@ ICA.addUnit({
       {t:"A label can say how a person learned a language, and it cannot say how well they teach.", b:0, why:"This is the main point of the lesson."},
       {t:"Visa rules can limit teaching jobs in some countries.", b:0, why:"The lesson says this is a fact that a fair reader keeps in mind."}
     ]},
-    {id:"e6u9-l4-x4", type:"spot", q:"Here are lines from an invented job ad for practice. Tap each line that is a problem because it names a label of origin, and not a skill.", ask:"names a label of origin", parts:[
+    {id:"e6u9-l4-x4", type:"spot", q:"Here are lines from a practice job ad. Tap each line that is a problem because it names a label of origin, and not a skill.", ask:"names a label of origin", parts:[
       "“", {t:"Native speaker of English required.", flag:true, why:"This names how a person learned a language, and it does not state a skill."}, " ", {t:"Teaching certificate or similar training.", flag:false, why:"Training is a skill that can be checked."}, " ", {t:"Must sound like a person from a named country.", flag:true, why:"It requires one accent. Clear speech does not need one."}, " ", {t:"English at level C1 or higher.", flag:false, why:"A level can be checked with a test or an interview."}, " ", {t:"Sample lesson in the interview.", flag:false, why:"A sample lesson shows teaching directly."}, " ", {t:"Applicants must look like a person from a named country.", flag:true, why:"Appearance is not a skill and it can lead to unfair treatment."}, "”"
     ]},
     {id:"e6u9-l4-x5", type:"order", q:"Put these questions in the order that helps a reader judge a hiring study.", items:[
@@ -435,20 +435,20 @@ ICA.addUnit({
     {id:"e6u9-l4-x8", type:"explain", q:"A language-school director says, “Parents ask for native speakers, so a native-speaker requirement is fair.” Write a short, fair answer that takes the reason seriously.", size:"3–5 sentences", prompt:"Parents’ wishes are real, and I would add that …", hint:"Think about what a label shows, what the research on teachers says, and a requirement that names skills.", points:["Accepts that the parents’ wish is a real pressure","Says that the label shows how a language was learned, and not how well someone teaches","Says that research does not show that native speakers are always better teachers","Suggests a requirement that names a skill, such as a language level or training"], model:"Parents’ wishes are real, and I would add that the label does not show teaching skill. It shows how a person learned a language as a child. Research does not show that first-language teachers are always better, and both groups have strengths. A fairer requirement names skills that can be checked, such as English at level C1, a teaching qualification and a sample lesson. The school can then explain these skills to parents."}
    ],
    apply:{
-    intro:"These tasks use invented examples and two free web pages. Nothing needs an account.",
+    intro:"These tasks use practice examples and two free web pages. Nothing needs an account.",
     tasks:[
      {t:"Rewrite requirements so that they name skills", how:[
-       "Write four invented requirements for a teaching job. Make two of them labels of origin, for example “native speaker of English”.",
+       "Make up four requirements for a teaching job. Make two of them labels of origin, for example “native speaker of English”.",
        "Rewrite each label as a skill that can be checked in an interview or a sample lesson.",
        "Do not copy wording from a real advertisement, and do not name any employer."
-     ], write:"Invented requirement 1… fairer wording… requirement 2…"},
+     ], write:"Requirement 1… fairer wording… requirement 2…"},
      {t:"Read Holliday’s definition", how:[
        "Open the first page of [Holliday (2006) in the ELT Journal](https://academic.oup.com/eltj/article/60/4/385/404751).",
        "Write his definition of native-speakerism in your own words, in two sentences.",
        "Write one sentence about why a person can hold the belief without meaning any harm."
      ], write:"My two-sentence definition… why a person can hold it without harm…"}
     ],
-    proof:"Four invented requirements that name skills, and a definition of native-speakerism in your own words."
+    proof:"Four requirements of your own that name skills, and a definition of native-speakerism in your own words."
    },
    read:[
     {book:"eling", where:"Chapter 2, Language, Power, and Privilege, section 2.6 “Linguistic law enforcement”", note:"Read it after this lesson. It looks at how language is used to judge and control people."}

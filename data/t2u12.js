@@ -153,7 +153,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      body:[
       "A useful problem has three parts: a **person**, a **moment** and an **obstacle**. Web designers call this a [[user-need|user need]]. Put the parts into one sentence:",
       {ex:"When (moment), (person) needs to (do something), but (obstacle).", label:"The pattern"},
-      {ex:"When someone asks for a tool, you need to see who has it and when it is due back, but the notebook is slow to search and hard to read.", label:"Invented example: our example app"},
+      {ex:"When someone asks for a tool, you need to see who has it and when it is due back, but the notebook is slow to search and hard to read.", label:"Our example app"},
       "This sentence will decide things for you later. Does a feature help at that moment? If it doesn’t, it can wait.",
       {table:[
         ["Too vague", "With a person, a moment and an obstacle"],
@@ -249,7 +249,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"Key terms", body:[{terms:["user-need", "app-problem-sentence", "web-app"]}]}
    ], 
    try:[
-    {id:"t2u12-l1-x1", type:"spot", after:3, q:"This is an invented problem sentence for a school garden. Tap the part that is a solution, not a part of the problem.", ask:"is a solution", 
+    {id:"t2u12-l1-x1", type:"spot", after:3, q:"Here is a practice sentence about a problem in a school garden. Tap the part that is a solution, not a part of the problem.", ask:"is a solution", 
      parts:[
       {t:"When the children arrive on Monday,", flag:false, why:"This is the moment."},
       " ",
@@ -343,7 +343,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      ]},
     {h:"One question for each feature", 
      body:[
-      "Back to our example app, the lending list for shared tools. Here is an invented list of wishes. Ask one question about each wish:",
+      "Back to our example app, the lending list for shared tools. Imagine this list of wishes. Ask one question about each wish:",
       {key:"Can I answer “Who has it, and when is it due back?” without this feature?"},
       "If you can’t, the feature is in version 1. If you can, it waits.",
       {table:[
@@ -382,7 +382,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"What does “done” mean?", 
      body:[
       "“The app is easy to use” can’t be checked. Is it done? Who knows? Write a **done sentence** instead: something that you can watch and answer with yes or no.",
-      {ex:"Someone who has never seen the app can lend a tool on a phone without help, and the next day the list still shows who has it.", label:"Invented example: the done sentence"},
+      {ex:"Someone who has never seen the app can lend a tool on a phone without help, and the next day the list still shows who has it.", label:"Example: the done sentence"},
       "There are no feelings in this sentence. You could stand next to the person and check it. You use it again in Lesson 9."
      ]},
     {h:"Your turn 1", 
@@ -403,12 +403,12 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      body:[
       {table:[["Version 1", "Later", "No"], ["Add a thing · Mark it as packed · Not packed first · Save the list", "Mark everything as “not packed”", "Weather · Sharing · Photo"]]},
       "“Mark everything as not packed” is a hard one. On the second trip it is very useful. But on the first trip you can do it by hand, so it is the best candidate for version 2. If you put it in version 1, you must take something else out.",
-      {ex:"On the evening before a trip, I can see in a few seconds which things are missing, and the list is still there in the morning.", label:"Invented example: a done sentence"}
+      {ex:"On the evening before a trip, I can see in a few seconds which things are missing, and the list is still there in the morning.", label:"Example: a done sentence"}
      ]},
     {h:"Saying no kindly", 
      body:[
       "People who love your idea will bring you more ideas. That is a gift, so say thank you. Then ask about the moment, and write the wish down.",
-      {ex:"A friend: Can it show the weather? Then I know if I need the ladder.\nYou: Good thought! When did you last need that?\nA friend: Hmm. Never, really. I look out of the window.\nYou: Then I’ll put it on the later list.", label:"Invented example: a kind no"},
+      {ex:"A friend: Can it show the weather? Then I know if I need the ladder.\nYou: Good thought! When did you last need that?\nA friend: Hmm. Never, really. I look out of the window.\nYou: Then I’ll put it on the later list.", label:"Example: a kind no"},
       "When small extra wishes keep getting in, a project never ends. Designers call this [[scope-creep|scope creep]]. A visible “later” list is the best protection, because nobody feels ignored."
      ]},
     {h:"Now your own app", 
@@ -535,13 +535,13 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       "Take a pencil and paper. Draw a tall phone screen. Don’t draw colors or icons. Draw boxes, and write the **real words** in them: “Borrower’s name”, not “text here”. Words show problems early.",
       {fig:"<svg viewBox=\"0 0 340 430\"><rect class=\"d-panel\" x=\"40\" y=\"6\" width=\"260\" height=\"418\" rx=\"18\" stroke-width=\"2\"/><text x=\"58\" y=\"34\">Tool library</text><rect class=\"d-lup\" x=\"54\" y=\"46\" width=\"232\" height=\"82\" rx=\"8\" stroke-width=\"2\"/><text x=\"64\" y=\"66\">Add a tool</text><text class=\"s\" x=\"64\" y=\"84\">Tool name</text><rect class=\"d-panel\" x=\"132\" y=\"72\" width=\"144\" height=\"18\" rx=\"3\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"64\" y=\"98\" width=\"92\" height=\"22\" rx=\"5\" stroke-width=\"1.5\"/><text class=\"s\" x=\"110\" y=\"113\" text-anchor=\"middle\">Add tool</text><rect class=\"d-lup\" x=\"54\" y=\"138\" width=\"232\" height=\"126\" rx=\"8\" stroke-width=\"2\"/><text x=\"64\" y=\"158\">Lend a tool</text><text class=\"s\" x=\"64\" y=\"178\">Tool to lend</text><rect class=\"d-panel\" x=\"152\" y=\"165\" width=\"124\" height=\"18\" rx=\"3\" stroke-width=\"1.5\"/><text class=\"s\" x=\"64\" y=\"200\">Borrower</text><rect class=\"d-panel\" x=\"152\" y=\"187\" width=\"124\" height=\"18\" rx=\"3\" stroke-width=\"1.5\"/><text class=\"s\" x=\"64\" y=\"222\">Due back</text><rect class=\"d-panel\" x=\"152\" y=\"209\" width=\"124\" height=\"18\" rx=\"3\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"64\" y=\"234\" width=\"92\" height=\"22\" rx=\"5\" stroke-width=\"1.5\"/><text class=\"s\" x=\"110\" y=\"249\" text-anchor=\"middle\">Lend tool</text><rect class=\"d-lup\" x=\"54\" y=\"274\" width=\"232\" height=\"140\" rx=\"8\" stroke-width=\"2\"/><text x=\"64\" y=\"294\">All tools</text><rect class=\"d-rose\" x=\"64\" y=\"302\" width=\"212\" height=\"58\" rx=\"5\" stroke-width=\"1.5\"/><text class=\"s\" x=\"72\" y=\"318\">Ladder · Overdue: Aoi has it</text><rect class=\"d-sage\" x=\"72\" y=\"328\" width=\"108\" height=\"24\" rx=\"5\" stroke-width=\"1.5\"/><text class=\"s\" x=\"126\" y=\"344\" text-anchor=\"middle\">Return Ladder</text><rect class=\"d-panel\" x=\"64\" y=\"368\" width=\"212\" height=\"34\" rx=\"5\" stroke-width=\"1.5\"/><text class=\"s\" x=\"72\" y=\"389\">Drill · On the shelf</text></svg>", 
        alt:"A sketch of one phone screen. Title: Tool library. First box, Add a tool: a field for the tool name and the button Add tool. Second box, Lend a tool: fields for the tool, the borrower and the due date, and the button Lend tool. Third box, All tools: Ladder, overdue, Aoi has it, with a button Return Ladder; and Drill, on the shelf.", cap:"Our example app: one screen, three boxes, one box for each job."},
-      "The names in this app are invented sample data.",
+      "The names in this app are sample data.",
       "Why only one screen? The app has three small jobs. A menu would add a tap to every job. If your app needs a second screen, draw it too, and draw an arrow from the button that opens it."
      ]},
     {h:"The path of one job", 
      body:[
       "Now walk through the sketch with a finger. A **[[app-screen-path|path]]** is everything a person does, from the reason to the result.",
-      {ex:"Someone wants the ladder.\n1. Open the app.\n2. Choose “Ladder”.\n3. Type the borrower’s name.\n4. Choose the day it is due back.\n5. Tap “Lend tool”.\n6. See the ladder in the list, with the name and the date.", label:"Invented example: the path for lending", mono:true},
+      {ex:"Someone wants the ladder.\n1. Open the app.\n2. Choose “Ladder”.\n3. Type the borrower’s name.\n4. Choose the day it is due back.\n5. Tap “Lend tool”.\n6. See the ladder in the list, with the name and the date.", label:"Example: the path for lending", mono:true},
       "Look at step 6. Beginners often forget it. The path ends when the person **sees** that it worked, not when the button is tapped.",
       "Do this for each job in version 1. If a path has more than about seven steps, ask which step the app could do for the person."
      ]},
@@ -569,7 +569,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      ]},
     {h:"Check Your turn 1", 
      body:[
-      {ex:"Packing list\n[ Thing to pack ________ ] [Add]\n2 things are missing\n  Charger          [Packed]\n  Rain jacket      [Packed]\n  Passport ✓       [Not packed]", label:"Invented example: one possible sketch", mono:true},
+      {ex:"Packing list\n[ Thing to pack ________ ] [Add]\n2 things are missing\n  Charger          [Packed]\n  Rain jacket      [Packed]\n  Passport ✓       [Not packed]", label:"Example: one possible sketch", mono:true},
       "The path has three steps: open the app, tap **Packed** next to “Charger”, and see it move down with a check mark.",
       "Empty state: “Nothing here yet. What do you need first?” All packed: “Everything is packed. Have a good trip!” The second one is easy to forget, and it is the moment that everyone who packs is waiting for."
      ]},
@@ -762,8 +762,8 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"One page from the notebook", 
      body:[
       {lead:"Before there is an app, a lending list is often on paper. Three lines in a notebook could look like this."},
-      {ex:"Ladder – Toby – back Sat.\ndrill, Kaito, 3/8\nThe big saw!! ask Toby", label:"Invented example: three lines in a notebook", mono:true},
-      "The names in this app are invented sample data.",
+      {ex:"Ladder – Toby – back Sat.\ndrill, Kaito, 3/8\nThe big saw!! ask Toby", label:"Example: three lines in a notebook", mono:true},
+      "The names in this app are sample data.",
       "Which Saturday? Is 3/8 the 8th of March or the 3rd of August? Does Toby have the saw, or does Toby only know where it is? A person can ask. A program can’t.",
       "Before you write the first button, decide exactly what the app remembers, and in which form. This plan is called a **[[app-data-model|data model]]**. If the data is clear, the code is short. If it’s unclear, every function has to guess."
      ]},
@@ -1062,7 +1062,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"Your turn 2: try everything", 
      body:[
       {h:"Your turn 2"},
-      "The names in this app are invented sample data.",
+      "The names in this app are sample data.",
       {ol:[
         "Add `Drill` and `Ladder`.",
         "Lend the ladder to `Aoi`, with a day in the **past**. It moves to the top. It is red, and you read “Overdue”.",
@@ -1072,7 +1072,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         "Type `<b>Saw</b>` as a tool name. You see the letters, and nothing is bold."
        ]},
       "All right? Commit `app.js` to your repository. Then turn on GitHub Pages: **Settings → Pages → Deploy from a branch → main → Save**. When the check mark in **Actions** is green, open `https://your-username.github.io/tool-library/`. This is your **test address**. You don’t need to tell anybody about it yet.",
-      {warn:"Use invented names while you are testing. And look at your app after each commit: it may take some minutes until the new version is there."}
+      {warn:"Use sample names while you are testing. And look at your app after each commit: it may take some minutes until the new version is there."}
      ]},
     {h:"Now your own app", 
      body:[
@@ -1522,7 +1522,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {code:"// Tests for rules.js. Open tests.html to run them.\nlet passed = 0;\nlet total = 0;\n\nfunction check(label, actual, expected) {\n  const line = document.createElement(\"li\");\n  total = total + 1;\n  if (actual === expected) {\n    passed = passed + 1;\n    line.textContent = `Pass: ${label}`;\n  } else {\n    line.textContent = `FAIL: ${label}. Expected ${expected}, but got ${actual}.`;\n  }\n  document.querySelector(\"#results\").append(line);\n  document.querySelector(\"#score\").textContent = `${passed} of ${total} tests passed`;\n}", lang:"js", label:"tests.js, part 1"},
       "`check` has three parameters: a label, what the rule really gives (`actual`), and what we want (`expected`). It writes one line for each test, and counts.",
       {code:"const drill = { name: \"Drill\", borrower: \"\", due: \"\" };\nconst ladder = { name: \"Ladder\", borrower: \"Aoi\", due: \"2026-12-24\" };\n\n// Dates\ncheck(\"late evening is still the same day\", toDateText(new Date(2026, 11, 24, 23, 30)), \"2026-12-24\");\ncheck(\"one-digit months and days get a zero\", toDateText(new Date(2027, 0, 5)), \"2027-01-05\");\ncheck(\"a date is shown on the right day\", showDate(\"2026-12-24\"), \"Dec 24, 2026\");\ncheck(\"February 30 isn’t a real date\", isRealDate(\"2027-02-30\"), false);\ncheck(\"February 29 is real in a leap year\", isRealDate(\"2028-02-29\"), true);\ncheck(\"a word isn’t a date\", isRealDate(\"tomorrow\"), false);\n\n// Overdue or not?\ncheck(\"the day before it’s due: not overdue\", isOverdue(ladder, \"2026-12-23\"), false);\ncheck(\"on the day it’s due: not overdue\", isOverdue(ladder, \"2026-12-24\"), false);\ncheck(\"the day after: overdue\", isOverdue(ladder, \"2026-12-25\"), true);\ncheck(\"a tool on the shelf is never overdue\", isOverdue(drill, \"2026-12-25\"), false);\ncheck(\"overdue tools come first\", overdueFirst([drill, ladder], \"2026-12-25\")[0].name, \"Ladder\");\n\n// Who has it?\ncheck(\"on the shelf\", describe(drill, \"2026-12-23\"), \"On the shelf\");\ncheck(\"lent\", describe(ladder, \"2026-12-23\"), \"Aoi has it. Due back Dec 24, 2026.\");\ncheck(\"overdue\", describe(ladder, \"2026-12-25\"), \"Overdue: Aoi has it. It was due Dec 24, 2026.\");\n\n// What people type\ncheck(\"a new name is fine\", checkName(\"Saw\", [drill, ladder]), \"\");\ncheck(\"an empty name gets a message\", checkName(\"\", [drill]) !== \"\", true);\ncheck(\"the same name in capitals gets a message\", checkName(\"DRILL\", [drill]) !== \"\", true);\ncheck(\"a complete loan is fine\", checkLoan(\"0\", \"Aoi\", \"2026-12-24\"), \"\");\ncheck(\"no tool chosen gets a message\", checkLoan(\"\", \"Aoi\", \"2026-12-24\") !== \"\", true);\ncheck(\"no borrower gets a message\", checkLoan(\"0\", \"\", \"2026-12-24\") !== \"\", true);\ncheck(\"no date gets a message\", checkLoan(\"0\", \"Aoi\", \"\") !== \"\", true);\n\n// Saved lists and backup files\ncheck(\"a saved list can be read back\", readList(JSON.stringify([drill, ladder])).length, 2);\ncheck(\"a shopping list isn’t a backup\", readList(\"eggs, milk\"), null);\ncheck(\"a list of other things isn’t a backup\", readList('[{ \"song\": \"Blue\" }]'), null);\ncheck(\"a loan with a broken date isn’t accepted\", readList('[{ \"name\": \"Saw\", \"borrower\": \"Aoi\", \"due\": \"soon\" }]'), null);", lang:"js", label:"tests.js, part 2"},
-      "The names in this app are invented sample data.",
+      "The names in this app are sample data.",
       "Read some of these lines aloud. They are also a description of your app: *on the day it’s due: not overdue*."
      ]},
     {h:"Your turn 2: test it", 
@@ -1897,7 +1897,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         ["Use “Lend a tool” for the rake.", "A friend takes the rake until Saturday."],
         ["Find the overdue tools.", "Is there anybody whom you should ask for a tool today?"]
        ]},
-      "Use invented names, and put about fifteen tools in the list before the test. An app with two tools always looks easy."
+      "Use sample names, and put about fifteen tools in the list before the test. An app with two tools always looks easy."
      ]},
     {h:"Say nothing", 
      body:[
@@ -1922,7 +1922,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"Notes from two tests", 
      body:[
       "Here are notes as they could look after two tests of our example app:",
-      {ex:"Tester 1, task 3 (Who has the saw?): scrolls through 15 tools, twice. “Can’t I just type it?”\nTester 2 uses the keyboard. After Return, presses Tab and is at the top of the page again. “Where am I?”\nMonday morning: the app is still open from Sunday. The drill was due back on Sunday. The app doesn’t say “Overdue”.\nTester 2: “Green is boring. Make it blue!”", label:"Invented example: the notes", mono:true},
+      {ex:"Tester 1, task 3 (Who has the saw?): scrolls through 15 tools, twice. “Can’t I just type it?”\nTester 2 uses the keyboard. After Return, presses Tab and is at the top of the page again. “Where am I?”\nMonday morning: the app is still open from Sunday. The drill was due back on Sunday. The app doesn’t say “Overdue”.\nTester 2: “Green is boring. Make it blue!”", label:"Example: the notes", mono:true},
       {h:"Your turn 1"},
       "Sort the four notes: **must fix** (someone can’t do the job, or gets a wrong answer), **could fix**, or **later**."
      ]},
@@ -1970,7 +1970,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       "The new rule needs tests too. In `tests.js`, put these lines above `// What people type`:",
       {code:"// Search\ncheck(\"search ignores capitals and spaces\", matches(ladder, \" LAD \"), true);\ncheck(\"search finds a borrower\", matches(ladder, \"aoi\"), true);\ncheck(\"an empty search finds everything\", matches(drill, \"\"), true);\ncheck(\"search can find nothing\", matches(drill, \"saw\"), false);", lang:"js", label:"tests.js: above // What people type"},
       {h:"Your turn 2"},
-      "The names in this app are invented sample data.",
+      "The names in this app are sample data.",
       {ol:[
         "Commit the four files, and open your tests page. You read **29 of 29 tests passed**.",
         "Type `aoi` in the search field. You see only the tools that Aoi has, and *Showing 1 of 3 tools*, or your own numbers.",
@@ -2135,14 +2135,14 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      ]},
     {h:"Check Your turn 1", 
      body:[
-      {ex:"Hi! I made the packing list that we talked about: https://your-username.github.io/packing-list/\nIt shows what is still missing, and it works on the plane too. The list stays on your phone, so please download a backup sometimes. After your next trip, could you tell me what you were still looking for?", label:"Invented example: a message to the first user"},
+      {ex:"Hi! I made the packing list that we talked about: https://your-username.github.io/packing-list/\nIt shows what is still missing, and it works on the plane too. The list stays on your phone, so please download a backup sometimes. After your next trip, could you tell me what you were still looking for?", label:"Example: a message to the first user"},
       "The limit is honest: the list is only on one phone. And the question asks about a real moment, not “Do you like it?”. You will get a story, and stories make good plans.",
       "Is your message longer? Look for sentences about how hard you worked. They are true, but your reader needs the address."
      ]},
     {h:"Version 2 starts with a list", 
      body:[
       "Your first user will write back. Some wishes come from you, too. Collect them in one place, for example as **issues** in your repository (Unit 7). Then ask the question from Lesson 2 again: which one helps most with the one job?",
-      "Here is an invented list of wishes for our example app:",
+      "Imagine this list of wishes for our example app:",
       {table:[
         ["Wish", "How often?", "Decision"],
         ["The old drill is broken. How do I remove it?", "Two people asked", "Version 2"],
@@ -2221,10 +2221,10 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {id:"t2u12-l10-x1", type:"sort", after:1, q:"Which of these may be in a public repository?", 
      buckets:["Fine", "Keep it out"], 
      items:[
-      {t:"`tests.html`", b:0, why:"It contains only invented names and does no harm."},
+      {t:"`tests.html`", b:0, why:"It contains only sample names and does no harm."},
       {t:"`tool-library-2026-12-22.json` with the names of real people", b:1, why:"This is personal data, and everyone could read it."},
       {t:"The icons that you made", b:0, why:"The app needs them."},
-      {t:"A screenshot with invented tools and names", b:0, why:"It helps visitors and shows nobody’s data."},
+      {t:"A screenshot with sample tools and names", b:0, why:"It helps visitors and shows nobody’s data."},
       {t:"A screenshot of a list with real names", b:1, why:"A picture of personal data is also personal data."},
       {t:"A text file with your GitHub password", b:1, why:"Never. If it happened, change the password at once."}
      ]},
@@ -2701,7 +2701,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    ]},
   {id:"t2u12-q57", lesson:"t2u12-l10", level:2, q:"Which file must never go into your public repository?", 
    options:[
-    {t:"`tests.js`", why:"It holds only invented names."},
+    {t:"`tests.js`", why:"It holds only sample names."},
     {t:"`sw.js`", why:"The app needs it."},
     {t:"`manifest.webmanifest`", why:"It holds only the name, colors and icons."},
     {t:"A backup of your real list", ok:true, why:"It holds the names of real people, and everyone could read it."}
@@ -2748,7 +2748,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     builder:[
      {h:"One page is enough"},
      {table:[
-       ["Part", "Question", "Invented example: a lending list"],
+       ["Part", "Question", "Example: a lending list"],
        ["Problem", "Who, when, what is in the way?", "You can’t see who has the ladder"],
        ["Does", "What must version 1 do?", "Add, lend, return, late first, save"],
        ["Doesn’t", "What did you decide to leave out?", "Accounts, reminders, phone numbers"],
@@ -2774,7 +2774,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      {h:"Normalized data"},
      "Database designers have a rule: store each fact once. Two copies can disagree after a mistake in the code. Big systems sometimes break the rule on purpose, for speed, and then need extra work to keep the copies equal. For a list with fifty items there is no reason to do so.",
      {h:"Changing the data later"},
-     "Version 2 may need a new part, such as `note`. Old saved items don’t have it. Give it a default when you load, for example `item.note || \"\"`, or change old items once at the start. Test this with a real old backup, with invented names.",
+     "Version 2 may need a new part, such as `note`. Old saved items don’t have it. Give it a default when you load, for example `item.note || \"\"`, or change old items once at the start. Test this with an old backup that holds only sample names.",
      {h:"Personal data"},
      "Collecting less is also a legal principle. The GDPR calls it *data minimisation*: data should be limited to what is necessary for the purpose. See {{data-protection-laws}}."
     ]}, 
@@ -2880,7 +2880,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
    aka:["tool library code", "lending list", "index.html", "rules.js", "app.js"], 
    tags:["apps", "javascript", "project"], summary:"The finished code of the app from “Build a small app yourself”, to compare with your own.", 
    levels:{starter:[
-     "This is the finished example app from Unit 12, a lending list for shared tools, before you add your own version 2. The names in this app are invented sample data. Use it to compare, or as a start for a new app.",
+     "This is the finished example app from Unit 12, a lending list for shared tools, before you add your own version 2. The names in this app are sample data. Use it to compare, or as a start for a new app.",
      {table:[
        ["File", "Its job"],
        ["`index.html`", "The page: forms, list, backup box"],

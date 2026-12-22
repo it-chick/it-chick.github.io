@@ -54,7 +54,7 @@ ICA.addUnit({
       "**A static site can still respond to taps.** Unit 4 showed that a page’s JavaScript runs in the visitor’s browser, on their own device. The host only sends the script file. So menus that open, quizzes and dark-mode buttons all work on static hosting. Everything you have built in this track so far is a static site.",
       {h:"Your turn 1"},
       "Open the Web Lab’s **Blank page** (the **Try in Web Lab** link below). It is your scratch page for this unit, as in Unit 4: an **HTML** tab, a **CSS** tab and a **JavaScript** tab, a live **Preview**, and a **Console** under it.",
-      "In the **HTML** tab, keep the heading **Green Corner Garden** and the paragraph under it, and delete everything else. If they aren’t there, delete everything and type them: `<h1>Green Corner Garden</h1>` and `<p>We grow vegetables together every weekend.</p>`. Under the paragraph, type this button and a paragraph with an id:",
+      "In the **HTML** tab, keep the heading **Green Corner Garden** (our practice site) and the paragraph under it, and delete everything else. If they aren’t there, delete everything and type them: `<h1>Green Corner Garden</h1>` and `<p>We grow vegetables together every weekend.</p>`. Under the paragraph, type this button and a paragraph with an id:",
       {code:'<button id="hours-btn" type="button">Opening hours</button>\n<p id="hours"></p>', lang:"html", label:"Type this under the paragraph", weblab:"wl-scratch"},
       "In the **JavaScript** tab, delete everything and type this short script. The spaces at the start of the line inside the braces are optional.",
       {code:'const button = document.querySelector("#hours-btn");\nconst hours = document.querySelector("#hours");\nbutton.addEventListener("click", () => {\n  hours.textContent = "Saturdays, 9:00 to 13:00";\n});', lang:"js", label:"Type this in the JavaScript tab"},
@@ -1033,7 +1033,7 @@ ICA.addUnit({
         ["`<meta property=\"og:…\">`","The preview card in chat and social apps"],
         ["`<link rel=\"icon\">`","The small icon in the browser tab and bookmarks"]
       ]},
-      "**The title.** Give every page its own specific title: “Opening times · Green Corner Garden”, not “Home”. A title like “Home” says nothing in a list of twenty tabs, or in a list of search results.",
+      "**The title.** Give every page its own specific title. For our practice site, that’s “Opening times · Green Corner Garden”, not “Home”. A title like “Home” says nothing in a list of twenty tabs, or in a list of search results.",
       "**The description.** The [[meta-description|meta description]] is a sentence or two that sums up the page. Google says it **may** use it for the text under your link when it describes the page better than text from the page itself.",
       {code:'<title>Opening times · Green Corner Garden</title>\n<meta name="description" content="A shared vegetable garden. Everyone is welcome on Saturdays from 9:00.">', lang:"html", label:"In the head"},
       "A `<meta>` tag has no closing tag. Its `name` says what kind of information it holds, and its `content` holds the information.",
@@ -1408,7 +1408,7 @@ ICA.addUnit({
       "With a form service, you sign up and get an address to send to. Your form’s `action` attribute is that address, and `method=\"post\"` sends the message inside the request, not as part of the address.",
       "**Spam** finds every public form. A common defense is a [[honeypot-field|honeypot field]]: an extra field that is hidden from people. Programs that send spam tend to fill in every field they find, so a message with that field filled in is probably spam, and the service can reject it. Form services usually also offer a challenge such as a CAPTCHA (a small test, such as “check the box”) and limits on how often one sender can submit. Turn them on.",
       {h:"Your turn 1"},
-      "On the Blank page, in the **HTML** tab, keep the heading and paragraph and delete the rest. Type this form under them. The `action` address is an invented example: a real form service gives you your own. In the **CSS** tab, delete everything and type the rule that hides the honeypot. In the **JavaScript** tab, delete everything.",
+      "On the Blank page, in the **HTML** tab, keep the heading and paragraph and delete the rest. Type this form under them. The `action` address is only a sample: a real form service gives you your own. In the **CSS** tab, delete everything and type the rule that hides the honeypot. In the **JavaScript** tab, delete everything.",
       {code:'<form action="https://forms.example.com/f/garden" method="post">\n<label for="email">Your email</label>\n<input id="email" name="email" type="email" required>\n<label for="msg">Message</label>\n<textarea id="msg" name="message" required></textarea>\n<input class="hp" name="website" tabindex="-1" autocomplete="off">\n<button type="submit">Send</button>\n</form>', lang:"html", label:"Type this in the HTML tab", weblab:"wl-scratch"},
       {code:'.hp { display: none; }', lang:"css", label:"Type this in the CSS tab"},
       {list:[

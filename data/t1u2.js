@@ -945,7 +945,7 @@ ICA.addUnit({
       {list:["**A family:** photos on the phones (1), also synced to a cloud photo service. Every month they are copied to an external drive (2). A second drive is kept at a relative’s house and swapped a few times a year (3, off-site).","**A student:** a long essay on the laptop (1), backed up by Time Machine or File History to an external drive (2). Each week, a dated copy goes to a university cloud account, in a folder they don’t work in (3, off-site).","**A small business:** the office computer (1) and two drives, swapped each week: one plugged in for the nightly backup (2), the other at the owner’s home (3, off-site). A cloud backup service adds a further copy."]},
       {h:"Your turn 3"},
       "Pick your most important group of files (often your photos). On paper or in a note, list every place a copy exists. Mark each place: **independent** or **linked** (synced), and **home** or **off-site**.",
-      "**Check:** count only the independent copies. Many people find they have **1**: the phone, plus a synced cloud copy. That is a common result, and it is exactly what Lesson 10 fixes. If you have 3 independent copies with one off-site, you already meet 3-2-1."
+      "**Check:** count only the independent copies. You may find you have only **1**: the phone, plus a synced cloud copy. That is exactly what Lesson 10 fixes. If you have 3 independent copies with one off-site, you already meet 3-2-1."
     ]},
     {h:"Ransomware: why separate copies matter", body:[
       "[[ransomware|Ransomware]] is harmful software that scrambles (encrypts) your files so you can’t open them, then demands payment to unscramble them. It affects families, schools, hospitals and businesses of every size. From a backup point of view, it is the perfect test:",
@@ -1537,7 +1537,7 @@ ICA.addUnit({
       "[[version-history]] is a list of earlier versions of a file, saved automatically, so you can go back to how it was yesterday or last week. It’s like being able to rewind a document.",
       "It’s perfect for “I deleted the good paragraph by mistake” or “someone overwrote my spreadsheet”.",
       "But old versions are kept only for a limited time, and they are kept in the same account as the file. It’s an undo button, not a backup.",
-      "How it helps in real life: Hana’s colleague accidentally typed over a whole column of a shared budget. Instead of rebuilding it, Hana opened the version history, found yesterday’s version and restored it in a minute.",
+      "For example, imagine Hana’s colleague accidentally types over a whole column of a shared budget. Instead of rebuilding it, Hana opens the version history, finds yesterday’s version and restores it in a minute.",
       "Think of version history as a time-limited rewind. Your backups are the long-term safety net."
      ],
      builder:[

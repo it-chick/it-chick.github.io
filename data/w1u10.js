@@ -25,7 +25,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · Claims, reasons and a clear ask ===================== */
   {id:"w1u10-l1", title:"Claims, reasons and a clear ask", minutes:65,
-   hook:{q:"Riley wants a standing desk and writes to a busy manager. Which change would help the message most?", options:["Add another apology, so the manager doesn’t feel pushed","State the request plainly and give a reason that matters to the manager","Mention that many people have standing desks now"], answer:1,
+   hook:{q:"Imagine Riley, who wants a standing desk and writes to a busy manager. Which change would help the message most?", options:["Add another apology, so the manager doesn’t feel pushed","State the request plainly and give a reason that matters to the manager","Mention that many people have standing desks now"], answer:1,
      reveal:"**A plain request and a reason that matters to the reader.** Apologies make a request sound unimportant. “Many people have one” is not a reason for this manager, in this office. A reader says yes more easily when they can see what you want, why it helps them or their goals, and what to do next. This lesson builds that kind of message, one part at a time."},
    goals:["Explain what changes when you persuade in writing instead of in a talk","Build a message from a claim, reasons and evidence","Turn the writer’s reasons into reasons that matter to the reader","Write a specific ask, in confident and polite words"],
    learn:[
@@ -53,7 +53,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 292"><defs><marker id="w10a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><rect class="d-lup" x="70" y="6" width="200" height="46" rx="8" stroke-width="2"/><text x="170" y="26" text-anchor="middle" font-weight="bold">Claim</text><text class="s" x="170" y="43" text-anchor="middle">what you want</text><path class="d-ink" d="M140 52 L95 78" stroke-width="2" marker-end="url(#w10a1)"/><path class="d-ink" d="M200 52 L245 78" stroke-width="2" marker-end="url(#w10a1)"/><rect class="d-panel" x="12" y="82" width="152" height="46" rx="8" stroke-width="2"/><text x="88" y="102" text-anchor="middle" font-weight="bold">Reason 1</text><text class="s" x="88" y="119" text-anchor="middle">why the reader gains</text><rect class="d-panel" x="176" y="82" width="152" height="46" rx="8" stroke-width="2"/><text x="252" y="102" text-anchor="middle" font-weight="bold">Reason 2</text><text class="s" x="252" y="119" text-anchor="middle">why the reader gains</text><path class="d-ink" d="M88 128 V150" stroke-width="2" marker-end="url(#w10a1)"/><path class="d-ink" d="M252 128 V150" stroke-width="2" marker-end="url(#w10a1)"/><rect class="d-sage" x="12" y="154" width="152" height="46" rx="8" stroke-width="2"/><text x="88" y="174" text-anchor="middle" font-weight="bold">Evidence</text><text class="s" x="88" y="191" text-anchor="middle">facts they can check</text><rect class="d-sage" x="176" y="154" width="152" height="46" rx="8" stroke-width="2"/><text x="252" y="174" text-anchor="middle" font-weight="bold">Evidence</text><text class="s" x="252" y="191" text-anchor="middle">facts they can check</text><path class="d-ink" d="M100 200 L150 232" stroke-width="2" marker-end="url(#w10a1)"/><path class="d-ink" d="M240 200 L190 232" stroke-width="2" marker-end="url(#w10a1)"/><rect class="d-gold" x="70" y="236" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="256" text-anchor="middle" font-weight="bold">The ask</text><text class="s" x="170" y="274" text-anchor="middle">what, who, by when</text></svg>', alt:"A diagram. At the top, a box: Claim, what you want. Arrows go down to two boxes: Reason 1 and Reason 2, each labeled why the reader gains. Under each reason is a box: Evidence, facts they can check. Arrows from both evidence boxes meet in a box at the bottom: The ask, what, who, by when.", cap:"A persuasive message: a claim, reasons with evidence, and a clear ask."}
     ]},
     {h:"Mehmet’s request: before and after", body:[
-      "Mehmet wants his building’s residents’ committee to add a bike rack. Here is his first draft:",
+      "Imagine that Mehmet wants his building’s residents’ committee to add a bike rack. Here is his first draft:",
       {ex:"Dear Committee,\n\nI think it would be really good if we could maybe think about getting a bike rack at some point. Bikes are a big problem in this building. People are very annoyed about it. A lot of buildings have bike racks now. Please consider this.\n\nMehmet (Apt. 12)", label:"Before"},
       {ex:"Dear Committee,\n\nCould the committee vote at the March meeting on putting a bike rack by the back door?\n\nThe main reason is safety. Bikes are often left in the hallway now. Last Tuesday I counted four, and one was in front of the fire door.\n\nA rack would also be cheap. A wall rack for six bikes costs about $150, and two residents have offered to put it up for free.\n\nThank you for considering it.\n\nMehmet (Apt. 12)", label:"After"},
       "Notice four changes. The claim is specific, and it comes first. Each reason has evidence the committee can check. The vague “a lot of buildings” is gone, because what other buildings do is not a reason for this one. And the ask names a time: the March meeting.",
@@ -106,7 +106,7 @@ ICA.addUnit({
     ]},
     {h:"Take a request apart", body:[
       {h:"Your turn 3"},
-      "Read this short message. On paper, label each numbered sentence: **claim**, **reason**, **evidence**, **ask** or **none**. Then write the one sentence the message is missing.",
+      "Read this short practice message. On paper, label each numbered sentence: **claim**, **reason**, **evidence**, **ask** or **none**. Then write the one sentence the message is missing.",
       {ex:"(1) Hi Daniela,\n(2) I think our team should write the weekly report in one shared online document.\n(3) Right now, five people email me their parts every Friday.\n(4) Putting the parts together takes me about two hours.\n(5) Everyone is very busy these days.\n(6) A shared document would save those two hours, and everyone could see the latest version.\n(7) Thanks,\nKofi", label:"Kofi’s message"},
       "Answers are at the start of the next part."
     ]},
@@ -183,7 +183,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Reviews that help people choose ===================== */
   {id:"w1u10-l2", title:"Reviews that help people choose", minutes:60,
-   hook:{q:"Two reviews of the same bike repair shop. Which one helps you more if you are deciding where to take your bike?", options:["“Great shop!!! Really nice people and good prices. Highly recommend. 5 stars.”","“Fixed my gear cable in one day for $28, parts included. Small shop, so call ahead on Saturdays.”","Both help the same amount, because both give a clear opinion"], answer:1,
+   hook:{q:"Imagine two reviews of the same bike repair shop. Which one helps you more if you are deciding where to take your bike?", options:["“Great shop!!! Really nice people and good prices. Highly recommend. 5 stars.”","“Fixed my gear cable in one day for $28, parts included. Small shop, so call ahead on Saturdays.”","Both help the same amount, because both give a clear opinion"], answer:1,
      reveal:"**The second one.** The first review tells you how the writer felt. The second tells you what happened: the problem, the price, the time and one thing to watch for. You can use those details to decide for yourself. This lesson shows how to write reviews like the second one, and how to keep them honest and fair."},
    goals:["Write a review as a short argument: a verdict, criteria and details","Choose criteria that matter to the people who will read the review","Give a balanced picture: drawbacks, who it suits and what you didn’t test","Disclose any connection to the seller, and criticize fairly"],
    learn:[
@@ -201,7 +201,7 @@ ICA.addUnit({
       {tip:"Think of one reader: a parent with a stroller, a student on a budget, someone who works from cafés. What would they ask you? Those questions are your criteria."}
     ]},
     {h:"Before and after: a bike shop review", body:[
-      "Wanjiru took her bike to a small repair shop. Here are two reviews she could write:",
+      "Imagine that Wanjiru takes her bike to a small repair shop. Here are two reviews she could write:",
       {ex:"Great shop!!! Really nice people and good prices. Highly recommend. 5 stars.", label:"Before"},
       {ex:"★★★★☆ Fast, fair repairs; small shop, so call ahead.\n\nI brought in a city bike with a broken gear cable on a Monday. The mechanic showed me the problem and gave me a price ($28, parts included) before starting. It was ready the next afternoon, and the gears have worked well for two months.\n\nThe shop is small and was crowded on Saturday, when I went back for a pump. If you need a repair before the weekend, call first.\n\nIt is good for everyday riders who want a clear price. I can’t say how they handle racing bikes.", label:"After"},
       "The first review shows a feeling. The second shows what happened: the problem, the price, the time and the result two months later. It also says who the shop suits, gives one drawback, and says what Wanjiru didn’t test."
@@ -226,6 +226,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
+      "Imagine a writer who has used a flashcard app every day for three months. The review might look like this:",
       {ex:"★★★★☆ A simple flashcard app for short daily practice\n\nI have used this free flashcard app for ten minutes a day for three months, to learn Portuguese words.\n\nEasy to start: I made my first deck of 50 cards in about 15 minutes.\nGood practice: cards I get wrong come back more often, so ten minutes feels useful.\nFair cost: the free version shows one short ad after each session. Paying $3 a month removes it.\n\nDrawback: you can’t record your own voice, so it doesn’t help much with speaking. I haven’t tried the shared decks.\n\nIt is good for anyone building vocabulary in short daily sessions. Look elsewhere if you mainly want speaking practice.", label:"A model review"},
       {list:["**The verdict** is in the first line, with the main reason.","**How it was used** (ten minutes a day, three months) tells readers how much the review is based on.","**Three criteria, each with a detail:** 15 minutes, cards that come back, $3 a month.","**It names one drawback and one thing not tested.**","**Who it suits, and who it doesn’t.** Both kinds of reader leave with an answer.","Your review may be about something very different. Check it against the rubric."]}
     ]},
@@ -245,7 +246,7 @@ ICA.addUnit({
     ]},
     {h:"Rewrite an angry review", body:[
       {h:"Your turn 2"},
-      "Use paper or a notes app. Here is a hotel review, and the facts behind it.",
+      "Use paper or a notes app. Imagine that you wrote this angry hotel review. Here are the review and the facts behind it.",
       {ex:"WORST HOTEL EVER!!! The receptionist, a young guy with glasses, was SO rude and obviously hates his job. Our room was disgusting. They clearly don’t care about guests at all. Don’t waste your money on this dump!!!", label:"The review"},
       {list:["You arrived at 11 p.m. and waited 25 minutes at the front desk.","The room had hair in the shower and a broken lamp.","When you reported it the next morning, staff moved you to a clean room within an hour.","You paid $95 a night, and the hotel is close to the train station."]},
       "Rewrite the review in 60 to 110 words. Give a verdict in the first line. Use the facts, keep a calm tone, leave out any person’s description, and say who the hotel might suit.",
@@ -259,10 +260,10 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "On a review site or app store you already use, open five reviews of one thing you might buy or visit. Don’t copy or share them. On paper, note for each one:",
       {ol:["Does it give a verdict?","Does it name criteria, with details?","Does it give a drawback, or say who it suits?","Does anything make you doubt it? For example: no details of real use, the same words as other reviews, or many five-star reviews on the same day.","Which review helps you most to decide, and why?"]},
-      "What people often find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What people often find in Your turn 3.** The most helpful review is rarely the most excited one. It is usually the one with details and a drawback. Many reviews have a verdict but no criteria. Some short reviews are honest and useful (“Too small for a 15-inch laptop”), so length isn’t the test. Details are.",
+      "**What you might find in Your turn 3.** The most helpful review may not be the most excited one. It may be the one with details and a drawback. You may see reviews with a verdict but no criteria. A short review can be honest and useful (“Too small for a 15-inch laptop”), so length isn’t the test. Details are.",
       "None of the warning signs in question 4 proves that a review is fake. Real customers also write short reviews. Several signs together are a reason to read the other reviews with more care. The Digital Foundations track teaches checking sources in more depth."
     ]},
     {h:"Common mistakes", body:[
@@ -362,14 +363,14 @@ ICA.addUnit({
     {h:"Evidence readers can check", body:[
       "Opinion pieces are opinions, but readers still expect facts to be true. Editors may check them. Readers will.",
       {list:["**Say where a fact comes from, in the sentence.** “According to the library’s annual report…” Print has no links, so the source must be in the words.","**Give numbers a size readers can feel.** “$18,000, about 1.5% of the library budget” means more than “$18,000.”","**Use a personal story as one piece of evidence, not the only one.** A story shows that something happens. It doesn’t show how often. That is [[anecdotal-evidence|anecdotal evidence]].","**Don’t pick only the facts that help you.** Leaving out the inconvenient ones is [[cherry-picking]], and readers who know the topic will notice.","**Say why you know.** “I have run the Saturday market for six years” gives readers a reason to trust you. It is part of your [[credibility]]."]},
-      {ex:"Weak: Everybody knows the trees are important and studies show they help.\nCheckable: The city’s own 2025 tree survey lists the Harbor Road trees as healthy, and two of them shade the only bus stop on the street.", label:"Before and after"}
+      {ex:"Weak: Everybody knows the trees are important and studies show they help.\nCheckable: The city’s own 2025 tree survey lists the Harbor Road trees as healthy, and two of them shade the only bus stop on the street.", label:"Before and after, for a letter like Hiroshi’s"}
     ]},
     {h:"Write a letter to the editor", body:[
       {h:"Your turn 1"},
-      "Now write a letter in the lab. The town, the newspaper and the facts are invented, so you can use them freely.",
+      "Now write a letter in the lab. The town, the newspaper and the facts are for practice, so you can use them freely.",
       {lab:"write", tool:"draft", task:"w1u10-l3-s1", words:[150,260], textLabel:"Your brief", t:"Your turn 1: a letter to the editor",
        prompt:"Write a letter to the editor of the Riverside Herald about the plan to close the Eastside library on Saturdays. Choose your side. Open with the news hook and your claim, support it with facts from the brief, answer the other side fairly, and end with what you want readers or the council to do.",
-       text:"**A letter to the editor.**\n\nOn Monday, the *Riverside Herald* reported that the town council will vote next Tuesday on closing the Eastside branch library on Saturdays, to save $18,000 a year.\n\n**The facts:**\n- Saturday is the branch’s busiest day: about 220 visitors, compared with about 120 on an average weekday (library annual report).\n- The branch runs free homework help for children on Saturday mornings.\n- The town’s library budget is $1.2 million a year.\n- The nearest other branch is 6 km (about 4 miles) away. On Saturdays the bus runs once an hour.\n- The council says the money saved could buy more e-books. E-book borrowing has doubled in five years (library annual report).\n\n**Your job:** write a letter of 150 to 260 words. You may argue for or against the plan. Use only these facts.",
+       text:"**A letter to the editor.**\n\nImagine that on Monday, the *Riverside Herald* reported that the town council will vote next Tuesday on closing the Eastside branch library on Saturdays, to save $18,000 a year.\n\n**The facts:**\n- Saturday is the branch’s busiest day: about 220 visitors, compared with about 120 on an average weekday (library annual report).\n- The branch runs free homework help for children on Saturday mornings.\n- The town’s library budget is $1.2 million a year.\n- The nearest other branch is 6 km (about 4 miles) away. On Saturdays the bus runs once an hour.\n- The council says the money saved could buy more e-books. E-book borrowing has doubled in five years (library annual report).\n\n**Your job:** write a letter of 150 to 260 words. You may argue for or against the plan. Use only these facts.",
        rubric:["The first two sentences give the news hook and my claim","I made one main claim, not several","Each reason has a fact from the brief, with its source where the brief gives one","I stated the other side fairly and answered it","My tone is firm and respectful, with no insults","I ended with what I want the council or readers to do"]},
       "A model is at the start of the next part. It argues one side; a letter for the other side can be just as good."
     ]},
@@ -392,7 +393,7 @@ ICA.addUnit({
     ]},
     {h:"Cool a hot paragraph", body:[
       {h:"Your turn 2"},
-      "Use paper or a notes app. Here is a paragraph from a letter, and the facts behind it.",
+      "Use paper or a notes app. Here is a paragraph from a practice letter about Harbor Road, and the facts behind it.",
       {ex:"Anyone who supports this parking plan obviously hates trees and only cares about their cars. The council has been bought by the store owners. Destroying our beautiful street for a few lazy drivers is insane.", label:"The paragraph"},
       {list:["The plan removes 12 trees to make 20 parking spaces.","Store owners say their customers can’t find parking.","The trees are about 40 years old, and two of them shade the only bus stop on the street.","A parking garage two minutes away is often half empty on weekdays."]},
       "Rewrite it in three or four sentences. State the other side as a steelman, answer it with the facts, and keep a firm, fair tone.",
@@ -406,10 +407,10 @@ ICA.addUnit({
       {h:"Your turn 3"},
       "Find one opinion piece or letter in a newspaper, magazine or site you read. Read it once for pleasure. Then read it again with a pencil, or take notes:",
       {ol:["Mark the claim. In which sentence does it first appear?","What is the news hook?","Mark each piece of evidence. Is its source named in the text?","Does the writer state the other side? Is it a steelman or a straw man?","Underline any loaded words. Would the piece be weaker without them, or stronger?"]},
-      "What people often find is at the start of the next part."
+      "What you might find is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What people often find in Your turn 3.** Strong pieces state the claim in the first paragraph and name their sources in the text. Many pieces skip the other side, or state it as a straw man, and they read as less fair even to readers who agree. Loaded words often appear in headlines, which editors usually write, not the author. Some pieces mix two or three claims, and they are harder to remember.",
+      "**What you might find in Your turn 3.** A strong piece states the claim early and names its sources in the text. The piece you found may skip the other side, or state it as a straw man. Then it can seem less fair even to readers who agree. Look for loaded words in the headline too: an editor usually writes it, not the author. If the piece mixes two or three claims, it may be harder to remember.",
       "Notice what you would copy. A good hook, a number given a size, or one fair sentence about the other side are all skills you can use in your next letter."
     ]},
     {h:"Common mistakes", body:[
@@ -505,14 +506,14 @@ ICA.addUnit({
       "Customs differ between countries and fields. In some, a cover letter is formal and short; in others, it is warmer and a little longer. If you can, look at an example from the same country and field, or ask someone who works there."
     ]},
     {h:"Before and after: a body paragraph", body:[
-      "Sofía is applying for a customer support job at an online store that sells bike parts. The posting asks for someone who can “solve customer problems by email, quickly and kindly.”",
+      "Imagine that Sofía is applying for a customer support job at an online store that sells bike parts. The posting asks for someone who can “solve customer problems by email, quickly and kindly.”",
       {ex:"I am a hard-working, motivated team player with excellent communication skills and a passion for customer service. I believe I would be a great fit for your company.", label:"Before"},
       {ex:"Your posting asks for someone who can solve customer problems by email. At the hotel front desk where I work now, I answer about 30 guest emails a day. Last year I wrote reply templates for our ten most common questions, and our average reply time fell from one day to about four hours.", label:"After"},
       "The first paragraph could be about anyone, for any job. Every word in it is a claim with no proof. The second names the employer’s need, then gives two pieces of evidence: what Sofía does every day, and one result with numbers. It doesn’t need the words “hard-working” or “excellent.” The reader can see it."
     ]},
     {h:"Match evidence to needs", body:[
       {h:"Your turn 1"},
-      "Use paper or a notes app. Kwame is applying to be a volunteer coordinator at a city food bank. The posting says the job needs someone who can:",
+      "Use paper or a notes app. Imagine that Kwame is applying to be a volunteer coordinator at a city food bank. The posting says the job needs someone who can:",
       {list:["(a) plan their own work and meet deadlines","(b) train new volunteers","(c) write clear posts for the food bank’s social media"]},
       "Kwame’s experiences:",
       {ol:["ran a café’s social media account for a year, posting three times a week","delivered newspapers at age 15","trained four new staff at the café to use the coffee machine and the cash register","finished a six-month online course in web design while working full time","enjoys hiking"]},
@@ -538,7 +539,7 @@ ICA.addUnit({
     ]},
     {h:"Write a cover letter", body:[
       {h:"Your turn 2"},
-      "Write a cover letter in the lab. The job and the applicant are invented, so the task is fair for everyone. If you prefer to use your own real experience for a real job, you can. Your writing stays on this device.",
+      "Write a cover letter in the lab. The job and the applicant are for practice, so the task is fair for everyone. If you prefer to use your own real experience for a real job, you can. Your writing stays on this device.",
       {lab:"write", tool:"draft", task:"w1u10-l4-s2", words:[150,300], textLabel:"Your brief", t:"Your turn 2: a cover letter",
        prompt:"Write a cover letter from Lina Haddad for the Program Assistant job. Match her experience to the three needs in the posting, with a proof point for each, add one true sentence about why this center, and end with an easy next step.",
        text:"**A cover letter.**\n\n**The job:** Program Assistant at the Northside Community Center, part time (25 hours a week). The posting says: “We need someone who can help the public by phone, email and in person, kindly and clearly; plan events for families and older adults; and keep simple records in spreadsheets. A second language is a plus. Send a résumé and a short cover letter to Ms. Grace Mensah, Program Manager, by May 15.”\n\n**The applicant: Lina Haddad.**\n- Receptionist at Lakeview Dental Clinic for three years: answers about 60 calls a day, books appointments, helps patients with problems.\n- Keeps the clinic’s appointment and supply records in a spreadsheet.\n- Has organized a monthly book swap in her apartment building for two years; about 25 neighbors of all ages come.\n- Speaks Arabic and English, and some French.\n- Saw the job on the center’s website.\n- Her children have taken the center’s Saturday art classes for two years.\n- Won a school poetry prize at 16.\n- Free for an interview on any weekday after 3 p.m.\n\n**Your job:** write Lina’s letter. Use only these facts, and leave out what doesn’t match.",
@@ -553,7 +554,7 @@ ICA.addUnit({
     ]},
     {h:"Fix an opening and a closing", body:[
       {h:"Your turn 3"},
-      "Use paper or a notes app. Here are the first and last paragraphs of Diego’s letter for a job as a library assistant. He has worked for two years at a bookstore, where he runs a children’s story hour every Saturday.",
+      "Use paper or a notes app. Imagine that Diego is applying for a job as a library assistant. He has worked for two years at a bookstore, where he runs a children’s story hour every Saturday. Here are the first and last paragraphs of his letter.",
       {ex:"To whom it may concern,\n\nMy name is Diego and I am writing this letter to apply for a job at your organization. I am a passionate, hard-working person who loves books and I think I would be perfect for this role.\n\n…\n\nI really need this job because my rent is going up. I hope to hear from you soon. Sorry for the long letter.", label:"Diego’s opening and closing"},
       "Mark every phrase that is empty, about Diego’s needs, or unnecessary. Then rewrite both paragraphs. Use the posting’s contact name, Mr. Lee, and the job title, Library Assistant.",
       "A model is at the start of the next part."
@@ -645,12 +646,14 @@ ICA.addUnit({
       "In the study in this lesson’s opening question, Small, Loewenstein and Slovic also tested a third letter: Rokia’s story **with** the statistics. People gave less than for her story alone. One named person can move readers more than millions of unnamed people. The Articulation track calls this the **[[identifiable-victim-effect|identifiable victim effect]]**.",
       "Numbers still matter. In 2015, Simon Zebregs and colleagues combined many studies of health messages. They found that statistics had more effect on people’s **beliefs and attitudes**, and stories had more effect on what people **intended to do**.",
       "So many appeals do both. One story makes the need real. A few numbers show its size and what a gift can do. The Codex entry {{stories-and-numbers|Stories and numbers in persuasion}} has more on these studies.",
+      "Imagine a group whose volunteers visit older neighbors. Its appeal might use a story and numbers like this:",
       {ex:"Story: Last winter, Mr. Aziz, 81, stayed in bed for two days because his heating had broken and he couldn’t afford the repair.\nNumbers: Our volunteers check on 140 older neighbors each week. This winter, 30 of them are on a waiting list for a home visit.\nWhat a gift does: $40 pays for a volunteer’s travel for a month of weekly visits.", label:"One story, and the numbers around it"}
     ]},
     {h:"Stories told with respect", body:[
       "Stories move readers, so they can also be misused. A person in an appeal is a person, not a tool. Five habits keep a story respectful:",
       {list:["**Ask first.** Use a person’s story, name or photo only with their consent. For a child, ask a parent or guardian, and think twice even then.","**Let people be more than their problem.** Show what they do, want and say, not only what they lack.","**Use their words where you can.** A short quote they agreed to is better than your description of their feelings.","**Protect privacy.** Change a name or detail if the person asks, and say that you did: “Mr. Aziz is not his real name.”","**Avoid pity words** such as “helpless,” “poor souls” or “suffering victims.” They make readers feel sorry, not respect."]},
-      {ex:"Before: Poor little Samir was a helpless child who could not read and had no hope.\nAfter: Samir, 8, used to hide his school books. “Now he reads to his little sister every night,” says his mother, Nadia.", label:"A story told with respect (shared with the family’s permission)"},
+      "Imagine an after-school reading group that wants to tell the story of a boy named Samir. It has asked his mother, Nadia, and she has said yes. Compare two ways to tell it:",
+      {ex:"Before: Poor little Samir was a helpless child who could not read and had no hope.\nAfter: Samir, 8, used to hide his school books. “Now he reads to his little sister every night,” says his mother, Nadia.", label:"The same story, without and with respect"},
       "The second version is warmer and more hopeful, and it gives Samir and his mother their own voices. It also shows readers what their gift helps make possible."
     ]},
     {h:"Numbers that are true and mean something", body:[
@@ -660,16 +663,16 @@ ICA.addUnit({
     ]},
     {h:"Write an appeal", body:[
       {h:"Your turn 1"},
-      "Now write an appeal in the lab. The group is invented, and the family agreed to have their story told.",
+      "Now write an appeal in the lab. The group, the family and the numbers are for practice. In real life, always ask the family first.",
       {lab:"write", tool:"draft", task:"w1u10-l5-s1", words:[130,230], textLabel:"Your brief", t:"Your turn 1: an appeal for Reading Buddies",
-       prompt:"Write a fundraising email for Hillside Reading Buddies. Open with Samir’s story, using his mother’s words, give the need with true numbers, say what a gift does, and end with a specific ask and a real reason for the date. No pressure tactics.",
-       text:"**An appeal for Reading Buddies.**\n\nHillside Reading Buddies is a volunteer group. Volunteers read with children after school at the town library.\n\n**The facts:**\n- 64 children take part now; 30 more are on the waiting list.\n- Goal: $3,000 for new books and volunteer training. Raised so far: $1,140.\n- $15 buys one new book that a child can keep.\n- $50 pays for one new volunteer’s training session.\n- The new school year starts on September 2. The group wants to train new volunteers before then, so more children can join.\n- Samir, 8, used to hide his school books. His mother, Nadia, agreed to share this: “Now he reads to his little sister every night.”\n- People can give at the link (write [link]) or in cash at the library desk.\n\n**Your job:** write the email to people on the group’s mailing list. Give it a subject line. Use only these facts.",
-       rubric:["The appeal opens with Samir’s story, told with respect, using Nadia’s words","The need has true numbers: the waiting list, the goal and the progress","It says what a specific amount does","The ask says how to give and by when, with the real reason for the date","There is no false urgency, guilt or exaggeration","It ends with thanks"]},
+       prompt:"Write a fundraising email for Hillside Reading Buddies. Open with Samir’s story, using his mother’s words, give the need with the numbers from the brief, say what a gift does, and end with a specific ask and a real reason for the date. No pressure tactics.",
+       text:"**An appeal for Reading Buddies.**\n\nImagine a volunteer group called Hillside Reading Buddies. Its volunteers read with children after school at the town library.\n\n**The facts:**\n- 64 children take part now; 30 more are on the waiting list.\n- Goal: $3,000 for new books and volunteer training. Raised so far: $1,140.\n- $15 buys one new book that a child can keep.\n- $50 pays for one new volunteer’s training session.\n- The new school year starts on September 2. The group wants to train new volunteers before then, so more children can join.\n- Samir, 8, used to hide his school books. His mother, Nadia, has said the group may share this: “Now he reads to his little sister every night.”\n- People can give at the link (write [link]) or in cash at the library desk.\n\n**Your job:** write the email to people on the group’s mailing list. Give it a subject line. Use only these facts.",
+       rubric:["The appeal opens with Samir’s story, told with respect, using Nadia’s words","The need has exact numbers from the brief: the waiting list, the goal and the progress","It says what a specific amount does","The ask says how to give and by when, with the real reason for the date","There is no false urgency, guilt or exaggeration","It ends with thanks"]},
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Subject: Help 30 more children join Reading Buddies by September\n\nDear friends,\n\nSamir, 8, used to hide his school books. “Now he reads to his little sister every night,” says his mother, Nadia.\n\nRight now, 64 children read with our volunteers after school, and 30 more are on the waiting list. To give them a place, we need new books and more trained volunteers.\n\nOur goal is $3,000, and we have raised $1,140 so far. $15 buys one new book that a child can keep. $50 trains one new volunteer.\n\nWe want to train the new volunteers before the school year starts on September 2. You can give at [link] or in cash at the library desk.\n\nThank you for reading, and for any help you can give.\n\nHillside Reading Buddies", label:"A model appeal"},
-      {list:["**Samir’s story comes first,** in a few lines, with his mother’s own words.","**The numbers are true and specific:** 64, 30, $1,140 of $3,000.","**Two impact lines** link an amount to a result.","**The date has a real reason:** the school year starts.","**No pressure:** no countdown, no guilt, no “last chance.”","**The ending** thanks readers. Thanks costs nothing and builds trust for the next appeal."]}
+      {list:["**Samir’s story comes first,** in a few lines, with his mother’s own words.","**The numbers are specific, and they match the brief:** 64, 30, $1,140 of $3,000.","**Two impact lines** link an amount to a result.","**The date has a real reason:** the school year starts.","**No pressure:** no countdown, no guilt, no “last chance.”","**The ending** thanks readers. Thanks costs nothing and builds trust for the next appeal."]}
     ]},
     {h:"Honest persuasion: five checks", body:[
       {lead:"Every kind of persuasion in this unit can be done honestly, or not."},
@@ -684,7 +687,7 @@ ICA.addUnit({
       {tip:"A simple test: would you be comfortable if the reader saw exactly how and why you wrote each line? If one line would embarrass you, change it."}
     ]},
     {h:"Your final message", body:[
-      "Now rewrite Riley’s message again, using everything from this unit. When you finish, tap “⇄ Before and after” at the top of the task to see your starting version beside the new one. Try not to look at your starting version until then.",
+      "Now go back to Riley, our practice writer from lesson 1, and rewrite the message again, using everything from this unit. When you finish, tap “⇄ Before and after” at the top of the task to see your starting version beside the new one. Try not to look at your starting version until then.",
       {h:"Your turn 2"},
       {lab:"write", tool:"check", task:"w1u10-l1-s0-after", start:"persuade-weak", words:[40,150], textLabel:"Your brief", t:"Final task: a request for a standing desk",
        prompt:"Rewrite Riley’s message to Sam again. Put the ask first, give a reason that matters to Sam with evidence, cut the hedges and apologies, end with a specific next step, and check it for honesty. Then compare it with your starting message.",
@@ -695,17 +698,17 @@ ICA.addUnit({
     {h:"A model message", body:[
       "Here is one way Riley could write it. Compare it with yours.",
       {ex:"Hi Sam,\n\nCould I get a standing desk, or a desk riser for my current desk? I’d like to start using it this month.\n\nI spend most of the day at my desk, and I have back pain in the afternoons. That is when I write the team’s weekly report for you, so standing for part of the afternoon should help me stay focused on it.\n\nA riser goes on top of the desk I have, so it costs less than a new desk. I’m happy to look at options with the office manager.\n\nCould we talk about it at our check-in on Thursday?\n\nThanks,\nRiley", label:"A model message"},
-      {list:["**The ask is in the first sentence,** with a cheaper option that makes yes easier.","**One reason matters to Sam:** the weekly report Sam reads is written in the afternoons, when Riley’s back hurts most.","**The evidence is true and from the brief:** time at the desk, afternoon back pain, the report. No invented numbers.","**The hedges are gone,** and so are the apologies. “Could I…?” stays polite.","**The next step is specific:** Thursday’s check-in.","Your message may be quite different and still work well. Check it against the rubric, not against this model."]}
+      {list:["**The ask is in the first sentence,** with a cheaper option that makes yes easier.","**One reason matters to Sam:** the weekly report Sam reads is written in the afternoons, when Riley’s back hurts most.","**The evidence comes from the brief:** time at the desk, afternoon back pain, the report. No numbers were added.","**The hedges are gone,** and so are the apologies. “Could I…?” stays polite.","**The next step is specific:** Thursday’s check-in.","Your message may be quite different and still work well. Check it against the rubric, not against this model."]}
     ]},
     {h:"Compare your two messages", body:[
       {h:"Your turn 3"},
       "Open your final message in the lab and tap “⇄ Before and after” at the top of the task. “Both texts” shows the two versions side by side, with their word counts and text checks, and “Changes marked” marks each word you added or cut. Then answer on paper or in notes:",
       {ol:["Where is the ask in each version? Count the sentences before it.","How many hedges and apologies did each version have?","Which reasons in the new version matter to Sam?","What is the next step in each version?","Run the five honesty checks on your new version. Does it pass all five?"]},
-      "What many people notice is at the start of the next part."
+      "What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What many people notice in Your turn 3.**",
-      {list:["The starting version often kept Riley’s polite doubt (“I was wondering if…”) and some apology. The final version usually starts with a clear, polite question.","The starting version often gave only Riley’s reasons. The final one usually adds one that matters to Sam.","Many starting versions ended with “Let me know.” Final versions more often name a time.","Some final versions are a little longer, because each reason now has evidence. That is fine when every sentence does a job."]},
+      "**What you might notice in Your turn 3.**",
+      {list:["Your starting version may keep Riley’s polite doubt (“I was wondering if…”) and some apology. Your final version may start with a clear, polite question.","Your starting version may give only Riley’s reasons. Your final one may add one that matters to Sam.","Your starting version may end with “Let me know.” Does your final version name a time?","Your final version may be a little longer, because each reason now has evidence. That is fine when every sentence does a job."]},
       "Whatever you found, you can now build a persuasive message, adapt it for a review, a letter, a job or a cause, and check it for honesty. Unit 11 turns to writing for screens, where the same point-first habits help readers who scan."
     ]},
     {h:"Common mistakes", body:[
@@ -739,7 +742,7 @@ ICA.addUnit({
       " ",
       {t:"Every gift this week will be doubled!", flag:true, why:"This is honest only if a donor has promised to double gifts, and nothing says one has."},
       " ",
-      {t:"30 children are on our waiting list.", flag:false, why:"It is a true number that shows the need."}]},
+      {t:"30 children are on our waiting list.", flag:false, why:"It is an exact number that shows the need."}]},
     {id:"w1u10-l5-x5", after:6, type:"match", q:"Match each honesty check with the question it asks.", pairs:[
       ["True","Have I checked every fact and number?","It allows no invented or unchecked claims."],
       ["Complete enough","Did I leave out a key fact because it hurts my case?","There is no cherry-picking."],

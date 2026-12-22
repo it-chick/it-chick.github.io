@@ -845,7 +845,7 @@ ICA.addUnit({
      h:"CSV: a table written as plain text",
      body:[
       {lead:"A CSV file is a table with everything except the values taken away: one row per line, commas between the cells."},
-      "You met [[csv|CSV]] files in Digital Foundations ({{csv-files}}). Banks, stores, survey tools and club membership systems all export them, so “read this CSV and work something out” is one of the most useful jobs for a short Python program. Here is a community bake sale’s record, saved as `sales.csv`:",
+      "You met [[csv|CSV]] files in Digital Foundations ({{csv-files}}). Banks, stores, survey tools and club membership systems all export them, so “read this CSV and work something out” is one of the most useful jobs for a short Python program. Imagine a community bake sale. Here is its record, saved as `sales.csv`:",
       {
        code:"date,item,qty,price\n2026-11-01,banana bread,3,4.50\n2026-11-01,\"cookies, oat\",12,1.25\n2026-11-02,banana bread,2,4.50\n2026-11-02,samosa,10,1.50",
        lang:"txt",
@@ -1539,7 +1539,7 @@ ICA.addUnit({
    title:"Renaming many files: the dry run",
    minutes:80,
    hook:{
-    q:"Tomás wants a script to rename 300 vacation photos. What should the **first** version of the script do?",
+    q:"Imagine Tomás wants a script to rename 300 vacation photos. What should the **first** version of the script do?",
     options:[
      "Rename all 300 at once, to save time",
      "Print what it would rename, and change nothing",
@@ -1577,7 +1577,7 @@ ICA.addUnit({
     {
      h:"Plan the rule, including the awkward cases",
      body:[
-      "Tomás wants his vacation photos renamed. Write the rule in plain words first:",
+      "Say Tomás wants his vacation photos renamed. Write the rule in plain words first:",
       {
        ex:"Take every file in the photos folder whose name starts with IMG_.\nIn name order, rename them beach-001, beach-002, beach-003…\nKeep each file’s extension, in lower case.\nNever replace a file that already exists.",
        label:"The rule, in words"
@@ -3211,7 +3211,7 @@ ICA.addUnit({
         "**Ask for an explanation or a hint as well as a fix**: “Explain this traceback and where I should look” teaches more than “fix my code”.",
         "**Give the same things you’d give a person**: a minimal example, the full error, and what you expected.",
         "**Verify everything.** Run the suggestion. Read it line by line until you can explain it. Check functions and options against the documentation; an assistant can invent a parameter that doesn’t exist, or confidently fix the wrong problem.",
-        "**Check any package it tells you to install** really exists and is the one you want, on pypi.org, before installing. Invented package names are a real attack route: people register the names AI tools tend to make up (“hallucinated packages”, Unit 11)."
+        "**Check any package it tells you to install** really exists and is the one you want, on pypi.org, before installing. Made-up package names are a real attack route: people register the names AI tools tend to make up (“hallucinated packages”, Unit 11)."
        ]
       },
       {

@@ -147,7 +147,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 ===================== */
   {id:"e1u6-l2", title:"Inside a Japanese research paper", minutes:50,
-   hook:{q:"In a Japanese research paper, which section explains what the findings mean, compares them with earlier studies and admits their limits?", options:["[結果]{けっか}","[考察]{こうさつ}","[要旨]{ようし}","[参考文献]{さんこうぶんけん}"], answer:1, reveal:"**考察 (kōsatsu), the discussion.** 結果 (results) reports what was found; 考察 says what it means. Learners often mix them up, because both talk about the findings. The difference is between reporting and interpreting, and it matters: the writer’s main claims are usually in 考察 and the conclusion, not in 結果. This lesson walks through every part of a typical 論文 and shows a faster order for reading one."},
+   hook:{q:"In a Japanese research paper, which section explains what the findings mean, compares them with earlier studies and admits their limits?", options:["[結果]{けっか}","[考察]{こうさつ}","[要旨]{ようし}","[参考文献]{さんこうぶんけん}"], answer:1, reveal:"**考察 (kōsatsu), the discussion.** 結果 (results) reports what was found; 考察 says what it means. They are easy to mix up, because both talk about the findings. The difference is between reporting and interpreting, and it matters: the writer’s main claims are usually in 考察 and the conclusion, not in 結果. This lesson walks through every part of a typical 論文 and shows a faster order for reading one."},
    goals:[
      "Name the usual parts of a Japanese research paper and say what each contains",
      "Connect the Japanese structure to IMRaD, and recognize the chapter-based form that is common in the humanities",
@@ -201,8 +201,8 @@ ICA.addUnit({
       {tip:"「はじめに」 has a typical three-step movement: background (近年…), a gap (しかし…されていない) and the purpose (そこで本稿では…). The purpose sentence is the single most useful sentence in the paper. Look for 目的."}
     ]},
     {h:"Reading the 要旨 first", body:[
-      "The [[abstract-paper|abstract]], or 要旨, is the whole paper in miniature. Here is an invented example of the kind you will see:",
-      {ex:"本研究の目的は、地方都市に住む外国人住民が生活に必要な情報をどのように入手しているかを明らかにすることである。A市の外国人住民120名を対象に質問紙調査を実施した。その結果、行政からの情報よりも、SNSや知人を通じて情報を得る人が多いことが明らかになった。以上から、多言語による情報発信に加え、地域のネットワークを活用した支援が必要であると考えられる。", label:"Example 要旨"},
+      "The [[abstract-paper|abstract]], or 要旨, is the whole paper in miniature. Here is a practice text of the kind you will see:",
+      {ex:"本研究の目的は、地方都市に住む外国人住民が生活に必要な情報をどのように入手しているかを明らかにすることである。A市の外国人住民120名を対象に質問紙調査を実施した。その結果、行政からの情報よりも、SNSや知人を通じて情報を得る人が多いことが明らかになった。以上から、多言語による情報発信に加え、地域のネットワークを活用した支援が必要であると考えられる。", label:"Example: 要旨 (practice study)"},
       "Each sentence does one job. Their signals let you find each job quickly:",
       {table:[
         ["Signal","Job","In English"],
@@ -251,7 +251,7 @@ ICA.addUnit({
       ["この結果は、先行研究の指摘と一致すると考えられる。","考察","Comparing results with earlier studies and using a hedge (と考えられる) is interpretation: discussion."],
       ["今後の課題としたい。","おわりに","Leaving something for future work is a typical last line of the conclusion."]
     ]},
-    {id:"e1u6-l2-x3", type:"spot", q:"This is an invented 要旨. Tap every sentence that reports **a result** (not the purpose, method or conclusion).", ask:"reports a result", parts:[
+    {id:"e1u6-l2-x3", type:"spot", q:"This is a practice 要旨. Tap every sentence that reports **a result** (not the purpose, method or conclusion).", ask:"reports a result", parts:[
       {t:"本研究の目的は、大学生の睡眠時間と学業成績の関係を明らかにすることである。", flag:false, why:"本研究の目的は… states the purpose."},
       {t:"B大学の学生300名を対象に、オンラインで質問紙調査を行った。", flag:false, why:"…を対象に…調査を行った describes the method."},
       {t:"その結果、平日の睡眠時間が6時間未満の学生は、成績が低い傾向にあった。", flag:true, why:"その結果 introduces a finding: shorter sleep went with lower grades."},
@@ -276,7 +276,7 @@ ICA.addUnit({
       {t:"The 方法 section of each paper", why:"The method matters for judging a study he has already chosen, not for choosing which to read."},
       {t:"The 参考文献 of each paper", why:"References help him find more sources, but don’t show what each paper argues."}
     ]},
-    {id:"e1u6-l2-x7", type:"sort", q:"Sort these sentences from an invented paper: **結果 (reporting a finding)** or **考察 (interpreting it)**?", buckets:["結果","考察"], items:[
+    {id:"e1u6-l2-x7", type:"sort", q:"Sort these sentences from a practice paper: **結果 (reporting a finding)** or **考察 (interpreting it)**?", buckets:["結果","考察"], items:[
       {t:"図1に示すように、利用者数は2年間で約2倍に増加した。", b:0, why:"A figure and a number: a plain report of what happened."},
       {t:"増加の背景には、手続きの簡素化があると考えられる。", b:1, why:"Suggesting a reason (背景には…がある) with a hedge is interpretation."},
       {t:"自由記述では、「使いやすい」という回答が最も多かった。", b:0, why:"Reporting what respondents wrote most often is a finding."},
@@ -299,7 +299,7 @@ ICA.addUnit({
    hook:{q:"A paragraph in a Japanese paper begins: 「[確]{たし}かに、～。しかし、～。」 Where is the writer’s own view most likely to be?", options:["In the sentence after 確かに","In the sentence after しかし","Equally in both sentences","In neither: this pattern only summarizes other people’s views"], answer:1, reveal:"**After しかし.** 確かに (also written たしかに, “certainly, it’s true that…”) admits a point the writer accepts but doesn’t rest on; しかし (“however”) turns to what the writer really wants to say. This concede-then-turn pattern is one of the most common in Japanese argument. Connectives like these are signposts: they tell you what the next sentence will do before you read it. This lesson sorts them by function and uses them to find a writer’s claim and evidence."},
    goals:[
      "Sort common 接続詞 by function: adding, contrast, cause and result, restating, example, comparison, change of topic",
-     "Tell apart pairs learners often confuse, such as しかし and 一方, or そのため and ところが",
+     "Tell apart pairs that are easy to confuse, such as しかし and 一方, or そのため and ところが",
      "Find a writer’s 主張 (claim) using signposts, sentence endings and position",
      "Find the 根拠 (reasons and evidence) behind a claim, and tell them apart from examples"
    ],
@@ -363,7 +363,7 @@ ICA.addUnit({
         "**Other researchers:** 山田（2018）によれば, ～と指摘されている."
       ]},
       "Keep 根拠 apart from **examples**. An example after たとえば illustrates a point, so the reader can picture it; a 根拠 gives a reason to believe it. Both are useful, but in a summary (lesson 5) you keep the 根拠 and usually drop the examples.",
-      {ex:"近年、大学の授業でオンライン教材の利用が広がっている。たしかに、オンライン教材には、時間や場所を選ばずに学習できるという利点がある。しかし、教材を配布するだけでは、学習の継続につながらない可能性がある。なぜなら、オンライン学習では、学習者が一人で計画を立てて進めなければならないからである。実際、B大学の調査では、オンライン講座の修了率は対面講座より低かった。したがって、オンライン教材を導入する際には、学習の進み具合を確認する仕組みも併せて整える必要がある。", label:"Example (an invented paragraph)"},
+      {ex:"近年、大学の授業でオンライン教材の利用が広がっている。たしかに、オンライン教材には、時間や場所を選ばずに学習できるという利点がある。しかし、教材を配布するだけでは、学習の継続につながらない可能性がある。なぜなら、オンライン学習では、学習者が一人で計画を立てて進めなければならないからである。実際、B大学の調査では、オンライン講座の修了率は対面講座より低かった。したがって、オンライン教材を導入する際には、学習の進み具合を確認する仕組みも併せて整える必要がある。", label:"Practice text: one paragraph"},
       {table:[
         ["Sentence starts with","Job"],
         ["近年","Background"],
@@ -407,7 +407,7 @@ ICA.addUnit({
       {t:"大雨が降った。ところが、試合は中止になった。", why:"Canceling a match after heavy rain is the expected result, so there is nothing surprising to mark. そのため fits."},
       {t:"調査の方法を説明した。ところが、次に結果を述べる。", why:"Moving on to the next section is not a surprise. 次に or では would be natural."}
     ]},
-    {id:"e1u6-l3-x5", type:"spot", q:"An invented paragraph. Tap every sentence that gives **根拠** (a reason or evidence) for the writer’s claim.", ask:"gives 根拠", parts:[
+    {id:"e1u6-l3-x5", type:"spot", q:"Read this practice paragraph. Tap every sentence that gives **根拠** (a reason or evidence) for the writer’s claim.", ask:"gives 根拠", parts:[
       {t:"地方では、高齢者の移動手段の確保が課題となっている。", flag:false, why:"Background: it introduces the problem, but gives no reason for the claim."},
       " ",
       {t:"こうした地域では、路線バスだけでなく、予約制の乗り合いタクシーなどを組み合わせる必要がある。", flag:false, why:"This is the claim itself (～必要がある), not a reason for it."},
@@ -424,7 +424,7 @@ ICA.addUnit({
       {t:"大学の授業で、学生の発言を成績に含める教員は多い。", why:"This is background: it describes the situation, not the writer’s view."},
       {t:"しかし、発言の回数だけで評価すると、考えてから話したい学生が不利になるおそれがある。", why:"This raises the problem that supports the claim. The claim itself is the solution after したがって."}
     ]},
-    {id:"e1u6-l3-x7", type:"order", q:"The connectives give this invented paragraph away. Put its sentences in order.", items:[
+    {id:"e1u6-l3-x7", type:"order", q:"The connectives give this practice paragraph away. Put its sentences in order.", items:[
       {t:"近年、多くの大学でレポートの提出が電子化されている。", why:"近年 sets the background, so it opens the paragraph."},
       {t:"たしかに、電子提出には紙を節約できるという利点がある。", why:"たしかに concedes a point about the situation just described."},
       {t:"しかし、画面上だけで読み直すと、誤字を見落としやすいという指摘もある。", why:"しかし turns against the concession, so it must follow it."},
@@ -656,8 +656,8 @@ ICA.addUnit({
       "The ～ている form is normal for reporting what a text says, because the text goes on saying it. In a report that summarizes a named source, name the author and year once at the start: 「田中（2021）は、～と述べている。」 After that, また and さらに are often enough. You don’t need the author’s name in every sentence. In a 要約 exercise, 筆者 means the author of the text you are summarizing. In a longer report, 筆者 can also mean you, the report’s writer (lesson 2). There, use the author’s name (田中は…) instead to avoid confusion. Likewise, don’t call the source 本稿: in your own writing 本稿 means your own report."
     ]},
     {h:"An example", body:[
-      "Here is an invented source text of about 250 characters:",
-      {ex:"近年、多くの大学図書館が、静かに本を読む場所から、学生が話し合いながら学ぶ場所へと変わりつつある。たとえば、可動式の机やホワイトボードを備えた「ラーニング・コモンズ」を設ける大学が増えている。こうした空間では、学生が互いに説明し合うことで理解が深まると期待されている。しかし、話し声が気になり、一人で集中したい学生が図書館を利用しにくくなったという声もある。つまり、一つの空間ですべての学び方に対応することは難しい。したがって、大学図書館は、話し合う場と静かに学ぶ場を明確に分けて設計する必要がある。", label:"Source text (invented)"},
+      "Here is a practice source text of about 250 characters:",
+      {ex:"近年、多くの大学図書館が、静かに本を読む場所から、学生が話し合いながら学ぶ場所へと変わりつつある。たとえば、可動式の机やホワイトボードを備えた「ラーニング・コモンズ」を設ける大学が増えている。こうした空間では、学生が互いに説明し合うことで理解が深まると期待されている。しかし、話し声が気になり、一人で集中したい学生が図書館を利用しにくくなったという声もある。つまり、一つの空間ですべての学び方に対応することは難しい。したがって、大学図書館は、話し合う場と静かに学ぶ場を明確に分けて設計する必要がある。", label:"Source text (for practice)"},
       "And a summary of about 140 characters:",
       {ex:"筆者によれば、多くの大学図書館は、学生が話し合いながら学ぶ場へと変わりつつある。しかし、静かに集中したい学生が利用しにくくなったという声もあり、一つの空間ですべての学び方に対応することは難しい。そのため筆者は、話し合う場と静かに学ぶ場を分けて設計する必要があると主張している。", label:"要約 (about half the length)"},
       "What happened:",
@@ -766,7 +766,7 @@ ICA.addUnit({
      {t:"結果", why:"結果 reports what was found. This sentence judges the study; it doesn’t report a finding."},
      {t:"キーワード", why:"キーワード lists three to five search terms, not full sentences."},
      {t:"考察", ok:true, why:"考察 interprets the results, compares them with earlier studies and admits limits, such as a narrow group of participants."}]},
-   {id:"e1u6-cp04", lesson:"e1u6-l2", level:2, q:"These four sentences come from the はじめに of an invented paper. Which one states the paper’s purpose?", options:[
+   {id:"e1u6-cp04", lesson:"e1u6-l2", level:2, q:"These four sentences come from the はじめに of a practice paper. Which one states the paper’s purpose?", options:[
      {t:"近年、高齢者のSNS利用が増えている。", why:"This is background (近年…), the first step of はじめに."},
      {t:"しかし、地方に住む高齢者の利用の[実態]{じったい}は、十分に明らかにされていない。", why:"This shows the gap in research (しかし…されていない). The purpose comes next."},
      {t:"佐藤（2020）は、高齢者の利用が都市部に[偏]{かたよ}っていると指摘している。", why:"This reports an earlier study, so it is 先行研究."},
@@ -786,7 +786,7 @@ ICA.addUnit({
      {t:"「たとえば、平日の8時には空きがほとんどない。」", ok:true, why:"After たとえば comes an example that illustrates the point. A summary usually cuts examples and keeps the 根拠."},
      {t:"「市の調査によると、利用者の約6割が通学の高校生である。」", why:"This is 根拠 from data (調査によると), the evidence for working with high schools. Keep it."},
      {t:"「したがって、市は高校と協力して駐輪場を増やす必要がある。」", why:"This is the 主張 (したがって…必要がある), the most important thing to keep."}]},
-   {id:"e1u6-cp08", lesson:"e1u6-l3", level:3, q:"An invented paper surveyed one class of 30 students. It ends: 「したがって、すべての大学で授業を[録画]{ろくが}すべきではないだろうか。」 How should a careful reader take this sentence?", options:[
+   {id:"e1u6-cp08", lesson:"e1u6-l3", level:3, q:"Suppose a paper surveyed one class of 30 students. It ends: 「したがって、すべての大学で授業を[録画]{ろくが}すべきではないだろうか。」 How should a careful reader take this sentence?", options:[
      {t:"As a softened claim, and ask whether one class of 30 supports it", ok:true, why:"The writer is making a claim, softly. Careful reading also asks whether the evidence justifies the link that したがって announces."},
      {t:"As a real question: the author doesn’t know the answer and is asking readers", why:"～のではないだろうか is not a real question. It is a softened claim."},
      {t:"As a proven conclusion, because したがって shows that the conclusion follows", why:"A connective shows the link the writer intends. It doesn’t by itself make a conclusion follow."},

@@ -105,8 +105,8 @@ ICA.addUnit({
     ]},
     {h:"A request arrives", body:[
       "A **feature** is one thing that software lets you do. In this unit, you follow one small feature from beginning to end.",
-      "**Practice case (invented): a waiting list for a class-booking system.** A company of seven people makes an online booking system. About 60 clubs, community centers and small schools pay to use it. One day, a developer there gets this email from a customer, who organizes classes at a community center.",
-      {ex:"Hi! Can you make the booking system fairer please? Our cooking class is always full but half empty!! People are upset with me. Maybe a big red button for people who don’t come? Thank you, you are the best!! [name]", label:"Practice case (invented): the request"},
+      "**Practice case: a waiting list for a class-booking system.** A company of seven people makes an online booking system. About 60 clubs, community centers and small schools pay to use it. One day, a developer there gets this email from a customer, who organizes classes at a community center.",
+      {ex:"Hi! Can you make the booking system fairer please? Our cooking class is always full but half empty!! People are upset with me. Maybe a big red button for people who don’t come? Thank you, you are the best!! [name]", label:"Practice case: the request"},
       "Read it again. *Always full but half empty.* The customer isn’t confused. This is a description of something real, written in a hurry.",
       "The email holds three different things, and it helps to separate them."
     ]},
@@ -134,7 +134,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: where did it go wrong?", body:[
       {h:"Your turn 2"},
-      "Here are three invented stories. In each, name the step where the trouble **started**, not where people noticed it.",
+      "Read these three practice stories. In each, name the step where the trouble **started**, not where people noticed it.",
       {ol:["A bus app shows correct times. But its text is pale gray on white, and drivers can’t read it in sunlight.","A library adds a video chat for readers. Nobody uses it. Readers had asked for longer opening hours.","A shop’s new website works well on Monday. In December, a payment company changes its system, and nobody at the shop notices for a week."]},
       "Our answers are at the start of the next part."
     ]},
@@ -217,7 +217,7 @@ ICA.addUnit({
     {h:"Five people and one idea", body:[
       {lead:"In 2013, the US health insurance website HealthCare.gov opened, and most visitors met error messages. Official reviewers later named ten lessons from it. Clear leadership comes first."},
       "So people need to know who decides what. They also need colleagues who see different things. Here is what that looks like in a small team.",
-      "**Practice case (invented): a waiting list for a class-booking system.** A company of seven people makes an online booking system. One need stands at the top of a shared page: *When someone cancels a full class, a person who is waiting should get the place, without anybody having to phone.* Each role reads the sentence and thinks of something else.",
+      "**Practice case: a waiting list for a class-booking system.** A company of seven people makes an online booking system. One need stands at the top of a shared page: *When someone cancels a full class, a person who is waiting should get the place, without anybody having to phone.* Each role reads the sentence and thinks of something else.",
       {list:["**The product owner:** “Six other customers have asked for something like this. If we do it, the new calendar view waits a month. Is that right?”","**The designer:** “What does a waiting person see? ‘You are number 3’ is friendly. Does it also promise too much?”","**A developer:** “Can we use the part that already sends reminder emails, so that we don’t build a second one?”","**The tester:** “What if two people cancel in the same second? What if someone gets an offer and never answers?”","**Operations and support:** “How many emails will this send on a busy evening? And what do I tell people who phone and say they never got one?”"]},
       "Each question, asked now, saves a bad evening later. These different views are why software is made by teams."
     ]},
@@ -351,9 +351,9 @@ ICA.addUnit({
       "The rule that makes a sprint work is a simple one: *finish*. Two finished things are worth more than six that are half finished, because you can show finished things to somebody."
     ]},
     {h:"Practice case: two sprints for a waiting list", body:[
-      "**Practice case (invented): a waiting list for a class-booking system.** When someone cancels a full class, a waiting person should get the place. The team doesn’t try to build everything. The goal of the first two-week sprint is small: people can join a waiting list, and an offer goes out when a place is free.",
+      "**Practice case: a waiting list for a class-booking system.** When someone cancels a full class, a waiting person should get the place. The team doesn’t try to build everything. The goal of the first two-week sprint is small: people can join a waiting list, and an offer goes out when a place is free.",
       "At the review, the team shows it to a customer who organizes classes. It isn’t pretty, and it works. The customer plays a waiting person on a phone, and finds a problem.",
-      {ex:"Customer: “It says I have 24 hours to answer. But people cancel on the same day! The class is at six. If the first person is asleep, the place is lost again.”\nProduct owner: “How long would be fair?”\nCustomer: “Two hours? Then the next person.”\nDeveloper: “That’s a small change today.”", label:"Practice case (invented): the first review"},
+      {ex:"Customer: “It says I have 24 hours to answer. But people cancel on the same day! The class is at six. If the first person is asleep, the place is lost again.”\nProduct owner: “How long would be fair?”\nCustomer: “Two hours? Then the next person.”\nDeveloper: “That’s a small change today.”", label:"Practice case: the first review"},
       "No document would have shown this. The team had chosen 24 hours because it sounded polite. The customer saw the mistake in half a minute, with the screen in one hand and a real evening class in mind.",
       "In the second sprint, they change the offer to two hours and add a list for organizers. Text messages go down the backlog: the customer says that email is enough for now."
     ]},
@@ -457,7 +457,7 @@ ICA.addUnit({
    learn:[
     {h:"One word, two features", body:[
       {lead:"Read this line: *When a place is free, the first person gets it.* Who is the first person?"},
-      "**Practice case (invented): a waiting list for a class-booking system.** Two developers work from that line. One version offers the place to the person who has waited longest. The other writes to all twelve waiting people at the same time, and the fastest one wins.",
+      "**Practice case: a waiting list for a class-booking system.** Two developers work from that line. One version offers the place to the person who has waited longest. The other writes to all twelve waiting people at the same time, and the fastest one wins.",
       "They ask the customer, who organizes the classes and doesn’t need to think. “The one who has waited longest! Bus drivers and nurses can’t look at a phone at work. The fastest person would always be somebody with a desk.”",
       "One small word decided who gets into a cooking class. Here, the misunderstanding costs a morning. After the release, it would cost people’s trust in the list.",
       "Teams can’t remove every misunderstanding. They can write in a way that makes it show early, while it is still cheap."
@@ -473,7 +473,7 @@ ICA.addUnit({
     {h:"How do we know it’s done?", body:[
       "A story says what a person wants. It doesn’t say when the work is good enough. For that, teams add **[[it-acceptance-criteria|acceptance criteria]]**: short statements that anyone can check with *yes* or *no*.",
       "Think of the back of a parcel form. “Handle with care” is a wish. “The box weighs less than 10 kilos” can be checked by anyone with a scale.",
-      {ex:"**Story:** As a waiting person, I want to be offered a free place at once, so that I can take it before the class begins.\n\n**Done when:**\n1. When one person cancels, the person who has waited longest gets an email with an offer.\n2. The offer is good for two hours. Then it goes to the next person.\n3. If the person says no, the offer goes to the next person at once.\n4. If the class begins in less than two hours, no offer is sent.\n5. If two people cancel at the same moment, the first two waiting people get one offer each.", label:"Practice case (invented): the second story, with its criteria after the first review"},
+      {ex:"**Story:** As a waiting person, I want to be offered a free place at once, so that I can take it before the class begins.\n\n**Done when:**\n1. When one person cancels, the person who has waited longest gets an email with an offer.\n2. The offer is good for two hours. Then it goes to the next person.\n3. If the person says no, the offer goes to the next person at once.\n4. If the class begins in less than two hours, no offer is sent.\n5. If two people cancel at the same moment, the first two waiting people get one offer each.", label:"Practice case: the second story, with its criteria after the first review"},
       "Look at line 1. The word *first* is gone from it. “The person who has waited longest” can be understood in only one way.",
       "Lines 4 and 5 are about unusual cases. The tester asked for them. Good criteria describe the normal day **and** the strange day.",
       "One strange day is missing from this list. The team read it several times and didn’t notice. Can you think of something that might happen to a class? Write down your idea. You’ll find out in Lesson 6."
@@ -498,10 +498,10 @@ ICA.addUnit({
     ]},
     {h:"Practice: one vague request, three clear tasks", body:[
       {h:"Your turn 2"},
-      "**Practice case (invented): a room rental report.** A community center uses a booking system to rent out its rooms. Its finance officer writes to the company that makes the system.",
-      {ex:"Hello, the room rental report is a nightmare every month. Could you please fix it? Kind regards, [name]", label:"Practice case (invented): the request"},
+      "**Practice case: a room rental report.** A community center uses a booking system to rent out its rooms. Its finance officer writes to the company that makes the system.",
+      {ex:"Hello, the room rental report is a nightmare every month. Could you please fix it? Kind regards, [name]", label:"Practice case: the request"},
       "The product owner phones and asks what happened the last time. These are the notes from the call.",
-      {ex:"– End of every month: finance officer copies about 70 room rentals from the report into the finance program, by hand. Takes half a day.\n– Canceled rentals are still in the report. Has to compare them with emails to find them. In February, a yoga group got a bill for a day they had canceled. Embarrassing.\n– The report doesn’t show who has already paid. Keeps a second list for that.\n– Finance program can read a table file (CSV).\n– “If I could have only one thing? Stop billing people who canceled!”", label:"Practice case (invented): notes from the call"},
+      {ex:"– End of every month: finance officer copies about 70 room rentals from the report into the finance program, by hand. Takes half a day.\n– Canceled rentals are still in the report. Has to compare them with emails to find them. In February, a yoga group got a bill for a day they had canceled. Embarrassing.\n– The report doesn’t show who has already paid. Keeps a second list for that.\n– Finance program can read a table file (CSV).\n– “If I could have only one thing? Stop billing people who canceled!”", label:"Practice case: notes from the call"},
       "Write **three tasks**. Give each one a story and two criteria. Then put them in order, and say why. Each task should be useful alone."
     ]},
     {h:"Check Your turn 2", body:[
@@ -602,13 +602,13 @@ ICA.addUnit({
       {key:"Testing can show that a bug is there. It can never show that no bugs are left. “All tests passed” means “we didn’t find a problem in the places where we looked.”"}
     ]},
     {h:"The path of a bug", body:[
-      "**Practice case (invented): a waiting list for a class-booking system.** When someone cancels a full class, the system offers the place to a waiting person, who has two hours to answer. Shortly before the release, the tester finds something. Two waiting people can receive an offer for the **same** place, if one offer runs out at the exact moment when the next one is sent. The tester writes it down, and the bug begins its journey.",
+      "**Practice case: a waiting list for a class-booking system.** When someone cancels a full class, the system offers the place to a waiting person, who has two hours to answer. Shortly before the release, the tester finds something. Two waiting people can receive an offer for the **same** place, if one offer runs out at the exact moment when the next one is sent. The tester writes it down, and the bug begins its journey.",
       {fig:'<svg viewBox="0 0 340 380"><defs><marker id="t6u6a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-lup" x="60" y="8" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="29" text-anchor="middle">Report</text><text class="s" x="170" y="47" text-anchor="middle">someone writes what happened</text><rect class="d-lup" x="60" y="82" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="103" text-anchor="middle">Repeat</text><text class="s" x="170" y="121" text-anchor="middle">can we make it happen again?</text><rect class="d-gold" x="60" y="156" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="177" text-anchor="middle">Decide</text><text class="s" x="170" y="195" text-anchor="middle">how bad is it, and how soon?</text><rect class="d-gold" x="60" y="230" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="251" text-anchor="middle">Fix the cause</text><text class="s" x="170" y="269" text-anchor="middle">and add a test for it</text><rect class="d-sage" x="60" y="304" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="325" text-anchor="middle">Tell the person</text><text class="s" x="170" y="343" text-anchor="middle">who reported it</text><path class="d-ink" d="M170 58 V80" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 132 V154" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 206 V228" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 280 V302" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" fill="none" d="M60 107 H22 V33 H58" stroke-width="2" marker-end="url(#t6u6a5)"/><text class="s" x="10" y="150">no? ask</text><text class="s" x="10" y="166">more</text></svg>', alt:"The path of a bug in five steps: someone writes a report; the team tries to repeat it; they decide how bad it is and how soon to act; they fix the cause and add a test; they tell the person who reported it. If the bug can’t be repeated, an arrow goes back to the report: ask more questions.", cap:"“We can’t repeat it” leads back to more questions. It doesn’t mean “it didn’t happen.”"},
       "Look at the arrow on the left. Some bugs appear only at a certain second, on a certain phone, with a bad connection. When a team can’t repeat a bug, the honest answer is “We haven’t found it yet. What else can you tell us?”"
     ]},
     {h:"A bug report that helps", body:[
       "A **[[it-bug-report|bug report]]** lets another person see what you saw. Think of directions to a place where you once saw a rare bird.",
-      {ex:"**Title:** Two people can be offered the same free place\n**Steps:** 1. Fill a class with 14 people. 2. Put Person A and Person B on the waiting list. 3. Cancel one booking. A gets an offer. 4. Wait until A’s two hours are over. 5. In the last second, press “Yes” as A. 6. When B’s offer comes, press “Yes” as B.\n**What I expected:** Only one of them gets the place.\n**What happened:** Both bookings are confirmed. The class shows 15 people.\n**How often:** 3 times out of 20 tries\n**Where:** version 4.6.0 (test copy), Android phone and laptop, February 23, 3:40 p.m.", label:"Practice case (invented): the tester’s bug report"},
+      {ex:"**Title:** Two people can be offered the same free place\n**Steps:** 1. Fill a class with 14 people. 2. Put Person A and Person B on the waiting list. 3. Cancel one booking. A gets an offer. 4. Wait until A’s two hours are over. 5. In the last second, press “Yes” as A. 6. When B’s offer comes, press “Yes” as B.\n**What I expected:** Only one of them gets the place.\n**What happened:** Both bookings are confirmed. The class shows 15 people.\n**How often:** 3 times out of 20 tries\n**Where:** version 4.6.0 (test copy), Android phone and laptop, February 23, 3:40 p.m.", label:"Practice case: the tester’s bug report"},
       "The two lines in the middle are the heart: **what I expected** and **what happened**. Without the first, a developer may answer, “But it’s supposed to do that.”",
       "You don’t need technical words. “I pressed Save, and then my text was gone” is a good start."
     ]},
@@ -620,7 +620,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       {ol:["What were you doing just before it happened?","What did you expect to see, and what did you see?","Which class, and at about what time?","Which device and browser did you use?","“Again”: when did it happen before, and was anything the same?"]},
       "Before you ask, send what you can already see: “I can see 20 names for tonight in our copy. Here they are.” With 20 guests on the way, the list comes first.",
-      "In this invented case, the cause is small. A filter from last week still hides all bookings after 5 p.m. No code was broken, but the design made the list look empty. That is worth fixing too."
+      "In our practice case, the cause is small. A filter from last week still hides all bookings after 5 p.m. No code was broken, but the design made the list look empty. That is worth fixing too."
     ]},
     {h:"How bad, and how soon?", body:[
       "No team fixes every bug at once. Two words help to choose.",
@@ -759,7 +759,7 @@ ICA.addUnit({
       "None of this makes the code better. It makes the mistakes smaller."
     ]},
     {h:"Practice case: what the team forgot", body:[
-      "**Practice case (invented): a waiting list for a class-booking system.** When someone cancels a full class, the system offers the free place to a waiting person. On Thursday, March 4, at 8:30 a.m., the team releases this as version 4.6.0. All tests have passed, and all 60 customers get it at the same time.",
+      "**Practice case: a waiting list for a class-booking system.** When someone cancels a full class, the system offers the free place to a waiting person. On Thursday, March 4, at 8:30 a.m., the team releases this as version 4.6.0. All tests have passed, and all 60 customers get it at the same time.",
       {table:[["Time","What happens"],["9:10","At a language school, a teacher is ill. The front desk cancels the whole class. Fourteen bookings disappear in one second"],["9:11","The new code sees 14 free places and offers them to nine waiting people. But the class no longer exists, so each offer is refused. The places count as free again. The code offers them again, and again, and again"],["9:20","This work fills the servers. The booking system stops for all customers. Front desks take out paper and pencils"],["9:30","The support worker, who also runs the servers, thinks the hosting company has a problem and adds more servers. They fill up too"],["10:50","The tester asks, “What did we change today?”"],["11:05","The team rolls back to version 4.5.2. That takes six minutes. The site still doesn’t work"],["1:10","The cleaning up is done. The team opens the old version to customers again"],["1:25","The system works for everyone"]]},
       "In Lesson 4, we asked you to find the missing case. This was it: **What if the center cancels the whole class?** The team had thought about one person who cancels, and even about two at the same moment. All their criteria were about waiting people. Nobody had thought about a class that disappears."
     ]},
@@ -781,8 +781,8 @@ ICA.addUnit({
       "In a fire, first get people out. Then ask how it started. Many teams have exactly this rule for incidents: **first restore the service, then find the cause.**"
     ]},
     {h:"The review: no guilty person", body:[
-      "The next day, the team meets for an **[[it-incident-review|incident review]]**. It opens with a rule: everyone did what made sense with the information they had. So the question isn’t “Who?” It is “What let this happen?”",
-      {ex:"**What happened:** Version 4.6.0 tried without end to fill places in a canceled class. All customers were without the booking system from about 9:10 a.m. to 1:25 p.m.\n**Why it wasn’t found before:** We had no criterion and no test for a class canceled by the organizer.\n**Why it reached everyone:** We released to all 60 customers at once.\n**Why it took so long:** We looked at the hosting first. Nobody asked early, “What changed today?”\n**What went well:** The tester’s question. The rollback itself. Customers with a paper plan kept working.\n**What we’ll change:** 1. Add the test. 2. Limit how many offers can be sent in a minute. 3. New features go to three customers first, behind a switch. 4. On an alarm, the first question is “What changed?”", label:"Practice case (invented): the review, on one page"},
+      "In our practice case, the team meets the next day for an **[[it-incident-review|incident review]]**. It opens with a rule: everyone did what made sense with the information they had. So the question isn’t “Who?” It is “What let this happen?”",
+      {ex:"**What happened:** Version 4.6.0 tried without end to fill places in a canceled class. All customers were without the booking system from about 9:10 a.m. to 1:25 p.m.\n**Why it wasn’t found before:** We had no criterion and no test for a class canceled by the organizer.\n**Why it reached everyone:** We released to all 60 customers at once.\n**Why it took so long:** We looked at the hosting first. Nobody asked early, “What changed today?”\n**What went well:** The tester’s question. The rollback itself. Customers with a paper plan kept working.\n**What we’ll change:** 1. Add the test. 2. Limit how many offers can be sent in a minute. 3. New features go to three customers first, behind a switch. 4. On an alarm, the first question is “What changed?”", label:"Practice case: the review, on one page"},
       "Nobody’s name is next to a mistake. That isn’t only kindness. If people are punished for honest mistakes, they hide them, and the next team can’t learn from them. For how to write such a report, see [[incident-report]] and {{short-reports}}.",
       "On March 16, version 4.6.1 goes to three customers. One of them cancels a whole practice class, on purpose, twice. Nothing bad happens. A week later, all customers get it. Now a canceled booking is offered to the person who has waited longest, and a canceled class is simply canceled."
     ]},
@@ -874,9 +874,9 @@ ICA.addUnit({
       "The opposite is *closed* or *proprietary* software: you may use it, but the code is secret. Both kinds can be good or bad, safe or unsafe. For the licenses themselves, see {{software-licenses}}."
     ]},
     {h:"What a product stands on", body:[
-      "**Practice case (invented): a class-booking system** made by a company of seven people. How can seven people build all of it? They didn’t. They built the top of it.",
+      "**Practice case: a class-booking system** made by a company of seven people. How can seven people build all of it? They didn’t. They built the top of it.",
       {fig:'<svg viewBox="0 0 340 350"><rect class="d-rose" x="110" y="8" width="120" height="50" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Booking system</text><text class="s" x="170" y="47" text-anchor="middle">7 people</text><rect class="d-gold" x="70" y="70" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="91" text-anchor="middle">Web tools, calendar, email</text><text class="s" x="170" y="109" text-anchor="middle">many small packages</text><rect class="d-gold" x="50" y="132" width="240" height="50" rx="8" stroke-width="2"/><text x="170" y="153" text-anchor="middle">Programming language</text><text class="s" x="170" y="171" text-anchor="middle">companies and volunteers</text><rect class="d-lup" x="30" y="194" width="280" height="50" rx="8" stroke-width="2"/><text x="170" y="215" text-anchor="middle">Database and web server</text><text class="s" x="170" y="233" text-anchor="middle">companies and volunteers</text><rect class="d-sage" x="10" y="256" width="320" height="58" rx="8" stroke-width="2"/><text x="170" y="277" text-anchor="middle">Linux and small tools</text><text class="s" x="170" y="296" text-anchor="middle">encryption, file compression, clocks…</text><text class="s" x="170" y="338" text-anchor="middle">Some of these have one or two maintainers.</text></svg>', alt:"A pile that gets wider toward the bottom. At the top is a booking system, made by 7 people. Under it are web tools, calendar and email packages; then a programming language; then a database and web server; and at the bottom Linux and small tools for encryption, file compression and clocks. Some of these have only one or two maintainers.", cap:"The part you see is the smallest part."},
-      "Every box is a [[dependency]]: something the box above needs in order to work. Each dependency has its own dependencies. In this invented case, the booking system uses 38 packages directly. With everything beneath them, there are more than 600.",
+      "Every box is a [[dependency]]: something the box above needs in order to work. Each dependency has its own dependencies. In our practice case, the booking system uses 38 packages directly. With everything beneath them, there are more than 600.",
       "Almost all of it is open source, and most business software today is built this way. Without it, each company would have to invent the clock, the lock and the envelope again. In a 2024 working paper from Harvard Business School, researchers estimated that companies would have to spend about 3.5 times as much on software if open source didn’t exist. It is an estimate, and it depends on their assumptions. It shows the scale."
     ]},
     {h:"The maintainers", body:[
@@ -901,7 +901,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: which package worries you?", body:[
       {h:"Your turn 2"},
-      "Here is an invented example. The team behind the booking system wants to know if the packages it depends on are healthy. A developer looks at three. Which one worries you most, and what could the team do?",
+      "Imagine that the team behind the booking system wants to know if the packages it depends on are healthy. A developer looks at three. Which one worries you most, and what could the team do?",
       {table:[["Package","What the developer sees"],["A: calendar","Last new version two weeks ago. Nine maintainers. Clear answers to questions"],["B: PDF tickets","Last version four years ago. One maintainer. Last message: “Sorry everyone, no time this year.” 212 open questions"],["C: date names","Last version three years ago. Two maintainers. Six small functions. No open bugs"]]}
     ]},
     {h:"Check Your turn 2", body:[
@@ -1011,8 +1011,8 @@ ICA.addUnit({
       "People call these growing costs **[[it-technical-debt|technical debt]]**. You save time today, and you pay interest in every later change. A little debt can be sensible. Debt that nobody writes down is the problem."
     ]},
     {h:"Practice case: Rule 7", body:[
-      "**Practice case (invented): the price rules of a class-booking system.** The system is modern, and it has an old corner too. The part that calculates prices was written eleven years ago by someone who has since left. It has 14 rules and no notes. A developer wants to replace it, reads the rules one by one, and stops at this one.",
-      {ex:"Rule 7: if the day is Tuesday and the room is Hall 2 and the customer is number 11, subtract 4.00", label:"Practice case (invented): a line from the old price rules, in plain words"},
+      "**Practice case: the price rules of a class-booking system.** The system is modern, and it has an old corner too. The part that calculates prices was written eleven years ago by someone who has since left. It has 14 rules and no notes. A developer wants to replace it, reads the rules one by one, and stops at this one.",
+      {ex:"Rule 7: if the day is Tuesday and the room is Hall 2 and the customer is number 11, subtract 4.00", label:"Practice case: a line from the old price rules, in plain words"},
       "It looks like a mistake or a joke. It would be easy to press the Delete key.",
       "Asking is better. The support worker looks through nine years of messages and finds the answer. Customer 11 is a community hall. On Tuesdays, a group next door uses the shared heating, and Hall 2 gets cold. So the company and the customer had agreed on a lower price. The heating is still shared, and the promise is still valid.",
       {key:"Before you remove something strange, find out why it is there. If you can’t find out, you aren’t ready to remove it."},
@@ -1047,7 +1047,7 @@ ICA.addUnit({
       "After that, your colleague’s idea is a good last step: turn it off on a quiet morning, with a label and a date on it, and keep it for a year. The answer may be small. Perhaps the gray computer only changes the menu screen in the café. But now you know, and the soup on the screen stays right."
     ]},
     {h:"One feature, eight lessons", body:[
-      "You have now followed one invented feature all the way. A customer wrote about a big red button. A developer asked what had happened the last time. The product owner put the need at the top of the list. Two people understood the word *first* differently. A tester looked for strange cases, and one got past everybody. The team went back, told the truth about it, and tried again with three customers.",
+      "You have now followed one practice case all the way. A customer wrote about a big red button. A developer asked what had happened the last time. The product owner put the need at the top of the list. Two people understood the word *first* differently. A tester looked for strange cases, and one got past everybody. The team went back, told the truth about it, and tried again with three customers.",
       "Most software around you was made like this: by people who talk, guess, check, and repair. When you next meet a bug, you know a better sentence than “This is terrible.” You can say what you expected, and what happened."
     ]},
     {h:"Where you’ll see this", body:[

@@ -34,7 +34,7 @@ window.DLAB_PRESETS = [
       {id:"b3", kind:"text", x:72, y:722, w:780, text:"Bring something broken. Leave with it fixed.", font:"inter", weight:400, size:46, lh:1.25, color:"#1d3b3a", align:"left"},
       {id:"b4", kind:"text", x:72, y:930, w:936, text:"Sunday, June 7 · 1 to 4 p.m. · Library hall", font:"inter", weight:600, size:34, lh:1.3, color:"#e07a4d", align:"left"}
     ]}},
-  {id:"article-page", name:"Article page", blurb:"A one-page article with a headline, an image and two columns of text.",
+  {id:"article-page", name:"Article page", blurb:"A one-page practice article with a headline, an image and two columns of text.",
     doc:{fmt:"a4", w:595, h:842, bg:"#ffffff", grid:{cols:6, gutter:14, margin:48, rows:10, baseline:14}, blocks:[
       {id:"b1", kind:"text", x:48, y:52, w:499, text:"CITY LIFE", font:"inter", weight:700, size:9, lh:1.4, color:"#a24a28", align:"left", track:120},
       {id:"b2", kind:"text", x:48, y:70, w:420, text:"Why our street trees matter more than we think", font:"baskervville", weight:700, size:26, lh:1.2, color:"#1b1b1b", align:"left"},

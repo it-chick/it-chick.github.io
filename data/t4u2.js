@@ -90,7 +90,7 @@ ICA.addUnit({
     ]},
     {h:"Keep a search log", body:[
       "A **search log** records every search that mattered. It saves you redoing work, lets you rerun a search months later, and lets you describe your method accurately. Theses and reviews often require one.",
-      {ex:"2026-03-14 · PubMed\n(adolescen* OR teenager*) AND sleep AND smartphone*\nFilters: last 10 years\n312 results · about 30 look relevant\nNext: add \"screen time\" and \"cell phone*\"", label:"One entry in a search log", mono:true},
+      {ex:"2026-03-14 · PubMed\n(adolescen* OR teenager*) AND sleep AND smartphone*\nFilters: last 10 years\n312 results · about 30 look relevant\nNext: add \"screen time\" and \"cell phone*\"", label:"Example: one entry in a search log (practice numbers)", mono:true},
       "Note for each search:",
       {list:[
         "the date and the tool (results change over time, and differ between tools);",
@@ -511,7 +511,7 @@ ICA.addUnit({
         "**OpenAlex**, and subscription databases such as **Scopus** and **Web of Science**, also record which works cite which."
       ]},
       {tip:"A seed paper cited hundreds of times gives too many results to read. Sort or filter the citing papers (by date, or by searching within them for one of your concepts), and start with recent reviews."},
-      {ex:"Seed: a 2016 review of school garden programs\nGoogle Scholar → Cited by → search within the citing articles for “nutrition”\n38 results; 9 look relevant from titles and abstracts\nLog: date, seed, tool, words searched within, 38 found, 9 kept", label:"Example"},
+      {ex:"Seed: a 2016 review of school garden programs\nGoogle Scholar → Cited by → search within the citing articles for “nutrition”\n38 results; 9 look relevant from titles and abstracts\nLog: date, seed, tool, words searched within, 38 found, 9 kept", label:"Example: a chasing log (practice numbers)"},
       "You’ll notice that the **same paper has different citation counts** in different tools. Each tool counts only the citations it can see, from the documents it covers. Google Scholar, which also counts theses, preprints and other web documents, often shows higher numbers than curated databases."
     ]},
     {h:"Citation counts are not quality scores", body:[
@@ -666,7 +666,7 @@ ICA.addUnit({
     ]},
     {h:"Step 3: ask the author", body:[
       "Researchers generally want their work read. The **corresponding author’s** email address is usually on the article’s web page or first page. Many authors are glad to send a copy; what they may share depends on their agreement with the publisher, so don’t take it personally if one can’t.",
-      {ex:"Subject: Request for a copy of your 2024 article on rural clinic wait times\n\nDear Dr. Okafor,\n\nI’m researching access to rural health care and couldn’t get your article “[full title]” ([journal, year, DOI]) through my library. If you’re able to share a copy for my private study, I’d be very grateful.\n\nThank you for your work on this topic.\n\nBest wishes,\nAna Ruiz", label:"A short, polite request (the author and article are invented)", mono:true},
+      {ex:"Subject: Request for a copy of your 2024 article on rural clinic wait times\n\nDear Dr. Okafor,\n\nI’m researching access to rural health care and couldn’t get your article “[full title]” ([journal, year, DOI]) through my library. If you’re able to share a copy for my private study, I’d be very grateful.\n\nThank you for your work on this topic.\n\nBest wishes,\nAna Ruiz", label:"A short, polite request (practice names and article)", mono:true},
       "Some researchers also post papers on academic networking sites such as ResearchGate or Academia.edu. These are commercial sites, and the publisher does not permit every upload there. A copy in the author’s university repository is the safer choice when there is one."
     ]},
     {h:"What not to do", body:[

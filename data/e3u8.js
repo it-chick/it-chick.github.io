@@ -2822,9 +2822,9 @@ ICA.addUnit({id:"e3u8",
          body:["**Answers to Your turn 1.** (a) Please don’t park bicycles here. (b) You don’t have to take off your shoes. (c) You must write your name at the entrance. In each one, the meaning is decided by the last few kana."]},
         {h:"A notice: the pool rules",
          body:[
-            "Notices are for scanning: you rarely read every word. Read the question first, then look for the line that answers it.",
+            "Notices are for scanning: you rarely read every word. Read the question first, then look for the line that answers it. Imagine you see this one at a city pool:",
             {ex:"みどり[市]{し}スポーツセンター　プールのご[利]{り}[用]{よう}について\n・[利]{り}[用]{よう}[時]{じ}[間]{かん}：[午]{ご}[前]{ぜん}9時～[午]{ご}[後]{ご}8時（[月]{げつ}[曜]{よう}[日]{び}は[休]{きゅう}[館]{かん}[日]{び}です）\n・[料]{りょう}[金]{きん}：[大人]{おとな}400[円]{えん}、[中]{ちゅう}[学]{がく}[生]{せい}[以]{い}[下]{か}200円。65[歳]{さい}[以]{い}[上]{じょう}の[方]{かた}は[無]{む}[料]{りょう}です。\n・[小]{しょう}[学]{がく}[生]{せい}[以]{い}[下]{か}のお[子]{こ}さんは、大人といっしょに入ってください。\n・プールの中で食べたり[飲]{の}んだりしないでください。\n・[毎]{まい}[月]{つき}[第]{だい}[一]{いち}[日]{にち}[曜]{よう}[日]{び}の午前は、子ども[水]{すい}[泳]{えい}[教]{きょう}[室]{しつ}のため、[使]{つか}えません。",
-             label:"A notice at a sports center"}
+             label:"Practice text: a notice at a sports center"}
           ]},
         {h:"Scanning the notice for one answer",
          body:[

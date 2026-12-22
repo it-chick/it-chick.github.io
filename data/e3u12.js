@@ -768,7 +768,7 @@ ICA.addUnit({
             "Question first: Hiroyuki-san works on weekdays until 7 p.m., so he is free only on weekends after 12 noon. He can pay up to 2,500 yen in total, and he isn’t studying Japanese. Which class can he take?",
             {
               ex:"みどり[市民]{しみん}センター　春の教室\n\n① はじめての料理教室\n　土曜日　10:00～12:00　[全]{ぜん}4[回]{かい}　3,000円（[材料費]{ざいりょうひ}）　[定員]{ていいん}16名\n② やさしいヨガ\n　水曜日　19:00～20:00　[全]{ぜん}6[回]{かい}　2,400円　[定員]{ていいん}20名\n③ 写真の[撮]{と}り方[入門]{にゅうもん}\n　日曜日　14:00～16:00　[全]{ぜん}4[回]{かい}　2,000円　[定員]{ていいん}12名\n④ 日本語で話そう\n　土曜日　14:00～15:30　[全]{ぜん}8[回]{かい}　[無料]{むりょう}　[定員]{ていいん}15名\n\n※ 料金は[全]{ぜん}[回]{かい}分です。[初回]{しょかい}に[払]{はら}ってください。\n※ [定員]{ていいん}になり[次第]{しだい}、[締]{し}め切ります。\n※ ①はエプロン、③はカメラかスマートフォンを持ってきてください。\n※ ④は日本語を勉強している方のみ[参加]{さんか}できます。",
-              label:"A brochure (about 300 characters)"
+              label:"Practice text: a brochure (about 300 characters)"
             }
           ]
         },
@@ -878,7 +878,7 @@ ICA.addUnit({
             "**A model answer for Your turn 3.**",
             {
               ex:"[日本語]{にほんご}と[英語]{えいご}の[交流会]{こうりゅうかい}\n\n日時：6月14日（土）14:00～16:00\n[場所]{ばしょ}：みどり[市民]{しみん}センター　2[階]{かい}\n[参加費]{さんかひ}：[無料]{むりょう}\n[定員]{ていいん}：20名（[先着順]{せんちゃくじゅん}）\n※ [要]{よう}[予約]{よやく}。6月10日までに[受付]{うけつけ}で[申]{もう}し[込]{こ}んでください。",
-              label:"A model notice"
+              label:"Example: a model notice"
             },
             "Compare yours line by line: every condition a reader needs is there, and each fits in a few words.",
             {key:"Question first, conditions one by one, notes last: in a brochure or a notice, the notes usually decide."}
@@ -3072,7 +3072,7 @@ ICA.addUnit({
             "You want a chatbot to explain this letter. Write the version you would paste.",
             {
               ex:"ペレス・ルイス[様]{さま}\nしおうら[市]{し}みどり町2-14-3\n[在留]{ざいりゅう}カード[番号]{ばんごう}：AB12345678CD\n\n[健康]{けんこう}[診断]{しんだん}のお知らせ\n10月15日までに、[市役所]{しやくしょ}の[窓口]{まどぐち}で[申]{もう}し[込]{こ}んでください。",
-              label:"A letter from the city office (invented)"
+              label:"Practice text: a letter from the city office"
             },
             "A model answer is at the start of the next part."
           ]
@@ -3322,7 +3322,7 @@ ICA.addUnit({
       title:"Easy news and graded readers",
       minutes:55,
       hook:{
-        q:"An easy-news article begins: 「みどり[市]{し}で、使わなくなった電車を図書館にしました。」 What does the first sentence usually give you?",
+        q:"Imagine an easy-news article that begins: 「みどり[市]{し}で、使わなくなった電車を図書館にしました。」 What does the first sentence usually give you?",
         options:["The main facts: who, what and where", "A comment from a reader", "The writer’s opinion", "An advertisement"],
         answer:0,
         reveal:"**The main facts.** News articles put who, what and where in the first sentence, then details and a comment. Easy news is real news rewritten in short sentences and easy words, which makes it ideal daily reading. This lesson reads an easy-news article, then shows how to choose graded readers and climb toward real Japanese."
@@ -3341,10 +3341,10 @@ ICA.addUnit({
             {
               warn:"Since NHK’s online services became NHK ONE in October 2025, the site shows a confirmation screen. You check a box to confirm you have read a notice, and you choose a use (household, business or school) and a region. NHK says this guidance keeps appearing until its contract check is completed. The notice explains two things. Under Japan’s Broadcast Act, a household without a reception contract that uses NHK ONE needs one. Households that already have a contract pay nothing extra. Read the notice and decide for yourself. Graded readers (below) are a good alternative that needs no screen."
             },
-            "Easy news articles follow a pattern: a headline, a first sentence with the main facts (who, what, where), then details and someone’s comment. Here is an invented article in that style:",
+            "Easy news articles follow a pattern: a headline, a first sentence with the main facts (who, what, where), then details and someone’s comment. Imagine this one appeared today:",
             {
               ex:"古い電車を図書館にしました\n\nみどり[市]{し}で、使わなくなった電車を図書館にしました。電車の中には本が500[冊]{さつ}ぐらいあって、子どもたちが[自由]{じゆう}に読むことができます。\n[市]{し}によると、この電車は40年ぐらい町の中を走っていましたが、去年、新しい電車に[変]{か}わりました。「電車を[残]{のこ}してほしい」という[声]{こえ}がたくさんあったため、[市]{し}は図書館にすることにしました。\n図書館に来た小学生は「電車の中で本を読むのは楽しいです」と話していました。図書館は土曜日と日曜日に開いています。",
-              label:"An invented article in the style of easy news"
+              label:"Practice text in the style of easy news"
             }
           ]
         },
@@ -3449,7 +3449,7 @@ ICA.addUnit({
           id:"e3u12-l5-x4",
           after:1,
           type:"mcq",
-          q:"In the invented news article, why did the city make the old train into a library?",
+          q:"In the practice article, why did the city make the old train into a library?",
           options:[
             {t:"Many people asked for the train to be kept", ok:true, why:"「電車を[残]{のこ}してほしい」という[声]{こえ}がたくさんあったため: 〜ため gives the reason."},
             {

@@ -743,16 +743,16 @@ ICA.addUnit({
         "**Length:** Which version is longer? Did the extra words add facts, or only adjectives?",
         "**Biggest change:** What is the single biggest difference, and which lesson does it come from?"
       ]},
-      "If your first version was already strong, that’s fine. Now you can explain **why** it works, so you can do it again. What many people notice is at the start of the next part."
+      "If your first version was already strong, that’s fine. Now you can explain **why** it works, so you can do it again. What you might notice is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      "**What many people notice.**",
+      "**What you might notice.**",
       {list:[
-        "The starting version often has no checkable details, or just one. The final version often has four or more.",
-        "The final version is often a little longer. The extra words are facts, not adjectives.",
-        "Judgment words such as *nice* and *good* are replaced by evidence. When a judgment word stays, such as *friendly*, it now has a reason next to it.",
-        "Many people find that the biggest change comes from lesson 1 (precise details) or lesson 4 (evidence instead of labels).",
-        "Some people notice that their first version used *very* or *really* several times, and the final version doesn’t need them."
+        "Your starting version may have no checkable details, or just one. Your final version may have four or more.",
+        "The final version may be a little longer. The extra words are facts, not adjectives.",
+        "Evidence may replace judgment words such as *nice* and *good*. When a judgment word stays, such as *friendly*, it may now have a reason next to it.",
+        "The biggest change may come from lesson 1 (precise details) or lesson 4 (evidence instead of labels).",
+        "Your first version may use *very* or *really* several times, and your final version may not need them."
       ]},
       "Keep both versions. In Unit 15 you can come back to them for your writing portfolio. The lab keeps your last 20 saved versions, so open Versions and star (★) these two: starred versions are always kept."
     ]},
@@ -775,7 +775,7 @@ ICA.addUnit({
       {t:"“Gentlemen,”", why:"It also assumes that everyone is a man."},
       {t:"“Hi everyone,”", ok:true, why:"It works for any group and sounds friendly and neutral."}
     ]},
-    {id:"w1u3-l5-x3", after:0, type:"mcq", q:"A local news story begins: “A 62-year-old Muslim mother of three won the city’s pharmacist of the year award.” The story is about her work. What is the best revision?", options:[
+    {id:"w1u3-l5-x3", after:0, type:"mcq", q:"Imagine a local news story that begins: “A 62-year-old Muslim mother of three won the city’s pharmacist of the year award.” The story is about her work. What is the best revision?", options:[
       {t:"“Pharmacist Aisha Rahman won the award for her free evening clinics.”", ok:true, why:"It names her and gives the detail that matters: why she won."},
       {t:"Keep everything, because more details always make a news story more precise", why:"Precise details help only when they matter to the point. Here her religion and family don’t."},
       {t:"“A woman won the city’s pharmacist of the year award.”", why:"It still labels her by gender, and it removes the facts that matter."},

@@ -2710,7 +2710,7 @@ ICA.addUnit({
         q:"「バスより[電車]{でんしゃ}のほうが[速]{はや}いです。」 Which is faster?",
         options:["The train", "The bus", "They are the same.", "The sentence doesn’t say."],
         answer:0,
-        reveal:"**The train.** より means “than”, so バスより is “than the bus”. のほうが marks the winner: [電車]{でんしゃ}のほうが[速]{はや}い, “the train is faster”. Many learners pick the bus, because it comes first. In Japanese, word order doesn’t decide the winner; the particles do. This lesson teaches より, のほう and いちばん."
+        reveal:"**The train.** より means “than”, so バスより is “than the bus”. のほうが marks the winner: [電車]{でんしゃ}のほうが[速]{はや}い, “the train is faster”. It’s easy to pick the bus, because it comes first. In Japanese, word order doesn’t decide the winner; the particles do. This lesson teaches より, のほう and いちばん."
       },
       goals:[
         "Compare two or more things with より, のほう and いちばん",
@@ -3871,7 +3871,7 @@ ICA.addUnit({
         ],
         pro:[
           "**A politeness ladder for requests.** From casual to very polite: [待]{ま}って, [待]{ま}ってください, [待]{ま}ってくださいませんか, [待]{ま}っていただけませんか, お[待]{ま}ちいただけませんか. The last two use keigo ([[keigo]]), which N4–N3 and the Academic Japanese units cover. Asking as a question (～ませんか) is softer than an instruction.",
-          "**Permission and obligation at N4.** ～てもかまいません (it’s no problem if…) is a more formal ～てもいいです. ～なくてもいいです means “you don’t have to”, and ～なければなりません means “you must”. Learners often confuse “must not” (～てはいけません) with “don’t have to” (～なくてもいいです): they are very different.",
+          "**Permission and obligation at N4.** ～てもかまいません (it’s no problem if…) is a more formal ～てもいいです. ～なくてもいいです means “you don’t have to”, and ～なければなりません means “you must”. It’s easy to confuse “must not” (～てはいけません) with “don’t have to” (～なくてもいいです): they are very different.",
           "**Signs.** Public signs often use short kanji compounds with [禁止]{きんし} (prohibited): [撮影禁止]{さつえいきんし} (no photography), [立入禁止]{たちいりきんし} (no entry). They are the written equivalents of ～てはいけません, and you will read them long before you need to say them.",
           "**Indirect refusals.** Japanese speakers tend to avoid a direct いいえ in reply to requests. An unfinished ちょっと…, a pause, or an apology usually means no. When you hear one, accept it and don’t press: that is the polite response."
         ]

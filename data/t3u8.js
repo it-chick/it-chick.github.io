@@ -86,7 +86,7 @@ ICA.addUnit({
             },
             "**How this unit works.** The Data Lab runs base R only, so it can’t load the tidyverse. Every tidyverse example is labeled **needs a computer**. Next to it you get the base R way, labeled **Base R**, and every Your turn uses that. The thinking is the same: which rows, which columns, which order. So you can learn the ideas on a phone and use the tidyverse later on a computer.",
             {h:"Your turn 1"},
-            "Open the R scratchpad. Delete the note line in the box. Tap **Copy** on the block below, paste it into the box, then type the two lines under it yourself and press **▶ Run**. This makes the survey from the Data Lab’s challenges: 12 people with their `group`, `age`, weekly study `hours`, test `score` and an `answer` (Yes, No or Unsure).",
+            "Open the R scratchpad. Delete the note line in the box. Tap **Copy** on the block below, paste it into the box, then type the two lines under it yourself and press **▶ Run**. This makes the practice survey from the Data Lab’s challenges: 12 people with their `group`, `age`, weekly study `hours`, test `score` and an `answer` (Yes, No or Unsure).",
             {lab:"dl-scratch", t:"Open the R scratchpad, a blank page for your own R code. To come back, use your browser’s Back button."},
             {
               code:"survey <- read.csv(text = \"id,group,age,hours,score,answer\n1,A,24,3,61,Yes\n2,A,31,5,70,Yes\n3,B,45,2,55,No\n4,B,29,6,78,Yes\n5,A,38,4,66,Unsure\n6,B,52,1,49,No\n7,A,27,7,83,Yes\n8,B,33,5,72,Unsure\n9,A,41,3,60,No\n10,B,36,8,88,Yes\n11,A,22,2,52,No\n12,B,30,6,75,Yes\")",
@@ -1079,7 +1079,7 @@ ICA.addUnit({
       title:"Groups and counts: group_by(), summarize() and count()",
       minutes:85,
       hook:{
-        q:"You want the mean score for each answer in the survey (Yes, No and Unsure). How many rows will the result have?",
+        q:"You want the mean score for each answer in our practice survey (Yes, No and Unsure). How many rows will the result have?",
         options:["1", "3", "6", "12"],
         answer:1,
         reveal:"**3**, one row per answer. The 12 people are split into three piles by their answer. Each pile is boiled down to one number, its mean score, and the three numbers are put together in a small new table. This lesson does that with dplyr’s `group_by()` and `summarize()`, counts with `count()`, and shows the base R twins."
@@ -1393,7 +1393,7 @@ ICA.addUnit({
       title:"Reshaping: wide and long tables",
       minutes:85,
       hook:{
-        q:"A walking club’s table has the columns `name`, `week1`, `week2` and `week3` (km walked). You want a chart with the week along the x-axis. Which column holds the week?",
+        q:"Suppose a walking club’s table has the columns `name`, `week1`, `week2` and `week3` (km walked). You want a chart with the week along the x-axis. Which column holds the week?",
         options:["`week1`", "None yet: the weeks are hidden in the column names", "`name`", "All four columns"],
         answer:1,
         reveal:"**None yet.** “Week” is a variable, but in this table it is spread across three column **names**. Charts, groups and filters need a variable in **one column**. So you first reshape the table: one row per person per week, with a `week` column and a `km` column. This lesson shows how, in the tidyverse and in base R."
@@ -1697,7 +1697,7 @@ ICA.addUnit({
           body:[
             {lead:"Information about one thing is often stored in more than one table. A join puts the matching rows side by side."},
             "Apply task 2 **needs a computer** and is optional.",
-            "A library keeps one table of members and another of visits. Each member’s name and age are stored **once**, in `people`. Each visit is a row in `visits`, with the member’s `id` but not their name. That saves typing and avoids mistakes: if Amara’s age changes, you change one cell, not every visit.",
+            "Imagine a library that keeps one table of members and another of visits. Each member’s name and age are stored **once**, in `people`. Each visit is a row in `visits`, with the member’s `id` but not their name. That saves typing and avoids mistakes: if Amara’s age changes, you change one cell, not every visit.",
             "To answer “how long are Mei’s visits?”, you need both tables. A **[[join]]** combines them: it pairs each row of one table with the rows of the other that have the same value in a **key** column. Here `id` is the key. A key is a column that identifies whose row it is. In `people`, each id appears only once.",
             "You may know this idea from spreadsheets, where a lookup formula finds a value in another table. Unit 10 covers joins in SQL in full ({{sql-joins}}). This lesson does them in R.",
             {h:"Your turn 1"},
@@ -2051,7 +2051,7 @@ ICA.addUnit({
               label:"R with the tidyverse · needs a computer"
             },
             "Choose `binwidth` yourself for a histogram: the default of 30 bins rarely suits your data, and the shape can change with it ([[bin-width|Unit 5]]). `geom_bar()` counts the rows for you: the Yes bar is 6 high, No 4 and Unsure 2. If you have already counted, use `geom_col()`, which draws the y values you give it: `ggplot(answers, aes(x = answer, y = n)) + geom_col()`.",
-            "Lines need long data with a time column, such as the walking club after Lesson 5’s reshaping, with `week` as a number. Then `ggplot(long, aes(x = week, y = km, color = name)) + geom_line()` draws the lines. Mapping `color = name` also tells ggplot2 to draw one line per person. Without it, ggplot2 would join all nine points into one zigzag."
+            "Lines need long data with a time column, such as our practice walking club after Lesson 5’s reshaping, with `week` as a number. Then `ggplot(long, aes(x = week, y = km, color = name)) + geom_line()` draws the lines. Mapping `color = name` also tells ggplot2 to draw one line per person. Without it, ggplot2 would join all nine points into one zigzag."
           ]
         },
         {
@@ -2248,12 +2248,12 @@ ICA.addUnit({
             "The ggplot2 code **needs a computer**; every Your turn uses base R in the Data Lab. Apply task 2 needs a computer and is optional.",
             "In ggplot2, **`labs()`** sets all the text labels in one place:",
             {
-              code:"p <- ggplot(survey,\n  aes(x = hours, y = score, color = group, shape = group)) +\n  geom_point(size = 3) +\n  labs(\n    title = \"More study, higher scores\",\n    subtitle = \"12 people, invented survey data\",\n    x = \"Hours of study per week\",\n    y = \"Test score\",\n    color = \"Group\", shape = \"Group\",\n    caption = \"Data: survey.csv (invented)\",\n    alt = \"Scatterplot: test scores rise with weekly study hours in both groups.\"\n  )\np",
+              code:"p <- ggplot(survey,\n  aes(x = hours, y = score, color = group, shape = group)) +\n  geom_point(size = 3) +\n  labs(\n    title = \"More study, higher scores\",\n    subtitle = \"12 people, practice survey data\",\n    x = \"Hours of study per week\",\n    y = \"Test score\",\n    color = \"Group\", shape = \"Group\",\n    caption = \"Data: survey.csv (practice)\",\n    alt = \"Scatterplot: test scores rise with weekly study hours in both groups.\"\n  )\np",
               lang:"r",
               label:"R with the tidyverse · needs a computer"
             },
             {
-              fig:"<svg viewBox=\"0 0 340 330\"><text x=\"14\" y=\"22\">More study, higher scores</text><text class=\"s\" x=\"200\" y=\"22\">← title (the point)</text><text class=\"s\" x=\"14\" y=\"42\">12 people, invented survey data</text><text class=\"s\" x=\"226\" y=\"42\">← subtitle</text><path class=\"d-ink\" d=\"M60 60 L60 220 L320 220\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-lup\" cx=\"80\" cy=\"190\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M100 174 L106 185 L94 185 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"130\" cy=\"170\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M150 144 L156 155 L144 155 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"170\" cy=\"160\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M190 124 L196 135 L184 135 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"210\" cy=\"120\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M230 129 L236 140 L224 140 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"250\" cy=\"110\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M270 89 L276 100 L264 100 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"290\" cy=\"90\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M305 74 L311 85 L299 85 Z\" stroke-width=\"1.5\"/><text class=\"s\" x=\"190\" y=\"242\" text-anchor=\"middle\">Hours of study per week ← x label</text><text class=\"s\" x=\"40\" y=\"140\" text-anchor=\"middle\" transform=\"rotate(-90 40 140)\">Test score ← y label</text><circle class=\"d-lup\" cx=\"96\" cy=\"266\" r=\"5\" stroke-width=\"1.5\"/><text class=\"s\" x=\"106\" y=\"270\">A</text><path class=\"d-gold\" d=\"M136 260 L142 271 L130 271 Z\" stroke-width=\"1.5\"/><text class=\"s\" x=\"148\" y=\"270\">B</text><text class=\"s\" x=\"14\" y=\"270\">Group:</text><text class=\"s\" x=\"176\" y=\"270\">← legend: color and shape</text><text class=\"s\" x=\"14\" y=\"298\">Data: survey.csv (invented)</text><text class=\"s\" x=\"200\" y=\"298\">← caption</text><text class=\"s\" x=\"14\" y=\"322\">Alt text is stored too, for screen readers.</text></svg>",
+              fig:"<svg viewBox=\"0 0 340 330\"><text x=\"14\" y=\"22\">More study, higher scores</text><text class=\"s\" x=\"200\" y=\"22\">← title (the point)</text><text class=\"s\" x=\"14\" y=\"42\">12 people, practice survey data</text><text class=\"s\" x=\"226\" y=\"42\">← subtitle</text><path class=\"d-ink\" d=\"M60 60 L60 220 L320 220\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-lup\" cx=\"80\" cy=\"190\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M100 174 L106 185 L94 185 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"130\" cy=\"170\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M150 144 L156 155 L144 155 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"170\" cy=\"160\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M190 124 L196 135 L184 135 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"210\" cy=\"120\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M230 129 L236 140 L224 140 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"250\" cy=\"110\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M270 89 L276 100 L264 100 Z\" stroke-width=\"1.5\"/><circle class=\"d-lup\" cx=\"290\" cy=\"90\" r=\"5\" stroke-width=\"1.5\"/><path class=\"d-gold\" d=\"M305 74 L311 85 L299 85 Z\" stroke-width=\"1.5\"/><text class=\"s\" x=\"190\" y=\"242\" text-anchor=\"middle\">Hours of study per week ← x label</text><text class=\"s\" x=\"40\" y=\"140\" text-anchor=\"middle\" transform=\"rotate(-90 40 140)\">Test score ← y label</text><circle class=\"d-lup\" cx=\"96\" cy=\"266\" r=\"5\" stroke-width=\"1.5\"/><text class=\"s\" x=\"106\" y=\"270\">A</text><path class=\"d-gold\" d=\"M136 260 L142 271 L130 271 Z\" stroke-width=\"1.5\"/><text class=\"s\" x=\"148\" y=\"270\">B</text><text class=\"s\" x=\"14\" y=\"270\">Group:</text><text class=\"s\" x=\"176\" y=\"270\">← legend: color and shape</text><text class=\"s\" x=\"14\" y=\"298\">Data: survey.csv (practice)</text><text class=\"s\" x=\"200\" y=\"298\">← caption</text><text class=\"s\" x=\"14\" y=\"322\">Alt text is stored too, for screen readers.</text></svg>",
               alt:"A sketch of a finished scatterplot with each part labeled. The title, “More study, higher scores”, states the point. A subtitle gives the data. The x and y axis labels name the measures. A legend at the bottom shows group A as circles and group B as triangles. A caption names the data source, and alt text is stored for screen readers.",
               cap:"The parts `labs()` sets, on a finished chart."
             },
@@ -2278,7 +2278,7 @@ ICA.addUnit({
               label:"Copy this (the data, from Lesson 1)"
             },
             {
-              code:"counts <- table(survey$answer)\nbarplot(counts,\n  main = \"Half the group answered Yes\",\n  sub = \"12 people, invented survey data\",\n  xlab = \"Answer\", ylab = \"Number of people\",\n  ylim = c(0, 7))",
+              code:"counts <- table(survey$answer)\nbarplot(counts,\n  main = \"Half the group answered Yes\",\n  sub = \"12 people, practice survey data\",\n  xlab = \"Answer\", ylab = \"Number of people\",\n  ylim = c(0, 7))",
               lang:"r",
               label:"Type this"
             },
@@ -2493,7 +2493,7 @@ ICA.addUnit({
       title:"Reproducible reports with Quarto",
       minutes:85,
       hook:{
-        q:"Sione’s report quotes a mean score of 67.4, typed in by hand, along with a pasted chart. Then two late survey responses arrive. With a Quarto report, what does updating the numbers and chart take?",
+        q:"Suppose Sione’s report quotes a mean score of 67.4, typed in by hand, along with a pasted chart. Then two late survey responses arrive. With a Quarto report, what does updating the numbers and chart take?",
         options:[
           "Retyping every number and re-pasting every chart",
           "Rendering the report again: the code recomputes every number and redraws every chart",
@@ -2743,7 +2743,7 @@ ICA.addUnit({
       title:"Checking AI-made statistics, code and charts",
       minutes:120,
       hook:{
-        q:"Priya pastes her 12-person survey into an AI chatbot that has no tool for running code, and asks for the mean score. It replies: “The mean score is 68.2.” Where did that number come from?",
+        q:"Imagine Priya pastes her 12-person survey into an AI chatbot that has no tool for running code, and asks for the mean score. It replies: “The mean score is 68.2.” Where did that number come from?",
         options:[
           "It added the 12 scores and divided by 12, as a calculator would",
           "It wrote a likely-looking answer; without running code, no calculation is guaranteed",
@@ -2784,7 +2784,7 @@ ICA.addUnit({
             },
             "The pattern: an assistant knows what code *usually* looks like, not what *your* file contains. It doesn’t know that 99 means “no answer”, that one person has three rows, or that before and after scores come from the same people. It can also invent functions and arguments (Track 2, Unit 11 covers AI code in general: {{ai-code-review}}).",
             {
-              warn:"Think before you paste. Data about people (names, health, grades) may not be yours to upload to an outside service. Follow your organization’s rules. Give the assistant only the column names or invented sample rows, and run the code on the real data yourself."
+              warn:"Think before you paste. Data about people (names, health, grades) may not be yours to upload to an outside service. Follow your organization’s rules. Give the assistant only the column names or a few made-up sample rows, and run the code on the real data yourself."
             },
             {key:"The assistant drafts; you verify. Responsibility for every number stays with you."}
           ]
@@ -2793,7 +2793,7 @@ ICA.addUnit({
           h:"Test the code on a small known case",
           body:[
             {lead:"The fastest way to catch wrong code is to run it on data so small that you already know the answer."},
-            "Amara asks an assistant for base R that shows, for each group, the share of people giving each answer. It replies:",
+            "Imagine Amara asks an assistant for base R that shows, for each group, the share of people giving each answer. It replies:",
             {code:"tab <- table(survey$group, survey$answer)\nprop.table(tab)", lang:"r", label:"Base R · AI-written"},
             {code:"   \n            No     Unsure        Yes\n  A 0.16666667 0.08333333 0.25000000\n  B 0.16666667 0.08333333 0.25000000", lang:"txt", label:"Output"},
             "It runs, and “a quarter of group A said Yes” sounds believable. Before trusting it, Amara makes a **[[known-case-test|known case]]**: four rows where she knows the answer. Group A has one Yes and one No (50% Yes); group B has two Yes (100%).",
@@ -2822,13 +2822,13 @@ ICA.addUnit({
               label:"Type these (after the test lines)"
             },
             {ex:"   \n      No  Yes\n  A 0.25 0.25\n  B 0.00 0.50\n   \n     No Yes\n  A 0.5 0.5\n  B 0.0 1.0", label:"Expected output", mono:true},
-            "Only the second matches the answers you worked out by hand: A 50% Yes, B 100%. Now run the fixed line on the real survey: `prop.table(table(survey$group, survey$answer), margin = 1)`. Expected: Yes is 0.5 in both groups."
+            "Only the second matches the answers you worked out by hand: A 50% Yes, B 100%. Now run the fixed line on the full practice survey: `prop.table(table(survey$group, survey$answer), margin = 1)`. Expected: Yes is 0.5 in both groups."
           ]
         },
         {
           h:"Silent failures: missing values, joins and translations",
           body:[
-            "Code can pass a tidy test and still fail on real data, often as a **[[silent-failure|silent failure]]**: no error, wrong answer. After each step, check the rows (`nrow()`), the missing values (`colSums(is.na(survey))`) and the ranges (`range()`). Suppose person 5 left their score blank. Nobody did in this survey, so the second line below makes it blank on purpose:",
+            "Code can pass a tidy test and still fail on real data, often as a **[[silent-failure|silent failure]]**: no error, wrong answer. After each step, check the rows (`nrow()`), the missing values (`colSums(is.na(survey))`) and the ranges (`range()`). Suppose person 5 left their score blank. Nobody did in our practice survey, so the second line below makes it blank on purpose:",
             {
               code:"survey$score[survey$id == 5] <- NA\nnrow(survey)\ncolSums(is.na(survey))\nmean(survey$score)\nmean(survey$score, na.omit = TRUE)\nmean(survey$score, na.rm = TRUE)",
               lang:"r",
@@ -2855,7 +2855,7 @@ ICA.addUnit({
           body:[
             {lead:"When an assistant reports a statistic, ask where the number came from, whether the method fits, and what the words claim."},
             "**1. Made-up or miscalculated numbers.** A number with no code behind it is a guess until you recompute it. Ask for the code, run it yourself, and check that numbers agree: shares that add to 100%, counts that match the rows, a mean inside the data’s range.",
-            "**2. The wrong test.** Assistants match tests to words in your prompt; they can’t see how the data were collected. Six people took a 25-point quiz before and after a workshop. An assistant wrote `t.test(after, before)`, which treats the two columns as unrelated groups. Each pair is the same person, so the test should be [[paired-t-test|paired]] ({{t-tests}}):",
+            "**2. The wrong test.** Assistants match tests to words in your prompt; they can’t see how the data were collected. Imagine six people took a 25-point quiz before and after a workshop. An assistant might write `t.test(after, before)`, which treats the two columns as unrelated groups. Each pair is the same person, so the test should be [[paired-t-test|paired]] ({{t-tests}}):",
             {
               code:"before <- c(12, 15, 9, 20, 14, 11)\nafter  <- c(14, 16, 11, 23, 15, 13)\nt.test(after, before)$p.value\nt.test(after, before, paired = TRUE)$p.value",
               lang:"r",
@@ -2887,7 +2887,7 @@ ICA.addUnit({
           h:"AI-made charts",
           body:[
             {lead:"Chart code can run perfectly and still mislead. Check what each bar or point stands for before you look at the shape."},
-            "Asked for “a bar chart of the mean score in each group”, an assistant wrote:",
+            "Asked for “a bar chart of the mean score in each group”, an assistant might write:",
             {code:"ggplot(survey, aes(x = group, y = score)) +\n  geom_col()", lang:"r", label:"R with the tidyverse · needs a computer"},
             "`geom_col()` draws values as they are. When several rows share an x position, it **stacks** them. So each bar is six scores piled up: 392 for A and 417 for B, on a test out of 100. The axis shows the problem, if you read it. Summarize first (Lesson 4), then draw:",
             {
@@ -2953,7 +2953,7 @@ ICA.addUnit({
             },
             {
               ex:"2026-11-20 · AI assistant (model name as shown in the app)\nAsked: base R for the share of each answer per group\nGot: prop.table(tab), which divides by the whole table\nTested: 4-row known case; fixed with margin = 1\nChecked: each row sums to 1; A matches a hand count (3/6)\nVersions: R 4.6.0 (Data Lab)",
-              label:"An AI log entry · plain text: write it in any notes app, on a phone or a computer",
+              label:"A practice AI log entry · plain text: write it in any notes app, on a phone or a computer",
               mono:true
             },
             "Then **disclose**. Many journals, universities and courses now have rules on saying how you used AI tools, and some workplaces do too. The ICMJE is a group whose recommendations many medical journals follow. It says journals should ask authors at submission whether and how they used AI. It says a chatbot can’t be an author. It also says the humans are responsible for checking its output. Rules vary, so check yours ({{ai-research-policies}}, [[ai-disclosure]]). One plain sentence is often enough: “An AI assistant (name and version) drafted the R code for Table 1; we tested it on a known case, corrected one error and checked every result.”",
@@ -4895,7 +4895,7 @@ ICA.addUnit({
       id:"t3u8-q53",
       lesson:"t3u8-l6",
       level:3,
-      q:"An assistant’s summary cites “Okafor & Lin (2021), *Journal of Data Habits* 14(2)” with a DOI. What’s the best check before Hana cites it?",
+      q:"Suppose an assistant’s summary cites “Okafor & Lin (2021), *Journal of Data Habits* 14(2)” with a DOI. What’s the best check before Hana cites it?",
       options:[
         {
           t:"Ask the assistant to confirm that the paper is real",

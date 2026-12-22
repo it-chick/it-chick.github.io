@@ -45,7 +45,7 @@ ICA.addUnit({
       ]},
       {key:"The UN is not a world government. It has no army of its own, it can’t tax anyone, and it can only do what its member states allow. In the language of {{anarchy-ir}}, it works inside anarchy rather than ending it."},
       {h:"Your turn 1"},
-      "Use Article 2 and its two exceptions. In your notes, write **allowed** or **not allowed** for each invented case, with the reason. The answers are at the start of the next part.",
+      "Use Article 2 and its two exceptions. In your notes, write **allowed** or **not allowed** for each practice case, with the reason. The answers are at the start of the next part.",
       {ol:[
         "Country A’s army is attacked across the border, and A fights back to defend itself.",
         "Country B sends troops into its neighbor because the neighbor insulted B’s leader.",
@@ -77,9 +77,9 @@ ICA.addUnit({
       "The General Assembly is the most representative body. Tuvalu’s vote counts the same as India’s. But most of its resolutions are **recommendations**. They can carry great political weight, and some have shaped international law, but they do not bind states.",
       "The exception is the UN’s own business, such as the budget. Members must pay what the Assembly decides (Article 17).",
       "How many votes does a resolution need? Under Article 18, “important questions” need **two-thirds of the members present and voting**. Examples are recommendations on peace and security, elections to other organs and the budget. Other questions need a simple majority. A state that **abstains** (is present but votes neither yes nor no) does not count as “voting”. Many resolutions pass without any vote, by consensus.",
-      {ex:"A resolution on an important question gets 120 yes votes, 30 no votes and 40 abstentions.\nThe states “present and voting” are 120 + 30 = 150. The abstentions are left out.\nTwo-thirds of 150 is 100. It got 120 yes votes, so it passes.\nShare of yes votes: 120 ÷ 150 × 100 = 80%.", label:"Example: an Assembly vote (invented figures)"},
+      {ex:"A resolution on an important question gets 120 yes votes, 30 no votes and 40 abstentions.\nThe states “present and voting” are 120 + 30 = 150. The abstentions are left out.\nTwo-thirds of 150 is 100. It got 120 yes votes, so it passes.\nShare of yes votes: 120 ÷ 150 × 100 = 80%.", label:"Example: an Assembly vote (practice figures)"},
       {h:"Your turn 2"},
-      "Another invented resolution on an important question gets **141** yes votes, **7** no votes and **32** abstentions. Work out the share of yes votes among those voting. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=141+7` and tap **Enter**. Expected: **148**. In A2 type `=141/A1*100`. Round to one decimal place. Always start with `=`. Tap **Back to the lesson** to return. Then write in your notes: does it pass, and does it bind the states? The answer is at the start of the next part.",
+      "Another practice resolution on an important question gets **141** yes votes, **7** no votes and **32** abstentions. Work out the share of yes votes among those voting. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Tap A1, type `=141+7` and tap **Enter**. Expected: **148**. In A2 type `=141/A1*100`. Round to one decimal place. Always start with `=`. Tap **Back to the lesson** to return. Then write in your notes: does it pass, and does it bind the states? The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: a General Assembly vote (practice sheet)"}
     ]},
     {h:"The Secretariat and the wider UN family", body:[
@@ -93,7 +93,7 @@ ICA.addUnit({
       "Some agencies are older than the UN. The International Telecommunication Union (ITU) dates from 1865, and the Universal Postal Union (UPU) from 1874. They touch daily life in small ways. A postcard crosses borders under UPU rules. Phones and satellites share radio frequencies coordinated through the ITU.",
       {tip:"When a news story says “the UN said…”, ask which part of the UN. Was it the Secretary-General, the Security Council, the General Assembly, an agency like WHO, or an independent expert? They have very different powers."},
       {h:"Your turn 3"},
-      "Read four invented headlines. In your notes, write which part of the UN acted, and whether the decision **binds** states or is **advice or a recommendation**. The answers are at the start of the next part.",
+      "Read four imaginary headlines. In your notes, write which part of the UN acted, and whether the decision **binds** states or is **advice or a recommendation**. The answers are at the start of the next part.",
       {ol:[
         "“UN health body issues new guidance on a virus.”",
         "“UN Council orders arms embargo on Country X under Chapter VII.”",
@@ -133,7 +133,7 @@ ICA.addUnit({
       ["International Court of Justice","Settles legal disputes between states","The ICJ in The Hague hears cases between states, not individuals."],
       ["Trusteeship Council","Supervised territories moving toward self-rule, now suspended","It suspended work in 1994 when Palau, the last trust territory, became independent."]
     ]},
-    {id:"e2u23-l1-x9", after:5, type:"number", q:"An invented General Assembly resolution on an important question gets 90 yes votes, 50 no votes and 50 abstentions. What percentage of the members present and voting said yes? Round to one decimal place.", answer:64.3, tol:0.1, unit:"%", why:"Abstentions don’t count as voting, so those voting are 90 + 50 = 140. Then 90 ÷ 140 × 100 = **64.3%**. That is less than two-thirds (66.7%), so the resolution **fails**, even though more states voted yes than no.", wrongs:[
+    {id:"e2u23-l1-x9", after:5, type:"number", q:"Suppose a General Assembly resolution on an important question gets 90 yes votes, 50 no votes and 50 abstentions. What percentage of the members present and voting said yes? Round to one decimal place.", answer:64.3, tol:0.1, unit:"%", why:"Abstentions don’t count as voting, so those voting are 90 + 50 = 140. Then 90 ÷ 140 × 100 = **64.3%**. That is less than two-thirds (66.7%), so the resolution **fails**, even though more states voted yes than no.", wrongs:[
       {v:47.4, tol:0.1, why:"That divides by 190, which counts the abstentions. Under Article 18, abstaining states are not “present and voting”, so divide by 90 + 50 = 140."},
       {v:35.7, tol:0.1, why:"That is the share of **no** votes (50 ÷ 140). The question asks for the yes share: 90 ÷ 140."},
       {v:180, tol:0.5, why:"That divides 90 by 50. The yes share is yes votes divided by everyone voting: 90 ÷ (90 + 50) × 100."}
@@ -200,7 +200,7 @@ ICA.addUnit({
       ]},
       "The Council also sets up peace operations, which you will meet in Unit 24 as {{peacekeeping}}. The soldiers wear blue helmets, but they belong to national armies lent to the UN. The Charter planned agreements that would give the Council its own forces (Article 43), but they were never made.",
       {h:"Your turn 2"},
-      "In your notes, write **Chapter VI** or **Chapter VII** for each invented Council action. The answers are at the start of the next part.",
+      "In your notes, write **Chapter VI** or **Chapter VII** for each imaginary Council action. The answers are at the start of the next part.",
       {ol:[
         "The Council asks two governments to start talks and offers a mediator.",
         "The Council decides a war is a threat to the peace and bans all arms sales to both sides.",
@@ -234,7 +234,7 @@ ICA.addUnit({
         ["Least developed countries pay no more than","0.01%"],
         ["Lowest share anyone pays (the floor)","0.001%"]
       ]},
-      {ex:"Imagine the regular budget for a year is US$3,000 million (invented figure).\nThe US share: 22% of 3,000 = 0.22 × 3,000 = US$660 million.\nThe floor: 0.001% of 3,000 = 0.00001 × 3,000 = US$0.03 million, or US$30,000.", label:"Example: assessed shares"}
+      {ex:"Imagine the regular budget for a year is US$3,000 million.\nThe US share: 22% of 3,000 = 0.22 × 3,000 = US$660 million.\nThe floor: 0.001% of 3,000 = 0.00001 × 3,000 = US$0.03 million, or US$30,000.", label:"Example: assessed shares"}
     ]},
     {h:"Voluntary money and influence", body:[
       "Peacekeeping has a separate, larger budget. Much of the rest of the UN system runs on **voluntary contributions**, often earmarked (set aside) by donors for particular projects. This gives big donors extra influence over priorities. When large contributors pay late or cut voluntary funding, programs shrink. In 2025, during a serious cash shortage, the Secretary-General launched a reform and cost-cutting effort called **UN80**, after the UN’s 80th anniversary.",
@@ -288,7 +288,7 @@ ICA.addUnit({
       {t:"five permanent members are China, France, Russia, the United Kingdom and the United States.", flag:false, why:"Correct. These are the P5."},
       "”"
     ]},
-    {id:"e2u23-l1-x5", after:4, type:"number", q:"Imagine (invented figures) that the UN regular budget for a year is US$3,200 million. A country’s assessed share is 0.5%. How much does it owe, in millions of US dollars?", answer:16, tol:0.01, unit:"million US$", why:"0.5% means 0.5 ÷ 100 = 0.005. Then 0.005 × 3,200 million = 16 million US dollars.", wrongs:[
+    {id:"e2u23-l1-x5", after:4, type:"number", q:"Imagine (practice figures) that the UN regular budget for a year is US$3,200 million. A country’s assessed share is 0.5%. How much does it owe, in millions of US dollars?", answer:16, tol:0.01, unit:"million US$", why:"0.5% means 0.5 ÷ 100 = 0.005. Then 0.005 × 3,200 million = 16 million US dollars.", wrongs:[
       {v:1600, tol:0.5, why:"That multiplies by 0.5 instead of 0.5%. A percentage must be divided by 100 first: 0.5% = 0.005."},
       {v:160, tol:0.5, why:"That uses 5% (0.05) instead of 0.5% (0.005). Check the decimal point."},
       {v:1.6, tol:0.01, why:"That uses 0.05% (0.0005). 0.5% is ten times larger: 0.005 × 3,200 = 16."}
@@ -332,7 +332,7 @@ ICA.addUnit({
       ]},
       "The UN Charter welcomes this. Chapter VIII encourages “regional arrangements” to settle local disputes peacefully. But it keeps the Security Council in charge of any use of force.",
       {h:"Your turn 1"},
-      "Here are five invented news items. In your notes, write the main reason for regional cooperation that each one shows: trade, peace, voice, shared problems or identity. The answers are at the start of the next part.",
+      "Here are five imaginary news items. In your notes, write the main reason for regional cooperation that each one shows: trade, peace, voice, shared problems or identity. The answers are at the start of the next part.",
       {ol:[
         "Four river states agree to share data on floods.",
         "A regional group speaks with one voice at a world trade meeting.",
@@ -350,8 +350,8 @@ ICA.addUnit({
       ]},
       "Most organizations mix the two. The European Union is the most supranational. Most others are mainly intergovernmental.",
       {h:"Your turn 2"},
-      "Read this invented organization. In your notes, write whether each feature is **intergovernmental** or **supranational**, and then say which design the organization mainly has. The answer is at the start of the next part.",
-      {ex:"The Riverland Union\n1. Leaders meet twice a year and decide by consensus.\n2. A small secretariat books rooms and writes reports.\n3. A Riverland Court can rule that a member broke the union’s fishing rules, and its rulings bind.\n4. Any member can leave with six months’ notice.", label:"Your turn 2: an invented organization"}
+      "Read about this imaginary organization. In your notes, write whether each feature is **intergovernmental** or **supranational**, and then say which design the organization mainly has. The answer is at the start of the next part.",
+      {ex:"The Riverland Union\n1. Leaders meet twice a year and decide by consensus.\n2. A small secretariat books rooms and writes reports.\n3. A Riverland Court can rule that a member broke the union’s fishing rules, and its rulings bind.\n4. Any member can leave with six months’ notice.", label:"Your turn 2: an imaginary organization"}
     ]},
     {h:"A ladder of economic integration", body:[
       "**Answer to Your turn 2.** (1) Intergovernmental: consensus lets each government block. (2) Intergovernmental: the secretariat serves governments and makes no rules. (3) Supranational: a court above the states with binding rulings. (4) Intergovernmental: states keep control of membership. So the Riverland Union is **mainly intergovernmental**, with one supranational part, the court.",
@@ -363,7 +363,7 @@ ICA.addUnit({
       "A [[customs-union|customs union]] solves the problem another way. Members agree on one common tariff on goods from outside, so every door costs the same. But then they must negotiate trade deals with outsiders together. A [[common-market|common market]] adds free movement of services, money and people. A [[monetary-union|monetary union]] adds a shared currency.",
       {tip:"The steps describe economics, not success. A free trade area that works well is not a “failed” common market. Members choose the depth they want."},
       {h:"Your turn 3"},
-      "Invented figures. Countries P and Q have a free trade area but no rules of origin. P charges a 4% tariff on car parts from outside; Q charges 12%. An importer wants to sell US$10,000 of foreign car parts in Q. How much tariff does it save by bringing them in through P? Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=10000*12/100` and tap **Enter**. In A2 type `=10000*4/100`. In A3 type `=A1-A2`. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
+      "Practice figures. Countries P and Q have a free trade area but no rules of origin. P charges a 4% tariff on car parts from outside; Q charges 12%. An importer wants to sell US$10,000 of foreign car parts in Q. How much tariff does it save by bringing them in through P? Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=10000*12/100` and tap **Enter**. In A2 type `=10000*4/100`. In A3 type `=A1-A2`. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 3: the cheapest door (practice sheet)"}
     ]},
     {h:"The European Union: pooling sovereignty", body:[
@@ -621,7 +621,7 @@ ICA.addUnit({
         "**Treaties must be kept in good faith.** Lawyers call this *pacta sunt servanda* (Latin for “agreements must be kept”). The 1969 Vienna Convention on the Law of Treaties writes it down."
       ]},
       {h:"Your turn 1"},
-      "Invented facts. The Lake Treaty bans very small fishing nets. Arland and Belmar joined it. Corva signed it but never ratified it (approved it at home). Dunia never signed. In your notes, write whether each state is **bound by the treaty** or **not bound**, and why. The answers are at the start of the next part."
+      "Imagine a Lake Treaty that bans very small fishing nets. Arland and Belmar joined it. Corva signed it but never ratified it (approved it at home). Dunia never signed. In your notes, write whether each state is **bound by the treaty** or **not bound**, and why. The answers are at the start of the next part."
     ]},
     {h:"Customary law", body:[
       "**Answers to Your turn 1.** Arland and Belmar: bound, because they are parties. Corva: not bound yet; signing is usually only a step (the last part of this lesson explains). Dunia: not bound by the treaty, because it never agreed. (Dunia could still be bound by the same rule if it becomes custom, as this part explains.)",
@@ -633,7 +633,7 @@ ICA.addUnit({
       "Custom binds all states, not only those that helped form it (with narrow exceptions).",
       {ex:"For centuries, states treated foreign ambassadors as immune from arrest, and they did so because they believed they had to. That was customary law long before the 1961 Vienna Convention on Diplomatic Relations wrote it down.\nBy contrast, ships dipping their flags to salute each other is a courtesy. States do it, but nobody thinks it is legally required, so it is not custom.", label:"Example: custom or courtesy?"},
       {h:"Your turn 2"},
-      "In your notes, write **custom**, **courtesy** or **not clear** for each invented practice, with the reason. The answers are at the start of the next part.",
+      "In your notes, write **custom**, **courtesy** or **not clear** for each imaginary practice, with the reason. The answers are at the start of the next part.",
       {ol:[
         "For 80 years, almost all states have let foreign ships pass peacefully through their coastal waters, and they say they must allow it.",
         "Leaders usually send flowers when another country celebrates its national day. Nobody says it is required.",
@@ -661,7 +661,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn: is the River Treaty in force?", body:[
       {h:"Your turn 3"},
-      "Invented figures, and a different treaty with different states. The **River Treaty** enters into force when **at least four** states that together catch **at least 60%** of the river’s fish have ratified it. Read the table.",
+      "Practice figures, and a different treaty with different states. The **River Treaty** enters into force when **at least four** states that together catch **at least 60%** of the river’s fish have ratified it. Read the table.",
       {table:[
         ["State","Share of the catch","Status"],
         ["Galen","25%","Ratified"],
@@ -753,7 +753,7 @@ ICA.addUnit({
         "**Habit and identity**: officials are trained in the rules and see following them as what a respectable state does."
       ]},
       {h:"Your turn 1"},
-      "In your notes, write the main reason for compliance that each invented case shows. The answers are at the start of the next part.",
+      "In your notes, write the main reason for compliance that each practice case shows. The answers are at the start of the next part.",
       {ol:[
         "A country’s top court tells a ministry to follow a treaty that parliament made part of national law.",
         "Pilots everywhere use the same English radio phrases, because mix-ups would be dangerous for everyone.",
@@ -774,7 +774,7 @@ ICA.addUnit({
         ["Critical and postcolonial views","Much international law was made when most of the world was colonized, and it is enforced selectively. Scholars of **Third World Approaches to International Law** (TWAIL), such as Antony Anghie, trace these roots. They also show how newer states used law to win independence and rights."]
       ]},
       {h:"Your turn 2"},
-      "Read two invented quotes. In your notes, write which lens each one uses, and one piece of evidence that each speaker could point to. You can use the speaker’s own example, or the hook at the start of this lesson. The next part tells the full story of the 1986 case. The answers are at the start of the next part.",
+      "Read two practice quotes. In your notes, write which lens each one uses, and one piece of evidence that each speaker could point to. You can use the speaker’s own example, or the hook at the start of this lesson. The next part tells the full story of the 1986 case. The answers are at the start of the next part.",
       {ex:"Speaker 1: “The ICJ ruled against a superpower in 1986, and the superpower ignored the ruling. Law bends to power.”\nSpeaker 2: “Even governments that break the rules deny they are breaking them. They argue in legal terms because they want to be seen as lawful.”", label:"Your turn 2: two views"}
     ]},
     {h:"Two courts in The Hague", body:[
@@ -802,7 +802,7 @@ ICA.addUnit({
       "Before the ICC existed, the Security Council set up two temporary courts. One was for the former Yugoslavia (1993), the other for Rwanda (1994).",
       "The AU and others criticized the ICC’s early focus on African situations. Defenders note that the African governments concerned referred several of those cases to the Court themselves, and that it has since opened investigations on other continents. Critics also point to long, costly trials and to warrants that are not carried out. Supporters point to convictions, for example for using child soldiers.",
       {h:"Your turn 3"},
-      "Read this invented opinion. In your notes, write (a) the main **claim**, (b) the **evidence** the writer gives, and (c) one fact from this lesson that the writer leaves out. The answers are at the start of the next part.",
+      "Read this practice opinion. In your notes, write (a) the main **claim**, (b) the **evidence** the writer gives, and (c) one fact from this lesson that the writer leaves out. The answers are at the start of the next part.",
       {ex:"“The ICC is unfair to Africa. For its first ten years, almost all its cases came from African countries. That proves the Court picks on African leaders.”", label:"Your turn 3: an opinion"}
     ]},
     {h:"Common misconceptions", body:[
@@ -889,7 +889,7 @@ ICA.addUnit({
       ]},
       {key:"Human rights law is unusual international law. States make it, but it protects people, often against their own state."},
       {h:"Your turn 1"},
-      "In your notes, write which duty (respect, protect or fulfill) each invented case is about. The answers are at the start of the next part.",
+      "In your notes, write which duty (respect, protect or fulfill) each practice case is about. The answers are at the start of the next part.",
       {ol:[
         "A government trains midwives so that women in remote villages can get safe care when giving birth.",
         "A court orders police to stop arresting journalists for their reports.",
@@ -1057,7 +1057,7 @@ ICA.addUnit({
       "“Manifestly failing” means clearly failing, for everyone to see. Pillar 3 starts with peaceful tools: diplomacy, mediation, sanctions and referral to the ICC. Force comes last.",
       {warn:"R2P is a political commitment, not a new legal right to invade. Using force still requires the Security Council under the Charter. Military action is a last resort within pillar 3, which also includes diplomacy and sanctions."},
       {h:"Your turn 2"},
-      "In your notes, write the pillar (1, 2 or 3) for each invented action. The answers are at the start of the next part.",
+      "In your notes, write the pillar (1, 2 or 3) for each imaginary action. The answers are at the start of the next part.",
       {ol:[
         "A government sets up a commission to stop hate speech against a minority before elections.",
         "A regional bank funds a judges’ training program that a government asked for.",
@@ -1155,10 +1155,10 @@ ICA.addUnit({
     {h:"Why trade? Comparative advantage", body:[
       "Adam Smith (*The Wealth of Nations*, 1776) argued that countries gain by specializing in what they make most efficiently and trading for the rest. David Ricardo (*On the Principles of Political Economy and Taxation*, 1817) made a more surprising point. Trade can benefit both sides **even if one country is better at making everything**.",
       "The idea that matters is **[[opportunity-cost|opportunity cost]]**: what you give up to make something. Picture a skilled lawyer who also types faster than her assistant. She still pays the assistant to type, because every hour she spends typing is an hour of legal work lost.",
-      {fig:'<svg viewBox="0 0 340 318"><text x="170" y="20" text-anchor="middle">One worker, one day (invented figures)</text><rect class="d-lup" x="8" y="34" width="158" height="190" rx="10" stroke-width="2"/><rect class="d-gold" x="174" y="34" width="158" height="190" rx="10" stroke-width="2"/><text x="87" y="58" text-anchor="middle">Coralia</text><text x="253" y="58" text-anchor="middle">Montaña</text><g class="s" text-anchor="middle"><text x="87" y="84">6 sacks of rice</text><text x="87" y="102">or 2 radios</text><text x="253" y="84">1 sack of rice</text><text x="253" y="102">or 1 radio</text><text x="87" y="138">1 radio costs</text><text x="87" y="156">3 sacks of rice</text><text x="253" y="138">1 radio costs</text><text x="253" y="156">1 sack of rice</text><text x="87" y="192">cheaper at: rice</text><text x="253" y="192">cheaper at: radios</text></g><path class="d-ink" d="M20 120 L154 120 M186 120 L320 120 M20 174 L154 174 M186 174 L320 174" stroke-width="1"/><rect class="d-sage" x="8" y="236" width="324" height="74" rx="10" stroke-width="2"/><text x="170" y="258" text-anchor="middle">Trade at 2 sacks of rice per radio:</text><text class="s" x="170" y="278" text-anchor="middle">Coralia gets a radio for 2 sacks, not 3.</text><text class="s" x="170" y="296" text-anchor="middle">Montaña gets 2 sacks for a radio costing it 1.</text></svg>', alt:"Coralia: one worker-day makes 6 sacks of rice or 2 radios, so 1 radio costs 3 sacks of rice; it is relatively cheaper at rice. Montaña: one worker-day makes 1 sack or 1 radio, so 1 radio costs 1 sack; it is relatively cheaper at radios. Trading at 2 sacks per radio, Coralia gets a radio for 2 sacks instead of 3, and Montaña gets 2 sacks for a radio that cost it 1.", cap:"Coralia is better at both goods (absolute advantage), but each country has a comparative advantage in one."},
+      {fig:'<svg viewBox="0 0 340 318"><text x="170" y="20" text-anchor="middle">One worker, one day (practice figures)</text><rect class="d-lup" x="8" y="34" width="158" height="190" rx="10" stroke-width="2"/><rect class="d-gold" x="174" y="34" width="158" height="190" rx="10" stroke-width="2"/><text x="87" y="58" text-anchor="middle">Coralia</text><text x="253" y="58" text-anchor="middle">Montaña</text><g class="s" text-anchor="middle"><text x="87" y="84">6 sacks of rice</text><text x="87" y="102">or 2 radios</text><text x="253" y="84">1 sack of rice</text><text x="253" y="102">or 1 radio</text><text x="87" y="138">1 radio costs</text><text x="87" y="156">3 sacks of rice</text><text x="253" y="138">1 radio costs</text><text x="253" y="156">1 sack of rice</text><text x="87" y="192">cheaper at: rice</text><text x="253" y="192">cheaper at: radios</text></g><path class="d-ink" d="M20 120 L154 120 M186 120 L320 120 M20 174 L154 174 M186 174 L320 174" stroke-width="1"/><rect class="d-sage" x="8" y="236" width="324" height="74" rx="10" stroke-width="2"/><text x="170" y="258" text-anchor="middle">Trade at 2 sacks of rice per radio:</text><text class="s" x="170" y="278" text-anchor="middle">Coralia gets a radio for 2 sacks, not 3.</text><text class="s" x="170" y="296" text-anchor="middle">Montaña gets 2 sacks for a radio costing it 1.</text></svg>', alt:"Coralia: one worker-day makes 6 sacks of rice or 2 radios, so 1 radio costs 3 sacks of rice; it is relatively cheaper at rice. Montaña: one worker-day makes 1 sack or 1 radio, so 1 radio costs 1 sack; it is relatively cheaper at radios. Trading at 2 sacks per radio, Coralia gets a radio for 2 sacks instead of 3, and Montaña gets 2 sacks for a radio that cost it 1.", cap:"Coralia is better at both goods (absolute advantage), but each country has a comparative advantage in one."},
       "Coralia is more productive at both goods: it has an [[absolute-advantage|absolute advantage]]. But for Coralia a radio costs 3 sacks of rice, while for Montaña it costs only 1. So Montaña has the [[comparative-advantage|comparative advantage]] in radios, and Coralia in rice. Suppose each specializes and they trade at any price between 1 and 3 sacks per radio. Then **both** end up with more than they could make alone.",
       {h:"Your turn 1"},
-      "Invented figures. In Kalo, one worker-day makes 8 fish or 4 baskets. In Tumi, one worker-day makes 3 fish or 3 baskets. Work out what one basket costs each country in fish, and what one fish costs in baskets. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Type these, tapping **Enter** after each: in A1 `=8/4` (Kalo: fish per basket), in A2 `=3/3` (Tumi: fish per basket), in A3 `=4/8` (Kalo: baskets per fish), in A4 `=3/3` (Tumi: baskets per fish). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write which country has the comparative advantage in baskets, and which in fish. The answer is at the start of the next part.",
+      "Practice figures. In Kalo, one worker-day makes 8 fish or 4 baskets. In Tumi, one worker-day makes 3 fish or 3 baskets. Work out what one basket costs each country in fish, and what one fish costs in baskets. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Type these, tapping **Enter** after each: in A1 `=8/4` (Kalo: fish per basket), in A2 `=3/3` (Tumi: fish per basket), in A3 `=4/8` (Kalo: baskets per fish), in A4 `=3/3` (Tumi: baskets per fish). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write which country has the comparative advantage in baskets, and which in fish. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 1: opportunity costs (practice sheet)"}
     ]},
     {h:"What the model leaves out", body:[
@@ -1178,7 +1178,7 @@ ICA.addUnit({
         "**[[subsidy|Subsidies]]**: government money that helps domestic producers, such as grants, tax breaks or cheap loans.",
         "**Rules and standards** that make imports harder. They may or may not be justified by safety or health."
       ]},
-      {ex:"A shop imports jackets valued at US$40 each. The tariff is 25%.\nTariff per jacket = 25% × 40 = 0.25 × 40 = US$10, paid by the importer to its own customs service.\nIf the importer passes the whole cost on, each jacket now costs the store US$50 before it adds its own profit.", label:"Example: a tariff (invented figures)"},
+      {ex:"A shop imports jackets valued at US$40 each. The tariff is 25%.\nTariff per jacket = 25% × 40 = 0.25 × 40 = US$10, paid by the importer to its own customs service.\nIf the importer passes the whole cost on, each jacket now costs the store US$50 before it adds its own profit.", label:"Example: a tariff (practice figures)"},
       {table:[
         ["Arguments for protection","Arguments against"],
         ["**Infant industries** need time to grow before they face world competition (Alexander Hamilton, 1791; Friedrich List, 1841)","Consumers, and firms that use imports, pay higher prices"],
@@ -1188,7 +1188,7 @@ ICA.addUnit({
       ]},
       "The classic warning is the 1930s. The United States raised many tariffs in the Smoot–Hawley Act of 1930. Other countries retaliated, and world trade fell steeply during the Great Depression. Economists still debate how much the tariffs deepened the Depression. But the episode shaped the drive after 1945 to cut trade barriers through shared rules.",
       {h:"Your turn 2"},
-      "Read two invented statements about a new tariff on imported steel. In your notes, write which arguments from the table each speaker uses, and one thing each speaker leaves out. The answer is at the start of the next part.",
+      "Read two practice statements about a new tariff on imported steel. In your notes, write which arguments from the table each speaker uses, and one thing each speaker leaves out. The answer is at the start of the next part.",
       {ex:"Steelworkers’ union: “The tariff saves 4,000 jobs in our towns, and a country at war needs its own steel.”\nCar maker: “Our steel now costs more, so our cars cost more. And our partners have already put tariffs on our cars in return.”", label:"Your turn 2: two views of a steel tariff"}
     ]},
     {h:"Rules for trade: from GATT to the WTO", body:[
@@ -1202,7 +1202,7 @@ ICA.addUnit({
       "Two more features matter. **Decisions are by consensus**, so new agreements are hard to reach. The Doha Round, launched in 2001 with a focus on development, stalled for years, largely over agriculture. And there is **dispute settlement**: members bring complaints, panels rule, and the winner may retaliate if the loser doesn’t comply. The WTO’s Appellate Body hears appeals. But since December 2019 it has been unable to take new appeals, because the appointment of its members has been blocked; this was still the case at the time of writing. Some members use an interim appeal arrangement instead.",
       "Developing countries have used WTO rules to challenge rich countries’ farm subsidies. They have also criticized the rules on patents for medicines. In 2001 WTO ministers declared that patent rules should not stop members from protecting public health, including access to medicines.",
       {h:"Your turn 3"},
-      "Invented cases. Countries A and B are WTO members. In your notes, write whether each case is **allowed** or **breaks a rule** (MFN or national treatment), and why. The answers are at the start of the next part.",
+      "Practice cases. Countries A and B are WTO members. In your notes, write whether each case is **allowed** or **breaks a rule** (MFN or national treatment), and why. The answers are at the start of the next part.",
       {ol:[
         "A cuts its tariff on wine from B to 2%, but keeps 10% for wine from all other members. A and B have no trade agreement.",
         "A and B form a free trade area and remove all tariffs on each other’s goods.",
@@ -1228,7 +1228,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u23-l5-x1", after:1, type:"number", q:"Using the invented figures from the lesson: in Coralia one worker-day makes 6 sacks of rice or 2 radios. How many sacks of rice does Coralia give up to make one radio?", answer:3, tol:0, unit:"sacks", why:"One day makes 6 sacks or 2 radios, so 2 radios cost 6 sacks: 1 radio costs 6 ÷ 2 = 3 sacks of rice. That is Coralia’s opportunity cost of a radio.", wrongs:[
+    {id:"e2u23-l5-x1", after:1, type:"number", q:"Using the practice figures from the lesson: in Coralia one worker-day makes 6 sacks of rice or 2 radios. How many sacks of rice does Coralia give up to make one radio?", answer:3, tol:0, unit:"sacks", why:"One day makes 6 sacks or 2 radios, so 2 radios cost 6 sacks: 1 radio costs 6 ÷ 2 = 3 sacks of rice. That is Coralia’s opportunity cost of a radio.", wrongs:[
       {v:0.33, tol:0.01, why:"That is the cost of one sack of rice measured in radios (2 ÷ 6 = 1/3 radio). The question asks for the cost of one radio in sacks: 6 ÷ 2."},
       {v:6, tol:0, why:"6 sacks is what Coralia gives up for 2 radios, not one. Divide by 2."},
       {v:2, tol:0, why:"2 is the number of radios a day makes, not the rice given up per radio."}
@@ -1240,13 +1240,13 @@ ICA.addUnit({
       {t:"Both equally, since each makes radios", why:"Their opportunity costs differ (1 sack against 3). So only one has the comparative advantage in radios."}
     ]},
     {id:"e2u23-l5-x8", after:2, type:"explain", q:"Use opportunity cost to explain why a country that is better at making everything can still gain from trade. Also explain why some people in that country may still lose.", size:"4–5 sentences", model:"Comparative advantage, from David Ricardo, rests on opportunity cost: what you give up to make something. A country may have an absolute advantage, making both goods more efficiently, like a lawyer who types faster than her assistant. But every hour she spends typing is an hour of legal work lost, so she gains by hiring the assistant. In the same way, each country gains by specializing in the good it gives up least to make and trading for the rest, and so does its partner. But gains for a country are not gains for everyone: workers in the shrinking industry may lose their jobs.", points:["Defines opportunity cost", "Tells absolute advantage from comparative advantage", "Explains that both countries can gain by specializing and trading", "Notes that some groups inside a country can lose"]},
-    {id:"e2u23-l5-x3", after:3, type:"number", q:"A café imports coffee machines valued at US$600 each. The tariff is 15%. How much tariff does the café pay on one machine, in US dollars? (Invented figures.)", answer:90, tol:0.01, unit:"US$", why:"15% = 0.15. 0.15 × 600 = US$90, paid by the importer (the café) to its own customs service.", wrongs:[
+    {id:"e2u23-l5-x3", after:3, type:"number", q:"A café imports coffee machines valued at US$600 each. The tariff is 15%. How much tariff does the café pay on one machine, in US dollars? (Practice figures.)", answer:90, tol:0.01, unit:"US$", why:"15% = 0.15. 0.15 × 600 = US$90, paid by the importer (the café) to its own customs service.", wrongs:[
       {v:690, tol:0.5, why:"US$690 is the machine plus the tariff. The question asks only for the tariff."},
       {v:15, tol:0.01, why:"15 is the tariff rate in percent, not the amount. Multiply 0.15 by 600."},
       {v:40, tol:0.01, why:"That divides 600 by 15. A 15% tariff means multiplying by 0.15."},
       {v:9, tol:0.01, why:"That uses 1.5% (0.015). Check the decimal point: 15% = 0.15."}
     ], hint2:"Change 15% into a decimal and multiply by the value of the machine."},
-    {id:"e2u23-l5-x9", after:3, type:"sort", q:"Which tool of protectionism is each invented policy?", buckets:["Tariff","Quota","Subsidy"], items:[
+    {id:"e2u23-l5-x9", after:3, type:"sort", q:"Which tool of protectionism is each imaginary policy?", buckets:["Tariff","Quota","Subsidy"], items:[
       {t:"No more than 50,000 tons of sugar may be imported this year", b:1, why:"A limit on the amount of imports is a quota."},
       {t:"Imported bicycles pay a tax of 12% of their value at the border", b:0, why:"A tax on imports at the border is a tariff."},
       {t:"The government pays local rice farmers $100 for every ton they grow", b:2, why:"Government money that helps domestic producers is a subsidy."},
@@ -1284,7 +1284,7 @@ ICA.addUnit({
       "An **exchange rate** is the price of one currency in another. For example, if one US dollar buys 4 units of a country’s currency, the exchange rate is 4 to 1. When a currency **falls** (it takes more of it to buy a dollar), imports get more expensive at home, and the country’s exports get cheaper abroad.",
       "A country also needs foreign money to pay for imports and to repay debts. It earns foreign money from exports, from tourists, from money that migrants send home, and from foreign investment. A country’s **balance of payments** is its record of all the money coming in from abroad and going out. If a country runs short of foreign money, it may be unable to pay for food, fuel or medicine imports. That is a **balance-of-payments crisis**.",
       {h:"Your turn 1"},
-      "Invented figures. A hospital in Country A buys a machine priced at US$200. At first, 1 US dollar buys 4 crowns (A’s currency). Then the crown falls to 5 per dollar. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=200*4` and tap **Enter** (the cost in crowns before). In A2 type `=200*5` (after). In A3 type `=(A2-A1)/A1*100` (the rise in percent). Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part."
+      "Practice figures. A hospital in Country A buys a machine priced at US$200. At first, 1 US dollar buys 4 crowns (A’s currency). Then the crown falls to 5 per dollar. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=200*4` and tap **Enter** (the cost in crowns before). In A2 type `=200*5` (after). In A3 type `=(A2-A1)/A1*100` (the rise in percent). Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part."
       ,{lab:"practice", t:"Your turn 1: a falling currency (practice sheet)"}
     ]},
     {h:"From Bretton Woods to floating", body:[
@@ -1306,7 +1306,7 @@ ICA.addUnit({
     {h:"Votes follow money", body:[
       "At both the IMF and the World Bank, a member’s voting power depends mainly on its financial contribution. The United States holds just over 16% of the votes at the IMF. The most important IMF decisions need 85% of the votes, so the US can block them alone. By tradition, a European leads the IMF and an American leads the World Bank. Many [[global-south|Global South]] governments want a larger say.",
       {h:"Your turn 2"},
-      "Invented figures. An institution needs **85%** of votes for big decisions. Member R has 16% of the votes. Members S, T and U have 6%, 5% and 5%. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=100-16` and tap **Enter** (the most votes left without R). In A2 type `=100-(6+5+5)` (the most votes left without S, T and U together). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write who can block a big decision. The answer is at the start of the next part.",
+      "Practice figures. An institution needs **85%** of votes for big decisions. Member R has 16% of the votes. Members S, T and U have 6%, 5% and 5%. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=100-16` and tap **Enter** (the most votes left without R). In A2 type `=100-(6+5+5)` (the most votes left without S, T and U together). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write who can block a big decision. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: who can block? (practice sheet)"}
     ]},
     {h:"Loans with conditions", body:[
@@ -1353,7 +1353,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u23-l10-x1", after:0, type:"number", q:"Invented figures. A pharmacy imports a box of medicine priced at US$50. The exchange rate moves from 10 to 12 local units per US dollar. By how many local units does the price of one box rise?", answer:100, tol:0.01, unit:"local units", why:"Before: 50 × 10 = 500 local units. After: 50 × 12 = 600. The rise is 600 − 500 = **100** local units (a 20% rise), though the dollar price did not change.", wrongs:[
+    {id:"e2u23-l10-x1", after:0, type:"number", q:"Practice figures. A pharmacy imports a box of medicine priced at US$50. The exchange rate moves from 10 to 12 local units per US dollar. By how many local units does the price of one box rise?", answer:100, tol:0.01, unit:"local units", why:"Before: 50 × 10 = 500 local units. After: 50 × 12 = 600. The rise is 600 − 500 = **100** local units (a 20% rise), though the dollar price did not change.", wrongs:[
       {v:2, tol:0.01, why:"2 is the change in the exchange rate (12 − 10). Multiply each rate by the US$50 price first."},
       {v:600, tol:0.5, why:"600 is the new price. The question asks how much it **rose**: 600 − 500."},
       {v:20, tol:0.01, why:"20 is the rise in **percent**. The question asks for the rise in local units: 600 − 500 = 100."}
@@ -1364,7 +1364,7 @@ ICA.addUnit({
       {t:"A government with large debts in US dollars", why:"It now needs more local currency to repay each dollar, so its debt is harder to pay."},
       {t:"Students paying fees at a university abroad", why:"Fees in foreign currency now cost more in their own currency."}
     ]},
-    {id:"e2u23-l10-x4", after:2, type:"sort", q:"Which institution would you most likely turn to in each invented case?", buckets:["IMF","World Bank"], items:[
+    {id:"e2u23-l10-x4", after:2, type:"sort", q:"Which institution would you most likely turn to in each practice case?", buckets:["IMF","World Bank"], items:[
       {t:"A government can’t pay for fuel imports and needs a loan this month", b:0, why:"Short-term balance-of-payments crises are the IMF’s core lending job."},
       {t:"A poor country wants a grant to build rural clinics over ten years", b:1, why:"Long-term development projects, with grants for the poorest through IDA, are the World Bank’s job."},
       {t:"Finance ministers want an outside check on risks in their economy", b:0, why:"Watching members’ economies and giving advice (surveillance) is an IMF job."},
@@ -1416,7 +1416,7 @@ ICA.addUnit({
       "Today the view is often called **economic nationalism**. It appears in debates about industrial policy (government help for chosen industries), safe supply chains and economic sanctions. Arguments like these have grown since the 2008 financial crisis and the trade tensions of recent years. They have returned even in countries long known for open trade.",
       "A **trade balance** is a country’s exports minus its imports. If exports are bigger, it has a **trade surplus**; if imports are bigger, a **trade deficit**. Mercantilists treat a surplus as a sign of strength.",
       {h:"Your turn 1"},
-      "Invented figures, in billions of US dollars. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Work out each trade balance: in A1 type `=120-100` (Arland: exports 120, imports 100) and tap **Enter**; in A2 type `=80-95` (Belmar: exports 80, imports 95); in A3 type `=60-60` (Corva). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write which country a mercantilist would praise, and one reason a liberal might not worry about Belmar’s result. The answer is at the start of the next part.",
+      "Practice figures, in billions of US dollars. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. Work out each trade balance: in A1 type `=120-100` (Arland: exports 120, imports 100) and tap **Enter**; in A2 type `=80-95` (Belmar: exports 80, imports 95); in A3 type `=60-60` (Corva). Always start with `=`. Tap **Back to the lesson** to return. In your notes, write which country a mercantilist would praise, and one reason a liberal might not worry about Belmar’s result. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 1: three trade balances (practice sheet)"}
     ]},
     {h:"Economic liberalism: shared gains", body:[
@@ -1434,7 +1434,7 @@ ICA.addUnit({
         "The **[[new-international-economic-order|New International Economic Order]]** (1974): a General Assembly declaration. Developing countries pushed it. It called for fairer rules on trade, prices of raw materials, money and technology."
       ]},
       {h:"Your turn 2"},
-      "Invented figures. Between two years, a coffee exporter’s export price index fell from 100 to 80, and the price index of the machines it imports rose from 100 to 125. A terms-of-trade index is export prices ÷ import prices × 100. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=80/125*100` and tap **Enter**. Always start with `=`. Tap **Back to the lesson** to return. In your notes, write the result and what it means for buying machines. The answer is at the start of the next part.",
+      "Practice figures. Between two years, a coffee exporter’s export price index fell from 100 to 80, and the price index of the machines it imports rose from 100 to 125. A terms-of-trade index is export prices ÷ import prices × 100. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=80/125*100` and tap **Enter**. Always start with `=`. Tap **Back to the lesson** to return. In your notes, write the result and what it means for buying machines. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: a terms-of-trade index (practice sheet)"}
     ]},
     {h:"Weighing the views", body:[
@@ -1442,8 +1442,8 @@ ICA.addUnit({
       "The economist Ha-Joon Chang wrote *Kicking Away the Ladder* (2002). He argued that today’s rich countries, such as Britain and the United States, protected their own industries while they were growing. In his view, they then wrote global rules that stop poorer countries from doing the same. Liberal economists reply that many protected industries failed, and that openness worked better in several cases.",
       "In practice, most governments mix the three views. A government may keep open trade in most goods while protecting a few industries it sees as strategic. A useful habit is to ask, for any economic news story, which view the writer assumes.",
       {h:"Your turn 3"},
-      "Read this invented story. Then write 3 to 5 sentences in your notes reading it through **two** views. Don’t say which view is right.",
-      {ex:"Country Z produces a metal used in batteries. It bans exports of the raw metal, so companies must build factories in Z to process it before selling it abroad.", label:"Your turn 3: an invented news story"},
+      "Read this imaginary story. Then write 3 to 5 sentences in your notes reading it through **two** views. Don’t say which view is right.",
+      {ex:"Country Z produces a metal used in batteries. It bans exports of the raw metal, so companies must build factories in Z to process it before selling it abroad.", label:"Your turn 3: an imaginary news story"},
       "Check your writing against this list:",
       {list:[
         "It names the two views it uses.",
@@ -1546,9 +1546,9 @@ ICA.addUnit({
       "[[official-development-assistance|Official development assistance]] (ODA) is government aid that aims to promote the development and welfare of developing countries. It is given as grants or cheap loans. The OECD’s Development Assistance Committee (DAC), a group of mostly rich donor countries, defines it and publishes the figures.",
       "In 1970 the UN General Assembly set a target for rich countries to give **0.7%** of their **[[gni|gross national income]]** (GNI) as aid. GNI is the total income earned by a country’s people and firms in a year.",
       "According to the OECD’s preliminary figures for 2025, aid from DAC members fell by **23.1%** in real terms to **US$174.3 billion**. That was the largest one-year drop on record. It was about **0.26%** of their combined GNI. Four countries met the 0.7% target: Norway, Luxembourg, Sweden and Denmark.",
-      {ex:"A donor’s GNI is US$600 billion and it gives US$3 billion in aid.\nShare: 3 ÷ 600 × 100 = 0.5% of GNI.\nThe 0.7% target would be 600 × 0.7 ÷ 100 = US$4.2 billion.\nSo it would need 4.2 − 3 = US$1.2 billion more.", label:"Example: aid as a share of income (invented figures)"},
+      {ex:"A donor’s GNI is US$600 billion and it gives US$3 billion in aid.\nShare: 3 ÷ 600 × 100 = 0.5% of GNI.\nThe 0.7% target would be 600 × 0.7 ÷ 100 = US$4.2 billion.\nSo it would need 4.2 − 3 = US$1.2 billion more.", label:"Example: aid as a share of income (practice figures)"},
       {h:"Your turn 2"},
-      "Invented figures. A donor’s GNI is **US$820 billion**, and it gives **US$3.1 billion** in aid. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=3.1/820*100` and tap **Enter** (aid as a percent of GNI). In A2 type `=820*0.7/100` (the 0.7% target in billions). In A3 type `=A2-3.1` (how much more it would need). Round each result to two decimal places. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
+      "Practice figures. A donor’s GNI is **US$820 billion**, and it gives **US$3.1 billion** in aid. Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=3.1/820*100` and tap **Enter** (aid as a percent of GNI). In A2 type `=820*0.7/100` (the 0.7% target in billions). In A3 type `=A2-3.1` (how much more it would need). Round each result to two decimal places. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
       {lab:"practice", t:"Your turn 2: aid as a share of income (practice sheet)"}
     ]},
     {h:"Does aid work?", body:[
@@ -1617,7 +1617,7 @@ ICA.addUnit({
       ["UNCTAD","A UN body on trade and development created in 1964 to voice developing countries’ concerns","Raúl Prebisch was its first Secretary-General."],
       ["OECD Development Assistance Committee","Defines what counts as official development assistance and reports donors’ figures","Its definition and data are the standard source for aid statistics."]
     ]},
-    {id:"e2u23-l12-x1", after:3, type:"number", q:"Invented figures. A donor’s gross national income is US$400 billion. How much aid, in billions of US dollars, would it need to give to meet the 0.7% target exactly?", answer:2.8, tol:0.01, unit:"billion US$", why:"0.7% = 0.7 ÷ 100 = 0.007. Then 0.007 × 400 = **US$2.8 billion**.", wrongs:[
+    {id:"e2u23-l12-x1", after:3, type:"number", q:"Practice figures. A donor’s gross national income is US$400 billion. How much aid, in billions of US dollars, would it need to give to meet the 0.7% target exactly?", answer:2.8, tol:0.01, unit:"billion US$", why:"0.7% = 0.7 ÷ 100 = 0.007. Then 0.007 × 400 = **US$2.8 billion**.", wrongs:[
       {v:280, tol:0.5, why:"That multiplies by 0.7 instead of 0.7%. Divide 0.7 by 100 first: 0.007 × 400 = 2.8."},
       {v:28, tol:0.05, why:"That uses 7% (0.07). The target is 0.7%, ten times smaller: 0.007 × 400 = 2.8."},
       {v:0.28, tol:0.005, why:"That uses 0.07% (0.0007). 0.7% is 0.007, so 0.007 × 400 = 2.8."}
@@ -1671,7 +1671,7 @@ ICA.addUnit({
      {t:"The European Convention on Human Rights", why:"The European Convention focuses on individual civil and political rights, enforced by the Court in Strasbourg. Peoples’ rights are the African Charter’s distinctive feature."},
      {t:"The ASEAN Human Rights Declaration", why:"ASEAN has a declaration and a commission, but no court, and peoples’ rights are not its distinctive feature."},
      {t:"The American Convention on Human Rights", why:"The American Convention set up the Inter-American system. But the treaty known for naming peoples’ rights is the African Charter."}]},
-   {id:"e2u23-cp08", lesson:"e2u23-l5", level:2, q:"Invented figures. In Aldo, one worker-day makes 4 cheeses or 2 bikes. In Brin, one worker-day makes 1 cheese or 1 bike. Which statement about comparative advantage is correct?", options:[
+   {id:"e2u23-cp08", lesson:"e2u23-l5", level:2, q:"Practice figures. In Aldo, one worker-day makes 4 cheeses or 2 bikes. In Brin, one worker-day makes 1 cheese or 1 bike. Which statement about comparative advantage is correct?", options:[
      {t:"Aldo has it in both goods, because it is more productive at both", why:"Being more productive at both is absolute advantage. Comparative advantage depends on opportunity cost, which differs between the goods."},
      {t:"Aldo has it in bikes and Brin in cheese", why:"This is reversed. A bike costs Aldo 2 cheeses but costs Brin only 1, so Brin has the comparative advantage in bikes."},
      {t:"Brin has it in bikes and Aldo in cheese", ok:true, why:"Correct. A bike costs Brin 1 cheese but Aldo 2, so Brin should make bikes. A cheese costs Aldo half a bike but Brin a whole one, so Aldo should make cheese."},
@@ -2002,7 +2002,7 @@ ICA.addUnit({
       {key:"Trade can make countries better off overall, but some groups inside each country can lose, which is why trade is political."}
      ],
      builder:[
-      {ex:"Invented example: one worker-day makes 6 sacks of rice or 2 radios in Coralia, and 1 sack or 1 radio in Montaña. A radio costs Coralia 3 sacks and Montaña 1. Montaña has the comparative advantage in radios, Coralia in rice. At a trade price between 1 and 3 sacks per radio, both gain.", label:"Comparative advantage"},
+      {ex:"Example: one worker-day makes 6 sacks of rice or 2 radios in Coralia, and 1 sack or 1 radio in Montaña. A radio costs Coralia 3 sacks and Montaña 1. Montaña has the comparative advantage in radios, Coralia in rice. At a trade price between 1 and 3 sacks per radio, both gain.", label:"Comparative advantage"},
       "Arguments for protection include infant industries, national security, cushioning communities against shocks and bargaining leverage. Arguments against include higher prices, retaliation, inefficiency and trade wars, as in the 1930s after the US Smoot–Hawley tariffs.",
       {list:[
         "**GATT** (1947, 23 countries; in force 1948) cut tariffs through eight rounds.",
@@ -2351,7 +2351,7 @@ ICA.addUnit({
      {t:"Which country pays lower wages", why:"Wages affect costs, but comparative advantage depends on opportunity cost: what each country gives up to make the good."},
      {t:"Which country has more WTO votes", why:"WTO decisions are by consensus; votes don’t define comparative advantage."}
    ]},
-   {id:"e2u23-q38", lesson:"e2u23-l5", level:2, q:"Amara’s store paid US$30 in tariff on an imported bicycle valued at US$200. What was the tariff rate? (Invented figures.)", options:[
+   {id:"e2u23-q38", lesson:"e2u23-l5", level:2, q:"Amara’s store paid US$30 in tariff on an imported bicycle valued at US$200. What was the tariff rate? (Practice figures.)", options:[
      {t:"15%", ok:true, why:"Correct: 30 ÷ 200 = 0.15, and 0.15 × 100 = 15%."},
      {t:"30%", why:"30 is the tariff in dollars, not the rate. Divide it by the value: 30 ÷ 200."},
      {t:"6.7%", why:"That divides 200 by 30 and then by 100. The rate is tariff ÷ value: 30 ÷ 200 = 15%."},
@@ -2387,7 +2387,7 @@ ICA.addUnit({
      {t:"They are a binding treaty enforced by the ICJ", why:"The SDGs are a political commitment adopted by the General Assembly, not a treaty."},
      {t:"They were achieved in 2015", why:"2015 is when they were adopted; their deadline is 2030."}
    ]},
-   {id:"e2u23-q44", lesson:"e2u23-l12", level:2, q:"Invented figures: a donor country’s gross national income is US$500 billion and it gives US$2 billion in official aid. What share of GNI is that, compared with the UN’s 0.7% target?", options:[
+   {id:"e2u23-q44", lesson:"e2u23-l12", level:2, q:"Practice figures: a donor country’s gross national income is US$500 billion and it gives US$2 billion in official aid. What share of GNI is that, compared with the UN’s 0.7% target?", options:[
      {t:"0.4%, below the 0.7% target", ok:true, why:"Correct: 2 ÷ 500 = 0.004 = 0.4%."},
      {t:"4%, well above the target", why:"2 ÷ 500 is 0.004, which is 0.4%, not 4%."},
      {t:"0.04%, far below the target", why:"That is ten times too small: 0.004 × 100 = 0.4%."},

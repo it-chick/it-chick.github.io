@@ -31,7 +31,7 @@ ICA.addUnit({
    learn:[
     {h:"Same thing, many spellings", body:[
       {lead:"Data is typed by people, copied between systems and merged from different sources. Every step adds small differences that a person reads past and a computer doesn’t."},
-      "The data in this unit is **invented** for teaching, but every problem in it is a real, common one.",
+      "The lists you clean in this unit are practice data, but every problem in them is a real, common one.",
       {h:"A food bank’s Town column"},
       "Imagine a food bank that collected volunteer sign-ups on paper, on a web form and by phone. Here is part of the Town column. Next to each value is how many rows hold exactly that value, character by character:",
       {table:[["Value as stored","Rows"],["Port Ellis","41"],["port ellis","6"],["Port Ellis␣ (space at the end)","3"],["PORT ELLIS","2"],["Pt. Ellis","4"],["Port Elis","1"],["Kerrow","22"],["Kerrow␣","2"]]},
@@ -157,7 +157,7 @@ ICA.addUnit({
       {t:"Find and resolve duplicate records", why:"Duplicates are easiest to see once values are written the same way."},
       {t:"Check counts against the “before” numbers and finish the log", why:"Checking last confirms nothing was lost by accident."}]},
    ],
-   apply:{intro:"Look at a real or invented dataset with fresh eyes. Any spreadsheet works: a club list, household spending, a class register, or the food bank list from this lesson typed into a sheet.", tasks:[
+   apply:{intro:"Look at a real or practice dataset with fresh eyes. Any spreadsheet works: a club list, household spending, a class register, or the food bank list from this lesson typed into a sheet.", tasks:[
      {t:"List the distinct values in one text column", how:["Open the sheet and pick a column of words, such as Town, Category or Status.","In an empty cell to the right, type `=UNIQUE(` then the column’s range, such as `B2:B40`, then `)`. Press Enter.","Read the list. Note every pair of values that look like the same thing written differently, and any value with a hidden space (it looks like another value but has its own line).","Numbers app, or no UNIQUE in your app: sort the column from A to Z and read down it instead."], write:"Which values look like the same thing written differently?"},
      {t:"Write a “fix, flag or leave” list", how:["For each problem you found, write one line. Say what the problem is and how many rows it affects. Then say whether you would fix it with a rule, fix it with evidence, or flag it.","For each “fix with a rule”, write the rule in one sentence. For example: “Write every town with a capital first letter and no spaces at the ends.”"], write:"Your problem list and rules"}
    ], proof:"A list of the distinct values in one column, and a short list of its problems, each marked fix with a rule, fix with evidence, or flag, with the rule written out."},
@@ -495,7 +495,7 @@ ICA.addUnit({
       {table:[["Option","What to check"],["Character encoding","Accented letters look right (see the next part)"],["Columns are separated by","Comma, tab or another character, matching the data"],["Parse next … line(s) as column headers","Usually 1"],["Trim leading & trailing whitespace from strings","Checked by default for CSV and pasted text: it removes spaces at the ends of every cell as the data is read. Uncheck it if you want to see and count the spaces first"],["Attempt to parse cell text into numbers","Off: everything stays text, the safest start"]]},
       "Give the project a meaningful name, then click **Create project »**. The data appears in a grid. The numbers in the first column show the original row order, even after you sort.",
       {h:"Your turn 2 · needs a computer"},
-      "Open this lesson on the computer, so you can copy from it there. Copy these seven lines exactly, including the space after `Kerrow` in the fourth line. (This sign-up list is invented.)",
+      "Open this lesson on the computer, so you can copy from it there. Copy these seven lines exactly, including the space after `Kerrow` in the fourth line.",
       {ex:"name,town,hours\nMei Tanaka,Port Ellis,4\nSione Fifita,port ellis,3\nHana Kim,Kerrow ,2\nPriya Nair,Pt. Ellis,5\nTomás Reyes,Kerrow,1\nAna Silva,PORT ELLIS,n/a", label:"Practice data: sign-ups", mono:true},
       {ol:[
         "In OpenRefine, choose **Create project → Clipboard**, paste the lines into the box, and click **Next »**.",
@@ -558,7 +558,7 @@ ICA.addUnit({
 
   /* ===================== LESSON 6 · Exploring with facets (new id l8) ===================== */
   {id:"t3u3-l8", title:"Exploring a column with facets", minutes:75,
-   hook:{q:"In OpenRefine you select only the 22 Kerrow rows, fix them, and export the data as a file. The project has 180 rows. How many rows does the file contain?", options:["180: an export always includes everything","22: only the selected rows","0: you must unselect rows before exporting","158: the selected rows are left out"], answer:1, reveal:"**22.** In OpenRefine, choosing rows doesn’t only change the view. Changes and most exports apply to the selected rows only, and there is no warning. This lesson shows the tool that selects rows, the **facet**, and how to use it without losing rows by accident."},
+   hook:{q:"In OpenRefine you select only the 22 Kerrow rows of our practice list, fix them, and export the data as a file. The project has 180 rows. How many rows does the file contain?", options:["180: an export always includes everything","22: only the selected rows","0: you must unselect rows before exporting","158: the selected rows are left out"], answer:1, reveal:"**22.** In OpenRefine, choosing rows doesn’t only change the view. Changes and most exports apply to the selected rows only, and there is no warning. This lesson shows the tool that selects rows, the **facet**, and how to use it without losing rows by accident."},
    goals:[
      "Open a text facet to see every distinct value in a column with its count",
      "Choose the right facet for a question: text, numeric, blank or text length",
@@ -839,7 +839,7 @@ ICA.addUnit({
 
   /* ===================== LESSON 9 · Duplicates and near matches (old id l5) ===================== */
   {id:"t3u3-l5", title:"Duplicates and near matches", minutes:80,
-   hook:{q:"In a food bank’s shift sheet, one row is one shift. Fatima appears on three rows: 3, October 10 and 17. How many of those rows are duplicates to remove?", options:["0","1","2","3"], answer:0, reveal:"**0.** Each row is a different shift, so all three are real. They are **repeats**, not duplicates. “Remove duplicates” sounds simple until you ask: duplicate of what? This lesson starts with that question, then shows how to find and remove real duplicates safely, and how to handle names that are only nearly the same."},
+   hook:{q:"Imagine a food bank’s shift sheet, where one row is one shift. Fatima appears on three rows: October 3, October 10 and October 17. How many of those rows are duplicates to remove?", options:["0","1","2","3"], answer:0, reveal:"**0.** Each row is a different shift, so all three are real. They are **repeats**, not duplicates. “Remove duplicates” sounds simple until you ask: duplicate of what? This lesson starts with that question, then shows how to find and remove real duplicates safely, and how to handle names that are only nearly the same."},
    goals:[
      "Tell exact duplicates, duplicate records and real repeats apart, and choose the column (or columns) that identify a record",
      "Flag duplicates with COUNTIF before removing anything",
@@ -968,7 +968,7 @@ ICA.addUnit({
     ]},
     {h:"The cleaning log", body:[
       "OpenRefine’s history records **what** was done. It doesn’t record **why**: why `Kerrow North` was kept separate, why age 214 became blank, or which source showed that village `49` was really Chirodzo. A [[cleaning-script|cleaning log]] records the reasons. It can be a text file, a sheet in the same workbook, or a section of a project’s notes, kept next to the data.",
-      {ex:"File in:  volunteers_raw_2026-10.csv (180 rows)\nFile out: volunteers_clean_2026-10.csv (171 rows)\nTool:     OpenRefine 3.10.0; steps in clean_steps.json\n\n1. Trimmed spaces in all text columns (9 cells)\n2. Town: merged 6 spellings of Port Ellis\n   (fingerprint + 1-gram clusters, checked by hand)\n3. Kept Kerrow and Kerrow North separate:\n   different places (confirmed with the office)\n4. Hours: \"n/a\" (3 cells) set to blank = not recorded\n5. Age 214 (row 57) set to blank: impossible;\n   paper form not available\n6. Removed 9 duplicate rows, key = email,\n   kept most recent sign-up; removed rows\n   saved in volunteers_removed_2026-10.csv\nChecked: 3 towns (Port Ellis, Kerrow, Kerrow North);\nhours total 512 before and after step 4", label:"Example: a cleaning log (invented)", mono:true},
+      {ex:"File in:  volunteers_raw_2026-10.csv (180 rows)\nFile out: volunteers_clean_2026-10.csv (171 rows)\nTool:     OpenRefine 3.10.0; steps in clean_steps.json\n\n1. Trimmed spaces in all text columns (9 cells)\n2. Town: merged 6 spellings of Port Ellis\n   (fingerprint + 1-gram clusters, checked by hand)\n3. Kept Kerrow and Kerrow North separate:\n   different places (confirmed with the office)\n4. Hours: \"n/a\" (3 cells) set to blank = not recorded\n5. Age 214 (row 57) set to blank: impossible;\n   paper form not available\n6. Removed 9 duplicate rows, key = email,\n   kept most recent sign-up; removed rows\n   saved in volunteers_removed_2026-10.csv\nChecked: 3 towns (Port Ellis, Kerrow, Kerrow North);\nhours total 512 before and after step 4", label:"Example: a cleaning log for practice data", mono:true},
       "A good log has these parts: the file names and row counts in and out, and the tool and its version. It lists each step with the rule used and how many cells or rows it changed. It gives each judgment call with its reason, and it lists the checks you ran. Write it **as you go**. If you wait, you will forget the judgment calls, and they are the most important part.",
       "With the raw file, the log and (if you used OpenRefine) the JSON steps, anyone can check or repeat your cleaning, including you, months later. In a spreadsheet, version history ({{version-history}}) lets you go back to earlier states, but only a log says why the changes were made.",
       {h:"Your turn 3"},

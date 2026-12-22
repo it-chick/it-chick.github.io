@@ -36,7 +36,7 @@ ICA.addUnit({
       "A second key word is [[belonging]]: feeling at home somewhere, and being accepted as part of a community.",
       "The sociologist Nira Yuval-Davis (2006) separated two things. The first is the **feeling** of belonging. The second is the **politics of belonging**: the arguments over who gets to count as “one of us”, and on what terms. Laws on citizenship, debates about language and what neighbors say all take part in these arguments.",
       "The two can differ. A person can hold a passport and still feel excluded. Another person can feel deeply at home without full legal rights.",
-      {ex:"Mariya Seto is a character from this academy’s Japanese course, and the places in her story are invented too. She grew up on Shiojima, an island an hour by ferry from the harbor town of Shioura. A year ago she moved into Kamome House, a shared house in Shioura. She is Japanese and has every legal right in Shioura. But for her first months the town’s dialect and habits still felt new. Formal membership and the feeling of belonging don’t always arrive together, even inside one country.", label:"Example: belonging is more than papers"}
+      {ex:"Mariya Seto grew up on Shiojima, an island an hour by ferry from the harbor town of Shioura. A year ago she moved into Kamome House, a shared house in Shioura. She is Japanese and has every legal right in Shioura. But for her first months the town’s dialect and habits still felt new. Formal membership and the feeling of belonging don’t always arrive together, even inside one country.", label:"Example: belonging is more than papers"}
     ]},
     {h:"Assimilation: the older, one-way expectation", body:[
       "The sociology units defined [[assimilation]] ({{intergroup-relations}}). A minority group gives up its own ways and takes on the culture of the main group. For a long time, migration researchers expected this to happen. In the early 1900s, Robert Park and other sociologists in Chicago described it. In their view, newcomers met and competed with locals, and slowly blended in, generation by generation.",
@@ -48,7 +48,7 @@ ICA.addUnit({
     {h:"Integration as a two-way process", body:[
       "Since the 1990s, many governments have used the word **integration** instead. They often call it two-way. In 2004 the Council of the European Union agreed on a set of basic principles for the integration of immigrants. The first one describes integration as “a dynamic, two-way process of mutual accommodation by all immigrants and residents”. IOM, the UN migration agency, also calls it a two-way process of mutual adaptation.",
       "“Two-way” means both sides have work to do. Newcomers may learn a language and local rules. Institutions may translate key information, recognize qualifications earned abroad, tackle [[discrimination]] and make room for different religions and customs.",
-      {ex:"In Shioura, the town where Kamome House stands, both sides adapt.\n\nNewcomers adapt: when Ngô Hải Yến arrived from Viet Nam, Mariya explained the garbage rules before Yến had put down her suitcases.\n\nThe town adapts: the city asked Dr Amoako’s lab at the university for a web page with the city’s alerts in many languages. Yến built it in six languages.", label:"Example: two-way integration in one town"},
+      {ex:"Imagine Shioura, the harbor town where Kamome House stands. Both sides adapt there.\n\nNewcomers adapt: when Ngô Hải Yến arrived from Viet Nam, Mariya explained the garbage rules before Yến had put down her suitcases.\n\nThe town adapts: the city asked Dr Amoako’s lab at the university for a web page with the city’s alerts in many languages. Yến built it in six languages.", label:"Example: two-way integration in one town"},
       {h:"Your turn 1"},
       "In your notes app, write **N** (the newcomer adapts) or **S** (the receiving society adapts) for each line:",
       {ol:["A hospital hires interpreters for its main clinic.","A newly arrived student joins an evening class in the local language.","A city publishes its guide to garbage sorting in five languages.","A newcomer learns which forms to fill in to register a new address.","An employer starts accepting work experience gained abroad.","A family learns the rules for the local school calendar."]},
@@ -63,8 +63,8 @@ ICA.addUnit({
       "“Markers and means” are both signs of integration and ways to reach it: a job is a sign, and it also pays for housing. Facilitators make the other domains easier. The foundation is the base under everything else.",
       "The framework shows that integration is **uneven**. Someone can be well integrated at work but isolated socially, or fluent in the language but blocked from their profession.",
       {h:"Your turn 2"},
-      "Read this invented case. In your notes, write the level (markers and means, social connections, facilitators or foundation) for each numbered fact:",
-      {ex:"Nadia arrived three years ago. (1) She works as a nurse. (2) She now speaks the local language well. (3) Her closest friends are other people from her home country. (4) She has a residence permit, but she can’t vote in local elections.", label:"Your turn 2: Nadia’s case"}
+      "Read this case. In your notes, write the level (markers and means, social connections, facilitators or foundation) for each numbered fact:",
+      {ex:"Imagine Nadia, who arrived three years ago. (1) She works as a nurse. (2) She now speaks the local language well. (3) Her closest friends are other people from her home country. (4) She has a residence permit, but she can’t vote in local elections.", label:"Your turn 2: Nadia’s case"}
     ]},
     {h:"Check Your turn 2", body:[
       "**Answer to Your turn 2.** (1) Markers and means: employment. (2) Facilitators: language. (3) Social connections: these are **bonds**, ties within her own community. (4) Foundation: rights and citizenship, where her position is only partly secure. Nadia is strong in some areas and weaker in others, which is the framework’s main point."
@@ -178,7 +178,7 @@ ICA.addUnit({
       "Germany has run national integration courses since 2005. The Netherlands introduced a civic integration exam that some family migrants must take abroad, before they move. **Supporters** see these rules as giving newcomers useful skills and a clear path. **Critics** see them as filtering who can come and placing the whole burden on migrants.",
       "France is often said to follow a **republican model**. It treats each person as an equal citizen, and the state does not give ethnic groups an official place. Its official data mostly do not record ethnic origin. Supporters say this protects equality. Critics say it makes discrimination harder to measure.",
       {h:"Your turn 2"},
-      "In your notes, name the model behind each invented measure, and say who is mainly expected to adapt:",
+      "In your notes, name the model behind each measure, and say who is mainly expected to adapt:",
       {ol:["To get permanent residence, a newcomer must pass a language test and a test on the country’s laws.","A city funds a radio station that broadcasts in four community languages.","A city builds a park program that brings neighbors of all backgrounds together around shared projects, in the common public language."]},
       "The answers are at the start of the next part."
     ]},
@@ -275,20 +275,20 @@ ICA.addUnit({
     ]},
     {h:"Reading an outcome gap", body:[
       "The most common outcome measure is the **employment rate**: the share of working-age people who have a job.",
-      {ex:"Invented town, people aged 15–64:\nMigrants: 1,200 of 2,000 have a job. 1,200 ÷ 2,000 × 100 = 60%.\nNative-born: 7,200 of 9,000 have a job. 7,200 ÷ 9,000 × 100 = 80%.\nGap: 80 − 60 = 20 percentage points.", label:"Example: an employment gap", mono:true},
+      {ex:"An imaginary town, people aged 15–64:\nMigrants: 1,200 of 2,000 have a job. 1,200 ÷ 2,000 × 100 = 60%.\nNative-born: 7,200 of 9,000 have a job. 7,200 ÷ 9,000 × 100 = 80%.\nGap: 80 − 60 = 20 percentage points.", label:"Example: an employment gap", mono:true},
       "Notice the words **percentage points**. When you subtract one percentage from another, the difference is in percentage points. Saying “20% lower” would be a different claim: 20% of 80 is 16, so “20% lower” would mean 64%, not 60%.",
       {h:"Your turn 1"},
-      "Invented numbers for another town. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
+      "Practice numbers for another town. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
       {ol:["In A1 type `2400` (working-age migrants). In B1 type `1560` (migrants with a job). In C1 type `=B1/A1*100`. Expected: **65**.","In A2 type `10800` (working-age native-born). In B2 type `8100` (native-born with a job). In C2 type `=B2/A2*100`. Expected: **75**.","In C3 type `=C2-C1`. Expected: **10**, a gap of 10 percentage points."]},
       {lab:"practice", t:"Your turn 1: an employment gap (practice sheet)"},
       "Keep these results in mind. The next part asks what they can and can’t tell you."
     ]},
     {h:"Same policy, different lives", body:[
       "A gap of 10 points shows that something differs. It doesn’t show **why**. The cause could be discrimination, qualifications that aren’t recognized, age, time since arrival, the local economy, or several of these together.",
-      {ex:"Two cities in one country share the same national policy. In City A, Lucía, an engineer, waits years for her qualification to be recognized and drives a taxi. In City B, a fast-track scheme lets engineers like her work under supervision while they finish the process. Same national policy, different local outcomes.", label:"Example: same policy, different lives"},
+      {ex:"Imagine two cities in one country that share the same national policy. In City A, Lucía, an engineer, waits years for her qualification to be recognized and drives a taxi. In City B, a fast-track scheme lets engineers like her work under supervision while they finish the process. Same national policy, different local outcomes.", label:"Example: same policy, different lives"},
       "This is why researchers study cities as well as countries. Time matters too: outcomes such as earnings and language skills usually change with years since arrival.",
       {h:"Your turn 2"},
-      "Read this invented table for two cities in the same country. In your notes, answer: (a) In which city is the employment gap bigger? (b) In which city do more migrants feel at home? (c) Can you tell from this table why the gaps differ?",
+      "Read this practice table for two cities in the same country. In your notes, answer: (a) In which city is the employment gap bigger? (b) In which city do more migrants feel at home? (c) Can you tell from this table why the gaps differ?",
       {table:[["Measure","City A","City B"],["Migrants employed","58%","70%"],["Native-born employed","76%","74%"],["Migrants who feel at home","61%","55%"]]},
       "The answers are at the start of the next part."
     ]},
@@ -328,15 +328,15 @@ ICA.addUnit({
       {t:"School results of children of migrants", b:1, why:"An educational outcome."},
       {t:"How many friends from other backgrounds people report having", b:2, why:"Social connections (Ager and Strang’s “bridges”) reported by people themselves."}
     ]},
-    {id:"e4u22-l7-x1", after:1, type:"number", q:"In an invented town, 900 of 1,500 working-age migrants have a job. What is their employment rate, in percent?", answer:60, tol:0, unit:"%", why:"900 ÷ 1,500 × 100 = **60%**.", wrongs:[
+    {id:"e4u22-l7-x1", after:1, type:"number", q:"In an imaginary town, 900 of 1,500 working-age migrants have a job. What is their employment rate, in percent?", answer:60, tol:0, unit:"%", why:"900 ÷ 1,500 × 100 = **60%**.", wrongs:[
       {v:40, tol:0, why:"40% is the share **without** a job (600 of 1,500). The employment rate counts people with a job."},
       {v:166.7, tol:0.1, why:"You divided the wrong way: 1,500 ÷ 900. Put the people with a job on top: 900 ÷ 1,500."}
     ], hint2:"Divide the people with a job by all working-age migrants, then multiply by 100."},
-    {id:"e4u22-l7-x2", after:1, type:"number", q:"In an invented country, 62% of working-age migrants and 78% of working-age native-born people have a job. What is the gap, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract the two rates: 78 − 62 = **16 percentage points**.", wrongs:[
+    {id:"e4u22-l7-x2", after:1, type:"number", q:"In an imaginary country, 62% of working-age migrants and 78% of working-age native-born people have a job. What is the gap, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract the two rates: 78 − 62 = **16 percentage points**.", wrongs:[
       {v:20.5, tol:0.1, why:"You worked out a relative difference (16 ÷ 78 × 100). The question asks for the gap in percentage points: just subtract."},
       {v:140, tol:0, why:"You added the two rates. A gap is the difference: 78 − 62."}
     ], hint2:"Subtract the smaller rate from the larger one."},
-    {id:"e4u22-l1-x6", after:2, type:"mcq", q:"A study reports that a country has strong anti-discrimination laws but that migrants with foreign degrees earn much less than similar native-born workers. Which conclusion is best supported?", options:[
+    {id:"e4u22-l1-x6", after:2, type:"mcq", q:"Suppose a study reports that a country has strong anti-discrimination laws but that migrants with foreign degrees earn much less than similar native-born workers. Which conclusion is best supported?", options:[
       {t:"Policies and outcomes can diverge.", ok:true, why:"Researchers need to look at how laws work in practice, for example how foreign qualifications are recognized. A good policy score doesn’t guarantee good outcomes; the gap points to something worth investigating."},
       {t:"The anti-discrimination laws must be causing the pay gap.", why:"Nothing in the study links the laws to the gap. Treating a co-occurrence as a cause is the [[correlation]]–[[causation]] mistake."},
       {t:"The pay gap proves migrants are less skilled.", why:"Similar workers are being compared, and the gap could come from non-recognition of degrees, discrimination or networks. The data alone can’t show lower skill."},
@@ -390,7 +390,7 @@ ICA.addUnit({
       "In 1936 the anthropologists Robert Redfield, Ralph Linton and Melville Herskovits defined [[acculturation]]. For them, it meant the changes that happen when groups with different cultures come into continuous first-hand contact. These changes affect the original cultural patterns of “either or both groups”. So acculturation was never meant to be one-way.",
       "Acculturation happens in food and music. It also happens in values, family roles, the languages used at home and at work, and how people see themselves. It is different from [[culture-shock]], the short-term confusion of a new place. It overlaps with [[socialization]], the lifelong learning of a culture’s ways.",
       "The society that receives them changes too. New words come into the language. New dishes become everyday food. New festivals appear on the calendar.",
-      {ex:"Priya grew up speaking Tamil at home and moved as an adult to a city where most people speak English. At work she speaks English. At home she cooks family recipes and video-calls her parents in Tamil, and she now celebrates two sets of holidays. Meanwhile, her neighbors have started buying spices from the store a Tamil family opened on the corner. Acculturation is happening to Priya, and to her street.", label:"Example: acculturation on both sides"}
+      {ex:"Imagine Priya, who grew up speaking Tamil at home and moved as an adult to a city where most people speak English. At work she speaks English. At home she cooks family recipes and video-calls her parents in Tamil, and she now celebrates two sets of holidays. Meanwhile, her neighbors have started buying spices from the store a Tamil family opened on the corner. Acculturation is happening to Priya, and to her street.", label:"Example: acculturation on both sides"}
     ]},
     {h:"Berry’s two questions", body:[
       "The psychologist John W. Berry published an influential article in 1997, “Immigration, Acculturation, and Adaptation”. He said that people in contact with another culture face two basic questions:",
@@ -401,12 +401,12 @@ ICA.addUnit({
     ]},
     {h:"Placing a situation on the grid", body:[
       "Use the grid one area of life at a time. Answer the two questions, then read off the strategy.",
-      {ex:"Arjun, at work: Does he keep his heritage culture there? Mostly no: he speaks only the local language and eats what his colleagues eat. Does he take part in the wider society? Yes. Result: assimilation, at work.\n\nArjun, at home: Does he keep his heritage culture there? Yes: he speaks Gujarati at home and keeps the family festivals. Does he take part in the wider society? Also yes: he invites neighbors to those festivals. Result: integration, at home.", label:"Example: one person, two areas of life"},
+      {ex:"Imagine Arjun.\n\nAt work: Does he keep his heritage culture there? Mostly no: he speaks only the local language and eats what his colleagues eat. Does he take part in the wider society? Yes. Result: assimilation, at work.\n\nAt home: Does he keep his heritage culture there? Yes: he speaks Gujarati at home and keeps the family festivals. Does he take part in the wider society? Also yes: he invites neighbors to those festivals. Result: integration, at home.", label:"Example: one person, two areas of life"},
       "Arjun gets two labels, one for each area. That is normal. The grid describes situations, not whole people."
     ]},
     {h:"Three cases to place", body:[
       {h:"Your turn 1"},
-      "In your notes, answer Berry’s two questions for each invented case, then name the strategy:",
+      "In your notes, answer Berry’s two questions for each case, then name the strategy:",
       {ol:["Sofia keeps her parents’ language and religion and also runs for her city council.","An older man speaks only his heritage language, shops only in his community’s stores and avoids local events.","A teenager feels shut out by classmates because of where her family is from, and also feels far from her parents’ traditions."]},
       "The answers are at the start of the next part."
     ]},
@@ -420,7 +420,7 @@ ICA.addUnit({
     ]},
     {h:"Three towns", body:[
       {h:"Your turn 2"},
-      "In your notes, name the wider society’s strategy in each invented town:",
+      "In your notes, name the wider society’s strategy in each imaginary town:",
       {ol:["Town A: schools teach only the majority language, and teachers tell families to stop using their own languages at home.","Town B: law bans newcomers from living in most neighborhoods.","Town C: the town funds heritage-language clubs and also helps newcomers join local sports teams."]},
       "The answers are at the start of the next part."
     ]},
@@ -533,7 +533,7 @@ ICA.addUnit({
       "Long-term integration shows most clearly in children: their schooling, jobs, friendships, marriages and sense of belonging.",
       "Law matters here too, as the unit on borders and rights showed. In countries with birthright citizenship ([[jus-soli]]), children born there are usually citizens at birth. Other countries pass citizenship mainly through parents ([[jus-sanguinis]]). There, children of migrants can grow up as foreign nationals in the only country they know, and may later need [[naturalisation]].",
       {h:"Your turn 1"},
-      "In your notes, give the generation label for each person in this invented family:",
+      "In your notes, give the generation label for each person in this imaginary family:",
       {ex:"Farah’s grandparents moved to the country as adults. Farah’s mother was born there. Farah was born there too. Farah’s cousin Karim was born abroad and joined the family at age 9.", label:"Your turn 1: one family, four labels"},
       "The answers are at the start of the next part."
     ]},
@@ -555,7 +555,7 @@ ICA.addUnit({
       "Other things matter too: how much school and money the parents have, the shape of the family, and the jobs in the area.",
       "For the third path, they used research by Margaret Gibson. She studied Punjabi Sikh students in a farm town in California. The students did well at school, and their parents asked them to keep close to the community. Later, Portes and Rubén Rumbaut wrote a book called *Legacies* (2001). In it they named this path [[selective-acculturation|selective acculturation]]. Children learn the new language and ways, and also keep key parts of the parents’ language and culture, with help from the community. They argued that it tended to go with better school results and less conflict between parents and children.",
       {h:"Your turn 2"},
-      "Read the two invented families. In your notes, list the parts of the mode of incorporation that differ, and say which children the theory expects to have more chances of an upward path.",
+      "Read the two imaginary families. In your notes, list the parts of the mode of incorporation that differ, and say which children the theory expects to have more chances of an upward path.",
       {ex:"Family A arrives with refugee status, a government program for housing and language classes, and a large, well-organized community from their home region.\n\nFamily B has the same education and savings, but no secure status. Local politicians speak against people like them, and few people from their region live nearby.", label:"Your turn 2: two families"}
     ]},
     {h:"Check Your turn 2", body:[
@@ -655,7 +655,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Living here and there", body:[
-      {lead:"Sione drives a bus in Auckland. On Sunday his church collects money for a new hall in his parents’ village in Tonga. On Monday he video-calls his grandmother, who has always lived in that village. In December he flies home for a wedding."},
+      {lead:"Imagine Sione, who drives a bus in Auckland. On Sunday his church collects money for a new hall in his parents’ village in Tonga. On Monday he video-calls his grandmother, who has always lived in that village. In December he flies home for a wedding."},
       "Is Sione “in” New Zealand or “in” Tonga? In a sense, both. His work, taxes and children’s schooling are in one place. His family duties, church, savings plans and many of his feelings stretch to another.",
       "For much of the 20th century, scholars pictured migration as a clean break. The historian Oscar Handlin wrote a prize-winning book on immigrants to the United States called *The Uprooted* (1951): people torn from their old worlds. Later historians, such as John Bodnar in *The Transplanted* (1985), stressed that migrants carried families, customs and networks with them.",
       "Since the early 1990s, migration researchers have gone further. They argue that many migrants **live across places at once**. Cheaper travel, phone calls and now messaging apps make this easier."
@@ -691,9 +691,9 @@ ICA.addUnit({
       "Her research followed people between a village in the Dominican Republic and a neighborhood of Boston in the United States. Migrants and visitors brought back new expectations: about women working outside the home, how local politics should be run, or what a clinic should provide. She sorted social remittances into three types:",
       {list:["**Normative structures**: ideas, values and beliefs, such as norms about family roles or fairness.","**Systems of practice**: what people actually do, such as how they organize a church group or a campaign.","**Social capital**: the status and connections people gain, which they can use back home."]},
       "Social remittances can be welcomed, ignored or resisted. They are not automatically “better” ideas from richer places. Levitt and Deepak Lamba-Nieves (2011) stressed that they flow in **both** directions and change as they travel.",
-      {ex:"Amara works as a nurse abroad. On visits home she tells her old colleagues about a hand-washing routine her hospital uses, and one of them starts it in their clinic (a system of practice). Her daughter, raised abroad, asks why only women in the family cook at festivals (a normative idea). Meanwhile, Amara’s new colleagues adopt her habit of greeting each patient’s family by name. Ideas are traveling both ways.", label:"Example: social remittances both ways"},
+      {ex:"Imagine Amara, who works as a nurse abroad. On visits home she tells her old colleagues about a hand-washing routine her hospital uses, and one of them starts it in their clinic (a system of practice). Her daughter, raised abroad, asks why only women in the family cook at festivals (a normative idea). Meanwhile, Amara’s new colleagues adopt her habit of greeting each patient’s family by name. Ideas are traveling both ways.", label:"Example: social remittances both ways"},
       {h:"Your turn 2"},
-      "In your notes, write Levitt’s type for each invented case:",
+      "In your notes, write Levitt’s type for each case:",
       {ol:["A returnee uses contacts from her years abroad to find buyers for her village’s coffee.","After working abroad, a man starts to believe that sons and daughters should inherit equally.","A visitor shows his town’s youth club how to keep written minutes and elect a treasurer."]},
       "The answers are at the start of the next part."
     ]},
@@ -783,7 +783,7 @@ ICA.addUnit({
       "Later surveys found that only a small share of migrants took a regular part in politics back home. Ties now and then, such as calls and sending some money, were much more common.",
       "Ties also need **resources and rights**. Traveling home needs money, time and often the right documents. People without secure legal status may be unable to visit for years. So transnational lives are unevenly shared.",
       {h:"Your turn 1"},
-      "This invented survey asked 400 migrants what they did in the past year. In your notes: (a) work out the percentage for each line (count ÷ 400 × 100); (b) say which activities look common and which look rare.",
+      "This imaginary survey asked 400 migrants what they did in the past year. In your notes: (a) work out the percentage for each line (count ÷ 400 × 100); (b) say which activities look common and which look rare.",
       {table:[["Activity in the past year","Number of migrants"],["Called or messaged family at home every week","340"],["Sent money home at least once","240"],["Visited the country of origin","140"],["Voted in an election back home","40"],["Took part in a hometown association","20"]]},
       "The answers are at the start of the next part."
     ]},
@@ -799,7 +799,7 @@ ICA.addUnit({
       "With this habit, research assumes, without saying so, that societies stop at borders. A national survey asks about your neighbors but not about your family abroad. A study of poverty counts a household’s local income but not the money it sends or receives. The part of life that crosses the border disappears from the data.",
       "Transnational research tries to follow people and relationships wherever they go. Some studies interview family members in two countries. Others follow the same people over time as they move.",
       {h:"Your turn 2"},
-      "This invented research plan has a problem. In your notes, name the problem, and rewrite one question so that it fixes it.",
+      "This practice research plan has a problem. In your notes, name the problem, and rewrite one question so that it fixes it.",
       {ex:"We will study how families in our city cope with costs. We will ask: (1) How much does your household earn in this city? (2) Who in this city helps you when money is short?", label:"Your turn 2: a household study"}
     ]},
     {h:"Check Your turn 2", body:[
@@ -845,7 +845,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u22-l9-x1", after:0, type:"number", q:"In an invented survey, 36 of 300 migrants voted in an election in their country of origin in the past year. What percentage is that?", answer:12, tol:0, unit:"%", why:"36 ÷ 300 × 100 = **12%**. A minority, as Portes and colleagues expected for regular political activity.", wrongs:[
+    {id:"e4u22-l9-x1", after:0, type:"number", q:"In an imaginary survey, 36 of 300 migrants voted in an election in their country of origin in the past year. What percentage is that?", answer:12, tol:0, unit:"%", why:"36 ÷ 300 × 100 = **12%**. A minority, as Portes and colleagues expected for regular political activity.", wrongs:[
       {v:88, tol:0, why:"88% is the share who did **not** vote. The question asks for those who did."},
       {v:0.12, tol:0, why:"That is the share as a decimal. Multiply by 100 to get a percentage."}
     ], hint2:"Divide 36 by 300, then multiply by 100."},
@@ -930,8 +930,8 @@ ICA.addUnit({
       ]},
       "The checklist is clear and easy to apply. Critics noted that it was modeled closely on the Jewish experience, and that few groups fit every point. Many people with strong homeland ties have no plan to “return”, and many feel fully at home where they live. Safran’s own wording allowed for this: a diaspora needed only **several** of the features.",
       {h:"Your turn 1"},
-      "Read this invented case. In your notes, list which of Safran’s six features it shows, and which it doesn’t.",
-      {ex:"People from the island of Varo left during a famine 150 years ago and settled in four countries. Their descendants hold a festival each year with songs about the island’s history, and they raise money for its schools. Most say they feel fully at home where they live and have no plan to move to Varo.", label:"Your turn 1: the Varo community (invented)"}
+      "Read this imaginary case. In your notes, list which of Safran’s six features it shows, and which it doesn’t.",
+      {ex:"People from the island of Varo left during a famine 150 years ago and settled in four countries. Their descendants hold a festival each year with songs about the island’s history, and they raise money for its schools. Most say they feel fully at home where they live and have no plan to move to Varo.", label:"Your turn 1: the Varo community"}
     ]},
     {h:"Check Your turn 1", body:[
       "**Answer to Your turn 1.** Shows: 1 (scattered to four countries), 2 (songs about the island’s history), 5 (money for its schools) and 6 (an ongoing relationship). Doesn’t show: 3 (they feel at home, so not “not accepted”) and 4 (no plan to return). Several features fit, so by Safran’s own wording it can count as a diaspora."
@@ -1049,7 +1049,7 @@ ICA.addUnit({
       ]},
       "States use many tools. They may allow [[dual-citizenship|dual citizenship]] and let citizens vote from abroad. They may cut the cost of sending money home. They may run plans for investment and skills, and culture programs for young people. And they may sell **diaspora bonds**.",
       {h:"Your turn 1"},
-      "In your notes, put each invented measure into one group: **rights and voice**, **money and investment**, or **identity and culture**.",
+      "In your notes, put each measure into one group: **rights and voice**, **money and investment**, or **identity and culture**.",
       {ol:["Citizens abroad can vote at embassies in national elections.","A summer language camp for teenagers whose grandparents emigrated.","A bank account abroad that pays extra interest on savings sent home.","A consulate hotline for workers with unpaid wages.","Tax breaks for emigrants who start a business back home.","A festival abroad paid for by the culture ministry."]},
       "The answers are at the start of the next part."
     ]},
@@ -1061,7 +1061,7 @@ ICA.addUnit({
       "The economists Suhas Ketkar and Dilip Ratha argued that emigrants may accept a lower interest rate than other investors, out of attachment to the homeland. They called this a “patriotic discount”.",
       {ex:"Bond: 1,000 dollars for 5 years at 4% a year.\nInterest each year: 1,000 × 4 ÷ 100 = 40 dollars.\nInterest over 5 years: 40 × 5 = 200 dollars.\nAt the end: the 1,000 dollars back.", label:"Example: simple yearly interest", mono:true},
       {h:"Your turn 2"},
-      "An invented diaspora bond: 2,500 dollars for 6 years at 3.5% a year. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
+      "Suppose you buy a diaspora bond: 2,500 dollars for 6 years at 3.5% a year. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
       {ol:["In A1 type `2500` (the amount). In B1 type `3.5` (the rate). In C1 type `6` (the years).","In D1 type `=A1*B1/100`. Expected: **87.5** dollars a year.","In E1 type `=D1*C1`. Expected: **525** dollars of interest over 6 years."]},
       {lab:"practice", t:"Your turn 2: interest on a diaspora bond (practice sheet)"}
     ]},
@@ -1102,11 +1102,11 @@ ICA.addUnit({
       {t:"Setting up a government office for citizens and descendants living abroad", ok:true, why:"Institutions for the diaspora are main examples. One is the Commission on Filipinos Overseas in the Philippines."},
       {t:"A destination country running language classes for newcomers", why:"That is an integration measure by the destination country. It is not engagement by the origin state."}
     ]},
-    {id:"e4u22-l10-x1", after:3, type:"number", q:"An invented diaspora bond pays 5% a year on 4,000 dollars for 3 years. How much interest does the buyer receive in total, in dollars?", answer:600, tol:0, unit:"dollars", why:"Each year: 4,000 × 5 ÷ 100 = 200 dollars. Over 3 years: 200 × 3 = **600 dollars**.", wrongs:[
+    {id:"e4u22-l10-x1", after:3, type:"number", q:"Suppose a diaspora bond pays 5% a year on 4,000 dollars for 3 years. How much interest does the buyer receive in total, in dollars?", answer:600, tol:0, unit:"dollars", why:"Each year: 4,000 × 5 ÷ 100 = 200 dollars. Over 3 years: 200 × 3 = **600 dollars**.", wrongs:[
       {v:200, tol:0, why:"200 dollars is one year’s interest. Multiply by the 3 years."},
       {v:4600, tol:0, why:"That adds the 4,000 dollars that the buyer gets back. The question asks only for the interest."}
     ], hint2:"Work out one year’s interest first: amount × rate ÷ 100."},
-    {id:"e4u22-l10-x2", after:4, type:"sort", q:"Is each invented action a way of reaching out to people abroad (engagement), or a way of scaring them (repression)? Sort them.", buckets:["Diaspora engagement","Transnational repression"], items:[
+    {id:"e4u22-l10-x2", after:4, type:"sort", q:"Is each action a way of reaching out to people abroad (engagement), or a way of scaring them (repression)? Sort them.", buckets:["Diaspora engagement","Transnational repression"], items:[
       {t:"An embassy runs free legal advice for its citizens working abroad.", b:0, why:"Offering a service to citizens abroad is engagement."},
       {t:"Officials call a student’s parents at home and warn them about her protest posts abroad.", b:1, why:"Pressuring relatives to silence a critic abroad is transnational repression."},
       {t:"A ministry sponsors a heritage-language school abroad.", b:0, why:"Supporting language and culture among descendants is engagement."},
@@ -1168,7 +1168,7 @@ ICA.addUnit({
       "In 1974 Francesco Cerase studied Italians who came home from the United States. He found four types of return:",
       {table:[["Type","Meaning"],["Return of failure","Couldn’t settle or find work abroad"],["Return of conservatism","Saved to buy land or a house and fit back into old ways"],["Return of innovation","Brings new ideas and skills, often meeting resistance"],["Return of retirement","Returns at the end of working life"]]},
       {h:"Your turn 2"},
-      "In your notes, write Cerase’s type for each invented returnee:",
+      "In your notes, write Cerase’s type for each returnee:",
       {ol:["Yusuf comes home after thirty years in a factory abroad and buys a small house near his sister.","After two years abroad, Lina never found steady work and her savings ran out, so she came home.","Teo returns with training in solar power and tries to start a solar cooperative. Older farmers say it is a waste of money."]},
       "The answers are at the start of the next part."
     ]},
@@ -1193,7 +1193,7 @@ ICA.addUnit({
       {list:["savings run out","qualifications earned abroad aren’t recognized","family and friends have changed","children raised abroad may not speak the language well","people sent back by force may face debt, shame or danger"]},
       "Gender matters too. A woman back from domestic work abroad may meet different hopes and judgments than a man back from building work. Some programs offer advice, training or small grants to start a business. Studies differ on how much these help.",
       {h:"Your turn 3"},
-      "An invented friend, Rosa, plans to return home after ten years abroad with her two children. Write 3–5 sentences of advice. Check that your answer:",
+      "Imagine that your friend Rosa plans to return home after ten years abroad with her two children. Write 3–5 sentences of advice. Check that your answer:",
       {list:["names at least two reintegration challenges from this lesson","includes one about her children","suggests one source of support","notes that her return may not be final"]},
       "A model answer is at the start of the next part."
     ]},
@@ -1281,9 +1281,9 @@ ICA.addUnit({
     {h:"Misperceptions and salience", body:[
       "In the six-country study from the warm-up, people guessed too high for how many immigrants live in their country. Many also had wrong ideas about immigrants’ schooling and faith. In the same study’s experiments, giving people the true figures did not change their support for policies that share income more equally. Other studies have found the same: correcting facts alone rarely changes attitudes.",
       "Research by James Dennison and others suggests that attitudes to immigration in many countries change fairly slowly. But **salience**, how important people think the issue is, can rise and fall quickly with events and news coverage.",
-      {ex:"Invented country: people’s average guess of the immigrant share = 30%.\nReal share = 13%.\nGap = 30 − 13 = 17 percentage points.\nThe guess is 30 ÷ 13 = about 2.3 times the real share.", label:"Example: how far off is a guess?", mono:true},
+      {ex:"An imaginary country: people’s average guess of the immigrant share = 30%.\nReal share = 13%.\nGap = 30 − 13 = 17 percentage points.\nThe guess is 30 ÷ 13 = about 2.3 times the real share.", label:"Example: how far off is a guess?", mono:true},
       {h:"Your turn 1"},
-      "Invented survey results. In your notes, work out the gap in percentage points for each country, and say which country’s guess is furthest from reality.",
+      "Practice survey results. In your notes, work out the gap in percentage points for each country, and say which country’s guess is furthest from reality.",
       {table:[["Country","Average guess","Real share"],["Country A","25%","10%"],["Country B","20%","16%"],["Country C","35%","14%"]]},
       "The answers are at the start of the next part."
     ]},
@@ -1295,14 +1295,14 @@ ICA.addUnit({
       {ol:["**equal status** in the situation","**shared goals**","**cooperation**, not competition","**support from institutions**, such as schools, employers or local government"]},
       "In 2006 Thomas Pettigrew and Linda Tropp combined more than 500 studies. Contact between groups usually did reduce prejudice. Allport’s conditions made the effect stronger, but contact helped even without all of them.",
       {h:"Your turn 2"},
-      "An invented town plans a “welcome evening”: long-time residents sit in rows and watch newcomers perform songs, with no time to talk. In your notes, say which of Allport’s four conditions are missing, and suggest one change. The answers are at the start of the next part."
+      "An imaginary town plans a “welcome evening”: long-time residents sit in rows and watch newcomers perform songs, with no time to talk. In your notes, say which of Allport’s four conditions are missing, and suggest one change. The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
       "**Answer to Your turn 2.** Missing: equal status (one group performs, one watches), shared goals and cooperation (no joint task), and probably institutional support beyond one evening. A change: mixed teams of residents and newcomers plan and run the next town festival together, with the council’s backing."
     ]},
     {h:"How framing works", body:[
       "The sociology units introduced [[framing]]. Media scholars use the idea too. Robert Entman (1993) wrote that to frame is to **select** some parts of reality and make them more **salient**, so that readers notice them. A frame suggests four things: what the problem is, what caused it, how to judge it morally, and what to do about it.",
-      {fig:'<svg viewBox="0 0 340 360"><defs><marker id="m12d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="20" y="8" width="300" height="58" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">One fact</text><text class="s" x="170" y="52" text-anchor="middle">“A town’s population grew by 3% through migration”</text><path class="d-ink" d="M110 70L86 96" stroke-width="2" marker-end="url(#m12d)"/><path class="d-ink" d="M230 70L254 96" stroke-width="2" marker-end="url(#m12d)"/><rect class="d-rose" x="8" y="102" width="158" height="78" rx="8" stroke-width="2"/><text x="87" y="128" text-anchor="middle">Threat frame</text><text class="s" x="87" y="150" text-anchor="middle">“strain”, “pressure”,</text><text class="s" x="87" y="166" text-anchor="middle">“control”</text><rect class="d-gold" x="174" y="102" width="158" height="78" rx="8" stroke-width="2"/><text x="253" y="128" text-anchor="middle">Economic frame</text><text class="s" x="253" y="150" text-anchor="middle">“costs”, or “the</text><text class="s" x="253" y="166" text-anchor="middle">workers we need”</text><rect class="d-sage" x="8" y="188" width="158" height="78" rx="8" stroke-width="2"/><text x="87" y="214" text-anchor="middle">Humanitarian</text><text class="s" x="87" y="236" text-anchor="middle">“fleeing danger”,</text><text class="s" x="87" y="252" text-anchor="middle">“in need of help”</text><rect class="d-lup" x="174" y="188" width="158" height="78" rx="8" stroke-width="2"/><text x="253" y="214" text-anchor="middle">Human interest</text><text class="s" x="253" y="236" text-anchor="middle">“meet Hana, the</text><text class="s" x="253" y="252" text-anchor="middle">new town nurse”</text><rect class="d-soft" x="8" y="278" width="324" height="74" rx="8" stroke-width="2"/><text class="s" x="170" y="300" text-anchor="middle">Each frame selects what to show and suggests</text><text class="s" x="170" y="318" text-anchor="middle">a problem, a cause, a judgment and a remedy</text><text class="s" x="170" y="336" text-anchor="middle">(after Entman, 1993)</text></svg>', alt:"One fact at the top: a town’s population grew by 3% through migration. Four boxes show frames for it. A threat frame uses words like strain, pressure and control. An economic frame uses costs, or the workers we need. A humanitarian frame uses fleeing danger and in need of help. A human interest frame introduces Hana, the new town nurse. A note says each frame selects what to show and suggests a problem, a cause, a judgment and a remedy, after Entman 1993.", cap:"One invented fact, four frames. Each can be built from true details, and each leads readers toward different conclusions."},
+      {fig:'<svg viewBox="0 0 340 360"><defs><marker id="m12d" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-panel" x="20" y="8" width="300" height="58" rx="8" stroke-width="2"/><text x="170" y="32" text-anchor="middle">One fact</text><text class="s" x="170" y="52" text-anchor="middle">“A town’s population grew by 3% through migration”</text><path class="d-ink" d="M110 70L86 96" stroke-width="2" marker-end="url(#m12d)"/><path class="d-ink" d="M230 70L254 96" stroke-width="2" marker-end="url(#m12d)"/><rect class="d-rose" x="8" y="102" width="158" height="78" rx="8" stroke-width="2"/><text x="87" y="128" text-anchor="middle">Threat frame</text><text class="s" x="87" y="150" text-anchor="middle">“strain”, “pressure”,</text><text class="s" x="87" y="166" text-anchor="middle">“control”</text><rect class="d-gold" x="174" y="102" width="158" height="78" rx="8" stroke-width="2"/><text x="253" y="128" text-anchor="middle">Economic frame</text><text class="s" x="253" y="150" text-anchor="middle">“costs”, or “the</text><text class="s" x="253" y="166" text-anchor="middle">workers we need”</text><rect class="d-sage" x="8" y="188" width="158" height="78" rx="8" stroke-width="2"/><text x="87" y="214" text-anchor="middle">Humanitarian</text><text class="s" x="87" y="236" text-anchor="middle">“fleeing danger”,</text><text class="s" x="87" y="252" text-anchor="middle">“in need of help”</text><rect class="d-lup" x="174" y="188" width="158" height="78" rx="8" stroke-width="2"/><text x="253" y="214" text-anchor="middle">Human interest</text><text class="s" x="253" y="236" text-anchor="middle">“meet Hana, the</text><text class="s" x="253" y="252" text-anchor="middle">new town nurse”</text><rect class="d-soft" x="8" y="278" width="324" height="74" rx="8" stroke-width="2"/><text class="s" x="170" y="300" text-anchor="middle">Each frame selects what to show and suggests</text><text class="s" x="170" y="318" text-anchor="middle">a problem, a cause, a judgment and a remedy</text><text class="s" x="170" y="336" text-anchor="middle">(after Entman, 1993)</text></svg>', alt:"One fact at the top: a town’s population grew by 3% through migration. Four boxes show frames for it. A threat frame uses words like strain, pressure and control. An economic frame uses costs, or the workers we need. A humanitarian frame uses fleeing danger and in need of help. A human interest frame introduces Hana, the new town nurse. A note says each frame selects what to show and suggests a problem, a cause, a judgment and a remedy, after Entman 1993.", cap:"One example fact, four frames. Each can be built from true details, and each leads readers toward different conclusions."},
       "Frames are not lies. Each of the four frames above can be built from true details. The choice of which details to show is what shapes the reader’s conclusion."
     ]},
     {h:"Words, voices and narratives", body:[
@@ -1310,7 +1310,7 @@ ICA.addUnit({
       "In 2018 Jakob-Moritz Eberl and others reviewed research from Europe. News about migrants often did not let migrants speak. It often used frames of conflict and threat. And news can change how people feel and vote. Presenting migration as a danger to the nation connects to [[securitization]]: treating an issue as a threat to security that needs urgent, special measures. You may have met it in International Relations.",
       "We all tell [[migration-narrative|migration narratives]]: stories that explain who migrants are, why they come and what it means. Stories of threat, of victims and of heroes all simplify. Better reporting lets migrants speak for themselves, gives sources and years for numbers, and shows variety.",
       {h:"Your turn 3"},
-      "Here is an invented headline: “Wave of newcomers puts pressure on town’s schools”. The facts behind it: enrollment rose from 2,000 to 2,150 students in a year, and the town hired four teachers. In your notes, rewrite the headline twice, using only these facts: once in an **economic** frame and once in a **human interest** frame. Model answers are at the start of the next part."
+      "Here is a practice headline: “Wave of newcomers puts pressure on town’s schools”. The facts behind it: enrollment rose from 2,000 to 2,150 students in a year, and the town hired four teachers. In your notes, rewrite the headline twice, using only these facts: once in an **economic** frame and once in a **human interest** frame. Model answers are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3** (models): Economic: “Town hires four teachers as school enrollment rises by 150 students.” Human interest: “Meet the new teachers welcoming 150 more students this year.” Notice that “wave” and “pressure” are gone, and the numbers are back."
@@ -1338,11 +1338,11 @@ ICA.addUnit({
       {t:"Their exact knowledge of migration statistics", why:"Many people misjudge the statistics, and correcting them shifts views only a little; knowledge isn’t the main driver found."},
       {t:"How long they have lived in their town", why:"The review’s main finding was about concerns for the country as a whole, not this."}
     ]},
-    {id:"e4u22-l5-x9", after:1, type:"number", q:"In an invented survey, people’s average guess of the immigrant share in their country is 28%. The real share is 12%. How far off is the guess, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract: 28 − 12 = **16 percentage points**.", wrongs:[
+    {id:"e4u22-l5-x9", after:1, type:"number", q:"In an imaginary survey, people’s average guess of the immigrant share in their country is 28%. The real share is 12%. How far off is the guess, in percentage points?", answer:16, tol:0, unit:"percentage points", why:"Subtract: 28 − 12 = **16 percentage points**.", wrongs:[
       {v:2.3, tol:0.05, why:"That is how many times larger the guess is (28 ÷ 12). The question asks for the gap in percentage points: subtract."},
       {v:40, tol:0, why:"You added the two figures. The gap is the difference: 28 − 12."}
     ], hint2:"Subtract the real share from the guess."},
-    {id:"e4u22-l5-x2", after:5, type:"sort", q:"Which frame does each invented headline mainly use?", buckets:["Threat","Economic","Humanitarian","Human interest"], items:[
+    {id:"e4u22-l5-x2", after:5, type:"sort", q:"Which frame does each practice headline mainly use?", buckets:["Threat","Economic","Humanitarian","Human interest"], items:[
       {t:"“Borders under strain as arrivals rise”", b:0, why:"“Under strain” presents migration as pressure or danger: a threat frame."},
       {t:"“Farms say harvest depends on seasonal workers”", b:1, why:"The focus is on the economy and labor needs."},
       {t:"“Families fleeing a hurricane need shelter, aid agencies say”", b:2, why:"The emphasis is on danger and need for help: a humanitarian frame."},
@@ -1351,7 +1351,7 @@ ICA.addUnit({
       {t:"“Calls for tougher controls after border incident”", b:0, why:"An incident linked to calls for control is a threat or security frame."}
     ]},
     {id:"e4u22-l5-x8", after:6, type:"explain", q:"Use Entman’s idea of framing to analyze the headline ‘Flood of migrants overwhelms border town’, and rewrite it more neutrally.", size:"3–5 sentences", model:"Entman (1993) wrote that to frame is to select some parts of reality and make them more salient. A frame suggests a problem, a cause, a moral judgment and a remedy. The headline defines the problem as a town being ‘overwhelmed’. The water metaphor ‘flood’ suggests a natural disaster, not individual people, and hints at a remedy: keeping people out. It gives no numbers, no source and no migrants’ voices. A more neutral version: ‘Arrivals in border town rise to 1,200 this month, officials say; shelters report a shortage of beds.’", points:["Explains framing as selecting and making some aspects salient", "Identifies the problem definition or implied remedy in the headline", "Points out the water metaphor and what it suggests", "Gives a rewrite with numbers or a source in place of the metaphor"]},
-    {id:"e4u22-l5-x3", after:8, type:"spot", q:"Read this invented news paragraph. Tap each part that is **unsupported, loaded or misleading**.", ask:"unsupported, loaded or misleading", parts:[
+    {id:"e4u22-l5-x3", after:8, type:"spot", q:"Read this practice news paragraph. Tap each part that is **unsupported, loaded or misleading**.", ask:"unsupported, loaded or misleading", parts:[
       {t:"A flood of newcomers is swamping the town,", flag:true, why:"Loaded water metaphors (“flood”, “swamping”) frame people as a natural disaster rather than giving facts."},
       " according to residents. ",
       {t:"Council figures show the population grew by 3% between 2020 and 2025 through migration.", flag:false, why:"A specific figure with a source and period: the kind of claim you can check."},
@@ -1406,10 +1406,10 @@ ICA.addUnit({
       {table:[["Design","How it works"],["[[natural-experiment|Natural experiment]]","A sudden event, such as the Mariel boatlift, affects one place but not similar places. Researchers compare them before and after."],["[[panel-study|Panel study]]","The same people are surveyed again and again over years, so changes can be followed."],["[[field-experiment|Field experiment]]","Researchers send matched fake job applications that differ only in the applicant’s name, and count the replies."],["[[meta-analysis|Meta-analysis]]","Researchers combine the results of many studies on one question. This is often one step in a **systematic review**: a search for every good study on the question, using rules set in advance."]]},
     ]},
     {h:"A field experiment, step by step", body:[
-      {ex:"Researchers send 200 applications with a locally common name and 200 identical ones with a name common among migrants.\nCallbacks: 30 and 20.\nCallback rates: 30 ÷ 200 × 100 = 15%; 20 ÷ 200 × 100 = 10%.\nRatio: 15 ÷ 10 = 1.5. The local name got 1.5 times as many callbacks: 3 for every 2 that the migrant name got. Put another way, 50% more.", label:"Example: a hiring field experiment (invented numbers)", mono:true},
+      {ex:"Suppose researchers send 200 applications with a locally common name and 200 identical ones with a name common among migrants.\nCallbacks: 30 and 20.\nCallback rates: 30 ÷ 200 × 100 = 15%; 20 ÷ 200 × 100 = 10%.\nRatio: 15 ÷ 10 = 1.5. The local name got 1.5 times as many callbacks: 3 for every 2 that the migrant name got. Put another way, 50% more.", label:"Example: a hiring field experiment (practice numbers)", mono:true},
       "Real tests of this kind have found unfair hiring in many countries. People with a migrant or minority name got fewer replies. In 2019 a team led by Lincoln Quillian compared 97 such tests in nine countries. They found it in all nine.",
       {h:"Your turn 1"},
-      "In your notes, name the design that fits each invented plan:",
+      "In your notes, name the design that fits each plan:",
       {ol:["Follow 3,000 refugee families every year for ten years.","Compare wages in a city before and after a sudden arrival with similar cities that had no arrival.","Combine the results of 60 published studies on migration and wages."]},
       "The answers are at the start of the next part."
     ]},
@@ -1432,7 +1432,7 @@ ICA.addUnit({
       ]},
       "Estimates depend on choices. Is a child’s schooling a cost of the parents? Are shared costs, such as defense, included? Is the time span one year, or a whole life? And how old and skilled are the people counted, and how did they arrive?",
       {h:"Your turn 2"},
-      "Invented figures, in billions of dollars, for one year. Migrants in a country pay 5.2 in taxes and receive 4.9 in public spending. The country’s GDP is 400. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
+      "Practice figures, in billions of dollars, for one year. Migrants in a country pay 5.2 in taxes and receive 4.9 in public spending. The country’s GDP is 400. Open the Formula Lab practice sheet. Tap **Clear the sheet**; if it says **Tap again to clear**, tap it again. Then type:",
       {ol:["In A1 type `5.2` (taxes paid). In B1 type `4.9` (spending received).","In C1 type `=A1-B1`. Expected: **0.3** (billion): a small positive net impact.","In D1 type `400` (GDP). In E1 type `=C1/D1*100`. Expected: **0.075**, so about 0.08% of GDP when rounded to two decimal places."]},
       {lab:"practice", t:"Your turn 2: a net fiscal impact (practice sheet)"},
       "Compare your answer with the OECD’s finding: well under 0.5% of GDP either way."
@@ -1466,7 +1466,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e4u22-l12-x1", after:2, type:"number", q:"In an invented hiring experiment, 400 applications with a name common among migrants get 32 callbacks. What is the callback rate, in percent?", answer:8, tol:0, unit:"%", why:"32 ÷ 400 × 100 = **8%**.", wrongs:[
+    {id:"e4u22-l12-x1", after:2, type:"number", q:"Suppose that in a hiring experiment, 400 applications with a name common among migrants get 32 callbacks. What is the callback rate, in percent?", answer:8, tol:0, unit:"%", why:"32 ÷ 400 × 100 = **8%**.", wrongs:[
       {v:0.08, tol:0, why:"That is the rate as a decimal. Multiply by 100 for a percentage."},
       {v:12.5, tol:0, why:"You divided 400 by 32. Put the callbacks on top: 32 ÷ 400 × 100."}
     ], hint2:"Divide the callbacks by the applications, then multiply by 100."},
@@ -1529,7 +1529,7 @@ ICA.addUnit({
       "Research with migrants can do real good. It can correct myths, improve services and let people speak for themselves. It can also do harm. Think of a list of names, an address, or a note about someone’s papers. In the wrong hands, it could lead to arrest, removal, lost jobs or danger to family back home."
     ]},
     {h:"Cheska’s first plan", body:[
-      {ex:"Cheska Ibabao is a master’s student from the Philippines. She lives at Kamome House, an invented shared house in Shioura, an invented harbor town from this academy’s Japanese course. She came to Japan to study, and she is still learning the Shioura dialect herself. She wants to study how workers at the town’s seafood plant learn the dialect. Her roommate Rodrigo works part-time on the plant’s packing line. He says many of his co-workers are students still learning Japanese. Cheska’s first plan:\n“I will ask the plant manager to choose 10 foreign workers and sit in on the interviews to help. I will write each person’s name, nationality and visa type in a spreadsheet.”", label:"Example: a first research plan"},
+      {ex:"Cheska Ibabao is a master’s student from the Philippines. She lives at Kamome House, a shared house in the harbor town of Shioura. She came to Japan to study, and she is still learning the Shioura dialect herself. She wants to study how workers at the town’s seafood plant learn the dialect. Her roommate Rodrigo works part-time on the plant’s packing line. He says many of his co-workers are students still learning Japanese. Cheska’s first plan:\n“I will ask the plant manager to choose 10 foreign workers and sit in on the interviews to help. I will write each person’s name, nationality and visa type in a spreadsheet.”", label:"Example: a first research plan"},
       "This plan comes from good intentions. It also has problems. The next parts give you the tools to find them."
     ]},
     {h:"Vulnerability and consent", body:[
@@ -1599,7 +1599,7 @@ ICA.addUnit({
       {t:"Putting interview recordings into a free online tool to translate them, without checking where the files are kept", b:1, why:"The recordings may end up on someone else’s servers. Check the tool’s terms and your ethics approval first."},
       {t:"Storing notes under pseudonyms, with the key kept separately", b:0, why:"Pseudonymization lowers the risk if the notes are seen by the wrong person."}
     ]},
-    {id:"e4u22-l13-x2", after:5, type:"spot", q:"Tap each part of this invented research plan that raises an ethical concern.", ask:"raises an ethical concern", parts:[
+    {id:"e4u22-l13-x2", after:5, type:"spot", q:"Tap each part of this practice research plan that raises an ethical concern.", ask:"raises an ethical concern", parts:[
       {t:"We will study how newcomers find housing,", flag:false, why:"A useful question that could improve services."},
       " ",
       {t:"recruiting only through the landlords who rent to them,", flag:true, why:"Landlords are gatekeepers with power over tenants, so people may feel unable to refuse or speak freely."},
@@ -1665,12 +1665,12 @@ ICA.addUnit({
      {t:"She is 1.5 generation, because her parents are migrants", why:"The 1.5 generation were born abroad and arrived as children. Yuki was born in the country."},
      {t:"She is second generation, and may lack citizenship where she was born", ok:true, why:"She was born to migrant parents, so she is second generation. Under a jus sanguinis system, she may not get citizenship by birth there."},
      {t:"She is a citizen there, because everyone born in a country is its citizen", why:"Only countries with birthright citizenship (jus soli) give citizenship to children born there. This country passes it mainly through parents."}]},
-   {id:"e4u22-cp06", lesson:"e4u22-l9", level:2, q:"A study of a town’s social life counts only activities inside the country. It ignores residents’ daily calls, money transfers and family obligations with relatives abroad. Which problem does this show?", options:[
+   {id:"e4u22-cp06", lesson:"e4u22-l9", level:2, q:"Suppose a study of a town’s social life counts only activities inside the country. It ignores residents’ daily calls, money transfers and family obligations with relatives abroad. Which problem does this show?", options:[
      {t:"Methodological nationalism", ok:true, why:"Wimmer and Glick Schiller named the habit of treating the nation-state as the natural container of social life, so research assumes societies stop at borders."},
      {t:"Superdiversity among residents", why:"That idea is about the many ways residents differ. The problem here is that the study leaves out ties across borders."},
      {t:"Selective acculturation", why:"Selective acculturation is the second generation learning new ways while keeping key parts of their parents’ culture. It isn’t a research flaw."},
      {t:"Acculturative stress", why:"Acculturative stress is the strain of adapting to a new culture. It isn’t a flaw in how a study is designed."}]},
-   {id:"e4u22-cp07", lesson:"e4u22-l10", level:2, q:"Researchers find that a government’s embassy photographs and threatens its critics who live abroad. What do researchers call this?", options:[
+   {id:"e4u22-cp07", lesson:"e4u22-l10", level:2, q:"Suppose researchers find that a government’s embassy photographs and threatens its critics who live abroad. What do researchers call this?", options:[
      {t:"Diaspora engagement by the state", why:"Diaspora engagement is states reaching out to emigrants, through ministries, voting from abroad or diaspora bonds. Threatening critics is a different practice."},
      {t:"A social remittance", why:"Social remittances are ideas, practices and connections that migrants send home. This is pressure from a state on people abroad."},
      {t:"A diaspora bond", why:"A diaspora bond is a way for states to borrow money from emigrants. It has nothing to do with threatening critics."},
@@ -2214,7 +2214,7 @@ ICA.addUnit({
      {t:"They guessed almost exactly.", why:"Their estimates were far too high."},
      {t:"They greatly underestimated it.", why:"The error went the other way."},
      {t:"The study didn’t ask.", why:"This was a central question of the study."}]},
-   {id:"e4u22-q38", lesson:"e4u22-l5", level:2, q:"A headline reads: “Wave of arrivals swamps local services.” Which framing device is most obvious?", options:[
+   {id:"e4u22-q38", lesson:"e4u22-l5", level:2, q:"Imagine a headline that reads: “Wave of arrivals swamps local services.” Which framing device is most obvious?", options:[
      {t:"Water metaphors for people", ok:true, why:"“Wave” and “swamps” present people as a natural disaster and frame migration as an overwhelming force."},
      {t:"A human interest story about one person", why:"No individual is mentioned."},
      {t:"A sourced statistic with a year", why:"The headline gives no figures or sources."},
@@ -2285,7 +2285,7 @@ ICA.addUnit({
      {t:"Migrants’ employment rates", why:"That is an outcome measure, from sources such as OECD and EU indicators."},
      {t:"How at home migrants feel", why:"That needs a survey of feelings and relationships."},
      {t:"The number of migrants in each country", why:"MIPEX scores policies, not population numbers."}]},
-   {id:"e4u22-q52", lesson:"e4u22-l7", level:2, q:"Migrants’ employment rate is 55% and the native-born rate is 70%. A journalist writes that migrants’ rate is “15% lower”. What is the precise way to say it?", options:[
+   {id:"e4u22-q52", lesson:"e4u22-l7", level:2, q:"Suppose migrants’ employment rate is 55% and the native-born rate is 70%. A journalist writes that migrants’ rate is “15% lower”. What is the precise way to say it?", options:[
      {t:"It is 15 percentage points lower.", ok:true, why:"Subtracting one percentage from another gives percentage points: 70 − 55 = 15. A relative difference would be a different number (15 ÷ 70, about 21%)."},
      {t:"It is 15 times lower.", why:"55% is not 15 times smaller than 70%. The difference is 15 percentage points."},
      {t:"It is 125% lower.", why:"That adds the two rates. Subtract them instead."},

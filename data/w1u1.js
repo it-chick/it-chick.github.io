@@ -444,10 +444,10 @@ ICA.addUnit({
         {h:"Your turn 1"},
         "Freewrite about the place you chose for your starting piece in lesson 1. You will use what you find in lesson 5.",
         {lab:"write", tool:"free", task:"w1u1-l4-s1", seconds:300, textLabel:"Your brief", t:"Your turn 1: five minutes about your place", prompt:"Freewrite for five minutes about the place from your starting piece. Don’t stop, delete or fix. If you get stuck, write “What I notice is…” or “I remember…” and keep going. When the timer ends, type >> in front of the one sentence you like best.", text:"**Five minutes, no stopping.**\n\nWrite about your place from lesson 1: what you see, hear and smell there, who goes there, what happens at different times of day, and why it matters to you.\n\nNobody else will read this. Spelling, grammar and order don’t matter. You can mix languages if that helps.\n\nAt the end, mark your best sentence by typing >> in front of it.", rubric:["I wrote for the full five minutes","I kept going instead of deleting","I found at least three details that are not in my starting piece","I marked the one sentence I like best"]},
-        "What other learners often notice is at the start of the next part."
+        "What you might notice is at the start of the next part."
       ]},
       {h:"Check Your turn 1", body:[
-        "**What learners often notice in Your turn 1:** the first minute is the hardest. After that, details appear that you had forgotten: a sound, a smell, a person who is always there. Many people find that their best sentence comes in the last two minutes. If you wrote less than you hoped, that is normal too; the habit gets easier with practice. To compare, look again at the bus-station freewrite earlier in this lesson: it is messy, but it found three exact details."
+        "**What you might notice in Your turn 1:** the first minute can be the hardest. After that, details may appear that you had forgotten: a sound, a smell, a person who is always there. Your best sentence may come in the last two minutes. If you wrote less than you hoped, that is normal too; the habit gets easier with practice. To compare, look again at the bus-station freewrite earlier in this lesson: it is messy, but it found three exact details."
       ]},
       {h:"More ways in", body:[
         "Freewriting is one way in. Here are others:",
@@ -549,7 +549,7 @@ ICA.addUnit({
         "Don’t reread your starting piece yet. You will compare the two versions at the end."
       ]},
       {h:"A model: before and after", body:[
-        "Here is how one learner, Aroha, changed her piece about a weekend market. These are short extracts, not the full 200 words.",
+        "Imagine that Aroha wrote her piece about a weekend market. Here is how she changed it. These are short extracts, not the full 200 words.",
         {ex:"The market near my house is a very nice place. There are a lot of things there and many people go there. It is very busy and noisy but I like it. You can buy many things like food and clothes. It is open on weekends. It is my favorite place in the city because it is very special for me.", label:"Before (extract)"},
         {ex:"Every Saturday from 6 a.m., the parking lot behind the train station turns into a market. By eight, you have to turn sideways to pass between the stalls. On the left, an older man sells ten kinds of chili, each in its own basket. On the right, a family fries banana fritters and sells them in paper cones. Under all the voices, you can still hear the trains. Go early, bring cash, and eat a fritter while it is hot.", label:"After (extract)"},
         {list:["**Reader:** Aroha named one, a friend visiting the city for the first time. So the after version ends with advice.","**Details:** “a lot of things” became chili in baskets and fritters in paper cones. The reader can see them.","**Order:** she walks the reader in. First comes the time, then the place, then the stalls on the left and right, and last a sound.","**Length:** the after version is only a little longer. It uses its words better."]},
