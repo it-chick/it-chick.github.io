@@ -175,6 +175,17 @@ AFX.MUGI["stress.normal"] = 3976; AFX.MUGI["stress.timeattack"] = 8026; AFX.MUGI
    Time Attack: 60 s of aiming at a strong human pace, 2 s to read a sentence and pop = 30 sentences × up to 350
    (100 + 200 streak + 50 quick) = 10,500; Endless has no end. Board keys keep the hub's names (pop.relaxed, pop). */
 AFX.MUGI["pop.relaxed"] = 3401; AFX.MUGI["pop"] = 10501; AFX.MUGI["pop.endless"] = 99999;
+/* Spelling Keys (arcade/spelling.html, Kana Keys' engine): Normal 15 words × (100 + up to 100 quick) = 3,000, + 20 a streak step
+   (max +200): 1,100 for the first 11 + 200 × 4 = 1,900: 4,900. Time Attack: 120 s of typing at a strong human pace, 4 s to
+   read and type a word = 30 words, each 100 + 50 quick (half the hint time left) = 4,500, + the streak (1,100 + 200 × 19 =
+   4,900): 9,400. Endless has no end. */
+AFX.MUGI["spell"] = 4901; AFX.MUGI["spell.timed"] = 9401; AFX.MUGI["spell.endless"] = 99999;
+/* Pair Up (English) and Collocation Match: the same rules, boards and scores as Pair Up. Normal: 18 pairs, 2,200 for the first 11
+   + 300 × 7 = 4,300. Time Attack: 90 s at the same strong pace, 1.5 s a pair = 60 pairs: 2,200 + 300 × 49 = 16,900. Endless has no end. */
+AFX.MUGI["pairen.relaxed"] = 4301; AFX.MUGI["pairen.timed"] = 16901; AFX.MUGI["pairen.endless"] = 99999;
+AFX.MUGI["colloc.relaxed"] = 4301; AFX.MUGI["colloc.timed"] = 16901; AFX.MUGI["colloc.endless"] = 99999;
+/* Preposition Pop: the same rules and scores */
+AFX.MUGI["prep.relaxed"] = 3401; AFX.MUGI["prep"] = 10501; AFX.MUGI["prep.endless"] = 99999;
 /* Kana Keys (Dec 2026 rebuild, arcade/kanakeys.js): Normal 20 words × (100 + up to 100 quick) + 20 a streak step (max +200):
    4,000 + 2,900 = 6,900. Time Attack: 90 s of typing at a strong human pace, 3 s a word = 30 words, each 100 + 50 quick
    (half the hint time left), + the streak (2,900 for the first 20 + 200 × 10): 4,500 + 4,900 = 9,400. Endless has no end.
@@ -212,7 +223,7 @@ AFX.add = function(st, key, score){
 /* Arcade prizes: every page with the Arcade's effects also gets shared/prizes.js (tickets), from next to this file */
 (function(){ try {
   var me = document.currentScript && document.currentScript.src; if (!me) return;
-  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=7");
+  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=9");
   var go = function(){ if (root.ICAPrizes || document.querySelector('script[src*="prizes.js"]')) return; var s = document.createElement("script"); s.src = src; document.head.appendChild(s); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 } catch(err){} })();
