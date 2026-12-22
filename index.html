@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=1">
 <link rel="stylesheet" href="shared/style.css?v=v254">
-<script src="shared/catalog.js?v=v282"></script>
-<script src="shared/engine.js?v=v282"></script>
+<script src="shared/catalog.js?v=v283"></script>
+<script src="shared/engine.js?v=v283"></script>
 <script src="shared/studyroom.js?v=v212"></script>
 <script src="shared/theme.js?v=4"></script>
 <link rel="stylesheet" href="shared/device.css?v=2">
@@ -251,9 +251,9 @@ function nextLesson(st){
   var l = st.last && ICA.lessons[st.last.lesson];
   if (l && !(st.lessons[l.id] || {}).done) return {l:l, resume:true};
   if (!l && st.startAt && ICA.lessons[st.startAt] && !(st.lessons[st.startAt] || {}).done){ var sl = ICA.lessons[st.startAt], su = ICA.unitById[sl.unit];
-    var rest = ICA.units.filter(function(u){ return u.track === su.track && u.n >= su.n; });
+    var rest = ICA.units.filter(function(u){ return u.track === su.track && u.n >= su.n && !u.optional; });
     for (var r = 0; r < rest.length; r++){ var rl = ICA.unitLessons(rest[r].id); for (var q = 0; q < rl.length; q++) if (!(st.lessons[rl[q].id] || {}).done) return {l:rl[q], resume:false}; } }
-  var order = ICA.units.filter(function(u){ return !st.tracks.length || st.tracks.indexOf(u.track) > -1; });
+  var order = ICA.units.filter(function(u){ return !u.optional && (!st.tracks.length || st.tracks.indexOf(u.track) > -1); });
   if (l){ var lu = ICA.unitById[l.unit]; order = [lu].concat(order.filter(function(u){ return u !== lu; })); }
   for (var k = 0; k < order.length; k++){ var ls = ICA.unitLessons(order[k].id); for (var j = 0; j < ls.length; j++) if (!(st.lessons[ls[j].id] || {}).done) return {l:ls[j], resume:false}; }
   return null;
@@ -431,7 +431,7 @@ function progressSheet(){
   var doneAll = 0, totalAll = 0;
   var oneTrack = function(tid){
     var t = ICA.tracks[tid], us = ICA.units.filter(function(u){ return u.track === tid; }), d = 0, n = 0;
-    var rows = us.map(function(u){ var p = ICA.unitProgress(u.id); d += p.done; n += p.total; return '<a class="prow" href="quests/index.html#'+u.id+'"><div class="spread small"><span>Unit '+u.n+' · '+esc(u.title)+'</span><span>'+p.done+'/'+p.total+' ›</span></div><div class="bar"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div></a>'; }).join("") + '<a class="btn small" href="quests/index.html#'+tid+'">Open '+esc(t.name)+' →</a>';
+    var rows = us.map(function(u){ var p = ICA.unitProgress(u.id); if (!u.optional){ d += p.done; n += p.total; } return '<a class="prow" href="quests/index.html#'+u.id+'"><div class="spread small"><span>Unit '+u.n+' · '+esc(u.title)+'</span><span>'+p.done+'/'+p.total+' ›</span></div><div class="bar"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div></a>'; }).join("") + '<a class="btn small" href="quests/index.html#'+tid+'">Open '+esc(t.name)+' →</a>';
     doneAll += d; totalAll += n; var mine = st.tracks.indexOf(tid) > -1;
     return '<details class="ptrack"'+(mine && d ? " open" : "")+'><summary><span class="pt"><span class="chev" aria-hidden="true">▸</span> <b>'+t.icon+' '+esc(t.name)+'</b>'+(mine ? ' <span class="chip">My track</span>' : '')+'</span><span class="small">'+d+'/'+n+'</span><span class="bar"><i style="width:'+(n?d/n*100:0)+'%"></i></span></summary><div class="stack" style="gap:8px;margin-top:8px">'+rows+'</div></details>';
   };

@@ -22,10 +22,13 @@ ICA.addTrack({id:"w1", n:13, name:"Writing Craft", icon:"🖋️", cls:"w1", ele
 /* Working with AI (Dec 2026), in the group "Tech". Live since v282. */
 ICA.addTrack({id:"t5", tip:"Starts from zero. Digital Foundations Unit 12 is a gentle introduction.", n:14, name:"Working with AI", icon:"🤝", cls:"t2", elective:true, blurb:"Using AI well, safely and honestly in everyday work and life: asking clearly, checking what comes back, protecting private information, and knowing when not to use it. No coding, and no AI account needed.", basis:"OECD and European Union AI Literacy Framework (2026) · UNESCO AI Competency Framework for Students · NIST AI Risk Management Framework"});
 
+/* How Modern IT Works (Dec 2026), in the group "Tech". preview:true hides it until the owner approves it. */
+ICA.addTrack({id:"t6", preview:true, tip:"Best after Digital Foundations, especially Units 3, 4 and 12.", n:15, name:"How Modern IT Works", icon:"🛠️", cls:"t1", elective:true, blurb:"What happens behind the screens at work and online: office networks, servers and the cloud, how AI works inside, security, how software gets made, and what IT people do. No coding needed.", basis:"NIST Cybersecurity Framework 2.0 · OpenStax Foundations of Information Systems · OpenStax Introduction to Computer Science · published incident reports"});
+
 /* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
    Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */
 ICA.GROUPS = [
-  {id:"tech",  label:"Tech",         tracks:["t1","t5","t2","t3"]},
+  {id:"tech",  label:"Tech",         tracks:["t1","t5","t6","t2","t3"]},
   {id:"lang",  label:"Languages",    tracks:["e5","e6","e3"]},
   {id:"expr",  label:"Expression",   tracks:["w1","a1","d1"]},
   {id:"study", label:"Study skills", tracks:["e1","t4"]},

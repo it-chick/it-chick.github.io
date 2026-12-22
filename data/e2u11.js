@@ -1024,7 +1024,7 @@ ICA.addUnit({
   "reveal": "**Perhaps 1 in 3.** The YIVO Encyclopedia gives about 750,000 people. Thirty years later, their state was gone. Russia, Prussia and Austria had divided it. This lesson is about the lands between large empires, from the Baltic Sea to the Balkans. Their peoples often remember the same events in very different ways."
  },
  "goals": [
-  "Use the city of Plovdiv to show how many states and communities can shape one place",
+  "Use a city such as Lviv or Plovdiv to show how many states and communities can shape one place",
   "Explain where the Cyrillic alphabet came from, and why three countries claim the heritage of Kyivan Rus",
   "Describe the strengths and limits of the Polish-Lithuanian Commonwealth and of the Cossack Hetmanate",
   "Give a fair account of Ottoman rule in the Balkans, and explain the debate about the word “yoke”",
@@ -1032,53 +1032,55 @@ ICA.addUnit({
  ],
  "learn": [
   {
-   "h": "One house on an old wall",
+   "h": "One city, many names",
    "body": [
     {
-     "lead": "In 1847, in the city of Plovdiv, a master builder named Hadji Georgi Stanchovski finished a grand house for the Kuyumdzhioglu family."
+     "lead": "Some cities stay in the same place while the borders around them move. Lviv, in today’s Ukraine, is one of them."
     },
-    "It had twelve rooms with carved wooden ceilings and more than 130 windows. Its east side was built on the city’s ancient defense wall.",
-    "The city was then in the Ottoman Empire. Later, in independent Bulgaria, the house became a girls’ school, a hat factory and a flour store. Today it is a museum. The city has layers too.",
     {
      "table": [
       [
-       "Age",
-       "Name and rulers",
-       "What is left"
+       "When",
+       "Who ruled Lviv",
+       "A name for it"
       ],
       [
-       "Thracian",
-       "A hill town of an ancient Balkan people",
-       "Early walls and layers on the hill of Nebet Tepe"
+       "From the mid-1200s",
+       "Danylo, a prince whose family had ruled in Kyivan Rus, founded it. He named it after his son Lev, “lion”",
+       "Lviv (Ukrainian)"
       ],
       [
-       "Macedonian, from the 340s BCE",
-       "Philippopolis, “city of Philip”, after Philip II, the father of Alexander the Great",
-       "Later layers of the walls"
+       "1349–1772",
+       "The kings of Poland, later Poland-Lithuania",
+       "Lwów (Polish)"
       ],
       [
-       "Roman",
-       "A major city of the province of Thrace",
-       "A theater, a stadium, a synagogue floor, and a church with large mosaics from the 300s CE"
+       "1772–1918",
+       "The Austrian emperors",
+       "Lemberg (German)"
       ],
       [
-       "Byzantine and Bulgarian, to the 1300s",
-       "The two states fought over it many times",
-       "Christian graves above the ruined church"
+       "1919–1939",
+       "Poland again, after a war with Ukrainian forces",
+       "Lwów"
       ],
       [
-       "Ottoman, from the late 1300s",
-       "Filibe. The government rebuilt it and settled people from Anatolia there",
-       "Mosques, including one still used in the center"
+       "1939–1991",
+       "The Soviet Union, with a German occupation from 1941 to 1944",
+       "Lvov (Russian)"
       ],
       [
-       "National Revival, 1700s–1800s",
-       "Still Ottoman. Orthodox merchants grew rich",
-       "Painted houses in the Old Town"
+       "Since 1991",
+       "Independent Ukraine",
+       "Lviv"
       ]
      ]
     },
-    "In the 1800s, Bulgarians, Turks, Greeks, Armenians, Jews and Roma all lived in the city. Greek and Bulgarian speakers shared one Orthodox Church, and Plovdiv was a center of their dispute over who should lead it."
+    "Ukrainians, Poles, Jews, Armenians and Germans shaped the city together. UNESCO says that its old streets still show where the different communities had their own quarters. That mixture was largely destroyed in the 1940s. The German occupiers murdered almost all of the city’s Jews, and after the war most Poles were moved to Poland.",
+    "Farther south, in the Balkans, Plovdiv in Bulgaria is far older. People lived around its hills in prehistoric times, and it is often called the oldest city in Europe where people have always lived. Archaeologists still discuss when the settlement became a real city. The Thracians, an ancient Balkan people, were there before Philip II of Macedon, who gave it his name. After Romans, Byzantines and Bulgarians came the Ottomans, who called it Filibe.",
+    {
+     "key": "In this region, one place often belongs to the history of several peoples. This lesson follows the states that ruled them, and the people who lived between them."
+    }
    ]
   },
   {
@@ -1381,7 +1383,7 @@ ICA.addUnit({
     },
     "In 2021, the historian Krzysztof Popek compared these estimates. He found that no exact count is possible, but that clearly more Muslims than Bulgarians died in the war.",
     "In 1878, the Treaty of Berlin created a Bulgarian principality and a separate region, Eastern Rumelia, whose assembly met in Plovdiv. Some Muslims returned, but many never did. The two lands united in 1885.",
-    "The Kuyumdzhioglu house had not moved. Built in Ottoman Filibe, it now stood in Bulgaria."
+    "Plovdiv had not moved. It had been Ottoman Filibe for centuries, and now it was a Bulgarian city. In the same years, Lviv was still Lemberg, in Austria-Hungary."
    ]
   },
   {
@@ -1462,27 +1464,27 @@ ICA.addUnit({
    "id": "e2u11-l14-x1",
    "after": 0,
    "type": "order",
-   "q": "You are digging down through Plovdiv in your imagination. Put the city’s layers in order, from the oldest to the newest.",
+   "q": "A family stays in Lviv for many generations. Put these moments in the order in which the family would see them.",
    "items": [
     {
-     "t": "A Thracian settlement on the hills",
-     "why": "The Thracians were there before the Macedonians came."
+     "t": "Prince Danylo’s new town gets the name of his son, Lev",
+     "why": "The city was founded in the mid-1200s."
     },
     {
-     "t": "Philippopolis, named after a Macedonian king",
-     "why": "Philip II took the place in the 340s BCE."
+     "t": "The king of Poland takes the city",
+     "why": "Poland took it in 1349 and ruled for more than 400 years."
     },
     {
-     "t": "A Roman theater, and later a church with mosaics",
-     "why": "The church dates from the 300s CE."
+     "t": "Officials arrive from Vienna and write “Lemberg”",
+     "why": "Austria took the region in 1772."
     },
     {
-     "t": "Filibe, with its mosques",
-     "why": "Ottoman rule began in the late 1300s."
+     "t": "The city is part of Poland again, between the two world wars",
+     "why": "Austria-Hungary broke up in 1918. Poland ruled the city until 1939."
     },
     {
-     "t": "The Kuyumdzhioglu house",
-     "why": "1847, in the National Revival period."
+     "t": "The city is in the Soviet Union",
+     "why": "Soviet rule began in 1939 and, after the German occupation, lasted from 1944 to 1991."
     }
    ]
   },
@@ -1667,7 +1669,7 @@ ICA.addUnit({
     "how": [
      "Choose a city anywhere in the world that has had more than one name or ruler.",
      "On the website of a museum, a city archive or UNESCO, find at least three periods of its past.",
-     "Make a small table like the one for Plovdiv: age, rulers, and what is left. Add one community that used to live there, or still does."
+     "Make a small table like the one for Lviv: age, rulers, and what is left. Add one community that used to live there, or still does."
     ],
     "write": "City… age 1… age 2… age 3… community… source…"
    },
@@ -1691,7 +1693,10 @@ ICA.addUnit({
   }
  ],
  "sources": [
-  {
+  {"t": "Internet Encyclopedia of Ukraine (Canadian Institute of Ukrainian Studies), Lviv", "url": "https://www.encyclopediaofukraine.com/pages%5CL%5CV%5CLviv.htm"},
+   {"t": "UNESCO World Heritage List, L’viv: the Ensemble of the Historic Centre (inscribed 1998)", "url": "https://whc.unesco.org/en/list/865"},
+   {"t": "Archaeology in Bulgaria (March 26, 2018), report on the Nebet Tepe excavations and the age of Plovdiv", "url": "https://archaeologyinbulgaria.com/2018/03/26/latest-discoveries-in-nebet-tepe-fortress-cast-doubt-on-status-of-bulgarias-plovdiv-as-oldest-city-in-europe"},
+   {
    "t": "UNESCO Tentative Lists, The Ancient Plovdiv (Bulgaria, 2004), and the 2018 entry on the Bishop’s Basilica and mosaics of Philippopolis (whc.unesco.org/fr/listesindicatives/6287)",
    "url": "https://whc.unesco.org/en/tentativelists/1948"
   },

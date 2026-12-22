@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v282"></script>
-<script src="../shared/engine.js?v=v282"></script>
+<script src="../shared/catalog.js?v=v283"></script>
+<script src="../shared/engine.js?v=v283"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/prizes.js?v=7"></script>
 <script src="props.js?v=145"></script>
@@ -93,7 +93,7 @@ function home(){
   if (!mine.length) h += '<div class="card">You haven’t chosen any tracks yet. Every track is listed below, and you can choose yours on the sticky note on the desk.</div>';
   function trackTile(id, compact){
     var t = ICA.tracks[id], units = ICA.units.filter(function(u){ return u.track === id; });
-    var done = 0, total = 0; units.forEach(function(u){ var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
+    var done = 0, total = 0; units.forEach(function(u){ if (u.optional) return; var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
     var pct = total ? Math.round(done/total*100) : 0;
     return '<a class="tile" href="#'+id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.blurb))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
   }
@@ -124,7 +124,7 @@ function trackSeen(st, tid){   /* the last time a lesson on this track was opene
 function nextInTrack(st, tid){   /* {l, resume}: the lesson left open on this track, else its first lesson not done (from the starting point set in setup) */
   var l = st.last && ICA.lessons[st.last.lesson];
   if (l && ICA.unitById[l.unit].track === tid && !(st.lessons[l.id] || {}).done) return {l:l, resume:true};
-  var us = ICA.units.filter(function(u){ return u.track === tid; }).sort(function(a, b){ return a.n - b.n; }), from = 0;
+  var us = ICA.units.filter(function(u){ return u.track === tid && !u.optional; }).sort(function(a, b){ return a.n - b.n; }), from = 0;
   var sl = st.startAt && ICA.lessons[st.startAt], su = sl && ICA.unitById[sl.unit];
   if (su && su.track === tid) from = su.n;
   var passes = from ? [us.filter(function(u){ return u.n >= from; }), us] : [us];
@@ -161,7 +161,7 @@ function track(id){
   if (units.length && ICA.checkpointQs(units[0].id).length) h += placeTile(id);
   var pl = placed(id), outN = pl && pl.tested ? pl.n : 0;
   var G = t.groups || [], gi = function(u){ for (var i = 0; i < G.length; i++) if (u.n >= G[i].from && u.n <= G[i].to) return i; return -1; }, lastG = -2;
-  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+'</h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
+  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+'</h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span>'+(u.optional ? '<span class="st"><b>Optional</b>: you can finish the course without it</span>' : '')+'<span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
   var cap = ICA.capstones[id];
   if (cap){ var cs = ICA.load().lessons[cap.id] || {}, cdone = Object.keys(cs.apply || {}).filter(function(k){ return cs.apply[k]; }).length;
     h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
