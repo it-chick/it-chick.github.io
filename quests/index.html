@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>Courses · IT CHICK Academy</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IT CHICK Academy">
+<meta property="og:title" content="Courses · IT CHICK Academy">
+<meta property="og:description" content="A cozy study desk for learning from zero: computers, coding and data, Japanese and English, with hands-on labs, games and a library of textbooks.">
+<meta property="og:image" content="https://lifsvefr.com/it-chick/shared/brand/og-3.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IT CHICK">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../shared/fonts.css?v=1">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/style.css?v=v254">
+<script src="../shared/catalog.js?v=v275"></script>
+<script src="../shared/engine.js?v=v275"></script>
+<script src="../shared/theme.js?v=2"></script>
+<script src="../shared/prizes.js?v=7"></script>
+<script src="props.js?v=145"></script>
+<script src="../data/story.js?v=v212"></script>
+<script src="../data/story-audio.js?v=v212"></script>
+<style>
+.tgrps{gap:8px}
+.tgrp{font-size:.95em;color:var(--soft);margin:8px 0 -2px}
+.tgrps>.tgrp:first-child{margin-top:0}
+.lhead{display:grid;gap:8px}
+/* "Your tracks": a bookmark card for the next lesson, then pinned courses, then the rest by subject group */
+.contcard{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:start;background:var(--panel);border:1.5px solid var(--rose);border-radius:var(--r);padding:12px 44px 12px 14px;text-decoration:none;color:var(--ink)}
+.contcard:after{content:"";position:absolute;top:-1.5px;right:16px;width:14px;height:30px;background:var(--rose);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
+.contcard .ic{grid-row:1/span 4;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:var(--roseTint)}
+.contcard .k{font-size:.84em;color:var(--soft)}
+.contcard .lt{font-family:var(--display);font-weight:800;font-size:1.12em;line-height:1.25}
+.contcard .st{font-size:.84em;color:var(--soft)}
+.contcard .go{justify-self:start;margin-top:6px;background:var(--rose);color:var(--bg);border-radius:99px;padding:0 16px;min-height:36px;display:inline-flex;align-items:center;font-weight:700;font-size:.92em}
+.contcard:hover .go,.contcard:focus-visible .go{background:var(--espresso)}
+.trow{position:relative}
+.trow .tile{padding-right:58px}
+.pin{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:44px;height:44px;border:0;border-radius:10px;background:transparent;color:var(--soft);font-size:21px;line-height:1;display:grid;place-items:center;cursor:pointer}
+.pin:hover{background:var(--panel2);color:var(--gold)}
+.pin[aria-pressed="true"]{color:var(--gold)}
+.pin:focus-visible{outline:3px solid var(--lupine);outline-offset:-2px}
+.mytracks{gap:8px}
+.mytracks>.tgrp:first-child{margin-top:0}
+.goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
+.partnav{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:10;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line)}
+.sec{display:grid;gap:12px}
+.ostab{display:flex;gap:6px;flex-wrap:wrap}
+.ostab button{border:1.5px solid var(--line);background:var(--panel);border-radius:99px;padding:5px 12px;font-size:.88em;font-weight:700;color:var(--soft)}
+.ostab button[aria-pressed="true"]{background:var(--lupTint);border-color:var(--lupine);color:var(--ink)}
+.book{display:grid;gap:4px}
+.status{font-size:.84em;color:var(--soft)}
+.lessonrow .num{font-family:var(--mono);font-weight:700}
+.unithero{display:grid;gap:10px}
+.unithero .icon{font-size:34px}
+.ptable{width:100%;border-collapse:collapse}.ptable td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.ptable .pmark{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main class="wrap" id="app" aria-live="polite"><p class="muted">Loading…</p></main>
+<script>
+(function(){
+var $ = ICA.$, esc = ICA.esc, md = ICA.md;
+var app = document.getElementById("app"), bar;
+var OS = [["win","Windows"],["mac","Mac"],["chromeos","Chromebook"],["phone","Phone or tablet"]];
+/* First visit: show steps for the device in hand (the learner's own choice is remembered after that). */
+function guessOS(){ var u = navigator.userAgent || ""; if (/Android|iPhone|iPad|iPod|Mobile/i.test(u) || (/Macintosh/.test(u) && navigator.maxTouchPoints > 1)) return "phone"; if (/CrOS/.test(u)) return "chromeos"; if (/Macintosh|Mac OS X/.test(u)) return "mac"; return "win"; }
+var APPS = [["ms","Microsoft 365"],["google","Google"],["libre","LibreOffice"],["apple","Apple"]];
+var PART = [["learn","Learn"],["try","Try"],["apply","Apply"],["check","Check"],["read","Read"]];
+var curPart = "learn";
+
+function setTitle(t){ document.title = t === "Courses" ? "Courses · IT CHICK Academy" : t + " · Courses"; bar.querySelector(".title").textContent = t; }
+function trackOf(id){ return ICA.tracks[id]; }
+function lessonIndex(l){ var ls = ICA.unitLessons(l.unit); return ls.indexOf(l); }
+
+/* ---------- track list ---------- */
+function home(){
+  setTitle("Courses");
+  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Courses</div><h1>Your courses</h1><p class="muted">Each lesson has four steps: Learn, Try, Apply and Check. Most lessons also suggest free textbook reading to go with them.</p></div>';
+  var ids = Object.keys(ICA.tracks).sort(function(a,b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
+  var mine = ids.filter(function(id){ return chosen.indexOf(id) > -1; }), rest = ids.filter(function(id){ return chosen.indexOf(id) < 0; });
+  if (!mine.length) h += '<div class="card">You haven’t chosen any tracks yet. Every track is listed below, and you can choose yours on the sticky note on the desk.</div>';
+  function trackTile(id, compact){
+    var t = ICA.tracks[id], units = ICA.units.filter(function(u){ return u.track === id; });
+    var done = 0, total = 0; units.forEach(function(u){ var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
+    var pct = total ? Math.round(done/total*100) : 0;
+    return '<a class="tile" href="#'+id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.blurb))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
+  }
+  if (mine.length) h += '<h2>Your tracks</h2>'+contCard(st, mine)+'<div class="stack mytracks">'+myTracks(st, mine)+'</div>';
+  /* the other tracks, by subject group (data/tracks.js, the same groups as setup on the desk) */
+  var grouped = ICA.trackGroups(rest).map(function(g){ return '<h3 class="tgrp">'+esc(g.label)+'</h3>'+g.tracks.map(trackTile).join(""); }).join("");
+  if (grouped) h += '<h2>'+(mine.length ? "Other tracks" : "All tracks")+'</h2><div class="stack tgrps">'+grouped+'</div>';
+  app.innerHTML = h + '</div>';
+  /* track tiles in "Your tracks" have a ★ pin next to them */
+  function pinned(id){ return pinsOf(st).indexOf(id) > -1; }
+  function myTile(id){ var t = ICA.tracks[id], on = pinned(id);
+    return '<div class="trow">'+trackTile(id, true)+'<button type="button" class="pin" data-pin="'+id+'" aria-pressed="'+on+'" aria-label="Pin '+esc(t.name)+' to the top" title="'+(on ? "Unpin" : "Pin to the top")+'"><span aria-hidden="true">'+(on ? "★" : "☆")+'</span></button></div>'; }
+  function myTracks(st, mine){
+    var pins = pinsOf(st).filter(function(id){ return mine.indexOf(id) > -1; }), others = mine.filter(function(id){ return pins.indexOf(id) < 0; });
+    var order = ICA.trackOrder(), byRecent = function(a, b){ return (trackSeen(st, b) - trackSeen(st, a)) || (order.indexOf(a) - order.indexOf(b)); };
+    var out = pins.length ? '<h3 class="tgrp">Pinned</h3>'+pins.map(myTile).join("") : "";
+    return out + ICA.trackGroups(others).map(function(g){ return '<h3 class="tgrp">'+esc(g.label)+'</h3>'+g.tracks.slice().sort(byRecent).map(myTile).join(""); }).join("");
+  }
+}
+/* ---------- "Your tracks" helpers: pins, when each track was last studied, and its next lesson ---------- */
+function pinsOf(st){ return Array.isArray(st.pins) ? st.pins.filter(function(id){ return ICA.tracks[id]; }) : []; }
+function trackSeen(st, tid){   /* the last time a lesson on this track was opened or finished (0 if never) */
+  var t = (st.trackSeen || {})[tid] || 0, l = st.last && ICA.lessons[st.last.lesson];
+  if (l && ICA.unitById[l.unit] && ICA.unitById[l.unit].track === tid) t = Math.max(t, +st.last.ts || 1);
+  Object.keys(st.lessons).forEach(function(k){ var d = st.lessons[k].done, x = ICA.lessons[k]; if (d && x && ICA.unitById[x.unit] && ICA.unitById[x.unit].track === tid) t = Math.max(t, +d || 1); });
+  return t;
+}
+function nextInTrack(st, tid){   /* {l, resume}: the lesson left open on this track, else its first lesson not done (from the starting point set in setup) */
+  var l = st.last && ICA.lessons[st.last.lesson];
+  if (l && ICA.unitById[l.unit].track === tid && !(st.lessons[l.id] || {}).done) return {l:l, resume:true};
+  var us = ICA.units.filter(function(u){ return u.track === tid; }).sort(function(a, b){ return a.n - b.n; }), from = 0;
+  var sl = st.startAt && ICA.lessons[st.startAt], su = sl && ICA.unitById[sl.unit];
+  if (su && su.track === tid) from = su.n;
+  var passes = from ? [us.filter(function(u){ return u.n >= from; }), us] : [us];
+  for (var p = 0; p < passes.length; p++) for (var i = 0; i < passes[p].length; i++){ var ls = ICA.unitLessons(passes[p][i].id); for (var j = 0; j < ls.length; j++) if (!(st.lessons[ls[j].id] || {}).done) return {l:ls[j], resume:false}; }
+  return null;
+}
+function contCard(st, mine){   /* the most recently studied course with a lesson left (or, before any study, the first chosen one) */
+  var cands = mine.concat(Object.keys(ICA.tracks).filter(function(t){ return mine.indexOf(t) < 0 && trackSeen(st, t); }));
+  cands.sort(function(a, b){ return (trackSeen(st, b) - trackSeen(st, a)) || (mine.indexOf(a) - mine.indexOf(b)); });
+  for (var i = 0; i < cands.length; i++){ var nx = nextInTrack(st, cands[i]); if (!nx) continue;
+    var t = ICA.tracks[cands[i]], l = nx.l, u = ICA.unitById[l.unit];
+    return '<a class="contcard" href="#'+l.id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="k">'+esc(t.name)+'</span><span class="lt">'+esc(l.title)+'</span>'+
+      '<span class="st">Unit '+u.n+', lesson '+l.n+'</span><span class="go">'+(nx.resume ? "Continue" : "Start")+'</span></a>'; }
+  return "";
+}
+app.addEventListener("click", function(e){
+  var b = e.target.closest("[data-pin]"); if (!b) return;
+  var id = b.getAttribute("data-pin"), st = ICA.load(), ps = pinsOf(st), i = ps.indexOf(id);
+  if (i > -1) ps.splice(i, 1); else ps.unshift(id);
+  try { st.pins = ps; ICA.save(); } catch(x){}
+  var y = window.scrollY; home(); window.scrollTo(0, y);
+  var nb = app.querySelector('[data-pin="'+id+'"]'); if (nb) nb.focus();
+  ICA.toast(i > -1 ? "Unpinned" : "Pinned to the top");
+});
+
+/* ---------- one track ---------- */
+function track(id){
+  var t = trackOf(id); setTitle(t.name);
+  var units = ICA.units.filter(function(u){ return u.track === id; });
+  var h = '<div class="stack"><a href="#" class="small">← All tracks</a><div><h1>'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
+  if (id === "e3" && storyList().length) h += '<a class="tile storytile" href="#story"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Kamome House: the story so far</span><span class="st">One short, optional episode per unit, written by Mugi. '+storyList().filter(function(e){ return storyRead(e.unit); }).length+' of '+storyList().length+' read.</span></span></a>';
+  if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html"><span class="ic" aria-hidden="true">📝</span><span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
+  if (id === "t2") h += '<a class="tile" href="../labs/chick.html"><span class="ic" aria-hidden="true">🐥</span><span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
+  if (units.length && ICA.checkpointQs(units[0].id).length) h += placeTile(id);
+  var pl = placed(id), outN = pl && pl.tested ? pl.n : 0;
+  var G = t.groups || [], gi = function(u){ for (var i = 0; i < G.length; i++) if (u.n >= G[i].from && u.n <= G[i].to) return i; return -1; }, lastG = -2;
+  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+'</h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
+  var cap = ICA.capstones[id];
+  if (cap){ var cs = ICA.load().lessons[cap.id] || {}, cdone = Object.keys(cs.apply || {}).filter(function(k){ return cs.apply[k]; }).length;
+    h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
+  h += '</div>';
+  app.innerHTML = h;
+}
+/* ---------- placement tests (Pass 28): start where you are ----------
+   Built from each unit's checkpoint questions, easy units first. Language tracks get a longer exam (24 questions:
+   2 or 3 per unit, one easier and one harder); the others about one per unit, one per pair of units in long tracks.
+   It stops early when several units in a row go wrong. You start at the first unit where you slip twice in a row.
+   "Tested out" only marks earlier units on the track page; nothing is locked or marked done. */
+var PLACE_LANG = {e3:2, e1:3};
+function placeUnits(tid){ return ICA.units.filter(function(u){ return u.track === tid; }).sort(function(a, b){ return a.n - b.n; }); }
+function placeSteps(tid){
+  var us = placeUnits(tid), per = PLACE_LANG[tid], steps = [];
+  if (per) us.forEach(function(u){ steps.push({units:[u], n:per}); });
+  else if (us.length > 15) for (var k = 0; k < us.length; k += 2) steps.push({units:us.slice(k, k + 2), n:1});
+  else us.forEach(function(u){ steps.push({units:[u], n:1}); });
+  steps.forEach(function(st, si){   /* pick the questions now: easier first, then harder */
+    var qs = [];
+    for (var j = 0; j < st.n; j++){
+      var u = st.units[j % st.units.length], bank = ICA.checkpointQs(u.id).filter(function(q){ return qs.indexOf(q) < 0; }),
+          want = st.n === 1 ? 2 : j === 0 ? 1 : 3, pick = bank.filter(function(q){ return (q.level || 2) === want; });
+      if (!pick.length) pick = bank; if (pick.length) qs.push(pick[Math.floor(Math.random() * pick.length)]);
+    }
+    st.qs = qs; st.right = 0; st.asked = 0;
+  });
+  return steps;
+}
+var PL = null;   /* the placement test on screen */
+app.addEventListener("click", function(e){
+  if (!PL || location.hash !== "#place-"+PL.tid) return;
+  if (e.target.closest("[data-pnext]")){ PL.advance(); return; }
+  if (e.target.closest("[data-pagain]")){ placement(PL.tid); window.scrollTo(0, 0); return; }
+  var b = e.target.closest("[data-ptest]");
+  if (b){ var all = ICA.load(), p = all.placed && all.placed[PL.tid]; if (p){ p.tested = true; ICA.save(); } b.disabled = true; b.textContent = "Marked as tested out ✓"; ICA.toast("Done. They’re marked on the track page."); }
+});
+function placeLabel(tid){ return PLACE_LANG[tid] ? "Placement exam" : "Placement quiz"; }
+function placed(tid){ var p = (ICA.load().placed || {})[tid]; return p || null; }
+function placeTile(tid){
+  var p = placed(tid), n = placeSteps(tid).reduce(function(a, s){ return a + s.qs.length; }, 0), u = p && ICA.unitById[p.start];
+  return '<a class="tile" href="#place-'+tid+'"><span class="ic" aria-hidden="true">🧭</span><span class="tx"><span class="tt">'+placeLabel(tid)+': where should I start?</span><span class="st">'+
+    (p && u ? 'Your result: start at Unit '+u.n+'. Take it again any time.' : 'About '+n+' questions, easy to hard. It suggests a starting unit, so you can skip what you already know.')+'</span></span></a>';
+}
+function placement(tid){
+  var t = trackOf(tid), steps = placeSteps(tid), si = 0, qi = 0, total = steps.reduce(function(a, s){ return a + s.qs.length; }, 0), asked = 0, right = 0, misses = 0;
+  setTitle(placeLabel(tid)+" · "+t.name);
+  app.innerHTML = '<div class="stack"><a href="#'+tid+'" class="small">← '+esc(t.name)+'</a><div><div class="eyebrow">'+placeLabel(tid)+'</div><h1>Where should I start?</h1>'+
+    '<p class="muted">Up to '+total+' questions, from the first unit to the last. Answer what you can; a guess is fine, but “I don’t know” is fine too, and makes the result more honest. It stops early if it gets clearly too hard.</p></div>'+
+    '<div class="small"><b id="ppos">1</b> of up to '+total+' · <span id="punit"></span></div><div id="pbox"></div><div id="pnav"></div></div>';
+  function cur1(){ return steps[si]; }
+  function show(){
+    var st = cur1(), q = st.qs[qi];
+    document.getElementById("ppos").textContent = asked + 1;
+    document.getElementById("punit").textContent = st.units.map(function(u){ return "Unit "+u.n; }).join(" & ");
+    var box = document.getElementById("pbox"); box.innerHTML = ""; var d = document.createElement("div"); box.appendChild(d);
+    var opts = (q.fixed || ICA.labelOpts(q) ? q.options.slice() : ICA.shuffle(q.options.slice())).concat([{t:"I don’t know", why:"No problem: that’s what the placement is for."}]);
+    document.getElementById("pnav").innerHTML = "";
+    ICA.exercise(d, ICA.figFields(q, {id:"place-"+q.id, type:"mcq", q:q.q, options:opts.map(function(o){ return {t:o.t, ok:!!o.ok, why:o.why}; }), why:q.why, fixed:true}), {quiz:true, onAnswer:function(ok){
+      asked++; st.asked++; if (ok){ right++; st.right++; }
+      document.getElementById("pnav").innerHTML = '<div class="lessonnav"><span class="small muted">'+right+' right so far</span><button class="btn primary" data-pnext>Next →</button></div>';
+      var b = app.querySelector("[data-pnext]"); if (b) b.focus();
+    }});
+  }
+  function advance(){
+    var st = cur1(); qi++;
+    if (qi < st.qs.length) return show();
+    /* a step is done: count units in a row with nothing right */
+    misses = st.right === 0 ? misses + 1 : 0;
+    si++; qi = 0;
+    var stop = misses >= (PLACE_LANG[tid] ? 2 : 3);
+    if (si >= steps.length || stop) return finish();
+    show();
+  }
+  function finish(){
+    var asked1 = steps.filter(function(s){ return s.asked; }), start = null;
+    /* start at the first step that isn't solid, unless it's a lone slip followed by a solid step */
+    for (var k = 0; k < steps.length; k++){
+      var s = steps[k], solid = s.asked && s.right === s.asked, nxt = steps[k + 1], nextSolid = nxt && nxt.asked && nxt.right === nxt.asked;
+      if (!s.asked || (!solid && !nextSolid)){ start = s.units[0]; break; }
+    }
+    var allSolid = !start, last = placeUnits(tid).slice(-1)[0];
+    if (!start) start = last;
+    var all = ICA.load(); all.placed = all.placed || {};
+    var prev = all.placed[tid];
+    var res = {start:start.id, n:start.n, date:Date.now(), right:right, of:asked, tested:false};
+    all.placed[tid] = res; if (prev && prev.tested && start.n >= prev.n) res.tested = true; ICA.save();
+    var jlpt = tid === "e3" ? (start.n <= 1 ? "just starting (kana)" : start.n <= 4 ? "working toward N5" : start.n <= 8 ? "around N5, working toward N4" : allSolid ? "around N3" : "around N4, working toward N3") : "";
+    var rng = start.n === 2 ? "Unit 1" : "Units 1–"+(start.n - 1);
+    var rows = steps.map(function(s){ var mark = !s.asked ? '<span class="muted">not asked</span>' : s.right === s.asked ? '✅ '+s.right+'/'+s.asked : s.right ? '🟡 '+s.right+'/'+s.asked : '❌ 0/'+s.asked;
+      return '<tr><td>'+s.units.map(function(u){ return 'Unit '+u.n+' · '+esc(u.title); }).join('<br>')+'</td><td class="pmark">'+mark+'</td></tr>'; }).join("");
+    app.innerHTML = '<div class="stack"><a href="#'+tid+'" class="small">← '+esc(t.name)+'</a><div class="card stack"><div class="eyebrow">Your result</div>'+
+      '<h2>'+(allSolid ? 'You know this track well' : start.n === 1 ? 'Start at the beginning: Unit 1' : 'Start at Unit '+start.n+': '+esc(start.title))+'</h2>'+
+      '<p>'+right+' of '+asked+' right.'+(jlpt ? ' For Japanese, that puts you <b>'+jlpt+'</b>.' : '')+'</p>'+
+      '<p class="small muted">'+(allSolid ? 'Every unit came out solid. Jump to any unit that interests you, or try the capstone project.' : start.n === 1 ? 'Unit 1 builds what the rest of the track needs, so it’s the best place to begin.' : rng+' '+(start.n === 2 ? 'looks' : 'look')+' solid. You can mark '+(start.n === 2 ? 'it' : 'them')+' “tested out”: they stay open for review, and nothing is locked or marked done.')+'</p>'+
+      '<div class="lessonnav">'+(start.n > 1 && !allSolid ? '<button class="btn" data-ptest="'+tid+'">Mark '+rng+' tested out</button>' : '')+'<a class="btn primary" href="#'+start.id+'">Go to Unit '+start.n+' →</a></div></div>'+
+      '<h2>Unit by unit</h2><div class="tablewrap"><table class="ptable"><tbody>'+rows+'</tbody></table></div><button class="btn" data-pagain>Take it again</button></div>';
+    if (window.ICATheme && right) ICATheme.flourish();
+  }
+  PL = {tid:tid, advance:advance};
+  if (!total){ app.innerHTML = '<p class="muted">No questions for this track yet.</p>'; return; }
+  show();
+}
+
+function capById(id){ for (var k in ICA.capstones) if (ICA.capstones[k].id === id) return ICA.capstones[k]; return null; }
+function capAfter(c){ var us = (c.after || []).map(function(x){ return ICA.unitById[x]; }).filter(Boolean); if (!us.length) return "the track"; var ns = us.map(function(u){ return u.n; }).sort(function(a, b){ return a - b; }); return "Units " + ns.join(", ").replace(/, (\d+)$/, " and $1"); }
+
+/* ---------- a track's capstone project ---------- */
+function capstone(c){
+  var t = trackOf(c.track), s = ICA.lessonState(c.id), notes = s.notes || {}, rub = s.rubric || {}; setTitle(c.title);
+  var unitLink = function(x){ var u = ICA.unitById[x]; return u ? '<a href="#'+u.id+'">Unit '+u.n+'</a>' : ''; };
+  var h = '<div class="stack"><a href="#'+c.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+(c.icon || "🎓")+'</span><div><span class="chip '+t.cls+'">Capstone</span><h1 style="margin-top:6px">'+esc(c.title)+'</h1></div><p>'+md(c.blurb)+'</p><span class="small muted">Work on it over as many sittings as you like · best after '+(c.after || []).map(unitLink).join(", ")+'</span></div>';
+  h += '<div class="card stack">'+(c.brief || []).map(function(p){ return '<p>'+md(p)+'</p>'; }).join("")+'</div>';
+  if (c.deliver) h += '<div class="callout key"><b class="h">What you will end with</b>'+md(c.deliver)+'</div>';
+  h += '<h2>Stages</h2><div class="stack">'+c.stages.map(function(st, i){
+    return '<div class="task"><input type="checkbox" id="tk'+i+'" data-task="'+i+'"'+((s.apply || {})[i] ? " checked" : "")+'><div style="flex:1;min-width:0"><label for="tk'+i+'"><b>'+(i + 1)+'.</b> '+md(st.t)+'</label>'+
+      (st.units && st.units.length ? '<span class="small muted" style="display:block;margin-top:2px">Uses '+st.units.map(unitLink).join(", ")+'</span>' : '')+
+      '<div class="how"><ol>'+st.how.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>'+
+      (st.write ? writeBox(i, st.write, notes[i]) : '')+'</div></div>';
+  }).join("")+'</div>';
+  h += '<h2>Rubric: check your own work</h2><p class="small muted">For each point, would someone reading your work see this? Be honest: it’s just for you, and it goes into your capstone record in the Printer.</p><div class="stack">'+c.rubric.map(function(r, i){ var v = rub[i] == null ? -1 : rub[i];
+    return '<div class="card"><b>'+md(r.c)+'</b><p class="small">'+md(r.d)+'</p><div class="seg3" role="group" aria-label="'+esc(r.c.replace(/[*_`]/g, ""))+'">'+[["0","Not yet"],["1","Partly"],["2","Yes"]].map(function(o){ return '<button type="button" data-rub="'+i+'" data-v="'+o[0]+'" aria-pressed="'+(+o[0] === v)+'">'+o[1]+'</button>'; }).join("")+'</div></div>'; }).join("")+'</div>';
+  if (c.share) h += '<div class="callout tip"><b class="h">Show it to someone</b>'+md(c.share)+'</div>';
+  h += '<div class="lessonnav"><a class="btn" href="../forge/index.html">🖨️ Print my capstone record</a><button class="btn primary" data-capdone>'+(s.done ? "Finished ✓" : "Mark my capstone finished")+'</button></div>';
+  h += '<button class="report" data-report="Capstone: '+esc(c.title)+'">Report a mistake in this capstone</button></div>';
+  app.innerHTML = h;
+}
+
+/* ---------- a notes box for an Apply task or capstone stage with `write:` (Dec 2026) ----------
+   The `write` text used to be only grey placeholder text that vanished on the first key. Now it stays visible:
+   an outline ("Date · Device · …", "Title… Aim… Limitation…" or one heading per line) is shown above the box AND
+   put into the empty box as editable lines; a one-line prompt is shown above the box. Once the learner has typed
+   (even emptied the box), their own text is kept and the box is never refilled. */
+/* Guess first: the right answer was option A far too often, so the order is mixed (stable per question, so it doesn't jump around) */
+function hookOrder(hk){
+  if (hk.options.some(function(o){ return /^\s*\(?[a-dA-D1-4][).]\s/.test(String(o)); }) || /\b(option|answer) [A-D]\b|\(\s*[a-d]\s*\)/.test(String(hk.reveal || ""))) return hk.options.map(function(o, j){ return j; });   /* labelled options keep their order */
+  function h(t){ var x = 2166136261; for (var i = 0; i < t.length; i++){ x ^= t.charCodeAt(i); x = Math.imul(x, 16777619); } return x >>> 0; }
+  return hk.options.map(function(o, j){ return j; }).sort(function(a, b){ return h(String(hk.q)+"|"+a) - h(String(hk.q)+"|"+b); });
+}
+function writeParts(w){
+  var t = String(w).trim(), parts;
+  if (/\n/.test(t)) parts = t.split(/\n+/);
+  else if (/\s·\s/.test(t)) parts = t.split(/\s+·\s+/);
+  else if (/…\s*[A-Za-z0-9(]/.test(t)) parts = t.replace(/…\s*(?=[A-Za-z0-9(])/g, "…\u0001").split("\u0001");   /* "Title… Aim…" only: Japanese "それは…" stays whole */   // no look-behind: older iPhones can’t read it
+  else parts = [t];
+  return parts.map(function(x){ return x.trim(); }).filter(Boolean);
+}
+function writePlain(x){ return String(x).replace(/\[([^\]]+)\]\{[^}]*\}/g, "$1").replace(/\*\*|`/g, ""); }
+function writeBox(i, w, saved){
+  var parts = w === true ? [] : writeParts(w), outline = parts.length > 1;
+  var fill = saved != null ? saved : outline ? parts.map(function(x){ x = writePlain(x); return x + (/[…:?.!。？]$/.test(x) ? " " : ": "); }).join("\n") : "";
+  var top = w === true ? '' : outline ? '<div class="wtpl"><span class="small muted">Your notes follow this outline (it’s in the box, ready to fill in):</span><ol>'+parts.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>' : '<p class="wprompt small">'+md(w)+'</p>';
+  return '<label class="lb" for="w'+i+'" style="display:block;margin-top:8px">Your notes</label>'+top+'<textarea id="w'+i+'" data-write="'+i+'"'+(outline ? ' rows="'+Math.min(12, parts.length + 2)+'"' : '')+' placeholder="'+esc(w === true ? "Write what you noticed…" : outline ? "Write your notes here…" : writePlain(w))+'">'+esc(fill)+'</textarea><span class="small muted">Saved on this device as you type.</span>';
+}
+
+/* ---------- one unit ---------- */
+function bookRef(r){
+  var b = ICA.books[r.book]; if (!b) return "";
+  return '<div class="card book"><a href="'+esc(b.url)+'" target="_blank" rel="noopener"><b>'+esc(b.title)+'</b></a><span class="small muted">'+esc(b.by)+' · '+esc(b.ed)+' · '+esc(b.fmt)+'</span><span><b>Read:</b> '+md(r.where)+'</span>'+(r.note ? '<span class="small">'+md(r.note)+'</span>' : '')+'</div>';
+}
+function unit(id){
+  var u = ICA.unitById[id], t = trackOf(u.track); setTitle("Unit "+u.n+" · "+u.title);
+  var p = ICA.unitProgress(u.id);
+  var h = '<div class="stack"><a href="#'+u.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+u.icon+'</span><div><span class="chip '+t.cls+'">Unit '+u.n+'</span><h1 style="margin-top:6px">'+esc(u.title)+'</h1></div><p>'+md(u.blurb)+'</p>'+(u.goals ? '<div><b>By the end you can:</b><ul class="goals">'+u.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '')+'<div class="bar" aria-label="'+p.done+' of '+p.total+' lessons done"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div><span class="small muted">'+p.done+' of '+p.total+' lessons done</span></div>';
+  h += '<h2>Lessons</h2><div class="stack">'+u.lessons.map(function(l){ var d = ICA.lessonDone(l.id), s = ICA.load().lessons[l.id]; var started = s && (s.learn || Object.keys(s.tries||{}).length); return '<a class="tile lessonrow" href="#'+l.id+'"><span class="ic"><span class="num">'+l.n+'</span></span><span class="tx"><span class="tt">'+esc(l.title)+'</span><span class="st">'+(d ? 'Done' : started ? 'In progress' : 'Not started yet')+'</span>'+(l.read && l.read.length ? '<span class="st">📖 '+md(l.read[0].where)+(l.read.length > 1 ? ' + '+(l.read.length-1)+' more' : '')+'</span>' : '')+'</span>'+(d ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }).join("")+'</div>';
+  var ep = storyEp(u.id);
+  if (ep && !ep.draft) h += '<h2>Story <span class="small muted">(optional)</span></h2><a class="tile storytile" href="#story-'+u.id+'"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Episode '+ep.n+' · '+md(ep.title)+'</span><span class="st">Kamome House · '+esc(ep.month)+' · '+esc(ep.level)+(storyRead(u.id) ? ' · read' : ' · best after the lessons')+'</span></span>'+(storyRead(u.id) ? '<span class="chip done">✓ Read</span>' : '')+'</a>';
+  var cpq = ICA.checkpointQs(u.id);
+  if (cpq.length){ var cp = ICA.load().lessons[u.id+"-cp"], fresh = !!(u.cpBank && u.cpBank.length), need = Math.ceil(cpq.length * ICA.CP_PASS), passed = cp && cp.check && cp.check.best >= need;
+    h += '<h2>Unit checkpoint</h2><a class="tile" href="#'+u.id+'-cp"><span class="ic" aria-hidden="true">'+(passed ? "✅" : "🏁")+'</span><span class="tx"><span class="tt">Checkpoint: '+cpq.length+' questions'+(passed ? ' · passed' : '')+'</span><span class="st">'+(cp && cp.check ? "Best: "+cp.check.best+" of "+cp.check.of+(passed ? "." : ". "+need+" right is a pass, if you want one.")+" Retake any time." : (fresh ? "New questions you haven’t seen in the lessons, mixing the whole unit. "+need+" of "+cpq.length+" is a pass, if you want one." : "Mixed questions from the whole unit.")+" Take it whenever you feel ready.")+'</span></span></a>'; }
+  if (u.read && u.read.length) h += '<h2>Read alongside</h2><div class="stack">'+u.read.map(bookRef).join("")+'</div>';
+  h += srcList(u.sources);
+  h += '<button class="report" data-report="Unit: '+esc(u.title)+'">Report a mistake in this unit</button></div>';
+  app.innerHTML = h;
+}
+
+/* ---------- reading: always obvious ---------- */
+function bookTitle(r){ var b = ICA.books[r.book]; return b ? b.title : ""; }
+function srcList(list){ list = (list || []).filter(function(x){ return x && x.url && /^https:\/\//.test(x.url); }); return list.length ? '<h3 style="margin-top:16px">Sources and links</h3><ul class="srclist">'+list.map(function(x){ return '<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+md(x.t || x.url)+' ↗</a></li>'; }).join("")+'</ul>' : ''; }
+function hasRead(l){ return (l.read && l.read.length) || (l.sources && l.sources.length); }
+function readGroups(l){ var g = [], by = {}; l.read.filter(function(r){ return ICA.books[r.book]; }).forEach(function(r){ if (!by[r.book]){ by[r.book] = {b:ICA.books[r.book] || {}, items:[]}; g.push(by[r.book]); } by[r.book].items.push(r); }); return g; }
+function readCard(l){
+  if (!l.read || !l.read.length) return "";
+  var s = ICA.lessonState(l.id);
+  return '<button class="readcard" data-readinfo="'+l.id+'"><span class="bk" aria-hidden="true">📖</span><span class="rk"><span class="eyebrow" style="color:var(--gold)">'+(s.readDone ? "Reading ✓ done" : "Reading for this lesson")+'</span>'+readGroups(l).map(function(g){ return '<b>'+esc(g.b.title||"")+'</b><span class="small">'+g.items.map(function(r){ return md(r.where); }).join("<br>")+'</span>'; }).join("")+'<span class="small muted">Tap for how to find it</span></span></button>';
+}
+function readChip(l){
+  if (!l.read || !l.read.length) return "";
+  var s = ICA.lessonState(l.id), gs = readGroups(l), n = l.read.length;
+  return '<button class="readchip" data-readinfo="'+l.id+'"><span aria-hidden="true">📖</span><span>'+(s.readDone ? "Reading done ✓" : "Reading")+': '+esc(gs[0].b.short || gs[0].b.title || "")+(n > 1 ? " + "+(n-1)+" more" : "")+'</span><span class="small" aria-hidden="true">›</span></button>';
+}
+/* Sections of this reading that the built-in reader has (site/data/reader-index.js) -> "Read it here" buttons. */
+function readSecs(r){
+  var ix = (window.ICA_READIDX || {})[r.book]; if (!ix) return [];
+  var w = String(r.where).replace(/\(on LibreTexts[^)]*\)/g, "").replace(/“[^”]*”/g, ""), out = [];
+  w = w.replace(/(\d+)\.(\d+)\s*[–-]\s*(\d+)\.(\d+)/g, function(m, a, b, c, d){ if (a === c) for (var k = +b; k <= +d; k++) out.push(a + "." + k); return " "; });
+  w.replace(/\b(\d+\.\d+)\b/g, function(m, n){ out.push(n); return m; });
+  if (!out.length && /Chapters?\s+\d/.test(w)){   // "Chapter 6", "Chapters 5, 6 and 8", "Chapters 1–10"
+    var cw = w.slice(w.search(/Chapters?\s+\d/)).replace(/\([^)]*\)/g, " ");
+    cw = cw.replace(/(\d+)\s*[–-]\s*(\d+)/g, function(m, a, b){ for (var k = +a; k <= +b; k++) out.push(String(k)); return " "; });
+    cw.replace(/\b(\d+)\b/g, function(m, n){ out.push(n); return m; });
+  }
+  if (!out.length){   // books cited by section title (Tae Kim): match the quoted titles, then known renames
+    var nt = function(x){ return String(x).normalize("NFKC").toLowerCase().replace(/[‘’“”"'「」\s.,!?:]/g, ""); }, bare = function(x){ return nt(String(x).replace(/\([^)]*\)\s*$/, "")); };
+    if (!ix._t){ ix._t = {}; Object.keys(ix.secs).forEach(function(k){ var a = nt(ix.secs[k][0]), b = bare(ix.secs[k][0]); if (!(a in ix._t)) ix._t[a] = k; if (!(b in ix._t)) ix._t[b] = k; }); Object.keys(ix.alias || {}).forEach(function(k){ var v = ix._t[nt(ix.alias[k])]; if (v) ix._t[nt(k)] = v; }); }
+    String(r.where).replace(/“([^”]+)”/g, function(m, q){ var k = ix._t[nt(q)] || ix._t[bare(q)]; if (k) out.push(k); return m; });
+    if (!out.length && ix.byTitle){   // unquoted titles ("The Unix Shell → 1. Introducing the Shell"): look for section titles inside the text, within the named chapter
+      var ww = nt(r.where), pre = null;
+      (ix.chs || []).forEach(function(c, i){ if (pre === null && c.length > 4 && ww.indexOf(nt(c)) >= 0) pre = String((ix.chn || [])[i]); });
+      Object.keys(ix.secs).forEach(function(k){ var p = k.split("."); if (p.length !== 2 || (pre !== null && p[0] !== pre)) return; var t = nt(ix.secs[k][0]); if (t.length >= 5 && ww.indexOf(t) >= 0) out.push(k); });
+    }
+    if (!out.length && ix.topics){   // books cited by topic in plain words ("the chapter on language variation"): phrase -> sections, set in reader-index.js
+      var tw = nt(r.where);
+      Object.keys(ix.topics).forEach(function(k){ if (tw.indexOf(nt(k)) >= 0) [].concat(ix.topics[k]).forEach(function(n){ if (out.indexOf(n) < 0) out.push(n); }); });
+    }
+  }
+  return out.filter(function(n, i){ return ix.secs[n] && out.indexOf(n) === i; });
+}
+function readHere(r, l){
+  var ix = (window.ICA_READIDX || {})[r.book], all = readSecs(r), ns = all.slice(0, 8); if (!ns.length) return "";
+  return '<div class="row readhere">' + ns.map(function(n){ var t = ix.secs[n][0]; return '<a class="btn small" href="../reader/index.html#' + esc(r.book) + '/' + n + '" data-readfrom="' + esc(l.id) + '">📖 Read ' + (n.indexOf(".") > 0 ? n + ' ' + esc(t) : 'Chapter ' + n) + ' here</a>'; }).join("") +
+    (all.length > ns.length ? '<a class="small" href="../reader/index.html#' + esc(r.book) + '" data-readfrom="' + esc(l.id) + '">+ ' + (all.length - ns.length) + ' more in the Reader</a>' : '') +
+    '<a class="small" href="' + esc(ix.secs[ns[0]][1]) + '" target="_blank" rel="noopener">Original ↗</a></div>';
+}
+document.addEventListener("click", function(e){ var t = e.target.closest && e.target.closest("[data-readfrom]"); if (t){ try { sessionStorage.setItem("itchick-reader-from", t.getAttribute("data-readfrom")); } catch(x){} } });
+/* Easter egg (owner's idea): tap the cat in a story episode and she meows. No hint on screen. Owner's own recordings. */
+document.addEventListener("click", function(e){
+  var img = e.target.closest && e.target.closest(".scat img"); if (!img) return;
+  var st = ICA.load().settings || {}, v = st.vol && st.vol.fx != null ? +st.vol.fx : 100;
+  if (st.sound === "off" || !v) return;
+  var a = new Audio("../audio/cat/meow" + (1 + Math.floor(Math.random() * 4)) + ".mp3"); a.volume = Math.min(1, v / 100);
+  a.play().catch(function(){});
+  img.classList.remove("meow"); void img.offsetWidth; img.classList.add("meow");
+});
+/* "Before you start" opens once per lesson: the first time the learner opens it (Dec 2026). A lesson they have
+   already started (cards, Learn, Try, Apply or Check) or seen the pop-up for never shows it again; the reading
+   card or chip at the top of the lesson stays. It lists only the lesson's own `read:` entries. */
+function firstOpen(s){ return !s.readSeen && !s.readDone && !s.learn && !s.card && !s.done && !s.check && !s.applyDone && !Object.keys(s.tries || {}).length && !Object.keys(s.apply || {}).some(function(k){ return s.apply[k]; }); }
+function readingSheet(l, first){
+  var s = ICA.lessonState(l.id), gs = readGroups(l);
+  ICA.sheet('<div class="eyebrow">'+(first ? "Before you start" : "Reading")+'</div><h2>Read this for “'+esc(l.title)+'”</h2>'+
+    gs.map(function(g){ var b = g.b; return '<div class="card stack"><b>'+esc(b.title||"")+'</b><span class="small muted">'+esc(b.by||"")+' · '+esc(b.ed||"")+' · '+esc(b.fmt||"")+'</span><ol class="readlist">'+g.items.map(function(r){ return "<li>"+md(r.where)+(r.note ? '<br><span class="small muted">'+md(r.note)+"</span>" : "")+readHere(r, l)+"</li>"; }).join("")+'</ol>'+(b.url ? '<a class="small" href="'+esc(b.url)+'" target="_blank" rel="noopener">Open the book’s official page</a>' : '')+'</div>'; }).join("")+
+    '<div class="howfind"><b>How to find it</b><ul style="margin:6px 0 0;padding-left:18px"><li>In the PDF, use the contents page, or search (Ctrl+F, or the search button in your reader) for the section title.</li><li>Audiobook narrations usually follow the same chapter numbers.</li>'+(l.read.some(function(r){ return /Background reading/i.test(r.where); }) ? '<li>“Background reading” means the book only touches on this topic: useful context, but the lesson doesn’t depend on it.</li>' : '')+'</ul></div>'+
+    (l.guide ? '<p class="small muted">The lesson here is a study guide written to go with this reading: the same ideas in plain words, plus practice. Reading the book gives you the full version.</p>' : '<p class="small muted">The lesson here teaches everything you need. The reading is the textbook’s version of the same topic: a second explanation, and a stable reference to come back to.</p>')+
+    '<div class="row"><button class="btn primary" data-readmark="'+l.id+'">'+(s.readDone ? "Read ✓" : "I’ve done the reading")+'</button><button class="btn" data-close>'+(first ? "Start the lesson" : "Close")+'</button></div>'+
+    (first ? '<label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="noreadpop"> Don’t show this pop-up when lessons open (the reading card stays at the top)</label>' : ''), function(sh){
+      sh.addEventListener("click", function(e){
+        var m = e.target.closest("[data-readmark]"); if (m){ s.readDone = Date.now(); ICA.save(); ICA.closeSheet(); ICA.toast("Reading marked as done"); lesson(l.id, curPart); }
+      });
+      var nb = sh.querySelector("#noreadpop"); if (nb) nb.addEventListener("change", function(){ ICA.load().settings.readPop = nb.checked ? "off" : "on"; ICA.save(); });
+    });
+  if (first){ s.readSeen = 1; ICA.save(); }
+}
+
+/* ---------- one lesson ---------- */
+function partDone(l, k){
+  var s = ICA.lessonState(l.id);
+  if (k === "learn") return !!s.learn;
+  if (k === "try") return (l.try||[]).every(function(x){ return s.tries[x.id]; });
+  if (k === "apply") return !!s.applyDone;
+  if (k === "check") return !!s.check;
+  return false;
+}
+function maybeComplete(l){
+  var s = ICA.lessonState(l.id);
+  if (!s.done && partDone(l,"learn") && partDone(l,"try") && partDone(l,"check")){ s.done = Date.now(); ICA.save(); ICA.toast("Lesson complete ✓"); if (ICA.lessonCompleted) ICA.lessonCompleted(l.id); if (window.ICATheme) ICATheme.flourish(); return true; }
+  return false;
+}
+function lesson(id, part){
+  var l = ICA.lessons[id], u = ICA.unitById[l.unit], t = trackOf(u.track);
+  setTitle(l.title);
+  curPart = part || curPart || "learn";
+  var st = ICA.load(); st.last = {lesson:id, ts:Date.now()}; st.trackSeen = st.trackSeen || {}; st.trackSeen[u.track] = st.last.ts; ICA.save();   /* trackSeen: "Your tracks" puts recent courses first */
+  var parts = PART.filter(function(p){ return p[0] !== "read" || hasRead(l); }).map(function(p){ return p[0] === "learn" && l.guide ? ["learn","Guide"] : p; });
+  var h = '<div class="stack"><a href="#'+u.id+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div class="lhead"><span class="chip '+t.cls+'">Unit '+u.n+' · Lesson '+l.n+' of '+u.lessons.length+'</span><h1>'+esc(l.title)+'</h1>'+(l.goals && !cardMode() ? '<ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul>' : '')+'</div>';
+  h += (cardMode() ? readChip(l) : readCard(l)) + '<div class="partnav"><div class="tabs" role="tablist" style="--n:'+parts.length+'">'+parts.map(function(p){ return '<button role="tab" data-part="'+p[0]+'" aria-selected="'+(p[0]===curPart)+'">'+(partDone(l,p[0]) ? '<span class="ck" aria-label="done">✓</span>' : '')+p[1]+'</button>'; }).join("")+'</div></div><div id="part" class="sec"></div>';
+  h += '<button class="report" data-report="Lesson: '+esc(l.title)+' ('+curPart+')">Report a mistake in this lesson</button></div>';
+  app.innerHTML = h;
+  renderPart(l);
+}
+function nextPartBtn(l, after){
+  var order = ["learn","try","apply","check"].concat(hasRead(l) ? ["read"] : []), i = order.indexOf(after);
+  if (i < order.length-1) return '<div class="lessonnav"><span></span><button class="btn primary" data-go="'+order[i+1]+'">Next: '+PART.filter(function(p){ return p[0] === order[i+1]; })[0][1]+' →</button></div>';
+  return nextLessonNav(l);
+}
+function nextLessonNav(l){
+  var ls = ICA.unitLessons(l.unit), i = lessonIndex(l), nx = ls[i+1];
+  return '<div class="lessonnav"><a class="btn" href="#'+l.unit+'">Back to the unit</a>'+(nx ? '<a class="btn primary" href="#'+nx.id+'">Next lesson: '+esc(nx.title)+' →</a>' : (ICA.unitById[l.unit].checkpoint ? '<a class="btn primary" href="#'+l.unit+'-cp">Unit checkpoint →</a>' : ''))+'</div>';
+}
+function completeBanner(l){
+  if (!ICA.lessonDone(l.id)) return "";
+  return '<div class="done-banner"><b>Lesson complete ✓</b> You can come back to any part whenever you like.</div>';
+}
+function renderPart(l){
+  var el = document.getElementById("part"), s = ICA.lessonState(l.id), h = "";
+  el.onclick = null;
+  ICA.$$(".tabs [data-part]").forEach(function(b){ b.setAttribute("aria-selected", b.getAttribute("data-part") === curPart ? "true" : "false"); });
+  var rep = $(".report[data-report]"); if (rep) rep.setAttribute("data-report", "Lesson: "+l.title+" ("+curPart+")");
+  if (curPart === "learn" && cardMode()){ deck(l, el); return; }
+  if (curPart === "learn"){
+    h = '<div class="spread small"><span></span><button class="linkbtn" data-view="cards">Show as cards</button></div>' + (l.guide ? '<div class="guidehead"><b>📖 Study guide</b><span class="small">This guide goes with the textbook reading above. Read the guide’s first box, then the book section, then the rest of the guide. Or use the guide on its own as a quick summary.</span></div>' : '')+'<div class="prose">'+l.learn.map(function(sec){ return (sec.h ? "<h3>"+md(sec.h)+"</h3>" : "")+ICA.blocks(sec.body); }).join("")+'</div>';
+    h += s.learn ? nextPartBtn(l,"learn") : '<div class="lessonnav"><span class="small muted">'+(l.guide ? "Done with the guide?" : "Finished reading?")+'</span><button class="btn primary" data-readdone>'+(l.guide ? "Done. On to Try →" : "I’ve read this. On to Try →")+'</button></div>';
+    el.innerHTML = h;
+  } else if (curPart === "try"){
+    var n = (l.try||[]).length, done = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length;
+    el.innerHTML = '<p class="muted">Practice with instant feedback. Wrong answers explain what went wrong, and there’s no penalty for trying again.</p><p class="small"><b id="trycount">'+done+'</b> of '+n+' done</p><div id="tries" class="stack"></div><div id="trynav"></div>';
+    var box = document.getElementById("tries");
+    (l.try||[]).forEach(function(ex){
+      var d = document.createElement("div"); box.appendChild(d);
+      ICA.exercise(d, ex, {onSolved:function(first){ s.tries[ex.id] = first ? 1 : 2; ICA.save(); var c = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length; document.getElementById("trycount").textContent = c; if (c === n){ document.getElementById("trynav").innerHTML = nextPartBtn(l,"try"); maybeComplete(l); markTabs(l); } }});
+    });
+    if (done === n) document.getElementById("trynav").innerHTML = nextPartBtn(l,"try");
+  } else if (curPart === "apply"){
+    var a = l.apply || {tasks:[]}, os = ICA.load().settings.os || guessOS();
+    h = '<div class="prose"><p>'+md(a.intro||"Now do it for real on your own device.")+'</p></div>';
+    var needsOS = a.tasks.some(function(tk){ return tk.how && !Array.isArray(tk.how); });
+    if (needsOS) h += '<div><span class="small muted">Show steps for:</span><div class="ostab" role="group" aria-label="Device">'+OS.map(function(o){ return '<button aria-pressed="'+(o[0]===os)+'" data-os="'+o[0]+'">'+o[1]+'</button>'; }).join("")+'</div></div>';
+    var app = ICA.load().settings.app || (guessOS() === "phone" ? "google" : "ms"), needsApp = a.tasks.some(function(tk){ return tk.app; }), un = ICA.unitById[l.unit] || {}, names = l.apps || un.apps;
+    if (needsApp) h += '<div><span class="small muted">Show steps for the app you use:</span><div class="ostab" role="group" aria-label="App">'+APPS.map(function(o){ return '<button aria-pressed="'+(o[0]===app)+'" data-app="'+o[0]+'">'+esc((names && names[o[0]]) || o[1])+'</button>'; }).join("")+'</div>'+(names ? '' : '<span class="small muted">Microsoft 365: Word, Excel, PowerPoint, Outlook · Google: Docs, Sheets, Slides, Gmail · LibreOffice: Writer, Calc, Impress (free) · Apple: Pages, Numbers, Keynote, Mail</span>')+'</div>';
+    h += '<div class="stack">'+a.tasks.map(function(tk, i){
+      var how = "";
+      if (Array.isArray(tk.how)) how = '<div class="how"><ol>'+tk.how.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>';
+      else if (tk.how){ var steps = tk.how[os] || tk.how.all; how = steps ? '<div class="how"><ol>'+steps.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>' : '<div class="how">No device-specific steps for this one. The idea is the same everywhere.</div>'; }
+      if (tk.app){ var asteps = tk.app[app] || tk.app.all; how += asteps ? '<div class="how"><ol>'+asteps.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol></div>' : '<div class="how">'+(tk.appNote ? md(tk.appNote) : 'This app doesn’t have this feature, or it works very differently. Try one of the other apps if you can.')+'</div>'; }
+      var wr = tk.write ? writeBox(i, tk.write, (s.notes||{})[i]) : '';
+      return '<div class="task"><input type="checkbox" id="tk'+i+'" data-task="'+i+'"'+(s.apply[i]?" checked":"")+'><div style="flex:1;min-width:0"><label for="tk'+i+'">'+md(tk.t)+'</label>'+how+wr+'</div></div>';
+    }).join("")+'</div>';
+    if (a.proof){ var pv = s.proof == null ? -1 : s.proof;
+      h += '<div class="callout key"><b class="h">Proof for yourself</b>'+md(a.proof)+'<div class="selfcheck"><span class="small">Could you show this now?</span><div class="seg3" role="group" aria-label="Could you show this now?">'+
+        [["0","Not yet"],["1","Partly"],["2","Yes"]].map(function(o){ return '<button type="button" data-proof="'+o[0]+'" aria-pressed="'+(+o[0] === pv)+'">'+o[1]+'</button>'; }).join("")+'</div><span class="small muted">Just for you: it goes into your portfolio in the Printer.</span></div></div>'; }
+    h += '<div class="lessonnav"><button class="btn" data-later>I’ll do this later</button><button class="btn primary" data-applydone>'+(s.applyDone ? "Done ✓ · Next: Check →" : "Done. Next: Check →")+'</button></div>';
+    el.innerHTML = h;
+  } else if (curPart === "check"){
+    checkQuiz(el, l.id, ICA.lessonBank(l.id), function(score, of){ s.check = {best:Math.max(score, s.check ? s.check.best : 0), of:of, last:score}; ICA.save(); var c = maybeComplete(l); markTabs(l); return c; }, function(){ return completeBanner(l) + nextLessonNav(l); });
+  } else if (curPart === "read"){
+    el.innerHTML = (l.read && l.read.length ? '<p class="muted">This lesson is based on free, legal textbooks. Reading the section below gives you the same ideas in more depth.</p><div class="stack">'+l.read.map(bookRef).join("")+'</div>' : '')+srcList(l.sources)+completeBanner(l)+nextLessonNav(l);
+  }
+}
+function markTabs(l){ ICA.$$(".tabs [data-part]").forEach(function(b){ var k = b.getAttribute("data-part"), ck = b.querySelector(".ck"); if (partDone(l,k) && !ck) b.insertAdjacentHTML("afterbegin",'<span class="ck" aria-label="done">✓</span>'); }); }
+
+/* ---------- Learn as cards (default) ---------- */
+function cardMode(){ return ICA.load().settings.learnView !== "page"; }
+function plain(x){ if (x == null) return ""; if (typeof x === "string") return x; if (Array.isArray(x)) return x.map(plain).join(" "); if (typeof x === "object") return Object.keys(x).filter(function(k){ return k !== "fig" && k !== "alt"; }).map(function(k){ return plain(x[k]); }).join(" "); return String(x); }
+function words(b){ if (b && b.fig) return 45; if (b && b.table) return Math.min(160, plain(b.table).split(/\s+/).length * .7); return plain(b).replace(/\[\[[^|\]]*\|?|\]\]|\{\{[^|}]*\|?|\}\}|[*`]/g, " ").split(/\s+/).filter(Boolean).length; }
+var STOP = {"which":1,"these":1,"their":1,"there":1,"about":1,"would":1,"other":1,"first":1,"after":1,"before":1,"because":1,"answer":1,"correct":1,"right":1,"wrong":1,"sentence":1,"sentences":1,"words":1,"means":1,"meaning":1,"japanese":1,"english":1,"following":1,"choose":1,"every":1,"something":1,"someone":1,"where":1,"while":1,"could":1,"should":1,"still":1,"really":1,"always":1,"never":1,"better":1,"using":1,"example":1,"examples":1};
+function termsOf(txt){
+  var t = {}, s = String(txt).replace(/\[([^\]]+)\]\{[^}]*\}/g, "$1").replace(/\\u[0-9a-f]{4}/gi, " ");
+  (s.toLowerCase().match(/[a-zāēīōū]{5,}/g) || []).forEach(function(w){ if (!STOP[w]) t[w] = 1; });
+  (s.match(/[ぁ-ヿ㐀-鿿々ー]{2,}/g) || []).forEach(function(w){ t[w] = 1; });
+  return t;
+}
+/* "Answer to Your turn 2" / "Answers to Your turn 1" as a sub-heading, an example box's label, or a paragraph's bold start */
+var ANS_RE = /^\s*(\*\*)?\s*Answers? (to|for) (Your turn|Try it)/i, TURN_RE = /^\s*(\*\*)?\s*Your turn\b/i;
+function blockHead(b){ if (b == null) return ""; if (typeof b === "string") return b; if (b.h) return b.h; if (b.ex != null || b.code !== undefined) return b.label || ""; return ""; }
+function isAnswer(b){ return ANS_RE.test(blockHead(b)); }
+function isTurn(b){ return TURN_RE.test(blockHead(b)); }
+window.ICA_buildDeck = function(l){ return buildDeck(l); };   /* for tools/tests */
+function buildDeck(l){
+  var cards = [{k:"intro"}];
+  if (l.hook) cards.push({k:"hook"});
+  var secs = l.learn || [], tries = l.try || [], S = secs.length, E = tries.length, place = {};
+  /* each practice question goes after the section that first teaches what it asks about (its key words and Japanese),
+     never earlier than an even spread through the lesson: questions shouldn't come before their topic */
+  var secText = secs.map(function(sec){ return termsOf(JSON.stringify(sec)); });
+  tries.forEach(function(ex, j){
+    var at = Math.min(S - 1, Math.max(1, Math.ceil((j + 1) * S / E) - 1));
+    var asks = termsOf(JSON.stringify([ex.q, ex.options, ex.items, ex.buckets, ex.parts, ex.pairs, ex.left, ex.right, ex.text]));
+    var first = []; Object.keys(asks).forEach(function(t){ for (var i = 0; i < S; i++) if (secText[i][t]){ first.push(i); break; } });
+    first.sort(function(a, b){ return a - b; });
+    if (first.length){ var need = first[Math.max(0, Math.ceil(first.length * 0.75) - 1)]; if (need > at) at = need; }   // where 3/4 of its terms have been taught
+    if (typeof ex.after === "number") at = Math.min(S - 1, Math.max(0, ex.after));   // writer pinned it: after learn section number `after` (0-based)
+    (place[at] = place[at] || []).push(ex);
+  });
+  secs.forEach(function(sec, si){
+    var cur = {k:"content", h:sec.h, first:true, blocks:[]}, n = 0, ansOnly = isAnswer(sec.h);
+    (sec.body || []).forEach(function(b){
+      var w = words(b), big = b && (b.fig || b.table);
+      /* an answer to a Your turn task always starts a new card, so it never shows under its task (Dec 2026);
+         a card that began with an answer keeps the rest of that answer, until the next Your turn starts */
+      if (isAnswer(b) && cur.blocks.length && !ansOnly){ cards.push(cur); cur = {k:"content", h:sec.h, first:false, blocks:[]}; n = 0; }
+      if (isAnswer(b) && !cur.blocks.length) ansOnly = true;
+      else if (isTurn(b)) ansOnly = false;
+      if (cur.blocks.length && !(cur.blocks.length === 1 && typeof cur.blocks[0] === "string" && /:\s*\**\s*$/.test(cur.blocks[0])) && ((n >= 110 && n + w > 190 && w > 30) || (big && n > 70))){   // a short line (a "Check:", a tip) stays with the task above it
+        var carry = [], L = cur.blocks.length, isHead = function(x){ return x && x.h && Object.keys(x).length === 1; }, isLead = function(x){ return typeof x === "string" && /:\s*\**\s*$/.test(x); };
+        if (L > 2 && isHead(cur.blocks[L - 2]) && isLead(cur.blocks[L - 1])) carry = cur.blocks.splice(L - 2);   // a heading + "Here is what each part does:" move together
+        else if (L > 1 && (isHead(cur.blocks[L - 1]) || isLead(cur.blocks[L - 1]))) carry = cur.blocks.splice(L - 1);   // a lead-in line ending in ":" never ends a card
+        else if (L > 2 && isHead(cur.blocks[L - 2]) && words(cur.blocks[L - 1]) <= 45) carry = cur.blocks.splice(L - 2);
+        cards.push(cur); cur = {k:"content", h:sec.h, first:false, blocks: carry}; n = carry.reduce(function(s, x){ return s + words(x); }, 0); if (carry.length) ansOnly = isAnswer(carry[0]); }   // a sub-heading (and its short intro line) never ends a card: they move to the next card with the steps
+      cur.blocks.push(b); n += w;
+    });
+    if (cur.blocks.length) cards.push(cur);
+    (place[si] || []).forEach(function(ex){ cards.push({k:"ex", ex:ex}); });
+  });
+  cards.push({k:"end"});
+  return cards;
+}
+function deck(l, el){
+  var s = ICA.lessonState(l.id), cards = buildDeck(l), i = Math.min(s.card || 0, cards.length - 1);
+  el.innerHTML = '<div class="deck"><div class="deckbar"><button id="dkstart" title="Back to the first card">⇤ Start</button><div class="bar" aria-hidden="true"><i id="dkbar"></i></div><button data-view="page">Show as one page</button></div><div id="dkcard"></div><div class="deknav"><button class="btn" id="dkprev">← Back</button><span class="pos" id="dkpos"></span><button class="btn primary" id="dknext">Next →</button></div></div>';
+  var box = document.getElementById("dkcard");
+  function nTries(){ return (l.try || []).filter(function(x){ return !s.tries[x.id]; }).length; }
+  function show(k, dir){
+    i = Math.max(0, Math.min(cards.length - 1, k)); s.card = i; ICA.save();
+    var c = cards[i], h = "";
+    if (c.k === "intro"){
+      h = ICA.mugi("hello", '<p><b>Let’s learn: '+esc(l.title)+'</b></p><p class="small">'+cards.length+' short cards. Tap <b>Next</b> or swipe. You can stop any time. I’ll remember where you were.</p>', {cls:"mpop", say:["Tap Next or swipe. You can stop any time. I’ll remember where you were."]}) +
+        (l.goals ? '<div><span class="eyebrow">By the end, you’ll be able to</span><ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '');
+    } else if (c.k === "hook"){
+      var hk = l.hook, picked = s.hook;
+      h = ICA.mugi("think", '<span class="eyebrow">Guess first</span><p><b>'+md(hk.q)+'</b></p><p class="small muted">No pressure: guessing before you learn helps it stick, even when the guess is wrong.</p>', {cls:"mpop", say:["No pressure: guessing before you learn helps it stick, even when the guess is wrong."]}) +
+        '<div class="hookopts">'+hookOrder(hk).map(function(j){ var o = hk.options[j], cls = picked != null && j === hk.answer ? ' class="right"' : ''; return '<button data-hook="'+j+'" aria-pressed="'+(picked === j)+'"'+cls+'>'+md(o)+'</button>'; }).join("")+'</div>' +
+        (picked != null ? ICA.mugi(picked === hk.answer ? "yay" : "tip", '<p><b>'+(picked === hk.answer ? "Good instinct!" : "Ooh, interesting guess. Here’s the twist:")+'</b></p><p>'+md(hk.reveal)+'</p>', {small:true, cls:"mpop", say:[picked === hk.answer ? "Good instinct!" : "Ooh, interesting guess. Here’s the twist:"]}) : '');
+    } else if (c.k === "content"){
+      h = (c.first && c.h ? '<h3>'+md(c.h)+'</h3>' : '<span class="eyebrow">'+esc(String(c.h || "").replace(/[*`]/g, ""))+' · continued</span>')+'<div class="prose">'+ICA.blocks(c.blocks)+'</div>';
+    } else if (c.k === "ex"){
+      var solved = s.tries[c.ex.id];
+      h = '<div id="dkmugi">'+ICA.mugi(solved ? "yay" : "think", solved ? "<b>Done!</b> You can try it again or move on." : "<b>Your turn!</b> Wrong answers are fine: each one explains itself.", {small:true})+'</div><div id="dkex"></div>';
+    } else {
+      s.learn = 1; ICA.save(); markTabs(l);
+      var left = nTries();
+      h = ICA.mugi("yay", '<p><b>You finished the cards! 🎉</b></p><p class="small">'+(left ? "There "+(left === 1 ? "is 1 practice question" : "are "+left+" practice questions")+" left, then a short quiz." : "Next: try it for real, then a short quiz.")+'</p>', {cls:"mpop", say:["You finished the cards!", left ? "There’s a little practice left, then a short quiz." : "Next: try it for real, then a short quiz."]}) +
+        '<div class="stack">'+(left ? '<button class="btn primary" data-go="try">Practice ('+left+' left) →</button>' : '')+'<button class="btn'+(left ? '' : ' primary')+'" data-go="apply">Apply it in your world →</button><button class="btn" data-go="check">Quiz yourself →</button><button class="btn" id="dkagain">↺ Go through the cards again</button></div>';
+    }
+    box.innerHTML = '<div class="card lcard">'+h+'</div>';
+    if (c.k === "ex"){
+      ICA.exercise(document.getElementById("dkex"), c.ex, {onSolved:function(first){
+        s.tries[c.ex.id] = s.tries[c.ex.id] || (first ? 1 : 2); ICA.save(); markTabs(l); maybeComplete(l);
+        document.getElementById("dkmugi").innerHTML = ICA.mugi(first ? "yay" : "tip", first ? "<b>Nailed it, first try!</b>" : "<b>Got there!</b> Mistakes on the way are how it sticks.", {small:true, cls:"mpop"});
+      }});
+    }
+    document.getElementById("dkbar").style.width = (100 * i / (cards.length - 1)) + "%";
+    document.getElementById("dkpos").textContent = (i + 1) + " / " + cards.length;
+    document.getElementById("dkprev").disabled = i === 0;
+    document.getElementById("dkstart").style.visibility = i === 0 ? "hidden" : "visible";
+    var ag = document.getElementById("dkagain"); if (ag) ag.onclick = function(){ show(0, -1); };
+    var nx = document.getElementById("dknext"); nx.style.visibility = i === cards.length - 1 ? "hidden" : "visible";
+    nx.textContent = i === 0 ? "Let’s go →" : i === cards.length - 2 ? "Finish ✓" : "Next →";
+    if (dir) { var top = el.getBoundingClientRect().top + window.scrollY - 70; if (window.scrollY > top) window.scrollTo(0, top); }
+  }
+  document.getElementById("dkprev").onclick = function(){ show(i - 1, -1); };
+  document.getElementById("dkstart").onclick = function(){ show(0, -1); };
+  document.getElementById("dknext").onclick = function(){ show(i + 1, 1); };
+  box.addEventListener("click", function(e){ var b = e.target.closest("[data-hook]"); if (b){ s.hook = +b.getAttribute("data-hook"); ICA.save(); show(i); } });
+  var x0 = null, y0 = null;
+  box.addEventListener("touchstart", function(e){ if (e.target.closest("input,textarea,select,.ex,button,figure")) { x0 = null; return; } x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, {passive:true});
+  box.addEventListener("touchend", function(e){ if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) show(i + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); x0 = null; }, {passive:true});
+  show(i);
+}
+
+/* ---------- quizzes: lesson Check and unit checkpoint ---------- */
+function checkQuiz(el, key, qs, onFinish, after){
+  if (!qs.length){ el.innerHTML = '<p class="muted">No questions here yet.</p>'; return; }
+  var order = ICA.shuffle(qs), i = 0, score = 0;
+  el.innerHTML = '<p class="muted">'+order.length+' questions. One try each, with an explanation after every answer.</p><div class="small"><b id="qpos">1</b> of '+order.length+'</div><div id="qbox"></div><div id="qnav"></div>';
+  function show(){
+    document.getElementById("qpos").textContent = i+1;
+    var box = document.getElementById("qbox"); box.innerHTML = ""; var d = document.createElement("div"); box.appendChild(d);
+    document.getElementById("qnav").innerHTML = "";
+    var q = order[i];
+    ICA.exercise(d, ICA.figFields(q, {id:q.id, type:"mcq", q:q.q, options:q.options, why:q.why, fixed:q.fixed}), {quiz:true, onAnswer:function(ok){ if (ok) score++; document.getElementById("qnav").innerHTML = '<div class="lessonnav"><span class="small muted">Score so far: '+score+'</span><button class="btn primary" data-qnext>'+(i < order.length-1 ? "Next question →" : "See my result")+'</button></div>'; var nb = document.querySelector("[data-qnext]"); nb.focus(); }});
+  }
+  el.onclick = function(e){
+    if (e.target.closest("[data-qnext]")){ i++; if (i < order.length) show(); else finish(); }
+    if (e.target.closest("[data-qagain]")){ checkQuiz(el, key, qs, onFinish, after); }
+  };
+  function finish(){
+    onFinish(score, order.length);
+    var pct = Math.round(score/order.length*100);
+    el.innerHTML = '<div class="card stack"><div class="eyebrow">Result</div><h2>'+score+' of '+order.length+'</h2><p>'+(pct === 100 ? "Every one right." : pct >= 70 ? "Solid. Review the ones you missed whenever you like." : "Good start. Each explanation is worth a second read, and you can retake this any time.")+'</p><p class="small muted">Every question also goes into the Arcade, so you’ll meet them again in review.</p><div class="row"><button class="btn" data-qagain>Retake</button></div></div>'+(after ? after() : "");
+  }
+  show();
+}
+function checkpoint(uid){
+  var u = ICA.unitById[uid]; setTitle("Checkpoint · "+u.title);
+  var qs = ICA.checkpointQs(uid);
+  app.innerHTML = '<div class="stack"><a href="#'+uid+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div><div class="eyebrow">Unit checkpoint</div><h1>'+esc(u.title)+'</h1></div><div id="cp"></div></div>';
+  var s = ICA.lessonState(uid+"-cp");
+  checkQuiz(document.getElementById("cp"), uid+"-cp", qs, function(score, of){ s.check = {best:Math.max(score, s.check ? s.check.best : 0), of:of}; ICA.save(); }, function(){ return '<div class="lessonnav"><a class="btn" href="#'+uid+'">Back to the unit</a><a class="btn primary" href="../arcade/index.html">Practice more in the Arcade →</a></div>'; });
+}
+
+/* ---------- events ---------- */
+app.addEventListener("click", function(e){
+  var t;
+  if ((t = e.target.closest("[data-part]"))){ curPart = t.getAttribute("data-part"); renderPart(ICA.lessons[location.hash.slice(1)]); window.scrollTo(0, 0); return; }
+  if ((t = e.target.closest("[data-view]"))){ ICA.load().settings.learnView = t.getAttribute("data-view"); ICA.save(); var lv = ICA.lessons[location.hash.slice(1)]; if (lv) lesson(lv.id, "learn"); return; }
+  if ((t = e.target.closest("[data-go]"))){ curPart = t.getAttribute("data-go"); renderPart(ICA.lessons[location.hash.slice(1)]); window.scrollTo(0, 0); return; }
+  if (e.target.closest("[data-readdone]")){ var l = ICA.lessons[location.hash.slice(1)]; ICA.lessonState(l.id).learn = 1; ICA.save(); markTabs(l); curPart = "try"; renderPart(l); window.scrollTo(0,0); return; }
+  if ((t = e.target.closest("[data-app]"))){ ICA.load().settings.app = t.getAttribute("data-app"); ICA.save(); renderPart(ICA.lessons[location.hash.slice(1)]); return; }
+  if ((t = e.target.closest("[data-os]"))){ ICA.load().settings.os = t.getAttribute("data-os"); ICA.save(); renderPart(ICA.lessons[location.hash.slice(1)]); return; }
+  if (e.target.closest("[data-applydone]") || e.target.closest("[data-later]")){ var l2 = ICA.lessons[location.hash.slice(1)]; if (e.target.closest("[data-applydone]")){ ICA.lessonState(l2.id).applyDone = 1; ICA.save(); markTabs(l2); } curPart = "check"; renderPart(l2); window.scrollTo(0,0); return; }
+  if ((t = e.target.closest("[data-report]"))){ ICA.report(t.getAttribute("data-report")); return; }
+  if ((t = e.target.closest("[data-readinfo]"))){ readingSheet(ICA.lessons[t.getAttribute("data-readinfo")], false); return; }
+});
+app.addEventListener("input", function(e){
+  var t = e.target.closest("[data-write]"); if (!t) return;
+  var s = ICA.lessonState(location.hash.slice(1)); if (!s.notes) s.notes = {}; s.notes[t.getAttribute("data-write")] = t.value; ICA.save();
+});
+app.addEventListener("click", function(e){
+  var r = e.target.closest("[data-rub]"), d = e.target.closest("[data-capdone]");
+  if (r){ var cs = ICA.lessonState(location.hash.slice(1)); cs.rubric = cs.rubric || {}; cs.rubric[r.getAttribute("data-rub")] = +r.getAttribute("data-v"); ICA.save();
+    ICA.$$("[data-rub]", r.parentNode).forEach(function(x){ x.setAttribute("aria-pressed", x === r ? "true" : "false"); }); return; }
+  if (d){ var c = capById(location.hash.slice(1)), ds = ICA.lessonState(c.id); if (!ds.done){ ds.done = Date.now(); ICA.save(); if (window.ICATheme) ICATheme.flourish(); ICA.toast("Capstone finished. Well done!"); } capstone(c); return; }
+  var b = e.target.closest("[data-proof]"); if (!b) return;
+  var l = ICA.lessons[location.hash.slice(1)], s = ICA.lessonState(l.id); s.proof = +b.getAttribute("data-proof"); ICA.save();
+  ICA.$$("[data-proof]", b.parentNode).forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+});
+app.addEventListener("change", function(e){
+  var t = e.target.closest("[data-task]"); if (!t) return;
+  var s = ICA.lessonState(location.hash.slice(1)); s.apply[t.getAttribute("data-task")] = t.checked ? 1 : 0; ICA.save();
+});
+
+/* ---------- Kamome House: optional story episodes (data/story.js) ---------- */
+var STORY = window.ICA_STORY || {episodes:[], cast:{}};
+function storyList(){ return STORY.episodes.filter(function(e){ return !e.draft && ICA.unitById[e.unit]; }); }
+function storyEp(uid, draft){ return STORY.episodes.filter(function(e){ return e.unit === uid && (draft || !e.draft); })[0]; }
+function storyRead(uid){ var st = ICA.load(); return !!(st.story && st.story[uid]); }
+function storyShelf(){
+  setTitle("Kamome House");
+  var h = '<div class="stack"><a href="#e3" class="small">← Japanese Foundations</a><img class="kamlogo" src="../shared/cast/kamome-logo.webp" alt="かもめ荘, Kamome House"><div><div class="eyebrow">The story so far</div><h1 class="sr-only">Kamome House</h1><p class="muted">One year in an old share house in a harbor town, written by Mugi. Each Japanese unit has one short, optional episode that uses only what that unit teaches.</p></div><div class="stack">';
+  h += storyList().map(function(e){ var u = ICA.unitById[e.unit]; return '<a class="tile storytile" href="#story-'+e.unit+'"><span class="ic"><span class="num">'+e.n+'</span></span><span class="tx"><span class="tt">'+md(e.title)+'</span><span class="st">Unit '+u.n+' · '+esc(u.title)+' · '+esc(e.month)+'</span></span>'+(storyRead(e.unit) ? '<span class="chip done">✓ Read</span>' : '')+'</a>'; }).join("");
+  app.innerHTML = h + '</div><div class="card small muted">More episodes arrive as the story is written.</div></div>';
+}
+var GICON = {
+  bag:'<svg class="gi" viewBox="0 0 48 48" aria-hidden="true"><path d="M17 12c-2-4 1-7 4-5l3 3 3-3c3-2 6 1 4 5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 14h22l3 26a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z" fill="#fff8d6" stroke="currentColor" stroke-width="2"/></svg>',
+  pla:'<svg class="gi" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="9" width="38" height="30" rx="6" fill="#fff" stroke="currentColor" stroke-width="2.5"/><path d="M13 20a11 11 0 0 1 19-4" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M32 12v5h-5" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="24" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">プラ</text></svg>',
+  pet:'<svg class="gi" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7l14 24H10z" fill="#fff" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><text x="24" y="28" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor">1</text><text x="24" y="44" text-anchor="middle" font-size="9" font-weight="700" fill="currentColor">PET</text></svg>',
+  cup:'<svg class="gi" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 14h26v8a13 13 0 0 1-26 0z" fill="#f1f1f1" stroke="currentColor" stroke-width="2"/><path d="M36 17h3a4 4 0 0 1 0 8h-4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 14l3 7-4 5 3 7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 42h30" stroke="currentColor" stroke-width="2"/></svg>',
+  box:'<svg class="gi" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 18l18-8 18 8v18l-18 8-18-8z" fill="#e8c99a" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M6 18l18 8 18-8M24 26v18" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
+  chair:'<svg class="gi" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v18H14z" fill="#d8b98e" stroke="currentColor" stroke-width="2"/><path d="M10 24h28v6H10z" fill="#c9a676" stroke="currentColor" stroke-width="2"/><path d="M13 30v13M35 30v13M18 30v9M30 30v9" stroke="currentColor" stroke-width="2"/><rect x="26" y="9" width="10" height="7" rx="1" fill="#fff" stroke="currentColor" stroke-width="1.5"/></svg>',
+  can:'<svg class="gi" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="16" width="14" height="24" rx="3" fill="#dfe7ee" stroke="currentColor" stroke-width="2"/><path d="M32 8h4v8c3 2 4 5 4 8v14a2 2 0 0 1-2 2H30a2 2 0 0 1-2-2V24c0-3 1-6 4-8z" fill="#d9efdf" stroke="currentColor" stroke-width="2"/></svg>'
+};
+/* Kamome House: keep furigana inside the line box, and break Japanese between phrases, not inside words.
+   A phrase ends after 、。」！？, before 「, and where hiragana meets a kanji, katakana or a ruby (物置で|見つけた|かんの|手紙).
+   Phrases holding furigana are kept on one line (span.nob), so a kanji never parts from its okurigana or from a 」.
+   Elsewhere: word-break:auto-phrase where the browser has it, otherwise <wbr> at the phrase ends. */
+function storyText(root){
+  /* the ruby box is as wide as its reading, but a very long reading (一九六八年: せんきゅうひゃく…) is squeezed to about 1.3x its kanji, so the words around it don't drift apart */
+  ICA.$$("ruby", root).forEach(function(r){ var t = r.querySelector("rt"); if (!t) return;
+    r.style.removeProperty("--rw"); r.style.removeProperty("--rs");
+    var w = t.getBoundingClientRect().width, b = r.getBoundingClientRect().width; if (!w || !b) return;
+    var room = b * 1.3 + 4, s = w > room ? Math.max(.62, room / w) : 1;
+    if (s < 1) r.style.setProperty("--rs", s.toFixed(3));
+    r.style.setProperty("--rw", Math.max(0, Math.ceil(w * s)) + "px"); });
+  if (root.__phr) return; root.__phr = 1;
+  var auto = !!(window.CSS && CSS.supports && CSS.supports("word-break", "auto-phrase"));
+  if (auto) root.classList.add("phr");
+  var cls = function(c){ if (/[一-鿿々〆ヶ]/.test(c)) return "K"; if (/[ぁ-ゟ]/.test(c)) return "H"; if (/[゠-ヿ]/.test(c)) return "T";
+    if (/[、。」』）！？!?…・,，．]/.test(c)) return "P"; if (/[「『（(]/.test(c)) return "O"; if (/[A-Za-z0-9]/.test(c)) return "L"; if (/\s/.test(c)) return "W"; return "S"; };
+  var brk = function(a, b, prefix){ if (!a || !b || b === "P" || a === "O") return false; if (a === "P" || a === "W" || b === "O" || b === "W") return true; return a === "H" && (b === "K" || b === "T" || b === "L") && !prefix; };
+  var SMALL = /[っゃゅょぁぃぅぇぉゎー]/;   // 引っ|越す: never end a phrase on a small kana
+  var afterWo = function(p1, k){ return p1 === "を" && k !== "P"; };
+  ICA.$$(".ja,.jt,.pj", root).forEach(function(el){
+    if (el.getAttribute("lang") === "en" || el.__seg) return; el.__seg = 1; el.setAttribute("data-nosay", "");
+    ICA.$$(":scope > span[lang=ja]:not([class])", el).forEach(function(sp){ while (sp.firstChild) el.insertBefore(sp.firstChild, sp); el.removeChild(sp); });   // md()'s language spans: the paragraph is Japanese already
+    el.normalize();
+    var phrases = [[]], prev = "", p1 = "", p2 = "";
+    var cut = function(){ if (phrases[phrases.length-1].length) phrases.push([]); };
+    Array.prototype.slice.call(el.childNodes).forEach(function(n){
+      if (n.nodeType === 1 && n.tagName === "RUBY"){ if (brk(prev, "K", false) && !SMALL.test(p1)) cut(); phrases[phrases.length-1].push(n); prev = "K"; p1 = ""; return; }
+      if (n.nodeType !== 3){ cut(); phrases[phrases.length-1].push(n); cut(); prev = ""; return; }
+      var t = n.nodeValue, cur = "";
+      for (var i = 0; i < t.length; i++){ var c = t[i], k = cls(c);
+        var prefix = prev === "H" && (p1 === "お" || p1 === "ご") && cls(p2 || " ") !== "H";   // お茶, ご飯
+        if ((brk(prev, k, prefix) && !SMALL.test(p1)) || afterWo(p1, k)){ if (cur) phrases[phrases.length-1].push(document.createTextNode(cur)); cur = ""; cut(); }
+        cur += c; p2 = p1; p1 = c; prev = k; }
+      if (cur) phrases[phrases.length-1].push(document.createTextNode(cur));
+    });
+    var f = document.createDocumentFragment();
+    phrases.forEach(function(ph, j){ if (!ph.length) return;
+      if (j && !auto) f.appendChild(document.createElement("wbr"));
+      var last = -1; ph.forEach(function(x, i){ if (x.nodeType === 1 && x.tagName === "RUBY") last = i; });
+      if (last < 0){ ph.forEach(function(x){ f.appendChild(x); }); return; }
+      // glue the furigana word to its okurigana or particle (at most 4 characters) and any 」、。 after it; the rest stays breakable
+      var sp = document.createElement("span"); sp.className = "nob"; ph.slice(0, last + 1).forEach(function(x){ sp.appendChild(x); });
+      var rest = ph.slice(last + 1), tail = [];
+      if (rest.length && rest[0].nodeType === 3){ var t = rest[0].nodeValue, m = t.match(/^[\u3041-\u309f]{0,4}[、。」』）！？…]*/)[0]; if (m) sp.appendChild(document.createTextNode(m)); if (t.length > m.length) tail.push(document.createTextNode(t.slice(m.length))); rest = rest.slice(1); }
+      f.appendChild(sp); tail.concat(rest).forEach(function(x){ f.appendChild(x); }); });
+    el.textContent = ""; el.appendChild(f);
+  });
+}
+/* a mood a character has no art for falls back to the nearest face they do have (art:true = the first six; or art:[list]) */
+var MOOD_PREF = {talk:["talk","hello","think"], hello:["hello","talk","yay"], tip:["tip","talk","hello"], think:["think","talk","hello"], oops:["oops","think","talk","hello"],
+  yay:["yay","hello","talk"], sleepy:["sleepy","flat","sad","think","talk"], flat:["flat","sleepy","think","talk","hello"], sad:["sad","sleepy","think","talk","hello"], cross:["cross","think","talk","hello"]};
+function storyMood(c, m){ var have = Array.isArray(c.art) ? c.art : ["hello","think","oops","yay","tip","sleepy"], pref = MOOD_PREF[m || "talk"] || [m];
+  for (var i = 0; i < pref.length; i++) if (have.indexOf(pref[i]) >= 0) return pref[i]; return have[0]; }
+/* a scene outfit (summer, nurse, hospital...) is used when that outfit has a drawing for this mood's nearest face */
+function storyFace(c, p){ var o = p.outfit && c.outfits && c.outfits[p.outfit]; if (o && o.length) return p.outfit + "/" + storyMood({art: o}, p.mood); return storyMood(c, p.mood); }
+var ENTOG = '<button type="button" class="entog" aria-pressed="false" title="Show the English for this part">EN</button>';
+function storyNarr(p){
+  if (p.lang !== "ja") return '<div class="narr en-narr"><p>'+md(p.text)+'</p>'+(p.gl ? '<details class="gl small"><summary>Words</summary>'+md(p.gl)+'</details>' : '')+'</div>';
+  return '<div class="narr jn'+(p.recap ? ' recap' : '')+'">'+(p.recap ? '<div class="eyebrow"><span lang="ja">これまでのかもめ<ruby>荘<rt>そう</rt></ruby></span> · Previously</div>' : '')+'<p class="jt" lang="ja">'+md(p.text)+'</p>'+(p.en ? '<p class="en">'+md(p.en)+'</p>' : '')+((p.en || p.gl) ? '<div class="ntools">'+(p.en ? ENTOG : '')+(p.gl ? '<details class="gl small"><summary>Words</summary>'+md(p.gl)+'</details>' : '')+'</div>' : '')+'</div>';
+}
+/* Mugi's story boxes are voiced from their text only (never the "Mugi's note" / "Think about it" label); the clip key is the text
+   without furigana or bold, the same as tools/make_mugi_story.py */
+function mugiKey(t){ return String(t).replace(/\[([^\]]+)\]\{[^}]+\}/g, "$1").replace(/\*\*?/g, "").replace(/\s+/g, " ").trim(); }
+function mugiBox(mood, label, p, say){
+  var ja = p.lang === "ja";
+  var inner = '<span class="eyebrow">'+label+'</span><p'+(ja ? ' lang="ja" class="jt"' : '')+'>'+md(p.text)+'</p>'+(p.en ? '<p class="en">'+md(p.en)+'</p>'+ENTOG : '');
+  return '<aside class="mugibox'+(p.en ? ' hasen' : '')+'" aria-label="'+label+' (outside the story)">'+ICA.mugi(mood, inner, {small:true, cls:"mpop", say: say.map(mugiKey)})+'</aside>';
+}
+function story(uid, draft){
+  var e = storyEp(uid, draft), u = ICA.unitById[uid], showEn = e.enDefault !== false, st0 = ICA.load(), furiOff = st0.settings && st0.settings.furi === "off";
+  setTitle("Episode "+e.n+" · "+e.title.replace(/<[^>]*>/g, ""));
+  var h = '<div class="stack story'+(showEn ? '' : ' hide-en')+(furiOff ? ' nofuri' : '')+'"><nav class="epnav eptop" aria-label="Kamome House and this unit"><a class="epcard home" href="#story"><img src="../shared/cast/cat/walk.webp" alt="" width="56"><span><span class="eyebrow">← Back to</span><b>Kamome House</b></span></a><a class="epcard next" href="#'+uid+'"><span class="eyebrow">Unit '+u.n+' →</span><b>'+esc(u.title)+'</b></a></nav><div><div class="eyebrow">Kamome House · Episode '+e.n+(e.draft ? ' · DRAFT' : '')+'</div><h1>'+md(e.title)+'</h1><p class="small muted">'+esc(e.month)+' · '+esc(e.level)+' · Optional: skip it any time, it never blocks the checkpoint.</p></div>';
+  var hasRuby = JSON.stringify(e.parts).indexOf("]{") >= 0;
+  h += '<div class="row storytools"><button type="button" class="btn small" data-en aria-pressed="'+showEn+'">'+(showEn ? "Hide English" : "Show English")+'</button>'+(hasRuby ? '<button type="button" class="btn small" data-furi aria-pressed="'+!furiOff+'">'+(furiOff ? "Show furigana" : "Hide furigana")+'</button>' : '')+'</div>';
+  if (!showEn) h += '<p class="small muted storyhint">English is hidden in this episode. Tap <b>EN</b> under any paragraph or line to check it.</p>';
+  var exs = [], lastWho = null, side = "l";
+  e.parts.forEach(function(p, i){
+    if (p.t === "narr") h += storyNarr(p);
+    else if (p.t === "line"){ if (lastWho && p.who !== lastWho) side = side === "l" ? "r" : "l"; lastWho = p.who; var c = STORY.cast[p.who] || {name:p.who, ja:""}; var face = c.art ? '<span class="facebox"><img class="face" src="../shared/cast/'+p.who+'/'+storyFace(c, p)+'.webp" alt="" height="72" loading="lazy"></span>' : '<span class="face none" aria-hidden="true">'+esc(c.name.charAt(0))+'</span>'; var en = p.lang === "en";
+      h += '<div class="sline '+side+'"'+(c.acc ? ' style="--acc:'+c.acc+'"' : '')+'>'+face+'<div class="sbody"><span class="who">'+esc(c.name)+(window.ICA_STORY_AUDIO && ICA_STORY_AUDIO[p.who+"|"+p.ja] ? '<button type="button" class="ttsb sl" data-say="story" data-key="'+esc(p.who+"|"+p.ja)+'" aria-label="Play '+esc(c.name)+'’s line" title="Play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z" fill="currentColor"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.6a6 6 0 0 1 0 8.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>' : '')+(p.en ? ENTOG : '')+'</span><p data-nosay class="ja'+(en ? ' inen' : '')+'" lang="'+(en ? "en" : "ja")+'">'+(en ? esc(p.ja) : md(p.ja))+'</p>'+(p.en ? '<p class="en small muted"'+(en ? ' lang="ja"' : '')+'>'+md(p.en)+'</p>' : '')+(p.gl ? '<details class="gl small"><summary>Words</summary>'+md(p.gl)+'</details>' : '')+'</div></div>'; }
+    else if (p.t === "break") h += '<div class="sbreak" role="separator" aria-label="Scene break"><span></span><svg viewBox="0 0 40 12" aria-hidden="true"><path d="M2 6c4-5 8-5 12 0s8 5 12 0 8-5 12 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span></span></div>';
+    else if (p.t === "cat") h += '<figure class="scat"><img src="../shared/cast/cat/'+esc(p.pose || "smug")+'.webp" alt="'+esc(p.alt || "The black-and-white cat")+'" width="130" loading="lazy"></figure>';
+    else if (p.t === "note") h += mugiBox("tip", "Mugi’s note", p, [p.text]);
+    else if (p.t === "plates" && p.look && window.StoryProps) h += StoryProps.html(p, i, md, esc);
+    else if (p.t === "plates") h += '<div><h2>'+esc(p.title)+'</h2><p class="small muted">'+esc(p.hint)+'</p><div class="plates">'+p.items.map(function(it, k){ return '<button type="button" class="plate" data-k="'+i+'-'+k+'" aria-expanded="false"><span class="pj" lang="ja">'+md(it.ja)+'</span><span class="pr">'+(it.ro ? '<b>'+esc(it.ro)+'</b>' : '')+'<span class="small">'+md(it.who)+'</span></span></button>'; }).join("")+'</div></div>';
+    else if (p.t === "ex"){ h += '<div id="sx'+i+'"></div>'; exs.push([i, p.ex]); }
+    else if (p.t === "mailboxes") h += '<div class="mbwrap" data-mb="'+i+'"><h2>'+esc(p.title)+'</h2><p class="small muted">'+esc(p.hint)+'</p><div class="mbrow"><div class="mbank" role="group" aria-label="Mailboxes">'+p.items.map(function(it, k){ return '<button type="button" class="mbox'+(it.old ? ' old' : '')+(it.ja ? '' : ' empty')+'" data-k="'+k+'" aria-label="Room '+it.room+(it.ja ? '' : ', no name')+'"><span class="rm">'+esc(it.room)+'</span><span class="slot"></span><span class="lbl" lang="ja">'+(esc(it.ja) || '&nbsp;')+'</span></button>'; }).join("")+(p.landlord ? '<button type="button" class="mbox wood'+(p.landlord.old ? ' old' : '')+'" data-k="l" aria-label="'+esc(p.landlord.label)+'"><span class="rm" lang="ja">おおや</span><span class="slot"></span><span class="lbl" lang="ja">'+esc(p.landlord.ja)+'</span></button>' : '')+'</div></div><div class="mbinfo card small" aria-live="polite">Tap a mailbox.</div></div>';
+    else if (p.t === "gomi") h += '<div class="gomi" data-g="'+i+'"><h2 lang="ja">'+esc(p.title)+'</h2><p class="small muted">'+esc(p.hint)+'</p><div class="gstation"><div class="groof"></div><div class="gnet"><div class="gbags">'+p.items.map(function(it, k){ return '<button type="button" class="gbag" data-k="'+k+'" aria-expanded="false">'+GICON[it.icon]+'<span class="gl" lang="ja">'+esc(it.ja)+'</span>'+(it.when ? '<span class="gn">'+esc(it.when)+'</span>' : '')+'<span class="gx small"><b>'+esc(it.en)+'</b>'+(it.ro ? ' ('+esc(it.ro)+')' : '')+'<br>'+md(it.note)+'</span></button>'; }).join("")+'</div></div></div>'+(p.calendar ? '<table class="gcal" data-nosay><caption>Collection days</caption>'+p.calendar.map(function(r){ return '<tr><th scope="row" lang="ja"><span class="dk"><small>'+esc(r[1])+'</small><b>'+esc(r[0])+'</b></span></th><td lang="ja">'+esc(r[2])+'</td></tr>'; }).join("")+'</table><p class="small muted">'+md(p.calnote)+'</p>' : '')+'</div>';
+    else if (p.t === "lang") h += '<div class="card"><h2>Language in context</h2><ul>'+p.items.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ul></div>';
+    else if (p.t === "reflect") h += mugiBox("think", "Think about it", {text: "**"+p.q+"**"}, [p.q]);
+  });
+  var eps = storyList(), at = eps.indexOf(e), pv = eps[at-1], nxe = eps[at+1];
+  h += '<div class="lessonnav"><a class="btn" href="#'+uid+'">Back to the unit</a>'+(u.checkpoint ? '<a class="btn primary" href="#'+uid+'-cp" data-done>Unit checkpoint →</a>' : '')+'</div>';
+  h += '<nav class="epnav" aria-label="Episodes">'+(pv ? '<a class="epcard prev" href="#story-'+pv.unit+'"><span class="eyebrow">← Previous</span><b>Episode '+pv.n+'</b><span class="small">'+md(pv.title)+'</span></a>' : '')+(nxe ? '<a class="epcard next" href="#story-'+nxe.unit+'"><span class="eyebrow">Next →</span><b>Episode '+nxe.n+'</b><span class="small">'+md(nxe.title)+'</span></a>' : '')+'<a class="epall" href="#story"><img src="../shared/cast/cat/loaf.webp" alt="" width="44">All episodes</a></nav></div>';
+  app.innerHTML = h;
+  exs.forEach(function(x){ ICA.exercise(document.getElementById("sx"+x[0]), x[1], {}); });
+  ICA.$$(".mbwrap", app).forEach(function(w){ var P = e.parts[+w.getAttribute("data-mb")], info = w.querySelector(".mbinfo");
+    ICA.$$(".mbox", w).forEach(function(b){ b.addEventListener("click", function(){ var k = b.getAttribute("data-k"), it = k === "l" ? P.landlord : P.items[+k];
+      ICA.$$(".mbox", w).forEach(function(x){ x.classList.toggle("sel", x === b); });
+      info.innerHTML = (it.ro ? '<b>'+esc(it.ro)+'</b>'+(it.ja ? ' <span lang="ja">('+esc(it.ja)+')</span>' : '')+' · ' : '')+(k === "l" ? esc(it.label) : 'Room '+esc(it.room))+'<br>'+md(it.who); }); }); });
+  ICA.$$(".gbag", app).forEach(function(b){ b.addEventListener("click", function(){ var o = b.getAttribute("aria-expanded") !== "true"; b.setAttribute("aria-expanded", o); b.classList.toggle("open", o); }); });
+  if (window.StoryProps) StoryProps.bind(app, e.parts, md, esc);
+  ICA.$$(".plate", app).forEach(function(b){ b.addEventListener("click", function(){ var o = b.getAttribute("aria-expanded") !== "true"; b.setAttribute("aria-expanded", o); b.classList.toggle("open", o); }); });
+  ICA.$$(".entog", app).forEach(function(b){ b.addEventListener("click", function(){ var box = b.closest(".narr,.sline,.mugibox"), on = !box.classList.contains("show-en"); box.classList.toggle("show-en", on); b.setAttribute("aria-pressed", on); }); });
+  var root = app.querySelector(".story"), eb = app.querySelector("[data-en]");
+  if (eb) eb.addEventListener("click", function(){ var on = root.classList.toggle("hide-en"); eb.textContent = on ? "Show English" : "Hide English"; eb.setAttribute("aria-pressed", !on); ICA.$$(".show-en", root).forEach(function(x){ x.classList.remove("show-en"); }); ICA.$$(".entog", root).forEach(function(x){ x.setAttribute("aria-pressed", "false"); }); });
+  var fb = app.querySelector("[data-furi]");
+  ICA.onSettings = function(k, v){ if (k !== "furi" || !root.isConnected) return; var off = v === "off"; root.classList.toggle("nofuri", off); if (fb){ fb.textContent = off ? "Show furigana" : "Hide furigana"; fb.setAttribute("aria-pressed", !off); } if (!off) storyText(root); };
+  if (fb) fb.addEventListener("click", function(){ var off = root.classList.toggle("nofuri"); fb.textContent = off ? "Show furigana" : "Hide furigana"; fb.setAttribute("aria-pressed", !off); var st = ICA.load(); st.settings = st.settings || {}; st.settings.furi = off ? "off" : "on"; ICA.save(); if (!off) storyText(root); });
+  if (!e.draft){ var st = ICA.load(); st.story = st.story || {}; if (!st.story[uid]){ st.story[uid] = Date.now(); ICA.save(); } }
+  if (ICA.voiceScan) ICA.voiceScan(app);
+  storyText(root);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ storyText(root); });
+}
+
+function route(){
+  ICA.closePop(); ICA.closeSheet();
+  var h = location.hash.slice(1);
+  if (!h) home();
+  else if (ICA.tracks[h]) track(h);
+  else if (ICA.unitById[h]) unit(h);
+  else if (/-cp$/.test(h) && ICA.unitById[h.replace(/-cp$/,"")]) checkpoint(h.replace(/-cp$/,""));
+  else if (h === "story") storyShelf();
+  else if (/^place-/.test(h) && ICA.tracks[h.slice(6)]) placement(h.slice(6));
+  else if (capById(h)) capstone(capById(h));
+  else if (/^story-/.test(h) && storyEp(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h))) story(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h));
+  else if (ICA.lessons[h]){ var L0 = ICA.lessons[h], S0 = ICA.lessonState(h), fresh = firstOpen(S0); curPart = "learn"; lesson(h); if (fresh && L0.read && L0.read.length && ICA.load().settings.readPop !== "off") readingSheet(L0, true); else if (!S0.readSeen){ S0.readSeen = 1; ICA.save(true); } }
+  else home();
+  window.scrollTo(0, 0);
+}
+bar = ICA.topbar("Courses");
+ICA.loadAll("../", function(failed){
+  if (failed.length) console.warn("Missing data files", failed);
+  window.addEventListener("hashchange", route);
+  route();
+});
+})();
+</script>
+</body>
+</html>

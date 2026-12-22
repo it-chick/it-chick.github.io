@@ -1,0 +1,597 @@
+/* IT CHICK Academy · Design Lab (labs/design.html). Uses the site's tokens from style.css; light and dark both work. */
+:root{ --dl-mat:#1f3f3c; --dl-matline:rgba(255,255,255,.07); --dl-matline2:rgba(255,255,255,.13); --dl-paper:#fffdf8; --dl-sel:#2f7de1; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --dl-mat:#132725; --dl-matline:rgba(255,255,255,.05); --dl-matline2:rgba(255,255,255,.09); --dl-paper:#2b211b; --dl-sel:#6aa8ff; } }
+:root[data-theme="dark"]{ --dl-mat:#132725; --dl-matline:rgba(255,255,255,.05); --dl-matline2:rgba(255,255,255,.09); --dl-paper:#2b211b; --dl-sel:#6aa8ff; }
+
+.wrap.dlwrap{max-width:1240px}
+body:has(.dlwrap) .topbar .in{max-width:1240px}
+.dl{min-width:0}
+.dl h2{font-size:1.12em;margin:0}
+.dl .sub{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.dl .note{font-size:.92em;border-left:3px solid var(--gold);padding-left:9px;color:var(--soft)}
+.dl-head h1{letter-spacing:-.02em}
+.dl-priv{margin-top:-4px}
+.dl button,.dl .btn,.dl select,.dl input[type=text],.dl input[type=number],.dl input[type=color]{min-height:44px}
+.dl select{border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:11px;padding:6px 10px;max-width:100%;min-width:0}
+.dl input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--rose);background:transparent;cursor:pointer;touch-action:pan-y}
+.dl input[type=color]{width:44px;height:44px;padding:2px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);cursor:pointer;flex:none}
+.dl input[type=color]::-webkit-color-swatch-wrapper{padding:2px}.dl input[type=color]::-webkit-color-swatch{border:0;border-radius:8px}
+.dl .btn.on{border-color:var(--gold);background:var(--goldTint)}
+.dl code{font-size:.84em}
+
+/* studio tabs */
+.dl-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.dl-tab{display:flex;gap:10px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);text-decoration:none;min-height:56px;transition:border-color .15s,transform .15s,box-shadow .15s}
+.dl-tab:hover{border-color:var(--lupine);transform:translateY(-1px)}
+.dl-tab[aria-current="page"]{border-color:var(--espresso);background:var(--espresso);color:var(--bg);box-shadow:var(--shadow)}
+.dl-tab .ic{flex:0 0 34px;height:34px;display:grid;place-items:center}
+.dl-tab .ic svg{width:34px;height:34px}
+.dl-tab .tx{display:grid;min-width:0;line-height:1.25}
+.dl-tab b{font-family:var(--display);font-size:1.05em}
+.dl-tab .tx span{font-size:.78em;opacity:.8}
+@media (max-width:860px){ .dl-tabs{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:520px){ .dl-tab .tx span{display:none} .dl-tab{padding:8px 10px;gap:8px} .dl-tab .ic,.dl-tab .ic svg{width:28px;height:28px;flex-basis:28px} }
+
+/* task card */
+.dl-task{display:grid;gap:10px;border-left:4px solid var(--lupine)}
+.dl-task .taskp{font-size:1.06em;display:grid;gap:8px}
+.dl-brief{padding:12px 14px;border-radius:12px;background:var(--lupTint);display:grid;gap:8px;font-size:.98em;overflow-wrap:anywhere}
+
+/* toolbar */
+.dl-bar{position:sticky;top:calc(env(safe-area-inset-top,0px) + 61px);z-index:15;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:7px;border:1px solid var(--line);border-radius:14px;background:var(--panel);background:color-mix(in srgb,var(--panel) 94%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 4px 14px rgba(50,25,10,.08)}
+.dl-bar .btn{min-height:44px;min-width:44px;justify-content:center}
+/* an open compare panel under the toolbar: the toolbar stops sticking (designlab.js barGuard), and a panel scrolled to
+   lands below the site's top bar */
+.dl-bar.dl-unstuck{position:relative;top:auto}
+.dl-cmpc{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 72px)}
+.dl-status{flex:1 1 120px;min-width:0;font-size:.84em;color:var(--soft);padding:0 4px}
+.dl-status.ok{color:var(--ok)} .dl-status.bad{color:var(--bad)}
+@media (max-width:520px){ .dl-bar .lbl{display:none} .dl-status{order:9;flex:1 1 100%;font-size:.78em;line-height:1.25;padding:0 6px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis} .dl-bar .btn{padding:6px 11px} .dl-bar .btn.primary{margin-left:auto} }
+
+/* panels and columns */
+.dl-studio{display:grid;gap:14px;min-width:0}
+.dl-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;gap:12px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.dl-ph{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.dl-cols{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.dl-col{display:grid;gap:14px;align-content:start;min-width:0}
+@media (min-width:900px){ .dl-cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} .dl-cols.wide{grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr)} }
+.dl-two{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:900px){ .dl-two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)} }
+.dl-tip{color:var(--ink);background:var(--panel2);border-radius:10px;padding:8px 11px;min-height:2.4em}
+.dl-good{color:var(--ok);font-weight:700}
+#t-pairtip{border-left:4px solid var(--soft)} #t-pairtip[data-v="good"]{border-left-color:var(--ok)} #t-pairtip[data-v="care"]{border-left-color:var(--gold)} #t-pairtip[data-v="clash"]{border-left-color:var(--bad)}
+
+/* chips */
+.dl-chips{display:flex;flex-wrap:wrap;gap:6px}
+.dl-chips button{border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:6px 14px;font-weight:700;font-size:.9em;transition:background .15s,border-color .15s}
+.dl-chips button[aria-pressed="true"]{border-color:var(--rose);background:var(--roseTint);color:var(--rose)}
+.dl-secs{position:relative}
+.dl-secs button[aria-pressed="true"]{background:var(--espresso);border-color:var(--espresso);color:var(--bg)}
+
+/* sliders */
+.dl-sls{display:grid;gap:2px}
+.dl-sl{display:grid;grid-template-columns:7.2em minmax(0,1fr) 4.6em;gap:8px;align-items:center;font-size:.9em}
+.dl-sl>span{font-weight:700}
+.dl-sl output{font-family:var(--mono);font-size:.85em;text-align:right;color:var(--soft);overflow-wrap:anywhere;line-height:1.2}
+@media (max-width:420px){ .dl-sl{grid-template-columns:6.2em minmax(0,1fr) 3.6em} }
+
+/* ---------- Color Studio ---------- */
+.dl-wheelwrap{display:grid;justify-items:center;padding:6px 0}
+.dl-wheel{position:relative;touch-action:none;cursor:crosshair;border-radius:50%;box-shadow:0 8px 26px rgba(40,20,10,.22),0 0 0 6px var(--panel2)}
+.dl-wheel canvas{position:absolute;inset:0;border-radius:50%}
+.dl-wlines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.dl-wlines line{stroke:rgba(255,255,255,.9);stroke-width:.6;filter:drop-shadow(0 0 .4px rgba(0,0,0,.8))}
+.dl-hd{position:absolute;width:24px;height:24px;min-height:0!important;margin:0;padding:0;border-radius:50%;border:3px solid #fff;background:var(--c);transform:translate(-50%,-50%);box-shadow:0 1px 4px rgba(0,0,0,.45),inset 0 0 0 1px rgba(0,0,0,.12);transition:left .32s cubic-bezier(.2,.8,.2,1),top .32s cubic-bezier(.2,.8,.2,1),background-color .3s}
+.dl-hd.base{width:38px;height:38px;border-width:4px;z-index:2}
+.dl-hd::before{content:"";position:absolute;inset:-10px;border-radius:50%}
+.dl-wheel.drag .dl-hd{transition:none}
+.dl-hd:focus-visible{outline:3px solid var(--lupine);outline-offset:3px}
+.dl-swatches{display:flex;gap:6px;min-height:104px}
+.dl-sw{flex:1 1 0;min-width:0;height:104px;border-radius:14px;border:0;background:var(--c);display:flex;align-items:flex-end;justify-content:center;padding:0 2px 9px;transition:background-color .35s ease,transform .2s,box-shadow .2s;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.dl-sw b{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.02em;overflow:hidden;text-overflow:clip;white-space:nowrap;max-width:100%}
+.dl-sw[aria-pressed="true"]{transform:translateY(-5px);box-shadow:0 0 0 3px var(--panel),0 0 0 5.5px var(--ink),0 8px 16px rgba(0,0,0,.18)}
+@keyframes dlpop{0%{transform:translateY(12px) scale(.82);opacity:.2}65%{transform:translateY(-4px) scale(1.04);opacity:1}100%{transform:none}}
+.dl-pop>*{animation:dlpop .5s cubic-bezier(.2,.9,.3,1.2) backwards;animation-delay:calc(var(--i,0)*55ms)}
+.dl-pop>.dl-sw[aria-pressed="true"]{animation-name:dlpopsel}
+@keyframes dlpopsel{0%{transform:translateY(12px) scale(.82);opacity:.2}65%{transform:translateY(-8px) scale(1.04);opacity:1}100%{transform:translateY(-5px)}}
+.dl-read{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:start}
+.dl-bigsw{width:64px;height:64px;border-radius:16px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1);transition:background-color .3s}
+.dl-codes{display:flex;flex-wrap:wrap;gap:6px}
+.dl-copy{display:grid;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:11px;padding:4px 10px;line-height:1.2;color:var(--ink)}
+.dl-copy span{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--soft)}
+.dl-copy b{font-family:var(--mono);font-size:.86em;font-weight:600}
+.dl-copy:hover{border-color:var(--lupine)}
+.dl-use{grid-column:1/-1;gap:6px}
+.dl-pals{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.dl-pals li{display:flex;gap:6px}
+.dl-pal{flex:1;display:flex;border:1.5px solid var(--line);border-radius:12px;overflow:hidden;padding:0;background:var(--bg)}
+.dl-pal span{flex:1}
+.dl-x{width:44px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);font-size:1.2em;color:var(--soft)}
+.dl-pair2{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:start}
+.dl-pick{display:grid;gap:6px;min-width:0}
+.dl-pick>label{font-weight:700;font-size:.9em}
+.dl-pin{display:flex;gap:6px}
+.dl-pin input[type=text]{font-family:var(--mono);font-size:.95em;min-width:0;padding:6px 10px}
+.dl-mini{display:flex;flex-wrap:wrap;gap:6px}
+.dl-mini button{width:32px;height:32px;min-height:32px!important;border-radius:8px;border:1.5px solid var(--line);padding:0;position:relative}
+.dl-mini button::before{content:"";position:absolute;inset:-6px}
+.dl-swap{margin-top:30px;font-size:1.1em;min-width:44px;justify-content:center}
+@media (max-width:520px){ .dl-pair2{grid-template-columns:minmax(0,1fr)} .dl-swap{margin:0;justify-self:start} }
+.dl-sample{border-radius:14px;padding:14px 16px;border:1px solid var(--line);display:grid;gap:6px;transition:background-color .3s,color .3s}
+.dl-sample .lg{font-family:var(--display);font-size:24px;line-height:1.2}
+.dl-sample p{font-size:16px;line-height:1.5}
+.dl-sample.sm{font-size:16px;display:block}
+.dl-ratio{display:flex;align-items:baseline;gap:6px}
+.dl-ratio b{font-family:var(--display);font-size:clamp(40px,9vw,56px);line-height:1;letter-spacing:-.02em}
+.dl-badges{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+@media (max-width:520px){ .dl-badges{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.dl-badge{border-radius:12px;padding:8px 10px;display:grid;gap:2px;line-height:1.3;font-size:.84em}
+.dl-badge b{font-family:var(--display);font-size:1.15em}
+.dl-badge.ok{background:var(--okTint);color:var(--ok)}
+.dl-badge.no{background:var(--badTint);color:var(--bad)}
+.dl-fix{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:8px 10px;border-radius:12px;background:var(--goldTint)}
+.dl-fix>.small{flex:1 1 160px}
+.dl-fixsw{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:18px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12)}
+#c-fix{display:grid;gap:6px}
+.dl-simrow{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px;align-items:center}
+.dl-strip{display:flex;height:40px;border-radius:12px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.dl-strip span{flex:1;transition:background-color .35s}
+.dl-strip.big{height:52px}
+.dl-simph,.dl-photo canvas{max-width:100%;height:auto;border-radius:12px;display:block}
+.dl-photo{display:grid;gap:10px}
+.dl-file{position:relative;overflow:hidden;cursor:pointer}
+.dl-file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;font-size:0}
+.dl-file:focus-within{outline:3px solid var(--lupine);outline-offset:2px}
+
+/* ---------- Type Studio ---------- */
+.dl-sec{display:grid;gap:14px;min-width:0}
+.dl-fontstrip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(124px,138px);gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:2px 2px 8px;scrollbar-width:thin}
+.dl-font{scroll-snap-align:start;display:grid;gap:2px;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:8px 10px 10px;color:var(--ink);transition:border-color .15s,transform .15s}
+.dl-font .ag{font-size:38px;line-height:1.15;height:46px;overflow:hidden;white-space:nowrap}
+.dl-font b{font-size:.82em;line-height:1.2}
+.dl-font .cl{font-size:.72em;color:var(--soft);line-height:1.2}
+.dl-font[aria-pressed="true"]{border-color:var(--rose);background:var(--roseTint);transform:translateY(-2px)}
+.dl-scriptnote{grid-column:span 3;align-self:center;max-width:36ch}
+.dl-about{color:var(--soft)}
+.dl-about b{color:var(--ink)}
+.dl-measurewrap{background:var(--dl-paper);border:1px solid var(--line);border-radius:14px;padding:20px 16px 18px;overflow:hidden;min-height:180px;background-image:linear-gradient(90deg,transparent calc(100% - 1px),var(--line) 0);background-size:100% 100%}
+.dl-preview{color:var(--ink);overflow-wrap:break-word;transition:width .18s ease;max-width:100%;outline-offset:6px;hyphens:manual;border-right:2px dashed color-mix(in srgb,var(--rose) 45%,transparent);padding-right:4px}
+.dl-own{display:grid;gap:4px}
+.dl-own textarea{min-height:64px}
+.dl-cpl{display:grid;gap:6px;padding:10px 12px;border-radius:12px;background:var(--panel2)}
+.dl-cplbar{position:relative;height:14px;border-radius:7px;background:var(--goldTint);overflow:visible}
+.dl-cplbar .band{position:absolute;left:25%;width:30%;top:0;bottom:0;background:var(--okTint);border-left:2px solid var(--ok);border-right:2px solid var(--ok)}
+.dl-cplbar .pin{position:absolute;top:-4px;bottom:-4px;width:6px;margin-left:-3px;border-radius:3px;background:var(--gold);transition:left .2s ease}
+.dl-cpl.ok .pin{background:var(--ok)} .dl-cpl.na .pin{background:var(--soft)} .dl-cpl.na .band{opacity:.35}
+.dl-cpl.ok #t-cplmsg b{color:var(--ok)} .dl-cpl.warn #t-cplmsg b{color:var(--gold)}
+.dl-alg{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dl-alg .seg3 button{min-height:44px}
+.dl-anawrap{display:grid;justify-items:center;background:var(--panel);border-radius:12px}
+.dl-anawrap canvas{max-width:100%;display:block}
+.dl-def{background:var(--lupTint);border-radius:12px;padding:10px 12px;min-height:3.2em}
+.dl-pairsel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.dl-pairsel label{display:grid;gap:4px;min-width:0}
+.dl-pairside{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.dl-face{display:grid;gap:2px;padding:10px 12px;border-radius:14px;background:var(--panel2);min-width:0}
+.dl-face .ag{font-size:54px;line-height:1.1;color:var(--ink)}
+@media (max-width:520px){ .dl-pairsel{grid-template-columns:minmax(0,1fr)} }
+.dl-article{background:var(--dl-paper);border:1px solid var(--line);border-radius:14px;padding:20px 18px;display:grid;gap:10px;max-width:68ch}
+.dl-article .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);font-weight:700}
+.dl-article .hd{font-size:clamp(26px,6vw,40px);line-height:1.1;letter-spacing:-.01em;font-weight:700}
+.dl-article .dk{font-size:1.12em;color:var(--soft)}
+.dl-article p{font-size:17px;line-height:1.55}
+.dl-ladder{display:grid;gap:4px;background:var(--dl-paper);border:1px solid var(--line);border-radius:14px;padding:14px}
+.dl-ladder .rung{display:grid;grid-template-columns:5.4em minmax(0,1fr);gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--line)}
+.dl-ladder .rung:last-child{border-bottom:0}
+.dl-ladder .lab{display:grid;font-family:var(--mono);font-size:11px;color:var(--soft);line-height:1.3}
+.dl-ladder .lab b{color:var(--rose)}
+.dl-ladder .spec{line-height:1.12;overflow-wrap:anywhere;color:var(--ink);transition:font-size .25s ease}
+
+/* ---------- Layout Studio and Poster Desk ---------- */
+.dl-lay{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:980px){ .dl-lay{grid-template-columns:minmax(0,1fr) 340px} .dl-insp{position:sticky;top:130px;max-height:calc(100vh - 140px);overflow:auto;overscroll-behavior:contain;padding-right:2px} }
+.dl-stagecol{display:grid;gap:10px;min-width:0;align-content:start}
+.dl-viewbar{display:flex;flex-wrap:wrap;gap:5px}
+.dl-vb{border:1.5px solid var(--line);background:var(--panel);color:var(--soft);border-radius:99px;padding:4px 12px;font-weight:700;font-size:.82em}
+.dl-vb[aria-pressed="true"]{background:var(--lupine);border-color:var(--lupine);color:var(--bg)}
+/* Grid and Snap say "on" or "off" in words, with a switch dot, so lessons can say "make sure Grid is on" */
+.dl-vb.dl-onoff{display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.dl-vbk{width:10px;height:10px;border-radius:50%;border:2px solid currentColor;flex:0 0 auto}
+.dl-vb[aria-pressed="true"] .dl-vbk{background:currentColor;box-shadow:0 0 0 2px color-mix(in srgb,var(--bg) 60%,transparent)}
+.dl-vb.dl-onoff[aria-pressed="false"]{border-style:dashed}
+.dl-mat{position:relative;border-radius:20px;padding:28px;display:grid;place-items:normal;min-height:300px;overflow:auto;overscroll-behavior:contain;touch-action:pan-x pan-y;background-color:var(--dl-mat);
+  background-image:linear-gradient(var(--dl-matline2) 1px,transparent 1px),linear-gradient(90deg,var(--dl-matline2) 1px,transparent 1px),linear-gradient(var(--dl-matline) 1px,transparent 1px),linear-gradient(90deg,var(--dl-matline) 1px,transparent 1px);
+  background-size:80px 80px,80px 80px,16px 16px,16px 16px;background-position:-1px -1px;box-shadow:inset 0 2px 10px rgba(0,0,0,.25)}
+.dl-frame{position:relative;display:grid;margin:auto}
+.dl-browserbar{display:none}
+.dl-frame.phone{padding:12px;border-radius:46px;background:#16120f;box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 0 0 2px #3a332d}
+.dl-frame.phone::before{content:"";position:absolute;top:19px;left:50%;width:22%;height:16px;margin-left:-11%;border-radius:10px;background:#000;z-index:3}
+.dl-frame.phone .dl-page{border-radius:34px;overflow:hidden}
+.dl-frame.desktop{border-radius:12px;background:#e7e2d9;padding:0 0 0;box-shadow:0 18px 40px rgba(0,0,0,.4);overflow:hidden}
+.dl-frame.desktop .dl-browserbar{display:flex;align-items:center;gap:6px;height:28px;padding:0 10px;background:#e7e2d9}
+.dl-browserbar i{width:10px;height:10px;border-radius:50%;background:#e0705c}.dl-browserbar i:nth-child(2){background:#e7b843}.dl-browserbar i:nth-child(3){background:#7fb069}
+.dl-browserbar span{flex:1;height:16px;margin-left:10px;border-radius:8px;background:#fff}
+.dl-page{position:relative;z-index:0;background:var(--pbg,#fff);box-shadow:0 10px 30px rgba(0,0,0,.38);touch-action:pan-x pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.dl-frame.phone .dl-page,.dl-frame.desktop .dl-page{box-shadow:none}
+.dl-page canvas{display:block}
+#l-cv{transition:filter .25s ease}
+#l-ov{position:absolute;inset:0;pointer-events:none}
+/* a pen over the page: no panning, so a pen drag moves the block (designlab.js bindStage) */
+.dl-page.pen{touch-action:none}
+/* keyboard buttons over the blocks (designlab.js blocksUI): invisible until focused, never in the way of a pointer */
+.dl-kb{position:absolute;inset:0;pointer-events:none;z-index:2}
+.dl .dl-kbb{position:absolute;min-height:0;margin:0;padding:0;border:0;border-radius:3px;background:transparent;pointer-events:none;transform-origin:50% 50%}
+.dl .dl-kbb:focus-visible{outline:3px solid var(--lupine);outline-offset:4px;box-shadow:0 0 0 2px #fff,0 0 0 9px color-mix(in srgb,var(--lupine) 25%,transparent)}
+.dl-page.bleed::before{content:"";position:absolute;inset:calc(var(--bleed,8px) * -1);z-index:-1;background:repeating-linear-gradient(45deg,rgba(214,40,40,.42) 0 5px,rgba(214,40,40,.2) 5px 10px),var(--pbg,#fff)}
+.dl-selbox{position:absolute;outline:2px solid var(--dl-sel);outline-offset:1px;pointer-events:none;box-shadow:0 0 0 9999px rgba(0,0,0,0)}
+.dl-hdl{position:absolute;width:16px;height:16px;border-radius:5px;background:#fff;border:2.5px solid var(--dl-sel);pointer-events:auto;touch-action:none;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.dl-hdl::before{content:"";position:absolute;inset:-14px}
+.dl-hdl.br{right:-10px;bottom:-10px;cursor:nwse-resize}
+.dl-hdl.r{right:-10px;top:50%;margin-top:-8px;cursor:ew-resize}
+.dl-hdl.b{bottom:-10px;left:50%;margin-left:-8px;cursor:ns-resize}
+.dl-selbox.txt .dl-hdl.b,.dl-selbox.txt .dl-hdl.br{display:none}
+.dl-selbox{transform-origin:50% 50%}
+.dl-hdl.rot{top:-40px;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;cursor:grab}
+.dl-rotstem{position:absolute;top:-24px;left:50%;width:2px;height:22px;margin-left:-1px;background:var(--dl-sel)}
+.dl-selbox.thin .dl-hdl.br{display:none}
+.dl-shapes{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:5px}
+.dl-shapes button{display:grid;justify-items:center;gap:2px;border:1.5px solid var(--line);background:var(--panel);border-radius:10px;padding:6px 2px 4px;color:var(--ink);font-weight:700;font-size:.78em;min-height:56px}
+.dl-shapes svg{width:24px;height:24px}
+.dl-shapes button[aria-pressed="true"]{border-color:var(--rose);background:var(--roseTint);color:var(--rose)}
+.dl-hint{min-height:1.3em}
+.dl-add{display:flex;flex-wrap:wrap;gap:6px}
+.dl-insp{display:grid;gap:12px;align-content:start;min-width:0}
+.dl-nosel{background:var(--panel2);border-style:dashed}
+.dl-fl{display:grid;gap:4px;min-width:0}
+.dl-fl textarea{min-height:72px;font-size:16px}
+.dl-swl{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.dl-swl button{width:36px;height:36px;min-height:36px!important;border-radius:50%;border:1.5px solid var(--line);padding:0;position:relative;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.dl-swl button::before{content:"";position:absolute;inset:-4px}
+.dl-swl button[aria-pressed="true"]{box-shadow:0 0 0 2px var(--panel),0 0 0 4.5px var(--ink)}
+.dl-swl input[type=color]{border-radius:50%;width:40px;height:40px;min-height:40px}
+.dl-nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.dl-nums label{display:grid;gap:2px;min-width:0}
+.dl-nums input{padding:6px 6px;font-family:var(--mono);font-size:.85em}
+.dl-chk{display:inline-flex;gap:6px;align-items:center;min-height:44px}
+.dl-chk input{width:20px;height:20px;accent-color:var(--lupine)}
+.dl-pats{display:flex;flex-wrap:wrap;gap:5px}
+.dl-pats button{border:1.5px solid var(--line);background:var(--panel);border-radius:99px;padding:4px 12px;font-weight:700;font-size:.84em;color:var(--ink)}
+.dl-pats button[aria-pressed="true"]{border-color:var(--rose);background:var(--roseTint);color:var(--rose)}
+.dl-cr.ok{color:var(--ok)} .dl-cr.warn{color:var(--bad)}
+.dl-crsee{display:block;color:var(--soft);font-weight:400;margin-top:2px}
+.dl-crsw{display:inline-block;width:.9em;height:.9em;border-radius:3px;border:1px solid var(--line);vertical-align:-1px;margin:0 3px}
+.dl-layers{list-style:none;margin:0;padding:0;display:grid;gap:4px;grid-template-columns:minmax(0,1fr);min-width:0}
+.dl-layers button{width:100%;display:flex;gap:8px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:4px 10px;color:var(--ink)}
+.dl-layers button[aria-pressed="true"]{border-color:var(--dl-sel);background:color-mix(in srgb,var(--dl-sel) 12%,var(--bg))}
+.dl-layers .k{flex:0 0 24px;height:24px;border-radius:6px;background:var(--panel2);display:grid;place-items:center;font-weight:700;font-size:.8em}
+.dl-layers .n{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.9em}
+/* 👁 Hide: on each layer and in the block's buttons. Hidden layers are dimmed; the eye gets a slash while the block is hidden. */
+.dl-layers li{display:flex;gap:4px;align-items:stretch;min-width:0}
+.dl-layers li>[data-layer]{flex:1;min-width:0}
+.dl-layers .dl-hide{width:auto;flex:0 0 auto;justify-content:center;gap:4px;padding:4px 8px;font-size:.85em;min-height:44px}
+.dl-layers li.off [data-layer] .n{opacity:.55;font-style:italic}
+.dl-hide{display:inline-flex;align-items:center;gap:5px}
+.dl-hide .eye{width:18px;height:18px;flex:0 0 18px}
+.dl-hide .eye .slash{display:none}
+.dl-hide[aria-pressed="true"] .eye .slash{display:inline}
+.dl-hide[aria-pressed="true"]{border-color:var(--dl-sel);background:color-mix(in srgb,var(--dl-sel) 12%,var(--bg))}
+.dl-selbox.gone{outline-style:dashed}
+.dl-pres{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,240px);gap:8px;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 2px 8px;scroll-snap-type:x proximity}
+.dl-pre{scroll-snap-align:start;display:grid;grid-template-columns:72px minmax(0,1fr);gap:10px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:14px;padding:10px;color:var(--ink);transition:border-color .15s,transform .15s}
+.dl-pre:hover{border-color:var(--rose);transform:translateY(-2px)}
+.dl-pre canvas{width:72px;height:72px;border-radius:10px;background:var(--dl-mat)}
+.dl-pre .tx{display:grid;gap:2px;min-width:0}
+@media (max-width:520px){ .dl-pre .small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden} }
+.dl-pre b{font-size:.9em;line-height:1.25}
+.dl-pre .small{color:var(--soft);line-height:1.3;font-size:.76em}
+
+/* before and after */
+.dl-cmpc{display:grid;gap:10px;border:1.5px solid var(--gold)}
+.dl-wipe{position:relative;margin:0 auto;width:100%;border-radius:12px;overflow:hidden;cursor:ew-resize;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.dl-wipe canvas.c{display:block;width:100%;height:auto}
+.dl-wipe .bef{position:absolute;inset:0}
+.dl-wipe .line{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25),0 0 10px rgba(0,0,0,.3)}
+.dl-wipe .grip{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;color:#222;display:grid;place-items:center;font-weight:800;box-shadow:0 2px 8px rgba(0,0,0,.35)}
+.dl-wipe .tag{position:absolute;top:10px;z-index:2;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(20,14,10,.72);color:#fff;padding:3px 9px;border-radius:99px;pointer-events:none}
+.dl-wipe .tag.l{left:10px} .dl-wipe .tag.r{right:10px}
+
+/* checklist and versions */
+.dl-check,.dl-vers{display:grid;gap:10px;align-content:start}
+.dl-rub{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.dl-rub label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:6px;align-items:start;padding:9px 10px;border-radius:10px;background:var(--panel2);cursor:pointer;min-height:44px}
+.dl-rub input{width:22px;height:22px;margin:1px 0 0;accent-color:var(--ok)}
+.dl-vl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.dl-vl li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;align-items:start;padding:8px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.dl-vl li.best{border-color:var(--gold);background:var(--goldTint)}
+.dl-vl img,.dl-vl .nothumb{width:88px;height:88px;object-fit:contain;border-radius:8px;background:var(--panel2);display:block}
+.dl-vl .vm{display:grid;gap:4px;min-width:0}
+.dl-vl .row{gap:5px}
+.dl-star{color:var(--gold);font-weight:700;font-size:.9em}
+.dl-foot{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.dl-mot{display:inline-flex;gap:6px;align-items:center;min-height:44px;cursor:pointer}
+.dl-mot input{width:18px;height:18px}
+
+/* motion off (the lab's own switch; the system setting is handled in style.css) */
+.dl-still .dl *,.dl-still .dl *::before{animation:none!important;transition:none!important}
+@media (prefers-reduced-motion:reduce){ .dl-hd,.dl-sw,.dl-preview,.dl-cplbar .pin,#l-cv{transition:none} }
+
+.dl-simp{font-weight:400;opacity:.8}
+#l-hint .btn{margin-left:6px;vertical-align:middle}
+#l-insp{scroll-margin-top:150px}
+
+/* toasts in the lab: at the top, over the toolbar, and taps go through them (they never cover a slider or a button you need) */
+.dl-body .toast{top:calc(env(safe-area-inset-top,0px) + 66px);bottom:auto;pointer-events:none}
+
+/* zoom, overlap warning, custom colors, symbols, make room, help */
+.dl-zoom{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dl-zoom .btn{min-width:44px;justify-content:center;font-size:1.05em}
+.dl-zoom .btn[data-zoom="fit"]{font-size:.92em}
+.dl-zoom output{min-width:3.6em;text-align:center;font-family:var(--mono);font-size:.9em}
+.dl-zoom .btn:disabled{opacity:.45}
+.dl-olap{margin:0;padding:9px 12px;border-radius:12px;border:2px dashed #d42a1e;background:color-mix(in srgb,#d42a1e 9%,var(--panel));color:var(--ink);font-size:.92em;line-height:1.4}
+.dl-colors{display:grid;gap:8px}
+.dl-swrow{display:grid;gap:3px}
+.dl-cust{display:grid;gap:3px}
+.dl-custin{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dl-custin input[type=color]{width:52px;height:44px;min-height:44px;padding:2px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);cursor:pointer}
+.dl-custin input[type=text]{width:8.5em;font-family:var(--mono);font-size:16px;text-transform:uppercase}
+.dl-icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:4px}
+.dl-icons button{min-height:44px;height:44px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:0;display:grid;place-items:center}
+.dl-icons button svg{width:24px;height:24px}
+.dl-icons button[aria-pressed="true"]{border-color:var(--rose);background:var(--roseTint);color:var(--rose);box-shadow:0 0 0 1.5px var(--rose)}
+.dl-room{display:grid;gap:3px;justify-items:start}
+.dl-help{padding:0;overflow:hidden}
+.dl-help>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;min-height:44px;padding:8px 14px;font-weight:700}
+.dl-help>summary::-webkit-details-marker{display:none}
+.dl-help>summary .q{flex:0 0 28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--lupine);color:var(--bg);font-weight:800}
+.dl-help>summary::after{content:"＋";margin-left:auto;color:var(--soft)}
+.dl-help[open]>summary::after{content:"−"}
+.dl-help ol{margin:0;padding:0 18px 14px 40px;display:grid;gap:6px;line-height:1.45}
+.dl-help .small{padding:0 18px 14px}
+
+/* the "?" tip under the help steps (rotation) */
+.dl-help .dl-tip{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;align-items:start;margin:0 14px 12px;padding:10px 12px;border-radius:10px;background:var(--panel2)}
+.dl-help .dl-tip .q{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--lupine);color:var(--bg);font-weight:800;font-size:.9em}
+
+/* ＋ Image pattern colors: My palette, Grays only, Custom (two colors) */
+.dl-pcol button{min-height:44px}
+.dl-pcc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin-top:6px}
+.dl-pci{display:grid;grid-template-columns:64px 44px minmax(90px,1fr);gap:6px;align-items:center}
+.dl-pci input[type=color]{width:44px;height:44px;padding:2px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.dl-pci input[type=text]{min-width:0;height:44px;font-family:var(--mono);font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+
+/* saved versions: a name the learner can change, the time to the second, Compare with… */
+.dl-vl li{grid-template-columns:96px minmax(0,1fr)}
+.dl-vl img,.dl-vl .nothumb{width:96px;height:96px;border:1px solid var(--line)}
+.dl-vname input{width:100%;min-width:0;height:44px;padding:0 10px;font:inherit;font-weight:700;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-vname input::placeholder{color:var(--soft);opacity:1;font-weight:700}
+.dl-vname input:focus{outline:2px solid var(--lupine);outline-offset:1px}
+.dl-vts{line-height:1.3}
+.dl-vcw{display:grid;gap:3px}
+.dl-vcw select{min-width:0;width:100%;min-height:44px;font:inherit;font-size:.9em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-vcmp .dl-ph{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dl-vcmp h2{margin:0}
+.dl-wipe .tag{max-width:45%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* d1u4–d1u6 lab fixes (Dec 2026): "just under" contrast note */
+.dl-under{margin:0;padding:8px 10px;border-radius:10px;background:var(--badTint,rgba(200,40,30,.1));color:var(--bad)}
+/* the Color Studio palette editor: lock badges, Add my own colors, Change this color, Use the wheel again */
+.dl-sw{position:relative}
+.dl-sw .lk{position:absolute;top:6px;right:6px;font-size:13px;line-height:1;filter:drop-shadow(0 0 2px rgba(255,255,255,.8))}
+.dl-swatches.many .dl-sw b{font-size:9.5px}
+.dl-addrow{align-items:center}
+.dl-addf,.dl-edit{display:grid;gap:8px;padding:10px 12px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg)}
+.dl-addf .dl-pin,.dl-edit .dl-pin{flex-wrap:wrap;align-items:center}
+.dl-addf input[type=color],.dl-edit input[type=color]{width:44px;height:44px;min-height:44px;padding:2px;border-radius:10px}
+.dl-addf input[type=text],.dl-edit input[type=text]{width:8.5em;flex:0 1 auto}
+.dl-addf p,.dl-edit p{margin:0}
+.dl-ownbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dl-chips button[aria-disabled="true"],#c-rand[aria-disabled="true"]{opacity:.45}
+.dl-hd.lock{outline:2px dashed var(--ink);outline-offset:1px}
+.dl-hd.lock::after{content:"🔒";position:absolute;left:50%;top:-16px;transform:translateX(-50%);font-size:11px;line-height:1}
+.dl-hd.own{width:30px;height:30px}
+/* Poster Desk: labeled layer buttons, Edit text / shape-behind links, italic note */
+.dl-lyb{flex-wrap:wrap;gap:6px}
+.dl-lyb .btn{white-space:nowrap}
+.dl-kids{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 2px}
+.dl-itnote{margin:0}
+.dl-from{display:grid;gap:4px;margin-top:6px;padding:10px 12px;border:1.5px dashed var(--line);border-radius:12px}
+.dl-fromsel{display:grid;gap:4px}
+.dl-fromsel select{min-width:0;width:100%;min-height:44px;font:inherit;font-size:.95em;padding:0 8px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.dl-from p{margin:0}
+/* Type Studio: units (px / pt), Hide group labels, and the preview copy that stays at the top on phones */
+.dl-units{display:grid;gap:4px;margin-bottom:6px}
+.dl-units .seg3 button{min-height:44px}
+.dl-units p{margin:0}
+.dl-hiderow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.dl-fontstrip.nocls .cl{visibility:hidden}
+.dl-peek{position:fixed;left:12px;right:12px;z-index:16;background:var(--dl-paper);border:1.5px solid var(--line);border-radius:14px;box-shadow:0 -7px 0 1px var(--bg),0 10px 26px rgba(0,0,0,.26),0 1px 3px rgba(0,0,0,.12);padding:6px 13px 10px;max-height:40vh;overflow:hidden}
+.dl-peek[hidden]{display:none}
+.dl-peekl{display:block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:4px;line-height:14px}
+.dl-peek .dl-preview{transition:none;max-width:100%;overflow:hidden}
+/* whole lines only; when the text goes on, the last line fades (designlab.js Type.peekFit) */
+.dl-peek .dl-preview.more{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fade,24px)),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fade,24px)),transparent)}
+/* the dashed line is a marker, and says so: "line end" */
+.dl-measurewrap .dl-preview{position:relative}
+.dl-measurewrap .dl-preview::after,.dl-peekend{position:absolute;right:-2px;top:-15px;content:attr(data-end);font:600 10px/12px var(--mono);letter-spacing:.04em;font-style:normal;text-transform:uppercase;text-align:right;white-space:nowrap;color:var(--rose);opacity:.9;pointer-events:none}
+.dl-peekend{right:auto;top:6px;transform:translateX(-100%);padding-right:1px;line-height:14px}
+@media (min-width:900px){ .dl-peek:not(.dl-cpeek){display:none!important} }
+/* the crop peek (Layout Studio and Poster Desk, phones): the selected photo stays in view while the Crop sliders are used */
+.dl-cpeek{text-align:center;background:var(--panel)}
+.dl-cpeek canvas{display:inline-block;max-width:100%;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.dl-cpeek .dl-peekl{text-align:left}
+@media (min-width:980px){ .dl-cpeek{display:none!important} }
+
+/* right after ☆ Save: a quick name field */
+.dl-vnb{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 4px 0;border-top:1px solid var(--line)}
+.dl-vnb[hidden]{display:none}
+.dl-vnb .btn{min-height:44px}
+.dl-vnb input{min-height:44px;flex:1 1 140px;min-width:0;font:inherit;padding:6px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.dl-hauto{display:flex;gap:6px;align-items:center;margin-top:6px}
+.dl-hnote{margin:4px 0 0}
+/* Start from a saved version…: Replace this page / Add to this page */
+.dl-fromgo{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.dl-fromgo .btn{min-height:44px}
+.dl .dl-from .dl-fromgo[hidden]{display:none}
+/* a group added from a saved version */
+.dl-grp{display:grid;gap:6px;justify-items:start;padding:8px 10px;border:1px dashed var(--line);border-radius:10px}
+.dl-grp .dl-sl{width:100%}
+/* the before/after panel before the earlier version is shown, or when it is missing */
+#dl-cmpnone p{margin:0 0 6px}
+#dl-cmpnone .row{margin-top:4px}
+#dl-cmpshow,#dl-cmpgo{min-height:44px}
+
+/* ---------- phones (≤600 px): denser studios, so the preview and the main controls share one screen ----------
+   Every control keeps a 44 px hit area; only the space around them shrinks. Desktop is unchanged. */
+@media (max-width:600px){
+  .dl.stack{gap:10px}
+  .dl-head h1{margin:0}
+  .dl-head .lead{font-size:.94em;line-height:1.4;padding-left:10px;border-left-width:3px}
+  .dl-priv{margin-top:-2px;font-size:.8em;line-height:1.35}
+  .dl .card{padding:12px 14px}
+  .dl-studio,.dl-cols,.dl-col,.dl-sec,.dl-lay,.dl-two{gap:10px}
+  .dl-panel{padding:12px;gap:10px;border-radius:16px}
+  .dl-ph h2,.dl h2{font-size:1.06em}
+  /* sliders: label and value on one line, the slider full width below; its 44 px hit area tucks under the label line */
+  .dl-sls{gap:0}
+  .dl-sl{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"l o" "s s";gap:0 10px;align-items:end}
+  .dl-sl>span{grid-area:l;line-height:18px}
+  .dl-sl>input[type=range]{grid-area:s;margin:-10px 0 -2px;position:relative}
+  .dl-sl>output{grid-area:o;white-space:nowrap;line-height:18px;overflow-wrap:normal}
+  /* chips and segmented controls: same 44 px height, less padding */
+  .dl-chips{gap:5px}
+  .dl-chips button{padding:4px 11px;font-size:.84em}
+  .dl-secs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  .dl-secs button{padding:3px 4px;border-radius:12px;line-height:1.12;font-size:.8em}
+  .seg3 button{padding:6px 10px}
+  .dl-alg{gap:6px 8px}
+  .dl-alg .seg3{display:flex;flex:1 1 220px}
+  .dl-alg .seg3 button{flex:1 1 0;padding:6px 4px}
+  .dl-units{gap:3px;margin-bottom:0}
+  .dl-units .seg3{align-self:start}
+  .dl-tip{padding:7px 10px;min-height:0}
+  /* studio tabs: one row of four */
+  .dl-tabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+  .dl-tab{flex-direction:column;justify-content:center;gap:2px;padding:5px 2px;min-height:56px;border-radius:14px;text-align:center}
+  .dl-tab .ic,.dl-tab .ic svg{width:24px;height:24px;flex-basis:24px}
+  .dl-tab .tx{justify-items:center}
+  .dl-tab b{font-size:.9em;line-height:1.15}
+  .dl-tab .tx span{display:none}
+  /* Color Studio */
+  .dl-wheelwrap{padding:2px 0}
+  .dl-swatches{min-height:78px}
+  .dl-sw{height:78px;padding-bottom:7px;border-radius:12px}
+  .dl-sample{padding:10px 12px}
+  .dl-ratio b{font-size:42px}
+  .dl-badge{padding:6px 9px}
+  .dl-strip{height:34px}
+  #c-sims{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+  #c-sims button{border-radius:12px;line-height:1.15;padding:3px 8px;text-align:left}
+  #c-sims button:first-child{grid-column:1/-1;justify-self:start}
+  .dl-use .btn{padding:6px 10px}
+  /* Type Studio */
+  .dl-hiderow{margin-bottom:0;gap:6px 8px}
+  .dl-fontstrip{grid-auto-columns:minmax(108px,118px);padding-bottom:6px}
+  .dl-font{padding:6px 9px 8px}
+  .dl-font .ag{font-size:30px;height:36px}
+  .dl-measurewrap{padding:20px 12px 14px;min-height:0}
+  .dl-own textarea{min-height:48px}
+  .dl-cpl{padding:8px 10px;gap:5px}
+  .dl-cplbar{height:12px}
+  .dl-face .ag{font-size:44px}
+  .dl-article{padding:16px 14px}
+  .dl-ladder{padding:10px 12px}
+  /* Layout Studio and Poster Desk */
+  .dl-stagecol{gap:8px}
+  .dl-viewbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+  .dl-vb.dl-onoff{padding:3px 6px 3px 7px;font-size:.74em;gap:5px;border-radius:12px;line-height:1.12;text-align:left;min-width:0}
+  .dl-vb.dl-onoff>span:last-child{min-width:0;overflow-wrap:anywhere}
+  .dl-presets .dl-ph{gap:0 8px}
+  .dl-mat{padding:14px;min-height:220px;border-radius:16px}
+  .dl-pres{grid-auto-columns:minmax(176px,200px);padding-bottom:6px}
+  .dl-pre{grid-template-columns:52px minmax(0,1fr);gap:8px;padding:7px 8px}
+  .dl-pre canvas{width:52px;height:52px}
+  .dl-insp{gap:10px}
+  .dl-layers{gap:3px}
+  /* task card, checklist, saved versions */
+  .dl-task{gap:8px}
+  .dl-task .taskp{font-size:1em;gap:6px}
+  .dl-brief{padding:10px 12px;gap:6px}
+  .dl-check,.dl-vers{gap:8px}
+  .dl-rub{gap:4px}
+  .dl-rub label{padding:7px 9px;line-height:1.35;align-items:center}
+  .dl-rub input{margin:0}
+  .dl-help ol{padding:0 14px 12px 36px}
+  .dl-foot{gap:2px 12px}
+}
+
+/* ---------- landing page (design.html with no #tool): the lab at a glance ---------- */
+.dlh{max-width:880px;margin:0 auto;width:100%}
+.dlh section{display:grid;gap:8px;min-width:0}
+.dlh h2{font-size:1.1em}
+.dlh-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+.dlh-hero h1{letter-spacing:-.02em;margin:0}
+.dlh-hero p{margin:.3em 0 0;color:var(--soft);max-width:34em}
+.dlh-hero img{width:96px;height:96px;object-fit:contain;margin-bottom:-6px}
+.dlh-cont{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--espresso);color:var(--bg);border-radius:16px;padding:10px 14px 10px 10px;text-decoration:none;box-shadow:var(--shadow);min-height:64px}
+.dlh-cont .th{width:64px;height:64px;border-radius:11px;background:var(--panel);color:var(--ink);display:grid;place-items:center;overflow:hidden}
+.dlh-cont .th svg{width:38px;height:38px}
+.dlh-cont .th.pic img{width:100%;height:100%;object-fit:cover}
+.dlh-cont .tx{display:grid;min-width:0;line-height:1.3}
+.dlh-cont .k{font-size:.8em;opacity:.8}
+.dlh-cont b{font-family:var(--display);font-size:1.12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dlh-cont .m{font-size:.8em;opacity:.8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dlh-cont .go{font-size:28px;line-height:1;opacity:.8}
+.dlh-cont:focus-visible,.dlh-st:focus-visible,.dlh-ft:focus-visible,.dlh-tasks a:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
+.dlh-sts{display:grid;gap:8px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.dlh-st{--t:var(--roseTint);display:grid;grid-template-rows:auto auto 1fr;gap:4px;background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:12px;color:var(--ink);text-decoration:none;min-width:0}
+.dlh-st[data-st="type"]{--t:var(--goldTint)} .dlh-st[data-st="layout"]{--t:var(--lupTint)} .dlh-st[data-st="poster"]{--t:var(--mauveTint)}
+.dlh-st:hover{border-color:var(--soft)}
+.dlh-st .ic{width:46px;height:46px;border-radius:12px;background:var(--t);display:grid;place-items:center;margin-bottom:2px}
+.dlh-st .ic svg{width:32px;height:32px}
+.dlh-st b{font-family:var(--display);font-size:1.06em;line-height:1.2}
+.dlh-st span:last-child{font-size:.84em;line-height:1.38;color:var(--soft)}
+.dlh-fts{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.dlh-ft{display:grid;grid-template-columns:32px minmax(0,1fr);grid-template-rows:auto auto;align-content:center;gap:1px 10px;align-items:center;background:var(--panel2);border-radius:14px;padding:10px 12px;color:var(--ink);text-decoration:none;min-height:56px;min-width:0}
+.dlh-ft:hover{background:var(--panel);box-shadow:inset 0 0 0 1.5px var(--line)}
+.dlh-ft .ic{grid-row:1/span 2;width:32px;height:32px;display:grid;place-items:center}
+.dlh-ft .ic svg{width:32px;height:32px}
+.dlh-ft b{font-size:.92em;line-height:1.2;align-self:end}
+.dlh-ft span:last-child{font-size:.78em;color:var(--soft);line-height:1.3;align-self:start}
+.dlh-tasks{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.dlh-tasks a,.dlh-tasks .na{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px;color:var(--ink);text-decoration:none;min-height:44px}
+.dlh-tasks a:hover{border-color:var(--soft)}
+.dlh-tasks .ic svg{width:28px;height:28px}
+.dlh-tasks .tx{display:grid;min-width:0;line-height:1.3}
+.dlh-tasks .tx b{font-size:.95em}
+.dlh-tasks .tx span{font-size:.8em;color:var(--soft)}
+.dlh-tasks .w{font-size:.76em;color:var(--soft);text-align:right;line-height:1.3;white-space:nowrap}
+.dlh-none{background:var(--panel);border:1.5px dashed var(--line);border-radius:12px;padding:10px 14px;margin:0;color:var(--soft)}
+#dlh-more{justify-self:start}
+@media (max-width:860px){ .dlh-sts{grid-template-columns:repeat(2,minmax(0,1fr))} .dlh-fts{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:600px){
+  .dlh.stack{gap:14px}
+  .dlh-hero img{width:76px;height:76px}
+  .dlh-hero p{font-size:.94em;line-height:1.45}
+  .dlh-st{padding:10px;gap:3px}
+  .dlh-st .ic{width:40px;height:40px}
+  .dlh-st .ic svg{width:28px;height:28px}
+  .dlh-ft{padding:8px 10px;gap:0 8px;grid-template-columns:28px minmax(0,1fr)}
+  .dlh-ft .ic,.dlh-ft .ic svg{width:28px;height:28px}
+  .dlh-cont{grid-template-columns:56px minmax(0,1fr) auto;padding:8px 12px 8px 8px}
+  .dlh-cont .th{width:56px;height:56px}
+}
+
+/* ---------- a free studio's header: the studio's name and what you do there, then the studio switcher ---------- */
+.dl-back{justify-self:start}
+.dl-shead h1{margin:0}
+.dl-sdoes{margin:.2em 0 0;color:var(--soft)}
+/* Color Studio: one tool at a time, Your palette beside it (under it on a phone) */
+#c-secs{max-width:640px}
+.dl-ccols .dl-cs[hidden]{display:none}
+@media (min-width:900px){ .dl-palcol{position:sticky;top:134px;align-self:start} }
+@media (max-width:600px){
+  .dl-shead h1{font-size:1.7em}
+  .dl-sdoes{font-size:.92em;line-height:1.4}
+}
+/* back links: a 44 px tap area without adding height */
+.dl-back,.dlh>a.small:first-child{display:inline-flex;align-items:center;min-height:44px;margin:-10px 0;justify-self:start}
