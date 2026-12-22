@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<title>Word Partners · Arcade · IT CHICK Academy</title>
+<meta name="description" content="Word Partners: a retro egg-sorting game for English collocations. Send each egg to the basket with the word that goes with it.">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../shared/icons/favicon.png">
+<link rel="apple-touch-icon" href="../shared/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="IT CHICK">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="../shared/fonts.css?v=1">
+<link rel="stylesheet" href="../shared/style.css?v=v254">
+<link rel="stylesheet" href="retro.css?v=15">
+<style>
+/* Word Partners’ own bits on top of the retro shell (retro.css): the HTML layer over the screen (basket words, the egg's plate, the
+   sign, Mugi’s note, the tray card) and the phrase list on the results. English words are in Comic Relief (owner, 22 Dec 2026). */
+.wp-layer,.wp-tlab{position:absolute;inset:0;z-index:1;pointer-events:none;font-family:"Comic Relief","Atkinson Hyperlegible",system-ui,sans-serif;color:#2e1d15}
+.wp-layer[hidden],.wp-tlab[hidden],.wp-plate[hidden],.wp-note[hidden],.wp-card[hidden]{display:none}
+.wp-layer [lang=ja],.wp-rl [lang=ja]{font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif}
+.wp-layer p{margin:0}
+/* a basket is one big button; its word sits on a cream plate */
+.wp-bs{position:absolute;inset:0;pointer-events:none}
+.wp-b{position:absolute;box-sizing:border-box;pointer-events:auto;padding:0;border:0;background:transparent;color:#2e1d15;font-family:inherit;font-weight:700;line-height:1;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.wp-b .w,.wp-tlab .w{box-sizing:border-box;display:grid;place-items:center;margin:0 2px;border:2px solid #3b2419;border-radius:5px;background:#fffaf2;box-shadow:0 2px 0 rgba(43,26,18,.55);white-space:nowrap}
+.wp-tlab .w{position:absolute;margin:0;font-weight:700;line-height:1}
+.wp-b:active .w{transform:translateY(1px);background:#fff1c7}
+.wp-b.yes .w{background:#dcf2d3;border-color:#2f5f2a}
+.wp-b.no .w{background:#ffe0d6;border-color:#a24a28;color:#7a3a1e}
+.wp-b:focus-visible{outline:3px solid #ffd65c;outline-offset:1px;border-radius:6px}
+.wp-b kbd{position:absolute;left:50%;bottom:3px;transform:translateX(-50%);min-width:20px;padding:2px 5px;box-sizing:border-box;border-radius:4px;background:#2b1a12;color:#ffe08a;font:700 13px/1.1 var(--px)}
+/* the egg's plate */
+.wp-plate{position:absolute;left:0;top:0;box-sizing:border-box;padding:.16em .5em .2em;border:2px solid #3b2419;border-radius:7px;background:#fffaf2;box-shadow:0 2px 0 rgba(26,15,10,.6);font-weight:700;line-height:1.15;white-space:nowrap;will-change:transform}
+.wp-plate::after{content:"";position:absolute;left:var(--tip,50%);bottom:-6px;width:8px;height:8px;margin-left:-4px;box-sizing:border-box;transform:rotate(45deg);background:#fffaf2;border:solid #3b2419;border-width:0 2px 2px 0}
+.wp-plate.hurry{border-color:#a24a28;background:#ffe9c9}.wp-plate.hurry::after{border-color:#a24a28;background:#ffe9c9}
+.wp-sign{position:absolute;display:grid;place-items:center;text-align:center;font-weight:700;line-height:1.12}
+.wp-sign>span{text-wrap:balance}
+.wp-sign .ok{color:#2f5f2a}.wp-sign i{font-style:normal}
+/* Mugi's note */
+.wp-note{position:absolute;pointer-events:auto;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;padding:10px 12px;border:3px solid #a24a28;border-radius:9px;background:#fbf5ea;box-shadow:0 4px 0 #1a0f0a;font-size:clamp(14px,4vw,18px);line-height:1.35}
+.wp-note::before{content:"";position:absolute;right:9%;top:-10px;width:14px;height:14px;box-sizing:border-box;transform:rotate(45deg);background:#fbf5ea;border:solid #a24a28;border-width:3px 0 0 3px}
+.wp-note .tx{min-height:0;overflow-y:auto;display:grid;gap:3px}
+.wp-note .hd b{color:#a24a28}
+.wp-note .xs{color:#2e1d15}
+.wp-note .ph{font-size:1.4em;font-weight:700;line-height:1.2;color:#2f5f2a}
+.wp-note .ja{font-weight:700;color:#55402f}
+.wp-note .rw,.wp-card .rw{flex:none;display:flex;gap:10px}
+.wp-next{flex:1 1 auto;min-height:46px;padding:0 6px;border:3px solid #1a0f0a;border-radius:10px;background:#ffd65c;color:#3b2419;font-family:var(--px);font-weight:700;font-size:clamp(15px,4.4vw,20px);letter-spacing:.06em;cursor:pointer;
+  box-shadow:inset 0 -5px 0 #ecaa3e,0 3px 0 #1a0f0a;text-transform:uppercase;white-space:nowrap;touch-action:manipulation}
+.wp-next:active{transform:translateY(2px)}
+.wp-next:focus-visible{outline:3px solid #2f5f2a;outline-offset:2px}
+.wp-lang{flex:none;min-height:46px;padding:4px 13px;border:2px solid #3b2419;border-radius:10px;background:#ffe7a6;color:#3b2419;font:700 15px/1.2 "Comic Relief","Atkinson Hyperlegible","Hiragino Sans","Noto Sans JP","Yu Gothic",system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+.wp-lang:focus-visible{outline:3px solid #2f5f2a;outline-offset:2px}
+/* the card after a tray */
+.wp-card{position:absolute;inset:0;pointer-events:auto;display:grid;place-items:center;padding:6px 8px 10px;background:rgba(20,10,6,.6)}
+.wp-card .in{box-sizing:border-box;width:min(100%,520px);max-height:100%;min-height:0;display:flex;flex-direction:column;gap:8px;padding:10px 10px 12px;border:3px solid #3b2419;border-radius:10px;background:#fbf5ea;box-shadow:0 4px 0 #1a0f0a}
+.wp-card h2{margin:0;text-align:center;font-family:var(--px);font-weight:700;font-size:clamp(16px,4.7vw,21px);line-height:1.2;letter-spacing:.06em;color:#3b2419}
+.wp-card h2 span{font-size:.8em;color:#a24a28;white-space:nowrap}
+.wp-list{list-style:none;margin:0;padding:0;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;display:grid;gap:4px}
+.wp-list.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 30px),transparent);mask-image:linear-gradient(#000 calc(100% - 30px),transparent)}
+.wp-list:focus-visible{outline:3px solid #2f5f2a;outline-offset:1px}
+.wp-list li{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;padding:4px 8px;border-left:4px solid #2f5f2a;border-radius:3px;background:#f1e6d2}
+.wp-list li.no{border-left-color:#a24a28;background:#f9ddcf}
+.wp-list .k{font-weight:700;font-size:clamp(15px,4.2vw,18px);line-height:1.25}
+.wp-list .ja{font-weight:700;font-size:clamp(12.5px,3.4vw,14.5px);color:#55402f}
+.wp-list .ms{margin-left:auto;font-size:12.5px;font-weight:700;color:#8f3d1f}
+.wp-list .x{flex:1 0 100%;font-size:clamp(13px,3.5vw,15px);line-height:1.25;color:#55402f}
+.wp-rl ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.wp-rl li{display:grid;gap:1px;padding:7px 10px;border-left:4px solid var(--rg-gG);background:var(--rg-scr);border-radius:4px;font-family:"Comic Relief","Atkinson Hyperlegible",system-ui,sans-serif}
+.wp-rl li.no{border-left-color:var(--rg-gR)}
+.wp-rl .k{font-weight:700;font-size:1.1em}
+.wp-rl .ja{font-size:.92em}
+.wp-rl .x{line-height:1.4}
+.wp-rl .yp{color:var(--rg-gR);font-size:.92em;font-weight:700}
+@media (max-width:380px){.rg-bar .gt,html.rg-playing .rg-bar .gt{font-size:.62em;letter-spacing:0}}
+.rg-bar .gt{white-space:normal;line-height:1.3}
+@media (pointer:coarse){#cv:focus-visible{outline:none}}
+</style>
+<script src="../shared/engine.js?v=v289"></script>
+<script src="../shared/chipmusic.js?v=3"></script>
+<script src="../shared/arcadefx.js?v=19"></script>
+<script src="../shared/chickpix.js?v=2"></script>
+<script src="../shared/prizes.js?v=10"></script>
+<script src="retro.js?v=15"></script>
+<script src="../data/arcade-partners.js?v=1"></script>
+<script src="partners.js?v=1"></script>
+</head>
+<body>
+<h1 class="sr-only">Word Partners</h1>
+<main class="wrap rg" id="app"><p class="muted">Loading…</p></main>
+<noscript><p style="padding:16px">Word Partners needs JavaScript to run.</p></noscript>
+<script>
+/* Word Partners: arcade/partners.js, words from data/arcade-partners.js (tools/build_partners.js). */
+ICA.base = "../";
+ICA.topbar("Word Partners");
+ICA.applySettings && ICA.applySettings();
+WordPartners.mount();
+</script>
+</body>
+</html>

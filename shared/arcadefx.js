@@ -183,7 +183,10 @@ AFX.MUGI["spell"] = 4901; AFX.MUGI["spell.timed"] = 9401; AFX.MUGI["spell.endles
 /* Pair Up (English) and Collocation Match: the same rules, boards and scores as Pair Up. Normal: 18 pairs, 2,200 for the first 11
    + 300 × 7 = 4,300. Time Attack: 90 s at the same strong pace, 1.5 s a pair = 60 pairs: 2,200 + 300 × 49 = 16,900. Endless has no end. */
 AFX.MUGI["pairen.relaxed"] = 4301; AFX.MUGI["pairen.timed"] = 16901; AFX.MUGI["pairen.endless"] = 99999;
-AFX.MUGI["colloc.relaxed"] = 4301; AFX.MUGI["colloc.timed"] = 16901; AFX.MUGI["colloc.endless"] = 99999;
+/* Word Partners (arcade/partners.js): Normal 24 eggs × (100 + 20 a streak step, max +200): 2,200 for the first 11 + 300 × 13 = 6,100.
+   Time Attack: 90 s of sorting at a strong human pace, 1.5 s to read an egg and tap = 60 eggs, each 100 + 31 quick = 7,860, + the
+   streak (1,100 + 200 × 49 = 10,900): 18,760. Endless has no end. */
+AFX.MUGI["partner.relaxed"] = 6101; AFX.MUGI["partner.timed"] = 18761; AFX.MUGI["partner.endless"] = 99999;
 /* Preposition Pop: the same rules and scores */
 AFX.MUGI["prep.relaxed"] = 3401; AFX.MUGI["prep"] = 10501; AFX.MUGI["prep.endless"] = 99999;
 /* Kana Keys (Dec 2026 rebuild, arcade/kanakeys.js): Normal 20 words × (100 + up to 100 quick) + 20 a streak step (max +200):
@@ -223,7 +226,7 @@ AFX.add = function(st, key, score){
 /* Arcade prizes: every page with the Arcade's effects also gets shared/prizes.js (tickets), from next to this file */
 (function(){ try {
   var me = document.currentScript && document.currentScript.src; if (!me) return;
-  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=9");
+  var src = me.replace(/arcadefx\.js(\?.*)?$/, "prizes.js?v=10");
   var go = function(){ if (root.ICAPrizes || document.querySelector('script[src*="prizes.js"]')) return; var s = document.createElement("script"); s.src = src; document.head.appendChild(s); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
 } catch(err){} })();

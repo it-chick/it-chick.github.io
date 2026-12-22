@@ -21,19 +21,19 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v288"></script>
-<script src="../shared/engine.js?v=v288"></script>
+<script src="../shared/catalog.js?v=v289"></script>
+<script src="../shared/engine.js?v=v289"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=2"></script>
-<script src="../shared/arcadefx.js?v=18"></script>
+<script src="../shared/arcadefx.js?v=19"></script>
 <script src="../shared/chickpix.js?v=2"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="prizes.css?v=1">
-<script src="../shared/prizes.js?v=9"></script>
+<script src="../shared/prizes.js?v=10"></script>
 <style>
-/* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Play and learn, Lesson games ---------- */
+/* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Your lessons, Skill games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
 .ahead h1{margin:0;font-size:1.6em}
 .sh{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 10px;margin:10px 0 10px}
@@ -124,20 +124,22 @@
 .today:hover .go,.today:focus-visible .go{background:#ffe48a}
 .today:active .go{transform:translate(2px,2px);box-shadow:1px 1px 0 #3b2419}
 .today .go:focus-visible{outline:3px solid #f28434;outline-offset:2px}
-/* every hub card or button is a .gc: jbig (Just for fun), lc (Play and learn), lb (Lesson games and Japanese) */
+/* every hub card or button is a .gc: jbig (Just for fun), lc (Skill games and the quiz run), lb (Your lessons and Languages) */
 .games{display:grid;gap:12px}
 .jgrid{grid-template-columns:minmax(0,1fr);gap:14px}
 .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.l1{grid-template-columns:minmax(0,1fr);margin-bottom:12px}
 .kgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 /* phones: an odd last card in the two-column grid spans both columns */
 @media (max-width:599px){.lgrid > :last-child:nth-child(odd){grid-column:1/-1}}
 @media (min-width:600px){.jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.kgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (min-width:600px){.learn .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:760px){.learn .lgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}   /* four skill games: 2 x 2, or one row */
 .gc{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;position:relative;min-width:0;padding:0;margin:0;font:inherit;text-align:left;text-decoration:none;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;cursor:pointer;box-shadow:0 4px 0 var(--hEdge);transition:transform .08s,box-shadow .08s}
 .gc:hover,.gc:focus-visible{transform:translateY(-2px);box-shadow:0 6px 0 var(--hEdge)}
 .gc:active{transform:translateY(3px);box-shadow:0 1px 0 var(--hEdge)}
 .gc:focus-visible{outline:3px solid #f28434;outline-offset:2px}
 .gc .nm{font-family:var(--pixel);font-weight:700;line-height:1.2;overflow-wrap:anywhere}
-@media (min-width:381px) and (max-width:599px){#lb-colloc-n{font-size:.66em}}
 .lb .nm{text-transform:uppercase}
 .gc .sub{line-height:1.35}
 /* score plates: dark plates with the player's best (Best, New!) and, on Just for fun, Mugi's best. Labels are in the pixel font,
@@ -654,7 +656,7 @@ var ART = {
   lab:'<path d="M50 8 h20 M54 8 v18 L36 58 Q34 62 40 62 H80 Q86 62 84 58 L66 26 V8" class="O"/><path d="M44 46 H76 L83 58 Q84 61 80 61 H40 Q36 61 37 58 Z" class="A"/><text x="60" y="53.5" text-anchor="middle" dominant-baseline="central" font-size="12" class="P" lang="ja">漢</text><circle cx="58" cy="36" r="3" class="A idle"/><circle cx="66" cy="30" r="2" class="A idle"/><path d="M94 40 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z" class="G"/>'
 };
 function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">'+ART[g]+'</svg>'; }
-/* hub cards (Dec 2026 restyle). card(): a compact pixel button (Lesson games, Japanese). learnCard(): Play and learn, with
+/* hub cards (Dec 2026 restyle). card(): a compact pixel button (Your lessons, Languages). learnCard(): Skill games and the quiz run, with
    a small game screen, a subject tag and the player's best. bigCard(): Just for fun, with a pixel picture and YOU / MUGI
    plates. The score plate is the player's best for the chosen mode, NEW! if never played, or a short label for games
    without a score. href makes a card a link to a game on its own page. */
@@ -1157,8 +1159,14 @@ var TPIC = {
     pword(CP, "h", x0 + 21, 1, K); pword(CP, "n", x0 + 33, 1, K); CP.px(x0 + 26, 6, 5, 1, "#a24a28"); },   /* h_n: hen (the tile font has few letters) */
   /* Pair Up (English): "big" on the nest box, "huge" under the egg */
   pairen: function(CP, x, W, x0){ tnestword(CP, W, x0, "big", "huge", {Y: "#ffd65c", S: "#ecaa3e", H: "#fff3b8"}, 1); },
-  /* Collocation Match: "fast" on the nest box, "food" under the egg */
-  colloc: function(CP, x, W, x0){ tnestword(CP, W, x0, "fast", "food", {Y: "#eab07e", S: "#c7824e", H: "#f8d2ac"}, 0); },
+  /* Word Partners: an egg rolls down the plank toward the basket "do", a chick already in it */
+  partner: function(CP, x, W, x0){ tbarn(CP, W, 21); var K = CP.C.K, bx = x0 + 20, i, r;
+    for (i = 0; i < 20; i++){ var y = 12 + Math.floor(i / 5); CP.px(x0 - 2 + i, y, 1, 5, K); if (i && i < 19){ CP.px(x0 - 2 + i, y + 1, 1, 1, "#d8a674"); CP.px(x0 - 2 + i, y + 2, 1, 2, "#b27d50"); } }
+    pgrid(CP, T_EGG, x0 + 2, 0, tpal(T_SHADES[1]));
+    pgrid(CP, T_BABY, bx + 3, 0, tpal({Y: "#ffd65c", S: "#ecaa3e", H: "#fff3b8"}));
+    CP.px(bx + 1, 13, 20, 15, K); for (r = 0; r < 4; r++) for (i = 0; i < 6; i++) CP.px(bx + 2 + i * 3, 15 + r * 3, 3, 3, (r + i) % 2 ? "#c98f52" : "#a86f3a");
+    CP.px(bx, 11, 22, 5, K); CP.px(bx + 1, 12, 20, 3, "#86b9e0"); CP.px(bx + 1, 12, 20, 1, "#cfe7f7");
+    CP.px(bx + 4, 17, 14, 9, K); CP.px(bx + 5, 18, 12, 7, "#fffaf2"); pword(CP, "do", bx + 8, 19, K); },
   /* Preposition Pop: Particle Pop's picture with "in" and "on" in the bubbles */
   prep: function(CP, x, W, x0){ tday(CP, W, 19); var K = CP.C.K;
     tbubble(x, x0 + 6, 9, 6.5, T_TINTS[3]); tbubble(x, x0 + 36, 7, 6.5, T_TINTS[2]); tbubble(x, x0 + 21, 3, 2.5, T_TINTS[1]);
@@ -1266,17 +1274,18 @@ function outOfTokens(g){
    target language; the choice is kept in the settings store (settings.lang, "ja" or "en"; Japanese if never set).
    Japanese shows the eleven Japanese games; English shows Syllable Stomp and the English versions of the Japanese games. The Hide/Show button folds the whole grid and counts the chosen language's games. */
 function langNow(){ return ICA.load().settings.lang === "en" ? "en" : "ja"; }
-var LANG_N = {ja: 11, en: 4};
+var LANG_N = {ja: 11, en: 5};
 function grpLabel(open){ var n = LANG_N[langNow()]; return open ? "Hide" : "Show " + n + (n === 1 ? " game" : " games"); }
 function langSwitch(){ var l = langNow();
   return '<div class="lsw"><div class="lseg" role="group" aria-label="Language to learn">'+
     '<button type="button" data-lang="ja" aria-pressed="'+(l === "ja")+'">Japanese</button><button type="button" data-lang="en" aria-pressed="'+(l === "en")+'">English</button></div>'+
-    '<p class="lvl" id="lang-lvl"'+(l === "en" ? '' : ' hidden')+'>B1+ to C1 English. <span lang="ja">英検2級〜1級レベル</span></p></div>'; }
+    '<p class="lvl" id="lang-lvl"'+(l === "en" ? '' : ' hidden')+'>A2 to C1 English. <span lang="ja">英検準2級〜1級レベル</span></p></div>'; }
 function langTiles(){
   if (langNow() === "en") return card("stress","Syllable Stomp","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb?</span> Tap the strong syllable',"c6",{href:"stress.html"})+
       card("prep","Preposition Pop","prep","in, on, at or for?","c3",{href:"preps.html"})+
       card("spell","Spelling Keys","spell","Type the missing word","c1",{href:"spelling.html"})+
-      card("pairen","Pair Up","pairen","Words that mean the same","c4",{href:"pairs-en.html"});
+      card("pairen","Pair Up","pairen","Words that mean the same","c4",{href:"pairs-en.html"})+
+      card("partner","Word Partners","partner","make, do or take?","c5",{href:"partners.html"});
   return card("rain","Kana Rain","rain","Catch the kana","c1")+
       card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
       card("sprint","Word Sprint","sprint","Word to meaning","c5")+
@@ -1310,13 +1319,9 @@ function home(){
     '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">No questions</span></div>'+tokHub()+
     '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to make them fall asleep.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed: Just for fun", "Catch", "A color appears in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("colorplay"), "color")+'</div></section>'+
-    '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Play and learn</h2><span class="tagc tg-b">Your lessons</span></div>'+
-    '<div class="games lgrid">'+learnCard("coop","Coop Corners: Quiz run","coop","Run to the coop with the right answer.","a4",["st-rev","Review"],{href:"coop.html#quiz", retro:"coop", pic:"quiz"})+
-      learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","Design"],{href:"color.html#rules", retro:"color", pic:"rules"})+
-      learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","Coding"],{href:"bug.html", retro:"bug", pic:"bug"})+
-      learnCard("timeline","Which Came First?","timeline","Put events from history in order.","a2",["st-his","History"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
-      learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","Coding"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
-    '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Lesson games</h2><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
+    '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Your lessons</h2><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
+    /* Coop Corners' quiz run is a lesson game: first and widest here (owner, 22 Dec 2026) */
+    '<div class="games l1">'+learnCard("coop","Coop Corners: Quiz run","coop","Run to the coop with the right answer. Questions from your finished lessons.","a4",["st-rev","Review"],{href:"coop.html#quiz", retro:"coop", pic:"quiz"})+'</div>'+
     '<div class="games kgrid">'+
       card("practice","Practice","practice","10 questions, no time limit","c1")+
       card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" due" : "No score"})+
@@ -1325,6 +1330,11 @@ function home(){
       card("boss","Boss Battle","boss","Beat every boss","c5")+
       card("mix","Course Mix","mix","Questions from a whole course","c6")+
     '</div></section>'+
+    '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Skill games</h2></div>'+
+    '<div class="games lgrid">'+learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","Design"],{href:"color.html#rules", retro:"color", pic:"rules"})+
+      learnCard("bug","Bug Hunt","bug","Find the line that breaks the code.","a1",["st-cod","Coding"],{href:"bug.html", retro:"bug", pic:"bug"})+
+      learnCard("timeline","Which Came First?","timeline","Put events from history in order.","a2",["st-his","History"],{href:"timeline.html", retro:"timeline", pic:"timeline"})+
+      learnCard("chick","Chick Code",null,"Write code to move the chick.","a2",["st-cod","Coding"],{href:"../labs/chick.html?from=arcade", pic:"chick"})+'</div></section>'+
     '<section aria-labelledby="h-jp" class="grp"><div class="sh"><h2 id="h-jp">Languages</h2><button type="button" class="btn small gtog" data-grp="jp" aria-expanded="'+jo+'" aria-controls="jpg"><span>'+grpLabel(jo)+'</span><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>'+
     langSwitch()+
     '<div class="games kgrid" id="jpg"'+(jo ? '' : ' hidden')+'>'+langTiles()+
@@ -1366,7 +1376,7 @@ function topicsDlg(then){
   function cnt(tid){ return groups[tid].filter(function(u){ return picked.indexOf(u.id) > -1; }).length; }
   /* units the learner has started (any lesson opened or done): one tap ticks them all, for spaced review */
   var lessonsSt = st.lessons || {}, studied = us.filter(function(u){ return (u.lessons || []).some(function(l){ var s = lessonsSt[l.id]; return s && (s.learn || s.done); }); }).map(function(u){ return u.id; });
-  var body = '<p class="small muted">Lesson games ask questions from the units you check.</p>'+(studied.length ? '<p><button type="button" class="btn small" data-studied>Select the '+studied.length+' unit'+(studied.length === 1 ? '' : 's')+' I’ve studied</button></p>' : '')+
+  var body = '<p class="small muted">These games ask questions from the units you check. Coop Corners asks about your finished lessons.</p>'+(studied.length ? '<p><button type="button" class="btn small" data-studied>Select the '+studied.length+' unit'+(studied.length === 1 ? '' : 's')+' I’ve studied</button></p>' : '')+
     order.map(function(tid, gi){
       var t = ICA.tracks[tid] || {name:tid, icon:""}, list = groups[tid], open = false;
       return '<div class="tg"><div class="tgh"><button type="button" class="tog" data-tog="'+tid+'" aria-expanded="'+open+'" aria-controls="up-'+tid+'"><svg class="chev" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ic" aria-hidden="true">'+(t.icon||"")+'</span><span class="tn">'+esc(t.name)+'</span></button>'+
@@ -1443,9 +1453,10 @@ var MODES = {
   pairs:    {def:"relaxed", list:[["relaxed","Normal","3 boards of 6 pairs. No clock.","Normal"],["timed","Time Attack","90 seconds. A wrong pair costs 3 seconds.","Time Attack"],["endless","Endless","Boards keep coming; 3 eggs.","Endless"]], board:{relaxed:"pairs.relaxed", timed:"pairs.timed", endless:"pairs.endless"}},
   /* Particle Pop (arcade/pop.html, rebuilt as a retro game Dec 2026): its chips live on its own title screen; the hub reads arcade.modes.pop for the score plate */
   pop:      {def:"relaxed", list:[["relaxed","Normal","15 sentences, no clock.","Normal"],["timed","Time Attack","60 seconds of aiming.","Time Attack"],["endless","Endless","The bubbles sink; 3 eggs.","Endless"]], board:{relaxed:"pop.relaxed", timed:"pop", endless:"pop.endless"}},
-  /* Pair Up, English (arcade/pairs-en.html) and Collocation Match (arcade/collocations.html): Pair Up's engine, their own boards */
+  /* Pair Up, English (arcade/pairs-en.html): Pair Up's engine, its own boards */
   pairen:   {def:"relaxed", list:[["relaxed","Normal","3 boards of 6 pairs. No clock.","Normal"],["timed","Time Attack","90 seconds. A wrong pair costs 3 seconds.","Time Attack"],["endless","Endless","Boards keep coming; 3 eggs.","Endless"]], board:{relaxed:"pairen.relaxed", timed:"pairen.timed", endless:"pairen.endless"}},
-  colloc:   {def:"relaxed", list:[["relaxed","Normal","3 boards of 6 pairs. No clock.","Normal"],["timed","Time Attack","90 seconds. A wrong pair costs 3 seconds.","Time Attack"],["endless","Endless","Boards keep coming; 3 eggs.","Endless"]], board:{relaxed:"colloc.relaxed", timed:"colloc.timed", endless:"colloc.endless"}},
+  /* Word Partners (arcade/partners.html): its chips live on its own title screen; the hub reads arcade.modes.partner for the score plate */
+  partner:  {def:"relaxed", list:[["relaxed","Normal","3 trays of 8 eggs. No clock.","Normal"],["timed","Time Attack","90 seconds of sorting. A wrong basket costs 3 seconds.","Time Attack"],["endless","Endless","The eggs roll faster; 3 lives.","Endless"]], board:{relaxed:"partner.relaxed", timed:"partner.timed", endless:"partner.endless"}},
   /* Spelling Keys (arcade/spelling.html): Kana Keys for English, on the same engine */
   spell:    {def:"relaxed", list:[["relaxed","Normal","15 words, 3 eggs.","Normal"],["timed","Time Attack","120 seconds of typing.","Time Attack"],["endless","Endless","The foxes get faster; 3 eggs.","Endless"]], board:{relaxed:"spell", timed:"spell.timed", endless:"spell.endless"}},
   /* Preposition Pop (arcade/preps.html): Particle Pop for English, on the same engine */
