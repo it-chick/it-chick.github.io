@@ -5,9 +5,14 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v278";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v279";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
+/* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
+   only after the upload workflow has finished and a clip plays from the media address. Other hosts (a local copy, the old
+   address) always use their own audio/ folder. sw.js knows the same address and keeps those clips under the usual audio/ path. */
+ICA.MEDIA = "https://media.it-chick.academy/"; ICA.MEDIA_ON = false;
+ICA.clipUrl = function(p){ return ICA.MEDIA_ON && /^audio\//.test(p) && /^(www\.)?it-chick\.academy$/.test(location.hostname) ? ICA.MEDIA + p : ICA.base + p; };
 
 /* ---------- registry (used by data files) ---------- */
 /* Preview tracks (preview:true) are hidden from learners. Open any page once with ?preview=1 to see them on that
@@ -450,7 +455,7 @@ ICA.offline = (function(){
         function next(){
           if (i >= todo.length) return Promise.resolve();
           var f = todo[i++];
-          return fetch(ICA.base + f[0], {cache:"no-store"}).then(function(r){
+          return fetch(ICA.clipUrl(f[0]), {cache:"no-store"}).then(function(r){
             if (!r.ok) throw new Error(r.status);
             return c.put(abs(f[0]), r).then(function(){ have[f[0]] = f[1]; });
           }).catch(function(){ fails++; }).then(function(){
@@ -1327,8 +1332,8 @@ ICA.say = function(kind, key, btn){
   if (many.length > 1){ var i = 0; AUD.gap = kind === "ja" ? 450 : 0; AUD.queue = function(){ i++; if (i < many.length){ ICA.say(kind, many[i], btn); if (btn) btn.classList.add("playing"); } else AUD.queue = null; }; AUD.queueKeep = true; ICA.say(kind, many[0], btn); return true; }
   if (!AUD.queueKeep) AUD.queue = null; AUD.queueKeep = false;
   var f = (ICA.audioIndex()[kind] || {})[key]; if (!f) return false;
-  var url = ICA.base + "audio/" + f, st = ICA.load().settings || {}, rate = parseFloat(st.audioSpeed) || 1;
-  if (!AUD.el){ AUD.el = new Audio(); try { AUD.el.setAttribute("data-voice", ""); document.body.appendChild(AUD.el); } catch(x){}   /* in the page, so music can hear it start and fade under it */ AUD.el.addEventListener("ended", function(){ if (AUD.queue){ var q = AUD.queue; setTimeout(function(){ if (AUD.queue !== q) return; AUD.queueKeep = true; q(); }, AUD.gap || 0); return; } var done = AUD.btn, k = AUD.kind; if (AUD.btn) AUD.btn.classList.remove("playing"); AUD.btn = null; if (k === "story") storyNext(done); }); }
+  var url = ICA.clipUrl("audio/" + f), st = ICA.load().settings || {}, rate = parseFloat(st.audioSpeed) || 1;
+  if (!AUD.el){ AUD.el = new Audio(); if (ICA.MEDIA_ON) AUD.el.crossOrigin = "anonymous"; try { AUD.el.setAttribute("data-voice", ""); document.body.appendChild(AUD.el); } catch(x){}   /* in the page, so music can hear it start and fade under it */ AUD.el.addEventListener("ended", function(){ if (AUD.queue){ var q = AUD.queue; setTimeout(function(){ if (AUD.queue !== q) return; AUD.queueKeep = true; q(); }, AUD.gap || 0); return; } var done = AUD.btn, k = AUD.kind; if (AUD.btn) AUD.btn.classList.remove("playing"); AUD.btn = null; if (k === "story") storyNext(done); }); }
   var a = AUD.el; a.pause(); if (AUD.btn) AUD.btn.classList.remove("playing");
   a.src = AUD.cache[url] || url; a.playbackRate = rate; try { a.preservesPitch = true; } catch(e){}
   AUD.kind = kind; setVol();

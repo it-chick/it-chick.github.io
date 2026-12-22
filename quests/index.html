@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v278"></script>
-<script src="../shared/engine.js?v=v278"></script>
+<script src="../shared/catalog.js?v=v279"></script>
+<script src="../shared/engine.js?v=v279"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/prizes.js?v=7"></script>
 <script src="props.js?v=145"></script>
@@ -392,7 +392,7 @@ document.addEventListener("click", function(e){
   var img = e.target.closest && e.target.closest(".scat img"); if (!img) return;
   var st = ICA.load().settings || {}, v = st.vol && st.vol.fx != null ? +st.vol.fx : 100;
   if (st.sound === "off" || !v) return;
-  var a = new Audio("../audio/cat/meow" + (1 + Math.floor(Math.random() * 4)) + ".mp3"); a.volume = Math.min(1, v / 100);
+  var a = new Audio(ICA.clipUrl("audio/cat/meow" + (1 + Math.floor(Math.random() * 4)) + ".mp3")); a.volume = Math.min(1, v / 100);
   a.play().catch(function(){});
   img.classList.remove("meow"); void img.offsetWidth; img.classList.add("meow");
 });

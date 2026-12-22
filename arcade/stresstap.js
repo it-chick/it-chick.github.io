@@ -183,7 +183,7 @@ function voiceOn(){ var c = cfg(); return c.voice == null ? true : !!c.voice; }
 function canSpeak(){ return SPEECH || CORE.WORDS.some(function(w){ return w.audio; }); }
 function speak(w){
   if (!w || !voiceOn() || !AFX.soundOn()) return;
-  if (w.audio){ try { if (clip) clip.pause(); clip = new Audio((ICA.base || "../") + w.audio); var p = clip.play(); if (p && p.catch) p.catch(function(){}); } catch(e){} return; }
+  if (w.audio){ try { if (clip) clip.pause(); clip = new Audio(ICA.clipUrl ? ICA.clipUrl(w.audio) : (ICA.base || "../") + w.audio); var p = clip.play(); if (p && p.catch) p.catch(function(){}); } catch(e){} return; }
   if (!SPEECH) return;
   try {
     root.speechSynthesis.cancel();

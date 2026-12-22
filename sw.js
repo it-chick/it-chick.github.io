@@ -8,6 +8,7 @@
    showed "undefined" and no prizes on the Prize Counter). The old copy is used only when the network really fails. */
 var CACHE = "itchick-v19";                 // the same cache the Settings download writes to (ICA.offline)
 var FONTS = "itchick-fonts";
+var MEDIA = "https://media.it-chick.academy/";   // voice clips on R2; kept in the cache under this site's own audio/ path (see ICA.clipUrl)
 var WAIT_MS = 3500;                        // how long a weak signal gets before we use the saved copy
 
 self.addEventListener("install", function(){ self.skipWaiting(); });
@@ -16,7 +17,7 @@ self.addEventListener("activate", function(e){
     .then(function(){ return self.clients.claim(); }));
 });
 
-function key(url){ var u = url.split("#")[0].split("?")[0]; return /\/$/.test(u) ? u + "index.html" : u; }   // "/it-chick/" is index.html
+function key(url){ if (url.indexOf(MEDIA) === 0) url = new URL(url.slice(MEDIA.length), self.registration.scope).href; var u = url.split("#")[0].split("?")[0]; return /\/$/.test(u) ? u + "index.html" : u; }   // "/it-chick/" is index.html
 function saved(r){ return caches.match(key(r.url)); }
 
 function ranged(req, res){
@@ -33,7 +34,7 @@ function ranged(req, res){
 }
 
 function fromNetwork(r){
-  var plain = r.headers.get("range") ? new Request(r.url, {credentials: "same-origin"}) : r;   // cache whole files only
+  var plain = r.headers.get("range") ? new Request(r.url, r.url.indexOf(MEDIA) === 0 ? {mode: "cors", credentials: "omit"} : {credentials: "same-origin"}) : r;   // cache whole files only
   return fetch(plain).then(function(res){
     if (res && res.ok && res.status === 200){ var copy = res.clone(), v = new URL(r.url).searchParams.get("v");
       (v ? copy.blob().then(function(b){ var h = new Headers(copy.headers); h.set("X-ICA-V", v); return new Response(b, {status: 200, statusText: "OK", headers: h}); }) : Promise.resolve(copy))
@@ -53,7 +54,8 @@ self.addEventListener("fetch", function(e){
     }); }));
     return;
   }
-  if (u.origin !== self.location.origin) return;
+  if (r.url.indexOf(MEDIA) === 0){ if (r.mode === "no-cors" && !r.headers.get("range")) return; }      // a plain <audio> without CORS goes straight to the network
+  else if (u.origin !== self.location.origin) return;
   if (/\.epub$/.test(u.pathname)) return;   // big downloads (Reader EPUBs) go straight to the network and are not cached
   e.respondWith(saved(r).then(function(hit){
     if (hit && self.navigator && self.navigator.onLine === false) return ranged(r, hit);
