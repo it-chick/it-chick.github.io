@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v291"></script>
-<script src="../shared/engine.js?v=v291"></script>
+<script src="../shared/catalog.js?v=v292"></script>
+<script src="../shared/engine.js?v=v292"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -124,16 +124,16 @@
 .today:hover .go,.today:focus-visible .go{background:#ffe48a}
 .today:active .go{transform:translate(2px,2px);box-shadow:1px 1px 0 #3b2419}
 .today .go:focus-visible{outline:3px solid #f28434;outline-offset:2px}
-/* every hub card or button is a .gc: jbig (Just for fun), lc (Skill games and the quiz run), lb (Your lessons and Languages) */
+/* every hub card or button is a .gc: jbig (Just for fun), lc (Skill games), lb (Your lessons and Languages) */
 .games{display:grid;gap:12px}
 .jgrid{grid-template-columns:minmax(0,1fr);gap:14px}
 .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.l1{grid-template-columns:minmax(0,1fr);margin-bottom:12px}
 .kgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 /* phones: an odd last card in the two-column grid spans both columns */
 @media (max-width:599px){.lgrid > :last-child:nth-child(odd){grid-column:1/-1}}
 @media (min-width:600px){.jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.kgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (min-width:600px){.learn .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:600px){.les .kgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}   /* seven lesson games: 4 + 3 */
 @media (min-width:760px){.learn .lgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}   /* four skill games: 2 x 2, or one row */
 .gc{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;position:relative;min-width:0;padding:0;margin:0;font:inherit;text-align:left;text-decoration:none;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;cursor:pointer;box-shadow:0 4px 0 var(--hEdge);transition:transform .08s,box-shadow .08s}
 .gc:hover,.gc:focus-visible{transform:translateY(-2px);box-shadow:0 6px 0 var(--hEdge)}
@@ -656,7 +656,7 @@ var ART = {
   lab:'<path d="M50 8 h20 M54 8 v18 L36 58 Q34 62 40 62 H80 Q86 62 84 58 L66 26 V8" class="O"/><path d="M44 46 H76 L83 58 Q84 61 80 61 H40 Q36 61 37 58 Z" class="A"/><text x="60" y="53.5" text-anchor="middle" dominant-baseline="central" font-size="12" class="P" lang="ja">漢</text><circle cx="58" cy="36" r="3" class="A idle"/><circle cx="66" cy="30" r="2" class="A idle"/><path d="M94 40 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 z" class="G"/>'
 };
 function art(g){ return '<svg viewBox="0 0 120 70" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">'+ART[g]+'</svg>'; }
-/* hub cards (Dec 2026 restyle). card(): a compact pixel button (Your lessons, Languages). learnCard(): Skill games and the quiz run, with
+/* hub cards (Dec 2026 restyle). card(): a compact pixel button (Your lessons, Languages). learnCard(): Skill games, with
    a small game screen, a subject tag and the player's best. bigCard(): Just for fun, with a pixel picture and YOU / MUGI
    plates. The score plate is the player's best for the chosen mode, NEW! if never played, or a short label for games
    without a score. href makes a card a link to a game on its own page. */
@@ -790,15 +790,6 @@ function lcoop(CP, X, Y, letter, plate){
   r(3, 0, 9, 11, K); r(4, 1, 7, 9, plate); pglyphs(CP, PF5[letter], X + 5, Y + 2, K);
 }
 /* Coop Corners, quiz run: the farm path with the lettered coops (A, the right one, on gold), seeds, the chick, Soba the cat */
-function picQuiz(CP, x, W, x0){
-  lgrass(CP, W);
-  for (var X = 0, n = 0; X < W; X += 20, n++) CP.pathTile(X, 16, n, [false, true, false, true]);
-  lcoop(CP, x0 + 1, 0, "A", "#ffd65c"); lcoop(CP, x0 + 48, 0, "B", CP.C.W);
-  var GR = ["..KK..", ".KYyK.", "KYyyoK", "KyyyoK", ".KooK.", "..KK.."], GC = {K: "#6b4423", Y: "#fff3b0", y: "#ffc93c", o: "#e09a1c"};
-  [x0 + 5, x0 + 38].concat(W > 84 ? [x0 - 9, x0 + 72] : []).forEach(function(X){ CP.px(X + 1, 30, 4, 1, "rgba(59,36,25,.24)"); pgrid(CP, GR, X, 24, GC); });
-  lchick(CP, x, x0 + 17, 15);
-  CP.shadow(x0 + 54, 35, 7, 1); pgrid(CP, PIC_CAT, x0 + 45, 16, PIC_GREY);
-}
 /* Dye Shed, Color rules: the barn wall, a rack of twisted skeins, a yarn ball dropping into the basket the chick holds up,
    the dye pot on the straw and a color-wheel chip (the rules are about color) on the wall */
 function picRules(CP, x, W, x0){
@@ -958,7 +949,7 @@ function picCode(CP, x, W, x0){
   CP.goal(x0 + 44, 16, 0);
   lchick(CP, x, x0 + 22, 14);
 }
-var LPIC = {quiz: picQuiz, rules: picRules, bug: picBug, timeline: picTime, stress: picStress, chick: picCode};
+var LPIC = {rules: picRules, bug: picBug, timeline: picTime, stress: picStress, chick: picCode};
 function drawLearn(CP, c){
   var bw = (c.parentNode && c.parentNode.clientWidth) || 147, W = Math.max(64, Math.ceil(bw / LS)), x = c.getContext && c.getContext("2d"), f = LPIC[c.getAttribute("data-pic")];
   if (!x || !f) return;
@@ -1089,6 +1080,10 @@ function tnestword(CP, W, x0, w1, w2, fluff, shade){ tbarn(CP, W, 17); var K = C
   tegg(CP, x0 + 26, 2, T_EGG, shade); tplate(CP, x0 + 21, 18, 19, 10, true); pword(CP, w2, x0 + 30 - Math.floor(pwid(w2) / 2), 20, K); }
 var TPIC = {
   /* Practice: the chick beside a question card on a post */
+  /* Coop Corners, Quiz run: two coops with answer letters, the chick between them on the path */
+  coop: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 15, W, TH - 15, "#efe2c4"); CP.px(0, 15, W, 1, "#c9a27a"); CP.px(0, 16, W, 1, "#dcc49a");
+    for (var X = 4; X < W; X += 11) CP.px(X, 19 + (X * 5) % 7, 2, 1, "#fff8e4");
+    lcoop(CP, x0 - 3, 0, "A", "#ffd65c"); lcoop(CP, x0 + 30, 0, "B", CP.C.W); tchick(CP, x, x0 + 11, 7, CP.sprites().happy); },
   practice: function(CP, x, W, x0){ tday(CP, W, 19);
     CP.px(x0 + 31, 14, 3, 11, CP.C.K); CP.px(x0 + 32, 14, 1, 10, "#8a5636");
     tsign(CP, x0 + 24, 2, 17, 13); pgrid(CP, T_Q, x0 + 30, 5, {"#": "#8a3a22"});
@@ -1320,9 +1315,9 @@ function home(){
     '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to make them fall asleep.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed: Just for fun", "Catch", "A color appears in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("colorplay"), "color")+'</div></section>'+
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Your lessons</h2><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
-    /* Coop Corners' quiz run is a lesson game: first and widest here (owner, 22 Dec 2026) */
-    '<div class="games l1">'+learnCard("coop","Coop Corners: Quiz run","coop","Run to the coop with the right answer. Questions from your finished lessons.","a4",["st-rev","Review"],{href:"coop.html#quiz", retro:"coop", pic:"quiz"})+'</div>'+
+    /* Coop Corners' quiz run is a lesson game: first here, the same size as the others (owner, 23 Dec 2026) */
     '<div class="games kgrid">'+
+      card("coop","Coop Corners","coop","Run to the right answer","c6",{href:"coop.html#quiz"})+
       card("practice","Practice","practice","10 questions, no time limit","c1")+
       card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" due" : "No score"})+
       card("blitz","Blitz","blitz","Quick questions, quick points","c3")+
