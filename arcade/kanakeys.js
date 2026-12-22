@@ -8,37 +8,56 @@
    Modes: Normal (20 words, 3 eggs), Time Attack (90 s of typing time; the clock stops on the result card), Endless (3 eggs, the
    foxes walk faster each word; 5 right in a row win an egg back). Boards keep the hub's names: type (Normal), type.timed,
    type.endless (new). Settings keep the hub's keys: arcade.modes.type, jp.lv2.type, jp.md2.type.
-   Phones: while you play, the screen fits above the on-screen keyboard (visualViewport). */
+   Phones: while you play, the screen fits above the on-screen keyboard (visualViewport).
+   Spelling Keys (arcade/spelling.html, Dec 2026) is the same game for English: the page sets KEYS_LANG = "en" before this file
+   loads. The sign shows a word's meaning, its example with the word blanked, and a slot for each letter with the first one
+   given; type the word. Words: data/arcade-spelling.js (tools/build_spelling.js). Boards: spell, spell.timed, spell.endless;
+   settings: arcade.spellg. A wrong try says how many letters are right from the start and opens the next one; the third is a miss. */
 (function(root){
 "use strict";
 var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
-var W = 160, H = 240, SY = 13, SH = 62, FB = 198, PATH = 212, IB = 24, CX = 44;
+var EN = root.KEYS_LANG === "en";
+var W = 160, H = 240, SY = 13, SH = EN ? 92 : 62, FB = 198, PATH = 212, IB = 24, CX = 44;
 /* the title is 240 rows tall like every retro game; the play screen is 200 (less empty sky), so it stays large above a
    phone's keyboard. lay() sets the rows that depend on it. */
 function lay(play){ H = play ? 200 : 240; FB = play ? 158 : 198; PATH = FB + 14; if (screen && screen.resize) screen.resize(H); }
 var TUNE = {N: 20, clock: 90, lives: 3, maxLives: 5, heal: 5, flight: .3,
   walk: {relaxed: 14, timed: 12, endless: 14}, walkLess: .35, walkMin: 5, hint: 6,
-  pts: {right: 100, quick: 100, hinted: 50, streak: 20, streakMax: 200}};
-var MODES = [["relaxed", "Normal", "20 words and 3 eggs. The foxes walk slowly, and the game waits for you between words."],
-  ["timed", "Time Attack", "90 seconds on the clock. The clock stops while you read the answer. Fast, correct answers score more."],
+  tries: 2, perLetter: 0, pts: {right: 100, quick: 100, hinted: 50, streak: 20, streakMax: 200}};
+/* English: a sentence to read and about 8 letters to type, so the foxes start slower, and longer words get more time
+   (perLetter, seconds); 15 words and a 120-second clock keep a game about as long as Kana Keys' */
+if (EN){ TUNE.N = 15; TUNE.clock = 120; TUNE.hint = 10; TUNE.tries = 3; TUNE.perLetter = .6; TUNE.walkMin = 6; TUNE.walk = {relaxed: 18, timed: 14, endless: 18}; }
+var MODES = [["relaxed", "Normal", TUNE.N + " words and 3 eggs. The foxes walk slowly, and the game waits for you between words."],
+  ["timed", "Time Attack", TUNE.clock + " seconds on the clock. The clock stops while you read the answer. Fast, correct answers score more."],
   ["endless", "Endless", "The foxes walk a little faster each time, and from word 15, crows fly in too. You have 3 eggs: a fox or crow that reaches the coop takes one. 5 right in a row win an egg back."]];
-var BOARD = {relaxed: "type", timed: "type.timed", endless: "type.endless"};
-var LEVELS = [["hira", "Hiragana"], ["kata", "Katakana"], ["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
+var KEY = EN ? "spell" : "type", BOARD = {relaxed: KEY, timed: KEY + ".timed", endless: KEY + ".endless"};
+var LEVELS = EN ? [["B1", "B1+ 2級"], ["B2", "B2 準1級"], ["C1", "C1 1級"]] : [["hira", "Hiragana"], ["kata", "Katakana"], ["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
 var SHOWS = [["see", "See it"], ["hear", "Hear it"]];
+/* the words that differ between the two games */
+var T = EN ? {name: "Spelling Keys", t1: "SPELLING", hook1: "Type the word", tag: "fox", ph: "type the whole word", box: "Type the whole word",
+  scr: "A fox walks toward the coop. A word’s meaning and a sentence with a blank are on the sign; type the word in the box under the screen.",
+  intro: 'A meaning and a sentence with a blank hang on the sign, and a fox sneaks toward the coop. <b>Type the missing word</b> before the fox gets there: the chick fires a seed and the fox runs away. The first letter and the number of letters are given. If the fox reaches the coop, it takes an egg. After each word, the sign shows the whole sentence, and the game waits until you tap <b>Next</b>.',
+  pause: 'The word clears the moment your spelling is right. After a few seconds the first half opens as a hint, for fewer points. A wrong try shows how many letters are right and opens the next one; the third wrong try lets the fox in. <b>Show me</b> gives you the word, but the fox gets in too (in Time Attack: 0 points, and no egg is lost).',
+  s: "Every word spelled right. Wonderful!", best: "New best! Your spelling is getting fast.", a: "So close! Look at the word or two you missed.", b: "Nice work. Read the words you missed once more, letter by letter.", c: "Good practice. Say each word slowly as you type it, part by part."} :
+ {name: "Kana Keys", t1: "KANA", hook1: "Type the reading", tag: "きつね", ph: "type in romaji or kana", box: "Type the reading",
+  scr: "A fox walks toward the coop. The word is on the sign; type its reading in the box under the screen.",
+  intro: 'A word hangs on the sign, and a fox sneaks toward the coop. <b>Type the word’s reading</b> before the fox gets there: the chick fires a seed and the fox runs away. If the fox reaches the coop, it takes an egg. With <b>Hear it</b>, listen and type what you hear. After each word, the sign shows the reading and the meaning, and the game waits until you tap <b>Next</b>.',
+  pause: 'The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. Your first wrong try is free; the second lets the fox in. <b>Show me</b> gives you the reading, but the fox gets in too (in Time Attack: 0 points, and no egg is lost).',
+  s: "Every word typed right. Your fingers know their kana!", best: "New best! Your typing is getting fast.", a: "So close! Listen to the word or two above.", b: "Nice work. Tap 🔊 to hear the tricky ones again.", c: "Good practice. Say each word out loud as you type it."};
 var RM = R.reduced();
 
 var app, cv, scr, screen, g, live, loop, layer, signEl, barEl, inp, okBtn, startCard, SP = {};
 var G = null, paused = false, state = "title", title = {t: 0}, AUTO = false, KL = null, loading = false;
 
 function store(){ return ICA.load(); }
-function cfg(){ var a = store().arcade; a.keysg = a.keysg || {}; return a.keysg; }
-function modeOf(){ var m = (store().arcade.modes || {}).type; return BOARD[m] ? m : "relaxed"; }
-function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.type = m; ICA.save(); }
+function cfg(){ var a = store().arcade, k = EN ? "spellg" : "keysg"; a[k] = a[k] || {}; return a[k]; }
+function modeOf(){ var m = (store().arcade.modes || {})[KEY]; return BOARD[m] ? m : "relaxed"; }
+function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes[KEY] = m; ICA.save(); }
 /* the level and See it / Hear it are the hub's own settings (jp.lv2.type, jp.md2.type) */
 function jp(){ var s = store(); s.jp = s.jp || {}; return s.jp; }
-function levelOf(){ var l = (jp().lv2 || {}).type; return LEVELS.some(function(x){ return x[0] === l; }) ? l : "N5"; }
-function setLevel(l){ var j = jp(); j.lv2 = j.lv2 || {}; j.lv2.type = l; ICA.save(); }
-function showOf(){ var m = (jp().md2 || {}).type; return m === "hear" ? "hear" : "see"; }
+function levelOf(){ if (EN){ var e = cfg().lv; return LEVELS.some(function(x){ return x[0] === e; }) ? e : "B2"; } var l = (jp().lv2 || {}).type; return LEVELS.some(function(x){ return x[0] === l; }) ? l : "N5"; }
+function setLevel(l){ if (EN){ cfg().lv = l; ICA.save(); return; } var j = jp(); j.lv2 = j.lv2 || {}; j.lv2.type = l; ICA.save(); }
+function showOf(){ if (EN) return "see"; var m = (jp().md2 || {}).type; return m === "hear" ? "hear" : "see"; }
 function setShow(m){ var j = jp(); j.md2 = j.md2 || {}; j.md2.type = m; ICA.save(); }
 function nameOf(list, v){ var r = list.filter(function(x){ return x[0] === v; })[0]; return r ? r[1] : ""; }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
@@ -50,7 +69,21 @@ function shuffle(a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(
 /* ---------- the words ---------- */
 /* the words (KLAB) and the clip list (ICA_AUDIO: which words have a checked clip) both come before a game can start */
 var waiting = [];
+function ready(){ return EN ? !!(root.SPELL && root.SPELL.length) : !!KL && !!root.ICA_AUDIO; }
+/* English: {id, w the word, r the word again (what the box shows), m meaning, a + f + z the example (f = the form in it),
+   end what follows the blank ("d" in realized), form its name when the spelling changes, ok, also, ja} */
+var SPW = null;
+function spellCards(){
+  return SPW || (SPW = (root.SPELL || []).map(function(p){ var e = p[4].match(/^(.*)\{(.*)\}(.*)$/), end = /^-[a-z]+$/.test(p[5]) ? p[5].slice(1) : "";
+    return {id: p[0], lv: p[1], w: p[2], r: p[2], m: p[3], a: e[1], f: e[2], z: e[3], end: end, form: end ? "" : p[5], ok: [p[2]].concat(p[6]), also: p[7], ja: p[8] || "", key: ""}; }));
+}
+/* English: the words you haven't seen come first, in a random order; when a level runs out, it starts over */
+function dealt(lv){ var d = shuffle(deckOf(lv).slice()); if (!EN) return d;
+  var s = (cfg().seen || {})[lv] || []; return d.filter(function(p){ return s.indexOf(p.id) < 0; }).concat(d.filter(function(p){ return s.indexOf(p.id) >= 0; })); }
+function markSeen(p){ if (!EN) return; var c = cfg(), s = c.seen = c.seen || {}, l = s[p.lv] = s[p.lv] || [];
+  if (l.indexOf(p.id) < 0) l.push(p.id); if (l.length >= deckOf(p.lv).length) s[p.lv] = []; }
 function loadWords(then){
+  if (EN){ if (then && ready()) then(); return; }   /* the page loads the English words itself */
   if (then) waiting.push(then);
   if (root.KLAB && root.ICA_AUDIO){ KL = root.KLAB; var w = waiting; waiting = []; w.forEach(function(f){ f(); }); return; }
   if (loading) return; loading = true;
@@ -64,6 +97,7 @@ function loadWords(then){
 }
 /* a card: w what the sign shows, r the reading, m meaning, ok every reading that counts, key the clip */
 function deckOf(lv){
+  if (EN) return spellCards().filter(function(p){ return p.lv === lv; });
   if (!KL) return [];
   var ix = ICA.audioIndex().ja || {};
   if (lv === "hira" || lv === "kata"){
@@ -275,33 +309,57 @@ function popup(x, y, t, col){ POPS.push({x: x, y: y, t: t, c: col || P.gold, lif
 var FOE_X0 = 164, FOE_X1 = 58;   /* where a fox or crow starts (off the right edge) and where it reaches the coop */
 var CROW_Y = 30;                   /* how high a crow flies above the path */
 function newGame(mode){
-  var deck = shuffle(deckOf(levelOf()).slice());
+  var deck = dealt(levelOf());
   G = {mode: mode, show: showOf(), level: levelOf(), deck: deck, k: -1, score: 0, streak: 0, best: 0, right: 0, seen: 0, lives: TUNE.lives, clock: TUNE.clock, log: [],
     sub: "ready", t: 0, cur: null, el: 0, tries: 0, hinted: false, foe: null, shot: null, judge: null, shake: 0, end: "", hop: 0, cheer: 0, bonk: 0};
   PARTS.length = 0; POPS.length = 0;
 }
 function countdown(){ if (!G || G.sub !== "ready" || G.t < .7) return 0; return Math.max(1, 3 - Math.floor((G.t - .7) / .9)); }
-function walkTime(){ var w = TUNE.walk[G.mode]; return G.mode === "endless" ? Math.max(TUNE.walkMin, w - G.k * TUNE.walkLess) : w; }
+function walkTime(){ var w = TUNE.walk[G.mode]; return (G.mode === "endless" ? Math.max(TUNE.walkMin, w - G.k * TUNE.walkLess) : w) + (TUNE.perLetter && G.cur ? TUNE.perLetter * G.cur.r.length : 0); }
 function hintAt(){ return Math.min(TUNE.hint, walkTime() * .45); }
+/* English: the timed hint opens the first half of the word */
+function openHalf(){ if (!EN) return; G.half = true; var n = Math.ceil(G.cur.w.length / 2); if (n <= G.open) return; G.open = n; G.msg = "Hint: it starts with “<b>" + G.cur.w.slice(0, n) + "</b>”."; }
 function nextWord(){
   if (G.mode === "relaxed" && G.k + 1 >= TUNE.N) return over("ALL CLEAR!");
   G.k++;
   if (G.k >= G.deck.length) G.deck = G.deck.concat(shuffle(G.deck.slice(0, G.k)));
-  G.cur = G.deck[G.k]; G.el = 0; G.tries = 0; G.hinted = false; G.botWrong = null; G.shot = null; G.judge = null; G.sub = "type"; G.t = 0;
+  G.cur = G.deck[G.k]; G.el = 0; G.tries = 0; G.hinted = false; G.open = 1; G.half = false; G.msg = ""; G.typed = ""; G.botWrong = null; G.shot = null; G.judge = null; G.sub = "type"; G.t = 0;
   /* Endless: from word 15 crows fly in too (a little faster), more often from word 30 */
   var crow = G.mode === "endless" && G.k >= 14 && Math.random() < (G.k >= 29 ? .5 : .35);
   G.foe = {kind: crow ? "crow" : "fox", x: FOE_X0, y: crow ? PATH - 20 - CROW_Y : PATH - 20, st: "walk", t: 0, walk: walkTime() * (crow ? .85 : 1)};
-  inp.value = ""; inp.className = ""; inp.placeholder = "type in romaji or kana";
+  inp.value = ""; inp.className = ""; inp.placeholder = T.ph;
   renderSign(); syncBar(); focusInput();
   if (G.show === "hear") play();
   var w = G.cur;
+  if (EN){ say((G.mode === "relaxed" ? "Word " + (G.k + 1) + " of " + TUNE.N + ". " : "") + "Meaning: " + w.m + ". " + w.a + " blank" + (w.end ? " plus " + w.end.toUpperCase() : "") + w.z + " It starts with " + w.w[0].toUpperCase() + ". " + letters(w).replace(/<[^>]+>/g, "") + "."); return; }
   say((G.mode === "relaxed" ? "Word " + (G.k + 1) + " of " + TUNE.N + ". " : "") + (G.show === "hear" ? "Listen, then type what you hear." : (w.kana ? "Type this kana." : "Type the reading.") + (w.m ? " It means " + w.m + "." : "")));
 }
-function play(){ if (!G || !G.cur) return; var b = signEl.querySelector(".kk-hear"); if (ICA.say("ja", G.cur.key, b) === false) say("That clip isn’t available offline."); }
+function play(){ if (EN) return; if (!G || !G.cur) return; var b = signEl.querySelector(".kk-hear"); if (ICA.say("ja", G.cur.key, b) === false) say("That clip isn’t available offline."); }
 function focusInput(){ if (inp && state === "play" && !paused) try { inp.focus({preventScroll: true}); } catch(e){} }
 
+/* English: capitals don't matter, nor do full-width letters from a Japanese keyboard */
+function en(v){ v = String(v); return (v.normalize ? v.normalize("NFKC") : v).trim().toLowerCase(); }
+function letters(w){ return w.w.length + " letters" + (w.end ? ", without the “-" + w.end + "”" : w.form ? ", basic form" : ""); }
+/* English: a wrong try. Three kinds cost nothing: the form in the sentence, another word that fits, a kana keyboard. */
+function wrongEN(v){
+  var w = G.cur, x = en(v), n = 0, free = "";
+  if (x === w.f.toLowerCase()) free = "That’s the form in the sentence. Type the <b>basic form</b>: " + w.w.length + " letters.";
+  else if (w.also.indexOf(x) >= 0) free = "That fits too! But this sign wants <b>another word</b>.";
+  else if (/[^\x00-\x7f’]/.test(x)) free = "Switch your keyboard to <b>English letters</b>.";
+  if (free) G.msg = free;
+  else {
+    G.tries++; G.typed = x; if (G.tries >= TUNE.tries){ miss("wrong"); return; }
+    while (n < x.length && x[n] === w.w[n]) n++;
+    G.hinted = true; G.open = Math.max(G.open, Math.min(w.w.length - 1, n + 1));
+    G.msg = (n === 0 ? "It starts with “<b>" + w.w.slice(0, G.open) + "</b>”." : n === x.length ? "Right so far! <b>" + (w.w.length - n) + "</b> more to go." :
+      "<b>" + n + (n === 1 ? " letter" : " letters") + "</b> right from the start.") + (G.tries === TUNE.tries - 1 ? " Last try!" : "");
+  }
+  G.bonk = .5; R.sfx("wrong"); inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake"); renderSign();
+  say((free ? "" : "Not quite. ") + G.msg.replace(/<[^>]+>/g, "") + (free ? "" : " The word starts with " + w.w.slice(0, G.open).toUpperCase().split("").join(" ") + "."));
+}
 /* what was typed counts if it matches any reading (katakana = hiragana, ー = the vowel, づ = ず); a final は may be typed わ */
 function matches(v){
+  if (EN) return G.cur.ok.indexOf(en(v)) >= 0;
   var w = G.cur, mine = RK.norm(RK.conv(v, false));
   /* kinnyoubi: keyboards differ on nn + y/vowel (きんようび vs きんにょうび), so either counts */
   var alt = mine.replace(/んに([ゃゅょ])/g, function(m, y){ return "ん" + {"ゃ":"や","ゅ":"ゆ","ょ":"よ"}[y]; }).replace(/ん([なにぬねの])/g, function(m, k){ return "ん" + "あいうえお"["なにぬねの".indexOf(k)]; });
@@ -313,6 +371,7 @@ function check(final){
   var v = inp.value.trim(); if (!v) return;
   if (matches(v)) return fire();
   if (!final) return;
+  if (EN) return wrongEN(v);
   /* the first wrong check costs nothing but the speed bonus: the reading shows as a hint. The second is a miss. */
   if (G.tries === 0){ G.tries++; G.hinted = true; G.bonk = .5; R.sfx("wrong"); inp.classList.remove("shake"); void inp.offsetWidth; inp.classList.add("shake"); renderSign(); say("Not quite. The reading is shown on the sign now. Try again."); return; }
   miss("wrong");
@@ -333,7 +392,7 @@ function landed(){
   G.log.push({w: w, ok: true});
   toResult();
   if (G.show === "see") play();
-  say("Right! " + w.r + (w.m ? ", " + w.m : "") + ". Plus " + pts + " points. Press Enter or tap Next.");
+  say("Right! " + w.r + (w.m ? ", " + w.m : "") + "." + (EN ? " " + w.a + w.f + w.z : "") + " Plus " + pts + " points. Press Enter or tap Next.");
 }
 /* a miss (two wrong checks, Show me, or too slow): the fox (or crow) slips into the coop and takes an egg */
 function miss(why){
@@ -344,15 +403,15 @@ function miss(why){
   G.log.push({w: w, ok: false});
   inp.value = ""; inp.className = "";
   toResult(); play();
-  say((why === "slow" ? "Too slow. " : why === "show" ? "" : "Not quite. ") + "The reading is " + w.r + (w.m ? ", " + w.m : "") + ". Press Enter or tap Next.");
+  say((why === "slow" ? "Too slow. " : why === "show" ? "" : "Not quite. ") + (EN ? "The word is " : "The reading is ") + w.r + (w.m ? ", " + w.m : "") + "." + (EN ? " " + w.a + w.f + w.z : "") + " Press Enter or tap Next.");
 }
 function toResult(){
-  G.sub = "result"; G.t = 0;
+  G.sub = "result"; G.t = 0; markSeen(G.cur);
   if ((G.mode !== "timed" && G.lives <= 0) || (G.mode === "timed" && G.clock <= 0)) G.endAfter = true;
   inp.placeholder = "Enter: next word"; renderSign(); syncBar();
 }
 function next(){
-  if (state !== "play" || paused || !G || G.sub !== "result" || G.t < .45) return;
+  if (state !== "play" || paused || !G || G.sub !== "result" || G.t < (EN ? .7 : .45)) return;   /* English: an Enter pressed out of habit after the last letter must not skip the sign */
   R.unlock();
   if (G.endAfter) over(G.mode === "timed" ? "TIME UP!" : "GAME OVER"); else nextWord();
 }
@@ -375,7 +434,8 @@ function step(dt){
   if (sub === "ready"){ var cd = countdown(); if (cd && cd !== G.cd){ G.cd = cd; R.sfx("tick"); say(String(cd)); } if (G.t > 3.4) nextWord(); return; }
   if (sub === "type"){
     G.el += dt;
-    if (!G.hinted && G.el >= hintAt()){ G.hinted = true; renderSign(); }
+    if (!G.hinted && G.el >= hintAt()){ G.hinted = true; openHalf(); renderSign(); }
+    else if (EN && !G.half && G.el >= hintAt()){ openHalf(); renderSign(); }
     c.x = FOE_X0 - (FOE_X0 - FOE_X1) * Math.min(1, G.el / c.walk);
     if (c.kind === "crow") c.y = PATH - 20 - CROW_Y + (RM ? 0 : Math.round(Math.sin(c.t * 3) * 3));
     if (G.mode === "timed"){ var before = Math.ceil(G.clock); G.clock -= dt; if (G.clock <= 10 && Math.ceil(G.clock) < before && G.clock > 0) R.sfx("tick"); if (G.clock <= 0){ G.clock = 0; miss("slow"); return; } }
@@ -387,7 +447,7 @@ function step(dt){
   if (sub === "result"){
     if (c){ if (c.st === "run"){ c.x += (c.kind === "crow" ? 90 : 110) * dt; if (c.kind === "crow") c.y -= 55 * dt; }
       else if (c.st === "steal"){ c.x = Math.max(FOE_X1 - 30, c.x - 140 * dt); if (c.kind === "crow") c.y = Math.min(PATH - 20, c.y + 90 * dt); } }
-    if (AUTO && G.t > .6) next();
+    if (AUTO && G.t > (EN ? .8 : .6)) next();
     return;
   }
   if (sub === "end"){ if (G.t > 1.8) results(); }
@@ -457,7 +517,7 @@ function draw(now){
   g.restore();
   for (var k = 0; k < PARTS.length; k++){ var q = PARTS[k]; if (q.life <= 0) continue; g.fillStyle = q.c; g.fillRect(Math.round(q.x), Math.round(q.y), 2, 2); }
   for (k = 0; k < POPS.length; k++){ var u = POPS[k]; if (u.life <= 0) continue; txt(u.t, u.x, u.y, u.c, {align: "center", shadow: P.ink}); }
-  if (G && G.sub === "ready"){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", G.mode === "timed" ? "YOU HAVE 90 SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : "20 WORDS. 3 EGGS.", 96); }
+  if (G && G.sub === "ready"){ var cd = countdown(); big(cd ? String(cd) : "GET READY!", G.mode === "timed" ? "YOU HAVE " + TUNE.clock + " SECONDS." : G.mode === "endless" ? "HOW FAR CAN YOU GO?" : TUNE.N + " WORDS. 3 EGGS.", 96); }
   if (G && G.sub === "end") big(G.end, "", 100);
   if (paused){ g.fillStyle = "rgba(20,10,6,.55)"; g.fillRect(0, 0, W, H); }
 }
@@ -526,11 +586,11 @@ function drawTitle(t){
   g.fillStyle = "#1a0f0a"; g.fillRect(0, 0, W, 11);
   g.fillStyle = "#3b2419"; g.fillRect(16, 16, W - 32, 52); g.fillStyle = "#a87650"; g.fillRect(17, 17, W - 34, 50); g.fillStyle = "#8c5c3e"; for (var y = 24; y < 66; y += 9) g.fillRect(18, y, W - 36, 1);
   g.fillStyle = "#6b4a36"; g.fillRect(30, 11, 1, 6); g.fillRect(W - 31, 11, 1, 6);
-  R.text(g, "KANA", W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
+  R.text(g, T.t1, W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
   R.text(g, "KEYS!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
   /* the tagline: cream on a dark strip, two lines (legible first) */
   g.fillStyle = "rgba(34,20,14,.9)"; g.fillRect(8, 70, W - 16, 24);
-  txt("Type the reading", W / 2, 73, P.cream, {align: "center"});
+  txt(T.hook1, W / 2, 73, P.cream, {align: "center"});
   txt("to save the eggs!", W / 2, 83, P.cream, {align: "center"});
   if (SP.mugi) g.drawImage(SP.mugi, 128, FB - 30 - (title.cheer ? 2 : 0), 20, 32);
   coop(3);
@@ -567,9 +627,34 @@ function place(el, x, y, w, h){
   return k;
 }
 var HEAR_SVG = '<svg viewBox="0 0 20 20" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M3 7h3l4-3.5v13L6 13H3z" fill="currentColor"/><path d="M13 6.5c1.3 1 2 2.2 2 3.5s-.7 2.5-2 3.5M15.2 4c2 1.6 3 3.6 3 6s-1 4.4-3 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>';
+var FOX_COST = function(){ return G.mode === "timed" ? "no points" : "the " + (G.foe && G.foe.kind === "crow" ? "crow" : "fox") + " takes an egg"; };
+/* English: the meaning, the example with its blank, a slot for each letter; after the word: the word, its meaning, the whole example */
+function renderEN(w, j){
+  var h, ja = w.ja && cfg().ja;
+  if (j) h = '<p class="sk-r ' + (j.ok ? "ok" : "no") + '"><b>' + (j.ok ? "RIGHT!" : j.why === "slow" ? "TOO SLOW!" : j.why === "show" ? "THE WORD IS" : "NOT QUITE!") + '</b>' + (j.why === "wrong" && G.typed ? ' <span>You typed “' + esc(G.typed.slice(0, 20)) + '”</span>' : '') + '</p>' +
+    '<p class="sk-w">' + esc(w.w) + '</p><p class="sk-m"' + (ja ? ' lang="ja"' : '') + '>' + esc(ja ? w.ja : w.m) + '</p>' +
+    '<p class="sk-ex">' + esc(w.a) + '<b class="sk-in' + (j.ok ? '' : ' fix') + '">' + esc(w.f) + '</b>' + esc(w.z) + '</p>' +
+    (w.ja ? '<button type="button" class="sk-lang" lang="' + (ja ? "en" : "ja") + '">' + (ja ? "English" : "日本語") + '</button>' : '');
+  else {
+    var sl = ""; for (var i = 0; i < w.w.length; i++) sl += '<i' + (i < G.open ? ' class="on">' + esc(w.w[i]) : '>') + '</i>';
+    h = '<p class="sk-m">' + esc(w.m) + '</p><p class="sk-ex">' + esc(w.a) + '<span class="sk-gap"><span class="sr-only">blank</span></span>' + (w.end ? '<b class="sk-end">' + esc(w.end) + '</b>' : w.form ? ' <small>(' + esc(w.form) + ')</small>' : '') + esc(w.z) + '</p>' +
+      '<p class="sk-sl" aria-hidden="true">' + sl + '</p>' +
+      '<p class="sk-h"><span class="sk-i' + (G.msg ? ' on' : '') + '">' + (G.msg || letters(w)) + '</span>' +
+      '<button type="button" class="kk-show">Show me <span class="kk-cost">(' + FOX_COST() + ')</span></button></p>';
+  }
+  signEl.innerHTML = '<div class="sk-box" lang="en">' + h + '</div>'; fitSign();
+}
+/* English: the largest text that fits the sign (it shrinks with the screen when the phone's keyboard is open) */
+var fitted = "";
+function fitSign(){
+  var b = signEl.firstElementChild; if (!EN || !b) return; var h = signEl.clientHeight - 4, w = signEl.clientWidth; if (h < 20) return;
+  fitted = w + "x" + h; var f = Math.min(26, h / 6);
+  for (; f > 9; f -= .5){ b.style.fontSize = f + "px"; if (b.offsetHeight <= h && b.scrollWidth <= b.clientWidth) break; }
+}
 function renderSign(){
   if (!G || !G.cur){ signEl.innerHTML = ""; return; }
   var w = G.cur, res = G.sub === "result" || G.sub === "fly", j = G.judge;
+  if (EN){ renderEN(w, res && j ? j : null); return; }
   var sz = w.w.length > 6 ? " l" : w.w.length > 4 ? " m" : "";
   var head = G.show === "hear" && !res ? '<button type="button" class="kk-hear big">' + HEAR_SVG + ' Hear it again</button>'
     : '<p class="kk-w' + sz + (w.kana ? " kana" : "") + '" lang="ja">' + esc(w.w) + '</p>';
@@ -594,12 +679,15 @@ function syncBar(){
   okBtn.innerHTML = res ? 'Next<span aria-hidden="true"> ▶</span>' : 'OK<span aria-hidden="true"> ⏎</span>';
   okBtn.className = "kk-ok" + (res ? " next" : "");
   okBtn.setAttribute("aria-label", res ? "Next word" : "Check");
-  inp.setAttribute("aria-label", res ? "Press Enter for the next word" : "Type the reading");
+  inp.setAttribute("aria-label", res ? "Press Enter for the next word" : T.box);
 }
 function layout(){
   if (!G) return;
   place(signEl, 8, SY + 4, W - 16, SH - 8);
+  if (EN && fitted !== signEl.clientWidth + "x" + (signEl.clientHeight - 4)) fitSign();
   place(barEl, 4, H - IB + 3, W - 8, IB - 5);
+  /* English words are long: with the phone's keyboard open the screen is narrow, so the box uses the space beside it too */
+  if (EN){ var sw = scr.clientWidth, bw = Math.min(sw - 16, 420); if (bw > barEl.offsetWidth){ barEl.style.width = bw + "px"; barEl.style.left = Math.round((sw - bw) / 2) + "px"; } }
 }
 
 /* ---------- the keyboard on a phone: while you play, the game fits the space above it ---------- */
@@ -625,6 +713,8 @@ function setPaused(b){
   else { R.session.on(); AFX.musicStart(song()); say("Game resumed."); focusInput(); }
 }
 function howHTML(){
+  if (EN) return '<p class="rg-keys">Type the whole word, with its first letter. Capitals don’t matter. American spelling is shown; British spelling counts too (<b>realise</b>, <b>behaviour</b>). If the sentence has an ending after the blank, like <span class="sk-gap"></span><b>d</b>, type the word without it. ' +
+    (R.coarse() ? 'After each word, tap <b>Next</b>.' : '<kbd>Enter</kbd> checks your answer, and goes on after it. <kbd>Esc</kbd> pauses.') + '</p>';
   return '<p class="rg-keys">Type in romaji: <b>ka</b> → <span lang="ja">か</span>, <b>shi</b> → <span lang="ja">し</span>, <b>nn</b> → <span lang="ja">ん</span>, <b>-</b> → <span lang="ja">ー</span>. ' +
     'Double a consonant for <span lang="ja">っ</span> (<b>kitte</b> → <span lang="ja">きって</span>). <span lang="ja">を</span> is <b>wo</b>. A Japanese keyboard works too. ' +
     (R.coarse() ? 'After each word, tap <b>Next</b>.' : '<kbd>Enter</kbd> checks your answer, and goes on after it. <kbd>Esc</kbd> pauses.') + '</p>';
@@ -632,12 +722,12 @@ function howHTML(){
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">The word clears the moment your reading is right. After a few seconds the reading shows as a hint, for fewer points. Your first wrong try is free; the second lets the fox in. <b>Show me</b> gives you the reading, but the fox gets in too (in Time Attack: 0 points, and no egg is lost).</p>' +
+    '<p class="rg-keys">' + T.pause + '</p>' +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){
   R.unlock();
-  if (!KL || !root.ICA_AUDIO){ say("Loading the words…"); loadWords(function(){ if (state === "title") start(); }); return; }
+  if (!ready()){ if (EN) return say("The words didn’t load. Check your connection and try again."); say("Loading the words…"); loadWords(function(){ if (state === "title") start(); }); return; }
   if (!deckOf(levelOf()).length){ say("The words didn’t load. Check your connection and try again."); return; }
   R.sfx("start"); state = "play"; paused = false; var mn = document.getElementById("menu"); if (mn){ mn.hidden = true; mn.innerHTML = ""; }
   document.getElementById("res").innerHTML = ""; document.getElementById("cab").hidden = false; document.getElementById("panel").hidden = false;
@@ -660,11 +750,12 @@ function panelTitle(){
   var m = modeOf(), row = MODES.filter(function(x){ return x[0] === m; })[0], best = AFX.top(store(), BOARD[m]);
   document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML =
-    segs("lv-l", "Level", LEVELS, levelOf(), "data-plv") + segs("sh-l", "Play by", SHOWS, showOf(), "data-psh") + segs("md-l", "Mode", MODES, m, "data-pmode") +
+    segs("lv-l", "Level", LEVELS, levelOf(), "data-plv") + (EN ? "" : segs("sh-l", "Play by", SHOWS, showOf(), "data-psh")) + segs("md-l", "Mode", MODES, m, "data-pmode") +
     '<p class="rg-hint" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best"><span>MUGI’S BEST <b>' + AFX.num(AFX.mugiScore(store(), BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
-    '<p class="intro">A word hangs on the sign, and a fox sneaks toward the coop. <b>Type the word’s reading</b> before the fox gets there: the chick fires a seed and the fox runs away. If the fox reaches the coop, it takes an egg. With <b>Hear it</b>, listen and type what you hear. After each word, the sign shows the reading and the meaning, and the game waits until you tap <b>Next</b>.</p>' +
+    '<p class="intro">' + T.intro + '</p>' +
+    (EN ? '<p class="intro small">The Eiken grades (<span lang="ja">英検</span>) are a rough guide, not a list of what is on the test. <span lang="ja">英検®は、公益財団法人 日本英語検定協会の登録商標です。</span> This site is not connected with the Eiken Foundation.</p>' : '') +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }
@@ -677,22 +768,23 @@ function results(){
   var n = G.log.length, acc = n ? Math.round(100 * G.right / n) : 0, grade = AFX.grade(G.right, n, 10), base = "../";
   AFX.sfx(isBest ? "best" : G.right === n ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? "Every word typed right. Your fingers know their kana!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Your typing is getting fast." :
-    grade === "A" ? "So close! Listen to the word or two above." : grade === "B" ? "Nice work. Tap 🔊 to hear the tricky ones again." : "Good practice. Say each word out loud as you type it.";
+  var line = grade === "S" ? T.s + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? T.best :
+    grade === "A" ? T.a : grade === "B" ? T.b : T.c;
   var rows = G.log.map(function(x, i){ var w = x.w;
+    if (EN) return '<li class="' + (x.ok ? "ok" : "no") + '" lang="en"><span class="kk-rw">' + esc(w.w) + '</span><span class="kk-rr">' + esc(w.m) + (w.ja ? ' · <span lang="ja">' + esc(w.ja) + '</span>' : '') + '</span><span class="sk-re">' + esc(w.a) + '<b>' + esc(w.f) + '</b>' + esc(w.z) + '</span></li>';
     return '<li class="' + (x.ok ? "ok" : "no") + '"><span class="kk-rw" lang="ja">' + esc(w.w) + '</span><span class="kk-rr"><span lang="ja">' + esc(w.r) + '</span>' + (w.kana ? ' · ' + esc(w.ro) : '') + (w.m ? ' · ' + esc(w.m) : '') + '</span>' +
       '<button type="button" class="iconbtn kk-say" data-say="' + i + '" aria-label="Hear ' + esc(w.w) + '">🔊</button></li>'; }).join("");
   var label = G.mode === "endless" ? "ENDLESS · " + n + " WORDS" : G.mode === "timed" ? "TIME ATTACK" : "NORMAL";
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
   results.log = G.log;
-  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh" data-nosay><h2 class="rt" id="rh">KANA KEYS · ' + esc(nameOf(LEVELS, G.level).toUpperCase()) + ' · ' + esc(label) + '</h2>' +
+  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh" data-nosay><h2 class="rt" id="rh">' + T.name.toUpperCase() + ' · ' + esc(nameOf(LEVELS, G.level).toUpperCase()) + ' · ' + esc(label) + '</h2>' +
     '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
     G.right + ' of ' + n + ' right · accuracy ' + acc + '%' + (G.best > 1 ? '<br>best streak: ' + G.best + ' in a row' : '') + '</div></div>' +
     '<div class="rg-rules kk-list"><h3>YOUR WORDS</h3><ol>' + rows + '</ol></div>' +
-    '<div class="rg-board" aria-label="Top five"><h3>KANA KEYS · ' + esc(nameOf(MODES, G.mode).toUpperCase()) + ' · TOP 5</h3>' + AFX.boardRows(st, key, entry, base) + '</div>' +
+    '<div class="rg-board" aria-label="Top five"><h3>' + T.name.toUpperCase() + ' · ' + esc(nameOf(MODES, G.mode).toUpperCase()) + ' · TOP 5</h3>' + AFX.boardRows(st, key, entry, base) + '</div>' +
     '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(AFX.mugiSay(st, key, G.score, line)) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. " + G.end + " Score " + G.score + ". " + G.right + " of " + n + " right.");
@@ -703,7 +795,7 @@ function confirmQuit(then){
   if (state !== "play" || !G || G.sub === "end"){ then(); return; }
   setPaused(true);
   var d = document.createElement("dialog"); d.className = "rg-dlg"; d.setAttribute("aria-labelledby", "qdt");
-  d.innerHTML = '<h2 id="qdt">Quit Kana Keys?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
+  d.innerHTML = '<h2 id="qdt">Quit ' + T.name + '?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
   document.body.appendChild(d);
   d.addEventListener("click", function(e){ var b = e.target.closest("button"); if (b) d.close(b.value); });
   d.addEventListener("close", function(){ var v = d.returnValue; d.parentNode.removeChild(d); if (v === "quit"){ AFX.musicStop(); R.session.off(); then(); } });
@@ -712,13 +804,13 @@ function confirmQuit(then){
 
 function mount(){
   app = document.getElementById("app");
-  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">KANA KEYS</span>' +
+  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">' + T.name.toUpperCase() + '</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="-1" role="img" aria-label="Kana Keys game screen. A fox walks toward the coop. The word is on the sign; type its reading in the box under the screen." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="-1" role="img" aria-label="' + T.name + ' game screen. ' + T.scr + '" aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
     '<div class="kk-layer" id="layer" hidden data-nosay><div class="kk-sign" id="sign"></div>' +
-    '<form class="kk-bar" id="kbar" hidden autocomplete="off" onsubmit="return false"><input id="ki" type="text" lang="ja" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Type the reading">' +
+    '<form class="kk-bar" id="kbar" hidden autocomplete="off" onsubmit="return false"><input id="ki" type="text" lang="' + (EN ? "en" : "ja") + '" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="' + T.box + '">' +
     '<button type="button" class="kk-ok" id="kok">OK</button></form></div>' +
-    '<div class="kk-tlab" id="tlab" aria-hidden="true" lang="ja">きつね</div>' +
+    '<div class="kk-tlab" id="tlab" aria-hidden="true" lang="' + (EN ? "en" : "ja") + '">' + T.tag + '</div>' +
     '<div class="rg-menu" id="menu" hidden data-nosay></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
@@ -732,8 +824,8 @@ function mount(){
   var nnShown = false;
   inp.addEventListener("input", function(e){
     if (!G || G.sub !== "type"){ if (G && G.sub === "result") inp.value = ""; return; }
-    if (!e.isComposing && /[a-zA-Z\-']/.test(inp.value)){ var raw = inp.value; if (nnShown && /ん[aiueoy][a-z]*$/i.test(raw)) raw = raw.replace(/ん([aiueoy][a-z]*)$/i, "nn$1"); nnShown = false; var c = RK.conv(raw, true); if (/nn$/i.test(c)){ c = c.slice(0, -2) + "ん"; nnShown = true; } if (c !== inp.value) inp.value = c; }
-    if (!e.isComposing) check(false);
+    if (!EN && !e.isComposing && /[a-zA-Z\-']/.test(inp.value)){ var raw = inp.value; if (nnShown && /ん[aiueoy][a-z]*$/i.test(raw)) raw = raw.replace(/ん([aiueoy][a-z]*)$/i, "nn$1"); nnShown = false; var c = RK.conv(raw, true); if (/nn$/i.test(c)){ c = c.slice(0, -2) + "ん"; nnShown = true; } if (c !== inp.value) inp.value = c; }
+    if (EN || !e.isComposing) check(false);   /* some phone keyboards "compose" English words too */
   });
   inp.addEventListener("compositionend", function(){ check(false); });
   inp.addEventListener("keydown", function(e){
@@ -746,6 +838,7 @@ function mount(){
   signEl.addEventListener("pointerdown", function(e){ if (e.target.closest("button")) e.preventDefault(); });
   signEl.addEventListener("click", function(e){
     if (e.target.closest(".kk-hear")){ play(); focusInput(); return; }
+    if (e.target.closest(".sk-lang") && G){ cfg().ja = !cfg().ja; ICA.save(); renderSign(); focusInput(); return; }
     if (e.target.closest(".kk-show") && G && G.sub === "type"){ miss("show"); focusInput(); }
   });
   /* tapping the game screen while playing brings the keyboard back */
@@ -763,12 +856,13 @@ function mount(){
     groups: function(){ return [
       {label: "Level", opts: LEVELS, cur: levelOf(), set: function(l){ setLevel(l); panelTitle(); }},
       {label: "Play by", opts: SHOWS, cur: showOf(), set: function(m){ setShow(m); panelTitle(); }},
-      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
-    hint: function(){ return (showOf() === "hear" ? "Hear it: listen, then type what you hear. " : "See it: the word is on the sign; type how it’s read. ") + MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
+      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}].filter(function(x){ return !EN || x.label !== "Play by"; }); },
+    hint: function(){ return (EN ? "" : showOf() === "hear" ? "Hear it: listen, then type what you hear. " : "See it: the word is on the sign; type how it’s read. ") + MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
     note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
     start: function(){ start(); }});
   loop = R.Loop(step, function(t){ draw(t); screen.present(); if (state === "play" && G && !paused) layout(); startCard.frame(state === "title"); var tl = document.getElementById("tlab"); if (tl && (state !== "title" || startCard.isOpen())) tl.style.display = "none"; }); loop.start();
   panelTitle(); sizeCrt(); loadWords();
+  if (EN && document.fonts && document.fonts.ready) document.fonts.ready.then(fitSign);
   if (root.visualViewport){ root.visualViewport.addEventListener("resize", fitKeyboard); root.visualViewport.addEventListener("scroll", fitKeyboard); }
   document.addEventListener("visibilitychange", function(){ if (document.hidden){ setPaused(true); loop.stop(); } else loop.start(); });
   root.addEventListener("blur", function(){ if (state === "play" && !AUTO) setPaused(true); });
@@ -797,7 +891,7 @@ function song(){ return "keys"; }
 root.KanaKeys = {mount: mount, TUNE: TUNE, RK: RK,
   _auto: function(b){ AUTO = b; }, _g: function(){ return G; }, _state: function(){ return state; }, _next: next, _deck: deckOf, _matches: function(v){ return matches(v); },
   _type: function(s){ inp.value = s; inp.dispatchEvent(new Event("input")); }, _enter: function(){ if (G && G.sub === "result") next(); else check(true); },
-  _new: function(mode){ setMode(mode); start(); }, _ready: function(){ return !!KL && !!root.ICA_AUDIO; },
+  _new: function(mode){ setMode(mode); start(); }, _ready: ready, _sign: renderSign,
   _run: function(secs){ var n = Math.round(secs * 120); for (var k = 0; k < n && state === "play"; k++) step(1 / 120); return state; }};
 R.bindSettings();
 })(typeof window !== "undefined" ? window : null);
