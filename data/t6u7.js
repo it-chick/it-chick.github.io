@@ -142,20 +142,20 @@ ICA.addUnit({
       id:"t6u7-cp07",
       lesson:"t6u7-l2",
       level:2,
-      q:"Nadia reports a problem with the time clock at her factory. She attaches a photo of the full screen, which also shows the names and sick days of 15 coworkers. What should the support worker do?",
+      q:"A factory worker reports a problem with the time clock, and attaches a photo of the full screen. The photo also shows the names and sick days of 15 coworkers. What should the support worker do?",
       options:[
         {
           t:"Keep the photo as it is, because only IT staff will read the ticket",
           why:"Tickets are kept for a long time, and several people can open them."
         },
         {
-          t:"Reject the ticket and ask Nadia to follow the rules in the future",
-          why:"The problem is real, and rejecting it would teach her not to report."
+          t:"Reject the ticket and ask the worker to follow the rules in the future",
+          why:"The problem is real, and rejecting it would teach the worker not to report."
         },
         {
-          t:"Replace it with a cropped photo, and tell Nadia why, kindly",
+          t:"Replace it with a cropped photo, and tell the worker why, kindly",
           ok:true,
-          why:"The problem stays visible, the private details go, and she knows for next time."
+          why:"The problem stays visible, the private details go, and the worker knows for next time."
         },
         {t:"Forward it to the 15 coworkers, so they know what was shared", why:"This would spread the details further."}
       ]
@@ -267,15 +267,15 @@ ICA.addUnit({
       title:"What a help desk does",
       minutes:55,
       hook:{
-        q:"It is 8:50 on a Monday morning. Four messages are waiting for Grace, who is new in IT support. Which problem should she start with?",
+        q:"You work at an IT help desk. It is 8:50 on a Monday morning, and four messages are waiting. Which problem should you start with?",
         options:[
-          "The director would like a second screen for his desk",
+          "The director would like a second screen for the office",
           "The café can’t take card payments, and customers are waiting",
           "A teacher asks how to share a folder before next week",
           "A volunteer’s email signature shows an old phone number"
         ],
         answer:1,
-        reveal:"**The café.** The problem stops several people’s work, and it is happening now. The director’s job title doesn’t move his screen to the front of the line. Help desks sort by effect and by time, and this lesson shows you how."
+        reveal:"**The café.** The problem stops several people’s work, and it is happening now. A director’s job title doesn’t move a second screen to the front of the line. Help desks sort by effect and by time, and this lesson shows you how."
       },
       goals:[
         "Describe what a help desk does, from the first message to a closed ticket",
@@ -288,20 +288,20 @@ ICA.addUnit({
           h:"Monday, 8:50 a.m.",
           body:[
             {
-              lead:"Grace Otieno has worked in IT support at the Millbrook Center for three weeks. The center has three buildings, 24 staff and many volunteers. Its IT team is two people: Grace and her manager, Tomasz Zielinski."
+              lead:"You have just sat down at the help desk, and four people already want your help. Who gets it first?"
             },
-            "This is her list on Monday morning:",
+            "**Practice case (invented):** a community center has three buildings: the main building, a classroom building and a café building. It has 24 staff and many volunteers. The IT team is two people, you and your manager. This is your list on Monday morning:",
             {
               table:[
-                ["Who", "Message"],
-                ["Rafael, the director", "“When you have a moment, I’d like a second screen.”"],
-                ["Lucía, who runs the café", "“The card reader says NO CONNECTION. I have nine people in line.”"],
-                ["Ana Ferreira, an evening teacher", "“How do I share a folder with my class? They start next week.”"],
-                ["Yusuf, volunteers and events", "“My email signature has the old phone number. Can you help?”"]
+                ["From", "Message"],
+                ["The director", "“When you have a moment, I’d like a second screen.”"],
+                ["The café manager", "“The card reader says NO CONNECTION. I have nine people in line.”"],
+                ["An evening teacher", "“How do I share a folder with my class? They start next week.”"],
+                ["The events coordinator", "“My email signature has the old phone number. Can you help?”"]
               ]
             },
-            "Grace’s first idea is to start with Rafael, because he is the director. Tomasz has another question for her. “Who can’t work right now?”",
-            "That question changes the order. Lucía can’t take payments. The other three can work normally while they wait."
+            "It’s tempting to start with the director, because of the title. But ask yourself another question: who can’t work right now?",
+            "That question changes the order. The café can’t take card payments. The other three can work normally while they wait."
           ]
         },
         {
@@ -311,7 +311,7 @@ ICA.addUnit({
             "Most messages are one of two kinds. IT teams in many countries use these names for them:",
             {
               table:[
-                ["Kind", "What it means", "At Millbrook"],
+                ["Kind", "What it means", "At the center"],
                 [
                   "**Incident**",
                   "Something that worked has stopped or got worse. The goal is to get people working again quickly",
@@ -337,7 +337,7 @@ ICA.addUnit({
               alt:"A flow chart of a ticket’s path. A message, call or visit comes in. One, log it: number, name, time, exact words. Two, sort it: incident or request, and how urgent. Three, work on it: ask, test, fix. Four, check with the person: does it work for you now? Five, close it and save what you learned. If the answer in step four is no, an arrow goes back to step three.",
               cap:"The number matters less than the record. Anyone can open the ticket and see what has happened so far."
             },
-            "Why write it down, when Lucía is standing in front of you? Because Grace may be ill tomorrow. Because Tomasz may remember that the same thing happened in June. And because “I told someone last week” is hard to prove without a record."
+            "Why write it down, when the café manager is standing in front of you? Because you may be ill tomorrow. Because your manager may remember that the same thing happened in June. And because “I told someone last week” is hard to prove without a record."
           ]
         },
         {
@@ -353,20 +353,20 @@ ICA.addUnit({
               ]
             },
             "This is a simple version, and each team has its own. Some things break the table. A risk to someone’s safety goes first, even if only one person is affected. So does a possible security problem, such as “I typed my password into a strange page.” It looks small, and it can become very big in an hour.",
-            "Two things are **not** in the table: the person’s job title, and the number of exclamation marks. Rafael’s screen is a low priority. If Rafael can’t open the contract that he must sign at 10:00, that is different, because the deadline is real."
+            "Two things are **not** in the table: the person’s job title, and the number of exclamation marks. The director’s screen is a low priority. If the director can’t open a contract that must be signed at 10:00, that is different, because the deadline is real."
           ]
         },
         {
           h:"Your turn 1: sort the afternoon",
           body:[
             {h:"Your turn 1"},
-            "Four new tickets arrive at 2:00 p.m. Write High, Medium or Low for each one, with a short reason. The answers are in the next part.",
+            "You’re still at the community center’s help desk. Four new tickets arrive at 2:00 p.m. Write High, Medium or Low for each one, with a short reason. The answers are in the next part.",
             {
               ol:[
-                "Nobody at The Annex can get online. Two classes start at 5:00.",
-                "Mei-Ling in finance: “One column in my report is too narrow. It’s ugly, but I can read it.”",
+                "Nobody in the classroom building can get online. Two classes start at 5:00.",
+                "Someone in finance: “One column in my report is too narrow. It’s ugly, but I can read it.”",
                 "A volunteer can’t sign in. She needs the visitor list for a children’s event at 3:00.",
-                "Ana: “A window opened and asked for my email password. I typed it. Now I’m not sure it was ours.”"
+                "A teacher: “A window opened and asked for my email password. I typed it. Now I’m not sure it was ours.”"
               ]
             }
           ]
@@ -377,8 +377,8 @@ ICA.addUnit({
             {
               table:[
                 ["Ticket", "Priority", "Why"],
-                ["1 The Annex is offline", "High", "A whole building is affected, and there is a deadline at 5:00"],
-                ["2 The narrow column", "Low", "One person, and she can still work"],
+                ["1 The offline building", "High", "A whole building is affected, and there is a deadline at 5:00"],
+                ["2 The narrow column", "Low", "One person, and the report can still be read"],
                 [
                   "3 The visitor list",
                   "Medium, and soon",
@@ -387,7 +387,7 @@ ICA.addUnit({
                 ["4 The strange window", "High", "It may be a stolen password. Every minute gives a stranger more time"]
               ]
             },
-            "Tickets 1 and 4 are both high, and Grace is one person. She calls Tomasz at once. He looks at The Annex while she helps Ana change her password. Asking for a second pair of hands is part of sorting.",
+            "Tickets 1 and 4 are both high, and you are one person. Call your manager at once. One of you looks at the classroom building while the other helps the teacher change the password. Asking for a second pair of hands is part of sorting.",
             "If you put ticket 3 higher, your reason is probably good. The table is a guide, and two careful people can disagree by one step."
           ]
         },
@@ -397,10 +397,10 @@ ICA.addUnit({
             "Support is often arranged in levels, or *lines*. Each line has deeper knowledge of a smaller area.",
             {
               table:[
-                ["Line", "Who, at Millbrook", "Typical work"],
-                ["First", "Grace", "Common problems, requests, good questions, clear notes"],
-                ["Second", "Tomasz", "The network, the old server, changes that could affect everyone"],
-                ["Supplier", "Anika’s team, who make the booking system Slotkeeper", "Faults inside the supplier’s own product"]
+                ["Line", "Who, at the center", "Typical work"],
+                ["First", "You", "Common problems, requests, good questions, clear notes"],
+                ["Second", "Your manager", "The network, the old server, changes that could affect everyone"],
+                ["Supplier", "The company that makes the center’s booking system", "Faults inside the supplier’s own product"]
               ]
             },
             "Passing a ticket to the next line is called [[escalation]], and lesson 5 is about doing it well. Big companies may have many teams behind each line. In a small shop, all three lines may be one person with a phone.",
@@ -427,13 +427,13 @@ ICA.addUnit({
         {
           h:"The corridor problem",
           body:[
-            "Yusuf Demir is kind, funny and always in a hurry. He meets Grace on the stairs and says, “Quick one! The badge printer is making stripes again.” Grace is carrying a laptop to a class. By lunchtime she has forgotten the badge printer.",
-            "Neither of them did anything terrible. The system failed: there was no record. Next time, Grace has an answer ready:",
+            "You’re carrying a laptop to a class. On the stairs, a friendly coworker in a hurry says, “Quick one! The badge printer is making stripes again.” By lunchtime, you have forgotten the badge printer.",
+            "Neither of you did anything terrible. The system failed: there was no record. Next time, have an answer ready:",
             {
-              ex:"“Oh no, stripes. I want to get that right, and I’ll forget it if I don’t write it down. Could you send it to the help desk with a photo of a badge? Then Tomasz can see it too, if I’m out.”",
-              label:"Example: a kind way to ask for a ticket"
+              ex:"“Oh no, stripes. I want to get that right, and I’ll forget it if I don’t write it down. Could you send it to the help desk with a photo of a badge? Then my manager can see it too, if I’m out.”",
+              label:"Invented example: a kind way to ask for a ticket"
             },
-            "She gives the reason, and the reason is about helping Yusuf. “You have to submit a ticket” is also true, but it sounds like a closed door."
+            "This gives a reason, and the reason is about helping your coworker. “You have to submit a ticket” is also true, but it sounds like a closed door."
           ]
         },
         {
@@ -507,7 +507,7 @@ ICA.addUnit({
           id:"t6u7-l1-x3",
           after:3,
           type:"mcq",
-          q:"Three tickets arrive together. Which one should Grace start with?",
+          q:"Three tickets arrive together. Which one should you start with?",
           options:[
             {
               t:"The director writes “URGENT!!!” about the color of a slide for next month",
@@ -544,10 +544,10 @@ ICA.addUnit({
           id:"t6u7-l1-x5",
           after:1,
           type:"mcq",
-          q:"On one morning, five people in Mill House report slow video calls. Grace has five separate tickets. What does the pattern suggest?",
+          q:"On one morning, five people in the same building report slow video calls. You have five separate tickets. What does the pattern suggest?",
           options:[
             {
-              t:"One shared cause, so she should look for what the five have in common",
+              t:"One shared cause, so you should look for what the five have in common",
               ok:true,
               why:"Same building and same morning: something shared is a good first suspect."
             },
@@ -556,7 +556,7 @@ ICA.addUnit({
               why:"It’s possible, but unlikely that all five forgot on the same morning."
             },
             {
-              t:"Five different faults, which she should take one at a time in the order they arrived",
+              t:"Five different faults, which you should take one at a time in the order they arrived",
               why:"That could mean finding the same cause five times."
             },
             {
@@ -569,19 +569,19 @@ ICA.addUnit({
           id:"t6u7-l1-x6",
           after:6,
           type:"mcq",
-          q:"The booking system itself shows an error after its maker changed something overnight. Who can repair the cause?",
+          q:"You work at a help desk. The booking system that your organization uses shows an error after its maker changed something overnight. Who can repair the cause?",
           options:[
             {
-              t:"Grace, by restarting every computer in the building",
+              t:"You, by restarting every computer in the building",
               why:"Restarting local computers can’t change a program that runs on the supplier’s side."
             },
             {
-              t:"Tomasz, by replacing the network cables in the basement",
+              t:"Your manager, by replacing the network cables in the basement",
               why:"The network carries the page. The fault is in the page’s own system."
             },
             {t:"The staff, by using a different browser until it goes away", why:"A different browser would show them the same error."},
             {
-              t:"The supplier, with a clear report from Millbrook",
+              t:"The supplier, with a clear report from you",
               ok:true,
               why:"The product is theirs. A good report helps them find the fault faster."
             }
@@ -593,7 +593,7 @@ ICA.addUnit({
           type:"explain",
           q:"A coworker says, “Why must I send a ticket? I can tell you now, it’s faster.” Explain kindly why the ticket helps them.",
           size:"3–4 sentences",
-          model:"You’re right, telling me is quick. The trouble is that I may forget it on the way to the next job, and then you wait for nothing. With a ticket, there’s a record: if I’m out tomorrow, Tomasz can see your problem and what we’ve tried. You can also check how it’s going without looking for me.",
+          model:"You’re right, telling me is quick. The trouble is that I may forget it on the way to the next job, and then you wait for nothing. With a ticket, there’s a record: if I’m out tomorrow, my manager can see your problem and what we’ve tried. You can also check how it’s going without looking for me.",
           points:[
             "Agrees that talking is quick, or shows respect in another way",
             "Gives a reason that helps the coworker, such as a problem that isn’t forgotten",
@@ -683,17 +683,17 @@ ICA.addUnit({
         {
           h:"One problem, two tickets",
           body:[
-            "Ana teaches an evening class at The Annex. On Thursday afternoon, her class list won’t print. She is tired, and she writes this:",
+            "**Practice case (invented):** you work at the help desk of a community center with three buildings. On Thursday afternoon, a class list won’t print. The teacher is tired, and writes this:",
             {
               ex:"Subject: HELP\n\nThe printer is broken AGAIN. This happens every single time. I have a class!! Please fix it.",
-              label:"Example: ticket A"
+              label:"Invented example: ticket A"
             },
-            "Grace can’t start. Which printer? Broken how? When is the class? She has to write back, and Ana is now on a bus. The same facts could look like this:",
+            "You can’t start. Which printer? Broken how? When is the class? You have to write back, and the teacher is now on a bus. The same facts could look like this:",
             {
-              ex:"Subject: Can’t print class lists on laptop 4 (Annex, room 2), needed by 5:45 today\n\nI’m trying to print tonight’s class list from laptop 4. Since 3:40 today, it says “Printer not found.” It worked on Tuesday. Laptop 5, next to it, prints normally. I restarted laptop 4 once, and I got the same message. My class starts at 6:00, so I need the list by 5:45.",
-              label:"Example: ticket B"
+              ex:"Subject: Can’t print class lists on laptop 4 (room 2), needed by 5:45 today\n\nI’m trying to print tonight’s class list from laptop 4. Since 3:40 today, it says “Printer not found.” It worked on Tuesday. Laptop 5, next to it, prints normally. I restarted laptop 4 once, and I got the same message. My class starts at 6:00, so I need the list by 5:45.",
+              label:"Invented example: ticket B"
             },
-            "Ticket B isn’t written by a technical person. It has no technical words. But Grace already knows a lot: the printer works, the room’s network works, and the trouble is on one laptop."
+            "Ticket B isn’t written by a technical person. It has no technical words. But you already know a lot: the printer works, the room’s network works, and the trouble is on one laptop."
           ]
         },
         {
@@ -701,14 +701,14 @@ ICA.addUnit({
           body:[
             "Unit 7 of Digital Foundations has a full list for asking anyone for help ({{getting-help}}). At work, these six answers are usually enough:",
             {
-              fig:"<svg viewBox=\"0 0 340 348\"><defs><marker id=\"t6f-u7l2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">Ticket 0212: Can’t print class lists</text><rect class=\"d-gold\" x=\"10\" y=\"30\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"56.5\" text-anchor=\"middle\">Trying to</text><rect class=\"d-soft\" x=\"124\" y=\"30\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"49\" text-anchor=\"start\">print tonight’s list</text><text class=\"s\" x=\"134\" y=\"66\" text-anchor=\"start\">for my 6:00 class</text><rect class=\"d-rose\" x=\"10\" y=\"80\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"106.5\" text-anchor=\"middle\">Happened</text><rect class=\"d-soft\" x=\"124\" y=\"80\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"99\" text-anchor=\"start\">message: “Printer not found”</text><text class=\"s\" x=\"134\" y=\"116\" text-anchor=\"start\">(photo attached)</text><rect class=\"d-lup\" x=\"10\" y=\"130\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"156.5\" text-anchor=\"middle\">Where</text><rect class=\"d-soft\" x=\"124\" y=\"130\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"157\" text-anchor=\"start\">laptop 4, Annex room 2</text><rect class=\"d-lup\" x=\"10\" y=\"180\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"206.5\" text-anchor=\"middle\">Since when</text><rect class=\"d-soft\" x=\"124\" y=\"180\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"199\" text-anchor=\"start\">today, 3:40 p.m.</text><text class=\"s\" x=\"134\" y=\"216\" text-anchor=\"start\">It worked on Tuesday</text><rect class=\"d-sage\" x=\"10\" y=\"230\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"256.5\" text-anchor=\"middle\">Who else</text><rect class=\"d-soft\" x=\"124\" y=\"230\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"257\" text-anchor=\"start\">laptop 5, next to it, prints</text><rect class=\"d-sage\" x=\"10\" y=\"280\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"306.5\" text-anchor=\"middle\">Tried, needed</text><rect class=\"d-soft\" x=\"124\" y=\"280\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"299\" text-anchor=\"start\">restarted once, same message</text><text class=\"s\" x=\"134\" y=\"316\" text-anchor=\"start\">I need the list by 5:45</text><text class=\"s\" x=\"170\" y=\"342\" text-anchor=\"middle\">Six answers that save a day of questions</text></svg>",
-              alt:"A sample ticket with six labeled parts. Title: Can’t print class lists. Trying to: print tonight’s list for my 6:00 class. Happened: message, Printer not found, photo attached. Where: laptop 4, Annex room 2. Since when: today, 3:40 p.m., it worked on Tuesday. Who else: laptop 5, next to it, prints. Tried, needed: restarted once, same message; I need the list by 5:45.",
+              fig:"<svg viewBox=\"0 0 340 348\"><defs><marker id=\"t6f-u7l2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">Ticket 0212: Can’t print class lists</text><rect class=\"d-gold\" x=\"10\" y=\"30\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"56.5\" text-anchor=\"middle\">Trying to</text><rect class=\"d-soft\" x=\"124\" y=\"30\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"49\" text-anchor=\"start\">print tonight’s list</text><text class=\"s\" x=\"134\" y=\"66\" text-anchor=\"start\">for my 6:00 class</text><rect class=\"d-rose\" x=\"10\" y=\"80\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"106.5\" text-anchor=\"middle\">Happened</text><rect class=\"d-soft\" x=\"124\" y=\"80\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"99\" text-anchor=\"start\">message: “Printer not found”</text><text class=\"s\" x=\"134\" y=\"116\" text-anchor=\"start\">(photo attached)</text><rect class=\"d-lup\" x=\"10\" y=\"130\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"156.5\" text-anchor=\"middle\">Where</text><rect class=\"d-soft\" x=\"124\" y=\"130\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"157\" text-anchor=\"start\">laptop 4, room 2</text><rect class=\"d-lup\" x=\"10\" y=\"180\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"206.5\" text-anchor=\"middle\">Since when</text><rect class=\"d-soft\" x=\"124\" y=\"180\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"199\" text-anchor=\"start\">today, 3:40 p.m.</text><text class=\"s\" x=\"134\" y=\"216\" text-anchor=\"start\">It worked on Tuesday</text><rect class=\"d-sage\" x=\"10\" y=\"230\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"256.5\" text-anchor=\"middle\">Who else</text><rect class=\"d-soft\" x=\"124\" y=\"230\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"257\" text-anchor=\"start\">laptop 5, next to it, prints</text><rect class=\"d-sage\" x=\"10\" y=\"280\" width=\"108\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"64\" y=\"306.5\" text-anchor=\"middle\">Tried, needed</text><rect class=\"d-soft\" x=\"124\" y=\"280\" width=\"206\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text class=\"s\" x=\"134\" y=\"299\" text-anchor=\"start\">restarted once, same message</text><text class=\"s\" x=\"134\" y=\"316\" text-anchor=\"start\">I need the list by 5:45</text><text class=\"s\" x=\"170\" y=\"342\" text-anchor=\"middle\">Six answers that save a day of questions</text></svg>",
+              alt:"A sample ticket with six labeled parts. Title: Can’t print class lists. Trying to: print tonight’s list for my 6:00 class. Happened: message, Printer not found, photo attached. Where: laptop 4, room 2. Since when: today, 3:40 p.m., it worked on Tuesday. Who else: laptop 5, next to it, prints. Tried, needed: restarted once, same message; I need the list by 5:45.",
               cap:"Two parts are special to workplaces: who else has the problem, and when you need the result."
             },
             {
               list:[
                 "**Copy the message exactly.** “It gave some error” could be a thousand things. “Printer not found” is one.",
-                "**Give the steps if you can.** “I opened the list, chose Print, chose Annex-2, and the message appeared.” Write them as you do it a second time.",
+                "**Give the steps if you can.** “I opened the list, chose Print, chose Room-2, and the message appeared.” Write them as you do it a second time.",
                 "**Say when it last worked.** It tells the reader where to start looking.",
                 "**Say what you can’t do.** “I can’t print the list” is a fact. “The system is useless” is a feeling, even if it’s a fair one."
               ]
@@ -717,16 +717,16 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 1: help Yusuf write it",
+          h:"Your turn 1: help someone write it",
           body:[
             {h:"Your turn 1"},
-            "Yusuf sends this from his phone: “Slotkeeper is DOWN and the whole weekend will be a disaster!!!” Grace calls him and hears these facts:",
+            "The community center’s events coordinator sends this from a phone: “The booking system is DOWN and the whole weekend will be a disaster!!!” You call back and hear these facts:",
             {
               list:[
-                "He was adding a room for Saturday’s spring market, in the booking system Slotkeeper.",
-                "He clicked Save and saw “You don’t have permission to edit this booking.”",
-                "It happened today at 11:15, on his own laptop. He tried twice.",
-                "He can see all the other bookings. Another coordinator added a room this morning without trouble.",
+                "The coordinator was adding a room for Saturday’s spring market, in the booking system.",
+                "After a click on Save, the screen said “You don’t have permission to edit this booking.”",
+                "It happened today at 11:15, on the coordinator’s own laptop, two times.",
+                "All the other bookings are visible. Another coordinator added a room this morning without trouble.",
                 "The market starts at 9:00 on Saturday, and the room must be booked by Friday noon."
               ]
             },
@@ -735,16 +735,16 @@ ICA.addUnit({
               tool:"draft",
               task:"t6u7-l2-s1",
               words:[50, 110],
-              textLabel:"What Yusuf told Grace",
-              t:"Your turn 1: Yusuf’s ticket",
-              prompt:"Write the ticket that Yusuf could send next time. Give it a subject line, and use the six answers. Leave out guesses and exclamation marks.",
-              text:"**Facts from the phone call**\n\nTrying to: add a room for Saturday’s spring market in Slotkeeper.\n\nMessage after clicking Save: “You don’t have permission to edit this booking.”\n\nToday, 11:15, on his own laptop. He tried twice.\n\nHe can see all other bookings. Another coordinator added a room this morning.\n\nThe market starts Saturday at 9:00. The room must be booked by Friday noon.",
+              textLabel:"What the coordinator told you",
+              t:"Your turn 1: the coordinator’s ticket",
+              prompt:"Write the ticket that the coordinator could send next time. Give it a subject line, and use the six answers. Leave out guesses and exclamation marks.",
+              text:"**Facts from the phone call (invented)**\n\nTrying to: add a room for Saturday’s spring market in the booking system.\n\nMessage after clicking Save: “You don’t have permission to edit this booking.”\n\nToday, 11:15, on the coordinator’s own laptop, two times.\n\nAll other bookings are visible. Another coordinator added a room this morning.\n\nThe market starts Saturday at 9:00. The room must be booked by Friday noon.",
               rubric:[
                 "The subject line names the system and the problem",
                 "The exact message is there, in quotation marks",
                 "It says when, where and who else",
                 "It says what is needed, and by when",
-                "It has no guesses, such as “Slotkeeper is down”"
+                "It has no guesses, such as “the system is down”"
               ]
             },
             "Write it in the Writing Lab or on paper. Then compare it with the next part."
@@ -754,17 +754,17 @@ ICA.addUnit({
           h:"Check Your turn 1",
           body:[
             {
-              ex:"Subject: Slotkeeper won’t let me edit the spring market booking (needed by Friday noon)\n\nI’m trying to add a room to Saturday’s spring market. When I click Save, it says “You don’t have permission to edit this booking.” It happened twice today, at about 11:15, on my own laptop. I can see all the other bookings, and another coordinator added a room this morning. The market starts at 9:00 on Saturday, so I need the room booked by Friday noon.",
+              ex:"Subject: Booking system won’t let me edit the spring market booking (needed by Friday noon)\n\nI’m trying to add a room to Saturday’s spring market. When I click Save, it says “You don’t have permission to edit this booking.” It happened twice today, at about 11:15, on my own laptop. I can see all the other bookings, and another coordinator added a room this morning. The market starts at 9:00 on Saturday, so I need the room booked by Friday noon.",
               label:"Model answer"
             },
-            "Notice what disappeared. Slotkeeper was never down: Yusuf could open it, and his coworker could use it. The real problem is much smaller. One person can’t edit one booking.",
-            "With the first message, Grace might have called the supplier. With this one, she checks who owns the booking. It takes two clicks."
+            "Notice what disappeared. The system was never down: the coordinator could open it, and another coordinator could use it. The real problem is much smaller. One person can’t edit one booking.",
+            "With the first message, you might have called the supplier. With this one, you check who owns the booking. It takes two clicks."
           ]
         },
         {
           h:"Reading a ticket: fact, feeling, guess",
           body:[
-            "Now change sides. You are Grace, and a message arrives with everything mixed together. Read it three times, with three different questions.",
+            "Now practice the reading side. A message arrives at your help desk with everything mixed together. Read it three times, with three different questions.",
             {
               table:[
                 ["Look for", "Example", "What to do with it"],
@@ -773,7 +773,7 @@ ICA.addUnit({
                 ["**Guesses:** what they think the cause is", "“The server is down.”", "Keep it as a clue. Don’t treat it as true"]
               ]
             },
-            "Guesses need care in both directions. “The server is down” often means “something didn’t open.” But people know their own work. If Mei-Ling in finance says that a total looks wrong, take it seriously. She has seen that report every month for years.",
+            "Guesses need care in both directions. “The server is down” often means “something didn’t open.” But people know their own work. If someone in finance says that a total looks wrong, take it seriously. That person may have seen the same report every month for years.",
             {
               tip:"Look for the hidden deadline. It is often in the angriest sentence: “I have a class!!” means “I need this before my class.”"
             }
@@ -786,7 +786,7 @@ ICA.addUnit({
             "Find two facts, one feeling and one guess in this message. Then write the one question that you would ask first.",
             {
               ex:"I am honestly losing patience. Somebody clearly deleted my photos of the summer party. The folder is there but it’s EMPTY. I opened it last Friday and everything was fine. I promised the pictures to the families.",
-              label:"The message"
+              label:"Invented example: an angry message"
             }
           ]
         },
@@ -841,7 +841,7 @@ ICA.addUnit({
                 ["Mistake", "Better"],
                 ["Subject line: “Help” or “Problem”", "“Can’t open the March invoice folder”"],
                 ["“It doesn’t work”", "What you did, and what happened instead"],
-                ["Telling IT the solution: “Reinstall Slotkeeper”", "Tell them the problem. The solution may be easier"],
+                ["Telling IT the solution: “Reinstall the calendar”", "Tell them the problem. The solution may be easier"],
                 ["Waiting a week, then writing “This has never worked”", "Report it on the first day, with the date"]
               ]
             },
@@ -855,10 +855,10 @@ ICA.addUnit({
           id:"t6u7-l2-x1",
           after:1,
           type:"spot",
-          q:"Tap the parts of this ticket that give Grace a **fact she can use**.",
+          q:"Tap the parts of this ticket that give you a **fact you can use**.",
           ask:"is a useful fact",
           parts:[
-            {t:"Everything is a mess today.", flag:false, why:"It shows how the person feels, but Grace can’t test it."},
+            {t:"Everything is a mess today.", flag:false, why:"It shows how the person feels, but you can’t test it."},
             " ",
             {
               t:"When I open the April budget, I see “File is locked for editing.”",
@@ -866,7 +866,7 @@ ICA.addUnit({
               why:"An action and an exact message. This is the best part of the ticket."
             },
             " ",
-            {t:"It started at about 10:00 this morning.", flag:true, why:"A start time lets Grace ask what changed around 10:00."},
+            {t:"It started at about 10:00 this morning.", flag:true, why:"A start time lets you ask what changed around 10:00."},
             " ",
             {t:"I bet it’s that new update.", flag:false, why:"This is a guess. It may be right, and it needs a test."},
             " ",
@@ -914,19 +914,19 @@ ICA.addUnit({
             {t:"“I’m embarrassed to ask this again.”", b:1, why:"It’s worth one kind sentence in the reply."},
             {t:"“My phone gets the page, and my laptop doesn’t.”", b:0, why:"Two tests with two results. Very useful."},
             {t:"“It must be a virus.”", b:2, why:"Many things look like a virus and aren’t. Keep it as a clue."},
-            {t:"“This is ruining my week.”", b:1, why:"It’s real, and it isn’t something that Grace can test."}
+            {t:"“This is ruining my week.”", b:1, why:"It’s real, and it isn’t something that you can test."}
           ]
         },
         {
           id:"t6u7-l2-x5",
           after:2,
           type:"order",
-          q:"Ana writes the steps that lead to her printing problem. Put them in order.",
+          q:"A teacher writes the steps that lead to a printing problem. Put them in order.",
           items:[
             {t:"I sign in to laptop 4", why:"The starting point tells the reader which computer to use."},
-            {t:"I open tonight’s class list", why:"This is the file that she wants to print."},
+            {t:"I open tonight’s class list", why:"This is the file that the teacher wants to print."},
             {t:"I choose File, then Print", why:"This is the action before the fault."},
-            {t:"I choose the printer called Annex-2", why:"The choice of printer may be important."},
+            {t:"I choose the printer called Room-2", why:"The choice of printer may be important."},
             {t:"The message “Printer not found” appears", why:"The result comes last, in its exact words."}
           ]
         },
@@ -934,25 +934,25 @@ ICA.addUnit({
           id:"t6u7-l2-x6",
           after:8,
           type:"mcq",
-          q:"Víctor wants to attach a screenshot to his ticket. It shows an error message above a list of 30 children’s names and phone numbers. What should he do?",
+          q:"You need help, and you want to attach a screenshot to your ticket. It shows an error message above a list of 30 children’s names and phone numbers. What should you do?",
           options:[
             {
               t:"Attach it, because the help desk works for the same organization",
               why:"Tickets are read by many people and kept for a long time. The names aren’t needed."
             },
-            {t:"Describe the screen in general words and leave out the message", why:"The exact message is the part that Grace needs."},
+            {t:"Describe the screen in general words and leave out the message", why:"The exact message is the part that the help desk needs."},
             {
-              t:"Send it to Grace’s private phone, so it stays out of the system",
+              t:"Send it to a support worker’s private phone, so it stays out of the system",
               why:"That moves the children’s details to a place that nobody controls."
             },
-            {t:"Crop it so that only the message shows", ok:true, why:"Grace gets what she needs, and the children’s details stay private."}
+            {t:"Crop it so that only the message shows", ok:true, why:"The help desk gets what it needs, and the children’s details stay private."}
           ]
         },
         {
           id:"t6u7-l2-x7",
           after:5,
           type:"explain",
-          q:"Grace’s cousin starts a job in support and says, “People always tell me the wrong cause. I’ve stopped reading that part.” Explain why a guess is still worth reading.",
+          q:"A friend starts a job in support and says, “People always tell me the wrong cause. I’ve stopped reading that part.” Explain why a guess is still worth reading.",
           size:"3–4 sentences",
           model:"You’re right that you shouldn’t trust the guess. But it often hides a fact. When someone says “it’s because of the new update,” you’ve learned that something changed, and maybe when. People also know their own work well, so if they say a number looks wrong, it probably does. Write the guess down as a clue, and then test it.",
           points:[
@@ -1072,7 +1072,7 @@ ICA.addUnit({
               alt:"Four pairs of boxes. If one person has the problem on one device only, look first at that device or its settings. If one person has it on every device, look at their account or permissions. If everyone in one room or building has it, look at what they share: Wi-Fi, cable or power. If everyone in every building has it, look at the service itself or its supplier.",
               cap:"This tells you where to look first. It doesn’t prove the cause."
             },
-            "At Millbrook, Slotkeeper won’t open for Mei-Ling. Grace asks one thing: “Could you try it on your phone, with mobile data?” If it opens there, her account and Slotkeeper are both fine. The problem is in her computer or in the building’s network. That is half of the search, done in one minute."
+            "Here is an invented example. A booking system won’t open for a coworker in finance. You ask one thing: “Could you try it on your phone, with mobile data?” If it opens there, the coworker’s account and the booking system are both fine. The problem is in the work computer or in the building’s network. That is half of the search, done in one minute."
           ]
         },
         {
@@ -1119,10 +1119,10 @@ ICA.addUnit({
           h:"Your turn 1: choose the next question",
           body:[
             {h:"Your turn 1"},
-            "Ibrahim teaches accounting at The Annex. He calls Grace ten minutes before class.",
+            "**Practice case (invented):** you work at the help desk of a community center with three buildings. An accounting teacher calls you from the classroom building, ten minutes before class.",
             {
-              ex:"**Ibrahim:** Slotkeeper says I have no classes. The whole evening list is empty!\n\n**Grace:** That’s a bad surprise. Can you see it on your phone?\n\n**Ibrahim:** Wait… yes. On my phone, it’s all there.\n\n**Grace:** Good. So your classes are safe. Which computer are you on?\n\n**Ibrahim:** Laptop 7. The teacher next door has laptop 8, and hers is fine.",
-              label:"The call"
+              ex:"**Teacher:** The booking system says I have no classes. The whole evening list is empty!\n\n**You:** That’s a bad surprise. Can you see it on your phone?\n\n**Teacher:** Wait… yes. On my phone, it’s all there.\n\n**You:** Good. So your classes are safe. Which computer are you on?\n\n**Teacher:** Laptop 7. The teacher next door has laptop 8, and hers is fine.",
+              label:"Invented example: the call"
             },
             "Answer three questions. What do you now know is working? Where is the problem? What would you ask next?"
           ]
@@ -1132,13 +1132,13 @@ ICA.addUnit({
           body:[
             {
               list:[
-                "**Working:** Ibrahim’s account and Slotkeeper (his phone shows the list), and the room’s network (laptop 8 is fine).",
+                "**Working:** the teacher’s account and the booking system (the phone shows the list), and the room’s network (laptop 8 is fine).",
                 "**Where:** on laptop 7. It is one person on one device.",
                 "**Next question:** “When did it last work on laptop 7?” or “Can you read me everything at the top of the page?”"
               ]
             },
-            "Grace asks the second one. Ibrahim reads slowly: “Filter: Station Road only.” The person who used laptop 7 that afternoon had chosen one building, and the browser remembered it. Ibrahim’s classes are at The Annex, so the list was empty. One click brings them back.",
-            "Look at what Grace did first. Before anything technical, she told him that his classes were safe. She could say so because she had tested it."
+            "You ask the second one. The teacher reads slowly: “Filter: main building only.” The person who used laptop 7 that afternoon had chosen one building, and the browser remembered it. This teacher’s classes are in the classroom building, so the list was empty. One click brings them back.",
+            "Look at the order of the call. You said that the classes were safe before you looked for the cause. You could say so because the phone had just shown it."
           ]
         },
         {
@@ -1156,9 +1156,9 @@ ICA.addUnit({
             "Use the picture from this lesson. For each report, write where you would look first.",
             {
               ol:[
-                "Yusuf can’t open the volunteer folder on his laptop, his phone or the front desk computer. His coworkers can.",
+                "A coordinator can’t open the volunteer folder on a laptop, a phone or the front desk computer. Other coworkers can.",
                 "Nobody in the youth club can get online. The café, in the same building, is fine.",
-                "The Millbrook website is down for staff, for visitors at home, and for Rafael’s sister in another country."
+                "The center’s website is down for staff, for visitors at home, and for somebody’s sister in another country."
               ]
             }
           ]
@@ -1169,13 +1169,13 @@ ICA.addUnit({
             {
               table:[
                 ["Report", "Look first at", "Why"],
-                ["1 Yusuf’s folder", "His account or permissions", "The problem follows the person from device to device"],
+                ["1 The volunteer folder", "The coordinator’s account or permissions", "The problem follows the person from device to device"],
                 [
                   "2 The youth club",
                   "What that room shares: its Wi-Fi equipment or cable",
                   "Same building, one area. The building’s internet works"
                 ],
-                ["3 The website", "The website’s own service or its supplier", "It fails everywhere, so Millbrook’s own network isn’t the cause"]
+                ["3 The website", "The website’s own service or its supplier", "It fails everywhere, so the center’s own network isn’t the cause"]
               ]
             },
             "These are first places to look. If the first test says no, go to the next suspect. A test that says no has still taught you something."
@@ -1231,13 +1231,13 @@ ICA.addUnit({
           type:"match",
           q:"Match each report with the best place to look first.",
           pairs:[
-            ["Only Mei-Ling, and only on her work laptop", "Settings or programs on that laptop", "One person, one device."],
-            ["Only Mei-Ling, on her laptop, phone and tablet", "Her account", "The trouble follows her, so it isn’t the device."],
+            ["Only one coworker, and only on a work laptop", "Settings or programs on that laptop", "One person, one device."],
+            ["Only one coworker, on a laptop, a phone and a tablet", "The coworker’s account", "The trouble follows the person, so it isn’t the device."],
             ["Everyone on the second floor", "The network equipment on that floor", "They share something that other floors don’t."],
             [
-              "Every customer of the booking system, in many towns",
+              "Every customer of a booking system, in many towns",
               "The company that runs the system",
-              "Nothing at Millbrook could cause that."
+              "Nothing in one customer’s building could cause that."
             ]
           ]
         },
@@ -1272,7 +1272,7 @@ ICA.addUnit({
           id:"t6u7-l3-x5",
           after:5,
           type:"order",
-          q:"Grace’s coworker sees a strange message. The program still responds. Put the careful steps in order.",
+          q:"A coworker sees a strange message. The program still responds. Put the careful steps in order.",
           items:[
             {t:"Copy or photograph the exact message", why:"The message may disappear after a restart."},
             {t:"Save any open work", why:"A restart can lose unsaved changes."},
@@ -1285,14 +1285,14 @@ ICA.addUnit({
           id:"t6u7-l3-x6",
           after:8,
           type:"mcq",
-          q:"Three printers stopped on Tuesday, the morning after an update. Grace thinks the update is the cause. Which test could prove her wrong?",
+          q:"Three printers stopped on Tuesday, the morning after an update. You think the update is the cause. Which test could prove you wrong?",
           options:[
-            {t:"Read the update’s web page to see how large it was", why:"The size tells her nothing about these printers."},
+            {t:"Read the update’s web page to see how large it was", why:"The size tells you nothing about these printers."},
             {t:"Print from a computer that didn’t get the update", ok:true, why:"If that fails too, the update can’t be the whole cause."},
             {t:"Ask the three people if they also blame the update", why:"Three opinions aren’t a test."},
             {
               t:"Install the update again on the same three computers",
-              why:"If it still fails, she can’t tell whether the update was ever the cause."
+              why:"If it still fails, you can’t tell whether the update was ever the cause."
             }
           ]
         },
@@ -1321,7 +1321,7 @@ ICA.addUnit({
               "Write the five questions from this lesson, and answer them as you would have on the first day.",
               "Mark the answer that pointed to the cause.",
               "Write one test that would have checked the idea.",
-              "If you can’t remember a problem, use Ibrahim’s laptop 7."
+              "If you can’t remember a problem, use the teacher’s laptop 7 from this lesson."
             ],
             write:"The problem… What happened… Who else, and where it worked… When it last worked… What changed… What I saw… The question that helped most… A test…"
           }
@@ -1425,18 +1425,18 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Example: Mei-Ling and the read-only file",
+          h:"Example: the read-only file",
           body:[
-            "Mei-Ling Chen works in finance. She is excellent with numbers, and she wants to finish a report. Her file opens, but she can’t change it. Here are two answers to the same question.",
+            "Here is an invented example. Someone in finance is excellent with numbers and wants to finish a report. The file opens, but it can’t be changed. The help desk could answer in two ways.",
             {
               ex:"“It’s a lock file issue. Another session has the workbook open with write access, so you’re getting a read-only instance. You just need to wait till the handle is released.”",
-              label:"Example: correct, and no help"
+              label:"Invented example: correct, and no help"
             },
             {
-              ex:"“Your report is fine, and nothing is lost. The program lets only one person change this file at a time, like a library book that someone has borrowed. Rafael’s computer has it now. I’ll ask him to close it, and you should be able to type in about five minutes.”",
-              label:"Example: the same facts in three steps"
+              ex:"“Your report is fine, and nothing is lost. The program lets only one person change this file at a time, like a library book that someone has borrowed. The director’s computer has it now. I’ll ask the director to close it, and you should be able to type in about five minutes.”",
+              label:"Invented example: the same facts in three steps"
             },
-            "The second answer isn’t simplified until it’s wrong. It says what is happening, who has the file, and when it will change. Mei-Ling can explain it to a coworker next week, and that is a good test of any explanation."
+            "The second answer isn’t simplified until it’s wrong. It says what is happening, who has the file, and when it will change. The listener can explain it to a coworker next week, and that is a good test of any explanation."
           ]
         },
         {
@@ -1452,29 +1452,29 @@ ICA.addUnit({
                 ["“You should have saved it.”", "“This is your fault.”", "“Let’s see if there’s an older copy.”"]
               ]
             },
-            "The opposite mistake is talking to an adult as if they were a child. A slow, sweet voice and “Well done!” for a mouse click can sting as much as “obviously.” Mei-Ling doesn’t need praise. She needs her file."
+            "The opposite mistake is talking to an adult as if they were a child. A slow, sweet voice and “Well done!” for a mouse click can sting as much as “obviously.” An expert in finance doesn’t need praise. They need their file."
           ]
         },
         {
           h:"Your turn 1: rewrite an answer",
           body:[
             {h:"Your turn 1"},
-            "A coworker who has left the center wrote this answer to Yusuf. The facts are correct. Rewrite it in three steps, in 40 to 80 words.",
+            "A coworker’s mailbox is full, and this answer is in the ticket. The facts are correct. Rewrite it in three steps, in 40 to 80 words.",
             {
               ex:"“Your mailbox has hit its quota, so inbound mail is bouncing. Obviously you need to archive or purge. Just sort by size and get rid of the big stuff.”",
-              label:"The old answer"
+              label:"Invented example: the first answer"
             },
-            "Two facts to help you: a full mailbox can’t receive new messages, and the people who wrote to Yusuf got a notice that their mail wasn’t delivered. His old messages are safe."
+            "Two facts to help you: a full mailbox can’t receive new messages, and the people who wrote to the coworker got a notice that their mail wasn’t delivered. The old messages are safe."
           ]
         },
         {
           h:"Check Your turn 1",
           body:[
             {
-              ex:"“Hi Yusuf, your old emails are all safe, but new ones can’t reach you at the moment. Your mailbox is full, like a box at the front door that nobody has emptied. People who wrote to you since this morning got a note saying so. To make space, sort your mail by size and delete the largest ones that you don’t need. Shall we do it together at 2:00? It should take about ten minutes.”",
+              ex:"“Hi! Your old emails are all safe, but new ones can’t reach you at the moment. Your mailbox is full, like a box at the front door that nobody has emptied. People who wrote to you since this morning got a note saying so. To make space, sort your mail by size and delete the largest ones that you don’t need. Shall we do it together at 2:00? It should take about ten minutes.”",
               label:"Model answer"
             },
-            "Check your own version. Does it start with what is safe? Is there a picture? Does Yusuf know what to do, and when? Did *obviously* and *just* disappear?"
+            "Check your own version. Does it start with what is safe? Is there a picture? Does the coworker know what to do, and when? Did *obviously* and *just* disappear?"
           ]
         },
         {
@@ -1519,15 +1519,15 @@ ICA.addUnit({
               lab:"speak",
               task:"t6u7-l4-s1",
               t:"Your turn 2: the door card",
-              prompt:"Explain the problem on the card to Yusuf in about 40 seconds. Say what it means for him, give a simple picture, and say what happens next and when. He is standing outside in the rain.",
+              prompt:"Explain the problem on the card to a coworker in about 40 seconds. Say what it means for them, give a simple picture, and say what happens next and when. Your coworker is standing outside in the rain.",
               seconds:40,
               textLabel:"Your card",
-              text:"**The situation:** Yusuf’s new staff card doesn’t open the door of Station Road.\n\n**Facts you know:**\n\n- The card is fine. It was added to the list of cards this morning.\n\n- Each door keeps its own copy of the list. The door at Station Road hasn’t received the new copy yet.\n\n- Lucía is inside, in the café, and can open the door now.\n\n- Tomasz will send the new list again. It should work by 10:30.",
+              text:"**The situation (invented):** A coworker’s new staff card doesn’t open the door of the café building.\n\n**Facts you know:**\n\n- The card is fine. It was added to the list of cards this morning.\n\n- Each door keeps its own copy of the list. This door hasn’t received the new copy yet.\n\n- The café manager is inside, and can open the door now.\n\n- Your manager will send the new list again. It should work by 10:30.",
               rubric:[
-                "I said first how he can get in now",
+                "I said first how my coworker can get in now",
                 "I explained the cause with a picture or in plain words",
                 "I said when the card should work",
-                "I used no words that he would have to look up",
+                "I used no words that my coworker would have to look up",
                 "My voice sounded friendly, and not like a teacher’s"
               ]
             }
@@ -1537,10 +1537,10 @@ ICA.addUnit({
           h:"Check Your turn 2",
           body:[
             {
-              ex:"“Hi Yusuf! Lucía is in the café, and she’s coming to let you in. There’s nothing wrong with your card. Each door has its own guest list, and that door still has yesterday’s list, so it doesn’t know you yet. Tomasz is sending the new list now, and your card should work by 10:30. If it doesn’t, call me, and I’ll come over.”",
+              ex:"“Hi! The café manager is inside, and is coming to let you in. There’s nothing wrong with your card. Each door has its own guest list, and that door still has yesterday’s list, so it doesn’t know you yet. My manager is sending the new list now, and your card should work by 10:30. If it doesn’t, call me, and I’ll come over.”",
               label:"Model answer"
             },
-            "The first sentence gets him out of the rain. That is step 1. The guest list is the picture, and it is close to what really happens."
+            "The first sentence gets your coworker out of the rain. That is step 1. The guest list is the picture, and it is close to what really happens."
           ]
         },
         {
@@ -1618,10 +1618,10 @@ ICA.addUnit({
           id:"t6u7-l4-x3",
           after:2,
           type:"order",
-          q:"Put Grace’s message in the best order for a worried coworker.",
+          q:"Put this help desk message in the best order for a worried coworker.",
           items:[
             {t:"Your photos are safe.", why:"The biggest fear gets the first answer."},
-            {t:"You can’t add new ones this morning.", why:"Then she says what it means for today."},
+            {t:"You can’t add new ones this morning.", why:"Then you say what it means for today."},
             {t:"The shared space is full, like a cupboard with no free shelf.", why:"A picture explains the cause in one line."},
             {t:"I’m making more room now.", why:"Next comes the action."},
             {t:"Please try again at 11:00.", why:"A time tells the person when to come back."}
@@ -1646,19 +1646,19 @@ ICA.addUnit({
           id:"t6u7-l4-x5",
           after:4,
           type:"spot",
-          q:"Grace drafted this message to Ibrahim. Tap the parts that could make him feel stupid.",
+          q:"You drafted this message to a teacher. Tap the parts that could make the teacher feel stupid.",
           ask:"talks down",
           parts:[
-            {t:"Hi Ibrahim, your class files are all safe.", flag:false, why:"This is a good start. It answers the first worry."},
+            {t:"Hi, your class files are all safe.", flag:false, why:"This is a good start. It answers the first worry."},
             " ",
-            {t:"As I already explained,", flag:true, why:"It says “you didn’t listen.” She can leave it out."},
+            {t:"As I already explained,", flag:true, why:"It says “you didn’t listen.” You can leave it out."},
             " ",
             {t:"the projector and the laptop have to use the same screen setting.", flag:false, why:"This is a clear cause in plain words."},
             " ",
             {
               t:"You simply press two keys, which is really easy.",
               flag:true,
-              why:"If it were easy for him, he wouldn’t have written. Name the two keys."
+              why:"If it were easy for the teacher, there would be no ticket. Name the two keys."
             },
             " ",
             {
@@ -1674,7 +1674,7 @@ ICA.addUnit({
           id:"t6u7-l4-x6",
           after:8,
           type:"mcq",
-          q:"A coworker calls and shouts, “My presentation is gone, and I’m on stage in 20 minutes!” What should Grace say first?",
+          q:"A coworker calls and shouts, “My presentation is gone, and I’m on stage in 20 minutes!” What should you say first?",
           options:[
             {
               t:"“Please calm down, because I can’t help you when you’re like this.”",
@@ -1806,10 +1806,10 @@ ICA.addUnit({
                 ["Check", "How do you know that it worked?"]
               ]
             },
-            "This is Grace’s note about laptop 7, from lesson 3:",
+            "Here is an invented example. A teacher’s class list was empty on one shared laptop, and the help desk found out why:",
             {
-              ex:"**Title:** Slotkeeper shows no classes (empty list) on a shared laptop\n\n**Symptom:** The teacher’s list is empty on one laptop. The same teacher sees the classes on a phone.\n\n**Cause:** The person before them chose one building in the filter. The browser remembers it.\n\n**Fix:** 1. Look for “Filter” at the top of the list. 2. Choose “All buildings.” 3. Reload the page.\n\n**Check:** The teacher sees tonight’s class.\n\n**Written by** Grace, February 9. **Seen:** 1 time.",
-              label:"Example: a fix note"
+              ex:"**Title:** Booking system shows no classes (empty list) on a shared laptop\n\n**Symptom:** The teacher’s list is empty on one laptop. The same teacher sees the classes on a phone.\n\n**Cause:** The person before them chose one building in the filter. The browser remembers it.\n\n**Fix:** 1. Look for “Filter” at the top of the list. 2. Choose “All buildings.” 3. Reload the page.\n\n**Check:** The teacher sees tonight’s class.\n\n**Written by** the help desk, February 9. **Seen:** 1 time.",
+              label:"Invented example: a fix note"
             },
             "The title uses the words that a teacher would use. Next time, somebody will search for “no classes.” Nobody will search for “persistent filter state.” When many notes like this are collected in one searchable place, you have a [[knowledge-base|knowledge base]]."
           ]
@@ -1832,12 +1832,12 @@ ICA.addUnit({
           h:"Your turn 1: repair a note",
           body:[
             {h:"Your turn 1"},
-            "Grace finds this note from two years ago:",
+            "You work at a help desk, and you find this note from two years ago:",
             {
-              ex:"“Projector room 2. Same as last time. Did the usual, OK now. Password is on the yellow paper. (Ana again!!)”",
-              label:"The old note"
+              ex:"“Projector room 2. Same as last time. Did the usual, OK now. Password is on the yellow paper. (Same teacher again!!)”",
+              label:"Invented example: the old note"
             },
-            "She asks Tomasz, and he remembers. The projector showed “No signal.” The cable behind it had worked loose, because people move the table. He pushed the cable in, turned the projector off and on, and saw the laptop’s picture. The yellow paper is still there.",
+            "You ask your manager, who remembers it. The projector showed “No signal.” The cable behind it had worked loose, because people move the table. Your manager pushed the cable in, turned the projector off and on, and saw the laptop’s picture. The yellow paper is still there.",
             "Write a better note with four parts. Then say what should happen to the yellow paper."
           ]
         },
@@ -1845,10 +1845,10 @@ ICA.addUnit({
           h:"Check Your turn 1",
           body:[
             {
-              ex:"**Title:** Projector says “No signal” (Annex, room 2)\n\n**Symptom:** The projector is on and shows “No signal.” The laptop works.\n\n**Cause:** The cable behind the projector works loose when the table is moved.\n\n**Fix:** 1. Push the cable in at both ends. 2. Turn the projector off and on.\n\n**Check:** The laptop’s picture is on the wall.\n\n**Idea:** Fasten the cable to the wall, so it stops happening.",
+              ex:"**Title:** Projector says “No signal” (room 2)\n\n**Symptom:** The projector is on and shows “No signal.” The laptop works.\n\n**Cause:** The cable behind the projector works loose when the table is moved.\n\n**Fix:** 1. Push the cable in at both ends. 2. Turn the projector off and on.\n\n**Check:** The laptop’s picture is on the wall.\n\n**Idea:** Fasten the cable to the wall, so it stops happening.",
               label:"Model answer"
             },
-            "The yellow paper should be taken away, and the password should be changed, because anyone in the room could have read it. Ana’s name is gone too. She reported a fault, and the table was the cause.",
+            "The yellow paper should be taken away, and the password should be changed, because anyone in the room could have read it. The comment about the teacher is gone too. The teacher reported a fault, and the table was the cause.",
             "The last line is a bonus. A note that is used again and again is a sign that something needs a permanent repair."
           ]
         },
@@ -1859,7 +1859,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 342\"><defs><marker id=\"t6f-u7l5\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"10\" y=\"8\" width=\"196\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"108\" y=\"27\" text-anchor=\"middle\">Could someone be hurt, or</text><text x=\"108\" y=\"44\" text-anchor=\"middle\">data be stolen or lost?</text><path class=\"d-ink\" d=\"M208 31 L236 31\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"222\" y=\"24\" text-anchor=\"middle\">yes</text><rect class=\"d-rose\" x=\"240\" y=\"8\" width=\"90\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"285\" y=\"35.5\" text-anchor=\"middle\">Pass it on</text><path class=\"d-ink\" d=\"M108 56 L108 74\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"120\" y=\"69\" text-anchor=\"start\">no</text><rect class=\"d-gold\" x=\"10\" y=\"76\" width=\"196\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"108\" y=\"95\" text-anchor=\"middle\">Does the fix need rights</text><text x=\"108\" y=\"112\" text-anchor=\"middle\">that I don’t have?</text><path class=\"d-ink\" d=\"M208 99 L236 99\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"222\" y=\"92\" text-anchor=\"middle\">yes</text><rect class=\"d-rose\" x=\"240\" y=\"76\" width=\"90\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"285\" y=\"103.5\" text-anchor=\"middle\">Pass it on</text><path class=\"d-ink\" d=\"M108 124 L108 142\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"120\" y=\"137\" text-anchor=\"start\">no</text><rect class=\"d-gold\" x=\"10\" y=\"144\" width=\"196\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"108\" y=\"163\" text-anchor=\"middle\">Could my change affect</text><text x=\"108\" y=\"180\" text-anchor=\"middle\">many people?</text><path class=\"d-ink\" d=\"M208 167 L236 167\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"222\" y=\"160\" text-anchor=\"middle\">yes</text><rect class=\"d-rose\" x=\"240\" y=\"144\" width=\"90\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"285\" y=\"171.5\" text-anchor=\"middle\">Pass it on</text><path class=\"d-ink\" d=\"M108 192 L108 210\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"120\" y=\"205\" text-anchor=\"start\">no</text><rect class=\"d-gold\" x=\"10\" y=\"212\" width=\"196\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"108\" y=\"231\" text-anchor=\"middle\">Have I used my time limit</text><text x=\"108\" y=\"248\" text-anchor=\"middle\">without a new idea?</text><path class=\"d-ink\" d=\"M208 235 L236 235\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"222\" y=\"228\" text-anchor=\"middle\">yes</text><rect class=\"d-rose\" x=\"240\" y=\"212\" width=\"90\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"285\" y=\"239.5\" text-anchor=\"middle\">Pass it on</text><path class=\"d-ink\" d=\"M108 260 L108 278\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l5)\"/><text class=\"s\" x=\"120\" y=\"273\" text-anchor=\"start\">no</text><rect class=\"d-sage\" x=\"10\" y=\"280\" width=\"196\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"108\" y=\"299\" text-anchor=\"middle\">Keep going,</text><text x=\"108\" y=\"316\" text-anchor=\"middle\">and write notes</text></svg>",
               alt:"A decision flow with four questions. One, could someone be hurt, or data be stolen or lost? Two, does the fix need rights that I don’t have? Three, could my change affect many people? Four, have I used my time limit without a new idea? For each question, yes leads to pass it on. If all the answers are no, keep going and write notes.",
-              cap:"Decide the time limit before you start. Grace’s limit for a normal problem is 30 minutes."
+              cap:"Decide the time limit before you start. This lesson uses 30 minutes for a normal problem."
             },
             "Why a limit? After half an hour without a new idea, it’s easy to repeat the same three steps with more energy.",
             "The first question has no time limit at all. If something looks like a stolen password, call at once. You don’t need proof. A false alarm costs a few minutes."
@@ -1879,11 +1879,11 @@ ICA.addUnit({
               ]
             },
             {
-              ex:"“Mei-Ling can’t open the finance archive on the old file server (MILL-01) since 8:30. Message: “Access denied.” It’s the same on two computers. Other people can open other folders there. I haven’t changed any permissions, because you decide those for the archive. She needs one file for a call at 11:00. I told her that you or I would call by 10:00.”",
-              label:"Example: Grace to Tomasz"
+              ex:"“A coworker in finance can’t open the finance archive on the old file server (FILES-01) since 8:30. Message: “Access denied.” It’s the same on two computers. Other people can open other folders there. I haven’t changed any permissions, because you decide those for the archive. She needs one file for a call at 11:00. I told her that you or I would call by 10:00.”",
+              label:"Invented example: a handover to your manager"
             },
-            "Tomasz sees “same on two computers” and thinks of her account. He can start at once.",
-            "After the handover, Grace has one more job. She tells Mei-Ling who has the problem now."
+            "Your manager sees “same on two computers” and thinks of the account. The work can start at once.",
+            "After the handover, you have one more job. Tell your coworker who has the problem now."
           ]
         },
         {
@@ -1894,7 +1894,7 @@ ICA.addUnit({
               table:[
                 ["Problem", "Workaround", "Fix"],
                 ["The café’s card reader has no connection", "Take cash, and write a list of sales", "Repair the connection"],
-                ["A file won’t open for Mei-Ling", "Tomasz sends her a copy", "Correct her permission"],
+                ["A file won’t open for one coworker", "Someone sends them a copy", "Correct the permission"],
                 ["The projector’s cable falls out", "Push it in again", "Fasten it"]
               ]
             },
@@ -1905,22 +1905,22 @@ ICA.addUnit({
           h:"Your turn 2: write the handover",
           body:[
             {h:"Your turn 2"},
-            "Use the notes below. Write Grace’s handover to Tomasz.",
+            "**Practice case (invented):** you work at the help desk of a community center with a café. The card reader there has stopped. Use the notes below, and write a handover to your manager.",
             {
               lab:"write",
               tool:"draft",
               task:"t6u7-l5-s1",
               words:[70, 140],
-              textLabel:"Grace’s notes",
+              textLabel:"Your notes",
               t:"Your turn 2: the café’s card reader",
-              prompt:"Write Grace’s handover to Tomasz about the café’s card reader. He should be able to start without calling Lucía. Include each result, what wasn’t tried, and what was promised.",
-              text:"**Grace’s notes (Station Road café)**\n\nSince 11:40, card reader shows NO CONNECTION. Both tills.\n\nLucía takes cash. Lunch starts at 12:30, about 60 customers.\n\nWi-Fi for guests works. Lucía’s own phone works.\n\nRestarted reader 1: same message.\n\nMoved reader 1 to the other till’s cable: same.\n\nDidn’t touch the gray network box on the wall. Its label says “ask Tomasz.”\n\nCalled the payment company: no known problems today.\n\nTold Lucía: news by 12:10.",
+              prompt:"Write a handover to your manager about the café’s card reader. Your manager should be able to start without calling the café. Include each result, what wasn’t tried, and what was promised.",
+              text:"**Your notes (invented)**\n\nSince 11:40, card reader shows NO CONNECTION. Both tills.\n\nCafé manager takes cash. Lunch starts at 12:30, about 60 customers.\n\nWi-Fi for guests works. The café manager’s own phone works.\n\nRestarted reader 1: same message.\n\nMoved reader 1 to the other till’s cable: same.\n\nDidn’t touch the gray network box on the wall. Its label says “ask the IT manager.”\n\nCalled the payment company: no known problems today.\n\nTold the café manager: news by 12:10.",
               rubric:[
                 "The first sentence says what is wrong and who is affected",
                 "Each test has a result",
                 "It says that both tills have the problem, and that the guest Wi-Fi works",
-                "It says what Grace didn’t touch, and why",
-                "It gives the workaround, the lunch deadline and the promise to Lucía"
+                "It says what you didn’t touch, and why",
+                "It gives the workaround, the lunch deadline and the promise to the café manager"
               ]
             }
           ]
@@ -1929,10 +1929,10 @@ ICA.addUnit({
           h:"Check Your turn 2",
           body:[
             {
-              ex:"“The café at Station Road can’t take card payments: both tills have shown NO CONNECTION since 11:40. The guest Wi-Fi works there. I restarted reader 1 and moved it to the other till’s cable, with the same message each time. The payment company says that it has no problems today. I haven’t touched the gray network box, because the label says to ask you. Lucía is taking cash as a workaround. Lunch starts at 12:30 with about 60 customers, and I promised her news by 12:10. Can you look at the box now?”",
+              ex:"“The café can’t take card payments: both tills have shown NO CONNECTION since 11:40. The guest Wi-Fi works there. I restarted reader 1 and moved it to the other till’s cable, with the same message each time. The payment company says that it has no problems today. I haven’t touched the gray network box, because the label says to ask you. The café manager is taking cash as a workaround. Lunch starts at 12:30 with about 60 customers, and I promised news by 12:10. Can you look at the box now?”",
               label:"Model answer"
             },
-            "Tomasz can see the suspect: something that both tills share and the guest Wi-Fi doesn’t. Good notes often do that."
+            "Your manager can see the suspect: something that both tills share and the guest Wi-Fi doesn’t. Good notes often do that."
           ]
         },
         {
@@ -1941,7 +1941,7 @@ ICA.addUnit({
             "You can ask for a problem to be passed on. Do it with facts, and without a threat:",
             {
               ex:"“Thank you for trying. This has stopped us three times this month, on the 3rd, the 10th and the 17th. Could someone look at why it keeps coming back? Who has it next, and when will I hear from them?”",
-              label:"Example: a polite push"
+              label:"Invented example: a polite push"
             },
             "Dates are stronger than “always.” At the end, ask for a **person** and a **time**."
           ]
@@ -2030,10 +2030,10 @@ ICA.addUnit({
           id:"t6u7-l5-x4",
           after:6,
           type:"mcq",
-          q:"Grace has worked on a normal problem for 35 minutes. Her limit was 30, and she has no new ideas. What should she do?",
+          q:"You have worked on a normal problem for 35 minutes. Your limit was 30, and you have no new ideas. What should you do?",
           options:[
             {t:"Try the same steps again, more slowly", why:"Repeating a test that failed rarely gives new information."},
-            {t:"Pass it to Tomasz with her notes and results", ok:true, why:"The limit exists for this moment, and her notes save him time."},
+            {t:"Pass it to your manager with your notes and results", ok:true, why:"The limit exists for this moment, and your notes save the next person time."},
             {t:"Close the ticket and ask the person to write again next week", why:"The fault remains, and the person loses a week."},
             {
               t:"Change several settings on the server, in case one of them helps",
@@ -2169,10 +2169,10 @@ ICA.addUnit({
             {
               table:[
                 ["You can open it, and…", "May you?"],
-                ["Ticket 0240 says that Ana’s account is damaged, so you open her account", "Yes. The task needs it"],
-                ["You’re curious about what Ana earns", "No. Being curious isn’t a task"],
-                ["Ana is your friend, and you want to know if she is ill", "No. Ask your friend"],
-                ["You want to test a report, and Ana’s record is the first one", "No. Use an invented record, or ask for one"]
+                ["Ticket 0240 says that a coworker’s account is damaged, so you open it", "Yes. The task needs it"],
+                ["You’re curious about what the coworker earns", "No. Being curious isn’t a task"],
+                ["The coworker is your friend, and you want to know if they are ill", "No. Ask your friend"],
+                ["You want to test a report, and the coworker’s record is the first one", "No. Use an invented record, or ask for one"]
               ]
             },
             "Unit 1 of this track shows how to limit what each account can open. This lesson is about the part that no setting can do for you."
@@ -2195,11 +2195,11 @@ ICA.addUnit({
             "The Finnish courts had found no firm evidence that anyone had read her record. But the system had never kept that evidence. The European court said that the weak record keeping was the hospital’s, so she shouldn’t carry the burden of proof.",
             "An **[[it-access-log|access log]]** is a list that a system keeps by itself: who opened what, and when.",
             {
-              fig:"<svg viewBox=\"0 0 340 308\"><defs><marker id=\"t6f-u7l6\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">Who opened Ana Ferreira’s record?</text><rect class=\"d-sage\" x=\"8\" y=\"30\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"49\" text-anchor=\"start\">Mon 9:12  Mei-Ling</text><text class=\"s\" x=\"18\" y=\"67\" text-anchor=\"start\">changed the address</text><text class=\"s\" x=\"322\" y=\"49\" text-anchor=\"end\">ticket 0231</text><rect class=\"d-sage\" x=\"8\" y=\"84\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"103\" text-anchor=\"start\">Tue 14:05  Grace</text><text class=\"s\" x=\"18\" y=\"121\" text-anchor=\"start\">repaired the account</text><text class=\"s\" x=\"322\" y=\"103\" text-anchor=\"end\">ticket 0240</text><rect class=\"d-rose\" x=\"8\" y=\"138\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"157\" text-anchor=\"start\">Tue 21:47  front desk 2</text><text class=\"s\" x=\"18\" y=\"175\" text-anchor=\"start\">viewed only</text><text class=\"s\" x=\"322\" y=\"157\" text-anchor=\"end\">no ticket</text><rect class=\"d-sage\" x=\"8\" y=\"192\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"211\" text-anchor=\"start\">Thu 10:30  Mei-Ling</text><text class=\"s\" x=\"18\" y=\"229\" text-anchor=\"start\">viewed the contract date</text><text class=\"s\" x=\"322\" y=\"211\" text-anchor=\"end\">ticket 0252</text><text class=\"s\" x=\"170\" y=\"262\" text-anchor=\"middle\">The line with no ticket needs a question:</text><text class=\"s\" x=\"170\" y=\"280\" text-anchor=\"middle\">“What was this for?”</text><text class=\"s\" x=\"170\" y=\"298\" text-anchor=\"middle\">There may be a good answer. The log lets you ask.</text></svg>",
-              alt:"An access log with four lines for one record. Monday 9:12, Mei-Ling changed the address, ticket 0231. Tuesday 14:05, Grace repaired the account, ticket 0240. Tuesday 21:47, front desk 2, viewed only, no ticket. Thursday 10:30, Mei-Ling viewed the contract date, ticket 0252. A note says that the line with no ticket needs a question: what was this for?",
+              fig:"<svg viewBox=\"0 0 340 308\"><defs><marker id=\"t6f-u7l6\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">Who opened this staff record?</text><rect class=\"d-sage\" x=\"8\" y=\"30\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"49\" text-anchor=\"start\">Mon 9:12  finance</text><text class=\"s\" x=\"18\" y=\"67\" text-anchor=\"start\">changed the address</text><text class=\"s\" x=\"322\" y=\"49\" text-anchor=\"end\">ticket 0231</text><rect class=\"d-sage\" x=\"8\" y=\"84\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"103\" text-anchor=\"start\">Tue 14:05  help desk</text><text class=\"s\" x=\"18\" y=\"121\" text-anchor=\"start\">repaired the account</text><text class=\"s\" x=\"322\" y=\"103\" text-anchor=\"end\">ticket 0240</text><rect class=\"d-rose\" x=\"8\" y=\"138\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"157\" text-anchor=\"start\">Tue 21:47  front desk 2</text><text class=\"s\" x=\"18\" y=\"175\" text-anchor=\"start\">viewed only</text><text class=\"s\" x=\"322\" y=\"157\" text-anchor=\"end\">no ticket</text><rect class=\"d-sage\" x=\"8\" y=\"192\" width=\"324\" height=\"46\" rx=\"8\" stroke-width=\"2\"/><text x=\"18\" y=\"211\" text-anchor=\"start\">Thu 10:30  finance</text><text class=\"s\" x=\"18\" y=\"229\" text-anchor=\"start\">viewed the contract date</text><text class=\"s\" x=\"322\" y=\"211\" text-anchor=\"end\">ticket 0252</text><text class=\"s\" x=\"170\" y=\"262\" text-anchor=\"middle\">The line with no ticket needs a question:</text><text class=\"s\" x=\"170\" y=\"280\" text-anchor=\"middle\">“What was this for?”</text><text class=\"s\" x=\"170\" y=\"298\" text-anchor=\"middle\">There may be a good answer. The log lets you ask.</text></svg>",
+              alt:"An access log with four lines for one staff record. Monday 9:12, finance changed the address, ticket 0231. Tuesday 14:05, the help desk repaired the account, ticket 0240. Tuesday 21:47, front desk 2, viewed only, no ticket. Thursday 10:30, finance viewed the contract date, ticket 0252. A note says that the line with no ticket needs a question: what was this for?",
               cap:"An invented log. It protects the person in the record, and it protects honest staff too."
             },
-            "Grace likes the log. If someone asks why she opened Ana’s account, the ticket number answers for her."
+            "At the help desk, you’ll be glad of the log. If someone asks why you opened that account, the ticket number answers for you."
           ]
         },
         {
@@ -2214,7 +2214,7 @@ ICA.addUnit({
                 "**Look only where the problem is.** You need the file’s size, and you don’t need to read it.",
                 "**Let the person type their own password.** Turn your head, or your camera. Never ask for it.",
                 "**Finish clearly.** “I’ve disconnected. You should see that the session has ended.”",
-                "**Keep the story to yourself.** Not at lunch, and not without the name either. In a team of 24, everyone can guess."
+                "**Keep the story to yourself.** Not at lunch, and not without the name either. In a small team, everyone can guess."
               ]
             },
             "The first three take ten seconds, and they show respect."
@@ -2224,14 +2224,14 @@ ICA.addUnit({
           h:"Your turn 1: may I?",
           body:[
             {h:"Your turn 1"},
-            "For each situation, decide: go on, stop, or ask someone first?",
+            "You work at the help desk of a community center. For each invented situation, decide: go on, stop, or ask someone first?",
             {
               ol:[
-                "Grace repairs Rafael’s email. The subject line of a message says “Possible job cuts, private.”",
-                "A coworker asks, “Can you see if Yusuf is away on vacation next week? I want to plan a surprise party.”",
-                "To test a repair, Grace needs to open one booking in Slotkeeper.",
+                "You repair the director’s email. The subject line of a message says “Possible job cuts, private.”",
+                "A coworker asks, “Can you see if the events coordinator is away on vacation next week? I want to plan a surprise party.”",
+                "To test a repair, you need to open one booking in the booking system.",
                 "A teacher is away. Her class needs a file that is in her personal folder.",
-                "Tomasz asks Grace to delete old accounts. She finds one that is still used every night."
+                "Your manager asks you to delete old accounts. You find one that is still used every night."
               ]
             }
           ]
@@ -2242,12 +2242,12 @@ ICA.addUnit({
             {
               table:[
                 ["Situation", "A good decision"],
-                ["1 The subject line", "Stop reading. Finish the repair with the list of messages closed. She doesn’t tell anyone what she saw"],
-                ["2 The surprise party", "Stop. Yusuf’s days off aren’t hers to share. She can suggest that the coworker asks his team"],
+                ["1 The subject line", "Stop reading. Finish the repair with the list of messages closed. Don’t tell anyone what you saw"],
+                ["2 The surprise party", "Stop. The coordinator’s days off aren’t yours to share. You can suggest that the coworker asks the coordinator’s team"],
                 ["3 The test booking", "Go on, with an invented booking. If that isn’t possible, open the one from the ticket"],
                 [
                   "4 The teacher’s folder",
-                  "Ask first. Call the teacher. If nobody can reach her, the person responsible decides, and Grace writes it down"
+                  "Ask first. Call the teacher. If nobody can reach her, the person responsible decides, and you write it down"
                 ],
                 [
                   "5 The unknown account",
@@ -2255,24 +2255,24 @@ ICA.addUnit({
                 ]
               ]
             },
-            "Number 1 is the hardest. If it worries her, she can speak to Rafael himself, and to nobody else."
+            "Number 1 is the hardest. If it worries you, you can speak to the director in private, and to nobody else."
           ]
         },
         {
           h:"Who is asking?",
           body:[
             "A help desk is full of helpful people, and attackers use that. In May 2025, after attacks on several retailers, the UK’s National Cyber Security Centre published advice for all organizations. One point was about help desks: review how you check who a person is before you reset their password.",
-            "The check must not depend on the message itself. A caller can know a birthday, a job title and the name of the boss. So Grace uses something that the center already has:",
+            "The check must not depend on the message itself. A caller can know a birthday, a job title and the name of the boss. So use something that your organization already has:",
             {
               list:[
-                "She ends the call and calls back, using the number in the staff or volunteer list.",
-                "Or she asks the person to come to the desk, or to be confirmed by their manager on a call that *she* starts.",
-                "She never sends a new password in a message to a new address."
+                "End the call and call back, using the number in the staff or volunteer list.",
+                "Or ask the person to come to the desk, or to be confirmed by their manager on a call that *you* start.",
+                "Never send a new password in a message to a new address."
               ]
             },
             {
-              ex:"“I believe you, and I do this with everyone, including Rafael. I’m going to hang up and call you on the number in our list. It takes one minute, and it keeps your account safe.”",
-              label:"Example: a kind way to say no for now"
+              ex:"“I believe you, and I do this with everyone, including the director. I’m going to hang up and call you on the number in our list. It takes one minute, and it keeps your account safe.”",
+              label:"Invented example: a kind way to say no for now"
             },
             "The rule needs to be the same for important people. An attacker may say that they are important, and that there’s no time."
           ]
@@ -2280,8 +2280,8 @@ ICA.addUnit({
         {
           h:"When the boss asks",
           body:[
-            "Rafael writes: “Lucía is off sick. Can you give me access to her email? I need the bakery’s order.” He has a real need.",
-            "Grace doesn’t say yes or no by herself. She looks for the smallest thing that solves the problem. Could Lucía forward one message? Could the bakery send the order again? If access is the only way, she needs a written approval under the center’s own rules. She opens it for one task, with an end date, and Lucía is told.",
+            "Here is an invented example. The director writes to you: “The café manager is off sick. Can you give me access to her email? I need the bakery’s order.” The need is real.",
+            "Don’t say yes or no by yourself. Look for the smallest thing that solves the problem. Could the café manager forward one message? Could the bakery send the order again? If access is the only way, get a written approval under your organization’s own rules. Open the mailbox for one task, with an end date, and make sure that the café manager is told.",
             "Laws about reading staff messages differ from country to country. So do workplace rules. A new support worker should know *who* to ask."
           ]
         },
@@ -2289,9 +2289,9 @@ ICA.addUnit({
           h:"Your turn 2: an urgent message",
           body:[
             {h:"Your turn 2"},
-            "This arrives in the help desk’s inbox at 4:55 p.m. from an address that Grace hasn’t seen before. List what worries you, and write a reply of three or four sentences.",
+            "This arrives in your help desk’s inbox at 4:55 p.m. from an address that you haven’t seen before. List what worries you, and write a reply of three or four sentences.",
             {
-              ex:"“Hi, it’s Ibrahim! New phone and I’m locked out of everything, writing from my private mail. Class starts in 5 min!! Please reset my password and send it here. Rafael knows about it. Thanks, you’re the best!”",
+              ex:"“Hi, it’s your accounting teacher! New phone and I’m locked out of everything, writing from my private mail. Class starts in 5 min!! Please reset my password and send it here. The director knows about it. Thanks, you’re the best!”",
               label:"The message (invented)"
             }
           ]
@@ -2299,12 +2299,12 @@ ICA.addUnit({
         {
           h:"Check Your turn 2",
           body:[
-            "The worries: a new address, a hurry, a new phone (so “don’t call my old number”), a password in a message, and the boss’s name. Each one could be innocent. Together, they mean that Grace should check.",
+            "The worries: a new address, a hurry, a new phone (so “don’t call my old number”), a password in a message, and the boss’s name. Each one could be innocent. Together, they mean that you should check.",
             {
-              ex:"“Hi Ibrahim, I’d like to get you into your class quickly. I can’t send passwords by email, for anyone. I’m calling the number that we have in the staff list now. If that phone isn’t working, please go to the front desk at The Annex. They know you, and they can call me from there.”",
+              ex:"“Hi! I’d like to get you into your class quickly. I can’t send passwords by email, for anyone. I’m calling the number that we have in the staff list now. If that phone isn’t working, please go to the front desk in your building. They know you, and they can call me from there.”",
               label:"Model reply"
             },
-            "If it is Ibrahim, he loses a few minutes. If it isn’t, an attacker has lost. The reply is friendly, because Grace doesn’t know yet which one is true."
+            "If it really is the teacher, the check costs a few minutes. If it isn’t, an attacker has lost. The reply is friendly, because you don’t know yet which one is true."
           ]
         },
         {
@@ -2446,9 +2446,9 @@ ICA.addUnit({
           ask:"is a reason to check",
           parts:[
             {
-              t:"Good morning, this is Hana from the youth club.",
+              t:"Good morning, I’m one of the workers at the youth club.",
               flag:false,
-              why:"Everyone says their name. It’s normal, and it doesn’t prove anything."
+              why:"Every caller says who they are. It’s normal, and it doesn’t prove anything."
             },
             " ",
             {
@@ -2496,7 +2496,7 @@ ICA.addUnit({
           type:"explain",
           q:"A coworker is annoyed: “You’ve known me for a year. Why must you call me back before you reset my password?” Explain the reason kindly.",
           size:"3–4 sentences",
-          model:"You’re right, and I do recognize your voice. But a voice can be copied, and people who steal accounts often pretend to be a coworker in a hurry. If I make an exception for you, someone could use your name to get one. I call everyone back, Rafael too, and it takes about a minute.",
+          model:"You’re right, and I do recognize your voice. But a voice can be copied, and people who steal accounts often pretend to be a coworker in a hurry. If I make an exception for you, someone could use your name to get one. I call everyone back, the director too, and it takes about a minute.",
           points:[
             "Accepts that the coworker is annoyed",
             "Explains that a voice or a name isn’t proof",
@@ -2742,23 +2742,23 @@ ICA.addUnit({
           h:"One morning at the desk: five tickets",
           body:[
             {h:"Your turn 2"},
-            "Would you like this work? Try it. It is 9:00 a.m., and five tickets are waiting. Choose an order, and write a first reply to each.",
+            "Would you like this work? Try it. **Practice case (invented):** you work at the help desk of a community center with three buildings. It is 9:00 a.m., and five tickets are waiting. Choose an order, and write a first reply to each.",
             {
               lab:"write",
               tool:"draft",
               task:"t6u7-l7-s1",
               words:[150, 340],
-              textLabel:"Five tickets",
+              textLabel:"Five tickets (invented)",
               t:"Your turn 2: five tickets, five moods",
               prompt:"Write your order (for example 3, 1, 5…). Then write a first reply to each ticket, in two to four sentences. Answer the feeling once, ask or say one useful thing, and tell the person what happens next.",
-              text:"**1 · Yusuf (in a hurry)**\n\n“Badge printer eats paper!!! Need 40 volunteer badges by NOON. Help!!”\n\n**2 · Mei-Ling (frightened)**\n\n“I think I’ve done something stupid. A page asked for my email password and I typed it. The page looks wrong now. I’m so sorry.”\n\n**3 · Ana (annoyed)**\n\n“Projector in room 2, again. Third time I’ve written. Does anyone read these? My class is at 6:00 tonight.”\n\n**4 · Rafael (polite and vague)**\n\n“My computer seems a bit slow. No rush at all. Thank you.”\n\n**5 · Víctor, a volunteer (embarrassed, from a private address)**\n\n“Sorry to bother you, I know you’re busy with important things. I forgot my password. Silly old me. I need the visitor list tomorrow.”",
+              text:"**1 · The events coordinator (in a hurry)**\n\n“Badge printer eats paper!!! Need 40 volunteer badges by NOON. Help!!”\n\n**2 · A finance worker (frightened)**\n\n“I think I’ve done something stupid. A page asked for my email password and I typed it. The page looks wrong now. I’m so sorry.”\n\n**3 · A teacher (annoyed)**\n\n“Projector in room 2, again. Third time I’ve written. Does anyone read these? My class is at 6:00 tonight.”\n\n**4 · The director (polite and vague)**\n\n“My computer seems a bit slow. No rush at all. Thank you.”\n\n**5 · A volunteer (embarrassed, from a private address)**\n\n“Sorry to bother you, I know you’re busy with important things. I forgot my password. Silly old me. I need the visitor list tomorrow.”",
               rubric:[
                 "The order follows impact and urgency, not volume",
                 "Each reply says what happens next, and when",
-                "Ana’s reply takes “third time” seriously",
-                "Mei-Ling’s reply has no blame and acts at once",
-                "Rafael gets one or two easy questions",
-                "Víctor’s reply is kind and includes an identity check",
+                "The teacher’s reply takes “third time” seriously",
+                "The finance worker’s reply has no blame and acts at once",
+                "The director gets one or two easy questions",
+                "The volunteer’s reply is kind and includes an identity check",
                 "No reply asks for a password"
               ]
             },
@@ -2768,26 +2768,26 @@ ICA.addUnit({
         {
           h:"Check Your turn 2",
           body:[
-            "One good order is **2, 1, 3, 5, 4**. A stolen password can’t wait. The badges have the next deadline, then Ana’s class at 6:00, then Víctor’s list for tomorrow. Rafael said that there’s no rush.",
+            "One good order is **2, 1, 3, 5, 4**. A stolen password can’t wait. The badges have the next deadline, then the teacher’s class at 6:00, then the volunteer’s list for tomorrow. The director said that there’s no rush.",
             {
-              ex:"“Let’s get those forty badges ready by noon. Please don’t pull the paper out, because small pieces can stay inside. I’ll be with you by 9:30. If the printer won’t work by 10:30, we’ll print them at Station Road.”",
-              label:"1 Yusuf, in a hurry"
+              ex:"“Let’s get those forty badges ready by noon. Please don’t pull the paper out, because small pieces can stay inside. I’ll be with you by 9:30. If the printer won’t work by 10:30, we’ll print them in another building.”",
+              label:"Model reply 1: the events coordinator, in a hurry"
             },
             {
-              ex:"“Thank you for telling me so quickly. That helps a lot. Please don’t type anything else on that page. I’m calling Tomasz and coming to your desk now, and we’ll change your password and check your account together. These pages are made to fool careful people.”",
-              label:"2 Mei-Ling, frightened (call her, and don’t only write)"
+              ex:"“Thank you for telling me so quickly. That helps a lot. Please don’t type anything else on that page. I’m calling my manager and coming to your desk now, and we’ll change your password and check your account together. These pages are made to fool careful people.”",
+              label:"Model reply 2: the finance worker, frightened (call, and don’t only write)"
             },
             {
               ex:"“You’re right, three times is too many, and I’m sorry you had to write again. I can see your two earlier tickets. We pushed the cable in each time, and we never fastened it. I’ll do that today, test it by 4:00 and write to you when it’s done.”",
-              label:"3 Ana, annoyed"
+              label:"Model reply 3: the teacher, annoyed"
             },
             {
-              ex:"“Thanks, Rafael. Two quick questions, so I look in the right place: is it slow all day, or at certain times? And is it everything, or one program? I’ll come by this afternoon.”",
-              label:"4 Rafael, polite and vague"
+              ex:"“Thank you. I have two quick questions, so I look in the right place: is it slow all day, or at certain times? And is it everything, or one program? I’ll come by this afternoon.”",
+              label:"Model reply 4: the director, polite and vague"
             },
             {
               ex:"“You’re not bothering me at all. People forget passwords every day. To keep your account safe, I’ll call you this afternoon on the number in our volunteer list, and we’ll set a new one together. You’ll have the visitor list in time for tomorrow.”",
-              label:"5 Víctor, embarrassed"
+              label:"Model reply 5: the volunteer, embarrassed"
             },
             "Check your replies: is there a next step, is there a time, and would you be glad to receive it? Now look from the other side. Which one fact could each person have added to help the desk?"
           ]
@@ -2891,12 +2891,12 @@ ICA.addUnit({
           id:"t6u7-l7-x5",
           after:7,
           type:"mcq",
-          q:"An ad says “You must be able to explain problems clearly. A certificate is nice to have.” Leila explains well and has no certificate. What should she do?",
+          q:"An ad says “You must be able to explain problems clearly. A certificate is nice to have.” You explain well and have no certificate. What should you do?",
           options:[
             {t:"Get the certificate first, and look for this job next year", why:"It isn’t required, and the job may be gone."},
-            {t:"Apply, and give a true example of explaining something", ok:true, why:"She meets the essential point and can prove it."},
+            {t:"Apply, and give a true example of explaining something", ok:true, why:"You meet the essential point and can prove it."},
             {t:"Apply, and say that the certificate is almost finished", why:"It’s false, and one question would show it."},
-            {t:"Wait until she finds an ad with no mention of certificates", why:"Many ads list extra wishes. She would wait a long time."}
+            {t:"Wait until you find an ad with no mention of certificates", why:"Many ads list extra wishes. You would wait a long time."}
           ]
         },
         {
@@ -3016,7 +3016,7 @@ ICA.addUnit({
       id:"t6u7-q03",
       lesson:"t6u7-l1",
       level:2,
-      q:"Grace fixes a printer setting and is sure it works. What should she do before closing the ticket?",
+      q:"You fix a printer setting and are sure it works. What should you do before closing the ticket?",
       options:[
         {
           t:"Close it now, because an open ticket makes the numbers look bad",
@@ -3026,7 +3026,7 @@ ICA.addUnit({
         {t:"Ask the person to print something", ok:true, why:"The person can confirm that their own task works again."},
         {
           t:"Write to the whole building that printing is fixed for everybody",
-          why:"She tested one setting for one person, so she can’t promise that."
+          why:"You tested one setting for one person, so you can’t promise that."
         }
       ]
     },
@@ -3117,10 +3117,10 @@ ICA.addUnit({
       id:"t6u7-q09",
       lesson:"t6u7-l2",
       level:2,
-      q:"“The internet is broken in the library,” writes Hana. Which question will narrow the problem most?",
+      q:"“The internet is broken in the library,” writes a librarian. Which question will narrow the problem most?",
       options:[
         {t:"“How long have you worked at the library?”", why:"It’s friendly, but it tells you nothing about the fault."},
-        {t:"“Can you please describe the problem in more detail?”", why:"It’s too open. Hana doesn’t know which details matter."},
+        {t:"“Can you please describe the problem in more detail?”", why:"It’s too open. The librarian doesn’t know which details matter."},
         {
           t:"“Does it happen on every computer there, or on one?”",
           ok:true,
@@ -3128,7 +3128,7 @@ ICA.addUnit({
         },
         {
           t:"“Have you thought about using your phone’s connection instead?”",
-          why:"That may help her for an hour. It doesn’t narrow the problem."
+          why:"That may help for an hour. It doesn’t narrow the problem."
         }
       ]
     },
@@ -3171,7 +3171,7 @@ ICA.addUnit({
           why:"The word is a guess. No fact in the ticket supports it yet."
         },
         {
-          t:"Send both to the supplier now, so nobody at the center loses time",
+          t:"Send both to the supplier now, so nobody in the building loses time",
           why:"The supplier would have to ask the questions that you can ask now."
         }
       ]
@@ -3223,7 +3223,7 @@ ICA.addUnit({
       id:"t6u7-q15",
       lesson:"t6u7-l3",
       level:2,
-      q:"Hana can’t open her email on her laptop. It works on her phone and on a coworker’s computer. Where should you look first?",
+      q:"You work at a help desk. A teacher can’t open her email on her laptop. It works on her phone and on a coworker’s computer. Where should you look first?",
       options:[
         {t:"At the email program or settings on her laptop", ok:true, why:"The problem stays with one device."},
         {t:"At her email account", why:"The account works on two other devices."},
@@ -3328,7 +3328,7 @@ ICA.addUnit({
       id:"t6u7-q22",
       lesson:"t6u7-l4",
       level:2,
-      q:"Tomasz can’t say when the network will be back. What is the best message to staff?",
+      q:"The network has failed, and you can’t say when it will be back. What is the best message to staff?",
       options:[
         {t:"“It will be back in a few minutes” (to keep people calm)", why:"If it isn’t back, nobody will believe the next message."},
         {t:"“We don’t know yet. The next update is at 11:00”", ok:true, why:"It’s honest, and people know when to look again."},
@@ -3424,14 +3424,14 @@ ICA.addUnit({
       id:"t6u7-q28",
       lesson:"t6u7-l5",
       level:2,
-      q:"A volunteer reports that a stranger called and asked for her sign-in code, and she gave it. Grace has never handled this before. What should she do?",
+      q:"A volunteer reports that a stranger called and asked for her sign-in code, and she gave it. You work at the help desk, and you have never handled this before. What should you do?",
       options:[
         {
-          t:"Try to solve it alone for 30 minutes, which is her usual limit",
+          t:"Try to solve it alone for 30 minutes, which is your usual limit",
           why:"The limit is for normal problems. This one gets worse with time."
         },
         {
-          t:"Call Tomasz at once, even though she isn’t sure",
+          t:"Call your manager at once, even though you aren’t sure",
           ok:true,
           why:"A possible theft of access is a reason to pass it on immediately."
         },
@@ -3465,12 +3465,12 @@ ICA.addUnit({
       id:"t6u7-q30",
       lesson:"t6u7-l5",
       level:3,
-      q:"Grace passes on a problem at 3:00. She realizes that she changed a setting at 2:15 and didn’t write it down. What should she do?",
+      q:"You pass on a problem to your manager at 3:00. Then you realize that you changed a setting at 2:15 and didn’t write it down. What should you do?",
       options:[
-        {t:"Tell Tomasz now what she changed, and when", ok:true, why:"It’s a fact that he needs, and saying it early saves time."},
-        {t:"Wait, and mention it if Tomasz asks", why:"He doesn’t know that he should ask. He may search for hours."},
+        {t:"Tell your manager now what you changed, and when", ok:true, why:"It’s a fact that your manager needs, and saying it early saves time."},
+        {t:"Wait, and mention it if your manager asks", why:"Nobody knows that there is something to ask. The search may take hours."},
         {t:"Change the setting back without a word", why:"Now there are two changes that nobody knows about."},
-        {t:"Write in the ticket that the setting was already like that", why:"That is false, and it sends him in the wrong direction."}
+        {t:"Write in the ticket that the setting was already like that", why:"That is false, and it sends your manager in the wrong direction."}
       ]
     },
     {
@@ -3504,17 +3504,17 @@ ICA.addUnit({
       id:"t6u7-q33",
       lesson:"t6u7-l6",
       level:2,
-      q:"While Grace repairs a laptop, a chat message about a coworker’s divorce appears on the screen. What should she do?",
+      q:"While you repair a laptop, a chat message about a coworker’s divorce appears on the screen. What should you do?",
       options:[
         {
-          t:"Look away, close it if she can, and never mention it to others",
+          t:"Look away, close it if you can, and never mention it to others",
           ok:true,
-          why:"She saw it by accident. What she does next is her choice."
+          why:"You saw it by accident. What you do next is your choice."
         },
-        {t:"Tell the coworker’s manager, who may want to help", why:"It’s private, and it isn’t Grace’s news to share."},
+        {t:"Tell the coworker’s manager, who may want to help", why:"It’s private, and it isn’t your news to share."},
         {t:"Read the rest, to be sure that it isn’t about work", why:"There’s no task that needs it."},
         {
-          t:"Tell the owner everything that she read and give some advice",
+          t:"Tell the owner everything that you read and give some advice",
           why:"The owner didn’t ask, and it makes a small accident bigger."
         }
       ]
@@ -3569,7 +3569,7 @@ ICA.addUnit({
           why:"The smallest solution comes first, and the next step has a record."
         },
         {
-          t:"Give full access now, because the director is responsible for the center",
+          t:"Give full access now, because the director is responsible for the organization",
           why:"It opens hundreds of private messages for one invoice."
         },
         {t:"Refuse, and don’t offer any other way to get the invoice", why:"The need is real, so look for a smaller way."},
@@ -3630,10 +3630,10 @@ ICA.addUnit({
       id:"t6u7-q40",
       lesson:"t6u7-l7",
       level:2,
-      q:"Omar wants to know if a certificate is useful in his city. What is the best evidence?",
+      q:"You want to know if a certificate is useful in your city. What is the best evidence?",
       options:[
         {t:"The website of the company that sells the exam", why:"The company earns money when people take it."},
-        {t:"How many of 20 local job ads ask for it", ok:true, why:"This shows what employers near him want now."},
+        {t:"How many of 20 local job ads ask for it", ok:true, why:"This shows what employers near you want now."},
         {
           t:"A video by someone in another country who loved the course",
           why:"The person may be honest, but the job market is different."
@@ -3663,7 +3663,7 @@ ICA.addUnit({
       id:"t6u7-q42",
       lesson:"t6u7-l7",
       level:3,
-      q:"Two tickets arrive at 9:00. A: “URGENT!!! My chair squeaks and I can’t think!!!” B: “No hurry, but the fire doors at The Annex don’t open with any card today.” Which order and reason are best?",
+      q:"Two tickets arrive at 9:00. A: “URGENT!!! My chair squeaks and I can’t think!!!” B: “No hurry, but the fire doors in building 2 don’t open with any card today.” Which order and reason are best?",
       options:[
         {
           t:"B first, because it may be a safety problem, whatever the tone",

@@ -21,17 +21,17 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v286"></script>
-<script src="../shared/engine.js?v=v286"></script>
+<script src="../shared/catalog.js?v=v285"></script>
+<script src="../shared/engine.js?v=v285"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/chipmusic.js?v=2"></script>
-<script src="../shared/arcadefx.js?v=18"></script>
+<script src="../shared/arcadefx.js?v=16"></script>
 <script src="../shared/chickpix.js?v=2"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="prizes.css?v=1">
-<script src="../shared/prizes.js?v=9"></script>
+<script src="../shared/prizes.js?v=7"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Play and learn, Lesson games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -62,6 +62,9 @@
 .lseg button[aria-pressed="true"]:hover{background:#ffd65c}
 .lseg button:focus-visible{outline:3px solid #f28434;outline-offset:-5px;position:relative;z-index:1}
 .lvl{margin:0;font-family:var(--body);font-size:.88em;line-height:1.35;color:var(--hSoft)}
+/* the English grid's "more to come" line: plain text on a dashed card, not a game tile */
+.lsoon{grid-column:span 2;align-self:stretch;display:flex;align-items:center;margin:0;padding:8px 12px;font-family:var(--body);font-size:.88em;line-height:1.35;color:var(--hInk);background:var(--hCream);border:3px dashed #8c5c3e;border-radius:8px}
+@media (min-width:600px){.lsoon{grid-column:span 5}}
 /* ---------- arcade skin: lit sign, wooden cabinets, game screens; one palette per display mode ---------- */
 :root{--pixel:"Silkscreen","JetBrains Mono",ui-monospace,monospace;
   /* light: honey-wood cabinets, cream screens, deep-ink "glows" */
@@ -137,7 +140,6 @@
 .gc:active{transform:translateY(3px);box-shadow:0 1px 0 var(--hEdge)}
 .gc:focus-visible{outline:3px solid #f28434;outline-offset:2px}
 .gc .nm{font-family:var(--pixel);font-weight:700;line-height:1.2;overflow-wrap:anywhere}
-@media (min-width:381px) and (max-width:599px){#lb-colloc-n{font-size:.66em}}
 .lb .nm{text-transform:uppercase}
 .gc .sub{line-height:1.35}
 /* score plates: dark plates with the player's best (Best, New!) and, on Just for fun, Mugi's best. Labels are in the pixel font,
@@ -764,8 +766,7 @@ function picColor(CP, x){
    (worn()); every chick stands low enough (y >= 2) for the tallest hat. */
 var LS = 2, LH = 36;
 /* the pictures' small pixel letters: 3 px wide, 6 rows (lowercase: x-height rows 1-4, h rises to row 0, p drops to row 5) */
-var PF = {b:["#..","#..","###","#.#","###","..."], d:["..#","..#","###","#.#","###","..."], f:[".##","#..","##.","#..","#..","..."], g:["...","###","#.#","###","..#","##."], s:["...",".##","#..","..#","##.","..."], t:[".#.","###",".#.",".#.",".##","..."], u:["...","#.#","#.#","#.#","###","..."],
-  i:[".#.","...",".#.",".#.",".#.","..."], n:["...","##.","#.#","#.#","#.#","..."], p:["...","###","#.#","###","#..","#.."], h:["#..","#..","###","#.#","#.#","..."], o:["...","###","#.#","#.#","###","..."],
+var PF = {p:["...","###","#.#","###","#..","#.."], h:["#..","#..","###","#.#","#.#","..."], o:["...","###","#.#","#.#","###","..."],
   r:["...",".##","#..","#..","#..","..."], a:["...",".##","#.#","#.#",".##","..."], e:["...",".#.","###","#..",".##","..."],
   T:["###",".#.",".#.",".#.",".#.","..."], O:["###","#.#","#.#","#.#","###","..."], G:["###","#..","#.#","#.#","###","..."],
   "1":[".#.","##.",".#.",".#.","###","..."], "3":["###","..#",".##","..#","###","..."], "7":["###","..#",".#.",".#.",".#.","..."], "?":["##.","..#",".#.","...",".#.","..."]};
@@ -1078,13 +1079,6 @@ function tegg(CP, X, Y, rows, shade){ CP.px(X - 2, Y + 12, 14, 3, "#c99b3b"); CP
 function tplate(CP, X, Y, w, h, on){ CP.px(X, Y, w, h, on ? "#ffd65c" : "#3b2419"); CP.px(X + 1, Y + 1, w - 2, h - 2, on ? "#fff8db" : "#fffaf2"); }
 function tnote(CP, X, Y){ pgrid(CP, T_NOTE, X, Y, {O: "#ffd65c"}); }
 function tspark(CP, X, Y){ pgrid(CP, T_SPARK, X, Y, {O: "#fffcf0", G: "#ffd65c"}); }
-/* Pair Up's nest box and egg with an English word on each plate (Pair Up, English, and Collocation Match) */
-function tnestword(CP, W, x0, w1, w2, fluff, shade){ tbarn(CP, W, 17); var K = CP.C.K, bx = x0 - 1, bw = 22;
-  CP.px(bx - 1, 0, bw + 2, 20, K); CP.px(bx, 0, bw, 19, "#a8744f"); CP.px(bx + 2, 1, bw - 4, 15, "#2b1a12"); CP.px(bx + 2, 1, bw - 4, 1, "#1e120c");
-  pgrid(CP, T_BABY, bx + 3, 2, tpal(fluff));
-  CP.px(bx + 2, 14, bw - 4, 2, "#d9a640"); for (var sx = bx + 3; sx < bx + bw - 3; sx += 5) CP.px(sx, 13, 3, 2, "#ffd65c");
-  CP.px(bx + 1, 18, 20, 10, K); CP.px(bx + 2, 19, 18, 8, "#fffaf2"); pword(CP, w1, bx + 11 - Math.floor(pwid(w1) / 2), 20, K);
-  tegg(CP, x0 + 26, 2, T_EGG, shade); tplate(CP, x0 + 21, 18, 19, 10, true); pword(CP, w2, x0 + 30 - Math.floor(pwid(w2) / 2), 20, K); }
 var TPIC = {
   /* Practice: the chick beside a question card on a post */
   practice: function(CP, x, W, x0){ tday(CP, W, 19);
@@ -1149,20 +1143,6 @@ var TPIC = {
   pop: function(CP, x, W, x0, J){ tday(CP, W, 19);
     tbubble(x, x0 + 6, 9, 6.5, T_TINTS[0]); tbubble(x, x0 + 36, 7, 6.5, T_TINTS[1]); tbubble(x, x0 + 21, 3, 2.5, T_TINTS[4]);
     J("は", x0 + 6, 9, 13); J("が", x0 + 36, 7, 13); tchick(CP, x, x0 + 11, 8, CP.sprites().happy); },
-  /* Spelling Keys: Kana Keys' picture with a word's letters on a hanging sign, one still missing */
-  spell: function(CP, x, W, x0){ tday(CP, W, 17, 22); var K = CP.C.K;
-    tchick(CP, x, x0 - 1, 7); CP.px(x0 + 15, 14, 2, 2, "rgba(255,214,92,.55)"); CP.px(x0 + 18, 13, 2, 2, "#f2cf6b");
-    CP.shadow(x0 + 32, 26, 9, 1); tgridR(CP, T_FOX, x0 + 20, 9, T_FOXPAL);
-    CP.px(x0 + 16, 0, 25, 9, K); CP.px(x0 + 17, 0, 23, 8, "#f6ead2");
-    pword(CP, "h", x0 + 21, 1, K); pword(CP, "n", x0 + 33, 1, K); CP.px(x0 + 26, 6, 5, 1, "#a24a28"); },   /* h_n: hen (the tile font has few letters) */
-  /* Pair Up (English): "big" on the nest box, "huge" under the egg */
-  pairen: function(CP, x, W, x0){ tnestword(CP, W, x0, "big", "huge", {Y: "#ffd65c", S: "#ecaa3e", H: "#fff3b8"}, 1); },
-  /* Collocation Match: "fast" on the nest box, "food" under the egg */
-  colloc: function(CP, x, W, x0){ tnestword(CP, W, x0, "fast", "food", {Y: "#eab07e", S: "#c7824e", H: "#f8d2ac"}, 0); },
-  /* Preposition Pop: Particle Pop's picture with "in" and "on" in the bubbles */
-  prep: function(CP, x, W, x0){ tday(CP, W, 19); var K = CP.C.K;
-    tbubble(x, x0 + 6, 9, 6.5, T_TINTS[3]); tbubble(x, x0 + 36, 7, 6.5, T_TINTS[2]); tbubble(x, x0 + 21, 3, 2.5, T_TINTS[1]);
-    pword(CP, "in", x0 + 6 - Math.floor(pwid("in") / 2), 7, K); pword(CP, "on", x0 + 36 - Math.floor(pwid("on") / 2), 5, K); tchick(CP, x, x0 + 11, 8, CP.sprites().happy); },
   /* Sentence Builder: word crates in a row, the middle one hopping into its place (Syllable Stomp's crates and hop) */
   build: function(CP, x, W, x0, J){ tday(CP, W, 17); tfence(CP, W, 9);
     tcrate(CP, x0, 17, 15, 9, false); tcrate(CP, x0 + 27, 17, 15, 9, false); tcrate(CP, x0 + 16, 7, 10, 9, true);
@@ -1264,19 +1244,18 @@ function outOfTokens(g){
 }
 /* Languages (English mode, step 1, owner-approved Dec 2026): a Japanese | English switch under the heading picks the
    target language; the choice is kept in the settings store (settings.lang, "ja" or "en"; Japanese if never set).
-   Japanese shows the eleven Japanese games; English shows Syllable Stomp and the English versions of the Japanese games. The Hide/Show button folds the whole grid and counts the chosen language's games. */
+   Japanese shows the eleven Japanese games; English shows Syllable Stomp (moved here from Play and learn) and a line
+   about the English games still to come. The Hide/Show button folds the whole grid and counts the chosen language's games. */
 function langNow(){ return ICA.load().settings.lang === "en" ? "en" : "ja"; }
-var LANG_N = {ja: 11, en: 4};
+var LANG_N = {ja: 11, en: 1};
 function grpLabel(open){ var n = LANG_N[langNow()]; return open ? "Hide" : "Show " + n + (n === 1 ? " game" : " games"); }
 function langSwitch(){ var l = langNow();
   return '<div class="lsw"><div class="lseg" role="group" aria-label="Language to learn">'+
     '<button type="button" data-lang="ja" aria-pressed="'+(l === "ja")+'">Japanese</button><button type="button" data-lang="en" aria-pressed="'+(l === "en")+'">English</button></div>'+
-    '<p class="lvl" id="lang-lvl"'+(l === "en" ? '' : ' hidden')+'>B1+ to C1 English. <span lang="ja">英検2級〜1級レベル</span></p></div>'; }
+    '<p class="lvl" id="lang-lvl"'+(l === "en" ? '' : ' hidden')+'>Upper-intermediate (B2) English. <span lang="ja">英検準1級レベル</span></p></div>'; }
 function langTiles(){
   if (langNow() === "en") return card("stress","Syllable Stomp","stress",'<span aria-hidden="true">REcord or reCORD?</span><span class="sr-only">Record, the noun, or record, the verb?</span> Tap the strong syllable',"c6",{href:"stress.html"})+
-      card("prep","Preposition Pop","prep","in, on, at or for?","c3",{href:"preps.html"})+
-      card("spell","Spelling Keys","spell","Type the missing word","c1",{href:"spelling.html"})+
-      card("pairen","Pair Up","pairen","Words that mean the same","c4",{href:"pairs-en.html"});
+    '<p class="lsoon">More English games are coming: Spelling Keys, Preposition Pop, Word Sprint, Pair Up, Collocation Match and more.</p>';
   return card("rain","Kana Rain","rain","Catch the kana","c1")+
       card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
       card("sprint","Word Sprint","sprint","Word to meaning","c5")+
@@ -1443,13 +1422,6 @@ var MODES = {
   pairs:    {def:"relaxed", list:[["relaxed","Normal","3 boards of 6 pairs. No clock.","Normal"],["timed","Time Attack","90 seconds. A wrong pair costs 3 seconds.","Time Attack"],["endless","Endless","Boards keep coming; 3 eggs.","Endless"]], board:{relaxed:"pairs.relaxed", timed:"pairs.timed", endless:"pairs.endless"}},
   /* Particle Pop (arcade/pop.html, rebuilt as a retro game Dec 2026): its chips live on its own title screen; the hub reads arcade.modes.pop for the score plate */
   pop:      {def:"relaxed", list:[["relaxed","Normal","15 sentences, no clock.","Normal"],["timed","Time Attack","60 seconds of aiming.","Time Attack"],["endless","Endless","The bubbles sink; 3 eggs.","Endless"]], board:{relaxed:"pop.relaxed", timed:"pop", endless:"pop.endless"}},
-  /* Pair Up, English (arcade/pairs-en.html) and Collocation Match (arcade/collocations.html): Pair Up's engine, their own boards */
-  pairen:   {def:"relaxed", list:[["relaxed","Normal","3 boards of 6 pairs. No clock.","Normal"],["timed","Time Attack","90 seconds. A wrong pair costs 3 seconds.","Time Attack"],["endless","Endless","Boards keep coming; 3 eggs.","Endless"]], board:{relaxed:"pairen.relaxed", timed:"pairen.timed", endless:"pairen.endless"}},
-  colloc:   {def:"relaxed", list:[["relaxed","Normal","3 boards of 6 pairs. No clock.","Normal"],["timed","Time Attack","90 seconds. A wrong pair costs 3 seconds.","Time Attack"],["endless","Endless","Boards keep coming; 3 eggs.","Endless"]], board:{relaxed:"colloc.relaxed", timed:"colloc.timed", endless:"colloc.endless"}},
-  /* Spelling Keys (arcade/spelling.html): Kana Keys for English, on the same engine */
-  spell:    {def:"relaxed", list:[["relaxed","Normal","15 words, 3 eggs.","Normal"],["timed","Time Attack","120 seconds of typing.","Time Attack"],["endless","Endless","The foxes get faster; 3 eggs.","Endless"]], board:{relaxed:"spell", timed:"spell.timed", endless:"spell.endless"}},
-  /* Preposition Pop (arcade/preps.html): Particle Pop for English, on the same engine */
-  prep:     {def:"relaxed", list:[["relaxed","Normal","15 sentences, no clock.","Normal"],["timed","Time Attack","60 seconds of aiming.","Time Attack"],["endless","Endless","The bubbles sink; 3 eggs.","Endless"]], board:{relaxed:"prep.relaxed", timed:"prep", endless:"prep.endless"}},
   rain:     {def:"relaxed", list:[["relaxed","Normal","25 kana. They wait at the bottom.","Normal"],["timed","Time Attack","90 seconds. A kana that lands is a miss.","90 sec"],["endless","Endless","3 eggs. A kana that lands costs one.","Endless"]], board:{relaxed:"rain.relaxed", timed:"rain.timed", endless:"rain"}},
   /* Color Match (arcade/color.html, a retro game on arcade/retro.js): its chips live on its own title screen */
   color:    {def:"relaxed", list:[["relaxed","Normal","No time limit. 3 balls a round. A wrong catch shows you why.","Normal"],["timed","Time Attack","200 seconds for 5 rounds. Beat the clock!","Time Attack"],["endless","Endless","Rounds keep coming until your eggs run out.","Endless"]], board:{relaxed:"color.relaxed", timed:"color.timed", endless:"color.endless"}},

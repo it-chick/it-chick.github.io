@@ -74,7 +74,7 @@ ICA.addUnit({
       id:"t5u3-cp05",
       lesson:"t5u3-l3",
       level:2,
-      q:"Dmitri’s AI draft cites a real article by a real author. The article is about cats, and the claim is about dogs. Which kind of failure is this?",
+      q:"An AI draft cites a real article by a real author. The article is about cats, and the claim is about dogs. Which kind of failure is this?",
       options:[
         {t:"The source exists, but it doesn’t say that", ok:true, why:"Only opening the article shows this problem."},
         {t:"The source doesn’t exist in any library", why:"It does exist, so a title search would not find the problem."},
@@ -105,7 +105,7 @@ ICA.addUnit({
       id:"t5u3-cp07",
       lesson:"t5u3-l5",
       level:2,
-      q:"Ana has one minute, not three, before an AI-drafted message goes to 300 parents. It has a date, a place and a thank-you line. What is the best use of the minute?",
+      q:"You have one minute, not three, before an AI-drafted message goes to 300 parents. It has a date, a place and a thank-you line. What is the best use of the minute?",
       options:[
         {t:"Read the whole message slowly from the first word to the last", why:"It feels careful, but reading alone doesn’t show whether a date is right."},
         {t:"Ask the AI tool to look for mistakes in its own message", why:"The tool doesn’t have the school calendar."},
@@ -117,11 +117,11 @@ ICA.addUnit({
       id:"t5u3-cp08",
       lesson:"t5u3-l3",
       level:2,
-      q:"Selin’s report says, “Two thirds of customers prefer paper bags (Market Study, 2025).” She opens the study: 41% prefer paper, and 26% have no preference. What should happen to the sentence?",
+      q:"A report says, “Two thirds of customers prefer paper bags (Market Study, 2025).” You open the study: 41% prefer paper, and 26% have no preference. What should happen to the sentence?",
       options:[
         {t:"It should say that 41% prefer paper bags", ok:true, why:"The source is good, and the claim has to match it."},
         {t:"It should stay, since 41% and 26% make about two thirds", why:"People with no preference don’t prefer paper."},
-        {t:"It should stay, with a different study in the brackets", why:"That looks for support for a number she now knows is wrong."},
+        {t:"It should stay, with a different study in the brackets", why:"That looks for support for a number that you now know is wrong."},
         {t:"It should lose the number and say “most customers”", why:"41% is less than half, so “most” is wrong as well."}
       ]
     },
@@ -129,10 +129,10 @@ ICA.addUnit({
       id:"t5u3-cp09",
       lesson:"t5u3-l5",
       level:3,
-      q:"An assistant writes a summary of a 200-page safety report. Goran, who has 25 years of experience, reads the summary and says that nothing looks wrong. Which risk remains?",
+      q:"An assistant writes a summary of a 200-page safety report. The safety manager, who has 25 years of experience, reads the summary and says that nothing looks wrong. Which risk remains?",
       options:[
         {
-          t:"None, because 25 years of experience protects him from the tool’s mistakes",
+          t:"None, because 25 years of experience protects a manager from the tool’s mistakes",
           why:"In the X-ray study, long experience helped but didn’t protect the doctors."
         },
         {t:"The summary may be too short to include in the company’s yearly records", why:"Length isn’t a safety risk."},
@@ -141,7 +141,7 @@ ICA.addUnit({
           ok:true,
           why:"This joins two lessons: we miss what a tool doesn’t mention, and summaries drop limits."
         },
-        {t:"Goran may know the subject too well to understand a simple summary", why:"Knowledge helps him. The danger is trusting what is on the page."}
+        {t:"The manager may know the subject too well to understand a simple summary", why:"Knowledge helps. The danger is trusting what is on the page."}
       ]
     },
     {
@@ -183,14 +183,14 @@ ICA.addUnit({
       id:"t5u3-cp12",
       lesson:"t5u3-l6",
       level:3,
-      q:"Nadia asks an AI tool about a pain in her leg. It answers with three possible causes and a link to a real health service page. She has checked that the page exists. What matters most now?",
+      q:"You ask an AI tool about a pain in your leg. It answers with three possible causes and a link to a real health service page. You have checked that the page exists. What matters most now?",
       options:[
-        {t:"A second link, so that two pages support the answer", why:"More pages still describe people in general, not Nadia."},
+        {t:"A second link, so that two pages support the answer", why:"More pages still describe people in general, not you."},
         {t:"A search for each of the three causes, to choose the best one", why:"Choosing is the hard part. In the 2026 study, most people chose wrongly."},
         {
-          t:"A professional who can ask what she left out",
+          t:"A professional who can ask what you left out",
           ok:true,
-          why:"The page is real, but the answer depends on details about her that the tool didn’t ask for."
+          why:"The page is real, but the answer depends on details about you that the tool didn’t ask for."
         },
         {
           t:"A newer AI tool, since the first one gave three causes and not one",
@@ -258,23 +258,23 @@ ICA.addUnit({
           h:"A name for every step",
           body:[
             "When you work alone, the rule is simple: you sent it, so you answer for it. In a team, it is easy to lose track. One person asks the tool, another copies the answer, and a third presses Send. Each one thinks that somebody else checked.",
-            "So give each step a name before the work starts.",
+            "So give each step a name before the work starts. Here is an invented example: a notice at a public library. For your own team, write people’s names in the last column.",
             {
               table:[
-                ["Step", "The question to settle", "At Kwame’s library"],
-                ["Allow", "Who decides that AI may be used for this task?", "The branch manager"],
-                ["Draft", "Who writes the request and gives the facts?", "Kwame"],
-                ["Check", "Who compares the draft with the facts?", "Hana, who knows the building"],
-                ["Send", "Whose name is on it, and who gets the replies?", "Kwame"]
+                ["Step", "The question to settle", "Who does it"],
+                ["Allow", "Who decides that AI may be used for this task?", "The library manager"],
+                ["Draft", "Who writes the request and gives the facts?", "The events organizer"],
+                ["Check", "Who compares the draft with the facts?", "The caretaker, who knows the building"],
+                ["Send", "Whose name is on it, and who gets the replies?", "The events organizer"]
               ]
             },
-            "One person can hold several roles. For a small notice, Kwame can do the last three himself. What matters is that no step belongs to “everyone.”"
+            "One person can hold several roles. For a small notice, the organizer can do the last three alone. What matters is that no step belongs to “everyone.”"
           ]
         },
         {
           h:"Example: the facts nobody gave it",
           body:[
-            "Kwame Mensah organizes events at a public library. He gives an AI assistant the facts and asks for a notice.",
+            "**Practice case (invented):** you organize events at a public library, and you are planning a repair afternoon. You give an AI assistant the facts and ask for a notice.",
             {
               ex:"Write a short, friendly notice for our library’s repair afternoon. Saturday, February 6, 2027, from 1:00 to 4:00 p.m., in the ground-floor meeting room. Volunteers will help people repair small household items and clothes. It is free.",
               label:"The request"
@@ -283,10 +283,10 @@ ICA.addUnit({
               ex:"Bring it back to life! Join our free Repair Afternoon on Saturday, February 6, 2027, from 1:00 to 4:00 p.m. in the ground-floor meeting room. Our expert volunteers will fix your small household items and clothes while you enjoy tea and coffee. All spare parts are provided. Everyone is welcome, and free parking is available!",
               label:"Sample AI answer (written for this lesson)"
             },
-            "The date, time and room are right, and the opening is cheerful. Now look for [[ai-filled-detail|filled-in details]]: facts that Kwame never gave.",
+            "The date, time and room are right, and the opening is cheerful. Now look for [[ai-filled-detail|filled-in details]]: facts that you never gave.",
             {
               table:[
-                ["In the draft", "What Kwame knows"],
+                ["In the draft", "What you know"],
                 ["“expert volunteers”", "They are neighbors who like repairing things."],
                 ["“will fix”", "They will **help** people try. Some items can’t be repaired."],
                 ["“tea and coffee”", "No drinks are allowed in that room."],
@@ -294,14 +294,14 @@ ICA.addUnit({
                 ["“free parking”", "The parking lot costs money on Saturdays."]
               ]
             },
-            "Each addition is common in event notices, and that is why the tool produced it. Each one is also a promise. Picture a visitor who pays for parking and brings a broken lamp that needs a new part. That visitor will want to talk to Kwame."
+            "Each addition is common in event notices, and that is why the tool produced it. Each one is also a promise. Picture a visitor who pays for parking and brings a broken lamp that needs a new part. That visitor will want to talk to you."
           ]
         },
         {
           h:"Your turn 1: find the promises",
           body:[
             {h:"Your turn 1"},
-            "Dilnoza Karimova is the office manager at a language school. A parent asks what happens if a child misses a class. The school’s rule is: *“If you tell us 24 hours before, we offer one make-up class each term, if there is space. We don’t give refunds for missed classes.”*",
+            "**Practice case (invented):** you work in the office of a language school. A parent asks what happens if a child misses a class. The school’s rule is: *“If you tell us 24 hours before, we offer one make-up class each term, if there is space. We don’t give refunds for missed classes.”*",
             {
               ex:"Dear parent, thank you for your message! Don’t worry, we understand that children get ill. If your child misses a class, we will arrange a make-up class at a time that suits you. If no class is available, you will receive a refund within 14 days. Kind regards, The School Office",
               label:"Sample AI answer (written for this lesson)"
@@ -323,10 +323,10 @@ ICA.addUnit({
               ]
             },
             {
-              ex:"Dear Mrs. Aydın, thank you for asking. If you tell us at least 24 hours before the class, we can offer one make-up class each term, if there is space. We’re sorry that we can’t give refunds for missed classes. Please call or write to the office as early as you can. Dilnoza Karimova, School Office",
+              ex:"Dear [parent’s name], thank you for asking. If you tell us at least 24 hours before the class, we can offer one make-up class each term, if there is space. We’re sorry that we can’t give refunds for missed classes. Please call or write to the office as early as you can. [Your name], School Office",
               label:"A model reply"
             },
-            "The model is less sweet than the AI draft, and it is true. It also has Dilnoza’s name on it. Signing with a real name tells the parent who to ask. It is also a reminder to read the text once more."
+            "The model is less sweet than the AI draft, and it is true. It also ends with your own name. Signing with a real name tells the parent who to ask. It is also a reminder to read the text once more."
           ]
         },
         {
@@ -343,14 +343,14 @@ ICA.addUnit({
             },
             "You can say that an AI tool was involved, if it helps the reader. Say it as a fact about your process, not as an excuse. A useful correction has four short parts: what was wrong, what is right, what you will do, and how to reach you. For the apology itself, see {{apologizing-well}}.",
             {h:"Your turn 2"},
-            "Kwame’s notice went out with the free parking line. Eleven people have signed up. The number 4 bus stops outside, and there is a free bicycle rack. Write his correction in five sentences or fewer. A model is at the start of the next part."
+            "Go back to the library’s repair afternoon. Your notice went out with the free parking line. Eleven people have signed up. The number 4 bus stops outside, and there is a free bicycle rack. Write your correction in five sentences or fewer. A model is at the start of the next part."
           ]
         },
         {
           h:"Check Your turn 2",
           body:[
             {
-              ex:"Our notice about the Repair Afternoon on February 6 said that parking is free. That was wrong, and I’m sorry: the parking lot costs money on Saturdays. The number 4 bus stops outside the library, and there is a free bicycle rack at the door. If you have questions, call me at the front desk. Kwame Mensah",
+              ex:"Our notice about the Repair Afternoon on February 6 said that parking is free. That was wrong, and I’m sorry: the parking lot costs money on Saturdays. The number 4 bus stops outside the library, and there is a free bicycle rack at the door. If you have questions, call me at the front desk. [Your name]",
               label:"A model correction"
             },
             "Did yours give the right fact in plain words, offer something useful, and avoid blaming the software? Then it does the job.",
@@ -387,12 +387,12 @@ ICA.addUnit({
           id:"t5u3-l1-x1",
           after:1,
           type:"mcq",
-          q:"Mateo owns a bicycle shop. A customer comes in with an email from the shop that says “free brake check with every repair.” An AI assistant wrote that line, and nobody noticed. Who should answer the customer?",
+          q:"You own a bicycle shop. A customer comes in with an email from your shop that says “free brake check with every repair.” An AI assistant wrote that line, and nobody noticed. Who should answer the customer?",
           options:[
             {t:"The company that makes the AI assistant", why:"The customer has no contact with that company. The email came from the shop."},
             {t:"Nobody, because no person chose those words", why:"A person chose to send them. That is the choice that counts."},
             {
-              t:"Mateo, because the email came from his shop",
+              t:"You, because the email came from your shop",
               ok:true,
               why:"The customer received a promise from the shop. How the shop wrote the email doesn’t change that."
             },
@@ -403,7 +403,7 @@ ICA.addUnit({
           id:"t5u3-l1-x3",
           after:2,
           type:"match",
-          q:"Ingrid’s charity uses AI to draft a monthly letter to donors. Match each step with the question it settles.",
+          q:"A charity uses AI to draft a monthly letter to donors. Match each step with the question it settles.",
           pairs:[
             ["Allow", "May we use AI for this letter at all?", "Someone must decide this before the work starts."],
             ["Draft", "Which facts go into the request?", "The drafter supplies the facts, so they need the right ones."],
@@ -415,21 +415,21 @@ ICA.addUnit({
           id:"t5u3-l1-x2",
           after:3,
           type:"spot",
-          q:"Mateo gave an assistant three facts for a customer message: the bicycle is ready, the total is $64, and the shop closes at 6:00 p.m. Tap the parts that are **facts or promises he never gave**.",
-          ask:"was never in Mateo’s facts",
+          q:"A bicycle shop owner gave an assistant three facts for a customer message: the bicycle is ready, the total is $64, and the shop closes at 6:00 p.m. Tap the parts that are **facts or promises the owner never gave**.",
+          ask:"was never in the owner’s facts",
           parts:[
             "Hello! ",
-            {t:"Your bicycle is ready to collect.", flag:false, why:"This was one of Mateo’s three facts."},
+            {t:"Your bicycle is ready to collect.", flag:false, why:"This was one of the owner’s three facts."},
             " ",
-            {t:"The total is $64.", flag:false, why:"Mateo gave this price."},
+            {t:"The total is $64.", flag:false, why:"The owner gave this price."},
             " ",
             {
               t:"We have also cleaned and oiled the chain free of charge.",
               flag:true,
-              why:"Mateo said nothing about the chain. If it isn’t clean, the customer will be annoyed."
+              why:"The owner said nothing about the chain. If it isn’t clean, the customer will be annoyed."
             },
             " ",
-            {t:"We’re open until 6:00 p.m.", flag:false, why:"This matches the closing time he gave."},
+            {t:"We’re open until 6:00 p.m.", flag:false, why:"This matches the closing time in the facts."},
             " ",
             {
               t:"All our repairs come with a 12-month guarantee.",
@@ -443,14 +443,14 @@ ICA.addUnit({
           id:"t5u3-l1-x5",
           after:3,
           type:"sort",
-          q:"Dilnoza’s facts were: *“Parents’ evening, March 18, 5:00 p.m., Room 2.”* Sort the lines from the AI draft.",
-          buckets:["From her facts", "Added by the tool"],
+          q:"A school office gave an AI assistant these facts: *“Parents’ evening, March 18, 5:00 p.m., Room 2.”* Sort the lines from the AI draft.",
+          buckets:["From the facts", "Added by the tool"],
           items:[
-            {t:"“on March 18”", b:0, why:"She gave this date."},
+            {t:"“on March 18”", b:0, why:"The office gave this date."},
             {t:"“light refreshments will be served”", b:1, why:"A common line in invitations, but nobody planned any food."},
-            {t:"“in Room 2”", b:0, why:"She gave this room."},
+            {t:"“in Room 2”", b:0, why:"The office gave this room."},
             {t:"“each meeting takes 15 minutes”", b:1, why:"The number is invented, and parents will plan around it."},
-            {t:"“starting at 5:00 p.m.”", b:0, why:"She gave this time."},
+            {t:"“starting at 5:00 p.m.”", b:0, why:"The office gave this time."},
             {t:"“interpreters are available”", b:1, why:"This is a serious promise to a parent who needs one."}
           ]
         },
@@ -588,7 +588,7 @@ ICA.addUnit({
         {
           h:"Example: a number that means something else",
           body:[
-            "Ingrid Lund runs the volunteers for a food bank. She needs one paragraph for a funder. Her own records say:",
+            "**Practice case (invented):** you organize the volunteers at a food bank. You need one paragraph for a funder. Your own records say:",
             {
               table:[
                 ["January to March 2026", "Figure"],
@@ -603,10 +603,10 @@ ICA.addUnit({
               ex:"From January to March 2026, our food bank helped 720 households, a 25% increase on the same months in 2025. Each parcel contained an average of 15 kg of food. Demand grew every month, making us one of the busiest food banks in the area.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Ingrid checks each claim with a calculator and her table.",
+            "Check each claim with a calculator and the table.",
             {
               list:[
-                "**720:** 212 + 238 + 270 = 720. The sum is right, but the word is wrong. She counted *parcels*. A household that came three times got three parcels, so 720 parcels may be 300 households.",
+                "**720:** 212 + 238 + 270 = 720. The sum is right, but the word is wrong. The table counts *parcels*. A household that came three times got three parcels, so 720 parcels may be 300 households.",
                 "**25%:** 720 − 600 = 120 more parcels. 120 ÷ 600 = 0.20, so the increase is **20%**.",
                 "**15 kg:** 10,800 ÷ 720 = 15. Right.",
                 "**Grew every month:** 212, 238, 270. Right.",
@@ -615,18 +615,18 @@ ICA.addUnit({
             },
             {
               ex:"From January to March 2026, our food bank gave out 720 food parcels, 20% more than in the same months of 2025. The average parcel held 15 kg of food. The number rose every month.",
-              label:"Ingrid’s version"
+              label:"A corrected version"
             },
-            "The wrong word was the most serious problem. “720 households” could have doubled the number of families, or more. Ingrid would have to explain that to the funder later. After every number, ask: **720 *what*?** For more on percentages, see {{percentages-rates}}."
+            "The wrong word was the most serious problem. “720 households” could have doubled the number of families, or more. You would have to explain that to the funder later. After every number, ask: **720 *what*?** For more on percentages, see {{percentages-rates}}."
           ]
         },
         {
           h:"Your turn 1: check a price",
           body:[
             {h:"Your turn 1"},
-            "Mateo Rojas repairs bicycles. A customer needs three tires at $28 each and one and a half hours of work at $40 an hour. Sales tax is 10%. Mateo’s first price, with a different tire, was $176 in total. He asks an AI assistant to write the message.",
+            "**Practice case (invented):** a mechanic repairs bicycles. A customer needs three tires at $28 each and one and a half hours of work at $40 an hour. Sales tax is 10%. The first price, with a different tire, was $176 in total. The mechanic asks an AI assistant to write the message.",
             {
-              ex:"Hi Bohdan, here is your new price. Three tires: $84. Labor: $60. Subtotal: $144. With 10% tax, the total is $154.40. That saves you 15% on our first price! This offer is valid until Friday, February 28, 2027. Mateo",
+              ex:"Hi [customer’s name], here is your new price. Three tires: $84. Labor: $60. Subtotal: $144. With 10% tax, the total is $154.40. That saves you 15% on our first price! This offer is valid until Friday, February 28, 2027. [Mechanic’s name]",
               label:"Sample AI answer (written for this lesson)"
             },
             "Check every number with a calculator, and the date with a calendar. Write down what is wrong and the correct figure. A model is at the start of the next part."
@@ -647,7 +647,7 @@ ICA.addUnit({
               ]
             },
             "The first three lines are right. That makes it easy to trust the fourth. Errors often come late in a chain of steps, so check the last line first.",
-            "You can’t repair the date alone. Mateo has to decide: Friday the 26th, or Sunday the 28th?"
+            "You can’t repair the date alone. The mechanic has to decide: Friday the 26th, or Sunday the 28th?"
           ]
         },
         {
@@ -710,7 +710,7 @@ ICA.addUnit({
           id:"t5u3-l2-x1",
           after:1,
           type:"sort",
-          q:"Kwame is reading an AI draft about his library. Sort the phrases.",
+          q:"You are reading an AI draft about a library. Sort the phrases.",
           buckets:["Mark it and check it", "No check needed"],
           items:[
             {t:"“opened in 1924”", b:0, why:"A date is right or wrong. The library’s own history file will say."},
@@ -725,7 +725,7 @@ ICA.addUnit({
           id:"t5u3-l2-x2",
           after:2,
           type:"mcq",
-          q:"An AI draft says that 38% of people in Ana’s city cycle to work. She finds the same figure on six blogs. None of them says who counted. What should she do?",
+          q:"An AI draft says that 38% of people in your city cycle to work. You find the same figure on six blogs. None of them says who counted. What should you do?",
           options:[
             {
               t:"Use the figure, because six different websites have the same number",
@@ -794,8 +794,8 @@ ICA.addUnit({
           id:"t5u3-l2-x6",
           after:3,
           type:"explain",
-          q:"Ingrid’s draft said “720 households,” and her table said 720 parcels. A friend says, “The number is right, so what’s the problem?” Explain it to the friend.",
-          model:"The number is right, but it counts something else. She counted parcels, and one family can get a parcel every month. If 240 families each came three times, that is 720 parcels and only 240 households. The funder would think she helped many more families than she can show. A number needs the right word after it, or it gives false information.",
+          q:"A food bank’s AI draft said “720 households,” and its own table said 720 parcels. A friend says, “The number is right, so what’s the problem?” Explain it to the friend.",
+          model:"The number is right, but it counts something else. The food bank counted parcels, and one family can get a parcel every month. If 240 families each came three times, that is 720 parcels and only 240 households. The funder would think that the food bank helped many more families than it can show. A number needs the right word after it, or it gives false information.",
           points:["Says parcels and households are different counts", "Explains that one household can get several parcels", "Says how the reader would be misled"],
           size:"3–4 sentences"
         }
@@ -917,41 +917,41 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Example: Kwame checks a reading list",
+          h:"Example: checking a reading list",
           body:[
-            "Kwame wants a small book table for the repair afternoon. He asks an assistant for four books. (All the books and authors here are invented for this lesson.)",
+            "**Practice case (invented):** you work at a library that is planning a repair afternoon, where people learn to mend things. You want a small table of books, and you ask an assistant for four. The books are invented for this lesson, and letters stand for the authors’ names.",
             {
-              ex:"1. *The Patient Repairer*, Lidia Marchetti (2018)\n2. *Mending Together*, Samuel Okoro (2021)\n3. *A Small History of the Needle*, Aigerim Bekova (2015)\n4. *Fix It First*, Samuel Okoro (2020)",
+              ex:"1. *The Patient Repairer*, Author A (2018)\n2. *Mending Together*, Author B (2021)\n3. *A Small History of the Needle*, Author C (2015)\n4. *Fix It First*, Author B (2020)",
               label:"Sample AI answer (written for this lesson)"
             },
-            "He searches each exact title in the library catalog.",
+            "You search each exact title in the library catalog.",
             {
               table:[
                 ["Title", "What the catalog shows", "Decision"],
-                ["*The Patient Repairer*", "Marchetti, 2018", "Keep"],
-                ["*Mending Together*", "No results. Okoro has two other books.", "Cut"],
-                ["*A Small History of the Needle*", "Bekova, 2015. For readers aged 6 to 9.", "Move to the children’s table"],
-                ["*Fix It First*", "Okoro, 2012, not 2020", "Correct the year"]
+                ["*The Patient Repairer*", "Author A, 2018", "Keep"],
+                ["*Mending Together*", "No results. Author B has two other books.", "Cut"],
+                ["*A Small History of the Needle*", "Author C, 2015. For readers aged 6 to 9.", "Move to the children’s table"],
+                ["*Fix It First*", "Author B, 2012, not 2020", "Correct the year"]
               ]
             },
-            "Only one of the four lines could go on the poster as it was. Book 2 is the dangerous one: the author is real, and he does write about repairs. Book 3 shows why question 4 is there. It exists, but it isn’t right for this table."
+            "Only one of the four lines could go on the poster as it was. Book 2 is the dangerous one: the author is in the catalog, and writes about repairs. Book 3 shows why question 4 is there. It exists, but it isn’t right for this table."
           ]
         },
         {
           h:"Your turn 1: does it say that?",
           body:[
             {h:"Your turn 1"},
-            "Dilnoza is writing to the city about bicycle parking near the school. An assistant gives her this paragraph with a source.",
+            "**Practice case (invented):** you are writing to the city about bicycle parking near a school. An assistant gives you this paragraph with a source.",
             {
               ex:"Safer parking increases cycling by 61% (City Cycling Report, 2026, page 14). As the report puts it, “Safe parking is the best way to get people onto bicycles.”",
               label:"Sample AI answer (written for this lesson)"
             },
-            "The report is real in our example, and she opens it. This is page 14:",
+            "In this practice case, the report exists, and you open it. This is page 14:",
             {
               ex:"We asked 310 people who already cycle at least once a month. Of these, 61% said they would cycle more often if there were safer places to park. We did not measure whether people cycled more after new parking was built.",
               label:"Page 14 of the report (invented for this lesson)"
             },
-            "Answer the first three questions for the claim and for the quote. Then write one sentence that Dilnoza can safely send. A model is at the start of the next part."
+            "Answer the first three questions for the claim and for the quote. Then write one sentence that you can safely send. A model is at the start of the next part."
           ]
         },
         {
@@ -966,9 +966,9 @@ ICA.addUnit({
             },
             {
               ex:"In the City Cycling Report (2026, page 14), 61% of the 310 regular cyclists asked said they would cycle more often if there were safer places to park.",
-              label:"A sentence she can send"
+              label:"A sentence you can send"
             },
-            "Her new sentence is less dramatic, and it still supports her request. If someone at the city opens page 14, they will find exactly what she wrote."
+            "The new sentence is less dramatic, and it still supports your request. If someone at the city opens page 14, they will find exactly what you wrote."
           ]
         },
         {
@@ -985,9 +985,9 @@ ICA.addUnit({
             },
             "Check sources that people give you, too. A coworker’s list may come from an AI tool, and they may not think to tell you. Lawyers have learned this in public: in June 2025, the High Court in London gave a judgment about court documents that named cases which did not exist. Ask, “Did you open these?” before you put your name under them.",
             {h:"Your turn 2"},
-            "Go back to Kwame’s list. Another visitor asks for *Mending Together* by name, because she saw it on an old draft of the poster. Write what Kwame should say, in two or three sentences.",
+            "Go back to the library’s book list. A visitor asks for *Mending Together* by name, because it was on an old draft of the poster. Write what you would say, in two or three sentences.",
             {
-              ex:"“I’m sorry, that title was a mistake in our draft: I can’t find any book with that name. Samuel Okoro did write *Fix It First*, and we have it here. Would you like to see it?”",
+              ex:"“I’m sorry, that title was a mistake in our draft: I can’t find any book with that name. [Author B] did write *Fix It First*, and we have it here. Would you like to see it?”",
               label:"Check Your turn 2: a model"
             }
           ]
@@ -1050,22 +1050,22 @@ ICA.addUnit({
           id:"t5u3-l3-x2",
           after:3,
           type:"order",
-          q:"Priya’s AI draft names a report. Put her checks in a sensible order.",
+          q:"Your AI draft names a report. Put your checks in a sensible order.",
           items:[
             {t:"Search for the exact title in quotation marks", why:"If it doesn’t exist, nothing else matters."},
-            {t:"Compare the author, year and page", why:"Now she knows which report it is."},
+            {t:"Compare the author, year and page", why:"Now you know which report it is."},
             {t:"Open it and find the sentence behind the claim", why:"This is where most hidden problems appear."},
             {t:"Ask whether it is first-hand and still current", why:"A real, correct source can still be a poor choice."},
-            {t:"Keep the claim, rewrite it or cut it", why:"The decision comes last, when she knows what the source says."}
+            {t:"Keep the claim, rewrite it or cut it", why:"The decision comes last, when you know what the source says."}
           ]
         },
         {
           id:"t5u3-l3-x3",
           after:4,
           type:"mcq",
-          q:"Lucas finds that a book in his AI list doesn’t exist. The author is real and has written other books. What is the best next step?",
+          q:"You find that a book in your AI list doesn’t exist. The author is real and has written other books. What is the best next step?",
           options:[
-            {t:"Look at the author’s real books, and choose one only if it fits", ok:true, why:"He starts from what exists and judges it himself."},
+            {t:"Look at the author’s real books, and choose one only if it fits", ok:true, why:"You start from what exists, and you judge it yourself."},
             {t:"Keep the title on the list, because the author probably plans to write it", why:"There is no sign of that. The tool put likely words together."},
             {t:"Ask the tool for the book’s ISBN, to be sure that it exists", why:"The tool can invent a number as easily as a title."},
             {t:"Keep the author’s name, and write “various books” after it", why:"That hides the problem and tells readers nothing."}
@@ -1095,16 +1095,16 @@ ICA.addUnit({
           id:"t5u3-l3-x5",
           after:7,
           type:"mcq",
-          q:"Mei’s report says, “Most residents want longer library hours,” with a source. She opens it: 48% wanted longer hours, 35% didn’t, and 17% weren’t sure. What should she do?",
+          q:"Your report says, “Most residents want longer library hours,” with a source. You open it: 48% wanted longer hours, 35% didn’t, and 17% weren’t sure. What should you do?",
           options:[
             {t:"Keep “most,” because more people wanted it than didn’t", why:"“Most” means more than half. 48% is the largest group, but not most."},
-            {t:"Search for another survey in which more than half said yes", why:"That looks for support for an answer she has already chosen."},
+            {t:"Search for another survey in which more than half said yes", why:"That looks for support for an answer you have already chosen."},
             {
               t:"Write “48% of the residents asked wanted longer hours”",
               ok:true,
               why:"The source is good, and it says something weaker. The claim changes to match it."
             },
-            {t:"Remove the source, and keep the sentence as a general opinion", why:"Now readers can’t check a claim that she knows is wrong."}
+            {t:"Remove the source, and keep the sentence as a general opinion", why:"Now readers can’t check a claim that you know is wrong."}
           ]
         },
         {
@@ -1215,9 +1215,9 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Example: a study for the clinic",
+          h:"Example: a study for a clinic",
           body:[
-            "Amina Yusuf is the front-desk coordinator at a small clinic. A doctor forwards a short study and asks for two lines for the staff meeting.",
+            "**Practice case (invented):** you work at the front desk of a small clinic. A doctor forwards a short study and asks you for two lines for the staff meeting.",
             {
               ex:"We followed 86 adults aged 60 to 75 at two city clinics for three months. Those who received a phone call the day before missed 8% of their appointments. Those who received no call missed 15%. We do not know whether the effect lasts longer, or whether text messages would work as well.",
               label:"The original (invented for this lesson)"
@@ -1226,7 +1226,7 @@ ICA.addUnit({
               ex:"Phone reminders cut missed appointments by almost half. Clinics should call every patient the day before a visit. Text messages are a good low-cost alternative.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Amina puts the two texts next to each other and goes through the summary one sentence at a time.",
+            "Put the two texts next to each other, and go through the summary one sentence at a time.",
             {
               table:[
                 ["Summary", "What was lost"],
@@ -1237,16 +1237,16 @@ ICA.addUnit({
             },
             {
               ex:"In one three-month study of 86 patients aged 60 to 75, those who got a phone call the day before missed 8% of appointments, and the others missed 15%. The study didn’t test text messages or younger patients.",
-              label:"Amina’s two lines"
+              label:"Two lines for the meeting"
             },
-            "Her version is a little longer. It also saves the clinic from planning text messages because of a study that never tested them."
+            "This version is a little longer. It also saves the clinic from planning text messages because of a study that never tested them."
           ]
         },
         {
           h:"Your turn 1: put the limits back",
           body:[
             {h:"Your turn 1"},
-            "Mateo reads about a new chain oil. Compare the test with the summary.",
+            "Here is a test of a new chain oil for bicycles. Compare the test with the summary.",
             {
               ex:"We tested the oil on 12 bicycles ridden in dry weather for six weeks. On 9 of them, the chain showed less wear than with our old oil. The maker supplied the oil for free. We have not yet tested it in rain.",
               label:"The original (invented for this lesson)"
@@ -1277,12 +1277,12 @@ ICA.addUnit({
           h:"Whose voice is missing?",
           body:[
             "A summary can keep every number and still be unfair. Many voices saying the same thing are easy to summarize. One voice saying something different is easy to lose.",
-            "Kwame’s library asked visitors about opening on Sundays. Forty people wrote comments. He asked an assistant for a summary.",
+            "Here is an invented example. A library asked visitors about opening on Sundays, and forty people wrote comments. The library manager asked an assistant for a summary.",
             {
               ex:"Visitors are excited about Sunday opening and praised the friendly staff. A few people mentioned practical details.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "What were the “practical details”? He goes back to the comments.",
+            "What were the “practical details”? The comments themselves say:",
             {
               list:[
                 "Two wheelchair users wrote that the only door open on Sundays has steps.",
@@ -1399,7 +1399,7 @@ ICA.addUnit({
           id:"t5u3-l4-x4",
           after:5,
           type:"sort",
-          q:"Ingrid summarizes 50 comments from volunteers. Which details should stay in a short summary?",
+          q:"A food bank manager summarizes 50 comments from volunteers. Which details should stay in a short summary?",
           buckets:["Keep it", "It can go"],
           items:[
             {t:"Four drivers say the van’s brakes feel weak.", b:0, why:"Only four people, but somebody could get hurt."},
@@ -1550,16 +1550,16 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 1: a city council report",
+          h:"Your turn 1: a city council’s report",
           body:[
             {h:"Your turn 1"},
-            "Kwame needs a short item for the library’s noticeboard about a city council report. Linden Falls and its report are invented. First, read the original once. Then use the routine on the summary. It has **four mistakes**.",
+            "**Practice case (invented):** a library needs a short item for its noticeboard about a city council’s report. First, read the original once. Then use the routine on the summary. It has **four mistakes**.",
             {
-              ex:"The Transport Committee proposes closing Mill Street to cars on Saturdays, from April 3 to September 25, 2027, as a trial. Buses, and residents with a permit, may still use the street. The trial would cost $48,000, of which a state grant would pay $30,000. In a survey of 412 residents, 58% supported the trial, 27% opposed it and 15% were not sure. Shop owners on Mill Street were divided. The council will vote on January 12, 2027.",
-              label:"The original report"
+              ex:"The Transport Committee proposes closing the main shopping street to cars on Saturdays, from April 3 to September 25, 2027, as a trial. Buses, and residents with a permit, may still use the street. The trial would cost $48,000, of which a state grant would pay $30,000. In a survey of 412 residents, 58% supported the trial, 27% opposed it and 15% were not sure. Shop owners on the street were divided. The council will vote on January 12, 2027.",
+              label:"A city council’s report (invented for practice)"
             },
             {
-              ex:"Good news for walkers! The council has approved the closing of Mill Street to cars on Saturdays from April 3 to September 25, 2027. Buses and residents with a permit can still use the street. The trial will cost the city $48,000. In a survey of 412 residents, 58% supported the idea, and shop owners on Mill Street are in favor too. The council meets on January 21, 2027.",
+              ex:"Good news for walkers! The council has approved the closing of the main shopping street to cars on Saturdays from April 3 to September 25, 2027. Buses and residents with a permit can still use the street. The trial will cost the city $48,000. In a survey of 412 residents, 58% supported the idea, and shop owners on the street are in favor too. The council meets on January 21, 2027.",
               label:"Sample AI answer (written for this lesson)"
             },
             "Write down the four mistakes and the correct information. A model is at the start of the next part."
@@ -1609,9 +1609,9 @@ ICA.addUnit({
             "If you use a tool every week for the same job, write down what your checks find. This is a small **[[ai-audit|audit]]**: a regular look at the tool’s mistakes, so you can see a pattern.",
             {
               ex:"March 4, parents’ email: invented a refund rule\nMarch 11, parents’ email: fine\nMarch 18, schedule notice: wrong weekday\nMarch 25, schedule notice: wrong weekday\nPattern: check weekdays first. Put the full dates in the request.",
-              label:"Example: Dilnoza’s record for one month"
+              label:"Invented example: a school office’s record for one month"
             },
-            "Four lines told her where to look, and what to change in her request. A record also helps on the day when someone asks, “Can we trust this for the exam schedule?” She can answer with facts."
+            "Four lines are enough to show the office where to look, and what to change in the request. A record also helps on the day when someone asks, “Can we trust this for the exam schedule?” You can answer with facts."
           ]
         },
         {
@@ -1649,9 +1649,9 @@ ICA.addUnit({
           q:"Automation bias shows up in two ways. Which one is it?",
           buckets:["Accepted something wrong", "Missed something important"],
           items:[
-            {t:"Tomás follows the map into a street that is closed for repairs.", b:0, why:"The screen gave a wrong route, and he accepted it."},
+            {t:"A driver follows the map into a street that is closed for repairs.", b:0, why:"The screen gave a wrong route, and the driver accepted it."},
             {t:"The software marks no problems in an invoice, so nobody sees that it was paid twice.", b:1, why:"No warning appeared, so nobody looked."},
-            {t:"Mei changes a correct name because the spell-checker suggests another one.", b:0, why:"She accepted a wrong suggestion."},
+            {t:"An editor changes a correct name because the spell-checker suggests another one.", b:0, why:"The editor accepted a wrong suggestion."},
             {t:"The AI summary doesn’t mention a deadline, and the team misses it.", b:1, why:"The tool left it out, and the team didn’t look further."},
             {
               t:"A clerk types in the category that the system suggests, although the letter says something else.",
@@ -1696,7 +1696,7 @@ ICA.addUnit({
           id:"t5u3-l5-x4",
           after:2,
           type:"mcq",
-          q:"Bohdan has three minutes to check an AI reply to a customer. Which three claims should he trace first?",
+          q:"You have three minutes to check an AI reply to a customer. Which three claims should you trace first?",
           options:[
             {t:"The price, the delivery date and the return rule", ok:true, why:"If any of these is wrong, the customer loses money or time."},
             {t:"The greeting, the closing line and the length of the email", why:"These affect the tone. None of them can cost the customer money."},
@@ -1708,7 +1708,7 @@ ICA.addUnit({
           id:"t5u3-l5-x5",
           after:5,
           type:"mcq",
-          q:"Hana’s manager sends a 15-page AI report and says, “Please check it before the meeting in five minutes.” What is the most useful answer?",
+          q:"Your manager sends you a 15-page AI report and says, “Please check it before the meeting in five minutes.” What is the most useful answer?",
           options:[
             {t:"“Done, it looks good,” after reading the headings quickly", why:"People will rely on a check that didn’t happen."},
             {t:"“I’ll ask another AI tool to check all of it for us”", why:"That may find some problems, but it isn’t a check against the sources."},
@@ -1860,26 +1860,26 @@ ICA.addUnit({
                 ["**Money**", "Explain *fixed rate*. List the costs to ask about.", "Tax rules for your case, loans, investments"]
               ]
             },
-            {h:"Example: the clinic’s leaflet"},
-            "Amina’s clinic wants a simple leaflet for patients who are going to have a small operation. She asks an assistant for a first draft. She doesn’t include any patient’s details.",
+            {h:"Example: a clinic’s leaflet"},
+            "Here is an invented example. A clinic wants a simple leaflet for patients who are going to have a small operation. The office manager asks an assistant for a first draft, and doesn’t include any patient’s details.",
             {
               ex:"Before your procedure: Do not eat for 6 hours. You may drink water. Stop taking blood-thinning tablets two days before. Bring a list of your medicines. Ask someone to take you home.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Four of the lines sound sensible. One of them could seriously hurt someone. Blood-thinning tablets help to prevent strokes, and only the patient’s own doctor or nurse can say if and when to stop them. Even the sensible lines are not Amina’s to approve: the right number of hours depends on the operation.",
+            "Four of the lines sound sensible. One of them could seriously hurt someone. Blood-thinning tablets help to prevent strokes, and only the patient’s own doctor or nurse can say if and when to stop them. Even the sensible lines are not the office manager’s to approve: the right number of hours depends on the operation.",
             {
               ex:"**Do not stop any of your medicines unless your doctor or nurse tells you to.** If you take blood-thinning tablets, call us at least one week before.",
               label:"What the clinic’s nurse wrote"
             },
-            "Amina keeps the friendly layout from the draft. The nurse writes the medical lines and signs the final version. The tool saved time on the easy part, and a qualified person did the serious part."
+            "The office manager keeps the friendly layout from the draft. The nurse writes the medical lines and signs the final version. The tool saved time on the easy part, and a qualified person did the serious part."
           ]
         },
         {
           h:"Your turn 1: turn an answer into questions",
           body:[
             {h:"Your turn 1"},
-            "Mateo wants to borrow money for a bigger workshop. He is about to type: *“Should I take this loan of $20,000 at 7% for five years?”* The tool doesn’t know his income, his country’s rules or the text of the contract.",
-            "Write a better request, one that helps him prepare for a meeting with the bank. Then write three questions that he should take with him. A model is at the start of the next part."
+            "Imagine that you run a repair shop, and you want to borrow money for a bigger workshop. You are about to type: *“Should I take this loan of $20,000 at 7% for five years?”* The tool doesn’t know your income, your country’s rules or the text of the contract.",
+            "Write a better request, one that helps you prepare for a meeting with the bank. Then write three questions to take with you. A model is at the start of the next part."
           ]
         },
         {
@@ -1896,7 +1896,7 @@ ICA.addUnit({
                 "Can the rate change? If it can, when and by how much?"
               ]
             },
-            "The request asks for words and questions, which he can check with the bank. The decision stays with him, and with someone who can read the real contract. In many places, a small-business center or a consumer advice office will also look at a contract with you, often for free."
+            "The request asks for words and questions, which you can check with the bank. The decision stays with you, and with someone who can read the real contract. In many places, a small-business center or a consumer advice office will also look at a contract with you, often for free."
           ]
         },
         {
@@ -2006,17 +2006,17 @@ ICA.addUnit({
           id:"t5u3-l6-x4",
           after:3,
           type:"spot",
-          q:"Dilnoza asks for help with a letter for staff about a new health insurance plan. Tap the lines that **must come from a qualified person or the official document**.",
+          q:"An office manager asks an AI tool for help with a letter for staff about a new health insurance plan. Tap the lines that **must come from a qualified person or the official document**.",
           ask:"needs an expert or the official document",
           parts:[
             "Dear all, ",
-            {t:"we have a new health insurance plan from May 1", flag:false, why:"Dilnoza knows this date from the school’s own contract."},
+            {t:"we have a new health insurance plan from May 1", flag:false, why:"The manager knows this date from the organization’s own contract."},
             ". ",
             {t:"You can stop paying for your private insurance now", flag:true, why:"Somebody could lose their cover. It depends on each person’s plan."},
             ". ",
             {t:"The new plan covers all existing illnesses", flag:true, why:"This has to come from the insurance document, word for word."},
             ". ",
-            {t:"Please bring your questions to the meeting on April 16", flag:false, why:"An ordinary invitation. She can check the date herself."},
+            {t:"Please bring your questions to the meeting on April 16", flag:false, why:"An ordinary invitation. The manager can check the date."},
             ". ",
             {t:"You won’t have to pay tax on this benefit", flag:true, why:"Tax rules depend on the country and the person."},
             "."
@@ -2026,18 +2026,18 @@ ICA.addUnit({
           id:"t5u3-l6-x5",
           after:4,
           type:"mcq",
-          q:"Carlos has a doctor’s appointment next week. Which request to an AI tool is the best preparation?",
+          q:"You have a doctor’s appointment next week. Which request to an AI tool is the best preparation?",
           options:[
-            {t:"“Which blood pressure medicine is best for a man of 58?”", why:"The answer depends on his health and his other medicines."},
+            {t:"“Which blood pressure medicine is best for a man of 58?”", why:"The answer depends on your health and your other medicines."},
             {
               t:"“Tell me if my doctor’s advice about my blood pressure is wrong.”",
-              why:"The tool hasn’t examined him. He can ask the doctor to explain, or see a second doctor."
+              why:"The tool hasn’t examined you. You can ask the doctor to explain, or see a second doctor."
             },
             {t:"“How can I lower my blood pressure without seeing a doctor?”", why:"This replaces the visit instead of preparing for it."},
             {
               t:"“List questions people often ask before starting a new blood pressure medicine.”",
               ok:true,
-              why:"It gives him questions. The doctor gives the answers."
+              why:"It gives you questions. The doctor gives the answers."
             }
           ]
         },
@@ -2126,15 +2126,15 @@ ICA.addUnit({
       id:"t5u3-q03",
       lesson:"t5u3-l1",
       level:2,
-      q:"Yusuf’s AI draft says, “We deliver to all areas.” Yusuf never told the tool where he delivers. What should he do first?",
+      q:"You run a shop. Your AI draft says, “We deliver to all areas.” You never told the tool where you deliver. What should you do first?",
       options:[
         {
-          t:"Compare the line with the areas he really delivers to",
+          t:"Compare the line with the areas you really deliver to",
           ok:true,
-          why:"He knows the facts, and the tool doesn’t. The line may be a promise he can’t keep."
+          why:"You know the facts, and the tool doesn’t. The line may be a promise you can’t keep."
         },
-        {t:"Keep the line, since most shops say something like this", why:"That is why the tool produced it. It says nothing about his shop."},
-        {t:"Ask the same tool whether the line is correct", why:"The tool has no information about his delivery areas."},
+        {t:"Keep the line, since most shops say something like this", why:"That is why the tool produced it. It says nothing about your shop."},
+        {t:"Ask the same tool whether the line is correct", why:"The tool has no information about your delivery areas."},
         {t:"Send it, and correct it if a customer complains", why:"By then a customer has already relied on it."}
       ]
     },
@@ -2176,7 +2176,7 @@ ICA.addUnit({
       id:"t5u3-q06",
       lesson:"t5u3-l1",
       level:3,
-      q:"Leila’s team adds this line to every email: “Written with AI. Please check all details yourself.” What is the main problem?",
+      q:"A team adds this line to every email: “Written with AI. Please check all details yourself.” What is the main problem?",
       options:[
         {t:"It asks the reader to do a check that is the sender’s job", ok:true, why:"Readers often can’t check: they don’t have the sender’s records."},
         {t:"It tells readers about AI, which a team should always keep private", why:"Saying that AI helped can be right. Unit 4 looks at when to do it."},
@@ -2224,7 +2224,7 @@ ICA.addUnit({
       id:"t5u3-q10",
       lesson:"t5u3-l2",
       level:2,
-      q:"An AI draft invites people to a talk on “Monday, May 14, 2027.” The calendar shows that May 14 is a Friday. What should Hana do?",
+      q:"An AI draft invites people to a talk on “Monday, May 14, 2027.” The calendar shows that May 14 is a Friday. What should you do?",
       options:[
         {t:"Ask the organizer which one is right", ok:true, why:"Either the weekday or the date is wrong. Only the organizer knows which."},
         {t:"Change Monday to Friday, because dates are more exact", why:"The date may be the mistake. This could send people on the wrong day."},
@@ -2252,13 +2252,13 @@ ICA.addUnit({
       id:"t5u3-q12",
       lesson:"t5u3-l2",
       level:3,
-      q:"Tarek asks an AI tool with web search how many people in his country own a bicycle. It gives a figure and a link. The linked page is a bicycle shop’s blog that names no source. Which conclusion is fair?",
+      q:"You ask an AI tool with web search how many people in your country own a bicycle. It gives a figure and a link. The linked page is a bicycle shop’s blog that names no source. Which conclusion is fair?",
       options:[
         {t:"The figure is reliable, because the tool gave a real and working link", why:"The Gouda number was on real websites too."},
-        {t:"The figure is invented, because blogs can’t be trusted", why:"The blog may have copied a good survey. He doesn’t know yet."},
+        {t:"The figure is invented, because blogs can’t be trusted", why:"The blog may have copied a good survey. You don’t know yet."},
         {t:"The figure is fine for work, but not for a school report", why:"A false number causes trouble in both places."},
         {
-          t:"The figure is unproven, so he should look for who counted it",
+          t:"The figure is unproven, so you should look for who counted it",
           ok:true,
           why:"A link shows where the tool found the number. It doesn’t show that the number is right."
         }
@@ -2292,7 +2292,7 @@ ICA.addUnit({
       id:"t5u3-q15",
       lesson:"t5u3-l3",
       level:2,
-      q:"An AI answer links to a health ministry page. The link works, and the page is about vaccines. What should Fatima check next?",
+      q:"An AI answer links to a health ministry page. The link works, and the page is about vaccines. What should you check next?",
       options:[
         {t:"Whether the page has a modern and clear design", why:"Design says nothing about the claim."},
         {t:"Whether the AI tool gives the same link again", why:"The same link twice is still an unread page."},
@@ -2304,9 +2304,9 @@ ICA.addUnit({
       id:"t5u3-q16",
       lesson:"t5u3-l3",
       level:2,
-      q:"A draft has the quote “Water is the first medicine,” with the name of a famous doctor. Omar finds it only on pages of quotes. What should he do?",
+      q:"A draft has the quote “Water is the first medicine,” with the name of a famous doctor. You find it only on pages of quotes. What should you do?",
       options:[
-        {t:"Leave it out, or say that he couldn’t confirm who said it", ok:true, why:"Pages of quotes copy each other. None of them shows the original."},
+        {t:"Leave it out, or say that you couldn’t confirm who said it", ok:true, why:"Pages of quotes copy each other. None of them shows the original."},
         {t:"Keep it, because so many different pages have it", why:"Copies aren’t separate evidence."},
         {t:"Keep the words, and write “a doctor once said”", why:"That still claims that a doctor said it."},
         {t:"Give the largest page of quotes as the source", why:"A large page can copy a mistake too."}
@@ -2328,11 +2328,11 @@ ICA.addUnit({
       id:"t5u3-q18",
       lesson:"t5u3-l3",
       level:3,
-      q:"A volunteer gives Ingrid a list of eight studies for a funding request. “I checked them,” he says. Two of them turn out to be invented. Based on this lesson, which statement is fairest?",
+      q:"A volunteer gives a charity’s manager a list of eight studies for a funding request. “I checked them,” he says. Two of them turn out to be invented. Based on this lesson, which statement is fairest?",
       options:[
         {
           t:"The volunteer alone is responsible, because he said that he had checked them",
-          why:"He made a mistake. But the request goes out under Ingrid’s name."
+          why:"He made a mistake. But the request goes out under the manager’s name."
         },
         {
           t:"Nobody is responsible, because invented studies look the same as real ones",
@@ -2340,12 +2340,12 @@ ICA.addUnit({
         },
         {
           t:"The funder is responsible for finding false studies in the requests it gets",
-          why:"A funder may find them, but that is a cost for Ingrid, not a plan."
+          why:"A funder may find them, but that is a cost for the charity, not a plan."
         },
         {
-          t:"Ingrid is responsible for what she sends, and she should ask how he checked",
+          t:"The manager is responsible for what goes out, and should ask how he checked",
           ok:true,
-          why:"The request goes out under her name. Passing on someone’s research doesn’t pass on the duty."
+          why:"The request goes out under the manager’s name. Passing on someone’s research doesn’t pass on the duty."
         }
       ]
     },
@@ -2389,10 +2389,10 @@ ICA.addUnit({
       id:"t5u3-q22",
       lesson:"t5u3-l4",
       level:2,
-      q:"Aigerim can read only an AI summary of a report. The report itself is behind a paywall. She wants to mention it in a meeting. What is the most honest way?",
+      q:"You can read only an AI summary of a report. The report itself is behind a paywall. You want to mention it in a meeting. What is the most honest way?",
       options:[
-        {t:"“I’ve seen only a summary of this report, so I can’t confirm the details.”", ok:true, why:"Her listeners know how much weight to give it."},
-        {t:"“The report proves this,” because a summary always keeps the main result and its limits", why:"She doesn’t know what the summary dropped."},
+        {t:"“I’ve seen only a summary of this report, so I can’t confirm the details.”", ok:true, why:"Your listeners know how much weight to give it."},
+        {t:"“The report proves this,” because a summary always keeps the main result and its limits", why:"You don’t know what the summary dropped."},
         {t:"“Experts agree on this,” without naming the report at all", why:"This hides the source and makes the claim bigger."},
         {t:"“I read the report last week,” to avoid a long explanation", why:"That is untrue, and one question will show it."}
       ]
@@ -2465,7 +2465,7 @@ ICA.addUnit({
       id:"t5u3-q27",
       lesson:"t5u3-l5",
       level:2,
-      q:"Yuki has an AI-written invitation for 60 people. Which mistake would be the riskiest?",
+      q:"You have an AI-written invitation for 60 people. Which mistake would be the riskiest?",
       options:[
         {t:"A sentence that is a little too long", why:"It is less pleasant to read, but nobody loses anything."},
         {t:"The word “lovely” used twice", why:"This is style. Fix it if there is time."},
@@ -2477,7 +2477,7 @@ ICA.addUnit({
       id:"t5u3-q28",
       lesson:"t5u3-l5",
       level:2,
-      q:"For a month, Omar writes down every mistake he finds in AI drafts. Most of them are wrong phone numbers. What is the best use of this record?",
+      q:"For a month, you write down every mistake you find in AI drafts. Most of them are wrong phone numbers. What is the best use of this record?",
       options:[
         {t:"Check phone numbers first, and give the right ones in the request", ok:true, why:"The pattern shows where to look and what to change."},
         {
@@ -2557,7 +2557,7 @@ ICA.addUnit({
       id:"t5u3-q33",
       lesson:"t5u3-l6",
       level:2,
-      q:"Leyla got a letter about her visa. An AI tool says that she has 60 days to answer. What should she do?",
+      q:"You get a letter about your visa. An AI tool says that you have 60 days to answer. What should you do?",
       options:[
         {
           t:"Find the deadline in the letter, and confirm it with the immigration office",
@@ -2568,7 +2568,7 @@ ICA.addUnit({
         {t:"Ask the tool twice more, and use the number that comes up most often", why:"The same mistake can come up three times."},
         {
           t:"Answer after 50 days, to keep a safe distance from the deadline that the tool gave",
-          why:"If the real deadline is 30 days, she is already too late."
+          why:"If the real deadline is 30 days, you are already too late."
         }
       ]
     },
@@ -2585,10 +2585,10 @@ ICA.addUnit({
         {
           t:"“Explain these three words from my rental contract in simple English.”",
           ok:true,
-          why:"She learns the words. The decision to sign stays with her and an adviser."
+          why:"You learn the words. The decision to sign stays with you and an adviser."
         },
         {t:"“Tell me how to break my rental contract without paying.”", why:"The answer depends on local law and on the exact contract."},
-        {t:"“Write to my landlord and accept the new contract for me.”", why:"This makes a legal promise before she understands it."}
+        {t:"“Write to my landlord and accept the new contract for me.”", why:"This makes a legal promise before you understand it."}
       ]
     },
     {
@@ -2614,7 +2614,7 @@ ICA.addUnit({
       id:"t5u3-q36",
       lesson:"t5u3-l6",
       level:3,
-      q:"Sione says, “AI gave me a dangerous answer about medicine, so nobody should use it for anything about health.” Which reply is the fairest?",
+      q:"A friend says, “AI gave me a dangerous answer about medicine, so nobody should use it for anything about health.” Which reply is the fairest?",
       options:[
         {
           t:"“It can help you understand words and prepare questions. Treatment needs a professional.”",
@@ -2624,7 +2624,7 @@ ICA.addUnit({
         {t:"“You’re right. Even asking what a medical word means is too dangerous.”", why:"You can check the meaning of a word. The risk is low."},
         {
           t:"“You probably asked the question badly. A better request would have given a safe answer.”",
-          why:"Clear requests help, but they don’t make the tool a doctor. It also blames Sione."
+          why:"Clear requests help, but they don’t make the tool a doctor. It also blames your friend."
         },
         {t:"“All sources make mistakes, so AI is as good as asking a pharmacist.”", why:"A pharmacist asks about you, and is responsible for the advice."}
       ]
@@ -2792,7 +2792,7 @@ ICA.addUnit({
           "**Make a card for each kind of text.** The risky claims are different, and so are the places to check them.",
           {
             ex:"Emails to parents\n1. Date and weekday → school calendar\n2. Price or refund → fee rules, page 2\n3. Child’s class and teacher → class list\nReader: a parent in a hurry, reading on a phone",
-            label:"Example: a check card for a school office"
+            label:"Invented example: a check card for a school office"
           },
           "**When the time isn’t enough,** say what you checked: “I confirmed the three figures on page 1. The rest is unconfirmed.” That is more useful than “looks good.” Or ask for a shorter text.",
           "**Keep one line for each check:** the date, the kind of text, what you found. After a month, look for a pattern, and change your request or your card. This is a small [[ai-audit]]."

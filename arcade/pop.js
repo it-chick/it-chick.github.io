@@ -6,11 +6,7 @@
    Modes: Normal (15 sentences, no clock, no eggs), Time Attack (60 seconds of aiming time; a wrong pop costs 3 seconds),
    Endless (the bubbles sink toward the chick, faster each sentence; 3 eggs: a wrong pop or a bubble on the ground costs one).
    Boards keep the hub's names: pop.relaxed (Normal), pop (Time Attack), and pop.endless (new). The bubbles are buttons
-   (HTML over the canvas), so they work with a tap, a click, the keys 1-4, or a screen reader.
-   Preposition Pop (arcade/preps.html, Dec 2026) is the same game for English: the page sets POP_LANG = "en" before this file
-   loads. Its words are in T, its sentences in data/arcade-preps.js (PREPS: [id, level, sentence with ___, options with the
-   answer first, why, why in Japanese]; "no word" = the gap stays empty), its boards are prep.relaxed, prep and prep.endless, and sentences not seen yet come first.
-   Its levels carry the Eiken grade they roughly match, and the 日本語 button switches Mugi's notes to Japanese (prepg.ja). */
+   (HTML over the canvas), so they work with a tap, a click, the keys 1-4, or a screen reader. */
 (function(root){
 "use strict";
 var R = root.Retro, AFX = root.ArcadeFX, P = R.PAL, ICA = root.ICA;
@@ -20,31 +16,21 @@ var TUNE = {N: 15, clock: 60, penalty: 3, lives: 3, maxLives: 5, heal: 5, flight
 var MODES = [["relaxed", "Normal", "15 sentences, no clock and no eggs to lose. After each answer, the game waits for you."],
   ["timed", "Time Attack", "60 seconds on the clock. The clock stops while you read Mugi’s notes. A wrong pop costs 3 seconds. Fast, correct answers score more."],
   ["endless", "Endless", "The bubbles sink toward the chick, a little faster each time. You have 3 eggs: a wrong pop or a bubble on the ground costs one. 5 right in a row win an egg back."]];
-var EN = root.POP_LANG === "en", KEY = EN ? "prep" : "pop", LA = EN ? "en" : "ja";
-var BOARD = {relaxed: KEY + ".relaxed", timed: KEY, endless: KEY + ".endless"};
-var LEVELS = EN ? [["B1", "B1+ 2級"], ["B2", "B2 準1級"], ["C1", "C1 1級"]] : [["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
-/* the words that differ between the two games */
-var T = EN ? {name: "Preposition Pop", word: "preposition", words: "Prepositions", sign: "PREPOSITION", hook: "Pop the word that fits!", scr: "An English sentence with a gap is on the sign; the preposition bubbles are buttons under it.",
-  how: 'Each sentence has one blank. Small words like <b>in</b>, <b>on</b>, <b>for</b> and <b>of</b> often go with one special partner: we say “depend <b>on</b>” but “responsible <b>for</b>”. Read the whole sentence, then tap the word that fits. <b>(no word)</b> means the sentence is right with nothing in the blank.',
-  intro: 'An English sentence with one blank hangs on the sign. Mugi blows bubbles with prepositions into the field: <b>tap the one that fits</b>, and the chick fires a seed to pop it. The right word flies up into the blank. After each answer, Mugi’s note explains why it fits, and the game waits until you tap <b>Next</b>.',
-  s: "Every preposition in its place. Beautifully done!", best: "New best! Your prepositions are getting sharp.", c: "Good practice. Look at the words next to the blank: which small word goes with them?"} :
- {name: "Particle Pop", word: "particle", words: "Particles", sign: "PARTICLE", hook: "Pop the particle that fits!", scr: "A Japanese sentence with a gap is on the sign; the particle bubbles are buttons under it.",
-  how: 'Each sentence has one blank. Particles like <span lang="ja">は</span>, <span lang="ja">が</span>, <span lang="ja">を</span> and <span lang="ja">に</span> show what each word does in the sentence. Read the whole sentence and the English meaning, then tap the particle that fits.',
-  intro: 'A Japanese sentence with one blank hangs on the sign, with the English meaning under it. Mugi blows particle bubbles into the field: <b>tap the one that fits</b>, and the chick fires a seed to pop it. The right particle flies up into the blank. After each answer, Mugi’s note says why the particle fits (or why your pick doesn’t), and the game waits until you tap <b>Next</b>.',
-  s: "Every particle in its place. Beautifully done!", best: "New best! Your particles are getting sharp.", c: "Good practice. Read the whole sentence first: who does what, to what, where?"};
+var BOARD = {relaxed: "pop.relaxed", timed: "pop", endless: "pop.endless"};
+var LEVELS = [["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
 var RM = R.reduced();
 
 var app, cv, scr, screen, g, live, loop, layer, signEl, noteEl, barEl, startCard, SP = {};
 var G = null, paused = false, state = "title", title = {t: 0}, AUTO = false;
 
 function store(){ return ICA.load(); }
-function cfg(){ var a = store().arcade, k = KEY + "g"; a[k] = a[k] || {}; return a[k]; }
-function modeOf(){ var m = (store().arcade.modes || {})[KEY]; return BOARD[m] ? m : "relaxed"; }
-function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes[KEY] = m; ICA.save(); }
+function cfg(){ var a = store().arcade; a.popg = a.popg || {}; return a.popg; }
+function modeOf(){ var m = (store().arcade.modes || {}).pop; return BOARD[m] ? m : "relaxed"; }
+function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes.pop = m; ICA.save(); }
 /* the level is the hub's own setting (jp.lv2.pop), so the Arcade card and this screen agree */
 function jp(){ var s = store(); s.jp = s.jp || {}; return s.jp; }
-function levelOf(){ if (EN){ var e = cfg().lv; return LEVELS.some(function(x){ return x[0] === e; }) ? e : "B2"; } var l = (jp().lv2 || {}).pop; return /^N[345]$/.test(l) ? l : "N5"; }
-function setLevel(l){ if (EN){ cfg().lv = l; ICA.save(); return; } var j = jp(); j.lv2 = j.lv2 || {}; j.lv2.pop = l; ICA.save(); }
+function levelOf(){ var l = (jp().lv2 || {}).pop; return /^N[345]$/.test(l) ? l : "N5"; }
+function setLevel(l){ var j = jp(); j.lv2 = j.lv2 || {}; j.lv2.pop = l; ICA.save(); }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
 function say(t){ if (!live) return; live.textContent = ""; setTimeout(function(){ live.textContent = t; }, 30); }
@@ -52,25 +38,9 @@ function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
 /* [漢字]{かんじ} → ruby; the gap （　） → a slot that shows ? or the particle */
 function ruby(s){ return esc(s).replace(/\[([^\]]+)\]\{([^}]+)\}/g, '<ruby>$1<rp>(</rp><rt>$2</rt><rp>)</rp></ruby>'); }
 function plain(s){ return String(s).replace(/\[([^\]]+)\]\{[^}]+\}/g, "$1"); }
-function sentHTML(p, fill, cls){ return ruby(p.ja).replace("（　）", '<span class="pp-gap' + (fill ? " " + (cls || "in") : "") + '">' + (fill ? esc(wlab(fill)) : "?") + '</span>'); }
+function sentHTML(p, fill, cls){ return ruby(p.ja).replace("（　）", '<span class="pp-gap' + (fill ? " " + (cls || "in") : "") + '">' + (fill ? esc(fill) : "?") + '</span>'); }
 function shuffle(a){ for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-function lvName(){ return LEVELS.filter(function(x){ return x[0] === levelOf(); })[0][1]; }
-function jaOn(){ return EN && !!cfg().ja; }
-function setJa(b){ cfg().ja = b ? 1 : 0; ICA.save(); }
-/* "no word" is shown in parentheses, on two lines in a bubble: the gap stays empty (owner, 22 Dec 2026) */
-var NW = "no word";
-function blab(t){ return t === NW ? "(no<br>word)" : esc(t); }
-function wlab(t){ return t === NW ? "(no word)" : t; }
-/* the explanation in the chosen language */
-function whyHTML(p, head){ var j = jaOn() && p.wj; return '<span lang="' + (j ? "ja" : "en") + '">' + (head || "") + esc(j ? p.wj : p.why) + '</span>'; }
-var PREP = null;
-function preps(){ return PREP || (PREP = (root.PREPS || []).map(function(p){ return {id: p[0], lv: p[1], ja: p[2].replace("___", "（　）"), ok: p[3][0], opts: p[3], en: "", why: p[4], wj: p[5] || ""}; })); }
-/* English: the sentences you haven't seen come first, in a random order; when a level runs out, it starts over */
-function dealt(lv){ var d = shuffle(deckOf(lv).slice()); if (!EN) return d;
-  var s = (cfg().seen || {})[lv] || []; return d.filter(function(p){ return s.indexOf(p.id) < 0; }).concat(d.filter(function(p){ return s.indexOf(p.id) >= 0; })); }
-function markSeen(p){ if (!EN) return; var c = cfg(), s = c.seen = c.seen || {}, l = s[p.lv] = s[p.lv] || [];
-  if (l.indexOf(p.id) < 0) l.push(p.id); if (l.length >= deckOf(p.lv).length) s[p.lv] = []; }
-function deckOf(lv){ if (EN) return preps().filter(function(p){ return p.lv === lv; }); return ((root.JPD && root.JPD.particles) || []).filter(function(p){ return p.lv === lv; }); }
+function deckOf(lv){ return ((root.JPD && root.JPD.particles) || []).filter(function(p){ return p.lv === lv; }); }
 
 /* ---------- sprites ---------- */
 function sprites(){
@@ -227,7 +197,7 @@ function popup(x, y, t, col){ POPS.push({x: x, y: y, t: t, c: col || P.gold, lif
 
 /* ---------- a game ---------- */
 function newGame(mode){
-  var deck = dealt(levelOf());
+  var deck = shuffle(deckOf(levelOf()).slice());
   G = {mode: mode, deck: deck, k: -1, score: 0, streak: 0, best: 0, right: 0, seen: 0, lives: TUNE.lives, clock: TUNE.clock, log: [],
     sub: "ready", t: 0, cur: null, bubbles: [], shot: null, judge: null, sink: TUNE.sink, aimT: 0, shake: 0, timeBonus: 0, end: "", run: 0};
   PARTS.length = 0; POPS.length = 0;
@@ -245,7 +215,7 @@ function nextSentence(){
     r: 18 + Math.floor(Math.random() * 3), tint: tints[i % tints.length], gone: 0, hit: 0, d: i * .09}; });
   G.shot = null; G.judge = null; G.sub = "puff"; G.t = 0; G.aimT = 0; G.toast = ""; G.filled = false; G.fly = null; R.sfx("pop", 1);
   renderSign(); renderBubbles(); renderNote(); syncBar();
-  say((G.mode === "relaxed" ? "Sentence " + (G.k + 1) + " of " + TUNE.N + ". " : "") + plain(p.ja).replace("（　）", " blank ") + (p.en ? " " + p.en + "." : "") + " Choose the " + T.word + " that fits.");
+  say((G.mode === "relaxed" ? "Sentence " + (G.k + 1) + " of " + TUNE.N + ". " : "") + plain(p.ja).replace("（　）", " blank ") + " " + p.en + ". Choose the particle that fits.");
 }
 /* four spots in the field, at least a bubble and a half apart */
 function scatter(n){
@@ -290,7 +260,7 @@ function landed(){
     G.judge = {ok: false, pick: b.t};
     say("Not " + b.t + ". The answer is " + p.ok + ". " + plain(p.why));
   }
-  G.log.push({id: p.id, ok: b.ok, pick: b.t}); markSeen(p);
+  G.log.push({id: p.id, ok: b.ok, pick: b.t});
   G.sub = "result"; G.t = 0;
   renderSign(); renderBubbles(); renderNote(); syncBar();
   if (G.mode === "endless" && G.lives <= 0) G.endAfter = true;
@@ -303,7 +273,7 @@ function grounded(){
   G.bubbles.forEach(function(o){ o.gone = o.ok ? 0 : 2; });
   popup(CX, GY - 30, "-1 EGG", P.pink); G.bonk = .6; G.filled = true;
   G.judge = {ok: false, pick: null, late: true};
-  G.log.push({id: p.id, ok: false, pick: null}); markSeen(p);
+  G.log.push({id: p.id, ok: false, pick: null});
   G.sub = "result"; G.t = 0; if (G.lives <= 0) G.endAfter = true;
   say("Too slow. The answer is " + p.ok + ". " + plain(p.why));
   renderSign(); renderBubbles(); renderNote(); syncBar();
@@ -498,17 +468,17 @@ function bottomLine(){
   if (t) txt(t, W / 2, H - 9, "#d8c4a6", {align: "center"});
 }
 /* the title: the name on a sign, Mugi puffing は が を に bubbles, the chick looking up at them */
-var TB = [{t: EN ? "in" : "は", x: 42, y: 108, r: 19, ph: 0, sp: 2, tint: TINTS[0]}, {t: EN ? "of" : "が", x: 116, y: 102, r: 18, ph: 2, sp: 2.4, tint: TINTS[1]},
-  {t: EN ? "on" : "を", x: 62, y: 152, r: 18, ph: 4, sp: 2.2, tint: TINTS[3]}, {t: EN ? "for" : "に", x: 118, y: 146, r: 20, ph: 1, sp: 1.9, tint: TINTS[2]}];
+var TB = [{t: "は", x: 42, y: 108, r: 19, ph: 0, sp: 2, tint: TINTS[0]}, {t: "が", x: 116, y: 102, r: 18, ph: 2, sp: 2.4, tint: TINTS[1]},
+  {t: "を", x: 62, y: 152, r: 18, ph: 4, sp: 2.2, tint: TINTS[3]}, {t: "に", x: 118, y: 146, r: 20, ph: 1, sp: 1.9, tint: TINTS[2]}];
 function drawTitle(t){
   g.fillStyle = "#1a0f0a"; g.fillRect(0, 0, W, 11);
-  var m = EN ? 4 : 16; g.fillStyle = "#3b2419"; g.fillRect(m, 16, W - m * 2, 52); g.fillStyle = "#a87650"; g.fillRect(m + 1, 17, W - m * 2 - 2, 50); g.fillStyle = "#8c5c3e"; for (var y = 24; y < 66; y += 9) g.fillRect(m + 2, y, W - m * 2 - 4, 1);
+  g.fillStyle = "#3b2419"; g.fillRect(16, 16, W - 32, 52); g.fillStyle = "#a87650"; g.fillRect(17, 17, W - 34, 50); g.fillStyle = "#8c5c3e"; for (var y = 24; y < 66; y += 9) g.fillRect(18, y, W - 36, 1);
   g.fillStyle = "#6b4a36"; g.fillRect(30, 11, 1, 6); g.fillRect(W - 31, 11, 1, 6);
-  R.text(g, T.sign, W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
+  R.text(g, "PARTICLE", W / 2, 22, P.cream, {align: "center", scale: 2, shadow: P.ink});
   R.text(g, "POP!", W / 2, 40, P.gold, {align: "center", scale: 3, shadow: P.ink});
   /* the one-line hook, like the other games: cream on a dark strip (owner, Dec 2026: on the bare sky it was hard to read) */
   g.fillStyle = "rgba(34,20,14,.9)"; g.fillRect(8, 69, W - 16, 13);
-  txt(T.hook, W / 2, 72, P.cream, {align: "center"});
+  txt("Pop the particle that fits!", W / 2, 72, P.cream, {align: "center"});
   /* every few seconds the chick fires at を and it pops (Mugi cheers), then Mugi blows a new one */
   var cyc = RM ? 0 : t % 4, gone = cyc > 1.55 && cyc < 2.9; title.gone = gone;
   var mf = cyc >= 2.8 && cyc < 2.9 ? "raise" : cyc >= 2.9 && cyc < 3.4 ? "blow" : gone && cyc < 2.4 ? "cheer" : "idle";
@@ -547,22 +517,17 @@ function renderSign(){
   if (!G || !G.cur){ signEl.innerHTML = ""; return; }
   var p = G.cur, done = G.sub === "result" && G.filled;
   var len = plain(p.ja).length;   /* a long sentence gets a smaller size, so no lone character wraps onto a line of its own */
-  if (EN) signEl.innerHTML = '<p class="pp-ja en' + (len > 62 ? ' l' : '') + '" lang="en">' + sentHTML(p, done ? p.ok : null, done && !G.judge.ok ? "fix" : "in") + '</p>';
-  else signEl.innerHTML = '<p class="pp-ja' + (len > 24 ? ' xl' : len > 18 ? ' l' : '') + '" lang="ja">' + sentHTML(p, done ? p.ok : null, done && !G.judge.ok ? "fix" : "in") + '</p><p class="pp-en">' + esc(p.en) + '</p>';
+  signEl.innerHTML = '<p class="pp-ja' + (len > 24 ? ' xl' : len > 18 ? ' l' : '') + '" lang="ja">' + sentHTML(p, done ? p.ok : null, done && !G.judge.ok ? "fix" : "in") + '</p><p class="pp-en">' + esc(p.en) + '</p>';
 }
 function renderBubbles(){
   var box = layer.querySelector(".pp-bs");
   if (!G || (G.sub !== "aim" && G.sub !== "fly")){ box.innerHTML = ""; return; }
-  box.innerHTML = G.bubbles.map(function(b, i){ return b.gone ? '' : '<button type="button" class="pp-b" data-i="' + i + '" lang="' + LA + '"' + (G.sub === "fly" ? ' disabled' : '') + ' aria-label="' + (i + 1) + ': ' + esc(b.t) + '">' + blab(b.t) + '</button>'; }).join("");
+  box.innerHTML = G.bubbles.map(function(b, i){ return b.gone ? '' : '<button type="button" class="pp-b" data-i="' + i + '" lang="ja"' + (G.sub === "fly" ? ' disabled' : '') + ' aria-label="' + (i + 1) + ': ' + esc(b.t) + '">' + esc(b.t) + '</button>'; }).join("");
 }
 function renderNote(){
   if (!G || G.sub !== "result"){ noteEl.hidden = true; noteEl.innerHTML = ""; return; }
   var p = G.cur, j = G.judge;
   noteEl.hidden = false; noteEl.className = "pp-note " + (j.ok ? "ok" : "no");
-  if (EN){ var ja = jaOn() && p.wj;
-    noteEl.innerHTML = '<b lang="' + (ja ? "ja" : "en") + '">' + (ja ? (j.ok ? "正解！ " : j.late ? "時間切れ！ " : "残念！ ") : (j.ok ? "Right! " : j.late ? "Too slow! " : "Not “" + esc(wlab(j.pick)) + "”. ")) + '</b>' +
-      whyHTML(p, j.ok ? "" : ja ? p.ok === NW ? "正解は (no word)、何も入れません。" : "正解は " + esc(p.ok) + " です。" : (p.ok === NW ? 'Nothing goes in the gap. ' : 'The answer is “' + esc(p.ok) + '”. ')) +
-      '<button type="button" class="pp-lang" id="pplang" lang="' + (ja ? "en" : "ja") + '">' + (ja ? "English" : "日本語") + '</button>'; return; }
   noteEl.innerHTML = '<b>' + (j.ok ? "Right! " : j.late ? "Too slow! " : "Not " + '<span lang="ja">' + esc(j.pick) + '</span>. ') + '</b>' +
     (j.ok ? '<span lang="ja">' + esc(p.ok) + '</span> fits. ' : 'The answer is <span lang="ja">' + esc(p.ok) + '</span>. ') + esc(stripMd(p.why));
 }
@@ -575,10 +540,8 @@ function layout(){
   layer.querySelector(".pp-bs").style.height = Math.round(H * k) + "px";
   [].forEach.call(layer.querySelectorAll(".pp-b"), function(el){ var b = G.bubbles[+el.getAttribute("data-i")]; if (!b) return; var d = (b.r * 2 - 4) * k;
     el.style.left = Math.round((bx(b) - b.r + 2) * k) + "px"; el.style.top = Math.round((bob(b) - b.r + 2) * k) + "px"; el.style.width = el.style.height = Math.round(d) + "px";
-    el.style.fontSize = Math.round(EN ? Math.min(d * .36, d * 1.5 / (b.t === NW ? 5 : b.t.length)) : Math.min(d * .42, d * 1.5 / Math.max(1.6, b.t.length * 1.05))) + "px"; });
+    el.style.fontSize = Math.round(Math.min(d * .42, d * 1.5 / Math.max(1.6, b.t.length * 1.05))) + "px"; });
   place(noteEl, 6, FY + 2, W - 12, null);
-  /* a small screen: the note scrolls instead of running under Next; the English sentence is sized by the sign, not the window */
-  if (EN){ noteEl.style.maxHeight = Math.round((GY - 8 - FY - 2) * k) + "px"; signEl.style.fontSize = (k * 8.4).toFixed(1) + "px"; }
   place(barEl, 6, GY - 4, W - 12, 24);
 }
 
@@ -595,13 +558,13 @@ function setPaused(b){
   else { R.session.on(); AFX.musicStart(song()); say("Game resumed."); cv.focus({preventScroll: true}); }
 }
 function howHTML(){
-  return '<p class="rg-keys">' + (R.coarse() ? 'Tap the bubble with the ' + T.word + ' that fits the blank. After each answer, tap <b>Next</b>.' :
+  return '<p class="rg-keys">' + (R.coarse() ? 'Tap the bubble with the particle that fits the blank. After each answer, tap <b>Next</b>.' :
     'Click a bubble, or press its number <kbd>1</kbd>–<kbd>4</kbd>. <kbd>Space</kbd> or <kbd>Enter</kbd> goes on after an answer. <kbd>P</kbd> pauses.') + '</p>';
 }
 function menuHTML(){
   return '<div class="in" role="group" aria-labelledby="mnt"><h2 id="mnt">PAUSED</h2>' +
     '<button class="btn primary" id="resume"><span aria-hidden="true">▶ </span>Resume</button>' + howHTML() +
-    '<p class="rg-keys">' + T.how + '</p>' +
+    '<p class="rg-keys">Each sentence has one blank. Particles like <span lang="ja">は</span>, <span lang="ja">が</span>, <span lang="ja">を</span> and <span lang="ja">に</span> show what each word does in the sentence. Read the whole sentence and the English meaning, then tap the particle that fits.</p>' +
     '<div class="mrow"><button class="btn" id="quit">Game menu</button><a class="btn" href="index.html" id="back2" aria-label="Back to the Arcade"><span aria-hidden="true">‹ </span>Arcade</a></div></div>';
 }
 function start(){
@@ -628,8 +591,7 @@ function panelTitle(){
     '<p class="rg-hint" aria-live="polite">' + esc(row[2]) + '</p>' +
     '<div class="rg-best"><span>MUGI’S BEST <b>' + AFX.num(AFX.mugiScore(store(), BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
-    '<p class="intro">' + T.intro + '</p>' +
-    (EN ? '<p class="intro small">The Eiken grades (<span lang="ja">英検</span>) are a rough guide, not a list of what is on the test. <span lang="ja">英検®は、公益財団法人 日本英語検定協会の登録商標です。</span> This site is not connected with the Eiken Foundation.</p>' : '') +
+    '<p class="intro">A Japanese sentence with one blank hangs on the sign, with the English meaning under it. Mugi blows particle bubbles into the field: <b>tap the one that fits</b>, and the chick fires a seed to pop it. The right particle flies up into the blank. After each answer, Mugi’s note says why the particle fits (or why your pick doesn’t), and the game waits until you tap <b>Next</b>.</p>' +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
 }
@@ -642,22 +604,22 @@ function results(){
   var n = G.log.length, acc = n ? Math.round(100 * G.right / n) : 0, grade = AFX.grade(G.right, n, 10), base = "../";
   AFX.sfx(isBest ? "best" : G.right === n ? "clear" : "end");
   var mood = (isBest && !first) || grade === "S" || grade === "A" ? "yay" : grade === "B" ? "hello" : "think";
-  var line = grade === "S" ? T.s + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? T.best :
-    grade === "A" ? "So close! Check the sentence or two above." : grade === "B" ? "Nice work. My notes above explain the tricky ones." : T.c;
+  var line = grade === "S" ? "Every particle in its place. Beautifully done!" + (isBest && !first ? " And a new best!" : "") : first ? "First score saved! Play again to beat it." : isBest ? "New best! Your particles are getting sharp." :
+    grade === "A" ? "So close! Check the sentence or two above." : grade === "B" ? "Nice work. My notes above explain the tricky ones." : "Good practice. Read the whole sentence first: who does what, to what, where?";
   var BY = {}; deckOf(levelOf()).forEach(function(p){ BY[p.id] = p; });
   var rows = G.log.map(function(x){ var p = BY[x.id]; if (!p) return "";
-    return '<li class="' + (x.ok ? "ok" : "no") + '"><span class="pp-rs" lang="' + LA + '">' + sentHTML(p, p.ok, "in") + '</span>' + (p.en ? '<span class="pp-re">' + esc(p.en) + '</span>' : '') +
-      (x.ok ? '' : '<span class="pp-rw">' + (x.pick ? 'You picked ' + (EN ? '“' + esc(wlab(x.pick)) + '”' : '<span lang="ja">' + esc(x.pick) + '</span>') + '. ' : 'Too slow. ') + (EN ? whyHTML(p) : esc(stripMd(p.why))) + '</span>') + '</li>'; }).join("");
+    return '<li class="' + (x.ok ? "ok" : "no") + '"><span class="pp-rs" lang="ja">' + sentHTML(p, p.ok, "in") + '</span><span class="pp-re">' + esc(p.en) + '</span>' +
+      (x.ok ? '' : '<span class="pp-rw">' + (x.pick ? 'You picked <span lang="ja">' + esc(x.pick) + '</span>. ' : 'Too slow. ') + esc(stripMd(p.why)) + '</span>') + '</li>'; }).join("");
   var label = G.mode === "endless" ? "ENDLESS · " + n + " SENTENCES" : G.mode === "timed" ? "TIME ATTACK" : "NORMAL";
   document.getElementById("cab").hidden = true; document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML = ""; document.getElementById("panel").hidden = true;
-  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh" data-nosay><h2 class="rt" id="rh">' + T.name.toUpperCase() + ' · ' + esc(lvName()) + ' · ' + esc(label) + '</h2>' +
+  document.getElementById("res").innerHTML = '<section class="rg-res" aria-labelledby="rh" data-nosay><h2 class="rt" id="rh">PARTICLE POP · ' + esc(levelOf()) + ' · ' + esc(label) + '</h2>' +
     '<div class="endl' + (G.end === "ALL CLEAR!" ? '' : ' out') + '">' + esc(G.end) + '</div>' +
     (first ? '<div class="newhi">FIRST SCORE SAVED!</div>' : isBest ? '<div class="newhi">NEW HIGH SCORE!</div>' : '') +
     '<div class="grow"><div class="grade"><span class="sr-only">Grade </span>' + grade + '</div><div class="final">SCORE<b>' + AFX.num(G.score) + '</b>' +
     G.right + ' of ' + n + ' right · accuracy ' + acc + '%' + (G.best > 1 ? '<br>best streak: ' + G.best + ' in a row' : '') + '</div></div>' +
     '<div class="rg-rules pp-list"><h3>YOUR SENTENCES</h3><ol>' + rows + '</ol></div>' +
-    '<div class="rg-board" aria-label="Top five"><h3>' + T.name.toUpperCase() + ' · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' + AFX.boardRows(st, key, entry, base) + '</div>' +
+    '<div class="rg-board" aria-label="Top five"><h3>PARTICLE POP · ' + esc(MODES.filter(function(m){ return m[0] === G.mode; })[0][1].toUpperCase()) + ' · TOP 5</h3>' + AFX.boardRows(st, key, entry, base) + '</div>' +
     '<div class="mline"><img src="' + base + 'shared/mascot/pixel/mugi-px-' + mood + '.webp" alt=""><p><b>Mugi:</b> ' + esc(AFX.mugiSay(st, key, G.score, line)) + '</p></div>' +
     '<div class="row"><button class="btn primary" id="again">Play again</button><a class="btn" href="index.html" id="done">Done</a></div>' + R.session.card(base) + '</section>';
   say("Results. " + G.end + " Score " + G.score + ". " + G.right + " of " + n + " right.");
@@ -668,7 +630,7 @@ function confirmQuit(then){
   if (state !== "play" || !G || G.sub === "end"){ then(); return; }
   setPaused(true);
   var d = document.createElement("dialog"); d.className = "rg-dlg"; d.setAttribute("aria-labelledby", "qdt");
-  d.innerHTML = '<h2 id="qdt">Quit ' + T.name + '?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
+  d.innerHTML = '<h2 id="qdt">Quit Particle Pop?</h2><p>Your score for this game won’t be saved.</p><div class="row"><button class="btn" value="stay" autofocus>Keep playing</button><button class="btn primary" value="quit">Quit</button></div>';
   document.body.appendChild(d);
   d.addEventListener("click", function(e){ var b = e.target.closest("button"); if (b) d.close(b.value); });
   d.addEventListener("close", function(){ var v = d.returnValue; d.parentNode.removeChild(d); if (v === "quit"){ AFX.musicStop(); R.session.off(); then(); } else cv.focus({preventScroll: true}); });
@@ -678,12 +640,12 @@ function typing(t){ return t && (t.tagName === "INPUT" || t.tagName === "TEXTARE
 
 function mount(){
   app = document.getElementById("app");
-  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">' + T.name.toUpperCase() + '</span>' +
+  app.innerHTML = '<div class="rg-bar"><a class="btn small bk" href="index.html" id="back">‹ Arcade</a><span class="gt">PARTICLE POP</span>' +
     '<button class="iconbtn" id="pz" aria-label="Pause" aria-pressed="false" hidden>' + PAUSE_SVG + '</button><span id="sndw" style="display:contents">' + sndBtns() + '</span></div>' + R.session.card("../") +
-    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="' + T.name + ' game screen. ' + T.scr + '" aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
-    '<div class="pp-layer" id="layer" hidden data-nosay><div class="pp-sign" id="sign" aria-live="off"></div><div class="pp-bs" role="group" aria-label="' + T.words + '"></div><p class="pp-note" id="note" hidden aria-live="polite"></p>' +
+    '<div class="rg-cab" id="cab"><div class="rg-scr" id="scr"><canvas id="cv" tabindex="0" role="img" aria-label="Particle Pop game screen. A Japanese sentence with a gap is on the sign; the particle bubbles are buttons under it." aria-describedby="live"></canvas><div class="crt" aria-hidden="true"></div>' +
+    '<div class="pp-layer" id="layer" hidden data-nosay><div class="pp-sign" id="sign" aria-live="off"></div><div class="pp-bs" role="group" aria-label="Particles"></div><p class="pp-note" id="note" hidden aria-live="polite"></p>' +
     '<div class="pp-bar" id="ppbar" hidden><button type="button" class="pp-next" id="ppnext">Next<span aria-hidden="true"> ▶</span></button></div></div>' +
-    '<div class="pp-tlab" id="tlab" aria-hidden="true" lang="' + LA + '">' + TB.map(function(b){ return '<span>' + b.t + '</span>'; }).join("") + '</div>' +
+    '<div class="pp-tlab" id="tlab" aria-hidden="true" lang="ja">' + TB.map(function(b){ return '<span>' + b.t + '</span>'; }).join("") + '</div>' +
     '<div class="rg-menu" id="menu" hidden data-nosay></div></div></div>' +
     '<p class="sr-only" id="live" aria-live="polite"></p>' +
     '<section class="rg-panel" id="panel"></section><div id="res"></div>';
@@ -695,7 +657,6 @@ function mount(){
   g = screen.ctx; sprites();
   layer.addEventListener("click", function(e){
     var b = e.target.closest(".pp-b"); if (b){ shoot(+b.getAttribute("data-i")); return; }
-    if (e.target.closest("#pplang")){ setJa(!jaOn()); renderNote(); var lb = document.getElementById("pplang"); if (lb) lb.focus({preventScroll: true}); return; }
     if (e.target.closest("#ppnext")) next();
   });
   document.addEventListener("keydown", function(e){
@@ -704,12 +665,12 @@ function mount(){
     if ((k === "p" || k === "P" || k === "Escape") && state === "play"){ setPaused(!paused); e.preventDefault(); return; }
     if (paused || state !== "play" || !G) return;
     if (G.sub === "aim" && /^[1-4]$/.test(k)){ e.preventDefault(); shoot(+k - 1); return; }
-    if ((k === " " || k === "Enter") && G.sub === "result"){ var ae = document.activeElement; if (ae && (ae.tagName === "A" || ae.id === "pplang")) return; e.preventDefault(); next(); }
+    if ((k === " " || k === "Enter") && G.sub === "result"){ var ae = document.activeElement; if (ae && ae.tagName === "A") return; e.preventDefault(); next(); }
   });
   startCard = R.StartCard(scr, cv, {
     groups: function(){ return [
       {label: "Level", opts: LEVELS, cur: levelOf(), set: function(l){ setLevel(l); panelTitle(); }},
-      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}].concat(EN ? [{label: "Mugi’s notes", quiet: true, opts: [["en", "English"], ["ja", "日本語"]], cur: jaOn() ? "ja" : "en", set: function(l){ setJa(l === "ja"); panelTitle(); }}] : []); },
+      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
     hint: function(){ return MODES.filter(function(x){ return x[0] === modeOf(); })[0][2]; },
     note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
     start: function(){ start(); }});

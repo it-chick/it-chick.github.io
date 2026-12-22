@@ -57,7 +57,7 @@ ICA.addUnit({
           h:"Waiting, checking, answering",
           body:[
             "A [[server]] is a computer whose job is to answer other computers. Think of the kitchen in a busy café. It doesn’t choose when to cook. An order arrives, the kitchen checks it, prepares it, sends it out and marks it as done. Then it waits for the next one.",
-            "A server does the same thing, thousands of times a day. The computer that asks is called the client. Here is what happens when Yusuf opens a poster that is stored on `MILL-01`, the old file server at the Millbrook Center.",
+            "A server does the same thing, thousands of times a day. The computer that asks is called the client. Here is what happens when you open a poster that is stored on your office’s file server.",
             {
               fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"t6u3a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"20\" y=\"8\" width=\"300\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"28\" text-anchor=\"middle\">1 Listen</text><text class=\"s\" x=\"170\" y=\"46\" text-anchor=\"middle\">the server waits for a request</text><path class=\"d-ink\" d=\"M170 56 L170 72\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3a)\"/><rect class=\"d-gold\" x=\"20\" y=\"76\" width=\"300\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"96\" text-anchor=\"middle\">2 Check</text><text class=\"s\" x=\"170\" y=\"114\" text-anchor=\"middle\">who is asking, and may they?</text><path class=\"d-ink\" d=\"M170 124 L170 140\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3a)\"/><rect class=\"d-gold\" x=\"20\" y=\"144\" width=\"300\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"164\" text-anchor=\"middle\">3 Find or work out</text><text class=\"s\" x=\"170\" y=\"182\" text-anchor=\"middle\">read the file from the disk</text><path class=\"d-ink\" d=\"M170 192 L170 208\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3a)\"/><rect class=\"d-sage\" x=\"20\" y=\"212\" width=\"300\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"232\" text-anchor=\"middle\">4 Answer</text><text class=\"s\" x=\"170\" y=\"250\" text-anchor=\"middle\">send it back over the network</text><path class=\"d-ink\" d=\"M170 260 L170 276\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3a)\"/><rect class=\"d-panel\" x=\"20\" y=\"280\" width=\"300\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"300\" text-anchor=\"middle\">5 Write it down</text><text class=\"s\" x=\"170\" y=\"318\" text-anchor=\"middle\">one line in the log</text><path class=\"d-ink\" d=\"M20 303 L8 303 L8 31 L18 31\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3a)\"/><text class=\"s\" x=\"170\" y=\"354\" text-anchor=\"middle\">Then it listens again, all day and all night.</text></svg>",
               alt:"Five steps in a loop. One, listen: the server waits for a request. Two, check: who is asking, and may they? Three, find or work out: read the file from the disk. Four, answer: send it back over the network. Five, write it down: one line in the log. An arrow returns from step five to step one.",
@@ -67,15 +67,15 @@ ICA.addUnit({
           ]
         },
         {
-          h:"One day on MILL-01",
+          h:"One day on a file server",
           body:[
-            "Servers keep a **[[it-server-log|log]]**: a list of events with the time of each one. Grace Otieno, the center’s new IT support worker, asks what the old server does when nobody is there. Tomasz Zielinski, the IT manager, shows her one day.",
+            "Servers keep a **[[it-server-log|log]]**: a list of events with the time of each one. What does a server do when nobody is there? Read one day from the file server of a community center, and look for the answer.",
             {
               ex:"01:00  Backup started\n02:40  Backup finished: 0 errors\n03:00  Disk check: disk 2 of 4 is slow\n08:52  First file opened\n10:15  41 files open\n14:07  Access refused: volunteer09, folder “Finance”\n16:30  Storage 91% full\n22:15  Last file closed",
-              label:"Example: one day in the log (shortened)",
+              label:"Invented example: one day in a server log (shortened)",
               mono:true
             },
-            "Before Grace reads any single line, she notices the shape of the day. The night is full of work: copies and health checks. People use the server from about nine in the morning. A server is “not in use” for very few hours, and those hours are when it looks after itself.",
+            "Before you study any single line, look at the shape of the day. The night is full of work: copies and health checks. People use the server from about nine in the morning. A server is “not in use” for very few hours, and those hours are when it looks after itself.",
             {h:"Your turn 1"},
             "Three lines in the log deserve a person’s attention this week. Which ones? For each, write what might happen if everyone ignores it. The answers are in the next part."
           ]
@@ -100,7 +100,7 @@ ICA.addUnit({
               ]
             },
             "“Access refused” is also good news: step 2 worked. Volunteers have no reason to open the finance folder, and the server said no.",
-            "Nobody at Millbrook had complained about any of this. That is the point of reading logs. They show trouble while it is still small and quiet."
+            "Perhaps nobody at the center has complained about any of this. That is the point of reading logs. They show trouble while it is still small and quiet."
           ]
         },
         {
@@ -126,7 +126,7 @@ ICA.addUnit({
             "People expect a server that is 30% too busy to be 30% slower. It gets much worse than that, because the unanswered requests form a line, and the line keeps growing.",
             {
               ex:"The server can answer 20 requests a second.\nBetween 9:00 and 9:01, 26 arrive every second.\nToo many: 26 − 20 = 6 a second.\nAfter 60 seconds: 6 × 60 = 360 waiting.\nThe last person waits 360 ÷ 20 = 18 seconds.",
-              label:"Example: registration opens at 9:00 (invented numbers)",
+              label:"Invented example: registration opens at 9:00",
               mono:true
             },
             "Many people don’t wait 18 seconds. They press “reload,” and each reload is a new request. The line grows again. This is why ticket sites and exam-results pages often fail in the first few minutes, and why some of them put you in a numbered waiting room.",
@@ -195,12 +195,12 @@ ICA.addUnit({
           id:"t6u3-l1-x1",
           after:1,
           type:"order",
-          q:"Mei-Ling opens last year’s budget on the file server. Put the server’s work in order.",
+          q:"You open last year’s budget on the file server at work. Put the server’s work in order.",
           items:[
-            {t:"It receives a request from her computer", why:"Until something asks, a server waits."},
-            {t:"It checks that her account may open the folder", why:"The check comes before anything is read."},
+            {t:"It receives a request from your computer", why:"Until something asks, a server waits."},
+            {t:"It checks that your account may open the folder", why:"The check comes before anything is read."},
             {t:"It reads the file from its disks", why:"Now it is allowed to find the file."},
-            {t:"It sends the file over the network", why:"This is the answer she sees on her screen."},
+            {t:"It sends the file over the network", why:"This is the answer that you see on your screen."},
             {t:"It writes one line in the log", why:"The log records what was done, so it comes after the work."}
           ]
         },
@@ -244,7 +244,7 @@ ICA.addUnit({
           id:"t6u3-l1-x4",
           after:3,
           type:"sort",
-          q:"Grace reads these log lines. Which need a person soon, and which are normal?",
+          q:"An IT support worker reads these log lines. Which need a person soon, and which are normal?",
           buckets:["Normal", "Needs a person"],
           items:[
             {t:"Backup finished: 0 errors", b:0, why:"This is the line you hope to see every night."},
@@ -398,7 +398,7 @@ ICA.addUnit({
             "Touch the bottom of a laptop after an hour of video. It is warm, because almost all the electricity that a computer uses ends up as heat. A server is no different, but it runs day and night, in a cabinet with many others.",
             {
               ex:"Six servers use 350 watts each: 6 × 350 = 2,100 watts.\nA small electric room heater uses about 1,500 watts.\nSo the cabinet heats the room like 1.4 heaters that never switch off.",
-              label:"Example: one small cabinet (invented numbers)",
+              label:"Invented example: one small cabinet",
               mono:true
             },
             "Now imagine that room with the door closed and no cooling in summer. A computer that gets too hot first slows down. Then it switches itself off to save its parts. Disks may be damaged.",
@@ -415,17 +415,17 @@ ICA.addUnit({
               cap:"Each layer covers a different length of time."
             },
             "The batteries are called a **[[it-ups|UPS]]**, short for *uninterruptible power supply*. A UPS isn’t there to run the building all day. It gives the generator time to start, or gives people time to save their work and shut down in order.",
-            "`MILL-01`, the file server at Millbrook, has a small UPS that lasts about 15 minutes. There is no generator. So the plan for a long power cut is to shut the server down politely within those 15 minutes. That is a good plan, if somebody knows about it."
+            "Imagine a small office. Its file server has a UPS that lasts about 15 minutes, and there is no generator. So the plan for a long power cut is to shut the server down politely within those 15 minutes. That is a good plan, if somebody knows about it."
           ]
         },
         {
-          h:"Your turn 1: Grace visits the basement",
+          h:"Your turn 1: a server room in a basement",
           body:[
             {h:"Your turn 1"},
-            "On a wet day, Tomasz shows Grace the server room in the basement of Mill House. She makes notes.",
+            "**Practice case (invented):** a community center keeps its file server in a basement room. You visit the room on a wet day and make these notes.",
             {
               ex:"One air conditioner. It is on, and the room feels cool.\nThe cabinet stands on the floor, near the lowest corner.\nA water pipe crosses the ceiling, above the cabinet.\nCardboard boxes in front of the cabinet’s air holes.\nTemperature alarm: yes. It beeps in the room.\nDoor: locked. Smoke alarm: tested in May.",
-              label:"Grace’s notes"
+              label:"Your notes"
             },
             "Find four risks. For each one, suggest a fix. Put the cheapest fix first."
           ]
@@ -448,7 +448,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "Grace asks the obvious question: “Why is it in the basement at all?” Tomasz laughs. “Fifteen years ago, it was the only room with a lock.” Most server rooms have a history like that. Nobody was foolish. The room was a small decision, and then more and more things came to depend on it."
+            "There is one more obvious question: why is it in the basement at all? The answer may be as simple as “Fifteen years ago, it was the only room with a lock.” Many server rooms have a history like that. Nobody was foolish. The room was a small decision, and then more and more things came to depend on it."
           ]
         },
         {
@@ -736,9 +736,9 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Example: replacing MILL-01",
+          h:"Example: replacing an old file server",
           body:[
-            "`MILL-01`, the file server at Millbrook, is nine years old. Rafael Souza, the director, asks a fair question: “Do we buy another one, or do we rent?” Tomasz makes a table for five years. All the prices are invented.",
+            "**Practice case (invented):** a community center has a file server that is nine years old. The director asks a fair question: “Do we buy another one, or do we rent?” This table compares the two over five years. All the prices are invented.",
             {
               table:[
                 ["Over five years", "Buy", "Rent"],
@@ -751,7 +751,7 @@ ICA.addUnit({
               ]
             },
             "Without the staff time, buying wins by $1,200. With it, renting wins by $3,600. The same facts give two opposite answers, and the difference is one row that is easy to forget.",
-            "Rafael looks at that row for a long time. “Do we save that money?” he asks. Tomasz tells him the truth. “No. You pay me the same salary. But I get two hours a month for something else.” That is still worth something. It just isn’t money in the bank, and an honest table says so."
+            "Look at that row again. Does the center really save that money? No. The IT manager gets the same salary, but has two hours a month for something else. That is still worth something. It just isn’t money in the bank, and an honest table says so."
           ]
         },
         {
@@ -765,7 +765,7 @@ ICA.addUnit({
             },
             {
               ex:"An exam-results site needs 10 servers in August and 2 in the other months.\nRent: $45 a month for each server. Buy: about $30 a month each, over its life.\n\nBuy 10 for the whole year: 10 × 30 × 12 = $3,600\nRent 2 all year: 2 × 45 × 12 = $1,080\nRent 8 more for August: 8 × 45 = $360\nRent in total: $1,440",
-              label:"Example: a jumpy need (invented prices)",
+              label:"Invented example: a jumpy need",
               mono:true
             },
             "Each rented server costs half as much again as a bought one, and renting still wins easily. The bought servers would do almost nothing for eleven months. The word for this give-and-take is [[cloud-elasticity|elasticity]]. If all ten servers were busy all year, buying would win: $3,600 against $5,400."
@@ -775,7 +775,7 @@ ICA.addUnit({
           h:"Your turn 1: whose job is it?",
           body:[
             {h:"Your turn 1"},
-            "Imagine that Millbrook now rents its file server. Whose job is each of these: the provider’s or Millbrook’s?",
+            "Imagine that the community center now rents its file server. Whose job is each of these: the provider’s or the center’s?",
             {
               ol:[
                 "A disk in the provider’s building fails.",
@@ -793,7 +793,7 @@ ICA.addUnit({
             {
               list:[
                 "**The provider’s:** 1 and 3. Machines and buildings are what the rent pays for.",
-                "**Millbrook’s:** 2, 4 and 5. Accounts, the content and the sharing settings belong to the customer."
+                "**The center’s:** 2, 4 and 5. Accounts, the content and the sharing settings belong to the customer."
               ]
             },
             "Number 4 surprises people. The provider keeps the disks healthy, so it stores your deletion as faithfully as it stored your photos. You need your own backup, and Lesson 5 is about that."
@@ -1085,7 +1085,7 @@ ICA.addUnit({
             "There is a sum behind this. When a service needs every part of a chain, the parts’ downtimes add up.",
             {
               ex:"The internet line works 99% of the time.\nThe booking service works 99.9% of the time.\nThe front desk needs both: 0.99 × 0.999 = 0.989, or 98.9%.\nThe chain is weaker than its weakest part.",
-              label:"Example: a chain",
+              label:"Invented example: a chain",
               mono:true
             },
             "Two parts that can do the **same** job work the other way. If each one fails 1% of the time, and they fail for different reasons, both are down together only 0.01 × 0.01 of the time. That is 99.99% uptime from two ordinary parts. Having a spare that can take over is called redundancy. The switch from one part to the other is a **[[it-failover|failover]]**.",
@@ -1096,9 +1096,9 @@ ICA.addUnit({
           h:"Your turn 1: the café",
           body:[
             {h:"Your turn 1"},
-            "This is the path of a card payment at the Millbrook café in Station Road:",
+            "**Practice case (invented):** a café gets its internet from an office across the street. This is the path of a card payment:",
             {
-              ex:"Two tills → one card reader → one switch → one cable across the street → the router in Mill House → one internet line → the payment company",
+              ex:"Two tills → one card reader → one switch → one cable across the street → the router in the office → one internet line → the payment company",
               label:"The path of a payment",
               mono:true
             },
@@ -1157,7 +1157,7 @@ ICA.addUnit({
           h:"Your turn 2: how independent?",
           body:[
             {h:"Your turn 2"},
-            "Each organization says that it has “two of everything.” Are the two really independent? What do they share?",
+            "Each of these invented organizations says that it has “two of everything.” Are the two really independent? What do they share?",
             {
               ol:[
                 "A shop has two internet lines from two companies. Both come through one pipe under the street.",
@@ -1292,7 +1292,7 @@ ICA.addUnit({
           id:"t6u3-l4-x6",
           after:6,
           type:"mcq",
-          q:"Mariam runs a language app from Kenya. Most users are in East Africa. The list of regions starts with one in North America. Her contract with the schools says that student records must stay in Africa. What should she do?",
+          q:"You run a language app from Kenya. Most users are in East Africa. The list of regions starts with one in North America. Your contract with the schools says that student records must stay in Africa. What should you do?",
           options:[
             {
               t:"Take the first one, because every region works the same way",
@@ -1434,8 +1434,8 @@ ICA.addUnit({
             },
             "Professionals write these as RPO and RTO, for *recovery point objective* and *recovery time objective*. The objective is what you promise. The bad day shows what you can really do.",
             {
-              ex:"Rafael: “I don’t want to lose anything, and it should be back at once.”\nTomasz: “I can get close to that. It costs about as much as a second IT person. What can the café lose?”\nRafael: “The café? A day would be fine.”\nTomasz: “And the class registrations, in September?”\nRafael: “…An hour. No more.”",
-              label:"Example: a useful conversation"
+              ex:"Director: “I don’t want to lose anything, and it should be back at once.”\nIT manager: “I can get close to that. It costs about as much as a second IT person. What can the café lose?”\nDirector: “The café? A day would be fine.”\nIT manager: “And the class registrations, in September?”\nDirector: “…An hour. No more.”",
+              label:"Invented example: a useful conversation at a community center"
             },
             "“Nothing, ever” isn’t an answer that anyone can build. “An hour in September, a day for the café” is."
           ]
@@ -1444,7 +1444,7 @@ ICA.addUnit({
           h:"Your turn 1: lost and waiting",
           body:[
             {h:"Your turn 1"},
-            "A dental office copies its files every night at 11 p.m. On Wednesday at 4 p.m., the disk fails. The repair person comes at 5. The files are back at 8 p.m. the same day.",
+            "Imagine a dental office that copies its files every night at 11 p.m. On Wednesday at 4 p.m., the disk fails. The repair person comes at 5. The files are back at 8 p.m. the same day.",
             {
               ol:[
                 "How many hours of changes are lost? How many hours did the office wait?",
@@ -1485,30 +1485,30 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Example: a Friday test at Millbrook",
+          h:"Example: a Friday test",
           body:[
-            "`MILL-01` is copied every night at 1 a.m. to a second machine, `BACK-01`. The report says “0 errors” every morning. In February, Tomasz gives Grace a job for a slow Friday: “Pretend that `MILL-01` is gone. Get me five files.” He chooses the files. She uses only the backup and a separate laptop.",
+            "**Practice case (invented):** a community center copies its file server every night at 1 a.m. to a second machine. The report says “0 errors” every morning. On a slow Friday in February, the IT manager asks a coworker for a test: “Pretend that the file server is gone. Get me five files.” The manager chooses the files. The coworker uses only the backup and a separate laptop.",
             {
               table:[
                 ["File", "Result"],
                 ["A photo from the 2019 summer party", "Opened in 6 minutes"],
                 ["The budget for last year", "Opened"],
-                ["A poster that Yusuf saved yesterday", "Opened, yesterday’s version"],
-                ["The room plan of The Annex", "Opened"],
+                ["A poster that someone saved yesterday", "Opened, yesterday’s version"],
+                ["The room plan of the second building", "Opened"],
                 ["A scanned parents’ form from January", "**Not found**"]
               ]
             },
-            "Grace tries again. The whole folder “Scanned forms” is missing. She feels sick, and she is sure that she has broken something. She hasn’t. The backup job has a list of folders. Somebody wrote the list, and later somebody else made a new folder. The report said “0 errors” because the job copied everything **on its list**.",
-            "“This is the best thing that has happened all week,” says Tomasz, and he means it. They found the hole on a quiet Friday, with the original still there. They changed the job to copy everything except a short list, so that a new folder is included from its first day. They also saw that both machines were in the same basement cabinet. Now a copy goes to another region every night, and nobody can change or delete it for 30 days."
+            "A second try gives the same result: the whole folder “Scanned forms” is missing. Anyone would worry at this moment that they had broken something. The tester hasn’t. The backup job has a list of folders. Somebody wrote the list, and later somebody else made a new folder. The report said “0 errors” because the job copied everything **on its list**.",
+            "This is excellent news, although it doesn’t feel like it. The hole was found on a quiet Friday, with the original still there. The IT team can change the job to copy everything except a short list, so that a new folder is included from its first day. The test also shows that both machines are in the same basement cabinet. The fix is one more copy, sent to another region every night, that nobody can change or delete for 30 days."
           ]
         },
         {
           h:"Your turn 2: read the plan",
           body:[
             {h:"Your turn 2"},
-            "This is the backup plan of an invented music school. Find four problems, and write one question or fix for each.",
+            "**Practice case (invented):** this is the backup plan of a music school. Find four problems, and write one question or fix for each.",
             {
-              ex:"1. The school’s shared drive is copied every night to a disk in the office.\n2. A live copy in the cloud updates every minute.\n3. If the backup fails, an email goes to paul@… (Paul left in June.)\n4. The backup has never been needed, so it has never been tried.\n5. The student list is copied weekly, on Sunday. New students sign up every day.",
+              ex:"1. The school’s shared drive is copied every night to a disk in the office.\n2. A live copy in the cloud updates every minute.\n3. If the backup fails, an email goes to the former office manager, who left in June.\n4. The backup has never been needed, so it has never been tried.\n5. The student list is copied weekly, on Sunday. New students sign up every day.",
               label:"Backup plan"
             }
           ]
@@ -1528,7 +1528,7 @@ ICA.addUnit({
                 ["Up to a week of new students can be lost (5)", "Ask the office what it can lose. Copy the list daily, or more often"]
               ]
             },
-            "If you started with number 4, you think like Tomasz. A test finds the problems that nobody wrote in the plan.",
+            "Did you start with number 4? That is a good instinct. A test finds the problems that nobody wrote in the plan.",
             {
               key:"Ask how much you can lose and how long you can wait. Keep one copy that mistakes, attackers and fires can’t reach. Then prove it with a restore."
             }
@@ -1634,10 +1634,10 @@ ICA.addUnit({
           id:"t6u3-l5-x5",
           after:6,
           type:"mcq",
-          q:"Grace’s backup report said “0 errors,” but a folder was missing. What is the best explanation?",
+          q:"In the Friday test, the backup report said “0 errors,” but a folder was missing. What is the best explanation?",
           options:[
             {t:"The backup program was broken and hid its errors", why:"It did exactly what its settings told it to do."},
-            {t:"Grace restored the files in the wrong way", why:"Four files opened. The folder was never in the backup."},
+            {t:"The tester restored the files in the wrong way", why:"Four files opened. The folder was never in the backup."},
             {t:"Someone deleted the folder from the backup in January", why:"Nothing suggests this. The job didn’t have the folder on its list."},
             {
               t:"The new folder wasn’t on the job’s list",
@@ -1782,7 +1782,7 @@ ICA.addUnit({
         {
           h:"Serverless: pay only when it runs",
           body:[
-            "Some jobs are tiny and rare. Slotkeeper, the booking system that Millbrook uses, sends a reminder the day before each class. That takes a few seconds of work. A server that waits all day for those seconds is like a taxi that you pay to stand in front of your house.",
+            "Some jobs are tiny and rare. Think of a booking system that sends a reminder the day before each class. That takes a few seconds of work. A server that waits all day for those seconds is like a taxi that you pay to stand in front of your house.",
             "**[[it-serverless|Serverless]]** is like calling a taxi when you need one. The developers give the provider a small piece of code and a rule, for example “run this every evening at six.” The provider finds a server, runs the code and frees the server again. You pay for each run.",
             {
               fig:"<svg viewBox=\"0 0 340 322\"><defs><marker id=\"t6u3f\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"20\" y=\"20\" text-anchor=\"start\">Your own rented server</text><rect class=\"d-rose\" x=\"20\" y=\"34\" width=\"300\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"80\" y=\"34\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"170\" y=\"34\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"236\" y=\"34\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M20 90 L320 90\" stroke-width=\"1.5\" fill=\"none\"/><text class=\"s\" x=\"20\" y=\"108\" text-anchor=\"start\">midnight</text><text class=\"s\" x=\"320\" y=\"108\" text-anchor=\"end\">midnight</text><text x=\"170\" y=\"126\" text-anchor=\"middle\">You pay for all 24 hours.</text><text x=\"20\" y=\"164\" text-anchor=\"start\">Serverless</text><rect class=\"d-sage\" x=\"80\" y=\"178\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"170\" y=\"178\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"236\" y=\"178\" width=\"10\" height=\"52\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M20 234 L320 234\" stroke-width=\"1.5\" fill=\"none\"/><text class=\"s\" x=\"20\" y=\"252\" text-anchor=\"start\">midnight</text><text class=\"s\" x=\"320\" y=\"252\" text-anchor=\"end\">midnight</text><text x=\"170\" y=\"270\" text-anchor=\"middle\">You pay for the three short runs.</text><rect class=\"d-sage\" x=\"50\" y=\"296\" width=\"14\" height=\"14\" stroke-width=\"1.5\"/><text class=\"s\" x=\"70\" y=\"308\" text-anchor=\"start\">working</text><rect class=\"d-rose\" x=\"170\" y=\"296\" width=\"14\" height=\"14\" stroke-width=\"1.5\"/><text class=\"s\" x=\"190\" y=\"308\" text-anchor=\"start\">paid, but waiting</text></svg>",
@@ -1791,7 +1791,7 @@ ICA.addUnit({
             },
             {
               ex:"A rented server: $30 a month, busy or not.\nA serverless function: $0.0004 for each run.\n\n2,000 runs a month: 2,000 × 0.0004 = $0.80\n200,000 runs a month: 200,000 × 0.0004 = $80\nSame price as the server at 30 ÷ 0.0004 = 75,000 runs",
-              label:"Example: when is it cheaper? (invented prices)",
+              label:"Invented example: when is it cheaper?",
               mono:true
             },
             "So “serverless is cheaper” is true for rare jobs and false for busy ones. There are two more costs. The first run after a quiet time may be slow, because the provider has to get everything ready. And the code is often written for one provider, so moving away takes work."
@@ -1817,23 +1817,23 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 1: what did Anika say?",
+          h:"Your turn 1: what does this message mean?",
           body:[
             {h:"Your turn 1"},
-            "Anika Sharma is a developer at the company that makes Slotkeeper. She answers a question from Rafael in a hurry, and forgets that he isn’t technical:",
+            "**Practice case (invented):** a community center uses an online booking system. Its director asks the company behind the system about the rush of registrations in September. A developer answers in a hurry, and forgets that the director isn’t technical:",
             {
-              ex:"“Hi Rafael! No worries about September. We’re on containers in two zones, orchestrated, so we just scale out for the rush. The DB is managed, with replicas. Reminders are serverless, so they won’t slow anything down. Cheers, Anika”",
-              label:"Anika’s message"
+              ex:"“Hi! No worries about September. We’re on containers in two zones, orchestrated, so we just scale out for the rush. The DB is managed, with replicas. Reminders are serverless, so they won’t slow anything down. Cheers, [name]”",
+              label:"The developer’s message"
             },
-            "Rewrite it for Rafael in three to five sentences. Then write one question that he should still ask."
+            "Rewrite it for the director in three to five sentences. Then write one question that the director should still ask."
           ]
         },
         {
           h:"Check Your turn 1",
           body:[
             {
-              ex:"Hi Rafael,\n\nYou don’t need to worry about the rush in September. We run many copies of Slotkeeper in two separate places, and we can add more copies within minutes when many people register. If a copy or a whole place stops, the others carry on. Your bookings are stored in a database that our cloud provider looks after, with a second live copy. The reminder emails are sent by a separate small program, so they don’t slow down the bookings.\n\nBest wishes,\nAnika",
-              label:"A model for Rafael"
+              ex:"Hi [name],\n\nYou don’t need to worry about the rush in September. We run many copies of the booking system in two separate places, and we can add more copies within minutes when many people register. If a copy or a whole place stops, the others carry on. Your bookings are stored in a database that our cloud provider looks after, with a second live copy. The reminder emails are sent by a separate small program, so they don’t slow down the bookings.\n\nBest wishes,\n[name]",
+              label:"A model for the director"
             },
             "A good question is: “And if someone deletes our bookings by mistake?” Replicas are live copies, so they would lose the bookings too. After Lesson 5, you would ask about older backups."
           ]
@@ -2063,7 +2063,7 @@ ICA.addUnit({
       title:"Reading a cloud bill",
       minutes:60,
       hook:{
-        q:"A community center’s cloud bill went from $91.96 in April to $386.10 in June. The website looked the same, and nobody had bought anything. Where did most of the extra money go?",
+        q:"Here is an invented example. A community center’s cloud bill went from $91.96 in April to $386.10 in June. The website looked the same, and nobody had bought anything. Where did most of the extra money go?",
         options:[
           "The provider raised its prices",
           "More visitors came to the site",
@@ -2081,15 +2081,14 @@ ICA.addUnit({
       ],
       learn:[
         {
-          h:"Mei-Ling asks about a number",
+          h:"“Did we buy something?”",
           body:[
             {
-              lead:"Mei-Ling Chen looks after the money at the Millbrook Center. One morning in July, she comes down to the basement with a sheet of paper."
+              lead:"Imagine that you look after the money in a small organization. The cloud bill is usually about ninety dollars. This month, it is three hundred and eighty-six."
             },
-            "“Tomasz, this used to be about ninety dollars. It’s three hundred and eighty-six. Did we buy something?”",
-            "Tomasz looks at it, and then he looks at the ceiling. “No,” he says. “I think I forgot something.”",
-            "Every payment above $500 needs the director’s approval. This one was below the limit, so the card paid it, and no one was asked. That is how most cloud surprises work. Nobody decides to spend the money. The system simply doesn’t ask.",
-            "The bill in this lesson is **invented**, with round prices. Real bills have more lines and stranger names, but they are built in the same way. This one is for the website only. The backup copy from Lesson 5 is with another provider and has its own bill."
+            "You go to the IT manager and ask, “Did we buy something?” Often, the honest answer is, “No. I think I forgot something.”",
+            "Perhaps every payment above $500 needs the director’s approval. This one is below the limit, so the card pays it, and no one is asked. That is how most cloud surprises work. Nobody decides to spend the money. The system simply doesn’t ask.",
+            "**Practice case (invented):** the bill in this lesson belongs to a community center, and it has round prices. Real bills have more lines and stranger names, but they are built in the same way. This one is for the website only. The center’s backups are with another provider and have their own bill."
           ]
         },
         {
@@ -2117,7 +2116,7 @@ ICA.addUnit({
         {
           h:"Compare it with a normal month",
           body:[
-            "Mei-Ling has the April bill, too. April also has 30 days, so the comparison is fair. Put the two side by side, and you can forget the lines that didn’t change.",
+            "Now take the April bill, too. April also has 30 days, so the comparison is fair. Put the two side by side, and you can forget the lines that didn’t change.",
             {
               fig:"<svg viewBox=\"0 0 340 346\"><defs><marker id=\"t6u3g\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"120\" y=\"12\" width=\"14\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"140\" y=\"23\" text-anchor=\"start\">April</text><rect class=\"d-gold\" x=\"200\" y=\"12\" width=\"14\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"220\" y=\"23\" text-anchor=\"start\">June</text><text class=\"s\" x=\"112\" y=\"64\" text-anchor=\"end\">Website server</text><rect class=\"d-lup\" x=\"120\" y=\"44\" width=\"43.2\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"169.2\" y=\"55\" text-anchor=\"start\">$36</text><rect class=\"d-gold\" x=\"120\" y=\"61\" width=\"43.2\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"169.2\" y=\"72\" text-anchor=\"start\">$36</text><text class=\"s\" x=\"112\" y=\"110\" text-anchor=\"end\">Test server</text><text class=\"s\" x=\"126\" y=\"101\" text-anchor=\"start\">$0</text><rect class=\"d-gold\" x=\"120\" y=\"107\" width=\"172.8\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"298.79999999999995\" y=\"118\" text-anchor=\"start\">$144</text><text class=\"s\" x=\"112\" y=\"156\" text-anchor=\"end\">Storage</text><rect class=\"d-lup\" x=\"120\" y=\"136\" width=\"12.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"138\" y=\"147\" text-anchor=\"start\">$10</text><rect class=\"d-gold\" x=\"120\" y=\"153\" width=\"12.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"138\" y=\"164\" text-anchor=\"start\">$10</text><text class=\"s\" x=\"112\" y=\"202\" text-anchor=\"end\">Old snapshots</text><rect class=\"d-lup\" x=\"120\" y=\"182\" width=\"6.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"132\" y=\"193\" text-anchor=\"start\">$5</text><rect class=\"d-gold\" x=\"120\" y=\"199\" width=\"72.0\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"198\" y=\"210\" text-anchor=\"start\">$60</text><text class=\"s\" x=\"112\" y=\"248\" text-anchor=\"end\">Data out</text><rect class=\"d-lup\" x=\"120\" y=\"228\" width=\"4.3\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"130.32\" y=\"239\" text-anchor=\"start\">$3.60</text><rect class=\"d-gold\" x=\"120\" y=\"245\" width=\"86.4\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"212.39999999999998\" y=\"256\" text-anchor=\"start\">$72</text><text class=\"s\" x=\"112\" y=\"294\" text-anchor=\"end\">Support</text><rect class=\"d-lup\" x=\"120\" y=\"274\" width=\"34.8\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"160.8\" y=\"285\" text-anchor=\"start\">$29</text><rect class=\"d-gold\" x=\"120\" y=\"291\" width=\"34.8\" height=\"13\" stroke-width=\"1.5\"/><text class=\"s\" x=\"160.8\" y=\"302\" text-anchor=\"start\">$29</text><path class=\"d-ink\" d=\"M120 38 L120 314\" stroke-width=\"1.5\" fill=\"none\"/><text class=\"s\" x=\"170\" y=\"336\" text-anchor=\"middle\">With 10% tax: $91.96 in April, $386.10 in June</text></svg>",
               alt:"A bar chart that compares April and June, before tax. Website server: 36 dollars in both months. Test server: 0 in April, 144 in June. Storage: 10 in both. Old snapshots: 5 and 60. Data out: 3.60 and 72. Support: 29 in both. With 10 percent tax, the totals are 91.96 and 386.10 dollars.",
@@ -2130,7 +2129,7 @@ ICA.addUnit({
           h:"Your turn 1: guess the story",
           body:[
             {h:"Your turn 1"},
-            "Here are three notes from Tomasz and Yusuf. Match each one to a line of the bill, and suggest a fix.",
+            "Here are three notes from the people who look after the center’s website. Match each one to a line of the bill, and suggest a fix.",
             {
               ol:[
                 "“In May I tried out a new photo page on a big server. It didn’t work well, so I stopped looking at it.”",
@@ -2164,7 +2163,7 @@ ICA.addUnit({
               ]
             },
             "Look at the pattern. **Something forgotten, something kept, and something sent out.** Most surprises on small cloud bills belong to one of these three.",
-            "The fourth part of the fix is for people. Tomasz isn’t careless. He has 40 people’s problems on his desk, and nothing reminded him. If you only say “be more careful,” there will be another test server next year."
+            "The fourth part of the fix is for people. The IT manager isn’t careless. There are 40 people’s problems on that desk, and nothing sent a reminder. If you only say “be more careful,” there will be another test server next year."
           ]
         },
         {
@@ -2187,11 +2186,11 @@ ICA.addUnit({
               ]
             },
             "Step 4 comes before you delete anything. A server that nobody recognizes may be running the door system. Ask first, switch it off for a week, and delete it after that.",
-            "In step 5, a **[[it-budget-alert|budget alert]]** sends a message when the cost passes an amount that you choose. Millbrook now has one at $120. It goes to Tomasz, Grace **and** Mei-Ling, because she was the one who noticed. An alert usually only informs you. It doesn’t stop the spending, and it may arrive some hours late. Ask your provider whether there is also a hard limit, and what would be switched off if you reached it."
+            "In step 5, a **[[it-budget-alert|budget alert]]** sends a message when the cost passes an amount that you choose. For the center, $120 is a good level. The message should go to two people in IT **and** to the person who pays the bills, who was the one to notice. An alert usually only informs you. It doesn’t stop the spending, and it may arrive some hours late. Ask your provider whether there is also a hard limit, and what would be switched off if you reached it."
           ]
         },
         {
-          h:"Your turn 2: tell Rafael",
+          h:"Your turn 2: tell the director",
           body:[
             {h:"Your turn 2"},
             {
@@ -2199,7 +2198,7 @@ ICA.addUnit({
               tool:"draft",
               task:"t6u3-l7-s2",
               t:"Your turn 2: explain the bill to the director",
-              prompt:"You are Mei-Ling or Tomasz. Write to Rafael in 90 to 150 words. Say what happened, what it cost, what you have done, and what will stop it from happening again. Rafael isn’t technical. Don’t blame anyone.",
+              prompt:"Imagine that you work at the community center in this lesson. Write to the director in 90 to 150 words. Say what happened, what it cost, what you have done, and what will stop it from happening again. The director isn’t technical. Don’t blame anyone.",
               textLabel:"The facts",
               text:"**April:** $91.96. **June:** $386.10.\n\n**Three causes:** a test server that kept running ($144), old copies of the server ($60), and a festival video that starts by itself ($72). These are before tax.\n\n**Done on July 6:** test server deleted, old copies reduced, video made smaller and started by a click.\n\n**Expected from now on:** about $93 a month.\n\n**New:** an alert at $120, sent to three people. Every test gets an end date.",
               words:[90, 150],
@@ -2218,7 +2217,7 @@ ICA.addUnit({
           h:"Check Your turn 2",
           body:[
             {
-              ex:"Dear Rafael,\n\nOur cloud bill for June was $386.10. A normal month is about $92. We have found the reasons, and from now on we expect about $93 a month.\n\nThree things caused the difference. A computer that we rented for a test in May was still running. We were storing many old safety copies of the website. And the festival video was sent to every visitor, whether they wanted to watch it or not.\n\nOn July 6, we switched off the test computer, deleted the oldest copies and made the video start only on a click.\n\nTwo changes will help in future. Every test now has an end date. And if the cost passes $120 in a month, three of us get a message.\n\nWould you like to see the new bill in August?\n\nTomasz and Mei-Ling",
+              ex:"Dear [name],\n\nOur cloud bill for June was $386.10. A normal month is about $92. We have found the reasons, and from now on we expect about $93 a month.\n\nThree things caused the difference. A computer that we rented for a test in May was still running. We were storing many old safety copies of the website. And the festival video was sent to every visitor, whether they wanted to watch it or not.\n\nOn July 6, we switched off the test computer, deleted the oldest copies and made the video start only on a click.\n\nTwo changes will help in future. Every test now has an end date. And if the cost passes $120 in a month, three of us get a message.\n\nWould you like to see the new bill in August?\n\n[name]",
               label:"Model answer"
             },
             {
@@ -2237,7 +2236,7 @@ ICA.addUnit({
               list:[
                 "**Your own subscriptions.** The free trial from last winter is an idle resource. Read one bank statement with the same three questions.",
                 "**A phone bill after a trip.** Data that leaves or enters another network has its own price.",
-                "**At work,** you may be the Mei-Ling. The question “Did we buy something?” is worth more than any program."
+                "**At work,** you may be the person who sees the bill first. The question “Did we buy something?” is worth more than any program."
               ]
             }
           ]
@@ -2324,7 +2323,7 @@ ICA.addUnit({
           id:"t6u3-l7-x5",
           after:6,
           type:"mcq",
-          q:"Millbrook’s alert is set at $120. On September 9, the cost passes that amount, and a message goes out. What happens to the spending?",
+          q:"A community center’s budget alert is set at $120. On September 9, the cost passes that amount, and a message goes out. What happens to the spending?",
           options:[
             {t:"It stops until someone approves more money", why:"An alert informs people. It isn’t a lock."},
             {t:"It continues until a person does something about it", ok:true, why:"Yes. That is why the message should go to more than one person."},
@@ -2348,7 +2347,7 @@ ICA.addUnit({
           id:"t6u3-l7-x7",
           after:9,
           type:"explain",
-          q:"A manager reads the June bill and says, “So the cloud is a waste of money. Let’s buy our own server.” Give a fair answer that uses the numbers.",
+          q:"A manager at the community center reads the June bill from this lesson and says, “So the cloud is a waste of money. Let’s buy our own server.” Give a fair answer that uses the numbers.",
           size:"3–5 sentences",
           model:"The June bill was high, but the cloud’s price isn’t the reason. In April, the same website cost $91.96. In June, three things were added that we didn’t need: a forgotten test server, old copies and a large video. Together they were $276 before tax. We have removed them, and we expect about $93 a month. If you’d like to compare that with our own server, we should count the machine, the electricity and our time over five years. Then we can decide calmly.",
           points:[
@@ -2452,23 +2451,23 @@ ICA.addUnit({
           body:[
             "Something stops. People come to your desk. Before you restart anything, spend three minutes on the question “Where is the fault?” Start close to you and move outward.",
             {
-              fig:"<svg viewBox=\"0 0 340 424\"><defs><marker id=\"t6u3h\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"20\" y=\"6\" width=\"300\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"33\" text-anchor=\"middle\">“Slotkeeper doesn’t work!”</text><path class=\"d-ink\" d=\"M170 52 L170 68\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><rect class=\"d-gold\" x=\"20\" y=\"72\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"95\" text-anchor=\"middle\">Does it work for the person next to you?</text><text class=\"s\" x=\"170\" y=\"113\" text-anchor=\"middle\">Yes: it’s one computer or account</text><path class=\"d-ink\" d=\"M170 126 L170 142\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><text class=\"s\" x=\"180\" y=\"138\" text-anchor=\"start\">no</text><rect class=\"d-gold\" x=\"20\" y=\"146\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"169\" text-anchor=\"middle\">Do other websites open?</text><text class=\"s\" x=\"170\" y=\"187\" text-anchor=\"middle\">No: it’s your network or internet line</text><path class=\"d-ink\" d=\"M170 200 L170 216\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><text class=\"s\" x=\"180\" y=\"212\" text-anchor=\"start\">yes</text><rect class=\"d-gold\" x=\"20\" y=\"220\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"243\" text-anchor=\"middle\">Does it work on a phone, off Wi-Fi?</text><text class=\"s\" x=\"170\" y=\"261\" text-anchor=\"middle\">Yes: it’s something in your network</text><path class=\"d-ink\" d=\"M170 274 L170 290\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><text class=\"s\" x=\"180\" y=\"286\" text-anchor=\"start\">no</text><rect class=\"d-rose\" x=\"20\" y=\"294\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"317\" text-anchor=\"middle\">It is probably them</text><text class=\"s\" x=\"170\" y=\"335\" text-anchor=\"middle\">Look at the status page, and report it</text><path class=\"d-ink\" d=\"M170 348 L170 364\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><rect class=\"d-sage\" x=\"20\" y=\"368\" width=\"300\" height=\"48\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"389\" text-anchor=\"middle\">Start the “day without” plan</text><text class=\"s\" x=\"170\" y=\"407\" text-anchor=\"middle\">and tell people when you’ll write again</text></svg>",
-              alt:"A decision chart. Someone says Slotkeeper doesn’t work. First question: does it work for the person next to you? If yes, it is one computer or account. If no, ask: do other websites open? If no, it is your network or internet line. If yes, ask: does it work on a phone, off Wi-Fi? If yes, it is something in your network. If no, it is probably them: look at the status page and report it. Then start the plan for a day without the service, and tell people when you will write again.",
+              fig:"<svg viewBox=\"0 0 340 424\"><defs><marker id=\"t6u3h\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"20\" y=\"6\" width=\"300\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"33\" text-anchor=\"middle\">“Online booking doesn’t work!”</text><path class=\"d-ink\" d=\"M170 52 L170 68\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><rect class=\"d-gold\" x=\"20\" y=\"72\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"95\" text-anchor=\"middle\">Does it work for the person next to you?</text><text class=\"s\" x=\"170\" y=\"113\" text-anchor=\"middle\">Yes: it’s one computer or account</text><path class=\"d-ink\" d=\"M170 126 L170 142\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><text class=\"s\" x=\"180\" y=\"138\" text-anchor=\"start\">no</text><rect class=\"d-gold\" x=\"20\" y=\"146\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"169\" text-anchor=\"middle\">Do other websites open?</text><text class=\"s\" x=\"170\" y=\"187\" text-anchor=\"middle\">No: it’s your network or internet line</text><path class=\"d-ink\" d=\"M170 200 L170 216\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><text class=\"s\" x=\"180\" y=\"212\" text-anchor=\"start\">yes</text><rect class=\"d-gold\" x=\"20\" y=\"220\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"243\" text-anchor=\"middle\">Does it work on a phone, off Wi-Fi?</text><text class=\"s\" x=\"170\" y=\"261\" text-anchor=\"middle\">Yes: it’s something in your network</text><path class=\"d-ink\" d=\"M170 274 L170 290\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><text class=\"s\" x=\"180\" y=\"286\" text-anchor=\"start\">no</text><rect class=\"d-rose\" x=\"20\" y=\"294\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"317\" text-anchor=\"middle\">It is probably them</text><text class=\"s\" x=\"170\" y=\"335\" text-anchor=\"middle\">Look at the status page, and report it</text><path class=\"d-ink\" d=\"M170 348 L170 364\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u3h)\"/><rect class=\"d-sage\" x=\"20\" y=\"368\" width=\"300\" height=\"48\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"389\" text-anchor=\"middle\">Start the “day without” plan</text><text class=\"s\" x=\"170\" y=\"407\" text-anchor=\"middle\">and tell people when you’ll write again</text></svg>",
+              alt:"A decision chart. Someone says online booking doesn’t work. First question: does it work for the person next to you? If yes, it is one computer or account. If no, ask: do other websites open? If no, it is your network or internet line. If yes, ask: does it work on a phone, off Wi-Fi? If yes, it is something in your network. If no, it is probably them: look at the status page and report it. Then start the plan for a day without the service, and tell people when you will write again.",
               cap:"Three questions, from near to far."
             },
             "A [[status-page|status page]] is where a provider reports its problems. Two warnings: it is often slow in the first minutes, and it may be down together with the service. So save the address of the page, and also a phone number or a second channel. And report what you see, even if you think that others have already done so."
           ]
         },
         {
-          h:"Your turn 1: three calls to Grace",
+          h:"Your turn 1: three calls for help",
           body:[
             {h:"Your turn 1"},
-            "It is Tuesday at 10 a.m. Where is the fault: one computer, Millbrook’s network, or the provider? What should Grace check next?",
+            "**Practice case (invented):** you do IT support for a community center with three buildings and an online booking system. It is Tuesday at 10 a.m. Where is the fault: one computer, the center’s network, or the provider? What should you check next?",
             {
               ol:[
-                "Mei-Ling can’t open the finance program. Everything else works on her computer. Her coworker at the next desk is using the finance program at this moment.",
-                "No one in Mill House can open Slotkeeper or any website. Yusuf, who is on a bus, opens Slotkeeper on his phone.",
-                "Slotkeeper fails for everyone in all three buildings, and on Yusuf’s phone. Email works."
+                "The bookkeeper can’t open the finance program. Everything else works on that computer. A coworker at the next desk is using the finance program at this moment.",
+                "No one in the main building can open the booking system or any website. A teacher, who is on a bus, opens the booking system on a phone.",
+                "The booking system fails for everyone in all three buildings, and on the teacher’s phone. Email works."
               ]
             }
           ]
@@ -2479,12 +2478,12 @@ ICA.addUnit({
             {
               table:[
                 ["Call", "Where", "Next step"],
-                ["1", "Mei-Ling’s computer or account", "Can she open it on the other computer? Then it’s the computer. If not, it’s the account"],
-                ["2", "Mill House’s network or internet line", "Look at the router and call the internet company. Slotkeeper is fine"],
-                ["3", "Slotkeeper", "Status page, report, and then the “paper day” folder at the front desk"]
+                ["1", "The bookkeeper’s computer or account", "Does the bookkeeper’s account work on the coworker’s computer? Then the fault is in the computer. If not, it’s in the account"],
+                ["2", "The main building’s network or internet line", "Look at the router and call the internet company. The booking system is fine"],
+                ["3", "The booking company", "Status page, report, and then paper bookings at the front desk"]
               ]
             },
-            "In case 2, someone will certainly say, “Slotkeeper is down.” For the person at the desk, it looks that way. Yusuf’s phone is the useful clue, because it uses another road to the same place."
+            "In case 2, someone will certainly say, “The booking system is down.” For the person at the desk, it looks that way. The teacher’s phone is the useful clue, because it uses another road to the same place."
           ]
         },
         {
@@ -2507,10 +2506,10 @@ ICA.addUnit({
             "People can wait surprisingly well if they know what is happening. The worst message is none. The second worst is a promise about something that you don’t control: “It will be back in ten minutes.” Promise the next **update** in its place. You can keep that promise.",
             {
               ex:"Online booking isn’t working this morning. The problem is at our booking company, and they are repairing it.\n\nClasses run as normal. If you have booked, please come. To book a new place, write your name and phone number on the list at the front desk.\n\nNext update here at 11:30.",
-              label:"Example: a notice for the front desk"
+              label:"Invented example: a notice for the front desk"
             },
             {h:"Your turn 2"},
-            "A sign on a café’s door says: “Sorry!!! System down due to a global DNS incident at our cloud vendor. Back soon!” Rewrite it for a customer who wants a coffee. Decide what the café can still do."
+            "Imagine this sign on a café’s door: “Sorry!!! System down due to a global DNS incident at our cloud vendor. Back soon!” Rewrite it for a customer who wants a coffee. Decide what the café can still do."
           ]
         },
         {
@@ -2526,20 +2525,20 @@ ICA.addUnit({
         {
           h:"Unit practice: choose a setup and defend the cost",
           body:[
-            "Now use the whole unit. These three organizations, and all the prices, are invented.",
+            "Now use the whole unit. **Practice cases (invented):** here are three organizations and a price list.",
             {
               table:[
                 ["Organization", "What it needs"],
                 [
-                  "**Kestrel Walks**, two mountain guides",
+                  "**A small business**, two mountain guides",
                   "Five web pages and a contact form. Nobody has IT skills. A day offline would be annoying, no more"
                 ],
                 [
-                  "**Banyan Street Clinic**, 12 staff",
+                  "**A clinic**, 12 staff",
                   "Appointments, 50 GB. Can lose one hour of work at most, and can wait four hours. Data must stay in the country"
                 ],
                 [
-                  "**Nightjar Radio**, a volunteer station",
+                  "**A radio station**, run by volunteers",
                   "An archive of 900 GB. Listeners use 300 GB in a normal month and 2,300 GB in the festival month. One volunteer has IT skills"
                 ]
               ]
@@ -2571,11 +2570,11 @@ ICA.addUnit({
           h:"Check the unit practice",
           body:[
             {
-              ex:"KESTREL WALKS\nWebsite service: $18.00\nCompared with a rented server: 36 + 2 × 40 = $116.00\n\nBANYAN STREET CLINIC\nAppointment service: 12 × 15 = $180.00\nSecond copy, 50 GB × 0.01 = $0.50\nTotal: $180.50\nCompared with building it: 2 × 36 + 20 + 60 + 5 × 40 = $352.00\n\nNIGHTJAR RADIO, normal month\nStorage 900 × 0.025 = $22.50\nSecond copy 900 × 0.01 = $9.00\nServer $36.00\nData out (300 − 100) × 0.09 = $18.00\nCare 2 × 40 = $80.00\nTotal: $165.50\nCompared with its own server: 60 + 30 + 4 × 40 = $250.00",
+              ex:"THE MOUNTAIN GUIDES\nWebsite service: $18.00\nCompared with a rented server: 36 + 2 × 40 = $116.00\n\nTHE CLINIC\nAppointment service: 12 × 15 = $180.00\nSecond copy, 50 GB × 0.01 = $0.50\nTotal: $180.50\nCompared with building it: 2 × 36 + 20 + 60 + 5 × 40 = $352.00\n\nTHE RADIO STATION, normal month\nStorage 900 × 0.025 = $22.50\nSecond copy 900 × 0.01 = $9.00\nServer $36.00\nData out (300 − 100) × 0.09 = $18.00\nCare 2 × 40 = $80.00\nTotal: $165.50\nCompared with its own server: 60 + 30 + 4 × 40 = $250.00",
               label:"One model, before tax",
               mono:true
             },
-            "**Kestrel:** “For $18, someone else looks after everything. If the service closes, we’ll have to rebuild five pages, so we keep the texts and photos in our own folder.”",
+            "**The guides:** “For $18, someone else looks after everything. If the service closes, we’ll have to rebuild five pages, so we keep the texts and photos in our own folder.”",
             "**The clinic:** “The service meets both limits: an hour of lost work and four hours of waiting. We pay about half the price of building it, and we keep our own copy in the country, in case we leave. We still have to remove accounts when people go.”",
             "**The radio:** “In the festival month, we send 2,000 GB more ($180) and add a server for three days ($3.60). That month costs $349.10, and we have planned for it. Our own server would cost more in a normal month, and the office line could not carry the festival.”",
             "Notice the radio’s real choice. The volunteer may work for free, and then the numbers are $85.50 and $90, almost the same. The festival and the second copy decide it. If you chose differently and your numbers and reasons fit, your answer is as good as this one.",
@@ -2654,7 +2653,7 @@ ICA.addUnit({
             {t:"Save the address of each service’s status page", b:0, why:"During an outage, you may not be able to look it up."},
             {t:"Say when the next update will come", b:1, why:"People wait better when they know this."},
             {t:"Type the paper bookings into the system, oldest first", b:2, why:"The order avoids giving one place to two people."},
-            {t:"Practice one morning with paper only", b:0, why:"Practice shows what is missing from the folder."},
+            {t:"Practice one morning with paper only", b:0, why:"Practice shows what is missing from the plan."},
             {t:"Write the time on every paper note", b:1, why:"Later, it decides who came first."},
             {t:"Write down what you would change next time", b:2, why:"Do it while you still remember."}
           ]
@@ -2751,7 +2750,7 @@ ICA.addUnit({
             t:"Defend a cost",
             how:[
               "Go back to one of the three organizations in the unit practice.",
-              "Imagine a careful director like Rafael who asks, “Why not the cheapest one?”",
+              "Imagine a careful director who asks, “Why not the cheapest one?”",
               "Write four or five sentences: the price of your choice, the price of the other one, what the difference buys, and the risk that stays."
             ],
             write:"We chose… It costs… The other setup costs… The difference buys… The risk that stays…"
@@ -2793,7 +2792,7 @@ ICA.addUnit({
       id:"t6u3-cp01",
       lesson:"t6u3-l1",
       level:1,
-      q:"Lin’s museum has a computer in a closet. It sends the opening hours to six screens in the building. What is that computer?",
+      q:"A museum has a computer in a closet. It sends the opening hours to six screens in the building. What is that computer?",
       options:[
         {t:"A server, because the screens ask it for information", ok:true, why:"Yes. It answers six other devices."},
         {t:"A client, because it is small and in a closet", why:"The client is the one that asks. Here, the screens ask."},
@@ -3154,7 +3153,7 @@ ICA.addUnit({
               ["Fixed fees", "Each month or each user", "Do all these users still work here?"]
             ]
           },
-          "Give everything a label when you create it: an owner, a purpose and an end date. A server called “photo-test, Tomasz, delete June 1” explains itself. A server called “old-2” costs an afternoon.",
+          "Give everything a label when you create it: an owner, a purpose and an end date. A server called “photo-test, web team, delete June 1” explains itself. A server called “old-2” costs an afternoon.",
           "Don’t delete what you don’t recognize. Look for the creator, ask the team, make a copy, switch it off for a week, and then delete it. Some costs, such as storage, continue while a server is only switched off.",
           "A [[it-budget-alert|budget alert]] informs you. It usually doesn’t stop the spending, and it can arrive hours late. A good first level is a little above a normal month. Add a second one at twice the normal cost, for the day when something is really wrong.",
           "Look at approval rules, too. If a payment needs approval only above $500, a bill can grow from $90 to $490 and nobody is asked. An alert on **change** finds this. A limit on size doesn’t."
@@ -3510,7 +3509,7 @@ ICA.addUnit({
           t:"Staff time is always the largest cost of a server",
           why:"It often matters, but not always. For large systems, the machines may cost more."
         },
-        {t:"The two choices need different amounts of care", ok:true, why:"Yes. So the row can change the result, as it did at Millbrook."},
+        {t:"The two choices need different amounts of care", ok:true, why:"Yes. So the row can change the result, as it did in the lesson’s five-year table."},
         {t:"The cloud provider will send a bill for those hours", why:"The provider charges for services. It doesn’t charge for your team’s hours."},
         {t:"A table with a zero in it can’t be added up correctly", why:"Zero adds up very well. The trouble is that it isn’t true."}
       ]

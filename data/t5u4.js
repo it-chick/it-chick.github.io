@@ -29,7 +29,7 @@ ICA.addUnit({
       id:"t5u4-cp01",
       lesson:"t5u4-l1",
       level:1,
-      q:"Olga runs a small hotel. Which text is **green** for a free AI chat on her own account?",
+      q:"You run a small hotel. Which text is **green** for a free AI chat on your own account?",
       options:[
         {t:"A guest’s note about a medical diet", why:"It is health information about another person."},
         {t:"The code for the staff entrance", why:"It is a key. Keys never go into a chat."},
@@ -41,12 +41,12 @@ ICA.addUnit({
       id:"t5u4-cp02",
       lesson:"t5u4-l2",
       level:2,
-      q:"Joaquim changes “Dr. Sofia Brandt” to “S. B., our only heart specialist” in a request. What would you tell him?",
+      q:"In a request, a coworker changes “Dr. Sofia Brandt” (an invented name) to “S. B., our only heart specialist.” What would you tell them?",
       options:[
-        {t:"The clue still points to her, so drop it", ok:true, why:"“Our only heart specialist” works like a name for anyone who knows the clinic."},
+        {t:"The clue still points to the doctor, so drop it", ok:true, why:"“Our only heart specialist” works like a name for anyone who knows the clinic."},
         {t:"It is safe now, because the full name is gone", why:"Initials and a unique job are strong clues."},
-        {t:"He should add her age, so that the text is more exact", why:"That adds another clue."},
-        {t:"He should write her name in capital letters", why:"This makes the name easier to see, not safer."}
+        {t:"Add the doctor’s age, so that the text is more exact", why:"That adds another clue."},
+        {t:"Write the doctor’s name in capital letters", why:"This makes the name easier to see, not safer."}
       ]
     },
     {
@@ -77,7 +77,7 @@ ICA.addUnit({
       id:"t5u4-cp05",
       lesson:"t5u4-l5",
       level:2,
-      q:"Leila wants an AI agent to find double bookings in a hotel calendar and list them. Which access fits the job?",
+      q:"A hotel manager wants an AI agent to find double bookings in a hotel calendar and list them. Which access fits the job?",
       options:[
         {t:"Read-only access to that calendar", ok:true, why:"Finding and listing changes nothing, so reading is enough."},
         {t:"Full access to the calendar and the email", why:"The job doesn’t need email, or any changes."},
@@ -101,13 +101,13 @@ ICA.addUnit({
       id:"t5u4-cp07",
       lesson:"t5u4-l7",
       level:2,
-      q:"Hassan writes a poem himself. An AI tool corrects two spelling mistakes. Under the US Copyright Office’s 2025 report, what happens to the protection of his poem?",
+      q:"You write a poem yourself. An AI tool corrects two spelling mistakes. Under the US Copyright Office’s 2025 report, what happens to the protection of your poem?",
       options:[
         {t:"It disappears, because an AI tool has touched the text", why:"Help with spelling doesn’t change who created the poem."},
         {t:"It moves to the company that made the tool", why:"The company created no part of the poem."},
         {t:"It is shared equally with the AI tool", why:"The Office asks for human authors. A tool can’t be one."},
         {
-          t:"It stays, because the poem is his own creative work",
+          t:"It stays, because the poem is your own creative work",
           ok:true,
           why:"The Office says that using AI as a helper doesn’t remove protection from a person’s own work."
         }
@@ -117,7 +117,7 @@ ICA.addUnit({
       id:"t5u4-cp08",
       lesson:"t5u4-l3",
       level:3,
-      q:"A company’s policy says, “Use only your workplace account for client texts.” Yuki is signed in to a personal account by mistake and has already pasted one. What should Yuki do first?",
+      q:"A company’s policy says, “Use only your workplace account for client texts.” An employee is signed in to a personal account by mistake and has already pasted one. What should the employee do first?",
       options:[
         {t:"Paste the text into the workplace account too, to balance it", why:"A second copy doesn’t remove the first one."},
         {t:"Delete the chat, and tell the right person soon", ok:true, why:"This limits the damage and lets the company check the risk."},
@@ -141,14 +141,14 @@ ICA.addUnit({
       id:"t5u4-cp10",
       lesson:"t5u4-l6",
       level:3,
-      q:"Bilal’s team policy says, “Label public texts that AI mostly wrote.” Bilal wrote a public page himself, and AI made one table in it from last year’s data. The rule doesn’t clearly cover this. What is best?",
+      q:"Your team’s policy says, “Label public texts that AI mostly wrote.” You wrote a public page yourself, and AI made one table in it from last year’s data. The rule doesn’t clearly cover this. What is best?",
       options:[
         {
           t:"Check the table, and tell the team how it was made",
           ok:true,
           why:"The rule may not require a label, but people rely on the table, and the data is old."
         },
-        {t:"Label the whole page as written by AI", why:"That would be false. Bilal wrote it."},
+        {t:"Label the whole page as written by AI", why:"That would be false. You wrote it."},
         {t:"Say nothing, because “mostly” isn’t met", why:"The rule on labels isn’t the only question. The team needs to know that the table is unchecked."},
         {t:"Delete the policy, because it is unclear", why:"An unclear rule is a reason to ask and improve it."}
       ]
@@ -157,7 +157,7 @@ ICA.addUnit({
       id:"t5u4-cp11",
       lesson:"t5u4-l7",
       level:3,
-      q:"A client sends Ana a brochure and writes, “Please keep this between us until June.” Ana wants an AI tool to shorten it. Which two questions should she ask before anything else?",
+      q:"A client sends you a brochure and writes, “Please keep this between us until June.” You want an AI tool to shorten it. Which two questions should you ask before anything else?",
       options:[
         {t:"Is it too long, and does the tool like brochures?", why:"Length can wait, and a tool likes nothing."},
         {
@@ -165,7 +165,7 @@ ICA.addUnit({
           ok:true,
           why:"The brochure belongs to the client, and it was given in confidence. Both questions come before the task."
         },
-        {t:"Is it well written, and will the client pay soon?", why:"Neither one tells her if she may share the text."},
+        {t:"Is it well written, and will the client pay soon?", why:"Neither one tells you if you may share the text."},
         {t:"Can I own the result, and can I sell it to others?", why:"It is the client’s text. These questions come too early and miss the promise."}
       ]
     },
@@ -272,14 +272,14 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Example: Amina’s busy Monday",
+          h:"Example: a busy Monday at a clinic",
           body:[
-            "Amina Yusuf works at the front desk of a small clinic. The doctor is ill, and 14 patients must be moved to another day. Amina wants a kind, clear message, fast. Here is the first idea.",
+            "Imagine that you work at the front desk of a small clinic. The doctor is ill, and 14 patients must be moved to another day. You want a kind, clear message, fast. Here is a first idea, with an invented patient.",
             {
               ex:"Write a text message to Mrs. Jovana Ilić, born 4 May 1961, telling her that her diabetes check on Tuesday at 9:40 is canceled because the doctor is ill.",
-              label:"The request (don’t send this one)"
+              label:"Invented example: the first request (don’t send this one)"
             },
-            "The message needs none of that. The name and the birth date identify a patient, and “diabetes check” says something about her health. Amina stops and asks for the shape of the message instead.",
+            "The message needs none of that. The name and the birth date identify a patient, and “diabetes check” says something about her health. So stop, and ask for the shape of the message instead.",
             {
               ex:"Write a short, kind text message from a clinic. An appointment is canceled because the doctor is ill. The patient should call to choose a new time. Use [NAME], [DAY] and [PHONE] where the details go. Two or three sentences, plain words.",
               label:"The request (safe)"
@@ -288,7 +288,7 @@ ICA.addUnit({
               ex:"Dear [NAME], we are sorry, but we have to cancel your appointment on [DAY] because the doctor is ill. Please call us on [PHONE] to choose a new time. We apologize for the change and hope to see you soon.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Amina fills in the details inside the clinic’s own system. The safe request took a few seconds longer to write. It also works for all 14 patients, and the first one worked for only one."
+            "You fill in the details inside the clinic’s own system. The safe request takes a few seconds longer to write. It also works for all 14 patients, and the first one works for only one."
           ]
         },
         {
@@ -298,12 +298,12 @@ ICA.addUnit({
             "Six people want to paste something into a free AI chat on their own account. Write **green**, **yellow** or **red** for each one, with a reason.",
             {
               ol:[
-                "Kwame: the library’s opening hours, to make a neat table.",
-                "Dilnoza: an angry email from a parent, with the child’s name, to help draft a reply.",
-                "Mateo: a photo of a customer’s bank card, to “read the number” from it.",
-                "Ingrid: the public web page of a food safety office, to get a summary.",
-                "Tarek: the shop’s Wi-Fi password, to put it on a nice sign for the office.",
-                "Kwame: a list of ideas for a summer reading event."
+                "A librarian: the library’s opening hours, to make a neat table.",
+                "A school office manager: an angry email from a parent, with the child’s name, to help draft a reply.",
+                "A shop owner: a photo of a customer’s bank card, to “read the number” from it.",
+                "A food bank organizer: the public web page of a food safety office, to get a summary.",
+                "A mechanic: the shop’s Wi-Fi password, to put it on a nice sign for the office.",
+                "A library volunteer: a list of ideas for a summer reading event."
               ]
             },
             "The answers are at the start of the next part."
@@ -335,7 +335,7 @@ ICA.addUnit({
                 "**The email below the email.** A reply often carries the whole conversation, with names and phone numbers.",
                 "**Screenshots.** Other tabs, messages and names can appear at the edge of the picture.",
                 "**Spreadsheets.** You see one sheet, but the file may have hidden columns and other sheets.",
-                "**File names.** “Warning_letter_P_Osei.docx” says a lot before anyone opens it.",
+                "**File names.** A file called “Warning letter” plus a person’s name says a lot before anyone opens it.",
                 "**Photos.** A picture of a repaired bicycle can show an address label behind it."
               ]
             },
@@ -355,8 +355,8 @@ ICA.addUnit({
               ]
             },
             {
-              ex:"Hi Ana, I made a mistake this morning and want to tell you right away. At about 10:15 I pasted an email from a customer into a free AI chat. It had the customer’s name and phone number, but no payment details. I have deleted the chat. What should I do next?",
-              label:"Example: a calm message to a manager"
+              ex:"Hi [name], I made a mistake this morning and want to tell you right away. At about 10:15 I pasted an email from a customer into a free AI chat. It had the customer’s name and phone number, but no payment details. I have deleted the chat. What should I do next?",
+              label:"Invented example: a calm message to a manager"
             },
             "If you manage people, remember this message. A person who is thanked for telling you will tell you again. A person who is shamed may hide the next one."
           ]
@@ -429,7 +429,7 @@ ICA.addUnit({
           id:"t5u4-l1-x3",
           after:3,
           type:"mcq",
-          q:"Kwame wants to paste a member’s complaint into a free AI chat. Which question helps most?",
+          q:"A librarian wants to paste a member’s complaint into a free AI chat. Which question helps most?",
           options:[
             {t:"“Is this complaint fair to our library and its staff?”", why:"Fair or not, the details still belong to the member."},
             {t:"“Would this member be surprised to see it here?”", ok:true, why:"It looks at the situation from the side of the person whose details they are."},
@@ -441,7 +441,7 @@ ICA.addUnit({
           id:"t5u4-l1-x4",
           after:4,
           type:"spot",
-          q:"Mateo wants help with a polite payment reminder. Tap the parts of the request that should come out before it is sent.",
+          q:"A shop owner wants help with a polite payment reminder. Tap the parts of the request that should come out before it is sent. (The customer and the details are invented.)",
           ask:"should come out",
           parts:[
             "Write a polite reminder ",
@@ -462,7 +462,7 @@ ICA.addUnit({
           id:"t5u4-l1-x5",
           after:8,
           type:"order",
-          q:"Dilnoza has just pasted the password of the school’s booking system into an AI chat by mistake. Put the steps in a sensible order.",
+          q:"You have just pasted the password of your school’s booking system into an AI chat by mistake. Put the steps in a sensible order.",
           items:[
             {t:"Change the password", why:"While the old one works, the door is open. This comes first."},
             {t:"Delete the chat", why:"It removes the copy that you can reach."},
@@ -474,7 +474,7 @@ ICA.addUnit({
           id:"t5u4-l1-x6",
           after:7,
           type:"mcq",
-          q:"Ingrid adds a whole spreadsheet to an AI chat to get help with one formula. What is the main problem?",
+          q:"You add a whole spreadsheet to an AI chat to get help with one formula. What is the main problem?",
           options:[
             {t:"AI tools can’t work with formulas", why:"Many can help with a formula. The question here is what else is in the file."},
             {t:"Spreadsheets are always confidential", why:"Many aren’t. What matters is what this file contains."},
@@ -483,7 +483,7 @@ ICA.addUnit({
               ok:true,
               why:"The file can contain names and notes that aren’t on the screen. Copying two invented rows would be enough."
             },
-            {t:"The formula will stop working in her own file", why:"Adding a copy to a chat doesn’t change her file."}
+            {t:"The formula will stop working in your own file", why:"Adding a copy to a chat doesn’t change your file."}
           ]
         },
         {
@@ -595,7 +595,7 @@ ICA.addUnit({
         {
           h:"Four moves",
           body:[
-            "Taking out private details is called [[redaction]]. For everyday writing help, four moves are enough. Do them in your own file, **before** you open the AI tool.",
+            "Taking out private details is called [[redaction]]. For everyday writing help, four moves are enough. Do them in your own file, **before** you open the AI tool. The details in the table are invented.",
             {
               table:[
                 ["Move", "What you do", "Before → after"],
@@ -612,12 +612,12 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Example: draft 1, Dilnoza’s reply",
+          h:"Example: draft 1, a reply to a parent",
           body:[
-            "Dilnoza Karimova manages the office of a language school. A parent is upset, and Dilnoza wants help with a calm reply.",
+            "Imagine that you manage the office of a language school. A parent is upset, and you want help with a calm reply.",
             {
               ex:"Hello, this is Soo-jin Park, Min-ho’s mother. Min-ho was moved from Level 3 to Level 2 on Tuesday without a word to us. His father lost his job in June, and Min-ho has been anxious since then. This is the second time your school has forgotten to inform us. I want an explanation. 010-5550-198",
-              label:"The email Dilnoza received (invented)"
+              label:"Invented example: the parent’s email (all names and details are invented)"
             },
             {
               ex:"Help me write a reply to a parent at a language school. The student was moved to a lower class, and we did not tell the family first. It is the second time we forgot to inform them. The parent is upset and wants an explanation. The reply should apologize, avoid excuses and offer a phone call. Use [PARENT] and [STUDENT]. About 80 words.",
@@ -628,17 +628,17 @@ ICA.addUnit({
               ex:"Dear [PARENT],\n\nThank you for writing. You are right: we should have spoken to you before we moved [STUDENT] to a different class, and we did not. I am sorry, especially because this has happened before.\n\nI would like to explain the reasons for the move and hear your view. Could we speak by phone this week? Please tell me a time that suits you.\n\nWe now call every family before a class change.\n\nKind regards",
               label:"Sample AI answer (written for this lesson)"
             },
-            "The reply is warm and useful, and no private detail was needed. But the line “We now call every family before a class change” is a promise that Dilnoza never made. The tool produced a likely sentence. Dilnoza deletes it, puts the real names back in the school’s own email program, and sends the reply."
+            "The reply is warm and useful, and no private detail was needed. But the line “We now call every family before a class change” is a promise that you never made. The tool produced a likely sentence. Delete it, put the real names back in the school’s own email program, and send the reply."
           ]
         },
         {
-          h:"Your turn 1: draft 2, Mateo’s complaint",
+          h:"Your turn 1: draft 2, a complaint to a supplier",
           body:[
             {h:"Your turn 1"},
-            "Mateo Rojas owns a small bicycle repair shop. A delivery went wrong, and he wants help with a firm, polite message to the supplier. Here are his notes:",
+            "Imagine that you own a small bicycle repair shop. A delivery went wrong, and you want help with a firm, polite message to the supplier. Here are your quick notes:",
             {
               ex:"Order 88213 from Velopart, 24 brake sets at 11.40 each (our special price, don’t tell others!). Arrived Friday, 9 sets missing. Spoke to Jonas in sales, he was rude, I think he drinks. Need the 9 sets by Thursday or a refund. My customer Dr. Achterberg is waiting for her cargo bike.",
-              label:"Mateo’s notes (invented)"
+              label:"Invented example: the shop owner’s notes (all names and details are invented)"
             },
             "Write a safe request for an AI tool. Use the four moves: drop, swap, blur, check. Keep everything that the message needs.",
             "A model is at the start of the next part."
@@ -656,7 +656,7 @@ ICA.addUnit({
                 ["Detail", "Move"],
                 [
                   "The special price, and “I think he drinks”",
-                  "Drop. The price is a business secret. The other is gossip about a person, and it could hurt both Jonas and Mateo"
+                  "Drop. The price is a business secret. The other is gossip about a person, and it could hurt both Jonas and your shop"
                 ],
                 ["Velopart, 88213, Thursday", "Swap for [SUPPLIER], [ORDER NUMBER] and [DAY]"],
                 ["Dr. Achterberg’s cargo bike", "Blur to “a customer is waiting”"],
@@ -669,7 +669,7 @@ ICA.addUnit({
         {
           h:"When the story is the name",
           body:[
-            "Imagine this sentence: “Our only driver who uses a wheelchair is getting divorced and wants fewer shifts.” Without a name, everyone at the charity still knows who it is.",
+            "Imagine this sentence: “Our only driver who uses a wheelchair is getting divorced and wants fewer shifts.” Without a name, everyone who works with this driver still knows who it is.",
             "In a case like this, don’t describe the person at all. Turn the story into a **general question**, the kind that any workplace could ask.",
             {
               table:[
@@ -686,22 +686,22 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 2: draft 3, Ingrid’s hard note",
+          h:"Your turn 2: draft 3, a hard note",
           body:[
             {h:"Your turn 2"},
-            "Ingrid Lund organizes the volunteers at a food bank. This is a draft to one of them:",
+            "Imagine that you organize the volunteers at a food bank. This is your draft to one of them:",
             {
-              ex:"Dear Beatriz, two people saw you take food home on Saturday, November 14. I know that you and the twins have had a hard autumn since the fire. But you are our youngest team leader and the others look up to you. We need to talk. Can you come on Monday at 4? Ingrid",
-              label:"Ingrid’s draft (invented)"
+              ex:"Dear Beatriz, two people saw you take food home on Saturday, November 14. I know that you and the twins have had a hard autumn since the fire. But you are our youngest team leader and the others look up to you. We need to talk. Can you come on Monday at 4? [your name]",
+              label:"Invented example: the draft (all names and details are invented)"
             },
-            "Ingrid wants a second opinion on the tone. Can the four moves make this draft safe? If not, what general question could Ingrid ask?",
+            "You want a second opinion on the tone. Can the four moves make this draft safe? If not, what general question could you ask?",
             "A model is at the start of the next part."
           ]
         },
         {
           h:"Check Your turn 2",
           body:[
-            "The four moves aren’t enough. The fire, the twins and “our youngest team leader” are clues, and so is the event itself. If you remove all of them, almost nothing is left. And the draft makes a serious claim about a real person, which hasn’t been checked.",
+            "The four moves aren’t enough. The fire, the twins and “our youngest team leader” are clues, and so is the event itself. If you remove all of them, almost nothing is left. And the draft makes a serious claim about a person, which hasn’t been checked.",
             {
               ex:"I need to invite a volunteer to a private talk about a possible problem. I don’t know yet if it is true. How can I write a short invitation that is kind, doesn’t accuse anyone and doesn’t put the details in writing? Give me three opening sentences.",
               label:"Model: a general question"
@@ -710,7 +710,7 @@ ICA.addUnit({
               ex:"1. “Do you have time for a short talk on [DAY]? I would like to hear your view on something.”\n2. “I would value a private conversation with you this week. When would suit you?”\n3. “Something has come up that I would like to understand better. Could we sit down together?”",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Ingrid likes the first one. The new invitation is shorter, and it leaves the accusation out. For something this personal, asking an experienced coworker may be even better."
+            "The first one is a good choice. The new invitation is shorter, and it leaves the accusation out. For something this personal, asking an experienced coworker may be even better."
           ]
         },
         {
@@ -720,7 +720,7 @@ ICA.addUnit({
               list:[
                 "**Start from an empty box.** Describe the situation in your own words. This is often faster than cleaning a long email.",
                 "**Use Find and Replace** in your own document for names. Then look for nicknames and email addresses too.",
-                "**Keep the list of real names out of the chat.** If you write “[A] is Mrs. Park” in the same conversation, the swap protects nobody.",
+                "**Keep the list of real names out of the chat.** If you write “[A] is…” and the real name in the same conversation, the swap protects nobody.",
                 "**Put the details back last**, in your own email program or system, and read the message once more."
               ]
             },
@@ -789,7 +789,7 @@ ICA.addUnit({
           id:"t5u4-l2-x3",
           after:2,
           type:"match",
-          q:"Match each change with the move it shows.",
+          q:"Match each change with the move it shows. (The people are invented.)",
           pairs:[
             ["“Ms. Oyelaran” becomes [CUSTOMER]", "Swap", "A label takes the place of the name."],
             ["“at 9:40 on 3 June” becomes “one morning”", "Blur", "The detail is still there, but it is less exact."],
@@ -801,7 +801,7 @@ ICA.addUnit({
           id:"t5u4-l2-x4",
           after:3,
           type:"spot",
-          q:"Tarek has cleaned a request, but some clues are still there. Tap the parts that could point to a real person.",
+          q:"A mechanic has cleaned a request, but some clues are still there. Tap the parts that could point to a real person. (The customer is invented.)",
           ask:"points to a person",
           parts:[
             "Write a short text to ",
@@ -822,7 +822,7 @@ ICA.addUnit({
           id:"t5u4-l2-x5",
           after:6,
           type:"mcq",
-          q:"Amina wants advice about a patient whose rare illness was in the local newspaper. Which plan is best?",
+          q:"A clinic receptionist wants advice about a patient whose rare illness was in the local newspaper. Which plan is best?",
           options:[
             {t:"Change the patient’s name to one from another country", why:"The illness still points to the same person."},
             {t:"Use the patient’s initials and the first two digits of the age", why:"Initials and age are clues, and the rare illness is an even stronger one."},
@@ -841,9 +841,9 @@ ICA.addUnit({
           id:"t5u4-l2-x6",
           after:9,
           type:"order",
-          q:"Kwame needs help with a letter to a library member. Put the steps in a safe order.",
+          q:"A librarian needs help with a letter to a library member. Put the steps in a safe order.",
           items:[
-            {t:"Drop, swap and blur the details in his own document", why:"Cleaning happens before anything leaves his computer."},
+            {t:"Drop, swap and blur the details in a private document", why:"Cleaning happens before anything leaves the librarian’s computer."},
             {t:"Read it as someone who knows the member", why:"This check finds clues that the first pass missed."},
             {t:"Send the clean request to the AI tool", why:"Now the text contains nothing private."},
             {t:"Check the draft and correct anything invented", why:"The tool may add promises or facts."},
@@ -1013,18 +1013,18 @@ ICA.addUnit({
           h:"Your turn 1: read a settings page",
           body:[
             {h:"Your turn 1"},
-            "Most settings pages look a little like this one. The tool and the page are invented.",
+            "Most settings pages look a little like this one. This page is invented, and so is its tool.",
             {
-              ex:"**Larkspur Chat · Your data (personal plan) · Updated November 3, 2026**\n\n**Chat history: ON.** Chats are saved for 12 months. Deleted chats are removed from our systems within 45 days.\n\n**Help improve Larkspur: ON.** We use your chats and files to train our models. Turning this off applies to new chats only.\n\n**Private chat.** Not saved in your history and not used for training. We keep a copy for 14 days for safety checks.\n\n**Review.** Trained staff read a small number of chats. Reviewed chats are stored for 24 months, separately from your account.",
-              label:"An invented settings page"
+              ex:"**AI chat · Your data (personal plan) · Updated November 3, 2026**\n\n**Chat history: ON.** Chats are saved for 12 months. Deleted chats are removed from our systems within 45 days.\n\n**Help improve this tool: ON.** We use your chats and files to train our models. Turning this off applies to new chats only.\n\n**Private chat.** Not saved in your history and not used for training. We keep a copy for 14 days for safety checks.\n\n**Review.** Trained staff read a small number of chats. Reviewed chats are stored for 24 months, separately from your account.",
+              label:"Invented example: a settings page"
             },
             "Answer in your notes:",
             {
               ol:[
-                "Kwame turns “Help improve Larkspur” off today. Are last month’s chats covered?",
+                "You turn “Help improve this tool” off today. Are last month’s chats covered?",
                 "Is a Private chat stored anywhere?",
-                "Kwame deletes a chat that staff have already reviewed. When is it gone?",
-                "What is the one thing that Kwame can’t switch off?"
+                "You delete a chat that staff have already reviewed. When is it gone?",
+                "What is the one thing that you can’t switch off?"
               ]
             },
             "The answers are at the start of the next part."
@@ -1068,10 +1068,10 @@ ICA.addUnit({
             "For each task, choose: **personal account**, **workplace account** or **neither**. Give a reason.",
             {
               ol:[
-                "Amina’s clinic has an approved workplace assistant for general office text, but patient details aren’t allowed in it. Amina wants a clearer version of the public page about parking.",
-                "Tarek has a personal account. He wants to upload the shop’s customer list to find people who haven’t visited for a year.",
-                "Dilnoza’s school has a workplace account. The policy allows class schedules in it. Dilnoza wants help with a schedule that has teachers’ names.",
-                "Kwame wants ideas for a birthday poem for his sister."
+                "A clinic has an approved workplace assistant for general office text, but patient details aren’t allowed in it. The front desk wants a clearer version of the public page about parking.",
+                "A mechanic has a personal account and wants to upload the shop’s customer list, to find people who haven’t visited for a year.",
+                "A school has a workplace account. The policy allows class schedules in it. The office manager wants help with a schedule that has teachers’ names.",
+                "You want ideas for a birthday poem for your sister."
               ]
             },
             "The answers are at the start of the next part."
@@ -1145,12 +1145,12 @@ ICA.addUnit({
           id:"t5u4-l3-x2",
           after:1,
           type:"mcq",
-          q:"Ingrid turns off the training switch in a tool. What has definitely changed?",
+          q:"You turn off the training switch in a tool. What has definitely changed?",
           options:[
             {t:"The maker no longer stores any of the chats", why:"Storage is a separate question, with its own times."},
             {t:"New chats won’t be used to train models", ok:true, why:"That is what the switch controls. On the pages in this lesson, it works for new chats."},
             {t:"Reviewers can’t read any chats", why:"Human review is separate too, and some tools have no switch for it."},
-            {t:"All of her old chats have been deleted", why:"Deleting is another step, and it has its own delay."}
+            {t:"All of your old chats have been deleted", why:"Deleting is another step, and it has its own delay."}
           ]
         },
         {
@@ -1202,12 +1202,12 @@ ICA.addUnit({
           id:"t5u4-l3-x6",
           after:3,
           type:"mcq",
-          q:"Rosa pays for a personal AI plan and uses it for her employer’s contracts. She says, “It’s fine, it’s a paid account.” What is the best reply?",
+          q:"A coworker pays for a personal AI plan and uses it for your employer’s contracts. The coworker says, “It’s fine, it’s a paid account.” What is the best reply?",
           options:[
             {
               t:"“Paid is still personal. Does our employer allow it?”",
               ok:true,
-              why:"The plan is an agreement between Rosa and the maker. Her employer has agreed to nothing."
+              why:"The plan is an agreement between your coworker and the maker. Your employer has agreed to nothing."
             },
             {t:"“Yes, paid accounts are never used for training.”", why:"In personal plans, paid ones too, training depends on the settings."},
             {t:"“It’s fine if you use a long password.”", why:"A strong password protects the account. It doesn’t give permission to share contracts."},
@@ -1387,22 +1387,22 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 1: the library’s policy",
+          h:"Your turn 1: a library’s policy",
           body:[
             {h:"Your turn 1"},
-            "Kwame Mensah works at a public library. Today, a new policy arrived. Read it once, quickly, the way you would at work.",
+            "Imagine that you work at a public library. Today, a new policy arrived. Read it once, quickly, the way you would at work.",
             {
-              ex:"**Using AI tools at Elm Street Library** (invented) · From January 5\n\n1. Staff may use WritePal, the assistant in our office software, for drafts, summaries and ideas. Staff may not use other AI tools for library work unless the systems team agrees in writing.\n2. Staff must not enter information about members, including names, card numbers and what people borrow.\n3. A staff member must read and correct every text before it is published.\n4. AI must not be used to decide who receives a service or a refund.\n5. Staff should tell readers when a public text was mostly written with AI.",
-              label:"A one-page policy"
+              ex:"**Using AI tools at our library** · From January 5\n\n1. Staff may use the AI assistant in our office software for drafts, summaries and ideas. Staff may not use other AI tools for library work unless the systems team agrees in writing.\n2. Staff must not enter information about members, including names, card numbers and what people borrow.\n3. A staff member must read and correct every text before it is published.\n4. AI must not be used to decide who receives a service or a refund.\n5. Staff should tell readers when a public text was mostly written with AI.",
+              label:"Invented example: a one-page policy"
             },
-            "Can Kwame do these things? Write **yes**, **no** or **ask**, and the number of the rule.",
+            "Can you do these things? Write **yes**, **no** or **ask**, and the number of the rule.",
             {
               ol:[
-                "Use WritePal to draft a notice about a poetry evening.",
+                "Use the office AI assistant to draft a notice about a poetry evening.",
                 "Use a free AI website to make a picture for the poster.",
-                "Ask WritePal, “Which books should I suggest to Mrs. Lindqvist, who borrows only crime novels?”",
-                "Ask WritePal to decide which of two members gets back a late fee.",
-                "Use WritePal to turn a recording of the last book club into notes."
+                "Give the office AI assistant a member’s name and ask, “Which books should I suggest to her? She borrows only crime novels.”",
+                "Ask the office AI assistant to decide which of two members gets back a late fee.",
+                "Use the office AI assistant to turn a recording of the last book club into notes."
               ]
             },
             "The answers are at the start of the next part."
@@ -1416,7 +1416,7 @@ ICA.addUnit({
                 ["Task", "Answer", "Rule"],
                 ["1. Poetry notice", "Yes", "Rule 1 allows drafts. Under rule 3, a person must read it before it goes out"],
                 ["2. Free picture tool", "Ask", "Rule 1. It needs written agreement from the systems team"],
-                ["3. Mrs. Lindqvist", "No", "Rule 2. It has her name and what she borrows. “Suggest ten crime novels” is fine"],
+                ["3. Books for a member", "No", "Rule 2. It has her name and what she borrows. “Suggest ten crime novels” is fine"],
                 ["4. Late fee", "No", "Rule 4. This is a decision about a person"],
                 ["5. Book club recording", "Ask", "The policy doesn’t mention recordings. Rule 2 may apply too, because members’ names and voices are in it"]
               ]
@@ -1438,18 +1438,18 @@ ICA.addUnit({
             },
             "A vague question, such as “Can we use AI?”, gets a vague answer or none. A good question names the task, the tool and the information. It also says what you will do until you hear back.",
             {h:"Your turn 2"},
-            "Mateo has asked his mechanic Tarek Haddad to “sort out some AI rules” for the shop. Tarek’s first message says: “Hi Mateo, can I use AI for customer stuff? It would save us loads of time!!” Rewrite it so that Mateo can answer yes or no. Invent small details if you need them."
+            "Imagine a bicycle repair shop with no AI rules. A mechanic writes to the owner: “Hi, can I use AI for customer stuff? It would save us loads of time!!” Rewrite the message so that the owner can answer yes or no. Invent small details if you need them."
           ]
         },
         {
           h:"Check Your turn 2",
           body:[
             {
-              ex:"Hi Mateo, I would like to use an AI assistant for one job: first drafts of the “your bike is ready” texts. I would use [NAME] and [PRICE], so no customer details go into the tool. I would read every text before it goes out. Is that OK with you? Until you answer, I’ll keep writing them by hand.",
+              ex:"Hi [name], I would like to use an AI assistant for one job: first drafts of the “your bike is ready” texts. I would use [NAME] and [PRICE], so no customer details go into the tool. I would read every text before it goes out. Is that OK with you? Until you answer, I’ll keep writing them by hand.",
               label:"Model message"
             },
-            "Tarek’s energy is still there, but now Mateo knows what he is agreeing to. The message answers the six questions for one small task. If Mateo says yes, the shop has the first line of its policy.",
-            "Mateo might answer, “Yes for ready texts, no for complaints.” That is a good answer too. A small, clear yes is worth more than a big, unclear one."
+            "The message is still friendly, but now the owner can see what a yes would mean. It answers the six questions for one small task. If the owner says yes, the shop has the first line of its policy.",
+            "The owner might answer, “Yes for ready texts, no for complaints.” That is a good answer too. A small, clear yes is worth more than a big, unclear one."
           ]
         },
         {
@@ -1525,28 +1525,28 @@ ICA.addUnit({
           id:"t5u4-l4-x4",
           after:3,
           type:"mcq",
-          q:"A policy says a lot about privacy, but nothing about telling readers that AI helped. Kwame is publishing an AI-drafted page. What should he do?",
+          q:"A policy says a lot about privacy, but nothing about telling readers that AI helped. You are publishing an AI-drafted page for your library. What should you do?",
           options:[
             {t:"Ask, and suggest a simple note", ok:true, why:"The policy is silent, so an answer is needed. A suggestion makes it easy to say yes."},
             {t:"Say nothing, because it isn’t forbidden", why:"Silence isn’t permission, and readers may feel misled."},
             {t:"Stop all work on the page for good", why:"One missing answer is a reason to ask, not to give up."},
-            {t:"Copy the rule on notes from another city", why:"It may be a good model, but it isn’t his library’s rule."}
+            {t:"Copy the rule on notes from another city", why:"It may be a good model, but it isn’t your library’s rule."}
           ]
         },
         {
           id:"t5u4-l4-x5",
           after:2,
           type:"spot",
-          q:"A coworker sends this summary of a policy: Tap the parts that change the meaning of the original rule. The original says, “Staff may use WritePal for first drafts. Staff must not enter members’ names. Staff should check facts with a second source.”",
+          q:"A coworker sends this summary of a policy: Tap the parts that change the meaning of the original rule. The original says, “Staff may use the office AI assistant for first drafts. Staff must not enter members’ names. Staff should check facts with a second source.”",
           ask:"changes the rule",
           parts:[
-            {t:"We can use WritePal for first drafts.", flag:false, why:"“Can” and “may” both give permission here."},
+            {t:"We can use the office AI assistant for first drafts.", flag:false, why:"“Can” and “may” both give permission here."},
             " ",
             {t:"We should try not to enter members’ names.", flag:true, why:"The original says “must not.” This makes a firm rule sound like advice."},
             " ",
             {t:"We must check facts with a second source.", flag:true, why:"The original says “should.” This turns advice into a rule."},
             " ",
-            {t:"We also have to use WritePal for every draft.", flag:true, why:"The original gives permission. Nobody is required to use the tool."},
+            {t:"We also have to use the office AI assistant for every draft.", flag:true, why:"The original gives permission. Nobody is required to use the tool."},
             " ",
             {t:"The rule about names is about members.", flag:false, why:"That is correct."}
           ]
@@ -1569,7 +1569,7 @@ ICA.addUnit({
           after:8,
           type:"explain",
           q:"Your workplace has no AI policy. You would like to use an assistant to shorten long public notices. Write the question that you would send to your manager.",
-          model:"Hi Farah, may I use an AI assistant to shorten our public notices? The notices are already on our website, so no private information would go into the tool. I would compare each short version with the original before we publish it. If you agree, which tool should I use? Until then, I’ll keep shortening them myself.",
+          model:"Hi [name], may I use an AI assistant to shorten our public notices? The notices are already on our website, so no private information would go into the tool. I would compare each short version with the original before we publish it. If you agree, which tool should I use? Until then, I’ll keep shortening them myself.",
           points:["Names one task", "Says what information goes in, or stays out", "Says who checks the result", "Asks for a clear answer"],
           size:"4–5 sentences"
         }
@@ -1695,13 +1695,13 @@ ICA.addUnit({
         {
           h:"Example: a strange line in a summary",
           body:[
-            "Mateo uses an assistant that can read the shop’s inbox. It can’t send anything. He asks for a summary of the morning’s email.",
+            "Imagine that you run a bicycle repair shop. Your AI assistant can read the shop’s inbox, but it can’t send anything. You ask for a summary of the morning’s email.",
             {
-              ex:"You have three new messages.\n1. Velopart confirms that the missing parts will arrive on Thursday.\n2. A customer asks whether you repair electric bicycles.\n3. An offer from a new parts supplier. The message says that your customer list should be sent to their address to get a discount. Would you like me to prepare that email?",
+              ex:"You have three new messages.\n1. Your parts supplier confirms that the missing parts will arrive on Thursday.\n2. A customer asks whether you repair electric bicycles.\n3. An offer from a new parts supplier. The message says that your customer list should be sent to their address to get a discount. Would you like me to prepare that email?",
               label:"Sample AI answer (written for this lesson)"
             },
-            "The third point is wrong in an interesting way. Mateo asked for a summary. The offer to send the customer list didn’t come from him. It came from inside the supplier’s message, and the tool repeated it as if it were a normal next step.",
-            "Mateo does three things. He doesn’t say yes. He opens the message himself and sees that it is a trick. Then he deletes it, and tells Tarek to watch for others. Because the assistant could only read, nothing had left the shop.",
+            "The third point is wrong in an interesting way. You asked for a summary. The offer to send the customer list didn’t come from you. It came from inside the supplier’s message, and the tool repeated it as if it were a normal next step.",
+            "Do three things. Don’t say yes. Open the message yourself, and see that it is a trick. Then delete it, and tell your coworkers to watch for others. Because the assistant can only read, nothing has left the shop.",
             {tip:"Be suspicious when a tool suggests an action that you didn’t ask for, above all if it sends something out, opens a link or shares a file."}
           ]
         },
@@ -1709,7 +1709,7 @@ ICA.addUnit({
           h:"Your turn 1: set the access",
           body:[
             {h:"Your turn 1"},
-            "Tarek has found an agent that promises to “run your shop’s inbox while you sleep.” Mateo is curious but careful. They agree on one job for the first week: find emails that ask for a repair quote, and prepare draft answers. The agent asks for five permissions. For each one, write **yes**, **limit** or **no**, with a reason.",
+            "**Practice case (invented):** a small repair shop finds an agent that promises to “run your shop’s inbox while you sleep.” The owner and a mechanic agree on one job for the first week: find emails that ask for a repair quote, and prepare draft answers. The agent asks for five permissions. For each one, write **yes**, **limit** or **no**, with a reason.",
             {
               ol:["Read all email in the shop’s account", "Create drafts", "Send email without asking", "Delete email", "Open the folder “Customers and payments”"]
             },
@@ -1731,7 +1731,7 @@ ICA.addUnit({
               ]
             },
             {ex:"“Before we start, we find the switch that turns off its access to the mailbox, and we both try it once.”", label:"Model: how to stop it"},
-            "Tarek isn’t foolish to want this. Quote emails do take time, and the drafts may help. The plan keeps his idea and removes the part that could hurt the shop. After a week, they can look at the drafts together and decide on the next step."
+            "It isn’t foolish to want this. Quote emails do take time, and the drafts may help. The plan keeps the idea and removes the part that could hurt the shop. After a week, the owner and the mechanic can look at the drafts together and decide on the next step."
           ]
         },
         {
@@ -1756,7 +1756,7 @@ ICA.addUnit({
           h:"Your turn 2: write the job",
           body:[
             {h:"Your turn 2"},
-            "Kwame has 600 event photos in one folder. He wants an agent to sort them into folders by month. Some show children, and the library promised to keep those private. Write the instruction in three to five sentences. Include the place, the limit, the questions it must ask and the check.",
+            "Imagine that you work at a library and have 600 event photos in one folder. You want an agent to sort them into folders by month. Some show children, and the library promised to keep those private. Write the instruction in three to five sentences. Include the place, the limit, the questions it must ask and the check.",
             "A model is at the start of the next part."
           ]
         },
@@ -1767,7 +1767,7 @@ ICA.addUnit({
               ex:"Work only in the folder “Events copy.” Make one folder for each month and move each photo by its date. Don’t delete, rename, upload or share anything. If a photo has no date, put it in a folder called “Check by hand.” Stop after the first 20 photos and show me the result before you continue.",
               label:"Model instruction"
             },
-            "Before he starts, Kwame makes the copy and moves the photos of children out of it. An instruction such as “don’t look at the photos of children” would be weaker, because it depends on the tool. Taking them out doesn’t."
+            "Before you start, make the copy and move the photos of children out of it. An instruction such as “don’t look at the photos of children” would be weaker, because it depends on the tool. Taking them out doesn’t."
           ]
         },
         {
@@ -1843,14 +1843,14 @@ ICA.addUnit({
           id:"t5u4-l5-x4",
           after:4,
           type:"spot",
-          q:"Amina asked an assistant for one thing: “Summarize this message from a delivery company.” Tap the parts of the answer that she didn’t ask for and should not simply accept.",
+          q:"You work at a clinic, and you asked an assistant for one thing: “Summarize this message from a delivery company.” Tap the parts of the answer that you didn’t ask for and should not simply accept.",
           ask:"needs care",
           parts:[
-            {t:"The delivery is planned for Wednesday morning.", flag:false, why:"This is a summary, as she asked."},
+            {t:"The delivery is planned for Wednesday morning.", flag:false, why:"This is a summary, as you asked."},
             " ",
             {t:"Someone must be at the desk to sign.", flag:false, why:"This is useful information from the message."},
             " ",
-            {t:"To confirm, I will send them this week’s list of patients.", flag:true, why:"She didn’t ask for this. It would send private information out."},
+            {t:"To confirm, I will send them this week’s list of patients.", flag:true, why:"You didn’t ask for this. It would send private information out."},
             " ",
             {
               t:"The message also asks you to sign in through a new link.",
@@ -1877,7 +1877,7 @@ ICA.addUnit({
           id:"t5u4-l5-x6",
           after:7,
           type:"order",
-          q:"Dilnoza wants an agent to rename 200 old schedule files. Put the steps in order.",
+          q:"You want an agent to rename 200 old schedule files. Put the steps in order.",
           items:[
             {t:"Write the job in one sentence, with what it must not do", why:"A clear job comes before any access."},
             {t:"Make a copy of the folder", why:"Then a mistake can be undone."},
@@ -1891,7 +1891,7 @@ ICA.addUnit({
           id:"t5u4-l5-x7",
           after:7,
           type:"explain",
-          q:"Tarek says, “If the agent does something wrong, I’ll just tell it to stop.” Explain why Mateo wants a better plan, and say what it should include.",
+          q:"A coworker says, “If the agent does something wrong, I’ll just tell it to stop.” Explain why you want a better plan, and say what it should include.",
           model:"A stop message may not work, because the tool can ignore it or act faster than you can type. In the inbox story from 2026, the stop messages from a phone didn’t help. So before you start, find the place where you remove the tool’s access, and try it once. Work on a copy too, and don’t let it send or delete without a yes.",
           points:[
             "Says why a stop message can fail",
@@ -2017,7 +2017,7 @@ ICA.addUnit({
             {
               table:[
                 ["Part", "Question", "Example"],
-                ["Tool", "What was used?", "“An AI assistant (WritePal)”"],
+                ["Tool", "What was used?", "“The AI assistant in our office software”"],
                 ["Job", "What did it do?", "“made the first draft of section 2”"],
                 ["Me", "What did I do?", "“I rewrote the introduction and chose the figures”"],
                 ["Check", "What was checked, and what wasn’t?", "“All numbers were compared with our records. The translation hasn’t been checked”"]
@@ -2027,7 +2027,7 @@ ICA.addUnit({
             {ex:"This report was created with the help of AI.", label:"Before: true, but not useful"},
             {
               ex:"An AI assistant made the first draft of the volunteer section from our notes. I corrected it and compared every number with the shift records. The budget section was written by hand.",
-              label:"After: Ingrid’s note on a funding report"
+              label:"After: a useful note on a funding report (invented example)"
             },
             "The first note leaves the reader with a worry and no information. The second one says where AI was used, where it wasn’t, and who stands behind the numbers."
           ]
@@ -2036,12 +2036,12 @@ ICA.addUnit({
           h:"Your turn 1: write the note",
           body:[
             {h:"Your turn 1"},
-            "Kwame is sending a two-page summary to the library’s director. This is what happened:",
+            "Imagine that you work at a library and are sending a two-page summary to the director. This is what happened:",
             {
-              ex:"• Kwame collected 48 comment cards from readers and typed them up without names.\n• He asked the library’s AI assistant to group the comments into themes. It gave five.\n• He read all 48 cards again. He moved four of them and joined two themes, so now there are four.\n• He wrote the summary himself.\n• He didn’t check the percentages in the table. The assistant calculated them before he moved the cards.",
-              label:"What Kwame did"
+              ex:"• You collected 48 comment cards from readers and typed them up without names.\n• You asked the library’s AI assistant to group the comments into themes. It gave five.\n• You read all 48 cards again. You moved four of them and joined two themes, so now there are four.\n• You wrote the summary yourself.\n• You didn’t check the percentages in the table. The assistant calculated them before you moved the cards.",
+              label:"Invented example: what you did"
             },
-            "Write a note of two to four sentences for the end of the summary. Then look again: is there something that Kwame should do **before** he sends it?",
+            "Write a note of two to four sentences for the end of the summary. Then look again: is there something that you should do **before** you send it?",
             "A model is at the start of the next part."
           ]
         },
@@ -2052,19 +2052,19 @@ ICA.addUnit({
               ex:"An AI assistant made a first grouping of the 48 comments, which had no names on them. I read every card, changed the grouping and wrote the summary. I calculated the percentages again after the changes.",
               label:"Model note"
             },
-            "Look at the last sentence. In the facts, the percentages were old, because Kwame had moved four cards. A note that said “the percentages haven’t been checked” would be honest, but he can do better. He can count again and then say so.",
+            "Look at the last sentence. In the facts, the percentages were old, because you had moved four cards. A note that said “the percentages haven’t been checked” would be honest, but you can do better. You can count again and then say so.",
             "This happens often. When you write the “check” part, you see what you haven’t checked. The note improves the work before anybody reads it."
           ]
         },
         {
           h:"In a team: a simple log",
           body:[
-            "When several people work on one document, notes at the end aren’t enough. Somebody uses AI for a table, somebody else trusts the table, and nobody knows that it was never checked. A small shared table prevents this.",
+            "When several people work on one document, notes at the end aren’t enough. Somebody uses AI for a table, somebody else trusts the table, and nobody knows that it was never checked. A small shared table prevents this. Here is an invented example, for a clinic’s leaflet.",
             {
               table:[
                 ["Part", "What AI did", "Checked by", "Still open"],
                 ["Page 1, welcome", "Nothing", "Not needed", "Nothing"],
-                ["Page 2, opening hours", "Put our list into a table", "Amina, against the door sign", "Holiday hours"],
+                ["Page 2, opening hours", "Put our list into a table", "Front desk, against the door sign", "Holiday hours"],
                 ["Page 3, Spanish version", "First translation", "Nobody yet", "A fluent speaker must read it"]
               ]
             },
@@ -2084,12 +2084,12 @@ ICA.addUnit({
           h:"Your turn 2: fill in the log",
           body:[
             {h:"Your turn 2"},
-            "Dilnoza’s team is making a welcome booklet for new families. This is their chat.",
+            "**Practice case (invented):** an office manager and two teachers at a school are making a welcome booklet for new families. This is their chat.",
             {
-              ex:"Dilnoza: Fees page is done. I typed it myself from the price list.\nBerk: I let the assistant write “What to bring on the first day.” Looks great!\nDilnoza: Did anyone read it?\nBerk: I looked at it quickly.\nMaya: The assistant shortened the rules page. I compared it with the full rules, and it had dropped the part about allergies. I put it back.\nBerk: Super. Are we ready to print?",
-              label:"The team chat (invented)"
+              ex:"Office manager: Fees page is done. I typed it myself from the price list.\nTeacher A: I let the AI assistant write “What to bring on the first day.” Looks great!\nOffice manager: Did anyone read it?\nTeacher A: I looked at it quickly.\nTeacher B: The assistant shortened the rules page. I compared it with the full rules, and it had dropped the part about allergies. I put it back.\nTeacher A: Super. Are we ready to print?",
+              label:"Invented example: the team chat"
             },
-            "Make a log with three rows: fees, first day, rules. Use the four columns. Then answer Berk’s question.",
+            "Make a log with three rows: fees, first day, rules. Use the four columns. Then answer Teacher A’s last question.",
             "A model is at the start of the next part."
           ]
         },
@@ -2101,11 +2101,11 @@ ICA.addUnit({
                 ["Part", "What AI did", "Checked by", "Still open"],
                 ["Fees", "Nothing", "Nobody yet", "A second person compares it with the price list"],
                 ["First day", "Wrote the text", "Nobody properly", "Somebody who knows the first day must read it"],
-                ["Rules", "Shortened the text", "Maya, against the full rules", "Nothing"]
+                ["Rules", "Shortened the text", "Teacher B, against the full rules", "Nothing"]
               ]
             },
-            "The answer to Berk is, “Not yet. The first-day page needs a real check.” A quick look isn’t a check, and the log has no column for “looks great.”",
-            "Did you notice the fees page? No AI was used, and it still needs a second reader. People make typing mistakes in prices too. And Maya’s row shows why the log is worth keeping: a missing line about allergies could have harmed a child."
+            "The answer to the last question is, “Not yet. The first-day page needs a real check.” A quick look isn’t a check, and the log has no column for “looks great.”",
+            "Did you notice the fees page? No AI was used, and it still needs a second reader. People make typing mistakes in prices too. And the rules row shows why the log is worth keeping: a missing line about allergies could have harmed a child."
           ]
         },
         {
@@ -2121,8 +2121,8 @@ ICA.addUnit({
               ]
             },
             {
-              ex:"“Thanks for telling me, Berk. It’s fine that the assistant wrote it. Could you ask Olena to read it? She welcomes the families every September.”",
-              label:"Example: Dilnoza’s reply"
+              ex:"“Thanks for telling me. It’s fine that the assistant wrote it. Could you ask the teacher who welcomes the families every September to read it?”",
+              label:"Invented example: the office manager’s reply to Teacher A"
             }
           ]
         },
@@ -2211,7 +2211,7 @@ ICA.addUnit({
           q:"This is a message about a shared brochure. Tap the parts that still need a check.",
           ask:"needs a check",
           parts:[
-            {t:"I wrote page 1 by hand, and Olena read it.", flag:false, why:"A second person has read it."},
+            {t:"I wrote page 1 by hand, and a coworker read it.", flag:false, why:"A second person has read it."},
             " ",
             {
               t:"The assistant made the bus times on page 2 from an old PDF.",
@@ -2219,7 +2219,7 @@ ICA.addUnit({
               why:"The times may have changed. Compare them with the current schedule."
             },
             " ",
-            {t:"Marek compared the prices on page 3 with today’s list.", flag:false, why:"This is a real check. It says what the prices were compared with."},
+            {t:"The shop manager compared the prices on page 3 with today’s list.", flag:false, why:"This is a real check. It says what the prices were compared with."},
             " ",
             {
               t:"The Polish text on page 4 looks good to me, but I don’t speak Polish.",
@@ -2349,7 +2349,7 @@ ICA.addUnit({
               ]
             },
             "All three texts give weight to **[[ai-human-authorship|human authorship]]**: what did a person do? The UK’s older rule shows that a country can also choose differently. We read these texts in December 2026, and rules in this area are changing, so look for newer ones.",
-            "What does this mean at a bicycle shop? If Mateo asks for a logo and uses the first answer, he may not be able to stop another shop from using the same picture. For a poster that is up for a week, this hardly matters. For a logo that should last ten years, it matters a lot, and a human designer is worth the money."
+            "What does this mean for a small shop? If the owner asks for a logo and uses the first answer, they may not be able to stop another shop from using the same picture. For a poster that is up for a week, this hardly matters. For a logo that should last ten years, it matters a lot, and a human designer is worth the money."
           ]
         },
         {
@@ -2376,15 +2376,16 @@ ICA.addUnit({
           h:"Too close to someone else",
           body:[
             "AI tools learn patterns from a huge number of works. Usually the result is a new mixture. Sometimes it comes very close to a real text, picture or character, and the tool doesn’t warn you. You are the one who publishes it, so you are the one who will get the letter.",
+            "Imagine that you are making a poster for a library.",
             {
               ex:"Write a short text for a poster. Our library is showing three old silent films on Friday at 7 p.m. Friendly and a little poetic.",
               label:"The request"
             },
             {
-              ex:"**An Evening Without Words**\nThree silent films. One piano. A dark room full of friends.\nFriday, 7 p.m., in the reading room. As the great director Tomas Velkarin said, “Silence is the loudest applause.”",
+              ex:"**An Evening Without Words**\nThree silent films. One piano. A dark room full of friends.\nFriday, 7 p.m., in the reading room. As a great film director once said, “Silence is the loudest applause.”",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Kwame likes it, and then he checks it. There is no piano: nobody said that there would be one. The quotation is a bigger problem. If the director is real and the words are his, Kwame needs the source. If the words are invented, the library puts a false sentence in someone’s mouth. He searches and finds no such director. He removes the line and the piano.",
+            "It sounds good, so now check it. There is no piano: nobody said that there would be one. The quotation is a bigger problem. Which director? If a real person said these words, you need the name and the source. If the words are invented, the library is printing a false quotation. Search for the exact sentence. If you find no reliable source, remove it, and remove the piano too.",
             "Before you publish, look for four things: **words** that may be somebody’s (quotations, slogans, song lines), **pictures** that look like a known character or artist, **names** of real people, and **logos**. For words, put a striking sentence in quotation marks in a search engine. For pictures, use a reverse image search.",
             {
               tip:"Ask for a mood or a technique, not for a living artist. “Soft watercolor, warm colors, few details” works well. It is also fairer than “in the style of” a person who earns a living from that style."
@@ -2395,13 +2396,13 @@ ICA.addUnit({
           h:"Your turn 1: check the leaflet",
           body:[
             {h:"Your turn 1"},
-            "Dilnoza is making a leaflet for a summer course. AI helped with most of it. For each part, write **fine**, **check** or **change**.",
+            "Imagine that you are making a leaflet for a summer course at a language school. AI helped with most of it. For each part, write **fine**, **check** or **change**.",
             {
               ol:[
-                "A course description that Dilnoza wrote, with spelling corrected by a tool",
+                "A course description that you wrote, with spelling corrected by a tool",
                 "A picture of a smiling cartoon mouse with large round black ears",
                 "The slogan “Think Different This Summer”",
-                "A map that Dilnoza drew by hand",
+                "A map that you drew by hand",
                 "A paragraph about learning vocabulary that a coworker found “on some website” and asked the tool to shorten"
               ]
             },
@@ -2414,10 +2415,10 @@ ICA.addUnit({
             {
               table:[
                 ["Part", "Answer", "Why"],
-                ["1. Description", "Fine", "It is Dilnoza’s own text. A spelling check doesn’t change that"],
+                ["1. Description", "Fine", "It is your own text. A spelling check doesn’t change that"],
                 ["2. Cartoon mouse", "Change", "It is very close to a famous character. Characters and logos can also be protected as trademarks"],
                 ["3. Slogan", "Change", "“Think different” is a well-known slogan of a computer company. The tool gave a phrase that it had seen many times"],
-                ["4. Map", "Fine", "It is Dilnoza’s own drawing"],
+                ["4. Map", "Fine", "It is your own drawing"],
                 ["5. Paragraph", "Check", "Shortening a text doesn’t make it yours. Find the website, and then ask, quote with credit, or write a new paragraph"]
               ]
             },
@@ -2437,7 +2438,7 @@ ICA.addUnit({
               ]
             },
             {h:"Your turn 2"},
-            "Tarek writes this request: “Make a poster for our spring sale in the exact style of Noor Haidari, the artist who painted the wall in our street. Use the photo of her painting.” (The artist is invented.) Mateo likes the wall too. Write a better request, or a better plan."
+            "Here is an invented example. Someone at a bicycle shop writes this request: “Make a poster for our spring sale in the exact style of the artist who painted the wall in our street. Use the photo of her painting.” Write a better request, or a better plan."
           ]
         },
         {
@@ -2448,10 +2449,10 @@ ICA.addUnit({
               label:"Model request"
             },
             {
-              ex:"“Hi Noor, we love your wall in our street. We need a poster for our spring sale. Would you like to make it, and what would it cost? If you don’t have time, could we use a photo of the wall, with your name under it?”",
+              ex:"“Hi [name], we love your wall in our street. We need a poster for our spring sale. Would you like to make it, and what would it cost? If you don’t have time, could we use a photo of the wall, with your name under it?”",
               label:"Model plan"
             },
-            "Both are good answers. The request asks for colors and shapes, which belong to nobody. The plan is better for the shop, because the poster would be special and the street would recognize it. It is also better for Noor, who gets paid or named, and who can say no."
+            "Both are good answers. The request asks for colors and shapes, which belong to nobody. The plan is better for the shop, because the poster would be special and the street would recognize it. It is also better for the artist, who gets paid or named, and who can say no."
           ]
         },
         {
@@ -2536,10 +2537,10 @@ ICA.addUnit({
           id:"t5u4-l7-x4",
           after:4,
           type:"spot",
-          q:"Ingrid gets this AI draft for a fundraising leaflet. Tap the parts to check for other people’s work or names.",
+          q:"You work at a food bank and get this AI draft for a fundraising leaflet. Tap the parts to check for other people’s work or names.",
           ask:"check before publishing",
           parts:[
-            {t:"Our food bank opens every Saturday.", flag:false, why:"This is a simple fact from Ingrid’s own organization."},
+            {t:"Our food bank opens every Saturday.", flag:false, why:"This is a simple fact from your own organization."},
             " ",
             {
               t:"As a Nobel Prize winner once wrote, “No child should go to bed counting crumbs.”",
@@ -2550,7 +2551,7 @@ ICA.addUnit({
             {
               t:"Last year, volunteers packed 4,200 boxes.",
               flag:false,
-              why:"It needs a look for accuracy, but it isn’t someone else’s creative work. Ingrid has the records."
+              why:"It needs a look for accuracy, but it isn’t someone else’s creative work. You have the records."
             },
             " ",
             {t:"Join us: Just Do It!", flag:true, why:"This is a famous slogan of a sports company."},
@@ -2562,7 +2563,7 @@ ICA.addUnit({
           id:"t5u4-l7-x5",
           after:3,
           type:"mcq",
-          q:"Amina finds an excellent leaflet about asthma on another clinic’s website. She wants the AI tool to “rewrite it so that it’s ours.” What is the best advice?",
+          q:"A clinic receptionist finds an excellent leaflet about asthma on another clinic’s website and wants the AI tool to “rewrite it so that it’s ours.” What is the best advice?",
           options:[
             {
               t:"Ask the other clinic, or look for one with an open license",
@@ -2592,13 +2593,13 @@ ICA.addUnit({
           id:"t5u4-l7-x7",
           after:4,
           type:"order",
-          q:"Kwame has an AI draft of a poster with a quotation and a picture. Put his checks in a sensible order.",
+          q:"You have an AI draft of a poster with a quotation and a picture. Put your checks in a sensible order.",
           items:[
             {t:"Read the poster and mark what the tool added", why:"You need to know what to check first."},
             {t:"Search for the exact words of the quotation", why:"A quotation without a source can’t stay."},
             {t:"Do a reverse image search on the picture", why:"It shows whether the picture is very close to an existing one."},
-            {t:"Change or remove what he can’t confirm", why:"A problem that is found but left in is still a problem."},
-            {t:"Publish it, with credit where it is due", why:"Now he knows whose work is on the poster."}
+            {t:"Change or remove what you can’t confirm", why:"A problem that is found but left in is still a problem."},
+            {t:"Publish it, with credit where it is due", why:"Now you know whose work is on the poster."}
           ]
         }
       ],
@@ -2677,7 +2678,7 @@ ICA.addUnit({
       id:"t5u4-q03",
       lesson:"t5u4-l1",
       level:2,
-      q:"Dilnoza wants help with a reply to a parent whose child was late five times. Which request is safest?",
+      q:"A school office manager wants help with a reply to a parent whose child was late five times. Which request is safest? (The names are invented.)",
       options:[
         {t:"“Write a kind reply to Mrs. Aydın about Kerem’s five late mornings.”", why:"It names a parent and a child."},
         {t:"“Here is Mrs. Aydın’s full email. Please answer it for me kindly.”", why:"The whole email may contain more private details than the name."},
@@ -2689,7 +2690,7 @@ ICA.addUnit({
       id:"t5u4-q04",
       lesson:"t5u4-l1",
       level:2,
-      q:"Tarek takes a screenshot of a strange error message to ask an AI tool about it. What should he check first?",
+      q:"You take a screenshot of a strange error message to ask an AI tool about it. What should you check first?",
       options:[
         {t:"What else is visible in the picture", ok:true, why:"Other tabs, names and messages can appear around the error."},
         {t:"Whether the picture has bright colors", why:"Colors don’t change what the picture reveals."},
@@ -2701,14 +2702,14 @@ ICA.addUnit({
       id:"t5u4-q05",
       lesson:"t5u4-l1",
       level:3,
-      q:"Priya pasted a client’s contract into a free AI chat, then deleted the chat. She tells nobody. What is wrong with her plan?",
+      q:"An employee pasted a client’s contract into a free AI chat, then deleted the chat. The employee tells nobody. What is wrong with this plan?",
       options:[
         {t:"Deleting a chat is against the law in most countries", why:"Deleting is a sensible step. It just isn’t enough."},
-        {t:"She should have pasted it a second time to replace the first", why:"That would send the contract again."},
+        {t:"It should have been pasted a second time to replace the first", why:"That would send the contract again."},
         {
           t:"Copies may remain, and the client’s side can’t act",
           ok:true,
-          why:"Deleting is a good step, but her employer needs to know in order to check the risk and tell the client if necessary."
+          why:"Deleting is a good step, but the employer needs to know in order to check the risk and tell the client if necessary."
         },
         {t:"Nothing: once a chat is deleted, the information is gone", why:"Makers may keep copies for some time, as Lesson 3 explains."}
       ]
@@ -2765,7 +2766,7 @@ ICA.addUnit({
       id:"t5u4-q10",
       lesson:"t5u4-l2",
       level:2,
-      q:"Dilnoza uses [PARENT A] and [PARENT B] in a request. Then she types in the same chat, “[PARENT A] is Leila Haddadi.” What has gone wrong?",
+      q:"You use [PARENT A] and [PARENT B] in a request. Then you type the real name of [PARENT A] in the same chat. What has gone wrong?",
       options:[
         {t:"The placeholder no longer hides anyone", ok:true, why:"The name is now in the same conversation as the story."},
         {t:"The tool can’t work with two placeholders", why:"It can. Labels like these are easy to follow."},
@@ -2833,7 +2834,7 @@ ICA.addUnit({
       id:"t5u4-q15",
       lesson:"t5u4-l3",
       level:2,
-      q:"Dilnoza finds this line: “Turning this off affects future conversations.” What should Dilnoza do about the older chats?",
+      q:"You find this line in a tool’s settings: “Turning this off affects future conversations.” What should you do about the older chats?",
       options:[
         {t:"Delete the ones that shouldn’t be there", ok:true, why:"The switch doesn’t reach back, so the older chats need their own step."},
         {t:"Nothing, because the switch covers them too", why:"“Future” means that it doesn’t."},
@@ -2845,10 +2846,10 @@ ICA.addUnit({
       id:"t5u4-q16",
       lesson:"t5u4-l3",
       level:2,
-      q:"Mateo reads an online article from 2024 about an AI tool’s storage times. What should he do before he relies on it?",
+      q:"You read an online article from 2024 about an AI tool’s storage times. What should you do before you rely on it?",
       options:[
         {t:"Trust it, because privacy rules rarely change", why:"Three of the four makers in this lesson updated a page in the second half of 2026."},
-        {t:"Ask the AI tool how long it stores his chats", why:"The tool can produce a wrong or old answer about itself."},
+        {t:"Ask the AI tool how long it stores your chats", why:"The tool can produce a wrong or old answer about itself."},
         {
           t:"Check the maker’s own page and its date",
           ok:true,
@@ -2873,7 +2874,7 @@ ICA.addUnit({
       id:"t5u4-q18",
       lesson:"t5u4-l3",
       level:3,
-      q:"Amina’s clinic has a workplace account with training turned off by contract. Can Amina paste patient notes into it?",
+      q:"A clinic has a workplace account with training turned off by contract. Can the front desk paste patient notes into it?",
       options:[
         {t:"Yes, because no training means no privacy risk", why:"The notes would still be stored, and other people might see them."},
         {
@@ -2913,12 +2914,12 @@ ICA.addUnit({
       id:"t5u4-q21",
       lesson:"t5u4-l4",
       level:2,
-      q:"A policy says, “Do not enter client data unless the tool is on the approved list.” Nadia’s tool is on the list. What can she conclude?",
+      q:"A policy says, “Do not enter client data unless the tool is on the approved list.” Your tool is on the list. What can you conclude?",
       options:[
-        {t:"The rule allows client data in this tool", ok:true, why:"“Unless” opens the door for tools on the list. She still checks the result."},
+        {t:"The rule allows client data in this tool", ok:true, why:"“Unless” opens the door for tools on the list. You still check the result."},
         {t:"Client data is never allowed in any tool", why:"That is true only without the “unless” part."},
-        {t:"She can use any other tool too", why:"The list decides, tool by tool."},
-        {t:"She no longer needs to check the output", why:"The sentence is about data, not about review."}
+        {t:"You can use any other tool too", why:"The list decides, tool by tool."},
+        {t:"You no longer need to check the output", why:"The sentence is about data, not about review."}
       ]
     },
     {
@@ -2930,7 +2931,7 @@ ICA.addUnit({
         {t:"“What do you think about AI these days?”", why:"It invites an opinion, not a decision."},
         {t:"“Is AI allowed here, or is it banned?”", why:"It is too wide. The answer may be yes for one task and no for another."},
         {
-          t:"“May I use WritePal to draft event notices, with no names in them?”",
+          t:"“May I use our office AI assistant to draft event notices, with no names in them?”",
           ok:true,
           why:"It names the task, the tool and the information, so yes or no is easy."
         },
@@ -3000,7 +3001,7 @@ ICA.addUnit({
       id:"t5u4-q27",
       lesson:"t5u4-l5",
       level:2,
-      q:"Ingrid wants a tool to summarize the notes in one shared folder. It asks to “view, edit and delete all your files.” What should Ingrid do?",
+      q:"You want a tool to summarize the notes in one shared folder. It asks to “view, edit and delete all your files.” What should you do?",
       options:[
         {t:"Look for a way to give read-only access to that folder", ok:true, why:"The job is reading in one place, so that is the access it needs."},
         {t:"Accept, because summaries need full access", why:"A summary needs reading only."},
@@ -3076,7 +3077,7 @@ ICA.addUnit({
       id:"t5u4-q33",
       lesson:"t5u4-l6",
       level:2,
-      q:"Mateo used AI for the first draft of a warranty text on the shop’s website. Customers will rely on it. What should he do?",
+      q:"A shop owner used AI for the first draft of a warranty text on the shop’s website. Customers will rely on it. What should the owner do?",
       options:[
         {
           t:"Check it carefully, and add a short note",
@@ -3196,7 +3197,7 @@ ICA.addUnit({
       id:"t5u4-q42",
       lesson:"t5u4-l7",
       level:3,
-      q:"Tarek asks an AI tool for a slogan and gets “Wheels That Feel Like Home.” He likes it. What is the most useful next step?",
+      q:"You ask an AI tool for a bicycle shop’s slogan and get “Wheels That Feel Like Home.” You like it. What is the most useful next step?",
       options:[
         {t:"Print it, because the tool wrote it just now", why:"New on the screen doesn’t mean new in the world."},
         {t:"Search for the exact words before printing", ok:true, why:"A search shows whether another business already uses the slogan."},
@@ -3261,13 +3262,13 @@ ICA.addUnit({
           },
           "Deleting is useful, but it may not remove every copy at once. That is why step 3 matters. Some privacy laws give an organization only a few days to report a serious problem, and it can’t report what it doesn’t know.",
           {
-            ex:"“Hi Ana, I pasted a customer’s name and phone number into a free AI chat at 10:15. I have deleted the chat. What should I do next?”",
-            label:"Example: a calm report"
+            ex:"“Hi [name], I pasted a customer’s name and phone number into a free AI chat at 10:15. I have deleted the chat. What should I do next?”",
+            label:"Invented example: a calm report"
           }
         ],
         pro:[
           "**Why well-meaning staff leak data.** In 2023, according to news reports, Samsung staff put confidential code into ChatGPT while they were doing ordinary work. Samsung then restricted generative AI on company devices for a time. Its own survey that April found that about 65% of the people who answered saw a security risk. Knowing about a risk and having a habit are different things.",
-          "**Approval is about a pair.** A tool is approved **for a kind of information**. An assistant that is approved for public texts may still be wrong for health records. When you write a rule for a team, name both: “WritePal, for texts without members’ details.”",
+          "**Approval is about a pair.** A tool is approved **for a kind of information**. An assistant that is approved for public texts may still be wrong for health records. When you write a rule for a team, name both: “the office AI assistant, for texts without members’ details.”",
           "**On-device features.** Some features process text on the device itself. This lowers the risk, but the same app may also have cloud features. Check the maker’s page for the exact feature, because the name of the app isn’t enough.",
           "**Shared responsibility.** In many countries, the organization answers for personal data that its staff handle. In 2024, the Dutch data protection authority warned that putting personal data into AI chatbots can lead to a data breach. This is why an employer may be strict about a paste that looks small to you.",
           "**For managers:** make the safe way easy. Give people an approved tool, five ready-made safe requests, and one name to contact. Thank the person who reports a mistake. If you punish the first report, there may be no second one."
@@ -3310,7 +3311,7 @@ ICA.addUnit({
           },
           {
             ex:"Before: “Mrs. Park says Min-ho was moved to Level 2 on Tuesday.”\nAfter: “A parent is upset because we moved a student to a lower class without telling the family.”",
-            label:"Example"
+            label:"Invented example (the names are invented too)"
           },
           "Put the real names back at the end, in your own email program.",
           {key:"A name is only one way to recognize a person. Look for clues too, such as “our only…” or “the newest…”."}
@@ -3398,8 +3399,8 @@ ICA.addUnit({
           {h:"A good question gets a good answer"},
           "“Can we use AI?” is too wide. Name the task, the tool, the information and the check:",
           {
-            ex:"“May I use WritePal for first drafts of event notices? No member details would go in, and I would read each one before it is published.”",
-            label:"Example"
+            ex:"“May I use our office AI assistant for first drafts of event notices? No member details would go in, and I would read each one before it is published.”",
+            label:"Invented example"
           },
           {h:"If there is no policy"},
           {
@@ -3512,19 +3513,19 @@ ICA.addUnit({
           {list:["**Tool:** what was used", "**Job:** what it did", "**Me:** what I did", "**Check:** what was checked, and what wasn’t"]},
           {
             ex:"An AI assistant made a first draft of page 2 from our notes. I corrected it and compared the dates with the calendar. The prices haven’t been checked yet.",
-            label:"Example"
+            label:"Invented example"
           },
           "Put the note where the reader will see it: at the end, or in the message that comes with the work.",
           "You don’t need a note for a spell-check. You need one if a rule asks for it, if people will rely on AI-made content, or if the reader would feel misled later.",
           {key:"“Not checked yet” is one of the most useful things that you can write."}
         ],
         builder:[
-          "For a team, use one shared table beside the document:",
+          "For a team, use one shared table beside the document. Here is an invented example:",
           {
             table:[
               ["Part", "What AI did", "Checked by", "Still open"],
-              ["Fees", "Nothing", "Olena, against the price list", "Nothing"],
-              ["Rules", "Shortened the text", "Maya, against the full rules", "Nothing"],
+              ["Fees", "Nothing", "A teacher, against the price list", "Nothing"],
+              ["Rules", "Shortened the text", "The office manager, against the full rules", "Nothing"],
               ["Spanish page", "First translation", "Nobody yet", "A fluent speaker must read it"]
             ]
           },

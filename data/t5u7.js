@@ -1,7 +1,7 @@
 /* Working with AI · Unit 7 · Final project: a responsible workflow */
 ICA.addUnit({
   id:"t5u7", track:"t5", n:7, title:"Final project: a responsible workflow", icon:"🛠️",
-  blurb:"Bring the whole track together in one small, useful project. You choose a real task, map which steps stay human, write privacy and checking rules, test the plan on old work, and finish with a one-page guide that a coworker could follow. Kwame, a librarian, builds a complete model beside you. You don’t need an AI account, and ready-made settings are included.",
+  blurb:"Bring the whole track together in one small, useful project. You choose a real task, map which steps stay human, write privacy and checking rules, test the plan on old work, and finish with a one-page guide that a coworker could follow. A complete model, a library’s events bulletin, grows beside yours in each lesson. You don’t need an AI account, and ready-made settings are included.",
   goals:[
     "Choose a small, repeated task where AI help makes sense, and explain why",
     "Map a task step by step, and mark what a person must do or decide",
@@ -30,9 +30,9 @@ ICA.addUnit({
       {t:"To explain to readers how AI tools produce text", why:"Background like this doesn’t help someone who is in a hurry."},
       {t:"To give the AI tool one more chance to get it right", why:"The rule applies when the tool has already failed often enough."},
       {t:"To say how the job gets done without the tool", ok:true, why:"The work still has to be finished. The rule names the other way."}]},
-    {id:"t5u7-cp04", lesson:"t5u7-l1", level:2, q:"Baraka wants to use AI for a cooking club’s shopping list. The dishes change each week, and the recipes are on a shared page. What could he check the list against?", options:[
-      {t:"His own feeling for what a dish needs", why:"A feeling isn’t a reliable source. He may miss a small amount or a strange ingredient."},
-      {t:"The recipes on the shared page", ok:true, why:"They show each ingredient and amount, so he can compare line by line."},
+    {id:"t5u7-cp04", lesson:"t5u7-l1", level:2, q:"You want to use AI for a cooking club’s shopping list. The dishes change each week, and the recipes are on a shared page. What could you check the list against?", options:[
+      {t:"Your own feeling for what a dish needs", why:"A feeling isn’t a reliable source. You may miss a small amount or a strange ingredient."},
+      {t:"The recipes on the shared page", ok:true, why:"They show each ingredient and amount, so you can compare line by line."},
       {t:"The same AI tool, with the question “Is this right?”", why:"The tool can repeat its own mistake. The check needs a source outside the tool."},
       {t:"Last week’s shopping list for the club", why:"The dishes have changed, so last week’s list is about different food."}]},
     {id:"t5u7-cp05", lesson:"t5u7-l2", level:2, q:"A travel office uses an assistant that can draft **and** send emails. The office is new to this. What is the best setting for its first month?", options:[
@@ -40,17 +40,17 @@ ICA.addUnit({
       {t:"It sends short emails by itself, because short texts have fewer mistakes", why:"A short email can still have a wrong date or price."},
       {t:"It drafts, and a person compares and presses “Send”", ok:true, why:"Sending is hard to undo, so the checkpoint comes before it."},
       {t:"It sends emails by itself, with a line that says “Written by AI”", why:"The line is honest, but it doesn’t correct a wrong date."}]},
-    {id:"t5u7-cp06", lesson:"t5u7-l3", level:2, q:"An animal shelter turns notes into adoption posts with AI. One note says: “Biscuit, 4 years, friendly. **Not** with cats. Mrs. Hale at 12 Mill Lane gave him to us because she is ill.” What should go into the tool?", options:[
+    {id:"t5u7-cp06", lesson:"t5u7-l3", level:2, q:"An animal shelter turns notes into adoption posts with AI. One note says: “Brown dog, 4 years, friendly. **Not** with cats. [Owner’s name and address] gave him to us because she is ill.” What should go into the tool?", options:[
       {t:"The whole note, because the shelter can remove private parts from the post later", why:"The tool would already have received a private person’s name, address and health news."},
-      {t:"“Biscuit, 4 years, friendly.”", why:"The private part is out, but the important condition about cats is lost."},
-      {t:"“Biscuit, 4 years, friendly. Given to us by a woman who is ill.”", why:"This still includes health news about a person, and the condition is missing."},
-      {t:"“Biscuit, 4 years, friendly. Not with cats.”", ok:true, why:"The private details are out, and the condition that families need is still there."}]},
+      {t:"“Brown dog, 4 years, friendly.”", why:"The private part is out, but the important condition about cats is lost."},
+      {t:"“Brown dog, 4 years, friendly. Given to us by a woman who is ill.”", why:"This still includes health news about a person, and the condition is missing."},
+      {t:"“Brown dog, 4 years, friendly. Not with cats.”", ok:true, why:"The private details are out, and the condition that families need is still there."}]},
     {id:"t5u7-cp07", lesson:"t5u7-l4", level:2, q:"A hotel tests AI-drafted replies on 50 old guest questions. Its pass bar says “no more than 2 corrections”. The result is 6. The manager says, “6 is close. Let’s start.” What is the best answer?", options:[
       {t:"“Let’s look for the cause, change one thing, and test again.”", ok:true, why:"The bar was set to protect guests. The six mistakes show where to look."},
       {t:"“Let’s change the bar to 6, because it was only a first guess.”", why:"Then the bar says nothing. Any result would pass."},
       {t:"“Let’s start, and ask guests to tell us about mistakes.”", why:"Guests would do the hotel’s testing with their real trips."},
       {t:"“Let’s test the same questions until the result is 2 or less.”", why:"Repeating a test without a change only waits for a lucky result."}]},
-    {id:"t5u7-cp08", lesson:"t5u7-l5", level:2, q:"Emre asks a new coworker to read his guide. She says, “First I’d paste the customer’s email.” The guide says “Remove personal details” in step 4, after pasting. What should Emre do?", options:[
+    {id:"t5u7-cp08", lesson:"t5u7-l5", level:2, q:"You ask a new coworker to read your guide. She says, “First I’d paste the customer’s email.” The guide says “Remove personal details” in step 4, after pasting. What should you do?", options:[
       {t:"Tell her that she should read all the steps before she begins", why:"Most people follow steps in order. The order should be right."},
       {t:"Add a sentence in bold letters about how important privacy is", why:"The step would still come too late."},
       {t:"Move that step before the pasting step", ok:true, why:"Details must come out before the tool sees them. The reader has found a real mistake in the page."},
@@ -107,34 +107,34 @@ ICA.addUnit({
       "The questions come from earlier units. A job that comes back repays the time you spend on planning. A reliable source makes checking possible (Unit 3). Small mistakes keep people safe while you learn (Unit 3, Lesson 6). Leaving out private details protects them (Unit 4).",
       "Then ask one more question: **would something simpler do the job?** If the text is almost the same every time, a template may be enough ({{ai-reusable-templates}}). Unit 1, Lesson 5 compares the choices ({{choosing-the-right-tool}})."
     ]},
-    {h:"Example: Kwame’s three ideas", body:[
-      "Kwame Mensah organizes events at a public library. In Unit 6, he tested an assistant on single event notices. Now he wants a workflow that he can use every week. He has three ideas, and he asks the four questions about each one.",
+    {h:"Model project: three ideas", body:[
+      "**Model project (invented example): a library’s weekly events bulletin.** One complete project grows beside yours through this unit. Imagine a public library where an events organizer wants help from AI every week. There are three ideas on the list. Here is what the four questions say about each one.",
       {table:[["Idea","Answers","Decision"],["Write the weekly events bulletin from group leaders’ messages","Every week: yes. Check against the booking calendar: yes. Mistakes can be fixed before Friday: yes. Names and numbers can come out: yes","**Good first task**"],["Answer readers’ emails about fines and accounts","Every day: yes. But each answer needs the reader’s private record","**No.** A clear page with common answers may help more"],["Decide which groups get the free rooms","A mistake could treat a group unfairly, and it is hard to undo","**No.** People decide about people (Unit 6, Lesson 4)"]]},
-      "Notice the second idea. It isn’t a bad wish: Kwame wants faster answers. It needs a different solution."
+      "Notice the second idea. It isn’t a bad wish: readers do want faster answers. It needs a different solution."
     ]},
-    {h:"Your turn 1: Mateo’s three ideas", body:[
+    {h:"Your turn 1: a bike shop’s three ideas", body:[
       {h:"Your turn 1"},
-      "Mateo Rojas owns a small bicycle repair shop. He and his new mechanic, Tarek, wrote down three ideas. For each one, answer the four questions. Then decide: good first task, or not?",
+      "**Practice case (invented):** a small bicycle repair shop has three ideas for using AI. For each one, answer the four questions. Then decide: good first task, or not?",
       {ol:["Turn the mechanics’ short notes into clear messages that tell customers what was done to their bike.","Let customers send a photo of their brakes, and let an AI tool tell them if the bike is safe to ride.","Ask an AI tool for name ideas for the shop’s tenth birthday party."]},
       "Our answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {table:[["Idea","Our answer"],["1. Repair messages","**Good first task.** It comes back every day, and the job sheet shows what was really done. A wrong message can be corrected, and the customer’s name can stay out."],["2. Brake photos","**No.** A mistake could injure someone, and a photo can’t show how a brake feels. Nobody can check the answer without the bike."],["3. Party names","**Fine to try, but not a project.** It happens once, and a bad name hurts nobody. It doesn’t need a workflow."]]},
-      "Tarek suggested the brake photos because customers often worry about safety. The worry is real. A better answer is a free brake check at the shop, by a mechanic."
+      "The brake photos start from a real worry: customers want to know that their bike is safe. A better answer is a free brake check at the shop, by a mechanic."
     ]},
     {h:"The task card", body:[
       "Once you have a task, describe it on a small card. The card says what happens **today**, before any AI. You need that later: without it, you can’t tell if the new way is better.",
-      {ex:"**Setting:** a public library; about 400 people get the bulletin by email\n**Task:** turn group leaders’ messages into short event entries\n**How often, and time now:** every Thursday; about 2 hours for 8 events\n**Checked against:** the room booking calendar and the original messages\n**Private details in it:** leaders’ names and phone numbers, sometimes health news\n**Likely mistake:** a wrong date, or a lost condition such as “under-8s need an adult”\n**The AI’s job, in one sentence:** draft the entries in our usual format\n**Responsible person:** the events organizer (Kwame)", label:"Example: Kwame’s task card"},
+      {ex:"**Setting:** a public library; about 400 people get the bulletin by email\n**Task:** turn group leaders’ messages into short event entries\n**How often, and time now:** every Thursday; about 2 hours for 8 events\n**Checked against:** the room booking calendar and the original messages\n**Private details in it:** leaders’ names and phone numbers, sometimes health news\n**Likely mistake:** a wrong date, or a lost condition such as “under-8s need an adult”\n**The AI’s job, in one sentence:** draft the entries in our usual format\n**Responsible person:** the events organizer", label:"Model project (invented example): the library’s task card"},
       "Look at the line about the AI’s job. It is one sentence with one verb: *draft*. If your sentence needs “and then it also…”, the job is too big."
     ]},
     {h:"Your turn 2: write your task card", body:[
       {h:"Your turn 2"},
-      "Choose a task for your own project. It can come from your work, your studies, a club or your home. Use no private details. Would you like a ready-made setting? Take one of these. The facts are enough for the whole unit.",
+      "Choose a task for your own project. It can come from your work, your studies, a club or your home. Use no private details. Would you like a ready-made setting? Take one of these three practice cases. They are invented, and the facts are enough for the whole unit.",
       {table:[["","A. Bike shop","B. Language school","C. Neighbors’ group"],["Task","Repair notes into customer messages","The week’s calendar into one reminder for parents","Members’ messages into one notice for clean-up day"],["Now","5 a day, 10 minutes each","Mondays, 40 minutes","Once a month, 1 hour"],["Check against","The job sheet","The school calendar","The organizer’s plan"],["Private","Customers’ names, phones","Children’s names, parents’ phones","Phones, reasons for not coming"],["Likely mistake","Says a job was done when the customer refused it","Wrong room or date","Missing meeting place or tools"]]},
       "Write the eight lines of the card in your notes. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"**Setting:** a neighbors’ group of about 40 homes\n**Task:** turn members’ messages into one notice for clean-up day\n**How often, and time now:** once a month; about 1 hour\n**Checked against:** the organizer’s plan\n**Private details in it:** phone numbers; reasons why people can’t come\n**Likely mistake:** the notice leaves out the meeting place or the tools to bring\n**The AI’s job, in one sentence:** draft one short notice from the cleaned messages\n**Responsible person:** the organizer this month", label:"Model task card (setting C)"},
+      {ex:"**Setting:** a neighbors’ group of about 40 homes\n**Task:** turn members’ messages into one notice for clean-up day\n**How often, and time now:** once a month; about 1 hour\n**Checked against:** the organizer’s plan\n**Private details in it:** phone numbers; reasons why people can’t come\n**Likely mistake:** the notice leaves out the meeting place or the tools to bring\n**The AI’s job, in one sentence:** draft one short notice from the cleaned messages\n**Responsible person:** the organizer this month", label:"Model task card (setting C, invented)"},
       "Check your own card with three questions. Is there something reliable to check against? Is the AI’s job one sentence? Is one person responsible? If any answer is no, make the task smaller."
     ]},
     {h:"Where you’ll see this", body:[
@@ -163,19 +163,19 @@ ICA.addUnit({
       ["You can’t check it","A wrong answer looks the same as a right one","Without a reliable source, you can only judge how the text sounds."],
       ["A mistake is big or hard to undo","Someone may be hurt while you are still learning","Start where errors are cheap."],
       ["It needs private details","Other people’s information goes into the tool","They didn’t choose that, so choose a task without it."]]},
-    {id:"t5u7-l1-x4", after:3, type:"mcq", q:"Every month, Dilnoza sends the same payment reminder. Only the month and the date change. What should she try first?", options:[
+    {id:"t5u7-l1-x4", after:3, type:"mcq", q:"Every month, a school office sends parents the same payment reminder. Only the month and the date change. What should the office try first?", options:[
       {t:"An AI tool, because the task comes back every month", why:"Coming back is only one of the questions. The text hardly changes, so there is nothing new to draft."},
       {t:"An AI tool, but with a person who checks each reminder", why:"Checking new wording every month is extra work for a text that is already right."},
       {t:"A template with two blanks", ok:true, why:"The wording is already good. A template keeps it the same and leaves two things to check."},
       {t:"Nothing, because reminders to parents are always private", why:"This reminder has a month and a date. It needs no private details."}]},
-    {id:"t5u7-l1-x5", after:6, type:"spot", q:"Tarek wrote this task card. Tap the parts that make the task hard to plan or check.", ask:"makes the task hard to plan or check", parts:[
+    {id:"t5u7-l1-x5", after:6, type:"spot", q:"A mechanic wrote this task card. Tap the parts that make the task hard to plan or check.", ask:"makes the task hard to plan or check", parts:[
       "**Setting:** ",{t:"a bicycle repair shop with three people", flag:false, why:"This is clear and specific."},
       ". **Task:** ",{t:"improve our communication", flag:true, why:"This is a wish, not a task. “Turn repair notes into customer messages” has a clear result."},
-      ". **Time now:** ",{t:"about 50 minutes a day", flag:false, why:"This is a useful figure. He can compare the new way with it later."},
-      ". **Checked against:** ",{t:"it will be obvious if something is wrong", flag:true, why:"Mistakes in smooth text are often hard to see. He needs a source, such as the job sheet."},
-      ". **Private details:** ",{t:"customers’ names and phone numbers", flag:false, why:"He has noticed what must stay out."},
+      ". **Time now:** ",{t:"about 50 minutes a day", flag:false, why:"This is a useful figure. The shop can compare the new way with it later."},
+      ". **Checked against:** ",{t:"it will be obvious if something is wrong", flag:true, why:"Mistakes in smooth text are often hard to see. The card needs a source, such as the job sheet."},
+      ". **Private details:** ",{t:"customers’ names and phone numbers", flag:false, why:"The card shows what must stay out."},
       ". **The AI’s job:** ",{t:"write messages, answer calls and order parts", flag:true, why:"These are three jobs. A first project has one."}]},
-    {id:"t5u7-l1-x6", after:6, type:"number", q:"Dilnoza’s Monday reminder takes 40 minutes. She writes one in each of 38 school weeks. How many hours is that in a school year? Round to the nearest hour.", answer:25, tol:0.5, unit:"hours", why:"40 × 38 = 1,520 minutes. 1,520 ÷ 60 ≈ **25 hours**. This tells her how much time planning and testing could be worth.", wrongs:[{v:1520, tol:1, why:"That is the number of minutes. Divide by 60 to get hours."},{v:15, tol:0.4, why:"You may have divided 1,520 by 100. An hour has 60 minutes."}], hint2:"Multiply the minutes by the weeks, then divide by 60."},
+    {id:"t5u7-l1-x6", after:6, type:"number", q:"A language school’s Monday reminder takes 40 minutes to write. The office writes one in each of 38 school weeks. How many hours is that in a school year? Round to the nearest hour.", answer:25, tol:0.5, unit:"hours", why:"40 × 38 = 1,520 minutes. 1,520 ÷ 60 ≈ **25 hours**. This tells the office how much time planning and testing could be worth.", wrongs:[{v:1520, tol:1, why:"That is the number of minutes. Divide by 60 to get hours."},{v:15, tol:0.4, why:"You may have divided 1,520 by 100. An hour has 60 minutes."}], hint2:"Multiply the minutes by the weeks, then divide by 60."},
     {id:"t5u7-l1-x7", after:8, type:"explain", q:"A friend says, “Choose the biggest problem at work for your first AI project. That’s where it helps most.” What would you answer?", size:"3–4 sentences", model:"The biggest problem is often the one where a mistake hurts most, so it is a bad place to learn. I would start with a small job that comes back often, such as a weekly notice. I can check that against a calendar and fix mistakes before anyone reads them. When the workflow is tested and the team trusts it, we can look at something bigger.", points:["Says that big problems often have costly mistakes","Suggests a small task that comes back","Mentions something reliable to check against"]}
    ],
    apply:{intro:"Decide which task you will use for the rest of the unit. A ready-made setting is just as good as your own.",
@@ -217,26 +217,26 @@ ICA.addUnit({
       {table:[["Label","Use it when","Example"],["**Person**","The step needs judgment, contact with people, or responsibility","Phone a group leader about a missing time"],["**Plain tool**","The step is the same every time","A template, a formula, an email that sends itself on Friday"],["**AI drafts, person checks**","The step makes new text from material you already have, and you can check it","Turn a message into a bulletin entry"]]},
       "There is no label “AI” alone. When AI produces something in your workflow, a person checks it before anyone depends on it."
     ]},
-    {h:"Example: Kwame’s map", body:[
-      "Kwame’s bulletin has eight steps. Only one of them is a job for AI.",
-      {fig:'<svg viewBox="0 0 340 416"><defs><marker id="t5u7a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-rose" x="10" y="6" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="28">1 Collect the leaders’ messages</text><rect class="d-rose" x="10" y="52" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="74">2 Take out names and numbers</text><rect class="d-panel" x="10" y="98" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="120">3 Paste into the saved request</text><rect class="d-gold" x="10" y="144" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="166">4 Draft the entries</text><rect class="d-rose" x="10" y="190" width="320" height="34" rx="8" stroke-width="4"/><text x="24" y="212">5 ✋ Check with the calendar</text><rect class="d-rose" x="10" y="236" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="258">6 Phone leaders about gaps</text><rect class="d-rose" x="10" y="282" width="320" height="34" rx="8" stroke-width="4"/><text x="24" y="304">7 ✋ Read it all and approve</text><rect class="d-panel" x="10" y="328" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="350">8 Send on Friday at noon</text><path class="d-ink" d="M170 40 V50" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 86 V96" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 132 V142" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 178 V188" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 224 V234" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 270 V280" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 316 V326" stroke-width="2" marker-end="url(#t5u7a2)"/><rect class="d-rose" x="10" y="382" width="18" height="18" rx="4" stroke-width="2"/><text x="34" y="396">Person</text><rect class="d-panel" x="108" y="382" width="18" height="18" rx="4" stroke-width="2"/><text x="132" y="396">Plain tool</text><rect class="d-gold" x="220" y="382" width="18" height="18" rx="4" stroke-width="2"/><text x="244" y="396">AI drafts</text></svg>', alt:"Kwame’s map with eight steps. Person: collect messages, take out names and numbers, check with the calendar, phone leaders about gaps, read it all and approve. Plain tool: paste into the saved request, send on Friday at noon. AI drafts: draft the entries. Steps 5 and 7 are human checkpoints.", cap:"Five steps for a person, two for plain tools, one for AI. The hands show the checkpoints."},
+    {h:"Model project: the bulletin map", body:[
+      "**Model project (invented example): a library’s weekly events bulletin.** Every week, an events organizer turns group leaders’ messages into short event entries for about 400 readers. The task has eight steps. Only one of them is a job for AI.",
+      {fig:'<svg viewBox="0 0 340 416"><defs><marker id="t5u7a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-rose" x="10" y="6" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="28">1 Collect the leaders’ messages</text><rect class="d-rose" x="10" y="52" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="74">2 Take out names and numbers</text><rect class="d-panel" x="10" y="98" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="120">3 Paste into the saved request</text><rect class="d-gold" x="10" y="144" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="166">4 Draft the entries</text><rect class="d-rose" x="10" y="190" width="320" height="34" rx="8" stroke-width="4"/><text x="24" y="212">5 ✋ Check with the calendar</text><rect class="d-rose" x="10" y="236" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="258">6 Phone leaders about gaps</text><rect class="d-rose" x="10" y="282" width="320" height="34" rx="8" stroke-width="4"/><text x="24" y="304">7 ✋ Read it all and approve</text><rect class="d-panel" x="10" y="328" width="320" height="34" rx="8" stroke-width="2"/><text x="24" y="350">8 Send on Friday at noon</text><path class="d-ink" d="M170 40 V50" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 86 V96" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 132 V142" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 178 V188" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 224 V234" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 270 V280" stroke-width="2" marker-end="url(#t5u7a2)"/><path class="d-ink" d="M170 316 V326" stroke-width="2" marker-end="url(#t5u7a2)"/><rect class="d-rose" x="10" y="382" width="18" height="18" rx="4" stroke-width="2"/><text x="34" y="396">Person</text><rect class="d-panel" x="108" y="382" width="18" height="18" rx="4" stroke-width="2"/><text x="132" y="396">Plain tool</text><rect class="d-gold" x="220" y="382" width="18" height="18" rx="4" stroke-width="2"/><text x="244" y="396">AI drafts</text></svg>', alt:"A map of the library bulletin with eight steps. Person: collect messages, take out names and numbers, check with the calendar, phone leaders about gaps, read it all and approve. Plain tool: paste into the saved request, send on Friday at noon. AI drafts: draft the entries. Steps 5 and 7 are human checkpoints.", cap:"Five steps for a person, two for plain tools, one for AI. The hands show the checkpoints."},
       "The raised hands are **[[human-checkpoint|human checkpoints]]**: points where the work stops until a person has checked it and said yes. Nothing goes to 400 readers before step 7."
     ]},
     {h:"What stays human", body:[
       "Which steps should you keep, even if a tool offers to do them? These four kinds are a good start.",
-      {table:[["Keep it human when the step…","Because","In Kwame’s map"],["decides something about a person","The person may need a reason, and a way to object","Which groups get a room (not in this workflow at all)"],["needs contact or care","People notice who took the time to call","Phoning a leader whose event is unclear"],["handles private details","You must see them to take them out","Cleaning the messages"],["puts your name on the result","Someone must answer for it (Unit 3, Lesson 1)","Approving the bulletin"]]},
+      {table:[["Keep it human when the step…","Because","In the bulletin map"],["decides something about a person","The person may need a reason, and a way to object","Which groups get a room (not in this workflow at all)"],["needs contact or care","People notice who took the time to call","Phoning a leader whose event is unclear"],["handles private details","You must see them to take them out","Cleaning the messages"],["puts your name on the result","Someone must answer for it (Unit 3, Lesson 1)","Approving the bulletin"]]},
       "Sometimes a tool *could* do the step, but you want to keep it. A step can also be good practice for your own skills (Unit 6, Lesson 5, {{keeping-skills-with-ai}})."
     ]},
-    {h:"Your turn 1: map Amina’s leaflet", body:[
+    {h:"Your turn 1: map a clinic leaflet", body:[
       {h:"Your turn 1"},
-      "Amina Yusuf works at the front desk of a small clinic. The clinic’s nurse has approved a leaflet about preparing for a blood test. Patients say that it is hard to read. Amina wants a version in plainer words. It contains no patient details.",
+      "**Practice case (invented):** a small clinic has a leaflet about preparing for a blood test. The clinic’s nurse has approved it, but patients say that it is hard to read. The front-desk coordinator wants a version in plainer words. The leaflet contains no patient details.",
       "Label each step: **Person**, **Plain tool**, or **AI drafts, person checks**. Then mark the checkpoints.",
       {ol:["Find the latest approved leaflet.","Rewrite it in plainer words.","Compare every number and every “do not” with the approved leaflet.","Confirm that the new version is medically correct.","Print 100 copies.","Answer a patient who asks, “Should I stop taking my own tablets before the test?”"]},
       "Our map is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {table:[["Step","Label","Why"],["1. Find the leaflet","Person","An old version would spoil everything after it"],["2. Rewrite","AI drafts, person checks","It makes new text from approved text"],["3. Compare","Person ✋","Amina can do this: it needs care, not medical training"],["4. Confirm","Person ✋","Only the nurse can do this"],["5. Print","Plain tool","The same every time"],["6. Answer the patient","Person","It is about one person’s health, so it goes to the nurse"]]},
-      "Steps 3 and 4 are both checks, but they need different people. Amina can see that “8 hours” has become “a few hours”. The nurse can see that a sentence is medically wrong."
+      {table:[["Step","Label","Why"],["1. Find the leaflet","Person","An old version would spoil everything after it"],["2. Rewrite","AI drafts, person checks","It makes new text from approved text"],["3. Compare","Person ✋","The coordinator can do this: it needs care, not medical training"],["4. Confirm","Person ✋","Only the nurse can do this"],["5. Print","Plain tool","The same every time"],["6. Answer the patient","Person","It is about one person’s health, so it goes to the nurse"]]},
+      "Steps 3 and 4 are both checks, but they need different people. The coordinator can see that “8 hours” has become “a few hours”. The nurse can see that a sentence is medically wrong."
     ]},
     {h:"A checkpoint that works", body:[
       "“A human checks it” sounds safe. But remember Unit 3, Lesson 5: in one experiment, even very experienced radiologists often followed wrong suggestions on a screen. This is called {{automation-bias-explained|automation bias}}. A person in the process is not enough. The checkpoint has to help that person see a mistake.",
@@ -254,8 +254,8 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. Finish the repair and fill in the job sheet. **Person** (mechanic)\n2. Copy the notes without the customer’s name or phone number. **Person**\n3. Paste them into the saved request. **Plain tool**\n4. Draft the message. **AI drafts, person checks**\n5. ✋ Compare the message with the job sheet: work done, work refused, price. **Person** (the mechanic who did the repair)\n6. Add the customer’s name and send. **Person**\n7. If the customer has a question, phone them. **Person**", label:"Model map: Mateo’s repair messages (setting A)"},
-      "The mechanic who did the repair does the check. Mateo first planned to check every message himself. But he hadn’t seen the bikes, so he had nothing to compare with except the sheet.",
+      {ex:"1. Finish the repair and fill in the job sheet. **Person** (mechanic)\n2. Copy the notes without the customer’s name or phone number. **Person**\n3. Paste them into the saved request. **Plain tool**\n4. Draft the message. **AI drafts, person checks**\n5. ✋ Compare the message with the job sheet: work done, work refused, price. **Person** (the mechanic who did the repair)\n6. Add the customer’s name and send. **Person**\n7. If the customer has a question, phone them. **Person**", label:"Model map: a bike shop’s repair messages (setting A, invented)"},
+      "The mechanic who did the repair does the check. Why not the owner? The owner hasn’t worked on the bike, and would have nothing to compare with except the sheet. The mechanic also remembers the job.",
       "Now look at your map. Is there a checkpoint before the first step you can’t undo? Does the checker have a source, and the power to stop?"
     ]},
     {h:"Where you’ll see this", body:[
@@ -274,7 +274,7 @@ ICA.addUnit({
       {t:"Send the opening hours to every new member", b:1, why:"The text doesn’t change. An automatic email with a fixed text is enough."},
       {t:"Choose which volunteer leads the new tour", b:0, why:"This is a decision about people. They may want to know the reason."},
       {t:"Draft a summary of 60 visitor comments that contain no names", b:2, why:"This is useful for a first draft, and a person can compare it with the comments."}]},
-    {id:"t5u7-l2-x2", after:2, type:"order", q:"Put these steps of Kwame’s map in order.", items:[
+    {id:"t5u7-l2-x2", after:2, type:"order", q:"Put these steps of the library’s bulletin map in order.", items:[
       {t:"Take out names and phone numbers", why:"Private details come out before the tool sees anything."},
       {t:"Paste the messages into the saved request", why:"The messages are clean now, so they can go in."},
       {t:"Draft the entries", why:"The AI tool does its one job."},
@@ -297,11 +297,11 @@ ICA.addUnit({
       {t:"Use AI for the design step as well as the draft step", why:"This saves time perhaps, but the check still comes too late."},
       {t:"Move the reading to before printing", ok:true, why:"Printing is the first step that is hard to undo, so the check belongs before it."},
       {t:"Print fewer copies, so that there are fewer mistakes to correct", why:"Each copy would still have the same mistake."}]},
-    {id:"t5u7-l2-x6", after:5, type:"mcq", q:"Amina compares the new leaflet with the approved one and finds no lost numbers. Why does the nurse still need to read it?", options:[
+    {id:"t5u7-l2-x6", after:5, type:"mcq", q:"A clinic’s front-desk coordinator compares a new, plainer leaflet with the approved one and finds no lost numbers. Why does the nurse still need to read it?", options:[
       {t:"Two checks are always better than one check", why:"A second check that looks for the same thing adds little. This one looks for something different."},
-      {t:"The nurse writes better plain English than Amina", why:"Perhaps, or perhaps not. The nurse’s check is about medicine, not style."},
-      {t:"Amina may have been too busy to do the comparison well", why:"If that were true, the answer would be more time for Amina."},
-      {t:"A sentence can keep every number and still be medically wrong", ok:true, why:"The nurse can judge the meaning. Amina’s comparison can’t show that."}]},
+      {t:"The nurse writes better plain English than the coordinator", why:"Perhaps, or perhaps not. The nurse’s check is about medicine, not style."},
+      {t:"The coordinator may have been too busy to compare well", why:"If that were true, the answer would be more time for the coordinator."},
+      {t:"A sentence can keep every number and still be medically wrong", ok:true, why:"The nurse can judge the meaning. A comparison of numbers can’t show that."}]},
     {id:"t5u7-l2-x7", after:6, type:"explain", q:"Your manager says, “Don’t worry, there’s a human in the process.” Which questions would you ask to find out if the checkpoint is real? Explain why.", size:"3–5 sentences", model:"I would ask who the person is and what they compare the text with. If they only see the AI’s text, they can’t find a wrong date. I would also ask how much time they have, and whether they can stop the work if something is wrong. Finally, I would ask how we know that the check was done. Without these things, the person is there only in name.", points:["Asks who checks","Asks what they compare it with","Asks about time or the power to say no","Explains why at least one of these matters"]}
    ],
    apply:{intro:"Add the second part of your guide: the map.",
@@ -348,15 +348,15 @@ ICA.addUnit({
       "If your workplace has an AI policy, start there. Your rules can be stricter than the policy, never looser. Unit 4, Lesson 4 shows how to read one ({{reading-an-ai-policy}})."
     ]},
     {h:"Rules for what goes in", body:[
-      "Unit 4 explained what never to paste ({{what-not-to-paste}}). For a workflow, you decide it once and write it down. Here is one message to Kwame, before and after his rule.",
-      {ex:"Hi Kwame! Rosa Lindqvist here, 555-0142. Chess evening is on again next Friday at 6:30, Room 2. Under-8s need an adult with them. My hip operation is on the 20th, so Ivo will open the room that week.", label:"The message (invented)"},
-      {ex:"Chess evening is on again next Friday at 6:30, Room 2. Under-8s need an adult with them.", label:"What the tool sees"},
-      "The names, the phone number and the news about Rosa’s health are gone. The entry doesn’t need them. The condition about young children stays, because readers need it.",
-      "Kwame does one more thing. He uses only the tool and the account that the library has approved (Unit 4, Lesson 3)."
+      "Unit 4 explained what never to paste ({{what-not-to-paste}}). For a workflow, you decide it once and write it down. Look at the **model project (invented example): a library’s weekly events bulletin**. An events organizer uses AI to draft entries from group leaders’ messages. Here is one message, before and after the rule.",
+      {ex:"Hi! This is [full name], [phone number]. Chess evening is on again next Friday at 6:30, Room 2. Under-8s need an adult with them. My hip operation is on the 20th, so [first name] will open the room that week.", label:"Invented example: the message"},
+      {ex:"Chess evening is on again next Friday at 6:30, Room 2. Under-8s need an adult with them.", label:"Invented example: what the tool sees"},
+      "The names, the phone number and the news about the leader’s health are gone. The entry doesn’t need them. The condition about young children stays, because readers need it.",
+      "One more rule belongs here: use only the tool and the account that your workplace has approved (Unit 4, Lesson 3)."
     ]},
     {h:"Your turn 1: from wishes to rules", body:[
       {h:"Your turn 1"},
-      "Dilnoza Karimova writes a reminder for parents every Monday (setting B). Her notes contain three wishes. Turn each one into a rule that a coworker could follow, and that you could see was followed.",
+      "**Practice case (invented):** a language school sends parents a reminder every Monday, made from the week’s calendar (setting B). The office manager’s notes contain three wishes. Turn each one into a rule that a coworker could follow, and that you could see was followed.",
       {ol:["“Protect the children’s privacy.”","“Check the reminder carefully.”","“Stop if the tool acts strangely.”"]},
       "Models are at the start of the next part."
     ]},
@@ -366,16 +366,16 @@ ICA.addUnit({
     ]},
     {h:"Rules for what comes back", body:[
       "You can’t check everything with the same care. If you try, you get tired and check nothing well. Unit 3 gave you the three-minute check ({{three-minute-ai-check}}). Now decide which parts of *your* text need the most care. Ask: what happens if this is wrong?",
-      {table:[["If it is wrong…","How much to check","In Kwame’s bulletin"],["Someone loses time or money, or could be hurt","Every one, against the source","Dates, times, places, prices, conditions"],["Someone is confused, but can ask","Every one, with a quick read","Order of events, who to contact"],["It only sounds a little odd","One read at the end","Tone, word choice"]]},
+      {table:[["If it is wrong…","How much to check","In the library’s bulletin"],["Someone loses time or money, or could be hurt","Every one, against the source","Dates, times, places, prices, conditions"],["Someone is confused, but can ask","Every one, with a quick read","Order of events, who to contact"],["It only sounds a little odd","One read at the end","Tone, word choice"]]},
       "Give conditions special attention. Look for small words in the original: *not, only, except, must, unless, until*. Summaries often lose them (Unit 5, Lesson 3, {{ai-summaries-exceptions}}). Then look the other way: is there anything in the draft that is **not** in the original?"
     ]},
     {h:"Rules for stopping", body:[
       "A stop rule says when to put the tool away and do the job the old way. It is hard to decide this at 11:50 with a deadline at noon. So decide now. A good stop rule has a number or a clear event in it.",
       {list:["**Too many mistakes:** “3 or more of the 8 entries are wrong.”","**Not enough time to check:** “It’s Thursday, 4 p.m., and I haven’t started the check.”","**The wrong kind of material:** “The message is a complaint, or it is about someone’s health.”","**The tool changes or fails:** “No answer after two tries.”"]},
-      "Every stop rule needs the other half: what to do instead. In MASAI, it was “two radiologists read it”. For Kwame, it is “write the entries by hand from last week’s bulletin”."
+      "Every stop rule needs the other half: what to do instead. In MASAI, it was “two radiologists read it”. In the model project, it is “write the entries by hand from last week’s bulletin”."
     ]},
-    {h:"Example: Kwame’s rule card", body:[
-      {ex:"**Going in**\n1. Delete every name, phone number and email address.\n2. Delete anything about a person’s health, family or money.\n3. Use only the library’s approved tool and account.\n\n**Coming back**\n4. Compare every date, time and place with the booking calendar.\n5. Compare every entry with the original message: all conditions are there, and nothing was added.\n6. Put your initials next to each entry.\n\n**Stop, and write by hand, if**\n7. three or more entries are wrong, or the check hasn’t started by Thursday at 4 p.m.\n8. the message is a complaint or is about a person. Kwame answers those himself.\n\n**Tell readers**\n“An AI tool helped to draft these entries. Library staff checked each one.”", label:"Kwame’s rule card, first version"},
+    {h:"Model project: the rule card", body:[
+      {ex:"**Going in**\n1. Delete every name, phone number and email address.\n2. Delete anything about a person’s health, family or money.\n3. Use only the library’s approved tool and account.\n\n**Coming back**\n4. Compare every date, time and place with the booking calendar.\n5. Compare every entry with the original message: all conditions are there, and nothing was added.\n6. Put your initials next to each entry.\n\n**Stop, and write by hand, if**\n7. three or more entries are wrong, or the check hasn’t started by Thursday at 4 p.m.\n8. the message is a complaint or is about a person. The events organizer answers those.\n\n**Tell readers**\n“An AI tool helped to draft these entries. Library staff checked each one.”", label:"Model project (invented example): the library’s rule card, first version"},
       "The last line is an AI use note (Unit 4, Lesson 6, {{ai-at-work-disclosure}}). It may be printed only if the second sentence is true.",
       "Eight rules are enough. A long card is read once and then forgotten."
     ]},
@@ -385,7 +385,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"**Going in**\n1. Copy only what each person can do or bring. No names, no phone numbers.\n2. Leave out all reasons for not coming.\n\n**Coming back**\n3. Compare the date, time, meeting place and tools with the organizer’s plan.\n4. Check that nobody has been promised anything new, such as lunch.\n\n**Stop, and write by hand, if**\n5. the notice still has a mistake after two tries.\n\n**Tell readers**\nNo note needed: the group agreed that the organizer may use AI for drafts.", label:"Model rule card (setting C, neighbors’ group)"},
+      {ex:"**Going in**\n1. Copy only what each person can do or bring. No names, no phone numbers.\n2. Leave out all reasons for not coming.\n\n**Coming back**\n3. Compare the date, time, meeting place and tools with the organizer’s plan.\n4. Check that nobody has been promised anything new, such as lunch.\n\n**Stop, and write by hand, if**\n5. the notice still has a mistake after two tries.\n\n**Tell readers**\nNo note needed: the group agreed that the organizer may use AI for drafts.", label:"Model rule card (setting C, neighbors’ group, invented)"},
       "Test your own card. For each rule, ask: could another person see whether I followed it? Does each stop rule say what to do instead?"
     ]},
     {h:"Where you’ll see this", body:[
@@ -404,12 +404,12 @@ ICA.addUnit({
       {t:"“Make sure that the quality is high.”", b:0, why:"It doesn’t say what quality means, or how to check it."},
       {t:"“If the tool gives no answer twice, use the paper form.”", b:1, why:"It has a clear event and says what to do instead."},
       {t:"“Respect people’s data.”", b:0, why:"It is a good value, but a coworker still doesn’t know what to delete."}]},
-    {id:"t5u7-l3-x2", after:3, type:"spot", q:"Kwame gets this message. Tap everything that he must take out before he pastes it into an AI tool.", ask:"must come out", parts:[
-      "Hello, this is ",{t:"Ana Petrova", flag:true, why:"A name is not needed for the entry."},
+    {id:"t5u7-l3-x2", after:3, type:"spot", q:"A library’s events organizer gets this message for the bulletin. The words in brackets stand for real details. Tap everything that must come out before the message goes into an AI tool.", ask:"must come out", parts:[
+      "Hello, this is ",{t:"[full name]", flag:true, why:"A name is not needed for the entry."},
       " from the ",{t:"reading group", flag:false, why:"Readers need to know which group it is."},
-      " (",{t:"555-0178", flag:true, why:"A phone number identifies a person, and readers don’t need it."},
+      " (",{t:"[phone number]", flag:true, why:"A phone number identifies a person, and readers don’t need it."},
       "). We’re moving to ",{t:"Thursday, March 19, at 5 p.m., Room 1", flag:false, why:"This is the main fact of the entry."},
-      ", because ",{t:"my son has an exam on Wednesday", flag:true, why:"This is family news. Rule 2 on Kwame’s card covers it."},
+      ", because ",{t:"my son has an exam on Wednesday", flag:true, why:"This is family news. Rule 2 on the library’s card covers it."},
       ". ",{t:"New readers are welcome", flag:false, why:"This is useful for readers."},
       ", but ",{t:"please read chapter 1 first", flag:false, why:"This is a condition, and it must not be lost."},"."]},
     {id:"t5u7-l3-x3", after:6, type:"match", q:"Match each part of a restaurant’s AI-drafted menu with the check it needs.", pairs:[
@@ -422,12 +422,12 @@ ICA.addUnit({
       {t:"“Stop whenever you feel unsure, and talk about it at the next team meeting.”", why:"Feelings differ, and the work has to go out before the next meeting."},
       {t:"“If 2 of the 10 replies have a wrong price, answer all 10 by hand.”", ok:true, why:"It has a number, and it says what to do instead."},
       {t:"“Never stop halfway, because then two different styles would be mixed.”", why:"Wrong facts are a bigger problem than mixed styles."}]},
-    {id:"t5u7-l3-x5", after:8, type:"mcq", q:"It’s Friday morning. Kwame was ill, and nobody compared the entries with the calendar. What should happen to the note “Library staff checked each one”?", options:[
+    {id:"t5u7-l3-x5", after:8, type:"mcq", q:"It’s Friday morning at the library. The events organizer was ill, and nobody compared the entries with the calendar. What should happen to the note “Library staff checked each one”?", options:[
       {t:"Keep it, since staff normally check the entries every week", why:"Readers will read it as a fact about this week, and this week it is false."},
       {t:"Take it out and send the bulletin on time, without any note", why:"Now the readers have an unchecked text and don’t know it."},
       {t:"Change it to “Some mistakes are possible” and send it", why:"A warning doesn’t replace the check. People may still come on the wrong day."},
       {t:"Do the check first, or use the stop rule and write by hand", ok:true, why:"The note may be printed only when it is true. The stop rule was written for a day like this."}]},
-    {id:"t5u7-l3-x6", after:5, type:"mcq", q:"Dilnoza’s rule says, “Copy only the class, day, time and room.” Why is this safer than a list of things to leave out?", options:[
+    {id:"t5u7-l3-x6", after:5, type:"mcq", q:"A language school’s rule says, “Copy only the class, day, time and room.” Why is this safer than a list of things to leave out?", options:[
       {t:"Anything new or unexpected stays out automatically", ok:true, why:"A list of forbidden things always misses something. A short list of allowed things doesn’t have this problem."},
       {t:"It is shorter, and AI tools give better answers to short texts", why:"Length is not the point here. The rule protects the children’s information."},
       {t:"Parents can read the rule and agree to it more easily", why:"That may be true, but it isn’t what makes the rule safer."},
@@ -475,14 +475,15 @@ ICA.addUnit({
     ]},
     {h:"The pass bar", body:[
       "A [[ai-pass-bar|pass bar]] says what “good enough” means. Write it before the first test. If you wait, you will be tempted to say that whatever you got is fine.",
-      {ex:"1. After my check, the final bulletin has **no** wrong or missing facts.\n2. In the final test, no more than **2 of 24** drafts need a correction.\n3. The whole job, with cleaning and checking, takes **less than 2 hours**.", label:"Kwame’s pass bar"},
+      "Here is the bar for the **model project (invented example): a library’s weekly events bulletin**. AI drafts entries from group leaders’ messages, and the events organizer checks them against the booking calendar.",
+      {ex:"1. After my check, the final bulletin has **no** wrong or missing facts.\n2. In the final test, no more than **2 of 24** drafts need a correction.\n3. The whole job, with cleaning and checking, takes **less than 2 hours**.", label:"Model project (invented example): the pass bar"},
       "Line 3 includes cleaning and checking. A draft that appears in ten seconds is not a job done in ten seconds (Unit 6, Lesson 2, {{hidden-costs-of-ai}})."
     ]},
-    {h:"Your turn 1: Kwame’s first round", body:[
+    {h:"Your turn 1: the first round", body:[
       {h:"Your turn 1"},
-      "Kwame takes three old weeks, with 24 entries. Here are three of the cleaned messages. They arrived on Thursday, March 5.",
-      {ex:"A. Chess evening is on again next Friday at 6:30, Room 2. Under-8s need an adult with them.\nB. Story time is Tuesdays at 10, as always, but no session on the 17th.\nC. Repair afternoon, Saturday the 14th, 1 to 4, main hall. Bring small electrical things, but no microwaves.", label:"Three messages"},
-      {ex:"Write bulletin entries from these messages. Make them friendly.", label:"The request"},
+      "The library’s first round uses three old weeks, with 24 entries. Here are three of the cleaned messages. They arrived on Thursday, March 5.",
+      {ex:"A. Chess evening is on again next Friday at 6:30, Room 2. Under-8s need an adult with them.\nB. Story time is Tuesdays at 10, as always, but no session on the 17th.\nC. Repair afternoon, Saturday the 14th, 1 to 4, main hall. Bring small electrical things, but no microwaves.", label:"Invented example: three messages"},
+      {ex:"Write bulletin entries from these messages. Make them friendly.", label:"Invented example: the request"},
       {ex:"**Chess Evening:** Join us on Friday, March 6, at 6:30 p.m. in Room 2! Players of all ages are welcome.\n**Story Time:** Come and enjoy a story every Tuesday at 10 a.m.!\n**Repair Afternoon:** Saturday, March 14, 1–4 p.m., main hall. Bring your small electrical items. The hall is fully wheelchair accessible.", label:"Sample AI answer (written for this lesson)"},
       "The booking calendar says that chess is on Friday, **March 13**. Find five problems in the draft. For each one, write: wrong, lost or invented."
     ]},
@@ -491,11 +492,11 @@ ICA.addUnit({
       "Every sentence is friendly and clear. That is why the mistakes are easy to miss. The last one could be the worst. Imagine that a person in a wheelchair comes to an event because of a sentence that nobody checked."
     ]},
     {h:"Find the cause, change one thing", body:[
-      "In the first round, 6 of the 24 entries needed a correction. Kwame doesn’t ask, “Is this tool good or bad?” He asks where each problem started.",
+      "In the first round, 6 of the 24 entries needed a correction. At this point, “Is this tool good or bad?” is not a useful question. Ask where each problem started.",
       {table:[["What you see","Likely cause","What to change"],["Conditions are lost, details are added","The request says “friendly” and nothing about facts","The request: “Keep every condition. Add nothing.” (Unit 2, {{clear-ai-requests}})"],["Wrong date from “next Friday”","The material is unclear, even for people","The cleaning step: write full dates"],["Mistakes in the draft are not noticed","The check is too fast or has no source","The checkpoint (Lesson 2)"],["The same mistake after three changes","The tool isn’t good at this job","The plan: a template, or a person"]]},
-      "He changes **one thing** at a time. If you change three things and the result is better, you don’t know which one helped.",
+      "Change **one thing** at a time. If you change three things and the result is better, you don’t know which one helped. Here are the library’s three rounds.",
       {table:[["Round","What changed","Needed a correction"],["1","Nothing yet","6 of 24"],["2","The request: “Use only the facts in the message. Keep every condition. If something is missing, write [ASK].”","2 of 24, both with wrong dates"],["3, final test","The cleaning step: full dates only. **Three new old weeks**","1 of 24"]]},
-      "In round 3, one entry lost “bring your own cup”. Kwame found it when he compared the entry with the message. The job took 80 minutes: 25 to collect and clean, 5 for the draft, 35 to check, and 15 to phone leaders and finish. The workflow passes all three lines."
+      "In round 3, one entry lost “bring your own cup”. The organizer found it by comparing the entry with the message. The job took 80 minutes: 25 to collect and clean, 5 for the draft, 35 to check, and 15 to phone leaders and finish. The workflow passes all three lines."
     ]},
     {h:"When the answer is “don’t use it”", body:[
       "Sometimes the final test fails. Then you have learned something useful for the price of a few hours. Write down the reason, so that nobody has to repeat the test next month. “We tried it, and the template is better” is a good result.",
@@ -504,18 +505,18 @@ ICA.addUnit({
     ]},
     {h:"The failure plan", body:[
       "A test makes mistakes less likely. It doesn’t remove them. A **[[failure-plan|failure plan]]** says what you will do when one gets through. It answers four questions.",
-      {table:[["Question","Kwame’s answer"],["How will we notice?","A reader or a leader tells us. The front desk knows to pass it on at once"],["Who can stop it?","Kwame or the front-desk lead. They don’t need to ask anyone"],["How do we do the job without AI?","From last week’s bulletin, by hand. A copy of the blank form is in the shared folder"],["How do we put it right?","Send a short correction the same day, phone the leader, write one line in the log"]]},
+      {table:[["Question","Model project: the library’s answer"],["How will we notice?","A reader or a leader tells us. The front desk knows to pass it on at once"],["Who can stop it?","The events organizer or the front-desk lead. They don’t need to ask anyone"],["How do we do the job without AI?","From last week’s bulletin, by hand. A copy of the blank form is in the shared folder"],["How do we put it right?","Send a short correction the same day, phone the leader, write one line in the log"]]},
       "The log is important. One wrong date is a mistake. Three wrong dates in a month is a cause that you haven’t found yet."
     ]},
     {h:"Your turn 2: a failure plan", body:[
       {h:"Your turn 2"},
-      "Dilnoza’s Monday reminder has gone to 60 parents. At 9:15, a father phones. The reminder says Room 4 for the 4 p.m. class, but the class is in Room 14. Write Dilnoza’s failure plan as answers to the four questions. Then write the correction message in two or three sentences.",
+      "**Practice case (invented):** a language school’s office manager uses AI to draft a Monday reminder from the school calendar. Today it has gone to 60 parents. At 9:15, a father phones. The reminder says Room 4 for the 4 p.m. class, but the class is in Room 14. Write the school’s failure plan as answers to the four questions. Then write the correction message in two or three sentences.",
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {list:["**Notice:** parents phone or write to the office. Whoever answers tells Dilnoza at once.","**Stop:** Dilnoza or the school’s director can stop the AI drafts.","**Without AI:** she changes last week’s reminder by hand, next to the calendar.","**Put it right:** a correction to all 60 parents, a sign on the door of Room 4, one line in the log."]},
+      {list:["**Notice:** parents phone or write to the office. Whoever answers tells the office manager at once.","**Stop:** the office manager or the school’s director can stop the AI drafts.","**Without AI:** the office manager changes last week’s reminder by hand, next to the calendar.","**Put it right:** a correction to all 60 parents, a sign on the door of Room 4, one line in the log."]},
       {ex:"Correction: today’s 4 p.m. class is in **Room 14**, not Room 4. We made a mistake in this morning’s reminder, and we are sorry. Everything else in it is correct.", label:"Model correction"},
-      "The message gives the right fact first and says “we made a mistake”. It doesn’t say “the AI made a mistake”. The school sent the reminder, so the school answers for it. The last sentence may be sent only after she has checked the rest again."
+      "The message gives the right fact first and says “we made a mistake”. It doesn’t say “the AI made a mistake”. The school sent the reminder, so the school answers for it. The last sentence may be sent only after someone has checked the rest again."
     ]},
     {h:"Where you’ll see this", body:[
       {list:["**In software:** a “beta” version is a test with real users who know that it is a test.","**At home:** you try a new recipe on an ordinary evening, not on the day of the wedding.","**In news reports:** “The system was 95% accurate.” Ask: on which cases, who counted, and what happened to the other 5%?"]}
@@ -544,13 +545,13 @@ ICA.addUnit({
       ["Drafts are three paragraphs long, but you need two lines","The request: say how long, and show one example","The request didn’t mention length."],
       ["The draft was wrong, and the checker approved it","The checkpoint: give the checker a source and time","The mistake was visible to someone who compared."],
       ["Four different changes haven’t helped","The plan: use a template or a person","This job may not suit the tool."]]},
-    {id:"t5u7-l4-x4", after:5, type:"number", q:"Mateo tests his workflow on 40 old repair notes. Seven of the messages need a correction. What percentage is that?", answer:17.5, tol:0.6, unit:"%", why:"7 ÷ 40 × 100 = **17.5%**. His pass bar is 5%, which is 2 of 40, so he is not ready yet.", wrongs:[{v:82.5, tol:0.6, why:"That is the share of messages that were correct."},{v:7, tol:0.1, why:"That is the number of messages, not the percentage. Divide it by 40."},{v:5.7, tol:0.1, why:"You divided 40 by 7. Divide the part by the total."}], hint2:"Divide the messages with a mistake by all the messages, then multiply by 100."},
-    {id:"t5u7-l4-x5", after:5, type:"mcq", q:"After two rounds of changes, Tarek’s request works perfectly on the ten old notes he has been using. What should he do next?", options:[
-      {t:"Start using it for all customers, because ten out of ten is a perfect score", why:"He changed the request to fit these ten notes. He doesn’t know yet how it works on others."},
+    {id:"t5u7-l4-x4", after:5, type:"number", q:"A bike shop tests its workflow on 40 old repair notes. Seven of the messages need a correction. What percentage is that?", answer:17.5, tol:0.6, unit:"%", why:"7 ÷ 40 × 100 = **17.5%**. If the shop’s pass bar is 5%, which is 2 of 40, the workflow is not ready yet.", wrongs:[{v:82.5, tol:0.6, why:"That is the share of messages that were correct."},{v:7, tol:0.1, why:"That is the number of messages, not the percentage. Divide it by 40."},{v:5.7, tol:0.1, why:"You divided 40 by 7. Divide the part by the total."}], hint2:"Divide the messages with a mistake by all the messages, then multiply by 100."},
+    {id:"t5u7-l4-x5", after:5, type:"mcq", q:"After two rounds of changes, your request works perfectly on the ten old notes you have been using. What should you do next?", options:[
+      {t:"Start using it for all customers, because ten out of ten is a perfect score", why:"You changed the request to fit these ten notes. You don’t know yet how it works on others."},
       {t:"Run it on the same ten notes again to be sure that the result is stable", why:"This shows whether the answers change, but it says nothing about new notes."},
-      {t:"Make the request longer, so that it covers more cases", why:"He would be guessing. A test shows which cases need work."},
-      {t:"Try it on old notes that he hasn’t used yet", ok:true, why:"New examples show whether it works in general."}]},
-    {id:"t5u7-l4-x6", after:7, type:"mcq", q:"A wrong start time in the bulletin was found an hour after sending. What belongs in the correction to readers?", options:[
+      {t:"Make the request longer, so that it covers more cases", why:"You would be guessing. A test shows which cases need work."},
+      {t:"Try it on old notes that you haven’t used yet", ok:true, why:"New examples show whether it works in general."}]},
+    {id:"t5u7-l4-x6", after:7, type:"mcq", q:"A library finds a wrong start time in its bulletin an hour after sending. What belongs in the correction to readers?", options:[
       {t:"The right time first, then a short apology", ok:true, why:"Readers need the right fact quickly. A short apology takes responsibility."},
       {t:"An explanation of how the AI tool produced the mistake", why:"Readers don’t need it, and it sounds as if nobody at the library is responsible."},
       {t:"A request to check all dates and times themselves in the future", why:"This gives the library’s job to its readers."},
@@ -598,35 +599,36 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 372"><rect class="d-panel" x="6" y="4" width="328" height="364" rx="12" stroke-width="2"/><rect class="d-lup" x="20" y="18" width="300" height="42" rx="8" stroke-width="2"/><text x="32" y="36">1 Purpose, owner, dates</text><text class="s" x="32" y="53">Lesson 1: task card</text><rect class="d-lup" x="20" y="68" width="300" height="42" rx="8" stroke-width="2"/><text x="32" y="86">2 Use it for / not for</text><text class="s" x="32" y="103">Lesson 1: four questions</text><rect class="d-gold" x="20" y="118" width="300" height="42" rx="8" stroke-width="2"/><text x="32" y="136">3 Steps, with ✋ checkpoints</text><text class="s" x="32" y="153">Lesson 2: map</text><rect class="d-rose" x="20" y="168" width="300" height="42" rx="8" stroke-width="2"/><text x="32" y="186">4 Never put in</text><text class="s" x="32" y="203">Lesson 3: rules going in</text><rect class="d-sage" x="20" y="218" width="300" height="42" rx="8" stroke-width="2"/><text x="32" y="236">5 Check, and stop if…</text><text class="s" x="32" y="253">Lesson 3: rules coming back, stop rules</text><rect class="d-sage" x="20" y="268" width="300" height="42" rx="8" stroke-width="2"/><text x="32" y="286">6 If something goes wrong</text><text class="s" x="32" y="303">Lesson 4: failure plan</text><rect class="d-soft" x="20" y="318" width="300" height="42" rx="8" stroke-width="2"/><text x="32" y="336">7 What we tell people</text><text class="s" x="32" y="353">Lesson 3: AI use note</text></svg>', alt:"A page with seven parts: purpose, owner and dates; use it for and not for; steps with checkpoints; never put in; check, and stop if; if something goes wrong; what we tell people. Each part comes from an earlier lesson in this unit.", cap:"Seven parts, one page. Each one comes from work you have done."},
       "Write for a coworker who is new, busy and alone. You are on vacation, and it is Thursday."
     ]},
-    {h:"Example: Kwame’s guide", body:[
-      {ex:"**Weekly events bulletin, with AI drafts**\n**Purpose:** turn group leaders’ messages into short, correct event entries.\n**Owner:** the events organizer. **If away:** the front-desk lead.\n**Last tested:** November 2026. **Next review:** February 2027, or sooner if the tool changes.\n\n**Use it for** regular group events.\n**Don’t use it for** complaints, room decisions, or news that the library is closing.\n\n**Every Thursday**\n1. Collect the messages. Delete everything on the “Never put in” list.\n2. Change dates like “next Friday” to full dates. Check the calendar.\n3. Paste the messages into the saved request (it’s in the shared folder). Use only the library’s approved tool and account.\n4. ✋ Compare each entry with the booking calendar **and** the message: date, time, place, every “not”, “only” and “must”. Nothing added? Write your initials.\n5. Phone the leader about anything marked [ASK].\n6. ✋ The owner reads the whole bulletin and approves it.\n7. Set it to go out on Friday at noon.\n\n**Never put in** names, phone numbers, email addresses, or anything about a person’s health, family or money.\n\n**Stop, and write by hand from last week’s bulletin, if** 3 or more entries are wrong, the tool fails twice, or the check hasn’t started by 4 p.m.\n\n**If a mistake goes out:** send a correction the same day, phone the group leader, and write one line in the log.\n\n**We tell readers:** “An AI tool helped to draft these entries. Library staff checked each one.”", label:"Example: a complete guide, ready to test"},
+    {h:"Model project: the finished guide", body:[
+      "This is the page that the library’s task card, map, rules and test lead to. Its reader is the front-desk lead, on a week when the events organizer is away.",
+      {ex:"**Weekly events bulletin, with AI drafts**\n**Purpose:** turn group leaders’ messages into short, correct event entries.\n**Owner:** the events organizer. **If away:** the front-desk lead.\n**Last tested:** November 2026. **Next review:** February 2027, or sooner if the tool changes.\n\n**Use it for** regular group events.\n**Don’t use it for** complaints, room decisions, or news that the library is closing.\n\n**Every Thursday**\n1. Collect the messages. Delete everything on the “Never put in” list.\n2. Change dates like “next Friday” to full dates. Check the calendar.\n3. Paste the messages into the saved request (it’s in the shared folder). Use only the library’s approved tool and account.\n4. ✋ Compare each entry with the booking calendar **and** the message: date, time, place, every “not”, “only” and “must”. Nothing added? Write your initials.\n5. Phone the leader about anything marked [ASK].\n6. ✋ Read the whole bulletin next to the calendar, and approve it. Only the owner, or the person who takes over, does this.\n7. Set it to go out on Friday at noon.\n\n**Never put in** names, phone numbers, email addresses, or anything about a person’s health, family or money.\n\n**Stop, and write by hand from last week’s bulletin, if** 3 or more entries are wrong, the tool fails twice, or the check hasn’t started by 4 p.m.\n\n**If a mistake goes out:** send a correction the same day, phone the group leader, and write one line in the log.\n\n**We tell readers:** “An AI tool helped to draft these entries. Library staff checked each one.”", label:"Model project (invented example): a library’s weekly events bulletin"},
       "All seven parts are here. The checkpoints say what to compare with. The guide names roles, not people, so it still works when someone changes jobs. Step 2 is there because of the test in Lesson 4."
     ]},
-    {h:"Your turn 1: repair Tarek’s guide", body:[
+    {h:"Your turn 1: repair a guide", body:[
       {h:"Your turn 1"},
-      "Tarek wrote a guide for the repair messages at the bike shop. He is proud of it, because it is short. Find four problems for a new coworker. Then rewrite steps 2 and 3.",
-      {ex:"**AI messages: how to**\n1. Take the repair notes and put them in the AI.\n2. Check that it’s good.\n3. Send it. If there’s a problem, ask Tarek.\n4. It’s really fast, so you can do lots!", label:"Tarek’s first guide"},
+      "**Practice case (invented):** a bike shop uses AI to turn repair notes into customer messages. A mechanic has written a guide, and it is certainly short. Find four problems for a new coworker. Then rewrite steps 2 and 3.",
+      {ex:"**AI messages: how to**\n1. Take the repair notes and put them in the AI.\n2. Check that it’s good.\n3. Send it. If there’s a problem, ask me.\n4. It’s really fast, so you can do lots!", label:"Invented example: the mechanic’s first guide"},
       "Our answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {list:["**Private details:** step 1 doesn’t say to take out the customer’s name and phone number.","**No source:** “Check that it’s good” doesn’t say what to compare with.","**One person knows everything:** what happens when Tarek is out on a test ride?","**No limits:** nothing says when to stop, or which messages need a phone call."]},
+      {list:["**Private details:** step 1 doesn’t say to take out the customer’s name and phone number.","**No source:** “Check that it’s good” doesn’t say what to compare with.","**One person knows everything:** what happens when the mechanic is out on a test ride?","**No limits:** nothing says when to stop, or which messages need a phone call."]},
       {ex:"2. ✋ Compare the draft with the job sheet: work done, work refused, price. Correct it, or write it yourself.\n3. Add the customer’s name and send it. If a customer is upset or asks about safety, don’t use AI: phone them.", label:"Model steps 2 and 3"}
     ]},
     {h:"Try it on a reader", body:[
       "You know what your guide means, so you can’t see its gaps. Ask someone who hasn’t read it. Unit 8 of Writing Craft teaches this in full ({{testing-with-readers}}). The US government’s plain language guide describes a simple method called [[paraphrase-testing|paraphrase testing]]: people read a part, and then say in their own words what it means. If they get it wrong, you change the text.",
       "That guide suggests 6 to 9 readers, for texts that many people will use. For one office page, borrow the idea in a small way: ask one or two people.",
       {ol:["Give them the page. Don’t explain anything.","Ask: “What would you do first? What next?”","Ask: “When would you stop?”","Don’t correct them. Write down where they hesitate or guess.","Fix the page, not the reader."]},
-      "Kwame asked Ingrid Lund, who sends him the food bank’s events. She read the page and asked, “What if the calendar is wrong? We moved our packing day by phone last month.” Kwame had no answer. Now step 5 has a second sentence: “If a leader changes a date, correct the calendar first.”"
+      {ex:"A group leader reads the library’s guide and asks, “What if the calendar is wrong? We moved our event by phone last month.” The guide has no answer. So step 5 gets a second sentence: “If a leader changes a date, correct the calendar first.”", label:"Model project (invented example): what one reader found"}
     ]},
-    {h:"A shorter example: Amina’s leaflet", body:[
-      "A guide can be shorter when the task is small. Amina’s clinic rewrites a leaflet only a few times a year.",
-      {ex:"**Plain-language leaflets, with AI drafts**\n**Purpose:** put an approved leaflet into plainer words.\n**Owner:** the front-desk coordinator. **If away:** wait, or use the approved leaflet. **Medical approval:** the clinic’s nurse, always.\n**Use it for** leaflets that the clinic has already approved. **Never for** a patient’s own question, results or letter.\n**Never put in** anything about a patient.\n1. Take the latest approved leaflet from the shared folder.\n2. Ask for a version in plainer words. Say: “Keep every number and every ‘do not’.”\n3. ✋ Coordinator: mark every number, time and “do not” in both versions. They must match.\n4. ✋ Nurse: read the new version next to the approved one, and sign it. No signature, no printing.\n**Stop if** the nurse finds a medical mistake. Go back to the approved leaflet.\n**If a wrong leaflet goes out:** collect the copies, tell the nurse at once, and phone the patients who took one, if the clinic knows who they are.\n**We tell patients:** “An AI tool helped to write this version. Our nurse checked it.”\n**Next review:** June 2027, or sooner if the tool or the approved leaflet changes.", label:"Example: a guide for a clinic"},
-      "Kwame accepts one or two mistakes in the drafts, because he can correct them. Amina’s page has a rule with no exceptions: the nurse *always* signs. More risk means stricter rules."
+    {h:"A shorter model: a clinic leaflet", body:[
+      "A guide can be shorter when the task is small. Imagine a clinic that puts an approved leaflet into plainer words only a few times a year.",
+      {ex:"**Plain-language leaflets, with AI drafts**\n**Purpose:** put an approved leaflet into plainer words.\n**Owner:** the front-desk coordinator. **If away:** wait, or use the approved leaflet. **Medical approval:** the clinic’s nurse, always.\n**Use it for** leaflets that the clinic has already approved. **Never for** a patient’s own question, results or letter.\n**Never put in** anything about a patient.\n1. Take the latest approved leaflet from the shared folder.\n2. Ask for a version in plainer words. Say: “Keep every number and every ‘do not’.”\n3. ✋ Mark every number, time and “do not” in both versions (coordinator). They must match.\n4. ✋ Read the new version next to the approved one, and sign it (nurse). No signature, no printing.\n**Stop if** the nurse finds a medical mistake. Go back to the approved leaflet.\n**If a wrong leaflet goes out:** collect the copies, tell the nurse at once, and phone the patients who took one, if the clinic knows who they are.\n**We tell patients:** “An AI tool helped to write this version. Our nurse checked it.”\n**Last tested:** November 2026. **Next review:** June 2027, or sooner if the tool or the approved leaflet changes.", label:"Model project (invented example): a clinic leaflet"},
+      "The library accepts one or two mistakes in the drafts, because the organizer can correct them. The clinic’s page has a rule with no exceptions: the nurse *always* signs. More risk means stricter rules."
     ]},
     {h:"Your final guide", body:[
       "Now write your own page. Use your notes from Lessons 1 to 4, or a ready-made setting. The Writing Lab keeps your text on this device.",
-      {lab:"write", tool:"draft", task:"t5u7-l5-final", words:[180,380], textLabel:"Your brief", t:"Final project: a one-page guide for a coworker", prompt:"Write a one-page guide to your workflow for a coworker who is new, busy and alone. Use all seven parts. Use roles, not real names, and include no private details.", text:"**Write a one-page guide to one workflow with AI help.**\n\nYour reader is a coworker who has never done this task. You are away and can’t answer questions.\n\n**The seven parts**\n\n1. Purpose, owner, who takes over, last test (or “not tested yet”), next review\n\n2. Use it for… / Don’t use it for…\n\n3. Steps, each starting with a verb, with ✋ at each checkpoint\n\n4. What never goes in\n\n5. What to check, against which source, and when to stop\n\n6. What to do if something goes wrong\n\n7. What you tell people about the AI\n\n**No task of your own?** Use one of these:\n\n- **Bike shop:** repair notes into customer messages. Check against the job sheet. Private: names, phone numbers. Likely mistake: says a job was done when the customer refused it.\n\n- **Language school:** the week’s calendar into a reminder for parents. Check against the school calendar. Private: children’s names, parents’ phone numbers. Likely mistake: wrong room or date.\n\n- **Neighbors’ group:** members’ messages into a notice for clean-up day. Check against the organizer’s plan. Private: phone numbers, reasons for not coming. Likely mistake: missing meeting place or tools.", rubric:["The purpose is one sentence, and the AI has one clear job","It says what the guide is for, and what it is not for","One role owns the result, and it says what happens when they are away","Each step starts with a verb, and a new coworker could follow it alone","A checkpoint comes before the first step that is hard to undo","Each checkpoint says what to compare the text with","It says exactly what must never go in","A stop rule has a number or a clear event, and says what to do instead","It says what to do when a mistake gets through","It has a review date, and says what you tell people about the AI (or why no note is needed)"]},
-      "Write first, and then use the checklist in the lab. Fix one thing for each “no”. Kwame’s and Amina’s guides are your models.",
+      {lab:"write", tool:"draft", task:"t5u7-l5-final", words:[180,380], textLabel:"Your brief", t:"Final project: a one-page guide for a coworker", prompt:"Write a one-page guide to your workflow for a coworker who is new, busy and alone. Use all seven parts. Use roles, not real names, and include no private details.", text:"**Write a one-page guide to one workflow with AI help.**\n\nYour reader is a coworker who has never done this task. You are away and can’t answer questions.\n\n**The seven parts**\n\n1. Purpose, owner, who takes over, last test (or “not tested yet”), next review\n\n2. Use it for… / Don’t use it for…\n\n3. Steps, each starting with a verb, with ✋ at each checkpoint\n\n4. What never goes in\n\n5. What to check, against which source, and when to stop\n\n6. What to do if something goes wrong\n\n7. What you tell people about the AI\n\n**No task of your own?** Use one of these invented practice cases:\n\n- **Bike shop:** repair notes into customer messages. Check against the job sheet. Private: names, phone numbers. Likely mistake: says a job was done when the customer refused it.\n\n- **Language school:** the week’s calendar into a reminder for parents. Check against the school calendar. Private: children’s names, parents’ phone numbers. Likely mistake: wrong room or date.\n\n- **Neighbors’ group:** members’ messages into a notice for clean-up day. Check against the organizer’s plan. Private: phone numbers, reasons for not coming. Likely mistake: missing meeting place or tools.", rubric:["The purpose is one sentence, and the AI has one clear job","It says what the guide is for, and what it is not for","One role owns the result, and it says what happens when they are away","Each step starts with a verb, and a new coworker could follow it alone","A checkpoint comes before the first step that is hard to undo","Each checkpoint says what to compare the text with","It says exactly what must never go in","A stop rule has a number or a clear event, and says what to do instead","It says what to do when a mistake gets through","It has a review date, and says what you tell people about the AI (or why no note is needed)"]},
+      "Write first, and then use the checklist in the lab. Fix one thing for each “no”. The library’s guide and the clinic’s guide are your models.",
       "Then ask one last question: would the job still get done if the tool disappeared tomorrow? Tools change their names, prices and behavior. If the answer is no, write down the way without AI, and keep the form."
     ]},
     {h:"Keep it true", body:[
@@ -654,7 +656,7 @@ ICA.addUnit({
       ["“Two wrong prices? Write all the replies by hand.”","Check, and stop if…","It has a number and says what to do instead."],
       ["“Phone the guest the same day and correct the bill.”","If something goes wrong","It puts a mistake right after it has gone out."],
       ["“A member of our team reads every reply.”","What we tell people","It is a promise to readers, so it must be true."]]},
-    {id:"t5u7-l5-x2", after:2, type:"mcq", q:"Why does Kwame’s guide say “the front-desk lead” and not that person’s name?", options:[
+    {id:"t5u7-l5-x2", after:2, type:"mcq", q:"Why does the library’s model guide say “the front-desk lead” and not that person’s name?", options:[
       {t:"The guide still works when someone else has that job", ok:true, why:"People change jobs. The role stays, and a new person can see that it is now theirs."},
       {t:"A name in an office guide is always against privacy rules", why:"Coworkers’ names are often fine inside an office. The reason here is practical."},
       {t:"Roles sound more formal, so people take the guide more seriously", why:"The guide is written in plain words. Sounding formal is not a goal."},
@@ -665,7 +667,7 @@ ICA.addUnit({
       ". ",{t:"Compare each class, time and trainer with the timetable", flag:false, why:"It says what to check and what to compare it with."},
       ". ",{t:"If it looks strange, use your judgment", flag:true, why:"“Strange” is different for everyone. The guide needs a number or an event, and what to do instead."},
       ". ",{t:"Post the notice on the board by 5 p.m. on Friday", flag:false, why:"It names the place and the time."},
-      ". ",{t:"For questions, ask Mina, who knows how it works", flag:true, why:"If Mina is away, nobody can help. Write down what she knows."},"."]},
+      ". ",{t:"For questions, ask [name], who knows how it works", flag:true, why:"If that person is away, nobody can help. Write down what they know."},"."]},
     {id:"t5u7-l5-x4", after:5, type:"mcq", q:"You ask a coworker to read your guide and say what they would do. They skip the second checkpoint. What should you do?", options:[
       {t:"Explain why the checkpoint is important, and ask them to read it again", why:"Now this reader understands, but the next reader will skip it too."},
       {t:"Look for a coworker who reads more carefully", why:"Your real readers will be busy people like this one."},
@@ -718,12 +720,12 @@ ICA.addUnit({
       {t:"Which AI tool is the most popular with other companies this year?", why:"The choice starts with the task. A popular tool doesn’t make a bad task a good one."},
       {t:"Can we finish the whole project within a single week?", why:"Speed is not one of the questions. A small task usually helps with that anyway."},
       {t:"Will the results impress our customers and our manager?", why:"Impressing people is not a sign that a task is safe or useful."}]},
-    {id:"t5u7-q03", lesson:"t5u7-l1", level:2, q:"Oleksandr runs a swimming school. Which task is the best first project?", options:[
+    {id:"t5u7-q03", lesson:"t5u7-l1", level:2, q:"A swimming school wants to try AI. Which task is the best first project?", options:[
       {t:"Decide which children move up to the deep pool", why:"A mistake could be dangerous, and this decision needs a teacher who has seen the child swim."},
       {t:"Write to one family about their unpaid bill", why:"This needs private details, and it happens only once."},
       {t:"Turn the monthly pool timetable into a notice", ok:true, why:"It comes back each month, the timetable is a reliable check, and it contains nothing private."},
       {t:"Answer parents’ questions about ear infections", why:"This is health advice. Parents need a nurse, a pharmacist or a doctor."}]},
-    {id:"t5u7-q04", lesson:"t5u7-l1", level:2, q:"Fatima’s task card says, “The AI’s job: write the event notice, and it also answers questions and updates the website.” What is the best advice?", options:[
+    {id:"t5u7-q04", lesson:"t5u7-l1", level:2, q:"A community center’s task card says, “The AI’s job: write the event notice, and it also answers questions and updates the website.” What is the best advice?", options:[
       {t:"Keep all three jobs, but choose a more advanced tool that can handle them", why:"A better tool doesn’t solve the problem. Three jobs need three maps and three sets of checks."},
       {t:"Keep one job, such as drafting the notice", ok:true, why:"One job is easier to check and to fix. The others can follow later."},
       {t:"Take the line out, because a task card is only about people", why:"The AI’s job is an important line. It should say one clear thing."},
@@ -733,7 +735,7 @@ ICA.addUnit({
       {t:"A longer training course for the whole team", why:"Training may help, but it wouldn’t answer the manager’s question."},
       {t:"A clear rule about private details", why:"This is needed too, but it has nothing to do with time."},
       {t:"A note of how long the report took before", ok:true, why:"Without the old time, there is nothing to compare the new time with."}]},
-    {id:"t5u7-q06", lesson:"t5u7-l1", level:3, q:"Ravi wants AI to summarize complaints to a housing office. Each complaint contains names, addresses and health problems. What is the best next step?", options:[
+    {id:"t5u7-q06", lesson:"t5u7-l1", level:3, q:"A housing office wants AI to summarize the complaints it receives. Each complaint contains names, addresses and health problems. What is the best next step?", options:[
       {t:"Go ahead, because a summary doesn’t show the names", why:"The tool would still receive all the private details before it writes the summary."},
       {t:"Look for a smaller task, such as counting complaints by type without any details", ok:true, why:"One “no” means: make the task smaller, or choose another. Counting types needs no private text."},
       {t:"Ask the tool to forget the private details after it has read them", why:"A request like this doesn’t control what is stored. The details shouldn’t go in."},
@@ -764,9 +766,9 @@ ICA.addUnit({
       {t:"A mark that shows the check was done", why:"The rule is about who reads, not about how the reading is recorded."},
       {t:"A source to compare the result with", why:"The rule doesn’t mention what the images are compared with."},
       {t:"Enough time to do the check properly", why:"Time matters too, but this rule is about experience."}]},
-    {id:"t5u7-q12", lesson:"t5u7-l2", level:3, q:"A tool drafts replies, and Yuto approves them. He gets 300 an hour, and he has never rejected one. What does this suggest?", options:[
+    {id:"t5u7-q12", lesson:"t5u7-l2", level:3, q:"A tool drafts replies, and an office worker approves them. He gets 300 an hour, and he has never rejected one. What does this suggest?", options:[
       {t:"The tool is now so good that the checkpoint can be removed", why:"We don’t know that. With 12 seconds for each reply, he may not see the mistakes."},
-      {t:"Yuto is careless and should be replaced by a more careful person", why:"Anyone would struggle with this number. The design is the problem."},
+      {t:"The worker is careless and should be replaced by a more careful person", why:"Anyone would struggle with this number. The design is the problem."},
       {t:"The checkpoint may exist only on paper", ok:true, why:"He has no real time to compare. A test with a few known mistakes would show if the check works."},
       {t:"The replies should be longer, so that he reads them more slowly", why:"Longer replies give him even less time for each fact."}]},
     /* L3 */
@@ -780,7 +782,7 @@ ICA.addUnit({
       {t:"“Quality comes first in everything we send out.”", why:"It sounds good, but it doesn’t say what to do."},
       {t:"“Handle customers’ data with respect and care.”", why:"Nobody can see from the outside whether this was followed."},
       {t:"“Delete the customer’s name before you paste the text.”", ok:true, why:"It is one clear action, and you can see whether it was done."}]},
-    {id:"t5u7-q15", lesson:"t5u7-l3", level:2, q:"Leilani uses AI to draft a recipe card for a cooking class. Which part needs the most careful check?", options:[
+    {id:"t5u7-q15", lesson:"t5u7-l3", level:2, q:"A cooking teacher uses AI to draft a recipe card for a class. Which part needs the most careful check?", options:[
       {t:"The friendly sentence at the top of the card", why:"If it sounds a little odd, nobody is harmed."},
       {t:"The order in which the tools are listed", why:"An odd order may confuse people for a moment, and they can ask."},
       {t:"The line that says which foods contain nuts", ok:true, why:"A mistake here could make someone seriously ill, so compare every line with the source."},
@@ -816,12 +818,12 @@ ICA.addUnit({
       {t:"The tool, because it clearly can’t write short texts", why:"You haven’t asked for short texts yet."},
       {t:"The request: say “three lines”, and show an example", ok:true, why:"The facts are right, and only the length is wrong. The request never mentioned it."},
       {t:"The material: use shorter messages from now on", why:"Then you may lose facts that readers need."}]},
-    {id:"t5u7-q22", lesson:"t5u7-l4", level:2, q:"Hassan changes his request, his cleaning step and his tool on the same day. The next test is much better. What is the problem?", options:[
-      {t:"He can’t tell which change helped", ok:true, why:"One of the three may even have made things worse. Change one thing at a time."},
-      {t:"He should have tested on the same day of the week as before", why:"The day doesn’t matter for this kind of test."},
-      {t:"A better result after changes is always a matter of luck", why:"The changes may really have helped. He just doesn’t know which one."},
-      {t:"He has used up all his old examples by now", why:"Nothing in the story says this. The problem is three changes in one step."}]},
-    {id:"t5u7-q23", lesson:"t5u7-l4", level:3, q:"Clara’s drafts take 1 minute instead of 20. Cleaning the material takes 8 minutes, and checking takes 14. What should she tell her manager?", options:[
+    {id:"t5u7-q22", lesson:"t5u7-l4", level:2, q:"You change your request, your cleaning step and your tool on the same day. The next test is much better. What is the problem?", options:[
+      {t:"You can’t tell which change helped", ok:true, why:"One of the three may even have made things worse. Change one thing at a time."},
+      {t:"You should have tested on the same day of the week as before", why:"The day doesn’t matter for this kind of test."},
+      {t:"A better result after changes is always a matter of luck", why:"The changes may really have helped. You just don’t know which one."},
+      {t:"You have used up all your old examples by now", why:"Nothing in the question says this. The problem is three changes in one step."}]},
+    {id:"t5u7-q23", lesson:"t5u7-l4", level:3, q:"With AI, your drafts take 1 minute instead of 20. Cleaning the material takes 8 minutes, and checking takes 14. What should you tell your manager?", options:[
       {t:"“We save 19 minutes on each text, because the draft takes only one.”", why:"This leaves out 22 minutes of cleaning and checking."},
       {t:"“We save time, if we do the check more quickly from now on.”", why:"A faster check may miss mistakes. The check is part of the job."},
       {t:"“It takes 23 minutes in all, so it’s slower than before.”", ok:true, why:"1 + 8 + 14 = 23. The whole job counts, not only the draft."},
@@ -857,7 +859,7 @@ ICA.addUnit({
       {t:"Checklists always work, because the first study was published first", why:"The order of publication says nothing about which result is right."},
       {t:"One of the two studies must contain a mistake", why:"Two honest studies in different places can find different results."},
       {t:"A page can help, but it depends on how people use it", ok:true, why:"This fits both results. An expert pointed to training, local fit and the whole team."}]},
-    {id:"t5u7-q30", lesson:"t5u7-l5", level:3, q:"Rina’s guide is clear, and her team follows it. Then the AI tool stops working for a day, and nobody knows how to write the notice. What was missing?", options:[
+    {id:"t5u7-q30", lesson:"t5u7-l5", level:3, q:"A guide is clear, and the whole team follows it. Then the AI tool stops working for a day, and nobody knows how to write the notice. What was missing?", options:[
       {t:"A second AI tool that starts when the first one stops", why:"It could fail as well, and it hasn’t been tested for this task."},
       {t:"A way to do the job without AI", ok:true, why:"The guide should say how to do it by hand and where to find the form."},
       {t:"A stricter rule about private details", why:"This is important, but it wouldn’t help on this day."},
@@ -872,7 +874,7 @@ ICA.addUnit({
         "Think of a kitchen. A machine may cut the vegetables. A cook still chooses the recipe, tastes the soup and decides if it goes to the table.",
         "Five questions are enough to start:",
         {ol:["**Which task?** Choose one that comes back, that you can check, and where a mistake is small.","**Who does each step?** A person, a plain tool, or AI with a person who checks.","**What must never go in?** Names, phone numbers and other private details.","**When do we stop?** Choose a number or a clear event.","**What if it goes wrong?** Decide how to correct it, and how to do the job without AI."]},
-        {ex:"A library uses AI to draft event entries. A librarian takes out names first, compares each entry with the booking calendar, and approves the bulletin before it goes out.", label:"Example: one workflow"},
+        {ex:"A library uses AI to draft event entries. A librarian takes out names first, compares each entry with the booking calendar, and approves the bulletin before it goes out.", label:"Invented example: one workflow"},
         "Write the answers on one page. Then a coworker can do the job when you are away."
       ],
       builder:[

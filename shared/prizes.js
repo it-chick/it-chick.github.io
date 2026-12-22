@@ -216,7 +216,7 @@ P.today = today;
 /* ---------- earning ---------- */
 /* score points for one ticket, by board family (the part before the dot) */
 var UNIT = {practice: 2, today: 400, blitz: 400, survival: 400, boss: 400, mix: 400,
-  sprint: 80, match: 80, rain: 80, type: 80, pop: 80, prep: 80, spell: 80, pairs: 80, pairen: 80, colloc: 80, build: 80, listen: 80, echo: 80, beat: 300,
+  sprint: 80, match: 80, rain: 80, type: 80, pop: 80, build: 80, listen: 80, echo: 80, beat: 300,
   color: 1500, colorplay: 1500, bug: 1500, timeline: 1500, coop: 1500, coopplay: 1500, stress: 1000};
 P.UNIT = UNIT;
 function fam(key){ return String(key || "").split(".")[0]; }
@@ -224,7 +224,7 @@ function fam(key){ return String(key || "").split(".")[0]; }
 P.quote = function(key, score){
   var s = +score; if (!isFinite(s) || s <= 0) return 0;
   var f = fam(key), tier;
-  if (String(key) === "pairs") tier = Math.floor((90 - s) / 12);              /* the old Pair Up board: seconds, lower is better; pairs.relaxed and the others are points */
+  if (f === "pairs") tier = Math.floor((90 - s) / 12);              /* Pair Up: seconds, lower is better */
   else tier = Math.floor(s / (UNIT[f] || 500));
   if (!isFinite(tier) || tier < 0) tier = 0;
   return 1 + Math.min(P.RULES.perRunMax, tier);

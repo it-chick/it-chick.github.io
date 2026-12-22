@@ -24,7 +24,7 @@ ICA.addUnit({
       id:"t5u2-cp01",
       lesson:"t5u2-l1",
       level:1,
-      q:"Leila types: “Write something about the swimming pool.” What is mainly missing?",
+      q:"Someone types: “Write something about the swimming pool.” What is mainly missing?",
       options:[
         {t:"A polite greeting for the tool", why:"Politeness is fine, but it gives no information about the text."},
         {t:"A role, such as “you are a writer”", why:"A role doesn’t say what the text is for."},
@@ -60,7 +60,7 @@ ICA.addUnit({
       id:"t5u2-cp04",
       lesson:"t5u2-l3",
       level:2,
-      q:"Bilal wants one request to read 40 comments, count the topics, choose the main problem and write a letter. What is the best first step?",
+      q:"An office worker wants one request to read 40 comments, count the topics, choose the main problem and write a letter. What is the best first step?",
       options:[
         {t:"Write the letter first, so that the tone is clear", why:"The letter depends on a problem that nobody has identified yet."},
         {t:"Choose the main problem from the first comment", why:"One comment can’t show what is most common in 40."},
@@ -72,7 +72,7 @@ ICA.addUnit({
       id:"t5u2-cp05",
       lesson:"t5u2-l4",
       level:2,
-      q:"The source says: “The course is free for residents. Others pay 15.” The AI answer says: “The course is free.” What should Sofia do?",
+      q:"The source says: “The course is free for residents. Others pay 15.” The AI answer says: “The course is free.” What should you do before you use it?",
       options:[
         {t:"Add the condition, because visitors from elsewhere pay", ok:true, why:"Right. The answer kept one part of the rule and lost the other."},
         {t:"Use the answer, because the word “free” is in the source", why:"The word is there, but only for residents."},
@@ -84,7 +84,7 @@ ICA.addUnit({
       id:"t5u2-cp06",
       lesson:"t5u2-l5",
       level:2,
-      q:"Yuki’s draft has a wrong room number, a long introduction and two spelling mistakes. What should the first feedback be about?",
+      q:"A draft has a wrong room number, a long introduction and two spelling mistakes. What should the first feedback be about?",
       options:[
         {t:"The introduction", why:"This is next. It affects length and order."},
         {t:"The spelling mistakes", why:"They’re quick to fix at the end. The sentences may change before then."},
@@ -96,7 +96,7 @@ ICA.addUnit({
       id:"t5u2-cp07",
       lesson:"t5u2-l5",
       level:2,
-      q:"After a second round, the opening of Pavel’s notice is much better. The notice also says “free parking,” which was not there before. What happened, and what should Pavel do?",
+      q:"After a second round, the opening of your notice is much better. The notice also says “free parking,” which was not there before. What happened, and what should you do?",
       options:[
         {
           t:"The tool found new information; keep it, because visitors will like it",
@@ -107,14 +107,14 @@ ICA.addUnit({
           t:"The feedback was too clear; use less exact words in the next round",
           why:"Clear feedback worked for the opening. Vague feedback adds more guesses."
         },
-        {t:"The first draft was better; go back to it and accept it unchanged", why:"The opening is better now. Pavel only has to remove one claim."}
+        {t:"The first draft was better; go back to it and accept it unchanged", why:"The opening is better now. You only have to remove one claim."}
       ]
     },
     {
       id:"t5u2-cp08",
       lesson:"t5u2-l2",
       level:2,
-      q:"Noor gives two examples of product labels, both for red items: “Red scarf, wool” and “Red hat, cotton.” The new label for a blue bag says “Red bag, leather.” What is the best explanation?",
+      q:"A shop owner gives two examples of product labels, both for red items: “Red scarf, wool” and “Red hat, cotton.” The new label for a blue bag says “Red bag, leather.” What is the best explanation?",
       options:[
         {t:"The shared color was copied as part of the pattern", ok:true, why:"Right. Examples should vary in the features that change."},
         {t:"Two examples are never enough for a tool to work with", why:"Two can be enough if they differ in a useful way."},
@@ -126,25 +126,25 @@ ICA.addUnit({
       id:"t5u2-cp09",
       lesson:"t5u2-l4",
       level:3,
-      q:"Hassan asks a tool to compare two insurance letters, using only the letters. The table looks perfect. He notices that one letter is from last year. What is the main problem?",
+      q:"You ask a tool to compare two insurance letters, using only the letters. The table looks perfect. Then you notice that one letter is from last year. What is the main problem?",
       options:[
         {t:"The table can’t be right, because tools can’t compare two texts", why:"They can. The question here is which texts were compared."},
         {t:"The request should have asked for a paragraph and not a table", why:"The layout doesn’t change whether the letter is current."},
         {t:"The comparison may be faithful to a text that is out of date", ok:true, why:"Right. Good reading of an old document still gives an old answer."},
-        {t:"The tool should have noticed the date and refused to answer", why:"It may not mention dates at all. Checking them is Hassan’s job."}
+        {t:"The tool should have noticed the date and refused to answer", why:"It may not mention dates at all. Checking them is your job."}
       ]
     },
     {
       id:"t5u2-cp10",
       lesson:"t5u2-l3",
       level:3,
-      q:"Grace asks for a plan in steps. In step 1, the tool lists the facts and gets one wrong. She writes: “OK, now write the text.” After three more messages, the wrong fact is still there. Which two ideas from this unit explain this?",
+      q:"You ask for a plan in steps. In step 1, the tool lists the facts and gets one wrong. You don’t notice, and you write: “OK, now write the text.” After three more messages, the wrong fact is still there. Which two ideas from this unit explain this?",
       options:[
         {t:"Use more examples, and never ask for more than one paragraph at a time", why:"Examples show format. They wouldn’t correct this fact."},
         {
           t:"Check each step before the next, and long chats hold on to early errors",
           ok:true,
-          why:"Right. She skipped the check, and the early mistake stayed."
+          why:"Right. You skipped the check, and the early mistake stayed."
         },
         {t:"Give the tool an expert role, and keep all the instructions very short", why:"A role gives no facts, and length isn’t the cause."},
         {
@@ -173,12 +173,12 @@ ICA.addUnit({
       id:"t5u2-cp12",
       lesson:"t5u2-l1",
       level:3,
-      q:"Eleni writes to a tool: “We hope to open the new playground in June.” The draft says: “The new playground opens in June!” She replies: “Good, but make it more fun.” What did she do wrong?",
+      q:"You write to a tool: “We hope to open the new playground in June.” The draft says: “The new playground opens in June!” You reply: “Good, but make it more fun.” What did you do wrong?",
       options:[
-        {t:"She should have asked for a more serious style", why:"The style isn’t the main problem. The promise is."},
-        {t:"She should have started a new chat after one draft", why:"The draft needs one correction, so steering or fixing by hand is enough."},
-        {t:"She asked about wording before correcting a promise", ok:true, why:"Right. “Hope” disappeared. Facts and promises come before style."},
-        {t:"She gave too much context in her first message", why:"The context was useful. The draft lost part of it."}
+        {t:"You should have asked for a more serious style", why:"The style isn’t the main problem. The promise is."},
+        {t:"You should have started a new chat after one draft", why:"The draft needs one correction, so steering or fixing by hand is enough."},
+        {t:"You asked about wording before correcting a promise", ok:true, why:"Right. “Hope” disappeared. Facts and promises come before style."},
+        {t:"You gave too much context in your first message", why:"The context was useful. The draft lost part of it."}
       ]
     }
   ],
@@ -207,25 +207,25 @@ ICA.addUnit({
             "The psychologists Boaz Keysar and Anne Henly used sentences like this one in a study published in 2002. They worked with 40 pairs of people. One person read a sentence aloud, knowing which meaning was intended. The other person chose the meaning they heard.",
             "The speakers had been warned that the sentences had two meanings. They used their voices to help. Even so, listeners chose the wrong meaning 39% of the time, and speakers thought they had done better than that.",
             "Then other people, who also knew the right meaning, listened to recordings. They did not overestimate in the same way. The problem came from being the speaker. From the inside, your own message sounds complete.",
-            "A request to an AI tool has the same weak point. You know which customer, which bike and which day. The tool has only your words."
+            "A request to an AI tool has the same weak point. You know which customer, which order and which day you mean. The tool has only your words."
           ]
         },
         {
           h:"What happens to the missing parts",
           body:[
-            "Mateo Rojas owns a small bicycle repair shop. He wants to write to a customer, so he types one line.",
-            {ex:"Write a message to a customer about their bike repair.", label:"The request"},
+            "**Practice case (invented):** you run a small bicycle repair shop. A customer is waiting for a bike, and you want to send them a message. You type one line.",
+            {ex:"Write a message to a customer about their bike repair.", label:"Invented example: the request"},
             {
               ex:"Hi there! Great news: your bike is ready for pickup. Our team has given it a full service, and it’s riding like new. You can collect it any time during opening hours, 9 to 6, Monday to Saturday. All our repairs come with a 30-day guarantee. Thank you for choosing us!",
               label:"Sample AI answer (written for this lesson)"
             },
-            "The message is polite and well written. Now compare it with Mateo’s real situation:",
+            "The message is polite and well written. Now compare it with the situation in your shop:",
             {
               table:[
                 ["The draft says", "The truth"],
                 ["The bike is ready", "It isn’t. A brake part is late."],
                 ["Open 9 to 6, Monday to Saturday", "The shop is closed on Mondays."],
-                ["30-day guarantee", "Mateo never offered one."],
+                ["30-day guarantee", "You never offered one."],
                 ["“Great news”", "The customer needs the bike for a trip on Friday."]
               ]
             },
@@ -239,7 +239,7 @@ ICA.addUnit({
             "Digital Foundations introduced the parts of a good [[ai-prompt|prompt]] ({{prompting-well}}). Here we use four of them as questions to ask yourself before you type.",
             {
               table:[
-                ["Part", "Ask yourself", "Mateo’s answer"],
+                ["Part", "Ask yourself", "In the bike shop"],
                 ["Goal", "What should the reader know or do afterward?", "Decide: borrow a bike, or wait until Thursday"],
                 ["Audience", "Who reads it, and how will they feel?", "A regular customer, probably worried about the trip"],
                 ["Context", "Which facts can’t the tool know?", "The part is late; there is a free loan bike"],
@@ -255,26 +255,26 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Mateo asks again",
+          h:"The same message, asked for clearly",
           body:[
             {
               ex:"Write a text message to a regular customer. Goal: they choose today between a loan bike and waiting.\nFacts: their bike isn’t ready because a brake part is late. The supplier expects to deliver it on Thursday, but that isn’t certain. They need a bike for a trip on Friday. We can lend them a similar bike for free.\nTone: warm and direct. One short apology.\nUnder 80 words. Don’t promise that the repair will be done by Friday.",
-              label:"The request"
+              label:"Invented example: the request"
             },
             {
               ex:"Hi! I’m sorry, your bike isn’t ready yet. A brake part is late and will arrive on Thursday. I know you have a trip on Friday, so here are two options. You can borrow a similar bike from us for free, or you can wait and see if yours is ready in time. Which would you prefer? Please reply today so I can get the loan bike ready for you.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Mateo reads it against his four parts. The goal is there: two options and a question. The tone fits. It’s under 80 words, and there are no invented hours or guarantees.",
-            "One thing is wrong. He wrote that the supplier *expects* Thursday and that it isn’t certain. The draft says the part *will arrive* on Thursday. A small change of words became a promise. He changes it to “should arrive on Thursday, but I can’t be sure,” and sends the message.",
-            "A clear request gave him a draft that needed one correction instead of five. It didn’t remove the need to read."
+            "Read it against the four parts. The goal is there: two options and a question. The tone fits. It’s under 80 words, and there are no invented hours or guarantees.",
+            "One thing is wrong. You wrote that the supplier *expects* Thursday and that it isn’t certain. The draft says the part *will arrive* on Thursday. A small change of words became a promise. Change it to “should arrive on Thursday, but I can’t be sure,” and the message is ready to send.",
+            "A clear request gave you a draft that needed one correction instead of four. It didn’t remove the need to read."
           ]
         },
         {
           h:"Your turn: a notice for the waiting room",
           body:[
             {h:"Your turn"},
-            "Amina Yusuf works at the front desk of a small clinic. She needs a notice for the waiting room, and she starts with: “Write a notice about our phones.”",
+            "**Practice case (invented):** you work at the front desk of a small clinic. The waiting room needs a notice, and your first idea is: “Write a notice about our phones.”",
             "These are the facts. From Monday, March 1, the clinic’s phone line opens at 8:00 instead of 9:00. The busiest time is before 10:00. People who only want test results should call after 14:00. The phone number is the same. Many patients are older, and some read English as a second language.",
             "Write a better request with a goal, an audience, context and limits. Then write down one detail that a tool might invent if you forget to mention it."
           ]
@@ -293,7 +293,7 @@ ICA.addUnit({
         {
           h:"Clear, not long, and no magic words",
           body:[
-            "A longer request isn’t always clearer. Mateo didn’t mention the color of the bike or the history of his shop. Ask of each detail: would a different answer change the text? If not, leave it out.",
+            "A longer request isn’t always clearer. The second request to the tool didn’t mention the color of the bike or the history of the shop. Ask of each detail: would a different answer change the text? If not, leave it out.",
             "It also helps to say what you *do* want. In a small 2023 study, ten people with little experience tried to improve a chatbot’s instructions. They wrote “do not…” far more often than “do…”, although in a few cases the researchers saw the positive form work much better. “Use everyday words” gives more direction than “Don’t be too formal.” Keep “don’t” for real limits, such as a promise you can’t make.",
             "What about special phrases, such as “You are a world-class expert”? One 2025 report tested expert roles on six AI models with difficult exam questions. In general, the roles did not make the answers more accurate. (It’s a preprint, so other experts haven’t formally reviewed it.) The authors say a role may still help with other things, such as tone. Facts about your situation do more for you than praise for the tool.",
             {
@@ -337,19 +337,19 @@ ICA.addUnit({
           id:"t5u2-l1-x1",
           after:1,
           type:"spot",
-          q:"Kwame Mensah asked: “Write a notice about the library’s chess evening.” He gave no other facts. Tap the details that the tool must have filled in by itself.",
+          q:"A librarian asked: “Write a notice about the library’s chess evening.” The request gave no other facts. Tap the details that the tool must have filled in by itself.",
           ask:"was filled in by the tool",
           parts:[
             "Join us for ",
-            {t:"a chess evening at the library", flag:false, why:"Kwame’s request gave this: a chess evening at the library."},
+            {t:"a chess evening at the library", flag:false, why:"The request gave this: a chess evening at the library."},
             "! ",
-            {t:"Doors open at 7:00 p.m.", flag:true, why:"Kwame gave no time. This is a typical starting time, not his."},
+            {t:"Doors open at 7:00 p.m.", flag:true, why:"The request gave no time. This is a typical starting time, not the real one."},
             " ",
-            {t:"Boards and refreshments are provided", flag:true, why:"He mentioned neither. If there are no refreshments, someone will be disappointed."},
+            {t:"Boards and refreshments are provided", flag:true, why:"The request mentioned neither. If there are no refreshments, someone will be disappointed."},
             ". This is ",
-            {t:"a notice for the chess evening", flag:false, why:"This only repeats what he asked for."},
+            {t:"a notice for the chess evening", flag:false, why:"This only repeats the request."},
             ", and ",
-            {t:"players of all levels are welcome", flag:true, why:"It sounds friendly and may even be true, but Kwame didn’t say it. He has to check it."},
+            {t:"players of all levels are welcome", flag:true, why:"It sounds friendly and may even be true, but the request didn’t say it. The librarian has to check it."},
             "."
           ]
         },
@@ -357,7 +357,7 @@ ICA.addUnit({
           id:"t5u2-l1-x2",
           after:2,
           type:"sort",
-          q:"Dilnoza Karimova, office manager at a language school, is preparing a request. Which part is each line?",
+          q:"The office manager of a language school is preparing a request. Which part is each line?",
           buckets:["Goal", "Audience", "Context", "Limits"],
           items:[
             {t:"Parents should choose one of two meeting times by Friday.", b:0, why:"It says what readers should do afterward."},
@@ -387,7 +387,7 @@ ICA.addUnit({
           id:"t5u2-l1-x4",
           after:3,
           type:"mcq",
-          q:"In Mateo’s second draft, “the supplier expects Thursday, but that isn’t certain” became “will arrive on Thursday.” Why does this matter?",
+          q:"In the second draft for the bike shop, “the supplier expects Thursday, but that isn’t certain” became “will arrive on Thursday.” Why does this matter?",
           options:[
             {t:"It turns a possibility into a promise the shop may break.", ok:true, why:"Right. The customer may plan the trip around Thursday."},
             {t:"It makes the message longer than 80 words.", why:"The wording is shorter, not longer, and the draft is under the limit."},
@@ -402,14 +402,14 @@ ICA.addUnit({
           id:"t5u2-l1-x5",
           after:6,
           type:"sort",
-          q:"Mateo wants a sign that says the shop closes early on Friday. Which details help, and which only add length?",
+          q:"A bike shop owner wants a sign that says the shop closes early on Friday. Which details help, and which only add length?",
           buckets:["Helps", "Only adds length"],
           items:[
             {t:"The shop closes at 15:00 on Friday, May 21.", b:0, why:"This is the message itself."},
             {t:"The sign will be read from the street.", b:0, why:"It changes the text: few words, large type."},
             {t:"The shop opened eleven years ago.", b:1, why:"It wouldn’t change what the sign says."},
             {t:"Customers can collect bikes until 14:45.", b:0, why:"Readers need this to act in time."},
-            {t:"Mateo chose the paint for the front door himself.", b:1, why:"It’s a nice story, but it has no effect on the sign."}
+            {t:"The owner chose the paint for the front door.", b:1, why:"It’s a nice story, but it has no effect on the sign."}
           ]
         },
         {
@@ -501,17 +501,17 @@ ICA.addUnit({
         {
           h:"The problem: a different answer each time",
           body:[
-            "Dilnoza Karimova runs the office of a language school. Parents write to the school every day, and she wants to sort the messages into groups. The messages below are invented; she doesn’t paste real ones into a tool ({{ai-privacy-disclosure}}).",
+            "**Practice case (invented):** you run the office of a language school. Parents write to the school every day, and you want to sort the messages into groups. The messages below are invented, because real ones don’t belong in a tool ({{ai-privacy-disclosure}}).",
             {
-              ex:"Sort these messages by topic.\n1. Can my son move to the Tuesday class?\n2. I think I paid twice this month.\n3. Lola has a cold and won’t come today.",
-              label:"The request"
+              ex:"Sort these messages by topic.\n1. Can my son move to the Tuesday class?\n2. I think I paid twice this month.\n3. My daughter has a cold and won’t come today.",
+              label:"Invented example: the request"
             },
             {
               ex:"1. This parent is asking about a possible schedule change for their son.\n2. Billing / Payment Issue\n3. Health-related absence notification",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Nothing here is wrong. But the first line is a sentence, the second has a slash, and the third is a long name. Tomorrow the names may be different again. She can’t count them or filter them in a spreadsheet.",
-            "She could describe the format in words: “Use one word, with a capital letter, from this list…” That works, and it takes several sentences. Showing is often shorter."
+            "Nothing here is wrong. But the first line is a sentence, the second has a slash, and the third is a long name. Tomorrow the names may be different again. You can’t count them or filter them in a spreadsheet.",
+            "You could describe the format in words: “Use one word, with a capital letter, from this list…” That works, and it takes several sentences. Showing is often shorter."
           ]
         },
         {
@@ -519,16 +519,16 @@ ICA.addUnit({
           body:[
             "Giving a tool a few finished samples is called [[example-prompting|prompting with examples]]. In research you will also see *few-shot prompting*.",
             {
-              ex:"Sort each message into one group: Schedule, Payment, Absence or Other. Answer in the same format as the examples.\n\nMessage: What time does the Friday class end? → Schedule\nMessage: Please send me a receipt for March. → Payment\nMessage: We’re away next week, so Omar will miss two lessons. → Absence\n\nMessage: Can my son move to the Tuesday class? →\nMessage: I think I paid twice this month. →\nMessage: Lola has a cold and won’t come today. →\nMessage: Lola is sick today. Can I also pay in two parts? →",
-              label:"The request"
+              ex:"Sort each message into one group: Schedule, Payment, Absence or Other. Answer in the same format as the examples.\n\nMessage: What time does the Friday class end? → Schedule\nMessage: Please send me a receipt for March. → Payment\nMessage: We’re away next week, so my son will miss two lessons. → Absence\n\nMessage: Can my son move to the Tuesday class? →\nMessage: I think I paid twice this month. →\nMessage: My daughter has a cold and won’t come today. →\nMessage: My daughter is sick today. Can I also pay in two parts? →",
+              label:"Invented example: the request"
             },
             {
-              ex:"Message: Can my son move to the Tuesday class? → Schedule\nMessage: I think I paid twice this month. → Payment\nMessage: Lola has a cold and won’t come today. → Absence\nMessage: Lola is sick today. Can I also pay in two parts? → Absence",
+              ex:"Message: Can my son move to the Tuesday class? → Schedule\nMessage: I think I paid twice this month. → Payment\nMessage: My daughter has a cold and won’t come today. → Absence\nMessage: My daughter is sick today. Can I also pay in two parts? → Absence",
               label:"Sample AI answer (written for this lesson)"
             },
-            "The format is now the same every time. Dilnoza reads the last line and stops. That parent asked *two* things. If the message goes only to Absence, nobody will answer the question about paying.",
-            "The tool followed her pattern exactly: one message, one group. All her examples were easy ones. So she adds one difficult example:",
-            {ex:"Message: Ana is ill, and I also need a new invoice. → Absence + Payment", label:"The example she adds"},
+            "The format is now the same every time. But look at the last line. That parent asked *two* things. If the message goes only to Absence, nobody will answer the question about paying.",
+            "The tool followed your pattern exactly: one message, one group. All your examples were easy ones. So add one difficult example:",
+            {ex:"Message: My son is ill, and I also need a new invoice. → Absence + Payment", label:"Invented example: the sample you add"},
             "Now the pattern includes messages with two topics. One well-chosen example fixed what a long explanation might have missed.",
             {key:"Choose examples for the cases where a person might hesitate, not only for the easy ones."}
           ]
@@ -536,13 +536,13 @@ ICA.addUnit({
         {
           h:"What else do your examples teach?",
           body:[
-            "A tool can’t tell which features of your example matter to you. It may copy all of them. Mateo Rojas gives one old quote as an example and asks for a new one.",
+            "A tool can’t tell which features of your example matter to you. It may copy all of them. Imagine a bike shop that uses one old quote as an example and asks for a new one.",
             {
-              ex:"Write a quote for replacing two tires: 64 in total. Follow this example:\n“Hello! New chain and fitting: 48 in total. Ready in two days. This includes a free safety check. Thanks, Mateo”",
-              label:"The request"
+              ex:"Write a quote for replacing two tires: 64 in total. Follow this example:\n“Hello! New chain and fitting: 48 in total. Ready in two days. This includes a free safety check. Thanks, the bike shop”",
+              label:"Invented example: the request"
             },
             {
-              ex:"“Hello! Two new tires and fitting: 64 in total. Ready in two days. This includes a free safety check. Thanks, Mateo”",
+              ex:"“Hello! Two new tires and fitting: 64 in total. Ready in two days. This includes a free safety check. Thanks, the bike shop”",
               label:"Sample AI answer (written for this lesson)"
             },
             "The price is right. But “ready in two days” and “a free safety check” belonged to the *old* job. The example gave a format, and its facts came along too.",
@@ -565,10 +565,10 @@ ICA.addUnit({
           h:"Your turn: examples for an events list",
           body:[
             {h:"Your turn"},
-            "Kwame Mensah makes the monthly events list for a public library. Community groups send him messy messages. He wants each event on one line, in this order: day, time, name, room, cost. This message arrives:",
+            "**Practice case (invented):** you make the monthly events list for a public library. Community groups send you messy messages. You want each event on one line, in this order: day, time, name, room, cost. This message arrives:",
             {
-              ex:"hi Kwame!! so the knitting circle is happening again, same room as always (Room 3), its on Wednesday the 10th, we start at half past five in the evening. no charge of course :) people can bring their own wool",
-              label:"The message (invented)"
+              ex:"hi!! so the knitting circle is happening again, same room as always (Room 3), its on Wednesday the 10th, we start at half past five in the evening. no charge of course :) people can bring their own wool",
+              label:"Invented example: the message"
             },
             "On paper, write a request with **two** examples of finished lines. Make the examples different from each other in one useful way. Then predict one thing the tool might copy by mistake."
           ]
@@ -580,9 +580,9 @@ ICA.addUnit({
               ex:"Turn the message into one line for our events list. Follow the format of the examples. Take facts only from the message. If something is missing, write “ask”.\n\nTue 2 · 10:00–11:00 · Story time · Children’s room · Free\nSat 6 · 14:00–ask · Photo walk · Meet at main desk · 5 per person\n\nMessage: [the knitting message]",
               label:"Model request"
             },
-            {ex:"Wed 10 · 17:30–ask · Knitting circle · Room 3 · Free", label:"The line Kwame hopes for"},
+            {ex:"Wed 10 · 17:30–ask · Knitting circle · Room 3 · Free", label:"The line you want"},
             "The two examples differ: one event is free and one has a price; one has an end time and one doesn’t. The second shows what to do when a fact is missing. The knitting message gives no end time, so this matters.",
-            "Things a tool might copy by mistake: “11:00” as an end time, or “Children’s room”. Kwame checks the line against the message, not against his examples."
+            "Things a tool might copy by mistake: “11:00” as an end time, or “Children’s room”. Check the line against the message, not against your examples."
           ]
         },
         {
@@ -652,10 +652,10 @@ ICA.addUnit({
           id:"t5u2-l2-x2",
           after:3,
           type:"spot",
-          q:"Mateo asked for a quote for a new saddle, 35 in total, ready tomorrow. His example was: “Hi Jo! Brake repair: 40 in total. Ready on Friday. Please bring your lock key. Mateo.” Tap what was copied from the example by mistake.",
+          q:"A bike shop asked for a quote for a new saddle, 35 in total, ready tomorrow. Its example was: “Thanks for the photo of your brakes! Brake repair: 40 in total. Ready on Friday. Please bring your lock key. The bike shop.” Tap what was copied from the example by mistake.",
           ask:"was copied by mistake",
           parts:[
-            {t:"Hi Jo!", flag:true, why:"Jo was the customer in the old quote."},
+            {t:"Thanks for the photo of your brakes!", flag:true, why:"The customer in the old quote sent that photo. This job is a saddle."},
             " ",
             {t:"New saddle", flag:false, why:"This is the new job, from the request."},
             ": ",
@@ -665,7 +665,7 @@ ICA.addUnit({
             ". ",
             {t:"Please bring your lock key", flag:true, why:"That belonged to the old job. A saddle doesn’t need it."},
             ". ",
-            {t:"Mateo", flag:false, why:"The sender is the same, so copying this is fine."},
+            {t:"The bike shop", flag:false, why:"The sender is the same, so copying this is fine."},
             "."
           ]
         },
@@ -673,11 +673,11 @@ ICA.addUnit({
           id:"t5u2-l2-x3",
           after:2,
           type:"mcq",
-          q:"Dilnoza’s tool puts “Is the school open on the holiday, and what does the summer course cost?” only under Schedule. Her three examples each have one topic. What is the best next step?",
+          q:"A school office uses a tool to sort messages. It puts “Is the school open on the holiday, and what does the summer course cost?” only under Schedule. The three examples in the request have one topic each. What is the best next step?",
           options:[
             {t:"Add an example with two topics and two groups.", ok:true, why:"Right. The pattern so far says “one message, one group”."},
             {t:"Add six more examples that have one topic each.", why:"More of the same makes the unwanted pattern stronger."},
-            {t:"Remove all the examples and ask for better work.", why:"She would lose the format and still not explain the problem."},
+            {t:"Remove all the examples and ask for better work.", why:"The format would be lost, and the problem would still not be explained."},
             {t:"Change the group names to longer, clearer phrases.", why:"The names are fine. The pattern of one group per message is the problem."}
           ]
         },
@@ -712,9 +712,9 @@ ICA.addUnit({
           id:"t5u2-l2-x6",
           after:3,
           type:"explain",
-          q:"Tarek, Mateo’s newest mechanic, wants a tool to write repair notes in the shop’s style. He plans to paste five real notes with customers’ names and phone numbers. Give him better advice, and say why.",
+          q:"A new mechanic wants a tool to write repair notes in the shop’s style. The plan is to paste five real notes with customers’ names and phone numbers. Give the mechanic better advice, and say why.",
           size:"3–5 sentences",
-          model:"I’d tell Tarek that examples are a good idea here, because a style is easier to show than to describe. But he shouldn’t paste real customers’ names and numbers, because they are private and the notes don’t need them. He could write two or three invented notes, with blanks for the bike, the price and the date. The notes should be different from each other, so one could be a simple job and one a job with a problem. Then he should check that no old fact appears in the new note.",
+          model:"Examples are a good idea here, because a style is easier to show than to describe. But please don’t paste real customers’ names and numbers, because they are private and the notes don’t need them. You could write two or three invented notes, with blanks for the bike, the price and the date. The notes should be different from each other, so one could be a simple job and one a job with a problem. Then check that no old fact appears in the new note.",
           points:[
             "Keeps what is good about the plan: examples show style",
             "Says to remove or invent private details",
@@ -794,17 +794,17 @@ ICA.addUnit({
         {
           h:"One big request",
           body:[
-            "Ingrid Lund organizes volunteers for a food bank. She doesn’t trust AI tools much, and she has a report to write. The organization that gives the money asks three questions: How many food parcels did you give out? What changed? What was difficult? These are her notes:",
+            "**Practice case (invented):** you organize the volunteers for a food bank, and you have a report to write. The organization that gives the money asks three questions: How many food parcels did you give out? What changed? What was difficult? These are your notes:",
             {
               ex:"January: 412 parcels, 48 volunteers, 610 hours\nFebruary: 389 parcels, 45 volunteers, hours not recorded. Started evening pickup.\nMarch: 455 parcels (35 of them for the school breakfast club), 51 volunteers, 655 hours. Van broken for nine days.",
-              label:"Ingrid’s notes (invented)"
+              label:"Invented example: your notes"
             },
-            {ex:"Write our report for January to March from these notes.", label:"The request"},
+            {ex:"Write our report for January to March from these notes.", label:"Invented example: the request"},
             {
               ex:"This quarter, our 144 dedicated volunteers gave 1,265 hours of their time and shared more than 1,300 food parcels with local families. Thanks to our new evening pickup, our work grew every month. We are proud of what our community has achieved together.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "It sounds like a real report. Ingrid needs a pen and some patience to find what is wrong:",
+            "It sounds like a real report. You need a pen and some patience to find what is wrong:",
             {
               list:[
                 "**144 volunteers:** the tool added 48, 45 and 51. Most of them are the same people, counted three times.",
@@ -825,10 +825,10 @@ ICA.addUnit({
               table:[
                 ["Step", "Who does it", "The check"],
                 ["1. Collect the facts in a table", "AI tool", "Compare every cell with the notes"],
-                ["2. Add up", "Ingrid, with a calculator", "Add a second time"],
+                ["2. Add up", "You, with a calculator", "Add a second time"],
                 ["3. Plan one line for each question", "AI tool", "Are all three questions answered?"],
                 ["4. Write one part at a time", "AI tool", "Is every claim in the table?"],
-                ["5. Read the whole report", "Ingrid", "Would she sign it?"]
+                ["5. Read the whole report", "You", "Would you sign it?"]
               ]
             },
             {
@@ -840,26 +840,26 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Ingrid works in steps",
+          h:"The same report, in steps",
           body:[
             {
               ex:"Put the facts from these notes in a table: month, parcels, volunteers, hours. If something isn’t in the notes, write “not recorded”. Don’t calculate anything.",
-              label:"Step 1: the request"
+              label:"Invented example: the request for step 1"
             },
             {ex:"January | 412 | 48 | 610\nFebruary | 389 | 45 | not recorded\nMarch | 455 | 51 | 655", label:"Sample AI answer (written for this lesson)"},
-            "Ingrid checks each cell. Every number is right, and the missing hours are marked. But the notes said more: the school breakfast club, the evening pickup and the van. Her four columns had no place for them. So the next request repairs the step:",
-            {ex:"Add a fifth column called Notes. Put in it everything else the notes say about each month.", label:"Step 1 again"},
-            "Now the table is complete. In step 2 she uses a calculator: 412 + 389 + 455 = 1,256. She decides not to add the volunteers. She will write “between 45 and 51 volunteers each month.” Only someone who knows the food bank could make that decision.",
+            "Check each cell. Every number is right, and the missing hours are marked. But the notes said more: the school breakfast club, the evening pickup and the van. Your four columns had no place for them. So the next request repairs the step:",
+            {ex:"Add a fifth column called Notes. Put in it everything else the notes say about each month.", label:"Invented example: step 1 again"},
+            "Now the table is complete. In step 2 you use a calculator: 412 + 389 + 455 = 1,256. You decide not to add the volunteers. You will write “between 45 and 51 volunteers each month.” Only someone who knows the food bank could make that decision.",
             {
               ex:"Plan the report. Write one line for each question, using only the table and my total of 1,256.\n1 How many parcels? 2 What changed? 3 What was difficult?",
-              label:"Step 3: the request"
+              label:"Invented example: the request for step 3"
             },
             {
               ex:"1. 1,256 parcels in three months, 35 of them for the school breakfast club.\n2. Evening pickup started in February.\n3. Funding was limited and demand was high.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Lines 1 and 2 are correct. Line 3 is typical of charity reports, but it isn’t in the table. Ingrid replaces it with “The van was broken for nine days in March.” Changing one line of a plan takes a moment. The same error hidden in a full report is easy to miss.",
-            "She then asks for one short paragraph per line, and checks each one. In the end, she still doesn’t trust the tool. She doesn’t need to: she trusts her checks."
+            "Lines 1 and 2 are correct. Line 3 is typical of charity reports, but it isn’t in the table. Replace it with “The van was broken for nine days in March.” Changing one line of a plan takes a moment. The same error hidden in a full report is easy to miss.",
+            "Then ask for one short paragraph per line, and check each one. You don’t have to trust the tool for this. You can trust your checks."
           ]
         },
         {
@@ -880,9 +880,9 @@ ICA.addUnit({
           h:"Your turn: a repair day at the library",
           body:[
             {h:"Your turn"},
-            "Kwame Mensah wants to hold a repair day: visitors bring broken lamps, chairs and clothes, and volunteers help fix them. He starts with: “Plan a repair day for our library.”",
-            "He has a list of 14 volunteers with their skills and free times, two rooms with different sizes, and a rule that electrical items must be tested by a qualified person.",
-            "On paper, divide the task into four or five steps. For each one, write the job, who does it (Kwame or a tool) and the check. Mark one decision that only a person should make."
+            "**Practice case (invented):** a library wants to hold a repair day, and you are planning it. Visitors bring broken lamps, chairs and clothes, and volunteers help fix them. Your first idea is: “Plan a repair day for our library.”",
+            "You have a list of 14 volunteers with their skills and free times, two rooms with different sizes, and a rule that electrical items must be tested by a qualified person.",
+            "On paper, divide the task into four or five steps. For each one, write the job, who does it (you or a tool) and the check. Mark one decision that only a person should make."
           ]
         },
         {
@@ -892,9 +892,9 @@ ICA.addUnit({
               table:[
                 ["Step", "Who", "The check"],
                 ["1. Group the volunteers by skill, using numbers and no names", "Tool", "14 people in total? Each one in the right group?"],
-                ["2. Decide which repairs to offer", "Kwame", "Is a qualified person there for electrical items?"],
+                ["2. Decide which repairs to offer", "You", "Is a qualified person there for electrical items?"],
                 ["3. Make a timetable for two rooms", "Tool", "Is anyone in two places, or there outside their free time?"],
-                ["4. Ask the volunteers to confirm", "Kwame", "A clear yes from each one"],
+                ["4. Ask the volunteers to confirm", "You", "A clear yes from each one"],
                 ["5. Write the notice", "Tool", "Does it match steps 2 and 3?"]
               ]
             },
@@ -958,7 +958,7 @@ ICA.addUnit({
           id:"t5u2-l3-x2",
           after:1,
           type:"spot",
-          q:"Here is another line from a one-step report, made from Ingrid’s notes. Tap the claims that her notes don’t support.",
+          q:"Here is another line from a one-step report, made from the food bank’s notes in this lesson. Tap the claims that the notes don’t support.",
           ask:"isn’t supported by the notes",
           parts:[
             {t:"In January we gave out 412 parcels.", flag:false, why:"The notes say 412."},
@@ -991,11 +991,11 @@ ICA.addUnit({
           id:"t5u2-l3-x4",
           after:3,
           type:"order",
-          q:"Dilnoza wants to send parents a summary of 60 survey answers. Put her steps in a sensible order.",
+          q:"You work in a school office and want to send parents a summary of 60 survey answers. Put the steps in a sensible order.",
           items:[
             {t:"Remove names and private details from the answers", why:"This comes before anything goes into a tool."},
-            {t:"Ask for the answers to be sorted into groups", why:"Sorting comes before counting, because she counts the groups."},
-            {t:"Check ten answers against their groups, then count", why:"She tests the sorting before she builds on it."},
+            {t:"Ask for the answers to be sorted into groups", why:"Sorting comes before counting, because you count the groups."},
+            {t:"Check ten answers against their groups, then count", why:"Test the sorting before you build on it."},
             {t:"Decide which three results parents need", why:"A person chooses what matters, once the numbers are known."},
             {t:"Ask for a short message about those three results", why:"Writing comes last, from checked facts."}
           ]
@@ -1018,7 +1018,7 @@ ICA.addUnit({
           id:"t5u2-l3-x6",
           after:3,
           type:"explain",
-          q:"Ingrid’s manager asks, “Why didn’t you just ask for the whole report? It would be quicker.” Answer for her.",
+          q:"You wrote the food bank’s report in steps. Your manager asks, “Why didn’t you just ask for the whole report? It would be quicker.” What do you answer?",
           size:"3–5 sentences",
           model:"The first draft was quick, but it had at least five problems, and they were hard to see in smooth sentences. For example, it counted the same volunteers three times and left out the broken van. In steps, I could check the table before I used it, and I did the sum myself. When the plan had an invented difficulty, I changed one line and not a whole page. For a short message, I would ask only once.",
           points:[
@@ -1103,13 +1103,13 @@ ICA.addUnit({
           h:"What your material changes",
           body:[
             "Without material, a chatbot answers from patterns in its training. When you paste a text or attach a file, the answer can be based on that text. This is called [[grounding-ai|grounding]], and the text you give is the [[ai-source-material|source material]]. Some tools do it automatically by searching the web or your files first.",
-            "Look at the difference. Amina Yusuf wants a short “questions and answers” page about canceling appointments. First she asks without any material:",
-            {ex:"Write a short answer for our clinic’s website: How do I cancel an appointment?", label:"The request"},
+            "Here is the difference. **Practice case (invented):** you work at a clinic, and its website needs a short “questions and answers” page about canceling appointments. First you ask without any material:",
+            {ex:"Write a short answer for our clinic’s website: How do I cancel an appointment?", label:"Invented example: the request"},
             {
               ex:"Please call us at least 24 hours before your appointment. Late cancellations may be charged a fee.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Many clinics have rules like these. Amina’s clinic doesn’t. So she attaches the clinic’s folder of leaflets and asks again:",
+            "Many clinics have rules like these. Yours doesn’t. So you attach the clinic’s folder of leaflets and ask again:",
             {
               ex:"You can cancel with our online form or by phone, at least 24 hours before your appointment.",
               label:"Sample AI answer (written for this lesson)"
@@ -1135,22 +1135,22 @@ ICA.addUnit({
         {
           h:"Ask for proof as well as an answer",
           body:[
-            "Amina now copies only the current leaflet. It contains no patient information, and anyone can pick it up in the waiting room.",
+            "For the next try, copy only the current leaflet. It contains no patient information, and anyone can pick it up in the waiting room.",
             {
               ex:"To cancel or change an appointment, use the online form or call us at least 48 hours before. You don’t need to give a reason. If you feel too ill to come, call as soon as you can.",
-              label:"The leaflet, January 2027 (invented)"
+              label:"Invented example: the leaflet, January 2027"
             },
             {
               ex:"Answer the four questions below for our website. Use only the leaflet text. After each answer, copy the sentence you used. If the leaflet doesn’t answer a question, write “Not in the text.”\n1 How do I cancel? 2 Do I have to say why? 3 What if I’m ill that morning? 4 Is there a fee if I don’t come?",
-              label:"The request"
+              label:"Invented example: the request"
             },
             {
               ex:"1. Use the online form or call at least 48 hours before. (“…use the online form or call us at least 48 hours before.”)\n2. No. (“You don’t need to give a reason.”)\n3. Call as soon as you can. There is no fee. (“If you feel too ill to come, call as soon as you can.”)\n4. Not in the text.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Now Amina can check quickly, because each answer has its proof next to it. First she makes sure that the quoted sentences are really in the leaflet, because a tool can change a quote. Then she compares each answer with its quote.",
-            "Answers 1, 2 and 4 are fine. In answer 3, “There is no fee” has no support. The quote doesn’t say it, and answer 4 says that fees aren’t in the text. She deletes that sentence.",
-            "“Not in the text” is a useful result too. It tells her that patients may have a question the leaflet doesn’t answer. She asks the clinic manager, not the tool."
+            "Now you can check quickly, because each answer has its proof next to it. First make sure that the quoted sentences are really in the leaflet, because a tool can change a quote. Then compare each answer with its quote.",
+            "Answers 1, 2 and 4 are fine. In answer 3, “There is no fee” has no support. The quote doesn’t say it, and answer 4 says that fees aren’t in the text. Delete that sentence.",
+            "“Not in the text” is a useful result too. It tells you that patients may have a question the leaflet doesn’t answer. Ask the clinic manager, not the tool."
           ]
         },
         {
@@ -1168,12 +1168,12 @@ ICA.addUnit({
           h:"Your turn: three documents",
           body:[
             {h:"Your turn"},
-            "A customer writes to Mateo Rojas: “How much is a brake service? And if I bring the bike on Thursday morning, can I have it back the same day?” Mateo has three documents:",
+            "**Practice case (invented):** you run a bike shop. A customer writes: “How much is a brake service? And if I bring the bike on Thursday morning, can I have it back the same day?” You have three documents:",
             {
               list:[
                 "**A.** Price list 2025: “Brake service: 30.”",
                 "**B.** Price list, January 2027: “Brake service: 36. Same-day service on Tuesdays and Wednesdays only.”",
-                "**C.** An email from a supplier with the prices Mateo pays and another customer’s name."
+                "**C.** An email from a supplier with the prices you pay and another customer’s name."
               ]
             },
             "Decide which document to give the tool, and say why the others stay out. Then write the request."
@@ -1182,7 +1182,7 @@ ICA.addUnit({
         {
           h:"Check Your turn",
           body:[
-            "Mateo gives only **B**. Document A is old, and if it’s there, 30 may appear in the answer. Document C is confidential, and it doesn’t answer the question.",
+            "Give the tool only **B**. Document A is old, and if it’s there, 30 may appear in the answer. Document C is confidential, and it doesn’t answer the question.",
             {
               ex:"Write a friendly reply to the customer’s two questions, in under 50 words. Use only the price list below. After the reply, copy the sentences you used. If something isn’t in the list, tell me and don’t guess.\n[The customer’s questions, without the name] [Price list B]",
               label:"Model request"
@@ -1191,7 +1191,7 @@ ICA.addUnit({
               ex:"Hi! A brake service costs 36. We offer same-day service on Tuesdays and Wednesdays, so on Thursday we can’t promise it. Would one of those days suit you?",
               label:"A reply that the list supports"
             },
-            "This request took longer to write than the reply. For one short message, Mateo could simply answer. The method becomes useful when the document is long, or when he answers the same kind of question every day."
+            "This request took longer to write than the reply. For one short message, you could simply answer. The method becomes useful when the document is long, or when you answer the same kind of question every day."
           ]
         },
         {
@@ -1248,7 +1248,7 @@ ICA.addUnit({
           id:"t5u2-l4-x2",
           after:2,
           type:"sort",
-          q:"Kwame wants a tool to answer questions about booking library rooms. Which material should he give it?",
+          q:"You want a tool to answer questions about booking library rooms. Which material should you give it?",
           buckets:["Give it", "Keep it out"],
           items:[
             {t:"The booking rules, dated last month", b:0, why:"They are current and on the topic."},
@@ -1398,16 +1398,16 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Kwame’s first try",
+          h:"A first try that is too quick",
           body:[
-            "Kwame Mensah needs a notice for a seed swap at the library. People bring seeds from their gardens and exchange them. He starts too quickly:",
-            {ex:"Write a notice for our community event.", label:"The request"},
+            "**Practice case (invented):** a library needs a notice for a seed swap. People bring seeds from their gardens and exchange them. You are writing the notice, and you start too quickly:",
+            {ex:"Write a notice for our community event.", label:"Invented example: the request"},
             {
               ex:"Join us for a wonderful community event! There will be something for everyone, with fun activities, refreshments and great company. Don’t miss it!",
               label:"Sample AI answer (written for this lesson)"
             },
             "It could be a notice for almost anything. Many people now write something like this:",
-            {ex:"Make it better and more exciting.", label:"Weak feedback"},
+            {ex:"Make it better and more exciting.", label:"Invented example: weak feedback"},
             {
               ex:"Get ready for an UNFORGETTABLE day! Our amazing community event is back and bigger than ever, with thrilling activities for the whole family!",
               label:"Sample AI answer (written for this lesson)"
@@ -1439,26 +1439,26 @@ ICA.addUnit({
         {
           h:"Two useful rounds",
           body:[
-            "Kwame sees that the first draft is on the wrong path. He doesn’t repair it. He starts again, with everything in one message:",
+            "The first draft of the seed swap notice is on the wrong path. Don’t repair it. Start again, with everything in one message:",
             {
-              ex:"Write a notice for the library door. Goal: people who garden come and bring seeds.\nFacts: Seed Swap, Saturday, April 10, 14:00–16:00, Room 2. Free. Bring seeds in envelopes with the plant’s name on them. You can come without seeds. The main door is closed for repairs; use the Mill Street door.\nUnder 70 words, plain and friendly. Don’t add facts.",
-              label:"The request"
+              ex:"Write a notice for the library door. Goal: people who garden come and bring seeds.\nFacts: Seed Swap, Saturday, April 10, 14:00–16:00, Room 2. Free. Bring seeds in envelopes with the plant’s name on them. You can come without seeds. The main door is closed for repairs; use the side door.\nUnder 70 words, plain and friendly. Don’t add facts.",
+              label:"Invented example: the request"
             },
             {
-              ex:"Seed Swap at the library! Saturday, April 10, 14:00–16:00, Room 2. Free. Bring seeds from your garden and take home something new. Please put them in envelopes with the plant’s name. No seeds? You’re still welcome. Register at the front desk. Note: the main door is closed for repairs, so please use the Mill Street door.",
+              ex:"Seed Swap at the library! Saturday, April 10, 14:00–16:00, Room 2. Free. Bring seeds from your garden and take home something new. Please put them in envelopes with the plant’s name. No seeds? You’re still welcome. Register at the front desk. Note: the main door is closed for repairs, so please use the side door.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "He judges it. *Facts:* “Register at the front desk” is invented. *Goal:* clear. *Order:* people standing at the closed door need the Mill Street line first. *Wording:* fine. So he names two problems and protects the rest:",
+            "Judge it. *Facts:* “Register at the front desk” is invented. *Goal:* clear. *Order:* people standing at the closed door need the line about the side door first. *Wording:* fine. So name two problems and protect the rest:",
             {
-              ex:"Two changes. 1. Delete the sentence about registering; nobody has to register. 2. Move the Mill Street sentence to the top, because the notice hangs on the closed door. Keep everything else exactly the same.",
-              label:"Clear feedback"
+              ex:"Two changes. 1. Delete the sentence about registering; nobody has to register. 2. Move the sentence about the side door to the top, because the notice hangs on the closed door. Keep everything else exactly the same.",
+              label:"Invented example: clear feedback"
             },
             {
-              ex:"Main door closed for repairs: please use the Mill Street door. Seed Swap at the library! Saturday, April 10, 14:00–17:00, Room 2. Free. Bring seeds from your garden and take home something new. Please put them in envelopes with the plant’s name. No seeds? You’re still welcome.",
+              ex:"Main door closed for repairs: please use the side door. Seed Swap at the library! Saturday, April 10, 14:00–17:00, Room 2. Free. Bring seeds from your garden and take home something new. Please put them in envelopes with the plant’s name. No seeds? You’re still welcome.",
               label:"Sample AI answer (written for this lesson)"
             },
             "Both changes are there. But look at the time. It says 17:00 now, and it was 16:00 before. A tool usually writes the whole text again, so a correct detail can change without any warning.",
-            "Kwame finds it because he compares the draft with his *facts*, not only with his two requests. He corrects the number by hand and stops. Another round could change something else.",
+            "You will find it if you compare the draft with your *facts*, and not only with your two requests. Correct the number by hand and stop. Another round could change something else.",
             "Stopping too early is common. In a 2023 study, ten people with little experience worked on a chatbot’s instructions. Most were satisfied as soon as it worked once.",
             {key:"After every round, check two things: did the change happen, and did anything else change?"}
           ]
@@ -1483,7 +1483,7 @@ ICA.addUnit({
           h:"Your turn 1: judge and steer",
           body:[
             {h:"Your turn 1"},
-            "Dilnoza Karimova asked for a message to parents. Her facts: the school is closed on Monday, February 22; Monday’s classes move to Thursday, February 25, at the same times; parents don’t need to reply.",
+            "**Practice case (invented):** a language school asked a tool for a message to parents. The facts: the school is closed on Monday, February 22; Monday’s classes move to Thursday, February 25, at the same times; parents don’t need to reply.",
             {
               ex:"Dear parents, we hope this message finds you well! We are writing to share some exciting news about our schedule. As you may know, our school always tries to offer the best learning experience. The school will be closed on Monday, February 22. Classes will move to later in the week. Please confirm by email.",
               label:"Sample AI answer (written for this lesson)"
@@ -1513,7 +1513,7 @@ ICA.addUnit({
               words:[90, 320],
               t:"Your turn 2: improve a weak request in three rounds",
               prompt:"Work through the three rounds in the brief. Write your new request, then your feedback on the sample draft, then the final notice.",
-              text:"**The weak request:** “Write a notice about our garden event.”\n\n**The facts (invented):** Open Day at Hill Road Community Garden · Saturday, May 15, 10:00–13:00 · free · tea for everyone, but bring your own cup · children come with an adult · use the Hill Road gate, because the river gate is closed · in heavy rain, we move to Sunday, May 16, at the same time.\n\n**Round 1.** Write a clear request: goal, audience, context, limits.\n\n**Round 2.** Here is a sample AI answer, written for this lesson:\n\n“Come to our Garden Open Day on Saturday, May 15, from 10:00 to 13:00! Explore our beautiful garden and enjoy free tea and cake. All ages are welcome. The event takes place rain or shine. Find us at Hill Road Community Garden.”\n\nCompare it with the facts. Write feedback with the two or three most important changes.\n\n**Round 3.** Finish the notice by hand, in 70 words or fewer.",
+              text:"**The weak request:** “Write a notice about our garden event.”\n\n**The facts (invented):** Open Day at the community garden · Saturday, May 15, 10:00–13:00 · free · tea for everyone, but bring your own cup · children come with an adult · use the main gate, because the river gate is closed · in heavy rain, we move to Sunday, May 16, at the same time.\n\n**Round 1.** Write a clear request: goal, audience, context, limits.\n\n**Round 2.** Here is a sample AI answer, written for this lesson:\n\n“Come to our Garden Open Day on Saturday, May 15, from 10:00 to 13:00! Explore our beautiful garden and enjoy free tea and cake. All ages are welcome. The event takes place rain or shine. Find us at the community garden.”\n\nCompare it with the facts. Write feedback with the two or three most important changes.\n\n**Round 3.** Finish the notice by hand, in 70 words or fewer.",
               rubric:[
                 "My request has a goal, readers, facts and limits",
                 "My feedback starts with wrong or missing facts",
@@ -1529,7 +1529,7 @@ ICA.addUnit({
           h:"Check Your turn 2",
           body:[
             {
-              ex:"**Round 1.** Write a notice for a garden’s Open Day. Goal: neighbors who have never visited come and find the right gate. Facts: [all the facts]. Under 70 words, friendly and plain. Don’t add facts.\n\n**Round 2.** Three changes. 1. Correct the rain plan: in heavy rain we move to Sunday, May 16, same time. 2. Delete “cake,” and ask people to bring a cup. 3. Add that children come with an adult, and that only the Hill Road gate is open.\n\n**Round 3.** Open Day at Hill Road Community Garden. Saturday, May 15, 10:00–13:00. Free. Come and see the garden and have some tea with us. Please bring your own cup. Children are welcome with an adult. Use the Hill Road gate; the river gate is closed. Heavy rain? We’ll do it on Sunday, May 16, at the same time.",
+              ex:"**Round 1.** Write a notice for a garden’s Open Day. Goal: neighbors who have never visited come and find the right gate. Facts: [all the facts]. Under 70 words, friendly and plain. Don’t add facts.\n\n**Round 2.** Three changes. 1. Correct the rain plan: in heavy rain we move to Sunday, May 16, same time. 2. Delete “cake,” and ask people to bring a cup. 3. Add that children come with an adult, and that only the main gate is open.\n\n**Round 3.** Open Day at the community garden. Saturday, May 15, 10:00–13:00. Free. Come and see the garden and have some tea with us. Please bring your own cup. Children are welcome with an adult. Use the main gate; the river gate is closed. Heavy rain? We’ll do it on Sunday, May 16, at the same time.",
               label:"Model for the three rounds"
             },
             "The most serious problem was “rain or shine.” It sounds normal in a notice, and it could send people to an empty garden. If you found the cake first, that’s fine, but ask which mistake would hurt a visitor more."
@@ -1609,16 +1609,16 @@ ICA.addUnit({
           id:"t5u2-l5-x4",
           after:3,
           type:"spot",
-          q:"Mateo’s facts: spring check, 25 per bike, March 1 to 31, book by phone, closed on Mondays. He asked for one change only: “Make the first line shorter.” Tap everything in the new draft that no longer matches his facts.",
+          q:"A bike shop’s facts: spring check, 25 per bike, March 1 to 31, book by phone, closed on Mondays. The owner asked for one change only: “Make the first line shorter.” Tap everything in the new draft that no longer matches the facts.",
           ask:"doesn’t match the facts",
           parts:[
-            {t:"Spring check for your bike!", flag:false, why:"This is the shorter first line he asked for."},
+            {t:"Spring check for your bike!", flag:false, why:"This is the shorter first line that the owner asked for."},
             " ",
             {t:"Only 25 per bike", flag:false, why:"The price is still right."},
             ", ",
-            {t:"from March 1 to April 30", flag:true, why:"The end date changed from March 31. He didn’t ask for this."},
+            {t:"from March 1 to April 30", flag:true, why:"The end date changed from March 31. Nobody asked for this."},
             ". ",
-            {t:"Book online or by phone", flag:true, why:"“Online” is new. His shop takes bookings by phone."},
+            {t:"Book online or by phone", flag:true, why:"“Online” is new. The shop takes bookings by phone."},
             ". ",
             {t:"We’re closed on Mondays", flag:false, why:"This matches."},
             "."
@@ -1740,48 +1740,48 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Ingrid’s Saturday problem",
+          h:"The Saturday problem",
           body:[
-            "Ingrid Lund had eleven volunteers on the Saturday evening shift. Now she has six. Before she opens any tool, she writes on paper:",
+            "**Practice case (invented):** you organize the volunteers for a food bank. The Saturday evening shift had eleven people, and now it has six. Before you open any tool, you write on paper:",
             {
               ex:"Possible causes: the shift is too long; people are tired in winter; nobody says thank you.\nMy favorite idea: two short shifts instead of one long one.\nWhat I know: most people left in the last two months.",
-              label:"Ingrid’s own list"
+              label:"Invented example: your own list"
             },
             {
               ex:"Here is my thinking about losing volunteers on Saturday evenings: [the list]. Don’t solve the problem and don’t rewrite my list.\n1. Which three questions should I answer before I decide?\n2. Which possible cause have I missed?\n3. What is the strongest reason against two short shifts?",
-              label:"The request"
+              label:"Invented example: the request"
             },
             {
               ex:"1. Did people leave at about the same time, and what else changed then? Did they leave the food bank or only this shift? Did anyone ask them why?\n2. New volunteers may not know whom to ask for help. Studies show that 70% of volunteers leave because of poor communication.\n3. Two shifts need more people in total and an extra handover. With only six volunteers, this could make the shortage worse.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "She sorts the answer into three groups:",
+            "Sort the answer into three groups:",
             {
               table:[
                 ["Group", "What goes in it"],
-                ["Use", "“Did anyone ask them why?” She hadn’t. Also, the reason against two shifts."],
+                ["Use", "“Did anyone ask them why?” Nobody had. Also, the reason against two shifts."],
                 ["Check", "Do new volunteers here lack help? What else changed two months ago?"],
-                ["Ignore", "“70% of volunteers.” It has no source, so it has no place in her decision."]
+                ["Ignore", "“70% of volunteers.” It has no source, so it has no place in your decision."]
               ]
             },
-            "The tool didn’t find the answer. It returned a good question that Ingrid, with all her experience, had not asked."
+            "The tool didn’t find the answer. It returned a good question that nobody at the food bank had asked."
           ]
         },
         {
           h:"Ask how it could fail",
           body:[
-            "People like their own plans. It helps to imagine that the plan has already failed and to look for reasons. This exercise is often called a [[ai-premortem|premortem]]. Ingrid tries it:",
+            "People like their own plans. It helps to imagine that the plan has already failed and to look for reasons. This exercise is often called a [[ai-premortem|premortem]]. Here it is for the food bank:",
             {
               ex:"Imagine it’s three months from now. We changed to two short shifts, and it failed. Give four likely reasons. For each one, give an early sign I could watch for.",
-              label:"The request"
+              label:"Invented example: the request"
             },
             {
               ex:"1. Too few people for both shifts. Early sign: empty places in the second week.\n2. Confusion at the handover. Early sign: tasks done twice.\n3. People travel a long way for a short shift. Early sign: complaints about travel.\n4. The budget for extra paid staff runs out. Early sign: overtime costs.",
               label:"Sample AI answer (written for this lesson)"
             },
-            "Reason 4 doesn’t fit, because the food bank has no paid staff. Reason 3 makes her stop. *How do they travel home?*",
-            "She calls two people who left. Both say the same thing: two months ago, the last bus on Saturday was moved from 21:30 to 20:45. The shift ends at 21:00.",
-            "The solution is to finish at 20:30. No list of typical reasons could contain that bus. The questions led her toward it, and two short phone calls found it."
+            "Reason 4 doesn’t fit, because the food bank has no paid staff. Reason 3 leads to a new question: *How do they travel home?*",
+            "So you call two people who left. Both say the same thing: two months ago, the last bus on Saturday was moved from 21:30 to 20:45. The shift ends at 21:00.",
+            "The solution is to finish at 20:30. No list of typical reasons could contain that bus. The questions led you toward it, and two short phone calls found it."
           ]
         },
         {
@@ -1795,10 +1795,10 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn: Tarek’s plan",
+          h:"Your turn: automatic replies",
           body:[
             {h:"Your turn"},
-            "Tarek Haddad wants every message to the bike shop to get an automatic reply written by AI, day and night. “Customers hate waiting,” he says. The shop gets about 20 messages a day. Some ask for prices, some are complaints, and some say that a brake has failed.",
+            "**Practice case (invented):** a mechanic wants every message to a bike shop to get an automatic reply written by AI, day and night, because customers hate waiting. The shop gets about 20 messages a day. Some ask for prices, some are complaints, and some say that a brake has failed.",
             "First write your own list: two good things about the plan and two worries. Then write one request to a tool that asks for missing questions, and one that asks how the plan could fail. Last, name one person you would ask."
           ]
         },
@@ -1806,10 +1806,10 @@ ICA.addUnit({
           h:"Check Your turn",
           body:[
             {
-              ex:"**My list.** Good: customers get an answer at night; Mateo has more time for repairs. Worries: a wrong price; a bad answer about a broken brake.\n\n**Request 1.** Here is a plan and my own list: [plan and list]. Don’t judge the plan yet. Which three questions should the shop answer first? Which kind of message have I forgotten?\n\n**Request 2.** Imagine that the shop stopped the automatic replies after one month. Give four likely reasons and one early sign for each.\n\n**A person.** A customer who sent a complaint last month: what kind of reply would have helped?",
+              ex:"**My list.** Good: customers get an answer at night; the mechanics have more time for repairs. Worries: a wrong price; a bad answer about a broken brake.\n\n**Request 1.** Here is a plan and my own list: [plan and list]. Don’t judge the plan yet. Which three questions should the shop answer first? Which kind of message have I forgotten?\n\n**Request 2.** Imagine that the shop stopped the automatic replies after one month. Give four likely reasons and one early sign for each.\n\n**A person.** A customer who sent a complaint last month: what kind of reply would have helped?",
               label:"Model"
             },
-            "Tarek’s idea isn’t foolish. Thinking it through may lead to a smaller and better version: automatic replies about opening hours only, and a person for everything else. In {{ai-agents-and-permissions}} you can read more about tools that act without asking."
+            "The idea isn’t foolish. Thinking it through may lead to a smaller and better version: automatic replies about opening hours only, and a person for everything else. In {{ai-agents-and-permissions}} you can read more about tools that act without asking."
           ]
         },
         {
@@ -1877,7 +1877,7 @@ ICA.addUnit({
           id:"t5u2-l6-x3",
           after:2,
           type:"spot",
-          q:"Kwame asked a tool what he may have missed in his plan for a reading club. Tap the parts he should **not** use without checking or removing.",
+          q:"A librarian asked a tool what might be missing in a plan for a reading club. Tap the parts that should **not** stay in the plan without a check.",
           ask:"shouldn’t be used as it is",
           parts:[
             {t:"Have you asked people which day suits them?", flag:false, why:"This is a useful question, and it makes no claim."},
@@ -1891,13 +1891,13 @@ ICA.addUnit({
             {
               t:"Some people may not have money for a new book each month.",
               flag:false,
-              why:"It’s a possible problem that Kwame can easily think about and check."
+              why:"It’s a possible problem that the librarian can easily think about and check."
             },
             " ",
             {
               t:"Your library’s Tuesday group had the same problem last year.",
               flag:true,
-              why:"The tool has no way to know this unless Kwame told it. He should ask the group."
+              why:"The tool has no way to know this unless someone told it. The librarian should ask the group."
             },
             " ",
             {t:"What will you do if only three people come?", flag:false, why:"This is a good question about how the plan could fail."}
@@ -1907,13 +1907,13 @@ ICA.addUnit({
           id:"t5u2-l6-x4",
           after:1,
           type:"order",
-          q:"Dilnoza must decide whether to offer Saturday classes. Put the steps in the order from this lesson.",
+          q:"You must decide whether your school will offer Saturday classes. Put the steps in the order from this lesson.",
           items:[
-            {t:"Write down her own reasons, ideas and doubts", why:"Her own list comes first, before a fluent answer can replace it."},
-            {t:"Ask a tool which questions and causes are missing", why:"This adds to her list."},
-            {t:"Ask a tool for the strongest case against her favorite idea", why:"She needs a favorite idea before she can test it."},
+            {t:"Write down your own reasons, ideas and doubts", why:"Your own list comes first, before a fluent answer can replace it."},
+            {t:"Ask a tool which questions and causes are missing", why:"This adds to your list."},
+            {t:"Ask a tool for the strongest case against your favorite idea", why:"You need a favorite idea before you can test it."},
             {t:"Talk to two teachers and two parents", why:"They know things that no tool has."},
-            {t:"Decide, and write down the reason", why:"The decision is hers, and the reason helps her later."}
+            {t:"Decide, and write down the reason", why:"The decision is yours, and the reason helps you later."}
           ]
         },
         {
@@ -1934,7 +1934,7 @@ ICA.addUnit({
           type:"explain",
           q:"A manager says, “We don’t need a meeting. I asked the AI for arguments for and against, so I have heard both sides.” Reply politely.",
           size:"3–5 sentences",
-          model:"The arguments are a good way to prepare, and they may show us a gap. But the tool gives typical arguments, and it can’t know what has happened here. In Ingrid’s case, only the volunteers knew that the last bus had changed. People who disagree can also answer our questions and explain what they have seen. Could we ask each person to write one worry first, and then have a short meeting?",
+          model:"The arguments are a good way to prepare, and they may show us a gap. But the tool gives typical arguments, and it can’t know what has happened here. In the food bank example, only the volunteers knew that the last bus had changed. People who disagree can also answer our questions and explain what they have seen. Could we ask each person to write one worry first, and then have a short meeting?",
           points:[
             "Accepts that the arguments are useful for preparing",
             "Explains that a tool lacks local knowledge",
@@ -2017,7 +2017,7 @@ ICA.addUnit({
       id:"t5u2-q03",
       lesson:"t5u2-l1",
       level:2,
-      q:"Tarek Haddad types: “Write a sign about the air pump.” The pump outside the shop is broken until Tuesday. What is the most useful thing to add?",
+      q:"You type: “Write a sign about the air pump.” The pump outside your shop is broken until Tuesday. What is the most useful thing to add?",
       options:[
         {t:"It’s broken until Tuesday; use the one inside.", ok:true, why:"Right. These are the facts the reader needs, and the tool can’t know them."},
         {t:"You are the best sign writer in the whole world.", why:"A role gives no facts, so the sign would still be a guess."},
@@ -2041,11 +2041,11 @@ ICA.addUnit({
       id:"t5u2-q05",
       lesson:"t5u2-l1",
       level:3,
-      q:"Ingrid Lund asks for a message to volunteers and writes: “We might need extra drivers on Saturday.” The draft says: “We need extra drivers on Saturday.” What should she do first?",
+      q:"An organizer asks for a message to volunteers and writes: “We might need extra drivers on Saturday.” The draft says: “We need extra drivers on Saturday.” What should the organizer do first?",
       options:[
-        {t:"Send it, because the draft is clearer than what she wrote.", why:"It’s shorter, but it says something she doesn’t know to be true."},
+        {t:"Send it, because the draft is clearer than the request.", why:"It’s shorter, but it says something that isn’t certain."},
         {t:"Put “might” back, because a possibility became a fact.", ok:true, why:"Right. Without it, drivers may keep the day free for nothing."},
-        {t:"Start again with a much longer list of details.", why:"Her request had the fact. One word needs correcting."},
+        {t:"Start again with a much longer list of details.", why:"The request had the fact. One word needs correcting."},
         {t:"Ask the tool to sound more confident throughout.", why:"More confidence would make the same problem worse."}
       ]
     },
@@ -2053,12 +2053,12 @@ ICA.addUnit({
       id:"t5u2-q06",
       lesson:"t5u2-l1",
       level:3,
-      q:"Amina’s request gives a goal, readers and limits, but no facts about the new opening hours. The draft looks excellent. What is the best conclusion?",
+      q:"A clinic’s request gives a goal, readers and limits, but no facts about the new opening hours. The draft looks excellent. What is the best conclusion?",
       options:[
         {t:"The hours are right, because the rest is so good.", why:"Good writing says nothing about whether a detail is true."},
         {t:"The draft is useless, and none of it can be kept.", why:"The structure and tone may be fine. The hours need replacing."},
-        {t:"The goal was unclear, so she must change that first.", why:"The goal was given. The missing part is the context."},
-        {t:"The hours in it are guesses until she checks them.", ok:true, why:"Right. She never gave them, so they came from typical patterns."}
+        {t:"The goal was unclear, so that must change first.", why:"The goal was given. The missing part is the context."},
+        {t:"The hours in it are guesses until someone checks them.", ok:true, why:"Right. The request never gave them, so they came from typical patterns."}
       ]
     },
     {
@@ -2089,7 +2089,7 @@ ICA.addUnit({
       id:"t5u2-q09",
       lesson:"t5u2-l2",
       level:2,
-      q:"All three of Kwame’s examples describe free events. A group’s message says that its concert costs 8. What might go wrong?",
+      q:"A library’s request has three examples, and all of them describe free events. A group’s message says that its concert costs 8. What might go wrong?",
       options:[
         {t:"The new line may say that the concert is free.", ok:true, why:"Right. The examples share that feature, so it can be copied."},
         {t:"The concert may be put on two lines.", why:"Nothing in the examples suggests two lines."},
@@ -2101,12 +2101,12 @@ ICA.addUnit({
       id:"t5u2-q10",
       lesson:"t5u2-l2",
       level:2,
-      q:"Amina needs one short, polite sentence for the clinic’s door: “Closed for training, back at 13:00.” What is the simplest good approach?",
+      q:"A clinic needs one short, polite sentence for its door: “Closed for training, back at 13:00.” What is the simplest good approach?",
       options:[
         {t:"Collect five door signs and use them as examples.", why:"That is a lot of work for one sentence."},
         {t:"Give one long example from last year’s holiday sign.", why:"Its old dates and reasons could be copied."},
         {t:"Describe it: one polite sentence with the two facts.", ok:true, why:"Right. It’s one text, once, and the rule is easy to say."},
-        {t:"Ask for a sign and let the tool choose the reason.", why:"The reason and the time are facts that only she has."}
+        {t:"Ask for a sign and let the tool choose the reason.", why:"The reason and the time are facts that only the clinic has."}
       ]
     },
     {
@@ -2125,7 +2125,7 @@ ICA.addUnit({
       id:"t5u2-q12",
       lesson:"t5u2-l2",
       level:3,
-      q:"Ingrid’s tool returns 40 lines in exactly the format she showed. She decides that the content must be right too. What is the problem with this?",
+      q:"A tool returns 40 lines in exactly the format you showed. You decide that the content must be right too. What is the problem with this?",
       options:[
         {t:"Forty lines is too many for any tool to format.", why:"The format came out well. The number of lines isn’t the issue."},
         {t:"Examples should never be used when there are more than ten lines.", why:"There is no such rule. Repeated formats are a good use for examples."},
@@ -2165,7 +2165,7 @@ ICA.addUnit({
       id:"t5u2-q15",
       lesson:"t5u2-l3",
       level:2,
-      q:"Mateo asks for a table of 30 parts and prices from a supplier’s list. Next, he wants a quote made from the table. What should he do between the two steps?",
+      q:"You ask for a table of 30 parts and prices from a supplier’s list. Next, you want a quote made from the table. What should you do between the two steps?",
       options:[
         {t:"Ask the tool whether the table is correct", why:"It may simply agree. The list is the real check."},
         {t:"Compare the table with the supplier’s list", ok:true, why:"Right. A wrong price here would go into every quote."},
@@ -2177,7 +2177,7 @@ ICA.addUnit({
       id:"t5u2-q16",
       lesson:"t5u2-l3",
       level:2,
-      q:"Amina’s task has these jobs: find the facts in three leaflets, choose what patients need, and write a page. Where is a good place to cut?",
+      q:"A clinic worker’s task has these jobs: find the facts in three leaflets, choose what patients need, and write a page. Where is a good place to cut?",
       options:[
         {t:"After the facts and after the choice, because each can be checked there", ok:true, why:"Right. The kind of work changes at both points."},
         {t:"Only after the page is written, so that the work is not interrupted", why:"Then a wrong fact would already be inside the page."},
@@ -2189,10 +2189,10 @@ ICA.addUnit({
       id:"t5u2-q17",
       lesson:"t5u2-l3",
       level:3,
-      q:"A plan made by a tool has six good lines and one invented line. Kwame thinks, “I’ll fix it when the full text is ready.” Why is this risky?",
+      q:"A plan made by a tool has six good lines and one invented line. You think, “I’ll fix it when the full text is ready.” Why is this risky?",
       options:[
         {t:"The tool will not write a text if the plan has an error", why:"It will write one, and that is the problem."},
-        {t:"A plan with one mistake must be thrown away completely", why:"He can change the one line and keep the rest."},
+        {t:"A plan with one mistake must be thrown away completely", why:"You can change the one line and keep the rest."},
         {
           t:"Later steps build on the line and make it harder to see",
           ok:true,
@@ -2205,12 +2205,12 @@ ICA.addUnit({
       id:"t5u2-q18",
       lesson:"t5u2-l3",
       level:3,
-      q:"In her second attempt, Ingrid did the sum herself and decided not to add the volunteers. What does this show?",
+      q:"A tool puts a food bank’s monthly numbers in a table. The organizer checks it, adds up the parcels with a calculator, and decides not to add up the monthly volunteers. What does this show?",
       options:[
-        {t:"Chatbots can never be used when a report has numbers in it", why:"The tool copied the numbers into a table, and she checked them."},
-        {t:"Some steps need a calculator or local knowledge, not a chatbot", ok:true, why:"Right. She knew that the volunteers were mostly the same people."},
-        {t:"Every step should be done by a person, and tools only cause errors", why:"The tool helped with the table, the plan and the text."},
-        {t:"Totals are not important in a report to people who give money", why:"The total was the answer to their first question."}
+        {t:"Chatbots can never be used when a report has numbers in it", why:"The tool copied the numbers into a table, and the organizer checked them."},
+        {t:"Some steps need a calculator or local knowledge, not a chatbot", ok:true, why:"Right. The organizer knew that the volunteers were mostly the same people each month."},
+        {t:"Every step should be done by a person, and tools only cause errors", why:"The tool helped with the table, and a check showed that it was right."},
+        {t:"Totals are not important in a report to people who give money", why:"They often ask for totals. That’s why the sum needs a calculator."}
       ]
     },
     {
@@ -2241,11 +2241,11 @@ ICA.addUnit({
       id:"t5u2-q21",
       lesson:"t5u2-l4",
       level:2,
-      q:"Dilnoza’s folder has “Fees 2025” and “Fees 2027”. She wants a tool to answer parents’ questions about fees. What should she do first?",
+      q:"Your school’s folder has “Fees 2025” and “Fees 2027”. You want a tool to answer parents’ questions about fees. What should you do first?",
       options:[
         {t:"Give it both files, so that it has more information", why:"More isn’t better when one file is out of date."},
         {t:"Give the tool only the 2027 file", ok:true, why:"Right. With both files there, old and new prices can be mixed."},
-        {t:"Give it neither, and ask for typical school fees", why:"Typical fees are not her school’s fees."},
+        {t:"Give it neither, and ask for typical school fees", why:"Typical fees are not your school’s fees."},
         {t:"Give it both, and ask it to be very careful", why:"“Be careful” doesn’t say which file is right."}
       ]
     },
@@ -2313,12 +2313,12 @@ ICA.addUnit({
       id:"t5u2-q27",
       lesson:"t5u2-l5",
       level:2,
-      q:"Amina asks for one change in a leaflet. The new draft has the change. What should she do next?",
+      q:"You ask for one change in a leaflet. The new draft has the change. What should you do next?",
       options:[
-        {t:"Print it, because the change was made just as she asked", why:"The change is right, but the rest is not checked yet."},
+        {t:"Print it, because the change was made just as you asked", why:"The change is right, but the rest is not checked yet."},
         {t:"Ask the tool to promise that nothing else changed", why:"A promise from the tool isn’t evidence."},
         {t:"Ask for the same change again to make it stronger", why:"The change is done. Another round adds risk."},
-        {t:"Compare the whole draft with her facts once more", ok:true, why:"Right. Other details may have changed in the rewriting."}
+        {t:"Compare the whole draft with your facts once more", ok:true, why:"Right. Other details may have changed in the rewriting."}
       ]
     },
     {
@@ -2337,7 +2337,7 @@ ICA.addUnit({
       id:"t5u2-q29",
       lesson:"t5u2-l5",
       level:3,
-      q:"Tarek has told a tool three times that the shop has no parking. The word “parking” returns in each draft. What is the best next move?",
+      q:"You have told a tool three times that your shop has no parking. The word “parking” returns in each draft. What is the best next move?",
       options:[
         {t:"Open a new chat and give all the facts in one request", ok:true, why:"Right. The old chat keeps returning to an early guess."},
         {t:"Say it a fourth time in capital letters", why:"It’s the same message in the same chat, and it has failed three times."},
@@ -2349,12 +2349,12 @@ ICA.addUnit({
       id:"t5u2-q30",
       lesson:"t5u2-l5",
       level:3,
-      q:"Kwame corrected the time by hand, although he could have asked for another round. Why was this a good decision?",
+      q:"After three rounds, a notice is right except for the time, which changed from 16:00 to 17:00 in the last round. The writer corrects it by hand and doesn’t ask for another round. Why is this a good decision?",
       options:[
         {t:"A tool is not able to change numbers that are in a text", why:"It can change them. It had just done so by mistake."},
         {t:"Three rounds is the official limit for a good conversation", why:"There is no such limit. The reason was the size of the fix."},
-        {t:"The fix was tiny, and a new round could change other details", ok:true, why:"Right. He stopped when asking again cost more than doing it."},
-        {t:"Changes by hand never need to be checked afterward", why:"People make typing mistakes too. He should still read it once."}
+        {t:"The fix was tiny, and a new round could change other details", ok:true, why:"Right. It’s time to stop when asking again costs more than doing it yourself."},
+        {t:"Changes by hand never need to be checked afterward", why:"People make typing mistakes too. The writer should still read it once."}
       ]
     },
     {
@@ -2385,7 +2385,7 @@ ICA.addUnit({
       id:"t5u2-q33",
       lesson:"t5u2-l6",
       level:2,
-      q:"Which request is most likely to show Mateo a real weakness in his idea of opening on Sundays?",
+      q:"Which request is most likely to show you a real weakness in your idea of opening your shop on Sundays?",
       options:[
         {t:"“What is the strongest reason not to open on Sundays?”", ok:true, why:"Right. It asks directly for the case against."},
         {t:"“I want to open on Sundays. Can you say why it’s smart?”", why:"It asks for support, so support is what comes back."},
@@ -2425,14 +2425,14 @@ ICA.addUnit({
       id:"t5u2-q36",
       lesson:"t5u2-l6",
       level:3,
-      q:"Why couldn’t the tool tell Ingrid the real cause of her problem?",
+      q:"Volunteers leave a food bank’s evening shift because the last bus now goes earlier. The organizer doesn’t know this. A tool gets the organizer’s own list and returns useful questions, but it can’t name the cause. Why not?",
       options:[
-        {t:"It was a local fact that she hadn’t given and didn’t know", ok:true, why:"Right. The former volunteers had it, so she had to ask them."},
-        {t:"She had asked for questions, and tools are weak at questions", why:"The questions were useful. One of them led her to call people."},
-        {t:"Her own list was too short for the tool to work with it", why:"A longer list still wouldn’t have included the bus."},
+        {t:"It is a local fact that the organizer hasn’t given and doesn’t know", ok:true, why:"Right. The former volunteers have it, so someone has to ask them."},
+        {t:"The organizer asked for questions, and tools are weak at questions", why:"The questions were useful. A good one can lead you to call people."},
+        {t:"The organizer’s list was too short for the tool to work with it", why:"A longer list still wouldn’t have included the bus."},
         {
-          t:"The tool hid the cause because she had asked it not to solve the problem",
-          why:"A tool doesn’t hide things. The fact was not in anything it had."
+          t:"The tool hid the cause because it had been asked not to solve the problem",
+          why:"A tool doesn’t hide things. The fact is not in anything it has."
         }
       ]
     }
@@ -2473,7 +2473,7 @@ ICA.addUnit({
           },
           {
             ex:"“Two changes. 1. Delete the sentence about registering. 2. Move the address to the top. Keep everything else exactly the same.”",
-            label:"Example: clear feedback"
+            label:"Invented example: clear feedback"
           },
           "After each round, check two things: did the change happen, and did anything else change? A tool usually writes the whole text again, so a correct time or price can change without a warning.",
           "**Watch the small words.** “Expected on Thursday” can become “arrives on Thursday,” and “we might need” can become “we need.” These changes make promises you didn’t make.",
@@ -2510,7 +2510,7 @@ ICA.addUnit({
       levels:{
         starter:[
           "Sometimes it’s easier to show than to explain. If you want ten lines in the same format, give the tool two or three finished lines and ask it to continue. This is called [[example-prompting|prompting with examples]].",
-          {ex:"Message: Please send me a receipt. → Payment\nMessage: Omar is ill today. → Absence\nMessage: What time does class end? →", label:"Example"},
+          {ex:"Message: Please send me a receipt. → Payment\nMessage: My son is ill today. → Absence\nMessage: What time does class end? →", label:"Invented example: sorting messages"},
           "Examples are good at showing **shape**: layout, length, tone and categories. They are weak at showing what is **true**. A perfect format can still have a wrong fact in it.",
           "The tool can’t see which parts of a sample matter to you. It may copy an old price, a name or the same first word every time. So use blanks for facts, such as [price], and make the samples different from each other.",
           {key:"Invent your examples. Don’t paste real people’s messages."}
@@ -2537,7 +2537,7 @@ ICA.addUnit({
           "**Checking what they teach.** Cover your instructions and read only the samples. List every rule that a stranger could learn from them: “All events are free.” “Every reply offers a refund.” Remove the rules you don’t want.",
           {
             ex:"Example given: “New chain: 48 in total. Ready in two days. Includes a free safety check.”\nNew quote: “Two new tires: 64 in total. Ready in two days. Includes a free safety check.”\nThe price is new. The other two promises came from the old job.",
-            label:"Example: facts that came along"
+            label:"Invented example: facts that came along"
           },
           "Read the result twice: once for the format, and once for facts from the old case.",
           "If the result still goes wrong, look at the samples before you write longer instructions. Often one new sample of the difficult case fixes the problem. If the samples and the instructions disagree, change one of them, because the tool may follow either."
@@ -2654,7 +2654,7 @@ ICA.addUnit({
             ]
           },
           "Say what you *don’t* want too: “Don’t solve the problem, and don’t rewrite my list.” Then your thinking stays yours.",
-          "**Limits.** The tool returns typical reasons. It has no local facts unless you give them. In Working with AI, Unit 2, Lesson 6, the real cause of a volunteer problem was an earlier last bus, and only the volunteers knew about it.",
+          "**Limits.** The tool returns typical reasons. It has no local facts unless you give them. Imagine that volunteers leave an evening shift because the last bus now goes earlier. The tool can’t know that. The volunteers can tell you.",
           "**In a group,** ask everyone to write ideas before anyone opens a tool. If ten people ask similar tools the same question, they may all bring the same idea.",
           "**Don’t get stuck.** A tool can produce objections forever. Choose the one or two that could really stop the plan, find out more about them, and decide. Then write one line about your reason. In three months, it will help you see whether the plan failed because of bad luck or because of something you could have known.",
           "Leave out names and private details, especially when the problem is about people."

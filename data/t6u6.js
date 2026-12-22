@@ -1,7 +1,7 @@
 /* How Modern IT Works · Unit 6 · How software gets made */
 ICA.addUnit({
   id:"t6u6", track:"t6", n:6, title:"How software gets made", icon:"🏗️",
-  blurb:"Follow one small wish, a waiting list for a full cooking class, from a hurried email to a release, a bug and a way back. On the way you meet the people on a software team, learn to turn a vague request into clear tasks, and see what real cases teach about testing, open source and old systems. No coding needed.",
+  blurb:"Follow one practice case, a waiting list for full evening classes, from a hurried email to a release, a failure and a way back. On the way you see who does what on a software team, learn to turn a vague request into clear tasks, and see what real cases teach about testing, open source and old systems. No coding needed.",
   goals:[
     "Describe the path of software from an idea to a release, and who does what on the way",
     "Turn a vague request into small, clear tasks that can be checked",
@@ -25,11 +25,11 @@ ICA.addUnit({
       {t:"A list of the hours that each person has worked", why:"Hours don’t show whether the product helps anyone."},
       {t:"A new plan for the next twelve months", why:"Plans may be discussed, but the review is about what has been finished."},
       {t:"The code, line by line, to all customers", why:"Developers look at code in a code review. Users look at the result."}]},
-    {id:"t6u6-cp03", lesson:"t6u6-l7", level:1, q:"Sione changes a copy of an open source calendar for his choir. What happens to the official version?", options:[
-      {t:"It changes at the same moment for all users", why:"His copy and the official version are separate."},
-      {t:"It can’t be used by others until he has finished", why:"Many people can work with copies at the same time."},
-      {t:"It becomes his, because he made the last change", why:"The project keeps its maintainers and its license."},
-      {t:"Nothing, unless a maintainer accepts his change", ok:true, why:"He can offer it. The maintainers decide."}]},
+    {id:"t6u6-cp03", lesson:"t6u6-l7", level:1, q:"A choir member changes a copy of an open source calendar for the choir. What happens to the official version?", options:[
+      {t:"It changes at the same moment for all users", why:"The copy and the official version are separate."},
+      {t:"It can’t be used by others until the choir member has finished", why:"Many people can work with copies at the same time."},
+      {t:"It belongs to the choir member, who made the last change", why:"The project keeps its maintainers and its license."},
+      {t:"Nothing, unless a maintainer accepts the change", ok:true, why:"The choir member can offer it. The maintainers decide."}]},
     {id:"t6u6-cp04", lesson:"t6u6-l1", level:2, q:"A hotel manager writes, “We need an app with a map.” On the phone she says, “Guests call the desk 30 times a day to ask where breakfast is.” What should be written down as the need?", options:[
       {t:"Guests want to use more apps while they are on vacation", why:"Nobody said this. They want breakfast."},
       {t:"Guests can’t find the breakfast room by themselves", ok:true, why:"This is the problem behind the calls. A sign near the elevator might solve it by lunchtime."},
@@ -104,31 +104,31 @@ ICA.addUnit({
       "Look at the two arrows that go back. Testing sends work back to building. And after a release, people use the software in ways nobody expected, so the team understands the problem better and starts again."
     ]},
     {h:"A request arrives", body:[
-      "In this unit, you follow one small feature from beginning to end. A **feature** is one thing that software lets you do.",
-      "The Millbrook Center uses Slotkeeper, an online booking system, for its classes and rooms. A company of seven people makes it, and about 60 clubs, centers and small schools pay to use it. On Tuesday, January 12, a developer there, Anika Sharma, gets this email from Yusuf Demir, who runs events at Millbrook.",
-      {ex:"Hi Anika! Can you make Slotkeeper fairer please? Our cooking class is always full but half empty!! People are upset with me. Maybe a big red button for people who don’t come? Thank you, you are the best!! Yusuf", label:"The request"},
-      "Read it again. *Always full but half empty.* Yusuf isn’t confused. He is describing something real, in a hurry, between two phone calls.",
+      "A **feature** is one thing that software lets you do. In this unit, you follow one small feature from beginning to end.",
+      "**Practice case (invented): a waiting list for a class-booking system.** A company of seven people makes an online booking system. About 60 clubs, community centers and small schools pay to use it. One day, a developer there gets this email from a customer, who organizes classes at a community center.",
+      {ex:"Hi! Can you make the booking system fairer please? Our cooking class is always full but half empty!! People are upset with me. Maybe a big red button for people who don’t come? Thank you, you are the best!! [name]", label:"Practice case (invented): the request"},
+      "Read it again. *Always full but half empty.* The customer isn’t confused. This is a description of something real, written in a hurry.",
       "The email holds three different things, and it helps to separate them."
     ]},
     {h:"Request, need, solution", body:[
-      {table:[["","What it is","In Yusuf’s email"],["**Request**","What the person asks for","“Make it fairer”"],["**Need**","The problem in the person’s day","We don’t know yet"],["**Solution**","One possible answer","A big red button"]]},
+      {table:[["","What it is","In this email"],["**Request**","What the person asks for","“Make it fairer”"],["**Need**","The problem in the person’s day","We don’t know yet"],["**Solution**","One possible answer","A big red button"]]},
       "A doctor hears “I need stronger pills” and asks, “Where does it hurt?” Good developers do the same. The person who asks is the expert on the problem. That doesn’t make their first idea the best solution, and it doesn’t make it a silly one.",
-      "If Anika builds the red button, she builds a way to punish people who don’t come. Would the class be fuller? Nobody has checked. If she writes back “Please be more specific”, Yusuf will probably give up. So she asks for ten minutes on the phone."
+      "If the developer builds the red button, it becomes a way to punish people who don’t come. Would the class be fuller? Nobody has checked. If the answer is “Please be more specific”, the customer will probably give up. A better answer is to ask for ten minutes on the phone."
     ]},
     {h:"Your turn 1: ask before you build", body:[
       {h:"Your turn 1"},
-      "You are Anika. You have ten minutes with Yusuf. Write four questions that would help you find the need. Avoid questions that he can answer with only “yes” or “no”.",
-      "Our questions, and his answers, are at the start of the next part."
+      "You are the developer. You have ten minutes on the phone with the customer. Write four questions that would help you find the need. Avoid questions that can be answered with only “yes” or “no”.",
+      "Our questions, and the customer’s answers, are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {table:[["A useful question","What Yusuf said"],["What happened the last time the class was “full but half empty”?","“Fourteen people booked. Five canceled that week, so nine were left. And I had twelve names on paper who wanted a place!”"],["What did you do with the twelve names?","“I phoned them at lunch. Most were at work. I filled one place.”"],["Who is upset, and what do they say?","“The people on my paper list. They hear later that there were empty chairs.”"],["How often does it happen?","“Almost every full class. Three or four a week in all.”"]]},
+      {table:[["A useful question","What the customer said"],["What happened the last time the class was “full but half empty”?","“Fourteen people booked. Five canceled that week, so nine were left. And I had twelve names on paper who wanted a place!”"],["What did you do with the twelve names?","“I phoned them at lunch. Most were at work. I filled one place.”"],["Who is upset, and what do they say?","“The people on my paper list. They hear later that there were empty chairs.”"],["How often does it happen?","“Almost every full class. Three or four a week in all.”"]]},
       "Now the need is clear, and it is different from the request. People **do** cancel, as they should. The empty places stay empty because nobody can reach the waiting people in time. A red button would have punished people for doing the right thing.",
       {key:"A good first question is “What happened the last time?” It brings back a real day, with numbers and names. “What do you want?” brings back a wish."},
-      "Anika writes one sentence, and Yusuf says “Yes! That!”: *When someone cancels a full class, a person who is waiting should get the place, without anybody having to phone.* That is a waiting list."
+      "The developer writes one sentence and reads it back, and the customer says “Yes! That!”: *When someone cancels a full class, a person who is waiting should get the place, without anybody having to phone.* That is a waiting list."
     ]},
     {h:"Why late mistakes cost more", body:[
-      "Suppose the team had misunderstood Yusuf. What would it cost to put that right?",
-      {table:[["Mistake found while…","What has to change"],["Talking to Yusuf","One sentence"],["Drawing the screens","A few drawings"],["Building","Drawings, and days of code"],["Testing","Code, tests and the release date"],["After the release","All of that, plus 60 customers’ trust and data"]]},
+      "Suppose the team had misunderstood the customer. What would it cost to put that right?",
+      {table:[["Mistake found while…","What has to change"],["Talking to the customer","One sentence"],["Drawing the screens","A few drawings"],["Building","Drawings, and days of code"],["Testing","Code, tests and the release date"],["After the release","All of that, plus 60 customers’ trust and data"]]},
       "Each step stands on the one before it. This is why the first steps, which look like “only talking”, are real work. It is also why HealthCare.gov’s late changes were so expensive: whole layers had to be built again.",
       "Be careful with one popular claim. You may read that a late mistake costs “exactly 100 times more”. The real figure depends on the project. For small teams that can release a fix in an hour, the difference may be small. The direction is what matters."
     ]},
@@ -166,17 +166,17 @@ ICA.addUnit({
       {t:"We should have a button that exports everything to a spreadsheet", b:1, why:"It is one way to stop the copying. There may be better ones."},
       {t:"Parents phone us because they don’t know if a class was canceled", b:0, why:"The problem is clear, and several solutions are possible."},
       {t:"The app needs a chat window", b:1, why:"What would people use it for? We don’t know the need yet."}]},
-    {id:"t6u6-l1-x3", after:3, type:"mcq", q:"Why didn’t Anika build the red button at once?", options:[
-      {t:"A button is too difficult for a company of seven people", why:"A button is easy to build. The question is whether it would help."},
-      {t:"Yusuf isn’t technical, so his ideas can’t be used", why:"Yusuf is the expert on what happens at Millbrook. His description was exact: full but half empty."},
-      {t:"She didn’t know yet which problem it should solve", ok:true, why:"The email had a request and a solution, but no clear need. Ten minutes on the phone showed that the problem was somewhere else."},
+    {id:"t6u6-l1-x3", after:3, type:"mcq", q:"In the practice case, why was it right not to build the red button at once?", options:[
+      {t:"A button is too difficult for a company of seven people", why:"A button is easy to make. The question is whether it would help."},
+      {t:"The customer isn’t technical, so the idea can’t be used", why:"The customer is the expert on what happens in the classes. The description was exact: full but half empty."},
+      {t:"The developer didn’t know yet which problem it should solve", ok:true, why:"The email had a request and a solution, but no clear need. Ten minutes on the phone showed that the problem was somewhere else."},
       {t:"New features must always wait for the next year’s plan", why:"Small teams often start new work within weeks. The delay here was one phone call."}]},
-    {id:"t6u6-l1-x4", after:5, type:"mcq", q:"Which question would teach Anika the most?", options:[
-      {t:"“Do you want a waiting list?”", why:"Yusuf would say yes, and she would learn nothing about his day. The question already contains the answer."},
-      {t:"“Can you tell me about the last class that was half empty?”", ok:true, why:"A real event gives facts: how many canceled, who was waiting, and what he tried."},
-      {t:"“How important is this, from 1 to 10?”", why:"He would probably say 10. The number doesn’t describe the problem."},
+    {id:"t6u6-l1-x4", after:5, type:"mcq", q:"Which question would teach the developer the most?", options:[
+      {t:"“Do you want a waiting list?”", why:"The customer would say yes, and the developer would learn nothing new. The question already contains the answer."},
+      {t:"“Can you tell me about the last class that was half empty?”", ok:true, why:"A real event gives facts: how many canceled, who was waiting, and what the customer tried."},
+      {t:"“How important is this, from 1 to 10?”", why:"The answer would probably be 10. The number doesn’t describe the problem."},
       {t:"“Which color should the button be?”", why:"This question is about a solution that nobody has chosen."}]},
-    {id:"t6u6-l1-x5", after:5, type:"number", q:"Fourteen people booked a class. Five canceled. Yusuf filled one of the free places by phone. How many of the 14 chairs were empty?", answer:4, tol:0, unit:"chairs", why:"14 − 5 = 9 people. 9 + 1 = 10 people. 14 − 10 = **4 empty chairs**, while 11 people on his list were still waiting.", wrongs:[{v:5, tol:0, why:"Five canceled, but one place was filled again."},{v:9, tol:0, why:"Nine is the number of people who kept their booking. The question asks about empty chairs."},{v:10, tol:0, why:"Ten people came. Take that from the 14 chairs."}], hint2:"First find how many people came in the end."},
+    {id:"t6u6-l1-x5", after:5, type:"number", q:"Fourteen people booked a class. Five canceled. The organizer filled one of the free places by phone. How many of the 14 chairs were empty?", answer:4, tol:0, unit:"chairs", why:"14 − 5 = 9 people. 9 + 1 = 10 people. 14 − 10 = **4 empty chairs**, while 11 people on the list were still waiting.", wrongs:[{v:5, tol:0, why:"Five canceled, but one place was filled again."},{v:9, tol:0, why:"Nine is the number of people who kept their booking. The question asks about empty chairs."},{v:10, tol:0, why:"Ten people came. Take that from the 14 chairs."}], hint2:"First find how many people came in the end."},
     {id:"t6u6-l1-x6", after:6, type:"mcq", q:"A team notices in the last week that its hospital app must also work offline. Why is this so expensive now?", options:[
       {t:"Programmers charge more money in the last week of a project", why:"The price of an hour may be the same. More hours are needed."},
       {t:"Working offline changes earlier decisions, so finished work must be done again", ok:true, why:"The design, the way data is stored and the tests all depended on a connection. The change goes through every layer."},
@@ -205,7 +205,7 @@ ICA.addUnit({
   ,
   /* ===================== LESSON 2 · Who does what on a software team ===================== */
   {id:"t6u6-l2", title:"Who does what on a software team", minutes:55,
-   hook:{q:"Slotkeeper’s small company is planning the waiting list. Five people look at the same idea. One asks, “What happens if two people cancel in the same second?” Whose question is this most likely to be?", options:["The designer’s","The tester’s","The person who answers support calls","The customer’s"], answer:1,
+   hook:{q:"A small software team is planning a waiting list for full classes. Five people look at the same idea. One asks, “What happens if two people cancel in the same second?” Whose question is this most likely to be?", options:["The designer’s","The tester’s","The person who answers support calls","The customer’s"], answer:1,
      reveal:"**The tester’s.** Good testers imagine strange days for a living. The designer asks what people see on a small phone. The support person asks what callers will say. Each role is a different pair of eyes on the same idea, and this lesson shows you what each pair looks for."},
    goals:[
      "Describe the main roles on a software team and what each one worries about",
@@ -215,38 +215,39 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Five people and one idea", body:[
-      {lead:"On Thursday, January 14, five people at Slotkeeper’s company meet on a video call. The subject is Yusuf’s waiting list."},
-      "Anika Sharma has written one sentence at the top of a shared page: *When someone cancels a full class, a person who is waiting should get the place, without anybody having to phone.* Then everyone speaks once.",
-      {list:["**Soledad Quispe:** “Six other customers have asked for something like this. If we do it, the new calendar view waits a month. I think that’s right.”","**Noor Haidari:** “What does a waiting person see? ‘You are number 3’ is friendly. Does it also promise too much?”","**Anika:** “I’d like to use the part that already sends reminder emails. Then we don’t build a second one.”","**Viliami Tau:** “What if two people cancel in the same second? What if someone gets an offer and never answers?”","**Pavel Dvorak:** “How many emails will this send on a busy evening? And what do I tell people who phone and say they never got one?”"]},
-      "Nobody is being difficult. Each question, asked now, saves a bad evening later. Together they are why software is made by teams."
+      {lead:"In 2013, the US health insurance website HealthCare.gov opened, and most visitors met error messages. Official reviewers later named ten lessons from it. Clear leadership comes first."},
+      "So people need to know who decides what. They also need colleagues who see different things. Here is what that looks like in a small team.",
+      "**Practice case (invented): a waiting list for a class-booking system.** A company of seven people makes an online booking system. One need stands at the top of a shared page: *When someone cancels a full class, a person who is waiting should get the place, without anybody having to phone.* Each role reads the sentence and thinks of something else.",
+      {list:["**The product owner:** “Six other customers have asked for something like this. If we do it, the new calendar view waits a month. Is that right?”","**The designer:** “What does a waiting person see? ‘You are number 3’ is friendly. Does it also promise too much?”","**A developer:** “Can we use the part that already sends reminder emails, so that we don’t build a second one?”","**The tester:** “What if two people cancel in the same second? What if someone gets an offer and never answers?”","**Operations and support:** “How many emails will this send on a busy evening? And what do I tell people who phone and say they never got one?”"]},
+      "Each question, asked now, saves a bad evening later. These different views are why software is made by teams."
     ]},
     {h:"The roles", body:[
       "Think of a restaurant. Someone decides what is on the menu, someone cooks, someone tastes, and someone makes sure the gas and water work. A guest sees only the plate.",
       {table:[["Role","Main job","Their favorite question"],["**[[it-product-owner|Product owner]]** or product manager","Decides what is built next, and why","“What helps users most?”"],["**Designer**","Shapes how it looks and works for people","“Will they understand this screen?”"],["**Developer** (programmer, engineer)","Writes and changes the code","“How do we build it so that we can change it later?”"],["**Tester** (quality assurance, QA)","Looks for ways it can go wrong","“What if…?”"],["**Operations**","Keeps the servers running and puts out releases","“What happens at 3 a.m.?”"],["**Support**","Helps users, and brings their problems back to the team","“What are people really calling about?”"],["**Project manager**","Keeps plans, dates and people together","“Who is waiting for whom?”"]]},
       "Large companies add more: security specialists, data analysts, writers who make the help pages, and people who check that blind users and others can use the product.",
-      "At Slotkeeper’s company, seven people do all of this. Soledad is the product owner. Noor designs two days a week. Anika and two others write code. Viliami tests. Pavel runs the servers **and** answers support. Nobody is called “project manager”; Soledad does that too. A role is a job to be done, not always a person."
+      "In our practice case, seven people do all of this. One is the product owner and also keeps the plans and dates. A designer comes two days a week. Three people write code, and one tests. The seventh runs the servers **and** answers support. So a role is a job to be done, not always a person."
     ]},
     {h:"Who decides what, and who decides how", body:[
       "Two kinds of decisions cause most of the arguments on a software team. It helps to keep them apart.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="t6u6a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-panel" x="70" y="8" width="200" height="44" rx="8" stroke-width="2"/><text x="170" y="27" text-anchor="middle">Users and customers</text><text class="s" x="170" y="44" text-anchor="middle">know the problem</text><rect class="d-lup" x="4" y="104" width="144" height="82" rx="8" stroke-width="2"/><text x="76" y="126" text-anchor="middle">WHAT and WHY</text><text class="s" x="76" y="146" text-anchor="middle">product owner</text><text class="s" x="76" y="162" text-anchor="middle">decides, after</text><text class="s" x="76" y="178" text-anchor="middle">listening</text><rect class="d-gold" x="192" y="104" width="144" height="82" rx="8" stroke-width="2"/><text x="264" y="126" text-anchor="middle">HOW</text><text class="s" x="264" y="146" text-anchor="middle">developers and</text><text class="s" x="264" y="162" text-anchor="middle">designer decide</text><text class="s" x="264" y="178" text-anchor="middle">together</text><rect class="d-rose" x="70" y="238" width="200" height="82" rx="8" stroke-width="2"/><text x="170" y="260" text-anchor="middle">IS IT READY?</text><text class="s" x="170" y="280" text-anchor="middle">tester and operations</text><text class="s" x="170" y="296" text-anchor="middle">show the risks before</text><text class="s" x="170" y="312" text-anchor="middle">anyone says yes</text><path class="d-ink" d="M130 54 L98 102" stroke-width="2" marker-start="url(#t6u6a2)" marker-end="url(#t6u6a2)"/><path class="d-ink" d="M150 145 H190" stroke-width="2" marker-start="url(#t6u6a2)" marker-end="url(#t6u6a2)"/><path class="d-ink" d="M95 188 L128 236" stroke-width="2" marker-end="url(#t6u6a2)"/><path class="d-ink" d="M245 188 L212 236" stroke-width="2" marker-end="url(#t6u6a2)"/></svg>', alt:"Users and customers know the problem and talk with the product owner, who decides what to build and why. The product owner and the developers and designer talk in both directions; the developers and designer decide how. Both lead to a third box: is it ready? The tester and operations show the risks before anyone says yes.", cap:"Different people decide different things, and they talk before they decide."},
-      {list:["**What and why:** Shall we build a waiting list or a calendar view first? Soledad decides, after listening to everyone.","**How:** Shall we use the old reminder emails or write a new part? Anika and the other developers decide.","**How long:** The people who do the work estimate it. If Soledad needs it sooner, she can ask what to leave out. She can’t make the work smaller by naming a date."]},
+      {list:["**What and why:** Shall we build a waiting list or a calendar view first? The product owner decides, after listening to everyone.","**How:** Shall we use the old reminder emails or write a new part? The developers decide.","**How long:** The people who do the work estimate it. If the product owner needs it sooner, a fair question is what to leave out. Nobody can make the work smaller by naming a date."]},
       "The last point sounds obvious. Much of the bad blood in software comes from forgetting it."
     ]},
     {h:"Your turn 1: who should answer?", body:[
       {h:"Your turn 1"},
-      "Grace Otieno, Millbrook’s new IT support worker, has five questions for Slotkeeper’s company. Who should answer each one: Soledad, Noor, Anika, Viliami or Pavel?",
-      {ol:["“Will there be a phone app next year?”","“Slotkeeper was very slow last night. Did something happen?”","“Some of our older members can’t read the small gray text. Could it be darker?”","“Did anyone try the booking page with 200 people at the same time?”","“Can the system read our members’ list from a file every night?”"]},
+      "Imagine that you work at a community center that uses this booking system. You have five questions for the company. Who should answer each one: the product owner, the designer, a developer, the tester, or the person for operations and support?",
+      {ol:["“Will there be a phone app next year?”","“The booking system was very slow last night. Did something happen?”","“Some of our older members can’t read the small gray text. Could it be darker?”","“Did anyone try the booking page with 200 people at the same time?”","“Can the system read our members’ list from a file every night?”"]},
       "Our answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {table:[["Question","Who, and why"],["1. A phone app next year?","**Soledad.** It is about what gets built"],["2. Slow last night?","**Pavel.** He watches the servers and answers support"],["3. Text too small and pale?","**Noor.** It is about how people read the screen"],["4. Tried with 200 people?","**Viliami.** Testing under pressure is part of his job"],["5. Read a file every night?","**Anika** can say how it could work. **Soledad** decides whether it will be built"]]},
+      {table:[["Question","Who, and why"],["1. A phone app next year?","**The product owner.** It is about what gets built"],["2. Slow last night?","**Operations and support.** This person watches the servers"],["3. Text too small and pale?","**The designer.** It is about how people read the screen"],["4. Tried with 200 people?","**The tester.** Testing under pressure is part of the job"],["5. Read a file every night?","**A developer** can say how it could work. **The product owner** decides whether it will be built"]]},
       "Question 5 is the interesting one. “Can it?” and “Will you?” are different questions. A developer who says “Yes, that’s possible” has not promised to build it. Many misunderstandings with software companies start exactly there.",
-      "In practice, Grace sends all five to the support address. Pavel’s job is to know who answers what. If a company gives you one front door, use it."
+      "In practice, you would send all five to the support address. It is support’s job to know who answers what. If a company gives you one front door, use it."
     ]},
     {h:"The customer has a role too", body:[
-      "Tomasz Zielinski has been Millbrook’s IT manager for 15 years, and he has seen projects go well and badly. He gives Grace this advice about working with a software company.",
+      "What if you are the customer? You can make the team’s work much easier, or much harder. Compare these habits.",
       {table:[["Less helpful","More helpful"],["Five people send five different wishes","One person collects them and puts them in order"],["“It’s urgent!” about everything","“This one stops us working. That one can wait until summer.”"],["Silence until the release, then complaints","Someone looks at an early version and answers within a few days"],["“You are the experts, do what you like”","“Here is what a busy Thursday looks like for us”"]]},
-      "So Rafael, the director, names one contact person for the waiting list. It is Yusuf, with Grace to help him test. Yusuf puts two dates in his calendar to look at early versions. He is late for the first one, but he comes, and he brings cookies to a video call."
+      "So choose one contact person, and give that person time. Put two dates in the calendar for looking at early versions, before the work begins. Ask a second colleague to try them too. An hour spent on an early version is cheap. The same comments after the release are expensive."
     ]},
     {h:"Your turn 2: one person, two hats", body:[
       {h:"Your turn 2"},
@@ -279,17 +280,17 @@ ICA.addUnit({
       {t:"Store the waiting list in the same database as the bookings", b:1, why:"Users won’t see this. It is a technical choice."},
       {t:"Aim the feature at small clubs, not at large sports arenas", b:0, why:"It decides who the product is for."},
       {t:"Split a long piece of code into three smaller parts", b:1, why:"This makes later changes easier, and developers decide it."}]},
-    {id:"t6u6-l2-x3", after:4, type:"mcq", q:"Grace asks Anika, “Can Slotkeeper send text messages?” Anika says, “Yes, that’s possible.” Grace tells Yusuf, “They’re adding text messages!” What went wrong?", options:[
-      {t:"Anika gave a false answer to a simple question", why:"Her answer was true. It answered “Can it be done?”"},
-      {t:"Grace should never have spoken to a developer", why:"Talking to developers is fine. She only needed one more question."},
-      {t:"Yusuf didn’t ask for text messages himself", why:"It may be useful to him or not. The misunderstanding happened before he heard it."},
-      {t:"“It’s possible” was heard as “we will build it”", ok:true, why:"Whether to build it is Soledad’s decision. A good next question is “Is it planned?”"}]},
-    {id:"t6u6-l2-x4", after:2, type:"mcq", q:"The developers say the waiting list needs four weeks. A big customer wants it in two. What can Soledad sensibly do?", options:[
-      {t:"Ask which smaller part could be ready in two weeks", ok:true, why:"She decides what is built. Making it smaller is a real way to make it sooner."},
+    {id:"t6u6-l2-x3", after:4, type:"mcq", q:"You ask a developer, “Can the booking system send text messages?” The developer says, “Yes, that’s possible.” You tell a colleague, “They’re adding text messages!” What went wrong?", options:[
+      {t:"The developer gave a false answer to a simple question", why:"The answer was true. It answered “Can it be done?”"},
+      {t:"You should never have spoken to a developer", why:"Talking to developers is fine. You only needed one more question."},
+      {t:"Your colleague didn’t ask for text messages", why:"They may be useful or not. The misunderstanding happened before your colleague heard about them."},
+      {t:"“It’s possible” was heard as “we will build it”", ok:true, why:"Whether to build it is the product owner’s decision. A good next question is “Is it planned?”"}]},
+    {id:"t6u6-l2-x4", after:2, type:"mcq", q:"The developers say the waiting list needs four weeks. A big customer wants it in two. What can the product owner sensibly do?", options:[
+      {t:"Ask which smaller part could be ready in two weeks", ok:true, why:"The product owner decides what is built. Making it smaller is a real way to make it sooner."},
       {t:"Tell the team that the estimate is now two weeks", why:"The work stays the same size. Only the number on paper changes."},
-      {t:"Ask Viliami to skip his tests this time", why:"The date is met, and the customer becomes the tester."},
+      {t:"Ask the tester to skip the tests this time", why:"The date is met, and the customer becomes the tester."},
       {t:"Promise two weeks, and explain the delay to them later", why:"The customer will plan with the wrong date. That costs trust."}]},
-    {id:"t6u6-l2-x5", after:5, type:"spot", q:"Millbrook sends this message to Slotkeeper’s company. Tap the parts that make it hard for the team to help.", ask:"makes it hard to help", parts:[
+    {id:"t6u6-l2-x5", after:5, type:"spot", q:"A community center sends this message to the company that makes its booking system. Tap the parts that make it hard for the team to help.", ask:"makes it hard to help", parts:[
       {t:"I’m the contact person for the waiting list.", flag:false, why:"This is useful. The team knows whom to ask."},
       " ",{t:"Everything on the attached list is equally urgent.", flag:true, why:"If everything is urgent, the team has to guess what matters."},
       " ",{t:"On Thursdays we have six classes that start at 6 p.m.", flag:false, why:"A real picture of a busy day helps designers and testers."},
@@ -341,24 +342,24 @@ ICA.addUnit({
       "Imagine two trips. For the first, you book every hotel and train in advance. For the second, you book only the first two nights, and each evening you decide on the next step.",
       "The first is **plan-driven** work. In software, people often call it *waterfall*, because each step flows down into the next and nothing flows back up. The second is **[[it-agile|agile]]** work: build a small part, show it, learn, and decide again.",
       {table:[["","Plan-driven","Agile"],["The plan","Complete at the beginning","A direction now, details later"],["Users see it","Near the end","Every few weeks"],["A change is…","Expensive, needs approval","Expected"],["Good when…","The goal is clear, changes are dangerous or a contract fixes everything","Nobody is sure yet what will help"],["Weak when…","The first idea was wrong","Many teams must finish on one date, or nobody has time to give feedback"]]},
-      "Neither trip is the “modern” one and neither is the “stupid” one. For the software in a heart device, you want careful plans, records and approvals. For a waiting list at a community center, you want to see it on Yusuf’s phone as early as possible. Many real teams mix the two."
+      "Neither trip is the “modern” one and neither is the “stupid” one. For the software in a heart device, you want careful plans, records and approvals. For a waiting list for evening classes, you want to see it on a customer’s phone as early as possible. Many real teams mix the two."
     ]},
     {h:"The words: backlog, sprint, review", body:[
       "The most common agile method is called **Scrum**. Its official guide is shorter than many user manuals. Here are the words you will hear most.",
       {table:[["Word","In plain words"],["**[[it-backlog|Backlog]]**","One list of everything the team might do, with the most important things at the top"],["**[[it-sprint|Sprint]]**","A fixed period, one month or less, in which the team finishes a few things from the top of the list"],["**Daily Scrum** (or *stand-up*)","At most 15 minutes a day: what did we learn, what is in the way?"],["**Review**","Show what works to the people who need it, and listen"],["**Retrospective**","The team asks itself: how can we work better next time?"]]},
-      {fig:'<svg viewBox="0 0 340 392"><defs><marker id="t6u6a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><text x="82" y="18" text-anchor="middle">Backlog</text><text class="s" x="82" y="34" text-anchor="middle">most important on top</text><rect class="d-gold" x="10" y="44" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="66" text-anchor="middle">Join a waiting list</text><rect class="d-gold" x="10" y="84" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="106" text-anchor="middle">Offer a free place</text><rect class="d-panel" x="10" y="124" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="146" text-anchor="middle">List for organizers</text><rect class="d-panel" x="10" y="164" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="186" text-anchor="middle">New calendar view</text><rect class="d-panel" x="10" y="204" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="226" text-anchor="middle">Text messages</text><rect class="d-lup" x="194" y="44" width="136" height="74" rx="8" stroke-width="2"/><text x="262" y="68" text-anchor="middle">Sprint</text><text class="s" x="262" y="88" text-anchor="middle">two weeks,</text><text class="s" x="262" y="104" text-anchor="middle">a few things</text><rect class="d-sage" x="194" y="166" width="136" height="58" rx="8" stroke-width="2"/><text x="262" y="190" text-anchor="middle">Something</text><text x="262" y="208" text-anchor="middle">that works</text><rect class="d-rose" x="194" y="272" width="136" height="74" rx="8" stroke-width="2"/><text x="262" y="296" text-anchor="middle">Review</text><text class="s" x="262" y="316" text-anchor="middle">Yusuf tries it</text><text class="s" x="262" y="332" text-anchor="middle">and talks</text><path class="d-ink" d="M156 80 H192" stroke-width="2" marker-end="url(#t6u6a3)"/><path class="d-ink" d="M262 120 V164" stroke-width="2" marker-end="url(#t6u6a3)"/><path class="d-ink" d="M262 226 V270" stroke-width="2" marker-end="url(#t6u6a3)"/><path class="d-ink" fill="none" d="M194 309 H82 V242" stroke-width="2" marker-end="url(#t6u6a3)"/><text class="s" x="82" y="330" text-anchor="middle">change the list:</text><text class="s" x="82" y="346" text-anchor="middle">order, add, remove</text><text class="s" x="170" y="380" text-anchor="middle">Then the next sprint begins.</text></svg>', alt:"A loop. On the left, a backlog with five cards; the two at the top go into a two-week sprint. The sprint produces something that works. Yusuf tries it in the review. What the team learns goes back to the backlog, where cards change order or are added or removed. Then the next sprint begins.", cap:"The loop matters more than the names."},
+      {fig:'<svg viewBox="0 0 340 392"><defs><marker id="t6u6a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><text x="82" y="18" text-anchor="middle">Backlog</text><text class="s" x="82" y="34" text-anchor="middle">most important on top</text><rect class="d-gold" x="10" y="44" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="66" text-anchor="middle">Join a waiting list</text><rect class="d-gold" x="10" y="84" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="106" text-anchor="middle">Offer a free place</text><rect class="d-panel" x="10" y="124" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="146" text-anchor="middle">List for organizers</text><rect class="d-panel" x="10" y="164" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="186" text-anchor="middle">New calendar view</text><rect class="d-panel" x="10" y="204" width="144" height="34" rx="6" stroke-width="2"/><text class="s" x="82" y="226" text-anchor="middle">Text messages</text><rect class="d-lup" x="194" y="44" width="136" height="74" rx="8" stroke-width="2"/><text x="262" y="68" text-anchor="middle">Sprint</text><text class="s" x="262" y="88" text-anchor="middle">two weeks,</text><text class="s" x="262" y="104" text-anchor="middle">a few things</text><rect class="d-sage" x="194" y="166" width="136" height="58" rx="8" stroke-width="2"/><text x="262" y="190" text-anchor="middle">Something</text><text x="262" y="208" text-anchor="middle">that works</text><rect class="d-rose" x="194" y="272" width="136" height="74" rx="8" stroke-width="2"/><text x="262" y="296" text-anchor="middle">Review</text><text class="s" x="262" y="316" text-anchor="middle">a customer tries it</text><text class="s" x="262" y="332" text-anchor="middle">and talks</text><path class="d-ink" d="M156 80 H192" stroke-width="2" marker-end="url(#t6u6a3)"/><path class="d-ink" d="M262 120 V164" stroke-width="2" marker-end="url(#t6u6a3)"/><path class="d-ink" d="M262 226 V270" stroke-width="2" marker-end="url(#t6u6a3)"/><path class="d-ink" fill="none" d="M194 309 H82 V242" stroke-width="2" marker-end="url(#t6u6a3)"/><text class="s" x="82" y="330" text-anchor="middle">change the list:</text><text class="s" x="82" y="346" text-anchor="middle">order, add, remove</text><text class="s" x="170" y="380" text-anchor="middle">Then the next sprint begins.</text></svg>', alt:"A loop. On the left, a backlog with five cards; the two at the top go into a two-week sprint. The sprint produces something that works. A customer tries it in the review. What the team learns goes back to the backlog, where cards change order or are added or removed. Then the next sprint begins.", cap:"The loop matters more than the names."},
       "The rule that makes a sprint work is a simple one: *finish*. Two finished things are worth more than six that are half finished, because you can show finished things to somebody."
     ]},
-    {h:"Example: two sprints for a waiting list", body:[
-      "On Monday, February 1, Soledad’s team starts. They don’t try to build everything. The first goal is small: people can join a waiting list, and an offer goes out when a place is free.",
-      "On Friday, February 12, they show it on a call. It isn’t pretty, and it works. Yusuf plays a waiting person on his phone. Then he frowns.",
-      {ex:"Yusuf: “It says I have 24 hours to answer. But people cancel on the same day! The class is at six. If the first person is asleep, the place is lost again.”\nSoledad: “How long would be fair?”\nYusuf: “Two hours? Then the next person.”\nAnika: “That’s a small change today.”", label:"Example: the review on February 12"},
-      "No document would have shown this. The team had chosen 24 hours because it sounded polite. Yusuf saw the mistake in half a minute, because he had the screen in his hand and his own Thursday in his head.",
-      "In the second sprint, February 15 to 26, they change the offer to two hours and add a list for organizers. Text messages go down the backlog: Yusuf says that email is enough for now."
+    {h:"Practice case: two sprints for a waiting list", body:[
+      "**Practice case (invented): a waiting list for a class-booking system.** When someone cancels a full class, a waiting person should get the place. The team doesn’t try to build everything. The goal of the first two-week sprint is small: people can join a waiting list, and an offer goes out when a place is free.",
+      "At the review, the team shows it to a customer who organizes classes. It isn’t pretty, and it works. The customer plays a waiting person on a phone, and finds a problem.",
+      {ex:"Customer: “It says I have 24 hours to answer. But people cancel on the same day! The class is at six. If the first person is asleep, the place is lost again.”\nProduct owner: “How long would be fair?”\nCustomer: “Two hours? Then the next person.”\nDeveloper: “That’s a small change today.”", label:"Practice case (invented): the first review"},
+      "No document would have shown this. The team had chosen 24 hours because it sounded polite. The customer saw the mistake in half a minute, with the screen in one hand and a real evening class in mind.",
+      "In the second sprint, they change the offer to two hours and add a list for organizers. Text messages go down the backlog: the customer says that email is enough for now."
     ]},
     {h:"Your turn 1: put the backlog in order", body:[
       {h:"Your turn 1"},
-      "Soledad has five wishes for the next sprint. The team can finish about two of them. Choose the top two and give one reason for each. There is more than one good answer.",
+      "You are the product owner of the booking system, with five wishes for the next sprint. The team can finish about two of them. Choose the top two and give one reason for each. There is more than one good answer.",
       {ol:["Dark mode, a black background for the screens. Three users have asked for it.","The booking page can’t be used with a screen reader, the software that reads a screen aloud. Two centers have blind members who must phone to book.","Animated confetti after a booking. Everyone in the team loves it.","The yearly summary counts some members twice. Eleven customers correct it by hand before they send it to their city.","A new logo on the sign-in page."]},
       "Our choice is at the start of the next part."
     ]},
@@ -404,17 +405,17 @@ ICA.addUnit({
       {t:"A trial version of a language game for children", b:1, why:"You learn what is fun by watching children play it."},
       {t:"A tax program that must follow a published law on January 1", b:0, why:"The rules and the date are fixed. Parts of the work can still be done in small steps."}]},
     {id:"t6u6-l3-x3", after:2, type:"match", q:"Match each word with what happens.", pairs:[
-      ["Backlog","Soledad moves “text messages” from place 2 to place 9","It is an ordered list, and the order can change."],
-      ["Sprint","The team plans to finish two things by February 12","It is a fixed period with a small goal."],
-      ["Daily Scrum","Noor says that she is waiting for one answer from Pavel","A few minutes show what is in the way."],
-      ["Review","Yusuf tries the offer on his own phone","Users see something that works."],
+      ["Backlog","The product owner moves “text messages” from place 2 to place 9","It is an ordered list, and the order can change."],
+      ["Sprint","The team plans to finish two things in the next two weeks","It is a fixed period with a small goal."],
+      ["Daily Scrum","The designer is still waiting for one answer from operations","A few minutes show what is in the way."],
+      ["Review","A customer tries the offer on a phone","Users see something that works."],
       ["Retrospective","The team decides to begin testing two days earlier next time","It is about how the team works, not about the product."]]},
     {id:"t6u6-l3-x4", after:2, type:"number", q:"Three developers have 10 working days each in a sprint. A third of their time goes to meetings, support and small repairs. How many days are left for the backlog, for the whole team?", answer:20, tol:0, unit:"days", why:"3 × 10 = 30 days. A third of 30 is 10. 30 − 10 = **20 days**. Teams that plan with all 30 days are “late” every time.", wrongs:[{v:30, tol:0, why:"This forgets meetings, support and repairs."},{v:10, tol:0, why:"Ten days go to other work. The question asks what is left."},{v:27, tol:0, why:"You may have taken away 3 days. A third of 30 is 10."}], hint2:"Find the total first, then take away a third."},
-    {id:"t6u6-l3-x5", after:3, type:"mcq", q:"What made Yusuf notice the 24-hour problem?", options:[
-      {t:"He read the technical description more carefully than the developers did", why:"There is no description in the story. He tried a working version."},
-      {t:"He used a working version and thought of his own class", ok:true, why:"The mix of a real screen and a real day made the mistake visible."},
-      {t:"The testers had told him before the call that 24 hours was wrong", why:"Nobody in the team had noticed. The time sounded polite to them."},
-      {t:"He had asked for two hours in his first email in January", why:"His first email had no such detail. He understood it when he saw the screen."}]},
+    {id:"t6u6-l3-x5", after:3, type:"mcq", q:"In the practice case, what made the customer notice the 24-hour problem?", options:[
+      {t:"The customer read the technical description more carefully than the developers did", why:"There is no description in the case. The customer tried a working version."},
+      {t:"The customer used a working version and thought of a real class", ok:true, why:"The mix of a real screen and a real day made the mistake visible."},
+      {t:"The testers had said before the review that 24 hours was wrong", why:"Nobody in the team had noticed. The time sounded polite to them."},
+      {t:"The customer had asked for two hours in the first email", why:"The first email had no such detail. The problem became clear on the screen."}]},
     {id:"t6u6-l3-x6", after:8, type:"spot", q:"A team describes how it works. Tap the parts that suggest “agile” is only a word here.", ask:"suggests that agile is only a word", parts:[
       {t:"We work in two-week sprints.", flag:false, why:"This is a normal time box. It tells us little by itself."},
       " ",{t:"We’ll show the product to customers when all 60 features are finished.", flag:true, why:"Then the feedback comes when changes are most expensive."},
@@ -455,10 +456,10 @@ ICA.addUnit({
    ],
    learn:[
     {h:"One word, two features", body:[
-      {lead:"On the second day of the first sprint, Anika and her colleague compare their screens and laugh. Then they stop laughing."},
-      "Both have worked from the same line: *When a place is free, the first person gets it.* Anika’s version offers the place to the person who has waited longest. Her colleague’s version writes to all twelve people at the same time, and the fastest one wins.",
-      "They call Yusuf. He doesn’t need to think. “The one who has waited longest! My bus drivers and nurses can’t look at a phone at work. The fastest person would always be somebody with a desk.”",
-      "One small word decided who gets into a cooking class. The two developers had lost a morning. After the release, it would have cost people’s trust in the list.",
+      {lead:"Read this line: *When a place is free, the first person gets it.* Who is the first person?"},
+      "**Practice case (invented): a waiting list for a class-booking system.** Two developers work from that line. One version offers the place to the person who has waited longest. The other writes to all twelve waiting people at the same time, and the fastest one wins.",
+      "They ask the customer, who organizes the classes and doesn’t need to think. “The one who has waited longest! Bus drivers and nurses can’t look at a phone at work. The fastest person would always be somebody with a desk.”",
+      "One small word decided who gets into a cooking class. Here, the misunderstanding costs a morning. After the release, it would cost people’s trust in the list.",
       "Teams can’t remove every misunderstanding. They can write in a way that makes it show early, while it is still cheap."
     ]},
     {h:"The shape of a user story", body:[
@@ -472,16 +473,16 @@ ICA.addUnit({
     {h:"How do we know it’s done?", body:[
       "A story says what a person wants. It doesn’t say when the work is good enough. For that, teams add **[[it-acceptance-criteria|acceptance criteria]]**: short statements that anyone can check with *yes* or *no*.",
       "Think of the back of a parcel form. “Handle with care” is a wish. “The box weighs less than 10 kilos” can be checked by anyone with a scale.",
-      {ex:"**Story:** As a waiting person, I want to be offered a free place at once, so that I can take it before the class begins.\n\n**Done when:**\n1. When one person cancels, the person who has waited longest gets an email with an offer.\n2. The offer is good for two hours. Then it goes to the next person.\n3. If the person says no, the offer goes to the next person at once.\n4. If the class begins in less than two hours, no offer is sent.\n5. If two people cancel at the same moment, the first two waiting people get one offer each.", label:"Example: the second story, with its criteria after the February 12 review"},
+      {ex:"**Story:** As a waiting person, I want to be offered a free place at once, so that I can take it before the class begins.\n\n**Done when:**\n1. When one person cancels, the person who has waited longest gets an email with an offer.\n2. The offer is good for two hours. Then it goes to the next person.\n3. If the person says no, the offer goes to the next person at once.\n4. If the class begins in less than two hours, no offer is sent.\n5. If two people cancel at the same moment, the first two waiting people get one offer each.", label:"Practice case (invented): the second story, with its criteria after the first review"},
       "Look at line 1. The word *first* is gone from it. “The person who has waited longest” can be understood in only one way.",
-      "Lines 4 and 5 are about unusual cases. Viliami, the tester, asked for them. Good criteria describe the normal day **and** the strange day.",
+      "Lines 4 and 5 are about unusual cases. The tester asked for them. Good criteria describe the normal day **and** the strange day.",
       "One strange day is missing from this list. The team read it several times and didn’t notice. Can you think of something that might happen to a class? Write down your idea. You’ll find out in Lesson 6."
     ]},
     {h:"Cut it small, and keep each piece useful", body:[
       "“Build a waiting list” is too big for one card. How would you cut it? Many people cut it like a layer cake, one layer at a time: first the database, then the server code, then the screens. After three weeks, there are three layers and nothing to eat.",
       "Cut slices instead. Each slice goes through all the layers and gives somebody something they can use.",
       {fig:'<svg viewBox="0 0 340 322"><text x="80" y="18" text-anchor="middle">Layers</text><text class="s" x="80" y="35" text-anchor="middle">nothing to try yet</text><rect class="d-lup" x="10" y="46" width="140" height="44" rx="6" stroke-width="2"/><text class="s" x="80" y="72" text-anchor="middle">week 3: screens</text><rect class="d-gold" x="10" y="96" width="140" height="44" rx="6" stroke-width="2"/><text class="s" x="80" y="122" text-anchor="middle">week 2: server code</text><rect class="d-sage" x="10" y="146" width="140" height="44" rx="6" stroke-width="2"/><text class="s" x="80" y="172" text-anchor="middle">week 1: database</text><text x="255" y="18" text-anchor="middle">Slices</text><text class="s" x="255" y="35" text-anchor="middle">each one is useful</text><rect class="d-lup" x="180" y="46" width="46" height="44" stroke-width="2"/><rect class="d-gold" x="180" y="96" width="46" height="44" stroke-width="2"/><rect class="d-sage" x="180" y="146" width="46" height="44" stroke-width="2"/><rect class="d-lup" x="234" y="46" width="46" height="44" stroke-width="2"/><rect class="d-gold" x="234" y="96" width="46" height="44" stroke-width="2"/><rect class="d-sage" x="234" y="146" width="46" height="44" stroke-width="2"/><rect class="d-lup" x="288" y="46" width="46" height="44" stroke-width="2"/><rect class="d-gold" x="288" y="96" width="46" height="44" stroke-width="2"/><rect class="d-sage" x="288" y="146" width="46" height="44" stroke-width="2"/><text x="203" y="212" text-anchor="middle">1</text><text x="257" y="212" text-anchor="middle">2</text><text x="311" y="212" text-anchor="middle">3</text><text class="s" x="170" y="242" text-anchor="middle">1 People can join a waiting list</text><text class="s" x="170" y="262" text-anchor="middle">2 A free place is offered by email</text><text class="s" x="170" y="282" text-anchor="middle">3 Organizers can see who is waiting</text><text class="s" x="170" y="310" text-anchor="middle">Stop after any slice, and it still helps.</text></svg>', alt:"Two ways to cut the same work. On the left, three horizontal layers: database in week 1, server code in week 2, screens in week 3; nothing can be tried until the end. On the right, three vertical slices that each contain screen, code and database: people can join a waiting list, a free place is offered by email, organizers can see who is waiting.", cap:"A good piece of work goes from the screen to the database and back."},
-      "After slice 1, Yusuf’s paper list has moved into Slotkeeper. He must still write the emails himself, but no name gets lost."
+      "After slice 1, the customer’s paper list has moved into the booking system. Somebody must still write the emails by hand, but no name gets lost."
     ]},
     {h:"Your turn 1: repair two stories", body:[
       {h:"Your turn 1"},
@@ -497,17 +498,17 @@ ICA.addUnit({
     ]},
     {h:"Practice: one vague request, three clear tasks", body:[
       {h:"Your turn 2"},
-      "In March, a new email arrives. It is from Mei-Ling Chen, who does the finances at Millbrook.",
-      {ex:"Hello Slotkeeper team, the room rental report is a nightmare every month. Could you please fix it? Kind regards, Mei-Ling Chen", label:"The request"},
-      "Soledad has learned her lesson, so she phones and asks about the last time. These are her notes.",
-      {ex:"– End of every month: ML copies about 70 room rentals from the report into the finance program, by hand. Takes half a day.\n– Canceled rentals are still in the report. She has to compare them with emails to find them. In February, a yoga group got a bill for a day they had canceled. Embarrassing.\n– The report doesn’t show who has already paid. She keeps a second list for that.\n– Finance program can read a table file (CSV).\n– “If I could have only one thing? Stop billing people who canceled!”", label:"Example: Soledad’s call notes"},
+      "**Practice case (invented): a room rental report.** A community center uses a booking system to rent out its rooms. Its finance officer writes to the company that makes the system.",
+      {ex:"Hello, the room rental report is a nightmare every month. Could you please fix it? Kind regards, [name]", label:"Practice case (invented): the request"},
+      "The product owner phones and asks what happened the last time. These are the notes from the call.",
+      {ex:"– End of every month: finance officer copies about 70 room rentals from the report into the finance program, by hand. Takes half a day.\n– Canceled rentals are still in the report. Has to compare them with emails to find them. In February, a yoga group got a bill for a day they had canceled. Embarrassing.\n– The report doesn’t show who has already paid. Keeps a second list for that.\n– Finance program can read a table file (CSV).\n– “If I could have only one thing? Stop billing people who canceled!”", label:"Practice case (invented): notes from the call"},
       "Write **three tasks**. Give each one a story and two criteria. Then put them in order, and say why. Each task should be useful alone."
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"**Task 1.** As a finance officer, I want canceled rentals to be left out of the total and shown separately, so that nobody gets a bill for a room they didn’t use.\nDone when: (a) A rental that was canceled before its date isn’t in the total. (b) It appears in a separate list, with the date it was canceled.\n\n**Task 2.** As a finance officer, I want to download the report as a table file, so that I don’t have to copy 70 lines by hand.\nDone when: (a) The finance program reads the file without changes by hand. (b) The total in the file is the same as the total on the screen.\n\n**Task 3.** As a finance officer, I want to see which rentals are paid, so that I don’t need a second list.\nDone when: (a) Each rental shows “paid” or “not paid”. (b) A person with the finance role can change it; a teacher can’t.", label:"Model answer"},
-      "**Why this order?** Task 1 is first because it harms people outside the building, and Mei-Ling named it herself. Task 2 saves the most time. Task 3 is useful, but her second list works for now.",
-      "Compare your answer with these questions. Could you check each criterion with yes or no? Would each task help Mei-Ling if the other two were never built? Did you use her facts, or did you add your own ideas?",
-      "There is one more thing to ask her about: what if someone cancels **on** the day of the rental? Task 1 says “before its date”. Is a late cancellation free? Software can’t answer that. Millbrook must decide.",
+      "**Why this order?** Task 1 is first because it harms people outside the building, and it is the one thing the finance officer asked for. Task 2 saves the most time. Task 3 is useful, but the second list works for now.",
+      "Compare your answer with these questions. Could you check each criterion with yes or no? Would each task help the finance officer if the other two were never built? Did you use the facts from the call, or did you add your own ideas?",
+      "There is one more thing to ask about: what if someone cancels **on** the day of the rental? Task 1 says “before its date”. Is a late cancellation free? Software can’t answer that. The center must decide.",
       "You’ll write three tasks of your own in Apply. You can use the Writing Lab for them:",
       {lab:"write", tool:"draft", task:"t6u6-l4-final", words:[150,320], textLabel:"Your brief", t:"Three clear tasks from one vague request", prompt:"Turn one vague request into three small tasks. Give each one a user story and two criteria that can be checked with yes or no. Then explain your order.", text:"**Turn one vague request into three clear tasks.**\n\n**Choose a request**\n\n- “Can’t we do something about the staff room calendar?”\n\n- “The sign-up for the running club is chaos.”\n\n- “The clinic’s reminder calls don’t work.”\n\n**For each task**\n\n1. As a… I want to… so that…\n\n2. Done when: two statements that anyone can check\n\nFinish with the order and one reason. Use roles, not real names.", rubric:["Each story names a real kind of person, not “a user”","Each reason is about that person’s day","Each criterion can be checked with yes or no","At least one criterion is about a strange day","Each task would be useful alone","The order has a reason"]}
     ]},
@@ -549,13 +550,13 @@ ICA.addUnit({
       ". Done when: ",{t:"the message goes to the phone number in the child’s record", flag:false, why:"This can be checked."},
       "; ",{t:"important changes", flag:true, why:"Is ten minutes important? The team needs a number."},
       " are sent to ",{t:"the family", flag:true, why:"One parent, both, a grandparent? This matters for safety and privacy."},"."]},
-    {id:"t6u6-l4-x6", after:6, type:"order", q:"Soledad turns a vague request into work for the team. Put her steps in order.", items:[
+    {id:"t6u6-l4-x6", after:6, type:"order", q:"A product owner turns a vague request into work for the team. Put the steps in order.", items:[
       {t:"Ask what happened the last time", why:"Facts come first. Everything later is built from them."},
       {t:"Write the problem in one sentence and read it back to the person", why:"The person can correct you now, for the price of one minute."},
       {t:"Cut the work into pieces that are each useful", why:"You can cut well only when you know the problem."},
       {t:"Add criteria for the normal day and for strange days", why:"Each piece needs its own clear end."},
       {t:"Put the pieces in order, with the person’s help", why:"Now you can compare what each piece gives and what it costs."}]},
-    {id:"t6u6-l4-x7", after:7, type:"explain", q:"A colleague says, “User stories are just a silly form. I’d rather write ‘Improve the report’.” Explain what the story adds, using Mei-Ling’s case.", size:"3–5 sentences", model:"“Improve the report” could mean new colors, a new file type or different numbers. The story says who has the problem, what they want to do, and why. In Mei-Ling’s case, the reason showed that wrong bills were going to people who had canceled. That made it clear which part should come first. The criteria then tell everybody when the work is finished.", points:["Says that a vague task has several meanings","Mentions who, what or why","Uses a fact from Mei-Ling’s case","Mentions knowing when it is done, or what comes first"]}
+    {id:"t6u6-l4-x7", after:7, type:"explain", q:"A colleague says, “User stories are just a silly form. I’d rather write ‘Improve the report’.” Explain what the story adds, using the case of the room rental report.", size:"3–5 sentences", model:"“Improve the report” could mean new colors, a new file type or different numbers. The story says who has the problem, what they want to do, and why. In the rental report case, the reason showed that wrong bills were going to people who had canceled. That made it clear which part should come first. The criteria then tell everybody when the work is finished.", points:["Says that a vague task has several meanings","Mentions who, what or why","Uses a fact from the rental report case","Mentions knowing when it is done, or what comes first"]}
    ],
    apply:{intro:"Now do the whole path with a request of your own, or with one of ours.",
     tasks:[
@@ -596,30 +597,30 @@ ICA.addUnit({
     {h:"What testing can do", body:[
       "A [[sw-bug|bug]] is a mistake in a program that makes it do something other than what was meant. **Testing** means running the software to look for bugs before users meet them. The wider work of keeping quality high is called **[[it-quality-assurance|quality assurance]]**, or QA.",
       "Think of a new bridge. You don’t only walk across it on a sunny day. You drive a heavy truck over it.",
-      {table:[["Kind of test","The question","For the waiting list"],["Small parts ([[unit-test|unit tests]])","Does this piece do its job?","Does the code find the person who has waited longest?"],["The whole path","Do the pieces work together?","Cancel, get the email, accept, see the booking"],["Strange cases","What if…?","Two people cancel in the same second"],["Many users","Does it work under pressure?","500 people open the page at 6 p.m."],["Real people","Can they use it?","Yusuf tries it on his phone"],["Old bugs ([[regression-test|regression tests]])","Has an old mistake come back?","Last year’s problem with double bookings"]]},
+      {table:[["Kind of test","The question","For the waiting list"],["Small parts ([[unit-test|unit tests]])","Does this piece do its job?","Does the code find the person who has waited longest?"],["The whole path","Do the pieces work together?","Cancel, get the email, accept, see the booking"],["Strange cases","What if…?","Two people cancel in the same second"],["Many users","Does it work under pressure?","500 people open the page at 6 p.m."],["Real people","Can they use it?","A class organizer tries it on a phone"],["Old bugs ([[regression-test|regression tests]])","Has an old mistake come back?","Last year’s problem with double bookings"]]},
       "Computers can repeat the first and the last kind hundreds of times a day. People are better at thinking of strange cases.",
       {key:"Testing can show that a bug is there. It can never show that no bugs are left. “All tests passed” means “we didn’t find a problem in the places where we looked.”"}
     ]},
     {h:"The path of a bug", body:[
-      "On February 23, Viliami finds something. Two waiting people can receive an offer for the **same** place, if one offer runs out at the exact moment when the next one is sent. He writes it down, and the bug begins its journey.",
+      "**Practice case (invented): a waiting list for a class-booking system.** When someone cancels a full class, the system offers the place to a waiting person, who has two hours to answer. Shortly before the release, the tester finds something. Two waiting people can receive an offer for the **same** place, if one offer runs out at the exact moment when the next one is sent. The tester writes it down, and the bug begins its journey.",
       {fig:'<svg viewBox="0 0 340 380"><defs><marker id="t6u6a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-lup" x="60" y="8" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="29" text-anchor="middle">Report</text><text class="s" x="170" y="47" text-anchor="middle">someone writes what happened</text><rect class="d-lup" x="60" y="82" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="103" text-anchor="middle">Repeat</text><text class="s" x="170" y="121" text-anchor="middle">can we make it happen again?</text><rect class="d-gold" x="60" y="156" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="177" text-anchor="middle">Decide</text><text class="s" x="170" y="195" text-anchor="middle">how bad is it, and how soon?</text><rect class="d-gold" x="60" y="230" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="251" text-anchor="middle">Fix the cause</text><text class="s" x="170" y="269" text-anchor="middle">and add a test for it</text><rect class="d-sage" x="60" y="304" width="220" height="50" rx="8" stroke-width="2"/><text x="170" y="325" text-anchor="middle">Tell the person</text><text class="s" x="170" y="343" text-anchor="middle">who reported it</text><path class="d-ink" d="M170 58 V80" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 132 V154" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 206 V228" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" d="M170 280 V302" stroke-width="2" marker-end="url(#t6u6a5)"/><path class="d-ink" fill="none" d="M60 107 H22 V33 H58" stroke-width="2" marker-end="url(#t6u6a5)"/><text class="s" x="10" y="150">no? ask</text><text class="s" x="10" y="166">more</text></svg>', alt:"The path of a bug in five steps: someone writes a report; the team tries to repeat it; they decide how bad it is and how soon to act; they fix the cause and add a test; they tell the person who reported it. If the bug can’t be repeated, an arrow goes back to the report: ask more questions.", cap:"“We can’t repeat it” leads back to more questions. It doesn’t mean “it didn’t happen.”"},
       "Look at the arrow on the left. Some bugs appear only at a certain second, on a certain phone, with a bad connection. When a team can’t repeat a bug, the honest answer is “We haven’t found it yet. What else can you tell us?”"
     ]},
     {h:"A bug report that helps", body:[
       "A **[[it-bug-report|bug report]]** lets another person see what you saw. Think of directions to a place where you once saw a rare bird.",
-      {ex:"**Title:** Two people can be offered the same free place\n**Steps:** 1. Fill a class with 14 people. 2. Put Person A and Person B on the waiting list. 3. Cancel one booking. A gets an offer. 4. Wait until A’s two hours are over. 5. In the last second, press “Yes” as A. 6. When B’s offer comes, press “Yes” as B.\n**What I expected:** Only one of them gets the place.\n**What happened:** Both bookings are confirmed. The class shows 15 people.\n**How often:** 3 times out of 20 tries\n**Where:** version 4.6.0 (test copy), Android phone and laptop, February 23, 3:40 p.m.", label:"Example: Viliami’s bug report"},
+      {ex:"**Title:** Two people can be offered the same free place\n**Steps:** 1. Fill a class with 14 people. 2. Put Person A and Person B on the waiting list. 3. Cancel one booking. A gets an offer. 4. Wait until A’s two hours are over. 5. In the last second, press “Yes” as A. 6. When B’s offer comes, press “Yes” as B.\n**What I expected:** Only one of them gets the place.\n**What happened:** Both bookings are confirmed. The class shows 15 people.\n**How often:** 3 times out of 20 tries\n**Where:** version 4.6.0 (test copy), Android phone and laptop, February 23, 3:40 p.m.", label:"Practice case (invented): the tester’s bug report"},
       "The two lines in the middle are the heart: **what I expected** and **what happened**. Without the first, a developer may answer, “But it’s supposed to do that.”",
       "You don’t need technical words. “I pressed Save, and then my text was gone” is a good start."
     ]},
     {h:"Your turn 1: help the developer", body:[
       {h:"Your turn 1"},
-      "Yusuf writes to support: “The booking thing ate my list again!!! Please help, I have 20 people coming!” Write five short questions that Pavel should ask, or write the report as you imagine it.",
+      "You answer support messages for the booking system. A class organizer writes: “The booking thing ate my list again!!! Please help, I have 20 people coming!” Write five short questions that you should ask, or write the report as you imagine it.",
       "Our answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
       {ol:["What were you doing just before it happened?","What did you expect to see, and what did you see?","Which class, and at about what time?","Which device and browser did you use?","“Again”: when did it happen before, and was anything the same?"]},
-      "Before he asks, Pavel writes, “I can see 20 names for tonight in our copy. Here they are.” With 20 guests on the way, Yusuf needs the list first.",
-      "The cause turns out to be small. A filter from last week still hides all bookings after 5 p.m. No code was broken, but the design made the list look empty. That is worth fixing too."
+      "Before you ask, send what you can already see: “I can see 20 names for tonight in our copy. Here they are.” With 20 guests on the way, the list comes first.",
+      "In this invented case, the cause is small. A filter from last week still hides all bookings after 5 p.m. No code was broken, but the design made the list look empty. That is worth fixing too."
     ]},
     {h:"How bad, and how soon?", body:[
       "No team fixes every bug at once. Two words help to choose.",
@@ -628,9 +629,9 @@ ICA.addUnit({
       {table:[["Bug","Severity","Priority"],["Nobody can sign in","High","Now"],["The company’s own name is spelled wrong on the first page","Low","Today. Everyone sees it, and it takes one minute"],["The program crashes for dates after 2099","High, if it happens","Low"]]},
       "For priority, ask: how bad, for how many, how often, and is there another way for now? Then ask: **can the person even see that something is wrong?** A page that crashes tells you so. A wrong total looks exactly like a right one."
     ]},
-    {h:"Your turn 2: Wednesday morning’s list", body:[
+    {h:"Your turn 2: four bugs, time for two", body:[
       {h:"Your turn 2"},
-      "It is February 24. Viliami has four bugs, and the team can fix two before the release. Which two, and why?",
+      "The tester of the booking system has found four bugs, and the team can fix two before the release. Which two, and why?",
       {ol:["Two people can be offered the same place (about 3 in 20 tries, at one exact moment).","The word “canceled” is spelled “cancelled” on one page.","Now and then, the report for organizers leaves out the last person on the list. There is no message.","On very old tablets, the calendar needs ten seconds to open."]},
       "Our choice is at the start of the next part."
     ]},
@@ -666,12 +667,12 @@ ICA.addUnit({
       {t:"The 800 cases that were tried gave the expected results", ok:true, why:"That is good news with a limit. An 801st case may still fail."},
       {t:"Users don’t need to report problems with this version", why:"Users will do things that no test tried, so their reports matter."},
       {t:"At least one test must be wrong, because 800 is too many to pass", why:"Large projects have thousands of tests, and it is normal that all of them pass."}]},
-    {id:"t6u6-l5-x2", after:3, type:"spot", q:"Kenji reports a bug in a train app. Tap the parts that help the developer to repeat it.", ask:"helps the developer repeat the problem", parts:[
-      {t:"Your app is a joke.", flag:false, why:"He is angry, and that is understandable. It doesn’t show what happened."},
+    {id:"t6u6-l5-x2", after:3, type:"spot", q:"A passenger reports a bug in a train app. Tap the parts that help the developer to repeat it.", ask:"helps the developer repeat the problem", parts:[
+      {t:"Your app is a joke.", flag:false, why:"The passenger is angry, and that is understandable. The sentence doesn’t show what happened."},
       " ",{t:"I chose a ticket for May 31 and pressed “Change date”.", flag:true, why:"These are exact steps. The last day of a month may be important."},
       " ",{t:"Then I picked the next month.", flag:true, why:"June has no 31st. This step may be the cause."},
-      " ",{t:"My wife told me not to use it.", flag:false, why:"It tells us about his evening, not about the bug."},
-      " ",{t:"The screen went white, but I expected to see the new date.", flag:true, why:"What happened and what he expected: the heart of the report."},
+      " ",{t:"My friend told me not to use it.", flag:false, why:"It tells us about the passenger’s day, not about the bug."},
+      " ",{t:"The screen went white, but I expected to see the new date.", flag:true, why:"What happened and what the passenger expected: the heart of the report."},
       " ",{t:"I have version 7.2 on an Android phone.", flag:true, why:"The bug may exist only there."},
       " ",{t:"Fix it immediately!", flag:false, why:"This is about priority, and the team needs facts to decide that."}]},
     {id:"t6u6-l5-x3", after:6, type:"sort", q:"How soon should each bug be fixed?", buckets:["Fix now","Can wait"], items:[
@@ -691,7 +692,7 @@ ICA.addUnit({
       {t:"People enjoy hearing that others have worse problems than they do", why:"This is not about comfort. It is about information that people need to defend themselves."},
       {t:"Then the organization no longer has to look for the cause", why:"The opposite is true. A pattern is a strong reason to look."},
       {t:"It proves that every report is caused by the software", why:"Some may have other causes. A pattern asks for an investigation. It isn’t the result of one."}]},
-    {id:"t6u6-l5-x6", after:3, type:"number", q:"Viliami saw the double offer in 3 of 20 tries. Imagine that this exact moment happens 40 times a month among all customers. About how many double offers would you expect each month?", answer:6, tol:0, unit:"a month", why:"3 ÷ 20 = 0.15. 0.15 × 40 = **6**. “Rare” in a test can still mean somebody’s bad evening every week. With only 20 tries, this is a rough estimate.", wrongs:[{v:3, tol:0, why:"Three is the number in Viliami’s test. The real number of moments is twice as large."},{v:120, tol:0, why:"This is 3 × 40. Divide by the 20 tries as well."},{v:15, tol:0, why:"15 is the percentage. Take 15% of 40."}], hint2:"What part of the tries failed? Take the same part of 40."},
+    {id:"t6u6-l5-x6", after:3, type:"number", q:"In the practice case, the tester saw the double offer in 3 of 20 tries. Imagine that this exact moment happens 40 times a month among all customers. About how many double offers would you expect each month?", answer:6, tol:0, unit:"a month", why:"3 ÷ 20 = 0.15. 0.15 × 40 = **6**. “Rare” in a test can still mean somebody’s bad evening every week. With only 20 tries, this is a rough estimate.", wrongs:[{v:3, tol:0, why:"Three is the number in the tester’s report. The real number of moments is twice as large."},{v:120, tol:0, why:"This is 3 × 40. Divide by the 20 tries as well."},{v:15, tol:0, why:"15 is the percentage. Take 15% of 40."}], hint2:"What part of the tries failed? Take the same part of 40."},
     {id:"t6u6-l5-x7", after:10, type:"explain", q:"A customer says, “I returned the book, but your system says I didn’t.” Your new colleague answers, “The system is always right.” What would you tell your colleague, and what would you do?", size:"4–5 sentences", model:"The system shows what was recorded, and the record can be wrong. Somebody may have forgotten to scan the book, or there may be a bug. I would ask the customer when and where they returned it, and I would look on the shelf. I would also check if other people have reported the same thing this week. Until we know, the customer shouldn’t have to pay.", points:["Says that a record can be wrong","Asks for details, politely","Checks something real, or looks for similar reports","Doesn’t make the customer prove or pay first"]}
    ],
    apply:{intro:"Write one good bug report. You can use something that really happened, or the ready-made case.",
@@ -719,7 +720,7 @@ ICA.addUnit({
   /* ===================== LESSON 6 · Releases, versions and rollbacks ===================== */
   {id:"t6u6-l6", title:"Releases, versions and rollbacks", minutes:60,
    hook:{q:"In 2012, a trading company installed new software on its eight servers. On seven, everything was right. What did the eighth server cost the company on the first morning?", options:["Nothing, because seven were enough","About $46,000","About $4.6 million","More than $460 million"], answer:3,
-     reveal:"**More than $460 million, in about 45 minutes.** One server still had old code, and nobody noticed before the market opened. A release is a short moment with a lot of risk. In this lesson you learn how teams make it smaller, and how they go back when something breaks. You also find out what the Slotkeeper team forgot."},
+     reveal:"**More than $460 million, in about 45 minutes.** One server still had old code, and nobody noticed before the market opened. A release is a short moment with a lot of risk. In this lesson you learn how teams make it smaller, and how they go back when something breaks. You also find out what the team in our practice case forgot."},
    goals:[
      "Read a version number and guess what kind of change it announces",
      "Explain how a release in small steps limits the damage",
@@ -737,13 +738,13 @@ ICA.addUnit({
     {h:"What a version number tells you", body:[
       "Software changes all the time, so people need to know which one they are talking about. That is the job of a **[[it-version-number|version number]]**. Think of editions of a map: “Which one do you have?” is the first question when two people see different streets.",
       "Many teams use three numbers.",
-      {table:[["Part","Slotkeeper example","It usually means"],["First (major)","4 → **5**.0.0","Big change. Something old may stop working"],["Second (minor)","4.5.2 → 4.**6**.0","New features. Old things should work as before"],["Third (patch)","4.6.0 → 4.6.**1**","Repairs only"]]},
+      {table:[["Part","Example","It usually means"],["First (major)","4 → **5**.0.0","Big change. Something old may stop working"],["Second (minor)","4.5.2 → 4.**6**.0","New features. Old things should work as before"],["Third (patch)","4.6.0 → 4.6.**1**","Repairs only"]]},
       "The points aren’t decimal points. Version 4.10 comes **after** 4.9. A widely used standard, Semantic Versioning, describes this system exactly. Many products use their own style, for example a year and a month, so read the notes too.",
-      "The waiting list is a new feature. So the version with it is called 4.6.0."
+      "If a booking system in version 4.5.2 gets a waiting list, that is a new feature. So the version with it is called 4.6.0."
     ]},
     {h:"Your turn 1: read the numbers", body:[
       {h:"Your turn 1"},
-      "A school uses a program called Timely (invented) that follows this system. It has version 3.8.4. What would you do about each of these, and why?",
+      "A school makes its timetable with a program that follows this system. It has version 3.8.4. What would you do about each of these, and why?",
       {ol:["3.8.5: “Repairs a security problem.”","3.9.0: “New: a view for substitute teachers.”","4.0.0: “New file format. Old files must be converted.” Exams begin on Monday."]},
       "Our answers are at the start of the next part."
     ]},
@@ -757,15 +758,15 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 358"><defs><marker id="t6u6a6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10z"/></marker></defs><rect class="d-sage" x="14" y="10" width="170" height="54" rx="8" stroke-width="2"/><text x="99" y="32" text-anchor="middle">3 customers</text><text class="s" x="99" y="51" text-anchor="middle">people you can phone</text><rect class="d-panel" x="14" y="88" width="170" height="40" rx="8" stroke-width="2"/><text x="99" y="113" text-anchor="middle">Watch. All well?</text><rect class="d-sage" x="14" y="152" width="170" height="54" rx="8" stroke-width="2"/><text x="99" y="174" text-anchor="middle">15 customers</text><text class="s" x="99" y="193" text-anchor="middle">a busy day included</text><rect class="d-panel" x="14" y="230" width="170" height="40" rx="8" stroke-width="2"/><text x="99" y="255" text-anchor="middle">Watch. All well?</text><rect class="d-sage" x="14" y="294" width="170" height="54" rx="8" stroke-width="2"/><text x="99" y="316" text-anchor="middle">All 60 customers</text><text class="s" x="99" y="335" text-anchor="middle">and keep watching</text><path class="d-ink" d="M99 64 V86" stroke-width="2" marker-end="url(#t6u6a6)"/><path class="d-ink" d="M99 128 V150" stroke-width="2" marker-end="url(#t6u6a6)"/><path class="d-ink" d="M99 206 V228" stroke-width="2" marker-end="url(#t6u6a6)"/><path class="d-ink" d="M99 270 V292" stroke-width="2" marker-end="url(#t6u6a6)"/><text class="s" x="107" y="144">yes</text><text class="s" x="107" y="286">yes</text><rect class="d-rose" x="236" y="130" width="94" height="98" rx="8" stroke-width="2"/><text x="283" y="156" text-anchor="middle">Roll back</text><text class="s" x="283" y="178" text-anchor="middle">to the last</text><text class="s" x="283" y="194" text-anchor="middle">version that</text><text class="s" x="283" y="210" text-anchor="middle">worked</text><path class="d-ink" fill="none" d="M184 108 H283 V128" stroke-width="2" marker-end="url(#t6u6a6)"/><path class="d-ink" fill="none" d="M184 250 H283 V230" stroke-width="2" marker-end="url(#t6u6a6)"/><text class="s" x="192" y="102">no</text><text class="s" x="192" y="266">no</text></svg>', alt:"A release in three steps: first 3 customers, then 15, then all 60. After each of the first two steps the team watches. If all is well, it goes on. If not, an arrow leads to a box: roll back to the last version that worked.", cap:"A problem at the first step reaches 3 customers, not 60."},
       "None of this makes the code better. It makes the mistakes smaller."
     ]},
-    {h:"March 4: what the team forgot", body:[
-      "On Thursday, March 4, at 8:30 a.m., Slotkeeper’s team releases version 4.6.0. All tests have passed. Everybody is proud, and all 60 customers get it at the same time.",
-      {table:[["Time","What happens"],["9:10","At a language school, a teacher is ill. The front desk cancels the whole class. Fourteen bookings disappear in one second"],["9:11","The new code sees 14 free places and offers them to nine waiting people. But the class no longer exists, so each offer is refused. The places count as free again. The code offers them again, and again, and again"],["9:20","This work fills the servers. Slotkeeper stops for all customers. At Millbrook, Grace takes out a sheet of paper and a pencil"],["9:30","Pavel thinks the hosting company has a problem. He adds more servers. They fill up too"],["10:50","Viliami asks, “What did we change today?”"],["11:05","The team rolls back to version 4.5.2. That takes six minutes. The site still doesn’t work"],["1:10","The cleaning up is done. The team opens the old version to customers again"],["1:25","Slotkeeper works for everyone"]]},
+    {h:"Practice case: what the team forgot", body:[
+      "**Practice case (invented): a waiting list for a class-booking system.** When someone cancels a full class, the system offers the free place to a waiting person. On Thursday, March 4, at 8:30 a.m., the team releases this as version 4.6.0. All tests have passed, and all 60 customers get it at the same time.",
+      {table:[["Time","What happens"],["9:10","At a language school, a teacher is ill. The front desk cancels the whole class. Fourteen bookings disappear in one second"],["9:11","The new code sees 14 free places and offers them to nine waiting people. But the class no longer exists, so each offer is refused. The places count as free again. The code offers them again, and again, and again"],["9:20","This work fills the servers. The booking system stops for all customers. Front desks take out paper and pencils"],["9:30","The support worker, who also runs the servers, thinks the hosting company has a problem and adds more servers. They fill up too"],["10:50","The tester asks, “What did we change today?”"],["11:05","The team rolls back to version 4.5.2. That takes six minutes. The site still doesn’t work"],["1:10","The cleaning up is done. The team opens the old version to customers again"],["1:25","The system works for everyone"]]},
       "In Lesson 4, we asked you to find the missing case. This was it: **What if the center cancels the whole class?** The team had thought about one person who cancels, and even about two at the same moment. All their criteria were about waiting people. Nobody had thought about a class that disappears."
     ]},
     {h:"Why going back took two more hours", body:[
-      "The old code was back in six minutes. Then why did Slotkeeper need until 1:25?",
+      "The old code was back in six minutes. Then why did the system need until 1:25?",
       "Because a rollback changes the **program**. It doesn’t change what the program has already done. Three things were left over.",
-      {list:["**A long queue.** Hundreds of thousands of offers were still waiting to be sent. Pavel had to stop them and clear them away.","**Changed data.** Some bookings had been touched by the new version. The old one didn’t know what an “offer” was. Anika checked them one by one.","**Emails that were gone.** Nine people had received dozens of messages about a class that wasn’t happening. No rollback can bring an email back. Soledad wrote to each of them and apologized."]},
+      {list:["**A long queue.** Hundreds of thousands of offers were still waiting to be sent. Somebody had to stop them and clear them away.","**Changed data.** Some bookings had been touched by the new version. The old one didn’t know what an “offer” was. A developer checked them one by one.","**Emails that were gone.** Nine people had received dozens of messages about a class that wasn’t happening. No rollback can bring an email back. The company wrote to each of them and apologized."]},
       {key:"A rollback is not a time machine. Before a release, ask: if we go back, what will stay changed?"},
       "Knight Capital shows the other side. Going back is safe only if you know exactly what you are going back **to**."
     ]},
@@ -780,10 +781,10 @@ ICA.addUnit({
       "In a fire, first get people out. Then ask how it started. Many teams have exactly this rule for incidents: **first restore the service, then find the cause.**"
     ]},
     {h:"The review: no guilty person", body:[
-      "The next day, the team meets for an **[[it-incident-review|incident review]]**. Soledad opens with a rule: everyone did what made sense with the information they had. So the question isn’t “Who?” It is “What let this happen?”",
-      {ex:"**What happened:** Version 4.6.0 tried without end to fill places in a canceled class. All customers were without Slotkeeper from about 9:10 a.m. to 1:25 p.m.\n**Why it wasn’t found before:** We had no criterion and no test for a class canceled by the organizer.\n**Why it reached everyone:** We released to all 60 customers at once.\n**Why it took so long:** We looked at the hosting first. Nobody asked early, “What changed today?”\n**What went well:** Viliami’s question. The rollback itself. Customers with a paper plan kept working.\n**What we’ll change:** 1. Add the test. 2. Limit how many offers can be sent in a minute. 3. New features go to three customers first, behind a switch. 4. On an alarm, the first question is “What changed?”", label:"Example: the review, on one page"},
+      "The next day, the team meets for an **[[it-incident-review|incident review]]**. It opens with a rule: everyone did what made sense with the information they had. So the question isn’t “Who?” It is “What let this happen?”",
+      {ex:"**What happened:** Version 4.6.0 tried without end to fill places in a canceled class. All customers were without the booking system from about 9:10 a.m. to 1:25 p.m.\n**Why it wasn’t found before:** We had no criterion and no test for a class canceled by the organizer.\n**Why it reached everyone:** We released to all 60 customers at once.\n**Why it took so long:** We looked at the hosting first. Nobody asked early, “What changed today?”\n**What went well:** The tester’s question. The rollback itself. Customers with a paper plan kept working.\n**What we’ll change:** 1. Add the test. 2. Limit how many offers can be sent in a minute. 3. New features go to three customers first, behind a switch. 4. On an alarm, the first question is “What changed?”", label:"Practice case (invented): the review, on one page"},
       "Nobody’s name is next to a mistake. That isn’t only kindness. If people are punished for honest mistakes, they hide them, and the next team can’t learn from them. For how to write such a report, see [[incident-report]] and {{short-reports}}.",
-      "On Tuesday, March 16, version 4.6.1 goes to three customers. One is Millbrook. Grace cancels a whole practice class, on purpose, twice. Nothing bad happens. On March 23, all customers get it, and at six o’clock that Thursday, Yusuf’s cooking class has 14 people on 14 chairs."
+      "On March 16, version 4.6.1 goes to three customers. One of them cancels a whole practice class, on purpose, twice. Nothing bad happens. A week later, all customers get it. Now a canceled booking is offered to the person who has waited longest, and a canceled class is simply canceled."
     ]},
     {h:"Where you’ll see this", body:[
       {list:["**On your phone:** a friend has a new button in an app, and you don’t. You both have the same app. It is probably a staged release.","**In settings, under “About”:** the version number. Support will ask for it.","**At work:** before a big change, ask three questions. Who gets it first? How do we go back? What can’t we take back?"]}
@@ -803,13 +804,13 @@ ICA.addUnit({
       {t:"2.10.0", why:"The parts are whole numbers. 10 is more than 9."},
       {t:"2.10.1", why:"This is a repair of 2.10.0."},
       {t:"3.0.0", why:"The first number has changed, so this is a big change."}]},
-    {id:"t6u6-l6-x3", after:5, type:"order", q:"What happened inside Slotkeeper on March 4? Put the steps in order.", items:[
+    {id:"t6u6-l6-x3", after:5, type:"order", q:"In the practice case, what happened inside the booking system on the day of the release? Put the steps in order.", items:[
       {t:"A front desk cancels a whole class", why:"This is an ordinary event that nobody had tested."},
       {t:"The code sees 14 free places", why:"It counts places, and it doesn’t ask why they are free."},
       {t:"It sends offers for a class that no longer exists", why:"The mistake begins here."},
       {t:"The offers are refused, and the places count as free again", why:"The program is now back where it started, and that makes a loop."},
       {t:"The repeated work fills the servers", why:"A small mistake that repeats without a limit becomes a big one."},
-      {t:"No customer can use Slotkeeper", why:"All customers share the same servers, so all of them feel it."}]},
+      {t:"No customer can use the booking system", why:"All customers share the same servers, so all of them feel it."}]},
     {id:"t6u6-l6-x4", after:6, type:"sort", q:"The team goes back to the old version. What does this bring back, and what doesn’t it change?", buckets:["The rollback brings this back","The rollback doesn’t change this"], items:[
       {t:"The old booking page", b:0, why:"The page is part of the program."},
       {t:"Emails that people have already received", b:1, why:"They are in other people’s mailboxes."},
@@ -820,12 +821,12 @@ ICA.addUnit({
     {id:"t6u6-l6-x5", after:4, type:"number", q:"A new version has a mistake that affects 1 in 5 customers. The team releases it to 15 of its 60 customers first and finds the mistake there. About how many customers were spared, compared with a release to all 60?", answer:9, tol:0, unit:"customers", why:"With all 60: 60 ÷ 5 = 12 customers have the problem. With 15: 15 ÷ 5 = 3. 12 − 3 = **9 customers** never met it.", wrongs:[{v:45, tol:0, why:"45 customers didn’t get the new version, but most of them would not have had the problem."},{v:12, tol:0, why:"12 is the number with a release to all 60. Take away the 3 who met it anyway."},{v:3, tol:0, why:"Three customers did meet the mistake. The question asks who was spared."}], hint2:"Work out one fifth of 60 and one fifth of 15."},
     {id:"t6u6-l6-x6", after:9, type:"spot", q:"Tap the sentences that don’t belong in a good incident review.", ask:"doesn’t belong in a good incident review", parts:[
       {t:"The site was down from 9:10 a.m. to 1:25 p.m.", flag:false, why:"Exact times help everybody to understand the event."},
-      " ",{t:"Anika should have been more careful.", flag:true, why:"It blames a person and changes nothing. What would have caught the mistake?"},
+      " ",{t:"The developer should have been more careful.", flag:true, why:"It blames a person and changes nothing. What would have caught the mistake?"},
       " ",{t:"We had no test for a class canceled by the organizer.", flag:false, why:"This is a cause that the team can remove."},
       " ",{t:"Everyone promises to pay more attention.", flag:true, why:"A promise isn’t a change. Tired people forget. Tests don’t."},
       " ",{t:"New features will go to three customers first.", flag:false, why:"This is a clear change that makes the next mistake smaller."},
       " ",{t:"The language school should have warned us before it canceled the class.", flag:true, why:"Canceling a class is a normal thing to do. The software must be ready for it."}]},
-    {id:"t6u6-l6-x7", after:9, type:"explain", q:"Rafael, the director, asks, “They went back to the old version in six minutes. Why was our booking system down for four hours?” Explain it to him without technical words.", size:"4–5 sentences", model:"Going back was quick, but it came late. For almost two hours, the team looked in the wrong place. When the old version was back, there was still a mess to clean up. Imagine a machine that has thrown thousands of letters on the floor: a new machine doesn’t pick them up. The team had to clear them away and check that every booking was right before people could use it again.", points:["Says that finding the cause took time","Says that going back doesn’t clean up what was already done","Uses a comparison or plain words","Blames nobody"]}
+    {id:"t6u6-l6-x7", after:9, type:"explain", q:"You work for one of the 60 customers. Your director asks, “They went back to the old version in six minutes. Why was our booking system down for four hours?” Explain it without technical words.", size:"4–5 sentences", model:"Going back was quick, but it came late. For almost two hours, the team looked in the wrong place. When the old version was back, there was still a mess to clean up. Imagine a machine that has thrown thousands of letters on the floor: a new machine doesn’t pick them up. The team had to clear them away and check that every booking was right before people could use it again.", points:["Says that finding the cause took time","Says that going back doesn’t clean up what was already done","Uses a comparison or plain words","Blames nobody"]}
    ],
    apply:{intro:"Plan a safe change of your own. It can be a new system at work, or a new phone for a grandparent.",
     tasks:[
@@ -872,10 +873,10 @@ ICA.addUnit({
       {table:[["Open source means","It doesn’t mean"],["Anyone may read and change the code","Anyone may change the **original**. A few people decide what goes in"],["Free to use, also for a business","Without rules. Every license has conditions, for example that you keep the authors’ names"],["Many people **can** check it","Many people **do** check it"],["You may ask for help","Somebody is paid to answer you"]]},
       "The opposite is *closed* or *proprietary* software: you may use it, but the code is secret. Both kinds can be good or bad, safe or unsafe. For the licenses themselves, see {{software-licenses}}."
     ]},
-    {h:"What Slotkeeper stands on", body:[
-      "One Friday, Grace asks Anika how seven people can build a whole booking system. Anika laughs. “We didn’t. We built the top of it.”",
-      {fig:'<svg viewBox="0 0 340 350"><rect class="d-rose" x="110" y="8" width="120" height="50" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Slotkeeper</text><text class="s" x="170" y="47" text-anchor="middle">7 people</text><rect class="d-gold" x="70" y="70" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="91" text-anchor="middle">Web tools, calendar, email</text><text class="s" x="170" y="109" text-anchor="middle">many small packages</text><rect class="d-gold" x="50" y="132" width="240" height="50" rx="8" stroke-width="2"/><text x="170" y="153" text-anchor="middle">Programming language</text><text class="s" x="170" y="171" text-anchor="middle">companies and volunteers</text><rect class="d-lup" x="30" y="194" width="280" height="50" rx="8" stroke-width="2"/><text x="170" y="215" text-anchor="middle">Database and web server</text><text class="s" x="170" y="233" text-anchor="middle">companies and volunteers</text><rect class="d-sage" x="10" y="256" width="320" height="58" rx="8" stroke-width="2"/><text x="170" y="277" text-anchor="middle">Linux and small tools</text><text class="s" x="170" y="296" text-anchor="middle">encryption, file compression, clocks…</text><text class="s" x="170" y="338" text-anchor="middle">Some of these have one or two maintainers.</text></svg>', alt:"A pile that gets wider toward the bottom. At the top is Slotkeeper, made by 7 people. Under it are web tools, calendar and email packages; then a programming language; then a database and web server; and at the bottom Linux and small tools for encryption, file compression and clocks. Some of these have only one or two maintainers.", cap:"The part you see is the smallest part."},
-      "Every box is a [[dependency]]: something the box above needs in order to work. Each dependency has its own dependencies. Slotkeeper uses 38 packages directly. With everything beneath them, there are more than 600.",
+    {h:"What a product stands on", body:[
+      "**Practice case (invented): a class-booking system** made by a company of seven people. How can seven people build all of it? They didn’t. They built the top of it.",
+      {fig:'<svg viewBox="0 0 340 350"><rect class="d-rose" x="110" y="8" width="120" height="50" rx="8" stroke-width="2"/><text x="170" y="30" text-anchor="middle">Booking system</text><text class="s" x="170" y="47" text-anchor="middle">7 people</text><rect class="d-gold" x="70" y="70" width="200" height="50" rx="8" stroke-width="2"/><text x="170" y="91" text-anchor="middle">Web tools, calendar, email</text><text class="s" x="170" y="109" text-anchor="middle">many small packages</text><rect class="d-gold" x="50" y="132" width="240" height="50" rx="8" stroke-width="2"/><text x="170" y="153" text-anchor="middle">Programming language</text><text class="s" x="170" y="171" text-anchor="middle">companies and volunteers</text><rect class="d-lup" x="30" y="194" width="280" height="50" rx="8" stroke-width="2"/><text x="170" y="215" text-anchor="middle">Database and web server</text><text class="s" x="170" y="233" text-anchor="middle">companies and volunteers</text><rect class="d-sage" x="10" y="256" width="320" height="58" rx="8" stroke-width="2"/><text x="170" y="277" text-anchor="middle">Linux and small tools</text><text class="s" x="170" y="296" text-anchor="middle">encryption, file compression, clocks…</text><text class="s" x="170" y="338" text-anchor="middle">Some of these have one or two maintainers.</text></svg>', alt:"A pile that gets wider toward the bottom. At the top is a booking system, made by 7 people. Under it are web tools, calendar and email packages; then a programming language; then a database and web server; and at the bottom Linux and small tools for encryption, file compression and clocks. Some of these have only one or two maintainers.", cap:"The part you see is the smallest part."},
+      "Every box is a [[dependency]]: something the box above needs in order to work. Each dependency has its own dependencies. In this invented case, the booking system uses 38 packages directly. With everything beneath them, there are more than 600.",
       "Almost all of it is open source, and most business software today is built this way. Without it, each company would have to invent the clock, the lock and the envelope again. In a 2024 working paper from Harvard Business School, researchers estimated that companies would have to spend about 3.5 times as much on software if open source didn’t exist. It is an estimate, and it depends on their assumptions. It shows the scale."
     ]},
     {h:"The maintainers", body:[
@@ -891,17 +892,17 @@ ICA.addUnit({
     {h:"Your turn 1: is open source safe?", body:[
       {h:"Your turn 1"},
       "Two colleagues argue at lunch.",
-      {list:["**Leilani:** “Open source is safe, because everybody can read the code.”","**Samir:** “It’s dangerous, because any stranger can change it. We should only buy software.”"]},
+      {list:["**Colleague A:** “Open source is safe, because everybody can read the code.”","**Colleague B:** “It’s dangerous, because any stranger can change it. We should only buy software.”"]},
       "What is right in each view, and what is missing? Write two or three sentences for each. A possible answer is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"**To Leilani:** Yes, anyone can read it, and that helped with XZ. But someone has to do it. With Heartbleed, the mistake was in public for about two years.\n\n**To Samir:** A stranger can suggest a change, but a maintainer decides. XZ shows that this trust can be abused. But the software we buy contains open source as well, and we usually can’t see which parts. So we need to ask about it in both cases.", label:"Model answer"},
+      {ex:"**To Colleague A:** Yes, anyone can read it, and that helped with XZ. But someone has to do it. With Heartbleed, the mistake was in public for about two years.\n\n**To Colleague B:** A stranger can suggest a change, but a maintainer decides. XZ shows that this trust can be abused. But the software we buy contains open source as well, and we usually can’t see which parts. So we need to ask about it in both cases.", label:"Model answer"},
       "A better question than “open or closed?” is: **who looks after it, and what happens when a problem is found?** Unit 5 continues with this question from the side of security."
     ]},
-    {h:"Your turn 2: Anika’s Friday list", body:[
+    {h:"Your turn 2: which package worries you?", body:[
       {h:"Your turn 2"},
-      "Slotkeeper’s team wants to know if the packages it depends on are healthy. Anika looks at three. Which one worries you most, and what could the team do?",
-      {table:[["Package","What she sees"],["A: calendar","Last new version two weeks ago. Nine maintainers. Clear answers to questions"],["B: PDF tickets","Last version four years ago. One maintainer. Last message: “Sorry everyone, no time this year.” 212 open questions"],["C: date names","Last version three years ago. Two maintainers. Six small functions. No open bugs"]]}
+      "Here is an invented example. The team behind the booking system wants to know if the packages it depends on are healthy. A developer looks at three. Which one worries you most, and what could the team do?",
+      {table:[["Package","What the developer sees"],["A: calendar","Last new version two weeks ago. Nine maintainers. Clear answers to questions"],["B: PDF tickets","Last version four years ago. One maintainer. Last message: “Sorry everyone, no time this year.” 212 open questions"],["C: date names","Last version three years ago. Two maintainers. Six small functions. No open bugs"]]}
     ]},
     {h:"Check Your turn 2", body:[
       "**B.** One person, no time, and many open questions. PDF files are also complicated, and mistakes there can be dangerous.",
@@ -955,7 +956,7 @@ ICA.addUnit({
       {t:"Whether it is small and finished, or needed and abandoned", ok:true, why:"Look at open bugs, unanswered questions and messages from the maintainer."},
       {t:"Whether it was written by a famous company", why:"Companies stop projects too. The state of the project matters."},
       {t:"Whether three years is more than the average age of a package", why:"Age alone doesn’t show whether it is healthy."}]},
-    {id:"t6u6-l7-x7", after:8, type:"explain", q:"Rafael reads about XZ Utils and says, “From now on, we only buy software from real companies. No open source!” What would you explain to him?", size:"4–5 sentences", model:"The software we buy also contains open source, so we can’t really avoid it. A good question for a supplier is how they know what is inside their product, and how fast they react to a problem. In the XZ case, the hidden code was found because an outsider could read it. Closed software can have hidden problems too, and then only the maker can look. So I would ask about care and updates, not only about open or closed.", points:["Says that bought software contains open source","Says that open code can be checked by outsiders","Suggests a question for the supplier","Is polite and takes the worry seriously"]}
+    {id:"t6u6-l7-x7", after:8, type:"explain", q:"Your director reads about XZ Utils and says, “From now on, we only buy software from real companies. No open source!” What would you explain?", size:"4–5 sentences", model:"The software we buy also contains open source, so we can’t really avoid it. A good question for a supplier is how they know what is inside their product, and how fast they react to a problem. In the XZ case, the hidden code was found because an outsider could read it. Closed software can have hidden problems too, and then only the maker can look. So I would ask about care and updates, not only about open or closed.", points:["Says that bought software contains open source","Says that open code can be checked by outsiders","Suggests a question for the supplier","Is polite and takes the worry seriously"]}
    ],
    apply:{intro:"Meet the invisible people behind something you use. You don’t need an account.",
     tasks:[
@@ -1009,18 +1010,18 @@ ICA.addUnit({
       "And there are dangers in waiting: security holes that are no longer closed, spare parts that nobody sells, and fewer people each year who understand it. The US Government Accountability Office regularly reports on this. In 2025, it listed the 11 federal systems that most need to be modernized. The youngest was 23 years old, and the oldest was 60.",
       "People call these growing costs **[[it-technical-debt|technical debt]]**. You save time today, and you pay interest in every later change. A little debt can be sensible. Debt that nobody writes down is the problem."
     ]},
-    {h:"Example: Rule 7", body:[
-      "Slotkeeper is a modern product, and it has an old corner too. The part that calculates prices was written eleven years ago by a founder who has since left. It has 14 rules and no notes. In April, Anika wants to replace it. She reads the rules one by one, and she stops at this one.",
-      {ex:"Rule 7: if the day is Tuesday and the room is Hall 2 and the customer is number 11, subtract 4.00", label:"Example: a line from the old price rules (in plain words)"},
-      "It looks like a mistake or a joke. Her finger is already on the Delete key.",
-      "Then she does something better. She asks. Pavel looks through nine years of support messages and finds the answer. Customer 11 is a community hall. On Tuesdays, a choir next door uses the shared heating, and Hall 2 gets cold. The old founder and the customer had agreed on a lower price. The choir still sings there on Tuesdays.",
+    {h:"Practice case: Rule 7", body:[
+      "**Practice case (invented): the price rules of a class-booking system.** The system is modern, and it has an old corner too. The part that calculates prices was written eleven years ago by someone who has since left. It has 14 rules and no notes. A developer wants to replace it, reads the rules one by one, and stops at this one.",
+      {ex:"Rule 7: if the day is Tuesday and the room is Hall 2 and the customer is number 11, subtract 4.00", label:"Practice case (invented): a line from the old price rules, in plain words"},
+      "It looks like a mistake or a joke. It would be easy to press the Delete key.",
+      "Asking is better. The support worker looks through nine years of messages and finds the answer. Customer 11 is a community hall. On Tuesdays, a group next door uses the shared heating, and Hall 2 gets cold. So the company and the customer had agreed on a lower price. The heating is still shared, and the promise is still valid.",
       {key:"Before you remove something strange, find out why it is there. If you can’t find out, you aren’t ready to remove it."},
       "Now the rule has a name, a reason and a note: “Cold-hall price, agreed with customer 11. Ask them before changing.”"
     ]},
     {h:"Five ways to deal with an old system", body:[
       {table:[["Way","Like…","Good when…"],["**Keep and protect**","Repairing the roof, locking the door","It works, few people need it, and it can be kept away from the internet"],["**Put a new front on it**","A new kitchen counter in front of old pipes","The inside is right, but people suffer from the screens"],["**Move it as it is**","The same furniture in a new house","The machine is dying, but the program is fine"],["**Replace piece by piece**","Renovating one room at a time while you live there","It is large and important"],["**Replace all at once**","Tearing the house down over a weekend","It is small, or the parts can’t be separated"]]},
       {fig:'<svg viewBox="0 0 340 330"><text x="62" y="18" text-anchor="middle">April</text><text x="170" y="18" text-anchor="middle">June</text><text x="278" y="18" text-anchor="middle">October</text><rect class="d-lup" x="14" y="30" width="96" height="36" rx="6" stroke-width="2"/><text class="s" x="62" y="53" text-anchor="middle">same door</text><rect class="d-lup" x="122" y="30" width="96" height="36" rx="6" stroke-width="2"/><text class="s" x="170" y="53" text-anchor="middle">same door</text><rect class="d-lup" x="230" y="30" width="96" height="36" rx="6" stroke-width="2"/><text class="s" x="278" y="53" text-anchor="middle">same door</text><rect class="d-gold" x="14" y="82" width="96" height="48" stroke-width="2"/><text class="s" x="62" y="111" text-anchor="middle">old: prices</text><rect class="d-gold" x="14" y="130" width="96" height="48" stroke-width="2"/><text class="s" x="62" y="159" text-anchor="middle">old: discounts</text><rect class="d-gold" x="14" y="178" width="96" height="48" stroke-width="2"/><text class="s" x="62" y="207" text-anchor="middle">old: bills</text><rect class="d-sage" x="122" y="82" width="96" height="48" stroke-width="2"/><text class="s" x="170" y="111" text-anchor="middle">new: prices</text><rect class="d-gold" x="122" y="130" width="96" height="48" stroke-width="2"/><text class="s" x="170" y="159" text-anchor="middle">old: discounts</text><rect class="d-gold" x="122" y="178" width="96" height="48" stroke-width="2"/><text class="s" x="170" y="207" text-anchor="middle">old: bills</text><rect class="d-sage" x="230" y="82" width="96" height="48" stroke-width="2"/><text class="s" x="278" y="111" text-anchor="middle">new: prices</text><rect class="d-sage" x="230" y="130" width="96" height="48" stroke-width="2"/><text class="s" x="278" y="159" text-anchor="middle">new: discounts</text><rect class="d-sage" x="230" y="178" width="96" height="48" stroke-width="2"/><text class="s" x="278" y="207" text-anchor="middle">new: bills</text><path class="d-ink" d="M62 66 V80 M170 66 V80 M278 66 V80" stroke-width="2"/><text class="s" x="170" y="256" text-anchor="middle">Users always come through the same door.</text><text class="s" x="170" y="276" text-anchor="middle">Behind it, one part changes at a time.</text><text class="s" x="170" y="296" text-anchor="middle">If a new part fails, only that part</text><text class="s" x="170" y="314" text-anchor="middle">goes back.</text></svg>', alt:"Replacing an old system piece by piece, shown in three columns. In April, all three parts behind the door are old: prices, discounts, bills. In June, prices are new and the other two are old. In October, all three are new. Users come through the same door all the time.", cap:"Replacing piece by piece takes longer, and each step can be undone."},
-      "Anika chooses the fourth way. For one month, the old and the new calculator run **side by side**. Customers get the old price. The new one calculates in the background, and a program compares the two. On the first day, they disagree 31 times. Each difference is a rule that she had misunderstood. After three weeks, there are no more differences, and the new part takes over."
+      "In our practice case, the developer chooses the fourth way for the price rules. For one month, the old and the new calculator run **side by side**. Customers get the old price. The new one calculates in the background, and a program compares the two. On the first day, they disagree 31 times. Each difference is a rule that the developer had misunderstood. After three weeks, there are no more differences, and the new part takes over."
     ]},
     {h:"When everything moves in one weekend", body:[
       "Sometimes a big move goes badly. In April 2018, TSB, a bank in the United Kingdom, moved the accounts of its customers from an old system to a new one over one weekend. Afterward, many people couldn’t reach their money online or in branches. The bank’s service wasn’t back to normal until December.",
@@ -1039,14 +1040,14 @@ ICA.addUnit({
     ]},
     {h:"Your turn 2: questions before the switch", body:[
       {h:"Your turn 2"},
-      "At Millbrook, Tomasz and Grace find a small gray computer in a cupboard at Station Road. It is on. Nobody knows what it does. Grace says, “Let’s turn it off and see who shouts.” Write four questions to answer first."
+      "Imagine that you find a small gray computer in a cupboard at work. It is on. Nobody knows what it does. A colleague says, “Let’s turn it off and see who shouts.” Write four questions to answer first."
     ]},
     {h:"Check Your turn 2", body:[
       {ol:["What does it send, and to whom? (A look at its network connections may show it.)","Who paid for it, and when? Old bills and emails are good witnesses.","What happens only once a month or once a year? If something needs it in December, nobody will shout in May.","Is there a copy of everything on it, and can we turn it on again?"]},
-      "After that, Grace’s idea is a good last step: turn it off on a quiet morning, with a label and a date on it, and keep it for a year. It turns out that the gray computer changes the café’s menu screen. “So **that** is why the soup is right,” says Yusuf."
+      "After that, your colleague’s idea is a good last step: turn it off on a quiet morning, with a label and a date on it, and keep it for a year. The answer may be small. Perhaps the gray computer only changes the menu screen in the café. But now you know, and the soup on the screen stays right."
     ]},
-    {h:"One story, eight lessons", body:[
-      "You have now followed a small wish all the way. Yusuf wrote about a big red button. Anika asked what had happened the last time. Soledad put the need at the top of the list. Two people understood the word *first* differently. Viliami looked for strange cases, and one got past everybody. The team went back, told the truth about it, and tried again with three customers.",
+    {h:"One feature, eight lessons", body:[
+      "You have now followed one invented feature all the way. A customer wrote about a big red button. A developer asked what had happened the last time. The product owner put the need at the top of the list. Two people understood the word *first* differently. A tester looked for strange cases, and one got past everybody. The team went back, told the truth about it, and tried again with three customers.",
       "Most software around you was made like this: by people who talk, guess, check, and repair. When you next meet a bug, you know a better sentence than “This is terrible.” You can say what you expected, and what happened."
     ]},
     {h:"Where you’ll see this", body:[
@@ -1070,9 +1071,9 @@ ICA.addUnit({
       {t:"Staff copy its results into a second list, because it can’t show them", b:1, why:"It no longer fits the work, and copying brings mistakes."},
       {t:"There is a note for each unusual rule", b:0, why:"The next person will know why things are as they are."},
       {t:"The password is known only to someone who left last year", b:1, why:"If it stops tonight, nobody can get in."}]},
-    {id:"t6u6-l8-x3", after:3, type:"mcq", q:"Anika can’t find any reason for Rule 9. What should she do?", options:[
+    {id:"t6u6-l8-x3", after:3, type:"mcq", q:"The developer in the practice case can’t find any reason for Rule 9. What is the best next step?", options:[
       {t:"Delete it, because a rule without a note can’t be important", why:"Rule 7 had no note either, and it was a promise to a customer."},
-      {t:"Copy it into the new system and never look at it again", why:"It is safe today, but the mystery grows older. She should at least write down that it is unknown."},
+      {t:"Copy it into the new system and never look at it again", why:"It is safe today, but the mystery grows older. At the very least, write down that nobody knows why it is there."},
       {t:"Check which bills it has changed, and ask the people behind them", ok:true, why:"The data shows when the rule was used, and for whom. That is the way to the reason."},
       {t:"Stop the project, because the old code is too strange", why:"One open question isn’t a reason to stop. It is a reason to look."}]},
     {id:"t6u6-l8-x4", after:4, type:"match", q:"Match each story with the way that was chosen.", pairs:[
@@ -1153,7 +1154,7 @@ ICA.addUnit({
       {t:"“Should this button say ‘Send’ or ‘Save’?”", why:"This is the designer’s question."},
       {t:"“What happens to the system at 3 a.m. when nobody is awake?”", ok:true, why:"Operations keeps the system running, also when the office is dark."},
       {t:"“Can this function be split into two smaller ones?”", why:"This is a developer’s question about the code."}]},
-    {id:"t6u6-q09", lesson:"t6u6-l2", level:2, q:"Oluwaseun’s company makes a recipe app. He wants to know if a “print” button is planned. Whom should he ask?", options:[
+    {id:"t6u6-q09", lesson:"t6u6-l2", level:2, q:"A new employee at a company that makes a recipe app wants to know if a “print” button is planned. Whom should the employee ask?", options:[
       {t:"The tester, who knows which parts don’t work", why:"The tester knows the state of today’s app. Plans are decided by someone else."},
       {t:"The product owner, who decides what comes next", ok:true, why:"“Is it planned?” is a question about what will be built."},
       {t:"The developer, who knows if it can be built", why:"“Can it be built?” is a different question from “Will it be?”"},
@@ -1163,10 +1164,10 @@ ICA.addUnit({
       {t:"Ask the software company to choose the best wish", why:"The company doesn’t know which one matters most in the bakery."},
       {t:"Wait until all the wishes have become urgent", why:"Waiting makes the choices harder, and nothing gets clearer."},
       {t:"Let one person collect the wishes and put them in order", ok:true, why:"Then the software company gets one clear message, with priorities."}]},
-    {id:"t6u6-q11", lesson:"t6u6-l2", level:3, q:"A two-person company makes a tax app. Hana writes the code, and Dmitri answers customers. They can’t afford a tester. What is the best cheap improvement?", options:[
-      {t:"Hana tests each change twice, on two different days", why:"This helps a little. She may still miss the same cases both times."},
+    {id:"t6u6-q11", lesson:"t6u6-l2", level:3, q:"A two-person company makes a tax app. One person writes the code, and the other answers customers. They can’t afford a tester. What is the best cheap improvement?", options:[
+      {t:"The developer tests each change twice, on two different days", why:"This helps a little. The developer may still miss the same cases both times."},
       {t:"They tell customers that small mistakes are possible", why:"Honest, but in a tax app the mistakes can cost customers money."},
-      {t:"Dmitri tries each change, using cases that customers have called about", ok:true, why:"He is a second pair of eyes, and he knows which strange cases really happen."},
+      {t:"The other person tries each change, using cases that customers have called about", ok:true, why:"This is a second pair of eyes, and this person knows which strange cases really happen."},
       {t:"They release changes only once a year, in one large package", why:"Then many changes meet users at once, and causes are harder to find."}]},
     {id:"t6u6-q12", lesson:"t6u6-l2", level:3, q:"A product owner writes, “Use a second database for the photos, and finish by Friday.” The developers are annoyed. Which two decisions did the product owner take from them?", options:[
       {t:"Who the users are, and why they need photos", why:"These are the product owner’s questions."},
@@ -1222,7 +1223,7 @@ ICA.addUnit({
       {t:"The ticket page must have a modern design that tourists enjoy", why:"“Modern” and “enjoy” can’t be checked with yes or no."},
       {t:"The ticket page must give tourists a good first impression", why:"This is a wish. How would you test it on Monday?"},
       {t:"A visitor can buy a ticket in English or Spanish without an account", ok:true, why:"You try it in both languages, without an account. It works or it doesn’t."}]},
-    {id:"t6u6-q22", lesson:"t6u6-l4", level:2, q:"Priya’s team must build online ordering for a flower shop. Which first piece is a slice, not a layer?", options:[
+    {id:"t6u6-q22", lesson:"t6u6-l4", level:2, q:"A team must build online ordering for a flower shop. Which first piece is a slice, not a layer?", options:[
       {t:"The full list of 400 flowers in a database", why:"This is one layer. Customers can’t do anything with it."},
       {t:"The drawings for all 25 screens of the shop", why:"Drawings are useful, but nobody can order from them."},
       {t:"Customers can order one bouquet and pay at the shop", ok:true, why:"It is small, and a real customer can use it from beginning to end."},
@@ -1249,11 +1250,11 @@ ICA.addUnit({
       {t:"Severity is decided by users; priority is decided by the computer", why:"People decide both. Users’ reports help them."},
       {t:"Severity is for large companies; priority is for small teams", why:"Every team can use both questions."},
       {t:"They are two words for exactly the same thing", why:"They often go together, but a severe bug that almost never happens may wait."}]},
-    {id:"t6u6-q27", lesson:"t6u6-l5", level:2, q:"Ana reports that a form lost her text. The team tries five times, and nothing goes wrong. What is the best answer to her?", options:[
-      {t:"“It works for us, so we have closed your report.”", why:"Five tries on their own machines say little about her phone and her connection."},
+    {id:"t6u6-q27", lesson:"t6u6-l5", level:2, q:"A user reports that a form lost a long text. The team tries five times, and nothing goes wrong. What is the best answer to the user?", options:[
+      {t:"“It works for us, so we have closed your report.”", why:"Five tries on their own machines say little about the user’s phone and connection."},
       {t:"“We couldn’t repeat it yet. Which phone and connection did you use?”", ok:true, why:"It is honest, and it asks for the details that may explain the difference."},
-      {t:"“Please type your text more slowly the next time.”", why:"This puts the fault on Ana without any evidence."},
-      {t:"“We have repaired it”, because she will feel better", why:"This is untrue, and she may lose more text because she trusts it."}]},
+      {t:"“Please type your text more slowly the next time.”", why:"This puts the fault on the user without any evidence."},
+      {t:"“We have repaired it”, because the user will feel better", why:"This is untrue, and the user may trust it and lose more text."}]},
     {id:"t6u6-q28", lesson:"t6u6-l5", level:2, q:"Which bug should a sports club’s booking site fix first?", options:[
       {t:"The photo on the first page loads slowly in the evening", why:"People can still book. This can wait."},
       {t:"One sentence in the rules has a missing comma", why:"It is easy to fix, but it harms nobody."},
@@ -1289,16 +1290,16 @@ ICA.addUnit({
     {id:"t6u6-q34", lesson:"t6u6-l6", level:2, q:"Two hours after an update, a clinic’s system becomes slow. What should the IT person ask first?", options:[
       {t:"“Who installed the update?”", why:"A name doesn’t make the system faster, and it makes people careful with the truth."},
       {t:"“What did we change today?”", ok:true, why:"A recent change is the most likely cause, and it can often be undone."},
-      {t:"“Can we buy a faster server?”", why:"This is what Pavel tried. The extra servers filled up too."},
+      {t:"“Can we buy a faster server?”", why:"If the update makes the system repeat work without end, a faster server fills up too."},
       {t:"“Will it be better tomorrow?”", why:"Perhaps, but the clinic has patients now."}]},
     {id:"t6u6-q35", lesson:"t6u6-l6", level:3, q:"A new version of a shop system sent every customer a discount code by mistake. The team rolls back. Which problem remains?", options:[
       {t:"The new version still runs on the servers", why:"The rollback has replaced it."},
       {t:"New customers still get the code by mistake", why:"The old version doesn’t send it."},
       {t:"The code of the old version has been lost", why:"If it were lost, no rollback would have been possible."},
       {t:"Customers have a code that the shop must decide about", ok:true, why:"Messages can’t be taken back. The shop must accept the code or explain why it isn’t valid."}]},
-    {id:"t6u6-q36", lesson:"t6u6-l6", level:3, q:"After an incident, a review says, “The mistake happened because Tomás was tired. He will be more careful.” Why is this review weak?", options:[
+    {id:"t6u6-q36", lesson:"t6u6-l6", level:3, q:"After an incident, a review says, “The mistake happened because the technician was tired and will be more careful now.” Why is this review weak?", options:[
       {t:"The next tired person can make the same mistake", ok:true, why:"Nothing in the system has changed. What check would have caught it?"},
-      {t:"It should say how many hours Tomás had slept", why:"More detail about one person doesn’t protect the system."},
+      {t:"It should say how many hours the technician had slept", why:"More detail about one person doesn’t protect the system."},
       {t:"It isn’t allowed to describe people’s working hours in a review", why:"Long hours may be a real cause. Then the change should be about the hours."},
       {t:"It should first explain what happened to customers’ money", why:"The effects matter, but the weak point here is the cause and the change."}]}
     ,
@@ -1350,11 +1351,11 @@ ICA.addUnit({
       {t:"The theater buys a new program before the person retires", why:"Without knowing what the old one does, the new one will miss something."},
       {t:"Nothing, because the program works well today", why:"In June, a small problem could close the ticket office."},
       {t:"The program is turned off to see whether it is needed", why:"It sells the tickets, so we know that it is needed."}]},
-    {id:"t6u6-q46", lesson:"t6u6-l8", level:2, q:"Why did Anika run the old and the new price calculator side by side?", options:[
+    {id:"t6u6-q46", lesson:"t6u6-l8", level:2, q:"A developer lets an old and a new price calculator run side by side for a month. Customers get the old price. Why is this useful?", options:[
       {t:"Two calculators together are faster than one", why:"Doing the work twice isn’t faster."},
-      {t:"Customers could choose the lower of the two prices", why:"Customers saw only the old price during that month."},
-      {t:"Differences showed her which rules she had misunderstood", ok:true, why:"Each difference was a question to answer, before any customer was affected."},
-      {t:"The law asks for two calculators in every booking system", why:"There is no such rule in the story."}]},
+      {t:"Customers can choose the lower of the two prices", why:"Customers see only the old price during that month."},
+      {t:"Differences show which old rules were misunderstood", ok:true, why:"Each difference is a question to answer, before any customer is affected."},
+      {t:"The law asks for two calculators in every booking system", why:"There is no such general rule."}]},
     {id:"t6u6-q47", lesson:"t6u6-l8", level:3, q:"A factory’s 1998 control program has no updates, but it isn’t connected to any network. A new manager wants to connect it, to see its numbers from home. What is the best advice?", options:[
       {t:"Connect it, because it has run for so many years without a problem", why:"It was safe because nobody could reach it. A connection changes that."},
       {t:"Keep it apart, and find another way to send out the numbers", ok:true, why:"Being separate is its protection. For example, a second device could read the numbers and pass them on."},
