@@ -888,7 +888,7 @@ ICA.addUnit({
       "Reviews age: check the search date and whether an update exists. Some topics now have living systematic reviews that are updated as evidence appears.",
       "Many health reviews also rate the overall certainty of evidence for each outcome, commonly with the GRADE approach (high, moderate, low or very low certainty). A review can be well conducted and still conclude that the evidence is weak."
      ]},
-    related:["review-types","prisma","review-protocols","synthesis-matrix"],
+    related:["review-types","prisma","review-protocols","synthesis-matrix", "tas-weighing-mixed-studies"],
     sources:[{t:"NUS Libraries: Systematic reviews introduction (quoting Cochrane Handbook v6.5, Chapter 1)", url:"https://libguides.nus.edu.sg/sysreviews/introduction"},{t:"Cochrane: Introduction to meta-analysis", url:"https://www.cochrane.org/sites/default/files/Introduction%20to%20meta-analysis.pdf"},{t:"Cochrane Handbook for Systematic Reviews of Interventions, version 6.3 (archive)", url:"https://www.cochrane.org/authors/handbooks-and-manuals/handbook/archive/v6.3"}],
     checked:"2026-11"},
 

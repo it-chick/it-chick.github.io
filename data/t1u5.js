@@ -1735,7 +1735,7 @@ ICA.addUnit({
       {tip:"Laws change. In November 2025 the European Commission proposed “digital omnibus” amendments touching the GDPR and cookie rules; in late 2026 they were still being negotiated and were not yet law. The UK was implementing its 2025 Act. Check your regulator’s website for the current position."}
      ]
     },
-    related:["data-access-request","privacy-policies","digital-footprint","ad-personalisation"],
+    related:["data-access-request","privacy-policies","digital-footprint","ad-personalisation", "tas-privacy-laws-compared"],
     read:[{book:"ics", where:"Background reading: Section 14.3 “Governing the Use of Cyber Resources” (the parts on using data responsibly)"}],
     sources:[{t:"European Commission: Information for individuals (your rights)", url:"https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en"},{t:"GDPR Chapter III, Rights of the data subject (legislation.gov.uk copy)", url:"https://www.legislation.gov.uk/eur/2016/679/chapter/III/adopted/data.html"},{t:"California Privacy Protection Agency: Rights under the CCPA", url:"https://privacy.ca.gov/california-privacy-rights/rights-under-the-california-consumer-privacy-act/"}], checked:"2026-11"},
 
@@ -1855,7 +1855,7 @@ ICA.addUnit({
       "Platforms run automated systems that match uploads against rights holders’ files and may block or monetize matches regardless of whether an exception applies; disputes go through each platform’s process."
      ]
     },
-    related:["creative-commons","attribution-tasl"],
+    related:["creative-commons","attribution-tasl", "tas-training-data-rules"],
     sources:[{t:"WIPO: Summary of the Berne Convention", url:"https://www.wipo.int/en/web/treaties/ip/berne/summary_berne"},{t:"U.S. Copyright Office: Fair Use Index", url:"https://www.copyright.gov/fair-use/"},{t:"GOV.UK: How copyright protects your work (ownership and duration)", url:"https://www.gov.uk/copyright/ownership-and-duration"}], checked:"2026-11"},
 
    {id:"creative-commons", title:"Creative Commons licenses and CC0", aka:["CC BY","CC BY-SA","CC BY-NC","CC BY-ND","CC0","open license"], tags:["copyright","open"],
@@ -2018,7 +2018,7 @@ ICA.addUnit({
       "For children, many regulators now treat engagement-maximizing features as a specific risk, and some laws set design codes for services likely to be used by children."
      ]
     },
-    related:["digital-wellbeing","privacy-policies"],
+    related:["digital-wellbeing","privacy-policies", "tas-phones-in-schools"],
     sources:[{t:"FTC Staff Report: Bringing Dark Patterns to Light (2022)", url:"https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf"},{t:"Android Help: Digital Wellbeing (autoplay alternatives: timers, Focus, Bedtime)", url:"https://support.google.com/android/answer/9346420?hl=en"}], checked:"2026-11"},
 
    {id:"online-harassment", title:"Online harassment, cyberbullying and doxxing", aka:["cyberbullying","doxxing","doxing","trolling","block","report"], tags:["safety","wellbeing"],

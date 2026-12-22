@@ -1205,7 +1205,7 @@ ICA.addUnit({
       {warn:"This is a fast-moving topic. Check the date of every source and the CCW Review Conference’s final document."}
      ]
     },
-    related:["conventional-arms-control","international-law","terrorism-ir"],
+    related:["conventional-arms-control","international-law","terrorism-ir", "tas-ai-rules-compared"],
     sources:[{t:"Opinio Juris symposium, “Rolling Towards Consensus for the 2026 GGE LAWS Report”, 9 October 2026", url:"https://opiniojuris.org/2026/10/09/symposium-on-the-ccw-gge-laws-obstacles-avoided-rolling-towards-consensus-for-the-2026-gge-laws-report/"}],
     checked:"2026-11"},
 

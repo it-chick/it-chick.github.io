@@ -1199,7 +1199,7 @@ ICA.addUnit({
       {tip:"Bradford’s typology (market-driven, state-driven, rights-driven) is a good frame; test it against cases rather than assume it."}
      ]
     },
-    related:["internet-governance","cyber-norms","platform-governance","synthetic-media-politics","ai-generated-content","pact-for-the-future"],
+    related:["internet-governance","cyber-norms","platform-governance","synthetic-media-politics","ai-generated-content","pact-for-the-future", "tas-ai-rules-compared"],
     read:[{book:"govai", where:"Executive summary and recommendations"}],
     sources:[{t:"United Nations: Independent International Scientific Panel on AI, FAQ", url:"https://www.un.org/independent-international-scientific-panel-ai/en/faq"},{t:"UN Digital Library: Governing AI for Humanity: Final Report (2024)", url:"https://digitallibrary.un.org/record/4062495"},{t:"EUR-Lex: Regulation (EU) 2026/1744 (Digital Omnibus on AI), Official Journal, 24 July 2026", url:"https://eur-lex.europa.eu/eli/reg/2026/1744/oj"}],
     checked:"2026-11"},
