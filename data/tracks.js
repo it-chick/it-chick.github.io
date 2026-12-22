@@ -25,6 +25,9 @@ ICA.addTrack({id:"t5", tip:"Starts from zero. Digital Foundations Unit 12 is a g
 /* How Modern IT Works (Dec 2026), in the group "Tech". preview:true hides it until the owner approves it. */
 ICA.addTrack({id:"t6", tip:"Best after Digital Foundations, especially Units 3, 4 and 12.", n:15, name:"How Modern IT Works", icon:"🛠️", cls:"t1", elective:true, blurb:"What happens behind the screens at work and online: office networks, servers and the cloud, how AI works inside, security, how software gets made, and what IT people do. No coding needed.", basis:"NIST Cybersecurity Framework 2.0 · OpenStax Foundations of Information Systems · OpenStax Introduction to Computer Science · published incident reports"});
 
+/* Technology and Society (Dec 2026), in the group "World". preview:true hides it until the owner approves it. */
+ICA.addTrack({id:"t7", preview:true, tip:"Best after some Social Science Primers. No coding.", n:16, name:"Technology and Society", icon:"🌐", cls:"t4", elective:true, blurb:"How technology changes power, work, privacy and daily life, and how people shape technology in return. Contested questions get the best case for each side, with examples from many regions.", basis:"Introduction to Digital Humanism (2024) · Cambridge Handbook of the Law, Ethics and Policy of AI (2025) · UN, ILO, ITU and court documents"});
+
 /* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
    Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */
 ICA.GROUPS = [
@@ -32,7 +35,7 @@ ICA.GROUPS = [
   {id:"lang",  label:"Languages",    tracks:["e5","e6","e3"]},
   {id:"expr",  label:"Expression",   tracks:["w1","a1","d1"]},
   {id:"study", label:"Study skills", tracks:["e1","t4"]},
-  {id:"world", label:"World",        tracks:["e2","e4"]}
+  {id:"world", label:"World",        tracks:["e2","e4","t7"]}
 ];
 /* the group a track belongs to ("more" if none) */
 ICA.groupOf = function(id){ for (var i = 0; i < ICA.GROUPS.length; i++) if (ICA.GROUPS[i].tracks.indexOf(id) > -1) return ICA.GROUPS[i]; return {id:"more", label:"More", tracks:[]}; };
