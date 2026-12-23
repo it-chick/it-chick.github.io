@@ -1833,7 +1833,7 @@ ICA.addUnit({
       "**Thoughts:** all-or-nothing thinking, overgeneralizing and fortune telling feed anxiety. Checking them (What is the evidence? What would I tell a friend?) is part of cognitive behavioral therapy.",
       "**Power posing:** a later, larger study didn’t find the hormone effect claimed in 2010; don’t rely on it.",
       "**Professional help:** if fear limits work, study or social life, or comes with panic attacks, a doctor or licensed mental health professional can help; CBT has good evidence. Questions about medicine are for a doctor."]},
-    related:["stress-response-speaking","rehearsal-that-works","breath-and-posture"],
+    related:["psych-regulating-emotion", "stress-response-speaking","rehearsal-that-works","breath-and-posture"],
     read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”"}],
     sources:[{t:"Ebrahimi and others (2019), Psychological interventions for the fear of public speaking: a meta-analysis (Frontiers in Psychology)", url:"https://www.frontiersin.org/articles/10.3389/fpsyg.2019.00488/full"},{t:"American Psychological Association (2013), Getting excited helps with performance anxiety more than trying to calm down, study finds", url:"https://www.apa.org/news/press/releases/2013/12/performance-anxiety"},{t:"Jamieson, Nock and Mendes (2012), Mind over matter: reappraising arousal improves cardiovascular and cognitive responses to stress (via PubMed Central)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3410434"}], checked:"2026-12"},
 

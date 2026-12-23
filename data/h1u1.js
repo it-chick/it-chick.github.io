@@ -3839,7 +3839,7 @@ ICA.addUnit({
      "**When–then plans.** Psychologists call them *implementation intentions*. Many experiments show that they help people to act on their goals. They work best with a clear moment and one concrete action."
     ]
    },
-   "related": [
+   "related": ["psych-consequences", 
     "life-week-map",
     "unpaid-care-work"
    ],

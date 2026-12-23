@@ -1,6 +1,6 @@
-/* Social Science Primers · International Relations Unit 23 · Cooperation, law and the global economy */
+/* Social Science Primers · International Relations Unit 26 · Cooperation, law and the global economy */
 ICA.addUnit({
-  id:"e2u23", track:"e2", n:23, title:"Cooperation, law and the global economy", icon:"🤝",
+  id:"e2u23", track:"e2", n:26, title:"Cooperation, law and the global economy", icon:"🤝",
   blurb:"How states cooperate without a world government. You will meet the United Nations, regional organizations, international law and its courts, human rights and the responsibility to protect. Then you will look at the rules and arguments behind trade, money and development.",
   goals:[
     "Explain what the United Nations is and is not, how its main organs work, and why the Security Council veto is debated",
@@ -39,7 +39,7 @@ ICA.addUnit({
     {h:"Three principles in Article 2", body:[
       "Article 2 sets the rules that members promise to follow. Three of them matter most for this unit.",
       {list:[
-        "**Sovereign equality** (2.1): every member is legally equal, whatever its size. This builds on the idea of [[sovereignty]] from Unit 21: each state has the final say over its own territory.",
+        "**Sovereign equality** (2.1): every member is legally equal, whatever its size. This builds on the idea of [[sovereignty]] from Unit 24: each state has the final say over its own territory.",
         "**No threat or use of force** against another state’s territory or independence (2.4). The Charter names two exceptions. One is self-defense against an armed attack (Article 51). The other is force that the Security Council authorizes.",
         "**Non-intervention** (2.7): the UN may not interfere in a state’s own internal business. The exception is action ordered by the Security Council."
       ]},
@@ -108,7 +108,7 @@ ICA.addUnit({
         "“**The Secretary-General runs the world.**” The Secretary-General runs the UN’s staff and has moral authority. But the Secretary-General can’t give orders to states.",
         "“**The UN failed, so it is useless.**” Its failures are real and well documented (Lesson 8). But some of its bodies also do work that rarely makes headlines, from vaccine programs to air safety rules. A fair judgment asks: which body, at what task, compared with what?"
       ]},
-      {key:"Realists see the UN as a stage where great powers act. {{liberalism-ir|Liberals}} see an institution that makes cooperation cheaper. {{constructivism|Constructivists}} see a place where norms such as self-determination spread. Each lens, from Unit 22, notices something real."}
+      {key:"Realists see the UN as a stage where great powers act. {{liberalism-ir|Liberals}} see an institution that makes cooperation cheaper. {{constructivism|Constructivists}} see a place where norms such as self-determination spread. Each lens, from Unit 25, notices something real."}
     ]},
     {h:"Key terms", body:[
       "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
@@ -198,7 +198,7 @@ ICA.addUnit({
         "**Chapter VI**: encourage peaceful settlement. For example, the Council can call for talks, investigate a dispute or send a mediator. These are recommendations.",
         "**Chapter VII**: first, the Council decides that there is a threat to the peace (Article 39). Then it can order measures without force, such as [[sanctions]], arms embargoes or travel bans (Article 41). Or it can authorize the use of force (Article 42). Chapter VII decisions bind every member."
       ]},
-      "The Council also sets up peace operations, which you will meet in Unit 24 as {{peacekeeping}}. The soldiers wear blue helmets, but they belong to national armies lent to the UN. The Charter planned agreements that would give the Council its own forces (Article 43), but they were never made.",
+      "The Council also sets up peace operations, which you will meet in Unit 27 as {{peacekeeping}}. The soldiers wear blue helmets, but they belong to national armies lent to the UN. The Charter planned agreements that would give the Council its own forces (Article 43), but they were never made.",
       {h:"Your turn 2"},
       "In your notes, write **Chapter VI** or **Chapter VII** for each imaginary Council action. The answers are at the start of the next part.",
       {ol:[
@@ -471,7 +471,7 @@ ICA.addUnit({
     {h:"ASEAN: the “ASEAN Way”", body:[
       "The [[asean|Association of Southeast Asian Nations (ASEAN)]] was founded by the Bangkok Declaration of **August 8, 1967**. Its founders were Indonesia, Malaysia, the Philippines, Singapore and Thailand. The region was tense: Indonesia and Malaysia had just ended an armed confrontation, and war was raging in Vietnam. ASEAN grew to ten members by 1999. **Timor-Leste became the eleventh in October 2025.**",
       "ASEAN is known for the **“ASEAN Way”**. Members talk in private, decide by consensus and keep diplomacy informal. They also avoid interfering in each other’s internal affairs. ASEAN has a secretariat in Jakarta, but no court or commission above the states.",
-      "**Critics** say consensus lets one member block action, and that non-interference has meant silence about human rights abuses. **Supporters** point out that no two ASEAN members have fought a full-scale war against each other since 1967. There has been deadly border fighting, though, for example between Cambodia and Thailand in 2008–2011 and again in 2025. Supporters also note that ASEAN brings great powers to its own meetings on its own terms. Amitav Acharya, whom you met in Unit 22 ({{global-ir}}), argues that ASEAN built a regional community through shared norms rather than strong institutions.",
+      "**Critics** say consensus lets one member block action, and that non-interference has meant silence about human rights abuses. **Supporters** point out that no two ASEAN members have fought a full-scale war against each other since 1967. There has been deadly border fighting, though, for example between Cambodia and Thailand in 2008–2011 and again in 2025. Supporters also note that ASEAN brings great powers to its own meetings on its own terms. Amitav Acharya, whom you met in Unit 25 ({{global-ir}}), argues that ASEAN built a regional community through shared norms rather than strong institutions.",
       "The rules can bend. After the 2021 military takeover in Myanmar, ASEAN agreed on a “Five-Point Consensus” on ending the violence. From late 2021 it invited only a non-political representative of Myanmar to its summits. It kept that limit at its 2026 summits, after Myanmar’s elections. In November 2026, leaders said they might restore Myanmar’s full place step by step, but only if it makes real progress on the Five-Point Consensus. That was an unusual step for an organization built on non-interference.",
       {h:"Your turn 1"},
       "Compare the AU and ASEAN in your notes. For each one, write one or two words for: (a) how it began, (b) its rule on interfering in members, and (c) one thing it does when a government takes power by force. The answer is at the start of the next part."
@@ -510,7 +510,7 @@ ICA.addUnit({
       "Regional bodies also work with the UN. Under Chapter VIII the UN often works alongside them. One example is the joint African Union–UN mission in Darfur, Sudan, from 2007."
     ]},
     {h:"Why they differ", body:[
-      "Why is the EU so supranational and ASEAN so careful about sovereignty? Each lens from Unit 22 points to different causes.",
+      "Why is the EU so supranational and ASEAN so careful about sovereignty? Each lens from Unit 25 points to different causes.",
       {table:[
         ["Factor","What it suggests"],
         ["History","States that won freedom from colonial rule more recently tend to guard sovereignty closely (the OAU, ASEAN). Western Europe’s states pooled sovereignty after two terrible wars among themselves."],
@@ -1400,7 +1400,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"One event, three readings", body:[
-      {lead:"In Unit 22 you saw one crisis through several IR lenses. Economists and political scientists do the same with the world economy."},
+      {lead:"In Unit 25 you saw one crisis through several IR lenses. Economists and political scientists do the same with the world economy."},
       "International political economy has three classic views. Each is a lens, and each notices something real:",
       {table:[
         ["View","Core belief","Cousin in IR theory"],

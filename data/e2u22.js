@@ -1,6 +1,6 @@
-/* Social Science Primers · International Relations Unit 22 · Theories as lenses (redone Dec 2026: 11 lessons, one idea each) */
+/* Social Science Primers · International Relations Unit 25 · Theories as lenses (redone Dec 2026: 11 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u22", track:"e2", n:22, title:"Theories as lenses", icon:"🔍",
+  id:"e2u22", track:"e2", n:25, title:"Theories as lenses", icon:"🔍",
   blurb:"Eleven lessons on the main theories of International Relations (IR) and how to use them. Start with what a theory is and two test cases: the 1962 missile crisis and the treaty that protects the ozone layer. Then meet realism, liberalism, constructivism, the English School, Marxist, feminist, postcolonial and poststructural lenses, and Global IR. Each lens is tried on both cases, with its strongest critiques. You sort examples, read small tables, work out shares and write short answers along the way.",
   goals:[
     "Explain what an IR theory is, its working parts, and the difference between explaining, understanding and judging",
@@ -199,7 +199,7 @@ ICA.addUnit({
     {h:"How the field tells its own story", body:[
       "IR textbooks often tell the history of the field as a series of **great debates**. The usual version goes like this:",
       {ol:[
-        "**First debate (1930s–1940s): “idealists” against realists.** After 1919, many scholars hoped the League of Nations and international law could end war. (The field’s founding is covered in Unit 21.) The Second World War seemed to prove them wrong. Realists such as E. H. Carr (*The Twenty Years’ Crisis*, 1939) and Hans Morgenthau took over.",
+        "**First debate (1930s–1940s): “idealists” against realists.** After 1919, many scholars hoped the League of Nations and international law could end war. (The field’s founding is covered in Unit 24.) The Second World War seemed to prove them wrong. Realists such as E. H. Carr (*The Twenty Years’ Crisis*, 1939) and Hans Morgenthau took over.",
         "**Second debate (1950s–1960s):** “traditional” scholars used history, law and philosophy. They argued against “behavioralists”, who wanted measurement and statistics.",
         "**Inter-paradigm debate (1970s–1980s):** realists, liberals and Marxists argued about which picture of the world was best.",
         "**A later debate (from the late 1980s):** positivists aim to explain from the outside. Post-positivists question whether that is possible."
@@ -299,7 +299,7 @@ ICA.addUnit({
     {h:"A neighborhood with no police", body:[
       {lead:"Picture a neighborhood with no police, no courts and no one to call if a neighbor breaks into your house."},
       "Most neighbors may be decent. But you can never be sure, and if you guess wrong, the cost could be terrible. So you put stronger locks on your doors and perhaps team up with the family next door. You keep an eye on the person who has just bought a large dog. You are not evil. You are being careful in a place where no one else will protect you.",
-      "That is the realist picture of world politics. Unit 21 introduced [[anarchy]]: the lack of any government above states (see {{anarchy-ir}}). Anarchy does not mean chaos. It means each state must rely on itself in the end. Realists call this [[self-help]]. They draw four conclusions from it:",
+      "That is the realist picture of world politics. Unit 24 introduced [[anarchy]]: the lack of any government above states (see {{anarchy-ir}}). Anarchy does not mean chaos. It means each state must rely on itself in the end. Realists call this [[self-help]]. They draw four conclusions from it:",
       {list:[
         "**States are the main actors**, because they hold most of the organized force.",
         "**Survival comes first.** A state that is conquered cannot pursue any other goal.",
@@ -335,7 +335,7 @@ ICA.addUnit({
      ]},
     {h:"Neorealism: it’s the structure", body:[
       "**Answer to Your turn 2 (a model).** Morgenthau would ask first whether the invasion serves the national interest, such as the country’s security. Prudence means weighing the likely costs, risks and results before acting. A crusade to spread a political system mixes ideals with interests. In his view, that leads to wars without limits and to failure, as he argued about Vietnam.",
-      "In 1979 the American scholar {{kenneth-waltz|Kenneth Waltz}} published *Theory of International Politics* and changed the conversation. Twenty years earlier, in *Man, the State, and War* (1959), he had sorted explanations of war into three “images”. They are human nature, the type of state, and the international system (Unit 21’s [[levels-of-analysis|levels of analysis]]). His new theory, called **[[neorealism]]** or **structural realism**, looks at the third.",
+      "In 1979 the American scholar {{kenneth-waltz|Kenneth Waltz}} published *Theory of International Politics* and changed the conversation. Twenty years earlier, in *Man, the State, and War* (1959), he had sorted explanations of war into three “images”. They are human nature, the type of state, and the international system (Unit 24’s [[levels-of-analysis|levels of analysis]]). His new theory, called **[[neorealism]]** or **structural realism**, looks at the third.",
       "Waltz argued that you don’t need to assume people are hungry for power. The **structure** of the system pushes states into similar behavior, whatever their leaders are like. He defined that structure by three things:",
       {ol:[
         "**The ordering principle**: anarchy (no one is in charge).",
@@ -443,7 +443,7 @@ ICA.addUnit({
     {h:"Making the dilemma milder", body:[
       "**Answer to Your turn 1 (a model).** (1) Coast State can’t tell whether the boats are for smugglers or for attack, so it buys patrol boats and coastal missiles “just in case”. (2) Island State sees those missiles as a new threat and buys more boats. (3) Both spend more and feel less safe than before, though neither planned an attack.",
       "Robert Jervis (1978) showed when the dilemma is milder. It eases when **defensive weapons can be told apart from offensive ones**, or when defense has the advantage. A wall along your own border is hard to use for an invasion. A fleet of long-range bombers is not.",
-      "This is one reason arms-control talks often focus on which kinds of weapons are allowed. Openness helps too. Inspections, shared data and advance notice of military exercises make it easier to read the other side’s intentions. Unit 24 covers this topic under [[deterrence]] and [[arms-race|arms races]].",
+      "This is one reason arms-control talks often focus on which kinds of weapons are allowed. Openness helps too. Inspections, shared data and advance notice of military exercises make it easier to read the other side’s intentions. Unit 27 covers this topic under [[deterrence]] and [[arms-race|arms races]].",
       {h:"Your turn 2"},
       "In your notes, sort these imaginary purchases into **easier to read as defensive** and **harder to read**, with a reason for each. The answers are at the start of the next part.",
       {ol:[
@@ -572,7 +572,7 @@ ICA.addUnit({
         "**Institutions**: rules and organizations make promises easier to keep.",
         "**What happens inside states**: governments answer to their own societies. Democracies may behave differently toward each other (Lesson 6)."
       ]},
-      "Liberals also see other actors besides states. Unit 21 introduced them: [[intergovernmental-organization|intergovernmental organizations]] such as the UN, [[ngo|NGOs]] such as aid charities, and [[multinational-corporation|multinational corporations]], firms that work in many countries.",
+      "Liberals also see other actors besides states. Unit 24 introduced them: [[intergovernmental-organization|intergovernmental organizations]] such as the UN, [[ngo|NGOs]] such as aid charities, and [[multinational-corporation|multinational corporations]], firms that work in many countries.",
       {warn:"“Liberal” here names a theory of world politics. It is not the same as a party called liberal in any country. Also, “neoliberal institutionalism” in IR (below) is a different idea from “neoliberal” free-market economic policy. The words are easy to confuse."}
      ]},
     {h:"Roots: Kant, Angell and Wilson", body:[
@@ -870,7 +870,7 @@ ICA.addUnit({
         "**Regions that adapt.** Norms don’t simply travel from powerful countries to others. Amitav Acharya (2004) showed how Southeast Asian states adapted outside ideas to fit local beliefs. He called this **norm localization**."
       ]},
       "A clear example of local norms is the **ASEAN Way**. Five Southeast Asian states (Indonesia, Malaysia, the Philippines, Singapore and Thailand) founded the Association of Southeast Asian Nations in August 1967. Several had recent disputes with each other. Instead of rivalry, the group built habits: non-interference in each other’s internal affairs, decisions by consensus, quiet diplomacy, and no use of force against each other.",
-      "Acharya (*Constructing a Security Community in Southeast Asia*, 2001) and others argue that these shared norms helped create a regional identity. In their view, the norms made war between members far less likely. Critics, including some constructivists, see a cost. The same norm of non-interference has made it hard for [[asean|ASEAN]] to respond firmly to crises inside member states. Unit 23 looks at ASEAN as an organization."
+      "Acharya (*Constructing a Security Community in Southeast Asia*, 2001) and others argue that these shared norms helped create a regional identity. In their view, the norms made war between members far less likely. Critics, including some constructivists, see a cost. The same norm of non-interference has made it hard for [[asean|ASEAN]] to respond firmly to crises inside member states. Unit 26 looks at ASEAN as an organization."
      ]},
     {h:"Both cases, and what critics say", body:[
       "**October 1962.** Why were Soviet missiles in Cuba treated as intolerable? US missiles in Turkey were also close to the other side’s border, yet US leaders treated them as normal. Jutta Weldes (*Constructing National Interests*, 1999) argued that the answer lies in how US officials understood their country’s identity and role. It also lies in how they saw Cuba’s place in “their” hemisphere. The material facts were similar; the **meanings** were different.",
@@ -999,7 +999,7 @@ ICA.addUnit({
       "English School scholars divide on how much states should share:",
       {list:[
         "**Pluralists** (Bull in much of his work, Robert Jackson) say international society should rest on a few basic rules. Above all, these are sovereignty and non-intervention. Their reason is that states disagree about values.",
-        "**Solidarists** (for example Nicholas Wheeler, *Saving Strangers*, 2000) say states can and should agree on more. This includes protecting people from mass atrocities. The debate feeds into the [[responsibility-to-protect|Responsibility to Protect]], which Unit 23 covers."
+        "**Solidarists** (for example Nicholas Wheeler, *Saving Strangers*, 2000) say states can and should agree on more. This includes protecting people from mass atrocities. The debate feeds into the [[responsibility-to-protect|Responsibility to Protect]], which Unit 26 covers."
       ]},
       "Both sides want order. They disagree about whether outside states may act inside another state’s borders, and when. Each position has a real risk. Pluralists worry that a right to intervene will be abused by strong states. Solidarists worry that strict non-intervention leaves people unprotected.",
       {h:"Your turn 3"},
@@ -1191,7 +1191,7 @@ ICA.addUnit({
    learn:[
     {h:"The view from the former colonies", body:[
       {lead:"For centuries much of the world was ruled by European empires. Classic IR theories often treat that as background. Postcolonial scholars put it in front."},
-      "**[[postcolonialism|Postcolonialism]]** studies the lasting effects of colonial rule. Unit 21 covered [[colonialism]] and [[decolonization]]. When the UN was founded in 1945, most of Africa and much of Asia was still under colonial rule.",
+      "**[[postcolonialism|Postcolonialism]]** studies the lasting effects of colonial rule. Unit 24 covered [[colonialism]] and [[decolonization]]. When the UN was founded in 1945, most of Africa and much of Asia was still under colonial rule.",
       "Three thinkers from outside IR shaped the lens:",
       {list:[
         "**Edward Said**, a Palestinian-American literary scholar, wrote *Orientalism* (1978). He argued that Western writing, art and scholarship had built an image of “the Orient” as exotic, backward and unchanging. This **[[orientalism|Orientalism]]** was tied to imperial power: knowledge about a people helped justify ruling them.",
@@ -1357,7 +1357,7 @@ ICA.addUnit({
         ["Ideas and agency from every region","Global IR"]
       ]},
       "Good analysts move between lenses, test each against the evidence, and notice when two lenses together explain more than either alone. In 1962, realism explains the bargain, but constructivism explains why the missiles felt intolerable. In the ozone case, liberalism explains the institution, and a Marxist lens explains the fight over who paid.",
-      "When you read about any event, try three questions: **Which lens is this writer using? What would a different lens notice? Whose voice is missing?** Unit 24 comes back to these questions for reading world news.",
+      "When you read about any event, try three questions: **Which lens is this writer using? What would a different lens notice? Whose voice is missing?** Unit 27 comes back to these questions for reading world news.",
       {h:"Your turn 3"},
       "Imagine this event: three countries share a river, and the upstream country starts building a large dam. Write 4–5 sentences in your notes comparing **two** lenses of your choice. Checklist: (1) name both lenses; (2) give each lens’s first question; (3) say what evidence each would look for; (4) say what each might miss; (5) don’t declare one the winner. A model answer is at the start of the next part."
      ]},
@@ -1370,7 +1370,7 @@ ICA.addUnit({
         "**Marxist**, **feminist**, **postcolonial** and **poststructural** lenses ask who gains, who is left out and how words frame choices.",
         "**Global IR** widens whose ideas and history count."
       ]},
-      "Units 23 and 24 use these lenses on international organizations, law, war and security. The International Studies track goes further into each theory.",
+      "Units 26 and 27 use these lenses on international organizations, law, war and security. The International Studies track goes further into each theory.",
       {key:"Theories are tools, not teams. The skill is choosing the right lens for the question, combining lenses where they help, and knowing what each one leaves out."}
      ]},
     {h:"Key terms", body:[
@@ -1518,7 +1518,7 @@ ICA.addUnit({
       "The main families are realism, liberalism, constructivism, the English School, critical lenses (Marxist, feminist, postcolonial) and the Global IR agenda. Each asks a different first question, from “who has power?” to “whose voice is missing?”.",
       "Robert Cox (1981) warned that “theory is always for someone and for some purpose”, and contrasted **problem-solving theory**, which helps the current order run smoothly, with **critical theory**, which asks how that order arose and whom it serves.",
       "Use any theory with three questions: what does it explain well, what does it leave out, and whose point of view does it start from?",
-      "Theories are often grouped by what they treat as the main **level of analysis** (the individual, the state or the international system, introduced in Unit 21). Realists such as Waltz work mainly at the system level; theories of foreign policy work at the state and individual levels. Asking which level an argument uses is a quick way to see what kind of explanation it offers."
+      "Theories are often grouped by what they treat as the main **level of analysis** (the individual, the state or the international system, introduced in Unit 24). Realists such as Waltz work mainly at the system level; theories of foreign policy work at the state and individual levels. Asking which level an argument uses is a quick way to see what kind of explanation it offers."
      ],
      pro:[
       "IR’s history is often told as a sequence of “great debates”: idealism against realism (1930s–40s), traditionalism against behavioralism (1950s–60s), the inter-paradigm debate (1970s–80s) and positivism against post-positivism (from the late 1980s). Historians of the discipline treat this as a teaching device, not a literal record: Peter Wilson’s 1998 article “The Myth of the ‘First Great Debate’” argued that the interwar “idealists” never formed a coherent school and that the label was largely applied by their critics. Others note that the narrative is centered on Britain and the United States.",
@@ -1636,7 +1636,7 @@ ICA.addUnit({
       "The neoliberal–neorealist debate of the 1980s–90s narrowed the gap: both accepted anarchy and rational states, and argued over whether relative-gains concerns (Grieco, 1988) prevent cooperation. Snidal (1991) showed relative gains matter less with many players. Andrew Moravcsik (1997) set out a “liberal” theory centered on state preferences formed by domestic society.",
       "Critiques: realists (Mearsheimer, “The False Promise of International Institutions”, 1994–95) argue institutions mostly reflect great-power interests; Marxist and postcolonial critics argue that the liberal international order has served rich states and was built while much of the world was colonized; and interdependence can be used as a weapon (sanctions, supply chains) rather than a brake on conflict.",
       "In the 1962 crisis a liberal emphasizes communication channels, the UN’s role and the institutions built afterwards: the hotline and the Partial Test Ban Treaty (1963), and later the Non-Proliferation Treaty (opened for signature 1968).",
-      "Liberal ideas strongly shaped the institutions built after 1945, from the United Nations to the Bretton Woods institutions covered in Unit 23. Supporters credit this “liberal international order” with expanding trade and reducing great-power war; critics stress its unequal benefits and the gap between its universal language and its practice. The debate about whether that order is weakening is one of the liveliest in IR today, and different liberal scholars answer it differently."
+      "Liberal ideas strongly shaped the institutions built after 1945, from the United Nations to the Bretton Woods institutions covered in Unit 26. Supporters credit this “liberal international order” with expanding trade and reducing great-power war; critics stress its unequal benefits and the gap between its universal language and its practice. The debate about whether that order is weakening is one of the liveliest in IR today, and different liberal scholars answer it differently."
      ]
     },
     related:["democratic-peace","realism","constructivism","ir-theory","united-nations"],
@@ -1807,7 +1807,7 @@ ICA.addUnit({
       "A **gendered lens** is not the same as “adding women”. It asks how masculinity and femininity are used, for example when leaders fear looking “soft”.",
       "Feminist research and activism helped bring about UN Security Council Resolution 1325 on Women, Peace and Security, adopted unanimously on October 31, 2000.",
       "It builds on feminist theory from sociology, including intersectionality: gender combines with class, race and nationality.",
-      "Feminist scholars also study how war and conflict affect people differently by gender: who is recruited to fight, who is displaced, who cares for the wounded, who rebuilds afterwards. They ask how peace agreements are negotiated and who is in the room. These questions link feminist IR to research on human security and peacebuilding covered in Unit 24.",
+      "Feminist scholars also study how war and conflict affect people differently by gender: who is recruited to fight, who is displaced, who cares for the wounded, who rebuilds afterwards. They ask how peace agreements are negotiated and who is in the room. These questions link feminist IR to research on human security and peacebuilding covered in Unit 27.",
       "Feminist scholars point out that much world politics depends on work that is rarely counted, such as care, cleaning and the support provided by the families of diplomats and soldiers."
      ],
      pro:[

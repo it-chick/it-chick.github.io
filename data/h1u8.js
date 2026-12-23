@@ -5549,7 +5549,7 @@ ICA.addUnit({
      "**Helping someone:** ask how it works, and stay in contact. Blame helps the scammer."
     ]
    },
-   "related": [
+   "related": ["abroad-visa-advisers", 
     "phishing",
     "pressure-tactics",
     "life-investing-ideas"

@@ -1,6 +1,6 @@
-/* Social Science Primers · Unit 5 · Maps, scale and place (Geography primer, Unit 1 of 4) */
+/* Social Science Primers · Unit 8 · Maps, scale and place (Geography primer, Unit 1 of 4) */
 ICA.addUnit({
-  id:"e2u5", track:"e2", n:5, title:"Maps, scale and place", icon:"🗺️",
+  id:"e2u5", track:"e2", n:8, title:"Maps, scale and place", icon:"🗺️",
   blurb:"Twelve lessons that open the Geography primer. Learn what geographers study and how they describe where things are: latitude and longitude, place, region, site and situation. Then learn to read maps as models. The lessons cover map parts, scale, projections, thematic maps, satellites, GPS and GIS. They end with mental maps, place names, disputed borders, time zones and the International Date Line.",
   goals:[
     "Explain what geography studies, tell physical from human geography, and describe the “where, and why there?” question",
@@ -23,7 +23,7 @@ ICA.addUnit({
      "Describe geography as the study of where things are on the Earth, and why they are there",
      "Tell physical geography from human geography, and sort real questions into each",
      "Explain the human–environment link with an example",
-     "Describe what Units 5 to 8 of this primer cover"
+     "Describe what Units 8 to 11 of this primer cover"
    ],
    learn:[
     {h:"Measuring the Earth with a shadow", body:[
@@ -53,7 +53,7 @@ ICA.addUnit({
       "Geographers have always studied how people and their surroundings affect each other. This is often called the [[human-environment-interaction|**human–environment** relationship]]. It runs in both directions.",
       "The environment shapes what people can do. Rain, soil and temperature affect what farmers can grow. Rivers and coasts affect where ports and cities are built. Earthquake zones and flood plains affect how safe a place is.",
       "People also change the environment. They clear forests for farms, build dams on rivers, pave land for cities and burn fuels that change the climate. Some of these changes are small. Others reshape whole regions.",
-      {ex:"In the 1960s, planners in the Soviet Union decided to take large amounts of water from two rivers, the Amu Darya and the Syr Darya. The water was used to grow cotton in Central Asia. These two rivers fed the Aral Sea, a large lake between today’s Kazakhstan and Uzbekistan.\n\n**Step 1 (people change the environment):** less river water reached the lake, so it began to shrink.\n**Step 2 (the environment changes people’s lives):** fishing towns were left far from the water, and dust and salt blew from the dry lake bed.\n**Step 3 (a geographer’s questions):** Where did the water go? Who decided, and who paid the costs? Which places gained, and which lost?\n\nOne case needs physical geography (rivers, evaporation, climate) and human geography (planning, farming, jobs, health) together. Unit 8 looks at water use in more depth.", label:"Example: the shrinking Aral Sea"},
+      {ex:"In the 1960s, planners in the Soviet Union decided to take large amounts of water from two rivers, the Amu Darya and the Syr Darya. The water was used to grow cotton in Central Asia. These two rivers fed the Aral Sea, a large lake between today’s Kazakhstan and Uzbekistan.\n\n**Step 1 (people change the environment):** less river water reached the lake, so it began to shrink.\n**Step 2 (the environment changes people’s lives):** fishing towns were left far from the water, and dust and salt blew from the dry lake bed.\n**Step 3 (a geographer’s questions):** Where did the water go? Who decided, and who paid the costs? Which places gained, and which lost?\n\nOne case needs physical geography (rivers, evaporation, climate) and human geography (planning, farming, jobs, health) together. Unit 11 looks at water use in more depth.", label:"Example: the shrinking Aral Sea"},
       "Notice step 3. Geographers do not only describe what happened. They also ask **who decided** and **who was affected**. When the record shows who made a decision, as it does here, a geographer names them.",
       {h:"The Aral Sea after the split"},
       "The story did not end with the shrinking. Between 1987 and 1989 the lake split into a smaller northern part and a larger southern part. From 2003 to 2005, the government of Kazakhstan built the Kokaral dike, a 13-km earthen dam, with funding from the World Bank. It holds the water of the Syr Darya in the northern part.",
@@ -69,12 +69,12 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Pick one thing in your daily life, such as the food you ate today or the phone you use. In your notes, write one *where* question and one *why there* question about it."
     ]},
-    {h:"What Units 5 to 8 cover", body:[
+    {h:"What Units 8 to 11 cover", body:[
       "**A note on Your turn 1.** Good questions often start with “Where does it come from?” and then “Why is it made or grown there, and not somewhere else?” The second question is the geographer’s question.",
       "This unit is the first of four in the Geography primer. It gives you the tools that the other three use. These are location, place and region; maps, scale and projections; thematic maps, satellites and GIS; place names and borders; and time zones.",
       {table:[["Unit","Title","Main questions"],["5","Maps, scale and place","How do we describe where things are, and how do maps show it?"],["6","Climate, landforms and natural hazards","Why do climates differ? How do earthquakes, volcanoes and storms happen, and why do they harm some places more?"],["7","People: population, cities and movement","How many people live where, how populations change, and how cities grow"],["8","Resources, land use and the environment","Where water, land, forests and energy are, who uses them, and who bears the costs"]]},
       "You don’t need any math beyond percentages and simple multiplication. Every calculation is shown step by step. You don’t need to know any country’s geography before you start: examples come from every region, and each one is explained.",
-      "Geography connects to the other primers in this track. Sociology (Units 1–4) studies groups and inequality; geography asks where they are. International Relations (Units 21–24) studies states and borders; geography asks how those borders were drawn and how they are shown on maps. Economics (Units 13–16) studies trade; geography asks why it flows along some routes and not others."
+      "Geography connects to the other primers in this track. Sociology (Units 1–4) studies groups and inequality; geography asks where they are. International Relations (Units 24–27) studies states and borders; geography asks how those borders were drawn and how they are shown on maps. Economics (Units 16–19) studies trade; geography asks why it flows along some routes and not others."
     ]},
     {h:"Where you’ll see this", body:[
       "Geography questions are part of everyday digital life.",
@@ -82,7 +82,7 @@ ICA.addUnit({
       "Free tools let anyone look at these patterns. OpenStreetMap, a world map made by volunteers, is one. Lesson 5 explains how it works."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Geography is about memorizing capitals and rivers.","Names help, but the subject is about explaining patterns: why things are where they are."],["Geography is only about nature.","Human geography studies people, cities, trade, culture and politics."],["Maps show the world as it is.","Every map is a simplified model, made by someone for a purpose. Lesson 5 explains this."],["The environment decides how people live.","The environment sets limits and offers chances. People’s choices, technology and rules matter too. Unit 8 discusses this old debate."]]}
+      {table:[["Misconception","Closer to the truth"],["Geography is about memorizing capitals and rivers.","Names help, but the subject is about explaining patterns: why things are where they are."],["Geography is only about nature.","Human geography studies people, cities, trade, culture and politics."],["Maps show the world as it is.","Every map is a simplified model, made by someone for a purpose. Lesson 5 explains this."],["The environment decides how people live.","The environment sets limits and offers chances. People’s choices, technology and rules matter too. Unit 11 discusses this old debate."]]}
     ]},
     {h:"Key terms", body:[
       {terms:["geography","physical-geography","human-geography","human-environment-interaction"]}
@@ -118,7 +118,7 @@ ICA.addUnit({
       " ",
       {t:"Human geography is part of the natural sciences, like chemistry.", flag:true, why:"Wrong. Human geography is a social science. Physical geography is closer to the natural sciences."},
       " ",
-      {t:"Unit 6 covers climate, landforms and natural hazards.", flag:false, why:"Correct."},
+      {t:"Unit 9 covers climate, landforms and natural hazards.", flag:false, why:"Correct."},
       " ",
       {t:"You must memorize every capital city before you start.", flag:true, why:"Wrong. No earlier knowledge is needed, and the subject is about explaining patterns, not memorizing lists."},
       " ",
@@ -844,7 +844,7 @@ ICA.addUnit({
       "**A note on Your turn 1.** If the map shows counts, ask whether a rate map would tell a different story, as in the District A and B example.",
       "An [[isoline-map|isoline map]] draws lines that join places with the same value. “Iso” means “equal”. Isolines suit things that change smoothly across space, with no sudden jumps at borders.",
       {list:["**Contour lines** join places at the same height above sea level. Lines close together mean a steep slope; lines far apart mean gentle land.","**Isotherms** join places with the same temperature.","**Isobars** join places with the same air pressure, on weather maps.","**Isohyets** join places with the same amount of rain."]},
-      "To read an isoline map, follow one line: every point on it has the same value. Between two lines, the value is between theirs. Unit 6 uses isotherms to explain climates."
+      "To read an isoline map, follow one line: every point on it has the same value. Between two lines, the value is between theirs. Unit 9 uses isotherms to explain climates."
     ]},
     {h:"Choosing the right map", body:[
       {table:[["You want to show…","Use…"],["The share of homes with clean water in each district","Choropleth (a percentage)"],["The number of people in each large city","Proportional symbols (counts at points)"],["Where small farms are clustered in a valley","Dot density"],["How height changes across a mountain range","Isolines (contours)"],["The number of cases by district, to compare risk","First change counts into rates, then a choropleth"]]}
@@ -1223,12 +1223,12 @@ ICA.addUnit({
   },
   /* ===================== LESSON 12 · Reading maps critically, and what comes next ===================== */
   {id:"e2u5-l12", title:"Putting it together: reading any map, and what comes next", minutes:80,
-   hook:{q:"A colorful world map of “internet users” spreads online. Which single question would tell you the most about whether it is fair?", options:["Are the colors bright and easy to tell apart on a phone?","Has it been shared by many people and liked by experts?","Does it have a clear title and a neat, modern design?","Does it show counts or rates, and what projection does it use?"], answer:3, reveal:"**Counts or rates, and which projection.** A count map makes countries with many people look important, and a Mercator projection makes countries far from the equator look large. Together, they can give a very wrong impression. This last lesson puts the unit’s tools together into one routine for reading any map, then looks ahead to Unit 6."},
+   hook:{q:"A colorful world map of “internet users” spreads online. Which single question would tell you the most about whether it is fair?", options:["Are the colors bright and easy to tell apart on a phone?","Has it been shared by many people and liked by experts?","Does it have a clear title and a neat, modern design?","Does it show counts or rates, and what projection does it use?"], answer:3, reveal:"**Counts or rates, and which projection.** A count map makes countries with many people look important, and a Mercator projection makes countries far from the equator look large. Together, they can give a very wrong impression. This last lesson puts the unit’s tools together into one routine for reading any map, then looks ahead to Unit 9."},
    goals:[
      "Use a five-question routine to read any map critically",
      "Combine scale, coordinates, projection and rates in one map reading",
      "Recall the big ideas of geography from this unit: location, place, region, scale and connection",
-     "Describe how Units 6 to 8 will use maps"
+     "Describe how Units 9 to 11 will use maps"
    ],
    learn:[
     {h:"Inside the cone", body:[
@@ -1266,10 +1266,10 @@ ICA.addUnit({
       "These ideas are linked. Location and scale tell you where and how much. Place and region tell you what a location is like and what it belongs to. Connection tells you how it relates to other places. Representation reminds you that every map of these things was made by someone, with choices. When you read about any place in the news, you can ask about all six.",
       "Lesson 1 asked: “What is where, and why?” You can now describe the **where** precisely and read the maps that show it critically. The next three units focus on the **why**."
     ]},
-    {h:"What comes next: Units 6 to 8", body:[
-      "**Unit 6, Climate, landforms and natural hazards,** turns to physical geography. You will use latitude to explain why climates differ, and read isoline maps of temperature. You will also read maps of tectonic plates to see where earthquakes and volcanoes happen. You will read official hazard maps and learn why the same storm or earthquake harms some places far more than others.",
-      "**Unit 7, People: population, cities and movement,** uses choropleth and dot maps of people. Counts and rates will matter again when you compare births, crowding and city growth.",
-      "**Unit 8, Resources, land use and the environment,** uses satellite images of forests and maps of water and energy. It also asks who is responsible for changes to the environment, and looks at the evidence.",
+    {h:"What comes next: Units 9 to 11", body:[
+      "**Unit 9, Climate, landforms and natural hazards,** turns to physical geography. You will use latitude to explain why climates differ, and read isoline maps of temperature. You will also read maps of tectonic plates to see where earthquakes and volcanoes happen. You will read official hazard maps and learn why the same storm or earthquake harms some places far more than others.",
+      "**Unit 10, People: population, cities and movement,** uses choropleth and dot maps of people. Counts and rates will matter again when you compare births, crowding and city growth.",
+      "**Unit 11, Resources, land use and the environment,** uses satellite images of forests and maps of water and energy. It also asks who is responsible for changes to the environment, and looks at the evidence.",
       "Some habits help you keep using maps well after this unit. When two maps of the same topic disagree, look at the dates and the sources. Check whether they show counts or rates. The difference is often there. When a map makes you feel strongly, slow down and check it before you share it. When you make a map yourself, add a title, a legend, a scale, a source and a date. For any world map of sizes or data, choose an equal-area projection.",
       "Keep the five questions with you. Every map in the next three units, and every map in the news, can be read with them."
     ]},
@@ -1310,20 +1310,20 @@ ICA.addUnit({
       ["Representation","Two publishers show one border differently","Maps are choices made by people."],
       ["Connection","A new rail line cuts travel time between two towns","Links between places change relative location."]]},
     {id:"e2u5-l12-x6", after:5, type:"mcq", q:"Which unit of the Geography primer will mainly use isoline maps of temperature and maps of tectonic plates?", options:[
-      {t:"Unit 5, Maps, scale and place", why:"This unit taught how to read isolines, but it doesn’t study climate and plates."},
-      {t:"Unit 7, People: population, cities and movement", why:"Unit 7 uses population maps, mostly choropleths and dot maps."},
-      {t:"Unit 6, Climate, landforms and natural hazards", ok:true, why:"Right. Unit 6 uses these maps to explain climates, earthquakes and volcanoes."},
-      {t:"Unit 8, Resources, land use and the environment", why:"Unit 8 uses maps of resources, land use and satellite images of forests."}]},
+      {t:"Unit 8, Maps, scale and place", why:"This unit taught how to read isolines, but it doesn’t study climate and plates."},
+      {t:"Unit 10, People: population, cities and movement", why:"Unit 10 uses population maps, mostly choropleths and dot maps."},
+      {t:"Unit 9, Climate, landforms and natural hazards", ok:true, why:"Right. Unit 9 uses these maps to explain climates, earthquakes and volcanoes."},
+      {t:"Unit 11, Resources, land use and the environment", why:"Unit 11 uses maps of resources, land use and satellite images of forests."}]},
     {id:"e2u5-l12-x7", type:"explain", q:"Choose any map you have seen recently (or imagine one). Explain how you would check it with the five questions, and which question you think matters most for that map.", size:"4–6 sentences", prompt:"The map shows…", model:"The map shows the share of homes with electricity in each province of a country. First I would read the title, legend and scale to know what and where. The area is one country, so the projection matters less. It shows percentages, which is right for comparing provinces, but I would check the class breaks. Then I would look for the source and date, because electricity access changes quickly. Finally, I would ask who made it. For this map, the date matters most, because an old map would hide recent changes.", points:["Names the map and its topic","Goes through several of the five questions","Says whether it shows counts or rates","Mentions source and date","Chooses the most important question and explains why"]}
    ],
    apply:{intro:"These tasks bring the unit together. Use any maps you like, from anywhere in the world.",
     tasks:[
      {t:"A full map reading", how:["Choose one thematic map from a statistics office, a news story or an atlas.","Answer the five questions in a few lines each.","Write one sentence on what the map can tell you and one on what it can’t."], write:"Map… 1 what and where… 2 projection… 3 symbols… 4 data and date… 5 maker and purpose… can tell… can’t tell…"},
      {t:"Improve a map", how:["Choose a map that you think could be better: wrong projection, counts instead of rates, no source.","Write three changes that would make it fairer or clearer."], write:"Map… problem 1 and fix… problem 2 and fix… problem 3 and fix…"},
-     {t:"Prepare for Unit 6", how:["Find a climate graph or a rainfall map from a national weather service for any city.","Note the city’s latitude and whether it is near the sea or high in the mountains.","Write one question you hope Unit 6 will answer about its climate."], write:"City… latitude… near the sea or mountains… my question…"}
+     {t:"Prepare for Unit 9", how:["Find a climate graph or a rainfall map from a national weather service for any city.","Note the city’s latitude and whether it is near the sea or high in the mountains.","Write one question you hope Unit 9 will answer about its climate."], write:"City… latitude… near the sea or mountains… my question…"}
     ],
-    proof:"One map read with all five questions. Three improvements for a weaker map. A climate graph or rainfall map with a question for Unit 6."},
-   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, sections “Changes in Places: Diffusion” and “The Human-Environment Relationship”", note:"Read them after this lesson. They introduce ideas that Units 7 and 8 develop: how things spread across space, and how people and environments shape each other."}],
+    proof:"One map read with all five questions. Three improvements for a weaker map. A climate graph or rainfall map with a question for Unit 9."},
+   read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, sections “Changes in Places: Diffusion” and “The Human-Environment Relationship”", note:"Read them after this lesson. They introduce ideas that Units 10 and 11 develop: how things spread across space, and how people and environments shape each other."}],
    sources:[{t:"Broad, K., Leiserowitz, A., Weinkle, J. and Steketee, M. (2007), Misinterpretations of the “Cone of Uncertainty” in Florida during the 2004 Hurricane Season, Bulletin of the American Meteorological Society 88(5): 651–667", url:"https://doi.org/10.1175/BAMS-88-5-651"},{t:"NOAA National Hurricane Center, Definition of the NHC Track Forecast Cone", url:"https://www.nhc.noaa.gov/aboutcone.shtml"},{t:"Golebiowska, I., Korycka-Skorupa, J. and Slomska-Przech, K. (2021), Common Thematic Map Types, Geographic Information Science & Technology Body of Knowledge (UCGIS)", url:"https://doi.org/10.22224/gistbok/2021.2.7"},{t:"Monmonier, M. (2018), How to Lie with Maps, 3rd ed., University of Chicago Press", url:"https://press.uchicago.edu/ucp/books/book/chicago/H/bo27400568.html"},{t:"USGS, Map Scales (fact sheet)", url:"https://pubs.usgs.gov/fs/2002/0015/report.pdf"},{t:"Beven, J. and Franklin, J. (NOAA National Hurricane Center) (2005), Atlantic Hurricane Season of 2004, Mariners Weather Log 49(1)", url:"https://www.vos.noaa.gov/MWL/april_05/atlantic.shtml"}]
   }
   ],
@@ -1396,7 +1396,7 @@ ICA.addUnit({
      levels:{
       starter:["**Geography** studies the Earth’s surface and the people who use it. Its central question is “What is where, and why?” A geographer looking at a market asks why it grew at that crossroads, how far people travel to it and which roads they use.","Geography has two branches. **Physical geography** studies climate, landforms, rivers, soils, plants and animals. **Human geography** studies population, cities, migration, farming, trade, culture and politics. Many important questions need both, because people and the environment affect each other in both directions.","Geographers look for **patterns** (how things are spread across space), **connections** between places, and the **scale** of the area they study.",{key:"Geography explains where things are, why they are there, and how places are linked."}],
       builder:["Many subjects study the same topics as geography. What makes geography different is the **spatial perspective**: attention to position, distance, pattern and connection. A topic counts as geographic when it can be mapped and when its location helps explain it.","The **human–environment relationship** runs two ways. The environment shapes what people do: rain and soil limit crops, rivers and coasts attract ports. People change the environment: they clear forests, build dams and change the climate.",{table:[["Question","Branch"],["Why is one side of a mountain range dry?","Physical"],["Why do young adults move to big cities?","Human"],["Why did a lake shrink after rivers were used for irrigation?","Both"]]},"When the record shows who made a decision that changed a place, geographers name them. The shrinking of the Aral Sea followed Soviet decisions from the 1960s to take river water for cotton; the costs fell on fishing towns and on people’s health around the lake.","**How to use it.** For any topic, ask three things: where is it, why there, and what is it connected to?"],
-      pro:["Definitions of geography have changed over time. Older traditions focused on describing regions. In the mid-twentieth century, a “spatial science” approach used models and statistics to find general patterns. Later, humanistic geographers stressed people’s experience of place, and critical and feminist geographers asked how power shapes space. Today these traditions exist side by side.","The old idea of **environmental determinism**, that climate and land decide the character of societies, was used in the past to justify colonial rule and racist ideas. Geographers rejected it. Unit 8 discusses it and the alternatives.","Geographic research uses many methods: fieldwork, interviews, surveys, censuses, satellite images and GIS. Waldo Tobler’s “first law of geography” (near things are more related than distant things) is a useful guide, though “near” can mean travel time or cost as well as distance.","The companion textbook used in this primer (Dorrell and Henderson’s *Introduction to Human Geography*) defines geography from a spatial perspective and treats human and physical geography as linked. Its examples are mostly from the United States; this primer adds examples from every region."]},
+      pro:["Definitions of geography have changed over time. Older traditions focused on describing regions. In the mid-twentieth century, a “spatial science” approach used models and statistics to find general patterns. Later, humanistic geographers stressed people’s experience of place, and critical and feminist geographers asked how power shapes space. Today these traditions exist side by side.","The old idea of **environmental determinism**, that climate and land decide the character of societies, was used in the past to justify colonial rule and racist ideas. Geographers rejected it. Unit 11 discusses it and the alternatives.","Geographic research uses many methods: fieldwork, interviews, surveys, censuses, satellite images and GIS. Waldo Tobler’s “first law of geography” (near things are more related than distant things) is a useful guide, though “near” can mean travel time or cost as well as distance.","The companion textbook used in this primer (Dorrell and Henderson’s *Introduction to Human Geography*) defines geography from a spatial perspective and treats human and physical geography as linked. Its examples are mostly from the United States; this primer adds examples from every region."]},
      related:["latitude-longitude","place-and-region","map-elements-and-scale"],
      read:[{book:"hgeog", where:"Chapter 1 “Introduction to Geography”, section “What Is Geography?”"}],
      sources:[{t:"Dorrell and Henderson, Introduction to Human Geography, 1.2 What Is Geography? (LibreTexts)", url:"https://socialsci.libretexts.org/Bookshelves/Geography_(Human)/Introduction_to_Human_Geography_(Dorrell_and_Henderson)/01%3A_Introduction_to_Geography/1.02%3A_What_Is_Geography"},{t:"Dorrell, Henderson, Lindley and Connor (2019), Introduction to Human Geography, 2nd ed., University of North Georgia Press", url:"https://ung.edu/university-press/books/introduction-to-human-geography.php"}],
@@ -1878,10 +1878,10 @@ ICA.addUnit({
      {t:"Where do the data come from, and when?", ok:true, why:"Right. Source and date are question 4."},
      {t:"Does the map use bright colors?", why:"Colors matter only as part of reading the symbols."}]},
    {id:"e2u5-q68", lesson:"e2u5-l12", level:1, q:"Which unit of this primer turns to climate, landforms and natural hazards?", options:[
-     {t:"Unit 5", why:"Unit 5 is this unit: maps, scale and place."},
-     {t:"Unit 6", ok:true, why:"Right. Unit 6 covers climate, landforms and natural hazards."},
-     {t:"Unit 7", why:"Unit 7 covers population, cities and movement."},
-     {t:"Unit 8", why:"Unit 8 covers resources, land use and the environment."}]},
+     {t:"Unit 8", why:"Unit 8 is this unit: maps, scale and place."},
+     {t:"Unit 9", ok:true, why:"Right. Unit 9 covers climate, landforms and natural hazards."},
+     {t:"Unit 10", why:"Unit 10 covers population, cities and movement."},
+     {t:"Unit 11", why:"Unit 11 covers resources, land use and the environment."}]},
    {id:"e2u5-q69", lesson:"e2u5-l12", level:2, q:"A world map of “phone users” shades countries by number of users on a Mercator projection. Which pair of changes would make it fairest for comparing countries?", options:[
      {t:"Map rates on an equal-area projection", ok:true, why:"Right. Rates fix the population problem; equal-area fixes sizes."},
      {t:"Brighter colors and a bigger title", why:"These don’t fix the counts or the size distortion."},

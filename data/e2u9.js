@@ -1,6 +1,6 @@
-/* Social Science Primers · History primer, Unit 1 (display Unit 9) · How historians work: sources, evidence and dates (Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · History primer, Unit 1 (display Unit 12) · How historians work: sources, evidence and dates (Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u9", track:"e2", n:9, title:"How historians work: sources, evidence and dates", icon:"📜",
+  id:"e2u9", track:"e2", n:12, title:"How historians work: sources, evidence and dates", icon:"📜",
   blurb:"Twelve lessons that open the History primer. Learn what history is and how historians find out about the past. Tell primary, secondary and tertiary sources apart, meet every kind of evidence, and read a source with care. Count dates across calendars, and see how archaeologists date objects. Then explain causes, continuity and change, perspective and silences, how historians disagree, how societies remember, and how to spot a history myth.",
   goals:[
     "Explain the difference between the past and history, and describe how historians build accounts from evidence",
@@ -11,7 +11,7 @@ ICA.addUnit({
   ],
   read:[
     {book:"owh1", where:"Chapter 1 “Understanding the Past”: sections 1.1 “Developing a Global Perspective”, 1.2 “Primary Sources” and 1.3 “Causation and Interpretation in History”", note:"The free OpenStax textbook. Read each section after the matching lesson. The lessons add the dating methods, calendars, memory and myth-checking that the chapter does not cover."},
-    {book:"owh2", where:"Chapter 1 “Understanding the Past”", note:"Volume 2 opens with its own short chapter on the same skills, with examples from after 1500. Useful before Units 11–12."}
+    {book:"owh2", where:"Chapter 1 “Understanding the Past”", note:"Volume 2 opens with its own short chapter on the same skills, with examples from after 1500. Useful before Units 14–15."}
   ],
   lessons:[
   /* ===================== LESSON 1 · What history is ===================== */
@@ -21,7 +21,7 @@ ICA.addUnit({
      "Explain the difference between the past and history",
      "Describe history as a search for answers from evidence, with examples from many parts of the world",
      "Put the steps of a historian’s work in order",
-     "Say what Units 9–12 of the Social Science Primers cover"
+     "Say what Units 12–15 of the Social Science Primers cover"
    ],
    learn:[
     {h:"Letters from a Roman fort", body:[
@@ -76,9 +76,9 @@ ICA.addUnit({
       {ex:"Imagine that Priya reads a post: “Our city has always been a fishing town.”\nShe asks three historian’s questions. Always? Since when, and what was there before? Who says so, and how do they know?\nShe finds that the harbor was built in 1890. Before that, the area was farmland. The post is half true: the city has been a fishing town for about 130 years, not “always”.", label:"Example: a historian’s questions in daily life"}
     ]},
     {h:"What this primer covers", body:[
-      "This is the third primer in the Social Science Primers track. It comes after Sociology (Units 1–4) and Geography (Units 5–8), and before Economics (Units 13–16), Political Science (Units 17–20) and International Relations (Units 21–24). It has four units.",
+      "This is the fourth primer in the Social Science Primers track. It comes after Sociology (Units 1–4), Psychology (Units 5–7) and Geography (Units 8–11), and before Economics (Units 16–19), Political Science (Units 20–23) and International Relations (Units 24–27). It has four units.",
       {table:[["Unit","Title","Main questions"],["9 (this unit)","How historians work: sources, evidence and dates","How do we know about the past? How do we read sources, count dates and explain causes? Why do accounts differ?"],["10","Big changes: farming, cities and empires","How did farming, cities, writing and the first empires begin, in many places?"],["11","The modern world: revolutions, industry and global trade","How did the world become connected after 1450? What did revolutions and industry change, and for whom?"],["12","The 20th century and how it shapes today","How did world wars, decolonization and the Cold War shape the world we live in?"]]},
-      "This unit is a toolkit. Units 10–12 use its tools on real periods. Each history unit uses examples from Africa, Asia, the Americas, Europe, the Middle East and Oceania. No region is treated as the center of the story.",
+      "This unit is a toolkit. Units 13–15 use its tools on real periods. Each history unit uses examples from Africa, Asia, the Americas, Europe, the Middle East and Oceania. No region is treated as the center of the story.",
       {key:"This primer does not ask you to remember every date. It shows you how historians find out about the past, so you can read any history with a careful eye."}
     ]},
     {h:"Where you’ll see this", body:[
@@ -297,7 +297,7 @@ ICA.addUnit({
     ]},
     {h:"Numbers and data", body:[
       "Some evidence comes as numbers: censuses, birth and death registers, prices, wages, harvests, ship records and weather logs. Historians who count are doing **quantitative history**.",
-      "Data can show patterns that no single letter shows. Parish registers in many countries record baptisms, marriages and burials. When burials jump in one year, a historian looks for an epidemic, a famine or a war. In Unit 11 you will meet a large database of voyages of the Atlantic slave trade, built by historians from thousands of ship records.",
+      "Data can show patterns that no single letter shows. Parish registers in many countries record baptisms, marriages and burials. When burials jump in one year, a historian looks for an epidemic, a famine or a war. In Unit 14 you will meet a large database of voyages of the Atlantic slave trade, built by historians from thousands of ship records.",
       "Numbers have authors too. Officials counted what mattered to them. Some people avoided being counted, for example to escape taxes. Records that were lost or destroyed leave gaps. Think of [[survivorship-bias|survivorship bias]]: you can only count the records that survived."
     ]},
     {h:"Putting evidence together", body:[
@@ -745,7 +745,7 @@ ICA.addUnit({
       {lead:"In the last days of August 1854, cholera broke out in Soho, a crowded neighborhood in London."},
       "Within days, hundreds of people died. Most doctors at the time thought cholera spread through bad air. The physician John Snow thought it spread through dirty water.",
       "Snow got the official list of the dead and asked where each family had fetched its water. The deaths clustered around one public water pump, on Broad Street. Then he looked for cases that did not fit. Workers at a brewery near the pump mostly stayed well; according to reports, they were given beer to drink instead of water from the pump.",
-      "On September 7, Snow presented his evidence to local officials, and the next day they had the pump’s handle removed. Later he published his famous map of the deaths, which Unit 5 showed. This lesson explains how historians test causes, and Snow’s method comes back at the end."
+      "On September 7, Snow presented his evidence to local officials, and the next day they had the pump’s handle removed. Later he published his famous map of the deaths, which Unit 8 showed. This lesson explains how historians test causes, and Snow’s method comes back at the end."
     ]},
     {h:"After is not the same as because", body:[
       {lead:"A timeline shows order. It does not show why."},
@@ -1402,7 +1402,7 @@ ICA.addUnit({
      "Explain what a history myth is and why myths spread",
      "Check three well-known myths against the evidence",
      "Recognize common misuses of history, including forgery and cherry-picking",
-     "Use a short toolkit to check a claim about the past, and say how this unit prepares you for Unit 10"
+     "Use a short toolkit to check a claim about the past, and say how this unit prepares you for Unit 13"
    ],
    learn:[
     {h:"A map that fooled the experts", body:[
@@ -1463,7 +1463,7 @@ ICA.addUnit({
         "Notice perspective and silences, name who did what, and tell revision from denial.",
         "Read monuments, museums and textbooks as evidence, and check a claim before you believe it."
       ]},
-      "**Unit 10, “Big changes: farming, cities and empires”**, uses these tools on the deep past. You will see radiocarbon dates for the first farming, in several parts of the world that started farming on their own. You will meet the first cities and the first writing, invented more than once. You will look at early empires and the roads, taxes, armies and beliefs that held them together, from Africa, Asia, the Americas, Europe and the Middle East. Each time, ask the questions from this unit: How do we know? Who made this source? Whose voices are missing? Who did what?",
+      "**Unit 13, “Big changes: farming, cities and empires”**, uses these tools on the deep past. You will see radiocarbon dates for the first farming, in several parts of the world that started farming on their own. You will meet the first cities and the first writing, invented more than once. You will look at early empires and the roads, taxes, armies and beliefs that held them together, from Africa, Asia, the Americas, Europe and the Middle East. Each time, ask the questions from this unit: How do we know? Who made this source? Whose voices are missing? Who did what?",
       {key:"History is not a list to memorize. It is a way of asking questions about the past, and of checking the answers."}
     ]},
     {h:"Where you’ll see this", body:[
@@ -1509,10 +1509,10 @@ ICA.addUnit({
    apply:{intro:"These tasks use the whole toolkit from this unit.",
     tasks:[
      {t:"Check a history claim", how:["Find a claim about the past in a post, a film, a quiz or a speech. Famous quotes and “fun facts” work well.","Follow the four steps: read sideways, trace it back, question the first source, check what historians say.","Write a verdict: true, false, debated or unknown, and one sentence explaining why."], write:"Claim… where I found it… what other sources say… first source… questions about it… historians’ view… verdict and why…"},
-     {t:"Plan your questions for Unit 10", how:["Look ahead at the title of Unit 10: “Big changes: farming, cities and empires”.","Write three questions this unit has taught you to ask, for example about dating, sources or missing voices.","Keep them, and see which ones Unit 10 answers."], write:"Question about dating… question about sources… question about missing voices or actors…"}
+     {t:"Plan your questions for Unit 13", how:["Look ahead at the title of Unit 13: “Big changes: farming, cities and empires”.","Write three questions this unit has taught you to ask, for example about dating, sources or missing voices.","Keep them, and see which ones Unit 13 answers."], write:"Question about dating… question about sources… question about missing voices or actors…"}
     ],
-    proof:"One history claim checked with four steps and a clear verdict. Three questions ready for Unit 10."},
-   read:[{book:"owh1", where:"Chapter 1 “Understanding the Past”, section 1.2 “Primary Sources” (box “The Past Meets the Present: Chinua Achebe on the Value of Indigenous History”)", note:"Read it after this unit. Achebe’s interview is about who tells history and why it matters, a good bridge to Unit 10."}],
+    proof:"One history claim checked with four steps and a clear verdict. Three questions ready for Unit 13."},
+   read:[{book:"owh1", where:"Chapter 1 “Understanding the Past”, section 1.2 “Primary Sources” (box “The Past Meets the Present: Chinua Achebe on the Value of Indigenous History”)", note:"Read it after this unit. Achebe’s interview is about who tells history and why it matters, a good bridge to Unit 13."}],
    sources:[{t:"OpenStax, U.S. History, 2.1 Portuguese Exploration and Spanish Conquest (Columbus and the size of the Earth)", url:"https://openstax.org/books/us-history/pages/2-1-portuguese-exploration-and-spanish-conquest"},{t:"Yale University (2021), Analysis unlocks secret of the Vinland Map — it’s a fake, YaleNews, September 1, 2021", url:"https://news.yale.edu/2021/09/01/analysis-unlocks-secret-vinland-map-its-fake"},{t:"Russell, J. B. (1997), The Myth of the Flat Earth (lecture summary, American Scientific Affiliation, Westmont College); see Russell, Inventing the Flat Earth: Columbus and Modern Historians (Praeger, 1991)", url:"https://asa3.org/archive/evolution/200010/0142.html"},{t:"Peterson, D. (2021), Flat Earths and Fake Footnotes, Wipf and Stock (excerpt: The Myth of the Myth)", url:"https://peacefulscience.org/prints/excerpts/myth-of-myth/"},{t:"van der Poel, M. (2008), review of G. W. Bowersock (ed. and trans.), Lorenzo Valla, On the Donation of Constantine (Harvard UP, I Tatti Renaissance Library, 2007), Bryn Mawr Classical Review 2008.01.31", url:"https://bmcr.brynmawr.edu/?p=26323"},{t:"NASA (2005), Great Wall of China less great from space? (NASA History Office PDF)", url:"https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf"},{t:"National Museum of Denmark, The helmets of the Bronze Age (the Viksø helmets)", url:"https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-bronze-age/the-viksoe-helmets/the-helmets-of-the-bronze-age"},{t:"Vandkilde, H., Matta, V., Ahlqvist, L. and Nørgaard, H. W., Anthropomorphised warlike beings with horned helmets, Prähistorische Zeitschrift (Viksø helmets dated about 1000–900 BCE; Aarhus University summary)", url:"https://cas.au.dk/en/archaeology-and-heritage-studies/news-and-events/news/show/artikel/new-study-about-the-viksoe-helmets"},{t:"Eaves, P. (2018), Human tragedy: the David King collection, Tate Research Feature (Stalin-era retouched photographs)", url:"https://tate.org.uk/research/features/human-tragedy-david-king-collection"}]
   }
   ],

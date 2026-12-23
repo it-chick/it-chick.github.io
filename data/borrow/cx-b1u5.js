@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"abroad-getting-help":{"k":["abroad-say-back","abroad-interpreter","abroad-consulate","abroad-migrant-resource-center"],"b":["b1u5-l1","b1u5-l2"]},"abroad-work-goes-wrong":{"k":["abroad-forced-labor","abroad-wage-claim","abroad-time-limit"],"b":["b1u5-l3"]},"abroad-tax-and-pensions":{"k":["abroad-tax-residence","abroad-double-tax-agreement","abroad-social-security-agreement"],"b":["b1u5-l4"]},"abroad-leaving-well":{"k":["abroad-deregister","abroad-record-pack"],"b":["b1u5-l5"]}});

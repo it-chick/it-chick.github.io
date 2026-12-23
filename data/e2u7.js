@@ -1,6 +1,6 @@
-/* Social Science Primers · Geography primer, Unit 3 (display Unit 7) · People: population, cities and movement (Dec 2026: 12 lessons, one idea each) */
+/* Social Science Primers · Geography primer, Unit 3 (display Unit 10) · People: population, cities and movement (Dec 2026: 12 lessons, one idea each) */
 ICA.addUnit({
-  id:"e2u7", track:"e2", n:7, title:"People: population, cities and movement", icon:"🏙️",
+  id:"e2u7", track:"e2", n:10, title:"People: population, cities and movement", icon:"🏙️",
   blurb:"Twelve lessons on where people are, how their numbers change and how they move. Learn how countries count people, what the UN’s latest figures say about world population, and how to measure density, births, deaths and growth. Read fertility rates, the demographic transition and population pyramids. Then weigh the debates about population, see migration through a geographer’s eyes, and study how cities grow and how they are organized inside.",
   goals:[
     "Explain how countries count people with censuses, registers, surveys and estimates. Say who is often missed",
@@ -18,7 +18,7 @@ ICA.addUnit({
   {id:"e2u7-l1", title:"Counting people: censuses, registers and estimates", minutes:80,
    hook:{q:"In 2022 Bangladesh counted its people in a national census. A check afterward found that some people had been missed. By how much did the official total change?", options:["It did not change, because a published census total is final","It fell by about 1 million, because some people were counted twice","It rose by about 4.7 million, from 165.1 to 169.8 million","It roughly doubled, from about 165 million to over 300 million"], answer:2, reveal:"**It rose by about 4.7 million.** The Bangladesh Bureau of Statistics first reported 165.1 million people. A separate check found that about 2.75% of people had been missed, so the adjusted total became 169.8 million. Every count misses someone. This lesson shows how countries count people and how they find and fix the gaps."},
    goals:[
-     "Say what the Geography primer’s Unit 7 covers and how it links to earlier units",
+     "Say what the Geography primer’s Unit 10 covers and how it links to earlier units",
      "Explain how a census, a population register and a sample survey each count people",
      "Correct a census count using the result of a post-enumeration survey",
      "Explain why some groups are often missed and why population numbers are estimates"
@@ -36,7 +36,7 @@ ICA.addUnit({
       {lead:"Before a government can plan a school, it needs to know how many children will need a seat."},
       "The same is true for hospitals, buses, water pipes and vaccines. Election seats are often shared out by population too. So are many budgets. A town that is counted as 40,000 people when it really has 50,000 may get too few teachers and too few doctors.",
       "**Population geography** studies how many people there are, where they are and how those numbers change. It asks the geographer’s question: why here and not there? To answer it, we first need numbers we can trust.",
-      "This is Unit 7 of the Social Science Primers, the third unit of the Geography primer. Unit 5 explained maps, scale and place. Unit 6 covered climate, landforms and natural hazards. This unit is about people: how they are counted, how their numbers grow, where they move and how cities form. Unit 8 turns to resources and the environment.",
+      "This is Unit 10 of the Social Science Primers, the third unit of the Geography primer. Unit 8 explained maps, scale and place. Unit 9 covered climate, landforms and natural hazards. This unit is about people: how they are counted, how their numbers grow, where they move and how cities form. Unit 11 turns to resources and the environment.",
       {table:[["Lessons","Main question"],["1–2","How do we count people, and how fast is the world’s population growing?"],["3–4","Where do people live, and how do births and deaths change numbers?"],["5–7","Why are families getting smaller, and what do population pyramids show?"],["8","What are the big debates about population?"],["9","Why do people move, and how far?"],["10–11","How do cities grow, and how are they organized inside?"],["12","How do we put it all together?"]]},
       "You may have met some of these ideas before. Unit 4 of the Social Science Primers introduced {{demography}} from a sociology view. International Studies, Units 19–22, explain migration in depth. This unit adds the geographer’s view: place, distance and pattern."
     ]},
@@ -275,9 +275,9 @@ ICA.addUnit({
     {h:"Scale changes the picture", body:[
       "A national density is an average. It hides great differences inside the country. Australia’s 3.6 people per km² includes both empty desert and busy inner-city streets with thousands of people per km².",
       "The Kowloon Walled City (see the opening) was an extreme case of this. Any average for the whole of Hong Kong hid it completely.",
-      "This is the scale problem from Unit 5: the same data can tell different stories at different scales. A map of countries makes Canada look almost empty. A map of small districts shows that most Canadians live in a few crowded corridors.",
+      "This is the scale problem from Unit 8: the same data can tell different stories at different scales. A map of countries makes Canada look almost empty. A map of small districts shows that most Canadians live in a few crowded corridors.",
       {ex:"An imaginary country, Verdania, has three regions.\nCoast: 6,000,000 people on 20,000 km², so 300 per km².\nPlains: 3,000,000 people on 100,000 km², so 30 per km².\nMountains: 1,000,000 people on 380,000 km², so about 2.6 per km².\nWhole country: 10,000,000 people on 500,000 km², so **20 per km²**.\nNo region has a density close to 20. The national average describes almost nobody’s real surroundings. Six in ten people live at 300 per km², fifteen times the average.", label:"Example: an average that fits no one"},
-      "Geographers show density on maps in two main ways. A **[[choropleth-map|choropleth map]]** shades each area by its density; Unit 5 showed how such maps can mislead when areas are very different in size. A **[[dot-density-map|dot map]]** places one dot for a set number of people, so clusters stand out. Newer **gridded** maps divide the land into equal squares, such as 1 km², and estimate the people in each one from census data and satellite images.",
+      "Geographers show density on maps in two main ways. A **[[choropleth-map|choropleth map]]** shades each area by its density; Unit 8 showed how such maps can mislead when areas are very different in size. A **[[dot-density-map|dot map]]** places one dot for a set number of people, so clusters stand out. Newer **gridded** maps divide the land into equal squares, such as 1 km², and estimate the people in each one from census data and satellite images.",
       {warn:"When you read “the world’s most crowded country”, ask: crowded by which measure, and at what scale? A small city-state, such as Monaco or Singapore, will top any list of arithmetic density, but that compares a city with whole countries."}
     ]},
     {h:"Where you’ll see this", body:[
@@ -736,8 +736,8 @@ ICA.addUnit({
       {table:[["Position","Main claim","Main criticism"],["Malthus (1798)","Population outruns food; checks follow","Food grew faster than people after 1800"],["Neo-Malthusian","Growth threatens environmental limits","Some famous predictions failed; focuses on numbers more than consumption"],["Boserup (1965)","Pressure drives farming innovation","Innovation can be slow and damage the land"],["Simon (1981)","Ingenuity overcomes scarcity","Prices miss environmental costs"],["Sen (1981)","Famines come from lack of access, not only lack of food","Does not settle long-run environmental limits"]]}
     ]},
     {h:"Numbers, consumption and fairness", body:[
-      "A geographer always asks: **whose** numbers, and **where**? The environmental impact of one person varies hugely between places. A person in a high-income country uses far more energy and materials, and causes far more greenhouse gas emissions, than a person in a low-income country. Unit 8 gives the measured figures by country and per person.",
-      "This is why many researchers warn against blaming population growth in poorer countries for global environmental problems. Fast growth today is mostly in countries with low emissions per person. Most past emissions came from countries that industrialized first. How to share responsibility for the future is a genuine debate, which Unit 8 and International Studies, Unit 17, explore.",
+      "A geographer always asks: **whose** numbers, and **where**? The environmental impact of one person varies hugely between places. A person in a high-income country uses far more energy and materials, and causes far more greenhouse gas emissions, than a person in a low-income country. Unit 11 gives the measured figures by country and per person.",
+      "This is why many researchers warn against blaming population growth in poorer countries for global environmental problems. Fast growth today is mostly in countries with low emissions per person. Most past emissions came from countries that industrialized first. How to share responsibility for the future is a genuine debate, which Unit 11 and International Studies, Unit 17, explore.",
       {key:"Population size matters, but so do consumption, technology and how resources are shared. Geographers avoid calling any country “overpopulated”, because the label hides these other factors."},
       {ex:"Two imaginary regions each want to cut their impact on the environment by half.\nRegion A: 10 million people, each with an impact of 8 units. Total 80.\nRegion B: 40 million people, each with an impact of 1 unit. Total 40.\nRegion A has a quarter of B’s people but twice B’s total impact. Halving A’s impact per person (to 4) saves 40 units. Halving B’s population would save only 20, and would take decades.\nThese are practice numbers, but the pattern is real: per-person differences can matter more than headcounts.", label:"Example: impact = people × impact per person"}
     ]},
@@ -748,7 +748,7 @@ ICA.addUnit({
       {warn:"Explaining these cases is not the same as blaming a whole people. Responsibility belongs to the governments, officials and laws that made and enforced the decisions."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to know"],["**Footprint calculators**","Online calculators estimate a person’s footprint. “Earth Overshoot Day” marks the day in each year when humanity has used up nature’s budget for that year. These results are estimates with stated assumptions, but they show that consumption matters as much as numbers."],["**Emissions per person**","Our World in Data publishes free charts of CO2 emissions. Unit 8 uses such figures."],["**Posts about “overpopulation”**","Ask the IPAT questions: how many people, how much each consumes, and with what technology. Ask who is being blamed, and on what evidence."]]}
+      {table:[["Where","What to know"],["**Footprint calculators**","Online calculators estimate a person’s footprint. “Earth Overshoot Day” marks the day in each year when humanity has used up nature’s budget for that year. These results are estimates with stated assumptions, but they show that consumption matters as much as numbers."],["**Emissions per person**","Our World in Data publishes free charts of CO2 emissions. Unit 11 uses such figures."],["**Posts about “overpopulation”**","Ask the IPAT questions: how many people, how much each consumes, and with what technology. Ask who is being blamed, and on what evidence."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Malthus was proved completely right.","Food production outpaced population at the global scale. His warning about limits is still debated in new forms."],["Malthus was proved completely wrong, so limits don’t matter.","His forecast about food failed. But limits on climate, water and wildlife are real concerns today."],["Famines happen because there are too many people.","Sen showed that many famines happen when food exists but people lose access to it, through prices, wages or war."],["Population control programs were all voluntary family planning.","Some governments used force. Examples are China, India in the Emergency, and Peru under Fujimori."]]}
@@ -1030,7 +1030,7 @@ ICA.addUnit({
     ]},
     {h:"Informal settlements: describing them accurately", body:[
       "In an **[[informal-settlement|informal settlement]]**, people live without secure legal rights to their land or home. Homes are often built outside official planning rules. UN-Habitat calls a household a slum household if it lacks one or more of five things. They are safe water, decent toilets, strong housing, enough space and secure tenure (the right to stay).",
-      "The SDG Report 2026 estimates that **1.16 billion** urban residents, **24.8%**, lived in slums or informal settlements in 2024. Some are very large, such as parts of Dharavi in Mumbai, Kibera in Nairobi, Orangi in Karachi and many favelas in Rio de Janeiro. Others are small clusters along railways, rivers or hillsides. Land like this is often left empty because floods or landslides can reach it, so the people who build there face more [[hazard-exposure|exposure]] to hazards (Unit 6).",
+      "The SDG Report 2026 estimates that **1.16 billion** urban residents, **24.8%**, lived in slums or informal settlements in 2024. Some are very large, such as parts of Dharavi in Mumbai, Kibera in Nairobi, Orangi in Karachi and many favelas in Rio de Janeiro. Others are small clusters along railways, rivers or hillsides. Land like this is often left empty because floods or landslides can reach it, so the people who build there face more [[hazard-exposure|exposure]] to hazards (Unit 9).",
       "Informal settlements are not simply places of failure. Residents build homes over many years, run businesses and organize community groups. Many people move there because it is the only housing they can afford near work. The reasons they exist are usually a shortage of affordable housing, land rules that poorer people cannot meet, and city governments that did not plan for growth.",
       "Policies have changed. Many governments once cleared settlements. Today, UN-Habitat and many governments prefer **upgrading in place**. They add water, drains, paths, electricity and legal titles while people stay. Two well-known examples are Jakarta’s Kampung Improvement Program, from 1969, and Karachi’s Orangi Pilot Project, from 1980, which local people led. Results vary. It matters a great deal that residents take part.",
       {h:"One case: Orangi’s lanes"},
@@ -1101,7 +1101,7 @@ ICA.addUnit({
      "Combine the unit’s measures to describe one place’s population",
      "Use a checklist to read population news and data critically",
      "Separate responsibility for decisions from blame on whole groups",
-     "Say how this unit links to Unit 8 and to other units in the track"
+     "Say how this unit links to Unit 11 and to other units in the track"
    ],
    learn:[
     {h:"Charts on a stage", body:[
@@ -1137,8 +1137,8 @@ ICA.addUnit({
       {key:"Ask what happened, who decided and what the evidence shows. Hold decision-makers accountable for their actions; don’t blame people for who they are."}
     ]},
     {h:"Where next", body:[
-      "People always live in an environment. They need water, land, food and energy, and their choices change the air, the soil and the climate. **Unit 8, Resources, land use and the environment**, the last unit of the Geography primer, turns to these links. The tools you have learned here, especially density, IPAT and the habit of asking “whose consumption?”, will be useful there.",
-      "For more depth on migration, International Studies, Units 19–22, cover who migrants are, why they move, the law and the politics. Unit 4 of the Social Science Primers looks at {{population-ageing-dependency|population aging}} and {{urbanization|city life}} from a sociology view. And the History primer, Units 9–12, tells the longer human story behind many of the patterns you have met: empires, colonial cities, the slave trade and the great migrations.",
+      "People always live in an environment. They need water, land, food and energy, and their choices change the air, the soil and the climate. **Unit 11, Resources, land use and the environment**, the last unit of the Geography primer, turns to these links. The tools you have learned here, especially density, IPAT and the habit of asking “whose consumption?”, will be useful there.",
+      "For more depth on migration, International Studies, Units 19–22, cover who migrants are, why they move, the law and the politics. Unit 4 of the Social Science Primers looks at {{population-ageing-dependency|population aging}} and {{urbanization|city life}} from a sociology view. And the History primer, Units 12–15, tells the longer human story behind many of the patterns you have met: empires, colonial cities, the slave trade and the great migrations.",
     ]},
     {h:"Where you’ll see this", body:[
       {table:[["Where","How the unit helps"],["**Gapminder Tools**","Free bubble charts of population, fertility and life expectancy. Use them to test a claim about “how the world is”."],["**Our World in Data and the UN data portal**","Free charts that name their sources. Check the source and year, as the checklist says."],["**Fact-checks**","Many news organizations have fact-checking teams. They often check population and migration claims."],["**Your feeds**","Posts about population and migration are common. Use the checklist, and the rule of responsibility, not stereotypes."]]}
@@ -1163,7 +1163,7 @@ ICA.addUnit({
       {t:"“People in poor countries cause most of the world’s environmental damage by having too many children, so they are the ones to blame.”", why:"It blames whole populations and ignores consumption and technology."},
       {t:"“Nobody was responsible for apartheid’s forced removals; it was just history.”", why:"The removals were carried out by a government under a named law. Responsibility can be stated."},
       {t:"“Some cultures are simply careless about cities.”", why:"It explains a problem by a group’s supposed character, which the unit rejects."}]},
-    {id:"e2u7-l12-x5", after:6, type:"mcq", q:"Unit 8 is about resources, land use and the environment. Which idea from this unit will help most when comparing two countries’ total environmental impact?", options:[
+    {id:"e2u7-l12-x5", after:6, type:"mcq", q:"Unit 11 is about resources, land use and the environment. Which idea from this unit will help most when comparing two countries’ total environmental impact?", options:[
       {t:"IPAT: impact depends on population, consumption per person and technology together.", ok:true, why:"Right. Comparing totals needs all three factors, not only headcounts."},
       {t:"The rank-size rule.", why:"It compares city sizes, not environmental impact."},
       {t:"The infant mortality rate.", why:"It measures child health, not environmental impact."},

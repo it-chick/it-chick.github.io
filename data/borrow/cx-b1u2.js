@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"abroad-official-page":{"k":["abroad-immigration-authority","abroad-visa-center","abroad-rule-note"],"b":["b1u2-l1"]},"abroad-permission-conditions":{"k":["abroad-condition","abroad-dependent","abroad-renewal-window"],"b":["b1u1-l4","b1u2-l2"]},"abroad-document-proof":{"k":["abroad-certified-copy","abroad-certified-translation","abroad-apostille","abroad-legalization"],"b":["b1u2-l3"]},"abroad-visa-advisers":{"k":["abroad-registered-adviser","abroad-authorized-recipient"],"b":["b1u2-l4"]}});

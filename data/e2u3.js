@@ -2136,7 +2136,7 @@ ICA.addUnit({
       "Researchers also study everyday forms of bias, sometimes called **microaggressions**: brief, often unintended slights or assumptions (such as repeatedly asking someone born locally where they are “really” from). Debate continues about how to define and measure them, but studies link frequent experiences of discrimination to stress and poorer health."
      ]
     },
-    related:["race-ethnicity","intergroup-relations","w-e-b-du-bois"],
+    related:["psych-explaining-behavior", "race-ethnicity","intergroup-relations","w-e-b-du-bois"],
     read:[{book:"soc", where:"Chapter 11, Section 11.3 “Prejudice, Discrimination, and Racism”"}],
     sources:[{t:"Introductory Sociology 3e (LibreTexts mirror): Prejudice, Discrimination, and Racism", url:"https://socialsci.libretexts.org/Bookshelves/Sociology/Introduction_to_Sociology/Introductory_Sociology_3e_(OpenStax)/11%3A_Race_and_Ethnicity/11.04%3A_Prejudice_Discrimination_and_Racism"},{t:"OpenStax Introduction to Sociology 3e, Chapter 11 summary", url:"https://openstax.org/books/introduction-sociology-3e/pages/11-section-summary"}], checked:"2026-11"},
 

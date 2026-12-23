@@ -1835,7 +1835,7 @@ ICA.addUnit({
       "Language is also a marker of status and identity. Which language is used in schools, courts and government, and which accents are treated as “proper”, affects people’s opportunities. UNESCO and linguists warn that many of the world’s languages are endangered as speakers shift to larger ones, taking distinctive knowledge and ways of expression with them."
      ]
     },
-    related:["culture","norms","symbolic-interactionism"],
+    related:["psych-language-and-thinking", "culture","norms","symbolic-interactionism"],
     read:[{book:"soc", where:"Chapter 3, Section 3.2 “Elements of Culture” (Symbols and Language)"}],
     sources:[{t:"Britannica: Whorfian hypothesis", url:"https://www.britannica.com/science/Whorfian-hypothesis"},{t:"Winawer et al. (2007), Russian blues reveal effects of language on color discrimination, PNAS (University of York record)", url:"https://pure.york.ac.uk/portal/en/publications/russian-blues-reveal-effects-of-language-on-color-discrimination/"},{t:"OpenStax Introduction to Sociology 3e, 3.2 Elements of Culture (LibreTexts mirror)", url:"https://socialsci.libretexts.org/Bookshelves/Sociology/Introduction_to_Sociology/Introductory_Sociology_3e_(OpenStax)/03%3A_Culture/3.03%3A_Elements_of_Culture"}], checked:"2026-11"},
 
@@ -2258,7 +2258,7 @@ ICA.addUnit({
       "For sociology, the key lesson across these studies is the power of the situation: group pressure, authority and cohesion can lead people to act against their own judgment. That helps explain institutional failures, but researchers are careful not to use it to excuse individual responsibility."
      ]
     },
-    related:["groups","research-ethics","experiments-sociology"],
+    related:["psych-bystander-effect", "groups","research-ethics","experiments-sociology"],
     read:[{book:"soc", where:"Chapter 6, Section 6.2 “Group Size and Structure” (Conformity)"}],
     sources:[{t:"APA Monitor on Psychology: Replicating Milgram (2009)", url:"https://www.apa.org/monitor/2009/03/milgram"},{t:"Swarthmore College: 1951 Psychologist Solomon Asch’s famous experiments", url:"https://www.swarthmore.edu/a-brief-history/1951-psychologist-solomon-aschs-famous-experiments"},{t:"Britannica: Groupthink", url:"https://www.britannica.com/topic/groupthink"}], checked:"2026-11"},
 

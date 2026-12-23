@@ -1,6 +1,6 @@
 /* Social Science Primers · International Relations Unit 1 (e2u21) · What International Relations studies */
 ICA.addUnit({
-  id:"e2u21", track:"e2", n:21, title:"What International Relations studies", icon:"🌐",
+  id:"e2u21", track:"e2", n:24, title:"What International Relations studies", icon:"🌐",
   blurb:"Eleven lessons on what International Relations studies and where the field came from. Learn what a state is, what sovereignty and nations mean, how order works with no government above states, and who besides states takes part. Then explain events at three levels and follow the modern system from empires to today. You sort cases, read tables and charts, work out percentages and write short answers along the way.",
   goals:[
     "Say what IR studies, and tell the story of how the field began and what that story leaves out",
@@ -94,7 +94,7 @@ ICA.addUnit({
         "Levels of analysis: three ways to explain one event ({{levels-of-analysis}})",
         "Three lessons of history, from empires to today ({{modern-international-system}})"
       ]},
-      "Unit 22 then adds the big theories. Unit 23 covers organizations, law and the world economy. Unit 24 covers war, peace and shared problems."
+      "Unit 25 then adds the big theories. Unit 26 covers organizations, law and the world economy. Unit 27 covers war, peace and shared problems."
     ]},
     {h:"Key terms", body:[
       "Here are the main terms from this lesson, with short definitions. Tap a term to open its full glossary entry.",
@@ -188,7 +188,7 @@ ICA.addUnit({
       "**Answers to Your turn 1.** (a) A university department and a professor’s chair devoted to international politics, the first of their kind. (b) Thinking about war, diplomacy and relations between peoples was not new. Even the word “international” dates from the 1780s, and the next part shows much older examples.",
       "Similar institutes, chairs and journals soon followed in Britain, the United States and elsewhere. Because of its origin, the early field had a strong hope built in. Many of its founders hoped that knowledge, international law and organizations such as the League could make war less likely.",
       "In 1936 the historian E. H. Carr became the fourth holder of the Wilson chair. In his book *The Twenty Years’ Crisis* (1939), written as Europe slid toward a second war, he attacked that hope as naive. In his view, it ignored power: strong states shape the rules to suit themselves, and talk of harmony often hides their interests.",
-      "Textbooks often call this argument between hope (sometimes labeled “idealism”) and “realism” the field’s **first great debate**. You will meet realism properly in Unit 22 ({{realism}}). Some historians of the field add a warning. The early writers were more varied than the label “idealist” suggests. And the “debate” was partly a story told later to give the field a neat shape.",
+      "Textbooks often call this argument between hope (sometimes labeled “idealism”) and “realism” the field’s **first great debate**. You will meet realism properly in Unit 25 ({{realism}}). Some historians of the field add a warning. The early writers were more varied than the label “idealist” suggests. And the “debate” was partly a story told later to give the field a neat shape.",
       {table:[["Question","Early hopeful view (1920s)","Carr’s view (1939)"],["What causes war?","Ignorance, secret deals, the lack of shared rules","Clashing interests and shifts in power"],["What can prevent it?","Law, open diplomacy, the League","Facing the facts of power and making deals that fit them"],["Main weakness, according to critics","Ignores power","Can make injustice look natural"]]},
       {h:"Your turn 2"},
       "Read the two practice quotes. In your notes, write which view each one is closer to (the early hopeful view or Carr’s), and one phrase that shows it. The answers are at the start of the next part.",
@@ -225,14 +225,14 @@ ICA.addUnit({
       "Histories of the field also tended to leave out women. Merze Tate, one of the Howard group, earned a doctorate in government and international relations from Harvard’s Radcliffe College in 1941. She wrote on disarmament and on empire in the Pacific, at a time when very few women of any background taught IR.",
       "In 1989 the political scientist Cynthia Enloe asked a simple question in *Bananas, Beaches and Bases*: **“Where are the women?”** She looked where the field rarely looked. She studied workers on banana farms and women near military bases. She also studied diplomats’ wives, and tourists and the people who serve them. Her argument is that world politics depends on this everyday work, and on ideas about what men and women should do.",
       {ex:"A trade deal opens a new clothing factory zone for exports.\n\nA usual IR account: which governments signed the deal, and which industries gained.\n\nEnloe’s question adds: most of the workers are young women. Who hired them, at what wages, and why were women seen as the “right” workers? What happens to their families? The deal looks different once these people are in the picture.", label:"Example: asking “Where are the women?”"},
-      "Feminist IR, which grew from questions like Enloe’s, is one of the approaches you will meet in Unit 22 ({{feminism-ir}}).",
+      "Feminist IR, which grew from questions like Enloe’s, is one of the approaches you will meet in Unit 25 ({{feminism-ir}}).",
       {h:"Your turn 3"},
       "The claim: “The usual story of IR’s founding leaves important things out.” In your notes, write (a) two pieces of evidence from this lesson that support the claim, and (b) one thing the usual story gets right. The model answer is at the start of the next part."
     ]},
     {h:"Global IR, and a fair verdict on 1919", body:[
       "**Answer to Your turn 3 (a model).** (a) Any two of these. Diplomacy is thousands of years old (the Amarna letters). Thinkers in Greece, India, North Africa and China wrote about relations between rulers. The early American field was closely tied to empire and race (Vitalis). The Howard scholars and women such as Merze Tate were left out of the field’s history. (b) It gets the date and place of the first university department right: Aberystwyth, 1919.",
       "In a 2011 article, the scholars Benjamin de Carvalho, Halvard Leira and John M. Hobson called 1919 (and 1648, which you will meet in Lesson 4) the field’s “big bang” myths. In their view, these are neat origin stories that hide a longer, messier and more global past. Told mostly from Europe and North America, such stories are what critics call a [[eurocentrism|Eurocentric]] view.",
-      "A growing movement called **Global IR** answers this ({{global-ir}}, Unit 22). In a 2014 speech to a large group of IR scholars, Amitav Acharya made the case. He asked the field to take ideas and histories from every region seriously: Asia, Africa, Latin America, the Middle East and the Pacific.",
+      "A growing movement called **Global IR** answers this ({{global-ir}}, Unit 25). In a 2014 speech to a large group of IR scholars, Amitav Acharya made the case. He asked the field to take ideas and histories from every region seriously: Asia, Africa, Latin America, the Middle East and the Pacific.",
       {warn:"Avoid two opposite mistakes. One is thinking IR began in 1919 because no one thought about world politics before. The other is thinking that, because people thought about it before, the 1919 founding doesn’t matter. A university field with departments, journals and debates *did* take shape after 1919. The thinking it drew on is much older and wider."},
       {table:[["Misconception","Closer to the truth"],["IR began in 1919.","The university field took shape then. Thinking about world politics is thousands of years old and found in many cultures."],["The early field was only about peace.","Much of it was also about running empires, and some of it was shaped by ideas of race."],["Calling 1919 a myth means it’s false.","The facts are right; the “myth” is the idea that everything began there."]]},
       {terms:["international-relations"]}
@@ -490,7 +490,7 @@ ICA.addUnit({
       "In practice sovereignty is often bent. The political scientist Stephen Krasner wrote *Sovereignty: Organized Hypocrisy* (1999). He showed that powerful states have interfered in weaker ones for centuries. In his account, sovereignty is a rule that everyone claims and many break when it suits them. He called this “organized hypocrisy”.",
       "Krasner also showed that states regularly give up bits of control by choice. They sign treaties, join organizations or accept loans that come with conditions. States can also **pool** sovereignty, or share it. Members of the European Union make joint decisions in many areas. Members of the World Trade Organization accept its rulings on trade disputes.",
       "Is that a loss of sovereignty? Views differ. Many lawyers say no: the state chose to join and can, in principle, leave, so joining is itself an act of sovereignty. Critics reply that leaving is often too costly to be a real choice, so the loss of control is real.",
-      "A newer idea adds a duty. World leaders backed the Responsibility to Protect in 2005. It says a state must protect its own people from genocide, war crimes, ethnic cleansing and crimes against humanity. If it clearly fails, others may act through the Security Council ({{responsibility-to-protect}}, Unit 23). Supporters see this as sovereignty growing up; critics fear it gives powerful states an excuse to intervene.",
+      "A newer idea adds a duty. World leaders backed the Responsibility to Protect in 2005. It says a state must protect its own people from genocide, war crimes, ethnic cleansing and crimes against humanity. If it clearly fails, others may act through the Security Council ({{responsibility-to-protect}}, Unit 26). Supporters see this as sovereignty growing up; critics fear it gives powerful states an excuse to intervene.",
       {key:"Sovereignty means the final say at home and no boss abroad. It is the system’s central rule, and one of its most often bent."},
       {h:"Your turn 3"},
       "A politician says: “By joining this regional trade court, we have given away our sovereignty.” In your notes, write 3–4 sentences giving **both** views from this part. Checklist: (1) what the court can do to the country; (2) the view that joining is an act of sovereignty; (3) the critics’ reply; (4) no side taken unless you give a reason. A model answer is at the start of the next part."
@@ -736,7 +736,7 @@ ICA.addUnit({
     ]},
     {h:"What anarchy does, and doesn’t, imply", body:[
       "**Answers to Your turn 1.** (1) True. (2) False: there are many rules, and states mostly keep them. (3) True. (4) False: most states are at peace with most others most of the time.",
-      "Because no one is above them, states in the end have to look after their own safety. Some scholars call this [[self-help]]. It can lead to worry and arms build-ups. When one state strengthens its army for defense, its neighbor may see a threat and do the same, leaving both less safe. This trap is called the [[security-dilemma|security dilemma]] (Unit 22 returns to it).",
+      "Because no one is above them, states in the end have to look after their own safety. Some scholars call this [[self-help]]. It can lead to worry and arms build-ups. When one state strengthens its army for defense, its neighbor may see a threat and do the same, leaving both less safe. This trap is called the [[security-dilemma|security dilemma]] (Unit 25 returns to it).",
       "But anarchy doesn’t decide everything. The same anarchic system holds bitter rivals and close friends. Norway and Sweden have shared a long border in peace for over two centuries. France and Germany fought three major wars between 1870 and 1945, yet now treat war between them as unthinkable.",
       "The political scientist Alexander Wendt summed up one school of thought in the title of a 1992 article: “anarchy is what states make of it.” In this view, how dangerous anarchy is depends partly on how states see each other: as enemies, rivals or friends.",
       {tip:"Textbooks differ here. OpenStax’s *Introduction to Political Science* describes anarchy as a lack of “a general sense of order”. Most IR scholars use the narrower meaning in this lesson: no authority above states. Order can and does exist inside an anarchy."},
@@ -753,7 +753,7 @@ ICA.addUnit({
       "If no one can force states to behave, why does so much of international life run smoothly? Several things keep order:",
       {list:[
         "**Diplomacy.** [[diplomacy|Diplomacy]] means managing relations between states by talks, through official representatives such as ambassadors. The Vienna Convention on Diplomatic Relations (1961) protects embassies. It gives diplomats immunity from arrest in the country where they work, so even enemies can keep talking.",
-        "**Treaties and law.** States sign agreements and mostly keep them. The legal scholar Louis Henkin wrote a famous line in *How Nations Behave*: “almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time.” ({{international-law}}, Unit 23.)",
+        "**Treaties and law.** States sign agreements and mostly keep them. The legal scholar Louis Henkin wrote a famous line in *How Nations Behave*: “almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time.” ({{international-law}}, Unit 26.)",
         "**Organizations.** Bodies whose members are states, such as the UN, the World Health Organization or the Universal Postal Union, give states places to meet and rules to follow. Lesson 7 looks at them closely.",
         "**Reciprocity and reputation.** A state that breaks deals finds others reluctant to deal with it, and the state it cheated may cheat back. Like households on the street, states expect to live together for a long time.",
         "**Habits and norms.** Some rules become so normal that breaking them is rare and shocking, such as treating ambassadors as untouchable."
@@ -866,7 +866,7 @@ ICA.addUnit({
     {h:"Intergovernmental organizations", body:[
       "An [[intergovernmental-organization|intergovernmental organization]] (IGO) is a body whose members are states. States set it up by agreement to work on shared problems. The UN, the African Union, ASEAN, the World Trade Organization and the World Health Organization are all IGOs.",
       "IGOs are older than many people think. A body that manages shipping on the river Rhine dates from 1815. The International Telegraph Union, today’s ITU, dates from 1865. The Universal Postal Union dates from 1874.",
-      "IGOs have a double nature. They are tools of their member states, especially the most powerful ones, which often pay the most and shape the rules. But once created, they can also act with some independence. Their staff gather data, write reports, set standards and sometimes criticize members. Units 22 and 23 look at how much IGOs really change state behavior.",
+      "IGOs have a double nature. They are tools of their member states, especially the most powerful ones, which often pay the most and shape the rules. But once created, they can also act with some independence. Their staff gather data, write reports, set standards and sometimes criticize members. Units 25 and 26 look at how much IGOs really change state behavior.",
       {tip:"Strictly, IGOs are made of states, so they are not “non-state” actors. Textbooks group them with the others because they are actors besides individual states."},
       {h:"Your turn 1"},
       "In your notes, write whether each body is an **IGO** or **not an IGO**, with one reason. The answers are at the start of the next part.",
@@ -1043,20 +1043,20 @@ ICA.addUnit({
     ]},
     {h:"Waltz’s three images and Singer’s problem", body:[
       "**Answers to Your turn 2.** (1) State: a vote in one country’s parliament is domestic politics. (2) State: industry interests inside the European countries shaped their position. (3) System: it is about the bargain between richer and poorer states, which brought almost every country into the treaty.",
-      "Kenneth Waltz ({{kenneth-waltz}}, Unit 22) organized a whole book around levels. In *Man, the State, and War* (1959) he surveyed centuries of thinking about war and sorted it into three **images**:",
+      "Kenneth Waltz ({{kenneth-waltz}}, Unit 25) organized a whole book around levels. In *Man, the State, and War* (1959) he surveyed centuries of thinking about war and sorted it into three **images**:",
       {ol:[
         "**First image: human nature and individuals.** War comes from selfishness, aggression or foolishness in people, especially leaders. (The title’s “man”, the language of the 1950s, means human beings.)",
         "**Second image: the inner structure of states.** War comes from bad kinds of states: some thinkers blamed monarchies, others capitalism, others dictatorships.",
         "**Third image: the international system.** War comes from anarchy itself. With no authority above states, each must judge its own interests and defend itself, and nothing guarantees peace."
       ]},
-      "Waltz didn’t say the first two images were useless. He argued that they help explain *particular* wars, while the third explains why war is always *possible*. He later built his theory of neorealism on this base (Unit 22).",
+      "Waltz didn’t say the first two images were useless. He argued that they help explain *particular* wars, while the third explains why war is always *possible*. He later built his theory of neorealism on this base (Unit 25).",
       "In 1961 J. David Singer wrote a famous article on the “level-of-analysis problem”. He compared two levels, the **international system** and the **national state**. He showed that each gives a different picture.",
       {list:[
         "The system level gives the big, comparable view, but tends to treat all states as alike.",
         "The state level gives rich detail, but tends to exaggerate how different each state is."
       ]},
       "His “problem” is that you can’t simply add the two pictures together. You need to choose a level for your question, and be clear when you move between them.",
-      {tip:"Levels are not theories. They are places to look. Theories (Unit 22) make claims about which level matters most. Neorealism stresses the system, for example, while some liberal and constructivist theories look closely at what happens inside states."}
+      {tip:"Levels are not theories. They are places to look. Theories (Unit 25) make claims about which level matters most. Neorealism stresses the system, for example, while some liberal and constructivist theories look closely at what happens inside states."}
     ]},
     {h:"Your turn: the end of the Cold War", body:[
       "The Cold War was the long rivalry between the United States and the Soviet Union (Lesson 11 tells its story). Between 1989 and 1991 it ended, without a war between the two. Historians still debate why.",
@@ -1071,7 +1071,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Using the levels well", body:[
-      "**Answers to Your turn 3.** (1) Individual: one leader’s choices. (2) State: the Soviet Union’s own economy. (3) System: the point is the arms race between the two superpowers, not US politics at home. (4) Individual: leaders’ beliefs. (Constructivist scholars stress such changes in ideas, Unit 22.) (5) System: an agreement shaping relations between the two states. Any level can be your “most convincing” one, if your reason says what that level explains that the others don’t.",
+      "**Answers to Your turn 3.** (1) Individual: one leader’s choices. (2) State: the Soviet Union’s own economy. (3) System: the point is the arms race between the two superpowers, not US politics at home. (4) Individual: leaders’ beliefs. (Constructivist scholars stress such changes in ideas, Unit 25.) (5) System: an agreement shaping relations between the two states. Any level can be your “most convincing” one, if your reason says what that level explains that the others don’t.",
       "A few habits make the levels useful rather than confusing:",
       {list:[
         "**Match the level to the question.** “Why did this leader decide on Tuesday?” points to the individual. “Why do rising powers and leading powers so often clash?” points to the system.",
@@ -1079,7 +1079,7 @@ ICA.addUnit({
         "**Beware one-cause stories.** “The war happened because of one bullet” or “because of human nature” usually hides other levels at work. And human nature is roughly the same everywhere and at all times, so on its own it can’t explain why wars happen at some times and not at others."
       ]},
       {list:[
-        "**Remember who is missing.** A focus on leaders, states and great powers can leave many people out. Feminist and postcolonial scholars point to soldiers, civilians, women, colonized peoples and the everyday work that keeps states running ({{feminism-ir}}, {{postcolonialism-ir}}, Unit 22)."
+        "**Remember who is missing.** A focus on leaders, states and great powers can leave many people out. Feminist and postcolonial scholars point to soldiers, civilians, women, colonized peoples and the everyday work that keeps states running ({{feminism-ir}}, {{postcolonialism-ir}}, Unit 25)."
       ]},
       {warn:"A level of analysis is not a verdict. Saying “the system made war likely” doesn’t excuse the leaders who chose it. And saying “a leader chose war” doesn’t mean the system played no part."},
       {table:[["Misconception","Closer to the truth"],["Only one level can be right.","Most big events have causes at several levels. The question is how much each matters."],["The system level ignores people.","It sets them aside on purpose, to see patterns that hold whoever is in charge."],["Levels and theories are the same thing.","Levels are where you look. Theories claim which level matters most and why."]]}
@@ -1320,7 +1320,7 @@ ICA.addUnit({
       "The Second World War followed. In Asia fighting between Japan and China began in 1937; in Europe the war began in 1939. It ended in 1945, after tens of millions of deaths, including the Holocaust and the atomic bombings of Hiroshima and Nagasaki."
     ]},
     {h:"The United Nations, 1945", body:[
-      "The **[[united-nations|United Nations]]** was designed to do better than the League. Its Charter was signed in San Francisco on June 26, 1945, and entered into force on 24 October 1945, with 51 original members. Unlike the League, it gave the most powerful states permanent seats and a veto in the Security Council ({{united-nations}}, Unit 23).",
+      "The **[[united-nations|United Nations]]** was designed to do better than the League. Its Charter was signed in San Francisco on June 26, 1945, and entered into force on 24 October 1945, with 51 original members. Unlike the League, it gave the most powerful states permanent seats and a veto in the Security Council ({{united-nations}}, Unit 26).",
       "The Charter’s opening words speak of “the equal rights of men and women”. Four women signed the Charter. Delegates from Latin America, among them Brazil’s Bertha Lutz, pushed hard for women’s rights to be written in.",
       "As colonies won independence, UN membership rose fast. You can measure that growth with a percentage. **Percentage growth** = (new number − old number) ÷ old number × 100.",
       {ex:"In 1945 the UN had 51 members. In 1955 it had 76.\n\nChange: 76 − 51 = 25\nGrowth: 25 ÷ 51 = 0.49\n0.49 × 100 = 49%\n\nMembership grew by about 49% in ten years.", label:"Example: percentage growth", mono:true},
@@ -1473,7 +1473,7 @@ ICA.addUnit({
       "**Answers to Your turn 3.** A: multipolar, because five states have about equal shares. B: bipolar, because two states are far ahead of the rest and close to each other. C: unipolar, because one state holds more than four times the share of the next.",
       "Which word fits today’s world is a live debate, and this course takes no side. Some scholars argue the United States is still the single leading power. Some see a new bipolar rivalry between the United States and China. Others describe a multipolar world, with India, Russia, the European Union and others as poles. Amitav Acharya suggests a “multiplex” world, like a cinema showing many films at once, in which many kinds of actors and regions shape order.",
       "Much of the disagreement comes from measurement. What counts as power: armies, the size of an economy, technology, alliances, the ability to attract others? A state can lead on one measure and trail on another. So before you weigh a claim about polarity, ask how the author measures power and what evidence they give.",
-      "Other changes since 1991 cut across polarity. [[globalization|Globalization]] tied economies together. The attacks of September 11, 2001, were carried out by al-Qaeda, a non-state group. After the 2008 financial crisis, leaders of the Group of Twenty (G20) economies began meeting regularly. And shared problems such as climate change and pandemics don’t respect any pole. Units 22 to 24 give you the tools to analyze them.",
+      "Other changes since 1991 cut across polarity. [[globalization|Globalization]] tied economies together. The attacks of September 11, 2001, were carried out by al-Qaeda, a non-state group. After the 2008 financial crisis, leaders of the Group of Twenty (G20) economies began meeting regularly. And shared problems such as climate change and pandemics don’t respect any pole. Units 25 to 27 give you the tools to analyze them.",
       {key:"Polarity counts the poles. The count is clear for the Cold War, and debated for today, because it depends on how power is measured."}
     ]},
     {h:"Common misconceptions", body:[
@@ -1639,7 +1639,7 @@ ICA.addUnit({
       {table:[["Main area","Examples of questions"],["Security","Why do wars start? How do arms races end?"],["International political economy","Who gains from trade? Why do debt crises happen?"],["Global governance","How do the UN and regional bodies work?"],["Rights and justice","Who protects human rights, and how?"],["Global challenges","Climate, health, migration, technology"]]},
       "IR draws on history, law, economics, sociology, geography and philosophy. Inside political science it is next to comparative politics, which compares what happens *inside* countries. The two overlap, because domestic politics shapes foreign policy and the outside world shapes domestic politics.",
       "The standard founding story dates the university field to 1919, when the University College of Wales, Aberystwyth, founded a Department of International Politics and the Woodrow Wilson Chair, funded by David Davies and his sisters Gwendoline and Margaret in memory of students killed in the First World War. Its first professor was Alfred Zimmern.",
-      "IR uses many methods: historical case studies built from archives and memoirs, statistics on wars, trade or votes at the UN, interviews with officials, analysis of speeches and documents, and simple game models of bargaining. Its big theories (Unit 22) work like lenses: each brings some features of world politics into focus and blurs others."
+      "IR uses many methods: historical case studies built from archives and memoirs, statistics on wars, trade or votes at the UN, interviews with officials, analysis of speeches and documents, and simple game models of bargaining. Its big theories (Unit 25) work like lenses: each brings some features of world politics into focus and blurs others."
      ],
      pro:[
       "Historians of the discipline treat the 1919 story as a useful date, not a full account. Benjamin de Carvalho, Halvard Leira and John M. Hobson (“The Big Bangs of IR”, *Millennium*, 2011) argue that 1919, like 1648, works as a founding myth that hides continuity with earlier thinking and with imperial concerns.",

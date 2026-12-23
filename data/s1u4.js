@@ -4258,7 +4258,7 @@ ICA.addUnit({
      "**What follows.** A plan answers “when” and “what”. It doesn’t remove fear, tiredness or a goal that no longer fits. If nearly everything feels too heavy for a long time, someone you trust or a health professional is a better place to turn than a planning method."
     ]
    },
-   "related": [
+   "related": ["psych-motivation-ideas", 
     "study-guarding-attention",
     "study-three-size-week",
     "life-gentle-routines"
@@ -4345,7 +4345,7 @@ ICA.addUnit({
      "**Leaving a task unfinished.** Sophie Leroy and Theresa Glomb (2018) ran four studies with people who expected to return to an unfinished task under time pressure. A short plan for returning helped them to turn to the next task. The next-step note uses the same idea."
     ]
    },
-   "related": [
+   "related": ["psych-perception-as-inference", 
     "attention-design",
     "study-if-then-plan"
    ],

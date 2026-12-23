@@ -1428,7 +1428,7 @@ ICA.addUnit({
       {
        "h": "One next step"
       },
-      "To see how people build knowledge about the past, open **Social Science Primers**, Unit 9, Lesson 1: *What history is, and what this primer covers*. Draw your map after you’ve closed it.",
+      "To see how people build knowledge about the past, open **Social Science Primers**, Unit 12, Lesson 1: *What history is, and what this primer covers*. Draw your map after you’ve closed it.",
       "There’s a short version of this lesson in {{study-concept-map}}.",
       {
        "h": "Key terms"

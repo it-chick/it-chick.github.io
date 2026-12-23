@@ -4264,7 +4264,7 @@ ICA.addUnit({
      "If a change in your memory worries you, talk to a health professional."
     ]
    },
-   "related": [
+   "related": ["psych-memory-errors", 
     "study-working-memory",
     "study-learning"
    ],
@@ -4449,7 +4449,7 @@ ICA.addUnit({
      "**Teachers.** In a 2012 study, 242 teachers in parts of the UK and the Netherlands believed about half of the brain myths. They were interested in the topic, so interest alone doesn’t protect anybody."
     ]
    },
-   "related": [
+   "related": ["psych-map-of-the-brain", 
     "study-fluency",
     "study-learning"
    ],

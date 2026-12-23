@@ -1,6 +1,6 @@
-/* Social Science Primers · Unit 8 (Geography 4 of 4) · Resources, land use and the environment */
+/* Social Science Primers · Unit 11 (Geography 4 of 4) · Resources, land use and the environment */
 ICA.addUnit({
-  id:"e2u8", track:"e2", n:8, title:"Resources, land use and the environment", icon:"🌾",
+  id:"e2u8", track:"e2", n:11, title:"Resources, land use and the environment", icon:"🌾",
   blurb:"How people use the land, water, forests, energy and living things around them, one idea per lesson. Start with what makes something a resource and why resources are spread so unevenly. Then study water and shared rivers, farming and the Green Revolution, damaged land, forests, energy and biodiversity. Look at pollution and who pays for it, then at old and new ideas about people and nature. The last lesson closes the Geography primer.",
   goals:[
     "Explain what makes something a resource, and sort resources by how fast nature replaces them",
@@ -182,7 +182,7 @@ ICA.addUnit({
       "Why does concentration matter? If most supply comes from one place, a drought, a strike, a conflict or an export ban there can raise prices everywhere. This is why many governments now keep lists of **[[critical-minerals|critical minerals]]**: minerals that are important to their economy and whose supply could be disrupted. International Studies, Unit 15 covers the politics of these lists."
     ]},
     {h:"Trade connects the map", body:[
-      "Because resources are uneven, places trade. A country that has a lot of one resource can sell it and buy what it lacks. Economists explain this with **[[specialization]]** and **[[comparative-advantage|comparative advantage]]**, which the Economics primer (Units 13–16) teaches with numbers. See {{gains-from-trade}} for the core idea.",
+      "Because resources are uneven, places trade. A country that has a lot of one resource can sell it and buy what it lacks. Economists explain this with **[[specialization]]** and **[[comparative-advantage|comparative advantage]]**, which the Economics primer (Units 16–19) teaches with numbers. See {{gains-from-trade}} for the core idea.",
       "Even water is traded across borders. Singapore has little land to collect rain. Under a 1962 agreement with Malaysia, it buys water from the Johor River. Singapore has also built reservoirs, desalination plants and water recycling plants, so that it depends less on one source.",
       "Trade lets a country use resources it doesn’t have. It also creates dependence. A country that imports most of its fuel or food is exposed to price shocks and disruptions in other places. Governments respond in different ways: some store reserves, some buy from many suppliers, and some try to produce more at home."
     ]},
@@ -998,7 +998,7 @@ ICA.addUnit({
     {h:"Is all forest gain equal?", body:[
       "FRA counts forest by area. But a hectare of young plantation is not the same as a hectare of old natural forest. Plantations of one tree species store less carbon at first and support fewer species.",
       "Many countries have gained forest through planting or natural regrowth on abandoned farmland, including China, India and much of Europe. This is real and important. Geographers ask two more questions about every gain: what kind of forest it is, and whether forest loss has simply moved to another country through trade.",
-      "Different sources can give different numbers, so read the definitions. FAO counts **forest** as a land use: land with trees that is not mainly used for farms or towns. Datasets built from satellite images ([[remote-sensing|remote sensing]], Unit 5), such as Global Forest Watch, measure **tree cover loss**, which also includes trees cut in plantations that will be replanted, and trees lost to fire or storms. So a country can show large tree cover loss but a small change in forest area. Neither number is wrong; they measure different things.",
+      "Different sources can give different numbers, so read the definitions. FAO counts **forest** as a land use: land with trees that is not mainly used for farms or towns. Datasets built from satellite images ([[remote-sensing|remote sensing]], Unit 8), such as Global Forest Watch, measure **tree cover loss**, which also includes trees cut in plantations that will be replanted, and trees lost to fire or storms. So a country can show large tree cover loss but a small change in forest area. Neither number is wrong; they measure different things.",
       "The reserve named after Chico Mendes, from the start of this lesson, is one example. In an extractive reserve, families keep the right to collect rubber, nuts and other products, and the forest stays standing.",
       "Indigenous peoples and local communities manage a large share of the world’s forests. Where the law protects their land rights, studies in Latin America and elsewhere often find less forest loss. Results vary by place."
     ]},
@@ -1494,7 +1494,7 @@ ICA.addUnit({
       "Possibilism has a weakness too. It can make it sound as if people can overcome any limit. Droughts, rising seas and falling aquifers are real limits, and some choices only work for those who can pay.",
       "Later geographers added more questions. **Cultural ecology**, from the 1950s, studied how societies adapt to their surroundings, such as how herders manage dry grassland. **[[political-ecology|Political ecology]]** grew in the 1970s and 1980s. It asks who has power over land, water and resources, and who pays the costs. In 1987, Piers Blaikie and Harold Brookfield wrote *Land Degradation and Society*. They argued that land damage must be explained by the choices and pressures that land users face. Nature alone, or the users alone, can’t explain it.",
       "This unit has used political ecology again and again. Think of the Aral Sea, Nauru’s phosphate, Punjab’s free electricity and Bhopal. Each time, we asked three things. What did nature allow? What did people choose? Who had the power to choose?",
-      {ex:"**Practice case:** a river delta floods badly. Poor families living on the lowest land lose their homes. Richer families on higher ground are safe.\n\n**1. A determinist explanation** would say: “Delta people are poor because floods make them so.” This ignores choices and treats the environment as fate.\n\n**2. A possibilist explanation** would say: “The delta floods, but people can choose to build embankments, raise houses or use flood warnings.” Better, but it doesn’t ask who can afford those choices.\n\n**3. A political ecology explanation** would ask: “Who decided where embankments were built? Why do poor families live on the lowest land? Who owns the higher ground? Who pays for warnings?” This explains why the same flood harms some people much more than others: Unit 6 called this [[hazard-exposure|exposure]] and [[disaster-vulnerability|vulnerability]].\n\n**Common mistake:** thinking these are three equal “opinions”. Determinism was rejected for good reasons. Possibilism and political ecology are both used today, and they work best together.", label:"Example: one flood, three explanations"}
+      {ex:"**Practice case:** a river delta floods badly. Poor families living on the lowest land lose their homes. Richer families on higher ground are safe.\n\n**1. A determinist explanation** would say: “Delta people are poor because floods make them so.” This ignores choices and treats the environment as fate.\n\n**2. A possibilist explanation** would say: “The delta floods, but people can choose to build embankments, raise houses or use flood warnings.” Better, but it doesn’t ask who can afford those choices.\n\n**3. A political ecology explanation** would ask: “Who decided where embankments were built? Why do poor families live on the lowest land? Who owns the higher ground? Who pays for warnings?” This explains why the same flood harms some people much more than others: Unit 9 called this [[hazard-exposure|exposure]] and [[disaster-vulnerability|vulnerability]].\n\n**Common mistake:** thinking these are three equal “opinions”. Determinism was rejected for good reasons. Possibilism and political ecology are both used today, and they work best together.", label:"Example: one flood, three explanations"}
     ]},
     {h:"Sustainable development", body:[
       "In 1987, a UN commission led by Gro Harlem Brundtland of Norway published a report, *Our Common Future*. It gave the best-known definition of **[[sustainable-development|sustainable development]]**. In plain words, it is growth that meets today’s needs without taking away what future people will need.",
@@ -1517,7 +1517,7 @@ ICA.addUnit({
     ]},
     {h:"A send-off for the Geography primer", body:[
       "This is the last lesson of the Geography primer. Thank you for working through it.",
-      "Look at how far you have come. In **Unit 5** you learned to read maps: location, scale, projections, thematic maps and the names and borders that maps show differently. In **Unit 6** you studied climate, landforms and hazards, and why the same earthquake or storm harms some places far more than others. In **Unit 7** you looked at people: population, cities and movement. In this unit you followed resources, water, farms, forests, energy, living things and pollution, and asked who gains, who pays and who decides.",
+      "Look at how far you have come. In **Unit 8** you learned to read maps: location, scale, projections, thematic maps and the names and borders that maps show differently. In **Unit 9** you studied climate, landforms and hazards, and why the same earthquake or storm harms some places far more than others. In **Unit 10** you looked at people: population, cities and movement. In this unit you followed resources, water, farms, forests, energy, living things and pollution, and asked who gains, who pays and who decides.",
       "You also practiced a way of looking at the world. Some habits are worth keeping:",
       {list:[
         "**Ask “where, and why there?”** Every pattern on a map has causes in nature and in people’s decisions.",
@@ -1527,7 +1527,7 @@ ICA.addUnit({
         "**Name decisions, not peoples.** Explain problems by what governments, companies and others did, with evidence, never by a group’s supposed character.",
         "**Look at both sides of a real debate.** State each position the way its supporters would, then check it against the data."
       ]},
-      "**Where next?** The **History primer** (Units 9–12 of the Social Science Primers) comes next in this track. It adds the past that shaped every map, border and city you have studied. Later, to see how countries deal with these issues together, go to **International Studies, Units 14–18**: economics for international affairs (Unit 14), the world economy (Unit 15), development (Unit 16), environment and climate (Unit 17) and the SDGs (Unit 18). And if you skipped Sociology (Units 1–4), it looks at the same world from another angle.",
+      "**Where next?** The **History primer** (Units 12–15 of the Social Science Primers) comes next in this track. It adds the past that shaped every map, border and city you have studied. Later, to see how countries deal with these issues together, go to **International Studies, Units 14–18**: economics for international affairs (Unit 14), the world economy (Unit 15), development (Unit 16), environment and climate (Unit 17) and the SDGs (Unit 18). And if you skipped Sociology (Units 1–4), it looks at the same world from another angle.",
       "The world can look too big and too complicated to understand. Geography gives you a way in: a place, a map, a number with a date, and a question about why. Keep asking it."
     ]},
     {h:"Common misconceptions", body:[
@@ -1565,10 +1565,10 @@ ICA.addUnit({
       {t:"Development that uses only renewable resources. No country may ever take oil, coal, gas or metal ore out of the ground again", why:"The definition does not ban non-renewable resources."}
     ]},
     {id:"e2u8-l12-x5", after:5, type:"order", q:"Put the units of the Geography primer in order, from first to last.", items:[
-      {t:"Unit 5: Maps, scale and place", why:"The primer starts with how to read and question maps."},
-      {t:"Unit 6: Climate, landforms and natural hazards", why:"Then the physical world and its hazards."},
-      {t:"Unit 7: People: population, cities and movement", why:"Then people and where they live."},
-      {t:"Unit 8: Resources, land use and the environment", why:"Finally, how people use and change their environment."}
+      {t:"Unit 8: Maps, scale and place", why:"The primer starts with how to read and question maps."},
+      {t:"Unit 9: Climate, landforms and natural hazards", why:"Then the physical world and its hazards."},
+      {t:"Unit 10: People: population, cities and movement", why:"Then people and where they live."},
+      {t:"Unit 11: Resources, land use and the environment", why:"Finally, how people use and change their environment."}
     ]},
     {id:"e2u8-l12-x6", after:5, type:"explain", q:"Choose one case from this unit. Explain it with political ecology. What did nature allow? What did people choose? Who had the power to choose?", size:"3–5 sentences", model:"In the Aral Sea case, nature offered two large rivers flowing through dry plains. Soviet planners chose to divert them into canals to grow cotton, knowing less water would reach the lake. The farmers, fishers and towns around the lake had little say. The lake shrank, fishing collapsed and salty dust harmed health, while the decision-makers were far away. Political ecology explains the disaster through these decisions and this power, not through nature alone or the people who lived there.", points:["Says what the environment offered or limited","Names who made the decision","Says who bore the costs","Explains through power and decisions, not a group’s character"]}
    ],
@@ -1581,9 +1581,9 @@ ICA.addUnit({
        "Write whether this definition looks closer to weak or strong sustainability, and why."
      ], write:"The definition… The two key ideas the report names… Weak or strong, and why…"},
      {t:"Plan your next steps", how:[
-       "Look back at your notes from Units 5–8.",
+       "Look back at your notes from Units 8–11.",
        "Write down the three ideas you found most useful and one question you still have.",
-       "Choose your next unit. You could go on to the History primer (Units 9–12), or pick International Studies, Units 14–18. Or go back to Sociology (Units 1–4) if you haven’t done it."
+       "Choose your next unit. You could go on to the History primer (Units 12–15), or pick International Studies, Units 14–18. Or go back to Sociology (Units 1–4) if you haven’t done it."
      ], write:"Three useful ideas… One open question… My next unit and why…"}
     ],
     proof:"Notes on the Brundtland definition and the two key ideas the report names, with a reasoned view on weak or strong sustainability. A short plan with three ideas, one question and your next unit."
@@ -2275,8 +2275,8 @@ ICA.addUnit({
      {t:"Recommend that the herders move to the city at once, because cities are always better places to live", why:"This is a policy opinion, not an explanation of the causes."}]},
    {id:"e2u8-q72", lesson:"e2u8-l12", level:3, q:"A learner finished the Geography primer and wants to study how countries negotiate climate and biodiversity agreements. Which next step fits best?", options:[
      {t:"International Studies, Unit 17: Environment and climate governance", ok:true, why:"Right. It covers the UN climate talks, the biodiversity treaty and how deals are made."},
-     {t:"Unit 5 of the Social Science Primers, Maps, scale and place, which was the first unit of the Geography primer", why:"That unit is the start of the Geography primer, not about negotiations."},
-     {t:"The Economics primer, Unit 13: Scarcity, choice and trade-offs", why:"That unit teaches economic thinking, not climate negotiations."},
+     {t:"Unit 8 of the Social Science Primers, Maps, scale and place, which was the first unit of the Geography primer", why:"That unit is the start of the Geography primer, not about negotiations."},
+     {t:"The Economics primer, Unit 16: Scarcity, choice and trade-offs", why:"That unit teaches economic thinking, not climate negotiations."},
      {t:"Sociology, Unit 1", why:"Sociology’s first unit does not cover environmental negotiations."}]},
   ]
 });
