@@ -1564,7 +1564,7 @@ ICA.addUnit({
       {tip:"A password manager that refuses to autofill is a strong hint you’re not on the site you think you are."}
      ]
     },
-    related:["url-anatomy","social-engineering","passkeys","incident-response"],
+    related:["url-anatomy","social-engineering","passkeys","incident-response", "life-money-scams"],
     read:[{book:"ncsc", where:"Background reading: NCSC “Phishing: Spot and report scam emails, texts, websites and calls”"}],
     sources:[{t:"NCSC: Spotting scam messages and calls", url:"https://www.ncsc.gov.uk/collection/phishing-scams/spot-scams"},{t:"NCSC: Report a scam email", url:"https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email"},{t:"FTC: How to recognize and avoid phishing scams", url:"https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams"}], checked:"2026-10"},
 

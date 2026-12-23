@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v301"></script>
-<script src="../shared/engine.js?v=v301"></script>
+<script src="../shared/catalog.js?v=v302"></script>
+<script src="../shared/engine.js?v=v302"></script>
 <script src="../shared/kanjilab.js?v=v255"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=2"></script>
@@ -2861,7 +2861,8 @@ ICA.onSheet = function(open){
   else if (sheetPaused){ sheetPaused = false; if (cur.s === "play" && cur.alive) setPaused(false); }
 };
 ICA.onSettings = function(k, v){ if (k === "sound" || k === "vol"){ syncSnd(); if (beatAudio){ beatAudio.muted = !soundOn(); beatAudio.volume = Math.max(0, Math.min(1, AFX.musicVol())); } if (!soundOn()) AFX.musicStop(); AFX.applyVolume(); if (v === "music" && !AFX.musicVol()) AFX.musicStop(); } };
-ICA.loadAll("../", function(){ picked = savedPick(); migrateBoards(); applyFuri(); home(); }, {pixel:true});
+/* quiet lessons (grief, an unsafe home): their questions stay in the lesson and never turn up in a game */
+ICA.loadAll("../", function(){ ICA.bank = ICA.bank.filter(function(q){ return !(ICA.lessons[q.lesson] || {}).quiet; }); picked = savedPick(); migrateBoards(); applyFuri(); home(); }, {pixel:true});
 })();
 </script>
 </body>

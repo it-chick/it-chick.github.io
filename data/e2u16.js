@@ -1576,7 +1576,7 @@ ICA.addUnit({
       "**Different traditions.** Islamic finance avoids interest (riba) and uses contracts such as profit-and-loss sharing or sale at an agreed markup. The economic questions of risk and waiting remain; the contract design differs.",
       "This entry explains how interest works. It doesn’t give advice about saving or borrowing."
      ]},
-    related:["money-and-its-forms","monetary-policy-tools","stocks-and-bonds"],
+    related:["money-and-its-forms","monetary-policy-tools","stocks-and-bonds", "life-borrowing-costs"],
     read:[{book:"osecon", where:"Chapter 17 “Financial Markets”, section 17.2 “How Households Supply Financial Capital”"}],
     sources:[{t:"OpenStax, Principles of Economics 3e, 17.2 “How Households Supply Financial Capital”", url:"https://openstax.org/books/principles-economics-3e/pages/17-2-how-households-supply-financial-capital"}],
     checked:"2026-12"},
@@ -1650,7 +1650,7 @@ ICA.addUnit({
       "**Firms’ choices.** Issuing shares brings money that needn’t be repaid but spreads ownership; borrowing keeps ownership but requires interest in bad years.",
       "This entry explains how markets work. It isn’t investment advice."
      ]},
-    related:["interest-and-compounding","monetary-policy-tools","banking-crises","government-budgets"],
+    related:["interest-and-compounding","monetary-policy-tools","banking-crises","government-budgets", "life-investing-ideas"],
     read:[{book:"osecon", where:"Chapter 17 “Financial Markets”, sections 17.1 and 17.2"}],
     sources:[{t:"The Nobel Prize, “The Prize in Economic Sciences 2013: Summary”", url:"https://www.nobelprize.org/prizes/economic-sciences/2013/summary/"},{t:"OpenStax, Principles of Economics 3e, 17.1 “How Businesses Raise Financial Capital”", url:"https://openstax.org/books/principles-economics-3e/pages/17-1-how-businesses-raise-financial-capital"},{t:"OpenStax, Principles of Economics 3e, 17.2 “How Households Supply Financial Capital”", url:"https://openstax.org/books/principles-economics-3e/pages/17-2-how-households-supply-financial-capital"}],
     checked:"2026-12"},
@@ -1749,7 +1749,7 @@ ICA.addUnit({
       "**The growth debate.** Arthur Okun (1975) compared redistribution to a leaky bucket. Ostry, Berg and Tsangarides (IMF, 2014) found little evidence that redistribution harmed growth except in extreme cases, and linked lower inequality to faster, more durable growth. Studies of specific programs find real work effects where benefits are withdrawn steeply. Values also matter: how much equality to aim for is a normative question.",
       "**Basic income.** Finland’s 2017–2018 experiment paid 560 euros a month to 2,000 unemployed people; it found small employment effects and better well-being. Trials so far are small and short."
      ]},
-    related:["government-budgets","public-debt-debate"],
+    related:["government-budgets","public-debt-debate", "life-payslip-and-tax"],
     read:[{book:"osecon", where:"Chapter 30, section 30.2 “Taxation”, and Chapter 15, section 15.5 “Government Policies to Reduce Income Inequality”"}],
     sources:[{t:"OECD, Revenue Statistics 2026, Executive summary", url:"https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en/full-report/executive-summary_edcade83"},{t:"Hermansen, “Income redistribution through taxes and transfers across OECD countries”, OECD Economics Department Working Paper (2017)", url:"https://www.oecd.org/en/publications/2017/12/income-redistribution-through-taxes-and-transfers-across-oecd-countries_2342ea51.html"},{t:"Ostry, Berg and Tsangarides, “Redistribution, Inequality, and Growth”, IMF Staff Discussion Note 14/02 (2014)", url:"https://www.imf.org/en/publications/staff-discussion-notes/issues/2016/12/31/redistribution-inequality-and-growth-41291"}],
     checked:"2026-12"}

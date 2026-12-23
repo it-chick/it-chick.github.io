@@ -29,7 +29,7 @@ ICA.addTrack({id:"t6", tip:"Best after Digital Foundations, especially Units 3, 
 ICA.addTrack({id:"t7", tip:"Best after some Social Science Primers. No coding.", n:16, name:"Technology and Society", icon:"🌐", cls:"t4", elective:true, blurb:"How technology changes power, work, privacy and daily life, and how people shape technology in return. Contested questions get the best case for each side, with examples from many regions.", basis:"Introduction to Digital Humanism (2024) · Cambridge Handbook of the Law, Ethics and Policy of AI (2025) · UN, ILO, ITU and court documents"});
 
 /* Everyday Life (Dec 2026), in the group "Life skills". preview:true hides it until the owner approves it. */
-ICA.addTrack({id:"h1", preview:true, tip:"Starts from zero. Nothing to finish first.", n:17, name:"Everyday Life", icon:"🧶", cls:"t3", elective:true, blurb:"A calm home, good food, everyday money, mending, crochet and knitting, and caring for people. Warm, practical lessons for any adult, anywhere.", basis:"Craft Yarn Council · Crochet Guild of America"});
+ICA.addTrack({id:"h1", tip:"Starts from zero. Nothing to finish first.", n:17, name:"Everyday Life", icon:"🧶", cls:"t3", elective:true, blurb:"A calm home, good food, everyday money, mending, crochet and knitting, and caring for people. Warm, practical lessons for any adult, anywhere.", basis:"WHO and national health and food safety agencies · consumer protection offices · Craft Yarn Council · Crochet Guild of America"});
 
 /* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
    Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */

@@ -1844,7 +1844,7 @@ ICA.addUnit({
       "Researchers also look at who sends and who receives: women and men tend to remit in different ways, remittances can create obligations and tensions within families, and money flows both ways (parents may support a migrant child during studies abroad). Household surveys, not only national statistics, are used to study these patterns. Treat any single headline figure as a starting point for questions, not as the whole story."
      ]
     },
-    related:["migrant-workers-rights","global-compacts","development-ir","transnationalism"],
+    related:["migrant-workers-rights","global-compacts","development-ir","transnationalism", "life-paying-and-sending"],
     read:[{book:"imis", where:"Chapter 19 “Migration and Development”"},{book:"wmr", where:"Part I (key data and information on migration and migrants)"}],
     sources:[{t:"World Bank blog (People Move): In 2024, remittance flows to low- and middle-income countries are expected to reach $685 billion, larger than FDI and ODA combined (December 2024)", url:"https://blogs.worldbank.org/en/peoplemove/in-2024--remittance-flows-to-low--and-middle-income-countries-ar"},{t:"World Bank: Remittance Prices Worldwide", url:"https://remittanceprices.worldbank.org/"}, {t:"UN News: Remittances nearly doubled in a decade (IFAD report, September 2026)", url:"https://news.un.org/en/story/2026/09/1168330"}],
     checked:"2026-12"},

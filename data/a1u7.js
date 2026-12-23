@@ -1623,7 +1623,7 @@ ICA.addUnit({
       "Avoiding is sometimes right. Rose suggests three questions before you stay quiet: Will it have consequences later? Is the emotional cost already too high? Am I missing a chance to learn? He also names a hidden form of avoidance: talking about a problem with everyone except the person involved.",
       "Know the limits. Violence, threats, stalking, harassment, discrimination and retaliation from someone with power need a different route: a trusted person, HR or a staff representative, a formal complaint process, a doctor or counselor, local support services, or emergency services when there is danger. Writing down what happened, with dates, helps whoever you go to.",
       "Most conversations also need a short second one, a check-in on whether the agreed next step is working."]},
-    related:["conflict-styles","i-statements-nvc","de-escalation","empathic-listening"],
+    related:["conflict-styles","i-statements-nvc","de-escalation","empathic-listening", "life-home-disagreements", "life-safe-at-home"],
     read:[{book:"commprac", where:"Chapter 17 “Conflict”, Sections 17.2 to 17.5"}],
     sources:[{t:"Program on Negotiation, Harvard Law School: “Three Conversations”", url:"https://www.pon.harvard.edu/glossary/three-conversations/"},{t:"Beyond Intractability: summary of Difficult Conversations", url:"https://www.beyondintractability.org/bksum/stone-difficult"},{t:"Jeremy Rose, Communication in Practice (University of Minnesota Libraries Publishing)", url:"https://open.lib.umn.edu/commpractice/"}], checked:"2026-12"},
 
@@ -1672,7 +1672,7 @@ ICA.addUnit({
       "A personal limit (a boundary) says what **you** will do, not what the other person must do: “I don’t answer work calls after nine.” It protects you; it is not a punishment.",
       "Indirect refusals (“That might be difficult”) are clear among people who share the habit, but can sound like a maybe to others. Add a clarity check. With someone who has power over you, naming the choice often works better than a flat no: “I can do two of these three this week. Which two matter most?”",
       "If setting a limit makes you afraid of how someone will react, get support first."]},
-    related:["conflict-styles","difficult-conversations"],
+    related:["conflict-styles","difficult-conversations", "life-kind-boundaries"],
     read:[{book:"commprac", where:"Chapter 17 “Conflict”, Section 17.3 “Conflict Styles” (accommodating and resentment)"}],
     sources:[{t:"Penguin Random House: The Power of a Positive No, reader’s guide", url:"https://www.penguinrandomhouse.com/books/182089/the-power-of-a-positive-no-by-william-ury/readers-guide"}], checked:"2026-12"},
 
