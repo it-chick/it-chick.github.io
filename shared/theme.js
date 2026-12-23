@@ -5,7 +5,7 @@
      ICATheme.loop("chip")   the first-launch game, 8-bit         (Music volume)
      ICATheme.loop("chip", {hush:true}) then ICATheme.full()
                              the intro's first screen: the same tune, quiet and muffled (melody on bells, soft bass,
-                             no drums or arpeggio); full() kicks the 8-bit version in from the top, with the chick's cheep
+                             no drums or arpeggio); with welcome:true full() lets it carry on and adds the 8-bit version a little later (see WEL)
      ICATheme.loop("chip", {hush:true, fade:3})  Chick Code: the quiet version only, faded in (owner asked 1 Dec 2026)
      ICATheme.loop("soft")   optional desk music, lo-fi, OFF by default (Settings → Music on the desk)
      ICATheme.flourish()     lesson complete, about 1 s           (Sound effects volume)
@@ -36,7 +36,7 @@ function graph(){
   var d = NOISE.getChannelData(0); for (var i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
 }
 var hush = false;
-function levels(){ if (MUS){ MUS.gain.value = vol("music") * 0.55 * (hush ? 0.5 : 1); SG.gain.value = vol("music") * 0.55; FX.gain.value = vol("fx") * 0.6; } }
+function levels(){ if (MUS){ MUS.gain.value = vol("music") * 0.55; SG.gain.value = vol("music") * 0.55; FX.gain.value = vol("fx") * 0.6; } }
 function soundOff(){ try { return ((ICA.load().settings || {}).sound) === "off"; } catch(e){ return false; } }
 function mf(n){ return 440 * Math.pow(2, (n - 69) / 12); }
 
@@ -118,16 +118,29 @@ function build(style){
 }
 
 var song = null, timer = null, step = 0, next = 0, style = null;
+/* The welcome mix (the owner's own, 23 Dec 2026, made in dev/music/welcome-mixer): the soft bells and soft bass of the first
+   screen simply carry on after the chick's cheep; about four bars later, on a bar line, the bells stop, the other instruments
+   come in and the tune starts from the top. No fades: she doesn't like them. The soft bass never stops. */
+var WEL = {bars:4, bells:1.4, sub:0.95, sq:0.5, arp:0.5, bass:1, drums:1, chirps:1, cheep:1.5};
+var wel = false, joinIn = 0;   /* wel: the welcome mix is on; joinIn: 16ths left until the others come in */
+function soft(e, t, e16, a, b){   /* melody on bells, soft bass */
+  if (e.i === "sq" && a) INST.bell(e.n - 12, t, e.d * e16 * 2, 0.25 * a, MUS);
+  if (e.i === "bass" && b) INST.sub(e.n, t, e.d * e16 * 2, 0.275 * b, MUS);
+}
 function play(e, t, e16){
-  if (hush){   /* the quiet intro layer */
-    if (e.c || e.k || e.i === "arp") return;
-    if (e.i === "sq") return INST.bell(e.n - 12, t, e.d * e16 * 2, 0.5, MUS);
-    if (e.i === "bass") return INST.sub(e.n, t, e.d * e16 * 2, 0.55, MUS);
+  if (hush) return soft(e, t, e16, wel ? WEL.bells : 1, wel ? WEL.sub : 1);   /* the quiet layer */
+  if (wel){
+    if (e.c) return chirp(t, WEL.chirps, MUS);
+    if (joinIn > 0) return soft(e, t, e16, WEL.bells, WEL.sub);
+    soft(e, t, e16, 0, WEL.sub);
+    if (e.k) return drum(e.k, t, (e.v || 1) * WEL.drums, MUS);
+    return INST[e.i](e.n, t, e.d * e16 * 2, (e.v || 1) * WEL[e.i], MUS);
   }
   if (e.c) chirp(t, 1, MUS, style === "soft");
   else if (e.k) drum(e.k, t, e.v || 1, MUS);
   else INST[e.i](e.n, t, e.d * e16 * 2, e.v || 1, MUS);
 }
+function joined(){ if (joinIn > 0 && --joinIn === 0) step = 0; }   /* the full tune starts from the top */
 function tick(){
   if (!AC || !song) return; levels();
   var e16 = 60 / song.bpm / 4;
@@ -135,14 +148,14 @@ function tick(){
   while (next < AC.currentTime + 0.15){
     var s = step % song.steps, t = next + (s % 4 === 2 ? song.swing * e16 * 2 : 0);
     song.ev[s].forEach(function(e){ play(e, t, e16); });
-    step++; next += e16;
+    step++; next += e16; joined();
   }
 }
 T.loop = function(st, opt){
   if (!vol("music")) return false;
   if (timer && style === st) return true;
   T.stop(true); if (!ac()) return false;
-  hush = !!(opt && opt.hush) && st === "chip";
+  hush = !!(opt && opt.hush) && st === "chip"; wel = !!(opt && opt.welcome) && st === "chip"; joinIn = 0;
   style = st; song = build(st); step = 0; next = AC.currentTime + 0.08;
   TONE.frequency.cancelScheduledValues(AC.currentTime);
   TONE.frequency.setValueAtTime(st === "soft" ? 2600 : hush ? 1500 : 18000, AC.currentTime);
@@ -155,13 +168,17 @@ T.stop = function(now){
   if (MUS && !now){ var t = AC.currentTime; MUS.gain.setValueAtTime(MUS.gain.value, t); MUS.gain.linearRampToValueAtTime(0.0001, t + 0.6); setTimeout(levels, 900); }
 };
 T.playing = function(){ return timer ? style : null; };
-/* from the quiet layer to the full 8-bit tune, from the top */
+/* from the quiet layer to the full 8-bit tune: in the welcome mix it carries on (see WEL), else it starts from the top */
 T.full = function(){
   if (!hush) return; hush = false;
   if (!timer || !AC) return;
-  var t = AC.currentTime; step = 0; next = t + 0.06; levels();
-  TONE.frequency.cancelScheduledValues(t); TONE.frequency.setValueAtTime(TONE.frequency.value, t); TONE.frequency.exponentialRampToValueAtTime(18000, t + 0.25);
+  var t = AC.currentTime; levels();
+  if (wel) joinIn = toJoin(step); else { step = 0; next = t + 0.06; }
+  TONE.frequency.cancelScheduledValues(t); TONE.frequency.setValueAtTime(1500, t); TONE.frequency.exponentialRampToValueAtTime(18000, t + 0.25);
 };
+/* 16ths from here to the bar line nearest to WEL.bars bars away */
+function toJoin(s){ return Math.round((s + WEL.bars * 16) / 16) * 16 - s; }
+T.WEL = WEL;
 T.hushed = function(){ return hush; };
 
 /* welcome screen: the opening of the tune, landing on the cheeps */
@@ -197,15 +214,15 @@ T.renderTo = function(ctx, what, bars){
   AC = ctx; graph(); levels();
   if (what === "sting") return T.sting();
   if (what === "flourish") return T.flourish();
-  /* "hush": the intro's first screen for `bars` bars, then full() from the top for 8 bars */
-  var hb = what === "hush" ? (bars || 4) : 0; if (hb){ what = "chip"; bars = hb + 8; }
+  /* "welcome": the intro's first screen for `bars` bars (may be a fraction), then the way into the full tune, 24 bars in all */
+  var wb = what === "welcome" ? (bars || 4) : 0; if (wb){ what = "chip"; bars = 24; }
   style = what; song = build(what); var e16 = 60 / song.bpm / 4, n = (bars || song.steps / 16) * 16;
-  TONE.frequency.value = what === "soft" ? 2600 : 18000;
-  if (hb){ TONE.frequency.setValueAtTime(1500, 0); TONE.frequency.setValueAtTime(1500, 0.05 + hb * 16 * e16); TONE.frequency.exponentialRampToValueAtTime(18000, 0.3 + hb * 16 * e16); }
-  for (var s = 0; s < n; s++){ var t = 0.05 + s * e16 + (s % 4 === 2 ? song.swing * e16 * 2 : 0);
-    hush = s < hb * 16; MUS.gain.setValueAtTime(vol("music") * 0.55 * (hush ? 0.5 : 1), t);
-    var src = hb && s >= hb * 16 ? s - hb * 16 : s;
-    song.ev[src % song.steps].forEach(function(e){ play(e, t, e16); }); }
+  TONE.frequency.value = what === "soft" ? 2600 : 18000; hush = wel = !!wb; joinIn = 0; step = 0;
+  if (wb){ var at = 0.05 + wb * 16 * e16; TONE.frequency.setValueAtTime(1500, 0); TONE.frequency.setValueAtTime(1500, at); TONE.frequency.exponentialRampToValueAtTime(18000, at + 0.25); }
+  for (var s = 0; s < n; s++){ if (wb && s === Math.round(wb * 16)){ hush = false; joinIn = toJoin(step); }
+    var t = 0.05 + s * e16 + (s % 4 === 2 ? song.swing * e16 * 2 : 0);
+    song.ev[step % song.steps].forEach(function(e){ play(e, t, e16); }); step++; joined(); }
+  wel = false;
   hush = false;
 };
 root.ICATheme = T;

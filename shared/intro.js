@@ -7,8 +7,8 @@
    tile grid. A panel under the controls shows the player's arrows as real code and highlights each line as it runs.
    Skip is always available. Sounds use shared/arcadefx.js at the effects volume. Reduced motion: no walking animation.
    Sound (owner asked 20 Nov 2026): a volume slider sits by Skip (voices, music and effects together, 50% to start). A Start
-   card gives the browser its tap; the first screen has a quiet, muffled version of the theme, and the full 8-bit tune
-   kicks in from the top with the chick's first "Cheep?". */
+   card gives the browser its tap; the first screen has a quiet version of the theme (soft bells, soft bass). It carries on after
+   the chick's first "Cheep?", and the 8-bit instruments join about four bars later (the owner's mix, see WEL in theme.js). */
 (function(){
 "use strict";
 /* palette, sprites and tile painters live in shared/chickpix.js (shared with the Chick Code lab) */
@@ -69,7 +69,7 @@ ICA.intro = function(done){
     var n = /Cheep.*Cheep/.test(t) ? "cheep-cheep" : /\?/.test(t) ? "cheep-a" : "cheep-b", a = CHEEP[n], v = 1;
     try { v = ICA.vol("fx"); } catch(e){}
     if (!a || !v){ return; }
-    try { a.pause(); a.currentTime = 0; a.volume = Math.max(0, Math.min(1, v)); var p = a.play(); if (p && p.catch) p.catch(function(){ sfx("ok", 5); }); } catch(e){ sfx("ok", 5); }
+    try { a.pause(); a.currentTime = 0; a.volume = Math.max(0, Math.min(1, v * 1.5)); /* the owner's welcome mix: 150% */ var p = a.play(); if (p && p.catch) p.catch(function(){ sfx("ok", 5); }); } catch(e){ sfx("ok", 5); }
   }
   var scale = 2;
   /* owner, 19 Dec: the map fills the same width as the dialog box (no narrower picture over a wider box), and the
@@ -241,11 +241,11 @@ ICA.intro = function(done){
   host.querySelector(".pi-skip").onclick = close;
   // the theme tune from the first tap (browsers need one before sound): quiet on the first screen, then 8-bit (see top)
   var started = false, loud = false;
-  function music(){ host.removeEventListener("pointerdown", music, true); document.removeEventListener("keydown", music, true); started = true; if (!ended && window.ICATheme) ICATheme.loop("chip", {hush: !loud}); }
+  function music(){ host.removeEventListener("pointerdown", music, true); document.removeEventListener("keydown", music, true); started = true; if (!ended && window.ICATheme) ICATheme.loop("chip", {hush: !loud, welcome: true}); }
   host.addEventListener("pointerdown", music, true); document.addEventListener("keydown", music, true);
   document.addEventListener("ica:settings", function vs(e){   // turned up from 0 on the slider: start again
     if (ended){ document.removeEventListener("ica:settings", vs); return; }
-    if (started && window.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip", {hush: !loud});
+    if (started && window.ICATheme && !ICATheme.playing() && ICA.vol("music")) ICATheme.loop("chip", {hush: !loud, welcome: true});
   });
   document.addEventListener("keydown", function key(e){
     if (ended){ document.removeEventListener("keydown", key); return; }
