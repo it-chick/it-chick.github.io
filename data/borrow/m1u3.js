@@ -1,0 +1,1 @@
+ICA.addBorrowed({"terms":[{"id":"music-phrase","term":"Phrase","def":"A line of music that belongs together, like a line in speech. It often ends with a longer note or a breath.","codex":"music-phrases-motifs","unit":"m1u7"}],"codex":[{"id":"music-phrases-motifs","title":"Motifs and phrases: small ideas, and lines that breathe","unit":"m1u7"}]});

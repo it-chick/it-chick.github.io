@@ -1,0 +1,1 @@
+ICA.addBorrowed({"terms":[{"id":"life-maillard","term":"Maillard reaction","def":"The reaction between proteins and sugars that makes hot, dry food brown and gives it many new flavors.","codex":"life-heat-cooking","unit":"h1u4"}],"codex":[{"id":"life-heat-cooking","title":"How heat cooks: water, steam, oil and browning","unit":"h1u4"}]});

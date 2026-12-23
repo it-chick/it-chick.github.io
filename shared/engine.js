@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v311";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v312";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -23,13 +23,16 @@ ICA.preview = (function(){ try {
   return localStorage.getItem("itchick-preview") === "1";
 } catch(e){ return false; } })();
 ICA.hiddenTracks = {};
+var REG = 0;   /* goes up when a unit arrives, so lists made from the lessons are made again */
 /* owner review: with ?preview=1, ?pilot=1 (default) loads the redone versions in data/preview/, ?pilot=0 the current ones */
 ICA.pilot = (function(){ try { var m = location.search.match(/[?&]pilot=([01])/); if (m) localStorage.setItem("itchick-pilot", m[1]); return localStorage.getItem("itchick-pilot") !== "0"; } catch(e){ return true; } })();
 ICA.addTrack = function(t){ if (t.preview && !ICA.preview){ ICA.hiddenTracks[t.id] = 1; return; } ICA.tracks[t.id] = t; };
 ICA.addBooks = function(list){ list.forEach(function(b){ ICA.books[b.id] = b; }); };
 ICA.addUnit = function(u){
   if (ICA.hiddenTracks[u.track]) return;   // units of a hidden preview track
-  ICA.units.push(u); ICA.unitById[u.id] = u;
+  var was = ICA.unitById[u.id], at = was && was.stub ? ICA.units.indexOf(was) : -1; REG++;   /* a unit from the title list is replaced by the real one */
+  if (at > -1) ICA.units[at] = u; else ICA.units.push(u);
+  ICA.unitById[u.id] = u;
   (u.lessons||[]).forEach(function(l, i){ l.unit = u.id; l.n = i+1; ICA.lessons[l.id] = l; });
   if (u.codex) ICA.addCodex(u.codex, u.id);
   if (u.terms) ICA.addTerms(u.terms, u.id);
@@ -46,6 +49,60 @@ ICA.addBank = function(list, unit){ list.forEach(function(q){ if(unit && !q.unit
 ICA.lessonBank = function(lessonId){ return ICA.bank.filter(function(q){ return q.lesson === lessonId; }); };
 ICA.unitLessons = function(uid){ var u = ICA.unitById[uid]; return u ? u.lessons : []; };
 
+/* ---------- only what the page needs (Dec 2026): the title list first, then each unit when it is opened ----------
+   ICA.loadPart(base, files, done): tracks, the title list (data/units-index.js) and "files"; units are stand-ins with titles only (stub:true).
+   ICA.need(unit ids, done, more): loads the real units, with the words they borrow from other units; done(true/false).
+   With the switch off, or if the title list can't load, everything loads as before and ICA.need has nothing to do.
+   The Arcade, Codex, Reader and Printer still use ICA.loadAll. tools/build_index.js makes the files. */
+ICA.fast = (function(){ try { var m = location.search.match(/[?&]fast=([01])/); if (m) localStorage.setItem("itchick-fast", m[1]); return localStorage.getItem("itchick-fast") === "1"; } catch(e){ return false; } })();
+var STUBQ = {}, BTASK = {}, GOT = {};
+ICA.addIndex = function(list){ list.forEach(function(x){
+  if (ICA.hiddenTracks[x.track] || ICA.unitById[x.id]) return;
+  var u = {id:x.id, track:x.track, n:x.n, title:x.title, icon:x.icon, blurb:x.blurb, optional:x.optional, cpCount:x.cp, stub:true};
+  u.lessons = x.lessons.map(function(a, i){ return ICA.lessons[a[0]] = {id:a[0], title:a[1], minutes:a[2], unit:x.id, n:i+1, stub:true}; });
+  STUBQ[x.id] = {r:x.q, w:x.w || 1}; ICA.units.push(u); ICA.unitById[x.id] = u; }); };
+ICA.addBorrowed = function(b){
+  (b.terms || []).forEach(function(t){ if (!ICA.terms[t.id]) ICA.terms[t.id] = t; });
+  (b.codex || []).forEach(function(e){ if (!ICA.codex[e.id]) ICA.codex[e.id] = e; });
+  for (var k in b.tasks || {}) BTASK[k] = b.tasks[k]; REG++; };
+ICA.cpCount = function(uid){ var u = ICA.unitById[uid]; return !u ? 0 : u.stub ? u.cpCount : ICA.checkpointQs(uid).length; };
+/* is this a flashcard of a question that still exists? */
+ICA.hasCard = function(id){ if (ICA.bankById[id]) return true; var m = /^(.+)-q(\d+)$/.exec(id); var s = m && STUBQ[m[1]], x = m ? String(+m[2]) : ""; if (!s) return false;
+  while (x.length < s.w) x = "0" + x;   /* q01, not q1 */
+  return x === m[2] && s.r.some(function(r){ return +x >= r[0] && +x <= r[1]; }); };
+function getFile(f){   /* one data file, once; a failed one can be asked for again */
+  return GOT[f] || (GOT[f] = new Promise(function(ok){ var s = document.createElement("script"); s.async = false; s.src = ICA.base + "data/" + f + ".js?v=" + ICA.dataV("data/" + f + ".js");
+    s.onload = function(){ ok(true); }; s.onerror = function(){ delete GOT[f]; ok(false); }; document.head.appendChild(s); })); }
+function waitScreen(pixel){ var ui = null, t = setTimeout(function(){ ui = ICA.loadingScreen(pixel); ui.querySelector("i").style.width = "60%"; }, 250);
+  return function(){ clearTimeout(t); if (ui && ui.parentNode) ui.parentNode.removeChild(ui); }; }
+function startSync(){
+  /* reload once if the sync brought in other data; the flag stays set through that reload so it can't loop */
+  var reloading = false;
+  if (ICA.syncOn()) ICA.syncNow({onChange:function(){ try { if (sessionStorage.getItem("itchick-synced-reload")) return; sessionStorage.setItem("itchick-synced-reload", "1"); } catch(e){} reloading = true; location.reload(); }}).then(function(){ if (!reloading) try { sessionStorage.removeItem("itchick-synced-reload"); } catch(e){} }).catch(function(){});
+}
+function sortUnits(){ ICA.units.sort(function(a,b){ var ta = ICA.tracks[a.track] ? ICA.tracks[a.track].n : 99, tb = ICA.tracks[b.track] ? ICA.tracks[b.track].n : 99; return ta - tb || a.n - b.n; }); }
+ICA.loadPart = function(base, files, done){
+  var C = window.ICA_CATALOG || {}; ICA.base = base;
+  if (!ICA.fast || !window.Promise || (ICA.preview && ((C.preview || []).length || (C.previewSwap || []).length))) return ICA.loadAll(base, done);
+  var end = waitScreen();
+  Promise.all(["tracks", "units-index"].concat(files).map(getFile)).then(function(r){
+    end();
+    if (!r[0] || !r[1] || !ICA.units.length){ ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; return ICA.loadAll(base, done); }
+    sortUnits(); done([]); startSync();
+    if (!window.ICA_AUDIO) getFile("audio-index").then(function(ok){ if (ok){ ICA.voiceScan(document.body); ICA.autoSay(); } });   /* big, and the page can show without it */
+  });
+};
+ICA.need = function(ids, done, more){
+  ids = ids.filter(function(id){ return (ICA.unitById[id] || {}).stub; });
+  var fs = [].concat(ids, ids.map(function(id){ return "borrow/" + id; }), ICA.units.some(function(u){ return u.stub; }) ? more || [] : []);
+  if (!fs.length) return done(true);
+  var end = waitScreen();
+  Promise.all(fs.map(getFile)).then(function(){ end(); done(ids.every(function(id){ return !ICA.unitById[id].stub; })); });
+};
+/* quietly bring a unit to the phone before it's opened (not when the phone asks to save data) */
+ICA.soon = function(uid){ var u = ICA.unitById[uid], n = navigator.connection || {}; if (!u || !u.stub || n.saveData || !window.fetch) return;
+  setTimeout(function(){ [uid, "borrow/" + uid].forEach(function(f){ if (!GOT[f]) fetch(ICA.base + "data/" + f + ".js?v=" + ICA.dataV("data/" + f + ".js"), {priority:"low"}).catch(function(){}); }); }, 1500); };
+
 /* ---------- loading data files listed in the catalog ---------- */
 /* capstones (Pass 25): one project per track, data/capstones.js; progress lives in lessonState(c.id) like a lesson's Apply */
 ICA.capstones = {};
@@ -61,11 +118,9 @@ ICA.loadAll = function(base, done, opt){
   var showT = setTimeout(function(){ if (!finished) ui = ICA.loadingScreen(opt.pixel); upd(); }, 250);
   function upd(){ if (!ui) return; ui.querySelector("i").style.width = Math.round(100*n/total) + "%"; ui.querySelector(".lc").textContent = n + " / " + total; }
   function one(){ n++; upd(); if (n >= total && !finished){ finished = true; clearTimeout(showT);
-    ICA.units.sort(function(a,b){ var ta = ICA.tracks[a.track] ? ICA.tracks[a.track].n : 99, tb = ICA.tracks[b.track] ? ICA.tracks[b.track].n : 99; return ta - tb || a.n - b.n; });
+    sortUnits();
     done(failed);
-    /* reload once if the sync brought in other data; the flag stays set through that reload so it can't loop */
-    var reloading = false;
-    if (ICA.syncOn()) ICA.syncNow({onChange:function(){ try { if (sessionStorage.getItem("itchick-synced-reload")) return; sessionStorage.setItem("itchick-synced-reload", "1"); } catch(e){} reloading = true; location.reload(); }}).then(function(){ if (!reloading) try { sessionStorage.removeItem("itchick-synced-reload"); } catch(e){} }).catch(function(){});
+    startSync();
     if (ui){ ui.classList.add("out"); setTimeout(function(){ if (ui.parentNode) ui.parentNode.removeChild(ui); }, 260); } } }
   /* all files download at once; async=false keeps them running in list order */
   files.forEach(function(f){
@@ -706,12 +761,13 @@ function speakLink(b){
    and for compare: the place of the starting task (cw). Lessons found by the block object itself, then by task id. */
 var DLX = {n:-1, blk:null, task:{}};
 function dlIndex(){
-  var ids = Object.keys(ICA.lessons); if (ids.length === DLX.n) return DLX;
-  DLX = {n:ids.length, blk:typeof WeakMap === "function" ? new WeakMap() : null, task:{}};
+  var ids = Object.keys(ICA.lessons); if (REG === DLX.n) return DLX;
+  DLX = {n:REG, blk:typeof WeakMap === "function" ? new WeakMap() : null, task:{}};
   ids.forEach(function(id){ var l = ICA.lessons[id];
     (function walk(o, d){ if (!o || typeof o !== "object" || d > 8) return;
       if (o.lab === "design" || o.lab === "write"){ if (DLX.blk) DLX.blk.set(o, l); if (o.task && !DLX.task[o.task]) DLX.task[o.task] = l; return; }
       for (var k in o) if (o.hasOwnProperty(k) && o[k] && typeof o[k] === "object") walk(o[k], d + 1); })(l.learn, 0); });
+  Object.keys(BTASK).forEach(function(t){ var l = ICA.unitLessons(BTASK[t][0])[BTASK[t][1] - 1]; if (l) DLX.task[t] = l; });
   return DLX;
 }
 function lessonPlace(l){ var u = l && ICA.unitById[l.unit]; return u && l.n ? "Unit " + u.n + " · Lesson " + l.n : ""; }

@@ -24,10 +24,10 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/catalog.js?v=v311"></script>
-<script src="../shared/engine.js?v=v311"></script>
-<script src="../shared/music.js?v=v311"></script>
-<script src="../shared/score.js?v=v311"></script>
+<script src="../shared/catalog.js?v=v312"></script>
+<script src="../shared/engine.js?v=v312"></script>
+<script src="../shared/music.js?v=v312"></script>
+<script src="../shared/score.js?v=v312"></script>
 <script src="../shared/theme.js?v=31a477f9"></script>
 <script src="../shared/prizes.js?v=6f738700"></script>
 <script src="props.js?v=5bc213e6"></script>
@@ -160,7 +160,7 @@ function track(id){
   if (id === "e3" && storyList().length) h += '<a class="tile storytile" href="#story"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Kamome House: the story so far</span><span class="st">One short, optional episode per unit, written by Mugi. '+storyList().filter(function(e){ return storyRead(e.unit); }).length+' of '+storyList().length+' read.</span></span></a>';
   if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html"><span class="ic" aria-hidden="true">📝</span><span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
   if (id === "t2") h += '<a class="tile" href="../labs/chick.html"><span class="ic" aria-hidden="true">🐥</span><span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
-  if (units.length && ICA.checkpointQs(units[0].id).length) h += placeTile(id);
+  if (units.length && ICA.cpCount(units[0].id)) h += placeTile(id);
   var pl = placed(id), outN = pl && pl.tested ? pl.n : 0;
   var G = t.groups || [], gi = function(u){ for (var i = 0; i < G.length; i++) if (u.n >= G[i].from && u.n <= G[i].to) return i; return -1; }, lastG = -2;
   if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+'</h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span>'+(u.optional ? '<span class="st"><b>Optional</b>: you can finish the course without it</span>' : '')+'<span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
@@ -203,8 +203,14 @@ app.addEventListener("click", function(e){
 });
 function placeLabel(tid){ return PLACE_LANG[tid] ? "Placement exam" : "Placement quiz"; }
 function placed(tid){ var p = (ICA.load().placed || {})[tid]; return p || null; }
+function placeCount(tid){   /* how many questions placeSteps would ask, without needing the questions */
+  var us = placeUnits(tid), per = PLACE_LANG[tid], n = 0, k;
+  if (per) us.forEach(function(u){ n += Math.min(per, ICA.cpCount(u.id)); });
+  else for (k = 0; k < us.length; k += us.length > 15 ? 2 : 1) n += Math.min(1, ICA.cpCount(us[k].id));
+  return n;
+}
 function placeTile(tid){
-  var p = placed(tid), n = placeSteps(tid).reduce(function(a, s){ return a + s.qs.length; }, 0), u = p && ICA.unitById[p.start];
+  var p = placed(tid), n = placeCount(tid), u = p && ICA.unitById[p.start];
   return '<a class="tile" href="#place-'+tid+'"><span class="ic" aria-hidden="true">🧭</span><span class="tx"><span class="tt">'+placeLabel(tid)+': where should I start?</span><span class="st">'+
     (p && u ? 'Your result: start at Unit '+u.n+'. Take it again any time.' : 'About '+n+' questions, easy to hard. It suggests a starting unit, so you can skip what you already know.')+'</span></span></a>';
 }
@@ -814,7 +820,26 @@ function story(uid, draft){
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ storyText(root); });
 }
 
+/* what a page needs before it can show: its unit, or a whole track for a placement test */
+function needs(h){
+  var u = ICA.unitById[h.replace(/-cp$/, "")] || (ICA.lessons[h] && ICA.unitById[ICA.lessons[h].unit]), c = capById(h);
+  if (u) return {units:[u.id], more:["reader-index"], soon:u};
+  if (/^place-/.test(h)) return {units:placeUnits(h.slice(6)).map(function(x){ return x.id; })};
+  var ep = /^story-([a-z]\d+u\d+)/.exec(h); if (ep && ICA.unitById[ep[1]]) return {units:[ep[1]]};   /* an episode offers its unit's checkpoint */
+  return {units:[], more:c ? ["borrow/cap-" + c.track] : []};
+}
 function route(){
+  var h = location.hash.slice(1), n = needs(h), here = location.hash;
+  app.inert = true;
+  ICA.need(n.units, function(ok){
+    if (location.hash !== here) return;   /* the learner has gone somewhere else meanwhile */
+    app.inert = false;
+    if (!ok){ setTitle("Courses"); app.innerHTML = '<div class="card stack"><h2>This page didn’t load</h2><p>Check your internet connection, then try again.</p><div class="row"><button class="btn primary" id="again">Try again</button><a class="btn" href="#">All courses</a></div></div>'; document.getElementById("again").onclick = route; return; }
+    show();
+    if (n.soon){ var us = placeUnits(n.soon.track), nx = us[us.indexOf(ICA.unitById[n.soon.id]) + 1]; if (nx) ICA.soon(nx.id); }
+  }, n.more);
+}
+function show(){
   ICA.quickExit(false); ICA.closePop(); ICA.closeSheet();
   var h = location.hash.slice(1);
   if (!h) home();
@@ -832,7 +857,7 @@ function route(){
 bar = ICA.topbar("Courses");
 /* a link without "#" (some apps drop or encode it): ?go=h1u11-l3, or ...%23h1u11-l3 */
 if (location.hash.length < 2){ var goM = /(?:[?&]go=|%23)([a-z0-9-]+)/.exec(location.search); if (goM) history.replaceState(null, "", location.pathname + "#" + goM[1]); }
-ICA.loadAll("../", function(failed){
+ICA.loadPart("../", ["books", "audio-listen", "listen-credits", "capstones"], function(failed){
   if (failed.length) console.warn("Missing data files", failed);
   window.addEventListener("hashchange", route);
   route();

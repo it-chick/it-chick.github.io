@@ -1,0 +1,1 @@
+ICA.addBorrowed({"terms":[{"id":"time-use-survey","term":"Time-use survey","def":"A survey in which people record how they spend their time over a day, used to measure unpaid work.","codex":"unpaid-care-work","unit":"e4u18"}],"codex":[{"id":"unpaid-care-work","title":"Unpaid care work","unit":"e4u18"}]});
