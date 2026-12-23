@@ -1,0 +1,2 @@
+ICA.addBorrowed({"codex":[{"id":"automation-bias-explained","title":"Automation bias: why we trust the screen","unit":"t5u3"},{"id":"testing-an-ai-tool","title":"Testing an AI tool","unit":"t5u6"},{"id":"what-not-to-paste","title":"What not to paste into an AI tool","unit":"t5u4"}]});
+ICA.addCodexInfo({"responsible-ai-workflow":{"k":["ai-workflow","guardrail","human-checkpoint","failure-plan","ai-task-card","ai-dry-run"],"b":["t5u6-l1","t5u7-l1","t5u7-l2","t5u7-l3","t5u7-l4"]}});

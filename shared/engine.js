@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v319";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v320";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -53,7 +53,7 @@ ICA.unitLessons = function(uid){ var u = ICA.unitById[uid]; return u ? u.lessons
    ICA.loadPart(base, files, done): tracks, the title list (data/units-index.js) and "files"; units are stand-ins with titles only (stub:true).
    ICA.need(unit ids, done, more): loads the real units, with the words they borrow from other units; done(true/false).
    With the switch off, or if the title list can't load, everything loads as before and ICA.need has nothing to do.
-   The Arcade, Codex, Reader and Printer still use ICA.loadAll. tools/build_index.js makes the files. */
+   The Arcade still uses ICA.loadAll. tools/build_index.js makes the files. */
 ICA.fast = (function(){ try { var m = location.search.match(/[?&]fast=([01])/); if (m) localStorage.setItem("itchick-fast", m[1]); return localStorage.getItem("itchick-fast") !== "0"; } catch(e){ return true; } })();   /* on for everyone since v313; ?fast=0 is the way back */
 var STUBQ = {}, BTASK = {}, GOT = {};
 ICA.addIndex = function(list){ list.forEach(function(x){
@@ -99,6 +99,20 @@ ICA.need = function(ids, done, more){
   var end = waitScreen();
   Promise.all(fs.map(getFile)).then(function(){ end(); done(ids.every(function(id){ return !ICA.unitById[id].stub; })); });
 };
+/* for the Codex, Reader and Printer (step 3) */
+ICA.partial = function(){ return ICA.units.some(function(u){ return u.stub; }); };
+ICA.getData = function(files, done){ Promise.all(files.map(getFile)).then(function(r){ done(r.every(Boolean)); }); };   /* without the waiting screen */
+ICA.codexText = {}; ICA.codexInfo = {}; ICA.hasGlossary = false;
+ICA.addCodexIndex = function(list){ list.forEach(function(e){ if (ICA.unitById[e.unit] && !ICA.codex[e.id]){ e.stub = true; ICA.codex[e.id] = e; } }); };
+ICA.addCodexText = function(m){ for (var k in m) ICA.codexText[k] = m[k]; };
+ICA.addCodexInfo = function(m){ for (var k in m) ICA.codexInfo[k] = m[k]; };
+ICA.addGlossary = function(list){ var had = ICA.terms; ICA.terms = {}; list.forEach(function(t){ if (ICA.unitById[t.unit]) ICA.terms[t.id] = had[t.id] || t; }); ICA.hasGlossary = true; };
+/* {book: {track: lessons that use it}} */
+ICA.bookUse = function(){
+  if (window.ICA_BOOKUSE) return window.ICA_BOOKUSE;
+  var use = {}; Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], u = ICA.unitById[l.unit]; if (u) (l.read || []).forEach(function(r){ if (!r || !r.book) return; var m = use[r.book] = use[r.book] || {}; m[u.track] = (m[u.track] || 0) + 1; }); });
+  return use; };
+ICA.failCard = function(back, label){ return '<div class="card stack"><h2>This page didn’t load</h2><p>Check your internet connection, then try again.</p><div class="row"><button type="button" class="btn primary" data-again>Try again</button>'+(back ? '<a class="btn" href="'+back+'">'+ICA.esc(label)+'</a>' : '')+'</div></div>'; };
 /* quietly bring a unit to the phone before it's opened (not when the phone asks to save data) */
 ICA.soon = function(uid){ var u = ICA.unitById[uid], n = navigator.connection || {}; if (!u || !u.stub || n.saveData || !window.fetch) return;
   setTimeout(function(){ [uid, "borrow/" + uid].forEach(function(f){ if (!GOT[f]) fetch(ICA.base + "data/" + f + ".js?v=" + ICA.dataV("data/" + f + ".js"), {priority:"low"}).catch(function(){}); }); }, 1500); };

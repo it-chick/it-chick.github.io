@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/catalog.js?v=v319"></script>
-<script src="../shared/engine.js?v=v319"></script>
+<script src="../shared/catalog.js?v=v320"></script>
+<script src="../shared/engine.js?v=v320"></script>
 <script src="../shared/readaloud.js?v=634fd779"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
@@ -245,14 +245,12 @@ function groupOfTrack(t){ for (var i = 0; i < groups().length; i++) if (groups()
 var LIBDATA = null;
 function libData(){
   if (LIBDATA) return LIBDATA;
-  var use = {}, order = trackOrder(), idx = window.ICA_READIDX || {};
-  Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], u = ICA.unitById[l.unit]; if (!u || !ICA.tracks[u.track]) return;
-    (l.read || []).forEach(function(r){ if (!r || !r.book) return; var m = use[r.book] = use[r.book] || {}; m[u.track] = (m[u.track] || 0) + 1; }); });
+  var use = ICA.bookUse(), order = trackOrder(), idx = window.ICA_READIDX || {};
   function shortLic(t){ return String(t || "").replace(/Creative Commons Attribution/i, "CC BY").replace(/-NonCommercial/i, "-NC").replace(/-ShareAlike/i, "-SA").replace(/-NoDerivatives/i, "-ND").replace(/\s*International$/i, ""); }
   var ids = Object.keys(idx).concat(Object.keys(ICA.books).filter(function(id){ return !idx[id]; }));
   var list = ids.map(function(id){
     var r = idx[id], b = ICA.books[id] || {}, m = use[id] || {};
-    var ts = Object.keys(m).sort(function(x, y){ return m[y] - m[x] || order.indexOf(x) - order.indexOf(y); });
+    var ts = Object.keys(m).filter(function(t){ return ICA.tracks[t]; }).sort(function(x, y){ return m[y] - m[x] || order.indexOf(x) - order.indexOf(y); });
     var main = ts[0] || "", tracks = ts.filter(function(t, i){ return i === 0 || m[t] >= 2; });
     var o = {id:id, here:!!r, title:(r && r.title) || b.title || id, by:b.by || "", lic:b.lic || shortLic(r && r.lic), chs:r ? r.chs.length : 0, url:b.url || (r && r.home) || "", fmt:b.fmt || "", main:main, tracks:tracks, n:m[main] || 0};
     o.key = norm(o.title + " " + o.by + " " + tracks.map(function(t){ return ICA.tracks[t].name; }).join(" "));
@@ -409,7 +407,7 @@ window.addEventListener("beforeprint", function(){ ICA.$$(".rd details").forEach
 window.addEventListener("afterprint", function(){ ICA.$$(".rd details").forEach(function(d){ d.open = d.getAttribute("data-was") === "1"; }); });
 bar = ICA.topbar("Reader");
 applySize(); applyEink();
-ICA.loadAll("../", function(){ window.addEventListener("hashchange", route); route(); });
+ICA.loadPart("../", ["books", "reader-index", "book-use", "audio-listen", "listen-credits"], function(){ window.addEventListener("hashchange", route); route(); });
 })();
 </script>
 </body>

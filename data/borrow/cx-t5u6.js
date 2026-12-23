@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"testing-an-ai-tool":{"k":["fair-test-ai","ai-pass-bar"],"b":["t5u1-l5","t5u6-l1","t5u7-l4","t6u4-l5","t2u13-l8"]},"hidden-costs-of-ai":{"k":["total-cost-ownership","vendor-lock-in","ai-exit-plan"],"b":["t5u6-l2","t5u7-l4","t6u1-l6","t6u3-l3","t7u2-l3","t7u7-l7"]},"ai-decisions-about-people":{"k":["contestability"],"b":["t5u3-l5","t5u6-l4","t6u4-l2","t2u13-l6","t7u4-l6","t7u6-l2"]},"keeping-skills-with-ai":{"k":["deskilling","ai-free-practice"],"b":["t5u6-l5","t5u7-l2"]}});

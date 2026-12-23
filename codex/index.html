@@ -21,10 +21,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/catalog.js?v=v319"></script>
-<script src="../shared/engine.js?v=v319"></script>
-<script src="../shared/music.js?v=v319"></script>
-<script src="../shared/score.js?v=v319"></script>
+<script src="../shared/catalog.js?v=v320"></script>
+<script src="../shared/engine.js?v=v320"></script>
+<script src="../shared/music.js?v=v320"></script>
+<script src="../shared/score.js?v=v320"></script>
 <style>
 /* Codex (Dec 2026 phone redesign): an index of titles in collapsed course drawers, and one entry at a time.
    Phones show the index OR the entry; from 1000 px wide both sit side by side. Nothing sticky but the search box. */
@@ -185,8 +185,19 @@ function build(){
 function countTrack(t){ return (unitsOf[t] || []).reduce(function(n, u){ return n + byUnit[u.id].length; }, 0); }
 function inFilter(uid){ if (filt === "all") return true; var u = ICA.unitById[uid]; return !!u && u.track === filt; }
 function hl(text){ var t = q.trim(); if (!t) return esc(text); var i = norm(text).indexOf(norm(t)); if (i < 0) return esc(text); return esc(text.slice(0,i))+"<mark>"+esc(text.slice(i,i+t.length))+"</mark>"+esc(text.slice(i+t.length)); }
-function bodyOf(e){ return bodyCache[e.id] || (bodyCache[e.id] = norm(plain([e.levels.starter, e.levels.builder, e.levels.pro]) + " " + (e.summary || ""))); }
+function bodyOf(e){ if (e.stub || ICA.codexText[e.id]) return ICA.codexText[e.id] || ""; return bodyCache[e.id] || (bodyCache[e.id] = norm(plain([e.levels.starter, e.levels.builder, e.levels.pro]) + " " + (e.summary || ""))); }
 
+/* the entries' text for searching inside them: one file for each course, asked for when somebody searches (title matches show at once) */
+var textState = {};
+function wantText(){
+  if (!ICA.partial()) return "ready";
+  var ts = trackIds.filter(function(t){ return filt === "all" || filt === t; }), need = ts.filter(function(t){ return !textState[t]; });
+  need.forEach(function(t){ textState[t] = "loading"; });
+  if (need.length) ICA.getData(need.map(function(t){ return "cxtext/" + t; }), function(ok){
+    need.forEach(function(t){ textState[t] = ok ? "ready" : "failed"; }); if (view === "entries" && q.trim()) draw();
+    if (!ok) need.forEach(function(t){ textState[t] = ""; }); });   /* asked for again with the next search */
+  return ts.some(function(t){ return textState[t] === "loading"; }) ? "loading" : ts.some(function(t){ return textState[t] === "failed"; }) ? "failed" : "ready";
+}
 /* recently opened (this browser only) */
 function recent(){ try { return (JSON.parse(localStorage.getItem("itchick-codex-recent")) || []).filter(function(id){ return ICA.codex[id]; }); } catch(e){ return []; } }
 function remember(id){ try { var r = recent().filter(function(x){ return x !== id; }); r.unshift(id); localStorage.setItem("itchick-codex-recent", JSON.stringify(r.slice(0, 8))); } catch(e){} }
@@ -207,6 +218,7 @@ function shell(){
   idx = cx.querySelector(".cx-index"); read = cx.querySelector(".cx-read"); body = cx.querySelector("#cxbody");
   var inp = cx.querySelector("#q"), t = null;
   inp.addEventListener("input", function(){ clearTimeout(t); t = setTimeout(function(){ q = inp.value; limit = 40; if (cx.classList.contains("reading") && window.innerWidth < 1000) location.hash = view === "glossary" ? "glossary" : ""; draw(); keepTop(); }, 120); });
+  inp.addEventListener("focus", function(){ if (view === "entries") wantText(); });
   inp.addEventListener("keydown", function(e){ if (e.key === "Escape" && inp.value){ inp.value = ""; q = ""; draw(); } });
   /* lazy drawers: a course's units, and a unit's titles, are built when first opened */
   cx.addEventListener("toggle", function(e){
@@ -242,9 +254,11 @@ function draw(){
       var t = norm(e.title), aka = norm((e.aka || []).join(" | ")), tags = norm((e.tags || []).join(" "));
       var s = t.indexOf(nq) === 0 ? 5 : t.indexOf(nq) > -1 ? 4 : aka.indexOf(nq) > -1 ? 3 : tags.indexOf(nq) > -1 ? 2 : bodyOf(e).indexOf(nq) > -1 ? 1 : 0; return {e:e, s:s};
     }).filter(function(x){ return x.s; }).sort(function(a, b){ return b.s - a.s || (a.e.title.toLowerCase() < b.e.title.toLowerCase() ? -1 : 1); }).map(function(x){ return x.e; });
+    var ts0 = wantText(), more = ts0 === "ready" ? "" : '<p class="small muted" role="status">'+(ts0 === "loading" ? 'Looking inside the entries too…' : 'We couldn’t look inside the entries. Check your connection, then search again.')+'</p>';
     cnt.textContent = es.length + (es.length === 1 ? " entry" : " entries");
-    if (!es.length){ body.innerHTML = '<div class="empty"><b>Nothing matches “'+esc(q.trim())+'”'+(filt !== "all" ? ' in '+esc(ICA.tracks[filt].name) : '')+'.</b><span class="small muted">Try a shorter word'+(filt !== "all" ? ', choose All courses' : '')+', or look in the Glossary.</span><div class="row">'+(filt !== "all" ? '<button class="btn small" data-f="all">Search all courses</button>' : '')+'<button class="btn small" data-view="glossary">Look in the Glossary</button></div></div>'; return; }
-    body.innerHTML = '<div class="cx-card"><ul class="cx-list">'+es.slice(0, limit).map(function(e){ return row(e, (trackOf(e.unit) || {}).name + " · " + unitName(e.unit)); }).join("")+'</ul></div>'+
+    if (!es.length && ts0 === "loading"){ body.innerHTML = more; return; }
+    if (!es.length){ body.innerHTML = '<div class="empty"><b>Nothing matches “'+esc(q.trim())+'”'+(filt !== "all" ? ' in '+esc(ICA.tracks[filt].name) : '')+'.</b><span class="small muted">Try a shorter word'+(filt !== "all" ? ', choose All courses' : '')+', or look in the Glossary.</span><div class="row">'+(filt !== "all" ? '<button class="btn small" data-f="all">Search all courses</button>' : '')+'<button class="btn small" data-view="glossary">Look in the Glossary</button></div></div>' + more; return; }
+    body.innerHTML = more + '<div class="cx-card"><ul class="cx-list">'+es.slice(0, limit).map(function(e){ return row(e, (trackOf(e.unit) || {}).name + " · " + unitName(e.unit)); }).join("")+'</ul></div>'+
       (es.length > limit ? '<button class="btn small more" data-more>Show '+Math.min(40, es.length - limit)+' more</button>' : '');
     return;
   }
@@ -269,6 +283,11 @@ function draw(){
   body.innerHTML = h;
 }
 function glossary(nq, cnt){
+  if (ICA.partial() && !ICA.hasGlossary){
+    cnt.textContent = ""; body.innerHTML = '<p class="small muted" role="status">Getting the glossary…</p>';
+    ICA.getData(["glossary"], function(ok){ if (view !== "glossary") return; if (ok) draw(); else { body.innerHTML = ICA.failCard(); body.querySelector("[data-again]").onclick = draw; } });
+    return;
+  }
   var ts = Object.keys(ICA.terms).map(function(k){ return ICA.terms[k]; }).filter(function(t){ return inFilter(t.unit); });
   var L = function(t){ var c = norm(t.term.replace(/[*`\[\]]/g, "")).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
   var letters = {}; ts.forEach(function(t){ letters[L(t)] = 1; });
@@ -296,17 +315,19 @@ function revealUnit(uid){
 /* ---------- one entry ---------- */
 var lessonText = null;
 function backlinks(e){
+  if (ICA.codexInfo[e.id]) return ICA.codexInfo[e.id].b.map(function(id){ return ICA.lessons[id]; }).filter(Boolean);
   var termIds = Object.keys(ICA.terms).filter(function(t){ return ICA.terms[t].codex === e.id; }), hits = [];
   if (!lessonText) { lessonText = {}; Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k]; lessonText[k] = JSON.stringify([l.learn, l.try]); }); }
   Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], s = lessonText[k]; if (s.indexOf("{{"+e.id) > -1 || termIds.some(function(t){ return s.indexOf("[["+t) > -1; })) hits.push(l); });
   return hits;
 }
 function entry(id){
+  build();   /* an entry opened by its link comes before the index is drawn: Previous, Next and "Entry 3 of 8" need the lists */
   var e = ICA.codex[id], tr = trackOf(e.unit), lv = ICA.load().settings.level || "starter";
   if (!e.levels[lv]) lv = "starter";
   setTitle(e.exit ? "Codex" : e.title); if (!e.exit) remember(id); ICA.quickExit(!!e.exit);
-  var sib = byUnit[e.unit] || [e], i = sib.indexOf(e), prev = sib[i-1], next = sib[i+1];
-  var terms = Object.keys(ICA.terms).filter(function(t){ return ICA.terms[t].codex === id; }).map(function(t){ return ICA.terms[t]; });
+  var sib = byUnit[e.unit] || [e], i = sib.findIndex(function(x){ return x.id === id; }), prev = sib[i-1], next = sib[i+1];
+  var terms = (ICA.codexInfo[id] ? ICA.codexInfo[id].k.filter(function(t){ return ICA.terms[t]; }) : Object.keys(ICA.terms).filter(function(t){ return ICA.terms[t].codex === id; })).map(function(t){ return ICA.terms[t]; });
   var bl = backlinks(e);
   var h = '<div class="ebar"><button type="button" class="btn small toindex" data-back>‹ Codex index</button>'+(backLesson() ? '<a class="btn small ghost" href="'+esc(backLesson())+'">‹ Back to your lesson</a>' : '')+'</div>'+
     '<header class="ehead"><button type="button" class="where" data-unit="'+e.unit+'" style="--sp:var(--'+({t1:"rose",t2:"lupine",t3:"gold",t4:"sage",a1:"mauve",d1:"sage"}[spine(tr)] || "soft")+')"><span class="dot" aria-hidden="true"></span>'+esc((tr ? tr.name + " · " : "") + unitName(e.unit))+'</button>'+
@@ -343,10 +364,22 @@ app.addEventListener("click", function(ev){
   if ((t = ev.target.closest("[data-lv]"))){ var lv = t.getAttribute("data-lv"), en = ICA.codex[cur]; if (!en) return; ICA.load().settings.level = lv; ICA.save(); ICA.$$("[data-lv]", read).forEach(function(b){ var on = b === t ? "true" : "false"; b.setAttribute("aria-pressed", on); b.setAttribute("aria-selected", on); }); read.querySelector("#lvbody").innerHTML = ICA.blocks(en.levels[lv]); read.querySelector("#lvhint").textContent = LV.filter(function(L){ return L[0]===lv; })[0][2]; return; }
   if ((t = ev.target.closest("[data-report]"))){ ICA.report(t.getAttribute("data-report")); return; }
 });
-var lastHref = null, booted = false;
+var lastHref = null, booted = false, noGloss = false;
 function go(hash){ history.pushState(null, "", location.pathname + location.search + (hash ? "#" + hash : "")); route(); }
 function route(){
   if (location.href === lastHref) return; lastHref = location.href;
+  var here = location.href, want = decodeURIComponent(location.hash.slice(1)), en = ICA.codex[want];
+  function again(){ if (location.href === here){ lastHref = null; route(); } }
+  if (/^term-/.test(want) && ICA.partial() && !ICA.hasGlossary && !noGloss){ ICA.getData(["glossary"], function(ok){ if (!ok) noGloss = true; again(); noGloss = false; }); return; }
+  if (en && en.stub){   /* an entry comes with its unit */
+    ICA.need([en.unit], function(ok){
+      if (location.href !== here) return;
+      if (ok) return again();
+      cx.classList.add("reading"); cur = want; setTitle(en.title); read.innerHTML = '<div class="ebar"><button type="button" class="btn small toindex" data-back>‹ Codex index</button></div>' + ICA.failCard();
+      read.querySelector("[data-again]").onclick = again; if (!body.innerHTML) draw(); window.scrollTo(0, 0);
+    }, ["borrow/cx-" + en.unit]);
+    return;
+  }
   ICA.quickExit(false);
   ICA.closePop();
   var h = decodeURIComponent(location.hash.slice(1)), wasReading = cx.classList.contains("reading"), wide = window.innerWidth >= 1000;
@@ -371,7 +404,7 @@ function route(){
   listY = 0;
 }
 bar = ICA.topbar("Codex");
-ICA.loadAll("../", function(){
+ICA.loadPart("../", ["codex-index", "books", "audio-listen", "listen-credits"], function(){
   shell();
   /* links to entries inside the Codex: one history step each, so the phone's Back button returns to the same place */
   document.addEventListener("click", function(ev){ var a = ev.target.closest && ev.target.closest('a[href^="#"]'); if (!a || ev.defaultPrevented || ev.metaKey || ev.ctrlKey || ev.shiftKey) return; var id = a.getAttribute("href").slice(1); if (ICA.codex[id]){ ev.preventDefault(); if (location.hash.slice(1) !== id) go(id); } });

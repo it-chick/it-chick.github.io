@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"life-gluten-dough":{"k":["life-gluten","life-hydration","life-windowpane"],"b":["h1u5-l1"]},"life-leaveners":{"k":["life-proofing","life-leavening","life-sourdough-starter","life-baking-soda","life-baking-powder","life-oven-spring"],"b":["h1u5-l2"]},"life-bakers-math":{"k":["life-bakers-percentage","life-scaling-factor","life-tare"],"b":["h1u5-l4"]},"life-simple-bread":{"k":[],"b":[]},"life-baking-fixes":{"k":["life-crumb","life-creaming"],"b":["h1u5-l2","h1u5-l3"]}});

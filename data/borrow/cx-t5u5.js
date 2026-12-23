@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"ai-meeting-notes-to-actions":{"k":["ai-two-way-check"],"b":["t5u5-l1"]},"comparing-options-with-ai":{"k":["comparison-criteria","ai-like-for-like"],"b":["t5u5-l2"]},"ai-summaries-exceptions":{"k":["exception-clause","ai-exceptions-test"],"b":["t5u3-l4","t5u5-l3","t5u7-l3"]},"ai-reusable-templates":{"k":["reusable-template","ai-request-template"],"b":["t5u5-l6","t5u7-l1"]},"ai-across-languages":{"k":["post-editing","pivot-translation"],"b":["t5u5-l7","e3u12-l6","w1u8-l2"]}});

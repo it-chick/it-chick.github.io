@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"music-keyboard-map":{"k":["music-pitch","music-octave","music-middle-c","music-keyboard-pattern"],"b":["m1u1-l2","m1u1-l3","m1u3-l1","m1u3-l2","m1u3-l3","m1u6-l1"]},"music-note-names-world":{"k":["music-note-names"],"b":[]},"music-reading-staff":{"k":["music-staff","music-treble-clef","music-ledger-line","music-bass-clef","music-grand-staff"],"b":["m1u3-l3","m1u3-l5"]},"music-sharps-flats":{"k":["music-sharp","music-flat","music-natural"],"b":["m1u3-l6","m1u4-l1","m1u4-l4"]}});

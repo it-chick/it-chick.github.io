@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"app-ai-brief":{"k":["app-ai-brief-term","app-ai-never-list"],"b":["t5u7-l5","t2u13-l2"]},"app-ai-change-review":{"k":["app-ai-changed-test"],"b":[]},"app-ai-stranger-test":{"k":["app-ai-regression-check"],"b":["t2u13-l5"]},"app-ai-when-stuck":{"k":["app-ai-last-good","app-ai-circle","app-ai-fresh-start"],"b":["t2u13-l3","t2u13-l7"]},"app-ai-ask-expert":{"k":["app-ai-hidden-request"],"b":[]}});

@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"life-hand-stitches":{"k":["life-quilters-knot","life-running-stitch","life-backstitch","life-slip-stitch","life-blanket-stitch"],"b":["h1u10-l1","h1u10-l2","h1u15-l5"]},"life-quick-repairs":{"k":["life-thread-shank","life-hem"],"b":["h1u10-l3"]},"life-visible-mending-codex":{"k":["life-visible-mending","life-darning","life-sashiko","life-boro"],"b":["h1u10-l4"]},"life-sewing-machine":{"k":["life-bobbin","life-presser-foot","life-seam-allowance","life-grainline"],"b":["h1u10-l5"]}});

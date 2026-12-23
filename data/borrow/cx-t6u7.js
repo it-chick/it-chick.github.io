@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"it-help-desk-work":{"k":["it-help-desk","it-service-request","it-ticket-priority"],"b":["t6u7-l1"]},"it-diagnostic-questions":{"k":["it-steps-to-reproduce","it-scope","it-false-friend-word"],"b":["t6u7-l3","t6u8-l1"]},"it-fix-notes-handover":{"k":["it-fix-note"],"b":["t6u7-l5"]},"it-support-privacy":{"k":["it-need-to-know","it-access-log"],"b":["t6u7-l6","t6u8-l2"]},"it-jobs-and-paths":{"k":["it-job-openings"],"b":[]}});

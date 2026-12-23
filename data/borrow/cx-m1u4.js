@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"music-scales-steps":{"k":["music-half-step","music-whole-step","music-scale","music-major-scale","music-minor-scale"],"b":["m1u4-l1","m1u4-l2","m1u4-l3","m1u5-l1","m1u5-l2","m1u6-l2","m1u7-l1"]},"music-key-signatures":{"k":["music-key","music-key-signature","music-transpose"],"b":["m1u4-l2","m1u4-l4","m1u4-l7","m1u5-l2","m1u7-l1"]},"music-intervals":{"k":["music-interval"],"b":["m1u4-l5"]}});

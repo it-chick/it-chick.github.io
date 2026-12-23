@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"tense-and-time-english":{"k":["hew-tense","hew-past-tense"],"b":["e5u7-l1","w1u13-l3"]},"aspect-progressive-stative-english":{"k":["hew-aspect","hew-progressive","hew-stative-verb","hew-dynamic-verb"],"b":["e5u7-l2"]},"perfect-present-perfect-english":{"k":["hew-perfect","hew-past-participle","hew-reference-time"],"b":["e5u7-l3","w1u2-l2"]},"future-forms-english":{"k":["hew-future-time","hew-time-clause"],"b":[]},"tense-aspect-japanese-english":{"k":["hew-resultant-state"],"b":[]}});

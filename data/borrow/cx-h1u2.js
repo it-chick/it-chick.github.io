@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"life-healthy-home":{"k":["life-cross-ventilation"],"b":["h1u2-l1"]},"life-small-space":{"k":["life-clear-path","life-anti-tip","life-floor-plan"],"b":["h1u2-l2","h1u2-l6","h1u15-l2"]},"life-safe-cleaning":{"k":["life-disinfect","life-contact-time","life-poison-center"],"b":["h1u2-l3","h1u9-l5","h1u9-l6"]},"life-damp-mold":{"k":["life-condensation","life-relative-humidity","life-pest-proofing"],"b":["h1u2-l4","h1u9-l5","h1u15-l2"]},"life-simple-repairs":{"k":["life-shutoff-valve"],"b":["h1u2-l5"]}});

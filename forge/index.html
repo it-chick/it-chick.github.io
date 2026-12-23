@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/catalog.js?v=v319"></script>
-<script src="../shared/engine.js?v=v319"></script>
+<script src="../shared/catalog.js?v=v320"></script>
+<script src="../shared/engine.js?v=v320"></script>
 <style>
 .kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
 .kind{display:grid;gap:4px;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:12px;color:var(--ink)}
@@ -250,8 +250,7 @@ function docReading(u){
 /* Pick a subject (chips), then one of its units, then a lesson. The choice is remembered (settings.printPick). */
 /* the Textbooks picker, grouped by the course whose lessons cite each book most (the same order as the courses above) */
 function bookOpts(RI, ids){
-  var use = {}, order = ICA.trackOrder ? ICA.trackOrder() : Object.keys(ICA.tracks).sort(function(a, b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
-  Object.keys(ICA.lessons).forEach(function(k){ var l = ICA.lessons[k], u = ICA.unitById[l.unit]; if (!u) return; (l.read || []).forEach(function(r){ if (r && RI[r.book]){ var m = use[r.book] = use[r.book] || {}; m[u.track] = (m[u.track] || 0) + 1; } }); });
+  var use = ICA.bookUse(), order = ICA.trackOrder ? ICA.trackOrder() : Object.keys(ICA.tracks).sort(function(a, b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
   var by = {}, rest = [];
   ids.forEach(function(id){ var m = use[id] || {}, t = Object.keys(m).sort(function(x, y){ return m[y] - m[x] || order.indexOf(x) - order.indexOf(y); })[0]; if (t && ICA.tracks[t]) (by[t] = by[t] || []).push(id); else rest.push(id); });
   function opt(id){ return '<option value="'+id+'">'+esc(RI[id].title || id)+'</option>'; }
@@ -281,7 +280,7 @@ function home(){
     if (pk.unit && ICA.unitById[pk.unit] && ICA.unitById[pk.unit].track === tid) us.value = pk.unit;
     fillLessons();
   }
-  function fillLessons(){ var u = ICA.unitById[us.value]; ls.innerHTML = u.lessons.map(function(l){ return '<option value="'+l.id+'">'+l.n+'. '+esc(l.title)+'</option>'; }).join("")+(u.checkpoint ? '<option value="cp">Unit checkpoint (quiz only)</option>' : ''); if (pk.lesson && ls.querySelector('option[value="'+pk.lesson+'"]')) ls.value = pk.lesson; }
+  function fillLessons(){ var u = ICA.unitById[us.value]; ls.innerHTML = u.lessons.map(function(l){ return '<option value="'+l.id+'">'+l.n+'. '+esc(l.title)+'</option>'; }).join("")+(u.checkpoint || u.cpCount ? '<option value="cp">Unit checkpoint (quiz only)</option>' : ''); if (pk.lesson && ls.querySelector('option[value="'+pk.lesson+'"]')) ls.value = pk.lesson; }
   function remember(){ st.settings.printPick = pk = {track:tid, unit:us.value, lesson:ls.value}; ICA.save(); }
   app.querySelector(".subj").addEventListener("click", function(e){ var b = e.target.closest("[data-track]"); if (!b) return; tid = b.getAttribute("data-track"); ICA.$$(".subj [data-track]").forEach(function(x){ x.setAttribute("aria-selected", x === b); }); pk = {}; fillUnits(); remember(); });
   us.addEventListener("change", function(){ pk.lesson = null; fillLessons(); remember(); });
@@ -295,6 +294,14 @@ function home(){
   }
 }
 function show(kind, uid, lid){
+  var tk = (ICA.unitById[uid] || {}).track, cap = kind === "capstone" && ICA.capstones[tk];
+  ICA.need(cap ? [] : [uid], function(ok){
+    if (ok) return paper(kind, uid, lid);
+    app.innerHTML = '<div class="stack"><div class="row"><button class="btn" data-back>← All printables</button></div>' + ICA.failCard() + '</div>';
+    app.querySelector("[data-again]").onclick = function(){ show(kind, uid, lid); };
+  }, cap ? ["borrow/cap-" + tk] : []);
+}
+function paper(kind, uid, lid){
   var u = ICA.unitById[uid], l = lid && lid !== "cp" ? ICA.lessons[lid] : null, html, name;
   if (kind === "cheat"){ html = docCheat(u); name = "Cheat sheet"; }
   else if (kind === "reading"){ html = docReading(u); name = "Reading checklist"; }
@@ -313,7 +320,7 @@ app.addEventListener("click", function(e){
   if (e.target.closest("[data-print]")){ try { window.print(); } catch(err){ ICA.toast("Printing isn’t available here."); } }
 });
 bar = ICA.topbar("Printer");
-ICA.loadAll("../", function(){ home(); });
+ICA.loadPart("../", ["books", "capstones", "reader-index", "book-use", "audio-listen", "listen-credits"], function(){ home(); });
 })();
 </script>
 </body>

@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"countability-english":{"k":["hew-unit-noun","hew-noncount"],"b":[]},"articles-english":{"k":["hew-article","hew-definite","hew-indefinite"],"b":["e5u9-l2"]},"generic-reference-english":{"k":["hew-zero-article","hew-generic"],"b":["e5u9-l2","e5u9-l3"]},"quantifiers-english":{"k":["hew-quantifier"],"b":["e5u9-l4"]},"articles-japanese-speakers":{"k":[],"b":[]}});

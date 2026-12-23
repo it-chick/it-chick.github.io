@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"life-home-economics-field":{"k":["life-home-economics","life-household"],"b":["h1u1-l1","h1u13-l1","h1u15-l1"]},"life-five-parts":{"k":[],"b":["h1u1-l2"]},"life-gentle-routines":{"k":["life-habit","life-cue","life-anchor","life-tiny-version","life-pacing"],"b":["h1u1-l3","h1u15-l2"]},"life-fit-a-rule":{"k":["life-value","life-season-of-life"],"b":["h1u1-l4"]},"life-week-map":{"k":["life-time-diary","life-fixed-block"],"b":["h1u1-l3","h1u1-l5","h1u15-l2"]}});

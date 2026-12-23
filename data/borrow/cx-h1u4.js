@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"life-heat-cooking":{"k":["life-simmer","life-saute","life-maillard","life-deglaze"],"b":["h1u4-l1","h1u4-l4","h1u5-l3"]},"life-flavor-levers":{"k":["life-umami","life-aromatics"],"b":["h1u4-l2","h1u4-l4"]},"life-knife-basics":{"k":["life-pinch-grip","life-claw-grip"],"b":["h1u4-l3"]},"life-food-safety-cook":{"k":["life-cross-contamination"],"b":["h1u4-l3"]}});

@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"music-note-values":{"k":["music-whole-note","music-half-note","music-quarter-note","music-eighth-note","music-rest","music-dotted-note","music-tie"],"b":["m1u2-l2","m1u2-l3","m1u2-l4","m1u2-l6","m1u7-l2"]},"music-counting-rhythm":{"k":["music-syncopation"],"b":["m1u2-l6"]},"music-time-signatures":{"k":["music-bar","music-time-signature"],"b":["m1u2-l5","m1u5-l4"]},"music-tempo-words":{"k":["music-tempo"],"b":["m1u2-l1","m1u7-l1"]}});

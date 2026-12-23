@@ -1,0 +1,2 @@
+ICA.addBorrowed({"codex":[{"id":"backup","title":"Backups","unit":"t1u2"},{"id":"curse-of-knowledge-explaining","title":"The curse of knowledge","unit":"a1u9"},{"id":"handling-questions","title":"Handling questions","unit":"a1u9"},{"id":"restore-test","title":"Testing a restore","unit":"t1u2"}]});
+ICA.addCodexInfo({"it-small-org-plan":{"k":["it-paper-day-kit"],"b":["t6u8-l3"]},"it-system-map-guide":{"k":["it-system-map","it-system-owner","it-recovery-order"],"b":["t6u8-l1"]},"it-asking-for-a-budget":{"k":[],"b":[]}});

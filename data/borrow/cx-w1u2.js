@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"characters-and-actions":{"k":["sentence-character","sentence-action"],"b":["w1u2-l1","w1u15-l1"]},"active-or-passive":{"k":["active-voice"],"b":["w1u2-l2","w1u9-l3"]},"hidden-verbs":{"k":["hidden-verb","weak-verb"],"b":["w1u2-l3","w1u8-l1"]},"sentence-length-rhythm":{"k":["sentence-variety","choppy-writing","readability-formula","sentence-rhythm"],"b":["w1u2-l4","w1u6-l5","w1u8-l5","w1u12-l4","w1u14-l2","w1u15-l1"]}});
