@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="shared/style.css?v=084e2b2e">
-<script src="shared/catalog.js?v=v315"></script>
-<script src="shared/engine.js?v=v315"></script>
+<script src="shared/catalog.js?v=v316"></script>
+<script src="shared/engine.js?v=v316"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=21bba96d"></script>
 <link rel="stylesheet" href="shared/device.css?v=e3bff103">
@@ -180,7 +180,7 @@
 .sdone{flex:1;display:grid;place-content:center;justify-items:center;text-align:center;gap:10px;padding:10px 0}
 .sdone img{width:min(170px,24vh);height:min(170px,24vh);object-fit:contain}
 .sfirst{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;display:grid;gap:2px;text-align:center;width:100%;max-width:380px}
-@media (max-height:640px){.sdone{gap:8px;padding:0}.sdone img{width:84px;height:84px}.sfirst{padding:7px 12px}.sfirst b+span{display:none}}
+@media (max-height:640px){.sdone{gap:8px;padding:0}.sdone img{width:84px;height:84px}.sfirst{padding:7px 12px}}
 .setup .sgo{display:grid;gap:10px;width:100%;max-width:380px}.setup .sgo .btn{width:100%;justify-content:center;text-align:center;min-height:48px}
 .setup .sgift{display:flex;align-items:center;justify-content:center;gap:10px;font-size:.92em;max-width:380px;text-align:left}.setup .sgift svg{width:32px;height:32px;flex:none}
 .sfirst b{font-family:var(--display);font-size:1.05em}
@@ -369,7 +369,7 @@ function setup(){
       try { if (window.ICAPrizes && ICAPrizes.giveStarter("setup", true)) gave = true; } catch(e){}
       if (ICA.soon) ICA.soon(l.unit);
       body = '<div class="sdone"><img src="shared/mascot/yay.webp" alt="Mugi cheering"><div class="ssay up"><p><b>You’re all set!</b> I prepared your first lesson. Shall we begin?</p></div>'+
-        '<div class="sfirst"><span class="small muted">'+esc(ICA.tracks[first].name)+' · Unit '+u.n+'</span><b>'+esc(l.title)+'</b><span class="small muted">In short cards</span></div>'+
+        '<div class="sfirst"><span class="small muted">'+esc(ICA.tracks[first].name)+' · Unit '+u.n+'</span><b>'+esc(l.title)+'</b></div>'+
         '<div class="sgo"><button class="btn primary" data-s="lesson">Start my lesson →</button><button class="btn" data-s="arcade">Visit the Arcade first</button></div>'+
         (gave ? '<div class="sgift">'+ICAPrizes.TOKEN_SVG+'<span><b>A gift from Mugi: '+ICAPrizes.tok(ICAPrizes.TOK.gift)+'</b> for the Just for fun games in the Arcade</span></div>' : '')+
         '<p class="small muted">Change your courses or run this again from ⚙︎ Settings.</p></div>';
