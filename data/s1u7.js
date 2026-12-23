@@ -2393,13 +2393,10 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "What the study found, and what it didn’t",
+     "h": "With help, and without it",
      "body": [
-      "Hamsa Bastani and colleagues published the study from the opening question in *PNAS* in 2025. Practice looked wonderful with the ordinary chatbot. The results without it told another story. The version that was built to protect learning mostly avoided the drop.",
-      "The limits matter too. It was one subject, math, and one age group. You may be an adult who’s learning Korean or plumbing. The study can’t tell us exactly what will happen to you.",
-      "But it separates two things that are easy to confuse: **how well it goes with help** and **what you can do later without it**. Only the second one goes with you to the exam, the shop or the conversation.",
-      "The same can happen with any strong helper. Think of a kind uncle who finishes every puzzle for you.",
-      "If you’d like to read about this at work, see *Keeping your skills sharp, and staying current calmly* (Working with AI, Unit 6)."
+      "That study, by Hamsa Bastani and colleagues, was about one subject, math, and one age group. The details are in *Keeping your skills sharp, and staying current calmly* (Working with AI, Unit 6). For us, one point is enough. It separates two things that are easy to confuse: **how well it goes with help** and **what you can do later without it**.",
+      "Only the second one goes with you to the exam, the shop or the conversation. The same can happen with any strong helper. Think of a kind uncle who finishes every puzzle for you."
      ]
     },
     {
@@ -3520,7 +3517,7 @@ ICA.addUnit({
        ]
       },
       "Is one missing? Change that line only. Then count the sessions, and ask, “Would I believe this plan if a tired friend showed it to me?” If not, take two sessions out. You can always add one in week 2.",
-      "For [[study-three-size-week|three sizes of a whole study week]], go to *Build a study week in three sizes* in Unit 4. For gentle routines at home, see *Time, energy and gentle routines that don’t burn you out* (Everyday Life, Unit 1)."
+      "For [[study-three-size-week|three sizes of a whole study week]], go to *Build a study week that can shrink* in Unit 4. For gentle routines at home, see *Time, energy and gentle routines that don’t burn you out* (Everyday Life, Unit 1)."
      ]
     },
     {

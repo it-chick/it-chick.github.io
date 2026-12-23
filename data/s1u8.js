@@ -503,7 +503,7 @@ ICA.addUnit({
         "Write the number, the date and one line about what happened."
        ]
       },
-      "Zero is a very good starting number. It leaves the most room. And a wrong guess isn’t a bad start: you saw in *Before you start: look over the page and ask questions* that guessing first, and then seeing the answer, can help memory.",
+      "Zero is a very good starting number. It leaves the most room. And a wrong guess isn’t a bad start: you saw in *Ask before you read, and say it after* that guessing first, and then seeing the answer, can help memory.",
       {
        "table": [
         [

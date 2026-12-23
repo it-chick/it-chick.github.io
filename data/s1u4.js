@@ -5,14 +5,14 @@ ICA.addUnit({
  "n": 4,
  "title": "Time, Energy and Attention",
  "icon": "⏳",
- "blurb": "Fit learning into the life you have: small time slots, easier starts, fewer interruptions, sleep and breaks, hard seasons, and a kind way to come back.",
+ "blurb": "Fit learning into the life you have: easier starts, fewer interruptions, sleep and breaks, hard seasons, a kind way to come back, and a study week that can shrink.",
  "goals": [
-  "Plan a normal week with a few clear study slots and some spare room",
   "Make starting easier with a small first step and an if-then plan",
   "Protect your attention, and find your place again after an interruption",
   "Use sleep, breaks and gentle movement as part of learning",
   "Adjust study to shift work, caring, illness, stress or the way your mind works",
-  "Come back after a gap, and keep a plan in three sizes"
+  "Come back after a gap, and keep a study plan that can shrink",
+  "Make a study plan from small slots, with some spare room"
  ],
  "read": [
   {
@@ -22,7 +22,7 @@ ICA.addUnit({
  ],
  "checkpoint": [
   "s1u4-q02",
-  "s1u4-q05",
+  "s1u4-q01",
   "s1u4-q08",
   "s1u4-q11",
   "s1u4-q14",
@@ -37,7 +37,7 @@ ICA.addUnit({
  "cpBank": [
   {
    "id": "s1u4-cp01",
-   "lesson": "s1u4-l1",
+   "lesson": "s1u4-l7",
    "level": 1,
    "q": "You want to know how long a reading task will take you. What’s the most useful information?",
    "options": [
@@ -287,7 +287,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u4-cp11",
-   "lesson": "s1u4-l1",
+   "lesson": "s1u4-l7",
    "level": 3,
    "q": "A man has two jobs and one free evening. A video tells him: “We all have the same 24 hours, so use yours better.” What would this unit answer?",
    "options": [
@@ -337,486 +337,6 @@ ICA.addUnit({
   }
  ],
  "lessons": [
-  {
-   "id": "s1u4-l1",
-   "title": "How much time do you really have? A plan for a normal week",
-   "minutes": 50,
-   "goals": [
-    "Find the time in your week that is open, and the time that only looks open",
-    "Turn a vague plan into a time slot: a start, a place and one task",
-    "Choose tasks that fit five, ten or twenty-five minutes",
-    "Leave room for the things that go wrong"
-   ],
-   "hook": {
-    "q": "Researchers have compared how long people think their own tasks will take with how long they really take. What do people usually do?",
-    "options": [
-     "They guess too much time",
-     "They guess too little time",
-     "They guess about right, if it’s a task they know"
-    ],
-    "answer": 1,
-    "reveal": "**Too little.** This is so common that it has a name: the *planning fallacy*. So if your study plans keep running late, the plans may be too tight. It says little about you. In this lesson you’ll build one with more air in it."
-   },
-   "learn": [
-    {
-     "h": "The plan you make on a good Sunday",
-     "body": [
-      {
-       "lead": "It’s Sunday, and you feel rested. You write: “Study two hours every evening.” Then Wednesday comes, with a late bus, a crying child and a sink full of plates."
-      },
-      "The Sunday plan was made for a week in which nothing goes wrong. Few weeks are like that.",
-      "The **[[study-planning-fallacy|planning fallacy]]** is our habit of expecting a task to take less time than it does. In 1994, Roger Buehler and two colleagues published five studies about it, with university students. The students’ guesses were too hopeful, for course work and for other tasks. While they guessed, they mostly pictured how the work would go. They gave less thought to earlier tasks that had run late.",
-      "The same paper has good news. When students were asked to connect their past times with the new guess, the hopeful error went away. They were students, and a result for a group can’t tell you how *you* plan. That’s why this lesson asks you to look at your own week, and to time yourself once or twice."
-     ]
-    },
-    {
-     "h": "Three kinds of time",
-     "body": [
-      "Before you look for study time, look at the week as it is. It helps to sort it into three kinds.",
-      {
-       "table": [
-        [
-         "Kind of time",
-         "What belongs here"
-        ],
-        [
-         "Fixed",
-         "Work, travel, school runs, appointments, caring at set hours, prayer times"
-        ],
-        [
-         "Needed",
-         "Sleep, meals, washing, home jobs, rest, people you love"
-        ],
-        [
-         "Open",
-         "What’s left, if anything, and only when you’d have some energy"
-        ]
-       ]
-      },
-      "The second line matters. Sleep and rest aren’t “free time” that you could use better. If a plan takes them away, it borrows from the days that follow.",
-      "Open time is also not shared out equally. Somebody with two jobs, or with a parent who needs help at night, has much less of it. If your week looks full, you’re probably reading it correctly.",
-      "Would you like to see your whole week on one page? The Everyday Life track has a lesson for that, *Hands-on: map your week*. You can also use {{life-week-map}}."
-     ]
-    },
-    {
-     "h": "From open time to a time slot",
-     "body": [
-      "“I’ll study on Wednesday evening” sounds like a plan. But when does it start? Where? With which page? On Wednesday, a tired person has to answer all of that.",
-      "A **[[study-time-slot|time slot]]** has the answers in it already. It has a start, a place and one task.",
-      {
-       "table": [
-        [
-         "Vague plan",
-         "Time slot"
-        ],
-        [
-         "Study on Wednesday evening",
-         "Wednesday, when the dishes are done, at the kitchen table: ten questions from Chapter 2"
-        ],
-        [
-         "Do some Spanish this week",
-         "Monday and Thursday, on the 7:40 bus: say yesterday’s words from memory"
-        ],
-        [
-         "Work on the course at the weekend",
-         "Saturday, after the market, on the sofa: watch one video and write three questions"
-        ]
-       ]
-      },
-      "The start can be a clock time. It can also be something that happens every time, such as the end of a shift. The Everyday Life track calls this an **[[life-anchor|anchor]]**. It’s useful when your hours change.",
-      "Look at the tasks in the right column. Each one is small enough to finish, and you can tell when it’s done. “Do some Spanish” never ends."
-     ]
-    },
-    {
-     "h": "What fits into a small piece?",
-     "body": [
-      "Perhaps you’ve been waiting for a free afternoon. It may not come this month. Smaller pieces are useful too, and there’s a good reason. As Unit 2 explains, short sessions on different days often help memory more than one long session.",
-      {
-       "table": [
-        [
-         "You have…",
-         "This could fit"
-        ],
-        [
-         "About 5 minutes",
-         "Write down what you remember from last time. Say five words aloud. Read one question and think about it."
-        ],
-        [
-         "About 10 minutes",
-         "Go through ten cards. Do one exercise. Explain one idea to somebody at home."
-        ],
-        [
-         "About 25 minutes",
-         "Read three pages and write questions. Watch a short video twice. Practice one tricky step."
-        ],
-        [
-         "An hour or more",
-         "Start something new and difficult, with a break in the middle."
-        ]
-       ]
-      },
-      "Some tasks don’t shrink well. Writing a long text, or learning a hard new idea, takes time to get into. Keep your longest slot for those, even if you have only one a week."
-     ]
-    },
-    {
-     "h": "Give each task more room",
-     "body": [
-      "You can’t remove every surprise from a week. You can leave space for some of them. Here are three ways.",
-      {
-       "ol": [
-        "**Time it once.** Choose a normal task, such as reading three pages with notes. Write down the start and the end. Next time, plan with *that* number and not with your hope.",
-        "**Keep one spare slot.** Leave one slot in the week without a task. When Monday goes wrong, Monday’s task moves there.",
-        "**Plan less than you have.** If you find four open hours, plan about two. This is a handy rule, not a research finding. Change it after two weeks if it doesn’t fit."
-       ]
-      },
-      "Does planning time help at all? A review of many studies, published in 2021, found a moderate link. People who manage their time more also tend to do somewhat better at work and in their studies. The link with *well-being* was even stronger. A link doesn’t prove a cause, but it’s a good reminder: a plan is also there to make your week feel calmer. If it makes you feel worse, make it smaller."
-     ]
-    },
-    {
-     "h": "A complete example",
-     "body": [
-      "Imagine someone who works early shifts at a bakery and wants to learn bookkeeping. On Monday and Wednesday evenings, they look after their father. They looked at the week and found about four open hours. This is the plan:",
-      {
-       "fig": "<svg viewBox=\"0 0 340 300\"><text class=\"s\" x=\"93\" y=\"16\" text-anchor=\"middle\">early</text><text class=\"s\" x=\"189\" y=\"16\" text-anchor=\"middle\">afternoon</text><text class=\"s\" x=\"285\" y=\"16\" text-anchor=\"middle\">evening</text><text class=\"s\" x=\"8\" y=\"43\">Mon</text><rect class=\"d-soft\" x=\"48\" y=\"24\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"93\" y=\"42\" text-anchor=\"middle\">work</text><rect class=\"d-gold\" x=\"144\" y=\"24\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"3\"/><text class=\"s\" x=\"189\" y=\"42\" text-anchor=\"middle\" font-weight=\"700\">14:30</text><rect class=\"d-lup\" x=\"240\" y=\"24\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"42\" text-anchor=\"middle\">care</text><text class=\"s\" x=\"8\" y=\"77\">Tue</text><rect class=\"d-soft\" x=\"48\" y=\"58\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"93\" y=\"76\" text-anchor=\"middle\">work</text><rect class=\"d-soft\" x=\"144\" y=\"58\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"189\" y=\"76\" text-anchor=\"middle\">home jobs</text><rect class=\"d-sage\" x=\"240\" y=\"58\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"76\" text-anchor=\"middle\">rest</text><text class=\"s\" x=\"8\" y=\"111\">Wed</text><rect class=\"d-soft\" x=\"48\" y=\"92\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"93\" y=\"110\" text-anchor=\"middle\">work</text><rect class=\"d-gold\" x=\"144\" y=\"92\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"3\"/><text class=\"s\" x=\"189\" y=\"110\" text-anchor=\"middle\" font-weight=\"700\">bus, 10 min</text><rect class=\"d-lup\" x=\"240\" y=\"92\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"110\" text-anchor=\"middle\">care</text><text class=\"s\" x=\"8\" y=\"145\">Thu</text><rect class=\"d-soft\" x=\"48\" y=\"126\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"93\" y=\"144\" text-anchor=\"middle\">work</text><rect class=\"d-gold\" x=\"144\" y=\"126\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"3\"/><text class=\"s\" x=\"189\" y=\"144\" text-anchor=\"middle\" font-weight=\"700\">14:30</text><rect class=\"d-sage\" x=\"240\" y=\"126\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"144\" text-anchor=\"middle\">rest</text><text class=\"s\" x=\"8\" y=\"179\">Fri</text><rect class=\"d-soft\" x=\"48\" y=\"160\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"93\" y=\"178\" text-anchor=\"middle\">work</text><rect class=\"d-soft\" x=\"144\" y=\"160\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"189\" y=\"178\" text-anchor=\"middle\">home jobs</text><rect class=\"d-sage\" x=\"240\" y=\"160\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"178\" text-anchor=\"middle\">friends</text><text class=\"s\" x=\"8\" y=\"213\">Sat</text><rect class=\"d-sage\" x=\"48\" y=\"194\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"93\" y=\"212\" text-anchor=\"middle\">rest</text><rect class=\"d-gold\" x=\"144\" y=\"194\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"3\"/><text class=\"s\" x=\"189\" y=\"212\" text-anchor=\"middle\" font-weight=\"700\">spare</text><rect class=\"d-soft\" x=\"240\" y=\"194\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"212\" text-anchor=\"middle\">home jobs</text><text class=\"s\" x=\"8\" y=\"247\">Sun</text><rect class=\"d-sage\" x=\"48\" y=\"228\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"93\" y=\"246\" text-anchor=\"middle\">rest</text><rect class=\"d-lup\" x=\"144\" y=\"228\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"189\" y=\"246\" text-anchor=\"middle\">family</text><rect class=\"d-sage\" x=\"240\" y=\"228\" width=\"90\" height=\"28\" rx=\"6\" stroke-width=\"1\"/><text class=\"s\" x=\"285\" y=\"246\" text-anchor=\"middle\">rest</text><rect class=\"d-gold\" x=\"48\" y=\"270\" width=\"22\" height=\"16\" rx=\"4\" stroke-width=\"3\"/><text class=\"s\" x=\"78\" y=\"283\">study slot</text></svg>",
-       "alt": "A calendar with seven days and three parts of the day. Early mornings from Monday to Friday are work. Study slots are on Monday at 14:30, on Wednesday on the bus for 10 minutes and on Thursday at 14:30. Saturday afternoon has a spare slot. Monday and Wednesday evenings are care. The other boxes show rest, home jobs, friends and family.",
-       "cap": "Three slots and one spare. The evenings stay free for care, friends and rest."
-      },
-      {
-       "list": [
-        "**Monday, 14:30, kitchen table, 25 minutes:** read two pages about invoices, and write three questions.",
-        "**Wednesday, on the bus, 10 minutes:** answer the three questions from memory.",
-        "**Thursday, 14:30, kitchen table, 25 minutes:** do two exercises.",
-        "**Saturday, before cooking:** the spare slot. If nothing was missed, it’s free."
-       ]
-      },
-      "That’s one hour of study in a week with four open hours. It looks small. But Monday’s pages come back on Wednesday and again on Thursday, and there’s still time for a nap."
-     ]
-    },
-    {
-     "h": "Your turn: find two slots",
-     "body": [
-      "Think of something that you’d like to learn. Then take a piece of paper, or the back of a receipt.",
-      {
-       "ol": [
-        "Write the seven days. Mark what’s fixed and what’s needed. Rough is fine.",
-        "Circle the open places where you’d also have some energy.",
-        "Choose **two** of them. Give each one a start, a place and one task.",
-        "Choose one **spare** slot.",
-        "Take away something: is one task too big for its slot? Cut it in half."
-       ]
-      }
-     ]
-    },
-    {
-     "h": "Check Your turn",
-     "body": [
-      "Here are two slots from someone who sells vegetables at a market and is learning to read music:",
-      {
-       "ex": "Tuesday, when I’ve put the children to bed, on the edge of my bed: clap the rhythm of four bars. Friday, while the rice cooks, in the kitchen: name the notes of one line. Spare: Sunday, after lunch.",
-       "label": "Example"
-      },
-      "Now look at yours. Could a friend read your slot and know when to start, where to go and what to do? Is there a spare? Did sleep and rest keep their places?",
-      "And if you found no open time at all? Then you’ve learned something true about this season of your life. You could join one tiny task to something you already do, such as saying three words while the kettle boils. You could ask somebody to take over one job for an hour. Or you could decide that this isn’t the month for it. All three are good decisions."
-     ]
-    },
-    {
-     "h": "Easy mix-ups, and where you’ll see this",
-     "body": [
-      {
-       "table": [
-        [
-         "It’s easy to think",
-         "A better fit"
-        ],
-        [
-         "“I have every evening free.”",
-         "You have evenings. Check which ones come with energy."
-        ],
-        [
-         "“If it isn’t an hour, it isn’t worth starting.”",
-         "Ten minutes of remembering is real study."
-        ],
-        [
-         "“I missed Monday, so the week is lost.”",
-         "Monday’s task moves to the spare slot."
-        ],
-        [
-         "“A full plan is a serious plan.”",
-         "A plan with gaps can survive a bad day."
-        ]
-       ]
-      },
-      {
-       "h": "Where you’ll see this"
-      },
-      {
-       "list": [
-        "**On a course page:** “four hours a week”. Time your first week, and see what the number is for you.",
-        "**At work:** a manager asks, “How long will it take?” Think of the last time you did it, not of the best time.",
-        "**At home:** a trip, a repair or a big dinner. They run late for the same reason."
-       ]
-      },
-      {
-       "key": "Look at the week you have. Give a few small tasks a start and a place, and keep one slot spare."
-      },
-      {
-       "h": "Key terms"
-      },
-      {
-       "terms": [
-        "study-planning-fallacy",
-        "study-time-slot",
-        "life-anchor"
-       ]
-      }
-     ]
-    }
-   ],
-   "try": [
-    {
-     "id": "s1u4-l1-x1",
-     "after": 0,
-     "type": "mcq",
-     "q": "A man plans to finish a course unit in one evening. The last three units took him three evenings each. Which plan makes the best use of what this section says?",
-     "options": [
-      {
-       "t": "One evening, because he knows the course better now",
-       "why": "Perhaps he’ll be faster, but the plan is built on hope."
-      },
-      {
-       "t": "One evening, if he starts very early and takes no breaks",
-       "why": "It still imagines an evening in which everything goes well."
-      },
-      {
-       "t": "Three evenings, as in the last three units",
-       "ok": true,
-       "why": "His own past times are better information than a hopeful guess."
-      },
-      {
-       "t": "No plan, because nobody can know how long a unit takes",
-       "why": "He does know something: three units took three evenings each."
-      }
-     ]
-    },
-    {
-     "id": "s1u4-l1-x2",
-     "after": 1,
-     "type": "sort",
-     "q": "Which kind of time is each of these?",
-     "buckets": [
-      "Fixed",
-      "Needed",
-      "Open"
-     ],
-     "items": [
-      {
-       "t": "A night shift from 22:00 to 6:00",
-       "b": 0,
-       "why": "The hours are set by somebody else."
-      },
-      {
-       "t": "Sleep after the night shift",
-       "b": 1,
-       "why": "It isn’t spare time, whatever the clock says."
-      },
-      {
-       "t": "A clinic appointment on Tuesday at 9:00",
-       "b": 0,
-       "why": "It has a set time."
-      },
-      {
-       "t": "Cooking and eating with the family",
-       "b": 1,
-       "why": "People need meals, and they need one another."
-      },
-      {
-       "t": "A quiet half hour most Thursdays, when you feel awake",
-       "b": 2,
-       "why": "Nothing else is planned, and there’s some energy."
-      },
-      {
-       "t": "A regular hour on Saturday with nothing planned",
-       "b": 2,
-       "why": "This is a place where a slot could go."
-      }
-     ]
-    },
-    {
-     "id": "s1u4-l1-x3",
-     "after": 2,
-     "type": "spot",
-     "q": "Read this plan. Tap the parts that are **too vague** to be a time slot.",
-     "ask": "is too vague",
-     "parts": [
-      {
-       "t": "On Monday, when I get off the train, I’ll sit on the bench and review ten words.",
-       "flag": false,
-       "why": "Start, place and task are all there."
-      },
-      " ",
-      {
-       "t": "I’ll do more listening during the week.",
-       "flag": true,
-       "why": "When? Where? How much? The plan doesn’t say."
-      },
-      " ",
-      {
-       "t": "On Thursday at 19:00, at the library, I’ll do Exercise 4.",
-       "flag": false,
-       "why": "It’s clear enough to follow when you’re tired."
-      },
-      " ",
-      {
-       "t": "At some point I’ll get better at grammar.",
-       "flag": true,
-       "why": "This is a hope. It has no start and no task."
-      },
-      " ",
-      {
-       "t": "Sunday after lunch is my spare slot.",
-       "flag": false,
-       "why": "A spare slot has no task yet, and that’s its job."
-      }
-     ]
-    },
-    {
-     "id": "s1u4-l1-x4",
-     "after": 3,
-     "type": "match",
-     "q": "Match each piece of time with the task that fits it best.",
-     "pairs": [
-      [
-       "5 minutes in a waiting room, with no internet",
-       "Write down three things you remember from last time",
-       "It needs only your head and a pencil."
-      ],
-      [
-       "10 minutes on a bus, with paper cards in your bag",
-       "Go through a small pile of cards",
-       "Cards are easy to start and easy to stop."
-      ],
-      [
-       "25 minutes at a table",
-       "Read three pages and write a question for each",
-       "It’s enough to read, think and write a little."
-      ],
-      [
-       "A free morning, once a month",
-       "Begin the hardest new chapter, with a break",
-       "Hard new ideas need time to get into."
-      ]
-     ]
-    },
-    {
-     "id": "s1u4-l1-x5",
-     "after": 4,
-     "type": "number",
-     "q": "Someone timed three tasks. Reading took 20 minutes, the exercise took 25 and checking the answers took 10. They want to do all three twice next week, and add one spare slot of 30 minutes. How many minutes should they set aside?",
-     "answer": 140,
-     "tol": 0,
-     "unit": "minutes",
-     "why": "One round is 20 + 25 + 10 = 55 minutes. Two rounds are 110 minutes. With the spare slot, that’s 110 + 30 = 140 minutes.",
-     "wrongs": [
-      {
-       "v": 110,
-       "why": "That’s both rounds, but the spare slot is missing."
-      },
-      {
-       "v": 85,
-       "why": "That’s one round and the spare slot. They want two rounds."
-      },
-      {
-       "v": 170,
-       "why": "You counted the spare slot twice. There’s only one."
-      }
-     ]
-    },
-    {
-     "id": "s1u4-l1-x6",
-     "after": 5,
-     "type": "mcq",
-     "q": "In the bakery example, Monday’s slot is lost because the father is ill. What does the plan say to do?",
-     "options": [
-      {
-       "t": "Use Saturday’s spare slot for Monday’s pages",
-       "ok": true,
-       "why": "That’s what the spare slot is for."
-      },
-      {
-       "t": "Study for an hour late on Monday night",
-       "why": "It takes sleep before an early shift, and the plan has a better answer."
-      },
-      {
-       "t": "Start the whole week’s plan again next Monday",
-       "why": "Wednesday, Thursday and Saturday are still there."
-      },
-      {
-       "t": "Do Monday’s, Wednesday’s and Thursday’s tasks on the bus",
-       "why": "Ten minutes can’t hold all three."
-      }
-     ]
-    },
-    {
-     "id": "s1u4-l1-x7",
-     "after": 7,
-     "type": "explain",
-     "q": "A friend writes: “From tomorrow I’ll study three hours every night after work!” Write a kind answer that helps them make a plan for a normal week.",
-     "size": "3–5 sentences",
-     "model": "I love that you’re starting this! Maybe begin with two short slots, for example Tuesday and Thursday when you’ve finished dinner, with one small task each. Keep Saturday as a spare, because something always comes up. Time yourself once, and then you’ll know what really fits. You can always add more later.",
-     "points": [
-      "Suggests fewer or shorter slots",
-      "Gives at least one clear start, place or task",
-      "Leaves room for things that go wrong",
-      "Stays warm, and doesn’t predict failure"
-     ]
-    }
-   ],
-   "apply": {
-    "intro": "Test your plan on a week that’s already busy. That’s the best kind of test.",
-    "tasks": [
-     {
-      "t": "Try your two slots",
-      "how": [
-       "Write your two slots and your spare slot where you’ll see them.",
-       "For each slot, note the time when you really started and stopped.",
-       "If a slot fails, write what happened in five words or fewer. Then use the spare one."
-      ],
-      "write": "My two slots… What really happened… Next week I’ll change…"
-     },
-     {
-      "t": "Time one normal task",
-      "how": [
-       "Choose something you’ll do often, such as reading two pages with notes.",
-       "Write your guess first.",
-       "Do it, and write the real time beside it."
-      ],
-      "write": "The task… My guess… The real time… So next time I’ll plan…"
-     }
-    ],
-    "proof": "Two time slots with a note on what happened, or one task with a guess and a real time."
-   },
-   "read": [
-    {
-     "book": "colsucc",
-     "where": "Chapter 3, “Managing Your Time and Priorities”",
-     "note": "Written for college students in the United States. Take the ideas that fit your week."
-    }
-   ],
-   "sources": [
-    {
-     "t": "Buehler, Griffin and Ross (1994): Exploring the “planning fallacy”: Why people underestimate their task completion times, Journal of Personality and Social Psychology",
-     "url": "https://doi.org/10.1037/0022-3514.67.3.366"
-    },
-    {
-     "t": "Aeon, Faber and Panaccio (2021): Does time management work? A meta-analysis, PLOS ONE",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7799745/"
-    },
-    {
-     "t": "OpenStax, College Success, Chapter 3: Managing Your Time and Priorities",
-     "url": "https://openstax.org/books/college-success/pages/3-introduction"
-    }
-   ]
-  },
   {
    "id": "s1u4-l2",
    "title": "Why we put things off, and how to make starting easier",
@@ -1068,24 +588,24 @@ ICA.addUnit({
      "id": "s1u4-l2-x1",
      "after": 0,
      "type": "mcq",
-     "q": "**From an earlier lesson.** Without looking back: what are the three parts of a time slot?",
+     "q": "**From an earlier unit.** You’ve just read a page that you want to remember. What did Unit 3 suggest that you do next?",
      "options": [
       {
-       "t": "A goal, a timer and a reward",
-       "why": "None of these tells you where to go or what to do."
-      },
-      {
-       "t": "A day, a mood and a teacher",
-       "why": "A slot has to work in any mood."
-      },
-      {
-       "t": "A book, a desk and a free evening",
-       "why": "You can have all three and still not know the task."
-      },
-      {
-       "t": "A start, a place and one task",
+       "t": "Close it, and say the main point",
        "ok": true,
        "why": "If it came to you slowly, that’s fine. Trying to remember is what helps."
+      },
+      {
+       "t": "Read it again, twice as slowly",
+       "why": "It would feel easier, but you wouldn’t see what stayed."
+      },
+      {
+       "t": "Mark all the important lines in yellow",
+       "why": "A yellow line doesn’t ask you anything."
+      },
+      {
+       "t": "Find a longer page about the same thing",
+       "why": "First find out what you kept from this one."
       }
      ]
     },
@@ -2919,9 +2439,9 @@ ICA.addUnit({
      "id": "s1u4-l6-x1",
      "after": 0,
      "type": "explain",
-     "q": "**From earlier lessons.** Without looking, explain one of these in your own words: the planning fallacy, an if-then plan, or a next-step note.",
+     "q": "**From earlier lessons.** Without looking, explain one of these in your own words: an if-then plan, a next-step note, or a short break.",
      "size": "1–3 sentences",
-     "model": "An if-then plan joins a moment that I’ll notice with one small action, for example: “If I’ve locked the shop, then I’ll read one page.” (The planning fallacy is expecting a task to take less time than it does. A next-step note says where you stopped and what comes next.)",
+     "model": "An if-then plan joins a moment that I’ll notice with one small action, for example: “If I’ve locked the shop, then I’ll read one page.” (A short break is a pause of about ten minutes or less. A next-step note says where you stopped and what comes next.)",
      "points": [
       "You wrote it from memory, before you looked",
       "It says what the idea means, in your own words",
@@ -3152,46 +2672,87 @@ ICA.addUnit({
   },
   {
    "id": "s1u4-l7",
-   "title": "Hands-on: Build a study week in three sizes: full, medium and tiny",
-   "minutes": 55,
+   "title": "Hands-on: Build a study week that can shrink",
+   "minutes": 60,
    "goals": [
-    "Build a full, a medium and a tiny version of your study week",
-    "Decide in advance what tells you to change size",
-    "Add a next-step note and a way back",
+    "Turn a vague plan into a time slot: a start, a place and one task",
+    "Leave room for the things that go wrong",
+    "Make a full, a medium and a tiny version, with signals for changing size",
     "Check the plan against a week that really happened"
    ],
    "hook": {
-    "q": "A tiny week has three pieces of five minutes. You keep it up for twelve hard weeks. How much time have you spent with your subject?",
+    "q": "Researchers have compared how long people think their own tasks will take with how long they really take. What do people usually do?",
     "options": [
-     "About thirty minutes",
-     "About three hours",
-     "About ten hours"
+     "They guess too much time",
+     "They guess too little time",
+     "They guess about right, if it’s a task they know"
     ],
     "answer": 1,
-    "reveal": "**Three hours.** Three pieces of five minutes are 15 minutes a week, and 12 × 15 is 180 minutes. It won’t get you to the end of a big course. But it’s twelve weeks in which your subject stayed near you, and that may make coming back easier."
+    "reveal": "**Too little.** This is so common that it has a name: the *planning fallacy*. So if your study plans keep running late, the plans may be too tight. It says little about you. Today you’ll build one with more air in it."
    },
    "learn": [
     {
      "h": "What you’ll build",
      "body": [
       {
-       "lead": "By the end, you’ll have one sheet of paper with your study week on it, three times: full, medium and tiny."
+       "lead": "It’s Sunday, and you feel rested. You write: “Study two hours every evening.” Then Wednesday comes, with a late bus, a crying child and a sink full of plates."
       },
-      "You met the three sizes in the Everyday Life lesson *Time, energy and gentle routines that don’t burn you out*. There, they were for one small routine. Here, they’re for a whole week of learning. That needs a few more pieces: tasks, a signal for changing size, and a way back.",
-      "Have these ready, if you can:",
+      "The Sunday plan was made for a week in which nothing goes wrong. The **[[study-planning-fallacy|planning fallacy]]** is our habit of expecting a task to take less time than it does. In 1994, Roger Buehler and two colleagues published five studies about it, with university students. The students’ guesses were too hopeful. But when they were asked to connect their past times with the new guess, the hopeful error went away.",
+      "So today you’ll make one sheet of paper with a study week that expects trouble. It starts from two lessons in Everyday Life, Unit 1. If you haven’t seen them, a quick look is enough:",
       {
        "list": [
-        "a sheet of paper, or the back of a calendar page",
-        "your two time slots from Lesson 1",
-        "your if-then plan from Lesson 2",
-        "one thing that you’d really like to learn"
+        "*Hands-on: map your week* shows where your time and energy really go. The short version is {{life-week-map}}.",
+        "*Time, energy and gentle routines* gives one small routine three sizes. Here, you do that with a whole week of **learning**."
        ]
       },
-      "Don’t you have the slots or the plan? You can make new ones as you go. Nothing here needs an app or an account."
+      "If your map shows no open time at all, you’re probably reading it correctly. Open time isn’t shared out equally. Begin with the tiny week below, or decide that this isn’t the month for it."
      ]
     },
     {
-     "h": "Three sizes, three kinds of week",
+     "h": "From open time to a time slot",
+     "body": [
+      "“I’ll study on Wednesday evening” sounds like a plan. But when does it start? Where? With which page? On Wednesday, a tired person has to answer all of that.",
+      "A **[[study-time-slot|time slot]]** has the answers in it already. It has a start, a place and one task.",
+      {
+       "table": [
+        [
+         "Vague plan",
+         "Time slot"
+        ],
+        [
+         "Study on Wednesday evening",
+         "Wednesday, when the dishes are done, at the kitchen table: ten questions from Chapter 2"
+        ],
+        [
+         "Do some Spanish this week",
+         "Monday and Thursday, on the 7:40 bus: say yesterday’s words from memory"
+        ],
+        [
+         "Work on the course at the weekend",
+         "Saturday, after the market, on the sofa: watch one video and write three questions"
+        ]
+       ]
+      },
+      "The start can be a clock time. It can also be something that happens every time, such as the end of a shift. The Everyday Life track calls this an **[[life-anchor|anchor]]**. It’s useful when your hours change.",
+      "Look at the tasks in the right column. Each one is small enough to finish, and you can tell when it’s done. “Do some Spanish” never ends."
+     ]
+    },
+    {
+     "h": "Give each task more room",
+     "body": [
+      "You can’t remove every surprise from a week. You can leave space for some of them. Here are three ways.",
+      {
+       "ol": [
+        "**Time it once.** Choose a normal task, such as reading three pages with notes. Write down the start and the end. Next time, plan with *that* number and not with your hope.",
+        "**Keep one spare slot.** Leave one slot in the week without a task. When Monday goes wrong, Monday’s task moves there.",
+        "**Plan less than you have.** If you find four open hours, plan about two. This is a handy rule, not a research finding. Change it after two weeks if it doesn’t fit."
+       ]
+      },
+      "Does planning time help at all? A review of many studies, published in 2021, found a moderate link. People who manage their time more also tend to do somewhat better at work and in their studies. The link with *well-being* was even stronger. A link doesn’t prove a cause, but it’s a good reminder: a plan is also there to make your week feel calmer. If it makes you feel worse, make it smaller."
+     ]
+    },
+    {
+     "h": "Three sizes for a study week",
      "body": [
       {
        "fig": "<svg viewBox=\"0 0 340 268\"><text x=\"8\" y=\"20\" font-weight=\"700\">Full</text><rect class=\"d-lup\" x=\"8\" y=\"30\" width=\"84\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"50\" y=\"54\" text-anchor=\"middle\">25 min</text><rect class=\"d-lup\" x=\"100\" y=\"30\" width=\"84\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"142\" y=\"54\" text-anchor=\"middle\">25 min</text><rect class=\"d-lup\" x=\"192\" y=\"30\" width=\"52\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"218\" y=\"54\" text-anchor=\"middle\">10 min</text><rect class=\"d-gold\" x=\"252\" y=\"30\" width=\"80\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"292\" y=\"54\" text-anchor=\"middle\">spare</text><text x=\"8\" y=\"106\" font-weight=\"700\">Medium</text><rect class=\"d-lup\" x=\"8\" y=\"116\" width=\"84\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"50\" y=\"140\" text-anchor=\"middle\">25 min</text><rect class=\"d-lup\" x=\"100\" y=\"116\" width=\"52\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"126\" y=\"140\" text-anchor=\"middle\">10 min</text><text x=\"8\" y=\"192\" font-weight=\"700\">Tiny</text><rect class=\"d-sage\" x=\"8\" y=\"202\" width=\"60\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"38\" y=\"226\" text-anchor=\"middle\">2 min</text><rect class=\"d-sage\" x=\"76\" y=\"202\" width=\"60\" height=\"40\" rx=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"106\" y=\"226\" text-anchor=\"middle\">2 min</text><text class=\"s\" x=\"150\" y=\"219\">Same subject,</text><text class=\"s\" x=\"150\" y=\"236\">much less time</text></svg>",
@@ -3222,40 +2783,22 @@ ICA.addUnit({
         ]
        ]
       },
-      "All three are real weeks in your plan. The tiny one isn’t a failed full week. You wrote it yourself, on a calm day, for somebody who’d need it: you."
-     ]
-    },
-    {
-     "h": "Step 1: write the full week",
-     "body": [
-      "Take the slots from Lesson 1. For each one, write a start, a place and one task. Two to four slots are plenty.",
+      "All three are real weeks in your plan. The tiny one isn’t a failed full week. You wrote it yourself, on a calm day, for somebody who’d need it: you.",
+      {
+       "h": "How to cut"
+      },
       {
        "list": [
-        "Put new or hard things where you have the most energy.",
-        "Let something from the first slot come back in a later one, from memory. That’s how you spread your practice.",
-        "Keep one spare slot.",
-        "Plan the break too, if a slot is longer than about half an hour."
+        "**Full:** two to four slots, and one spare. Put new or hard things where you have the most energy. Let something from the first slot come back in a later one, from memory.",
+        "**Medium:** keep the slot in which you *do* something: recall, speak, solve or make. Leave out the extras, such as an additional video or neat notes.",
+        "**Tiny:** say three words, or read your last note. Twice in the week is enough. If you could do it in bed, in the dark, in your coat, it’s tiny."
        ]
-      }
+      },
+      "And there’s a size below tiny, for the worst weeks: **nothing**. It doesn’t need a plan. It only needs a way back."
      ]
     },
     {
-     "h": "Step 2: write the medium week",
-     "body": [
-      "Now a relative is visiting, or there’s extra work. What would you keep?",
-      "Keep the slot that does the most for you. For many goals, it’s the one in which you *do* something: recall, speak, solve or make. Keep one short review as well. Leave out the extras, such as an additional video or neat notes."
-     ]
-    },
-    {
-     "h": "Step 3: write the tiny week",
-     "body": [
-      "Imagine that you have a fever, or that you slept for four hours. What could you still do without getting up?",
-      "A tiny task is something like this: say three words. Look at one diagram. Hum the tune. Read your last note. Twice in the week is enough. If you could do it in bed, in the dark, in your coat, it’s tiny.",
-      "And there’s a size below tiny, for the worst weeks: **nothing**. It doesn’t need a plan. It only needs the way back that you’ll write in Step 5."
-     ]
-    },
-    {
-     "h": "Step 4: choose your signals",
+     "h": "Signals, and a way back",
      "body": [
       "In a hard week, it’s difficult to decide anything. So decide now. A **signal** is something that you’ll notice, and it tells you which size to use.",
       {
@@ -3282,20 +2825,14 @@ ICA.addUnit({
         ]
        ]
       },
-      "Write yours as if-then plans: “If I’ve missed two slots in a row, then I’ll go one size smaller.” Nobody has to feel bad for the plan to change. The signal does the deciding."
-     ]
-    },
-    {
-     "h": "Step 5: leave a way back",
-     "body": [
+      "Write yours as if-then plans: “If I’ve missed two slots in a row, then I’ll go one size smaller.” Nobody has to feel bad for the plan to change. The signal does the deciding.",
       "Write two lines at the bottom of the sheet:",
       {
        "ol": [
         "**My next-step note** goes… (in the book, on the calendar, in one note on my phone)",
         "**After a gap** I’ll… (recall for a few minutes, look, choose one small step, set the next slot)"
        ]
-      },
-      "Then put the sheet where you’ll see it."
+      }
      ]
     },
     {
@@ -3411,8 +2948,8 @@ ICA.addUnit({
          "That’s a medium week, or even a full one. Cut it."
         ],
         [
-         "“I’ll decide each Sunday how I feel.”",
-         "Decide the signals now, on a calm day."
+         "“A full plan is a serious plan.”",
+         "A plan with gaps can survive a bad day."
         ],
         [
          "“After a tiny week, I owe two full ones.”",
@@ -3431,7 +2968,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Write three weeks on a calm day. Let a signal choose the size, and leave yourself a way back."
+       "key": "Give a few small tasks a start and a place, keep one slot spare, and let a signal choose the size."
       },
       "There’s a short version in {{study-three-size-week}}.",
       {
@@ -3439,9 +2976,9 @@ ICA.addUnit({
       },
       {
        "terms": [
-        "study-three-size-week",
-        "study-next-step-note",
-        "life-tiny-version"
+        "study-planning-fallacy",
+        "study-time-slot",
+        "study-three-size-week"
        ]
       }
      ]
@@ -3474,8 +3011,70 @@ ICA.addUnit({
      ]
     },
     {
-     "id": "s1u4-l7-x2",
+     "id": "s1u4-l7-x6",
      "after": 1,
+     "type": "spot",
+     "q": "Read this plan. Tap the parts that are **too vague** to be a time slot.",
+     "ask": "is too vague",
+     "parts": [
+      {
+       "t": "On Monday, when I get off the train, I’ll sit on the bench and review ten words.",
+       "flag": false,
+       "why": "Start, place and task are all there."
+      },
+      " ",
+      {
+       "t": "I’ll do more listening during the week.",
+       "flag": true,
+       "why": "When? Where? How much? The plan doesn’t say."
+      },
+      " ",
+      {
+       "t": "On Thursday at 19:00, at the library, I’ll do Exercise 4.",
+       "flag": false,
+       "why": "It’s clear enough to follow when you’re tired."
+      },
+      " ",
+      {
+       "t": "At some point I’ll get better at grammar.",
+       "flag": true,
+       "why": "This is a hope. It has no start and no task."
+      },
+      " ",
+      {
+       "t": "Sunday after lunch is my spare slot.",
+       "flag": false,
+       "why": "A spare slot has no task yet, and that’s its job."
+      }
+     ]
+    },
+    {
+     "id": "s1u4-l7-x3",
+     "after": 2,
+     "type": "number",
+     "q": "Someone timed three tasks. Reading took 20 minutes, the exercise took 25 and checking the answers took 10. They want to do all three twice next week, and add one spare slot of 30 minutes. How many minutes should they set aside?",
+     "answer": 140,
+     "tol": 0,
+     "unit": "minutes",
+     "why": "One round is 20 + 25 + 10 = 55 minutes. Two rounds are 110 minutes. With the spare slot, that’s 110 + 30 = 140 minutes.",
+     "wrongs": [
+      {
+       "v": 110,
+       "why": "That’s both rounds, but the spare slot is missing."
+      },
+      {
+       "v": 85,
+       "why": "That’s one round and the spare slot. They want two rounds."
+      },
+      {
+       "v": 170,
+       "why": "You counted the spare slot twice. There’s only one."
+      }
+     ]
+    },
+    {
+     "id": "s1u4-l7-x2",
+     "after": 3,
      "type": "sort",
      "q": "Someone is learning to sew. Which week does each task belong to?",
      "buckets": [
@@ -3517,32 +3116,8 @@ ICA.addUnit({
      ]
     },
     {
-     "id": "s1u4-l7-x3",
-     "after": 2,
-     "type": "number",
-     "q": "A full week has two slots of 25 minutes, one of 10 minutes and one spare slot of 25 minutes. The spare stays empty this week. How many minutes of study is that?",
-     "answer": 60,
-     "tol": 0,
-     "unit": "minutes",
-     "why": "2 × 25 = 50, and 50 + 10 = 60 minutes. The spare slot was free, so it doesn’t count.",
-     "wrongs": [
-      {
-       "v": 85,
-       "why": "You counted the spare slot, but nothing was moved into it."
-      },
-      {
-       "v": 35,
-       "why": "You counted only one slot of 25 minutes. There are two."
-      },
-      {
-       "v": 50,
-       "why": "The slot of 10 minutes is missing."
-      }
-     ]
-    },
-    {
      "id": "s1u4-l7-x4",
-     "after": 5,
+     "after": 4,
      "type": "spot",
      "q": "Tap the signals that will work **without a long discussion with yourself**.",
      "ask": "will work as a signal",
@@ -3580,7 +3155,7 @@ ICA.addUnit({
     },
     {
      "id": "s1u4-l7-x5",
-     "after": 7,
+     "after": 6,
      "type": "match",
      "q": "This plan for learning Arabic has some weak places. Match each one with its repair.",
      "pairs": [
@@ -3607,33 +3182,8 @@ ICA.addUnit({
      ]
     },
     {
-     "id": "s1u4-l7-x6",
-     "after": 7,
-     "type": "mcq",
-     "q": "In the driving example, a child has a fever on Tuesday morning. What does the plan say?",
-     "options": [
-      {
-       "t": "Study on Tuesday anyway, because the slot is fixed",
-       "why": "The signal says something else."
-      },
-      {
-       "t": "Name three signs, twice this week",
-       "ok": true,
-       "why": "The signal “a child is ill” means tiny."
-      },
-      {
-       "t": "Move all the week’s study to Sunday after lunch",
-       "why": "One spare slot can’t hold a whole week."
-      },
-      {
-       "t": "Stop, and begin again with a new plan next month",
-       "why": "The plan already has a size for this."
-      }
-     ]
-    },
-    {
      "id": "s1u4-l7-x7",
-     "after": 8,
+     "after": 7,
      "type": "explain",
      "q": "Someone shows you a plan: “Full: one hour every day. Medium: 45 minutes every day. Tiny: 30 minutes every day.” Suggest a kinder version, and say why.",
      "size": "3–5 sentences",
@@ -3671,6 +3221,14 @@ ICA.addUnit({
    },
    "sources": [
     {
+     "t": "Buehler, Griffin and Ross (1994): Exploring the “planning fallacy”: Why people underestimate their task completion times, Journal of Personality and Social Psychology",
+     "url": "https://doi.org/10.1037/0022-3514.67.3.366"
+    },
+    {
+     "t": "Aeon, Faber and Panaccio (2021): Does time management work? A meta-analysis, PLOS ONE",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7799745/"
+    },
+    {
      "t": "Gollwitzer and Sheeran (2006): Implementation intentions and goal achievement, Advances in Experimental Social Psychology",
      "url": "https://doi.org/10.1016/S0065-2601(06)38002-1"
     },
@@ -3682,13 +3240,20 @@ ICA.addUnit({
      "t": "Royal College of Occupational Therapists: Managing energy",
      "url": "https://www.rcot.co.uk/learn-about-occupational-therapy/ot-advice/lift-up/energy"
     }
+   ],
+   "read": [
+    {
+     "book": "colsucc",
+     "where": "Chapter 3, “Managing Your Time and Priorities”",
+     "note": "Written for college students in the United States. Take the ideas that fit your week."
+    }
    ]
   }
  ],
  "bank": [
   {
    "id": "s1u4-q01",
-   "lesson": "s1u4-l1",
+   "lesson": "s1u4-l7",
    "level": 1,
    "q": "What is the **planning fallacy**?",
    "options": [
@@ -3713,7 +3278,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u4-q02",
-   "lesson": "s1u4-l1",
+   "lesson": "s1u4-l7",
    "level": 1,
    "q": "Which three things does a **time slot** have?",
    "options": [
@@ -3733,106 +3298,6 @@ ICA.addUnit({
      "t": "A start, a place and one task",
      "ok": true,
      "why": "With these three, a tired person can simply begin."
-    }
-   ]
-  },
-  {
-   "id": "s1u4-q03",
-   "lesson": "s1u4-l1",
-   "level": 2,
-   "q": "Which of these is a clear time slot?",
-   "options": [
-    {
-     "t": "Friday, after I close the shop, at the counter: five problems",
-     "ok": true,
-     "why": "Start, place and task are all there."
-    },
-    {
-     "t": "Every day, as much as I can, wherever I am",
-     "why": "It has no start and no task."
-    },
-    {
-     "t": "This weekend, if the weather is bad and nobody visits",
-     "why": "It depends on luck."
-    },
-    {
-     "t": "Chapter 3, as soon as possible, and then Chapter 4 as well",
-     "why": "There’s a task, but no start and no place."
-    }
-   ]
-  },
-  {
-   "id": "s1u4-q04",
-   "lesson": "s1u4-l1",
-   "level": 2,
-   "q": "A woman has ten minutes while her daughter is at football practice. Which task fits best?",
-   "options": [
-    {
-     "t": "Begin a long essay for her course",
-     "why": "Starting a long text takes longer than that."
-    },
-    {
-     "t": "Watch a lecture of an hour at double speed",
-     "why": "It doesn’t fit, even at double speed."
-    },
-    {
-     "t": "Answer five questions from memory",
-     "ok": true,
-     "why": "It’s short, useful and easy to stop."
-    },
-    {
-     "t": "Plan the study time for the whole coming year",
-     "why": "A year is too much for ten minutes, and too far away."
-    }
-   ]
-  },
-  {
-   "id": "s1u4-q05",
-   "lesson": "s1u4-l1",
-   "level": 3,
-   "q": "A plan has six study slots and no spare. In three weeks, it has worked once. What’s the best first change?",
-   "options": [
-    {
-     "t": "Add a seventh slot, to make up for lost time",
-     "why": "It makes a tight plan tighter."
-    },
-    {
-     "t": "Cut it to three slots and add a spare",
-     "ok": true,
-     "why": "Now one bad day doesn’t break the week."
-    },
-    {
-     "t": "Keep the plan and wait for an easier month",
-     "why": "The same plan will meet the same weeks."
-    },
-    {
-     "t": "Move all six slots to late at night, when it’s quiet",
-     "why": "That takes time from sleep."
-    }
-   ]
-  },
-  {
-   "id": "s1u4-q06",
-   "lesson": "s1u4-l1",
-   "level": 3,
-   "q": "A nurse finds that her week has no open time at all this month. Which reading of the week fits this lesson?",
-   "options": [
-    {
-     "t": "She should count two hours of sleep as open time",
-     "why": "Sleep is needed time."
-    },
-    {
-     "t": "She has made a mistake, because every week has open time",
-     "why": "Some weeks don’t have any."
-    },
-    {
-     "t": "She isn’t interested enough, or she’d have found the time",
-     "why": "A full week says nothing about interest."
-    },
-    {
-     "t": "The week is full, so she could add one tiny task, or wait",
-     "ok": true,
-     "why": "Both are good decisions in a full season."
     }
    ]
   },

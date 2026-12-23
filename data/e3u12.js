@@ -3026,9 +3026,9 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Leaning on it: what one study found",
+          h:"Leaning on it",
           body:[
-            "**Leaning on it.** In a field experiment with nearly 1,000 high school students in Turkey (Bastani and colleagues, *PNAS*, 2025), students who practiced math with a plain GPT-4 chatbot did better in practice. But in the exam without the chatbot, they did about 17% worse than students who never had it. A version that gave hints instead of answers largely removed that harm. The study was about math, but the idea carries over. If the tool does the thinking, you practice watching, not doing.",
+            "**Leaning on it.** If the tool does the thinking, you practice watching, not doing. A large study with math students found that practice with a plain chatbot went very well, and the exam without it went worse. The study is in the Working with AI lesson *Keeping your skills sharp, and staying current calmly*. *Learning with AI without handing over the thinking* (How Learning Works, Unit 7) shows the same habit for any subject.",
             {
               warn:"In a voice conversation, a chatbot may understand you even when your pronunciation is off. Being understood is not proof that you said it right. Compare yourself with real recordings, as in shadowing (Lesson 8)."
             }
@@ -4557,7 +4557,7 @@ ICA.addUnit({
           "**Signs of translated-sounding Japanese** include 私は or 私の in every sentence, あなた for someone you know, and [彼]{かれ} and [彼女]{かのじょ} for people you would call by name."
         ],
         pro:[
-          "**Over-reliance.** In a field experiment with nearly 1,000 high school math students in Turkey, Bastani and colleagues (*PNAS*, 2025) found that a GPT-4 chatbot raised scores during practice, but students who had used the plain version scored about 17% lower than a control group once it was taken away. A version designed to give hints rather than answers largely removed that harm. The study was about math, not language learning, but it shows why the order “try, hint, fix” matters.",
+          "**Over-reliance.** If the tool does the thinking, you practice watching it, and a test without the tool can go badly. Asking for hints instead of answers helps. The research is in the Working with AI track.",
           "**Privacy.** Japan’s Personal Information Protection Commission warned in June 2023 that personal information entered into generative AI services may be used for machine learning, that answers can contain inaccurate information, and that users should check the provider’s terms and privacy policy. What is kept, reviewed or used for training depends on the service and your settings ({{ai-privacy-disclosure}}).",
           "**Speaking practice.** In voice mode, speech recognition may understand you even when your pronunciation is off. Being understood is useful, but it isn’t feedback: compare yourself with real recordings and shadow them.",
           "**Rules and honesty.** Tests, many courses and job applications assess your own Japanese. Follow each one’s rules on AI, and say how you used it when asked ({{japanese-plagiarism-ai}}, {{ai-chatbot-accuracy}})."
@@ -5367,7 +5367,7 @@ ICA.addUnit({
         {
           t:"He may do well with the tool and worse without it",
           ok:true,
-          why:"In the 2025 study, students who used a plain chatbot did better in practice but about 17% worse in the exam without it. Hints, then fixing it himself, would help."
+          why:"He practices accepting corrections, not writing. Hints, then fixing it himself, would help."
         },
         {
           t:"The chatbot may stop helping once it notices the copying",
