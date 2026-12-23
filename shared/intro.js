@@ -242,11 +242,11 @@ ICA.intro = function(done){
            {t:"Cheep.", who:"chick", pose:"happy"},
            {t:"It knows every path in this town. It doesn’t get lost. ...It was testing you, wasn’t it?", who:"mugi", mood:"oops"},
            {t:"Wait. Are you the new student starting today?", who:"mugi", mood:"think", choice:"Yes, that’s me!"},
-           {t:"Then you’ve already passed your first test! Welcome to IT CHICK Academy!" + (ICA.newWelcome ? "" : " Come in, come in!"), who:"mugi", mood:"yay", pose:"wings"}].concat(!ICA.newWelcome ? [] : [
+           {t:"Then you’ve already passed your first test! Welcome to IT CHICK Academy!", who:"mugi", mood:"yay", pose:"wings"},
            {t:"I have something for you. Every new student gets one!", who:"mugi", mood:"tip"}]
            .concat(gift())
-           .concat([{t:"The games that practice your lessons are always free. A Just for fun game costs one token, and you get 3 free tokens every day.", who:"mugi", mood:"tip", pose:"happy"},
-           {t:"Now, come in, come in!", who:"mugi", mood:"yay", pose:"wings"}])), function(){ cleared = true; close(); });
+           .concat([{t:"It’s perfect for study breaks. ...Ask me how I know.", who:"mugi", mood:"tip", pose:"happy"},
+           {t:"Now, come in, come in!", who:"mugi", mood:"yay", pose:"wings"}]), function(){ cleared = true; close(); });
     });
   }
   /* owner, 23 Dec 2026: Mugi gives the new student the game system and the 10 starter tokens (once; when the story is played
@@ -254,7 +254,7 @@ ICA.intro = function(done){
   function gift(){
     var Z = window.ICAPrizes, l = [{t:"You got a game system! The whole Arcade is inside.", item:1}], n;
     try { if (!Z || !Z.giveStarter) return l;
-      if (!Z.load().gift || ICA.preview) l.push({t:"And " + Z.tok(Z.TOK.gift) + " to play with!", item:2, n:Z.TOK.gift, run:function(){ try { Z.giveStarter("intro", true); } catch(e){} }});
+      if (!Z.load().gift) l.push({t:"And " + Z.tok(Z.TOK.gift) + " to play with!", item:2, n:Z.TOK.gift, run:function(){ try { Z.giveStarter("intro", true); } catch(e){} }});
       else if ((n = Z.tokens().total)) l.push({t:"Your " + Z.tok(n) + (n === 1 ? " is" : " are") + " safe inside.", item:2, n:n});
     } catch(e){}
     return l;
@@ -262,8 +262,7 @@ ICA.intro = function(done){
   function close(){
     if (ended) return; ended = true; window.removeEventListener("resize", fit); if (window.ICATheme) ICATheme.stop();
     /* a skipped intro: the last page of the setup (index.html) gives the starter tokens instead */
-    function finish(){ if (host.parentNode) host.parentNode.removeChild(host); document.documentElement.style.overflow = ""; if (done) done();
-      if (cleared && !ICA.newWelcome) try { if (window.ICAPrizes && ICAPrizes.giveStarter) ICAPrizes.giveStarter("intro"); } catch(e){} }
+    function finish(){ if (host.parentNode) host.parentNode.removeChild(host); document.documentElement.style.overflow = ""; if (done) done(); }
     if (RM) return finish();
     // squares grow across the screen from the top left (a classic 8-bit transition), a white flash, then the welcome fades in
     var wc = document.createElement("canvas"), dpr = Math.min(2, window.devicePixelRatio || 1), Wd = innerWidth, Hd = innerHeight, CELL = 28;
