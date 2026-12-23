@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v310";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v311";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -50,6 +50,9 @@ ICA.unitLessons = function(uid){ var u = ICA.unitById[uid]; return u ? u.lessons
 /* capstones (Pass 25): one project per track, data/capstones.js; progress lives in lessonState(c.id) like a lesson's Apply */
 ICA.capstones = {};
 ICA.addCapstone = function(c){ ICA.capstones[c.track] = c; };
+/* the version a data file is asked for with: "h" + a hash of its content (written into catalog.js by tools/stamp.py), so an update
+   downloads only the files that changed and sw.js can open an unchanged one from the phone; the app version when there is no hash */
+ICA.dataV = function(f){ return ((window.ICA_CATALOG || {}).hash || {})[f.replace(/^data\/|\.js$/g, "")] || ICA.version; };
 ICA.loadAll = function(base, done, opt){
   ICA.base = base; opt = opt || {};
   var files = ["data/tracks.js","data/books.js","data/audio-index.js","data/audio-listen.js","data/listen-credits.js","data/reader-index.js","data/capstones.js"].concat((window.ICA_CATALOG||{units:[]}).units.concat(ICA.preview ? (window.ICA_CATALOG||{}).preview || [] : []).map(function(u){ var sw = ICA.preview && ICA.pilot && ((window.ICA_CATALOG||{}).previewSwap||[]).indexOf(u) >= 0; return (sw ? "data/preview/" : "data/")+u+".js"; }));   /* previewSwap: with ?preview=1, a redone unit loads from data/preview/ instead of the live one */
@@ -66,7 +69,7 @@ ICA.loadAll = function(base, done, opt){
     if (ui){ ui.classList.add("out"); setTimeout(function(){ if (ui.parentNode) ui.parentNode.removeChild(ui); }, 260); } } }
   /* all files download at once; async=false keeps them running in list order */
   files.forEach(function(f){
-    var s = document.createElement("script"); s.async = false; s.src = base + f + "?v=" + ICA.version;
+    var s = document.createElement("script"); s.async = false; s.src = base + f + "?v=" + ICA.dataV(f);
     s.onload = one; s.onerror = function(){ failed.push(f); one(); };
     document.head.appendChild(s);
   });
@@ -1500,7 +1503,7 @@ ICA.autoSay = function(){
 /* pages that don't load the course (the labs) still get the audio list, so Mugi's bubbles can speak there too */
 setTimeout(function(){
   if (window.ICA_AUDIO || !document.body) return;
-  var sc = document.createElement("script"); sc.src = ICA.base + "data/audio-index.js?v=" + ICA.version;
+  var sc = document.createElement("script"); sc.src = ICA.base + "data/audio-index.js?v=" + ICA.dataV("data/audio-index.js");
   sc.onload = function(){ ICA.voiceScan(document.body); ICA.autoSay(); }; document.head.appendChild(sc);
 }, 1200);
 
