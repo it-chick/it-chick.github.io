@@ -122,9 +122,9 @@ function build(style){
 
 var song = null, timer = null, step = 0, next = 0, style = null;
 /* The welcome mix (the owner's own, 23 Dec 2026, made in dev/music/welcome-mixer): the soft bells and soft bass of the first
-   screen simply carry on after the chick's cheep; about four bars later, on a bar line, the bells stop, the other instruments
-   come in and the tune starts from the top. No fades: she doesn't like them. The soft bass never stops. */
-var WEL = {bars:4, bells:1.4, sub:0.95, sq:0.5, arp:0.5, bass:1, drums:1, chirps:1, cheep:1.5};
+   screen simply carry on after the chick's cheep; the tune never jumps. When its phrase (4 bars) ends, the bells
+   stop and the other instruments take over at the start of the next phrase, 2 to 6 bars after the cheep, about 4 on average. No fades: she doesn't like them. The soft bass never stops. */
+var WEL = {wait:2, bells:1.4, sub:0.95, sq:0.5, arp:0.5, bass:1, drums:1, chirps:1, cheep:1.5};
 var wel = false, joinIn = 0;   /* wel: the welcome mix is on; joinIn: 16ths left until the others come in */
 function soft(e, t, e16, a, b){   /* melody on bells, soft bass */
   if (e.i === "sq" && a) INST.bell(e.n - 12, t, e.d * e16 * 2, 0.25 * a, MUS);
@@ -143,7 +143,7 @@ function play(e, t, e16){
   else if (e.k) drum(e.k, t, e.v || 1, MUS);
   else INST[e.i](e.n, t, e.d * e16 * 2, e.v || 1, MUS);
 }
-function joined(){ if (joinIn > 0 && --joinIn === 0) step = 0; }   /* the full tune starts from the top */
+function joined(){ if (joinIn > 0) joinIn--; }   /* the tune simply goes on, so nothing is cut */
 function tick(){
   if (!AC || !song || AC.state !== "running") return; levels();
   var e16 = 60 / song.bpm / 4;
@@ -179,8 +179,9 @@ T.full = function(){
   if (wel) joinIn = toJoin(step); else { step = 0; next = t + 0.06; }
   TONE.frequency.cancelScheduledValues(t); TONE.frequency.setValueAtTime(1500, t); TONE.frequency.exponentialRampToValueAtTime(18000, t + 0.25);
 };
-/* 16ths from here to the bar line nearest to WEL.bars bars away */
-function toJoin(s){ return Math.round((s + WEL.bars * 16) / 16) * 16 - s; }
+/* 16ths from here to the first new phrase (every 4 bars) that is at least WEL.wait bars away, whenever the player taps
+   (owner, 23 Dec 2026: it "cuts … abruptly", depending on the tap) */
+function toJoin(s){ return Math.ceil((s + WEL.wait * 16) / 64) * 64 - s; }
 T.WEL = WEL; T.mix = function(){ return {welcome:wel, hush:hush, joinIn:joinIn}; };
 T.hushed = function(){ return hush; };
 

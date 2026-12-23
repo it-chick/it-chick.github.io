@@ -8,7 +8,7 @@
    Skip is always available. Sounds use shared/arcadefx.js at the effects volume. Reduced motion: no walking animation.
    Sound (owner asked 20 Nov 2026): a volume slider sits by Skip (voices, music and effects together, 50% to start). A Start
    card gives the browser its tap; the first screen has a quiet version of the theme (soft bells, soft bass). It carries on after
-   the chick's first "Cheep?", and the 8-bit instruments join about four bars later (the owner's mix, see WEL in theme.js). */
+   the chick's first "Cheep?", and the 8-bit instruments join at the next phrase (the owner's mix, see WEL in theme.js). */
 (function(){
 "use strict";
 /* palette, sprites and tile painters live in shared/chickpix.js (shared with the Chick Code lab) */
