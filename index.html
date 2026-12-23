@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="shared/style.css?v=084e2b2e">
-<script src="shared/catalog.js?v=v316"></script>
-<script src="shared/engine.js?v=v316"></script>
+<script src="shared/catalog.js?v=v317"></script>
+<script src="shared/engine.js?v=v317"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=21bba96d"></script>
 <link rel="stylesheet" href="shared/device.css?v=e3bff103">
@@ -426,7 +426,7 @@ function setupWithIntro(){
   var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=2164d339"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=e2cd0fbe", "shared/chickpix.js?v=9e9ef761", "shared/intro.js?v=9b80633f"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=e2cd0fbe", "shared/chickpix.js?v=9e9ef761", "shared/intro.js?v=2ddb63f2"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 function trackPicker(){
   var st = ICA.load();
