@@ -249,11 +249,11 @@ ICA.intro = function(done){
            {t:"Now, come in, come in!", who:"mugi", mood:"yay", pose:"wings"}]), function(){ cleared = true; close(); });
     });
   }
-  /* owner, 23 and 24 Dec 2026: Mugi gives the new student the game system and the 10 starter tokens. The same light line every time;
-     the tokens are really given only once (giveStarter), here, so no note pops up later over a game. */
+  /* owner, 23 and 24 Dec 2026: Mugi gives the new student the game system and the 10 starter tokens. The tokens come
+     only once, so somebody who already has them (setup run again) sees just the game system. */
   function gift(){
     var Z = window.ICAPrizes, l = [{t:"You got a game system! The whole Arcade is inside.", item:1}];
-    if (Z && Z.giveStarter) l.push({t:"You also got play tokens!", item:2, n:Z.TOK.gift, run:function(){ try { Z.giveStarter("intro", true); } catch(e){} }});
+    if (Z && Z.giveStarter && !Z.load().gift) l.push({t:"You also got play tokens!", item:2, n:Z.TOK.gift, run:function(){ try { Z.giveStarter("intro", true); } catch(e){} }});
     return l;
   }
   function close(){
