@@ -41,6 +41,7 @@ M.note = function(n, at, len, vel){
   function off(when){ var u = Math.max(when || AC.currentTime, t + 0.22); g.gain.setTargetAtTime(0.0001, u, 0.09); os.forEach(function(o){ try { o.stop(u + 0.7); } catch(e){} }); }
   if (len) off(t + len); return {off:off};
 };
+M.ctx = function(){ return audio(); }; M.out = function(){ return OUT; }; M.level = level;
 M.now = function(){ return audio() ? AC.currentTime : 0; };
 
 /* ---------- drawing ---------- */
@@ -115,7 +116,8 @@ document.addEventListener("fullscreenchange", function(){ if (!document.fullscre
 document.addEventListener("keydown", function(e){ if (e.key === "Escape") small(); });
 root.addEventListener("hashchange", small);
 /* the lit key in "Follow the lights" */
-function light(el){ var s = st(el); ICA.$$(".pk.next", el).forEach(function(b){ b.classList.remove("next"); }); if (s.follow === undefined || s.follow === null) return; var x = s.p.tune[s.follow]; if (!x) return; var n = midi(x[0]), b = keyEl(el, n); if (b){ b.classList.add("next"); view(el, n); } }
+function light(el){ var s = st(el); if (s.follow !== undefined && s.follow !== null) while (s.p.tune[s.follow] && !s.p.tune[s.follow][0]) s.follow++;   /* a rest has no key: go to the next note */
+  ICA.$$(".pk.next", el).forEach(function(b){ b.classList.remove("next"); }); if (s.follow === undefined || s.follow === null) return; var x = s.p.tune[s.follow]; if (!x) return; var n = midi(x[0]), b = keyEl(el, n); if (b){ b.classList.add("next"); view(el, n); } }
 function quiet(el){ var s = st(el); s.tm.forEach(clearTimeout); s.tm = []; ICA.$$(".pk.play", el).forEach(function(b){ b.classList.remove("play"); }); (s.live || []).forEach(function(v){ if (v) v.off(); }); s.live = []; var h = el.querySelector("[data-hear]"); if (h) h.textContent = "▶ Hear it"; s.playing = false; }
 function hear(el){ var s = st(el); if (s.playing){ quiet(el); return; } quiet(el); s.follow = null; light(el);
   var t0 = M.now() + 0.15, beat = 60 / (s.p.bpm || 96), t = 0; if (!level()) say(el, "The sound is off. Turn it up in Settings → Sound effects.", "no"); s.playing = true; el.querySelector("[data-hear]").textContent = "■ Stop";
@@ -127,7 +129,7 @@ function press(el, n, quietly){
   if (!quietly){ var v = M.note(n); if (v){ if (s.down[n]) s.down[n].off(); s.down[n] = v; } }
   b.classList.add("down"); if (!level() && !s.warned){ s.warned = 1; if (!(s.p.steps && s.step < s.p.steps.length)) say(el, "The sound is off. Turn it up in Settings → Sound effects.", "no"); }
   if (s.follow !== undefined && s.follow !== null){ var x = s.p.tune[s.follow];
-    if (midi(x[0]) === n){ s.follow++; if (s.follow >= s.p.tune.length){ s.follow = null; light(el); say(el, ICA.md(s.p.tuneDone || "**You played the whole tune!** Now try it once more, a little more smoothly."), "ok"); } else { say(el, "Note " + s.follow + " of " + s.p.tune.length); light(el); } }
+    if (midi(x[0]) === n){ s.follow++; while (s.p.tune[s.follow] && !s.p.tune[s.follow][0]) s.follow++; if (s.follow >= s.p.tune.length){ s.follow = null; light(el); say(el, ICA.md(s.p.tuneDone || "**You played the whole tune!** Now try it once more, a little more smoothly."), "ok"); } else { say(el, "Note " + s.follow + " of " + s.p.tune.length); light(el); } }
     else say(el, "Almost! Look for the glowing key.", "part"); return; }
   var q = s.p.steps && s.p.steps[s.step]; if (!q) return;
   if (!fits(n, q.ok, all)){ flash(b, "bad"); s.miss = (s.miss || 0) + 1; var nm = black(n) ? "That’s a black key." : q.name === false ? "Not that one." : "That’s " + (/^[AEF]/.test(letter(n)) ? "an " : "a ") + "**" + letter(n) + "**."; say(el, ICA.md(nm + " " + (q.hint || "")), "no"); if (s.onMiss) s.onMiss(n, nm + " " + (q.hint || "")); return; }

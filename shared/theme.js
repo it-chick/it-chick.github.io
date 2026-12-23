@@ -139,6 +139,7 @@ function play(e, t, e16){
     if (e.k) return drum(e.k, t, (e.v || 1) * WEL.drums, MUS);
     return INST[e.i](e.n, t, e.d * e16 * 2, (e.v || 1) * WEL[e.i], MUS);
   }
+  if (T.mute && T.mute[e.k ? "drums" : e.c ? "sq" : e.i]) return;   /* a lesson takes the tune apart, layer by layer (score.js) */
   if (e.c) chirp(t, 1, MUS, style === "soft");
   else if (e.k) drum(e.k, t, e.v || 1, MUS);
   else INST[e.i](e.n, t, e.d * e16 * 2, e.v || 1, MUS);

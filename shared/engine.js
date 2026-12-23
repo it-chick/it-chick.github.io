@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v307";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v308";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -194,6 +194,8 @@ ICA.mergeStores = function(L, R){
   var ld = la.daily || {}, rd = ra.daily || {}; if (ld.last || rd.last) m.arcade.daily = (+ld.last || 0) >= (+rd.last || 0) ? ld : rd;
   var lk = ((L.labs || {}).kanji || {}).c, rk = ((R.labs || {}).kanji || {}).c;
   if (lk || rk){ m.labs = m.labs || {}; m.labs.kanji = m.labs.kanji || {}; m.labs.kanji.c = mergeMap(lk, rk, cardPick); }
+  var lt = ((L.labs || {}).music || {}).tunes, rt = ((R.labs || {}).music || {}).tunes;   /* tunes from the Music Lab: the newer copy of each; a deleted one stays deleted */
+  if (lt || rt){ m.labs = m.labs || {}; m.labs.music = m.labs.music || {}; m.labs.music.tunes = mergeMap(lt, rt, function(p, q){ return +p.ts >= +q.ts ? p : q; }); }
   var seenR = {}; m.reports = (L.reports || []).concat(R.reports || []).filter(function(x){ var k = JSON.stringify(x); if (seenR[k]) return false; seenR[k] = 1; return true; });
   m.welcomed = !!(L.welcomed || R.welcomed);
   return m;
@@ -353,16 +355,18 @@ ICA.blocks = function(list){
     if (b.code !== undefined){ var cid = "cb" + Math.random().toString(36).slice(2, 8); ICA.codes = ICA.codes || {}; ICA.codes[cid] = b.code;
       /* a lab link is the main action: on a phone it gets its own full-width row under the label, Copy stays small (Dec 2026) */
       return '<figure class="codeblk'+(/output|console|printout/i.test(b.label || "") ? ' out' : '')+(b.weblab || b.pylab ? ' haslab' : '')+'"><figcaption><span class="cbl">'+ICA.esc(b.label || ({html:"HTML", css:"CSS", js:"JavaScript", sh:"Command line", py:"Python", r:"R", sql:"SQL", txt:"Text"}[b.lang] || "Code"))+'</span><span class="cbtns">'+(b.weblab ? '<a class="cblab" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.weblab)+'"'+(b.weblab === "wl-scratch" && /^(html|css|js)$/.test(b.lang) ? ' data-wlload="'+cid+'" data-wllang="'+b.lang+'"' : '')+'>Try in Web Lab →</a>' : '')+(b.pylab ? '<a class="cblab" href="'+ICA.base+'labs/python.html#scratch" data-pyload="'+cid+'">Try in Python Lab →</a>' : '')+'<button type="button" data-copycode="'+cid+'">Copy</button></span></figcaption><pre><code class="lang-'+ICA.esc(b.lang || "txt")+'">'+ICA.esc(b.code)+'</code></pre>'+(b.cap ? '<p class="small muted">'+ICA.md(b.cap)+'</p>' : '')+'</figure>'; }
-    if (b.video) return '<div class="callout videos"><b class="h">▶ Watch it move</b>'+(b.note ? '<p>'+ICA.md(b.note)+'</p>' : '')+b.video.map(function(v){ return '<a href="'+ICA.esc(v.url)+'" target="_blank" rel="noopener"><b>'+ICA.md(v.t)+'</b><span>'+ICA.md(v.by)+' · opens YouTube ↗</span></a>'; }).join("")+'</div>';   /* {video:[{t, by, url}], note:""}: links only, nothing loads from YouTube on our page */
+    if (b.video) return '<div class="callout videos"><b class="h">▶ Watch it move</b>'+(b.note ? '<p>'+ICA.md(b.note)+'</p>' : '')+b.video.map(function(v){ return '<a href="'+ICA.esc(v.url)+'" target="_blank" rel="noopener"><b>'+ICA.md(v.t)+'</b><span>'+ICA.md(v.by)+(/youtu\.?be/.test(v.url) ? ' · opens YouTube' : ' · opens in a new tab')+' ↗</span></a>'; }).join("")+'</div>';   /* {video:[{t, by, url}], note:""}: links only, nothing loads from YouTube on our page */
     if (b.lab === "speak") return speakLink(b);
     if (b.lab === "design") return designLink(b);
     if (b.lab === "write") return writeLink(b);
+    if (b.lab === "music") return musicLink(b);
     if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">🀄 Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
     if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">📈 Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
     if (b.lab && /^pl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/python.html#'+ICA.esc(b.lab)+'"><b class="h">🐍 Practice in the Python Lab</b><span>'+ICA.md(b.t || "Try it for real")+' →</span></a>';
     if (b.lab) return /^wl-/.test(b.lab) ? '<a class="callout labcall" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.lab)+'"><b class="h">🌐 Practice in the Web Lab</b><span>'+ICA.md(b.t || "Try it live")+' →</span></a>' : '<a class="callout labcall" href="'+ICA.base+'labs/formula.html#'+ICA.esc(b.lab)+'"><b class="h">🧮 Practice in the Formula Lab</b><span>'+ICA.md(b.t || "Try it on a real practice sheet")+' →</span></a>';
     if (b.piano) return window.ICAMusic ? ICAMusic.html(b.piano, b.cap) : "";
+    if (b.score || b.tap || b.hear || b.mix) return !window.ICAScore ? "" : b.score ? ICAScore.html(b) : b.tap ? ICAScore.tapHTML(b) : b.hear ? ICAScore.hearHTML(b.hear, b.cap) : ICAScore.mixHTML(b.cap);
     if (b.fig) return ICA.figHTML(b);
     return "";
   }).join("");
@@ -399,12 +403,12 @@ ICA.figHTML = function(b, cls){
   return '<figure'+(cls ? ' class="'+cls+'"' : '')+'><button type="button" class="figzoom" data-fig="'+fid+'" aria-label="Enlarge diagram: '+ICA.esc(b.alt||b.cap||"")+'"><span class="figscroll">'+ICA.figSVG(b)+'</span><span class="hint">Tap to enlarge</span></button>'+(b.hand ? ICA.handBtn() : "")+(b.cap?"<figcaption>"+ICA.md(b.cap)+"</figcaption>":"")+"</figure>";
 };
 /* exercise figure (shown between the question and the options); "" when the item has none */
-ICA.exFig = function(ex){ return ex && typeof ex.fig === "string" && ex.fig.indexOf("<svg") > -1 ? ICA.figHTML(ex, "exfig") : ""; };
+ICA.exFig = function(ex){ return (ex && typeof ex.fig === "string" && ex.fig.indexOf("<svg") > -1 ? ICA.figHTML(ex, "exfig") : "") + (ex && window.ICAScore ? (ex.score ? ICAScore.html({score:ex.score, alt:ex.scoreAlt, bpm:ex.bpm, play:!!ex.scorePlay}) : "") + (ex.hear ? ICAScore.hearHTML(ex.hear) : "") : ""); };
 /* An item with a figure whose options are all short labels ("A", "B", "Both", "Layout C"): the options name parts of
    the picture, so they keep the order the writer gave and sit side by side. */
 ICA.labelOpts = function(ex){ return !!(ex && ex.fig && (ex.options || []).length && ex.options.every(function(o){ return String(o.t || "").replace(/[*`_]/g, "").trim().length <= 12; })); };
 /* the fields a bank / checkpoint item passes on when it is shown as an exercise */
-ICA.figFields = function(q, ex){ if (q && q.fig){ ex.fig = q.fig; ex.alt = q.alt; ex.cap = q.cap; } return ex; };
+ICA.figFields = function(q, ex){ if (q && q.fig){ ex.fig = q.fig; ex.alt = q.alt; ex.cap = q.cap; } if (q) ["score","scoreAlt","scorePlay","hear","bpm"].forEach(function(k){ if (q[k] !== undefined) ex[k] = q[k]; }); return ex; };
 
 /* ---------- toast, sheet, glossary pop-up ---------- */
 var toastT;
@@ -681,7 +685,7 @@ document.addEventListener("click", function(e){
    the same fields as a lesson fig block. It shows between the question and the options; options of 12 characters or
    fewer ("A", "B", "Both") then name parts of the figure: they keep the written order and sit side by side.
    ===================================================================== */
-var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code", keys:"Play it"};
+var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code", keys:"Play it", tap:"Tap it"};
 /* English listening clips (data/audio-listen.js): a passage or exercise with `listen` gets a Listen button; `hearAfter` shows one once you've answered */
 /* {lab:"speak", task, prompt, seconds, rubric:[…], model, text, compare} → the Speaking Lab with that task (its details ride in the link's #)
    text: a passage to read aloud (markdown, paragraphs split by a blank line), shown by the record button
@@ -733,6 +737,10 @@ function writeLink(b){
   if (b.start) q.push("s=" + encodeURIComponent(b.start));
   return '<a class="callout labcall" href="'+ICA.base+'labs/write.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+(tools[b.tool] || "✍️ Practice in the Writing Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Writing Lab")+' →</span></a>';
 }
+/* {lab:"music", room:"tune|piano|rhythm|ears", tune:"m1u7", t, prompt} → the Music Lab. The same tune id opens the same tune, so a unit can go on with one tune lesson by lesson */
+function musicLink(b){ var h = {tune:"🎼 Make it in the Tune Maker", piano:"🎹 Play in the Music Lab", rhythm:"🥁 Practice in the Rhythm room", ears:"👂 Train your ears in the Music Lab"}, q = ["room=" + (b.room || "tune")], from = location.hash.slice(1);
+  if (b.tune) q.push("tune=" + encodeURIComponent(b.tune)); if (b.prompt){ q.push("p=" + encodeURIComponent(b.prompt)); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (/^m\d+u\d+-l\d+$/.test(from)) q.push("from=" + from); }
+  return '<a class="callout labcall" href="'+ICA.base+'labs/music.html#'+(q.length > 1 ? q.join("&") : (b.room || "tune"))+'"><b class="h">'+(h[b.room || "tune"])+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Music Lab")+' →</span></a>'; }
 function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; return '<div class="row lrow"><button type="button" class="btn small" data-listen="'+ICA.esc(key)+'">'+(label || "▶ Listen")+'</button>'+(c ? ' <span class="small muted lcredit">'+ICA.md(c)+'</span>' : '')+'</div>'; }
 /* audio-first exercises (any type with say: "<Japanese line>"): the line plays, its text stays hidden until the why */
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-sayja]"); if (!b) return; e.preventDefault(); if (ICA.say("ja", b.getAttribute("data-sayja"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });
@@ -792,6 +800,15 @@ RENDER.keys = function(el, ex, api){
   var P = el.querySelector(".mpiano"), s = ICAMusic.state(P), fbw = el.querySelector(".fbw"); ICAMusic.wake(P);
   s.onMiss = function(){ if (!api.state.solved && !api.state.tries) api.attempt(false); };
   s.onDone = function(miss){ fbw.innerHTML = fbBox("ok", miss ? "That’s it." : "Correct.", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); api.attempt(true); if (api.onAnswer) api.onAnswer(api.state.firstTry); };
+};
+
+/* --- tap a written rhythm (shared/score.js). "Skip" is for anyone who can't tap or hear right now --- */
+RENDER.tap = function(el, ex, api){
+  if (!window.ICAScore){ el.innerHTML = head(ex) + '<p class="muted">Tapping isn’t available on this page.</p>'; return; }
+  el.innerHTML = head(ex) + ICAScore.tapHTML(ex) + '<button type="button" class="btn small" data-tskip>Skip this one</button><div class="fbw"></div>';
+  var box = el.querySelector(".mtap"), fbw = el.querySelector(".fbw"), skip = el.querySelector("[data-tskip]");
+  box._done = function(g){ if (g.pass){ skip.hidden = true; fbw.innerHTML = fbBox("ok", "That’s it.", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); api.attempt(true); if (api.onAnswer) api.onAnswer(api.state.firstTry); } else if (!api.state.solved) api.attempt(false); };
+  skip.addEventListener("click", function(){ skip.hidden = true; fbw.innerHTML = fbBox("part", "Skipped.", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); api.solved(false); if (api.onAnswer) api.onAnswer(false); });
 };
 
 /* --- multiple choice (single or several right answers) --- */

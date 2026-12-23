@@ -20,8 +20,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=587ec7e6">
-<script src="../shared/engine.js?v=v307"></script>
+<link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
+<script src="../shared/engine.js?v=v308"></script>
 <script src="../data/tracks.js?v=0d110c4c"></script>
 <script src="../data/lab-formula.js?v=2a0e0087"></script>
 <script src="../data/lab-web.js?v=e3a6824f"></script>
@@ -91,6 +91,7 @@ a.lab:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
       <a class="lab" href="speaking.html" data-t="a1"><span class="ic" aria-hidden="true">🎙️</span><b>Speaking Lab</b><span class="d">Record yourself, then check your pace and filler words.</span><span class="ft"><span class="st" id="skprog"></span></span></a>
       <a class="lab" href="write.html" data-t="w1"><span class="ic" aria-hidden="true">✍️</span><b>Writing Lab</b><span class="d">Draft, check and revise your writing, one tool at a time.</span><span class="ft"><span class="st" id="wrprog"></span></span></a>
       <a class="lab" href="design.html" data-t="d1"><span class="ic" aria-hidden="true">🎨</span><b>Design Lab</b><span class="d">A small studio for color, type and layout. Export a picture of your work.</span><span class="ft"><span class="st" id="dsprog"></span></span></a>
+      <a class="lab" href="music.html" data-t="m1"><span class="ic" aria-hidden="true">🎼</span><b>Music Lab</b><span class="d">Make a tune and watch its sheet music write itself. Piano, rhythm and ear training, too.</span><span class="ft"><span class="st" id="muprog"></span></span></a>
     </div></section>
   </div>
 </main>
@@ -119,6 +120,8 @@ ICA.applySettings && ICA.applySettings();
   put("dsprog", "4 studios" + (dsn ? " · " + dsn + (dsn === 1 ? " task" : " tasks") + " practiced" : ""));
   var wr = (s.labs && s.labs.write && s.labs.write.tasks) || {}, wrn = Object.keys(wr).filter(function(k){ return wr[k].n; }).length;
   put("wrprog", "7 tools" + (wrn ? " · " + wrn + (wrn === 1 ? " task" : " tasks") + " practiced" : ""));
+  var mu = (s.labs && s.labs.music && s.labs.music.tunes) || {}, mun = Object.keys(mu).filter(function(k){ return !mu[k].del && (mu[k].mel || []).length; }).length;
+  put("muprog", "4 rooms" + (mun ? " · " + mun + (mun === 1 ? " tune" : " tunes") : ""));
   put("flprog", (window.FLAB||[]).length + " challenges" + (n ? " · " + n + " solved" : ""));
   /* the course each lab belongs to; "yours" when it is one of the learner's courses */
   var TN = {}; Object.keys(ICA.tracks || {}).forEach(function(t){ TN[t] = ICA.tracks[t].name; });
@@ -126,6 +129,8 @@ ICA.applySettings && ICA.applySettings();
   var holder = document.querySelector(".lgrp").parentNode;
   (ICA.GROUPS || []).forEach(function(g){ var sec = holder.querySelector('.lgrp[data-g="' + g.id + '"]'); if (!sec) return; sec.querySelector("h2").textContent = g.label; holder.appendChild(sec); });
   var mine = s.tracks || [];
+  /* a lab whose course is still hidden (preview:true in data/tracks.js) stays hidden, too */
+  Array.prototype.forEach.call(document.querySelectorAll(".lab[data-t]"), function(a){ if (ICA.hiddenTracks && ICA.hiddenTracks[a.getAttribute("data-t")]) a.remove(); });
   Array.prototype.forEach.call(document.querySelectorAll(".lab[data-t]"), function(a){
     var t = a.getAttribute("data-t"), ft = a.querySelector(".ft"), own = mine.indexOf(t) > -1, c = document.createElement("span");
     c.className = "trk" + (own ? " mine" : ""); c.textContent = TN[t] || ""; if (own) c.title = "One of your courses";

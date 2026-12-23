@@ -772,3 +772,13 @@ svg .kw{fill:#fffaf0;stroke:#7d6654;stroke-width:1} svg .kb{fill:#2e1d15} svg .k
 .big .mp-map{height:26px;flex:none;margin-bottom:8px} .big .mp-fall{height:20px;flex:none} .big .mp-bed{flex:1;min-height:0;display:flex} .big .mp-scroll{flex:1;display:flex}
 .big .mp-keys{height:auto;width:max(calc(var(--w)*50px),100%);flex:none} .big .pb{height:61%} .big .pb.down,.big .pb.play{height:59%}
 .big .mp-slip{display:none} .big .mp-ctl{margin:4px 0 0;justify-content:center;flex-wrap:nowrap} .big .mp-ctl .btn{padding-block:6px;min-height:40px}
+/* sheet music, tapping, listening (shared/score.js): the notes stand on paper in both themes */
+.mscore{margin:14px 0 6px} .ms-paper{background:#fffdf6;color:#2a1c14;border:1px solid var(--line);border-radius:10px;padding:8px;min-height:84px;box-shadow:0 1px 3px rgba(60,35,15,.15);overflow:hidden} .ms-wait{font-size:.9em;color:#6b5444}
+.ms-paper svg{display:block;max-width:100%} .ms-paper .abcjs-note{cursor:pointer} .ms-paper svg .lit,.ms-paper svg .lit path{fill:#c2562c;stroke:#c2562c}
+.ms-paper svg .t-ok,.ms-paper svg .t-ok path{fill:#3d7a35;stroke:#3d7a35} .ms-paper svg .t-off,.ms-paper svg .t-off path{fill:#b87a10;stroke:#b87a10} .ms-paper svg .t-miss,.ms-paper svg .t-miss path{fill:#b03a4a;stroke:#b03a4a}
+.mt-row{display:flex;gap:10px;justify-content:center;min-height:16px;margin:8px 0} .mt-row i{width:14px;height:14px;border-radius:50%;border:2px solid var(--gold)} .mt-row i.on{background:var(--gold)}
+.mt-say{text-align:center;min-height:3em} .mt-count{font-size:2em;line-height:1.2}
+.mt-pad{display:block;width:100%;height:110px;margin:8px 0;border:0;border-radius:18px;background:radial-gradient(circle at 50% 25%,#7a4a33,#3b2419);color:#fff1dc;font:700 1.2rem var(--body);box-shadow:0 6px 0 #22130c,0 10px 16px rgba(40,20,8,.3);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.mt-pad:disabled{opacity:.45;color:#fff1dc} .mt-pad.on{transform:translateY(5px);box-shadow:0 1px 0 #22130c}
+.mhear{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 6px} .mhear details{margin-top:4px;max-width:260px} .mhear .btn p{display:inline;margin:0} .mhear .on,.mp-ctl .on{background:var(--goldTint)}
+.mmix{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px} .mmix [data-mixplay]{grid-column:1/-1} .mx{appearance:none;text-align:start;font:inherit;color:var(--soft);background:var(--panel2);border:2px dashed var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:64px} .mx b,.mx span{display:block} .mx span{font-size:.86em} .mx[aria-pressed=true]{background:var(--lupTint);border:2px solid var(--lupine);color:var(--ink)}
