@@ -68,53 +68,91 @@ ICA.addUnit({
        ]
       },
       "Dark or fluffy yarn hides the stitches, so save it for later.",
-      "In the pictures, **teal** yarn is already worked. **Gold** yarn is new: it’s the piece that comes from the ball, or the loop that you have just made.",
+      "You’ll see photos of real yarn, and a few simple drawings for counting. In the drawings, **teal** yarn is already worked, and **gold** yarn is new.",
       {
-       "tip": "Are you left-handed? Tap **Left-handed? Flip the pictures** under any drawing. All of them turn around, and the steps stay the same. This lesson says “hook hand” and “yarn hand”, so the words work for everybody."
+       "tip": "Are you left-handed? Tap **Left-handed? Flip the pictures** under any picture. All of them turn around, and the steps stay the same. This lesson says “hook hand” and “yarn hand”, so the words work for everybody."
       }
      ]
     },
     {
      "h": "The slip knot",
      "body": [
-      "A **[[life-slip-knot|slip knot]]** is a loop that can get bigger or smaller. It holds the yarn on the hook. Lay the yarn on a table, with the short end toward you. That end is the **tail**. Leave about 15 cm (6 in).",
+      "A **[[life-slip-knot|slip knot]]** is a loop that can get bigger or smaller. It holds the yarn on the hook. The short end of the yarn is the **tail**. Leave about 15 cm (6 in). The other end goes to the ball.",
       {
-       "fig": "<svg viewBox=\"0 0 340 222\"><defs><marker id=\"h1u11l3a\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M262 196 C236 186 196 172 170 158 C120 132 108 96 124 68\"/><path class=\"y\" d=\"M262 196 C236 186 196 172 170 158 C120 132 108 96 124 68\"/><path class=\"yo\" d=\"M124 68 C140 38 200 38 216 68 C232 96 214 134 170 158\"/><path class=\"y\" d=\"M124 68 C140 38 200 38 216 68 C232 96 214 134 170 158\"/><path class=\"yo\" d=\"M196 142 C182 153 150 172 76 194\"/><path class=\"yn\" d=\"M196 142 C182 153 150 172 76 194\"/><path class=\"d-rosel\" d=\"M150 196 C122 208 100 210 84 208\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3a)\"/></g><text x=\"268\" y=\"190\" text-anchor=\"start\">tail</text><text class=\"s\" x=\"268\" y=\"205\" text-anchor=\"start\">(short end)</text><text x=\"64\" y=\"188\" text-anchor=\"end\">ball yarn</text><text x=\"170\" y=\"102\" text-anchor=\"middle\">circle</text></svg>",
-       "alt": "The yarn makes a circle. At the bottom, the ball yarn crosses on top of the tail.",
-       "cap": "Step 1. Make a circle. The ball yarn crosses **on top of** the tail.",
+       "video": [
+        {
+         "t": "Slip knot and chain (right-handed)",
+         "by": "Bella Coco, Episode One",
+         "url": "https://www.youtube.com/watch?v=GcOzdAzmtNM"
+        },
+        {
+         "t": "Slip knot and chain (left-handed), starts at the slip knot",
+         "by": "Bella Coco, Episode One",
+         "url": "https://www.youtube.com/watch?v=PmSoXNqpP8Y&t=161s"
+        }
+       ],
+       "note": "Hands are easier to copy when they move. Watch once without yarn. Then come back and use the photos, one step at a time."
+      },
+      {
+       "fig": "<svg viewBox=\"0 0 340 385\"><g class=\"mirror\"><image href=\"../shared/photos/h1/slip1.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"385\"/></g></svg>",
+       "alt": "Yarn on an open hand. It makes a circle over the tail, and then passes behind the circle, so one piece crosses the middle. An arrow points up and out from that middle piece.",
+       "cap": "Step 1. Make a circle on your fingers. The ball yarn goes **on top of** the tail, and then **behind** the circle.",
        "hand": true
       },
       {
        "fig": "<svg viewBox=\"0 0 340 214\"><defs><marker id=\"h1u11l3b\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M76 194 C30 196 22 130 60 108 C110 92 220 92 322 100\"/><path class=\"yn\" d=\"M76 194 C30 196 22 130 60 108 C110 92 220 92 322 100\"/><path class=\"yo\" d=\"M262 196 C236 186 196 172 170 158 C120 132 108 96 124 68\"/><path class=\"y\" d=\"M262 196 C236 186 196 172 170 158 C120 132 108 96 124 68\"/><path class=\"yo\" d=\"M124 68 C140 38 200 38 216 68 C232 96 214 134 170 158\"/><path class=\"y\" d=\"M124 68 C140 38 200 38 216 68 C232 96 214 134 170 158\"/><path class=\"yo\" d=\"M196 142 C182 153 150 172 76 194\"/><path class=\"yn\" d=\"M196 142 C182 153 150 172 76 194\"/><path class=\"d-rosel\" d=\"M34 86 C60 64 84 62 104 64\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3b)\"/></g><text x=\"268\" y=\"190\" text-anchor=\"start\">tail</text><text x=\"296\" y=\"84\" text-anchor=\"middle\">ball yarn</text><text class=\"s\" x=\"170\" y=\"80\" text-anchor=\"middle\">behind</text></svg>",
        "alt": "The ball yarn now swings around and passes behind the circle, so a piece of it is visible through the middle.",
-       "cap": "Step 2. Swing the ball yarn **behind** the circle. You can see it through the middle.",
+       "cap": "The same crossing, in two colors.",
+       "hand": true
+      },
+      "Do you see the gold piece that crosses the middle? You pull that one next.",
+      {
+       "fig": "<svg viewBox=\"0 0 340 386\"><g class=\"mirror\"><image href=\"../shared/photos/h1/slip2.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"386\"/></g></svg>",
+       "alt": "The other hand pulls the middle piece of yarn out through the circle.",
+       "cap": "Step 2. Take the piece in the middle, and pull it **to the front**.",
        "hand": true
       },
       {
-       "fig": "<svg viewBox=\"0 0 340 236\"><defs><marker id=\"h1u11l3c\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M76 206 C30 208 22 150 60 128 C100 118 130 118 152 124\"/><path class=\"yn\" d=\"M76 206 C30 208 22 150 60 128 C100 118 130 118 152 124\"/><path class=\"yo\" d=\"M322 122 C270 116 220 116 190 124\"/><path class=\"yn\" d=\"M322 122 C270 116 220 116 190 124\"/><path class=\"yo\" d=\"M262 216 C236 206 196 196 170 182 C120 158 108 126 124 98\"/><path class=\"y\" d=\"M262 216 C236 206 196 196 170 182 C120 158 108 126 124 98\"/><path class=\"yo\" d=\"M124 98 C140 68 200 68 216 98 C232 126 214 160 170 182\"/><path class=\"y\" d=\"M124 98 C140 68 200 68 216 98 C232 126 214 160 170 182\"/><path class=\"yo\" d=\"M196 167 C182 177 150 194 76 206\"/><path class=\"yn\" d=\"M196 167 C182 177 150 194 76 206\"/><path class=\"yo\" d=\"M190 124 C200 96 200 60 186 36\"/><path class=\"yn\" d=\"M190 124 C200 96 200 60 186 36\"/><path class=\"hk\" d=\"M346 34 H143 Q128 34 128 43 Q128 51 137 51 L143 51 Q142 43 151 43 Q161 43 164 50 H346 Z\"/><path class=\"yo\" d=\"M152 124 C140 96 146 50 152 36 C158 22 180 22 186 36\"/><path class=\"yn\" d=\"M152 124 C140 96 146 50 152 36 C158 22 180 22 186 36\"/><path class=\"d-rosel\" d=\"M250 72 C254 60 254 30 250 14\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3c)\"/></g><text x=\"268\" y=\"210\" text-anchor=\"start\">tail</text><text x=\"300\" y=\"142\" text-anchor=\"middle\">ball yarn</text><text class=\"s\" x=\"262\" y=\"86\" text-anchor=\"start\">pull a loop</text><text class=\"s\" x=\"262\" y=\"101\" text-anchor=\"start\">to the front</text></svg>",
-       "alt": "The hook has gone into the circle from the front, caught the ball yarn behind it, and pulled a loop out to the front.",
-       "cap": "Step 3. Put the hook into the circle **from the front**, catch the ball yarn, and pull a loop **to the front**.",
+       "fig": "<svg viewBox=\"0 0 340 385\"><g class=\"mirror\"><image href=\"../shared/photos/h1/slip3.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"385\"/></g></svg>",
+       "alt": "A loop of yarn comes through the circle, held between the thumb and the finger.",
+       "cap": "Step 3. Keep pulling. A new loop comes out of the circle.",
        "hand": true
       },
-      "Now pick everything up, and keep the hook in the loop. Let the tail hang down, and bring the ball yarn over to your yarn hand.",
       {
-       "fig": "<svg viewBox=\"0 0 340 206\"><defs><marker id=\"h1u11l3d\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M180 122 C150 134 110 150 40 160\"/><path class=\"yn\" d=\"M180 122 C150 134 110 150 40 160\"/><path class=\"yo\" d=\"M182 126 C190 150 196 168 200 192\"/><path class=\"y\" d=\"M182 126 C190 150 196 168 200 192\"/><path class=\"yo\" d=\"M180 112 C205 96 201 64 192 48\"/><path class=\"yn\" d=\"M180 112 C205 96 201 64 192 48\"/><path class=\"hk\" d=\"M346 52 H135 Q120 52 120 61 Q120 69 129 69 L135 69 Q134 61 143 61 Q153 61 156 68 H346 Z\"/><path class=\"yo\" d=\"M180 112 C159 96 167 62 176 48 C176 39 187 40 192 48\"/><path class=\"yn\" d=\"M180 112 C159 96 167 62 176 48 C176 39 187 40 192 48\"/><path class=\"yo\" d=\"M168 116 C172 104 192 104 194 116 C194 130 170 130 168 118\"/><path class=\"y\" d=\"M168 116 C172 104 192 104 194 116 C194 130 170 130 168 118\"/><path class=\"yo\" d=\"M170 126 C176 134 188 134 193 124\"/><path class=\"y\" d=\"M170 126 C176 134 188 134 193 124\"/><path class=\"d-rosel\" d=\"M96 172 C76 178 60 182 44 184\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3d)\"/><path class=\"d-rosel\" d=\"M226 150 C230 166 232 176 232 190\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3d)\"/></g><text x=\"48\" y=\"146\" text-anchor=\"middle\">ball yarn</text><text x=\"244\" y=\"176\" text-anchor=\"start\">tail</text><text x=\"214\" y=\"108\" text-anchor=\"start\">knot</text><text x=\"196\" y=\"28\" text-anchor=\"start\">loop</text></svg>",
-       "alt": "The loop is around the hook, with a small knot under it. One arrow shows a pull on the ball yarn, and one shows a pull on the tail.",
-       "cap": "Step 4. Pull both ends to close the knot. Then pull the **ball yarn** until the loop is close to the hook, but still slides.",
+       "fig": "<svg viewBox=\"0 0 340 383\"><g class=\"mirror\"><image href=\"../shared/photos/h1/slip4.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"383\"/></g></svg>",
+       "alt": "One hand holds both ends of the yarn, and the other pulls the loop. A small knot has closed between them.",
+       "cap": "Step 4. Hold the two ends in one hand and the loop in the other. Pull, and the knot closes.",
+       "hand": true
+      },
+      {
+       "fig": "<svg viewBox=\"0 0 340 384\"><g class=\"mirror\"><image href=\"../shared/photos/h1/slip5.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"384\"/></g></svg>",
+       "alt": "A crochet hook goes through the loop above the knot.",
+       "cap": "Step 5. Put the hook into the loop.",
+       "hand": true
+      },
+      {
+       "fig": "<svg viewBox=\"0 0 340 383\"><g class=\"mirror\"><image href=\"../shared/photos/h1/slip6.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"383\"/></g></svg>",
+       "alt": "The loop is now small and close around the hook. One arrow shows the ball yarn, which goes over a finger, and one arrow shows the tail, which hangs down.",
+       "cap": "Step 6. Pull the **ball yarn** to make the loop smaller. Pull the tail to make the knot tight.",
        "hand": true
       },
       {
        "h": "Does yours look like this?"
       },
       {
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/slipdone.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "A blue slip knot on a thin metal hook, with two ends of yarn below it.",
+       "cap": "One loop on the hook, and a small knot under it.",
+       "hand": true
+      },
+      {
        "list": [
-        "There is one loop on the hook, with a small knot under it.",
         "Pull the ball yarn gently: the loop gets smaller.",
-        "The hook can still slide up and down inside the loop."
+        "The hook can still slide inside the loop. It shouldn’t be stuck."
        ]
       },
       {
-       "warn": "Did the knot disappear when you pulled? Then the ball yarn probably went **under** the tail in Step 1. Lay it down again, with the ball yarn on top."
+       "warn": "Did the knot disappear when you pulled? Then the ball yarn probably went **under** the tail in Step 1. Make the circle again, with the ball yarn on top."
       }
      ]
     },
@@ -124,12 +162,12 @@ ICA.addUnit({
       "Hold the hook like a pencil or like a dinner knife. Both are normal, so choose the one that feels better.",
       "Your other hand does the quiet work.",
       {
-       "fig": "<svg viewBox=\"0 0 340 276\"><g class=\"mirror\"><path class=\"yo\" d=\"M196 138 C176 116 140 62 112 44 C104 39 98 38 92 40\"/><path class=\"yn\" d=\"M196 138 C176 116 140 62 112 44 C104 39 98 38 92 40\"/><path class=\"fo\" d=\"M52 236 L84 232\" stroke-width=\"92\"/><path class=\"fo\" d=\"M70 206 C66 160 74 110 98 60\" stroke-width=\"36\"/><path class=\"fo\" d=\"M100 214 C140 212 172 196 200 172\" stroke-width=\"36\"/><path class=\"ff\" d=\"M52 236 L84 232\" stroke-width=\"87\"/><path class=\"ff\" d=\"M70 206 C66 160 74 110 98 60\" stroke-width=\"31\"/><path class=\"ff\" d=\"M100 214 C140 212 172 196 200 172\" stroke-width=\"31\"/><path class=\"yo\" d=\"M112 44 C98 34 78 44 74 62 C68 90 44 128 14 146\"/><path class=\"yn\" d=\"M112 44 C98 34 78 44 74 62 C68 90 44 128 14 146\"/><path class=\"yo\" d=\"M206 134 C212 160 212 200 214 232\"/><path class=\"y\" d=\"M206 134 C212 160 212 200 214 232\"/><path class=\"yo\" d=\"M214 130 C239 114 235 88 226 72\"/><path class=\"y\" d=\"M214 130 C239 114 235 88 226 72\"/><path class=\"hk\" d=\"M346 76 H167 Q152 76 152 85 Q152 93 161 93 L167 93 Q166 85 175 85 Q185 85 188 92 H346 Z\"/><path class=\"yo\" d=\"M214 130 C193 114 201 86 210 72 C210 63 221 64 226 72\"/><path class=\"y\" d=\"M214 130 C193 114 201 86 210 72 C210 63 221 64 226 72\"/><path class=\"yo\" d=\"M202 134 C206 122 224 122 226 134 C226 148 204 148 202 136\"/><path class=\"y\" d=\"M202 134 C206 122 224 122 226 134 C226 148 204 148 202 136\"/><path class=\"fo\" d=\"M84 256 C120 236 160 190 198 156\" stroke-width=\"34\"/><path class=\"ff\" d=\"M84 256 C120 236 160 190 198 156\" stroke-width=\"29\"/></g><text class=\"s\" x=\"128\" y=\"34\" text-anchor=\"start\">index finger: up</text><text class=\"s\" x=\"238\" y=\"140\" text-anchor=\"start\">pinch just under</text><text class=\"s\" x=\"238\" y=\"155\" text-anchor=\"start\">the knot</text><text class=\"s\" x=\"226\" y=\"224\" text-anchor=\"start\">tail</text><text class=\"s\" x=\"296\" y=\"68\" text-anchor=\"middle\">hook hand</text><text class=\"s\" x=\"4\" y=\"168\" text-anchor=\"start\">to the</text><text class=\"s\" x=\"4\" y=\"183\" text-anchor=\"start\">ball</text></svg>",
-       "alt": "The yarn hand holds the knot between the thumb and the middle finger. The ball yarn goes over the raised index finger. The other hand holds the hook.",
-       "cap": "Your **yarn hand** has two jobs: it pinches the work, and it holds the ball yarn up over one finger.",
+       "fig": "<svg viewBox=\"0 0 340 180\"><g class=\"mirror\"><image href=\"../shared/photos/h1/hold.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"180\"/></g></svg>",
+       "alt": "Two hands. One pinches a chain between the thumb and a finger, with purple yarn running through the other fingers. The other hand holds a blue crochet hook.",
+       "cap": "One hand pinches the work close to the hook. The yarn goes through its fingers. The other hand holds the hook.",
        "hand": true
       },
-      "The raised finger keeps the yarn a little tight, so that the hook can catch it. If the yarn slips, wrap it once around your little finger too.",
+      "Lift your index finger a little under the yarn. That keeps it tight enough for the hook to catch. If the yarn slips, wrap it once around your little finger too.",
       {
        "tip": "This part feels strange at first, because your two hands learn different jobs. Rest your hands when they feel tight. Put the hook down, shake them out, and come back."
       }
@@ -140,22 +178,28 @@ ICA.addUnit({
      "body": [
       "Nearly every movement in crochet uses a **[[life-yarn-over|yarn over]]**. It’s how the hook catches the yarn.",
       {
-       "fig": "<svg viewBox=\"0 0 340 206\"><defs><marker id=\"h1u11l3f\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M196 116 C221 100 217 68 208 52\"/><path class=\"y\" d=\"M196 116 C221 100 217 68 208 52\"/><path class=\"yo\" d=\"M190 120 C176 108 158 80 152 46\"/><path class=\"yn\" d=\"M190 120 C176 108 158 80 152 46\"/><path class=\"hk\" d=\"M346 56 H133 Q118 56 118 65 Q118 73 127 73 L133 73 Q132 65 141 65 Q151 65 154 72 H346 Z\"/><path class=\"yo\" d=\"M196 116 C175 100 183 66 192 52 C192 43 203 44 208 52\"/><path class=\"y\" d=\"M196 116 C175 100 183 66 192 52 C192 43 203 44 208 52\"/><path class=\"yo\" d=\"M184 120 C188 108 208 108 210 120 C210 134 186 134 184 122\"/><path class=\"y\" d=\"M184 120 C188 108 208 108 210 120 C210 134 186 134 184 122\"/><path class=\"yo\" d=\"M198 128 C202 150 200 170 204 190\"/><path class=\"y\" d=\"M198 128 C202 150 200 170 204 190\"/><path class=\"yo\" d=\"M152 46 C146 40 138 44 137 54 C136 66 132 82 116 96 C92 116 60 124 24 128\"/><path class=\"yn\" d=\"M152 46 C146 40 138 44 137 54 C136 66 132 82 116 96 C92 116 60 124 24 128\"/><path class=\"d-rosel\" d=\"M176 34 C168 12 132 8 112 34\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3f)\"/></g><text x=\"20\" y=\"150\" text-anchor=\"start\">ball yarn</text><text class=\"s\" x=\"98\" y=\"24\" text-anchor=\"end\">from the back,</text><text class=\"s\" x=\"98\" y=\"39\" text-anchor=\"end\">over the top</text><text x=\"214\" y=\"34\" text-anchor=\"start\">old loop</text><text class=\"s\" x=\"214\" y=\"184\" text-anchor=\"start\">tail</text></svg>",
-       "alt": "The ball yarn goes up behind the hook, over the top, and down in front. It rests in the notch of the hook. The old loop is still on the hook.",
-       "cap": "**Yarn over:** the yarn goes behind the hook, over the top, and into the notch.",
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/chain1.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "A blue chain with a purple hook in its last loop. The yarn goes over the hook, just behind the notch.",
+       "cap": "**Yarn over:** the yarn comes from behind, goes over the top of the hook, and into the notch.",
        "hand": true
       },
       "Your yarn hand can stay still while the hook moves. Dip the tip of the hook under the yarn, so that the yarn lies over the top from back to front.",
       "Turn the notch of the hook a little toward you and down. Now it holds the yarn, and it won’t catch on the old loop.",
       {
-       "fig": "<svg viewBox=\"0 0 340 224\"><defs><marker id=\"h1u11l3g\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M172 122 C140 132 90 140 24 140\"/><path class=\"yn\" d=\"M172 122 C140 132 90 140 24 140\"/><path class=\"yo\" d=\"M176 112 C201 96 197 68 188 52\"/><path class=\"yn\" d=\"M176 112 C201 96 197 68 188 52\"/><path class=\"hk\" d=\"M346 56 H115 Q100 56 100 65 Q100 73 109 73 L115 73 Q114 65 123 65 Q133 65 136 72 H346 Z\"/><path class=\"yo\" d=\"M176 112 C155 96 163 66 172 52 C172 43 183 44 188 52\"/><path class=\"yn\" d=\"M176 112 C155 96 163 66 172 52 C172 43 183 44 188 52\"/><path class=\"yo\" d=\"M164.75 112 C159.75 124.5 169.75 134.5 176 142.0\"/><path class=\"y\" d=\"M164.75 112 C159.75 124.5 169.75 134.5 176 142.0\"/><path class=\"yo\" d=\"M187.25 112 C192.25 124.5 182.25 134.5 176 142.0\"/><path class=\"y\" d=\"M187.25 112 C192.25 124.5 182.25 134.5 176 142.0\"/><path class=\"yo\" d=\"M164 152 C168 140 188 140 190 152 C190 166 166 166 164 154\"/><path class=\"y\" d=\"M164 152 C168 140 188 140 190 152 C190 166 166 166 164 154\"/><path class=\"yo\" d=\"M178 160 C182 178 180 196 184 212\"/><path class=\"y\" d=\"M178 160 C182 178 180 196 184 212\"/><path class=\"d-rosel\" d=\"M226 34 H300\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3g)\"/></g><text x=\"262\" y=\"24\" text-anchor=\"middle\">pull</text><text x=\"20\" y=\"162\" text-anchor=\"start\">ball yarn</text><text class=\"s\" x=\"204\" y=\"128\" text-anchor=\"start\">the old loop is now</text><text class=\"s\" x=\"204\" y=\"143\" text-anchor=\"start\">your first chain</text><text x=\"168\" y=\"34\" text-anchor=\"end\">new loop</text></svg>",
-       "alt": "The hook has pulled the gold yarn through the old loop. The new loop is on the hook. The old loop hangs below it and looks like a letter V.",
-       "cap": "**Pull through:** the old loop slides off over the tip, and the new loop stays on the hook. That’s one chain.",
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/chain2.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "The hook, with yarn in its notch, is coming out through the loop at the end of the blue chain.",
+       "cap": "**Pull through:** the hook brings the new yarn through the old loop. The old loop slides off over the tip. That’s one chain.",
        "hand": true
       },
       "That is one **[[life-chain-stitch|chain stitch]]**. Move your pinching fingers up, so that they are just under the hook again. Then repeat: yarn over, pull through.",
       {
        "h": "Counting a chain"
+      },
+      {
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/chain3.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "A chain without a hook. It shows a line of V shapes, and an open loop at one end.",
+       "cap": "Can you see the **V shapes**, one after the other? Each V is one chain. The big loop at the end is the open loop, so it isn’t a chain yet.",
+       "hand": true
       },
       {
        "fig": "<svg viewBox=\"0 0 340 270\"><g class=\"mirror\"><path class=\"yo\" d=\"M172 92 C140 100 90 106 24 106\"/><path class=\"yn\" d=\"M172 92 C140 100 90 106 24 106\"/><path class=\"yo\" d=\"M176 84 C201 68 197 48 188 32\"/><path class=\"yn\" d=\"M176 84 C201 68 197 48 188 32\"/><path class=\"hk\" d=\"M346 36 H115 Q100 36 100 45 Q100 53 109 53 L115 53 Q114 45 123 45 Q133 45 136 52 H346 Z\"/><path class=\"yo\" d=\"M176 84 C155 68 163 46 172 32 C172 23 183 24 188 32\"/><path class=\"yn\" d=\"M176 84 C155 68 163 46 172 32 C172 23 183 24 188 32\"/><path class=\"yo\" d=\"M164.75 86 C159.75 98.5 169.75 108.5 176 116.0\"/><path class=\"y\" d=\"M164.75 86 C159.75 98.5 169.75 108.5 176 116.0\"/><path class=\"yo\" d=\"M187.25 86 C192.25 98.5 182.25 108.5 176 116.0\"/><path class=\"y\" d=\"M187.25 86 C192.25 98.5 182.25 108.5 176 116.0\"/><circle class=\"d-panel\" cx=\"226\" cy=\"101\" r=\"11\" stroke-width=\"2\"/><path class=\"yo\" d=\"M164.75 111 C159.75 123.5 169.75 133.5 176 141.0\"/><path class=\"y\" d=\"M164.75 111 C159.75 123.5 169.75 133.5 176 141.0\"/><path class=\"yo\" d=\"M187.25 111 C192.25 123.5 182.25 133.5 176 141.0\"/><path class=\"y\" d=\"M187.25 111 C192.25 123.5 182.25 133.5 176 141.0\"/><circle class=\"d-panel\" cx=\"226\" cy=\"126\" r=\"11\" stroke-width=\"2\"/><path class=\"yo\" d=\"M164.75 136 C159.75 148.5 169.75 158.5 176 166.0\"/><path class=\"y\" d=\"M164.75 136 C159.75 148.5 169.75 158.5 176 166.0\"/><path class=\"yo\" d=\"M187.25 136 C192.25 148.5 182.25 158.5 176 166.0\"/><path class=\"y\" d=\"M187.25 136 C192.25 148.5 182.25 158.5 176 166.0\"/><circle class=\"d-panel\" cx=\"226\" cy=\"151\" r=\"11\" stroke-width=\"2\"/><path class=\"yo\" d=\"M164.75 161 C159.75 173.5 169.75 183.5 176 191.0\"/><path class=\"y\" d=\"M164.75 161 C159.75 173.5 169.75 183.5 176 191.0\"/><path class=\"yo\" d=\"M187.25 161 C192.25 173.5 182.25 183.5 176 191.0\"/><path class=\"y\" d=\"M187.25 161 C192.25 173.5 182.25 183.5 176 191.0\"/><circle class=\"d-panel\" cx=\"226\" cy=\"176\" r=\"11\" stroke-width=\"2\"/><path class=\"yo\" d=\"M164.75 186 C159.75 198.5 169.75 208.5 176 216.0\"/><path class=\"y\" d=\"M164.75 186 C159.75 198.5 169.75 208.5 176 216.0\"/><path class=\"yo\" d=\"M187.25 186 C192.25 198.5 182.25 208.5 176 216.0\"/><path class=\"y\" d=\"M187.25 186 C192.25 198.5 182.25 208.5 176 216.0\"/><circle class=\"d-panel\" cx=\"226\" cy=\"201\" r=\"11\" stroke-width=\"2\"/><path class=\"yo\" d=\"M164 222 C168 210 188 210 190 222 C190 236 166 236 164 224\"/><path class=\"y\" d=\"M164 222 C168 210 188 210 190 222 C190 236 166 236 164 224\"/><path class=\"yo\" d=\"M178 230 C182 240 180 250 184 262\"/><path class=\"y\" d=\"M178 230 C182 240 180 250 184 262\"/></g><text class=\"s\" x=\"226\" y=\"105.5\" text-anchor=\"middle\">5</text><text class=\"s\" x=\"226\" y=\"130.5\" text-anchor=\"middle\">4</text><text class=\"s\" x=\"226\" y=\"155.5\" text-anchor=\"middle\">3</text><text class=\"s\" x=\"226\" y=\"180.5\" text-anchor=\"middle\">2</text><text class=\"s\" x=\"226\" y=\"205.5\" text-anchor=\"middle\">1</text><text class=\"s\" x=\"214\" y=\"12\" text-anchor=\"start\">loop on the hook:</text><text class=\"s\" x=\"214\" y=\"27\" text-anchor=\"start\">don’t count it</text><text class=\"s\" x=\"152\" y=\"218\" text-anchor=\"end\">slip knot:</text><text class=\"s\" x=\"152\" y=\"233\" text-anchor=\"end\">don’t count it</text><text x=\"252\" y=\"150\" text-anchor=\"start\">5 chains</text></svg>",
@@ -189,16 +233,35 @@ ICA.addUnit({
        "cap": "Put the hook into the **middle of the V**, from front to back.",
        "hand": true
       },
+      "The next photos show the same four moves on a bigger piece, because they’re easier to see there. Blue is the finished work. **Yellow is the new row.**",
       {
-       "fig": "<svg viewBox=\"0 0 340 204\"><defs><marker id=\"h1u11l3k\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M166 134 C130 160 80 172 24 172\"/><path class=\"yn\" d=\"M166 134 C130 160 80 172 24 172\"/><path class=\"yo\" d=\"M80.4 113.1 C59.400000000000006 104.7 42.6 121.5 30 132\"/><path class=\"y\" d=\"M80.4 113.1 C59.400000000000006 104.7 42.6 121.5 30 132\"/><path class=\"yo\" d=\"M80.4 150.9 C59.400000000000006 159.3 42.6 142.5 30 132\"/><path class=\"y\" d=\"M80.4 150.9 C59.400000000000006 159.3 42.6 142.5 30 132\"/><path class=\"yo\" d=\"M132.4 113.1 C111.4 104.7 94.6 121.5 82 132\"/><path class=\"y\" d=\"M132.4 113.1 C111.4 104.7 94.6 121.5 82 132\"/><path class=\"yo\" d=\"M132.4 150.9 C111.4 159.3 94.6 142.5 82 132\"/><path class=\"y\" d=\"M132.4 150.9 C111.4 159.3 94.6 142.5 82 132\"/><path class=\"yo\" d=\"M184.4 113.1 C163.4 104.7 146.6 121.5 134 132\"/><path class=\"y\" d=\"M184.4 113.1 C163.4 104.7 146.6 121.5 134 132\"/><path class=\"yo\" d=\"M184.4 150.9 C163.4 159.3 146.6 142.5 134 132\"/><path class=\"y\" d=\"M184.4 150.9 C163.4 159.3 146.6 142.5 134 132\"/><path class=\"yo\" d=\"M236.4 113.1 C215.4 104.7 198.6 121.5 186 132\"/><path class=\"y\" d=\"M236.4 113.1 C215.4 104.7 198.6 121.5 186 132\"/><path class=\"yo\" d=\"M236.4 150.9 C215.4 159.3 198.6 142.5 186 132\"/><path class=\"y\" d=\"M236.4 150.9 C215.4 159.3 198.6 142.5 186 132\"/><path class=\"yo\" d=\"M238 132 C244 140 252 142 262 140\"/><path class=\"y\" d=\"M238 132 C244 140 252 142 262 140\"/><path class=\"yo\" d=\"M262 140 C287 124 283 68 274 52\"/><path class=\"y\" d=\"M262 140 C287 124 283 68 274 52\"/><path class=\"yo\" d=\"M170 128 C209 112 205 68 196 52\"/><path class=\"yn\" d=\"M170 128 C209 112 205 68 196 52\"/><path class=\"hk\" d=\"M346 56 H111 Q96 56 96 65 Q96 73 105 73 L111 73 Q110 65 119 65 Q129 65 132 72 H346 Z\"/><path class=\"yo\" d=\"M262 140 C241 124 249 66 258 52 C258 43 269 44 274 52\"/><path class=\"y\" d=\"M262 140 C241 124 249 66 258 52 C258 43 269 44 274 52\"/><path class=\"yo\" d=\"M170 128 C163 112 171 66 180 52 C180 43 191 44 196 52\"/><path class=\"yn\" d=\"M170 128 C163 112 171 66 180 52 C180 43 191 44 196 52\"/><path class=\"d-rosel\" d=\"M206 14 H280\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3k)\"/></g><text x=\"188\" y=\"36\" text-anchor=\"middle\" font-weight=\"700\">2</text><text x=\"292\" y=\"18\" text-anchor=\"start\">out</text><text x=\"266\" y=\"36\" text-anchor=\"middle\" font-weight=\"700\">1</text><text class=\"s\" x=\"20\" y=\"194\" text-anchor=\"start\">ball yarn</text><text x=\"170\" y=\"176\" text-anchor=\"start\">2 loops on the hook</text></svg>",
-       "alt": "The hook has come back out of the chain with a new gold loop. Now there are two loops on the hook.",
-       "cap": "Yarn over, and pull it back out through the chain only. **Stop: two loops.**",
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/sc1.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "A hook goes under the top of a blue stitch. Yellow yarn is over the hook near the notch.",
+       "cap": "**In, and yarn over.** The hook goes into the stitch and catches the yellow yarn.",
        "hand": true
       },
       {
-       "fig": "<svg viewBox=\"0 0 340 204\"><defs><marker id=\"h1u11l3l\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"yo\" d=\"M170 134 C140 122 120 80 116 46\"/><path class=\"yn\" d=\"M170 134 C140 122 120 80 116 46\"/><path class=\"yo\" d=\"M80.4 113.1 C59.400000000000006 104.7 42.6 121.5 30 132\"/><path class=\"y\" d=\"M80.4 113.1 C59.400000000000006 104.7 42.6 121.5 30 132\"/><path class=\"yo\" d=\"M80.4 150.9 C59.400000000000006 159.3 42.6 142.5 30 132\"/><path class=\"y\" d=\"M80.4 150.9 C59.400000000000006 159.3 42.6 142.5 30 132\"/><path class=\"yo\" d=\"M132.4 113.1 C111.4 104.7 94.6 121.5 82 132\"/><path class=\"y\" d=\"M132.4 113.1 C111.4 104.7 94.6 121.5 82 132\"/><path class=\"yo\" d=\"M132.4 150.9 C111.4 159.3 94.6 142.5 82 132\"/><path class=\"y\" d=\"M132.4 150.9 C111.4 159.3 94.6 142.5 82 132\"/><path class=\"yo\" d=\"M184.4 113.1 C163.4 104.7 146.6 121.5 134 132\"/><path class=\"y\" d=\"M184.4 113.1 C163.4 104.7 146.6 121.5 134 132\"/><path class=\"yo\" d=\"M184.4 150.9 C163.4 159.3 146.6 142.5 134 132\"/><path class=\"y\" d=\"M184.4 150.9 C163.4 159.3 146.6 142.5 134 132\"/><path class=\"yo\" d=\"M236.4 113.1 C215.4 104.7 198.6 121.5 186 132\"/><path class=\"y\" d=\"M236.4 113.1 C215.4 104.7 198.6 121.5 186 132\"/><path class=\"yo\" d=\"M236.4 150.9 C215.4 159.3 198.6 142.5 186 132\"/><path class=\"y\" d=\"M236.4 150.9 C215.4 159.3 198.6 142.5 186 132\"/><path class=\"yo\" d=\"M238 132 C244 140 252 142 262 140\"/><path class=\"y\" d=\"M238 132 C244 140 252 142 262 140\"/><path class=\"yo\" d=\"M262 140 C287 124 283 68 274 52\"/><path class=\"y\" d=\"M262 140 C287 124 283 68 274 52\"/><path class=\"yo\" d=\"M170 128 C209 112 205 68 196 52\"/><path class=\"yn\" d=\"M170 128 C209 112 205 68 196 52\"/><path class=\"hk\" d=\"M346 56 H99 Q84 56 84 65 Q84 73 93 73 L99 73 Q98 65 107 65 Q117 65 120 72 H346 Z\"/><path class=\"yo\" d=\"M262 140 C241 124 249 66 258 52 C258 43 269 44 274 52\"/><path class=\"y\" d=\"M262 140 C241 124 249 66 258 52 C258 43 269 44 274 52\"/><path class=\"yo\" d=\"M170 128 C163 112 171 66 180 52 C180 43 191 44 196 52\"/><path class=\"yn\" d=\"M170 128 C163 112 171 66 180 52 C180 43 191 44 196 52\"/><path class=\"yo\" d=\"M116 46 C112 38 104 42 103 54 C102 70 92 96 70 104 C54 110 40 112 20 112\"/><path class=\"yn\" d=\"M116 46 C112 38 104 42 103 54 C102 70 92 96 70 104 C54 110 40 112 20 112\"/><path class=\"d-rosel\" d=\"M150 26 H296\" stroke-width=\"3.5\" marker-end=\"url(#h1u11l3l)\"/></g><text class=\"s\" x=\"222\" y=\"13\" text-anchor=\"middle\">pull through both</text><text class=\"s\" x=\"20\" y=\"80\" text-anchor=\"start\">yarn</text><text class=\"s\" x=\"20\" y=\"95\" text-anchor=\"start\">over</text><text x=\"170\" y=\"180\" text-anchor=\"middle\">2 loops become 1</text></svg>",
-       "alt": "The yarn goes over the hook once more. An arrow shows the hook pulling it through both loops at once.",
-       "cap": "Yarn over again, and pull it through **both** loops. One loop is left. That’s one single crochet.",
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/sc2.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "The hook comes back out through the blue stitch with a yellow loop.",
+       "cap": "**Out.** The hook brings the yellow yarn back through the blue stitch.",
+       "hand": true
+      },
+      {
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/sc3.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "Two yellow loops are on the hook, and the yarn goes over the hook once more.",
+       "cap": "**Two loops** are on the hook now. **Yarn over** again.",
+       "hand": true
+      },
+      {
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/sc4.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "The hook is coming out through both yellow loops.",
+       "cap": "**Through both.** Pull the yarn through the two loops at once.",
+       "hand": true
+      },
+      {
+       "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/sc5.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
+       "alt": "The hook has been taken out. One yellow loop stands above the finished yellow stitches.",
+       "cap": "One loop is left, and the stitch is finished. Here the hook is out, so that you can see it.",
        "hand": true
       },
       "You’ve made a **[[life-single-crochet|single crochet]]**. In four short steps:",
@@ -219,6 +282,21 @@ ICA.addUnit({
     {
      "h": "Finish the row, turn, and start again",
      "body": [
+      {
+       "video": [
+        {
+         "t": "Single crochet in rows (right-handed)",
+         "by": "Bella Coco, Episode Two. She calls it UK double crochet, or US single crochet",
+         "url": "https://www.youtube.com/watch?v=80YEYnyw11w"
+        },
+        {
+         "t": "Chain and single crochet (left-handed)",
+         "by": "DoraDoes",
+         "url": "https://www.youtube.com/watch?v=lJWbYS7DO9I"
+        }
+       ],
+       "note": "The start of row 2 is the hardest part to understand from a picture. Watch that part twice."
+      },
       "Make one single crochet in every chain. The last chain, next to the slip knot, is small and easy to miss. It needs a stitch too.",
       {
        "fig": "<svg viewBox=\"0 0 340 204\"><g class=\"mirror\"><path class=\"yo\" d=\"M72.2 102.55 C61.7 98.35 53.3 106.75 47 112\"/><path class=\"y\" d=\"M72.2 102.55 C61.7 98.35 53.3 106.75 47 112\"/><path class=\"yo\" d=\"M72.2 121.45 C61.7 125.65 53.3 117.25 47 112\"/><path class=\"y\" d=\"M72.2 121.45 C61.7 125.65 53.3 117.25 47 112\"/><path class=\"yo\" d=\"M97.2 102.55 C86.7 98.35 78.3 106.75 72 112\"/><path class=\"y\" d=\"M97.2 102.55 C86.7 98.35 78.3 106.75 72 112\"/><path class=\"yo\" d=\"M97.2 121.45 C86.7 125.65 78.3 117.25 72 112\"/><path class=\"y\" d=\"M97.2 121.45 C86.7 125.65 78.3 117.25 72 112\"/><path class=\"yo\" d=\"M122.2 102.55 C111.7 98.35 103.3 106.75 97 112\"/><path class=\"y\" d=\"M122.2 102.55 C111.7 98.35 103.3 106.75 97 112\"/><path class=\"yo\" d=\"M122.2 121.45 C111.7 125.65 103.3 117.25 97 112\"/><path class=\"y\" d=\"M122.2 121.45 C111.7 125.65 103.3 117.25 97 112\"/><path class=\"yo\" d=\"M147.2 102.55 C136.7 98.35 128.3 106.75 122 112\"/><path class=\"y\" d=\"M147.2 102.55 C136.7 98.35 128.3 106.75 122 112\"/><path class=\"yo\" d=\"M147.2 121.45 C136.7 125.65 128.3 117.25 122 112\"/><path class=\"y\" d=\"M147.2 121.45 C136.7 125.65 128.3 117.25 122 112\"/><path class=\"yo\" d=\"M172.2 102.55 C161.7 98.35 153.3 106.75 147 112\"/><path class=\"y\" d=\"M172.2 102.55 C161.7 98.35 153.3 106.75 147 112\"/><path class=\"yo\" d=\"M172.2 121.45 C161.7 125.65 153.3 117.25 147 112\"/><path class=\"y\" d=\"M172.2 121.45 C161.7 125.65 153.3 117.25 147 112\"/><path class=\"yo\" d=\"M197.2 102.55 C186.7 98.35 178.3 106.75 172 112\"/><path class=\"y\" d=\"M197.2 102.55 C186.7 98.35 178.3 106.75 172 112\"/><path class=\"yo\" d=\"M197.2 121.45 C186.7 125.65 178.3 117.25 172 112\"/><path class=\"y\" d=\"M197.2 121.45 C186.7 125.65 178.3 117.25 172 112\"/><path class=\"yo\" d=\"M222.2 102.55 C211.7 98.35 203.3 106.75 197 112\"/><path class=\"y\" d=\"M222.2 102.55 C211.7 98.35 203.3 106.75 197 112\"/><path class=\"yo\" d=\"M222.2 121.45 C211.7 125.65 203.3 117.25 197 112\"/><path class=\"y\" d=\"M222.2 121.45 C211.7 125.65 203.3 117.25 197 112\"/><path class=\"yo\" d=\"M247.2 102.55 C236.7 98.35 228.3 106.75 222 112\"/><path class=\"y\" d=\"M247.2 102.55 C236.7 98.35 228.3 106.75 222 112\"/><path class=\"yo\" d=\"M247.2 121.45 C236.7 125.65 228.3 117.25 222 112\"/><path class=\"y\" d=\"M247.2 121.45 C236.7 125.65 228.3 117.25 222 112\"/><path class=\"yo\" d=\"M272.2 102.55 C261.7 98.35 253.3 106.75 247 112\"/><path class=\"y\" d=\"M272.2 102.55 C261.7 98.35 253.3 106.75 247 112\"/><path class=\"yo\" d=\"M272.2 121.45 C261.7 125.65 253.3 117.25 247 112\"/><path class=\"y\" d=\"M272.2 121.45 C261.7 125.65 253.3 117.25 247 112\"/><path class=\"yo\" d=\"M297.2 102.55 C286.7 98.35 278.3 106.75 272 112\"/><path class=\"y\" d=\"M297.2 102.55 C286.7 98.35 278.3 106.75 272 112\"/><path class=\"yo\" d=\"M297.2 121.45 C286.7 125.65 278.3 117.25 272 112\"/><path class=\"y\" d=\"M297.2 121.45 C286.7 125.65 278.3 117.25 272 112\"/><path class=\"yo\" d=\"M52 80 C53 88 58 96 60 106\"/><path class=\"y\" d=\"M52 80 C53 88 58 96 60 106\"/><path class=\"yo\" d=\"M68 80 C67 88 62 96 60 106\"/><path class=\"y\" d=\"M68 80 C67 88 62 96 60 106\"/><path class=\"yo\" d=\"M77 80 C78 88 83 96 85 106\"/><path class=\"y\" d=\"M77 80 C78 88 83 96 85 106\"/><path class=\"yo\" d=\"M93 80 C92 88 87 96 85 106\"/><path class=\"y\" d=\"M93 80 C92 88 87 96 85 106\"/><path class=\"yo\" d=\"M102 80 C103 88 108 96 110 106\"/><path class=\"y\" d=\"M102 80 C103 88 108 96 110 106\"/><path class=\"yo\" d=\"M118 80 C117 88 112 96 110 106\"/><path class=\"y\" d=\"M118 80 C117 88 112 96 110 106\"/><path class=\"yo\" d=\"M127 80 C128 88 133 96 135 106\"/><path class=\"y\" d=\"M127 80 C128 88 133 96 135 106\"/><path class=\"yo\" d=\"M143 80 C142 88 137 96 135 106\"/><path class=\"y\" d=\"M143 80 C142 88 137 96 135 106\"/><path class=\"yo\" d=\"M152 80 C153 88 158 96 160 106\"/><path class=\"y\" d=\"M152 80 C153 88 158 96 160 106\"/><path class=\"yo\" d=\"M168 80 C167 88 162 96 160 106\"/><path class=\"y\" d=\"M168 80 C167 88 162 96 160 106\"/><path class=\"yo\" d=\"M177 80 C178 88 183 96 185 106\"/><path class=\"y\" d=\"M177 80 C178 88 183 96 185 106\"/><path class=\"yo\" d=\"M193 80 C192 88 187 96 185 106\"/><path class=\"y\" d=\"M193 80 C192 88 187 96 185 106\"/><path class=\"yo\" d=\"M202 80 C203 88 208 96 210 106\"/><path class=\"y\" d=\"M202 80 C203 88 208 96 210 106\"/><path class=\"yo\" d=\"M218 80 C217 88 212 96 210 106\"/><path class=\"y\" d=\"M218 80 C217 88 212 96 210 106\"/><path class=\"yo\" d=\"M227 80 C228 88 233 96 235 106\"/><path class=\"y\" d=\"M227 80 C228 88 233 96 235 106\"/><path class=\"yo\" d=\"M243 80 C242 88 237 96 235 106\"/><path class=\"y\" d=\"M243 80 C242 88 237 96 235 106\"/><path class=\"yo\" d=\"M252 80 C253 88 258 96 260 106\"/><path class=\"y\" d=\"M252 80 C253 88 258 96 260 106\"/><path class=\"yo\" d=\"M268 80 C267 88 262 96 260 106\"/><path class=\"y\" d=\"M268 80 C267 88 262 96 260 106\"/><path class=\"yo\" d=\"M277 80 C278 88 283 96 285 106\"/><path class=\"y\" d=\"M277 80 C278 88 283 96 285 106\"/><path class=\"yo\" d=\"M293 80 C292 88 287 96 285 106\"/><path class=\"y\" d=\"M293 80 C292 88 287 96 285 106\"/><path class=\"yo\" d=\"M47 71 C60 68 66.5 73 73 76\"/><path class=\"y\" d=\"M47 71 C60 68 66.5 73 73 76\"/><path class=\"yo\" d=\"M47 81 C60 84 66.5 79 73 76\"/><path class=\"y\" d=\"M47 81 C60 84 66.5 79 73 76\"/><path class=\"yo\" d=\"M72 71 C85 68 91.5 73 98 76\"/><path class=\"y\" d=\"M72 71 C85 68 91.5 73 98 76\"/><path class=\"yo\" d=\"M72 81 C85 84 91.5 79 98 76\"/><path class=\"y\" d=\"M72 81 C85 84 91.5 79 98 76\"/><path class=\"yo\" d=\"M97 71 C110 68 116.5 73 123 76\"/><path class=\"y\" d=\"M97 71 C110 68 116.5 73 123 76\"/><path class=\"yo\" d=\"M97 81 C110 84 116.5 79 123 76\"/><path class=\"y\" d=\"M97 81 C110 84 116.5 79 123 76\"/><path class=\"yo\" d=\"M122 71 C135 68 141.5 73 148 76\"/><path class=\"y\" d=\"M122 71 C135 68 141.5 73 148 76\"/><path class=\"yo\" d=\"M122 81 C135 84 141.5 79 148 76\"/><path class=\"y\" d=\"M122 81 C135 84 141.5 79 148 76\"/><path class=\"yo\" d=\"M147 71 C160 68 166.5 73 173 76\"/><path class=\"y\" d=\"M147 71 C160 68 166.5 73 173 76\"/><path class=\"yo\" d=\"M147 81 C160 84 166.5 79 173 76\"/><path class=\"y\" d=\"M147 81 C160 84 166.5 79 173 76\"/><path class=\"yo\" d=\"M172 71 C185 68 191.5 73 198 76\"/><path class=\"y\" d=\"M172 71 C185 68 191.5 73 198 76\"/><path class=\"yo\" d=\"M172 81 C185 84 191.5 79 198 76\"/><path class=\"y\" d=\"M172 81 C185 84 191.5 79 198 76\"/><path class=\"yo\" d=\"M197 71 C210 68 216.5 73 223 76\"/><path class=\"y\" d=\"M197 71 C210 68 216.5 73 223 76\"/><path class=\"yo\" d=\"M197 81 C210 84 216.5 79 223 76\"/><path class=\"y\" d=\"M197 81 C210 84 216.5 79 223 76\"/><path class=\"yo\" d=\"M222 71 C235 68 241.5 73 248 76\"/><path class=\"y\" d=\"M222 71 C235 68 241.5 73 248 76\"/><path class=\"yo\" d=\"M222 81 C235 84 241.5 79 248 76\"/><path class=\"y\" d=\"M222 81 C235 84 241.5 79 248 76\"/><path class=\"yo\" d=\"M247 71 C260 68 266.5 73 273 76\"/><path class=\"y\" d=\"M247 71 C260 68 266.5 73 273 76\"/><path class=\"yo\" d=\"M247 81 C260 84 266.5 79 273 76\"/><path class=\"y\" d=\"M247 81 C260 84 266.5 79 273 76\"/><path class=\"yo\" d=\"M272 71 C285 68 291.5 73 298 76\"/><path class=\"y\" d=\"M272 71 C285 68 291.5 73 298 76\"/><path class=\"yo\" d=\"M272 81 C285 84 291.5 79 298 76\"/><path class=\"y\" d=\"M272 81 C285 84 291.5 79 298 76\"/><path class=\"yo\" d=\"M50 72 C71 56 67 46 58 30\"/><path class=\"y\" d=\"M50 72 C71 56 67 46 58 30\"/><path class=\"hk\" d=\"M330 34 H17 Q2 34 2 43 Q2 51 11 51 L17 51 Q16 43 25 43 Q35 43 38 50 H330 Z\"/><path class=\"yo\" d=\"M50 72 C33 56 41 44 50 30 C46 21 53 22 58 30\"/><path class=\"y\" d=\"M50 72 C33 56 41 44 50 30 C46 21 53 22 58 30\"/><circle class=\"d-panel\" cx=\"60\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"85\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"110\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"135\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"160\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"185\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"210\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"235\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"260\" cy=\"146\" r=\"10\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"285\" cy=\"146\" r=\"10\" stroke-width=\"2\"/></g><text class=\"s\" x=\"60\" y=\"150.5\" text-anchor=\"middle\">10</text><text class=\"s\" x=\"85\" y=\"150.5\" text-anchor=\"middle\">9</text><text class=\"s\" x=\"110\" y=\"150.5\" text-anchor=\"middle\">8</text><text class=\"s\" x=\"135\" y=\"150.5\" text-anchor=\"middle\">7</text><text class=\"s\" x=\"160\" y=\"150.5\" text-anchor=\"middle\">6</text><text class=\"s\" x=\"185\" y=\"150.5\" text-anchor=\"middle\">5</text><text class=\"s\" x=\"210\" y=\"150.5\" text-anchor=\"middle\">4</text><text class=\"s\" x=\"235\" y=\"150.5\" text-anchor=\"middle\">3</text><text class=\"s\" x=\"260\" y=\"150.5\" text-anchor=\"middle\">2</text><text class=\"s\" x=\"285\" y=\"150.5\" text-anchor=\"middle\">1</text><text class=\"s\" x=\"170\" y=\"180\" text-anchor=\"middle\">10 stitches. The last one is in the last chain,</text><text class=\"s\" x=\"170\" y=\"194\" text-anchor=\"middle\">next to the slip knot.</text></svg>",
@@ -314,6 +392,16 @@ ICA.addUnit({
        ]
       },
       {
+       "h": "Photo credits"
+      },
+      {
+       "list": [
+        "Slip knot: Postmodest, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:How_to_tie_a_crochet_slip_knot.jpg), CC0 (cut into single steps).",
+        "Chain and single crochet: Stilfehler, [chain](https://commons.wikimedia.org/wiki/File:Crochet_Chain_Stitch.jpg) and [single crochet](https://commons.wikimedia.org/wiki/File:Crochet_Single_Stitch.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+        "Hands with a blue hook: Cary Bass-Deschênes (Bastique), from a [silent video](https://commons.wikimedia.org/wiki/File:How_to_crochet_1_the_chain.webm), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (one frame, cropped)."
+       ]
+      },
+      {
        "h": "Key terms"
       },
       {
@@ -340,19 +428,19 @@ ICA.addUnit({
        "why": "The crossing comes first. It’s what makes the knot hold."
       },
       {
-       "t": "Swing the ball yarn behind the circle",
-       "why": "Now there is a piece of yarn to catch through the middle."
+       "t": "Take the ball yarn behind the circle",
+       "why": "Now a piece of yarn crosses the middle, ready to pull."
       },
       {
-       "t": "Put the hook into the circle and pull a loop to the front",
-       "why": "This loop will stay on the hook."
+       "t": "Pull the middle piece to the front, as a loop",
+       "why": "This loop will go on the hook."
       },
       {
-       "t": "Pull both ends to close the knot",
-       "why": "The knot closes only after the loop has been pulled through."
+       "t": "Pull the loop and the two ends to close the knot",
+       "why": "The knot closes only after the loop is through."
       },
       {
-       "t": "Pull the ball yarn until the loop is close to the hook",
+       "t": "Put the hook into the loop, and pull the ball yarn to make it smaller",
        "why": "The size of the loop comes last."
       }
      ]

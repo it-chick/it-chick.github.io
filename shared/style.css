@@ -134,6 +134,7 @@ svg .yo{stroke:var(--panel);stroke-width:13} svg .y{stroke:var(--lupine);stroke-
 svg .yo2{stroke:var(--panel);stroke-width:5.5} svg .y2{stroke:var(--lupine);stroke-width:3.4}
 svg .hk{fill:var(--panel2);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
 svg .fo{stroke:var(--soft)} svg .ff{stroke:var(--panel2)}
+.callout.videos a{display:grid;gap:2px;padding:10px 12px;margin-top:8px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none}.callout.videos a b{color:var(--lupine)}.callout.videos a span{font-size:.86em;color:var(--soft)}
 .handbtn{border:0;background:none;color:var(--lupine);text-decoration:underline;font:inherit;font-size:.82em;padding:8px 12px;min-height:40px;cursor:pointer}
 svg .d-rosel{stroke:var(--rose);fill:none;stroke-linecap:round} svg .d-rosef{fill:var(--rose)}
 svg text{fill:var(--ink);font-family:var(--body);font-size:13px}
