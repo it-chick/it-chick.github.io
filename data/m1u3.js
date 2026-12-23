@@ -41,11 +41,11 @@ ICA.addUnit({
       },
       {
        "piano": {
-        "from": "C4",
-        "to": "C6",
+        "range": "full",
+        "start": "C4",
         "say": "Play anything you like. Two fingers at once work, too."
        },
-       "cap": "The small keyboard at the top shows all the keys. The frame shows the part that you’re looking at. Move it with **Lower** and **Higher**."
+       "cap": "The little keyboard at the top is the **whole piano**. The gold frame shows the part in front of you. Slide it to travel, or tap **Big piano** to fill your screen."
       },
       "Did some keys sound nice together, and others a little sour? Good. You’re already listening like a musician.",
       {
@@ -60,17 +60,17 @@ ICA.addUnit({
       "It’s about the sound, not the place. The keys are all at the same height, and a high note can be very quiet.",
       {
        "piano": {
-        "from": "C4",
-        "to": "C6",
+        "range": "full",
+        "start": "C4",
         "steps": [
          {
-          "ask": "Press the **lowest** key.",
+          "ask": "Press the **lowest** key on the whole piano.",
           "ok": [
            "low"
           ],
           "name": false,
-          "hint": "Go as far left as you can.",
-          "yes": "That’s the lowest one here."
+          "hint": "Slide the gold frame all the way to the left.",
+          "yes": "That deep growl is the lowest note."
          },
          {
           "ask": "Now press the **highest** key.",
@@ -78,11 +78,11 @@ ICA.addUnit({
            "high"
           ],
           "name": false,
-          "hint": "Go as far right as you can. You may need **Higher**.",
-          "yes": "And that’s the highest."
+          "hint": "Slide the gold frame all the way to the right.",
+          "yes": "And that tiny “ping” is the highest."
          }
         ],
-        "done": "A real piano goes on in both directions."
+        "done": "You’ve just crossed all 88 keys."
        }
       }
      ]
@@ -92,7 +92,7 @@ ICA.addUnit({
      "body": [
       "Without the black keys, every white key would look the same. You’d be lost. But look at the black keys: they come in groups of **two** and **three**, again and again.",
       {
-       "fig": "<svg viewBox=\"0 0 340 126\"><rect class=\"kw\" x=\"2.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"26.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"50.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"74.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"98.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"122.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"146.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"170.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"194.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"218.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"242.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"266.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"290.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"314.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kb\" x=\"18.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"42.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"90.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"114.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"138.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"186.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"210.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"258.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"282.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"306.3\" y=\"26\" width=\"15.4\" height=\"57.6\" rx=\"2\"/><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M18.3 22v-5H57.7v5\"/><text class=\"d-inkf\" x=\"38.0\" y=\"12\" text-anchor=\"middle\">two</text><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M90.3 22v-5H153.7v5\"/><text class=\"d-inkf\" x=\"122.0\" y=\"12\" text-anchor=\"middle\">three</text><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M186.3 22v-5H225.7v5\"/><text class=\"d-inkf\" x=\"206.0\" y=\"12\" text-anchor=\"middle\">two</text><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M258.3 22v-5H321.7v5\"/><text class=\"d-inkf\" x=\"290.0\" y=\"12\" text-anchor=\"middle\">three</text></svg>",
+       "fig": "<svg viewBox=\"0 0 340 126\"><rect class=\"kw\" x=\"2.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"26.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"50.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"74.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"98.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"122.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"146.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"170.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"194.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"218.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"242.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"266.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"290.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kw\" x=\"314.0\" y=\"26\" width=\"24.0\" height=\"96\" rx=\"3\"/><rect class=\"kb\" x=\"16.9\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"45.2\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"88.2\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"115.0\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"141.9\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"184.9\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"213.2\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"256.2\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"283.0\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><rect class=\"kb\" x=\"309.9\" y=\"26\" width=\"13.9\" height=\"57.6\" rx=\"2\"/><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M16.9 22v-5H59.1v5\"/><text class=\"d-inkf\" x=\"38.0\" y=\"12\" text-anchor=\"middle\">two</text><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M88.2 22v-5H155.8v5\"/><text class=\"d-inkf\" x=\"122.0\" y=\"12\" text-anchor=\"middle\">three</text><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M184.9 22v-5H227.1v5\"/><text class=\"d-inkf\" x=\"206.0\" y=\"12\" text-anchor=\"middle\">two</text><path class=\"d-rosel\" fill=\"none\" stroke-width=\"2.5\" d=\"M256.2 22v-5H323.8v5\"/><text class=\"d-inkf\" x=\"290.0\" y=\"12\" text-anchor=\"middle\">three</text></svg>",
        "alt": "Two groups of piano keys. The black keys are marked from left to right: two, three, two, three.",
        "cap": "Two, three, two, three. The pattern never changes."
       },
@@ -133,7 +133,7 @@ ICA.addUnit({
        "key": "**C** is the white key just to the **left of two black keys**."
       },
       {
-       "fig": "<svg viewBox=\"0 0 340 128\"><rect class=\"kw on\" x=\"2.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"50.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"98.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"146.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"194.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"242.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"290.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kb\" x=\"34.6\" y=\"4\" width=\"30.7\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"82.6\" y=\"4\" width=\"30.7\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"178.6\" y=\"4\" width=\"30.7\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"226.6\" y=\"4\" width=\"30.7\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"274.6\" y=\"4\" width=\"30.7\" height=\"72.0\" rx=\"2\"/><text class=\"kt\" x=\"26.0\" y=\"115\" text-anchor=\"middle\">C</text></svg>",
+       "fig": "<svg viewBox=\"0 0 340 128\"><rect class=\"kw on\" x=\"2.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"50.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"98.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"146.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"194.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"242.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kw\" x=\"290.0\" y=\"4\" width=\"48.0\" height=\"120\" rx=\"3\"/><rect class=\"kb\" x=\"31.8\" y=\"4\" width=\"27.8\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"88.4\" y=\"4\" width=\"27.8\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"174.3\" y=\"4\" width=\"27.8\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"228.1\" y=\"4\" width=\"27.8\" height=\"72.0\" rx=\"2\"/><rect class=\"kb\" x=\"281.8\" y=\"4\" width=\"27.8\" height=\"72.0\" rx=\"2\"/><text class=\"kt\" x=\"26.0\" y=\"115\" text-anchor=\"middle\">C</text></svg>",
        "alt": "Seven white keys and five black keys. The first white key, just left of the two black keys, is marked C.",
        "cap": "Two black keys, then one step to the left: C."
       },
@@ -154,7 +154,7 @@ ICA.addUnit({
           "yes": "That’s C!"
          },
          {
-          "ask": "Now find **every C** on this piano.",
+          "ask": "Now find **every C** in the bright part of the piano.",
           "ok": [
            "C"
           ],
@@ -225,7 +225,7 @@ ICA.addUnit({
         "start": "G3",
         "steps": [
          {
-          "ask": "This piano goes from C3 to C5. Press **middle C**.",
+          "ask": "The bright part goes from C3 to C5. Press **middle C**.",
           "ok": [
            "C4"
           ],
@@ -234,7 +234,7 @@ ICA.addUnit({
           "yes": "That’s middle C, or C4."
          }
         ],
-        "done": "Try to sing it. Then play it again and check."
+        "done": "Look at the little piano at the top: it’s close to the middle. Now try to sing it."
        }
       },
       {
@@ -411,20 +411,20 @@ ICA.addUnit({
         "ok": [
          "C6"
         ],
-        "hint": "It’s at the right end of this piano.",
+        "hint": "It’s the last key on the right.",
         "yes": "Yes."
        }
       ],
       "done": "All three."
      },
-     "why": "Every C is just left of two black keys. The last key here has no black keys after it, but the pattern would go on. It’s 8 white keys from the C before it."
+     "why": "Every C is just left of two black keys. The part that you can play stops at the last C, but the pattern goes on: look at the little piano at the top."
     },
     {
      "id": "m1u3-l1-x2",
      "after": 3,
      "type": "mcq",
      "q": "Which marked key is **C**?",
-     "fig": "<svg viewBox=\"0 0 340 118\"><rect class=\"kw\" x=\"2.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"44.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"86.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"128.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"170.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"212.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"254.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"296.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kb\" x=\"72.6\" y=\"4\" width=\"26.9\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"114.6\" y=\"4\" width=\"26.9\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"156.6\" y=\"4\" width=\"26.9\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"240.6\" y=\"4\" width=\"26.9\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"282.6\" y=\"4\" width=\"26.9\" height=\"66.0\" rx=\"2\"/><text class=\"kt\" x=\"65.0\" y=\"105\" text-anchor=\"middle\">1</text><text class=\"kt\" x=\"149.0\" y=\"105\" text-anchor=\"middle\">2</text><text class=\"kt\" x=\"233.0\" y=\"105\" text-anchor=\"middle\">3</text><text class=\"kt\" x=\"275.0\" y=\"105\" text-anchor=\"middle\">4</text></svg>",
+     "fig": "<svg viewBox=\"0 0 340 118\"><rect class=\"kw\" x=\"2.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"44.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"86.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"128.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"170.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"212.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw on\" x=\"254.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"296.0\" y=\"4\" width=\"42.0\" height=\"110\" rx=\"3\"/><rect class=\"kb\" x=\"68.8\" y=\"4\" width=\"24.4\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"115.8\" y=\"4\" width=\"24.4\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"162.9\" y=\"4\" width=\"24.4\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"238.0\" y=\"4\" width=\"24.4\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"287.6\" y=\"4\" width=\"24.4\" height=\"66.0\" rx=\"2\"/><text class=\"kt\" x=\"65.0\" y=\"105\" text-anchor=\"middle\">1</text><text class=\"kt\" x=\"149.0\" y=\"105\" text-anchor=\"middle\">2</text><text class=\"kt\" x=\"233.0\" y=\"105\" text-anchor=\"middle\">3</text><text class=\"kt\" x=\"275.0\" y=\"105\" text-anchor=\"middle\">4</text></svg>",
      "alt": "White keys from left to right, with four of them marked. Key 1 is just left of three black keys. Key 2 is between the second and third of those black keys. Key 3 is just left of the next group, which has two black keys. Key 4 is between those two.",
      "options": [
       {
@@ -837,7 +837,7 @@ ICA.addUnit({
     ],
     "builder": [
      {
-      "fig": "<svg viewBox=\"0 0 340 118\"><rect class=\"kw\" x=\"2.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"50.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"98.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"146.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"194.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"242.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"290.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kb\" x=\"34.6\" y=\"4\" width=\"30.7\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"82.6\" y=\"4\" width=\"30.7\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"178.6\" y=\"4\" width=\"30.7\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"226.6\" y=\"4\" width=\"30.7\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"274.6\" y=\"4\" width=\"30.7\" height=\"66.0\" rx=\"2\"/><text class=\"kt\" x=\"26.0\" y=\"105\" text-anchor=\"middle\">C</text><text class=\"kt\" x=\"74.0\" y=\"105\" text-anchor=\"middle\">D</text><text class=\"kt\" x=\"122.0\" y=\"105\" text-anchor=\"middle\">E</text><text class=\"kt\" x=\"170.0\" y=\"105\" text-anchor=\"middle\">F</text><text class=\"kt\" x=\"218.0\" y=\"105\" text-anchor=\"middle\">G</text><text class=\"kt\" x=\"266.0\" y=\"105\" text-anchor=\"middle\">A</text><text class=\"kt\" x=\"314.0\" y=\"105\" text-anchor=\"middle\">B</text></svg>",
+      "fig": "<svg viewBox=\"0 0 340 118\"><rect class=\"kw\" x=\"2.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"50.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"98.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"146.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"194.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"242.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kw\" x=\"290.0\" y=\"4\" width=\"48.0\" height=\"110\" rx=\"3\"/><rect class=\"kb\" x=\"31.8\" y=\"4\" width=\"27.8\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"88.4\" y=\"4\" width=\"27.8\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"174.3\" y=\"4\" width=\"27.8\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"228.1\" y=\"4\" width=\"27.8\" height=\"66.0\" rx=\"2\"/><rect class=\"kb\" x=\"281.8\" y=\"4\" width=\"27.8\" height=\"66.0\" rx=\"2\"/><text class=\"kt\" x=\"26.0\" y=\"105\" text-anchor=\"middle\">C</text><text class=\"kt\" x=\"74.0\" y=\"105\" text-anchor=\"middle\">D</text><text class=\"kt\" x=\"122.0\" y=\"105\" text-anchor=\"middle\">E</text><text class=\"kt\" x=\"170.0\" y=\"105\" text-anchor=\"middle\">F</text><text class=\"kt\" x=\"218.0\" y=\"105\" text-anchor=\"middle\">G</text><text class=\"kt\" x=\"266.0\" y=\"105\" text-anchor=\"middle\">A</text><text class=\"kt\" x=\"314.0\" y=\"105\" text-anchor=\"middle\">B</text></svg>",
       "alt": "Seven white keys with their names from left to right: C, D, E, F, G, A, B.",
       "cap": "The seven white keys and their names."
      },

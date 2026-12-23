@@ -4,6 +4,8 @@
                           tune:[["E4",1],["D4",1],["C4",2]], bpm:96, tuneName:"…"}, cap:"…"}
      ok: note names ("C" = any octave, "C4" = that key), or "black2" / "black3" (a black key in a group of two / three), "low" / "high" (the lowest / highest key)
      all:true = every key that fits. names: letters on the white keys at the start (a button turns them on and off; exercises have no such button, noLetters).
+     range:"full" = all 88 keys (A0 to C8), start:"C4" says where the learner begins. The little piano above the keys always
+     shows a whole piano; keys that this task doesn't use are dimmed there. "Big piano" fills the screen, sideways on a phone.
      tune: "Hear it" plays it and lights the keys; "Follow the lights" waits for the learner. [note, beats]
    Exercise:      {type:"keys", q, piano:{…, steps:[…]}, why}  (engine.js RENDER.keys)
    Still picture: ICA.keysSVG({from, to, names, marks:{C4:"C"}, box:[…]}) (used by dev/music/figs.js to make lesson diagrams) */
@@ -14,6 +16,7 @@ function midi(s){ var m = /^([A-G])([#♯b♭]?)(\d)$/.exec(s); if (!m) return n
 function pc(n){ return n % 12; }
 function black(n){ return [1,3,6,8,10].indexOf(pc(n)) > -1; }
 function letter(n){ return NAMES[pc(n)]; }
+var LEAN = {1:-0.09, 3:0.09, 6:-0.12, 8:0, 10:0.12};
 M.midi = midi; M.black = black; M.letter = letter;
 
 /* ---------- sound ---------- */
@@ -27,9 +30,11 @@ function audio(){
 }
 /* a soft piano-like tone: four partials, the high ones fade first */
 M.note = function(n, at, len, vel){
-  if (!audio()) return null; var t = Math.max(at || 0, AC.currentTime), f = 440 * Math.pow(2, (n - 69) / 12), g = AC.createGain(), ring = Math.max(0.9, 2.8 - (n - 48) * 0.03), os = [];
+  if (!audio()) return null; var t = Math.max(at || 0, AC.currentTime), f = 440 * Math.pow(2, (n - 69) / 12), g = AC.createGain(), ring = Math.min(4, Math.max(0.5, 2.8 - (n - 48) * 0.045)), os = [];
   g.connect(OUT); g.gain.setValueAtTime(1, t);
-  [[1,0.34,1,"triangle"],[2,0.12,0.6,"sine"],[3,0.055,0.4,"sine"],[4,0.03,0.25,"sine"]].forEach(function(p){
+  var parts = [[1,0.34,1,"triangle"],[2,0.12,0.6,"sine"],[3,0.055,0.4,"sine"],[4,0.03,0.25,"sine"]];
+  if (n < 48) parts = parts.concat([[5,0.05,0.5,"sine"],[6,0.045,0.45,"sine"],[8,0.035,0.35,"sine"],[10,0.02,0.3,"sine"]]);   /* small speakers can't play the lowest tones, so the overtones carry them */
+  parts.forEach(function(p){
     if (f * p[0] > 9000) return; var o = AC.createOscillator(), e = AC.createGain(); o.type = p[3]; o.frequency.value = f * p[0];
     e.gain.setValueAtTime(0.0001, t); e.gain.exponentialRampToValueAtTime(p[1] * (vel || 1), t + 0.006); e.gain.exponentialRampToValueAtTime(0.0001, t + ring * p[2]);
     o.connect(e); e.connect(g); o.start(t); o.stop(t + ring * p[2] + 0.05); os.push(o); });
@@ -39,15 +44,15 @@ M.note = function(n, at, len, vel){
 M.now = function(){ return audio() ? AC.currentTime : 0; };
 
 /* ---------- drawing ---------- */
-function range(p){ var a = midi(p.from || "C4"), b = midi(p.to || "C6"), r = []; for (var n = a; n <= b; n++) r.push(n); return r; }
+function range(p){ var a = p.range === "full" ? 21 : midi(p.from || "C4"), b = p.range === "full" ? 108 : midi(p.to || "C6"), r = []; for (var n = a; n <= b; n++) r.push(n); return r; }
 /* a still picture of keys: 340 wide, colors from the stylesheet (kw, kb, kt), the same in light and dark */
 ICA.keysSVG = function(o){
   var ks = range(o), w = ks.filter(function(n){ return !black(n); }), W = 336 / w.length, top = o.box ? 26 : 4, H = o.h || 96, x = {}, s = "", i = 0, marks = {};
   Object.keys(o.marks || {}).forEach(function(k){ marks[midi(k)] = o.marks[k]; });
   ks.forEach(function(n){ if (!black(n)){ x[n] = 2 + W * i++; s += '<rect class="kw' + (marks[n] !== undefined ? " on" : "") + '" x="' + x[n].toFixed(1) + '" y="' + top + '" width="' + W.toFixed(1) + '" height="' + H + '" rx="3"/>'; } });
-  ks.forEach(function(n){ if (black(n)){ x[n] = x[n - 1] + W * 0.68; s += '<rect class="kb' + (marks[n] !== undefined ? " on" : "") + '" x="' + x[n].toFixed(1) + '" y="' + top + '" width="' + (W * 0.64).toFixed(1) + '" height="' + (H * 0.6).toFixed(1) + '" rx="2"/>'; } });
+  ks.forEach(function(n){ if (black(n)){ x[n] = x[n - 1] + W * (1 - 0.29 + LEAN[pc(n)]); s += '<rect class="kb' + (marks[n] !== undefined ? " on" : "") + '" x="' + x[n].toFixed(1) + '" y="' + top + '" width="' + (W * 0.58).toFixed(1) + '" height="' + (H * 0.6).toFixed(1) + '" rx="2"/>'; } });
   ks.forEach(function(n){ var t = marks[n] || (o.names && !black(n) ? letter(n) : ""); if (t && !black(n)) s += '<text class="kt" x="' + (x[n] + W / 2).toFixed(1) + '" y="' + (top + H - 9) + '" text-anchor="middle">' + ICA.esc(t) + '</text>'; });
-  (o.box || []).forEach(function(b){ var a = x[midi(b[0])], z = x[midi(b[1])] + W * 0.64; s += '<path class="d-rosel" fill="none" stroke-width="2.5" d="M' + a.toFixed(1) + ' 22v-5H' + z.toFixed(1) + 'v5"/><text class="d-inkf" x="' + ((a + z) / 2).toFixed(1) + '" y="12" text-anchor="middle">' + ICA.esc(b[2]) + '</text>'; });
+  (o.box || []).forEach(function(b){ var a = x[midi(b[0])], z = x[midi(b[1])] + W * 0.58; s += '<path class="d-rosel" fill="none" stroke-width="2.5" d="M' + a.toFixed(1) + ' 22v-5H' + z.toFixed(1) + 'v5"/><text class="d-inkf" x="' + ((a + z) / 2).toFixed(1) + '" y="12" text-anchor="middle">' + ICA.esc(b[2]) + '</text>'; });
   return '<svg viewBox="0 0 340 ' + (top + H + 4) + '">' + s + '</svg>';
 };
 /* what a key looks like, for screen readers: the same clue that a seeing learner uses */
@@ -56,19 +61,23 @@ function describe(n, first, last){
   if (black(n)) return "Black key, " + ({1:"left of the two", 3:"right of the two", 6:"left of the three", 8:"middle of the three", 10:"right of the three"})[pc(n)] + end;
   return "White key, " + ({0:"just left of two black keys", 2:"between the two black keys", 4:"just right of two black keys", 5:"just left of three black keys", 7:"between the first and second of three black keys", 9:"between the second and third of three black keys", 11:"just right of three black keys"})[pc(n)] + end;
 }
-var REG = [];
+var REG = [], FULL = null;
+/* where a key stands on a whole piano, in parts of 52 white keys */
+function whitesBefore(n){ var c = 0; for (var k = 21; k < n; k++) if (!black(k)) c++; return c; }
+function overview(){ return FULL || (FULL = ICA.keysSVG({range:"full", h:52}).replace("<svg ", '<svg preserveAspectRatio="none" aria-hidden="true" ')); }
 M.html = function(p, cap){
-  var id = REG.push(p) - 1, ks = range(p), h = "", whites = 0, first = ks[0], last = ks[ks.length - 1];
+  var id = REG.push(p) - 1, ks = range(p), h = "", whites = 0, first = ks[0], last = ks[ks.length - 1], lo = whitesBefore(first) / 52 * 100, hi = 100 - whitesBefore(last + 1) / 52 * 100;
   ks.forEach(function(n){ var b = black(n); if (!b) whites++;
-    h += '<button type="button" class="pk ' + (b ? "pb" : "pw") + '" data-n="' + n + '" style="--i:' + whites + '" aria-label="' + describe(n, first, last) + '"><span aria-hidden="true">' + (b ? "" : letter(n)) + '</span></button>'; });
-  var sm = ICA.keysSVG({from:p.from || "C4", to:p.to || "C6", h:40}).replace("<svg ", '<svg preserveAspectRatio="none" aria-hidden="true" ');
+    h += '<button type="button" class="pk ' + (b ? "pb" : "pw") + '" data-n="' + n + '" style="--i:' + (b ? whites + LEAN[pc(n)] : whites) + '" aria-label="' + describe(n, first, last) + '"><span aria-hidden="true">' + (b ? "" : letter(n)) + '</span></button>'; });
   return '<div class="mpiano' + (p.names ? " names" : "") + '" data-piano="' + id + '" role="group" aria-label="On-screen piano">' +
-    '<div class="mp-say" role="status"></div>' +
-    '<div class="mp-map" data-map>' + sm + '<i></i></div>' +
-    '<div class="mp-scroll" tabindex="-1"><div class="mp-keys" style="--w:' + whites + '">' + h + '</div></div>' +
-    '<div class="mp-ctl"><button type="button" class="btn small" data-mv="-1" aria-label="Move to lower keys">◀ Lower</button><button type="button" class="btn small" data-mv="1" aria-label="Move to higher keys">Higher ▶</button>' +
-    (p.noLetters ? "" : '<button type="button" class="btn small" data-names aria-pressed="' + !!p.names + '">Letters</button>') +
-    (p.tune ? '<button type="button" class="btn small" data-hear>▶ Hear it</button><button type="button" class="btn small primary" data-follow>Follow the lights</button>' : "") + '</div></div>' + (cap ? '<div class="small muted mp-cap">' + ICA.md(cap) + '</div>' : "");
+    '<div class="mp-case"><div class="mp-desk"><div class="mp-say" role="status"></div></div>' +
+    '<div class="mp-map" data-map>' + overview() + '<b style="left:0;width:' + lo.toFixed(2) + '%"></b><b style="right:0;width:' + hi.toFixed(2) + '%"></b><i></i></div>' +
+    '<div class="mp-fall" aria-hidden="true"><span>IT CHICK</span></div>' +
+    '<div class="mp-bed"><div class="mp-scroll" tabindex="-1"><div class="mp-keys" style="--w:' + whites + '">' + h + '</div></div></div>' +
+    '<div class="mp-slip"><button type="button" data-mv="-1" aria-label="Move to lower keys">◀ Lower</button><button type="button" data-mv="1" aria-label="Move to higher keys">Higher ▶</button></div></div>' +
+    '<div class="mp-ctl">' + (p.noLetters ? "" : '<button type="button" class="btn small" data-names aria-pressed="' + !!p.names + '">Letters</button>') +
+    (p.tune ? '<button type="button" class="btn small" data-hear>▶ Hear it</button><button type="button" class="btn small primary" data-follow>Follow the lights</button>' : "") +
+    '<button type="button" class="btn small" data-big>⤢ Big piano</button></div></div>' + (cap ? '<div class="small muted mp-cap">' + ICA.md(cap) + '</div>' : "");
 };
 
 /* ---------- one piano at work ---------- */
@@ -85,8 +94,26 @@ function ask(el){ var s = st(el), q = s.p.steps && s.p.steps[s.step]; if (q) say
 function flash(b, cls, ms){ if (!b) return; b.classList.add(cls); setTimeout(function(){ b.classList.remove(cls); }, ms || 500); }
 function view(el, n){ var sc = el.querySelector(".mp-scroll"), b = keyEl(el, n); if (!sc || !b) return; var l = b.offsetLeft, r = l + b.offsetWidth;
   if (l < sc.scrollLeft + 4 || r > sc.scrollLeft + sc.clientWidth - 4) sc.scrollTo({left: Math.max(0, l - sc.clientWidth / 2), behavior: "smooth"}); }
-function map(el){ var sc = el.querySelector(".mp-scroll"), i = el.querySelector(".mp-map i"), w = sc.scrollWidth || 1, fit = sc.scrollWidth <= sc.clientWidth + 2; el.classList.toggle("fits", fit); i.style.left = (sc.scrollLeft / w * 100) + "%"; i.style.width = Math.min(100, sc.clientWidth / w * 100) + "%";
+function map(el){ var sc = el.querySelector(".mp-scroll"), i = el.querySelector(".mp-map i"), w = sc.scrollWidth || 1, fit = sc.scrollWidth <= sc.clientWidth + 2, ks = range(st(el).p), a = whitesBefore(ks[0]), z = whitesBefore(ks[ks.length - 1] + 1), part = (z - a) / 52 * 100;
+  el.classList.toggle("fits", fit); i.style.left = (a / 52 * 100 + sc.scrollLeft / w * part) + "%"; i.style.width = Math.min(1, sc.clientWidth / w) * part + "%";
   el.querySelector('[data-mv="-1"]').disabled = sc.scrollLeft < 3; el.querySelector('[data-mv="1"]').disabled = sc.scrollLeft + sc.clientWidth > w - 3; }
+/* the big piano: the whole screen, sideways on a phone held upright */
+var BIG = null;
+function middle(el){ var sc = el.querySelector(".mp-scroll"); return (sc.scrollLeft + sc.clientWidth / 2) / (sc.scrollWidth || 1); }
+function center(el, m){ var sc = el.querySelector(".mp-scroll"); sc.scrollLeft = m * sc.scrollWidth - sc.clientWidth / 2; map(el); }
+function turn(){ if (!BIG) return; var up = root.innerHeight > root.innerWidth; BIG.el.classList.toggle("turned", up); center(BIG.el, BIG.mid); }
+function big(el){
+  if (BIG) return small(); var m = middle(el), hold = document.createElement("div"); hold.style.height = el.offsetHeight + "px"; hold.className = "mp-hold"; el.parentNode.insertBefore(hold, el);
+  BIG = {el:el, hold:hold, mid:m}; document.body.appendChild(el); el.classList.add("big"); document.documentElement.classList.add("mp-open"); el.querySelector("[data-big]").textContent = "✕ Close"; turn();
+  var d = document.documentElement; if (d.requestFullscreen && matchMedia("(pointer:coarse)").matches) d.requestFullscreen().then(function(){ BIG && (BIG.fs = true); return screen.orientation && screen.orientation.lock ? screen.orientation.lock("landscape") : null; }).catch(function(){}).then(function(){ setTimeout(turn, 250); });
+  el.querySelector("[data-big]").focus({preventScroll:true});
+}
+function small(){ if (!BIG) return; var b = BIG, m = middle(b.el); BIG = null; b.el.classList.remove("big", "turned"); document.documentElement.classList.remove("mp-open"); b.el.querySelector("[data-big]").textContent = "⤢ Big piano";
+  if (b.hold.parentNode && document.documentElement.contains(b.hold)){ b.hold.parentNode.insertBefore(b.el, b.hold); b.hold.remove(); center(b.el, m); } else b.el.remove();
+  try { screen.orientation.unlock(); } catch(e){} if (document.fullscreenElement) document.exitFullscreen().catch(function(){}); }
+document.addEventListener("fullscreenchange", function(){ if (!document.fullscreenElement && BIG && BIG.fs) small(); });
+document.addEventListener("keydown", function(e){ if (e.key === "Escape") small(); });
+root.addEventListener("hashchange", small);
 /* the lit key in "Follow the lights" */
 function light(el){ var s = st(el); ICA.$$(".pk.next", el).forEach(function(b){ b.classList.remove("next"); }); if (s.follow === undefined || s.follow === null) return; var x = s.p.tune[s.follow]; if (!x) return; var n = midi(x[0]), b = keyEl(el, n); if (b){ b.classList.add("next"); view(el, n); } }
 function quiet(el){ var s = st(el); s.tm.forEach(clearTimeout); s.tm = []; ICA.$$(".pk.play", el).forEach(function(b){ b.classList.remove("play"); }); (s.live || []).forEach(function(v){ if (v) v.off(); }); s.live = []; var h = el.querySelector("[data-hear]"); if (h) h.textContent = "▶ Hear it"; s.playing = false; }
@@ -121,7 +148,7 @@ function wake(el){ if (el._on) return; el._on = 1; var s = st(el), p = s.p, sc =
 M.wake = wake; M.state = st;
 function scan(){ [].forEach.call(document.querySelectorAll(".mpiano"), wake); }
 if (root.MutationObserver) new MutationObserver(function(){ scan(); }).observe(document.documentElement, {childList:true, subtree:true});
-root.addEventListener("resize", function(){ [].forEach.call(document.querySelectorAll(".mpiano"), map); });
+root.addEventListener("resize", function(){ turn(); [].forEach.call(document.querySelectorAll(".mpiano"), map); });
 
 /* fingers and mouse: several keys at once, and sliding along the keys */
 var PT = {};
@@ -136,9 +163,17 @@ document.addEventListener("click", function(e){ var t = e.target.closest && e.ta
   if (t.classList.contains("pk")){ if (Date.now() - (t._pd || 0) < 1500) return; var n = +t.getAttribute("data-n"); press(el, n); setTimeout(function(){ lift(el, n); }, 350); return; }
   if (t.hasAttribute("data-mv")) sc.scrollBy({left: +t.getAttribute("data-mv") * sc.clientWidth * 0.75, behavior: "smooth"});
   else if (t.hasAttribute("data-names")){ var on = el.classList.toggle("names"); t.setAttribute("aria-pressed", on); }
+  else if (t.hasAttribute("data-big")) big(el);
   else if (t.hasAttribute("data-hear")) hear(el);
   else if (t.hasAttribute("data-follow")){ quiet(el); s.follow = 0; say(el, "Press the glowing key. Take all the time you like."); light(el); } });
-document.addEventListener("click", function(e){ var m = e.target.closest && e.target.closest(".mp-map"); if (!m) return; var el = m.closest(".mpiano"), sc = el.querySelector(".mp-scroll"), r = m.getBoundingClientRect(); sc.scrollTo({left: (e.clientX - r.left) / r.width * sc.scrollWidth - sc.clientWidth / 2, behavior: "smooth"}); });
+/* tap or slide on the little piano to go there */
+function jump(e, m){ var el = m.closest(".mpiano"), sc = el.querySelector(".mp-scroll"), r = m.getBoundingClientRect(), f = el.classList.contains("turned") ? (e.clientY - r.top) / r.height : (e.clientX - r.left) / r.width,
+  ks = range(st(el).p), a = whitesBefore(ks[0]) / 52, z = whitesBefore(ks[ks.length - 1] + 1) / 52; sc.scrollLeft = (f - a) / (z - a) * sc.scrollWidth - sc.clientWidth / 2; }
+var MAPPT = null;
+document.addEventListener("pointerdown", function(e){ var m = e.target.closest && e.target.closest(".mp-map"); if (!m) return; MAPPT = m; try { m.setPointerCapture(e.pointerId); } catch(x){} jump(e, m); });
+document.addEventListener("pointermove", function(e){ if (MAPPT) jump(e, MAPPT); });
+["pointerup", "pointercancel"].forEach(function(k){ document.addEventListener(k, function(){ MAPPT = null; }); });
+["pointerup", "click", "keydown"].forEach(function(k){ document.addEventListener(k, function(){ if (AC && AC.state !== "running" && AC.state !== "closed") AC.resume(); }, true); });
 document.addEventListener("visibilitychange", function(){ if (document.hidden) [].forEach.call(document.querySelectorAll(".mpiano"), quiet); });
 root.ICAMusic = M;
 })(window);

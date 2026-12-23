@@ -720,25 +720,55 @@ textarea[data-write]{line-height:1.5}
 .fb .cdiff mark{background:var(--goldTint);color:var(--ink);outline:2px solid var(--gold);border-radius:3px;padding:0 1px}
 /* quick exit button (pages about an unsafe home) */
 .qexit{position:fixed;right:12px;top:68px;z-index:60;border:2px solid #fff;border-radius:999px;background:#9b1c31;color:#fff;font:inherit;font-weight:700;font-size:.95em;padding:10px 16px;min-height:44px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
-/* on-screen piano (shared/music.js). Keys look the same in light and dark. */
+/* on-screen piano (shared/music.js): lacquered wood, red felt, ivory keys. The same in light and dark. */
 svg .kw{fill:#fffaf0;stroke:#7d6654;stroke-width:1} svg .kb{fill:#2e1d15} svg .kt{fill:#2e1d15;font-weight:700} svg .kw.on{fill:#f6c9a8} svg .kb.on{fill:#c2562c}
-.mpiano{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:10px;margin:14px 0 6px;user-select:none;-webkit-user-select:none}
-.mp-say{min-height:3.2em;padding:2px 6px 8px;line-height:1.4}
-.mp-say:empty{display:none} .mp-say>div,.mp-say>p{display:inline;margin:0} .mp-n{color:var(--soft);font-size:.86em} .mp-yes{color:var(--ok);font-weight:700}
-.mp-say.ok{color:var(--ok)} .mp-say.no{color:var(--bad)}
-.mp-map{position:relative;height:22px;margin:0 0 8px;border-radius:4px;overflow:hidden;cursor:pointer} .mp-map svg{display:block;width:100%;height:100%}
-.mp-map i{position:absolute;inset-block:0;border:3px solid var(--rose);border-radius:4px;pointer-events:none}
-.mp-scroll{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;border-radius:4px 4px 10px 10px;touch-action:pan-y} .mp-scroll::-webkit-scrollbar{display:none}
-.mp-keys{position:relative;display:flex;height:170px;min-width:100%;width:calc(var(--w)*44px);--kw:calc(100%/var(--w))}
-.pk{appearance:none;border:0;margin:0;padding:0;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent;font:700 1rem var(--body);color:#2e1d15}
-.pw{flex:1 0 0;min-width:0;background:linear-gradient(#f3e9da,#fffaf0 18%,#fffaf0);border:1px solid #7d6654;border-radius:0 0 8px 8px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px}
-.pb{position:absolute;top:0;left:calc(var(--i)*var(--kw) - var(--kw)*.32);width:calc(var(--kw)*.64);height:60%;background:linear-gradient(#1d110b,#3b2419);border-radius:0 0 6px 6px;z-index:2;box-shadow:0 3px 4px rgba(0,0,0,.35)}
-.pk span{display:none} .names .pw span{display:block}
-.pw.mark{background:#f6c9a8} .pb.mark{background:#c2562c}
-.pw.good{background:#bfe0b2} .pb.good{background:#4f8a45} .pw.bad{background:#eebfc4} .pb.bad{background:#a04050}
-.pw.play,.pw.down{background:#ffd98a} .pb.play,.pb.down{background:#c98a1d}
-.pw.good span,.pw.mark span{display:block}
-.pk.next{animation:pknext 1s ease-in-out infinite;background:#ffcf5c} @keyframes pknext{50%{background:#ffeab8}} @media (prefers-reduced-motion:reduce){.pk.next{animation:none}}
-.pk:focus-visible{outline:3px solid var(--lupine);outline-offset:-4px;z-index:3}
+.mpiano{margin:16px 0 8px;user-select:none;-webkit-user-select:none}
+.mp-case{--lac:linear-gradient(180deg,#4a2f22 0,#2b1810 9%,#1d0f09 55%,#2a1710 100%);background:var(--lac);border-radius:14px 14px 10px 10px;padding:12px 10px 0;box-shadow:inset 0 1px 0 rgba(255,225,190,.38),inset 0 0 0 1px rgba(0,0,0,.55),0 10px 22px rgba(40,20,8,.32),0 2px 4px rgba(40,20,8,.3)}
+/* the instructions are a sheet of paper on the music stand */
+.mp-desk{margin:0 6px 12px;background:#fffaf0;color:#2e1d15;border-radius:3px;box-shadow:0 3px 8px rgba(0,0,0,.5),inset 0 -1px 0 #e4d6bf;border-bottom:4px solid #6d4630}
+.mp-desk:has(.mp-say:empty){display:none}
+.mp-say{min-height:3.6em;padding:8px 12px;line-height:1.4;display:flow-root}
+.mp-say>div,.mp-say>p{display:inline;margin:0} .mp-n{color:#6b5444;font-size:.86em} .mp-yes{color:#33602c;font-weight:700}
+.mp-say.ok{color:#33602c} .mp-say.no{color:#7a2d3a}
+/* the whole piano, small: tap or slide to go there */
+.mp-map{position:relative;height:30px;margin:0 2px 10px;border-radius:2px;cursor:pointer;touch-action:none;box-shadow:0 0 0 2px #0d0604,0 1px 0 2px rgba(255,225,190,.25)}
+.mp-map::before{content:"";position:absolute;inset:-9px 0}
+.mp-map svg{display:block;width:100%;height:100%} .mp-map svg .kw{stroke-width:.6}
+.mp-map b{position:absolute;inset-block:0;background:rgba(16,8,4,.72);pointer-events:none}
+.mp-map i{position:absolute;inset-block:-4px;border:2.5px solid #f2b84b;border-radius:4px;pointer-events:none;box-shadow:0 0 8px rgba(242,184,75,.6)}
+.mp-fall{height:30px;margin:0 -2px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#120805,#2c1911 45%,#170b07);border-radius:4px 4px 0 0;box-shadow:inset 0 1px 0 rgba(255,225,190,.22)}
+.mp-fall span{font:600 11px/1 Georgia,"Times New Roman",serif;letter-spacing:.32em;text-indent:.32em;color:#d9b36a;text-shadow:0 1px 1px #000}
+.mp-bed{position:relative;padding:0 6px;background:linear-gradient(90deg,#3b241a,#170b07 6px,#170b07 calc(100% - 6px),#3b241a)}
+.mp-bed::before{content:"";position:absolute;z-index:4;inset:0 6px auto;height:6px;background:linear-gradient(#5c1019,#a3283a 60%,#7a1826);box-shadow:0 3px 6px rgba(0,0,0,.5);pointer-events:none}
+.mp-scroll{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;touch-action:pan-y;background:#0d0604} .mp-scroll::-webkit-scrollbar{display:none}
+.mp-keys{position:relative;display:flex;height:186px;min-width:100%;width:calc(var(--w)*44px);--kw:calc(100%/var(--w))}
+.pk{appearance:none;border:0;margin:0;padding:0;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent;font:600 1rem Georgia,"Times New Roman",serif;color:#5b4334}
+.pw{flex:1 0 0;min-width:0;position:relative;display:flex;align-items:flex-end;justify-content:center;padding-bottom:16px;border-radius:0 0 5px 5px;margin-bottom:5px;
+  background:linear-gradient(180deg,rgba(60,35,15,.38) 0,rgba(60,35,15,.1) 16%,transparent 34%),linear-gradient(90deg,#efe5d3 0,#fffdf6 12%,#fffcf3 86%,#e6d9c3 100%);
+  box-shadow:inset -1px 0 0 #b7a58d,inset 0 -4px 0 #ddceb4,inset 0 -5px 0 #fff,0 4px 0 #b39f84}
+.pb{position:absolute;top:0;left:calc(var(--i)*var(--kw) - var(--kw)*.29);width:calc(var(--kw)*.58);height:114px;border-radius:0 0 4px 4px;z-index:2;
+  background:linear-gradient(180deg,rgba(255,255,255,0) 82%,rgba(255,255,255,.28) 86%,rgba(255,255,255,.05) 89%,rgba(0,0,0,.4) 100%),linear-gradient(90deg,#0b0706 0,#54443c 12%,#2b201b 26%,#1d1512 76%,#40332c 90%,#060403 100%);
+  box-shadow:3px 5px 6px rgba(40,20,8,.45),0 2px 2px rgba(0,0,0,.6)}
+.pk span{display:none} .names .pw span,.pw.good span,.pw.mark span{display:block}
+.pw.down,.pw.play{margin-bottom:2px;box-shadow:inset -1px 0 0 #b7a58d,inset 3px 0 5px rgba(60,35,15,.28),inset -3px 0 5px rgba(60,35,15,.2),0 1px 0 #b39f84}
+.pb.down,.pb.play{height:110px;box-shadow:1px 2px 3px rgba(40,20,8,.5)}
+/* colored keys: a warm light inside the key, so that it still looks like a key */
+.pw.mark{--g:246,176,128} .pw.good{--g:140,196,122} .pw.bad{--g:226,130,142} .pw.play,.pw.down{--g:255,206,104} .pw.next{--g:255,190,50}
+.pw.mark,.pw.good,.pw.bad,.pw.play,.pw.down,.pw.next{background:linear-gradient(180deg,rgba(60,35,15,.3) 0,transparent 30%),linear-gradient(180deg,rgba(var(--g),.35),rgba(var(--g),.95)),#fffcf3}
+.pb.mark{--g:206,96,48} .pb.good{--g:92,158,78} .pb.bad{--g:180,70,88} .pb.play,.pb.down,.pb.next{--g:230,160,40}
+.pb.mark,.pb.good,.pb.bad,.pb.play,.pb.down,.pb.next{background:linear-gradient(180deg,rgba(var(--g),.35),rgba(var(--g),.95)),#1d1512}
+.pk.next{animation:pknext 1.1s ease-in-out infinite} @keyframes pknext{50%{filter:brightness(1.08) saturate(.8)}} @media (prefers-reduced-motion:reduce){.pk.next{animation:none}}
+.pk:focus-visible{outline:3px solid #1f5a5c;outline-offset:-4px;z-index:3}
+.mp-slip{display:flex;justify-content:space-between;align-items:center;min-height:16px;padding:4px 4px 6px}
+.mp-slip button{appearance:none;background:none;border:0;color:#ecd2a0;font:700 .92rem var(--body);min-height:44px;padding:0 12px;cursor:pointer;border-radius:8px} .mp-slip button:disabled{opacity:.35}
 .mp-ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px} .mp-ctl [aria-pressed=true]{background:var(--lupTint);border-color:var(--lupine)}
-.mpiano.fits .mp-map,.mpiano.fits [data-mv]{display:none} .mp-cap{margin:0 0 12px}
+.mpiano.fits [data-mv]{display:none} .mpiano.fits .mp-slip{min-height:14px;padding:0} .mp-cap{margin:0 0 12px}
+/* the big piano */
+.mp-open,.mp-open body{overflow:hidden}
+.mpiano.big{position:fixed;z-index:1000;margin:0;top:0;left:0;width:100vw;width:100dvw;height:100vh;height:100dvh;background:#170b07;display:flex;flex-direction:column;padding:max(4px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(4px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+.mpiano.big.turned{width:100vh;width:100dvh;height:100vw;height:100dvw;transform-origin:0 0;transform:translateX(100vw) rotate(90deg)}
+.big .mp-case{flex:1;min-height:0;display:flex;flex-direction:column;border-radius:10px;box-shadow:inset 0 1px 0 rgba(255,225,190,.38);padding-top:6px}
+.big .mp-desk{margin:0 auto 8px;min-width:min(420px,80%);max-width:96%} .big .mp-say{min-height:0;padding:4px 12px;font-size:.95em;text-align:center}
+.big .mp-map{height:26px;flex:none;margin-bottom:8px} .big .mp-fall{height:20px;flex:none} .big .mp-bed{flex:1;min-height:0;display:flex} .big .mp-scroll{flex:1;display:flex}
+.big .mp-keys{height:auto;width:max(calc(var(--w)*50px),100%);flex:none} .big .pb{height:61%} .big .pb.down,.big .pb.play{height:59%}
+.big .mp-slip{display:none} .big .mp-ctl{margin:4px 0 0;justify-content:center;flex-wrap:nowrap} .big .mp-ctl .btn{padding-block:6px;min-height:40px}
