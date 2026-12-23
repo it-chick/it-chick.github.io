@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v312";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v313";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -54,7 +54,7 @@ ICA.unitLessons = function(uid){ var u = ICA.unitById[uid]; return u ? u.lessons
    ICA.need(unit ids, done, more): loads the real units, with the words they borrow from other units; done(true/false).
    With the switch off, or if the title list can't load, everything loads as before and ICA.need has nothing to do.
    The Arcade, Codex, Reader and Printer still use ICA.loadAll. tools/build_index.js makes the files. */
-ICA.fast = (function(){ try { var m = location.search.match(/[?&]fast=([01])/); if (m) localStorage.setItem("itchick-fast", m[1]); return localStorage.getItem("itchick-fast") === "1"; } catch(e){ return false; } })();
+ICA.fast = (function(){ try { var m = location.search.match(/[?&]fast=([01])/); if (m) localStorage.setItem("itchick-fast", m[1]); return localStorage.getItem("itchick-fast") !== "0"; } catch(e){ return true; } })();   /* on for everyone since v313; ?fast=0 is the way back */
 var STUBQ = {}, BTASK = {}, GOT = {};
 ICA.addIndex = function(list){ list.forEach(function(x){
   if (ICA.hiddenTracks[x.track] || ICA.unitById[x.id]) return;
