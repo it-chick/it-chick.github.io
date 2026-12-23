@@ -21,9 +21,12 @@ function ac(){
       AC = new (root.AudioContext || root.webkitAudioContext)(); graph();
     } catch(e){ AC = null; }
   }
-  if (AC && AC.state === "suspended" && AC.resume){ try { var r = AC.resume(); if (r && r.catch) r.catch(function(){}); } catch(e){} }
-  return AC;
+  wakeUp(); return AC;
 }
+/* Phones allow sound only once a finger has been lifted (pointerup, click), not when it goes down. Music that was started too
+   early waits here and begins at the end of the same tap (owner, 23 Dec 2026: no music in the welcome scene). */
+function wakeUp(){ if (AC && AC.state !== "running" && AC.state !== "closed" && AC.resume){ try { var r = AC.resume(); if (r && r.catch) r.catch(function(){}); } catch(e){} } }
+["pointerup", "touchend", "click", "keydown"].forEach(function(k){ document.addEventListener(k, wakeUp, true); });
 function graph(){
   var comp = AC.createDynamicsCompressor(); comp.connect(AC.destination);
   MASTER = AC.createGain(); MASTER.gain.value = 0.85; MASTER.connect(comp);
@@ -142,7 +145,7 @@ function play(e, t, e16){
 }
 function joined(){ if (joinIn > 0 && --joinIn === 0) step = 0; }   /* the full tune starts from the top */
 function tick(){
-  if (!AC || !song) return; levels();
+  if (!AC || !song || AC.state !== "running") return; levels();
   var e16 = 60 / song.bpm / 4;
   if (next < AC.currentTime) next = AC.currentTime + 0.03;
   while (next < AC.currentTime + 0.15){
@@ -178,7 +181,7 @@ T.full = function(){
 };
 /* 16ths from here to the bar line nearest to WEL.bars bars away */
 function toJoin(s){ return Math.round((s + WEL.bars * 16) / 16) * 16 - s; }
-T.WEL = WEL;
+T.WEL = WEL; T.mix = function(){ return {welcome:wel, hush:hush, joinIn:joinIn}; };
 T.hushed = function(){ return hush; };
 
 /* welcome screen: the opening of the tune, landing on the cheeps */
@@ -205,8 +208,8 @@ document.addEventListener("play", function(e){ if (e.target && e.target.tagName 
 ["pause", "ended"].forEach(function(k){ document.addEventListener(k, function(e){ if (e.target && e.target.tagName === "AUDIO"){ talking = Math.max(0, talking - 1); if (!talking) duck(false); } }, true); });
 var hiddenStyle = null;
 document.addEventListener("visibilitychange", function(){
-  if (document.hidden){ if (timer){ hiddenStyle = style; T.stop(true); } }
-  else if (hiddenStyle){ var s = hiddenStyle; hiddenStyle = null; T.loop(s, {hush: hush}); }
+  if (document.hidden){ if (timer){ hiddenStyle = {style:style, hush:hush, welcome:wel}; T.stop(true); } }
+  else if (hiddenStyle){ var s = hiddenStyle; hiddenStyle = null; T.loop(s.style, s); }
 });
 document.addEventListener("ica:settings", function(e){ var d = e.detail || {}; if (d.k === "vol"){ levels(); if (!vol("music")) T.stop(true); } });
 /* preview: render into an OfflineAudioContext (used to make listening samples; not used by the app) */
