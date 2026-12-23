@@ -58,11 +58,12 @@ function phrase(e){ return e.set.b[e.b] + " " + e.t; }
 /* the eggs sorted right before: they come last; once a set holds nothing new, it starts over */
 function seenOf(s){ var c = cfg(), m = c.seen = c.seen || {}; return m[s.id] = m[s.id] || []; }
 function markSeen(e){ var l = seenOf(e.set); if (l.indexOf(e.n) < 0) l.push(e.n); if (l.length >= e.set.eggs.length) cfg().seen[e.set.id] = []; ICA.save(); }
-/* the next set: other baskets than the last tray's, the least played in this game, and one that still has a tray of new eggs */
+/* the next set: other baskets than the last tray's, and the one dealt least often so far */
 function pickSet(){
   var all = shuffle(setsOf(G.lv).slice()), c = all.length > 1 ? all.filter(function(s){ return s !== G.set; }) : all;
-  function fresh(s){ var l = seenOf(s); return s.eggs.filter(function(e){ return l.indexOf(e.n) < 0 && !G.used[e.id]; }).length; }
-  function rank(s){ return (G.played[s.id] || 0) * 100 - Math.min(TUNE.tray, fresh(s)); }
+  /* the set dealt least often comes first (counted across games), so no set and no last few eggs of a set are left waiting */
+  var tr = cfg().tr || {};
+  function rank(s){ return tr[s.id] || 0; }
   return c.map(function(s){ return [rank(s), s]; }).sort(function(a, b){ return a[0] - b[0]; })[0][1];
 }
 /* 8 eggs: every basket at least once and none more than its share; new eggs first; never the same basket three times in a row */
@@ -74,7 +75,7 @@ function dealTray(s){
   s.b.forEach(function(b, i){ var e = list.filter(function(x){ return x.b === i; })[0]; if (e) take(e); });
   [cap, 99].forEach(function(c){ list.forEach(function(e){ if (got.length < n && got.indexOf(e) < 0 && cnt[e.b] < c) take(e); }); });
   for (var k = 0; k < 40; k++){ shuffle(got); if (!got.some(function(e, i){ return i > 1 && got[i - 1].b === e.b && got[i - 2].b === e.b; })) break; }
-  got.forEach(function(e){ G.used[e.id] = 1; }); G.played[s.id] = (G.played[s.id] || 0) + 1;
+  got.forEach(function(e){ G.used[e.id] = 1; }); var tc = cfg(); tc.tr = tc.tr || {}; tc.tr[s.id] = (tc.tr[s.id] || 0) + 1; ICA.save();
   return got;
 }
 

@@ -23,11 +23,11 @@ var MODES = [["relaxed", "Normal", "3 boards of 6 pairs. No clock. Each mistake 
   ["timed", "Time Attack", "90 seconds. Clear as many boards as you can. A wrong pair costs 3 seconds. The clock stops while you read each board's pairs."],
   ["endless", "Endless", "Boards keep coming. You have 3 eggs: a wrong pair cracks one. A board with no mistakes wins an egg back."]];
 var BOARD = {relaxed: KEY + ".relaxed", timed: KEY + ".timed", endless: KEY + ".endless"};
-/* English: which pairs, not a level (there are too few pairs per level); the third entry is the line on the Options screen */
+/* English: levels with their rough Eiken grade (since round 2, Dec 2026); the third entry is the line on the Options screen */
 var LEVELS = COL ? [["mix", "Mixed", "All kinds together."], ["verb", "Verb + noun", "Like make + a decision."], ["adj", "Adjective + noun", "Like heavy + rain."], ["more", "Adverbs and nouns", "Like highly + likely, rush + hour."]] :
-  EN ? [["mix", "Mixed", "Synonyms and phrasal verbs together."], ["synonym", "Synonyms", "Like purchase = buy."], ["phrasal", "Phrasal verbs", "Like put off = delay."]] :
+  EN ? [["A2", "A2 準2級", "Everyday words."], ["B1+", "B1+ 2級", "Words for work and daily life."], ["B2", "B2 準1級", "Upper-intermediate words."], ["C1", "C1 1級", "Advanced words."]] :
   [["N5", "N5"], ["N4", "N4"], ["N3", "N3"], ["missed", "My missed ones"]];
-var EIKEN = {"B1+": "2級", B2: "準1級", C1: "1級"};
+var EIKEN = {A2: "準2級", "B1+": "2級", B2: "準1級", C1: "1級"};
 /* the words that differ between the three games */
 var T = COL ? {name: "Collocation Match", pick: "Tap a first word, then its partner.", what: "Collocation", k: "First part ", r: "Second part ",
     scr: "a barn with nest boxes (the first part of a phrase) and eggs (the second part). The words are buttons on the screen.",
@@ -60,8 +60,8 @@ function cfg(){ var a = store().arcade, k = EN ? KEY + "g" : "pairsg"; a[k] = a[
 function modeOf(){ var m = (store().arcade.modes || {})[KEY]; return BOARD[m] ? m : "relaxed"; }
 function setMode(m){ var a = store().arcade; a.modes = a.modes || {}; a.modes[KEY] = m; ICA.save(); }
 function nMissed(){ return ready && !EN ? JG.pool("kanji", "missed", jp()).length : 0; }
-function levelOf(){ if (EN){ var e = cfg().set; return LEVELS.some(function(x){ return x[0] === e; }) ? e : "mix"; } var l = jp().level; if (l === "missed" && ready && nMissed() < 4) l = "N5"; return LEVELS.some(function(x){ return x[0] === l; }) ? l : "N5"; }
-function setLevel(l){ if (EN){ cfg().set = l; ICA.save(); return; } var s = store(); JG.store(s).level = l; ICA.save(); }
+function levelOf(){ if (EN){ var e = cfg()[COL ? "set" : "lv"]; return LEVELS.some(function(x){ return x[0] === e; }) ? e : COL ? "mix" : "B2"; } var l = jp().level; if (l === "missed" && ready && nMissed() < 4) l = "N5"; return LEVELS.some(function(x){ return x[0] === l; }) ? l : "N5"; }
+function setLevel(l){ if (EN){ cfg()[COL ? "set" : "lv"] = l; ICA.save(); return; } var s = store(); JG.store(s).level = l; ICA.save(); }
 function nameOf(list, v){ var r = list.filter(function(x){ return x[0] === v; })[0]; return r ? r[1] : ""; }
 function crtOn(){ var c = cfg(); return c.crt == null ? !RM : !!c.crt; }
 function esc(s){ return ICA.esc ? ICA.esc(s) : String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
@@ -70,8 +70,11 @@ function txt(s, x, y, col, o){ return R.text(g, s, x, y, col, o); }
 function meaning(it){ return String((it.m || [])[0] || ""); }
 /* ---------- English pairs ---------- */
 var DECK = null;
-function deck(){ return DECK || (DECK = ((root.PAIRS_EN || {})[EN] || []).map(function(p, i){ return {key: p[0], n: i, set: p[1], c: p[2], r: p[3], lv: p[4], ex: p[5], no: p[6]}; })); }
-function deckOf(set){ return deck().filter(function(it){ return set === "mix" || it.set === set; }); }
+function deck(){ return DECK || (DECK = ((root.PAIRS_EN || {})[EN] || []).map(function(p, i){ return {key: p[0], n: i, set: p[1], c: p[2], r: p[3], lv: p[4], ex: p[5], no: p[6], ja: p[7] || ""}; })); }
+function deckOf(set){ return deck().filter(function(it){ return COL ? set === "mix" || it.set === set : it.lv === set; }); }
+/* the 日本語 button on the board card adds each word's meaning in Japanese; English is the default */
+function jaOn(){ return !!EN && !!cfg().ja; }
+function setJa(b){ cfg().ja = b ? 1 : 0; ICA.save(); }
 /* two pairs that must not share a board: a second right match would be possible (the build script works the lists out) */
 function clash(a, b){ return a.no.indexOf(b.n) >= 0 || b.no.indexOf(a.n) >= 0; }
 /* a board of n pairs without a clash. The order is the order of choice: pairs not seen yet, then seen ones, then ones already
@@ -97,7 +100,7 @@ function boardEN(){
 function lvHTML(it){ return '<span class="pu-lv">' + it.lv + ' <span lang="ja">' + EIKEN[it.lv] + '</span></span>'; }
 /* the pair written out: "make a decision", "put off = delay" */
 function pairText(it){ return COL ? it.c + " " + it.r : it.c + " = " + it.r; }
-function rowEN(it){ return '<span class="k">' + esc(pairText(it)) + '</span>' + lvHTML(it) + '<span class="x">' + esc(it.ex) + '</span>'; }
+function rowEN(it){ return '<span class="k">' + esc(pairText(it)) + '</span>' + lvHTML(it) + (jaOn() && it.ja ? '<span class="j" lang="ja">' + esc(it.ja) + '</span>' : '') + '<span class="x">' + esc(it.ex) + '</span>'; }
 
 function loadData(then){
   if (EN){ ready = deck().length > 0; if (startCard) startCard.refresh(); if (then && ready) then(); if (!ready) say("The words didn’t load. Check your connection and try again."); return; }
@@ -244,10 +247,16 @@ function boardDone(){
   var last = (G.mode === "relaxed" && G.b >= TUNE.boards) || (G.mode === "timed" && G.clock <= 0);
   panelEl.innerHTML = '<div class="pu-card" role="group" aria-labelledby="pch"><h2 id="pch">' + (clean ? "A CLEAN BOARD!" : "BOARD CLEAR!") + (G.mode === "endless" && clean ? ' <span class="pu-egg">+1 egg</span>' : '') + '</h2><ol class="pu-plist">' +
     G.board.pairs.map(function(p){ return '<li' + (p.slip ? ' class="no"' : '') + '>' + (EN ? rowEN(p.it) : '<span class="k" lang="ja">' + esc(p.it.c) + '</span><span class="r" lang="ja">' + esc(p.r) + '</span><span class="m">' + esc(meaning(p.it)) + '</span>') + '</li>'; }).join("") +
-    '</ol><button type="button" class="pu-next" id="punext">' + (last ? "See results" : "Next board") + '<span aria-hidden="true"> ▶</span></button></div>';
+    '</ol>' + (EN && !COL ? '<div class="pu-foot"><button type="button" class="pu-lang" id="pulang" lang="' + (jaOn() ? "en" : "ja") + '">' + (jaOn() ? "English" : "日本語") + '</button>' : '') + '<button type="button" class="pu-next" id="punext">' + (last ? "See results" : "Next board") + '<span aria-hidden="true"> ▶</span></button>' + (EN && !COL ? '</div>' : '') + '</div>';
   panelEl.hidden = false; renderTiles();
   setTimeout(function(){ var b = document.getElementById("punext"); if (b) try { b.focus({preventScroll: true}); } catch(e){} }, 60);
   say((clean ? "A clean board! " : "Board clear. ") + G.board.pairs.map(function(p){ return EN ? pairText(p.it) : p.it.c + " " + p.r; }).join(", ") + ". Tap Next.");
+}
+/* switch the card's language in place */
+function cardLang(){
+  setJa(!jaOn()); var ol = panelEl.querySelector(".pu-plist"), b = document.getElementById("pulang"); if (!ol || !b) return;
+  ol.innerHTML = G.board.pairs.map(function(p){ return '<li' + (p.slip ? ' class="no"' : '') + '>' + rowEN(p.it) + '</li>'; }).join("");
+  b.lang = jaOn() ? "en" : "ja"; b.textContent = jaOn() ? "English" : "日本語"; R.sfx("tick");
 }
 function next(){
   if (state !== "play" || paused || !G || G.sub !== "card" || G.t < .35) return;
@@ -577,11 +586,11 @@ function panelTitle(){
   var m = modeOf(), best = AFX.top(store(), BOARD[m]);
   document.getElementById("pz").hidden = true;
   document.getElementById("panel").innerHTML =
-    segs("lv-l", EN ? "Pairs" : "Level", levelOpts(), levelOf(), "data-plv") + segs("md-l", "Mode", MODES, m, "data-pmode") +
+    segs("lv-l", COL ? "Pairs" : "Level", levelOpts(), levelOf(), "data-plv") + segs("md-l", "Mode", MODES, m, "data-pmode") +
     '<p class="rg-hint" aria-live="polite">' + esc(hintText()) + '</p>' +
     '<div class="rg-best"><span>MUGI’S BEST <b>' + AFX.num(AFX.mugiScore(store(), BOARD[m])) + '</b></span>' + (best != null ? '<span>YOUR BEST ' + AFX.num(best) + '</span>' : '') + '</div>' +
     '<div class="rg-go"><button class="btn primary" id="start">START<span aria-hidden="true"> ▶</span></button></div>' +
-    (EN ? '<p class="intro">' + T.intro + '</p><p class="intro small">After each board you also see each pair’s level: <b>B1+</b>, <b>B2</b> or <b>C1</b>, with a rough Eiken grade. The Eiken grades (<span lang="ja">英検</span>) are a rough guide, not a list of what is on the test. <span lang="ja">英検®は、公益財団法人 日本英語検定協会の登録商標です。</span> This site is not connected with the Eiken Foundation.</p>' :
+    (EN ? '<p class="intro">' + T.intro + '</p><p class="intro small">The <span lang="ja">日本語</span> button on that card adds the Japanese meanings. The Eiken grades (<span lang="ja">英検</span>) are a rough guide, not a list of what is on the test. <span lang="ja">英検®は、公益財団法人 日本英語検定協会の登録商標です。</span> This site is not connected with the Eiken Foundation.</p>' :
     '<p class="intro">Six nest boxes each show a kanji, and six eggs each show a reading. <b>Tap a kanji, then its reading.</b> The egg flies into its nest and a chick hatches. After each board, a card shows the six pairs and their meanings, and the game waits until you tap <b>Next board</b>.</p>') +
     '<div class="rg-opts">' + R.crtOpt(crtOn()) + '</div>' + howHTML();
   if (startCard) startCard.refresh();
@@ -650,6 +659,7 @@ function mount(){
     if (b){ if (b.hasAttribute("data-k")) pick("k", +b.getAttribute("data-k")); else pick("r", +b.getAttribute("data-r"));
       var f = document.querySelector('#tiles [data-' + (b.hasAttribute("data-k") ? "k" : "r") + '="' + b.getAttribute(b.hasAttribute("data-k") ? "data-k" : "data-r") + '"]'); if (f && !f.disabled) try { f.focus({preventScroll: true}); } catch(x){}
       return; }
+    if (e.target.closest("#pulang")){ cardLang(); return; }
     if (e.target.closest("#punext")){ next(); }
   });
   document.addEventListener("keydown", function(e){
@@ -660,8 +670,8 @@ function mount(){
   });
   startCard = R.StartCard(scr, cv, {
     groups: function(){ return [
-      {label: EN ? "Pairs" : "Level", opts: levelOpts(), cur: levelOf(), set: function(l){ setLevel(l); panelTitle(); }},
-      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}]; },
+      {label: COL ? "Pairs" : "Level", opts: levelOpts(), cur: levelOf(), set: function(l){ setLevel(l); panelTitle(); }},
+      {label: "Mode", opts: MODES.map(function(x){ return [x[0], x[1]]; }), cur: modeOf(), set: function(m){ setMode(m); panelTitle(); }}].concat(EN && !COL ? [{label: "Mugi’s notes", quiet: true, opts: [["en", "English"], ["ja", "+ 日本語"]], cur: jaOn() ? "ja" : "en", set: function(l){ setJa(l === "ja"); panelTitle(); }}] : []); },
     hint: hintText,
     note: function(){ var b = AFX.top(store(), BOARD[modeOf()]); return b != null ? "Your best: " + AFX.num(b) : ""; },
     start: function(){ start(); }});

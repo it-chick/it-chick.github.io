@@ -21,10 +21,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/catalog.js?v=v308"></script>
-<script src="../shared/engine.js?v=v308"></script>
-<script src="../shared/music.js?v=v308"></script>
-<script src="../shared/score.js?v=v308"></script>
+<script src="../shared/catalog.js?v=v309"></script>
+<script src="../shared/engine.js?v=v309"></script>
+<script src="../shared/music.js?v=v309"></script>
+<script src="../shared/score.js?v=v309"></script>
 <script src="../shared/kanjilab.js?v=d69c1c88"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=31a477f9"></script>
@@ -34,6 +34,16 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="prizes.css?v=1">
 <script src="../shared/prizes.js?v=6f738700"></script>
+<script src="../shared/critters.js?v=0ee3e50c"></script>
+<script src="../shared/arcadebank.js?v=589c0b70"></script>
+<script src="../data/arcade-bank.js?v=161f13e8"></script>
+<script src="lesson-scenes.js?v=8ff847fb"></script>
+<script src="scenes/practice.js?v=a3eca6b4"></script>
+<script src="scenes/cards.js?v=7a8d25da"></script>
+<script src="scenes/blitz.js?v=1286be03"></script>
+<script src="scenes/survival.js?v=c162e227"></script>
+<script src="scenes/boss.js?v=8a4daf54"></script>
+<script src="scenes/mix.js?v=9bb367ef"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Your lessons, Skill games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -240,6 +250,39 @@
 .fx-cd b{font-family:var(--pixel);font-weight:700;font-size:72px;color:var(--gT);text-shadow:4px 4px 0 color-mix(in srgb,var(--gT) 35%,transparent);animation:fx-cd .45s ease-out}
 @keyframes fx-cd{0%{transform:scale(2.6);opacity:0}60%{transform:scale(.92);opacity:1}100%{transform:scale(1)}}
 .fx-roll{color:var(--ink)!important}
+/* the lesson games (Dec 2026): a living scene above the question, on a parchment card with wooden answer plates. The scene and the score line stay
+   in view while a long question scrolls (.sc-top is sticky). */
+.crt.scn{overflow:clip;padding:0 0 12px;gap:0;animation:none}
+.crt.scn .hiline{display:none}
+.crt.scn #gm>.stack{gap:0}
+.scn .sc-top{position:sticky;top:0;z-index:4;background:#2a1a13;border-bottom:4px solid #3b2419}
+.crt.scn .hud{border:0;background:#2a1a13;min-height:38px;padding:5px 12px;gap:4px 10px;font-size:.78em;color:#f6ead2}
+.crt.scn .hud .mgr{display:none}
+.crt.scn .hud{flex-wrap:nowrap;white-space:nowrap}
+@media (max-width:439px){.crt.scn .hud:has(.hearts):has(#pos) .combo{display:none}}
+@media (max-width:389px){.crt.scn .hud .combo{display:none}}
+@media (max-width:359px){.crt.scn .hud:has(.hearts):has(#pos){font-size:.64em;gap:4px 6px;padding:5px 8px}}
+.crt.scn .hud .combo:empty{display:none}
+.stg{position:relative;overflow:hidden;height:168px;background:#a9d18e;line-height:0}
+.stg canvas{display:block;image-rendering:pixelated}
+.stg .stl{position:absolute;transform:translate(-50%,-50%);font:700 11px/1.1 var(--pixel);color:#fffcf0;text-shadow:0 2px 0 #3b2419,2px 0 0 #3b2419,-2px 0 0 #3b2419,0 -2px 0 #3b2419;text-transform:uppercase;white-space:nowrap;letter-spacing:.03em}
+.crt.scn #qb,.crt.scn #nav,.crt.scn .flash,.crt.scn #gm>.stack>p{margin:12px 12px 0}
+.crt.scn #nav:empty{display:none}
+.crt.scn #nav .btn{margin-left:auto}
+.crt.scn .ex,.crt.scn .flash{--bg:#f5eee3;--roseTint:#f6e2d8;--lupTint:#dcecea;--goldTint:#f3e8c8;--sageTint:#e1eadc;--panel:#fbf5ea;--panel2:#f3e8d3;--ink:#2e1d15;--soft:#6b4a36;--line:#c4a77c;--ok:#2d6a35;--okTint:#dcefd0;--bad:#a03527;--badTint:#fbdcd3;--gold:#8a5a12;--rose:#a03527;--lupine:#3a5f8f;--sage:#2d6a35;color-scheme:light;color:var(--ink)}
+.crt.scn #qb .ex,.crt.scn .flash{background:#fbf5ea;border:3px solid #3b2419;border-radius:8px;box-shadow:inset 0 0 0 3px #e2cfae;padding:14px 12px 12px}
+.crt.scn #qb .opt{justify-content:flex-start;text-align:left;padding:9px 11px;min-height:46px;line-height:1.35;border:3px solid #3b2419;border-radius:8px;background:#fff6e0;box-shadow:0 3px 0 #3b2419}
+.crt.scn #qb .ex>.kind{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.crt.scn #qb .ex>.q{line-height:1.4;margin-top:0}
+.crt.scn #qb .opt .mk{position:static;transform:none;flex:0 0 20px;width:20px;height:20px;margin:1px 0 0;align-self:flex-start}
+body:has(.crt.scn) .topbar{position:static}
+@media (max-height:640px){.scn .sc-top{position:static}}
+@media (max-width:599px){.crt.scn #qb .ex{font-size:.96em}}
+.rt-sign.pst{padding:0;overflow:hidden;height:176px;line-height:0}
+.rt-sign.pst canvas{display:block;image-rendering:pixelated}
+.crt.scn .bossline{display:flex;align-items:center;gap:10px;padding:0 12px 7px}
+.crt.scn .bossline .bname{color:#ffd65c;flex:none;max-width:72%;text-align:left;font-size:clamp(9.5px,2.75vw,13px);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crt.scn .bossline .hpbar{flex:1;width:auto;height:12px;background:#1a0f0a;border-color:#6b4a36}
 /* results */
 .res{justify-items:center;text-align:center;min-height:0}
 .res .rt{font-family:var(--pixel);font-size:.82em;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
@@ -408,16 +451,16 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .arena{display:grid;justify-items:center;gap:6px;background:var(--scr2);border:2px solid var(--line);padding:10px}
 .bname{text-transform:uppercase;font-family:var(--pixel);font-weight:700;font-size:.82em;letter-spacing:.06em;color:var(--gR);text-align:center}
 .bossbox{width:150px;height:130px;animation:bob 2.4s ease-in-out infinite}
-.bsvg{width:100%;height:100%;display:block}
+.bsvg{width:96px;height:72px;display:block;image-rendering:pixelated}
 .hpbar{width:min(260px,90%);height:14px;background:var(--scr);border:2px solid var(--ink);overflow:hidden}
 .hpbar i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--gR) 0 8px,color-mix(in srgb,var(--gR) 75%,#fff) 8px 10px);transition:width .35s}
 .bosses{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .bosspick{display:grid;gap:6px;justify-items:center;text-align:center;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:10px;font:inherit;color:var(--ink);cursor:pointer}
-.bosspick svg{width:84px;height:72px}
+.bosspick .bsvg{background:#a9d18e;border-radius:6px}
 .bosspick>span{display:grid;gap:2px}
 .bosspick.won{border-color:var(--gold);background:var(--goldTint)}
 .badgewin{display:flex;gap:10px;align-items:center;max-width:380px;text-align:left}
-.badgewin svg{width:70px;height:62px;flex:none}
+.badgewin .bsvg{flex:none;background:#a9d18e;border-radius:6px}
 .shelfrow{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .minib svg{width:30px;height:26px;display:block}
 .kstage{gap:4px}
@@ -573,8 +616,14 @@ function setTitle(t){ document.title = t === "Arcade" ? "Arcade · IT CHICK Acad
 function unitsWithQs(){ return ICA.units.filter(function(u){ return ICA.bank.some(function(q){ return q.unit === u.id; }); }); }
 function pool(){ return ICA.bank.filter(function(q){ return picked.indexOf(q.unit) > -1; }); }
 function cards(){ return ICA.load().cards; }
-function dueList(){ var now = Date.now(), c = cards(); return pool().filter(function(q){ return c[q.id] && c[q.id].due <= now; }); }
-function newList(){ var c = cards(); return pool().filter(function(q){ return !c[q.id]; }); }
+/* a flashcard shows only words, so questions with a tune or sheet music stay in the other games */
+function cardPool(){ return pool().filter(function(q){ return !q.hear && !q.score && !q.tune && !q.piano; }); }
+function dueList(){ var now = Date.now(), c = cards(); return cardPool().concat(wordCards()).filter(function(q){ return c[q.id] && c[q.id].due <= now; }); }
+function newList(){ var c = cards(); return cardPool().filter(function(q){ return !c[q.id]; }); }
+/* glossary cards: the word on the front, its meaning on the back */
+function wordCards(){ return window.ArcadeBank ? wordPool().map(ArcadeBank.wordCard) : []; }
+/* new cards: half questions, half glossary words, as far as there are enough of each */
+function newCards(n){ var c = cards(), q = ICA.shuffle(newList()), w = ICA.shuffle(wordCards().filter(function(x){ return !c[x.id]; })), a = Math.min(w.length, Math.max(Math.floor(n / 2), n - q.length)); return ICA.shuffle(w.slice(0, a).concat(q.slice(0, n - a))); }
 function stopTimer(){ if (timerId){ clearInterval(timerId); timerId = null; } }
 /* every visit starts with nothing ticked; the choice lasts until the player leaves the Arcade */
 function savedPick(){ return []; }
@@ -586,7 +635,7 @@ function push(s){ s.d = depth() + 1; try { history.pushState(s, ""); } catch(e){
 function replace(s){ s.d = depth(); try { history.replaceState(s, ""); } catch(e){} }
 function goBack(){ if (depth() > 0) history.back(); else { stopGame(); home(); } }
 function goHome(){ var d = depth(); if (d > 0) history.go(-d); else { stopGame(); home(); } }
-function stopGame(){ playOff(); stopTimer(); keyFn = null; paused = false; if (cur.stop) cur.stop(); if (cur.cancel) cur.cancel(); cur.alive = false; AFX.musicStop(); }
+function stopGame(){ if (SC){ SC.stop(); SC = null; } playOff(); stopTimer(); keyFn = null; paused = false; if (cur.stop) cur.stop(); if (cur.cancel) cur.cancel(); cur.alive = false; AFX.musicStop(); }
 function progress(){ return cur.s === "play" && cur.alive && cur.answered > 0 && cur.g !== "cards"; }
 function render(s){
   stopGame(); window.scrollTo(0, 0);
@@ -1086,37 +1135,26 @@ var TPIC = {
   coop: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 15, W, TH - 15, "#efe2c4"); CP.px(0, 15, W, 1, "#c9a27a"); CP.px(0, 16, W, 1, "#dcc49a");
     for (var X = 4; X < W; X += 11) CP.px(X, 19 + (X * 5) % 7, 2, 1, "#fff8e4");
     lcoop(CP, x0 - 3, 0, "A", "#ffd65c"); lcoop(CP, x0 + 30, 0, "B", CP.C.W); tchick(CP, x, x0 + 11, 7, CP.sprites().happy); },
-  practice: function(CP, x, W, x0){ tday(CP, W, 19);
-    CP.px(x0 + 31, 14, 3, 11, CP.C.K); CP.px(x0 + 32, 14, 1, 10, "#8a5636");
-    tsign(CP, x0 + 24, 2, 17, 13); pgrid(CP, T_Q, x0 + 30, 5, {"#": "#8a3a22"});
-    tchick(CP, x, x0 + 1, 7, CP.sprites().happy); },
+  practice: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 19, W, 9, CP.C.K); CP.px(0, 20, W, 8, "#7a4a2e"); for (var X = 2; X < W; X += 7) CP.px(X, 23 + X % 3, 3, 1, "#673c24");
+    [["#f6968c", 27], ["#ffd65c", 38], ["#c0a8cc", -5], ["#fffcf0", 49]].forEach(function(f){ var X = x0 + f[1]; CP.px(X, 13, 2, 10, "#3f7a46"); CP.px(X - 3, 18, 3, 2, "#5e9e58"); CP.px(X + 2, 16, 3, 2, "#86c072"); CP.blob(X, 9, 5, 5, CP.C.K); CP.blob(X, 9, 4, 4, f[0]); CP.blob(X, 9, 1, 1, "#c98f2e"); });
+    tchick(CP, x, x0 + 3, 2, CP.sprites().happy); },
   /* Flashcards: a fanned stack of parchment cards on the coop wall, the front one asking "?" */
-  cards: function(CP, x, W, x0){ tbarn(CP, W, 21);
-    tsign(CP, x0 + 3, 6, 15, 18); CP.px(x0 + 6, 11, 8, 1, "#a99d95"); CP.px(x0 + 6, 14, 6, 1, "#a99d95");
-    tsign(CP, x0 + 24, 5, 15, 18); CP.px(x0 + 27, 10, 8, 1, "#a99d95"); CP.px(x0 + 27, 13, 9, 1, "#a99d95");
-    tsign(CP, x0 + 13, 2, 16, 20); pgrid(CP, T_Q, x0 + 19, 8, {"#": "#8a3a22"});
-    tspark(CP, x0 + 35, 0); },
-  /* Blitz: the hub's time bar running down, the chick dashing along Kana Keys' path */
-  blitz: function(CP, x, W, x0){ tday(CP, W, 17, 21); var K = CP.C.K, bw = W - 4, f = Math.round((bw - 2) * .6);
-    CP.px(2, 1, bw, 5, K); CP.px(3, 2, bw - 2, 3, "#22140e");
-    for (var X = 3; X < 3 + f; X += 5) CP.px(X, 2, Math.min(4, 3 + f - X), 3, "#7fb069");
-    [[13, 7], [17, 9], [21, 6]].forEach(function(l){ CP.px(x0 + 9 - l[1], l[0], l[1], 1, "#fffcf0"); });
-    CP.px(x0 + 9, 24, 3, 2, "#e8d6b6"); CP.px(x0 + 6, 23, 2, 2, "#e8d6b6");
-    tchick(CP, x, x0 + 13, 7, CP.sprites().step); tspark(CP, x0 + 36, 10); },
+  cards: function(CP, x, W, x0){ tbarn(CP, W, 15); if (window.Critters) Critters.draw(x, "rabbit", "rest", 0, x0 + 30, 26, {f: 0}); CP.use(x); tchick(CP, x, x0 - 2, 6, CP.sprites().happy);
+    LessonScenes.P.use(x, CP); LessonScenes.P.envelope(x0 + 15, 15, "#fff6e0"); },
+  /* Blitz: apples and a setting sun, the chick dashing */
+  blitz: function(CP, x, W, x0){ ["#c78fae", "#f0a58c", "#f9c48a", "#fde0a4"].forEach(function(c, i){ CP.px(0, i * 5, W, 6, c); }); CP.blob(x0 + 38, 18, 7, 7, "#ffe07a"); CP.px(0, 20, W, 8, "#7f9a4c"); CP.px(0, 20, W, 1, "#a3b566");
+    CP.px(x0 - 2, 14, 5, 10, CP.C.K); CP.px(x0 - 1, 14, 3, 9, "#8c5c3e"); CP.blob(x0, 6, 13, 9, "#3f7a46", CP.C.K); CP.blob(x0 - 2, 5, 9, 6, "#5e9e58"); LessonScenes.P.use(x, CP); LessonScenes.P.apple(x0 - 4, 7); LessonScenes.P.apple(x0 + 6, 5); LessonScenes.P.apple(x0 + 33, 8);
+    [[13, 7], [17, 9]].forEach(function(l){ CP.px(x0 + 12 - l[1], l[0], l[1], 1, "#fffcf0"); }); tchick(CP, x, x0 + 14, 7, CP.sprites().step); },
   /* Survival: three eggs on the coop's straw, the last one cracked */
-  survival: function(CP, x, W, x0){ tbarn(CP, W, 15);
-    tegg(CP, x0 + 3, 10, T_EGG, 0); tegg(CP, x0 + 16, 10, T_EGG, 1); tegg(CP, x0 + 29, 10, T_CRACK, 3); },
+  survival: function(CP, x, W, x0){ var L = LessonScenes.P; CP.px(0, 0, W, 22, "#262d58"); for (var X = 3; X < W; X += 9) CP.px(X, (X * 5) % 12, 1, 1, "#fff6d6"); CP.px(0, 22, W, 6, "#34584a"); CP.px(0, 22, W, 1, "#4f7a60"); CP.px(0, 1, W, 1, CP.C.K);
+    L.use(x, CP); L.lantern(x0 + 30, 6, true); L.nest(x0 + 31, 27, 3); tchick(CP, x, x0 - 4, 6); },
   /* Boss Battle: the chick faces Nori, the tuxedo cat, at night; the boss's bar is nearly empty */
-  boss: function(CP, x, W, x0){ tnight(CP, W); var K = CP.C.K;
-    CP.px(x0 + 22, 1, 19, 4, K); CP.px(x0 + 23, 2, 17, 2, "#3f2a1f"); CP.px(x0 + 23, 2, 6, 2, "#e0583a");
-    CP.shadow(x0 + 31, 25, 8, 1); pgrid(CP, PIC_CAT, x0 + 22, 6, T_NORI);
-    tspark(CP, x0 + 19, 8); tchick(CP, x, x0, 6); },
+  boss: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 17, W, 11, "#efe2c4"); CP.px(0, 17, W, 1, "#c9a27a"); tchick(CP, x, x0 - 3, 6); if (window.Critters) Critters.draw(x, "hedgehog", "rest", 0, x0 + 33, 26, {f: 0, flip: true}); CP.use(x);
+    LessonScenes.P.use(x, CP); LessonScenes.P.page(x0 + 19, 2); tspark(CP, x0 + 32, 5); },
   /* Course Mix: cards from different subjects (the subject tags' colors, Which Came First?'s icons) */
-  mix: function(CP, x, W, x0){ var K = CP.C.K;
-    for (var X = 0, n = 0; X < W; X += 20, n++){ CP.grass(X, -6, n); CP.grass(X, 14, n + 9); }
-    [["code", "#a9d18e", 1, 6], ["paint", "#c0a8cc", 13, 3], ["book", "#86b9e0", 25, 7]].forEach(function(c){ var X = x0 + c[2], Y = c[3];
-      CP.px(X + 1, Y + 18, 15, 1, "rgba(59,36,25,.25)"); CP.px(X, Y, 16, 18, K); CP.px(X + 1, Y + 1, 14, 16, c[1]); CP.px(X + 1, Y + 1, 14, 1, "#fffcf0");
-      pgrid(CP, T_ICON[c[0]], X + 2, Y + 4, {"#": K, "+": K, "*": K, "-": K, "s": K}); }); },
+  mix: function(CP, x, W, x0){ var K = CP.C.K; lgrass(CP, W); CP.px(0, 22, W, 6, "#efe2c4"); var a = x0 + 18, w = 25; CP.px(a, 6, w, 17, "#5a3826"); if (window.Critters) Critters.draw(x, "shimaenaga", "rest", 0, a + 13, 17, {f: 0, shadow: false}); CP.use(x);
+    CP.px(a - 1, 16, w + 2, 9, K); CP.px(a, 17, w, 7, "#a87650"); CP.px(a, 17, w, 1, "#c98f5c"); CP.px(a - 3, 0, w + 6, 8, K); for (var i = 0; i < 5; i++) CP.px(a - 2 + i * 6, 0, i === 4 ? 5 : 6, 7, i % 2 ? "#fffcf0" : "#d9644a");
+    tchick(CP, x, x0 - 3, 6, CP.sprites().happy); },
   /* Kana Rain: kana bubbles drift down past the chick, who holds up the Dye Shed basket */
   rain: function(CP, x, W, x0, J){ tday(CP, W, 19); var K = CP.C.K, cx = x0 + 21, by = 3;
     tbubble(x, x0 + 5, 8, 5.5, T_TINTS[0]); tbubble(x, x0 + 37, 14, 5.5, T_TINTS[1]); J("あ", x0 + 5, 8, 12); J("か", x0 + 37, 14, 12);
@@ -1410,10 +1448,10 @@ var LNAME = {today:"Today’s Challenge", practice:"Practice", cards:"Flashcards
 var ACC = {today:"a3", practice:"a2", cards:"a4", blitz:"a1", survival:"a3", sprint:"a1", match:"a2", pairs:"a3"};
 var HOW = {
   today:["10 questions picked for you from your recent lessons, plus questions you got wrong recently.","Answer quickly for a speed bonus. Right answers in a row build a streak.","The same set all day, so you can play it again to beat your score. There’s a new set every day."],
-  practice:["10 questions from the units you chose. No time limit.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a streak."],
-  cards:["Think of the answer, then tap <b>Show answer</b>.","Choose how well you knew it: tricky cards come back tomorrow, easy ones days later.","Your choices are saved as you go, so you can stop any time."],
+  practice:["10 questions from the units you chose. No time limit. Each right answer makes a flower bloom.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a streak."],
+  cards:["The rabbits bring your cards as letters. Think of the answer, then tap <b>Show answer</b>.","Choose how well you knew it: tricky cards come back tomorrow, easy ones days later.","Your choices are saved as you go, so you can stop any time."],
   blitz:["<b>Normal:</b> 10 quick questions, no time limit. <b>Time Attack:</b> as many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus a bonus for each right answer in a row.","Explanations wait until the end."],
-  survival:["You have <b>3 eggs</b>. Each wrong answer costs one.","<b>Normal:</b> 20 questions. <b>Endless:</b> keep going until your eggs run out.","Each right answer scores 100, plus a bonus for each right answer in a row.","Read the explanation, then tap <b>Next</b>."],
+  survival:["Keep your <b>3 eggs</b> safe in the nest on a windy night. Each wrong answer costs one.","<b>Normal:</b> 20 questions. <b>Endless:</b> keep going until your eggs run out.","Each right answer scores 100, plus a bonus for each right answer in a row.","Read the explanation, then tap <b>Next</b>."],
   sprint:["A Japanese word appears: tap its English meaning.","<b>Normal:</b> 20 words, no time limit. <b>Time Attack:</b> 60 seconds. <b>Endless:</b> keep going until you miss 3.","Right answers in a row build a streak bonus; answering within 2 seconds adds a speed bonus.","Misses go to the Kanji Lab for review."],
   match:["Pick the right match. <b>Normal:</b> 15 questions, no time limit.","<b>Time Attack:</b> 20 questions against a gold timer bar. <b>Endless:</b> the gold timer bar until you run out of eggs.","With the timer bar, any seconds left are added to your score. A streak scores more, but it also makes the bar faster.","With the timer bar you have <b>3 eggs</b>: a miss or running out of time costs one."],
   pairs:["6 kanji and 6 readings are face up.","Tap a kanji, then its reading (or the other way around). Each reading fits only one kanji on the board.","<b>Normal:</b> no time limit; fewer mistakes score more. <b>Time Attack:</b> clear the board quickly with few mistakes to get 3 stars."]
@@ -1609,20 +1647,27 @@ function review(missed){
   return '<h2>Worth another look</h2><div class="missed">'+missed.map(function(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="card"><b>'+md(q.q)+'</b>'+ICA.exFig(q)+'<span><b>Answer:</b> '+r.map(function(o){ return md(o.t); }).join("; ")+'</span><span class="small">'+md(r[0].why||"")+(q.why ? " "+md(q.why) : "")+'</span></div>'; }).join("")+'</div>';
 }
 function endScreen(key, score, sub, missed, right, seen){
-  stopTimer(); finish(key);
-  results({key:key, title:LNAME[key] + modeTag(key), end:cur.end, score:score, sub:sub, grade:AFX.grade(right, seen, key === "practice" ? 10 : 5), review:review(missed), perfect: seen > 0 && !missed.length});
+  var how = cur.end; stopTimer(); sceneEnd(how !== "Game over", seen > 0 && !missed.length, function(){ finish(key);
+  results({key:key, title:LNAME[key] + modeTag(key), end:how, score:score, sub:sub, grade:AFX.grade(right, seen, key === "practice" ? 10 : 5), review:review(missed), perfect: seen > 0 && !missed.length}); });
 }
 function hudL(left){ return '<div class="hud">'+left+'<span class="combo" id="cb"></span><span>Score <span id="sc">0</span></span></div>'; }
+/* the living scene above the question (lesson-scenes.js + scenes/): sceneTop() is its place with the score line on top, SC tells it what happens */
+var SC = null, STG0 = {tell:function(){}, end:function(w, cb){ cb(); }, stop:function(){}};
+function sceneTop(hud){ return '<div class="sc-top">'+hud+'<div class="stg" id="stg"></div></div>'; }
+function scene(g, d){ if (SC) SC.stop(); var L = window.LessonScenes, scr = document.getElementById("scr"); if (scr) scr.classList.add("scn"); SC = L ? L.mount(document.getElementById("stg"), g, d, {paused:function(){ return paused; }}) : STG0; }
+/* let the last animation play, then go on (not when the player has left meanwhile) */
+function sceneEnd(won, clean, cb){ var me = cur; var st = document.getElementById("stg"); if (st && st.getBoundingClientRect().top < 0) st.scrollIntoView({block:"center"}); (SC || STG0).end(won, function(){ if (cur === me && cur.alive) cb(); }, clean); }
 var points = function(streak){ return 100 + 20*Math.min(streak - 1, 10); };
 
 /* ---------- practice ---------- */
 function practice(gm){
   var qs = ICA.shuffle(pool()).slice(0, 10), i = 0, score = 0, streak = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudL(posHTML("Q", "Question", qs.length))+'<div id="qb"></div><div id="nav"></div></div>';
-  function next(){
+  gm.innerHTML = '<div class="stack">'+sceneTop(hudL(posHTML("Q", "Question", qs.length)))+'<div id="qb"></div><div id="nav"></div></div>'; scene("practice", {n:qs.length});
+  function next(){ SC.tell("question", {i:i, n:qs.length, unit:qs[i].unit});
     document.getElementById("pos").textContent = i+1; document.getElementById("nav").innerHTML = "";
     ask(document.getElementById("qb"), qs[i], false, function(ok, el){
       if (ok){ score++; streak++; hit(true, el, streak, "+1"); } else { hit(false, el, streak); streak = 0; missed.push(qs[i]); }
+      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:1, i:i, n:qs.length});
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(i < qs.length-1 ? 'Next<span aria-hidden="true"> →</span>' : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
       b.onclick = function(){ i++; if (i < qs.length) next(); else endScreen("practice", score, score+" of "+qs.length+" right", missed, score, qs.length); }; });
@@ -1631,18 +1676,25 @@ function practice(gm){
 }
 
 /* ---------- blitz ---------- */
+/* about one question in three is a glossary word */
+function blitzDeck(){ var qs = ICA.shuffle(pool()), ws = ICA.shuffle(wordPool()), out = [], k = 0;
+  function word(){ while (k < ws.length){ var w = ws[k++]; if (ArcadeBank.canAsk(w)) return ArcadeBank.wordQ(w); } return null; }
+  qs.forEach(function(q, i){ out.push(q); if (i % 2 === 1){ var w = word(); if (w) out.push(w); } });
+  for (var j = 0; j + 2 < Math.min(out.length, 60); j += 3){ var t = out.slice(j, j + 3); ICA.shuffle(t).forEach(function(q, n){ out[j + n] = q; }); }
+  return out; }
 function blitz(gm){
-  var timed = modeOf("blitz") === "timed", N = 10, qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, seen = 0, streak = 0, missed = [], left = 60, busy = false;
-  gm.innerHTML = '<div class="stack">'+hudL(timed ? timerHTML(60) : posHTML("Q", "Question", N))+'<div id="qb"></div><p class="small muted">Each answer shows ✓ or ✗ for a moment, then the next question appears. Full explanations come at the end.</p></div>';
-  function over(){ endScreen("blitz", score, timed ? right+" of "+seen+" right in 60 seconds" : right+" of "+N+" right", missed, right, seen); }
-  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
+  var timed = modeOf("blitz") === "timed", N = 10, qs = blitzDeck(), i = 0, score = 0, right = 0, seen = 0, streak = 0, missed = [], left = 60, busy = false;
+  gm.innerHTML = '<div class="stack">'+sceneTop(hudL(timed ? timerHTML(60) : posHTML("Q", "Question", N)))+'<div id="qb"></div><p class="small muted">Each answer shows ✓ or ✗ for a moment, then the next question appears. Full explanations come at the end.</p></div>'; scene("blitz", {n:N, timed:timed, total:60});
+  function over(){ busy = true; endScreen("blitz", score, timed ? right+" of "+seen+" right in 60 seconds" : right+" of "+N+" right", missed, right, seen); }
+  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick"); SC.tell("time", {left:left, total:60});
     if (left <= 0) over(); }, 1000);
   else timerId = 1;   // marks the round running
   function next(){
     if (i >= qs.length){ qs = qs.concat(ICA.shuffle(pool())); }
-    busy = false; if (!timed) document.getElementById("pos").textContent = i+1;
+    busy = false; if (!timed) document.getElementById("pos").textContent = i+1; SC.tell("question", {i:i, n:timed ? null : N, unit:qs[i].unit});
     ask(document.getElementById("qb"), qs[i], true, function(ok, el){ if (busy) return; busy = true; seen++;
       if (ok){ right++; streak++; var p = points(streak); score += p; hit(true, el, streak, p); } else { hit(false, el, streak); streak = 0; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); }
+      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:ok ? points(streak) : 0, i:i, n:timed ? null : N});
       AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
       setTimeout(function(){ if (!timerId || !cur.alive) return; i++; if (!timed && seen >= N) over(); else next(); }, ok ? 500 : 950); });
   }
@@ -1652,13 +1704,14 @@ function blitz(gm){
 /* ---------- survival ---------- */
 function survival(gm){
   var endless = modeOf("survival") === "endless", N = 20, qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, streak = 0, lives = 3, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>'+(endless ? '' : posHTML("Q", "Question", N)))+'<div id="qb"></div><div id="nav"></div></div>';
+  gm.innerHTML = '<div class="stack">'+sceneTop(hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>'+(endless ? '' : posHTML("Q", "Question", N))))+'<div id="qb"></div><div id="nav"></div></div>'; scene("survival", {n:endless ? null : N, lives:3});
   function next(){
     document.getElementById("nav").innerHTML = "";
     if (i >= qs.length){ endScreen("survival", score, "You answered every question in this set! "+right+" right.", missed, right, i); return; }
-    if (!endless) document.getElementById("pos").textContent = i+1;
+    SC.tell("question", {i:i, n:endless ? null : N, unit:qs[i].unit}); if (!endless) document.getElementById("pos").textContent = i+1;
     ask(document.getElementById("qb"), qs[i], false, function(ok, el){
       if (ok){ right++; streak++; var p = points(streak); score += p; hit(true, el, streak, p); } else { hit(false, el, streak); streak = 0; lives--; missed.push(qs[i]); }
+      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:ok ? points(streak) : 0, i:i, n:endless ? null : N, lives:lives});
       AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
       setEggs(lives);
       var last = lives <= 0 || (!endless && i + 1 >= N);
@@ -1745,17 +1798,17 @@ function todayGame(gm){
 /* ---------- flashcards (Leitner boxes) ---------- */
 function flashcards(gm){
   /* a session is 10 cards (due ones first); "Play again" brings the next 10 */
-  var allDue = dueList(), due = ICA.shuffle(allDue).slice(0, 10), fresh = ICA.shuffle(newList()).slice(0, 10 - due.length), queue = due.concat(fresh), done = 0, again = [];
+  var allDue = dueList(), due = ICA.shuffle(allDue).slice(0, 10), fresh = newCards(10 - due.length), queue = due.concat(fresh), done = 0, again = [];
   if (!queue.length){ gm.innerHTML = '<div class="card stack"><h2>Nothing to review!</h2><p>No cards are due and there are no new cards in the units you chose. Come back tomorrow, or play Practice now.</p><div class="row"><button class="btn primary" data-back>Back to the Arcade</button><button class="btn" id="chtop">Change units</button></div></div>'; document.getElementById("chtop").onclick = function(){ topicsDlg(); }; return; }
-  gm.innerHTML = '<div class="stack"><div class="hud"><span>Card <span id="pos">1</span> of <span id="tot">'+queue.length+'</span></span><span class="small">'+due.length+' review · '+fresh.length+' new</span></div><div class="card flash stack" id="fc"></div></div>';
+  gm.innerHTML = '<div class="stack">'+sceneTop('<div class="hud"><span>Card <span id="pos">1</span> of <span id="tot">'+queue.length+'</span></span><span class="small">'+due.length+' review · '+fresh.length+' new</span></div>')+'<div class="card flash stack" id="fc"></div></div>'; scene("cards", {n:queue.length, due:due.length});
   function show(){
     var q = queue[done]; document.getElementById("pos").textContent = Math.min(done+1, queue.length); document.getElementById("tot").textContent = queue.length;
     var right = q.options.filter(function(o){ return o.ok; });
-    var fc = document.getElementById("fc");
-    fc.innerHTML = '<div class="eyebrow">'+(cards()[q.id] ? "Review" : "New card")+'</div><div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<p class="small muted">Think of your answer, then reveal it.</p><div class="row"><button class="btn primary" id="rev">Show answer</button></div>';
+    var fc = document.getElementById("fc"); SC.tell("show", {i:done, n:queue.length, review:!!cards()[q.id]});
+    fc.innerHTML = '<div class="eyebrow">'+(cards()[q.id] ? "Review" : q.from === "word" ? "New word" : "New card")+'</div><div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<p class="small muted">Think of your answer, then reveal it.</p><div class="row"><button class="btn primary" id="rev">Show answer</button></div>';
     document.getElementById("rev").focus();
     document.getElementById("rev").onclick = function(){
-      beep("flip");
+      beep("flip"); SC.tell("reveal", {i:done});
       fc.innerHTML = '<div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<div class="fb ok"><b>'+right.map(function(o){ return md(o.t); }).join("; ")+'</b><div>'+md(right[0].why||"")+(q.why ? " "+md(q.why) : "")+'</div></div><div><b>How well did you know it?</b></div><div class="rate"><button class="btn" data-r="0">Again<small> (back tomorrow)</small></button><button class="btn" data-r="1">Good<small> ('+when(q,1)+')</small></button><button class="btn" data-r="2">Easy<small> ('+when(q,2)+')</small></button></div>';
       ICA.$$("[data-r]", fc).forEach(function(b){ b.onclick = function(){ rate(q, +b.getAttribute("data-r")); }; });
     };
@@ -1763,7 +1816,7 @@ function flashcards(gm){
   function when(q, r){ var c = cards()[q.id] || {box:0}, nb = Math.min(BOX_DAYS.length-1, (c.box||0) + r), d = BOX_DAYS[nb]; return d <= 1 ? "back tomorrow" : "back in "+d+" days"; }
   function rate(q, r){
     var st = ICA.load(), c = st.cards[q.id] || {box:0};
-    cur.answered++; beep(r === 0 ? "tap" : "ok");
+    cur.answered++; beep(r === 0 ? "tap" : "ok"); SC.tell("rate", {r:r, i:done, n:queue.length});
     if (r === 0){ c.box = 1; if (again.indexOf(q) < 0){ again.push(q); queue.push(q); } }
     else c.box = Math.min(BOX_DAYS.length-1, (c.box||0) + r);
     c.due = ICA.today() + Math.max(1, BOX_DAYS[c.box])*DAY; c.seen = Date.now();
@@ -1771,13 +1824,13 @@ function flashcards(gm){
     st.cards[q.id] = c; ICA.save();
     done++;
     if (done < queue.length) show();
-    else {
+    else sceneEnd(true, true, function(){
       finish("cards"); beep("combo");
       var learned = Object.keys(st.cards).filter(function(k){ return st.cards[k].box >= 3; }).length;
       var still = dueList().length;
       app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session done!</div><div class="big">'+done+'</div><p>cards reviewed. Tricky ones come back soon, easy ones later.</p><p class="small muted">Cards you know well: '+learned+(still ? ' · Still due today: '+still : '')+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-again="cards">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div></div>';
       var pa = app.querySelector("[data-again]"); if (pa) pa.focus();
-    }
+    });
   }
   show();
 }
@@ -1852,7 +1905,7 @@ function jpEnd(g, score, unit, sub, missed, level, stars, lowerBetter){
     review: jpMissList(missed, "Worth another look")});
 }
 function hudJP(left){ return '<div class="hud">'+left+'<span class="combo" id="cb"></span><span>Score <span id="sc">0</span></span></div>'; }
-function showCombo(n){ var c = document.getElementById("cb"); if (!c) return; c.textContent = n >= 2 ? "Streak: "+n+" in a row" : ""; if (n >= 2) juice(c, "hot"); }
+function showCombo(n){ var c = document.getElementById("cb"); if (!c) return; c.textContent = n >= 2 ? (c.closest(".scn") ? "Streak "+n : "Streak: "+n+" in a row") : ""; if (n >= 2) juice(c, "hot"); }
 
 /* ---------- Word Sprint ---------- */
 function sprint(gm, pool, level){
@@ -1978,7 +2031,7 @@ HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Normal:</b> 25
 HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Normal:</b> 15 sentences, no time limit. <b>Time Attack:</b> as many as you can in 60 seconds. Quick answers and streaks score more.", "The explanations for anything you missed wait at the end."];
 HOW.build = ["Read the English, then tap the Japanese tiles in order to build the sentence. Tap a placed tile to take it back.", "Right first time scores most. A second try is fine; after that Mugi shows you the answer.", "Japanese word order can bend a little: any natural order counts."];
 HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
-HOW.boss = ["Every unit has a boss. Right answers knock its health down; streaks hit harder.", "A wrong answer lets the boss hit back: you have <b>3 eggs</b>.", "Beat a unit’s boss to put its badge on your shelf."];
+HOW.boss = ["Every unit has a boss: an animal that ran off with your lesson pages. Right answers win them back; a streak wins more.", "You have <b>3 eggs</b>. A wrong answer costs one.", "Beat a unit’s boss to put its badge on your shelf."];
 HOW.mix = ["15 questions mixed from a whole course, so you switch between topics the way a real test does.", "No time limit. Read why after each answer.", "Mixing topics is harder than one at a time, and it makes what you learn stick."];
 /* Mugi: the most a round can score, plus 1. rain = Kana Rain Endless (no end). pop = Particle Pop Time Attack: 60 s, 0.52 s
    between answers = 116 right: 3,524. build: 8 × 100 + (240 - 7 s, the game's own waits) = 1,033. listen: 10 × 100.
@@ -2033,14 +2086,17 @@ function retroList(g){
   var name = String(LNAME[g] || "").split(" · ")[0], words = name.split(" "), cut = Math.ceil(words.length / 2);
   var rt = document.createElement("section"); rt.className = "rt rt-l"; rt.setAttribute("aria-label", name);
   rt.innerHTML = '<div class="rt-scr"><h2 class="rt-title"><span>' + esc(words.slice(0, cut).join(" ")) + '</span>' + (words.length > 1 ? '<span class="g">' + esc(words.slice(cut).join(" ")) + '</span>' : '') + '</h2>' +
-    '<div class="rt-sign" aria-hidden="true">' + art(g) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas><div class="rt-list"></div></div>';
+    '<div class="rt-sign' + (hasScene(g) ? ' pst' : '') + '" aria-hidden="true">' + (hasScene(g) ? '' : art(g)) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas><div class="rt-list"></div></div>';
   var list = rt.querySelector(".rt-list"), kids = [].slice.call(stack.children).filter(function(c){ return c !== bar && !c.classList.contains("brk"); });
   bar.parentNode.insertBefore(rt, bar.nextSibling);
   bar.classList.add("inplay");
   kids.forEach(function(c){ list.appendChild(c); });
-  rtFarm(rt.querySelector(".rt-farm"));
+  rtFarm(rt.querySelector(".rt-farm")); poster(rt, g);
   window.scrollTo(0, 0);
 }
+function hasScene(g){ return !!(window.LessonScenes && LessonScenes.has(g) && window.ChickPix); }
+/* the sign on a lesson game's start screen shows its scene */
+function poster(rt, g){ if (!hasScene(g)) return; if (SC) SC.stop(); SC = LessonScenes.mount(rt.querySelector(".rt-sign"), g, {}, {demo:true}); }
 function retroSetup(g){
   var gc = app.querySelector(".gc"), card = app.querySelector(".card.setup"), st = document.getElementById("start");
   if (!card || !st) return;
@@ -2048,7 +2104,7 @@ function retroSetup(g){
   var key = (g === "cards" || g === "beat") ? null : boardKey(g), best = key ? AFX.top(ICA.load(), key) : null;
   var rt = document.createElement("section"); rt.className = "rt"; rt.setAttribute("aria-label", name);
   rt.innerHTML = '<div class="rt-scr"><h2 class="rt-title"><span>' + esc(words.slice(0, cut).join(" ")) + '</span>' + (words.length > 1 ? '<span class="g">' + esc(words.slice(cut).join(" ")) + '</span>' : '') + '</h2>' +
-    '<div class="rt-sign" aria-hidden="true">' + art(g) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas>' +
+    '<div class="rt-sign' + (hasScene(g) ? ' pst' : '') + '" aria-hidden="true">' + (hasScene(g) ? '' : art(g)) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas>' +
     '<div class="rt-menu">' + (key ? '<p class="rt-best">Mugi’s best <b>' + AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key)) + '</b>' + (best != null ? ' · Your best <b>' + AFX.fmtHTML(key, best) + '</b>' : '') + '</p>' : '') +
     '<button type="button" class="rt-go">Start<span aria-hidden="true"> ▶</span></button><p class="rt-now" id="rtnow"></p>' +
     '<button type="button" class="rt-opt" aria-haspopup="dialog"><span aria-hidden="true">⚙ </span>Options</button></div></div>' +
@@ -2067,7 +2123,7 @@ function retroSetup(g){
   rt.querySelector(".rt-done").onclick = function(){ opts.hidden = true; rt.classList.remove("optsOpen"); sum(); rt.querySelector(".rt-opt").focus({preventScroll: true}); };
   opts.addEventListener("keydown", function(e){ if (e.key === "Escape"){ e.preventDefault(); rt.querySelector(".rt-done").click(); } });
   rt.querySelector(".rt-go").focus({preventScroll: true});
-  rtFarm(rt.querySelector(".rt-farm"));
+  rtFarm(rt.querySelector(".rt-farm")); poster(rt, g);
 }
 /* the fence on grass, with the chick (in the hat from the Prize Counter, if one is worn) and Mugi by the posts */
 function rtFarm(c){
@@ -2245,24 +2301,22 @@ function lookalikes(x, all){   // the lines most like x: shared characters and p
     .sort(function(a, b){ return b[0] - a[0]; }).slice(0, 3).map(function(p){ return p[1]; });
 }
 /* ---------- Boss Battle: one unit's boss ---------- */
-var CREATURE = ["Slime", "Gremlin", "Blob", "Puff", "Mochi", "Yeti", "Golem", "Sprite", "Dumpling", "Gobbler", "Fuzzball", "Noodle"];
+var CREATURE = ["Hedgehog"];
 var SKIP = /^(the|a|an|what|how|why|and|of|in|to|for|your|from|with|on|at|is|it|its|n\d)$/i;
 function bossOf(u){
   var h = 0; for (var c = 0; c < u.id.length; c++) h = (h * 31 + u.id.charCodeAt(c)) >>> 0;
+  var L = window.LessonScenes, cr = L && window.Critters && L.BOSS[u.track], c0 = cr && [cr, {cat0:"Cat", cat2:"Cat", uribo:"Boar", shimaenaga:"Tit"}[cr] || Critters.NAMES[cr][1].replace(/(^| )([a-z])/g, function(m){ return m.toUpperCase(); })];
   var w = (u.title.replace(/[^A-Za-z0-9 \-]/g, " ").split(/\s+/).filter(function(x){ return x && !SKIP.test(x); })[0] || "Quiz");
   if (/[^s]s$/.test(w) && !/(is|us|ics|ss)$/.test(w) && w.length > 4) w = w.slice(0, -1);   // "Computers" → "The Computer Gremlin"
-  return {h:h, name:"The " + w.charAt(0).toUpperCase() + w.slice(1) + " " + CREATURE[h % CREATURE.length]};
+  return {h:h, name:"The " + w.charAt(0).toUpperCase() + w.slice(1) + " " + (c0 ? c0[1] : CREATURE[h % CREATURE.length]), critter:c0 && c0[0]};
 }
 var TRACK_COL = {t1:"#1f5a5c", t2:"#3d5c3e", t3:"#7d6012", t4:"#7a2d3a", e1:"#a24a28", e2:"#4b3f7a", e3:"#b0476b", e4:"#2d5a8a", e5:"#5b4a86", e6:"#2a6b5e"};
-function bossSVG(u, mood){
-  var b = bossOf(u), h = b.h, col = TRACK_COL[u.track] || "#a24a28", eyes = 1 + (h >> 3) % 3, top = (h >> 5) % 4, body = (h >> 7) % 3;
-  var shape = body === 0 ? '<path d="M18 92 Q10 92 10 70 Q10 26 60 26 Q110 26 110 70 Q110 92 102 92 Q96 84 90 92 Q84 84 78 92 Q72 84 66 92 Q60 84 54 92 Q48 84 42 92 Q36 84 30 92 Q24 84 18 92 Z"/>'
-    : body === 1 ? '<rect x="14" y="28" width="92" height="66" rx="30"/>' : '<path d="M60 22 C100 22 112 56 106 80 C100 100 20 100 14 80 C8 56 20 22 60 22 Z"/>';
-  var hat = ['<path d="M34 34 L26 12 L46 28 M86 34 L94 12 L74 28"/>', '<circle cx="60" cy="14" r="6"/><path d="M60 20 V28" stroke="'+col+'" stroke-width="3"/>', '<path d="M30 36 Q20 20 36 22 M90 36 Q100 20 84 22" fill="none" stroke="'+col+'" stroke-width="6" stroke-linecap="round"/>', ''][top];
-  var ex = eyes === 1 ? [60] : eyes === 2 ? [46, 74] : [40, 60, 80], sad = mood === "hit";
-  var eyeS = ex.map(function(x){ return sad ? '<path d="M'+(x-6)+' 56 l12 6 M'+(x-6)+' 62 l12 -6" stroke="#2e1d15" stroke-width="3.5" stroke-linecap="round"/>' : '<circle cx="'+x+'" cy="58" r="8" fill="#fffaf2"/><circle cx="'+(x+1)+'" cy="59" r="4" fill="#2e1d15"/><circle cx="'+(x+3)+'" cy="56" r="1.5" fill="#fffaf2"/>'; }).join("");
-  var mouth = mood === "win" ? '<path d="M44 74 Q60 88 76 74" fill="#2e1d15"/>' : sad ? '<path d="M48 80 Q60 72 72 80" fill="none" stroke="#2e1d15" stroke-width="3.5" stroke-linecap="round"/>' : '<path d="M46 76 Q60 84 74 76" fill="none" stroke="#2e1d15" stroke-width="3.5" stroke-linecap="round"/><path d="M52 78 l3 5 3 -4 M62 79 l3 4 3 -5" fill="#fffaf2"/>';
-  return '<svg viewBox="0 0 120 104" class="bsvg" aria-hidden="true"><g fill="'+col+'">'+hat+shape+'</g><ellipse cx="34" cy="70" rx="7" ry="4" fill="#f2a881" opacity=".7"/><ellipse cx="86" cy="70" rx="7" ry="4" fill="#f2a881" opacity=".7"/>'+eyeS+mouth+'</svg>';
+/* the picture of a boss: the animal of its course (Critters); happy once it is beaten, because then it is a friend */
+var bossImg = {};
+function bossSVG(u, mood){ var c = bossOf(u).critter, k = c + (mood === "hit" ? "+" : ""); if (!c) return "";
+  if (!bossImg[k]){ var a = Critters.size(c), cv = document.createElement("canvas"); cv.width = 48; cv.height = 36; var x = cv.getContext("2d"); if (!x) return "";
+    ChickPix.use(x); Critters.draw(x, c, mood === "hit" ? "happy" : "rest", 0, 24, 34, {f: 3, shadow: false}); try { bossImg[k] = [cv.toDataURL(), cv.width, cv.height]; } catch(e){ return ""; } }
+  return '<img class="bsvg" src="' + bossImg[k][0] + '" alt="" aria-hidden="true">';
 }
 function badges(){ var a = ICA.load().arcade; a.badges = a.badges || {}; return a.badges; }
 function bossPick(){
@@ -2286,22 +2340,23 @@ function bossPick(){
 }
 function boss(gm, uid){
   var u = ICA.unitById[uid], qs = ICA.shuffle(ICA.bank.filter(function(q){ return q.unit === uid; })), i = 0, hp = 100, lives = 3, streak = 0, dealt = 0, right = 0, seen = 0, missed = [], name = bossOf(u).name;
-  gm.innerHTML = '<div class="stack">'+hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>')+
-    '<div class="arena"><div class="bname">'+esc(name)+'</div><div class="bossbox" id="bb">'+bossSVG(u)+'</div><div class="hpbar"><i id="hb" style="width:100%"></i></div></div><div id="qb"></div></div>';
+  gm.innerHTML = '<div class="stack">'+sceneTop(hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>')+'<div class="bossline"><b class="bname">'+esc(name)+'</b><div class="hpbar"><i id="hb" style="width:100%"></i></div></div>')+'<div id="qb"></div></div>';
+  scene("boss", {unit:u.id, n:u.n, track:u.track, critter:bossOf(u).critter, look:bossOf(u).h, name:name, lives:3, beaten:!!badges()[uid]});
   function next(){
     if (i >= qs.length) qs = qs.concat(ICA.shuffle(qs.slice()));
-    ask(document.getElementById("qb"), qs[i], true, function(ok, el){
-      seen++; var bb = document.getElementById("bb");
-      if (ok){ right++; streak++; var dmg = 10 + Math.min(streak - 1, 5) * 3; hp = Math.max(0, hp - dmg); dealt += dmg; hit(true, el, streak, "−" + dmg + " HP"); bb.innerHTML = bossSVG(u, "hit"); juice(bb, "fx-jelly"); setTimeout(function(){ if (hp > 0 && document.getElementById("bb")) document.getElementById("bb").innerHTML = bossSVG(u); }, 450);
+    SC.tell("question", {i:i, unit:uid}); ask(document.getElementById("qb"), qs[i], true, function(ok, el){
+      seen++;
+      if (ok){ right++; streak++; var dmg = 10 + Math.min(streak - 1, 5) * 3; hp = Math.max(0, hp - dmg); dealt += dmg; hit(true, el, streak, "+" + dmg);
         document.getElementById("hb").style.width = hp + "%"; }
-      else { hit(false, el, streak); streak = 0; lives--; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); bb.innerHTML = bossSVG(u, "win"); setEggs(lives); }
+      else { hit(false, el, streak); streak = 0; lives--; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); setEggs(lives); }
+      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:ok ? 10 + Math.min(streak - 1, 5) * 3 : 0, i:i, hp:hp, lives:lives});
       AFX.roll(document.getElementById("sc"), dealt * 10, AFX.num); showCombo(streak);
       setTimeout(function(){ if (!cur.alive) return;
         if (hp <= 0 || lives <= 0){ var won = hp <= 0, score = dealt * 10 + (won ? lives * 300 + 500 : 0);
           if (won){ var bg = badges(), first = !bg[uid]; bg[uid] = {t:Date.now(), hearts:Math.max(bg[uid] ? bg[uid].hearts : 0, lives)}; ICA.save(); }
-          stopTimer(); finish("boss");
-          results({key:"boss", title:name, end:won ? "Boss down!" : "Game over", score:score, sub:(won ? "Boss beaten with " + lives + " egg" + (lives === 1 ? "" : "s") + " left" : "The boss got away. You did " + (100 - hp) + "% damage."), grade:won ? (lives === 3 ? "S" : lives === 2 ? "A" : "B") : (hp < 40 ? "C" : "D"), perfect: won && !missed.length,
-            note: won ? '<div class="badgewin">'+bossSVG(u, "hit")+'<p><b><span aria-hidden="true">🏅 </span>Badge earned:</b> '+esc(name)+'. It’s on your shelf in the Arcade.</p></div>' : '<p class="small">The boss is back at full health. Rematch? The questions you missed are below.</p>', review:review(missed)});
+          stopTimer(); sceneEnd(won, won && !missed.length, function(){ finish("boss");
+          results({key:"boss", title:name, end:won ? "Boss beaten!" : "Game over", score:score, sub:(won ? lives + " egg" + (lives === 1 ? "" : "s") + " left" : (100 - hp) + "% of the pages"), grade:won ? (lives === 3 ? "S" : lives === 2 ? "A" : "B") : (hp < 40 ? "C" : "D"), perfect: won && !missed.length,
+            note: won ? '<div class="badgewin">'+bossSVG(u, "hit")+'<p><b><span aria-hidden="true">🏅 </span>Badge earned:</b> '+esc(name)+'. It’s on your shelf in the Arcade.</p></div>' : '<p class="small">The boss has all the pages again. Rematch? The questions you missed are below.</p>', review:review(missed)}); });
           return; }
         i++; next(); }, ok ? 650 : 1200);
     });
@@ -2329,14 +2384,16 @@ function mixPool(tid){
 }
 function mix(gm, tid){
   var qs = mixPool(tid), i = 0, score = 0, streak = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudL(posHTML("Q", "Question", qs.length))+'<div id="qb"></div><div id="nav"></div></div>';
-  function next(){
+  gm.innerHTML = '<div class="stack">'+sceneTop(hudL(posHTML("Q", "Question", qs.length)))+'<div id="qb"></div><div id="nav"></div></div>';
+  scene("mix", {n:qs.length, track:tid, critter:((window.LessonScenes || {}).BOSS || {})[tid], units:qs.map(function(q){ return ICA.unitById[q.unit].n; })});
+  function next(){ SC.tell("question", {i:i, n:qs.length, unit:ICA.unitById[qs[i].unit].n});
     document.getElementById("pos").textContent = i + 1; document.getElementById("nav").innerHTML = "";
     var u = ICA.unitById[qs[i].unit]; ask(document.getElementById("qb"), qs[i], false, function(ok, el){
       if (ok){ score++; streak++; hit(true, el, streak, "+1"); } else { hit(false, el, streak); streak = 0; missed.push(qs[i]); }
+      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:1, i:i, n:qs.length});
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small muted">From Unit '+u.n+': '+esc(u.title)+'</span><button class="btn primary" id="nx">'+(i < qs.length - 1 ? 'Next<span aria-hidden="true"> →</span>' : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
-      b.onclick = function(){ i++; if (i < qs.length) next(); else { finish("mix"); results({key:"mix", title:"Course Mix · " + ICA.tracks[tid].name, score:score, sub:score + " of " + qs.length + " right", grade:AFX.grade(score, qs.length, 15), review:review(missed), perfect:!missed.length}); } }; });
+      b.onclick = function(){ i++; if (i < qs.length) next(); else sceneEnd(true, !missed.length, function(){ finish("mix"); results({key:"mix", title:"Course Mix · " + ICA.tracks[tid].name, score:score, sub:score + " of " + qs.length + " right", grade:AFX.grade(score, qs.length, 15), review:review(missed), perfect:!missed.length}); }); }; });
   }
   next();
 }
@@ -2864,7 +2921,11 @@ ICA.onSheet = function(open){
 };
 ICA.onSettings = function(k, v){ if (k === "sound" || k === "vol"){ syncSnd(); if (beatAudio){ beatAudio.muted = !soundOn(); beatAudio.volume = Math.max(0, Math.min(1, AFX.musicVol())); } if (!soundOn()) AFX.musicStop(); AFX.applyVolume(); if (v === "music" && !AFX.musicVol()) AFX.musicStop(); } };
 /* quiet lessons (grief, an unsafe home): their questions stay in the lesson and never turn up in a game */
-ICA.loadAll("../", function(){ ICA.bank = ICA.bank.filter(function(q){ return !(ICA.lessons[q.lesson] || {}).quiet; }); picked = savedPick(); migrateBoards(); applyFuri(); home(); }, {pixel:true});
+/* the games' questions: the lessons' quizzes (reworded where they lean on their lesson), the lessons' own exercises, and the glossary (WORDS, for Flashcards and Blitz) */
+var WORDS = [];
+function wordPool(){ return WORDS.filter(function(w){ return picked.indexOf(w.unit) > -1; }); }
+function gameBank(){ if (!window.ArcadeBank) return; var B = ArcadeBank.build(ICA.units, ICA.bank, window.ARCADE_BANK); ICA.bank = B.bank; WORDS = B.words; ICA.bank.forEach(function(q){ ICA.bankById[q.id] = q; }); }
+ICA.loadAll("../", function(){ ICA.bank = ICA.bank.filter(function(q){ return !(ICA.lessons[q.lesson] || {}).quiet; }); gameBank(); picked = savedPick(); migrateBoards(); applyFuri(); home(); }, {pixel:true});
 })();
 </script>
 </body>

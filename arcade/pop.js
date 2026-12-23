@@ -22,7 +22,7 @@ var MODES = [["relaxed", "Normal", "15 sentences, no clock and no eggs to lose. 
   ["endless", "Endless", "The bubbles sink toward the chick, a little faster each time. You have 3 eggs: a wrong pop or a bubble on the ground costs one. 5 right in a row win an egg back."]];
 var EN = root.POP_LANG === "en", KEY = EN ? "prep" : "pop", LA = EN ? "en" : "ja";
 var BOARD = {relaxed: KEY + ".relaxed", timed: KEY, endless: KEY + ".endless"};
-var LEVELS = EN ? [["B1", "B1+ 2級"], ["B2", "B2 準1級"], ["C1", "C1 1級"]] : [["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
+var LEVELS = EN ? [["A2", "A2 準2級"], ["B1", "B1+ 2級"], ["B2", "B2 準1級"], ["C1", "C1 1級"]] : [["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
 /* the words that differ between the two games */
 var T = EN ? {name: "Preposition Pop", word: "preposition", words: "Prepositions", sign: "PREPOSITION", hook: "Pop the word that fits!", scr: "An English sentence with a gap is on the sign; the preposition bubbles are buttons under it.",
   how: 'Each sentence has one blank. Small words like <b>in</b>, <b>on</b>, <b>for</b> and <b>of</b> often go with one special partner: we say “depend <b>on</b>” but “responsible <b>for</b>”. Read the whole sentence, then tap the word that fits. <b>(no word)</b> means the sentence is right with nothing in the blank.',

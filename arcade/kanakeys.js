@@ -31,7 +31,7 @@ var MODES = [["relaxed", "Normal", TUNE.N + " words and 3 eggs. The foxes walk s
   ["timed", "Time Attack", TUNE.clock + " seconds on the clock. The clock stops while you read the answer. Fast, correct answers score more."],
   ["endless", "Endless", "The foxes walk a little faster each time, and from word 15, crows fly in too. You have 3 eggs: a fox or crow that reaches the coop takes one. 5 right in a row win an egg back."]];
 var KEY = EN ? "spell" : "type", BOARD = {relaxed: KEY, timed: KEY + ".timed", endless: KEY + ".endless"};
-var LEVELS = EN ? [["B1", "B1+ 2級"], ["B2", "B2 準1級"], ["C1", "C1 1級"]] : [["hira", "Hiragana"], ["kata", "Katakana"], ["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
+var LEVELS = EN ? [["A2", "A2 準2級"], ["B1", "B1+ 2級"], ["B2", "B2 準1級"], ["C1", "C1 1級"]] : [["hira", "Hiragana"], ["kata", "Katakana"], ["N5", "N5"], ["N4", "N4"], ["N3", "N3"]];
 var SHOWS = [["see", "See it"], ["hear", "Hear it"]];
 /* the words that differ between the two games */
 var T = EN ? {name: "Spelling Keys", t1: "SPELLING", hook1: "Type the word", tag: "fox", ph: "type the whole word", box: "Type the whole word",

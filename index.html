@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="shared/style.css?v=084e2b2e">
-<script src="shared/catalog.js?v=v308"></script>
-<script src="shared/engine.js?v=v308"></script>
+<script src="shared/catalog.js?v=v309"></script>
+<script src="shared/engine.js?v=v309"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=31a477f9"></script>
 <link rel="stylesheet" href="shared/device.css?v=e3bff103">
@@ -235,7 +235,7 @@ function refreshDesk(){
   var st = ICA.load(), now = Date.now();
   var mine = st.tracks.filter(function(t){ return ICA.tracks[t]; });
   var done = Object.keys(st.lessons).filter(function(k){ return st.lessons[k].done && ICA.lessons[k]; }).length, total = Object.keys(ICA.lessons).length;
-  var due = Object.keys(st.cards).filter(function(k){ return st.cards[k].due <= now && ICA.bankById[k]; }).length;
+  var due = Object.keys(st.cards).filter(function(k){ return st.cards[k].due <= now && (ICA.bankById[k] || /^w:|-x\d+$/.test(k)); }).length;
   /* study streak: days in a row (ending today or yesterday) with a lesson finished */
   var days = {}, DAY = 86400000; Object.keys(st.lessons).forEach(function(k){ var d = st.lessons[k].done; if (d){ var x = new Date(d); days[new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime()] = 1; } });
   var t = ICA.today(), streak = 0, day = days[t] ? t : t - DAY; while (days[day]){ streak++; day -= DAY; }
