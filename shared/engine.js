@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v297";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v298";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -368,9 +368,27 @@ ICA.blocks = function(list){
 
 /* One diagram: {fig:"<svg viewBox=…>…</svg>", alt:"what it shows", cap:"optional caption"}. Lesson/Codex blocks and
    exercises (Try, bank, cpBank items carry the same three fields) share it. Tap to enlarge; cls adds a class to <figure>. */
+/* Hand drawings (hand:true, Everyday Life crafts) are drawn right-handed. With the setting hand:"left" the shapes in
+   <g class="mirror"> flip and every <text> moves to the mirrored place, so the words stay readable. */
+ICA.leftHanded = function(){ return (ICA.load().settings || {}).hand === "left"; };
+ICA.figSVG = function(b){
+  if (!b.hand || !ICA.leftHanded()) return b.fig;
+  var W = +(/viewBox="0 0 ([\d.]+)/.exec(b.fig) || [0, 340])[1];
+  return b.fig.replace('<g class="mirror">', '<g class="mirror" transform="translate(' + W + ' 0) scale(-1 1)">').replace(/<text\b[^>]*>/g, function(t){
+    return t.replace(/ x="([\d.]+)"/, function(m, x){ return ' x="' + (W - x) + '"'; }).replace(/text-anchor="(start|end)"/, function(m, a){ return 'text-anchor="' + (a === "start" ? "end" : "start") + '"'; }); });
+};
+ICA.handBtn = function(){ var L = ICA.leftHanded(); return '<button type="button" class="handbtn" data-hand>' + (L ? "Show right-handed" : "Left-handed? Flip the pictures") + '</button>'; };
+document.addEventListener("click", function(e){
+  if (!(e.target.closest && e.target.closest("[data-hand]"))) return;
+  var at = e.target.closest("figure"), top = at ? at.getBoundingClientRect().top : 0;
+  ICA.load().settings.hand = ICA.leftHanded() ? "right" : "left"; ICA.save();
+  [].forEach.call(document.querySelectorAll("[data-fig]"), function(z){ var b = ICA.figs[+z.getAttribute("data-fig")]; if (!b || !b.hand) return;
+    z.querySelector(".figscroll").innerHTML = ICA.figSVG(b); var h = z.parentNode.querySelector("[data-hand]"); if (h) h.outerHTML = ICA.handBtn(); });
+  if (at) window.scrollBy(0, at.getBoundingClientRect().top - top);
+});
 ICA.figHTML = function(b, cls){
   var fid = ICA.figs.push(b) - 1;
-  return '<figure'+(cls ? ' class="'+cls+'"' : '')+'><button type="button" class="figzoom" data-fig="'+fid+'" aria-label="Enlarge diagram: '+ICA.esc(b.alt||b.cap||"")+'"><span class="figscroll">'+b.fig+'</span><span class="hint">Tap to enlarge</span></button>'+(b.cap?"<figcaption>"+ICA.md(b.cap)+"</figcaption>":"")+"</figure>";
+  return '<figure'+(cls ? ' class="'+cls+'"' : '')+'><button type="button" class="figzoom" data-fig="'+fid+'" aria-label="Enlarge diagram: '+ICA.esc(b.alt||b.cap||"")+'"><span class="figscroll">'+ICA.figSVG(b)+'</span><span class="hint">Tap to enlarge</span></button>'+(b.hand ? ICA.handBtn() : "")+(b.cap?"<figcaption>"+ICA.md(b.cap)+"</figcaption>":"")+"</figure>";
 };
 /* exercise figure (shown between the question and the options); "" when the item has none */
 ICA.exFig = function(ex){ return ex && typeof ex.fig === "string" && ex.fig.indexOf("<svg") > -1 ? ICA.figHTML(ex, "exfig") : ""; };
@@ -429,7 +447,7 @@ document.addEventListener("click", function(e){
   if (t){ e.preventDefault(); ICA.showTerm(t.getAttribute("data-term")); return; }
   if (e.target.closest && e.target.closest("[data-closepop]")){ ICA.closePop(); return; }
   var fz = e.target.closest ? e.target.closest("[data-fig]") : null;
-  if (fz){ var f = ICA.figs[+fz.getAttribute("data-fig")]; if (f){ ICA.sheet('<h2>'+ICA.esc(f.cap ? f.cap.replace(/[*`]/g,"") : "Diagram")+'</h2><div class="row"><button class="btn small" data-zoom="1">Fit</button><button class="btn small" data-zoom="1.6">Bigger</button><button class="btn small" data-zoom="2.4">Biggest</button></div><div class="zoomview">'+f.fig+'</div><p class="small muted">On a phone you can also turn it sideways or pinch to zoom.</p>', function(sh){ sh.addEventListener("click", function(ev){ var z = ev.target.closest("[data-zoom]"); if (z) sh.querySelector(".zoomview").style.setProperty("--zw", (+z.getAttribute("data-zoom")*100)+"%"); }); }); } return; }
+  if (fz){ var f = ICA.figs[+fz.getAttribute("data-fig")]; if (f){ ICA.sheet('<h2>'+ICA.esc(f.cap ? f.cap.replace(/[*`]/g,"") : "Diagram")+'</h2><div class="row"><button class="btn small" data-zoom="1">Fit</button><button class="btn small" data-zoom="1.6">Bigger</button><button class="btn small" data-zoom="2.4">Biggest</button></div><div class="zoomview">'+ICA.figSVG(f)+'</div><p class="small muted">On a phone you can also turn it sideways or pinch to zoom.</p>', function(sh){ sh.addEventListener("click", function(ev){ var z = ev.target.closest("[data-zoom]"); if (z) sh.querySelector(".zoomview").style.setProperty("--zw", (+z.getAttribute("data-zoom")*100)+"%"); }); }); } return; }
   if (ICA.$(".pop") && !(e.target.closest && e.target.closest(".pop"))) ICA.closePop();
 });
 document.addEventListener("keydown", function(e){ if (e.key === "Escape"){ ICA.closePop(); ICA.closeSheet(); } });

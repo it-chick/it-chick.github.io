@@ -128,6 +128,14 @@ svg .d-soft{stroke:var(--soft);fill:none} svg .d-softf{fill:var(--soft)}
 svg .d-rose{stroke:var(--rose);fill:var(--roseTint)} svg .d-lup{stroke:var(--lupine);fill:var(--lupTint)}
 svg .d-gold{stroke:var(--gold);fill:var(--goldTint)} svg .d-sage{stroke:var(--sage);fill:var(--sageTint)}
 svg .d-panel{stroke:var(--line);fill:var(--panel)}
+/* yarn, hook and hand drawings (Everyday Life): outline, worked yarn, new yarn, small stitches, hook, finger; rose line and arrowhead */
+svg .yo,svg .y,svg .yn,svg .yo2,svg .y2,svg .fo,svg .ff{fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg .yo{stroke:var(--panel);stroke-width:13} svg .y{stroke:var(--lupine);stroke-width:8.5} svg .yn{stroke:var(--gold);stroke-width:8.5}
+svg .yo2{stroke:var(--panel);stroke-width:5.5} svg .y2{stroke:var(--lupine);stroke-width:3.4}
+svg .hk{fill:var(--panel2);stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+svg .fo{stroke:var(--soft)} svg .ff{stroke:var(--panel2)}
+.handbtn{border:0;background:none;color:var(--lupine);text-decoration:underline;font:inherit;font-size:.82em;padding:8px 12px;min-height:40px;cursor:pointer}
+svg .d-rosel{stroke:var(--rose);fill:none;stroke-linecap:round} svg .d-rosef{fill:var(--rose)}
 svg text{fill:var(--ink);font-family:var(--body);font-size:13px}
 svg text.s{fill:var(--soft);font-size:12px}
 .term{border:0;background:none;padding:0;color:inherit;text-decoration:underline dotted var(--lupine);text-decoration-thickness:2px;text-underline-offset:3px;cursor:help;font:inherit}
