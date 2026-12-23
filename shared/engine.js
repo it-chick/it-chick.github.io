@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v296";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v297";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -104,6 +104,7 @@ function fill(s){
   var b = blank();
   if (!s || typeof s !== "object") return b;
   s = ICA.remapIds(s);
+  delete s.prizes;                                                    // travels in backups and in the Drive file only; its own store is PKEY
   for (var k in b){ if (s[k] === undefined) s[k] = b[k]; }
   for (var k2 in b.settings){ if (s.settings[k2] === undefined) s.settings[k2] = b.settings[k2]; }
   if (!s.arcade.best) s.arcade.best = {};
@@ -197,6 +198,33 @@ ICA.mergeStores = function(L, R){
   m.welcomed = !!(L.welcomed || R.welcomed);
   return m;
 };
+/* ---- the arcade's tickets and prizes (23 Dec 2026) ----
+   They have their own store (shared/prizes.js, PKEY). Backups and the Drive file carry a copy as "prizes".
+   Tickets are counted: two devices can both earn and spend, so a sync adds what changed HERE since the last sync to what is in
+   Drive. PBASE keeps the copy from the last sync, with the id of the Drive file it belongs to (another account: another file).
+   Without that copy (first sync, restored backup), the store that earned more counts; owned prizes are kept from both. */
+var PKEY = "itchick-prizes-v1", PBASE = "itchick-prizes-base";
+function pget(k){ try { var x = JSON.parse(localStorage.getItem(k)); return isObj(x) ? x : null; } catch(e){ return null; } }
+function pset(k, x){ try { if (x) localStorage.setItem(k, JSON.stringify(x)); else localStorage.removeItem(k); } catch(e){} }
+function pput(x){ pset(PKEY, x); try { if (window.ICAPrizes) ICAPrizes._reset(); } catch(e){} }
+function pnum(x){ x = Math.floor(+x); return isFinite(x) && x > 0 ? x : 0; }
+ICA.mergePrizes = function(L, R, B){
+  if (!isObj(R)) return L; if (!isObj(L)) return R;
+  function rank(x){ return pnum(x.earned) * 1000 + Object.keys(x.own || {}).length * 10 + pnum(x.tok); }
+  var W = B ? (JSON.stringify(L) !== JSON.stringify(B) ? L : R) : (rank(L) >= rank(R) ? L : R), m = deep(W === L ? R : L, W);
+  ["tickets", "earned", "spent", "tok"].forEach(function(k){ m[k] = B ? Math.max(0, pnum(R[k]) + pnum(L[k]) - pnum(B[k])) : pnum(W[k]); });
+  function later(k){ return String(L[k] || "") > String(R[k] || "") ? L : R; }
+  ["bonusDay", "chalDay"].forEach(function(k){ m[k] = later(k)[k] || ""; });
+  m.day = later("day").day || ""; m.dayEarned = L.day === R.day ? Math.max(pnum(L.dayEarned), pnum(R.dayEarned)) : pnum(later("day").dayEarned);
+  m.freeDay = later("freeDay").freeDay || ""; m.free = L.freeDay === R.freeDay ? Math.min(pnum(L.free), pnum(R.free)) : pnum(later("freeDay").free);
+  m.gift = L.gift || R.gift ? 1 : 0;
+  m.last = ((L.last || {}).t || 0) >= ((R.last || {}).t || 0) ? L.last || null : R.last || null;
+  [["log", 8], ["tlog", 12]].forEach(function(q){ var seen = {}; m[q[0]] = (Array.isArray(L[q[0]]) ? L[q[0]] : []).concat(Array.isArray(R[q[0]]) ? R[q[0]] : [])
+    .filter(function(x){ var k = JSON.stringify(x); if (seen[k]) return false; seen[k] = 1; return true; }).sort(function(a, b){ return (b.t || 0) - (a.t || 0); }).slice(0, q[1]); });
+  if (W.wear) m.wear = W.wear;
+  return m;
+};
+window.addEventListener("load", function(){ try { if (window.ICAPrizes) ICAPrizes.on(function(){ ICA.syncSoon(); }); } catch(e){} });
 /* ---- the sync itself ---- */
 function stable(o){ return JSON.stringify(o, function(k, v){ if (k === "savedAt") return undefined; if (v && typeof v === "object" && !Array.isArray(v)){ var r = {}; Object.keys(v).sort().forEach(function(x){ r[x] = v[x]; }); return r; } return v; }); }
 ICA.syncNow = function(o){
@@ -207,13 +235,18 @@ ICA.syncNow = function(o){
   syncing = true; clearTimeout(syncT);
   var p = tok ? Promise.resolve(tok) : signIn(!smeta().on);
   return p.then(function(t){ tok = t; return driveGet(tok); }).then(function(rem){
+    var rp = isObj(rem.data) ? rem.data.prizes : null; if (isObj(rem.data)) delete rem.data.prizes;
     var local = ICA.load(), merged = ICA.mergeStores(local, ICA.remapIds(rem.data));
+    var lp = pget(PKEY), pb = pget(PBASE), prizes = ICA.mergePrizes(lp, rp, pb && rem.id && pb.id === rem.id ? pb.p : null);
     /* "changed" means the learner's data really changed: ignore the save time and key order (both always differ),
        or every sync looks like a change and the page reloads itself over and over (fixed 2 Dec 2026) */
     var changed = stable(merged) !== stable(ICA.mergeStores(local, JSON.parse(JSON.stringify(local))));   /* local, put through the same merge, so empty fields the merge adds don't count */
+    if (prizes && stable(prizes) !== stable(lp || {})){ pput(prizes); changed = true; }
+    pset(PBASE, rem.id && isObj(rp) ? {id:rem.id, p:rp} : null);      // until the upload is done, the last copy both sides share is the one in Drive
     merged.savedAt = Date.now();
     ICA.replaceStore(merged, true);
-    return drivePut(tok, rem.id, merged).then(function(){ var m = smeta(); m.on = true; m.last = Date.now(); ssave(m); syncing = false; if (changed && o.onChange) o.onChange(); return "ok"; });
+    return drivePut(tok, rem.id, prizes ? Object.assign({}, merged, {prizes:prizes}) : merged).then(function(r){ return rem.id || r.json().then(function(j){ return j.id; }).catch(function(){ return null; }); })
+      .then(function(id){ if (id && prizes) pset(PBASE, {id:id, p:prizes}); var m = smeta(); m.on = true; m.last = Date.now(); ssave(m); syncing = false; if (changed && o.onChange) o.onChange(); return "ok"; });
   }).catch(function(e){ syncing = false; if (e.message === "signin" && !o.interactive) return "needs-signin"; throw e; });
 };
 ICA.syncOff = function(){ var m = smeta(); m.on = false; ssave(m); try { sessionStorage.removeItem("itchick-gtok"); } catch(e){} };
@@ -578,7 +611,7 @@ ICA.settingsSheet = function(o){
       try { obj = JSON.parse(text); } catch(err){ msg.innerHTML = '<div class="fb no"><b>That isn’t a backup.</b>The text couldn’t be read. Check that you pasted all of it, from the first { to the last }.</div>'; return; }
       if (!obj || obj.v !== 1 || typeof obj.lessons !== "object"){ msg.innerHTML = '<div class="fb no"><b>That isn’t an IT CHICK Academy backup.</b>It’s missing the parts a backup always has.</div>'; return; }
       msg.innerHTML = '<div class="card stack"><span>This replaces the progress on this device with the backup. Continue?</span><div class="row"><button class="btn small primary" id="yesrest">Replace my progress</button></div></div>';
-      sh.querySelector("#yesrest").onclick = function(){ ICA.replaceStore(obj); ICA.applySettings(); ICA.closeSheet(); if (o.after){ o.after(); ICA.toast("Backup restored"); } else location.reload(); };
+      sh.querySelector("#yesrest").onclick = function(){ if (isObj(obj.prizes)){ pput(obj.prizes); pset(PBASE, null); } ICA.replaceStore(obj); ICA.applySettings(); ICA.closeSheet(); if (o.after){ o.after(); ICA.toast("Backup restored"); } else location.reload(); };
     }
     sh.querySelector("#restore").onclick = function(){
       var f = sh.querySelector("#restfile").files[0], txt = sh.querySelector("#resttext").value.trim();
@@ -1200,7 +1233,7 @@ RENDER.ipa = function(el, ex, api){
 };
 
 /* ---------- backup helpers ---------- */
-ICA.exportText = function(){ return JSON.stringify(ICA.load(), null, 1); };
+ICA.exportText = function(){ var o = Object.assign({}, ICA.load()), p = pget(PKEY); if (p) o.prizes = p; return JSON.stringify(o, null, 1); };
 ICA.download = function(name, text){
   try {
     var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], {type:"application/json"})); a.download = name;
