@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v294";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v295";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -118,7 +118,7 @@ ICA.eraseAll = function(){ mem = blank(); mem.resetAt = Date.now(); try { localS
    are kept for this browser tab only (sessionStorage); after that a tap on "Sync now" signs in again.
    Merging keeps progress from both sides: finished lessons, the further-along flashcards and Kanji Lab cards,
    high scores from both boards. Other things (settings, tracks) come from whichever device saved last. */
-ICA.GCID = "857115958422-65tf8htsa74g8abl9fcv1dosgl4ff5oc.apps.googleusercontent.com";
+ICA.GCID = "219804899920-292hm6nuv048379np3lck1r1eps4u8tg.apps.googleusercontent.com";
 var SKEY = "itchick-sync", SFILE = "it-chick-academy-progress.json", GSCOPE = "https://www.googleapis.com/auth/drive.appdata";
 var syncing = false, syncT = null, gisP = null;
 function smeta(){ try { return JSON.parse(localStorage.getItem(SKEY)) || {}; } catch(e){ return {}; } }
