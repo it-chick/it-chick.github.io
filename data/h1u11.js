@@ -396,11 +396,14 @@ ICA.addUnit({
       },
       {
        "list": [
-        "Slip knot: Postmodest, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:How_to_tie_a_crochet_slip_knot.jpg), CC0 (cut into single steps).",
-        "Chain and single crochet: Stilfehler, [chain](https://commons.wikimedia.org/wiki/File:Crochet_Chain_Stitch.jpg) and [single crochet](https://commons.wikimedia.org/wiki/File:Crochet_Single_Stitch.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
-        "Hands with a blue hook: Cary Bass-Deschênes (Bastique), from a [silent video](https://commons.wikimedia.org/wiki/File:How_to_crochet_1_the_chain.webm), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (one frame, cropped)."
+        "**Slip knot, six steps:** [How to tie a crochet slip knot](https://commons.wikimedia.org/wiki/File:How_to_tie_a_crochet_slip_knot.jpg) by Postmodest, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Cut into six pictures.",
+        "**Finished slip knot:** [Crochet slip knot](https://commons.wikimedia.org/wiki/File:Crochet_slip_knot.jpg) by Postmodest, [CC0](https://creativecommons.org/publicdomain/zero/1.0/).",
+        "**Hands with a blue hook:** one frame from the video [How to crochet 1: the chain](https://commons.wikimedia.org/wiki/File:How_to_crochet_1_the_chain.webm) by Cary Bass-Deschênes (Bastique), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped.",
+        "**Chain, photos 1 to 3:** [1](https://commons.wikimedia.org/wiki/File:Crochet_Chain_Stitch_%28Step_1%29.jpg) · [2](https://commons.wikimedia.org/wiki/File:Crochet_Chain_Stitch_%28Step_2%29.jpg) · [3](https://commons.wikimedia.org/wiki/File:Crochet_Chain_Stitch.jpg). By Stilfehler, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).",
+        "**Single crochet, photos 1 to 5:** [1](https://commons.wikimedia.org/wiki/File:Crochet_Single_Stitch_%28Step_1%29.jpg) · [2](https://commons.wikimedia.org/wiki/File:Crochet_Single_Stitch_%28Step_2%29.jpg) · [3](https://commons.wikimedia.org/wiki/File:Crochet_Single_Stitch_%28Step_3%29.jpg) · [4](https://commons.wikimedia.org/wiki/File:Crochet_Single_Stitch_%28Step_4%29.jpg) · [5](https://commons.wikimedia.org/wiki/File:Crochet_Single_Stitch.jpg). By Stilfehler, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
        ]
       },
+      "All photos come from Wikimedia Commons and were made smaller. The left-handed button shows them flipped. The changed versions of Stilfehler’s photos have the same license, CC BY-SA 4.0.",
       {
        "h": "Key terms"
       },
