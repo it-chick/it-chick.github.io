@@ -9,6 +9,7 @@
      ICATheme.loop("chip", {hush:true, fade:3})  Chick Code: the quiet version only, faded in (owner asked 1 Dec 2026)
      ICATheme.loop("soft")   optional desk music, lo-fi, OFF by default (Settings → Music on the desk)
      ICATheme.flourish()     lesson complete, about 1 s           (Sound effects volume)
+     ICATheme.item()         "new item" in the welcome story, about 2.5 s (Sound effects volume); a tune that is playing waits
      ICATheme.stop()
    Music fades down while any voice clip plays and stops when the page is hidden. */
 (function(root){
@@ -120,7 +121,7 @@ function build(style){
   return {ev:ev, steps:steps, bpm: style === "soft" ? 112 : 138, swing: style === "soft" ? 0.16 : 0};
 }
 
-var song = null, timer = null, step = 0, next = 0, style = null;
+var song = null, timer = null, step = 0, next = 0, style = null, hold = 0;
 /* The welcome mix (the owner's own, 23 Dec 2026, made in dev/music/welcome-mixer): the soft bells and soft bass of the first
    screen simply carry on after the chick's cheep; the tune never jumps. When its phrase (4 bars) ends, the bells
    stop and the other instruments take over at the start of the next phrase, 2 to 6 bars after the cheep, about 4 on average. No fades: she doesn't like them. The soft bass never stops. */
@@ -148,6 +149,7 @@ function joined(){ if (joinIn > 0) joinIn--; }   /* the tune simply goes on, so 
 function tick(){
   if (!AC || !song || AC.state !== "running") return; levels();
   var e16 = 60 / song.bpm / 4;
+  if (hold){ if (AC.currentTime < hold - 0.1) return; var to = Math.ceil(step / 64) * 64; joinIn = Math.max(0, joinIn - (to - step)); step = to; next = hold; hold = 0; }   /* after the item jingle: on with a new phrase, no fade */
   if (next < AC.currentTime) next = AC.currentTime + 0.03;
   while (next < AC.currentTime + 0.15){
     var s = step % song.steps, t = next + (s % 4 === 2 ? song.swing * e16 * 2 : 0);
@@ -158,7 +160,7 @@ function tick(){
 T.loop = function(st, opt){
   if (!vol("music")) return false;
   if (timer && style === st) return true;
-  T.stop(true); if (!ac()) return false;
+  T.stop(true); hold = 0; if (!ac()) return false;
   hush = !!(opt && opt.hush) && st === "chip"; wel = !!(opt && opt.welcome) && st === "chip"; joinIn = 0;
   style = st; song = build(st); step = 0; next = AC.currentTime + 0.08;
   TONE.frequency.cancelScheduledValues(AC.currentTime);
@@ -203,6 +205,19 @@ T.flourish = function(){
   chirp(t0 + 4 * e8 + 0.04, 0.9, FX, true); chirp(t0 + 5 * e8 + 0.04, 0.9, FX, true);
 };
 
+/* "new item" (owner, 23 Dec 2026): the theme's first notes in a hurry, up to a bright chord, then the two cheeps. */
+T.item = function(){
+  if (!vol("fx") || soundOff() || !ac()) return; levels();
+  var e = 60 / 138 / 4, t0 = AC.currentTime + 0.17, p = 0;
+  /* [note, 16ths, the note under it]: F A C F E G A, then Bb C and up to the high F */
+  [[65,1],[69,1],[72,1],[77,1],[76,1],[79,1],[81,2,77],[82,1,79],[84,1,79],[89,6,81]].forEach(function(m){
+    var t = t0 + p * e, d = m[1] * e; INST.sq(m[0], t, d, 0.7, FX); INST.bell(m[0], t, d, 0.6, FX); if (m[2]) INST.tri(m[2], t, d, 0.6, FX); p += m[1]; });
+  INST.bass(41, t0, 4 * e, 0.8, FX); INST.bass(48, t0 + 4 * e, 2 * e, 0.8, FX); INST.bass(41, t0 + 6 * e, 2 * e, 0.8, FX); INST.bass(48, t0 + 8 * e, 2 * e, 0.8, FX); INST.bass(41, t0 + 10 * e, 6 * e, 0.9, FX);
+  [69,72,77,81].forEach(function(n, i){ INST.bell(n, t0 + (10 + i * 0.5) * e, 4 * e, 0.4, FX); });
+  chirp(t0 + 16 * e, 1.1, FX, true); chirp(t0 + 18 * e, 1.1, FX, true);
+  if (timer) hold = t0 + 24 * e;
+};
+
 /* fade the music down while a voice clip plays */
 var talking = 0;
 function duck(on){ if (!DUCK || !AC) return; var t = AC.currentTime; DUCK.gain.cancelScheduledValues(t); DUCK.gain.setValueAtTime(DUCK.gain.value, t); DUCK.gain.linearRampToValueAtTime(on ? 0.18 : 1, t + (on ? 0.15 : 0.7)); }
@@ -219,6 +234,7 @@ T.renderTo = function(ctx, what, bars){
   AC = ctx; graph(); levels();
   if (what === "sting") return T.sting();
   if (what === "flourish") return T.flourish();
+  if (what === "item") return T.item();
   /* "welcome": the intro's first screen for `bars` bars (may be a fraction), then the way into the full tune, 24 bars in all */
   var wb = what === "welcome" ? (bars || 4) : 0; if (wb){ what = "chip"; bars = 24; }
   style = what; song = build(what); var e16 = 60 / song.bpm / 4, n = (bars || song.steps / 16) * 16;

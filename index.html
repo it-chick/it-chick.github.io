@@ -26,10 +26,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="shared/style.css?v=084e2b2e">
-<script src="shared/catalog.js?v=v313"></script>
-<script src="shared/engine.js?v=v313"></script>
+<script src="shared/catalog.js?v=v314"></script>
+<script src="shared/engine.js?v=v314"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
-<script src="shared/theme.js?v=31a477f9"></script>
+<script src="shared/theme.js?v=21bba96d"></script>
 <link rel="stylesheet" href="shared/device.css?v=e3bff103">
 <style>
 /* The hub: a top-down study desk. Every object is a link to an app. */
@@ -178,8 +178,11 @@
 .schip{font:inherit;font-size:.88em;font-weight:700;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:6px 12px;cursor:pointer}
 .schip[aria-pressed="true"]{background:var(--espresso);color:var(--bg);border-color:transparent}
 .sdone{flex:1;display:grid;place-content:center;justify-items:center;text-align:center;gap:10px;padding:10px 0}
-.sdone img{width:190px;height:190px;object-fit:contain}
-.sfirst{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;display:grid;gap:2px;text-align:left;width:100%;max-width:380px}
+.sdone img{width:min(170px,24vh);height:min(170px,24vh);object-fit:contain}
+.sfirst{background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;display:grid;gap:2px;text-align:center;width:100%;max-width:380px}
+@media (max-height:640px){.sdone{gap:8px;padding:0}.sdone img{width:84px;height:84px}.sfirst{padding:7px 12px}.sfirst b+span{display:none}}
+.setup .sgo{display:grid;gap:10px;width:100%;max-width:380px}.setup .sgo .btn{width:100%;justify-content:center;text-align:center;min-height:48px}
+.setup .sgift{display:flex;align-items:center;justify-content:center;gap:10px;font-size:.92em;max-width:380px;text-align:left}.setup .sgift svg{width:32px;height:32px;flex:none}
 .sfirst b{font-family:var(--display);font-size:1.05em}
 @media (min-width:640px){.smeet{grid-template-columns:36% minmax(0,1fr)}}
 /* progress sheet */
@@ -227,6 +230,8 @@
 <script>
 (function(){
 var esc = ICA.esc, md = ICA.md, $ = ICA.$;
+/* the new welcome (game system, tokens, two buttons at the end): on ?preview=1 until the owner says yes, then `true` */
+ICA.newWelcome = ICA.preview;
 
 function trackIds(){ return Object.keys(ICA.tracks).sort(function(a,b){ return ICA.tracks[a].n - ICA.tracks[b].n; }); }
 function hasUnits(tid){ return ICA.units.some(function(u){ return u.track === tid; }); }
@@ -309,7 +314,7 @@ function trackStats(tid){
 function firstLesson(uid){ var ls = ICA.unitLessons(uid); return ls.length ? ls[0] : null; }
 function setup(){
   if (ICA.startVolDefaults) ICA.startVolDefaults();
-  var st = ICA.load(), picks = st.tracks.slice(), first = null, lv = {}, step = 1, stung = false;
+  var st = ICA.load(), picks = st.tracks.slice(), first = null, lv = {}, step = 1, stung = false, gave = false;
   /* goals: the ones saved last time start ticked (their courses are already in picks); "added" remembers which courses
      a goal ticked during this setup, so unticking the goal unticks only those */
   var goals = GOALS.filter(function(g){ return (st.goals || []).indexOf(g.id) > -1; }).map(function(g){ return g.id; }), added = {};
@@ -362,10 +367,15 @@ function setup(){
         '<div class="ssay" style="margin-top:auto"><img src="shared/mascot/hello.webp" alt=""><p>If you already know some of this, start further in. We can always go back and review together.</p></div>';
     } else {
       var l = firstLesson(startOf(first)), u = ICA.unitById[l.unit];
-      body = '<div class="sdone"><img src="shared/mascot/yay.webp" alt="Mugi cheering"><div class="ssay up"><p><b>You’re all set!</b> Your desk is ready, and I’ve left your first lesson open for you. Shall we begin?</p></div>'+
+      /* the intro was skipped: the starter tokens arrive here, on the page, not as a note over a game later */
+      try { if (ICA.newWelcome && window.ICAPrizes && ICAPrizes.giveStarter("setup", true)) gave = true; } catch(e){}
+      if (ICA.soon) ICA.soon(l.unit);
+      body = '<div class="sdone"><img src="shared/mascot/yay.webp" alt="Mugi cheering"><div class="ssay up"><p><b>You’re all set!</b> '+(ICA.newWelcome ? 'I prepared your first lesson.' : 'Your desk is ready, and I’ve left your first lesson open for you.')+' Shall we begin?</p></div>'+
         '<div class="sfirst"><span class="small muted">'+esc(ICA.tracks[first].name)+' · Unit '+u.n+'</span><b>'+esc(l.title)+'</b><span class="small muted">In short cards</span></div>'+
+        (!ICA.newWelcome ? '' : '<div class="sgo"><button class="btn primary" data-s="lesson">Start my lesson →</button><button class="btn" data-s="arcade">Visit the Arcade first</button></div>')+
+        (gave ? '<div class="sgift">'+ICAPrizes.TOKEN_SVG+'<span><b>A gift from Mugi: '+ICAPrizes.tok(ICAPrizes.TOK.gift)+'</b> for the Just for fun games in the Arcade</span></div>' : '')+
         '<p class="small muted">Change your courses or run this again from ⚙︎ Settings.</p></div>';
-      next = '<button class="btn primary" data-s="done">Go to my desk →</button>';
+      next = ICA.newWelcome ? '<button class="ghost" data-s="done">Go to my desk ›</button>' : '<button class="btn primary" data-s="done">Go to my desk →</button>';
     }
     ov.innerHTML = '<div class="sdots" aria-hidden="true">'+[1,2,3,4,5].map(function(i){ return '<i'+(i === step ? ' class="on"' : '')+'></i>'; }).join("")+'</div>'+
       '<div class="sbody"><div class="sin">'+body+'</div></div><div class="sfoot"><div class="in">'+back+next+'</div></div>';
@@ -388,13 +398,14 @@ function setup(){
     else if (s === "back"){ step = Math.max(1, step - 1); render(); }
     else if (s === "next"){ step++; render(); }
     else if (s === "gskip"){ goals.slice().forEach(toggleGoal); step++; render(); }
-    else if (s === "done"){
+    else if (s === "done" || s === "lesson" || s === "arcade"){
       var y = ICA.load(), l = firstLesson(startOf(first));
       y.tracks = picks.slice(); y.welcomed = true; y.startAt = l.id; y.goals = goals.slice();
       /* the chosen course comes first */
       y.tracks.sort(function(a, b){ return (a === first ? -1 : 0) - (b === first ? -1 : 0); });
       if (y.last && !(y.lessons[y.last.lesson] || {}).learn && !(y.lessons[y.last.lesson] || {}).done) delete y.last;
-      ICA.save(); close(); refreshDesk();
+      ICA.save(); if (s === "lesson"){ location.href = "quests/index.html#" + l.id; return; } if (s === "arcade"){ location.href = "arcade/index.html"; return; }
+      close(); refreshDesk();
     }
   });
   ov.addEventListener("keydown", function(e){ if (e.key === "Escape" && step === 1){ ov.querySelector('[data-s="skip"]').click(); } });
@@ -417,7 +428,7 @@ function setupWithIntro(){
   var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=2164d339"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=a423f6f4", "shared/chickpix.js?v=9e9ef761", "shared/intro.js?v=d02ae1b4"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=e2cd0fbe", "shared/chickpix.js?v=9e9ef761", "shared/intro.js?v=cb9d599f"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 function trackPicker(){
   var st = ICA.load();
@@ -470,7 +481,7 @@ ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
 })();
 </script>
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
-<script src="shared/prizes.js?v=6f738700"></script>
+<script src="shared/prizes.js?v=ce647d4a"></script>
 <script>
 (function(){
   function paint(){ try { if (window.ICAPrizes){ ICAPrizes._reset(); ICAPrizes.paintDevice(document.getElementById("device")); } } catch(e){} }

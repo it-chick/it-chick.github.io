@@ -85,6 +85,7 @@ ICA.intro = function(done){
   }
   fit(); window.addEventListener("resize", fit);
 
+  var item = null;   /* the "new item" scene: {k: 1 the game system, 2 with the tokens, n: how many, t: start} */
   var L = 0, lvl, start, pos, steps = [], rep = 1, running = false, bonks = 0, mode = "talk", pose = "chick", hopT = 0, t0 = performance.now(), ended = false, cleared = false, showHint = false, outro = null, revealed = false;
   function cell(x, y){ var r = lvl.map[y]; return r ? r[x] : undefined; }
   function isPath(x, y){ if (y < 0 || y >= lvl.map.length) return false; x = Math.max(0, Math.min(lvl.map[0].length - 1, x)); return PATHS.indexOf(cell(x, y)) > -1; }   // a road at the edge carries on off the map
@@ -94,7 +95,31 @@ ICA.intro = function(done){
     lvl.map.forEach(function(r, y){ for (var x = 0; x < r.length; x++){ if (r[x] === "S") start = {x:x, y:y}; if (r[x] === "G") lvl.goal = {x:x, y:y}; } });
     pos = {x:start.x, y:start.y, dx:0, dy:0}; pose = "chick"; repB.hidden = !lvl.repeat; tip.textContent = lvl.tip; drawProg();
   }
+  /* the default game system from the desk (shared/device.css, lilac), as pixels: 80 x 46 */
+  function handheld(x, y, on, t){
+    function b(X, Y, w, h, c){ px(x + X, y + Y, w, h, c); }
+    var D = "#9a85cf", l = "#b8a8e0", d = "#7e69b6", k = "#3d3456", p = "#2b2440", K = C.K;
+    b(4, 0, 72, 46, K); b(1, 3, 78, 40, K); b(2, 1, 76, 44, K);
+    b(5, 1, 70, 44, D); b(3, 2, 74, 42, D); b(2, 4, 76, 38, D);
+    b(5, 1, 70, 2, l); b(3, 3, 3, 1, l); b(74, 3, 3, 1, l); b(2, 38, 76, 4, d); b(3, 42, 74, 2, d); b(5, 44, 70, 1, d);
+    b(22, 6, 36, 29, k); b(23, 5, 34, 31, k); b(25, 8, 30, 25, on ? "#cfe0b7" : "#5c6b52");
+    if (on){ b(25, 31, 30, 2, "#a9c48c"); var j = RM ? 0 : [0, 1, 3, 3, 1, 0, 0, 0][Math.floor(t / 90) % 8]; g.drawImage(j > 1 ? SP.wings || SP.chick : SP.chick, x + 30, y + 12 - j); }
+    b(26, 9, 6, 1, "#fffcf0"); b(26, 10, 3, 1, "#fffcf0"); b(23, 7, 1, 2, on ? "#ff7a5c" : p);
+    b(9, 15, 5, 13, p); b(5, 19, 13, 5, p); b(9, 15, 5, 1, k); b(5, 19, 4, 1, k); b(14, 19, 4, 1, k); b(11, 21, 1, 1, "#000");
+    function btn(X, Y, c, c2){ b(X + 1, Y, 4, 6, c); b(X, Y + 1, 6, 4, c); b(X + 1, Y + 5, 4, 1, c2); b(X + 1, Y + 1, 1, 1, "#fffcf0"); b(X + 1, Y + 6, 4, 1, K); }
+    btn(61, 21, "#e8946c", "#c86c47"); btn(69, 15, "#f0d27a", "#cfa94a");
+    b(34, 38, 5, 2, p); b(41, 38, 5, 2, p); for (var i = 0; i < 6; i++) b(63 + (i % 3) * 3, 33 + (i > 2 ? 3 : 0), 1, 1, p);
+  }
+  function drawItem(now){
+    var t = now - item.t, cx = 80, cy = item.k === 2 ? 44 : 56, rot = RM ? 0 : now / 5200;
+    for (var y = 0; y < H; y += 4) for (var x = 0; x < W; x += 4){ var dx = x + 2 - cx, dy = y + 2 - cy, r = Math.sqrt(dx * dx * .42 + dy * dy), a = (Math.atan2(dy, dx) / (Math.PI * 2) + 1 + rot) * 12; px(x, y, 4, 4, r < 33 ? "#fff6e0" : r < 38 ? "#ffedb8" : Math.floor(a) % 2 ? "#ffe08a" : "#ffd65c"); }
+    var e = RM ? 1 : Math.min(1, t / 420), up = item.k === 1 ? Math.round((1 - e) * (1 - e) * 74 - Math.sin(e * Math.PI) * 5) : 0, bob = RM || e < 1 ? 0 : Math.round(Math.sin(now / 420));
+    var dy0 = (item.k === 1 ? 33 : 21) + up + bob; px(48, dy0 + 51 - bob, 64, 2, "#dcae4a"); handheld(40, dy0, item.k === 2 || t > 700 || RM, now);
+    [[18, 20], [138, 26], [26, 76], [134, 82], [80, 12]].forEach(function(s, i){ if (item.k === 2 && s[1] > 70) return; var q = RM ? 1 : Math.floor(now / 170 + i * 1.7) % 5; if (q > 3) return; var z = [1, 2, 3, 2][q]; px(s[0] - z, s[1], z * 2 + 1, 1, C.W); px(s[0], s[1] - z, 1, z * 2 + 1, C.W); });
+    if (item.k === 2 && window.ICAPrizes && ICAPrizes.COIN){ var n = Math.min(10, item.n); for (var i = 0; i < n; i++){ var ct = t - i * 80; if (!RM && ct < 0) continue; var f = RM ? 0 : Math.max(0, 1 - ct / 180); ICAPrizes.sprite(g, ICAPrizes.COIN, Math.round(80 - n * 7 + i * 14 + 2), 88 - Math.round(f * 26) - (RM || ct < 180 ? 0 : [0, 0, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0][Math.floor(now / 90 + i) % 12])); } }
+  }
   function draw(now){
+    if (item) return drawItem(now);
     var t = now - t0;
     lvl.map.forEach(function(r, y){ for (var x = 0; x < r.length; x++){
       var k = r[x], X = x * T, Y = y * T, s = L * 13;
@@ -128,11 +153,13 @@ ICA.intro = function(done){
     if (typeof l === "string") l = {t:l};
     who.textContent = l.who === "mugi" ? "MUGI" : l.who === "chick" ? (revealed ? "THE IT CHICK" : "CHICK") : "";
     face.hidden = l.who !== "mugi"; if (l.who === "mugi") face.src = ICA.base + "shared/mascot/pixel/mugi-px-" + (l.mood || "hello") + ".webp";
+    item = l.item ? {k: l.item, n: l.n || 0, t: performance.now()} : null;
+    if (l.item){ who.textContent = "NEW ITEM!"; if (l.run) l.run(); if (l.item === 1){ if (window.ICATheme) ICATheme.item(); } else for (var ci = 0; ci < Math.min(10, l.n); ci++) setTimeout(function(k){ return function(){ if (!ended) sfx("ok", k); }; }(ci), RM ? 0 : ci * 80); }
     if (l.full){ loud = true; if (window.ICATheme) ICATheme.full(); }
     if (l.who === "chick"){ cheep(l.t); hopT = performance.now() + 300; }
     if (l.reveal) revealed = true;
     if (l.choice){ text.textContent = l.t; var b = document.createElement("button"); b.className = "pi-choice"; b.type = "button"; b.textContent = l.choice; text.appendChild(document.createElement("br")); text.appendChild(b); b.onclick = function(e){ e.stopPropagation(); sfx("tap"); nextLine(); }; nextB.hidden = true; b.focus(); }
-    else { text.textContent = l.t; nextB.hidden = false; }
+    else { text.textContent = l.t; nextB.hidden = !!l.item; if (l.item){ var mine = item; setTimeout(function(){ if (item === mine && !ended) nextB.hidden = false; }, l.item === 1 ? 1500 : 900); } }
     if (l.bubble){ bub.hidden = false; bub.textContent = l.bubble; } else bub.hidden = true;
     if (l.pose) pose = l.pose;
   }
@@ -215,15 +242,28 @@ ICA.intro = function(done){
            {t:"Cheep.", who:"chick", pose:"happy"},
            {t:"It knows every path in this town. It doesn’t get lost. ...It was testing you, wasn’t it?", who:"mugi", mood:"oops"},
            {t:"Wait. Are you the new student starting today?", who:"mugi", mood:"think", choice:"Yes, that’s me!"},
-           {t:"Then you’ve already passed your first test! Welcome to IT CHICK Academy. Come in, come in!", who:"mugi", mood:"yay", pose:"wings"}], function(){ cleared = true; close(); });
+           {t:"Then you’ve already passed your first test! Welcome to IT CHICK Academy!" + (ICA.newWelcome ? "" : " Come in, come in!"), who:"mugi", mood:"yay", pose:"wings"}].concat(!ICA.newWelcome ? [] : [
+           {t:"I have something for you. Every new student gets one!", who:"mugi", mood:"tip"}]
+           .concat(gift())
+           .concat([{t:"The games that practice your lessons are always free. A Just for fun game costs one token, and you get 3 free tokens every day.", who:"mugi", mood:"tip", pose:"happy"},
+           {t:"Now, come in, come in!", who:"mugi", mood:"yay", pose:"wings"}])), function(){ cleared = true; close(); });
     });
+  }
+  /* owner, 23 Dec 2026: Mugi gives the new student the game system and the 10 starter tokens (once; when the story is played
+     again, the tokens the player has now are inside). The tokens are given here, so no note pops up later over a game. */
+  function gift(){
+    var Z = window.ICAPrizes, l = [{t:"You got a game system! The whole Arcade is inside.", item:1}], n;
+    try { if (!Z || !Z.giveStarter) return l;
+      if (!Z.load().gift || ICA.preview) l.push({t:"And " + Z.tok(Z.TOK.gift) + " to play with!", item:2, n:Z.TOK.gift, run:function(){ try { Z.giveStarter("intro", true); } catch(e){} }});
+      else if ((n = Z.tokens().total)) l.push({t:"Your " + Z.tok(n) + (n === 1 ? " is" : " are") + " safe inside.", item:2, n:n});
+    } catch(e){}
+    return l;
   }
   function close(){
     if (ended) return; ended = true; window.removeEventListener("resize", fit); if (window.ICATheme) ICATheme.stop();
-    /* played to the end (not skipped): the arcade's starter gift of play tokens (shared/prizes.js), with its little note.
-       A skipped intro gets the gift on the first Arcade visit instead. */
+    /* a skipped intro: the last page of the setup (index.html) gives the starter tokens instead */
     function finish(){ if (host.parentNode) host.parentNode.removeChild(host); document.documentElement.style.overflow = ""; if (done) done();
-      if (cleared) try { if (window.ICAPrizes && ICAPrizes.giveStarter) ICAPrizes.giveStarter("intro"); } catch(e){} }
+      if (cleared && !ICA.newWelcome) try { if (window.ICAPrizes && ICAPrizes.giveStarter) ICAPrizes.giveStarter("intro"); } catch(e){} }
     if (RM) return finish();
     // squares grow across the screen from the top left (a classic 8-bit transition), a white flash, then the welcome fades in
     var wc = document.createElement("canvas"), dpr = Math.min(2, window.devicePixelRatio || 1), Wd = innerWidth, Hd = innerHeight, CELL = 28;

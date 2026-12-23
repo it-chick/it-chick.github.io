@@ -256,7 +256,7 @@ P.tk = function(n, caps){ var w = n === 1 ? "ticket" : "tickets"; return n + " "
    P.addTokens(n, why)        earned tokens (+ a toast)
    P.buyTokens()              trade 50 tickets for 3 tokens; false when the tickets are short
    P.lessonDone(lid, uid)     a lesson finished for the first time (+1), and its unit too when uid is given (+3); each id pays once
-   P.giveStarter(from)        the starter gift (10 tokens), once ever, with a friendly note
+   P.giveStarter(from, quiet) the starter gift (10 tokens), once ever, with a friendly note (quiet: the page shows it itself)
    P.startChallenge()         Today's Challenge: "free" (the day's free start), "token", or false (no free start, no token) */
 P.tok = function(n){ return n + " " + (n === 1 ? "token" : "tokens"); };
 function refill(st){ var d = today(); if (st.freeDay !== d){ st.freeDay = d; st.free = TOK.free; } return st; }
@@ -289,9 +289,9 @@ P.lessonDone = function(lessonId, unitId){
   if (!n){ P.save(); return 0; }
   return P.addTokens(n, unit ? "unit" : "lesson", {label: parts.length > 1 ? parts.join(" · ") : ""});
 };
-P.giveStarter = function(from){
+P.giveStarter = function(from, quiet){
   var st = P.load(); if (st.gift) return false;
-  st.gift = 1; st.giftFrom = String(from || ""); st.tok += TOK.gift; tlog(st, TOK.gift, "gift"); P.save(); giftNote(); return true;
+  st.gift = 1; st.giftFrom = String(from || ""); st.tok += TOK.gift; tlog(st, TOK.gift, "gift"); P.save(); if (!quiet) giftNote(); return true;
 };
 P.challengeFree = function(){ return P.load().chalDay !== today(); };
 P.startChallenge = function(){
@@ -519,6 +519,7 @@ function toast(r){
 /* ---------- tokens on screen (Dec 2026): the token icon, the token toast, the starter gift note, the title line, the
    out-of-tokens screen and the hub line. One small stylesheet for all of them is added to the page the first time. ---------- */
 var COIN = ["...KKKK...", ".KKYYYYKK.", ".KYWWYYyK.", "KYWYMMMYyK", "KYYMYYYMyK", "KYYMYYYMyK", "KYYYMMMyyK", ".KYYYYyyK.", ".KKyyyyKK.", "...KKKK..."];
+P.COIN = COIN;   /* the token as pixels, for P.sprite */
 P.TOKEN_SVG = (function(){
   var by = {}; COIN.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var c = r[i]; if (c === ".") continue; (by[c] = by[c] || []).push("M" + i + " " + j + "h1v1h-1z"); } });
   return '<svg class="tk-coin" viewBox="0 0 10 10" aria-hidden="true" focusable="false" shape-rendering="crispEdges">' + Object.keys(by).map(function(c){ return '<path d="' + by[c].join("") + '" fill="' + PAL[c] + '"/>'; }).join("") + '</svg>';
