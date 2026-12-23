@@ -304,7 +304,7 @@ var CORE = (function(){
   /* jpOK: the item's course teaches Japanese (Japanese Foundations, or Academic Japanese, Units 5-8 of Academic Language) */
   function jpCourse(unit){ return /^e3u/.test(unit) || /^e1u[5-8]$/.test(unit); }
   function eligible(q, noCtx){
-    if (!q || !q.options || q.options.length !== 4 || q.fig || q.audio || q.img) return false;
+    if (!q || !q.options || q.options.length !== 4 || q.fig || q.audio || q.img || q.hear || q.score || q.piano) return false;
     var ok = 0; for (var i = 0; i < 4; i++){ var o = q.options[i]; if (!o || typeof o.t !== "string") return false; if (o.ok) ok++; if (plain(o.t).length > MAX_OPT || !plain(o.t).trim() || REF.test(plain(o.t))) return false; }
     if (ok !== 1 || (!noCtx && needsLesson(q))) return false;
     var qt = plain(q.q); if (!qt || qt.length > MAX_Q || SEE.test(qt) || /\n/.test(q.q)) return false;

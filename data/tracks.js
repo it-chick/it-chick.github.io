@@ -33,7 +33,7 @@ ICA.addTrack({id:"h1", tip:"Starts from zero. Nothing to finish first.", n:17, n
 
 /* Music Foundations (Dec 2026), in the group "Expression". preview:true hides it until the owner approves it.
    On-screen piano: shared/music.js. */
-ICA.addTrack({id:"m1", preview:true, tip:"Starts from zero. No instrument needed.", n:18, name:"Music Foundations", icon:"🎹", cls:"a1", elective:true, blurb:"Read, play and write a short tune, starting from zero. The piano is on the screen, and music from many parts of the world is part of the course.", basis:"Open Music Theory (version 2) · Fundamentals of Music Theory (University of Edinburgh)"});
+ICA.addTrack({id:"m1", tip:"Starts from zero. No instrument needed.", n:18, name:"Music Foundations", icon:"🎹", cls:"a1", elective:true, blurb:"Read, play and write a short tune, starting from zero. The piano is on the screen, and music from many parts of the world is part of the course.", basis:"Open Music Theory (version 2) · Fundamentals of Music Theory (University of Edinburgh)"});
 
 /* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
    Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */
