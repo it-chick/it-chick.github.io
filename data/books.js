@@ -1,5 +1,6 @@
 /* Free, legal reading. Checked on the official sites in October 2026. */
 ICA.addBooks([
+ {id:"omt", title:"Open Music Theory (version 2)", by:"Mark Gotham, Kyle Gullings, Chelsey Hamm, Bryn Hughes, Brian Jarvis, Megan Lavengood & John Peterson", ed:"Version 2, 2021 (web edition kept up to date)", lic:"CC BY-SA 4.0", fmt:"Free web", url:"https://viva.pressbooks.pub/openmusictheory/", note:"A university textbook whose first part, Fundamentals, starts from zero."},
  {id:"whohh", title:"WHO Housing and Health Guidelines", by:"World Health Organization", ed:"2018", lic:"CC BY-NC-SA 3.0 IGO", fmt:"Free PDF and web", url:"https://www.who.int/publications/i/item/9789241550376"},
  {id:"ingbaker", title:"Understanding Ingredients for the Canadian Baker", by:"BC Cook Articulation Committee (BCcampus)", ed:"2015", lic:"CC BY 4.0", fmt:"Free online and PDF", url:"https://opentextbc.ca/ingredients/"},
  {id:"humnut", title:"Human Nutrition in a Canadian Context", by:"Karine Hamm (Douglas College)", ed:"2020", lic:"CC BY 4.0, except where noted", fmt:"Free online and PDF", url:"https://pressbooks.bccampus.ca/sciencehumannutrition/"},

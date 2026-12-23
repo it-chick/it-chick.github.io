@@ -720,3 +720,25 @@ textarea[data-write]{line-height:1.5}
 .fb .cdiff mark{background:var(--goldTint);color:var(--ink);outline:2px solid var(--gold);border-radius:3px;padding:0 1px}
 /* quick exit button (pages about an unsafe home) */
 .qexit{position:fixed;right:12px;top:68px;z-index:60;border:2px solid #fff;border-radius:999px;background:#9b1c31;color:#fff;font:inherit;font-weight:700;font-size:.95em;padding:10px 16px;min-height:44px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+/* on-screen piano (shared/music.js). Keys look the same in light and dark. */
+svg .kw{fill:#fffaf0;stroke:#7d6654;stroke-width:1} svg .kb{fill:#2e1d15} svg .kt{fill:#2e1d15;font-weight:700} svg .kw.on{fill:#f6c9a8} svg .kb.on{fill:#c2562c}
+.mpiano{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:10px;margin:14px 0 6px;user-select:none;-webkit-user-select:none}
+.mp-say{min-height:3.2em;padding:2px 6px 8px;line-height:1.4}
+.mp-say:empty{display:none} .mp-say>div,.mp-say>p{display:inline;margin:0} .mp-n{color:var(--soft);font-size:.86em} .mp-yes{color:var(--ok);font-weight:700}
+.mp-say.ok{color:var(--ok)} .mp-say.no{color:var(--bad)}
+.mp-map{position:relative;height:22px;margin:0 0 8px;border-radius:4px;overflow:hidden;cursor:pointer} .mp-map svg{display:block;width:100%;height:100%}
+.mp-map i{position:absolute;inset-block:0;border:3px solid var(--rose);border-radius:4px;pointer-events:none}
+.mp-scroll{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;border-radius:4px 4px 10px 10px;touch-action:pan-y} .mp-scroll::-webkit-scrollbar{display:none}
+.mp-keys{position:relative;display:flex;height:170px;min-width:100%;width:calc(var(--w)*44px);--kw:calc(100%/var(--w))}
+.pk{appearance:none;border:0;margin:0;padding:0;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent;font:700 1rem var(--body);color:#2e1d15}
+.pw{flex:1 0 0;min-width:0;background:linear-gradient(#f3e9da,#fffaf0 18%,#fffaf0);border:1px solid #7d6654;border-radius:0 0 8px 8px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px}
+.pb{position:absolute;top:0;left:calc(var(--i)*var(--kw) - var(--kw)*.32);width:calc(var(--kw)*.64);height:60%;background:linear-gradient(#1d110b,#3b2419);border-radius:0 0 6px 6px;z-index:2;box-shadow:0 3px 4px rgba(0,0,0,.35)}
+.pk span{display:none} .names .pw span{display:block}
+.pw.mark{background:#f6c9a8} .pb.mark{background:#c2562c}
+.pw.good{background:#bfe0b2} .pb.good{background:#4f8a45} .pw.bad{background:#eebfc4} .pb.bad{background:#a04050}
+.pw.play,.pw.down{background:#ffd98a} .pb.play,.pb.down{background:#c98a1d}
+.pw.good span,.pw.mark span{display:block}
+.pk.next{animation:pknext 1s ease-in-out infinite;background:#ffcf5c} @keyframes pknext{50%{background:#ffeab8}} @media (prefers-reduced-motion:reduce){.pk.next{animation:none}}
+.pk:focus-visible{outline:3px solid var(--lupine);outline-offset:-4px;z-index:3}
+.mp-ctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px} .mp-ctl [aria-pressed=true]{background:var(--lupTint);border-color:var(--lupine)}
+.mpiano.fits .mp-map,.mpiano.fits [data-mv]{display:none} .mp-cap{margin:0 0 12px}

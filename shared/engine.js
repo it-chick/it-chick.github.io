@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v303";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v304";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -362,6 +362,7 @@ ICA.blocks = function(list){
     if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
     if (b.lab && /^pl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/python.html#'+ICA.esc(b.lab)+'"><b class="h">🐍 Practice in the Python Lab</b><span>'+ICA.md(b.t || "Try it for real")+' →</span></a>';
     if (b.lab) return /^wl-/.test(b.lab) ? '<a class="callout labcall" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.lab)+'"><b class="h">🌐 Practice in the Web Lab</b><span>'+ICA.md(b.t || "Try it live")+' →</span></a>' : '<a class="callout labcall" href="'+ICA.base+'labs/formula.html#'+ICA.esc(b.lab)+'"><b class="h">🧮 Practice in the Formula Lab</b><span>'+ICA.md(b.t || "Try it on a real practice sheet")+' →</span></a>';
+    if (b.piano) return window.ICAMusic ? ICAMusic.html(b.piano, b.cap) : "";
     if (b.fig) return ICA.figHTML(b);
     return "";
   }).join("");
@@ -680,7 +681,7 @@ document.addEventListener("click", function(e){
    the same fields as a lesson fig block. It shows between the question and the options; options of 12 characters or
    fewer ("A", "B", "Both") then name parts of the figure: they keep the written order and sit side by side.
    ===================================================================== */
-var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code"};
+var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot:"Spot it", number:"Work it out", type:"Type it", code:"Type the code", keys:"Play it"};
 /* English listening clips (data/audio-listen.js): a passage or exercise with `listen` gets a Listen button; `hearAfter` shows one once you've answered */
 /* {lab:"speak", task, prompt, seconds, rubric:[…], model, text, compare} → the Speaking Lab with that task (its details ride in the link's #)
    text: a passage to read aloud (markdown, paragraphs split by a blank line), shown by the record button
@@ -782,6 +783,15 @@ RENDER.explain = function(el, ex, api){
     api.attempt(true);
   }
   el.querySelector("[data-cmp]").addEventListener("click", compare);
+};
+
+/* --- play it on the on-screen piano (shared/music.js): done when every step is played --- */
+RENDER.keys = function(el, ex, api){
+  if (!window.ICAMusic){ el.innerHTML = head(ex) + '<p class="muted">The piano isn’t available on this page.</p>'; return; }
+  el.innerHTML = head(ex) + ICAMusic.html(Object.assign({noLetters:true}, ex.piano)) + '<div class="fbw"></div>';
+  var P = el.querySelector(".mpiano"), s = ICAMusic.state(P), fbw = el.querySelector(".fbw"); ICAMusic.wake(P);
+  s.onMiss = function(){ if (!api.state.solved && !api.state.tries) api.attempt(false); };
+  s.onDone = function(miss){ fbw.innerHTML = fbBox("ok", miss ? "That’s it." : "Correct.", ex.why ? "<div>"+ICA.md(ex.why)+"</div>" : ""); api.attempt(true); if (api.onAnswer) api.onAnswer(api.state.firstTry); };
 };
 
 /* --- multiple choice (single or several right answers) --- */
