@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v300";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v301";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -378,6 +378,12 @@ ICA.figSVG = function(b){
   return b.fig.replace('<g class="mirror">', '<g class="mirror" transform="translate(' + W + ' 0) scale(-1 1)">').replace(/<text\b[^>]*>/g, function(t){
     return t.replace(/ x="([\d.]+)"/, function(m, x){ return ' x="' + (W - x) + '"'; }).replace(/text-anchor="(start|end)"/, function(m, a){ return 'text-anchor="' + (a === "start" ? "end" : "start") + '"'; }); });
 };
+/* Quick exit: a small fixed button on pages about an unsafe home (lesson or codex entry with exit:true). It shows a weather search in place of this page; it does not clear the browser history. */
+ICA.quickExit = function(on){ var b = document.getElementById("qexit");
+  if (!on){ if (b) b.remove(); return; } if (b) return;
+  b = document.createElement("button"); b.id = "qexit"; b.type = "button"; b.className = "qexit"; b.textContent = "Quick exit ✕"; b.setAttribute("aria-label", "Quick exit: leave this site now");
+  b.onclick = function(){ document.body.style.visibility = "hidden"; document.title = "Weather"; location.replace("https://www.google.com/search?q=weather"); };
+  document.body.appendChild(b); };
 ICA.handBtn = function(){ var L = ICA.leftHanded(); return '<button type="button" class="handbtn" data-hand>' + (L ? "Show right-handed" : "Left-handed? Flip the pictures") + '</button>'; };
 document.addEventListener("click", function(e){
   if (!(e.target.closest && e.target.closest("[data-hand]"))) return;

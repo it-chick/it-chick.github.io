@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v300"></script>
-<script src="../shared/engine.js?v=v300"></script>
+<script src="../shared/catalog.js?v=v301"></script>
+<script src="../shared/engine.js?v=v301"></script>
 <style>
 /* Codex (Dec 2026 phone redesign): an index of titles in collapsed course drawers, and one entry at a time.
    Phones show the index OR the entry; from 1000 px wide both sit side by side. Nothing sticky but the search box. */
@@ -302,7 +302,7 @@ function backlinks(e){
 function entry(id){
   var e = ICA.codex[id], tr = trackOf(e.unit), lv = ICA.load().settings.level || "starter";
   if (!e.levels[lv]) lv = "starter";
-  setTitle(e.title); remember(id);
+  setTitle(e.exit ? "Codex" : e.title); if (!e.exit) remember(id); ICA.quickExit(!!e.exit);
   var sib = byUnit[e.unit] || [e], i = sib.indexOf(e), prev = sib[i-1], next = sib[i+1];
   var terms = Object.keys(ICA.terms).filter(function(t){ return ICA.terms[t].codex === id; }).map(function(t){ return ICA.terms[t]; });
   var bl = backlinks(e);
@@ -345,6 +345,7 @@ var lastHref = null, booted = false;
 function go(hash){ history.pushState(null, "", location.pathname + location.search + (hash ? "#" + hash : "")); route(); }
 function route(){
   if (location.href === lastHref) return; lastHref = location.href;
+  ICA.quickExit(false);
   ICA.closePop();
   var h = decodeURIComponent(location.hash.slice(1)), wasReading = cx.classList.contains("reading"), wide = window.innerWidth >= 1000;
   if (/^term-/.test(h) && ICA.terms[h.slice(5)]){ view = "glossary"; q = ICA.terms[h.slice(5)].term.replace(/[*`]/g, ""); cx.querySelector("#q").value = q; h = "glossary"; }

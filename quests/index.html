@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=1">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=v254">
-<script src="../shared/catalog.js?v=v300"></script>
-<script src="../shared/engine.js?v=v300"></script>
+<script src="../shared/catalog.js?v=v301"></script>
+<script src="../shared/engine.js?v=v301"></script>
 <script src="../shared/theme.js?v=2"></script>
 <script src="../shared/prizes.js?v=10"></script>
 <script src="props.js?v=145"></script>
@@ -434,9 +434,10 @@ function maybeComplete(l){
 }
 function lesson(id, part){
   var l = ICA.lessons[id], u = ICA.unitById[l.unit], t = trackOf(u.track);
-  setTitle(l.title);
+  setTitle(l.exit ? "Unit "+u.n+", Lesson "+l.n : l.title);   /* exit: a lesson about an unsafe home; keep its title out of the browser tab and history */
+  ICA.quickExit(!!l.exit);
   curPart = part || curPart || "learn";
-  var st = ICA.load(); st.last = {lesson:id, ts:Date.now()}; st.trackSeen = st.trackSeen || {}; st.trackSeen[u.track] = st.last.ts; ICA.save();   /* trackSeen: "Your tracks" puts recent courses first */
+  var st = ICA.load(); if (!l.exit) st.last = {lesson:id, ts:Date.now()}; st.trackSeen = st.trackSeen || {}; st.trackSeen[u.track] = Date.now(); ICA.save();   /* trackSeen: "Your tracks" puts recent courses first */
   var parts = PART.filter(function(p){ return p[0] !== "read" || hasRead(l); }).map(function(p){ return p[0] === "learn" && l.guide ? ["learn","Guide"] : p; });
   var h = '<div class="stack"><a href="#'+u.id+'" class="small">← Unit '+u.n+': '+esc(u.title)+'</a><div class="lhead"><span class="chip '+t.cls+'">Unit '+u.n+' · Lesson '+l.n+' of '+u.lessons.length+'</span><h1>'+esc(l.title)+'</h1>'+(l.goals && !cardMode() ? '<ul class="goals">'+l.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul>' : '')+(t.note && !cardMode() ? trackNote(t) : '')+'</div>';
   h += (cardMode() ? readChip(l) : readCard(l)) + '<div class="partnav"><div class="tabs" role="tablist" style="--n:'+parts.length+'">'+parts.map(function(p){ return '<button role="tab" data-part="'+p[0]+'" aria-selected="'+(p[0]===curPart)+'">'+(partDone(l,p[0]) ? '<span class="ck" aria-label="done">✓</span>' : '')+p[1]+'</button>'; }).join("")+'</div></div><div id="part" class="sec"></div>';
@@ -812,7 +813,7 @@ function story(uid, draft){
 }
 
 function route(){
-  ICA.closePop(); ICA.closeSheet();
+  ICA.quickExit(false); ICA.closePop(); ICA.closeSheet();
   var h = location.hash.slice(1);
   if (!h) home();
   else if (ICA.tracks[h]) track(h);
