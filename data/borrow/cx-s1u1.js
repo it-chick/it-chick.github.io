@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"study-learning":{"k":["study-learning","study-performance"],"b":["s1u1-l1","s1u1-l5","s1u2-l5","s1u4-l5","s1u8-l3","s1u8-l5"]},"study-working-memory":{"k":["study-working-memory","study-attention","study-chunk"],"b":["s1u1-l2"]},"study-memory-stages":{"k":["study-long-term-memory","study-forgetting-curve","study-cue"],"b":["s1u1-l2","s1u1-l3"]},"study-fluency":{"k":["study-fluency","study-cold-check"],"b":["s1u1-l4"]},"study-learning-myths":{"k":["study-learning-styles"],"b":["s1u1-l5","s1u2-l5","s1u4-l5"]}});

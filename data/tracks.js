@@ -35,13 +35,16 @@ ICA.addTrack({id:"h1", tip:"Starts from zero. Nothing to finish first.", n:17, n
    On-screen piano: shared/music.js. */
 ICA.addTrack({id:"m1", tip:"Starts from zero. No instrument needed.", n:18, name:"Music Foundations", icon:"🎹", cls:"a1", elective:true, blurb:"Read, play and write a short tune, starting from zero. The piano is on the screen, and music from many parts of the world is part of the course.", basis:"Open Music Theory (version 2) · Fundamentals of Music Theory (University of Edinburgh)"});
 
+/* How Learning Works (Dec 2026), in the group "Study skills". preview:true hides it until the owner approves it. */
+ICA.addTrack({id:"s1", tip:"Starts from zero. Makes every other course easier.", n:19, name:"How Learning Works", icon:"🧠", cls:"t4", elective:true, blurb:"Remember more, practice better and keep going, with study methods that research supports. For adults who learn alone, in a class or at work.", basis:"College Success and Psychology 2e (OpenStax) · Learning to Learn Online (Kwantlen Polytechnic University) · peer-reviewed research on learning and memory"});
+
 /* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
    Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */
 ICA.GROUPS = [
   {id:"tech",  label:"Tech",         tracks:["t1","t5","t6","t2","t3"]},
   {id:"lang",  label:"Languages",    tracks:["e5","e6","e3"]},
   {id:"expr",  label:"Expression",   tracks:["w1","a1","d1","m1"]},
-  {id:"study", label:"Study skills", tracks:["e1","t4"]},
+  {id:"study", label:"Study skills", tracks:["s1","e1","t4"]},
   {id:"world", label:"World",        tracks:["e2","e4","t7"]},
   {id:"life",  label:"Life skills",  tracks:["h1"]}
 ];
