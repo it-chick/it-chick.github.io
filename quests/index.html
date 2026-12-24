@@ -25,7 +25,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=57f054d0">
 <script src="../shared/catalog.js?v=39623031"></script>
-<script src="../shared/engine.js?v=a999a1cb"></script>
+<script src="../shared/engine.js?v=1f791657"></script>
 <script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/music.js?v=88056df2"></script>
 <script src="../shared/score.js?v=1df73f9d"></script>
@@ -83,6 +83,7 @@
 .unithero .icon.cic{width:64px;height:64px;font-size:inherit}
 .ptable{width:100%;border-collapse:collapse}.ptable td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.ptable .pmark{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 .dkgo .btn{justify-content:center;text-align:center}
+.printlink{justify-self:center;text-align:center}
 </style>
 </head>
 <body>
@@ -331,15 +332,7 @@ function hookOrder(hk){
   function h(t){ var x = 2166136261; for (var i = 0; i < t.length; i++){ x ^= t.charCodeAt(i); x = Math.imul(x, 16777619); } return x >>> 0; }
   return hk.options.map(function(o, j){ return j; }).sort(function(a, b){ return h(String(hk.q)+"|"+a) - h(String(hk.q)+"|"+b); });
 }
-function writeParts(w){
-  var t = String(w).trim(), parts;
-  if (/\n/.test(t)) parts = t.split(/\n+/);
-  else if (/\s·\s/.test(t)) parts = t.split(/\s+·\s+/);
-  else if (/…\s*[A-Za-z0-9(]/.test(t)) parts = t.replace(/…\s*(?=[A-Za-z0-9(])/g, "…\u0001").split("\u0001");   /* "Title… Aim…" only: Japanese "それは…" stays whole */   // no look-behind: older iPhones can’t read it
-  else parts = [t];
-  return parts.map(function(x){ return x.trim(); }).filter(Boolean);
-}
-function writePlain(x){ return String(x).replace(/\[([^\]]+)\]\{[^}]*\}/g, "$1").replace(/\*\*|`/g, ""); }
+var writeParts = ICA.writeParts, writePlain = ICA.writePlain;   /* in engine.js: the Printer uses them too */
 function writeBox(i, w, saved){
   var parts = w === true ? [] : writeParts(w), outline = parts.length > 1;
   var fill = saved != null ? saved : outline ? parts.map(function(x){ x = writePlain(x); return x + (/[…:?.!。？]$/.test(x) ? " " : ": "); }).join("\n") : "";
@@ -357,6 +350,7 @@ function unit(id){
   var p = ICA.unitProgress(u.id);
   var h = '<div class="stack"><a href="#'+u.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero">'+ICA.cic(u.track, "icon")+'<div><span class="chip '+t.cls+'">Unit '+u.n+'</span><h1 style="margin-top:6px">'+esc(u.title)+'</h1></div><p>'+md(u.blurb)+'</p>'+(u.goals ? '<div><b>By the end you can:</b><ul class="goals">'+u.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '')+'<div class="bar" aria-label="'+p.done+' of '+p.total+' lessons done"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div><span class="small muted">'+p.done+' of '+p.total+' lessons done</span></div>';
   h += '<h2>Lessons</h2><div class="stack">'+u.lessons.map(function(l){ var d = ICA.lessonDone(l.id), s = ICA.load().lessons[l.id]; var started = s && (s.learn || Object.keys(s.tries||{}).length); return '<a class="tile lessonrow" href="#'+l.id+'"><span class="ic"><span class="num">'+l.n+'</span></span><span class="tx"><span class="tt">'+esc(l.title)+'</span><span class="st">'+(d ? 'Done' : started ? 'In progress' : 'Not started yet')+'</span>'+(l.read && l.read.length ? '<span class="st">📖 '+md(l.read[0].where)+(l.read.length > 1 ? ' + '+(l.read.length-1)+' more' : '')+'</span>' : '')+'</span>'+(d ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }).join("")+'</div>';
+  h += '<a class="btn printlink" href="../forge/index.html#cheat/'+u.id+'">🖨️ Print the cheat sheet</a>';
   var ep = storyEp(u.id);
   if (ep && !ep.draft) h += '<h2>Story <span class="small muted">(optional)</span></h2><a class="tile storytile" href="#story-'+u.id+'"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Episode '+ep.n+' · '+md(ep.title)+'</span><span class="st">Kamome House · '+esc(ep.month)+' · '+esc(ep.level)+(storyRead(u.id) ? ' · read' : ' · best after the lessons')+'</span></span>'+(storyRead(u.id) ? '<span class="chip done">✓ Read</span>' : '')+'</a>';
   var cpq = ICA.checkpointQs(u.id);
@@ -534,6 +528,7 @@ function renderPart(l){
   } else if (curPart === "apply"){
     var a = l.apply || {tasks:[]}, os = ICA.load().settings.os || guessOS();
     h = '<div class="prose"><p>'+md(a.intro||"Now do it for real on your own device.")+'</p></div>';
+    h += '<a class="btn printlink" href="../forge/index.html#lesson/'+l.id+'">🖨️ Print the lesson sheet</a>';
     var needsOS = a.tasks.some(function(tk){ return tk.how && !Array.isArray(tk.how); });
     if (needsOS) h += '<div><span class="small muted">Show steps for:</span><div class="ostab" role="group" aria-label="Device">'+OS.map(function(o){ return '<button aria-pressed="'+(o[0]===os)+'" data-os="'+o[0]+'">'+o[1]+'</button>'; }).join("")+'</div></div>';
     var app = ICA.load().settings.app || (guessOS() === "phone" ? "google" : "ms"), needsApp = a.tasks.some(function(tk){ return tk.app; }), un = ICA.unitById[l.unit] || {}, names = l.apps || un.apps;
@@ -548,7 +543,7 @@ function renderPart(l){
     }).join("")+'</div>';
     if (a.proof){ var pv = s.proof == null ? -1 : s.proof;
       h += '<div class="callout key"><b class="h">Proof for yourself</b>'+md(a.proof)+'<div class="selfcheck"><span class="small">Could you show this now?</span><div class="seg3" role="group" aria-label="Could you show this now?">'+
-        [["0","Not yet"],["1","Partly"],["2","Yes"]].map(function(o){ return '<button type="button" data-proof="'+o[0]+'" aria-pressed="'+(+o[0] === pv)+'">'+o[1]+'</button>'; }).join("")+'</div><span class="small muted">Just for you: it goes into your portfolio in the Printer.</span></div></div>'; }
+        [["0","Not yet"],["1","Partly"],["2","Yes"]].map(function(o){ return '<button type="button" data-proof="'+o[0]+'" aria-pressed="'+(+o[0] === pv)+'">'+o[1]+'</button>'; }).join("")+'</div><span class="small muted">Just for you: it goes into <a href="../forge/index.html#portfolio/'+l.unit+'">your portfolio</a>.</span></div></div>'; }
     h += '<div class="lessonnav"><button class="btn" data-later>I’ll do this later</button><button class="btn primary" data-applydone>'+(s.applyDone ? "Done ✓ · Next: Check →" : "Done. Next: Check →")+'</button></div>';
     el.innerHTML = h;
   } else if (curPart === "check"){

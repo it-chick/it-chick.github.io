@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v343";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v344";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -1154,10 +1154,22 @@ RENDER.match = function(el, ex, api){
   });
 };
 
+/* the outline of a notes box (`write:` of an Apply task or a capstone stage) */
+ICA.writeParts = function(w){
+  var t = String(w).trim(), parts;
+  if (/\n/.test(t)) parts = t.split(/\n+/);
+  else if (/\s·\s/.test(t)) parts = t.split(/\s+·\s+/);
+  else if (/…\s*[A-Za-z0-9(]/.test(t)) parts = t.replace(/…\s*(?=[A-Za-z0-9(])/g, "…\u0001").split("\u0001");   /* "Title… Aim…" only: Japanese "それは…" stays whole */   // no look-behind: older iPhones can’t read it
+  else parts = [t];
+  return parts.map(function(x){ return x.trim(); }).filter(Boolean);
+};
+ICA.writePlain = function(x){ return String(x).replace(/\[([^\]]+)\]\{[^}]*\}/g, "$1").replace(/\*\*|`/g, ""); };
+/* "Tap every part that …": puts in the missing "is" (the Printer uses it too) */
+ICA.askPhrase = function(ask){ return (function(t){ var w = t.split(/\s+/)[0].toLowerCase(); return /^(is|are|was|were|has|have|had|will|would|should|can|could|does|do|did|need|may|might|must|uses|makes|gives|shows|needs)$/.test(w) || /n['’]t$/.test(w) || /\s(is|are|was|were|will|would|should|can|could|might|must)\s/.test(" "+t+" ") || (/[a-z]s$/.test(w) && !/(ous|ss|is|us)$/.test(w)) ? t : "is " + t; })(ask || "is a warning sign"); };
 /* --- spot the parts that matter in a text (emails, links, file names) --- */
 RENDER.spot = function(el, ex, api){
   var picked = {};
-  el.innerHTML = head(ex)+'<div class="small muted">Tap every part that '+ICA.esc((function(t){ var w = t.split(/\s+/)[0].toLowerCase(); return /^(is|are|was|were|has|have|had|will|would|should|can|could|does|do|did|need|may|might|must|uses|makes|gives|shows|needs)$/.test(w) || /n['’]t$/.test(w) || /\s(is|are|was|were|will|would|should|can|could|might|must)\s/.test(" "+t+" ") || (/[a-z]s$/.test(w) && !/(ous|ss|is|us)$/.test(w)) ? t : "is " + t; })(ex.ask || "is a warning sign"))+'. Tap again to unselect.</div><div class="spot'+(ex.mono?" mono":"")+'">'+ex.parts.map(function(p, i){
+  el.innerHTML = head(ex)+'<div class="small muted">Tap every part that '+ICA.esc(ICA.askPhrase(ex.ask))+'. Tap again to unselect.</div><div class="spot'+(ex.mono?" mono":"")+'">'+ex.parts.map(function(p, i){
     if (typeof p === "string") return ICA.md(p);
     /* a short part (`de`, `co`, a single word) gets a full-size tap target, about 44 x 44 px (Dec 2026) */
     return '<button type="button" class="seg'+(String(p.t).replace(/[*`]/g, "").length <= 14 && !/\s/.test(p.t) ? ' tap' : '')+'" data-s="'+i+'" aria-pressed="false">'+ICA.md(p.t)+'</button>';

@@ -22,11 +22,14 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=57f054d0">
 <script src="../shared/catalog.js?v=39623031"></script>
-<script src="../shared/engine.js?v=a999a1cb"></script>
+<script src="../shared/engine.js?v=1f791657"></script>
 <script src="../shared/icons.js?v=46e8da7b"></script>
+<script src="../shared/music.js?v=88056df2"></script>
+<script src="../shared/score.js?v=1df73f9d"></script>
 <style>
 .kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
-.kind{display:grid;gap:4px;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:12px;color:var(--ink)}
+.kind{display:grid;gap:4px;align-content:start;text-align:left;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:12px;color:var(--ink)}
+.kind[hidden]{display:none}
 .kind:hover{border-color:var(--rose)}
 .kind b{font-family:var(--display)}
 .kind span{font-size:.86em;color:var(--soft)}
@@ -44,7 +47,32 @@
 .paper code{background:#f1ebe4;color:#1d1511}
 .paper .q{font-weight:700;margin-top:18px}
 .paper .letters{list-style:none;padding-left:4px}
-.paper .lines{height:10em;background-image:linear-gradient(transparent calc(2em - 1px),#aaa calc(2em - 1px));background-size:100% 2em;margin:6px 0 12px}
+/* writing lines are real borders: browsers leave background pictures out when they print */
+.paper .wl{margin:2px 0 12px}
+.paper .wl i{display:block;height:8.2mm;border-bottom:1px solid #999}
+.paper .fill{margin:0 0 4px;break-inside:avoid}
+.paper .fill span{display:flex;flex-wrap:wrap;gap:0 8px;align-items:flex-end;min-height:8.5mm}.paper .fill span>b{max-width:100%}.paper .fill span>i{flex:1 1 90px;border-bottom:1px solid #999;margin-bottom:3px}
+.paper .fill .wl{margin:0}
+.paper .pq{break-inside:avoid}
+.paper .pq>p:first-child{break-after:avoid}
+.paper .letters li,.paper .pq li{margin:3px 0}.paper .pq p{margin:4px 0}.paper .pq .q{margin-top:14px}
+.paper .rub td:last-child{white-space:nowrap}
+.paper .side{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.paper .two2{display:grid;grid-template-columns:1.15fr 1fr;gap:0 22px}
+.paper u{display:inline-block;width:8.5em;border-bottom:1px solid #777;height:1em;text-decoration:none}.paper u.sm{width:3em}
+.paper .who .sc i{width:3em}
+.paper .facts{font-size:13px;color:#6a5549;margin:2px 0 6px}
+.paper .idea.stats>span>b{display:inline}
+.paper .stats{display:flex;flex-wrap:wrap;gap:4px 26px}.paper .stats b{font-size:1.25em}
+.paper .work{break-inside:avoid}
+.paper .answers{font-size:.92em;line-height:1.45}.paper .answers>div{break-inside:avoid;margin-bottom:8px}.paper .answers p,.paper .answers li{margin:2px 0}
+.paper .hearnote{border-left:3px solid #1d1511;padding:2px 0 2px 10px;margin:16px 0}
+.paper .mscore,.paper .ms-paper{background:#fff;border:0;color:#1d1511;break-inside:avoid}
+.paper .mp-ctl,.paper .codeblk .cbtns,.paper .codeblk button,.paper .labcall{display:none!important}
+.paper .codeblk{background:#fff;color:#1d1511;border:1px solid #999}.paper .codeblk *{color:#1d1511!important;background:none!important}
+.paper .codeblk pre{white-space:pre-wrap}
+.paper .mscore{max-width:430px}
+.paper .keysfig{--lupTint:#fff;max-width:340px;margin:6px 0}
 .paper .who{display:flex;gap:18px;align-items:flex-end;margin:14px 0 6px;font-size:14px}
 .paper .who span{display:flex;align-items:flex-end;gap:6px;white-space:nowrap}
 .paper .who i{display:inline-block;border-bottom:1.5px solid #1d1511;height:1.9em}
@@ -66,15 +94,39 @@
 .paper .seg{text-decoration:underline}
 .paper .seg sup{font-weight:700}
 .paper .check{font-size:16px}
-.paper table{border-collapse:collapse;width:100%;font-size:13px}
+.paper table{border:1px solid #999;border-collapse:collapse;width:100%;font-size:13px}
 .paper th,.paper td{border:1px solid #999;padding:4px 6px;text-align:left;vertical-align:top}
 .paper .tw{border:0;overflow:visible}
 .paper .callout{border:1.5px solid #1d1511;background:#fff;border-radius:6px}
 .paper figure{background:#fff;border:1px solid #ccc}
 .paper .term{text-decoration:none;color:inherit;cursor:default}
 .paper .figzoom .hint{display:none}
+.paper .ask{padding-left:20px}.paper .ask>li{margin:8px 0 0;break-inside:avoid}.paper .ask .wl{margin:0 0 4px}
+.paper header,.sheets header{display:flex;align-items:center;gap:12px}
+.paper header img{width:62px;height:auto;flex:none}.sheets header img{width:52px;height:auto;flex:none}
+.paper header span,.sheets header span{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#6a5549}
+.paper .idea{border:1.5px solid #1d1511;border-radius:10px;padding:9px 13px;margin:14px 0;break-inside:avoid}
+.paper .idea>b:first-child{display:block;font-family:var(--display)}
+.paper .tw table{border:1px solid #999}.paper .turn h2{margin-top:18px}
+.paper .self{margin:8px 0 0}.paper .self span{margin-left:16px;white-space:nowrap}
+.paper .blank{height:62mm;border:1.5px solid #1d1511;border-radius:10px;margin:8px 0;padding:5px 10px;font-size:12px;color:#6a5549;break-inside:avoid}
+.paper .turn>h2+*,.paper .turn>h3+*{break-before:avoid}
+.paper.sheets{padding:0;background:none;border:0;box-shadow:none;border-radius:0;overflow-x:clip;--z:1;--f:1}
+.psheet{box-sizing:content-box;width:688px;height:912px;transform:scale(var(--z));transform-origin:0 0;background:#fff;position:relative;box-shadow:0 0 0 14px #fff,0 0 0 15px #d8cbb8;margin:calc(15px*var(--z)) 0 calc(912px*(var(--z) - 1) + 40px) calc(15px*var(--z));font-size:calc(12.4px*var(--f));line-height:1.38}
+.sheets h1{font-size:21px;margin:0;line-height:1.15}
+.sheets header{border-bottom:2px solid #1d1511;padding-bottom:7px;margin-bottom:9px}
+.psheet .cols{display:flex;gap:20px}.psheet .col{flex:0 0 334px;min-width:0}
+.psheet .it{display:flow-root}
+.sheets h3{font-size:calc(13.6px*var(--f));line-height:1.25;margin:5px 0 2px;color:#1d1511}
+.sheets h3 b{display:inline-block;min-width:17px;height:17px;line-height:17px;border-radius:9px;background:#1d1511;color:#fff;text-align:center;font-size:11px;font-family:var(--body);margin-right:3px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sheets h4{font-size:calc(12px*var(--f));margin:3px 0 2px;color:#1d1511}
+.sheets p{margin:0 0 5px}
+.sheets .kt{border-bottom:1.5px solid #1d1511;padding-bottom:2px;margin-bottom:5px}
+.sheets .tm{font-size:calc(11.8px*var(--f));line-height:1.33;margin:0 0 4px}
+.sheets .ctable{font-size:calc(11.4px*var(--f));line-height:1.28;margin:0 0 7px;width:calc(100% - 2px)}.sheets .ctable th,.sheets .ctable td{padding:2px 5px;border-color:#b9ab98;overflow-wrap:normal}
+.sheets footer{position:absolute;left:0;right:0;bottom:4px;text-align:center;font-size:10px;color:#6a5549}
 .printbar{position:sticky;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;justify-content:center;margin-top:14px}
-@media (max-width:560px){.paper{padding:18px 14px}.paper .two{columns:1}}
+@media (max-width:560px){.paper .two2,.paper .side{grid-template-columns:1fr}.paper{padding:18px 14px}.paper .two{columns:1}}
 @media print{
   @page{margin:16mm 14mm}
   .paper .ctable,.paper tr{break-inside:avoid}
@@ -84,8 +136,12 @@
   .paper{border:0;box-shadow:none;padding:0;font-size:11.5pt}
   .paper .answers{break-before:page}
   .paper .two{columns:2}
-  .paper h2{break-after:avoid}
+  .paper .two2{grid-template-columns:1.15fr 1fr}.paper .side{grid-template-columns:1fr 1fr}
+  .paper h1,.paper h2,.paper h3{break-after:avoid}
+  .paper li{break-inside:avoid}
   figure{break-inside:avoid}
+  .paper.sheets{font-size:inherit}
+  .psheet{transform:none;box-shadow:none;margin:0;break-after:page}.psheet:last-child{break-after:auto}
 }
 </style>
 </head>
@@ -95,13 +151,13 @@
 (function(){
 var esc = ICA.esc, md = ICA.md, app = document.getElementById("app"), bar;
 var KINDS = [
-  ["cheat","Cheat sheet","The big ideas, readings and key terms for a whole unit."],
-  ["worksheet","Worksheet","A lesson’s practice exercises on paper, with the answer key at the end."],
-  ["quiz","Quiz","A lesson’s check questions or the unit checkpoint, with answers on a separate page."],
-  ["notes","Notes pages","A lesson’s Apply tasks with space to write."],
-  ["reading","Reading checklist","Every reading for a unit, with boxes to check."],
-  ["portfolio","My portfolio","Everything you wrote in a unit’s Apply tasks, your self-checks and scores, ready to keep or show."],
-  ["capstone","My capstone record","The capstone project for the chosen unit’s track: the brief, your notes for each stage and your rubric self-check."]
+  ["lesson","Lesson sheet","“Your turn” and the Apply tasks, with places to write.",1],
+  ["worksheet","Worksheet","The practice exercises on paper, with the answers at the end.",1],
+  ["quiz","Quiz","The Check questions or the unit checkpoint. The answers have their own page.",1],
+  ["cheat","Cheat sheet","The whole unit on one or two pages."],
+  ["reading","Reading checklist","Every reading for the unit, with boxes to check."],
+  ["portfolio","My portfolio","What you wrote and finished in this unit, ready to keep or show."],
+  ["capstone","My capstone record","The course’s capstone project: the brief, your notes for each stage and your self-check."]
 ];
 var L = "ABCDEFGHIJ";
 
@@ -117,16 +173,57 @@ function paperFig(ex){ return ex.fig ? '<figure class="pfig" role="img" aria-lab
 /* options that are labels for parts of the figure ("A", "B", "Both") keep their order and are not re-lettered */
 function optMark(ex, i, k){ return ICA.labelOpts(ex) ? "" : "<b>"+L[k]+".</b> "; }
 function optName(ex, idx, i){ return ICA.labelOpts(ex) ? md(ex.options[i].t) : L[idx.indexOf(i)]; }
+function wl(n){ var h = ""; for (var i = 0; i < n; i++) h += "<i></i>"; return '<div class="wl">'+h+'</div>'; }
+/* the notes outline of a task ("I watched… In the morning…") on paper: each part with its own line, or the saved notes */
+function fillIn(w, saved){
+  if (saved) return '<div class="box mine">'+esc(saved).replace(/\n/g, "<br>")+'</div>'+wl(3);
+  var parts = w === true ? [] : ICA.writeParts(w);
+  if (parts.length < 2) return (parts[0] ? '<p><i>'+md(parts[0])+'</i></p>' : '')+wl(5);
+  return parts.map(function(x){ return '<div class="fill"><span><b>'+md(x)+'</b><i></i></span>'+(parts.length > 6 ? '' : wl(1))+'</div>'; }).join("");
+}
+/* Listening on paper. A question about what a Japanese sentence SAYS becomes a reading question (the sentence is printed);
+   a question about how something SOUNDS stays in the app (null). */
+function forPaper(ex){
+  if (ex.hear && !ex.score && !ex.piano) return null;
+  if (ex.listen) return /\b(listen|hear|heard)\b/i.test(ex.q) ? null : ex;
+  if (!ex.say) return /^\W*(listen|you will hear)\b/i.test(ex.q) ? null : ex;
+  var rest = ex.q.replace(/^\W*Listen\.\s*/i, "");
+  function bare(t){ return String(t).replace(/\[([^\[\]]+)\]\{[^}]*\}/g, "$1").replace(/[\s。、？！?!.,*「」]/g, ""); }
+  var said = bare(ex.say);
+  if (ex.type !== "mcq" || rest === ex.q || said.length < 6 || /\b(listen|hear|heard|sounds?|say|said|pitch|pronounc\w*)\b/i.test(rest) || ex.options.some(function(o){ var t = bare(o.t); return t.indexOf(said) > -1 || (t.length > 2 && said.indexOf(t) > -1); })) return null;
+  var y = Object.assign({}, ex); y.q = "Read: 「"+ex.say.replace(/。$/, "")+"」 "+rest;
+  y.options = ex.options.map(function(o){ return Object.assign({}, o, {why:String(o.why||"").replace(/\bYou heard\b/g, "It says").replace(/\byou heard\b/g, "it says")}); });
+  if (y.why) y.why = y.why.replace(/\bYou heard\b/g, "It says"); return y;
+}
+/* music on paper: the notes themselves, and a drawing of the keys */
+function paperMusic(ex){
+  return (ex.score || ex.type === "tap") && window.ICAScore ? ICAScore.html({score:ex.score || ex.tap, alt:ex.scoreAlt, play:false}) : "";
+}
+function pitch(n){ return String(n).replace(/-?\d+$/, "").replace("#", "♯").replace(/([A-G])b/, "$1♭"); }
 function paperEx(n, ex){
-  var q = '<div><p class="q">'+n+'. '+md(ex.q.replace(/\b(Tap|Click)( on)? (every|each|all|the)\b/g, function(m, a, b, c){ return "Find "+c; }))+'</p>'+paperFig(ex), a = '<div><p><b>'+n+'.</b> ';
+  var q = '<div class="pq"><p class="q">'+n+'. '+md(ex.q.replace(/\b(Tap|Click)( on)? (every|each|all|the)\b/g, function(m, a, b, c){ return (ex.type === "tap" ? "Clap " : "Find ")+c; }).replace(/\bType\b/g, ex.type === "type" ? "Write" : "Type").replace(/\btype (?=the|it|in)/g, ex.type === "type" ? "write " : "type ").replace(/\s*\((?:romaji works too[^)]*)\)/, ""))+'</p>'+paperFig(ex)+paperMusic(ex), a = '<div><p><b>'+n+'.</b> ';
   if (ex.type === "mcq"){
     var idx = ex.fixed || ICA.labelOpts(ex) ? ex.options.map(function(o, i){ return i; }) : shuf(ex.options.length, ex.id), multi = ex.options.filter(function(o){ return o.ok; }).length > 1;
     if (multi) q += '<p><i>Choose all that apply.</i></p>';
-    q += '<ol class="letters">'+idx.map(function(i, k){ return "<li>☐ "+optMark(ex, i, k)+md(ex.options[i].t)+"</li>"; }).join("")+'</ol>';
+    q += '<ol class="letters'+(short(ex.options.map(function(o){ return o.t; }), 34) ? ' side' : '')+'">'+idx.map(function(i, k){ return "<li>☐ "+optMark(ex, i, k)+md(ex.options[i].t)+"</li>"; }).join("")+'</ol>';
     a += idx.filter(function(i){ return ex.options[i].ok; }).map(function(i){ return optName(ex, idx, i); }).join(", ")+'</p><ul>'+idx.map(function(i, k){ return "<li><b>"+optName(ex, idx, i)+" ("+(ex.options[i].ok ? "right" : "wrong")+").</b> "+md(ex.options[i].why||"")+"</li>"; }).join("")+'</ul>';
+  } else if (ex.type === "type" || ex.type === "ipa"){
+    var sl = ex.type === "ipa" ? "/" : "", ans = [].concat(ex.answer);
+    q += '<p>'+(sl ? "/ ______________________________ /" : "____________________________________")+'</p>';
+    a += '<b>'+ans.map(function(x){ return sl+md(String(x))+sl; }).join(" or ")+'</b></p>';
+  } else if (ex.type === "code"){
+    q += '<p><i>Copy it by hand, sign by sign. Then type it on your device.</i></p>'+ICA.blocks([{code:ex.code, lang:ex.lang}])+wl(String(ex.code).split("\n").length + 1);
+    a += 'Compare each sign with the question.</p>';
+  } else if (ex.type === "keys"){
+    var P = ex.piano, st = P.steps || [];
+    q += '<p><i>Write 1, 2, 3… on the keys, in the order you’d play them. If you have a piano or keyboard, play it too.</i></p>'+(st.length > 1 && !ex.score ? '<ol>'+st.map(function(s){ return "<li>"+md(s.ask)+"</li>"; }).join("")+'</ol>' : '')+'<div class="pfig keysfig">'+ICA.keysSVG({from:P.from, to:P.to, h:80, marks:(P.marks || []).reduce(function(m, k){ m[k] = "●"; return m; }, {})})+'</div>';
+    a += '<b>'+st.map(function(s){ return (s.ok || []).map(pitch).filter(function(x, i, l){ return l.indexOf(x) === i; }).join(" or "); }).join(", ")+'</b></p>';
+  } else if (ex.type === "tap"){
+    q += '<p><i>Count out loud, and clap or tap the rhythm on the table. Write the counts under the notes.</i></p>';
+    a += (ex.scoreAlt ? md(ex.scoreAlt) : "")+'</p>';
   } else if (ex.type === "sort"){
     var si = shuf(ex.items.length, ex.id);
-    q += '<p><i>Write the group for each: '+ex.buckets.map(function(b){ return "<b>"+md(b)+"</b>"; }).join(" · ")+'</i></p><ol>'+si.map(function(i){ return "<li>"+md(ex.items[i].t)+" → ____________________</li>"; }).join("")+'</ol>';
+    q += '<p><i>Write the group for each: '+ex.buckets.map(function(b){ return "<b>"+md(b)+"</b>"; }).join(" · ")+'</i></p><ol'+(short(ex.items.map(function(x){ return x.t; }), 16) ? ' class="side"' : '')+'>'+si.map(function(i){ return "<li>"+md(ex.items[i].t)+" → <u></u></li>"; }).join("")+'</ol>';
     a += '</p><ol>'+si.map(function(i){ return "<li><b>"+md(ex.items[i].t)+" → "+dot(md(ex.buckets[ex.items[i].b]))+"</b> "+md(ex.items[i].why||"")+"</li>"; }).join("")+'</ol>';
   } else if (ex.type === "order"){
     var oi = shuf(ex.items.length, ex.id); if (oi.every(function(v, i){ return v === i; })) oi.reverse();
@@ -134,30 +231,37 @@ function paperEx(n, ex){
     a += ex.items.map(function(it, i){ return L[oi.indexOf(i)]; }).join(", ")+'</p><ol>'+ex.items.map(function(it){ return "<li>"+md(it.t)+(it.why ? " — "+md(it.why) : "")+"</li>"; }).join("")+'</ol>';
   } else if (ex.type === "match"){
     var mi = shuf(ex.pairs.length, ex.id);
-    q += '<p><i>Write the matching letter.</i></p><ol>'+ex.pairs.map(function(p){ return "<li>"+md(p[0])+" → ______</li>"; }).join("")+'</ol><ol class="letters">'+mi.map(function(i, k){ return "<li><b>"+L[k]+".</b> "+md(ex.pairs[i][1])+"</li>"; }).join("")+'</ol>';
+    q += '<p><i>Write the matching letter.</i></p><div class="mt'+(short(ex.pairs.map(function(p){ return p[0]; }), 80) && short(ex.pairs.map(function(p){ return p[1]; }), 60) ? ' two2' : '')+'"><ol>'+ex.pairs.map(function(p){ return "<li>"+md(p[0])+" → <u class=\"sm\"></u></li>"; }).join("")+'</ol><ol class="letters">'+mi.map(function(i, k){ return "<li><b>"+L[k]+".</b> "+md(ex.pairs[i][1])+"</li>"; }).join("")+'</ol></div>';
     a += ex.pairs.map(function(p, i){ return (i+1)+"–"+L[mi.indexOf(i)]; }).join(" · ")+'</p><ol>'+ex.pairs.map(function(p){ return "<li><b>"+md(p[0])+" → "+dot(md(p[1]))+"</b> "+md(p[2]||"")+"</li>"; }).join("")+'</ol>';
   } else if (ex.type === "spot"){
     var segs = [], txt = ex.parts.map(function(p){ if (typeof p === "string") return md(p); segs.push(p); return '<span class="seg">'+md(p.t)+'<sup>'+segs.length+'</sup></span>'; }).join("");
-    q += '<p><i>Circle the number of every part that '+esc(ex.ask || "is a warning sign")+'.</i></p><div class="box">'+txt+'</div>';
+    q += '<p><i>Circle the number of every part that '+esc(ICA.askPhrase(ex.ask))+'.</i></p><div class="box">'+txt+'</div>';
     a += segs.map(function(s, i){ return s.flag ? i+1 : null; }).filter(Boolean).join(", ")+'</p><ol>'+segs.map(function(s){ return "<li><b>"+(s.flag ? "Yes: " : "Fine: ")+dot(md(s.t))+"</b> "+md(s.why||"")+"</li>"; }).join("")+'</ol>';
   } else if (ex.type === "explain"){
-    q += '<p><i>'+esc(ex.size || "Write 2–4 sentences.")+'</i></p><div class="lines" style="height:12em"></div>';
+    q += '<p><i>'+esc(ex.size || "Write 2–4 sentences.")+'</i></p>'+wl(6);
     a += '</p><p><b>A model answer:</b> '+md(ex.model)+'</p><ul>'+ex.points.map(function(x){ return "<li>☐ "+md(x)+"</li>"; }).join("")+'</ul>';
   } else if (ex.type === "number"){
     q += '<p>Answer: ____________ '+esc(ex.unit||"")+'</p>';
     a += esc(ex.answer)+" "+esc(ex.unit||"")+'</p><p>'+md(ex.why||"")+'</p>'+((ex.wrongs||[]).length ? "<ul>"+ex.wrongs.map(function(w){ return "<li><b>"+esc(w.v)+":</b> "+md(w.why)+"</li>"; }).join("")+"</ul>" : "");
   }
   if (ex.why && ex.type !== "number" && ex.type !== "order") a += '<p>'+md(ex.why)+'</p>';
+  a = a.replace(/^(<div><p><b>\d+\.<\/b> )<\/p><p>/, "$1").replace(/^<div><p><b>(\d+\.)<\/b> <\/p>/, '<div><p class="q">$1</p>');   /* no number alone on its line */
   return {q:q+'</div>', a:a+'</div>'};
 }
 function paperQuiz(n, qd){
   var idx = qd.fixed || ICA.labelOpts(qd) ? qd.options.map(function(o, i){ return i; }) : shuf(qd.options.length, qd.id), ri = idx.filter(function(i){ return qd.options[i].ok; })[0];
-  return {q:'<div><p class="q">'+n+'. '+md(qd.q)+'</p>'+paperFig(qd)+'<ol class="letters">'+idx.map(function(i, k){ return "<li>☐ "+optMark(qd, i, k)+md(qd.options[i].t)+"</li>"; }).join("")+'</ol></div>',
+  return {q:'<div class="pq"><p class="q">'+n+'. '+md(qd.q)+'</p>'+paperFig(qd)+'<ol class="letters'+(short(qd.options.map(function(o){ return o.t; }), 34) ? ' side' : '')+'">'+idx.map(function(i, k){ return "<li>☐ "+optMark(qd, i, k)+md(qd.options[i].t)+"</li>"; }).join("")+'</ol></div>',
           a:'<div><p><b>'+n+'. '+optName(qd, idx, ri)+'</b> — '+md(qd.options[ri].why||"")+(qd.why ? " "+md(qd.why) : "")+'</p></div>'};
 }
 
 /* ----- documents ----- */
-function head(title, sub){ return '<div class="meta">IT CHICK Academy · '+esc(sub)+'</div><h1>'+esc(title)+'</h1><div class="who"><span class="nm">Name <i></i></span><span class="dt">Date <i></i></span></div>'; }
+/* the head of every page: the chick, where it belongs, the title; name and date lines unless `plain` */
+function head(title, sub, plain){ return '<header>'+EMBLEM+'<div><span>'+esc(sub)+'</span><h1>'+esc(title)+'</h1></div></header>'+(plain ? '' : '<div class="who"><span class="nm">Name <i></i></span><span class="dt">Date <i></i></span></div>'); }
+function day(t){ var d = t ? new Date(t) : new Date(); return ["January","February","March","April","May","June","July","August","September","October","November","December"][d.getMonth()]+" "+d.getDate()+", "+d.getFullYear(); }   /* the learner's own day, not the UTC one */
+function where(l){ var u = ICA.unitById[l.unit]; return ICA.tracks[u.track].name+" · Unit "+u.n+" · Lesson "+l.n; }
+function nl(t){ return esc(t).replace(/\n/g, "<br>"); }
+function len(t){ return String(t).replace(/\[([^\[\]]+)\]\{[^}]*\}/g, "$1").replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, "$1").replace(/[*`]/g, "").length; }
+function short(list, n){ return list.every(function(x){ return len(x) <= n; }); }
 function bigIdeas(l){
   var out = [];
   l.learn.forEach(function(sec){
@@ -170,80 +274,156 @@ function bigIdeas(l){
 /* a table worth a cheat sheet: short cells (forms, patterns, shortcuts, mistakes), not paragraphs */
 function quickRef(rows){ var cells = [].concat.apply([], rows.slice(1)).map(function(c){ return String(c).replace(/\[([^\]]*)\]\{[^}]*\}/g, "$1").replace(/[*_`]/g, ""); }); var avg = cells.reduce(function(a, c){ return a + c.length; }, 0) / (cells.length || 1); return rows.length <= 14 && avg <= 34; }
 function ctable(rows){ return '<table class="ctable"><thead><tr>'+rows[0].map(function(c){ return "<th>"+md(String(c))+"</th>"; }).join("")+'</tr></thead><tbody>'+rows.slice(1).map(function(r){ return "<tr>"+r.map(function(c){ return "<td>"+md(String(c))+"</td>"; }).join("")+"</tr>"; }).join("")+'</tbody></table>'; }
-function docCheat(u){
-  var t = ICA.tracks[u.track], h = head("Unit "+u.n+": "+u.title, t.name+" · cheat sheet");
-  if (u.goals) h += '<h2>By the end you can</h2><ul>'+u.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul>';
-  u.lessons.forEach(function(l){
-    h += '<h2>'+l.n+'. '+esc(l.title)+'</h2>';
-    h += '<ul>'+bigIdeas(l).map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ul>';
-    l.learn.forEach(function(sec){ (sec.body || []).forEach(function(b){ if (b && b.table && b.table.length > 1 && quickRef(b.table)) h += '<h3>'+md(sec.h || "")+'</h3>'+ctable(b.table); }); });
-  });
-  var terms = Object.keys(ICA.terms).map(function(k){ return ICA.terms[k]; }).filter(function(x){ return x.unit === u.id; }).sort(function(a, b){ return a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1; });
-  /* key terms: the first sentence of each definition, in two tight columns (the full ones are in the Codex) */
-  if (terms.length) h += '<h2>Key terms</h2><dl class="two terms">'+terms.map(function(x){ var d = String(x.def || ""), m = d.match(/^.*?[.!?。](\s|$)/); return "<div><dt>"+md(x.term)+"</dt><dd>"+md(m ? m[0].trim() : d)+"</dd></div>"; }).join("")+'</dl><p class="meta">Full definitions: the Codex.</p>';
-  return h;
-}
 function docWorksheet(l){
-  var u = ICA.unitById[l.unit], h = head(l.title, "Unit "+u.n+" · worksheet"), qs = [], as = [];
-  if (l.read && l.read.length) h += '<p><b>Reading:</b> '+l.read.map(readWhere).join("; ")+'</p>';
-  (l.try||[]).forEach(function(ex, i){ var p = paperEx(i+1, ex); qs.push(p.q); as.push(p.a); });
-  return h+'<h2>Exercises</h2>'+qs.join("")+'<div class="answers"><h2>Answer key</h2>'+as.join("")+'</div>';
+  var h = head(l.title, where(l)+" · worksheet"), qs = [], as = [];
+  var all = l.try || [], list = all.map(forPaper).filter(Boolean), out = all.length - list.length;
+  list.forEach(function(ex, i){ var p = paperEx(i+1, ex); qs.push(p.q); as.push(p.a); });
+  if (!list.length) return h+'<p class="hearnote">Every exercise in this lesson needs sound. You’ll find them in the lesson, under <b>Try</b>.</p>';
+  if (out) qs.push('<p class="hearnote">'+(out === 1 ? "One more exercise needs" : out+" more exercises need")+' sound. You’ll find '+(out === 1 ? "it" : "them")+' in the lesson, under <b>Try</b>.</p>');
+  if (l.read && l.read.length) as.push('<div class="idea"><b>Want to read more?</b> '+l.read.map(readWhere).join("; ")+'</div>');
+  return h+qs.join("")+'<div class="answers"><h2>Answers</h2>'+as.join("")+'</div>';
 }
 function docQuiz(l, u){
-  var qs = l ? ICA.lessonBank(l.id) : ICA.checkpointQs(u.id);
-  var h = head(l ? l.title : "Checkpoint: "+u.title, (l ? "Unit "+ICA.unitById[l.unit].n : "Unit "+u.n)+" · quiz"), Q = [], A = [];
+  var qs = l ? ICA.lessonBank(l.id) : ICA.checkpointQs(u.id), Q = [], A = [];
   qs.forEach(function(qd, i){ var p = paperQuiz(i+1, qd); Q.push(p.q); A.push(p.a); });
-  return h+Q.join("")+'<div class="answers"><h2>Answers</h2>'+A.join("")+'</div>';
-}
-function docNotes(l){
-  var u = ICA.unitById[l.unit], a = l.apply || {tasks:[]}, h = head(l.title, "Unit "+u.n+" · notes pages");
-  h += '<p>'+md(a.intro||"")+'</p>';
-  a.tasks.forEach(function(tk, i){
-    h += '<h3>☐ '+(i+1)+'. '+md(tk.t)+'</h3>';
-    if (Array.isArray(tk.how)) h += '<ol>'+tk.how.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol>';
-    else if (tk.how){ [["win","Windows"],["mac","Mac"],["chromeos","Chromebook"],["phone","Phone or tablet"],["all","Any device"]].forEach(function(o){ if (tk.how[o[0]]) h += '<p><b>'+o[1]+'</b></p><ol>'+tk.how[o[0]].map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol>'; }); }
-    if (tk.app){ var nm = l.apps || (ICA.unitById[l.unit]||{}).apps || {}; [["ms","Microsoft 365"],["google","Google"],["libre","LibreOffice"],["apple","Apple"],["all","Any app"]].forEach(function(o){ if (tk.app[o[0]]) h += '<p><b>'+esc(nm[o[0]]||o[1])+'</b></p><ol>'+tk.app[o[0]].map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol>'; }); }
-    var saved = ((ICA.load().lessons[l.id] || {}).notes || {})[i];
-    if (tk.write) h += (typeof tk.write === "string" ? '<p><i>'+esc(tk.write)+'</i></p>' : '')+(saved ? '<div class="box mine">'+esc(saved).replace(/\n/g, "<br>")+'</div><div class="lines"></div>' : '<div class="lines"></div><div class="lines"></div>');
-  });
-  if (a.proof) h += '<div class="box"><b>Proof for yourself:</b> '+md(a.proof)+'</div>';
-  return h;
+  return head(l ? l.title : u.title, (l ? where(l)+" · quiz" : ICA.tracks[u.track].name+" · Unit "+u.n+" · checkpoint")).replace('<span class="dt">', '<span class="sc">Score <i></i> of '+qs.length+'</span><span class="dt">')+Q.join("")+'<div class="answers"><h2>Answers</h2>'+A.join("")+'</div>';
 }
 /* the learner's own work for one unit: Apply tasks done, notes written, self-checks and scores (Nov 2026) */
 function docPortfolio(u){
-  var st = ICA.load(), h = '<div class="meta">IT CHICK Academy · portfolio</div><h1>'+esc(ICA.tracks[u.track].name)+' · Unit '+u.n+': '+esc(u.title)+'</h1><p class="meta">Printed '+new Date().toISOString().slice(0, 10)+'</p>', any = false;
-  var SELF = ["Not yet", "Partly", "Yes"], cp = st.lessons[u.id+"-cp"];
+  var st = ICA.load(), SELF = ["Not yet", "Partly", "Yes"], cp = st.lessons[u.id+"-cp"], done = 0, body = "", rest = [];
   u.lessons.forEach(function(l){
     var s = st.lessons[l.id] || {}, a = l.apply || {tasks:[]}, notes = s.notes || {}, apply = s.apply || {};
-    h += '<h2>Lesson '+l.n+': '+esc(l.title)+'</h2><p class="meta">'+(s.done ? "Completed "+new Date(s.done).toISOString().slice(0, 10) : "Not completed yet")+(s.check ? " · Check: best "+s.check.best+" of "+s.check.of : "")+'</p>';
-    a.tasks.forEach(function(tk, i){
-      var n = notes[i]; if (apply[i] || n) any = true;
-      h += '<p>'+(apply[i] ? "☑" : "☐")+' '+md(tk.t)+'</p>'+(n ? '<div class="box mine">'+esc(n).replace(/\n/g, "<br>")+'</div>' : '');
-    });
-    if (a.proof) h += '<div class="box"><b>Proof for yourself:</b> '+md(a.proof)+'<br><b>My self-check:</b> '+(s.proof == null ? "not done" : SELF[s.proof])+'</div>';
+    var mine = a.tasks.map(function(tk, i){ return {t:tk.t, on:apply[i], n:notes[i]}; }).filter(function(x){ return x.on || x.n; });
+    if (s.done) done++;
+    if (!s.done && !mine.length && s.proof == null && !s.check){ rest.push(l); return; }
+    body += '<section class="turn"><h2>'+l.n+'. '+esc(l.title)+'</h2><p class="facts">'+[s.done ? "Finished on "+day(s.done) : "In progress", s.check ? "Check: "+s.check.best+" of "+s.check.of : "", a.proof && s.proof != null ? "Could I show this? "+SELF[s.proof] : ""].filter(Boolean).join(" · ")+'</p>'+
+      mine.map(function(x){ return '<div class="work"><h3>'+(x.on ? "☑" : "☐")+' '+md(x.t)+'</h3>'+(x.n ? '<div class="box mine">'+nl(x.n)+'</div>' : '')+'</div>'; }).join("")+(a.proof && mine.length ? '<p class="small"><b>Proof:</b> '+md(a.proof)+'</p>' : '')+'</section>';
   });
-  if (cp && cp.check) h += '<h2>Unit checkpoint</h2><p>Best score: '+cp.check.best+' of '+cp.check.of+'.</p>';
-  if (!any) h += '<p class="meta">Nothing written yet. Your notes from the Apply tasks appear here as you save them.</p>';
-  return h;
+  var h = head(u.title, ICA.tracks[u.track].name+" · Unit "+u.n+" · my portfolio", 1)+'<div class="who"><span class="nm">Name <i></i></span><span class="dt">'+day()+'</span></div>';
+  if (!body) return h+'<p>Your work in this unit will appear here: the notes that you write under Apply, the tasks that you check off, your self-checks and your scores.</p>';
+  h += '<div class="idea stats"><span><b>'+done+' of '+u.lessons.length+'</b> lessons finished</span>'+(cp && cp.check ? '<span><b>'+cp.check.best+' of '+cp.check.of+'</b> in the unit checkpoint</span>' : '')+'</div>'+body;
+  if (rest.length) h += '<p class="small"><b>Still to come:</b> '+rest.map(function(l){ return l.n+'. '+esc(l.title); }).join(" · ")+'</p>';
+  return h+'<section class="turn"><h2>Looking back</h2><div class="fill"><span><b>I’m proud of…</b><i></i></span>'+wl(1)+'</div><div class="fill"><span><b>I want to look at this again:</b><i></i></span>'+wl(1)+'</div></section>';
 }
 function docCapstone(c){
-  if (!c) return '<p class="meta">This course has no capstone project yet.</p>';
+  if (!c) return '<p>This course has no capstone project.</p>';
   var s = ICA.load().lessons[c.id] || {}, notes = s.notes || {}, apply = s.apply || {}, rub = s.rubric || {}, SELF = ["Not yet", "Partly", "Yes"];
-  var h = '<div class="meta">IT CHICK Academy · capstone record</div><h1>'+esc(ICA.tracks[c.track].name)+': '+esc(c.title)+'</h1><p class="meta">Printed '+new Date().toISOString().slice(0, 10)+(s.done ? ' · finished '+new Date(s.done).toISOString().slice(0, 10) : ' · in progress')+'</p>';
+  var h = head(c.title, ICA.tracks[c.track].name+" · capstone record", 1)+'<div class="who"><span class="nm">Name <i></i></span><span class="dt">'+(s.done ? 'Finished on '+day(s.done) : day())+'</span></div>';
   h += (c.brief || []).map(function(p){ return '<p>'+md(p)+'</p>'; }).join("");
-  if (c.deliver) h += '<div class="box"><b>What I set out to make:</b> '+md(c.deliver)+'</div>';
+  if (c.deliver) h += '<div class="idea"><b>What I set out to make</b> '+md(c.deliver)+'</div>';
   h += '<h2>Stages</h2>';
-  c.stages.forEach(function(st, i){ h += '<p>'+(apply[i] ? "☑" : "☐")+' <b>'+(i + 1)+'.</b> '+md(st.t)+'</p>'+(notes[i] ? '<div class="box mine">'+esc(notes[i]).replace(/\n/g, "<br>")+'</div>' : ''); });
-  h += '<h2>Rubric: my self-check</h2><table class="rub"><tr><th>Criterion</th><th>What good looks like</th><th>Me</th></tr>'+c.rubric.map(function(r, i){ return '<tr><td><b>'+md(r.c)+'</b></td><td>'+md(r.d)+'</td><td>'+(rub[i] == null ? "–" : SELF[rub[i]])+'</td></tr>'; }).join("")+'</table>';
-  return h;
+  c.stages.forEach(function(st, i){ h += '<section class="work"><h3>'+(apply[i] ? "☑" : "☐")+' '+(i + 1)+'. '+md(st.t)+'</h3>'+(notes[i] ? '<div class="box mine">'+nl(notes[i])+'</div>' : wl(2))+'</section>'; });
+  return h+'<h2>My self-check</h2><table class="rub"><tr><th>What to look at</th><th>What good looks like</th><th>Me</th></tr>'+c.rubric.map(function(r, i){ return '<tr><td><b>'+md(r.c)+'</b></td><td>'+md(r.d)+'</td><td>'+(rub[i] == null ? "☐ Not yet<br>☐ Partly<br>☐ Yes" : SELF[rub[i]])+'</td></tr>'; }).join("")+'</table>';
 }
 function docReading(u){
-  var h = head("Reading for Unit "+u.n+": "+u.title, ICA.tracks[u.track].name+" · reading checklist");
-  var books = {}; (u.read||[]).forEach(function(r){ books[r.book] = 1; });
+  var h = head("Reading: "+u.title, ICA.tracks[u.track].name+" · Unit "+u.n+" · reading checklist", 1), books = {}, RI = window.ICA_READIDX || {};
+  (u.read||[]).forEach(function(r){ books[r.book] = 1; });
   u.lessons.forEach(function(l){ (l.read||[]).forEach(function(r){ books[r.book] = 1; }); });
-  h += '<h2>Books</h2><ul>'+Object.keys(books).map(function(k){ var b = ICA.books[k]; return b ? "<li><b>"+esc(b.title)+"</b>, "+esc(b.by)+" ("+esc(b.ed)+"). "+esc(b.fmt)+". "+esc(b.url)+"</li>" : ""; }).join("")+'</ul>';
-  h += '<h2>Checklist</h2>';
-  u.lessons.forEach(function(l){ h += '<h3>Lesson '+l.n+': '+esc(l.title)+'</h3><ul class="letters">'+(l.read||[]).map(function(r){ return '<li class="check">☐ '+readWhere(r)+(r.note ? ' <i>'+md(r.note)+'</i>' : '')+'</li>'; }).join("")+'</ul>'; });
+  var ids = Object.keys(books).filter(function(k){ return ICA.books[k]; });
+  if (!ids.length) return h+'<p>This unit has no textbook reading: everything you need is in the lessons.</p>';
+  u.lessons.forEach(function(l){ if (!(l.read||[]).length) return; h += '<section class="pq"><h3>'+l.n+'. '+esc(l.title)+'</h3><ul class="letters">'+l.read.map(function(r){ return '<li class="check">☐ '+readWhere(r)+(r.note ? '<br><i>'+md(r.note)+'</i>' : '')+'</li>'; }).join("")+'</ul></section>'; });
+  return h+'<h2>Where to find the books</h2><ul>'+ids.map(function(k){ var b = ICA.books[k]; return '<li><b>'+esc(b.title)+'</b>, '+esc(b.by)+' ('+esc(b.ed)+'). '+(RI[k] ? 'Free in the Reader: it-chick.academy' : esc(b.url))+'</li>'; }).join("")+'</ul>';
+}
+
+/* ----- the cheat sheet: one or two real pages (Dec 2026) -----
+   Two columns a page. Every lesson gets its big idea; tables and key terms come in by priority until the pages are full.
+   182 x 245 mm fits on A4 and on US Letter with the margins of @page. */
+var PW = 688, PH = 912, CW = 334;   /* px at 96 dpi: the page and one column */
+var EMBLEM = '<img class="emb" src="../shared/brand/emblem.webp" alt="">';
+function firstSent(d){   /* up to the first full stop that ends a sentence: not after an initial ("W. Arthur Lewis") or a short form ("St.", "U.S.") */
+  d = String(d || ""); var re = /[.!?。][)”"]?(?=\s|$)/g, m;
+  while ((m = re.exec(d))){ var t = d.slice(0, m.index + m[0].length); if (!/(^|[\s(.])([A-Z]|Mr|Mrs|Ms|Dr|St|Prof|vs|etc|No|Mt|approx|c|e\.g|i\.e)\.$/.test(t)) return t.trim(); }
+  return d; }
+function cheatItems(u){
+  var out = [];
+  u.lessons.forEach(function(l){
+    var keys = [], tabs = [];
+    l.learn.forEach(function(sec){ var h = sec.h || ""; (sec.body || []).forEach(function(b){ if (!b) return; if (b.h) h = b.h; if (b.key) keys.push(b.key);
+      if (b.table && b.table.length > 2 && b.table.length <= 13 && quickRef(b.table) && !/your turn|check|answer|have ready|you.?ll (make|need)|expected|step \d|example|practice|round \d|card \d|master list|all the way through|a simple log/i.test(h) && !b.table[0].some(function(c){ return /^lessons?$|(cook|driver|baker|center|student|family|library|team)[’']s |^my /i.test(String(c)); })) tabs.push({h:h, t:b.table}); }); });
+    var kan = []; l.learn.forEach(function(sec){ (sec.body || []).forEach(function(b){ if (b && b.table && /^(new )?kanji$/i.test(b.table[0][0]) && /^meaning/i.test(b.table[0][1] || "")) b.table.slice(1).forEach(function(r){ kan.push('<span class="kj"><b>'+md(r[0])+'</b> '+md(String(r[1]).split(/[;,(]/)[0].trim())+'</span>'); }); }); });
+    if (kan.length > 5){ out.push({p:0, h:'<section><h3><b>'+l.n+'</b> '+esc(l.title)+'</h3><p>'+kan.join(" ")+'</p></section>'}); return; }
+    var idea = keys.length ? [keys[0]] : (l.goals || []).slice(0, 1).map(function(g){ return "☐ I can "+String(g).charAt(0).toLowerCase()+String(g).slice(1); });
+    out.push({p:0, h:'<section><h3><b>'+l.n+'</b> '+esc(l.title)+'</h3>'+idea.map(function(x){ return '<p>'+md(x)+'</p>'; }).join("")+'</section>'});
+    var hands = /hands-on|practice|project|repair/i.test(l.title) ? 2 : 0;   /* tables of a practice lesson only when there is room */
+    tabs.forEach(function(t, i){ out.push({p:i || hands ? 2 + i + hands : 1, h:'<section class="ct"><h4>'+md(t.h)+'</h4>'+ctable(t.t)+'</section>'}); });
+  });
+  var terms = Object.keys(ICA.terms).map(function(k){ return ICA.terms[k]; }).filter(function(x){ return x.unit === u.id; }).sort(function(a, b){ return a.term.toLowerCase() < b.term.toLowerCase() ? -1 : 1; });
+  var lists = u.lessons.map(function(l){ var r = []; l.learn.forEach(function(sec){ (sec.body || []).forEach(function(b){ if (b && b.terms) r = r.concat(b.terms); }); }); JSON.stringify(l.learn).replace(/\[\[([a-z0-9-]+)/g, function(m, id){ if (r.indexOf(id) < 0) r.push(id); }); return r; }), rank = {}, rk = 0;
+  for (var d = 0, more = true; more; d++){ more = false; lists.forEach(function(r){ if (d < r.length){ more = true; if (rank[r[d]] === undefined) rank[r[d]] = rk++; } }); }
+  if (terms.length) out.push({p:0, kt:1, h:'<h3 class="kt">Key terms</h3>'});
+  terms.forEach(function(x, i){ out.push({p:2, term:1, rank:rank[x.id] === undefined ? 9999 : rank[x.id], h:''+'<p class="tm"><b>'+md(x.term)+'</b> '+md(firstSent(x.def))+'</p>'}); });
+  return out;
+}
+function fitCheat(el, u){   /* short units get bigger type, as long as nothing is left out and no page is added */
+  var a = fitAt(el, u, 1); if (a.left) return;
+  [1.3, 1.2, 1.1].some(function(f){ var b = fitAt(el, u, f); return !b.left && b.pages === a.pages; }) || fitAt(el, u, 1);
+}
+function fitAt(el, u, size){
+  el.style.setProperty("--f", size);
+  var t = ICA.tracks[u.track], items = cheatItems(u), head = '<header>'+EMBLEM+'<div><h1>'+esc(u.title)+'</h1><span>'+esc(t.name)+' · Unit '+u.n+' · cheat sheet</span></div></header>', foot = '<footer>IT CHICK Academy · it-chick.academy · Full definitions: the Codex</footer>';
+  el.innerHTML = '<div class="psheet"><div class="col" style="flex:none;width:'+CW+'px"></div></div>';
+  var probe = el.querySelector(".col"), sheet = el.querySelector(".psheet");
+  items.forEach(function(x){ probe.innerHTML = '<div class="it">'+x.h+'</div>'; x.el = probe.firstChild.offsetHeight + 1; x.wide = probe.firstChild.scrollWidth > CW + 1; });
+  sheet.innerHTML = head; var top = sheet.firstChild.offsetHeight + 10; var room = PH - 28;   /* 26: the footer */
+  items = items.filter(function(x){ return !x.wide; }); var all = items.length;
+  function sum(l){ return l.reduce(function(a, x){ return a + x.el; }, 0); }
+  var full = 4 * room - 2 * top - 60, pick = items.filter(function(x){ return x.p === 0; }), used = sum(pick), terms = items.filter(function(x){ return x.term; }), keep = Math.min(sum(terms), full * .36);
+  items.filter(function(x){ return x.p === 1; }).forEach(function(x){ if (used + x.el + keep <= full){ pick.push(x); used += x.el; } });
+  terms.slice().sort(function(a, b){ return a.rank - b.rank; }).some(function(x){ if (used + x.el > full) return true; pick.push(x); used += x.el; });
+  var one = 2 * (room - top) - 20;
+  if (used > one) items.filter(function(x){ return x.p > 2; }).sort(function(a, b){ return a.p - b.p; }).forEach(function(x){ if (used + x.el <= full){ pick.push(x); used += x.el; } });
+  function lay(target){   /* fill the columns in order; null when something is left over */
+    var cols = [[]], c = 0, h = 0, n = used > one ? 4 : 2;
+    var list = items.filter(function(x){ return pick.indexOf(x) > -1; });
+    for (var i = 0; i < list.length; i++){ var cap = Math.min(target, room - (c < 2 ? top : 0)); if ((h + list[i].el + (list[i].kt ? 50 : 0)) > cap && h){ if (++c >= n) return null; cols.push([]); h = 0; cap = Math.min(target, room - (c < 2 ? top : 0)); if (list[i].el > cap && cap >= target) return null; } cols[c].push(list[i]); h += list[i].el; }
+    return cols;
+  }
+  function over(){ return ICA.$$(".col", el).some(function(c){ var x = c.lastElementChild; return x && x.offsetTop + x.offsetHeight > PH - 24; }); }
+  for (var ok = false; !ok && pick.length;){   /* lay out, look at the result, and leave out the least important part until it all fits */
+    var cols = null; for (var g = used / (used > one ? 4 : 2); g <= room + 12 && !cols; g += 12) cols = lay(g);
+    if (cols){
+      var pages = []; for (var i = 0; i < cols.length; i += 2) pages.push('<div class="psheet">'+(i ? '' : head)+'<div class="cols">'+[0, 1].map(function(k){ return '<div class="col">'+(cols[i + k] || []).map(function(x){ return '<div class="it">'+x.h+'</div>'; }).join("")+'</div>'; }).join("")+'</div>'+foot+'</div>');
+      el.innerHTML = pages.join(""); ok = !over(); }
+    if (!ok){ var drop = pick.pop(); used -= drop.el; }
+  }
+  function zoom(){ var w = el.clientWidth; if (w) el.style.setProperty("--z", Math.min(1, w / (PW + 30)).toFixed(4)); }   /* a phone shows the whole page, smaller */
+  zoom(); window.removeEventListener("resize", fitAt.z); window.addEventListener("resize", fitAt.z = zoom);
+  return {left:all - pick.length, pages:el.querySelectorAll(".psheet").length};
+}
+
+/* ----- the lesson sheet: "Your turn" and Apply on paper (Dec 2026) ----- */
+function turns(l){   /* the lesson's "Your turn" parts and their answers */
+  var T = [], A = [], skip = 0, cur = null;
+  function flush(){ if (!cur) return; var c = cur; cur = null; if (!c.b.length) return;
+    if (c.a){ A.push(c); return; }
+    if (/computer|internet|record/i.test(c.h) || c.b.some(function(b){ return b.lab || b.weblab || b.pylab || b.code !== undefined || b.hear || b.mix || b.piano || b.tap || b.listen; }) || (/\b(tap|click|press|double-click|type|install|in the app|web address|spreadsheet|slides?|Settings)\b/.test(JSON.stringify(c.b)) && !/\b(paper|by hand|draw|sketch|in your head|notebook)\b/i.test(JSON.stringify(c.b)))){ skip++; return; }
+    T.push(c); }
+  function open(h){ flush(); if (/^(check|answers?|model answers?)\b.*your turn|^(one way to answer|check your answer)/i.test(h)) cur = {h:h, a:1, b:[]}; else if (/^your turn/i.test(h)) cur = {h:h, b:[]}; }
+  l.learn.forEach(function(sec){ open(sec.h || ""); (sec.body || []).forEach(function(b){ if (b && b.h) open(b.h); else if (cur && b) cur.b.push(b); }); });
+  flush(); return {t:T, a:A, skip:skip};
+}
+function turnHtml(c){
+  var txt = JSON.stringify(c.b), draw = /\b(draw|sketch|doodle|floor plan)\b/i.test(txt), asked = false, h = '';
+  c.b.forEach(function(b){
+    var it = b.ol && b.ol.filter(function(x){ return /\?|^\W*(name|write|list|choose|give|explain|describe|find)\b/i.test(String(x)); }).length >= b.ol.length / 2;
+    if (it && !draw){ asked = true; h += '<ol class="ask">'+b.ol.map(function(x){ return '<li>'+md(x)+wl(b.ol.length > 6 ? 1 : 2)+'</li>'; }).join("")+'</ol>'; }
+    else h += ICA.blocks([b]);
+  });
+  return h+(draw ? '<div class="blank"><span>Draw here</span></div>'+wl(2) : asked ? '' : wl(/aloud|out loud/i.test(txt) && !/\bwrite\b/i.test(txt) ? 2 : 5));
+}
+function docLesson(l){
+  var u = ICA.unitById[l.unit], T = turns(l), a = l.apply || {tasks:[]}, os = ICA.load().settings.os, notes = (ICA.load().lessons[l.id] || {}).notes || {}, key = bigIdeas(l)[0];
+  var h = head(l.title, where(l));
+  if (key) h += '<div class="idea"><b>The big idea</b> '+md(key)+'</div>';
+  T.t.forEach(function(c){ var s = c.h.replace(/^your turn\s*\d*\s*[:·,]?\s*/i, "").replace(/^and .*/, ""); var nn = (c.h.match(/^your turn\s*(\d+)/i) || [])[1]; h += '<section class="turn"><h2>Your turn'+(nn && T.t.length > 1 ? ' '+nn : '')+(s ? ': '+md(s) : '')+'</h2>'+turnHtml(c)+'</section>'; });
+  if (T.skip) h += '<p class="hearnote">'+(T.skip === 1 ? "One “Your turn” task in this lesson needs" : T.skip+" “Your turn” tasks in this lesson need")+' your device: do '+(T.skip === 1 ? "it" : "them")+' in the app.</p>';
+  if (a.tasks.length){ h += '<h2>Try it in your world</h2>'+(a.intro ? '<p>'+md(a.intro)+'</p>' : '');
+    a.tasks.forEach(function(tk, i){
+      var how = tk.how, nm = "";
+      if (how && !Array.isArray(how)){ var k = how[os] ? os : how.all ? "all" : Object.keys(how)[0]; nm = k === "all" ? "" : ({win:"Windows", mac:"Mac", chromeos:"Chromebook", phone:"Phone or tablet"}[k] || ""); how = how[k]; }
+      h += '<section class="turn"><h3>☐ '+md(tk.t)+'</h3>'+(how ? (nm ? '<p><i>Steps for: '+nm+'</i></p>' : '')+'<ol>'+how.map(function(x){ return "<li>"+md(x)+"</li>"; }).join("")+'</ol>' : '')+(tk.app ? '<p><i>The steps for your app are in the lesson, under Apply.</i></p>' : '')+(tk.write ? fillIn(tk.write, notes[i]) : '')+'</section>'; }); }
+  if (a.proof) h += '<div class="idea"><b>Proof for yourself</b> '+md(a.proof)+'<p class="self">Could you show this now? <span>☐ Not yet</span><span>☐ Partly</span><span>☐ Yes</span></p></div>';
+  if (T.a.length) h += '<div class="answers"><h2>Compare your answers</h2>'+T.a.map(function(c){ return (T.a.length > 1 ? '<h3>'+md(c.h)+'</h3>' : '')+ICA.blocks(c.b); }).join("")+'</div>';
   return h;
 }
 
@@ -259,6 +439,7 @@ function bookOpts(RI, ids){
   return order.filter(function(t){ return by[t]; }).map(function(t){ return '<optgroup label="'+esc(ICA.tracks[t].name)+'">'+by[t].sort(byTitle).map(opt).join("")+'</optgroup>'; }).join("")+
     (rest.length ? '<optgroup label="More books">'+rest.sort(byTitle).map(opt).join("")+'</optgroup>' : '');
 }
+function kindBtn(k){ return '<button class="kind" data-kind="'+k[0]+'"><b>'+k[1]+'</b><span>'+k[2]+'</span></button>'; }
 function home(){
   setTitle("Printer");
   var st = ICA.load(), pk = st.settings.printPick || {};
@@ -269,8 +450,8 @@ function home(){
   app.innerHTML = '<div class="stack"><div><div class="eyebrow">Printer</div><h1>Printables</h1><p class="muted">Make a page to print or save as a PDF: study without a screen, or keep notes on paper.</p></div>'+
     '<div class="card stack pick"><span class="lb" id="subj-l">Subject</span><div class="tabs subj" role="tablist" aria-labelledby="subj-l">'+tids.map(function(t){ return '<button role="tab" data-track="'+t+'" aria-selected="'+(t === tid)+'">'+ICA.cic(t)+' '+esc(ICA.tracks[t].name)+'</button>'; }).join("")+'</div>'+
     '<label class="lb" for="unit">Unit</label><select id="unit"></select>'+
-    '<label class="lb" for="lesson">Lesson (for worksheets, quizzes and notes)</label><select id="lesson"></select></div>'+
-    '<div class="kinds">'+KINDS.map(function(k){ return '<button class="kind" data-kind="'+k[0]+'"><b>'+k[1]+'</b><span>'+k[2]+'</span></button>'; }).join("")+'</div>'+
+    '<label class="lb" for="lesson">Lesson</label><select id="lesson"></select></div>'+
+    '<h2>For this lesson</h2><div class="kinds">'+KINDS.filter(function(k){ return k[3]; }).map(kindBtn).join("")+'</div><h2>For the whole unit</h2><div class="kinds">'+KINDS.filter(function(k){ return !k[3]; }).map(kindBtn).join("")+'</div>'+
     (rbooks.length ? '<h2>Textbooks</h2><div class="card stack pick"><p class="small muted" style="margin:0">Free, openly licensed textbooks from the Reader, one chapter at a time, with the book’s credit on every copy.</p>'+
       '<label class="lb" for="rbook">Book</label><select id="rbook">'+bookOpts(RI, rbooks)+'</select>'+
       '<label class="lb" for="rch">Chapter</label><select id="rch"></select>'+
@@ -282,11 +463,13 @@ function home(){
     fillLessons();
   }
   function fillLessons(){ var u = ICA.unitById[us.value]; ls.innerHTML = u.lessons.map(function(l){ return '<option value="'+l.id+'">'+l.n+'. '+esc(l.title)+'</option>'; }).join("")+(u.checkpoint || u.cpCount ? '<option value="cp">Unit checkpoint (quiz only)</option>' : ''); if (pk.lesson && ls.querySelector('option[value="'+pk.lesson+'"]')) ls.value = pk.lesson; }
-  function remember(){ st.settings.printPick = pk = {track:tid, unit:us.value, lesson:ls.value}; ICA.save(); }
+  /* only choices that lead to a page: no capstone button without a capstone, no worksheet for a checkpoint */
+  function kinds(){ var cp = ls.value === "cp"; ICA.$$(".kind").forEach(function(b){ var k = b.getAttribute("data-kind"); b.hidden = (k === "capstone" && !ICA.capstones[tid]) || (cp && /^(worksheet|lesson)$/.test(k)); }); }
+  function remember(){ kinds(); st.settings.printPick = pk = {track:tid, unit:us.value, lesson:ls.value}; ICA.save(); }
   app.querySelector(".subj").addEventListener("click", function(e){ var b = e.target.closest("[data-track]"); if (!b) return; tid = b.getAttribute("data-track"); ICA.$$(".subj [data-track]").forEach(function(x){ x.setAttribute("aria-selected", x === b); }); pk = {}; fillUnits(); remember(); });
   us.addEventListener("change", function(){ pk.lesson = null; fillLessons(); remember(); });
   ls.addEventListener("change", remember);
-  fillUnits();
+  fillUnits(); kinds();
   var rb = document.getElementById("rbook"), rc = document.getElementById("rch"), rg = document.getElementById("rgo");
   if (rb){
     var fillCh = function(){ var B = RI[rb.value]; rc.innerHTML = (B.chs || []).map(function(t, i){ var n = B.chn ? B.chn[i] : i + 1; return '<option value="'+n+'">'+(n > 0 && n < 99 ? n+'. ' : '')+esc(t)+'</option>'; }).join(""); link(); };
@@ -294,6 +477,14 @@ function home(){
     rb.addEventListener("change", fillCh); rc.addEventListener("change", link); fillCh();
   }
 }
+var from = "";   /* the lesson or unit that a print button came from */
+function fromHash(){
+  var m = /^#(\w+)\/([a-z0-9-]+)$/.exec(location.hash), id = m && m[2], l = m && ICA.lessons[id], uid = l ? l.unit : m && ICA.unitById[id] ? id : "";
+  if (!uid || !KINDS.some(function(k){ return k[0] === m[1]; })) return false;
+  ICA.load().settings.printPick = {track:ICA.unitById[uid].track, unit:uid, lesson:l ? id : null}; ICA.save();
+  from = id; show(m[1], uid, l ? id : null); return true;
+}
+function backs(){ return '<div class="noprint row">'+(from ? '<a class="btn" href="../quests/index.html#'+from+'">'+(ICA.lessons[from] ? "← Back to the lesson" : "← Back to the unit")+'</a>' : '')+'<button class="btn" data-back>← All printables</button></div>'; }
 function show(kind, uid, lid){
   var tk = (ICA.unitById[uid] || {}).track, cap = kind === "capstone" && ICA.capstones[tk];
   ICA.need(cap ? [] : [uid], function(ok){
@@ -304,24 +495,27 @@ function show(kind, uid, lid){
 }
 function paper(kind, uid, lid){
   var u = ICA.unitById[uid], l = lid && lid !== "cp" ? ICA.lessons[lid] : null, html, name;
-  if (kind === "cheat"){ html = docCheat(u); name = "Cheat sheet"; }
+  if (kind === "cheat"){ html = ""; name = "Cheat sheet"; }
   else if (kind === "reading"){ html = docReading(u); name = "Reading checklist"; }
   else if (kind === "portfolio"){ html = docPortfolio(u); name = "My portfolio"; }
   else if (kind === "capstone"){ html = docCapstone(ICA.capstones[u.track]); name = "My capstone record"; }
   else if (kind === "quiz"){ html = docQuiz(l, u); name = "Quiz"; }
-  else { if (!l) l = u.lessons[0]; html = kind === "worksheet" ? docWorksheet(l) : docNotes(l); name = kind === "worksheet" ? "Worksheet" : "Notes pages"; }
+  else { if (!l) l = u.lessons[0]; html = kind === "worksheet" ? docWorksheet(l) : docLesson(l); name = kind === "worksheet" ? "Worksheet" : "Lesson sheet"; }
   setTitle(name);
-  app.innerHTML = '<div class="stack"><div class="noprint row"><button class="btn" data-back>← All printables</button></div><article class="paper" data-nosay>'+html+'</article><div class="printbar noprint"><button class="btn primary" data-print>🖨️ Print or save as PDF</button></div><p class="small muted noprint">Tip: in the print window, choose “Save as PDF” to keep a copy. If nothing opens, use your browser’s menu → Print.</p></div>';
+  app.innerHTML = '<div class="stack">'+backs()+'<article class="paper" data-nosay>'+html+'</article><div class="printbar noprint"><button class="btn primary" data-print>🖨️ Print or save as PDF</button></div><p class="small muted noprint">Tip: in the print window, choose “Save as PDF” to keep a copy. If nothing opens, use your browser’s menu → Print.</p></div>';
   window.scrollTo(0, 0);
+  var pp = app.querySelector(".paper");
+  if (kind === "cheat"){ pp.className = "paper sheets"; fitCheat(pp, u); if (document.fonts && document.fonts.status !== "loaded") document.fonts.ready.then(function(){ if (pp.isConnected) fitCheat(pp, u); }); }
+  if (window.ICAScore) ICA.$$(".mscore", pp).forEach(function(m){ ICAScore.draw(m); });
 }
 app.addEventListener("click", function(e){
   var t;
   if ((t = e.target.closest("[data-kind]"))){ show(t.getAttribute("data-kind"), document.getElementById("unit").value, document.getElementById("lesson").value); return; }
-  if (e.target.closest("[data-back]")){ home(); return; }
+  if (e.target.closest("[data-back]")){ from = ""; if (location.hash) history.replaceState(null, "", location.pathname+location.search); home(); return; }
   if (e.target.closest("[data-print]")){ try { window.print(); } catch(err){ ICA.toast("Printing isn’t available here."); } }
 });
 bar = ICA.topbar("Printer");
-ICA.loadPart("../", ["books", "capstones", "reader-index", "book-use", "audio-listen", "listen-credits"], function(){ home(); });
+ICA.loadPart("../", ["books", "capstones", "reader-index", "book-use", "audio-listen", "listen-credits"], function(){ if (!fromHash()) home(); });
 })();
 </script>
 </body>
