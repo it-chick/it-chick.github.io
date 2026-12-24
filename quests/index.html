@@ -23,17 +23,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=a1a48536">
+<link rel="stylesheet" href="../shared/style.css?v=14b45f47">
 <script src="../shared/catalog.js?v=2c42c13d"></script>
-<script src="../shared/engine.js?v=69f45fd9"></script>
+<script src="../shared/engine.js?v=e7e8f6ff"></script>
 <script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/music.js?v=88056df2"></script>
 <script src="../shared/score.js?v=1df73f9d"></script>
 <script src="../shared/theme.js?v=21bba96d"></script>
-<script src="../shared/prizes.js?v=9e990c7c"></script>
+<script src="../shared/prizes.js?v=aed7c666"></script>
 <link rel="stylesheet" href="../shared/adventure.css?v=4660c183">
 <script src="../shared/gamesystem.js?v=ed46f149"></script>
-<script src="../shared/advpick.js?v=84fac4a6"></script>
+<script src="../shared/advpick.js?v=a3410e8c"></script>
 <script src="../shared/advlink.js?v=b0824155"></script>
 <script src="props.js?v=5bc213e6"></script>
 <script src="../data/story.js?v=59e811eb"></script>
@@ -69,6 +69,7 @@
 .mytracks{gap:8px}
 .mytracks>.tgrp:first-child{margin-top:0}
 .goals{margin:0;padding-left:20px;color:var(--soft);font-size:.94em}
+#tries{scroll-margin-top:calc(132px + env(safe-area-inset-top,0px))}.trydone{margin:10px 0 0;font-size:1em;text-align:center;color:var(--soft,inherit)}
 .partnav{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:10;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line)}
 .sec{display:grid;gap:12px}
 .ostab{display:flex;gap:6px;flex-wrap:wrap}
@@ -516,7 +517,10 @@ function renderPart(l){
     /* first the choice: the game system (shared/advlink.js) or the normal questions. Once something is done, both are there */
     var game = window.AdvLink && AdvLink.panel(document.getElementById("trygame"), l, {done:s.tries, normal:done ? 0 : n, onNormal:function(){ all.hidden = false; var b = document.querySelector("#trygame [data-normal]"); if (b) b.remove(); all.scrollIntoView({block:"start"}); }, onEnd:function(){ all.hidden = false; }, onSolved:function(ex, first){ if (at[ex.id]) at[ex.id](first); }});
     if (game && !done) all.hidden = true;
-    (l.try||[]).forEach(function(ex){
+    /* what is still open comes first ("Practice (1 left)" used to show it at the very end); solved questions follow under a line of their own */
+    var isDone = function(x){ return s.tries[x.id]; }, some = done && done < n;
+    (some ? l.try.filter(function(x){ return !isDone(x); }).concat(l.try.filter(isDone)) : l.try||[]).forEach(function(ex, k){
+      if (some && k === n - done) box.insertAdjacentHTML("beforeend", '<h3 class="trydone">'+(done === 1 ? "You already solved this one" : "You already solved these")+'</h3>');
       var d = document.createElement("div"); box.appendChild(d);
       var solvedEx = function(first){ s.tries[ex.id] = first ? 1 : 2; ICA.save(); var c = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length; document.getElementById("trycount").textContent = c; if (c === n){ document.getElementById("trynav").innerHTML = nextPartBtn(l,"try"); maybeComplete(l); markTabs(l); } };
       ICA.exercise(d, ex, {onSolved:solvedEx});
@@ -711,7 +715,7 @@ app.addEventListener("click", function(e){
   var t;
   if ((t = e.target.closest("[data-part]"))){ curPart = t.getAttribute("data-part"); renderPart(ICA.lessons[location.hash.slice(1)]); window.scrollTo(0, 0); return; }
   if ((t = e.target.closest("[data-view]"))){ ICA.load().settings.learnView = t.getAttribute("data-view"); ICA.save(); var lv = ICA.lessons[location.hash.slice(1)]; if (lv) lesson(lv.id, "learn"); return; }
-  if ((t = e.target.closest("[data-go]"))){ curPart = t.getAttribute("data-go"); renderPart(ICA.lessons[location.hash.slice(1)]); window.scrollTo(0, 0); return; }
+  if ((t = e.target.closest("[data-go]"))){ curPart = t.getAttribute("data-go"); renderPart(ICA.lessons[location.hash.slice(1)]); window.scrollTo(0, 0); if (curPart === "try" && document.querySelector("#tries .trydone")) document.getElementById("tries").scrollIntoView({block:"start"}); return; }
   if (e.target.closest("[data-readdone]")){ var l = ICA.lessons[location.hash.slice(1)]; ICA.lessonState(l.id).learn = 1; ICA.save(); markTabs(l); curPart = "try"; renderPart(l); window.scrollTo(0,0); return; }
   if ((t = e.target.closest("[data-app]"))){ ICA.load().settings.app = t.getAttribute("data-app"); ICA.save(); renderPart(ICA.lessons[location.hash.slice(1)]); return; }
   if ((t = e.target.closest("[data-os]"))){ ICA.load().settings.os = t.getAttribute("data-os"); ICA.save(); renderPart(ICA.lessons[location.hash.slice(1)]); return; }

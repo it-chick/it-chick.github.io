@@ -13,14 +13,16 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=a1a48536">
+<link rel="stylesheet" href="../shared/style.css?v=14b45f47">
 <link rel="stylesheet" href="retro.css?v=15">
 <style>
 /* Which Came First?'s own bits on top of the retro shell (retro.css): the DROP button, the OLDER / NEWER strip and the rows on the results */
 .tl-drop{display:none}
 html.rg-playing .tl-drop:not([hidden]){display:grid;place-items:center;position:absolute;z-index:2;right:max(14px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));
-  width:92px;height:92px;border-radius:50%;border:3px solid #ffd65c;background:#3b2419;color:#ffd65c;font-family:var(--px);font-weight:700;font-size:17px;letter-spacing:.08em;
+  width:92px;height:92px;padding:0;border-radius:50%;border:3px solid #ffd65c;background:#3b2419;color:#ffd65c;font-family:var(--px);font-weight:700;font-size:16px;letter-spacing:.04em;text-indent:.04em;
   box-shadow:0 5px 0 #8c5c3e;touch-action:none;-webkit-tap-highlight-color:transparent;cursor:pointer;-webkit-user-select:none;user-select:none}
+/* the PLANT button is in the right corner: the words on the pad stay to the left of it */
+@media (pointer:coarse) and (max-aspect-ratio:10/11){html.rg-playing .rg-pad .lbl{right:112px}}
 html.rg-playing .tl-drop:active{transform:translateY(3px);box-shadow:0 2px 0 #8c5c3e}
 html.rg-playing .tl-drop:focus-visible{outline:3px solid #fffcf0;outline-offset:3px}
 /* phones only: with a mouse or on a wide screen, Space or a click drops */
@@ -53,13 +55,13 @@ html.rg-playing .tl-drop:focus-visible{outline:3px solid #fffcf0;outline-offset:
 /* after a touch, the canvas keeps focus for the keyboard but shows no ring (a keyboard user still sees it) */
 @media (pointer:coarse){#cv:focus-visible{outline:none}}
 </style>
-<script src="../shared/engine.js?v=69f45fd9"></script>
+<script src="../shared/engine.js?v=e7e8f6ff"></script>
 <script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/chipmusic.js?v=d84564c9"></script>
 <script src="../shared/chipmusic-styles.js?v=fe626da7"></script>
-<script src="../shared/arcadefx.js?v=8e0bc028"></script>
+<script src="../shared/arcadefx.js?v=790729b7"></script>
 <script src="../shared/chickpix.js?v=e4fbe962"></script>
-<script src="../shared/prizes.js?v=9e990c7c"></script>
+<script src="../shared/prizes.js?v=aed7c666"></script>
 <script src="retro.js?v=15"></script>
 <script src="../data/arcade-timeline.js?v=02a34df1"></script>
 <script src="timeline.js?v=10"></script>

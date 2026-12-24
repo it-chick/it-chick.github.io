@@ -20,9 +20,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=a1a48536">
+<link rel="stylesheet" href="../shared/style.css?v=14b45f47">
 <script src="../shared/catalog.js?v=2c42c13d"></script>
-<script src="../shared/engine.js?v=69f45fd9"></script>
+<script src="../shared/engine.js?v=e7e8f6ff"></script>
 <script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/music.js?v=88056df2"></script>
 <script src="../shared/score.js?v=1df73f9d"></script>
@@ -30,23 +30,20 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=21bba96d"></script>
 <script src="../shared/chipmusic.js?v=d84564c9"></script>
-<script src="../shared/arcadefx.js?v=8e0bc028"></script>
+<script src="../shared/arcadefx.js?v=790729b7"></script>
 <script src="../shared/chickpix.js?v=e4fbe962"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="prizes.css?v=1">
 <script src="../shared/mosaics.js?v=f8aa0612"></script>
 <script src="../shared/gamesystem.js?v=ed46f149"></script>
-<script src="../shared/prizes.js?v=9e990c7c"></script>
+<script src="../shared/prizes.js?v=aed7c666"></script>
 <script src="../shared/critters.js?v=8bd15ed1"></script>
 <script src="../shared/arcadebank.js?v=589c0b70"></script>
 <script src="../data/arcade-bank.js?v=346e7b13"></script>
 <script src="lesson-scenes.js?v=173d3e54"></script>
 <script src="scenes/practice.js?v=a3eca6b4"></script>
 <script src="scenes/cards.js?v=7a8d25da"></script>
-<script src="scenes/blitz.js?v=1286be03"></script>
 <script src="scenes/survival.js?v=c162e227"></script>
-<script src="scenes/boss.js?v=d4a7d8bd"></script>
-<script src="scenes/mix.js?v=a2e69761"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Your lessons, Skill games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -148,7 +145,11 @@
 @media (max-width:599px){.lgrid > :last-child:nth-child(odd){grid-column:1/-1}}
 @media (min-width:600px){.jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.kgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media (min-width:600px){.learn .lgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:600px){.les .kgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}   /* seven lesson games: 4 + 3 */
+@media (min-width:600px){.les .kgrid{grid-template-columns:repeat(4,minmax(0,1fr))}.les .lggrid{grid-template-columns:repeat(5,minmax(0,1fr))}}   /* ten tiles: 5 + 5; four quiz games */
+/* Surprise me: the tenth tile on a wide screen, a slim bar without a picture on a phone (owner, 24 Dec 2026, 21:51: it took too much space) */
+@media (max-width:599px){.lggrid>.gc:last-child{grid-column:1/-1;display:grid;grid-template:". nm hi" ". sub hi" / minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:0 10px;padding:7px 12px;min-height:58px}
+  .lggrid>.gc:last-child .pic{display:none} .lggrid>.gc:last-child .nm{grid-area:nm;align-self:end} .lggrid>.gc:last-child .sub{grid-area:sub;align-self:start} .lggrid>.gc:last-child .hi{grid-area:hi;align-self:center;justify-self:end;margin:0}}
+.arc .quizh{margin-top:20px}.quizh h3{margin:0;font-family:var(--pixel);font-weight:700;font-size:.95em;color:var(--hInk)}
 @media (min-width:760px){.learn .lgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}   /* four skill games: 2 x 2, or one row */
 .gc{-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;position:relative;min-width:0;padding:0;margin:0;font:inherit;text-align:left;text-decoration:none;color:var(--hInk);background:var(--hCream);border:3px solid var(--hEdge);border-radius:10px;cursor:pointer;box-shadow:0 4px 0 var(--hEdge);transition:transform .08s,box-shadow .08s}
 .gc:hover,.gc:focus-visible{transform:translateY(-2px);box-shadow:0 6px 0 var(--hEdge)}
@@ -283,9 +284,6 @@ body:has(.crt.scn) .topbar{position:static}
 @media (max-width:599px){.crt.scn #qb .ex{font-size:.96em}}
 .rt-sign.pst{padding:0;overflow:hidden;height:176px;line-height:0}
 .rt-sign.pst canvas{display:block;image-rendering:pixelated}
-.crt.scn .bossline{display:flex;align-items:center;gap:10px;padding:0 12px 7px}
-.crt.scn .bossline .bname{color:#ffd65c;flex:none;max-width:72%;text-align:left;font-size:clamp(9.5px,2.75vw,13px);letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.crt.scn .bossline .hpbar{flex:1;width:auto;height:12px;background:#1a0f0a;border-color:#6b4a36}
 /* results */
 .res{justify-items:center;text-align:center;min-height:0}
 .res .rt{font-family:var(--pixel);font-size:.82em;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
@@ -455,15 +453,7 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .bname{text-transform:uppercase;font-family:var(--pixel);font-weight:700;font-size:.82em;letter-spacing:.06em;color:var(--gR);text-align:center}
 .bossbox{width:150px;height:130px;animation:bob 2.4s ease-in-out infinite}
 .bsvg{width:96px;height:72px;display:block;image-rendering:pixelated}
-.hpbar{width:min(260px,90%);height:14px;background:var(--scr);border:2px solid var(--ink);overflow:hidden}
-.hpbar i{display:block;height:100%;background:repeating-linear-gradient(90deg,var(--gR) 0 8px,color-mix(in srgb,var(--gR) 75%,#fff) 8px 10px);transition:width .35s}
 .bosses{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.bosspick{display:grid;gap:6px;justify-items:center;text-align:center;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:10px;font:inherit;color:var(--ink);cursor:pointer}
-.bosspick .bsvg{background:#a9d18e;border-radius:6px}
-.bosspick>span{display:grid;gap:2px}
-.bosspick.won{border-color:var(--gold);background:var(--goldTint)}
-.badgewin{display:flex;gap:10px;align-items:center;max-width:380px;text-align:left}
-.badgewin .bsvg{flex:none;background:#a9d18e;border-radius:6px}
 .shelfrow{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .minib svg{width:30px;height:26px;display:block}
 .kstage{gap:4px}
@@ -591,17 +581,6 @@ body.bbOpen{overflow:hidden}
 .rt-opts .btn{background:#2b1a12;color:#fbf3e2;border:2px solid #6b4a36;font-family:"VT323",monospace;font-size:22px}
 .rt-opts .rg-hint,.rt-opts .small,.rt-opts p{color:#e6d7bf;font-family:"VT323",monospace;font-size:20px;line-height:1.15}
 .rt-opts .rt-done{align-self:center;width:min(100%,240px);min-height:50px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--pixel);font-weight:700;font-size:20px;letter-spacing:.14em;cursor:pointer;box-shadow:inset 0 -6px 0 #ecaa3e,0 4px 0 #000;text-transform:uppercase}
-.rt-list{width:100%;display:grid;gap:10px;color:#fbf3e2}
-.rt-list>p,.rt-list .small,.rt-list .muted{color:#e6d7bf !important;font-family:"VT323",monospace;font-size:20px;line-height:1.15;margin:0}
-.rt-list .card,.rt-list .setup{background:transparent;border:0;box-shadow:none;padding:0;color:#fbf3e2}
-.rt-list .sg>b{font-family:var(--pixel);font-weight:700;font-size:12px;letter-spacing:.1em;color:#c9b08c;text-transform:uppercase}
-.rt-list .btn,.rt-list details.bgroup>summary{background:#fbf5ea;color:#2e1d15;border:3px solid #3b2419;border-radius:6px;box-shadow:0 3px 0 #1a0f0a;min-height:48px}
-.rt-list details.bgroup{background:transparent;border:0;margin:0}
-.rt-list details.bgroup>summary .small{color:#6b5444 !important;font-family:inherit;font-size:.85em}
-.rt-list .bosspick{background:#2b1a12;color:#fbf3e2;border:2px solid #6b4a36;border-radius:8px}
-.rt-list .bosspick .small{color:#d8c4a6 !important;font-family:inherit;font-size:.85em}
-.rt-list .bosspick.won{border-color:#efcd6e}
-.rt-list label.chk{color:#fbf3e2}
 .rt button:focus-visible{outline:3px solid #7cc4c2;outline-offset:2px}
 .rt.optsOpen{min-height:520px}
 </style>
@@ -613,7 +592,7 @@ body.bbOpen{overflow:hidden}
 var esc = ICA.esc, md = ICA.md, app = document.getElementById("app"), bar;
 var BOX_DAYS = [0, 1, 3, 7, 14, 30, 60, 120], DAY = 86400000;   /* 60 and 120 added Nov 2026: long-term review */
 var picked = null, timerId = null, cur = {s:"home"}, paused = false, openD = null;
-var LESSON = ["practice","cards","blitz","survival"];
+var LESSON = ["practice","cards","survival"];
 
 function setTitle(t){ document.title = t === "Arcade" ? "Arcade · IT CHICK Academy" : t + " · Arcade"; bar.querySelector(".title").textContent = t; barCtl(false); }
 function unitsWithQs(){ return ICA.units.filter(function(u){ return ICA.bank.some(function(q){ return q.unit === u.id; }); }); }
@@ -646,7 +625,6 @@ function render(s){
   if (GAMES[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return withData(function(){ setup(s.g); }); }
   if (G2[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return withData2(G2[s.g].data, function(){ setup2(s.g); }); }
   if (LSET[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return setupL(s.g); }
-  if (s.g === "boss" || s.g === "mix"){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return s.g === "boss" ? bossPick() : mixPick(); }
   replace({s:"home"}); home();
 }
 var pendingPop = null;
@@ -702,7 +680,6 @@ var ART = {
   chick:'<path d="M24 20 L11 34 L24 48" class="S"/><path d="M96 20 L109 34 L96 48" class="S"/><path d="M60 21 v-7 M55 22 l-3 -5" style="fill:none;stroke:#3b2419;stroke-width:2.5;stroke-linecap:round"/><ellipse cx="60" cy="37" rx="19" ry="17" style="fill:#ffd65c;stroke:#3b2419;stroke-width:2"/><circle cx="53" cy="33" r="2.4" style="fill:#3b2419"/><circle cx="67" cy="33" r="2.4" style="fill:#3b2419"/><path d="M56 39 h8 l-4 5 z" style="fill:#f28434"/><path d="M50 62 h6 M64 62 h6" style="fill:none;stroke:#f28434;stroke-width:2.5;stroke-linecap:round"/><g class="mv idle"><path d="M84 60 h14 m-5 -4 l5 4 -5 4" class="S"/></g><circle cx="16" cy="60" r="2.5" class="G idle"/>',
   practice:'<circle cx="44" cy="38" r="25" class="A"/><circle cx="44" cy="38" r="18" class="P"/><circle cx="44" cy="38" r="11" class="A"/><circle cx="44" cy="38" r="4.5" class="P"/><g class="mv"><g transform="translate(44 38) rotate(-32)"><path d="M8 0 H50" class="S" style="stroke:var(--ink);stroke-width:3"/><path d="M0 0 L11 -5.5 L11 5.5 Z" class="K"/><path d="M41 0 L52 0 L59 -8 L48 -8 Z M41 0 L52 0 L59 8 L48 8 Z" class="G" style="stroke:var(--panel);stroke-width:1"/></g></g><circle cx="100" cy="54" r="2.5" class="G idle"/><circle cx="16" cy="12" r="3" class="G idle"/>',
   cards:'<rect x="30" y="14" width="40" height="46" rx="6" class="O" transform="rotate(-14 50 37)"/><rect x="44" y="11" width="40" height="46" rx="6" class="O" transform="rotate(-3 64 34)"/><g class="mv"><g transform="rotate(9 76 33)"><rect x="56" y="10" width="40" height="46" rx="6" class="A"/><text x="76" y="33" text-anchor="middle" dominant-baseline="central" font-size="26" class="P">?</text></g></g><path d="M18 22 l4 4 M22 22 l-4 4" class="S idle"/>',
-  blitz:'<circle cx="46" cy="38" r="22" class="O"/><rect x="41" y="8" width="10" height="7" rx="2" class="A"/><path d="M46 38 L46 24 M46 38 L56 44" class="S" style="stroke:var(--ink)"/><g class="mv idle"><path d="M84 4 L68 34 H80 L72 62 L98 26 H85 L93 4 Z" class="G" style="stroke:var(--panel);stroke-width:2"/></g>',
   survival:'<g transform="translate(-6 0)"><g class="idle"><path d="M14 30 C14 20 28 18 30 28 C32 18 46 20 46 30 C46 42 30 50 30 56 C30 50 14 42 14 30 Z" class="R"/></g><path d="M44 26 C44 16 58 14 60 24 C62 14 76 16 76 26 C76 38 60 46 60 52 C60 46 44 38 44 26 Z" class="R"/><g class="mv"><path d="M74 30 C74 20 88 18 90 28 C92 18 106 20 106 30 C106 42 90 50 90 56 C90 50 74 42 74 30 Z" class="O" style="stroke:var(--rose)"/></g></g>',
   sprint:'<path d="M10 24 H30 M6 34 H26 M12 44 H28" class="S idle"/><g class="mv"><rect x="36" y="8" width="58" height="44" rx="12" class="A"/><path d="M50 50 L46 62 L60 51 Z" class="A"/><text x="65" y="30" text-anchor="middle" dominant-baseline="central" font-size="28" class="P" lang="ja">語</text></g><circle cx="102" cy="50" r="3" class="G"/><circle cx="108" cy="40" r="2" class="G"/>',
   match:'<g transform="translate(-5 0)"><g class="mv"><rect x="10" y="14" width="42" height="42" rx="9" class="A"/><text x="31" y="35" text-anchor="middle" dominant-baseline="central" font-size="27" class="P" lang="ja">字</text></g><path d="M56 35 H64 M61 31.5 L64.5 35 L61 38.5" class="S" style="stroke:var(--soft);stroke-width:2.5"/><rect x="69" y="8" width="34" height="14" rx="7" class="O" style="stroke:var(--line)"/><path d="M77 15 H95" class="S" style="stroke:var(--line);stroke-width:3"/><rect x="69" y="28" width="34" height="14" rx="7" class="O" style="stroke:var(--ok);fill:var(--okTint)"/><text x="81" y="35" text-anchor="middle" dominant-baseline="central" font-size="10.5" class="K" lang="ja">じ</text><circle cx="95" cy="35" r="5" style="fill:var(--ok)"/><path d="M92.6 35.1 L94.4 36.9 L97.6 33.4" class="S" style="stroke:var(--panel);stroke-width:1.6"/><rect x="69" y="48" width="34" height="14" rx="7" class="O" style="stroke:var(--line)"/><path d="M77 55 H95" class="S" style="stroke:var(--line);stroke-width:3"/></g>',
@@ -1077,6 +1054,8 @@ var T_ICON = {code: ["............", "............", "...+....+...", "..+....+.+
 function tpal(o){ var p = {}, k; for (k in T_BASE) p[k] = T_BASE[k]; for (k in o) p[k] = o[k]; return p; }
 /* a pixel grid mirrored left to right (the fox comes in from the right, as in Kana Keys) */
 function tgridR(CP, rows, X, Y, pal){ rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var col = pal[r[i]]; if (col) CP.px(X + r.length - 1 - i, Y + j, 1, 1, col); } }); }
+function tcr(CP, x, n, X, Y, still, flip){ if (window.Critters) Critters.draw(x, n, "rest", 0, X, Y, {f: 0, shadow: !still, flip: !!flip}); CP.use(x); }
+function tfence(CP, W, Y){ var K = CP.C.K; CP.px(0, Y + 3, W, 4, K); CP.px(0, Y + 4, W, 2, "#c08a5c"); for (var X = 3; X < W; X += 9){ CP.px(X - 1, Y, 5, 11, K); CP.px(X, Y + 1, 3, 9, "#dcae7c"); } }
 function tchick(CP, x, X, Y, spr){ CP.shadow(X + 10, Y + 19, 7, 1); worn(x, spr || CP.sprites().chick, X, Y); }
 /* Kana Keys' and Particle Pop's day: the sky from blue to pale in steps, two hills, the grass; path: Kana Keys' dirt path */
 function tday(CP, W, gy, path){
@@ -1138,28 +1117,28 @@ var TPIC = {
   coop: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 15, W, TH - 15, "#efe2c4"); CP.px(0, 15, W, 1, "#c9a27a"); CP.px(0, 16, W, 1, "#dcc49a");
     for (var X = 4; X < W; X += 11) CP.px(X, 19 + (X * 5) % 7, 2, 1, "#fff8e4");
     lcoop(CP, x0 - 3, 0, "A", "#ffd65c"); lcoop(CP, x0 + 30, 0, "B", CP.C.W); tchick(CP, x, x0 + 11, 7, CP.sprites().happy); },
-  /* Lesson games: Scout and the chick at the pen's fence */
-  lgames: function(CP, x, W, x0){ lgrass(CP, W); var K = CP.C.K; CP.px(0, 4, W, 4, K); CP.px(0, 5, W, 2, "#c08a5c"); for (var X = 3; X < W; X += 9){ CP.px(X - 1, 0, 5, 12, K); CP.px(X, 1, 3, 10, "#dcae7c"); } if (window.Critters) Critters.draw(x, "collie", "rest", 0, x0 + 9, 26, {f: 0}); CP.use(x); tchick(CP, x, x0 + 24, 6, CP.sprites().happy); },
+  /* the lesson games */
+  "lg-any": function(CP, x, W, x0){ lgrass(CP, W); var K = CP.C.K; CP.px(0, 4, W, 4, K); CP.px(0, 5, W, 2, "#c08a5c"); for (var X = 3; X < W; X += 9){ CP.px(X - 1, 0, 5, 12, K); CP.px(X, 1, 3, 10, "#dcae7c"); } tcr(CP, x, "sheep", x0 + 33, 27); tchick(CP, x, x0 - 2, 7, CP.sprites().happy); pword(CP, "?", x0 + 19, 4, "#ffd65c"); },
+  "lg-chicks": function(CP, x, W, x0){ lgrass(CP, W); tfence(CP, W, 2); tcr(CP, x, "collie", x0 + 9, 26); tcr(CP, x, "baby0", x0 + 28, 22); tcr(CP, x, "baby2", x0 + 40, 27); },
+  "lg-swing": function(CP, x, W, x0){ lgrass(CP, W); var K = CP.C.K, i; tfence(CP, W, 3); CP.px(x0 + 13, 3, 22, 13, "#a9d18e"); CP.px(x0 + 12, 1, 4, 17, K); CP.px(x0 + 13, 2, 2, 15, "#8c5c3e"); CP.px(x0 + 16, 5, 19, 11, K); CP.px(x0 + 17, 6, 17, 9, "#d9644a"); CP.px(x0 + 17, 9, 17, 3, "#a9d18e"); for (i = 0; i < 17; i++) CP.px(x0 + 17 + i, 6 + (i >> 1), 1, 1, "#fffcf0"); tchick(CP, x, x0 - 7, 8); tcr(CP, x, "corgi", x0 + 36, 27); },
+  "lg-post": function(CP, x, W, x0){ lgrass(CP, W); var K = CP.C.K, i; CP.px(0, 21, W, 7, "#e6ca85"); CP.px(x0 + 17, 7, 24, 15, K); CP.px(x0 + 18, 8, 22, 13, "#fff1d6"); for (i = 0; i < 8; i++){ CP.px(x0 + 14 + i, 7 - i, 30 - i * 2, 1, K); CP.px(x0 + 15 + i, 7 - i, 28 - i * 2, 1, i % 3 === 2 ? "#b84a34" : "#d9644a"); } CP.px(x0 + 21, 12, 6, 9, "#8c5c3e"); CP.px(x0 + 30, 12, 7, 5, K); CP.px(x0 + 31, 13, 5, 3, "#a6daf3"); tchick(CP, x, x0 - 7, 7, CP.sprites().happy); CP.px(x0 + 9, 18, 10, 9, K); CP.px(x0 + 10, 19, 8, 7, "#c98f5c"); CP.px(x0 + 13, 19, 2, 7, "#e0503a"); CP.px(x0 + 10, 22, 8, 1, "#e0503a"); },
+  "lg-cave": function(CP, x, W, x0){ var i; CP.px(0, 0, W, 28, "#2a2a48"); for (i = 0; i < 26; i++) CP.px((i * 47) % W, (i * 13) % 27, 4, 3, i % 2 ? "#33335a" : "#23233e"); x.globalAlpha = .28; CP.blob(x0 + 20, 17, 23, 13, "#ffd65c"); CP.blob(x0 + 20, 17, 15, 9, "#ffd65c"); x.globalAlpha = 1; tcr(CP, x, "owl", x0 + 34, 27); tchick(CP, x, x0 - 3, 7); LessonScenes.P.use(x, CP); LessonScenes.P.lantern(x0 + 20, 3, true); },
+  "lg-bridge": function(CP, x, W, x0){ var K = CP.C.K, i; CP.px(0, 0, W, 28, "#4f9ec4"); for (i = 0; i < 12; i++) CP.px((i * 37) % W, (i * 11) % 26, 6, 1, "#8fd0f0"); [2, 11, 20].forEach(function(y, j){ CP.px(x0 - 5 + (j === 2 ? 0 : 0), y - 1, 27, 9, K); CP.px(x0 - 4, y, 25, 7, "#c08a5c"); CP.px(x0 - 4, y, 25, 1, "#dcae7c"); }); tchick(CP, x, x0 - 2, 3); tcr(CP, x, "beaver", x0 + 35, 27); },
+  "lg-train": function(CP, x, W, x0){ var K = CP.C.K; tday(CP, W, 17, 22); CP.px(0, 25, W, 1, K); for (var X = 1; X < W; X += 5) CP.px(X, 26, 3, 2, "#8c5c3e");
+    CP.px(x0 + 21, 9, 20, 14, K); CP.px(x0 + 22, 15, 18, 7, "#4f8f7a"); CP.px(x0 + 22, 15, 18, 1, "#7fbfa8"); CP.px(x0 + 22, 3, 10, 13, K); CP.px(x0 + 23, 4, 8, 11, "#4f8f7a"); CP.px(x0 + 24, 7, 6, 5, "#ffe07a"); CP.px(x0 + 21, 2, 12, 2, "#c0503c"); CP.px(x0 + 34, 6, 5, 9, K); CP.px(x0 + 35, 7, 3, 8, "#4a4a5e"); CP.blob(x0 + 39, 2, 3, 2, "#fffcf4");
+    CP.px(x0 - 7, 14, 26, 9, K); CP.px(x0 - 6, 15, 24, 7, "#c0503c"); tcr(CP, x, "rabbit", x0 + 6, 17, true); CP.px(x0 - 7, 14, 26, 9, K); CP.px(x0 - 6, 15, 24, 7, "#d9644a"); CP.px(x0 - 6, 15, 24, 1, "#f0927c"); [-2, 13, 26, 36].forEach(function(q){ CP.blob(x0 + q, 23, 3, 3, K); CP.blob(x0 + q, 23, 2, 2, "#ffd65c"); }); },
+  "lg-paws": function(CP, x, W, x0){ lgrass(CP, W); var K = CP.C.K; CP.px(0, 15, W, 13, "#e6ca85"); CP.px(0, 15, W, 1, "#c9a868"); [[2, 21], [9, 24], [16, 20]].forEach(function(q){ var X = x0 + q[0] - 6, Y = q[1]; CP.px(X, Y, 3, 2, "#8c5c3e"); CP.px(X - 1, Y - 2, 1, 1, "#8c5c3e"); CP.px(X + 1, Y - 2, 1, 1, "#8c5c3e"); CP.px(X + 3, Y - 2, 1, 1, "#8c5c3e"); }); CP.px(x0 + 3, 8, 3, 9, K); CP.px(x0 - 5, 1, 19, 10, K); CP.px(x0 - 4, 2, 17, 8, "#c98f5c"); CP.px(x0 - 2, 4, 13, 1, "#5a3826"); CP.px(x0 - 2, 7, 9, 1, "#5a3826"); tcr(CP, x, "dachshund", x0 + 30, 26, false, true); },
+  "lg-scale": function(CP, x, W, x0){ tday(CP, W, 18, 24); var K = CP.C.K, i; CP.blob(x0 + 32, 7, 9, 7, "#d9644a", K); CP.blob(x0 + 32, 7, 6, 5, "#fffcf4"); for (i = 0; i < 4; i++) CP.px(x0 + 32 + i, 7 - i, 1, 1, "#c0302a"); CP.px(x0 + 31, 6, 2, 2, K); CP.px(x0 + 24, 20, 17, 7, K); CP.px(x0 + 25, 21, 15, 5, "#c98f5c"); LessonScenes.P.use(x, CP); LessonScenes.P.apple(x0 + 28, 18); LessonScenes.P.apple(x0 + 36, 18); tcr(CP, x, "uribo", x0 + 6, 27); },
+  "lg-gate": function(CP, x, W, x0){ lgrass(CP, W); var K = CP.C.K, i; tfence(CP, W, 6); CP.px(x0 + 12, 0, 30, 25, K); CP.px(x0 + 13, 0, 28, 24, "#8c5c3e"); for (i = 0; i < 28; i += 7) CP.px(x0 + 13 + i, 0, 1, 24, "#6e4630"); CP.px(x0 + 18, 2, 18, 6, "#2b1a12"); for (i = 0; i < 3; i++) CP.px(x0 + 20 + i * 5, 4, 3, 2, "#ffd65c"); for (i = 0; i < 6; i++){ CP.px(x0 + 18 + i % 3 * 6, 10 + (i / 3 | 0) * 6, 5, 5, K); CP.px(x0 + 19 + i % 3 * 6, 11 + (i / 3 | 0) * 6, 3, 3, "#fff1d6"); } tchick(CP, x, x0 - 7, 7); },
   practice: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 19, W, 9, CP.C.K); CP.px(0, 20, W, 8, "#7a4a2e"); for (var X = 2; X < W; X += 7) CP.px(X, 23 + X % 3, 3, 1, "#673c24");
     [["#f6968c", 27], ["#ffd65c", 38], ["#c0a8cc", -5], ["#fffcf0", 49]].forEach(function(f){ var X = x0 + f[1]; CP.px(X, 13, 2, 10, "#3f7a46"); CP.px(X - 3, 18, 3, 2, "#5e9e58"); CP.px(X + 2, 16, 3, 2, "#86c072"); CP.blob(X, 9, 5, 5, CP.C.K); CP.blob(X, 9, 4, 4, f[0]); CP.blob(X, 9, 1, 1, "#c98f2e"); });
     tchick(CP, x, x0 + 3, 2, CP.sprites().happy); },
   /* Flashcards: a fanned stack of parchment cards on the coop wall, the front one asking "?" */
   cards: function(CP, x, W, x0){ tbarn(CP, W, 15); if (window.Critters) Critters.draw(x, "rabbit", "rest", 0, x0 + 30, 26, {f: 0}); CP.use(x); tchick(CP, x, x0 - 2, 6, CP.sprites().happy);
     LessonScenes.P.use(x, CP); LessonScenes.P.envelope(x0 + 15, 15, "#fff6e0"); },
-  /* Blitz: apples and a setting sun, the chick dashing */
-  blitz: function(CP, x, W, x0){ ["#c78fae", "#f0a58c", "#f9c48a", "#fde0a4"].forEach(function(c, i){ CP.px(0, i * 5, W, 6, c); }); CP.blob(x0 + 38, 18, 7, 7, "#ffe07a"); CP.px(0, 20, W, 8, "#7f9a4c"); CP.px(0, 20, W, 1, "#a3b566");
-    CP.px(x0 - 2, 14, 5, 10, CP.C.K); CP.px(x0 - 1, 14, 3, 9, "#8c5c3e"); CP.blob(x0, 6, 13, 9, "#3f7a46", CP.C.K); CP.blob(x0 - 2, 5, 9, 6, "#5e9e58"); LessonScenes.P.use(x, CP); LessonScenes.P.apple(x0 - 4, 7); LessonScenes.P.apple(x0 + 6, 5); LessonScenes.P.apple(x0 + 33, 8);
-    [[13, 7], [17, 9]].forEach(function(l){ CP.px(x0 + 12 - l[1], l[0], l[1], 1, "#fffcf0"); }); tchick(CP, x, x0 + 14, 7, CP.sprites().step); },
   /* Survival: three eggs on the coop's straw, the last one cracked */
   survival: function(CP, x, W, x0){ var L = LessonScenes.P; CP.px(0, 0, W, 22, "#262d58"); for (var X = 3; X < W; X += 9) CP.px(X, (X * 5) % 12, 1, 1, "#fff6d6"); CP.px(0, 22, W, 6, "#34584a"); CP.px(0, 22, W, 1, "#4f7a60"); CP.px(0, 1, W, 1, CP.C.K);
     L.use(x, CP); L.lantern(x0 + 30, 6, true); L.nest(x0 + 31, 27, 3); tchick(CP, x, x0 - 4, 6); },
-  /* Boss Battle: the chick faces Nori, the tuxedo cat, at night; the boss's bar is nearly empty */
-  boss: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 17, W, 11, "#efe2c4"); CP.px(0, 17, W, 1, "#c9a27a"); tchick(CP, x, x0 - 3, 6); if (window.Critters) Critters.draw(x, "hedgehog", "rest", 0, x0 + 33, 26, {f: 0, flip: true}); CP.use(x);
-    LessonScenes.P.use(x, CP); LessonScenes.P.page(x0 + 19, 2); tspark(CP, x0 + 32, 5); },
-  /* Course Mix: cards from different subjects (the subject tags' colors, Which Came First?'s icons) */
-  mix: function(CP, x, W, x0){ var K = CP.C.K; lgrass(CP, W); CP.px(0, 22, W, 6, "#efe2c4"); var a = x0 + 18, w = 25; CP.px(a, 6, w, 17, "#5a3826"); if (window.Critters) Critters.draw(x, "shimaenaga", "rest", 0, a + 13, 17, {f: 0, shadow: false}); CP.use(x);
-    CP.px(a - 1, 16, w + 2, 9, K); CP.px(a, 17, w, 7, "#a87650"); CP.px(a, 17, w, 1, "#c98f5c"); CP.px(a - 3, 0, w + 6, 8, K); for (var i = 0; i < 5; i++) CP.px(a - 2 + i * 6, 0, i === 4 ? 5 : 6, 7, i % 2 ? "#fffcf0" : "#d9644a");
-    tchick(CP, x, x0 - 3, 6, CP.sprites().happy); },
   /* Kana Rain: kana bubbles drift down past the chick, who holds up the Dye Shed basket */
   rain: function(CP, x, W, x0, J){ tday(CP, W, 19); var K = CP.C.K, cx = x0 + 21, by = 3;
     tbubble(x, x0 + 5, 8, 5.5, T_TINTS[0]); tbubble(x, x0 + 37, 14, 5.5, T_TINTS[1]); J("あ", x0 + 5, 8, 12); J("か", x0 + 37, 14, 12);
@@ -1291,7 +1270,7 @@ function migrateBoards(){
     if (x[1] != null && x[1] > 0 && !AFX.board(st, x[0]).length){ AFX.board(st, x[0]).push({n:AFX.name(st), s:x[1], t:Date.now()}); ch = true; } });
   a.boardsV = 1; ICA.save();
 }
-/* the badge shelf: one little boss per unit beaten in Boss Battle */
+/* the badge shelf: one little boss per unit that was beaten in Boss Battle */
 function shelf(){ var bg = ICA.load().arcade.badges || {}, ids = Object.keys(bg).filter(function(id){ return ICA.unitById[id]; }); if (!ids.length) return '';
   ids.sort(function(a, b){ return bg[b].t - bg[a].t; });
   return '<div class="shelf" role="group" aria-label="Boss badges"><span class="small"><span aria-hidden="true">🏅 </span>Bosses beaten: <b>'+ids.length+'</b></span><div class="shelfrow">'+ids.slice(0, 12).map(function(id){ var u = ICA.unitById[id]; return '<span class="minib" title="'+esc(bossOf(u).name)+'">'+bossSVG(u, "hit")+'</span>'; }).join("")+(ids.length > 12 ? '<span class="small">and '+(ids.length - 12)+' more</span>' : '')+'</div></div>'; }
@@ -1307,7 +1286,7 @@ function outOfTokens(g){
   if (history.state && history.state.s === "play") replace({s:"out", g:g});
   cur = {s:"out", g:g, hs:history.state || {s:"home"}}; setTitle("Out of tokens");
   app.innerHTML = '<div class="stack">'+gbar(LNAME[g], null)+PZ.outHTML({lead: "Today’s challenge is free once a day. After that, each run costs 1 token.", base: "../",
-    learn: [{id: "tk-practice", label: "Play Practice (free)"}, {id: "tk-cards", label: "Review flashcards (free)"}]})+'</div>';
+    learn: [{id: "tk-lgames", label: "Play a lesson game (free)"}, {id: "tk-cards", label: "Review flashcards (free)"}]})+'</div>';
   var h = document.getElementById("tk-out-h"); if (h) h.focus();
 }
 /* Languages (English mode, step 1, owner-approved Dec 2026): a Japanese | English switch under the heading picks the
@@ -1343,6 +1322,8 @@ function setLang(l){ var st = ICA.load(); if (st.settings.lang === l) return; st
   var v = document.getElementById("lang-lvl"); if (v) v.hidden = l !== "en";
   var g = document.getElementById("jpg"); if (g){ g.innerHTML = langTiles(); if (!g.hidden) drawTiles(true); }
   var t = document.querySelector("[data-grp=jp]"); if (t) t.querySelector("span").textContent = grpLabel(t.getAttribute("aria-expanded") === "true"); }
+/* the lesson games, as on lessongames.html */
+var LGAMES = [["chicks","Runaway chicks","Sort them"],["swing","Swing gate","Left or right?"],["post","Parcel post","Match, on foot"],["cave","Dark cave","Find the pairs"],["bridge","Plank bridge","Put in order"],["train","Farm train","Arrange, then test"],["paws","Paw prints","Spot the signs"],["scale","Apple scale","Build the number"],["gate","Locked gate","Type the answer"],["any","Surprise me","A little of everything"]];
 function home(){
   stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade"); barCtl(true);
   if (!picked) picked = savedPick();
@@ -1359,17 +1340,15 @@ function home(){
     '<section aria-labelledby="h-play" class="jplay"><div class="sh"><h2 id="h-play">Just for fun</h2><span class="tagc tg-g">No questions</span></div>'+tokHub()+
     '<div class="games jgrid">'+bigCard("Coop Corners: Just for fun", "Maze", "Peck every seed on the farm. Keep away from the barn cats, and grab a yarn ball to make them fall asleep.", "coop.html#play", "coopplay.normal", "coop")+
       bigCard("Dye Shed: Just for fun", "Catch", "A color appears in the dye pot. Catch the yarn of the same color and let the others fall.", "color.html#play", "colorplay." + modeOf("colorplay"), "color")+'</div></section>'+
-    '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Your lessons</h2><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
-    /* Coop Corners' quiz run is a lesson game: first here, the same size as the others (owner, 23 Dec 2026) */
+    '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Your lessons</h2></div>'+
+    /* every lesson game has its own tile here (owner, 24 Dec 2026); the games that ask quiz questions come after them, with the units they ask about */
+    '<div class="games kgrid lggrid">'+LGAMES.map(function(g, i){ return card("lg-"+g[0], g[1], null, g[2], "c"+(i % 6 + 1), {href:"lessongames.html#"+g[0], row:'Play<span aria-hidden="true"> ▶</span>'}); }).join("")+'</div>'+
+    '<div class="sh quizh"><h3 id="h-quiz">Quiz yourself</h3><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
     '<div class="games kgrid">'+
       card("coop","Coop Corners","coop","Run to the right answer","c6",{href:"coop.html#quiz"})+
-      card("lgames","Lesson games",null,"Pick a game, pick your lessons","c4",{href:"lessongames.html"})+
       card("practice","Practice","practice","10 questions, no time limit","c1")+
       card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" due" : "No score"})+
-      card("blitz","Blitz","blitz","Quick questions, quick points","c3")+
       card("survival","Survival","survival","3 wrong answers and you’re out","c4")+
-      card("boss","Boss Battle","boss","Beat every boss","c5")+
-      card("mix","Course Mix","mix","Questions from a whole course","c6")+
     '</div></section>'+
     '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Skill games</h2></div>'+
     '<div class="games lgrid">'+learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","Design"],{href:"color.html#rules", retro:"color", pic:"rules"})+
@@ -1450,13 +1429,12 @@ function topicsDlg(then){
 }
 
 /* how to play: a short card when a game starts (skippable, "don't show again"); "?" in the game bar reopens it */
-var LNAME = {today:"Today’s Challenge", practice:"Practice", cards:"Flashcards", blitz:"Blitz", survival:"Survival", sprint:"Word Sprint", match:"Kanji Match", pairs:"Pair Up"};
-var ACC = {today:"a3", practice:"a2", cards:"a4", blitz:"a1", survival:"a3", sprint:"a1", match:"a2", pairs:"a3"};
+var LNAME = {today:"Today’s Challenge", practice:"Practice", cards:"Flashcards", survival:"Survival", sprint:"Word Sprint", match:"Kanji Match", pairs:"Pair Up"};
+var ACC = {today:"a3", practice:"a2", cards:"a4", survival:"a3", sprint:"a1", match:"a2", pairs:"a3"};
 var HOW = {
   today:["10 questions picked for you from your recent lessons, plus questions you got wrong recently.","Answer quickly for a speed bonus. Right answers in a row build a streak.","The same set all day, so you can play it again to beat your score. There’s a new set every day."],
   practice:["10 questions from the units you chose. No time limit. Each right answer makes a flower bloom.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a streak."],
   cards:["The rabbits bring your cards as letters. Think of the answer, then tap <b>Show answer</b>.","Choose how well you knew it: tricky cards come back tomorrow, easy ones days later.","Your choices are saved as you go, so you can stop any time."],
-  blitz:["<b>Normal:</b> 10 quick questions, no time limit. <b>Time Attack:</b> as many right answers as you can in <b>60 seconds</b>.","Each right answer scores 100, plus a bonus for each right answer in a row.","Explanations wait until the end."],
   survival:["Keep your <b>3 eggs</b> safe in the nest on a windy night. Each wrong answer costs one.","<b>Normal:</b> 20 questions. <b>Endless:</b> keep going until your eggs run out.","Each right answer scores 100, plus a bonus for each right answer in a row.","Read the explanation, then tap <b>Next</b>."],
   sprint:["A Japanese word appears: tap its English meaning.","<b>Normal:</b> 20 words, no time limit. <b>Time Attack:</b> 60 seconds. <b>Endless:</b> keep going until you miss 3.","Right answers in a row build a streak bonus; answering within 2 seconds adds a speed bonus.","Misses go to the Kanji Lab for review."],
   match:["Pick the right match. <b>Normal:</b> 15 questions, no time limit.","<b>Time Attack:</b> 20 questions against a gold timer bar. <b>Endless:</b> the gold timer bar until you run out of eggs.","With the timer bar, any seconds left are added to your score. A streak scores more, but it also makes the bar faster.","With the timer bar you have <b>3 eggs</b>: a miss or running out of time costs one."],
@@ -1487,7 +1465,6 @@ function confirmQuit(){
    The choice is remembered per game (arcade.modes). Boards: the mode that plays like the old game keeps the old
    board key, so saved bests carry over; the other modes get their own boards ("sprint.relaxed" …). ---------- */
 var MODES = {
-  blitz:    {def:"relaxed", list:[["relaxed","Normal","10 quick questions. No time limit.","Normal"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 sec"]], board:{relaxed:"blitz.relaxed", timed:"blitz"}},
   survival: {def:"std", list:[["std","Normal","20 questions. 3 eggs: 3 wrong answers and you’re out.","Normal"],["endless","Endless","3 eggs. No end. How far can you go?","Endless"]], board:{std:"survival.std", endless:"survival"}},
   sprint:   {def:"relaxed", list:[["relaxed","Normal","20 words. No time limit.","Normal"],["timed","Time Attack","60 seconds. Answer as many as you can!","60 sec"],["endless","Endless","No time limit. 3 misses and it’s over.","Endless"]], board:{relaxed:"sprint.relaxed", timed:"sprint", endless:"sprint.endless"}},
   match:    {def:"relaxed", list:[["relaxed","Normal","15 questions. No time limit.","Normal"],["timed","Time Attack","20 questions against a gold timer bar. 3 eggs.","Time Attack"],["endless","Endless","Race the gold timer bar. 3 misses and it’s over.","Endless"]], board:{relaxed:"match.relaxed", timed:"match.timed", endless:"match"}},
@@ -1522,7 +1499,6 @@ var MODES = {
    at about 70% of that and climbs a rung the day after you beat her (16 Dec). Pure time-limit rounds (17 Dec, owner: "a good
    run might beat her") count a strong human pace, not instant answers, so her first rung is in reach. */
 (function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({
-  "blitz.relaxed":1901,     /* 10 × (100 + 20 a streak step) = 1,900 */
   "survival.std":4901,      /* 20 × (100 + 20 a streak step, max +200) = 4,900 */
   "sprint.relaxed":471,     /* 20 × (15 + 2 a streak step, max +10) = 470 */
   "sprint.endless":99999,   /* no end */
@@ -1543,8 +1519,8 @@ function roundUI(g){ if (!MODES[g]) return ''; var m = modeOf(g);
     '<p class="small muted rhint" id="rdh" aria-live="polite">'+esc(modeRow(g)[2])+'</p></div>'; }
 function bindRound(g){ ICA.$$("[data-round]").forEach(function(t){ t.onclick = function(){ setMode(g, t.getAttribute("data-round")); beep("tap");
   ICA.$$("[data-round]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); var h = document.getElementById("rdh"); if (h) h.textContent = modeRow(g)[2]; }; }); }
-/* Blitz and Survival get a small start screen for their rounds */
-var LSET = {blitz:1, survival:1};
+/* Survival gets a small start screen for its rounds */
+var LSET = {survival:1};
 function setupL(g){
   stopGame(); setTitle(LNAME[g]); cur = {s:"setup", g:g, hs:history.state};
   if (!picked) picked = savedPick();
@@ -1596,9 +1572,7 @@ function launch(g, again){
     var gm = document.getElementById("gm"); playOn();
     if (GAMES[g]){ var j = jp(), p = JG.pool(GAMES[g].kind, j.level, j); ({sprint:sprint, match:match, pairs:pairs})[g](gm, p, j.level); }
     else if (G2[g]) ({rain:rain, pop:pop, build:build, listen:listen, type:typeGame, beat:beat, echo:echoGame})[g](gm);
-    else if (g === "boss") boss(gm, lastArg.boss);
-    else if (g === "mix") mix(gm, lastArg.mix);
-    else ({practice:practice, blitz:blitz, survival:survival, cards:flashcards, today:todayGame})[g](gm); };
+    else ({practice:practice, survival:survival, cards:flashcards, today:todayGame})[g](gm); };
   var go = function(){ if (!cur.alive) return;
     if (g === "cards" || g === "beat" || g === "echo") return run();          // Flashcards stays calm; Beat Challenge brings its own song
     AFX.musicStart(SONG[g] || "drive");
@@ -1639,7 +1613,7 @@ function results(o){
   var pb = app.querySelector("[data-again]"); if (pb && !inp) pb.focus();
 }
 
-/* ---------- one question (shared by practice, blitz, survival) ---------- */
+/* ---------- one question (shared by practice, survival) ---------- */
 function ask(box, q, quick, cb){
   box.innerHTML = ""; var d = document.createElement("div"); box.appendChild(d);
   ICA.exercise(d, ICA.figFields(q, {id:q.id, type:"mcq", q:q.q, options:q.options, why:q.why, fixed:q.fixed}), {quiz:true, onAnswer:function(ok){ if (!cur.alive) return; cur.answered++; logMiss(q, ok);
@@ -1677,32 +1651,6 @@ function practice(gm){
       AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
       document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(i < qs.length-1 ? 'Next<span aria-hidden="true"> →</span>' : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
       b.onclick = function(){ i++; if (i < qs.length) next(); else endScreen("practice", score, score+" of "+qs.length+" right", missed, score, qs.length); }; });
-  }
-  next();
-}
-
-/* ---------- blitz ---------- */
-/* about one question in three is a glossary word */
-function blitzDeck(){ var qs = ICA.shuffle(pool()), ws = ICA.shuffle(wordPool()), out = [], k = 0;
-  function word(){ while (k < ws.length){ var w = ws[k++]; if (ArcadeBank.canAsk(w)) return ArcadeBank.wordQ(w); } return null; }
-  qs.forEach(function(q, i){ out.push(q); if (i % 2 === 1){ var w = word(); if (w) out.push(w); } });
-  for (var j = 0; j + 2 < Math.min(out.length, 60); j += 3){ var t = out.slice(j, j + 3); ICA.shuffle(t).forEach(function(q, n){ out[j + n] = q; }); }
-  return out; }
-function blitz(gm){
-  var timed = modeOf("blitz") === "timed", N = 10, qs = blitzDeck(), i = 0, score = 0, right = 0, seen = 0, streak = 0, missed = [], left = 60, busy = false;
-  gm.innerHTML = '<div class="stack">'+sceneTop(hudL(timed ? timerHTML(60) : posHTML("Q", "Question", N)))+'<div id="qb"></div><p class="small muted">Each answer shows ✓ or ✗ for a moment, then the next question appears. Full explanations come at the end.</p></div>'; scene("blitz", {n:N, timed:timed, total:60});
-  function over(){ busy = true; endScreen("blitz", score, timed ? right+" of "+seen+" right in 60 seconds" : right+" of "+N+" right", missed, right, seen); }
-  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick"); SC.tell("time", {left:left, total:60});
-    if (left <= 0) over(); }, 1000);
-  else timerId = 1;   // marks the round running
-  function next(){
-    if (i >= qs.length){ qs = qs.concat(ICA.shuffle(pool())); }
-    busy = false; if (!timed) document.getElementById("pos").textContent = i+1; SC.tell("question", {i:i, n:timed ? null : N, unit:qs[i].unit});
-    ask(document.getElementById("qb"), qs[i], true, function(ok, el){ if (busy) return; busy = true; seen++;
-      if (ok){ right++; streak++; var p = points(streak); score += p; hit(true, el, streak, p); } else { hit(false, el, streak); streak = 0; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); }
-      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:ok ? points(streak) : 0, i:i, n:timed ? null : N});
-      AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
-      setTimeout(function(){ if (!timerId || !cur.alive) return; i++; if (!timed && seen >= N) over(); else next(); }, ok ? 500 : 950); });
   }
   next();
 }
@@ -2031,25 +1979,19 @@ var G2 = {
   build:  {name:"Sentence Builder", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"drills"},
   listen: {name:"Listening Booth", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"listen"}
 };
-LNAME.rain = "Kana Rain"; LNAME.pop = "Particle Pop"; LNAME.build = "Sentence Builder"; LNAME.listen = "Listening Booth"; LNAME.boss = "Boss Battle"; LNAME.mix = "Course Mix";
-ACC.rain = "a2"; ACC.pop = "a1"; ACC.build = "a4"; ACC.listen = "a3"; ACC.boss = "a1"; ACC.mix = "a4";
+LNAME.rain = "Kana Rain"; LNAME.pop = "Particle Pop"; LNAME.build = "Sentence Builder"; LNAME.listen = "Listening Booth";
+ACC.rain = "a2"; ACC.pop = "a1"; ACC.build = "a4"; ACC.listen = "a3";
 HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Normal:</b> 25 kana, and they wait at the bottom. <b>Time Attack:</b> 90 seconds; a kana that lands counts as a miss. <b>Endless:</b> a kana that lands costs one of your <b>3 eggs</b>.", "They fall a little faster as you go, up to a top speed. Right answers in a row build a streak."];
 HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Normal:</b> 15 sentences, no time limit. <b>Time Attack:</b> as many as you can in 60 seconds. Quick answers and streaks score more.", "The explanations for anything you missed wait at the end."];
 HOW.build = ["Read the English, then tap the Japanese tiles in order to build the sentence. Tap a placed tile to take it back.", "Right first time scores most. A second try is fine; after that Mugi shows you the answer.", "Japanese word order can bend a little: any natural order counts."];
 HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
-HOW.boss = ["Every unit has a boss: an animal that ran off with your lesson pages. Right answers win them back; a streak wins more.", "You have <b>3 eggs</b>. A wrong answer costs one.", "Beat a unit’s boss to put its badge on your shelf."];
-HOW.mix = ["15 questions mixed from a whole course, so you switch between topics the way a real test does.", "No time limit. Read why after each answer.", "Mixing topics is harder than one at a time, and it makes what you learn stick."];
 /* Mugi: the most a round can score, plus 1. rain = Kana Rain Endless (no end). pop = Particle Pop Time Attack: 60 s, 0.52 s
-   between answers = 116 right: 3,524. build: 8 × 100 + (240 - 7 s, the game's own waits) = 1,033. listen: 10 × 100.
-   boss: 6 hits deal 105 (× 10) + 3 hearts × 300 + 500 = 2,450. mix: 15 questions × 1. */
-AFX.MUGI.rain = 99999; /* Particle Pop: its own retro game now, its numbers in shared/arcadefx.js */ AFX.MUGI.build = 1034; AFX.MUGI.listen = 1001; AFX.MUGI.boss = 2451; AFX.MUGI.mix = 16;
-var fmt0 = AFX.fmt; AFX.fmt = function(key, n){ return key === "mix" ? (n > 15 ? AFX.num(n) : n + "/15") : fmt0(key, n); };
+   between answers = 116 right: 3,524. build: 8 × 100 + (240 - 7 s, the game's own waits) = 1,033. listen: 10 × 100. */
+AFX.MUGI.rain = 99999; /* Particle Pop: its own retro game now, its numbers in shared/arcadefx.js */ AFX.MUGI.build = 1034; AFX.MUGI.listen = 1001;
 ART.rain = '<g class="idle"><text x="26" y="18" font-size="15" class="A" lang="ja">あ</text></g><text x="54" y="34" font-size="17" class="A" lang="ja">カ</text><g class="mv"><text x="80" y="22" font-size="14" class="A" lang="ja">さ</text></g><path d="M10 62 H110" class="S" style="stroke:var(--soft)"/><path d="M38 44 v6 M70 48 v6 M96 40 v6" class="S" style="stroke-width:2;stroke-dasharray:2 3"/>';
 ART.pop = '<circle cx="34" cy="38" r="17" class="O"/><text x="34" y="39" text-anchor="middle" dominant-baseline="central" font-size="17" class="A" lang="ja">は</text><g class="mv"><circle cx="70" cy="30" r="15" class="A"/><text x="70" y="31" text-anchor="middle" dominant-baseline="central" font-size="15" class="P" lang="ja">が</text></g><circle cx="98" cy="46" r="11" class="O"/><text x="98" y="47" text-anchor="middle" dominant-baseline="central" font-size="11" class="A" lang="ja">を</text><path d="M84 12 l3 -6 M90 16 l6 -3" class="S idle"/>';
 ART.build = '<rect x="6" y="40" width="36" height="18" rx="4" class="A"/><rect x="46" y="40" width="18" height="18" rx="4" class="A"/><g class="mv"><rect x="66" y="12" width="46" height="18" rx="4" class="O"/><text x="89" y="21" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="A" lang="ja">がくせい</text></g><rect x="68" y="40" width="46" height="18" rx="4" class="O" style="stroke-dasharray:4 3"/><text x="24" y="49" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="P" lang="ja">わたし</text><text x="55" y="49" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="P" lang="ja">は</text>';
 ART.listen = '<g class="mv"><path d="M30 40 V30 a18 18 0 0 1 36 0 V40" class="S" style="stroke-width:5"/><rect x="24" y="36" width="12" height="20" rx="4" class="A"/><rect x="60" y="36" width="12" height="20" rx="4" class="A"/></g><path d="M84 26 q8 10 0 20 M92 20 q14 16 0 32" class="S idle"/>';
-ART.boss = '<g class="idle"><path d="M30 58 Q22 58 22 44 Q22 18 50 18 Q78 18 78 44 Q78 58 70 58 Q66 52 62 58 Q58 52 54 58 Q50 52 46 58 Q42 52 38 58 Q34 52 30 58 Z" class="A"/><path d="M34 22 L30 10 L42 18 M66 22 L70 10 L58 18" class="A"/><circle cx="40" cy="38" r="5" class="P"/><circle cx="60" cy="38" r="5" class="P"/><circle cx="41" cy="39" r="2" class="K"/><circle cx="61" cy="39" r="2" class="K"/><path d="M44 48 Q50 52 56 48" class="S" style="stroke:var(--panel);stroke-width:2.5"/></g><g class="mv"><path d="M88 52 L104 20 M84 30 l26 0" class="S" style="stroke:var(--ink);stroke-width:4"/><path d="M104 20 l-3 -8 6 4 z" class="G"/></g>';
-ART.mix = '<rect x="12" y="16" width="28" height="36" rx="5" class="A" transform="rotate(-10 26 34)"/><rect x="44" y="12" width="28" height="36" rx="5" class="O"/><rect x="76" y="16" width="28" height="36" rx="5" class="A" transform="rotate(10 90 34)" style="fill:var(--gold)"/><g class="mv"><path d="M30 62 C46 54 70 66 88 58" class="S"/><path d="M84 54 l5 4 -6 3" class="S"/></g>';
 
 /* Mugi reacts in the HUD of every game: cheers a streak, winces at a miss */
 var hit0 = hit;
@@ -2084,21 +2026,6 @@ function rtSummary(card){
     else if (tc) long.push("Units: " + tc.textContent.trim());
   });
   return '<span>' + short.map(esc).join(" · ") + '</span>' + long.map(function(s){ return '<span>' + esc(s) + '</span>'; }).join("");
-}
-/* Boss Battle and Course Mix pick a unit or a course from a list: the same cabinet (title, picture, fence), with the
-   list as the menu on the dark screen */
-function retroList(g){
-  var stack = app.querySelector(".stack"), bar = stack && stack.querySelector(".gbar"); if (!bar) return;
-  var name = String(LNAME[g] || "").split(" · ")[0], words = name.split(" "), cut = Math.ceil(words.length / 2);
-  var rt = document.createElement("section"); rt.className = "rt rt-l"; rt.setAttribute("aria-label", name);
-  rt.innerHTML = '<div class="rt-scr"><h2 class="rt-title"><span>' + esc(words.slice(0, cut).join(" ")) + '</span>' + (words.length > 1 ? '<span class="g">' + esc(words.slice(cut).join(" ")) + '</span>' : '') + '</h2>' +
-    '<div class="rt-sign' + (hasScene(g) ? ' pst' : '') + '" aria-hidden="true">' + (hasScene(g) ? '' : art(g)) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas><div class="rt-list"></div></div>';
-  var list = rt.querySelector(".rt-list"), kids = [].slice.call(stack.children).filter(function(c){ return c !== bar && !c.classList.contains("brk"); });
-  bar.parentNode.insertBefore(rt, bar.nextSibling);
-  bar.classList.add("inplay");
-  kids.forEach(function(c){ list.appendChild(c); });
-  rtFarm(rt.querySelector(".rt-farm")); poster(rt, g);
-  window.scrollTo(0, 0);
 }
 function hasScene(g){ return !!(window.LessonScenes && LessonScenes.has(g) && window.ChickPix); }
 /* the sign on a lesson game's start screen shows its scene */
@@ -2306,7 +2233,7 @@ function lookalikes(x, all){   // the lines most like x: shared characters and p
       return [sc, y]; })
     .sort(function(a, b){ return b[0] - a[0]; }).slice(0, 3).map(function(p){ return p[1]; });
 }
-/* ---------- Boss Battle: one unit's boss ---------- */
+/* ---------- the badge shelf: Boss Battle is gone since 24 Dec 2026 (owner), the badges that learners won stay ---------- */
 var CREATURE = ["Hedgehog"];
 var SKIP = /^(the|a|an|what|how|why|and|of|in|to|for|your|from|with|on|at|is|it|its|n\d)$/i;
 function bossOf(u){
@@ -2316,7 +2243,6 @@ function bossOf(u){
   if (/[^s]s$/.test(w) && !/(is|us|ics|ss)$/.test(w) && w.length > 4) w = w.slice(0, -1);   // "Computers" → "The Computer Gremlin"
   return {h:h, name:"The " + w.charAt(0).toUpperCase() + w.slice(1) + " " + (c0 ? c0[1] : CREATURE[h % CREATURE.length]), critter:c0 && c0[0]};
 }
-var TRACK_COL = {t1:"#1f5a5c", t2:"#3d5c3e", t3:"#7d6012", t4:"#7a2d3a", e1:"#a24a28", e2:"#4b3f7a", e3:"#b0476b", e4:"#2d5a8a", e5:"#5b4a86", e6:"#2a6b5e"};
 /* the picture of a boss: the animal of its course (Critters); happy once it is beaten, because then it is a friend */
 var bossImg = {};
 function bossSVG(u, mood){ var c = bossOf(u).critter, k = c + (mood === "hit" ? "+" : ""); if (!c) return "";
@@ -2324,86 +2250,6 @@ function bossSVG(u, mood){ var c = bossOf(u).critter, k = c + (mood === "hit" ? 
     ChickPix.use(x); Critters.draw(x, c, mood === "hit" ? "happy" : "rest", 0, 24, 34, {f: 3, shadow: false}); try { bossImg[k] = [cv.toDataURL(), cv.width, cv.height]; } catch(e){ return ""; } }
   return '<img class="bsvg" src="' + bossImg[k][0] + '" alt="" aria-hidden="true">';
 }
-function badges(){ var a = ICA.load().arcade; a.badges = a.badges || {}; return a.badges; }
-function bossPick(){
-  stopGame(); setTitle("Boss Battle"); cur = {s:"setup", g:"boss", hs:history.state};
-  var st = ICA.load(), mine = st.tracks || [], bg = badges(), lessonsSt = st.lessons || {};
-  var us = unitsWithQs().filter(function(u){ return ICA.bank.filter(function(q){ return q.unit === u.id; }).length >= 12; });
-  var studied = function(u){ return (u.lessons || []).some(function(l){ var s = lessonsSt[l.id]; return s && (s.learn || s.done); }); };
-  us.sort(function(a, b){ return (studied(b) - studied(a)) || ((mine.indexOf(b.track) > -1) - (mine.indexOf(a.track) > -1)); });
-  /* grouped by track, units in order; tracks you study (or have fought in) start open */
-  var tids = []; us.forEach(function(u){ if (tids.indexOf(u.track) < 0) tids.push(u.track); });
-  var tord = ICA.trackOrder ? ICA.trackOrder() : []; function trank(t){ var i = tord.indexOf(t); return i > -1 ? i : 50 + ((ICA.tracks[t] || {}).n || 99); }   /* subject-group order (tracks.js) */
-  tids.sort(function(a, b){ return trank(a) - trank(b); });
-  var anyOpen = tids.some(function(tid){ return mine.indexOf(tid) > -1 || us.some(function(u){ return u.track === tid && (studied(u) || bg[u.id]); }); });
-  app.innerHTML = '<div class="stack">'+gbar("Boss Battle", false)+'<p class="small muted">Pick a unit to fight its boss. '+Object.keys(bg).length+' of '+us.length+' bosses beaten.</p>'+
-    tids.map(function(tid, ti){ var t = ICA.tracks[tid] || {}, tu = us.filter(function(u){ return u.track === tid; }).sort(function(a, b){ return a.n - b.n; }),
-        won = tu.filter(function(u){ return bg[u.id]; }).length, open = mine.indexOf(tid) > -1 || tu.some(function(u){ return studied(u) || bg[u.id]; }) || (!anyOpen && ti === 0);
-      return '<details class="bgroup"'+(open ? ' open' : '')+'><summary><span><span aria-hidden="true">'+(t.icon || "")+' </span>'+esc(t.name || tid)+'</span><span class="small muted">'+won+' of '+tu.length+' beaten</span></summary><div class="bosses">'+
-        tu.map(function(u){ var w = bg[u.id];
-          return '<button type="button" class="bosspick'+(w ? " won" : "")+'" data-boss="'+u.id+'">'+bossSVG(u, w ? "hit" : "")+'<span><b>'+esc(bossOf(u).name)+'</b><span class="small">Unit '+u.n+' · '+esc(u.title)+'</span>'+(w ? '<span class="small"><span aria-hidden="true">🏅 </span>Beaten</span>' : studied(u) ? '<span class="small"><span aria-hidden="true">📖 </span>Studied</span>' : '')+'</span></button>'; }).join("")+'</div></details>'; }).join("")+'</div>';
-  retroList("boss");
-}
-function boss(gm, uid){
-  var u = ICA.unitById[uid], qs = ICA.shuffle(ICA.bank.filter(function(q){ return q.unit === uid; })), i = 0, hp = 100, lives = 3, streak = 0, dealt = 0, right = 0, seen = 0, missed = [], name = bossOf(u).name;
-  gm.innerHTML = '<div class="stack">'+sceneTop(hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>')+'<div class="bossline"><b class="bname">'+esc(name)+'</b><div class="hpbar"><i id="hb" style="width:100%"></i></div></div>')+'<div id="qb"></div></div>';
-  scene("boss", {unit:u.id, n:u.n, track:u.track, critter:bossOf(u).critter, look:bossOf(u).h, name:name, lives:3, beaten:!!badges()[uid]});
-  function next(){
-    if (i >= qs.length) qs = qs.concat(ICA.shuffle(qs.slice()));
-    SC.tell("question", {i:i, unit:uid}); ask(document.getElementById("qb"), qs[i], true, function(ok, el){
-      seen++;
-      if (ok){ right++; streak++; var dmg = 10 + Math.min(streak - 1, 5) * 3; hp = Math.max(0, hp - dmg); dealt += dmg; hit(true, el, streak, "+" + dmg);
-        document.getElementById("hb").style.width = hp + "%"; }
-      else { hit(false, el, streak); streak = 0; lives--; if (missed.indexOf(qs[i]) < 0) missed.push(qs[i]); setEggs(lives); }
-      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:ok ? 10 + Math.min(streak - 1, 5) * 3 : 0, i:i, hp:hp, lives:lives});
-      AFX.roll(document.getElementById("sc"), dealt * 10, AFX.num); showCombo(streak);
-      setTimeout(function(){ if (!cur.alive) return;
-        if (hp <= 0 || lives <= 0){ var won = hp <= 0, score = dealt * 10 + (won ? lives * 300 + 500 : 0);
-          if (won){ var bg = badges(), first = !bg[uid]; bg[uid] = {t:Date.now(), hearts:Math.max(bg[uid] ? bg[uid].hearts : 0, lives)}; ICA.save(); }
-          stopTimer(); sceneEnd(won, won && !missed.length, function(){ finish("boss");
-          results({key:"boss", title:name, end:won ? "Boss beaten!" : "Game over", score:score, sub:(won ? lives + " egg" + (lives === 1 ? "" : "s") + " left" : (100 - hp) + "% of the pages"), grade:won ? (lives === 3 ? "S" : lives === 2 ? "A" : "B") : (hp < 40 ? "C" : "D"), perfect: won && !missed.length,
-            note: won ? '<div class="badgewin">'+bossSVG(u, "hit")+'<p><b><span aria-hidden="true">🏅 </span>Badge earned:</b> '+esc(name)+'. It’s on your shelf in the Arcade.</p></div>' : '<p class="small">The boss has all the pages again. Rematch? The questions you missed are below.</p>', review:review(missed)}); });
-          return; }
-        i++; next(); }, ok ? 650 : 1200);
-    });
-  }
-  next();
-}
-
-/* ---------- Track Mix: 15 questions across a whole track ---------- */
-function mixPick(){
-  stopGame(); setTitle("Course Mix"); cur = {s:"setup", g:"mix", hs:history.state};
-  var st = ICA.load(), lessonsSt = st.lessons || {}, ids = Object.keys(ICA.tracks).sort(function(a, b){ return ((st.tracks || []).indexOf(b) > -1) - ((st.tracks || []).indexOf(a) > -1) || (ICA.trackOrder ? ICA.trackOrder().indexOf(a) : ICA.tracks[a].n) - (ICA.trackOrder ? ICA.trackOrder().indexOf(b) : ICA.tracks[b].n); });
-  var a = st.arcade; if (a.mixStudied == null) a.mixStudied = true;
-  app.innerHTML = '<div class="stack">'+gbar("Course Mix", false)+'<div class="card stack setup"><div class="sg"><b>Course</b><div class="stack">'+ids.filter(function(id){ return unitsWithQs().some(function(u){ return u.track === id; }); }).map(function(id){ var t = ICA.tracks[id];
-      return '<button type="button" class="btn" data-mixt="'+id+'" style="justify-content:flex-start"><span aria-hidden="true">'+(t.icon || "")+' </span>'+esc(t.name)+'</button>'; }).join("")+'</div></div>'+
-    '<div class="sg"><label class="chk"><input type="checkbox" id="mixst"'+(a.mixStudied ? " checked" : "")+'> Only units I’ve studied (when there are at least two)</label></div></div></div>';
-  document.getElementById("mixst").onchange = function(e){ a.mixStudied = e.target.checked; ICA.save(); };
-  retroList("mix");
-}
-function mixPool(tid){
-  var st = ICA.load(), ls = st.lessons || {}, us = unitsWithQs().filter(function(u){ return u.track === tid; });
-  if (st.arcade.mixStudied){ var s = us.filter(function(u){ return (u.lessons || []).some(function(l){ var x = ls[l.id]; return x && (x.learn || x.done); }); }); if (s.length >= 2) us = s; }
-  var by = us.map(function(u){ return ICA.shuffle(ICA.bank.filter(function(q){ return q.unit === u.id; })); }), out = [], k = 0;
-  while (out.length < 15 && by.some(function(l){ return l.length; })){ var l = by[k % by.length]; if (l.length) out.push(l.pop()); k++; }   // round-robin: interleaved units
-  return ICA.shuffle(out);
-}
-function mix(gm, tid){
-  var qs = mixPool(tid), i = 0, score = 0, streak = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+sceneTop(hudL(posHTML("Q", "Question", qs.length)))+'<div id="qb"></div><div id="nav"></div></div>';
-  scene("mix", {n:qs.length, track:tid, critter:((window.LessonScenes || {}).BOSS || {})[tid], units:qs.map(function(q){ return ICA.unitById[q.unit].n; })});
-  function next(){ SC.tell("question", {i:i, n:qs.length, unit:ICA.unitById[qs[i].unit].n});
-    document.getElementById("pos").textContent = i + 1; document.getElementById("nav").innerHTML = "";
-    var u = ICA.unitById[qs[i].unit]; ask(document.getElementById("qb"), qs[i], false, function(ok, el){
-      if (ok){ score++; streak++; hit(true, el, streak, "+1"); } else { hit(false, el, streak); streak = 0; missed.push(qs[i]); }
-      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:1, i:i, n:qs.length});
-      AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small muted">From Unit '+u.n+': '+esc(u.title)+'</span><button class="btn primary" id="nx">'+(i < qs.length - 1 ? 'Next<span aria-hidden="true"> →</span>' : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
-      b.onclick = function(){ i++; if (i < qs.length) next(); else sceneEnd(true, !missed.length, function(){ finish("mix"); results({key:"mix", title:"Course Mix · " + ICA.tracks[tid].name, score:score, sub:score + " of " + qs.length + " right", grade:AFX.grade(score, qs.length, 15), review:review(missed), perfect:!missed.length}); }); }; });
-  }
-  next();
-}
-
 /* ===================== Pass 27 (Nov 2026): Kana Keys =====================
    See a word (or hear it), type its reading. Romaji turns into kana as you type, the way a Japanese IME does;
    a Japanese keyboard works too. Words: Kanji Lab vocab (every word has a clip). */
@@ -2873,9 +2719,8 @@ function echoGame(gm){
 }
 
 /* each game has its own tune (shared/arcadefx.js), all built up like the first arcade tune */
-var SONG = {today:"quiz", practice:"quiz", mix:"quiz", blitz:"drive", survival:"boss", boss:"boss", sprint:"sprint", match:"think", pairs:"think",
+var SONG = {today:"quiz", practice:"quiz", survival:"boss", sprint:"sprint", match:"think", pairs:"think",
   build:"think", rain:"rain", pop:"pop", listen:"pulse", type:"keys"};
-var lastArg = {};
 /* ---------- one click handler for the page ---------- */
 /* the sound, music and readings switches change in place (syncSnd), so focus stays on the button that was pressed */
 function switches(e){
@@ -2894,7 +2739,7 @@ app.addEventListener("click", function(e){
     try { localStorage.setItem("itchick-arcade-grp-" + gk, on ? "1" : "0"); } catch(x){}
     t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = gk === "jp" ? grpLabel(on) : (on ? "Hide" : "Show"); if (gb) gb.hidden = !on; if (on) drawTiles(); beep("tap"); return; }
   if (e.target.closest("[data-today]")){ startToday(); return; }
-  if (e.target.closest("#tk-practice")){ launch("practice"); return; }
+  if (e.target.closest("#tk-lgames")){ location.href = "lessongames.html"; return; }
   if (e.target.closest("#tk-cards")){ launch("cards"); return; }
   if (e.target.closest("[data-tk-buy]")){ var PZb = window.ICAPrizes; if (PZb && PZb.buyTokens()){ beep("best"); launch("today", true); } return; }
   if ((t = e.target.closest("[data-brk]"))){ var bs = sessGet(); bs.t = 0; sessPut(bs); var bc = t.closest(".brk"), nx = bc.parentNode.querySelector("[data-again], #start, .today"); bc.parentNode.removeChild(bc); if (nx) nx.focus(); return; }
@@ -2908,12 +2753,8 @@ app.addEventListener("click", function(e){
     if (GAMES[m]){ push({s:"setup", g:m}); withData(function(){ setup(m); }); return; }
     if (G2[m]){ push({s:"setup", g:m}); withData2(G2[m].data, function(){ setup2(m); }); return; }
     if (LSET[m]){ push({s:"setup", g:m}); setupL(m); return; }
-    if (m === "boss"){ push({s:"setup", g:m}); bossPick(); return; }
-    if (m === "mix"){ push({s:"setup", g:m}); mixPick(); return; }
     launch(m); return; }
   if (e.target.closest("[data-home]")){ goHome(); return; }
-  if ((t = e.target.closest("[data-boss]"))){ lastArg.boss = t.getAttribute("data-boss"); launch("boss"); return; }
-  if ((t = e.target.closest("[data-mixt]"))){ lastArg.mix = t.getAttribute("data-mixt"); launch("mix"); return; }
   if ((t = e.target.closest("[data-relisten]"))){ ICA.say("ja", t.getAttribute("data-relisten"), t); return; }
 });
 bar = ICA.topbar("Arcade");
@@ -2927,7 +2768,7 @@ ICA.onSheet = function(open){
 };
 ICA.onSettings = function(k, v){ if (k === "sound" || k === "vol"){ syncSnd(); if (beatAudio){ beatAudio.muted = !soundOn(); beatAudio.volume = Math.max(0, Math.min(1, AFX.musicVol())); } if (!soundOn()) AFX.musicStop(); AFX.applyVolume(); if (v === "music" && !AFX.musicVol()) AFX.musicStop(); } };
 /* quiet lessons (grief, an unsafe home): their questions stay in the lesson and never turn up in a game */
-/* the games' questions: the lessons' quizzes (reworded where they lean on their lesson), the lessons' own exercises, and the glossary (WORDS, for Flashcards and Blitz) */
+/* the games' questions: the lessons' quizzes (reworded where they lean on their lesson), the lessons' own exercises, and the glossary (WORDS, for Flashcards) */
 var WORDS = [];
 function wordPool(){ return WORDS.filter(function(w){ return picked.indexOf(w.unit) > -1; }); }
 function gameBank(){ if (!window.ArcadeBank) return; var B = ArcadeBank.build(ICA.units, ICA.bank, window.ARCADE_BANK); ICA.bank = B.bank; WORDS = B.words; ICA.bank.forEach(function(q){ ICA.bankById[q.id] = q; }); }

@@ -25,9 +25,9 @@ P.RULES = {perRunMax: 6, bestBonus: 2, dailyBonus: 5, dayCap: 60, mugiBonus: 5};
 /* ---------- catalog ---------- */
 /* music: src = a game script that brings its own tune (loaded only when that tune is played) */
 P.MUSIC = [
-  {id: "drive", name: "Arcade Drive", from: "Blitz", group: "game", price: 0},
+  {id: "drive", name: "Arcade Drive", from: "the Arcade", group: "game", price: 0},
   {id: "quiz", name: "Quiz Time", from: "Practice", group: "game", price: 12},
-  {id: "boss", name: "Boss Battle", from: "Boss Battle", group: "game", price: 15},
+  {id: "boss", name: "Boss Battle", from: "Survival", group: "game", price: 15},
   {id: "sprint", name: "Word Sprint", from: "Word Sprint", group: "game", price: 12},
   {id: "think", name: "Think Tank", from: "Kanji Match", group: "game", price: 12},
   {id: "rain", name: "Kana Rain", from: "Kana Rain", group: "game", price: 12},
