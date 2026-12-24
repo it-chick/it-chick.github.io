@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="shared/style.css?v=14b45f47">
+<link rel="stylesheet" href="shared/style.css?v=11d4a8b1">
 <script src="shared/catalog.js?v=2c42c13d"></script>
-<script src="shared/engine.js?v=e7e8f6ff"></script>
+<script src="shared/engine.js?v=76628a88"></script>
 <script src="shared/icons.js?v=46e8da7b"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=21bba96d"></script>
@@ -86,22 +86,19 @@
 .mini small{display:block;font-weight:400;font-size:12px;color:#e9d9c2;text-align:center}
 .desk a:focus-visible,.desk button:focus-visible{outline:3px solid #f0d27a;outline-offset:3px}
 @media (min-width:720px){.desk{padding:24px 22px 26px}.pg{font-size:14px}.row2{grid-template-columns:1.2fr 1fr}}
-/* laptops: a wide desk that fits one screen: the notebook on the left, Progress and the game system beside it, the rest in one row below (24 Dec 2026) */
+/* laptops: everything on one screen. Mugi's room keeps the shape it has on a phone (it moves onto the desk, see placeRoom), the notebook is beside it, then the note and the game system, and the other rooms (24 Dec 2026) */
 @media (min-width:1000px){
   #app{max-width:1120px;padding-bottom:30px}
-  .desk{margin-top:18px;padding:22px;gap:18px 22px;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr)}
-  .nbook{min-height:0}.pg{padding:22px 22px 22px 24px;font-size:15.5px}.pg h3{font-size:19px}.pg .lt{font-size:18px}.pg .ucount{font-size:14px}
-  .pg .cta{height:44px;line-height:44px;padding:0 22px;font-size:16px;margin:11px 0}
-  .row2{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;align-items:center}
-  .sticky{font-size:15px;padding:12px 16px}.sticky b{font-size:19px}.sticky small{font-size:13px}
+  .desk{margin-top:18px;padding:24px;gap:22px 24px;grid-template-columns:minmax(0,400px) minmax(0,1fr)}
+  .desk .today{margin:0;box-shadow:0 7px 0 rgba(0,0,0,.28);border-radius:16px;min-height:290px;align-content:end}
+  .nbook{min-height:0}.pg{padding:22px 22px 22px 24px;font-size:16px}.pg h3{font-size:20px}.pg .lt{font-size:19px;margin:0}.pg .ucount{font-size:14.5px}
+  .pg .cta{height:44px;line-height:44px;padding:0 24px;font-size:16.5px;margin:11px 0}
+  .row2{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center}
+  .sticky{font-size:14.5px;padding:11px 14px}.sticky b{font-size:18px}.sticky small{font-size:13px}
   .tag{font-size:14.5px}.tag small{font-size:13px}
-  .drawer{grid-column:1/-1}
-  .kamband:not([hidden]){grid-column:2;grid-row:2;align-self:end}.nbook:has(+.kamband:not([hidden])){grid-row:1/span 2}.kamband{padding:6px 14px 6px 8px}.kamband img{width:84px}.kamband b{font-size:16px}.kamband small{font-size:13px}
-  .today.room{padding-top:40px}
-  .today .mpop .bubble{flex:0 1 auto;width:auto;max-width:560px}
-  .drawer{padding:12px;gap:8px}.drawer .dl{display:none}
-  .drawer>.mini{grid-template-columns:auto auto;justify-content:center;align-items:center;gap:12px;text-align:center}
-  .mini .ic{width:58px;height:58px}.mini span:last-child{font-size:16px}.mini small{font-size:13.5px}
+  .drawer{padding:16px 10px;gap:6px;align-content:center;align-items:center}.drawer .dl{display:none}
+  .mini{gap:8px}.mini .ic{width:78px;height:78px;border-radius:20px}.mini .ic svg{transform:scale(1.18)}.mini span:last-child{font-size:16px}.mini small{font-size:13.5px}
+  .kamband:not([hidden]){grid-column:1/-1;grid-row:3;padding:8px 18px 8px 10px}.kamband b{font-size:18px}.kamband small{font-size:14.5px}
 }
 @media (prefers-reduced-motion:reduce){.sticky,.console,.mini .ic{transition:none}}
 /* ---------- setup: meet Mugi, pick courses, choose where to start ---------- */
@@ -162,35 +159,37 @@
 .ssay p:before{left:-7.5px;top:50%;margin-top:-6px}
 .ssay.up{flex-direction:column}.ssay.up p{margin:6px 0 0;text-align:center}.ssay.up p:before{left:50%;top:-7.5px;margin:0 0 0 -6px;transform:rotate(135deg)}
 .sgrp{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:4px 0 -4px}
-.str{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:9px 11px;cursor:pointer}
-.str[aria-pressed="true"]{border-color:var(--c);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 25%,transparent);background:color-mix(in srgb,var(--c) 7%,var(--panel))}
-.str .ic{font-size:21px;grid-row:1/span 2}
-.str .ic.cic{width:44px;height:44px}
-.str b{font-family:var(--display);font-size:1.02em;line-height:1.2}
-.str .d{grid-column:2;font-size:.82em;color:var(--soft);line-height:1.4}
-.str .m{font-family:var(--mono);font-size:.92em;white-space:nowrap}
-.str .m.tip{display:block;font-family:inherit;white-space:normal;margin-top:3px;font-style:italic}
 .spaths{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:4px 0 2px}
-.str .ck{grid-row:1/span 2;grid-column:3;width:24px;height:24px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;color:#fff}
-.str[aria-pressed="true"] .ck{background:var(--c);border-color:var(--c)}
-.str:focus-visible,.sopt:focus-visible,.schip:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
 .sopt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer}
 .sopt .rd{grid-column:1;grid-row:1/span 2;width:20px;height:20px;border-radius:50%;border:2px solid var(--line)}
 .sopt[aria-checked="true"]{border-color:var(--rose)}.sopt[aria-checked="true"] .rd{border:6px solid var(--rose)}
+.sopt:focus-visible,.schip:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
 .sopt b{grid-column:2;font-family:var(--display)}
 .sopt span.d{grid-column:2;font-size:.85em;color:var(--soft)}
 /* goal step: "What brings you here?" Each goal ticks its courses on the next screen. */
-.sgoals{display:grid;gap:8px}
-.sgoal{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start;width:100%;min-height:44px;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;cursor:pointer}
-.sgoal .ck{grid-row:1/span 2;width:24px;height:24px;margin-top:1px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;font-weight:700;color:var(--bg)}
-.sgoal b{font-family:var(--display);font-size:1.04em;line-height:1.25}
-.sgoal .ord{display:flex;flex-wrap:wrap;gap:3px 12px;font-size:.8em;color:var(--soft);line-height:1.45}
-.sgoal .ord span{display:inline-flex;gap:5px;align-items:baseline}
-.sgoal .ord i{font-style:normal;font-family:var(--mono);font-size:.92em;font-weight:600;color:var(--lupine)}
-.sgoal .ord em{flex-basis:100%;font-style:normal}
-.sgoal[aria-pressed="true"]{border-color:var(--lupine);background:var(--lupTint)}
-.sgoal[aria-pressed="true"] .ck{background:var(--lupine);border-color:var(--lupine)}
-.sgoal:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
+.sgoals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sgoal2{position:relative;display:grid;justify-items:center;align-content:center;gap:5px;min-height:104px;text-align:center;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:8px 10px;cursor:pointer}
+.sgoal2 .cic{width:46px;height:46px}.sgoal2 b{font-family:var(--display);font-size:1em;line-height:1.22;text-wrap:balance}
+.sgoal2 .ck,.str2 .ck{width:24px;height:24px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;font-weight:700;color:var(--bg)}
+.sgoal2 .ck{position:absolute;right:8px;top:8px}
+.sgoal2[aria-pressed="true"],.str2[aria-pressed="true"]{border-color:var(--lupine);background:var(--lupTint)}
+.sgoal2[aria-pressed="true"] .ck,.str2[aria-pressed="true"] .ck{background:var(--lupine);border-color:var(--lupine)}
+.sgoals{align-items:start}.sgoal2 .gin{display:grid;gap:3px;width:100%;margin-top:1px;padding-top:7px;border-top:1px solid color-mix(in srgb,var(--lupine) 35%,transparent);font-size:.84em;line-height:1.35;text-align:left}
+.sgoal2 .gin>span{position:relative;padding-left:14px}.sgoal2 .gin>span:before{content:"";position:absolute;left:2px;top:.48em;width:6px;height:6px;border-radius:50%;background:var(--lupine)}
+.slist{display:grid;gap:8px;align-items:start}
+.str2{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 12px;align-items:center;width:100%;min-height:58px;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:7px 12px 7px 9px;cursor:pointer}
+.str2 .cic{width:42px;height:42px}.str2 b{display:block;font-family:var(--display);font-size:1em;line-height:1.25}.str2 small{display:block;font-size:.8em;color:var(--soft);line-height:1.35}
+.sgoal2:focus-visible,.str2:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
+.scard{display:grid;grid-template-columns:minmax(0,1fr) 42px;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+.scard:has(.str2[aria-pressed="true"]){border-color:var(--lupine);background:var(--lupTint)}
+.scard .str2{border:0;border-radius:0;background:none;padding:7px 4px 7px 8px;gap:0 8px}.scard .str2 .cic{width:38px;height:38px;margin:0}
+.smore{display:grid;place-items:center;font:inherit;color:var(--lupine);background:none;border:0;padding:0;cursor:pointer}.smore svg{width:18px;height:18px;transition:transform .15s}.smore[aria-expanded="true"] svg{transform:rotate(180deg)}
+.scard .str2:focus-visible,.smore:focus-visible{outline-offset:-4px}.smore:focus-visible{outline:3px solid var(--lupine);border-radius:12px}
+.sabout{grid-column:1/-1;padding:2px 14px 13px 54px;font-size:.88em;line-height:1.5;color:var(--soft)}.sabout[hidden]{display:none}.sabout p{margin:0 0 5px}.sabout p:last-child{margin:0}.sabout b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.smore svg{transition:none}}
+.sall{justify-self:center;align-self:center}
+@media (max-width:759px) and (max-height:700px){.sgoals{gap:8px}.sgoal2{min-height:92px;padding:8px 6px;gap:4px}.sgoal2 .cic{width:36px;height:36px}.sgoal2 b{font-size:.94em}.str2{min-height:52px;padding-top:5px;padding-bottom:5px}.str2 small{font-size:.76em}}
+@media (min-width:760px){.setup .wide .sin{max-width:860px}.setup .wide .sgoals{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.sgoal2{min-height:150px}.sgoal2 .cic{width:60px;height:60px}.setup .wide .slist{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}}
 .setup .sfoot .rt{display:flex;gap:6px;align-items:center}
 .setup .sfoot button{min-height:44px;min-width:44px}
 .slv{margin:-4px 0 0 32px;display:flex;gap:6px;flex-wrap:wrap}
@@ -210,7 +209,7 @@
 .trackpick input{width:20px;height:20px;margin-top:3px;accent-color:var(--rose)}
 .notes li{margin:6px 0}
 .pstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
-.pstat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:grid;gap:2px}
+.pstat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:4px;justify-content:center;align-content:center;justify-items:center;text-align:center}
 .pstat b{font-family:var(--display);font-size:1.5em;line-height:1}.pstat b small{font-size:.55em;color:var(--soft)}
 .pstat span{font-size:.82em;color:var(--soft)}
 .ptrack{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 12px}
@@ -281,6 +280,10 @@ function nextLesson(st){
   for (var k = 0; k < order.length; k++){ var ls = ICA.unitLessons(order[k].id); for (var j = 0; j < ls.length; j++) if (!(st.lessons[ls[j].id] || {}).done) return {l:ls[j], resume:false}; }
   return null;
 }
+/* on a laptop Mugi's room is on the desk, to the left of the notebook; on phones and tablets it's above the desk */
+var wide = window.matchMedia("(min-width:1000px)");
+function placeRoom(){ var r = $("#today"), d = $("#desk"); if (wide.matches){ if (r.parentNode !== d) d.insertBefore(r, d.firstChild); } else if (r.parentNode === d) d.parentNode.insertBefore(r, d); }
+placeRoom(); if (wide.addEventListener) wide.addEventListener("change", placeRoom);
 function greeting(){ var h = new Date().getHours(); return h < 5 ? "Still up?" : h < 12 ? "Good morning!" : h < 18 ? "Good afternoon!" : "Good evening!"; }
 function today(st, due){
   var box = $("#today"), sp = $("#spread"), nx = nextLesson(st), fresh = !st.last && !Object.keys(st.lessons).length;
@@ -312,6 +315,11 @@ function today(st, due){
 /* tracks grouped by subject: the groups and their order come from data/tracks.js (ICA.GROUPS, ICA.trackGroups) */
 function groupOf(id){ return ICA.groupOf(id).label; }
 /* the goal step: each goal ticks its courses, in the suggested order (owner, 10 Dec 2026) */
+/* one short line per course for setup; the full description is on the course's own page */
+var SHORT = {t1:"Computers, files, staying safe online", t5:"Ask clearly, check what comes back", t6:"Networks, servers, the cloud", t2:"Websites, Python, your own app", t3:"Charts, statistics, R and SQL", t8:"How writing got into computers",
+  e5:"Sounds, words and grammar", e6:"English around the world", e3:"From the first kana to JLPT N3", w1:"Clear writing for real life", a1:"Clear speech, good conversations", d1:"Color, type, layout and images", m1:"Read, play and write a short tune",
+  s1:"Remember more, study better", e1:"English and Japanese for university", t4:"Find, read and do research", c1:"Plan a course, teach a lesson", e2:"Psychology, history, economics", e4:"Global politics, culture, migration", t7:"Technology, power and privacy", h1:"Home, food, money, mending", b1:"Decide, prepare, settle in"};
+var GOALICON = {computers:"t1", world:"e2", japanese:"e3", confident:"a1", uni:"e1", teach:"c1", make:"d1", life:"h1"};
 var GOALS = [
   {id:"computers", label:"Be at home with computers", tracks:["t1","t5","t6","t3","t2","t8"]},
   {id:"world", label:"Understand the world", tracks:["e2","e4","t7","e6","b1"]},
@@ -323,7 +331,6 @@ var GOALS = [
   {id:"life", label:"Feel at home in everyday life", tracks:["h1"]}
 ];
 var LEVELS = {e3:[["e3u1","From the first kana"],["e3u2","N5 (I know kana)"],["e3u5","N4"],["e3u9","N3"]]};
-var TCOL = {t1:"var(--rose)", t2:"var(--lupine)", t3:"var(--gold)", t4:"var(--sage)", a1:"var(--mauve)"};
 function trackStats(tid){
   var us = ICA.units.filter(function(u){ return u.track === tid; }), m = 0;
   us.forEach(function(u){ ICA.unitLessons(u.id).forEach(function(l){ m += +l.minutes || 0; }); });
@@ -332,7 +339,7 @@ function trackStats(tid){
 function firstLesson(uid){ var ls = ICA.unitLessons(uid); return ls.length ? ls[0] : null; }
 function setup(){
   if (ICA.startVolDefaults) ICA.startVolDefaults();
-  var st = ICA.load(), picks = st.tracks.slice(), first = null, lv = {}, step = 1, stung = false, gave = false;
+  var st = ICA.load(), picks = st.tracks.slice(), first = null, lv = {}, step = 1, stung = false, gave = false, showAll = false, about = {};
   /* goals: the ones saved last time start ticked (their courses are already in picks); "added" remembers which courses
      a goal ticked during this setup, so unticking the goal unticks only those */
   var goals = GOALS.filter(function(g){ return (st.goals || []).indexOf(g.id) > -1; }).map(function(g){ return g.id; }), added = {};
@@ -361,25 +368,33 @@ function setup(){
         '<p class="small muted" style="text-align:center;margin:0">Coming back on a new device? <button class="linkbtn" data-s="restore">Restore a backup</button></p>';
       back = '<button class="ghost" data-s="skip">Skip for now</button>'; next = '<button class="btn primary" data-s="next">Let’s set up →</button>';
     } else if (step === 2){
-      body = '<div class="ssay"><img src="shared/mascot/think.webp" alt=""><p><b>What brings you here?</b> Choose one or more, and I’ll select the courses that fit. You can change anything on the next screen.</p></div>'+
+      body = '<div class="ssay"><img src="shared/mascot/think.webp" alt=""><p><b>What brings you here?</b> Pick one or more, and I’ll suggest courses.</p></div>'+
         '<div class="sgoals" role="group" aria-label="Your goals">'+GOALS.map(function(g){ var on = goals.indexOf(g.id) > -1, ts = goalTracks(g);
-          var ord = ts.length > 1 ? ts.map(function(t, k){ return '<span><i>'+(k + 1)+'</i>'+esc(ICA.tracks[t].name)+'</span>'; }).join("") : ts.map(function(t){ return '<span>'+esc(ICA.tracks[t].name)+'</span>'; }).join("");
-          return '<button class="sgoal" data-g="'+g.id+'" aria-pressed="'+on+'"><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span><b>'+esc(g.label)+'</b>'+
-            '<span class="ord"><span class="sr-only">'+(ts.length > 1 ? "Suggested order: " : "Course: ")+'</span>'+ord+(g.note ? '<em>'+esc(g.note)+'</em>' : '')+'</span></button>'; }).join("")+'</div>'+
-        '<p class="small muted" style="margin:0">No goal in mind? That’s fine. Tap <b>Skip</b> and choose courses yourself.</p>';
+          return '<button class="sgoal2" data-g="'+g.id+'" aria-pressed="'+on+'">'+ICA.cic(GOALICON[g.id])+'<b>'+esc(g.label)+'</b><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span>'+
+            (on ? '<span class="gin">'+ts.map(function(t){ return '<span>'+esc(ICA.tracks[t].name)+'</span>'; }).join("")+'</span>' : '')+'</button>'; }).join("")+'</div>'+
+        '<p class="small muted" style="margin:0;text-align:center">Next, you can add or remove any course.</p>';
       next = '<span class="rt">'+(goals.length ? '<button class="ghost" data-s="gskip">Skip</button><button class="btn primary" data-s="next">Continue →</button>' : '<button class="btn primary" data-s="gskip">Skip →</button>')+'</span>';
     } else if (step === 3){
-      var row = function(id){ var t = ICA.tracks[id], s = trackStats(id), on = picks.indexOf(id) > -1;
-        return '<button class="str" data-t="'+id+'" aria-pressed="'+on+'" style="--c:'+(TCOL[id] || "var(--plum, #7a2d3a)")+'">'+ICA.cic(id, "ic")+'<b>'+esc(t.name)+'</b><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span><span class="d">'+esc(t.blurb)+' <span class="m">'+s.units+' units</span>'+(t.tip ? '<span class="m tip">'+esc(t.tip)+'</span>' : '')+'</span></button>'; };
-      var ids = trackIds().filter(hasUnits);
-      body = '<div class="ssay"><img src="shared/mascot/tip.webp" alt=""><p>'+(goals.length ? 'I’ve selected the courses for '+(goals.length > 1 ? 'your goals' : 'your goal')+'. This is everything I teach here, so add or remove whatever you like. You can change it again later.' : 'This is everything I teach here. Choose whatever catches your eye. Nothing is set in stone, so you can always add more later.')+'</p></div>'+
-        ICA.trackGroups(ids).map(function(g){ return '<div class="sgrp" role="heading" aria-level="2">'+esc(g.label)+'</div>'+g.tracks.map(row).join(""); }).join("");
+      /* the short line shows at once; the arrow opens the full description in place */
+      var row = function(id){ var t = ICA.tracks[id], on = picks.indexOf(id) > -1, op = !!about[id], notes = GOALS.filter(function(g){ return g.note && g.tracks.indexOf(id) > -1; });
+        return '<div class="scard"><button class="str2" data-t="'+id+'" aria-pressed="'+on+'">'+ICA.cic(id)+'<span><b>'+esc(t.name)+'</b><small>'+esc(SHORT[id] || "")+'</small></span><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span></button>'+
+          '<button class="smore" data-about="'+id+'" aria-expanded="'+op+'" aria-controls="ab-'+id+'" aria-label="About '+esc(t.name)+'"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5l5 5 5-5"/></svg></button>'+
+          '<div class="sabout" id="ab-'+id+'"'+(op ? '' : ' hidden')+'><p>'+esc(t.blurb)+'</p>'+notes.map(function(g){ return '<p>'+esc(g.note)+'</p>'; }).join("")+(t.tip ? '<p><i>'+esc(t.tip)+'</i></p>' : '')+'<p><b>'+trackStats(id).units+' units</b></p></div></div>'; };
+      var ids = trackIds().filter(hasUnits), fit = [];
+      /* with a goal: only its courses (and any chosen before); the rest are one tap away */
+      goals.forEach(function(o){ goalTracks(GOALS.filter(function(g){ return g.id === o; })[0]).forEach(function(t){ if (fit.indexOf(t) < 0) fit.push(t); }); });
+      picks.forEach(function(t){ if (ids.indexOf(t) > -1 && fit.indexOf(t) < 0) fit.push(t); });
+      var all = showAll || !goals.length;
+      body = '<div class="ssay"><img src="shared/mascot/tip.webp" alt=""><p>'+(all ? 'Here’s everything I teach. Tap an arrow to read more.' : fit.length > 1 ? 'I’d take these in this order. Tap an arrow to read more.' : 'I’d start with this one. Tap the arrow to read more.')+'</p></div>'+
+        (all ? ICA.trackGroups(ids).map(function(g){ return '<div class="sgrp" role="heading" aria-level="2">'+esc(g.label)+'</div><div class="slist">'+g.tracks.map(row).join("")+'</div>'; }).join("")
+             : '<div class="slist">'+fit.map(row).join("")+'</div><button class="btn sall" data-s="all">See all '+ids.length+' courses</button>')+
+        '<p class="small muted" style="margin:0;text-align:center">You can add or remove courses any time.</p>';
       if (!picks.length) next = '<button class="btn primary" data-s="next" disabled>Pick at least one</button>';
     } else if (step === 4){
       if (!first || picks.indexOf(first) < 0) first = picks[0];
       body = '<div class="ssay"><img src="shared/mascot/think.webp" alt=""><p>'+(picks.length > 1 ? 'Lovely choices. Which one shall we open first? I’ll keep the others close by.' : 'Lovely choice. Where shall we begin?')+'</p></div>'+
         picks.map(function(id){ var t = ICA.tracks[id], on = id === first, u = ICA.unitById[startOf(id)];
-          var h = '<button class="sopt" role="radio" data-f="'+id+'" aria-checked="'+on+'"><span class="rd" aria-hidden="true"></span><b>'+ICA.cic(id)+' '+esc(t.name)+'</b><span class="d">Starts with Unit '+u.n+' · '+esc(u.title)+'</span></button>';
+          var h = '<button class="sopt" role="radio" data-f="'+id+'" aria-checked="'+on+'"><span class="rd" aria-hidden="true"></span><b>'+ICA.cic(id)+' '+esc(t.name)+'</b>'+(on ? '<span class="d">Starts with Unit '+u.n+' · '+esc(u.title)+'</span>' : '')+'</button>';
           if (LEVELS[id] && on) h += '<div class="slv" role="group" aria-label="Starting level">'+LEVELS[id].map(function(x){ return '<button class="schip" data-lv="'+id+'|'+x[0]+'" aria-pressed="'+(startOf(id) === x[0])+'">'+x[1]+'</button>'; }).join("")+'</div>';
           return h; }).join("")+
         '<div class="ssay" style="margin-top:auto"><img src="shared/mascot/hello.webp" alt=""><p>If you already know some of this, start further in. We can always go back and review together.</p></div>';
@@ -396,7 +411,7 @@ function setup(){
       next = '<button class="ghost" data-s="done">Go to my desk ›</button>';
     }
     ov.innerHTML = '<div class="sdots" aria-hidden="true">'+[1,2,3,4,5].map(function(i){ return '<i'+(i === step ? ' class="on"' : '')+'></i>'; }).join("")+'</div>'+
-      '<div class="sbody"><div class="sin">'+body+'</div></div><div class="sfoot"><div class="in">'+back+next+'</div></div>';
+      '<div class="sbody'+(step === 2 || step === 3 ? ' wide' : '')+'"><div class="sin">'+body+'</div></div><div class="sfoot"><div class="in">'+back+next+'</div></div>';
     /* a new step starts at the top; a tap on the same step (a goal, a course) keeps the scroll where it was */
     var sb = ov.querySelector(".sbody"); sb.scrollTop = step === shownStep ? keptScroll : 0; shownStep = step;
     if (ICA.volControl) ov.appendChild(ICA.volControl("svol"));   /* startup volume: voices, music, effects (Settings has each one) */
@@ -408,12 +423,14 @@ function setup(){
     var b = e.target.closest("button"); if (!b) return;
     if (b.dataset.g){ toggleGoal(b.dataset.g); var keepF = b.dataset.g; render(); var nb = ov.querySelector('[data-g="'+keepF+'"]'); if (nb) nb.focus(); return; }
     if (b.dataset.t){ var i = picks.indexOf(b.dataset.t); if (i > -1) picks.splice(i, 1); else picks.push(b.dataset.t); render(); return; }
+    if (b.dataset.about){ var ab = b.dataset.about, p0 = ov.querySelector("#ab-"+ab); about[ab] = !about[ab]; p0.hidden = !about[ab]; b.setAttribute("aria-expanded", !!about[ab]); return; }
     if (b.dataset.f){ first = b.dataset.f; render(); return; }
     if (b.dataset.lv){ var p = b.dataset.lv.split("|"); lv[p[0]] = p[1]; render(); return; }
     var s = b.dataset.s;
-    if (s === "restore"){ close(); ICA.settingsSheet({progress:progressSheet, after:refreshDesk, setup:function(){ ICA.closeSheet(); setup(); }, openRestore:true}); var rf = document.getElementById("restfile"); if (rf) rf.focus(); return; }
+    if (s === "restore"){ close(); ICA.settingsSheet({progress:progressSheet, after:refreshDesk, setup:function(){ ICA.closeSheet(); setup(); }, openRestore:true}); return; }
     if (s === "skip"){ var x = ICA.load(); x.welcomed = true; if (!x.tracks.length) x.tracks = ["t1"]; ICA.save(); close(); refreshDesk(); }
-    else if (s === "back"){ step = Math.max(1, step - 1); render(); }
+    else if (s === "back"){ step = Math.max(1, step - 1); showAll = false; render(); }
+    else if (s === "all"){ showAll = true; render(); }
     else if (s === "next"){ step++; render(); }
     else if (s === "gskip"){ goals.slice().forEach(toggleGoal); step++; render(); }
     else if (s === "done" || s === "lesson" || s === "arcade"){

@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v340";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v341";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -662,17 +662,24 @@ ICA.settingsSheet = function(o){
   var V = s.vol || {}; if (snd === "off" && V.fx == null) V.fx = 0;
   function vol(k, label, sub, hint){ var v = V[k] == null ? 100 : +V[k]; return '<div class="volrow'+(sub ? ' sub' : '')+'"><label for="vol-'+k+'">'+label+(hint ? ' <span class="small muted">'+hint+'</span>' : '')+'</label><input type="range" id="vol-'+k+'" data-vol="'+k+'" min="0" max="100" step="5" value="'+v+'"><output for="vol-'+k+'"><span class="ov">'+(v ? v + "%" : "Off")+'</span>'+(sub ? '<span class="oe" data-eff="'+k+'"></span>' : '')+'</output></div>'; }
   function seg(name, label, opts, cur){ return '<div class="spread"><span id="lb-'+name+'">'+label+'</span><div class="seg3" role="group" aria-labelledby="lb-'+name+'">'+opts.map(function(o){ return '<button data-set="'+name+'" data-val="'+o[0]+'" aria-pressed="'+(o[0]===cur)+'">'+o[1]+'</button>'; }).join("")+'</div></div>'; }
-  ICA.sheet('<h2 id="settings-h">Settings</h2>'+
-    '<div class="stack setlist">'+seg("theme","Display mode",[["system","Auto"],["light","Light"],["dark","Dark"]],s.theme)+seg("size","Text size",[["small","Smaller"],["normal","Normal"],["large","Larger"]],s.size)+'</div>'+
-    '<h3>Sound</h3><div class="stack setlist">'+vol("voice","All voices")+vol("mugi","Mugi","sub")+vol("cast","Everyone else","sub","Story and lessons")+vol("music","Music",null,"Theme tune and Arcade")+vol("fx","Sound effects",null,"Arcade and chimes")+seg("deskMusic","Music on the desk",[["off","Off"],["soft","Soft"],["chip","8-bit"]],s.deskMusic || "off")+
-    seg("audioSpeed","Listening speed",[["1","Normal"],["0.75","Slower"]],s.audioSpeed || "1")+seg("audioAuto","Play examples automatically",[["off","Off"],["on","On"]],s.audioAuto || "off")+seg("mugiAuto","Mugi speaks automatically",[["off","Off"],["on","On"]],s.mugiAuto || "off")+'</div>'+
-    '<h3>Lessons</h3><div class="stack setlist">'+seg("lessonGames","Games in lessons",[["off","Off"],["on","On"]],s.lessonGames === "off" ? "off" : "on")+'</div>'+
-    '<h3>Kamome House</h3><div class="stack setlist">'+seg("storyChain","Keep playing the conversation",[["off","Off"],["on","On"]],s.storyChain || "off")+seg("furi","Furigana in the story",[["off","Off"],["on","On"]],s.furi || "on")+'</div>'+
-    '<h3>Use offline</h3><div id="offbox"></div>'+'<h3>Sync with Google Drive</h3><div id="syncbox"></div>'+
-    '<h3>Backup</h3><p class="small muted">Without sync, progress is saved in this browser only. If you clear your browser data or use another device, it won’t be there. A backup lets you move it to another device or keep it safe.</p><div class="row"><button class="btn small" id="dl">Download backup</button><button class="btn small" id="cp">Copy backup</button></div>'+
-    '<details'+(o.openRestore ? ' open' : '')+'><summary class="small"><b>Restore from a backup</b></summary><div class="stack" style="margin-top:8px"><label class="lb" for="restfile">Choose a backup file</label><input type="file" id="restfile" accept=".json,application/json"><label class="lb" for="resttext">…or paste backup text</label><textarea id="resttext" placeholder="{ &quot;v&quot;: 1, … }"></textarea><button class="btn small" id="restore">Restore</button><div id="restmsg"></div></div></details>'+
-    '<h3>Start over</h3><p class="small muted">Erase everything on this device: lessons, quiz scores, flashcards, notes, every lab’s progress (including Kanji Lab reviews), courses and settings. This can’t be undone, so download a backup first if you might want it back.</p><div class="row"><button class="btn small danger" id="erase">Erase all progress…</button></div><div id="eraseconfirm"></div>'+
-    '<div class="row">'+(o.progress ? '<button class="btn small ghost" id="goprogress">See my progress</button>' : '')+(o.setup ? '<button class="btn small ghost" id="gosetup">Run setup again</button>' : '<a class="btn small ghost" href="'+ICA.base+'index.html#setup">Run setup again</a>')+'</div>', function(sh){
+  /* six groups that open one by one (owner, 24 Dec 2026): each closed group says what's inside */
+  function grp(id, label, hint, open, html){ return '<details class="sset" id="set-'+id+'"'+(open ? ' open' : '')+'><summary><span><b>'+label+'</b><small>'+hint+'</small></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5l5 5 5-5"/></svg></summary><div class="ssin">'+html+'</div></details>'; }
+  var toProg = !!o.openRestore;
+  ICA.sheet('<h2 id="settings-h">Settings</h2><div class="ssets">'+
+    grp("look", "Display", "Light or dark, text size", !toProg, '<div class="stack setlist">'+seg("theme","Display mode",[["system","Auto"],["light","Light"],["dark","Dark"]],s.theme)+seg("size","Text size",[["small","Smaller"],["normal","Normal"],["large","Larger"]],s.size)+'</div>')+
+    grp("sound", "Sound", "Voices, music, listening speed", false, '<div class="stack setlist">'+vol("voice","All voices")+vol("mugi","Mugi","sub")+vol("cast","Everyone else","sub","Story and lessons")+vol("music","Music",null,"Theme tune and Arcade")+vol("fx","Sound effects",null,"Arcade and chimes")+seg("deskMusic","Music on the desk",[["off","Off"],["soft","Soft"],["chip","8-bit"]],s.deskMusic || "off")+
+    seg("audioSpeed","Listening speed",[["1","Normal"],["0.75","Slower"]],s.audioSpeed || "1")+seg("audioAuto","Play examples automatically",[["off","Off"],["on","On"]],s.audioAuto || "off")+seg("mugiAuto","Mugi speaks automatically",[["off","Off"],["on","On"]],s.mugiAuto || "off")+'</div>')+
+    grp("learn", "Lessons and story", "Games in lessons, Kamome House", false, '<div class="stack setlist">'+seg("lessonGames","Games in lessons",[["off","Off"],["on","On"]],s.lessonGames === "off" ? "off" : "on")+seg("storyChain","Kamome House: keep playing the conversation",[["off","Off"],["on","On"]],s.storyChain || "off")+seg("furi","Kamome House: furigana",[["off","Off"],["on","On"]],s.furi || "on")+'</div>')+
+    grp("prog", "Save your progress", "Google Drive sync, backup files", toProg,
+      '<p class="small muted">Your progress is saved in this browser only. To use it on another device, or to keep it safe, use one of these.</p>'+
+      '<div class="setcard"><b>Google Drive</b><div id="syncbox"></div></div>'+
+      '<div class="setcard" id="bkcard"><b>Backup file</b><p class="small muted">A file you keep yourself. Open it on another device to continue there.</p>'+
+        '<div class="two"><button class="btn small" id="dl">Save a backup</button><input type="file" id="restfile" class="sr-only" accept=".json,application/json"><label class="btn small" for="restfile">Restore a backup</label></div>'+
+        '<div id="restmsg" aria-live="polite"></div><div id="undobox"></div>'+
+        '<details class="bktext"><summary class="small">Can’t use a file? Use text instead</summary><div class="stack"><button class="btn small" id="cp">Copy my backup as text</button><label class="small" for="resttext">To restore, paste the text here:</label><textarea id="resttext" rows="3"></textarea><button class="btn small" id="restore">Check this text</button></div></details></div>')+
+    grp("off", "Use offline", "Save the site on this device", false, '<div id="offbox"></div>')+
+    grp("erase", "Start over", "Erase your progress", false, '<p class="small muted">Erases your lessons, quiz scores, flashcards, notes, lab progress (including Kanji Lab reviews), courses and settings. Your Arcade tokens and animals stay.</p><div class="two"><button class="btn small danger" id="erase">Erase my progress…</button></div><div id="eraseconfirm"></div>')+
+    '</div><div class="two">'+(o.progress ? '<button class="btn small" id="goprogress">See my progress</button>' : '')+(o.setup ? '<button class="btn small" id="gosetup">Change my courses</button>' : '<a class="btn small" href="'+ICA.base+'index.html#setup">Change my courses</a>')+'</div>', function(sh){
     sh.id = "settingspanel";
     sh.addEventListener("input", function(e){
       var r = e.target.closest("[data-vol]"); if (!r) return; var k = r.getAttribute("data-vol"), v = +r.value;
@@ -690,7 +697,8 @@ ICA.settingsSheet = function(o){
     if (o.setup) sh.querySelector("#gosetup").onclick = o.setup;
     sh.querySelector("#erase").onclick = function(){
       var box = sh.querySelector("#eraseconfirm");
-      box.innerHTML = '<div class="card stack" style="border-color:var(--bad)"><b>Erase all progress on this device?</b><span class="small">You’ll start fresh, as if opening IT CHICK Academy for the first time.</span><div class="row"><button class="btn small" id="erasecancel">Keep my progress</button><button class="btn small primary" id="eraseyes" style="background:var(--bad);border-color:var(--bad)">Yes, erase everything</button></div></div>';
+      box.innerHTML = '<div class="card stack" style="border-color:var(--bad)"><b>Erase all your progress?</b><span class="small">You can’t undo this. If you might want it back, save a backup first.'+(ICA.syncOn() ? ' <b>Sync is on, so the copy in your Google Drive is erased too, and your other devices follow when they sync.</b>' : '')+'</span><div class="two"><button class="btn small" id="erasebk">Save a backup first</button><button class="btn small" id="erasecancel">Keep my progress</button></div><div class="two"><button class="btn small primary" id="eraseyes" style="background:var(--bad);border-color:var(--bad)">Yes, erase it</button></div></div>';
+      sh.querySelector("#erasebk").onclick = function(){ sh.querySelector("#dl").click(); };
       sh.querySelector("#erasecancel").onclick = function(){ box.innerHTML = ""; };
       sh.querySelector("#eraseyes").onclick = function(){ ICA.eraseAll(); ICA.applySettings(); ICA.closeSheet(); window.scrollTo(0, 0); if (o.after){ o.after(); ICA.toast("All progress erased. Fresh start!"); } else location.reload(); };
     };
@@ -708,21 +716,43 @@ ICA.settingsSheet = function(o){
       var off = sbox.querySelector("#syncoff"); if (off) off.onclick = function(){ ICA.syncOff(); drawSync("Sync is off on this device. Your progress here is kept."); };
     };
     drawSync();
-    sh.querySelector("#dl").onclick = function(){ var ok = ICA.download("itchick-backup-"+new Date().toISOString().slice(0,10)+".json", ICA.exportText()); ICA.toast(ok ? "Backup downloaded" : "Download isn’t available here. Use Copy backup."); };
+    sh.querySelector("#dl").onclick = function(){ var ok = ICA.download("itchick-backup-"+new Date().toISOString().slice(0,10)+".json", ICA.exportText()); ICA.toast(ok ? "Backup saved to your downloads" : "Files don’t work here. Copy the text instead."); };
     sh.querySelector("#cp").onclick = function(){ ICA.copy(ICA.exportText(), function(ok){ ICA.toast(ok ? "Backup copied. Paste it somewhere safe." : "Couldn’t copy here."); }); };
-    function tryRestore(text){
-      var msg = sh.querySelector("#restmsg"), obj;
-      try { obj = JSON.parse(text); } catch(err){ msg.innerHTML = '<div class="fb no"><b>That isn’t a backup.</b>The text couldn’t be read. Check that you pasted all of it, from the first { to the last }.</div>'; return; }
-      if (!obj || obj.v !== 1 || typeof obj.lessons !== "object"){ msg.innerHTML = '<div class="fb no"><b>That isn’t an IT CHICK Academy backup.</b>It’s missing the parts a backup always has.</div>'; return; }
-      msg.innerHTML = '<div class="card stack"><span>This replaces the progress on this device with the backup. Continue?</span><div class="row"><button class="btn small primary" id="yesrest">Replace my progress</button></div></div>';
-      sh.querySelector("#yesrest").onclick = function(){ if (isObj(obj.prizes)){ pput(obj.prizes); pset(PBASE, null); } ICA.replaceStore(obj); ICA.applySettings(); ICA.closeSheet(); if (o.after){ o.after(); ICA.toast("Backup restored"); } else location.reload(); };
+    /* Restore (24 Dec 2026): choosing a file checks it right away and shows it next to this device's progress; the replaced
+       progress is kept for 7 days (UNDO), so a wrong file can be taken back */
+    var UNDO = "itchick-undo-restore", msg = sh.querySelector("#restmsg"), fileIn = sh.querySelector("#restfile");
+    function lessonsDone(x){ return Object.keys((x && x.lessons) || {}).filter(function(k){ return (x.lessons[k] || {}).done; }).length; }
+    function when(t){ return t ? new Date(t).toLocaleString([], Object.assign({day:"numeric", month:"short", hour:"numeric", minute:"2-digit"}, new Date(t).getFullYear() === new Date().getFullYear() ? {} : {year:"numeric"})) : "Unknown"; }
+    function putBack(obj, note){ if (isObj(obj.prizes)){ pput(obj.prizes); pset(PBASE, null); } ICA.replaceStore(obj); ICA.applySettings(); ICA.closeSheet(); if (o.after){ o.after(); ICA.toast(note); } else location.reload(); }
+    function clearCheck(){ msg.innerHTML = ""; fileIn.value = ""; }
+    function drawUndo(){
+      var u = null, box = sh.querySelector("#undobox"); try { u = JSON.parse(localStorage.getItem(UNDO)); } catch(e){}
+      if (u && Date.now() - u.t > 7 * 864e5){ localStorage.removeItem(UNDO); u = null; }
+      box.innerHTML = u ? '<div class="undo"><span class="small">You restored a backup on '+ICA.esc(when(u.t))+'.</span><button class="btn small" id="undorest">Undo</button></div>' : '';
+      if (u) box.querySelector("#undorest").onclick = function(){ var old; try { old = JSON.parse(u.data); } catch(e){ return; } localStorage.removeItem(UNDO); putBack(old, "Your earlier progress is back"); };
     }
-    sh.querySelector("#restore").onclick = function(){
-      var f = sh.querySelector("#restfile").files[0], txt = sh.querySelector("#resttext").value.trim();
-      if (f){ var r = new FileReader(); r.onload = function(){ tryRestore(String(r.result)); }; r.readAsText(f); }
-      else if (txt) tryRestore(txt);
-      else sh.querySelector("#restmsg").innerHTML = '<div class="fb part"><b>Nothing to restore yet.</b>Choose a file or paste backup text first.</div>';
-    };
+    drawUndo();
+    function tryRestore(text){
+      var obj;
+      try { obj = JSON.parse(text); } catch(err){ obj = null; }
+      if (!obj || obj.v !== 1 || !isObj(obj.lessons)){ clearCheck(); msg.innerHTML = '<div class="fb no"><b>This isn’t an IT CHICK Academy backup.</b>Nothing has changed. The file’s name usually starts with “itchick-backup”.</div>'; return; }
+      var now = ICA.load(), a = lessonsDone(obj), b = lessonsDone(now), less = b - a;
+      msg.innerHTML = '<div class="chkbk" role="group" aria-label="Check this backup"><b>Is this the right backup?</b>'+
+        '<table><tr><td></td><th scope="col">Backup</th><th scope="col">This device</th></tr><tr><th scope="row">Last saved</th><td>'+ICA.esc(when(obj.savedAt))+'</td><td>'+ICA.esc(when(now.savedAt))+'</td></tr><tr><th scope="row">Lessons done</th><td>'+a+'</td><td>'+b+'</td></tr></table>'+
+        (less > 0 ? '<p class="warn">The backup has '+less+' fewer finished lesson'+(less === 1 ? '' : 's')+' than this device.</p>' : '')+
+        '<p class="small">The backup replaces the progress on this device. You can undo it in Settings for 7 days.'+(ICA.syncOn() ? ' Sync is on, so progress from your Google Drive will be added to it.' : '')+'</p>'+
+        '<div class="two"><button class="btn small" id="norest">Cancel</button><button class="btn small primary" id="yesrest">Restore it</button></div></div>';
+      sh.querySelector("#norest").onclick = clearCheck;
+      sh.querySelector("#yesrest").onclick = function(){
+        var cur = ICA.exportText();
+        try { localStorage.setItem(UNDO, JSON.stringify({t:Date.now(), data:cur})); } catch(e){ ICA.download("itchick-before-restore.json", cur); }   // no room for the undo copy: it goes to a file
+        putBack(obj, "Backup restored");
+      };
+      var mr = msg.getBoundingClientRect(), sr = sh.getBoundingClientRect(); if (mr.bottom > sr.bottom) sh.scrollTop += Math.min(mr.bottom - sr.bottom + 12, mr.top - sr.top - 70);
+    }
+    fileIn.onchange = function(){ var f = fileIn.files[0]; if (!f) return; var r = new FileReader(); r.onload = function(){ tryRestore(String(r.result)); }; r.readAsText(f); };
+    sh.querySelector("#restore").onclick = function(){ var txt = sh.querySelector("#resttext").value.trim(); if (txt) tryRestore(txt); else msg.innerHTML = '<div class="fb part"><b>There’s no text yet.</b>Paste your backup text first.</div>'; };
+    if (toProg) setTimeout(function(){ var c = sh.querySelector("#bkcard"); if (c) sh.scrollTop += c.getBoundingClientRect().top - sh.getBoundingClientRect().top - 70; }, 60);
   });
 };
 

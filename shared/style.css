@@ -177,7 +177,7 @@ dialog.sheetbg::backdrop{background:transparent}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--espresso);color:var(--bg);padding:9px 16px;border-radius:99px;font-weight:700;z-index:70;font-size:.92em;box-shadow:var(--shadow);max-width:calc(100% - 32px);text-align:center}
 textarea,input[type=text],input[type=search],input[type=number]{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:10px 12px}
 textarea{min-height:100px;resize:vertical}
-label.lb{font-weight:700;font-size:.9em}
+label.lb{font-weight:700;font-size:.9em;display:inline-block;background:none;box-shadow:none;border-radius:0;padding:0;min-height:0;color:inherit;text-align:inherit}   /* the Arcade's .lb is a yellow tile: a form label must not look like one */
 
 /* tabs */
 .tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
@@ -803,3 +803,18 @@ svg .kw{fill:#fffaf0;stroke:#7d6654;stroke-width:1} svg .kb{fill:#2e1d15} svg .k
 .mmix{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px} .mmix [data-mixplay]{grid-column:1/-1} .mx{appearance:none;text-align:start;font:inherit;color:var(--soft);background:var(--panel2);border:2px dashed var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;min-height:64px} .mx b,.mx span{display:block} .mx span{font-size:.86em} .mx[aria-pressed=true]{background:var(--lupTint);border:2px solid var(--lupine);color:var(--ink)}
 /* labs: the first screen */
 .labgo{display:flex;justify-content:center;text-align:center;min-height:56px;font-size:1.08em} .labcount,.labalt{margin:0;text-align:center} .labcount{color:var(--soft);font-size:.92em} .labhow summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;justify-content:center}
+/* Settings: six groups that open one by one */
+.ssets{display:grid;gap:9px}.sset{background:var(--panel);border:1.5px solid var(--line);border-radius:14px}
+.sset>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:8px 14px;cursor:pointer;list-style:none}.sset>summary::-webkit-details-marker{display:none}
+.sset>summary b{display:block;font-family:var(--display);font-size:1.06em;line-height:1.25}.sset>summary small{display:block;color:var(--soft);font-size:.82em;line-height:1.35}
+.sset>summary svg{width:18px;height:18px;flex:none;color:var(--lupine);transition:transform .15s}.sset[open]>summary svg{transform:rotate(180deg)}.sset>summary:focus-visible{outline:3px solid var(--lupine);outline-offset:-3px;border-radius:12px}
+.ssin{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:4px 14px 16px}.ssin p{margin:0}
+.setcard{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}.setcard>b{font-family:var(--display)}.setcard #syncbox{display:grid;gap:10px}.setcard #syncbox .row{margin:0}
+#settingspanel .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:9px}#settingspanel .two .btn,#settingspanel .setcard .row .btn,#settingspanel .bktext .btn{justify-content:center;text-align:center;min-height:44px}#settingspanel .setcard .row .btn{flex:1}
+#restfile:focus-visible+label{outline:3px solid var(--lupine);outline-offset:2px}#restfile+label{cursor:pointer}
+.chkbk{display:grid;gap:10px;background:var(--lupTint);border:1.5px solid var(--lupine);border-radius:12px;padding:12px;text-align:center}.chkbk table{border-collapse:collapse;width:100%;font-size:.88em}.chkbk td,.chkbk th{padding:6px 5px;border-top:1px solid var(--line);text-align:center;line-height:1.35}.chkbk tr:first-child>*{border-top:0;color:var(--soft)}.chkbk th[scope=row]{text-align:left;font-weight:400;color:var(--soft)}.chkbk td{font-weight:700}.chkbk p{text-wrap:balance}.chkbk .warn{font-weight:700;color:var(--bad)}
+.undo{display:flex;align-items:center;justify-content:space-between;gap:10px}.bktext summary{cursor:pointer;color:var(--soft);min-height:32px;display:list-item;padding-top:6px}.bktext .stack{margin-top:8px}
+/* the title stays at the top beside the ✕, so nothing scrolls behind the ✕ */
+#settingspanel{padding-top:0}#settingspanel>.x{top:10px;margin-top:10px;z-index:3}#settingspanel>h2{position:sticky;top:-6px;border-top:6px solid var(--bg);z-index:2;background:var(--bg);margin:-74px -16px 0;padding:0 70px 0 16px;min-height:70px;display:flex;align-items:center}#settingspanel .sset,#settingspanel .setcard{scroll-margin-top:68px}
+#settingspanel .setcard .two .btn{padding-inline:6px}
+@media (prefers-reduced-motion:reduce){.sset>summary svg{transition:none}}
