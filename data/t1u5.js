@@ -1898,7 +1898,7 @@ ICA.addUnit({
       "A licensor can offer the same work under several licenses, or sell separate permission for uses a CC license doesn’t cover (for example, commercial use of NC material)."
      ]
     },
-    related:["attribution-tasl","copyright-basics"],
+    related:["teach-mixing-open-materials", "attribution-tasl","copyright-basics"],
     sources:[{t:"Creative Commons: About CC Licenses", url:"https://creativecommons.org/share-your-work/cclicenses/"},{t:"Creative Commons: CC0 (No Rights Reserved)", url:"https://creativecommons.org/publicdomain/zero/"},{t:"Creative Commons Wiki: CC0", url:"https://wiki.creativecommons.org/wiki/CC0"}], checked:"2026-11"},
 
    {id:"attribution-tasl", title:"Giving attribution: TASL", aka:["attribution","credit","TASL","how to credit an image"], tags:["copyright","open","skills"],
@@ -2018,7 +2018,7 @@ ICA.addUnit({
       "For children, many regulators now treat engagement-maximizing features as a specific risk, and some laws set design codes for services likely to be used by children."
      ]
     },
-    related:["digital-wellbeing","privacy-policies", "tas-phones-in-schools"],
+    related:["teach-gamification", "digital-wellbeing","privacy-policies", "tas-phones-in-schools"],
     sources:[{t:"FTC Staff Report: Bringing Dark Patterns to Light (2022)", url:"https://www.ftc.gov/system/files/ftc_gov/pdf/P214800%20Dark%20Patterns%20Report%209.14.2022%20-%20FINAL.pdf"},{t:"Android Help: Digital Wellbeing (autoplay alternatives: timers, Focus, Bedtime)", url:"https://support.google.com/android/answer/9346420?hl=en"}], checked:"2026-11"},
 
    {id:"online-harassment", title:"Online harassment, cyberbullying and doxxing", aka:["cyberbullying","doxxing","doxing","trolling","block","report"], tags:["safety","wellbeing"],

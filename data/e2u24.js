@@ -2324,7 +2324,7 @@ ICA.addUnit({
    }
   ]
  },
- "related": [
+ "related": ["eura-ukraine-reforms", 
   "war-and-conflict",
   "international-courts",
   "reading-world-news",

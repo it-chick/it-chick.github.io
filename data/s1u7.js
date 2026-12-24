@@ -4980,7 +4980,7 @@ ICA.addUnit({
      "**Certificates.** A self-made course gives you skill, and no paper. If a job or a license needs an official course, use your own small course to prepare for it, or to fill its gaps."
     ]
    },
-   "related": [
+   "related": ["teach-backward-planning", 
     "study-group",
     "study-practice-test"
    ],
@@ -5151,7 +5151,7 @@ ICA.addUnit({
      "The lesson *Keeping your skills sharp* (Working with AI, Unit 6) shows the same loop for work skills."
     ]
    },
-   "related": [
+   "related": ["teach-ai-tutoring", 
     "study-own-course",
     "study-practice-test"
    ],
@@ -5230,7 +5230,7 @@ ICA.addUnit({
      "A result measures one day and one set of questions. It’s information for the next plan."
     ]
    },
-   "related": [
+   "related": ["teach-practice-or-test", 
     "study-own-course"
    ],
    "read": [

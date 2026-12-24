@@ -1691,7 +1691,7 @@ ICA.addUnit({
      pro:["A **layered explanation** has three layers: headline, core and an offered deep layer (after the talk, a handout, a link).",
       "Respect experts without singling out beginners: “If you already know this part, here’s a quick reminder.” Invite experts to contribute. Never say “for the beginners in the room”.",
       "Watch small judging words: “just”, “simply”, “obviously”, “it’s easy”. With experts, avoid the opposite mistake of jargon used to impress."]},
-    related:["curse-of-knowledge-explaining","clear-explanations"],
+    related:["teach-mixed-levels", "curse-of-knowledge-explaining","clear-explanations"],
     read:[{book:"eps", where:"Chapter 12 “Informative Speaking”, Section 12.4 “Guidelines for Preparing an Informative Speech”"}],
     sources:[{t:"Kalyuga, Ayres, Chandler and Sweller (2003), The expertise reversal effect (University of Wollongong)", url:"https://ro.uow.edu.au/edupapers/136"}], checked:"2026-12"},
 
@@ -1705,7 +1705,7 @@ ICA.addUnit({
      pro:["On a video call, say what is on the screen, move the pointer slowly and say where it is, zoom in, and stop sharing when you are done.",
       "Describe the key point of every visual out loud. A **visual description** helps people who are blind or have low vision, people on small screens, and anyone who looked away.",
       "Slide design is covered in Digital Foundations, Unit 10 (“Presentations people remember”)."]},
-    related:["slide-visuals","numbers-out-loud","demonstrations-how-to"],
+    related:["teach-words-and-pictures", "slide-visuals","numbers-out-loud","demonstrations-how-to"],
     read:[{book:"eps", where:"Chapter 9 “Presentation Aids in Speaking”"}],
     sources:[{t:"Mayer (2023), Research-based principles for designing multimedia instruction (University of New Hampshire)", url:"https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-research-based-principles-for-designing-multimedia-instruction-mayer.pdf"}], checked:"2026-12"},
 
@@ -1720,7 +1720,7 @@ ICA.addUnit({
      pro:["P. David Pearson and Margaret Gallagher (1983) described the **gradual release of responsibility**: the teacher does less and the learner more, from modeling, to guided practice, to independent practice. Teachers often call it “I do, we do, you do”.",
       "In the “you do” stage, give one specific piece of feedback at a time, and say what went well.",
       "By phone, ask the learner what they see after each step, use their landmarks, and go back to the last checkpoint that worked when they get lost."]},
-    related:["explaining-processes","checking-understanding"],
+    related:["teach-fading-support", "explaining-processes","checking-understanding"],
     read:[{book:"eps", where:"Chapter 12 “Informative Speaking”, Section 12.2 “Types of Informative Speeches”"}],
     sources:[{t:"Tucker, Barton and others, Exploring Public Speaking, Chapter 12", url:"https://oer.galileo.usg.edu/communication-textbooks/1/"}], checked:"2026-12"},
 
@@ -1734,7 +1734,7 @@ ICA.addUnit({
       "**Chunk and check**: explain a small part, check it, then move on, instead of waiting until the end."],
      pro:["In groups, get everyone to answer at once (fingers, cards, chat), give wait time, use pair talk, seed a common question, and offer private ways to ask. In some workplaces and cultures, a public question can feel like a challenge to the speaker; give several routes without assuming.",
       "When a check shows a gap, don’t repeat the same words louder. Use an example, an analogy, a picture or a demonstration, and take the responsibility: “I didn’t explain that part well.”"]},
-    related:["handling-questions","demonstrations-how-to","clear-explanations"],
+    related:["teach-questions-for-all", "handling-questions","demonstrations-how-to","clear-explanations"],
     read:[{book:"eps", where:"Appendix C “Public Speaking Online”, Section 18.2 “During the Web Speech”"}],
     sources:[{t:"AHRQ Health Literacy Universal Precautions Toolkit: Use the Teach-Back Method (Tool 5)", url:"https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html"},{t:"AHRQ Health Literacy Universal Precautions Toolkit: Encourage Questions (Tool 14)", url:"https://www.ahrq.gov/health-literacy/improve/precautions/tool14.html"}], checked:"2026-12"},
 

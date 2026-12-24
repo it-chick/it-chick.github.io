@@ -815,7 +815,7 @@ ICA.addUnit({
       "Method: area specialists rely on language skills, archives, fieldwork and close reading, and increasingly on comparison, “Japan as a case of…” rather than “Japan as unique”. A good test for a research paper on Japan is to state what Japan is a case of (an aging democracy, a US ally, an aid donor, a dominant-party system) and which wider literature the findings speak to."
      ]
     },
-    related:["nihonjinron","ruth-benedict","postcolonialism-ir","global-ir","finding-japanese-research"],
+    related:["eura-country-brief", "nihonjinron","ruth-benedict","postcolonialism-ir","global-ir","finding-japanese-research"],
     read:[{book:"eirt", where:"Chapter 16 “Asian Perspectives”"}],
     sources:[{t:"Association for Asian Studies: History", url:"https://www.asianstudies.org/catalog/history/"},{t:"European Association for Japanese Studies: About", url:"https://eajs.eu/about/"},{t:"British Association for Japanese Studies: BAJS History", url:"https://www.bajs.org.uk/?p=693"},{t:"Institute of Science Tokyo Library: What is CiNii Research?", url:"https://www.libra.titech.ac.jp/en/databases/cir"}],
     checked:"2026-11"},

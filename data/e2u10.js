@@ -2126,7 +2126,7 @@ ICA.addUnit({
    "**Khazar Judaism.** The sources are few, and some were shaped to support the ruling family. Ibn Rusta reports that the chief ruler and some leaders were Jewish, while others kept a religion like that of the Turks. The date and extent are debated."
   ]
  },
- "related": [
+ "related": ["eura-alphabets-eurasia", 
   "mongol-empire",
   "premodern-trade-networks",
   "timur-and-the-timurids"

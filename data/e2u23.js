@@ -1794,7 +1794,7 @@ ICA.addUnit({
       "Overlapping memberships complicate the picture: many African states belong to several regional economic communities at once, each with its own trade rules. This is an example of what the economist Jagdish Bhagwati called the “spaghetti bowl” of overlapping trade agreements."
      ]
     },
-    related:["united-nations","global-trade","global-ir","sovereignty"],
+    related:["eura-eu-enlargement", "united-nations","global-trade","global-ir","sovereignty"],
     read:[{book:"ospol", where:"Section 15.4 “How Do Regional IGOs Contribute to Global Governance?”"}],
     sources:[{t:"ASEAN: About ASEAN", url:"https://asean.org/about-asean"},{t:"African Union: Member States", url:"https://au.int/en/member_states/countryprofiles2"},{t:"MERCOSUR: Mercosur countries", url:"https://www.mercosur.int/en/about-mercosur/mercosur-countries"}],
     checked:"2026-11"},
@@ -1923,7 +1923,7 @@ ICA.addUnit({
       "Measuring success is hard: atrocities that are prevented leave no headlines, while failures are highly visible. Researchers therefore study near-misses and cases where early diplomacy, the presence of peacekeepers or the threat of prosecution may have changed leaders’ calculations, and debate how much credit any international action deserves."
      ]
     },
-    related:["human-rights-regime","un-security-council","international-courts","peacekeeping"],
+    related:["eura-kosovo-status", "human-rights-regime","un-security-council","international-courts","peacekeeping"],
     read:[{book:"eir", where:"Chapter 11 “Protecting People”"}],
     sources:[{t:"UN Office on Genocide Prevention and the Responsibility to Protect: About R2P", url:"https://www.un.org/en/genocide-prevention/responsibility-protect/about"}],
     checked:"2026-11"},

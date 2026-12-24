@@ -1077,7 +1077,7 @@ ICA.addUnit({
       "**Distinguish** the monetary trilemma from Rodrik’s political trilemma (Unit 1), which concerns hyperglobalization, democracy and national sovereignty."
      ]
     },
-    related:["bretton-woods-institutions","dollar-dominance-debate","financial-crises-ipe","bretton-woods-governance"],
+    related:["eura-euro-and-budgets", "bretton-woods-institutions","dollar-dominance-debate","financial-crises-ipe","bretton-woods-governance"],
     read:[{book:"osecon", where:"Chapter 29, section 29.4 “Exchange Rate Policies”"}],
     sources:[{t:"Ruggie, “International regimes, transactions, and change: embedded liberalism in the postwar economic order”, International Organization 36(2), 1982 (DOI)", url:"https://doi.org/10.1017/S0020818300018993"},{t:"OpenStax, Principles of Economics 3e (Chapter 29)", url:"https://openstax.org/details/books/principles-economics-3e"}],
     checked:"2026-11"},

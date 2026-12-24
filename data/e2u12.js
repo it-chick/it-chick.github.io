@@ -2107,7 +2107,7 @@ ICA.addUnit({
       ]
      ]
     },
-    "For Russia’s war against Ukraine, see International Relations, Unit 27, Lesson 10. For Yugoslavia’s wars, see Lessons 5 and 12 here."
+    "For Russia’s war against Ukraine, see International Relations, Unit 27, Lesson 10. For Yugoslavia’s wars, see Lessons 5 and 12 here. For the years since, see International Studies, Units 28 and 29."
    ]
   },
   {

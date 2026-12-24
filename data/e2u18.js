@@ -1594,7 +1594,7 @@ ICA.addUnit({
       "Classification is contested near the borders between types. Hybrid regimes can be stable for decades. When classifying, state the definition and source you use, and the year."
      ]
     },
-    related:["democracy-indices","parliamentary-vs-presidential","political-systems","south-korea-democratisation","latin-american-democratisation"],
+    related:["eura-repairing-democracy", "democracy-indices","parliamentary-vs-presidential","political-systems","south-korea-democratisation","latin-american-democratisation"],
     read:[{book:"ospol", where:"Chapter 13, sections 13.2 “Categorizing Contemporary Regimes” and 13.3 “Recent Trends: Illiberal Representative Regimes”"}],
     sources:[{t:"Our World in Data: The “Regimes of the World” data: how do researchers measure democracy?", url:"https://ourworldindata.org/regimes-of-the-world-data"},{t:"OpenStax, Introduction to Political Science, 13.2 Categorizing Contemporary Regimes", url:"https://openstax.org/books/introduction-political-science/pages/13-2-categorizing-contemporary-regimes"}],
     checked:"2026-12"},
@@ -1617,7 +1617,7 @@ ICA.addUnit({
       "Good practice: name the index, edition and year; compare two indices; read the methodology; prefer trends and categories to ranks."
      ]
     },
-    related:["regime-types","what-constitutions-do"],
+    related:["eura-repairing-democracy", "regime-types","what-constitutions-do"],
     read:[{book:"ospol", where:"Chapter 13, section 13.2 “Categorizing Contemporary Regimes” (the part “Regime Types and Data Analysis”)"}],
     sources:[{t:"Freedom House: Freedom in the World Research Methodology", url:"https://freedomhouse.org/reports/freedom-world/freedom-world-research-methodology"},{t:"Our World in Data: Democracy index (EIU)", url:"https://ourworldindata.org/grapher/democracy-index-eiu"},{t:"Our World in Data: The “Regimes of the World” data", url:"https://ourworldindata.org/regimes-of-the-world-data"}],
     checked:"2026-12"}

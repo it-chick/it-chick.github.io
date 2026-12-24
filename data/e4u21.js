@@ -1814,7 +1814,7 @@ ICA.addUnit({
       "Free movement for citizens of member states exists alongside separate, often stricter, rules for third-country nationals, who usually need national visas and permits even inside a free-movement area. Researchers therefore speak of regimes that open internal mobility while tightening external borders."
      ]
     },
-    related:["citizenship","borders-and-sovereignty","migrant-workers-rights","regional-organizations"],
+    related:["eura-european-memberships", "citizenship","borders-and-sovereignty","migrant-workers-rights","regional-organizations"],
     read:[{book:"imis", where:"Chapter 20 “Migration Governance”"}],
     sources:[{t:"African Union: Protocol to the Treaty Establishing the African Economic Community Relating to Free Movement of Persons, Right of Residence and Right of Establishment", url:"https://au.int/en/treaties/protocol-treaty-establishing-african-economic-community-relating-free-movement-persons"},{t:"Migration Policy Centre (EUI): Is free movement in Europe an anomaly? The new open borders policy in South America", url:"https://migrationpolicycentre.eu/is-free-movement-in-europe-an-anomaly-the-new-open-borders-policy-in-south-america/"}],
     checked:"2026-12"},

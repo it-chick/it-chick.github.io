@@ -2376,7 +2376,7 @@ ICA.addUnit({
       "Include people who use assistive technology where possible; their problems are often invisible to everyone else."
      ]
     },
-    related:["usability-heuristics-guide","design-process-loop","accessibility-in-practice"],
+    related:["teach-tryout", "usability-heuristics-guide","design-process-loop","accessibility-in-practice"],
     sources:[{t:"Nielsen Norman Group: Why You Only Need to Test with 5 Users", url:"https://nngroup.com/articles/why-you-only-need-to-test-with-5-users/"}],
     checked:"2026-12"},
    {id:"deceptive-design", title:"Deceptive patterns and honest design", aka:["dark patterns","deceptive patterns","confirmshaming","preselection","hard to cancel","visual interference"], tags:["screens","ethics"],

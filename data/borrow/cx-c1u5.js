@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"teach-words-and-pictures":{"k":["teach-dual-coding"],"b":["c1u5-l1"]},"teach-short-video-audio":{"k":["teach-passing-information","teach-segmenting","teach-over-the-shoulder"],"b":["c1u5-l2"]},"teach-many-worlds":{"k":["teach-background-knowledge","teach-surface-and-idea","teach-example-check"],"b":["c1u5-l3"]},"teach-lessons-for-everybody":{"k":["teach-barrier","teach-udl","teach-adjustment"],"b":["c1u1-l3","c1u5-l4"]},"teach-mixing-open-materials":{"k":["teach-collection","teach-adaptation","teach-credit-list"],"b":["c1u5-l5"]}});

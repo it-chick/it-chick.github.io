@@ -976,7 +976,7 @@ ICA.addUnit({
       "**Cases often taught.** Yugoslavia (security dilemma), Sri Lanka (outbidding and language policy from 1956), Rwanda (colonial categories, propaganda and organized genocide in 1994), Indian cities (civic ties).",
       "**Data cautions.** Coding “ethnic groups” requires decisions about which identities are politically relevant, and those decisions can shape results. Conflict datasets (see {{ir-datasets}}) record events, not meanings. Combine large-N findings with case knowledge, and avoid explanations that treat any group as inherently violent."
      ]},
-    related:["identity-and-difference","minority-and-indigenous-rights","security-dilemma","war-and-conflict"],
+    related:["eura-dayton-system", "identity-and-difference","minority-and-indigenous-rights","security-dilemma","war-and-conflict"],
     read:[{book:"soc", where:"Chapter 11, Section 11.4 “Intergroup Relationships”"}],
     sources:[{t:"Cederman, Wimmer and Min, “Why Do Ethnic Groups Rebel? New Data and Analysis”, World Politics 62(1), 2010 (DOI)", url:"https://doi.org/10.1017/S0043887109990219"},{t:"Neil DeVotta, Standardization and ethnocracy in Sri Lanka, UNU-WIDER Working Paper 2022/86", url:"https://www3.wider.unu.edu/sites/default/files/Publications/Working-paper/PDF/wp2022-86-standardization-and-ethnocracy-in-Sri-Lanka.pdf"}],
     checked:"2026-11"},
@@ -1024,7 +1024,7 @@ ICA.addUnit({
       "**Soft power.** States train clergy abroad, fund religious institutions, host forums and promote heritage (India’s International Day of Yoga, from 2014; China’s World Buddhist Forums, from 2006; Gulf, Iranian, Turkish and Moroccan outreach). Mandaville and Hamid (2018) study religion as statecraft. Hurd (2015) warns that promoting “religious freedom” can mean governments defining acceptable religion for others.",
       "**Using data well.** Affiliation counts say little about belief intensity, practice or political views; compare surveys, and note how categories differ across countries."
      ]},
-    related:["secularization","clash-of-civilizations-debate","joseph-nye"],
+    related:["eura-turkiye-republic", "secularization","clash-of-civilizations-debate","joseph-nye"],
     read:[{book:"eir", where:"Chapter 9 “Religion and Culture”"}],
     sources:[{t:"Pew Research Center: How the Global Religious Landscape Changed From 2010 to 2020 (2025)", url:"https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"},{t:"LibreTexts mirror of E-IR International Relations, Chapter 9 “Religion and Culture”", url:"https://socialsci.libretexts.org/Bookshelves/Sociology/International_Sociology/Book%3A_International_Relations_(McGlinchey)/09%3A_Religion_and_Culture/9.05%3A_Conclusion"},{t:"Prime Minister of Japan and His Cabinet: The Constitution of Japan (English translation)", url:"https://japan.kantei.go.jp/constitution_and_government_of_japan/constitution_e.html"}],
     checked:"2026-11"},

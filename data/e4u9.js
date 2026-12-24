@@ -1097,7 +1097,7 @@ ICA.addUnit({
       {tip:"Compare paper and practice separately: strong treaty texts can coexist with cautious behavior, and weak texts alongside effective habits."}
      ]
     },
-    related:["regional-organizations","shanghai-cooperation-organisation","ernst-haas","global-ir","amitav-acharya"],
+    related:["eura-eu-lawmaking", "regional-organizations","shanghai-cooperation-organisation","ernst-haas","global-ir","amitav-acharya"],
     read:[{book:"ospol", where:"Chapter 15, section 15.4 “How Do Regional IGOs Contribute to Global Governance?”"}],
     sources:[{t:"Charter of the Association of Southeast Asian Nations (2007), text via the University of Oslo treaty library", url:"https://jus.uio.no/english/services/library/treaties/14/14-03/asean_charter.html"},{t:"Constitutive Act of the African Union (2000), text via the Center for Human Rights, University of Pretoria", url:"https://www.chr.up.ac.za/images/centrenews/2022/Constitutive_Act_of_the_African_Union.pdf"},{t:"Inter-American Democratic Charter (2001), text via the University of Minnesota Human Rights Library", url:"https://hrlibrary.umn.edu/oasinstr/demcharter-2001.html"},{t:"Al Jazeera, “African Union suspends Niger with immediate effect over July 26 coup” (22 August 2023)", url:"https://www.aljazeera.com/news/2023/8/22/african-union-suspends-niger-with-immediate-effect-for-july-26-coup"}],
     checked:"2026-11"},

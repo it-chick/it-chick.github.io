@@ -966,7 +966,7 @@ ICA.addUnit({
       "A CCQ set can be written from a **meaning analysis** of the form: time, duration, completion, certainty, strength and attitude. For *had better*, the dimensions are warning, consequence and speaker’s authority; for the present perfect of experience, the dimensions are time period, reach to now and relevance.",
       "Timelines map the relation between the **time of the situation** and the **reference time**. They fit simple and perfect meanings well, and they fit progressive and modal meanings less well. When a timeline needs many exceptions, a CCQ is a better tool."
      ]},
-    related:["short-explanations-english","tense-and-time-english","perfect-present-perfect-english"], read:[{book:"eling", where:"The Adult Language Learning chapter, section “Adults are not children”"}],
+    related:["teach-questions-for-all", "short-explanations-english","tense-and-time-english","perfect-present-perfect-english"], read:[{book:"eling", where:"The Adult Language Learning chapter, section “Adults are not children”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"}], checked:"2026-11"},
    {id:"why-questions-english", title:"Answering why: a/an, I’m loving it, have got", aka:["a or an","stative verbs with -ing","have got"], tags:["explaining","usage"],
     summary:"Three common why-questions have different answers: a/an follows sound, I’m loving it is a marked informal use, and have got differs by variety and register.",

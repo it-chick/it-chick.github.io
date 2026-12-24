@@ -1032,7 +1032,7 @@ ICA.addUnit({
       "Qualitative appraisal has its own vocabulary: credibility, transferability, dependability and confirmability, proposed by Lincoln and Guba (1985), are often used in place of internal validity, generalizability, reliability and objectivity (Unit 7 covers these: see {{trustworthiness}}). Humanities critique works through argument: whether the evidence is representative of the archive or the body of texts studied, whether translations and editions are reliable, and whether rival readings are fairly addressed."
      ]
     },
-    related:["reading-results","statistical-significance-basics","ai-reading-tools","evaluating-sources","retractions","systematic-reviews"],
+    related:["teach-tool-evidence", "reading-results","statistical-significance-basics","ai-reading-tools","evaluating-sources","retractions","systematic-reviews"],
     read:[{book:"bhatt", where:"Chapter 5 “Research Design”"},{book:"acrl", where:"Frame “Scholarship as Conversation”"}],
     sources:[{t:"CASP: Critical Appraisal Skills Programme checklists", url:"https://casp-uk.net/casp-tools-checklists/systematic-reviews-meta-analysis-rcts/"},{t:"EQUATOR Network: CONSORT 2025", url:"https://www.equator-network.org/reporting-guidelines/consort/"}], checked:"2026-11"},
 

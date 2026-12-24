@@ -5362,7 +5362,7 @@ ICA.addUnit({
      "**Captions and descriptions for video.** Microsoft distinguishes subtitles (usually the dialogue), closed captions (dialogue plus important sounds) and video descriptions (narration of what is shown, during natural pauses). A video whose meaning is in the pictures needs a description as well as captions."
     ]
    },
-   "related": [
+   "related": ["teach-lessons-for-everybody", 
     "slide-design",
     "slide-visuals",
     "sharing-presentations",

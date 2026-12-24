@@ -1703,7 +1703,7 @@ ICA.addUnit({
       "Practical habits for givers: give feedback soon, give coaching in private, ask first, choose one or two points, and give praise separately rather than wrapping criticism in a “sandwich”. For receivers: say thank you, ask for examples, paraphrase, use an “and” sentence to disagree with part of it, and ask for small, specific feedback often.",
       "Feedback upward works best with permission, a focus on impact, and an idea rather than a verdict. Workplaces differ in how direct feedback is: adjust the softness, not the clarity.",
       "Insults, threats, or comments about someone’s body, background or identity are not feedback; they may be harassment and need support."]},
-    related:["i-statements-nvc","apologizing-well","empathic-listening"],
+    related:["teach-exercise-feedback", "i-statements-nvc","apologizing-well","empathic-listening"],
     read:[{book:"commprac", where:"Chapter 4 “Listening”, Section 4.4 “Becoming A Better Listener”"}],
     sources:[{t:"Kluger & DeNisi (1996), The effects of feedback interventions on performance (Hebrew University research portal)", url:"https://cris.huji.ac.il/en/publications/the-effects-of-feedback-interventions-on-performance-a-historical/"},{t:"University of Calgary HR: SBI model", url:"https://www.ucalgary.ca/hr/training-development/connect-perform/one-one-meetings/sbi-model"},{t:"Ohio State University Fisher College of Business: the science and art of receiving feedback", url:"https://fisher.osu.edu/blogs/leadreadtoday/science-and-art-receiving-feedback"}], checked:"2026-12"},
 

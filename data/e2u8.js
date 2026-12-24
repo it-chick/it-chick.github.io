@@ -192,7 +192,7 @@ ICA.addUnit({
       {list:[
         "**Dutch disease.** A resource boom raises the value of a country’s currency. Its other exports, such as factory goods and crops, become expensive and lose sales. The name comes from the Netherlands after it found large gas fields in 1959.",
         "**Volatile prices.** Oil and metal prices rise and fall sharply, so budgets based on them swing too.",
-        "**Weak accountability.** A government paid by resource companies needs less tax from its citizens, so citizens have less power over it. International Studies, Unit 27 explains this as [[rentier-state|rentier state]] theory."
+        "**Weak accountability.** A government paid by resource companies needs less tax from its citizens, so citizens have less power over it. International Studies, Unit 30 explains this as [[rentier-state|rentier state]] theory."
       ]},
       "Others argue that the “curse” is not a law of nature. Botswana found diamonds soon after independence in 1966. It shared the mining business with the company De Beers, saved part of the income and was one of the world’s fastest-growing economies for decades. Norway found oil in 1969 and puts government oil income into a **sovereign wealth fund**, a state savings fund that invests abroad. Chile has managed copper income with budget rules.",
       {h:"Botswana’s diamonds, step by step"},
@@ -1705,7 +1705,7 @@ ICA.addUnit({
       "**Responsibility.** The Aral Sea shrank after Soviet planners diverted the Amu Darya and Syr Darya for cotton irrigation from the 1960s. NASA imagery shows the eastern South Aral Sea dry by 2014; the Kok-Aral dam (2005) restored the northern part. Integrated water resources management ([[iwrm]]) and the human right to water ([[human-right-to-water]]) are the main policy frameworks discussed in International Studies, Unit 18."
      ]
     },
-    related:["resources-geography","farming-and-land-use"],
+    related:["eura-syr-amu-water", "resources-geography","farming-and-land-use"],
     read:[{book:"hgeog", where:"Chapter 13 “Environment and Resources”, section “Preservation of Natural Resources”"}],
     sources:[{t:"USGS Water Science School: Where is Earth’s water?", url:"https://www.usgs.gov/water-science-school/science/where-earths-water"},{t:"FAO SDG indicator 6.4.2: Level of water stress", url:"https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/642-water-stress/2/en"},{t:"UN-Water: Transboundary waters", url:"https://www.unwater.org/water-facts/transboundary-waters"},{t:"Philip Micklin (1988), Desiccation of the Aral Sea: a water management disaster in the Soviet Union, Science 241", url:"https://soviethistory.msu.edu/assets/pdf/micklin.pdf"}],
     checked:"2026-12"},
