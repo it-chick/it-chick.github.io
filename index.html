@@ -497,7 +497,7 @@ ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
   refreshDesk();
   var st = ICA.load(), up = nextLesson(st); if (up) ICA.soon(up.l.unit);   /* the lesson behind the Start button */
   ICA.coursesHere = refreshDesk;   /* Settings may open My courses on this page */
-  if (location.hash === "#courses" && st.welcomed){ history.replaceState(null, "", location.pathname); ICA.courseSheet(refreshDesk); }
+  if (location.hash === "#courses" && (st.welcomed || st.last || Object.keys(st.lessons).length)){ history.replaceState(null, "", location.pathname); ICA.courseSheet(refreshDesk); }
   else if (location.hash === "#setup" || (!st.welcomed && !st.last && !Object.keys(st.lessons).length)){ if (location.hash) history.replaceState(null, "", location.pathname); setupWithIntro(); }
 });
 })();
