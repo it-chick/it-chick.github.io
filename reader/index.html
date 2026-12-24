@@ -20,9 +20,10 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<link rel="stylesheet" href="../shared/style.css?v=a1a48536">
 <script src="../shared/catalog.js?v=2c42c13d"></script>
-<script src="../shared/engine.js?v=ad0d3c50"></script>
+<script src="../shared/engine.js?v=438d6e25"></script>
+<script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/readaloud.js?v=9000a2cc"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
@@ -303,7 +304,7 @@ function libDraw(){
     shown += n;
     html += '<details class="libgrp" data-g="'+g[0]+'"'+(open ? ' open' : '')+'><summary><span class="libgh">'+esc(g[1])+'</span><span class="libgn">'+n+(n === 1 ? ' book' : ' books')+'</span><span class="libgt">'+ts.map(function(t){ return esc(ICA.tracks[t].name); }).join(", ")+'</span></summary>'+ts.map(function(t){
       var tr = ICA.tracks[t], bs = by[t].sort(function(x, y){ return (x.main === t ? 0 : 1) - (y.main === t ? 0 : 1) || (y.here - x.here) || x.title.localeCompare(y.title); });
-      return '<div class="libtr"><h3><span aria-hidden="true">'+tr.icon+'</span> '+esc(tr.name)+(mine.indexOf(t) > -1 ? ' <span class="mine">Your course</span>' : '')+'</h3><ul class="books">'+bs.map(function(b){ return bookRow(b, t); }).join("")+'</ul></div>'; }).join("")+'</details>';
+      return '<div class="libtr"><h3>'+ICA.cic(t)+' '+esc(tr.name)+(mine.indexOf(t) > -1 ? ' <span class="mine">Your course</span>' : '')+'</h3><ul class="books">'+bs.map(function(b){ return bookRow(b, t); }).join("")+'</ul></div>'; }).join("")+'</details>';
   });
   if (more.length){ shown += more.length; html += '<details class="libgrp" data-g="more" open><summary><span class="libgh">Other books</span><span class="libgn">'+more.length+'</span></summary><ul class="books">'+more.map(function(b){ return bookRow(b, ""); }).join("")+'</ul></details>'; }
   out.innerHTML = shown ? html : '<div class="libnone"><p><b>No books match'+(LIB.q.trim() ? ' “'+esc(LIB.q.trim())+'”' : ' these filters')+'.</b></p><p class="small muted">Try a shorter word, choose <b>All</b>'+(LIB.scope === "here" ? ', or switch to <b>All course books</b>' : '')+'.</p><button type="button" class="btn small" id="libreset">Show every book</button></div>';
@@ -354,7 +355,7 @@ function page(id, num){
       (prev ? '<a href="#'+id+'/'+prev.n+'"><span>← Previous</span>'+esc(prev.n.indexOf(".")>0 ? (c.label === "" ? "" : prev.n+" ")+prev.title : "Introduction")+'</a>' : prevC ? '<a href="#'+id+'/'+prevC.n+'"><span>← Previous chapter</span>'+esc(prevC.title)+'</a>' : '<span></span>')+
       (next ? '<a class="nx" href="#'+id+'/'+next.n+'"><span>Next →</span>'+esc((c.label === "" ? "" : next.n+" ")+next.title)+'</a>' : nextC ? '<a class="nx" href="#'+id+'/'+nextC.n+'"><span>Next chapter →</span>'+esc(nextC.title)+'</a>' : '<span></span>')+'</nav>';
     app.innerHTML = '<article class="rd">'+
-      '<div class="rtools">'+backLink()+'<div class="rbtns">'+(window.ICAListen && ICAListen.supported ? '<button class="btn small" type="button" data-readaloud aria-pressed="false">🔊 Listen</button>' : '')+einkBtn()+'<div class="sz" role="group" aria-label="Text size"><button class="btn small ghost" data-sz="-1" aria-label="Smaller text">A−</button><button class="btn small ghost" data-sz="1" aria-label="Larger text">A+</button></div></div></div>'+
+      '<div class="rtools">'+backLink()+'<div class="rbtns">'+(window.ICAListen && ICAListen.supported ? '<button class="btn small" type="button" data-readaloud aria-pressed="false">'+ICA.cic("ui-sound", "bare")+' Listen</button>' : '')+einkBtn()+'<div class="sz" role="group" aria-label="Text size"><button class="btn small ghost" data-sz="-1" aria-label="Smaller text">A−</button><button class="btn small ghost" data-sz="1" aria-label="Larger text">A+</button></div></div></div>'+
       '<div class="eyebrow"><a href="#'+esc(id)+'">'+esc(b.title)+'</a>'+(s.n.indexOf(".") > 0 ? ' · '+chLabel(c) : c.label === "" ? '' : ' · Chapter '+c.n)+'</div>'+
       '<h1>'+(s.n.indexOf(".")>0 && c.label !== "" ? esc(s.n)+' ' : '')+esc(s.title)+'</h1>'+
       (s.goals ? (s.goals.indexOf('<p class="by">') === 0 ? s.goals : '<div class="goals">'+s.goals+'</div>') : '')+s.html+

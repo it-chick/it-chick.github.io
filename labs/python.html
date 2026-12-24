@@ -12,8 +12,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
-<script src="../shared/engine.js?v=ad0d3c50"></script>
+<link rel="stylesheet" href="../shared/style.css?v=a1a48536">
+<script src="../shared/engine.js?v=438d6e25"></script>
+<script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/pylab.js?v=a4a513b1"></script>
 <script src="../data/lab-python.js?v=3638d0e9"></script>
 <style>
@@ -83,7 +84,7 @@ function home(){
   var st = store(), n = LIST.filter(function(c){ return st[c.id] && st[c.id].done; }).length;
   app.innerHTML = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Python Lab</h1>'+
     '<p class="lead">Write real Python and see what it does. You don’t need to know anything yet.</p></div>'+
-    ICA.labStart(LIST, st)+'<p class="labalt"><a href="#scratch">📝 Scratchpad: a blank page to try any Python</a></p>'+
+    ICA.labStart(LIST, st)+'<p class="labalt"><a href="#scratch">'+ICA.cic("ui-pad", "bare")+' Scratchpad: a blank page to try any Python</a></p>'+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
       return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';

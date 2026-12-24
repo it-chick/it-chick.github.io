@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v337";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v338";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -432,11 +432,11 @@ ICA.blocks = function(list){
     if (b.lab === "design") return designLink(b);
     if (b.lab === "write") return writeLink(b);
     if (b.lab === "music") return musicLink(b);
-    if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">🀄 Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
-    if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">📈 Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
-    if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">📚 Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
-    if (b.lab && /^pl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/python.html#'+ICA.esc(b.lab)+'"><b class="h">🐍 Practice in the Python Lab</b><span>'+ICA.md(b.t || "Try it for real")+' →</span></a>';
-    if (b.lab) return /^wl-/.test(b.lab) ? '<a class="callout labcall" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.lab)+'"><b class="h">🌐 Practice in the Web Lab</b><span>'+ICA.md(b.t || "Try it live")+' →</span></a>' : '<a class="callout labcall" href="'+ICA.base+'labs/formula.html#'+ICA.esc(b.lab)+'"><b class="h">🧮 Practice in the Formula Lab</b><span>'+ICA.md(b.t || "Try it on a real practice sheet")+' →</span></a>';
+    if (b.lab && /^kl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/kanji.html#'+ICA.esc(b.lab)+'"><b class="h">'+ICA.cic("lab-kanji")+' Practice in the Kanji Lab</b><span>'+ICA.md(b.t || "Daily spaced review")+' →</span></a>';
+    if (b.lab && /^dl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/data.html#'+ICA.esc(b.lab)+'"><b class="h">'+ICA.cic("lab-data")+' Practice in the Data Lab</b><span>'+ICA.md(b.t || "Try it with real data")+' →</span></a>';
+    if (b.lab && /^cl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/cite.html#'+ICA.esc(b.lab)+'"><b class="h">'+ICA.cic("lab-cite")+' Practice in the Citation Lab</b><span>'+ICA.md(b.t || "Build a real reference")+' →</span></a>';
+    if (b.lab && /^pl-/.test(b.lab)) return '<a class="callout labcall" href="'+ICA.base+'labs/python.html#'+ICA.esc(b.lab)+'"><b class="h">'+ICA.cic("lab-python")+' Practice in the Python Lab</b><span>'+ICA.md(b.t || "Try it for real")+' →</span></a>';
+    if (b.lab) return /^wl-/.test(b.lab) ? '<a class="callout labcall" href="'+ICA.base+'labs/web.html#'+ICA.esc(b.lab)+'"><b class="h">'+ICA.cic("lab-web")+' Practice in the Web Lab</b><span>'+ICA.md(b.t || "Try it live")+' →</span></a>' : '<a class="callout labcall" href="'+ICA.base+'labs/formula.html#'+ICA.esc(b.lab)+'"><b class="h">'+ICA.cic("lab-formula")+' Practice in the Formula Lab</b><span>'+ICA.md(b.t || "Try it on a real practice sheet")+' →</span></a>';
     if (b.piano) return window.ICAMusic ? ICAMusic.html(b.piano, b.cap) : "";
     if (b.score || b.tap || b.hear || b.mix) return !window.ICAScore ? "" : b.score ? ICAScore.html(b) : b.tap ? ICAScore.tapHTML(b) : b.hear ? ICAScore.hearHTML(b.hear, b.cap) : ICAScore.mixHTML(b.cap);
     if (b.fig) return ICA.figHTML(b);
@@ -727,10 +727,19 @@ ICA.settingsSheet = function(o){
   });
 };
 
+/* Drawn icons (24 Dec 2026): shared/icons.js, made by dev/icons/icons.py. ICA.cic("t1"), ICA.cic("lab-python"), ICA.cic("ui-gear", "bare").
+   A course gets the background color of its subject group; "bare" has no background. Without a drawing, a course shows its emoji. */
+ICA.cic = function(id, cls){
+  var d = (ICA.ICONS || {})[id], t = (ICA.tracks || {})[id], g = t && ICA.groupOf ? ICA.groupOf(id).id : "";
+  return '<span class="'+(cls ? cls+" " : "")+(d ? "cic"+(g ? " g-"+g : "") : "")+'" aria-hidden="true">'+(d ? '<svg viewBox="0 0 48 48" focusable="false">'+d+'</svg>' : t ? t.icon || "" : id === "ui-gear" ? "⚙︎" : "")+'</span>';
+};
+/* the number of a unit in the color of its course group (units have no pictures) */
+ICA.unum = function(u, cls){ return '<span class="'+(cls ? cls+" " : "")+'cic unum g-'+(ICA.groupOf ? ICA.groupOf(u.track).id : "")+'" aria-hidden="true">'+u.n+'</span>'; };
+
 /* ---------- top bar used by every app ---------- */
 ICA.topbar = function(title){
   var bar = document.createElement("header"); bar.className = "topbar";
-  bar.innerHTML = '<div class="in"><a class="home" href="'+ICA.base+'" aria-label="Home: back to your study desk"><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></span><span>Home</span></a><span class="title">'+ICA.esc(title)+'</span><button class="iconbtn setb" type="button" aria-label="Settings" title="Settings">⚙︎</button></div>';
+  bar.innerHTML = '<div class="in"><a class="home" href="'+ICA.base+'" aria-label="Home: back to your study desk"><span class="dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></span><span>Home</span></a><span class="title">'+ICA.esc(title)+'</span><button class="iconbtn setb" type="button" aria-label="Settings" title="Settings">'+ICA.cic("ui-gear","bare")+'</button></div>';
   bar.querySelector(".setb").addEventListener("click", function(){ ICA.settingsSheet(); });
   /* a lab opened from a lesson gets a way back to that lesson (the iPhone home-screen app has no Back button) */
   try {
@@ -768,7 +777,7 @@ var KIND = {mcq:"Choose", sort:"Sort", order:"Put in order", match:"Match", spot
 function speakLink(b){
   var q = [];
   if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.seconds) q.push("s=" + (+b.seconds || "")); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.model) q.push("m=" + encodeURIComponent(b.model)); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); }
-  return '<a class="callout labcall" href="'+ICA.base+'labs/speaking.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">🎙️ Practice in the Speaking Lab</b><span>'+ICA.md(b.t || b.prompt || "Record yourself, time it and check your pace")+' →</span></a>';
+  return '<a class="callout labcall" href="'+ICA.base+'labs/speaking.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+ICA.cic("lab-speaking")+' Practice in the Speaking Lab</b><span>'+ICA.md(b.t || b.prompt || "Record yourself, time it and check your pace")+' →</span></a>';
 }
 /* {lab:"design", tool, task, prompt, rubric:[…], t, text, textLabel, compare, start} → the Design Lab (labs/design.html), its details in the link's #
    tool: color | type | layout | poster · text: the brief (markdown) shown under textLabel (default "Your brief") · start: a starting document from data/lab-design.js
@@ -789,21 +798,21 @@ function dlIndex(){
 }
 function lessonPlace(l){ var u = l && ICA.unitById[l.unit]; return u && l.n ? "Unit " + u.n + " · Lesson " + l.n : ""; }
 function designLink(b){
-  var q = [], tools = {color:"🎨 Practice in the Color Studio", type:"🔤 Practice in the Type Studio", layout:"📐 Practice in the Layout Studio", poster:"🖼️ Practice at the Poster Desk"};
+  var q = [], tools = {color:"Practice in the Color Studio", type:"Practice in the Type Studio", layout:"Practice in the Layout Studio", poster:"Practice at the Poster Desk"};
   if (b.tool) q.push("tool=" + encodeURIComponent(b.tool));
   if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare));
     var X = dlIndex(), l = (X.blk && X.blk.get(b)) || X.task[b.task], cl = X.task[b.compare || (/-after$/.test(b.task) ? b.task.replace(/-after$/, "") : "")];
     if (lessonPlace(l)){ q.push("ul=" + encodeURIComponent(lessonPlace(l))); if (l.title) q.push("lt=" + encodeURIComponent(l.title)); }
     if (lessonPlace(cl)) q.push("cw=" + encodeURIComponent(lessonPlace(cl))); }
   if (b.start) q.push("s=" + encodeURIComponent(b.start));
-  return '<a class="callout labcall" href="'+ICA.base+'labs/design.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+(tools[b.tool] || "🎨 Practice in the Design Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Design Lab")+' →</span></a>';
+  return '<a class="callout labcall" href="'+ICA.base+'labs/design.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+ICA.cic("lab-design")+" "+(tools[b.tool] || "Practice in the Design Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Design Lab")+' →</span></a>';
 }
 /* {lab:"write", tool, task, prompt, rubric:[…], t, text, textLabel, compare, start, words:[min,max], seconds} → the Writing Lab (labs/write.html),
    its details in the link's # (#tool=…&task=…&p=…&r=…&t=…&x=…&xl=…&c=…&s=…&w=min-max&sec=…&ul=…&lt=…&cw=…)
    tool: draft | check | outline | cut | free | aloud | compare · start: a starting text id in data/lab-write.js · words: a word target
    seconds: the freewriting timer · compare: the starting task whose latest draft shows in Before and after ("-after" ids default to the id without it) */
 function writeLink(b){
-  var q = [], tools = {draft:"✍️ Write it in the Writing Lab", check:"🔍 Check it in the Writing Lab", outline:"🧭 Outline it in the Writing Lab", cut:"✂️ Cut it in the Writing Lab", free:"⏱️ Freewrite in the Writing Lab", aloud:"🔊 Hear it in the Writing Lab", compare:"🔁 Compare versions in the Writing Lab"};
+  var q = [], tools = {draft:"Write it in the Writing Lab", check:"Check it in the Writing Lab", outline:"Outline it in the Writing Lab", cut:"Cut it in the Writing Lab", free:"Freewrite in the Writing Lab", aloud:"Hear it in the Writing Lab", compare:"Compare versions in the Writing Lab"};
   if (b.tool) q.push("tool=" + encodeURIComponent(b.tool));
   if (b.task){ q.push("task=" + encodeURIComponent(b.task)); if (b.prompt) q.push("p=" + encodeURIComponent(b.prompt)); if (b.rubric && b.rubric.length) q.push("r=" + encodeURIComponent(b.rubric.join("\n"))); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (b.text) q.push("x=" + encodeURIComponent(b.text)); if (b.textLabel) q.push("xl=" + encodeURIComponent(b.textLabel)); if (b.compare) q.push("c=" + encodeURIComponent(b.compare));
     if (b.words && b.words.length === 2) q.push("w=" + (+b.words[0]) + "-" + (+b.words[1])); if (b.seconds) q.push("sec=" + (+b.seconds));
@@ -811,12 +820,12 @@ function writeLink(b){
     if (lessonPlace(l)){ q.push("ul=" + encodeURIComponent(lessonPlace(l))); if (l.title) q.push("lt=" + encodeURIComponent(l.title)); }
     if (lessonPlace(cl)) q.push("cw=" + encodeURIComponent(lessonPlace(cl))); }
   if (b.start) q.push("s=" + encodeURIComponent(b.start));
-  return '<a class="callout labcall" href="'+ICA.base+'labs/write.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+(tools[b.tool] || "✍️ Practice in the Writing Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Writing Lab")+' →</span></a>';
+  return '<a class="callout labcall" href="'+ICA.base+'labs/write.html'+(q.length ? "#" + q.join("&") : "")+'"><b class="h">'+ICA.cic("lab-write")+" "+(tools[b.tool] || "Practice in the Writing Lab")+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Writing Lab")+' →</span></a>';
 }
 /* {lab:"music", room:"tune|piano|rhythm|ears", tune:"m1u7", t, prompt} → the Music Lab. The same tune id opens the same tune, so a unit can go on with one tune lesson by lesson */
-function musicLink(b){ var h = {tune:"🎼 Make it in the Tune Maker", piano:"🎹 Play in the Music Lab", rhythm:"🥁 Practice in the Rhythm room", ears:"👂 Train your ears in the Music Lab"}, q = ["room=" + (b.room || "tune")], from = location.hash.slice(1);
+function musicLink(b){ var h = {tune:"Make it in the Tune Maker", piano:"Play in the Music Lab", rhythm:"Practice in the Rhythm room", ears:"Train your ears in the Music Lab"}, q = ["room=" + (b.room || "tune")], from = location.hash.slice(1);
   if (b.tune) q.push("tune=" + encodeURIComponent(b.tune)); if (b.prompt){ q.push("p=" + encodeURIComponent(b.prompt)); if (b.t) q.push("t=" + encodeURIComponent(b.t)); if (/^m\d+u\d+-l\d+$/.test(from)) q.push("from=" + from); }
-  return '<a class="callout labcall" href="'+ICA.base+'labs/music.html#'+(q.length > 1 ? q.join("&") : (b.room || "tune"))+'"><b class="h">'+(h[b.room || "tune"])+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Music Lab")+' →</span></a>'; }
+  return '<a class="callout labcall" href="'+ICA.base+'labs/music.html#'+(q.length > 1 ? q.join("&") : (b.room || "tune"))+'"><b class="h">'+ICA.cic("lab-music")+" "+(h[b.room || "tune"])+'</b><span>'+ICA.md(b.t || b.prompt || "Try it in the Music Lab")+' →</span></a>'; }
 function listenBtn(key, label){ var c = (window.ICA_LISTEN_CREDIT||{})[key]; return '<div class="row lrow"><button type="button" class="btn small" data-listen="'+ICA.esc(key)+'">'+(label || "▶ Listen")+'</button>'+(c ? ' <span class="small muted lcredit">'+ICA.md(c)+'</span>' : '')+'</div>'; }
 /* audio-first exercises (any type with say: "<Japanese line>"): the line plays, its text stays hidden until the why */
 document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-sayja]"); if (!b) return; e.preventDefault(); if (ICA.say("ja", b.getAttribute("data-sayja"), b) === false && ICA.toast) ICA.toast("That recording isn’t available yet."); });

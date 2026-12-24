@@ -20,9 +20,10 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<link rel="stylesheet" href="../shared/style.css?v=a1a48536">
 <script src="../shared/catalog.js?v=2c42c13d"></script>
-<script src="../shared/engine.js?v=ad0d3c50"></script>
+<script src="../shared/engine.js?v=438d6e25"></script>
+<script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/music.js?v=88056df2"></script>
 <script src="../shared/score.js?v=1df73f9d"></script>
 <style>
@@ -232,7 +233,7 @@ function shell(){
 function keepTop(){ if (window.innerWidth >= 1000) return; var top = cx.querySelector(".cx-hi").getBoundingClientRect().bottom + window.scrollY - 61; if (window.scrollY > top) window.scrollTo(0, top); }
 function subjHTML(){
   var b = '<button type="button" data-f="all" aria-pressed="'+(filt === "all")+'">All courses</button>';
-  return b + trackIds.map(function(t){ var tr = ICA.tracks[t]; return '<button type="button" data-f="'+t+'" aria-pressed="'+(filt === t)+'"><span aria-hidden="true">'+tr.icon+'</span> '+esc(tr.name)+'</button>'; }).join("");
+  return b + trackIds.map(function(t){ var tr = ICA.tracks[t]; return '<button type="button" data-f="'+t+'" aria-pressed="'+(filt === t)+'">'+ICA.cic(t)+' '+esc(tr.name)+'</button>'; }).join("");
 }
 function unitsHTML(t){
   return '<div class="units">'+(unitsOf[t] || []).map(function(u){ var k = "u:"+u.id, o = open[k];
@@ -241,7 +242,7 @@ function unitsHTML(t){
 function titlesHTML(uid){ return '<ul class="cx-list">'+byUnit[uid].map(function(e){ return row(e); }).join("")+'</ul>'; }
 function drawerHTML(t){
   var tr = ICA.tracks[t], k = "t:"+t, o = open[k] || filt === t;
-  return '<details class="dr '+spine(tr)+'" data-k="'+k+'"'+(o ? " open" : "")+'><summary><span class="ic" aria-hidden="true">'+tr.icon+'</span><span class="nm">'+esc(tr.name)+'</span><span class="n">'+countTrack(t)+'</span>'+CHEV+'</summary>'+(o ? unitsHTML(t) : "")+'</details>';
+  return '<details class="dr '+spine(tr)+'" data-k="'+k+'"'+(o ? " open" : "")+'><summary>'+ICA.cic(t, "ic")+'<span class="nm">'+esc(tr.name)+'</span><span class="n">'+countTrack(t)+'</span>'+CHEV+'</summary>'+(o ? unitsHTML(t) : "")+'</details>';
 }
 function draw(){
   build();

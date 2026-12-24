@@ -23,9 +23,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<link rel="stylesheet" href="../shared/style.css?v=a1a48536">
 <script src="../shared/catalog.js?v=2c42c13d"></script>
-<script src="../shared/engine.js?v=ad0d3c50"></script>
+<script src="../shared/engine.js?v=438d6e25"></script>
+<script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/music.js?v=88056df2"></script>
 <script src="../shared/score.js?v=1df73f9d"></script>
 <script src="../shared/theme.js?v=21bba96d"></script>
@@ -45,7 +46,7 @@
 /* "Your tracks": a bookmark card for the next lesson, then pinned courses, then the rest by subject group */
 .contcard{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:start;background:var(--panel);border:1.5px solid var(--rose);border-radius:var(--r);padding:12px 44px 12px 14px;text-decoration:none;color:var(--ink)}
 .contcard:after{content:"";position:absolute;top:-1.5px;right:16px;width:14px;height:30px;background:var(--rose);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
-.contcard .ic{grid-row:1/span 4;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:var(--roseTint)}
+.contcard .ic{grid-row:1/span 4;width:48px;height:48px;border-radius:12px;display:grid;place-items:center}
 .contcard .k{font-size:.84em;color:var(--soft)}
 .contcard .lt{font-family:var(--display);font-weight:800;font-size:1.12em;line-height:1.25}
 .contcard .st{font-size:.84em;color:var(--soft)}
@@ -70,6 +71,7 @@
 .lessonrow .num{font-family:var(--mono);font-weight:700}
 .unithero{display:grid;gap:10px}
 .unithero .icon{font-size:34px}
+.unithero .icon.cic{width:64px;height:64px;font-size:inherit}
 .ptable{width:100%;border-collapse:collapse}.ptable td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}.ptable .pmark{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 .dkgo .btn{justify-content:center;text-align:center}
 </style>
@@ -102,7 +104,7 @@ function home(){
     var t = ICA.tracks[id], units = ICA.units.filter(function(u){ return u.track === id; });
     var done = 0, total = 0; units.forEach(function(u){ if (u.optional) return; var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
     var pct = total ? Math.round(done/total*100) : 0;
-    return '<a class="tile" href="#'+id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.blurb))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
+    return '<a class="tile" href="#'+id+'">'+ICA.cic(id, "ic")+'<span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.blurb))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
   }
   if (mine.length) h += '<h2>Your tracks</h2>'+contCard(st, mine)+'<div class="stack mytracks">'+myTracks(st, mine)+'</div>';
   /* the other tracks, by subject group (data/tracks.js, the same groups as setup on the desk) */
@@ -143,7 +145,7 @@ function contCard(st, mine){   /* the most recently studied course with a lesson
   cands.sort(function(a, b){ return (trackSeen(st, b) - trackSeen(st, a)) || (mine.indexOf(a) - mine.indexOf(b)); });
   for (var i = 0; i < cands.length; i++){ var nx = nextInTrack(st, cands[i]); if (!nx) continue;
     var t = ICA.tracks[cands[i]], l = nx.l, u = ICA.unitById[l.unit];
-    return '<a class="contcard" href="#'+l.id+'"><span class="ic" aria-hidden="true">'+t.icon+'</span><span class="k">'+esc(t.name)+'</span><span class="lt">'+esc(l.title)+'</span>'+
+    return '<a class="contcard" href="#'+l.id+'">'+ICA.cic(t.id, "ic")+'<span class="k">'+esc(t.name)+'</span><span class="lt">'+esc(l.title)+'</span>'+
       '<span class="st">Unit '+u.n+', lesson '+l.n+'</span><span class="go">'+(nx.resume ? "Continue" : "Start")+'</span></a>'; }
   return "";
 }
@@ -163,15 +165,15 @@ function track(id){
   var units = ICA.units.filter(function(u){ return u.track === id; });
   var h = '<div class="stack"><a href="#" class="small">← All tracks</a><div><h1>'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
   if (id === "e3" && storyList().length) h += '<a class="tile storytile" href="#story"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Kamome House: the story so far</span><span class="st">One short, optional episode per unit, written by Mugi. '+storyList().filter(function(e){ return storyRead(e.unit); }).length+' of '+storyList().length+' read.</span></span></a>';
-  if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html"><span class="ic" aria-hidden="true">📝</span><span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
-  if (id === "t2") h += '<a class="tile" href="../labs/chick.html"><span class="ic" aria-hidden="true">🐥</span><span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
+  if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html">'+ICA.cic("lab-jlpt", "ic")+'<span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
+  if (id === "t2") h += '<a class="tile" href="../labs/chick.html">'+ICA.cic("lab-chick", "ic")+'<span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
   if (units.length && ICA.cpCount(units[0].id)) h += placeTile(id);
   var pl = placed(id), outN = pl && pl.tested ? pl.n : 0;
   var G = t.groups || [], gi = function(u){ for (var i = 0; i < G.length; i++) if (u.n >= G[i].from && u.n <= G[i].to) return i; return -1; }, lastG = -2;
-  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+'</h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'"><span class="ic" aria-hidden="true">'+u.icon+'</span><span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span>'+(u.optional ? '<span class="st"><b>Optional</b>: you can finish the course without it</span>' : '')+'<span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
+  if (units.length) h += '<div class="stack">'+units.map(function(u){ var g = gi(u), head = ''; if (G.length && g !== lastG) { lastG = g; if (g >= 0) head = '<h2 class="ugrp">'+esc(G[g].name)+'</h2>'; } var p = ICA.unitProgress(u.id), pct = p.total ? Math.round(p.done/p.total*100) : 0; return head+'<a class="tile" href="#'+u.id+'">'+ICA.unum(u, "ic")+'<span class="tx"><span class="tt">Unit '+u.n+' · '+esc(u.title)+'</span>'+(u.optional ? '<span class="st"><b>Optional</b>: you can finish the course without it</span>' : '')+'<span class="st">'+esc(u.blurb)+'</span><span class="st">'+p.done+' of '+p.total+' lessons done'+(u.n < outN ? ' · <b>tested out</b>' : pl && u.n === pl.n ? ' · <b>your starting point</b>' : '')+'</span></span><span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span></a>'; }).join("")+'</div>';
   var cap = ICA.capstones[id];
   if (cap){ var cs = ICA.load().lessons[cap.id] || {}, cdone = Object.keys(cs.apply || {}).filter(function(k){ return cs.apply[k]; }).length;
-    h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'"><span class="ic" aria-hidden="true">'+(cs.done ? "🏆" : cap.icon || "🎓")+'</span><span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
+    h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'">'+(cs.done ? '<span class="ic" aria-hidden="true">🏆</span>' : ICA.cic(id, "ic"))+'<span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
   h += '</div>';
   app.innerHTML = h;
 }
@@ -216,7 +218,7 @@ function placeCount(tid){   /* how many questions placeSteps would ask, without 
 }
 function placeTile(tid){
   var p = placed(tid), n = placeCount(tid), u = p && ICA.unitById[p.start];
-  return '<a class="tile" href="#place-'+tid+'"><span class="ic" aria-hidden="true">🧭</span><span class="tx"><span class="tt">'+placeLabel(tid)+': where should I start?</span><span class="st">'+
+  return '<a class="tile" href="#place-'+tid+'">'+ICA.cic("ui-place", "ic")+'<span class="tx"><span class="tt">'+placeLabel(tid)+': where should I start?</span><span class="st">'+
     (p && u ? 'Your result: start at Unit '+u.n+'. Take it again any time.' : 'About '+n+' questions, easy to hard. It suggests a starting unit, so you can skip what you already know.')+'</span></span></a>';
 }
 function placement(tid){
@@ -286,7 +288,7 @@ function capAfter(c){ var us = (c.after || []).map(function(x){ return ICA.unitB
 function capstone(c){
   var t = trackOf(c.track), s = ICA.lessonState(c.id), notes = s.notes || {}, rub = s.rubric || {}; setTitle(c.title);
   var unitLink = function(x){ var u = ICA.unitById[x]; return u ? '<a href="#'+u.id+'">Unit '+u.n+'</a>' : ''; };
-  var h = '<div class="stack"><a href="#'+c.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+(c.icon || "🎓")+'</span><div><span class="chip '+t.cls+'">Capstone</span><h1 style="margin-top:6px">'+esc(c.title)+'</h1></div><p>'+md(c.blurb)+'</p><span class="small muted">Work on it over as many sittings as you like · best after '+(c.after || []).map(unitLink).join(", ")+'</span></div>';
+  var h = '<div class="stack"><a href="#'+c.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero">'+ICA.cic(c.track, "icon")+'<div><span class="chip '+t.cls+'">Capstone</span><h1 style="margin-top:6px">'+esc(c.title)+'</h1></div><p>'+md(c.blurb)+'</p><span class="small muted">Work on it over as many sittings as you like · best after '+(c.after || []).map(unitLink).join(", ")+'</span></div>';
   h += '<div class="card stack">'+(c.brief || []).map(function(p){ return '<p>'+md(p)+'</p>'; }).join("")+'</div>';
   if (c.deliver) h += '<div class="callout key"><b class="h">What you will end with</b>'+md(c.deliver)+'</div>';
   h += '<h2>Stages</h2><div class="stack">'+c.stages.map(function(st, i){
@@ -340,7 +342,7 @@ function bookRef(r){
 function unit(id){
   var u = ICA.unitById[id], t = trackOf(u.track); setTitle("Unit "+u.n+" · "+u.title);
   var p = ICA.unitProgress(u.id);
-  var h = '<div class="stack"><a href="#'+u.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero"><span class="icon" aria-hidden="true">'+u.icon+'</span><div><span class="chip '+t.cls+'">Unit '+u.n+'</span><h1 style="margin-top:6px">'+esc(u.title)+'</h1></div><p>'+md(u.blurb)+'</p>'+(u.goals ? '<div><b>By the end you can:</b><ul class="goals">'+u.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '')+'<div class="bar" aria-label="'+p.done+' of '+p.total+' lessons done"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div><span class="small muted">'+p.done+' of '+p.total+' lessons done</span></div>';
+  var h = '<div class="stack"><a href="#'+u.track+'" class="small">← '+esc(t.name)+'</a><div class="unithero">'+ICA.cic(u.track, "icon")+'<div><span class="chip '+t.cls+'">Unit '+u.n+'</span><h1 style="margin-top:6px">'+esc(u.title)+'</h1></div><p>'+md(u.blurb)+'</p>'+(u.goals ? '<div><b>By the end you can:</b><ul class="goals">'+u.goals.map(function(g){ return "<li>"+md(g)+"</li>"; }).join("")+'</ul></div>' : '')+'<div class="bar" aria-label="'+p.done+' of '+p.total+' lessons done"><i style="width:'+(p.total?p.done/p.total*100:0)+'%"></i></div><span class="small muted">'+p.done+' of '+p.total+' lessons done</span></div>';
   h += '<h2>Lessons</h2><div class="stack">'+u.lessons.map(function(l){ var d = ICA.lessonDone(l.id), s = ICA.load().lessons[l.id]; var started = s && (s.learn || Object.keys(s.tries||{}).length); return '<a class="tile lessonrow" href="#'+l.id+'"><span class="ic"><span class="num">'+l.n+'</span></span><span class="tx"><span class="tt">'+esc(l.title)+'</span><span class="st">'+(d ? 'Done' : started ? 'In progress' : 'Not started yet')+'</span>'+(l.read && l.read.length ? '<span class="st">📖 '+md(l.read[0].where)+(l.read.length > 1 ? ' + '+(l.read.length-1)+' more' : '')+'</span>' : '')+'</span>'+(d ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }).join("")+'</div>';
   var ep = storyEp(u.id);
   if (ep && !ep.draft) h += '<h2>Story <span class="small muted">(optional)</span></h2><a class="tile storytile" href="#story-'+u.id+'"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Episode '+ep.n+' · '+md(ep.title)+'</span><span class="st">Kamome House · '+esc(ep.month)+' · '+esc(ep.level)+(storyRead(u.id) ? ' · read' : ' · best after the lessons')+'</span></span>'+(storyRead(u.id) ? '<span class="chip done">✓ Read</span>' : '')+'</a>';
@@ -361,12 +363,12 @@ function readGroups(l){ var g = [], by = {}; l.read.filter(function(r){ return I
 function readCard(l){
   if (!l.read || !l.read.length) return "";
   var s = ICA.lessonState(l.id);
-  return '<button class="readcard" data-readinfo="'+l.id+'"><span class="bk" aria-hidden="true">📖</span><span class="rk"><span class="eyebrow" style="color:var(--gold)">'+(s.readDone ? "Reading ✓ done" : "Reading for this lesson")+'</span>'+readGroups(l).map(function(g){ return '<b>'+esc(g.b.title||"")+'</b><span class="small">'+g.items.map(function(r){ return md(r.where); }).join("<br>")+'</span>'; }).join("")+'<span class="small muted">Tap for how to find it</span></span></button>';
+  return '<button class="readcard" data-readinfo="'+l.id+'">'+ICA.cic("ui-read", "bk bare")+'<span class="rk"><span class="eyebrow" style="color:var(--gold)">'+(s.readDone ? "Reading ✓ done" : "Reading for this lesson")+'</span>'+readGroups(l).map(function(g){ return '<b>'+esc(g.b.title||"")+'</b><span class="small">'+g.items.map(function(r){ return md(r.where); }).join("<br>")+'</span>'; }).join("")+'<span class="small muted">Tap for how to find it</span></span></button>';
 }
 function readChip(l){
   if (!l.read || !l.read.length) return "";
   var s = ICA.lessonState(l.id), gs = readGroups(l), n = l.read.length;
-  return '<button class="readchip" data-readinfo="'+l.id+'"><span aria-hidden="true">📖</span><span>'+(s.readDone ? "Reading done ✓" : "Reading")+': '+esc(gs[0].b.short || gs[0].b.title || "")+(n > 1 ? " + "+(n-1)+" more" : "")+'</span><span class="small" aria-hidden="true">›</span></button>';
+  return '<button class="readchip" data-readinfo="'+l.id+'">'+ICA.cic("ui-read", "bare")+'<span>'+(s.readDone ? "Reading done ✓" : "Reading")+': '+esc(gs[0].b.short || gs[0].b.title || "")+(n > 1 ? " + "+(n-1)+" more" : "")+'</span><span class="small" aria-hidden="true">›</span></button>';
 }
 /* Sections of this reading that the built-in reader has (site/data/reader-index.js) -> "Read it here" buttons. */
 function readSecs(r){
@@ -410,7 +412,7 @@ function readSecs(r){
 }
 function readHere(r, l){
   var ix = (window.ICA_READIDX || {})[r.book], all = readSecs(r), ns = all.slice(0, 8); if (!ns.length) return "";
-  return '<div class="row readhere">' + ns.map(function(n){ var t = ix.secs[n][0]; return '<a class="btn small" href="../reader/index.html#' + esc(r.book) + '/' + n + '" data-readfrom="' + esc(l.id) + '">📖 Read ' + (n.indexOf(".") > 0 ? n + ' ' + esc(t) : 'Chapter ' + n) + ' here</a>'; }).join("") +
+  return '<div class="row readhere">' + ns.map(function(n){ var t = ix.secs[n][0]; return '<a class="btn small" href="../reader/index.html#' + esc(r.book) + '/' + n + '" data-readfrom="' + esc(l.id) + '">' + ICA.cic("ui-read", "bare") + ' Read ' + (n.indexOf(".") > 0 ? n + ' ' + esc(t) : 'Chapter ' + n) + ' here</a>'; }).join("") +
     (all.length > ns.length ? '<a class="small" href="../reader/index.html#' + esc(r.book) + '" data-readfrom="' + esc(l.id) + '">+ ' + (all.length - ns.length) + ' more in the Reader</a>' : '') +
     '<a class="small" href="' + esc(ix.secs[ns[0]][1]) + '" target="_blank" rel="noopener">Original ↗</a></div>';
 }
@@ -492,7 +494,7 @@ function renderPart(l){
   var rep = $(".report[data-report]"); if (rep) rep.setAttribute("data-report", "Lesson: "+l.title+" ("+curPart+")");
   if (curPart === "learn" && cardMode()){ deck(l, el); return; }
   if (curPart === "learn"){
-    h = '<div class="spread small"><span></span><button class="linkbtn" data-view="cards">Show as cards</button></div>' + (l.guide ? '<div class="guidehead"><b>📖 Study guide</b><span class="small">This guide goes with the textbook reading above. Read the guide’s first box, then the book section, then the rest of the guide. Or use the guide on its own as a quick summary.</span></div>' : '')+'<div class="prose">'+l.learn.map(function(sec){ return (sec.h ? "<h3>"+md(sec.h)+"</h3>" : "")+ICA.blocks(sec.body); }).join("")+'</div>';
+    h = '<div class="spread small"><span></span><button class="linkbtn" data-view="cards">Show as cards</button></div>' + (l.guide ? '<div class="guidehead"><b>'+ICA.cic("ui-read", "bare")+' Study guide</b><span class="small">This guide goes with the textbook reading above. Read the guide’s first box, then the book section, then the rest of the guide. Or use the guide on its own as a quick summary.</span></div>' : '')+'<div class="prose">'+l.learn.map(function(sec){ return (sec.h ? "<h3>"+md(sec.h)+"</h3>" : "")+ICA.blocks(sec.body); }).join("")+'</div>';
     h += s.learn ? nextPartBtn(l,"learn") : '<div class="lessonnav"><span class="small muted">'+(l.guide ? "Done with the guide?" : "Finished reading?")+'</span><button class="btn primary" data-readdone>'+(l.guide ? "Done. On to Try →" : "I’ve read this. On to Try →")+'</button></div>';
     el.innerHTML = h;
   } else if (curPart === "try"){
