@@ -607,10 +607,7 @@ function garden(){
   px(149, fy + 21, 13, 1, "rgba(59,36,25,.25)");
   /* the tree in the right strip: its trunk on the grass at y 100, its crown (x 141-159, y 75-93) clear of the fence (which
      ends at y 63), the clue note (y 72 at most) and the beds (x 140 at most) */
-  if (CP){ CP.shadow(150, 101, 7, 2);
-    px(147, 88, 6, 13, INK); px(148, 88, 4, 13, "#8c5c3e"); px(148, 90, 1, 9, "#a8744f"); px(151, 88, 1, 13, "#6e4630"); px(145, 100, 2, 1, INK); px(153, 100, 2, 1, INK);
-    CP.blob(150, 84, 9, 8, "#3f7a46", INK); CP.blob(149, 83, 7, 6, "#5e9e58"); CP.blob(147, 80, 4, 3, "#86c072"); CP.blob(154, 85, 2, 2, "#86c072");
-    px(145, 78, 2, 1, "#b9e19c"); px(152, 81, 2, 1, "#b9e19c");
+  if (CP){ CP.tree(140, 82);
     [[144, 84], [153, 79], [150, 88]].forEach(function(p){ px(p[0], p[1], 2, 2, "#f6968c"); px(p[0], p[1], 1, 1, "#fffcf0"); }); }
   /* stepping stones curving down the right to the path (where an escaping bug runs off), with bushes beside them */
   if (CP){ CP.bush(143, 106); CP.bush(141, 148); }

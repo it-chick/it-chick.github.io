@@ -6,7 +6,7 @@
 var P = L.P, K = P.K, box = P.box, ob = P.ob, art = P.art, N = 10, GY = 61, FEET = 77;
 var ACC = ["#d9644a", "#5b93c6", "#ecaa3e", "#5e9e58", "#a688c0", "#f6968c"];
 /* rest pictures that look to the right and have to be turned; the others look at us */
-var TURN = /dachshund|wolf|hedgehog|squirrel|uribo|fox|duck|husky|cat/;
+var TURN = /dachshund|wolf|hedgehog|squirrel|uribo|fox|duck|husky|cat|corgi|cow|collie|goose/;
 /* giggling in one place: [first frame, how many frames, back again?, dx to take out]. Some happy dances run or jump about, which has no room on a prop */
 var GIG = {uribo: [10, 5, 1, 0], hedgehog: [0, 8, 0, 6], wolf: [0, 8, 0, 0], cat2: [8, 14, 0, 0], cat0: [0, 12, 0, 5], owl: [0, 16, 0, 0], fox: [0, 10, 0, 0], frog: [0, 13, 0, 0]};
 /* the friend at the end: where its dance starts, and how much more room it needs beside the chick */
@@ -19,8 +19,7 @@ var SEASON = [
 function bits(rows, x, y, c){ art(rows, x, y, {"#": c}); }
 function blobs(list, x, y, c){ list.forEach(function(q){ P.blob(x + q[0], y + q[1], q[2] + 1, q[3] + 1, K); }); list.forEach(function(q){ P.blob(x + q[0], y + q[1], q[2], q[3], c); }); }
 function on(S, n, every){ return S.rm ? n % 2 : Math.floor(S.t * every + n * 1.7) % 3 > 0; }
-function tree(S, x, y, c){ var CP = S.CP; CP.shadow(x + 10, y + 18, 7, 2); box(x + 8, y + 12, 4, 7, "#8c5c3e"); box(x + 8, y + 12, 1, 7, K); box(x + 11, y + 12, 1, 7, K); box(x + 9, y + 13, 1, 4, "#a8744f");
-  CP.blob(x + 10, y + 8, 9, 7, c.d, K); CP.blob(x + 9, y + 7, 7, 5, c.m); CP.blob(x + 7, y + 5, 4, 3, c.l); box(x + 5, y + 4, 2, 1, c.s); box(x + 13, y + 9, 1, 1, c.l); box(x + 12, y + 5, 2, 1, c.l); }
+function tree(S, x, y, c, v){ S.CP.tree(x, y, v, [c.d, c.m, c.l, c.s]); }
 function water(S, x, y, rx, ry){ P.blob(x, y, rx, ry, "#86b9e0", K); P.blob(x, y + 1, rx - 3, ry - 2, "#5b93c6"); [[-.6, -3], [.3, -2], [-.15, 3]].forEach(function(q, i){ var s = on(S, i, 1.5) ? 1 : 0; box(x + q[0] * rx + s, y + q[1], 5, 1, "#cfe7f7"); }); }
 function book(x, y, w, h, c, dark){ ob(x, y, w, h, c); box(x + w - 3, y + 1, 3, h - 2, "#fff6e0"); box(x + w - 3, y + (h >> 1), 3, 1, "#c4a77c"); box(x + 3, y, 2, h, dark || "#ffd65c"); box(x, y + h - 1, w - 3, 1, "rgba(43,26,18,.22)"); }
 function block(x, y, w, h, c){ ob(x, y, w, h, c); box(x, y, w, 1, "rgba(255,252,240,.55)"); box(x, y + h - 1, w, 1, "rgba(43,26,18,.22)"); }
@@ -80,9 +79,12 @@ function seen(S){ var c = S.g.canvas, el = c.parentNode, w = el && el.clientWidt
 function clamp(k){ return Math.max(0, Math.min(1, k)); }
 function meet(S){ var v = S.v, w = S.CR.size(v.cr)[0], q = DANCE[v.cr] || [0, 0], c = Math.max(42, Math.round(S.W * .36)); return {c: c, b: c + 13 + Math.round(w / 2) + q[1]}; }
 
+/* animals that became bosses later (24 Dec 2026) borrow a stand that suits them */
+var STAND = {corgi: "husky", cow: "cat0", bear: "cat0", poodle: "hen", sheep: "cat0", ermine: "squirrel", collie: "fox", rabbit: "owl", goose: "duck"};
+
 L.add("boss", {
   endTime: 2200,
-  init: function(S){ var v = S.v, d = S.d, look = d.look || 0, n = d.n || 1, h = 0; v.cr = PROPS[d.critter] && S.CR.has(d.critter) ? d.critter : "dachshund"; String(d.track || "").split("").forEach(function(c){ h += c.charCodeAt(0); });
+  init: function(S){ var v = S.v, d = S.d, look = d.look || 0, n = d.n || 1, h = 0; v.cr = d.critter && S.CR.has(d.critter) ? d.critter : "dachshund"; v.pr = PROPS[v.cr] || PROPS[STAND[v.cr]] || PROPS.cat0; String(d.track || "").split("").forEach(function(c){ h += c.charCodeAt(0); });
     v.ac = ACC[(n + (look >> 4) % 2 * 3) % 6]; v.sea = SEASON[S.demo ? 1 : (n + h) % 4]; v.extra = EXTRA[(n * 5 + (look >> 6)) % 6]; v.snow = v.sea === SEASON[3];
     v.want = S.demo ? 4 : 0; v.got = v.want; v.shots = []; v.oops = v.gig = v.dizzy = v.cast = v.glad = 0; v.end = null; v.pg = []; for (var i = 0; i < N; i++) v.pg.push({k: i < v.got ? 1 : 0, a: null}); this.step(S, 0); },
   bx: function(S){ return Math.min(seen(S) - 46, Math.round(S.W * .72)); }, cx: function(S){ return Math.max(34, Math.round(S.W * .2)); },
@@ -93,7 +95,7 @@ L.add("boss", {
     hp: function(S, d){ S.v.want = N - Math.ceil(Math.max(0, d.hp) / N); },
     end: function(S, d){ var v = S.v; v.end = {won: d.won, clean: d.clean, t: S.rm ? 9 : 0}; v.shots = []; v.gig = v.oops = 0; if (d.won){ v.want = N; v.dizzy = 0; } if (S.rm) v.dizzy = 0; } },
   step: function(S, dt){ var v = S.v, held;
-    if (S.rm) v.shots = []; v.shots = v.shots.filter(function(s){ s.k += dt / .22; if (s.k < 1) return true; v.oops = .8; S.burst(L.defs.boss.bx(S) - 8, GY - PROPS[v.cr].h - 9, ["#ffd65c", "#fffcf0"], 6); return false; });
+    if (S.rm) v.shots = []; v.shots = v.shots.filter(function(s){ s.k += dt / .22; if (s.k < 1) return true; v.oops = .8; S.burst(L.defs.boss.bx(S) - 8, GY - v.pr.h - 9, ["#ffd65c", "#fffcf0"], 6); return false; });
     if (!v.shots.length) v.got = v.want;
     if (!S.rm) ["oops", "gig", "dizzy", "cast", "glad"].forEach(function(k){ v[k] = Math.max(0, v[k] - dt); });
     held = N - v.got; v.pg.forEach(function(p, i){ var mine = i >= v.got, to = (i - v.got - (held - 1) / 2) * 16;
@@ -101,7 +103,7 @@ L.add("boss", {
       if (!mine) p.k = S.rm ? 1 : Math.min(1, p.k + dt / (.42 + (v.got - 1 - i) * .06)); });
     if (v.end) v.end.t += dt; },
   /* where the boss is and what it does: a pure function of the state, so a jump in time cannot break it */
-  boss: function(S){ var v = S.v, e = v.end, x = this.bx(S), y = GY + 1 - PROPS[v.cr].h, b = {x: x, y: y, m: "rest", f: S.rm ? 0 : Math.floor(S.t / .08), flip: TURN.test(v.cr), home: true}, k;
+  boss: function(S){ var v = S.v, e = v.end, x = this.bx(S), y = GY + 1 - v.pr.h, b = {x: x, y: y, m: "rest", f: S.rm ? 0 : Math.floor(S.t / .08), flip: TURN.test(v.cr), home: true}, k;
     if (e && e.won){ var M = meet(S).b, t = e.t; if (t < .25){ b.m = "rest"; return b; } b.flip = true; b.home = false;
       if (t < .5){ k = (t - .25) / .25; b.m = "move"; b.x = x - 20 * k; b.y = y + (FEET - y) * k - S.ease.hop(k, 9); } else if (t < 1.2){ k = (t - .5) / .7; b.m = "move"; b.x = x - 20 + (M - x + 20) * k; b.y = FEET; } else { b.m = "happy"; b.x = M; b.y = FEET; b.flip = TURN.test(v.cr); b.f = S.rm ? 4 : (DANCE[v.cr] || [0])[0] + Math.floor((t - 1.2) / .08); b.fx = true; if (v.cr === "hedgehog") b.x -= S.rm ? 6 : 6; } return b; }
     if (e){ var g = S.W + 50; if (e.t < .55){ this.giggle(b, v, e.t, S); return b; } b.flip = false; b.home = false; b.m = "move"; if (e.t < .85){ k = (e.t - .55) / .3; b.x = x + 14 * k; b.y = y + (FEET - 6 - y) * k - S.ease.hop(k, 8); } else { b.y = FEET - 6; b.x = x + 14 + (g - x - 14) * clamp((e.t - .85) / 1.2); } b.gone = b.x >= g; return b; }
@@ -109,9 +111,9 @@ L.add("boss", {
     else if (v.gig > 0) this.giggle(b, v, 1 - v.gig, S);
     return b; },
   giggle: function(b, v, t, S){ var q = GIG[v.cr]; b.m = "happy"; b.f = S.rm ? (q ? q[0] + 2 : 4) : loopF(q, Math.floor(t / .08)); if (q) b.x += b.flip ? -q[3] : q[3]; },
-  draw: function(S, g){ var v = S.v, W = S.W, self = L.defs.boss, x = self.bx(S), cx = self.cx(S), pr = PROPS[v.cr], b = self.boss(S), i, e = v.end, CP = S.CP;
+  draw: function(S, g){ var v = S.v, W = S.W, self = L.defs.boss, x = self.bx(S), cx = self.cx(S), pr = v.pr, b = self.boss(S), i, e = v.end, CP = S.CP;
     P.lawn(S); if (v.snow){ g.globalAlpha = .5; box(0, 0, W, S.H, "#f4f9f6"); g.globalAlpha = 1; for (i = 0; i < W / 22; i++){ var qx = (i * 53 + 9) % W, qy = 26 + (i * 23) % 30; P.blob(qx, qy, 7 + i % 3, 2, "#dce9e4"); P.blob(qx - 1, qy - 1, 5 + i % 3, 1, "#ffffff"); } }
-    for (i = -1; i < W / 20 + 1; i++) tree(S, i * 20 + 4, (i & 1) ? -2 : -6, v.sea);
+    for (i = -1; i < W / 20 + 1; i++) tree(S, i * 20 + 4, (i & 1) ? -2 : -6, v.sea, i);
     [[.36, 30], [.05, 34], [.45, 46], [.92, 50]].forEach(function(q, j){ var X = Math.round(W * q[0]), c = [v.ac, "#fffcf0", "#f6968c", "#c0a8cc"][j]; if (Math.abs(X - x) < 36) return; [[0, 0], [6, 4]].forEach(function(o){ box(X + o[0], q[1] + 3 + o[1], 1, 2, "#3f7a46"); box(X + o[0] - 1, q[1] + 1 + o[1], 3, 1, c); box(X + o[0], q[1] + o[1], 1, 3, c); box(X + o[0], q[1] + 1 + o[1], 1, 1, "#ffd65c"); }); });
     if (W > 200) P.bush(Math.round(W * .42), 34);
     P.path(S, 62);

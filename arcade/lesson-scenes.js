@@ -33,7 +33,7 @@ var P = {
   blob: function(x, y, rx, ry, c, line){ CP.blob(Math.round(x), Math.round(y), rx, ry, c, line); },
   lawn: function(S, y0, y1){ for (var y = y0 || 0; y < (y1 || S.H); y += 20) for (var x = 0; x < S.W; x += 20) CP.grass(x, y, x + 7); },
   path: function(S, y){ for (var x = 0, i = 0; x < S.W; x += 20, i++) CP.pathTile(x, y, i, [false, true, false, true]); },
-  tree: function(x, y){ CP.tree(x, y); }, bush: function(x, y){ CP.bush(x, y); },
+  tree: function(x, y, v){ CP.tree(x, y, v); }, bush: function(x, y){ CP.bush(x, y); },
   sky: function(S, colors, gy){ var b = Math.ceil(gy / colors.length); colors.forEach(function(c, i){ box(0, i * b, S.W, b, c); }); },
   DAY: ["#8fd0f0", "#a6daf3", "#bde3f6", "#d1ecf8", "#e3f4fb"], DUSK: ["#8d7bb5", "#c78fae", "#f0a58c", "#f9c48a", "#fde0a4"], NIGHT: ["#1d2347", "#262d58", "#303968", "#3c4678"],
   cloud: function(x, y){ box(x, y, 22, 5, "#fff"); box(x + 4, y - 3, 10, 3, "#fff"); box(x + 12, y - 5, 7, 5, "#fff"); box(x + 2, y + 5, 18, 1, "#d2e8f5"); },
@@ -42,7 +42,7 @@ var P = {
   fence: function(S, y){ box(0, y + 3, S.W, 3, K); box(0, y + 9, S.W, 3, K); box(0, y + 3, S.W, 2, "#a87650"); box(0, y + 9, S.W, 2, "#a87650"); for (var x = 4; x < S.W; x += 16){ box(x - 1, y - 1, 5, 16, K); box(x, y, 3, 15, "#c08a5c"); box(x + 2, y, 1, 15, "#8c5c3e"); } },
   barn: function(S, wall){ box(0, 0, S.W, wall, "#7a4e34"); for (var y = 9; y < wall; y += 10) box(0, y, S.W, 1, "#66402a"); for (var x = 27; x < S.W; x += 40) box(x, 0, 1, wall, "rgba(43,26,18,.25)");
     box(0, wall, S.W, 2, K); box(0, wall + 2, S.W, 2, "#8c5c3e"); box(0, wall + 4, S.W, S.H - wall, "#e6ca85"); for (y = wall + 10; y < S.H; y += 12) box(0, y, S.W, 2, "#d9ba71"); for (var i = 0; i < 26; i++) box((i * 53 + 17) % (S.W - 4), wall + 6 + (i * 37) % Math.max(1, S.H - wall - 8), 4, 1, "#c9a557"); },
-  bigTree: function(x, base){ CP.shadow(x, base, 13, 3); box(x - 4, base - 22, 9, 22, K); box(x - 3, base - 22, 7, 21, "#8c5c3e"); box(x - 2, base - 20, 2, 17, "#a8744f"); var C = CP.C; CP.blob(x, base - 34, 23, 17, C.bd, K); CP.blob(x - 2, base - 36, 19, 13, C.bm); CP.blob(x - 6, base - 40, 11, 7, C.bl); CP.px(x - 12, base - 43, 5, 1, C.bs); CP.px(x + 9, base - 37, 3, 1, C.bl); },
+  bigTree: function(x, base){ CP.bigTree(x, base); },
   apple: function(x, y){ art(["....KG..", ".KKKKKK.", "KRHRRRRK", "KHRRRRRK", "KRRRRRrK", "KRRRRrrK", ".KRRrrK.", "..KKKK.."], x - 4, y - 5, {G: "#5e9e58", R: "#e0503a", r: "#b83a2c", H: "#ffb8a0"}); },
   acorn: function(x, y){ art(["...K...", ".KKKKK.", "KBBbBBK", "KKKKKKK", "KYyyyoK", ".KyyoK.", "..KKK.."], x, y, {B: "#8c5c3e", b: "#a8744f", y: "#d9a640", Y: "#ffe08a", o: "#b98030"}); },
   basket: function(x, y, w, h, cloth){ cloth = cloth || ["#f6968c", "#ffd3cc"]; ob(x + 1, y + 4, w - 2, h - 5, "#a86f3a"); for (var r = 0; r * 4 < h - 11; r++) for (var c = 0; c * 5 < w - 4; c++) if ((r + c) % 2){ var X = x + 2 + c * 5, ww = Math.min(5, x + w - 2 - X); box(X, y + 7 + r * 4, ww, 3, "#c98f52"); box(X, y + 7 + r * 4, ww, 1, "#e0b075"); } ob(x, y, w, 4, cloth[0]); box(x, y, w, 1, cloth[1]); },

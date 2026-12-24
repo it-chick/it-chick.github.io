@@ -128,11 +128,19 @@ function bush(X, Y){
   blob(X + 10, Y + 11, 8, 6, C.bd, C.K); blob(X + 9, Y + 10, 6, 4, C.bm); blob(X + 7, Y + 8, 3, 2, C.bl);
   px(X + 6, Y + 7, 1, 1, C.bs); px(X + 12, Y + 9, 1, 1, C.bl); px(X + 14, Y + 11, 1, 1, C.bm); px(X + 4, Y + 12, 1, 1, C.bm);
 }
-function tree(X, Y){
-  shadow(X + 10, Y + 18, 7, 2);
-  px(X + 8, Y + 12, 4, 7, C.trunk); px(X + 8, Y + 12, 1, 7, C.K); px(X + 11, Y + 12, 1, 7, C.K); px(X + 9, Y + 13, 1, 4, "#a8744f");
-  blob(X + 10, Y + 8, 9, 7, C.bd, C.K); blob(X + 9, Y + 7, 7, 5, C.bm); blob(X + 7, Y + 5, 4, 3, C.bl); px(X + 5, Y + 4, 2, 1, C.bs); px(X + 13, Y + 9, 1, 1, C.bl);
-}
+/* The trees of the whole app (24 Dec 2026, the owner liked the leafy ones of the unit maps best): leaves in clumps, light at the top left. Each kind is painted once and then copied.
+   tree(X, Y, v, P): a tile of 20 x 20, the foot at Y + 18; v = 0 or 1, its shape; P = [dark, middle, light, shine] for other seasons. bigTree(x, foot, P): 46 wide, 52 high */
+var TREES = {};
+function leafy(key, w, h, B, P, trunkAt, s){ if (TREES[key]) return TREES[key]; var c = document.createElement("canvas"), q = c.getContext("2d"), M = [], x, y, i; c.width = w; c.height = h;
+  function dot(x, y, col){ q.fillStyle = col; q.fillRect(x, y, 1, 1); M[y * w + x] = 1; } function rnd(a, b){ var r = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return r - Math.floor(r); }
+  for (y = trunkAt[1]; y < trunkAt[1] + trunkAt[3]; y++) for (x = trunkAt[0]; x < trunkAt[0] + trunkAt[2]; x++) dot(x, y, x === trunkAt[0] ? "#a8744f" : x === trunkAt[0] + trunkAt[2] - 1 ? "#6e4630" : C.trunk);
+  for (y = 0; y < h; y++) for (x = 0; x < w; x++){ var b = null; for (i = 0; i < B.length; i++){ var dx = (x - B[i][0]) / B[i][2], dy = (y - B[i][1]) / B[i][3], r = 1 - .1 * rnd(Math.round(Math.atan2(dy, dx) * 3.2), i + s); if (dx * dx + dy * dy < r * r) b = [dx, dy]; } if (b){ var t = -b[0] * .45 - b[1] * .8 + (rnd(x >> 1, (y >> 1) + s) - .5) * .42; dot(x, y, t > .62 ? P[3] : t > .2 ? P[2] : t > -.36 ? P[1] : P[0]); } }
+  q.fillStyle = C.K; for (y = 0; y < h; y++) for (x = 0; x < w; x++) if (!M[y * w + x] && (x && M[y * w + x - 1] || x < w - 1 && M[y * w + x + 1] || y && M[(y - 1) * w + x] || M[(y + 1) * w + x])) q.fillRect(x, y, 1, 1);
+  return TREES[key] = c; }
+function stampAt(im, x, y){ var sm = g.imageSmoothingEnabled; g.imageSmoothingEnabled = false; g.drawImage(im, Math.round(x), Math.round(y)); g.imageSmoothingEnabled = sm; }
+function tree(X, Y, v, P){ v = Math.abs(Math.round(v || 0)) % 2; P = P || (v ? ["#4a7f3e", "#639a48", "#86b85c", "#a9d478"] : [C.bd, "#55934f", "#74b062", "#98cc7c"]); shadow(Math.round(X) + 10, Math.round(Y) + 18, 7, 2);
+  stampAt(leafy("t" + v + P, 22, 23, v ? [[6.5, 9, 5.5, 5], [15, 10.5, 5, 4.5], [11, 12.5, 6, 3], [12, 6, 6.5, 5]] : [[6, 10, 5, 4.5], [15.5, 10, 5, 4.5], [10.5, 12, 6, 3.5], [10.5, 6, 7, 5]], P, [9, 14, 4, 7], v * 7), X - 1, Y - 3); }
+function bigTree(x, foot, P){ P = P || [C.bd, C.bm, C.bl, C.bs]; shadow(x, foot, 13, 3); stampAt(leafy("b" + P, 50, 55, [[12, 24, 11, 10], [38, 24, 11, 10], [25, 28, 16, 8], [15, 13, 12, 10], [35, 14, 12, 10], [25, 9, 12, 8], [25, 19, 13, 9]], P, [21, 32, 8, 21], 3), x - 25, foot - 53); }
 function flowers(X, Y, s){
   grass(X, Y, s);
   [[4, 5, C.fp], [13, 3, C.fl], [9, 12, C.fw], [15, 14, C.fp]].forEach(function(f){
@@ -229,7 +237,7 @@ function yarn(col, size, flat, outline){
   rows.forEach(function(r, j){ for (var i = 0; i < r.length; i++){ var p = pal[r[i]]; if (!p) continue; q.fillStyle = p; q.fillRect(i, j, 1, 1); } });
   return (yarnC[k] = c);
 }
-window.ChickPix = {W: W, YARN12: YARN12, YARN10: YARN10, yarn: yarn, H: H, T: T, RM: RM, C: C, SP: SP, CHICK: CHICK, MUGI: MUGI, PATHS: null,
+window.ChickPix = {bigTree: bigTree, W: W, YARN12: YARN12, YARN10: YARN10, yarn: yarn, H: H, T: T, RM: RM, C: C, SP: SP, CHICK: CHICK, MUGI: MUGI, PATHS: null,
   use: function(ctx, map){ g = ctx; if (map) lvlRef = {map: map}; }, setMap: function(map){ lvlRef = {map: map}; },
   sprite: sprite, sprites: function(){ sprites(); return SP; }, variant: variant,
   px: px, blob: blob, shadow: shadow, hash: hash, grass: grass, pathTile: pathTile, bush: bush, tree: tree, flowers: flowers,

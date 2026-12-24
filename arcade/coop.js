@@ -583,7 +583,7 @@ function mazeArt(M){
   for (y = 0; y < M.H; y++) for (x = 0; x < M.W; x++){
     if (!wall(x, y) || edge(x, y)) continue;
     var h = CP.hash(x * 5 + M.k, y * 3);
-    if (h < .26 && wall(x, y - 1)) CP.tree(ox + x * AT, y * AT); else if (h < .86) CP.bush(ox + x * AT, y * AT);
+    if (h < .26 && wall(x, y - 1)) CP.tree(ox + x * AT, y * AT, x + y); else if (h < .86) CP.bush(ox + x * AT, y * AT);
   }
   return c;
 }

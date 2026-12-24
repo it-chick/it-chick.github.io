@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="shared/style.css?v=9b2f7018">
 <script src="shared/catalog.js?v=2c42c13d"></script>
-<script src="shared/engine.js?v=4c7cb3ac"></script>
+<script src="shared/engine.js?v=ad0d3c50"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=21bba96d"></script>
 <link rel="stylesheet" href="shared/device.css?v=e3bff103">
@@ -427,7 +427,7 @@ function setupWithIntro(){
   var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=2164d339"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=8e0bc028", "shared/chickpix.js?v=9e9ef761", "shared/intro.js?v=c86db3d4"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=8e0bc028", "shared/chickpix.js?v=e4fbe962", "shared/intro.js?v=6b10cb03"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 function trackPicker(){
   var st = ICA.load();
@@ -480,7 +480,7 @@ ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
 })();
 </script>
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
-<script src="shared/mosaics.js?v=e511a7a0"></script>
+<script src="shared/mosaics.js?v=f8aa0612"></script>
 <script src="shared/gamesystem.js?v=ed46f149"></script>
 <script src="shared/prizes.js?v=9e990c7c"></script>
 <script>

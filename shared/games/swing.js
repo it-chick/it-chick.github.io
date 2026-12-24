@@ -125,7 +125,7 @@ root.Adventure.add("swing", {title: ["Swing gate", "Left field or right field?"]
     A.box(cx - 1, V.top, 3, V.F - V.top, "#a87650"); A.box(cx - 1, V.top, 1, V.F - V.top, "#dcae7c"); A.box(cx - 2, V.top, 1, V.F - V.top, K); A.box(cx + 2, V.top, 1, V.F - V.top, K);
     /* beside the lane */
     var low = V.stop + 6; if (!m){ A.hay(W - 34, V.F + 14); A.pumpkin(W - 8, V.F + 25); } else { A.barrel(W - 20, V.F + 12); A.crate(W - 38, V.F + 17, "#e0503a"); }
-    for (i = 0; low + i * 44 < Hh; i++){ y = low + i * 44; if (V.line && y + 38 > V.qy - 12) ; else if (m && i % 2) A.bamboo(W - 17, y + 54, 46); else P.tree(W - 21 + (i % 2) * 5, y + 4); if (m && !(i % 2)) A.bamboo(2, y + 48, 44); else P.tree(-3 + (i % 2) * 6, y + 10); if (i % 2 || !V.line || y + 44 < V.qy - 12) P.bush(i % 2 ? 24 : W - 46, y + 28); flower(34 + i * 7, y + 12, "#fffcf0"); flower(W - 40 - i * 5, y + 18, "#f6968c"); } }
+    for (i = 0; low + i * 44 < Hh; i++){ y = low + i * 44; if (V.line && y + 38 > V.qy - 12) ; else if (m && i % 2) A.bamboo(W - 17, y + 54, 46); else P.tree(W - 21 + (i % 2) * 5, y + 4, i); if (m && !(i % 2)) A.bamboo(2, y + 48, 44); else P.tree(-3 + (i % 2) * 6, y + 10, i + 1); if (i % 2 || !V.line || y + 44 < V.qy - 12) P.bush(i % 2 ? 24 : W - 46, y + 28); flower(34 + i * 7, y + 12, "#fffcf0"); flower(W - 40 - i * 5, y + 18, "#f6968c"); } }
   /* the gate: columns from the hinge to its free end. Painted red, with a cream brace */
   function gate(L, cl){ var hx = V.cx, hy = V.F, co = Math.cos(a), si = Math.sin(a), gh = V.gh, i, p, x, y; function at(i){ return [hx + co * i, hy + si * i * .5]; }
     S.g.globalAlpha = .22; for (i = 3; i <= L; i++){ p = at(i); A.box(p[0], p[1] + 1, 3, 2, "#2a1a14"); } S.g.globalAlpha = 1;

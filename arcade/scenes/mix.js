@@ -80,7 +80,7 @@ L.add("mix", {
     var h1 = Math.round(cam * .2), h2 = Math.round(cam * .4), h3 = Math.round(cam * .65);
     for (i = Math.floor(h1 / 80) - 1; i * 80 - h1 < W; i++) P.hill(i * 80 - h1, 36, 110, 15 + mod(i, 3) * 3, mod(i, 2) ? "#b5d6a4" : "#a6cc98");
     for (i = Math.floor(h2 / 70) - 1; i * 70 - h2 < W; i++) P.hill(i * 70 - h2, 38, 96, 9 + mod(i, 2) * 3, "#8fbf7c"); box(0, 34, W, 6, "#8fbf7c");
-    for (i = Math.floor(h3 / 23) - 1; i * 23 - h3 < W; i++) P.tree(i * 23 - h3, 17 + mod(i, 3) * 2);
+    for (i = Math.floor(h3 / 23) - 1; i * 23 - h3 < W; i++) P.tree(i * 23 - h3, 17 + mod(i, 3) * 2, i);
     ground(S, cam);
     /* before the first stall and after the last one */
     x = -cam; P.tree(x - 62, 34); hay(x - 90, 58); pumpkin(S, x - 40, 60); pumpkin(S, x - 100, 62); P.tree(x - 128, 32); P.bush(x - 150, 40);

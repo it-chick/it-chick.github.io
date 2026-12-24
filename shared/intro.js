@@ -129,7 +129,7 @@ ICA.intro = function(done){
     pond(t);
     // a faint tile grid, so each step is easy to count
     g.globalAlpha = .1; g.fillStyle = C.K; for (var gx = T; gx < W; gx += T) g.fillRect(gx, 0, 1, H); for (var gy = T; gy < H; gy += T) g.fillRect(0, gy, W, 1); g.globalAlpha = 1;
-    lvl.map.forEach(function(r, y){ for (var x = 0; x < r.length; x++){ if (r[x] === "b") bush(x * T, y * T); else if (r[x] === "t") tree(x * T, y * T); } });
+    lvl.map.forEach(function(r, y){ for (var x = 0; x < r.length; x++){ if (r[x] === "b") bush(x * T, y * T); else if (r[x] === "t") tree(x * T, y * T, x + y); } });
     if (L === 1) building(3 * T + 2, 1, 3 * T - 4, 2 * T - 3);
     if (lvl.goal && !outro) goal(lvl.goal.x * T, lvl.goal.y * T, t);
     if (showHint && lvl.hint) lvl.hint.forEach(function(p, i){ if (RM || Math.floor(t / 220) % (lvl.hint.length + 3) >= i) { px(p[0] * T + 8, p[1] * T + 8, 4, 4, C.F); px(p[0] * T + 9, p[1] * T + 9, 2, 2, C.Y); } });
