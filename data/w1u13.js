@@ -169,7 +169,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Was it easy or hard to write a specific want?","Which of the five ways to show a character do you use most? Which one could you try next?"]}
      ],
      proof:"A starting story and a character scene in the Writing Lab. Notes on three invented wants and one story you read."},
-   read:[
+   read:[{book:"commprac", where:"Chapter 11, section 11.5 “How To Tell A Good Story”", note:"The basic elements of a story, for writers and speakers."}, 
     {book:"ecw", where:"Fiction, Chapter 5 “Characterization and Method Writing”", note:"How writers build characters from the inside. Its example stories are used with permission, so read them on the book’s site."},
     {book:"ecw", where:"Fiction, Chapter 1 “One Great Way to Write a Short Story”", note:"Optional. One way to begin a short story."}
    ]
@@ -309,7 +309,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Which was harder: the inside obstacle or the stakes?","Did any of your plot steps still need “and then”? What choice could replace it?"]}
      ],
      proof:"A five-step plot outline in the Writing Lab, and notes mapping one story you know."},
-   read:[
+   read:[{book:"owg", where:"Chapter 4, section 4.3 “Glance at Genre: Conflict, Detail, and Revelation”", note:"About true stories, but the part on the story arc also fits fiction."}, 
     {book:"ecw", where:"Fiction, Chapter 2 “Plotting”", note:"How events connect into a plot. Its example stories are used with permission, so read them on the book’s site."},
     {book:"purdueowl", where:"“Creative Writing” (Subject-Specific Writing)", note:"Optional. Short pages on fiction and other creative writing."}
    ]
@@ -453,7 +453,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Which point of view feels most natural to you? Which one would you like to try?","Did your setting push on the character’s want, or was it only decoration?"]}
      ],
      proof:"Two paragraphs about one place in the Writing Lab, each from a different character’s point of view."},
-   read:[
+   read:[{book:"owg", where:"Chapter 4, section 4.6 “Editing Focus: More on Characterization and Point of View”", note:"Uses a true story by Mark Twain as its example."}, 
     {book:"ecw", where:"Fiction, Chapter 8 “Point of View”", note:"The main points of view and what each one does. Its example stories are used with permission, so read them on the book’s site."},
     {book:"ecw", where:"Fiction, Chapter 7 “Setting, Stillness, and Voice”", note:"Setting, slow moments and the narrator’s voice."}
    ],
@@ -600,7 +600,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Was punctuation or subtext harder for you?","Which line in your own scene sounds most like a real person? Why?"]}
      ],
      proof:"A scene in dialogue in the Writing Lab, and a revised version after listening to it."},
-   read:[
+   read:[{book:"wfs", where:"Chapter 3, section 3.4 “Quotes”", note:"US rules for punctuating direct speech, with exercises."}, 
     {book:"ecw", where:"Fiction, Chapter 6 “Character and Dialogue”", note:"How dialogue shows character. Its example stories are used with permission, so read them on the book’s site."}
    ]
   },
@@ -744,7 +744,7 @@ ICA.addUnit({
       {t:"Reflect", how:["What changed most between your first and last “last bus” story?","Which tool from this unit will you use next time: the want, the turning point, one point of view, subtext, or starting late?"]}
      ],
      proof:"Your starting story and your final story in the Writing Lab, compared side by side, and one 50-word story."},
-   read:[
+   read:[{book:"commprac", where:"Chapter 11, section 11.6 “Five Common Storytelling Mistakes”", note:"Short, and mostly about stories told aloud."}, 
     {book:"ecw", where:"Fiction, Chapter 1 “One Great Way to Write a Short Story”", note:"One way to build a short story from the start. Its example stories are used with permission, so read them on the book’s site."},
     {book:"purdueowl", where:"“Creative Writing” (Subject-Specific Writing)", note:"Optional. Short pages on fiction and other creative writing."}
    ],

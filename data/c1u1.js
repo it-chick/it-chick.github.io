@@ -1664,6 +1664,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "c1u1-l1",
+   "read": [{"book":"carpteach", "where":"Chapter 1, section 1.2 “Building Skill With Practice”", "note":"How learners build a picture of a subject in their heads, and why you can’t pour knowledge in. The examples come from computer workshops."}],
    "title": "What teaching can do, and what it can’t",
    "minutes": 50,
    "goals": [
@@ -2099,6 +2100,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u1-l2",
+   "read": [{"book":"lifespan", "where":"Chapter 7, section 7.4 “Contexts: School and Learning Diversity in Middle Childhood”", "note":"For this lesson, read “Theoretical Approaches to Education” and “Formal Schooling”. Most examples come from schools in the United States."}],
    "title": "Big ideas about learning, and the classrooms they built",
    "minutes": 55,
    "goals": [
@@ -2560,6 +2562,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u1-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 9, section 9.4 “Assess Prior Knowledge”", "note":"Short: why it’s better to ask about tasks than to ask people to rate themselves. Researchers still argue about the effect in the chart."}, {"book":"carpteach", "where":"Chapter 2, section 2.3 “Identifying Your Target Audience”", "note":"How to describe the people you teach: what they know, what they want and what problem they have."}],
    "title": "Who is in the room? Finding out what people know, need and want",
    "minutes": 55,
    "goals": [
@@ -3012,6 +3015,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u1-l4",
+   "read": [{"book":"teachtog", "where":"Chapter 9, section 9.5 “Plan for Mixed Abilities”", "note":"Short and practical. It’s about computer classes, but the ideas work elsewhere."}],
    "title": "One group, many levels",
    "minutes": 55,
    "goals": [
@@ -3455,6 +3459,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u1-l5",
+   "read": [{"book":"teachtog", "where":"Chapter 8, section 8.2 “Lesson Study”", "note":"More about Japanese lesson study, and why teachers in many English-speaking countries seldom watch each other."}],
    "title": "Classrooms around the world",
    "minutes": 50,
    "goals": [

@@ -978,7 +978,8 @@ ICA.addUnit({
    sources:[{t:"ibisPaint: product page for Windows and Mac", url:"https://ibispaint.com/productWin.jsp"}]
   },
   /* ===================== LESSON 7 · Critique: describe, analyze, judge ===================== */
-  {id:"d1u1-l7", title:"Critique: describe, analyze, judge", minutes:55,
+  {id:"d1u1-l7",
+  read: [{book:"bcs", where:"Chapter 7, section 7.4 “Evaluating the Work of Others”", note:"About judging someone’s writing, but the questions and the respectful wording work for design, too."}], title:"Critique: describe, analyze, judge", minutes:55,
    hook:{q:"A friend shows you a flyer and asks for feedback. Which comment helps them most?", options:["“I love it!”","“It’s a bit boring.”","“The date is the smallest text, and I found it last. People need it to come. Could it be bigger?”","“Use blue. Blue is better.”"], answer:2,
      reveal:"**The third comment.** It says what the speaker saw, why it matters for the flyer’s job, and what could help. The others are feelings or orders without reasons. This lesson teaches a simple order for useful critique: describe, then analyze, then judge."},
    goals:[
@@ -1133,7 +1134,8 @@ ICA.addUnit({
    sources:[{t:"Human Kinetics: Feldman model of criticism (excerpt from Writing About Dance)", url:"https://us.humankinetics.com/blogs/excerpt/feldman-model-of-criticism"}]
   },
   /* ===================== LESSON 8 · Honest and accessible from day one ===================== */
-  {id:"d1u1-l8", title:"Honest and accessible from day one", minutes:65,
+  {id:"d1u1-l8",
+  read: [{book:"commprac", where:"Chapter 3, section 3.8 “Context #3: Advertising”", note:"Ways that ads mislead without a false word."}, {book:"mdn", where:"Chapter 9, section 9.1 “What is accessibility?”", note:"Read the parts about the groups of people. Some of the numbers are older than the lesson’s."}], title:"Honest and accessible from day one", minutes:65,
    hook:{q:"The World Health Organization estimates how many people in the world experience significant disability. About how many is it?", options:["About 1 in 100","About 1 in 20","About 1 in 6","About 1 in 2"], answer:2,
      reveal:"**About 1 in 6:** an estimated 1.3 billion people, or 16% of the world’s population, according to the WHO. Many more people have trouble seeing or reading a design at some moment: in bright sun, on a small screen, when tired, or in a second language. Designing for them is not an extra. It is part of doing the job."},
    goals:[
@@ -1301,7 +1303,8 @@ ICA.addUnit({
    sources:[{t:"W3C WAI: Understanding SC 1.4.3 Contrast (Minimum)", url:"https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum"},{t:"W3C: WCAG 2.2 is a W3C Recommendation (5 October 2023)", url:"https://www.w3.org/WAI/news/2023-10-05/wcag22rec"},{t:"WHO fact sheet: Disability and health", url:"https://www.who.int/news-room/fact-sheets/detail/disability-and-health"},{t:"National Eye Institute: Color blindness", url:"https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/color-blindness"},{t:"AIGA Eye on Design: Why Ken Garland’s First Things First manifesto keeps getting updated", url:"https://eyeondesign.aiga.org/why-ken-garlands-first-things-first-manifesto-keeps-getting-updated/"}]
   },
   /* ===================== LESSON 9 · Copyright, licenses and credit ===================== */
-  {id:"d1u1-l9", title:"Copyright, licenses and credit", minutes:60,
+  {id:"d1u1-l9",
+  read: [{book:"mdn", where:"Chapter 4, section 4.11 “HTML images”", note:"Read the part “Media assets and licensing”; you don’t need the code."}], title:"Copyright, licenses and credit", minutes:60,
    hook:{q:"You find a great photo through an image search. It has no copyright notice. Can you use it on a flyer?", options:["Yes: no notice means it’s free","Yes, if you write the photographer’s name under it","Only if its license or its owner allows it","Yes, if you change at least 10% of it"], answer:2,
      reveal:"**Only if its license or its owner allows it.** In most countries, copyright protection is automatic: a photo is protected from the moment it is taken, with or without a © notice. The World Intellectual Property Organization (WIPO) explains this rule from the Berne Convention, which most countries have joined. Credit alone isn’t permission, and the “10% rule” is a myth."},
    goals:[

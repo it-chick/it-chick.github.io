@@ -614,7 +614,7 @@ ICA.addUnit({
       {t:"Reflect", how:["What did you cut from your first line?","Which is easier for you: short posts or longer blog posts?"]}
      ],
      proof:"A clothes swap post and a blog post opening in the Writing Lab. A planned newsletter with a subject line. One real post or item, with the news in the first line."},
-   read:[
+   read:[{book:"commprac", where:"Chapter 19, section 19.2 “Effective Media Use: Four Considerations”", note:"The first part is about messages you send out, such as newsletters, and pages that people look up."}, 
     {book:"exowl", where:"“Online Writing & Presentations”", note:"Writing blogs, posts and other online texts."},
     {book:"caw", where:"Section 6.1 “Emailing,” subsection 6.1.3 “Subject Line Title”", note:"Optional. Subject lines that work, which matter for newsletters too."}
    ]
@@ -763,7 +763,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Look back at your starting page from lesson 1. What is the biggest change?","Which habit from this unit will you use most?"]}
      ],
      proof:"Alt text for four images and a final repair café page in the Writing Lab, compared with your starting page. Fixed automatic captions. Alt text on one real image."},
-   read:[
+   read:[{book:"mdn", where:"Chapter 4, section 4.11 “HTML images”", note:"Read the part “Alternative text”."}, {book:"mdn", where:"Chapter 9, section 9.6 “Accessible multimedia”", note:"On transcripts and video captions; some parts need code."}, 
     {book:"waiimg", where:"“An alt Decision Tree,” with the pages on informative, decorative and functional images", note:"Short pages with many examples of good and bad alt text."},
     {book:"waiimg", where:"“Complex Images”", note:"Optional. How to give the information in charts, diagrams and maps."}
    ]

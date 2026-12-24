@@ -12,7 +12,8 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u28-l1", title:"Where does Europe end?", minutes:60,
+  {id:"e4u28-l1",
+  read: [{book:"hgeog", where:"Chapter 1, section 1.5 “How Do I Describe Where I Am?”", note:"See “Regions”. The examples are from the United States, but the point is the same: people draw regions, and they disagree about the edges."}], title:"Where does Europe end?", minutes:60,
    hook:{q:"With which country does France share its longest land border?", options:["Spain","Belgium","Germany","Brazil"], answer:3, reveal:"**Brazil.** French Guiana, on the northeast coast of South America, is a part of France, and its border with Brazil is more than 730 km long. No other land border of France is longer. People there use the euro and vote in elections to the European Parliament. So the European Union reaches the Amazon rainforest. This lesson asks where Europe ends, and who decides."},
    goals:[
      "Explain why the line between Europe and Asia is a convention and not a fact of nature",
@@ -189,7 +190,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u28-l2", title:"One law, from an idea to your phone", minutes:65,
+  {id:"e4u28-l2",
+  read: [{book:"ospol", where:"Chapter 15, section 15.4 “How Do Regional IGOs Contribute to Global Governance?”", note:"See the part on the European Union, from 2022. One slip: the United Kingdom joined in 1973, so it wasn’t a founding member."}], title:"One law, from an idea to your phone", minutes:65,
    hook:{q:"In 2009, phone makers promised the EU that they would move to one kind of charger by themselves. How long did it take from that promise until one plug was required by law on new phones?", options:["About 2 years","About 5 years","About 10 years","About 15 years"], answer:3, reveal:"**About 15 years.** The voluntary promise came in 2009. The rule for new phones began on December 28, 2024. The formal law-making itself took only fourteen months. Most of the time went on hoping that companies would agree without a law. This lesson follows that one law from the drawer full of old cables to the shop."},
    goals:[
      "Follow an EU law through its main steps and say who acts at each one",
@@ -367,7 +369,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u28-l3", title:"Joining, waiting and leaving", minutes:65,
+  {id:"e4u28-l3",
+  read: [{book:"owh2", where:"Chapter 15, section 15.1 “A Global Economy”", note:"The first part tells how the community grew, how France’s president twice kept Britain out, and how Britain later left."}], title:"Joining, waiting and leaving", minutes:65,
    hook:{q:"North Macedonia became an official candidate to join the EU in December 2005. How long had it been waiting by December 2026?", options:["6 years","11 years","16 years","21 years"], answer:3, reveal:"**21 years**, and it still wasn’t a member. A child born in the week when it became a candidate was now old enough to finish a university degree. Croatia, another republic of the old Yugoslavia, was a candidate for nine years and then joined. This lesson compares three stories, one of joining, one of waiting and one of leaving, and asks what the EU’s promise can and can’t do."},
    goals:[
      "Describe the steps from application to membership, and the places where one state can stop them",
@@ -541,7 +544,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u28-l4", title:"One currency, many budgets", minutes:60,
+  {id:"e4u28-l4",
+  read: [{book:"osecon", where:"Chapter 29, section 29.4 “Exchange Rate Policies”", note:"See “A Merged Currency”: what a country gives up when it shares its money with others."}], title:"One currency, many budgets", minutes:60,
    hook:{q:"On January 1, 2026, Bulgaria changed its lev into euros at 1.95583 to 1. Which country had already used exactly that rate for its old money?", options:["Germany","Finland","Croatia","Slovenia"], answer:0, reveal:"**Germany.** In 1999, one euro was fixed at 1.95583 German marks. Bulgaria had tied the lev to the mark, one to one, after its crisis of the 1990s. When the mark became the euro, the lev followed at the same rate. So Bulgaria had shared the euro’s ups and downs for 27 years before it got a seat at the table. This lesson asks what a country gains and gives up when it shares its money."},
    goals:[
      "Describe a change of currency from a shopper’s side of the counter",
@@ -716,7 +720,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u28-l5", title:"Welfare, aging and new parties", minutes:65,
+  {id:"e4u28-l5",
+  read: [{book:"imis", where:"Chapter 23, section 23.3 “Politics of Immigration”", note:"A review of studies on parties and voters in Europe, up to about 2020. C1 level."}], title:"Welfare, aging and new parties", minutes:65,
    hook:{q:"In May 2025, one parliament decided that people born after 1970 will get their state pension only at 70. Which country was it?", options:["Greece","Italy","Denmark","Poland"], answer:2, reveal:"**Denmark**, a country known for its generous welfare state. The two facts belong together. Danes pay high taxes for services that nearly everyone uses, and a long working life is part of how they pay for them. This lesson compares how European countries share risks, asks what happens when there are fewer young people, and looks at the new parties that have grown in the same years."},
    goals:[
      "Compare the main types of welfare state in Europe, and say what the types hide",
@@ -882,7 +887,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 ===================== */
-  {id:"e4u28-l6", title:"Security after 2022", minutes:60,
+  {id:"e4u28-l6",
+  read: [{book:"pilmpa", where:"Chapter 13, section 13.5 “E. Exceptions to the Prohibition”", note:"See “Individual and Collective Self-Defence”: what counts as an armed attack in international law. C1 level."}], title:"Security after 2022", minutes:60,
    hook:{q:"Finland has about 5.6 million people. For how many of them does it have space in civil defense shelters?", options:["About 0.5 million","About 1.5 million","About 3 million","About 4.8 million"], answer:3, reveal:"**About 4.8 million**, in more than 50,000 shelters, according to Finland’s Ministry of the Interior. Many are used every day as parking garages, sports halls and playgrounds. Finland never stopped planning for a crisis, even in the years when most of Europe did. In 2022 it changed something else: after decades outside military alliances, it asked to join NATO. This lesson looks at that decision, at countries that decided differently, and at the promises behind Europe’s defense."},
    goals:[
      "Tell neutrality, military non-alignment and alliance apart, with a current example of each",

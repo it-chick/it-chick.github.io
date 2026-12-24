@@ -24,10 +24,10 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/catalog.js?v=v328"></script>
-<script src="../shared/engine.js?v=v328"></script>
-<script src="../shared/music.js?v=v328"></script>
-<script src="../shared/score.js?v=v328"></script>
+<script src="../shared/catalog.js?v=v329"></script>
+<script src="../shared/engine.js?v=v329"></script>
+<script src="../shared/music.js?v=v329"></script>
+<script src="../shared/score.js?v=v329"></script>
 <script src="../shared/theme.js?v=21bba96d"></script>
 <script src="../shared/prizes.js?v=ce647d4a"></script>
 <script src="props.js?v=5bc213e6"></script>
@@ -369,6 +369,7 @@ function readSecs(r){
   var w = String(r.where).replace(/\(on LibreTexts[^)]*\)/g, "").replace(/“[^”]*”/g, ""), out = [];
   w = w.replace(/(\d+)\.(\d+)\s*[–-]\s*(\d+)\.(\d+)/g, function(m, a, b, c, d){ if (a === c) for (var k = +b; k <= +d; k++) out.push(a + "." + k); return " "; });
   w.replace(/\b(\d+\.\d+)\b/g, function(m, n){ out.push(n); return m; });
+  if (out.length) w.replace(/\bChapter\s+(\d+)\b(?!\.\d)/g, function(m, n){ if (!out.some(function(x){ return x.split(".")[0] === n; })) out.push(n); return m; });   // "Chapter 6 “Learning”, Section 7.3": the whole chapter 6, too
   if (!out.length && /Chapters?\s+\d/.test(w)){   // "Chapter 6", "Chapters 5, 6 and 8", "Chapters 1–10"
     var cw = w.slice(w.search(/Chapters?\s+\d/)).replace(/\([^)]*\)/g, " ");
     cw = cw.replace(/(\d+)\s*[–-]\s*(\d+)/g, function(m, a, b){ for (var k = +a; k <= +b; k++) out.push(String(k)); return " "; });
@@ -388,7 +389,19 @@ function readSecs(r){
       Object.keys(ix.topics).forEach(function(k){ if (tw.indexOf(nt(k)) >= 0) [].concat(ix.topics[k]).forEach(function(n){ if (out.indexOf(n) < 0) out.push(n); }); });
     }
   }
-  return out.filter(function(n, i){ return ix.secs[n] && out.indexOf(n) === i; });
+  out = out.filter(function(n, i){ return ix.secs[n] && out.indexOf(n) === i; });
+  /* a section named by its full title only ("“Avoiding Confirmation Bias in Searches” (Chapter 42 …)"): add it when its chapter isn't open yet */
+  if (out.length){ var q0 = function(x){ return String(x).normalize("NFKC").toLowerCase().replace(/[‘’“”"'「」\s.,!?:]/g, ""); }; if (!ix._q){ ix._q = {}; Object.keys(ix.secs).forEach(function(k){ if (k.split(".").length < 3){ var q = q0(ix.secs[k][0]); ix._q[q] = q in ix._q ? "" : k; } }); }
+    (String(r.where).match(/“[^”]+”/g) || []).forEach(function(x){ x = q0(x); var k = x.length > 11 && ix._q[x]; if (k && !out.some(function(n){ return n.split(".")[0] === k.split(".")[0]; })) out.push(k); }); }
+  /* a whole chapter with its sections named ("Chapter 2, sections “Bindings” and “Loops”"): open those sections */
+  var names = String(r.where).match(/“[^”]+”|[^“”();,:]+/g) || [], n1 = function(x){ return String(x).normalize("NFKC").toLowerCase().replace(/[‘’“”"'\s.,!?:]/g, ""); }, named = {};
+  names.forEach(function(x){ x = n1(x); if (x.length > 3) named[x] = 1; });
+  out = out.reduce(function(a, n){ if (n.indexOf(".") > 0) return a.concat(n); var ks = Object.keys(ix.secs).filter(function(k){ var p = k.split("."); return p.length === 2 && p[0] === n && named[n1(ix.secs[k][0])]; }); return a.concat(ks.length ? ks : n); }, []);
+  /* "Section 5.5, “Memory and Storage”": when a quoted title is a part inside an opened section, open the page at that part */
+  var qn = function(x){ return String(x).normalize("NFKC").toLowerCase().replace(/<[^>]+>/g, "").replace(/[‘’“”"'「」\s.,!?:]/g, ""); };
+  if (!ix._s){ ix._s = {}; Object.keys(ix.secs).forEach(function(k){ var p = k.split("."); if (p.length > 2){ var a = p[0] + "." + p[1], m = ix._s[a] = ix._s[a] || {}, q = qn(ix.secs[k][0]); if (!(q in m)) m[q] = k; } }); }
+  var qs = (String(r.where).match(/“[^”]+”/g) || []).map(qn);
+  return out.map(function(n){ var m = ix._s[n]; if (!m) return n; for (var i = 0; i < qs.length; i++) if (m[qs[i]]) return m[qs[i]]; return n; });
 }
 function readHere(r, l){
   var ix = (window.ICA_READIDX || {})[r.book], all = readSecs(r), ns = all.slice(0, 8); if (!ns.length) return "";
@@ -414,7 +427,8 @@ function readingSheet(l, first){
   var s = ICA.lessonState(l.id), gs = readGroups(l);
   ICA.sheet('<div class="eyebrow">'+(first ? "Before you start" : "Reading")+'</div><h2>Read this for “'+esc(l.title)+'”</h2>'+
     gs.map(function(g){ var b = g.b; return '<div class="card stack"><b>'+esc(b.title||"")+'</b><span class="small muted">'+esc(b.by||"")+' · '+esc(b.ed||"")+' · '+esc(b.fmt||"")+'</span><ol class="readlist">'+g.items.map(function(r){ return "<li>"+md(r.where)+(r.note ? '<br><span class="small muted">'+md(r.note)+"</span>" : "")+readHere(r, l)+"</li>"; }).join("")+'</ol>'+(b.url ? '<a class="small" href="'+esc(b.url)+'" target="_blank" rel="noopener">Open the book’s official page</a>' : '')+'</div>'; }).join("")+
-    '<div class="howfind"><b>How to find it</b><ul style="margin:6px 0 0;padding-left:18px"><li>In the PDF, use the contents page, or search (Ctrl+F, or the search button in your reader) for the section title.</li><li>Audiobook narrations usually follow the same chapter numbers.</li>'+(l.read.some(function(r){ return /Background reading/i.test(r.where); }) ? '<li>“Background reading” means the book only touches on this topic: useful context, but the lesson doesn’t depend on it.</li>' : '')+'</ul></div>'+
+    /* searching in a PDF only matters for books that don't open in the Reader */
+    (function(){ var out = l.read.some(function(r){ return !readSecs(r).length; }), tips = (out ? '<li>In the PDF, use the contents page, or search (Ctrl+F, or the search button in your reader) for the section title.</li><li>Audiobook narrations usually follow the same chapter numbers.</li>' : '')+(l.read.some(function(r){ return /Background reading/i.test(r.where); }) ? '<li>“Background reading” means the book only touches on this topic: useful context, but the lesson doesn’t depend on it.</li>' : ''); return tips ? '<div class="howfind"><b>'+(out ? 'How to find it' : 'Good to know')+'</b><ul style="margin:6px 0 0;padding-left:18px">'+tips+'</ul></div>' : ''; })()+
     (l.guide ? '<p class="small muted">The lesson here is a study guide written to go with this reading: the same ideas in plain words, plus practice. Reading the book gives you the full version.</p>' : '<p class="small muted">The lesson here teaches everything you need. The reading is the textbook’s version of the same topic: a second explanation, and a stable reference to come back to.</p>')+
     '<div class="row"><button class="btn primary" data-readmark="'+l.id+'">'+(s.readDone ? "Read ✓" : "I’ve done the reading")+'</button><button class="btn" data-close>'+(first ? "Start the lesson" : "Close")+'</button></div>'+
     (first ? '<label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="noreadpop"> Don’t show this pop-up when lessons open (the reading card stays at the top)</label>' : ''), function(sh){

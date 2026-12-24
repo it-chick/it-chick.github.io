@@ -384,7 +384,7 @@ ICA.addUnit({
         ],
         proof:"A written test plan with a pass bar, a red line and one honest limit."
       },
-      read:[{book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"A short section on how people can trust AI output too much, or too little."}],
+      read:[{book:"openintro", where:"Chapter 1, section 1.4 “Experiments”", note:"Why chance should decide who gets what, and why it helps if judges don’t know which is which. The examples are medical."}, {book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"A short section on how people can trust AI output too much, or too little."}],
       sources:[
         {
           t:"METR (July 2025), Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (summary)",
@@ -1831,7 +1831,7 @@ ICA.addUnit({
         ],
         proof:"A plan with one skill, a time to practice it, and one source to read once a month."
       },
-      read:[
+      read:[{book:"teachtog", where:"Chapter 5, section 5.1 “Six Strategies”", note:"Six ways to learn that lasts. For this lesson, see “Retrieval Practice”: try it from memory first, and look afterward."}, 
         {
           book:"nistgai",
           where:"Section 2.7 “Human-AI Configuration”",

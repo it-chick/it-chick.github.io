@@ -1259,6 +1259,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u2-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 5, section 5.1 “Six Strategies”", "note":"See “Interleaving”. The book mixes whole topics. The lesson adds a limit: mix things that you could confuse."}],
    "title": "Mix it up: when switching between topics helps, and when it doesn’t",
    "minutes": 45,
    "goals": [
@@ -1747,6 +1748,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u2-l4",
+   "read": [{"book":"teachtog", "where":"Chapter 5, section 5.1 “Six Strategies”", "note":"See “Elaboration”. The book is written for people who teach programming, but the method works anywhere."}],
    "title": "Ask why, and explain it in your own words",
    "minutes": 45,
    "goals": [

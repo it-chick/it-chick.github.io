@@ -32,6 +32,7 @@ ICA.addUnit({
   lessons:[
     {
       id:"e3u12-l1",
+      read: [{book:"taekim", where:"Chapter 3, section 3.10 “Relative Clauses and Sentence Order”", note:"A review of the grammar that makes Japanese sentences long."}],
       title:"Long sentences and the writer’s view",
       minutes:55,
       hook:{
@@ -2304,6 +2305,7 @@ ICA.addUnit({
     },
     {
       id:"e3u12-l10",
+      read: [{book:"taekim", where:"Chapter 4, section 4.17 “Casual Patterns and Slang”", note:"Explains why sounds merge in casual speech. Some notes on men’s and women’s speech are dated."}],
       title:"Casual speech by ear, and shadowing",
       minutes:60,
       hook:{
@@ -2655,6 +2657,7 @@ ICA.addUnit({
     },
     {
       id:"e3u12-l6",
+      read: [{book:"mtall", where:"Chapter 2, section 2.7 “The advantages and disadvantages of neural machine translation”", note:"Why a translation can sound good and still be wrong, for example when the subject is left out. The examples are not Japanese."}],
       title:"Machine translation: what goes wrong and how to check",
       minutes:55,
       hook:{

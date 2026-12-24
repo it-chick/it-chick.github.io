@@ -2099,7 +2099,7 @@ ICA.addUnit({id:"e3u8",
            write:"ドアを[開]{あ}けます。/ ドアが[開]{あ}きます。 …"}
         ],
        proof:"A day described in eight to ten sentences, and four verb pairs with the right particles."},
-     read:[
+     read:[{book:"taekim", where:"Chapter 3, section 3.9 “Transitive and Intransitive Verbs”", note:"More verb pairs that share a kanji."}, 
         {book:"irodori",
          where:"Elementary 1, Lesson 6 “Please tell me how to get to the post office.”",
          note:"Getting around: directions and moving through the town."}

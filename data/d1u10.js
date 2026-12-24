@@ -27,7 +27,8 @@ ICA.addUnit({
   checkpoint:["d1u10-q02","d1u10-q09","d1u10-q14","d1u10-q20","d1u10-q26","d1u10-q32","d1u10-q38","d1u10-q62","d1u10-q44","d1u10-q51","d1u10-q56","d1u10-q68"],
   lessons:[
   /* ===================== LESSON 1 · What an identity is ===================== */
-  {id:"d1u10-l1", title:"What an identity is", minutes:80,
+  {id:"d1u10-l1",
+  read: [{book:"teachtog", where:"Chapter 14, section 14.2 “Branding and Positioning”", note:"Short, and written for people who start teaching groups."}], title:"What an identity is", minutes:80,
    hook:{q:"A small bakery has a pretty logo. But its sign, its paper bags, its menu and its social posts all use different colors and different lettering. What is missing?", options:["One look that is the same wherever people meet the bakery","A more expensive logo","More colors on each item"], answer:0,
      reveal:"**One consistent look.** A logo is only one part. People recognize a business when the same colors, letters and pictures appear on the sign, the bag, the menu and the phone screen. Designers call that whole look a **visual identity**. This lesson shows what it includes, and where people meet it."},
    goals:[

@@ -333,6 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "t8u1-l1",
+   "read": [{"book":"unicook", "where":"Chapter 1, section 1.2 “Encoding”", "note":"The longer history: from telegraph codes to ASCII and Unicode. Written in 2018 for linguists."}],
    "title": "A number for every letter: from ASCII to Unicode",
    "minutes": 55,
    "goals": [
@@ -821,6 +822,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u1-l2",
+   "read": [{"book":"r4ds", "where":"Chapter 14, section 14.6 “Non-English text”", "note":"See the part “Encoding”: a Spanish and a Japanese example, first garbled and then repaired. It uses the programming language R."}],
    "title": "When text turns to nonsense: garbled letters and empty boxes",
    "minutes": 55,
    "goals": [
@@ -1273,6 +1275,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u1-l3",
+   "read": [{"book":"unicook", "where":"Chapter 2, section 2.3 “Character encoding system”", "note":"More about the difference between a character and its drawings, on which the shared code is built. Fairly technical."}],
    "title": "One character, several shapes: Chinese, Japanese and Korean share a code",
    "minutes": 55,
    "goals": [
@@ -1761,6 +1764,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u1-l4",
+   "read": [{"book":"unicook", "where":"Chapter 3, section 3.2 “Pitfall: Characters are not glyphs”", "note":"Short: how characters and their drawings fit together in Hebrew, Arabic, Tamil and Sinhala."}, {"book":"unicook", "where":"Chapter 3, section 3.5 “Pitfall: Faulty rendering”", "note":"Short: why some programs still draw complex scripts badly. Written in 2018."}],
    "title": "Right to left, and letters that join: Arabic, Hebrew, Hindi and Thai",
    "minutes": 60,
    "goals": [

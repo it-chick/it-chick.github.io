@@ -506,6 +506,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u3-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 11, section 11.2 “Video”", "note":"Written for people who make videos. It shows why watching alone isn’t enough, and what helps learners."}],
    "title": "Learning from videos, podcasts and talks",
    "minutes": 50,
    "goals": [

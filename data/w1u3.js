@@ -638,7 +638,7 @@ ICA.addUnit({
      {t:"Notice figures around you", how:["In an advertisement, a news headline or a sign, find one simile or metaphor.","Is it fresh, clichéd or dead? Would it work in a translation?"]},
      {t:"Reflect", how:["Where did I tell when I should have shown?","Where did a figure of speech help, and where did it get in the way?","Did my literal version lose anything important?"]}
    ], proof:"A rewritten story that shows its key moments, four fresh comparisons, and a literal version of a figurative notice."},
-   read:[
+   read:[{book:"wfs", where:"Chapter 10, section 10.3 “Description”", note:"On details for the five senses."}, {book:"eps", where:"Chapter 10, section 10.2 “Standards for Language in Public Speaking”", note:"Written for speakers. Read the part on similes, metaphors and clichés."}, 
      {book:"ecw", where:"Fiction, Chapter 4 “Showing and Telling”", note:"A creative writing chapter on when to show and when to tell. Its example stories are used with permission, so read them on the book’s site."},
      {book:"ecw", where:"Creative Nonfiction, Chapter 6 “Figurative Language”", note:"Optional. Metaphor, simile and other figures in true stories."}
    ],

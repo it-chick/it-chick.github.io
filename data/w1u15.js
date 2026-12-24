@@ -168,7 +168,7 @@ ICA.addUnit({
       {t:"Score a text you didn’t write", how:["Find a notice, a set of instructions or a web page that annoyed you.","Score it with all six parts, with evidence.","Which part made it annoying? Most often it is part 1 or part 5."]},
       {t:"Reflect", how:["Which part do you usually score lowest in your own writing?","Which part did you find hardest to judge, and why?","Don’t paste private or work-confidential text into online tools while you practice."]}
     ], proof:"A starting note for your portfolio, saved in the Writing Lab; a scored email; five feedback comments made checkable; and one of your pieces with its weakest part fixed."},
-    read:[{book:"ntu", where:"Chapter 8 “Revision”", note:"Optional. A poet’s view of looking again at your own work."}]
+    read:[{book:"owg", where:"Chapter 1, section 1.6 “Evaluation: Intention vs. Execution”", note:"What a rubric is for, with an example from a college course."}, {book:"ntu", where:"Chapter 8 “Revision”", note:"Optional. A poet’s view of looking again at your own work."}]
   }
   ,{
     id:"w1u15-l2", title:"Choosing your three pieces", minutes:60,
@@ -304,7 +304,7 @@ ICA.addUnit({
       {t:"Find a real reader", how:["For one of your pieces, think of a real person or group who could read it: a manager, a club, a friend who likes stories.","Write their name or role at the top of that plan. Don’t contact them yet."]},
       {t:"Reflect", how:["Which piece was hardest to leave out, and why?","Did the privacy check change any of your choices?"]}
     ], proof:"A writing inventory, three chosen pieces with reasons, and a revision plan for each, with the first plan saved in the Writing Lab."},
-    read:[{book:"twe2", where:"Section 3.5 “Revision Strategies”", note:"Optional. Practical ways to plan a revision, from the technical-writing side."}]
+    read:[{book:"owg", where:"Chapter 1, section 1.8 “Portfolio: Tracing Writing Development”", note:"About portfolios for a college course."}, {book:"twe2", where:"Section 3.5 “Revision Strategies”", note:"Optional. Practical ways to plan a revision, from the technical-writing side."}]
   }
   ,{
     id:"w1u15-l3", title:"Revising a practical piece", minutes:80,
@@ -431,7 +431,7 @@ ICA.addUnit({
       {t:"Write a note for yourself", how:["After you revise something, write one line: what you changed, and why.","Keep these lines together. They show you what you fix most often."]},
       {t:"Reflect", how:["Which kind of change do you usually make first: big or small?","Don’t paste private or work-confidential text into online tools."]}
     ], proof:"A plan and a rewrite for a short notice, three revision notes made useful, and your practical piece saved as Before and Portfolio in the Writing Lab, with a revision note."},
-    read:[{book:"wordcrw", where:"“Revising”: “Higher Order Concerns” and “Lower Order Concerns”", note:"Optional. Why the big changes come before the small ones."}]
+    read:[{book:"bcs", where:"Chapter 7, section 7.2 “Specific Revision Points to Consider”", note:"Facts, names, format and other last checks for work texts."}, {book:"wordcrw", where:"“Revising”: “Higher Order Concerns” and “Lower Order Concerns”", note:"Optional. Why the big changes come before the small ones."}]
   }
   ,{
     id:"w1u15-l7", title:"Revising creative pieces, and when to stop", minutes:70,
@@ -918,7 +918,7 @@ ICA.addUnit({
       {t:"Share your before and after", how:["If you like, show your Unit 1 piece and your new piece to someone who knows you.","Tell them one thing you learned in the track."]},
       {t:"Reflect", how:["What changed most between your Unit 1 piece and today?","What will you keep doing after the track?","Keep private details out of anything you post or paste into online tools."]}
     ], proof:"The Unit 1 task written again and compared with the rubric, a new portfolio introduction compared with your starting note, and a four-week writing plan."},
-    read:[{book:"wordcrw", where:"Part 2, “Dealing with Obstacles and Developing Good Habits”", note:"Ways to keep writing when the course is over."}]
+    read:[{book:"owg", where:"Chapter 20, section 20.5 “Writing Process: Looking Back, Looking Forward”", note:"Written for the end of a college course."}, {book:"wordcrw", where:"Part 2, “Dealing with Obstacles and Developing Good Habits”", note:"Ways to keep writing when the course is over."}]
   }
   ],
   bank:[

@@ -1856,7 +1856,14 @@ ICA.addUnit({
      "url": "https://www.ilo.org/publications/general-principles-and-operational-guidelines-fair-recruitment-and"
     }
    ],
-   "id": "b1u3-l3"
+   "id": "b1u3-l3",
+   "read": [
+    {
+     "book": "bcs",
+     "where": "Chapter 9, section 9.5 “Résumé”",
+     "note": "US customs from around 2010. Useful for the types of résumé. For photo, length and personal details, follow the ad and the country."
+    }
+   ]
   },
   {
    "title": "Fair recruitment: why workers shouldn’t pay for the job",
@@ -2881,7 +2888,14 @@ ICA.addUnit({
      "url": "https://www.immigration.govt.nz/rw-rw/work/protecting-yourself-from-immigration-scams/"
     }
    ],
-   "id": "b1u3-l5"
+   "id": "b1u3-l5",
+   "read": [
+    {
+     "book": "imis",
+     "where": "Chapter 7, section 7.3 “Low-Skilled Migration”",
+     "note": "C1 level. Research on building, farm and care work: how a room from the employer and short contracts can make workers dependent."
+    }
+   ]
   },
   {
    "title": "Hands-on: Check three job offers, and find the dangerous one",

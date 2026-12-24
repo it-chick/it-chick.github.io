@@ -333,6 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "b1u5-l1",
+   "read": [{"book":"commprac", "where":"Chapter 15, section 15.2 “Don’t Be Rude: The Dangers of Intercultural Communication”", "note":"A short, true story: every word was understood, and the message still got lost."}],
    "title": "Living in a language you’re still learning",
    "minutes": 55,
    "goals": [
@@ -805,6 +806,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u5-l2",
+   "read": [{"book":"pilmpa", "where":"Chapter 10, section 10.3 “C. Consular Relations”", "note":"Half a page of law on what consulates are for. C1 level."}],
    "title": "Finding support: communities, unions, consulates and newcomer services",
    "minutes": 55,
    "goals": [
@@ -1241,6 +1243,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u5-l3",
+   "read": [{"book":"imis", "where":"Chapter 12, section 12.2 “The Relationship Between Irregular Stay and Irregular Work”", "note":"C1 level. It explains why newcomers often have less power at work, and why unions and labor inspectors matter."}],
    "quiet": true,
    "title": "When work goes wrong: unpaid wages, harassment or a kept passport",
    "minutes": 60,
@@ -2185,6 +2188,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u5-l5",
+   "read": [{"book":"bcs", "where":"Chapter 18, section 18.7 “The International Assignment”", "note":"See the part “Acculturation Process”: going home can bring a culture shock, too."}],
    "title": "Leaving well: home, work, money and records",
    "minutes": 55,
    "goals": [

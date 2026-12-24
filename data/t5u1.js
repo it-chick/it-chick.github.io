@@ -435,7 +435,7 @@ ICA.addUnit({
        "Write one thing about your own guests that the tool can’t see. Don’t use real names."], write:"The sum… needs today’s source… false or unsafe… what the tool can’t see…"},
      {t:"Compare with the answers", how:["The sum is wrong: 23.00 + 18.00 = 41.00.","The café’s bookings need today’s source: call it, or look at its own page.","“Nobody is allergic” is false. Some people are allergic to avocado, so ask your guests."], write:"What I found… what I missed… what I will look for next time…"}],
      proof:"A checked sum, one fact that needs a current source, one unsafe statement, and one missing piece of context."},
-   read:[{book:"nistgai", where:"Section 2.2 “Confabulation”", note:"The US standards institute explains why AI systems state false things with confidence. “Confabulation” is its word for invented content."}],
+   read:[{book:"eling", where:"Chapter 1, section 1.7 “Do ChatBots have Language?”", note:"A linguist explains why a chatbot can sound right and be wrong. The section takes a very critical view of AI companies."}, {book:"nistgai", where:"Section 2.2 “Confabulation”", note:"The US standards institute explains why AI systems state false things with confidence. “Confabulation” is its word for invented content."}],
    sources:[
      {t:"Dell’Acqua, F. and others (2026), Navigating the Jagged Technological Frontier, Organization Science 37(2)", url:"https://pubsonline.informs.org/doi/full/10.1287/orsc.2025.21838"},
      {t:"OpenAI (September 5, 2025), Why Language Models Hallucinate", url:"https://openai.com/index/why-language-models-hallucinate/"},
@@ -555,7 +555,7 @@ ICA.addUnit({
        "Rewrite it as a neutral question. Ask for both sides, or for what could go wrong.",
        "Write the strongest reason against your plan yourself. Then name one person who would tell you the truth about it (just “my cousin” or “a coworker”)."], write:"My natural question… my neutral question… the strongest reason against… a person who can say no…"}],
      proof:"One question in two versions, one honest reason against your own plan, and one person to ask."},
-   read:[{book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"A short section on what can go wrong between people and AI systems, such as trusting them too much."}],
+   read:[{book:"eling", where:"Chapter 1, section 1.8 “How do ChatBots Synthesize Sentences?”", note:"The part on “reinforcement learning from human feedback” shows how people’s ratings shape the answers. It also describes disturbing work that some raters do."}, {book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"A short section on what can go wrong between people and AI systems, such as trusting them too much."}],
    sources:[
      {t:"OpenAI (May 2, 2025), Expanding on What We Missed with Sycophancy", url:"https://openai.com/index/expanding-on-sycophancy/"},
      {t:"Sharma, M. and others (2024), Towards Understanding Sycophancy in Language Models, ICLR 2024", url:"https://arxiv.org/html/2310.13548v4"},

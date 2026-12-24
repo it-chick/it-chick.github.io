@@ -534,7 +534,7 @@ ICA.addUnit({
       {t:"One stuck moment", how:["The next time you get stuck, name the cause from the list in this lesson.","Try the matching fix. Did it help?"]},
       {t:"Reflect", how:["Which way in worked best for you: freewriting, a list, the six questions or talking it out?","What will you change in your routine next week?"]}
     ], proof:"A five-minute freewrite about your place, saved in the Writing Lab; answers to the six questions for the book exchange post; and a routine in one sentence."},
-    read:[{book:"wordcrw", where:"Part 2, “Prewriting—Generating Ideas”", note:"Freewriting, listing, clustering and questions, with examples."},{book:"wordcrw", where:"Part 2, “Dealing with Obstacles and Developing Good Habits”", note:"Getting past blocks and building a writing habit."}],
+    read:[{book:"wfs", where:"Chapter 8, section 8.1 “Apply Prewriting Models”", note:"Freewriting, questions, mapping and other ways to start."}, {book:"wordcrw", where:"Part 2, “Prewriting—Generating Ideas”", note:"Freewriting, listing, clustering and questions, with examples."},{book:"wordcrw", where:"Part 2, “Dealing with Obstacles and Developing Good Habits”", note:"Getting past blocks and building a writing habit."}],
     sources:[{t:"The Word on College Reading and Writing: Prewriting—Generating Ideas", url:"https://openoregon.pressbooks.pub/wrd/?p=154"},{t:"UMass Amherst: In memoriam, Peter Elbow", url:"https://www.umass.edu/news/article/memoriam-peter-elbow"},{t:"Helen Sword, “‘Write every day!’: a mantra dismantled,” International Journal for Academic Development 21(4), 2016", url:"https://www.research.ucsb.edu/sites/default/files/RD/docs/Write-every-day-a-mantra-dismantled.pdf"}]
   },
   {

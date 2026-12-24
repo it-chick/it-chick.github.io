@@ -795,6 +795,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u5-l2",
+   "read": [{"book":"teachtog", "where":"Chapter 3, section 3.3 “Becoming an Expert”", "note":"Half a page. Its percentages are the first ones, from 2014. The lesson has the corrected ones."}],
    "title": "Small parts, clear goals: practice with a purpose",
    "minutes": 50,
    "goals": [
@@ -1262,6 +1263,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u5-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 8, section 8.3 “Giving and Getting Feedback on Teaching”", "note":"About feedback on teaching. The tips for asking and for listening fit any skill."}],
    "title": "Feedback: where to find it, and how to use it",
    "minutes": 50,
    "goals": [

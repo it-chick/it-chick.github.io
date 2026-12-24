@@ -878,6 +878,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u4-l2",
+   "read": [{"book":"psych2e", "where":"Chapter 5, section 5.5 “The Other Senses”", "note":"Read the first part, on taste and smell."}],
    "title": "Five flavor levers: salt, fat, acid, heat and aroma",
    "minutes": 60,
    "goals": [
@@ -2450,6 +2451,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u4-l5",
+   "read": [{"book":"oanth", "where":"Chapter 14, section 14.3 “Food and Cultural Identity”", "note":"See “Food Prescriptions and Proscriptions”: why groups eat some foods and avoid others. It gives no advice on allergies."}],
    "title": "Swapping ingredients for allergies, beliefs or an empty fridge",
    "minutes": 60,
    "goals": [

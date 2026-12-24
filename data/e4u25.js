@@ -1022,7 +1022,7 @@ ICA.addUnit({
     },
     related:["asean-institutional-design","asia-pacific-security-architecture","south-china-sea-disputes"],
     read:[{book:"seasurvey26", where:"The full report"}],
-    sources:[{t:"Malay Mail, “Survey: China returns as South-east Asia’s preferred superpower…”, 7 April 2026", url:"https://www.malaymail.com/news/world/2026/04/07/survey-china-returns-as-south-east-asias-preferred-superpower-as-fears-grow-over-trumps-policies/215431"},{t:"ISEAS – Yusof Ishak Institute, State of Southeast Asia survey page", url:"https://www.iseas.edu.sg/centres/asean-studies-centre/state-of-southeast-asia-survey/"}],
+    sources:[{t:"Malay Mail, “Survey: China returns as South-east Asia’s preferred superpower…”, 7 April 2026", url:"https://www.malaymail.com/news/world/2026/04/07/survey-china-returns-as-south-east-asias-preferred-superpower-as-fears-grow-over-trumps-policies/215431"},{t:"ISEAS – Yusof Ishak Institute, State of Southeast Asia survey page", url:"https://www.iseas.edu.sg/frontpage-publications/state-of-southeast-asia-2026-survey-report/"}],
     checked:"2026-11"},
 
    {id:"islam-in-southeast-asia", title:"Islam in Southeast Asia", aka:["Indonesian Islam","Malaysian Islam","Muslim politics in Southeast Asia"], tags:["religion","Islam","Indonesia","Malaysia"],

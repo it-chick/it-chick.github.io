@@ -281,7 +281,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e5u7-l3", title:"The perfect: present perfect and past simple", minutes:55,
+  {id:"e5u7-l3",
+  read: [{book:"wfs", where:"Chapter 5, section 5.5 “Verb Tenses”", note:"For practice: the parts “Perfect Verb Tenses” and “Progressive Verb Tenses”, with exercises. The book also calls “will” a future tense; this unit explains why many grammars don’t."}], title:"The perfect: present perfect and past simple", minutes:55,
    hook:{q:"Which sentence is correct? (a) *I have seen him yesterday.* (b) *I saw him yesterday.*", options:["Only (a)","Only (b)","Both are correct","Neither is correct"], answer:1, reveal:"**Only (b).** *Yesterday* names a finished time, and the present perfect does not go with a finished time. Learners often make this mistake, and in many languages, including Japanese, the equivalent sentence is fine. This lesson explains how the English perfect works, why it is more than “the past,” and where American and British English differ."},
    goals:[
      "Form the present perfect, the past perfect and the perfect progressive",
@@ -523,7 +524,8 @@ ICA.addUnit({
    }
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e5u7-l5", title:"Explaining tense and aspect", minutes:55,
+  {id:"e5u7-l5",
+  read: [{book:"taekim", where:"Chapter 4, section 4.5 “Other uses of the te-form”", note:"For readers who know some Japanese: the part on 〜ている explains why 知っている and 結婚している describe states."}], title:"Explaining tense and aspect", minutes:55,
    hook:{q:"Japanese 結婚している (*kekkon shite iru*) uses *-te iru*, which often matches the English progressive. What is the natural English for “She is married”?", options:["She is marrying.","She is married.","She marries.","She was marrying."], answer:1, reveal:"**She is married.** Japanese *-te iru* has two main jobs. With an activity verb such as *taberu* (“eat”) it means “is eating.” With a verb of change such as *kekkon suru* (“marry”) it means a **state that results from the change**: “is married.” English does not use the progressive for this, so *She is marrying* would mean that the wedding is happening now. This lesson looks at these differences and at how to explain tense and aspect to learners."},
    goals:[
      "Explain why forms in another language rarely map one to one onto English tenses and aspects (with Japanese *-ta* and *-te iru* as an optional example)",

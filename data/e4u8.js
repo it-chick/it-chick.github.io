@@ -864,7 +864,7 @@ ICA.addUnit({
     },
     related:["joseph-nye","sharp-power","measuring-soft-power","public-diplomacy-practice","constructivism","realism"],
     read:[{book:"ospol", where:"Chapter 14, section 14.1 “What Is Power, and How Do We Measure It?”"}],
-    sources:[{t:"Cull, Public Diplomacy: Lessons from the Past (CPD, 2009), section 1.3 “Soft Power”", url:"https://uscpublicdiplomacy.org/resources/public_diplomacy_less"},{t:"Goldsmith & Horiuchi, “In Search of Soft Power” (working paper, 2011; published in World Politics, 2012): abstract", url:"https://econpapers.repec.org/RePEc:een:crwfrp:1108"}],
+    sources:[{t:"Cull, Public Diplomacy: Lessons from the Past (CPD, 2009), section 1.3 “Soft Power”", url:"https://uscpublicdiplomacy.org/sites/uscpublicdiplomacy.org/files/useruploads/u35361/2009%20Paper%202.pdf"},{t:"Goldsmith & Horiuchi, “In Search of Soft Power” (working paper, 2011; published in World Politics, 2012): abstract", url:"https://econpapers.repec.org/RePEc:een:crwfrp:1108"}],
     checked:"2026-11"},
 
    {id:"sharp-power", title:"Sharp power", aka:["authoritarian influence","malign influence"], tags:["power","information","authoritarianism"],
@@ -949,7 +949,7 @@ ICA.addUnit({
     },
     related:["nicholas-cull","international-broadcasting","cultural-diplomacy","soft-power-theory"],
     read:[{book:"cullpd", where:"Sections 1–3 and 6"}],
-    sources:[{t:"Cull, “Public Diplomacy: Taxonomies and Histories”, Annals AAPSS 616 (2008)", url:"https://study.sagepub.com/sites/default/files/The%20ANNALS%20of%20the%20American%20Academy%20of%20Political%20and%20Social%20Science-2008-Cull-31-54.pdf"},{t:"Cull, Public Diplomacy: Lessons from the Past (CPD, 2009)", url:"https://uscpublicdiplomacy.org/resources/public_diplomacy_less"},{t:"Department of Foreign Affairs and Trade (Australia): New Colombo Plan, pilot phase", url:"https://www.dfat.gov.au/people-to-people/new-colombo-plan/scholarship-program/Pages/pilot-phase"}],
+    sources:[{t:"Cull, “Public Diplomacy: Taxonomies and Histories”, Annals AAPSS 616 (2008)", url:"https://study.sagepub.com/sites/default/files/The%20ANNALS%20of%20the%20American%20Academy%20of%20Political%20and%20Social%20Science-2008-Cull-31-54.pdf"},{t:"Cull, Public Diplomacy: Lessons from the Past (CPD, 2009)", url:"https://uscpublicdiplomacy.org/sites/uscpublicdiplomacy.org/files/useruploads/u35361/2009%20Paper%202.pdf"},{t:"Department of Foreign Affairs and Trade (Australia): New Colombo Plan, pilot phase", url:"https://www.dfat.gov.au/people-to-people/new-colombo-plan/scholarship-program/Pages/pilot-phase"}],
     checked:"2026-11"},
 
    {id:"international-broadcasting", title:"International broadcasting", aka:["external broadcasting","state broadcasters abroad"], tags:["public diplomacy","media","broadcasting"],
@@ -1186,7 +1186,7 @@ ICA.addUnit({
     },
     related:["public-diplomacy-practice","international-broadcasting","cultural-diplomacy"],
     read:[{book:"cullpd", where:"The whole report"}],
-    sources:[{t:"Cull, “Public Diplomacy: Taxonomies and Histories” (2008)", url:"https://study.sagepub.com/sites/default/files/The%20ANNALS%20of%20the%20American%20Academy%20of%20Political%20and%20Social%20Science-2008-Cull-31-54.pdf"},{t:"Cull, Public Diplomacy: Lessons from the Past (2009)", url:"https://uscpublicdiplomacy.org/resources/public_diplomacy_less"}],
+    sources:[{t:"Cull, “Public Diplomacy: Taxonomies and Histories” (2008)", url:"https://study.sagepub.com/sites/default/files/The%20ANNALS%20of%20the%20American%20Academy%20of%20Political%20and%20Social%20Science-2008-Cull-31-54.pdf"},{t:"Cull, Public Diplomacy: Lessons from the Past (2009)", url:"https://uscpublicdiplomacy.org/sites/uscpublicdiplomacy.org/files/useruploads/u35361/2009%20Paper%202.pdf"}],
     checked:"2026-11"},
 
    {id:"simon-anholt", title:"Simon Anholt", aka:["Anholt"], tags:["thinker","nation branding"],

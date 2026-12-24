@@ -177,7 +177,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Which sense do you use most in your images? Which one do you almost never use?","Which was harder: finding images, or not explaining them?"]}
      ],
      proof:"A starting poem and an image poem in the Writing Lab. A rewrite of the station poem. An image notebook with at least nine images."},
-   read:[
+   read:[{book:"wfs", where:"Chapter 10, section 10.3 “Description”", note:"About prose, but the advice on the five senses and empty words fits poems, too."}, 
     {book:"ecw", where:"Poetry, Chapter 8 “Go to the Image”", note:"Why images carry poems, with exercises."},
     {book:"ntu", where:"Chapter 3 “Images”", note:"Optional. More practice with images from all five senses."}
    ]
@@ -321,7 +321,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Did reading your own poem aloud change any of your choices?","Which sound pattern comes most naturally to you? Which one would you like to try more?"]}
      ],
      proof:"A sound poem in the Writing Lab, checked with Read aloud. Your stress marks for three lines. A freer rewrite of the bus poem. Three sound patterns you noticed this week."},
-   read:[
+   read:[{book:"eps", where:"Chapter 10, section 10.2 “Standards for Language in Public Speaking”", note:"Read the part on assonance, alliteration and other kinds of repetition. The examples are speeches."}, 
     {book:"ecw", where:"Poetry, Chapter 3 “Sound”", note:"How poets use rhyme, rhythm and repeated sounds."},
     {book:"ntu", where:"Chapter 6 “Acoustics”", note:"Optional. More sound exercises."}
    ]
@@ -770,7 +770,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Look back at your starting poem from lesson 1. What is the biggest change?","Which part of poetry will you use in other writing: images, sound, line breaks or cutting?"]}
      ],
      proof:"A final poem in the Writing Lab, compared with your starting poem. Notes from a close reading of Whitman. One close reading of a poem you chose, with a short paragraph."},
-   read:[
+   read:[{book:"owg", where:"Chapter 16, section 16.5 “Writing Process: Thinking Critically About Text”", note:"A long section for students. Read the first approach to analysis, with examples from a poem by Gwendolyn Brooks."}, 
     {book:"ntu", where:"Chapter 2 “Welcome, Reader: Reading Poetry”", note:"How to read poems with patience and pleasure."},
     {book:"ecw", where:"Poetry, Chapter 9 “The Difficult Simplicity of Short Poems and Revision”", note:"Optional. Revising short poems."}
    ]

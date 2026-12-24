@@ -12,7 +12,8 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u29-l1", title:"Different roads since the 1990s", minutes:65,
+  {id:"e4u29-l1",
+  read: [{book:"ospol", where:"Chapter 13, section 13.3 “Recent Trends: Illiberal Representative Regimes”", note:"Read the part on Hungary. It was written around 2021, long before Fidesz lost the election of 2026."}], title:"Different roads since the 1990s", minutes:65,
    hook:{q:"In December 2024, a constitutional court canceled a presidential election after the first round had already been counted. In which country did this happen?", options:["Belarus","Russia","Romania","Serbia"], answer:2, reveal:"**Romania**, a member of the EU and NATO. On December 6, 2024, its Constitutional Court canceled the whole election, two days before the second round. Some people said that the judges had saved democracy. Others said that they had harmed it. This lesson is about countries that had the same goal in the 1990s, and about how hard it is to protect a democracy, or to repair one."},
    goals:[
      "Compare the political roads of six countries that joined the EU in 2004 or 2007",
@@ -165,7 +166,8 @@ ICA.addUnit({
      {t:"ODIHR and partners, Hungary, parliamentary elections of April 12, 2026: preliminary statement", url:"https://odihr.osce.org/sites/default/files/documents/official_documents/2026/04/HUN%20Parliamentary%20Elections%202026%20PS_13.04.2026.pdf"}
    ]},
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u29-l2", title:"The Balkans after Yugoslavia", minutes:65,
+  {id:"e4u29-l2",
+  read: [{book:"alstonhr", where:"Chapter 16, section 16.1 “A. International Criminal Tribunals for the Former Yugoslavia and Rwanda”", note:"What the Yugoslavia tribunal achieved and what it couldn’t, C1 level. The first lines blame old ethnic tension; many historians disagree."}, {book:"pilmpa", where:"Chapter 7, section 7.1 “C. Existential Questions: Creation, Continuity, and Extinction”", note:"C1 level. The part on recognition explains what it means when some states recognize a country and others don’t."}], title:"The Balkans after Yugoslavia", minutes:65,
    hook:{q:"How many people share the presidency of Bosnia and Herzegovina at the same time?", options:["One","Two","Three","Eight"], answer:2, reveal:"**Three**: one Bosniak, one Croat and one Serb. The chair passes from one to the next every eight months. A citizen who belongs to none of the three groups can’t be elected to the presidency at all. Two men, one Roma and one Jewish, took that rule to a European court in 2006, and won. This lesson explains why the rule is still there."},
    goals:[
      "Describe what happened to the states that came out of Yugoslavia, and where each stands today",
@@ -311,7 +313,8 @@ ICA.addUnit({
      {t:"CRTA (Serbian election observers): final results of the 2026 parliamentary elections", url:"https://crta.plus/updates/final-results-2026-parliamentary-elections-serbia/"}
    ]},
   /* ===================== LESSON 3 (quiet) ===================== */
-  {id:"e4u29-l3", title:"Ukraine since independence", minutes:65, quiet:true,
+  {id:"e4u29-l3",
+  read: [{book:"eir", where:"Chapter 13 “Voices of the People”", note:"See “‘Colour’ and ‘umbrella’ revolutions” for Ukraine in 2004 and its neighbors. Written before the full-scale war."}], title:"Ukraine since independence", minutes:65, quiet:true,
    hook:{q:"On December 1, 1991, Ukrainians voted on independence. In which parts of the country did most voters say yes?", options:["Only in the west","In the west and the center, but not in the east","Everywhere except Crimea","In every region, Crimea included"], answer:3, reveal:"**In every region, Crimea included.** In Ternopil and Ivano-Frankivsk, in the west, more than 98% said yes. In Donetsk and Luhansk, in the east, it was about 84%, and in Crimea about 54%. Across the country, it was more than 90%. This lesson follows the choices that people in Ukraine have made since then."},
    goals:[
      "Tell the story of Ukraine since 1991 through votes, protests and reforms",
@@ -449,7 +452,8 @@ ICA.addUnit({
      {t:"UNHCR, Ukraine emergency: people displaced inside and outside the country", url:"https://www.unhcr.org/emergencies/ukraine-emergency"}
    ]},
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u29-l4", title:"Belarus and Moldova", minutes:60,
+  {id:"e4u29-l4",
+  read: [{book:"ospol", where:"Chapter 13, section 13.1 “Contemporary Government Regimes: Power, Legitimacy, and Authority”", note:"A long section. The part on Belarus comes late, and shows how a government can steer what people hear. It covers only Belarus, not Moldova."}], title:"Belarus and Moldova", minutes:60,
    hook:{q:"In October 2024, about 1.5 million people voted on whether to write the goal of joining the EU into Moldova’s constitution. By how many votes did “yes” win?", options:["About 10,000","About 100,000","About 300,000","About 600,000"], answer:0, reveal:"**About 10,000**: 50.35% to 49.65%. Inside Moldova, slightly more people voted no. The votes of Moldovans abroad decided it. In Belarus, four years earlier, people had asked for something simpler: an honest count. This lesson puts the two neighbors of Ukraine side by side."},
    goals:[
      "Compare the political systems and foreign ties of Belarus and Moldova",
@@ -587,7 +591,8 @@ ICA.addUnit({
      {t:"OSW, Centre for Eastern Studies (November 4, 2024), Moldova: diaspora votes propel Maia Sandu to re-election", url:"https://www.osw.waw.pl/en/publikacja/32752/pdf"}
    ]},
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u29-l5", title:"Russia from the inside", minutes:65,
+  {id:"e4u29-l5",
+  read: [{book:"alstonhr", where:"Chapter 14, section 14.3 “C. The Accountability of Human Rights NGOs”", note:"Go to “‘Foreign Agent’ Designations”: the European Court’s judgment of 2022 on the Russian law. Legal text, C1 level."}], title:"Russia from the inside", minutes:65,
    hook:{q:"The train from Moscow to Vladivostok takes about six days and crosses eight time zones. Until August 2018, what time did the station clock in Vladivostok show?", options:["Local time","Moscow time","The time in the middle of the route","Two times, side by side"], answer:1, reveal:"**Moscow time.** A traveler could stand in the evening light of the Pacific coast and read on the wall that it was noon. Every ticket in the country was printed in Moscow time. In 2018, the railway changed to local time. This lesson looks at both clocks: Russia as Moscow sees it, and Russia where people wake up."},
    goals:[
      "Describe Russia as a federation of many peoples and very unequal regions",
@@ -731,7 +736,8 @@ ICA.addUnit({
      {t:"European Parliament Research Service (September 30, 2026), September 2026 Russian State Duma elections: Everything under control?", url:"https://research.europarl.europa.eu/EPRS_BRI(2026)791526?locale=EN"}
    ]},
   /* ===================== LESSON 6 ===================== */
-  {id:"e4u29-l6", title:"Türkiye: a republic and its arguments", minutes:65,
+  {id:"e4u29-l6",
+  read: [{book:"alstonhr", where:"Chapter 7, section 7.2 “3. Dress and Symbols, Migration and Multiculturalism”", note:"Look for “Leyla Şahin v. Turkey” (2005), about headscarves at university. Legal text, C1 level. The ban has ended since then."}], title:"Türkiye: a republic and its arguments", minutes:65,
    hook:{q:"In what year did women in Türkiye win the right to vote and stand in national elections?", options:["1918","1934","1950","1961"], answer:1, reveal:"**1934**: ten years before women in France. After the election of 1935, more than a dozen women sat in parliament. The young republic was proud of modern women, and it had strong opinions about how they should dress. That argument about clothes, faith and freedom went on for the rest of the century. This lesson follows it, and two others."},
    goals:[
      "Outline the history of the republic since 1923 in about ten steps",
@@ -865,7 +871,8 @@ ICA.addUnit({
      {t:"Hürriyet Daily News (December 2026), Prosecutor delivers final opinion, seeks 377 years for İmamoğlu", url:"https://www.hurriyetdailynews.com/prosecutor-delivers-final-opinion-seeks-377-years-for-imamoglu-230870"}
    ]},
   /* ===================== LESSON 7 ===================== */
-  {id:"e4u29-l7", title:"Türkiye between its neighbors", minutes:65,
+  {id:"e4u29-l7",
+  read: [{book:"pilmpa", where:"Chapter 15, section 15.3 “C. Maritime Zones”", note:"The general law of the sea, C1 level. Türkiye hasn’t joined this treaty, and Montreux has its own rules, so compare them."}], title:"Türkiye between its neighbors", minutes:65,
    hook:{q:"Two countries on the Black Sea are at war. Türkiye is not. According to a treaty from 1936, what must Türkiye do about their warships in its Straits?", options:["Let all of them pass","Stop all ships, merchant ships too","Stop them, except ships that are going home to their base","Ask NATO to decide"], answer:2, reveal:"**Stop them, except ships that are going home to their base.** This rule is in the Montreux Convention. Türkiye applied it four days after Russia’s full-scale invasion of Ukraine began in February 2022. In this lesson, you’ll read the treaty yourself, and then look at the neighborhood around it."},
    goals:[
      "Read the main rules of the Montreux Convention and apply them to cases",

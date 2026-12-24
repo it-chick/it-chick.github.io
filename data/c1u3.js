@@ -344,6 +344,7 @@ ICA.addUnit({
     },
     {
       id:"c1u3-l2",
+      read: [{book:"teachtog", where:"Chapter 4, section 4.2 “Cognitive Load”", note:"See above all “Faded Examples” and “Cognitive Apprenticeship”: help that gets smaller step by step. Some examples are computer code."}],
       title:"Show, help, step back",
       minutes:55,
       goals:[
@@ -696,6 +697,7 @@ ICA.addUnit({
     },
     {
       id:"c1u3-l3",
+      read: [{book:"teachtog", where:"Chapter 9, section 9.2 “Peer Instruction”", note:"A well-tested routine: everybody votes, neighbors discuss, and everybody votes again."}],
       title:"Questions that make everybody think",
       minutes:55,
       goals:[
@@ -1053,6 +1055,7 @@ ICA.addUnit({
     },
     {
       id:"c1u3-l4",
+      read: [{book:"teachtog", where:"Chapter 9, section 9.6 “Pair Programming”", note:"Two people, two roles, and regular changes. It was made for programming, but you can use the idea for other work."}, {book:"teachtog", where:"Chapter 9, section 9.8 “Sticky Notes”", note:"The part “To Distribute Attention” shows a simple way to include quiet people."}],
       title:"Pairs, groups and quiet people",
       minutes:55,
       goals:[
@@ -1400,6 +1403,7 @@ ICA.addUnit({
     },
     {
       id:"c1u3-l5",
+      read: [{book:"teachtog", where:"Chapter 11, section 11.3 “Hybrid Models”", note:"What live time is good for, and how live and recorded teaching can work together. Written before 2020."}],
       title:"Teaching live online",
       minutes:50,
       goals:[
@@ -1751,6 +1755,7 @@ ICA.addUnit({
     },
     {
       id:"c1u3-l6",
+      read: [{book:"carpteach", where:"Chapter 1, section 1.10 “Preparing to Teach”", note:"Read “Prepare to Use Formative Assessments” and “Prepare to Cut”. Don’t rely on its remark about an attention span of 10 to 15 minutes: the evidence for that is weak."}],
       title:"When the plan isn’t working",
       minutes:50,
       goals:[

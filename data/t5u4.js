@@ -881,7 +881,7 @@ ICA.addUnit({
         ],
         proof:"A practice message, a safe request made from it, and one clue that you nearly missed."
       },
-      read:[
+      read:[{book:"hurst", where:"Chapter 20, section 20.7 “Ethics of Presentation and Reliability”", note:"Researchers have the same problem: a new name isn’t enough when the details give a person away."}, 
         {
           book:"nistgai",
           where:"Section 2.4 “Data Privacy”",
@@ -1927,7 +1927,7 @@ ICA.addUnit({
         ],
         proof:"A plan with a job, a limit, a stop and an undo. If you did the second task, one app that you checked."
       },
-      read:[{book:"nistgai", where:"Section 2.9 “Information Security”", note:"A short, official description of prompt injection and other security risks."}],
+      read:[{book:"missing", where:"Chapter 7, section 7.1 “How AI models and agents work”", note:"A short look inside agents, and at the data that they send. Written in 2026 for programmers."}, {book:"nistgai", where:"Section 2.9 “Information Security”", note:"A short, official description of prompt injection and other security risks."}],
       sources:[
         {
           t:"TechCrunch (February 23, 2026), A Meta AI security researcher said an OpenClaw agent ran amok on her inbox",
@@ -2270,7 +2270,7 @@ ICA.addUnit({
         ],
         proof:"A note of two to four sentences with all four parts, and a log with at least one honest “still open.”"
       },
-      read:[{book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"How people and AI tools work together, and how that can go wrong."}],
+      read:[{book:"missing", where:"Chapter 8, section 8.4 “AI etiquette”", note:"Why and how programmers say that they used AI. Written in 2026."}, {book:"nistgai", where:"Section 2.7 “Human-AI Configuration”", note:"How people and AI tools work together, and how that can go wrong."}],
       sources:[
         {
           t:"Schilke, O. and Reimann, M. (2025), The Transparency Dilemma: How AI Disclosure Erodes Trust, Organizational Behavior and Human Decision Processes 188: 104405 (abstract)",

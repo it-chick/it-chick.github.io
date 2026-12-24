@@ -412,7 +412,7 @@ ICA.addUnit({
       id:"e3u7-l8",
       title:"The passive (2): notices, creators and the “suffering” passive",
       minutes:55,
-      read:[
+      read:[{book:"taekim", where:"Chapter 5, section 5.1 “Causative and Passive Verbs”", note:"Read the parts on the passive and its polite use. It doesn’t cover the “suffering” passive."}, 
         {
           book:"irodori",
           where:"Elementary 2, Lessons 7 “If it rains, it will be held at the hall.” and 13 “They display a lot of materials.”",

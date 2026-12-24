@@ -18,6 +18,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "c1u4-l1",
+   "read": [{"book":"carpteach", "where":"Chapter 2, section 2.7 “Designing Exercises”", "note":"Practice and tests under their technical names: formative and summative assessment. It also shows how to choose a type of exercise."}],
    "title": "Practice or test? Two jobs, two designs",
    "minutes": 50,
    "goals": [
@@ -480,6 +481,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u4-l2",
+   "read": [{"book":"teachtog", "where":"Chapter 2, section 2.1 “Are People Learning?”", "note":"See how each wrong answer to 37 + 15 shows a different mistake, and what a teacher can do with the results."}],
    "title": "Writing a good multiple-choice question",
    "minutes": 55,
    "goals": [
@@ -1334,6 +1336,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u4-l4",
+   "read": [{"book":"teachtog", "where":"Chapter 5, section 5.3 “Peer Assessment”", "note":"How learners can grade each other’s work with a rubric, and when that works. Mostly studies with university students."}],
    "title": "Projects, and grading them fairly",
    "minutes": 55,
    "goals": [

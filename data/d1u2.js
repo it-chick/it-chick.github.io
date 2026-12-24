@@ -22,7 +22,8 @@ ICA.addUnit({
   checkpoint:["d1u2-q02","d1u2-q09","d1u2-q15","d1u2-q21","d1u2-q27","d1u2-q33","d1u2-q38","d1u2-q44","d1u2-q50","d1u2-q56","d1u2-q60","d1u2-q04"],
   lessons:[
   /* ===================== LESSON 1 · Writing, printing and the poster ===================== */
-  {id:"d1u2-l1", title:"Writing, printing and the poster", minutes:80,
+  {id:"d1u2-l1",
+  read: [{book:"oanth", where:"Chapter 15, section 15.1 “Putting the Mass into Media”", note:"The first part tells how printing began in China and Germany and made mass media possible."}], title:"Writing, printing and the poster", minutes:80,
    hook:{q:"Where was the oldest surviving book printed with movable metal type made?", options:["In Mainz, Germany, by Johannes Gutenberg","In Korea, at a Buddhist temple","In Paris, France","In Alexandria, Egypt"], answer:1,
      reveal:"**In Korea.** The book called *Jikji* was printed in 1377 at Heungdeok Temple in Cheongju, with metal type. That is 78 years before the Gutenberg Bible. Many people learn that printing started in Europe, but East Asia printed books for centuries before. This lesson follows writing and printing to the first modern posters, in several parts of the world."},
    goals:[
@@ -221,7 +222,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Arts and Crafts, Art Nouveau ===================== */
-  {id:"d1u2-l2", title:"Arts and Crafts, Art Nouveau", minutes:65,
+  {id:"d1u2-l2",
+  read: [{book:"gdppf", where:"Chapter 1, section 1.2 “William Morris and the Arts & Crafts Movement”", note:"On Arts and Crafts only. A few dates differ a little from the lesson’s."}], title:"Arts and Crafts, Art Nouveau", minutes:65,
    hook:{q:"Around 1890, many European artists were excited by prints from one country. Their flat colors, strong outlines and unusual cropping changed posters in Paris. Which country?", options:["Italy","Japan","The United States","Egypt"], answer:1,
      reveal:"**Japan.** Japanese color woodblock prints reached Europe in large numbers from the 1860s. Artists studied how they used flat areas of color, bold outlines and empty space. This lesson shows two movements of the late 1800s, Arts and Crafts and Art Nouveau, and where their ideas came from."},
    goals:[
@@ -566,7 +568,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · Swiss Style and the grid ===================== */
-  {id:"d1u2-l4", title:"Swiss Style and the grid", minutes:70,
+  {id:"d1u2-l4",
+  read: [{book:"gdppf", where:"Chapter 1, section 1.6 “International Typographic Style”"}], title:"Swiss Style and the grid", minutes:70,
    hook:{q:"Before placing a single word, a designer divides a poster into equal columns with equal gaps between them. What is this structure called?", options:["A grid","A bleed","A collage","A watermark"], answer:0,
      reveal:"**A grid.** Designers in Switzerland in the 1950s made the grid the backbone of their work, and their way of working spread around the world. Today almost every website, app and magazine is built on a grid. In this lesson you learn the style, the people behind it, and how to calculate a grid yourself."},
    goals:[

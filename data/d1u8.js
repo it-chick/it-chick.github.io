@@ -617,7 +617,8 @@ ICA.addUnit({
    sources:[{t:"MDN: Image file type and format guide", url:"https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types"}, {t:"Can I use: HEIF/HEIC image format", url:"https://caniuse.com/heif"}, {t:"Apple Support: Using HEIF or HEVC media on Apple devices", url:"https://support.apple.com/en-us/HT207022"}]
   },
   /* ===================== LESSON 8 · Finding images you may use ===================== */
-  {id:"d1u8-l8", title:"Finding images you may use", minutes:65, 
+  {id:"d1u8-l8",
+  read: [{book:"mdn", where:"Chapter 4, section 4.11 “HTML images”", note:"Read the part “Media assets and licensing”: license types and how to search for free images."}], title:"Finding images you may use", minutes:65, 
    hook:{q:"An image search shows a perfect photo, and the search tool’s filter says “Creative Commons licenses”. What should you do before using it?", options:["Open the photo’s own page and check its license there", "Nothing: the filter has already checked", "Use it, as long as you add the search engine’s name as credit"], answer:0, reveal:"**Open the photo’s own page.** Search filters are helpful, but they read labels that websites provide, and labels can be wrong. Only the page where the image is published tells you who licensed it, under which terms, and whether that person had the right to. Unit 1 taught you the rules. This lesson is about finding images and checking them."}, 
    goals:["Search good sources of openly licensed and public domain images", "Check an image’s license on its source page and keep a record", "Explain how works enter the public domain, and the difference between CC0 and the Public Domain Mark", "Use the Creative Commons License Chooser to license your own photos"], 
    learn:[
@@ -702,7 +703,8 @@ ICA.addUnit({
    sources:[{t:"Creative Commons: License Chooser", url:"https://creativecommons.org/chooser/"}, {t:"Creative Commons: About CC Licenses", url:"https://creativecommons.org/share-your-work/cclicenses/"}, {t:"Library of Congress, Copyright Creativity at Work (Dec 2025): 1930 works in the public domain", url:"https://blogs.loc.gov/copyright/2025/12/lifecycle-of-copyright-1930-works-in-the-public-domain/"}, {t:"Openverse", url:"https://openverse.org/"}]
   },
   /* ===================== LESSON 9 · Representing people fairly ===================== */
-  {id:"d1u8-l9", title:"Representing people fairly", minutes:60, 
+  {id:"d1u8-l9",
+  read: [{book:"oanth", where:"Chapter 15, section 15.4 “Photography, Representation, and Memory”", note:"Who looks at whom in photos, with a study of National Geographic."}], title:"Representing people fairly", minutes:60, 
    hook:{q:"A health clinic’s brochure shows ten photos. All the doctors are young men, and all the patients are older women. What might readers learn from it, even if no one meant it?", options:["Who “normally” gives care and who receives it", "Nothing: readers only look at the words", "Only that the clinic has good photos"], answer:0, reveal:"**Who “normally” gives care and who receives it.** Pictures teach without saying anything. When the same kinds of people appear in the same roles again and again, readers start to expect it. In this lesson you learn to notice who appears in images, how they are shown, and how to photograph people with their consent."}, 
    goals:["Notice who appears in images, in which roles, and who is missing", "Avoid stereotypes and tokenism in the images you choose", "Show people with dignity: active, at eye level, named fairly", "Ask for consent before photographing and publishing people"], 
    learn:[
@@ -787,7 +789,8 @@ ICA.addUnit({
    sources:[{t:"Dóchas Guide to Ethical Communications", url:"https://dochas.ie/resources/ethical-communications/guide-to-ethical-communications/"}, {t:"Centre for Ageing Better: Age-positive image library", url:"https://ageing-better.org.uk/sites/default/files/2021-01/Age-positive-image-library.pdf"}, {t:"NPR (2014): How Kodak’s Shirley cards set photography’s skin-tone standard", url:"https://wnyc.org/story/how-kodaks-shirley-cards-set-photographys-skin-tone-standard/"}]
   },
   /* ===================== LESSON 10 · Alt text and image descriptions ===================== */
-  {id:"d1u8-l10", title:"Alt text and image descriptions", minutes:65, 
+  {id:"d1u8-l10",
+  read: [{book:"mdn", where:"Chapter 4, section 4.11 “HTML images”", note:"Read the part “Alternative text”; it shows where alt text goes in a web page."}], title:"Alt text and image descriptions", minutes:65, 
    hook:{q:"A screen reader reads a web page aloud to a blind user. It reaches a photo with no text alternative. What does the user hear?", options:["Often just “image” or the file name, like “IMG_4021.jpg”", "A full description made by the browser", "Nothing at all, and that is always fine"], answer:0, reveal:"**Often just “image”, or the file name.** Unless the designer or writer gives the image a short text alternative, many people miss what it shows. Some apps now guess a description with AI, but a guess doesn’t know why you chose the picture. This lesson uses W3C’s decision tree to decide what each image needs, and practices writing it."}, 
    goals:["Explain who uses text alternatives and what WCAG requires", "Use the W3C alt decision tree for any image", "Write short, useful alt text that fits the context", "Add alt text in the places you publish: web pages, documents and social apps"], 
    learn:[

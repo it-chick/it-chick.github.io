@@ -333,6 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "b1u1-l1",
+   "read": [{"book":"bcs", "where":"Chapter 18, section 18.7 “The International Assignment”", "note":"The list of questions under “Preparation” helps with a first decision. It’s written for people sent abroad by a company, and the numbers at the start are old (1994)."}],
    "title": "Good reasons to go, and good reasons to stay",
    "minutes": 55,
    "goals": [
@@ -1402,6 +1403,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u1-l3",
+   "read": [{"book":"robeyns", "where":"Chapter 2, section 2.6 “A3: Conversion factors”", "note":"A short piece of philosophy, C1 level. The bike example shows why the same thing gives two people different freedom."}],
    "quiet": true,
    "title": "The same country isn’t the same for everyone: race, gender, disability, belief and who you love",
    "minutes": 55,
@@ -1893,6 +1895,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u1-l4",
+   "read": [{"book":"imis", "where":"Chapter 8, section 8.3 “Research Topics”", "note":"A research overview, C1 level. Start with “Transnational Families” and “Staying in Touch”."}],
    "title": "Going alone, going together, and the people you leave",
    "minutes": 60,
    "goals": [

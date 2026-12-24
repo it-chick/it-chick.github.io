@@ -182,7 +182,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Did anyone answer faster than usual?","Which is harder for you: the subject line or the first line?"]}
      ],
      proof:"A starting email in the Writing Lab, four better subject lines, the book swap email, a plan for an untangled thread, and three real emails with the point first."},
-   read:[
+   read:[{book:"bcs", where:"Chapter 9, section 9.2 “Memorandums and Letters”", note:"Read the part on memos: specific subject lines and the purpose first."}, 
     {book:"caw", where:"Section 6.1 “Emailing”: 6.1.3 “Subject Line Title” and 6.1.5 “Message Opening”", note:"How to write a specific subject line and an opening that gets to the purpose."},
     {book:"twe2", where:"Section 7.1 “Correspondence: Emails and Letters”", note:"Optional. Workplace emails, with examples."}
    ]
@@ -482,7 +482,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Did the clear request get a faster or better answer than usual?","Which do you find harder: asking clearly, or saying no?"]}
      ],
      proof:"Three rewritten requests, a reply to Nkechi in the Writing Lab, a request to a stranger, and one real request and one real reply sent this week."},
-   read:[
+   read:[{book:"bcs", where:"Chapter 9, section 9.1 “Text, E-mail, and Netiquette”", note:"Read the tips on e-mail, such as sending a short reply when you need more time."}, 
     {book:"caw", where:"Section 6.1 “Emailing”: 6.1.6 “Message Body” and 6.1.11 “Before Sending Your Email”", note:"What goes in the body of an email, and a checklist for before you send."},
     {book:"purdueowl", where:"“Professional, Technical Writing” (Subject-Specific Writing)", note:"Optional. Pages on workplace email and memos."}
    ]

@@ -334,6 +334,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "c1u7-l1",
+   "read": [{"book":"fplg", "where":"Chapter 8, section 8.2 “Usability testing”", "note":"How to watch three people use a text or a website. Written for US government offices, but easy to use anywhere."}],
    "title": "Try it with three people",
    "minutes": 55,
    "goals": [
@@ -740,6 +741,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u7-l2",
+   "read": [{"book":"carpteach", "where":"Chapter 1, section 1.5 “Building Skill With Feedback”", "note":"Two quick ways to collect honest comments, and why you should tell people what you’ve changed."}],
    "title": "What learners did, and what they said",
    "minutes": 55,
    "goals": [
@@ -1169,6 +1171,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u7-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 6, section 6.3 “Maintainability”", "note":"What makes a lesson easy to keep up to date, also for somebody else."}],
    "title": "Time, costs and staying power: running a small online project",
    "minutes": 55,
    "goals": [
@@ -1630,6 +1633,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u7-l4",
+   "read": [{"book":"teachtog", "where":"Chapter 14, section 14.1 “Marketing”", "note":"Who pays for a free course, and what do they get? Written for groups that teach programming."}],
    "title": "Free, paid or by donation?",
    "minutes": 50,
    "goals": [
@@ -2079,6 +2083,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u7-l5",
+   "read": [{"book":"teachtog", "where":"Chapter 13, section 13.3 “Onboarding”", "note":"How to welcome new people into a group."}, {"book":"teachtog", "where":"Chapter 13, section 13.6 “Look After Yourself”", "note":"Short: how to look after yourself, and how to say no."}],
    "title": "Looking after a community of learners",
    "minutes": 55,
    "goals": [
@@ -2543,6 +2548,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u7-l6",
+   "read": [{"book":"carpteach", "where":"Chapter 2, section 2.8 “How to Write a Lesson”", "note":"Look at “Less is More”, “Language” and “Accessibility” before you publish. The rest is for authors at The Carpentries, a group that teaches computer skills."}],
    "title": "Final project: Publish three lessons",
    "minutes": 65,
    "goals": [

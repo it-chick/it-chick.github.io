@@ -334,6 +334,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "s1u6-l1",
+   "read": [{"book":"eling", "where":"Chapter 12, section 12.4 “Cognitive processes in language learning”", "note":"What the mind does with a new language, and why early sentences are simple. C1 level."}],
    "title": "Languages: words, listening, speaking and patience",
    "minutes": 45,
    "goals": [
@@ -797,6 +798,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u6-l2",
+   "read": [{"book":"teachtog", "where":"Chapter 4, section 4.2 “Cognitive Load”", "note":"See “Faded Examples”, with one from algebra. Written for teachers."}],
    "title": "Math and problem solving: study a solved example, then cover it",
    "minutes": 45,
    "goals": [
@@ -1248,6 +1250,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u6-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 3, section 3.1 “Concept Maps”", "note":"Written for teachers. “Start Anywhere” helps when the page is still empty."}],
    "title": "History, science and other big subjects: build a map, then add facts",
    "minutes": 50,
    "goals": [
@@ -1677,6 +1680,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u6-l4",
+   "read": [{"book":"thinkpy", "where":"Chapter 2, section 2.9 “Debugging”", "note":"Three kinds of error in Python, on one page. The third kind gives no message at all."}],
    "title": "Code and digital tools: small changes, real errors",
    "minutes": 45,
    "goals": [
@@ -2132,6 +2136,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u6-l5",
+   "read": [{"book":"psych2e", "where":"Chapter 6, section 6.4 “Observational Learning (Modeling)”", "note":"See “Steps in the Modeling Process”. The later part is about children who copy violence."}],
    "title": "Hands, body and voice: crafts, music and movement",
    "minutes": 45,
    "goals": [

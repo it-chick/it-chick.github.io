@@ -508,7 +508,7 @@ ICA.addUnit({
     {t:"Collect keigo from real life", how:["For a week, notice keigo in announcements, what store staff say, university emails or TV.","Write down five examples.","Label each with its category, and say whose action it is and who is raised."], write:"Example… category… whose action… who is raised…"},
     {t:"Explain the five categories in your own words", how:["Without looking, write one sentence explaining each of the five categories.","Add one example for each.","Then check against the lesson and the guidelines, and correct anything you got wrong."], write:"尊敬語… 謙譲語Ⅰ… 謙譲語Ⅱ… 丁寧語… 美化語…"}
    ], proof:"You have three things. Ten keigo verb cards with example sentences. Five real-life examples, classified. Your own explanation of the five categories."},
-   read:[
+   read:[{book:"taekim", where:"Chapter 5, section 5.2 “Honorific and Humble Forms”", note:"Verb tables and patterns. It uses the simple split into honorific and humble, not the five categories."}, 
      {book:"keigo", where:"第2章「敬語の仕組み」: the sections on each of the five categories", note:"The definitions and examples behind this lesson. Read one category at a time."}
    ]
   },
@@ -667,7 +667,7 @@ ICA.addUnit({
     {t:"Rewrite over-used させていただく", how:["Find five sentences with させていただく (in emails, store signs, announcements or your own writing).","For each, decide whether permission and benefit are really involved.","Rewrite the ones that don’t fit with いたします or a plain polite form."], write:"Sentence… fits or not… my rewrite…"},
     {t:"Practice ウチ・ソト", how:["Write three sentences you might say to a professor about a family member.","Write two sentences you might say on the phone to an outsider about a colleague or manager.","Check that you used 母・父・兄 (not お母さん…), no さん or titles for your side, and 謙譲語 for their actions."], write:"Family sentences… Workplace sentences… What I checked…"}
    ], proof:"You have three things. A proofread message with corrected keigo. Five させていただく sentences, judged and rewritten where needed. Five ウチ・ソト sentences you checked."},
-   read:[
+   read:[{book:"taekim", where:"Chapter 5, section 5.2 “Honorific and Humble Forms”", note:"Shows double keigo that you will hear in stores. It doesn’t explain ウチ・ソト."}, 
      {book:"keigo", where:"第2章「敬語の仕組み」: the notes on 二重敬語 and 敬語連結; 第3章 for questions on 〜させていただく", note:"The reasoning behind this lesson’s advice, with more examples."}
    ]
   },

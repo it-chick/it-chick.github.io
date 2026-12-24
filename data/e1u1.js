@@ -283,7 +283,7 @@ ICA.addUnit({
     ],
     proof:"A note with three parts. A two-sentence summary from skimming. Three items found by scanning, with the search words that worked. One paragraph read intensively, with two guessed words checked and its main point in your own words."
    },
-   read:[
+   read:[{book:"colsucc", where:"Chapter 5, section 5.2 “Effective Reading Strategies”", note:"Read the parts on skimming and active reading."}, 
     {book:"uefap", where:"Reading section: the pages on reading efficiently (including skimming and scanning)", note:"More explanation of reading speed and strategies, with practice exercises."}
    ]
   },
@@ -419,7 +419,7 @@ ICA.addUnit({
     ],
     proof:"A note with three parts. Ten collocations with their sentences. One word family mapped, with two example sentences. Five word cards, with a record of at least two spaced reviews."
    },
-   read:[
+   read:[{book:"wfs", where:"Chapter 4, section 4.4 “Prefixes and Suffixes”", note:"Easy level: word parts that help you build word families."}, 
     {book:"uefap", where:"Vocabulary section", note:"The site’s vocabulary section, with explanations and practice for EAP students."}
    ]
   },
@@ -565,7 +565,7 @@ ICA.addUnit({
     ],
     proof:"A note with three parts. Three sentences turned into plain English. One paragraph’s stance markers, listed with a short reading of the writer’s view. Ten reporting verbs from your field, sorted by stance."
    },
-   read:[
+   read:[{book:"fplg", where:"Chapter 4, section 4.1 “Avoid hidden verbs”", note:"The other side: why writers for the public avoid nominalizations."}, {book:"fplg", where:"Chapter 4, section 4.3 “Avoid noun strings”", note:"How to open up long noun phrases."}, 
     {book:"phrasebank", where:"“Referring to sources” and, under “General Functions”, “Being cautious”", note:"Read these as a reader: they show the reporting phrases and hedges you will meet most often in articles."}
    ]
   },

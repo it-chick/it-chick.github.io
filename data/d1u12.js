@@ -1654,7 +1654,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Dark patterns and honest design ===================== */
-  {id:"d1u12-l9", title:"Dark patterns and honest design", minutes:70,
+  {id:"d1u12-l9",
+  read: [{book:"commprac", where:"Chapter 3, section 3.8 “Context #3: Advertising”", note:"The same question in advertising: legal, but is it honest?"}], title:"Dark patterns and honest design", minutes:70,
    hook:{q:"Under a sign-up box, the link to say no reads: “No thanks, I don’t like saving money.” What is it trying to do?", options:["Make you feel bad for saying no","Explain the offer more clearly","Help people who use screen readers"], answer:0,
      reveal:"**Make you feel bad for saying no.** This trick is called confirmshaming. It is one of many designs that push people into choices they wouldn’t otherwise make. Earlier units showed them from the user’s side. This lesson is from the designer’s side: how visual design is used to deceive, and how to design honest choices instead."},
    goals:[

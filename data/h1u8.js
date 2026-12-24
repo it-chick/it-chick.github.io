@@ -849,7 +849,7 @@ ICA.addUnit({
     ],
     "proof": "Three rates with their periods, or a five-line table for 100 units."
    },
-   "read": [
+   "read": [{"book":"osecon", "where":"Chapter 17, section 17.3 “How to Accumulate Personal Wealth”", "note":"See the worked example “Simple and Compound Interest”. The 7% a year earlier in the section is an assumption about US shares, not a promise."}, 
     {
      "book": "mymoney",
      "where": "Week 4 “Debt and borrowing”",
@@ -1444,7 +1444,7 @@ ICA.addUnit({
     ],
     "proof": "The name of one free service, or the total of one offer in parts."
    },
-   "read": [
+   "read": [{"book":"osecon", "where":"Chapter 6, section 6.3 “Behavioral Economics: An Alternative Framework for Consumer Choice”", "note":"Why people keep savings and card debt at the same time, and other money habits that economists find puzzling."}, 
     {
      "book": "mymoney",
      "where": "Week 4 “Debt and borrowing”",
@@ -1998,7 +1998,7 @@ ICA.addUnit({
     ],
     "proof": "A grid with five risks, or one deductible, one limit and three exclusions."
    },
-   "read": [
+   "read": [{"book":"osecon", "where":"Chapter 16, section 16.2 “Insurance and Imperfect Information”", "note":"Read “How Insurance Works”, with 100 drivers and one shared pool. Much of the rest is about the United States."}, 
     {
      "book": "finemp",
      "where": "Chapter 10 “Personal Risk Management: Insurance”",
@@ -3118,6 +3118,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u8-l6",
+   "read": [{"book":"bcs", "where":"Chapter 14, section 14.2 “Principles of Persuasion”", "note":"Written for people who sell. Read it from the other side of the table: scams use the same six levers."}],
    "title": "Pressure, hype and money scams",
    "minutes": 60,
    "goals": [

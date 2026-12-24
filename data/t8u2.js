@@ -1229,6 +1229,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u2-l3",
+   "read": [{"book":"eling", "where":"Chapter 1, section 1.8 “How do ChatBots Synthesize Sentences?”", "note":"From Markov’s counting of letters to today’s chatbots, step by step. The last part describes hard working conditions, with disturbing content."}],
    "title": "The phone that finishes your sentence: prediction and autocorrect",
    "minutes": 50,
    "goals": [
@@ -2140,6 +2141,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u2-l5",
+   "read": [{"book":"unicook", "where":"Chapter 3, section 3.9 “Pitfall: Canonical equivalence”", "note":"Three ways to store the letter Å, and how a computer can treat them as one. Fairly technical."}, {"book":"r4ds", "where":"Chapter 14, section 14.6 “Non-English text”", "note":"The parts “Letter variations” and “Locale-dependent functions” show the same problems in the programming language R, with Turkish and Czech."}],
    "title": "Finding and sorting words: why alphabetical order isn’t simple",
    "minutes": 55,
    "goals": [
@@ -2620,6 +2622,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u2-l6",
+   "read": [{"book":"eling", "where":"Chapter 2, section 2.4 “The power of names”", "note":"What names mean to people. One example is a letter written as 7, which a government didn’t allow in a name. It mentions Canada’s residential schools."}],
    "title": "“Please enter a valid name”: forms that don’t fit people",
    "minutes": 50,
    "goals": [

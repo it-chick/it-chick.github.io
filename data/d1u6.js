@@ -1279,7 +1279,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Type on screens ===================== */
-  {id:"d1u6-l8", title:"Type on screens", minutes:70,
+  {id:"d1u6-l8",
+  read: [{book:"mdn", where:"Chapter 6, section 6.4 “Web fonts”", note:"How a website loads its own fonts. It helps if you know a little CSS."}], title:"Type on screens", minutes:70,
    hook:{q:"In a lit room, which do people usually read more accurately: dark text on a light background, or light text on a dark background?", options:["Dark text on a light background","Light text on a dark background","There is no difference"], answer:0,
      reveal:"**Dark on light.** In a 2013 study, Cosima Piepenbrock and colleagues found that both younger and older adults did better at proofreading, and at a test of seeing small symbols, with dark text on a light background. That doesn’t make dark mode wrong: many people prefer it, especially in dim rooms, and some need it. It means you should design type that works well in both. This lesson is about type on screens."},
    goals:[
@@ -1446,7 +1447,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Many writing systems: right to left ===================== */
-  {id:"d1u6-l9", title:"Many writing systems: right to left", minutes:60,
+  {id:"d1u6-l9",
+  read: [{book:"mdn", where:"Chapter 5, section 5.21 “Handling different text directions”", note:"How websites handle right-to-left text. It helps if you know a little CSS."}], title:"Many writing systems: right to left", minutes:60,
    hook:{q:"Arabic is written from right to left. Inside an Arabic sentence, which way are numbers such as 2027 written?", options:["Left to right, the same as in English","Right to left, like the words","Either way, as the writer chooses"], answer:0,
      reveal:"**Left to right.** The W3C’s guide to Arabic layout says it plainly: Arabic script is written from right to left, but numbers, even Arabic numbers, are written from left to right. So a single Arabic line can change direction several times. Every writing system has rules like this. This lesson shows the main ones for right-to-left scripts. Lesson 11 covers Chinese, Japanese, Korean and Devanagari, and mixing scripts."},
    goals:[
@@ -1600,7 +1602,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Many writing systems: East and South Asia ===================== */
-  {id:"d1u6-l12", title:"Many writing systems: East and South Asia", minutes:70,
+  {id:"d1u6-l12",
+  read: [{book:"mdn", where:"Chapter 5, section 5.21 “Handling different text directions”", note:"How websites set vertical text, as in Japanese. It helps if you know a little CSS."}], title:"Many writing systems: East and South Asia", minutes:70,
    hook:{q:"Japanese doesn’t put spaces between words. So where can a line of Japanese text break?", options:["Between almost any two characters, with a few exceptions","Only at the end of a sentence","Only where the writer types a space"], answer:0,
      reveal:"**Between almost any two characters.** Because there are no spaces between words, a Japanese line can break nearly anywhere. Rules list the exceptions: for example, a line shouldn’t start with a period 。 or a closing bracket 」. This lesson covers how Chinese, Japanese, Korean and Devanagari text is set, and how to mix scripts on one page."},
    goals:[

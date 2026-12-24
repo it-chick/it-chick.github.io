@@ -1884,6 +1884,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u1-l4",
+   "read": [{"book":"soc", "where":"Chapter 3, section 3.2 “Elements of Culture”", "note":"See “Values and Beliefs” and “Norms”. Many examples are from the United States."}],
    "title": "Values before rules: fitting skills to your culture, budget and season of life",
    "minutes": 50,
    "goals": [

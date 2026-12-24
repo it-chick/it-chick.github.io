@@ -167,7 +167,7 @@ ICA.addUnit({
       {t:"Diagnose a text around you", how:["Find a notice, a long message or a web page that is hard to use.","Write the five answers and a three-line revision plan. You don’t need to send it."]},
       {t:"Reflect", how:["Which revision question found the most problems?","Did your revision add, cut or move anything, or only change words?"]}
     ], proof:"Your starting request to Sam in the Writing Lab, a diagnosis and a revision plan, one of your own texts with its biggest change made, and a revised chat message."},
-    read:[{book:"wordcrw", where:"“Revising”: “Higher Order Concerns”", note:"The big things to check first, before sentences and spelling."},{book:"twe2", where:"Section 3.5 “Revision Strategies”"}],
+    read:[{book:"bcs", where:"Chapter 7, section 7.1 “General Revision Points to Consider”"}, {book:"wordcrw", where:"“Revising”: “Higher Order Concerns”", note:"The big things to check first, before sentences and spelling."},{book:"twe2", where:"Section 3.5 “Revision Strategies”"}],
     sources:[{t:"The Word on College Reading and Writing: Higher Order Concerns", url:"https://openoregon.pressbooks.pub/wrd/chapter/higher-order-concerns/"}]
   },
   {

@@ -14,7 +14,6 @@ ICA.addUnit({
   "Write a one-page lesson plan with a core, a spare part and a few if-then lines",
   "Outline a six-lesson course of your own"
  ],
- "read": [],
  "checkpoint": [
   "c1u2-q02",
   "c1u2-q05",
@@ -762,7 +761,13 @@ ICA.addUnit({
      "url": "https://eric.ed.gov/?id=ED028838"
     }
    ],
-   "read": []
+   "read": [
+    {
+     "book": "teachtog",
+     "where": "Chapter 6, section 6.2 “Learning Objectives”",
+     "note": "Weak goals, repaired step by step, and lists of verbs that help. The examples are about programming."
+    }
+   ]
   },
   {
    "id": "c1u2-l2",
@@ -1218,7 +1223,13 @@ ICA.addUnit({
      "url": "https://www.worldbank.org/en/brief/2025/10/30/global-education-evidence-advisory-panel"
     }
    ],
-   "read": []
+   "read": [
+    {
+     "book": "teachtog",
+     "where": "Chapter 6 “A Lesson Design Process”",
+     "note": "The introduction to the chapter gives backward design in seven steps, and explains why it isn’t “teaching to the test”."
+    }
+   ]
   },
   {
    "id": "c1u2-l3",
@@ -1589,7 +1600,13 @@ ICA.addUnit({
      "url": "https://www.pids.gov.ph/publication/discussion-papers/promise-and-growing-pains-in-curriculum-reform-a-mixed-methods-evaluation-of-matatag-k-to-10-curriculum-s-first-year-pilot-implementation"
     }
    ],
-   "read": []
+   "read": [
+    {
+     "book": "teachtog",
+     "where": "Chapter 10, section 10.1 “Authentic Tasks”",
+     "note": "A simple grid for what to teach first and what to skip: how long does it take to learn, and how useful is it then?"
+    }
+   ]
   },
   {
    "id": "c1u2-l4",
@@ -2027,7 +2044,13 @@ ICA.addUnit({
      "url": "https://eric.ed.gov/?id=ED538282"
     }
    ],
-   "read": []
+   "read": [
+    {
+     "book": "carpteach",
+     "where": "Chapter 1, section 1.4 “Memory and Cognitive Load”",
+     "note": "Why people can hold only a few new things in mind, and what a teacher can do about it. With small exercises."
+    }
+   ]
   },
   {
    "id": "c1u2-l5",
@@ -2510,7 +2533,13 @@ ICA.addUnit({
      "url": "https://doi.org/10.1037/0022-3514.67.3.366"
     }
    ],
-   "read": []
+   "read": [
+    {
+     "book": "carpteach",
+     "where": "Chapter 2, section 2.11 “Preparing to Teach”",
+     "note": "For this lesson, read the first part, “Teaching Plan”. The rest is about the website of The Carpentries, a group that teaches computer skills."
+    }
+   ]
   },
   {
    "id": "c1u2-l6",
@@ -2982,7 +3011,18 @@ ICA.addUnit({
      "url": "https://doi.org/10.1007/s10648-019-09465-5"
     }
    ],
-   "read": []
+   "read": [
+    {
+     "book": "carpteach",
+     "where": "Chapter 2, section 2.6 “Episodes”",
+     "note": "How to divide a course into parts, put them in order and give each one its own goals."
+    },
+    {
+     "book": "teachtog",
+     "where": "Chapter 19, section 19.4 “Lesson Design”",
+     "note": "A checklist for the whole way, from “Who is it for?” to the finished outline."
+    }
+   ]
   }
  ],
  "bank": [

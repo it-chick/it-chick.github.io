@@ -333,6 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "t8u3-l1",
+   "read": [{"book":"mtall", "where":"Chapter 2, section 2.6 “Artificial intelligence, machine learning and machine translation”", "note":"The same three ideas in more detail: rules, counting and neural networks."}],
    "title": "Seventy years of machine translation",
    "minutes": 50,
    "goals": [
@@ -798,6 +799,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u3-l2",
+   "read": [{"book":"mtall", "where":"Chapter 3, section 3.2 “Choosing a suitable MT engine for specialized translation purposes”", "note":"How professionals compare systems: scores by people, types of mistakes, and automatic scores such as BLEU. The later part is technical."}],
    "title": "How good is a translation? Testing it when you don’t know the language",
    "minutes": 55,
    "goals": [
@@ -2169,6 +2171,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u3-l5",
+   "read": [{"book":"eling", "where":"Chapter 3, section 3.1 “Modality”", "note":"Signed languages as linguists see them, and careful advice on the words “deaf” and “signed languages”."}],
    "title": "Sign languages and technology: what Deaf communities ask for",
    "minutes": 55,
    "goals": [

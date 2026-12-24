@@ -167,7 +167,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Look again at your starting piece. Does it cover one moment, or a longer period?","Which of your small moments do you most want to write about, and why?"]}
      ],
      proof:"A starting piece and a five-minute freewrite in the Writing Lab. A list of small moments, with essay questions for at least three."},
-   read:[
+   read:[{book:"owg", where:"Chapter 4, section 4.3 “Glance at Genre: Conflict, Detail, and Revelation”"}, 
     {book:"ecw", where:"Creative Nonfiction, Chapter 1 “Creative Nonfiction and the Essay: Beyond ‘Just The Facts’”", note:"What creative nonfiction is, and where the essay fits."},
     {book:"wwm", where:"Part “Writing your story”", note:"Optional. Personal narrative assignments, with ideas for finding a subject."}
    ]
@@ -459,7 +459,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Which was harder to write: what you thought then, or what you think now?","Did you discover anything you didn’t expect?"]}
      ],
      proof:"A scene with reflection in the Writing Lab. Then, now and still-wondering notes for one of your own moments."},
-   read:[
+   read:[{book:"owg", where:"Chapter 20, section 20.3 “Glance at Genre: Purpose and Structure”", note:"Written for students who look back on their course. It puts the main point near the end; the lesson shows other places."}, 
     {book:"wwm", where:"Part “Writing to reflect”", note:"How reflective writing connects experience and meaning."},
     {book:"ecw", where:"Creative Nonfiction, Chapter 1 “Creative Nonfiction and the Essay: Beyond ‘Just The Facts’”", note:"Optional. The essay as a way of thinking on the page."}
    ]
@@ -753,7 +753,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Look at your starting piece and your final piece. What is the biggest change?","Which skill from this unit will you use most: finding small moments, scenes, reflection, voice or fairness?"]}
      ],
      proof:"A final piece in the Writing Lab, compared with your starting piece. Notes on what changed. Your final piece checked for truth, fairness and privacy."},
-   read:[
+   read:[{book:"commprac", where:"Chapter 3, section 3.7 “Context #2: Secrets among Family and Friends”", note:"Not about essays, but about the same question: whose secret is it to tell?"}, 
     {book:"ecw", where:"Creative Nonfiction, Chapter 2 “Truth and Memory, Truth in Memory”", note:"Memory, truth and what readers of creative nonfiction expect."},
     {book:"ecw", where:"Creative Nonfiction, Chapter 9 “Forms”", note:"Optional. Other shapes for personal essays, for your next piece."}
    ]

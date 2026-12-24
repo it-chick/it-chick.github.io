@@ -325,7 +325,7 @@ ICA.addUnit({
       {t:"Reflect", how:["Was it harder to find the details or the drawback?","How did writing a review change the way you read other people’s reviews?"]}
      ],
      proof:"A review in the Writing Lab, a fair rewrite of the hotel review, and notes on five real reviews."},
-   read:[
+   read:[{book:"owg", where:"Chapter 7, section 7.3 “Glance at Genre: Criteria, Evidence, Evaluation”", note:"Mostly about reviews of films, books and shows."}, 
     {book:"wwm", where:"Part “Writing to Evaluate”", note:"How to judge something by clear criteria and support the judgment with evidence."}
    ]
   },

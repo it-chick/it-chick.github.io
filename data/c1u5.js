@@ -333,6 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "c1u5-l1",
+   "read": [{"book":"teachtog", "where":"Chapter 4, section 4.1 “What’s Going On In There?”", "note":"A model of memory, and studies on useful and useless pictures. Its warning about captions is only part of the story: see “Lessons everybody can use”."}],
    "title": "Words and pictures together",
    "minutes": 55,
    "goals": [
@@ -781,6 +782,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u5-l2",
+   "read": [{"book":"teachtog", "where":"Chapter 11, section 11.2 “Video”", "note":"More about the study behind the “six minutes”, with fair doubts about it, and a test of four kinds of video."}],
    "title": "Short videos and audio",
    "minutes": 55,
    "goals": [
@@ -1245,6 +1247,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u5-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 10, section 10.4 “Inclusivity”", "note":"Two ways to bring learners’ own communities into a lesson, and the risks of each. About computer courses, mostly in the United States."}],
    "title": "Examples from more than one world",
    "minutes": 55,
    "goals": [
@@ -1674,6 +1677,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u5-l4",
+   "read": [{"book":"teachtog", "where":"Chapter 10, section 10.3 “Accessibility”", "note":"Practical advice for lessons on a screen, and a good place to start: ask the people concerned."}],
    "title": "Lessons everybody can use",
    "minutes": 60,
    "goals": [

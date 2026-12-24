@@ -837,6 +837,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u7-l2",
+   "read": [{"book":"teachtog", "where":"Chapter 11, section 11.1 “MOOCs”", "note":"What large free online courses do well and badly. The author wrote this around 2019."}],
    "title": "Finding good teachers, books and courses, free or paid",
    "minutes": 50,
    "goals": [
@@ -1394,6 +1395,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u7-l3",
+   "read": [{"book":"teachtog", "where":"Chapter 6 “A Lesson Design Process”", "note":"The first page is enough. It shows how teachers plan from the end, in more steps than you need for a course of one."}],
    "title": "Building your own small course",
    "minutes": 50,
    "goals": [
@@ -1876,6 +1878,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u7-l4",
+   "read": [{"book":"teachtog", "where":"Chapter 9, section 9.2 “Peer Instruction”", "note":"The same order in a classroom: answer alone, discuss in a small group, answer again."}],
    "title": "Study partners, groups and asking for help",
    "minutes": 45,
    "goals": [
@@ -2361,6 +2364,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u7-l5",
+   "read": [{"book":"mtall", "where":"Chapter 9, section 9.3 “Machine translation in language learning”", "note":"Studies on machine translation in language classes: better texts with the tool, but no lasting gain without it. From 2022."}],
    "title": "Learning with AI without handing over the thinking",
    "minutes": 45,
    "goals": [

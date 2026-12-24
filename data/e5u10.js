@@ -525,7 +525,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e5u10-l5", title:"Linking across sentences", minutes:55,
+  {id:"e5u10-l5",
+  read: [{book:"fplg", where:"Chapter 2, section 2.7 “Use transition words”", note:"A one-page guide to pointing words, echoes and connecting words. Written for US government offices."}], title:"Linking across sentences", minutes:55,
    hook:{q:"Is this sentence correct? *The train was late, however, we arrived on time.*", options:["Yes, however is a conjunction","No, however is not a conjunction, so the comma is too weak","Yes, but only in speech","No, because however cannot be used in the middle"], answer:1, reveal:"**No: *however* is not a conjunction.** It is a linking adverb. It connects ideas across sentences, but it cannot join two clauses with only a comma. Write *The train was late; however, we arrived on time*, or start a new sentence with *However,*, or use a real conjunction: *The train was late, but we arrived on time.* This lesson shows how a paragraph is held together and where linking words belong."},
    goals:[
      "Name the main cohesive devices: reference, substitution and ellipsis, repetition and synonyms, and linking words",

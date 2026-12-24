@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/catalog.js?v=v328"></script>
-<script src="../shared/engine.js?v=v328"></script>
+<script src="../shared/catalog.js?v=v329"></script>
+<script src="../shared/engine.js?v=v329"></script>
 <script src="../shared/readaloud.js?v=634fd779"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
@@ -53,6 +53,7 @@
 .rnav{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:1.4em}
 .rnav a{display:grid;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none;color:var(--ink);min-width:0}
 .rnav a span{font-size:.82em;color:var(--soft)} .rnav a.nx{text-align:right}
+.rd a,.rd li,.rd p{overflow-wrap:anywhere} .inch{margin:18px 0 6px} .inch h2{font-size:1.1em;margin:0 0 6px} .inch ol{margin:0;padding:0;list-style:none;display:grid;gap:6px} .inch .num{display:inline-block;min-width:2.6em;color:var(--soft)}
 .toc{display:grid;gap:10px} .toc details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .toc summary{cursor:pointer;font-family:var(--display);font-weight:800} .toc ol{margin:8px 0 2px;padding-left:0;list-style:none;display:grid;gap:4px}
 .toc a{text-decoration:none} .toc .num{display:inline-block;min-width:2.6em;color:var(--soft)}
@@ -354,7 +355,11 @@ function page(id, num){
       '<div class="eyebrow"><a href="#'+esc(id)+'">'+esc(b.title)+'</a>'+(s.n.indexOf(".") > 0 ? ' · '+chLabel(c) : c.label === "" ? '' : ' · Chapter '+c.n)+'</div>'+
       '<h1>'+(s.n.indexOf(".")>0 && c.label !== "" ? esc(s.n)+' ' : '')+esc(s.title)+'</h1>'+
       (s.goals ? (s.goals.indexOf('<p class="by">') === 0 ? s.goals : '<div class="goals">'+s.goals+'</div>') : '')+s.html+
+      (s.n.indexOf('.') < 0 && secs.length > 1 ? '<nav class="inch" aria-label="In this chapter"><h2>In this chapter</h2><ol>'+secs.slice(i + 1).map(function(x){ return '<li><a href="#'+id+'/'+x.n+'">'+(c.label === "" ? "" : '<span class="num">'+esc(x.n)+'</span>')+esc(x.title)+'</a></li>'; }).join("")+'</ol></nav>' : '')+
       '<div class="printrow"><button class="btn small" data-print>🖨️ Print this section</button>'+(secs.length > 1 ? '<a class="btn small" href="#'+id+'/print/'+cn+'">🖨️ Print the whole chapter</a>' : '')+'</div>'+nav+credit(b, s)+'</article>';
+    ICA.$$(".rd math").forEach(function(m){   // a formula wider than the screen scrolls by itself, so the page never does
+      if (m.closest(".tw") || m.getBoundingClientRect().right <= document.documentElement.clientWidth) return;
+      var w = document.createElement("span"); w.style.cssText = "display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle"; w.tabIndex = 0; m.parentNode.insertBefore(w, m); w.appendChild(m); });
     var at = anchor && document.getElementById(anchor);
     if (at) setTimeout(function(){ at.scrollIntoView(); }, 50); else window.scrollTo(0, 0);
     if (window.ICAListen) ICAListen.attach(app.querySelector("article.rd"), {button: app.querySelector("[data-readaloud]"), next: function(){ return app.querySelector(".rnav a.nx"); }});
@@ -388,6 +393,13 @@ new MutationObserver(function(){
   var sh = document.getElementById("settingspanel"), list = sh && sh.querySelector(".setlist");
   if (sh && list && !sh.querySelector(".rdeink")) list.insertAdjacentHTML("afterend", '<h3>Reader</h3><div class="stack setlist rdeink"><div class="spread"><span>E-ink mode <span class="small muted">black on white, page buttons</span></span>'+einkBtn()+'</div></div>');
 }).observe(document.body, {childList: true});
+/* footnotes and other links inside a page ("#fn1"): scroll there and stay in the book */
+document.addEventListener("click", function(e){
+  var l = e.target.closest('.rd a[href^="#"]'); if (!l) return;
+  var h = decodeURIComponent(l.getAttribute("href").slice(1)); if (h.indexOf("/") > 0 || !l.closest(".rd section, .rd p, .rd li, .rd div") || l.closest(".back, .eyebrow, .rnav, .toc, .credit")) return;
+  if (h && window.ICA_READIDX && ICA_READIDX[h]) return;
+  e.preventDefault(); var at = h && document.getElementById(h); if (at) at.scrollIntoView();
+});
 document.addEventListener("click", function(e){
   var pg = e.target.closest("[data-page]"); if (pg){ pageBy(+pg.getAttribute("data-page")); return; }
   if (e.target.closest("[data-eink-toggle]")){ var st = ICA.load().settings; st.readerEink = !st.readerEink; ICA.save(); applyEink(); return; }

@@ -334,6 +334,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "c1u6-l1",
+   "read": [{"book":"teachtog", "where":"Chapter 11, section 11.1 “MOOCs”", "note":"What was promised about big online courses, and what happened. Written in 2019."}],
    "title": "Big promises: radio, television, computers and online courses",
    "minutes": 50,
    "goals": [
@@ -1244,6 +1245,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u6-l3",
+   "read": [{"book":"bhatt", "where":"Chapter 10, section 10.1 “Basic Concepts”", "note":"A textbook on research methods. Its example is a math tutoring program, and it lists what can make such a program look better than it is."}],
    "title": "Does it work? Reading the evidence for a tool",
    "minutes": 60,
    "goals": [
@@ -1692,6 +1694,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u6-l4",
+   "read": [{"book":"psych2e", "where":"Chapter 10, section 10.1 “Motivation”", "note":"What rewards can do to the joy of doing something. Read as far as “Theories About Motivation”."}],
    "title": "Points, streaks and stories: when games help learning",
    "minutes": 50,
    "goals": [
@@ -3129,6 +3132,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u6-l7",
+   "read": [{"book":"mdn", "where":"Chapter 11, section 11.5 “Multimedia: Images”", "note":"For people who make web pages: how to make pictures lighter. The figures are from about 2018."}],
    "title": "Old phones, slow internet",
    "minutes": 50,
    "goals": [

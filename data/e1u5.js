@@ -290,7 +290,7 @@ ICA.addUnit({
     ],
     proof:"You have three things. One paragraph converted from です・ます to である style, with the endings checked. Notes on sentence endings in a longer text. A note on what your course says about style (or what you would ask)."
    },
-   read:[
+   read:[{book:"taekim", where:"Chapter 6, section 6.1 “Formal Expressions”", note:"The basic forms of である."}, 
     {book:"koyobun", where:"“Ⅲ 伝わる公用文のために” → “1 文体の選択” (p. 30 of the version with commentary)", note:"Official guidance: the plain style for laws, public notices and directives, です・ます for texts to a particular reader, and one style within a document."},
     {book:"omu", where:"Section 2.2 “作文・感想文とは異なる” (p. 4)", note:"A university guide’s short explanation of why reports use the 「だ・である」 style."}
    ]
@@ -454,7 +454,7 @@ ICA.addUnit({
     ],
     proof:"You have three things. A casual paragraph and its report-style rewrite, with every change explained. A check of one of your own texts for spoken forms. A personal swap list of five pairs."
    },
-   read:[
+   read:[{book:"taekim", where:"Chapter 4, section 4.17 “Casual Patterns and Slang”", note:"The spoken side: how words get shorter in casual speech."}, {book:"taekim", where:"Chapter 6, section 6.1 “Formal Expressions”", note:"Read the last part, on the verb stem instead of the て-form in formal texts."}, 
     {book:"omu", where:"Section 4.5 “文章を読みやすくする”", note:"A university guide’s advice on readable sentences and on keeping words and spelling consistent."}
    ]
   },
@@ -734,7 +734,7 @@ ICA.addUnit({
     ],
     proof:"You have three things. Ten sentence endings from a real text, classified by strength. Three of your own ～と思う sentences, rewritten with matching endings. A four-sentence paragraph that uses pointing words and connectors."
    },
-   read:[
+   read:[{book:"taekim", where:"Chapter 5, section 5.5 “Expressing levels of certainty”", note:"The grammar behind careful endings. The examples are from conversation."}, 
     {book:"omu", where:"Section 2.1 “論理的にわかりやすい客観的な文章をめざす” (p. 4)", note:"A university guide on objective, logical writing."},
     {book:"koyobun", where:"“Ⅲ 伝わる公用文のために” → “3 文の書き方” (pp. 32–33 of the version with commentary)", note:"Background reading: official advice on writing clear sentences, written for government documents."}
    ]

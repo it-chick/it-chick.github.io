@@ -506,7 +506,7 @@ ICA.addUnit({
         ],
         proof:"One line that names a person for all four steps of a shared message, and a list of promises from one real message."
       },
-      read:[
+      read:[{book:"ofis", where:"Chapter 12, section 12.3 “Ethics of Artificial Intelligence Development and Machine Learning”", note:"Who should answer for an AI system, seen from the side of companies and governments."}, 
         {
           book:"nistgai",
           where:"Section 2.7 “Human-AI Configuration”",
@@ -1460,7 +1460,7 @@ ICA.addUnit({
         ],
         proof:"A headline rewritten with its most important limit, and one missing voice with a question."
       },
-      read:[
+      read:[{book:"bcs", where:"Chapter 6, section 6.4 “Paraphrase and Summary versus Plagiarism”", note:"See the second half: why a summary always loses something, and how to keep the context."}, 
         {
           book:"nistgai",
           where:"Section 2.6 “Harmful Bias and Homogenization”",

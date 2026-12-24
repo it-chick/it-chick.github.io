@@ -1929,7 +1929,7 @@ ICA.addUnit({
     ],
     "proof": "Five lines with a decision for each, and one star."
    },
-   "read": [
+   "read": [{"book":"osecon", "where":"Chapter 2, section 2.1 “How Individuals Make Choices Based on Their Budget Constraint”", "note":"The first part, up to “The Concept of Opportunity Cost”, is enough. You can skip the graphs and formulas."}, 
     {
      "book": "mymoney",
      "where": "Week 3, section 3.3 “Jenny’s spending and her goals”",
@@ -2983,7 +2983,7 @@ ICA.addUnit({
     ],
     "proof": "Five boxes with at least one question that you could ask, or three prices with today’s date."
    },
-   "read": [
+   "read": [{"book":"osecon", "where":"Chapter 17, section 17.2 “How Households Supply Financial Capital”", "note":"How bonds, shares and funds differ in risk. The rules, prices and protection limits are from the United States. General information, not advice."}, 
     {
      "book": "finemp",
      "where": "Chapter 12 “Investing” and Chapter 11 “Personal Risk Management: Retirement and Estate Planning”",

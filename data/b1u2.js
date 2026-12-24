@@ -333,6 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "b1u2-l1",
+   "read": [{"book":"wlsf", "where":"Chapter 33 “Using the Wayback Machine to Check for Page Changes”", "note":"A one-minute how-to for seeing what a page said earlier. Only the page as it is today counts for your application."}],
    "title": "Finding the official page, and checking that it’s current",
    "minutes": 50,
    "goals": [
@@ -876,6 +877,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u2-l2",
+   "read": [{"book":"imis", "where":"Chapter 12, section 12.1 “Definitions: What Is Irregular Migration Status?”", "note":"C1 level. The list shows how people can lose a permission without planning to, for example when a job or a course ends."}],
    "title": "What your permission lets you do: work, study, family, dates and renewals",
    "minutes": 55,
    "goals": [

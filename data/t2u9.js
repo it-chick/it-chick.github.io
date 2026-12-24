@@ -1048,7 +1048,7 @@ ICA.addUnit({
     ],
     proof:"A CSV you made and a program that prints its total and one filtered total."
    },
-   read:[
+   read:[{book:"dcss", where:"Chapter 1, section 1.6 “Exporting Data”", note:"Why CSV is a good format, and what to do when the data contain commas."}, 
     {
      book:"atbs",
      where:"Chapter 18, “CSV, JSON, and XML Files”: “The CSV Format” to “Handling Header Rows”",
@@ -1284,7 +1284,7 @@ ICA.addUnit({
     ],
     proof:"A summary CSV, written to a new file, with one total per category."
    },
-   read:[{book:"atbs", where:"Chapter 18, “CSV, JSON, and XML Files”: “Writer Objects” and “DictReader and DictWriter CSV Objects”"}]
+   read:[{book:"thinkpy", where:"Chapter 10, section 10.4 “A collection of counters”", note:"Counting with a dictionary, step by step."}, {book:"atbs", where:"Chapter 18, “CSV, JSON, and XML Files”: “Writer Objects” and “DictReader and DictWriter CSV Objects”"}]
   },
   {
    id:"t2u9-l9",
@@ -1532,7 +1532,7 @@ ICA.addUnit({
     ],
     proof:"A JSON file you saved and loaded back, and a note comparing how a spreadsheet and Python showed the same codes."
    },
-   read:[{book:"atbs", where:"Chapter 18, “CSV, JSON, and XML Files”: “JSON”, “Reading JSON Data” and “Writing JSON Data”"}]
+   read:[{book:"dcss", where:"Chapter 1, section 1.4 “Dates as Data”", note:"How spreadsheets change dates."}, {book:"ejs", where:"Chapter 4, section 4.17 “JSON”", note:"Short. The code is JavaScript, but the format is the same."}, {book:"atbs", where:"Chapter 18, “CSV, JSON, and XML Files”: “JSON”, “Reading JSON Data” and “Writing JSON Data”"}]
   },
   {
    id:"t2u9-l3",
@@ -1778,7 +1778,7 @@ ICA.addUnit({
     ],
     proof:"A dry-run printout for files you chose, and the folder listing after the real run."
    },
-   read:[
+   read:[{book:"swc", where:"Chapter 1, section 1.5 “Loops”", note:"The same idea in the shell: print the commands with echo before you run them."}, 
     {
      book:"atbs",
      where:"Chapter 11, “Organizing Files”: “The shutil Module” (copying, moving and renaming)",
@@ -2015,7 +2015,7 @@ ICA.addUnit({
     ],
     proof:"A renamer that makes a dated backup and does nothing on its second run, and a fixed `OLD-` script."
    },
-   read:[
+   read:[{book:"swc", where:"Chapter 1, section 1.3 “Working With Files and Directories”", note:"Shell commands. See the warning that mv overwrites files silently, and the -i option."}, 
     {
      book:"atbs",
      where:"Chapter 11, “Organizing Files”: “Copying Files and Folders”, “Permanently Deleting Files and Folders” and “Deleting to the Recycle Bin”",
@@ -2273,7 +2273,7 @@ ICA.addUnit({
     ],
     proof:"A dry run and a real run of tidy.py from a terminal, and a second real run that changed nothing."
    },
-   read:[{book:"atbs", where:"Chapter 12, “Designing and Deploying Command Line Programs”: “Using the Terminal” and “Command Line Arguments”"}]
+   read:[{book:"swc", where:"Chapter 1, section 1.6 “Shell Scripts”", note:"Shell scripts, not Python, but the idea of passing options to a script is the same."}, {book:"atbs", where:"Chapter 12, “Designing and Deploying Command Line Programs”: “Using the Terminal” and “Command Line Arguments”"}]
   },
   {
    id:"t2u9-l4",

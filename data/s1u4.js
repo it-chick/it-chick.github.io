@@ -339,6 +339,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "s1u4-l2",
+   "read": [{"book":"colsucc", "where":"Chapter 3, section 3.3 “Procrastination: The Enemy Within”", "note":"Written for college students in the United States."}],
    "title": "Why we put things off, and how to make starting easier",
    "minutes": 50,
    "goals": [
@@ -817,6 +818,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u4-l3",
+   "read": [{"book":"colsucc", "where":"Chapter 6, section 6.2 “Studying”", "note":"Read the first part, on distractions, the place where you study, and the myth of doing two things at once."}],
    "title": "Phones, tabs and interruptions",
    "minutes": 50,
    "goals": [
@@ -1266,6 +1268,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u4-l4",
+   "read": [{"book":"psych2e", "where":"Chapter 4, section 4.2 “Sleep and Why We Sleep”", "note":"See “Cognitive Function of Sleep”."}],
    "title": "Sleep, breaks and movement: the quiet half of learning",
    "minutes": 45,
    "goals": [
@@ -1735,6 +1738,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u4-l5",
+   "read": [{"book":"teachtog", "where":"Chapter 10, section 10.3 “Accessibility”", "note":"Written for teachers. It has the ramp idea from the lesson, and the “spoons” that describe days with little energy."}],
    "title": "When studying is harder: shift work, caring, illness, stress and brains that work differently",
    "minutes": 50,
    "goals": [

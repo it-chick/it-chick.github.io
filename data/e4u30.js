@@ -504,6 +504,7 @@ ICA.addUnit({
   },
   {
    "id": "e4u30-l2",
+   "read": [{"book":"eir", "where":"Chapter 13 “Voices of the People”", "note":"See “‘Colour’ and ‘umbrella’ revolutions”: the wave of protests that Georgia’s belonged to, and how rulers in Azerbaijan and elsewhere tried to prevent one. Short on Georgia itself."}],
    "title": "The South Caucasus",
    "minutes": 65,
    "hook": {
@@ -919,6 +920,7 @@ ICA.addUnit({
   },
   {
    "id": "e4u30-l3",
+   "read": [{"book":"imis", "where":"Chapter 9, section 9.4 “Internally Displaced People (IDPs)”", "note":"One page on people who flee inside their own country, and on the debate about how to protect them."}],
    "title": "Conflicts and the people who had to leave",
    "minutes": 60,
    "quiet": true,
@@ -1308,6 +1310,7 @@ ICA.addUnit({
   },
   {
    "id": "e4u30-l4",
+   "read": [{"book":"ospol", "where":"Chapter 13, section 13.2 “Categorizing Contemporary Regimes”", "note":"See “Authoritarianism”: hard and soft forms. The examples are Morocco, North Korea and Iran, so you can test the idea on Central Asia."}],
    "title": "Five states, five paths",
    "minutes": 65,
    "hook": {
@@ -1722,6 +1725,7 @@ ICA.addUnit({
   },
   {
    "id": "e4u30-l5",
+   "read": [{"book":"pilmpa", "where":"Chapter 16, section 16.4 “D. Principles of International Environmental Law”", "note":"The general rules behind the lesson: use your resources, don’t harm your neighbor, cooperate, and warn in time. C1 level."}, {"book":"pgeol", "where":"Chapter 16, section 16.2 “How Glaciers Work”", "note":"How a glacier gains and loses ice. The photos and examples are mostly from Canada."}],
    "title": "Water, gas and mountains",
    "minutes": 65,
    "hook": {
@@ -2159,6 +2163,7 @@ ICA.addUnit({
   },
   {
    "id": "e4u30-l6",
+   "read": [{"book":"unicook", "where":"Chapter 1, section 1.3 “Linguistic terminology”", "note":"What a script, a writing system and an orthography are. Technical, C1 level."}],
    "title": "Alphabets and identity",
    "minutes": 60,
    "hook": {

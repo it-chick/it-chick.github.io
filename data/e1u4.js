@@ -185,7 +185,7 @@ ICA.addUnit({
     {t:"Hunt for signposts", how:["Use the same transcript, or another one.","Find ten signposts or discourse markers.","Sort them by function: preview, sequence, addition, contrast, example, definition, emphasis, aside, return, summary."], write:"Signpost → function (×10)…"},
     {t:"Make your abbreviation key", how:["List 15 words that come up often in your subject or reading.","Invent a short form for each that you won’t confuse with another word.","Keep the key at the front of your notes and use it in your next lecture."], write:"Word → my short form (×15)…"}
    ], proof:"A set of lecture notes compared with a transcript, a list of ten signposts sorted by function, and your own abbreviation key."},
-   read:[
+   read:[{book:"colsucc", where:"Chapter 5, section 5.3 “Taking Notes”", note:"Several ways to take notes in class, with examples."}, 
      {book:"uefap", where:"“Listening” section", note:"Look for the pages on lectures and note-taking, for extra practice in following lecture structure."}
    ]
   },
@@ -341,7 +341,7 @@ ICA.addUnit({
     {t:"Watch how a discussion works", how:["Find a recorded panel discussion, debate or seminar (many universities publish them). Or observe your next live seminar.","For ten minutes, note how people get in, hold their turn and hand over.","Note any softeners and any clarification requests."], write:"How people got in… Softeners I heard… Clarification requests… One phrase I’ll borrow…"},
     {t:"Prepare for, then reflect on, your next discussion", how:["Before: write three points with their first sentences, and one question.","During: aim to speak in the first ten minutes.","After: note what worked and what you’ll try next time."], write:"My three points and question… When I spoke… What worked… Next time I’ll…"}
    ], proof:"A personal phrase bank for discussions. Notes on how one real discussion worked. A before-and-after reflection on your own participation."},
-   read:[
+   read:[{book:"eling", where:"Chapter 8, section 8.2 “Cross-community differences in discourse”", note:"Short: how rules for polite conversation differ between communities."}, 
      {book:"uefap", where:"“Speaking” section", note:"Look for the pages on seminars and discussions, for more phrases and practice."}
    ]
   },
@@ -651,7 +651,7 @@ ICA.addUnit({
     {t:"Build a stress list for your field", how:["List 15 words you will often say in your subject.","Look each one up in a learner dictionary and note the stressed syllable (the mark ˈ comes before it).","Say each word three times, then inside a short phrase.","Star any word whose stress surprised you."], write:"Word → STRESSED syllable (★ = surprised me)…"},
     {t:"Shadow a short clip", how:["Pick one minute of a talk or lecture with a transcript (TED or Open Yale Courses, for example).","Listen once while reading the transcript, and mark the main stresses and pauses.","Play it again and speak along just behind the speaker, copying rhythm and pauses, not the accent.","Do this on three different days and note what gets easier."], write:"Clip… Stresses and pauses I marked… What got easier…"}
    ], proof:"A marked-up paragraph with notes from two private recordings, a stress list of 15 words from your field, and notes from three shadowing sessions."},
-   read:[
+   read:[{book:"eling", where:"Chapter 3, section 3.11 “Stress”", note:"How linguists describe word stress. More technical than the lesson."}, 
      {book:"uefap", where:"“Speaking” section", note:"Look for the pages on pronunciation, for extra practice with stress and intonation."}
    ]
   },
@@ -814,7 +814,7 @@ ICA.addUnit({
     {t:"Build a four-week listening plan", how:["Pick two resources from this lesson that suit your field.","Plan three short sessions a week (15–30 minutes), each with a task: notes, shadowing or a signpost hunt.","Put the sessions in your calendar, and check them off."], write:"Resources… My weekly plan… Week 1–4 check marks and notes…"},
     {t:"Look back and look ahead", how:["List the three most useful things you learned in Academic English.","Write one thing you’ll keep practicing.","If you plan to study in Japanese, write one question you hope Academic Japanese will answer."], write:"Three useful things… What I’ll keep practicing… My question for Academic Japanese…"}
    ], proof:"A prepared office-hours plan. Notes comparing two speakers from different parts of the world. A four-week listening plan. A short reflection on your Academic English learning."},
-   read:[
+   read:[{book:"eling", where:"Chapter 1, section 1.4 “Thinking about standards and ‘proper’ grammar”", note:"Where “standard” English comes from. Most examples are from North America."}, 
      {book:"uefap", where:"“Listening” and “Speaking” sections", note:"For the practice plan: pick the parts that match what you want to improve."}
    ]
   }

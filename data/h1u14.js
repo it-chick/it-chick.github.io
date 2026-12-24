@@ -818,6 +818,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u14-l2",
+   "read": [{"book":"commprac", "where":"Chapter 17, section 17.5 “What Helps to Resolve Conflict”", "note":"Practical ideas such as taking turns, choosing the moment and saying “I”. Some examples come from work and study groups."}],
    "title": "Disagreeing without breaking things",
    "minutes": 55,
    "goals": [
@@ -1291,6 +1292,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u14-l3",
+   "read": [{"book":"datafem", "where":"Chapter 7, section 7.4 “Crediting Emotional Labor and Care Work”", "note":"See the “Atlas of Caregiving”, a project that made the hidden work of care visible. C1 level."}],
    "title": "Sharing housework and the invisible work of a home",
    "minutes": 60,
    "goals": [
@@ -1768,6 +1770,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u14-l4",
+   "read": [{"book":"lifespan", "where":"Chapter 14, section 14.4 “Transitions in Caregiving Roles in Middle Adulthood”", "note":"See “The Sandwich Generation”. The numbers and laws are from the United States."}],
    "title": "Caring for a child, an aging parent or a partner",
    "minutes": 65,
    "goals": [

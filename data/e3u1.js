@@ -1777,7 +1777,7 @@ ICA.addUnit({
         }
       ]
     },
-    read:[
+    read:[{book:"taekim", where:"Chapter 2, section 2.4 “Katakana”", note:"The first part explains why loanwords sound so different from the original words."}, 
       {book:"irodori", where:"Starter ([入門]{にゅうもん}), Lesson 2 “I’m sorry, I don’t really understand.” (すみません、よくわかりません), kana pages L2-15 to L2-17: “1 [聞]{き}いて[言]{い}いましょう。Listen and repeat.” (katakana chart), “2 [聞]{き}きましょう。Listen.” (extra katakana for loanwords) and “4 カタカナのことばを[読]{よ}みましょう。” (katakana words)"}
     ]
   },

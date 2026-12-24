@@ -2061,7 +2061,7 @@ ICA.addUnit({id:"e3u2",
           {t:"Fix a time and a place", how:["Continue your accepted plan: write two questions with ～ましょうか, one about the time and one about the place, and an answer to each.", "Model: 「[何時]{なんじ}に[会]{あ}いましょうか。」「[十二時]{じゅうにじ}はどうですか。」「どこで[会]{あ}いましょうか。」「[駅]{えき}で[会]{あ}いましょう。」", "Check yours. に comes after the time, and で after the meeting place."], write:"Time… Place…"}
         ],
         proof:"An invitation with an acceptance and a polite refusal, and two questions that fix a time and a place."},
-      read:[
+      read:[{book:"taekim", where:"Chapter 4, section 4.10 “Desire and Suggestions”", note:"Read the parts on the volitional form; ～ましょう is the polite one."}, {book:"taekim", where:"Chapter 4, section 4.3 “The Question Marker”", note:"Example 2 is an invitation with ～ませんか."}, 
         {book:"irodori", where:"Starter, topic “What I Like to Do”, Lesson 12 “Do you want to go for a drink together?”", note:"Invitations with ～ませんか, with audio."}
       ]},
     {id:"e3u2-l11",
@@ -2278,7 +2278,7 @@ ICA.addUnit({id:"e3u2",
           {t:"What you have", how:["Write three sentences about what you have or don’t have: time, a car, brothers or sisters, a pet.", "Model: 「[今日]{きょう}は[時間]{じかん}があります。」「[車]{くるま}がありません。」「[兄]{あに}がいます。」", "Check yours. The thing you have takes が. People and pets take います."], write:"1… 2… 3…"}
         ],
         proof:"Five sentences describing a room with あります and います, and three sentences about what you have."},
-      read:[
+      read:[{book:"taekim", where:"Chapter 3, section 3.8 “Particles used with verbs”", note:"Read the part on に, which marks the place with ある and いる."}, 
         {book:"irodori", where:"Starter, topic “Homes and Workplaces”, Lesson 7 “There are four rooms.”", note:"Saying what there is with あります and います, with audio."}
       ]},
     {id:"e3u2-l5",

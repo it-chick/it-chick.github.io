@@ -683,7 +683,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Color meanings across cultures ===================== */
-  {id:"d1u4-l5", title:"Color meanings across cultures", minutes:85,
+  {id:"d1u4-l5",
+  read: [{book:"oanth", where:"Chapter 6, section 6.2 “Language and the Mind”", note:"Read the part about color words in different languages (Berlin and Kay)."}], title:"Color meanings across cultures", minutes:85,
    hook:{q:"A share price app shows a price in red with an arrow. What does the red mean?", options:["The price went down","The price went up","It depends on where the app is made and used"], answer:2,
      reveal:"**It depends.** In the United States and many other markets, red marks falling prices and green marks rising ones. In mainland China, the convention is the opposite: red marks rising prices. In Hong Kong, rising prices are usually green. A color’s meaning is learned, and it can change from one place, group or setting to the next. This lesson shows how to find out what a color will mean to your audience, without relying on stereotypes."},
    goals:[
@@ -1177,7 +1178,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Color vision deficiency ===================== */
-  {id:"d1u4-l8", title:"Designing for color vision deficiency", minutes:85,
+  {id:"d1u4-l8",
+  read: [{book:"wilke", where:"Chapter 19, section 19.3 “Not designing for color-vision deficiency”", note:"The examples are charts."}], title:"Designing for color vision deficiency", minutes:85,
    hook:{q:"Most people described as “color blind” see…", options:["Only black, white and gray","Colors, but confuse some pairs, often reds and greens","Everything in shades of blue"], answer:1,
      reveal:"**They see colors, but confuse some pairs.** Seeing no color at all is very rare. The most common kind of color vision deficiency makes some reds, greens, browns and oranges hard to tell apart. Among men of Northern European ancestry it affects about 1 in 12. Rates are lower in many other populations, but every audience includes some people with it. This lesson shows how to design so that nobody misses information."},
    goals:[
@@ -1343,7 +1345,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Building a palette ===================== */
-  {id:"d1u4-l9", title:"Building a palette", minutes:70,
+  {id:"d1u4-l9",
+  read: [{book:"wilke", where:"Chapter 4, section 4.3 “Color as a tool to highlight”", note:"How quiet colors make an accent color stand out. The examples are charts."}], title:"Building a palette", minutes:70,
    hook:{q:"A designer has five lovely colors that look great together as swatches. What is the most likely problem when she uses them in a real design?", options:["None: if the swatches look good, the design will too","She hasn’t decided which color does which job, so text may be unreadable and nothing leads","Five colors is always too many"], answer:1,
      reveal:"**She hasn’t given the colors jobs.** A palette is more than a row of nice colors. Each color needs a role: background, text, main color, accent. Without roles, people put light text on light backgrounds and give every color equal space, so nothing stands out. This lesson shows a practical method: start from a harmony or a photo, give each color a role, plan the amounts, and test."},
    goals:[
