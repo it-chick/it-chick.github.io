@@ -25,7 +25,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=a1a48536">
 <script src="../shared/catalog.js?v=2c42c13d"></script>
-<script src="../shared/engine.js?v=438d6e25"></script>
+<script src="../shared/engine.js?v=69f45fd9"></script>
 <script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/music.js?v=88056df2"></script>
 <script src="../shared/score.js?v=1df73f9d"></script>
@@ -43,6 +43,14 @@
 .tgrp{font-size:.95em;color:var(--soft);margin:8px 0 -2px}
 .tgrps>.tgrp:first-child{margin-top:0}
 .lhead{display:grid;gap:8px}
+/* lesson cards from card 2 on: one slim bar (Lesson menu, progress) instead of the whole header */
+.dkslim>a.small,.dkslim>.lhead,.dkslim>.readchip,.dkslim>.partnav,.dkslim #dkstart,.dkslim [data-view="page"]{display:none}
+.dkslim .deckbar{position:sticky;top:calc(61px + env(safe-area-inset-top,0px));z-index:10;background:var(--bg);grid-template-columns:auto minmax(0,1fr);gap:14px;padding:2px 0;margin:-8px 0 -4px}
+.dkopen .deckbar{grid-template-columns:auto auto minmax(0,1fr) auto}
+.deckbar .dkmenu{min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:99px;background:var(--panel);color:var(--ink);font-weight:700;text-decoration:none;text-align:center;white-space:nowrap}
+.deckbar .dkmenu[hidden]{display:none}
+.deckbar .dkmenu:hover{border-color:var(--soft)}
+@media (max-width:520px){.dkopen .deckbar{grid-template-columns:auto auto auto;justify-content:space-between}.dkopen .deckbar .bar{grid-column:1/-1;order:9}}
 /* "Your tracks": a bookmark card for the next lesson, then pinned courses, then the rest by subject group */
 .contcard{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:start;background:var(--panel);border:1.5px solid var(--rose);border-radius:var(--r);padding:12px 44px 12px 14px;text-decoration:none;color:var(--ink)}
 .contcard:after{content:"";position:absolute;top:-1.5px;right:16px;width:14px;height:30px;background:var(--rose);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
@@ -96,20 +104,20 @@ function lessonIndex(l){ var ls = ICA.unitLessons(l.unit); return ls.indexOf(l);
 /* ---------- track list ---------- */
 function home(){
   setTitle("Courses");
-  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Courses</div><h1>Your courses</h1><p class="muted">Each lesson has four steps: Learn, Try, Apply and Check. Most lessons also suggest free textbook reading to go with them.</p></div>';
+  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Courses</div><h1>Your courses</h1><p class="muted">Most lessons have five parts: Learn, Try, Apply, Check and Read. The reading is from free textbooks.</p></div>';
   var ids = Object.keys(ICA.tracks).sort(function(a,b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
   var mine = ids.filter(function(id){ return chosen.indexOf(id) > -1; }), rest = ids.filter(function(id){ return chosen.indexOf(id) < 0; });
-  if (!mine.length) h += '<div class="card">You haven’t chosen any tracks yet. Every track is listed below, and you can choose yours on the sticky note on the desk.</div>';
+  if (!mine.length) h += '<div class="card">You haven’t chosen any courses yet. Every course is listed below, and you can choose yours on the sticky note on the desk.</div>';
   function trackTile(id, compact){
     var t = ICA.tracks[id], units = ICA.units.filter(function(u){ return u.track === id; });
     var done = 0, total = 0; units.forEach(function(u){ if (u.optional) return; var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
     var pct = total ? Math.round(done/total*100) : 0;
     return '<a class="tile" href="#'+id+'">'+ICA.cic(id, "ic")+'<span class="tx"><span class="tt">'+esc(t.name)+'</span><span class="st">'+(units.length && compact ? done+" of "+total+" lessons done" : units.length ? units.length+" unit"+(units.length>1?"s":"")+" ready · "+done+"/"+total+" lessons done" : esc(t.blurb))+'</span></span>'+(total ? '<span class="ring" style="--p:'+pct+'"><span>'+pct+'%</span></span>' : '<span class="chip">Soon</span>')+'</a>';
   }
-  if (mine.length) h += '<h2>Your tracks</h2>'+contCard(st, mine)+'<div class="stack mytracks">'+myTracks(st, mine)+'</div>';
+  if (mine.length) h += '<h2>Your current courses</h2>'+contCard(st, mine)+'<div class="stack mytracks">'+myTracks(st, mine)+'</div>';
   /* the other tracks, by subject group (data/tracks.js, the same groups as setup on the desk) */
   var grouped = ICA.trackGroups(rest).map(function(g){ return '<h3 class="tgrp">'+esc(g.label)+'</h3>'+g.tracks.map(trackTile).join(""); }).join("");
-  if (grouped) h += '<h2>'+(mine.length ? "Other tracks" : "All tracks")+'</h2><div class="stack tgrps">'+grouped+'</div>';
+  if (grouped) h += '<h2>'+(mine.length ? "Other courses" : "All courses")+'</h2><div class="stack tgrps">'+grouped+'</div>';
   app.innerHTML = h + '</div>';
   /* track tiles in "Your tracks" have a ★ pin next to them */
   function pinned(id){ return pinsOf(st).indexOf(id) > -1; }
@@ -163,7 +171,7 @@ app.addEventListener("click", function(e){
 function track(id){
   var t = trackOf(id); setTitle(t.name);
   var units = ICA.units.filter(function(u){ return u.track === id; });
-  var h = '<div class="stack"><a href="#" class="small">← All tracks</a><div><h1>'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
+  var h = '<div class="stack"><a href="#" class="small">← All courses</a><div><h1>'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
   if (id === "e3" && storyList().length) h += '<a class="tile storytile" href="#story"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Kamome House: the story so far</span><span class="st">One short, optional episode per unit, written by Mugi. '+storyList().filter(function(e){ return storyRead(e.unit); }).length+' of '+storyList().length+' read.</span></span></a>';
   if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html">'+ICA.cic("lab-jlpt", "ic")+'<span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
   if (id === "t2") h += '<a class="tile" href="../labs/chick.html">'+ICA.cic("lab-chick", "ic")+'<span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
@@ -206,7 +214,7 @@ app.addEventListener("click", function(e){
   if (e.target.closest("[data-pnext]")){ PL.advance(); return; }
   if (e.target.closest("[data-pagain]")){ placement(PL.tid); window.scrollTo(0, 0); return; }
   var b = e.target.closest("[data-ptest]");
-  if (b){ var all = ICA.load(), p = all.placed && all.placed[PL.tid]; if (p){ p.tested = true; ICA.save(); } b.disabled = true; b.textContent = "Marked as tested out ✓"; ICA.toast("Done. They’re marked on the track page."); }
+  if (b){ var all = ICA.load(), p = all.placed && all.placed[PL.tid]; if (p){ p.tested = true; ICA.save(); } b.disabled = true; b.textContent = "Marked as tested out ✓"; ICA.toast("Done. They’re marked on the course page."); }
 });
 function placeLabel(tid){ return PLACE_LANG[tid] ? "Placement exam" : "Placement quiz"; }
 function placed(tid){ var p = (ICA.load().placed || {})[tid]; return p || null; }
@@ -269,20 +277,20 @@ function placement(tid){
     var rows = steps.map(function(s){ var mark = !s.asked ? '<span class="muted">not asked</span>' : s.right === s.asked ? '✅ '+s.right+'/'+s.asked : s.right ? '🟡 '+s.right+'/'+s.asked : '❌ 0/'+s.asked;
       return '<tr><td>'+s.units.map(function(u){ return 'Unit '+u.n+' · '+esc(u.title); }).join('<br>')+'</td><td class="pmark">'+mark+'</td></tr>'; }).join("");
     app.innerHTML = '<div class="stack"><a href="#'+tid+'" class="small">← '+esc(t.name)+'</a><div class="card stack"><div class="eyebrow">Your result</div>'+
-      '<h2>'+(allSolid ? 'You know this track well' : start.n === 1 ? 'Start at the beginning: Unit 1' : 'Start at Unit '+start.n+': '+esc(start.title))+'</h2>'+
+      '<h2>'+(allSolid ? 'You know this course well' : start.n === 1 ? 'Start at the beginning: Unit 1' : 'Start at Unit '+start.n+': '+esc(start.title))+'</h2>'+
       '<p>'+right+' of '+asked+' right.'+(jlpt ? ' For Japanese, that puts you <b>'+jlpt+'</b>.' : '')+'</p>'+
-      '<p class="small muted">'+(allSolid ? 'Every unit came out solid. Jump to any unit that interests you, or try the capstone project.' : start.n === 1 ? 'Unit 1 builds what the rest of the track needs, so it’s the best place to begin.' : rng+' '+(start.n === 2 ? 'looks' : 'look')+' solid. You can mark '+(start.n === 2 ? 'it' : 'them')+' “tested out”: they stay open for review, and nothing is locked or marked done.')+'</p>'+
+      '<p class="small muted">'+(allSolid ? 'Every unit came out solid. Jump to any unit that interests you, or try the capstone project.' : start.n === 1 ? 'Unit 1 builds what the rest of the course needs, so it’s the best place to begin.' : rng+' '+(start.n === 2 ? 'looks' : 'look')+' solid. You can mark '+(start.n === 2 ? 'it' : 'them')+' “tested out”: they stay open for review, and nothing is locked or marked done.')+'</p>'+
       '<div class="lessonnav">'+(start.n > 1 && !allSolid ? '<button class="btn" data-ptest="'+tid+'">Mark '+rng+' tested out</button>' : '')+'<a class="btn primary" href="#'+start.id+'">Go to Unit '+start.n+' →</a></div></div>'+
       '<h2>Unit by unit</h2><div class="tablewrap"><table class="ptable"><tbody>'+rows+'</tbody></table></div><button class="btn" data-pagain>Take it again</button></div>';
     if (window.ICATheme && right) ICATheme.flourish();
   }
   PL = {tid:tid, advance:advance};
-  if (!total){ app.innerHTML = '<p class="muted">No questions for this track yet.</p>'; return; }
+  if (!total){ app.innerHTML = '<p class="muted">No questions for this course yet.</p>'; return; }
   show();
 }
 
 function capById(id){ for (var k in ICA.capstones) if (ICA.capstones[k].id === id) return ICA.capstones[k]; return null; }
-function capAfter(c){ var us = (c.after || []).map(function(x){ return ICA.unitById[x]; }).filter(Boolean); if (!us.length) return "the track"; var ns = us.map(function(u){ return u.n; }).sort(function(a, b){ return a - b; }); return "Units " + ns.join(", ").replace(/, (\d+)$/, " and $1"); }
+function capAfter(c){ var us = (c.after || []).map(function(x){ return ICA.unitById[x]; }).filter(Boolean); if (!us.length) return "the course"; var ns = us.map(function(u){ return u.n; }).sort(function(a, b){ return a - b; }); return "Units " + ns.join(", ").replace(/, (\d+)$/, " and $1"); }
 
 /* ---------- a track's capstone project ---------- */
 function capstone(c){
@@ -429,15 +437,18 @@ document.addEventListener("click", function(e){
 /* "Before you start" opens once per lesson: the first time the learner opens it (Dec 2026). A lesson they have
    already started (cards, Learn, Try, Apply or Check) or seen the pop-up for never shows it again; the reading
    card or chip at the top of the lesson stays. It lists only the lesson's own `read:` entries. */
+/* the very first lesson of a new learner opens without the pop-up (24 Dec 2026) */
+function firstEver(id){ var ls = ICA.load().lessons; return !Object.keys(ls).some(function(k){ return k !== id && !firstOpen(ICA.lessonState(k)); }); }
 function firstOpen(s){ return !s.readSeen && !s.readDone && !s.learn && !s.card && !s.done && !s.check && !s.applyDone && !Object.keys(s.tries || {}).length && !Object.keys(s.apply || {}).some(function(k){ return s.apply[k]; }); }
 function readingSheet(l, first){
   var s = ICA.lessonState(l.id), gs = readGroups(l);
-  ICA.sheet('<div class="eyebrow">'+(first ? "Before you start" : "Reading")+'</div><h2>Read this for “'+esc(l.title)+'”</h2>'+
+  var note = l.guide ? '<p class="small muted">The lesson here is a study guide written to go with this reading: the same ideas in plain words, plus practice. Reading the book gives you the full version.</p>' : '<p class="small muted">The lesson here teaches everything you need. The reading is the textbook’s version of the same topic: a second explanation, and a stable reference to come back to.</p>';
+  var mark = '<button class="btn'+(first ? '' : ' primary')+'" data-readmark="'+l.id+'">'+(s.readDone ? "Read ✓" : "I’ve done the reading")+'</button>';
+  ICA.sheet('<div class="eyebrow">'+(first ? "Before you start" : "Reading")+'</div><h2>'+(first ? 'Reading for' : 'Read this for')+' “'+esc(l.title)+'”</h2>'+(first ? note + '<div class="row"><button class="btn primary" data-close>Start the lesson</button>'+mark+'</div>' : '')+
     gs.map(function(g){ var b = g.b; return '<div class="card stack"><b>'+esc(b.title||"")+'</b><span class="small muted">'+esc(b.by||"")+' · '+esc(b.ed||"")+' · '+esc(b.fmt||"")+'</span><ol class="readlist">'+g.items.map(function(r){ return "<li>"+md(r.where)+(r.note ? '<br><span class="small muted">'+md(r.note)+"</span>" : "")+readHere(r, l)+"</li>"; }).join("")+'</ol>'+(b.url ? '<a class="small" href="'+esc(b.url)+'" target="_blank" rel="noopener">Open the book’s official page</a>' : '')+'</div>'; }).join("")+
     /* searching in a PDF only matters for books that don't open in the Reader */
     (function(){ var out = l.read.some(function(r){ return !readSecs(r).length; }), tips = (out ? '<li>In the PDF, use the contents page, or search (Ctrl+F, or the search button in your reader) for the section title.</li><li>Audiobook narrations usually follow the same chapter numbers.</li>' : '')+(l.read.some(function(r){ return /Background reading/i.test(r.where); }) ? '<li>“Background reading” means the book only touches on this topic: useful context, but the lesson doesn’t depend on it.</li>' : ''); return tips ? '<div class="howfind"><b>'+(out ? 'How to find it' : 'Good to know')+'</b><ul style="margin:6px 0 0;padding-left:18px">'+tips+'</ul></div>' : ''; })()+
-    (l.guide ? '<p class="small muted">The lesson here is a study guide written to go with this reading: the same ideas in plain words, plus practice. Reading the book gives you the full version.</p>' : '<p class="small muted">The lesson here teaches everything you need. The reading is the textbook’s version of the same topic: a second explanation, and a stable reference to come back to.</p>')+
-    '<div class="row"><button class="btn primary" data-readmark="'+l.id+'">'+(s.readDone ? "Read ✓" : "I’ve done the reading")+'</button><button class="btn" data-close>'+(first ? "Start the lesson" : "Close")+'</button></div>'+
+    (first ? '' : note + '<div class="row">'+mark+'<button class="btn" data-close>Close</button></div>')+
     (first ? '<label class="small" style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="noreadpop"> Don’t show this pop-up when lessons open (the reading card stays at the top)</label>' : ''), function(sh){
       sh.addEventListener("click", function(e){
         var m = e.target.closest("[data-readmark]"); if (m){ s.readDone = Date.now(); ICA.save(); ICA.closeSheet(); ICA.toast("Reading marked as done"); lesson(l.id, curPart); }
@@ -492,6 +503,7 @@ function renderPart(l){
   el.onclick = null;
   ICA.$$(".tabs [data-part]").forEach(function(b){ b.setAttribute("aria-selected", b.getAttribute("data-part") === curPart ? "true" : "false"); });
   var rep = $(".report[data-report]"); if (rep) rep.setAttribute("data-report", "Lesson: "+l.title+" ("+curPart+")");
+  el.closest(".stack").classList.remove("dkslim", "dkopen");
   if (curPart === "learn" && cardMode()){ deck(l, el); return; }
   if (curPart === "learn"){
     h = '<div class="spread small"><span></span><button class="linkbtn" data-view="cards">Show as cards</button></div>' + (l.guide ? '<div class="guidehead"><b>'+ICA.cic("ui-read", "bare")+' Study guide</b><span class="small">This guide goes with the textbook reading above. Read the guide’s first box, then the book section, then the rest of the guide. Or use the guide on its own as a quick summary.</span></div>' : '')+'<div class="prose">'+l.learn.map(function(sec){ return (sec.h ? "<h3>"+md(sec.h)+"</h3>" : "")+ICA.blocks(sec.body); }).join("")+'</div>';
@@ -597,8 +609,11 @@ function buildDeck(l){
 }
 function deck(l, el){
   var s = ICA.lessonState(l.id), cards = buildDeck(l), i = Math.min(s.card || 0, cards.length - 1);
-  el.innerHTML = '<div class="deck"><div class="deckbar"><button id="dkstart" title="Back to the first card">⇤ Start</button><div class="bar" aria-hidden="true"><i id="dkbar"></i></div><button data-view="page">Show as one page</button></div><div id="dkcard"></div><div class="deknav"><button class="btn" id="dkprev">← Back</button><span class="pos" id="dkpos"></span><button class="btn primary" id="dknext">Next →</button></div></div>';
-  var box = document.getElementById("dkcard");
+  el.innerHTML = '<div class="deck"><div class="deckbar"><button class="dkmenu" id="dkmenu" type="button" aria-expanded="false">Lesson menu <span aria-hidden="true">▾</span></button><button id="dkstart" title="Back to the first card">⇤ Start</button><div class="bar" aria-hidden="true"><i id="dkbar"></i></div><button data-view="page">Show as one page</button></div><div id="dkcard"></div><div class="deknav"><button class="btn" id="dkprev">← Back</button><span class="pos" id="dkpos"></span><button class="btn primary" id="dknext">Next →</button></div></div>';
+  var box = document.getElementById("dkcard"), page = el.closest(".stack"), menu = document.getElementById("dkmenu");
+  /* From card 2 on, the title, reading, tabs and links fold into one slim bar (24 Dec 2026): "Lesson menu" opens them again */
+  function slim(on, open){ page.classList.toggle("dkslim", on && !open); page.classList.toggle("dkopen", on && !!open); menu.hidden = !on; menu.setAttribute("aria-expanded", on && open ? "true" : "false"); menu.lastElementChild.textContent = open ? "▴" : "▾"; }
+  menu.onclick = function(){ slim(true, menu.getAttribute("aria-expanded") !== "true"); window.scrollTo(0, 0); };
   /* Mugi at the end of the cards. The questions can be played on the game system or answered one by one, so she names both (owner, 24 Dec 2026). game: this lesson has games; played: they come back from one */
   function endSay(left, game, played){ var t, sp, q = left === 1 ? "the last question" : "the "+left+" questions";
     if (!left) t = sp = "That’s all the practice! Next: try it for real, then take a short quiz.";
@@ -640,6 +655,7 @@ function deck(l, el){
       ICA.exercise(document.getElementById("dkex"), c.ex, {onSolved:solvedEx});
     }
     if (c.k === "end" && window.AdvLink && AdvLink.panel(document.getElementById("dkgame"), l, {done:s.tries, onSolved:function(ex, first){ s.tries[ex.id] = s.tries[ex.id] || (first ? 1 : 2); ICA.save(); markTabs(l); maybeComplete(l); }, onEnd:function(){ var b = box.querySelector('[data-go="try"]'), n = nTries(); if (b){ if (n) b.textContent = "Practice (" + n + " left) →"; else b.remove(); } document.getElementById("dkend").innerHTML = endSay(n, true, true); }}) && nTries()) document.getElementById("dkend").innerHTML = endSay(nTries(), true);
+    slim(i > 0, false);
     document.getElementById("dkbar").style.width = (100 * i / (cards.length - 1)) + "%";
     document.getElementById("dkpos").textContent = (i + 1) + " / " + cards.length;
     document.getElementById("dkprev").disabled = i === 0;
@@ -887,7 +903,7 @@ function show(){
   else if (/^place-/.test(h) && ICA.tracks[h.slice(6)]) placement(h.slice(6));
   else if (capById(h)) capstone(capById(h));
   else if (/^story-/.test(h) && storyEp(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h))) story(h.replace(/^story-|\?draft$/g, ""), /\?draft$/.test(h));
-  else if (ICA.lessons[h]){ var L0 = ICA.lessons[h], S0 = ICA.lessonState(h), fresh = firstOpen(S0); curPart = "learn"; lesson(h); if (fresh && L0.read && L0.read.length && ICA.load().settings.readPop !== "off") readingSheet(L0, true); else if (!S0.readSeen){ S0.readSeen = 1; ICA.save(true); } }
+  else if (ICA.lessons[h]){ var L0 = ICA.lessons[h], S0 = ICA.lessonState(h), fresh = firstOpen(S0); curPart = "learn"; lesson(h); if (fresh && L0.read && L0.read.length && ICA.load().settings.readPop !== "off" && !firstEver(h)) readingSheet(L0, true); else if (!S0.readSeen){ S0.readSeen = 1; ICA.save(true); } }
   else home();
   window.scrollTo(0, 0);
 }
