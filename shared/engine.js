@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v342";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v343";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -292,7 +292,7 @@ ICA.mergePrizes = function(L, R, B){
   m.day = later("day").day || ""; m.dayEarned = L.day === R.day ? Math.max(pnum(L.dayEarned), pnum(R.dayEarned)) : pnum(later("day").dayEarned);
   m.freeDay = later("freeDay").freeDay || ""; m.free = L.freeDay === R.freeDay ? Math.min(pnum(L.free), pnum(R.free)) : pnum(later("freeDay").free);
   m.gift = L.gift || R.gift ? 1 : 0;
-  m.last = ((L.last || {}).t || 0) >= ((R.last || {}).t || 0) ? L.last || null : R.last || null;
+  m.last = ((L.last || {}).ts || 0) >= ((R.last || {}).ts || 0) ? L.last || null : R.last || null;
   [["log", 8], ["tlog", 12]].forEach(function(q){ var seen = {}; m[q[0]] = (Array.isArray(L[q[0]]) ? L[q[0]] : []).concat(Array.isArray(R[q[0]]) ? R[q[0]] : [])
     .filter(function(x){ var k = JSON.stringify(x); if (seen[k]) return false; seen[k] = 1; return true; }).sort(function(a, b){ return (b.t || 0) - (a.t || 0); }).slice(0, q[1]); });
   if (W.wear) m.wear = W.wear;

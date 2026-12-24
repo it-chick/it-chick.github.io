@@ -25,9 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="shared/style.css?v=b2489d9e">
+<link rel="stylesheet" href="shared/style.css?v=57f054d0">
 <script src="shared/catalog.js?v=39623031"></script>
-<script src="shared/engine.js?v=3d21ea1c"></script>
+<script src="shared/engine.js?v=a999a1cb"></script>
 <script src="shared/icons.js?v=46e8da7b"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=21bba96d"></script>
@@ -215,6 +215,8 @@
 .pcard:hover{transform:rotate(-.3deg) translateY(-2px)}.pcard:before{content:"";position:absolute;left:50%;top:-10px;width:78px;height:18px;margin-left:-39px;background:rgba(134,178,160,.85);transform:rotate(2deg)}
 .pcard>span{min-width:0}.pcard img{width:118px;height:auto;flex:none}.pcard b{display:block;font-family:var(--display);font-size:18px;color:#a24a28}.pcard small{display:block;text-wrap:balance;font-size:14.5px;color:#1f5a5c;font-weight:700}
 @media (max-width:379px){.pcard{gap:10px;padding-inline:8px}.pcard img{width:92px}.pcard b{font-size:16.5px;white-space:nowrap}.pcard small{font-size:13.5px}}
+.swname{justify-self:start;display:inline-flex;align-items:center;gap:5px;font:inherit;font-weight:700;color:#1f5a5c;background:none;border:0;padding:4px 0;margin:-4px 0;text-align:left;cursor:pointer;line-height:1.3}.swname svg{width:.85em;height:.85em;flex:none}
+.swc{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 12px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:10px 13px 11px 11px;cursor:pointer}.swc .cic{width:44px;height:44px;margin:0}.swc b{display:block;font-family:var(--display);line-height:1.25}.swc small{display:block;color:var(--soft);font-size:.82em;line-height:1.4}.swc .bar{display:block;margin-top:6px}.swc em{font-style:normal;font-weight:700;color:var(--lupine);font-size:.85em}.swc[aria-current]{border-color:var(--lupine);background:var(--lupTint)}.swc:focus-visible,.swname:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
 .chcourse{justify-self:start;align-self:end;margin-top:10px;font:inherit;font-size:.92em;font-weight:700;color:#1f5a5c;background:#fffaf2;border:1.5px solid #cdb99c;border-radius:10px;padding:7px 12px;min-height:38px;line-height:1.2;text-align:center;cursor:pointer}.chcourse:hover{background:#eef4f0}
 @media (prefers-reduced-motion:reduce){.pcard{transition:none}}
 .prow{display:block;color:inherit;text-decoration:none;border-radius:8px;padding:4px 6px;margin:0 -6px}.prow:hover,.prow:focus-visible{background:var(--panel2)}
@@ -268,7 +270,37 @@ function refreshDesk(){
   today(st, due);
 }
 /* ---------- Today: Mugi's line and the Courses notebook ---------- */
+/* where a course goes on: the lesson left open there, else its first lesson not done (from the starting point set in setup) */
+function courseNext(st, tid){
+  var open = ICA.lessons[(st.lastIn || {})[tid]] || (st.last && ICA.lessons[st.last.lesson]);
+  if (open && ICA.unitById[open.unit].track === tid && !(st.lessons[open.id] || {}).done) return {l:open, resume:true};
+  var us = ICA.units.filter(function(u){ return u.track === tid && !u.optional; }).sort(function(a, b){ return a.n - b.n; });
+  var su = st.startAt && ICA.lessons[st.startAt] && ICA.unitById[ICA.lessons[st.startAt].unit], from = su && su.track === tid ? su.n : 0;
+  var all = us.filter(function(u){ return u.n >= from; }).concat(us.filter(function(u){ return u.n < from; }));
+  for (var i = 0; i < all.length; i++){ var ls = ICA.unitLessons(all[i].id); for (var j = 0; j < ls.length; j++) if (!(st.lessons[ls[j].id] || {}).done) return {l:ls[j], resume:false}; }
+  return null;
+}
+/* "Switch course": the learner's own courses, each with its next lesson; a tap turns the notebook to it (st.focus, until a lesson is opened) */
+function switchSheet(){
+  var st = ICA.load(), now = nextLesson(st), cur = now && ICA.unitById[now.l.unit].track, seen = st.trackSeen || {};
+  var mine = st.tracks.filter(hasUnits).sort(function(a, b){ return (b === cur) - (a === cur) || (seen[b] || 0) - (seen[a] || 0); });
+  ICA.sheet('<h2>Switch course</h2><p class="muted" style="margin:0">Your place in every course is saved.</p><div class="slist">'+mine.map(function(t){
+    var nx = t === cur ? now : courseNext(st, t), u = nx && ICA.unitById[nx.l.unit], d = 0, n = 0;
+    ICA.units.forEach(function(x){ if (x.track === t && !x.optional){ var p = ICA.unitProgress(x.id); d += p.done; n += p.total; } });
+    return '<button type="button" class="swc" data-sw="'+t+'"'+(t === cur ? ' aria-current="true"' : '')+'>'+ICA.cic(t)+'<span><b>'+esc(ICA.tracks[t].name)+'</b><small>'+(nx ? 'Next: '+esc(nx.l.title) : 'All lessons done')+'</small><small>'+(u ? 'Unit '+u.n+' · ' : '')+d+' of '+n+' lessons done</small><span class="bar" aria-hidden="true"><i style="width:'+(n ? d / n * 100 : 0)+'%"></i></span></span><em>'+(t === cur ? 'Open now' : '→')+'</em></button>';
+  }).join("")+'</div><button type="button" class="btn" id="swedit" style="justify-content:center">Add or remove courses</button>', function(sh){
+    sh.id = "switchpanel";
+    sh.querySelector("#swedit").onclick = function(){ ICA.courseSheet(refreshDesk, switchSheet); };
+    sh.addEventListener("click", function(e){ var b = e.target.closest("[data-sw]"); if (!b) return; var t = b.dataset.sw, s = ICA.load();
+      if (!courseNext(s, t)){ location.href = "quests/index.html#"+t; return; }
+      if (t !== cur){ s.focus = {track:t, ts:Date.now()};
+        var ll = s.last && ICA.lessons[s.last.lesson]; if (ll){ s.lastIn = s.lastIn || {}; s.lastIn[ICA.unitById[ll.unit].track] = ll.id; }   /* keeps the place in the course they leave */
+        ICA.save(); refreshDesk(); }
+      ICA.closeSheet(); });
+  });
+}
 function nextLesson(st){
+  var f = st.focus; if (f && ICA.tracks[f.track] && st.tracks.indexOf(f.track) > -1 && f.ts > ((st.last || {}).ts || 0)){ var fx = courseNext(st, f.track); if (fx) return fx; }
   var l = st.last && ICA.lessons[st.last.lesson];
   if (l && !(st.lessons[l.id] || {}).done) return {l:l, resume:true};
   if (!l && st.startAt && ICA.lessons[st.startAt] && !(st.lessons[st.startAt] || {}).done){ var sl = ICA.lessons[st.startAt], su = ICA.unitById[sl.unit];
@@ -302,13 +334,14 @@ function today(st, due){
   var all = ICA.unitLessons(u.id), at = all.indexOf(l), from = Math.max(0, Math.min(at - 1, all.length - 4)), shown = all.slice(from, from + 4);
   var udone = all.filter(function(x){ return (st.lessons[x.id] || {}).done; }).length;
   var list = shown.map(function(x){ var d = (st.lessons[x.id] || {}).done; return '<li class="'+(d ? 'd' : x === l ? 'cur' : '')+'"><a href="quests/index.html#'+x.id+'"><i aria-hidden="true">'+(d ? '✓' : '')+'</i><span>'+esc(x.title)+'</span></a></li>'; }).join("");
-  var left = all.length - from - shown.length;
-  sp.innerHTML = '<div class="pg"><h3>Up next</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span>'+
+  var left = all.length - from - shown.length, many = st.tracks.filter(hasUnits).length > 1;
+  sp.innerHTML = '<div class="pg"><h3>Up next</h3>'+(many ? '<button type="button" class="swname" aria-label="'+esc(tr.name)+', switch course">'+esc(tr.name)+' <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5l5 5 5-5"/></svg></button>' : '<span class="mt">'+esc(tr.name)+'</span>')+'<span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span>'+
     '<a class="cta" href="quests/index.html#'+l.id+'">'+(nx.resume ? "Continue" : "Start")+' →</a>'+
-    '<span class="ubar" role="img" aria-label="'+udone+' of '+all.length+' lessons done in this unit"><i style="width:'+Math.round(100 * udone / Math.max(1, all.length))+'%"></i></span><span class="mt ucount">'+udone+' of '+all.length+' lessons done</span><button type="button" class="chcourse" id="chcourse">Change my courses</button></div>'+
+    '<span class="ubar" role="img" aria-label="'+udone+' of '+all.length+' lessons done in this unit"><i style="width:'+Math.round(100 * udone / Math.max(1, all.length))+'%"></i></span><span class="mt ucount">'+udone+' of '+all.length+' lessons done</span><button type="button" class="chcourse" id="chcourse">'+(many ? 'Switch course' : 'Add a course')+'</button></div>'+
     '<div class="pg"><h3>This unit</h3><ul class="chk">'+list+(left > 0 ? '<li class="more">+ '+left+' more</li>' : '')+'</ul><a class="all" href="quests/index.html">All courses →</a></div>';
   var ot = $("#othertrack"); if (ot) ot.onclick = welcome;
-  $("#chcourse").onclick = function(){ ICA.courseSheet(refreshDesk); };
+  $("#chcourse").onclick = many ? switchSheet : function(){ ICA.courseSheet(refreshDesk); };
+  var sn = sp.querySelector(".swname"); if (sn) sn.onclick = switchSheet;
 }
 
 /* ---------- Setup: meet Mugi, pick courses, choose where to start (first visit, or from Settings) ---------- */
