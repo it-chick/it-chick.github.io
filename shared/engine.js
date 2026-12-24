@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v344";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v345";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -634,12 +634,12 @@ ICA.offline = (function(){
         : s.error ? 'Couldn’t reach the server. Try again when you have a signal.'
         : on ? 'Saved on this device' + (p.size ? ' · ' + mb(p.size) : '') + (p.date ? ' · last updated ' + new Date(p.date).toLocaleDateString(undefined, {day:"numeric", month:"short"}) : '') + (p.fails ? ' · ' + p.fails + ' files didn’t download, so tap Update' : '') + '.'
         : 'Not saved yet. Pages you’ve opened before may still work offline.';
-      box.innerHTML = '<p class="small muted">Save IT CHICK Academy on this device so lessons, the story and the labs work offline. Your progress is always kept on the device; Drive sync catches up when you’re back online.</p>' +
+      box.innerHTML = '<p class="small muted">Save IT CHICK Academy on this device, so lessons, the Arcade, the story and the labs work without internet. Your progress is kept here, and Drive sync catches up when you’re back online.</p>' +
         '<div class="stack offpick">' +
-        '<label class="chk"><input type="checkbox" checked disabled> Lessons, story, pictures <span class="small muted">· about 55 MB</span></label>' +
-        '<label class="chk"><input type="checkbox" id="off-audio"' + (p.audio ? ' checked' : '') + (run ? ' disabled' : '') + '> Voice audio <span class="small muted">· about 314 MB</span></label>' +
-        '<label class="chk"><input type="checkbox" id="off-labs"' + (p.labs ? ' checked' : '') + (run ? ' disabled' : '') + '> Coding labs: Python, SQL and R <span class="small muted">· about 62 MB</span></label>' +
-        '<label class="chk"><input type="checkbox" id="off-reader"' + (p.reader ? ' checked' : '') + (run ? ' disabled' : '') + '> Books in the Reader <span class="small muted">· about 206 MB</span></label></div>' +
+        '<label class="chk"><input type="checkbox" checked disabled> Lessons, games, labs, story <span class="small muted">· about 120 MB</span></label>' +
+        '<label class="chk"><input type="checkbox" id="off-audio"' + (p.audio ? ' checked' : '') + (run ? ' disabled' : '') + '> Voices, for listening practice <span class="small muted">· about 330 MB</span></label>' +
+        '<label class="chk"><input type="checkbox" id="off-labs"' + (p.labs ? ' checked' : '') + (run ? ' disabled' : '') + '> Running code: Python, SQL and R <span class="small muted">· about 60 MB</span></label>' +
+        '<label class="chk"><input type="checkbox" id="off-reader"' + (p.reader ? ' checked' : '') + (run ? ' disabled' : '') + '> Books in the Reader <span class="small muted">· about 340 MB</span></label></div>' +
         (run ? '<progress max="100" value="' + pct + '" aria-label="Saving for offline use"></progress>' : '') +
         '<p class="small" role="status">' + status + '</p>' +
         '<div class="row"><button class="btn small" id="off-go"' + (run ? ' disabled' : '') + '>' + (on ? 'Update offline copy' : 'Save for offline use') + '</button>' + (on && !run ? '<button class="btn small ghost" id="off-rm">Remove offline copy</button>' : '') + '</div>' +
@@ -1581,7 +1581,11 @@ ICA.say = function(kind, key, btn){
   var a = AUD.el; a.pause(); if (AUD.btn) AUD.btn.classList.remove("playing");
   a.src = AUD.cache[url] || url; a.playbackRate = rate; try { a.preservesPitch = true; } catch(e){}
   AUD.kind = kind; setVol();
-  var p = a.play(); if (p && p.catch) p.catch(function(){});
+  var p = a.play(); if (p && p.catch) p.catch(function(e){
+    if (!e || e.name !== "NotSupportedError") return;   /* the clip couldn't be loaded (a new clip or a pause gives AbortError) */
+    if (btn) btn.classList.remove("playing"); AUD.queue = null;
+    if (Date.now() - (AUD.told || 0) > 15000){ AUD.told = Date.now(); ICA.toast("This voice needs internet. To keep voices on this device, go to Settings, Use offline."); }
+  });
   if (btn){ btn.classList.add("playing"); AUD.btn = btn; }
   if (!AUD.cache[url] && window.fetch) fetch(url).then(function(r){ return r.ok ? r.blob() : null; }).then(function(b){ if (b) AUD.cache[url] = URL.createObjectURL(b); }).catch(function(){});
   return true;

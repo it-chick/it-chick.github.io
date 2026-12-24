@@ -24,14 +24,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="shared/style.css?v=57f054d0">
-<script src="shared/catalog.js?v=39623031"></script>
-<script src="shared/engine.js?v=1f791657"></script>
-<script src="shared/icons.js?v=46e8da7b"></script>
-<script src="shared/studyroom.js?v=b0a00a37"></script>
-<script src="shared/theme.js?v=21bba96d"></script>
-<link rel="stylesheet" href="shared/device.css?v=e3bff103">
+<link rel="stylesheet" href="shared/fonts.css?v=h5ff7570131">
+<link rel="stylesheet" href="shared/style.css?v=h5d813a5227">
+<script src="shared/catalog.js?v=h686f6c9d90"></script>
+<script src="shared/engine.js?v=hc5003fbf6d"></script>
+<script src="shared/icons.js?v=had9941e4d2"></script>
+<script src="shared/studyroom.js?v=hdf62641cdf"></script>
+<script src="shared/theme.js?v=h86a89d2234"></script>
+<link rel="stylesheet" href="shared/device.css?v=h252e914b33">
 <style>
 /* The hub: a top-down study desk. Every object is a link to an app. */
 .hubhead{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;padding-top:10px}
@@ -485,10 +485,10 @@ document.addEventListener("pointerdown", function(){ var m = (ICA.load().setting
 function setupWithIntro(){
   var go = function(){ try { ICA.intro(setup); } catch(e){ setup(); } };
   if (ICA.intro) return go();
-  var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=2164d339"; document.head.appendChild(css);
+  var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=hf6487546cf"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=790729b7", "shared/chickpix.js?v=e4fbe962", "shared/intro.js?v=6b10cb03"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=h35fbf1aaa5", "shared/chickpix.js?v=h8ca7a3ae1e", "shared/intro.js?v=hf4c9a886c2"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 /* ---------- Progress: tracks, lessons done, bars and stats (no settings) ---------- */
 function progressSheet(){
@@ -536,9 +536,9 @@ ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
 })();
 </script>
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
-<script src="shared/mosaics.js?v=f8aa0612"></script>
-<script src="shared/gamesystem.js?v=ed46f149"></script>
-<script src="shared/prizes.js?v=aed7c666"></script>
+<script src="shared/mosaics.js?v=hc4a6077430"></script>
+<script src="shared/gamesystem.js?v=hcaca216791"></script>
+<script src="shared/prizes.js?v=hfbba0fdf8e"></script>
 <script>
 (function(){
   function paint(){ try { if (window.ICAPrizes){ ICAPrizes._reset(); ICAPrizes.paintDevice(document.getElementById("device")); } } catch(e){} }

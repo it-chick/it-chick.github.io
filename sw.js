@@ -6,7 +6,7 @@
    Versions (14 Dec 2026): a file asked for as "x.js?v=5" is saved with its version. If the saved copy is an older
    version, a slow network is waited for instead of serving the old copy, so a new page never runs with old code (that
    showed "undefined" and no prizes on the Prize Counter). The old copy is used only when the network really fails.
-   Course data (Dec 2026): "data/x.js?v=h0123456789" names the content itself (a SHA-256 hash, written by tools/stamp.py). If the
+   Course data, and since 25 Dec 2026 every shared script and style: "data/x.js?v=h0123456789" names the content itself (a SHA-256 hash, written by tools/stamp.py). If the
    saved copy has exactly that content, it opens at once and nothing is downloaded. The hash is always worked out from the bytes
    we really have, never taken from the address, so a late or half-finished update can't leave an old copy behind. */
 var CACHE = "itchick-v19";                 // the same cache the Settings download writes to (ICA.offline)
@@ -74,7 +74,8 @@ self.addEventListener("fetch", function(e){
     if (hit && self.navigator && self.navigator.onLine === false) return ranged(r, hit);
     var net = fromNetwork(r);
     var want = u.searchParams.get("v");
-    if (hit && want && hit.headers.get("X-ICA-V") !== want)          /* the saved copy is another version: wait for the network */
+    var has = hit && hit.headers.get("X-ICA-V");                     /* no version: a copy from "Use offline", which gets the short wait below */
+    if (hit && want && (has ? has !== want : CONTENT.test(want)))    /* the saved copy is another version: wait for the network */
       return net.then(function(res){ return res && res.ok ? (r.headers.get("range") && res.status === 200 ? ranged(r, res) : res) : ranged(r, hit); }, function(){ return ranged(r, hit); });
     if (!hit) return net.catch(function(){ return Response.error(); }).then(function(res){ return r.headers.get("range") && res.status === 200 ? ranged(r, res) : res; });
     var timer = new Promise(function(ok){ setTimeout(function(){ ok(null); }, WAIT_MS); });
