@@ -28,6 +28,7 @@ function sound(voice, n, t, len, v){
   v = v === undefined ? 1 : v; if (n === null || !(v > 0)) return null;
   if (voice === "click") return tone(n === "high" ? 1700 : 1150, t, 0.06, 0.28 * v, "square", 0.001);
   if (voice === "drum"){ if (n === "low"){ var o = tone(150, t, 0.35, 0.5 * v, "sine", 0.003); o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(70, t + 0.12); return o; }
+    if (n === "thud"){ var k = tone(130, t, 0.13, 0.5 * v, "sine", 0.003); k.frequency.setValueAtTime(130, t); k.frequency.exponentialRampToValueAtTime(72, t + 0.07); return k; }   /* a short boom (Music Lab) */
     if (n === "high"){ var h = tone(330, t, 0.16, 0.4 * v, "triangle", 0.002); h.frequency.setValueAtTime(330, t); h.frequency.exponentialRampToValueAtTime(220, t + 0.08); return h; }
     return n === "clap" ? hiss(1500, t, 0.13, 0.7 * v) : hiss(6500, t, 0.05, 0.35 * v, "highpass"); }
   n = typeof n === "string" ? M.midi(n) : n;

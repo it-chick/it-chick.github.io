@@ -6,7 +6,7 @@
 .tm-mix{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:4px 16px}
 .tm-item{display:flex;gap:8px;align-items:center;border:1.5px solid var(--line);border-radius:12px;background:var(--panel);padding:4px 8px 4px 4px;margin:8px 0} .tm-item.cur{border-color:var(--lupine)} .tm-open{flex:1;min-width:0;text-align:start;appearance:none;border:0;background:none;font:inherit;color:var(--ink);padding:8px 10px;cursor:pointer} .tm-open b,.tm-open span{display:block} .tm-open span{font-size:.86em;color:var(--soft)}
 @media print{ body *{visibility:hidden} #tm-sheet,#tm-sheet *{visibility:visible} #tm-sheet{position:absolute;left:0;top:0;width:100%} #tm-sheet .ms-paper{border:0;box-shadow:none} #tm-sheet .mp-ctl{display:none} }
-.tm-back{display:inline-block;margin:0 0 8px}
+.tm-line{display:flex;justify-content:space-between;gap:12px;margin:0 0 8px}
 .tm-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:0 0 12px} .tm-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:var(--ink);font-weight:700;font-size:.8em;line-height:1.2;padding:6px 2px;min-height:48px;border:1.5px solid var(--line);border-radius:12px;background:var(--panel)} .tm-nav a[aria-current]{background:var(--espresso);color:var(--bg);border-color:var(--espresso)}
 .tm-top{display:flex;gap:8px;align-items:center;margin:0 0 8px} .tm-title{flex:1;min-width:0} .tm-title input{width:100%;font:700 1.25em var(--display);color:var(--ink);background:transparent;border:0;border-bottom:2px dashed var(--line);padding:4px 2px;min-height:44px} .tm-top .btn{min-height:44px}
 #tm-loop[aria-pressed=true]{background:var(--lupTint);border-color:var(--lupine)}
@@ -34,3 +34,7 @@
 .tm-take{display:flex;flex-wrap:wrap;gap:8px} .tm-take .btn{min-height:44px}
 .tm-nav a[aria-current] span{background:#fff6e8;border-radius:7px;padding:0 6px}
 @media (prefers-reduced-motion:reduce){ .ts.go .ts-chick{transition:none} .ts-chick.up{animation:none} }
+/* the learner's own music */
+.sn-pick{cursor:pointer} .sn-pick:focus-within{outline:3px solid var(--lupine);outline-offset:2px} #sn-wave{display:block;width:100%;height:84px;border-radius:12px;margin:8px 0} .sn-lab{display:block;font-weight:700;font-size:.88em;color:var(--soft)} .sn-lab input{display:block;width:100%;height:36px;accent-color:var(--rose)} #sn-bar{width:100%;height:14px;accent-color:var(--rose)}
+.sn-dot{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--rose)} #sn-hum.on,[data-snplay].on{background:var(--goldTint)}
+#hd{margin-bottom:12px} #hd p{margin:4px 0 8px} #hd summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center} .hd-fix{display:grid;gap:6px} .hd-fix div{display:flex;align-items:center;gap:8px} .hd-fix span{flex:0 0 58px;font-weight:700;font-size:.9em} .hd-fix .btn{min-height:44px}
