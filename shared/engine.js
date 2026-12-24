@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v345";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v346";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -907,6 +907,25 @@ ICA.exercise = function(el, ex, opt){
   function solved(ok){ if (state.solved) return; state.solved = true; if (state.firstTry === null) state.firstTry = ok; if (opt.onSolved) opt.onSolved(state.firstTry); }
   function attempt(ok){ state.tries++; if (state.firstTry === null) state.firstTry = ok; if (ex.hearAfter && !el.querySelector(".hearafter")) el.insertAdjacentHTML("beforeend", '<div class="hearafter">'+listenBtn(ex.hearAfter, "▶ Hear it")+'</div>'); if (ok) solved(true); }
   R(el, ex, {attempt:attempt, solved:solved, state:state, quiz:!!opt.quiz, onAnswer:opt.onAnswer});
+  /* a new explanation must never open behind the Back / Next bar or under the edge of the screen (Dec 2026) */
+  if (!opt.quiz && window.MutationObserver) new MutationObserver(function(list){
+    if (list.some(function(m){ var f = m.target; return f.nodeType === 1 && f.classList.contains("fbw") && f.firstElementChild; })) ICA.reveal(el.querySelector(".fbw"));
+  }).observe(el, {childList:true, subtree:true});
+};
+/* scroll just enough to show all of `node` above the bar at the bottom; a long one keeps its first line in view */
+ICA.reveal = function(node){
+  var moved = false, calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function hand(){ moved = true; }   /* the reader scrolls: leave the page alone */
+  ["wheel", "touchmove", "keydown"].forEach(function(e){ window.addEventListener(e, hand, {passive:true, once:true}); });
+  function go(){
+    if (moved || !node || !node.isConnected) return;
+    var r = node.getBoundingClientRect(), nav = document.querySelector(".deknav"), low = window.innerHeight - 12, high = 0;
+    if (nav && getComputedStyle(nav).position === "sticky") low = window.innerHeight - (parseFloat(getComputedStyle(nav).bottom) || 0) - nav.offsetHeight - 8;
+    [".topbar", ".deckbar", ".partnav"].forEach(function(q){ var b = document.querySelector(q), c = b && getComputedStyle(b); if (b && b.offsetHeight && c.position === "sticky") high = Math.max(high, (parseFloat(c.top) || 0) + b.offsetHeight); });
+    var by = Math.min(r.bottom - low, r.top - high - 10);
+    if (by > 2) window.scrollBy({top:by, behavior:calm ? "auto" : "smooth"});
+  }
+  requestAnimationFrame(go); setTimeout(go, 380); setTimeout(go, 800);   /* again when Mugi's bubble and pictures have found their size */
 };
 
 var RENDER = {};

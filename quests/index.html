@@ -24,8 +24,8 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=h5d813a5227">
-<script src="../shared/catalog.js?v=h686f6c9d90"></script>
-<script src="../shared/engine.js?v=hc5003fbf6d"></script>
+<script src="../shared/catalog.js?v=h7299ce9e36"></script>
+<script src="../shared/engine.js?v=h56c95e1d73"></script>
 <script src="../shared/icons.js?v=had9941e4d2"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf9848f8c26"></script>
@@ -653,7 +653,7 @@ function deck(l, el){
     if (c.k === "ex"){
       var solvedEx = function(first){
         s.tries[c.ex.id] = s.tries[c.ex.id] || (first ? 1 : 2); ICA.save(); markTabs(l); maybeComplete(l);
-        document.getElementById("dkmugi").innerHTML = ICA.mugi(first ? "yay" : "tip", first ? "<b>Nailed it, first try!</b>" : "<b>Got there!</b> Mistakes on the way are how it sticks.", {small:true, cls:"mpop"});
+        document.getElementById("dkmugi").innerHTML = ICA.mugi(first ? "yay" : "tip", c.ex.type === "explain" ? "<b>Done!</b> You can try it again or move on." : first ? "<b>Nailed it, first try!</b>" : "<b>Got there!</b> Mistakes on the way are how it sticks.", {small:true, cls:"mpop"});
       };
       ICA.exercise(document.getElementById("dkex"), c.ex, {onSolved:solvedEx});
     }
@@ -671,7 +671,7 @@ function deck(l, el){
   document.getElementById("dkprev").onclick = function(){ show(i - 1, -1); };
   document.getElementById("dkstart").onclick = function(){ show(0, -1); };
   document.getElementById("dknext").onclick = function(){ show(i + 1, 1); };
-  box.addEventListener("click", function(e){ var b = e.target.closest("[data-hook]"); if (b){ s.hook = +b.getAttribute("data-hook"); ICA.save(); show(i); } });
+  box.addEventListener("click", function(e){ var b = e.target.closest("[data-hook]"); if (b){ s.hook = +b.getAttribute("data-hook"); ICA.save(); show(i); ICA.reveal(box.querySelector(".hookopts + *")); } });
   var x0 = null, y0 = null;
   box.addEventListener("touchstart", function(e){ if (e.target.closest("input,textarea,select,.ex,button,figure")) { x0 = null; return; } x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, {passive:true});
   box.addEventListener("touchend", function(e){ if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) show(i + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); x0 = null; }, {passive:true});
