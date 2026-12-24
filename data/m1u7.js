@@ -1227,17 +1227,17 @@ ICA.addUnit({
        "room": "tune",
        "tune": "m1u7",
        "t": "Open your tune, and choose its settings",
-       "prompt": "Choose **Notes**, **Home note**, **Beats in a bar**, **Speed** and **Sound** for your moment. Leave the length at 4 bars. Type a title in the box at the top."
+       "prompt": "Open **More options**, and choose **Notes**, **Home note**, **Beats in a bar** and **Speed** for your moment. Leave the length at 4 bars. Then choose a **Sound** in **Melody**, and type a title in the box at the top."
       },
       {
        "ol": [
-        "Set **Notes**, **Home note** and **Beats in a bar**. Leave **Length** at 4 bars.",
+        "Open **More options**. Set **Notes**, **Home note** and **Beats in a bar**. Leave **Length** at 4 bars.",
         "Move the **Speed** to your foot’s tempo.",
-        "Tap a few boxes, press **▶ Play**, and try each **Sound**. Then press **Clear the notes**.",
+        "In **Melody**, tap a few boxes, press **▶ Play**, and try each **Sound**. Then press **Clear the notes**.",
         "Type a title in the box at the top. “Rain, Tuesday” is a perfectly good title."
        ]
       },
-      "In an empty tune, **▶ Play** gives you only a soft home chord. That’s right: the page is ready for you.",
+      "In an empty tune, **▶ Play** only reminds you to tap some boxes first. That’s right: the page is ready for you.",
       {
        "h": "Check your turn"
       },
@@ -2760,17 +2760,17 @@ ICA.addUnit({
     {
      "h": "How the boxes work",
      "body": [
-      "In the Tune Maker, time runs from left to right, and pitch from bottom to top, as on a staff.",
+      "Open **Melody** in the Tune Maker. Time runs from left to right, and pitch from bottom to top, as on a staff. On a phone, the grid shows one bar at a time, and the arrows under it take you to the next one.",
       {
        "list": [
-        "First choose a **length**: ½, 1, 2 or 4 beats. Then tap a box.",
+        "First choose the **length of the next note** under the grid: ½, 1, 2 or 4 beats. Then tap a box.",
         "Tap a note to remove it. **↶ Undo** takes back your last step.",
         "Only one note sounds at a time. A new note cuts off a longer one before it, so you can make other lengths, too. It also **replaces** any notes that begin under it.",
         "Boxes that you leave empty become **rests**.",
         "The rows of your home note have a **colored letter**."
        ]
       },
-      "To write our motif: 1 beat on E, ½ on G, ½ on A, and 2 beats on G. Look below the grid, and you’ll see the sheet music appear."
+      "To write our motif: 1 beat on E, ½ on G, ½ on A, and 2 beats on G. Then open **Sheet music**, and you’ll see it on a staff."
      ]
     },
     {
@@ -2794,7 +2794,7 @@ ICA.addUnit({
       {
        "h": "Would you rather not start from zero?"
       },
-      "Press **🎲 Surprise me** until something makes you smile. Then change **three notes**. Choose the last one first, because Surprise me always ends at home, and today we want an open door. It also picks chords and a bass. Leave them there for now.",
+      "Press **🎲 Surprise me** until something makes you smile. Then change **three notes**. Choose the last one first, because Surprise me always ends at home, and today we want an open door. It also picks chords, a bass and a beat. Leave them there for now.",
       {
        "h": "Check your turn"
       },
@@ -3120,7 +3120,7 @@ ICA.addUnit({
       "t": "Four bars that you’d hum",
       "how": [
        "Finish the four bars in “Your turn: four bars”, or change three notes of a surprise.",
-       "Press ↻ Loop, and listen while you do something else, such as the dishes.",
+       "Leave ↻ Loop on, press ▶ Play, and listen while you do something else, such as the dishes.",
        "If one note bothers you every time, move that one. Leave the others."
       ],
       "write": "My small idea is (note names)… In bar 2, I changed… My phrase stops on…"
@@ -3128,7 +3128,7 @@ ICA.addUnit({
      {
       "t": "A second opinion from your hands",
       "how": [
-       "Read the sheet music under the grid, and clap or tap its rhythm.",
+       "Open **Sheet music**, and clap or tap its rhythm.",
        "Then find the first bar on the on-screen piano, or on a real one."
       ],
       "write": "The easiest bar was… The one that I had to count was…"
@@ -3930,11 +3930,11 @@ ICA.addUnit({
        "room": "tune",
        "tune": "m1u7",
        "t": "Write bars 5 to 8 of your tune",
-       "prompt": "Set **Length** to **8 bars**. **Bar 5:** the same as bar 1. **Bar 6:** begin like bar 2, and end somewhere new. **Bar 7:** move toward home. **Bar 8:** the home note, on beat 1, long."
+       "prompt": "Set **Length** to **8 bars**, under **More options**. **Bar 5:** the same as bar 1. **Bar 6:** begin like bar 2, and end somewhere new. **Bar 7:** move toward home. **Bar 8:** the home note, on beat 1, long."
       },
       {
        "ol": [
-        "Set **Length** to 8 bars. Your first four bars stay where they are.",
+        "Open **More options**, and set **Length** to 8 bars. Your first four bars stay where they are.",
         "**Bar 5:** copy bar 1.",
         "**Bar 6:** begin like bar 2, and end somewhere new. Higher, perhaps?",
         "**Bar 7:** move toward home, mostly in steps.",
@@ -5746,7 +5746,7 @@ ICA.addUnit({
     {
      "h": "Good company for your home note",
      "body": [
-      "Is your home note not C? Here are the chords to try first. The Tune Maker has them all in the menu under each bar.",
+      "Is your home note not C? Here are the chords to try first. The Tune Maker has them all in **Chords**: choose a bar, then its chord.",
       {
        "table": [
         [
@@ -7416,7 +7416,7 @@ ICA.addUnit({
     {
      "h": "Who’s in front?",
      "body": [
-      "Under **3. The mix**, each layer has its own volume. Listen to the same notes with two mixes.",
+      "Under **More options**, **The mix** gives each layer its own volume. Listen to the same notes with two mixes.",
       {
        "hear": [
         {
@@ -8482,15 +8482,15 @@ ICA.addUnit({
        "room": "tune",
        "tune": "m1u7",
        "t": "Add chords, a bass and a mix",
-       "prompt": "**Chords:** the home chord in bar 1 and bar 8. In between, a chord that has your strong notes in it. Then try a **bass**, perhaps **drums**, and set **the mix** so that the melody stays in front."
+       "prompt": "**Chords:** the home chord in bar 1 and bar 8. In between, a chord that has your strong notes in it. Then try a **bass**, perhaps a **beat**, and set **the mix** (under **More options**) so that the melody stays in front."
       },
       {
        "ol": [
         "Look at your sheet music. Which notes are on the strong beats? In 3/4, look at beat 1 first.",
         "Choose the home chord for bar 1 and for bar 8.",
         "Choose a chord for the other bars, or for every second bar. Press ▶ Play after each one.",
-        "Try each bass and each drum pattern once. Keep one, or none.",
-        "Set the mix. The melody is the one you should hum afterward."
+        "Try each bass (in **Chords**) and each ready-made beat (in **Beat**) once. Keep one of each, or none.",
+        "Set the mix, under **More options**. The melody is the one you should hum afterward."
        ]
       },
       "Did you use Surprise me? Then the chords are already there. Change **one** of them, and listen to what happens.",
@@ -12315,7 +12315,7 @@ ICA.addUnit({
         "Take a pencil, and write your plan for loud and soft on the page."
        ]
       },
-      "Would you like to work on it in another music program? **Copy as ABC text** gives you the tune in letters and numbers. Many programs can read that.",
+      "Would you like to work on it in another music program? **Copy as ABC text** gives you the tune in letters and numbers. Many programs can read that. The **MIDI file** works in most of them, too. And the **sound file** is for people who just want to listen.",
       "You can send the page to a friend, play it for someone, or put it in a drawer. A tune that only you know is still a tune. If somebody helped you, or if a part comes from another song, say so on the page."
      ]
     },
