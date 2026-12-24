@@ -20,9 +20,10 @@ var LEAN = {1:-0.09, 3:0.09, 6:-0.12, 8:0, 10:0.12};
 M.midi = midi; M.black = black; M.letter = letter;
 
 /* ---------- sound ---------- */
-var AC = null, OUT = null;
+var AC = null, OUT = null, OFF = false;
 function level(){ try { return ((ICA.load().settings || {}).sound === "off") ? 0 : ICA.vol("fx"); } catch(e){ return 1; } }
 function audio(){
+  if (OFF) return AC;   /* M.render is making a sound file */
   if (!AC){ var A = root.AudioContext || root.webkitAudioContext; if (!A) return null;
     try { AC = new A({latencyHint:"interactive"}); } catch(e){ AC = new A(); }
     var c = AC.createDynamicsCompressor(); c.connect(AC.destination); OUT = AC.createGain(); OUT.connect(c); }
@@ -41,6 +42,10 @@ M.note = function(n, at, len, vel){
   function off(when){ var u = Math.max(when || AC.currentTime, t + 0.22); g.gain.setTargetAtTime(0.0001, u, 0.09); os.forEach(function(o){ try { o.stop(u + 0.7); } catch(e){} }); }
   if (len) off(t + len); return {off:off};
 };
+/* plays fill() into memory instead of the speakers, and gives back the sound (Music Lab: "Sound file") */
+M.render = function(sec, fill){ var A = root.OfflineAudioContext || root.webkitOfflineAudioContext, was = [AC, OUT]; if (!A) return Promise.reject(new Error("no offline audio"));
+  var c = new A(1, Math.ceil(sec * 44100), 44100), k = c.createDynamicsCompressor(); k.connect(c.destination); AC = c; OUT = c.createGain(); OUT.connect(k); OFF = true;
+  try { fill(); } finally { AC = was[0]; OUT = was[1]; OFF = false; } return c.startRendering(); };
 M.ctx = function(){ return audio(); }; M.out = function(){ return OUT; }; M.level = level;
 M.now = function(){ return audio() ? AC.currentTime : 0; };
 
