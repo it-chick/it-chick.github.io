@@ -3849,7 +3849,8 @@ ICA.addUnit({
    "related": [
     "minority-and-indigenous-rights",
     "turkic-peoples-and-states",
-    "eura-names-caucasus-central-asia"
+    "eura-names-caucasus-central-asia",
+    "lang-unicode"
    ],
    "sources": [
     {

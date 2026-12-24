@@ -3793,7 +3793,7 @@ ICA.addUnit({
       "**Scale.** The `csv` module streams rows, so it handles files far bigger than a spreadsheet’s row limit. For heavier analysis, libraries such as pandas read CSVs into tables, but the type-conversion lessons still apply."
      ]
     },
-    related:["csv-files", "cell-data-types", "tidy-data", "py-files"],
+    related:["csv-files", "cell-data-types", "tidy-data", "py-files", "lang-garbled-text"],
     read:[{book:"atbs", where:"Chapter 18, “CSV, JSON, and XML Files”"}],
     sources:[
      {t:"Python documentation: csv — CSV File Reading and Writing", url:"https://docs.python.org/3/library/csv.html"},

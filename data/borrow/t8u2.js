@@ -1,0 +1,1 @@
+ICA.addBorrowed({"terms":[{"id":"autocorrect","term":"Autocorrect","def":"A feature that changes words as you type. It fixes common typos, but it can also change names and rare words.","codex":"proofreading-techniques","unit":"w1u6"}],"codex":[{"id":"proofreading-techniques","title":"Proofreading: read aloud, read in passes, use a checklist","unit":"w1u6"}]});

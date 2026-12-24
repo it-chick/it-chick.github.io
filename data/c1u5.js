@@ -2933,7 +2933,8 @@ ICA.addUnit({
     "accessibility-in-practice",
     "document-accessibility",
     "alt-text-and-captions-writing",
-    "short-video-captions"
+    "short-video-captions",
+    "lang-sign-language-technology"
    ],
    "read": [],
    "sources": [

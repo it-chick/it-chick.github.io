@@ -3978,7 +3978,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           {tip:"Sort a copy of an important sheet the first time you try a complicated sort, and compare a few records afterwards."}
         ]
       },
-      related:["tidy-data", "pivot-tables", "countif-sumif", "version-history"],
+      related:["tidy-data", "pivot-tables", "countif-sumif", "version-history", "lang-collation"],
       read:[
         {book:"wss",
           where:"Chapter 9, Section 9.4 “Formatting and Templates in Microsoft Excel” (“Freezing Columns and Rows”) and Chapter 11, Section 11.1 (data validation)"
@@ -4121,7 +4121,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           }
         ]
       },
-      related:["cell-data-types", "file-formats", "tidy-data", "spreadsheet-basics"],
+      related:["cell-data-types", "file-formats", "tidy-data", "spreadsheet-basics", "lang-garbled-text"],
       read:[{book:"wss", where:"Background reading: Chapter 13, Section 13.4 “Maintaining Records in a Database” (comma-delimited files)"}],
       sources:[
         {t:"Microsoft Support: Save a workbook to text format (.txt or .csv)",

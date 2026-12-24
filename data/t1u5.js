@@ -1898,7 +1898,7 @@ ICA.addUnit({
       "A licensor can offer the same work under several licenses, or sell separate permission for uses a CC license doesn’t cover (for example, commercial use of NC material)."
      ]
     },
-    related:["teach-mixing-open-materials", "attribution-tasl","copyright-basics"],
+    related:["teach-mixing-open-materials", "attribution-tasl","copyright-basics", "lang-data-ownership"],
     sources:[{t:"Creative Commons: About CC Licenses", url:"https://creativecommons.org/share-your-work/cclicenses/"},{t:"Creative Commons: CC0 (No Rights Reserved)", url:"https://creativecommons.org/publicdomain/zero/"},{t:"Creative Commons Wiki: CC0", url:"https://wiki.creativecommons.org/wiki/CC0"}], checked:"2026-11"},
 
    {id:"attribution-tasl", title:"Giving attribution: TASL", aka:["attribution","credit","TASL","how to credit an image"], tags:["copyright","open","skills"],

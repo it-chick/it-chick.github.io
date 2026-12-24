@@ -859,7 +859,7 @@ ICA.addUnit({
       "Re-consent is needed when a study changes in ways that matter to participants, such as new procedures, new risks or new uses of their data."
      ]
     },
-    related:["belmont-principles","ethics-review","anonymisation","research-ethics"],
+    related:["belmont-principles","ethics-review","anonymisation","research-ethics", "lang-text-to-speech"],
     sources:[{t:"45 CFR 46.116, General requirements for informed consent (US Government Publishing Office)", url:"https://www.govinfo.gov/content/pkg/CFR-2019-title45-vol1/pdf/CFR-2019-title45-vol1-sec46-116.pdf"},{t:"The Belmont Report (1979), full text (copy hosted by Valdosta State University)", url:"https://www.valdosta.edu/academics/graduate-school/documents/the-belmont-report.pdf"}], checked:"2026-11"},
 
    {id:"ethics-review", title:"Ethics review: IRBs, RECs and other committees", aka:["IRB","REC","HREC","REB","ethics committee","institutional review board","research ethics board"], tags:["research","ethics"],

@@ -2266,7 +2266,7 @@ ICA.addUnit({
       "Navigation labels should match screen titles exactly, so that people recognize where a tap took them. Keep the same sections, in the same order, across screens: WCAG 3.2.3 Consistent Navigation (AA) asks for this on websites."
      ]
     },
-    related:["buttons-and-states","usability-heuristics-guide","html-forms","accessibility-in-practice"],
+    related:["buttons-and-states","usability-heuristics-guide","html-forms","accessibility-in-practice", "lang-names"],
     sources:[{t:"W3C WAI: Forms tutorial", url:"https://www.w3.org/WAI/tutorials/forms/"},{t:"W3C: What’s new in WCAG 2.2", url:"https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/"}],
     checked:"2026-12"},
    {id:"usability-heuristics-guide", title:"Nielsen’s ten usability heuristics", aka:["usability heuristics","heuristic evaluation","heuristic review","severity rating","Hick’s law"], tags:["screens","usability","evaluation"],
@@ -2332,7 +2332,7 @@ ICA.addUnit({
       "Microsoft’s inclusive design guidance describes needs as permanent, temporary or situational, which helps teams see that accessible choices help many more people than they first expect. Testing with disabled people finds problems no checklist will."
      ]
     },
-    related:["wcag-color-contrast","accessible-typography","accessible-graphics","buttons-and-states","design-ethics-accessibility"],
+    related:["wcag-color-contrast","accessible-typography","accessible-graphics","buttons-and-states","design-ethics-accessibility", "lang-sign-language-technology"],
     sources:[{t:"W3C: What’s new in WCAG 2.2", url:"https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/"},{t:"W3C: WCAG 2 Overview", url:"https://www.w3.org/WAI/standards-guidelines/wcag/"}],
     read:[{book:"mdn", where:"Core learning modules → Accessibility → “What is accessibility?”"}],
     checked:"2026-12"},

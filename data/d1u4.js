@@ -1938,7 +1938,7 @@ ICA.addUnit({
       "Avoid labels like “Asian colors” or “Western colors”. Name the specific community, place and occasion."
      ]
     },
-    related:["color-and-mood","designing-for-cvd","respectful-borrowing"],
+    related:["color-and-mood","designing-for-cvd","respectful-borrowing", "lang-localization"],
     sources:[{t:"Victoria and Albert Museum: Wedding colour", url:"https://www.vam.ac.uk/articles/wedding-colour"},{t:"BehavioralEconomics.com: When red means go", url:"https://behavioraleconomics.com/when-red-means-go"},{t:"Winawer et al. (2007), Russian blues reveal effects of language on color discrimination (author copy)", url:"https://langcog.stanford.edu/papers/winawer2007.pdf"}],
     checked:"2026-12"},
    {id:"color-models-rgb-cmyk", title:"RGB, CMYK, HEX and color profiles", aka:["additive","subtractive","hex codes","gamut","ICC profile","sRGB","spot color"], tags:["color","production"],

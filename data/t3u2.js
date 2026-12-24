@@ -1404,7 +1404,7 @@ ICA.addUnit({
       {tip:"In CSV exports, dates are written as displayed. Format them yyyy-mm-dd before exporting."}
      ]
     },
-    related:["cell-data-types","csv-files","missing-values","spreadsheet-data-entry","raw-data-raw"],
+    related:["cell-data-types","csv-files","missing-values","spreadsheet-data-entry","raw-data-raw", "lang-localization"],
     read:[{book:"dcss", where:"Data Organization in Spreadsheets for Social Scientists → “Dates as Data”"}],
     sources:[{t:"Microsoft Support: Date systems in Excel", url:"https://support.microsoft.com/en-us/office/date-systems-in-excel-e7fe7167-48a9-4b96-bb53-5612a800b487"},{t:"LibreOffice Help: Calculate (date settings)", url:"https://help.libreoffice.org/latest/en-US/text/shared/optionen/01060500.html"},{t:"Abeysooriya et al. (2021), Gene name errors: lessons not learned, PLOS Computational Biology", url:"https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008984"}], checked:"2026-11"},
 

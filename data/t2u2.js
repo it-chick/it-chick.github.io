@@ -1805,7 +1805,7 @@ ICA.addUnit({
       "For groups of radio buttons or checkboxes, `<fieldset>` and `<legend>` give the group a name (the question), and each control keeps its own label (the answer)."
      ]
     },
-    related:["html-accessibility","semantic-html","html-validation"],
+    related:["html-accessibility","semantic-html","html-validation", "lang-names"],
     read:[{book:"mdn", where:"Structuring content with HTML → “Forms and buttons in HTML”"}],
     sources:[{t:"MDN: Forms and buttons in HTML", url:"https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_forms"},{t:"MDN: <input>: The HTML Input element", url:"https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input"}], checked:"2026-11"},
 

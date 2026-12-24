@@ -1717,7 +1717,7 @@ ICA.addUnit({
          "Checksums and hashes, used to verify downloads, are also just fixed-length strings of bits."
        ]
      },
-     related:["file-size-units","what-is-a-computer"],
+     related:["file-size-units","what-is-a-computer", "lang-unicode"],
      read:[{book:"ics", where:"Chapter 5, Section 5.3 “Machine-Level Information Representation”"}],
      sources:[{t:"OpenStax Introduction to Computer Science, 5.3 Machine-Level Information Representation", url:"https://openstax.org/books/introduction-computer-science/pages/5-3-machine-level-information-representation"},{t:"NIST Reference on Constants, Units and Uncertainty: Prefixes for binary multiples", url:"https://www.physics.nist.gov/cgi-bin/cuu/Info/Units/binary.html"}],
      checked:"2026-10"},

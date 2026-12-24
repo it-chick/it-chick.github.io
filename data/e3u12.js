@@ -4516,7 +4516,7 @@ ICA.addUnit({
           "**Privacy and rules.** Online translation sends your text to a server, so leave out other people’s personal details and anything confidential. For coursework, follow the course’s rules on translation tools, and never hand in a translation as your own Japanese writing ({{japanese-plagiarism-ai}})."
         ]
       },
-      related:["ai-tutor-japanese", "japanese-reading-tools", "dictionary-skills", "keigo-in-practice"],
+      related:["ai-tutor-japanese", "japanese-reading-tools", "dictionary-skills", "keigo-in-practice", "lang-translation-history"],
       read:[{book:"taekim", where:"Essential Grammar, “Addressing People”"}],
       sources:[
         {t:"Wikipedia: Round-trip translation (with Somers 2005 and later studies)", url:"https://en.wikipedia.org/wiki/Round-trip_translation"},

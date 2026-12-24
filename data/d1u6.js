@@ -2486,7 +2486,7 @@ ICA.addUnit({
       "Avoid fake scripts and stereotype fonts, and watch for shaping failures, such as Arabic letters displayed separately and reversed by software without proper support. Unit 2 introduced the calligraphy traditions behind many of these scripts."
      ]
     },
-    related:["world-design-traditions","text-alignment-rag","tracking-kerning"],
+    related:["world-design-traditions","text-alignment-rag","tracking-kerning", "lang-complex-text", "lang-han-characters"],
     sources:[{t:"W3C: Arabic and Persian Layout Requirements", url:"https://www.w3.org/TR/alreq/"},{t:"W3C: Requirements for Japanese Text Layout", url:"https://www.w3.org/TR/jlreq/"},{t:"W3C Internationalization: Styling vertical text", url:"https://www.w3.org/International/articles/vertical-text/"}],
     checked:"2026-12"},
    {id:"accessible-typography", title:"Accessible typography", aka:["WCAG text","text spacing","dyslexia fonts","readable type","large print"], tags:["typography","accessibility"],

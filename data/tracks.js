@@ -39,11 +39,12 @@ ICA.addTrack({id:"m1", tip:"Starts from zero. No instrument needed.", n:18, name
 ICA.addTrack({id:"s1", tip:"Starts from zero. Makes every other course easier.", n:19, name:"How Learning Works", icon:"🧠", cls:"t4", elective:true, blurb:"Remember more, practice better and keep going, with study methods that research supports. For adults who learn alone, in a class or at work.", basis:"College Success and Psychology 2e (OpenStax) · Learning to Learn Online (Kwantlen Polytechnic University) · peer-reviewed research on learning and memory"});
 ICA.addTrack({id:"b1", tip:"For any country. Goes well with Everyday Life and Articulation.", n:20, name:"Living and Working Abroad", icon:"🧳", cls:"t2", elective:true, blurb:"Decide, prepare, find fair work, arrive, settle in and leave well, in any country. How to find the current rule, and how to stay safe from bad offers.", basis:"International Labour Organization · International Organization for Migration · World Health Organization · Hague Conference on Private International Law · official government pages from several regions"});
 ICA.addTrack({id:"c1", tip:"For anyone who teaches, trains or tutors. Goes well after How Learning Works.", n:21, name:"Teaching and Making a Course", icon:"🍎", cls:"t3", elective:true, blurb:"Plan a course, teach a lesson, write fair exercises, make clear materials, choose EdTech with open eyes, and publish three lessons of your own.", basis:"Peer-reviewed research on teaching and assessment · UNESCO and World Bank reports on education · CAST Universal Design for Learning · W3C accessibility guidance"});
+ICA.addTrack({id:"t8", tip:"Starts from zero. No coding, and only one language needed.", n:22, name:"Languages and Computers", icon:"🔤", cls:"t3", elective:true, blurb:"How the world’s writing, voices and names got into computers, and who is still waiting: characters and keyboards, translation, speech, sign languages, and small languages online.", basis:"Unicode Standard and CLDR · W3C Internationalization · peer-reviewed research from the Association for Computational Linguistics and others"});
 
 /* Subject groups: the one list every page uses (setup, the desk, Quests, Reader, Labs, Codex, Arcade).
    Order owner-approved 10 Dec 2026. A track missing from every group still shows, in a last group "More". */
 ICA.GROUPS = [
-  {id:"tech",  label:"Tech",         tracks:["t1","t5","t6","t2","t3"]},
+  {id:"tech",  label:"Tech",         tracks:["t1","t5","t6","t2","t3","t8"]},
   {id:"lang",  label:"Languages",    tracks:["e5","e6","e3"]},
   {id:"expr",  label:"Expression",   tracks:["w1","a1","d1","m1"]},
   {id:"study", label:"Learning and teaching", tracks:["s1","e1","t4","c1"]},

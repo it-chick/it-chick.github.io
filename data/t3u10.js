@@ -1542,7 +1542,7 @@ ICA.addUnit({
       "Reuters reported in 2018 that Amazon had abandoned an experimental résumé-screening tool after finding it marked down résumés containing the word “women’s”, having learned from a decade of mostly male applicants: another case of historical bias in labels."
      ]
     },
-    related:["data-ethics","sharing-your-data","data-management-plan"],
+    related:["data-ethics","sharing-your-data","data-management-plan", "lang-data-ownership"],
     sources:[{t:"Buolamwini & Gebru (2018), Gender Shades, PMLR 81", url:"https://proceedings.mlr.press/v81/buolamwini18a.html"},{t:"Obermeyer et al. (2019), Science 366(6464):447–453 (PubMed)", url:"https://pubmed.ncbi.nlm.nih.gov/31649194/"},{t:"Carroll et al. (2020), The CARE Principles for Indigenous Data Governance, Data Science Journal 19:43", url:"https://doi.org/10.5334/dsj-2020-043"}], checked:"2026-11"}
   ],
   terms:[

@@ -1737,7 +1737,7 @@ ICA.addUnit({
       {tip:"The US FTC’s advice for family-emergency calls: question the emergency and check with the person, or another relative, on a number you know."}
      ]
     },
-    related:["image-verification","ai-chatbot-accuracy","social-engineering"],
+    related:["image-verification","ai-chatbot-accuracy","social-engineering", "lang-text-to-speech"],
     sources:[{t:"NIST AI 100-4: Reducing Risks Posed by Synthetic Content (2024)", url:"https://nist.gov/publications/reducing-risks-posed-synthetic-content-overview-technical-approaches-digital-content"},{t:"Google Photos Help: How Google Photos helps you identify how photos were made", url:"https://support.google.com/photos/answer/16496549?hl=en"},{t:"FTC: Family emergency scams", url:"https://consumer.ftc.gov/scams/family-emergency-scams"}], checked:"2026-11"},
 
    {id:"ai-chatbot-accuracy", title:"How accurate are AI chatbots?", aka:["hallucination","confabulation","large language models","AI answers","AI overviews"], tags:["AI","fact-checking"],

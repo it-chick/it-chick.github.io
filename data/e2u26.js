@@ -6233,7 +6233,8 @@ ICA.addUnit({
     ]
    },
    "related": [
-    "symbols-language"
+    "symbols-language",
+    "lang-sign-language-technology"
    ],
    "read": [
     {

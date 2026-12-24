@@ -1,0 +1,2 @@
+ICA.addBorrowed({});
+ICA.addCodexInfo({"lang-input-method":{"k":["lang-keyboard-layout","lang-diacritic","lang-dead-key","lang-input-method","lang-homophone","lang-candidate-list"],"b":["t8u2-l1","t8u2-l2"]},"lang-word-prediction":{"k":["lang-word-prediction","lang-ngram","lang-inflection"],"b":["t8u2-l3"]},"lang-ocr":{"k":["lang-ocr","lang-character-error-rate"],"b":["t8u2-l4"]},"lang-collation":{"k":["lang-collation","lang-normalization","lang-word-segmentation"],"b":["t8u1-l4","t8u2-l5"]},"lang-names":{"k":["lang-single-name","lang-patronymic"],"b":["t8u2-l6"]}});

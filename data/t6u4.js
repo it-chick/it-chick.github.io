@@ -3421,7 +3421,7 @@ ICA.addUnit({
           "Report the size of the test, the date, the source of the examples, the results for important groups, and both kinds of mistakes. A single percentage without these details can’t be judged."
         ]
       },
-      related:["testing-an-ai-tool", "it-rules-and-learning", "ai-decisions-about-people"],
+      related:["testing-an-ai-tool", "it-rules-and-learning", "ai-decisions-about-people", "lang-speech-recognition"],
       read:[{book:"ics", where:"Section 8.6 “Data Management for Shallow and Deep Learning Applications,” under “Evaluating Analytics”"}],
       sources:[
         {t:"Zech and others (2018), PLOS Medicine 15(11)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC6219764"},
@@ -3473,7 +3473,7 @@ ICA.addUnit({
           "Researchers can study what single units or groups of units respond to, and this field is growing. It still doesn’t give a full explanation for one decision in a large network. For decisions about people, don’t accept “the network is explainable” without a demonstration."
         ]
       },
-      related:["it-rules-and-learning", "it-tokens-and-embeddings", "it-testing-a-model"],
+      related:["it-rules-and-learning", "it-tokens-and-embeddings", "it-testing-a-model", "lang-ocr"],
       read:[{book:"ics", where:"Section 4.3 “Parallel Programming Models,” the Industry Spotlight “Artificial Neural Networks”"}],
       sources:[
         {t:"Cornell Chronicle, Professor’s perceptron paved the way for AI – 60 years too soon", url:"https://news.cornell.edu/node/313946"},
@@ -3520,7 +3520,7 @@ ICA.addUnit({
           "Embeddings of private text can reveal something about that text. Protect them as you protect the original documents."
         ]
       },
-      related:["it-model-to-assistant", "it-neural-networks", "ai-chatbot-accuracy"],
+      related:["it-model-to-assistant", "it-neural-networks", "ai-chatbot-accuracy", "lang-word-prediction", "lang-token-price"],
       read:[{book:"nistgai", where:"Section 2.6 “Harmful Bias and Homogenization”"}],
       sources:[
         {t:"Petrov and others (2023), Language Model Tokenizers Introduce Unfairness Between Languages", url:"https://arxiv.org/abs/2305.15425v1"},

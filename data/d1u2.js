@@ -2059,7 +2059,7 @@ ICA.addUnit({
       "Generative image tools (widely available since 2022) are the newest shift. Questions about training data, stereotypes and disclosure belong to the brief as well as to the tool. Unit 8 covers them in detail."
      ]
     },
-    related:["css-typography","responsive-design","swiss-style-grid","design-ethics-accessibility"],
+    related:["css-typography","responsive-design","swiss-style-grid","design-ethics-accessibility", "lang-emoji-process", "lang-unicode"],
     sources:[{t:"MoMA: Shigetaka Kurita, Emoji", url:"https://www.moma.org/collection/works/196070"},{t:"Google Developers Blog: An open source font system for everyone (2016)", url:"https://developers.googleblog.com/2016/10/an-open-source-font-system-for-everyone.html"},{t:"Unicode blog: Announcing the Unicode Standard, Version 8.0", url:"https://blog.unicode.org/2015/06/announcing-unicode-standard-version-80.html"}],
     checked:"2026-12"},
    {id:"period-style-study", title:"Making a period-style study", aka:["style study","pastiche","designing in the style of","retro design"], tags:["design practice","design history","ethics"],
