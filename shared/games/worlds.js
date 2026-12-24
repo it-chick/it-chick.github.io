@@ -78,5 +78,5 @@ W.snow = {ends: "homes warm", sound: "drip", snow: true, path: [["#b9cfe4", 14, 
 
 root.MapWorlds = W;
 /* which course lives where: the world suits the boss of the course (owner, 24 Dec 2026, 17:32: "my preference"), see BOSS in arcade/lesson-scenes.js. No entry = the farm; e3 = the night market */
-root.MapWorlds.of = function(track){ return {t2: "forest", t3: "forest", e2: "forest", w1: "forest", /* hedgehog, squirrel, fox, brown bear */ e4: "snow", a1: "snow", s1: "snow", t6: "snow", /* stoat, husky, long-tailed tit, wolf */ e1: "harbor", t7: "harbor", b1: "harbor", /* frog, sea otter, goose */ t4: "town", d1: "town", e5: "town", m1: "town", /* owl, cat, corgi, poodle */ t5: "workshop", t8: "workshop" /* red panda (the train driver), rabbit */}[track] || ""; };
+root.MapWorlds.of = function(track){ return {t2: "forest", t3: "forest", e2: "forest", w1: "forest", e1: "forest", /* hedgehog, squirrel, fox, brown bear, frog (a pond has lily pads, the sea has none) */ e4: "snow", a1: "snow", s1: "snow", t6: "snow", /* stoat, husky, long-tailed tit, wolf */ t7: "harbor", /* sea otter */ t4: "town", d1: "town", e5: "town", m1: "town", b1: "town", /* owl, cat, corgi, poodle, goose (her office is on land: owner, 25 Dec 2026) */ t5: "workshop", t8: "workshop" /* red panda (the train driver), rabbit */}[track] || ""; };
 })(window);

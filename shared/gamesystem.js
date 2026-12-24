@@ -69,10 +69,16 @@ function blocks(g, W, H, t){ var n = MO ? MO.n : Math.round(BLK * (W > 600 ? 1.6
 function open(ready, start, o){ o = o || {}; if (calm()){ Promise.resolve(ready).then(start, o.fail); return; } show({ready: ready, start: start, fail: o.fail, look: o.look}); }
 /* on the way to another page */
 function go(href, o){ if (calm()){ location.href = href; return; } MO = mosaic(href); show({ready: 0, leave: true, look: o && o.look, start: function(){ store("-go", String(Date.now())); setTimeout(function(){ location.href = href; }, 40); return null; }}); }
+/* the Arcade's loading screen (shared/engine.js): the same big pixels with Mugi's card in the middle; when everything is there, the card goes and the pixels melt away */
+var ARR = null;
+function loadArt(d){ var c = D.createElement("canvas"), W = root.innerWidth, H = root.innerHeight, g = c.getContext("2d"), m = MO = mosaic(location.pathname); if (!m) return; c.width = W; c.height = H; c.className = "lpx"; d.insertBefore(c, d.firstChild); d.classList.add("mos"); blocks(g, W, H, 0); if (ARR){ ARR(); ARR = null; }
+  function gone(){ if (d.parentNode) d.parentNode.removeChild(d); }
+  d.melt = function(){ d.classList.add("melt"); if (calm()) return setTimeout(gone, 60); MO = m; var t0 = 0; requestAnimationFrame(function f(now){ if (!t0) t0 = now; var k = (now - t0) / 420; if (k >= 1) return gone(); blocks(g, W, H, smooth(k) * 1.02); requestAnimationFrame(f); }); setTimeout(gone, 1500); }; }
 function arrive(){ var t = +store("-go"); if (!t) return; store("-go", null); if (Date.now() - t > 12000 || calm()) return; css(); var el = D.createElement("div"), W = root.innerWidth, H = root.innerHeight, c, g, t0 = 0, began = false; el.className = "gs in"; el.style.cssText = "background:none;transition:none"; el.innerHTML = '<canvas class="gs-px" style="opacity:1"></canvas>'; D.documentElement.appendChild(el); c = el.firstChild; g = c.getContext("2d"); c.width = W; c.height = H; MO = mosaic(location.pathname); blocks(g, W, H, 0);
+  ARR = function(){ began = true; el.remove(); };   /* the loading screen takes over */
   function out(){ if (began) return; began = true; requestAnimationFrame(function f(now){ if (!t0) t0 = now; var k = (now - t0) / 420; if (k >= 1){ el.remove(); return; } blocks(g, W, H, smooth(k) * 1.02); requestAnimationFrame(f); }); }
   if (D.readyState === "complete") setTimeout(out, 40); else root.addEventListener("load", function(){ setTimeout(out, 40); }); setTimeout(out, 1000); }
 root.addEventListener("pageshow", function(e){ if (e.persisted) [].forEach.call(D.querySelectorAll(".gs"), function(x){ x.remove(); }); });
-root.GameSystem = {html: html, paint: paint, open: open, go: go, css: css};
+root.GameSystem = {html: html, paint: paint, open: open, go: go, css: css, loadArt: loadArt};
 arrive();
 })(window);

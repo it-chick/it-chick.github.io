@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v346";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v347";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -135,7 +135,7 @@ ICA.loadAll = function(base, done, opt){
     sortUnits();
     done(failed);
     startSync();
-    if (ui){ ui.classList.add("out"); setTimeout(function(){ if (ui.parentNode) ui.parentNode.removeChild(ui); }, 260); } } }
+    if (ui) ICA.loadingDone(ui); } }
   /* all files download at once; async=false keeps them running in list order */
   files.forEach(function(f){
     var s = document.createElement("script"); s.async = false; s.src = base + f + "?v=" + ICA.dataV(f);
@@ -143,11 +143,14 @@ ICA.loadAll = function(base, done, opt){
     document.head.appendChild(s);
   });
 };
+/* Mugi stays for at least half a second, so that she never only flickers */
+ICA.loadingDone = function(ui){ setTimeout(function(){ if (ui.melt) return ui.melt(); ui.classList.add("out"); setTimeout(function(){ if (ui.parentNode) ui.parentNode.removeChild(ui); }, 260); }, ui.melt ? Math.max(0, 550 - (Date.now() - ui.since)) : 0); };
 ICA.loadingScreen = function(pixel){
   var d = document.createElement("div"); d.className = "loadscr" + (pixel ? " px" : ""); d.setAttribute("role", "status");
   d.innerHTML = '<img src="' + ICA.base + 'shared/mascot/' + (pixel ? 'pixel/mugi-px-think.webp' : 'think.webp') + '" alt="">' +
-    '<b>' + (pixel ? 'LOADING…' : 'Getting your lessons ready…') + '</b><span class="lbar"><i></i></span><span class="lc small muted"></span>';
-  document.body.appendChild(d); return d;
+    '<b>' + (pixel ? 'LOADING...' : 'Getting your lessons ready…') + '</b><span class="lbar"><i></i></span><span class="lc small muted"></span>';
+  if (pixel){ var th = document.documentElement.getAttribute("data-theme"); if (th === "dark" || th !== "light" && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) d.className += " dk"; d.innerHTML = '<div class="lcard">' + d.innerHTML + '</div>'; if (window.GameSystem && GameSystem.loadArt) GameSystem.loadArt(d); }   /* Mugi in the middle of the big pixels (owner, 25 Dec 2026) */
+  d.since = Date.now(); document.body.appendChild(d); return d;
 };
 
 /* ---------- store (one key, safe when storage is blocked) ---------- */

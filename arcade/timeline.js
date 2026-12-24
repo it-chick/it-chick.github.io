@@ -698,6 +698,7 @@ function drawTitle(now){
   if (planted) L.splice(2, 0, gute); else L.splice(lane, 0, null);
   var S = slots(4), k = RM ? 1 : .14, P2 = TT.pos;
   L.forEach(function(e, j){ var key = e ? e.id : "chick", p = P2[key] || (P2[key] = {x: S[j].x, y: S[j].y}); p.x += (S[j].x - p.x) * k; p.y += (S[j].y - p.y) * k; });
+  if (!P2.chick) P2.chick = {x: S[2].x, y: S[2].y};   /* reduced motion starts with the sign planted: without this the title never drew */
   if (planted && !P2._pl){ P2[gute.id] = {x: P2.chick.x, y: P2.chick.y}; P2._pl = 1; dust(P2.chick.x, P2.chick.y + 4); }
   if (!planted && P2._pl){ P2._pl = 0; delete P2[gute.id]; }
   [2, 1, 0].forEach(function(r){ L.forEach(function(e){ var p = P2[e ? e.id : "chick"]; if (!p || (p.y < 124 ? 2 : p.y < 172 ? 1 : 0) !== r) return;
