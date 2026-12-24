@@ -62,3 +62,7 @@ ICA.trackGroups = function(ids){
 };
 /* every track id in group order (tracks in "More" last) */
 ICA.trackOrder = function(){ var o = []; ICA.trackGroups().forEach(function(g){ o = o.concat(g.tracks); }); return o; };
+/* one short line per course, for setup and My courses (ICA.courseRow); the full description is the track's blurb. A new course needs a line here */
+ICA.SHORT = {t1:"Computers, files, staying safe online", t5:"Ask clearly, check what comes back", t6:"Networks, servers, the cloud", t2:"Websites, Python, your own app", t3:"Charts, statistics, R and SQL", t8:"How writing got into computers",
+  e5:"Sounds, words and grammar", e6:"English around the world", e3:"From the first kana to JLPT N3", w1:"Clear writing for real life", a1:"Clear speech, good conversations", d1:"Color, type, layout and images", m1:"Read, play and write a short tune",
+  s1:"Remember more, study better", e1:"English and Japanese for university", t4:"Find, read and do research", c1:"Plan a course, teach a lesson", e2:"Psychology, history, economics", e4:"Global politics, culture, migration", t7:"Technology, power and privacy", h1:"Home, food, money, mending", b1:"Decide, prepare, settle in"};

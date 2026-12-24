@@ -818,3 +818,18 @@ svg .kw{fill:#fffaf0;stroke:#7d6654;stroke-width:1} svg .kb{fill:#2e1d15} svg .k
 #settingspanel{padding-top:0}#settingspanel>.x{top:10px;margin-top:10px;z-index:3}#settingspanel>h2{position:sticky;top:-6px;border-top:6px solid var(--bg);z-index:2;background:var(--bg);margin:-74px -16px 0;padding:0 70px 0 16px;min-height:70px;display:flex;align-items:center}#settingspanel .sset,#settingspanel .setcard{scroll-margin-top:68px}
 #settingspanel .setcard .two .btn{padding-inline:6px}
 @media (prefers-reduced-motion:reduce){.sset>summary svg{transition:none}}
+/* course rows: setup and My courses (ICA.courseRow) */
+.sgrp{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:4px 0 -4px}
+.slist{display:grid;gap:8px;align-items:start}
+.str2{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 12px;align-items:center;width:100%;min-height:58px;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:7px 12px 7px 9px;cursor:pointer}
+.str2 .cic{width:42px;height:42px}.str2 b{display:block;font-family:var(--display);font-size:1em;line-height:1.25}.str2 small{display:block;font-size:.8em;color:var(--soft);line-height:1.35}
+.scard{display:grid;grid-template-columns:minmax(0,1fr) 42px;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+.scard:has(.str2[aria-pressed="true"]){border-color:var(--lupine);background:var(--lupTint)}
+.scard .str2{border:0;border-radius:0;background:none;padding:7px 4px 7px 8px;gap:0 8px}.scard .str2 .cic{width:38px;height:38px;margin:0}
+.smore{display:grid;place-items:center;font:inherit;color:var(--lupine);background:none;border:0;padding:0;cursor:pointer}.smore svg{width:18px;height:18px;transition:transform .15s}.smore[aria-expanded="true"] svg{transform:rotate(180deg)}
+.scard .str2:focus-visible,.smore:focus-visible{outline-offset:-4px}.smore:focus-visible{outline:3px solid var(--lupine);border-radius:12px}
+.sabout{grid-column:1/-1;padding:2px 14px 13px 54px;font-size:.88em;line-height:1.5;color:var(--soft)}.sabout[hidden]{display:none}.sabout p{margin:0 0 5px}.sabout p:last-child{margin:0}.sabout b{color:var(--ink)}
+.str2 .ck{width:24px;height:24px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;font-size:14px;font-weight:700;color:var(--bg)}.str2[aria-pressed="true"] .ck{background:var(--lupine);border-color:var(--lupine)}
+#coursepanel{padding-top:0}#coursepanel>.x{top:10px;margin-top:10px;z-index:3}#coursepanel>h2{position:sticky;top:-6px;border-top:6px solid var(--bg);z-index:2;background:var(--bg);margin:-74px -16px 0;padding:0 70px 0 16px;min-height:70px;display:flex;align-items:center}
+#coursepanel .cdone{position:sticky;bottom:calc(-24px - env(safe-area-inset-bottom,0px));background:var(--bg);margin:0 -16px;padding:10px 16px calc(14px + env(safe-area-inset-bottom,0px));border-top:1.5px solid var(--line);z-index:2;display:grid}#coursepanel .cdone .btn{justify-content:center;min-height:48px}
+.addcourse{justify-content:center;text-align:center;min-height:44px}.addcourse[aria-pressed="true"]{background:var(--lupTint);border-color:var(--lupine)}

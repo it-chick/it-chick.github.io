@@ -8,8 +8,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IT CHICK Academy">
 <meta property="og:title" content="Courses · IT CHICK Academy">
-<meta property="og:description" content="A cozy study desk for learning from zero: computers, coding and data, Japanese and English, with hands-on labs, games and a library of textbooks.">
-<meta property="og:image" content="https://it-chick.academy/shared/brand/og-3.png">
+<meta property="og:description" content="Start from scratch in tech, languages, world affairs and everyday skills, with hands-on labs and games. Learn at your own pace.">
+<meta property="og:image" content="https://it-chick.academy/shared/brand/og-4.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,9 +23,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/style.css?v=11d4a8b1">
-<script src="../shared/catalog.js?v=2c42c13d"></script>
-<script src="../shared/engine.js?v=76628a88"></script>
+<link rel="stylesheet" href="../shared/style.css?v=b2489d9e">
+<script src="../shared/catalog.js?v=39623031"></script>
+<script src="../shared/engine.js?v=3d21ea1c"></script>
 <script src="../shared/icons.js?v=46e8da7b"></script>
 <script src="../shared/music.js?v=88056df2"></script>
 <script src="../shared/score.js?v=1df73f9d"></script>
@@ -105,10 +105,10 @@ function lessonIndex(l){ var ls = ICA.unitLessons(l.unit); return ls.indexOf(l);
 /* ---------- track list ---------- */
 function home(){
   setTitle("Courses");
-  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Courses</div><h1>Your courses</h1><p class="muted">Most lessons have five parts: Learn, Try, Apply, Check and Read. The reading is from free textbooks.</p></div>';
+  var st = ICA.load(), chosen = st.tracks, h = '<div class="stack"><div><div class="eyebrow">Courses</div><h1>Your courses</h1><p class="muted">Most lessons have five parts: Learn, Try, Apply, Check and Read. The reading is from free textbooks.</p></div><div class="row"><button type="button" class="btn" id="chcourses">Change my courses</button></div>';
   var ids = Object.keys(ICA.tracks).sort(function(a,b){ return ICA.tracks[a].n - ICA.tracks[b].n; });
   var mine = ids.filter(function(id){ return chosen.indexOf(id) > -1; }), rest = ids.filter(function(id){ return chosen.indexOf(id) < 0; });
-  if (!mine.length) h += '<div class="card">You haven’t chosen any courses yet. Every course is listed below, and you can choose yours on the sticky note on the desk.</div>';
+  if (!mine.length) h += '<div class="card">You haven’t chosen any courses yet. Every course is listed below. Tap <b>Change my courses</b> to choose yours.</div>';
   function trackTile(id, compact){
     var t = ICA.tracks[id], units = ICA.units.filter(function(u){ return u.track === id; });
     var done = 0, total = 0; units.forEach(function(u){ if (u.optional) return; var p = ICA.unitProgress(u.id); done += p.done; total += p.total; });
@@ -120,6 +120,7 @@ function home(){
   var grouped = ICA.trackGroups(rest).map(function(g){ return '<h3 class="tgrp">'+esc(g.label)+'</h3>'+g.tracks.map(trackTile).join(""); }).join("");
   if (grouped) h += '<h2>'+(mine.length ? "Other courses" : "All courses")+'</h2><div class="stack tgrps">'+grouped+'</div>';
   app.innerHTML = h + '</div>';
+  document.getElementById("chcourses").onclick = function(){ ICA.courseSheet(home); };
   /* track tiles in "Your tracks" have a ★ pin next to them */
   function pinned(id){ return pinsOf(st).indexOf(id) > -1; }
   function myTile(id){ var t = ICA.tracks[id], on = pinned(id);
@@ -172,7 +173,7 @@ app.addEventListener("click", function(e){
 function track(id){
   var t = trackOf(id); setTitle(t.name);
   var units = ICA.units.filter(function(u){ return u.track === id; });
-  var h = '<div class="stack"><a href="#" class="small">← All courses</a><div><h1>'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div>';
+  var h = '<div class="stack"><a href="#" class="small">← All courses</a><div><h1>'+esc(t.name)+'</h1><p class="muted">'+esc(t.blurb)+'</p><p class="small muted" style="margin-top:6px"><b>Built from:</b> '+esc(t.basis)+'</p></div><div class="row"><button type="button" class="btn small addcourse" id="addcourse"></button></div>';
   if (id === "e3" && storyList().length) h += '<a class="tile storytile" href="#story"><span class="ic" aria-hidden="true"><img src="../shared/cast/cat/smug.webp" alt="" width="34" style="width:34px;height:auto"></span><span class="tx"><span class="tt">Kamome House: the story so far</span><span class="st">One short, optional episode per unit, written by Mugi. '+storyList().filter(function(e){ return storyRead(e.unit); }).length+' of '+storyList().length+' read.</span></span></a>';
   if (id === "e3" && window.JLAB_COUNT !== 0) h += '<a class="tile" href="../labs/jlpt.html">'+ICA.cic("lab-jlpt", "ic")+'<span class="tx"><span class="tt">JLPT Practice Room</span><span class="st">Short practice tests in the JLPT format (N5–N3), with explanations. In the Labs.</span></span></a>';
   if (id === "t2") h += '<a class="tile" href="../labs/chick.html">'+ICA.cic("lab-chick", "ic")+'<span class="tx"><span class="tt">Chick Code</span><span class="st">New to code? Watch each idea run, one line at a time, then try it yourself by guiding the IT Chick. From arrow buttons to typed Python. In the Labs.</span></span></a>';
@@ -185,6 +186,9 @@ function track(id){
     h += '<h2>Capstone project</h2><a class="tile" href="#'+cap.id+'">'+(cs.done ? '<span class="ic" aria-hidden="true">🏆</span>' : ICA.cic(id, "ic"))+'<span class="tx"><span class="tt">'+esc(cap.title)+'</span><span class="st">'+esc(cap.blurb)+'</span><span class="st">'+(cs.done ? "finished" : cdone ? cdone+" of "+cap.stages.length+" stages done" : "best after "+capAfter(cap))+'</span></span>'+(cs.done ? '<span class="chip done">✓ Done</span>' : '')+'</a>'; }
   h += '</div>';
   app.innerHTML = h;
+  /* on or off "My courses", right on the course's own page */
+  var ab = document.getElementById("addcourse"), drawAdd = function(on){ ab.setAttribute("aria-pressed", on); ab.textContent = on ? "✓ In my courses" : "+ Add to my courses"; };
+  drawAdd(ICA.load().tracks.indexOf(id) > -1); ab.onclick = function(){ drawAdd(ICA.toggleCourse(id)); };
 }
 /* ---------- placement tests (Pass 28): start where you are ----------
    Built from each unit's checkpoint questions, easy units first. Language tracks get a longer exam (24 questions:
@@ -912,6 +916,7 @@ function show(){
   window.scrollTo(0, 0);
 }
 bar = ICA.topbar("Courses");
+ICA.coursesHere = function(){ var h = location.hash.slice(1); if (!h) home(); else if (ICA.tracks[h]) track(h); };   /* Settings may open My courses on this page */
 /* a link without "#" (some apps drop or encode it): ?go=h1u11-l3, or ...%23h1u11-l3 */
 if (location.hash.length < 2){ var goM = /(?:[?&]go=|%23)([a-z0-9-]+)/.exec(location.search); if (goM) history.replaceState(null, "", location.pathname + "#" + goM[1]); }
 ICA.loadPart("../", ["books", "audio-listen", "listen-credits", "capstones"], function(failed){

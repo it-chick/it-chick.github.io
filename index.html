@@ -11,23 +11,23 @@
 <meta name="apple-mobile-web-app-title" content="IT CHICK">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="description" content="A cozy study desk for learning from zero: computers, coding and data, Japanese and English, with hands-on labs, games and a library of textbooks.">
+<meta name="description" content="Start from scratch in tech, languages, world affairs and everyday skills, with hands-on labs and games. Learn at your own pace.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="IT CHICK Academy">
 <meta property="og:title" content="IT CHICK Academy">
-<meta property="og:description" content="A cozy study desk for learning from zero: computers, coding and data, Japanese and English, with hands-on labs, games and a library of textbooks.">
+<meta property="og:description" content="Start from scratch in tech, languages, world affairs and everyday skills, with hands-on labs and games. Learn at your own pace.">
 <meta property="og:url" content="https://it-chick.academy/">
-<meta property="og:image" content="https://it-chick.academy/shared/brand/og-3.png">
+<meta property="og:image" content="https://it-chick.academy/shared/brand/og-4.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The IT CHICK Academy logo on a study desk. A sticky note lists subjects to explore: computers, code and data; society and world affairs; Japanese and English; study skills. A pinned card lists ways to learn: hands-on labs, arcade games and free textbooks. Mugi smiles beside them.">
+<meta property="og:image:alt" content="The IT CHICK Academy logo on a study desk, with the words Free lessons for the modern world. Beside it: a purple game system showing a collie and two chicks, a small coding puzzle with a chick below a schoolhouse, six icons (computer, Japanese, world, design, music, yarn), and Mugi smiling.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="shared/style.css?v=11d4a8b1">
-<script src="shared/catalog.js?v=2c42c13d"></script>
-<script src="shared/engine.js?v=76628a88"></script>
+<link rel="stylesheet" href="shared/style.css?v=b2489d9e">
+<script src="shared/catalog.js?v=39623031"></script>
+<script src="shared/engine.js?v=3d21ea1c"></script>
 <script src="shared/icons.js?v=46e8da7b"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=21bba96d"></script>
@@ -98,7 +98,10 @@
   .tag{font-size:14.5px}.tag small{font-size:13px}
   .drawer{padding:16px 10px;gap:6px;align-content:center;align-items:center}.drawer .dl{display:none}
   .mini{gap:8px}.mini .ic{width:78px;height:78px;border-radius:20px}.mini .ic svg{transform:scale(1.18)}.mini span:last-child{font-size:16px}.mini small{font-size:13.5px}
-  .kamband:not([hidden]){grid-column:1/-1;grid-row:3;padding:8px 18px 8px 10px}.kamband b{font-size:18px}.kamband small{font-size:14.5px}
+  /* with Kamome House on the desk: a lower room, then the note and the game system, then the postcard, all in the left column.
+     Four rows let the two columns end their parts at different heights */
+  .desk.haskam{gap:18px 24px;grid-template-rows:auto auto auto auto}
+  .desk.haskam .today{grid-row:1;min-height:212px;padding-top:28px}.desk.haskam .nbook{grid-column:2;grid-row:1/span 2}.desk.haskam .row2{grid-column:1;grid-row:2/span 2}.desk.haskam .drawer{grid-column:2;grid-row:3/span 2}.desk.haskam .pcard{grid-column:1;grid-row:4;margin:6px 4px 2px}
 }
 @media (prefers-reduced-motion:reduce){.sticky,.console,.mini .ic{transition:none}}
 /* ---------- setup: meet Mugi, pick courses, choose where to start ---------- */
@@ -158,7 +161,6 @@
 .ssay p{position:relative;margin:0 0 0 4px;background:var(--panel);border:1.5px solid var(--line);border-radius:16px;padding:9px 13px}
 .ssay p:before{left:-7.5px;top:50%;margin-top:-6px}
 .ssay.up{flex-direction:column}.ssay.up p{margin:6px 0 0;text-align:center}.ssay.up p:before{left:50%;top:-7.5px;margin:0 0 0 -6px;transform:rotate(135deg)}
-.sgrp{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:4px 0 -4px}
 .spaths{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin:4px 0 2px}
 .sopt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer}
 .sopt .rd{grid-column:1;grid-row:1/span 2;width:20px;height:20px;border-radius:50%;border:2px solid var(--line)}
@@ -176,16 +178,7 @@
 .sgoal2[aria-pressed="true"] .ck,.str2[aria-pressed="true"] .ck{background:var(--lupine);border-color:var(--lupine)}
 .sgoals{align-items:start}.sgoal2 .gin{display:grid;gap:3px;width:100%;margin-top:1px;padding-top:7px;border-top:1px solid color-mix(in srgb,var(--lupine) 35%,transparent);font-size:.84em;line-height:1.35;text-align:left}
 .sgoal2 .gin>span{position:relative;padding-left:14px}.sgoal2 .gin>span:before{content:"";position:absolute;left:2px;top:.48em;width:6px;height:6px;border-radius:50%;background:var(--lupine)}
-.slist{display:grid;gap:8px;align-items:start}
-.str2{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 12px;align-items:center;width:100%;min-height:58px;text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1.5px solid var(--line);border-radius:14px;padding:7px 12px 7px 9px;cursor:pointer}
-.str2 .cic{width:42px;height:42px}.str2 b{display:block;font-family:var(--display);font-size:1em;line-height:1.25}.str2 small{display:block;font-size:.8em;color:var(--soft);line-height:1.35}
 .sgoal2:focus-visible,.str2:focus-visible{outline:3px solid var(--lupine);outline-offset:2px}
-.scard{display:grid;grid-template-columns:minmax(0,1fr) 42px;background:var(--panel);border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
-.scard:has(.str2[aria-pressed="true"]){border-color:var(--lupine);background:var(--lupTint)}
-.scard .str2{border:0;border-radius:0;background:none;padding:7px 4px 7px 8px;gap:0 8px}.scard .str2 .cic{width:38px;height:38px;margin:0}
-.smore{display:grid;place-items:center;font:inherit;color:var(--lupine);background:none;border:0;padding:0;cursor:pointer}.smore svg{width:18px;height:18px;transition:transform .15s}.smore[aria-expanded="true"] svg{transform:rotate(180deg)}
-.scard .str2:focus-visible,.smore:focus-visible{outline-offset:-4px}.smore:focus-visible{outline:3px solid var(--lupine);border-radius:12px}
-.sabout{grid-column:1/-1;padding:2px 14px 13px 54px;font-size:.88em;line-height:1.5;color:var(--soft)}.sabout[hidden]{display:none}.sabout p{margin:0 0 5px}.sabout p:last-child{margin:0}.sabout b{color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.smore svg{transition:none}}
 .sall{justify-self:center;align-self:center}
 @media (max-width:759px) and (max-height:700px){.sgoals{gap:8px}.sgoal2{min-height:92px;padding:8px 6px;gap:4px}.sgoal2 .cic{width:36px;height:36px}.sgoal2 b{font-size:.94em}.str2{min-height:52px;padding-top:5px;padding-bottom:5px}.str2 small{font-size:.76em}}
@@ -217,7 +210,13 @@
 .ptrack summary .bar{grid-column:1/-1}
 .ptrack summary::-webkit-details-marker{display:none}.ptrack .chev{display:inline-block;transition:transform .15s;color:var(--soft)}.ptrack[open] .chev{transform:rotate(90deg)}
 .setlist .seg3 button{min-height:40px}
-.kamband{display:flex;align-items:center;gap:12px;background:#fffaf2;border-radius:10px;padding:8px 14px 8px 8px;text-decoration:none;color:#2e1d15;box-shadow:0 5px 0 rgba(0,0,0,.25)}.kamband img{width:110px;height:auto;flex:none}.kamband span{display:grid;gap:2px;min-width:0;font-size:13px;line-height:1.35}.kamband b{font-family:var(--display);font-size:16px;color:#a24a28}.kamband small{color:#6b5444}.kamband .go{margin-left:auto;font-size:20px;color:#a24a28}.kamband:hover,.kamband:focus-visible{background:#fff3e2}
+/* Kamome House (only with Japanese as a course): a taped postcard under the note and the game system */
+.pcard{position:relative;display:flex;align-items:center;justify-content:center;gap:16px;margin:8px 4px 2px;padding:12px 16px 10px 12px;background:#fffdf8;border:1px solid #e2d4bf;border-radius:5px;box-shadow:0 6px 10px -3px rgba(0,0,0,.45);transform:rotate(-1.2deg);text-decoration:none;color:#2e1d15;text-align:center;line-height:1.3;transition:transform .15s}.pcard[hidden]{display:none}
+.pcard:hover{transform:rotate(-.3deg) translateY(-2px)}.pcard:before{content:"";position:absolute;left:50%;top:-10px;width:78px;height:18px;margin-left:-39px;background:rgba(134,178,160,.85);transform:rotate(2deg)}
+.pcard>span{min-width:0}.pcard img{width:118px;height:auto;flex:none}.pcard b{display:block;font-family:var(--display);font-size:18px;color:#a24a28}.pcard small{display:block;text-wrap:balance;font-size:14.5px;color:#1f5a5c;font-weight:700}
+@media (max-width:379px){.pcard{gap:10px;padding-inline:8px}.pcard img{width:92px}.pcard b{font-size:16.5px;white-space:nowrap}.pcard small{font-size:13.5px}}
+.chcourse{justify-self:start;align-self:end;margin-top:10px;font:inherit;font-size:.92em;font-weight:700;color:#1f5a5c;background:#fffaf2;border:1.5px solid #cdb99c;border-radius:10px;padding:7px 12px;min-height:38px;line-height:1.2;text-align:center;cursor:pointer}.chcourse:hover{background:#eef4f0}
+@media (prefers-reduced-motion:reduce){.pcard{transition:none}}
 .prow{display:block;color:inherit;text-decoration:none;border-radius:8px;padding:4px 6px;margin:0 -6px}.prow:hover,.prow:focus-visible{background:var(--panel2)}
 </style>
 </head>
@@ -230,11 +229,11 @@
   <section class="today" id="today" aria-live="polite"></section>
   <div class="desk" id="desk" role="region" aria-label="Your desk">
     <div class="nbook" id="spread"></div>
-    <a class="kamband" id="kamomemini" href="quests/index.html#story" hidden><img src="shared/cast/kamome-logo.webp" alt="" width="120"><span><b>Kamome House</b><small>The story that goes with your Japanese lessons</small></span><span class="go" aria-hidden="true">→</span></a>
     <div class="row2">
       <button class="sticky" id="notebtn" aria-label="Your progress: courses, lessons and stats"></button>
       <a class="obj" href="arcade/index.html" aria-label="Arcade, practice games"><span class="console" id="device" aria-hidden="true"><span class="dpad"></span><span class="cscreen" id="cscreen">▶ PLAY</span><span class="abtn"><i></i><i></i></span></span><span class="tag">Arcade<small>practice games</small></span></a>
     </div>
+    <a class="pcard" id="kamomemini" href="quests/index.html#story" hidden><img src="shared/cast/kamome-logo.webp" alt=""><span><b>Kamome House</b><small>A story that grows with your Japanese →</small></span></a>
     <nav class="drawer" aria-label="More on your desk"><span class="dl">More on your desk</span>
       <a class="mini" href="quests/index.html"><span class="ic" aria-hidden="true"><svg width="46" height="42" viewBox="0 0 34 30"><rect x="3" y="18" width="28" height="7" rx="1.5" fill="#6f9a8a"/><rect x="5" y="11" width="25" height="7" rx="1.5" fill="#d98a5f"/><rect x="2" y="4" width="27" height="7" rx="1.5" fill="#e9c46a"/><path d="M6 7.5h10M9 14.5h12M7 21.5h14" stroke="#3b2419" stroke-width="1.2" opacity=".5"/></svg></span><span>Courses<small>see them all</small></span></a>
       <a class="mini" href="labs/index.html"><span class="ic" aria-hidden="true"><svg width="48" height="42" viewBox="0 0 34 30"><rect x="3" y="2" width="28" height="15" rx="2" fill="#2a2f3c" stroke="#9ea3ae" stroke-width="2"/><path d="M7 6h10M7 9h15M7 12h7" stroke="#7cc4c2" stroke-width="1.6"/><rect x="1" y="18" width="32" height="10" rx="2" fill="#c9ccd4"/><path d="M5 21h24M5 24h24" stroke="#8e929d" stroke-width="2" stroke-dasharray="2 1"/></svg></span><span>Labs<small>hands-on</small></span></a>
@@ -265,7 +264,7 @@ function refreshDesk(){
   var cdone = cl.filter(function(k){ return (st.lessons[k] || {}).done; }).length;
   $("#notebtn").innerHTML = '<b>Progress</b><span class="st"><span>Lessons done</span><span>'+done+'</span></span>'+(cl.length ? '<span class="st"><span>This course</span><span>'+cdone+' / '+cl.length+'</span></span>' : '')+'<span class="st"><span>Streak</span><span>'+(streak ? streak+' day'+(streak === 1 ? '' : 's') : '–')+'</span></span><span class="st"><span>Courses</span><span>'+(mine.length || 'pick')+'</span></span><small>tap for details</small>';
   $("#cscreen").innerHTML = due ? due+"<br>DUE" : "▶ PLAY";
-  var km = $("#kamomemini"); if (km) km.hidden = mine.indexOf("e3") < 0;
+  var km = $("#kamomemini"); if (km){ km.hidden = mine.indexOf("e3") < 0; $("#desk").classList.toggle("haskam", !km.hidden); }
   today(st, due);
 }
 /* ---------- Today: Mugi's line and the Courses notebook ---------- */
@@ -306,19 +305,16 @@ function today(st, due){
   var left = all.length - from - shown.length;
   sp.innerHTML = '<div class="pg"><h3>Up next</h3><span class="mt">'+esc(tr.name)+'</span><span class="mt">Unit '+u.n+' · '+esc(u.title)+'</span><span class="lt">'+esc(l.title)+'</span>'+
     '<a class="cta" href="quests/index.html#'+l.id+'">'+(nx.resume ? "Continue" : "Start")+' →</a>'+
-    '<span class="ubar" role="img" aria-label="'+udone+' of '+all.length+' lessons done in this unit"><i style="width:'+Math.round(100 * udone / Math.max(1, all.length))+'%"></i></span><span class="mt ucount">'+udone+' of '+all.length+' lessons done</span></div>'+
+    '<span class="ubar" role="img" aria-label="'+udone+' of '+all.length+' lessons done in this unit"><i style="width:'+Math.round(100 * udone / Math.max(1, all.length))+'%"></i></span><span class="mt ucount">'+udone+' of '+all.length+' lessons done</span><button type="button" class="chcourse" id="chcourse">Change my courses</button></div>'+
     '<div class="pg"><h3>This unit</h3><ul class="chk">'+list+(left > 0 ? '<li class="more">+ '+left+' more</li>' : '')+'</ul><a class="all" href="quests/index.html">All courses →</a></div>';
   var ot = $("#othertrack"); if (ot) ot.onclick = welcome;
+  $("#chcourse").onclick = function(){ ICA.courseSheet(refreshDesk); };
 }
 
 /* ---------- Setup: meet Mugi, pick courses, choose where to start (first visit, or from Settings) ---------- */
 /* tracks grouped by subject: the groups and their order come from data/tracks.js (ICA.GROUPS, ICA.trackGroups) */
 function groupOf(id){ return ICA.groupOf(id).label; }
 /* the goal step: each goal ticks its courses, in the suggested order (owner, 10 Dec 2026) */
-/* one short line per course for setup; the full description is on the course's own page */
-var SHORT = {t1:"Computers, files, staying safe online", t5:"Ask clearly, check what comes back", t6:"Networks, servers, the cloud", t2:"Websites, Python, your own app", t3:"Charts, statistics, R and SQL", t8:"How writing got into computers",
-  e5:"Sounds, words and grammar", e6:"English around the world", e3:"From the first kana to JLPT N3", w1:"Clear writing for real life", a1:"Clear speech, good conversations", d1:"Color, type, layout and images", m1:"Read, play and write a short tune",
-  s1:"Remember more, study better", e1:"English and Japanese for university", t4:"Find, read and do research", c1:"Plan a course, teach a lesson", e2:"Psychology, history, economics", e4:"Global politics, culture, migration", t7:"Technology, power and privacy", h1:"Home, food, money, mending", b1:"Decide, prepare, settle in"};
 var GOALICON = {computers:"t1", world:"e2", japanese:"e3", confident:"a1", uni:"e1", teach:"c1", make:"d1", life:"h1"};
 var GOALS = [
   {id:"computers", label:"Be at home with computers", tracks:["t1","t5","t6","t3","t2","t8"]},
@@ -375,11 +371,7 @@ function setup(){
         '<p class="small muted" style="margin:0;text-align:center">Next, you can add or remove any course.</p>';
       next = '<span class="rt">'+(goals.length ? '<button class="ghost" data-s="gskip">Skip</button><button class="btn primary" data-s="next">Continue →</button>' : '<button class="btn primary" data-s="gskip">Skip →</button>')+'</span>';
     } else if (step === 3){
-      /* the short line shows at once; the arrow opens the full description in place */
-      var row = function(id){ var t = ICA.tracks[id], on = picks.indexOf(id) > -1, op = !!about[id], notes = GOALS.filter(function(g){ return g.note && g.tracks.indexOf(id) > -1; });
-        return '<div class="scard"><button class="str2" data-t="'+id+'" aria-pressed="'+on+'">'+ICA.cic(id)+'<span><b>'+esc(t.name)+'</b><small>'+esc(SHORT[id] || "")+'</small></span><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span></button>'+
-          '<button class="smore" data-about="'+id+'" aria-expanded="'+op+'" aria-controls="ab-'+id+'" aria-label="About '+esc(t.name)+'"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5l5 5 5-5"/></svg></button>'+
-          '<div class="sabout" id="ab-'+id+'"'+(op ? '' : ' hidden')+'><p>'+esc(t.blurb)+'</p>'+notes.map(function(g){ return '<p>'+esc(g.note)+'</p>'; }).join("")+(t.tip ? '<p><i>'+esc(t.tip)+'</i></p>' : '')+'<p><b>'+trackStats(id).units+' units</b></p></div></div>'; };
+      var row = function(id){ return ICA.courseRow(id, picks.indexOf(id) > -1, !!about[id], GOALS.filter(function(g){ return g.note && g.tracks.indexOf(id) > -1; }).map(function(g){ return g.note; })); };
       var ids = trackIds().filter(hasUnits), fit = [];
       /* with a goal: only its courses (and any chosen before); the rest are one tap away */
       goals.forEach(function(o){ goalTracks(GOALS.filter(function(g){ return g.id === o; })[0]).forEach(function(t){ if (fit.indexOf(t) < 0) fit.push(t); }); });
@@ -465,14 +457,6 @@ function setupWithIntro(){
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
   ["shared/arcadefx.js?v=790729b7", "shared/chickpix.js?v=e4fbe962", "shared/intro.js?v=6b10cb03"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
-function trackPicker(){
-  var st = ICA.load();
-  return '<div class="trackpick">'+ICA.trackOrder().map(function(id){ var t = ICA.tracks[id], ready = hasUnits(id); return '<label><input type="checkbox" data-track="'+id+'"'+(st.tracks.indexOf(id) > -1 ? " checked" : "")+(ready ? "" : " disabled")+'><span><b>'+ICA.cic(id)+' '+esc(t.name)+'</b>'+(groupOf(id) ? ' <span class="chip">'+esc(groupOf(id))+'</span>' : '')+'<br><span class="small muted">'+esc(t.blurb)+'</span></span></label>'; }).join("")+'</div>';
-}
-function saveTracks(sh){
-  var st = ICA.load(); st.tracks = ICA.$$("[data-track]", sh).filter(function(i){ return i.checked; }).map(function(i){ return i.getAttribute("data-track"); }); ICA.save();
-}
-
 /* ---------- Progress: tracks, lessons done, bars and stats (no settings) ---------- */
 function progressSheet(){
   var st = ICA.load(), reps = st.reports.slice().reverse();
@@ -491,12 +475,12 @@ function progressSheet(){
   function stat(n, l){ return '<div class="pstat"><b>'+n+'</b><span>'+l+'</span></div>'; }
   ICA.sheet('<div class="eyebrow">Progress</div><h2>How you’re doing</h2>'+
     '<div class="pstats">'+stat(doneAll+'<small>/'+totalAll+'</small>', 'lessons done')+stat(inReview, 'flashcards in review')+stat(known, 'cards known well')+stat(due, 'cards due now')+(kl ? stat(kl, 'Kanji Lab cards') : '')+'</div>'+
-    '<h3>Courses</h3><p class="small muted">Tap a unit to open it.</p><div class="stack" style="gap:8px">'+tracks+'</div><a class="btn small" href="quests/index.html">All courses →</a>'+
-    '<details><summary><b>Choose my courses</b></summary><div style="margin-top:8px">'+trackPicker()+'</div></details>'+
+    '<div class="spread"><h3>Courses</h3><button class="btn small" id="pickcourses">Change my courses</button></div><p class="small muted">Tap a unit to open it.</p><div class="stack" style="gap:8px">'+tracks+'</div><a class="btn small" href="quests/index.html">All courses →</a>'+
+    
     '<h3>Mistake notes</h3>'+(reps.length ? '<p class="small muted">Notes you saved with “Report a mistake”. Copy them to send to whoever maintains the academy.</p><ul class="notes small">'+reps.map(function(r){ return '<li><b>'+esc(r.where)+'</b>: '+esc(r.note)+' <span class="muted">('+new Date(r.ts).toLocaleDateString()+')</span></li>'; }).join("")+'</ul><div class="row"><button class="btn small" id="copyrep">Copy all notes</button><button class="btn small ghost" id="clearrep">Clear notes</button></div><div id="clearconfirm"></div>' : '<p class="small muted">No notes yet. Every lesson and Codex entry has a “Report a mistake” link.</p>')+
     '<div class="row"><button class="btn small ghost" id="gosettings">'+ICA.cic("ui-gear", "bare")+' Settings and backup</button></div>', function(sh){
     sh.setAttribute("aria-label", "Progress"); sh.id = "progresspanel";
-    sh.addEventListener("change", function(e){ if (e.target.closest("[data-track]")){ saveTracks(sh); refreshDesk(); } });
+    sh.querySelector("#pickcourses").onclick = function(){ ICA.courseSheet(refreshDesk, progressSheet); };
     var cr = sh.querySelector("#copyrep"); if (cr) cr.onclick = function(){ ICA.copy(st.reports.map(function(r){ return "• "+r.where+": "+r.note+" ("+new Date(r.ts).toISOString().slice(0,10)+")"; }).join("\n"), function(ok){ ICA.toast(ok ? "Copied" : "Couldn’t copy. Select the notes and copy them yourself."); }); };
     var cl = sh.querySelector("#clearrep"); if (cl) cl.onclick = function(){ sh.querySelector("#clearconfirm").innerHTML = '<div class="card row"><span>Delete all '+st.reports.length+' notes?</span><button class="btn small primary" id="yesclear">Delete</button></div>'; sh.querySelector("#yesclear").onclick = function(){ st.reports = []; ICA.save(); progressSheet(); }; };
     sh.querySelector("#gosettings").onclick = settingsSheet;
@@ -512,7 +496,9 @@ document.getElementById("settingsbtn").addEventListener("click", settingsSheet);
 ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
   refreshDesk();
   var st = ICA.load(), up = nextLesson(st); if (up) ICA.soon(up.l.unit);   /* the lesson behind the Start button */
-  if (location.hash === "#setup" || (!st.welcomed && !st.last && !Object.keys(st.lessons).length)){ if (location.hash) history.replaceState(null, "", location.pathname); setupWithIntro(); }
+  ICA.coursesHere = refreshDesk;   /* Settings may open My courses on this page */
+  if (location.hash === "#courses" && st.welcomed){ history.replaceState(null, "", location.pathname); ICA.courseSheet(refreshDesk); }
+  else if (location.hash === "#setup" || (!st.welcomed && !st.last && !Object.keys(st.lessons).length)){ if (location.hash) history.replaceState(null, "", location.pathname); setupWithIntro(); }
 });
 })();
 </script>

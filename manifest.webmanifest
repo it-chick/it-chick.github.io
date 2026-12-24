@@ -1,7 +1,7 @@
 {
  "name": "IT CHICK Academy",
  "short_name": "IT CHICK",
- "description": "A cozy study desk for learning from zero: computers, coding and data, Japanese and English, with hands-on labs, games and a library of textbooks.",
+ "description": "Start from scratch in tech, languages, world affairs and everyday skills, with hands-on labs and games. Learn at your own pace.",
  "start_url": "./",
  "scope": "./",
  "id": "it-chick-academy",

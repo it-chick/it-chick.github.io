@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v341";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v342";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -496,7 +496,9 @@ ICA.mugi = function(mood, html, opt){
 /* the first thing in a lab with challenges: one big button to the next unsolved one */
 ICA.labStart = function(list, st){ var n = list.filter(function(c){ return st[c.id] && st[c.id].done; }).length, next = list.filter(function(c){ return !(st[c.id] && st[c.id].done); })[0]; return (next ? '<a class="btn primary labgo" href="#'+next.id+'">'+(n ? "Continue: " : "Start here: ")+ICA.esc(next.title)+' →</a>' : '<div class="card"><b>You solved them all! 🎉</b> Open any of them again below.</div>')+'<p class="labcount">'+(n ? '<b>'+n+' of '+list.length+'</b> solved' : list.length+' short challenges')+'</p>'; };
 ICA.toast = function(msg){
-  var t = ICA.$(".toast"); if (!t){ t = document.createElement("div"); t.className = "toast"; t.setAttribute("role","status"); document.body.appendChild(t); }
+  var t = ICA.$(".toast"); if (!t){ t = document.createElement("div"); t.className = "toast"; t.setAttribute("role","status"); }
+  /* an open sheet is a <dialog> in the browser's top layer: a message outside it would be hidden behind it */
+  var host = document.querySelector("dialog.sheetbg[open]") || document.body; if (t.parentNode !== host) host.appendChild(t);
   t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function(){ t.hidden = true; }, 2200);
 };
 var lastFocus = null, sheetN = 0;
@@ -655,6 +657,36 @@ ICA.offline = (function(){
   return {sync:sync, remove:remove, draw:draw, pref:pref};
 })();
 
+/* ---------- My courses: one row per course (also in setup), and the sheet that adds and removes courses ---------- */
+/* the short line shows at once; the arrow opens the full description in place */
+ICA.courseRow = function(id, on, open, notes){
+  var t = ICA.tracks[id], esc = ICA.esc, n = ICA.units.filter(function(u){ return u.track === id; }).length;
+  return '<div class="scard"><button type="button" class="str2" data-t="'+id+'" aria-pressed="'+!!on+'">'+ICA.cic(id)+'<span><b>'+esc(t.name)+'</b><small>'+esc((ICA.SHORT || {})[id] || "")+'</small></span><span class="ck" aria-hidden="true">'+(on ? "✓" : "")+'</span></button>'+
+    '<button type="button" class="smore" data-about="'+id+'" aria-expanded="'+!!open+'" aria-controls="ab-'+id+'" aria-label="About '+esc(t.name)+'"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5l5 5 5-5"/></svg></button>'+
+    '<div class="sabout" id="ab-'+id+'"'+(open ? '' : ' hidden')+'><p>'+esc(t.blurb)+'</p>'+(notes || []).map(function(x){ return '<p>'+esc(x)+'</p>'; }).join("")+(t.tip ? '<p><i>'+esc(t.tip)+'</i></p>' : '')+'<p><b>'+n+' units</b></p></div></div>';
+};
+/* add or remove a course; the last one stays. Lesson progress is never touched. Returns true when it is now on the list */
+ICA.toggleCourse = function(id){
+  var st = ICA.load(), i = st.tracks.indexOf(id);
+  if (i > -1){ if (st.tracks.length < 2){ ICA.toast("Keep at least one course"); return true; } st.tracks.splice(i, 1); } else st.tracks.push(id);
+  ICA.save(); return i < 0;
+};
+/* after: called when the sheet's changes should show on the page · back: what opens when it closes with Done (optional) */
+ICA.courseSheet = function(after, back){
+  var ids = Object.keys(ICA.tracks).filter(function(t){ return ICA.units.some(function(u){ return u.track === t; }); });
+  ICA.sheet('<h2 id="courses-h">My courses</h2><p class="muted" style="margin:0">Tap a course to add or remove it. Your progress stays, even if you remove a course.</p>'+
+    ICA.trackGroups(ids).map(function(g){ return '<div class="sgrp" role="heading" aria-level="3">'+ICA.esc(g.label)+'</div><div class="slist">'+g.tracks.map(function(t){ return ICA.courseRow(t, ICA.load().tracks.indexOf(t) > -1); }).join("")+'</div>'; }).join("")+
+    '<div class="cdone"><button type="button" class="btn primary" id="coursesdone">Done</button></div>', function(sh){
+    sh.id = "coursepanel";
+    sh.addEventListener("click", function(e){
+      var b = e.target.closest("[data-t],[data-about]"); if (!b) return;
+      if (b.dataset.about){ var p = sh.querySelector("#ab-"+b.dataset.about); p.hidden = !p.hidden; b.setAttribute("aria-expanded", !p.hidden); return; }
+      var on = ICA.toggleCourse(b.dataset.t); b.setAttribute("aria-pressed", on); b.querySelector(".ck").textContent = on ? "✓" : ""; if (after) after();
+    });
+    sh.querySelector("#coursesdone").onclick = function(){ ICA.closeSheet(); if (back) back(); };
+  });
+};
+
 ICA.settingsSheet = function(o){
   o = o || {};
   var st = ICA.load(), s = st.settings;
@@ -665,7 +697,7 @@ ICA.settingsSheet = function(o){
   /* six groups that open one by one (owner, 24 Dec 2026): each closed group says what's inside */
   function grp(id, label, hint, open, html){ return '<details class="sset" id="set-'+id+'"'+(open ? ' open' : '')+'><summary><span><b>'+label+'</b><small>'+hint+'</small></span><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5l5 5 5-5"/></svg></summary><div class="ssin">'+html+'</div></details>'; }
   var toProg = !!o.openRestore;
-  ICA.sheet('<h2 id="settings-h">Settings</h2><div class="ssets">'+
+  ICA.sheet('<h2 id="settings-h">Settings</h2><div class="two">'+(o.progress ? '<button class="btn small" id="goprogress">See my progress</button>' : '')+'<a class="btn small" id="gocourses" href="'+ICA.base+'index.html#courses">Change my courses</a></div><div class="ssets">'+
     grp("look", "Display", "Light or dark, text size", !toProg, '<div class="stack setlist">'+seg("theme","Display mode",[["system","Auto"],["light","Light"],["dark","Dark"]],s.theme)+seg("size","Text size",[["small","Smaller"],["normal","Normal"],["large","Larger"]],s.size)+'</div>')+
     grp("sound", "Sound", "Voices, music, listening speed", false, '<div class="stack setlist">'+vol("voice","All voices")+vol("mugi","Mugi","sub")+vol("cast","Everyone else","sub","Story and lessons")+vol("music","Music",null,"Theme tune and Arcade")+vol("fx","Sound effects",null,"Arcade and chimes")+seg("deskMusic","Music on the desk",[["off","Off"],["soft","Soft"],["chip","8-bit"]],s.deskMusic || "off")+
     seg("audioSpeed","Listening speed",[["1","Normal"],["0.75","Slower"]],s.audioSpeed || "1")+seg("audioAuto","Play examples automatically",[["off","Off"],["on","On"]],s.audioAuto || "off")+seg("mugiAuto","Mugi speaks automatically",[["off","Off"],["on","On"]],s.mugiAuto || "off")+'</div>')+
@@ -679,7 +711,7 @@ ICA.settingsSheet = function(o){
         '<details class="bktext"><summary class="small">Can’t use a file? Use text instead</summary><div class="stack"><button class="btn small" id="cp">Copy my backup as text</button><label class="small" for="resttext">To restore, paste the text here:</label><textarea id="resttext" rows="3"></textarea><button class="btn small" id="restore">Check this text</button></div></details></div>')+
     grp("off", "Use offline", "Save the site on this device", false, '<div id="offbox"></div>')+
     grp("erase", "Start over", "Erase your progress", false, '<p class="small muted">Erases your lessons, quiz scores, flashcards, notes, lab progress (including Kanji Lab reviews), courses and settings. Your Arcade tokens and animals stay.</p><div class="two"><button class="btn small danger" id="erase">Erase my progress…</button></div><div id="eraseconfirm"></div>')+
-    '</div><div class="two">'+(o.progress ? '<button class="btn small" id="goprogress">See my progress</button>' : '')+(o.setup ? '<button class="btn small" id="gosetup">Change my courses</button>' : '<a class="btn small" href="'+ICA.base+'index.html#setup">Change my courses</a>')+'</div>', function(sh){
+    '</div><div class="two"><a class="btn small ghost" id="gosetup" href="'+ICA.base+'index.html#setup">Replay the welcome and setup</a></div>', function(sh){
     sh.id = "settingspanel";
     sh.addEventListener("input", function(e){
       var r = e.target.closest("[data-vol]"); if (!r) return; var k = r.getAttribute("data-vol"), v = +r.value;
@@ -694,7 +726,8 @@ ICA.settingsSheet = function(o){
       if (b){ var k = b.getAttribute("data-set"), v = b.getAttribute("data-val"); st.settings[k] = v; if (k === "sound" && st.arcade && st.arcade.jp) st.arcade.jp.snd = v === "on"; ICA.save(); ICA.applySettings(); if (ICA.onSettings) ICA.onSettings(k, v); try { document.dispatchEvent(new CustomEvent("ica:settings", {detail:{k:k, v:v}})); } catch(x){} ICA.$$('[data-set="'+k+'"]', sh).forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); }); }
     });
     if (o.progress) sh.querySelector("#goprogress").onclick = o.progress;
-    if (o.setup) sh.querySelector("#gosetup").onclick = o.setup;
+    if (o.setup) sh.querySelector("#gosetup").onclick = function(e){ e.preventDefault(); o.setup(); };
+    if (ICA.coursesHere) sh.querySelector("#gocourses").onclick = function(e){ e.preventDefault(); ICA.courseSheet(ICA.coursesHere); };
     sh.querySelector("#erase").onclick = function(){
       var box = sh.querySelector("#eraseconfirm");
       box.innerHTML = '<div class="card stack" style="border-color:var(--bad)"><b>Erase all your progress?</b><span class="small">You can’t undo this. If you might want it back, save a backup first.'+(ICA.syncOn() ? ' <b>Sync is on, so the copy in your Google Drive is erased too, and your other devices follow when they sync.</b>' : '')+'</span><div class="two"><button class="btn small" id="erasebk">Save a backup first</button><button class="btn small" id="erasecancel">Keep my progress</button></div><div class="two"><button class="btn small primary" id="eraseyes" style="background:var(--bad);border-color:var(--bad)">Yes, erase it</button></div></div>';
