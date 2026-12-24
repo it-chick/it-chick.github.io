@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/engine.js?v=v329"></script>
+<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
+<script src="../shared/engine.js?v=v330"></script>
 <script src="../shared/formula.js?v=2998e9d1"></script>
 <script src="../shared/formulalab.js?v=e88c50dc"></script>
 <script src="../data/lab-formula.js?v=2a0e0087"></script>
@@ -200,7 +200,7 @@ function check(){
   h += '</div>';
   box.innerHTML = h;
   nav();
-  if (res.ok) box.scrollIntoView({block:"nearest", behavior:"smooth"});
+  box.scrollIntoView({block:"nearest", behavior:"smooth"});   // right or wrong: the explanation must be on screen
 }
 function nav(){
   var ch = cur, next = LIST[ch.i + 1], el = document.getElementById("nav"), done = (store()[ch.id] || {}).done;

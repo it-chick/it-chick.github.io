@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/engine.js?v=v329"></script>
+<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
+<script src="../shared/engine.js?v=v330"></script>
 <script src="../shared/catalog.js"></script>
 <script src="../data/lab-speak.js?v=445d17af"></script>
 <style>
@@ -34,12 +34,12 @@
 .custom input{width:4.2em}
 .sk input[type=number],.sk input[type=text],.sk select{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:9px;padding:6px 8px;min-height:38px;max-width:100%}
 .recbtn{font-size:1.15em;padding:13px 22px;min-height:54px}
-.recbtn.on{background:var(--bad);border-color:var(--bad);color:var(--bg)}
+.btn.recbtn.on{background:var(--bad);border-color:var(--bad);color:var(--bg)}   /* three classes: must beat .btn.on below */
 .live{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
 .live div{background:var(--panel2);border-radius:10px;padding:8px 4px}
 .live b{display:block;font-family:var(--mono);font-size:1.3em}
 .live span{font-size:.8em;color:var(--soft)}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--bad);margin-right:6px;animation:skblink 1s steps(2) infinite}
+.recdot{display:inline-block;width:10px;height:10px;border-radius:50%;background:currentColor;margin-right:6px;animation:skblink 1s steps(2) infinite}
 @keyframes skblink{50%{opacity:.2}}
 .note{font-size:.9em;border-left:3px solid var(--gold);padding-left:9px;color:var(--soft)}
 .meter{position:relative;height:18px;border-radius:9px;background:var(--panel2);border:1px solid var(--line);overflow:hidden}
@@ -313,7 +313,7 @@ function startTake(topic){
   var m = modeNow(); if (m === "none"){ if (linked()) { setTimer(T.total); startTimer(); } return; }
   hushVoice();
   S = {mode:m, t0:Date.now(), finals:[], interim:"", chunks:[], rec:null, stream:null, sr:null, srOn:false, srQuick:0, srStart:0, iv:null, topic:topic || (TASK ? "" : curTopic), task:TASK ? TASK.id : (topic || curTopic ? "impromptu" : "free"), waits:0, srErr:null};
-  var b = $("rec"); b.classList.add("on"); b.innerHTML = '<span class="dot" aria-hidden="true"></span>■ Stop';
+  var b = $("rec"); b.classList.add("on"); b.innerHTML = '<span class="recdot" aria-hidden="true"></span>■ Stop';
   $("speakc").classList.add("taking"); if (TASK && TASK.text){ $("speakc").scrollIntoView({behavior:"auto", block:"start"}); $("passage").scrollTop = 0; }
   $("live").hidden = false; $("ldur").textContent = "0:00"; $("lwpm").textContent = "–"; $("lfil").textContent = "–";
   $("lwpm").parentNode.hidden = $("lfil").parentNode.hidden = m === "rec"; $("live").style.gridTemplateColumns = m === "rec" ? "minmax(0,1fr)" : "";

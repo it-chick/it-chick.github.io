@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=084e2b2e">
-<script src="../shared/engine.js?v=v329"></script>
+<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
+<script src="../shared/engine.js?v=v330"></script>
 <script src="../shared/kanjilab.js?v=d69c1c88"></script>
 <script src="../data/lab-kanji.js?v=940f771a"></script>
 <style>
@@ -194,7 +194,7 @@ function fullCard(it){
     if (it.kun.length) h += '<dt>Kun</dt><dd>'+kanaRow(it.kun)+'</dd>';
     if (it.xo.length || it.xk.length) h += '<dt>Also</dt><dd class="small">'+kanaRow(it.xo.concat(it.xk))+'</dd>';
     h += '</dl>';
-    if (it.ex.length) h += '<ul class="exs" aria-label="Example words">'+it.ex.map(function(e){ return '<li><span class="w" lang="ja">'+md(e[0])+'</span><span class="g">'+ja(e[1])+'<br>'+esc(e[2])+'</span></li>'; }).join("")+'</ul>';
+    if (it.ex.length) h += '<ul class="exs" aria-label="Example words">'+it.ex.map(function(e){ return '<li><span class="w">'+md(e[0])+'</span><span class="g">'+ja(e[1])+'<br>'+esc(e[2])+'</span></li>'; }).join("")+'</ul>';
   } else {
     var tags = KL.posLabel(it.pt).map(function(t){ return '<span class="chip">'+esc(t)+'</span>'; });
     h += '<div class="head"><span class="bigw" lang="ja">'+md(it.f)+'</span><span>'+ja(it.r)+'<br><span class="small muted">'+esc(it.l)+'</span></span></div>';
