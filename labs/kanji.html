@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/engine.js?v=1f0077cb"></script>
+<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<script src="../shared/engine.js?v=4c7cb3ac"></script>
 <script src="../shared/kanjilab.js?v=d69c1c88"></script>
 <script src="../data/lab-kanji.js?v=940f771a"></script>
 <style>
@@ -144,7 +144,7 @@ function home(){
   setTitle("Kanji Lab");
   var s = ks(), now = Date.now(), td = today(), dueAll = 0;
   var h = '<div class="stack">'+(FROMARC ? '<a class="small" href="../arcade/">← Arcade</a>' : '<a class="small" href="index.html">← All labs</a>')+'<div><div class="eyebrow">Labs</div><h1>Kanji Lab</h1>'+
-    '<p class="lead">A short review each day for kana, kanji and words, JLPT N5 to N3. Cards come back just before you’d forget them.</p></div>' + HOW;
+    '<p class="lead">A short review each day for kana, kanji and words, JLPT N5 to N3. Cards come back just before you’d forget them.</p><p>New to Japanese? Start with <b>Hiragana</b>.</p></div>';
   h += '<div class="grpdecks">'+SECTIONS.map(function(sec){
     return '<section><h2>'+esc(sec[0])+'</h2><p class="small muted" style="margin-bottom:8px">'+esc(sec[1])+'</p><div class="decks">'+sec[2].map(function(id){
       var dk = KL.deckById[id], c = KL.counts(s, id, now, td); dueAll += c.due;
@@ -154,7 +154,7 @@ function home(){
         '<span class="bar" aria-hidden="true"><i style="width:'+Math.round(100 * c.learned / Math.max(1, c.total))+'%"></i></span></a>';
     }).join("")+'</div></section>';
   }).join("")+'</div>';
-  h += CREDIT + '</div>';
+  h += HOW + CREDIT + '</div>';
   app.innerHTML = h;
   window.scrollTo(0, 0);
 }
@@ -163,7 +163,7 @@ function home(){
 function deckView(id){
   var dk = KL.deckById[id], s = ks(), c = KL.counts(s, id, Date.now(), today());
   setTitle(dk.t);
-  var h = '<div class="stack"><a class="small" href="#">← All decks</a><div><div class="eyebrow">Kanji Lab · '+esc(dk.kind === "kana" ? "Kana" : dk.kind === "kanji" ? "Kanji" : "Words")+'</div><h1>'+esc(dk.t)+'</h1><p class="muted">'+esc(dk.blurb)+'</p></div>'+HOW+
+  var h = '<div class="stack"><a class="small" href="#">← All decks</a><div><div class="eyebrow">Kanji Lab · '+esc(dk.kind === "kana" ? "Kana" : dk.kind === "kanji" ? "Kanji" : "Words")+'</div><h1>'+esc(dk.t)+'</h1><p class="muted">'+esc(dk.blurb)+'</p></div>'+
     '<div class="tiles"><div><b>'+c.due+'</b><span>due today</span></div><div><b>'+c.newToday+'</b><span>new today</span></div><div><b>'+c.learned+'</b><span>known well</span></div><div><b>'+c.total+'</b><span>cards</span></div></div>';
   var n = c.due + c.newToday;
   h += n ? '<div class="row"><button class="btn primary" id="start">Start today’s review ('+plural(n, "card")+')</button></div>'
@@ -176,7 +176,7 @@ function deckView(id){
     var cc = s.c[it.key], lab = it.kind === "kana" ? it.q : it.kind === "kanji" ? it.c : it.w;
     return '<button type="button" data-show="'+esc(it.key)+'" lang="ja" class="'+(cc ? "b" + cc.b : "")+(it.nw ? " nw" : "")+'"'+(it.nw ? ' title="News word"' : '')+'>'+esc(lab)+'</button>';
   }).join("")+'</div><div class="selbar" id="selbar" hidden><span class="n" id="seln">0 selected</span><button type="button" class="btn small" id="selnew">Select all not known</button><button type="button" class="btn small" id="selclear">Clear</button><button type="button" class="btn small primary" id="selmark" disabled>Mark known well</button></div></section>';
-  h += CREDIT + '</div>';
+  h += HOW + CREDIT + '</div>';
   app.innerHTML = h;
   window.scrollTo(0, 0);
 }
@@ -224,8 +224,15 @@ function startSession(id, extra){
   setTitle(KL.deckById[id].t + " · review");
   show();
 }
+/* a new card: first see it with its answer, then a quiz a few cards later */
+function meet(key, it){
+  app.innerHTML = '<div class="stack"><div class="hud"><span>Card '+(S.i + 1)+' / '+S.queue.length+'</span><span class="small">'+S.nDue+' review · '+S.nNew+' new</span></div><div class="qcard"><div class="eyebrow" style="text-align:center">New card: take a look first</div>'+fullCard(it)+'<div class="row" style="justify-content:center"><button class="btn primary" id="metit">Got it: quiz me soon →</button><button class="btn small ghost" id="metknow">I know this: quiz me now</button></div></div></div>';
+  document.getElementById("metit").focus({preventScroll:true});
+}
 function show(){
   var key = S.queue[S.i], it = KL.items[key], c = ks().c[key];
+  if (!c && !S.full && !(S.met = S.met || {})[key]){ S.meeting = key; meet(key, it); return; }
+  S.meeting = null;
   S.q = KL.question(it, c ? c.n : 0); S.answered = false; S.ok = null;
   var q = S.q, h = '<div class="stack"><div class="hud"><span>Card '+(S.i + 1)+' / '+S.queue.length+'</span><span class="small">'+S.nDue+' review · '+S.nNew+' new</span></div>';
   h += '<div class="qcard"><div class="eyebrow" style="text-align:center">'+(c ? "Review" : "New card")+'</div><div class="ask">'+esc(askText(q))+'</div>';
@@ -301,6 +308,7 @@ function rate(r){
 
 /* ---------- events ---------- */
 app.addEventListener("click", function(e){
+  if (S && S.meeting && e.target.closest("#metit,#metknow")){ var mk = S.meeting; S.met[mk] = 1; if (e.target.closest("#metit")){ S.queue.splice(S.i, 1); S.queue.splice(Math.min(S.i + 3, S.queue.length), 0, mk); } show(); window.scrollTo(0, 0); return; }
   var t;
   if ((t = e.target.closest("[data-o]"))){ answer(+t.getAttribute("data-o")); return; }
   if ((t = e.target.closest("[data-r]"))){ rate(+t.getAttribute("data-r")); return; }
@@ -327,7 +335,7 @@ app.addEventListener("keydown", function(e){
   if (e.target.id === "ro" && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); if (!S.answered) answer(e.target.value.trim() ? 0 : null); }
 });
 document.addEventListener("keydown", function(e){
-  if (!S || e.ctrlKey || e.metaKey || e.altKey || document.getElementById("sheetbg")) return;
+  if (!S || S.meeting || e.ctrlKey || e.metaKey || e.altKey || document.getElementById("sheetbg")) return;
   var tag = (e.target.tagName || "").toLowerCase(); if (tag === "input" || tag === "textarea") return;
   var k = e.key.toLowerCase();
   if (!S.answered){

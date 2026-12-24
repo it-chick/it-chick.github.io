@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/engine.js?v=1f0077cb"></script>
+<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<script src="../shared/engine.js?v=4c7cb3ac"></script>
 <script src="../shared/citelab.js?v=9f1dbe25"></script>
 <script src="../data/lab-cite.js?v=cd45ec35"></script>
 <style>
@@ -28,6 +28,8 @@
 .srccard{border:1.5px solid var(--line);border-radius:12px;background:var(--panel);padding:10px 12px}
 .srccard .k{font-family:var(--mono);font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--soft);margin-bottom:6px}
 .srccard dl{margin:0;display:grid;gap:6px}
+/* on a phone the source stays in view while you write; after Check it moves away for the feedback */
+@media(max-width:700px){ .srccard{position:sticky;top:calc(env(safe-area-inset-top,0px) + 62px);z-index:4;max-height:32vh;overflow:auto;box-shadow:var(--shadow);padding:8px 10px} .srccard dl{gap:3px} .srccard dl>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;font-size:.92em;line-height:1.35} .srccard.away{position:static;box-shadow:none} }
 .srccard dt{font-size:.82em;color:var(--soft)}
 .srccard dd{margin:0;overflow-wrap:anywhere}
 .fieldbox{display:grid;gap:6px}
@@ -67,13 +69,14 @@ function home(){
   setTitle("Citation Lab");
   var st = store(), n = LIST.filter(function(c){ return st[c.id] && st[c.id].done; }).length;
   app.innerHTML = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Citation Lab</h1>'+
-    '<p class="lead">Build references and in-text citations in APA, MLA and Chicago from a source’s details, then press Check.</p></div>'+
-    ICA.mugi("tip", '<p><b>How checking works:</b> I compare your reference part by part (authors, date, title, journal and so on), so I can tell you exactly which part is off and why: a missing comma, the wrong capitals, or italics in the wrong place.</p><p class="small">For italics, put *asterisks* around the words, or select them and tap <b><i>I</i></b>. Curly or straight quotation marks both work.</p>', {small:true})+
-    '<p class="small muted">'+n+' of '+LIST.length+' solved. All the sources here are practice sources, so their DOIs and web addresses don’t lead anywhere.</p>'+
+    '<p class="lead">Practice writing references. You get a source, you write its reference, and the lab shows which parts are right.</p></div>'+
+    ICA.labStart(LIST, st)+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
       return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';
-    }).join("")+'</div></div>';
+    }).join("")+'</div><details class="card labhow"><summary>How this lab works</summary>'+
+    ICA.mugi("tip", '<p><b>How checking works:</b> I compare your reference part by part (authors, date, title, journal and so on), so I can tell you exactly which part is off and why: a missing comma, the wrong capitals, or italics in the wrong place.</p><p class="small">For italics, put *asterisks* around the words, or select them and tap <b><i>I</i></b>. Curly or straight quotation marks both work.</p>', {small:true})+
+    '<p class="small muted">All the sources here are practice sources, so their DOIs and web addresses don’t lead anywhere.</p>'+'</details></div>';
   window.scrollTo(0, 0);
 }
 
@@ -104,7 +107,7 @@ function challenge(id){
     var ta = document.getElementById("ans"+k);
     ta.value = st.ans && st.ans[k] != null ? st.ans[k] : (f.start || "");
     ta.addEventListener("input", function(){ save(); pv(k); size(ta); });
-    ta.addEventListener("focus", function(){ lastBox = k; });
+    ta.addEventListener("focus", function(){ lastBox = k; document.querySelector(".srccard").classList.remove("away"); });
     pv(k); size(ta);
   });
   nav();
@@ -139,7 +142,7 @@ function check(){
   if (res.ok) h += '<p>'+md(ch.explain || "")+'</p>';
   h += '</div>';
   document.getElementById("fb").innerHTML = h; nav();
-  document.getElementById("fb").scrollIntoView({block:"nearest", behavior:"smooth"});
+  document.querySelector(".srccard").classList.add("away"); document.getElementById("fb").scrollIntoView({block:"nearest", behavior:"smooth"});
 }
 function nav(){
   var ch = cur, next = LIST[ch.i + 1], el = document.getElementById("nav"), done = (store()[ch.id] || {}).done;

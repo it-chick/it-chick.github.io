@@ -393,7 +393,7 @@ CC.mount = function(app){
     clear(); document.title = "Chick Code · IT CHICK Academy"; host.className = "pintro cc";
     var st = store(), nextId = null; LAB.levels.forEach(function(l){ if (!nextId && !(st[l.id] && st[l.id].done)) nextId = l.id; });
     var doneN = LAB.levels.filter(function(l){ return st[l.id] && st[l.id].done; }).length;
-    var h = '<div class="pi-top"><span class="pi-title">CHICK CODE</span></div>' +
+    var h = '<div class="pi-top"><a class="pi-skip cc-back" href="index.html">‹ All labs</a><span class="pi-title">CHICK CODE</span></div>' +
       '<div class="cc-hero"><canvas width="60" height="24" aria-hidden="true"></canvas><div><h1>Chick Code</h1><p>Learn how programs work by guiding the IT Chick around town. You watch first, then fix, finish and write your own, and you end by typing real Python.</p></div></div>' +
       '<div class="pi-box cc-still"><div class="pi-who">MUGI</div><img class="pi-face" alt="" src="' + ICA.base + 'shared/mascot/pixel/mugi-px-' + (doneN === LAB.levels.length ? "yay" : doneN ? "tip" : "hello") + '.webp"><p class="pi-text">' +
         esc(doneN === LAB.levels.length ? "You finished every level! Play any of them again whenever you like." : doneN ? "Welcome back! You’ve finished " + doneN + " of " + LAB.levels.length + " levels. There’s no clock here, so take your time." : "Each new idea starts with a level where you just watch it run, one line at a time. Then you try it yourself. No clock, no score.") + '</p></div>';

@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/engine.js?v=1f0077cb"></script>
+<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<script src="../shared/engine.js?v=4c7cb3ac"></script>
 <script src="../data/lab-jlpt.js?v=6d7d8e01"></script>
 <style>
 [lang="ja"],.ja{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP","Yu Gothic UI","Yu Gothic","Meiryo",var(--body);font-feature-settings:normal}
@@ -65,8 +65,8 @@ function count(m){ return m.sections.reduce(function(t, s){ return t + items(s).
 function home(){
   stop(); setTitle("JLPT practice"); var j = store();
   var levels = ["N5", "N4", "N3"].filter(function(L){ return MOCKS.some(function(m){ return m.level === L; }); });
-  var h = '<div class="stack"><div><div class="eyebrow">Labs</div><h1>JLPT Practice Room</h1><p class="muted">Short practice tests in the format of the Japanese-Language Proficiency Test: vocabulary, grammar and reading, with a timer if you want one. Every question is new and written for this app, with an explanation for each answer.</p></div>'+
-    '<div class="callout tip"><b class="h">Good to know</b>These are about half the length of the real test, and they don’t include listening. They are not official and can’t predict your score, but they show you the question types and which section needs work. The official sample questions are free at <a href="https://www.jlpt.jp/e/samples/forlearners.html" target="_blank" rel="noopener">jlpt.jp</a>.</div>';
+  var h = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>JLPT Practice Room</h1><p class="muted">Short practice tests with vocabulary, grammar and reading. Choose your level below. New to Japanese? Start in the <a href="kanji.html">Kanji Lab</a>.</p></div>'+
+    '<div class="callout tip"><b class="h">Good to know</b>Every question is written for this app and explains its answer. The tests are about half the length of the real one, and they don’t include listening. They are not official and can’t predict your score, but they show you the question types and which section needs work. The official sample questions are free at <a href="https://www.jlpt.jp/e/samples/forlearners.html" target="_blank" rel="noopener">jlpt.jp</a>.</div>';
   if (!levels.length) h += '<div class="card">The first practice tests are being written. Check back soon.</div>';
   levels.forEach(function(L){
     h += '<h2>'+L+'</h2><div class="mocks">'+MOCKS.filter(function(m){ return m.level === L; }).map(function(m){ var b = j.best[m.id];

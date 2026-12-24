@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/engine.js?v=1f0077cb"></script>
+<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<script src="../shared/engine.js?v=4c7cb3ac"></script>
 <script src="../shared/catalog.js"></script>
 <script src="../data/lab-speak.js?v=445d17af"></script>
 <style>
@@ -197,7 +197,7 @@ function render(){
     (TASK ? '<a class="small" href="speaking.html">← Speaking Lab</a>' : '<a class="small" href="index.html">← All labs</a>')+
     '<div><div class="eyebrow">Labs</div><h1>'+(TASK ? esc(TASK.title || "Speaking task") : "Speaking Lab")+'</h1>'+
     (TASK ? '' : '<p class="lead">Record yourself and play it back, time your talk, and see your pace and filler words.</p>')+'</div>'+
-    '<p class="small muted" id="privacy">Your recordings stay in this browser on this device. They are never uploaded, synced or added to backups. '+(SR ? 'The pace meter uses your browser’s own speech recognition. Some browsers (Chrome, for example) send your voice to the browser maker’s servers to turn it into text.' : '')+'</p>'+
+    '<details class="small muted" id="privacy"><summary style="cursor:pointer;min-height:36px">🔒 Your recordings stay on this device.</summary>They are never uploaded, synced or added to backups. '+(SR ? 'The pace meter uses your browser’s own speech recognition. Some browsers (Chrome, for example) send your voice to the browser maker’s servers to turn it into text.' : '')+'</details>'+
     (dev ? '<p class="note" id="devnote">'+dev+'</p>' : '')+
     (TASK ? taskCard() : spinCard())+
     speakCard()+

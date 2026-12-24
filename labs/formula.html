@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/engine.js?v=1f0077cb"></script>
+<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<script src="../shared/engine.js?v=4c7cb3ac"></script>
 <script src="../shared/formula.js?v=2998e9d1"></script>
 <script src="../shared/formulalab.js?v=e88c50dc"></script>
 <script src="../data/lab-formula.js?v=2a0e0087"></script>
@@ -93,17 +93,17 @@ function home(){
   setTitle("Formula Lab");
   var st = store(), n = LIST.filter(function(c){ return st[c.id] && st[c.id].done; }).length;
   var h = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Formula Lab</h1>'+
-    '<p class="lead">A small practice spreadsheet. Write a formula, press Check, and the lab tells you exactly what happened.</p></div>'+
+    '<p class="lead">Learn spreadsheet formulas by writing them. If one doesn’t work, the lab tells you why.</p></div>'+
+    ICA.labStart(LIST, st)+'<p class="labalt"><a href="#practice">▦ Practice sheet: a blank spreadsheet for trying things out</a></p>'+
+    '<div class="groups">'+GROUPS.map(function(g){
+      var cs = LIST.filter(function(c){ return c.group === g.id; });
+      return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';
+    }).join("")+'</div><details class="card labhow"><summary>How this lab works</summary>'+
     '<div class="callout key"><b class="h">How checking works</b><ul style="margin:6px 0 0;padding-left:18px">'+
     '<li>Your formula runs on the data you see, and on hidden copies with different numbers. So a typed-in answer, or a formula that only works by luck, won’t pass. That’s how real spreadsheets get checked, too.</li>'+
     '<li>Any formula that gives the right results everywhere counts as correct, not just one “official” answer.</li>'+
     '<li>When it’s not right yet, you’ll get the reason: which cell, what it gave, and what usually causes that.</li></ul></div>'+
-    '<p class="small muted">Formulas work the same way in Excel, Google Sheets and LibreOffice Calc for nearly everything here (where they differ, the feedback says so), and almost the same in Apple Numbers. If your app uses semicolons ( ; ) between the parts of a function, the lab accepts those too. '+n+' of '+LIST.length+' solved.</p>'+
-    '<a class="callout" href="#practice" style="display:block;text-decoration:none;color:inherit"><b class="h">▦ Practice sheet</b><span>A blank spreadsheet for trying things out. Type numbers, text and formulas, and everything recalculates, like in a real app. Nothing is checked or graded here.</span></a>'+
-    '<div class="groups">'+GROUPS.map(function(g){
-      var cs = LIST.filter(function(c){ return c.group === g.id; });
-      return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';
-    }).join("")+'</div></div>';
+    '<p class="small muted">Formulas work the same way in Excel, Google Sheets and LibreOffice Calc for nearly everything here (where they differ, the feedback says so), and almost the same in Apple Numbers. If your app uses semicolons ( ; ) between the parts of a function, the lab accepts those too.</p>'+'</details></div>';
   app.innerHTML = h; window.scrollTo(0, 0);
 }
 

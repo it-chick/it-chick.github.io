@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/engine.js?v=1f0077cb"></script>
+<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<script src="../shared/engine.js?v=4c7cb3ac"></script>
 <script src="../shared/catalog.js?v=2c42c13d"></script>
 <script src="../shared/datalab.js?v=98e3ccea"></script>
 <script src="../data/lab-data.js?v=0f181699"></script>
@@ -78,15 +78,14 @@ function home(){
   setTitle("Data Lab");
   var st = store(), n = LIST.filter(function(c){ return st[c.id] && st[c.id].done; }).length;
   app.innerHTML = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Data Lab</h1>'+
-    '<p class="lead">Ask a database questions in SQL, and analyze data in R, right in your browser. Nothing to install, and nothing leaves your device.</p></div>'+
-    ICA.mugi("tip", '<p><b>How checking works:</b> for SQL I run your query and the model answer on the same database and compare the results, then do it again on a second version of the database with different numbers. For R I run your code and test the objects it makes, again on a second data file. Any correct way of writing it passes.</p><p class="small">R here is “base R”: the packages that come with R. Packages such as dplyr and ggplot2 need R on a computer or Posit Cloud.</p>', {small:true})+
-    '<p class="small muted">'+n+' of '+LIST.length+' solved. The SQL engine is small; R downloads up to 46 MB the first time you open an R challenge. All the data is invented.</p>'+
-    '<a class="callout" href="#scratch" style="display:block;text-decoration:none;color:inherit"><b class="h">▦ R scratchpad</b><span>A blank page for trying R code. Nothing is checked or graded here.</span></a>'+
-    '<a class="callout" href="#sqlscratch" style="display:block;text-decoration:none;color:inherit"><b class="h">▦ SQL scratchpad</b><span>A blank page for trying SQL on the garden database. Nothing is checked or graded here.</span></a>'+
+    '<p class="lead">Ask questions about data with two real tools: <b>SQL</b> for databases, then <b>R</b> for analysis. Start with SQL. You don’t need to know either yet.</p></div>'+
+    ICA.labStart(LIST, st)+'<p class="labalt">Blank pages: <a href="#sqlscratch">try SQL</a> · <a href="#scratch">try R</a></p>'+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
       return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';
-    }).join("")+'</div></div>';
+    }).join("")+'</div><details class="card labhow"><summary>How this lab works</summary>'+
+    ICA.mugi("tip", '<p><b>How checking works:</b> for SQL I run your query and the model answer on the same database and compare the results, then do it again on a second version of the database with different numbers. For R I run your code and test the objects it makes, again on a second data file. Any correct way of writing it passes.</p><p class="small">R here is “base R”: the packages that come with R. Packages such as dplyr and ggplot2 need R on a computer or Posit Cloud.</p>', {small:true})+
+    '<p class="small muted">Nothing to install, and nothing leaves your device. The SQL engine is small; R downloads up to 46 MB the first time you open an R challenge. All the data is invented.</p>'+'</details></div>';
   window.scrollTo(0, 0);
 }
 function tableHtml(t, max){

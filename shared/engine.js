@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v335";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v336";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -493,6 +493,8 @@ ICA.mugi = function(mood, html, opt){
   var say = opt.say ? ' data-say-lines="'+ICA.esc(opt.say.join("\u0001"))+'"' : '';
   return '<div class="mugi'+(opt.small ? " sm" : "")+(opt.cls ? " "+opt.cls : "")+'"><img src="'+ICA.base+'shared/mascot/'+mood+'.webp" alt="'+ICA.MUGI_ALT[mood]+'" width="'+(opt.small ? 64 : 96)+'" loading="lazy"><div class="bubble"'+say+'>'+html+'</div></div>';
 };
+/* the first thing in a lab with challenges: one big button to the next unsolved one */
+ICA.labStart = function(list, st){ var n = list.filter(function(c){ return st[c.id] && st[c.id].done; }).length, next = list.filter(function(c){ return !(st[c.id] && st[c.id].done); })[0]; return (next ? '<a class="btn primary labgo" href="#'+next.id+'">'+(n ? "Continue: " : "Start here: ")+ICA.esc(next.title)+' →</a>' : '<div class="card"><b>You solved them all! 🎉</b> Open any of them again below.</div>')+'<p class="labcount">'+(n ? '<b>'+n+' of '+list.length+'</b> solved' : list.length+' short challenges')+'</p>'; };
 ICA.toast = function(msg){
   var t = ICA.$(".toast"); if (!t){ t = document.createElement("div"); t.className = "toast"; t.setAttribute("role","status"); document.body.appendChild(t); }
   t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function(){ t.hidden = true; }, 2200);

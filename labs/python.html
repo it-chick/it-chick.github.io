@@ -12,8 +12,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
-<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/engine.js?v=1f0077cb"></script>
+<link rel="stylesheet" href="../shared/style.css?v=9b2f7018">
+<script src="../shared/engine.js?v=4c7cb3ac"></script>
 <script src="../shared/pylab.js?v=a4a513b1"></script>
 <script src="../data/lab-python.js?v=3638d0e9"></script>
 <style>
@@ -82,14 +82,14 @@ function home(){
   setTitle("Python Lab");
   var st = store(), n = LIST.filter(function(c){ return st[c.id] && st[c.id].done; }).length;
   app.innerHTML = '<div class="stack"><a class="small" href="index.html">← All labs</a><div><div class="eyebrow">Labs</div><h1>Python Lab</h1>'+
-    '<p class="lead">Write real Python, run it, and press Check. Everything runs inside your browser: nothing is installed and nothing is sent anywhere.</p></div>'+
-    ICA.mugi("tip", '<p><b>How checking works:</b> I run your program with real Python, sometimes several times with different answers typed in, and look at what it prints, returns or saves. Any correct way of writing it passes.</p><p class="small">If Python stops with an error, I’ll show the line and explain the message in plain words.</p>', {small:true})+
-    '<a class="callout labcall" href="#scratch"><b class="h">📝 Scratchpad</b><span>A blank page to try any Python: type, press ▶ Run, see what happens. No task, no checking.</span></a>'+
-    '<p class="small muted">'+n+' of '+LIST.length+' solved. The first challenge you open starts Python (a one-time download of up to 13 MB).</p>'+
+    '<p class="lead">Write real Python and see what it does. You don’t need to know anything yet.</p></div>'+
+    ICA.labStart(LIST, st)+'<p class="labalt"><a href="#scratch">📝 Scratchpad: a blank page to try any Python</a></p>'+
     '<div class="groups">'+GROUPS.map(function(g){
       var cs = LIST.filter(function(c){ return c.group === g.id; });
       return '<section class="grp"><h2>'+esc(g.title)+'</h2><p class="small muted">'+esc(g.blurb)+'</p><div class="chal">'+cs.map(function(c){ var d = st[c.id] && st[c.id].done; return '<a href="#'+c.id+'" class="'+(d ? "done" : "")+'"><span class="n">'+(d ? "✓" : (c.i+1))+'</span><span>'+esc(c.title)+'</span></a>'; }).join("")+'</div></section>';
-    }).join("")+'</div></div>';
+    }).join("")+'</div><details class="card labhow"><summary>How this lab works</summary>'+
+    ICA.mugi("tip", '<p><b>How checking works:</b> I run your program with real Python, sometimes several times with different answers typed in, and look at what it prints, returns or saves. Any correct way of writing it passes.</p><p class="small">If Python stops with an error, I’ll show the line and explain the message in plain words.</p>', {small:true})+
+    '<p class="small muted">Everything runs inside your browser: nothing is installed and nothing is sent anywhere. The first challenge you open starts Python (a one-time download of up to 13 MB).</p>'+'</details></div>';
   window.scrollTo(0, 0);
 }
 

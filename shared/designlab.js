@@ -330,7 +330,7 @@ function render(){
       '<button class="btn small primary" id="dl-export" aria-label="Export a PNG image">⤓ <span class="lbl">Export</span> PNG</button>' +
       '<div class="dl-vnb" id="dl-vnb" role="group" aria-label="Name the version you saved" hidden></div>' +
     '</div>' +
-    '<details class="card dl-help" id="dl-help"' + (L.help && L.help[TOOL] ? '' : ' open') + '><summary><span class="q" aria-hidden="true">?</span>How to use this studio</summary><ol>' + HELP[TOOL].map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ol>' + (TIPS[TOOL] ? '<p class="small dl-tip" id="dl-tip">' + TIPS[TOOL] + '</p>' : '') +
+    '<details class="card dl-help" id="dl-help"><summary><span class="q" aria-hidden="true">?</span>How to use this studio</summary><ol>' + HELP[TOOL].map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ol>' + (TIPS[TOOL] ? '<p class="small dl-tip" id="dl-tip">' + TIPS[TOOL] + '</p>' : '') +
       '<p class="small muted">With a keyboard: Tab moves between controls, and Esc closes a panel. In the Layout Studio and Poster Desk, Tab also reaches each block on the page (it gets an outline). Then the arrow keys move it (hold Shift for bigger steps), <b>[</b> and <b>]</b> turn it, Enter opens its settings, and Delete removes it. Ctrl+Z undoes and Ctrl+Shift+Z redoes (⌘ on a Mac).</p></details>' +
     '<section class="dl-studio" id="dl-studio" aria-label="' + esc(TOOLS[TOOL].name) + '"></section>' +
     '<section class="card dl-cmpc" id="dl-cmp" hidden></section>' +
