@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="shared/style.css?v=87e2c9ed">
-<script src="shared/catalog.js?v=v333"></script>
-<script src="shared/engine.js?v=v333"></script>
+<script src="shared/catalog.js?v=e5648011"></script>
+<script src="shared/engine.js?v=43cc15c2"></script>
 <script src="shared/studyroom.js?v=b0a00a37"></script>
 <script src="shared/theme.js?v=21bba96d"></script>
 <link rel="stylesheet" href="shared/device.css?v=e3bff103">
@@ -427,7 +427,7 @@ function setupWithIntro(){
   var css = document.createElement("link"); css.rel = "stylesheet"; css.href = "shared/intro.css?v=2164d339"; document.head.appendChild(css);
   var font = document.createElement("link"); font.rel = "stylesheet"; font.href = "https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"; document.head.appendChild(font);
   var n = 0, fail = false, ready = function(){ if (++n === 3 && !fail) go(); };
-  ["shared/arcadefx.js?v=e2cd0fbe", "shared/chickpix.js?v=9e9ef761", "shared/intro.js?v=c86db3d4"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
+  ["shared/arcadefx.js?v=8e0bc028", "shared/chickpix.js?v=9e9ef761", "shared/intro.js?v=c86db3d4"].forEach(function(src){ var s = document.createElement("script"); s.src = src; s.async = false; s.onload = ready; s.onerror = function(){ if (!fail){ fail = true; setup(); } }; document.head.appendChild(s); });
 }
 function trackPicker(){
   var st = ICA.load();
@@ -480,12 +480,20 @@ ICA.loadPart("./", ["audio-listen", "listen-credits"], function(){
 })();
 </script>
 <!-- the game device's color and style from the Prize Counter; without prizes.js it stays the lilac handheld -->
-<script src="shared/prizes.js?v=ce647d4a"></script>
+<script src="shared/mosaics.js?v=e511a7a0"></script>
+<script src="shared/gamesystem.js?v=ed46f149"></script>
+<script src="shared/prizes.js?v=9e990c7c"></script>
 <script>
 (function(){
   function paint(){ try { if (window.ICAPrizes){ ICAPrizes._reset(); ICAPrizes.paintDevice(document.getElementById("device")); } } catch(e){} }
   paint(); window.addEventListener("pageshow", paint);
 })();
+</script>
+<script>
+/* the desk's game system opens the Arcade: it comes up, lights up, and we dive into its screen (shared/gamesystem.js) */
+(function(){ var a = document.querySelector('a.obj[href="arcade/index.html"]'); if (!a || !window.GameSystem) return;
+  a.addEventListener("click", function(e){ if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; e.preventDefault(); GameSystem.go(a.href); });
+  window.addEventListener("load", function(){ setTimeout(function(){ ["shared/chickpix.js", "shared/arcadefx.js"].forEach(function(f){ var s = document.createElement("script"); s.src = f + "?v=" + ICA.version; document.head.appendChild(s); }); }, 1200); }); })();
 </script>
 </body>
 </html>

@@ -217,7 +217,7 @@ P.today = today;
 /* score points for one ticket, by board family (the part before the dot) */
 var UNIT = {practice: 2, today: 400, blitz: 400, survival: 400, boss: 400, mix: 400,
   sprint: 80, match: 80, rain: 80, type: 80, pop: 80, prep: 80, spell: 80, pairs: 80, pairen: 80, partner: 80, build: 80, listen: 80, echo: 80, beat: 300,
-  color: 1500, colorplay: 1500, bug: 1500, timeline: 1500, coop: 1500, coopplay: 1500, stress: 1000};
+  color: 1500, colorplay: 1500, bug: 1500, timeline: 1500, coop: 1500, coopplay: 1500, stress: 1000, lesson: 100};
 P.UNIT = UNIT;
 function fam(key){ return String(key || "").split(".")[0]; }
 /* tickets for a score, before the bonuses and the day cap */
@@ -245,6 +245,11 @@ P.earn = function(key, score, o){
   var r = {n: total, run: n, best: best && n > 1 ? best : 0, daily: daily, mugi: mugi, capped: room < base + best, tickets: st.tickets};
   toast(r); return r;
 };
+/* a stop of the adventure, or the same lesson's round inside the lesson (one win for both): 3 for the first clear, +2 without a mistake;
+   then 1 for a replay, 5 times a day for each stop, inside the day cap. Owner's numbers, 23 Dec 2026. Gives back the number of tickets. */
+P.adventure = function(id, perfect){ var st = P.load(), d = today(), a = st.adv = st.adv && typeof st.adv === "object" && !Array.isArray(st.adv) ? st.adv : {}, n; if (!a.won || typeof a.won !== "object") a.won = {}; if (a.day !== d || !a.re || typeof a.re !== "object"){ a.day = d; a.re = {}; } if (st.day !== d){ st.day = d; st.dayEarned = 0; }
+  if (!a.won[id]){ a.won[id] = 1; n = 3 + (perfect ? 2 : 0); } else { if ((a.re[id] || 0) >= 5 || st.dayEarned >= P.RULES.dayCap) return 0; a.re[id] = (a.re[id] || 0) + 1; n = 1; }
+  st.tickets += n; st.earned += n; st.dayEarned += n; st.log.unshift({k: "adventure", n: n, b: 0, t: Date.now()}); st.log = st.log.slice(0, 8); P.save(); return n; };
 P.tickets = function(){ return P.load().tickets; };
 /* "1 ticket", "0 tickets", "7 tickets" (P.tk(n, true) types capitals; the toast and strip now type sentence case and let CSS show capitals) */
 P.tk = function(n, caps){ var w = n === 1 ? "ticket" : "tickets"; return n + " " + (caps ? w.toUpperCase() : w); };

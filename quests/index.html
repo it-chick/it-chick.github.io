@@ -24,12 +24,16 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&family=Zen+Kurenaido&family=Shippori+Mincho:wght@600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/catalog.js?v=v333"></script>
-<script src="../shared/engine.js?v=v333"></script>
-<script src="../shared/music.js?v=v333"></script>
-<script src="../shared/score.js?v=v333"></script>
+<script src="../shared/catalog.js?v=e5648011"></script>
+<script src="../shared/engine.js?v=43cc15c2"></script>
+<script src="../shared/music.js?v=88056df2"></script>
+<script src="../shared/score.js?v=1df73f9d"></script>
 <script src="../shared/theme.js?v=21bba96d"></script>
-<script src="../shared/prizes.js?v=ce647d4a"></script>
+<script src="../shared/prizes.js?v=9e990c7c"></script>
+<link rel="stylesheet" href="../shared/adventure.css?v=4660c183">
+<script src="../shared/gamesystem.js?v=ed46f149"></script>
+<script src="../shared/advpick.js?v=84fac4a6"></script>
+<script src="../shared/advlink.js?v=b0824155"></script>
 <script src="props.js?v=5bc213e6"></script>
 <script src="../data/story.js?v=59e811eb"></script>
 <script src="../data/story-audio.js?v=25993f9f"></script>
@@ -492,11 +496,16 @@ function renderPart(l){
     el.innerHTML = h;
   } else if (curPart === "try"){
     var n = (l.try||[]).length, done = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length;
-    el.innerHTML = '<p class="muted">Practice with instant feedback. Wrong answers explain what went wrong, and there’s no penalty for trying again.</p><p class="small"><b id="trycount">'+done+'</b> of '+n+' done</p><div id="tries" class="stack"></div><div id="trynav"></div>';
-    var box = document.getElementById("tries");
+    el.innerHTML = '<div id="trygame"></div><div id="tryall"><p class="muted">Practice with instant feedback. Wrong answers explain what went wrong, and there’s no penalty for trying again.</p><p class="small"><b id="trycount">'+done+'</b> of '+n+' done</p><div id="tries" class="stack"></div><div id="trynav"></div></div>';
+    var box = document.getElementById("tries"), all = document.getElementById("tryall"), at = {};
+    /* first the choice: the game system (shared/advlink.js) or the normal questions. Once something is done, both are there */
+    var game = window.AdvLink && AdvLink.panel(document.getElementById("trygame"), l, {done:s.tries, normal:done ? 0 : n, onNormal:function(){ all.hidden = false; var b = document.querySelector("#trygame [data-normal]"); if (b) b.remove(); all.scrollIntoView({block:"start"}); }, onEnd:function(){ all.hidden = false; }, onSolved:function(ex, first){ if (at[ex.id]) at[ex.id](first); }});
+    if (game && !done) all.hidden = true;
     (l.try||[]).forEach(function(ex){
       var d = document.createElement("div"); box.appendChild(d);
-      ICA.exercise(d, ex, {onSolved:function(first){ s.tries[ex.id] = first ? 1 : 2; ICA.save(); var c = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length; document.getElementById("trycount").textContent = c; if (c === n){ document.getElementById("trynav").innerHTML = nextPartBtn(l,"try"); maybeComplete(l); markTabs(l); } }});
+      var solvedEx = function(first){ s.tries[ex.id] = first ? 1 : 2; ICA.save(); var c = (l.try||[]).filter(function(x){ return s.tries[x.id]; }).length; document.getElementById("trycount").textContent = c; if (c === n){ document.getElementById("trynav").innerHTML = nextPartBtn(l,"try"); maybeComplete(l); markTabs(l); } };
+      ICA.exercise(d, ex, {onSolved:solvedEx});
+      at[ex.id] = function(first){ if (!s.tries[ex.id]) solvedEx(first); d.innerHTML = '<div class="card" style="text-align:center"><b>Done on your game system ✓</b><br><button class="linkbtn" type="button">See the normal question</button></div>'; d.querySelector("button").onclick = function(){ d.innerHTML = ""; ICA.exercise(d, ex, {onSolved:solvedEx}); }; };
     });
     if (done === n) document.getElementById("trynav").innerHTML = nextPartBtn(l,"try");
   } else if (curPart === "apply"){
@@ -608,15 +617,17 @@ function deck(l, el){
       s.learn = 1; ICA.save(); markTabs(l);
       var left = nTries();
       h = ICA.mugi("yay", '<p><b>You finished the cards! 🎉</b></p><p class="small">'+(left ? "There "+(left === 1 ? "is 1 practice question" : "are "+left+" practice questions")+" left, then a short quiz." : "Next: try it for real, then a short quiz.")+'</p>', {cls:"mpop", say:["You finished the cards!", left ? "There’s a little practice left, then a short quiz." : "Next: try it for real, then a short quiz."]}) +
-        '<div class="stack">'+(left ? '<button class="btn primary" data-go="try">Practice ('+left+' left) →</button>' : '')+'<button class="btn'+(left ? '' : ' primary')+'" data-go="apply">Apply it in your world →</button><button class="btn" data-go="check">Quiz yourself →</button><button class="btn" id="dkagain">↺ Go through the cards again</button></div>';
+        '<div id="dkgame" style="margin:0 0 12px"></div><div class="stack">'+(left ? '<button class="btn primary" data-go="try">Practice ('+left+' left) →</button>' : '')+'<button class="btn'+(left ? '' : ' primary')+'" data-go="apply">Apply it in your world →</button><button class="btn" data-go="check">Quiz yourself →</button><button class="btn" id="dkagain">↺ Go through the cards again</button></div>';
     }
     box.innerHTML = '<div class="card lcard">'+h+'</div>';
     if (c.k === "ex"){
-      ICA.exercise(document.getElementById("dkex"), c.ex, {onSolved:function(first){
+      var solvedEx = function(first){
         s.tries[c.ex.id] = s.tries[c.ex.id] || (first ? 1 : 2); ICA.save(); markTabs(l); maybeComplete(l);
         document.getElementById("dkmugi").innerHTML = ICA.mugi(first ? "yay" : "tip", first ? "<b>Nailed it, first try!</b>" : "<b>Got there!</b> Mistakes on the way are how it sticks.", {small:true, cls:"mpop"});
-      }});
+      };
+      ICA.exercise(document.getElementById("dkex"), c.ex, {onSolved:solvedEx});
     }
+    if (c.k === "end" && window.AdvLink) AdvLink.panel(document.getElementById("dkgame"), l, {done:s.tries, onSolved:function(ex, first){ s.tries[ex.id] = s.tries[ex.id] || (first ? 1 : 2); ICA.save(); markTabs(l); maybeComplete(l); }, onEnd:function(){ var b = box.querySelector('[data-go="try"]'), n = nTries(); if (b){ if (n) b.textContent = "Practice (" + n + " left) →"; else b.remove(); } }});
     document.getElementById("dkbar").style.width = (100 * i / (cards.length - 1)) + "%";
     document.getElementById("dkpos").textContent = (i + 1) + " / " + cards.length;
     document.getElementById("dkprev").disabled = i === 0;

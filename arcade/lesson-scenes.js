@@ -19,7 +19,8 @@
 var DEFS = {}, K = "#3b2419";
 var MQ = root.matchMedia && root.matchMedia("(prefers-reduced-motion: reduce)");
 /* one animal for each course: the boss of its units, and the one behind its stall in Course Mix */
-var BOSS = {t1:"dachshund", t5:"redpanda", t6:"wolf", t2:"hedgehog", t3:"squirrel", t4:"owl", t7:"otter", e1:"uribo", e2:"fox", e3:"tanuki", e4:"duck", e5:"shimaenaga", m1:"shimaenaga", e6:"husky", a1:"frog", d1:"cat2", w1:"hen", h1:"cat0"};
+/* chosen by the owner, 24 Dec 2026, 17:32 */
+var BOSS = {t1:"hen", t2:"hedgehog", t3:"squirrel", t4:"owl", e1:"frog", e2:"fox", e3:"tanuki", e4:"ermine", e5:"corgi", e6:"cow", a1:"husky", d1:"cat2", w1:"bear", t5:"redpanda", t6:"wolf", t7:"otter", h1:"sheep", m1:"poodle", s1:"shimaenaga", b1:"goose", c1:"collie", t8:"rabbit"};
 
 /* ---------- painters: the Arcade's own pieces (ChickPix grass, trees and paths; Pair Up's barn; Kana Keys' fence and field) ---------- */
 var g = null, CP = null;

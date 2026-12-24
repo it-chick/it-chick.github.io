@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<meta name="robots" content="noindex">
+<title>Lesson games · Arcade · IT CHICK Academy</title>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
+<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
+<link rel="stylesheet" href="../shared/adventure.css?v=4660c183">
+<script src="../shared/catalog.js?v=e5648011"></script>
+<script src="../shared/engine.js?v=43cc15c2"></script>
+<script src="../data/tracks.js?v=aa7c0508"></script>
+<script src="../shared/arcadefx.js?v=8e0bc028"></script>
+<script src="../shared/chickpix.js?v=9e9ef761"></script>
+<script src="../shared/prizes.js?v=9e990c7c"></script>
+<script src="../shared/mosaics.js?v=e511a7a0"></script>
+<script src="../shared/gamesystem.js?v=ed46f149"></script>
+<script src="../shared/critters.js?v=8bd15ed1"></script>
+<script src="lesson-scenes.js?v=b9c8c86a"></script>
+<script src="../shared/advart.js?v=18407ecb"></script>
+<script src="../shared/advpick.js?v=84fac4a6"></script>
+<script src="../shared/adventure.js?v=bfede640"></script>
+<script src="../shared/games/swing.js?v=816bf1d3"></script>
+<script src="../shared/games/post.js?v=db770558"></script>
+<script src="../shared/games/train.js?v=23a69768"></script>
+<script src="../shared/games/scale.js?v=bb8af390"></script>
+<script src="../shared/advlink.js?v=b0824155"></script>
+<style>
+html,body{margin:0;background:#a9d18e;min-height:100%}
+#lg{max-width:600px;margin:0 auto;padding:0 14px 40px;box-sizing:border-box;color:#3b2419;font-family:"Comic Relief","Atkinson Hyperlegible","Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",sans-serif;text-align:center;position:relative}
+#lgtop{display:grid;grid-template-columns:48px 1fr 48px;align-items:center;gap:8px;margin:0 -14px;padding:8px 10px;background:#3b2419;color:#fff6e0}
+#lgtop a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;box-sizing:border-box;border:2px solid #c98f5c;border-radius:10px;background:#5a3826;color:#fff6e0;text-decoration:none;font-size:19px}
+#lgtop h1{margin:0;font:700 21px/1.2 "Comic Relief","Atkinson Hyperlegible",sans-serif;color:#fff6e0;text-align:center}
+#hero{display:block;width:calc(100% + 28px);margin:0 -14px;image-rendering:pixelated}
+.pan{margin:18px 3px 0;padding:14px 12px 16px;background:#fff8e8;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #ecd6a8}
+.pan h2{margin:0 0 10px;font:700 18px/1.25 "Comic Relief","Atkinson Hyperlegible",sans-serif;color:#3b2419;text-align:center}
+.pan label{display:block;font-weight:700;font-size:15px;margin:8px 0 4px}
+.pan select{width:100%;min-height:48px;padding:6px 10px;font:700 16.5px/1.3 "Comic Relief","Atkinson Hyperlegible","Hiragino Sans","Noto Sans JP",sans-serif;color:#3b2419;background:#fffdf6;border:3px solid #3b2419;border-radius:0;text-align:center;text-align-last:center;box-sizing:border-box}
+.pan .hint{margin:10px 0 0;font-size:15.5px;line-height:1.4}
+.gg{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px;padding:3px}
+.gg button{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0;padding:0 0 9px;border:0;background:#f3dcb0;color:#3b2419;font:16px/1.25 "Comic Relief","Atkinson Hyperlegible",sans-serif;text-align:center;cursor:pointer;touch-action:manipulation;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #d0a870}
+.gg canvas{display:block;width:100%;image-rendering:pixelated;border-bottom:3px solid #3b2419;box-sizing:border-box}
+.gg b{margin-top:6px;padding:0 4px}
+.gg small{font-size:14px;padding:0 6px;line-height:1.25}
+.gg button[aria-pressed=true]{background:#ffe07a;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,0 0 0 7px #f28434,inset 0 -4px 0 #e0a83a}
+.gg button:disabled{opacity:.5;cursor:default}
+.nn{display:flex;justify-content:center;gap:12px;margin:14px 0 0}
+.nn button{min-width:84px;min-height:46px;border:0;background:#f3dcb0;color:#3b2419;font:700 16px/1.2 "Comic Relief","Atkinson Hyperlegible",sans-serif;text-align:center;cursor:pointer;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -3px 0 #d0a870}
+.nn button[aria-pressed=true]{background:#ffd65c;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -3px 0 #e0a83a}
+#go{display:block;position:sticky;bottom:14px;z-index:5;width:calc(100% - 6px);margin:20px 3px 0;min-height:60px;border:0;background:#f28434;color:#2b1a12;font:700 21px/1.2 "Comic Relief","Atkinson Hyperlegible",sans-serif;text-align:center;cursor:pointer;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -5px 0 #c2601e}
+#go:disabled{opacity:.55}
+#lg button:focus-visible,#lg select:focus-visible,#lg a:focus-visible{outline:3px solid #1f5a5c;outline-offset:5px}
+#res{background:#ffe9a0}
+#res p{margin:0;font-size:17px;line-height:1.45}
+@media(min-width:560px){.gg{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<main id="lg">
+<header id="lgtop"><a href="index.html" aria-label="Back to the Arcade">←</a><h1>Lesson games</h1><span></span></header>
+<canvas id="hero" aria-hidden="true"></canvas>
+<section class="pan" id="res" role="status" hidden></section>
+<section class="pan" aria-labelledby="h-c"><h2 id="h-c">What do you want to practice?</h2><label for="s-c">Course</label><select id="s-c"></select><label for="s-u">Lessons</label><select id="s-u"></select><p class="hint" id="cnt" role="status"></p></section>
+<section class="pan" aria-labelledby="h-g"><h2 id="h-g">Pick a game</h2><div class="gg" id="gg"></div></section>
+<section class="pan" aria-labelledby="h-n"><h2 id="h-n">How many rounds?</h2><div class="nn" id="nn"></div></section>
+<button type="button" id="go">Play</button>
+</main>
+<script>
+"use strict";
+(function(){
+var $ = function(q){ return document.querySelector(q); }, CP = ChickPix, CR = Critters, P = LessonScenes.P, A = AdvArt, AP = AdvPick, D = window.LG_DATA = window.LG_DATA || {}, rm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+var GAMES = [["any", "Surprise me", "A little of everything"], ["swing", "Swing gate", "Left or right?"], ["post", "Parcel post", "Match, on foot"], ["train", "Farm train", "Arrange, then test"], ["scale", "Apple scale", "Build the number"],
+  ["chicks", "Runaway chicks", "Sort"], ["bridge", "Plank bridge", "Put in order"], ["cave", "Dark cave", "Find the pairs"], ["paws", "Paw prints", "Spot the right signs"], ["gate", "Locked gate", "Type the answer"]].filter(function(g){ return g[0] === "any" || AP.FIT[g[0]]; });
+var a = ICA.load(); a.arcade = a.arcade || {}; var M = a.arcade.lg = a.arcade.lg || {}, units = [], pool = [];
+/* ---------- content ---------- */
+function done(id){ return ICA.lessonDone(id); }
+function doneIn(t){ return Object.keys(a.lessons || {}).filter(function(id){ return id.split("u")[0] === t && done(id); }).length; }
+var tracks = Object.keys(ICA.tracks).filter(function(t){ return /^[a-z]\d+$/.test(t) && (window.LG_TRACKS || true); }).sort(function(p, q){ return ICA.tracks[p].n - ICA.tracks[q].n; });
+if (tracks.indexOf(M.c) < 0){ var mine = (a.tracks || []).filter(function(t){ return tracks.indexOf(t) > -1; }); M.c = tracks.slice().sort(function(p, q){ return doneIn(q) - doneIn(p) || (mine.indexOf(q) > -1) - (mine.indexOf(p) > -1); })[0]; }
+$("#s-c").innerHTML = tracks.map(function(t){ return '<option value="' + t + '">' + ICA.esc(ICA.tracks[t].name) + "</option>"; }).join(""); $("#s-c").value = M.c;
+function need(t, ok){ if (D[t]) return ok(); var s = document.createElement("script"); s.src = ICA.base + "data/lg/" + t + ".js?v=" + ICA.dataV("data/lg/" + t + ".js"); s.onload = ok; s.onerror = function(){ $("#cnt").textContent = "This course didn’t load. Check your connection and pick it again."; }; document.head.appendChild(s); }
+function course(first){ M.c = $("#s-c").value; $("#cnt").textContent = "Opening the course…"; $("#go").disabled = true; var t = M.c; need(t, function(){ if (t !== M.c) return; units = D[t]; var n = lessons("done").length;
+  $("#s-u").innerHTML = (n ? '<option value="done">Lessons I’ve finished (' + n + ")</option>" : "") + '<option value="all">The whole course</option>' + units.map(function(u){ return '<option value="' + u.id + '">Unit ' + u.n + ": " + ICA.esc(u.t.replace(/\[([^\]]+)\]\{[^}]+\}/g, "$1")) + "</option>"; }).join("");
+  $("#s-u").value = first && M.u && $("#s-u").querySelector('option[value="' + M.u + '"]') ? M.u : n ? "done" : units[0].id; content(); }); }
+function lessons(u){ var L = []; units.forEach(function(x){ if (u === "all" || u === "done" || x.id === u) x.l.forEach(function(l){ if (u !== "done" || done(l.id)) L.push(l); }); }); return L; }
+function content(){ M.u = $("#s-u").value; pool = []; lessons(M.u).forEach(function(l){ l.g.forEach(function(x){ AP.all(x).forEach(function(f){ pool.push({kind: f.kind, ex: x, l: l.id}); }); }); }); draw(); ICA.save(); }
+function of(k){ return k === "any" ? pool : pool.filter(function(p){ return p.kind === k; }); }
+/* ---------- the choices ---------- */
+function draw(){ if (!of(M.g || "any").length) M.g = "any"; M.g = M.g || "any"; M.n = [1, 3, 5].indexOf(M.n) > -1 ? M.n : 3;
+  GAMES.forEach(function(g){ var b = $('[data-g="' + g[0] + '"]'), n = of(g[0]).length; b.disabled = !n; b.setAttribute("aria-pressed", String(M.g === g[0])); b.querySelector("small").textContent = n ? g[2] : "Not in these lessons"; });
+  [].forEach.call(document.querySelectorAll("#nn button"), function(b){ b.setAttribute("aria-pressed", String(+b.dataset.n === M.n)); }); var n = of(M.g).length, ids = {}, u; pool.forEach(function(p){ ids[p.ex.id] = 1; }); u = Object.keys(ids).length; $("#cnt").textContent = u + (u === 1 ? " exercise" : " exercises") + " to play with here."; $("#go").disabled = !n; }
+$("#gg").innerHTML = GAMES.map(function(g){ return '<button type="button" data-g="' + g[0] + '" aria-pressed="false"><canvas width="84" height="52" aria-hidden="true"></canvas><b>' + g[1] + "</b><small>" + g[2] + "</small></button>"; }).join("");
+$("#nn").innerHTML = [1, 3, 5].map(function(n){ return '<button type="button" data-n="' + n + '" aria-pressed="false">' + n + "</button>"; }).join("");
+$("#gg").onclick = function(e){ var b = e.target.closest("[data-g]"); if (!b || b.disabled) return; M.g = b.dataset.g; A.snd.tap(); draw(); ICA.save(); };
+$("#nn").onclick = function(e){ var b = e.target.closest("[data-n]"); if (!b) return; M.n = +b.dataset.n; A.snd.tap(); draw(); ICA.save(); };
+$("#s-c").onchange = function(){ course(); }; $("#s-u").onchange = content;
+/* ---------- a run: different lessons, games that take turns, and nothing you just played ---------- */
+function pick(n){ var seen = M.seen || (M.seen = []), out = [], left = Adventure.shuffle(of(M.g).slice()).sort(function(p, q){ return seen.indexOf(p.ex.id) - seen.indexOf(q.ex.id); });
+  while (out.length < n && left.length){ var last = out[out.length - 1], c = left.map(function(p, i){ return [(seen.indexOf(p.ex.id) > -1 ? 9 : 0) + out.filter(function(o){ return o.kind === p.kind; }).length * 3 + (last && last.kind === p.kind ? 1 : 0) + (out.some(function(o){ return o.l === p.l; }) ? 2 : 0), i]; }).sort(function(p, q){ return p[0] - q[0] || p[1] - q[1]; })[0]; c = left[c[1]]; out.push(c); left = left.filter(function(p){ return p.ex.id !== c.ex.id; }); }
+  M.seen = seen.concat(out.map(function(o){ return o.ex.id; })).slice(-60); return out; }
+function play(){ var run = pick(M.n), res = $("#res"); if (!run.length) return; ICA.save(); res.hidden = true; var name = GAMES.filter(function(g){ return g[0] === M.g; })[0][1];
+  Adventure.play({title: name, theme: AP.themeOf(M.c), steps: run.map(function(p){ return AP.step(p, M.c); }), endLabel: "Done", onQuit: function(){ $("#go").focus(); }, onDone: function(r){ var ok = run.length - r.missed.length, t = window.ICAPrizes ? ICAPrizes.earn("lesson." + M.g, run.length * 40 + ok * 60) : null;
+    res.innerHTML = "<p><b>" + (r.first ? (run.length > 1 ? "Perfect! " + run.length + " games without a mistake." : "Perfect! Not one mistake.") : "Well done! " + (run.length > 1 ? ok + " of " + run.length + " games without a mistake." : "You got there.")) + "</b>" + (t ? "<br>+" + ICAPrizes.tk(t.n) + " 🎟️" : "") + "</p>"; res.hidden = false; $("#go").textContent = "Play again"; window.scrollTo(0, 0); $("#go").focus({preventScroll: true}); }}); }
+$("#go").onclick = play;
+/* ---------- pictures ---------- */
+var hero = $("#hero"), hg = hero.getContext("2d"), t = 0, last = 0, HS = {W: 0, H: 60, t: 0, rm: rm, g: hg, CP: CP, CR: CR, v: {}};
+function thumbs(){ [].forEach.call(document.querySelectorAll("#gg canvas"), function(c){ var k = c.parentNode.dataset.g, b = document.createElement("canvas"); b.width = 180; b.height = 72; var g = c.getContext("2d"); g.imageSmoothingEnabled = false; if (k === "any"){ var S = {W: 84, H: 52, t: 0, rm: true, g: g, CP: CP, CR: CR, v: {}}; CP.use(g); P.use(g, CP); P.lawn(S); [["owl", 16, 26], ["otter", 66, 26], ["collie", 20, 49], ["dachshund", 65, 49]].forEach(function(q){ P.critter(S, q[0], "rest", q[1], q[2]); CP.use(g); }); P.chick(S, "happy", 42, 38); } else { AdvLink.picture(b, k); g.drawImage(b, -({chicks: 64, paws: 44}[k] || 48), -({chicks: 14, cave: 12, paws: 9, gate: 6}[k] || 10)); } }); }
+function size(){ var w = Math.min(600, document.documentElement.clientWidth), z = w < 560 ? 2 : 3; HS.W = hero.width = Math.ceil(w / z); hero.height = HS.H; hero.style.height = HS.H * z + "px"; hero.style.width = HS.W * z + "px"; paint(); }
+var CAST = ["collie", "otter", null, "owl", "dachshund"];
+function paint(){ var W = HS.W, i; hg.imageSmoothingEnabled = false; CP.use(hg); P.use(hg, CP); A.use(hg); A.box(0, 0, W, 26, "#bde3f6"); P.cloud(18 + Math.round(rm ? 0 : (HS.t * 1.5) % (W + 40)) - 30, 6); P.cloud(W - 50, 3); P.hill(-14, 28, 110, 14, "#86c072"); P.hill(W - 100, 28, 120, 11, "#9ad080"); for (var x = 0; x < W; x += 20) for (var y = 26; y < 60; y += 20) CP.grass(x, y, x + 7); for (i = 0; i <= W; i += 12) A.ob(i - 1, 24, 3, 11, "#c08a5c"); A.box(0, 27, W, 2, "#a87650"); A.sunflower(9, 46); A.sunflower(W - 10, 46);
+  CAST.forEach(function(n, k){ var px = Math.round(W * (.17 + k * .165)); if (n) P.critter(HS, n, "rest", px, 53, {phase: k * 1.7, flip: k > 2}); else { CP.use(hg); P.chick(HS, "happy", px, 55); } CP.use(hg); P.use(hg, CP); A.use(hg); }); A.butterflies(HS, 2, 6, 30); }
+function loop(now){ requestAnimationFrame(loop); if (now - last < 60 || document.hidden || document.querySelector(".adv")) return; HS.t += Math.min(.1, (now - last) / 1000); last = now; if (window.scrollY < 220) paint(); }
+CP.use(hg); CP.sprites(); size(); thumbs(); window.addEventListener("resize", function(){ size(); if (units.length) content(); }); if (!rm) requestAnimationFrame(loop);
+course(true);
+})();
+</script>
+</body>
+</html>

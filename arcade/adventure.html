@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>The Night Market · IT CHICK Academy</title>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
+<link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
+<link rel="stylesheet" href="../shared/adventure.css?v=4660c183">
+<script src="../shared/catalog.js?v=e5648011"></script>
+<script src="../shared/engine.js?v=43cc15c2"></script>
+<script src="../shared/arcadefx.js?v=8e0bc028"></script>
+<script src="../shared/chickpix.js?v=9e9ef761"></script>
+<script src="../shared/prizes.js?v=9e990c7c"></script>
+<script src="../shared/critters.js?v=8bd15ed1"></script>
+<script src="lesson-scenes.js?v=b9c8c86a"></script>
+<script src="../shared/advart.js?v=18407ecb"></script>
+<script src="../shared/advpick.js?v=84fac4a6"></script>
+<script src="../shared/advlink.js?v=b0824155"></script>
+<script src="../shared/adventure.js?v=bfede640"></script>
+<script src="../data/adventure-e3u3.js?v=9e8f15be"></script>
+<script src="../data/e3u3.js?v=a43deb0a"></script>
+<style>
+html,body{margin:0;background:#1d2347;min-height:100%}
+</style>
+</head>
+<body>
+<script>
+"use strict";
+/* The Night Market as a page of its own: the map of Japanese Foundations, Unit 3 (shared/games/map.js). In a lesson the same map opens on the game system (shared/advlink.js). */
+(function(){
+var U = ICA.unitById.e3u3, TEST = /[?&]test=1/.test(location.search) || window.ADV_TEST;
+AdvLink.mapReady(U).then(function(){ AdvLink.map(U, {
+  open: function(l){ return TEST || ICA.lessonDone(l.id); }, done: function(l){ return ICA.lessonState(l.id).tries || {}; },
+  solved: function(l, x, first){ var s = ICA.lessonState(l.id); if (ICA.lessonDone(l.id) && !s.tries[x.id]) s.tries[x.id] = first ? 1 : 2; },
+  read: window.ADV_TEST ? null : function(s){ location.href = "../quests/index.html#" + s.id; }, quit: function(){ location.href = window.ADV_HOME || "index.html"; }}); });
+})();
+</script>
+</body>
+</html>

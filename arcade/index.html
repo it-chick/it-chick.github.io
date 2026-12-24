@@ -21,29 +21,31 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/catalog.js?v=v333"></script>
-<script src="../shared/engine.js?v=v333"></script>
-<script src="../shared/music.js?v=v333"></script>
-<script src="../shared/score.js?v=v333"></script>
+<script src="../shared/catalog.js?v=e5648011"></script>
+<script src="../shared/engine.js?v=43cc15c2"></script>
+<script src="../shared/music.js?v=88056df2"></script>
+<script src="../shared/score.js?v=1df73f9d"></script>
 <script src="../shared/kanjilab.js?v=d69c1c88"></script>
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=21bba96d"></script>
 <script src="../shared/chipmusic.js?v=d84564c9"></script>
-<script src="../shared/arcadefx.js?v=e2cd0fbe"></script>
+<script src="../shared/arcadefx.js?v=8e0bc028"></script>
 <script src="../shared/chickpix.js?v=9e9ef761"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="prizes.css?v=1">
-<script src="../shared/prizes.js?v=ce647d4a"></script>
-<script src="../shared/critters.js?v=0ee3e50c"></script>
+<script src="../shared/mosaics.js?v=e511a7a0"></script>
+<script src="../shared/gamesystem.js?v=ed46f149"></script>
+<script src="../shared/prizes.js?v=9e990c7c"></script>
+<script src="../shared/critters.js?v=8bd15ed1"></script>
 <script src="../shared/arcadebank.js?v=589c0b70"></script>
 <script src="../data/arcade-bank.js?v=346e7b13"></script>
-<script src="lesson-scenes.js?v=8ff847fb"></script>
+<script src="lesson-scenes.js?v=b9c8c86a"></script>
 <script src="scenes/practice.js?v=a3eca6b4"></script>
 <script src="scenes/cards.js?v=7a8d25da"></script>
 <script src="scenes/blitz.js?v=1286be03"></script>
 <script src="scenes/survival.js?v=c162e227"></script>
 <script src="scenes/boss.js?v=8a4daf54"></script>
-<script src="scenes/mix.js?v=9bb367ef"></script>
+<script src="scenes/mix.js?v=fe7725ca"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Your lessons, Skill games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -345,7 +347,7 @@ dialog.dlg::backdrop{background:rgba(20,10,6,.55)}
 .tgh .tog .chev{flex:none;width:16px;height:16px;color:var(--soft);transition:transform .18s}
 .tgh .tog[aria-expanded=true] .chev{transform:rotate(90deg)}
 .tgh .tog .ic{flex:none;font-size:1.05em;line-height:1}
-.tgh .tog .tn{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.25}
+.tgh .tog .tn{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.25}
 .tgh .n{font-family:var(--mono);font-size:.76em;color:var(--soft);font-weight:600;flex:none;min-width:2.9em;text-align:right}
 .tgh .gall{flex:none;width:42px;height:44px;display:grid;place-items:center;cursor:pointer}
 .tgh .gall input{width:22px;height:22px;margin:0;accent-color:var(--lupine)}
@@ -1135,6 +1137,8 @@ var TPIC = {
   coop: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 15, W, TH - 15, "#efe2c4"); CP.px(0, 15, W, 1, "#c9a27a"); CP.px(0, 16, W, 1, "#dcc49a");
     for (var X = 4; X < W; X += 11) CP.px(X, 19 + (X * 5) % 7, 2, 1, "#fff8e4");
     lcoop(CP, x0 - 3, 0, "A", "#ffd65c"); lcoop(CP, x0 + 30, 0, "B", CP.C.W); tchick(CP, x, x0 + 11, 7, CP.sprites().happy); },
+  /* Lesson games: Scout and the chick at the pen's fence */
+  lgames: function(CP, x, W, x0){ lgrass(CP, W); var K = CP.C.K; CP.px(0, 4, W, 4, K); CP.px(0, 5, W, 2, "#c08a5c"); for (var X = 3; X < W; X += 9){ CP.px(X - 1, 0, 5, 12, K); CP.px(X, 1, 3, 10, "#dcae7c"); } if (window.Critters) Critters.draw(x, "collie", "rest", 0, x0 + 9, 26, {f: 0}); CP.use(x); tchick(CP, x, x0 + 24, 6, CP.sprites().happy); },
   practice: function(CP, x, W, x0){ lgrass(CP, W); CP.px(0, 19, W, 9, CP.C.K); CP.px(0, 20, W, 8, "#7a4a2e"); for (var X = 2; X < W; X += 7) CP.px(X, 23 + X % 3, 3, 1, "#673c24");
     [["#f6968c", 27], ["#ffd65c", 38], ["#c0a8cc", -5], ["#fffcf0", 49]].forEach(function(f){ var X = x0 + f[1]; CP.px(X, 13, 2, 10, "#3f7a46"); CP.px(X - 3, 18, 3, 2, "#5e9e58"); CP.px(X + 2, 16, 3, 2, "#86c072"); CP.blob(X, 9, 5, 5, CP.C.K); CP.blob(X, 9, 4, 4, f[0]); CP.blob(X, 9, 1, 1, "#c98f2e"); });
     tchick(CP, x, x0 + 3, 2, CP.sprites().happy); },
@@ -1358,6 +1362,7 @@ function home(){
     /* Coop Corners' quiz run is a lesson game: first here, the same size as the others (owner, 23 Dec 2026) */
     '<div class="games kgrid">'+
       card("coop","Coop Corners","coop","Run to the right answer","c6",{href:"coop.html#quiz"})+
+      card("lgames","Lesson games",null,"Pick a game, pick your lessons","c4",{href:"lessongames.html"})+
       card("practice","Practice","practice","10 questions, no time limit","c1")+
       card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" due" : "No score"})+
       card("blitz","Blitz","blitz","Quick questions, quick points","c3")+
@@ -2305,7 +2310,7 @@ var CREATURE = ["Hedgehog"];
 var SKIP = /^(the|a|an|what|how|why|and|of|in|to|for|your|from|with|on|at|is|it|its|n\d)$/i;
 function bossOf(u){
   var h = 0; for (var c = 0; c < u.id.length; c++) h = (h * 31 + u.id.charCodeAt(c)) >>> 0;
-  var L = window.LessonScenes, cr = L && window.Critters && L.BOSS[u.track], c0 = cr && [cr, {cat0:"Cat", cat2:"Cat", uribo:"Boar", shimaenaga:"Tit"}[cr] || Critters.NAMES[cr][1].replace(/(^| )([a-z])/g, function(m){ return m.toUpperCase(); })];
+  var L = window.LessonScenes, cr = L && window.Critters && L.BOSS[u.track], c0 = cr && [cr, {cat0:"Cat", cat2:"Cat", uribo:"Boar", shimaenaga:"Songbird", ermine:"Stoat"}[cr] || Critters.NAMES[cr][1].replace(/(^| )([a-z])/g, function(m){ return m.toUpperCase(); })];
   var w = (u.title.replace(/[^A-Za-z0-9 \-]/g, " ").split(/\s+/).filter(function(x){ return x && !SKIP.test(x); })[0] || "Quiz");
   if (/[^s]s$/.test(w) && !/(is|us|ics|ss)$/.test(w) && w.length > 4) w = w.slice(0, -1);   // "Computers" → "The Computer Gremlin"
   return {h:h, name:"The " + w.charAt(0).toUpperCase() + w.slice(1) + " " + (c0 ? c0[1] : CREATURE[h % CREATURE.length]), critter:c0 && c0[0]};

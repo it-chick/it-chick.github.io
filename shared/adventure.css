@@ -1,0 +1,62 @@
+/* The adventure (Dec 2026): full-screen challenges for the map (arcade/adventure.html) and for one round inside a lesson. Text is always centered (owner, 23 Dec). */
+.adv{position:fixed;inset:0;z-index:900;background:#1d2347;color:#3b2419;display:flex;justify-content:center;font-family:"Comic Relief","Atkinson Hyperlegible","Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",sans-serif;text-align:center;-webkit-tap-highlight-color:transparent;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.adv.farm{background:#7fae66}
+.adv-in{position:relative;width:100%;max-width:600px;height:100%;display:flex;flex-direction:column;overflow:hidden;background:#a9d18e}
+.adv-top{border-bottom:4px solid #2a1810;box-shadow:inset 0 -4px 0 #6e4630;flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;background:#3b2419;color:#fff6e0;min-height:44px}
+.adv-top button{min-width:44px;min-height:44px;border:2px solid #c98f5c;border-radius:10px;background:#5a3826;color:#fff6e0;font:700 17px/1 inherit;font-family:inherit;padding:0 12px;cursor:pointer}
+.adv-pips{display:flex;gap:6px;align-items:center;justify-content:center;flex:1;flex-wrap:wrap;font-weight:700}
+.adv-pips i{width:12px;height:16px;border:2px solid #c98f5c;border-radius:5px;box-sizing:border-box;background:#4a2e20}.adv-pips i.on{background:#ffd65c;border-color:#ff9a4a;box-shadow:0 0 9px 2px rgba(255,190,80,.75)}
+.adv-stage{position:relative;flex:1;min-height:0;overflow:hidden}
+.adv-stage canvas{position:absolute;left:0;top:0;image-rendering:pixelated}
+/* a word on the stage: a little pixel board, its corners cut by the shadow frame */
+.adv-l{position:absolute;left:0;top:0;box-sizing:border-box;margin:3px;border:0;background:#fff6e0;color:#2b1a12;border-radius:0;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #e6d2a8,inset 0 3px 0 #fffdf6;padding:5px 11px 8px;font:700 18px/1.3 "Comic Relief","Atkinson Hyperlegible","Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",sans-serif;text-align:center;max-width:300px;min-width:44px;min-height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;will-change:transform;text-wrap:balance}
+button.adv-l{cursor:pointer;animation:advpop .28s backwards}@keyframes advpop{0%{translate:0 10px;opacity:0}70%{translate:0 -2px;opacity:1}100%{translate:0 0}}
+.adv-l>span{display:block}.adv-l small{display:block;font-weight:400;font-size:14px;line-height:1.2}.adv-l rt{font-size:.55em}
+button.adv-l:active{box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 4px 0 rgba(59,36,25,.25)}
+.adv-l.wood{background:#d09a66;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #a8744a,inset 0 3px 0 #ecc48e}
+.adv-l.sel{background:#ffd65c;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #e0a030,inset 0 3px 0 #fff0b0}
+.adv-l.good{background:#c8e6b0;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #94c078,inset 0 3px 0 #ecf8e0}
+.adv-l.bad{background:#f6b4a4;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #d98a78,inset 0 3px 0 #ffdcd2}
+.adv-l.dim{background:#3c4270;color:#dfe3fb;box-shadow:0 -3px 0 #10132e,0 3px 0 #10132e,3px 0 0 #10132e,-3px 0 0 #10132e,inset 0 -4px 0 #2a2f58,inset 0 3px 0 #5a62a0}
+.adv-l.plk{transition:opacity .25s;background:none;box-shadow:none;margin:0;color:#2b1a12;animation:none}.adv-l.plk:disabled{color:#2b1a12;opacity:1}
+.adv-l.tile{min-width:0;min-height:0;padding:0 0 4px;font-size:29px;line-height:1;background:#fff3d6}.adv-l.small{min-width:0;padding:5px 14px 8px;font-size:20px;background:#e6d2a8}
+.adv-l.plate{background:#2b1a12;color:#ffe9b0;font-size:27px;letter-spacing:.06em;padding:4px 8px;min-height:46px;box-shadow:0 -3px 0 #c98f5c,0 3px 0 #c98f5c,3px 0 0 #c98f5c,-3px 0 0 #c98f5c}.adv-l.plate.good{color:#c8e6b0;background:#24401f}.adv-l.plate.bad{color:#ffc0b0;background:#5a2018}
+.adv-l .cur{display:inline-block;width:3px;height:.9em;background:#ffd65c;vertical-align:-.1em;margin-left:3px;animation:advcur 1s steps(2) infinite}@keyframes advcur{50%{opacity:0}}
+.adv-l.go{background:#ffd65c;font-size:20px;padding:6px 24px 10px;min-height:48px;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #e0a030,inset 0 3px 0 #fff0b0}
+.adv-l.shake>span{animation:advsh .35s}@keyframes advsh{25%{transform:translateX(-5px)}50%{transform:translateX(5px)}75%{transform:translateX(-3px)}}
+.adv button:focus-visible{outline:4px solid #6fb0ff;outline-offset:4px}
+.adv-say{flex:none;position:relative;height:112px;background:#3b2419;z-index:5}
+.adv-wrap{position:absolute;left:0;right:0;bottom:0}
+/* the name on a little board on the edge of the text */
+.adv-tag{position:absolute;left:13px;top:-13px;z-index:2;max-width:calc(100% - 26px);box-sizing:border-box;overflow:hidden;text-overflow:ellipsis;font:700 15px/1.2 "Silkscreen","Comic Relief","Noto Sans JP",sans-serif;font-style:normal;text-align:center;white-space:nowrap;padding:4px 16px 6px;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -3px 0 rgba(0,0,0,.22),inset 0 2px 0 rgba(255,255,255,.35)}
+.adv-tag small{margin-left:4px;font-size:.9em;font-weight:400}
+.adv-tag::before,.adv-tag::after{content:"";position:absolute;top:50%;width:4px;height:4px;margin-top:-3px;background:rgba(59,36,25,.65)}.adv-tag::before{left:5px}.adv-tag::after{right:5px}
+.adv-bub{position:relative;min-height:112px;box-sizing:border-box;max-height:60vh;overflow:auto;display:flex;align-items:center;justify-content:center;gap:12px;padding:20px 14px 12px;background:#fff8e8;border-top:4px solid #3b2419;box-shadow:inset 0 4px 0 #c98f5c;font-size:17px;line-height:1.4}
+.adv-bub canvas{flex:none;width:68px;height:68px;image-rendering:pixelated;background:#a9d18e;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419;margin:3px}.adv-bub p{margin:0;text-wrap:balance;flex:1;text-align:center}.adv-bub b{font-weight:700}
+.adv-bub.oops{background:#ffeae2}.adv-bub.yay{background:#f0f8e2}
+.adv-bub .adv-next{display:block;margin:10px auto 3px;min-height:44px;padding:4px 24px 8px;border:0;border-radius:0;background:#ffd65c;color:#2b1a12;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #e0a030,inset 0 3px 0 #fff0b0;font:700 18px/1.2 inherit;font-family:inherit;cursor:pointer;text-align:center}
+.adv-wipe{position:absolute;left:50%;top:50%;width:260vmax;height:260vmax;margin:-130vmax 0 0 -130vmax;border-radius:50%;box-shadow:0 0 0 200vmax #10132e;z-index:9;pointer-events:none;transition:width .4s ease-in,height .4s ease-in,margin .4s ease-in;visibility:hidden}
+.adv-wipe.shut{width:0;height:0;margin:0}
+.adv-wipe.live{visibility:visible}
+@media (prefers-reduced-motion:reduce){.adv-l.shake>span,button.adv-l,.adv-l .cur{animation:none}.adv-wipe{transition:none}}
+.adv:focus{outline:none}
+.adv-title{position:absolute;inset:0;z-index:4;display:flex;justify-content:center;align-items:flex-start;background:rgba(16,19,46,.45);cursor:pointer;transition:background .3s}
+.adv-title>div{position:relative;margin-top:20%;padding:14px 26px 18px;background:#d09a66;color:#2b1a12;text-align:center;box-shadow:0 -4px 0 #3b2419,0 4px 0 #3b2419,4px 0 0 #3b2419,-4px 0 0 #3b2419,inset 0 -5px 0 #a8744a,inset 0 4px 0 #ecc48e;animation:advdrop .55s cubic-bezier(.3,1.4,.5,1) backwards;transition:transform .3s ease-in}
+.adv-title>div::before,.adv-title>div::after{content:"";position:absolute;bottom:100%;width:4px;height:60vh;background:#5a3826;left:26px}.adv-title>div::after{left:auto;right:26px}
+.adv-title b{display:block;font-size:27px;line-height:1.2}.adv-title span{display:block;font-size:17px;margin-top:3px}
+@keyframes advdrop{from{transform:translateY(-70vh)}}
+.adv-title.up{background:transparent}.adv-title.up>div{transform:translateY(-80vh)}
+.adv-two{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}.adv-bub .adv-next.no{background:#e6d2a8;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #c4a878,inset 0 3px 0 #f6e8c8}.adv-two .adv-next{margin:10px 0 3px!important}
+@media (prefers-reduced-motion:reduce){.adv-title>div{animation:none;transition:none}}
+.adv.sm .adv-l{font-size:15.5px;line-height:1.28;padding:4px 9px 7px}.adv.sm .adv-l.tile{font-size:26px;padding:0 0 4px}.adv.sm .adv-l.go{font-size:19px;padding:5px 22px 9px}.adv.sm .adv-l.plate{font-size:26px}.adv.sm .adv-l.small{font-size:19px}.adv.sm .adv-bub{font-size:16px}
+.adv-l.note{background:#e6efc6;box-shadow:none;margin:0;min-height:0;padding:3px 10px;color:#3b2419;font-weight:400}
+.adv-l.plate u{text-decoration:none;font-size:15px;opacity:.85;margin-left:8px;letter-spacing:0}
+.adv-bub ol{margin:0 0 4px;padding:0;list-style-position:inside;font-size:15.5px;line-height:1.35}.adv-bub ol li{margin:1px 0}
+/* small phones: no picture beside a long text, so the game stays in view */
+@media (max-height:640px){.adv-say,.adv-bub{min-height:96px}.adv-say{height:96px}.adv-bub{font-size:15.5px;line-height:1.35;padding:17px 12px 8px}.adv-tag{font-size:13.5px;padding:3px 14px 5px}.adv-bub canvas{width:51px;height:51px}}
+@media (max-height:640px) and (max-width:374px){.adv-bub canvas{display:none!important}}
+/* the choice inside a lesson */
+.advoffer{text-align:center;display:grid;gap:12px;margin:0 0 14px}
+.advoffer button{display:block;width:100%;text-align:center;border:3px solid #3b2419;border-radius:12px;background:#fff6e0;color:#3b2419;padding:0 0 12px;overflow:hidden;font:inherit;cursor:pointer}
+.advoffer button b{display:block;font-size:20px;margin-top:10px}.advoffer button.plain{padding:12px;background:#fffdf6}.advoffer button.plain b{margin-top:0}
+.advoffer canvas{display:block;width:100%;height:auto;image-rendering:pixelated;border-bottom:3px solid #3b2419}

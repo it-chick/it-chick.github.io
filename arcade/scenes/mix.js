@@ -6,7 +6,7 @@ var P = L.P, K = P.K, box = P.box, ob = P.ob, GAP = 66, BACK = 42, PATH = 56, FE
 var CLOTH = [["#d9644a", "#a83f2c"], ["#5b93c6", "#3f6f9e"], ["#5e9e58", "#3f7a46"], ["#ecaa3e", "#b98030"], ["#a688c0", "#7d6398"], ["#f6968c", "#cf6a62"], ["#4f9a94", "#35736e"]];
 var PARTY = ["#d9644a", "#ffd65c", "#5b93c6", "#86c072", "#f6968c", "#fffcf0"];
 /* keepers for the stalls in between; the big dogs do not fit behind a counter, and the collie walks with us */
-var KEEP = ["squirrel", "shimaenaga", "fox", "hen", "otter", "cat1", "redpanda", "frog", "husky", "rabbitw", "owl", "dachshund", "tanuki", "cat0", "hedgehog", "duck", "rabbit", "wolf", "hstoat", "uribo", "cat2"];
+var KEEP = ["squirrel", "shimaenaga", "fox", "hen", "otter", "cat1", "redpanda", "frog", "husky", "rabbitw", "owl", "dachshund", "tanuki", "cat0", "hedgehog", "duck", "rabbit", "wolf", "hstoat", "uribo", "cat2", "golden", "corgi", "poodle", "shiba", "kuroshiba", "stoat", "ermine"];
 /* rest pictures that look to the right */
 var RIGHT = /dachshund|wolf|hedgehog|squirrel|uribo|fox|duck|husky|cat/;
 /* happy in the space of a stall: [first frame, frames, back again?, dx to take out] (some happy dances run or jump about) */
