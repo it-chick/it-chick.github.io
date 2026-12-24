@@ -9,6 +9,8 @@
    - If the device's voice fails (no sound, an error, or "done" before it could have spoken), it tries the sentence
      once more, then stops with a message. Before 13 Dec 2026 a failing voice skipped every sentence at once and
      raced to the end of the book in silence.
+   - 24 Dec 2026: skips closed boxes; reads the text of list items that hold another list; says powers, charges, music
+     signs and short formulas in words (the page itself isn't changed); a voice that hangs is noticed and tried again.
    Usage: ICAListen.attach(articleEl, {button: el, next: function(){ return the next-page link or null }}). */
 (function(){
   "use strict";
@@ -16,7 +18,7 @@
   if (!SS || !U){ window.ICAListen = {attach: function(){}, supported: false, stop: function(){}}; return; }
   var HL = !!(window.CSS && CSS.highlights && window.Highlight);
   var art = null, opts = {}, list = [], at = 0, playing = false, bar = null, token = 0, voices = [];
-  var spoke = false, fails = 0, note = "", plain = false;   /* plain: the chosen voice failed, so let the device pick its own */   /* spoke: the voice really started on this page; fails: failures in a row */
+  var dog = 0, spoke = false, fails = 0, note = "", plain = false;   /* plain: the chosen voice failed, so let the device pick its own */   /* spoke: the voice really started on this page; fails: failures in a row */
   var RATES = [0.8, 1, 1.2, 1.5];
   function st(){ try { return ICA.load().settings; } catch(e){ return {}; } }
   function save(){ try { ICA.save(true); } catch(e){} }
@@ -26,19 +28,54 @@
   /* ---- what to read: leaf text blocks, minus page furniture, notes and code ---- */
   var BLOCKS = "h1,h2,h3,h4,p,li,figcaption,blockquote,dt,dd";
   var SKIP = ".rtools,.printrow,.rnav,.credit,.fn,.noprint,nav,pre,table,.eyebrow,.ra-bar,script,style";
+  var WORDS = /[A-Za-z0-9぀-ヿ一-鿿]/;
   function blocks(){
     return Array.prototype.filter.call(art.querySelectorAll(BLOCKS), function(el){
-      if (el.closest(SKIP)) return false;
-      if (el.querySelector(BLOCKS)) return false;                 // keep the innermost blocks only
-      return /[A-Za-z0-9぀-ヿ一-鿿]/.test(el.textContent);
+      if (el.closest(SKIP) || el.closest("details:not([open]) > :not(summary)")) return false;
+      if (!el.querySelector(BLOCKS)) return WORDS.test(el.textContent);
+      return textNodes(el).some(function(n){ return WORDS.test(n.nodeValue); });   // a list item can hold its own words and another list
     });
   }
+  /* the text that belongs to this block: not that of blocks inside it, notes, or the hidden source of formulas */
   function textNodes(el){
     var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {acceptNode: function(n){
-      var p = n.parentNode; while (p && p !== el){ if (/^(SUP|SCRIPT|STYLE)$/.test(p.nodeName) || (p.classList && p.classList.contains("ra-skip"))) return NodeFilter.FILTER_REJECT; p = p.parentNode; }
+      var p = n.parentNode; while (p && p !== el){
+        if (/^(script|style|annotation|annotation-xml|pre|table|nav)$/i.test(p.nodeName) || (p.classList && (p.classList.contains("ra-skip") || p.classList.contains("fn")))) return NodeFilter.FILTER_REJECT;
+        if (p.matches && p.matches(BLOCKS)) return NodeFilter.FILTER_REJECT;
+        p = p.parentNode; }
       return NodeFilter.FILTER_ACCEPT; }}), out = [], n;
     while ((n = w.nextNode())) out.push(n);
     return out;
+  }
+  /* ---- how to say what a voice reads badly ---- */
+  function num(t){ return t.replace(/[−–-]/g, "minus ").replace(/\+/g, "plus ").trim(); }
+  function power(t){ return t === "2" ? " squared" : t === "3" ? " cubed" : " to the power of " + num(t); }
+  function sayUp(before, t, after){   /* a raised bit of text; "" = a note number, not read */
+    t = t.replace(/\s+/g, " ").trim(); var sign = /^\d*[+−–-]$/.test(t), whole = /^[+−–-]?\d+$/.test(t);
+    if (/^(st|nd|rd|th|er|o|a|e|TM|®|™)$/i.test(t)) return /TM|®|™/i.test(t) ? "" : t;
+    if (sign && /[A-Za-z0-9)\]]$/.test(before)) return " " + (t.replace(/\D/g, "") + (/\+/.test(t) ? " plus" : " minus")).trim();
+    if (/^\d+$/.test(t) && !/\S$/.test(before) && /^[A-Z]/.test(after)) return t + " ";                         /* ¹⁴C */
+    if (/^\d+$/.test(t) && /(^|\D)(1[5-9]|20)\d\d$/.test(before)) return "";                                       /* a note number after a year */
+    if (whole && /(^|[^A-Za-z])(\d|[a-z]|[A-Z]|(mm|cm|dm|km|mi|ft|in|yd|sec))$/.test(before)) return /[A-Z]$/.test(before) ? " " + num(t) : power(t);
+    if (whole && /[IVXiv]+[o°ø+]?$/.test(before) && /(^|[^A-Za-z])[IViv]+[o°ø+]?$/.test(before)) return " " + t;     /* V⁷ */
+    if (/^[\d,;–\s*†‡§\[\]-]*$/.test(t)) return /[a-z]\)$|\d[+−-][a-z\d]+\)$/.test(before) && whole && /[+−×=^]/.test(before.slice(-12)) ? power(t) : "";
+    return " " + t;
+  }
+  function sayMath(e){
+    var k = Array.prototype.filter.call(e.children || [], function(c){ return !/^annotation/i.test(c.nodeName); }), n = e.nodeName.toLowerCase();
+    var all = function(){ return k.map(sayMath).join(" "); };
+    if (n === "msup" && k.length > 1){ var p = sayMath(k[1]).trim(); return sayMath(k[0]) + (/^[−-]?\s?(\d+|[nxkt])$/.test(p) ? power(p) : p.length < 3 ? " " + p : " to the power of " + p); }
+    if (n === "mover" && k.length > 1 && /^[\^ˆ\u0302¯‾\u0304_→]$/.test(k[1].textContent.trim())) return sayMath(k[0]) + (/[\^ˆ\u0302]/.test(k[1].textContent) ? " hat" : /→/.test(k[1].textContent) ? " vector" : " bar");
+    if (n === "mfrac" && k.length > 1) return sayMath(k[0]) + " over " + sayMath(k[1]);
+    if (n === "msqrt") return "the square root of " + all();
+    if (k.length) return all();
+    var t = e.textContent.trim(), W = {"=": "equals", "+": "plus", "−": "minus", "-": "minus", "×": "times", "⋅": "times", "·": "times", "÷": "divided by", "/": "over", "≤": "is at most", "≥": "is at least", "<": "is less than", ">": "is greater than", "≠": "is not equal to", "≈": "is about", "±": "plus or minus", "∑": "the sum of", "→": "to", "∞": "infinity", "%": "percent"};
+    return W[t] || t.replace(/[\u2061-\u2064]/g, "");
+  }
+  function plainSay(t){
+    return t.replace(/https?:\/\/\s?(?:www\.)?([^\s\/<>)\]]+)[^\s<>)\]]*/g, "$1").replace(/_{3,}/g, " blank ").replace(/\u0302/g, "").replace(/\[\d{1,3}\]/g, "").replace(/♭/g, " flat").replace(/♯/g, " sharp").replace(/♮/g, " natural")
+      .replace(/[⁰¹²³⁴-⁹⁺⁻]+/g, function(m, i, whole){ return sayUp(whole.slice(0, i), m.replace(/./g, function(c){ var j = "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻".indexOf(c); return j < 10 ? j : j === 10 ? "+" : "−"; }), whole.slice(i + m.length)); })
+      .replace(/[₀-₉]+/g, function(m){ return " " + m.replace(/./g, function(c){ return c.charCodeAt(0) - 0x2080; }); });
   }
   var SEG = null; try { SEG = new Intl.Segmenter("en", {granularity: "sentence"}); } catch(e){}
   function sentences(s){
@@ -48,15 +85,32 @@
   function build(){
     list = [];
     blocks().forEach(function(el){
-      var ns = textNodes(el), whole = "", map = [];
-      ns.forEach(function(n){ map.push([n, whole.length]); whole += n.nodeValue; });
+      var ns = textNodes(el), whole = "", map = [], rep = [];
+      ns.forEach(function(n){
+        var from = whole.length, m = n.parentNode.closest("math"), up = !m && n.parentNode.closest("sup"), box = m || up; map.push([n, from]); whole += n.nodeValue;
+        if (!box || !el.contains(box)) return;
+        var last = rep[rep.length - 1]; if (last && last.box === box){ last.to = whole.length; return; }
+        rep.push({box: box, from: from, to: whole.length, math: !!m});
+      });
       if (!whole.trim()) return;
-      sentences(whole).forEach(function(se){
-        var a = se[0], b = se[1], t = whole.slice(a, b);
+      rep.forEach(function(r){
+        if (r.math){ var t = sayMath(r.box).replace(/\s+/g, " ").trim(); r.say = " " + (t.length > 160 ? "the formula on the page" : t) + " "; }
+        else r.say = r.box.querySelector("a") || r.box.closest("a") ? "" : sayUp(whole.slice(0, r.from), whole.slice(r.from, r.to), whole.slice(r.to));
+      });
+      var cuts = []; sentences(whole).forEach(function(se){     /* a full stop inside a formula doesn't end the sentence */
+        var last = cuts[cuts.length - 1];
+        if (last && rep.some(function(r){ return r.from < se[0] && r.to > se[0]; })) last[1] = se[1]; else cuts.push([se[0], se[1]]);
+      });
+      cuts.forEach(function(se){
+        var a = se[0], b = se[1];
         while (a < b && /\s/.test(whole[a])) a++; while (b > a && /\s/.test(whole[b - 1])) b--;
-        if (b <= a || !/[A-Za-z0-9぀-ヿ一-鿿]/.test(t)) return;
+        if (b <= a) return;
+        var say = "", i = a;
+        rep.forEach(function(r){ if (r.from >= a && r.from < b){ say += plainSay(whole.slice(i, r.from)) + r.say; i = Math.min(b, r.to); } });
+        say = (say + plainSay(whole.slice(i, b))).replace(/\s+/g, " ").replace(/ ([.,;:!?])/g, "$1").trim();
+        if (!WORDS.test(say)) return;
         var r = document.createRange(); pos(r, map, a, true); pos(r, map, b, false);
-        list.push({el: el, range: r, text: whole.slice(a, b).replace(/\s+/g, " ")});
+        list.push({el: el, range: r, text: say});
       });
     });
   }
@@ -81,13 +135,17 @@
     var s = list[at], u = new U(s.text), lang = langOf(s.text), v = plain ? null : voiceFor(lang);
     u.lang = v ? String(v.lang).replace("_", "-") : lang; if (v) u.voice = v; u.rate = rate();
     var t0 = Date.now(), started = false;
-    u.onstart = function(){ if (my !== token) return; started = true; spoke = true; fails = 0; if (note){ note = ""; ui(); } };
+    clearTimeout(dog); dog = setTimeout(function(){ if (my === token && playing && !started){ SS.cancel(); failed(my); } }, 6000);   /* asked to speak, and nothing at all happened */
+    u.onstart = function(){ if (my !== token) return; started = true;
+      clearTimeout(dog); dog = setTimeout(function(){ if (my === token && playing){ at++; again(); } }, 10000 + s.text.length * 200 / rate());   /* a voice that never says it has finished */ spoke = true; fails = 0; if (note){ note = ""; ui(); } };
     u.onend = function(){ if (my !== token || !playing) return;
       if (!started && Date.now() - t0 < 300) return failed(my);     /* "done" with no sound: the voice didn't work */
       fails = 0; at++; speak(); };
     u.onerror = function(e){ if (my !== token || !playing) return; if (e && (e.error === "interrupted" || e.error === "canceled")) return; failed(my); };
     show(); try { SS.resume(); } catch(e){} SS.speak(u);
   }
+  /* stop the voice, then speak from "at": never in the same moment, or some phones drop the sentence */
+  function again(){ SS.cancel(); var my = ++token; show(); setTimeout(function(){ if (playing && my === token) speak(); }, 120); }
   function failed(my){
     fails++;
     /* Some Android phones list voices that aren't really installed, and they drop a sentence spoken right after
@@ -107,7 +165,7 @@
   }
   function clearShow(){ if (HL) CSS.highlights.delete("ra-now"); if (art) art.querySelectorAll(".ra-on").forEach(function(e){ e.classList.remove("ra-on"); }); }
   function play(){ if (!list.length) build(); if (!list.length) return; playing = true; fails = 0; note = ""; plain = false;
-    if (SS.speaking || SS.pending){ SS.cancel(); var my = token; setTimeout(function(){ if (playing && my === token) speak(); }, 120); } else speak();   /* never speak in the same moment as cancel() */
+    if (SS.speaking || SS.pending) again(); else speak();
     ui(); }
   function pause(){ playing = false; token++; SS.cancel(); ui(); }
   function stop(){ playing = false; token++; SS.cancel(); clearShow(); if (bar){ bar.remove(); bar = null; } document.documentElement.classList.remove("ra-open"); }
@@ -137,12 +195,12 @@
       bar.addEventListener("click", function(e){
         var b = e.target.closest("[data-ra]"); if (!b) return; var k = b.getAttribute("data-ra");
         if (k === "toggle") playing ? pause() : play();
-        else if (k === "back"){ at = Math.max(0, at - 1); if (playing){ SS.cancel(); speak(); } else show(); }
-        else if (k === "fwd"){ at = Math.min(list.length - 1, at + 1); if (playing){ SS.cancel(); speak(); } else show(); }
-        else if (k === "rate"){ var s = st(), i = RATES.indexOf(rate()); s.listenRate = RATES[(i + 1) % RATES.length]; save(); ui(); if (playing){ SS.cancel(); speak(); } }
+        else if (k === "back"){ at = Math.max(0, at - 1); if (playing) again(); else show(); }
+        else if (k === "fwd"){ at = Math.min(list.length - 1, at + 1); if (playing) again(); else show(); }
+        else if (k === "rate"){ var s = st(), i = RATES.indexOf(rate()); s.listenRate = RATES[(i + 1) % RATES.length]; save(); ui(); if (playing) again(); }
         else if (k === "stop") stop();
       });
-      bar.querySelector("select").addEventListener("change", function(e){ var s = st(); s.listenVoice = e.target.value; save(); plain = false; fails = 0; if (playing){ SS.cancel(); token++; var my = token; setTimeout(function(){ if (playing && my === token) speak(); }, 120); } });
+      bar.querySelector("select").addEventListener("change", function(e){ var s = st(); s.listenVoice = e.target.value; save(); plain = false; fails = 0; if (playing) again(); });
     }
     var t = bar.querySelector(".ra-main"); t.textContent = playing ? "⏸ Pause" : "▶ Play"; t.setAttribute("aria-label", playing ? "Pause" : "Play");
     bar.querySelector('[data-ra="rate"]').textContent = rate() + "×";
@@ -154,20 +212,21 @@
   document.addEventListener("click", function(e){
     if (!bar || !art || e.target.closest("a,button,select,input,.ra-bar")) return;
     var el = e.target.closest(BLOCKS); if (!el || !art.contains(el)) return;
-    for (var i = 0; i < list.length; i++) if (list[i].el === el || el.contains(list[i].el)){ at = i; SS.cancel(); playing = true; speak(); ui(); return; }
+    for (var i = 0; i < list.length; i++) if (list[i].el === el || el.contains(list[i].el)){ at = i; playing = true; again(); ui(); return; }
   });
   window.addEventListener("hashchange", function(){ if (playing || bar){ var go = false; try { go = sessionStorage.getItem("itchick-listen-go") === "1"; } catch(e){} if (!go) stop(); else { token++; SS.cancel(); clearShow(); } } });
   window.addEventListener("pagehide", function(){ SS.cancel(); });
 
   window.ICAListen = {
     supported: true,
+    texts: function(){ build(); return list.map(function(x){ return x.text; }); },   /* for dev/reader/test_listen.py */
     stop: stop,
     /* call after each page is drawn */
     attach: function(el, o){
       art = el; opts = o || {}; list = []; at = 0; spoke = false; fails = 0;
       if (opts.button) opts.button.onclick = function(){ if (bar){ stop(); return; } build(); at = firstOnScreen(); play(); };
       var go = false; try { go = sessionStorage.getItem("itchick-listen-go") === "1"; sessionStorage.removeItem("itchick-listen-go"); } catch(e){}
-      if (go){ build(); at = 0; playing = true; setTimeout(function(){ SS.cancel(); speak(); ui(); }, 300); }
+      if (go){ build(); at = 0; playing = true; setTimeout(function(){ if (playing){ again(); ui(); } }, 200); }
       else if (bar) stop();
     }
   };

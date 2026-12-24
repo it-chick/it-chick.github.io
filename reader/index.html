@@ -21,9 +21,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=da2b4aa8">
 <link rel="stylesheet" href="../shared/style.css?v=87e2c9ed">
-<script src="../shared/catalog.js?v=v331"></script>
-<script src="../shared/engine.js?v=v331"></script>
-<script src="../shared/readaloud.js?v=634fd779"></script>
+<script src="../shared/catalog.js?v=v332"></script>
+<script src="../shared/engine.js?v=v332"></script>
+<script src="../shared/readaloud.js?v=9000a2cc"></script>
 <style>
 /* The built-in reader: openly licensed books, reformatted for easy reading. One section per page. */
 .rd{max-width:40em;margin:0 auto;font-size:calc(1.08rem * var(--rz,1));line-height:1.7}
@@ -31,7 +31,10 @@
 .rd h3{font-family:var(--display);font-size:1.18em;margin:1.6em 0 .4em;text-wrap:balance}
 .rd p{margin:0 0 1em}
 .rd dfn{font-style:normal;font-weight:700;background:var(--goldTint);border-radius:3px;padding:0 2px}
-.rd figure{margin:1.4em 0;display:grid;gap:6px}
+.rd figure{margin:1.4em 0;display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
+.rd figure.online{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card)} .rd figure.online p{margin:0}
+.rd figure>.tw{max-width:100%;margin:0;box-sizing:border-box}
+.rd li img,.rd p img,.rd td img{vertical-align:middle}
 .rd figure img{border-radius:10px;border:1px solid var(--line);background:#fff;max-width:100%;height:auto}
 .rd figcaption{font-size:.86em;color:var(--soft);line-height:1.5}
 .rd ul,.rd ol{padding-left:1.4em;margin:0 0 1em} .rd li{margin:.25em 0}
@@ -358,7 +361,8 @@ function page(id, num){
       (s.n.indexOf('.') < 0 && secs.length > 1 ? '<nav class="inch" aria-label="In this chapter"><h2>In this chapter</h2><ol>'+secs.slice(i + 1).map(function(x){ return '<li><a href="#'+id+'/'+x.n+'">'+(c.label === "" ? "" : '<span class="num">'+esc(x.n)+'</span>')+esc(x.title)+'</a></li>'; }).join("")+'</ol></nav>' : '')+
       '<div class="printrow"><button class="btn small" data-print>🖨️ Print this section</button>'+(secs.length > 1 ? '<a class="btn small" href="#'+id+'/print/'+cn+'">🖨️ Print the whole chapter</a>' : '')+'</div>'+nav+credit(b, s)+'</article>';
     ICA.$$(".rd math").forEach(function(m){   // a formula wider than the screen scrolls by itself, so the page never does
-      if (m.closest(".tw") || m.getBoundingClientRect().right <= document.documentElement.clientWidth) return;
+      var W = document.documentElement.clientWidth, R = function(e){ return e.getBoundingClientRect().right; };
+      if (m.closest(".tw") || (R(m) <= W && (R(m) < W * 0.6 || !Array.prototype.some.call(m.querySelectorAll("*"), function(e){ return R(e) > W; })))) return;
       var w = document.createElement("span"); w.style.cssText = "display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle"; w.tabIndex = 0; m.parentNode.insertBefore(w, m); w.appendChild(m); });
     var at = anchor && document.getElementById(anchor);
     if (at) setTimeout(function(){ at.scrollIntoView(); }, 50); else window.scrollTo(0, 0);
