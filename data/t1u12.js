@@ -936,7 +936,7 @@ ICA.addUnit({
     {h:"Why use virtual machines", body:[
       "Many physical servers are idle most of the time. Running ten VMs on one machine saves hardware, power and space. VMs can also be copied, or moved to another server when hardware needs repair.",
       "A VM can be saved as a [[vm-snapshot|snapshot]]: a frozen copy of the whole machine at one moment. If an update goes wrong, you roll back to the snapshot, and everything returns to how it was at that moment.",
-      "On a personal computer, people use VMs to run an app that needs another operating system, to try a new operating system safely, or to open something suspicious somewhere disposable. **Windows Sandbox** is one such throwaway VM, included in the Pro, Enterprise and Education editions of Windows (not Home). When you close it, everything inside is deleted.",
+      "On a personal computer, people use VMs to run an app that needs another operating system, to try a new operating system safely, or to open something suspicious in a place that you can throw away afterward. **Windows Sandbox** is one such throwaway VM, included in the Pro, Enterprise and Education editions of Windows (not Home). When you close it, everything inside is deleted.",
       {h:"Your turn 1"},
       "Each VM needs its own share of memory (RAM). A server has **64 GB** of RAM. The hypervisor keeps **4 GB** for itself, and each VM is given **8 GB**. How many VMs fit? Then: how many fit if each VM is given 6 GB instead?",
       {ex:"Memory left for VMs: 64 − 4 = 60 GB.\n8 GB each: 60 ÷ 8 = 7.5, so 7 VMs (half a VM can’t run).\n6 GB each: 60 ÷ 6 = 10 VMs.", label:"Expected answer", mono:true},
@@ -1146,7 +1146,7 @@ ICA.addUnit({
       "[[generative-ai|Generative AI]] built into everyday software is the newest part. As of November 2026, examples include Microsoft’s Copilot in Windows and Microsoft 365, and Google’s Gemini in Android, Chromebooks and Google Workspace. Others are Apple Intelligence on recent Apple devices and Galaxy AI on Samsung phones. There are also standalone [[ai-assistant|AI assistants]] from several companies. Names, features and the devices that support them change every few months. So this lesson teaches what stays the same: how to ask, how to check, and what you’re sharing.",
       "Most of these assistants run on [[large-language-model|large language models]] (Unit 6, Lesson 10). This is software trained on enormous amounts of text to predict which words are likely to come next. That’s why they’re fluent. It is also why fluent isn’t the same as correct."
     ]},
-    {h:"What assistants are good at, and where they slip", body:[
+    {h:"What assistants are good at, and where they make mistakes", body:[
       "An assistant is like a fast, well-read helper. It has never met you and sees only what you show it. Sometimes it makes things up with complete confidence.",
       {table:[
         ["Usually helpful for","Needs extra care with"],
@@ -1157,7 +1157,7 @@ ICA.addUnit({
         ["Brainstorming options, titles or questions","Advice about health, law, money or safety"],
         ["Turning messy notes into a table or a list","Anything about real people, especially private individuals"]
       ]},
-      "Built-in assistants can often see your open document, email, calendar or files. That makes them more useful, and it raises the stakes. A summary can be confidently wrong about a document you haven’t read. An assistant that reads an email or web page can be tricked by instructions hidden in it. This is called [[prompt-injection|prompt injection]]. Review anything an assistant does on its own, such as sending, deleting or booking.",
+      "Built-in assistants can often see your open document, email, calendar or files. That makes them more useful, and it also makes mistakes more serious. A summary can be confidently wrong about a document you haven’t read. An assistant that reads an email or web page can be tricked by instructions hidden in it. This is called [[prompt-injection|prompt injection]]. Review anything an assistant does on its own, such as sending, deleting or booking.",
       "Assistants can also repeat the [[algorithmic-bias|bias]] in the data they learned from. A job ad they draft may rely on stereotypes, or a summary may give more weight to some voices than to others. Reading critically is part of checking."
     ]},
     {h:"Asking well: the parts of a good prompt", body:[
@@ -1237,7 +1237,7 @@ ICA.addUnit({
         "**When it would deceive:** fake reviews, invented quotes, pretending to be a real person, or passing off AI work where the rules require your own.",
         "**When the rules say no:** a school, employer, exam or publisher may forbid AI for a task. That rule wins."
       ]},
-      {tip:"AI has an environmental cost too: the data centers that run it use a lot of electricity and water. That’s another reason to use it where it helps, rather than by reflex."}
+      {tip:"AI has an environmental cost too: the data centers that run it use a lot of electricity and water. That’s another reason to use it where it helps, rather than automatically, out of habit."}
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1319,7 +1319,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 11 · Putting it together ===================== */
   {id:"t1u12-l5", title:"Putting it together: how an app really works", minutes:120,
-   hook:{q:"Imagine Mei taps **Reserve** in her library’s app. Roughly how many separate systems are involved before she sees “Reserved”?", options:["One: the app on her phone does everything","Several: the app, the internet, servers running the library’s code, a database, and often more","Two: her phone and the library building","Only the app and her phone’s storage, because the catalog is saved on the phone"], answer:1, reveal:"**Several.** The app on her phone is only the visible tip. Her tap becomes a request that crosses the internet to servers in a data center. There, code checks the rules and a database records the reservation. A reply travels back, usually in under a second. This last lesson follows that journey and ties the whole track together. It ends with a Tech+-style review."},
+   hook:{q:"Imagine Mei taps **Reserve** in her library’s app. Roughly how many separate systems are involved before she sees “Reserved”?", options:["One: the app on her phone does everything","Several: the app, the internet, servers running the library’s code, a database, and often more","Two: her phone and the library building","Only the app and her phone’s storage, because the catalog is saved on the phone"], answer:1, reveal:"**Several.** The app on her phone is only the part that she can see. Her tap becomes a request that crosses the internet to servers in a data center. There, code checks the rules and a database records the reservation. A reply travels back, usually in under a second. This last lesson follows that journey and ties the whole track together. It ends with a Tech+-style review."},
    goals:[
      "Follow one action in an everyday app from the front end, through the back end and the database, and back",
      "Explain front end, back end and API in plain words, and why important checks must happen on the back end",
@@ -2035,7 +2035,7 @@ ICA.addUnit({
       "“Compiled” and “interpreted” describe implementations, not languages themselves. Java and C# compile to **bytecode** that runs on a managed runtime (the Java Virtual Machine, or .NET’s runtime), which compiles hot paths to machine code as it goes. CPython compiles `.py` files to bytecode and interprets that. All major browsers’ JavaScript engines use **just-in-time (JIT) compilation**, compiling frequently run code to machine code during execution, and MDN notes that most compilers are either ahead-of-time (AOT) or JIT.",
       "Compiled executables depend on two things: the processor’s **instruction set** (x86-64 or Arm64, for example) and the operating system’s formats and interfaces. That’s why software is often published in separate builds for Windows on x86, Windows on Arm, macOS and Linux, and why Apple and Microsoft ship translation layers to run older builds on newer chips.",
       "Assembly language maps nearly one to one onto machine instructions, so it’s specific to a processor family. It survives in operating-system kernels, device drivers, embedded systems and performance-critical libraries.",
-      "For CompTIA Tech+ (objective 4.1), learn the categories as interpreted (including scripting and markup languages), compiled, query and assembly. Real languages often blur them: Python is used for both scripts and large applications, and markup such as HTML can embed scripts."
+      "For CompTIA Tech+ (objective 4.1), learn the categories as interpreted (including scripting and markup languages), compiled, query and assembly. Real languages often don’t fit neatly into one category: Python is used for both scripts and large applications, and markup such as HTML can embed scripts."
      ]
     },
     related:["data-types-basics","code-planning","js-what-it-does","running-python","how-a-page-loads"],
@@ -2131,7 +2131,7 @@ ICA.addUnit({
       "The CompTIA Tech+ objectives describe a chain from data to decisions:",
       {list:[
         "**Capture and collection:** recording data deliberately, such as cash register sales, sign-ups, sensor readings or survey answers.",
-        "**Correlation:** finding patterns, such as items bought together. Patterns suggest; they don’t prove cause.",
+        "**Correlation:** finding patterns, such as items bought together. A pattern is a clue. It doesn’t prove that one thing causes another.",
         "**Meaningful reporting:** a clear summary, table or chart that answers the decision-maker’s question.",
         "**Data analytics:** examining data systematically to find answers, from a spreadsheet pivot table to large-scale statistics.",
         "**[[big-data|Big data]]:** data so large, fast-arriving or varied that ordinary tools can’t cope.",
@@ -2254,7 +2254,7 @@ ICA.addUnit({
      ],
      pro:[
       "Other non-relational families include **wide-column** stores (very large, sparse tables spread over many servers), **graph** databases (nodes and relationships, for networks such as social connections or route planning) and **time-series** databases (sensor and monitoring data).",
-      "Many NoSQL systems were designed to spread data across many servers. Some relax immediate consistency for availability and speed (eventual consistency), so two users may briefly see different values. Many now also offer transactions, and many relational systems now store JSON, so the line has blurred.",
+      "Many NoSQL systems were designed to spread data across many servers. Some relax immediate consistency for availability and speed (eventual consistency), so two users may briefly see different values. Many now also offer transactions, and many relational systems now store JSON, so the difference isn’t as clear as it was.",
       "Choosing a store is about access patterns: how the data will be read and written, how much consistency each operation needs, and how it must scale. Relational databases remain the default for structured business data.",
       "CompTIA Tech+ objective 5.3 names key/value and document databases as the non-relational types to know.",
       "Document stores can embed related data, such as an order with its items inside it, which makes reading it back very fast. But the same fact may then be copied into many documents, bringing back the update problems that relational design avoids, so designers choose between embedding and referencing case by case. Key-value stores are often held in memory for speed, which is why they’re popular as caches in front of slower databases."
@@ -2378,7 +2378,7 @@ ICA.addUnit({
     sources:[{t:"Microsoft Learn: Shared responsibility in the cloud", url:"https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility"},{t:"NIST SP 800-145: The NIST Definition of Cloud Computing", url:"https://csrc.nist.gov/pubs/sp/800/145/final"}], checked:"2026-11"},
 
    {id:"ai-in-everyday-apps", title:"AI in everyday apps", aka:["AI assistant","generative AI","AI predictions","AI suggestions","Copilot","Gemini","Apple Intelligence","Galaxy AI","chatbot","on-device AI"], tags:["ai","software"],
-    summary:"The three ways AI shows up in everyday software (predictions, chat assistants and generative content), what it’s good at, and where it slips.",
+    summary:"The three ways AI shows up in everyday software (predictions, chat assistants and generative content), what it’s good at, and where it makes mistakes.",
     levels:{
      starter:[
       "AI shows up in everyday apps in three ways: **[[ai-prediction|predictions and suggestions]]** (predictive text, spam filters, recommendations), **chat assistants** that answer questions, and **[[generative-ai|generative AI]]** that creates text, images, audio or code.",
@@ -2395,7 +2395,7 @@ ICA.addUnit({
         ["Explaining a concept or formula","Multi-step calculations"],
         ["Brainstorming","Health, legal, money and safety advice"]
       ]},
-      "Built-in assistants can often see your open document, email, calendar or files, which makes them more useful and raises the stakes. Watch for:",
+      "Built-in assistants can often see your open document, email, calendar or files, which makes them more useful and makes mistakes more serious. Watch for:",
       {list:[
         "**Confident errors** in summaries of things you haven’t read.",
         "**[[prompt-injection|Prompt injection]]:** hidden instructions in an email or web page that the assistant reads and obeys.",
@@ -2486,7 +2486,7 @@ ICA.addUnit({
       "Retention differs from training. A provider may keep chats for a period for safety and abuse monitoring even when training is off, and Google says chats that have been reviewed may be kept for up to three years. Deleting a conversation in the app doesn’t necessarily delete every copy at once.",
       "Pasting personal data into an AI service is processing under data-protection laws such as the GDPR: it needs a lawful basis, and an organization usually needs a processing agreement with the provider. Many employers therefore approve specific tools and ban others (unapproved use is sometimes called shadow AI).",
       "Don’t use AI where you can’t check high-stakes output, where it would share data you shouldn’t, for decisions about people without human review, where learning is the point, where it would deceive, or where the rules forbid it. Research Skills Unit 9 covers academic disclosure rules, which are often stricter.",
-      "Disclosure norms are still settling. Publishers and universities increasingly ask for a statement of which tools were used and for what, and many say AI tools can’t be listed as authors because they can’t take responsibility. Images and audio can carry extra duties in some places: labels for synthetic media, and consent where a real person’s likeness or voice is used."
+      "The rules about disclosure are still changing. Publishers and universities increasingly ask for a statement of which tools were used and for what, and many say AI tools can’t be listed as authors because they can’t take responsibility. Images and audio can carry extra duties in some places: labels for synthetic media, and consent where a real person’s likeness or voice is used."
      ]
     },
     related:["ai-in-everyday-apps","prompting-well","data-protection-laws","ai-research-policies","video-meetings"],

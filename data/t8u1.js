@@ -517,7 +517,7 @@ ICA.addUnit({
         "**OPEN TILL 9.** Did you get 57 right? It’s the *character* 9, and not the amount 57.",
         "**4 characters, 5 bytes.** The é needs two.",
         "**9 bytes,** three for each character.",
-        "Each Thai character does need three bytes. But a page also has pictures, and one photo can weigh more than a whole book of text. So for a web page, the difference rarely matters. In a text message, or where people pay by size, it can."
+        "Each Thai character does need three bytes. But a page also has pictures, and one photo can take up more room than a whole book of text. So for a web page, the difference rarely matters. In a text message, or where people pay by size, it can."
        ]
       },
       {
@@ -846,7 +846,7 @@ ICA.addUnit({
      "h": "One page, two phones",
      "body": [
       {
-       "lead": "In 2019, two people in Myanmar could open the same web page and see two different things. On one phone it was clear. On the other, the letters were in a heap."
+       "lead": "In 2019, two people in Myanmar could open the same web page and see two different things. On one phone it was clear. On the other, the letters were all jumbled."
       },
       "Neither phone was broken. The two phones followed two different agreements about what each number means. You’ll find out below how the country dealt with that.",
       "You’ve probably met a smaller version. An email says *donâ€™t*. A label says *KrakÃ³w*. A message from abroad is a row of boxes. It looks like damage, but it’s usually a misunderstanding between two programs. So the first question isn’t “How do I repair this?” It’s “Where did it go wrong?”"
@@ -946,7 +946,7 @@ ICA.addUnit({
      "h": "Boxes need a font, and time",
      "body": [
       "When a device meets a character that its font doesn’t have, it looks in its other fonts. This is called **[[lang-font-fallback|font fallback]]**. If none of them has the character, you get a box. Three things can help: a system update, a font for that script, or another app. Small phones may leave out rarer fonts to save room.",
-      "For a new script, the wait can be long. Adlam was made for Fulani by two brothers in Guinea, who began when they were 14 and 10. It joined Unicode in 2016. Windows could show it from May 2019. In between, the characters existed, and on many screens they were boxes. Its first letter is 𞤀. If you see a box, your device is still in that time. If you see a real letter, somebody has given you the font.",
+      "For a new script, the wait can be long. Adlam was made for Fulani by two brothers in Guinea, who began when they were 14 and 10. It joined Unicode in 2016. Windows could show it from May 2019. In between, the characters existed, and on many screens they were boxes. Its first letter is 𞤀. If you see a box, your device is still waiting for that font. If you see a real letter, somebody has given you the font.",
       "Emoji show it too. The woman firefighter 👩‍🚒 is made of a woman, an invisible joining character and a fire engine. An older phone may show a woman and a fire engine side by side. The message is complete. Only the combined picture is missing."
      ]
     },
@@ -1314,7 +1314,7 @@ ICA.addUnit({
        "alt": "Two characters, each drawn four times: for simplified Chinese, traditional Chinese, Japanese and Korean. The first is a box with lines inside. In the two Chinese shapes it stands on one long line. In the Japanese and Korean shapes, the line at the bottom also goes up the left side, like an L. The second character has a small corner inside its top part. The corner is on the left in simplified Chinese and on the right in the other three. In the traditional shape, two strokes in the lower part are slanted.",
        "cap": "*Straight* (U+76F4) above and *bone* (U+9AA8) below: two numbers, eight drawings. Outlines from the font family Noto Sans CJK, SIL Open Font License."
       },
-      "All four drawings of *straight* have the same number. If you copy one of them into a message, the others come with it, in a way: the reader’s font decides which one appears.",
+      "All four drawings of *straight* have the same number. If you copy one of them into a message, you copy only the number, not the drawing. The reader’s font decides which one appears.",
       "One more example. Many characters for plants begin with a “grass” part at the top. It has four strokes in the shapes used in Taiwan, Hong Kong and Macao, and three elsewhere. Everybody can read both. But people learned one of them at school, and the other looks like a small mistake."
      ]
     },
@@ -1353,7 +1353,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Who sat at the table?",
+     "h": "Who took part?",
      "body": [
       "People sometimes say that American companies pushed the languages together carelessly. The record tells a longer story.",
       {
@@ -1811,7 +1811,7 @@ ICA.addUnit({
        "mono": true
       },
       "Only the piece in capitals turns around. The trouble usually starts with a neutral sign. If the exclamation mark belongs to the Hebrew sentence, it should be on the left, at the *end* of that sentence. But when the page is set up as English, it stays on the right. Phone numbers have a similar problem. Written in groups in an Arabic line, they can appear with the groups in reverse order.",
-      "The repair is information again. The page or the paragraph needs a direction. A name that comes from somewhere else can be put into a small envelope, so that it doesn’t disturb its neighbors. For the designer’s side, with mirrored pages and bilingual notices, see {{multilingual-typography}}."
+      "The repair is information again. The page or the paragraph needs a direction. A name that comes from somewhere else can be kept apart, as if it were in an envelope, so that it doesn’t disturb its neighbors. For the designer’s side, with mirrored pages and bilingual notices, see {{multilingual-typography}}."
      ]
     },
     {
@@ -1885,7 +1885,7 @@ ICA.addUnit({
         "**A small dotted circle ◌ appears.** Usually, a mark has lost its letter, or the program couldn’t join the two."
        ]
       },
-      "Even large companies slip. In February 2018, a message with one Telugu character combination could crash iPhones, and also the same company’s computers and watches. An update repaired it that month. The census of 2011 counted about 81 million Telugu speakers in India.",
+      "Even large companies make mistakes. In February 2018, a message with one Telugu character combination could crash iPhones, and also the same company’s computers and watches. An update repaired it that month. The census of 2011 counted about 81 million Telugu speakers in India.",
       {
        "tip": "Never “repair” an Arabic sign by turning the letters around by hand. It may look right on that one screen, and it will be wrong in search, in a copy and for a screen reader. Use a program that supports the script, and let a reader check the result."
       }
@@ -2306,7 +2306,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Many good causes knock on this door. The committee doesn’t accept a cause as a reason, however good it is. It asks how people will use the picture in messages. An emoji stays forever once it’s in, because old messages must remain readable.",
+      "Many good causes ask to get in. The committee doesn’t accept a cause as a reason, however good it is. It asks how people will use the picture in messages. An emoji stays forever once it’s in, because old messages must remain readable.",
       "Good evidence can turn an answer around. Bubble tea was declined at first, for lack of data, and approved in 2020. A person with a headscarf was proposed in 2016 by a 15-year-old, and it was accepted."
      ]
     },
@@ -2320,14 +2320,14 @@ ICA.addUnit({
       },
       "The technical committee makes the decision. Its voters are *members*. Full members have one vote each, and supporting members have half a vote. Private people and partner organizations can join in the discussion, without a vote.",
       "Who are they? In July 2026, there were eight full members, all of them companies: Adobe, Airbnb, Apple, Google, Meta, Microsoft, Salesforce and Translated. The four supporting members were two universities (Stanford and Berkeley), the government of the Indian state of Tamil Nadu, and India’s ministry for information technology. Not everybody comes each time. That month, only four of the companies and one university took part in the meeting.",
-      "Is that fair? Good arguments point both ways. An emoji is useless until the big companies draw it, so they need to be in the room. Still, billions of people write with this list, and most of them have no voice in it. The minutes of every meeting are public, and anyone can send comments."
+      "Is that fair? There are good arguments on both sides. An emoji is useless until the big companies draw it, so they need to be in the room. Still, billions of people write with this list, and most of them have no voice in it. The minutes of every meeting are public, and anyone can send comments."
      ]
     },
     {
-     "h": "The same table, and other people waiting",
+     "h": "The same committee, and other people waiting",
      "body": [
       "Emoji get the headlines, but they’re a small part of the work. Version 18.0 added 13,007 characters, and only nine of them were new emoji. Most of the others were 11,328 old Chinese characters in the seal style. There were also new money signs, for the currencies of Oman, the United Arab Emirates and the Maldives.",
-      "At the same table, people ask for their scripts. In July 2026, Chisoi was moved from version 18.0 to 19.0. It was made in 1986 for the Kurmali language of eastern India. Ndiko Jonam, made for Luo in Kenya, has to wait until questions about rights are settled. For another new script, the experts asked two plain questions. Is it stable, or do its letters still change? Is a community really using it?",
+      "People also ask the same committee to add their scripts. In July 2026, Chisoi was moved from version 18.0 to 19.0. It was made in 1986 for the Kurmali language of eastern India. Ndiko Jonam, made for Luo in Kenya, has to wait until questions about rights are settled. For another new script, the experts asked two plain questions. Is it stable, or do its letters still change? Is a community really using it?",
       "The questions make sense, since a number can never be taken back. They also cost time, and a small community has no department for standards. That’s why helpers such as the Script Encoding Initiative from lesson 1 matter."
      ]
     },
@@ -2365,7 +2365,7 @@ ICA.addUnit({
         "**The best of the five.** It can mean *welcome*, *we’re open* or *a new chance*. Its weak point is 🚪, which is quite close. You’d need strong search numbers."
        ]
       },
-      "Did you defend another idea with a factor from the table? That’s fine. The committee weighs the factors too, and they don’t give a sum."
+      "Did you defend another idea with a factor from the table? That’s fine. The committee weighs the factors too, and they don’t add up to a score."
      ]
     },
     {
@@ -2386,7 +2386,7 @@ ICA.addUnit({
        "list": [
         "**In September,** when the news shows “the new emoji.” They reach phones months later, with updates.",
         "**In a chat** where someone writes, “I only see two boxes.”",
-        "**In your own message,** when a friendly face gets a cool answer. Perhaps it looked different over there."
+        "**In your own message,** when a friendly face gets a cold answer. Perhaps it looked different over there."
        ]
       },
       {
@@ -3627,7 +3627,7 @@ ICA.addUnit({
      "**Declare it.** Name the encoding in every link of the chain: the HTTP header or `<meta charset=\"utf-8\">`, the database and its connection, the export and the import. For CSV files, some spreadsheet programs recognize UTF-8 only if the file begins with a *byte order mark*, three bytes that other programs may show as ï»¿.",
      "**Guessing has limits.** Programs that detect an encoding compare the bytes with typical patterns of languages. Short texts give them little to work with. Names and single words are the worst case.",
      "**Zawgyi and Unicode.** For years, most phones in Myanmar used a font called Zawgyi, which gave the Unicode numbers of the Burmese script other meanings. The two can’t be told apart with certainty, and no font can serve both. October 1, 2019 was the official day for the change to Unicode. Old posts, archives and databases still have to be converted. If you work with Burmese text from before 2020, ask which system it’s in.",
-     "**Loss at the door.** `?` in stored data shows that a program replaced what it couldn’t write. Look for the old component, for example a mail gateway, a label printer or a column in the wrong format. Test every new form with four names: one in Latin letters with marks, one in Thai or Hindi, one in Arabic or Hebrew, and one with a rare Chinese character."
+     "**Lost on the way in.** `?` in stored data shows that a program replaced what it couldn’t write. Look for the old component, for example a mail gateway, a label printer or a column in the wrong format. Test every new form with four names: one in Latin letters with marks, one in Thai or Hindi, one in Arabic or Hebrew, and one with a rare Chinese character."
     ]
    },
    "sources": [

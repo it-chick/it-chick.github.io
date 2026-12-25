@@ -96,7 +96,7 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       {fig:'<svg viewBox="0 0 340 220"><rect class="d-panel" x="20" y="10" width="140" height="198" stroke-width="2"/><rect class="d-inkf" x="32" y="24" width="116" height="26"/><rect class="d-sage" x="32" y="60" width="116" height="74" stroke-width="1.5"/><rect class="d-inkf" x="32" y="144" width="80" height="12"/><rect class="d-softf" x="32" y="164" width="96" height="6"/><rect class="d-softf" x="32" y="176" width="70" height="6"/><rect class="d-gold" x="122" y="168" width="26" height="26" stroke-width="1.5"/><text class="s" x="90" y="218" text-anchor="middle">A3 poster</text><rect class="d-panel" x="190" y="30" width="62" height="88" stroke-width="2"/><rect class="d-inkf" x="196" y="38" width="50" height="11"/><rect class="d-sage" x="196" y="54" width="50" height="34" stroke-width="1.5"/><rect class="d-inkf" x="196" y="94" width="34" height="6"/><text class="s" x="221" y="134" text-anchor="middle">A6 front</text><rect class="d-panel" x="264" y="30" width="62" height="88" stroke-width="2"/><rect class="d-softf" x="270" y="40" width="44" height="4"/><rect class="d-softf" x="270" y="50" width="50" height="4"/><rect class="d-softf" x="270" y="60" width="38" height="4"/><rect class="d-lup" x="270" y="72" width="50" height="26" stroke-width="1.5"/><rect class="d-gold" x="270" y="102" width="12" height="12" stroke-width="1.5"/><text class="s" x="295" y="134" text-anchor="middle">A6 back</text></svg>', alt:"Three thumbnail sketches. An A3 poster with a large headline bar, a big picture, a date line, two small lines of details and a small QR square. An A6 flyer front with the same headline and picture, smaller. An A6 back with lines of details, a map box and a small QR square.", cap:"A model: the poster leads with the headline and picture; the flyer repeats them and moves details to the back."},
       {ex:"Event: Book swap, Saturday, June 13, 10 a.m.–1 p.m., Hillside Library hall. Bring a book, take a book.\nPoster from 3 m: “BOOK SWAP” and “Sat, June 13” in large letters, one picture of a stack of books.\nPoster up close: the time, the place, one line of rules and a web address with a QR code.\nFlyer front: headline, picture, date.\nFlyer back: time, address, a small map, the rules, the web address.", label:"Model answer to Your turn 3"},
-      "Notice that the poster says less than the flyer, not more. Distance takes words away."
+      "Notice that the poster says less than the flyer, not more. The farther away people are, the fewer words they can read."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Judging a poster on a phone screen only","Make a test print at real size and step back"],["Putting every detail on the poster","Make what and when big and the rest small; put everything else online"],["Ordering 1,000 copies “to be safe”","Count where they will go, then add a few"],["Only a QR code, with no web address","Print both, and test the code first"],["Choosing offset for 50 copies","Ask a copy shop for a digital price"]]}
@@ -359,7 +359,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"After the switch, every block became about 3% wider and 6% shorter. Text shrank a little, about 6%, because the lab keeps it inside the shorter page.\nThe picture is now a slightly different shape.\nThe blocks were no longer on the grid, because the margin line moved, and every block was now a few points inside it. Both columns still started at the same height.\nI set the body text back to its old size, gave the picture its old height, and moved the blocks back onto the margin line. The bottom margin is now a little smaller.", label:"Example note"},
-      "The lesson for real jobs: a file made for A4 should be checked, and usually adjusted, before it is printed on Letter, and the other way round. “Fit to page” in a print dialog shrinks the whole design and changes every margin. Make a version for each size instead."
+      "The lesson for real jobs: a file made for A4 should be checked, and usually adjusted, before it is printed on Letter, and the other way around. “Fit to page” in a print dialog shrinks the whole design and changes every margin. Make a version for each size instead."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Comparing “80 lb” papers of different types","Ask for gsm"],["Thin paper for a two-sided flyer","Heavier or more opaque paper"],["Glossy paper for a form people must fill in","Uncoated paper takes pen and pencil"],["Folding thick card across the grain without scoring","Ask the printer to score it"],["Printing an A4 design on Letter with “fit to page”","Make a Letter version and check it"]]}
@@ -499,7 +499,7 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       {fig:'<svg viewBox="0 0 340 240"><rect class="d-panel" x="80" y="8" width="180" height="224" stroke-width="2"/><rect class="d-lup" x="80" y="8" width="180" height="96" stroke-width="0"/><path class="d-lup" d="M81 98 H259" stroke-width="12"/><circle class="d-lup" cx="232" cy="34" r="14" stroke-width="3"/><rect class="d-inkf" x="94" y="58" width="150" height="20"/><rect class="d-inkf" x="94" y="122" width="100" height="12"/><rect class="d-softf" x="94" y="152" width="140" height="6"/><rect class="d-softf" x="94" y="164" width="120" height="6"/><rect class="d-softf" x="94" y="190" width="90" height="6"/></svg>', alt:"A model A4 poster. The top third is a light blue tint with a band of darker blue along its lower edge, a blue sun symbol at the top right and a heavy black headline. Below, on white, a medium black date line and smaller black lines of times and the address.", cap:"A model: a pale tint of the blue for the water, the full blue for the band and the sun, black for all text."},
       {ex:"Blue: #1C64A8. Black: #111111. Background: white (the paper).\nOpacity: 100% everywhere.\nTop third: a Box in #C6D8E9, the 25% tint, for the water. A thin Box of the full blue along its lower edge. Sun symbol, full blue, Size 64, top right (✓ 4.19 : 1 on the tint; symbols need 3 : 1).\nHeadline “The pool is open again”: Inter 800, 40 pt, black, on the tint (✓ 12.95 : 1).\nDate: Inter 700, 22 pt, black, on white (✓ 18.88 : 1). Times and address: Inter 400, 13 pt, black, on white (✓ 18.88 : 1).", label:"Model answer to Your turn 3"},
-      "All the text is black, the safest ink for reading, and the blue carries the mood. A printer would print the pale water as a halftone of the same blue ink: dots of blue with paper between them. Typing the tint as its own code shows on screen roughly the color those dots give the eye. The full blue on the 50% tint would reach only 2.75 : 1, too weak even for a symbol."
+      "All the text is black, the safest ink for reading, and the blue creates the mood. A printer would print the pale water as a halftone of the same blue ink: dots of blue with paper between them. Typing the tint as its own code shows on screen roughly the color those dots give the eye. The full blue on the 50% tint would reach only 2.75 : 1, too weak even for a symbol."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Small text in rich black or four-color black","Plain black (100K) for small text and thin lines"],["Large black areas in plain 100K only","Rich black, with the printer’s recipe"],["A homemade black of C100 M100 Y100 K100","Stay under the printer’s total ink limit"],["Choosing a Pantone color from a screen","Choose it from a printed guide, on the right paper"],["Expecting a copy shop to print an exact spot color","Ask how they will print it, and ask for a proof"]]}
@@ -741,7 +741,7 @@ ICA.addUnit({
       {list:[
         "**Read every word on a printout**, not only on the screen. People notice more on paper.",
         "**Check names, numbers, dates, times, prices and addresses** one by one, against the original source.",
-        "**Ask someone else to read it.** You see what you meant to write.",
+        "**Ask someone else to read it.** You see what you meant to write, not always what’s there.",
         "**Test every web address and QR code** with a phone.",
         "**Check the day and date match**: “Saturday, June 13” must really be a Saturday that year."
       ]},
@@ -882,7 +882,7 @@ ICA.addUnit({
       "Every print shop’s guide is a little different. Read it before you start designing, not after: the bleed and safe area change your layout."
     ]},
     {h:"Three routes to a print file", body:[
-      "There are three honest ways to get a file a printer can use. They suit different jobs.",
+      "There are three ways to get a file a printer can really use. They suit different jobs.",
       {table:[["Route","Good for","Limits"],["The print shop’s template or online editor","Cards, flyers and posters from one shop","Tied to that shop and its sizes"],["A phone: picture to PDF","Simple jobs with a white border, at a copy shop","No bleed, no crop marks, screen colors only"],["A layout app on a computer, such as Scribus","Anything: bleed, PDF/X, booklets","Needs a computer and some learning"]]},
       "**The shop’s template.** Many print shops offer a template for each product, with the bleed and safe area already drawn, and some have an editor on their website. Download the template that matches your product, place your design on it and follow its notes. It is often the easiest way to get everything right.",
       "**The Design Lab** is for learning design, not for print production. It shows bleed, trim and safe lines, measures print formats in points and exports a PNG at twice its page size: 1190 × 1684 pixels for A4, about 144 ppi (Unit 8 did this calculation). That is fine for a screen, and enough for a quick copy-shop print of a simple design, but small text will look a little soft. For a real job, rebuild the design in the shop’s template or in a layout app."
@@ -1020,7 +1020,7 @@ ICA.addUnit({
       {ol:["**Words:** read every word, name, number, date and price. Read slowly, out loud if you can.","**Size and edges:** measure it. Is it the right size? Is anything important near a cut or a fold?","**Order and folds:** fold it. Are pages and panels in the right order and the right way up?","**Pictures:** are they the right pictures, sharp, and not stretched or cut badly?","**Color:** is it close to what you expected, on this paper? Ask before printing if not."]},
       "Mark corrections so they can’t be misunderstood. Number each one, and say **where** it is and **what** should change.",
       {ex:"1. Page 1, date line: change “Sunday, June 13” to “Saturday, June 13”.\n2. Page 2, second paragraph, last line: delete the repeated word “the”.\n3. Back cover, phone number: change “555 0173” to “555 0137”.", label:"Clear corrections"},
-      "Avoid vague notes like “the date is wrong” or “make it pop”. The printer is not your designer, and a vague note costs another round."
+      "Avoid vague notes like “the date is wrong” or “make it pop”. The printer is not your designer, and a vague note means another round of corrections."
     ]},
     {h:"Mark up a proof", body:[
       {h:"Your turn 1"},
@@ -1030,7 +1030,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"1. Front, date line: change “Agust” to “August”.\n2. Front, last line: change “Over 400 stalls” to “About 40 stalls”.\n3. Back, last line: change “See you on Sunday!” to “See you on Saturday!”", label:"Answer to Your turn 1"},
-      "Did you check the website address letter by letter? It is correct here, but addresses are a common place for errors. Mistakes in numbers, like 40 and 400, are easy to read past, because the eye reads what it expects."
+      "Did you check the website address letter by letter? It is correct here, but addresses are a common place for errors. Mistakes in numbers, like 40 and 400, are easy to miss, because the eye reads what it expects."
     ]},
     {h:"Talking to a printer", body:[
       "Printers need the same facts for every job. Put them in one clear message, called a **[[print-spec|print specification]]** (spec). With it, the printer can give you an exact price, called a quote, and you can compare quotes from different shops fairly.",
@@ -1157,7 +1157,7 @@ ICA.addUnit({
       "**Quantity.** Offset printing makes extra copies cheap (lesson 1), which tempts people to order “a few hundred more, just in case”. Digital printing makes short runs affordable, so you can print 100 now and 100 more next month if you need them. Printing in small batches when they are needed is called **[[print-on-demand|print on demand]]**.",
       "**Size.** Sizes that fit the press sheet waste less paper. Two A5 flyers fit exactly on one A4 sheet, and four on A3. An odd size, such as 160 × 160 mm, may leave large offcuts. Ask the printer which sizes fit their sheets best.",
       {fig:'<svg viewBox="0 0 340 180"><rect class="d-panel" x="20" y="10" width="116" height="160" stroke-width="2"/><rect class="d-sage" x="28" y="18" width="100" height="70" stroke-width="1.5"/><rect class="d-sage" x="28" y="92" width="100" height="70" stroke-width="1.5"/><text class="s" x="78" y="58" text-anchor="middle">A5</text><text class="s" x="78" y="132" text-anchor="middle">A5</text><rect class="d-panel" x="200" y="10" width="116" height="160" stroke-width="2"/><rect class="d-rose" x="212" y="26" width="92" height="92" stroke-width="1.5"/><text class="s" x="258" y="76" text-anchor="middle">160 × 160</text><text class="s" x="258" y="146" text-anchor="middle">offcut</text></svg>', alt:"Two A4 sheets. On the left, two A5 flyers fill the sheet with almost no waste. On the right, one square 160 by 160 millimeter flyer leaves a large unused strip, labeled offcut.", cap:"A size that fits the sheet wastes less paper."},
-      "**Design.** A design with a white background usually uses less ink than one with a full-color background, and it needs no bleed, so less is cut away. Don’t treat this as a rule: a strong design that gets read is worth its ink. But when the choice is close, the lighter design is the lighter footprint."
+      "**Design.** A design with a white background usually uses less ink than one with a full-color background, and it needs no bleed, so less is cut away. Don’t treat this as a rule: a strong design that gets read is worth its ink. But when the choice is close, the lighter design has less impact on the environment."
     ]},
     {h:"Count before you print", body:[
       {h:"Your turn 1"},
@@ -1207,7 +1207,7 @@ ICA.addUnit({
     {h:"A lighter flyer", body:[
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u11-l9-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: a lighter flyer",
-       prompt:"Make an A5 flyer for a repair café that fits two to an A4 sheet, needs no bleed, uses little ink and makes only honest claims. Then save.",
+       prompt:"Make an A5 flyer for a repair café that fits twice on an A4 sheet, needs no bleed, uses little ink and makes only honest claims. Then save.",
        text:"**A lighter flyer.**\n\nImagine a repair café that fixes broken things for free, so they don’t go to waste. Its flyer should match that idea.\n\n1. Under **Page and grid**, change **Format** to **A5 flyer**. Two A5 flyers fit on one A4 sheet with no waste.\n2. Use a **white background** with one or two colors, and no color touching the edges, so no bleed is needed.\n3. **Text:** “Repair Café”, “Bring something broken. We’ll fix it together.”, “Every first Saturday, 10 a.m.–1 p.m.” (no single date, so leftover flyers stay useful), “Oak Lane Community Hall”, “Free · Donations welcome”.\n4. Add one symbol, such as **Wrench** or **Light bulb**.\n5. At the bottom, add one honest line: “Please pass this flyer on when you’re done.” Don’t add an eco claim you can’t prove.\n\nMake sure **Grid** is on, and check that every text has a **✓** contrast badge.",
        rubric:["My flyer is A5 with a white background and nothing touching the edges","It has no single date, so leftovers stay useful","The first thing I notice is what the repair café does","It makes no vague eco claims","Every text passes the contrast check","I saved my flyer in the lab"]},
       "A model is at the start of the next part."
@@ -1324,7 +1324,7 @@ ICA.addUnit({
       {ex:"Background: #1F2A44 (deep navy).\nHeadline: Bebas Neue 400, 64 pt, #F2B84B (✓ 7.97 : 1).\nSmallest text: Inter 400, 14 pt, #DCE3F0 (✓ 11.06 : 1).\nSquint test: the yellow headline is still the first thing I see.\nIn my plan: “Colors tested: headline 7.97 : 1, details 11.06 : 1. Smallest text 14 pt.”", label:"Example test"},
       "A light text color on a dark background often passes easily on screen. In print, ink spreads a little into thin white or light strokes, so the plan should also say “not thin”: a regular or bold weight, never light, for small light text on a dark background (lesson 6)."
     ]},
-    {h:"Does the plan hang together?", body:[
+    {h:"Do the plan’s parts fit together?", body:[
       {h:"Your turn 3"},
       "A good plan is one where every choice fits the others. Imagine that three people wrote these short plans. Find the one choice in each that doesn’t fit, and write how to fix it.",
       {ol:["**Kofi’s bakery menu flyer:** A5, 4/0 on 150 gsm silk, 200 copies at a copy shop. A photo of bread fills the page to every edge. Route: export a PNG and make the PDF on his phone.","**Leila’s choir program:** saddle-stitched booklet, A5, 10 pages of content, so 10 pages printed. PDF/X-4 from Scribus.","**Tomás’s club poster:** A3, a large black background in plain 100K, the details in white at 7 pt in a light weight. Shop template with 3 mm bleed."]},
@@ -1442,9 +1442,9 @@ ICA.addUnit({
       {list:[
         "**For your next real job,** start with the printer’s file guide and template, then design.",
         "**For multi-page work,** such as booklets and programs, Scribus is the free tool to learn (needs a computer). Its manual on FLOSS Manuals is a good start.",
-        "**For screens,** Unit 12 takes the same care to apps and websites, where the page has no fixed size at all."
+        "**For screens,** Unit 12 applies the same care to apps and websites, where the page has no fixed size at all."
       ]},
-      {key:"Print rewards planning: decide the job first, design inside it, and check everything before the press runs."}
+      {key:"With print, it pays to plan ahead: decide the job first, design inside it, and check everything before the press runs."}
     ]},
     {h:"Key words", body:[
       {terms:["print-spec","print-bleed","print-safe-area","preflight","print-ready-pdf","proof-approval"]}

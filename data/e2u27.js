@@ -92,7 +92,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Much of this survived. Children do build ideas by acting, and the *order* of many steps is similar in many places. But the picture of four stairs, each reached at a certain age, turned out to be too neat."
+      "Much of this survived. Children do build ideas by acting, and the *order* of many steps is similar in many places. But the picture of four stairs, each reached at a certain age, turned out to be too simple."
      ]
     },
     {
@@ -100,8 +100,8 @@ ICA.addUnit({
      "body": [
       "In 1974, James McGarrigle and Margaret Donaldson published a small and clever change to the coin puzzle. They worked with 80 children between four and six in Scotland.",
       "In the usual version, an adult moves one row on purpose and asks the same question again. Only 13 of the 80 children got all their answers right. In the new version, a naughty teddy bear came out of a box and messed up the row “by accident”. Then came the same question. Now 50 of the 80 got everything right.",
-      "Think about it from the child’s chair. An important adult asks a question. You answer. The adult changes something on purpose, looks at you, and asks **again**. Surely you’re supposed to say something new?",
-      "The study has its limits. A repeat from 1980 found the same advantage, though a smaller share of right answers when the task was made stricter. But in 1990, a team tested two groups of 64 children with a toy fox, and the “accident” made no difference. A funny animal can also pull a child’s eyes away from the row. So the size of the effect is open. The warning is still a good one: **a wrong answer can come from the question as well as from the thinking.**",
+      "Think about it from the child’s side. An important adult asks a question. You answer. The adult changes something on purpose, looks at you, and asks **again**. Surely you’re supposed to say something new?",
+      "The study has its limits. A repeat from 1980 found the same advantage, though a smaller share of right answers when the task was made stricter. But in 1990, a team tested two groups of 64 children with a toy fox, and the “accident” made no difference. A funny animal can also pull a child’s eyes away from the row. So we don’t know yet how big the effect is. The warning is still a good one: **a wrong answer can come from the question as well as from the thinking.**",
       "Babies had been underestimated as well. In 1985, Renée Baillargeon and her colleagues in the United States showed five-month-olds a screen that seemed to swing right through a hidden box. The babies looked longer at this impossible event than at a possible one. The researchers took this as a sign that babies know the box is still there. Others answer that a longer look may only mean “this is new to me”. Nobody can ask a baby."
      ]
     },
@@ -123,7 +123,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "It takes a village, and a language",
+     "h": "It takes other people, and a language",
      "body": [
       "Around the same time as Piaget, Lev Vygotsky (1896–1934) was working in the Soviet Union. For him, thinking starts *between* people and slowly moves inside. A child does a puzzle with an aunt, who says, “Look for the corners first.” Next month the child says to nobody, “Corners first.”",
       "This talking to oneself is called **private speech**, and you can hear it in any room with a busy four-year-old. Piaget took it as a sign that small children don’t yet talk *for* a listener. Vygotsky saw a tool. The child borrows the aunt’s words to guide her own hands. With time the words become a whisper, and then silent thought. Many adults still say them aloud when it gets difficult: “Keys, phone, wallet.”",
@@ -158,7 +158,7 @@ ICA.addUnit({
      "body": [
       {
        "ol": [
-        "Four pieces look like more. That’s the coin puzzle with cheese. Another explanation: she’s making a joke, or she simply likes the word “more”.",
+        "Four pieces look like more. That’s the coin puzzle with a sandwich. Another explanation: she’s making a joke, or she simply likes the word “more”.",
         "She may be starting from her own wishes and not yet from yours. Another explanation: she knows very well that it’s *her* treasure, and that’s why it’s a great present.",
         "Perhaps “I can’t see you” feels like “you can’t see me”. Another explanation: being found is the best part of the game."
        ]
@@ -177,7 +177,7 @@ ICA.addUnit({
         ],
         [
          "Children think like adults, only with fewer facts.",
-         "They often use a different logic, and it makes sense from where they stand."
+         "They often use a different logic, and it makes sense from their point of view."
         ],
         [
          "Every child climbs Piaget’s four stairs at the same age.",
@@ -492,7 +492,7 @@ ICA.addUnit({
        "lead": "Here’s a job for your memory: do something later, at the right moment. For example, press a key whenever a certain word appears on a screen, or phone the researchers every day at ten. Who’s better at it, people of 25 or people of 70?"
       },
       "It depends on where you test them. In 2004, Julie Henry and her colleagues put many such studies together. In the laboratory, younger adults did better. At home, in daily life, older adults did better, and by a clear margin.",
-      "The kind of job was the same. The winners changed. So age can’t be one simple slope for “memory”.",
+      "The kind of job was the same. The winners changed. So “memory” doesn’t simply get worse with age.",
       "Names are a second example. The tip-of-the-tongue feeling from *What psychology studies, and how it differs from sociology* comes more often as we get older, and yet the word was never gone.",
       "So when somebody says “My memory is getting worse,” two good questions are: **which part of it, and where?**"
      ]
@@ -554,7 +554,7 @@ ICA.addUnit({
        ]
       },
       "Look at the first row more closely. A review of 90 studies found that age changes memory for *connections* more than memory for single things. You remember the joke, and you remember Ines. That it was Ines who told the joke is the part that slips away.",
-      "It also matters how you’re asked. “What was on the list?” means that you have to search. “Was *bread* on the list?” only asks you to recognize. In a 2019 review of 36 articles, the gap between younger and older adults was larger for searching than for recognizing. That’s why a photo, a first letter or a walk back into the kitchen helps so often. It turns a search into a meeting.",
+      "It also matters how you’re asked. “What was on the list?” means that you have to search. “Was *bread* on the list?” only asks you to recognize. In a 2019 review of 36 articles, the gap between younger and older adults was larger for searching than for recognizing. That’s why a photo, a first letter or a walk back into the kitchen helps so often. You no longer have to search. You only have to recognize it.",
       "And plans? At home, people can use habits, calendars and a note on the door. That may be one reason why older adults do so well there. It isn’t cheating. It’s skill.",
       "How strong the change is differs greatly from person to person. Health, sleep, hearing, schooling, stress and plain luck all play a part. And a disease such as dementia is something else, not simply “more aging”: see {{life-aging-well|Growing older well}} for what it is, and when to ask for a check-up."
      ]
@@ -566,7 +566,7 @@ ICA.addUnit({
       "Partly, perhaps. But the two groups differ in more than age. Those born 75 years ago often had fewer years at school, other food as children, and less practice with tests and screens. A difference that comes from *when* people were born is a [[psych-cohort-effect|cohort effect]].",
       "In 1956, the psychologist K. Warner Schaie began to test adults in and around Seattle, in the United States. He and his team came back every seven years, tested the same people again, and added new ones. When they followed the *same* people, most abilities held up until about 60. After that, the averages went down, slowly at first. The one-morning comparison had made the decline look earlier and steeper.",
       "The vocabulary scores may hide a cohort effect as well. In test data collected decades ago, vocabulary was best at about 50. In the online study it was best almost twenty years later. Perhaps today’s older adults had more schooling, and more to read at work.",
-      "Following people has its own trap, though. Those who come back are often the healthier ones, and they’ve seen the test before. So this method can look too rosy. Neither method is perfect, and good researchers use both.",
+      "Following people has its own trap, though. Those who come back are often the healthier ones, and they’ve seen the test before. So this method can make things look better than they are. Neither method is perfect, and good researchers use both.",
       {
        "ex": "**Question:** Does skill with paper maps get worse with age?\n**One morning, two ages:** People of 70 do better than people of 25.\n**Does age improve map reading?** Maybe not. People of 70 grew up with paper maps. That’s a cohort effect, and this time it works in favor of the older group.",
        "label": "Example: a trap in the other direction"
@@ -581,7 +581,7 @@ ICA.addUnit({
       "Why these years? Several explanations are on the table:",
       {
        "list": [
-        "**First times.** A first job, a first love, a first own kettle. New things are easier to remember than the fortieth Monday.",
+        "**First times.** A first job, a first love, a first own kettle. New things are easier to remember than another ordinary Monday.",
         "**Who am I?** In these years, many people put their identity together, and they keep the stories that explain it.",
         "**The script.** Many cultures expect big events in this part of life, so that’s where people look when you ask."
        ]
@@ -592,7 +592,7 @@ ICA.addUnit({
     {
      "h": "Can you train it?",
      "body": [
-      "Apps promise a younger brain in ten minutes a day. In 2016, Daniel Simons and six other researchers looked at the studies that companies used as support. Their conclusion was sober. People get better at the games that they practice. There’s less evidence that they improve on closely related tasks, and little that daily life gets easier.",
+      "Apps promise a younger brain in ten minutes a day. In 2016, Daniel Simons and six other researchers looked at the studies that companies used as support. Their conclusion was cautious. People get better at the games that they practice. There’s less evidence that they improve on closely related tasks, and little that daily life gets easier.",
       "So play if it’s fun. If you want to remember people’s names, practice people’s names.",
       "Health is a different matter. In 2024, an expert group of the medical journal *The Lancet* listed 14 things that are linked to dementia and could be changed. Among them are hearing loss, high blood pressure, smoking, little movement, little schooling and being alone a lot. The group estimated that if all of these were removed, almost half of cases might be prevented or delayed.",
       {
@@ -989,7 +989,7 @@ ICA.addUnit({
         ],
         [
          "**Agreeableness**",
-         "Trusts, gives way, keeps the peace",
+         "Trusts, lets others have their way, keeps the peace",
          "Doubts, competes, says no easily"
         ],
         [
@@ -999,7 +999,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Neither side is the good side. A calm person may miss a warning. A worrier has the umbrella. And low extraversion isn’t shyness: a quiet person may enjoy a party for exactly one hour, and then enjoy the walk home even more."
+      "Neither side is the good side. A calm person may miss a warning. A worrier remembers the umbrella. And low extraversion isn’t shyness: a quiet person may enjoy a party for exactly one hour, and then enjoy the walk home even more."
      ]
     },
     {
@@ -1012,7 +1012,7 @@ ICA.addUnit({
        "alt": "A bell-shaped curve over a scale from quieter to more outgoing, with most people in the middle. A dashed line cuts the scale into two boxes, introvert and extravert. Person A is just left of the line, person B just right of it, and person C far to the right. A and B are almost the same, but the boxes separate them and put B together with C.",
        "cap": "What happens when you cut a scale into two types."
       },
-      "Cut the scale in the middle, and two nearly equal people get different letters. B gets the same letter as C, who’s far away. A small change on another day can move you across the line. How often does it happen? In 1991, a committee of the US National Research Council looked at the numbers. In 11 groups that took the test twice, between 24 and 61 percent of people got the same type again. The middle value was 40 percent. In another study, with five weeks between the two tests, it was 47 percent. The scores on each *scale* are steadier. It’s the type that jumps.",
+      "Cut the scale in the middle, and two nearly equal people get different letters. B gets the same letter as C, who’s far away. A small change on another day can move you across the line. How often does it happen? In 1991, a committee of the US National Research Council looked at the numbers. In 11 groups that took the test twice, between 24 and 61 percent of people got the same type again. The middle value was 40 percent. In another study, with five weeks between the two tests, it was 47 percent. The scores on each *scale* are steadier. It’s the type that changes suddenly.",
       "Does that make it useless? As a friendly way to start talking about differences, it can be pleasant. As a basis for hiring, or for choosing a partner, it isn’t good enough.",
       {
        "key": "A type says which side of a line you’re on. A scale says how far."
@@ -1070,7 +1070,7 @@ ICA.addUnit({
       {
        "ol": [
         "People also gave Forer’s single description more than 4 out of 5. A good feeling shows that the text is agreeable, not that the test is right.",
-        "They fall out, though they hardly differ from the last person who got in. That’s the trouble with boxes.",
+        "They’re left out, though they hardly differ from the last person who got in. That’s the trouble with boxes.",
         "For example: “If I take it again next month, will I get the same result?” “Do people with this result really do this job better, and who checked it?” A third one is good, too: “Was it tested with people like me, in my language?”"
        ]
       },
@@ -1183,7 +1183,7 @@ ICA.addUnit({
        "Chen gets energy from being with other people."
       ],
       [
-       "Dalia gives way so that the others can agree",
+       "Dalia lets others have their way so that everyone can agree",
        "Agreeableness",
        "Dalia cares about keeping the peace in the group."
       ],
@@ -1410,7 +1410,7 @@ ICA.addUnit({
        "lead": "You wrote on Monday: “Can you help me carry a table on Saturday?” Now it’s Wednesday. The two little marks say that your friend has read it."
       },
       "What do you think? Perhaps: “He’s so unreliable.” Perhaps: “He’s angry with me.” Perhaps: “He read it at work and forgot.” Each of these is a small theory, and you made it in about a second.",
-      "The psychologist Fritz Heider wrote in 1958 that we’re all everyday psychologists. We can’t leave behavior alone. We want to know *why*, because the answer tells us what comes next: whether to wait, to worry, or to ask somebody else about the table.",
+      "The psychologist Fritz Heider wrote in 1958 that we’re all everyday psychologists. We can’t see behavior without trying to explain it. We want to know *why*, because the answer tells us what comes next: whether to wait, to worry, or to ask somebody else about the table.",
       "An explanation for why somebody did something is called an [[psych-attribution|attribution]]. The first question is usually: is the cause **in the person** (character, wishes, skill) or **in the situation** (time, rules, noise, other people)? Often it’s in both."
      ]
     },
@@ -1444,8 +1444,8 @@ ICA.addUnit({
     {
      "h": "Me, you and the good marks",
      "body": [
-      "Textbooks often tell a neat story: when **you** trip, you’re clumsy, and when **I** trip, the floor is wet. This is the [[psych-actor-observer|actor–observer difference]]. For decades it was called one of the safest findings in the field.",
-      "In 2006, Bertram Malle put 173 published studies together. The surprise: on average, the difference was close to **zero**. It did show up for bad events, and it turned around for good ones. So the neat story was too neat.",
+      "Textbooks often tell a simple story: when **you** trip, you’re clumsy, and when **I** trip, the floor is wet. This is the [[psych-actor-observer|actor–observer difference]]. For decades it was called one of the safest findings in the field.",
+      "In 2006, Bertram Malle put 173 published studies together. The surprise: on average, the difference was close to **zero**. It did show up for bad events, and it turned around for good ones. So the simple story was too simple.",
       "What holds up well is something close to it, the [[psych-self-serving-bias|self-serving bias]]. “I passed because I worked hard. I failed because the test was unfair.” In 2004, Amy Mezulis and her colleagues reviewed 266 studies. The pattern was common in nearly every group, but its size differed. On average it was large in samples from the United States, and much smaller in Asian samples.",
       "Think of it as a warm coat. It protects us on bad days. If we never take it off, we don’t learn why the test went wrong."
      ]
@@ -1843,7 +1843,7 @@ ICA.addUnit({
       },
       "Two weeks later, a newspaper reported that 38 neighbors had watched for more than half an hour, and that not one had called the police during the attack. The story went around the world. It entered nearly every textbook of psychology.",
       "In 2007, Rachel Manning, Mark Levine and Alan Collins compared the textbook story with the court records and other sources. They found no evidence for 38 people who watched and did nothing. Much of the attack happened where hardly anyone could see or hear it. Many who heard something didn’t know what it was. One man shouted, and the attacker went away for a time. There are reports that people called the police. Sophia Farrar, a neighbor and friend, ran down to her and held her until help came.",
-      "It’s true that some people understood more and did too little. But a cold city that watches is a different story, and it isn’t supported. In 2016, the same newspaper wrote that its old report had greatly exaggerated how many people saw the attack, and what they understood.",
+      "It’s true that some people understood more and did too little. But the story of a cold city that just watched is different, and it isn’t supported. In 2016, the same newspaper wrote that its old report had greatly exaggerated how many people saw the attack, and what they understood.",
       "Why tell it here? Because a wrong story led to a **good question**. Two young psychologists in New York asked: what happens to a person when others are there, too?"
      ]
     },
@@ -1872,7 +1872,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Those who stayed in their room weren’t cold. Many were shaking or sweating when the researcher came in. They were caught between two fears: to do nothing, or to make things worse and look foolish.",
+      "Those who stayed in their room weren’t cold-hearted. Many were shaking or sweating when the researcher came in. They were caught between two fears: to do nothing, or to make things worse and look foolish.",
       "In the end, everybody in the first group went for help. In the last group, 62 percent did. The table rests on only 52 students at one university. And note what they went through. Today, an ethics committee would ask hard questions about such a study, and many would not allow it in this form."
      ]
     },
@@ -1923,7 +1923,7 @@ ICA.addUnit({
      "body": [
       "Acting for the good of others is called [[psych-prosocial-behavior|prosocial behavior]]. It starts early. In 2006, Felix Warneken and Michael Tomasello let children of 18 months watch an adult who dropped a clothespin and couldn’t reach it. Most of the children helped at least once in such tasks, without being asked and without a reward.",
       "Is there **pure** help, with nothing in it for the helper? That’s the old question of [[psych-altruism|altruism]]. Daniel Batson argued from many experiments that when we feel with somebody, we often want *their* good, even when we could easily walk away. Others answer that helping also brings us something: relief, thanks, a good name, a warm feeling. In 2020, a careful repeat of an earlier study with more than 700 people found that buying something for another person made people a bit happier than buying it for themselves. When people only *remembered* such a purchase, the difference was small or missing.",
-      "Perhaps that isn’t a stain on kindness. Would you trust a friend more who hated every minute of helping you?"
+      "Perhaps that doesn’t make kindness any less good. Would you trust a friend more who hated every minute of helping you?"
      ]
     },
     {
@@ -2355,7 +2355,7 @@ ICA.addUnit({
     {
      "h": "Do opposites attract?",
      "body": [
-      "In stories, yes. In data, hardly. In 2023, Tanya Horwitz and her colleagues brought together 199 studies of couples of a man and a woman. They looked at 22 traits. For most of them, partners were **alike** more often than not: in political and religious attitudes, years at school, and some habits, such as smoking or not smoking. For height, weight and personality, the likeness was small. None of the 22 showed opposites. In a separate set of British data with 133 traits, a rare exception turned up: early birds and night owls were together a little more often than chance.",
+      "In stories, yes. In data, hardly. In 2023, Tanya Horwitz and her colleagues brought together 199 studies of couples of a man and a woman. They looked at 22 traits. For most of them, partners were **alike** more often than not: in political and religious attitudes, years at school, and some habits, such as smoking or not smoking. For height, weight and personality, the likeness was small. None of the 22 showed opposites. In a separate set of British data with 133 traits, a rare exception turned up: morning people and evening people were together a little more often than chance.",
       "Why are couples alike? There’s more than one road to it.",
       {
        "list": [
@@ -2375,7 +2375,7 @@ ICA.addUnit({
      "h": "How two people open up",
      "body": [
       "In 1997, Arthur Aron and his colleagues put strangers together in pairs for about 45 minutes. Some pairs got small-talk questions. Others got questions that slowly became more personal. The first ones were easy, such as whom you’d like to have as a dinner guest. Later ones asked about friendship and family. Afterward, the second group felt closer.",
-      "Newspapers turned this into “36 questions that make you fall in love”. The study didn’t show that. It showed a feeling of closeness, right after the talk. What seems to help is telling a little about yourself, in turns: [[psych-self-disclosure|self-disclosure]]. One step from you, one step from me. Too much at once can feel like a wave.",
+      "Newspapers turned this into “36 questions that make you fall in love”. The study didn’t show that. It showed a feeling of closeness, right after the talk. What seems to help is telling a little about yourself, in turns: [[psych-self-disclosure|self-disclosure]]. One step from you, one step from me. Too much at once can feel overwhelming.",
       "The answer matters even more than the telling. Harry Reis and others speak of [[psych-responsiveness|responsiveness]]: the feeling that the other person *understands* me, *respects* me, and *cares*. It’s in small things. “How did it go with your sister?” is one of the most romantic sentences there is, and it works on friends, too."
      ]
     },
@@ -2409,7 +2409,7 @@ ICA.addUnit({
      "h": "Many good lives",
      "body": [
       "Most research on love was done with young couples of a man and a woman in North America and Europe. Reviews of studies with same-sex couples, mostly from the United States, describe much that is shared: what makes people satisfied, how they argue, what keeps them together. One thing is added from outside, the weight of prejudice.",
-      "And a good life doesn’t need a couple in it. Some people are asexual, and feel little or no sexual attraction. Some are aromantic, and feel little or no romantic love. Some are widowed, or single by choice, or devoted to a brother, a village, a faith. Friends aren’t the waiting room of love. In many lives, they’re the main thing."
+      "And a good life doesn’t need a couple in it. Some people are asexual, and feel little or no sexual attraction. Some are aromantic, and feel little or no romantic love. Some are widowed, or single by choice, or devoted to a brother, a village, a faith. Friends aren’t just something to have while you wait for love. In many lives, they’re the main thing."
      ]
     },
     {
@@ -3222,7 +3222,7 @@ ICA.addUnit({
       },
       "They were volunteers at a research unit near Salisbury. First, they answered questions about their lives: what had happened to them in the past year, and how far they felt that things were too much for them. Then 394 of them got nose drops with one of five viruses that cause colds or similar illness. A small group got drops of plain salt water. After that, they stayed in apartments, away from other people, and doctors watched who became ill.",
       "The American psychologist Sheldon Cohen and his British colleagues published the result in 1991. Among the people with the least stress, about 27 percent got a cold. Among those with the most, about 47 percent did. The same virus was in both groups. The difference stayed when the researchers took age, smoking, sleep and other things into account.",
-      "Look at the numbers from the other side, too. Even in the group with the most stress, **more than half** stayed well. Stress didn’t bring the illness. It moved the odds.",
+      "Look at the numbers from the other side, too. Even in the group with the most stress, **more than half** stayed well. Stress didn’t bring the illness. It changed the chances.",
       "That’s the pattern of this whole lesson. If your own life is heavy right now, you can read it slowly, or come back another day."
      ]
     },
@@ -3261,7 +3261,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 356\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">A burst, and then a rest</text><rect class=\"d-panel\" x=\"8\" y=\"28\" width=\"324\" height=\"122\" rx=\"8\" stroke-width=\"1.5\"/><path class=\"d-soft\" d=\"M20 124 L320 124\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\" fill=\"none\"/><path class=\"d-ink\" d=\"M20 124 L60 124 C78 124 80 52 98 52 C124 52 130 124 176 124 L320 124\" stroke-width=\"3\" fill=\"none\"/><text class=\"s\" x=\"112\" y=\"50\">ready for action</text><text class=\"s\" x=\"190\" y=\"112\">back to usual level</text><text class=\"s\" x=\"20\" y=\"143\">time →</text><text x=\"170\" y=\"184\" text-anchor=\"middle\">No break between bursts</text><rect class=\"d-panel\" x=\"8\" y=\"194\" width=\"324\" height=\"122\" rx=\"8\" stroke-width=\"1.5\"/><path class=\"d-soft\" d=\"M20 290 L320 290\" stroke-width=\"1.5\" stroke-dasharray=\"5 5\" fill=\"none\"/><path class=\"d-ink\" d=\"M20 290 L44 290 C60 290 62 228 78 228 C92 228 96 256 108 256 C120 256 124 228 138 228 C152 228 156 252 168 252 C180 252 184 228 198 228 C212 228 216 248 228 248 C240 248 246 230 260 230 L320 234\" stroke-width=\"3\" fill=\"none\"/><text class=\"s\" x=\"84\" y=\"216\">never quite back down</text><text class=\"s\" x=\"196\" y=\"284\">usual level</text><text class=\"s\" x=\"20\" y=\"309\">time →</text><text class=\"s\" x=\"170\" y=\"340\" text-anchor=\"middle\">A sketch, not measured data</text></svg>",
        "alt": "Two simple curves. In the upper one, the body’s activity rises once to a peak, marked ready for action, and then falls back to the usual level and stays there. In the lower one, it rises, falls a little, and rises again several times, and never quite comes back down to the usual level, which is shown as a dashed line.",
-       "cap": "The upper body gets time to repair. The lower one doesn’t."
+       "cap": "The body in the upper curve gets time to repair. The one in the lower curve doesn’t."
       },
       "What counts is the **break**, more than the burst. Nurses on night shifts, people who care for a sick parent, families who don’t know where they’ll sleep next month: for them, the demand doesn’t stop when the day does."
      ]
@@ -3340,7 +3340,7 @@ ICA.addUnit({
       "What else helps, on average? Other people, first of all. Moving the body, in a way that you like. Sleep. Small breaks in which nobody needs you. The World Health Organization’s free guide *Doing What Matters in Times of Stress* teaches short exercises in many languages. In a trial with refugee women in Uganda, a course that used it eased their distress in the following months. Alcohol works the other way: it may feel calming at first, but it makes sleep and mood worse.",
       "And sometimes it’s more than stress. If it lasts for weeks, or everyday life gets very hard, a doctor or nurse is the right person to ask. The next lessons say more.",
       {
-       "key": "Stress moves the odds; it doesn’t decide them. The body handles bursts well. It needs breaks, other people, and sometimes a change in the situation itself."
+       "key": "Stress changes the chances; it doesn’t decide what happens. The body handles bursts well. It needs breaks, other people, and sometimes a change in the situation itself."
       },
       {
        "h": "Your turn"
@@ -3790,7 +3790,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Groups of specialists write drafts, look at studies, test the text in clinics, argue and vote. For ICD-11, clinicians from many countries took part in the tests. So the honest answer to “who decides?” is: **committees of experts, with evidence, under public eyes, for now**. Critics watch these groups closely. Some ask whether members have ties to drug companies. Others ask whose cultures are in the room.",
+      "Groups of specialists write drafts, look at studies, test the text in clinics, argue and vote. For ICD-11, clinicians from many countries took part in the tests. So the honest answer to “who decides?” is: **committees of experts, with evidence, under public eyes, for now**. Critics watch these groups closely. Some ask whether members have ties to drug companies. Others ask whose cultures are represented.",
       "A classification describes. It doesn’t explain. Suppose somebody asks, “Why is she so sad?” and hears, “Because she has depression.” And how do we know that? “Because she’s so sad.” We’ve gone around in a circle. The name tells us what often goes together, and what has helped others. The causes are a different question."
      ]
     },
@@ -4201,7 +4201,7 @@ ICA.addUnit({
     {
      "h": "Why me? The search for causes",
      "body": [
-      "It’s natural to look for **the** cause. For these conditions, there’s almost never only one. Psychologists often speak of vulnerability and stress. Each of us brings something: genes, early years, health. Life adds something: a loss, debts, violence, loneliness, a birth, an illness. The same storm hits different houses, and houses can be made stronger.",
+      "It’s natural to look for **the** cause. For these conditions, there’s almost never only one. Psychologists often speak of vulnerability and stress. Each of us brings something: genes, early years, health. Life adds something: a loss, debts, violence, loneliness, a birth, an illness. The same problem can affect people differently, and people can become stronger.",
       "**Genes** play a part, but there’s no “depression gene”. In 2003, a famous paper reported that one gene made people more likely to become depressed after hard events. Many studies followed. In 2019, researchers checked 18 genes of this kind in very large groups, up to several hundred thousand people. They found no clear support for any of them. Today’s view is that thousands of genetic differences each add a tiny amount.",
       "**Serotonin** is the other famous story: “Depression is a chemical imbalance, and pills put the serotonin back.” It was simple and it took away blame, so it spread. In 2022, Joanna Moncrieff and her colleagues reviewed the research. They found no consistent evidence that low serotonin causes depression. Other experts criticized the review, and argued that serotonin does play some part. But few researchers now defend the simple version.",
       "So do antidepressants work? That’s a **different question**, and trials answer it, not theories about causes. The last lesson of this unit looks at them.",
@@ -5222,7 +5222,7 @@ ICA.addUnit({
     {
      "h": "The end of the Psychology primer",
      "body": [
-      "This is the last page of thirty-six lessons. You’ve followed a signal from one cell to the next, and light from a window into an idea of a room. You’ve met dogs that listened for footsteps, witnesses who were sure and wrong, and grandmothers on a bench. If you keep only three things, these are good ones:",
+      "This is the last page of thirty-six lessons. You’ve followed a signal from one cell to the next, and seen how light from a window becomes your idea of a room. You’ve met dogs that listened for footsteps, witnesses who were sure and wrong, and grandmothers on a bench. If you keep only three things, these are good ones:",
       {
        "list": [
         "**What you see is your mind’s best guess.** The other person has one, too.",
@@ -5962,7 +5962,7 @@ ICA.addUnit({
      "In the Seattle Longitudinal Study, begun in 1956, most abilities held up until about 60 when the same people were followed.",
      "**The bump.** People over 40 recall many memories from about 10 to 30. This [[psych-reminiscence-bump|reminiscence bump]] has been found in Japan, China, Bangladesh, England and the United States. First times, building an identity and the expected order of a life may all help to explain it.",
      {
-      "tip": "Use helpers without a bad feeling: one place for the keys, one calendar, one alarm. In daily life, older adults with good routines often remember their plans as well as younger ones, or better."
+      "tip": "Use helpers without feeling bad about it: one place for the keys, one calendar, one alarm. In daily life, older adults with good routines often remember their plans as well as younger ones, or better."
      }
     ],
     "pro": [
@@ -6154,7 +6154,7 @@ ICA.addUnit({
      "**Bad luck.** The [[psych-just-world|belief in a just world]] can turn sympathy into blame. If you hear yourself looking for the mistake of somebody who was hurt, stop there for a moment.",
      "**Why bother?** A different explanation leads to a different next step. “He’s careless” leads to a complaint. “The timer is broken” leads to a new timer. If you choose the wrong cause, you repair the wrong thing.",
      {
-      "tip": "Try the sentence “One thing I can’t see from here is...”. It costs three seconds."
+      "tip": "Try the sentence “One thing I can’t see from here is...”. It takes three seconds."
      }
     ],
     "pro": [

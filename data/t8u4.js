@@ -422,7 +422,7 @@ ICA.addUnit({
         "**School.** Where children were taught only in another language, or punished for speaking their own, many never learned to write it.",
         "**Law and money.** An official language gets forms, news, courts and textbooks. All of that turns into data.",
         "**Tools.** Without a keyboard or a font, people write in another language, or in another script.",
-        "**Habit and choice.** Some languages are used mostly for talking or signing. That’s a full life for a language, and not a lack."
+        "**Habit and choice.** Some languages are used mostly for talking or signing. A language can have a full life that way, and nothing is missing."
        ]
       },
       "Researchers often use the word **low-resource** for languages with little data. The Masakhane community, which you’ll meet below, wrote in 2020 that the cause isn’t only missing data. They see it as a sign of deeper problems in society. The linguist Steven Bird (2022) adds another point. A local language isn’t a “weaker” version of a world language. It has a different job, and its speakers may want different tools.",
@@ -440,11 +440,11 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "The gap can move",
+     "h": "The gap can change",
      "body": [
       "**Masakhane** is a network of African researchers and volunteers who build language technology for African languages. Its 2020 paper, with more than 40 authors, describes new translation data and tests for more than 30 languages. People without formal training in the field took part, because they had what the field lacked: they spoke the languages.",
       "**Pashto** has more than 60 million speakers. In the open speech collection Common Voice, it had about an hour and a half of recordings in mid-2023. By December 2025, volunteers had raised that to about 2,769 hours. The researchers who counted this also saw a weakness: a small number of people had recorded a very large share. A tool trained on it may not know every kind of voice.",
-      "So the map from 2020 is already old in places. Check the date on every such list."
+      "So parts of the picture from 2020 are already out of date. Check the date on every such list."
      ]
     },
     {
@@ -495,7 +495,7 @@ ICA.addUnit({
         ],
         [
          "“Nothing can be done.”",
-         "Pashto and the languages of Masakhane moved within a few years"
+         "Pashto and the languages of Masakhane made progress within a few years"
         ]
        ]
       },
@@ -834,7 +834,7 @@ ICA.addUnit({
      "h": "Two reasons",
      "body": [
       "**First, the list was learned from examples.** Frequent pieces of text get their own token. If most examples were English, English words are in the list as whole words. A word that was rare falls into small parts, sometimes into single letters or less.",
-      "**Second, some scripts start further back.** Many systems build their list from bytes, the small units in which computers store text. The first lesson of this track, *A number for every letter*, shows that a basic Latin letter takes one byte. A letter in Telugu or Hindi takes three. Before any learning begins, those texts are already longer.",
+      "**Second, some scripts start with a disadvantage.** Many systems build their list from bytes, the small units in which computers store text. The first lesson of this track, *A number for every letter*, shows that a basic Latin letter takes one byte. A letter in Telugu or Hindi takes three. Before any learning begins, those texts are already longer.",
       "Which reason counts more? Orevaoghene Ahia and colleagues tested this in 2023. They made lists from texts that had the same content and size in each language. The differences became smaller, and they didn’t disappear. So more data helps, and the way of cutting has to change as well.",
       {
        "key": "Nobody planned a higher price for Telugu. It came from choices about data and cutting, and other choices are possible."
@@ -928,7 +928,7 @@ ICA.addUnit({
       {
        "list": [
         "**In a chat:** the assistant forgets the beginning of a conversation sooner in one language than in another.",
-        "**At work:** a pilot project in English comes in under budget, and the next country doesn’t.",
+        "**At work:** a pilot project in English costs less than planned, but the project for the next country doesn’t.",
         "**On a free plan:** the daily limit is reached after fewer questions."
        ]
       },
@@ -1239,15 +1239,15 @@ ICA.addUnit({
        ]
       },
       "Each step is saved in one database, the Indigenous Languages Digital Archive. By October 2024, it held more than 100,000 Myaamia words and phrases. The center adds that this isn’t the real measure of success. The real one is how often the language is heard in the community.",
-      "Notice step 6. A computer can hold the words. It can’t decide which old word fits a new kitchen."
+      "Notice step 6. A computer can hold the words. It can’t decide which old word to use for something new in a kitchen."
      ]
     },
     {
-     "h": "Sleeping, pushed out, and counted",
+     "h": "Sleeping languages, and why languages fade",
      "body": [
       "Many communities say that a language without speakers is **sleeping**. The word fits, since a sleeping language can wake up. Bringing a language back into daily life is called **[[lang-revitalization|language revitalization]]**.",
       "Languages seldom fade by themselves. Children were punished for speaking them, and some were taken away from their parents. Many schools, offices and courts accepted only one language. In 2022, Lindell Bromham and colleagues published a study of 6,511 spoken languages. Living next to other languages wasn’t what put a language in danger. More years of schooling and more roads went together with more danger. The authors ask for bilingual schools and community programs.",
-      "You may have read that a language dies every two weeks. The same paper gives slower estimates of today’s rate, from one language a month to one in three months. That’s still a great loss, and it doesn’t need a bigger number."
+      "You may have read that a language dies every two weeks. The same paper gives slower estimates of today’s rate, from one language a month to one in three months. That’s still a great loss, and there’s no need to make the number bigger."
      ]
     },
     {
@@ -1653,7 +1653,7 @@ ICA.addUnit({
        "cap": "Each layer has different rules. Trouble starts when somebody treats all four as one."
       },
       "The law is clearest about the third layer. It’s weakest about the second. In many communities, certain stories belong to certain families, or are told only in winter. A copyright office doesn’t ask about that.",
-      "The United Nations Declaration on the Rights of Indigenous Peoples (2007) does speak about it. Article 31 says that Indigenous peoples have the right to control and protect their heritage, including oral traditions. The declaration isn’t a treaty, so a court can’t always enforce it. It’s still a strong argument at a table."
+      "The United Nations Declaration on the Rights of Indigenous Peoples (2007) does speak about it. Article 31 says that Indigenous peoples have the right to control and protect their heritage, including oral traditions. The declaration isn’t a treaty, so a court can’t always enforce it. It’s still a strong argument in a discussion."
      ]
     },
     {
@@ -1667,8 +1667,8 @@ ICA.addUnit({
     {
      "h": "A license that means guardianship",
      "body": [
-      "Many software makers put their work online for anyone. Te Hiku thought about this and chose another way. It explains why: many Indigenous people don’t have the money, computers or time to profit from open material, and large companies do. After land was lost, language data shouldn’t follow.",
-      "So it wrote the **Kaitiakitanga License**. *[[lang-kaitiakitanga|Kaitiakitanga]]* is close to “guardianship”: you care for something and pass it on, and you don’t simply own it. You have to ask before you use the material. Some uses of its language tools are forbidden, such as spying on people, or building new collections of Māori text with them. The people who send in data keep the say over it.",
+      "Many software makers put their work online for anyone. Te Hiku thought about this and chose another way. It explains why: many Indigenous people don’t have the money, computers or time to profit from open material, and large companies do. Land was lost, and language data shouldn’t be lost in the same way.",
+      "So it wrote the **Kaitiakitanga License**. *[[lang-kaitiakitanga|Kaitiakitanga]]* is close to “guardianship”: you care for something and pass it on, and you don’t simply own it. You have to ask before you use the material. Some uses of its language tools are forbidden, such as spying on people, or building new collections of Māori text with them. The people who send in data keep control over it.",
       "The text isn’t a form to copy. Te Hiku asks others to get in touch first, and it helps Indigenous groups that want to write their own."
      ]
     },
@@ -1688,7 +1688,7 @@ ICA.addUnit({
          "**Open**",
          "Anybody, usually with credit",
          "Small teams, students, speakers abroad. Pashto speech grew this way",
-         "Rich companies may profit most, and nothing can be called back"
+         "Rich companies may profit most, and nothing can be taken back"
         ],
         [
          "**Tiered**, such as the Nwulite Obodo license from Africa (NOODL)",
@@ -1699,7 +1699,7 @@ ICA.addUnit({
         [
          "**On request**, such as the Kaitiakitanga License",
          "People whose plan fits the community’s values",
-         "Keeping a voice in every use",
+         "Having a say in every use",
          "Requests need someone to answer them"
         ],
         [
@@ -1710,7 +1710,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "**[[lang-tk-labels|Traditional Knowledge Labels]]** help when the copyright already belongs to somebody else, for example a museum. A community adds a label that tells visitors how the material should be treated: whom to name, or in which season it’s heard. A label isn’t a law. It speaks to people’s respect.",
+      "**[[lang-tk-labels|Traditional Knowledge Labels]]** help when the copyright already belongs to somebody else, for example a museum. A community adds a label that tells visitors how the material should be treated: whom to name, or in which season it’s heard. A label isn’t a law. It asks people to show respect.",
       "Good people disagree here. Openness has helped languages that no company cared about. Control has protected people who were often robbed. A community may choose both, for different things."
      ]
     },
@@ -1758,7 +1758,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "If you wrote “ask first” four times, you’re in good company. The library should have asked before the evening. That’s the next section."
+      "If you wrote “ask first” four times, that’s a good answer. The library should have asked before the evening. That’s the next section."
      ]
     },
     {
@@ -2123,7 +2123,7 @@ ICA.addUnit({
      "body": [
       "**Translation** carries a text from one language into another. **[[lang-localization|Localization]]** makes the whole thing fit a place and its people: dates, money, pictures, rules, tone. **[[lang-internationalization|Internationalization]]** comes first. It means building the page so that all of this can be changed later without taking it apart.",
       "Programmers shorten the two long words to *l10n* and *i18n*. The number counts the letters between the first and the last. Try it with *internationalization*, if you have a minute.",
-      "Picture a coat. Internationalization leaves extra cloth in the seams. Localization lets it out for the person who’ll wear it. Without the extra cloth, somebody has to cut the coat apart."
+      "Picture a coat. Internationalization leaves extra cloth in the seams. Localization uses that cloth to make it fit the person who’ll wear it. Without the extra cloth, somebody has to cut the coat apart."
      ]
     },
     {
@@ -2608,14 +2608,14 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Step 1: a text that’s ready to travel",
+     "h": "Step 1: a text that’s ready to be translated",
      "body": [
-      "You know from *Working across languages*, in Working with AI, that idioms travel badly. This draft from the library is charming, and full of them.",
+      "You know from *Working across languages*, in Working with AI, that idioms are hard to translate. This draft from the library is charming, and full of them.",
       {
        "ex": "Fix-it Friday! 🔧\nGot something on its last legs? Swing by on 2/5, 6–8:30, and we’ll bring it back to life! Our volunteers will take a crack at anything you can carry (no microwaves!). Don’t leave it to the last minute. It’s on us!",
        "label": "The draft"
       },
-      "Idioms aren’t the only riddles. *2/5* is two different days. *The last minute* of what? And where is it?",
+      "Idioms aren’t the only riddles. *2/5* can be two different days. *The last minute* of what? And where is it?",
       {
        "ex": "Free repair evening\nIs something broken? Bring it to the library. Volunteers will try to repair it.\nDate: Friday, February 5, 2027\nTime: 6:00 p.m. to 8:30 p.m.\nPlace: Neighborhood Library, 12 Mill Street, ground floor\nYou can bring lamps, clothes, bicycles and small kitchen appliances. One item per person.\nWe can’t repair microwave ovens.\nPlease arrive before 8:00 p.m. You don’t need an appointment.\nQuestions? Call 555-0142.",
        "label": "The clean text"
@@ -2768,8 +2768,8 @@ ICA.addUnit({
         ]
        ]
       },
-      "Now look back at the whole track. A letter got a number, so that it could travel. Machines learned to read, translate, listen and speak, better in some languages than in others. Behind each step, somebody asked for a place at the table: for a script, a name, a sign, a voice.",
-      "Your page is a small place at that table. When somebody reads it and simply comes, with a lamp under one arm, it has done its job.",
+      "Now look back at the whole track. A letter got a number, so that it could travel. Machines learned to read, translate, listen and speak, better in some languages than in others. Behind each step, somebody asked to be included: for a script, a name, a sign, a voice.",
+      "Your page is a small part of that. When somebody reads it and simply comes, with a lamp under one arm, it has done its job.",
       {
        "h": "Key terms"
       },
@@ -3294,7 +3294,7 @@ ICA.addUnit({
     "data",
     "rights"
    ],
-   "summary": "A language has no owner, a recording often has one, and a community may see it differently. How people share with care.",
+   "summary": "A language has no owner, a recording often has one, and a community may see it differently. Here’s how people share with care.",
    "levels": {
     "starter": [
      "Nobody owns a language. But a recording, a dictionary or a data set can have an owner, and that’s often the person who made it. The people whose voices are in it may have no rights on paper.",
@@ -3306,7 +3306,7 @@ ICA.addUnit({
      }
     ],
     "builder": [
-     "**Take the layers apart:** the language, the story, the recording, the data set. Each has other people who should be asked.",
+     "**Take the layers apart:** the language, the story, the recording, the data set. Each one has different people who should be asked.",
      {
       "table": [
        [
@@ -3920,7 +3920,7 @@ ICA.addUnit({
      "why": "Computers store these words without trouble. The question is how to use them."
     },
     {
-     "t": "Because a record shows an old use, and the people live with the word now",
+     "t": "Because a record shows an old use, and the people are the ones who use the word now",
      "ok": true,
      "why": "The old record belongs to history. In this step, the living community decides how the word fits today."
     }
@@ -4137,7 +4137,7 @@ ICA.addUnit({
      "why": "Te Hiku built speech technology and still kept control of its data."
     },
     {
-     "t": "It’s a real worry, but control can also mean building it themselves",
+     "t": "It’s a real worry, but control can also mean building the tools themselves",
      "ok": true,
      "why": "The Māori case shows one way to do it. It takes money and trained people, so it isn’t easy."
     },

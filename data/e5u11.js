@@ -304,7 +304,7 @@ ICA.addUnit({
       "A colon introduces something that the first part prepares: a list, an explanation, or a quotation. The part before the colon should be a full clause. *You need three things: a pen, paper, and time.* Style guides differ on whether to capitalize after a colon. AP, APA and Chicago (since its 2024 edition) capitalize the first word when a full sentence follows. Many UK publishers, and older Chicago editions, keep it lowercase.",
       {h:"Hyphens and dashes"},
       "A hyphen (-) joins words and parts of words. It is short and has no spaces. In a compound adjective before a noun, a hyphen shows which words belong together: *a well-known author* but *The author is well known*; *a small-business owner* (an owner of a small business) versus *a small business owner* (a small owner of a business). Compound numbers from 21 to 99 are hyphenated when written in words: *twenty-one, forty-five*.",
-      "A dash (—) is longer. An **em dash** marks a sudden break, and a pair of em dashes sets apart an extra idea, like a pair of commas or parentheses. Chicago and APA write the em dash with no spaces. AP news style puts a space on each side ( — ) and uses a hyphen for ranges (*pages 10-20*). Many UK publishers use a spaced en dash ( – ) for the same job. Use dashes sparingly, because a text full of them reads in a breathless way. In Chicago and APA, an **en dash** (–) is for ranges: *pages 10–20*, *2020–2026*.",
+      "A dash (—) is longer. An **em dash** marks a sudden break, and a pair of em dashes sets apart an extra idea, like a pair of commas or parentheses. Chicago and APA write the em dash with no spaces. AP news style puts a space on each side ( — ) and uses a hyphen for ranges (*pages 10-20*). Many UK publishers use a spaced en dash ( – ) for the same job. Use dashes sparingly, because a text full of them sounds rushed and breathless. In Chicago and APA, an **en dash** (–) is for ranges: *pages 10–20*, *2020–2026*.",
       {h:"Quotation marks"},
       "In US style, **double quotation marks** are the default for speech and quoted words. A quotation inside a quotation takes single marks: *She said, “Read ‘Spring’ first.”*",
       {table:[["Rule","US style","UK style (common)"],["First marks","Double: *“Hello,” she said.*","Single: *‘Hello,’ she said.*"],["Period and comma","Always inside the marks: *“Come in.”*","Inside only if they belong to the quotation"],["Question mark, exclamation mark","Inside if they belong to the quotation, outside if they belong to the whole sentence","Same"],["Colon and semicolon","Outside the marks","Outside the marks"]]},
@@ -496,7 +496,7 @@ ICA.addUnit({
    learn:[
     {h:"Two kinds of English, one language", body:[
       {lead:"People speak and write English in very different ways. Neither way is the “real” one. Each fits its job."},
-      "Speech is made on the spot. The speaker has no time to edit, the listener is usually present, and the two share a place and a topic. A speaker also has voice, face and hands to help. Writing is made slowly. The writer can plan and edit, but the reader is often far away and has only the page. These conditions shape the grammar.",
+      "Speech happens in real time. The speaker has no time to edit, the listener is usually present, and the two share a place and a topic. A speaker also has voice, face and hands to help. Writing is made slowly. The writer can plan and edit, but the reader is often far away and has only the page. These conditions shape the grammar.",
       {table:[["","Speech (conversation)","Writing (for example, an essay)"],["Planning","None. It happens in real time.","Time to plan, edit and rewrite."],["Shared context","Often high: *that, here, you know*.","Low: the writer must explain."],["Extra signals","Voice, pauses, face, gestures.","Punctuation and layout."],["Typical sentence","Short; often added piece by piece.","Longer; built with careful structure."]]},
       "Research on millions of words of real English, such as the work of Douglas Biber and colleagues, shows a pattern. Conversation tends to use more short clauses, pronouns and everyday verbs. Academic writing tends to pack information into longer noun phrases. These are averages across many texts, and one speaker or writer may differ.",
       {key:"Speech and writing follow different norms. A feature that is natural in conversation may look odd on the page, and the reverse is also true. Neither is “better.”"},
@@ -725,12 +725,12 @@ ICA.addUnit({
      ["*recieve* is correct in American English, but not in British English.","*Recieve* is a mistake in both US and UK spelling."],
      ["*receive*: “i before e, except after c” works for the *ee* sound.","The rule works for the *ee* sound (GA /i/): *i* comes before *e* after most consonants, but not after *c*. It fails in many other words."],
      ["*receve*, because the second vowel is long and unstressed.","Nobody uses the spelling *receve*. The word needs two letters for its second vowel."]]),
-   Q("e5u11-q16","e5u11-l2",2,"Which sentence uses GA and SSBE accurately about *tomato*?",3,[
+   Q("e5u11-q16","e5u11-l2",2,"Which sentence about *tomato* in GA and SSBE is accurate?",3,[
      ["The spelling differs in the two countries.","Both countries write *tomato*, so the spelling doesn’t differ."],
      ["The pronunciation is the same in both.","GA and SSBE speakers say the second vowel in *tomato* differently."],
      ["The spelling is the same, but GA says /təˈmɑːtəʊ/ and SSBE says /təˈmeɪtoʊ/.","The two pronunciations are the wrong way around here."],
      ["The spelling is the same; GA says /təˈmeɪtoʊ/, SSBE /təˈmɑːtəʊ/.","Everyone writes *tomato*, but the second vowel is different in the two accents."]]),
-   Q("e5u11-q17","e5u11-l2",3,"Tomás writes a US report. He uses *color* and *organize* in the first page, and *centre* and *behaviour* on the second page. What is the best advice?",1,[
+   Q("e5u11-q17","e5u11-l2",3,"Tomás writes a US report. He uses *color* and *organize* on the first page, and *centre* and *behaviour* on the second page. What is the best advice?",1,[
      ["Leave it. Most readers do not notice mixed spellings.","Many readers think a text looks careless when it mixes two spelling systems."],
      ["Choose one set, here US: *center* and *behavior*.","Tomás is writing for the US, so he should use US spelling through the whole report."],
      ["Change everything to UK spelling for consistency.","UK spelling would be consistent too, but Tomás is writing a US report."],
@@ -979,7 +979,7 @@ ICA.addUnit({
      ],
      pro:[
       "Evidence and caution. Studies based on large collections of real English, such as the grammar by Biber and colleagues and the spoken-grammar work of Carter and McCarthy, show tendencies: conversation uses more pronouns and short clauses, and academic prose more complex noun phrases. These are tendencies for text types, not rules, and individual speakers and writers vary.",
-      "Do not overclaim about heads and tails. They are well described in informal spoken English, but their frequency depends on the texts studied and the speakers, and they are not obligatory for learners. Teaching them is useful for understanding, and not needed for most learners to produce.",
+      "Do not overclaim about heads and tails. They are well described in informal spoken English, but their frequency depends on the texts studied and the speakers, and they are not obligatory for learners. Teaching them helps learners understand speech, but most learners don’t need to use them.",
       "For feedback, separate grammar from register. A spoken pattern in an essay is a register mismatch. Show the learner the formal version and when each one fits."
      ]},
     related:["punctuation-us-uk","english-spelling-history","apostrophes-and-capitals"], read:[{book:"eling", where:"The Language Variation and Change chapter, section “Language varies”"}],

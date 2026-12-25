@@ -88,7 +88,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "The First World War ended more than a hundred years ago, but you still meet it online, especially every December and every November.",
-      {table:[["Where","What to look for"],["Posts and videos about the Christmas truce","The story is retold every December, and it sometimes grows in the telling. Museums and historians publish articles that separate what soldiers’ letters show from legend."],["Museum collections online","Many war museums put photographs, letters and objects online. Look for soldiers and workers from colonies, not only from Europe."],["Numbers in the news","When an article gives a war’s cost, check who made the estimate, as this lesson does for the Indian Army and the 1918 influenza."]]},
+      {table:[["Where","What to look for"],["Posts and videos about the Christmas truce","The story is retold every December, and details sometimes get added as people retell it. Museums and historians publish articles that separate what soldiers’ letters show from legend."],["Museum collections online","Many war museums put photographs, letters and objects online. Look for soldiers and workers from colonies, not only from Europe."],["Numbers in the news","When an article gives a war’s cost, check who made the estimate, as this lesson does for the Indian Army and the 1918 influenza."]]},
       {h:"Checking the truce story"},
       {table:[["Claim you may see","What the evidence shows"],["Soldiers from both sides met in no man’s land at Christmas 1914.","Well documented in soldiers’ letters and diaries, and in newspaper reports."],["It happened all along the front.","No. It happened in some places and not in others."],["The two sides played a big football match.","Some letters mention informal games. Historians disagree about how much football was really played."]]},
       "This is the method of Unit 12: separate what the sources show from what people later added."
@@ -763,7 +763,7 @@ ICA.addUnit({
       "Some codes keep an old name. Samoa’s code, .ws, comes from “Western Samoa”, an older name of the country. When a new state appears, it gets a code too, so the list is a small record of decolonization."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Colonial powers simply gave independence as a gift.","Independence movements organized, protested and in some places fought for it. Historians debate the mix of push and pull."],["Decolonization was peaceful everywhere.","Some transfers were negotiated; others came after long wars, as in Algeria, Vietnam and the Portuguese colonies."],["Decolonization was finished by 1960.","It continued into the 1970s, 1980s and 1990s, and 17 territories remain on the UN list."],["Partition killed exactly one million people.","Historians’ estimates range from about 200,000 to 2 million."]]}
+      {table:[["Misconception","Closer to the truth"],["Colonial powers simply gave independence as a gift.","Independence movements organized, protested and in some places fought for it. Historians debate how much this mattered compared with other causes."],["Decolonization was peaceful everywhere.","Some transfers were negotiated; others came after long wars, as in Algeria, Vietnam and the Portuguese colonies."],["Decolonization was finished by 1960.","It continued into the 1970s, 1980s and 1990s, and 17 territories remain on the UN list."],["Partition killed exactly one million people.","Historians’ estimates range from about 200,000 to 2 million."]]}
     ]},
     {h:"Key terms", body:[
       {terms:["decolonization","self-determination","partition","year-of-africa","settler-colony","bandung-conference","non-aligned-movement"]}
@@ -864,7 +864,7 @@ ICA.addUnit({
     ]},
     {h:"One Cold War, many views", body:[
       "The Cold War looked different depending on where you lived.",
-      {table:[["Region","How many people there experienced it"],["Western and Eastern Europe","A divided continent, armies facing each other, and the fear of nuclear war, but no war between the blocs"],["East and Southeast Asia","Hot wars in China, Korea, Vietnam, Laos and Cambodia"],["Latin America","Coups, military dictatorships and US interventions, often justified as fighting communism"],["Africa","Wars of independence that became tied to superpower rivalry"],["South Asia","Non-alignment, led by India, and aid from both sides"]]},
+      {table:[["Region","What it was like for many people there"],["Western and Eastern Europe","A divided continent, armies facing each other, and the fear of nuclear war, but no war between the blocs"],["East and Southeast Asia","Hot wars in China, Korea, Vietnam, Laos and Cambodia"],["Latin America","Coups, military dictatorships and US interventions, often justified as fighting communism"],["Africa","Wars of independence that became tied to superpower rivalry"],["South Asia","Non-alignment, led by India, and aid from both sides"]]},
       "Historians also debate who was most to blame for the Cold War. Some blame Soviet expansion, some blame US power, and others stress mutual fear and misunderstanding (International Studies, Unit 1, explains these schools). New archives opened after 1991 have changed many details of the story.",
       {key:"The Cold War was a global rivalry between two systems. It stayed “cold” between the superpowers, but brought hot wars, coups and repression to many other places."}
     ]},
@@ -1272,7 +1272,7 @@ ICA.addUnit({
      "cap": "Find each case, vaccinate around it, and keep looking."
     },
     "The disease was gone from South Asia by the mid-1970s. The last natural cases were in the Horn of Africa. In 1980 the WHO declared smallpox ended. It is still the only human disease that people have fully wiped out.",
-    "The success had a harder side. The historian Paul Greenough studied the last stage in South Asia, in 1973–1975. Greenough found that some American doctors working for the WHO put pressure on local health officials and used force on people who refused. In Greenough’s view, this helped in the short term but left anger behind, and it may have hurt later vaccination campaigns."
+    "The success also had a harsh side. The historian Paul Greenough studied the last stage in South Asia, in 1973–1975. Greenough found that some American doctors working for the WHO put pressure on local health officials and used force on people who refused. In Greenough’s view, this helped in the short term but left anger behind, and it may have hurt later vaccination campaigns."
    ]
   },
   {
@@ -1350,7 +1350,7 @@ ICA.addUnit({
    "h": "What can be lost again",
    "body": [
     {
-     "lead": "Germs do not remember old victories. When protection falls, diseases return."
+     "lead": "A victory over a disease doesn’t last by itself. When protection falls, diseases return."
     },
     "In 1976, the whole Soviet Union reported just 198 cases of diphtheria, a throat infection that can kill. Then protection slipped. Too few children were fully vaccinated, and many adults had lost their protection. When the Soviet Union broke up, vaccine supplies failed in some new states, and many people moved. Tajikistan’s civil war drove families into Uzbekistan and Kyrgyzstan, and the disease went with them.",
     "From 1990, the former Soviet states reported over 140,000 cases and more than 4,000 deaths. Mass vaccination, with help from the WHO and UNICEF, brought the epidemic under control.",
@@ -1732,7 +1732,7 @@ ICA.addUnit({
       "Gorbachev also changed foreign policy. He signed arms control treaties with the United States, withdrew Soviet troops from Afghanistan by February 1989, and said the countries of Eastern Europe could choose their own paths. This last decision mattered most. In 1956 and 1968, Soviet troops had crushed reform. In 1989, they stayed in their bases."
     ]},
     {h:"1989: the year of revolutions", body:[
-      "In 1989, people across Eastern Europe used this opening. Communist governments fell one after another, in what historians call the **[[revolutions-of-1989|revolutions of 1989]]**.",
+      "In 1989, people across Eastern Europe used this opportunity. Communist governments fell one after another, in what historians call the **[[revolutions-of-1989|revolutions of 1989]]**.",
       {list:[
         "**Poland.** The independent trade union Solidarity, founded in 1980, had been banned under martial law. In 1989 the government negotiated with it and held partly free elections in June. Solidarity won almost every seat it could contest.",
         "**Hungary.** The government opened its border with Austria, and thousands of East Germans escaped through it.",
@@ -1821,7 +1821,7 @@ ICA.addUnit({
    read:[{book:"owh2", where:"Chapter 14, section 14.5 “A New World Order”, and Chapter 15, sections 15.1 “A Global Economy” and 15.3 “Science and Technology for Today’s World”", note:"Read it after this lesson. Section 14.5 covers 1989–1991 in Europe and in China; section 15.3 covers the internet."}],
    sources:[{t:"CERN, A short history of the Web", url:"https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"},{t:"International Telecommunication Union (2025), Facts and Figures 2025: Internet use", url:"https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use"},{t:"Lithuanian National Commission for UNESCO, The Baltic Way (Memory of the World)", url:"https://unesco.lt/images/THE_BALTIC_WAY.pdf"},{t:"Amnesty International, The 1989 Tiananmen crackdown", url:"https://www.amnesty.org/en/projects/the-1989-tiananmen-crackdown/"}]
   },
-  /* ===================== LESSON 12 · How the 20th century shapes today, and a send-off ===================== */
+  /* ===================== LESSON 12 · How the 20th century shapes today, and a goodbye ===================== */
   /* ---------- new Dec 2026 ---------- */
 {
  "id": "e2u12-l14",
@@ -1836,7 +1836,7 @@ ICA.addUnit({
    "About 81%"
   ],
   "answer": 3,
-  "reveal": "**About 81%.** Together the two figures pass 100%, so many people must have held both views. This lesson looks at both sides of that memory, and at what happened after 1991."
+  "reveal": "**About 81%.** Together the two figures add up to more than 100%, so many people must have held both views. This lesson looks at both sides of that memory, and at what happened after 1991."
  },
  "goals": [
   "Describe everyday life under communist rule, with evidence of real gains and real repression",
@@ -2478,7 +2478,7 @@ ICA.addUnit({
   }
  ]
 },
-  {id:"e2u12-l12", title:"How the 20th century shapes today, and a send-off", minutes:80,
+  {id:"e2u12-l12", title:"How the 20th century shapes today, and a goodbye", minutes:80,
    hook:{q:"Germany’s surrender in 1945 took effect late on May 8, Central European Time. On which day does Russia celebrate Victory Day?", options:["May 8","May 9","August 15","September 2"], answer:1, reveal:"**May 9.** When the surrender took effect, it was already May 9 in Moscow. So much of Western Europe marks the end of the war in Europe on May 8, and Russia and several other former Soviet states on May 9. In East Asia, other dates matter: August 15 and September 2 or 3. The same war is remembered on different days and in different ways. This last lesson looks at how the 20th century shapes borders, institutions and memory today. Then it closes the History primer."},
    goals:[
      "Explain how many of today’s borders and institutions come from 20th-century events",
@@ -2528,9 +2528,9 @@ ICA.addUnit({
       {key:"A crime belongs to the people who decided on it and the people who carried it out."}
     ]},
     {h:"Where you’ll see this", body:[
-      {table:[["Where","What to notice"],["Online maps","Some map services show a disputed border differently depending on the country you view them from. When you see a border on a screen, ask who drew it, and for which audience."],["Anniversaries in the news","The dates in the memory table come back every year in news alerts and posts. Notice which date a source uses, and what it means to the people who mark it."],["Arguments about history online","Posts about statues, apologies and school books are often written to take a side. Use the habits in the send-off: ask for the source, name who decided, and state each view fairly."]]}
+      {table:[["Where","What to notice"],["Online maps","Some map services show a disputed border differently depending on the country you view them from. When you see a border on a screen, ask who drew it, and for which audience."],["Anniversaries in the news","The dates in the memory table come back every year in news alerts and posts. Notice which date a source uses, and what it means to the people who mark it."],["Arguments about history online","Posts about statues, apologies and school books are often written to take a side. Use the habits at the end of this lesson: ask for the source, name who decided, and state each view fairly."]]}
     ]},
-    {h:"A send-off for the History primer", body:[
+    {h:"Saying goodbye to the History primer", body:[
       "This is the last lesson of the History primer. Thank you for working through it.",
       "Look back over the four units. Unit 12 showed how historians work with sources, evidence and dates. Unit 13 followed the big changes: farming, cities and empires. Unit 14 followed revolutions, industry and global trade up to about 1914. This unit followed the 20th century and the world it made.",
       "Across these four units, you practiced habits that the rest of the track uses too:",
@@ -2566,18 +2566,18 @@ ICA.addUnit({
       {t:"The same event had different meanings for people in different situations", ok:true, why:"For Koreans, colonial rule ended on the same day that Japan’s war ended in defeat."},
       {t:"The date is disputed, so we can’t know what happened", why:"The facts of that day are well documented. People differ in what the day means to them."},
       {t:"Historians should choose which memory is correct", why:"Historians explain memories. They don’t choose one of them as the only true one."}]},
-    {id:"e2u12-l12-x3", after:3, type:"spot", q:"A student wrote about a memorial dispute. Tap the parts that take a side instead of describing.", ask:"takes a side", parts:["The memorial was built in 1965. ", {t:"Supporters say it honors people who died in the war.", flag:false, why:"The student describes one view in words that its supporters would use."}, " ", {t:"Critics, who are obviously right, say it honors leaders responsible for aggression.", flag:true, why:"“Obviously right” is the student’s own judgment. They should describe the view and its sources instead."}, " ", {t:"The government visited it in 2013, according to official records.", flag:false, why:"The student gives a fact with a date and a source."}, " ", {t:"Only biased nationalists still defend it.", flag:true, why:"The student gives one side a loaded label and doesn’t describe its argument."}]},
+    {id:"e2u12-l12-x3", after:3, type:"spot", q:"A student wrote about a memorial dispute. Tap the parts that take a side instead of describing.", ask:"takes a side", parts:["The memorial was built in 1965. ", {t:"Supporters say it honors people who died in the war.", flag:false, why:"The student describes one view in words that its supporters would use."}, " ", {t:"Critics, who are obviously right, say it honors leaders responsible for aggression.", flag:true, why:"“Obviously right” is the student’s own judgment. They should describe the view and its sources instead."}, " ", {t:"Government leaders visited it in 2013, according to official records.", flag:false, why:"The student gives a fact with a date and a source."}, " ", {t:"Only biased nationalists still defend it.", flag:true, why:"The student gives one side a loaded label and doesn’t describe its argument."}]},
     {id:"e2u12-l12-x4", after:4, type:"mcq", q:"Which sentence holds the responsible people to account **without** blaming a whole people?", options:[
       {t:"“The Germans murdered the Jews of Europe.”", why:"This blames a whole people, including those who resisted, rescued others or were born later. The record names Nazi Germany’s regime and its collaborators."},
       {t:"“Nazi Germany and its collaborators murdered six million Jews.”", ok:true, why:"This sentence names the regime and the people who helped it, as historians do."},
       {t:"“Six million Jews died during the war.”", why:"This sentence hides who did the killing."},
       {t:"“Nobody can be blamed today for something that happened so long ago in a war.”", why:"Historians name the people and institutions responsible, however long ago it happened."}]},
-    {id:"e2u12-l12-x5", after:6, type:"match", q:"Match each habit from the send-off to a situation where you would use it.", pairs:[
+    {id:"e2u12-l12-x5", after:6, type:"match", q:"Match each habit from the end of the lesson to a situation where you would use it.", pairs:[
       ["Ask for the source","A post claims a famous leader said something shocking","Check who reports the quote and where the original is."],
       ["Give ranges when experts disagree","Writing about deaths in a war with poor records","Give the lowest and the highest estimate, together with their sources."],
       ["Name who decided","A news story says “violence broke out”","Ask who organized the violence and who gave the orders."],
       ["Listen to people who remember differently","Two countries mark the same war on different days","Describe each country’s view as its own people would."]]},
-    {id:"e2u12-l12-x6", after:6, type:"explain", q:"Choose one event from this unit and explain how it still shapes the world today, using one habit from the send-off.", size:"3–5 sentences", model:"The founding of the United Nations in 1945 still shapes the world. The five permanent members of the Security Council are the main winners of the Second World War. Using the habit “compare places and times”, I notice that the UN had 51 members in 1945 and has 193 today, mostly former colonies. That helps explain why many governments in Africa, Asia and Latin America ask for reform. I would describe that debate with each side’s arguments, not choose a winner.", points:["Names a specific event from the unit","Explains a clear link to today","Uses one habit from the send-off","Stays descriptive on any current dispute"]}
+    {id:"e2u12-l12-x6", after:6, type:"explain", q:"Choose one event from this unit and explain how it still shapes the world today, using one habit from the end of the lesson.", size:"3–5 sentences", model:"The founding of the United Nations in 1945 still shapes the world. The five permanent members of the Security Council are the main winners of the Second World War. Using the habit “compare places and times”, I notice that the UN had 51 members in 1945 and has 193 today, mostly former colonies. That helps explain why many governments in Africa, Asia and Latin America ask for reform. I would describe that debate with each side’s arguments, not choose a winner.", points:["Names a specific event from the unit","Explains a clear link to today","Uses one habit from the end of the lesson","Stays descriptive on any current dispute"]}
    ],
    apply:{intro:"Close the History primer with two short reflections. They are private; keep them for yourself.",
     tasks:[
@@ -2684,8 +2684,8 @@ ICA.addUnit({
   ],
   "pro": [
    "Each kind of source has its own bias. Party reports often described success, because officials were judged by results. Secret police files recorded suspicion, and informants had their own reasons for what they said. Oral history gives detail about feelings and habits, but memories change with later life.",
-   "Reports of trouble can say more than they mean to. In a May 1953 report from a tobacco depot in Plovdiv, the authorities describe women demanding to be put on the list for work. The complaint suggests that these workers took the promise of work for all seriously, and that it was not always kept.",
-   "Objects are sources too. Kristen Ghodsee’s 2021 study of the Plovdiv typewriter factory follows one product from its West German design, bought under license, to its export under Western brand names and the sale of the factory. In Ghodsee’s reading, objects like these can carry anger about the 1990s as well as nostalgia.",
+   "A report about a problem can tell us more than its writers intended. In a May 1953 report from a tobacco depot in Plovdiv, the authorities describe women demanding to be put on the list for work. The complaint suggests that these workers took the promise of work for all seriously, and that it was not always kept.",
+   "Objects are sources too. Kristen Ghodsee’s 2021 study of the Plovdiv typewriter factory follows one product from its West German design, bought under license, to its export under Western brand names and the sale of the factory. In Ghodsee’s reading, objects like these can express anger about the 1990s as well as nostalgia.",
    "Tomasz Kamusella argues that the 1989 expulsion from Bulgaria has been largely left out of public memory and of many histories of the period."
   ]
  },
@@ -2818,7 +2818,7 @@ ICA.addUnit({
   ],
   "pro": [
    "The historian Erez Manela uses the campaign to question the usual story of the Cold War. In Manela’s account, superpower cooperation inside international organizations belongs in that history too. The article also shows how fragile the program was: in 1959 the members agreed to the plan but gave it no special funds, and the 1966 budget vote passed by the narrowest margin in the WHO’s history up to then.",
-   "Greenough’s work raises a question that is still open for global health: what is lost when experts from outside impose a good aim? Greenough argues that force worked in the short term but may have soured later vaccination campaigns.",
+   "Greenough’s work raises a question that is still open for global health: what is lost when experts from outside impose a good aim? Greenough argues that force worked in the short term but may have harmed later vaccination campaigns.",
    "Smallpox had features that helped: a stable vaccine that worked well and visible symptoms. Be careful about using it as a model for other diseases. The OpenStax world history textbook calls it an aggressive campaign that is not easily repeated."
   ]
  },
@@ -2881,9 +2881,9 @@ ICA.addUnit({
    "**Abuse.** In the Tuskegee study (1932–1972), the US Public Health Service watched 399 Black men with syphilis without offering them treatment."
   ],
   "pro": [
-   "Read literacy figures as claims. Uzbekistan’s reported adult literacy of 78.7% in 1939 stands beside evidence that Central Asian republics reached universal primary schooling only in the 1960s. The definition of “literate” matters, and so does who reported it.",
+   "Treat literacy figures as claims, not as proven facts. For example, compare Uzbekistan’s reported adult literacy of 78.7% in 1939 with evidence that Central Asian republics reached universal primary schooling only in the 1960s. The definition of “literate” matters, and so does who reported it.",
    "Hale Yılmaz shows that Türkiye’s alphabet reform was less sudden in daily life than in law. Attendance at the Nation’s Schools was compulsory in principle, but enforcement was limited, and the Ottoman script stayed in private use for a long time.",
-   "Averages hide timing. A national figure may rise while regions, women or minorities wait for decades. Look for figures by region, sex and income."
+   "An average can hide who had to wait. A national figure may rise while regions, women or minorities wait for decades. Look for figures by region, sex and income."
   ]
  },
  "related": [
@@ -2923,7 +2923,7 @@ ICA.addUnit({
     {id:"interwar-ideologies", title:"Communism, fascism and Nazism between the wars", aka:["Russian Revolution","Bolsheviks","fascism","Nazism","Holodomor","totalitarianism"], tags:["history","20th century","ideologies"], summary:"The ideologies that took power between the world wars: what they promised their supporters, how they ruled and the documented human costs, with the actors named.",
      levels:{
       starter:["After the First World War, new ideologies took power in several countries.","**Communism** promised a society without classes or private ownership of factories and land. The Bolsheviks, led by Lenin, took power in Russia in October 1917 and founded the Soviet Union in 1922.","**Fascism**, led by Mussolini in Italy from 1922, put the nation above every individual, banned other parties and glorified war. **Nazism**, led by Hitler in Germany from 1933, added a racist worldview with Jews as the main enemy.","All three became one-party dictatorships that used terror against opponents.",{key:"Describe each ideology by its aims, its practice and its documented results, naming who was responsible."}],
-      builder:["Under Stalin, the Soviet government forced peasants onto collective farms from 1929. It seized grain and stopped starving peasants from leaving during the famine of 1932–1933. In Ukraine, most scholars estimate the deaths at about 3.5 to 7 million; the most detailed demographic study (2015) gives about 3.9 million. Ukraine and a number of other states recognize the famine, the Holodomor, as genocide; Russia’s government rejects this.","Hitler was appointed chancellor legally on January 30, 1933, and his government destroyed democracy within months. The Nuremberg Laws of 1935 removed Jews’ citizenship rights. The road led to aggressive war and the Holocaust.",{table:[["","Soviet communism","Fascism and Nazism"],["Core idea","Class: a society without classes","Nation; for Nazism, so-called race"],["Economy","State ownership and planning","Private ownership under state direction"],["Enemy","Capitalists, “class enemies”","Communists, liberals; for Nazis, Jews"]]}],
+      builder:["Under Stalin, the Soviet government forced peasants onto collective farms from 1929. It seized grain and stopped starving peasants from leaving during the famine of 1932–1933. In Ukraine, most scholars estimate the deaths at about 3.5 to 7 million; the most detailed demographic study (2015) gives about 3.9 million. Ukraine and a number of other states recognize the famine, the Holodomor, as genocide; Russia’s government rejects this.","Hitler was appointed chancellor legally on January 30, 1933, and his government destroyed democracy within months. The Nuremberg Laws of 1935 removed Jews’ citizenship rights. These steps led to aggressive war and the Holocaust.",{table:[["","Soviet communism","Fascism and Nazism"],["Core idea","Class: a society without classes","Nation; for Nazism, so-called race"],["Economy","State ownership and planning","Private ownership under state direction"],["Enemy","Capitalists, “class enemies”","Communists, liberals; for Nazis, Jews"]]}],
       pro:["Hannah Arendt’s *The Origins of Totalitarianism* (1951) grouped Nazi Germany and Stalin’s USSR as totalitarian. Critics say the concept hides their different goals, overstates how much either regime controlled, and was used as a Cold War weapon. Historians still use it, with care.","On the 1932–1933 famine, historians agree on the role of Stalin’s policies. They debate whether the government intended to destroy Ukrainians as a group, which is what the legal definition of genocide requires. Kazakhstan was also hit very hard: famine there in 1930–1933, after forced collectivization and the forced settlement of nomadic herders, killed about 1.5 million people, most of them Kazakhs (estimates vary).","Whether Japan in the 1930s was “fascist” is debated; many historians prefer “militarist”, since Japan lacked a single mass party or leader. When comparing regimes, look at their ideas, institutions and practices separately."]},
      related:["holocaust-history","twentieth-century-atrocities","political-ideologies"], read:[{book:"owh2", where:"Chapter 12, section 12.2 “The Formation of the Soviet Union”"}],
      sources:[{t:"University of Minnesota, Center for Holocaust and Genocide Studies: Holodomor", url:"https://cla.umn.edu/chgs/holocaust-genocide-education/resource-guides/holodomor"},{t:"US Holocaust Memorial Museum: World War I", url:"https://encyclopedia.ushmm.org/content/en/article/world-war-i"},{t:"OpenStax World History Volume 2, 12.2 The Formation of the Soviet Union", url:"https://openstax.org/books/world-history-volume-2/pages/12-2-the-formation-of-the-soviet-union"}], checked:"2026-12"},
@@ -2941,7 +2941,7 @@ ICA.addUnit({
       pro:["Because the legal test is intent to destroy a protected group, courts and scholars sometimes disagree about labels even when facts are agreed. Political killing of opponents, for example, is not covered by the Convention’s list of groups, though it may be a crime against humanity.","Other documented mass killings include those by German colonial forces in South West Africa (1904–1908), which Germany acknowledged as genocide in 2021; by Pakistan’s army in Bangladesh (1971); by Indonesia’s army and allied militias (1965–1966); and by Guatemala’s army against Maya communities (early 1980s). The famine of 1932–1933 in Soviet Ukraine and China’s famine of 1959–1961 were caused by government policies; whether the first was genocide is debated.","Good practice: separate agreed facts from disputed labels, give ranges with sources and name the perpetrators."]},
      related:["holocaust-history","interwar-ideologies","human-rights-regime"], read:[{book:"owh2", where:"Chapter 14, section 14.4 “Global Tensions and Decolonization” (subsection “Genocide in Cambodia”) and Chapter 15, section 15.4 “Ongoing Problems and Solutions”"}],
      sources:[{t:"US Holocaust Memorial Museum: Genocide timeline", url:"https://encyclopedia.ushmm.org/content/en/article/genocide-timeline"},{t:"US Holocaust Memorial Museum: The Armenian Genocide (1915–16): Overview", url:"https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview"},{t:"US Holocaust Memorial Museum: Cambodia case study", url:"https://www.ushmm.org/genocide-prevention/countries/cambodia/case-study"}], checked:"2026-12"},
-    {id:"decolonization-paths", title:"Paths to independence after 1945", aka:["decolonization","Year of Africa","Bandung Conference","settler colonies"], tags:["history","20th century","decolonization"], summary:"How about 80 former colonies became independent after 1945, through negotiation, war or both, and how new states worked together.",
+    {id:"decolonization-paths", title:"Paths to independence after 1945", aka:["decolonization","Year of Africa","Bandung Conference","settler colonies"], tags:["history","20th century","decolonization"], summary:"How some 80 former colonies became independent after 1945, through negotiation, war or both, and how new states worked together.",
      levels:{
       starter:["In 1945, about 750 million people, nearly a third of the world’s population, lived in territories ruled by colonial powers, according to the UN. Since then, about 80 former colonies have become independent.","Independence came in waves: South and Southeast Asia in the late 1940s, Africa from the late 1950s (17 new UN members in 1960 alone), the Caribbean and the Pacific from the 1960s, and southern Africa in 1980–1994.","Some colonies won independence through elections and negotiation. Others had to fight long wars.",{key:"The path to independence shaped what came after."}],
       builder:[{table:[["Path","Examples"],["Negotiated, after mass politics","Ghana 1957, many British and French colonies in Africa"],["War against the colonial power","Algeria 1954–1962, Vietnam to 1954, Angola and Mozambique to 1974–75"],["Partition with mass violence","India and Pakistan 1947"],["Mixed: proclamation, war, then transfer","Indonesia 1945–1949"]]},"Settler colonies, where many Europeans held land and power, more often saw war. Outside pressure mattered too: from the UN, from the United States and the Soviet Union, and from new states.","In April 1955, 29 Asian and African governments met at Bandung. In 1961, 25 countries founded the Non-Aligned Movement in Belgrade."],
@@ -3436,7 +3436,7 @@ ICA.addUnit({
       {t:"Hitler was made chancellor by legal means, then used the job to end democracy", ok:true, why:"Hitler was appointed on January 30, 1933. His government soon banned other parties and opened camps for its opponents."}]},
     {id:"e2u12-q12", lesson:"e2u12-l2", level:3, q:"A news article says: “Historians agree the Holodomor was a genocide.” Based on the lesson, what is more accurate?", options:[
       {t:"Historians agree the famine never happened", why:"The famine is well documented, and denying it isn’t a scholarly position."},
-      {t:"Stalin’s policies caused it; some debate if it legally fits genocide", ok:true, why:"Ukraine and other states recognize the famine as genocide. Russia’s government rejects that view."},
+      {t:"Stalin’s policies caused it; some debate if it was legally genocide", ok:true, why:"Ukraine and other states recognize the famine as genocide. Russia’s government rejects that view."},
       {t:"Historians agree it was caused mainly by bad weather and poor harvests, not by any government policy", why:"Historians agree that government policy was the main cause."},
       {t:"Historians agree it affected only Russia, not Ukraine", why:"Ukraine was one of the regions that were hit worst."}]},
     {id:"e2u12-q13", lesson:"e2u12-l3", level:1, q:"In which year did share prices crash on the New York stock market, at the start of the Great Depression?", options:[
@@ -3648,7 +3648,7 @@ ICA.addUnit({
       {t:"“They were a group of mothers who protested about prices.”", why:"The mothers protested because their children had been disappeared."},
       {t:"“They marched to support Argentina’s military government.”", why:"The mothers marched to demand answers from the military government."},
       {t:"“They protested in Mexico City at the UN conference of 1975, asking for equal pay for women.”", why:"The mothers marched in Buenos Aires, from 1977."},
-      {t:"“They marched to demand news of children the junta disappeared.”", ok:true, why:"The sentence says what the mothers did and who made their children disappear."}]},
+      {t:"“They marched to demand news of children the military government had made disappear.”", ok:true, why:"The sentence says what the mothers did and who made their children disappear."}]},
     {id:"e2u12-q55", lesson:"e2u12-l10", level:1, q:"Which four economies were called the “Four Asian Tigers”?", options:[
       {t:"Japan, China, India and Indonesia", why:"These are large Asian economies, but they weren’t called the Four Tigers."},
       {t:"South Korea, Taiwan, Hong Kong and Singapore", ok:true, why:"These four economies grew very fast from the 1960s, mainly through exports."},

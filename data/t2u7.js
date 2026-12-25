@@ -576,7 +576,7 @@ ICA.addUnit({
       {key:"Prefer the gentle tools: `git restore` for files, `git revert` for commits. Treat `git reset --hard` as “delete my uncommitted work”."}
     ]},
     {h:"Undoing on GitHub’s website", body:[
-      "GitHub’s website has no `restore` or `revert` button for a single commit. You can still undo things there, by hand, in the same three places.",
+      "GitHub’s website has no `restore` or `revert` button for a single commit. You can still undo things there, by hand, in three similar ways.",
       {h:"Your turn 4"},
       {ol:[
         "In `git-practice`, open `README.md` and tap the **pencil**. Delete a line.",
@@ -1530,7 +1530,7 @@ ICA.addUnit({
       ]},
       {h:"Good habits"},
       {list:[
-        "`git status` before and after everything. It is free, and it explains itself.",
+        "`git status` before and after everything. It changes nothing, and it usually tells you what to do next.",
         "Pull before you start; commit small changes with clear messages; push when a piece of work is done.",
         "Make a branch for anything you’re not sure about. Keep `main` working.",
         "Read your diff before committing. Never commit secrets.",
@@ -1583,7 +1583,7 @@ ICA.addUnit({
       {t:"Run `git rm --cached .env` and add `.env` to `.gitignore`", why:"Git stops tracking the file, but Hana keeps her own copy with the new token."},
       {t:"Commit and push", why:"Now the change is recorded. The old token is still in the old commits, so she had to cancel it first."}
     ]},
-    {id:"t2u7-l5-x7", type:"mcq", after:3, q:"Hana publishes a small JavaScript game in a public GitHub repository with no LICENSE file. Lucía wants to copy the code into her own project. What’s the position?", options:[
+    {id:"t2u7-l5-x7", type:"mcq", after:3, q:"Hana publishes a small JavaScript game in a public GitHub repository with no LICENSE file. Lucía wants to copy the code into her own project. What is she allowed to do?", options:[
       {t:"She can view and fork it, but not reuse the code", ok:true, why:"GitHub’s terms let people view and fork public repositories, but they need a license to reuse the code. If Hana wants to allow that, she can add one, such as MIT."},
       {t:"Public means anyone can reuse it for anything", why:"“Public” only means that people can see the code. Without a license, copyright still applies."},
       {t:"No one, including Lucía, can even view it without a license", why:"On GitHub, people are allowed to view and fork public repositories. The license matters when they want to reuse the code."},
@@ -2051,7 +2051,7 @@ ICA.addUnit({
      {t:"Deletes the `master` branch in existing repositories", why:"The setting only affects repositories that you create with `git init` from now on."}
    ]},
    {id:"t2u7-q07", lesson:"t2u7-l6", level:3, q:"Mei uses a school Chromebook. The Linux development environment option is grayed out. What’s the realistic plan?", options:[
-     {t:"Learn on GitHub’s website and the exercises for now", ok:true, why:"Mei’s administrator has turned Linux off, which is common on managed Chromebooks. She can learn everything in this unit by reading and on the website, and use Git on another computer later."},
+     {t:"Learn on GitHub’s website and with the exercises for now", ok:true, why:"Mei’s administrator has turned Linux off, which is common on managed Chromebooks. She can learn everything in this unit by reading and on the website, and use Git on another computer later."},
      {t:"Use `sudo` in Chrome’s address bar to force Linux on", why:"`sudo` is a Linux command, so it doesn’t work in a browser. Mei also can’t override what her administrator has set."},
      {t:"Install Git for Windows on the Chromebook", why:"Programs for Windows don’t run on ChromeOS."},
      {t:"Git can’t be learned without installing it", why:"Mei can learn the ideas, use the website and do the exercises without having Git on her computer."}

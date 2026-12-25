@@ -206,7 +206,7 @@ ICA.addUnit({
        "cap": "A rough sketch. On the guqin (*goo-chin*), a quiet seven-string zither, slides and trembling notes matter as much as the notes themselves."
       },
       "Chinese music isn’t only pentatonic, either. Many pieces add two more notes, and theory books have described seven-note scales for centuries.",
-      "Try it on the keys. Play around on the marked notes and always finish on C. Then play the same notes, and always finish on A. Nothing has changed except home.",
+      "Try it on the keys. Play around on the marked notes and always finish on C. Then play the same notes, and always finish on A. Only the home note has changed.",
       {
        "piano": {
         "from": "A3",
@@ -222,7 +222,7 @@ ICA.addUnit({
         ],
         "say": "Finish on C for a while. Then finish on A."
        },
-       "cap": "Many people hear a small change of light between the two. You may hear it as something else, and that’s fine."
+       "cap": "Many people hear a small change of mood between the two. You may hear it as something else, and that’s fine."
       }
      ]
     },
@@ -237,7 +237,7 @@ ICA.addUnit({
        "alt": "Four bars of Sakura Sakura: A, A, B held. A, A, B held. A, B, C, B. A, B, A, F held.",
        "cap": "The start of “Sakura Sakura”, a traditional song about cherry blossoms, and a famous first piece for koto. Tap a note to hear it."
       },
-      "Look at the notes in the score: only A, B, C and F so far. Later in the song, E joins them. The low F at the end of the line hangs in the air, because the tune isn’t home yet.",
+      "Look at the notes in the score: only A, B, C and F so far. Later in the song, E joins them. The low F at the end of the line feels unfinished, because the tune isn’t home yet.",
       "A koto player can also press the string on the far side of the bridge, and the note rises a little after it’s plucked. So a single note can move. That’s hard to see on paper, but you’ll hear it in a recording."
      ]
     },
@@ -315,7 +315,7 @@ ICA.addUnit({
        "cap": "Rough sketches again. A krar (a lyre) or a masinko (a one-string fiddle) is tuned by ear, and a singer decorates every note."
       },
       "On paper, this tizita has the same five notes as Scale 1. Nobody who knows the music would mix it up with a Chinese or Scottish song. The ornaments, the rhythm, the language and the way of singing make the difference.",
-      "The writing hides one more thing. These are the *nearest* piano keys. In real tuning, a note can be a little higher or lower, and musicians and scholars don’t always write a qeñet in the same way."
+      "The written version leaves out one more thing. These are the *nearest* piano keys. In real tuning, a note can be a little higher or lower, and musicians and scholars don’t always write a qeñet in the same way."
      ]
     },
     {
@@ -922,7 +922,7 @@ ICA.addUnit({
        ],
        "cap": "A rough sketch in computer tones."
       },
-      "Play it a few times. At first, the middle note may sound “off”. That’s only habit: your ear has met the piano’s steps thousands of times. After some weeks with this music, it may start to sound like home.",
+      "Play it a few times. At first, the middle note may sound “off”. That’s only habit: your ear has heard the piano’s steps thousands of times. After some weeks with this music, it may start to sound like home.",
       "English calls an interval smaller than a [[music-half-step|half step]] a **[[music-microtone|microtone]]**. That word measures from the piano. For the people who play these notes every day, they’re just notes.",
       "Which instruments can play them? The voice, always. Fiddles, flutes and lutes without frets. Instruments with movable frets, such as the Persian *tar* and *setar* or the Turkish *tanbur*, where frets are tied around the neck and can be shifted. And the *qanun*, a zither with small levers that change a string in the middle of a tune."
      ]
@@ -955,7 +955,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "None of the three is only a [[music-scale|scale]]. A scale is a list of notes. These also tell a musician where to begin, where to rest, and how to travel."
+      "None of the three is only a [[music-scale|scale]]. A scale is a list of notes. These also tell a musician where to begin, where to rest, and how to move."
      ]
     },
     {
@@ -1052,9 +1052,9 @@ ICA.addUnit({
        "cap": "A rough sketch. We put the note exactly in the middle, and real players don’t have to. Its place changes with the maqam, the melody, the city and the player."
       },
       "In a solo called a **taqsim** (*tahk-seem*), a player explores a maqam without a fixed beat, moves to related ones, and finds the way home. When it goes well, listeners sigh and call out. Arabic has a word for that shared joy in music: *tarab*.",
-      "Notice where the melody rests. In Rast, the first note is home, and the fifth is a second place to stand. In Bayati, the line often stays low at first, close to home, and climbs only later. That’s the kind of thing that a teacher shows by singing, not by drawing a scale.",
+      "Notice where the melody rests. In Rast, the first note is home, and the fifth is a second resting place. In Bayati, the line often stays low at first, close to home, and climbs only later. That’s the kind of thing that a teacher shows by singing, not by drawing a scale.",
       {
-       "tip": "You may read about “24 quarter tones”. That’s a handy way to write the notes down, not a rule for the ear. In 1932, musicians and scholars met at a famous congress in Cairo. Whether to fix such a scale was one of the big arguments there."
+       "tip": "You may read about “24 quarter tones”. That’s a handy way to write the notes down, not a rule for how the notes must sound. In 1932, musicians and scholars met at a famous congress in Cairo. Whether to fix such a scale was one of the big arguments there."
       }
      ]
     },
@@ -1252,7 +1252,7 @@ ICA.addUnit({
       {
        "h": "Check your turn"
       },
-      "It’s **Tune 2**. If you didn’t hear it, play only the long note of each. Small differences get clearer with days, not minutes."
+      "It’s **Tune 2**. If you didn’t hear it, play only the long note of each. Small differences become clearer after a few days, not after a few minutes."
      ]
     },
     {
@@ -1666,7 +1666,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "First, a sound to stand on",
+     "h": "First, the sound under everything",
      "body": [
       {
        "lead": "Press the button, close your eyes, and wait a little."
@@ -2003,11 +2003,11 @@ ICA.addUnit({
        ],
        "cap": "Two small lines written for this lesson. They only show the idea of weight. They aren’t performances of Bhupali or Deshkar."
       },
-      "So what is a **[[music-raga|raga]]** (*rah-gah*)? It’s a set of notes, and also a way to go up and a way to come down, notes to lean on, small phrases that everyone recognizes, slides and trembles, and a mood.",
+      "So what is a **[[music-raga|raga]]** (*rah-gah*)? It’s a set of notes, and also a way to go up and a way to come down, notes that get extra weight, small phrases that everyone recognizes, slides and trembles, and a mood.",
       {
-       "key": "A scale tells you **which notes**. A raga tells you **how they live together**."
+       "key": "A scale tells you **which notes**. A raga tells you **how they work together**."
       },
-      "Many Hindustani ragas also have a time of day or a season. In Carnatic music, the slides and shakes called **gamaka** are part of the note itself. Without them, many ragas lose their face.",
+      "Many Hindustani ragas also have a time of day or a season. In Carnatic music, the slides and shakes called **gamaka** are part of the note itself. Without them, many ragas lose their character.",
       "And the mood? Teachers describe it with images: evening light, longing, courage, calm. You may feel something else, and that’s allowed. What counts is that the musician stays inside the raga, and still finds something new to say in it for ten minutes, or for an hour."
      ]
     },
@@ -2232,7 +2232,7 @@ ICA.addUnit({
          "say": "Sixteen steady beats, twice. The low sound is there at the start. It drops out on beats 10 to 13, and comes back on 14."
         }
        ],
-       "cap": "A rough sketch in drum tones. A tabla has many more colors than these two."
+       "cap": "A rough sketch in drum tones. A tabla has many more kinds of sound than these two."
       },
       "Listen for the place where the **low sound disappears**. That’s how you can hear, without counting, that the cycle is turning toward home.",
       "Try it: play the button again, clap on 1, 5 and 13, and turn your palm up on 9. If you miss one, don’t stop. The circle comes back, and you can step in again at the next sam."
@@ -2318,7 +2318,7 @@ ICA.addUnit({
          "url": "https://darbar.org/raga/deshkar/"
         }
        ],
-       "note": "Our buttons are bare bones. Listen to how a singer bends into a note, and how long one note can stay interesting."
+       "note": "Our buttons are very simple. Listen to how a singer bends into a note, and how long one note can stay interesting."
       },
       "Carnatic music has a raga with the same five steps as Bhupali, too. It’s called **Mohanam**, and it has its own songs, phrases and gamaka.",
       "A Hindustani performance often opens with an **alap** (*ah-lahp*): no drum, no fixed beat, only the raga, unfolding note by note over the drone. The tabla joins later, and the cycle begins. A Carnatic concert moves through many songs, and one of them grows into the big main piece. Then the drummer may get a solo, the *tani avartanam*. If you listen to only two minutes, listen to the moment when the drum comes in.",
@@ -2393,7 +2393,7 @@ ICA.addUnit({
       ],
       "done": "Sa, re, ga, pa, dha, sa."
      },
-     "why": "Bhupali leaves out ma and ni, so you played its notes. The raga itself begins when you know how to lean on ga and how to move."
+     "why": "Bhupali leaves out ma and ni, so you played its notes. The raga itself begins when you know how to give ga extra weight and how to move."
     },
     {
      "id": "m1u6-l3-x2",
@@ -2426,9 +2426,9 @@ ICA.addUnit({
        "why": "The cycle of 16 beats is called tintal, and it’s a tala."
       },
       {
-       "t": "Notes to lean on",
+       "t": "Notes that get extra weight",
        "b": 0,
-       "why": "Each raga has notes that you lean on. In Bhupali, for example, it’s ga."
+       "why": "Each raga has notes that get extra weight. In Bhupali, for example, it’s ga."
       },
       {
        "t": "Sam, the beat where everyone meets",
@@ -2583,7 +2583,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "A friend says, “A raga is just the Indian word for a scale.” What would you add? Use two or three sentences.",
      "size": "2–3 sentences",
-     "model": "A raga does have a set of notes, so your friend is partly right. But it also has notes to lean on, a way to go up and down, typical phrases, slides and a mood. That’s why Bhupali and Deshkar can share five notes and still be two different ragas.",
+     "model": "A raga does have a set of notes, so your friend is partly right. But it also has notes that get extra weight, a way to go up and down, typical phrases, slides and a mood. That’s why Bhupali and Deshkar can share five notes and still be two different ragas.",
      "points": [
       "Agrees that a raga has a set of notes",
       "Adds at least two more things that belong to it",
@@ -2659,7 +2659,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "One bell, then a feeling of ground",
+     "h": "One bell, then the beat under it",
      "body": [
       {
        "lead": "Start with the bell alone. Then add the dancers’ steps."
@@ -3270,7 +3270,7 @@ ICA.addUnit({
        ],
        "cap": "A rough sketch in computer tones. A real gankogui has two pitches, and a player gives it life."
       },
-      "Did the bell sound different when the steps came in? The bell didn’t change. **You** found the ground under it.",
+      "Did the bell sound different when the steps came in? The bell didn’t change. **You** found the beat under it.",
       "The Ewe people (roughly *eh-veh*) have their homeland in southeastern Ghana, southern Togo and nearby Benin. In their communities, drumming, singing and dancing belong together. In English, teachers often say **dance-drumming**, because the music isn’t complete without the steps.",
       "Everybody can have a part: some play, some sing, many clap or dance. A leader sings a line, and the group answers: that’s [[music-call-and-response|call and response]]. The music belongs to occasions, too, such as festivals, funerals and the installing of a chief. A piece can also tell history. Agbekor, for example, is remembered as a dance of warriors."
      ]
@@ -3500,7 +3500,7 @@ ICA.addUnit({
       {
        "tip": "Tap the slower part with your foot first. Add your hand only when the foot runs by itself."
       },
-      "Now a small discovery. Listen to **Both** again, and decide that the low drum is your foot. Then listen once more, and decide that the high drum is. The sound is the same, but the music seems to turn around. Players of this music use that all the time."
+      "Now a small discovery. Listen to **Both** again, and decide that the low drum is your foot. Then listen once more, and decide that the high drum is. The sound is the same, but the music feels different. Players of this music use that all the time."
      ]
     },
     {
@@ -3508,7 +3508,7 @@ ICA.addUnit({
      "body": [
       "An Ewe ensemble has bells, rattles (*axatse*) and several drums. The lead drummer guides the dancers with signals, and drum patterns can follow the tones and rhythm of spoken Ewe. So a drum phrase can carry words.",
       "That changes how you listen. A repeated drum figure may be a sentence that the community knows: a proverb, a greeting, a tease. Outsiders hear “a rhythm”. Insiders may hear someone speaking.",
-      "The Ghanaian scholar **Kofi Agawu** has a warning for all of us. For a long time, writers from outside described “African music” as if it were one thing, and as if it were only rhythm. Africa has more than fifty countries and a huge number of musical traditions: choirs, lutes, harps, xylophones, court orchestras, pop. This lesson opens one door in one region."
+      "The Ghanaian scholar **Kofi Agawu** has a warning for all of us. For a long time, writers from outside described “African music” as if it were one thing, and as if it were only rhythm. Africa has more than fifty countries and a huge number of musical traditions: choirs, lutes, harps, xylophones, court orchestras, pop. This lesson shows just a small part of one region."
      ]
     },
     {
@@ -3551,7 +3551,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "In Cuba, two hardwood sticks play a short pattern that the whole band follows, much as an Ewe group follows its bell. Scholars see family ties between such patterns, but no single straight line. People from many parts of West and Central Africa met there, and Spanish music played a part, too.",
+      "In Cuba, two hardwood sticks play a short pattern that the whole band follows, much as an Ewe group follows its bell. Scholars see family ties between such patterns, but no single, simple path from one to the other. People from many parts of West and Central Africa met there, and Spanish music played a part, too.",
       "The same is true in the north. The banjo grew out of lutes and gourd instruments that Africans remembered and built again. Spirituals and work songs led toward blues, gospel and jazz, and from there toward much of the pop music that’s played around the world today.",
       {
        "hear": [
@@ -5834,7 +5834,7 @@ ICA.addUnit({
          "say": "The first line of “Auld Lang Syne”, at a walking speed."
         },
         {
-         "t": "The same tune, in other clothes",
+         "t": "The same tune, in a new style",
          "bpm": 132,
          "tracks": [
           {
@@ -6123,7 +6123,7 @@ ICA.addUnit({
      "body": [
       "Solomon Linda was a Zulu singer who worked for a record company. His group, the Original Evening Birds, sang “Mbube”, which means “lion”. He sold the rights for very little. In the 1950s, American folk singers sang it as “Wimoweh”, a misheard version of the Zulu word *uyimbube*. In 1961, it became “The Lion Sleeps Tonight”. Later, it was in films and stage shows.",
       "Linda’s daughters lived in poverty in Soweto. In 2004, their side went to court in South Africa. In 2006, there was a settlement. Linda was recognized as a co-writer, and the family received payment for the past and a share for the future.",
-      "So a wrong was partly put right, more than forty years after his death. His singing also has a living family: the style called *mbube* helped to shape *isicathamiya*, the soft-stepping choir music that Ladysmith Black Mambazo made famous."
+      "So a wrong was partly put right, more than forty years after his death. His singing also lives on in later music: the style called *mbube* helped to shape *isicathamiya*, the soft-stepping choir music that Ladysmith Black Mambazo made famous."
      ]
     },
     {
@@ -6388,7 +6388,7 @@ ICA.addUnit({
         "**Say what you changed.**"
        ]
       },
-      "You don’t need to be afraid of music from elsewhere. Listen, learn, play, enjoy. Just bring the people along with the notes.",
+      "You don’t need to be afraid of music from elsewhere. Listen, learn, play, enjoy. Just remember to name the people behind the notes.",
       {
        "piano": {
         "from": "C4",
@@ -7241,9 +7241,9 @@ ICA.addUnit({
      "why": "You can sing both ragas or play them on instruments."
     },
     {
-     "t": "Different notes to lean on, and different phrases",
+     "t": "Different notes that get extra weight, and different phrases",
      "ok": true,
-     "why": "In Bhupali, players lean on ga, and in Deshkar on dha."
+     "why": "In Bhupali, ga gets extra weight, and in Deshkar it’s dha."
     }
    ]
   },
@@ -8180,9 +8180,9 @@ ICA.addUnit({
      "why": "You can count the notes on the page."
     },
     {
-     "t": "How the notes move and which ones to lean on",
+     "t": "How the notes move and which ones get extra weight",
      "ok": true,
-     "why": "A raga needs its phrases and slides, and it matters which notes you lean on. You have to hear this."
+     "why": "A raga needs its phrases and slides, and it matters which notes get extra weight. You have to hear this."
     },
     {
      "t": "Which piano keys come closest to the notes",
@@ -8554,7 +8554,7 @@ ICA.addUnit({
   {
    "id": "music-raga",
    "term": "Raga",
-   "def": "In South Asian classical music, a melodic world: notes, phrases, notes to lean on, slides and a mood.",
+   "def": "In South Asian classical music, a melodic world: notes, phrases, notes that get extra weight, slides and a mood.",
    "codex": "music-scale-systems"
   },
   {

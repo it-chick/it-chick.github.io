@@ -155,7 +155,7 @@ ICA.addUnit({
       {h:"Using the rubric on your own", body:[
         {list:[
           "**Evidence first, then the level.** Write what you see (“three typefaces; date at 9 pt”). Then choose the level that matches the evidence.",
-          "**One or two parts at a time.** Nobody can check eight things at once. Look again for each pair of parts.",
+          "**One or two parts at a time.** Nobody can check eight things at once. Take a new look for each pair of parts.",
           "**Read the profile, not the total.** Two posters can both score 18 out of 24. One may fail contrast; the other may have weak images. They need different fixes. Any 1 matters more than the total.",
           "**Take a break first.** Review the next day if you can. Unit 14 called this getting [[fresh-eyes-check|fresh eyes]] ({{running-a-critique|running a critique}}): time away helps you see what you made, not what you meant.",
           "**Check your judgment against someone else’s.** Ask one person to score two parts with you. If your levels often differ, look at the evidence together. The Articulation track calls this [[self-assessment-calibration|calibration]]."
@@ -177,7 +177,7 @@ ICA.addUnit({
         "One change fixed two parts, because the faint date was both a color problem and an accessibility problem. That happens often. Notice also what the model didn’t do: it didn’t start again. Small, scored changes are how the projects in this unit will improve."
       ]},
       {h:"Common mistakes", body:[
-        {table:[["Mistake","Better"],["Choosing a level from a general feeling","Write the evidence first, then choose the level"],["Checking all eight parts in one look","Look again for each one or two parts"],["Adding up the score and stopping","Read the profile: fix any 1 first"],["Scoring a text-only design low on images","Score whether it needs an image"],["Reviewing right after you finish","Take a break, or ask someone else to score two parts"]]}
+        {table:[["Mistake","Better"],["Choosing a level from a general feeling","Write the evidence first, then choose the level"],["Checking all eight parts in one look","Take a new look for every one or two parts"],["Adding up the score and stopping","Read the profile: fix any 1 first"],["Scoring a text-only design low on images","Score whether it needs an image"],["Reviewing right after you finish","Take a break, or ask someone else to score two parts"]]}
       ]},
       {h:"Key words", body:[
         {terms:["analytic-rubric","rubric-criterion","rubric-descriptor","five-second-test","squint-test","self-assessment-calibration"]}
@@ -522,7 +522,7 @@ ICA.addUnit({
     ],
     apply:{intro:"Use the planning steps on something real this week. You can do these at any time and come back to the lesson later.", tasks:[
       {t:"Rank the facts", how:["Find any notice, menu or invitation.","Write its facts in order of importance for its audience. Does the design follow that order?"]},
-      {t:"Six in eight", how:["Pick any small design need: a sign, a label, a cover.","Draw six thumbnails in eight minutes, in two directions, and star one in each."]},
+      {t:"Six sketches in eight minutes", how:["Pick any small design need: a sign, a label, a cover.","Draw six thumbnails in eight minutes, in two directions, and star one in each."]},
       {t:"Reflect", how:["Which part of planning did you want to skip?","Did the comparison between A and B change your mind about anything?"]}
     ], proof:"A written plan, a photo of six thumbnails with two stars, and two saved versions named A rough and B rough, with one marked ★ best."}
   },
@@ -552,7 +552,7 @@ ICA.addUnit({
       ]},
       {h:"Evidence notes", body:[
         "Write evidence for each part before you choose the level. Short notes are enough:",
-        {ex:"Look 1 · Purpose 2: tester said “a game night… free?” but not the day. · Hierarchy 3: squint shows title, band, date.\nLook 2 · Type 2: Inter only, four sizes, but the details are 9 pt. · Color 3: all ✓, lowest 8.5 : 1. · Layout 2: the web address is 8 pt left of the other lines.\nLook 3 · Images 3: no pictures; doesn’t need one. · Access 2: details at 9 pt are hard to read from 1 m; the key facts are large, and every other check passes. · Craft 2: “Febuary” in an old line (should be March anyway); gap above the place is smaller than the others.",
+        {ex:"Look 1 · Purpose 2: tester said “a game night… free?” but not the day. · Hierarchy 3: squint shows title, band, date.\nLook 2 · Type 2: Inter only, four sizes, but the details are 9 pt. · Color 3: all ✓, lowest 8.5 : 1. · Layout 2: the web address is 8 pt left of the other lines.\nLook 3 · Images 3: no pictures; doesn’t need one. · Accessibility 2: details at 9 pt are hard to read from 1 m; the key facts are large, and every other check passes. · Craft 2: “Febuary” in an old line (should be March anyway); gap above the place is smaller than the others.",
           label:"Example evidence notes"},
         {tip:"Read aloud for spelling. Your eyes skip what they expect to see; your mouth doesn’t."}
       ]},
@@ -607,7 +607,7 @@ ICA.addUnit({
         "The second five-second test is the real proof: the date now gets through. Keep **Before review** and **Final** for your case study. The comparison between them is the clearest picture of your process."
       ]},
       {h:"Optional: the same poster in another app", body:[
-        "Building the poster again in a second app is good practice, and you can take bigger projects further. Choose one:",
+        "Building the poster again in a second app is good practice, and the app can help you do more with bigger projects. Choose one:",
         {list:[
           "**ibisPaint X** (free on phones and tablets; on Windows and Mac the free mode is limited to one hour a day). Start a new canvas at A4 size and 300 dpi. Put each group of text on its own layer, so you can move it. Turn on the rulers or a grid if your version has them. Export as PNG. For long sessions on a computer, Krita is free with no time limit.",
           "**Inkscape** (free; needs a computer). Set the page to A4 in the document settings. Add guides for your margins and columns. Use the Text tool for each group, and the Align and Distribute panel to line them up. Save a copy as PDF for printing."
@@ -859,7 +859,7 @@ ICA.addUnit({
           "**Small text,** such as an address on a card, needs a face that is clear at small sizes. Unit 5 called this [[legibility|legibility]].",
           "**Two faces should be clearly different,** for example a serif for the name and a sans for small text ({{typeface-pairing-guide|pairing typefaces}})."
         ]},
-        {ex:"Name and headings: EB Garamond, weight 600. It is a bookish old-style serif, warm and calm. Its real italic can set “Books” in the name.\nSmall text: Atkinson Hyperlegible, 400. It was made by the Braille Institute so that similar letters are easy to tell apart, and it is plain and friendly.\nWhy not Pacifico? It is playful, but it is hard to read at small sizes, and it can feel like a café chain.",
+        {ex:"Name and headings: EB Garamond, weight 600. It is a bookish old-style serif, warm and calm. You can use its real italic for “Books” in the name.\nSmall text: Atkinson Hyperlegible, 400. It was made by the Braille Institute so that similar letters are easy to tell apart, and it is plain and friendly.\nWhy not Pacifico? It is playful, but it is hard to read at small sizes, and it can feel like a café chain.",
           label:"A type choice for Late Page"},
         {tip:"In the Design Lab, most text faces have a real italic, but Pacifico, Bebas Neue, Comic Relief and the Noto faces do not. If your plan uses italic, check that your face has one."}
       ]},
@@ -895,9 +895,9 @@ ICA.addUnit({
         "A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
-        {ex:"Card 1 scores: purpose 3 · hierarchy 2 (the email was bold and competed with the name) · type 2 (two clear faces, but the details at 7 pt were too small for a card in the hand) · color 3 · layout 2 (the address started 6 pt right of the name) · images 3 (the mark) · accessibility 2 (the 7 pt details again; every other check passed) · craft 3.\nChanges: email to regular weight; address moved to the name’s left edge; details up to 8.5 pt, with the store line shortened.\nCard final: no part below 3. The 8.5 pt details in Atkinson Hyperlegible read clearly in a print test at real size. Night-blue text on cream, 13.13 : 1. The amber moon is the only warm color, so it is the first thing you see.",
+        {ex:"Card 1 scores: purpose 3 · hierarchy 2 (the email was bold and competed with the name) · type 2 (two clear faces, but the details at 7 pt were too small for a card in the hand) · color 3 · layout 2 (the address started 6 pt right of the name) · images 3 (the mark) · accessibility 2 (the 7 pt details again; every other check passed) · craft 3.\nChanges: email to regular weight; address moved to the name’s left edge; details increased to 8.5 pt, with the store line shortened.\nCard final: no part below 3. The 8.5 pt details in Atkinson Hyperlegible read clearly in a print test at real size. Night-blue text on cream, 13.13 : 1. The amber moon is the only warm color, so it is the first thing you see.",
           label:"Model answer to Your turn 3"},
-        "Small cards punish small slips: a few points out of line are easy to see when everything is close together. If you have a printer, print the PNG at real size (3.5 × 2 inches in the US; sizes differ by country, such as 85 × 55 mm in much of Europe) and look at it in your hand."
+        "Small mistakes show clearly on small cards: a few points out of line are easy to see when everything is close together. If you have a printer, print the PNG at real size (3.5 × 2 inches in the US; sizes differ by country, such as 85 × 55 mm in much of Europe) and look at it in your hand."
       ]},
       {h:"Write a mini guide", body:[
         "Project 3 uses the same identity, so write it down now. Unit 10 showed full [[brand-guidelines|brand guidelines]]; a small identity needs only a few lines:",
@@ -1130,7 +1130,7 @@ ICA.addUnit({
         {lead:"Your first piece already holds every set rule. The rest of the set starts from it."},
         "For **route A**, open your square post, change the **Format**, and rearrange. A taller frame usually means a bigger picture area or more space between groups, not smaller text. For the story, turn on **Safe zones** and keep words out of the top and bottom bands.",
         "For **route B**, open your event screen and change it into the confirmation screen. Keep the top bar, margins, type and button style. Change the content and the primary action: on screen 2, **Add to calendar** becomes the primary button, and **Back to events** becomes a quiet text button.",
-        {tip:"Change only what the new piece needs. Every block you don’t touch is a rule kept for free."}
+        {tip:"Change only what the new piece needs. Every block you don’t touch still follows the rules, with no extra work."}
       ]},
       {h:"Your turn 1: build the rest of the set", body:[
         {h:"Your turn 1"},
@@ -1386,7 +1386,7 @@ ICA.addUnit({
         "Your photos stay on your device. A model is at the start of the next part."
       ]},
       {h:"Check Your turn 3", body:[
-        {ex:"Title (Inter 700, 64 px): Board Game Night: a poster for new visitors\nOne line (32 px): Concept project for an imaginary library · Design Lab · six hours\nThree images, each 560 px wide, 120 px from the top line, with 60 px gaps.\nCaptions (24 px):\n1. “Six thumbnails in two directions. I chose type-led, so the name leads.”\n2. “Before review: the tester missed the date.”\n3. “Final: the date moved into the yellow band; details up to 14 pt.”",
+        {ex:"Title (Inter 700, 64 px): Board Game Night: a poster for new visitors\nOne line (32 px): Concept project for an imaginary library · Design Lab · six hours\nThree images, each 560 px wide, 120 px from the top line, with 60 px gaps.\nCaptions (24 px):\n1. “Six thumbnails in two directions. I chose type-led, so the name leads.”\n2. “Before review: the tester missed the date.”\n3. “Final: the date moved into the yellow band; details increased to 14 pt.”",
           label:"Model answer to Your turn 3"},
         "The board tells the story without the full text. Someone who reads only the board learns the key decision; someone who wants more can read the case study."
       ]},
@@ -1675,7 +1675,7 @@ ICA.addUnit({
       {h:"Your turn 2: compare with the full rubric", body:[
         {h:"Your turn 2"},
         {ol:[
-          "Score **both** flyers on all eight parts of the rubric, with evidence. Score the Unit 1 flyer first, so the new one doesn’t color your view.",
+          "Score **both** flyers on all eight parts of the rubric, with evidence. Score the Unit 1 flyer first, so the new one doesn’t affect how you see the old one.",
           "Write the two profiles side by side. Which parts moved the most?",
           "**Blind comparison:** show both flyers to one person without saying which is newer. Ask: “Which one would make you stop and read? Why?” The Articulation track used the same idea for recordings ([[blind-comparison|blind comparison]])."
         ]},
@@ -1840,9 +1840,9 @@ ICA.addUnit({
           "**Communities around free tools:** forums and groups for Inkscape, Krita, Penpot and other open-source apps. They are friendly to beginners and full of tutorials.",
           "**Type and accessibility communities:** type designers who share how they make letters for many writing systems, and accessibility groups such as the W3C’s Web Accessibility Initiative, which publishes free guidance.",
           "**Local places:** libraries, community colleges, maker spaces and local design meetups. Many run evening classes and events.",
-          "**Many traditions:** follow designers who work in other countries, scripts and styles, as Unit 2 showed. Your eye grows when it sees more kinds of good."
+          "**Many traditions:** follow designers who work in other countries, scripts and styles, as Unit 2 showed. Your eye gets better when you see more kinds of good design."
         ]},
-        "Follow well. Save examples with their source and the designer’s name. Give feedback as well as taking it. And notice when looking at others’ work starts to make you feel worse instead of curious; then close the app and make something small."
+        "Follow in a healthy way. Save examples with their source and the designer’s name. Give feedback as well as taking it. And notice when looking at others’ work starts to make you feel worse instead of curious; then close the app and make something small."
       ]},
       {h:"A four-week plan", body:[
         {table:[["Week","Practice","Feedback and community"],["1","Two practice briefs on your weakest part","Invite one or two people to a critique group"],["2","One copy study, then one thumbnail of your own","First critique: show your capstone poster"],["3","Two practice briefs on your second-weakest part","Post one finished project on a portfolio site, or share your PDF"],["4","Redo one capstone project piece with fresh eyes","Second critique; plan the next four weeks"]]},
@@ -2290,7 +2290,7 @@ ICA.addUnit({
       {t:"Night Readers portrait post FINAL version (2).png", why:"The name has spaces and capitals, and the project isn’t in it."},
       {t:"image.png", why:"The name doesn’t say anything about what the file is."},
       {t:"new new new.png", why:"You’ll never find or sort a file with this name later."}]},
-    {id:"d1u15-q47", lesson:"d1u15-l12", level:3, q:"A post’s image contains the words “Free tea, Saturday 3 p.m.” The poster’s author writes alt text: “A nice poster.” What is wrong, and how should it be fixed?", options:[
+    {id:"d1u15-q47", lesson:"d1u15-l12", level:3, q:"A post’s image contains the words “Free tea, Saturday 3 p.m.” The post’s author writes alt text: “A nice poster.” What is wrong, and how should it be fixed?", options:[
       {t:"It misses the words in the image; add them", ok:true, why:"A screen reader can’t read the words inside the image, so the alt text has to say them."},
       {t:"It is too short; alt text should be at least 50 words", why:"Alt text doesn’t need 50 words. It needs the important content."},
       {t:"Nothing: “nice” describes the feeling", why:"“Nice” doesn’t tell people anything they need to know."},

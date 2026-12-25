@@ -102,7 +102,7 @@ ICA.addUnit({
       "So why not simply grade everything, so that people take it seriously? Because a grade changes what people pay attention to.",
       "In a study from 1986, Ruth Butler and Mordecai Nisan compared three kinds of response to students’ work: a comment about the task, a grade, or nothing at all. After comments, students stayed interested. After grades, their interest fell, and it fell after silence, too. In 1988, Butler reported a second study, with pupils in grades 5 and 6 in Israel. Comments did better than grades again.",
       "Is that only one team’s result? In 2021, Alison Koenka and five colleagues combined the research from elementary and secondary schools, and the pattern held. Students who got grades did less well, and felt less motivated, than students who got comments. When the choice was a grade or no feedback at all, the picture was mixed: grades helped results, but hurt motivation.",
-      "Many teachers have to give grades, and there’s nothing wrong with that. But you can choose *when*. Let people try, miss, get a comment and try again, and grade something later."
+      "Many teachers have to give grades, and there’s nothing wrong with that. But you can choose *when*. Let people try, make mistakes, get a comment and try again, and grade something later."
      ]
     },
     {
@@ -130,7 +130,7 @@ ICA.addUnit({
        ]
       },
       "Then look for the points that can’t be made up elsewhere. Our nurse, who trains new staff between shifts, could mark four **[[teach-must-pass|must-pass]]** points: checks who the patient is, asks about allergies, cleans hands, asks for help when unsure. All four have to be right, whatever the total is. The other points can have an ordinary pass mark. (In a real clinic, official rules come first.)",
-      "And plan what happens after a *not yet*: more practice, a date, and a second try with new questions. A test without a second try mostly measures one day."
+      "And plan what happens after a *not yet*: more practice, a date, and a second try with new questions. A test without a second try mostly measures how someone did on one day."
      ]
     },
     {
@@ -160,7 +160,7 @@ ICA.addUnit({
        "ex": "A, practice. In pairs, with a simple map. One asks the way, the other explains, and then they change. Help: a list of phrases on the wall. A mistake: the partner asks, “Left or right?”, and they go again. Only the pair knows how it went.\n\nB, check. Each person asks me the way to one place on a new map, and draws the route. No list on the wall. A person may say “Again, please”, because you can say that in a real street. I write down: did they get there? They and I see the result, and next week I explain it to each person.",
        "label": "One way to do it"
       },
-      "Compare the help in your two designs. Is it different? And does B test speaking and listening, or does it test drawing a neat map? If you graded the drawing, something slipped in."
+      "Compare the help in your two designs. Is it different? And does B test speaking and listening, or does it test drawing a neat map? If you graded the drawing, your test measured something extra."
      ]
     },
     {
@@ -508,7 +508,7 @@ ICA.addUnit({
        "lead": "A bad question looks like a small thing. But some questions help to decide who becomes a doctor."
       },
       "In 2005, Steven Downing looked closely at four exams for first- and second-year medical students. In each exam, between about one third and two thirds of the questions broke at least one standard rule of question writing. Then he compared the results. Over the four exams, 53 in every 100 students passed on the sound questions, and 47 on the flawed ones. The gap was usually small, but on one exam it was large. The flaws had made some questions harder for no good reason.",
-      "Three years later, Marie Tarrant and James Ware published a study of ten nursing tests at a university in Hong Kong. Nearly half of the questions had a flaw. With those questions in the test, a few more weak students passed, and fewer strong students reached a top score. That’s the worst of both worlds.",
+      "Three years later, Marie Tarrant and James Ware published a study of ten nursing tests at a university in Hong Kong. Nearly half of the questions had a flaw. With those questions in the test, a few more weak students passed, and fewer strong students reached a top score. So the flaws did harm in both ways.",
       "Both studies are about health students and a limited number of tests. But anybody who writes questions can make the same mistakes, and most of them take a minute to repair."
      ]
     },
@@ -600,14 +600,14 @@ ICA.addUnit({
        ]
       },
       "Three more habits cause trouble without giving clues. *Which is NOT…?* is easy to misread, so turn it around where you can. If you must use it, print the NOT in large letters. *All of the above* gives points to a person who knows only two of the facts. And a trick question tells you who notices tricks.",
-      "Where do such rules come from? In 2002, Thomas Haladyna and two colleagues went through 27 textbooks and 27 newer studies and reviews, and made a list of 31 guidelines. Some of the rules have been tested in experiments. Others rest on the experience of test writers. So treat them as good craft, and use your judgment."
+      "Where do such rules come from? In 2002, Thomas Haladyna and two colleagues went through 27 textbooks and 27 newer studies and reviews, and made a list of 31 guidelines. Some of the rules have been tested in experiments. Others rest on the experience of test writers. So treat them as good practical advice, and use your judgment."
      ]
     },
     {
      "h": "When to leave it out",
      "body": [
       "This kind of question is quick to check, which matters a lot if you teach 70 people. It can test understanding as well as facts. But choosing is different from making. If the goal is to speak, sew, write or comfort a patient, watch people do it.",
-      "Read your question aloud once, as a tired person with a small phone would hear it. Are the words shorter than they need to be? Good. You’re testing the subject."
+      "Read your question aloud once, as a tired person with a small phone would hear it. Are the words short and simple? Good. You’re testing the subject."
      ]
     },
     {
@@ -663,7 +663,7 @@ ICA.addUnit({
        "list": [
         "**In a driving theory test:** a picture of a crossing, and the question *What do you do?*",
         "**In a magazine quiz:** the clues are everywhere. Try to win without knowing the subject.",
-        "**In a staff survey:** the same craft helps. Clear stems, and options that don’t overlap."
+        "**In a staff survey:** the same skill helps. Clear stems, and options that don’t overlap."
        ]
       },
       {
@@ -938,7 +938,7 @@ ICA.addUnit({
      "Hardly at all"
     ],
     "answer": 2,
-    "reveal": "**Hardly at all.** Showing the right answer helped more, and an explanation helped most. “Wrong” tells people *that* something is off. It doesn’t say what they were thinking, or what to think next. You can say that, because you’re the one who writes the exercise."
+    "reveal": "**Hardly at all.** Showing the right answer helped more, and an explanation helped most. “Wrong” tells people *that* there’s a mistake. It doesn’t say what they were thinking, or what to think next. You can say that, because you’re the one who writes the exercise."
    },
    "learn": [
     {
@@ -985,7 +985,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "A wrong option can stick",
+     "h": "People can remember a wrong option",
      "body": [
       "There’s another reason to reply. In a good multiple-choice question, each distractor sounds believable. So what happens if somebody picks one, and nobody says anything?",
       "In 2005, Henry Roediger and Elizabeth Marsh found that students sometimes brought wrong options along to a later test, and wrote them down as facts. The more wrong options they had read, the more often it happened. In 2008, Andrew Butler and Roediger tested the cure. When students saw the right answers after the first test, whether at once or a little later, they remembered more of the right ones and fewer of the wrong ones.",
@@ -1055,9 +1055,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "The tone of a red pen",
+     "h": "How your corrections sound",
      "body": [
-      "Feedback in an exercise comes without a face or a friendly voice. Words sound harder in print. Talk about the answer, never about the person.",
+      "Feedback in an exercise comes without a face or a friendly voice. Words sound harsher in print. Talk about the answer, never about the person.",
       {
        "table": [
         [
@@ -1088,7 +1088,7 @@ ICA.addUnit({
       {
        "list": [
         "**In a navigation app:** “You missed the turn” would be useless. It says, “Turn around at the next light.”",
-        "**In a sewing group:** a neighbor holds two sleeves side by side and says nothing. You see it.",
+        "**In a sewing group:** a neighbor holds two sleeves side by side and says nothing. You see the difference.",
         "**In a phone manual:** the page “If the light blinks red” is feedback, written in advance."
        ]
       },
@@ -1443,7 +1443,7 @@ ICA.addUnit({
        "list": [
         "**Cover the names** where you can. This is called [[teach-blind-grading|blind grading]]. Numbers on the back are enough.",
         "**One part at a time,** for everybody. Then change the order of the pile.",
-        "**Start and finish with the same three.** Grade the first three again at the end. If they’ve changed, you have.",
+        "**Start and finish with the same three.** Grade the first three again at the end. If you give them different grades now, you’ve changed the way you grade.",
         "**Ask someone else** to read the pieces that are close to the line between two levels."
        ]
       },
@@ -1465,7 +1465,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Your turn: rescue a row",
+     "h": "Your turn: repair a rubric",
      "body": [
       "A volunteer at a youth club wants to judge short guided walks through the neighborhood. The rubric says: *Creativity: 0 to 10 points. Effort: 0 to 10 points. Good voice: 0 to 10 points.* The goal is *a visitor can follow the walk and learns three things about the place.*",
       "Write two better parts, each with three levels.",
@@ -1627,7 +1627,7 @@ ICA.addUnit({
        "why": "You have to do this before you start reading, or you’ll know whose report it is."
       },
       {
-       "t": "Read three reports without grading, to get your eye in",
+       "t": "Read three reports without grading, to get a feel for the work",
        "why": "You see what the group did before you give the first grade."
       },
       {
@@ -1833,7 +1833,7 @@ ICA.addUnit({
       },
       "Your feeling may be right. It may also be wrong. People ask a cousin for help, use a grammar tool, or have simply worked harder than usual. The exam study from the opening question, by Peter Scarfe and colleagues (2024), shows the other side: work by a tool may give you no strange feeling at all.",
       "So could a program decide? In 2023, Debora Weber-Wulff and an international group tested 14 tools that promise to detect AI text. They found them neither accurate nor reliable. The tools leaned toward calling AI text human, and rewording the text made them clearly worse. In another study from 2023, detectors often did the opposite with people who write in English as a second language: they called real human work AI.",
-      "Tools on both sides change quickly. One thing doesn’t: a score on a screen can’t tell you what happened at somebody’s kitchen table. If you want to see the numbers behind false alarms, look at {{base-rates}}."
+      "Tools on both sides change quickly. One thing doesn’t: a score on a screen can’t tell you what happened while somebody was writing at home. If you want to see the numbers behind false alarms, look at {{base-rates}}."
      ]
     },
     {
@@ -1916,7 +1916,7 @@ ICA.addUnit({
     {
      "h": "When you suspect something",
      "body": [
-      "Speak with the person, privately, before you decide anything. Begin with the work: “Tell me how you wrote the second part.” Then: “What would you change if the shop were smaller?” Listen. A person who did the work can usually say something about it, although nerves can close a mouth.",
+      "Speak with the person, privately, before you decide anything. Begin with the work: “Tell me how you wrote the second part.” Then: “What would you change if the shop were smaller?” Listen. A person who did the work can usually say something about it, although nerves can make it hard to talk.",
       "If they did use a tool against the rule, ask why. Not enough time? Afraid of mistakes in a new language? The answer may tell you what to change in the course. If your school or employer has a procedure, follow it. A detector score alone isn’t a fair reason to punish anybody."
      ]
     },
@@ -1969,7 +1969,7 @@ ICA.addUnit({
        "list": [
         "**In a language school:** homework may be done with any tool. The level test is a talk with two teachers.",
         "**In a workplace:** the report can be written with AI, and the author answers questions about it in the meeting.",
-        "**In an old tradition:** a music teacher has never asked who practiced at home. You play, and they hear it."
+        "**In an old tradition:** a music teacher has never asked who practiced at home. You play, and they can hear whether you practiced."
        ]
       },
       {
@@ -2264,10 +2264,10 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "The patient",
+     "h": "The quiz to repair",
      "body": [
       {
-       "lead": "This quiz belongs to a free online lesson about bicycles. The retired engineer wrote it late one evening, and it shows."
+       "lead": "This quiz belongs to a free online lesson about bicycles. The retired engineer wrote it late one evening, and it has plenty of problems."
       },
       {
        "ex": "BICYCLE TEST! 10 points each. One try only.\n\n1. Tires: A) should be pumped up until they reach the range of numbers that’s printed on the side of the tire. B) are round. C) never need air. D) All of the above.\n\n2. In which decade did the “safety bicycle”, with two wheels of similar size, appear? A) 1850s. B) 1880s. C) 1920s.\n\n3. Which is NOT a part that you shouldn’t check before a ride? A) The bell. B) The brakes. C) The saddle.\n\n4. You squeeze the front brake and push the bicycle forward. The front wheel still turns. A) Sing a song. B) Have the brake fixed before you ride. C) Eat lunch.\n\n5. True or false: a clean chain runs well, and all tires need the same amount of air.\n\nYou have ___ points. Goodbye!",
@@ -2351,7 +2351,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Step 4: Add the hands",
+     "h": "Step 4: Add a hands-on task",
      "body": [
       "The goal says *check* and *decide*. Three questions on a phone can’t show that. So the last part of the quiz is a small task:",
       {
@@ -2420,7 +2420,7 @@ ICA.addUnit({
       },
       "Large testing programs often try out new questions before they count. App makers can look at the question where most people give up. And in a village school, a teacher reads yesterday’s slates and says, “I asked that badly. Let’s do it again.”",
       {
-       "key": "Goal and job first. Then read as a guesser, an expert and a goal keeper. Cut, rewrite, reply, add the hands, and let real answers show you what to change next."
+       "key": "Goal and job first. Then read as a guesser, an expert and a goal keeper. Cut, rewrite, reply, add a hands-on task, and let real answers show you what to change next."
       },
       "In Unit 5, you’ll make the materials around the quiz: pages, pictures, short videos.",
       {
@@ -2719,7 +2719,7 @@ ICA.addUnit({
    "q": "A choir leader must decide who can sing a solo next week. Which plan is the most sensible?",
    "options": [
     {
-     "t": "A written quiz about famous singers, because it’s quick to mark",
+     "t": "A written quiz about famous singers, because it’s quick to grade",
      "why": "You’d find out who knows famous singers, but not who can sing."
     },
     {
@@ -2727,7 +2727,7 @@ ICA.addUnit({
      "why": "You’d also test who has good nerves and good luck."
     },
     {
-     "t": "Everyone who wants to sings the piece on Friday, after practicing it with comments",
+     "t": "Everyone who’s interested sings the piece on Friday, after practicing it with comments",
      "ok": true,
      "why": "The singers do what they’ll have to do next week, and they’ve had time to prepare."
     },
@@ -3146,7 +3146,7 @@ ICA.addUnit({
     ],
     "pro": [
      "**What the guidelines rest on.** Haladyna, Downing and Rodriguez (2002) went through 27 textbooks and 27 newer studies and reviews, and listed 31 guidelines. A rule that many textbooks repeat hasn’t always been tested in an experiment. The number of options is one of the best-studied points.",
-     "**What flaws do.** They can make a question easier for people who are good at tests (*testwiseness*), or harder for reasons that have nothing to do with the subject (*irrelevant difficulty*). Downing (2005) found flaws in 36% to 65% of questions on four medical exams, and the flawed ones were up to 15 percentage points harder. Tarrant and Ware (2008) found that flaws let a few more students pass, and that high achievers were the likeliest to lose by them.",
+     "**What flaws do.** They can make a question easier for people who are good at tests (*testwiseness*), or harder for reasons that have nothing to do with the subject (*irrelevant difficulty*). Downing (2005) found flaws in 36% to 65% of questions on four medical exams, and the flawed ones were up to 15 percentage points harder. Tarrant and Ware (2008) found that flaws let a few more students pass, and that high achievers were the most likely to be hurt by them.",
      "**Best answer or only answer?** In *single best answer* questions, several options may be partly right, and experts have to agree on the best. They suit decisions in medicine, law or teaching. They need more detail in the stem and more than one expert to check the key.",
      "**Numbers to look at later.** *Difficulty* is the share of people who chose the key. *Discrimination* shows whether people with high total scores choose it more often than people with low scores. A question with negative discrimination often has the wrong key, or an unclear stem. With small groups, both numbers jump around, so use them as a reason to read the question again.",
      "**Guessing.** Some exams take away points for wrong answers. This also measures who dares to guess: cautious people may leave more questions blank. More questions are a better protection."
@@ -3611,7 +3611,7 @@ ICA.addUnit({
    "id": "c1u4-q04",
    "lesson": "c1u4-l1",
    "level": 2,
-   "q": "A teacher has 65 pupils and no time to mark papers tonight. Which practice still shows what the *whole* group thinks?",
+   "q": "A teacher has 65 pupils and no time to grade papers tonight. Which practice still shows what the *whole* group thinks?",
    "options": [
     {
      "t": "Calling on the first hand that goes up",
@@ -4068,7 +4068,7 @@ ICA.addUnit({
      "why": "A rubric doesn’t say this. You can choose the order yourself."
     },
     {
-     "t": "A strong start then can’t lift the rest of the same paper",
+     "t": "A strong start then can’t raise the grade for the rest",
      "ok": true,
      "why": "If you’ve just read a very good part 1, you may be too kind to part 2 of the same paper."
     },

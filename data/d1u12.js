@@ -307,7 +307,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"1 Default: dark teal pill, white words “Reserve table”.\n2 Pressed: a slightly darker teal for a moment, so the tap feels real.\n3 Focus: the same pill with a 3-px dark ring 2 px outside it, visible on the white page.\n4 Loading: the words become “Reserving…” with three dots; a second tap does nothing.\n5 Disabled: pale gray pill, gray words. Under it, a line of text: “Choose a time to reserve.”\nAfter: a new screen with a check mark and “Table reserved for Friday, June 12 at 7:30 p.m.”", label:"Model answer to Your turn 3"},
-      "The line under the disabled button explains **why** it can’t be pressed. Without it, people tap again and again. The last line closes the loop: people need to see that the action worked. Lesson 5 calls this visibility of system status."
+      "The line under the disabled button explains **why** it can’t be pressed. Without it, people tap again and again. The last line finishes the process: people need to see that the action worked. Lesson 5 calls this visibility of system status."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Buttons that look like plain text","Give buttons a clear shape"],["Two or three primary buttons on one screen","One primary button; quieter buttons for other choices"],["Labels like OK, Submit or Click here","A verb that says what will happen"],["No pressed or loading state","Show at once that the tap worked"],["Removing the focus ring because it looks untidy","Design a focus ring that fits the style"],["Small icons placed edge to edge","Targets of 44–48 px, with space between them"]]}
@@ -849,7 +849,7 @@ ICA.addUnit({
   /* ===================== LESSON 5 · Layout for phone and desktop ===================== */
   {id:"d1u12-l5", title:"Layout for phone and desktop", minutes:70,
    hook:{q:"Lucía holds a large phone in one hand and uses her thumb. Where on the screen is the hardest place for her to tap?", options:["The top corner on the far side from her thumb","The middle of the screen","Just above the bottom edge, in the middle"], answer:0,
-     reveal:"**The far top corner.** A thumb moves in an arc from the bottom of the phone. The middle is easy; the top corners, especially the far one, are a stretch. Unit 7 showed how layouts respond to different widths. This lesson adds the hands: thumbs on phones, pointers and keyboards on computers."},
+     reveal:"**The far top corner.** A thumb moves in an arc from the bottom of the phone. The middle is easy; the top corners, especially the far one, are hard to reach. Unit 7 showed how layouts respond to different widths. This lesson adds the hands: thumbs on phones, pointers and keyboards on computers."},
    goals:[
      "Place the main actions of a phone screen where thumbs reach them",
      "Explain how touch, mouse and keyboard change a design",
@@ -875,7 +875,7 @@ ICA.addUnit({
     {h:"Touch, mouse and keyboard", body:[
       "A mouse pointer is exact, so desktop designs can use smaller targets and denser lists. A finger is not, so phone targets need 44–48 px (lesson 2). Many laptops have touch screens too, so desktop targets shouldn’t be tiny either.",
       {list:[
-        "**Hover is a bonus, not a rule.** On a desktop, a hint can appear when the pointer rests on something. Phones have no hover. Never hide anything people need, such as a price or a delete button, inside a hover.",
+        "**Hover is a bonus, not something to depend on.** On a desktop, a hint can appear when the pointer rests on something. Phones have no hover. Never hide anything people need, such as a price or a delete button, inside a hover.",
         "**Gestures are hidden.** Swiping, long-pressing and pinching are invisible until someone tells you. Always offer a visible button for the same action too. WCAG asks for this: swipes and pinches need a simple tap or click alternative (Success Criterion 2.5.1 Pointer Gestures, level A), and so does dragging (2.5.7 Dragging Movements, level AA, new in WCAG 2.2).",
         "**Keyboards count.** Many people use a computer only with the keyboard. Every button and link must be reachable with Tab and show a focus ring (lesson 2)."
       ]}
@@ -1102,7 +1102,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Problems found: the information line #777777 on white, 4.48 (just under 4.5) ⚠; Reserve’s words #F0F0F0 on #9A9A9A, 2.47 ⚠; Cancel #9A9A9A on white, 2.81 ⚠; Cancel’s tap area only about 18 px tall.\nFixes: information line #555555 (7.46 : 1 ✓). Reserve pill #1F5F5B with white words (7.38 : 1 ✓); the pill against the white page is 7.38 : 1 too. Reserve stays at Y 740, with 52 px free below it.\nCancel: moved above Reserve, #1F5F5B, 16 px, Weight 600, Y 690 (7.38 : 1 ✓), on a pale #E7F2F1 pill X 20, Y 676, 350 × 48 (6.45 : 1 ✓). 16 px between the two pills.\nAll targets are at least 48 px tall.", label:"Model answer to Your turn 2"},
-      "Notice the information line. At 4.48, it misses the rule by only a little and looks fine to many people. But rules need a line somewhere, and the people it protects are the ones for whom “a little” matters. The pale Cancel pill, at 1.14 : 1 against the page, is fine: its word shows that it is a button."
+      "Notice the information line. At 4.48, it misses the rule by only a little and looks fine to many people. But a rule needs a clear limit somewhere, and the people it protects are the ones for whom “a little” matters. The pale Cancel pill, at 1.14 : 1 against the page, is fine: its word shows that it is a button."
     ]},
     {h:"Write the notes", body:[
       {h:"Your turn 3"},
@@ -1312,7 +1312,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Button\nPurpose: lets people take an action on a screen.\nVariants: Primary for the main action (one per screen). Secondary for other useful actions. Text for small or rare choices, such as Cancel.\nStates: default, hover (mouse only), pressed, focus, loading, disabled (with a note saying why).\nTokens: color-primary and color-on-primary; color-secondary-bg; height 52 (large) or 44 (small); radius-button 26; 16 px between stacked buttons.\nContent: start with a verb; one to three words; say what will happen (“Reserve table”, not “OK”).\nDo: one primary button per screen. Don’t: two primary buttons side by side.\nAccessibility: the name includes the visible words; focus ring 3 px, 2 px outside; at least 44 × 44 px; label at least 4.5 : 1.", label:"Model answer to Your turn 3"},
-      "A page like this saves arguments. When someone asks “Can we have two green buttons here?”, the team can point to the guidance."
+      "A page like this prevents arguments. When someone asks “Can we have two green buttons here?”, the team can point to the guidance."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Copying and adjusting buttons by hand","Use one component and its instances"],["Naming tokens by color, such as “teal-dark”","Name by purpose, such as “color-primary”"],["Too many spacing values","A small scale: 8, 16, 24, 32"],["A system with parts but no guidance","Write when and how to use each part"],["Building parts nobody needs yet","Add components when real screens need them"]]}
@@ -2057,7 +2057,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Start: I noticed the photo, then the red badge, then the orange button. Reserve was small and gray. I made Reserve bigger, but kept the orange button the same, so they fought.\nFinal: I notice Reserve table first, then the details, then the name. Delivery is a quiet text link.\nHeuristics: one problem left: nothing tells people whether the table is indoors or outdoors (match with the real world, severity 1).\nTest: my sister tapped Reserve table at once. She first tried to change the time by tapping the time row, which worked in my plan.\nStill to improve: the photo is a pattern; a real photo of the food would help people choose.", label:"Example comparison"},
+      {ex:"Start: I noticed the photo, then the red badge, then the orange button. Reserve was small and gray. I made Reserve bigger, but kept the orange button the same, so the two competed for attention.\nFinal: I notice Reserve table first, then the details, then the name. Delivery is a quiet text link.\nHeuristics: one problem left: nothing tells people whether the table is indoors or outdoors (match with the real world, severity 1).\nTest: my sister tapped Reserve table at once. She first tried to change the time by tapping the time row, which worked in my plan.\nStill to improve: the photo is a pattern; a real photo of the food would help people choose.", label:"Example comparison"},
       "The most useful line in the example is the first one: the writer saw that making one thing bigger was not enough while another thing still competed. That is hierarchy, learned through practice."
     ]},
     {h:"Going further", body:[
@@ -2351,7 +2351,7 @@ ICA.addUnit({
      ],
      pro:[
       "An **interface inventory**, a collection of every version of a part, often starts a system and shows near-duplicates. Systems grow from real needs; components nobody uses should be removed.",
-      "Guidance for each component covers purpose, when not to use it, variants, states, content rules, do and don’t examples, and accessibility notes. Matching coded components keep design and product in step.",
+      "Guidance for each component covers purpose, when not to use it, variants, states, content rules, do and don’t examples, and accessibility notes. Matching coded components keep the design and the product the same.",
       "**Penpot** is a free, open-source (MPL-2.0) design tool that runs in a browser and can be self-hosted. It supports components and variants, design tokens, flex and grid layouts, and an Inspect tab with CSS, SVG and HTML. The hosted version has a free plan for small teams; check penpot.app for current plans."
      ]
     },

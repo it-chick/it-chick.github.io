@@ -174,7 +174,7 @@ ICA.addUnit({
     q:"Between about 2013 and 2015, a man in Lithuania took more than $120 million from two large US internet companies. What did he mainly use?",
     options:["A program that broke their encryption", "False invoices from a supplier they already knew", "A laptop stolen from a data center", "A hidden weakness in their websites"],
     answer:1,
-    reveal:"**False invoices.** He copied the name of a real supplier and asked for money that the companies expected to pay. These were technology companies, and the attack went to the people who pay the bills. So a good question comes before any tool: what do we have that someone could want? This lesson shows you how to answer it."
+    reveal:"**False invoices.** He copied the name of a real supplier and asked for money that the companies expected to pay. These were technology companies, and the attack went to the people who pay the bills. So before you think about any tool, ask a good question: what do we have that someone could want? This lesson shows you how to answer it."
    },
    goals:[
     "Name four things attackers want from an organization",
@@ -323,7 +323,7 @@ ICA.addUnit({
         ["Misconception", "Closer to the truth"],
         ["Attackers are geniuses who can get into anything", "Some are skilled. Many use the same simple tricks on thousands of places"],
         ["We have nothing worth stealing", "You pay bills, you hold people’s data, and others trust your address"],
-        ["Security is the IT department’s job", "The $120 million went through payment offices. Everyone holds a part of it"],
+        ["Security is the IT department’s job", "The $120 million went through payment offices. Everyone has a part in security"],
         ["If we can’t fix everything, there’s no point", "A few cheap habits remove many of the easy ways in"]
        ]
       }
@@ -392,7 +392,7 @@ ICA.addUnit({
      id:"t6u5-l1-x5",
      after:6,
      type:"number",
-     q:"A small museum gives “A volunteer’s shared password is on a note by the front door” a 3 for likely and a 2 for how bad. What is the risk score?",
+     q:"A small museum gives “A volunteer’s shared password is on a note by the front door” a 3 for how likely and a 2 for how bad. What is the risk score?",
      answer:6,
      tol:0,
      unit:"points",
@@ -523,7 +523,7 @@ ICA.addUnit({
         ["Public website", "Low: everyone may read it", "**High**: people trust the times on it", "Medium"]
        ]
       },
-      "Now the money goes to the right places. The website doesn’t need secrecy. It needs a rule about who can change it. The bookings need a paper copy. The youth club list needs few readers, and somebody who checks the allergies with parents.",
+      "Now you know where to spend the money. The website doesn’t need secrecy. It needs a rule about who can change it. The bookings need a paper copy. The youth club list needs few readers, and somebody who checks the allergies with parents.",
       "Look at the time words, such as “in the evening”. Availability depends on the clock and the calendar."
      ]
     },
@@ -814,7 +814,7 @@ ICA.addUnit({
     {
      h:"Back to Equifax",
      body:[
-      "Put GAO’s findings next to the six jobs, and the story becomes a map.",
+      "Put GAO’s findings next to the six jobs, and you can see where the gaps were.",
       {
        table:[
         ["What happened", "The job with a gap"],
@@ -824,7 +824,7 @@ ICA.addUnit({
         ["The certificate expired, and nobody noticed", "Detect: who checks that the checker works?"]
        ]
       },
-      "There is a fifth finding, about how far one stolen way in could reach. We’ll come back to it in Lesson 5.",
+      "There is a fifth finding, about how far the attackers could get after they broke in. We’ll come back to it in Lesson 5.",
       "One detail in the table is useful everywhere. **A tool that watches can stop working, and its silence looks like good news.** So test your alarms: if no warning has come for a month, find out why."
      ]
     },
@@ -896,7 +896,7 @@ ICA.addUnit({
      h:"Check Your turn 2",
      body:[
       {
-       ex:"The missing job is **Detect**. If someone used a teacher’s account at night, the school wouldn’t know until something broke, and the good emergency plan would stay in the drawer. Next week, the school could turn on the sign-in warnings that its email service already offers, and choose one person who reads them.",
+       ex:"The missing job is **Detect**. If someone used a teacher’s account at night, the school wouldn’t know until something broke, and nobody would start the good emergency plan. Next week, the school could turn on the sign-in warnings that its email service already offers, and choose one person who reads them.",
        label:"Model answer"
       },
       "The other five jobs are all there. Read the description again and find the words that show each one."
@@ -1131,7 +1131,7 @@ ICA.addUnit({
     {
      h:"How to report",
      body:[
-      "A useful report is fast and short. You don’t need to be sure. The IT team would like ten false alarms more than one silence.",
+      "A useful report is fast and short. You don’t need to be sure. The IT team would rather get ten false alarms than hear nothing about one real attack.",
       {
        table:[
         ["Situation", "What to do"],
@@ -1183,7 +1183,7 @@ ICA.addUnit({
        ex:"“Yesterday a false email about a delivery reached several of us. One colleague told IT within minutes, and because of that call nothing was lost. Thank you! If you got the same email, please press ‘Report’. If you’ve already clicked, call IT on extension 5. You won’t be in trouble, and we’d like to know today.”",
        label:"Model notice"
       },
-      "Check yours: Is the person’s department gone? Is there a thank-you? Does the reader know what to do, and how? Would you call this manager after reading it?"
+      "Check yours: Did you leave out the person’s department? Is there a thank-you? Does the reader know what to do, and how? Would you call this manager after reading it?"
      ]
     },
     {
@@ -1211,7 +1211,7 @@ ICA.addUnit({
         ["3. Gift cards", "“Good that you called before buying. Please don’t answer it.”", "Ask the director by phone or in person, and collect the message as a report"]
        ]
       },
-      "Two days is late in call 1, and you may feel that. You can ask later, calmly, what would make it easier to call. Perhaps nobody knew the number."
+      "Two days is late in call 1, and you may be upset about that. You can ask later, calmly, what would make it easier to call. Perhaps nobody knew the number."
      ]
     },
     {
@@ -1236,7 +1236,7 @@ ICA.addUnit({
         ["Warning all coworkers with a copy of the message", "Report it. IT can remove it for everyone, and your copy can’t be clicked"],
         ["Waiting until you’re sure", "Report when you wonder"],
         ["Deleting the message in a panic", "Report first. The team needs it to find others"],
-        ["Counting clicks as a list of guilty people", "Count how fast the first report came in"]
+        ["Using click counts as a list of guilty people", "Count how fast the first report came in"]
        ]
       }
      ]
@@ -1418,7 +1418,7 @@ ICA.addUnit({
        ]
       },
       "Why two accounts for one person? Email is where false messages arrive. If the IT manager opens a bad link in the normal account, the thief gets a normal account. The key to everything isn’t in the same pocket.",
-      "Networks can be divided in the same spirit. At the center, the café’s tills, the staff computers and the guests’ phones are in separate groups, with a guard between them. Unit 2 explains how. The idea is called **[[it-segmentation|segmentation]]**."
+      "Networks can be divided in the same spirit. At the center, the café’s cash registers, the staff computers and the guests’ phones are in separate groups, with a guard between them. Unit 2 explains how. The idea is called **[[it-segmentation|segmentation]]**."
      ]
     },
     {
@@ -1426,7 +1426,7 @@ ICA.addUnit({
      body:[
       "For a long time, security looked like a castle. There was a strong wall around the office, and everyone inside was trusted. This worked when people, computers and files were all in one building.",
       "Now the files are in the cloud, staff work from home, and a supplier signs in from another country. Who is “inside”? And if a thief gets over the wall, the castle trusts the thief too.",
-      "**[[it-zero-trust|Zero trust]]** drops the idea of a safe inside. NIST described it in 2020: being in the building, or on the office network, is no reason to be trusted. Each request is checked when it happens. Think of a hotel. You came through the main door, and your card still opens only your own room, for the nights you paid for.",
+      "**[[it-zero-trust|Zero trust]]** drops the idea that everything on the inside is safe. NIST described it in 2020: being in the building, or on the office network, is no reason to be trusted. Each request is checked when it happens. Think of a hotel. You came through the main door, and your card still opens only your own room, for the nights you paid for.",
       {
        table:[
         ["The check", "The question"],
@@ -1503,7 +1503,7 @@ ICA.addUnit({
      ]
     },
     {
-     h:"When it is too tight",
+     h:"When the rules are too tight",
      body:[
       "Imagine a café manager who can’t open the order form in a new system. The person who can change this is on vacation. So a coworker says, “Just use mine.” By Friday, five people share one password.",
       "The rule was strict, and the result is worse than before. Nobody can see who did what, and the shared account opens too much. Too few rights is also a security problem.",
@@ -1536,7 +1536,7 @@ ICA.addUnit({
       {
        table:[
         ["Misconception", "Closer to the truth"],
-        ["Zero trust means that the company doesn’t trust its people", "It means that a network address is no proof. The same checks protect people from being blamed for a thief"],
+        ["Zero trust means that the company doesn’t trust its people", "It means that a network address is no proof. The same checks protect people from being blamed for what a thief does"],
         ["Zero trust is a product you can buy", "It is a way to plan. Products can help with parts of it"],
         ["The director should have every right", "The director needs few. A powerful account is the one that thieves want most"],
         ["More rights are a sign of respect", "They are a load to carry. Fewer rights mean fewer worries"]
@@ -1579,7 +1579,7 @@ ICA.addUnit({
      pairs:[
       ["A separate admin account", "A bad link in the daily email doesn’t open the systems", "After a bad link in an email, the thief gets only the normal account."],
       ["An end date for extra rights", "A helper from last year can’t still get in", "The extra right stops by itself, even if everyone forgets about it."],
-      ["Groups in the network", "A problem with a guest’s phone doesn’t reach the tills", "There is a guard between the groups, so the problem stays in the guests’ group."],
+      ["Groups in the network", "A problem with a guest’s phone doesn’t reach the cash registers", "There is a guard between the groups, so the problem stays in the guests’ group."],
       ["A yearly look at all rights", "Six years of small favors don’t add up to one big key", "Once a year, somebody removes the rights that no longer fit."]
      ]
     },
@@ -1788,7 +1788,7 @@ ICA.addUnit({
         ["5. Locking", "Copies that the network can’t reach, and a practiced plan", "Unit 3 (backups), Lesson 8 (plan)"]
        ]
       },
-      "You don’t need to win at every stage. The attacker needs all the steps before the last one. You need one good stop, and it helps to have several."
+      "You don’t need to win at every stage. The attacker needs all the steps before the last one. You only need to stop them once, and it helps to have several."
      ]
     },
     {
@@ -1799,7 +1799,7 @@ ICA.addUnit({
        table:[
         ["Why some pay", "Why authorities advise against it"],
         ["They have no working copies", "There is no guarantee that the key works, or that copied data is deleted"],
-        ["Every day of standing still costs a lot", "Repair takes weeks even with a key"],
+        ["Every day without working systems costs a lot", "Repair takes weeks even with a key"],
         ["They fear that private data will be published", "Payment supports the next attack, on someone else"]
        ]
       },
@@ -1813,7 +1813,7 @@ ICA.addUnit({
        list:[
         "**In the news:** the first report is about the locked files. Ask when the attack began, and look for a later report.",
         "**As a patient or customer:** if a clinic returns to paper for a day, it may be protecting you by disconnecting.",
-        "**At work:** an odd message about antivirus is a sign for someone. Report it, even if you can close the window.",
+        "**At work:** an odd message about antivirus can be an important warning. Report it, even if you can close the window.",
         "**In published reviews:** hospitals, libraries and companies sometimes publish what they learned. It takes courage, and it helps others."
        ]
       }
@@ -2016,7 +2016,7 @@ ICA.addUnit({
         ["Product", "Parts on its list"],
         ["Door system", "chart maker 4.1, log writer 2.7"],
         ["Class bookings", "form builder 1.9, page printer 3.0 (contains log writer 2.4)"],
-        ["Café till", "log writer 2.2, cash counter 5.0"],
+        ["Café cash register", "log writer 2.2, cash counter 5.0"],
         ["Music player", "The maker has no list"]
        ]
       }
@@ -2030,7 +2030,7 @@ ICA.addUnit({
         ["Product", "Problem?", "What to do"],
         ["Door system", "No: it has the fixed version", "Write down that you checked"],
         ["Class bookings", "**Yes:** the part is hidden inside the page printer", "Ask the supplier today when the fix will come, and what to do until then"],
-        ["Café till", "Not this one: 2.2 is older than the weak versions", "Ask why such an old part is there. It may have other weaknesses"],
+        ["Café cash register", "Not this one: 2.2 is older than the weak versions", "Ask why such an old part is there. It may have other weaknesses"],
         ["Music player", "Nobody knows", "Ask the maker. Until there is an answer, keep it off the staff network"]
        ]
       },
@@ -2058,7 +2058,7 @@ ICA.addUnit({
         ["If we leave, how do we get our data?", "“You can download it all yourself”", "“Why would you leave?”"]
        ]
       },
-      "Imagine that you ask the maker of a booking program these questions. For the second one, you hear, “I’m not sure. I’ll find out by Friday.” Write down a plus. A supplier who says “I don’t know yet” and then calls on Friday is worth keeping."
+      "Imagine that you ask the maker of a booking program these questions. For the second one, you hear, “I’m not sure. I’ll find out by Friday.” That’s a good sign. A supplier who says “I don’t know yet” and then calls on Friday is worth keeping."
      ]
     },
     {
@@ -2082,7 +2082,7 @@ ICA.addUnit({
        ex:"I’d call the ticket company first, because it has private data and the museum can’t work without it. First question: “How will you tell us about a security problem, and how fast?” The heating company comes next. I wouldn’t wait for a meeting there: we can change the old password today, and ask if they need the sign-in all year.",
        label:"Model answer"
       },
-      "The heating company is a good answer too. An old password from outside is an easy way in. Two things decide: **what the supplier can reach**, and **what stops if the supplier stops**. The printer has neither."
+      "The heating company is a good answer too. A sign-in from outside with an old password is an easy way in. Two things decide: **what the supplier can reach**, and **what stops if the supplier stops**. The printing company has neither."
      ]
     },
     {
@@ -2147,7 +2147,7 @@ ICA.addUnit({
      q:"A new weakness is in the **page printer, versions 2.5 to 3.0**. Which product from the sports center needs action?",
      options:[
       {t:"The door system, because it contains chart maker 4.1", why:"The door system contains the chart maker, and that’s a different part."},
-      {t:"The café till, because its parts are the oldest on the list", why:"The till has no page printer. You should ask about its old parts, but this news isn’t about them."},
+      {t:"The café’s cash register, because its parts are the oldest on the list", why:"The cash register has no page printer. You should ask about its old parts, but this news isn’t about them."},
       {t:"The class bookings", ok:true, why:"The class bookings contain page printer 3.0, and the weak versions go up to 3.0."},
       {t:"None of them, because the page printer isn’t the main product", why:"Attackers can also use a weak part that sits inside another product."}
      ]
@@ -2341,7 +2341,7 @@ ICA.addUnit({
         ["“on the shared drive”", "Printed copies: the office, and at home with the owner and the office worker"]
        ]
       },
-      "There are six here, and a seventh is easy to miss: the plan doesn’t say who may start it."
+      "The table shows six weak points, and a seventh is easy to miss: the plan doesn’t say who may start it."
      ]
     },
     {
@@ -2419,7 +2419,7 @@ ICA.addUnit({
        table:[
         ["Mistake", "Better"],
         ["A long plan that nobody has read", "One page that three people have practiced"],
-        ["One hero who knows everything", "A backup for every name"],
+        ["One hero who knows everything", "A backup person for every name"],
         ["Waiting for all the facts before you speak", "Say what you know, what you don’t, and when you’ll write again"],
         ["Writing the plan once", "Read it again when people, phones or systems change"]
        ]
@@ -2596,8 +2596,8 @@ ICA.addUnit({
        ]
       },
       {
-       fig:"<svg viewBox='0 0 340 366'><rect class='d-panel' x='8' y='8' width='324' height='206' rx='8' stroke-width='2'/><text x='170' y='30' text-anchor='middle'>Main building, Saturday, 8:40 a.m.</text><rect class='d-gold' x='120' y='42' width='100' height='36' rx='8' stroke-width='2'/><text x='170' y='64.5' text-anchor='middle'>router</text><rect class='d-rose' x='20' y='128' width='140' height='74' rx='8' stroke-width='2'/><text x='90' y='152.5' text-anchor='middle'>Servers</text><text class='s' x='90' y='169.5' text-anchor='middle'>old file server:</text><text class='s' x='90' y='186.5' text-anchor='middle'>locked</text><rect class='d-rose' x='180' y='128' width='140' height='74' rx='8' stroke-width='2'/><text x='250' y='152.5' text-anchor='middle'>Staff computers</text><text class='s' x='250' y='169.5' text-anchor='middle'>3 of 17 locked,</text><text class='s' x='250' y='186.5' text-anchor='middle'>14 look normal</text><path class='d-ink' d='M140 80L94 126' fill='none' stroke-width='2'/><path class='d-ink' d='M200 80L246 126' fill='none' stroke-width='2'/><text class='s' x='98' y='100' text-anchor='end'>red cable</text><text class='s' x='242' y='100' text-anchor='start'>red cable</text><rect class='d-sage' x='8' y='246' width='102' height='60' rx='8' stroke-width='2'/><text x='59' y='272' text-anchor='middle'>Café</text><text class='s' x='59' y='289' text-anchor='middle'>orders, tills</text><rect class='d-sage' x='119' y='246' width='102' height='60' rx='8' stroke-width='2'/><text x='170' y='272' text-anchor='middle'>Classrooms</text><text class='s' x='170' y='289' text-anchor='middle'>own building</text><rect class='d-sage' x='230' y='246' width='102' height='60' rx='8' stroke-width='2'/><text x='281' y='263.5' text-anchor='middle'>Cloud</text><text class='s' x='281' y='280.5' text-anchor='middle'>email, bookings,</text><text class='s' x='281' y='297.5' text-anchor='middle'>finance</text><path class='d-ink' d='M60 216V244' fill='none' stroke-width='2' stroke-dasharray='5 4'/><path class='d-ink' d='M170 216V244' fill='none' stroke-width='2' stroke-dasharray='5 4'/><path class='d-ink' d='M280 216V244' fill='none' stroke-width='2' stroke-dasharray='5 4'/><text class='s' x='170' y='332' text-anchor='middle'>Red: trouble seen. Green: still working,</text><text class='s' x='170' y='350' text-anchor='middle'>as far as you can tell at 8:40.</text></svg>",
-       alt:"The situation in the main building on Saturday at 8:40 a.m. A router is connected by two red cables: one goes to the servers, where the old file server is locked; the other goes to the staff computers, where 3 of 17 are locked and 14 look normal. Outside the main building, the café with its orders and tills, the classrooms, and the cloud with email, bookings and finance still work, as far as you can tell.",
+       fig:"<svg viewBox='0 0 340 366'><rect class='d-panel' x='8' y='8' width='324' height='206' rx='8' stroke-width='2'/><text x='170' y='30' text-anchor='middle'>Main building, Saturday, 8:40 a.m.</text><rect class='d-gold' x='120' y='42' width='100' height='36' rx='8' stroke-width='2'/><text x='170' y='64.5' text-anchor='middle'>router</text><rect class='d-rose' x='20' y='128' width='140' height='74' rx='8' stroke-width='2'/><text x='90' y='152.5' text-anchor='middle'>Servers</text><text class='s' x='90' y='169.5' text-anchor='middle'>old file server:</text><text class='s' x='90' y='186.5' text-anchor='middle'>locked</text><rect class='d-rose' x='180' y='128' width='140' height='74' rx='8' stroke-width='2'/><text x='250' y='152.5' text-anchor='middle'>Staff computers</text><text class='s' x='250' y='169.5' text-anchor='middle'>3 of 17 locked,</text><text class='s' x='250' y='186.5' text-anchor='middle'>14 look normal</text><path class='d-ink' d='M140 80L94 126' fill='none' stroke-width='2'/><path class='d-ink' d='M200 80L246 126' fill='none' stroke-width='2'/><text class='s' x='98' y='100' text-anchor='end'>red cable</text><text class='s' x='242' y='100' text-anchor='start'>red cable</text><rect class='d-sage' x='8' y='246' width='102' height='60' rx='8' stroke-width='2'/><text x='59' y='263.5' text-anchor='middle'>Café</text><text class='s' x='59' y='280.5' text-anchor='middle'>orders, cash</text><text class='s' x='59' y='297.5' text-anchor='middle'>registers</text><rect class='d-sage' x='119' y='246' width='102' height='60' rx='8' stroke-width='2'/><text x='170' y='272' text-anchor='middle'>Classrooms</text><text class='s' x='170' y='289' text-anchor='middle'>own building</text><rect class='d-sage' x='230' y='246' width='102' height='60' rx='8' stroke-width='2'/><text x='281' y='263.5' text-anchor='middle'>Cloud</text><text class='s' x='281' y='280.5' text-anchor='middle'>email, bookings,</text><text class='s' x='281' y='297.5' text-anchor='middle'>finance</text><path class='d-ink' d='M60 216V244' fill='none' stroke-width='2' stroke-dasharray='5 4'/><path class='d-ink' d='M170 216V244' fill='none' stroke-width='2' stroke-dasharray='5 4'/><path class='d-ink' d='M280 216V244' fill='none' stroke-width='2' stroke-dasharray='5 4'/><text class='s' x='170' y='332' text-anchor='middle'>Red: trouble seen. Green: still working,</text><text class='s' x='170' y='350' text-anchor='middle'>as far as you can tell at 8:40.</text></svg>",
+       alt:"The situation in the main building on Saturday at 8:40 a.m. A router is connected by two red cables: one goes to the servers, where the old file server is locked; the other goes to the staff computers, where 3 of 17 are locked and 14 look normal. Outside the main building, the café with its orders and cash registers, the classrooms, and the cloud with email, bookings and finance still work, as far as you can tell.",
        cap:"Your view at the start of the game."
       }
      ]
@@ -2730,7 +2730,7 @@ ICA.addUnit({
         ["D. Everyone", "Five people give five different stories. Two of them are wrong", "+1"]
        ]
       },
-      "Forms with people’s names were on that server, so the director also asks the lawyer whom the center must inform, and by when. In many countries, that clock is already running."
+      "Forms with people’s names were on that server, so the director also asks the lawyer whom the center must inform, and by when. In many countries, the time limit has already started."
      ]
     },
     {
@@ -2819,7 +2819,7 @@ ICA.addUnit({
         ["Mistake", "Better"],
         ["Waiting until you’re certain", "Take the step that you can undo, such as a cable, and find out more"],
         ["One person does everything alone", "One acts, one calls, one writes the log"],
-        ["Practicing only when it’s going to work", "Let the key person be “on a train”"]
+        ["Practicing only easy cases, where everything works", "Let the key person be “on a train”"]
        ]
       }
      ]
@@ -3012,7 +3012,7 @@ ICA.addUnit({
    id:"t6u5-q04",
    lesson:"t6u5-l1",
    level:2,
-   q:"A choir gives “The website shows an old photo” a 3 for likely and a 1 for how bad. “A former member can still open the members’ list” gets 3 and 2. What follows?",
+   q:"A choir gives “The website shows an old photo” a 3 for how likely and a 1 for how bad. “A former member can still open the members’ list” gets 3 and 2. What follows?",
    options:[
     {t:"Fix the photo first, because both problems are equally likely", why:"The two problems are equally likely, but that’s only half of the score. The list is worse if something happens."},
     {t:"Fix the photo first, since visitors see it every day", why:"The old photo looks bad, but it harms nobody. Its score is 3."},
@@ -3161,7 +3161,7 @@ ICA.addUnit({
     {t:"Detect, because nobody saw the failure coming", why:"The bookstore noticed the failure. The problem is the old copy."},
     {t:"Govern, because the owner didn’t choose the computer", why:"The story doesn’t say anything about who chose the computer."},
     {t:"Respond, because they should have called someone faster", why:"A faster call wouldn’t make the copy newer."},
-    {t:"Recover, because the way back leads five weeks into the past", ok:true, why:"The bookstore can bring back its list, but it is far too old. It must make and test copies regularly."}
+    {t:"Recover, because going back means losing five weeks", ok:true, why:"The bookstore can bring back its list, but it is far too old. It must make and test copies regularly."}
    ]
   },
   {
@@ -3760,7 +3760,7 @@ ICA.addUnit({
        "Never publish the names of people who clicked.",
        "Measure the time until the first report, and celebrate when it gets shorter.",
        "Make the button easy to find, also on phones.",
-       "Tell the story of your own mistake. It gives others permission."
+       "Tell the story of your own mistake. Then others feel it’s okay to tell theirs."
       ]
      },
      {h:"Against false invoices"},
@@ -3834,7 +3834,7 @@ ICA.addUnit({
      },
      "The answer can be yes, no or “show me one more proof”. Most days, people notice nothing.",
      {h:"Walls inside the network"},
-     "**Segmentation** divides a network into groups with a guard between them. A guest’s phone can’t talk to the tills, and an infected laptop can’t reach every server.",
+     "**Segmentation** divides a network into groups with a guard between them. A guest’s phone can’t talk to the cash registers, and an infected laptop can’t reach every server.",
      {h:"Say it kindly"},
      "“You’re losing access” sounds like a punishment. “You don’t have to carry this key any more” is friendlier, and it’s true."
     ],
@@ -3872,7 +3872,7 @@ ICA.addUnit({
    title:"Suppliers and the software supply chain",
    aka:["supply chain attack", "SBOM", "software bill of materials", "third-party risk", "Log4j", "vendor security"],
    tags:["security", "software", "work"],
-   summary:"Your security includes the companies you buy from and the free parts inside their programs. A list and a few questions go a long way.",
+   summary:"Your security includes the companies you buy from and the free parts inside their programs. A list and a few questions help a lot.",
    levels:{
     starter:[
      "Almost every program is made from ready-made parts, and those parts contain smaller parts. Your suppliers have suppliers too. The whole chain is called the **supply chain**.",
@@ -3998,7 +3998,7 @@ ICA.addUnit({
      {
       table:[
        ["Case", "What it teaches"],
-       ["Ireland’s health service, 2021", "Signs were seen in several places before May 14, but no full investigation began. Collecting signs is a job"],
+       ["Ireland’s health service, 2021", "Signs were seen in several places before May 14, but no full investigation began. Someone needs the job of putting the signs together"],
        ["Norsk Hydro, 2019", "Backups outside the normal network, manual routines and open information carried the company through weeks of repair"],
        ["Colonial Pipeline, 2021", "A supervisor could stop the pipeline within about an hour, because everyone had stop-work authority"]
       ]

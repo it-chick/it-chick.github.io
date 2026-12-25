@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 4,
  "title": "Time, Energy and Attention",
  "icon": "⏳",
- "blurb": "Fit learning into the life you have: easier starts, fewer interruptions, sleep and breaks, hard seasons, a kind way to come back, and a study week that can shrink.",
+ "blurb": "Fit learning into the life you have: easier starts, fewer interruptions, sleep and breaks, hard times, a kind way to come back, and a study week that can shrink.",
  "goals": [
   "Make starting easier with a small first step and an if-then plan",
   "Protect your attention, and find your place again after an interruption",
@@ -264,7 +264,7 @@ ICA.addUnit({
    "id": "s1u4-cp10",
    "lesson": "s1u4-l5",
    "level": 3,
-   "q": "A teacher says: “I can’t give you the slides early. It wouldn’t be fair to the others.” Which answer keeps the door open?",
+   "q": "A teacher says: “I can’t give you the slides early. It wouldn’t be fair to the others.” Which answer keeps the conversation going?",
    "options": [
     {
      "t": "“Could everyone have them early? If not, what could work instead?”",
@@ -356,7 +356,7 @@ ICA.addUnit({
      "People don’t care enough about the result"
     ],
     "answer": 1,
-    "reveal": "**A feeling.** A task can make us bored, unsure or worried. Putting it off takes the feeling away for a moment. You can care a lot about something and still do this. So this lesson works on the feeling and on the first step, and leaves your character alone."
+    "reveal": "**A feeling.** A task can make us bored, unsure or worried. Putting it off takes the feeling away for a moment. You can care a lot about something and still do this. So this lesson works on the feeling and on the first step, and doesn’t judge your character."
    },
    "learn": [
     {
@@ -450,7 +450,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Give the step a moment: the if-then plan",
+     "h": "Choose a moment for the step: the if-then plan",
      "body": [
       "A small step still needs a moment. An **[[study-if-then-plan|if-then plan]]** joins the two in one sentence: **“If** this happens, **then** I’ll do that.” Some people say *when* in place of *if*. You may have met this idea in the Everyday Life lesson *Time, energy and gentle routines that don’t burn you out*. There, it helped a routine to grow.",
       "Peter Gollwitzer and Paschal Sheeran put together 94 tests of such plans. On average, people who made them were clearly more likely to reach their goals. The tests came from many parts of life, so nobody can promise you the same result. But the plan is free, and it takes one line.",
@@ -461,7 +461,7 @@ ICA.addUnit({
         "**A plan for the bad moment:** “If I notice that I’m cleaning so that I don’t have to begin, then I’ll set a timer for five minutes and write one sentence.”"
        ]
       },
-      "Choose an “if” that you’ll notice. “If I have time” is weak, because time doesn’t ring a bell. “If I hear the end of the news” is strong. The second half should be an action: “then I’ll open the page”, not “then I’ll be motivated”."
+      "Choose an “if” that you’ll notice. “If I have time” is weak, because nothing tells you when that is. “If I hear the end of the news” is strong. The second half should be an action: “then I’ll open the page”, not “then I’ll be motivated”."
      ]
     },
     {
@@ -476,7 +476,7 @@ ICA.addUnit({
         "**Ask whether you still want it.** You’re allowed to stop learning something. Letting go of one goal on purpose can make space for another."
        ]
       },
-      "Sometimes it’s bigger than one task. If nearly everything has felt too heavy for a long time, or if worry fills your days, please talk to someone you trust or to a health professional. No sentence on a piece of paper has to carry that alone."
+      "Sometimes it’s bigger than one task. If nearly everything has felt too heavy for a long time, or if worry fills your days, please talk to someone you trust or to a health professional. You don’t have to solve that alone with a sentence on a piece of paper."
      ]
     },
     {
@@ -864,7 +864,7 @@ ICA.addUnit({
       "Many interruptions come from outside. Others come from us. You feel stuck for a second, and your hand is already at your phone. A team in Singapore asked people to keep a diary for seven days. On days when people *checked* their phones more often, they reported more small slips, such as forgetting why they had come into a room. The total hours on the screen didn’t show the same link.",
       "A diary can only show a link. Perhaps checking causes slips, or perhaps a messy day causes both. Still, it gives us a useful idea to try: **check less often**, and worry less about the total.",
       "You may also have read that a silent phone on the table “drains your brain”. A review of 22 studies, published in 2023, found that using a phone or having it near did lower results on average. But the studies differed a lot, and the authors ask for more research. Try both ways, and see what suits you.",
-      "Many apps are built to call you back, so this isn’t a fight between you and your willpower. The lesson *Attention by design*, in Digital Foundations, shows how those designs work, and which settings turn them down."
+      "Many apps are built to call you back, so it isn’t only a question of willpower. The lesson *Attention by design*, in Digital Foundations, shows how those designs work, and which settings make them weaker."
      ]
     },
     {
@@ -895,9 +895,9 @@ ICA.addUnit({
         ]
        ]
       },
-      "The scrap of paper is worth a try, because your own thoughts have no off switch. On paper, the onions are safe, and your desk is free again.",
+      "The scrap of paper is worth a try, because your own thoughts have no off switch. Once it’s on paper, you won’t forget the onions, and your mind is free again.",
       "**Do you study on the phone itself?** Many people do, and it works. Save the page or video before you start, if you can. Switch on quiet mode, and open only the thing you need. Use paper for notes, if you have some, so that you don’t have to jump between apps.",
-      "**Is your home full and noisy?** Choose tasks that suit the noise. Cards, copying and exercises that you know can survive a lot. Hard reading can’t. Save that for a bus stop, a library, a parked car, a stairway or the early hour, if one of those is quiet and safe for you."
+      "**Is your home full and noisy?** Choose tasks that suit the noise. Cards, copying and exercises that you know still work when there’s a lot going on. Hard reading doesn’t. Save that for a bus stop, a library, a parked car, a stairway or the early hour, if one of those is quiet and safe for you."
      ]
     },
     {
@@ -1206,7 +1206,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "A father studies at the kitchen table with two children around him. He says, “I can’t concentrate, so I can’t learn.” Give him two or three ideas that fit his home.",
      "size": "3–5 sentences",
-     "model": "Your children come first, so let’s choose tasks that can be interrupted. Ten cards or one short exercise will survive a question about shoes. Before you get up, write one line: where you stopped and what comes next. You could also agree on a sign for ten quiet minutes, and then it’s their turn to choose something. Keep hard reading for a quieter place or hour, when there is one.",
+     "model": "Your children come first, so let’s choose tasks that can be interrupted. Ten cards or one short exercise will still work when someone asks you about shoes. Before you get up, write one line: where you stopped and what comes next. You could also agree on a sign for ten quiet minutes, and then it’s their turn to choose something. Keep hard reading for a quieter place or hour, when there is one.",
      "points": [
       "Accepts that the children may interrupt",
       "Suggests a task that suits the noise",
@@ -1327,7 +1327,7 @@ ICA.addUnit({
         ],
         [
          "Worries keep you awake",
-         "Write tomorrow’s first step on paper before bed. Then the plan is on the paper."
+         "Write tomorrow’s first step on paper before bed. Then it’s on the paper, and you don’t have to keep thinking about it."
         ],
         [
          "You share a room",
@@ -1390,7 +1390,7 @@ ICA.addUnit({
      "h": "A few minutes of nothing",
      "body": [
       "You can also rest without sleeping. In 2012, Michaela Dewar and four colleagues gave people two stories to remember. After one story, people rested quietly for ten minutes. After the other, they played a picture game. A week later, they remembered more of the story that was followed by rest.",
-      "Not every later study found this. A review from 2026 says that the effect is weaker in younger adults than in older ones. So treat it as something to try. After a new idea, close the book and do nothing for a few minutes. No phone, no next page. For a parent or a carer, that may be the only rest there is. It’s good to know that it might help the lesson too."
+      "Not every later study found this. A review from 2026 says that the effect is weaker in younger adults than in older ones. So treat it as something to try. After a new idea, close the book and do nothing for a few minutes. No phone, no next page. For a parent or a caregiver, that may be the only rest there is. It’s good to know that it might help the lesson too."
      ]
     },
     {
@@ -1450,7 +1450,7 @@ ICA.addUnit({
         ],
         [
          "“A break means that I’m weak.”",
-         "In one study, planned breaks went with less time for similar work."
+         "In one study, students with planned breaks spent less time and did similar work."
         ],
         [
          "“It has to be 25 minutes.”",
@@ -1837,7 +1837,7 @@ ICA.addUnit({
         ],
         [
          "**A new baby, grief, or a move**",
-         "Make this a season for keeping in touch: one page, one song, one video. Growth can wait."
+         "Make this a time for keeping in touch: one page, one song, one video. Growth can wait."
         ]
        ]
       },
@@ -1942,7 +1942,7 @@ ICA.addUnit({
         ],
         [
          "“If I stop for a month, I’ve failed.”",
-         "It’s a season. The next lesson is about coming back."
+         "It’s just one period in your life. The next lesson is about coming back."
         ]
        ]
       },
@@ -1957,7 +1957,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Ask when, how much, in what form and with whose help. Change one thing at a time, and let the plan do the bending."
+       "key": "Ask when, how much, in what form and with whose help. Change one thing at a time, and change the plan, not yourself."
       },
       "There’s a short version in {{study-adjustment}}.",
       {
@@ -2030,7 +2030,7 @@ ICA.addUnit({
      "id": "s1u4-l5-x3",
      "after": 3,
      "type": "sort",
-     "q": "A carer may be called away at any minute. Which tasks can stop halfway without trouble?",
+     "q": "A caregiver may be called away at any minute. Which tasks can stop halfway without trouble?",
      "buckets": [
       "Can stop halfway",
       "Better for protected time"
@@ -2314,7 +2314,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The last line needs a word. Programs that bring cards back on certain days, like the **Flashcards** in this site’s Arcade, don’t know that you were in the hospital. After a gap, many cards may be waiting. You don’t owe them anything. Do a few each time, and the pile will shrink.",
+      "The last line needs some explanation. Programs that bring cards back on certain days, like the **Flashcards** in this site’s Arcade, don’t know that you were in the hospital. After a gap, many cards may be waiting. You don’t owe them anything. Do a few each time, and the pile will shrink.",
       "It’s the same with videos and chapters that you missed. “Catching up” on all of it, on top of the new work, is a double load. Ask what you need for the *next* step, and skip or skim the rest."
      ]
     },
@@ -2322,7 +2322,7 @@ ICA.addUnit({
      "h": "Choosing a day to begin again",
      "body": [
       "Does it help to wait for a special day? Hengchen Dai and two colleagues studied this, and called it the *fresh start effect*. Among other things, they looked at visits to a gym and at promises to reach a goal. Both went up after dates that feel like a new beginning, such as the start of a week or a year, or a birthday.",
-      "You can use that. Choose Monday, the new moon, the first day after the festival, or the day the school holidays end. But notice what the study is about: *beginning*. A nice date won’t carry you through March. A small plan can.",
+      "You can use that. Choose Monday, the new moon, the first day after the festival, or the day the school holidays end. But notice what the study is about: *beginning*. A nice date won’t keep you going for months. A small plan can.",
       "And you don’t need to wait. An ordinary Wednesday works too."
      ]
     },
@@ -2418,7 +2418,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**At work:** a colleague returns after parental leave or an illness. A list of “what’s changed” beats a pile of old emails.",
+        "**At work:** a colleague returns after parental leave or an illness. A list of “what’s changed” is better than a pile of old emails.",
         "**In sport:** good trainers bring people back slowly after an injury.",
         "**In your own family:** a language that you spoke with your grandmother. One phone call may wake up more of it than you’d expect."
        ]
@@ -2692,7 +2692,7 @@ ICA.addUnit({
      "They guess about right, if it’s a task they know"
     ],
     "answer": 1,
-    "reveal": "**Too little.** This is so common that it has a name: the *planning fallacy*. So if your study plans keep running late, the plans may be too tight. It says little about you. Today you’ll build one with more air in it."
+    "reveal": "**Too little.** This is so common that it has a name: the *planning fallacy*. So if your study plans keep running late, the plans may be too tight. It says little about you. Today you’ll build one with more spare time in it."
    },
    "learn": [
     {
@@ -2701,15 +2701,15 @@ ICA.addUnit({
       {
        "lead": "It’s Sunday, and you feel rested. You write: “Study two hours every evening.” Then Wednesday comes, with a late bus, a crying child and a sink full of plates."
       },
-      "The Sunday plan was made for a week in which nothing goes wrong. The **[[study-planning-fallacy|planning fallacy]]** is our habit of expecting a task to take less time than it does. In 1994, Roger Buehler and two colleagues published five studies about it, with university students. The students’ guesses were too hopeful. But when they were asked to connect their past times with the new guess, the hopeful error went away.",
-      "So today you’ll make one sheet of paper with a study week that expects trouble. It starts from two lessons in Everyday Life, Unit 1. If you haven’t seen them, a quick look is enough:",
+      "The Sunday plan was made for a week in which nothing goes wrong. The **[[study-planning-fallacy|planning fallacy]]** is our habit of expecting a task to take less time than it does. In 1994, Roger Buehler and two colleagues published five studies about it, with university students. The students’ guesses were too hopeful. But when they were asked to connect their past times with the new guess, they stopped being too hopeful.",
+      "So today you’ll make one sheet of paper with a study week that’s ready for problems. It starts from two lessons in Everyday Life, Unit 1. If you haven’t seen them, a quick look is enough:",
       {
        "list": [
         "*Hands-on: map your week* shows where your time and energy really go. The short version is {{life-week-map}}.",
         "*Time, energy and gentle routines* gives one small routine three sizes. Here, you do that with a whole week of **learning**."
        ]
       },
-      "If your map shows no open time at all, you’re probably reading it correctly. Open time isn’t shared out equally. Begin with the tiny week below, or decide that this isn’t the month for it."
+      "If your map shows no open time at all, you’re probably reading it correctly. Open time isn’t divided equally among people. Begin with the tiny week below, or decide that this isn’t the month for it."
      ]
     },
     {
@@ -2747,7 +2747,7 @@ ICA.addUnit({
       "You can’t remove every surprise from a week. You can leave space for some of them. Here are three ways.",
       {
        "ol": [
-        "**Time it once.** Choose a normal task, such as reading three pages with notes. Write down the start and the end. Next time, plan with *that* number and not with your hope.",
+        "**Time it once.** Choose a normal task, such as reading three pages with notes. Write down the start and the end. Next time, plan with *that* number and not with the number that you hope for.",
         "**Keep one spare slot.** Leave one slot in the week without a task. When Monday goes wrong, Monday’s task moves there.",
         "**Plan less than you have.** If you find four open hours, plan about two. This is a handy rule, not a research finding. Change it after two weeks if it doesn’t fit."
        ]
@@ -2871,7 +2871,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "See how the signs appear in all three sizes. The medium week keeps the practice questions and drops the new pages. And the tiny week needs no book at all."
+      "See how the road signs appear in all three sizes. The medium week keeps the practice questions and drops the new pages. And the tiny week needs no book at all."
      ]
     },
     {
@@ -2927,7 +2927,7 @@ ICA.addUnit({
         "Is the medium week clearly smaller than the full one, and not just “the same, but faster”?",
         "Does something come back from memory in the full and the medium week?",
         "Would you notice each signal without thinking about it?",
-        "Did sleep, rest and your people keep their places?",
+        "Is there still time for sleep, rest and the people in your life?",
         "Now think of last week, as it really was. Which size would have fitted?"
        ]
       },
@@ -2949,7 +2949,7 @@ ICA.addUnit({
         ],
         [
          "“My tiny week is half an hour a day.”",
-         "That’s a medium week, or even a full one. Cut it."
+         "That’s a medium week, or even a full one. Make it smaller."
         ],
         [
          "“A full plan is a serious plan.”",
@@ -4159,10 +4159,10 @@ ICA.addUnit({
    "id": "s1u4-q41",
    "lesson": "s1u4-l7",
    "level": 3,
-   "q": "For five weeks in a row, somebody’s signals have said “tiny”. What’s the wisest reading?",
+   "q": "For five weeks in a row, somebody’s signals have said “tiny”. What’s the best way to understand this?",
    "options": [
     {
-     "t": "The season is heavy, so tiny is the ordinary week for now",
+     "t": "It’s a hard period, so tiny is the ordinary week for now",
      "ok": true,
      "why": "They can write the plan again to fit this season, and some help may be useful too."
     },
@@ -4338,7 +4338,7 @@ ICA.addUnit({
        ]
       ]
      },
-     "**Fit the task to the noise.** Cards and short exercises survive a busy kitchen. A first reading of something hard needs a calmer place or hour.",
+     "**Fit the task to the noise.** Cards and short exercises work even in a busy kitchen. A first reading of something hard needs a calmer place or hour.",
      "**Decide when you’ll check.** “After this page” is easier to keep than “less”.",
      "**The next-step note.** “Stopped at question 4. Next: check the second line.” It frees your mind for the person at the door, and it brings you straight back."
     ],
@@ -4525,7 +4525,7 @@ ICA.addUnit({
       ]
      },
      "**A return session** has four steps. Recall what you can without looking. Look, and mark the holes. Choose one small step. Set the next slot.",
-     "**If tiny is all you do for weeks,** the season is heavy. Let tiny be the ordinary week for now, and ask whether someone could take a job from you."
+     "**If tiny is all you do for weeks,** you’re going through a hard period. Let tiny be the ordinary week for now, and ask whether someone could take a job from you."
     ],
     "pro": [
      "**Why slots need spare room.** People often expect tasks to take less time than they do. Researchers call it the *planning fallacy* (Buehler, Griffin and Ross, 1994). Your own past times are a better guide than a hopeful guess.",

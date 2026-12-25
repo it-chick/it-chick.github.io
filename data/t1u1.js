@@ -443,7 +443,7 @@ ICA.addUnit({
           ["Lightning","Small flat plug; fits either way up","Charging and data on older iPhones (before iPhone 15)"],
           ["[[hdmi|HDMI]]","Wide, with slanted corners","Monitors, TVs, projectors"],
           ["Headphone jack","Small round hole","Wired headphones and microphones"],
-          ["Ethernet","Like a wide phone plug with a clip","A wired network connection to a router"]
+          ["Ethernet","Like a wide telephone plug with a clip","A wired network connection to a router"]
         ]},
         {fig:'<svg viewBox="0 0 340 330"><rect class="d-rose" x="120" y="10" width="100" height="36" rx="18" stroke-width="2"/><text x="170" y="33" text-anchor="middle">USB-C</text><text class="s" x="170" y="66" text-anchor="middle">the same plug on every cable</text><rect class="d-panel" x="10" y="80" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="100">Cable 1</text><text class="s" x="24" y="116">charging only</text><rect class="d-panel" x="10" y="134" width="320" height="44" rx="8" stroke-width="1.5"/><text x="24" y="154">Cable 2</text><text class="s" x="24" y="170">charging + data</text><rect class="d-sage" x="10" y="188" width="320" height="44" rx="8" stroke-width="2"/><text x="24" y="208">Cable 3</text><text class="s" x="24" y="224">charging + data + video</text><rect class="d-gold" x="10" y="246" width="320" height="76" rx="8" stroke-width="2"/><text x="170" y="270" text-anchor="middle">Video works only if</text><text class="s" x="170" y="290" text-anchor="middle">the port, the cable and the screen</text><text class="s" x="170" y="308" text-anchor="middle">all support it</text></svg>', alt:"Diagram: one USB-C plug at the top, with three cables below it that look the same. The first carries charging only, the second charging and data, the third charging, data and video. A note says video works only if the port, the cable and the screen all support it.", cap:"USB-C is a shape, not a promise. The same plug can carry different things, depending on the cable and the port."},
         {warn:"The same oval plug can also carry slow or fast data, and small or large amounts of charging power. A small phone charger may charge a laptop very slowly, or not at all. To know what a port can do, look for small symbols next to it, or check the maker’s spec sheet."},
@@ -704,7 +704,7 @@ ICA.addUnit({
         {fig:'<svg viewBox="0 0 340 244"><text class="s" x="170" y="20" text-anchor="middle">The same drive, measured</text><text class="s" x="170" y="36" text-anchor="middle">with two different rulers</text><rect class="d-gold" x="9.4" y="46" width="321.1" height="36" rx="6" stroke-width="2"/><text x="170" y="69" text-anchor="middle">512,000,000,000 bytes</text><rect class="d-sage" x="9.4" y="94" width="321.1" height="66" rx="6" stroke-width="2"/><text x="170" y="114" text-anchor="middle">= 512 GB</text><text class="s" x="170" y="132" text-anchor="middle">÷ 1,000 ÷ 1,000 ÷ 1,000</text><text class="s" x="170" y="150" text-anchor="middle">the box, macOS and iOS show this</text><rect class="d-lup" x="9.4" y="170" width="321.1" height="66" rx="6" stroke-width="2"/><text x="170" y="190" text-anchor="middle">= 476.8 GiB</text><text class="s" x="170" y="208" text-anchor="middle">÷ 1,024 ÷ 1,024 ÷ 1,024</text><text class="s" x="170" y="226" text-anchor="middle">Windows shows this as “476 GB”</text></svg>', alt:"Diagram: one bar labeled 512,000,000,000 bytes. Below it are two equally long bars. One says equals 512 GB, dividing by 1,000 three times, as the box, macOS and iOS show it. The other says equals 476.8 GiB, dividing by 1,024 three times, which Windows shows as 476 GB.", cap:"Nothing is missing: the same number of bytes is divided by 1,000 three times or by 1,024 three times."},
         {ex:"A drive sold as **512 GB** holds 512 × 1,000,000,000 = 512,000,000,000 bytes.\nIn binary units: 512,000,000,000 ÷ 1,073,741,824 ≈ **476.8 GiB**.\nWindows shows this as about **476 GB**. A Mac would show about **512 GB**.", label:"Example: the “missing” 35 GB"},
         "That long division is easy to mistype on a phone. Here is a shortcut that is close enough:",
-        {key:"Box size in GB × 0.93 ≈ what Windows shows. (For TB, use × 0.91.) Nobody stole your space: the same bytes are counted with a different ruler."},
+        {key:"Box size in GB × 0.93 ≈ what Windows shows. (For TB, use × 0.91.) Nobody stole your space: the same bytes are just counted in a different way."},
         "Then the system takes its own share. The operating system, its recovery tools and the apps that came with the device use part of the drive. That makes the **free** space smaller, but it doesn’t change the **total**. Your storage screen usually shows this share as a line called **System** (or **System data**).",
         "RAM sizes are counted in binary units, so “16 GB of RAM” means 16 GiB. You don’t need to do anything with that fact. Just don’t be surprised by it.",
         {h:"Your turn 1"},
@@ -1267,7 +1267,7 @@ ICA.addUnit({
           "**Android:** **Settings → Battery → Battery usage**.",
           "**Computer:** open the tool from the table above (on Windows, if you see a small window, select **More details**). Select the **CPU** heading at the top of that column. The list is sorted, usually with the busiest app at the top; if the busiest is at the bottom, select the heading again."
         ]},
-        "**What you should find:** two app names, usually with a percentage. On many phones, the top ones are the screen-heavy apps you used most: video, social media or maps. An app you hardly opened that is near the top deserves a closer look: check its permissions (Lesson 8)."
+        "**What you should find:** two app names, usually with a percentage. On many phones, the top ones are the apps you used most with the screen on: video, social media or maps. An app you hardly opened that is near the top deserves a closer look: check its permissions (Lesson 8)."
       ]},
       {h:"Describe the problem and search the error", body:[
         "Whether you search online or ask someone, a clear description makes the problem much easier to solve. Helpers can’t see your screen, and “it’s broken” gives them nothing to work with. Include:",
@@ -1457,7 +1457,7 @@ ICA.addUnit({
          {key:"A computer takes input, processes it and gives output, with storage keeping things for later."}
        ],
        builder:[
-         "The four jobs are the most useful lens for understanding and fixing any device:",
+         "The four jobs are the most useful way to understand and fix any device:",
          {table:[["Job","Parts that do it"],["Input","Keyboard, touchscreen, microphone, camera, sensors, network"],["Processing","CPU and GPU, using RAM as working space"],["Storage","SSD, hard disk, flash storage, memory cards"],["Output","Screen, speakers, printer, vibration, network"]]},
          "What makes a computer different from a fixed machine is that it is **programmable**. Load a different program and the same hardware becomes a word processor, a map, a music player or a game. And it works on any kind of **data**, because text, images and sound are all turned into numbers (see {{bits-bytes}}).",
          "Some parts do two jobs: a touchscreen is input and output; a network connection carries data both ways. That is fine. The model describes what is happening, not which box a part belongs in.",
@@ -1637,7 +1637,7 @@ ICA.addUnit({
          {table:[["","Integrated GPU","Dedicated GPU"],["Where","Inside the main chip","Separate chip or card"],["Memory","Shares system RAM","Has its own fast video memory (VRAM)"],["Good for","Everyday work, video, light editing","Gaming, 3D, heavy video, AI"],["Downsides","Less power","Cost, heat, battery life"]]},
          "For everyday study and work, an integrated GPU is enough. If a course or job needs a particular design, video or AI program, check its stated graphics requirements before buying.",
          "A quick sign of which you have: Windows Task Manager’s **Performance** tab names the graphics processor (on Macs with Apple silicon the GPU is part of the chip shown in **About This Mac**; Intel-based Macs list **Graphics** separately). Many laptops with a dedicated GPU list both an integrated and a dedicated one.",
-         "For everyday study and work, the GPU is something to notice, not something to shop for."
+         "For everyday study and work, you can check which GPU you have, but you don’t need to choose a device because of it."
        ],
        pro:[
          "Architecturally, a GPU has thousands of simple arithmetic units organized to run the same instruction across many data items at once (often called SIMD or SIMT). That suits **data-parallel** work: pixels, vertices, matrix multiplication. It is poor at branching, sequential logic, which stays on the CPU. This is an example of **heterogeneous computing**, where different processors handle the work they are best at.",
@@ -1780,7 +1780,7 @@ ICA.addUnit({
          "Underneath is [[firmware]], which starts the hardware and loads the OS (on PCs called UEFI or BIOS). The process of starting up is called [[boot|booting]].",
          "Each OS gets regular updates, and makers stop supporting old versions eventually. An unsupported OS no longer gets security fixes, so check how long your device will be supported.",
          "Day to day, you meet the OS when you change settings, manage files, install or remove apps, connect a new device, sign in, or install updates. If a problem appears in every app (no sound anywhere, no internet anywhere), suspect an OS setting, a driver or the hardware; if it appears in one app only, suspect that app.",
-         "Learning where your OS keeps its main settings pays off quickly."
+         "Learning where your OS keeps its main settings soon saves you time."
        ],
        pro:[
          "The core of an OS is the **kernel**, which runs with full hardware privileges. Apps run in a restricted **user mode** and must ask the kernel (through system calls) to open files, use the network or reach devices. This separation is what lets the OS stop one app from crashing or spying on another. Windows uses the NT kernel; macOS and iOS share Apple’s XNU kernel; Android and ChromeOS build on the Linux kernel.",
@@ -1865,7 +1865,7 @@ ICA.addUnit({
          "Spec sheets are written to sell, so read them critically:",
          {list:[
            "**“Up to” figures** (clock speed, battery life, internet speed) are best cases under ideal conditions.",
-           "**Processor names** encode generation and class; compare like with like using independent benchmarks for the workloads you care about (office, browser, video export, compiling).",
+           "**Processor names** encode generation and class; compare similar processors, using independent benchmarks for the workloads you care about (office, browser, video export, compiling).",
            "**Storage type** matters as much as size: eMMC is much slower than NVMe SSD. Some listings say “SSD” for any flash storage.",
            "**RAM configuration:** dual-channel memory performs better than single-channel, especially with integrated graphics. Listings rarely say which.",
            "**Display:** resolution, brightness (nits), color coverage and refresh rate affect comfort more than many processor upgrades.",
@@ -1903,14 +1903,14 @@ ICA.addUnit({
        pro:[
          "Professional troubleshooting follows a cycle: identify the problem (and its scope), form a theory of probable cause, test it, plan and apply a fix, verify full functionality, and document what you found. The first-aid routine is the simple, safe end of that cycle.",
          {list:[
-           "**Reproduce and isolate:** does it happen in another app, another account, another network, safe mode? Each answer halves the search space.",
+           "**Reproduce and isolate:** does it happen in another app, another account, another network, safe mode? Each answer cuts the list of possible causes in half.",
            "**Logs and diagnostics:** Windows Event Viewer and Reliability Monitor, macOS Console, and Chromebook Diagnostics show what failed and when.",
            "**Full shutdown on Windows** without Fast Startup: Microsoft documents `shutdown /s /t 0` as a full shutdown, useful when you need a complete power-off rather than a restart.",
-           "**Error codes:** hexadecimal codes such as 0x8007xxxx often wrap a standard Windows error number; searching the exact code with the product name finds the vendor’s documentation.",
+           "**Error codes:** hexadecimal codes such as 0x8007xxxx often contain a standard Windows error number; searching the exact code with the product name finds the vendor’s documentation.",
            "**Scams:** Microsoft says its error and warning messages never include a phone number and that it doesn’t make unsolicited support calls. Never grant remote access to someone who contacted you first.",
            "**Data first:** before resets, repairs or drive replacements, confirm a working backup exists. A fix that loses data isn’t a fix."
          ]},
-         "Know your escalation path in advance: who supports this device (the maker, a store, a workplace IT team), where to find the warranty details, and where your backups are."
+         "Know in advance where to go for more help: who supports this device (the maker, a store, a workplace IT team), where to find the warranty details, and where your backups are."
        ]
      },
      related:["task-manager","storage-drives","ram","operating-system"],
@@ -1985,7 +1985,7 @@ ICA.addUnit({
            "**Managed devices:** work and school devices are often enrolled in device management (such as Microsoft Intune or Google Admin), which controls who has administrator rights.",
            "**macOS and Linux** use `sudo` or an authorization dialog to grant temporary administrator rights for one action."
          ]},
-         "Account hygiene also means removing accounts that are no longer needed, giving each person their own sign-in instead of sharing one, and protecting administrator accounts with strong, unique passwords.",
+         "Keeping accounts in good order also means removing accounts that are no longer needed, giving each person their own sign-in instead of sharing one, and protecting administrator accounts with strong, unique passwords.",
          "Remember that rights apply to programs too: anything you run inherits your account’s permissions, which is the core reason this principle protects you."
        ]
      },

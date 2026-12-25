@@ -397,9 +397,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Start with a small place",
+     "h": "Start with a small moment",
      "body": [
-      "“Write something beautiful” is a hard task. “Write something for a wet Sunday window” is much kinder. So don’t begin with a note. Begin with a **moment**.",
+      "“Write something beautiful” is a hard task. “Write something for a wet Sunday window” is much easier. So don’t begin with a note. Begin with a **moment**.",
       {
        "list": [
         "rain, and nowhere to go",
@@ -702,7 +702,7 @@ ICA.addUnit({
         [
          "Five notes that always fit",
          "C, D, E, G, A",
-         "No half steps, so there’s little friction"
+         "No half steps, so the notes rarely clash"
         ],
         [
          "Bright (major)",
@@ -2103,7 +2103,7 @@ ICA.addUnit({
     {
      "h": "Say it again, but change one thing",
      "body": [
-      "If you say an idea once, it’s gone. If you say it again exactly, the ear knows it. If you say it again **with one change**, the ear leans in. Here’s our motif, followed by four different second bars.",
+      "If you say an idea once, it’s gone. If you say it again exactly, the ear knows it. If you say it again **with one change**, the ear pays more attention. Here’s our motif, followed by four different second bars.",
       {
        "hear": [
         {
@@ -3071,7 +3071,7 @@ ICA.addUnit({
        "why": "Half a beat would be left in a bar of three beats, but this bar has four."
       }
      ],
-     "hint2": "Fill the bar on your fingers: how far do 2 and ½ take you?"
+     "hint2": "Fill the bar on your fingers: how many beats do 2 and ½ fill?"
     },
     {
      "id": "m1u7-l2-x6",
@@ -3126,7 +3126,7 @@ ICA.addUnit({
       "write": "My small idea is (note names)… In bar 2, I changed… My phrase stops on…"
      },
      {
-      "t": "A second opinion from your hands",
+      "t": "Now try it with your hands",
       "how": [
        "Open **Sheet music**, and clap or tap its rhythm.",
        "Then find the first bar on the on-screen piano, or on a real one."
@@ -3573,7 +3573,7 @@ ICA.addUnit({
     {
      "h": "Three ways to stop",
      "body": [
-      "Now bars 7 and 8, with three different last notes. Which one lets you put your bag down?",
+      "Now bars 7 and 8, with three different last notes. Which one sounds like you’ve arrived home?",
       {
        "hear": [
         {
@@ -3691,7 +3691,7 @@ ICA.addUnit({
       },
       "In C major, many people choose ending 2. C is home. And just before it comes B, only a half step away, so it leans toward C. You met this pull in the chord V, too.",
       {
-       "key": "For a firm landing: the **home note**, on **beat 1** of the last bar, and **long**. Come to it from close by."
+       "key": "For a firm ending: the **home note**, on **beat 1** of the last bar, and **long**. Come to it from close by."
       },
       "Do you want a last bar that stays open, like a story with a secret? Then don’t go home. Just make sure that you chose it."
      ]
@@ -3855,7 +3855,7 @@ ICA.addUnit({
         }
        ]
       },
-      "The rhythm of the motif is still there, so the two halves are still a family. Which answer do you like better?",
+      "The rhythm of the motif is still there, so the two halves are still clearly related. Which answer do you like better?",
       "Here’s our own answer once more, for your fingers:",
       {
        "piano": {
@@ -4993,7 +4993,7 @@ ICA.addUnit({
          "Bar",
          "Beats 1 and 3",
          "Chords that fit",
-         "We took"
+         "We chose"
         ],
         [
          "1",
@@ -5045,7 +5045,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "In most bars, there’s only one fit among our four chords. In bars 2, 6 and 8, you can choose. Try both on your ear:",
+      "In most bars, there’s only one fit among our four chords. In bars 2, 6 and 8, you can choose. Try both and listen:",
       {
        "hear": [
         {
@@ -5730,7 +5730,7 @@ ICA.addUnit({
         }
        ]
       },
-      "The first is as clear as a morning. In the second, a small cloud passes twice. We kept the cloud.",
+      "The first is clear and bright all the way. In the second, it gets a little darker twice, like a small cloud passing. We kept the second one.",
       {
        "score": "M:4/4\nL:1/8\nK:C\n\"C\"E2 GA G4| \"Am\"E2 GA c4| \"F\"A2 G2 F2 E2| \"G\"D4 z4|\n\"C\"E2 GA G4| \"Am\"E2 GA e4| \"G\"d2 cd B4| \"C\"c8|]",
        "alt": "The eight bars of the tune with a chord name above each bar: C, Am, F, G, C, Am, G, C.",
@@ -5744,14 +5744,14 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Good company for your home note",
+     "h": "Chords that go well with your home note",
      "body": [
       "Is your home note not C? Here are the chords to try first. The Tune Maker has them all in **Chords**: choose a bar, then its chord.",
       {
        "table": [
         [
          "Home (major)",
-         "Good company",
+         "Goes well with it",
          "Often just before home"
         ],
         [
@@ -5790,7 +5790,7 @@ ICA.addUnit({
        "table": [
         [
          "Home (minor)",
-         "Good company",
+         "Goes well with it",
          "Often just before home"
         ],
         [
@@ -8500,7 +8500,7 @@ ICA.addUnit({
       {
        "list": [
         "Do bars 1 and 8 feel like home?",
-        "Does a chord rub against a long note? Pick another one, or keep the grit if you like it.",
+        "Does a chord clash with a long note? Pick another one, or keep that rough sound if you like it.",
         "Can you hum the melody while everything plays?",
         "Can you say your plan for loud and soft in one sentence?"
        ]
@@ -9532,7 +9532,7 @@ ICA.addUnit({
     {
      "h": "Let it rest",
      "body": [
-      "After an hour with eight bars, your ears are full. Everything sounds fine, or nothing does. So close the page, and come back after a cup of tea. A night is even better.",
+      "After an hour with eight bars, your ears are tired. Everything sounds fine, or nothing does. So close the page, and come back after a cup of tea. A night is even better.",
       "Then listen **once**, from beginning to end, with your hands off the screen. Afterward, answer three questions:",
       {
        "list": [

@@ -404,13 +404,13 @@ ICA.addUnit({
     {
      "h": "Words: common ones first, in small phrases",
      "body": [
-      "Every language has a group of words that appear again and again: *go, want, water, today, where, because*. These are its **[[study-frequent-words|frequent words]]**. A few hundred of them will meet you everywhere, so they pay you back quickly.",
+      "Every language has a group of words that appear again and again: *go, want, water, today, where, because*. These are its **[[study-frequent-words|frequent words]]**. You’ll see a few hundred of them everywhere, so they’re useful very soon.",
       "Then add the words of *your* life. A cook needs *knife* and *salt*. A grandfather who calls his grandchild needs *school*, *funny* and *I miss you*. No general list knows that about you.",
       "Learn a word inside a short phrase when you can. Compare these two cards:",
       {
        "table": [
         [
-         "A thin card",
+         "A card with one word only",
          "A more useful card"
         ],
         [
@@ -426,7 +426,7 @@ ICA.addUnit({
     {
      "h": "Listening: short, again, and with a question",
      "body": [
-      "Real speech is fast, and the words run together. A long program that you hardly understand can leave you tired and no wiser. A piece of 20 or 30 seconds is enough, if you use it well.",
+      "Real speech is fast, and the words run together. A long program that you hardly understand can leave you tired without teaching you much. A piece of 20 or 30 seconds is enough, if you use it well.",
       {
        "ol": [
         "**Listen for the main idea.** Who is speaking? What do they want? No text yet.",
@@ -436,7 +436,7 @@ ICA.addUnit({
        ]
       },
       "The fourth round matters. If you stop at the third, your eyes have done the work, and your ears haven’t had their turn.",
-      "Choose something a little hard, but not a wall. If you can’t catch anything even with the text in front of you, take an easier piece. No internet? Radio, a neighbor, a place of worship or a market stall will do. For a signed language, use a short video, and watch it four times in the same way."
+      "Choose something a little hard, but not impossible. If you can’t catch anything even with the text in front of you, take an easier piece. No internet? Radio, a neighbor, a place of worship or a market stall will do. For a signed language, use a short video, and watch it four times in the same way."
      ]
     },
     {
@@ -815,7 +815,7 @@ ICA.addUnit({
      "There was no difference"
     ],
     "answer": 1,
-    "reveal": "**The group that studied solutions too.** John Sweller and Graham Cooper found that these students needed less time and made fewer mistakes on similar problems. The advantage didn’t seem to carry over to problems of a *different* kind. So reading a solution isn’t cheating. For a beginner, it’s a good way in. But it’s only the first half, as you’ll see."
+    "reveal": "**The group that studied solutions too.** John Sweller and Graham Cooper found that these students needed less time and made fewer mistakes on similar problems. The advantage didn’t seem to carry over to problems of a *different* kind. So reading a solution isn’t cheating. For a beginner, it’s a good way to start. But it’s only the first half, as you’ll see."
    },
    "learn": [
     {
@@ -858,7 +858,7 @@ ICA.addUnit({
        ]
       },
       "This is a **[[study-solved-example|solved example]]**. Every step is shown, so you can give all your attention to *how it works*. When a problem is completely new, searching for the answer can use up that attention.",
-      "Read the table again, slowly. After each step, look away and tell yourself why it’s there. That short “because” shows whether you’ve understood the step or only seen it. If you can copy a step but can’t give its reason, stop there. You’ve found your question."
+      "Read the table again, slowly. After each step, look away and tell yourself why it’s there. That short “because” shows whether you’ve understood the step or only seen it. If you can copy a step but can’t give its reason, stop there. You’ve found what you need to ask about."
      ]
     },
     {
@@ -907,7 +907,7 @@ ICA.addUnit({
          "Solve new ones alone, and check each answer"
         ],
         [
-         "“I can do these in my sleep.”",
+         "“I can do these without thinking.”",
          "Mix in a different kind of problem"
         ]
        ]
@@ -928,7 +928,7 @@ ICA.addUnit({
       },
       "This is why the *because* matters so much. The numbers can’t tell you which method to choose. The situation can. So practice should sometimes mix different types, as you may remember from the lesson *Mix it up* in Unit 2.",
       {
-       "tip": "Before you calculate, finish this sentence: “The answer should be bigger/smaller than ___, because ___.” It catches many wrong turns."
+       "tip": "Before you calculate, finish this sentence: “The answer should be bigger/smaller than ___, because ___.” It catches many mistakes."
       }
      ]
     },
@@ -978,7 +978,7 @@ ICA.addUnit({
        ]
       },
       "If one answer is different, find the *first* line where your paper and the table separate. Everything before it was right, so that’s good news. Write down in a few words what happened there.",
-      "Did you choose the type first, before calculating? Then you did the most important part, even if a number slipped."
+      "Did you choose the type first, before calculating? Then you did the most important part, even if you got a number wrong."
      ]
     },
     {
@@ -1307,7 +1307,7 @@ ICA.addUnit({
     {
      "h": "Close the text, and draw",
      "body": [
-      "Here comes the part that does the most. Cover the text and the picture. On paper, draw the five boxes and the arrows from memory. Leave gaps where you aren’t sure.",
+      "Here comes the most useful part. Cover the text and the picture. On paper, draw the five boxes and the arrows from memory. Leave gaps where you aren’t sure.",
       "Then uncover the page and repair your map in another color. Those repairs are your personal study list.",
       "Why close the page? In 2011, Jeffrey Karpicke and Janell Blunt published the comparison from the start of this lesson. Students learned from science texts. Some made concept maps while they looked at the text. Others put the text away and recalled what they could. Recall won, also on questions that needed thinking beyond the text.",
       "The study tested maps made *with* the text open, by students, on short science texts. It didn’t show that maps are a bad idea. A map is still a fine way to see a whole subject, and to notice what’s missing.",
@@ -1424,7 +1424,7 @@ ICA.addUnit({
       {
        "list": [
         "**At a museum:** the first room often gives you the map. Take a minute there before the details.",
-        "**In the news:** who influences whom, and how? Draw three boxes, and a long report gets shorter.",
+        "**In the news:** who influences whom, and how? Draw three boxes, and a long report gets easier to follow.",
         "**In training for a new job:** ask, “Which five things does everything else depend on?”"
        ]
       },
@@ -1542,7 +1542,7 @@ ICA.addUnit({
        "why": "The study compared recall with making maps, so this isn’t what it showed."
       },
       {
-       "t": "Recall without the text beat making maps with the text open",
+       "t": "Recall without the text worked better than making maps with the text open",
        "ok": true,
        "why": "The study tested students with short science texts, and those who recalled without the text did better."
       },
@@ -1734,7 +1734,7 @@ ICA.addUnit({
        "alt": "Four boxes in a loop. 1 Guess: what will happen? 2 Change: one thing only. 3 Run: press, and look. 4 Compare: was I right? An arrow leads back to box 1.",
        "cap": "The guess comes first. Without it, there’s nothing to compare."
       },
-      "The guess is easy to skip, and it does the most work. When you guess right, you’ve tested what you know. When you guess wrong, you’ve found the exact place where your picture differs from the machine’s. Say, “Interesting! Why?” Then look closer.",
+      "The guess is easy to skip, and it helps the most. When you guess right, you’ve tested what you know. When you guess wrong, you’ve found the exact place where your picture differs from the machine’s. Say, “Interesting! Why?” Then look closer.",
       "Three small habits make this safe:",
       {
        "list": [
@@ -2162,7 +2162,7 @@ ICA.addUnit({
       {
        "lead": "In the lesson on code, there was a loop with four steps. Can you say them? The first one is easy to skip."
       },
-      "*Guess, change one thing, run, compare.* Today you’ll use a cousin of that loop. This time the machine is you, and it’s far more interesting.",
+      "*Guess, change one thing, run, compare.* Today you’ll use a loop that’s a lot like it. This time the machine is you, and it’s far more interesting.",
       "You know a great deal with your body already. You can sign your name, open a difficult jar or carry a sleeping child up the stairs. You’d have trouble writing down *how*. That’s what this kind of learning is like. The knowledge is in the doing."
      ]
     },
@@ -2301,7 +2301,7 @@ ICA.addUnit({
          "A better move"
         ],
         [
-         "Watching video after video, with idle hands",
+         "Watching video after video, without moving your hands",
          "Watch a few times, try it, and then watch again"
         ],
         [
@@ -2327,7 +2327,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**In a first aid class:** the trainer shows, and then you do it on a doll. That’s why there’s a doll.",
+        "**In a first aid class:** the trainer shows, and then you do it on a doll. The doll is there so that you can practice.",
         "**At the hairdresser’s school:** students practice on a practice head before they meet a customer.",
         "**In your kitchen:** you learned to fold a dumpling, a samosa or an empanada by watching somebody’s hands."
        ]
@@ -2632,7 +2632,7 @@ ICA.addUnit({
         "**What practice comes close to that test?** Listening to short speech, and answering aloud."
        ]
       },
-      "It’s a rule of thumb. Somebody who only reads about swimming gets good at reading about swimming.",
+      "It’s a simple general rule. Somebody who only reads about swimming gets good at reading about swimming.",
       "Then add two helpers that suit nearly every goal: **recall** (try before you look) and **spreading it out** (come back on other days). Those two have the strongest research behind them."
      ]
     },
@@ -2758,7 +2758,7 @@ ICA.addUnit({
          "Kenji",
          "A child talks, and he answers",
          "Family phrases, short clips, speaking aloud",
-         "He needs ears and mouth more than grammar tables"
+         "He needs listening and speaking more than grammar tables"
         ],
         [
          "Lucía",
@@ -2846,7 +2846,7 @@ ICA.addUnit({
       {
        "h": "One next step"
       },
-      "If you have no goal yet, choose one that you can hold in your hand. Open **Everyday Life**, Unit 11, Lesson 3: *Slip knot, chain and your first rows*. A hook, some yarn, and *watch, do, compare*. By the end, you’ll have made something.",
+      "If you have no goal yet, choose one where you make something that you can hold. Open **Everyday Life**, Unit 11, Lesson 3: *Slip knot, chain and your first rows*. A hook, some yarn, and *watch, do, compare*. By the end, you’ll have made something.",
       "There’s a short version of this lesson in {{study-match-method}}.",
       {
        "h": "Key terms"
@@ -2864,7 +2864,7 @@ ICA.addUnit({
      "id": "s1u6-l6-x1",
      "after": 0,
      "type": "match",
-     "q": "A mixed one, from the whole unit. Match each learner’s sentence with the method that they’re using.",
+     "q": "A mixed question, from the whole unit. Match each learner’s sentence with the method that they’re using.",
      "pairs": [
       [
        "“I’ve covered the last two steps.”",
@@ -3003,7 +3003,7 @@ ICA.addUnit({
        "why": "With more names, Mei would have a longer list and the same problem."
       },
       {
-       "t": "Talent, because some people have an ear for birds",
+       "t": "Talent, because some people are born good at it",
        "why": "Mei can’t know whether she has talent, because she never practiced with sounds."
       },
       {
@@ -3305,7 +3305,7 @@ ICA.addUnit({
     ],
     "pro": [
      "**What research supports.** A large review by John Dunlosky and others (2013) rated ten methods. Practice testing and spreading practice out came out highest. Asking why, self-explanation and mixing were rated moderate. Rereading, highlighting and summarizing were rated low, partly because the evidence was limited or uneven.",
-     "**What it doesn’t tell you.** Such ratings come mostly from students and school-like tasks. They say little about pottery or singing. For those, “practice close to the real test” is a sensible rule of thumb, not a law.",
+     "**What it doesn’t tell you.** Such ratings come mostly from students and school-like tasks. They say little about pottery or singing. For those, “practice close to the real test” is a sensible general rule, not a law.",
      "**Not the same as learning styles.** Here the *task* chooses the method: what you want to do, and how it will be tested. The idea that a person has one fixed “type”, and learns better when teaching matches it, isn’t supported by good evidence.",
      "**Check it on yourself.** Test yourself after a few days without practice. A method that felt slow may turn out to be the one that worked."
     ]
@@ -3728,7 +3728,7 @@ ICA.addUnit({
    "id": "s1u6-q15",
    "lesson": "s1u6-l3",
    "level": 2,
-   "q": "Priya has read a chapter about volcanoes. Which next step gives her the most?",
+   "q": "Priya has read a chapter about volcanoes. Which next step helps her the most?",
    "options": [
     {
      "t": "Draw a map with the book closed, and then repair it",

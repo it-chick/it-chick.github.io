@@ -454,7 +454,7 @@ ICA.addUnit({
       ]},
       "While you drag, a small label next to the pointer says “Move to Documents” or “Copy to USB drive”. On a Mac, a green plus sign means copy. It tells you what will happen before you let go.",
       "Made a mistake? Press [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]]) right away in File Explorer or Finder. It undoes the last move, rename or delete. Phone file apps usually show an **Undo** button for a few seconds instead.",
-      {warn:"Copying files to a USB stick and then deleting them from the computer leaves only one copy, on the stick, the easiest thing you own to lose. It is not a backup unless two copies remain (Lesson 9)."},
+      {warn:"Copying files to a USB stick and then deleting them from the computer leaves only one copy, on the stick, which is very easy to lose. It is not a backup unless two copies remain (Lesson 9)."},
       {h:"Your turn 2 · needs a computer"},
       "Watch the label. In your `practice` folder on the computer (make one in **Documents** if you only made it on your phone), make a second folder called `test`. Drag `hello.txt` (or any file) onto `test`, but **don’t let go** yet. Read the label. Let go, then press [[kbd:Ctrl]] + [[kbd:Z]] (Mac: [[kbd:Cmd]] + [[kbd:Z]]).",
       "**What you should see:** the label says **Move to test** (Mac: no plus sign). After you let go, the file is only inside `test`. After undo, it is back where it was. Now try again holding [[kbd:Ctrl]] (Mac: [[kbd:Option]]): the label changes to **Copy**."
@@ -564,7 +564,7 @@ ICA.addUnit({
       "**Check:** the name starts with four digits for the year, then the month and day with leading zeros, and still ends in `.png` (or `.jpg`)."
     ]},
     {h:"Versions: numbers with leading zeros, not “final”", body:[
-      "“Final” is a promise that the future rarely keeps. Instead, number your versions: `v01`, `v02`, `v03`. When one version is the agreed one, record that somewhere other than the name: a note in the document, a folder called `sent`, or a copy such as `2026-05-30_grant-application_v07_sent.pdf`.",
+      "A file named “final” rarely stays final. Instead, number your versions: `v01`, `v02`, `v03`. When one version is the agreed one, record that somewhere other than the name: a note in the document, a folder called `sent`, or a copy such as `2026-05-30_grant-application_v07_sent.pdf`.",
       "Why the leading zero? Many programs sort names **character by character**, like a dictionary. They compare `v1` and `v10` one character at a time: `v`, then `1`, then `0` against nothing. So the list comes out as `v1, v10, v11, v2, v3`. With zero-padding (`v01, v02 … v10`), every program sorts correctly.",
       {ex:"Character by character:  plan_v1  plan_v10  plan_v11  plan_v2  plan_v3\nWith leading zeros:      plan_v01  plan_v02  plan_v03  plan_v10  plan_v11", label:"Example", mono:true},
       "Windows File Explorer and Mac Finder are clever: they sort numbers inside names by value, so `v2` comes before `v10` there. But websites, cloud upload lists, zip listings and many phone apps don’t. Pad with zeros, and the order is right everywhere. Use enough digits for the biggest number you expect: two digits reach 99, three reach 999.",
@@ -675,7 +675,7 @@ ICA.addUnit({
    goals:["Find out which cloud storage you already use, and how full it is","Explain how sync keeps copies identical, including deletions","Free space on a phone or computer without deleting the cloud copy","Recognize and fix a sync conflict"],
    learn:[
     {h:"Which cloud do you already have?", body:[
-      {lead:"“The cloud” sounds weightless. It is buildings full of computers."},
+      {lead:"“The cloud” sounds like something light, up in the sky. It is buildings full of computers."},
       "When you save a file to [[cloud-storage]], it travels over the internet to a company’s **data centers**: large buildings of servers with their own power, cooling and guards. The company keeps several copies on different machines, so one broken disk doesn’t lose your file. A fair short definition: the [[cloud]] is **someone else’s computers, which you use through the internet**.",
       "Most people already have a cloud account through their phone or computer:",
       {table:[
@@ -800,7 +800,7 @@ ICA.addUnit({
       {"fig":"<svg viewBox=\"0 0 340 262\"><defs><marker id=\"t1u2-l10-mk\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path class=\"d-inkf\" d=\"M0,0 L10,5 L0,10 z\"/></marker></defs><rect class=\"d-gold\" x=\"110\" y=\"12\" width=\"120\" height=\"50\" rx=\"10\" stroke-width=\"2\"/><text x=\"170\" y=\"42\" text-anchor=\"middle\">Your file</text><path class=\"d-ink\" d=\"M140,64 L84,104\" stroke-width=\"2\" marker-end=\"url(#t1u2-l10-mk)\"/><path class=\"d-ink\" d=\"M200,64 L256,104\" stroke-width=\"2\" marker-end=\"url(#t1u2-l10-mk)\"/><rect class=\"d-sage\" x=\"8\" y=\"108\" width=\"152\" height=\"98\" rx=\"10\" stroke-width=\"2\"/><text x=\"84\" y=\"132\" text-anchor=\"middle\">Invite</text><text class=\"s\" x=\"84\" y=\"154\" text-anchor=\"middle\">Only the people</text><text class=\"s\" x=\"84\" y=\"172\" text-anchor=\"middle\">you added,</text><text class=\"s\" x=\"84\" y=\"190\" text-anchor=\"middle\">after signing in</text><rect class=\"d-rose\" x=\"180\" y=\"108\" width=\"152\" height=\"98\" rx=\"10\" stroke-width=\"2\"/><text x=\"256\" y=\"132\" text-anchor=\"middle\">Anyone link</text><text class=\"s\" x=\"256\" y=\"154\" text-anchor=\"middle\">Anyone who has</text><text class=\"s\" x=\"256\" y=\"172\" text-anchor=\"middle\">the link, even if</text><text class=\"s\" x=\"256\" y=\"190\" text-anchor=\"middle\">it was forwarded</text><text class=\"s\" x=\"170\" y=\"232\" text-anchor=\"middle\">Then choose what they can do:</text><text class=\"s\" x=\"170\" y=\"250\" text-anchor=\"middle\">view, comment or edit.</text></svg>","alt":"Diagram: your file at the top, with two arrows. Left: Invite, which lets in only the people you added, after they sign in. Right: Anyone link, which lets in anyone who has the link, even if it was forwarded. Below: then choose what they can do: view, comment or edit.","cap":"Two ways in. An invitation names the people; an anyone-link works for whoever holds it."},
       {key:"An “Anyone with the link” link works like a house key: whoever holds it can get in, without signing in and without you knowing who they are."},
       {h:"A link or an attachment?"},
-      "An email attachment sends a **copy**. Big files may not fit: many email services limit attachments to about 20 to 25 MB. A sharing link sends no copy, just the way in. So a link suits big photo or video sets, and files that people will keep updating. An attachment suits a small finished file, such as a PDF form."
+      "An email attachment sends a **copy**. Big files may not fit: many email services limit attachments to about 20 to 25 MB. A sharing link sends no copy, only a way to open the file. So a link suits big photo or video sets, and files that people will keep updating. An attachment suits a small finished file, such as a PDF form."
     ]},
     {h:"Permissions: view, comment, edit", body:[
       "[[permissions]] say what each person may do. The names differ a little between services, but the three levels are the same idea:",
@@ -810,7 +810,7 @@ ICA.addUnit({
         ["Commenter (Can review)","Read and add comments or suggestions","Feedback while you keep control"],
         ["Editor (Can edit)","Change and delete content; in Google Drive, also reshare","Real co-authors"]
       ]},
-      "Give the **lowest level that does the job**. In Google Drive, editors can also share the file with others and change its settings, unless the owner turns that off. So “edit” hands over more than people expect.",
+      "Give the **lowest level that does the job**. In Google Drive, editors can also share the file with others and change its settings, unless the owner turns that off. So “edit” gives away more power than people expect.",
       {ex:"Sione’s sports club budget needs feedback from five committee members, but only the treasurer should change it.\nHe invites the five by email as Commenters.\nHe invites the treasurer as Editor.\nHe doesn’t post an “Anyone with the link can edit” link in the club’s group chat.", label:"Example"},
       {h:"Your turn 1"},
       "Share one harmless file (for example, a screenshot from `practice`, uploaded to your cloud) with your second email address, as a **Viewer**.",
@@ -1035,11 +1035,11 @@ ICA.addUnit({
         ["Mac","[[time-machine|Time Machine]], to an external drive","System Settings → General → Time Machine"],
         ["Chromebook","No built-in drive backup; keep files in Google Drive, and copy **My files** to a drive","Files app"]
       ]},
-      "Windows Backup works by sync to OneDrive, and the free 5 GB fills quickly. Treat it as the off-site copy, not the only one.",
+      "Windows Backup works by syncing to OneDrive, and the free 5 GB fills quickly. Treat it as the off-site copy, not the only one.",
       {list:[
         "**Unplug the drive when the backup is finished.** The NCSC warns that ransomware can spread to attached drives. A drive that isn’t connected can’t be infected.",
         "**Eject before unplugging**, so nothing is half-written. Windows: right-click the drive in File Explorer → **Eject**. Mac: the eject button next to the drive in Finder. Chromebook: **Eject** in Files.",
-        "**Encrypt it if it holds personal data.** Time Machine offers [[encryption]] when you add the drive. A lost unencrypted drive is a lost copy of your life.",
+        "**Encrypt it if it holds personal data.** Time Machine offers [[encryption]] when you add the drive. If you lose a drive that isn’t encrypted, whoever finds it has a copy of your private life.",
         "**No drive?** Use a USB stick for your most important folder only, or copy it to a second cloud service. It is far better than nothing."
       ]},
       {tip:"The first computer backup can take hours. Start it in the evening and leave the computer on, plugged in, overnight."}
@@ -1228,7 +1228,7 @@ ICA.addUnit({
      pro:[
       "Extensions are a convention, not a guarantee. Systems also identify files by content: many formats begin with a **magic number** (PDF starts with `%PDF`, PNG with the bytes `89 50 4E 47`, ZIP-based formats with `PK`). That’s why `.docx`, `.xlsx`, `.pptx`, `.odt` and `.epub` files are all zip containers inside. Rename a `.docx` to `.zip` and you can browse its XML parts (do it on a copy).",
       "macOS also tracks types with Uniform Type Identifiers and can hide an extension per file (Get Info → **Hide extension**), so two files can look identical while one shows its real extension and one doesn’t. The Finder-wide **Show all filename extensions** overrides this.",
-      "Security tooling inspects content as well as the extension, but users remain the last line: the double-extension trick, Unicode right-to-left override characters (an invisible character that reverses the text after it, so a name really ending in `.exe` can appear to end in `.pdf`), and icons copied from document apps are all used to disguise executables. Showing extensions everywhere and checking a file’s **Type** column in Details view are cheap, effective habits.",
+      "Security tooling inspects content as well as the extension, but users are still the last line of defense: the double-extension trick, Unicode right-to-left override characters (an invisible character that reverses the text after it, so a name really ending in `.exe` can appear to end in `.pdf`), and icons copied from document apps are all used to disguise executables. Showing extensions everywhere and checking a file’s **Type** column in Details view are cheap, effective habits.",
       "Web servers send a MIME type (`application/pdf`, `image/png`) that browsers use instead of the extension; mismatches explain some “downloaded file won’t open” cases.",
       "Default-app associations can be changed by software you install, which is why a PDF might suddenly open in a different app after an update. In managed workplaces, administrators set these associations centrally. On phones, the share sheet and “Open in” menus play the same role, routing a file to apps that declare they handle its type."
      ]},
@@ -1328,7 +1328,7 @@ ICA.addUnit({
       {h:"Shortcuts"},
       "A [[shortcut]] (Mac: alias) points to a file elsewhere. Deleting it doesn’t delete the file; copying it to a USB stick copies only the pointer.",
       "Windows forbids `\\ / : * ? \" < > |` in names. Mac Finder forbids the colon. Keep names free of these everywhere for safety.",
-      "Searching beats remembering: File Explorer’s search box, Spotlight on a Mac ([[kbd:Cmd]] + [[kbd:Space]]) and the Launcher on ChromeOS find files by name and often by words inside them. Sorting a folder by **Date modified** finds what you worked on recently."
+      "Searching is easier than remembering: File Explorer’s search box, Spotlight on a Mac ([[kbd:Cmd]] + [[kbd:Space]]) and the Launcher on ChromeOS find files by name and often by words inside them. Sorting a folder by **Date modified** finds what you worked on recently."
      ],
      pro:[
       "**Absolute** paths start at the root (`/Users/amara/…`, `C:\\Users\\…`); **relative** paths start from the current folder (`../data/raw.csv`, where `..` means the parent). Relative paths make project folders portable, which is why research projects keep code and data under one top folder.",
@@ -1406,7 +1406,7 @@ ICA.addUnit({
       "Design names to be **parseable**: if every name is `date_project_content_version.ext`, a script (or a spreadsheet formula) can split on underscores into columns. That’s why guides reserve underscores as field separators and use hyphens inside fields. Keep fields in a fixed order and define controlled vocabularies (site codes, sample types) in the README.",
       "Separate **identity** from **status**: a name should say what a file is, not whether it’s approved. Track status through folders (`working/`, `submitted/`), version history, or a log. For collaborative work, a version-control system (such as Git, for code and text) or the version history in cloud editors records who changed what, which file names never can.",
       "Edge cases: avoid leading dots (hidden on Mac and Linux), trailing spaces or dots (Windows strips them), reserved Windows names (`CON`, `PRN`, `AUX`, `NUL`, `COM1`…) and names differing only by case (collide on Windows and Mac). Non-ASCII characters can be stored in different Unicode normalization forms on different systems, so `café` may not match `café` after syncing between Mac and Linux.",
-      "For photos and scanned records, camera names (`IMG_4821`) are unique-ish but meaningless; batch-rename tools (built into Finder, PowerToys on Windows, photo managers) can prefix ISO dates taken from metadata.",
+      "For photos and scanned records, camera names (`IMG_4821`) are mostly unique but meaningless; batch-rename tools (built into Finder, PowerToys on Windows, photo managers) can prefix ISO dates taken from metadata.",
       "For large collections, consider a short code list in the README (site codes, people’s initials, sample types) and validate names automatically: a simple pattern such as `^\\d{4}-\\d{2}-\\d{2}_[a-z0-9-]+_[a-z0-9-]+_v\\d{2}\\.[a-z]+$` can flag names that break the convention before they spread."
      ]},
     related:["folders-paths","version-history","files"], read:[{book:"wss", where:"Chapter 2, Section 2.2 “Files and Folders” — “Best Practices in Using and Organizing Folders and Files”"}],
@@ -1495,7 +1495,7 @@ ICA.addUnit({
       "Technically, these use OS-level placeholder frameworks: Windows Cloud Files API (cfapi) and macOS File Provider. Placeholders carry metadata (size, dates) so apps and search can see them; reading the data triggers a **hydration** download. Some apps (backup tools, antivirus, indexers) can trigger mass hydration unintentionally, filling the disk.",
       "Backup implications: a local backup tool (File History, Time Machine) can only back up what’s physically present. Time Machine and others may skip online-only files or back up only placeholders, so files that exist only in the cloud are protected only by the cloud provider. If you rely on local backups for 3-2-1, pin important folders as always available and check that your backup tool really includes them, since some tools exclude cloud-sync folders entirely.",
       "Streaming modes also depend on the sync app running; Google notes streamed files are only accessible while Drive for desktop is running. Enterprise admins can enforce files-on-demand or set storage-sense policies that dehydrate files not opened for a set number of days.",
-      "When migrating to a new computer, remember that online-only files aren’t on the old machine’s disk: copying the old disk won’t carry them, but they don’t need carrying: signing in to the sync app on the new machine restores the placeholders. Conversely, files outside the sync root are not in the cloud and must be moved deliberately.",
+      "When migrating to a new computer, remember that online-only files aren’t on the old machine’s disk: copying the old disk won’t carry them, but that’s fine. Signing in to the sync app on the new machine restores the placeholders. Conversely, files outside the sync root are not in the cloud and must be moved deliberately.",
       "If disk space suddenly fills after installing a new tool, check whether it read every file in a synced folder and so downloaded them all."
      ]},
     related:["sync","cloud-storage","backup"],

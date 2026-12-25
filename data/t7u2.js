@@ -5,7 +5,7 @@ ICA.addUnit({
  n:2,
  title:"Who runs the internet?",
  icon:"🕸️",
- blurb:"No one owns the internet, and yet it works every day. Meet the engineers who agree by humming, the companies and countries that pay for cables, and the judges who test a shutdown. You’ll hear both sides of the big disputes: who pays, who may block, and if the net is splitting. At the end, you help four countries and a company agree on one rule.",
+ blurb:"No one owns the internet, and yet it works every day. Meet the engineers who agree by humming, the companies and countries that pay for cables, and the judges who check if a shutdown is legal. You’ll hear both sides of the big disputes: who pays, who may block, and if the net is splitting. At the end, you help four countries and a company agree on one rule.",
  goals:[
   "Say who looks after standards, names, cables and content, and whom to ask when something goes wrong",
   "Explain peering, open standards and net neutrality in plain words",
@@ -662,8 +662,8 @@ ICA.addUnit({
         ["Each country can set conditions before a cable comes ashore", "A poor country has little power to say no to the only offer"]
        ]
       },
-      "What could change a careful person’s mind? Prices before and after a cable arrives. A list of who may buy capacity, and for how much. How often small places are connected. You can look for such figures. The words “good” and “bad” come after them.",
-      "And a country isn’t helpless. A cable needs permits, land for a station, and rules about who may connect to it. **Small print at the beach can matter more than the thousands of kilometers behind it.**"
+      "What could change a careful person’s mind? Prices before and after a cable arrives. A list of who may buy capacity, and for how much. How often small places are connected. You can look for such figures. Only then should you call it “good” or “bad”.",
+      "And a country isn’t helpless. A cable needs permits, land for a station, and rules about who may connect to it. **The rules for bringing a cable ashore can matter more than the thousands of kilometers of cable in the sea.**"
      ]
     },
     {
@@ -896,7 +896,7 @@ ICA.addUnit({
       "**OSI** (Open Systems Interconnection) began in 1977 and 1978 at the International Organization for Standardization. Experts from 10 countries came to its first large meeting. The idea was generous: everyone affected should help to write the rules. In 1988, the US government told its agencies to ask for OSI in the computers they bought after August 1990. European governments supported it too.",
       "**TCP/IP** came from research paid for by the US Defense Department. On January 1, 1983, the ARPANET, an early network of US universities and research centers, had to change to it. The same money helped to put TCP/IP into a popular university version of the Unix system.",
       "Andrew Russell, a historian of technology, describes what happened next. In OSI’s meetings, computer makers and phone companies fought for different designs. To keep the peace, the committees added options for both, and the standard became large and slow. Its paper documents had to be bought. TCP/IP was simpler, its documents were free, and it was **already running**. In 1989, a speaker asked, “Is OSI Too Late?” By the middle of the 1990s, the question had been answered.",
-      "Russell warns against an easy moral. OSI was open to more groups than TCP/IP was, and this openness slowed it down. TCP/IP wasn’t simply “the people’s choice” either: it had years of military money behind it. OSI also left something useful. Its seven layers are still in many textbooks."
+      "Russell warns against drawing a simple lesson from this. OSI was open to more groups than TCP/IP was, and this openness slowed it down. TCP/IP wasn’t simply “the people’s choice” either: it had years of military money behind it. OSI also left something useful. Its seven layers are still in many textbooks."
      ]
     },
     {
@@ -1316,7 +1316,7 @@ ICA.addUnit({
        ]
       },
       "The European Union is discussing a similar question. In January 2026, the European Commission proposed a new telecom law, the Digital Networks Act. As of December 2026, the European Parliament and the member states are still working on it. The Commission suggested voluntary talks for such disputes. A draft report in the Parliament goes further: companies that send at least 2 percent of the traffic at the busiest times would have to negotiate, and a regulator would decide if they can’t agree. Large telecom companies have asked for rules of this kind for years. Critics, among them the Internet Society, call it a fee by another name.",
-      "What evidence could move a fair person? The real cost of carrying more video on a network that is already built. Prices and quality in South Korea compared with similar countries. And what networks do with extra money."
+      "What evidence could change a fair person’s mind? The real cost of carrying more video on a network that is already built. Prices and quality in South Korea compared with similar countries. And what networks do with extra money."
      ]
     },
     {
@@ -1561,7 +1561,7 @@ ICA.addUnit({
      ]
     },
     {
-     h:"Four things a state can do, and one loaded word",
+     h:"Four things a state can do, and one word that carries a judgment",
      body:[
       {
        table:[
@@ -1596,7 +1596,7 @@ ICA.addUnit({
         "**Nepal’s** government said that the 26 platforms hadn’t registered as the law demanded. Large protests followed, against the block and also against corruption. At least 19 people were killed on September 8, and more in the days after. The block was lifted within days."
        ]
       },
-      "Now the two sides, each at its best.",
+      "Now the two sides, each in its strongest form.",
       {
        table:[
         ["“Sometimes a state must do this”", "“A shutdown is the wrong tool”"],
@@ -1893,7 +1893,7 @@ ICA.addUnit({
     {
      h:"Same cables, different screens",
      body:[
-      {lead:"In 2026, people in three places saw three different edges of the internet."},
+      {lead:"In 2026, people in three places saw three different limits on the internet."},
       "**Russia.** In February, the messaging service WhatsApp was blocked after months of slowing and warnings. The regulator said that foreign messengers didn’t follow Russian law and were used for fraud. The company said that the state wanted to push people to a messenger under its control.",
       "**Iran.** In January, during protests, the country was cut off from the world for weeks, while some services inside it still worked. A second cut lasted for months. It began to end in late May, and many social media platforms stayed blocked.",
       "**China.** Many large foreign platforms have been blocked for years, and Chinese ones serve about a billion people. The government’s white paper of 2022 says that each state should choose its own way to manage the net, without interference. It calls for a “community with a shared future in cyberspace”.",
@@ -1991,7 +1991,7 @@ ICA.addUnit({
      body:[
       {
        table:[
-        ["Part", "What remains", "Who stopped the others"],
+        ["Part", "What remains", "Who ruled out the other options"],
         ["Reason", "Danger to lives or vital services, in a law", "D stops “any reason”. B stops “never”"],
         ["Time", "72 hours, then an independent decision", "D stops “no limit” and also “as long as”, which has no fixed end"],
         ["Warning", "Within 2 hours after the cut", "A stops “none”. B stops “a day before”"],
@@ -2003,7 +2003,7 @@ ICA.addUnit({
        ex:"A country may cut its international connection only when lives or vital services are in danger, and only under a public law. The cut ends after 72 hours unless an independent body decides again. Neighbors are told within 2 hours. The order comes in writing from one named office. A shared fund pays for training and repairs in countries that need it.",
        label:"Model rule"
       },
-      "Nobody got everything. B accepted a clock. A accepted a warning that comes after the event. C got its fund, but the rule doesn’t say that it will have a voice in later decisions. D accepted that cuts are possible at all. This is also the weak point: people who want no shutdowns ever would say that the rule makes them look normal. People in B would say that 72 hours can be too short. **A deal isn’t proof of what is right. It shows what these five can live with.**",
+      "Nobody got everything. B accepted a time limit. A accepted a warning that comes after the event. C got its fund, but the rule doesn’t say that it will have a voice in later decisions. D accepted that cuts are possible at all. This is also the weak point: people who want no shutdowns ever would say that the rule makes them look normal. People in B would say that 72 hours can be too short. **A deal isn’t proof of what is right. It shows what these five can live with.**",
       "Who was missing at the table? Ordinary users, for example, and small companies. Would the rule look different with them?"
      ]
     },
@@ -2143,7 +2143,7 @@ ICA.addUnit({
      type:"explain",
      q:"You represent country B or country D. Tell people at home, in a fair way, what you won and what you gave up.",
      size:"4–6 sentences",
-     model:"I speak for B. We can still act at once when lives are in danger, and nobody can forbid that. In return, we accept a clock. After 72 hours, an independent body must decide again, and we tell our neighbors within two hours. Some of you wanted a free hand. But other countries can now trust our word, and they must follow the same rule if they cut us off.",
+     model:"I speak for B. We can still act at once when lives are in danger, and nobody can forbid that. In return, we accept a time limit. After 72 hours, an independent body must decide again, and we tell our neighbors within two hours. Some of you wanted us to act without any limits. But other countries can now trust our word, and they must follow the same rule if they cut us off.",
      points:["Names one gain", "Names one thing that was given up", "Gives a reason for the trade", "Speaks about the other sides with respect"]
     }
    ],
@@ -2864,7 +2864,7 @@ ICA.addUnit({
      {h:"When the law chooses"},
      "The European Union made USB-C the common charging port for phones and many small devices sold since December 28, 2024. For: less waste and equal conditions. Against: the risk that a law slows down the next idea. To judge it, compare waste, prices and the arrival of new technology before and after, and with other regions.",
      {h:"Openness has costs"},
-     "Andrew Russell’s history of OSI shows that inviting everyone can make a process slow. A smaller group is faster and may leave people out. There is no process without this trade."
+     "Andrew Russell’s history of OSI shows that inviting everyone can make a process slow. A smaller group is faster and may leave people out. Every process has to make this trade-off."
     ]
    },
    related:["web-standards", "software-licenses", "it-open-source-care", "tas-names-and-standards"],

@@ -2135,7 +2135,7 @@ ICA.addUnit({
         ["Any terminal", "[[kbd:Ctrl]] + [[kbd:C]]", "Stops a script that is still running"]
        ]
       },
-      "Two things trip people up:",
+      "Two things often confuse people:",
       {
        list:[
         "`python3 tidy.py` must be typed in the **terminal**, not at Python’s `>>>` prompt (the [[repl|REPL]]). If you see `>>>`, type `exit()` first.",
@@ -3107,7 +3107,7 @@ ICA.addUnit({
       {
        list:[
         "**Check it’s the same problem**: same error type, similar code. A different cause can produce a similar message.",
-        "**Check the date and version.** Answers written for Python 2 (gone since 2020) give themselves away with `print \"hello\"` without parentheses or `raw_input()`. Newer answers lower down a page are sometimes better than the top one.",
+        "**Check the date and version.** Answers written for Python 2 (gone since 2020) are easy to spot: they use `print \"hello\"` without parentheses or `raw_input()`. Newer answers lower down a page are sometimes better than the top one.",
         "**Understand before pasting.** If you can’t explain what a line does, you can’t tell whether it’s safe. Never run commands you don’t understand, especially ones that delete, install or need administrator rights."
        ]
       }
@@ -3190,7 +3190,7 @@ ICA.addUnit({
        pylab:"pl-hello",
        cap:"Stops with `TypeError: unsupported operand type(s) for +=: 'int' and 'str'` on line 15."
       },
-      "Now make the smallest program that still shows the same error. Delete everything that isn’t needed and run again after each deletion: the file, the function, the CSV reading. Aim for two lines. Expected, with something like this:",
+      "Now make the smallest program that still shows the same error. Delete everything that isn’t needed and run again after each deletion: the file, the function, the CSV reading. Aim for two lines. You should end up with something like this:",
       {
        code:"count = 0\ncount += \"2\"",
        lang:"py",
@@ -3204,7 +3204,7 @@ ICA.addUnit({
     {
      h:"AI assistants: help without handing over your thinking",
      body:[
-      "AI chat assistants and coding tools ({{ai-coding-tools|Unit 11}}) can be very good at explaining an error message in plain words. They can suggest where to look, or describe what an unfamiliar line does. MIT’s Missing Semester calls them “surprisingly useful debugging assistants”. In the same breath, it warns that they “can hallucinate plausible-sounding but wrong explanations”. Use them in a way that keeps you learning:",
+      "AI chat assistants and coding tools ({{ai-coding-tools|Unit 11}}) can be very good at explaining an error message in plain words. They can suggest where to look, or describe what an unfamiliar line does. MIT’s Missing Semester calls them “surprisingly useful debugging assistants”. But it also warns that they “can hallucinate plausible-sounding but wrong explanations”. Use them in a way that keeps you learning:",
       {
        ol:[
         "**Guess first.** Read the error and decide what you think it means before you ask. Then compare.",
@@ -3691,7 +3691,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Default encoding.** Without `encoding=`, Python versions before 3.15 use the locale’s preferred encoding, which on many Windows systems is a legacy code page such as cp1252. Python 3.15 (released October 2026; PEP 686) makes UTF-8 mode the default, but code that runs on older versions should still pass `encoding=\"utf-8\"` (or `encoding=\"locale\"` when you really want the system’s). Setting the environment variable `PYTHONWARNDEFAULTENCODING=1` makes Python warn about calls that leave it out.",
-      "**Errors handling.** `errors=\"replace\"` swaps undecodable bytes for a replacement character instead of failing; useful for skimming messy files, dangerous for data you will save back.",
+      "**Handling errors.** `errors=\"replace\"` swaps undecodable bytes for a replacement character instead of failing; useful for skimming messy files, dangerous for data you will save back.",
       "**Text vs binary.** Text mode decodes bytes to `str` and translates line endings: on reading, `\\r\\n` and `\\r` become `\\n` (universal newlines); on writing, `\\n` becomes the platform’s line separator. Binary mode (`\"rb\"`, `\"wb\"`) gives raw `bytes` with no decoding or translation, which is what images, PDFs and other non-text files need. The `csv` module wants `newline=\"\"` so that it can manage line endings itself.",
       "**Atomic replacement.** `\"w\"` truncates first, so a crash mid-write leaves a half-written file. For important files, write to a temporary file in the same folder, then `Path.replace()` it onto the real name. On the same file system, readers then see either the old file or the new one, never half of one (Python’s documentation promises this on POSIX systems such as macOS and Linux).",
       "**Large files.** Iterating `for line in f` reads a line at a time, so memory stays small however big the file is; `f.read()` loads everything at once.",
@@ -4037,7 +4037,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Search operators.** Quotes force an exact phrase; a minus sign excludes a word; `site:docs.python.org` limits results to one site. Searching an issue tracker (for example a library’s GitHub issues) finds bugs in the library itself, often with workarounds.",
-      "**Version archaeology.** “Changed in version” and “Deprecated since version” notes explain answers that worked once. The “What’s New in Python” pages list behavior changes per release, such as UTF-8 becoming the default encoding in 3.15.",
+      "**Version history.** “Changed in version” and “Deprecated since version” notes explain answers that worked once. The “What’s New in Python” pages list behavior changes per release, such as UTF-8 becoming the default encoding in 3.15.",
       "**Question etiquette.** Forums expect you to show prior effort, use a descriptive title, format code as code, and follow up with the solution if you find it yourself. Respect that answers come from volunteers.",
       "**AI and confidentiality.** Consumer AI services may retain prompts and use them to improve models depending on settings and plan; organizations often restrict which tools may see their code. Secrets pasted anywhere should be treated as exposed: revoke and replace them.",
       "**Supply-chain risk.** Package names suggested by AI can be invented; attackers register such names (sometimes called slopsquatting). Verify the publisher, project page, download history and source repository before `pip install`.",
@@ -5307,7 +5307,7 @@ ICA.addUnit({
       why:"You choose the line yourself. Click next to a line number, or write `breakpoint()` in the code."
      },
      {t:"The line where the program crashed", why:"The traceback shows you where the program crashed. A breakpoint is a place where you choose to pause."},
-     {t:"A line that the debugger skips over each time the program runs in it", why:"The line still runs. It runs after the pause, when you step or continue."},
+     {t:"A line that the debugger skips over each time the program runs", why:"The line still runs. It runs after the pause, when you step or continue."},
      {t:"The last line of a program", why:"You can put a breakpoint on any line you choose."}
     ]
    },

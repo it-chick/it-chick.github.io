@@ -149,7 +149,7 @@ ICA.addUnit({
           why:"The rule may not require a label here, but people rely on the table, and its data is from last year."
         },
         {t:"Label the whole page as written by AI", why:"You wrote the page yourself, so this label would be false."},
-        {t:"Say nothing, because “mostly” isn’t met", why:"Even if no label is needed, the team should know that nobody has checked the table."},
+        {t:"Say nothing, because AI didn’t write most of it", why:"Even if no label is needed, the team should know that nobody has checked the table."},
         {t:"Delete the policy, because it is unclear", why:"When a rule is unclear, you can ask about it and help to improve it."}
       ]
     },
@@ -279,7 +279,7 @@ ICA.addUnit({
               ex:"Write a text message to Mrs. Jovana Ilić, born 4 May 1961, telling her that her diabetes check on Tuesday at 9:40 is canceled because the doctor is ill.",
               label:"Example: the first request (don’t send this one)"
             },
-            "The message needs none of that. The name and the birth date identify a patient, and “diabetes check” says something about her health. So stop, and ask for the shape of the message instead.",
+            "The message needs none of that. The name and the birth date identify a patient, and “diabetes check” says something about her health. So stop, and ask for the message without those details.",
             {
               ex:"Write a short, kind text message from a clinic. An appointment is canceled because the doctor is ill. The patient should call to choose a new time. Use [NAME], [DAY] and [PHONE] where the details go. Two or three sentences, plain words.",
               label:"The request (safe)"
@@ -380,7 +380,7 @@ ICA.addUnit({
                 ["“I’ll delete the chat afterward.”", "Deleting helps, but copies may stay for some time"],
                 ["“The person will never know.”", "Ask if they would mind, not if they will find out"],
                 ["“I need to give all the details for a good answer.”", "Most writing help needs the situation, not the identity"],
-                ["“AI is too risky, so I’ll use nothing.”", "Plenty of work is green. Use the light, not fear"]
+                ["“AI is too risky, so I’ll use nothing.”", "Plenty of work is green. Let the traffic light decide, not fear"]
               ]
             }
           ]
@@ -667,7 +667,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"When the story is the name",
+          h:"When the story itself shows who it is",
           body:[
             "Imagine this sentence: “Our only driver who uses a wheelchair is getting divorced and wants fewer shifts.” Without a name, everyone who works with this driver still knows who it is.",
             "In a case like this, don’t describe the person at all. Turn the story into a **general question**, the kind that any workplace could ask.",
@@ -2111,7 +2111,7 @@ ICA.addUnit({
         {
           h:"When someone tells you",
           body:[
-            "The experiments have a message for readers and managers as well. If people lose trust each time they are open, they will stop being open. Your reaction is part of the rule.",
+            "The experiments have a message for readers and managers as well. If people lose trust each time they are open, they will stop being open. So the way you react matters too.",
             {
               list:[
                 "**Thank them, then ask about the check.** “Good to know. Which numbers did you compare?”",
@@ -2375,7 +2375,7 @@ ICA.addUnit({
         {
           h:"Too close to someone else",
           body:[
-            "AI tools learn patterns from a huge number of works. Usually the result is a new mixture. Sometimes it comes very close to a real text, picture or character, and the tool doesn’t warn you. You are the one who publishes it, so you are the one who will get the letter.",
+            "AI tools learn patterns from a huge number of works. Usually the result is a new mixture. Sometimes it comes very close to a real text, picture or character, and the tool doesn’t warn you. You are the one who publishes it, so you are the one who will get the complaint.",
             "Imagine that you are making a poster for a library.",
             {
               ex:"Write a short text for a poster. Our library is showing three old silent films on Friday at 7 p.m. Friendly and a little poetic.",
@@ -3270,7 +3270,7 @@ ICA.addUnit({
           "**Why well-meaning staff leak data.** In 2023, according to news reports, Samsung staff put confidential code into ChatGPT while they were doing ordinary work. Samsung then restricted generative AI on company devices for a time. Its own survey that April found that about 65% of the people who answered saw a security risk. Knowing about a risk and having a habit are different things.",
           "**Approval is about a pair.** A tool is approved **for a kind of information**. An assistant that is approved for public texts may still be wrong for health records. When you write a rule for a team, name both: “the office AI assistant, for texts without members’ details.”",
           "**On-device features.** Some features process text on the device itself. This lowers the risk, but the same app may also have cloud features. Check the maker’s page for the exact feature, because the name of the app isn’t enough.",
-          "**Shared responsibility.** In many countries, the organization answers for personal data that its staff handle. In 2024, the Dutch data protection authority warned that putting personal data into AI chatbots can lead to a data breach. This is why an employer may be strict about a paste that looks small to you.",
+          "**Shared responsibility.** In many countries, the organization is responsible for personal data that its staff handle. In 2024, the Dutch data protection authority warned that putting personal data into AI chatbots can lead to a data breach. This is why an employer may be strict about a paste that looks small to you.",
           "**For managers:** make the safe way easy. Give people an approved tool, five ready-made safe requests, and one name to contact. Thank the person who reports a mistake. If you punish the first report, there may be no second one."
         ]
       },

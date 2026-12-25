@@ -392,7 +392,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Absolute and relative risk ===================== */
   {id:"t3u1-l2", title:"Absolute and relative risk", minutes:85,
-   hook:{q:"Imagine this headline: a new pill “cuts the risk of a heart attack by 50%”. If 1,000 people like you took it for five years, how many fewer would have a heart attack?", options:["500","50","5","You can’t tell from the headline"], answer:3, reveal:"**You can’t tell.** “Cuts by 50%” is a relative change: it halves whatever the risk was. If 100 in 1,000 would have had a heart attack, that’s 50 fewer. If 10 in 1,000 would have, it’s 5 fewer. This lesson shows how to find the starting number and turn any relative claim into one you can weigh."},
+   hook:{q:"Imagine this headline: a new pill “cuts the risk of a heart attack by 50%”. If 1,000 people like you took it for five years, how many fewer would have a heart attack?", options:["500","50","5","You can’t tell from the headline"], answer:3, reveal:"**You can’t tell.** “Cuts by 50%” is a relative change: it halves whatever the risk was. If 100 in 1,000 would have had a heart attack, that’s 50 fewer. If 10 in 1,000 would have, it’s 5 fewer. This lesson shows how to find the starting number and turn any relative claim into one you can judge."},
    goals:[
      "Describe any change both as an absolute and as a relative change, and say when each is useful",
      "Write a risk as a natural frequency, with its group and time period",
@@ -465,8 +465,8 @@ ICA.addUnit({
     ]},
     {h:"Beyond health: relative claims everywhere", body:[
       {ex:"a) 30% more means × 1.30:  20 × 1.30 = 26 in 1,000\nb) 26 − 20 = 6 more people per 1,000, over ten years", label:"Answer to Your turn 3", mono:true},
-      "“Raises the risk by 30%” sounds alarming. “6 more people in 1,000 over ten years” lets Tomás weigh it.",
-      "The same two lenses apply to crime, money, the environment and business.",
+      "“Raises the risk by 30%” sounds alarming. “6 more people in 1,000 over ten years” lets Tomás judge it.",
+      "The same two ways of looking at a change work for crime, money, the environment and business.",
       {list:[
         "“**Burglaries halved!**” From 2 to 1 in a small village is a 50% fall and one fewer burglary. Ask for the counts.",
         "“**Profits up 400%**” could mean from 1,000 to 5,000. A large relative change in a small number is still a small number.",
@@ -542,7 +542,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Three kinds of average", body:[
-      {lead:"“Average” is a family name, not a single measure. Three members do most of the work."},
+      {lead:"“Average” is a name for a group of measures, not just one. Three of them are used the most."},
       {list:[
         "The [[mean-stat|mean]]: add up the values, then divide by how many there are.",
         "The [[median-stat|median]]: the middle value when the values are sorted from smallest to largest.",
@@ -806,7 +806,7 @@ ICA.addUnit({
       {v:19.4, tol:0.15, why:"You divided 19 by the 98 false positives. Divide it by all the positives instead: 19 + 98 = 117."},
       {v:90, tol:0.5, why:"90% is the specificity, the share of healthy people the test correctly clears. Without the base rate, it can’t tell you what a positive result means."}
     ]},
-    {id:"t3u1-l4-x7", after:3, type:"explain", q:"A screening test catches 90% of people with a condition and gives a false alarm to 5% of people without it. The condition affects 1 in 200 people with no symptoms. Explain to a friend why a positive result for such a person is still probably a false alarm.", hint:"Imagine 20,000 people and count both kinds of positive result.", model:"Picture 20,000 people. Only 1 in 200, so **100**, have the condition, and the test catches 90 of them. But 19,900 don’t have it, and 5% of them, **995** people, get a false alarm. That makes 1,085 positives, of whom only 90 really have it: about **8%**. The test is good, but healthy people far outnumber sick ones, so false alarms swamp the true cases. That’s why a positive screen is followed by a more accurate test.", points:["Starts from a round number of people and applies the base rate", "Counts the true positives (90) and the false positives (995)", "Works out that only about 8% of positives have the condition", "Explains that the low base rate is why false alarms dominate"]},
+    {id:"t3u1-l4-x7", after:3, type:"explain", q:"A screening test catches 90% of people with a condition and gives a false alarm to 5% of people without it. The condition affects 1 in 200 people with no symptoms. Explain to a friend why a positive result for such a person is still probably a false alarm.", hint:"Imagine 20,000 people and count both kinds of positive result.", model:"Picture 20,000 people. Only 1 in 200, so **100**, have the condition, and the test catches 90 of them. But 19,900 don’t have it, and 5% of them, **995** people, get a false alarm. That makes 1,085 positives, of whom only 90 really have it: about **8%**. The test is good, but healthy people far outnumber sick ones, so there are far more false alarms than true cases. That’s why a positive screen is followed by a more accurate test.", points:["Starts from a round number of people and applies the base rate", "Counts the true positives (90) and the false positives (995)", "Works out that only about 8% of positives have the condition", "Explains that the low base rate is why false alarms dominate"]},
    ],
    apply:{intro:"Use your calculator sheet from Your turn 3.", tasks:[
      {t:"Explore the base rate", app:{all:[
@@ -932,7 +932,7 @@ ICA.addUnit({
    learn:[
     {h:"Thousand, million, billion, trillion", body:[
       {lead:"Thousand, million, billion and trillion are each a thousand times the one before."},
-      "One optional step in the Apply task is easier on a computer, and it has a **Phone only?** line.",
+      "One optional step in the Apply task is easier on a computer, so it has a **Phone only?** note with another way to do it.",
       {fig:'<svg viewBox="0 0 340 330"><text x="170" y="18" text-anchor="middle">Counting seconds</text><rect class="d-sage" x="40" y="30" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="51" text-anchor="middle">1 thousand seconds</text><text class="s" x="170" y="69" text-anchor="middle">about 17 minutes</text><rect class="d-lup" x="40" y="110" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="131" text-anchor="middle">1 million seconds</text><text class="s" x="170" y="149" text-anchor="middle">about 11.6 days</text><rect class="d-gold" x="40" y="190" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="211" text-anchor="middle">1 billion seconds</text><text class="s" x="170" y="229" text-anchor="middle">about 31.7 years</text><rect class="d-rose" x="40" y="270" width="260" height="50" rx="8" stroke-width="2"/><text x="170" y="291" text-anchor="middle">1 trillion seconds</text><text class="s" x="170" y="309" text-anchor="middle">about 31,700 years</text><text class="s" x="178" y="99">× 1,000</text><text class="s" x="178" y="179">× 1,000</text><text class="s" x="178" y="259">× 1,000</text><path class="d-ink" d="M170 80 L170 108 M170 160 L170 188 M170 240 L170 268" stroke-width="2" fill="none"/></svg>', alt:"Four stacked boxes, each a thousand times the one above. 1 thousand seconds is about 17 minutes. 1 million seconds is about 11.6 days. 1 billion seconds is about 31.7 years. 1 trillion seconds is about 31,700 years.", cap:"Each step is a thousand times bigger (years of 365.25 days)."},
       "Big numbers have many zeros, so people count the zeros instead. **10³** (say “ten to the power of three”) means 10 × 10 × 10 = 1,000: a 1 followed by 3 zeros. **10⁹** means a 1 followed by 9 zeros: a billion.",
       {table:[["Name · power of ten · spreadsheet","Written out"],["Thousand · 10³ · `1E+03`","1,000"],["Million · 10⁶ · `1E+06`","1,000,000"],["Billion · 10⁹ · `1E+09`","1,000,000,000"],["Trillion · 10¹² · `1E+12`","1,000,000,000,000"]]},
@@ -950,7 +950,7 @@ ICA.addUnit({
       "A figure in millions or billions means little on its own. Three quick divisions help.",
       {list:["**Per person**: divide by the population.","**Per day or per year**: divide by the time period.","**As a share of a total**: divide by the whole budget, market or population."]},
       {ex:"A country of 25 million people spends 500 million a year on a program.\nTotal government spending is 100 billion.\n\nPer person:   500,000,000 ÷ 25,000,000 = 20 a year\nPer day:      20 ÷ 365 ≈ 0.05 per person\nShare:        500,000,000 ÷ 100,000,000,000 = 0.005, so 0.5%\n\n“Half a billion” sounds huge. “20 each a year, half a percent of the budget” lets readers judge it.", label:"Example: a big number made human-sized (practice figures)", mono:true},
-      "One real anchor helps: the United Nations marked the world’s population passing **8 billion** on November 15, 2022. So 1 billion of anything shared across the world is about one-eighth each: a billion dollars is about 12.5 cents per person.",
+      "One real number to compare with helps: the United Nations marked the world’s population passing **8 billion** on November 15, 2022. So 1 billion of anything shared across the world is about one-eighth each: a billion dollars is about 12.5 cents per person.",
       {tip:"Do a quick check on any big figure: does it mean something impossible per person? A claim that “each resident drinks 2,000 liters of water a day” fails at once."},
       {h:"Your turn 2"},
       "In a blank spreadsheet, type `Program cost` in A1 and 750000000 in B1. Type `Population` in A2 and 30000000 in B2. Type `Total budget` in A3 and 150000000000 in B3. Count the zeros carefully: 7, 7 and 10.",
@@ -1016,7 +1016,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · How sure, and who is missing ===================== */
   {id:"t3u1-l9", title:"How sure? And who is missing?", minutes:85,
-   hook:{q:"Suppose two polls a month apart say support for a plan rose from 41% to 43%. Each poll has a margin of error of about 3 points. Did support rise?", options:["Yes, by 2 points","Yes, by about 5%","We can’t be sure it rose at all","No, it fell"], answer:2, reveal:"**We can’t be sure.** Each poll could be about 3 points off by chance alone, so a 2-point change can easily be noise. This lesson covers how sure a number is, what it is compared with, and who might be missing from it. It ends with a checklist you can use on any number."},
+   hook:{q:"Suppose two polls a month apart say support for a plan rose from 41% to 43%. Each poll has a margin of error of about 3 points. Did support rise?", options:["Yes, by 2 points","Yes, by about 5%","We can’t be sure it rose at all","No, it fell"], answer:2, reveal:"**We can’t be sure.** Each poll could be about 3 points off by chance alone, so a 2-point change can easily be just chance. This lesson covers how sure a number is, what it is compared with, and who might be missing from it. It ends with a checklist you can use on any number."},
    goals:[
      "Turn an estimate and its margin into a range, and say whether a change is bigger than the uncertainty",
      "Ask “compared with what?” and spot a start date chosen to tell a story",
@@ -1102,7 +1102,7 @@ ICA.addUnit({
       {t:"Concluding that old songs were better because the old songs you still hear are great", b:0, why:"People have forgotten the forgettable songs from the past, but today’s forgettable ones are still on the radio."},
       {t:"A health study that randomly samples residents from the population register", b:1, why:"A random sample from a full list includes people whatever happened to them, so nobody is filtered out by success or failure. (You should still check how many people didn’t respond.)"}
     ]},
-    {id:"t3u1-l5-x7", after:4, type:"explain", q:"A gym advertises: “Members who have been with us for three years have lost an average of 8 kg.” Explain what is wrong with judging the gym from this figure.", model:"This is survivorship bias. Only people who stayed for three years are counted, and they’re likely to be the ones it worked for. Members who joined, didn’t lose weight and quit are missing, so the data were filtered by the very outcome being measured. The survivors look better than a typical new member would do. A fair figure would follow everyone who joined over the same period, including those who left.", points:["Names survivorship bias (or selection bias)", "Says who is missing: members who quit", "Explains why the missing people would probably change the result", "Suggests a fairer comparison, such as following everyone who joined"]},
+    {id:"t3u1-l5-x7", after:4, type:"explain", q:"A gym advertises: “Members who have been with us for three years have lost an average of 8 kg.” Explain what is wrong with judging the gym from this figure.", model:"This is survivorship bias. Only people who stayed for three years are counted, and they’re likely to be the ones it worked for. Members who joined, didn’t lose weight and quit are missing, so the data were filtered by the very outcome being measured. The survivors look better than a typical new member would. A fair figure would follow everyone who joined over the same period, including those who left.", points:["Names survivorship bias (or selection bias)", "Says who is missing: members who quit", "Explains why the missing people would probably change the result", "Suggests a fairer comparison, such as following everyone who joined"]},
    ],
    apply:{intro:"Use the checklist on numbers you meet this week.", tasks:[
      {t:"Run the checklist on one news number", how:[
@@ -1319,7 +1319,7 @@ ICA.addUnit({
      builder:[
       "**Language.** In English, a billion means 10⁹ (a thousand million). In Spanish (*billón*), German (*Billion*) and French (*billion*) the same-looking word means 10¹²; 10⁹ is *mil millones*, *Milliarde* or *milliard*.",
       "**Per person, per day.** 500 million a year in a country of 25 million is 20 per person per year, about 0.05 per day; as a share of a 100 billion budget it is 0.5%. Dividing by time as well as people often makes a figure feel very different.",
-      "**Anchors.** The UN marked world population passing 8 billion on November 15, 2022. Your national statistics office publishes your country’s population; use it for per-person figures.",
+      "**Numbers to compare with.** The UN marked world population passing 8 billion on November 15, 2022. Your national statistics office publishes your country’s population; use it for per-person figures.",
       "**Real money.** A [[price-index|price index]] such as a consumer price index tracks the cost of a typical basket. To express an amount from year A in year B money: amount × index(B) ÷ index(A). In a spreadsheet: `=B2*C3/C2`. With an index of 100 in 2015 and 135 in 2025, 30,000 in 2015 is 40,500 in 2025 money.",
       "**Records.** Nominal records (box office, budgets, prices) are broken routinely under inflation. Ask for the real figure.",
       "**Survivorship bias** examples: studying only companies still in business, investment funds still open, buildings still standing, testimonials from people who finished a program. The aircraft story from the Second World War (Abraham Wald’s work for the Statistical Research Group at Columbia University) is the classic, often simplified, illustration."

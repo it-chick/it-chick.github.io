@@ -48,7 +48,7 @@ ICA.addUnit({
       "The Declaration has been revised many times. The most recent revision was adopted unanimously at the WMA General Assembly in Helsinki in **October 2024**, 60 years after the original. It uses the word **participants** instead of “subjects”. It gives more attention to vulnerability, community engagement and fairness. It also covers scientific integrity.",
       {tip:"When you cite the Declaration, give the version (for example, “2024 revision”). Older papers may quote paragraph numbers that have since changed."}
     ]},
-    {h:"Tuskegee and Henrietta Lacks: harms closer to home", body:[
+    {h:"Tuskegee and Henrietta Lacks: harm didn’t stop with Nuremberg", body:[
       "Abuses didn’t stop in 1947. The **US Public Health Service Untreated Syphilis Study at Tuskegee** ran in Alabama from **1932 to 1972**, with the Tuskegee Institute. It enrolled **600 Black men**: 399 who had syphilis and 201 who did not. The men were not asked for informed consent. They were told they were being treated for “bad blood”, a local term for several conditions, and received free medical exams, meals and burial insurance.",
       "By **1943** penicillin was the usual treatment for syphilis, but the men were not offered it. The study continued until a **1972** Associated Press news story led to an advisory panel. The panel judged the study “ethically unjustified”, and it ended that year. A class-action lawsuit (a case brought by a whole group) led to a $10 million settlement in 1974. A health benefit program was set up for the men and, later, their wives, widows and children. In **1997** President Bill Clinton made a formal apology.",
       "**Henrietta Lacks** was a 30-year-old Black woman treated for cervical cancer at Johns Hopkins Hospital in Baltimore in **1951**. Samples of her tumor were taken without her knowledge or consent. Her cells, known as **HeLa** cells, were the first human cells to be grown continuously in a laboratory. They have been used in countless studies. Her family learned of this only much later. In 2013 the US National Institutes of Health (NIH) reached an agreement with members of the Lacks family. It gives them a say in who may access the HeLa genome data.",
@@ -220,7 +220,7 @@ ICA.addUnit({
       ]},
       "Payment deserves care in these situations. It should recognize people’s time and costs without being so large that it overrides their judgment. Many committees prefer a set rate for time and expenses, and paying people who withdraw for the time they have already given.",
       "Protection must not turn into exclusion. Some research leaves whole groups out (for example, many drug trials exclude older adults or pregnant people). Then treatments and policies are tested on other people and later used on these groups. The Declaration of Helsinki’s 2024 revision and the Belmont principle of justice both point to fair **inclusion** with the right safeguards.",
-      {key:"Ask two questions: can this person say no freely, and could taking part hurt them more than others? If either answer worries you, add protections, but don’t simply leave them out."}
+      {key:"Ask two questions: can this person say no freely, and could taking part hurt them more than others? If either answer worries you, add protections, but don’t simply leave the person out."}
     ]}
    ],
    try:[
@@ -356,7 +356,7 @@ ICA.addUnit({
         "Who is responsible, and what will it cost?"
       ]},
       "The **[[fair-principles|FAIR principles]]**, published by Wilkinson and colleagues in *Scientific Data* in 2016, describe data that are **Findable**, **Accessible**, **Interoperable** and **Reusable**. Findable means the data have a persistent identifier such as a DOI, and rich metadata. Accessible means people can retrieve them by a standard method, and the metadata stay available even if the data are restricted. Interoperable means the data use common formats and vocabularies. Reusable means there is a clear license, a record of where the data came from (provenance) and documentation. The principles ask that machines, as well as people, can use the data.",
-      {key:"FAIR doesn’t mean open. Sensitive data can be FAIR: findable through a catalog record, accessible only under an agreement. Europe’s research integrity code puts it as “as open as possible, as closed as necessary”."},
+      {key:"FAIR doesn’t mean open. Sensitive data can be FAIR: findable through a catalog record, accessible only under an agreement. Europe’s research integrity code puts it this way: “as open as possible, as closed as necessary”."},
       "FAIR is about the data. The **CARE principles** for Indigenous data governance (Collective benefit, Authority to control, Responsibility, Ethics) add another point. Communities should keep a say over data about them.",
       {h:"Common misconceptions"},
       {list:[
@@ -821,7 +821,7 @@ ICA.addUnit({
      ],
      pro:[
       "The report’s full title is *The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research*, published on April 18, 1979, by the National Commission for the Protection of Human Subjects of Biomedical and Behavioral Research, which the National Research Act of 1974 created. It names the study at Tuskegee as an example of injustice: disadvantaged, rural Black men were used to study a disease’s untreated course, and effective treatment was withheld.",
-      "The principles can pull against each other. Respect for persons suggests letting a competent adult accept high risk; beneficence may say no. Justice once meant shielding groups from research; it now also means not excluding them from its benefits (for example, children and pregnant people need evidence about the medicines they take). Committees weigh these tensions case by case.",
+      "The principles can conflict with each other. Respect for persons suggests letting a competent adult accept high risk; beneficence may say no. Justice once meant shielding groups from research; it now also means not excluding them from its benefits (for example, children and pregnant people need evidence about the medicines they take). Committees weigh these tensions case by case.",
       "Belmont’s principles underpin the US Common Rule (45 CFR 46), the regulation that puts them into practice for federally funded research. Critics note its focus on individuals; community-level concerns, such as research with Indigenous peoples, are addressed more directly by later frameworks such as the CARE principles and national guidelines for research with Indigenous communities.",
       "Belmont also separates research from practice: routine care meant to benefit one patient isn’t research, but trying an approach in order to produce generalizable knowledge is, even when the same clinician does both."
      ]

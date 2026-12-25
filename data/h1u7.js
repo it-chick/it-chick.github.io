@@ -245,7 +245,7 @@ ICA.addUnit({
    "id": "h1u7-cp09",
    "lesson": "h1u7-l6",
    "level": 2,
-   "q": "Service A has no fee, but its rate is 5% worse than the market. Service B takes 3 units and gives the market rate. You send 100 units. What arrives, in worth?",
+   "q": "Service A has no fee, but its rate is 5% worse than the market. Service B takes 3 units and gives the market rate. You send 100 units. How much is the money worth when it arrives with A, and with B?",
    "options": [
     {
      "t": "A: 95 units, B: 97 units",
@@ -982,7 +982,7 @@ ICA.addUnit({
        ]
       },
       "The total is 3,060, so the average is 510. But three of the six months were below that. The lowest was 390.",
-      "Plan with the **[[life-low-month|low month]]**. Ask: “If only 390 comes in, what gets paid?” Everything above 390 is then good news with a job to do. If you plan with 510, every month below 510 feels like an emergency.",
+      "Plan with the **[[life-low-month|low month]]**. Ask: “If only 390 comes in, what gets paid?” Everything above 390 is then good news, and you can give that money a job. If you plan with 510, every month below 510 feels like an emergency.",
       {
        "tip": "Is your income new, or did you just arrive in a new country? Then use one careful guess, and correct it after each month."
       }
@@ -1200,7 +1200,7 @@ ICA.addUnit({
         ],
         [
          "Giving up after a bad month",
-         "Change the plan. Month three is usually closer than month one"
+         "Change the plan. By month three, the plan is usually closer to real life than in month one"
         ]
        ]
       },
@@ -1495,7 +1495,7 @@ ICA.addUnit({
        "lead": "Ask three people whether a phone is a need or a want. You may get three answers, and all three can be right."
       },
       "A delivery rider gets every order through the phone. Without it, there’s no work. A grandparent uses one to see a grandchild’s face on Sundays. A teenager has two, and the second one is for games.",
-      "The object is the same. What it **does** in each life is different. That’s why lists of “needs” and “wants” often start arguments. We’ll use the words as questions, not as a school grade.",
+      "The object is the same. What it **does** in each life is different. That’s why lists of “needs” and “wants” often start arguments. We’ll use the words as questions, not as judgments.",
       {
        "table": [
         [
@@ -1547,7 +1547,7 @@ ICA.addUnit({
     {
      "h": "What does it cost for each month?",
      "body": [
-      "A price tag shows one day. The **[[life-cost-per-month|cost per month of use]]** shows the whole life of a thing:",
+      "A price tag shows what you pay on one day. The **[[life-cost-per-month|cost per month of use]]** shows the whole life of a thing:",
       {
        "ex": "price ÷ months of use = cost for one month\nPair A: 30 ÷ 6 = 5 units a month\nPair B: 72 ÷ 24 = 3 units a month",
        "label": "Example: two pairs of shoes",
@@ -1585,7 +1585,7 @@ ICA.addUnit({
        "h": "A little time helps"
       },
       "Shops are good at making “now” feel important. Last day! Only two left! Feelings about a thing are often strongest at the moment when you see it.",
-      "So give wants some air. Write the thing and its price on a list, with today’s date. Look again after a week. Some things on the list will look boring. One or two will still make you smile, and those are good candidates.",
+      "So give your wants some time. Write the thing and its price on a list, with today’s date. Look again after a week. Some things on the list will look boring. One or two will still make you smile, and those are good candidates.",
       "The lesson “Shortcuts persuaders use”, in the Speaking track, explains why “only two left” works so well on our minds."
      ]
     },
@@ -2025,13 +2025,13 @@ ICA.addUnit({
     {
      "h": "A goal with a picture",
      "body": [
-      "“I should save more” is a cloud. “The night train to my sister, in July” is a goal. It needs three things: a picture, a price and a date.",
+      "“I should save more” is vague, like a cloud. “The night train to my sister, in July” is a goal. It needs three things: a picture, a price and a date.",
       {
        "ex": "price ÷ weeks = amount for each week\n240 units ÷ 30 weeks = 8 units a week",
        "label": "Example: a trip in 30 weeks",
        "mono": true
       },
-      "Is 8 too much? Then change one of the numbers. With 5 units a week, the trip takes 48 weeks. With a slower bus for 150 units, 5 a week takes 30 weeks. A date that moves is still a date.",
+      "Is 8 too much? Then change one of the numbers. With 5 units a week, the trip takes 48 weeks. With a slower bus for 150 units, 5 a week takes 30 weeks. If you move the date, you still have a goal with a date.",
       {
        "fig": "<svg viewBox=\"0 0 340 150\"><defs><marker id=\"h1u7l4a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">240 units: color one box for each 20</text><rect class=\"d-gold\" x=\"20\" y=\"32\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"42\" y=\"54\" text-anchor=\"middle\" font-weight=\"700\">20</text><rect class=\"d-gold\" x=\"71\" y=\"32\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"93\" y=\"54\" text-anchor=\"middle\" font-weight=\"700\">40</text><rect class=\"d-gold\" x=\"122\" y=\"32\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"144\" y=\"54\" text-anchor=\"middle\" font-weight=\"700\">60</text><rect class=\"d-gold\" x=\"173\" y=\"32\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"195\" y=\"54\" text-anchor=\"middle\" font-weight=\"700\">80</text><rect class=\"d-gold\" x=\"224\" y=\"32\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"246\" y=\"54\" text-anchor=\"middle\" font-weight=\"700\">100</text><rect class=\"d-panel\" x=\"275\" y=\"32\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"297\" y=\"54\" text-anchor=\"middle\">120</text><rect class=\"d-panel\" x=\"20\" y=\"76\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"42\" y=\"98\" text-anchor=\"middle\">140</text><rect class=\"d-panel\" x=\"71\" y=\"76\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"93\" y=\"98\" text-anchor=\"middle\">160</text><rect class=\"d-panel\" x=\"122\" y=\"76\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"144\" y=\"98\" text-anchor=\"middle\">180</text><rect class=\"d-panel\" x=\"173\" y=\"76\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"195\" y=\"98\" text-anchor=\"middle\">200</text><rect class=\"d-panel\" x=\"224\" y=\"76\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"246\" y=\"98\" text-anchor=\"middle\">220</text><rect class=\"d-panel\" x=\"275\" y=\"76\" width=\"45\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"297\" y=\"98\" text-anchor=\"middle\">240</text><text class=\"s\" x=\"170\" y=\"140\" text-anchor=\"middle\">100 saved, 140 to go</text></svg>",
        "alt": "A chart with twelve boxes numbered from 20 to 240. The first five boxes are colored, so 100 units are saved and 140 are left.",
@@ -2173,7 +2173,7 @@ ICA.addUnit({
         ],
         [
          "Things: tools, animals, gold",
-         "Hard to spend on a whim, and useful",
+         "Hard to spend without thinking, and useful",
          "Prices change, animals get sick, and selling fast costs money"
         ]
        ]
@@ -2357,7 +2357,7 @@ ICA.addUnit({
      "q": "Match each situation with a first emergency target that fits it.",
      "pairs": [
       [
-       "The last surprise was a taxi to a clinic",
+       "The last surprise cost was a taxi to a clinic",
        "The price of that ride",
        "This surprise has really happened, so it makes sense to save for one like it."
       ],
@@ -2532,7 +2532,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Only the last line has time for the ups and downs in this lesson."
+      "Only the last line has enough time to wait through the ups and downs in this lesson."
      ]
     },
     {
@@ -2549,7 +2549,7 @@ ICA.addUnit({
        "label": "Example: ten years at 4%",
        "mono": true
       },
-      "So a tin is good for next week and weak for 20 years. An account that pays interest can slow the loss. If prices rise by 4% and the interest is 3%, your balance goes up, and it still buys a little less.",
+      "So a tin is fine for money that you’ll need next week, but bad for money that you’ll keep for 20 years. An account that pays interest can slow the loss. If prices rise by 4% and the interest is 3%, your balance goes up, and it still buys a little less.",
       "Want to know why prices rise? See {{causes-of-inflation}}, or the Economics unit on the whole economy."
      ]
     },
@@ -2583,7 +2583,7 @@ ICA.addUnit({
       },
       "Investing isn’t only for people with a stock market app. A sewing machine that brings in work is an investment. So is a cow. The Codex explains shares and bonds: {{stocks-and-bonds}}.",
       {
-       "h": "Down is steeper than up"
+       "h": "After a fall, you need a bigger rise"
       },
       "A pot of 100 falls by 50%, and then it rises by 50%. Is it back at 100?",
       {
@@ -2816,10 +2816,10 @@ ICA.addUnit({
      "id": "h1u7-l5-x3",
      "after": 0,
      "type": "sort",
-     "q": "Which money has time for ups and downs?",
+     "q": "Which money can wait through ups and downs?",
      "buckets": [
       "Should be safe and ready",
-      "May have time for ups and downs"
+      "May be able to wait through ups and downs"
      ],
      "items": [
       {
@@ -3139,7 +3139,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Phone money, calm hands",
+     "h": "Phone money: stay calm and careful",
      "body": [
       "A few habits keep phone payments safe:",
       {
@@ -3793,7 +3793,7 @@ ICA.addUnit({
       {
        "h": "Your turn 2"
       },
-      "Make B12 zero or higher. You may change any lines, but follow the order from “A budget that survives real life”: must-pays, promises, dated costs, the rest. Try two different ways."
+      "Make B12 zero or higher. You may change any lines, but follow the order from “A budget that survives real life”: must-pays, promises, costs with a date, the rest. Try two different ways."
      ]
     },
     {
@@ -3838,7 +3838,7 @@ ICA.addUnit({
       {
        "h": "And if nothing can be cut?"
       },
-      "Suppose 300 come in and the must-pays alone are 320. Then the “Left” cell says −20, and that’s an honest answer. Don’t bend a number until the table looks nice. Take the −20 to the people who can move something: a landlord, a school, a benefit office, a community center."
+      "Suppose 300 come in and the must-pays alone are 320. Then the “Left” cell says −20, and that’s an honest answer. Don’t change a number just so that the table looks nice. Take the −20 to the people who can change something: a landlord, a school, a benefit office, a community center."
      ]
     },
     {
@@ -4109,7 +4109,7 @@ ICA.addUnit({
      "after": 4,
      "type": "explain",
      "q": "Look at the example household again: costs were 21 over the plan, and 34 units were left. What is **one** thing that you would change in next month’s plan, and why? What would you leave alone?",
-     "model": "I’d raise the food line from 120 to about 130, because 132 may be closer to a normal month. I’d wait with energy: 41 may just be a cold month. I’d leave “sent home” and “fun” as they are. And I’d put a part of the 34 units into the pot, because the income can be lower next time.",
+     "model": "I’d raise the food line from 120 to about 130, because 132 may be closer to a normal month. I wouldn’t change energy yet: 41 may just be a cold month. I’d leave “sent home” and “fun” as they are. And I’d put a part of the 34 units into the pot, because the income can be lower next time.",
      "points": [
       "Changes one line, and gives a reason from the numbers",
       "Leaves at least one line alone, with a reason",
@@ -4577,7 +4577,7 @@ ICA.addUnit({
      "why": "The same thing can be a need for one person and a want for another."
     },
     {
-     "t": "The cut costs no joy, and the fee pays for something they value",
+     "t": "Stopping it takes away no joy, and the fee pays for something they value",
      "ok": true,
      "why": "The person never uses the subscription, but the choir is important to them."
     },
@@ -5260,7 +5260,7 @@ ICA.addUnit({
     "pro": [
      "**Choose a level below your average.** With an empty pot, a level at the average fails when a weak month comes early.",
      "**Percentage rules** such as 50/30/20 are a starting point. With a low income or a high rent, must-pays can take 70% or more, and that isn’t bad planning. Follow your own share over time.",
-     "**In a sheet,** use one column for the plan, one for actual, and one for actual − plan. Keep totals as formulas. A plus sign is welcome for income and costs you something in the other lines."
+     "**In a sheet,** use one column for the plan, one for actual, and one for actual − plan. Keep totals as formulas. A plus sign is welcome for income, but in the other lines it means that more money went out."
     ]
    },
    "related": ["life-savings-groups","life-paying-and-sending","life-borrowing-costs","life-surprise-expense"],
@@ -5352,7 +5352,7 @@ ICA.addUnit({
      "**Risk.** The later members carry it. If an early receiver stops paying, the later pots shrink. There’s usually no deposit insurance.",
      "**Some groups auction the pot.** In many Indian chit funds, members bid for it. The winner takes less, and the difference is shared. So the amounts aren’t equal, and an organizer may take a fee.",
      "**Not every group rotates.** Some groups keep a shared fund, lend from it, or invest together. Names and rules differ even inside one country.",
-     "**False friends.** A scheme that promises profit or pays for new members isn’t a rotating group, whatever it calls itself."
+     "**Fake groups.** A scheme that promises profit or pays for new members isn’t a rotating group, whatever it calls itself."
     ]
    },
    "related": [

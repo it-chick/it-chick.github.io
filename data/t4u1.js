@@ -180,7 +180,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Primary, secondary, tertiary: it depends on the question", body:[
-      {lead:"In {{evaluating-sources|Judging a source}} you met [[primary-source|primary]] and [[secondary-source|secondary]] sources. Researchers add a twist: the same item can be either, depending on what you are studying."},
+      {lead:"In {{evaluating-sources|Judging a source}} you met [[primary-source|primary]] and [[secondary-source|secondary]] sources. Researchers add one more idea: the same item can be either, depending on what you are studying."},
       "A [[tertiary-source|tertiary source]] sums up and organizes many secondary sources. Examples are encyclopedias, textbooks, handbooks, guides and bibliographies. Use it to get an overview first, then move closer to the evidence.",
       "Fields also use “primary” a little differently:",
       {table:[
@@ -254,7 +254,7 @@ ICA.addUnit({
     {h:"Matching the source to the job", body:[
       {table:[
         ["You need…","Start with…"],
-        ["Your bearings on a new topic","A tertiary source: an encyclopedia, a textbook, a good explainer"],
+        ["A first overview of a new topic","A tertiary source: an encyclopedia, a textbook, a good explainer"],
         ["What the evidence says overall","A recent review article, systematic review or expert body statement"],
         ["The details of one finding","The original research article (primary)"],
         ["Recent figures for one country or city","Official statistics and agency reports (gray literature)"],
@@ -308,7 +308,7 @@ ICA.addUnit({
       " ",
       {t:"A newspaper explainer: helpful background, but I should find the studies it mentions.", flag:false, why:"Amara’s description is right. Popular sources help you understand a topic, and then you can trace the key claims to the original research."},
       " ",
-      {t:"An encyclopedia entry: a tertiary source for getting my bearings.", flag:false, why:"Amara’s description is right. Encyclopedias are tertiary sources, and they’re good for getting to know a topic."}
+      {t:"An encyclopedia entry: a tertiary source for getting a first overview.", flag:false, why:"Amara’s description is right. Encyclopedias are tertiary sources, and they’re good for getting to know a topic."}
     ]},
     {id:"t4u1-l2-x7", type:"explain", q:"Take a 1985 television ad for cigarettes. Explain how it could be a primary source for one research question and a poor source for another.", size:"3–4 sentences", hint:"Finish the sentence “My question is about…” for two different questions.", model:"Whether a source is primary depends on the question, not the source. If my question is “How did tobacco companies market cigarettes in the 1980s?”, the ad is a primary source: it is original evidence of exactly what I’m studying. If my question is “Does smoking cause lung disease?”, the ad is a poor source, because it tells me what a company wanted people to believe, not what the health evidence shows; I’d need research articles or reviews instead.", points:["States that the label depends on the question", "Gives a question for which the ad is primary, and says why", "Gives a question for which it is weak or irrelevant, and says why", "Names a better kind of source for the second question"]}
    ],
@@ -339,7 +339,7 @@ ICA.addUnit({
         ["Role","What they do"],
         ["Editor-in-chief","Sets the journal’s scope and standards; makes or approves final decisions"],
         ["Handling (associate) editors","Manage individual papers: choose reviewers, weigh their reports, decide"],
-        ["Editorial board","Experts who advise, review and lend the journal credibility"],
+        ["Editorial board","Experts who advise, review and give the journal credibility"],
         ["Peer reviewers","Experts who assess a manuscript and recommend a decision"],
         ["Publisher","Runs the production and the website. It can be a scholarly society, a university press, a non-profit or a company."]
       ]},
@@ -394,9 +394,9 @@ ICA.addUnit({
         "**It’s an average for a whole journal.** Citations are very uneven: a few papers get many, most get few. A paper in a high-JIF journal may be rarely cited, or wrong.",
         "**Fields differ hugely.** Citation habits in mathematics or history are very different from those in cell biology, so comparing JIFs across fields is meaningless.",
         "**Not every good journal has one.** Many respected journals aren’t indexed in Web of Science, especially journals outside English-language publishing.",
-        "**It can be gamed**, for example by encouraging authors to cite the journal."
+        "**It can be manipulated**, for example by encouraging authors to cite the journal."
       ]},
-      "The **San Francisco Declaration on Research Assessment (DORA)** was written in 2012. It recommends that people do not use journal-based metrics, such as impact factors, as a stand-in for the quality of single articles. It also says not to use them to judge researchers in hiring, promotion or funding. Many universities and funders have signed it.",
+      "The **San Francisco Declaration on Research Assessment (DORA)** was written in 2012. It recommends that people do not use journal-based metrics, such as impact factors, as a substitute for the quality of single articles. It also says not to use them to judge researchers in hiring, promotion or funding. Many universities and funders have signed it.",
       {warn:"Predatory journals sometimes advertise invented “impact factors”. These come from unrelated companies with similar-sounding names. Lesson 5 shows how to check."}
     ]},
     {h:"Being indexed", body:[
@@ -623,7 +623,7 @@ ICA.addUnit({
       {tip:"This is why [[lateral-reading|lateral reading]] works for scholarly sources too. You find out what the relevant community says about an author, a journal or a claim. You don’t just trust how the source describes itself."}
     ]},
     {h:"Questions to ask of a scholarly source", body:[
-      "Lesson 3 showed that peer review is a filter, not a guarantee. These questions help you judge a specific article. You won’t need all of them every time; the more that rides on a decision, the more you ask.",
+      "Lesson 3 showed that peer review is a filter, not a guarantee. These questions help you judge a specific article. You won’t need all of them every time; the more important the decision, the more you ask.",
       {table:[
         ["Ask","Look for"],
         ["Who wrote it?","Relevant expertise, affiliations and other work on the topic. An author profile or [[orcid-id|ORCID]] record helps."],
@@ -654,11 +654,11 @@ ICA.addUnit({
     ]},
     {h:"Checking a journal", body:[
       "The **Think. Check. Submit.** initiative, launched in 2015 by scholarly communication organizations including DOAJ, OASPA, INASP, STM and the ISSN International Centre, publishes a checklist for authors choosing a journal. It works just as well for readers judging one.",
-      {fig:'<svg viewBox="0 0 340 430"><defs><marker id="t4a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="10" y="8" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="28">Do people in the field</text><text x="20" y="46">know and publish in it?</text><rect class="d-lup" x="10" y="78" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="98">Is the publisher named,</text><text x="20" y="116">with real contact details?</text><rect class="d-lup" x="10" y="148" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="168">Is peer review described,</text><text x="20" y="186">with no guaranteed acceptance?</text><rect class="d-lup" x="10" y="218" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="238">Indexed where it claims?</text><text class="s" x="20" y="255">Check the index itself</text><rect class="d-lup" x="10" y="288" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="308">Are fees and licenses</text><text x="20" y="326">stated clearly?</text><path class="d-ink" d="M128 58V74" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 128V144" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 198V214" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 268V284" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><text class="s" x="136" y="70">yes</text><text class="s" x="136" y="140">yes</text><text class="s" x="136" y="210">yes</text><text class="s" x="136" y="280">yes</text><rect class="d-rose" x="262" y="78" width="70" height="188" rx="8" stroke-width="2"/><text x="297" y="150" text-anchor="middle" class="s">Any “no”:</text><text x="297" y="166" text-anchor="middle" class="s">warning</text><text x="297" y="182" text-anchor="middle" class="s">sign. Dig</text><text x="297" y="198" text-anchor="middle" class="s">deeper</text><path class="d-ink" d="M248 32H297V74" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 102H258" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 172H258" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 242H258" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 312H297V270" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 338V356" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><rect class="d-sage" x="10" y="360" width="322" height="62" rx="8" stroke-width="2"/><text x="171" y="383" text-anchor="middle">All yes: probably a real journal.</text><text x="171" y="403" text-anchor="middle" class="s">Still judge the article itself:</text><text x="171" y="417" text-anchor="middle" class="s">good journals publish weak papers too</text></svg>', alt:"A checklist flow with five questions in a column: do people in the field know and publish in it; is the publisher named with real contact details; is peer review described with no guaranteed acceptance; is it indexed where it claims (check the index itself); are fees and licenses stated clearly. Each yes leads down to the next; any no leads to a box saying warning sign, dig deeper. All yes leads to: probably a real journal, but still judge the article itself.", cap:"A quick journal check based on the Think. Check. Submit. questions. It flags journals to look into; it doesn’t prove anything on its own."},
+      {fig:'<svg viewBox="0 0 340 430"><defs><marker id="t4a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="10" y="8" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="28">Do people in the field</text><text x="20" y="46">know and publish in it?</text><rect class="d-lup" x="10" y="78" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="98">Is the publisher named,</text><text x="20" y="116">with real contact details?</text><rect class="d-lup" x="10" y="148" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="168">Is peer review described,</text><text x="20" y="186">with no guaranteed acceptance?</text><rect class="d-lup" x="10" y="218" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="238">Indexed where it claims?</text><text class="s" x="20" y="255">Check the index itself</text><rect class="d-lup" x="10" y="288" width="236" height="48" rx="8" stroke-width="2"/><text x="20" y="308">Are fees and licenses</text><text x="20" y="326">stated clearly?</text><path class="d-ink" d="M128 58V74" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 128V144" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 198V214" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 268V284" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><text class="s" x="136" y="70">yes</text><text class="s" x="136" y="140">yes</text><text class="s" x="136" y="210">yes</text><text class="s" x="136" y="280">yes</text><rect class="d-rose" x="262" y="78" width="70" height="188" rx="8" stroke-width="2"/><text x="297" y="150" text-anchor="middle" class="s">Any “no”:</text><text x="297" y="166" text-anchor="middle" class="s">warning</text><text x="297" y="182" text-anchor="middle" class="s">sign. Dig</text><text x="297" y="198" text-anchor="middle" class="s">deeper</text><path class="d-ink" d="M248 32H297V74" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 102H258" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 172H258" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 242H258" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M248 312H297V270" stroke-width="1.5" fill="none" marker-end="url(#t4a5)"/><path class="d-ink" d="M128 338V356" stroke-width="2" fill="none" marker-end="url(#t4a5)"/><rect class="d-sage" x="10" y="360" width="322" height="62" rx="8" stroke-width="2"/><text x="171" y="383" text-anchor="middle">All yes: probably a real journal.</text><text x="171" y="403" text-anchor="middle" class="s">Still judge the article itself:</text><text x="171" y="417" text-anchor="middle" class="s">good journals publish weak papers too</text></svg>', alt:"A checklist flow with five questions in a column: do people in the field know and publish in it; is the publisher named with real contact details; is peer review described with no guaranteed acceptance; is it indexed where it claims (check the index itself); are fees and licenses stated clearly. Each yes leads down to the next; any no leads to a box saying warning sign, look more closely. All yes leads to: probably a real journal, but still judge the article itself.", cap:"A quick journal check based on the Think. Check. Submit. questions. It flags journals to look into; it doesn’t prove anything on its own."},
       "Other useful checks:",
       {list:[
         "**For an open access journal, is it in the DOAJ?** DOAJ lists OA journals that meet its criteria. Being listed is a good sign; not being listed is not proof of anything (subscription journals aren’t in DOAJ at all, and some good OA journals never apply).",
-        "**Does the ISSN check out** in the ISSN Portal, and does it match the website you are on?",
+        "**Is the ISSN listed** in the ISSN Portal, and does it match the website you are on?",
         "**Is the publisher a member of COPE** (the Committee on Publication Ethics) or OASPA (for OA publishers)? Membership can be checked on their websites.",
         "**Ask a librarian.** Librarians assess journals all the time, and many will help members of the public."
       ]}
@@ -684,7 +684,7 @@ ICA.addUnit({
         "**Search the title with the word “retraction”** or “correction”.",
         "**If you have already cited a retracted paper,** don’t panic. Check whether the retraction affects the point you made. Then remove or replace the citation. If you are discussing the retraction itself, cite the paper and say clearly that it was retracted."
       ]},
-      {warn:"A PDF you downloaded years ago won’t update itself. The publisher’s page is the source of truth for a paper’s status."},
+      {warn:"A PDF you downloaded years ago won’t update itself. The publisher’s page is the best place to check a paper’s status."},
       "Finally, remember the Lancet case from the start of this lesson. One paper in a famous journal passed peer review. It was retracted only after twelve years, and it still circulates. The skills in this unit help careful readers avoid being misled by a single source. They are placing a paper in the conversation, checking the journal, checking the status, and looking at the weight of evidence."
     ]}
    ],
@@ -843,7 +843,7 @@ ICA.addUnit({
       "A useful test for any project, including your own: could someone else follow what you did, check your evidence and reach their own judgment? If the answer is yes, it has the core of research, whatever the field or setting. If the method is hidden or the evidence can’t be examined, it may still be interesting, but it can’t be checked in the same way."
      ],
      pro:[
-      "Fields differ in what counts as a contribution and how it is checked. In experimental sciences, replication by independent teams is the gold standard; in history, other historians re-examine the sources and the interpretation; in mathematics, a proof is checked step by step; in practice-based arts research, the work is assessed together with a written reflection on what it shows.",
+      "Fields differ in what counts as a contribution and how it is checked. In experimental sciences, replication by independent teams is the strongest test; in history, other historians re-examine the sources and the interpretation; in mathematics, a proof is checked step by step; in practice-based arts research, the work is assessed together with a written reflection on what it shows.",
       "Different research paradigms also disagree about what knowledge is. Positivist approaches look for general, measurable patterns; interpretive approaches look for meaning and context (see {{scientific-method-sociology}}). Many researchers combine them.",
       "Common errors when people talk about research:",
       {list:[
@@ -894,7 +894,7 @@ ICA.addUnit({
         "**Start broad, then go deep.** A tertiary source gives vocabulary and key names; a recent review or systematic review maps the evidence; primary studies give the details that matter for your question.",
         "**Check the article type as well as the venue.** A journal publishes editorials, letters, corrections and news as well as research. Databases often let you filter by publication type.",
         "**Know your field’s main venues.** In computer science, a top conference paper may carry more weight than a journal article; in history, a monograph from a respected press may be the main output of years of work.",
-        "**Mind the time lag.** For very recent events, scholarly sources may not exist yet; agency reports, data releases and preprints may be all there is, and each needs judging on its own terms.",
+        "**Remember the time delay.** For very recent events, scholarly sources may not exist yet; agency reports, data releases and preprints may be all there is, and each needs judging on its own terms.",
         "**Treat secondary accounts as claims about primary sources.** When a review or news story summarizes a study, check the original for the detail you rely on; summaries often lose caveats."
       ]},
       "Some fields, especially history and law, have their own detailed conventions about sources (for example, distinguishing published from archival primary sources, or binding from persuasive legal authority). When writing in a field, follow its conventions."
@@ -1004,7 +1004,7 @@ ICA.addUnit({
      pro:[
       "**Definitions.** The Budapest Open Access Initiative (2002) defined OA as free availability on the public internet permitting any users to read, download, copy, distribute, print, search or link to full texts and use them for any lawful purpose, without financial, legal or technical barriers other than internet access, with authors keeping control over the integrity of their work and the right to be acknowledged and cited. That is closer to CC BY than to “free to read”.",
       "**Policy.** Plan S (cOAlition S, announced September 2018) requires funded publications from 2021 to be OA immediately via OA journals, OA platforms or repositories with no embargo. In the US, the 2022 OSTP memo asked federal agencies to make funded publications and supporting data freely available on publication, with updated agency policies due to take effect by December 31, 2025 (NIH’s took effect in July 2025); each agency sets the details, so check the funder’s current policy. Many other countries and funders have their own rules; check the current version for any project.",
-      "**Economics.** APCs shift costs from readers to authors, which can exclude researchers without funding; waivers, institutional agreements and diamond OA respond to that. Hybrid OA has been criticized for letting publishers charge both subscriptions and APCs. These debates are live, and reasonable people disagree on the best model.",
+      "**Economics.** APCs shift costs from readers to authors, which can exclude researchers without funding; waivers, institutional agreements and diamond OA respond to that. Hybrid OA has been criticized for letting publishers charge both subscriptions and APCs. These debates are still going on, and reasonable people disagree on the best model.",
       "**Licenses matter for reuse**, including text and data mining and AI training. Check the specific license of each article rather than the journal’s general policy.",
       "**Preprints in practice:** look for “now published in” links, compare versions, and note that health preprints in particular should not be treated as established findings."
      ]
@@ -1070,7 +1070,7 @@ ICA.addUnit({
       "In 2019, a group of researchers, publishers, funders and librarians agreed on a consensus definition (Grudniewicz and colleagues, *Nature*, December 12, 2019): predatory journals and publishers are entities that prioritize self-interest at the expense of scholarship and are characterized by false or misleading information, deviation from best editorial and publication practices, a lack of transparency, and/or the use of aggressive and indiscriminate solicitation practices.",
       "**Checking a journal** (based on Think. Check. Submit.):",
       {ol:[
-        "Do you or colleagues know it? Is its name easily confused with another? Does the ISSN check out in the ISSN Portal?",
+        "Do you or colleagues know it? Is its name easily confused with another? Is the ISSN listed in the ISSN Portal?",
         "Is the publisher named, with real contact details?",
         "Is peer review described, without guaranteed acceptance or unrealistic speed?",
         "Is it indexed or archived where it claims (check the index itself)? Does it use DOIs?",
@@ -1086,10 +1086,10 @@ ICA.addUnit({
       "Practical implications:",
       {list:[
         "**Lists are blunt tools.** Lists of suspect publishers can be out of date or unfair; lists of approved journals (indexes, DOAJ) are more defensible but incomplete. Use them as evidence, not verdicts.",
-        "**The harm runs both ways.** Authors lose fees and their work’s credibility; readers may be misled by unreviewed claims dressed up as scholarship; and work by honest researchers in such venues is often ignored.",
+        "**The harm runs both ways.** Authors lose fees and their work’s credibility; readers may be misled by unreviewed claims made to look like scholarship; and work by honest researchers in such venues is often ignored.",
         "**Hijacked journals** exploit legitimate journals with weak web presence. Reach the journal from its publisher’s or an index’s link rather than from an email or search ad, and compare the ISSN and URL with the index record.",
         "**Paper mills** are a related problem on the supply side: they sell manuscripts and authorship, sometimes into legitimate journals. See {{research-integrity}}.",
-        "**Gray zones exist.** Some journals have weak but not fraudulent practices. The question for a reader is how much weight an article can bear, which the article’s own quality must also answer."
+        "**Gray zones exist.** Some journals have weak but not fraudulent practices. The question for a reader is how much weight an article can bear, and the article’s own quality is part of the answer."
       ]}
      ]
     },
@@ -1138,7 +1138,7 @@ ICA.addUnit({
    {id:"research-term", term:"Research", def:"In the academic sense: systematic inquiry that creates new knowledge and shares it so others can check it. In everyday speech it also means finding out what is already known.", codex:"what-is-research"},
    {id:"empirical-research", term:"Empirical research", def:"Research based on observation or measurement of the world, such as experiments, surveys, interviews, fieldwork or records.", codex:"what-is-research"},
    {id:"applied-research", term:"Applied research", def:"Research aimed at solving a practical problem. Basic research, by contrast, aims to understand how something works.", codex:"what-is-research"},
-   {id:"tertiary-source", term:"Tertiary source", def:"A source that summarizes and organizes many secondary sources, such as an encyclopedia, textbook or handbook. Good for getting your bearings.", codex:"source-types"},
+   {id:"tertiary-source", term:"Tertiary source", def:"A source that summarizes and organizes many secondary sources, such as an encyclopedia, textbook or handbook. Good for getting a first overview.", codex:"source-types"},
    {id:"scholarly-source", term:"Scholarly source", def:"Writing by experts for experts that documents its evidence with references, usually checked by peer review, such as a journal article or academic book.", codex:"source-types"},
    {id:"popular-source", term:"Popular source", def:"Writing for the general public, such as a newspaper, general magazine or blog. Useful for understanding; trace key claims to the original research.", codex:"source-types"},
    {id:"trade-publication", term:"Trade publication", def:"A magazine or journal written for people in one profession or industry, with practical news and advice.", codex:"source-types"},
@@ -1154,7 +1154,7 @@ ICA.addUnit({
    {id:"replication", term:"Replication", def:"Repeating a study, usually by a different team, to see whether the original result holds up.", codex:"scholarly-publishing"},
    {id:"version-of-record", term:"Version of record", def:"The final, formally published version of an article on the publisher’s site, usually with a DOI. The version you normally cite.", codex:"open-access"},
    {id:"open-access-term", term:"Open access", def:"Research that is free for anyone to read online, ideally with a license (such as CC BY) that allows reuse with credit.", codex:"open-access"},
-   {id:"paywall", term:"Paywall", def:"A barrier that asks for payment or a subscription before you can read an article. University logins often get through it silently.", codex:"open-access"},
+   {id:"paywall", term:"Paywall", def:"A barrier that asks for payment or a subscription before you can read an article. University logins often get past it without you noticing.", codex:"open-access"},
    {id:"article-processing-charge", term:"Article processing charge (APC)", def:"A fee some open access journals charge, usually to the author, funder or institution, to publish an article. Waivers are often available.", codex:"open-access"},
    {id:"embargo-period", term:"Embargo (open access)", def:"A delay set by a publisher before an author may make a version of an article freely available in a repository.", codex:"open-access"},
    {id:"predatory-journal", term:"Predatory journal", def:"A journal that puts its own profit ahead of scholarship: it takes authors’ fees while giving false or misleading information, skipping proper editorial practice, hiding details or spamming for submissions.", codex:"predatory-journals"},

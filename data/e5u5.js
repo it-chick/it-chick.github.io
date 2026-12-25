@@ -27,7 +27,7 @@ ICA.addUnit({
       {lead:"You can know every word in a sentence and still write something that sounds odd to a native speaker."},
       "Take *I did a big mistake in my report.* Every word is a real English word, and the grammar is fine. A reader will understand it at once. But it is not the usual English phrase, because English speakers say *make a mistake*, not *do a mistake*. The word that causes the problem is *did*.",
       "A [[hew-collocation|collocation]] is a combination of words that often appear together, more often than chance would predict. *Heavy rain*, *make a decision*, *fully aware* and *a piece of advice* are collocations. The parts are called [[hew-collocate|**collocates**]]: *heavy* is a collocate of *rain*.",
-      "Collocations are not the same as grammar rules. A grammar rule tells you that *the cat* is possible and *cat the* is not. A collocation tells you something softer. *Strong rain* is possible in the sense that people will understand it. It is not what native speakers usually say. The usual choice is *heavy rain*.",
+      "Collocations are not the same as grammar rules. A grammar rule tells you that *the cat* is possible and *cat the* is not. A collocation tells you something less strict. *Strong rain* is possible in the sense that people will understand it. It is not what native speakers usually say. The usual choice is *heavy rain*.",
       {key:"A collocation is a habit of the language. Learning words means learning their usual partners, not only their meanings."},
       "This is why a learner’s English can be correct and still sound “translated.” The grammar is right. Some word choices are not the ones that speakers expect."
     ]},
@@ -55,18 +55,18 @@ ICA.addUnit({
       "In both cases a learner is not making a “thinking error.” The learner has not yet met the partnership. The cure is exposure to real English and the habit of noting whole phrases."
     ]},
     {h:"From free combinations to idioms", body:[
-      "Not every pair of words is equally tied. It is useful to see a scale.",
+      "Not every pair of words is connected equally strongly. It is useful to see a scale.",
       {list:["**Free combinations.** Almost any partner works: *a red car*, *a green car*, *a new car*. The meaning is easy to guess from the parts.","**Collocations.** Some partners are much more usual than others: *heavy rain*, *make a decision*. The meaning is clear, but the choice of word is fixed by habit.","**Fixed phrases and idioms.** The words are locked, and sometimes the meaning is not the sum of the parts: *by the way*, *kick the bucket*. Lesson 3 returns to these."]},
       "Collocations are in the middle. They are the group where learners gain most from careful attention. Good writers also play with collocations on purpose. A poet may write *a tall silence*. This works because readers know the usual pattern and notice the change. You need to know the usual pattern before you can break it well."
     ]},
     {h:"How to learn and check collocations", body:[
       "Here are habits that work.",
-      {ol:["**Write whole phrases.** In your notebook, write *make a mistake*, not *mistake*. Add a short example sentence.","**Learn the noun with its verbs.** When you meet *decision*, find out its partners: *make a decision*, *reach a decision*, *a difficult decision*.","**Read learner dictionaries closely.** Many entries in the Cambridge Dictionary and the Oxford Learner’s Dictionaries show typical partners in examples, and some entries have a box of collocations.","**Check a doubt in real English.** A [[hew-corpus|large collection of real text]], such as COCA, lets you compare two candidates and see which one people use more."]},
+      {ol:["**Write whole phrases.** In your notebook, write *make a mistake*, not *mistake*. Add a short example sentence.","**Learn the noun with its verbs.** When you meet *decision*, find out its partners: *make a decision*, *reach a decision*, *a difficult decision*.","**Read learner dictionaries closely.** Many entries in the Cambridge Dictionary and the Oxford Learner’s Dictionaries show typical partners in examples, and some entries have a box of collocations.","**Check a doubt in real English.** A [[hew-corpus|large collection of real text]], such as COCA, lets you compare two possible phrases and see which one people use more."]},
       {tip:"If a phrase you wrote feels odd, try changing only one word and compare. For example, search both *heavy rain* and *strong rain*. Changing one word at a time shows you where the habit is."},
       "In the Corpus of Contemporary American English (COCA), a free online collection of real American English at english-corpora.org (registration needed), you can search for a phrase and see how many examples it has, or ask for the collocates of a word and look at the partners COCA finds most often. The menus change from time to time, so look for an option named *Collocates* or *List*, and read the instructions on the site. For *rain*, you should expect *heavy* to be among the most common adjectives before it. For *strong rain*, you should expect far fewer results. Use these results as general evidence, and read the example lines yourself."
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["There is a logical reason for each collocation.","Some have a history, but most are habits. You cannot work them out."],["A wrong collocation makes the sentence wrong.","The meaning is usually clear. The sentence sounds less natural, and it may lose marks in an exam or sound odd in a job application."],["Collocations are only verb + noun.","They also include adjectives, adverbs and nouns, and every pattern in the table."],["Synonyms always replace each other.","Synonyms share some partners, not all."],["Native speakers always agree.","Collocations vary between regions, and some phrases are changing. Check a dictionary or real examples."]]},
+      {table:[["Misconception","Closer to the truth"],["There is a logical reason for each collocation.","Some have a history, but most are habits. You cannot work them out."],["A wrong collocation makes the sentence wrong.","The meaning is usually clear. The sentence sounds less natural, and it may lose points in an exam or sound odd in a job application."],["Collocations are only verb + noun.","They also include adjectives, adverbs and nouns, and every pattern in the table."],["Synonyms always replace each other.","Synonyms share some partners, not all."],["Native speakers always agree.","Collocations vary between regions, and some phrases are changing. Check a dictionary or real examples."]]},
       {terms:["hew-collocation","hew-collocate","hew-light-verb","hew-corpus"]}
     ]},
     {h:"Why this matters to you", body:[
@@ -127,7 +127,7 @@ ICA.addUnit({
     {id:"e5u5-l1-x7", type:"order", q:"Put these steps in a good order for checking a doubtful collocation.", items:[
       {t:"Notice that a phrase feels odd, and write down the two or three alternatives", why:"Start by writing down the phrases you want to check. You can’t compare them if you don’t have them in front of you."},
       {t:"Look up the noun in a learner’s dictionary and read its examples", why:"A dictionary is quick. It shows you the usual partners of the noun and any US or UK label."},
-      {t:"Search the candidates in real English and compare how many examples each has", why:"A search shows you what people really write and say."},
+      {t:"Search the possible phrases in real English and compare how many examples each has", why:"A search shows you what people really write and say."},
       {t:"Read some of the example lines and note the text types", why:"The numbers alone can mislead you. The example lines show how people use the phrase."},
       {t:"Write the whole phrase, with an example sentence, in your notebook", why:"Writing it down at the end helps you remember what you found."}
     ]},
@@ -185,7 +185,7 @@ ICA.addUnit({
       {table:[["Meaning","Example"],["remove clothes or an object","Take off your coat."],["leave the ground (a plane)","The plane took off at noon."],["start to succeed quickly","Her new business took off."],["not work for a time","I’m taking Friday off."]]},
       "Particles do have common ideas. *Up* often shows a direction or a result that is finished (*eat up*, *use up*). *Off* often shows something separate or something that stops (*cut off*, *switch off*). *Out* often shows something leaving or going to an end (*run out*, *sort out*). These are only hints. They are not rules, and a particle can mean different things in different verbs.",
       {ex:"A teacher asks, “Who can help me hand out the papers?” A new learner hears *hand* and *out* and thinks of passing something outside the room. In this phrase *hand out* means “give one to each person.” The particle *out* here shows distribution, and the learner can work this out only after meeting a few examples.", label:"Example"},
-      {h:"A quick stress test"},
+      {h:"A quick test with stress"},
       "In speech, there is a useful clue from stress, which you met in Unit 3. In a phrasal verb, the particle usually carries the stress: *pick it UP*, *give UP*. In a prepositional verb, the verb is usually stressed: *LOOK after her*, *LISTEN to it*. If you can say the verb with the particle stressed, the particle is probably an adverb and not a preposition."
     ]},
     {h:"Separable and inseparable", body:[
@@ -346,7 +346,7 @@ ICA.addUnit({
     {h:"Idioms and international listeners", body:[
       "English is used all over the world, often between two people who do not have English as a first language. The World Englishes elective looks at this in more detail. When a speaker from Japan, a speaker from Brazil and a speaker from Poland meet in English, a phrase such as *we need to touch base* may not be known to any of them. Idioms often come from one culture, one sport or one era, so they are among the most common reasons for confusion.",
       "A careful speaker has several choices. The aim is to be clear, not to remove all color.",
-      {ol:["**Say it plainly first.** *Let’s talk briefly after the meeting* is clearer than *let’s touch base*.","**Add a plain follow-up.** If you use an idiom, follow it with the plain meaning: *We’re on the same page. We agree.*","**Check understanding.** Ask: *Does that make sense?*","**Do not stack idioms.** Two or three idioms in one sentence is a lot, even for a native listener.","**Accept that listeners may stop you.** It is normal to ask, “What does that mean?”"]},
+      {ol:["**Say it plainly first.** *Let’s talk briefly after the meeting* is clearer than *let’s touch base*.","**Add a plain follow-up.** If you use an idiom, follow it with the plain meaning: *We’re on the same page. We agree.*","**Check understanding.** Ask: *Does that make sense?*","**Do not put many idioms together.** Two or three idioms in one sentence is a lot, even for a native listener.","**Accept that listeners may stop you.** It is normal to ask, “What does that mean?”"]},
       "Listeners help too. When you meet an idiom you do not know, you can ask. Native speakers usually enjoy explaining one."
     ]},
     {h:"Common misconceptions", body:[
@@ -462,7 +462,7 @@ ICA.addUnit({
     {h:"Register: choosing the level", body:[
       "[[hew-register|Register]] is the level of formality of language. You use a different register to chat with a friend, to write an essay and to speak to a customer. Most learners need three levels.",
       {table:[["Level","Where you meet it","Examples"],["Informal","Talking with friends, texting, relaxed emails","gonna, kids, guy, pal, a bit, stuff"],["Neutral","Most speech and writing, news, general reading","going to, children, man, friend, a little, things"],["Formal","Reports, official letters, academic writing","commence, purchase, assist, require, sufficient, somewhat"]]},
-      "Neutral is the safest middle. If you are unsure, neutral words are rarely wrong. A very formal word in a casual chat sounds odd, even funny: *I shall commence the cleaning* is a joke between friends. A very informal word in a formal setting can sound careless: *We’re gonna send you a new part* in a first letter to a customer.",
+      "Neutral is the safest choice. If you are unsure, neutral words are rarely wrong. A very formal word in a casual chat sounds odd, even funny: *I shall commence the cleaning* is a joke between friends. A very informal word in a formal setting can sound careless: *We’re gonna send you a new part* in a first letter to a customer.",
       {h:"Why so many formal words come from French and Latin"},
       "English has a layered vocabulary, and history explains much of it. After the Norman Conquest in 1066, French became the language of the court and of law in England for generations. Large numbers of French words entered English, and later many Latin words came in through writing and scholarship. The result is that everyday ideas often have a short Old English word and a longer French or Latin one.",
       {table:[["Everyday (Old English)","More formal (French or Latin)"],["start, begin","commence"],["help","assist"],["buy","purchase"],["need","require"],["tell","inform"],["show","demonstrate"],["enough","sufficient"]]},
@@ -547,7 +547,7 @@ ICA.addUnit({
       {v:7200, tol:0, why:"You multiplied 600 by 12. To compare the two rates, divide them."},
       {v:0.02, tol:0.005, why:"You divided 12 by 600. This compares *commence* with *start*, so turn it around."}
     ]},
-    {id:"e5u5-l4-x8", type:"explain", q:"Tomás tells you: “I always choose the most formal word, such as *commence* or *purchase*, because I want to sound educated.” Explain what is right and what is wrong in this idea, and give better advice.", size:"3–5 sentences", hint:"Think about the reader, the setting, neutral words and the effect of a word in speech.", model:"Tomás is right that formal words are useful, because they fit reports, legal letters and academic writing. But register means choosing the word that suits the setting, so *commence* in a chat with friends sounds stiff or even funny. Neutral words such as *start* and *buy* are safe in most places and are still correct. Better advice is to learn both levels for common ideas, to read the dictionary label, and to match the register of the reader. Clear and suitable words show more control than long words.", points:["Says that formal words are useful in formal settings","Says that the right word depends on the setting and the reader","Mentions neutral words as the safe middle","Gives practical advice such as dictionary labels and matching the reader"]}
+    {id:"e5u5-l4-x8", type:"explain", q:"Tomás tells you: “I always choose the most formal word, such as *commence* or *purchase*, because I want to sound educated.” Explain what is right and what is wrong in this idea, and give better advice.", size:"3–5 sentences", hint:"Think about the reader, the setting, neutral words and the effect of a word in speech.", model:"Tomás is right that formal words are useful, because they fit reports, legal letters and academic writing. But register means choosing the word that suits the setting, so *commence* in a chat with friends sounds stiff or even funny. Neutral words such as *start* and *buy* are safe in most places and are still correct. Better advice is to learn both levels for common ideas, to read the dictionary label, and to match the register of the reader. Clear and suitable words show more control than long words.", points:["Says that formal words are useful in formal settings","Says that the right word depends on the setting and the reader","Mentions neutral words as the safe choice","Gives practical advice such as dictionary labels and matching the reader"]}
    ],
    apply:{
     intro:"Test register and connotation with real evidence. You need a free dictionary and a free COCA account at english-corpora.org. Free accounts may have daily search limits, so check the site’s terms.",
@@ -566,7 +566,7 @@ ICA.addUnit({
      {t:"Soften three messages", how:[
        "Write three blunt messages: a request, a refusal and a disagreement.",
        "Rewrite each one at two levels of politeness, using modals, past tense and hedges.",
-       "Read your versions aloud. Mark any that sound too nervous, and trim them."
+       "Read your versions aloud. Mark any that sound too nervous, and make them shorter."
      ], write:"Blunt… softer… softest… (three messages)"}
     ],
     proof:"Notes on three words with their labels and feelings. A short COCA comparison of one formal and one everyday word. Three messages written at two levels of politeness."
@@ -603,7 +603,7 @@ ICA.addUnit({
     ]},
     {h:"Why false friends happen", body:[
       "False friends are not random. Most of them come from a few common processes.",
-      {list:["**A shared old word went two ways.** French *actuellement* and English *actually* both come from Latin *actualis*. French kept the sense “now,” and English moved to “in fact.” Spanish *embarazada* and English *embarrassed* both go back to an older word for “to block or hinder.” Spanish used it for pregnancy, and English used it for an awkward feeling.","**A borrowed word kept only one sense.** English took *camera* from the Latin phrase *camera obscura*, “dark room,” the name of an early device for making images. Italian kept the ordinary meaning, “room.”","**A meaning shifted over time.** German *Gift* first meant “something given.” A gentle way to say “a dose (of poison)” slowly became its main meaning. The old sense survives in *Mitgift*, “dowry.”","**A language built new words from English parts.** German *Handy* means a cell phone, and French *un smoking* is a tuxedo. English does not use either word in that way. Japanese has many words of this kind, called *wasei-eigo*."]},
+      {list:["**A shared old word went two ways.** French *actuellement* and English *actually* both come from Latin *actualis*. French kept the sense “now,” and English moved to “in fact.” Spanish *embarazada* and English *embarrassed* both go back to an older word for “to block or hinder.” Spanish used it for pregnancy, and English used it for an awkward feeling.","**A borrowed word kept only one sense.** English took *camera* from the Latin phrase *camera obscura*, “dark room,” the name of an early device for making images. Italian kept the ordinary meaning, “room.”","**A meaning shifted over time.** German *Gift* first meant “something given.” People used it as a gentle way to say “a dose (of poison),” and this slowly became its main meaning. The old sense survives in *Mitgift*, “dowry.”","**A language built new words from English parts.** German *Handy* means a cell phone, and French *un smoking* is a tuxedo. English does not use either word in that way. Japanese has many words of this kind, called *wasei-eigo*."]},
       "Knowing these processes helps in two ways. It makes false friends easier to remember, and it reminds you that the other language is not “wrong.” Each word follows the history of its own language."
     ]},
     {h:"How to explain a false friend kindly", body:[
@@ -628,7 +628,7 @@ ICA.addUnit({
       "Three things happen to a borrowed word.",
       {list:["**Sounds change.** English speakers add the stress and vowel patterns of English. Japanese *karaoke* (ka-ra-o-ke, with even beats) becomes *ker-ee-OH-kee*, with one strong syllable. French *croissant* loses its French vowels in most English speech. Unit 3 explains why.","**Meanings change.** *Shampoo* moved from massage to hair washing. *Tycoon* was a Japanese title for the shogun, and now it means a rich business person.","**Grammar adapts.** Borrowed nouns may take an English plural, keep the plural of the source language, or stay unchanged: *cactuses* or *cacti*, *emojis* or *emoji*, *tsunamis* or *tsunami*."]},
       "Sometimes English speakers invent a false link. Many think *emoji* comes from *emotion* or *emoticon*. In fact it comes from Japanese *e* (picture) and *moji* (character). The match with *emotion* is an accident. Dictionaries such as Merriam-Webster give the origin in a short note at the end of the entry, and the Online Etymology Dictionary gives more.",
-      "Most borrowed words name things that English did not already have a word for: *sushi*, *safari*, *yoga*, *tango*. These usually keep their meanings. Words that meet an existing English word, like *shampoo*, are the ones most likely to shift."
+      "Most borrowed words name things that English did not already have a word for: *sushi*, *safari*, *yoga*, *tango*. These usually keep their meanings. Words that are close in meaning to an existing English word, like *shampoo*, are the ones most likely to shift."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["False friends are a problem for one language only.","Every language pair has them: Spanish, French, German, Italian, Japanese and many more. Even US and UK English have a few, such as *pants*."],["A borrowed word keeps its meaning.","Sounds, spelling and meanings often change. *Shampoo* first meant a massage in English."],["Words that look alike always share a source.","Many do, but some match by accident. *Emoji* has nothing to do with *emotion*."],["A false friend is a mistake in the other language.","It is a normal word in its own language. It causes trouble only when it is used as if it were English."],["If a word sounds like English, it will be understood.","The sound may help, but the meaning may differ, so check the context."]]},
@@ -797,7 +797,7 @@ ICA.addUnit({
       {h:"US and UK"},
       "Varieties differ. US English often says *take a shower* and *fill out a form*. UK English often says *have a shower* and *fill in a form*, and it also uses *take a decision*. Dictionaries label such differences.",
       {h:"How to check"},
-      {list:["Read the examples and any collocation box in a learner’s dictionary such as the Cambridge Dictionary or the Oxford Learner’s Dictionaries.","Search a collection of real English such as COCA for two candidates and compare how often each appears.","Read the example lines, not only the numbers."]},
+      {list:["Read the examples and any collocation box in a learner’s dictionary such as the Cambridge Dictionary or the Oxford Learner’s Dictionaries.","Search a collection of real English such as COCA for two possible phrases and compare how often each appears.","Read the example lines, not only the numbers."]},
       {tip:"Change one word at a time when you compare. That shows exactly where the habit is."}
      ],
      pro:[
@@ -878,7 +878,7 @@ ICA.addUnit({
      ],
      builder:[
       "Dictionaries give labels for register and connotation: *formal*, *informal*, *slang*, *old-fashioned*, *offensive*, *approving*, *disapproving*, *humorous*. Read them every time you learn a new word.",
-      "A useful scale has three levels. Informal words include *kids*, *gonna* and *pal*. Neutral words include *children*, *going to* and *friend*. Formal words include *commence*, *purchase* and *assist*. Neutral is the safe middle.",
+      "A useful scale has three levels. Informal words include *kids*, *gonna* and *pal*. Neutral words include *children*, *going to* and *friend*. Formal words include *commence*, *purchase* and *assist*. Neutral is the safe choice.",
       {h:"Why the layers?"},
       "After the Norman Conquest of 1066, French was the language of the court and of law in England for a long time. French words entered English, and Latin words followed through writing and scholarship. This is one reason for pairs such as *cow* and *beef*. The origin is a hint, not a rule, because many French and Latin words are completely ordinary (*use*, *people*, *table*).",
       {h:"Politeness"},

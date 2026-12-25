@@ -20,7 +20,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · What dirty data looks like ===================== */
   {id:"t3u3-l1", title:"What dirty data looks like", minutes:77,
-   hook:{q:"A volunteer list has a Town column. It contains “Port Ellis”, “port ellis”, “Port Ellis ” (with a space at the end) and “PORT ELLIS”. To a person that’s one town. How many different values does an exact, character-by-character comparison see?", options:["1","2","3","4"], answer:3, reveal:"**4.** An exact comparison checks every character. A capital P is a different character from a small p, and a space at the end is a character too. Some spreadsheet tools, such as COUNTIF, ignore capitals. But they don’t ignore the hidden space, so even they see two values. This lesson is a field guide to that kind of dirt, and to the habits that let you clean it safely."},
+   hook:{q:"A volunteer list has a Town column. It contains “Port Ellis”, “port ellis”, “Port Ellis ” (with a space at the end) and “PORT ELLIS”. To a person that’s one town. How many different values does an exact, character-by-character comparison see?", options:["1","2","3","4"], answer:3, reveal:"**4.** An exact comparison checks every character. A capital P is a different character from a small p, and a space at the end is a character too. Some spreadsheet tools, such as COUNTIF, ignore capitals. But they don’t ignore the hidden space, so even they see two values. This lesson shows you how to recognize that kind of dirt, and which habits let you clean it safely."},
    goals:[
      "Name the common kinds of dirty data, such as hidden spaces, different spellings, numbers stored as text, codes for missing values and duplicates",
      "Explain what each problem does to counts, totals and lookups",
@@ -42,7 +42,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Use the table above, with paper or your phone’s calculator. (a) How many volunteers live in Port Ellis, once every spelling is written the same way? (b) How many live in Kerrow? (c) An exact count found 41 for Port Ellis. How many people did it miss? The answers are at the start of the next part."
     ]},
-    {h:"A field guide to dirt", body:[
+    {h:"Common kinds of dirty data", body:[
       "**Answers to Your turn 1:** (a) 41 + 6 + 3 + 2 + 4 + 1 = **57**. (b) 22 + 2 = **24**. (c) 57 − 41 = **16** people were missed. Same data, same people: the only change is that each town is now written one way.",
       "Most messy data has a few familiar problems. Learn to recognize them and you can clean almost anything. The lessons after this one show how to fix each of them.",
       {table:[["Problem","Looks like","What goes wrong"],
@@ -99,7 +99,7 @@ ICA.addUnit({
         ["Fix with a rule","The right value is certain, and you can write the rule down","Remove spaces at the ends; write every town in one agreed spelling"],
         ["Fix with evidence","Another source shows the true value","Village `49` corrected using GPS and interview date; a typo checked against the paper form"],
         ["Flag and leave","You can’t know the true value","Age 214: mark it as a problem, set it to missing in the clean copy, and note why"]]},
-      "Never delete awkward rows without a note, or change values just because they are unusual. A volunteer aged 92 is unusual, not wrong. Removing real but surprising values makes results show what people expected instead of what is true.",
+      "Never delete problem rows without a note, or change values just because they are unusual. A volunteer aged 92 is unusual, not wrong. Removing real but surprising values makes results show what people expected instead of what is true.",
       {warn:"“Cleaning” that changes meaning is not cleaning. If you aren’t sure two values mean the same thing (`Kerrow` and `Kerrow North` may be two different places), ask someone who knows, or keep them separate."}
     ]},
     {h:"Keep raw data raw, and clean in order", body:[
@@ -157,7 +157,7 @@ ICA.addUnit({
       {t:"Find and resolve duplicate records", why:"It’s easiest to see duplicates when all the values are written the same way."},
       {t:"Check counts against the “before” numbers and finish the log", why:"With a check at the end, Oluwaseun knows that nothing was lost by accident."}]},
    ],
-   apply:{intro:"Look at a real or practice dataset with fresh eyes. Any spreadsheet works: a club list, household spending, a class register, or the food bank list from this lesson typed into a sheet.", tasks:[
+   apply:{intro:"Look at a real or practice dataset as if you’ve never seen it before. Any spreadsheet works: a club list, household spending, a class register, or the food bank list from this lesson typed into a sheet.", tasks:[
      {t:"List the distinct values in one text column", how:["Open the sheet and pick a column of words, such as Town, Category or Status.","In an empty cell to the right, type `=UNIQUE(` then the column’s range, such as `B2:B40`, then `)`. Press Enter.","Read the list. Note every pair of values that look like the same thing written differently, and any value with a hidden space (it looks like another value but has its own line).","Numbers app, or no UNIQUE in your app: sort the column from A to Z and read down it instead."], write:"Which values look like the same thing written differently?"},
      {t:"Write a “fix, flag or leave” list", how:["For each problem you found, write one line. Say what the problem is and how many rows it affects. Then say whether you would fix it with a rule, fix it with evidence, or flag it.","For each “fix with a rule”, write the rule in one sentence. For example: “Write every town with a capital first letter and no spaces at the ends.”"], write:"Your problem list and rules"}
    ], proof:"A list of the distinct values in one column, and a short list of its problems, each marked fix with a rule, fix with evidence, or flag, with the rule written out."},
@@ -174,7 +174,7 @@ ICA.addUnit({
      "Turn finished formulas into plain values with paste values"
    ],
    learn:[
-    {h:"Clean beside, not on top: helper columns", body:[
+    {h:"Clean in a new column, not over the original: helper columns", body:[
       {lead:"In a spreadsheet, the safest way to clean is to put a formula in a new column next to the messy one. The original stays, and the cleaned version appears beside it."},
       "Say column A holds town names typed by volunteers. In B2 you type `=TRIM(A2)` and fill it down. **TRIM** removes spaces at the start and end of a text, and turns runs of spaces in the middle into one space. Column B now shows a cleaned town for every row, and column A is unchanged. This extra column is a [[helper-column]].",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="t3u3a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="90" y="22" text-anchor="middle">A: Town (raw)</text><text x="250" y="22" text-anchor="middle">B: Town (clean)</text><rect class="d-lup" x="20" y="32" width="140" height="30"/><text x="30" y="52">␣port ellis</text><rect class="d-lup" x="20" y="62" width="140" height="30"/><text x="30" y="82">PORT ELLIS␣</text><rect class="d-lup" x="20" y="92" width="140" height="30"/><text x="30" y="112">kerrow</text><rect class="d-sage" x="180" y="32" width="140" height="30"/><text x="190" y="52">Port Ellis</text><rect class="d-sage" x="180" y="62" width="140" height="30"/><text x="190" y="82">Port Ellis</text><rect class="d-sage" x="180" y="92" width="140" height="30"/><text x="190" y="112">Kerrow</text><text class="s" x="250" y="142" text-anchor="middle">B2: =PROPER(TRIM(A2))</text><path class="d-ink" d="M170 156V186" stroke-width="2" marker-end="url(#t3u3a2)"/><rect class="d-soft" x="20" y="190" width="300" height="56" rx="8" stroke-width="2"/><text x="170" y="214" text-anchor="middle">Check: compare A and B row by row</text><text class="s" x="170" y="234" text-anchor="middle">look at the distinct values in B</text><path class="d-ink" d="M170 246V276" stroke-width="2" marker-end="url(#t3u3a2)"/><rect class="d-gold" x="20" y="280" width="300" height="44" rx="8" stroke-width="2"/><text x="170" y="307" text-anchor="middle">Copy B, paste values only</text></svg>', alt:"Column A holds three raw town values with stray spaces and mixed case. Column B uses the formula =PROPER(TRIM(A2)) to show Port Ellis, Port Ellis and Kerrow. Arrows lead to checking the two columns, then copying column B and pasting values only.", cap:"Clean in a helper column, check, then paste values. The raw column (or a raw copy of the sheet) stays as evidence."},
@@ -310,7 +310,7 @@ ICA.addUnit({
       "Even with these settings, `Stella Road` still contains `St` with a capital S. So before you replace, use **Find** to look at every matching cell. If any of them shouldn’t change, make the search more exact first, for example `␣St` at the end of the text."
     ]},
     {h:"Safer: replace in a helper column", body:[
-      "For anything more than a quick one-off, use SUBSTITUTE in a helper column instead. You met it in the last lesson: `SUBSTITUTE(text, old, new)`. The difference from find and replace is that you can see every result before you keep it.",
+      "For anything more than one quick change, use SUBSTITUTE in a helper column instead. You met it in the last lesson: `SUBSTITUTE(text, old, new)`. The difference from find and replace is that you can see every result before you keep it.",
       "Write down your **agreed spellings** first: a short list of each wrong form and the form that replaces it, such as `Port Ellis` in place of `Pt. Ellis`. That list becomes part of your cleaning notes.",
       {h:"Your turn 3"},
       "Go back to the first sheet of your Cleaning practice spreadsheet, where column C holds the trimmed towns from the last lesson. Then:",
@@ -413,7 +413,7 @@ ICA.addUnit({
         "Turning a code into a blank should leave a SUM the same for text codes (`n/a` was skipped anyway), and lower it for number codes (999 was being added).",
         "Fixing spellings should change **no** totals at all. If a total moves when you only fixed towns, something went wrong."
       ]},
-      {key:"Clean the text, then convert the type, then check: a SUM or a count before and after shows whether anything slipped through."}
+      {key:"Clean the text, then convert the type, then check: a SUM or a count before and after shows whether you missed anything."}
     ]}
    ],
    try:[
@@ -912,7 +912,7 @@ ICA.addUnit({
       {t:"A4 holds the number 1", why:"`>1` compares the count with 1. It doesn’t tell you what’s in A4."}]},
     {id:"t3u3-l5-x2", after:3, type:"number", q:"A table has 240 rows. A Duplicates facet on the member ID column shows 18 rows as `true`, made up of 7 different IDs. After removing duplicate rows by member ID (keeping the first of each), how many rows remain?", answer:229, tol:0, unit:"rows", why:"Each of the 7 repeated IDs keeps one row, so 18 − 7 = 11 rows are removed. That leaves 240 − 11 = 229.", wrongs:[{v:222, tol:0, why:"You removed all 18 flagged rows, and then those 7 members are gone completely. Each repeated ID keeps one row."},{v:233, tol:0, why:"You subtracted the 7 different IDs. Subtract the extra copies instead: 18 − 7 = 11."}]},
     {id:"t3u3-l5-x3", after:4, type:"mcq", q:"Priya matches typed town names to an official list with a similarity cutoff of 0.8. `Ashby Vail` matches both `Ashby Vale` (0.9) and `Ashby Dale` (0.8). What does this show?", options:[
-      {t:"A cutoff finds candidates, but close calls need checking", ok:true, why:"Both scores pass the cutoff, but the person meant only one place. Priya needs something else to decide, such as another person or another field like the postal code."},
+      {t:"A cutoff finds candidates, but borderline cases need checking", ok:true, why:"Both scores pass the cutoff, but the person meant only one place. Priya needs something else to decide, such as another person or another field like the postal code."},
       {t:"The cutoff should be 0, so nothing is missed", why:"With a cutoff of 0, every value would match something, and many of those matches would be wrong."},
       {t:"Fuzzy matching doesn’t work and should never be used for names", why:"Fuzzy matching is good at finding candidates. But a person needs to review what it finds."},
       {t:"The higher score is always the right match", why:"The higher score is usually a good guess, but it’s no guarantee. The person could have meant Ashby Dale and mistyped it."}]},
@@ -1015,7 +1015,7 @@ ICA.addUnit({
    apply:{intro:"Make one real cleaning job repeatable and documented: your own data, or the Sign-ups list.", tasks:[
      {t:"Save the recipe and the clean file (needs a computer)", how:["In OpenRefine, click **Undo / Redo → Extract…**, check your cleaning steps, copy the JSON and save it in a plain text file named `clean_steps.json`.","Optional: create a second project from the original raw data, then **Apply…** that JSON and **Run operations**. Compare the result with your first project.","Remove all facets, check the row count, and choose **Export → Comma-separated value**.","**Phone only?** In your spreadsheet, keep the raw column, the helper columns and a final column of pasted values side by side. They are your recipe."]},
      {t:"Write the cleaning log", how:["Start with the file (or sheet) names and the row counts in and out.","List each step with its rule and how many cells or rows it changed.","Add each judgment call with its reason, such as what you kept separate and why.","Finish with your checks: rows, distinct values and at least one total, before and after."], write:"Your cleaning log"}
-   ], proof:"A clean file, and a cleaning log that someone else could follow, with numbers that check out (plus `clean_steps.json` if you used OpenRefine)."},
+   ], proof:"A clean file, and a cleaning log that someone else could follow, with numbers that are correct (plus `clean_steps.json` if you used OpenRefine)."},
    read:[{book:"dcss", where:"OpenRefine for Social Science Data → “Working with OpenRefine” → “Using undo and redo”, then “Using scripts” and “Exporting and Saving Data from OpenRefine”", note:"In OpenRefine 3.10 the Apply button is called “Run operations” rather than “Perform operations”."}]
   }
   ],

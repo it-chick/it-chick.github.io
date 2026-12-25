@@ -124,7 +124,7 @@ ICA.addUnit({
               cap:"The whole て-form system on one card: five godan rows, one exception, and the two other groups."
             },
             {
-              tip:"Many learners memorize the table as a little chant: “う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して”, and then “[行]{い}く → [行]{い}って”. Say it aloud a few times a day for a week, and it will stick."
+              tip:"Many learners memorize the table as a little chant: “う・つ・る → って, む・ぶ・ぬ → んで, く → いて, ぐ → いで, す → して”, and then “[行]{い}く → [行]{い}って”. Say it aloud a few times a day for a week, and you’ll remember it."
             }
           ]
         },
@@ -225,7 +225,7 @@ ICA.addUnit({
         {
           h:"Practice little and often",
           body:[
-            "The て-form is the first big hurdle in Japanese grammar, and almost everyone mixes up the rows at first. That is normal. Forgetting and relearning is how memory works; short, spaced review fixes it far better than one long session."
+            "The て-form is the first big challenge in Japanese grammar, and almost everyone mixes up the rows at first. That is normal. Forgetting and relearning is how memory works; short, spaced review fixes it far better than one long session."
           ]
         },
         {
@@ -524,7 +524,7 @@ ICA.addUnit({
               ex:"[宿題]{しゅくだい}をしてから、テレビを[見]{み}ます。\nI watch TV after doing my homework.\n\n[手]{て}を[洗]{あら}ってから、[食]{た}べましょう。\nLet’s wash our hands before we eat. (Literally: after washing our hands, let’s eat.)",
               label:"～てから"
             },
-            "Compare the two. ～て、～ simply lists actions in order. ～てから puts weight on the order: first one thing is finished, and only then the next begins. Use ～てから when the order matters, as with washing your hands before eating."
+            "Compare the two. ～て、～ simply lists actions in order. ～てから emphasizes the order: first one thing is finished, and only then the next begins. Use ～てから when the order matters, as with washing your hands before eating."
           ]
         },
         {
@@ -805,11 +805,11 @@ ICA.addUnit({
                 ["はい、どうぞ。", "Yes, go ahead. Very common and friendly."],
                 ["はい、いいですよ。", "Yes, that’s fine. Common and friendly."],
                 ["すみません、ちょっと…。", "Sorry, that’s a bit… (no) The usual polite way to refuse. The sentence is left unfinished on purpose."],
-                ["いいえ、～てはいけません。", "No, you must not. Strong. It sounds like a rule or a telling-off."]
+                ["いいえ、～てはいけません。", "No, you must not. Strong. It sounds like a rule or a scolding."]
               ]
             },
             {
-              tip:"Japanese speakers often refuse indirectly. A trailing ちょっと… with an apologetic tone is a clear “no”, and it is kinder than saying いいえ outright. When you hear it, don’t ask again."
+              tip:"Japanese speakers often refuse indirectly. An unfinished ちょっと… with an apologetic tone is a clear “no”, and it is kinder than saying いいえ outright. When you hear it, don’t ask again."
             }
           ]
         },
@@ -1443,7 +1443,7 @@ ICA.addUnit({
                 "**Writing** such as diaries, notes and articles, in the [[futsuu-tai|plain style]] ([普通体]{ふつうたい})."
               ]
             },
-            "Learning the plain forms now pays off twice: they are the building blocks of most N4 grammar, and they are how your Japanese friends will talk to you."
+            "Learning the plain forms now helps you in two ways: they are the building blocks of most N4 grammar, and they are how your Japanese friends will talk to you."
           ]
         },
         {
@@ -1777,8 +1777,8 @@ ICA.addUnit({
             {
               list:[
                 "**For your own wishes, or a question to a friend.** [何]{なに}が[食]{た}べたいですか (What do you want to eat?) is fine with friends and people at your own level.",
-                "**Not for other people’s minds.** Japanese doesn’t normally state someone else’s wishes as a fact, because you can’t see inside their head. Instead of ✗ “ロドリゴさんはすしが[食]{た}べたいです” (it sounds as if you can read his mind), report what you know: ロドリゴさんはすしが[食]{た}べたいと[言]{い}っています (Rodrigo says he wants to eat sushi). You will meet another way, ～たがっています, at N4 (Unit 7, in the lesson on ～かた and ～たがる).",
-                "**Not as an offer to someone senior.** [先生]{せんせい}、コーヒーが[飲]{の}みたいですか sounds as if you are probing your teacher’s private wishes. Offer instead: [先生]{せんせい}、コーヒーはいかがですか (Would you like some coffee?)."
+                "**Not for what other people want.** Japanese doesn’t normally state someone else’s wishes as a fact, because you can’t see inside their head. Instead of ✗ “ロドリゴさんはすしが[食]{た}べたいです” (it sounds as if you can read his mind), report what you know: ロドリゴさんはすしが[食]{た}べたいと[言]{い}っています (Rodrigo says he wants to eat sushi). You will meet another way, ～たがっています, at N4 (Unit 7, in the lesson on ～かた and ～たがる).",
+                "**Not as an offer to someone senior.** [先生]{せんせい}、コーヒーが[飲]{の}みたいですか sounds as if you are asking about your teacher’s private wishes. Offer instead: [先生]{せんせい}、コーヒーはいかがですか (Would you like some coffee?)."
               ]
             }
           ]
@@ -2302,7 +2302,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Numbers stick when you say them about real things. Keep the notes for yourself.",
+        intro:"You remember numbers better when you say them about real things. Keep the notes for yourself.",
         tasks:[
           {
             t:"Read prices aloud",
@@ -2531,7 +2531,7 @@ ICA.addUnit({
                 ["✗ [三百]{さんひゃく}\n✓ [三百]{さんびゃく}", "After さん, ひ → び."]
               ]
             },
-            "Counters are a classic area of forgetting, even for advanced learners. If you get one wrong, people will still understand you. Say the number with the most common counter you know, and pick up the right one when you hear it. More in {{counters}}."
+            "People often forget counters, even advanced learners. If you get one wrong, people will still understand you. Say the number with the most common counter you know, and pick up the right one when you hear it. More in {{counters}}."
           ]
         }
       ],
@@ -2680,7 +2680,7 @@ ICA.addUnit({
         }
       ],
       apply:{
-        intro:"Count real things around you. Saying the numbers aloud helps them stick. Keep the notes for yourself.",
+        intro:"Count real things around you. Saying the numbers aloud helps you remember them. Keep the notes for yourself.",
         tasks:[
           {
             t:"Count things at home or at work",
@@ -3376,7 +3376,7 @@ ICA.addUnit({
                 "The last line uses ～ again for a range of dates: from December 29 to January 3 (じゅうにがつにじゅうくにちから、いちがつみっかまで) the library is closed. This is the New Year holiday, when many offices in Japan close."
               ]
             },
-            "Notice that you didn’t need every kanji to get the meaning. The numbers, [時]{じ}, [月]{がつ}, [日]{にち} and the day of the week carried most of it. That is a useful reading strategy for signs and schedules, and Unit 4 practices it with more real-world texts."
+            "Notice that you didn’t need every kanji to get the meaning. The numbers, [時]{じ}, [月]{がつ}, [日]{にち} and the day of the week told you most of it. That is a useful reading strategy for signs and schedules, and Unit 4 practices it with more real-world texts."
           ]
         },
         {
@@ -3827,7 +3827,7 @@ ICA.addUnit({
         pro:[
           "**Why う → わ?** Verbs such as [買]{か}う once ended in a ふ-like sound (older spelling かふ), and the negative was spelled かはない. Over time this consonant softened to w and then disappeared before every vowel except a, so modern Japanese has [買]{か}わない but [買]{か}います.",
           "**Why ある → ない?** Standard Japanese uses the adjective ない as the negative of ある, and あらない is not used. The classical negative あらず survives in a few set expressions.",
-          "**Older negatives.** ～ず and ～ぬ are the classical negative endings. They survive in set phrases and written styles: [知]{し}らず (without knowing), [知]{し}らぬ[間]{ま}に (before you know it), and the pattern ～ずに (without doing), which lists place at N4 or N3.",
+          "**Older negatives.** ～ず and ～ぬ are the classical negative endings. They survive in set phrases and written styles: [知]{し}らず (without knowing), [知]{し}らぬ[間]{ま}に (before you know it), and the pattern ～ずに (without doing), which study lists put at N4 or N3.",
           "**ない as an adjective** gives a whole family of forms you will meet at N4: ～なくて, ～なければ (if not), ～なくてもいい (don’t have to), ～なければならない (must).",
           "**Polite negatives in speech.** Besides ～ません, conversation often uses ～ないです ([食]{た}べないです). It is common and accepted in everyday speech, but ～ません is the standard polite form and the safer choice in formal situations and tests.",
           "**Plain forms before nouns** (relative clauses, such as [昨日]{きのう}[買]{か}った[本]{ほん}, the book I bought yesterday) and before と[思]{おも}います (I think) are N4 topics. They are the main reason plain forms matter so much."
@@ -3925,10 +3925,10 @@ ICA.addUnit({
         ],
         pro:[
           "**Variants that are both correct.** With 8, both the shrunk and the full forms are used: はっぽん and はちほん, はっかい and はちかい. With 10, じっ is the traditional form and じゅっ is now the usual one in speech; the [常用漢字表]{じょうようかんじひょう} (2010) lists ジッ for [十]{じゅう} with the note that ジュッ is also used, and JMdict lists both じっぽん and じゅっぽん. Teach and test whichever your materials use, and accept the other.",
-          "**Three-floor and how-many-floors.** [三階]{さんがい} and [何階]{なんがい} are the traditional readings; さんかい and なんかい are also common now. [三回]{さんかい} (three times) is only さんかい.",
+          "**Third floor and “how many floors.”** [三階]{さんがい} and [何階]{なんがい} are the traditional readings; さんかい and なんかい are also common now. [三回]{さんかい} (three times) is only さんかい.",
           "**Native counting** (ひとつ…とお) stops at ten; above that, use plain numbers. Two counters keep native forms for low numbers: [人]{にん} (ひとり, ふたり) and the days of the month (ふつか…とおか, はつか).",
           "**Other common counters** you will meet soon: [個]{こ} for small objects (いっこ, ろっこ, はっこ, じゅっこ), [冊]{さつ} for books (いっさつ, はっさつ, じゅっさつ; but ろくさつ), [歳]{さい} for age (いっさい, はっさい, じゅっさい; 20 is usually [二十歳]{はたち}), [杯]{はい} for cups and glasses (いっぱい, さんばい, ろっぱい), and [台]{だい} for machines and vehicles. Notice that 6 shrinks before k- and h-sounds but not before s-sounds (ろくさつ, ろくさい).",
-          "**In practice**, native speakers sometimes fall back on ～つ or [個]{こ} for objects whose counter they aren’t sure of, and they will understand you if you do the same. Learn the common ones well rather than every rare counter."
+          "**In practice**, native speakers sometimes just use ～つ or [個]{こ} for objects whose counter they aren’t sure of, and they will understand you if you do the same. Learn the common ones well rather than every rare counter."
         ]
       },
       related:["time-and-dates", "existence-aru-iru", "n5-grammar-patterns", "long-vowels-and-small-tsu"],
@@ -4029,9 +4029,9 @@ ICA.addUnit({
           "Unit 2’s pages ({{japanese-sentence-basics}}, {{particles-wa-ga}}, {{particles-o-ni-de}}, {{i-and-na-adjectives}}, {{masu-verbs}}) give the details for the first rows; this unit’s pages ({{te-form}}, {{nai-and-ta-forms}}, {{requests-and-permission}}, {{counters}}, {{time-and-dates}}) cover the rest."
         ],
         pro:[
-          "**Edges of the N5 list.** Because there is no official list, some patterns appear at N5 in one source and at N4 in another. Common border cases: ～てから (after doing), ほしい (want), まだ～ていません (not yet), ～たことがあります (have done), ～たり～たりします (do things like…), ～ながら (while), ～たほうがいいです (had better), ～ので (because) and ～たがる (someone else wants). This track teaches the first three here at N5 and the others at N4. ～たことがある and ～たり are in Unit 5, Lesson 9, and ～ので is in Unit 5, Lesson 12. ～たほうがいい is in Unit 6, Lesson 13, with ～てみる. ～ながら is in Unit 7, Lesson 13, with ～のに and ～し. ～たがる is in Unit 7, Lesson 10, with ～かた. Other textbooks and lists draw the line in different places, so don’t worry if yours differs.",
-          "**What the test does with grammar.** At N5, grammar has its own part of the test, in the section “Language Knowledge (Grammar)・Reading”: questions ask you to choose the right particle or form for a gap, to put parts of a sentence in order, and to choose words that fit a short text. Reading and listening questions then use the same grammar in context. Knowing a form passively is not enough; practice choosing between near neighbors (は or が, に or で, ～ています or ～ます, どちら or どれ).",
-          "**Why the て-form and plain forms matter so much.** Almost all N4 grammar is built on them: ～てみる, ～てしまう, ～ておく, ～と[思]{おも}う, ～つもり, relative clauses, conditionals. Time spent making them automatic now pays back many times.",
+          "**Patterns on the border of N5.** Because there is no official list, some patterns appear at N5 in one source and at N4 in another. Common border cases: ～てから (after doing), ほしい (want), まだ～ていません (not yet), ～たことがあります (have done), ～たり～たりします (do things like…), ～ながら (while), ～たほうがいいです (had better), ～ので (because) and ～たがる (someone else wants). This track teaches the first three here at N5 and the others at N4. ～たことがある and ～たり are in Unit 5, Lesson 9, and ～ので is in Unit 5, Lesson 12. ～たほうがいい is in Unit 6, Lesson 13, with ～てみる. ～ながら is in Unit 7, Lesson 13, with ～のに and ～し. ～たがる is in Unit 7, Lesson 10, with ～かた. Other textbooks and lists draw the line in different places, so don’t worry if yours differs.",
+          "**What the test does with grammar.** At N5, grammar has its own part of the test, in the section “Language Knowledge (Grammar)・Reading”: questions ask you to choose the right particle or form for a gap, to put parts of a sentence in order, and to choose words that fit a short text. Reading and listening questions then use the same grammar in context. Knowing a form passively is not enough; practice choosing between similar forms (は or が, に or で, ～ています or ～ます, どちら or どれ).",
+          "**Why the て-form and plain forms matter so much.** Almost all N4 grammar is built on them: ～てみる, ～てしまう, ～ておく, ～と[思]{おも}う, ～つもり, relative clauses, conditionals. Time spent making them automatic now will help you many times later.",
           "**Next steps.** Unit 4 covers N5 kanji, vocabulary and reading. Unit 5 turns the plain forms into natural casual speech. For more practice with audio, the Japan Foundation’s Irodori course (A1 to A2/B1) and Tae Kim’s free online guide are good companions."
         ]
       },

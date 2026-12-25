@@ -248,7 +248,7 @@ ICA.addUnit({
       {
        "ol": [
         "Thread the needle, and make a quilter’s knot.",
-        "Come up from the back. Make five stitches of any kind. They can be wild.",
+        "Come up from the back. Make five stitches of any kind. They can be as messy as you like.",
         "Go to the back, and finish with the loop knot.",
         "Now pull on the first stitch and on the last one."
        ]
@@ -1245,7 +1245,7 @@ ICA.addUnit({
          "url": "https://repairwhatyouwear.com/core-mending-skills/"
         }
        ],
-       "note": "The first title also says “with sewing machine”. You only need the part by hand."
+       "note": "The first title also says “by machine”. You only need the part about sewing by hand."
       },
       {
        "fig": "<svg viewBox=\"0 0 340 346\"><g class=\"mirror\"><circle class=\"d-gold\" cx=\"90\" cy=\"92\" r=\"56\" stroke-width=\"2.5\"/><rect class=\"hk\" x=\"86.5\" y=\"24\" width=\"7\" height=\"136\" rx=\"3\"/><path class=\"y2\" d=\"M72 74 L108 110\"/><path class=\"d-rosel\" stroke-width=\"3.2\" d=\"M72 110 L108 74\"/><circle class=\"d-inkf\" cx=\"72\" cy=\"74\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"72\" cy=\"110\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"108\" cy=\"74\" r=\"4.5\"/><circle class=\"d-inkf\" cx=\"108\" cy=\"110\" r=\"4.5\"/><rect class=\"d-panel\" x=\"24\" y=\"272\" width=\"132\" height=\"13\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"40\" y=\"257\" width=\"100\" height=\"13\" rx=\"6\" stroke-width=\"2\"/><path class=\"y2\" d=\"M74 285 L74 258 C74 232 106 232 106 258 L106 285\"/><circle class=\"hk\" cx=\"90\" cy=\"250\" r=\"5.5\"/><rect class=\"d-panel\" x=\"184\" y=\"272\" width=\"132\" height=\"13\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"200\" y=\"232\" width=\"100\" height=\"13\" rx=\"6\" stroke-width=\"2\"/><path class=\"y2\" d=\"M236 285 L236 234 Q236 229 241 229 L259 229 Q264 229 264 234 L264 285\"/><path class=\"d-rosel\" stroke-width=\"3.2\" d=\"M230 252 L270 255 M230 259 L270 262 M230 266 L270 269\"/></g><text x=\"64\" y=\"69\" text-anchor=\"end\">1</text><text x=\"116\" y=\"124\" text-anchor=\"start\">2</text><text x=\"64\" y=\"124\" text-anchor=\"end\">3</text><text x=\"116\" y=\"69\" text-anchor=\"start\">4</text><text x=\"20\" y=\"16\" text-anchor=\"start\">From above</text><text x=\"168\" y=\"66\" text-anchor=\"start\">up through 1,</text><text x=\"168\" y=\"84\" text-anchor=\"start\">over the toothpick,</text><text x=\"168\" y=\"102\" text-anchor=\"start\">down through 2</text><text class=\"s\" x=\"168\" y=\"126\" text-anchor=\"start\">Then the same</text><text class=\"s\" x=\"168\" y=\"142\" text-anchor=\"start\">with 3 and 4.</text><text x=\"20\" y=\"206\" text-anchor=\"start\">From the side</text><text x=\"90\" y=\"306\" text-anchor=\"middle\">toothpick in</text><text class=\"s\" x=\"90\" y=\"322\" text-anchor=\"middle\">The thread is loose.</text><text x=\"250\" y=\"306\" text-anchor=\"middle\">toothpick out</text><text class=\"s\" x=\"250\" y=\"322\" text-anchor=\"middle\">Lift the button,</text><text class=\"s\" x=\"250\" y=\"338\" text-anchor=\"middle\">and wrap below it.</text></svg>",
@@ -1258,9 +1258,9 @@ ICA.addUnit({
         "**Thread.** Use double thread, about 40 cm long when it’s doubled. Make a good knot.",
         "**Find the place.** Look for the old holes. If there are none, close the garment, and mark the spot through the buttonhole.",
         "**Anchor.** Start from the back, and make one small stitch at the mark. The knot stays on the back.",
-        "**First leg.** Come up through the cloth and through hole 1. Put a toothpick across the button. Go over it, and down through hole 2 and the cloth.",
-        "**Second leg.** Come up through hole 3, over the toothpick, and down through hole 4.",
-        "**Repeat** both legs three more times. Hold the button still with your cloth hand.",
+        "**First pair of holes.** Come up through the cloth and through hole 1. Put a toothpick across the button. Go over it, and down through hole 2 and the cloth.",
+        "**Second pair of holes.** Come up through hole 3, over the toothpick, and down through hole 4.",
+        "**Repeat** both pairs three more times. Hold the button still with your cloth hand.",
         "**Take out the toothpick,** and lift the button. The loose thread is now between the button and the cloth.",
         "**Make the shank.** Bring the needle up through the cloth, but *not* through the button. Wrap the thread firmly around the stitches, about five times.",
         "**Finish.** Go down to the back, and make your end knot twice."
@@ -1700,7 +1700,7 @@ ICA.addUnit({
      "Somebody cut the sleeve for a patch"
     ],
     "answer": 1,
-    "reveal": "**The last wearer was probably left-handed.** The working hand wears out its sleeve first. A mended thing remembers its people. The museum says that the robe was made completely from reused cloth, and then patched and repaired again."
+    "reveal": "**The last wearer was probably left-handed.** The working hand wears out its sleeve first. A mended thing can tell you about the people who used it. The museum says that the robe was made completely from reused cloth, and then patched and repaired again."
    },
    "learn": [
     {
@@ -1735,7 +1735,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "A useful rule: if a coin covers the hole, try a darn. If it doesn’t, try a patch. It’s only a rule of thumb, and you’re allowed to break it."
+      "A useful rule: if a coin covers the hole, try a darn. If it doesn’t, try a patch. It’s only a rough guide, and you’re allowed to break it."
      ]
     },
     {
@@ -1839,7 +1839,7 @@ ICA.addUnit({
          "url": "https://www.youtube.com/watch?v=7pdDY4dLKdo"
         }
        ],
-       "note": "These titles don’t name a hand. Weaving works from either side, so left-handers can start on the other edge."
+       "note": "These titles don’t say if they’re for the right or left hand. Weaving works from either side, so left-handers can start on the other edge."
       },
       {
        "fig": "<svg viewBox=\"0 0 340 331\"><g class=\"mirror\"><image href=\"../shared/photos/h1/u10-egg.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"331\"/></g></svg>",
@@ -1941,7 +1941,7 @@ ICA.addUnit({
        "list": [
         "**At a repair café,** where neighbors fix things together. Many cities have one.",
         "**In outdoor clothes:** some companies now repair jackets, and leave the patch visible.",
-        "**In a museum:** look for the repairs. Some labels mention them, and some leave the discovery to you."
+        "**In a museum:** look for the repairs. Some labels mention them, and with others, you have to find them yourself."
        ]
       }
      ]
@@ -2170,7 +2170,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Go slowly here. A repair made on a quiet evening is half the joy.",
+    "intro": "Go slowly here. Mending on a quiet evening is a big part of the fun.",
     "tasks": [
      {
       "t": "A small patch or a small darn",
@@ -2319,7 +2319,7 @@ ICA.addUnit({
     {
      "h": "Threading: follow the road",
      "body": [
-      "Your machine’s own manual always wins, because the path is a little different on each model. You can often find the manual online by the number on the machine.",
+      "Your machine’s own manual is always right, because the path is a little different on each model. You can often find the manual online by the number on the machine.",
       {
        "video": [
         {
@@ -2361,7 +2361,7 @@ ICA.addUnit({
     {
      "h": "Your first straight line, safely",
      "body": [
-      "A machine is friendly when you give it a few habits:",
+      "A machine is safe and easy to use when you have a few good habits:",
       {
        "list": [
         "**Fingers stay to the side,** a few centimeters away from the needle.",
@@ -2369,7 +2369,7 @@ ICA.addUnit({
         "**Switch off** before you change the needle, the foot or the thread.",
         "**Unplug** it when you finish, and before you clean it.",
         "**Tie back** long hair and loose sleeves.",
-        "**A bent needle goes away.** Put it in a small jar with a lid.",
+        "**Stop using a bent needle.** Put it in a small jar with a lid.",
         "**Children** use it only with an adult beside them."
        ]
       },
@@ -2789,7 +2789,7 @@ ICA.addUnit({
      "h": "Choose your project",
      "body": [
       {
-       "lead": "This is the day when the stitches become a thing. Choose one path. All of them can be sewn by hand, and all of them can be small."
+       "lead": "This is the day when your stitches turn into something real. Choose one path. All of them can be sewn by hand, and all of them can be small."
       },
       {
        "table": [
@@ -2820,7 +2820,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Not sure? Take the pincushion. It uses two scraps, it forgives everything, and your kit will love it."
+      "Not sure? Take the pincushion. It uses two scraps, small mistakes don’t matter, and it’s a nice thing to have in your kit."
      ]
     },
     {
@@ -2908,7 +2908,7 @@ ICA.addUnit({
        "list": [
         "The cushion is firm, so that the pins stand up.",
         "No filling comes out at the seams.",
-        "The closed gap is hard to find. If you can find it, that’s your signature."
+        "The closed gap is hard to find. If you can find it, that’s fine. It shows that you made it."
        ]
       },
       {
@@ -2956,7 +2956,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Good enough is a real place",
+     "h": "“Good enough” is a real goal",
      "body": [
       "How do you know when it’s finished? Ask three questions:",
       {
@@ -2966,7 +2966,7 @@ ICA.addUnit({
         "**Will I use it?** That’s the best test."
        ]
       },
-      "If all three answers are yes, it’s done. Uneven stitches are the handwriting of the person who made it.",
+      "If all three answers are yes, it’s done. Uneven stitches are like handwriting. They show that a person made it.",
       {
        "h": "Common mistakes"
       },
@@ -3001,7 +3001,7 @@ ICA.addUnit({
        "list": [
         "**Pillows, bags and pockets** are all sewn inside out, and then turned.",
         "**A strong handle:** look for the square with the X on backpacks.",
-        "**At a market:** hold a cloth bag inside out, and find the seams. You can read it now."
+        "**At a market:** hold a cloth bag inside out, and find the seams. Now you can understand how it was made."
        ]
       }
      ]
@@ -3009,7 +3009,7 @@ ICA.addUnit({
     {
      "h": "Look back at the whole unit",
      "body": [
-      "Think of the first lesson, when you threaded a needle and made five wild stitches. Now you can close a seam, hold a hem, save a sock, and read a pattern.",
+      "Think of the first lesson, when you threaded a needle and made five messy stitches. Now you can close a seam, hold a hem, save a sock, and read a pattern.",
       "If you’d like to keep going, crochet and knitting come next in this track. They use yarn instead of thread, and nothing with a sharp point.",
       {
        "h": "Photo credit"
@@ -4590,7 +4590,7 @@ ICA.addUnit({
       "table": [
        [
         "Problem",
-        "Look here"
+        "Likely cause"
        ],
        [
         "The cloth wrinkles around the button",
@@ -4663,7 +4663,7 @@ ICA.addUnit({
     "builder": [
      "**Patch behind:** pin it, sew around the edge, and fill it with rows of running stitch through both layers.",
      "**Darn:** start 6 mm from the hole in healthy cloth. Make parallel lines, and then weave across them. Each row does the opposite of the last one.",
-     "**For the inside of a shoe,** use thin yarn and a light hand, so that the darn stays flat."
+     "**For the inside of a shoe,** use thin yarn and don’t pull hard, so that the darn stays flat."
     ],
     "pro": [
      "**[[life-boro|Boro]]** is patched cloth from Japan, associated with poor rural families in the 1800s and early 1900s. **[[life-sashiko|Sashiko]]** is the running stitch that strengthens it.",

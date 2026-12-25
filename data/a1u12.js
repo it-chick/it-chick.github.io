@@ -66,7 +66,7 @@ ICA.addUnit({
     {h:"Every story needs a point", body:[
       "In everyday speaking, a story is usually a tool. It supports a point: an answer in an interview, a reason in a meeting, a lesson in a class. Without a point, listeners enjoy it and then wonder why you told it.",
       "The [[story-point|point of a story]] is one sentence that the story shows. You can say it before the story, after it, or both:",
-      {list:["Before: “Small checks save big problems. Last spring…”","After: “…and that’s why I always check the date twice now.”"]},
+      {list:["Before: “Small checks prevent big problems. Last spring…”","After: “…and that’s why I always check the date twice now.”"]},
       {key:"If you can’t say the point in one sentence, the story isn’t ready yet."}
     ]},
     {h:"Example: Ana’s point, two ways", body:[
@@ -84,7 +84,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"“Two Saturdays ago, Leila, who is nine, came out of training soaked and went into the locker room. It was so dark that she couldn’t see the wet patch by the showers. She slipped and hit her elbow on the bench. She was fine after a few minutes, but she cried all the way home. Let’s fix the lights before winter, when it’s darker still.”", label:"Model answer to Your turn 1"},
-      "Check yours: one person, one time, a clear moment when something happened, and the point at the end. Notice that the model doesn’t use every fact. Stories choose."
+      "Check yours: one person, one time, a clear moment when something happened, and the point at the end. Notice that the model doesn’t use every fact. A story only uses what it needs."
     ]},
     {h:"Your turn 2: find the point", body:[
       {h:"Your turn 2"},
@@ -100,11 +100,11 @@ ICA.addUnit({
     {h:"Your turn 3: a story for a point", body:[
       {h:"Your turn 3"},
       "Choose one point from the card. Tell a short story, real or clearly imagined, that shows it.",
-      {lab:"speak", task:"a1u12-l1-s1", t:"Your turn 3: a story that carries a point", prompt:"Choose one point from the card and tell a short story that shows it, in about 45 seconds. Use one person, one time and one thing that happened. Say the point clearly, at the start, at the end or both.", seconds:45, textLabel:"Your card", text:"**Choose one point:**\n\n1. Small checks save big problems.\n\n2. Asking for help early saves time.\n\n3. People remember how you made them feel.\n\n**Your story (about 45 seconds):** one person, one time, one thing that happened, and the point said clearly. If you imagine the story, start with “Imagine…”.", rubric:["I said one point from the card clearly","My story had one person, one time and one thing that happened","Something changed or went wrong in the story","The story really showed the point","The story took about 45 seconds (35 to 55)"], model:"Small checks save big problems. Last spring my cousin Dario sent a wedding invitation to two hundred people with the wrong date on it."},
+      {lab:"speak", task:"a1u12-l1-s1", t:"Your turn 3: a story that carries a point", prompt:"Choose one point from the card and tell a short story that shows it, in about 45 seconds. Use one person, one time and one thing that happened. Say the point clearly, at the start, at the end or both.", seconds:45, textLabel:"Your card", text:"**Choose one point:**\n\n1. Small checks prevent big problems.\n\n2. Asking for help early saves time.\n\n3. People remember how you made them feel.\n\n**Your story (about 45 seconds):** one person, one time, one thing that happened, and the point said clearly. If you imagine the story, start with “Imagine…”.", rubric:["I said one point from the card clearly","My story had one person, one time and one thing that happened","Something changed or went wrong in the story","The story really showed the point","The story took about 45 seconds (35 to 55)"], model:"Small checks save big problems. Last spring my cousin Dario sent a wedding invitation to two hundred people with the wrong date on it."},
       "Play it back and check off the rubric. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“Small checks save big problems. Last spring, my cousin Dario printed two hundred wedding invitations. He was in a hurry, so he didn’t ask anyone to read them first. The invitations went out on a Monday. On Wednesday, his aunt called: ‘Dario, the fourteenth is a Thursday. Is that right?’ It wasn’t. The wedding was on the sixteenth. He had to call or message every guest. Now, before he sends anything important, he asks one person to check it. It takes two minutes.”", label:"Model answer (about 45 seconds)"},
+      {ex:"“Small checks prevent big problems. Last spring, my cousin Dario printed two hundred wedding invitations. He was in a hurry, so he didn’t ask anyone to read them first. The invitations went out on a Monday. On Wednesday, his aunt called: ‘Dario, the fourteenth is a Thursday. Is that right?’ It wasn’t. The wedding was on the sixteenth. He had to call or message every guest. Now, before he sends anything important, he asks one person to check it. It takes two minutes.”", label:"Model answer (about 45 seconds)"},
       "Your story will be different. Check the rubric. If your story ran long, the usual cause is too much background before anything happens. Lesson 2 shows how to start closer to the action."
     ]},
     {h:"Common mistakes", body:[
@@ -194,7 +194,7 @@ ICA.addUnit({
       "Labov noticed that each story is built around one event: the most unusual moment, the one with the biggest effect on the people in it. He called it the [[most-reportable-event|most reportable event]]. It is the reason the story is worth telling.",
       "Everything before it builds toward it. Everything after it shows what it led to. When you plan a story, find this moment first. Then ask: what does the listener need to know to feel it?",
       {ex:"Story: a lost passport on a trip.\nMost reportable event: the moment you see the empty pocket at the airport.\nWhat the listener needs before it: where you are, and that the flight leaves in an hour.\nWhat they don’t need: what you had for breakfast.", label:"Example"},
-      {tip:"If a story feels flat, check whether its turning point is clear. Sometimes the speaker rushes past it in one short sentence."}
+      {tip:"If a story feels dull, check whether its turning point is clear. Sometimes the speaker rushes past it in one short sentence."}
     ]},
     {h:"Evaluation: the “so what?”", body:[
       "Labov found that good storytellers keep showing why the events matter. He called this evaluation. It answers the listener’s silent question: “So what?”",
@@ -218,7 +218,7 @@ ICA.addUnit({
       {ol:["Abstract: it tells listeners what the story is about.","Orientation: when, where, who.","Complicating action: the turning point, the rain.","Evaluation: a thought that shows what was at stake.","Resolution: what finally happened.","Coda: it brings the story back to now."]}
     ]},
     {h:"Start close to the action", body:[
-      "The most common problem in spoken stories is a long orientation. The speaker explains the weather, the day of the week and three people who never appear again. Listeners start to drift before anything happens.",
+      "The most common problem in spoken stories is a long orientation. The speaker explains the weather, the day of the week and three people who never appear again. Listeners start to lose interest before anything happens.",
       "A useful test: can you give the orientation in one or two sentences? Who, when, where, and only what the listener needs for the turning point.",
       {table:[["Too much","Enough"],["“So it was a Thursday, or maybe a Wednesday, and I’d had a long week, and my friend Teo, who I know from school, he’s an engineer now, had said…”","“Last spring, I was driving my friend Teo to the airport.”"]]},
       "You can add a detail later, at the moment it matters. Lesson 3 shows how."
@@ -351,7 +351,7 @@ ICA.addUnit({
       {ol:["“On her first day, she gave each of us a one-page plan with our names in different colors.”","“The passenger door only opened from the inside, and you could see the road through a hole in the floor.”","“She talks to her tomatoes every morning, by name.”","“They needed two buses just for the cousins.”"]}
     ]},
     {h:"Dialogue: let people speak", body:[
-      "A short line of [[direct-speech|direct speech]] (the person’s own words) brings a moment back to life. Reported speech (“she said that…”) is shorter but flatter.",
+      "A short line of [[direct-speech|direct speech]] (the person’s own words) brings a moment back to life. Reported speech (“she said that…”) is shorter but less lively.",
       {table:[["Reported speech","Direct speech"],["“My boss told me that I should go home.”","“My boss looked at me and said, ‘Go home. Now.’”"],["“The driver asked if we were lost.”","“The driver leaned out and said, ‘You’re lost, aren’t you?’”"]]},
       {list:["Use one or two lines, at the important moments, not a whole conversation.","Keep each line short, so listeners can follow who is speaking.","Use “said” or “asked”. A small change in your voice is enough. You don’t need to act.","In casual English you will also hear “she goes, ‘…’” and “he was like, ‘…’”. They are normal in relaxed talk. Use “said” at work or on stage."]}
     ]},
@@ -374,7 +374,7 @@ ICA.addUnit({
     ]},
     {h:"Slowing down out loud", body:[
       "In speech, you slow a scene down with your voice as well as your words:",
-      {list:["**Shorter sentences:** “I opened the door. The room was empty. Her bag was gone.”","**A pause just before the turn:** an [[emphatic-pause]] of a second or two lets listeners lean in.","**Slower pace and a lower voice** on the key line. Unit 3 covered this as [[vocal-variety]]."]},
+      {list:["**Shorter sentences:** “I opened the door. The room was empty. Her bag was gone.”","**A pause just before the turn:** an [[emphatic-pause]] of a second or two makes listeners want to hear what comes next.","**Slower pace and a lower voice** on the key line. Unit 3 covered this as [[vocal-variety]]."]},
       "Some English speakers also switch to the present tense at the exciting moment: “So I’m standing at the gate, and the doors close.” This is called the [[historical-present|historical present]]. It is common in casual stories. You can use it or not; just don’t switch back and forth in every sentence."
     ]},
     {h:"Example: one moment, two speeds", body:[
@@ -394,7 +394,7 @@ ICA.addUnit({
       "Your story will be different. Check the rubric. The model is fast at the start and the end, and slow only at the moment the baker sees the name."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A list of adjectives","One or two details a camera could record"],["Ten details","One or two that matter, especially one that pays off later"],["A whole conversation in direct speech","One or two short lines at key moments"],["Acting every voice","A small change of voice is enough"],["Rushing the turning point","Short sentences, a pause, a slower pace"]]}
+      {table:[["Mistake","Better"],["A list of adjectives","One or two details a camera could record"],["Ten details","One or two that matter, especially one that becomes important later"],["A whole conversation in direct speech","One or two short lines at key moments"],["Acting every voice","A small change of voice is enough"],["Rushing the turning point","Short sentences, a pause, a slower pace"]]}
     ]},
     {h:"Key words", body:[
       {terms:["sensory-detail","direct-speech","scene-and-summary","historical-present"]}
@@ -467,8 +467,8 @@ ICA.addUnit({
     {h:"What humor can do, and what can go wrong", body:[
       {lead:"You don’t need to be a comedian. A smile in the first minute is often enough."},
       "*Exploring Public Speaking* (Appendix D) collects what speaking textbooks say about humor. It can win attention, keep it, break a dull stretch, help people feel good about the speaker and ease tension. It can also help people remember, but only if it is connected to the point.",
-      "The same appendix lists the risks. Humor can offend or make a serious topic seem trivial. It can be hard to understand for people with another first language. It can be off the topic, or simply fall flat.",
-      {table:[["Humor can…","Humor can also…"],["Win and keep attention","Offend someone"],["Make listeners like you","Make a serious topic seem small"],["Ease tension","Confuse listeners from other languages"],["Help a point stick, if connected","Fall flat, or distract from the point"]]}
+      "The same appendix lists the risks. Humor can offend or make a serious topic seem trivial. It can be hard to understand for people with another first language. It can be off the topic, or simply not be funny.",
+      {table:[["Humor can…","Humor can also…"],["Win and keep attention","Offend someone"],["Make listeners like you","Make a serious topic seem small"],["Ease tension","Confuse listeners from other languages"],["Help people remember a point, if connected","Get no laugh, or distract from the point"]]}
     ]},
     {h:"Why things are funny: wrong, but OK", body:[
       "Psychologists have many theories of humor. One recent idea is the [[benign-violation|benign violation]] theory of Peter McGraw and Caleb Warren (2010). Something is funny when three things are true: it breaks a rule or an expectation, it still feels harmless, and both happen at the same time.",
@@ -486,11 +486,11 @@ ICA.addUnit({
       "Good targets for kind humor:",
       {list:["A situation everyone shares: printers, traffic, long forms, the weather","Your own small mistakes, lightly","A surprising true detail or number","Something funny that happened earlier in the same event"]},
       "Leave these out, even as a “joke”:",
-      {list:["Groups: nationality, religion, gender, age, body, disability, accent or job","A real person who can’t answer, or who would be embarrassed","Private information","Party-political jokes, unless you are happy to lose half the room (*Exploring Public Speaking* gives the same warning)"]},
+      {list:["Groups: nationality, religion, gender, age, body, disability, accent or job","A real person who can’t answer, or who would be embarrassed","Private information","Party-political jokes, unless you are happy to upset half the people in the room (*Exploring Public Speaking* gives the same warning)"]},
       {warn:"“Just joking” doesn’t make a stereotype harmless. It still tells listeners how you see a group."}
     ]},
     {h:"Humor across languages and cultures", body:[
-      "Wordplay and idioms rarely survive translation, and jokes about local TV or sports can leave half the room outside. In mixed groups, situational humor usually travels best: something everyone in the room has just seen or lived through.",
+      "Wordplay and idioms rarely survive translation, and jokes about local TV or sports can leave half the people in the room confused. In mixed groups, situational humor usually works best: something everyone in the room has just seen or lived through.",
       "Expectations also differ between situations and workplaces. In some workplaces and ceremonies, a joke in a serious speech is welcome; in others it may seem disrespectful. If you’re not sure, watch how others speak first, or ask the organizer.",
       "Some light techniques that need no wordplay:",
       {list:["**Observation:** “Raise your hand if your phone has told you today that your storage is full.”","**The twist in a list of three:** two normal items, then a surprise. Unit 10 called this a [[tricolon]].","**A [[callback-humor|callback]]:** a short return to something funny that happened earlier in the event."]}
@@ -513,7 +513,7 @@ ICA.addUnit({
       {ol:["U: it puts down the speaker’s accent and country. Accents are part of how people speak; they are nothing to apologize for. Better: “If I speak too fast, wave at me.”","K: a shared situation, and harmless.","U: it could embarrass a real person. Leave it out, or check with Daniel first and make it about the projector, not him.","U: a stereotype about age. Leave it out.","K: light self-deprecation.","K: a list of three with a gentle twist."]}
     ]},
     {h:"Delivering a light line", body:[
-      {list:["**Don’t announce it.** “Here’s a funny one…” raises expectations. Just say it.","**Put the surprise at the end.** “…and find out who keeps taking the last coffee.” The twist is the last few words.","**Pause after it.** Give people a second to smile or laugh.","**If it falls flat, move on.** *Exploring Public Speaking* advises not to repeat or explain the joke. Go straight to your next sentence.","**One or two lines is enough.** Humor in a talk is a side dish, not the main course."]},
+      {list:["**Don’t announce it.** “Here’s a funny one…” raises expectations. Just say it.","**Put the surprise at the end.** “…and find out who keeps taking the last coffee.” The twist is the last few words.","**Pause after it.** Give people a second to smile or laugh.","**If nobody laughs, move on.** *Exploring Public Speaking* advises not to repeat or explain the joke. Go straight to your next sentence.","**One or two lines is enough.** Humor in a talk is a side dish, not the main course."]},
       {tip:"A smile is a good result. Many audiences, especially in formal settings or in a second language, smile rather than laugh out loud."}
     ]},
     {h:"Your turn 2: a light line for the situation", body:[
@@ -538,7 +538,7 @@ ICA.addUnit({
       "Your line will be different. Check the rubric. If nobody smiles when you use a line like this in real life, that is fine: go on to the point, as the model does."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A joke about a group or an accent","Humor about a shared situation"],["Announcing “Here’s a funny one”","Just say the line, with the twist at the end"],["Explaining a joke that fell flat","Move on to the next sentence"],["A string of jokes with no point","One or two light lines that lead to the point"],["Wordplay in a mixed-language group","Observation of something everyone saw"]]}
+      {table:[["Mistake","Better"],["A joke about a group or an accent","Humor about a shared situation"],["Announcing “Here’s a funny one”","Just say the line, with the twist at the end"],["Explaining a joke that nobody laughed at","Move on to the next sentence"],["A string of jokes with no point","One or two light lines that lead to the point"],["Wordplay in a mixed-language group","Observation of something everyone saw"]]}
     ]},
     {h:"Key words", body:[
       {terms:["benign-violation","affiliative-humor","aggressive-humor","self-deprecating-humor","callback-humor"]}
@@ -550,7 +550,7 @@ ICA.addUnit({
       {t:"Make a serious topic seem small", b:1, why:"Too much humor can trivialize a topic, so listeners stop taking it seriously."},
       {t:"Ease tension in a hard meeting", b:0, why:"A light line can relax the people in the room."},
       {t:"Confuse people listening in a second language", b:1, why:"Wordplay and idioms often don’t translate, so some listeners get lost."},
-      {t:"Help a point stick, when it is connected to the point", b:0, why:"A funny line that’s connected to your point can help people remember the point."}]},
+      {t:"Help people remember a point, when it is connected to the point", b:0, why:"A funny line that’s connected to your point can help people remember the point."}]},
     {id:"a1u12-l4-x2", after:1, type:"mcq", q:"Using the benign violation idea, why might a joke about a colleague’s mistake make the room laugh but hurt the colleague?", options:[
       {t:"Because the colleague has no sense of humor", why:"That answer blames the person, when the problem is the joke."},
       {t:"For the colleague, the “harmless” part is missing", ok:true, why:"A violation is funny only if it also feels harmless. To the colleague, the joke about the mistake doesn’t."},
@@ -581,7 +581,7 @@ ICA.addUnit({
       {t:"Say the line without announcing it", why:"Start with the line itself. Don’t say “Here’s a funny one” first."},
       {t:"Put the surprise in the last few words", why:"The twist comes at the end of the line."},
       {t:"Pause for a second", why:"The pause gives people time to smile."},
-      {t:"Move on to your point, whatever happened", why:"Even if the line fell flat, don’t explain it."}]},
+      {t:"Move on to your point, whatever happened", why:"Even if nobody laughed at the line, don’t explain it."}]},
     {id:"a1u12-l4-x8", after:8, type:"mcq", q:"You tell a light line and nobody laughs. What should you do?", options:[
       {t:"Explain why it was funny", why:"An explanation makes the moment worse and wastes time."},
       {t:"Tell it again, a little louder and more slowly", why:"If you repeat the line, you draw more attention to it."},
@@ -622,7 +622,7 @@ ICA.addUnit({
     ]},
     {h:"The first three seconds", body:[
       "Before you start, you can:",
-      {list:["**Pause and breathe.** One or two seconds of silence look like thinking.","**Repeat or rephrase the question.** “What do I think of the new schedule?” This checks that you understood and gives you time.","**Use a short [[holding-phrase|holding phrase]].** It buys a few seconds honestly."]},
+      {list:["**Pause and breathe.** One or two seconds of silence look like thinking.","**Repeat or rephrase the question.** “What do I think of the new schedule?” This checks that you understood and gives you time.","**Use a short [[holding-phrase|holding phrase]].** It gives you a few seconds to think, in an honest way."]},
       {table:[["Holding phrase","Use it when…"],["“Good question. Let me think for a second.”","You need a moment"],["“There are two sides to that.”","You will compare"],["“I can tell you what happened, and what I’d do next.”","You will report"],["“Short answer: yes. Here’s why.”","You know your view"]]},
       {warn:"One holding phrase is enough. Three in a row (“That’s a great question, really interesting, thanks for asking…”) sounds like stalling."}
     ]},
@@ -931,7 +931,7 @@ ICA.addUnit({
     {h:"What you feel, and why", body:[
       "Each nervous feeling has a job in the stress response. The body is getting ready for action:",
       {table:[["What you feel","What the body is doing"],["Fast, pounding heart","Pumping more blood to the muscles"],["Fast, shallow breathing","Taking in more oxygen"],["Dry mouth","Making less saliva, because digestion is put on hold"],["“Butterflies”, upset stomach","Moving blood away from digestion"],["Shaky hands, legs or voice","Muscles tense and ready to move"],["Sweating, cold hands","Cooling the body and moving blood away from the skin"]]},
-      "Not everyone feels the same things. Rose notes that some people feel sleepy instead of wired before a talk. They may need to wake up, not calm down."
+      "Not everyone feels the same things. Rose notes that some people feel sleepy instead of full of nervous energy before a talk. They may need to wake up, not calm down."
     ]},
     {h:"Energy meant for running", body:[
       "Rose calls speech anxiety an odd leftover of evolution. The stress response prepared our ancestors to fight or run from danger. In front of an audience, you can do neither. You have to stand still and talk, with a body ready to sprint.",
@@ -984,7 +984,7 @@ ICA.addUnit({
       "If you have physical symptoms that are new or worrying, such as chest pain or fainting, see a doctor. Don’t assume they are “just nerves”."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["“Something is wrong with me.”","“My body is getting ready for something that matters.”"],["Believing the “more than death” claim","41% picked speaking from a list; it doesn’t compare the two fears"],["Holding shaky notes or a phone","Put notes on a table or stand"],["Trying to make every symptom disappear","Plan for your symptoms, and expect some energy"],["Telling the audience “I’m so nervous”","Most of it doesn’t show; let the talk speak"]]}
+      {table:[["Mistake","Better"],["“Something is wrong with me.”","“My body is getting ready for something that matters.”"],["Believing the “more than death” claim","41% picked speaking from a list; it doesn’t compare the two fears"],["Holding shaky notes or a phone","Put notes on a table or stand"],["Trying to make every symptom disappear","Plan for your symptoms, and expect some energy"],["Telling the audience “I’m so nervous”","Most of it doesn’t show; just give your talk"]]}
     ]},
     {h:"Key words: names for nerves", body:[
       {terms:["speech-anxiety","communication-apprehension","spotlight-effect"]}
@@ -1030,7 +1030,7 @@ ICA.addUnit({
       ["Shaky hands","Notes on a table or stand","If the notes lie on a table or stand, Priya doesn’t need to hold them."],
       ["Too much energy","A short walk twenty minutes before","The walk uses up some of Priya’s extra energy."]]},
     {id:"a1u12-l7-x8", after:13, type:"mcq", q:"A friend says fear of speaking makes her turn down every job that involves meetings. What is the best advice from this lesson?", options:[
-      {t:"Tell her it’s just nerves and she should push through", why:"When fear stops someone from doing what they need to do, it’s more than everyday nerves."},
+      {t:"Tell her it’s just nerves and she should just force herself", why:"When fear stops someone from doing what they need to do, it’s more than everyday nerves."},
       {t:"Suggest she talk to a doctor or a licensed mental health professional", ok:true, why:"The lesson gives this advice when fear limits someone’s work or life. There’s good evidence that psychological treatments help."},
       {t:"Tell her she has a disorder", why:"You can’t diagnose your friend, but a professional can find out what’s going on."},
       {t:"Suggest she avoids meetings, since avoiding them will make the fear smaller over time", why:"If you avoid the thing you’re afraid of, the fear usually keeps going."}]}
@@ -1215,7 +1215,7 @@ ICA.addUnit({
        "Each day this week, practice cyclic sighing for two minutes.",
        "Notice whether it gets easier to use just before you speak."]}],
     proof:"A recorded answer that starts with reappraisal, and a first step on your fear ladder with before and after ratings."},
-   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”", note:"Practical techniques, from finding friendly faces to preparing for things going wrong."},{book:"eps", where:"Chapter 1 “The Basics of Public Speaking”, Section 1.2 “Anxiety and Public Speaking”", note:"Thinking habits that feed anxiety, and mental, physical and practical preparation."},{book:"susso", where:"Chapter 3 “Speaking Confidently”, Section 3.3 “Reducing Communication Apprehension”", note:"Optional. Preparation, positive thinking and stress management."}]
+   read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”", note:"Practical techniques, from finding friendly faces to preparing for things going wrong."},{book:"eps", where:"Chapter 1 “The Basics of Public Speaking”, Section 1.2 “Anxiety and Public Speaking”", note:"Thinking habits that make anxiety worse, and mental, physical and practical preparation."},{book:"susso", where:"Chapter 3 “Speaking Confidently”, Section 3.3 “Reducing Communication Apprehension”", note:"Optional. Preparation, positive thinking and stress management."}]
   },
   /* ===================== LESSON 9 · Rehearsal that works ===================== */
   {id:"a1u12-l9", title:"Rehearsal that works", minutes:60,
@@ -1251,7 +1251,7 @@ ICA.addUnit({
     ]},
     {h:"Learn the start and the end by heart", body:[
       "Rose quotes some old advice: start strong, end strong, and put the two as close together as possible. The first and last lines are where nerves are highest and where listeners pay most attention.",
-      "So learn your first two sentences and your last two sentences by heart. Unit 8 warned against learning a whole talk by heart ([[memorized-delivery|memorized speaking]]), because one lost word can stop you. Learning just the opening and closing gives you a strong start and a clear landing, with flexible words in between."
+      "So learn your first two sentences and your last two sentences by heart. Unit 8 warned against learning a whole talk by heart ([[memorized-delivery|memorized speaking]]), because one lost word can stop you. Learning just the opening and closing gives you a strong start and a clear ending, with flexible words in between."
     ]},
     {h:"Practice the hard parts", body:[
       "Most people rehearse from the beginning every time. So they practice the opening ten times and the ending once.",
@@ -1405,7 +1405,7 @@ ICA.addUnit({
     ]},
     {h:"Phrases to keep ready", body:[
       "Choose two or three [[recovery-phrase|recovery phrases]] that feel natural to you, and practice them until they come without thinking.",
-      {table:[["Move","Phrase"],["Buy a moment","“Let me think about how to put this.”"],["Repeat","“So, as I was saying…”"],["Summarize","“Let me sum up where we are.”"],["Check notes","“Let me check I haven’t missed anything.”"],["Skip ahead","“I’ll come back to that. Let’s look at…”"],["Be honest","“I’ve lost my thread. One second.”"]]}
+      {table:[["Move","Phrase"],["Get time to think","“Let me think about how to put this.”"],["Repeat","“So, as I was saying…”"],["Summarize","“Let me sum up where we are.”"],["Check notes","“Let me check I haven’t missed anything.”"],["Skip ahead","“I’ll come back to that. Let’s look at…”"],["Be honest","“I’ve lost my thread. One second.”"]]}
     ]},
     {h:"A word that won’t come", body:[
       "Sometimes you know the idea, but one word is missing. The word feels very close. Psychologists call this a [[tip-of-the-tongue|tip-of-the-tongue]] moment. It happens to everyone, in every language, and more when you are tired or stressed.",
@@ -1618,7 +1618,7 @@ ICA.addUnit({
       {t:"Skip the topic until you feel calm", why:"If you skip the topic, you avoid it, and that keeps the fear going."},
       {t:"Take a slow breath, say “I’m excited,” and choose a framework", ok:true, why:"You use three tools from the unit here: breathing, reappraisal and a shape."},
       {t:"Tell yourself to calm down, and keep telling yourself until it works", why:"Brooks found that trying to calm down helps less than reappraisal."},
-      {t:"Start talking right away, before you have time to lose your nerve", why:"It helps more to pause briefly and choose a shape first."}]},
+      {t:"Start talking right away, before you have time to lose your courage", why:"It helps more to pause briefly and choose a shape first."}]},
     {id:"a1u12-l11-x5", after:7, type:"mcq", q:"In the model for topic 5, which line is the “so what”?", options:[
       {t:"“The coffee machine broke this morning.”", why:"This line gives the facts, so it’s the “what”."},
       {t:"“Mornings may feel slow.”", ok:true, why:"Slow mornings are the reason why the news matters to people."},
@@ -1762,13 +1762,13 @@ ICA.addUnit({
 
    {id:"humor-in-speaking", title:"Kind humor in speaking", aka:["benign violation theory","humor styles","affiliative humor","self-deprecating humor","callback"], tags:["speaking","humor"], summary:"What humor can and can’t do in a talk, two research ideas that help you judge a joke, and how to keep humor kind and inclusive.",
     levels:{
-     starter:["A light line can win attention, ease tension and make listeners like you. It can also offend, confuse people listening in a second language, or fall flat.",
+     starter:["A light line can win attention, ease tension and make listeners like you. It can also offend, confuse people listening in a second language, or simply not be funny.",
       "Kind humor laughs with people, not at them. Good targets: a situation everyone shares, your own small mistakes, a surprising true detail. Leave out jokes about groups (nationality, religion, gender, age, accent, body, job) and about real people who can’t answer.",
       {key:"Test: would the person or group you mention laugh too, if they were in the room?"}],
      builder:["**Benign violation:** Peter McGraw and Caleb Warren (2010) proposed that something is funny when it is a violation (it breaks a rule or expectation), it is benign (harmless), and both are felt at the same time. This explains why one joke can amuse a room and hurt the person it is about: for them, it isn’t harmless.",
       "**Humor styles:** Rod Martin and colleagues (2003) described affiliative humor (bringing people together), self-enhancing humor (finding the funny side of trouble), aggressive humor (put-downs and sarcasm) and self-defeating humor (heavy self-put-downs). In survey studies, the first two tend to go with better well-being and relationships, and the last two with worse. These are correlations, not proof of cause."],
-     pro:["**Delivery:** don’t announce a joke; put the twist in the last words; pause after it; if it falls flat, go straight on. *Exploring Public Speaking* (Appendix D) advises never repeating or explaining a joke that didn’t work.",
-      "**Across languages:** wordplay and local references travel badly. Situational humor (something everyone in the room just lived through), a list of three with a twist, or a callback to an earlier moment work better in mixed groups.",
+     pro:["**Delivery:** don’t announce a joke; put the twist in the last words; pause after it; if nobody laughs, go straight on. *Exploring Public Speaking* (Appendix D) advises never repeating or explaining a joke that didn’t work.",
+      "**Across languages:** wordplay and local references often don’t work in another language or country. Situational humor (something everyone in the room just lived through), a list of three with a twist, or a callback to an earlier moment work better in mixed groups.",
       "**Context:** in some workplaces and ceremonies, humor in a serious speech is welcome; in others it may seem disrespectful. Watch others first or ask the organizer. A smile is a good result; many audiences smile rather than laugh."]},
     related:["rhetorical-devices","speech-openings","toasts-and-tributes"],
     read:[{book:"eps", where:"Appendix D “Funny Talk: The Art and Craft of Using Humor in Public Address”"}],
@@ -1782,7 +1782,7 @@ ICA.addUnit({
      builder:["Three shapes cover most questions:",
       {table:[["Question asks for…","Framework"],["An opinion or decision","PREP: Point, Reason, Example, Point (Unit 8)"],["Change over time, or about you","Past, present, future"],["An update, a problem or news","What? So what? Now what?"]]},
       "What–so what–now what comes from reflective practice. It is based on three questions from the educator Terry Borton (1970) and was later developed in nursing and teacher education.",
-      "A short holding phrase (“Good question; let me think for a second”) buys time honestly. One is enough; several in a row sound like stalling."],
+      "A short holding phrase (“Good question; let me think for a second”) gives you time in an honest way. One is enough; several in a row sound like stalling."],
      pro:["**Why it helps:** working memory holds only a few things at once, and stress makes recall harder. A framework you know well removes one job (choosing the order), leaving more attention for content. No study shows one framework is best; what matters is fluency with one or two.",
       "**Practice:** Toastmasters clubs run Table Topics, in which members answer an unseen topic for one to two minutes, to build the habit of organizing thoughts quickly. The Speaking Lab’s “Impromptu topic” card works the same way.",
       "**Common errors:** starting before you know your first point, answering a different question, switching frameworks halfway, and trailing off instead of ending."]},
@@ -1830,7 +1830,7 @@ ICA.addUnit({
       "**Reappraisal:** in Brooks (2014), people who said “I am excited” before a judged speech were rated more persuasive, competent and relaxed than those who said “I am calm”. Jamieson and colleagues (2012) found that people told that arousal helps performance showed healthier heart and blood vessel responses during a stressful speech task.",
       "**Knowing it doesn’t show:** Savitsky and Gilovich (2003) told some speakers that their nervousness was less visible than they thought; observers rated those speeches as better."],
      pro:["**Breathing:** you can control your breath even when you can’t control your heart. In Balban and colleagues (2023), five minutes a day of cyclic sighing (two breaths in, a long breath out) for a month improved mood more than mindfulness meditation. The study wasn’t about speaking, and it is one study.",
-      "**Thoughts:** all-or-nothing thinking, overgeneralizing and fortune telling feed anxiety. Checking them (What is the evidence? What would I tell a friend?) is part of cognitive behavioral therapy.",
+      "**Thoughts:** all-or-nothing thinking, overgeneralizing and fortune telling make anxiety worse. Checking them (What is the evidence? What would I tell a friend?) is part of cognitive behavioral therapy.",
       "**Power posing:** a later, larger study didn’t find the hormone effect claimed in 2010; don’t rely on it.",
       "**Professional help:** if fear limits work, study or social life, or comes with panic attacks, a doctor or licensed mental health professional can help; CBT has good evidence. Questions about medicine are for a doctor."]},
     related:["psych-regulating-emotion", "stress-response-speaking","rehearsal-that-works","breath-and-posture"],
@@ -1844,7 +1844,7 @@ ICA.addUnit({
       {key:"Out loud, from memory, spaced, for an audience, and with the first and last lines learned by heart."}],
      builder:["**Preparation and performance:** Menzel and Carrell (1994) rated 119 students’ speeches. Total preparation time and the number of rehearsals in front of an audience predicted better ratings, along with students’ grades and lower anxiety.",
       "**Audiences:** Smith and Frymier (2006) found that students who practiced in front of an audience scored higher than those who practiced alone, and practicing in front of four or more people helped more than one to three.",
-      "**Memory research:** Roediger and Karpicke (2006) found that testing yourself on material beats rereading it for memory a week later (retrieval practice). Cepeda and colleagues (2006) reviewed hundreds of experiments: study spread over time leads to better long-term memory (spaced practice). These were studies of learning, not speeches, but speaking teachers apply both ideas."],
+      "**Memory research:** Roediger and Karpicke (2006) found that testing yourself on material helps you remember it a week later better than rereading it (retrieval practice). Cepeda and colleagues (2006) reviewed hundreds of experiments: study spread over time leads to better long-term memory (spaced practice). These were studies of learning, not speeches, but speaking teachers apply both ideas."],
      pro:["**A simple plan:** day 1, out loud from the outline, timed; day 2, from keywords, plus the hard parts; day 3, a full dress rehearsal for an audience, recorded and reviewed with a short checklist; on the day, the opening and closing only.",
       "**Learn the start and end by heart,** not the whole talk. Rose compares good preparation to a car rather than a train: know the route and the turns, and be able to adjust.",
       "**Practice problems on purpose:** a planned pause, an interruption, slides that fail. One review of a recording is enough; watching it many times can increase nerves."]},
@@ -1862,7 +1862,7 @@ ICA.addUnit({
      pro:["**Avoid long apologies:** they turn a short pause into a big event.",
       "**A lost word:** describe it (“the machine that checks bags at the airport”), use a simpler word, or ask. This is normal in any language and a key skill in a second language.",
       "**Prevention:** keyword notes readable at a glance, a clear structure, a learned opening, retrieval practice and slow breathing. Learning a talk word for word can make blanks worse, because one lost word can break the chain.",
-      "**Other problems:** if slides fail, say “Let’s carry on without them”; if interrupted, answer briefly or park the question; after a noise, pause and repeat your last sentence."]},
+      "**Other problems:** if slides fail, say “Let’s carry on without them”; if interrupted, answer briefly or save the question for later; after a noise, pause and repeat your last sentence."]},
     related:["impromptu-frameworks","rehearsal-that-works","notes-outline-script"],
     read:[{book:"commprac", where:"Chapter 14 “Public Speaking II”, Section 14.3 “Anxiety-Reducing Techniques”"}],
     sources:[{t:"Kuhlmann, Piel and Wolf (2005), Impaired memory retrieval after psychosocial stress in healthy young men (Journal of Neuroscience, PubMed)", url:"https://pubmed.ncbi.nlm.nih.gov/15772357/"}], checked:"2026-12"}
@@ -1870,7 +1870,7 @@ ICA.addUnit({
   terms:[
    {id:"narrative-transportation", term:"Narrative transportation", def:"Being carried away by a story: picturing it, feeling with it and forgetting the world around you. Transported listeners tend to accept the story’s message more.", codex:"why-stories-work"},
    {id:"speaker-listener-coupling", term:"Speaker–listener coupling", def:"When a listener’s brain activity follows the speaker’s while they understand a story. In one study, closer coupling went with better understanding.", codex:"why-stories-work"},
-   {id:"story-point", term:"Point of a story", def:"The one idea a story shows, said in one sentence before or after it: “Small checks save big problems.”", codex:"why-stories-work"},
+   {id:"story-point", term:"Point of a story", def:"The one idea a story shows, said in one sentence before or after it: “Small checks prevent big problems.”", codex:"why-stories-work"},
    {id:"story-abstract", term:"Abstract (of a story)", def:"An opening line that says what a story is about: “Did I ever tell you about the time I ended up in the wrong country?”", codex:"story-shape"},
    {id:"story-orientation", term:"Orientation (of a story)", def:"The part of a story that says who, when and where. Usually one or two sentences are enough.", codex:"story-shape"},
    {id:"complicating-action", term:"Complicating action", def:"The events of a story that answer “And then what happened?”, building to the turning point.", codex:"story-shape"},
@@ -1888,7 +1888,7 @@ ICA.addUnit({
    {id:"self-deprecating-humor", term:"Self-deprecating humor", def:"Gently making fun of yourself. A light line can help; heavy, repeated self-put-downs usually don’t.", codex:"humor-in-speaking"},
    {id:"callback-humor", term:"Callback (humor)", def:"A short return to something funny that happened or was said earlier in the same talk or event.", codex:"humor-in-speaking"},
    {id:"impromptu-speaking", term:"Impromptu speaking", def:"Speaking with little or no time to prepare, such as answering an unexpected question in a meeting.", codex:"impromptu-frameworks"},
-   {id:"holding-phrase", term:"Holding phrase", def:"A short, honest phrase that buys a few seconds to think: “Good question. Let me think for a second.”", codex:"impromptu-frameworks"},
+   {id:"holding-phrase", term:"Holding phrase", def:"A short, honest phrase that gives you a few seconds to think: “Good question. Let me think for a second.”", codex:"impromptu-frameworks"},
    {id:"past-present-future", term:"Past, present, future", def:"An impromptu framework that answers in time order: how things were, how they are now, and what comes next.", codex:"impromptu-frameworks"},
    {id:"what-so-what-now-what", term:"What, so what, now what", def:"An impromptu framework for updates and news: the facts, why they matter, and what to do next.", codex:"impromptu-frameworks"},
    {id:"toast-speech", term:"Toast", def:"A short speech that congratulates, thanks or remembers someone and invites everyone to share the wish, often by raising a glass.", codex:"toasts-and-tributes"},
@@ -2030,7 +2030,7 @@ ICA.addUnit({
      {t:"Affiliative", ok:true, why:"Affiliative humor brings people together."},
      {t:"Self-defeating", why:"Self-defeating humor is linked with lower well-being."},
      {t:"Sarcastic", why:"Sarcasm is a form of aggressive humor."}]},
-   {id:"a1u12-q22", lesson:"a1u12-l4", level:2, q:"What does *Exploring Public Speaking* advise when a joke falls flat?", options:[
+   {id:"a1u12-q22", lesson:"a1u12-l4", level:2, q:"What does *Exploring Public Speaking* advise when nobody laughs at a joke?", options:[
      {t:"Explain it", why:"An explanation makes the moment worse."},
      {t:"Repeat it more slowly, in case people missed it", why:"If you repeat the joke, you draw attention to it."},
      {t:"Move on to the next part of the talk", ok:true, why:"Just continue with your talk, and don’t repeat or explain the joke."},
@@ -2128,7 +2128,7 @@ ICA.addUnit({
      {t:"Your muscles are tense and ready for action", ok:true, why:"Your muscles get tense as part of the stress response, and that can make your hands shake."},
      {t:"Your brain has stopped working because of the pressure", why:"Your brain keeps working when you’re nervous."},
      {t:"You drank too much water, and your body is getting rid of it", why:"Extra water isn’t the reason for shaky hands."}]},
-   {id:"a1u12-q41", lesson:"a1u12-l7", level:3, q:"Lucas often feels sleepy and flat before talks, not wired. What fits this lesson?", options:[
+   {id:"a1u12-q41", lesson:"a1u12-l7", level:3, q:"Lucas often feels sleepy and flat before talks, not full of nervous energy. What fits this lesson?", options:[
      {t:"Something must be wrong with him", why:"Nothing has to be wrong with Lucas. Rose notes that some people react this way."},
      {t:"He may need to wake his body up, for example with a brisk walk, rather than calm down", ok:true, why:"Symptoms are different from person to person, so Lucas should plan for his own."},
      {t:"He should do slow breathing for an hour", why:"Lucas is already sleepy, so he doesn’t need to calm down."},

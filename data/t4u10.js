@@ -66,7 +66,7 @@ ICA.addUnit({
         ["Concession","Admittedly, While it is true that…"],
         ["Summing up","In summary, Overall, Taken together, these findings…"]
       ]},
-      {warn:"Transition words must be **true**. “Therefore” claims that the next sentence follows from the last; “however” claims a contrast. Sprinkling them in for style can make your logic look wrong. If no relationship word fits, the two sentences may not belong together."},
+      {warn:"Transition words must be **true**. “Therefore” claims that the next sentence follows from the last; “however” claims a contrast. Adding them just for style can make your logic look wrong. If no relationship word fits, the two sentences may not belong together."},
       "The OpenStax *Writing Guide* (Section 10.6) treats paragraphs and transitions together for this reason. Transitions show your reasoning."
     ]},
     {h:"Hedging: claims as strong as the evidence", body:[
@@ -318,7 +318,7 @@ ICA.addUnit({
       all:["No word processor? Number the paragraphs and write the points as a list in any notes app."]
     }},
     {t:"Ask for specific feedback", how:["Choose one reader: a friend, colleague, classmate or family member.","Send your draft with three specific questions (for example: “What is my main point?”, “Where did you get lost?”, “Which claim convinced you least?”).","When replies arrive, sort each comment into three groups: do, consider, or decline with a reason."], write:"My three questions… Their answers… Do, consider or decline…"},
-    {t:"Do one read-aloud editing pass", how:["Read your draft aloud slowly, or use your device’s read-aloud feature.","Mark every place you stumble, run out of breath or lose the thread.","Rewrite those sentences, then note which kinds of problem you found most."], write:"Sentences I stumbled on… My rewrites… The problem I make most often…"}
+    {t:"Do one read-aloud editing pass", how:["Read your draft aloud slowly, or use your device’s read-aloud feature.","Mark every place you stumble, run out of breath or lose track of the point.","Rewrite those sentences, then note which kinds of problem you found most."], write:"Sentences I stumbled on… My rewrites… The problem I make most often…"}
    ], proof:"An outline built from claims. A reverse outline of a real draft, with the problems it showed. A short feedback log. A list of sentences that you improved by reading aloud."},
    read:[
      {book:"owg", where:"Section 12.5 “Writing Process: Integrating Research”", note:"See especially “Don’t Skip the Outline”, “Peer Review: Switch Sides” and “Revising: Who’s Game?”."},
@@ -342,7 +342,7 @@ ICA.addUnit({
         ["Format","Typical length","What it’s for"],
         ["[[conference-talk|Conference talk]]","Often 10–20 minutes, including questions","One study or result, for specialists in a related area"],
         ["Seminar or colloquium","Often 45–60 minutes, with a long discussion","A body of work, for a department or research group"],
-        ["Lightning talk","A few minutes","A teaser that sends people to your poster or paper"],
+        ["Lightning talk","A few minutes","A short preview that sends people to your poster or paper"],
         ["Three-minute thesis","3 minutes, one static slide","Explaining your research to non-specialists"],
         ["Defense or progress talk","Set by your institution","Showing examiners or a committee what you did"]
       ]},
@@ -351,12 +351,12 @@ ICA.addUnit({
     ]},
     {h:"Fit the time you have", body:[
       "Running over is the most common, and most avoidable, problem in research talks. It takes time from other speakers and from your own questions, which are often the most useful part.",
-      {fig:'<svg viewBox="0 0 340 200"><text x="170" y="20" text-anchor="middle">Example: a 15-minute slot</text><rect class="d-sage" x="10" y="36" width="220" height="50" rx="4" stroke-width="2"/><text x="120" y="58" text-anchor="middle">Talk</text><text class="s" x="120" y="76" text-anchor="middle">10 min</text><rect class="d-gold" x="230" y="36" width="88" height="50" rx="4" stroke-width="2"/><text x="274" y="58" text-anchor="middle">Q&amp;A</text><text class="s" x="274" y="76" text-anchor="middle">4 min</text><rect class="d-rose" x="318" y="36" width="12" height="50" rx="2" stroke-width="2"/><path class="d-ink" d="M324,92 L324,112 L286,112" stroke-width="1.5" fill="none"/><text class="s" x="282" y="116" text-anchor="end">1 min changeover</text><text x="10" y="150">Rehearse to about 9 minutes:</text><text class="s" x="10" y="170">nerves, a slow laptop and a late start</text><text class="s" x="10" y="188">all eat into the time on the day.</text></svg>', alt:"A horizontal bar for an example 15-minute slot: a long section labeled Talk, 10 minutes; a shorter section labeled Q and A, 4 minutes; and a thin end section labeled 1 minute changeover. Below: rehearse to about 9 minutes, because nerves, a slow laptop and a late start all eat into the time on the day.", cap:"One possible plan. Your program or chair tells you the real split."},
+      {fig:'<svg viewBox="0 0 340 200"><text x="170" y="20" text-anchor="middle">Example: a 15-minute slot</text><rect class="d-sage" x="10" y="36" width="220" height="50" rx="4" stroke-width="2"/><text x="120" y="58" text-anchor="middle">Talk</text><text class="s" x="120" y="76" text-anchor="middle">10 min</text><rect class="d-gold" x="230" y="36" width="88" height="50" rx="4" stroke-width="2"/><text x="274" y="58" text-anchor="middle">Q&amp;A</text><text class="s" x="274" y="76" text-anchor="middle">4 min</text><rect class="d-rose" x="318" y="36" width="12" height="50" rx="2" stroke-width="2"/><path class="d-ink" d="M324,92 L324,112 L286,112" stroke-width="1.5" fill="none"/><text class="s" x="282" y="116" text-anchor="end">1 min changeover</text><text x="10" y="150">Rehearse to about 9 minutes:</text><text class="s" x="10" y="170">nerves, a slow laptop and a late start</text><text class="s" x="10" y="188">all take away some of your time.</text></svg>', alt:"A horizontal bar for an example 15-minute slot: a long section labeled Talk, 10 minutes; a shorter section labeled Q and A, 4 minutes; and a thin end section labeled 1 minute changeover. Below: rehearse to about 9 minutes, because nerves, a slow laptop and a late start all take away some of your time on the day.", cap:"One possible plan. Your program or chair tells you the real split."},
       {list:[
         "**Find out the real split**: how much of the slot is for questions, and whether the chair will hold up time cards.",
         "**Cut to one message.** A 10-minute talk can explain one study well. Methods get just enough detail for the audience to trust the result; the rest goes in the paper.",
         "**Rehearse aloud with a timer**, at least twice, ideally once in front of someone. Silent read-throughs are always faster than the real thing.",
-        "**Know your cuts in advance.** Mark one or two slides you can skip without losing the thread if you start late."
+        "**Decide in advance what to cut.** Mark one or two slides you can skip without breaking the flow if you start late."
       ]},
       {warn:"Don’t speed up to fit too much in. Fast talking with dense slides loses everyone, especially people listening in a second language, through an interpreter, or with captions."}
     ]},
@@ -388,7 +388,7 @@ ICA.addUnit({
         "**Answer briefly**, then stop. If it needs a long answer, offer to talk afterwards.",
         "**“I don’t know” is allowed.** Say what you do know, what would be needed to find out, or offer to follow up. Guessing confidently in public is worse.",
         "**Treat critical questions as useful**, even when they’re put bluntly. “That’s a fair point; we couldn’t control for that, and it’s a limitation” is a strong answer.",
-        "**Long comments that aren’t questions** can be thanked and left there. The chair is responsible for managing time; you can let them."
+        "**Long comments that aren’t questions** don’t need an answer. You can just say thank you. Managing time is the chair’s job, so you can leave that to the chair."
       ]},
       {tip:"Before the talk, list the five questions you’d most dread. Prepare short answers, and backup slides for the hardest."}
     ]},
@@ -403,7 +403,7 @@ ICA.addUnit({
         "**Leave time to print.** Print shops and university print services can take days; fabric posters fold into luggage. Some conferences use digital e-posters on screens instead."
       ]},
       {h:"Talking at your poster"},
-      "Prepare a **30-second version** (question, main finding, why it matters) and a **two- to three-minute version** for people who want more. Ask visitors what they work on, so you can pitch your explanation at the right level, and keep a notebook or contact cards for follow-ups.",
+      "Prepare a **30-second version** (question, main finding, why it matters) and a **two- to three-minute version** for people who want more. Ask visitors what they work on, so you can explain it at the right level, and keep a notebook or contact cards for follow-ups.",
       {tip:"A quick readability check: print your poster on an ordinary sheet of paper. If the body text is still readable at arm’s length, it will be comfortable to read at full size from a step or two away."}
     ]},
     {h:"Accessible talks and posters", body:[
@@ -497,7 +497,7 @@ ICA.addUnit({
       "Journals differ in speed, in how many rounds of review they use and in what they publish, so always read the journal’s own author guidelines. The sections below take each step in turn."
     ]},
     {h:"Choosing a journal, and checking it’s trustworthy", body:[
-      "Start with fit, then check trust.",
+      "First check that the journal fits your paper, then check that you can trust it.",
       {list:[
         "**Scope.** Read the journal’s **aims and scope** page. Does it publish your topic, method and article type (research article, short report, review)?",
         "**Audience.** Who reads it: specialists in your sub-field, a broad discipline, practitioners, a region?",
@@ -507,7 +507,7 @@ ICA.addUnit({
       "Then check the journal is genuine. **[Think. Check. Submit.](https://thinkchecksubmit.org/journals/)** is a free checklist from a cross-industry group of publishing and library organizations, available in more than 50 languages. Its questions include:",
       {table:[
         ["Check","What to look for"],
-        ["Do you or colleagues know it?","You’ve read articles in it; the name isn’t a copy of another journal; the ISSN checks out in the ISSN Portal"],
+        ["Do you or colleagues know it?","You’ve read articles in it; the name isn’t a copy of another journal; the ISSN is confirmed in the ISSN Portal"],
         ["Can you identify the publisher?","Name and real contact details are clear"],
         ["Is peer review clear?","It says how review works; it doesn’t guarantee acceptance or very fast review"],
         ["Indexed and archived?","Discoverable in databases; long-term preservation; persistent identifiers such as DOIs"],
@@ -660,7 +660,7 @@ ICA.addUnit({
    learn:[
     {h:"Same words, different systems", body:[
       {lead:"Graduate study means study after a first degree. It is called **postgraduate** study in the UK, Australia and many other places. The main levels are the [[masters-degree]] and the [[doctorate]]. How they are organized, named and examined differs a lot between countries, universities and even subjects."},
-      "This lesson compares common patterns, using examples from systems whose rules are well documented. None of them is “normal”, and the details of your own university always win. Read its regulations (often called a code of practice, handbook or policy for graduate research) as soon as you start, or before you apply.",
+      "This lesson compares common patterns, using examples from systems whose rules are well documented. None of them is “normal”, and your own university’s rules always come first. Read its regulations (often called a code of practice, handbook or policy for graduate research) as soon as you start, or before you apply.",
       {table:[
         ["Word","Often means","But watch for"],
         ["Graduate or postgraduate","Study after a bachelor’s degree","Same idea, different country"],
@@ -842,7 +842,7 @@ ICA.addUnit({
      {t:"“Longer opening hours prove that libraries attract more visitors.”", why:"“Prove” is too strong. Visits rose after the change in eight libraries, but that doesn’t prove what caused the rise."},
      {t:"“Visits rose in all eight libraries in the year after opening hours were extended.”", ok:true, why:"The rewrite says plainly what happened. It doesn’t pile up hedges, and it doesn’t claim a cause that the evidence can’t support."},
      {t:"“It may possibly be that longer hours could perhaps increase visits.”", why:"There are still too many hedges. With “may possibly” and “could perhaps” together, a solid finding sounds unsure."},
-     {t:"“Libraries everywhere should extend their hours.”", why:"The draft is about eight libraries, so it can’t speak for libraries everywhere. This rewrite also makes a recommendation that the data don’t support."}]},
+     {t:"“Libraries everywhere should extend their hours.”", why:"The draft is about eight libraries, so it can’t tell us about libraries everywhere. This rewrite also makes a recommendation that the data don’t support."}]},
    {id:"t4u10-cp05", lesson:"t4u10-l2", level:2, q:"Kai has finished his data analysis, but he has been stuck on the first sentence of his paper’s introduction for a week. What is the most useful advice?", options:[
      {t:"Keep working on the introduction until it’s perfect, since it comes first", why:"A first draft doesn’t have to be good yet. If Kai waits for a perfect opening, he won’t get anything else written."},
      {t:"Polish every sentence before moving on to the next", why:"It’s better to draft first and polish later. Kai might spend time on sentences that he cuts in the end."},
@@ -940,7 +940,7 @@ ICA.addUnit({
         "**Maps** near the start of long texts or sections (“First…, then…, finally…”).",
         "**Transitions** between sentences and paragraphs, which must be logically true: “therefore” claims the next point follows."
       ]},
-      "**Analysis** is the most often missing move. Evidence doesn’t speak for itself: tell the reader what it shows and how it supports your claim. A paragraph that is all quotation or all data is a summary, not an argument.",
+      "**Analysis** is the most often missing move. Evidence doesn’t explain itself: tell the reader what it shows and how it supports your claim. A paragraph that is all quotation or all data is a summary, not an argument.",
             "**Paragraph length** follows the point, not a rule. In academic prose, a paragraph often runs from about three to eight sentences, but a short paragraph that makes one sharp point is fine, and a long one is fine if it stays on one idea.",
       "A quick self-check: highlight every topic sentence in one color and the thesis in another, and see whether each highlighted sentence clearly serves the thesis."
      ],
@@ -951,7 +951,7 @@ ICA.addUnit({
         "**Separates claim types**: claims of fact (what is the case), cause (why), value (how good) and policy (what should be done) need different evidence.",
         "**Places the thesis to suit the genre.** Many empirical articles state the aim and key finding in the abstract and the last paragraph of the introduction; some humanities essays build to their thesis; reports for decision-makers often lead with recommendations."
       ]},
-      "Paragraph patterns are scaffolds. Experienced writers vary them: a paragraph may open with a puzzle, or use a short one-sentence paragraph for emphasis. What stays constant is **unity** (one controlling idea) and **coherence** (each sentence connects to the next, through repeated key terms, pronouns and accurate transitions).",
+      "Paragraph patterns are aids, not rules. Experienced writers vary them: a paragraph may open with a puzzle, or use a short one-sentence paragraph for emphasis. What stays constant is **unity** (one controlling idea) and **coherence** (each sentence connects to the next, through repeated key terms, pronouns and accurate transitions).",
       "A practical diagnostic is to read only the first sentence of each paragraph in order. If those sentences alone give a coherent summary of the argument, the structure is probably sound; if not, the topic sentences or the order need work.",
       "Transitions can also be built from **repetition of key terms**. Ending one paragraph with “cost” and opening the next with “These costs…” links them without any connective word. Readers follow ideas more easily when a key term keeps the same name throughout, so avoid swapping in synonyms just for variety."
      ]},
@@ -1064,9 +1064,9 @@ ICA.addUnit({
         "**Structure around the question**, not the chronology of the project.",
         "**Show uncertainty visually**, for example [[confidence-interval|confidence intervals]] or ranges on charts, and say what they mean.",
         "**Plan for hybrid audiences**: repeat questions from the room, check the online chat, and avoid pointing at the screen with “this here”.",
-        "**Treat critical questions as data.** Questions show where the argument or presentation is weak; note them down straight after the session, because they often improve the paper."
+        "**Treat critical questions as useful information.** Questions show where the argument or presentation is weak; note them down right after the session, because they often improve the paper."
       ]},
-      "Be aware that the conventions of “good” presenting are culturally variable: how much humor, how direct to be, how to address senior colleagues. Clear structure, honest limits and respect for time travel well across settings.",
+      "Be aware that the conventions of “good” presenting are culturally variable: how much humor, how direct to be, how to address senior colleagues. Clear structure, honest limits and respect for time work well in many settings.",
       "Recording and sharing talks raises consent questions: check whether the event records sessions, and never show identifiable participant data, faces or voices without the consent your ethics approval covers."
      ]},
     related:["academic-posters","presentation-planning","presenting-skills","accessible-slides","slide-visuals"],
@@ -1216,7 +1216,7 @@ ICA.addUnit({
       {list:[
         "**Sign in through the system** (publisher, funder) when asked to connect your record, rather than typing your iD; this verifies the link.",
         "**Avoid duplicates**: if you find you have two records, contact ORCID support rather than keeping both.",
-        "**Don’t treat the record as a quality signal.** Anyone can register; an ORCID iD identifies a person, it doesn’t vouch for their work."
+        "**Don’t treat the record as a quality signal.** Anyone can register; an ORCID iD identifies a person, it doesn’t guarantee that their work is good."
       ]},
       "Registering requires agreeing to ORCID’s terms, including processing of your data in the United States; read the privacy policy if that matters to you.",
       "If you leave research, the record remains as a permanent link to what you did."
@@ -1247,7 +1247,7 @@ ICA.addUnit({
       "**Practical differences** to compare when choosing: whether you apply to a project or a program, whether teaching is required or paid, how long funding lasts compared with typical completion times, and whether part-time study is possible. Program handbooks and current students are the best sources."
      ],
      pro:[
-      "Comparing systems needs care, because the same words mean different things. Length is a good example: a US PhD entered from a bachelor’s often includes work that elsewhere would be a separate master’s, so headline durations aren’t directly comparable. The US Council of Graduate Schools notes that science programs are usually designed so that well-prepared students finish in five to six years after the bachelor’s, and that completion times vary more in other fields, particularly the humanities and social sciences.",
+      "Comparing systems needs care, because the same words mean different things. Length is a good example: a US PhD entered from a bachelor’s often includes work that elsewhere would be a separate master’s, so you can’t directly compare the stated lengths. The US Council of Graduate Schools notes that science programs are usually designed so that well-prepared students finish in five to six years after the bachelor’s, and that completion times vary more in other fields, particularly the humanities and social sciences.",
       "Other differences that matter when choosing:",
       {list:[
         "**Status**: in some systems doctoral candidates are students; in others (the Netherlands and the Nordic countries, for example) many are employees on contracts.",
@@ -1286,7 +1286,7 @@ ICA.addUnit({
      ],
      pro:[
       "Supervision styles range from closely directed (common in laboratory sciences, where students join a funded project) to largely independent (common in the humanities, where students develop their own projects). Neither is better in itself; the mismatch between expected and actual style is a frequent source of difficulty, so discussing it early helps.",
-      "Milestones exist to catch problems early, not to trip people up. Typical early reviews look for a feasible question and plan, a realistic timeline, ethics and {{data-management-plan|data management}} arrangements, and evidence of writing. Treat them as structured feedback.",
+      "Milestones exist to catch problems early, not to make people fail. Typical early reviews look for a feasible question and plan, a realistic timeline, ethics and {{data-management-plan|data management}} arrangements, and evidence of writing. Treat them as structured feedback.",
       "Points experienced supervisors and students mention:",
       {list:[
         "**Keep a meeting record**: decisions, actions and deadlines, shared after each meeting.",
@@ -1327,7 +1327,7 @@ ICA.addUnit({
       ]},
       "Terminology traps: “defence” (UK spelling) and “defense” (US), “viva voce” shortened to viva, “corrections” or “amendments”, “committee” or “jury”. Programs taught in English in non-English-speaking countries may use either set of terms. Your regulations are the authority.",
       "After examination, corrections are usually checked by one or more examiners before the degree is awarded, and the final thesis is often deposited in the university’s repository, sometimes openly online. Check any embargo options if you plan to publish chapters as papers or have sensitive data.",
-      "Nerves are normal. Examiners generally want to see that you understand your work and its limits, not to trip you up; it is fine to pause, ask for a question to be repeated, or say what you would need to find out."
+      "Nerves are normal. Examiners generally want to see that you understand your work and its limits, not to trick you; it is fine to pause, ask for a question to be repeated, or say what you would need to find out."
      ]},
     related:["graduate-degrees","supervision","research-presentations"],
     sources:[{t:"QAA Characteristics Statement: Doctoral Degree (2020)", url:"https://www.qaa.ac.uk/docs/qaa/quality-code/doctoral-degree-characteristics-statement-2020.pdf"},{t:"Council of Graduate Schools: The Doctor of Philosophy Degree", url:"https://cgsnet.org/wp-content/uploads/2022/01/doctor_of_philosophy_degree.pdf"},{t:"University of Oxford: Writing theses and dissertations", url:"https://lifelong-learning.ox.ac.uk/writing-theses-dissertations/"}], checked:"2026-11"}

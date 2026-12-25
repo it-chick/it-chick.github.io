@@ -34,7 +34,7 @@ ICA.addUnit({
         "**Exact steps.** A command says exactly what to do, and the same command does the same thing every time. You can save it in your notes or send it to a friend.",
         "**Repetition.** Renaming 400 photos by hand takes an afternoon. In a shell it can be one line.",
         "**Combining tools.** Small programs can be joined: find the lines that mention tomatoes, then count them. Lesson 9 shows how.",
-        "**Reach.** Many programming tools, such as Git (Unit 7) and Python (Unit 8), are used by typing commands. Web servers often have no screen to click at all."
+        "**Tools and servers.** Many programming tools, such as Git (Unit 7) and Python (Unit 8), are used by typing commands. Web servers often have no screen to click at all."
       ]},
       "None of this is hacking, and you don’t need to be a programmer. Scientists, librarians, data analysts and system administrators use shells every day for ordinary work."
     ]},
@@ -83,7 +83,7 @@ ICA.addUnit({
       "In this unit, code boxes labeled **Command line** contain only what you type, so the **Copy** button gives you something you can paste. Boxes labeled **What you see** show a conversation: the typed lines start with `$`, and the lines without `$` are the computer’s reply.",
       {h:"Your turn 1"},
       {ol:[
-        "Open a terminal on your device (see the table on the last card). Find the prompt and its last symbol.",
+        "Open a terminal on your device (see the table on the previous card). Find the prompt and its last symbol.",
         "Type the line below and press [[kbd:Enter]]. Type it yourself; don’t paste it. On Windows, type it **with** the quote marks: `echo \"Hello from the shell\"`.",
         "**Paper version:** write the command in your notes, and under it the line you expect the computer to show.",
         "Compare with the next card."
@@ -824,7 +824,7 @@ ICA.addUnit({
       "After `rm old.txt`, `ls` no longer lists `old.txt`, and `rm` printed nothing. `rmdir music` also prints nothing. `rmdir drafts` fails with `rmdir: failed to remove 'drafts': Directory not empty` (PowerShell asks its question instead). Nothing inside `drafts` was touched.",
       "`rm` doesn’t ask “are you sure?”. Add `-i` (interactive), and it asks about each file:",
       {code:['$ rm -i keep.txt','rm: remove regular file \'keep.txt\'? n','$ ls','keep.txt'].join("\n"), lang:"txt", label:"What you see (bash)", cap:"Type `y` to delete or `n` to keep. For an empty file, the question says “regular empty file”. A Mac words it differently; the meaning is the same."},
-      "You’ll also see `rm -rf` in tutorials. `-r` means recursive, and `-f` means **force**: don’t ask, don’t complain, just delete. It has no safety catch. Never run it on a path you haven’t checked, never with `/` or `~` as the target, and never with `sudo` in front (Lesson 11).",
+      "You’ll also see `rm -rf` in tutorials. `-r` means recursive, and `-f` means **force**: don’t ask, don’t complain, just delete. Nothing protects you from a mistake. Never run it on a path you haven’t checked, never with `/` or `~` as the target, and never with `sudo` in front (Lesson 11).",
       "PowerShell has two useful extras for `Remove-Item` and many other commands. `-WhatIf` only **describes** what it would do, without doing it. `-Confirm` asks before each item.",
       {code:['PS> Remove-Item keep.txt -WhatIf','What if: Performing the operation \"Remove File\" on target \"C:\\Users\\amara\\shell-practice\\keep.txt\".'].join("\n"), lang:"txt", label:"What you see (PowerShell)"},
       {h:"Your turn 2"},
@@ -1289,7 +1289,7 @@ ICA.addUnit({
         "**It removes the safety net.** A typo in an ordinary `rm` can only delete your own files. The same typo with `sudo` can delete the system’s.",
         "**“Permission denied” is information, not an obstacle.** Ask why you were stopped. Often you are in the wrong folder, or the file belongs to the system for a good reason.",
         "**Whatever runs, runs with full power.** If the command, or a script it downloads, is harmful, `sudo` hands it the whole computer.",
-        "**Mistakes stay around.** Files created with `sudo` belong to root, so later your normal account gets `Permission denied` on them."
+        "**Mistakes cause problems later.** Files created with `sudo` belong to root, so later your normal account gets `Permission denied` on them."
       ]},
       {key:"Use `sudo` or administrator rights only when you know exactly what the command does, and why it needs that power. Nothing in this unit’s practice needs it."},
       {h:"Your turn 1"},
@@ -1587,7 +1587,7 @@ ICA.addUnit({
       "grep’s exit status tells scripts what happened: 0 for a match, 1 for none, 2 for an error. That’s why `grep -q pattern file && echo found` works.",
       "`grep -E` enables extended regular expressions (`a|b`, `+`, `?` without backslashes); `grep -r pattern folder` searches recursively. Tools such as ripgrep (`rg`) are faster recursive searchers that respect `.gitignore`, popular in programming.",
       "`less` is also what `man` uses to display pages. `less +F file` follows a growing file like `tail -f`; `tail -f log.txt` keeps printing new lines until [[kbd:Ctrl]] + [[kbd:C]].",
-      "GNU and BSD versions differ at the edges: `head -n -3` (all but the last 3) is GNU-only. `wc` pads its numbers with spaces differently on Mac and Linux, which matters when scripts parse its output; `wc -l < file` leaves out the file name on both (the Mac still pads the number with spaces).",
+      "GNU and BSD versions differ in some small details: `head -n -3` (all but the last 3) is GNU-only. `wc` pads its numbers with spaces differently on Mac and Linux, which matters when scripts parse its output; `wc -l < file` leaves out the file name on both (the Mac still pads the number with spaces).",
       "These tools see each line as plain text. A CSV file with commas inside quoted fields will fool a quick `cut` or `grep`; for real data work, use a CSV-aware tool such as a spreadsheet or Python’s `csv` module.",
       "Software Carpentry’s “Finding Things” episode covers grep in depth with `-w`, `-n`, `-i`, `-v`, `-r` and `-E`."
      ]

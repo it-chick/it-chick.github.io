@@ -5,7 +5,7 @@ ICA.addUnit({
  n:7,
  title:"Chips, cables and world politics",
  icon:"🛰️",
- blurb:"Behind every phone there are mines, factories, cables and governments. You’ll learn how a chip is made, who does which step, and why countries limit each other’s trade. You’ll practice reading accusations about cut cables and cyberattacks with care. At the end, you trace one phone around the world and tell a real dispute from at least three sides.",
+ blurb:"Behind every phone there are mines, factories, cables and governments. You’ll learn how a chip is made, who does which step, and why countries limit each other’s trade. You’ll practice reading accusations about cut cables and cyberattacks with care. At the end, you trace one phone around the world and describe a real dispute from at least three sides.",
  goals:[
   "Explain how a chip is made and which countries take part",
   "Find the chokepoint in a supply chain with three questions",
@@ -474,7 +474,7 @@ ICA.addUnit({
    goals:["Name the main steps between an idea and a finished chip, with places for each", "Explain what a foundry and a fabless company do", "Use three questions to find a chokepoint in any supply chain", "Weigh the reasons for and against bringing production home"],
    learn:[
     {
-     h:"A town that holds a pot",
+     h:"The stone for the silicon pots",
      body:[
       {
        lead:"Late in September 2024, the rain of Hurricane Helene flooded towns in the mountains of North Carolina. One of them was Spruce Pine, home to a few thousand people."
@@ -901,7 +901,7 @@ ICA.addUnit({
         ["India", "A national program that pays part of the cost of new chip plants"]
        ]
       },
-      "Economists have a warning and a reply. The warning: if everyone builds everything, the world pays several times for the same thing. The reply: cheap isn’t cheap if a supply can be used against you. Most plans look for a middle way, such as [[friend-shoring|friend-shoring]], stocks and shared projects."
+      "Economists have a warning and a reply. The warning: if everyone builds everything, the world pays several times for the same thing. The reply: a low price isn’t really cheap if a supply can be used against you. Most plans look for a middle way, such as [[friend-shoring|friend-shoring]], stocks and shared projects."
      ]
     },
     {
@@ -931,7 +931,7 @@ ICA.addUnit({
        ]
       },
       "The first and the third fit easily: one counts several kinds of chips, the other only one kind. The 600,000 is harder, because it’s larger than the number of licenses. It comes from news reports, so one of the two figures may be incomplete. That is a question to keep open.",
-      "**None of the three answers the question.** Nobody in this list counts deliveries. Even headlines about the same speech differed: some said that 127,000 chips were “licensed”, others that they were “sold”. When numbers fight, check first whether they count the same step. As for the waiting chips, news reports say that Beijing held back its permission because it wants companies to buy Chinese chips."
+      "**None of the three answers the question.** Nobody in this list counts deliveries. Even headlines about the same speech differed: some said that 127,000 chips were “licensed”, others that they were “sold”. When numbers disagree, check first whether they count the same step. As for the waiting chips, news reports say that Beijing held back its permission because it wants companies to buy Chinese chips."
      ]
     },
     {
@@ -1869,7 +1869,7 @@ ICA.addUnit({
       {
        list:[
         "**In the news:** look for “linked to”, “working for” and “based in”. They mean different things.",
-        "**On a phone or computer:** when an update is called urgent, install it. State groups use the same open doors as criminals.",
+        "**On a phone or computer:** when an update is called urgent, install it. State groups get in through the same weak points as criminals.",
         "**At work or in a club:** if you’re told that “a foreign state” is behind a strange message, do the same as always: don’t click, and report it."
        ]
       },
@@ -2082,7 +2082,7 @@ ICA.addUnit({
      body:[
       "Schleswig-Holstein, a state in northern Germany, decided to replace Microsoft’s office programs with free, open ones such as LibreOffice. In December 2025, its government reported that about 80 percent of the workplaces outside the tax offices had changed. It expects to save more than 15 million euros a year in licenses. Against this, it plans one-time costs of about 9 million euros in 2026.",
       "It wasn’t smooth. When email was moved in 2025, a police union spoke of “chaos”, and the responsible minister admitted problems. Special programs still need the old software.",
-      "Others look the same way. In October 2025, news reports said that the International Criminal Court in The Hague would move to a European office system called openDesk. Earlier that year, the US had put sanctions on the court’s prosecutor, and reports said that the prosecutor had lost access to a Microsoft email account. Who decided this is disputed. Microsoft says that it never stopped its services to the court. France is replacing foreign video meeting tools in its public offices with one of its own.",
+      "Others are moving in the same direction. In October 2025, news reports said that the International Criminal Court in The Hague would move to a European office system called openDesk. Earlier that year, the US had put sanctions on the court’s prosecutor, and reports said that the prosecutor had lost access to a Microsoft email account. Who decided this is disputed. Microsoft says that it never stopped its services to the court. France is replacing foreign video meeting tools in its public offices with one of its own.",
       {
        fig:"<svg viewBox='0 0 340 352'><defs><marker id='t7u7l7-a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><text class='s' x='170' y='18' text-anchor='middle'>More freedom to leave, more work and cost</text><rect class='d-sage' x='110' y='30' width='222' height='56' rx='8' stroke-width='2'/><text x='221' y='54' text-anchor='middle'>Run it yourself</text><text class='s' x='221' y='71' text-anchor='middle'>your staff, your machines</text><rect class='d-sage' x='76' y='98' width='222' height='56' rx='8' stroke-width='2'/><text x='187' y='122' text-anchor='middle'>Open software, local help</text><text class='s' x='187' y='139' text-anchor='middle'>many firms can do the work</text><rect class='d-gold' x='42' y='166' width='222' height='56' rx='8' stroke-width='2'/><text x='153' y='190' text-anchor='middle'>One supplier, tested exit</text><text class='s' x='153' y='207' text-anchor='middle'>your data can move</text><rect class='d-rose' x='8' y='234' width='222' height='56' rx='8' stroke-width='2'/><text x='119' y='258' text-anchor='middle'>One supplier, no exit</text><text class='s' x='119' y='275' text-anchor='middle'>if it stops, you stop</text><path class='d-ink' d='M22 228V40' fill='none' stroke-width='2' marker-end='url(#t7u7l7-a)'/><text class='s' x='170' y='316' text-anchor='middle'>Less work and cost, less freedom to leave</text><text class='s' x='170' y='338' text-anchor='middle'>No step is right for everything.</text></svg>",
        alt:"A staircase with four steps. At the bottom: one supplier and no exit; if it stops, you stop. Next: one supplier with a tested exit; your data can move. Next: open software with local help; many firms can do the work. At the top: run it yourself, with your own staff and machines. Going up gives more freedom to leave, and more work and cost. No step is right for everything.",
@@ -2091,7 +2091,7 @@ ICA.addUnit({
      ]
     },
     {
-     h:"India and Brazil: build a public road for money",
+     h:"India and Brazil: build a public road for payments",
      body:[
       "In 2016, India started UPI. It’s a public system that lets any bank or app send money to any other, by phone, in seconds. In November 2026, it handled 24.7 billion payments. Street sellers use it with a printed code. Much of its traffic runs through two private apps, PhonePe and Google Pay, and both have foreign owners or investors. So India built the road, and private cars drive on it.",
       "Brazil’s central bank started a similar system, Pix, in 2020. It became the most used way to pay in the country. Then it entered a trade dispute. In 2025, the US government began to examine several Brazilian policies, and electronic payments were one of them. In June 2026, it called the policies unfair to American companies. In July 2026, a tariff of 25 percent on many Brazilian goods began.",
@@ -2174,7 +2174,7 @@ ICA.addUnit({
       {
        list:[
         "**In your own accounts:** many services have a button called “Export” or “Download your data”. It’s your exit.",
-        "**In a shop:** a payment code from a public system and a card from a private one may be next to each other at the till.",
+        "**In a shop:** a payment code from a public system and a card from a private one may be next to each other at the cash register.",
         "**In a contract at work:** look for the sentence about what happens to your data at the end."
        ]
       },
@@ -3627,7 +3627,7 @@ ICA.addUnit({
      {h:"Several meanings of one word"},
      "Speakers use “digital sovereignty” for at least four aims: security of supply, legal control over data, industrial policy, and values such as privacy. A proposal can serve one aim and harm another. A local provider may answer to local law only, and still be weaker against attacks. Indigenous data sovereignty is a separate and older claim of peoples over information about them. See {{digital-divide}} for unequal access, which is another question again.",
      {h:"Whose law?"},
-     "Where data is stored isn’t the only thing that counts. Some laws reach suppliers wherever they store data. The US CLOUD Act of 2018, for example, lets US authorities demand data from US providers, with a court’s order, also if it is stored abroad. Providers answer that they examine such requests and can refuse or challenge them.",
+     "Where data is stored isn’t the only thing that counts. Some laws reach suppliers wherever they store data. The US CLOUD Act of 2018, for example, lets US authorities demand data from US providers, with a court’s order, even if it is stored abroad. Providers answer that they examine such requests and can refuse or challenge them.",
      {h:"Sanctions"},
      "The Nayara Energy case in India (July 2025) shows a different risk: a global supplier follows one country’s or region’s sanctions, and a customer elsewhere loses a service. The supplier restored it before the Delhi High Court decided. Contracts can reduce this risk. They can’t remove it, because a contract doesn’t stand above the law.",
      {h:"The trade question"},

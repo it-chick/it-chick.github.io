@@ -180,9 +180,9 @@ ICA.addUnit({
    learn:[
     {h:"Routers: passing packets along", body:[
       {lead:"Between your phone and a server far away, packets pass through a chain of machines called routers."},
-      "One Apply task **needs a computer**, and it has a phone route.",
+      "One Apply task **needs a computer**, and there’s also a way to do it on a phone.",
       "A [[router]] is a device that passes packets between networks. When a packet arrives, the router reads the destination address in the header. It checks its **routing table**, a list of which direction leads where, and sends the packet one step closer. The next router does the same. Each of these steps is called a **hop**. Passing packets on, hop by hop, is called **routing**.",
-      "No single router knows the whole route. Each one only knows the best **next step**, like a road sign at each junction. That makes the internet hard to break. If a cable is cut or a router fails, the routers learn about it and send traffic another way. Packets from the same photo can even take different paths and still arrive.",
+      "No single router knows the whole route. Each one only knows the best **next step**, like a road sign at each intersection. That makes the internet hard to break. If a cable is cut or a router fails, the routers learn about it and send traffic another way. Packets from the same photo can even take different paths and still arrive.",
       {fig:'<svg viewBox="0 0 340 470"><defs><marker id="u4a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="70" y="10" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="33" text-anchor="middle">Your phone</text><text class="s" x="170" y="52" text-anchor="middle">photo → packets 1, 2, 3</text><path class="d-ink" d="M170 64 L170 86" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-panel" x="70" y="90" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="113" text-anchor="middle">Home router</text><text class="s" x="170" y="132" text-anchor="middle">first hop: Wi-Fi to the line</text><path class="d-ink" d="M170 144 L170 166" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-gold" x="70" y="170" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="193" text-anchor="middle">Your ISP</text><text class="s" x="170" y="212" text-anchor="middle">your provider’s routers</text><path class="d-ink" d="M130 224 L92 256" stroke-width="2" marker-end="url(#u4a1)"/><path class="d-ink" d="M210 224 L248 256" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-panel" x="10" y="260" width="150" height="66" rx="10" stroke-width="2"/><text x="85" y="283" text-anchor="middle">Other networks</text><text class="s" x="85" y="301" text-anchor="middle">more routers</text><text class="s" x="85" y="317" text-anchor="middle">carry packets 1, 3</text><rect class="d-panel" x="180" y="260" width="150" height="66" rx="10" stroke-width="2"/><text x="255" y="283" text-anchor="middle">Undersea cable</text><text class="s" x="255" y="301" text-anchor="middle">light in glass fiber</text><text class="s" x="255" y="317" text-anchor="middle">carries packet 2</text><path class="d-ink" d="M85 326 L132 358" stroke-width="2" marker-end="url(#u4a1)"/><path class="d-ink" d="M255 326 L208 358" stroke-width="2" marker-end="url(#u4a1)"/><rect class="d-sage" x="70" y="362" width="200" height="54" rx="10" stroke-width="2"/><text x="170" y="385" text-anchor="middle">Server in a data center</text><text class="s" x="170" y="404" text-anchor="middle">puts 1, 2, 3 back in order</text><text class="s" x="170" y="442" text-anchor="middle">Each packet may take its own route.</text><text class="s" x="170" y="460" text-anchor="middle">Missing ones are sent again.</text></svg>', alt:"A phone splits a photo into packets 1, 2 and 3. They go to the home router, then to the ISP. Packets 1 and 3 travel through other networks’ routers; packet 2 travels through an undersea cable. All arrive at a server in a data center, which puts them back in order.", cap:"A photo’s journey. Routers pass each packet one step closer; the server puts them back together."},
       "Your home router is the first hop. It joins your home network to your ISP’s network. From there, your packets may pass through ten, twenty or more routers that belong to different organizations.",
       {tip:"Routers read the **header**, the envelope, to decide where a packet goes. With [[https|HTTPS]] (the padlock in your browser; see {{public-wifi-https}}), the payload is encrypted, which means scrambled so only the two ends can read it. So the routers on the way can’t read your messages or passwords."}
@@ -280,7 +280,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"See the physical internet for yourself. None of this changes any settings.", tasks:[
-     {t:"Trace the route to a website (needs a computer; phone route included)", how:{
+     {t:"Trace the route to a website (needs a computer; phone option included)", how:{
        win:["These steps are for Windows 10 and 11. Select **Start**, type **cmd** and open **Command Prompt**.","Type `tracert example.org` and press [[kbd:Enter]]. It can take a while to finish. Wait for **Trace complete**.","Count the hops. Find the biggest jump in ms between one line and the next. Lines of `*` are normal."],
        mac:["Open **Terminal** (press [[kbd:Cmd]] + [[kbd:Space]] and type **Terminal**).","Type `traceroute example.org` and press [[kbd:Return]]. It can take a while to finish.","Count the hops and find the biggest jump in ms. Lines of `*` are normal."],
        chromeos:["ChromeOS has no simple trace tool. Use the sample trace in the lesson: count its hops and find the biggest jump, or do this on another computer."],
@@ -429,7 +429,7 @@ ICA.addUnit({
    learn:[
     {h:"DNS: the internet’s contacts list", body:[
       {lead:"Nobody wants to type `192.0.2.10` to visit a website. People remember names, so the internet has a system that turns names into numbers."},
-      "One Apply task **needs a computer**, and it has a phone route.",
+      "One Apply task **needs a computer**, and there’s also a way to do it on a phone.",
       "That system is the [[dns|Domain Name System (DNS)]]. **The simple version:** think of the contacts list on your phone. You tap “Ana” and the phone calls her number; you never need to remember the digits. DNS does the same for the internet. You type a [[domain-name|domain name]] such as `example.org`, and DNS finds its IP address, so your device knows where to send the packets.",
       "**The accurate version:** there is no single giant contacts list. DNS is spread across many servers around the world, and each one is responsible for one part of a name. Your device asks a helper called a [[dns-resolver|DNS resolver]] to do the looking up. The resolver is usually run by your ISP, or by another organization you choose.",
       {fig:'<svg viewBox="0 0 340 400"><defs><marker id="u4a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="10" y="8" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="28" text-anchor="middle">1. Your device asks its resolver</text><text class="s" x="170" y="46" text-anchor="middle">“Where is example.org?”</text><path class="d-ink" d="M170 54 L170 70" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-panel" x="10" y="72" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="92" text-anchor="middle">2. Resolver checks its cache</text><text class="s" x="170" y="110" text-anchor="middle">already known? answer at once (step 6)</text><path class="d-ink" d="M170 118 L170 134" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-gold" x="10" y="136" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="156" text-anchor="middle">3. Asks a root server</text><text class="s" x="170" y="174" text-anchor="middle">reply: “ask the .org servers”</text><path class="d-ink" d="M170 182 L170 198" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-gold" x="10" y="200" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="220" text-anchor="middle">4. Asks the .org servers</text><text class="s" x="170" y="238" text-anchor="middle">reply: “ask example.org’s servers”</text><path class="d-ink" d="M170 246 L170 262" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-gold" x="10" y="264" width="320" height="46" rx="10" stroke-width="2"/><text x="170" y="284" text-anchor="middle">5. Asks example.org’s own servers</text><text class="s" x="170" y="302" text-anchor="middle">reply: “192.0.2.10”</text><path class="d-ink" d="M170 310 L170 326" stroke-width="2" marker-end="url(#u4a2)"/><rect class="d-sage" x="10" y="328" width="320" height="62" rx="10" stroke-width="2"/><text x="170" y="348" text-anchor="middle">6. Resolver answers and remembers</text><text class="s" x="170" y="366" text-anchor="middle">your device connects to 192.0.2.10;</text><text class="s" x="170" y="382" text-anchor="middle">the answer is cached for a while</text></svg>', alt:"Six steps. The device asks its resolver where example.org is. The resolver checks its cache. If needed, it asks a root server, which points to the .org servers. These point to example.org’s own servers, which reply with the address 192.0.2.10. The resolver answers the device and caches the result.", cap:"A DNS lookup. Most of the time, a cached answer skips steps 3 to 5."},
@@ -498,7 +498,7 @@ ICA.addUnit({
         "**“A country-code domain proves where a site is based.”** Not always: `.tv` and `.io` are used worldwide.",
         "**“Everyone sees a moved website at the same moment.”** Caches keep old answers for a while, so people switch over at different times."
       ]},
-      {key:"Names are for people; numbers are for packets. DNS connects the two, and when it fails, new things stop while running things carry on."}
+      {key:"Names are for people; numbers are for packets. DNS connects the two, and when it fails, new things stop, while things already running keep going."}
     ]}
    ],
    try:[
@@ -537,7 +537,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Watch DNS answer, and learn what to do when it doesn’t.", tasks:[
-     {t:"Ask DNS a question (needs a computer; phone route included)", how:{
+     {t:"Ask DNS a question (needs a computer; phone option included)", how:{
        win:["These steps are for Windows 10 and 11. Open **Command Prompt** (select **Start**, type **cmd**).","Type `nslookup example.org` and press [[kbd:Enter]].","Note which server answered (your resolver) and the **Addresses** lines. Your numbers will differ from the sample in the lesson."],
        mac:["Open **Terminal**. Type `nslookup example.org` and press [[kbd:Return]].","Note the server that answered and the addresses returned."],
        chromeos:["ChromeOS has no simple lookup tool. Read the sample nslookup result in the lesson, and name the resolver and the two addresses."],
@@ -616,7 +616,7 @@ ICA.addUnit({
       {ol:[
         "**Try another device on the same Wi-Fi.** If it works, the first device is the problem: turn its Wi-Fi off and on, or restart it.",
         "**Look at the lights on the router and modem.** A red light, or a light that is off where it is normally on, often means the line to the ISP is down. The router’s label, manual or app says what each light means.",
-        "**Restart the modem, then the router.** Unplug both. Wait at least 30 seconds. Plug in the modem first and wait until its lights settle (a few minutes). Then plug in the router. If you have one combined box, unplug it, wait 30 seconds and plug it back in.",
+        "**Restart the modem, then the router.** Unplug both. Wait at least 30 seconds. Plug in the modem first and wait until its lights stop changing (a few minutes). Then plug in the router. If you have one combined box, unplug it, wait 30 seconds and plug it back in.",
         "**Check your ISP’s status page on mobile data.** There may be an outage in your area. If so, nothing at home will fix it: wait.",
         "**Call your ISP.** Tell them which checks you already did."
       ]},
@@ -651,7 +651,7 @@ ICA.addUnit({
     ]},
     {id:"t1u4-l3-x2", after:1, type:"sort", q:"Sort each statement: is it true of the 2.4 GHz band, or of the higher bands (5 and 6 GHz)?", buckets:["2.4 GHz","Higher bands (5 and 6 GHz)"], items:[
       {t:"Reaches further and passes through walls better", b:0, why:"Lower frequencies travel further and get through walls better."},
-      {t:"Shares airspace with microwaves, cordless phones and Bluetooth", b:0, why:"Microwaves, cordless phones and Bluetooth all use the 2.4 GHz range, so it can get crowded."},
+      {t:"Shares the air with microwaves, cordless phones and Bluetooth", b:0, why:"Microwaves, cordless phones and Bluetooth all use the 2.4 GHz range, so it can get crowded."},
       {t:"Many smart plugs and cameras can only use this band", b:0, why:"Many smart devices support only 2.4 GHz. That’s why they sometimes can’t join a 5 GHz network."},
       {t:"Faster when you’re close to the router", b:1, why:"The higher bands carry more data, but only over a shorter distance."},
       {t:"More room, so less crowding from neighbors", b:1, why:"At 5 GHz, and even more at 6 GHz, there are more channels, and they’re wider."},
@@ -763,7 +763,7 @@ ICA.addUnit({
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“My router is secure out of the box.”** Default admin passwords and old firmware are common weak points. A few changes fix most of them.",
+        "**“My router is already secure when it’s new.”** Default admin passwords and old firmware are common weak points. A few changes fix most of them.",
         "**“A strong Wi-Fi password is enough.”** Anyone already on your network, or a hacked gadget, could still use a default admin password.",
         "**“Hiding the network name keeps people out.”** It doesn’t. Security comes from WPA3 or WPA2 and a long passphrase.",
         "**“Everything should go on the guest network.”** Only devices that need nothing except the internet."
@@ -826,7 +826,7 @@ ICA.addUnit({
    learn:[
     {h:"Browsers, websites and servers", body:[
       {lead:"Every time you open a web page, two computers have a short, very fast conversation."},
-      "Your turn 3 works on Android phones and computers, but not on iPhones; there is another route for iPhone.",
+      "Your turn 3 works on Android phones and computers, but not on iPhones; there is another way on iPhone.",
       "A [[web-browser|web browser]] is the app you use to open web pages, such as Chrome, Edge, Safari, Firefox or Samsung Internet. Its job is to ask for pages, and to turn what comes back into something you can read, tap and scroll.",
       "A [[website]] is a set of pages and files under one domain name, such as `example.org`. Those files are stored on a [[web-server|web server]]: a computer, usually in a data center (Lesson 2), running software that waits for requests and answers them. A big website may use thousands of servers, but to your browser it behaves like one.",
       "This arrangement is called **client and server**. Your browser is the **client**: it asks. The server serves: it answers. Most apps work the same way. When a weather app shows today’s forecast, it has asked a server for it.",
@@ -979,7 +979,7 @@ ICA.addUnit({
     {h:"Fixing a misbehaving page", body:[
       "Start with the gentlest fix, and clear more only if you need to. Clear for **one site** and a **short time range** if you can.",
       {ex:"Kenji’s online banking page looks scrambled after the bank changed its design, and the Log in button does nothing. On his phone, the site works.\nStep 1: Reload with fresh files (a hard refresh). On a Windows computer or Chromebook, press Ctrl + Shift + R. On a Mac, press Cmd + Shift + R in Chrome, Edge or Firefox.\nStep 2: Still broken? Clear only **Cached images and files**. This doesn’t sign him out.\nStep 3: Only if that fails, clear that one site’s **cookies and site data** too. He will need to sign in again.", label:"Example: an old copy in the cache"},
-      "Phones have no hard refresh key. The phone routes:",
+      "Phones have no hard refresh key. On a phone, do this instead:",
       {list:[
         "**Chrome on Android:** **⋮ → Delete browsing data**, then tap **More options**. (Don’t tap **Delete data** on the first screen: it deletes more than the cache.) Choose a time range, check **only Cached images and files**, then tap **Delete data**.",
         "**Safari on iPhone:** **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete**. This removes that one site’s cookies too, so you may need to sign in to it again. Use **Remove All Website Data** only if that doesn’t work."
@@ -1066,7 +1066,7 @@ ICA.addUnit({
        chromeos:["Hard refresh: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]].","Or **⋮ → Delete browsing data**, check **only Cached images and files**, and select **Delete data**."],
        phone:["iPhone Safari: **Settings → Apps → Safari → Advanced → Website Data**. Swipe left on the problem site and tap **Delete** (you may need to sign in to that site again). Use **Remove All Website Data** only if that doesn’t fix it.","Android Chrome: **⋮ → Delete browsing data**, then tap **More options** (the first screen deletes more than the cache). Check **only Cached images and files**, then tap **Delete data**."]
      }},
-     {t:"Review your extensions (needs a computer; iPhone route included)", how:{
+     {t:"Review your extensions (needs a computer; iPhone option included)", how:{
        win:["Chrome: type `chrome://extensions` in the address bar. Edge: `edge://extensions`. Firefox: `about:addons`.","For each extension, ask: Do I use it? Do I know who made it? Remove any you don’t need."],
        mac:["Safari: **Safari → Settings → Extensions**. Chrome, Edge and Firefox: as on Windows.","Remove anything you don’t use or don’t recognize."],
        chromeos:["Type `chrome://extensions` in the address bar, review each one and remove what you don’t need."],
@@ -1101,13 +1101,13 @@ ICA.addUnit({
         ["Online games","Low latency","Each action needs a quick reply"]
       ]},
       "Satellites are a special case. Satellites far above the equator (geostationary, about 36,000 km up) add a long delay to every request, even when downloads are fast. Newer low-orbit satellite services fly much lower and add far less.",
-      "Two more measures appear in some speed tests. **Jitter** is how much the latency jumps around; calls need it steady. **Packet loss** is the share of packets that never arrive (Lesson 1). In calls, even a little sounds like a robot voice or freezes the picture.",
+      "Two more measures appear in some speed tests. **Jitter** is how much the latency jumps around; calls need it steady. **Packet loss** is the share of packets that never arrive (Lesson 1). In calls, even a little can make voices sound robotic or freeze the picture.",
       {key:"Bandwidth decides how quickly big things arrive. Latency decides how quickly anything starts, and how responsive live things feel."}
     ]},
     {h:"Megabits, megabytes and download times", body:[
       "Here is the trap: connection speeds are in **bits** per second (small b: Mbps), but file sizes are in **bytes** (big B: MB, GB). One byte is 8 bits. So to get megabits, multiply megabytes by 8 (see {{file-size-units}}).",
       {ex:"Ana wants to download a 1.5 GB video on a 100 Mbps connection.\n1.5 GB = 1,500 MB.\n1,500 MB × 8 = 12,000 megabits.\n12,000 megabits ÷ 100 Mbps = 120 seconds = 2 minutes.\nIn Python: print(1500 * 8 / 100) shows 120.0", label:"Example: how long will it take?", mono:true},
-      "In practice it takes a bit longer. Wi-Fi, other people using the connection and the server’s own speed all reduce the headline figure. Plans usually say “up to” a speed: the best case, on a device plugged into the router by cable, with nobody else using the line.",
+      "In practice it takes a bit longer. Wi-Fi, other people using the connection and the server’s own speed all reduce the advertised speed. Plans usually say “up to” a speed: the best case, on a device plugged into the router by cable, with nobody else using the line.",
       {h:"Your turn 1"},
       "Mei downloads a **4 GB** game on a **200 Mbps** connection. In the best case, how many seconds does it take? Use 1 GB = 1,000 MB. Write one `print( )` line in the Python Lab, following the example, and press **▶ Run**. Then turn the seconds into minutes.",
       "Write your answer down. It is on the next card."
@@ -1125,7 +1125,7 @@ ICA.addUnit({
         ["Audio only","60–80 kbps","60–80 kbps"]
       ]},
       "(kbps means kilobits per second: 1,000 kbps = 1 Mbps. So audio needs less than a tenth of 1 Mbps.)",
-      {ex:"Priya’s plan gives 200 Mbps down but only 10 Mbps up. Films stream perfectly. But when her phone backs up 2,000 vacation photos during a family video call, the upload is full and her call freezes for everyone else. Pausing the backup, or scheduling it for the night, fixes it.", label:"Example: when upload is the bottleneck"},
+      {ex:"Priya’s plan gives 200 Mbps down but only 10 Mbps up. Films stream perfectly. But when her phone backs up 2,000 vacation photos during a family video call, the upload is full and her call freezes for everyone else. Pausing the backup, or scheduling it for the night, fixes it.", label:"Example: when upload is what slows you down"},
       {h:"Your turn 2"},
       "Lucía joins a **30-minute** group call in 1080p HD, which uploads about **3.8 Mbps**. How many **megabytes** does she upload? First multiply Mbps by seconds to get megabits. Then divide by 8 to get megabytes. 30 minutes is 1,800 seconds. Type one `print( )` line in the Python Lab.",
       "Write your answer down. It is on the next card."
@@ -1158,13 +1158,13 @@ ICA.addUnit({
     {h:"Video calls on a weak connection", body:[
       {ex:"print(100 * 10 / 8)\nOutput: 125.0\nSo 125 MB for 10 seconds of download alone. Faster lines use more: at 500 Mbps, the same 10 seconds is 625 MB.", label:"Check your answer: Your turn 3", mono:true},
       "Your real test results will differ from anyone else’s. Compare them with your plan’s “up to” figures, and keep them: Apply asks for them.",
-      "When a call breaks up, work through these in order, from quickest to most effort:",
+      "When a call keeps freezing or skipping, work through these in order, from quickest to most effort:",
       {ol:[
         "**Turn off your camera.** Video uses many times more data than audio, so this frees the most upload at once.",
         "**Stop other traffic.** Pause cloud backups, big downloads and streaming on your devices, and ask others at home to pause theirs for a few minutes.",
         "**Improve the link.** Move closer to the router, or plug in a cable.",
         "**Change route.** If home Wi-Fi is the problem, try your phone’s mobile data, or the other way around.",
-        "**Fall back to audio.** Many meeting services let you join by phone call instead."
+        "**Switch to audio only.** Many meeting services let you join by phone call instead."
       ]},
       {h:"Common misconceptions"},
       {list:[
@@ -1367,7 +1367,7 @@ ICA.addUnit({
        win:["These steps are for Windows 10 and 11. For a hotspot or a capped connection, open **Settings → Network & internet**, select the network’s properties, and turn on **Metered connection** (Windows 11: **Wi-Fi**, then the network).","Optional (Windows 11): on the same page, **Set a data limit** to get a warning before you use too much."],
        mac:["**System Settings → Wi-Fi**, click **Details** next to the hotspot or capped network, and turn on **Low Data Mode**."],
        chromeos:["ChromeOS has no single low-data switch for every network. On mobile data or a hotspot, avoid large downloads, and set streaming apps to lower quality."],
-       phone:["iPhone: **Settings → Cellular** (or **Mobile Data**) **→ Cellular Data Options**, then turn on **Low Data Mode** (on some 5G iPhones: **Data Mode → Low Data Mode**).","Android: **Settings → Network & internet → Data Saver** and turn it on. Use **Unrestricted data** to let apps you trust carry on. On Samsung phones: **Settings → Connections → Data usage → Data saver**. Names vary by phone maker."]
+       phone:["iPhone: **Settings → Cellular** (or **Mobile Data**) **→ Cellular Data Options**, then turn on **Low Data Mode** (on some 5G iPhones: **Data Mode → Low Data Mode**).","Android: **Settings → Network & internet → Data Saver** and turn it on. Use **Unrestricted data** to let apps you trust keep using data. On Samsung phones: **Settings → Connections → Data usage → Data saver**. Names vary by phone maker."]
      }},
      {t:"Set up a hotspot safely (needs a computer and a phone)", how:{
        win:["On the phone, turn on the hotspot (see the Phone steps). These laptop steps are for Windows 10 and 11: connect to the phone’s hotspot like any Wi-Fi network.","Then open **Settings → Network & internet**, select that network’s properties and turn on **Metered connection**, so Windows holds back large downloads."],
@@ -1512,12 +1512,12 @@ ICA.addUnit({
       ]},
       "You can see routing in action. On Windows, `tracert example.com` in Command Prompt lists each router (hop) on the way and how long each took to reply; on a Mac, `traceroute example.com` in Terminal does the same. Lines of `*` simply mean a router chose not to reply.",
       "Routers read the header to forward a packet; they don’t need the payload. With HTTPS, the payload of web traffic is encrypted, so routers along the route can’t read the page content, passwords or messages (see {{public-wifi-https}}).",
-      "Why split data at all? Small packets let many people share the same links fairly: your video call’s packets slot in between someone else’s download instead of waiting for it to finish. And if something goes wrong, only a small piece needs resending, not the whole file."
+      "Why split data at all? Small packets let many people share the same links fairly: your video call’s packets fit in between someone else’s download instead of waiting for it to finish. And if something goes wrong, only a small piece needs resending, not the whole file."
      ],
      pro:[
       "**Packet switching** (sharing links among many packets from many users) replaced the telephone network’s **circuit switching** (reserving a line for each call). It uses links far more efficiently and survives failures, at the cost of variable delay.",
       "IP packets carry source and destination addresses, a time-to-live (TTL) counter that each router decreases (so lost packets don’t loop forever), and a protocol field. Traceroute works by sending packets with TTL 1, 2, 3… and recording which router reports each expiry.",
-      "**TCP** numbers bytes, acknowledges what arrives, resends what’s lost and slows down when the network is congested. **UDP** just sends; applications such as voice and video calls add their own handling, preferring timeliness to completeness. Newer protocols such as QUIC (used by HTTP/3) build reliable, encrypted delivery on top of UDP.",
+      "**TCP** numbers bytes, acknowledges what arrives, resends what’s lost and slows down when the network is congested. **UDP** just sends; applications such as voice and video calls add their own handling, because for them, arriving on time matters more than getting every piece. Newer protocols such as QUIC (used by HTTP/3) build reliable, encrypted delivery on top of UDP.",
       "Maximum packet size on most links is limited (Ethernet’s standard payload is 1,500 bytes), so large data always becomes many packets. Routers keep **routing tables** of address prefixes, not individual devices, which is what lets the system scale.",
       "When packets queue up behind a busy link, delay rises; when queues overflow, packets are dropped. Excessive buffering in home routers can make delay soar during big uploads (sometimes called bufferbloat), which is why calls suffer when someone starts a backup."
      ]
@@ -1617,7 +1617,7 @@ ICA.addUnit({
       "Your home router often acts as a middleman, passing your devices’ questions to the ISP’s resolver and caching the answers itself. That’s one reason restarting it can clear a stuck DNS problem."
      ],
      pro:[
-      "ICANN defines a resolver as a DNS server that resolves host names on behalf of clients, starting at the top of the hierarchy and caching results. Your device runs only a small **stub resolver** that forwards questions to a **recursive resolver**, which does the walk from root to top-level domain to **authoritative** name servers.",
+      "ICANN defines a resolver as a DNS server that resolves host names on behalf of clients, starting at the top of the hierarchy and caching results. Your device runs only a small **stub resolver** that forwards questions to a **recursive resolver**, which goes step by step from root to top-level domain to **authoritative** name servers.",
       "DNS stores different **record types**: `A` (IPv4 address), `AAAA` (IPv6 address), `CNAME` (an alias), `MX` (mail servers for the domain), `TXT` (text used, for example, to prove domain ownership and publish email-authentication policies). Each record has a **TTL** (time to live) that sets how long it may be cached.",
       "Traditional DNS queries are unencrypted, so the network can see (and sometimes alter) which names you look up. **DNS over HTTPS** and **DNS over TLS** encrypt queries to the resolver; browsers and operating systems increasingly support them. **DNSSEC** adds digital signatures so resolvers can verify answers haven’t been forged, a separate protection from encryption.",
       "Because DNS controls where names point, attackers target it: changing a router’s DNS setting (one reason to secure router admin access; see {{router-security}}), hijacking a domain’s registrar account, or registering expired domains that old links still use.",
@@ -1683,14 +1683,14 @@ ICA.addUnit({
         ["6 GHz","Most room, least congestion","Needs Wi-Fi 6E, 7 or 8 devices; similar range to 5 GHz; not available everywhere"]
       ]},
       "Apple and Google recommend one network name across all bands, so devices choose automatically. Wi-Fi generations are numbered by the Wi-Fi Alliance: Wi-Fi 4, 5, 6, 6E and 7, and the first Wi-Fi 8 routers went on sale in 2026. A connection works at the highest level both ends support.",
-      "Hotspot good practice: set a strong password; turn it off when done; keep the phone charged; mark the connection as metered or low-data on the laptop so updates and backups don’t eat the allowance; check whether your plan limits hotspot use. Android’s help notes that a Wi-Fi hotspot can share with up to 10 devices and that some carriers limit or charge for tethering.",
+      "Hotspot good practice: set a strong password; turn it off when done; keep the phone charged; mark the connection as metered or low-data on the laptop so updates and backups don’t use up the allowance; check whether your plan limits hotspot use. Android’s help notes that a Wi-Fi hotspot can share with up to 10 devices and that some carriers limit or charge for tethering.",
       "Bluetooth uses the 2.4 GHz band. Its range depends heavily on the devices; the Bluetooth Special Interest Group says it can be anywhere from under a meter to over a kilometer. For headphones and keyboards, expect roughly a room.",
       "When Wi-Fi is weak, some phones switch to mobile data on their own (iPhone calls this Wi-Fi Assist; many Android phones have a similar option), which can use your allowance without warning."
      ],
      pro:[
       "Higher frequencies carry more data but are absorbed more by walls and travel less far. The Wi-Fi Alliance notes that 6 GHz and 5 GHz have essentially identical propagation; the gain at 6 GHz is spectrum: room for wide 80 MHz and 160 MHz channels with little congestion. Rules for 6 GHz vary by country, and some regions allow only part of the band.",
       "The Wi-Fi Alliance requires Wi-Fi CERTIFIED 6E products to use current security: WPA3 for private networks and Enhanced Open for open guest networks. So a router’s 6 GHz network won’t accept older security modes.",
-      "Wi-Fi 7 adds features such as multi-link operation (using several bands at once) and even wider channels on 6 GHz. Real-world speed depends far more on distance, walls and the number of active devices than on headline figures.",
+      "Wi-Fi 7 adds features such as multi-link operation (using several bands at once) and even wider channels on 6 GHz. Real-world speed depends far more on distance, walls and the number of active devices than on advertised speeds.",
       "Mobile networks hand your phone between cell towers as you move; 5G uses a range of frequencies, from low bands with wide coverage to high bands with very high capacity but short range. Wi-Fi calling lets phones carry calls over Wi-Fi where mobile signal is weak.",
       "Tethering can also run over USB or Bluetooth. Android’s help notes that Macs can’t tether to Android over USB. Bluetooth tethering works but is much slower than a Wi-Fi hotspot."
      ]
@@ -1725,7 +1725,7 @@ ICA.addUnit({
       {ol:[
         "Does another device work on the same Wi-Fi? If yes, the first device is the problem.",
         "If no device works, check the router’s and modem’s lights.",
-        "Restart: unplug the router and modem, wait at least 30 seconds, plug the modem back in, wait for its lights to settle, then plug in the router. Allow a few minutes.",
+        "Restart: unplug the router and modem, wait at least 30 seconds, plug the modem back in, wait for its lights to stop changing, then plug in the router. Allow a few minutes.",
         "Still nothing? Check your ISP’s status page on mobile data, or call them."
       ]},
       "Devices that never move, such as a desktop, a TV or a game console, benefit most from a cable, which leaves Wi-Fi capacity for phones and laptops. The router’s app often shows which devices are connected and how strong each one’s signal is, which helps you decide where a mesh unit would help most."
@@ -1817,7 +1817,7 @@ ICA.addUnit({
       "Developer tools in desktop browsers show each of these requests as it happens."
      ],
      pro:[
-      "HTTP is **stateless**: each request stands alone. Cookies add sessions on top (see {{cookies-cache}}). Requests use methods: `GET` retrieves, `POST` submits data (such as a form), and others exist for APIs. Responses include headers that control caching, security policies and content type.",
+      "HTTP is **stateless**: each request stands alone. Cookies let a site remember you from one request to the next (see {{cookies-cache}}). Requests use methods: `GET` retrieves, `POST` submits data (such as a form), and others exist for APIs. Responses include headers that control caching, security policies and content type.",
       "HTTP has evolved: HTTP/1.1 sent one request at a time per connection; HTTP/2 multiplexes many over one connection; HTTP/3 runs over QUIC (on UDP) to reduce delays from lost packets. You rarely notice which is in use.",
       "Modern pages are often applications: the first response may be a small HTML shell, with scripts then calling APIs and building the page in the browser. That’s why a page can partly load, or work in one browser and not another.",
       "Most browsers share a few engines: Blink (Chrome, Edge, Opera, Samsung Internet and others), WebKit (Safari, and all browsers on iPhone in most regions) and Gecko (Firefox). Developer tools (often [[kbd:F12]], or right-click → Inspect) include a Network panel showing every request, its status code and timing: a powerful way to see this lesson in action.",
@@ -1890,13 +1890,13 @@ ICA.addUnit({
         ["Audio only","60–80 kbps","60–80 kbps"]
       ]},
       "Also useful: **jitter** (how much latency varies; steady is better for calls) and **packet loss** (packets that never arrive; even a little hurts calls).",
-      "Latency grows with distance, with the number of hops, with satellite links and especially with congestion: when someone at home fills the upload with a backup, delay can soar and calls break up even though the plan is “fast”.",
+      "Latency grows with distance, with the number of hops, with satellite links and especially with congestion: when someone at home fills the upload with a backup, delay can soar and calls keep freezing or skipping even though the plan is “fast”.",
       "Plans usually advertise “up to” speeds: the best case, on a device plugged in by cable, with nobody else using the line. Evenings are often slower because many people nearby are online at once, and Wi-Fi far from the router can lose much of the speed your line delivers. A fair speed test shows which of these is holding you back (see {{speed-tests}}), and {{file-size-units}} explains the bits-and-bytes conversion in detail.",
       "Steadiness matters too: a connection with modest bandwidth but low, stable latency often gives better calls than a fast one that jitters."
      ],
      pro:[
-      "MDN defines bandwidth as how much information can pass through a connection in a given time, and latency as the time for data to travel from source to destination, usually measured as a round trip. Throughput (what you actually get) is limited by the slowest link, by protocol overheads and by latency itself: TCP ramps up gradually and waits for acknowledgments, so high-latency links may not reach their full bandwidth on a single connection.",
-      "Signals in fiber travel at roughly two-thirds of the speed of light in a vacuum, so distance alone sets a floor on latency: an intercontinental round trip takes tens of milliseconds or more, and satellites in high geostationary orbit add far more. Newer low-orbit satellite systems reduce that delay considerably.",
+      "MDN defines bandwidth as how much information can pass through a connection in a given time, and latency as the time for data to travel from source to destination, usually measured as a round trip. Throughput (what you actually get) is limited by the slowest link, by protocol overheads and by latency itself: TCP speeds up gradually and waits for acknowledgments, so high-latency links may not reach their full bandwidth on a single connection.",
+      "Signals in fiber travel at roughly two-thirds of the speed of light in a vacuum, so distance alone sets a minimum for latency: an intercontinental round trip takes tens of milliseconds or more, and satellites in high geostationary orbit add far more. Newer low-orbit satellite systems reduce that delay considerably.",
       "**Bufferbloat** is the name for latency that rises sharply under load because network equipment queues too much data. Speed tests that report “loaded” or “working” latency reveal it. Some routers offer smart queue management (often called SQM) to keep latency low while the line is busy.",
       "Wi-Fi adds its own delay and loss, especially at range or on crowded 2.4 GHz channels. A cable often lowers both latency and jitter even when bandwidth looks the same."
      ]
@@ -1939,7 +1939,7 @@ ICA.addUnit({
      ],
      pro:[
       "Tests differ in method. Some use several parallel connections to saturate the line (closer to the plan’s maximum); others use a single connection (closer to what one app experiences). Server choice matters: a distant or busy test server understates your speed. That’s why two tests can disagree without either being wrong.",
-      "**Loaded latency** (sometimes “working latency” or “responsiveness”) measures delay while the line is busy. A connection with low idle ping but high loaded latency suffers from bufferbloat: calls break up whenever anyone downloads or uploads.",
+      "**Loaded latency** (sometimes “working latency” or “responsiveness”) measures delay while the line is busy. A connection with low idle ping but high loaded latency suffers from bufferbloat: calls keep freezing or skipping whenever anyone downloads or uploads.",
       "Device limits can cap results: an old laptop’s Wi-Fi card, a 100 Mbps Ethernet port, or a slow browser can make a gigabit plan look slow. Test with the fastest device you have, by cable, to measure the line itself.",
       {tip:"Keep a dated note of results (cable and Wi-Fi). ISPs respond better to “cabled tests show 40 Mbps on a 300 Mbps plan, every evening this week” than to “my internet is slow”."},
       "Some tests also report packet loss. On a healthy connection it should be zero or very close to it. Regular loss, especially on a cabled test, is worth reporting to your ISP, because it hurts calls and games far more than a lower download figure would."
@@ -1976,7 +1976,7 @@ ICA.addUnit({
       "You can also limit individual apps: on iPhone, turn off mobile data for an app in Settings → Cellular (or Mobile Data); on Android, restrict an app’s background data in its app info settings (wording varies). Windows can warn you as you approach a data limit you set for a network."
      ],
      pro:[
-      "Operating systems treat “metered” or “low data” as a hint to apps: well-behaved apps postpone large transfers and background sync. Not every app respects it, so check per-app data usage pages (iPhone: Cellular settings; Android: data usage; Windows: Data usage under Advanced network settings) to find heavy users.",
+      "Operating systems treat “metered” or “low data” as a hint to apps: well-behaved apps postpone large transfers and background sync. Not every app respects it, so check per-app data usage pages (iPhone: Cellular settings; Android: data usage; Windows: Data usage under Advanced network settings) to find the apps that use the most.",
       "Android lets you exempt trusted apps under **Data Saver → Unrestricted data**. Windows lets you set a data limit per network and warns as you approach it. Apple’s Low Data Mode settings for Wi-Fi networks sync across your devices through iCloud.",
       "Offline-capable web apps use browser storage to keep working without a connection and sync later; clearing site data can remove unsynced offline changes, so let them sync first.",
       "Video data use scales with resolution and frame rate; many apps’ “auto” setting adapts to your connection, which can use a lot without warning on fast mobile networks. Setting a fixed lower quality on mobile data is the most effective single saving.",

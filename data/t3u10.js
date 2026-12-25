@@ -46,7 +46,7 @@ ICA.addUnit({
     ]},
     {h:"Four tests for open data", body:[
       "**Answer to Your turn 1.** (1) Not open: personal use only limits the purpose. (2) Open: credit is an allowed condition. (3) Not open: “all rights reserved” gives no permission to reuse. (4) Not open: it leaves out everyone else, such as a business or a journalist.",
-      "A license is only half the story. The Open Definition sets four tests. Data are open only if they pass all four:",
+      "A license isn’t enough on its own. The Open Definition sets four tests. Data are open only if they pass all four:",
       {table:[
         ["Test","What it means in practice"],
         ["Open license","A license (or public domain status) lets anyone use, change and share the data for any purpose"],
@@ -178,7 +178,7 @@ ICA.addUnit({
     {h:"Searching like a detective", body:[
       "General web search is poor at finding datasets, because the numbers are inside files, not on web pages. Combine these moves:",
       {ol:[
-        "**Pin down what you need:** the measure, the place, the period, and the level of detail (country, region, person).",
+        "**Be clear about what you need:** the measure, the place, the period, and the level of detail (country, region, person).",
         "**Ask who would have had to count it**, and go to that producer’s site or portal first.",
         "**Use the official name of the measure.** “Under-five mortality rate” finds far more than “how many babies die”. Add words such as “dataset”, “CSV” or “table”.",
         "**Try a dataset search tool.** Google Dataset Search lists pages whose publishers describe their datasets in a standard way. DataCite Commons searches datasets that have DOIs.",
@@ -217,7 +217,7 @@ ICA.addUnit({
         "Definitions, notes and version information from the original are often missing."
       ]},
       "This isn’t only a Kaggle problem. A 2023 study checked text datasets used to train AI, as listed on popular sites that host datasets (GitHub, Hugging Face and Papers with Code; Kaggle wasn’t included). On those sites, it found that licenses were missing for over 70% of the datasets. And over 50% of the licenses that were shown had errors.",
-      {tip:"Treat a community upload like a quotation in a blog post: useful as a lead. Find the original before you rely on it, cite it or publish with it."},
+      {tip:"Treat a community upload like a quotation in a blog post: useful as a starting point. Find the original before you rely on it, cite it or publish with it."},
       {h:"Common misconceptions"},
       {list:[
         "**“The first search result is the source.”** It is often a copy. Go upstream.",
@@ -664,14 +664,14 @@ ICA.addUnit({
     {h:"Versions and DOIs", body:[
       "**Answer to Your turn 2:**",
       {ex:"Okafor, C. (2025). Weekly food prices in three Lagos markets (Version 3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.example3", label:"Answer to Your turn 2", mono:true},
-      "Datasets change: errors get fixed and new years are added. A good citation pins down **which version** you used.",
+      "Datasets change: errors get fixed and new years are added. A good citation tells readers **which version** you used.",
       "Some repositories, such as Zenodo, give each version its own DOI, called a **[[version-doi|version DOI]]**. They also give one DOI for the dataset as a whole, called a **[[concept-doi|concept DOI]]**. The concept DOI always opens the **latest** version.",
       {table:[
         ["You want to say…","Cite…"],
         ["“I analyzed exactly these files”","The version DOI of the version you used"],
         ["“This dataset in general exists”","The concept DOI"]
       ]},
-      "For an analysis, cite the version DOI. That is what Priya should have done in the hook.",
+      "For an analysis, cite the version DOI. That is what Priya should have done in the opening question.",
       {lab:"cl-data", t:"Citation Lab challenge: cite a dataset in DataCite’s format and in APA style, with the right version and DOI"}
     ]},
     {h:"Data that change without versions", body:[
@@ -993,7 +993,7 @@ ICA.addUnit({
     {h:"Data ethics is bigger than privacy", body:[
       {lead:"So far you have asked whether data are accurate, open and safe to share. Ethics adds harder questions: who decided what to collect, who benefits, who pays the costs, and who gets a say."},
       "**[[data-ethics-term|Data ethics]]** is the study of what is right and fair in how data are collected, analyzed, shared and used. Privacy and consent (Lesson 8) are part of it. So are fairness, who is represented, openness about methods, and who is responsible when things go wrong.",
-      "A related idea, **[[data-justice|data justice]]**, looks at how data systems spread benefits and harms across groups, especially groups with less power. In the hook, the people who benefit from the new routes are mostly app users. The people who carry the cost are those the data missed.",
+      "A related idea, **[[data-justice|data justice]]**, looks at how data systems spread benefits and harms across groups, especially groups with less power. In the opening question, the people who benefit from the new routes are mostly app users. The people who carry the cost are those the data missed.",
       {key:"A dataset can be accurate, legal and anonymized, and still be unfair in what it counts, how it is used, or who it serves."}
     ]},
     {h:"Data Feminism: seven principles", body:[
@@ -1011,7 +1011,7 @@ ICA.addUnit({
       ]},
       "Chapter 1 opens with an example. The tennis player Serena Williams nearly died from problems after giving birth. She drew attention to US government data showing that Black women in the United States are over three times more likely than white women to die from causes related to pregnancy or childbirth. The authors use this case to show how data can reveal unequal treatment, and how much depends on who collects the data and acts on them.",
       {h:"Your turn 1"},
-      "Think about the bus-route plan from the hook. In your notes app, write one question it should ask for each of three principles: **Examine power**, **Consider context** and **Make labor visible**. Model answers are at the start of the next part."
+      "Think about the bus-route plan from the opening question. In your notes app, write one question it should ask for each of three principles: **Examine power**, **Consider context** and **Make labor visible**. Model answers are at the start of the next part."
     ]},
     {h:"Who is counted, and how", body:[
       "**Answer to Your turn 1** (yours can differ): Examine power: who chose app data, and who gains from routes planned this way? Consider context: which people use this app, and when and where was the data collected? Make labor visible: who cleaned the data and who drives the buses, and were they asked?",
@@ -1125,7 +1125,7 @@ ICA.addUnit({
       "Overall, the system is right 83% of the time. By group, it is always right for A and right only half the time for B. The overall number is true, but it hides the group that the errors fall on."
     ]},
     {h:"Proxies: measuring the wrong thing", body:[
-      "The second way bias gets in is through a **[[proxy-variable|proxy]]**: something measured in place of what you really care about. In the hook, the algorithm (Obermeyer and colleagues, *Science*, 2019) used past health spending as a proxy for health need. Spending also reflected unequal access to care. So the bias came in through the proxy, even though race wasn’t an input.",
+      "The second way bias gets in is through a **[[proxy-variable|proxy]]**: something measured in place of what you really care about. In the opening question, the algorithm (Obermeyer and colleagues, *Science*, 2019) used past health spending as a proxy for health need. Spending also reflected unequal access to care. So the bias came in through the proxy, even though race wasn’t an input.",
       {fig:'<svg viewBox="0 0 340 400"><defs><marker id="u10a5" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-lup" x="10" y="8" width="320" height="62" rx="12" stroke-width="1.5"/><text x="170" y="32" text-anchor="middle">What we want to know</text><text class="s" x="170" y="54" text-anchor="middle">how much care each patient needs</text><path class="d-ink" d="M170 70 V 88" stroke-width="2" marker-end="url(#u10a5)"/><rect class="d-rose" x="10" y="92" width="320" height="78" rx="12" stroke-width="1.5"/><text x="170" y="116" text-anchor="middle">Unequal access to care</text><text class="s" x="170" y="138" text-anchor="middle">less was spent on some patients</text><text class="s" x="170" y="154" text-anchor="middle">who were just as ill</text><path class="d-ink" d="M170 170 V 188" stroke-width="2" marker-end="url(#u10a5)"/><rect class="d-gold" x="10" y="192" width="320" height="62" rx="12" stroke-width="1.5"/><text x="170" y="216" text-anchor="middle">What the data record (the proxy)</text><text class="s" x="170" y="238" text-anchor="middle">past spending on each patient’s care</text><path class="d-ink" d="M170 254 V 272" stroke-width="2" marker-end="url(#u10a5)"/><rect class="d-panel" x="10" y="276" width="320" height="94" rx="12" stroke-width="1.5"/><text x="170" y="300" text-anchor="middle">What the model learns</text><text class="s" x="170" y="322" text-anchor="middle">equally sick patients from the group</text><text class="s" x="170" y="338" text-anchor="middle">with less access get lower scores,</text><text class="s" x="170" y="354" text-anchor="middle">so fewer are offered extra help</text><text class="s" x="170" y="392" text-anchor="middle">The data were accurate. The proxy was unfair.</text></svg>', alt:"Four stacked boxes joined by arrows. What we want to know: how much care each patient needs. Unequal access to care: less was spent on some patients who were just as ill. What the data record, the proxy: past spending on each patient’s care. What the model learns: equally sick patients from the group with less access get lower scores, so fewer are offered extra help. A note says the data were accurate but the proxy was unfair.", cap:"How a proxy carries inequality into a model, based on Obermeyer et al. (2019). Removing race from the inputs doesn’t remove this kind of bias."},
       "Past decisions can act the same way. Reuters reported in 2018 that Amazon had dropped an experimental tool for sorting job applications. The tool marked down résumés that included the word “women’s”. It had learned from ten years of applications that came mostly from men."
     ]},
@@ -1149,8 +1149,8 @@ ICA.addUnit({
     {h:"The end of the Data Literacy track", body:[
       "**Answer to Your turn 3** (yours can differ): (1) Ask the community, through its own leaders, who may hear which recordings; some may be shared openly and others only within the community (Authority to control). (2) Publish a public description and a clear way to ask for access, so the collection is findable even where files are restricted (FAIR). Other good answers: return copies to the community, credit the elders by name if they wish, and agree how any benefits are shared.",
       {lead:"You have reached the end of Data Literacy. That is a real achievement."},
-      "In the ten units before this one, you learned to read numbers critically, keep and clean tidy data, make honest charts, describe distributions, and reason about chance, samples and uncertainty. You learned to work in [[r-language|R]] and [[sql|SQL]]. In this unit you learned to find, judge, license, cite, share and question data. Those skills travel: to the news, to a club’s accounts, to a workplace dashboard, to a research project.",
-      "A suggestion for keeping your skills alive: pick one question you care about. Find an open dataset that speaks to it. Judge it with the six questions and make one honest chart. Share it with a proper citation. Then ask who that dataset leaves out. Thank you for learning with us."
+      "In the ten units before this one, you learned to read numbers critically, keep and clean tidy data, make honest charts, describe distributions, and reason about chance, samples and uncertainty. You learned to work in [[r-language|R]] and [[sql|SQL]]. In this unit you learned to find, judge, license, cite, share and question data. You can take those skills anywhere: to the news, to a club’s accounts, to a workplace dashboard, to a research project.",
+      "A suggestion for keeping your skills alive: pick one question you care about. Find an open dataset that helps answer it. Judge it with the six questions and make one honest chart. Share it with a proper citation. Then ask who that dataset leaves out. Thank you for learning with us."
     ]}
    ],
    try:[
@@ -1290,7 +1290,7 @@ ICA.addUnit({
       "International databases are mostly **compilations**: national figures harmonized to common definitions. Where national data are missing or inconsistent, agencies publish **modeled estimates** (for example the UN IGME child mortality estimates shown by WHO and the World Bank). WHO notes that many Global Health Observatory figures are its own estimates and may differ from official national statistics. Cite which you used and why.",
       "Licenses vary within a single portal. World Bank data are CC BY 4.0 unless the indicator metadata says otherwise, and some third-party data may not be redistributed without the provider’s consent. Our World in Data licenses its own charts and data under CC BY, while third-party data stay under their providers’ terms.",
       "Community platforms such as Kaggle are excellent for practice, but the uploader sets the license and may lack the right to. A 2023 audit of dataset hosting sites (GitHub, Hugging Face, Papers with Code) by Longpre and colleagues found licenses omitted for over 70% of datasets, with error rates above 50% in the licenses shown. Always find the original publisher.",
-      "Search tools index **descriptions**, not data. Google’s Dataset Search team has noted that publishers’ metadata can be incomplete, wrong or missing, and a common reason a dataset can’t be found is that its page has no markup at all. Absence from search isn’t absence from the world: check the producer’s site and catalog."
+      "Search tools index **descriptions**, not data. Google’s Dataset Search team has noted that publishers’ metadata can be incomplete, wrong or missing, and a common reason a dataset can’t be found is that its page has no markup at all. A dataset that search doesn’t find may still exist: check the producer’s site and catalog."
      ]
     },
     related:["judging-datasets","data-licences","citing-data","evaluating-sources"],
@@ -1432,7 +1432,7 @@ ICA.addUnit({
      pro:[
       "The generalist repository comparison chart (version 3, May 2023) listed these details. **Zenodo** is free, with 50 GB per dataset (more on request), a DOI for each version and a concept DOI. **Harvard Dataverse** is free to researchers worldwide up to 1 TB, uses CC0 as its default license and can compare versions. **Dryad** checks every deposit in full and accepts only CC0. It charges a one-time fee unless a member institution, publisher or funder pays. **Figshare** offers free accounts with storage limits, and **OSF** is free, with storage limits for each project. Policies change, so check the current terms before you choose.",
       "Zenodo stores only changed files in new versions, so fixing a README in a large dataset doesn’t duplicate the data. It can archive GitHub releases automatically, giving code a DOI alongside the data it analyzes.",
-      "Curated repositories check documentation and formats, and often accept only CC0 to make reuse frictionless. Generalists accept almost anything, which puts the quality burden on you: a clear README, a data dictionary, a change log and versioned file names.",
+      "Curated repositories check documentation and formats, and often accept only CC0 to make reuse very easy. Generalists accept almost anything, which puts the quality burden on you: a clear README, a data dictionary, a change log and versioned file names.",
       "Funders increasingly require sharing plans (see {{data-management-plan}}), and journals require data availability statements. Plan the package from the start of a project, not the week before submission.",
       "Machine-actionability, the distinctive emphasis of the original FAIR paper, means repository metadata and standard vocabularies matter as much as the files. Fill in the repository’s structured fields fully rather than putting everything in a free-text description."
      ]
@@ -1501,7 +1501,7 @@ ICA.addUnit({
         ["7 Show Your Work","Make labor visible"]
       ]},
       "Chapter 1 uses examples such as Serena Williams drawing attention to US maternal mortality data, Mimi Onuoha’s *Library of Missing Datasets* and María Salguero’s map of femicides in Mexico.",
-      "The principles are tools for questioning any project, not a checklist to check. For example, “consider context” asks how and by whom data were collected before you interpret them; “make labor visible” asks you to credit the field workers, cleaners and annotators behind the data.",
+      "The principles are tools for questioning any project, not a checklist to complete. For example, “consider context” asks how and by whom data were collected before you interpret them; “make labor visible” asks you to credit the field workers, cleaners and annotators behind the data.",
       "The book is written for anyone who works with data, not only for feminists or scholars, and its examples range from health and policing to maps and machine learning."
      ],
      pro:[

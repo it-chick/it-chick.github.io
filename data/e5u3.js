@@ -62,7 +62,7 @@ ICA.addUnit({
       "When you add some endings (suffixes) to a word, the stress moves. When you add others, it stays. Knowing this saves you from looking up every word.",
       {lead:"Some suffixes pull the stress to the syllable just before them."},
       {table:[["Ending","Stress falls on…","Examples (GA)"],["-ic, -ical","the syllable before the ending","ˌphotoˈgraphic, poˈlitical"],["-ion, -ian","the syllable before the ending","ˌinforˈmation, ˌpoliˈtician"],["-ity","the syllable before the ending","ˌpersoˈnality, eˌlecˈtricity"],["-graphy, -logy","the syllable before the ending","phoˈtography, biˈology"],["-ee, -eer, -ese","the ending itself","ˌtrainˈee, ˌengiˈneer, ˌJapaˈnese"]]},
-      "Here is the family that gave this lesson its diagram.",
+      "Here is the word family from this lesson’s diagram.",
       {ex:"photograph   GA /ˈfoʊtəˌgræf/ · SSBE /ˈfəʊtəgrɑːf/\nphotography   GA /fəˈtɑgrəfi/ · SSBE /fəˈtɒgrəfi/\nphotographic   GA /ˌfoʊtəˈgræfɪk/ · SSBE /ˌfəʊtəˈgræfɪk/", label:"Example: one word family", mono:true, listen:"e5u3-l1-a4"},
       "Notice that in *photography* the first vowel changes from /oʊ/ to schwa. When the stress leaves a syllable, its vowel becomes weak. This is why a word like *photograph* and a word like *photography* sound so different, even though they share most of their letters.",
       {ex:"electric   GA /ɪˈlɛktrɪk/ · SSBE /ɪˈlektrɪk/\nelectricity   GA /ɪˌlɛkˈtrɪsəti/ · SSBE /ɪˌlekˈtrɪsəti/", label:"Another family", mono:true, listen:"e5u3-l1-a5"},
@@ -184,12 +184,12 @@ ICA.addUnit({
       "Songs and children’s rhymes use English rhythm on purpose. Think of two lines of a well-known lullaby. Each line has four strong beats, although the words are very different.",
       {ex:"I’m GOing to the SHOP to GET some MILK.\nTWINkle, TWINkle, LITtle STAR.\nUP aBOVE the WORLD so HIGH.", label:"Four beats in each line", listen:"e5u3-l2-a4"},
       "Look at the first sentence. It has ten syllables, but only four are strong: *go, shop, get, milk*. The other six are weak, and they fit into the gaps between the beats. The words *to, the, to* and *some* are short, so they do not slow the sentence down. If a learner gives each of the ten syllables the same weight, the sentence takes much longer, and the four important words are no longer easy to find.",
-      "Listeners use the beats as anchors. When speech is fast, they do not try to catch every sound. They catch the stressed syllables first, and then they guess the small words from the grammar. This is why a speaker with good rhythm can be easy to understand even with some wrong vowels, and why a speaker with perfect vowels but flat rhythm can be hard to follow.",
+      "Listeners depend on the beats. When speech is fast, they do not try to catch every sound. They catch the stressed syllables first, and then they guess the small words from the grammar. This is why a speaker with good rhythm can be easy to understand even with some wrong vowels, and why a speaker with perfect vowels but flat rhythm can be hard to follow.",
       {tip:"When you listen, try to catch only the stressed words first. Write them down. Then fill in the small words. This is how fluent listeners work, and it is much less tiring than trying to hear everything."},
       "Rhythm also explains why English speakers shorten some words in a sentence. In *a cup of tea*, the word *of* is very short because there is no room for it between two beats. The next lesson looks at these short forms of small words."
     ]},
     {h:"Choosing the stress: neutral and contrastive", body:[
-      "In a neutral sentence, the **last content word** usually receives the strongest stress. *I want to go to the STORE.* You can say this out of the blue, and it sounds normal.",
+      "In a neutral sentence, the **last content word** usually receives the strongest stress. *I want to go to the STORE.* You can say this with no earlier conversation, and it sounds normal.",
       "But a speaker can move the strongest stress to a different word to show the contrast. This is called **contrastive stress**. The word that carries it is the one that differs from what the listener expected.",
       {ex:"SHE bought a red car — not her brother.\nShe BOUGHT a red car — she didn’t borrow it.\nShe bought a RED car — not a blue one.\nShe bought a red CAR — not a red bike.", label:"The same words, four meanings", listen:"e5u3-l2-a3"},
       "A good teacher can show that the words stay the same and the stress changes the meaning. This is also why simple written English sometimes needs extra words: in writing we cannot hear which word is stressed, so we use italics, capitals or a rephrased sentence.",
@@ -318,7 +318,7 @@ ICA.addUnit({
       {table:[["Word","Strong form (GA)","Weak form (GA)","Example"],["a, an","/eɪ/, /æn/","/ə/, /ən/","a cup of tea"],["the","/ði/","/ðə/ before a consonant","the station"],["at","/æt/","/ət/","at home"],["was","/wʌz/ or /wɑz/","/wəz/","I was late"],["them","/ðɛm/","/ðəm/ or /əm/","give them a call"],["would","/wʊd/","/wəd/ or /əd/","she would help"]]},
       {ex:"I was at home.     /aɪ wəz ət ˈhoʊm/\nGive them a call.     /ˈgɪv ðəm ə ˈkɔl/\nShe said he would help.     /ʃi ˈsɛd hi wəd ˈhɛlp/", label:"Weak forms in short sentences (GA)", mono:true, listen:"e5u3-l3-a3"},
       "Function words that start with *h*, such as the pronouns *he, her, him* and the auxiliary *have*, often lose the /h/ in the middle of a sentence: *give him a call* is often said /ˈgɪv ɪm ə ˈkɔl/. The /h/ comes back at the start of a sentence or when the word is stressed.",
-      "Many of these small words are also joined to the word before them in writing, as contractions: *I’d* (I would or I had), *she’ll*, *they’ve*. A contraction is a weak form that spelling has recorded. In speech, the same shortening happens even where the spelling does not show it."
+      "Many of these small words are also joined to the word before them in writing, as contractions: *I’d* (I would or I had), *she’ll*, *they’ve*. A contraction is a weak form that shows in the spelling. In speech, the same shortening happens even where the spelling does not show it."
     ]},
     {h:"Should I use weak forms when I speak?", body:[
       "Yes, if you want your speech to sound smooth and be easy for other people to follow. Weak forms help your rhythm (Lesson 2). A speaker who says every word in its strong form sounds careful but a little stiff. It may also be harder to understand, because the stress pattern is broken.",
@@ -398,10 +398,10 @@ ICA.addUnit({
      "Hear and say common connected-speech patterns, and explain them to other learners"
    ],
    learn:[
-    {h:"Words are not islands", body:[
+    {h:"Words don’t stay separate", body:[
       {lead:"In a dictionary, each word stands alone. In speech, words are joined into long streams."},
       "When you say a sentence, you do not pause between words. Your mouth moves from one sound to the next, and the sounds at the edge of each word change. This is called [[connected-speech|connected speech]]. It happens in many languages, including Japanese, and it follows patterns. This lesson covers four of them: linking, elision, assimilation and flapping.",
-      "Connected speech is not careless speech. A news reader, a teacher and a friend in a café all use it. What changes is how far they go. In slow, careful speech, they use less. In fast, relaxed speech, they use more.",
+      "Connected speech is not careless speech. A news reader, a teacher and a friend in a café all use it. What changes is how much they use it. In slow, careful speech, they use less. In fast, relaxed speech, they use more.",
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
       "Japanese has connected speech too. A famous example is the moraic nasal *n* (ん), which changes with the next sound. In *shinbun* (“newspaper”) it is said like an *m*, because the lips are about to close for *b*. This is the same idea as English *ten pounds* (below). So these changes are not strange. They are your mouth making the next sound easier.",
@@ -511,7 +511,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 ===================== */
   {id:"e5u3-l5", title:"Intonation basics", minutes:55,
-   hook:{q:"Say “You’re coming” in two ways: once with your voice going down at the end, and once with it going up. What is the difference?", options:["Down is a statement, up is a question","There is no difference","Down is polite, up is rude","Only the spelling shows the difference"], answer:0, reveal:"**Down is usually a statement, and up is usually a question.** Your voice goes down on *coming* when you tell someone something. It goes up when you ask for confirmation: “You’re coming?” In writing we use a question mark. In speech, the tune does the job. This lesson shows the basic tunes of English and how they connect with the stress you have already learned."},
+   hook:{q:"Say “You’re coming” in two ways: once with your voice going down at the end, and once with it going up. What is the difference?", options:["Down is a statement, up is a question","There is no difference","Down is polite, up is rude","Only the spelling shows the difference"], answer:0, reveal:"**Down is usually a statement, and up is usually a question.** Your voice goes down on *coming* when you tell someone something. It goes up when you ask for confirmation: “You’re coming?” In writing we use a question mark. In speech, the tune shows the difference. This lesson shows the basic tunes of English and how they connect with the stress you have already learned."},
    goals:[
      "Describe the falling and rising tunes of English and say what each usually means",
      "Find the nucleus, the syllable where the main pitch change happens",
@@ -553,7 +553,7 @@ ICA.addUnit({
         "*LEMon ↘, thanks.* answers the question. *Lemon* is new information, so it takes the nucleus. *Thanks* is a short extra word and is weak."
       ]},
       "Now try changing the situation. If A already thought that B wanted tea, A could say *You want TEA ↗?* These are the words of a statement, but the rise makes them a question. The meaning changes from “do you?” to “I think you do, am I right?” This is why tunes are part of the meaning of speech and not only decoration.",
-      "Marking a short text in this way is a useful route to hearing tunes, for learners and for teachers who explain English to others. Do it with a text that you can also listen to, and check your marks against a native or expert speaker."
+      "Marking a short text in this way is a useful way to start hearing tunes, for learners and for teachers who explain English to others. Do it with a text that you can also listen to, and check your marks against a native or expert speaker."
     ]},
     {h:"Why first-language timing can make English sound flat", body:[
       {lead:"A flat sound often comes from using the rhythm of a first language in English. It is a habit, not a fault."},

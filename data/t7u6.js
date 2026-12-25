@@ -155,7 +155,7 @@ ICA.addUnit({
             },
             "Both speakers have a true number. The company’s number is the hit rate: a chosen student is equally likely to be strong in both groups. The teacher’s number is the chance for strong candidates: 30 of the 40 strong village students weren’t chosen.",
             "Nobody is lying. The company looked at the students who were chosen, and the teacher looked at those who weren’t. When someone says that a system is fair, ask: **fair by which measure, and for whom?**",
-            "Now look for a cause. Suppose the system gives points for after-school clubs. The villages have few clubs, because the last bus leaves at 3 p.m. Then the system measured buses and called the result motivation."
+            "Now look for a cause. Suppose the system gives points for after-school clubs. The villages have few clubs, because the last bus leaves at 3 p.m. Then the system was really measuring bus times, not how motivated students are."
           ]
         },
         {
@@ -287,7 +287,7 @@ ICA.addUnit({
             {v:30, tol:0.5, why:"You divided 45 by 150, and that’s the selection rate. It includes students who weren’t strong."},
             {v:24, tol:0.5, why:"You divided 36 by 150. Divide by the number of strong students, not by all the applicants."}
           ],
-          hint2:"The question is about the strong students, so their number goes at the bottom."
+          hint2:"The question is about the strong students, so you divide by their number."
         },
         {
           id:"t7u6-l1-x4",
@@ -472,7 +472,7 @@ ICA.addUnit({
         {
           h:"When a score is already a decision",
           body:[
-            "Who made the decision: the firm that calculated the score, or the shop that said no? Each can point at the other. In December 2023, the same court had closed this gap in a case about SCHUFA, a large German credit agency. If a bank or a shop relies heavily on the score, then producing the score **is** an automated decision under European data law.",
+            "Who made the decision: the firm that calculated the score, or the shop that said no? Each can blame the other. In December 2023, the same court had closed this gap in a case about SCHUFA, a large German credit agency. If a bank or a shop relies heavily on the score, then producing the score **is** an automated decision under European data law.",
             "Other countries have rules of their own. This table is a short guide, not legal advice.",
             {
               table:[
@@ -540,7 +540,7 @@ ICA.addUnit({
               table:[
                 ["Reply", "What it does"],
                 ["1", "Answers none of them. “Criteria” is a word without content"],
-                ["2", "Tries the first question in a language that the reader doesn’t speak. It hides behind detail"],
+                ["2", "Tries to answer the first question in a language that the reader doesn’t speak. It hides behind detail"],
                 ["3", "Answers all three: what they look at, the main reason with numbers, and the next step"]
               ]
             },
@@ -569,7 +569,7 @@ ICA.addUnit({
               ]
             },
             "Evidence can move this debate. Compare a simple and a complex model on the same task. If they are equally good, the first side gains. If the complex one saves many more people, the second side gains.",
-            "One finding warns both sides. In experiments published in 2021, people worked with an AI adviser. When the AI explained its advice, people followed it more often, **whether it was right or wrong**. An explanation can help you check, and it can also lower your guard.",
+            "One finding warns both sides. In experiments published in 2021, people worked with an AI adviser. When the AI explained its advice, people followed it more often, **whether it was right or wrong**. An explanation can help you check, and it can also make you less careful.",
             {key:"A good explanation gives a person something to check, something to correct and someone to ask."}
           ]
         },
@@ -919,7 +919,7 @@ ICA.addUnit({
             "In April 2019, a Tesla with its Autopilot driver assistance switched on went through the end of a road in Key Largo, Florida. It hit a parked car and killed Naibel Benavides Leon, 22. Her boyfriend was badly injured. The driver said he had dropped his phone and was looking for it.",
             "On August 1, 2025, a jury in Miami gave the driver 67% of the responsibility and Tesla 33%. The jury set the damages for the losses at $129 million. Tesla’s part of that was about $43 million. The jury added $200 million to punish the company, so its total was about $243 million.",
             "Tesla says the verdict is wrong. In its view, the driver caused the crash: he was pressing the accelerator and had accepted that he must watch the road. The families’ lawyers argued that Tesla had promised more than the system could do, and had let drivers use it on roads it wasn’t made for. The trial judge kept the verdict, and Tesla appealed. As of December 2026, we found no decision on the appeal.",
-            "Notice the form of the answer. The jury didn’t have to choose between human and machine. It divided."
+            "Notice the form of the answer. The jury didn’t have to choose between human and machine. It divided the responsibility."
           ]
         },
         {
@@ -1235,7 +1235,7 @@ ICA.addUnit({
         {
           h:"Three moments, three questions",
           body:[
-            "People argue past each other because they mean different moments. Keep them apart.",
+            "People often misunderstand each other because they mean different moments. Keep them apart.",
             {
               fig:"<svg viewBox='0 0 340 286'><defs><marker id='t7u6l4a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0L10 5L0 10z'/></marker></defs><rect class='d-gold' x='20' y='8' width='300' height='66' rx='8' stroke-width='2'/><text x='170' y='28.5' text-anchor='middle'>1 Collecting</text><text class='s' x='170' y='45.5' text-anchor='middle'>copies of books, photos and songs are made</text><text class='s' x='170' y='62.5' text-anchor='middle'>Was the source legal?</text><rect class='d-lup' x='20' y='104' width='300' height='66' rx='8' stroke-width='2'/><text x='170' y='124.5' text-anchor='middle'>2 Training</text><text class='s' x='170' y='141.5' text-anchor='middle'>the model’s numbers are adjusted</text><text class='s' x='170' y='158.5' text-anchor='middle'>Is this use allowed without asking?</text><rect class='d-rose' x='20' y='200' width='300' height='66' rx='8' stroke-width='2'/><text x='170' y='220.5' text-anchor='middle'>3 Producing</text><text class='s' x='170' y='237.5' text-anchor='middle'>a user gets a text, a picture or a song</text><text class='s' x='170' y='254.5' text-anchor='middle'>Is it too close to someone’s work?</text><path class='d-ink' d='M170 75V100' fill='none' stroke-width='2' marker-end='url(#t7u6l4a)'/><path class='d-ink' d='M170 171V196' fill='none' stroke-width='2' marker-end='url(#t7u6l4a)'/></svg>",
               alt:"Three moments. One, collecting: copies of books, photos and songs are made. Was the source legal? Two, training: the model’s numbers are adjusted. Is this use allowed without asking? Three, producing: a user gets a text, a picture or a song. Is it too close to someone’s work?",
@@ -1296,12 +1296,12 @@ ICA.addUnit({
                 ],
                 [
                   "*ANI v. OpenAI*, India",
-                  "In July 2026, the Delhi High Court refused to stop OpenAI for now. At first view, it saw training as fair dealing",
+                  "In July 2026, the Delhi High Court refused to stop OpenAI for now. In an early view, it saw training as fair dealing",
                   "The trial, including the question of answers that repeat articles"
                 ],
                 [
                   "*Like Company v. Google*, European Union",
-                  "In November 2026, an adviser to the top court said that chatbot answers may break the rights of news publishers",
+                  "In November 2026, an adviser to the top court said that chatbot answers may violate the rights of news publishers",
                   "The court itself hasn’t ruled. It often follows its adviser, but not always"
                 ],
                 [
@@ -1339,7 +1339,7 @@ ICA.addUnit({
                 ["2", "“A US judge accepted training on bought books, but not the pirated library.” Two moments, two answers"],
                 [
                   "3",
-                  "“An adviser to the EU’s top court says that some chatbot answers can break publishers’ rights.” The judgment is still to come"
+                  "“An adviser to the EU’s top court says that some chatbot answers can violate publishers’ rights.” The judgment is still to come"
                 ],
                 [
                   "4",
@@ -1734,7 +1734,7 @@ ICA.addUnit({
                 "**What else changed?** More arrests, more complaints, or burglaries in the next street?"
               ]
             },
-            "Questions like these don’t assume the claim is false. They ask what the number can carry."
+            "Questions like these don’t assume the claim is false. They ask what the number can really show."
           ]
         },
         {
@@ -2418,7 +2418,7 @@ ICA.addUnit({
           "The state banned AI in all its schools"
         ],
         answer:1,
-        reveal:"**The schools lifted the ban.** Their chancellor wrote that the first fear had “overlooked the potential” of AI. A rule made in a hurry was replaced four months later. In 2025, South Korea went through a turn in the other direction. This lesson shows how to write an AI policy that people can understand, check and change calmly. At the end, you’ll audit a scholarship system and write its rules: the project of this unit."
+        reveal:"**The schools lifted the ban.** Their chancellor wrote that the first fear had “overlooked the potential” of AI. A rule made in a hurry was replaced four months later. In 2025, South Korea made a change in the opposite direction. This lesson shows how to write an AI policy that people can understand, check and change calmly. At the end, you’ll audit a scholarship system and write its rules: the project of this unit."
       },
       goals:[
         "Decide who should help write an AI policy, and why",
@@ -2428,7 +2428,7 @@ ICA.addUnit({
       ],
       learn:[
         {
-          h:"Two quick turns",
+          h:"Two quick changes",
           body:[
             {
               lead:"In January 2023, New York City’s public schools blocked ChatGPT on their devices and networks. In May 2023, they lifted the ban."
@@ -2467,7 +2467,7 @@ ICA.addUnit({
             "A policy written by one office for everyone else may miss what the people affected know. Two real cases show other ways.",
             "In 2023, film and TV writers in the United States went on strike, partly over AI. Their union, the Writers Guild of America, reached an agreement with the studios in September 2023. According to the union’s summary, AI-made material doesn’t count as a writer’s work, a writer may choose to use AI if the company agrees, and a company can’t require a writer to use it. The company must also tell writers when material it gives them was made by AI.",
             "In September 2023, UNESCO published the first global guidance on generative AI in education. It asked governments to set rules, and it recommended 13 as the minimum age for using such tools in class.",
-            "So who belongs in the room? At least the people who will use the tool, the people it decides about, someone who handles complaints, and someone who knows the data law where you are. In a school, that means students and parents, too. Unit 1, Lesson 4, showed why the people who use a design should help to make it."
+            "So who should take part? At least the people who will use the tool, the people it decides about, someone who handles complaints, and someone who knows the data law where you are. In a school, that means students and parents, too. Unit 1, Lesson 4, showed why the people who use a design should help to make it."
           ]
         },
         {
@@ -2963,7 +2963,7 @@ ICA.addUnit({
         pro:[
           "Researchers proved the clash in general. Kleinberg, Mullainathan and Raghavan (2016) and Chouldechova (2017) showed that, when groups differ in their base rates, a risk score can’t be equally well calibrated for every group and also make equal errors for every group, except in special cases such as perfect prediction.",
           "In the technical literature, the three goals are often called **demographic parity** (same selection rate), **equal opportunity** (same chance for the qualified) and **predictive parity** (same hit rate). The names differ between papers, so always check the formula.",
-          "Practical warnings: small groups give unstable numbers; people belong to several groups at once, and a gap can hide where two groups meet; and a correction that works on old data may not hold on new cases.",
+          "Practical warnings: small groups give unstable numbers; people belong to several groups at once, and a gap can hide where two groups overlap; and a correction that works on old data may not hold on new cases.",
           "Choosing a measure is a value choice. Write it down, with a reason, before you look at the results."
         ]
       },

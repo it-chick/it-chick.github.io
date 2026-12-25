@@ -174,7 +174,7 @@ ICA.addUnit({
     q:"In autumn 2026, a UN agency said that about 2 billion people were offline. A phone industry group said that about 3 billion people were offline. What is the best explanation?",
     options:["One of them made a mistake", "They counted different things", "A billion people went online in between", "Nobody can count people who are offline"],
     answer:1,
-    reveal:"**They counted different things.** One asked who had used the internet at all, on any device. The other asked who uses the internet on a cell phone. Both can be careful, and both can be right. This lesson gives you five questions that open up any number about who is online."
+    reveal:"**They counted different things.** One asked who had used the internet at all, on any device. The other asked who uses the internet on a cell phone. Both can be careful, and both can be right. This lesson gives you five questions that help you check any number about who is online."
    },
    goals:[
     "Say what “uses the internet” means in the most quoted figures",
@@ -222,7 +222,7 @@ ICA.addUnit({
      ]
     },
     {
-     h:"One average, many worlds",
+     h:"One average, very different places",
      body:[
       "“Three in four people are online” is true for the world. It is true for very few places. An average mixes them together.",
       {
@@ -251,7 +251,7 @@ ICA.addUnit({
       {
        list:[
         "**The past can change.** In 2025, the ITU reported about 6 billion users. In its 2026 report, the figure for 2025 is 6.1 billion. New data arrived, and the old estimate was corrected.",
-        "**A definition can move the number.** In 2026, the report started using a new UN way of deciding what is a city. Many towns that were “rural” became “urban.” If you compare rural figures from two different editions, part of the change comes from the map."
+        "**A definition can move the number.** In 2026, the report started using a new UN way of deciding what is a city. Many towns that were “rural” became “urban.” If you compare rural figures from two different editions, part of the change comes only from the new definition."
        ]
       },
       {key:"An estimate isn’t a guess. It has a method, and an honest report tells you what the method can’t see."}
@@ -491,7 +491,7 @@ ICA.addUnit({
      body:[
       {lead:"In November 1970, a cyclone hit the coast of what is now Bangladesh. Between 300,000 and 500,000 people died, by most estimates."},
       "In 2007, Cyclone Sidr hit the same coast. It was also a very strong storm. About 4,000 people died. That is still a terrible number, and it is about a hundred times smaller.",
-      "What happened between the two? Forecasts improved. Radio, and later cell phones, carried warnings. But a warning on a screen moves nobody by itself. Bangladesh also trained tens of thousands of volunteers who go from door to door, and it built shelters. (The Social Science Primers tell the full story of this [[early-warning-system]].)",
+      "What happened between the two? Forecasts improved. Radio, and later cell phones, carried warnings. But a warning on a screen doesn’t make anyone move by itself. Bangladesh also trained tens of thousands of volunteers who go from door to door, and it built shelters. (The Social Science Primers tell the full story of this [[early-warning-system]].)",
       "So what did technology make possible here? The fairest answer is: a lot, **as one part of a system**. This lesson looks at good news about technology, and at how we know that it’s true."
      ]
     },
@@ -566,7 +566,7 @@ ICA.addUnit({
        ]
       },
       "The critics’ article came out in 2019. They doubt more than the size of the effect: they question whether the study can show lasting progress against poverty at all. What could settle more of it? Figures on debts, on businesses that closed, and on where the fees go.",
-      "The Kerala study had visitors too. In 2013, two researchers published their own work with fishing communities there. They argued that boats, debts and local markets decide who can use a phone to get a better price. One result from one stretch of coast doesn’t describe every fisher.",
+      "The Kerala study was questioned too. In 2013, two researchers published their own work with fishing communities there. They argued that boats, debts and local markets decide who can use a phone to get a better price. One result from one stretch of coast doesn’t describe every fisher.",
       {key:"A benefit can be real, uncertain in size, and different for different people. All three can be true at the same time."}
      ]
     },
@@ -800,10 +800,10 @@ ICA.addUnit({
    ],
    learn:[
     {
-     h:"The same plan, twenty times the weight",
+     h:"The same plan, a much bigger share of income",
      body:[
       {lead:"Every year, the ITU collects the price of a simple mobile plan with 5 gigabytes of data in about 200 economies."},
-      "It doesn’t only compare the prices. It asks what part of an average month’s income each plan takes. In 2026, the middle value was 1.2%. For many readers, that is a small line on a bill.",
+      "It doesn’t only compare the prices. It asks what part of an average month’s income each plan takes. In 2026, the middle value was 1.2%. For many readers, that is a small cost on a bill.",
       "In low-income countries, the plan took about **twenty times** as large a part of income as in high-income countries. The plan there isn’t twenty times better. Prices are often lower, and incomes are lower still.",
       "So “How much does it cost?” is only half of a question. The other half is “Out of how much?”"
      ]
@@ -1117,8 +1117,8 @@ ICA.addUnit({
      h:"Why fewer women?",
      body:[
       "It would be easy to answer “culture” and stop. The surveys give more useful answers. When women and men in many countries are asked what stops them, both name the same things first: the price of a phone, and reading and digital skills.",
-      "The barriers are the same, but they are higher for many women. Women in these countries earn less on average, and fewer had the chance to go to school. In some families, a phone is bought for the husband first, and his wife borrows it. Some women also name safety: unwanted calls and messages can make a phone feel like an open door.",
-      "This tells you where to act. A cheaper phone, a class at a time when mothers can come, and a quick way to block and report strangers each open a different part of the gap."
+      "The barriers are the same, but they are higher for many women. Women in these countries earn less on average, and fewer had the chance to go to school. In some families, a phone is bought for the husband first, and his wife borrows it. Some women also name safety: unwanted calls and messages can make a phone feel like a door that strangers can walk through.",
+      "This tells you where to act. A cheaper phone, a class at a time when mothers can come, and a quick way to block and report strangers each help close a different part of the gap."
      ]
     },
     {
@@ -1481,7 +1481,7 @@ ICA.addUnit({
         ["4. Who repairs it?", "What happens when a tablet falls in the mud during harvest week?"]
        ]
       },
-      "Other choices can be right. The important part is that your questions are about these farmers’ days, not about the tablet’s features. Question 3 is easy to forget, and it can save the whole sum."
+      "Other choices can be right. The important part is that your questions are about these farmers’ days, not about the tablet’s features. Question 3 is easy to forget, and it can save all of the money."
      ]
     },
     {
@@ -1647,7 +1647,7 @@ ICA.addUnit({
     }
    ],
    apply:{
-    intro:"Think of a tool or program that was brought into your workplace, school, club or home. Choose one that was a success or one that is gathering dust. You can also use the tablets for the harvest.",
+    intro:"Think of a tool or program that was brought into your workplace, school, club or home. Choose one that was a success or one that nobody uses. You can also use the tablets for the harvest.",
     tasks:[
      {
       t:"Six questions, looking back",
@@ -1725,7 +1725,7 @@ ICA.addUnit({
        ]
       },
       "The IEA is the International Energy Agency. Its figures give a surprising answer: short questions aren’t what makes the total grow. **Heavy tasks** are. Making a video, or giving an AI a long job with many steps, can take hundreds or thousands of times more energy than a short text answer.",
-      "Two forces pull against each other. Each task needs less energy every year, and fast. At the same time, people find bigger tasks. In 2025, data centers for AI used about 50% more electricity than a year earlier. (The Working with AI track looks at this from the user’s side.)"
+      "Two forces pull against each other. Each task needs less energy every year, and the change is fast. At the same time, people find bigger tasks. In 2025, data centers for AI used about 50% more electricity than a year earlier. (The Working with AI track looks at this from the user’s side.)"
      ]
     },
     {
@@ -1746,7 +1746,7 @@ ICA.addUnit({
        cap:"Before you compare two water figures, ask whether they count one kind or both."
       },
       "In 2025, Google said that a typical text question uses about five drops of water (0.26 milliliters). Several researchers objected. The figure counts water at the data center and leaves out **[[tas-indirect-water|indirect water]]**, the water used to make the electricity. Google had said what it measured. Many headlines hadn’t.",
-      "Place matters here even more than with electricity. A liter in a rainy valley and a liter in a dry one are the same liter, and very different problems ([[water-stress]])."
+      "Place matters here even more than with electricity. A liter in a rainy valley and a liter in a dry one are the same amount of water, but very different problems ([[water-stress]])."
      ]
     },
     {
@@ -1761,7 +1761,7 @@ ICA.addUnit({
         "**The work has value.** The same buildings run hospitals’ records, video calls and weather forecasts, and AI may help to save energy in industry."
        ]
       },
-      "Critics have answers to the answers. A design for new sites doesn’t change the old ones. A world total hides the one dry town. In Aragon in Spain, for example, Amazon got permission in 2026 to use 48% more water at one site, in a region that knows drought. And a promise is hard to check without numbers for each place.",
+      "Critics have replies to these answers. A design for new sites doesn’t change the old ones. A world total hides the one dry town. In Aragon in Spain, for example, Amazon got permission in 2026 to use 48% more water at one site, in a region that has problems with drought. And a promise is hard to check without numbers for each place.",
       "The IEA agrees with one part of this. It has asked technology companies to publish more, and in a more regular form."
      ]
     },
@@ -1801,8 +1801,8 @@ ICA.addUnit({
         ["The company offers to use cooling that needs almost no water", "Then it will need more electricity. Has anyone asked the power company?"],
         ["If we say no, it goes to the next town, and the planet gains nothing", "The next town may have more water. It does matter where it stands"],
         [
-         "Our hospital and our bank already use data centers somewhere. We should carry our part",
-         "We do carry a part, with our land. We want the numbers in public first"
+         "Our hospital and our bank already use data centers somewhere. We should do our part",
+         "We do our part, with our land. We want the numbers in public first"
         ]
        ]
       },
@@ -2022,7 +2022,7 @@ ICA.addUnit({
       {lead:"On July 31, 2026, new rules on repair began to apply in the European Union."},
       "For products such as washing machines, fridges and phones, makers must offer repair even **after** the guarantee ends, and at a reasonable price. If you choose repair during the guarantee, it becomes a year longer. But this is a directive: each country has to write it into its own law. In September, the European Commission took legal steps against 18 countries that hadn’t finished doing so.",
       "That same month, the news channel Euronews reported on another problem: for many people, spare parts and repair services still cost so much that a new device looked like the better deal.",
-      "All of this is true at once, and it describes this lesson. A **[[tas-right-to-repair|right to repair]]** is more than a law. It needs parts, tools, information, a fair price and a person who knows how."
+      "All of this is true at once, and it is what this lesson is about. A **[[tas-right-to-repair|right to repair]]** is more than a law. It needs parts, tools, information, a fair price and a person who knows how."
      ]
     },
     {
@@ -2038,7 +2038,7 @@ ICA.addUnit({
         ["The Americas", "14.1 kg", "4.2 kg"]
        ]
       },
-      "In Africa, the report found that less than 1% was formally recycled. People often picture this as a story about poor countries receiving rich countries’ rubbish. That happens: in 2022, about 3.3 million tonnes moved from richer to poorer countries without proper control. But that is only about 5% of all e-waste. Most of it stays close to where it was used."
+      "In Africa, the report found that less than 1% was formally recycled. People often picture this as a story about poor countries receiving rich countries’ trash. That happens: in 2022, about 3.3 million tonnes moved from richer to poorer countries without proper control. But that is only about 5% of all e-waste. Most of it stays close to where it was used."
      ]
     },
     {
@@ -2118,11 +2118,11 @@ ICA.addUnit({
        ]
       },
       "A label, a portal and a duty to repair are three different tools. A label helps **before** you buy. A portal helps when you look for a manual. A duty helps when something breaks. None of them makes a repair cheap by itself.",
-      "A fourth tool looks at the end. In 67 of the 81 countries with e-waste laws in 2023, makers had to help pay for collecting and recycling old devices. This is called **[[tas-producer-responsibility|producer responsibility]]**. The idea is simple: if waste costs the maker money, the next model may be built to last."
+      "A fourth tool looks at the end of a device’s life. In 67 of the 81 countries with e-waste laws in 2023, makers had to help pay for collecting and recycling old devices. This is called **[[tas-producer-responsibility|producer responsibility]]**. The idea is simple: if waste costs the maker money, the next model may be built to last."
      ]
     },
     {
-     h:"Two sides of the workbench",
+     h:"Two sides of the argument",
      body:[
       {
        table:[
@@ -2370,11 +2370,11 @@ ICA.addUnit({
         ["**Lessons and local content**", "Skills and language", "Little, if people have no device to practice on"]
        ]
       },
-      "In Oaxaca in southern Mexico, Indigenous communities went the way of Mankosi, with cell phone networks. Large companies had told villages that there were too few customers. So the villages began to run their own local networks, and an organization of the communities received an official license. In January 2021, it also won a case at Mexico’s Supreme Court: it didn’t have to pay the usual fees for using the airwaves."
+      "In Oaxaca in southern Mexico, Indigenous communities did what Mankosi did, with cell phone networks. Large companies had told villages that there were too few customers. So the villages began to run their own local networks, and an organization of the communities received an official license. In January 2021, it also won a case at Mexico’s Supreme Court: it didn’t have to pay the usual fees for using the airwaves."
      ]
     },
     {
-     h:"The quiet place with a door",
+     h:"Public places to get online",
      body:[
       "Public places rarely make headlines. A study led by the University of Washington, published in 2013, looked for several years at libraries, telecenters and internet cafés in countries on different continents.",
       "Its main finding was that these places matter even when more people have their own phones. Users came because they had no other access, and also because they wanted a bigger screen, a better connection, a quiet table or a person to ask. For many, it was where they first touched a computer.",
@@ -2396,7 +2396,7 @@ ICA.addUnit({
         ["At the end, only 34% of the smartphone group still had the handset", "Phones were lost, broken, sold or taken. This made the effect smaller"]
        ]
       },
-      "Read the first line and the third line together. The help worked, **and** two thirds of it disappeared in about a year. A headline could use only one of these and be true. You now know enough to ask for the other.",
+      "Read the first line and the third line together. The help worked, **and** two thirds of the phones were gone in about a year. A headline could use only one of these and be true. You now know enough to ask for the other.",
       "The study is a working paper about one group in one country. Other places need their own tests."
      ]
     },

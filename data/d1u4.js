@@ -289,7 +289,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Hue: green. Boxes: very pale mint, light green, leaf green, forest green, almost black green.\n\nIn the black-and-white copy, boxes 2 and 3 looked almost the same gray, and the jump from 4 to 5 was big. I made box 2 paler and box 4 a little lighter. Then the steps looked more even.", label:"Example result for Your turn 3"},
-      "Even steps are hard; professionals find them hard too. Our eyes don’t see lightness in a straight line, which is why Munsell built his value scale by testing what looks equal. The black-and-white copy is your best check. Uneven steps are normal on a first try."
+      "Even steps are hard; professionals find them hard too. Our eyes don’t see equal changes in light as equal steps, which is why Munsell built his value scale by testing what looks equal. The black-and-white copy is your best check. Uneven steps are normal on a first try."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Changing the hue when the problem is value","For readability, change lightness first"],["Using several fully saturated colors in large areas","Mute the big areas; keep strong saturation for accents"],["Trusting the L in HSL as real lightness","Check with a contrast checker or a grayscale copy"],["Yellow or light green text on white","Choose a dark color for text; use yellow as a background or accent"],["Calling colors only by names","Use codes when people must match a color exactly"]]}
@@ -398,7 +398,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Job A, Ink & Leaf: Analogous, main hue about 150° (green), Spread low. Greens and blue-greens, lowered Brightness a little. Reason: neighbors feel calm, and green suggests leaves and quiet.\n\nJob B, Sports Day: Triadic, main hue about 210° (blue), with pink-magenta and yellow-green. Reason: three very different hues feel lively, and the strong blue can lead.\n\nRandom harmony gave me a split palette with orange and two blues. It also suited the sports day.", label:"Model answer to Your turn 1"},
-      "Other choices can be just as good. A monochrome brown palette could suit a bookstore; a complementary orange and blue could suit a sports day. The test is your reason: does the pattern and the hue fit the feeling of the job?"
+      "Other choices can be just as good. A monochrome brown palette could suit a bookstore; a complementary orange and blue could suit a sports day. The test is your reason: do the pattern and the hue fit the feeling of the job?"
     ]},
     {h:"What harmony can and can’t do", body:[
       "Color harmonies are a tradition, not a scientific law. Research on color preferences has tested what people actually like. In one well-known set of studies, Karen Schloss and Stephen Palmer (2011) showed people pairs of colors. People rated pairs as more harmonious when the hues were similar, and they also liked those pairs a little more. But whether people **liked** a pair depended on two other things even more: whether they liked each color on its own, and the **lightness contrast** between the two colors.",
@@ -500,7 +500,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Harmony hunt", how:["Find one analogous and one complementary color scheme around you: a market stall, a garden, a store sign, clothes.","Photograph them and name the harmony and the leading color."]},
-     {t:"Dress a table, a shelf or an outfit", how:["Choose a harmony for a real arrangement: plates and napkins, books on a shelf, or an outfit.","Let one color lead and use one small accent. Does it feel planned?"]},
+     {t:"Style a table, a shelf or an outfit", how:["Choose a harmony for a real arrangement: plates and napkins, books on a shelf, or an outfit.","Let one color lead and use one small accent. Does it feel planned?"]},
      {t:"Reflect", how:["Which harmony do you like most? Which jobs would it not suit?"]}
    ], proof:"Two saved palettes with your notes, written answers for three palettes, and one drawing colored in two harmonies."},
    read:[{book:"gdppf", where:"Chapter 4, Section 4.2 “Colour Science”", note:"Optional. “The Additive Primaries” and “The Subtractive Primaries” explain why light and ink have different primaries."}],
@@ -696,7 +696,7 @@ ICA.addUnit({
    learn:[
     {h:"No color means one thing everywhere", body:[
       {lead:"Online you will find tables like “red: luck in China, danger in the West”. They are easy to share and often wrong."},
-      "These charts have three problems. First, they treat a whole country, or even half the world, as if everyone shared one culture. A large country contains many regions, religions, languages and generations. Second, they mix up different kinds of meaning, such as a traffic rule, a wedding tradition and a feeling. Third, meanings change over time, and charts copied from older charts don’t.",
+      "These charts have three problems. First, they treat a whole country, or even half the world, as if everyone shared one culture. A large country contains many regions, religions, languages and generations. Second, they mix up different kinds of meaning, such as a traffic rule, a wedding tradition and a feeling. Third, meanings change over time, but charts copied from older charts don’t change with them.",
       "That doesn’t mean culture doesn’t matter. It means you have to find out what colors mean to **your** audience, in **your** setting, now.",
       {key:"Treat any color meaning as a question to check, not an answer to copy."}
     ]},
@@ -914,7 +914,7 @@ ICA.addUnit({
     ]},
     {h:"Same color, two devices", body:[
       {h:"Your turn 2"},
-      "See color travel. Choose one of these two tests.",
+      "See how color changes from one place to another. Choose one of these two tests.",
       {ol:[
         "**Test A, two screens:** open the Color Studio on two devices, for example your phone and a laptop, or ask a friend to open it on theirs. On both, type the same code in the **Contrast checker** as the background: a vivid green such as #00E060, then a soft beige such as #E8DCC8. Compare the colors side by side.",
         "**Test B, screen and print:** if you can print in color, make a page with three swatches: a vivid green (#00E060), a vivid blue (#0050FF) and a soft beige (#E8DCC8). Print it, then hold the printout next to the screen.",
@@ -1042,7 +1042,7 @@ ICA.addUnit({
         "Then: ratio = (lighter luminance + 0.05) ÷ (darker luminance + 0.05)."
       ]},
       {ex:"Gray #767676 on white #FFFFFF\nLuminance of #767676 = 0.181\nLuminance of white = 1.000\nRatio = (1.000 + 0.05) ÷ (0.181 + 0.05)\n      = 1.05 ÷ 0.231 = 4.54\nPasses AA for normal text (just).\n\nOne step lighter, #777777: luminance 0.1845\nRatio = 1.05 ÷ 0.2345 = 4.48: fails.", label:"Example", mono:true},
-      "The weights explain why pure blue text (#0000FF) on black is hard to read, even though it looks strong: blue counts for very little light. They also explain why yellow, which is mostly red and green light, is so light."
+      "The weights explain why pure blue text (#0000FF) on black is hard to read, even though it looks strong: blue adds very little to how light a color is. They also explain why yellow, which is mostly red and green light, is so light."
     ]},
     {h:"Test five pairs", body:[
       {h:"Your turn 1"},
@@ -1071,7 +1071,7 @@ ICA.addUnit({
         "**Very strong contrast** over large areas, such as pure white text on pure black for long reading, can feel harsh to some readers. A very dark gray and an off-white still give high ratios."
       ]},
       "The W3C is drafting a future version, WCAG 3, which may measure contrast differently. Until it is finished, WCAG 2.2 is the current standard, and its ratios are what checkers and most policies use.",
-      {key:"Meet the ratio first. Then look, squint and test, because the ratio is a floor, not a ceiling."}
+      {key:"Meet the ratio first. Then look, squint and test, because the ratio is the minimum, not the goal."}
     ]},
     {h:"Fix an app screen", body:[
       {h:"Your turn 2"},
@@ -1191,7 +1191,7 @@ ICA.addUnit({
    learn:[
     {h:"Seeing colors differently", body:[
       {lead:"A color vision deficiency is a difference in how a person’s cone cells respond to light. It changes which colors look alike."},
-      "You met **[[color-vision-deficiency|color vision deficiency]]** (CVD) in Unit 1. It is often called color blindness, but most people with it see many colors. They confuse certain pairs that look clearly different to others. Some people don’t know they have it until a test, or until a design fails them.",
+      "You met **[[color-vision-deficiency|color vision deficiency]]** (CVD) in Unit 1. It is often called color blindness, but most people with it see many colors. They confuse certain pairs that look clearly different to others. Some people don’t know they have it until a test, or until a design doesn’t work for them.",
       "How common is it? The figures depend on the population studied:",
       {list:[
         "**Red–green CVD** is the most common kind. MedlinePlus, a US government health site, says it affects about **1 in 12 men and 1 in 200 women** with Northern European ancestry.",
@@ -1222,9 +1222,9 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Palette: my triadic sports day palette from lesson 3: blue #4894E0, pink #E04894, lime #94E048, pale blue #CBE5FF and dark green #4A7024.\nProtanopia: the blue and the pink both turned grayish blue and looked close.\nDeuteranopia: the pink turned almost gray, and the lime and the dark green both turned yellow-brown, but one is light and one is dark.\nTritanopia: the blue turned teal and the lime turned mint, but every pair still looked different.\nAchromatopsia: the blue and the pink became almost the same mid gray.\n\nRed–green pair (#C62828 and #2E7D32): in protanopia and deuteranopia both became olive brown, and in achromatopsia almost the same gray.\n\nPhoto: a metro map from a station. Two lines, red and green, looked the same in deuteranopia, but each line had a letter in a circle, so the map still worked.", label:"Example result for Your turn 1"},
-      "Many people are surprised how many pairs collapse."
+      "Many people are surprised how many pairs of colors start to look the same."
     ]},
-    {h:"Fixing a palette that collapses", body:[
+    {h:"Fixing a palette where colors look the same", body:[
       {ex:"I tapped the pink and moved its own Brightness down to 60. It became a deep raspberry, #993165, much darker than the blue. But in achromatopsia the raspberry was now close to the dark green, so I tapped the dark green and moved its Brightness down to 25 (#2A4014). Now the five grays are clearly different, and every pair stays distinct in every simulation.", label:"Example fix for Your turn 1"},
       "The fix is usually a **value change**, not a hue change. Making one color clearly lighter or darker is often enough. Check every pair again after each change."
     ]},
@@ -1410,7 +1410,7 @@ ICA.addUnit({
       {ol:[
         "**Contrast:** every pair that holds text passes 4.5 : 1 (or 3 : 1 for large text).",
         "**Grayscale:** turn the design gray. Do the important parts still stand out?",
-        "**Color vision:** no two colors that carry different meanings collapse in the simulator, and meaning is backed up with words or shapes.",
+        "**Color vision:** no two colors that carry different meanings start to look the same in the simulator, and meaning is backed up with words or shapes.",
         "**Setting:** look at it where people will see it: on a phone, in print, under store lights.",
         "**Audience:** show it to a few people from the audience. Does it feel right to them?"
       ]},
@@ -1420,7 +1420,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       "Build a palette with your hands, from objects around you.",
       {ol:[
-        "Collect **five to seven small things** whose colors you like together: fabric, paper, food packaging, leaves, stones, paint chips from a hardware store.",
+        "Collect **five to seven small things** whose colors you like together: fabric, paper, food packaging, leaves, stones, paint sample cards from a hardware store.",
         "Lay them on a plain white or gray surface. Move them around and remove any that don’t fit.",
         "Arrange them by **area**: give the most space to the one you want as the dominant color, less to a secondary one, and the least to an accent. Use the 60–30–10 rule as a rough guide.",
         "Photograph the arrangement from above.",
@@ -1429,7 +1429,7 @@ ICA.addUnit({
       "An example is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"Objects: a cream linen napkin (big, dominant), a navy notebook (secondary), a gray stone, a mustard yellow pencil (accent), a terracotta tile.\n\nRoles: napkin = background; notebook = main color and text (it is the darkest); pencil = accent; stone = neutral for lines; tile = removed, because it fought with the mustard.\n\nThe arrangement looked calm, with the pencil drawing the eye.", label:"Example result for Your turn 2"},
+      {ex:"Objects: a cream linen napkin (big, dominant), a navy notebook (secondary), a gray stone, a mustard yellow pencil (accent), a terracotta tile.\n\nRoles: napkin = background; notebook = main color and text (it is the darkest); pencil = accent; stone = neutral for lines; tile = removed, because it didn’t look good next to the mustard.\n\nThe arrangement looked calm, with the pencil drawing the eye.", label:"Example result for Your turn 2"},
       "Building with real objects trains your eye for proportion. You can see right away how a small amount of a strong color changes the whole group. If you want codes, choose this photo in the Color Studio’s **Palette from a photo**."
     ]},
     {h:"Brand a business card", body:[
@@ -1871,7 +1871,7 @@ ICA.addUnit({
      pro:[
       "HSL lightness is a formula, not perception: pure yellow and pure blue both have L = 50%, but their relative luminance is about 0.93 and 0.07. Use a contrast checker or a grayscale view to judge value. Color spaces such as CIELAB and OKLCH try to make lightness match perception more closely.",
       "To make a darker or lighter version of a brand color for borders, hover states or backgrounds, keep the hue and move lightness; to calm a color, lower saturation and keep lightness. Check every new text pair against WCAG after each change.",
-      "Even steps are hard to make by eye, because we don’t see lightness in a straight line. Build value scales and check them in grayscale."
+      "Even steps are hard to make by eye, because we don’t see equal changes in light as equal steps. Build value scales and check them in grayscale."
      ]
     },
     related:["how-we-see-color","color-wheel-harmonies","value-and-texture","wcag-color-contrast"],
@@ -1914,7 +1914,7 @@ ICA.addUnit({
       "Associations hold up better. Jonauskaite and colleagues (2020) surveyed 4,598 people in 30 countries: color–emotion patterns were very similar across countries (average similarity 0.88), with differences, for example for purple."
      ],
      pro:[
-      "Judge claims with an evidence ladder: opinion, one study, independent replications, meta-analysis with a check for publication bias. Effects that survive tend to be small and context-dependent; Elliot and Maier’s color-in-context idea predicts that the same color can have different effects in different settings.",
+      "Judge claims with an evidence ladder: opinion, one study, independent replications, meta-analysis with a check for publication bias. Effects that pass these checks tend to be small and context-dependent; Elliot and Maier’s color-in-context idea predicts that the same color can have different effects in different settings.",
       "A practical method: read the brief, pick candidate colors from associations and the setting, check readability, test with a few people from the audience, and describe your choice in honest words. Never use color to mislead, for example by hiding a cancel button.",
       "Warm and cool are useful words for describing palettes, but treat claims about heart rate, appetite or sales as unproven unless a source is given."
      ]
@@ -1982,7 +1982,7 @@ ICA.addUnit({
      ],
      pro:[
       "The 4.5 : 1 figure comes from adjusting the 3 : 1 baseline for people with about 20/40 vision, who typically need about 1.5 times more contrast. The threshold in the luminance formula changed from 0.03928 to 0.04045 in 2021 with no practical effect.",
-      "The ratio is a floor: thin fonts, busy backgrounds and small sizes need more. Social posts are displayed scaled down, so their “large” text may appear small. Check text over images at its weakest spot.",
+      "The ratio is only a minimum: thin fonts, busy backgrounds and small sizes need more. Social posts are displayed scaled down, so their “large” text may appear small. Check text over images at its weakest spot.",
       "WCAG 3 is in draft and may change how contrast is measured; WCAG 2.2 (a W3C Recommendation since 2023) is the current standard."
      ]
     },

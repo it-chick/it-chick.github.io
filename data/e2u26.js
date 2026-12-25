@@ -149,7 +149,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "“Little Albert”: a famous study with weak legs",
+     "h": "“Little Albert”: a famous study with weak evidence",
      "body": [
       "In 1920, John Watson and Rosalie Rayner, in Baltimore, published a study of one baby, about eleven months old. They called him Albert B. He wasn’t afraid of a white rat. Then, when he reached for it, they made a frightening noise behind him. After several rounds he sometimes cried or moved away from the rat.",
       "Many books say that he then feared everything white and furry for life. The original report doesn’t show that. His reactions were mixed, there was only one child and no comparison group, and nobody followed him later. The researchers also didn’t undo the fear before he left.",
@@ -209,7 +209,7 @@ ICA.addUnit({
        "list": [
         "**In advertising,** a product appears beside music and faces that people already like, so that some of the feeling may move over.",
         "**In a hospital,** a kind nurse and an unhurried first visit can make the next visit easier.",
-        "**With pets,** the word “walk” has to be spelled out in some homes."
+        "**With pets,** some people spell out the word “walk”, so that the dog won’t get excited."
        ]
       },
       {
@@ -490,7 +490,7 @@ ICA.addUnit({
       },
       "They’re African giant pouched rats. An organization called APOPO trains them to smell the explosive in landmines, and to smell tuberculosis in samples from clinics. They’re too light to set off a mine. In the clinics’ work, a laboratory checks every sample that the rats point out, and in this way they’ve helped to find people whose illness was missed the first time.",
       "How do you explain a landmine to a rat? You don’t. First the rat learns that a *click* means food. (That’s Lesson 1: the click becomes a signal.) Then the click comes only when the rat does something useful. It smells the right hole: click, banana. It stays longer at the right hole: click, banana. It walks past an empty one: no click.",
-      "Rewarding small steps toward a difficult action is called **[[psych-shaping|shaping]]**. Nobody pushes the animal or punishes it. It finds out for itself which of its actions pay."
+      "Rewarding small steps toward a difficult action is called **[[psych-shaping|shaping]]**. Nobody pushes the animal or punishes it. It finds out for itself which of its actions bring a reward."
      ]
     },
     {
@@ -525,7 +525,7 @@ ICA.addUnit({
         [
          "When does the reward come?",
          "What animals in the laboratory typically do",
-         "A cousin in daily life"
+         "Something similar in daily life"
         ],
         [
          "After a set number of actions",
@@ -566,7 +566,7 @@ ICA.addUnit({
      "body": [
       "You’re off work today, and halfway to the shop you notice that you’re driving to the office. That’s a [[life-habit|habit]]. In the same place, at the same time, an action starts almost without you. “Time, energy and gentle routines”, in Everyday Life, shows how to grow a new one. Here’s what the laboratory adds.",
       "In a study published in 2011, David Neal, Wendy Wood and colleagues gave people popcorn in a movie theater in the United States. Some boxes were fresh, and some were a week old and tasted bad. People without a popcorn habit ate less of the stale kind. People with a strong habit ate about as much of it as of the fresh kind, though they said that they didn’t like it. In a meeting room, or when they had to use the other hand, the habit lost its hold.",
-      "So a habit listens to the **place** more than to the **prize**. That’s why a move or a new job can be a good moment to change one. The old signals are gone.",
+      "So a habit depends more on the **place** than on the **prize**. That’s why a move or a new job can be a good moment to change one. The old signals are gone.",
       "But be careful with anyone who sells a perfect recipe. In 2018, Sanne de Wit and colleagues reported five experiments in which they tried to turn a new action into a habit by long training. It didn’t work as animal studies had led them to expect. Habits outside the laboratory are real. How exactly they form in people is still an open question."
      ]
     },
@@ -639,7 +639,7 @@ ICA.addUnit({
        "list": [
         "**In a game,** a chest that sometimes holds something rare.",
         "**At work,** a bonus for speed, and then a pile of careless mistakes. People do more of what is counted.",
-        "**At home,** “Thanks for hanging up the towel” does more than the tenth sigh."
+        "**At home,** “Thanks for hanging up the towel” does more than sighing for the tenth time."
        ]
       },
       {
@@ -848,7 +848,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "Your neighbor says, “When my dog barks at the door, I give her a biscuit so that she’ll stop. It works each time! But she barks more every week.” Explain what’s going on, for the dog and for your neighbor.",
      "size": "3–5 sentences",
-     "model": "The dog barks and gets a biscuit, so barking pays. That’s positive reinforcement, and she barks more. Your neighbor gives a biscuit and the noise stops, so giving biscuits pays too. That’s negative reinforcement. Each keeps the other going. The biscuit could come for being quiet instead, first after one quiet second and then after longer.",
+     "model": "The dog barks and gets a biscuit, so barking works. That’s positive reinforcement, and she barks more. Your neighbor gives a biscuit and the noise stops, so giving biscuits works too. That’s negative reinforcement. Each keeps the other going. The biscuit could come for being quiet instead, first after one quiet second and then after longer.",
      "points": [
       "Names what the dog gets for barking",
       "Names what the neighbor gets for the biscuit",
@@ -923,7 +923,7 @@ ICA.addUnit({
        "cap": "The typical result, simplified from Horner and Whiten (2005)."
       },
       "The chimpanzees were young and born in the wild. The children were three and four years old and lived in Scotland. With the clear box, the apes went for the door. The children still poked the stick into the top first, politely and carefully.",
-      "Why would a smart child do that? Keep the question in your pocket. We’ll come back to it."
+      "Why would a smart child do that? Keep the question in mind. We’ll come back to it."
      ]
     },
     {
@@ -985,8 +985,8 @@ ICA.addUnit({
      "h": "“I could do that!”",
      "body": [
       "Now a warning for all of us who love how-to videos. In 2018, Michael Kardas and Ed O’Brien, in Chicago, reported six experiments with more than 2,000 people. The more often people watched somebody do something difficult, the more sure they were that they could do it, too.",
-      "Then, in some of the experiments, people really had to try. They threw darts, danced the moonwalk or played an online game. Those who had watched many times did no better. One thing brought people back to earth: a small taste of the real thing. After watching a juggler, they became less sure of themselves when they held the juggling pins in their own hands.",
-      "This is a cousin of a feeling that you may know from “Why easy study can fool you” in How Learning Works. Seeing something done smoothly makes it look easy. The hard part is in the hands, and the video can’t show you your own."
+      "Then, in some of the experiments, people really had to try. They threw darts, danced the moonwalk or played an online game. Those who had watched many times did no better. One thing made people more realistic: a small taste of the real thing. After watching a juggler, they became less sure of themselves when they held the juggling pins in their own hands.",
+      "This is close to a feeling that you may know from “Why easy study can fool you” in How Learning Works. Seeing something done smoothly makes it look easy. The hard part is in the hands, and the video can’t show you your own."
      ]
     },
     {
@@ -1051,7 +1051,7 @@ ICA.addUnit({
         ],
         [
          "“Bandura proved that TV makes children violent.”",
-         "He showed that children can learn actions by watching. Life is wider than a laboratory."
+         "He showed that children can learn actions by watching. Real life is much more varied than a laboratory."
         ]
        ]
       },
@@ -1062,7 +1062,7 @@ ICA.addUnit({
        "list": [
         "**In a new job,** you look at when the others really go to lunch, not at the handbook.",
         "**In a kitchen,** a grandchild taps the spoon twice on the pot, and has no idea why.",
-        "**On a safety card,** calm drawn people show you what to do."
+        "**On a safety card,** calm people in drawings show you what to do."
        ]
       },
       {
@@ -1369,7 +1369,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Memory is a team sport",
+     "h": "We often remember together",
      "body": [
       "Often the wrong piece comes from someone we like. In a 2003 study from Scotland, Fiona Gabbert and her colleagues showed pairs of people a video of a crime. In fact, each person had seen a different version, with some details that the other couldn’t have seen. Then some of the pairs talked about it. Of those who had talked, **71 percent** later reported something that they’d only heard from their partner. Younger and older adults did this about equally. This is **[[psych-memory-conformity|memory conformity]]**.",
       "It’s easy to mix up *what* we know and *where* we got it. Did I see that, or did my sister tell me? Was it in the film, or in the trailer? Psychologists call this **[[psych-source-confusion|source confusion]]**. You’ve probably told a friend a great story, and learned that it was *their* story.",
@@ -1445,7 +1445,7 @@ ICA.addUnit({
       },
       "Try to rewrite them before you read on.",
       {
-       "ex": "All three put something into the picture: a tall boy, a violent hit, a time.\nBetter: **“Tell me everything that you remember, from the start.”** Then wait. Silence is a good question.\nLater: “Did you see anybody?” · “What happened to the door?” · “Do you know what time it was? It’s fine if you don’t.”\nAnd ask Sam **before** Sam talks to the others.",
+       "ex": "All three put something into the picture: a tall boy, a violent hit, a time.\nBetter: **“Tell me everything that you remember, from the start.”** Then wait. Silence often works as well as a question.\nLater: “Did you see anybody?” · “What happened to the door?” · “Do you know what time it was? It’s fine if you don’t.”\nAnd ask Sam **before** Sam talks to the others.",
        "label": "One answer"
       }
      ]
@@ -1770,7 +1770,7 @@ ICA.addUnit({
      "h": "What comes to mind easily feels common",
      "body": [
       "Which causes more deaths in the world: storms, or diseases of the heart? You probably chose the heart, and you’re right. But when researchers ask people to **estimate** how common different dangers are, a pattern appears. In 1978, Sarah Lichtenstein and her colleagues, in the United States, found that people guessed too high for dramatic causes, such as tornadoes, and too low for silent ones, such as diabetes.",
-      "A tornado gets a headline and a video. Diabetes gets a waiting room. The first is easier to call to mind, and “easy to remember” is quickly taken for “happens a lot”. This is the **[[psych-availability-heuristic|availability heuristic]]**.",
+      "A tornado gets a headline and a video. Diabetes gets a quiet visit to the doctor. The first is easier to call to mind, and “easy to remember” is quickly taken for “happens a lot”. This is the **[[psych-availability-heuristic|availability heuristic]]**.",
       "It isn’t only about the news. Later work, by Ralph Hertwig and others, suggests that people also think of cases among their own family and friends. If two of your cousins have had a kitchen fire, kitchen fires feel common.",
       "The shortcut is often right, because common things *do* come to mind more easily. It goes wrong when something else makes a thing memorable: it was recent, it was shocking, it had good pictures, or it happened to you.",
       {
@@ -2253,12 +2253,12 @@ ICA.addUnit({
         "**Name the parts, not the use.** Don’t say “candle”. Say “wax, and a string”. Don’t say “box of tacks”. Say “small tray”.",
         "**Take something away.** You’ve met this in the first question. A shorter meeting, one rule less, an empty shelf.",
         "**Say the goal in a new way.** “How do we get people to read our sign?” may really be “How do people find the door?”",
-        "**Show it to somebody from another field.** They don’t know how it’s always been done. That’s the gift.",
-        "**Ask where you’ve seen the shape of this before.** The next part shows why."
+        "**Show it to somebody from another field.** They don’t know how it’s always been done. That’s why they can help.",
+        "**Ask where you’ve seen a problem like this before.** The next part shows why."
        ]
       },
       "In 1980, Mary Gick and Keith Holyoak gave students a difficult medical problem. A ray can destroy a tumor, but a ray that’s strong enough also harms healthy tissue on the way. What can the doctor do? Only about 1 in 10 found the elegant answer: many weak rays from different sides that meet at one point.",
-      "Other students first read a story about a general who sends small groups along many roads to one fortress. Now about 3 in 10 found that answer. When they were told, “The story may help you,” it was about 3 in 4. They’d had the answer in their pocket, and most didn’t notice.",
+      "Other students first read a story about a general who sends small groups along many roads to one fortress. Now about 3 in 10 found that answer. When they were told, “The story may help you,” it was about 3 in 4. They’d already had the answer, and most didn’t notice.",
       {
        "key": "A comparison helps only if we think of it. So ask on purpose: “Where else do many small things arrive at one place?”"
       }
@@ -2267,7 +2267,7 @@ ICA.addUnit({
     {
      "h": "The moment of “Aha!”",
      "body": [
-      "Sometimes a solution doesn’t come step by step. It’s suddenly there, whole, perhaps in the shower. Psychologists call it **[[psych-insight|insight]]**. In the 1910s, Wolfgang Köhler watched chimpanzees on the island of Tenerife. One of them, Sultan, sat with two short sticks and a banana that was out of reach. After a long time he pushed one stick into the other, and had a long one. (These animals were taken from the wild and kept in cages, which few would defend today.) Later research with other chimpanzees suggested that earlier play with sticks matters a great deal. Insight needs material.",
+      "Sometimes a solution doesn’t come step by step. It’s suddenly there, whole, perhaps in the shower. Psychologists call it **[[psych-insight|insight]]**. In the 1910s, Wolfgang Köhler watched chimpanzees on the island of Tenerife. One of them, Sultan, sat with two short sticks and a banana that was out of reach. After a long time he pushed one stick into the other, and had a long one. (These animals were taken from the wild and kept in cages, which few would defend today.) Later research with other chimpanzees suggested that earlier play with sticks matters a great deal. Insight needs something to work with.",
       "Can you trust the feeling? Partly. In a 2016 paper, Carola Salvi and her colleagues found that answers that came with an “Aha!” were right more often than answers that people had worked out step by step. That was with small word and picture puzzles, though. A wrong idea can feel brilliant too. So enjoy the moment, and then check it.",
       "And the famous break? When you stop working on a problem and return to it later, that’s **[[psych-incubation|incubation]]**. In 2009, Ut Na Sio and Thomas Ormerod combined 117 studies. On average, a break helped. It helped most when people had worked on the problem for a good while first, when they needed many ideas, and when they did something light in the break, such as an easy task.",
       "Walking is a nice candidate. In experiments at Stanford University in 2014, people had more new ideas while they walked than while they sat or were pushed outdoors in a wheelchair. The study didn’t test other ways of moving, such as pushing your own wheels. These were small studies of quick idea tasks. For finding one correct answer, walking didn’t help."
@@ -2279,7 +2279,7 @@ ICA.addUnit({
       "Most researchers ask for two things. A creative idea is **new**, and it **fits** the purpose. A hat made of soup is new. An umbrella that opens to one side, so that a person in a wheelchair stays dry, is new *and* fits.",
       "New to whom? A song that changes the world is one kind of creativity. The soup you made from three leftovers is another. Researchers take both seriously.",
       "Two things feed it. The first is **having many ideas** before you choose. “Many ideas before one”, in Visual Design, teaches you how, and why a group should write before it talks: {{divergent-convergent-ideas}}. The second is **knowing a lot** about something. Chess masters can remember a position from a real game after a few seconds, because they see it in meaningful groups, or chunks. In random positions, most of that advantage disappears, though a 2017 review found that a small part remains. A cook with a thousand soups behind her has more to combine.",
-      "So “knowledge kills creativity” is half true at most. Knowledge can fix your eyes on the usual way, and it’s also what new ideas are made of. As for the idea that creativity belongs to the right half of the brain, “Learning myths”, in How Learning Works, tells you what’s wrong with it."
+      "So “knowledge kills creativity” is half true at most. Knowledge can keep you looking at the usual way, and it’s also what new ideas are made of. As for the idea that creativity belongs to the right half of the brain, “Learning myths”, in How Learning Works, tells you what’s wrong with it."
      ]
     },
     {
@@ -2535,7 +2535,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Use small, real problems. A drawer is as good as a rocket.",
+    "intro": "Use small, real problems. A problem with a drawer is as good for practice as one with a rocket.",
     "tasks": [
      {
       "t": "One thing, five jobs",
@@ -2602,7 +2602,7 @@ ICA.addUnit({
     {
      "h": "How babies find the words",
      "body": [
-      "Written words have spaces between them. Spoken words don’t. Listen to a language that you don’t know, and it runs like water. A baby starts there, with every language.",
+      "Written words have spaces between them. Spoken words don’t. Listen to a language that you don’t know, and the words seem to run together like water. A baby starts there, with every language.",
       "In 1996, Jenny Saffran, Richard Aslin and Elissa Newport played a steady stream of syllables to babies of eight months. It had no pauses. Some syllables always came together, and others only now and then. After two minutes, the babies listened differently to the groups that belonged together. This is **[[psych-statistical-learning|statistical learning]]**: picking up what usually follows what. A 2017 analysis by Alexis Black and Christina Bergmann put many such studies together. Close repeats of the 1996 study showed a small effect. Across all the studies, no clear effect was left. It’s probably one tool among several.",
       "Babies also tune their ears. Janet Werker and Richard Tees tested babies in Canada who were growing up with English. At six to eight months, most could hear a difference between two sounds of Hindi that English doesn’t separate. By about one year, few could. Babies who grew up with Hindi kept it. The ear gets better at the language it needs.",
       {
@@ -2619,7 +2619,7 @@ ICA.addUnit({
      "body": [
       "In the late 1970s, a school for deaf children opened in Managua, Nicaragua. Before that, most of them had been at home, with no other deaf people and only a few home-made gestures. Teachers tried to teach spoken Spanish. In the yard and on the bus, the children did something else. They began to share gestures, and the gestures grew into **Nicaraguan Sign Language**.",
       "Ann Senghas and her colleagues compared older signers with those who joined later. To show something rolling down a hill, hearing people usually make one movement of the hand. The younger signers often used two signs in a row: *roll*, then *down*. They had split one picture into parts that can be put together again. Each new group of children had made the language more regular.",
-      "Deaf babies who see signing from birth babble with their hands, and their first signs come at about the age of other babies’ first words. A sign language is a full language, and the mind takes to it in the same way.",
+      "Deaf babies who see signing from birth babble with their hands, and their first signs come at about the age of other babies’ first words. A sign language is a full language, and the mind learns it in the same way.",
       "The timing matters, though. Rachel Mayberry and others have studied deaf adults in North America who met a sign language late, because nobody had offered it. On average, the later they began, the harder the grammar stayed, even after many years. Early childhood seems to be a **[[psych-sensitive-period|sensitive period]]** for a **first** language. For families, one message follows: a deaf child needs a language that’s fully open to them, early.",
       "And second languages? Children who start young more often end up sounding like the people around them. Yet adults can reach a very high level. Researchers disagree about whether the ability drops at a certain age or fades slowly."
      ]
@@ -2640,7 +2640,7 @@ ICA.addUnit({
         ],
         [
          "“Bilingual children speak late.”",
-         "They reach the first steps at about the same ages. They may know fewer words in each language, because their words are shared between two."
+         "They reach the first stages of talking at about the same ages. They may know fewer words in each language, because their words are shared between two."
         ],
         [
          "“Two languages make you smarter.”",
@@ -2667,7 +2667,7 @@ ICA.addUnit({
       "Two ideas show what they may mean.",
       "**Talking yourself through it.** The Soviet psychologist Lev Vygotsky thought that children who talk to themselves are guiding their own work, and that this talk later goes silent. (*How children come to understand the world and other minds*, in the next unit, tells you more.)",
       "**Words as tools for keeping.** The Pirahã, a people of the Brazilian Amazon, have no words for exact numbers in their language. In 2008, Michael Frank and colleagues asked Pirahã adults to match rows of objects. With the objects in view, they matched even large amounts exactly. When they had to remember the amount, their answers became approximate. The team concluded that a number word lets you carry an exact amount through time. In 2012, Caleb Everett and Keren Madora tested Pirahã speakers again. This time, amounts above three were often not matched exactly, even in view. So it’s still open whether number words only store an exact amount or also help people to see it.",
-      "This isn’t a lack of ability. A number word is a tool, like a string with knots.",
+      "This isn’t a lack of ability. A number word is a tool, like a string with knots for counting.",
       "The well-known question of whether each language gives its speakers a different world is part of Sociology: see {{symbols-language}}. In short, the effects are real, small and specific.",
       {
        "warn": "Some famous results haven’t held up well. The free textbook tells how Mandarin speakers judge time faster after seeing things in a vertical line. In 2007, two papers, one from Taiwan and one from the United States, reported ten attempts to repeat that study. All ten failed."
@@ -2929,7 +2929,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "A friend says: “My baby can’t talk yet, so talking to her is a waste of breath.” Answer kindly, and use two findings from this lesson.",
      "size": "3–5 sentences",
-     "model": "She’s already working on it! Babies of eight months can notice which syllables often go together, and they can only do that if they hear people. In the first year their ears also tune in to the language around them. So your chatting about the laundry is good material. You can sign, sing or use any language you like.",
+     "model": "She’s already working on it! Babies of eight months can notice which syllables often go together, and they can only do that if they hear people. In the first year their ears also tune in to the language around them. So your chatting about the laundry really helps her. You can sign, sing or use any language you like.",
      "points": [
       "Is friendly and doesn’t blame",
       "Mentions that babies find patterns in what they hear or see",
@@ -3138,7 +3138,7 @@ ICA.addUnit({
         "For example, books and talk at home, the language of the test, good health, practice with similar tasks, or a calm morning."
        ]
       },
-      "You could also ask what happens to a child with 119. The result isn’t exact enough to carry such a sharp line."
+      "You could also ask what happens to a child with 119. The result isn’t exact enough to justify such a strict cut-off."
      ]
     },
     {
@@ -3464,7 +3464,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "A puzzle, solved for nothing",
+     "h": "A puzzle solved for no reward",
      "body": [
       "Around 1950, the psychologist Harry Harlow put a small mechanical puzzle into monkeys’ cages at the University of Wisconsin. It had a hook, a pin and a metal piece. There was no food in it, and nobody praised the monkeys. They took it apart anyway, again and again, and got better at it.",
       "That was awkward for the science of the day. Many psychologists thought that animals act for food, drink or sex, or to escape pain. Here was an animal that worked because the thing itself was interesting. Harlow’s team found that food wasn’t needed. In some tests, it even seemed to get in the way.",
@@ -3540,7 +3540,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "So the wrapping matters as much as the present. Praise can steer, too. “Good, just as I told you” is praise with a leash. This explanation comes from Deci and Ryan. Other researchers doubt that the harm is large in everyday life. And where a task is boring, there’s little interest to lose.",
+      "So how you give a reward matters as much as the reward itself. Praise can steer, too. “Good, just as I told you” is praise that controls you. This explanation comes from Deci and Ryan. Other researchers doubt that the harm is large in everyday life. And where a task is boring, there’s little interest to lose.",
       "Rewards and interest also do different jobs. A review from 2014, by Christopher Cerasoli and colleagues, covered forty years of studies. Interest was more closely linked with how **well** people did something. Rewards were more closely linked with how **much** they did. Most real work needs some of each.",
       {
        "warn": "Please don’t use this finding as an argument against fair pay. People need money to live. Work can be interesting and still deserve a proper wage."
@@ -3942,7 +3942,7 @@ ICA.addUnit({
      "Nothing else, because the stomach is enough"
     ],
     "answer": 0,
-    "reveal": "**Remembering it.** Researchers worked with people who couldn’t form new memories. When a second meal was offered soon after the first, they usually began to eat again. So hunger isn’t made by the stomach alone. Memory has a place at the table."
+    "reveal": "**Remembering it.** Researchers worked with people who couldn’t form new memories. When a second meal was offered soon after the first, they usually began to eat again. So hunger isn’t made by the stomach alone. Memory plays a part, too."
    },
    "learn": [
     {
@@ -3964,7 +3964,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 262\"><defs><marker id=\"e2u26l4a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"70\" y=\"10\" width=\"200\" height=\"54\" rx=\"10\" stroke-width=\"2\"/><text x=\"170\" y=\"32\" text-anchor=\"middle\" font-weight=\"700\">Hypothalamus</text><text class=\"s\" x=\"170\" y=\"51\" text-anchor=\"middle\">deep in the brain, compares</text><rect class=\"d-gold\" x=\"8\" y=\"150\" width=\"100\" height=\"66\" rx=\"10\" stroke-width=\"2\"/><text x=\"58\" y=\"172\" text-anchor=\"middle\" font-weight=\"700\">Stomach</text><text class=\"s\" x=\"58\" y=\"190\" text-anchor=\"middle\">ghrelin: “eat”</text><text class=\"s\" x=\"58\" y=\"206\" text-anchor=\"middle\">stretch: “full”</text><rect class=\"d-sage\" x=\"120\" y=\"150\" width=\"100\" height=\"66\" rx=\"10\" stroke-width=\"2\"/><text x=\"170\" y=\"172\" text-anchor=\"middle\" font-weight=\"700\">Gut</text><text class=\"s\" x=\"170\" y=\"190\" text-anchor=\"middle\">hormones say:</text><text class=\"s\" x=\"170\" y=\"206\" text-anchor=\"middle\">“food is here”</text><rect class=\"d-rose\" x=\"232\" y=\"150\" width=\"100\" height=\"66\" rx=\"10\" stroke-width=\"2\"/><text x=\"282\" y=\"172\" text-anchor=\"middle\" font-weight=\"700\">Fat tissue</text><text class=\"s\" x=\"282\" y=\"190\" text-anchor=\"middle\">leptin: “there</text><text class=\"s\" x=\"282\" y=\"206\" text-anchor=\"middle\">are stores”</text><path class=\"d-ink\" d=\"M58 150 L108 68\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#e2u26l4a)\"/><path class=\"d-ink\" d=\"M170 150 L170 68\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#e2u26l4a)\"/><path class=\"d-ink\" d=\"M282 150 L232 68\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#e2u26l4a)\"/><text class=\"s\" x=\"170\" y=\"238\" text-anchor=\"middle\">Signals travel by nerves and in the blood.</text><text class=\"s\" x=\"170\" y=\"255\" text-anchor=\"middle\">Memory, smell and company join in, too.</text></svg>",
        "alt": "A diagram with three boxes at the bottom and one at the top. The stomach sends the hormone ghrelin, which says eat, and stretch signals, which say full. The gut sends hormones that say food is here. Fat tissue sends leptin, which says there are stores. Arrows from all three lead up to the hypothalamus, deep in the brain, which compares the messages.",
-       "cap": "Three senders and one busy reader. The real system has many more parts."
+       "cap": "Three senders and one busy receiver. The real system has many more parts."
       },
       "The feeling of having had enough is called **[[psych-satiety|satiety]]**. The stretched stomach reports through nerves. The gut sends its own hormones when food arrives. All this takes a while, and the messages overlap.",
       "The brain area that brings much of this together is the **hypothalamus**. You can find it in the lesson *A tour of the brain*. It isn’t an on-off switch. Other areas add what the food smells like, what it meant last time, and whether you’re safe enough to eat at all.",
@@ -3991,7 +3991,7 @@ ICA.addUnit({
         ],
         [
          "**Variety**",
-         "Interest in one taste fades while you eat it, and a new taste is still interesting. That’s why dessert finds a place"
+         "Interest in one taste fades while you eat it, and a new taste is still interesting. That’s why there’s still room for dessert"
         ],
         [
          "**Company**",
@@ -4008,7 +4008,7 @@ ICA.addUnit({
        ]
       },
       "None of this is a trick that your body plays on you. For most of human history, it made sense to eat when food was there and people were together.",
-      "Even what counts as food is learned. Fermented fish, blue cheese, insects, very sweet tea: each is a treat in one place and a dare in another. Babies are born liking sweet tastes. Much of the rest we learn from the people who feed us."
+      "Even what counts as food is learned. Fermented fish, blue cheese, insects, very sweet tea: each is a treat in one place and hard to try in another. Babies are born liking sweet tastes. Much of the rest we learn from the people who feed us."
      ]
     },
     {
@@ -4016,8 +4016,8 @@ ICA.addUnit({
      "body": [
       "Try this, if you like. For one minute, notice something inside your body that has nothing to do with food: your breath, warmth in your hands, your feet on the floor. If it’s unpleasant to turn inward, name five sounds around you. That’s just as good.",
       "The sense of what goes on inside the body is called **[[psych-interoception|interoception]]**. It includes hunger, thirst, a full bladder, a fast heart. People differ in how clearly they feel these things. Some notice hunger only as a headache or a bad mood. Some hardly notice it until it’s strong. Illness or stress can also make it harder to notice.",
-      "That may be part of an old joke that science has taken up: being *hangry*, hungry and angry. In 2022, Viren Swami and colleagues asked 64 adults in Central Europe to answer short questions on their phones, several times a day for three weeks. When people felt hungrier, they also reported more anger and irritability, and less pleasure. The study shows that they go together. It can’t prove which came first.",
-      "A body signal still needs an explanation. A tight stomach can be read as hunger, worry or a long bus ride. *What an emotion is*, the next lesson, begins right there."
+      "That may be part of an old joke that scientists have studied: being *hangry*, hungry and angry. In 2022, Viren Swami and colleagues asked 64 adults in Central Europe to answer short questions on their phones, several times a day for three weeks. When people felt hungrier, they also reported more anger and irritability, and less pleasure. The study shows that they go together. It can’t prove which came first.",
+      "A body signal still needs an explanation. A tight stomach can be read as hunger, worry or the result of a long bus ride. *What an emotion is*, the next lesson, begins right there."
      ]
     },
     {
@@ -4260,7 +4260,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "Someone says at lunch, “Hunger is simple: empty stomach, eat; full stomach, stop.” Explain in a friendly way what’s missing.",
      "size": "3–5 sentences",
-     "model": "The stomach is part of it, but it has a lot of company. It sends a hormone, the gut sends others, and fat tissue reports on the stores. Then the brain adds the time of day, the smell from the kitchen and the memory of the last meal. That’s why we can feel hungry the moment we walk past a bakery.",
+     "model": "The stomach is part of it, but many other things join in. It sends a hormone, the gut sends others, and fat tissue reports on the stores. Then the brain adds the time of day, the smell from the kitchen and the memory of the last meal. That’s why we can feel hungry the moment we walk past a bakery.",
      "points": [
       "Agrees that the stomach plays a part",
       "Names at least one other signal from the body",
@@ -4419,7 +4419,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "No fingerprint",
+     "h": "No single body pattern",
      "body": [
       "Does each emotion at least have its own pattern in the body? In 2018, Erika Siegel and colleagues put together about 200 studies of heart rate, sweating and similar signs. The body did react during emotions. But no emotion had one fixed pattern. Anger looked different from study to study and from person to person.",
       "The brain gives a similar picture. As the hook showed, the amygdala isn’t a fear button. It also reacts to new, important and pleasant things. Emotions use many areas, and these areas also do other work.",
@@ -4435,9 +4435,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Feelings have a home language",
+     "h": "Feelings and the words for them",
      "body": [
-      "On Ifaluk, a small atoll in Micronesia, the anthropologist Catherine Lutz learned the word *fago* in the 1970s. English needs several words to come near it, among them compassion, love and sadness. You can feel *fago* for a person who’s ill, or for someone dear who’s leaving. English cuts this field in one way, and Ifaluk cuts it in another.",
+      "On Ifaluk, a small atoll in Micronesia, the anthropologist Catherine Lutz learned the word *fago* in the 1970s. English needs several words to come near it, among them compassion, love and sadness. You can feel *fago* for a person who’s ill, or for someone dear who’s leaving. English divides these feelings in one way, and Ifaluk divides them in another.",
       "In 2019, Joshua Conrad Jackson and colleagues compared emotion words in almost 2,500 languages. They looked at which feelings share one word. The groupings varied widely between language families. Still, every language family in the study separated pleasant from unpleasant, and calm from stirred-up. So there’s something shared, and much that’s built on top.",
       "Cultures also differ in which feelings they find **worth having**. In studies by Jeanne Tsai, European Americans tended to value excited happiness more. People in Hong Kong tended to value calm happiness more than they did. These are averages. In every group there are people who like loud parties and people who like quiet lakes.",
       "So if a friend from another place says “I’m happy” in a very quiet way, don’t look for a problem. It may be the best kind of happy there is."
@@ -4836,7 +4836,7 @@ ICA.addUnit({
         ],
         [
          "Name the feeling",
-         "It can take off some of the heat. See [[emotion-labeling]]"
+         "It can make the feeling a bit weaker. See [[emotion-labeling]]"
         ],
         [
          "Hide it",
@@ -4886,7 +4886,7 @@ ICA.addUnit({
         "makes you feel that you can’t manage alone."
        ]
       },
-      "You don’t need to know what it’s called, and you don’t need to be “ill enough”. “I haven’t been feeling well, and I’d like to talk about it” is a complete first sentence. If you or someone else is in danger, call your local emergency number. The last lesson of this primer, *Getting help*, explains the kinds of support, what they may cost, and what to do if the first door is the wrong one.",
+      "You don’t need to know what it’s called, and you don’t need to be “ill enough”. “I haven’t been feeling well, and I’d like to talk about it” is a complete first sentence. If you or someone else is in danger, call your local emergency number. The last lesson of this primer, *Getting help*, explains the kinds of support, what they may cost, and what to do if the first place you try isn’t right.",
       {
        "key": "You don’t have to win against a feeling. You can make room for it, do one small thing, and let somebody know."
       }
@@ -4913,7 +4913,7 @@ ICA.addUnit({
         "“I won’t, because it isn’t true. You wanted this, and it hurts. Do you want to go for a walk, or shall I sit here for a bit?”"
        ]
       },
-      "Another answer can be just as good. You know your own Joon better than a lesson does."
+      "Another answer can be just as good. You know the people in your own life better than a lesson does."
      ]
     },
     {
@@ -4935,7 +4935,7 @@ ICA.addUnit({
         ],
         [
          "You have to let anger out",
-         "Lowering the heat works better than adding to it"
+         "Calming the anger works better than adding to it"
         ],
         [
          "There’s one best method",
@@ -5161,7 +5161,7 @@ ICA.addUnit({
      {
       "t": "Offer company",
       "how": [
-       "Think of somebody who may be having a full week.",
+       "Think of somebody who may be having a hard week.",
        "Send one line that asks for nothing, such as “Thinking of you. No need to answer.”",
        "Notice how it feels to send it."
       ],
@@ -5765,7 +5765,7 @@ ICA.addUnit({
       "list": [
        "Go slowly once, and say where to look.",
        "Use few steps, and give each a short name.",
-       "Let the learner try right away. Mistakes are cheap while you’re there.",
+       "Let the learner try right away. Mistakes are easy to fix while you’re there.",
        "Show that it’s worth doing."
       ]
      },
@@ -5785,8 +5785,8 @@ ICA.addUnit({
     "pro": [
      "**Learning and performance.** In Bandura’s 1965 study, children who had seen the model punished copied less, but the gap largely closed when all children were offered rewards for showing what they’d seen. It’s a clear demonstration that learning doesn’t need a reward at the time.",
      "**Limits of the Bobo doll.** One nursery school, a toy made to be hit, tests right after watching, and adults who may have seemed to give permission. It can’t support claims about lasting violence.",
-     "**Copying what?** Researchers separate *imitation* (copying the actions), *emulation* (copying the result by your own way) and *enhancement* (someone’s presence draws you to a place or thing). Many animal findings once called imitation may be one of the other two.",
-     "**Two weak pillars.** The claim that newborns imitate rests on mixed evidence. Oostenbroek and colleagues (2016) followed about a hundred babies and found none. Mirror neurons, found in macaque monkeys in the 1990s, are real cells. Heyes and Catmur (2022) conclude that mirror neuron areas help with copying body movements, but not with working out what others intend. The “broken mirror” idea of autism found no support, and their role in understanding speech is still unclear."
+     "**Copying what?** Researchers separate *imitation* (copying the actions), *emulation* (copying the result in your own way) and *enhancement* (someone’s presence draws you to a place or thing). Many animal findings once called imitation may be one of the other two.",
+     "**Two claims with weak support.** The claim that newborns imitate rests on mixed evidence. Oostenbroek and colleagues (2016) followed about a hundred babies and found none. Mirror neurons, found in macaque monkeys in the 1990s, are real cells. Heyes and Catmur (2022) conclude that mirror neuron areas help with copying body movements, but not with working out what others intend. The “broken mirror” idea of autism found no support, and their role in understanding speech is still unclear."
     ]
    },
    "related": [
@@ -6084,7 +6084,7 @@ ICA.addUnit({
     "starter": [
      "A problem means that you know where you want to be, but not how to get there. You can try every possibility, follow a promising clue, start from the goal and go backward, or close one small part of the gap first.",
      "Two things often block us. We see only the usual use of an object, and we repeat what worked last time.",
-     "What helps? Describe things by their parts. Take something away. Ask where you’ve seen the shape of this problem before. After real work, take a light break.",
+     "What helps? Describe things by their parts. Take something away. Ask where you’ve seen a problem like this before. After real work, take a light break.",
      {
       "key": "A sudden “Aha!” is a good sign, not a proof. Check it."
      }
@@ -6304,8 +6304,8 @@ ICA.addUnit({
        ]
       ]
      },
-     "**What scores go with.** They’re clearly linked with school results and more weakly with success at work. A link in a large group says little about one person.",
-     "**What moves them.** A 2018 analysis of more than 600,000 people found a gain of about one to five points for each extra year of school. In Norway, both a rise and a later fall in scores appeared among brothers of the same families."
+     "**What scores are linked with.** They’re clearly linked with school results and more weakly with success at work. A link in a large group says little about one person.",
+     "**What changes them.** A 2018 analysis of more than 600,000 people found a gain of about one to five points for each extra year of school. In Norway, both a rise and a later fall in scores appeared among brothers of the same families."
     ],
     "pro": [
      "**General ability.** Charles Spearman noticed in 1904 that results on different tasks go together. Statistics can describe this pattern as one common factor, *g*. That doesn’t show what causes it. Some models explain it with many skills that support each other.",
@@ -6562,7 +6562,7 @@ ICA.addUnit({
        ]
       ]
      },
-     "**No fingerprint.** A 2018 analysis of about 200 studies found no fixed body pattern for any one emotion. The amygdala isn’t a fear button either. People with a damaged amygdala have still felt panic."
+     "**No single body pattern.** A 2018 analysis of about 200 studies found no fixed body pattern for any one emotion. The amygdala isn’t a fear button either. People with a damaged amygdala have still felt panic."
     ],
     "pro": [
      "**The 1962 experiment.** Attempts to repeat it, published in 1979 by Marshall and Zimbardo and by Christina Maslach, didn’t find the original pattern. Unexplained excitement mostly felt unpleasant. The idea that leftover excitement can strengthen the next emotion has better support.",

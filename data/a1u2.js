@@ -199,7 +199,7 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answers to Your turn 1.** 1 O, 2 B, 3 P, 4 M, 5 O, 6 M. Item 3 is “between people” because the barrier is your view of the speaker, not the message. Item 6 is an assumption, the barrier in the hook. Items 3, 4 and 6 are all inside you, which means you can work on them."
+      "**Answers to Your turn 1.** 1 O, 2 B, 3 P, 4 M, 5 O, 6 M. Item 3 is “between people” because the barrier is your view of the speaker, not the message. Item 6 is an assumption, the barrier in the opening question. Items 3, 4 and 6 are all inside you, which means you can work on them."
     ]},
     {h:"Barriers in the mind", body:[
       "Most of the hard barriers are in the listener’s mind. These four are common enough to have names.",
@@ -455,7 +455,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Paraphrasing and summarizing ===================== */
   {id:"a1u2-l4", title:"Paraphrasing and summarizing out loud", minutes:60,
-   hook:{q:"A colleague explains a problem for two minutes. You say, “So the order is late because the supplier changed the part. Did I get that right?” What is the main benefit of the last question?", options:["It sounds polite, but does nothing else","It lets the speaker correct you before anyone acts on a mistake","It shows you are smarter than the speaker","It gives you time to think of advice"], answer:1, reveal:"**It invites a correction.** A spoken paraphrase is a test of your understanding, and the check-back question lets the speaker mark the test. If you are wrong, you find out now, not when the wrong part arrives. If you are right, the speaker knows the message arrived."},
+   hook:{q:"A colleague explains a problem for two minutes. You say, “So the order is late because the supplier changed the part. Did I get that right?” What is the main benefit of the last question?", options:["It sounds polite, but does nothing else","It lets the speaker correct you before anyone acts on a mistake","It shows you are smarter than the speaker","It gives you time to think of advice"], answer:1, reveal:"**It invites a correction.** A spoken paraphrase is a test of your understanding, and the check-back question lets the speaker grade the test. If you are wrong, you find out now, not when the wrong part arrives. If you are right, the speaker knows the message arrived."},
    goals:[
      "Paraphrase a spoken message in your own words, shorter, without changing its meaning",
      "Summarize a longer message as a main point, key details and a next step",
@@ -638,7 +638,7 @@ ICA.addUnit({
     ]},
     {h:"Questions that get in the way", body:[
       "Some questions make listening harder, for the speaker and for you.",
-      {list:["**[[stacked-question|Stacked questions]]**: several questions at once. “How was the trip, did you see the museum, and was the hotel OK?” The speaker answers the last one and the rest are lost.","**[[leading-question|Leading questions]]**: questions that suggest the answer. “You weren’t happy with that, were you?” The speaker may just agree.","**Blaming “why” questions**: “Why did you do that?” can sound like an accusation, especially in a tense moment. “What led to that choice?” or “What were you thinking about when…?” asks the same thing more gently.","**Fake questions**: advice dressed as a question. “Have you thought about just quitting?” is a suggestion, not curiosity."]},
+      {list:["**[[stacked-question|Stacked questions]]**: several questions at once. “How was the trip, did you see the museum, and was the hotel OK?” The speaker answers the last one and the rest are lost.","**[[leading-question|Leading questions]]**: questions that suggest the answer. “You weren’t happy with that, were you?” The speaker may just agree.","**Blaming “why” questions**: “Why did you do that?” can sound like an accusation, especially in a tense moment. “What led to that choice?” or “What were you thinking about when…?” asks the same thing more gently.","**Fake questions**: advice that looks like a question. “Have you thought about just quitting?” is a suggestion, not curiosity."]},
       {h:"Your turn 2"},
       "Rewrite each question so it helps the speaker. Write your versions in your notes.",
       {ol:["“Did the doctor say what it was, and do you need tests, and are you OK to work?”","“You must have been furious, right?”","“Why didn’t you tell me sooner?”"]},
@@ -775,7 +775,7 @@ ICA.addUnit({
     {h:"Two habits to hold back", body:[
       "Two habits make empathic listening hard, and almost everyone has both.",
       "The [[fix-it-reflex]] is the urge to solve the problem right away. It feels helpful. But when someone is upset, a quick fix can sound like “stop feeling that”. It also suggests the answer was obvious, which can feel insulting.",
-      "The **shift response** from the hook turns the talk toward you: “That happened to me too…”. Derber contrasted it with the **support response**, which keeps the focus on the speaker.",
+      "The **shift response** from the opening question turns the talk toward you: “That happened to me too…”. Derber contrasted it with the **support response**, which keeps the focus on the speaker.",
       {table:[["Speaker","Shift response","Support response"],["“I failed my driving test.”","“Me too, twice!”","“Oh no. What happened?”"],["“My son’s been sick all week.”","“Mine was sick last month.”","“All week? How is he now?”"],["“I’m so tired of this job.”","“You think yours is bad…”","“Tired how? What’s wearing you down?”"]]},
       "A simple question solves both habits: **“Do you want ideas, or do you just need to talk it through?”** Many people will tell you. Some want ideas. Some just want company in the feeling. Asking respects the difference.",
       ]},
@@ -1221,7 +1221,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“Hi Bilal, quick recap of the food fair meeting. It’s on: Saturday the ninth, in the park. The city said yes. Kwame is booking about twenty tables by Wednesday. Mai will do the poster, but only once we have the list of stalls. And that’s the open question: nobody is doing the stall list yet. Could you take that on?”", label:"Model answer to Your turn 3", listen:"a1u2-l9-a2"},
-      "The recap takes about 25 seconds. It ends with the open question and turns it into a request. That is what good meeting notes are for: making sure nothing important belongs to nobody."
+      "The recap takes about 25 seconds. It ends with the open question and turns it into a request. That is what good meeting notes are for: making sure that every important task has an owner."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","What helps"],["Writing every word (the verbatim trap)","Short notes in your own words; keep the shape"],["Notes nobody can read a week later","Use symbols you know; leave space; review within a day"],["Recording actions with no owner or date","Ask: “Who’s doing that, and by when?”"],["Believing handwriting always beats typing","A 2021 repeat of the study found only small differences; what you write matters more"],["Trusting an AI summary without checking","Check names, numbers and who agreed to what"],["Keeping notes to yourself","Turn them into a short recap or message"]]}
@@ -1312,7 +1312,7 @@ ICA.addUnit({
     ]},
     {h:"Delay and talk-over", body:[
       "On many calls there is a short delay between speaking and being heard. Even a fraction of a second changes turn-taking. Two people start at the same moment, both stop, both say “Sorry, go ahead”, and both start again. This is [[talk-over]].",
-      "The research described in the hook suggests a second cost: people may blame the speaker for the delay. Both problems shrink with a few habits:",
+      "The research described in the opening question suggests a second cost: people may blame the speaker for the delay. Both problems shrink with a few habits:",
       {list:["**Pause a little longer** before you start to speak, about one second, so the other person has really finished.","**Say names** to pass the turn: “Ana, what do you think?” On a call, nobody can see whom you are looking at.","**Signal the end** of your turn: “…that’s all from me.” or “Over to you.”","**If you talk over someone, stop and give the turn back:** “Sorry, go ahead, Kemal.”"]},
       {tip:"Use a headset or earphones with a microphone if you can. They cut room noise and echo, and they put the other voice right at your ear."}
     ]},
@@ -1481,7 +1481,7 @@ ICA.addUnit({
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      "**Answer to Your turn 2.** Summary B is stronger. (1) It starts with the main point: a new library of things from April. Summary A starts with “hello” and reaches the point slowly. (2) B gives the key details and numbers (one week, free, sixty and two hundred). A lists every example but leaves out the rules and the numbers. (3) B includes the ending, the request for donations; A runs out before it. (4) A also states “it’s a good idea” as if it were fact. Rosa gave a reason; a summary should say “she said”."
+      "**Answer to Your turn 2.** Summary B is stronger. (1) It starts with the main point: a new library of things from April. Summary A starts with “hello” and reaches the point slowly. (2) B gives the key details and numbers (one week, free, sixty and two hundred). A lists every example but leaves out the rules and the numbers. (3) B includes the ending, the request for donations; A never gets to it. (4) A also states “it’s a good idea” as if it were fact. Rosa gave a reason; a summary should say “she said”."
     ]},
     {h:"Your after-take", body:[
       "Now repeat the task from Lesson 1, under the same conditions. This is your **after-take**.",
@@ -1775,7 +1775,7 @@ ICA.addUnit({
       "Ask in a curious tone: “Where does that figure come from?” works better than “That’s wrong.”"
      ],
      pro:[
-      "Speech favors weak arguments delivered well: you can’t reread, the speaker sets the pace, and stories and confidence are memorable. Writing down the claim and the evidence type in a few words slows the process enough to judge.",
+      "In speech, a weak argument can easily win if it’s delivered well: you can’t reread, the speaker sets the pace, and stories and confidence are memorable. Writing down the claim and the evidence type in a few words slows the process enough to judge.",
       "Confirmation bias makes us accept weak support for views we already hold. A simple check: would I accept this evidence if it supported the other side? Fair critical listening applies the same questions to both sides of any question, including political ones.",
       "Two things moving together doesn’t show that one causes the other; see the Codex entry on correlation and causation."
      ]

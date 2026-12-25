@@ -35,7 +35,7 @@ ICA.addUnit({
       ]},
       "[[javascript|JavaScript]] is a **[[programming-language|programming language]]**: a precise way of writing instructions that a computer follows. A small piece of JavaScript is often called a **script**. Every browser has a part called a **JavaScript engine**, which reads a script and runs it.",
       "This is the answer to the **Guess first** question at the start of the lesson: a page’s JavaScript runs **on your device**, inside your browser. It is not run on the website’s computer. The script arrives with the page, like the HTML and CSS do. That is why a page can still respond after the connection drops.",
-      {key:"JavaScript is not Java. They are different languages with different rules. Only the names are similar: in 1995 the name was chosen to ride on Java’s popularity."},
+      {key:"JavaScript is not Java. They are different languages with different rules. Only the names are similar: in 1995 the name was chosen to benefit from Java’s popularity."},
       "The official rules of the language are called **[[ecmascript|ECMAScript]]**. They are updated every year, and browsers follow them. A big update in 2015 added much of what this unit teaches, such as `let`, `const` and template literals. So old tutorials sometimes show older ways of doing things."
     ]},
     {h:"Your first script", body:[
@@ -90,7 +90,7 @@ ICA.addUnit({
         "Change the capital C back to a small c. All four lines are back."
       ]},
       "Under `1440`, the Console also showed an **error message** that starts with ⚠. That is JavaScript saying why it stopped. Lesson 2 shows how to read these messages.",
-      {tip:"**Semicolons.** JavaScript can often add a missing semicolon for you, but its rules for this have surprising corners. Ending each statement with `;` yourself is the safe habit, and MDN’s examples do the same."}
+      {tip:"**Semicolons.** JavaScript can often add a missing semicolon for you, but its rules for this can surprise you. Ending each statement with `;` yourself is the safe habit, and MDN’s examples do the same."}
     ]},
     {h:"Comments: notes for people", body:[
       "A **[[js-comment|comment]]** is a note for people. JavaScript skips it. There are two kinds:",
@@ -957,7 +957,7 @@ ICA.addUnit({
         "`guests[0]` is the **first** item. The last item’s index is always `length - 1`, because counting started at 0.",
         "`length` is a property: how many items there are.",
         "`push(…)` is a method that adds an item to the end. `includes(…)` asks whether a value is in the list.",
-        "Asking for an index that doesn’t exist, such as `guests[9]`, gives `undefined`, not an error. So typos here are quiet.",
+        "Asking for an index that doesn’t exist, such as `guests[9]`, gives `undefined`, not an error. So a typo here is easy to miss.",
         "The array is a `const`, yet `push` still works. `const` only stops the **name** from pointing to a different array. The array’s contents can still change."
       ]},
       "Why start at 0? The index says **how far from the start** an item is. The first item is 0 steps along.",
@@ -1364,7 +1364,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Finding and changing the page ===================== */
   {id:"t2u4-l5", title:"Finding and changing the page", minutes:80,
-   hook:{q:"A page shows whatever name a visitor types. Someone types `<b>Sam</b>`. Version A displays it with `textContent`; version B with `innerHTML`. What does each show?", options:["Both show **Sam** in bold","A shows the tags exactly as typed; B shows **Sam** in bold","A shows **Sam** in bold; B shows the tags as typed","Both show the tags exactly as typed"], answer:1, reveal:"`textContent` treats everything as plain text, so the visitor sees the angle brackets. `innerHTML` reads the text as HTML and builds a bold element. Bold is harmless, but the same door lets in HTML that runs someone else’s code, which is why `textContent` is the safe choice for anything people type. This lesson shows how JavaScript finds parts of a page and changes them."},
+   hook:{q:"A page shows whatever name a visitor types. Someone types `<b>Sam</b>`. Version A displays it with `textContent`; version B with `innerHTML`. What does each show?", options:["Both show **Sam** in bold","A shows the tags exactly as typed; B shows **Sam** in bold","A shows **Sam** in bold; B shows the tags as typed","Both show the tags exactly as typed"], answer:1, reveal:"`textContent` treats everything as plain text, so the visitor sees the angle brackets. `innerHTML` reads the text as HTML and builds a bold element. Bold is harmless, but the same method also lets in HTML that runs someone else’s code, which is why `textContent` is the safe choice for anything people type. This lesson shows how JavaScript finds parts of a page and changes them."},
    goals:[
      "Explain the DOM as the browser’s live tree of the page",
      "Find elements with `document.querySelector` and `querySelectorAll`, and recognize `null`",
@@ -1875,7 +1875,7 @@ ICA.addUnit({
       {list:[
         "**Order the cases** from most specific to most general. `if (age >= 12)` first would catch a 70-year-old before the senior check.",
         "**Test the boundaries**: for rules at 12 and 65, try 11, 12, 64 and 65. Most bugs happen at the edges (`<` versus `<=`).",
-        "**Always use braces**, even for one line. Without them only the next statement belongs to the `if`, which bites when someone adds a second line.",
+        "**Always use braces**, even for one line. Without them only the next statement belongs to the `if`, which causes bugs when someone adds a second line.",
         "**Conditions can combine**: `if (isMember && age >= 16)`."
       ]},
       "For two simple outcomes, the **conditional (ternary) operator** is a compact expression: `const label = stock > 0 ? \"In stock\" : \"Sold out\";`. Use it for choosing a value, not for running big blocks.",
@@ -1924,7 +1924,7 @@ ICA.addUnit({
       "**Hoisting:** function declarations are available throughout their scope, even before the line where they appear. Function expressions and arrow functions stored in `const` are not usable before their line.",
       "**Closures:** a function remembers the variables of the scope it was created in, even after that scope has finished. This is why a click counter’s listener can keep using a `let count` declared outside it, and why each loop round with `let` gets its own value.",
       "**Arrow functions differ** from `function` in ways that matter later: they don’t have their own `this` (they use the surrounding one), can’t be used with `new`, and have no `arguments` object. That makes them ideal for short callbacks and unsuitable as object methods that rely on `this`.",
-      "**Pure functions** (same inputs always give the same output, no side effects) are the easiest to test and reuse. Keep DOM access and other side effects at the edges, and keep the calculations, such as `splitBill`, pure.",
+      "**Pure functions** (same inputs always give the same output, no side effects) are the easiest to test and reuse. Keep DOM access and other side effects in the outer parts of your program, and keep the calculations, such as `splitBill`, pure.",
       "**Rest parameters** collect any number of arguments into an array: `function sum(...nums) { … }`. **Higher-order functions** take or return functions; array methods such as `map`, `filter` and `reduce` are the everyday examples (Eloquent JavaScript Chapter 5, “Higher-order Functions”).",
       "Recursion (a function calling itself) is legal; without a stopping case it ends with an error: `RangeError: Maximum call stack size exceeded` in Chrome, `InternalError: too much recursion` in Firefox."
      ]
@@ -1957,7 +1957,7 @@ ICA.addUnit({
       "To build a new list from an old one, start with an empty array and `push` inside a loop: `const cheap = []; for (const p of prices) { if (p < 3) cheap.push(p); }`. The original array is left untouched."
      ],
      pro:[
-      "**Array methods** often replace hand-written loops: `forEach` runs a function per item; `map` makes a new array of transformed items; `filter` keeps the items that pass a test; `find` returns the first match; `reduce` folds the array into one value; `some` and `every` answer yes-or-no questions. `sort` sorts **in place** and compares as strings by default, so `[10, 9, 1].sort()` gives `[1, 10, 9]`; pass a compare function: `arr.sort((a, b) => a - b)`.",
+      "**Array methods** often replace hand-written loops: `forEach` runs a function per item; `map` makes a new array of transformed items; `filter` keeps the items that pass a test; `find` returns the first match; `reduce` combines the array into one value; `some` and `every` answer yes-or-no questions. `sort` sorts **in place** and compares as strings by default, so `[10, 9, 1].sort()` gives `[1, 10, 9]`; pass a compare function: `arr.sort((a, b) => a - b)`.",
       "**`for...in` is not for arrays**: it loops over property **names** (as strings), can include inherited ones and doesn’t guarantee the order you expect. Use `for...of` for values, or `arr.entries()` to get index and value together: `for (const [i, item] of arr.entries())`.",
       "`break` leaves a loop early; `continue` skips to the next round. Both work in `for`, `for...of` and `while`, but not inside `forEach` callbacks.",
       "Mutating an array while iterating it (pushing to it, or removing items by index) causes skipped or repeated items. Build a new array instead (`filter`), or loop backwards when removing.",
@@ -2123,7 +2123,7 @@ ICA.addUnit({
       "Errors are objects (`Error`, with subclasses such as `TypeError`) that carry `name`, `message` and `stack`. The **stack trace** lists the chain of function calls that led to the error, most recent first; read from the top to find the first line in your own code.",
       "**try…catch** lets a program handle an error instead of stopping:",
       {code:['try {','  const data = JSON.parse(text);','  show(data);','} catch (error) {','  message.textContent = "That file isn’t valid JSON.";','  console.error(error);','}'].join("\n"), lang:"js"},
-      "Catch errors where you can do something useful (tell the user, try again, use a default). Swallowing errors silently with an empty `catch` hides bugs. `throw new Error(\"…\")` raises your own errors for impossible situations.",
+      "Catch errors where you can do something useful (tell the user, try again, use a default). Silently ignoring errors with an empty `catch` hides bugs. `throw new Error(\"…\")` raises your own errors for impossible situations.",
       "An error in one listener or one script file doesn’t stop the others: each event handler call and each `<script>` runs separately. That’s why a page can be half-working.",
       "Errors in **asynchronous** code (promises, `fetch`) appear as “Uncaught (in promise)”; handle them with `.catch()` or `try…catch` around `await`. In production, sites often collect errors with `window.addEventListener(\"error\", …)` and report them, and use **source maps** so minified code’s line numbers map back to the original files.",
       "Strict mode (automatic in modules and classes) turns some silent mistakes into errors, such as assigning to an undeclared variable.",

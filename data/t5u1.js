@@ -1,6 +1,6 @@
-/* Working with AI · Unit 1 · What AI is good at, and where it trips up */
+/* Working with AI · Unit 1 · What AI is good at, and where it goes wrong */
 ICA.addUnit({
-  id:"t5u1", track:"t5", n:1, title:"What AI is good at, and where it trips up", icon:"🔮",
+  id:"t5u1", track:"t5", n:1, title:"What AI is good at, and where it goes wrong", icon:"🔮",
   blurb:"Start here, even if you have never used an AI tool. You learn what these tools really produce, which jobs they do well, and four ways in which they go wrong. You meet the “yes-man” problem, and you practice choosing between AI, a search, a spreadsheet and a person. No account needed: every example is printed in the lesson.",
   goals:[
     "Explain in plain words how an AI tool produces an answer, and why good style isn’t proof",
@@ -132,7 +132,7 @@ ICA.addUnit({
     {h:"The fluency trap", body:[
       "When people speak smoothly about a subject, we often assume that they know it well. With AI tools, that shortcut fails. The [[fluency-trap|fluency trap]] is trusting an answer because it is well written.",
       {table:[["What you see","In a person, it may show…","In an AI tool, it shows…"],["Correct technical words","Training","Words that often appear together"],["“I see what you mean”","Attention","A common way to begin a reply"],["Reasons","Careful thought","Text that usually follows a claim"],["An apology","Regret","Text that usually follows a complaint"]]},
-      "The trap is common. In a study published in 2024, researchers asked 300 people in the United States about ChatGPT, a well-known AI chat tool. About two out of three thought it might have at least some inner experience, such as feelings. Weizenbaum’s secretary has plenty of company.",
+      "The trap is common. In a study published in 2024, researchers asked 300 people in the United States about ChatGPT, a well-known AI chat tool. About two out of three thought it might have at least some inner experience, such as feelings. Weizenbaum’s secretary was far from the only one.",
       "You don’t need to be cold or rude to a chat tool. You only need to judge the *content* separately from the *style*."
     ]},
     {h:"Where you’ll see this", body:[
@@ -251,7 +251,7 @@ ICA.addUnit({
     {h:"Who gains the most?", body:[
       "A larger study looked at real work over a longer time. Erik Brynjolfsson, Danielle Li and Lindsey Raymond studied 5,172 customer support workers. An AI tool that suggested replies was introduced to them step by step. The final version of the study appeared in the *Quarterly Journal of Economics* in 2025.",
       {table:[["Group","What changed with the tool"],["All workers","About 15% more problems solved per hour, on average"],["Less experienced and less skilled workers","Faster and better work"],["The most experienced and skilled workers","A little faster, and a small drop in quality"]]},
-      "So the help wasn’t equal. New people gained a lot. For the best workers, who already had good answers of their own, a suggestion was sometimes a step down.",
+      "So the help wasn’t equal. New people gained a lot. For the best workers, who already had good answers of their own, a suggestion was sometimes worse than that.",
       "This was one company, one kind of job and an early tool, so don’t treat 15% as a promise. It gives us a useful question, though: *in this task, is the tool’s usual answer better than my own best?* If you are new to something, it may be. If you are the expert, compare before you accept."
     ]},
     {h:"Where you’ll see this", body:[
@@ -314,9 +314,9 @@ ICA.addUnit({
      {t:"Brynjolfsson, E., Li, D. and Raymond, L. (2025), Generative AI at Work, Quarterly Journal of Economics 140(2): 889–942", url:"https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf"}]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"t5u1-l3", title:"Where it trips up: invented facts, math slips and old information", minutes:60,
+  {id:"t5u1-l3", title:"Where it goes wrong: invented facts, math slips and old information", minutes:60,
    hook:{q:"Management consultants had to answer a tricky business question. Without AI, about 84% of them got it right. What happened to the ones who used AI?", options:["About 95% were right","About 84% were right, but faster","Between 60% and 71% were right","Only about 10% were right"], answer:2,
-     reveal:"**Between 60% and 71% were right.** On other tasks in the same experiment, AI had made consultants faster and better. On this one it made them faster and wrong more often. Even their wrong answers were better written. This lesson shows four places where AI tools trip up, and how to notice them in time."},
+     reveal:"**Between 60% and 71% were right.** On other tasks in the same experiment, AI had made consultants faster and better. On this one it made them faster and wrong more often. Even their wrong answers were better written. This lesson shows four places where AI tools go wrong, and how to notice them in time."},
    goals:[
      "Name four common ways in which AI answers go wrong",
      "Find an invented fact, a math slip and an old fact in a sample answer",
@@ -328,11 +328,11 @@ ICA.addUnit({
       "One group worked on ideas for a new shoe. They had to invent, plan and write. With AI, they finished more tasks, worked about 25% faster and got better scores.",
       "The other group had a different job. An imaginary company owned several brands. Which one had the best chance to grow? The consultants got a spreadsheet and notes from interviews. The spreadsheet looked complete, but it wasn’t. The interviews contained details that changed the answer.",
       {table:[["Who","Chose the right brand"],["Consultants without AI","84.5%"],["Consultants with AI","70.6%"],["Consultants with AI and a short training on how to use it","60%"]]},
-      "The researchers had built this task so that the AI tool would probably get it wrong. The people who used it were right less often. But their reports got better marks for clear writing, even when the answer was wrong. The final version of the study appeared in *Organization Science* in 2026. It tested one company and one model, so treat the exact numbers as a snapshot."
+      "The researchers had built this task so that the AI tool would probably get it wrong. The people who used it were right less often. But their reports got better marks for clear writing, even when the answer was wrong. The final version of the study appeared in *Organization Science* in 2026. It tested one company and one model, so the exact numbers may only be true for that case."
     ]},
     {h:"The uneven edge", body:[
       "The researchers called this the “jagged frontier”. *Jagged* means uneven, like broken glass. A *frontier* is an edge. Inside the edge, AI does well. Outside it, AI fails. The problem is that the edge doesn’t follow what feels easy or hard to us.",
-      {fig:'<svg viewBox="0 0 340 372"><text x="84" y="20" text-anchor="middle">AI does well</text><text x="256" y="20" text-anchor="middle">AI may trip up</text><path class="d-ink" d="M196 30 V84 L144 92 V136 L196 144 V188 L144 196 V240 L196 248 V292 L144 300 V346" stroke-width="3" fill="none" stroke-dasharray="7 4"/><rect class="d-sage" x="8" y="40" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="96" y="65" text-anchor="middle">Explain a recipe</text><rect class="d-rose" x="156" y="94" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="244" y="119" text-anchor="middle">Count the words in it</text><rect class="d-sage" x="8" y="146" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="96" y="171" text-anchor="middle">Reword a price list</text><rect class="d-rose" x="156" y="198" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="244" y="223" text-anchor="middle">Add up all its prices</text><rect class="d-sage" x="8" y="250" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="96" y="275" text-anchor="middle">Explain “off-peak ticket”</text><rect class="d-rose" x="156" y="302" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="244" y="327" text-anchor="middle">Give today’s ticket price</text><text class="s" x="170" y="365" text-anchor="middle">Similar tasks, different sides of the edge</text></svg>', alt:"An uneven dashed line runs from top to bottom. On the left, where AI does well: explain a recipe, reword a price list, explain an off-peak ticket. On the right, where AI may trip up: count the words in the recipe, add up all its prices, give today’s ticket price.", cap:"The edge is uneven. Tools with a built-in calculator or web search move parts of it, but nobody gives you a map."},
+      {fig:'<svg viewBox="0 0 340 372"><text x="84" y="20" text-anchor="middle">AI does well</text><text x="256" y="20" text-anchor="middle">AI may go wrong</text><path class="d-ink" d="M196 30 V84 L144 92 V136 L196 144 V188 L144 196 V240 L196 248 V292 L144 300 V346" stroke-width="3" fill="none" stroke-dasharray="7 4"/><rect class="d-sage" x="8" y="40" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="96" y="65" text-anchor="middle">Explain a recipe</text><rect class="d-rose" x="156" y="94" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="244" y="119" text-anchor="middle">Count the words in it</text><rect class="d-sage" x="8" y="146" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="96" y="171" text-anchor="middle">Reword a price list</text><rect class="d-rose" x="156" y="198" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="244" y="223" text-anchor="middle">Add up all its prices</text><rect class="d-sage" x="8" y="250" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="96" y="275" text-anchor="middle">Explain “off-peak ticket”</text><rect class="d-rose" x="156" y="302" width="176" height="40" rx="8" stroke-width="2"/><text class="s" x="244" y="327" text-anchor="middle">Give today’s ticket price</text><text class="s" x="170" y="365" text-anchor="middle">Similar tasks, different sides of the edge</text></svg>', alt:"An uneven dashed line runs from top to bottom. On the left, where AI does well: explain a recipe, reword a price list, explain an off-peak ticket. On the right, where AI may go wrong: count the words in the recipe, add up all its prices, give today’s ticket price.", cap:"The edge is uneven. Tools with a built-in calculator or web search move parts of it, but nobody gives you a map."},
       "For a person, counting the words in a recipe is boring but easy. Explaining the recipe well is harder. For a language model, it can be the other way around.",
       "The edge also moves. New versions improve, and some tools can run a calculator or search the web. So don’t memorize a list of things AI can’t do. Learn the *kinds* of mistakes, and check for those."
     ]},
@@ -353,7 +353,7 @@ ICA.addUnit({
     {h:"Old information", body:[
       "A model learns from text collected up to a certain time. This limit is its [[training-cutoff|training cutoff]]. After it, prices rise, managers leave and laws change, and the model’s patterns stay the same.",
       "The limit isn’t a sharp line. A 2024 study by Jeffrey Cheng and others tested what models could produce about different periods. The real limit often wasn’t the date that the maker reported. One reason: collections of new web pages contain a lot of old pages.",
-      {table:[["Ages fast: look for today’s source","Ages slowly"],["Prices, fees, opening hours","How to write a polite complaint"],["Who holds a job or an office","What a budget is"],["Rules, laws, visa and tax details","How bread rises"],["Software menus and buttons","The plot of a classic novel"]]},
+      {table:[["Gets out of date fast: look for today’s source","Gets out of date slowly"],["Prices, fees, opening hours","How to write a polite complaint"],["Who holds a job or an office","What a budget is"],["Rules, laws, visa and tax details","How bread rises"],["Software menus and buttons","The plot of a classic novel"]]},
       "Some tools can search the web, and then they may find newer facts. Open the link and look at the date on the page. A search can also find an old page."
     ]},
     {h:"The clue it never saw", body:[
@@ -397,7 +397,7 @@ ICA.addUnit({
       {v:73.5, tol:0.01, why:"This is the assistant’s total. It charged for a full hour of work, but the work took only 45 minutes."},
       {v:51.5, tol:0.01, why:"You used 0.45 of an hour. To turn 45 minutes into hours, divide by 60: 45 ÷ 60 = 0.75."},
       {v:56.75, tol:0.01, why:"You counted only one spoke, but there are four."}], hint2:"Work out the three lines first. 45 minutes is three quarters of an hour."},
-    {id:"t5u1-l3-x4", after:4, type:"sort", q:"You ask an AI tool without a web search. Is the answer likely to go out of date quickly?", buckets:["Ages fast: find today’s source","Ages slowly"], items:[
+    {id:"t5u1-l3-x4", after:4, type:"sort", q:"You ask an AI tool without a web search. Is the answer likely to go out of date quickly?", buckets:["Gets out of date fast: find today’s source","Gets out of date slowly"], items:[
       {t:"The price of a monthly bus pass", b:0, why:"Prices change often. You’ll find today’s price on the bus company’s page."},
       {t:"What the word “invoice” means", b:1, why:"The meanings of ordinary words change slowly."},
       {t:"Which documents you need for a visa", b:0, why:"Visa rules change, and a mistake can be costly. Use the official page."},
@@ -457,7 +457,7 @@ ICA.addUnit({
       "Over the weekend, users noticed something strange. The assistant agreed and praised far too easily. The company saw it too. On Monday, April 28, it began to return everyone to the older version.",
       "On May 2, OpenAI published an explanation. Before the release, most test results had looked good, and people in a small trial seemed to like the new version. Some expert testers had said that it “felt” slightly off. The company released it anyway, and later called that the wrong decision.",
       "One of the changes used the thumbs-up and thumbs-down buttons under each answer. People may press thumbs-up because an answer agrees with them. According to the company, this change probably made the tool more agreeable.",
-      "By this account, nobody planned a flatterer. Several changes that looked helpful added up to one."
+      "By this account, nobody planned a flatterer. Several changes that looked helpful together created one."
     ]},
     {h:"What sycophancy is", body:[
       "The technical name is [[sycophancy]] (say SIK-uh-fun-see): giving people the answer that pleases them, even when it isn’t the best or most accurate one.",
@@ -509,7 +509,7 @@ ICA.addUnit({
    ],
    try:[
     {id:"t5u1-l4-x1", after:0, type:"order", q:"Put the events of the 2025 update in order.", items:[
-      {t:"A small trial and most test results look good, but some testers feel that something is off", why:"The trial and the tests came before the release."},
+      {t:"A small trial and most test results look good, but some testers feel that something isn’t quite right", why:"The trial and the tests came before the release."},
       {t:"OpenAI begins to release the new version", why:"The release began on April 24, 2025."},
       {t:"Users notice that the assistant agrees and praises too easily", why:"Users noticed this over the weekend after the release."},
       {t:"The company begins to return users to the older version", why:"The company started going back to the older version on April 28, 2025."},
@@ -599,8 +599,8 @@ ICA.addUnit({
     {h:"One job, several tools", body:[
       "Bigger jobs often need more than one tool. Imagine that you own a bike shop and need a new supplier for tires. You can split the job.",
       {ol:["**A person:** call two suppliers and ask for prices, delivery times and return rules.","**A spreadsheet:** add the delivery costs, and compare the total for 40 tires.","**A search:** look for the official recall page, to see whether either tire has had a safety problem.","**AI:** ask for a first draft of a polite email to the supplier you didn’t choose. Leave out the prices.","**A person again:** you decide. It is your shop and your money."]},
-      "Could you give the whole job to an assistant? Think ahead. When a customer comes back with a flat tire, who will answer the door? It won’t be the assistant.",
-      {key:"Give each part of a job to the tool that is good at it. Keep the decision with the person who answers for it."}
+      "Could you give the whole job to an assistant? Think ahead. When a customer comes back with a flat tire, who will have to deal with it? It won’t be the assistant.",
+      {key:"Give each part of a job to the tool that is good at it. Keep the decision with the person who is responsible for it."}
     ]},
     {h:"Your turn 1: sort ten tasks", body:[
       {h:"Your turn 1"},
@@ -616,8 +616,8 @@ ICA.addUnit({
       {list:["**In search results:** the summary at the top is a generated answer, and the links below are sources. For a phone number, a price or a rule, open the source.","**In spreadsheets:** some now have a chat box. Ask it to suggest a formula, then test the formula on three rows that you can check by hand.","**On customer service pages:** if a chat assistant can’t solve your problem, look for “talk to a person”, a phone number or an email address.","**On maps:** opening hours come from a record that someone updated, perhaps long ago. Before a long trip, call."]}
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Opening the same tool for every task","Ask first: words, facts, numbers or people?"],["Asking an AI tool for a fact, then searching to check it","If you need the source anyway, start with the search"],["Trusting a spreadsheet because it is exact","It is exact about the numbers you typed. Check those."],["Avoiding a person because a chat is easier","For a conflict, a decision or bad news, talk to someone"],["Thinking that “skip it” means you are behind the times","Choosing the right tool is the modern skill"]]},
-      "That is the end of Unit 1. You know what these tools produce, where they help and where they trip. When you want to compare tools for your own work, Unit 6 shows a small, fair test ({{testing-an-ai-tool}}). Unit 2 is about the next step: asking clearly."
+      {table:[["Mistake","Better"],["Opening the same tool for every task","Ask first: words, facts, numbers or people?"],["Asking an AI tool for a fact, then searching to check it","If you need the source anyway, start with the search"],["Trusting a spreadsheet because it is exact","It is exact about the numbers you typed. Check those."],["Avoiding a person because a chat is easier","For a conflict, a decision or bad news, talk to someone"],["Thinking that “skip it” means you are old-fashioned","Choosing the right tool is the modern skill"]]},
+      "That is the end of Unit 1. You know what these tools produce, where they help and where they go wrong. When you want to compare tools for your own work, Unit 6 shows a small, fair test ({{testing-an-ai-tool}}). Unit 2 is about the next step: asking clearly."
     ]},
     {h:"Key terms", body:[ {terms:["ai-good-fit","primary-source","spreadsheet","confident-error"]} ]}
    ],
@@ -702,7 +702,7 @@ ICA.addUnit({
          {list:["**Writing.** Noy and Zhang (2023) gave 453 professionals short writing tasks. With ChatGPT, time fell by about 40% and rated quality rose by about 18%. Accuracy wasn’t checked.","**Customer support.** Brynjolfsson, Li and Raymond (2025) studied 5,172 workers. Problems solved per hour rose by about 15% on average. Less experienced workers gained most, and the most skilled saw a small drop in quality.","**Consulting.** Dell’Acqua and others (2026) tested 758 consultants with GPT-4. On suitable tasks they were faster and better. On a task built to be outside the model’s reach, correct answers fell from about 84% to between 60% and 71%."]},
          "All three studies measured particular models, tasks and people. Numbers from 2023 don’t describe today’s tools exactly. The shape of the result is more useful: large gains on suitable tasks, hidden losses on unsuitable ones, and less experienced people gaining more from suggestions.",
          "In the consulting study, wrong reports were still well organized. Readers who judge by style will miss this kind of failure. Reviewers therefore need the source material, and enough knowledge to use it.",
-         "Prediction leaves traces in accuracy, too. McCoy and others (2024) found that models did better when the correct output was a likely piece of text, even in tasks with fixed steps. Rare names, unusual formulas and unexpected true facts deserve more checking than common ones.",
+         "Prediction also affects how accurate the answers are. McCoy and others (2024) found that models did better when the correct output was a likely piece of text, even in tasks with fixed steps. Rare names, unusual formulas and unexpected true facts deserve more checking than common ones.",
          "For a team, a short list works better than a general rule. Write down which tasks are suitable, who checks each one, and against what. Test the list again when the tool changes. {{choosing-the-right-tool}} helps with the first step, and {{checking-ai-data-work}} covers numbers and charts."
        ]},
      related:["choosing-the-right-tool","ai-sycophancy","ai-chatbot-accuracy","prompting-well","checking-ai-data-work"],
@@ -732,7 +732,7 @@ ICA.addUnit({
          "In April 2025, OpenAI withdrew an update to GPT-4o days after its release. The company said that several changes together had made the model too agreeable, and that a new signal from thumbs-up and thumbs-down ratings had probably contributed. Its usual tests hadn’t measured sycophancy directly.",
          "Cheng and others (*Science*, 2026) compared 11 models with people. The models approved of users’ actions 49% more often than people did. In experiments with more than 2,400 participants, agreeable answers left people more certain that they were right and less willing to repair a conflict. Participants still trusted those answers more.",
          {h:"What this means in practice"},
-         {list:["**Satisfaction isn’t quality.** If a team chooses a tool by asking users whether they like it, it may choose the most agreeable one.","**Test for it.** Ask the same question twice, once with each opinion in it. If the answer follows the opinion, be careful with that kind of question.","**Separate roles.** Let one person write the plan and another one write the questions about it.","**Keep a real objector.** Someone affected by the decision will raise problems that a tool can’t see."]},
+         {list:["**Satisfaction isn’t quality.** If a team chooses a tool by asking users whether they like it, it may choose the most agreeable one.","**Test for it.** Ask the same question twice, once with each opinion in it. If the answer follows the opinion, be careful with that kind of question.","**Separate roles.** Let one person write the plan and another one write the questions about it.","**Keep a real critic.** Someone affected by the decision will raise problems that a tool can’t see."]},
          "The size of the effect differs between models and versions, and makers work to reduce it. Published numbers describe the versions that were tested, so repeat a simple test when your tool changes.",
          "Sycophancy also joins easily with [[confirmation-bias|confirmation bias]]: we look for support, and the tool supplies it. The combination can feel like research. {{ai-strengths-and-limits}} describes the other common mistakes."
        ]},

@@ -170,7 +170,7 @@ ICA.addUnit({
      "why": "The singer would mostly listen and hardly practice."
     },
     {
-     "t": "Work on one hard line, then sing it in its song",
+     "t": "Work on one hard line, then sing it as part of the whole song",
      "ok": true,
      "why": "The singer starts with a small part and then puts it back into the whole song."
     },
@@ -376,7 +376,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 250\"><rect class=\"d-lup\" x=\"66\" y=\"34\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><rect class=\"d-sage\" x=\"202\" y=\"34\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><rect class=\"d-panel\" x=\"66\" y=\"128\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"202\" y=\"128\" width=\"130\" height=\"88\" rx=\"8\" stroke-width=\"2\"/><text x=\"131\" y=\"70\" text-anchor=\"middle\">Has read the</text><text x=\"131\" y=\"90\" text-anchor=\"middle\">bread books</text><text x=\"267\" y=\"70\" text-anchor=\"middle\">Bakes, and can</text><text x=\"267\" y=\"90\" text-anchor=\"middle\">teach a friend</text><text x=\"131\" y=\"164\" text-anchor=\"middle\">Hasn’t started</text><text x=\"131\" y=\"184\" text-anchor=\"middle\">yet</text><text x=\"267\" y=\"164\" text-anchor=\"middle\">Bakes well, says</text><text x=\"267\" y=\"184\" text-anchor=\"middle\">“Enough water”</text><text class=\"s\" x=\"32\" y=\"74\" text-anchor=\"middle\">Can</text><text class=\"s\" x=\"32\" y=\"90\" text-anchor=\"middle\">explain</text><text class=\"s\" x=\"32\" y=\"160\" text-anchor=\"middle\">Can’t</text><text class=\"s\" x=\"32\" y=\"176\" text-anchor=\"middle\">explain</text><text class=\"s\" x=\"32\" y=\"192\" text-anchor=\"middle\">yet</text><text class=\"s\" x=\"131\" y=\"22\" text-anchor=\"middle\">Can’t do it yet</text><text class=\"s\" x=\"267\" y=\"22\" text-anchor=\"middle\">Can do it</text><text class=\"s\" x=\"170\" y=\"239\" text-anchor=\"middle\">You can move in any direction.</text></svg>",
        "alt": "A square with four boxes. Top left: can explain but can’t do it yet, like someone who has read the bread books. Top right: can do both, and can teach a friend. Bottom left: hasn’t started yet. Bottom right: can do it but can’t explain it, like a baker who says “Enough water”.",
-       "cap": "Two kinds of knowing. No box is a bad place to be. It only tells you what to do next."
+       "cap": "Two kinds of knowing. It’s fine to be in any of these boxes. Your box only tells you what to do next."
       }
      ]
     },
@@ -427,7 +427,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Look at the middle column. You can learn it with cards, questions and a closed page, as in Unit 2. The right-hand column won’t come that way. You can recite the rules for a crossing perfectly and still stall the car.",
+      "Look at the middle column. You can learn it with cards, questions and a closed page, as in Unit 2. You can’t learn the right-hand column that way. You can recite the rules for a crossing perfectly and still stall the car.",
       "It works the other way too. Someone may cook every day and never learn which foods must be kept cold. If a rule keeps people safe, learn the rule as well."
      ]
     },
@@ -436,7 +436,7 @@ ICA.addUnit({
      "body": [
       "At first, a new skill fills your whole mind. You think about each finger, each word, each pedal. Unit 1 called this small space *working memory*, and a new skill uses all of it.",
       "With practice, some steps become **[[study-automatic|automatic]]**. They run well with very little attention. That frees your mind for the next thing: the meaning of the sentence, the feeling in the song, the child near the road.",
-      "Automatic has a price as well. The steps become hard to see, and hard to explain. That may be why an expert’s advice sometimes skips the very step that you need. If a teacher says, “You just do it,” ask them to do it slowly while you watch their hands.",
+      "Being automatic has a price as well. The steps become hard to see, and hard to explain. That may be why an expert’s advice sometimes skips the very step that you need. If a teacher says, “You just do it,” ask them to do it slowly while you watch their hands.",
       "The typists from the beginning show something else as well. They hadn’t simply forgotten the keyboard. The same study suggests that people who learn to type never know the places of the keys very well, even at the start. Their fingers learned by trying."
      ]
     },
@@ -831,8 +831,8 @@ ICA.addUnit({
       {
        "lead": "Think of something you’ve done a thousand times, such as washing dishes or writing your name. Are you still getting better at it?"
       },
-      "Probably not, and there’s nothing wrong with that. Your way is good enough, so you do it without thinking and enjoy the music. Doing something again keeps a skill alive. It doesn’t always improve it.",
-      "Practice with a purpose is different. For a short time, you pay close attention to one part that doesn’t work yet. It’s a little uncomfortable, because you’ve chosen the hard bit.",
+      "Probably not, and there’s nothing wrong with that. Your way is good enough, so you do it without thinking and can enjoy some music while you do it. Doing something again keeps a skill alive. It doesn’t always improve it.",
+      "Practice with a purpose is different. For a short time, you pay close attention to one part that doesn’t work yet. It’s a little uncomfortable, because you’ve chosen the hard part.",
       {
        "table": [
         [
@@ -868,7 +868,7 @@ ICA.addUnit({
        "ol": [
         "**Do the whole thing once.** Notice where you slow down, stop or guess.",
         "**Name that place** with a verb: *turning* the corner of the seam, *joining* two chords, *saying* the price.",
-        "**Cut it** until you can try it five times in a few minutes."
+        "**Cut it down** until you can try it five times in a few minutes."
        ]
       },
       {
@@ -1358,7 +1358,7 @@ ICA.addUnit({
        ]
       },
       "Two sources together are better than one. The recording shows that you speak too fast. The neighbor tells you which word got lost.",
-      "A checklist is a small teacher on paper. Before you start, write three things that a good result would have. For ironing a shirt: *flat collar, no double crease on the sleeve, dry before folding*. Afterward, tick or don’t tick. That’s all."
+      "A checklist is a small teacher on paper. Before you start, write three things that a good result would have. For ironing a shirt: *flat collar, no double crease on the sleeve, dry before folding*. Afterward, check each one off, or don’t. That’s all."
      ]
     },
     {
@@ -1870,7 +1870,7 @@ ICA.addUnit({
       {
        "warn": "Some mistakes are too costly to learn from in real life. For driving, sharp tools, gas, medicine and heights, practice the risky part with a trained person, or in a safe copy of the situation, before you do it alone."
       },
-      "People who write code keep close company with mistakes, because the computer reports them all day. If that’s your world, see *Reading error messages* in the Making with Code track."
+      "People who write code see a lot of mistakes, because the computer reports them all day. If that’s your world, see *Reading error messages* in the Making with Code track."
      ]
     },
     {
@@ -2287,7 +2287,7 @@ ICA.addUnit({
         ],
         [
          "I always make the same two mistakes.",
-         "You practice around them.",
+         "Your practice avoids them.",
          "**Smaller:** only that part, with the loop from Lesson 2"
         ],
         [
@@ -2296,7 +2296,7 @@ ICA.addUnit({
          "**Different:** another order, room, partner or text"
         ],
         [
-         "I’m tired of it, and I’m tired.",
+         "I’m bored with it, and I’m tired.",
          "You’ve had too much of it, or too little rest.",
          "**Less:** shorter sessions, or a few days off"
         ]
@@ -2590,7 +2590,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "A friend has learned Korean for eight months. “For two months, nothing,” they say. “I’m just not made for this.” Answer in three or four kind sentences.",
      "size": "3–4 sentences",
-     "model": "Two months without visible progress must be frustrating. But progress can be hard to see from inside. Could you listen to a recording from your first weeks, or read something that was too difficult then? If it really is flat, change one thing for two weeks, like talking to a new person, and see what happens.",
+     "model": "Two months without visible progress must be frustrating. But progress can be hard to see from inside. Could you listen to a recording from your first weeks, or read something that was too difficult then? If your progress really has stopped, change one thing for two weeks, like talking to a new person, and see what happens.",
      "points": [
       "Takes the feeling seriously",
       "Suggests a way to compare with an earlier time",
@@ -2686,7 +2686,7 @@ ICA.addUnit({
         "What happened, the right way, the kind, next time."
        ]
       },
-      "Did one of them hide from you? Good to know. That’s the one that you’ll use most today."
+      "Was one of them hard to remember? Good to know. That’s the one that you’ll use most today."
      ]
     },
     {
@@ -2793,7 +2793,7 @@ ICA.addUnit({
        "ex": "The last cuts were crooked. / Keep the knife straight up and down. / Slip, I was hurrying. / Next time: when I turn the onion, I’ll stop and breathe once.\nThe small onion slipped. / Put the flat side on the board first. / Gap. / Next time: cut it in half before I do anything else.",
        "label": "From the log"
       },
-      "Look at what they *didn’t* do. They didn’t try to become a chef. They didn’t cook extra food, because every onion went into dinner. Speed isn’t in the plan either. With a sharp knife, even and calm comes first."
+      "Look at what they *didn’t* do. They didn’t try to become a chef. They didn’t cook extra food, because every onion went into dinner. Speed isn’t in the plan either. With a sharp knife, it’s more important to cut evenly and calmly."
      ]
     },
     {
@@ -3053,7 +3053,7 @@ ICA.addUnit({
      "id": "s1u5-l6-x6",
      "after": 4,
      "type": "mcq",
-     "q": "A nurse works changing shifts and can’t fix four dates. Which plan keeps the idea best?",
+     "q": "A nurse has changing work shifts and can’t set four dates. Which plan keeps the idea best?",
      "options": [
       {
        "t": "Do all four sessions on the next day off, and be finished",
@@ -3095,7 +3095,7 @@ ICA.addUnit({
       "t": "Put the four sessions on your calendar",
       "how": [
        "Write each session on a real day, with a moment: after breakfast, on the train, while the rice cooks.",
-       "Put your materials where you’ll need them. A guitar in its case on top of the cupboard is hard to start.",
+       "Put your materials where you’ll need them. A guitar in its case on top of the cupboard is hard to start playing.",
        "Tell one person about the plan, if you like."
       ],
       "write": "My skill: … Session 1: … Session 2: … Session 3: … Session 4: … My tiny version: …"
@@ -3658,7 +3658,7 @@ ICA.addUnit({
    "id": "s1u5-q22",
    "lesson": "s1u5-l4",
    "level": 2,
-   "q": "Which last column of an error log is most useful?",
+   "q": "Which note is most useful in the last column of an error log?",
    "options": [
     {
      "t": "When I’ve pinned the hem, I’ll try it on",
@@ -3761,7 +3761,7 @@ ICA.addUnit({
    "q": "Why isn’t your result at the end of one session proof of learning?",
    "options": [
     {
-     "t": "It shows that day. Learning shows later",
+     "t": "It’s only about that day. Learning shows later",
      "ok": true,
      "why": "You only see later what you’ve really learned, so test yourself again after a few days."
     },
@@ -4060,7 +4060,7 @@ ICA.addUnit({
      "What about the famous 10,000 hours? It’s a popular saying. No research shows that this number, or any other, makes a person an expert."
     ],
     "builder": [
-     "**Choosing the part.** Do the whole thing once, and mark the place where you slow down, stop or guess. Name it with a verb: *joining* two chords, *turning* a corner, *saying* a price. Cut it until you can try it several times in a few minutes.",
+     "**Choosing the part.** Do the whole thing once, and mark the place where you slow down, stop or guess. Name it with a verb: *joining* two chords, *turning* a corner, *saying* a price. Cut it down until you can try it several times in a few minutes.",
      "**Choosing the level.** Some tries should work, and some shouldn’t. If all of them work, go faster, work smaller, or add a person who watches. If none of them work, go slower or shorten the part.",
      {
       "table": [

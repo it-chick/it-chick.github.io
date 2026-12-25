@@ -37,12 +37,12 @@ ICA.addUnit({
     {h:"Two meanings of “argument”", body:[
       {lead:"In everyday English, “We had an argument” usually means a fight. In this unit, an argument means something else."},
       "An **argument** in this unit is a claim with reasons: “We should move the meeting to Tuesday, because three people are away on Mondays.” A discussion is full of arguments in this sense. People give reasons, test them and look for the better answer.",
-      "A **quarrel** is a fight with words. The goal is to win, to hurt or to let off steam. Reasons don’t matter much, and the question gets lost.",
+      "A **quarrel** is a fight with words. The goal is to win, to hurt or to let out anger. Reasons don’t matter much, and the question gets lost.",
       {table:[["","Argument","Quarrel"],["Main goal","Find the better answer","Win, or hit back"],["What people attack","Reasons and evidence","The other person"],["What people ask","“Why do you think so?”","“Why are you always like this?”"],["How it ends","A clearer view, even if people still disagree","Someone feels hurt, and nothing is decided"]]}
     ]},
     {h:"Six kinds of dialogue", body:[
       "The philosophers Douglas Walton and Erik Krabbe (1995) described six main kinds of dialogue. Each has a different goal. Three are useful here:",
-      {list:["A [[persuasion-dialogue|persuasion dialogue]] starts with a difference of opinion. Each side tries to show that its view is better, and the shared goal is to settle the difference with reasons.","A **deliberation** starts with a practical problem: “What should we do?” The goal is a decision that people can act on.","An [[eristic-dialogue|eristic dialogue]], or quarrel, starts with conflict too. In Walton’s later description, each person’s goal is to hit out at the other. At best, it lets out feelings and shows that there is a deeper conflict."]},
+      {list:["A [[persuasion-dialogue|persuasion dialogue]] starts with a difference of opinion. Each side tries to show that its view is better, and the shared goal is to settle the difference with reasons.","A **deliberation** starts with a practical problem: “What should we do?” The goal is a decision that people can act on.","An [[eristic-dialogue|eristic dialogue]], or quarrel, starts with conflict too. In Walton’s later description, each person’s goal is to attack the other. At best, it lets out feelings and shows that there is a deeper conflict."]},
       "The other three are inquiry (proving or disproving an idea), information-seeking (asking for facts) and negotiation (making a deal). Real conversations often move from one kind to another. Trouble starts when a persuasion dialogue slides into a quarrel and nobody notices.",
       {tip:"A quarrel can still tell you something useful: there is a deeper problem. But it rarely solves the problem that started it."}
     ]},
@@ -55,7 +55,7 @@ ICA.addUnit({
     {h:"Signs of a quarrel", body:[
       "A discussion doesn’t become a quarrel all at once. Listen for these signs, in other people and in yourself:",
       {list:["**Labels for the person:** “That’s such a lazy idea.” “You’re being ridiculous.”","**“Always” and “never”:** “You never listen.” “You always do this.”","**Old cases:** “And another thing: last year you…”","**Scorekeeping:** “Ha, so you admit it!”","**No questions:** nobody asks “Why do you think so?” any more.","**Louder and faster:** people talk over each other, and the pauses disappear."]},
-      "Unit 7 (“Difficult conversations”) covers what to do when feelings run high. This unit stays with the argument itself: how to keep the talk about the question."
+      "Unit 7 (“Difficult conversations”) covers what to do when feelings are strong. This unit stays with the argument itself: how to keep the talk about the question."
     ]},
     {h:"Your turn 1: argument or quarrel?", body:[
       {h:"Your turn 1"},
@@ -192,7 +192,7 @@ ICA.addUnit({
       "The [[warrant]] is the general idea that lets you move from the grounds to the claim. In the Kenji example, the warrant is “People who travel by train are delayed by a train strike.”",
       "Warrants are usually not said out loud. Saying everything would make speech slow and strange: nobody says, “Being fast is good in a sport. Hockey is fast. Therefore hockey is good.” The ancient Greeks had a word for an argument with an unstated part: an [[enthymeme]]. The listener fills in the missing piece.",
       "Rose points out a risk in this. When listeners fill in the warrant themselves, they often don’t notice it, so they don’t question it. That makes hidden warrants powerful, and sometimes misleading.",
-      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="a11w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-soft" x="8" y="10" width="140" height="58" rx="10" stroke-width="2"/><text x="78" y="34" text-anchor="middle">Grounds</text><text class="s" x="78" y="54" text-anchor="middle">born in Bermuda</text><rect class="d-sage" x="192" y="10" width="140" height="58" rx="10" stroke-width="2"/><text x="262" y="34" text-anchor="middle">Claim</text><text class="s" x="262" y="54" text-anchor="middle">a British subject</text><path class="d-ink" d="M148 39 L190 39" stroke-width="2" fill="none" marker-end="url(#a11w)"/><text class="s" x="170" y="88" text-anchor="middle">so, presumably</text><path class="d-ink" d="M170 96 L170 120" stroke-width="2" fill="none" stroke-dasharray="4 4"/><rect class="d-gold" x="60" y="122" width="220" height="58" rx="10" stroke-width="2"/><text x="170" y="146" text-anchor="middle">Warrant (since…)</text><text class="s" x="170" y="166" text-anchor="middle">born there → usually British</text><path class="d-ink" d="M170 180 L170 210" stroke-width="2" fill="none"/><rect class="d-panel" x="60" y="212" width="220" height="40" rx="10" stroke-width="2"/><text x="170" y="237" text-anchor="middle">Backing: nationality laws</text><rect class="d-rose" x="192" y="262" width="140" height="34" rx="10" stroke-width="2"/><text x="262" y="284" text-anchor="middle">Unless…</text><path class="d-ink" d="M300 262 L300 70" stroke-width="2" fill="none" stroke-dasharray="4 4"/></svg>', alt:"A diagram of Toulmin’s model. Grounds, born in Bermuda, has an arrow to the claim, a British subject, labeled so, presumably. A dashed line from the arrow goes down to the warrant, born there means usually British, which rests on the backing, nationality laws. A box labeled unless is linked to the claim by a dashed line.", cap:"The warrant holds up the step from grounds to claim. The backing holds up the warrant. The “unless” names when the claim fails."}
+      {fig:'<svg viewBox="0 0 340 300"><defs><marker id="a11w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-soft" x="8" y="10" width="140" height="58" rx="10" stroke-width="2"/><text x="78" y="34" text-anchor="middle">Grounds</text><text class="s" x="78" y="54" text-anchor="middle">born in Bermuda</text><rect class="d-sage" x="192" y="10" width="140" height="58" rx="10" stroke-width="2"/><text x="262" y="34" text-anchor="middle">Claim</text><text class="s" x="262" y="54" text-anchor="middle">a British subject</text><path class="d-ink" d="M148 39 L190 39" stroke-width="2" fill="none" marker-end="url(#a11w)"/><text class="s" x="170" y="88" text-anchor="middle">so, presumably</text><path class="d-ink" d="M170 96 L170 120" stroke-width="2" fill="none" stroke-dasharray="4 4"/><rect class="d-gold" x="60" y="122" width="220" height="58" rx="10" stroke-width="2"/><text x="170" y="146" text-anchor="middle">Warrant (since…)</text><text class="s" x="170" y="166" text-anchor="middle">born there → usually British</text><path class="d-ink" d="M170 180 L170 210" stroke-width="2" fill="none"/><rect class="d-panel" x="60" y="212" width="220" height="40" rx="10" stroke-width="2"/><text x="170" y="237" text-anchor="middle">Backing: nationality laws</text><rect class="d-rose" x="192" y="262" width="140" height="34" rx="10" stroke-width="2"/><text x="262" y="284" text-anchor="middle">Unless…</text><path class="d-ink" d="M300 262 L300 70" stroke-width="2" fill="none" stroke-dasharray="4 4"/></svg>', alt:"A diagram of Toulmin’s model. Grounds, born in Bermuda, has an arrow to the claim, a British subject, labeled so, presumably. A dashed line from the arrow goes down to the warrant, born there means usually British, which rests on the backing, nationality laws. A box labeled unless is linked to the claim by a dashed line.", cap:"The warrant supports the step from grounds to claim. The backing supports the warrant. The “unless” names when the claim fails."}
     ]},
     {h:"Same facts, different warrants", body:[
       {lead:"Many disagreements are not about facts at all. They are about warrants."},
@@ -213,8 +213,8 @@ ICA.addUnit({
       "Now look at each warrant and ask: is it always true? Experience doesn’t always mean skill. An empty restaurant may be new, or it may be 3 p.m. Price and quality are often not linked. Once a warrant is said out loud, it is much easier to question."
     ]},
     {h:"Qualifier, backing and “unless” in speech", body:[
-      "The other three parts make an argument more honest and harder to knock down.",
-      {list:["A [[qualifier]] says how sure you are, or where the claim holds: “probably”, “in most cases”, “for a team of our size”. “Everyone hates long meetings” falls with one person who likes them. “Most of our team finds the Monday meeting too long” is much harder to disprove.","[[backing|Backing]] supports the warrant when listeners may not accept it: “We’ve used this rule for all our opening hours for two years.”","Toulmin’s **rebuttal** names the conditions in which the claim would not hold: “unless the early customers are regulars who would stop coming on other days too.”"]},
+      "The other three parts make an argument more honest and harder to disprove.",
+      {list:["A [[qualifier]] says how sure you are, or where the claim holds: “probably”, “in most cases”, “for a team of our size”. “Everyone hates long meetings” is proven wrong by one person who likes them. “Most of our team finds the Monday meeting too long” is much harder to disprove.","[[backing|Backing]] supports the warrant when listeners may not accept it: “We’ve used this rule for all our opening hours for two years.”","Toulmin’s **rebuttal** names the conditions in which the claim would not hold: “unless the early customers are regulars who would stop coming on other days too.”"]},
       "Today, many textbooks also use the word [[rebuttal]] for your answer to the other side’s argument. Lesson 9 covers that kind of rebuttal.",
       {warn:"A qualifier is not weakness. A claim that is as strong as your evidence, and no stronger, is easier for listeners to accept."}
     ]},
@@ -246,7 +246,7 @@ ICA.addUnit({
       "Play it back. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“I think we should probably keep meeting every month. On average, nine of us come, which is a healthy group, and the meetings only fizzle out when we drop below six. That matters because, for me, a club like ours works best when we meet often enough to stay in touch. Some people joined mainly for the regular evening out, and every six weeks feels like a long gap. I know eight of you said you don’t finish the book in four weeks. So I’d say: unless most of you would actually stop coming because of that, monthly is better. I’m assuming that staying connected matters more than finishing every book. Is that fair for most of you?”", label:"Model answer (about 60 seconds, monthly side)"},
+      {ex:"“I think we should probably keep meeting every month. On average, nine of us come, which is a healthy group, and the meetings only end early when we drop below six. That matters because, for me, a club like ours works best when we meet often enough to stay in touch. Some people joined mainly for the regular evening out, and every six weeks feels like a long gap. I know eight of you said you don’t finish the book in four weeks. So I’d say: unless most of you would actually stop coming because of that, monthly is better. I’m assuming that staying connected matters more than finishing every book. Is that fair for most of you?”", label:"Model answer (about 60 seconds, monthly side)"},
       "Your side and your words may be different. Check that a listener could hear the warrant, as well as the claim and the facts."
     ]},
     {h:"Common mistakes", body:[
@@ -333,7 +333,7 @@ ICA.addUnit({
       {table:[["Fallacy","How it often sounds","The problem"],["[[straw-man|Straw man]]","“So you’re saying we should just…”","Attacks an extreme version of the view, not the real one"],["[[ad-hominem|Ad hominem]] (attack on the person)","“Well, you would say that.” “Who are you to talk?”","Attacks the speaker instead of the point"],["[[red-herring|Red herring]]","“But what about…?” (another topic)","Changes the subject to avoid the question"],["[[bandwagon-fallacy|Bandwagon]]","“Everyone’s doing it.”","Popular is not the same as right"],["[[appeal-to-tradition|Appeal to tradition]]","“We’ve always done it this way.”","Old is not the same as good, or bad"]]},
       "“What about…?” is sometimes called whataboutism when it answers a criticism with a different criticism (“What about your team’s mistakes?”). The other mistake may be real, but it doesn’t answer the first point."
     ]},
-    {h:"Five that bend cause and choice", body:[
+    {h:"Five about cause and choice", body:[
       "These five make the link between reasons and claim look stronger than it is.",
       {table:[["Fallacy","How it often sounds","The problem"],["[[false-dilemma|False dilemma]] (either-or)","“Either we do this, or we lose everything.”","Hides the other options"],["[[slippery-slope|Slippery slope]]","“If we allow this, next they’ll…”","Assumes a chain of bad steps with no evidence for each one"],["[[post-hoc-fallacy|False cause (post hoc)]]","“Since the new manager came, sales fell.”","After is not the same as because"],["[[hasty-generalization|Hasty generalization]]","“My cousin tried it, and it didn’t work.”","One or two cases are taken as the rule"],["Misused authority","“A famous actor says this diet works.”","The person is not an expert on this question"]]},
       "Misused authority is the one with no short name here. Lesson 4 shows how to test any appeal to an expert with six questions."
@@ -341,7 +341,7 @@ ICA.addUnit({
     {h:"Not every case is a fallacy", body:[
       {lead:"A fallacy is a matter of degree, not a yes-or-no label."},
       "Rose warns that there is no clear dividing line between a good argument and a fallacy. The same words can be reasonable in one case and a fallacy in another:",
-      {list:["**A slope can be real.** “If we skip the safety check once, people will start skipping it.” This is reasonable if there is evidence that each step is likely.","**Experts can be right to cite.** Quoting a doctor about medicine is not a fallacy. Quoting a doctor about tax law may be.","**Character can matter.** If someone has lied about this exact topic before, their trustworthiness is a fair question. Attacking their clothes or accent is not.","**Examples help.** “My cousin tried it” is a fine example. It becomes a fallacy only when it is used as proof of a general rule."]},
+      {list:["**A slippery slope can be real.** “If we skip the safety check once, people will start skipping it.” This is reasonable if there is evidence that each step is likely.","**Experts can be right to cite.** Quoting a doctor about medicine is not a fallacy. Quoting a doctor about tax law may be.","**Character can matter.** If someone has lied about this exact topic before, their trustworthiness is a fair question. Attacking their clothes or accent is not.","**Examples help.** “My cousin tried it” is a fine example. It becomes a fallacy only when it is used as proof of a general rule."]},
       "There is also a trap on the other side: the [[fallacy-fallacy]]. An argument with a fallacy in it can still have a true conclusion. If someone argues badly for vaccination, vaccination doesn’t become a bad idea. Only the argument is weak."
     ]},
     {h:"Your turn 1: name the fallacy", body:[
@@ -353,7 +353,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
       {ol:["Slippery slope: a chain of steps, with no evidence that each one will happen.","False dilemma: there are options between a complete ban and no rule.","Ad hominem: it attacks the speaker’s phone, not the reason for the ban.","Hasty generalization or false cause (either answer is fine): it rests on one school, and the grades may have risen for other reasons.","None: it reports evidence carefully, adds a qualifier (“may depend”) and invites the group to check.","Bandwagon: what nearby schools do is not, by itself, a reason."]},
-      "Notice that the same topic produced five different fallacies. Fallacies come from heat and haste, not from one side."
+      "Notice that the same topic produced five different fallacies. People use fallacies when they’re upset or in a hurry, on both sides."
     ]},
     {h:"Answer with a question, not a label", body:[
       {lead:"Saying “That’s a straw man!” in a meeting usually makes things worse."},
@@ -361,7 +361,7 @@ ICA.addUnit({
       {table:[["When you hear…","Try asking…"],["A straw man","“That’s not quite what I said. Can I put it another way?”"],["An attack on the person","“Maybe. But is the point itself right or wrong?”"],["“What about…?”","“That’s worth discussing too. Can we finish this one first?”"],["Either-or","“Are those the only two options?”"],["A slippery slope","“What makes the next step likely?”"],["“Everyone’s doing it”","“It’s popular, yes. Is it right for us?”"],["“We’ve always done it”","“What did the old way do well? Has anything changed?”"],["“Since X, Y happened”","“Could something else explain it?”"],["One example as proof","“How many cases is that based on?”"],["A famous name","“Is that person an expert on this?”"]]}
     ]},
     {h:"Why questions work better", body:[
-      "A question gives the other person a way to fix the argument without losing face. “Are those the only two options?” lets them say, “Well, no, we could also…”. A label (“false dilemma!”) makes them defend themselves instead.",
+      "A question gives the other person a way to fix the argument without feeling embarrassed. “Are those the only two options?” lets them say, “Well, no, we could also…”. A label (“false dilemma!”) makes them defend themselves instead.",
       {fig:'<svg viewBox="0 0 340 236"><defs><marker id="a11f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-soft" x="70" y="8" width="200" height="44" rx="10" stroke-width="2"/><text x="170" y="35" text-anchor="middle">“Either we… or…”</text><path class="d-ink" d="M130 52 L80 88" stroke-width="2" fill="none" marker-end="url(#a11f)"/><path class="d-ink" d="M210 52 L260 88" stroke-width="2" fill="none" marker-end="url(#a11f)"/><rect class="d-rose" x="8" y="90" width="156" height="52" rx="10" stroke-width="2"/><text x="86" y="112" text-anchor="middle">“False dilemma!”</text><text class="s" x="86" y="130" text-anchor="middle">a label</text><rect class="d-sage" x="176" y="90" width="156" height="52" rx="10" stroke-width="2"/><text x="254" y="112" text-anchor="middle">“Only two options?”</text><text class="s" x="254" y="130" text-anchor="middle">a question</text><path class="d-ink" d="M86 142 L86 172" stroke-width="2" fill="none" marker-end="url(#a11f)"/><path class="d-ink" d="M254 142 L254 172" stroke-width="2" fill="none" marker-end="url(#a11f)"/><rect class="d-panel" x="8" y="174" width="156" height="54" rx="10" stroke-width="2"/><text x="86" y="197" text-anchor="middle">They defend</text><text class="s" x="86" y="216" text-anchor="middle">the talk is about them</text><rect class="d-panel" x="176" y="174" width="156" height="54" rx="10" stroke-width="2"/><text x="254" y="197" text-anchor="middle">They add options</text><text class="s" x="254" y="216" text-anchor="middle">the talk goes on</text></svg>', alt:"An either-or statement leads to two replies. A label, false dilemma, leads to the other person defending themselves, and the talk becomes about them. A question, only two options, leads to them adding options, and the talk goes on.", cap:"The label and the question point at the same problem. Only the question lets the other person fix it."},
       {tip:"Use the name of a fallacy in your head, to notice it. Use a question out loud, to answer it."}
     ]},
@@ -395,7 +395,7 @@ ICA.addUnit({
       "Unit 10 (“Persuasion and rhetoric”) shows [[false-urgency|false urgency]], [[loaded-language|loaded language]] and other pressure tactics that persuaders use on purpose. Most fallacies in daily life are not on purpose. That is one more reason to answer them kindly."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Shouting the name of a fallacy","Ask a calm question that points at the problem"],["Calling every slope or expert a fallacy","Check whether each step, or the expertise, is real"],["Thinking a bad argument proves the opposite","The conclusion may still be true; only the argument is weak"],["Spotting fallacies only in others","Listen for “So you’re saying…” and “Either… or…” in your own speech"]]}
+      {table:[["Mistake","Better"],["Shouting the name of a fallacy","Ask a calm question that points at the problem"],["Calling every slippery slope or expert a fallacy","Check whether each step, or the expertise, is real"],["Thinking a bad argument proves the opposite","The conclusion may still be true; only the argument is weak"],["Spotting fallacies only in others","Listen for “So you’re saying…” and “Either… or…” in your own speech"]]}
     ]},
     {h:"Key words: changing the subject", body:[
       {terms:["logical-fallacy","straw-man","ad-hominem","red-herring","bandwagon-fallacy","appeal-to-tradition"]}
@@ -677,7 +677,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“I understand wanting it simpler; the festival is a lot of work. I see this one differently, though. Last year the family stalls raised about two thousand dollars for the fund, and the caterer would cost us fifteen hundred. That’s a big change for the budget. How do you see that part?\n\n(The organizer: ‘Look, I’ve decided. It’s simpler.’)\n\nI hear you, and I know it’s your call. I still think we’d lose money and something people love. Could we at least ask the families before it’s final?”", label:"Model answer (about 45 seconds)"},
+      {ex:"“I understand wanting it simpler; the festival is a lot of work. I see this one differently, though. Last year the family stalls raised about two thousand dollars for the fund, and the caterer would cost us fifteen hundred. That’s a big change for the budget. How do you see that part?\n\n(The organizer: ‘Look, I’ve decided. It’s simpler.’)\n\nI hear you, and I know it’s your decision. I still think we’d lose money and something people love. Could we at least ask the families before it’s final?”", label:"Model answer (about 45 seconds)"},
       "Your words will be different. Listen to the second part especially: did your voice stay calm? Did your view stay clear?"
     ]},
     {h:"Common mistakes", body:[
@@ -782,7 +782,7 @@ ICA.addUnit({
     ]},
     {h:"If you tend to stay quiet", body:[
       "Many people find it hard to come in, especially in a second language, a new group or a fast discussion. Some things that help:",
-      {list:["**Prepare one point before you arrive.** Write it as a short note.","**Speak early.** It is often easier before the discussion speeds up and positions harden.","**Start with a question.** It is a low-risk way in, and a good question is a real contribution.","**Use a short signal.** “Can I come in here?” is enough. You don’t need to wait for a perfect gap.","**If you are cut off,** say calmly: “Sorry, can I just finish this point?”"]},
+      {list:["**Prepare one point before you arrive.** Write it as a short note.","**Speak early.** It is often easier before the discussion speeds up and positions harden.","**Start with a question.** It is a low-risk way to start, and a good question is a real contribution.","**Use a short signal.** “Can I come in here?” is enough. You don’t need to wait for a perfect gap.","**If you are cut off,** say calmly: “Sorry, can I just finish this point?”"]},
       {tip:"A short, clear contribution in simple English is better than a perfect one that you never say."}
     ]},
     {h:"If you tend to speak a lot", body:[
@@ -1219,8 +1219,8 @@ ICA.addUnit({
       "Nikhil followed Rapoport’s rules (restate, agree, learned), then used the four steps, aimed at the evidence (the size of the saving) and weighed with “even if”."
     ]},
     {h:"Delivering a rebuttal", body:[
-      {list:["**Signpost the clash:** “Their first argument was about cost. I have two answers.”","**Number your answers:** listeners can count them and remember them.","**Answer their strongest point first,** not the easiest one.","**Take notes in two columns** while they speak: their point on the left, your answer on the right. Many debaters do this.","**Keep your voice calm.** A rebuttal is about the argument, not the speaker. Lesson 5’s polite and firm style applies here too."]},
-      {warn:"Answering the weakest point and ignoring the strongest one is a quiet straw man. Listeners notice."}
+      {list:["**Say which point you’re answering:** “Their first argument was about cost. I have two answers.”","**Number your answers:** listeners can count them and remember them.","**Answer their strongest point first,** not the easiest one.","**Take notes in two columns** while they speak: their point on the left, your answer on the right. Many debaters do this.","**Keep your voice calm.** A rebuttal is about the argument, not the speaker. Lesson 5’s polite and firm style applies here too."]},
+      {warn:"Answering the weakest point and ignoring the strongest one is a hidden kind of straw man. Listeners notice."}
     ]},
     {h:"Your turn 2: notes in two columns", body:[
       {h:"Your turn 2"},
@@ -1305,10 +1305,10 @@ ICA.addUnit({
   /* ===================== LESSON 10 · Changing your mind well ===================== */
   {id:"a1u11-l10", title:"Changing your mind well", minutes:60,
    hook:{q:"Many articles say that correcting a false belief often makes people believe it more strongly: the “backfire effect”. A 2019 report on five experiments with more than 10,000 people tested 52 issues. How many corrections backfired?", options:["Most of them","About half","None of them","Only the ones about politics"], answer:2,
-     reveal:"**None.** Thomas Wood and Ethan Porter found no corrections that triggered a backfire. Earlier studies had reported some cases, but the effect turned out to be much rarer than people thought. Evidence does move people, though often slowly. This lesson is about letting it move you, and saying so out loud without losing face."},
+     reveal:"**None.** Thomas Wood and Ethan Porter found no corrections that triggered a backfire. Earlier studies had reported some cases, but the effect turned out to be much rarer than people thought. Evidence does move people, though often slowly. This lesson is about letting it move you, and saying so out loud without feeling embarrassed."},
    goals:[
      "Explain what intellectual humility is, and what research has found about it",
-     "Correct the myth that facts usually make people dig in",
+     "Correct the myth that facts usually make people more stubborn",
      "Use “consider the opposite” and a confidence scale to update your views",
      "Say out loud that you have changed your mind, fully or partly, and help others do the same"
    ],
@@ -1330,7 +1330,7 @@ ICA.addUnit({
       "So it is fair to say: intellectual humility is linked with fairer judgment of arguments and more openness to other views, and there is some early evidence that it can be encouraged. It is not fair to say that one article will make anyone humble."
     ]},
     {h:"The backfire myth", body:[
-      "The idea that facts make people dig in has been widely repeated. If it were true, there would be little point in giving evidence to anyone who disagrees.",
+      "The idea that facts make people more stubborn has been widely repeated. If it were true, there would be little point in giving evidence to anyone who disagrees.",
       "Wood and Porter tested it carefully. Across five experiments, more than 10,100 participants and 52 issues, they found no correction that caused a [[backfire-effect|backfire]]. In general, corrections moved people toward the facts.",
       "That doesn’t mean one fact changes a deep belief. Beliefs tied to identity, values and friendships change slowly. But the lesson for arguing is hopeful: evidence, offered respectfully, usually helps a little and rarely hurts.",
       {warn:"The opposite mistake is also common: thinking that more facts, said louder, will always win. Respect, a fair restatement (lesson 9) and time usually matter as much as the facts."}
@@ -1390,7 +1390,7 @@ ICA.addUnit({
       "Listen to your tone: did it sound like a defeat, or like a better decision? The words are the same either way; the tone decides how others hear it."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Treating a change of mind as defeat","Say why: “because of the new numbers”"],["Changing because of pressure, not reasons","Ask: is there a new reason, or just more volume?"],["All or nothing","Move the dial: say which part changed"],["Making others admit they were wrong","Leave a way out, and welcome the update"],["Thinking facts always make people dig in","Evidence usually helps a little; respect and time help too"]]}
+      {table:[["Mistake","Better"],["Treating a change of mind as defeat","Say why: “because of the new numbers”"],["Changing because of pressure, not reasons","Ask: is there a new reason, or just more volume?"],["All or nothing","Move the dial: say which part changed"],["Making others admit they were wrong","Leave a way out, and welcome the update"],["Thinking facts always make people more stubborn","Evidence usually helps a little; respect and time help too"]]}
     ]},
     {h:"Key words", body:[
       {terms:["intellectual-humility","backfire-effect","consider-the-opposite","belief-updating","confirmation-bias"]}
@@ -1644,7 +1644,7 @@ ICA.addUnit({
      starter:["In everyday English, “an argument” often means a fight. In careful speaking, an **argument** is a claim with reasons: “We should leave at six, because the roads are busy after seven.”",
       "A **quarrel** is different. People attack each other, use words like “always” and “never”, bring up old cases and keep score. Reasons stop mattering.",
       {key:"The fastest way back from a quarrel: name the question you are deciding, and ask, “Why do you think so?”"}],
-     builder:["The philosophers Douglas Walton and Erik Krabbe (1995) described six main kinds of dialogue, each with its own goal: persuasion, inquiry, information-seeking, negotiation, deliberation and the eristic dialogue, or quarrel. A persuasion dialogue tries to settle a difference of opinion with reasons. In a quarrel, as Walton later described it, each side’s goal is to hit out at the other; at best it lets out feelings and shows that there is a deeper conflict.",
+     builder:["The philosophers Douglas Walton and Erik Krabbe (1995) described six main kinds of dialogue, each with its own goal: persuasion, inquiry, information-seeking, negotiation, deliberation and the eristic dialogue, or quarrel. A persuasion dialogue tries to settle a difference of opinion with reasons. In a quarrel, as Walton later described it, each side’s goal is to attack the other; at best it lets out feelings and shows that there is a deeper conflict.",
       "Reasoning together can work very well. David Moshman and Molly Geil (1998) gave a well-known logic task, the Wason selection task, to university students. About 9% of students working alone chose the right answer; 75% of groups of five or six who discussed it did. The authors credited the groups’ collaborative reasoning, not imitation or pressure."],
      pro:["Signs that a discussion is sliding into a quarrel: labels for the person; “always” and “never”; old cases; scorekeeping (“Ha, you admit it!”); no more questions; faster, louder speech with no pauses.",
       "Moves that bring it back: name the question; separate the point from the person (“I’m not saying you’re careless; I’m saying the deadline is close”); ask for the reason; give your own reason once; agree on what would settle it; pause if needed.",
@@ -1661,7 +1661,7 @@ ICA.addUnit({
      builder:["The British philosopher Stephen Toulmin described six parts of an argument in *The Uses of Argument* (1958): the **claim**; the **grounds** or data (the facts you start from); the **warrant** (the general rule linking grounds to claim); **backing** (support for the warrant); the **qualifier** (how sure you are); and the **rebuttal** (the conditions in which the claim would not hold).",
       "His example: Harry was born in Bermuda (grounds), so, presumably (qualifier), Harry is a British subject (claim), since a person born in Bermuda will generally be British (warrant), on account of the nationality laws (backing), unless both his parents were foreigners or he has become an American citizen (rebuttal).",
       "In *Communication in Practice*, Jeremy Rose notes that an argument with an unstated part, an enthymeme, can be more persuasive, because listeners fill in the missing part themselves and rarely question it."],
-     pro:["Qualifiers make claims harder to knock down. “Everyone hates long meetings” falls with one counterexample; “most of our team finds the Monday meeting too long” doesn’t.",
+     pro:["Qualifiers make claims harder to disprove. “Everyone hates long meetings” fails with one counterexample; “most of our team finds the Monday meeting too long” doesn’t.",
       "Two people can share the grounds and reach opposite claims through different warrants: 20 fewer parking spaces is bad for stores (shoppers drive) or good for stores (walkers stay longer). The useful question then is which warrant fits the facts.",
       "Terms differ between books. Toulmin’s rebuttal is the “unless” inside your own argument. Many textbooks also use “rebuttal” for your answer to the other side’s argument."]},
     related:["arguments-and-quarrels","rebuttal-speaking","critical-questions"],
@@ -1674,9 +1674,9 @@ ICA.addUnit({
       "You don’t need the Latin names. Notice the move, and answer with a calm question: “Are those the only two options?”",
       {key:"Use the name in your head; use a question out loud."}],
      builder:["Five that change the subject: straw man (“So you’re saying we should never…”); attack on the person (“Well, you would say that”); red herring (“But what about…?”); bandwagon (“Everyone’s doing it”); appeal to tradition (“We’ve always done it this way”).",
-      "Five that bend cause and choice: false dilemma (“Either… or…”); slippery slope (“Next they’ll…”); false cause, post hoc (“Since X, Y happened”); hasty generalization (“My cousin tried it”); misused authority (a famous person on a topic outside their field).",
+      "Five about cause and choice: false dilemma (“Either… or…”); slippery slope (“Next they’ll…”); false cause, post hoc (“Since X, Y happened”); hasty generalization (“My cousin tried it”); misused authority (a famous person on a topic outside their field).",
       "Questions that answer them: “That’s not quite what I said”; “Is the point itself right?”; “Can we finish this one first?”; “Is it right for us?”; “What did the old way do well?”; “Are those the only options?”; “What makes the next step likely?”; “Could something else explain it?”; “How many cases?”; “Is that person an expert on this?”"],
-     pro:["Rose warns in *Communication in Practice* that there is no sharp line between a good argument and a fallacy. A slope can be real if each step is likely; citing an expert in their own field is reasonable; a person’s record on the same topic can be a fair question.",
+     pro:["Rose warns in *Communication in Practice* that there is no sharp line between a good argument and a fallacy. A slippery slope can be real if each step is likely; citing an expert in their own field is reasonable; a person’s record on the same topic can be a fair question.",
       "The fallacy fallacy: a weak argument does not make its conclusion false. Only the argument is weak.",
       "Most everyday fallacies come from haste and strong feeling, not deliberate trickery. Answering them kindly keeps the discussion an argument rather than a quarrel. *Exploring Public Speaking* lists eighteen fallacies with short examples."]},
     related:["critical-questions","arguments-and-quarrels","rebuttal-speaking"],
@@ -1761,8 +1761,8 @@ ICA.addUnit({
      builder:["In *Intuition Pumps and Other Tools for Thinking* (2013), the philosopher Daniel Dennett described what he called Rapoport’s rules, after the game theorist Anatol Rapoport: restate the other view so well that they thank you; list points of agreement; mention what you learned from them; only then criticize. Restating the strongest version of a view is often called a **steelman**.",
       "*Communication in Practice* describes where to aim: question the evidence (is it current, relevant, from a reliable source?), question the warrant, follow the warrant further (“If that’s true, shouldn’t we also…?”), or set an opposing warrant beside it (speed and accuracy, freedom and safety)."],
      pro:["Weighing compares effects: how big, how likely, how many people, for how long, and whether the harm can be undone. “Even if…, our point matters more because…” lets you concede what is true and still win the comparison.",
-      "Delivery: signpost the clash (“Their first argument was about cost; I have two answers”), number your answers, take notes in two columns (their point, your answer) and keep your voice calm.",
-      "Answering only the weakest point is a quiet straw man; listeners notice."]},
+      "Delivery: say which point you’re answering (“Their first argument was about cost; I have two answers”), number your answers, take notes in two columns (their point, your answer) and keep your voice calm.",
+      "Answering only the weakest point is a hidden kind of straw man; listeners notice."]},
     related:["toulmin-warrant","debate-formats","fallacies-in-speech"],
     read:[{book:"commprac", where:"Chapter 7 “Logic & Reasoning”, Section 7.4 “Rebuttal: How to Respond to Opposing Arguments”"}],
     sources:[{t:"The Marginalian: Daniel Dennett on Rapoport’s rules", url:"https://www.themarginalian.org/2014/03/28/daniel-dennett-rapoport-rules-criticism/"},{t:"Rose, Communication in Practice (University of Minnesota Libraries Publishing)", url:"https://open.lib.umn.edu/commpractice/"}], checked:"2026-12"},
@@ -1782,7 +1782,7 @@ ICA.addUnit({
   ],
   terms:[
    {id:"persuasion-dialogue", term:"Persuasion dialogue", def:"A conversation that starts with a difference of opinion, where each side gives reasons and the shared goal is to settle the difference.", codex:"arguments-and-quarrels"},
-   {id:"eristic-dialogue", term:"Eristic dialogue (quarrel)", def:"A fight with words, where each person’s goal is to hit out at the other. Reasons matter little, and the question gets lost.", codex:"arguments-and-quarrels"},
+   {id:"eristic-dialogue", term:"Eristic dialogue (quarrel)", def:"A fight with words, where each person’s goal is to attack the other. Reasons matter little, and the question gets lost.", codex:"arguments-and-quarrels"},
    {id:"collaborative-reasoning", term:"Collaborative reasoning", def:"People giving and testing reasons together to find a better answer than each would find alone.", codex:"arguments-and-quarrels"},
    {id:"toulmin-model", term:"Toulmin model", def:"Stephen Toulmin’s six parts of an argument: claim, grounds, warrant, backing, qualifier and rebuttal.", codex:"toulmin-warrant"},
    {id:"grounds", term:"Grounds (data)", def:"In Toulmin’s model, the facts or evidence an argument starts from.", codex:"toulmin-warrant"},
@@ -1889,7 +1889,7 @@ ICA.addUnit({
      {t:"It supports the warrant", why:"The part that supports the warrant is called backing."},
      {t:"It names the facts you start from", why:"The facts you start from are called the grounds."},
      {t:"It attacks the other side", why:"Toulmin’s model doesn’t have a part for attacking the other side."}]},
-   {id:"a1u11-q11", lesson:"a1u11-l2", level:3, q:"Which version of the claim is hardest for one counterexample to knock down?", options:[
+   {id:"a1u11-q11", lesson:"a1u11-l2", level:3, q:"Which version of the claim is hardest for one counterexample to disprove?", options:[
      {t:"“Nobody reads the newsletter.”", why:"If you find one reader, this claim is false."},
      {t:"“The newsletter is completely useless to every single member.”", why:"This claim is very strong, so it’s easy to challenge."},
      {t:"“Fewer than half of our members read it most months.”", ok:true, why:"The claim is limited, and you can check it. One person who reads it often doesn’t disprove it."},

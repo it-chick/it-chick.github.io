@@ -77,7 +77,7 @@ ICA.addUnit({
       "Amara’s story shows a change that researchers have studied since the 1990s. The state still makes the rules, but many people now carry them out for it: airline staff, private security firms, employers, landlords and university offices.",
       "Supporters say this spreads the work and catches problems early, before a long and costly journey. Critics point to risks. Staff without legal training may refuse people who have every right to travel or rent. And some studies of landlord checks have found that people who look or sound foreign can face [[discrimination]], even when they hold the right papers.",
       {ex:"Imagine two airline passengers in Lagos who are flying to the same country.\nOne holds a valid visa, so the agent lets her board.\nThe other’s visa expired yesterday, so the agent refuses him. The airline would be fined if it carried him.\nNo border officer was involved, yet a border decision was made.", label:"Example: a border decision at a check-in desk"},
-      {tip:"When you read a migration debate, ask which right or which zone is involved: leaving, returning, entering, seeking asylum, or checks inside the country. People often argue past each other because they mean different things."}
+      {tip:"When you read a migration debate, ask which right or which zone is involved: leaving, returning, entering, seeking asylum, or checks inside the country. People often miss each other’s point because they mean different things."}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Common mistake","Closer to the truth"],["Everyone has a right to migrate anywhere.","There is a right to leave and to return home, but no general right to enter another state."],["A state may do anything it likes at its border.","Controlling entry is a power of the state, but international law limits it."],["Border control only happens at the border.","Much of it happens before travel (visas, airlines) and inside the country (permits, checks)."],["Only governments carry out border checks.","Airlines, employers and landlords may be required to check papers too."]]}
@@ -829,7 +829,7 @@ ICA.addUnit({
       {ex:"Ravi says he was arrested twice after a protest in 2024, and describes the police station in detail.\nHis account of the protest matches a human rights report on his country.\nHe gives the date of the second arrest as March in his first interview and April in his second.\nHe says he was beaten, and he becomes very upset when asked about it.", label:"Your turn 1: Ravi’s interview"}
     ]},
     {h:"Reading a recognition rate", body:[
-      "**Answer to Your turn 1.** Support: the detailed description of the police station, and the match with the human rights report. Needs care: the date changed from March to April. Under UNHCR guidance, a small slip like this, from a person describing traumatic events, shouldn’t sink an account that is otherwise detailed and consistent with country information.",
+      "**Answer to Your turn 1.** Support: the detailed description of the police station, and the match with the human rights report. Needs care: the date changed from March to April. Under UNHCR guidance, a small slip like this, from a person describing traumatic events, shouldn’t lead officials to reject an account that is otherwise detailed and consistent with country information.",
       "News stories often report a **recognition rate**: the share of decisions that gave protection. The same system can produce very different rates, depending on what is counted.",
       {ex:"Suppose an asylum office makes 4,000 first decisions in one year.\nRefugee status: 1,300. Other protection: 500. Refused: 2,200.\nRefugee rate: 1,300 ÷ 4,000 × 100 = 32.5%\nTotal protection rate: (1,300 + 500) ÷ 4,000 × 100 = 45%", label:"Example: two rates from the same decisions", mono:true},
       {h:"Your turn 2"},
@@ -1189,7 +1189,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Most migrants move for work", body:[
-      {lead:"Behind most migration statistics are workers: nurses, builders, farm workers, cooks, carers and engineers."},
+      {lead:"Behind most migration statistics are workers: nurses, builders, farm workers, cooks, caregivers and engineers."},
       "The International Labour Organization (ILO), a UN agency, estimated that **167.7 million** international migrants were in the labor force in 2022. That is about 4.7 percent of all workers in the world. About two-thirds of them (68.4 percent) worked in high-income countries (ILO, December 2024). Migrant workers are especially common in care work, construction, farming, domestic work and hotels and restaurants.",
       "A **share of the labor force** tells you how important migrant workers are in one country. Divide the number of migrant workers by the number of all workers, and multiply by 100.",
       {h:"Your turn 1"},

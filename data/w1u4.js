@@ -183,7 +183,7 @@ ICA.addUnit({
       {t:"A correct English paragraph always has three to five sentences", why:"Many people learn this rule of thumb at school, but a good paragraph can have one sentence or eight."},
       {t:"The topic sentence must be the first sentence in all writing", why:"In stories, essays and linking paragraphs, the point often comes later."},
       {t:"In practical writing, putting the point first is usually the best choice", ok:true, why:"Busy readers read the first sentences, so it helps them when the point comes first."},
-      {t:"Each paragraph should cover two or three related topics, so that it doesn’t look thin on the page", why:"Plain language advice says that each paragraph should have one topic (Federal Plain Language Guidelines, Section III.c.4)."}
+      {t:"Each paragraph should cover two or three related topics, so that it doesn’t look too short on the page", why:"Plain language advice says that each paragraph should have one topic (Federal Plain Language Guidelines, Section III.c.4)."}
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later. Don’t paste private or work-confidential text into online tools; the Writing Lab keeps your writing on your device.", tasks:[
@@ -284,7 +284,7 @@ ICA.addUnit({
       "Numbers and results often sneak to the front of a sentence. Moving them to the end usually fixes the bump, and the number gets more attention there too."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Starting each sentence with a new fact","Start with something known; end with the new fact"],["“It… It… It… It…” in every sentence","Mix *it*, the name and a few longer starts"],["Avoiding the passive every time","Use it when it keeps the known thing first"],["Putting the deadline or number at the start","Put the news at the end, where readers expect it"],["Long new details at the start of a sentence","Move heavy new details to the end"]]}
+      {table:[["Mistake","Better"],["Starting each sentence with a new fact","Start with something known; end with the new fact"],["“It… It… It… It…” in every sentence","Mix *it*, the name and a few longer starts"],["Avoiding the passive every time","Use it when it keeps the known thing first"],["Putting the deadline or number at the start","Put the news at the end, where readers expect it"],["Long new details at the start of a sentence","Move long new details to the end"]]}
     ]},
     {h:"Key words", body:[
       {terms:["given-new","topic-string"]},
@@ -386,7 +386,7 @@ ICA.addUnit({
     {h:"Everyday or formal?", body:[
       "The two columns above mean nearly the same, but they sound different. In emails, messages, notices and most web pages, the everyday words are usually better: *but* rather than *however*, *so* rather than *therefore*, *also* rather than *furthermore*. Formal transitions suit reports, essays and legal texts, where readers expect them.",
       {ex:"Formal: “The venue is available on Friday. However, it is considerably more expensive. Therefore, we recommend Saturday.”\nEveryday: “The venue is open on Friday, but it costs much more. So we suggest Saturday.”", label:"Same message, two registers"},
-      "**A myth: “Never start a sentence with *and* or *but*.”** Many people learned this at school. It is a classroom rule, not a rule of English grammar. Good writers have started sentences with *and* and *but* for centuries, and modern usage guides generally accept it. Use it when you want a short, clear turn. Don’t do it in every sentence.",
+      "**A myth: “Never start a sentence with *and* or *but*.”** Many people learned this at school. It is a classroom rule, not a rule of English grammar. Good writers have started sentences with *and* and *but* for centuries, and modern usage guides generally accept it. Use it when you want a short, clear change of direction. Don’t do it in every sentence.",
       {tip:"*However* at the start of a sentence needs a comma after it: “However, it costs more.” *But* doesn’t: “But it costs more.”"}
     ]},
     {h:"Too many transitions", body:[
@@ -420,7 +420,7 @@ ICA.addUnit({
         "“**By the time** Jonas reached the station, the rain had stopped.”"
       ]},
       "Notice that most of these don’t use a word from the table. A summary phrase (*that*, *one big drawback*) or a time phrase (*by the time…*) can do the same job, often more smoothly.",
-      "In **instructions**, time words such as *first*, *next* and *when it has cooled* help, but a numbered list often does the job better. Unit 8 covers instructions. In long texts, **headings** carry part of the load, and Unit 5 covers those."
+      "In **instructions**, time words such as *first*, *next* and *when it has cooled* help, but a numbered list often does the job better. Unit 8 covers instructions. In long texts, **headings** do part of the job, and Unit 5 covers those."
     ]},
     {h:"Order the steps", body:[
       {h:"Your turn 2"},
@@ -449,7 +449,7 @@ ICA.addUnit({
       "Each model looks back with a short phrase (*these results*, *if the light stays orange*, *twenty minutes later*) and then gives the new point. None of them needs *however* or *furthermore*."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A transition on every sentence","Use one only where the link isn’t clear without it"],["*Therefore* or *as a result* with no real cause","Name the relationship first, then choose"],["*On the other hand* for an extra point","Use *also*; keep *on the other hand* for the other side of a question"],["*Furthermore* and *moreover* in a friendly email","Use *and*, *also*, *but* or *so*"],["Fearing *and* or *but* at the start of a sentence","Use them for a short, clear turn"]]}
+      {table:[["Mistake","Better"],["A transition on every sentence","Use one only where the link isn’t clear without it"],["*Therefore* or *as a result* with no real cause","Name the relationship first, then choose"],["*On the other hand* for an extra point","Use *also*; keep *on the other hand* for the other side of a question"],["*Furthermore* and *moreover* in a friendly email","Use *and*, *also*, *but* or *so*"],["Fearing *and* or *but* at the start of a sentence","Use them for a short, clear change of direction"]]}
     ]},
     {h:"Key words", body:[
       {terms:["transition-signal"]},
@@ -531,7 +531,7 @@ ICA.addUnit({
      "Tell cohesion (links in the words) from coherence (sense in the reader’s mind)",
      "Use one term for one thing, and repeat key words on purpose",
      "Make every *it*, *they* and *this* point clearly to one thing",
-     "Check that a whole text adds up for its reader"
+     "Check that a whole text makes sense to its reader"
    ],
    learn:[
     {h:"Links you can see, sense you build", body:[
@@ -589,7 +589,7 @@ ICA.addUnit({
       {ex:"Our community fridge is outside the community center on Park Street. The fridge is open 24 hours a day. Anyone can leave food in the fridge, and anyone can take food from it, with no questions asked. You can leave fresh fruit and vegetables, bread, and sealed packaged food that is still in date. Please don’t leave raw meat, opened food or alcohol. These rules keep the food safe for everyone. Every morning, a volunteer checks the fridge and removes anything old.", label:"Model answer to Your turn 2 (82 words)"},
       "**Why it works.** The paragraph says *the fridge* or *it* every time, never *the unit* or *the cooler*. Each *it* comes right after *the fridge*, so it can’t point anywhere else. *These rules* sums up the two sentences before it. When the lab’s Check marks *fridge* and *food* as repeated, the writer keeps both: they are the key terms."
     ]},
-    {h:"Read like a stranger", body:[
+    {h:"Read it as a new reader would", body:[
       {h:"Your turn 3"},
       "Find a short text that someone else wrote for the public: a notice in a building, the instructions for an appliance, a page on a public website. Don’t use anything private. Read it slowly and mark:",
       {ol:[
@@ -710,7 +710,7 @@ ICA.addUnit({
         "**Split** when a new job starts: a new step, a new point, the move from problem to solution, a new speaker in a story.",
         "**Keep together** sentences that explain, give an example or give a reason for the point just made. Splitting them breaks the link.",
         "**Make a list** when you have three or more items of the same kind: things to bring, steps, options. Unit 5 covers lists and headings.",
-        "**Use a [[one-sentence-paragraph|one-sentence paragraph]]** on purpose, for one key fact or a strong turn. Once or twice in a text is plenty."
+        "**Use a [[one-sentence-paragraph|one-sentence paragraph]]** on purpose, for one key fact or an important change of direction. Once or twice in a text is plenty."
       ]},
       "A page made only of one-sentence paragraphs looks like a list, and the reader loses the links between ideas. The running club text from lesson 1 had a similar problem: nine short sentences with no links between them.",
       {ex:"Short and linked: “The pool closes for repairs from August 4 to 18. During those two weeks, members can swim free at the Northside pool. Bring your card.”\nChopped:\n“The pool closes for repairs.\n\nIt will be from August 4 to 18.\n\nThere is another pool.\n\nIt is the Northside pool.”", label:"One short paragraph, or four tiny ones"},
@@ -741,7 +741,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"The bakery was still dark when Elif knocked. A light came on, and the door opened a few inches.\n\n“We’re not open until seven,” said the old man inside.\n\n“I know,” Elif said. “I’m not here for bread. I think this belongs to you.” She held out the brown wallet she had found on the bus.\n\nHe stared at it for a long moment. Then he opened the door wide. “Come in,” he said. “The first loaf is almost ready.”", label:"Model answer to Your turn 2"},
-      "There are four paragraphs: the setting, the man’s words, Elif’s words with her action, and the man’s action with his words. Elif’s action (holding out the wallet) stays with her speech. The man’s long stare gets its own beat at the start of the last paragraph, which slows the moment down."
+      "There are four paragraphs: the setting, the man’s words, Elif’s words with her action, and the man’s action with his words. Elif’s action (holding out the wallet) stays with her speech. The man’s long stare gets its own sentence at the start of the last paragraph, which slows the moment down."
     ]},
     {h:"Your final paragraph", body:[
       {h:"Your turn 3"},
@@ -994,7 +994,7 @@ ICA.addUnit({
    {id:"pronoun-reference", term:"Pronoun reference", def:"Which word a pronoun such as *it*, *they* or *this* points back to. Clear reference means it can point to only one thing.", codex:"information-flow"},
    {id:"elegant-variation", term:"Elegant variation", def:"Using different words for the same thing to avoid repeating yourself. In practical writing, it can make readers think you mean different things.", codex:"information-flow"},
    {id:"wall-of-text", term:"Wall of text", def:"A long block of text with no breaks, which is hard to scan and tiring to read, especially on a phone.", codex:"paragraph-craft"},
-   {id:"one-sentence-paragraph", term:"One-sentence paragraph", def:"A paragraph of a single sentence, used on purpose for one key fact or a strong turn. Too many make a text look like a list.", codex:"paragraph-craft"}
+   {id:"one-sentence-paragraph", term:"One-sentence paragraph", def:"A paragraph of a single sentence, used on purpose for one key fact or an important change of direction. Too many make a text look like a list.", codex:"paragraph-craft"}
   ],
   bank:[
    /* ---- Lesson 1 ---- */
@@ -1111,7 +1111,7 @@ ICA.addUnit({
    {id:"w1u4-q19", lesson:"w1u4-l3", level:1, q:"Which statement about starting a sentence with “But” is accurate?", options:[
      {t:"It is a grammar error in all writing", why:"Many people learn this rule at school, but it isn’t a rule of grammar."},
      {t:"It must always be followed by a comma, like however", why:"You don’t need a comma after “but” at the start of a sentence."},
-     {t:"It is accepted, and it can make a clear turn", ok:true, why:"Writers have done it for centuries."},
+     {t:"It is accepted, and it can show a clear change of direction", ok:true, why:"Writers have done it for centuries."},
      {t:"It is allowed only in fiction", why:"You can start with “but” in many kinds of writing, not only in fiction."}
    ]},
    {id:"w1u4-q20", lesson:"w1u4-l3", level:2, q:"You remove “In addition” from a sentence, and the link is still clear. What does the delete test say?", options:[
@@ -1190,7 +1190,7 @@ ICA.addUnit({
    ]},
    {id:"w1u4-q32", lesson:"w1u4-l5", level:2, q:"When does a one-sentence paragraph work well?", options:[
      {t:"For every sentence in an email", why:"The email would read like a list, and readers wouldn’t see the links between the sentences."},
-     {t:"Once or twice, for a key fact or a strong turn", ok:true, why:"If you don’t use them often, one-sentence paragraphs stand out."},
+     {t:"Once or twice, for a key fact or an important change of direction", ok:true, why:"If you don’t use them often, one-sentence paragraphs stand out."},
      {t:"Never: a paragraph needs three sentences", why:"Many people learn this at school, but it’s only a rule of thumb."},
      {t:"Only at the start of a story", why:"A one-sentence paragraph can work anywhere if you use it on purpose."}
    ]},

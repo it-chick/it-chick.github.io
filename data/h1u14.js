@@ -413,7 +413,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Trust grows by the spoonful",
+     "h": "Trust grows a little at a time",
      "body": [
       "Trust sounds enormous. In daily life, it’s made of small things: “I’ll bring the drill back on Sunday,” and on Sunday, there it is.",
       {
@@ -471,7 +471,7 @@ ICA.addUnit({
      "body": [
       "Some advice online sounds as if every healthy adult moves out, says no to their mother, and keeps a calendar for feelings. That’s one style, from some places. It isn’t a rule for the world.",
       "The Turkish psychologist Çiğdem Kağıtçıbaşı spent her career on this question. Many theories treated independence and closeness as opposites. She argued that they aren’t. A person can be deeply tied to a family **and** make their own choices.",
-      "So a limit can wear different clothes:",
+      "So a limit can take different forms:",
       {
        "table": [
         [
@@ -504,7 +504,7 @@ ICA.addUnit({
       "All of these exist in every country, and often in one family. You may be direct with your sister and soft with your father-in-law. That isn’t fake. It’s skill.",
       "What matters is the result. Does the other person understand? Can you live with it? Is the respect still there?",
       {
-       "key": "Choose the style that your people can hear. Keep the limit itself clear in your own mind."
+       "key": "Choose the style that your people can understand. Keep the limit itself clear in your own mind."
       }
      ]
     },
@@ -887,7 +887,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "When, where, and with an empty sink of worries",
+     "h": "Choosing when and where to talk",
      "body": [
       "The same sentence can start a talk or a war. Often the clock decides. Before you begin, check four things:",
       {
@@ -978,7 +978,7 @@ ICA.addUnit({
      "body": [
       {
        "ol": [
-        "It’s a **lasting difference**. One body runs warm, and the other runs cold. It will be back next winter.",
+        "It’s a **lasting difference**. One person usually feels warm, and the other usually feels cold. It will be back next winter.",
         "A model: *“One person opened the window at eleven. The other closed it, and then there were loud words. The first can’t sleep in warm air. The second can’t sleep in the cold. Both of them wanted a good night.”*",
         "A routine: open the window wide for ten minutes before bed, then close it, and add a warm blanket for one and a thin one for the other. A repair move: two cups of tea, and “I’m sorry I shouted.”"
        ]
@@ -1108,7 +1108,7 @@ ICA.addUnit({
       },
       " ",
       {
-       "t": "He had stayed to help a colleague, and his phone was empty.",
+       "t": "He had stayed to help a colleague, and his phone battery was dead.",
        "flag": false,
        "why": "The guest gives him a good reason, too."
       },
@@ -1320,7 +1320,7 @@ ICA.addUnit({
       },
       "Nobody applauds. But last week, somebody squeezed the old tube and thought, *three more days.* They remembered which kind doesn’t burn a child’s tongue. They thought of it again in the shop, between the onions and the rain. Then they put it on the shelf and threw the empty tube away.",
       "A home runs on hundreds of these thoughts. When they work, nothing happens. That’s why they’re so hard to see, and so hard to say thank you for.",
-      "In *Sharing a home fairly: chores, quiet hours and shared costs*, you wrote jobs on small papers. Now we go one step deeper, to the work that never makes it onto the paper."
+      "In *Sharing a home fairly: chores, quiet hours and shared costs*, you wrote jobs on small papers. Now we go one step deeper, to the work that never gets written on the paper."
      ]
     },
     {
@@ -1339,7 +1339,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "What the world’s clocks say",
+     "h": "What time-use surveys show",
      "body": [
       "In time-use surveys, people write down what they do all day. In 2018, the International Labour Organization (ILO) put together surveys from 64 countries. These are averages for one day.",
       {
@@ -1477,7 +1477,7 @@ ICA.addUnit({
         "A model: *“The bathroom and floors are yours. You see when they need it, and you buy the soap. Done means: floors swept and bathroom washed by Sunday evening.”*"
        ]
       },
-      "Did your job include the noticing and the soap? If C still has to remind D, only the hands have moved, and the mental load is still C’s."
+      "Did your job include the noticing and the soap? If C still has to remind D, only the physical work has moved, and the mental load is still C’s."
      ]
     },
     {
@@ -1842,7 +1842,7 @@ ICA.addUnit({
      "body": [
       "The World Health Organization and UNICEF use the words [[life-responsive-care|responsive care]] for something that many grandparents know well. You notice what a child is showing you, you wait a moment, and you answer.",
       "A baby looks at the lamp. “Yes, the lamp! It’s bright.” The baby kicks. You laugh. That’s a conversation, and it costs nothing. You can have it in any language, during a diaper change or on the bus.",
-      "Small children also like days with a shape. The order matters more than the clock: eat, wash, story, sleep. When the order is known, there’s less to fight about.",
+      "Small children also like days with a regular order. The order matters more than the clock: eat, wash, story, sleep. When the order is known, there’s less to fight about.",
       {
        "h": "For babies: two safety points"
       },
@@ -1878,7 +1878,7 @@ ICA.addUnit({
     {
      "h": "When it’s your partner, or someone your own age",
      "body": [
-      "Illness can turn two people into a nurse and a patient. The bed fills up with appointments. So keep one small thing each day that has nothing to do with care: a crossword, a song, bad television under one blanket.",
+      "Illness can turn two people into a nurse and a patient. Your life fills up with appointments. So keep one small thing each day that has nothing to do with care: a crossword, a song, bad television under one blanket.",
       "When your partner is upset, ask, **“Do you want ideas, or do you want company?”** The answer is often company.",
       "The person who needs care can still give. They can plan the menu, listen, sing the baby to sleep, or make you laugh. Ask for it. It does both of you good.",
       "This is true for friends, sisters and roommates, too. Not everybody has a partner or children, and many people are cared for by a circle of friends."
@@ -2097,7 +2097,7 @@ ICA.addUnit({
      "id": "h1u14-l4-x4",
      "after": 3,
      "type": "spot",
-     "q": "A son writes notes for his mother’s care page. Tap the lines that would **help a stand-in** tomorrow.",
+     "q": "A son writes notes for his mother’s care page. Tap the lines that would **help a stand-in** (someone who takes over) tomorrow.",
      "ask": "would help a stand-in",
      "parts": [
       {
@@ -2294,7 +2294,7 @@ ICA.addUnit({
       {
        "lead": "You made a cup of tea. Then the phone rang, a child called, the washing machine stopped. You find the cup at four in the afternoon, cold and a little sad."
       },
-      "People who care for others are often the last on their own list. So start with the size that you have.",
+      "People who care for others are often the last on their own list. So start with the amount of time that you have.",
       {
        "table": [
         [
@@ -2334,7 +2334,7 @@ ICA.addUnit({
        "list": [
         "you feel low, empty or worried on most days",
         "you can’t sleep, or you can’t get up",
-        "things that you used to love feel gray",
+        "things that you used to love seem dull and empty",
         "you’re often so angry that it scares you"
        ]
       },
@@ -2429,9 +2429,9 @@ ICA.addUnit({
       "{{private-browsing|Private browsing}} has its own lesson, *Your browser’s privacy tools*. For an unsafe home, advocates add three points:",
       {
        "list": [
-        "**A safer device** beats every setting: a library, a trusted friend’s phone, a clinic.",
+        "**A safer device** is better than any setting: a library, a trusted friend’s phone, a clinic.",
         "**Sudden changes can be noticed.** A new password or a switched-off location can make a controlling person suspicious. So can an empty browser history. Ask an advocate first, from the safer device.",
-        "**Shared accounts tell stories,** through photos, maps, calendars and smart speakers. The site [techsafety.org](https://www.techsafety.org) explains how to check them."
+        "**Shared accounts can reveal things,** through photos, maps, calendars and smart speakers. The site [techsafety.org](https://www.techsafety.org) explains how to check them."
        ]
       }
      ]
@@ -2814,7 +2814,7 @@ ICA.addUnit({
      "You can’t tell yet"
     ],
     "answer": 2,
-    "reveal": "**You can’t tell yet.** The numbers leave out the work for the home. When you add it, the translator comes out on top with 63 hours, and the nurse has 53. Working at a desk at home looks like “being at home”, so extra jobs drift toward that desk."
+    "reveal": "**You can’t tell yet.** The numbers leave out the work for the home. When you add it, the translator has the longest week, with 63 hours, and the nurse has 53. Working at a desk at home looks like “being at home”, so extra jobs often end up with the person at that desk."
    },
    "learn": [
     {
@@ -2832,7 +2832,7 @@ ICA.addUnit({
         "**A grandfather** of 74, father of the two. His knees are bad, and his cooking is famous."
        ]
       },
-      "Nobody here is lazy, and nobody is a villain. Still, the translator falls asleep over his soup, and last week he shouted about a spoon. Something needs to move. You’re the kind friend with a pencil."
+      "Nobody here is lazy, and nobody is a villain. Still, the translator falls asleep over his soup, and last week he shouted about a spoon. Something needs to change. You’re the kind friend with a pencil."
      ]
     },
     {
@@ -3018,7 +3018,7 @@ ICA.addUnit({
       {
        "ol": [
         "**Write what “done” means** for the two or three jobs that start arguments.",
-        "**Try it for two weeks,** with no secret repairs at midnight.",
+        "**Try it for two weeks,** and don’t secretly redo jobs at midnight.",
         "**Meet again** for fifteen minutes. What worked? What was heavier than it looked?",
         "**Change one or two things,** and choose the next date."
        ]
@@ -3253,7 +3253,7 @@ ICA.addUnit({
      "q": "Two weeks later, the family meets. Match each problem with a small change.",
      "pairs": [
       [
-       "Dinner on nurse’s day off is always late",
+       "Dinner on the nurse’s day off is always late",
        "Move it to a day after a free afternoon",
        "The job stays the same. Only the day changes."
       ],
@@ -4201,7 +4201,7 @@ ICA.addUnit({
      "why": "He can’t do that many hours, because his health sets a limit."
     },
     {
-     "t": "Not by itself. The two adults are close, and the others have limits",
+     "t": "Not by itself. The two adults have similar totals, and the others have limits",
      "ok": true,
      "why": "The two adults have 54 and 51 hours, and that’s close. The family can still talk about it."
     }
@@ -4287,7 +4287,7 @@ ICA.addUnit({
        ]
       ]
      },
-     "Choose the style that the other person can hear. More practice: {{saying-no-limits}}."
+     "Choose the style that the other person can understand. More practice: {{saying-no-limits}}."
     ],
     "pro": [
      "Shelly Gable and her colleagues (2006) filmed 79 dating couples. Answers to good news were more closely linked to well-being two months later than answers to bad news. It’s one study, and it shows a link, not a cause.",

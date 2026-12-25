@@ -1,7 +1,7 @@
 /* Academic Language · Academic Japanese Unit 8 · Presentations, seminars and keigo with professors (the last unit of the Academic Language elective) */
 ICA.addUnit({
   id:"e1u8", track:"e1", n:8, title:"Presentations, seminars and keigo with professors", icon:"🎤",
-  blurb:"How to give a 発表 in a ゼミ or at a conference, answer questions calmly and take part in discussion. How keigo works, through the five categories of 敬語の指針 (2007), and how to avoid the common mistakes. How to write to and visit professors with confidence. The unit, and the Academic Language elective, ends with a send-off.",
+  blurb:"How to give a 発表 in a ゼミ or at a conference, answer questions calmly and take part in discussion. How keigo works, through the five categories of 敬語の指針 (2007), and how to avoid the common mistakes. How to write to and visit professors with confidence. The unit, and the Academic Language elective, ends with a goodbye.",
   goals:[
     "Prepare a レジュメ and give a short 発表 in a ゼミ or at a conference, using the stock phrases for each stage and for describing figures",
     "Handle 質疑応答 politely: thank, check the question, buy time, say honestly when you don’t know and offer to follow up",
@@ -38,7 +38,7 @@ ICA.addUnit({
         ["[学会]{がっかい}発表","A conference talk: [口頭]{こうとう}発表 (oral) or ポスター発表 (poster)"]
       ]},
       "At a [学会]{がっかい} (an academic society’s conference), each session has a [座長]{ざちょう} (the chair), who introduces speakers, keeps time and runs the questions. In a ゼミ the teacher, or a student acting as [[shikai|[司会]{しかい}]] (the chair or host), does this job.",
-      {tip:"If presenting in Japanese makes you nervous, you are in good company: many Japanese first-year students find their first ゼミ発表 hard too, because academic speaking is new for everyone. It is a skill you build with practice, not a test of your Japanese."}
+      {tip:"If presenting in Japanese makes you nervous, you are not alone: many Japanese first-year students find their first ゼミ発表 hard too, because academic speaking is new for everyone. It is a skill you build with practice, not a test of your Japanese."}
     ]},
     {h:"The レジュメ: a handout, not a résumé", body:[
       "The [[rejume|レジュメ]] (*rejume*, also written レジメ, or called ハンドアウト or [配布]{はいふ}資料) is the handout that goes with your talk. Listeners use it to follow you, take notes on it and come back to it in the discussion. Your teacher decides its size and length; one or two A4 pages is common.",
@@ -71,7 +71,7 @@ ICA.addUnit({
         ["Closing","「以上で発表を終わります。ご清聴ありがとうございました。」","[清聴]{せいちょう} means listening attentively"],
         ["To Q&A","「ご質問やご意見がありましたら、お願いいたします。」","Or the 司会 says it"]
       ]},
-      "Notice the light touch of keigo: いたします for your own action, ご覧ください for the audience’s, ご説明します when you explain something to them. Lesson 3 explains why these work. You will also hear 「発表させていただきます」. It is very common and not wrong, but the plain 「発表いたします」 is enough, and stacking させていただきます on every verb sounds heavy (lesson 4).",
+      "Notice how lightly keigo is used: いたします for your own action, ご覧ください for the audience’s, ご説明します when you explain something to them. Lesson 3 explains why these work. You will also hear 「発表させていただきます」. It is very common and not wrong, but the plain 「発表いたします」 is enough, and stacking させていただきます on every verb sounds heavy (lesson 4).",
       {ex:"それでは、発表を始めます。経済学部3年のチェン・ウェイです。本日は、「大学生のアルバイトと学業の両立」について発表いたします。よろしくお願いいたします。\n本発表の構成は、次のとおりです。まず、研究の背景と目的を述べます。次に、調査の方法と結果を報告します。最後に、考察と今後の課題についてお話しします。", label:"Example: a 30-second opening", listen:"e1u8-l1-a1"}
     ]},
     {h:"Describing figures, trends and numbers", body:[
@@ -266,7 +266,7 @@ ICA.addUnit({
       "Compare the blunt 「それは違います。」 The content is the same, but the soft version shows you heard the other person’s point. It invites a reply instead of ending the exchange. 「〜ではないでしょうか」 is a question in form only. Everyone understands it as your opinion, put politely.",
       {warn:"Softening is not hiding. After the cushion, still say your point clearly. A disagreement wrapped in so many cushions that nobody can find it doesn’t help the discussion."}
     ]},
-    {h:"Listening, 相槌 and finding your way in", body:[
+    {h:"Listening, 相槌 and joining in", body:[
       "While others speak, Japanese listeners give frequent small signals called [[aizuchi|[相槌]{あいづち}]] (*aizuchi*): はい, ええ, そうですね, nods. They mean “I’m following”, not necessarily “I agree” (the same idea as a [[backchannel]] in English). With teachers, はい and そうなんですね are safe; some etiquette guides advise against a bare なるほど to a senior person, because it can sound like you are judging their point.",
       {list:[
         "**Prepare one contribution** before the ゼミ: a question or a comment on the reading.",
@@ -535,7 +535,7 @@ ICA.addUnit({
         ["先生も[懇親会]{こんしんかい}に参られますか。","先生も懇親会にいらっしゃいますか。","Adding れる to 参る doesn’t make it 尊敬語; use いらっしゃる"],
         ["先ほど私がおっしゃったように","先ほど申し上げたように","おっしゃる raises yourself"]
       ]},
-      "A quieter version of the same mistake: 「このデータベースは学外からもご利用できます」. ご〜できる is the potential of ご〜する, which is 謙譲語Ⅰ, so it describes your action. For the user’s action, use 尊敬語: 「ご利用になれます」 (or simply 「利用できます」). The guidelines’ rule is: make the 尊敬語 form first (ご利用になる), then make it potential (ご利用になれる). 「ご利用いただけます」 is also widely used and accepted.",
+      "A less obvious version of the same mistake: 「このデータベースは学外からもご利用できます」. ご〜できる is the potential of ご〜する, which is 謙譲語Ⅰ, so it describes your action. For the user’s action, use 尊敬語: 「ご利用になれます」 (or simply 「利用できます」). The guidelines’ rule is: make the 尊敬語 form first (ご利用になる), then make it potential (ご利用になれる). 「ご利用いただけます」 is also widely used and accepted.",
       {tip:"When unsure, ask: **whose action is this?** If it’s the professor’s, any form with 申, 参, 拝, 伺 or お〜する is a warning sign."}
     ]},
     {h:"Mistake 2: 二重敬語 (double keigo)", body:[
@@ -584,13 +584,13 @@ ICA.addUnit({
         ["Telling your professor what your mother said","「母が、先生によろしくと申しておりました。」","「お母さんがおっしゃっていました。」"],
         ["Your part-time office; a caller asks for your manager, 田中部長","「申し訳ございません。田中はただいま席を外しております。」","「田中部長はいらっしゃいません。」"]
       ]},
-      "At university the lines are softer than in business. Many students still say 〇〇先生 about their own supervisor when talking to a professor from elsewhere, often as 「[指導教員]{しどうきょういん}の山田先生」, while avoiding heavy 尊敬語 for them. University office staff may follow business-style ウチ・ソト on the phone. If you’re unsure, ask a 先輩 in your 研究室 what is usual there."
+      "At university the rules are less strict than in business. Many students still say 〇〇先生 about their own supervisor when talking to a professor from elsewhere, often as 「[指導教員]{しどうきょういん}の山田先生」, while avoiding heavy 尊敬語 for them. University office staff may follow business-style ウチ・ソト on the phone. If you’re unsure, ask a 先輩 in your 研究室 what is usual there."
     ]},
     {h:"Choosing the level: not too little, not too much", body:[
       {table:[
         ["Person","Usual level"],
         ["Classmates (in class or ゼミ)","です・ます with さん; plain speech among friends outside"],
-        ["先輩","です・ます, some keigo; follow their lead"],
+        ["先輩","です・ます, some keigo; follow their example"],
         ["Professors and office staff","です・ます plus keigo verbs and set phrases"],
         ["People from another university at a 学会","Keigo, as with professors"]
       ]},
@@ -672,8 +672,8 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e1u8-l5", title:"Emailing and visiting professors, and a send-off", minutes:60,
-   hook:{q:"Ana needs to email a professor about a report deadline. Which [件名]{けんめい} (subject line) is best?", options:["「こんにちは」","「[質問]{しつもん}」","「【[環境]{かんきょう}[社会学]{しゃかいがく}】レポートの[提出]{ていしゅつ}[期限]{きげん}についてのご[相談]{そうだん}（[文学部]{ぶんがくぶ}2[年]{ねん}　アナ・シルバ）」","(no subject: the message explains everything)"], answer:2, reveal:"**The specific one.** Professors receive many emails, and a vague or empty subject line may be overlooked or even mistaken for spam. A good [件名]{けんめい} names the course, the topic and who you are, so the professor knows what the email is before opening it. This lesson builds a whole email to a professor, a reply and a thank-you. Then it covers a visit to the [研究室]{けんきゅうしつ}. It ends with a send-off for this course and for IT CHICK Academy."},
+  {id:"e1u8-l5", title:"Emailing and visiting professors, and a goodbye", minutes:60,
+   hook:{q:"Ana needs to email a professor about a report deadline. Which [件名]{けんめい} (subject line) is best?", options:["「こんにちは」","「[質問]{しつもん}」","「【[環境]{かんきょう}[社会学]{しゃかいがく}】レポートの[提出]{ていしゅつ}[期限]{きげん}についてのご[相談]{そうだん}（[文学部]{ぶんがくぶ}2[年]{ねん}　アナ・シルバ）」","(no subject: the message explains everything)"], answer:2, reveal:"**The specific one.** Professors receive many emails, and a vague or empty subject line may be overlooked or even mistaken for spam. A good [件名]{けんめい} names the course, the topic and who you are, so the professor knows what the email is before opening it. This lesson builds a whole email to a professor, a reply and a thank-you. Then it covers a visit to the [研究室]{けんきゅうしつ}. It ends with a goodbye to this course and to IT CHICK Academy."},
    goals:[
      "Write a clear, polite email to a professor, with a specific 件名, correct 宛名, 名乗り, 用件 and 署名",
      "Reply to a professor and send a short thank-you",
@@ -693,7 +693,7 @@ ICA.addUnit({
       "The style is です・ます with keigo for the professor’s actions and いたします for yours (lessons 3 and 4). The general shape is the same as in English (see {{academic-emails}}); this lesson covers what is specifically Japanese."
     ]},
     {h:"The parts of an email", body:[
-      {fig:'<svg viewBox="0 0 340 470"><rect class="d-panel" x="10" y="8" width="320" height="454" rx="10" stroke-width="2"/><rect class="d-lup" x="22" y="20" width="296" height="44" rx="6" stroke-width="2"/><text x="34" y="38">件名</text><text class="s" x="34" y="56">course · topic · your name</text><rect class="d-soft" x="22" y="74" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="92">宛名</text><text class="s" x="34" y="108">山田先生</text><rect class="d-soft" x="22" y="124" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="142">挨拶</text><text class="s" x="34" y="158">お世話になっております。</text><rect class="d-soft" x="22" y="174" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="192">名乗り</text><text class="s" x="34" y="208">faculty · year · name</text><rect class="d-sage" x="22" y="224" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="242">用件</text><text class="s" x="34" y="258">why you are writing, first</text><rect class="d-sage" x="22" y="274" width="296" height="60" rx="6" stroke-width="2"/><text x="34" y="292">詳細・お願い</text><text class="s" x="34" y="310">short details, bullet options</text><text class="s" x="34" y="326">and a clear request</text><rect class="d-soft" x="22" y="344" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="362">結び</text><text class="s" x="34" y="378">よろしくお願いいたします。</text><rect class="d-gold" x="22" y="394" width="296" height="56" rx="6" stroke-width="2"/><text x="34" y="412">署名</text><text class="s" x="34" y="430">name · faculty · year</text><text class="s" x="34" y="446">student number · email</text></svg>', alt:"An email drawn as stacked boxes, top to bottom: 件名 (course, topic, your name); 宛名 (山田先生); 挨拶 (お世話になっております。); 名乗り (faculty, year, name); 用件 (why you are writing, first); 詳細・お願い (short details, bullet options and a clear request); 結び (よろしくお願いいたします。); 署名 (name, faculty, year, student number, email).", cap:"The order is fixed enough that professors read an email faster when it follows it."},
+      {fig:'<svg viewBox="0 0 340 470"><rect class="d-panel" x="10" y="8" width="320" height="454" rx="10" stroke-width="2"/><rect class="d-lup" x="22" y="20" width="296" height="44" rx="6" stroke-width="2"/><text x="34" y="38">件名</text><text class="s" x="34" y="56">course · topic · your name</text><rect class="d-soft" x="22" y="74" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="92">宛名</text><text class="s" x="34" y="108">山田先生</text><rect class="d-soft" x="22" y="124" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="142">挨拶</text><text class="s" x="34" y="158">お世話になっております。</text><rect class="d-soft" x="22" y="174" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="192">名乗り</text><text class="s" x="34" y="208">faculty · year · name</text><rect class="d-sage" x="22" y="224" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="242">用件</text><text class="s" x="34" y="258">why you are writing, first</text><rect class="d-sage" x="22" y="274" width="296" height="60" rx="6" stroke-width="2"/><text x="34" y="292">詳細・お願い</text><text class="s" x="34" y="310">short details, bullet options</text><text class="s" x="34" y="326">and a clear request</text><rect class="d-soft" x="22" y="344" width="296" height="40" rx="6" stroke-width="2"/><text x="34" y="362">結び</text><text class="s" x="34" y="378">よろしくお願いいたします。</text><rect class="d-gold" x="22" y="394" width="296" height="56" rx="6" stroke-width="2"/><text x="34" y="412">署名</text><text class="s" x="34" y="430">name · faculty · year</text><text class="s" x="34" y="446">student number · email</text></svg>', alt:"An email drawn as stacked boxes, top to bottom: 件名 (course, topic, your name); 宛名 (山田先生); 挨拶 (お世話になっております。); 名乗り (faculty, year, name); 用件 (why you are writing, first); 詳細・お願い (short details, bullet options and a clear request); 結び (よろしくお願いいたします。); 署名 (name, faculty, year, student number, email).", cap:"The order is fixed enough that professors read an email faster when it follows this order."},
       {table:[
         ["Part","What to write"],
         ["[[kenmei|[件名]{けんめい}]] (subject)","Course, topic and your name: 「【環境社会学】レポートの提出期限についてのご相談（文学部2年　アナ・シルバ）」"],
@@ -939,7 +939,7 @@ ICA.addUnit({
       {h:"Register"},
       "The spoken talk is in です・ます with light keigo: いたします for your own acts, ご覧ください and ご説明します toward the audience. 「発表させていただきます」 is common and accepted; 「発表いたします」 is simpler, and stacking させていただく on every verb sounds heavy. Avoid 話し言葉 markers (えっと, なんか, めっちゃ, sentence-initial で、) and use pauses instead of fillers.",
       {h:"Delivery"},
-      "Many teachers advise against reading the レジュメ or a full script aloud, since listeners can read the handout themselves and a read text loses contact with them. One university guide to ゼミ presentations also asks presenters to keep strictly to the time set (for example 30 minutes plus 10 for questions), to bring enough copies, and to tell listeners which part of the レジュメ they are on. Rehearse with a timer; conferences are stricter than ゼミ, and some ring a bell as a warning.",
+      "Many teachers advise against reading the レジュメ or a full script aloud, since listeners can read the handout themselves and you lose contact with them when you read. One university guide to ゼミ presentations also asks presenters to keep strictly to the time set (for example 30 minutes plus 10 for questions), to bring enough copies, and to tell listeners which part of the レジュメ they are on. Rehearse with a timer; conferences are stricter than ゼミ, and some ring a bell as a warning.",
       {h:"Field and institution differences"},
       "Some ゼミ use B4 paper, slide decks instead of handouts, or a fixed template; some expect 論点 on every レジュメ. Conference rules (slide formats, abstract 予稿 deadlines, timing) are in each conference’s call for papers. When in doubt, copy the local model and ask a 先輩.",
       {h:"Hedging in speech"},
@@ -972,7 +972,7 @@ ICA.addUnit({
      ],
      pro:[
       {h:"Why the concession pattern works"},
-      "確かに concedes something real, ただ or 〜が turns, and 〜ではないでしょうか states your view in question form. It keeps the other person’s face and leaves room for a reply, which suits discussion cultures that value harmony. But it is still a disagreement, and listeners hear it as one: don’t bury your point under so much softening that it disappears.",
+      "確かに concedes something real, ただ or 〜が turns, and 〜ではないでしょうか states your view in question form. It avoids embarrassing the other person and leaves room for a reply, which suits discussion cultures that value harmony. But it is still a disagreement, and listeners hear it as one: don’t hide your point under so much softening that it disappears.",
       {h:"相槌 and silence"},
       "[[aizuchi|相槌]] (はい, ええ, そうですね, nods) show you are following, not necessarily agreeing. With teachers, some etiquette guides advise against a bare なるほど, which can sound evaluative. Silence while people think is normal; some ゼミ wait for the teacher to call on people (指名), others are lively debates.",
       {h:"Criticism as help"},
@@ -1036,7 +1036,7 @@ ICA.addUnit({
      builder:[
       {h:"Wrong direction"},
       {table:[["✗","✓"],["先生が申したように","先生がおっしゃったように"],["（先生に）拝見してください","ご覧ください"],["（訪問者に）受付で伺ってください","受付でお尋ねください"],["先生は研究室におりますか","いらっしゃいますか"],["先生も参られますか","いらっしゃいますか"],["学外からもご利用できます","ご利用になれます"]]},
-      "Each of these uses a real keigo form, but for the wrong person: 申す, 拝見する, 伺う, おる and 参る are all for your own side’s actions. ご利用できます is a quieter case: ご〜できる is the potential of ご〜する (謙譲語Ⅰ), so for someone else’s action the 尊敬語 ご利用になれます (or plain 利用できます) is used.",
+      "Each of these uses a real keigo form, but for the wrong person: 申す, 拝見する, 伺う, おる and 参る are all for your own side’s actions. ご利用できます is a less obvious case: ご〜できる is the potential of ご〜する (謙譲語Ⅰ), so for someone else’s action the 尊敬語 ご利用になれます (or plain 利用できます) is used.",
       {h:"二重敬語, and accepted exceptions"},
       "Avoid おっしゃられる, お読みになられる, ご覧になられる and お帰りになられる. According to the guidelines, these are accepted by custom: お召し上がりになる and お見えになる, and お伺いする, お伺いいたす and お伺い申し上げる. Linking two correct forms with て (お読みになっていらっしゃる, 敬語連結) is generally acceptable, if heavy.",
       {h:"させていただく"},
@@ -1081,7 +1081,7 @@ ICA.addUnit({
      pro:[
       {h:"What university guides stress"},
       "Japanese university guides for students agree on the core: always write a specific subject line (one guide warns that emails without a subject may go unread and be deleted, and gives 「〇〇工学第一のレポートについての質問」 as a model); use your university account; introduce yourself before your question; and sign with university, faculty, year, student number and email. Some suggest tags such as 【質問】 and putting your name and student number in the subject.",
-      {h:"Slips that cost goodwill"},
+      {h:"Slips that make a bad impression"},
       {list:["No 件名 or a vague one (「質問」, 「お願い」)","No 名乗り, so the professor can’t tell who you are","Demands (「至急返信ください」) instead of a polite deadline (「〇日までにご返信いただけますと幸いです」)","Casual acceptance (「了解です」) instead of 「承知いたしました」","Attachments with no mention (write 「〜を添付いたしましたので、ご確認ください。」)","二重敬語 such as 先生がおっしゃられた"]},
       {h:"Channel and procedure"},
       "Check whether the course wants questions through its learning system or at オフィスアワー. For absences, deadlines and exams, the university may have an official procedure through the office; an email to the professor may not be enough. For the English-language side of emails to lecturers, see {{academic-emails}}."
@@ -1117,14 +1117,14 @@ ICA.addUnit({
       {h:"Follow-up"},
       "A short thank-you email on the same day (see {{emailing-japanese-professors}}) records what you agreed and what you’ll do next. If you promised to bring something next time, say so: 「次回は、修正したテーマ案をお持ちいたします。」",
       {h:"Variation"},
-      "Office hours, booking systems and door habits vary by university and professor. Some prefer online meetings; some keep doors open. Follow the professor’s lead and what the 研究室 does."
+      "Office hours, booking systems and habits about open doors vary by university and professor. Some prefer online meetings; some keep doors open. Do what the professor and the 研究室 do."
      ]
     },
     related:["emailing-japanese-professors","keigo-system","office-hours","supervision"],
     sources:[{t:"Tokyo Tech Study Tips vol. 6「東工大共通メールシステムの使い方・メールの書き方」(2021, PDF)", url:"https://www.titech.ac.jp/student-support/pdf/studytipsvol6-3.pdf"}],
     checked:"2026-11"},
 
-   {id:"academic-japanese-next-steps", title:"Academic Japanese: keeping going", aka:["after Academic Japanese","Academic Language send-off","keep learning"], tags:["academic Japanese","study skills"],
+   {id:"academic-japanese-next-steps", title:"Academic Japanese: keeping going", aka:["after Academic Japanese","goodbye to Academic Language","keep learning"], tags:["academic Japanese","study skills"],
     summary:"A map of what Academic Japanese covered, how to keep practicing, and where to go next in IT CHICK Academy.",
     levels:{
      starter:[

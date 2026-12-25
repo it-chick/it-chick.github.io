@@ -306,7 +306,7 @@ ICA.addUnit({
       "The model keeps the facts that volunteers need: what changes, when, what to do and who to ask. It drops the facts they don’t need, such as the system’s name and where the data is stored. Every short form is gone: ILS, SSO, IT, auth. It also uses “we” and “you”, which spoken English often does."
     ]},
     {h:"Same message, two audiences", body:[
-      "Now try the hook’s situation out loud. Keep the same message and change the words, the example and the pace for each audience.",
+      "Now try the situation from the first question out loud. Keep the same message and change the words, the example and the pace for each audience.",
       {h:"Your turn 3"},
       {lab:"speak", task:"a1u8-l2-s1", textLabel:"Your card", t:"Your turn 3: one message, two audiences", prompt:"Explain how to use the library’s self-checkout machine twice, about 30 seconds each: first for a class of 10-year-olds, then for adults in an evening English class. For each, use an example that fits them, avoid jargon, and end with one thing to do. That is about 60 seconds in total.", seconds:60, text:"**The message:** you can borrow books yourself at the self-checkout machine, in three steps. (1) Scan your library card. (2) Put your books on the pad, one at a time. (3) Take your receipt: it shows the return date.\n\n**Version A, about 30 seconds:** a class of 10-year-olds on a school visit.\n\n**Version B, about 30 seconds:** adults in an evening English class (intermediate level), visiting the library for the first time.\n\nFor each version: use an example or comparison that fits the listeners, avoid jargon, and end with one thing they should do.", rubric:["Version A had an example or comparison that fits 10-year-olds","Version B had an example that fits adults new to this library","Neither version used library or tech jargon, like “patron record” or “RFID”","Each version ended with one thing to do","Each version was about 30 seconds"], model:"It’s like the checkout at the supermarket, but for books."},
       "Play it back. Would a 10-year-old and a new adult visitor each feel the talk was for them? A model is at the start of the next part."
@@ -465,7 +465,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"“The broad topic was technology, and I narrowed it to scam text messages. My listeners are my neighborhood association, people from about twenty to eighty. It matters because almost everyone gets these messages, and some of our neighbors have lost money. It fits 3 minutes because I have three patterns to show, and one real example of each, with a quick tip for spotting it.”", label:"Model answer to Your turn 3 (about 30 seconds)"},
-      "The model moves quickly from broad to narrow, names the listeners and gives a reason to care. The last sentence proves the size: three points, one example each."
+      "The model moves quickly from broad to narrow, names the listeners and gives a reason to care. The last sentence shows that the topic is the right size: three points, one example each."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["A topic that needs a whole course","Climb down the ladder until two or three points fit the time"],["Choosing what interests only you","Find where you, the listeners and the occasion meet"],["Judging ideas while you list them","List first, judge later"],["Planning more words than the time allows","Make a time budget: about 135 words per minute"],["A topic you can’t check in time","Choose an angle you can support with reliable facts"]]}
@@ -834,7 +834,7 @@ ICA.addUnit({
     {h:"After the attention-getter", body:[
       "The attention-getter opens the door. The next sentences take listeners through it:",
       {list:["**Link:** connect the attention-getter to the topic. “That’s why we started the course.”","**Why it matters to them:** “It could be your child, your neighbor or you.”","**Credibility, briefly:** “I’ve taught first aid for ten years.”","**Central idea and preview:** “The course is free, it takes three Saturday mornings, and you’ll learn what to do for choking, burns and while you wait for an ambulance.”"]},
-      {warn:"**A myth to ignore.** You may hear that people now have an attention span of eight seconds, “shorter than a goldfish”, or that listeners always stop paying attention after ten minutes. Neither claim has good evidence. Neil Bradbury (2016) looked for the research behind the ten-minute claim. The most-quoted source hardly measured attention, and later studies had weak methods. Teachers mattered more than the format of the class. The eight-second figure came from a 2015 Microsoft Canada marketing report, which took it from a statistics website. Nobody has found a study behind it. A good opening matters because it tells listeners what to expect, not because a clock is running."}
+      {warn:"**A myth to ignore.** You may hear that people now have an attention span of eight seconds, “shorter than a goldfish”, or that listeners always stop paying attention after ten minutes. Neither claim has good evidence. Neil Bradbury (2016) looked for the research behind the ten-minute claim. The most-quoted source hardly measured attention, and later studies had weak methods. Teachers mattered more than the format of the class. The eight-second figure came from a 2015 Microsoft Canada marketing report, which took it from a statistics website. Nobody has found a study behind it. A good opening matters because it tells listeners what to expect, not because their attention will run out."}
     ]},
     {h:"Label the opening", body:[
       {h:"Your turn 2"},
@@ -1058,7 +1058,7 @@ ICA.addUnit({
    learn:[
     {h:"Three jobs of a closing", body:[
       {lead:"A talk that just stops leaves listeners confused. A talk that ends three times leaves them tired."},
-      "The [[serial-position-effect|serial position effect]] from the hook suggests that last words matter. *Exploring Public Speaking* (Chapter 8) gives a closing three jobs:",
+      "The [[serial-position-effect|serial position effect]] from the question at the start of this lesson suggests that last words matter. *Exploring Public Speaking* (Chapter 8) gives a closing three jobs:",
       {ol:["**Signal the end,** so listeners can get ready to collect your points.","**Restate the main points,** so they leave with the structure.","**End with a [[clincher]]:** a strong last line that makes the talk memorable."]},
       "The textbook suggests about 10 percent of the talk for the closing. In a 3-minute talk, that is about 20 to 30 seconds: three or four sentences."
     ]},
@@ -1315,7 +1315,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Four ways to deliver a talk", body:[
-      {lead:"Once a talk is planned, you need to decide how you will carry it to the front of the room."},
+      {lead:"Once a talk is planned, you need to decide how you will deliver it."},
       "*Exploring Public Speaking* describes four methods:",
       {table:[["Method","Strength","Risk"],["[[manuscript-delivery|Manuscript]]: reading a full script","Every word is exact","Your eyes stay on the page, and it often sounds flat"],["[[memorized-delivery|Memorized]]: a script learned by heart","There are no notes, so your hands and eyes are free","It takes a lot of time, one lost line can stop you, and it can sound recited"],["Impromptu: no preparation","It is natural and quick","It is easy to ramble or lose the point"],["[[extemporaneous-delivery|Extemporaneous]]: planned and practiced, spoken from brief notes","It sounds like conversation, it is easy to adjust, and your eyes stay on the listeners","It needs real practice, not just one look the night before"]]},
       "Impromptu speaking has its own tools, like PREP from lesson 5. Unit 12 practices it. This lesson is about the other three."
@@ -1328,7 +1328,7 @@ ICA.addUnit({
     ]},
     {h:"Two kinds of outline", body:[
       "*Exploring Public Speaking* (Chapter 6) describes two outlines for an extemporaneous talk:",
-      {list:["A [[preparation-outline|preparation outline]] is the full plan, in sentences. It has the purpose, the opening, the central idea and preview, each main point with its support, the connectives and the closing. You use it to plan and to check the talk. The textbook calls it the blueprint: you don’t live in a blueprint, but in the house built from it.","A [[speaking-outline|speaking outline]], or speaking notes, is what you hold while you speak. It has key words only, in large letters, with cues to yourself such as “PAUSE”, “SLOW” or “show photo”."]},
+      {list:["A [[preparation-outline|preparation outline]] is the full plan, in sentences. It has the purpose, the opening, the central idea and preview, each main point with its support, the connectives and the closing. You use it to plan and to check the talk. The textbook calls it the blueprint, like the plan for a house: you don’t live in the blueprint, but in the house built from it. So you don’t speak from this outline.","A [[speaking-outline|speaking outline]], or speaking notes, is what you hold while you speak. It has key words only, in large letters, with cues to yourself such as “PAUSE”, “SLOW” or “show photo”."]},
       "The textbook suggests a few cards of about 4 × 6 or 5 × 7 inches. It warns that the more you take with you, the more you will look down instead of at the listeners. Number your cards, so a dropped stack is easy to fix."
     ]},
     {h:"Example: from outline to card", body:[
@@ -1448,7 +1448,7 @@ ICA.addUnit({
    learn:[
     {h:"Your planning toolkit", body:[
       {lead:"Here is the unit as one checklist, in planning order."},
-      {table:[["Lesson","The habit"],["1 Purpose","Write one sentence: after my talk, these listeners will know, feel or do one thing"],["2 Audience","Ask who they are, what they think, and what the situation is"],["3 Topic","Climb down the ladder; make a time budget"],["4 Main points","Choose two or three, as full sentences, each with support"],["5 Patterns","Choose an order that fits the purpose; use PREP for short answers"],["6 Openings","Use an attention-getter, a link and a preview; don’t start with “My talk is about…”"],["7 Connectives","Use a preview, signposts, transitions and a summary"],["8 Closings","Signal the end once, restate the points, and end with a clincher"],["9 The ear","Use short sentences, few numbers and planned repetition"],["10 Notes","Plan in full, speak from key words, rehearse aloud"]]},
+      {table:[["Lesson","The habit"],["1 Purpose","Write one sentence: after my talk, these listeners will know, feel or do one thing"],["2 Audience","Ask who they are, what they think, and what the situation is"],["3 Topic","Climb down the ladder; make a time budget"],["4 Main points","Choose two or three, as full sentences, each with support"],["5 Patterns","Choose an order that fits the purpose; use PREP for short answers"],["6 Openings","Use an attention-getter, a link and a preview; don’t start with “My talk is about…”"],["7 Connectives","Use a preview, signposts, transitions and a summary"],["8 Closings","Signal the end once, restate the points, and end with a clincher"],["9 Writing for the ear","Use short sentences, few numbers and planned repetition"],["10 Notes","Plan in full, speak from key words, rehearse aloud"]]},
       "You don’t need to remember it all. The planning card in Your turn 1 asks for each step in turn."
     ]},
     {h:"Choose a topic", body:[
@@ -1503,7 +1503,7 @@ ICA.addUnit({
       "Play your starting recording, then your final one. In your notes, answer for **each** take:",
       {ol:["What was your first sentence?","Could a listener repeat your advice in one sentence?","Did you preview or signpost your reasons?","What was your last sentence? Did you signal the end once?","How long was it?","What is the one planning habit you most want to keep?"]},
       {ex:"Start: first sentence “Okay, so, my advice is… um… try the market.” No preview. The reasons ran together with “and also”. Last line: “So yeah, that’s it.” 72 seconds.\nFinal: started with a story about getting lost on my first day. Advice in one sentence: “Walk to work for your first two weeks.” Then “Two reasons” with “First” and “Second”. Closing: “So, two weeks on foot, and you’ll know this town better than people who have lived here for years.” 88 seconds.\nThe habit I want to keep: planning the last line before I start.", label:"Model: Zainab’s comparison"},
-      "If your two takes sound similar, that is useful information too. Planning habits show most in real talks you prepare for. Choose one habit and use it on purpose the next time you speak to a group."
+      "If your two takes sound similar, that is useful information too. You’ll see your planning habits most clearly in real talks that you prepare for. Choose one habit and use it on purpose the next time you speak to a group."
     ]},
     {h:"Keep it going", body:[
       "Three small habits keep these skills growing after the unit:",
@@ -1745,7 +1745,7 @@ ICA.addUnit({
       "Useful tools: one idea per sentence; subject and verb early; the key word at the end, where it is often stressed; verbs instead of heavy nouns (“when we start” for “the implementation of”); and no page words such as “above”, “i.e.” or “the aforementioned”."
      ],
      pro:[
-      "*Exploring Public Speaking* calls a talk “linear in time” and names the answer planned redundancy: purposeful repetition through the introduction, preview, connectives and summary. Using the same short phrase for the central idea each time helps listeners recognize it.",
+      "*Exploring Public Speaking* calls a talk “linear in time” and calls the solution planned redundancy: purposeful repetition through the introduction, preview, connectives and summary. Using the same short phrase for the central idea each time helps listeners recognize it.",
       "Numbers need care: keep one or two per point, round honestly (“almost half” for 47 percent, not for 38), make them human (“about one in four”) or compare them with something familiar. Test every draft by reading it aloud: fix stumbles, split sentences that need two breaths, and listen to a recording as a stranger would."
      ]},
     related:["thought-groups-focus","breath-and-posture","names-numbers-spelling","connectives-signposts"],

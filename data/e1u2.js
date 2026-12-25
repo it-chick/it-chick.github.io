@@ -121,7 +121,7 @@ ICA.addUnit({
         ["Formal writing uses long, rare words.","It uses precise words. Short common words are often best."],
         ["Phrasal verbs are always wrong.","Many (carry out, focus on) are standard. Change the conversational ones."],
         ["Never write “I”.","It depends on the field and the guide. Many now accept it."],
-        ["Formal means passive verbs everywhere.","Use the passive when it helps (Lesson 3), not as a disguise."],
+        ["Formal means passive verbs everywhere.","Use the passive when it helps (Lesson 3), not to hide who acted."],
         ["US spelling (or UK spelling) is the correct one.","Both are correct. Be consistent."]
       ]},
       {terms:["contraction","phrasal-verb"]}
@@ -589,7 +589,7 @@ ICA.addUnit({
       {table:[
         ["Relationship","Signals","What it claims"],
         ["Addition","moreover, furthermore, in addition, also","Here is another point in the same direction."],
-        ["Contrast","however, in contrast, by contrast, on the other hand","The next idea differs from or pulls against the last."],
+        ["Contrast","however, in contrast, by contrast, on the other hand","The next idea differs from or goes against the last."],
         ["Concession","nevertheless, nonetheless, even so","The next idea is true despite what was just said."],
         ["Result","therefore, thus, consequently, as a result, hence","The next idea follows from the last."],
         ["Example","for example, for instance","Here is a specific case of the general point."],
@@ -1010,8 +1010,8 @@ ICA.addUnit({
       "**Common learner patterns to check in your own writing**: missing articles before singular countable nouns (“Survey showed…”), plural forms of uncountable nouns (“informations”, “equipments”), agreement with the wrong noun in long subjects, the present perfect with a finished time (“In 2020, we have collected…”) and passives of verbs that take no object (“was occurred”)."
      ],
      pro:[
-      "Article choice depends on what writer and reader share, which is why simple rules leak. Generic reference can use three forms: “The smartphone has changed reading habits”, “Smartphones have changed…” and (less often) “A smartphone can…”. Fixed expressions follow their own patterns (“at home”, “by car”, “in practice”) and some differ between varieties (UK “in hospital”, “at university”; US “in the hospital”, “in college”). Proper names mostly take no article, except plural names and many names containing common nouns (the Philippines, the United Kingdom) and rivers and oceans.",
-      "Agreement often follows meaning (notional number) rather than strict grammatical form. Some cases are fully standard in writing (“A number of studies have…”, “The majority of participants were…”); others, such as plural verbs after collective nouns, depend on the variety. “None of the samples was/were” is both used; traditional guides prefer singular, and modern usage accepts plural. When guides disagree, consistency and clarity matter more than the choice.",
+      "Article choice depends on what writer and reader share, which is why simple rules don’t always work. Generic reference can use three forms: “The smartphone has changed reading habits”, “Smartphones have changed…” and (less often) “A smartphone can…”. Fixed expressions follow their own patterns (“at home”, “by car”, “in practice”) and some differ between varieties (UK “in hospital”, “at university”; US “in the hospital”, “in college”). Proper names mostly take no article, except plural names and many names containing common nouns (the Philippines, the United Kingdom) and rivers and oceans.",
+      "Agreement often follows meaning (notional number) rather than strict grammatical form. Some cases are fully standard in writing (“A number of studies have…”, “The majority of participants were…”); others, such as plural verbs after collective nouns, depend on the variety. “None of the samples was/were” can take either verb; traditional guides prefer singular, and modern usage accepts plural. When guides disagree, consistency and clarity matter more than the choice.",
       "Tense in reporting also carries **stance**: present (“Lee argues”) can present a view as current and alive in the debate; past (“Lee found”) ties a finding to a specific study. Writers sometimes switch tense to show which ideas they still treat as current.",
       "The passive interacts with information structure: it lets writers keep the topic in subject position and move long or new information to the end (given information first, new information last). It is also used for distancing (“It has been argued that…”). Critical discourse analysts note that agentless passives and nominalizations can obscure responsibility, for example in reports about job losses or evictions. In analytical writing, ask whether the actor matters, and name it when it does."
      ]},
@@ -1152,10 +1152,10 @@ ICA.addUnit({
      ],
      pro:[
       "Many style guides and the OpenStax handbook recommend action verbs over noun phrases with weak verbs (reach a decision → decide; hold a meeting → meet). This also tends to make the actor visible, which matters in analytical and policy writing.",
-      "Dense noun phrases are partly a feature of the genre: research writing packs information into nouns, and readers in a field are used to it. Concision for an expert audience is not the same as simplicity for a general one. Edit to the reader you have.",
-      "Some apparent wordiness does real work. “A total of 25 participants” is redundant in mid-sentence, but some style guides prefer not to begin a sentence with a numeral, so writers may use it there. “In order to” can occasionally prevent ambiguity in a long sentence. Hedges and limitations are essential content.",
+      "Dense noun phrases are partly a feature of the genre: research writing packs information into nouns, and readers in a field are used to it. Concision for an expert audience is not the same as simplicity for a general one. Edit for the reader you actually have.",
+      "Some words that look unnecessary are useful. “A total of 25 participants” is redundant in mid-sentence, but some style guides prefer not to begin a sentence with a numeral, so writers may use it there. “In order to” can occasionally prevent ambiguity in a long sentence. Hedges and limitations are essential content.",
       "Word limits in assignments and journals make concision a practical necessity. A useful order of cuts: first remove repetition of ideas between paragraphs; then empty openers and redundancy; then over-hedging; only then consider cutting content.",
-      "Concision also interacts with cohesion. Removing every repeated key term or every “this + noun” can make text shorter but harder to follow. The goal is economy of meaning, not the smallest possible word count."
+      "Concision also interacts with cohesion. Removing every repeated key term or every “this + noun” can make text shorter but harder to follow. The goal is to say what you mean without waste, not to reach the smallest possible word count."
      ]},
     related:["hedging-and-boosting","formal-informal-choices","noun-phrases-nominalisation","academic-style"],
     read:[{book:"owg", where:"Handbook, section H3 “Clear and Effective Sentences”: “Conciseness”"}],

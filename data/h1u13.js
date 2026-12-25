@@ -240,7 +240,7 @@ ICA.addUnit({
    "id": "h1u13-cp09",
    "lesson": "h1u13-l5",
    "level": 2,
-   "q": "A waiter asks a woman’s grandson what she’d like to eat. What’s the best repair?",
+   "q": "A waiter asks a woman’s grandson what she’d like to eat. What’s the best way to fix this?",
    "options": [
     {
      "t": "The grandson orders something soft for her",
@@ -356,7 +356,7 @@ ICA.addUnit({
      "About 9 in 10"
     ],
     "answer": 0,
-    "reveal": "**About 4 in 10.** The report counted a little over a third, 38%. The rest were people in other shapes: relatives of several generations together, couples alone, one parent with children, people on their own, and more. So the family in many picture books is real, and it’s also only one picture among many."
+    "reveal": "**About 4 in 10.** The report counted a little over a third, 38%. The rest lived in other ways: relatives of several generations together, couples alone, one parent with children, people on their own, and more. So the family in many picture books is real, and it’s also only one picture among many."
    },
    "learn": [
     {
@@ -374,7 +374,7 @@ ICA.addUnit({
        ]
       },
       "So a student who shares a kitchen with two friends has a household there. Her family may be a bus ride away, or a flight. And a father who works abroad is still family, although he eats somewhere else tonight.",
-      "This lesson is for daily life: meeting a neighbor, writing an invitation, filling in a form, or thinking about who’s in your own corner. For how sociologists study families, see the Social Sciences lesson “Families and kinship” and {{family|its codex entry}}."
+      "This lesson is for daily life: meeting a neighbor, writing an invitation, filling in a form, or thinking about who’s there to support you. For how sociologists study families, see the Social Sciences lesson “Families and kinship” and {{family|its codex entry}}."
      ]
     },
     {
@@ -564,7 +564,7 @@ ICA.addUnit({
         ],
         [
          "Asking for details to be friendly",
-         "Offer a door: “Tell me about the people around you, if you like”"
+         "Invite them to share: “Tell me about the people around you, if you like”"
         ],
         [
          "Feeling that your own map is too small",
@@ -891,13 +891,13 @@ ICA.addUnit({
      "body": [
       "**[[life-attachment|Attachment]]** is the bond that a baby builds with the few people who care for them again and again. The British psychiatrist John Bowlby wrote about it in the middle of the 20th century. The psychologist Mary Ainsworth then watched real families, first in Uganda and later in Baltimore, in the United States.",
       "One of her ideas is easy to see on any playground. A child walks away to look at a beetle, turns around to check that you’re there, and walks on. You’re the **[[life-secure-base|secure base]]**. When something is scary, the child comes back, gets comfort, and leaves again.",
-      "The word often arrives with worry attached. So here’s what it **doesn’t** mean:",
+      "People often worry when they hear this word. So here’s what it **doesn’t** mean:",
       {
        "list": [
         "It doesn’t mean one person only. Babies can be attached to several people.",
         "It doesn’t mean carrying the baby all day, or never leaving.",
         "It isn’t one style of parenting, and it isn’t a test that you pass or fail.",
-        "It doesn’t close at a certain birthday. Children also build close bonds later, for example with adoptive or foster parents."
+        "There’s no birthday after which it’s too late. Children also build close bonds later, for example with adoptive or foster parents."
        ]
       },
       {
@@ -1004,7 +1004,7 @@ ICA.addUnit({
         "Where there’s malaria, the World Health Organization advises a **bed net** over the sleeping baby."
        ]
       },
-      "Families in many countries share a bed with their babies, and official advice differs. Some health bodies advise against it in general. Others, such as the health service in the United Kingdom, say that a separate cot is safest, and also explain how to make sharing less risky. They warn **not** to share a bed if you or your partner smoke, or have drunk alcohol, or have taken a drug or medicine that makes you sleepy. The same goes if the baby was born early or very small. Ask your midwife or nurse openly.",
+      "Families in many countries share a bed with their babies, and official advice differs. Some health bodies advise against it in general. Others, such as the health service in the United Kingdom, say that a separate crib is safest, and also explain how to make sharing less risky. They warn **not** to share a bed if you or your partner smoke, or have drunk alcohol, or have taken a drug or medicine that makes you sleepy. The same goes if the baby was born early or very small. Ask your midwife or nurse openly.",
       {
        "h": "Food for small children"
       },
@@ -1021,7 +1021,7 @@ ICA.addUnit({
       },
       "All babies cry. Many cry more from about two weeks of age, and less from around three months. Try food, a dry diaper, a cuddle, a walk, a quiet voice. Sometimes nothing works, and that isn’t your failure. If a baby cries without a stop, or the cry sounds different from usual, ask a health worker. It can be a sign of illness.",
       {
-       "warn": "**Never shake a baby**, not even for a moment. It can cause lasting injury or death. If you feel that you’re reaching your limit, put the baby on their back in a safe place, such as the cot, and leave the room for a few minutes, 10 at most. Breathe. Call someone. Then go back and check. Get medical help right away if a baby has trouble breathing, is hard to wake, or seems seriously ill. A baby under three months with a temperature of 38 °C (100.4 °F) or more needs emergency help, too."
+       "warn": "**Never shake a baby**, not even for a moment. It can cause lasting injury or death. If you feel that you’re reaching your limit, put the baby on their back in a safe place, such as the crib, and leave the room for a few minutes, 10 at most. Breathe. Call someone. Then go back and check. Get medical help right away if a baby has trouble breathing, is hard to wake, or seems seriously ill. A baby under three months with a temperature of 38 °C (100.4 °F) or more needs emergency help, too."
       }
      ]
     },
@@ -1092,7 +1092,7 @@ ICA.addUnit({
       {
        "list": [
         "**On a bus,** a baby looks at you over a shoulder. That’s a serve. Raise your eyebrows.",
-        "**At a family lunch,** you can cut the grapes without a speech.",
+        "**At a family lunch,** you can cut the grapes without giving a lecture.",
         "**With a tired new parent,** “I’ll hold the baby while you shower” is worth more than advice."
        ]
       },
@@ -1214,9 +1214,9 @@ ICA.addUnit({
      "q": "You’re alone with a baby who has cried for an hour. You’ve tried everything, and you feel that you’re losing control. What’s the safest next step?",
      "options": [
       {
-       "t": "Put the baby on their back in the cot, leave the room and call someone",
+       "t": "Put the baby on their back in the crib, leave the room and call someone",
        "ok": true,
-       "why": "The baby is much safer crying in the cot for a few minutes than with someone who’s losing control."
+       "why": "The baby is much safer crying in the crib for a few minutes than with someone who’s losing control."
       },
       {
        "t": "Shake the baby gently to stop the crying",
@@ -1392,14 +1392,14 @@ ICA.addUnit({
      "Everyone, by the same amount"
     ],
     "answer": 1,
-    "reveal": "**The teenagers, but not the adults.** The surprise is in the other half: alone, the same teenagers took fewer risks. So they could drive carefully in the game. The company changed what felt exciting. It was a small study with a game, not real traffic. Still, it’s kinder and more useful than “teenagers don’t think”."
+    "reveal": "**The teenagers, but not the adults.** The surprise is in the other half: alone, the same teenagers took fewer risks. So they could drive carefully in the game. Having friends there changed what felt exciting. It was a small study with a game, not real traffic. Still, it’s kinder and more useful than “teenagers don’t think”."
    },
    "learn": [
     {
      "h": "The expert at the kitchen table",
      "body": [
       {
-       "lead": "A nine-year-old explains a card game to you. There are eleven rules, two exceptions and a dragon. If you get one wrong, you’ll hear about it."
+       "lead": "A nine-year-old explains a card game to you. There are eleven rules, two exceptions and a dragon. If you get one wrong, they’ll be sure to tell you."
       },
       "This is a wonderful age for rules, collections and fairness. Between about 6 and 11, many children get better at planning, remembering and seeing another person’s side. Friends become important. So does the feeling: *I can do this.*",
       "That feeling doesn’t come from praise alone. It comes from doing real things that turn out all right: a letter posted, an egg fried, a small cousin comforted.",
@@ -1490,7 +1490,7 @@ ICA.addUnit({
     {
      "h": "Rules in three baskets",
      "body": [
-      "Young people need freedom **and** a floor under their feet. A simple way to talk about it is with three baskets.",
+      "Young people need freedom **and** some firm limits. A simple way to talk about it is with three baskets.",
       {
        "table": [
         [
@@ -1526,7 +1526,7 @@ ICA.addUnit({
       {
        "h": "When to look for help"
       },
-      "Moods change, and that’s normal. Look for help if a change is big or stays for **more than two weeks or so**: no more joy in things they loved, very little or very much sleep, not eating, no friends, much fear or anger. A school counselor, a nurse or a doctor is a good first door.",
+      "Moods change, and that’s normal. Look for help if a change is big or stays for **more than two weeks or so**: no more joy in things they loved, very little or very much sleep, not eating, no friends, much fear or anger. A school counselor, a nurse or a doctor is a good person to go to first.",
       {
        "warn": "If a young person says that they want to die or to hurt themselves, take it seriously. Stay with them, listen, and get help right away: emergency services, a doctor or a crisis line. Don’t promise to keep it a secret. [Find a Helpline](https://findahelpline.com) lists lines by country. Asking calmly and directly doesn’t put the idea into someone’s head."
       }
@@ -1905,7 +1905,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "The clock that nobody signed for",
+     "h": "The clock that nobody agreed to",
      "body": [
       {
        "lead": "A birthday lunch. Somebody passes the rice and asks: “So, when are you getting a real job?” Or married. Or a house. Or a second child."
@@ -1914,7 +1914,7 @@ ICA.addUnit({
       "In the 1960s the American psychologist Bernice Neugarten and her colleagues described this feeling. Societies have an unwritten timetable: the “right” age to finish school, to marry, to be settled, to stop working. She called it the **[[life-social-clock|social clock]]**. People notice when they’re early or late, and so does the rest of the table.",
       "A clock on which two countries can’t agree isn’t a law of nature. The timetable changes from place to place, from grandparents to grandchildren, and with the price of an apartment. In some places it’s normal to live with your parents until you marry, and after. In others people move out at 19.",
       {
-       "key": "Adult life has no correct timetable. There’s only yours, and the weather it has to pass through."
+       "key": "Adult life has no correct timetable. There’s only yours, and whatever life brings along the way."
       }
      ]
     },
@@ -1927,7 +1927,7 @@ ICA.addUnit({
        "alt": "Three rows of boxes. Neighbor A: study, job, partner, child, new job. Neighbor B: child, job, move, study, choir. Neighbor C: job, care, move, friends, study.",
        "cap": "None of the three is behind. They took the pieces in a different order, and some pieces are missing on purpose."
       },
-      "When does a person become an adult? A law may give an age, often 18. Some communities have a ceremony. Many people say something quieter: I pay my way, I decide for myself, or I take care of my parents.",
+      "When does a person become an adult? A law may give an age, often 18. Some communities have a ceremony. Many people say something quieter: I pay my own bills, I decide for myself, or I take care of my parents.",
       "The psychologist Jeffrey Arnett suggested the name **[[life-emerging-adulthood|emerging adulthood]]** for the years from the late teens through the twenties, when many people try out studies, jobs, places and partners. He wrote himself that it exists only where a culture gives young people that time. Critics add that it describes people with money to try things. Many others start full-time work, or raise children, at 17. Both can be true at once, even on the same street."
      ]
     },
@@ -2017,9 +2017,9 @@ ICA.addUnit({
         ]
        ]
       },
-      "Four anchors are enough, and one is a start. After a few weeks you’ll notice that somebody at the tea stall knows your order. That’s a small floor.",
+      "Four anchors are enough, and one is a start. After a few weeks you’ll notice that somebody at the tea stall knows your order. That’s a bit of firm floor under your feet.",
       {
-       "tip": "If you’ve felt very low or anxious for more than two weeks or so, or daily life has become hard to manage, please talk to a health worker. Anchors are good company, but they don’t replace care."
+       "tip": "If you’ve felt very low or anxious for more than two weeks or so, or daily life has become hard to manage, please talk to a health worker. Anchors help a lot, but they don’t replace care."
       }
      ]
     },
@@ -2061,7 +2061,7 @@ ICA.addUnit({
          "Try this"
         ],
         [
-         "Comparing your inside with someone else’s photos",
+         "Comparing how you feel inside with someone else’s photos",
          "Ask that person how the year really was"
         ],
         [
@@ -2446,14 +2446,14 @@ ICA.addUnit({
       "In Harare, Zimbabwe, there are wooden benches in the grounds of clinics. On one end sits a “grandmother”, a trained health worker from the community. On the other end sits somebody who’s been “thinking too much”. In Shona, a language of Zimbabwe, the word is *kufungisisa*.",
       "The psychiatrist Dixon Chibanda is one of the founders of this **Friendship Bench**. In a trial published in 2016, people who had talked with the grandmothers had fewer signs of depression and anxiety six months later than people who got the usual care. The program then grew to more clinics and other cities.",
       "The visitors get help. And what do the grandmothers get? A place where their patience, their stories and their good ears are needed.",
-      "Purpose doesn’t have to be that big. It can be seedlings on a balcony, a grandchild’s homework, a vote, a prayer group, a chess partner who must be beaten. It needn’t be useful to anyone, either. After a long working life, a person may want to do beautifully little.",
+      "Purpose doesn’t have to be that big. It can be seedlings on a balcony, a grandchild’s homework, a vote, a prayer group, a chess partner who must be beaten. It needn’t be useful to anyone, either. After a long working life, a person may want to do very little, and enjoy it.",
       {
        "tip": "Ask an older person for something real: “How do you get your bread so soft?” or “Would you look over this letter?” Then really use the answer."
       }
      ]
     },
     {
-     "h": "Ageism: the last joke at the table",
+     "h": "Ageism: the joke that people still laugh at",
      "body": [
       "**{{ageism|Ageism}}** means stereotypes, prejudice or unfair treatment because of age. It can hit the young too: “You’re 22, what do you know?” It appears in rules, between people, and inside our own heads: “I’m too old for that.”",
       {
@@ -2598,7 +2598,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**In a shop,** the change is being counted slowly. You have thirty seconds. Give them away.",
+        "**In a shop,** the change is being counted slowly. You can spare thirty seconds, so wait without rushing anyone.",
         "**In a job advertisement,** “young team” can keep good people from applying.",
         "**In the mirror,** you’ll hear “I’m too old for this color”. Says who?"
        ]
@@ -2831,7 +2831,7 @@ ICA.addUnit({
       "write": "I learned…"
      },
      {
-      "t": "A walk with other eyes",
+      "t": "A walk through someone else’s eyes",
       "how": [
        "Walk a way you know well, or look at your own home. Go slowly.",
        "Where would a bench, a rail, a lamp or bigger letters help?",
@@ -2982,14 +2982,14 @@ ICA.addUnit({
        ]
       },
       "The American researcher Pauline Boss gave a name to one very hard kind: **[[life-ambiguous-loss|ambiguous loss]]**, a loss that isn’t clear and has no ending. A person is missing. Or a mother with dementia is in the room, and yet you miss her. Or your family is alive and well, on the other side of a border. There’s no date to mark, so people around you may not notice.",
-      "You can give such a loss a small shape of your own. Light a candle, plant something, write a letter that you don’t send, or tell one person: “Today is the day I left.”",
+      "You can mark such a loss in your own small way. Light a candle, plant something, write a letter that you don’t send, or tell one person: “Today is the day I left.”",
       "Good changes can carry grief too. You can love the new baby and miss your old evenings. Two feelings may share one heart."
      ]
     },
     {
      "h": "What helps, and what to say",
      "body": [
-      "When it’s your own loss, make the days small. Drink something, eat something, sleep when you can, step outside once. Say yes to the soup. Say “not today” when you need to. Big decisions can often wait a little.",
+      "When it’s your own loss, keep your days simple. Drink something, eat something, sleep when you can, step outside once. Say yes when someone offers soup. Say “not today” when you need to. Big decisions can often wait a little.",
       "When it’s somebody else’s, you may be afraid of the wrong words. Most people remember who came, more than what was said.",
       {
        "table": [
@@ -3075,7 +3075,7 @@ ICA.addUnit({
        "list": [
         "**Does yours say it plainly?** “I’m sorry about your brother” is better than “I heard about your situation”.",
         "**Does it leave him free?** He can talk, or sit, or go.",
-        "**Is the offer small and exact?** Tea now. A taken shift on Friday. The report that you’ll finish for him.",
+        "**Is the offer small and exact?** Tea now. A shift on Friday that you’ll take for him. The report that you’ll finish for him.",
         "**Did you leave out “at least” and “you should”?** Good."
        ]
       },
@@ -3536,7 +3536,7 @@ ICA.addUnit({
         [
          "1 Six weeks",
          "Safety, for the baby and for the father",
-         "“Put her in the cot on her back. I’ll stay near. Go outside and breathe”"
+         "“Put her in the crib on her back. I’ll stay near. Go outside and breathe”"
         ],
         [
          "2 Four",
@@ -3582,7 +3582,7 @@ ICA.addUnit({
     {
      "h": "The swap test",
      "body": [
-      "Now to the sentences that sneak in. Is this fair, or is it a stereotype? Try the **[[life-swap-test|swap test]]**: put a different age, or a different group, into the sentence, and listen again.",
+      "Now to the sentences that slip past us. Is this fair, or is it a stereotype? Try the **[[life-swap-test|swap test]]**: put a different age, or a different group, into the sentence, and listen again.",
       {
        "ex": "“She’s 70 and still learning English. How cute!”\n→ “She’s 30 and still learning English. How cute!”",
        "label": "Swap the age",
@@ -3646,12 +3646,12 @@ ICA.addUnit({
      "body": [
       {
        "ol": [
-        "The joke is on grandmothers. Try: “Our web menu is easy. Would you like paper? Just ask.”",
+        "The joke makes fun of grandmothers. Try: “Our web menu is easy. Would you like paper? Just ask.”",
         "**It can stay.** Water is a real danger for young children, and the reason is safety. Pools choose different ages, so read the sign where you are.",
         "The age is fine as a rough guide to difficulty. The other half isn’t needed: “Knitting set, from about 8 years. Model airplane, from about 8 years.” And maybe one child wants to knit a scarf for the pilot."
        ]
       },
-      "Did you find it hard to see number 1? That’s because it’s friendly. Many stereotypes smile."
+      "Did you find it hard to see number 1? That’s because it’s friendly. Many stereotypes sound friendly."
      ]
     },
     {

@@ -174,7 +174,7 @@ ICA.addUnit({
       {h:"Your turn 2"},
       "Now change the rule in its one place. On line 2, change `.title()` to `.upper()`, and run again:",
       {ex:"Monday: AMARA\nTuesday: KENJI\nWednesday: LUCÍA", label:"Expected output", mono:true},
-      "One change, three lines of output changed. That is what DRY buys you."
+      "One change, three lines of output changed. That is the benefit of DRY."
     ]},
     {h:"When not to merge", body:[
       "DRY can be overdone. Two pieces of code that look alike today may need to change for different reasons tomorrow. Say a store works out the tax on invoices and the tax on reports with the same formula, but the two rules are set by different people. If you merge them into one function, a change to one rule silently changes the other.",
@@ -261,7 +261,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Comments and docstrings ===================== */
   {id:"t2u10-l7", title:"Comments that explain why, and docstrings", minutes:50,
-   hook:{q:"Which comment helps the next reader most?", options:["`# add 1 to guests`, above `guests = guests + 1`","`# The host isn’t on the sign-up list but still needs a seat`, above `guests = guests + 1`","`# guests`, above `guests = guests + 1`","No comment at all, because comments make programs slower"], answer:1, reveal:"The second one tells the reader something the code can’t: **why** one is added. The first and third only repeat the code. Comments don’t slow a program down at all, because Python skips them. This lesson is about comments that earn their place, and about docstrings: notes that say what a function promises."},
+   hook:{q:"Which comment helps the next reader most?", options:["`# add 1 to guests`, above `guests = guests + 1`","`# The host isn’t on the sign-up list but still needs a seat`, above `guests = guests + 1`","`# guests`, above `guests = guests + 1`","No comment at all, because comments make programs slower"], answer:1, reveal:"The second one tells the reader something the code can’t: **why** one is added. The first and third only repeat the code. Comments don’t slow a program down at all, because Python skips them. This lesson is about comments that are worth keeping, and about docstrings: notes that say what a function promises."},
    goals:[
      "Tell a comment that explains why from one that only repeats the code",
      "Fix or remove comments that are wrong or out of date",
@@ -324,7 +324,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t2u10-l1-x2", after:0, type:"sort", q:"Sort these comments: which ones earn their place, and which only repeat the code?", buckets:["Explains why (keep)","Repeats the code (remove or rename instead)"], items:[
+    {id:"t2u10-l1-x2", after:0, type:"sort", q:"Sort these comments: which ones are worth keeping, and which only repeat the code?", buckets:["Explains why (keep)","Repeats the code (remove or rename instead)"], items:[
       {t:"`# loop over the names` above `for name in names:`", b:1, why:"The code already says this clearly. The comment doesn’t add anything, and it can go out of date."},
       {t:"`# The council’s file uses ; not , between columns`", b:0, why:"This explains a surprising choice that the code can’t explain by itself."},
       {t:"`# set x to 5` above `x = 5`", b:1, why:"The comment only repeats the code. If `x` needs explaining, give it a better name."},
@@ -416,7 +416,7 @@ ICA.addUnit({
       "One more rule from *Automate the Boring Stuff*: asserts are for **programmer** errors, not user errors. Don’t use `assert` to check what a user typed, because Python can be run in a mode that skips asserts. Use `if` and a clear message for user input instead.",
       {h:"Common misconceptions"},
       {list:[
-        "**“Tests are for big projects.”** A three-line test pays off the first time you change a function and it tells you something broke.",
+        "**“Tests are for big projects.”** A three-line test is worth it the first time you change a function and it tells you something broke.",
         "**“All tests pass, so there are no bugs.”** It only means the cases you wrote behave as you expected.",
         "**“Writing tests takes longer than checking by hand.”** Only the first time. After that, checking everything costs one press of ▶ Run.",
         "**“A failing test is bad news.”** It is the test doing its job, before a user finds the problem."
@@ -539,7 +539,7 @@ ICA.addUnit({
       {warn:"Installing a package runs code written by strangers on your computer. Check the name carefully: attackers publish packages with names one letter different from popular ones. Lesson 11 shows how to check a package before you install it."},
       {h:"Common misconceptions"},
       {list:[
-        "**“I should commit `.venv` so others don’t have to install anything.”** It won’t work on their computer. `requirements.txt` is the list that travels.",
+        "**“I should commit `.venv` so others don’t have to install anything.”** It won’t work on their computer. `requirements.txt` is the list you share.",
         "**“I installed it yesterday, so it’s there.”** It is there, inside the environment. Activate the environment in each new terminal window.",
         "**“`pip install` and `python -m pip install` are the same.”** Often they are. The `-m` form makes sure pip installs into the Python you named.",
         "**“If pip can install it, it must be safe.”** Anyone can publish on PyPI or npm. Being installable isn’t the same as being trustworthy."
@@ -884,7 +884,7 @@ ICA.addUnit({
         "**“Public on GitHub means anyone can use it.”** Without a license, others can look at it but have no clear right to reuse it.",
         "**“I deleted the secret, so it’s gone.”** It is still in the history. Revoke it and make a new one.",
         "**“`.gitignore` removes files from Git.”** It only stops untracked files from being added. Files Git already tracks need `git rm --cached`.",
-        "**“A README is only for big projects.”** Five short lines help the next person, often you, more than nothing."
+        "**“A README is only for big projects.”** Even five short lines help the next person, often you."
       ]}
     ]}
    ],
@@ -976,7 +976,7 @@ ICA.addUnit({
       {list:[
         "**Context**: your level, the language, and what the code is for. For a real problem, also paste the relevant code, cut down to the smallest piece that shows the problem (a [[minimal-example|minimal example]], Unit 10), and the **full** error message.",
         "**Rules** (programmers say **constraints**): what the answer must or mustn’t do, such as “standard library only” or “don’t rename my functions”.",
-        "**Examples**: an input with its expected output pins down what you mean better than any description. Include an edge case.",
+        "**Examples**: an input with its expected output shows what you mean more exactly than any description. Include an edge case.",
         "**A request to explain**, so you can learn from it and check its thinking.",
         "**Small steps**: one function or one change at a time is far easier to check than a whole program."
       ]},
@@ -1052,7 +1052,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Checking AI-written code ===================== */
   {id:"t2u10-l11", title:"Checking AI-written code: read it, run it, test it", minutes:60,
-   hook:{q:"An AI tool gives Ana a function. She runs it once, with one input, and it prints a sensible answer. What does she know now?", options:["The function is correct","The function works for that one input","The function is correct, as long as the AI said so","Nothing at all, because AI code can’t be tested"], answer:1, reveal:"One good run proves one good run. The function might still be wrong for other inputs, especially edge cases. This lesson walks through a real-looking AI answer that runs without errors and is still wrong, and shows the four checks that catch it: read it, run it, test it, and make sure you understand it."},
+   hook:{q:"An AI tool gives Ana a function. She runs it once, with one input, and it prints a sensible answer. What does she know now?", options:["The function is correct","The function works for that one input","The function is correct, as long as the AI said so","Nothing at all, because AI code can’t be tested"], answer:1, reveal:"One good run only shows that it worked that one time. The function might still be wrong for other inputs, especially edge cases. This lesson walks through a real-looking AI answer that runs without errors and is still wrong, and shows the four checks that catch it: read it, run it, test it, and make sure you understand it."},
    goals:[
      "Follow a review loop: read, run, test and understand, before you keep any code",
      "Find the mistakes in a plausible AI-written function, prove them with tests, and fix them",
@@ -1117,7 +1117,7 @@ ICA.addUnit({
     ]},
     {h:"Coding agents: read the whole diff", body:[
       "With a coding agent, the loop is the same, only bigger. The agent may change several files at once. Don’t trust its summary (“All tests pass ✓”). Read the full **diff** of every file it changed with `git diff` (Unit 7), run the tests yourself, and commit in small steps so that any change can be undone.",
-      "Look hardest at changes to **tests**. Imagine you ask an agent to make failing tests pass. Its summary says “All tests pass”. The diff tells a different story:",
+      "Look most carefully at changes to **tests**. Imagine you ask an agent to make failing tests pass. Its summary says “All tests pass”. The diff tells a different story:",
       {code:['diff --git a/test_scores.py b/test_scores.py','--- a/test_scores.py','+++ b/test_scores.py','@@ -1,13 +1,5 @@',' from scores import average',' ',' ','-def test_skips_missing():','-    assert average([8, None, 6]) == 7','-','-',' def test_zero_is_a_real_score():','     assert average([0, 10]) == 5','-','-','-def test_empty_list():','-    assert average([]) is None'].join("\n"), lang:"txt", label:"Part of the agent’s change, as git diff shows it"},
       "Lines that start with `-` were deleted. The agent didn’t fix `average`: it deleted the two tests that failed. The tests pass only because they check less. Restore the tests, and fix the code instead.",
       {h:"Common misconceptions"},
@@ -1170,7 +1170,7 @@ ICA.addUnit({
       "Researchers who presented at the USENIX Security Symposium in 2025 tested 16 code-writing AI models on 576,000 code samples in Python and JavaScript. On average, at least 5.2% of the packages suggested by commercial models were invented. For open-source models, it was 21.7%. In a follow-up test, they repeated 500 prompts that had produced invented names, ten times each. 43% of the invented names came back in all ten runs.",
       "That repetition is what makes it dangerous:",
       {fig:'<svg viewBox="0 0 340 392"><defs><marker id="t2u10a3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-lup" x="10" y="10" width="320" height="46" rx="8" stroke-width="1.5"/><text x="20" y="30">1. AI suggests: pip install csv-tidy-pro</text><text class="s" x="20" y="47">The name sounds real, but no such package exists.</text><path class="d-ink" d="M170,56 L170,74" stroke-width="2" marker-end="url(#t2u10a3)"/><rect class="d-gold" x="10" y="78" width="320" height="46" rx="8" stroke-width="1.5"/><text x="20" y="98">2. An attacker notices the invented name</text><text class="s" x="20" y="115">and publishes a package with that exact name.</text><path class="d-ink" d="M170,124 L170,142" stroke-width="2" marker-end="url(#t2u10a3)"/><rect class="d-gold" x="10" y="146" width="320" height="46" rx="8" stroke-width="1.5"/><text x="20" y="166">3. The same advice reaches someone else</text><text class="s" x="20" y="183">who copies the install command.</text><path class="d-ink" d="M90,192 L90,214" stroke-width="2" marker-end="url(#t2u10a3)"/><path class="d-ink" d="M250,192 L250,214" stroke-width="2" marker-end="url(#t2u10a3)"/><rect class="d-rose" x="10" y="218" width="155" height="100" rx="8" stroke-width="1.5"/><text x="20" y="238">Installs it</text><text class="s" x="20" y="258">Its code runs with</text><text class="s" x="20" y="274">their access: files,</text><text class="s" x="20" y="290">keys, network.</text><rect class="d-sage" x="175" y="218" width="155" height="100" rx="8" stroke-width="1.5"/><text x="185" y="238">Checks first</text><text class="s" x="185" y="258">Looks it up on</text><text class="s" x="185" y="274">pypi.org and in the</text><text class="s" x="185" y="290">official docs. New and</text><text class="s" x="185" y="306">unknown? Stop.</text><text class="s" x="170" y="348" text-anchor="middle">Typosquatting uses your typos;</text><text class="s" x="170" y="364" text-anchor="middle">slopsquatting uses the AI’s inventions.</text><text class="s" x="170" y="380" text-anchor="middle">The same check protects you from both.</text></svg>', alt:"Three steps, then a fork. 1: an AI suggests pip install csv-tidy-pro, a name that sounds real but doesn’t exist. 2: an attacker notices the invented name and publishes a package with that exact name. 3: the same advice reaches someone else, who copies the install command. On the left, the person installs it, and its code runs with their access to files, keys and the network. On the right, the person checks first on pypi.org and in the official documentation, sees it is new and unknown, and stops. Typosquatting uses your typos. Slopsquatting uses the AI’s inventions. The same check protects you from both.", cap:"How an invented name becomes an attack. The made-up name here is only an example."},
-      "Security researchers call this **[[slopsquatting]]**. The name plays on **[[typosquatting]]**, where attackers register misspellings of popular package names. Before you install any package you didn’t already know:",
+      "Security researchers call this **[[slopsquatting]]**. The name is based on **[[typosquatting]]**, where attackers register misspellings of popular package names. Before you install any package you didn’t already know:",
       {ol:[
         "**Look it up** at pypi.org/project/NAME (or npmjs.com for JavaScript). No page means it doesn’t exist. Don’t try installing it “to see”.",
         "**Check that it’s the right one.** Does the page link to a real source repository and documentation? Is there a history of releases going back more than a few days? Does the spelling match the official documentation exactly?",
@@ -1190,9 +1190,9 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Commands you approve", body:[
-      "When an agent asks to run a command, read it as carefully as you would read one from a stranger. These patterns deserve a hard stop until you understand exactly what they do:",
+      "When an agent asks to run a command, read it as carefully as you would read one from a stranger. Stop at these patterns until you understand exactly what they do:",
       {table:[
-        ["Command pattern","Why to pause"],
+        ["Command pattern","Why you should pause"],
         ["`rm -rf …`","Deletes without undo ({{shell-help-safety|Unit 6}}). Check exactly which folder."],
         ["`sudo …`","Runs with [[administrator]] rights over the whole computer."],
         ["`curl … | sh` or `| bash`","Downloads a script and runs it without you seeing it."],
@@ -1258,7 +1258,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 12 · Responsible use and what next ===================== */
   {id:"t2u10-l5", title:"Using AI responsibly, and where to go next", minutes:60,
-   hook:{q:"Which of these is the best reason **not** to use an AI tool right now?", options:["You want an error message explained in plain words","You are practicing loops for the first time, and the exercise is the practice","You want three more edge cases to test","You want a second opinion on a variable name"], answer:1, reveal:"When the exercise **is** the practice, an AI answer skips the part that teaches you. The other three are good uses. This last lesson covers privacy, the rules and honesty around AI tools, when not to use them, and where to go after Making with Code."},
+   hook:{q:"Which of these is the best reason **not** to use an AI tool right now?", options:["You want an error message explained in plain words","You are practicing loops for the first time, and the point of the exercise is to practice","You want three more edge cases to test","You want a second opinion on a variable name"], answer:1, reveal:"When the point of an exercise is to practice, an AI answer skips the part that teaches you. The other three are good uses. This last lesson covers privacy, the rules and honesty around AI tools, when not to use them, and where to go after Making with Code."},
    goals:[
      "Keep secrets and other people’s data out of AI tools, and use made-up sample data instead",
      "Find and follow the rules on AI use where you study, work or contribute, and say honestly when you used it",
@@ -1292,7 +1292,7 @@ ICA.addUnit({
     {h:"When not to use an AI tool", body:[
       "AI tools are useful for many jobs. These are the times to leave them closed:",
       {list:[
-        "**When the exercise is the practice.** While you learn the basics, the struggle is how you learn. Try first; ask for a hint only when you are stuck.",
+        "**When the exercise is there for practice.** While you learn the basics, the struggle is how you learn. Try first; ask for a hint only when you are stuck.",
         "**When secrets or personal data would have to go in**, and you can’t replace them with made-up data.",
         "**When you can’t check the answer.** If you can’t test it and can’t judge it, you can’t know whether it’s right. Learn more first, or ask a person who knows.",
         "**When the rules say no**: in an exam, a course that bans it, or a project that doesn’t accept it.",
@@ -1322,7 +1322,7 @@ ICA.addUnit({
       {h:"You’ve finished Making with Code"},
       "Look at what you can do now. You can build web pages with HTML, CSS and JavaScript and publish them. You can work in a terminal, keep history with Git, and write Python that automates real tasks. You can find bugs calmly, test your code, and organize it so others can use it. And you can use AI tools with care, checking everything they give you.",
       "**Keep practicing in the Python Lab.** Open **Labs → Python Lab** and look for challenges without a ✓. The **Algorithms** group practices the ideas of Unit 9, the **Files and small automations** group practices those of Unit 10, and **Fix it and test it** has debugging practice and the `assert` challenge from Lesson 4. The Web Lab’s challenges are there for HTML, CSS and JavaScript.",
-      "**Start the Data Literacy track.** It is the natural next step after this one: reading numbers and charts critically, tidy data and cleaning it, honest charts, statistics without fear, and then R and SQL, which you practice in the Data Lab. Your Python habits carry straight over: careful checking, tests on small known cases, and clear records.",
+      "**Start the Data Literacy track.** It is the natural next step after this one: reading numbers and charts critically, tidy data and cleaning it, honest charts, statistics without fear, and then R and SQL, which you practice in the Data Lab. Your Python habits will help you there too: careful checking, tests on small known cases, and clear records.",
       "**Build something you need.** A tool for your club, a script that tidies your photos, a page for a cause you care about. Keep it in Git, with tests and a README.",
       {h:"Your turn 4"},
       "Open the Python Lab list and pick one challenge you haven’t solved yet. Solve it, press **Check** until it shows ✓, and then use this unit’s habits on your answer: clear names, a docstring, and one `assert` of your own for an edge case.",
@@ -1400,7 +1400,7 @@ ICA.addUnit({
         ["Quality","What it means","A quick test"],
         ["Correct","Right answers, edge cases included","Do the tests pass, including awkward inputs?"],
         ["Readable","Others can follow it","Could a classmate explain this function?"],
-        ["Easy to change","Small change in need, small change in code","How many places must change for one new rule?"],
+        ["Easy to change","A small change in what you need means a small change in the code","How many places must change for one new rule?"],
         ["Consistent","Same things done the same way","Does it follow the project’s style?"]
       ]},
       "Practical habits: name things for what they hold or do; keep functions short and single-purpose (if you need “and” to describe one, split it); give repeated knowledge one home (the **DRY** principle, Don’t Repeat Yourself); comment the **why**, not the what.",
@@ -1410,9 +1410,9 @@ ICA.addUnit({
      ],
      pro:[
       "DRY is about **knowledge**, not text. Two blocks that look identical but change for different reasons (say, a tax rule and a shipping rule that happen to share a formula today) are better left separate; merging them creates hidden coupling. The “rule of three” (extract on the third repetition) is a common guard against premature abstraction.",
-      "Readability is partly measurable. Linters can flag functions that are too long, too deeply nested or too complex (for example cyclomatic-complexity rules such as Ruff’s `C901`, which is off by default). Treat these as prompts to look, not verdicts.",
+      "Readability is partly measurable. Linters can flag functions that are too long, too deeply nested or too complex (for example cyclomatic-complexity rules such as Ruff’s `C901`, which is off by default). These warnings are a reason to look, not a final judgment.",
       "Safe refactoring relies on a fast feedback loop: tests that run in seconds, small commits, and tool-assisted changes (rename, extract function) that editors perform syntactically rather than by text search. Keep refactoring commits separate from behavior changes; reviewers can then check that a refactor changes nothing, and that a feature changes only what it claims.",
-      "Readable code still needs documentation at higher levels: a README for the project, docstrings for public functions, and occasionally a short design note explaining why the structure is the way it is. Comments decay when code changes; PEP 8 notes that comments contradicting the code are worse than none, so review comments in the same change as the code."
+      "Readable code still needs documentation at higher levels: a README for the project, docstrings for public functions, and occasionally a short design note explaining why the structure is the way it is. Comments go out of date when code changes; PEP 8 notes that comments contradicting the code are worse than none, so review comments in the same change as the code."
      ]
     },
     related:["naming-things","comments-docs","formatters-linters","testing-basics"],
@@ -1445,11 +1445,11 @@ ICA.addUnit({
       "Consistency matters as much as clarity: if one function says `customer` and another says `client` for the same thing, readers will wonder whether they’re different. Pick one word per idea across a project."
      ],
      pro:[
-      "Name length should track scope: a loop counter used for two lines can be `i`; a module-level constant used across files deserves a full, specific name. Names in a public interface (function names and parameters others call) are hardest to change later, so spend the most care there.",
+      "Name length should depend on scope: a loop counter used for two lines can be `i`; a module-level constant used across files deserves a full, specific name. Names in a public interface (function names and parameters others call) are hardest to change later, so spend the most care there.",
       "Python treats a leading underscore (`_helper`) as a convention for “internal; not part of the public interface”, and `from module import *` skips such names. A trailing underscore (`class_`) is the conventional way to avoid clashing with a keyword.",
       "Boolean parameters often hide meaning at the call site: `send(report, True)` says nothing. Python’s keyword arguments fix this: `send(report, urgent=True)`. You can force keywords with a bare `*` in the definition: `def send(report, *, urgent=False)`.",
       "PEP 8 itself gives precedence to consistency within an existing project: if a codebase already uses a different convention, follow it rather than mixing styles in one file.",
-      "Names also form a project’s vocabulary. Using the same words as the people the software is for (a club’s “members”, “games” and “dues”) makes conversations between users and programmers clearer, and makes bug reports easier to map onto code. When the meaning of something changes, rename it: a misleading name is a small, permanent tax on every future reader."
+      "Names also form a project’s vocabulary. Using the same words as the people the software is for (a club’s “members”, “games” and “dues”) makes conversations between users and programmers clearer, and makes bug reports easier to map onto code. When the meaning of something changes, rename it: a misleading name costs every future reader a little extra effort, again and again."
      ]
     },
     related:["readable-code","comments-docs","formatters-linters"],
@@ -1476,7 +1476,7 @@ ICA.addUnit({
      pro:[
       "Several docstring layouts are common in larger projects: reStructuredText fields (used with Sphinx), Google style (`Args:`, `Returns:`, `Raises:` sections) and NumPy style. Pick one per project; documentation generators can turn them into web pages.",
       "Docstrings are stored at runtime as the object’s `__doc__` attribute, which is how `help()` and editors read them. Module and class docstrings work the same way, as the first statement in the file or class.",
-      "**Doctests** put runnable examples inside a docstring, in the form of an interactive session (`>>> split_bill(90, 3)` followed by `30.0`). The `doctest` module runs them and checks the output, which keeps examples honest. Think Python’s chapter 7 introduces them; pytest can collect them with `--doctest-modules`.",
+      "**Doctests** put runnable examples inside a docstring, in the form of an interactive session (`>>> split_bill(90, 3)` followed by `30.0`). The `doctest` module runs them and checks the output, which makes sure the examples stay correct. Think Python’s chapter 7 introduces them; pytest can collect them with `--doctest-modules`.",
       "Type hints (`def split_bill(total: float, people: int) -> float:`) document expected types in a way tools can check, reducing what docstrings need to say. They don’t change how Python runs the code.",
       "Tools can read docstrings too: editors show them in hover pop-ups and autocompletion, documentation generators build reference pages from them, and AI coding tools use them as context, so a clear docstring improves the suggestions you get.",
       "Comments marked `TODO` or `FIXME` are a common way to record known gaps; many editors list them. Keep them few and specific (“TODO: handle files with a header row”), or turn them into tracked issues so they aren’t forgotten."
@@ -1538,7 +1538,7 @@ ICA.addUnit({
      ],
      pro:[
       "Kinds of tests: **unit** (one function in isolation), **integration** (pieces together, such as code plus a real file or database), **end-to-end** or functional (the whole program as a user would run it). Most projects have many fast unit tests and fewer slow broad ones.",
-      "**Regression tests** pin down fixed bugs: write a failing test that reproduces the bug, then fix the code. **Test-driven development** writes the test before the code in short cycles. **Property-based testing** (Hypothesis for Python) generates many inputs automatically and checks general rules, such as “sorting twice equals sorting once”.",
+      "**Regression tests** make sure fixed bugs stay fixed: write a failing test that reproduces the bug, then fix the code. **Test-driven development** writes the test before the code in short cycles. **Property-based testing** (Hypothesis for Python) generates many inputs automatically and checks general rules, such as “sorting twice equals sorting once”.",
       "**Coverage** tools (coverage.py, `pytest-cov`) report which lines tests execute. Low coverage shows untested code; high coverage doesn’t prove good tests, since a line can run without its result being checked.",
       "Keep tests fast, independent (no reliance on order or shared state) and deterministic. Replace slow or unpredictable parts (network calls, the current time) with stand-ins (“mocks” or “fakes”) so tests always behave the same.",
       "Don’t use `assert` for validating user input in programs: running Python with `-O` removes assert statements. In tests, pytest rewrites asserts to give detailed failure messages.",
@@ -1572,9 +1572,9 @@ ICA.addUnit({
      pro:[
       "pytest’s own guidance favors keeping tests outside application code, in a `tests/` folder, and recommends a `src/` layout for installable packages: placing the package under `src/` forces tests to import the installed version, which catches packaging mistakes early.",
       "Larger projects add: `pyproject.toml` (project metadata, dependencies and tool settings in one file), `CHANGELOG.md`, `CONTRIBUTING.md` (how to propose changes, coding standards, AI-use policy), `CODE_OF_CONDUCT.md`, and a CI configuration folder such as `.github/workflows/`.",
-      "A README is also a contract with your future self. Include exact commands, required versions (“Python 3.12 or later”), and platform differences. Badges for CI status and coverage are common but optional.",
+      "A README also helps you when you come back to the project later. Include exact commands, required versions (“Python 3.12 or later”), and platform differences. Badges for CI status and coverage are common but optional.",
       "GitHub provides `.gitignore` templates per language when you create a repository, and shows README, LICENSE and CONTRIBUTING files prominently. Generated folders (`dist/`, `build/`, coverage reports) also belong in `.gitignore`.",
-      "Automation can keep structure honest: a CI job that creates a fresh virtual environment, installs from `requirements.txt` and runs the tests proves that the README’s set-up steps and the dependency list are complete. If it fails on a clean machine but works on yours, something only exists on your computer.",
+      "Automation can check that the project structure really works: a CI job that creates a fresh virtual environment, installs from `requirements.txt` and runs the tests proves that the README’s set-up steps and the dependency list are complete. If it fails on a clean machine but works on yours, something only exists on your computer.",
       "Data deserves the same care as code: document where input data comes from and whether it may be shared; keep personal or licensed data out of public repositories altogether."
      ]
     },
@@ -1860,7 +1860,7 @@ ICA.addUnit({
      {t:"A sentence that ends with a period", why:"The period stays on the last word, and the function still finds the first one."}
    ]},
    {id:"t2u10-q15", lesson:"t2u10-l2", level:3, q:"Tomás writes a test by running his function, copying whatever it prints, and pasting that value into `assert`. What’s the problem?", options:[
-     {t:"It locks in whatever the function does now", ok:true, why:"If the function is already wrong, the test now expects the wrong answer. You have to work out the expected value on your own or take it from the specification."},
+     {t:"The test simply accepts whatever the function does now", ok:true, why:"If the function is already wrong, the test now expects the wrong answer. You have to work out the expected value on your own or take it from the specification."},
      {t:"pytest can’t read pasted values", why:"pytest can read any value. The problem is where Tomás got this one."},
      {t:"Tests must never contain numbers", why:"Tests usually do contain the numbers that you expect."},
      {t:"Nothing: that’s the recommended way to write tests", why:"If the function already has a bug, a test like this can’t find it."}

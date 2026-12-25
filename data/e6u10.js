@@ -8,7 +8,7 @@ ICA.addUnit({
   blurb:"This last unit turns the course into practice. It is for teachers and for learners who choose a model of English for themselves. You compare the main models and learner goals, set priorities for pronunciation, plan listening to many Englishes, and decide when a form is a local feature and when it is a learner’s error. You also look at fair marking and feedback, build a plan for a class in Japan, and finish with a review of all ten units.",
   goals:[
     "Compare native-speaker, local-standard and lingua franca models, and choose one for a learner’s goals",
-    "Use functional load and the Lingua Franca Core to set priorities for pronunciation, and say what a teacher can let go",
+    "Use functional load and the Lingua Franca Core to set priorities for pronunciation, and say what a teacher doesn’t need to correct",
     "Plan a listening program that uses many speakers and never asks learners to rate a speaker",
     "Decide whether a form is a feature of a variety or a learner’s error, and give fair feedback and marks",
     "Build a short teaching plan for a class in Japan, and review the ideas of all ten units"
@@ -169,8 +169,8 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><text x="170" y="18" text-anchor="middle">A plan for pronunciation time</text><rect class="d-sage" x="20" y="32" width="300" height="82" rx="8" stroke-width="2"/><text x="170" y="54" text-anchor="middle">Teach first</text><text class="s" x="170" y="74" text-anchor="middle">most consonants, word-start clusters</text><text class="s" x="170" y="92" text-anchor="middle">long and short vowels, nuclear stress</text><rect class="d-lup" x="20" y="126" width="300" height="82" rx="8" stroke-width="2"/><text x="170" y="148" text-anchor="middle">Teach next</text><text class="s" x="170" y="168" text-anchor="middle">word stress, rhythm (debated)</text><text class="s" x="170" y="186" text-anchor="middle">weak forms for listening</text><rect class="d-gold" x="20" y="220" width="300" height="82" rx="8" stroke-width="2"/><text x="170" y="242" text-anchor="middle">Can vary</text><text class="s" x="170" y="262" text-anchor="middle">th sounds, dark l, exact vowel quality</text><text class="s" x="170" y="280" text-anchor="middle">pitch that shows attitude</text></svg>', alt:"Three bands from top to bottom: teach first, teach next, and can vary, each with short examples.", cap:"Priorities for a learner whose goal is to be understood by many listeners."},
       {ex:"Listen to a speaker from Sydney, Australia (31, male). Listen to the first sentence, and then to the words *spoons* and *snow*. Write the consonants that you hear at the start of each word. There is no single right answer, and one speaker is one person.", label:"Listen: Sydney", listen:"e6u10-l2-a1"}
     ]},
-    {h:"What to let go, and how to say it kindly", body:[
-      {lead:"A teacher who lets some features go still has plenty to do. The task is to choose, and to say why."},
+    {h:"What not to correct, and how to give feedback kindly", body:[
+      {lead:"A teacher who doesn’t correct some features still has plenty to do. The task is to choose, and to say why."},
       "Many learners in Japan practice the contrast between /l/ and /r/, as Lesson 4 of How English Works Unit 2 describes. Both are consonants, so they stay in the first row. Unit 8 showed that a Japanese speaker may add vowels inside a cluster, as in *strike*. Katakana spellings put a vowel after most consonants, for example ストリート (*sutorīto*) for *street*. A teacher can show the cluster in the English word. These are examples of how a first language shapes learning, and they are not signs of poor ability.",
       "Feedback matters as much as the list. The table gives phrases that keep the learner’s identity safe.",
       {table:[["Instead of","Try"],["“Reduce your accent.”","“Everyone understood you. Now let’s make *street* easier to hear.”"],["“That is the wrong sound.”","“Which word did you want to say? Light or right?”"],["Correcting every sound","Choosing one feature in each lesson, and saying why"],["Silence when a listener is confused","A short model, then the learner says it again in a new sentence"]]},
@@ -298,7 +298,7 @@ ICA.addUnit({
     ]},
     {h:"What learners do when they do not understand", body:[
       {lead:"Teach learners what to do, and they will worry less about what they hear."},
-      "Mariya Seto is from Shiojima, a small island an hour away by ferry. She studies English because she wants to become an interpreter, and speaking English makes her nervous. Imagine that she keeps a short notebook. She writes the date, the speaker’s place, one word she missed and what helped her to get it: the text, a second play, the topic or a pause. After a month, she has facts about her own listening.",
+      "Mariya Seto is from Shiojima, a small island an hour away by ferry. She studies English because she wants to become an interpreter, and speaking English makes her nervous. Imagine that she keeps a short notebook. She writes the date, the speaker’s place, one word she missed and what helped her to understand it: the text, a second play, the topic or a pause. After a month, she has facts about her own listening.",
       "An interpreter needs to understand many speakers, so Mariya’s plan fits her goal. Other learners can use the same notebook. A teacher can give them a small set of repair moves, from Unit 8:",
       {list:[
         "ask for a repeat: “Could you say that again, please?”",
@@ -307,7 +307,7 @@ ICA.addUnit({
         "say back what you understood: “You mean the second bus?”",
         "use the topic and the other words to guess the missing word"
       ]},
-      "These moves share the work. They also keep the speaker from feeling blamed. Units 1 and 5 introduced a similar idea, that understanding has three levels, and Unit 8 showed that both people adjust."
+      "With these moves, both people share the work of understanding. They also keep the speaker from feeling blamed. Units 1 and 5 introduced a similar idea, that understanding has three levels, and Unit 8 showed that both people adjust."
     ]},
     {h:"Choosing and checking materials", body:[
       {lead:"A listening plan is only as fair as its sources and its labels."},
@@ -432,7 +432,7 @@ ICA.addUnit({
         "**List accepted forms.** Write down which spelling system the task uses and which local forms you will accept.",
         "**Mark patterns once.** If the same feature appears five times, comment on the pattern and take marks off once. This is a practical suggestion, and you can adapt it.",
         "**Separate understanding from form.** Give marks for whether a reader can follow the writing, and then marks for the required form.",
-        "**Use a second marker** for a sample, and talk about differences.",
+        "**Ask a second teacher** to mark a sample, and talk about differences.",
         "**Give feedback that teaches.** Say what the task needs, and why."
       ]},
       {table:[["Instead of","Try"],["“Wrong.”","“This is a common form in many Englishes. This task needs *aren’t you?*.”"],["“Bad English.”","“Your meaning is clear. Let’s make the tag match the task.”"],["Marking every instance","Marking the pattern once, with an example"],["“Native speakers do not say that.”","“Many speakers say it, and readers of this report expect X.”"]]},
@@ -625,9 +625,9 @@ ICA.addUnit({
       "A needs analysis is a short study of what learners need. Five questions help: who will you speak or write to, which skills matter, which exams are coming, where will you use English, and what do you want your English to say about you? Then a teacher can choose a model and explain the choice."
      ],
      pro:[
-      "The three-model scheme is a simplification. In practice, a class often mixes them. A textbook may use a first-language model for sound and spelling, the teacher may speak a local variety, and the learners may talk with additional-language speakers outside class. A useful question is which part of the mix is a choice and which part is an accident.",
+      "The three-model scheme is a simplification. In practice, a class often mixes them. A textbook may use a first-language model for sound and spelling, the teacher may speak a local variety, and the learners may talk with additional-language speakers outside class. A useful question is which part of the mix is a choice and which part just happened by chance.",
       "Be careful with attributions. This entry gives only what a published review or a table of contents shows about the books. Read Kirkpatrick’s chapters before you say which model he prefers, and read McKay’s and Matsuda’s own arguments before you quote them. Kirkpatrick (2010) separately proposes a multilingual model for ASEAN (Unit 8).",
-      "Two points need care. First, the local-standard model depends on codification and acceptance, which Schneider’s model (Unit 2) links to later phases of a variety’s development. Few expanding-circle countries have a variety in that position. Second, exams can fix the target. A teacher should read the test’s own documents, and should say “not accepted in this task” and not “wrong”.",
+      "Two points need care. First, the local-standard model depends on codification and acceptance, which Schneider’s model (Unit 2) links to later phases of a variety’s development. Few expanding-circle countries have a variety in that position. Second, exams can set the target. A teacher should read the test’s own documents, and should say “not accepted in this task” and not “wrong”.",
       "Holliday (2006) describes native-speakerism as a widespread ideology in English teaching. In it, “native-speaker” teachers are seen as representing a “Western culture”, which is treated as the source of the ideals of English and of teaching methods. Unit 9 discusses it, with published studies of hiring. A model for production does not need to be a person’s first language, and a teacher’s own variety does not have to be the only voice in the class."
      ]},
     related:["we-lingua-franca-core-features","we-english-in-japan"],
@@ -689,7 +689,7 @@ ICA.addUnit({
      ],
      pro:[
       "Tests have constructs, which are what they claim to measure. Read the test’s own documents to see which varieties and spellings it accepts. A test that rewards one variety is a fact about the test. It is not a claim that other varieties are wrong. Matsuda’s (2012) volume has a chapter titled “Assessing Proficiency in EIL”, and McKay (2002) discusses standards. Both raise questions that a class has to answer for itself.",
-      "Reliability needs care. Two markers may differ on a form, so agree on a list and use a second marker for a sample. Keep a record of which forms you accepted, so that you treat all students the same way.",
+      "Reliability needs care. Two teachers may differ on a form, so agree on a list and ask a second teacher to mark a sample. Keep a record of which forms you accepted, so that you treat all students the same way.",
       "Identity matters in feedback. Ask “Who will read this?”. The answer shows which form to use. Feedback gives information about a task, and it does not ask a learner to give up a variety."
      ]},
     related:["teach-grading-fairly", "we-english-in-japan","we-listening-accents"],
@@ -888,7 +888,7 @@ ICA.addUnit({
      ["No comment at all, because it is a feature, and every reader will accept it","The student still needs to know which form this task asks for."]]),
    Q("e6u10-q31","e6u10-l4",3,"A task accepts both American and British spelling. One essay uses *color* throughout, and another uses *colour* throughout. What is fair?",0,[
      ["The same spelling mark for both","The task accepts both spellings, and each essay is consistent."],
-     ["A higher mark for *color*","The task accepts both spellings, so the marker’s own preference shouldn’t count."],
+     ["A higher mark for *color*","The task accepts both spellings, so the teacher’s own preference shouldn’t count."],
      ["A higher mark for *colour*","The task accepts both spellings, so it wouldn’t be fair to prefer one."],
      ["A lower mark for both","Both essays use an accepted spelling all the way through, so there’s no error."]]),
    Q("e6u10-q32","e6u10-l4",2,"What is the difference between “wrong” and “not accepted in this task”?",1,[

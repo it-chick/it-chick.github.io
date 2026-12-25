@@ -39,7 +39,7 @@ ICA.addUnit({
       {key:"A personal essay is a true experience plus your thinking about it."}
     ]},
     {h:"Your starting piece", body:[
-      "Before you learn anything new, write one short piece. In lesson 5 you will write about the same moment again, and the Writing Lab will show the two versions side by side. Don’t study first. Write what comes.",
+      "Before you learn anything new, write one short piece. In lesson 5 you will write about the same moment again, and the Writing Lab will show the two versions side by side. Don’t study first. Write what comes to mind.",
       {lab:"write", tool:"draft", task:"w1u12-l1-s0", words:[150,300], textLabel:"Your brief", t:"Starting task: a small true moment",
        prompt:"Write 150 to 300 words about a small moment from your own life that you still remember clearly, for a reader who wasn’t there. Take about 15 minutes. Don’t polish or check; the lab saves automatically.",
        text:"**Starting task: a small true moment.**\n\nChoose one moment from your own life that you still remember clearly. It can be small: a meal, a trip, a mistake, a conversation, a first day somewhere.\n\n**Your job:** write about it for a reader who wasn’t there. Take about 15 minutes, and don’t polish.\n\nYou choose what to share. Pick a moment you are comfortable keeping on this device. Leave out private details about other people, such as their health or money. Nobody else will see this unless you show them.\n\nThere is no wrong answer. In lesson 5 you will write about the same moment again and compare.",
@@ -85,8 +85,8 @@ ICA.addUnit({
       {table:[["Shape","How it works","Example idea"],["Narrative","One story in time order, with reflection","The day I got lost in a new city"],["[[list-essay|List essay]]","Short parts with numbers or titles","Seven things in my mother’s kitchen drawer"],["[[braided-essay|Braided essay]]","Two or three threads that take turns","Learning to swim at 40, mixed with my father’s fear of water"],["Letter","Written to one person, often someone absent","A letter to the teacher who failed me"]]},
       {warn:"A shape is a tool, not a trick. Choose the one that fits your moment. Most first essays work best as a simple narrative."}
     ]},
-    {h:"Shape for feeling: two old examples", body:[
-      "Montaigne’s chapters often follow his mind from one idea to the next, like a conversation with himself. The English writer Charles Lamb, who wrote as “Elia” in the 1820s, used the order of an essay to carry a feeling. In “Dream-Children,” a man tells two children stories about his family. Only at the end do readers learn that he was dreaming: they are the children he never had. Because the sad fact comes last, it hits harder. So the order of your essay can carry the feeling, not only the words. You can read both writers free online."
+    {h:"How shape creates feeling: two old examples", body:[
+      "Montaigne’s chapters often follow his mind from one idea to the next, like a conversation with himself. The English writer Charles Lamb, who wrote as “Elia” in the 1820s, used the order of an essay to carry a feeling. In “Dream-Children,” a man tells two children stories about his family. Only at the end do readers learn that he was dreaming: they are the children he never had. Because the sad fact comes last, it affects readers more. So the order of your essay can carry the feeling, not only the words. You can read both writers free online."
     ]},
     {h:"Freewrite about one moment", body:[
       {h:"Your turn 2"},
@@ -215,14 +215,14 @@ ICA.addUnit({
       "Notice how the passage speeds up (1–2), slows down for one moment (3–4), then speeds up again (5–6). Most personal essays move like this."
     ]},
     {h:"Choosing details from memory", body:[
-      "When you remember a moment, many details may come back. A scene doesn’t need all of them. Choose two or three that do work.",
+      "When you remember a moment, many details may come back. A scene doesn’t need all of them. Choose two or three that really help the scene.",
       {table:[["Weak detail","Why it is weak","Stronger detail"],["The room was big.","Vague: readers can’t picture it","Twelve desks, eleven of them filled with teenagers"],["The weather was nice.","Could be any day","The first warm day, when everyone carried their coats"],["She looked sad.","Telling, not showing","She folded the same napkin three times"]]},
       "Don’t forget the other senses. Sounds, smells and the feeling of things in the hand often bring a memory back more strongly than sight. The radiator’s click and the heavy knife work because readers don’t expect them.",
       {tip:"If you can’t remember a detail, don’t invent it. Use one you do remember, or say plainly that you don’t remember: “I can’t remember what she wore, only her voice.” Lesson 5 explains why."}
     ]},
     {h:"Dialogue you can’t remember word for word", body:[
       "Almost nobody remembers conversations word for word. Memoir readers know this. They accept **[[reconstructed-dialogue|reconstructed dialogue]]**: lines that give the sense and the manner of what was said, as close as you can remember.",
-      {list:["**Keep it to what you remember the sense of.** Don’t give people words, opinions or secrets they never shared.","**Keep it short.** One or two lines usually bring a person to life. Long speeches sound invented.","**Use the way the person spoke:** their pauses, their favorite word, their language. “Eat, eat,” my grandmother said, which was all the English she needed.","**When you aren’t sure, report it instead of quoting it:** “She told me something like: don’t apologize for your accent.”"]},
+      {list:["**Only write lines if you remember their general meaning.** Don’t give people words, opinions or secrets they never shared.","**Keep it short.** One or two lines usually bring a person to life. Long speeches sound invented.","**Use the way the person spoke:** their pauses, their favorite word, their language. “Eat, eat,” my grandmother said, which was all the English she needed.","**When you aren’t sure, report it instead of quoting it:** “She told me something like: don’t apologize for your accent.”"]},
       "Quoted words with quotation marks are [[direct-speech|direct speech]]. Reported words without them are indirect speech. Indirect speech is a good choice when you remember the meaning but not the words."
     ]},
     {h:"Past or present tense", body:[
@@ -253,10 +253,10 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       {ex:"For five years I wore it every day, and I set it forward every Sunday morning, the way he had. I moved twice, changed jobs once and never thought about the watch at all.", label:"An example bridge"},
       {list:["**It covers the five years quickly,** with summary words: “for five years,” “every Sunday.”","**It keeps the watch in view,** so Scene B makes sense.","**It adds one small habit** (setting the watch forward) that connects the writer to the father without saying so."]},
-      "Your bridge may be one sentence. A good bridge is short and keeps the thread."
+      "Your bridge may be one sentence. A good bridge is short and keeps the two scenes connected."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Everything in summary, so nothing comes alive","Choose the one or two moments that matter and write them as scenes"],["Everything in scene, so the essay drags","Use summary for background and the time between scenes"],["A long list of details","Two or three sharp details that do work"],["Naming feelings (“I was so scared”)","Show what you did, saw and heard"],["Long, perfect dialogue nobody could remember","One or two short lines, or report it without quotation marks"],["The tense slipping between past and present","Choose one tense for the story; use the present for now"]]}
+      {table:[["Mistake","Better"],["Everything in summary, so nothing comes alive","Choose the one or two moments that matter and write them as scenes"],["Everything in scene, so the essay feels slow","Use summary for background and the time between scenes"],["A long list of details","Two or three sharp details that really help"],["Naming feelings (“I was so scared”)","Show what you did, saw and heard"],["Long, perfect dialogue nobody could remember","One or two short lines, or report it without quotation marks"],["The tense slipping between past and present","Choose one tense for the story; use the present for now"]]}
     ]},
     {h:"Key words", body:[{terms:["scene-and-summary","sensory-detail","reconstructed-dialogue","direct-speech","historical-present"]}]}
    ],
@@ -293,7 +293,7 @@ ICA.addUnit({
       {t:"Whenever the writer can’t remember any details", why:"If you can’t remember any details, you can choose a different moment or say what you don’t remember. You don’t have to use summary."},
       {t:"To give background or move quickly through time between scenes", ok:true, why:"With a summary, readers get the background and move quickly to the next scene."},
       {t:"Never: good essays are written only in scenes", why:"An essay that has only scenes is slow and tiring. Good writers use summary too."}]},
-    {id:"w1u12-l2-x6", after:6, type:"mcq", q:"Jomo is writing about his grandfather’s workshop. Which detail does the most work?", options:[
+    {id:"w1u12-l2-x6", after:6, type:"mcq", q:"Jomo is writing about his grandfather’s workshop. Which detail helps the scene most?", options:[
       {t:"The workshop was full of many interesting tools and things.", why:"“Interesting tools and things” is vague, so readers can’t picture anything in particular."},
       {t:"There was a bench, a saw, a hammer, nails, a lamp and a radio.", why:"This is only a list, and none of the things in it stands out."},
       {t:"It was a very special place to me.", why:"The writer tells us how the place felt but doesn’t show why."},
@@ -351,7 +351,7 @@ ICA.addUnit({
       "A **[[tacked-on-moral|tacked-on moral]]** is a lesson added to the end of a story, often in one sentence: “This taught me to never give up.” It is the most common weak ending in personal essays. It has three problems:",
       {list:["**It tells readers what to think,** after the story has let them think for themselves.","**It is often a cliché** that could end a thousand essays. (See [[cliche|cliché]] in Unit 3.)","**It is often bigger than the story.** One afternoon can’t prove that hard work always pays off."]},
       {table:[["Tacked-on moral","Honest reflection"],["This taught me never to give up.","I didn’t give up, but only because I was too embarrassed to leave."],["I learned that family is the most important thing.","I still don’t know how to talk to my brother, but I know I want to keep trying."],["Everything happens for a reason.","I have looked for a reason for ten years. I have stopped looking."]]},
-      "Each honest version is smaller, more specific, and a little surprising. It sounds like one person thinking, not a poster on a wall."
+      "Each honest version is smaller, more specific, and a little surprising. It sounds like one person thinking, not a slogan on a poster."
     ]},
     {h:"Replace the moral", body:[
       {h:"Your turn 1"},
@@ -468,7 +468,7 @@ ICA.addUnit({
   {id:"w1u12-l4", title:"Your voice on the page", minutes:65,
    hook:{q:"What do writers mean by “voice” in a personal essay?", options:["Rare and beautiful words that show readers the writer is skilled and well read","One real person behind the words: what they notice and how they say it","Writing exactly the way you talk, with every “um,” “like” and “you know” left in"], answer:1,
      reveal:"**The sense of one real person.** Voice comes from many small choices: the words you use, the rhythm of your sentences, what you notice, and your attitude to it. Rare words often hide a voice instead of showing it. And voice on the page isn’t a recording of speech: it is speech made clear. This lesson helps you hear your own voice and keep it."},
-   goals:["Explain what voice is, and how it differs from tone","Describe the voices of two public-domain essayists","Replace dressed-up words with plain, exact ones","Check your voice by reading aloud","Choose how close and how light to be with your subject"],
+   goals:["Explain what voice is, and how it differs from tone","Describe the voices of two public-domain essayists","Replace dressed-up words with plain, exact ones","Check your voice by reading aloud","Choose how close and how light or serious to be with your subject"],
    learn:[
     {h:"What voice is", body:[
       {lead:"Voice is the sense that one particular person is speaking to you from the page."},
@@ -499,7 +499,7 @@ ICA.addUnit({
       {table:[["Dressed-up","Plain and exact"],["embarked upon my journey","got on the bus"],["a tempest of emotions","I didn’t know if I was happy or sad"],["tears cascaded down my cheeks","I cried for the first hour"],["the bustling metropolis","the city"]]},
       "Watch for [[cliche|clichés]] too (“tears like a waterfall,” “my heart skipped a beat”). They are the opposite of voice: phrases everyone has already used."
     ]},
-    {h:"Undress a paragraph", body:[
+    {h:"Make a paragraph plain", body:[
       {h:"Your turn 1"},
       "On paper, rewrite this practice paragraph in plain, exact words. Keep the meaning. Add one specific detail that could be true; this is practice.",
       {ex:"My father was an extraordinarily magnanimous individual who always endeavored to assist those less fortunate than himself. His benevolence knew no bounds, and his heart was as vast as the ocean. Every day, he would commence his labors at an exceedingly early hour.", label:"Mateo’s paragraph"},
@@ -525,10 +525,10 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "**What you might find in Your turn 2.**",
-      {list:["Your [not me] sentences may be the opening and the ending, where it is tempting to sound impressive or wise.","Sentences with details may be [me]. Sentences that sum up feelings may be [not me].","If English isn’t your first language, your English voice may be simpler than your other voice. You may even like it better.","A computer voice reads without feeling, so a sentence that still sounds good from it is usually a strong sentence."]}
+      {list:["Your [not me] sentences may be the opening and the ending, where it is tempting to sound impressive or wise.","Sentences with details may be [me]. Sentences that sum up feelings may be [not me].","If English isn’t your first language, your English voice may be simpler than your other voice. You may even like it better.","A computer voice reads without feeling, so if a sentence still sounds good that way, it’s usually a strong sentence."]}
     ]},
     {h:"Humor, distance and hard subjects", body:[
-      "Two more choices shape your voice: how light you are, and how close you stand to your subject.",
+      "Two more choices shape your voice: how light or serious you are, and how close you stand to your subject.",
       "**Humor.** Gentle jokes at your own expense ([[self-deprecating-humor|self-deprecating humor]]) often make readers trust a narrator. Grace eating all six eggs is an example. Laugh at yourself, at situations and at your past mistakes. Don’t laugh at people with less power than you in the story, or at someone else’s pain.",
       "**Distance.** You choose how close to go. You can write about a hard time in detail, or describe it calmly from far away. Both can be strong. A calm voice about a painful event often moves readers more than strong words.",
       "Some writers wait years before writing about painful events. A saying often repeated among writing teachers is “write from a scar, not an open wound”: write when you can look at the experience, not while you are still inside it.",
@@ -545,7 +545,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Version 1:\nHi Ms. Ruiz, I locked myself out of Apartment 4B at about 7 p.m. today. My keys are inside, on the kitchen table. Could you or someone from the building office bring the spare key? I will wait in the lobby until it comes. Thank you.\n\nVersion 2:\nThe door clicked shut behind me at seven, and I heard my keys land on the kitchen table: a small, satisfied sound, like a cat finishing its dinner. I stood in the hallway in one sock, holding a bag of trash, and wondered how to explain this to the building manager for the second time this year.", label:"A model in two voices (Version 1 is to Ms. Ruiz, the building manager)"},
-      {list:["**Version 1** is clear and short. It has the facts, the request and nothing else. That is the right voice for a note.","**Version 2** has a time, a sound, a strange comparison (the keys like a cat), one sock and a small, funny admission at the end.","**Both tell about the same moment.** Only the choices changed: what to notice, how close to stand, how light to be."]}
+      {list:["**Version 1** is clear and short. It has the facts, the request and nothing else. That is the right voice for a note.","**Version 2** has a time, a sound, a strange comparison (the keys like a cat), one sock and a small, funny admission at the end.","**Both tell about the same moment.** Only the choices changed: what to notice, how close to stand, how light or serious to be."]}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Rare words to sound “literary”","Plain words and exact details"],["Clichés (“my heart skipped a beat”)","An image of your own, or a plain statement"],["Copying another writer’s style","Notice what they do, then write as yourself"],["Apologizing for your English","Clear, simple English is a strong voice"],["Jokes at someone else’s pain","Laugh at yourself and at situations"],["Writing about a raw, painful event before you are ready","Choose another moment for now; you can come back later"]]}
@@ -836,8 +836,8 @@ ICA.addUnit({
      summary:"How to write a scene from memory, when to use summary instead, how to handle dialogue you can’t remember exactly, and how to choose a tense.",
      levels:{
       starter:["A true story moves at two speeds. **Summary** covers time quickly: “That winter I worked nights.” A **scene** slows down and shows one moment: “At 2 a.m., the phone rang twice and stopped.”","Use scenes for the moments that matter most, and summary for background and the time between scenes.",{key:"Use scenes for the moments that matter, and summary to get between them."}],
-      builder:["A scene usually has a place and a time, a person doing something, two or three sharp sensory details, and something that matters. It can be four or five sentences long.","Choose details that do work: specific, unexpected, and from more than one sense. Sounds, smells and touch often bring memories back more strongly than sight. If you can’t remember a detail, don’t invent it: use one you remember, or say you don’t remember.","Summary uses words like “for years,” “every Sunday” and “the next three weeks.” A scene starts with words like “one Thursday,” “at six in the morning” and “then.”"],
-      pro:["Memoir readers accept **reconstructed dialogue**: lines that give the sense and manner of what was said, as close as you can remember. Keep it short, keep each person’s way of speaking, and never give people words or opinions they didn’t share. When you aren’t sure of the words, use indirect speech: “She told me something like…”","Most personal essays tell the story in the past tense. The present tense can feel immediate. Either way, keep the story’s tense steady and use the present for reflection about today (“I still have the letters”).","An essay that is all scene drags; one that is all summary carries little feeling. Most essays speed up, slow down for a moment, and speed up again."]},
+      builder:["A scene usually has a place and a time, a person doing something, two or three sharp sensory details, and something that matters. It can be four or five sentences long.","Choose details that really help: specific, unexpected, and from more than one sense. Sounds, smells and touch often bring memories back more strongly than sight. If you can’t remember a detail, don’t invent it: use one you remember, or say you don’t remember.","Summary uses words like “for years,” “every Sunday” and “the next three weeks.” A scene starts with words like “one Thursday,” “at six in the morning” and “then.”"],
+      pro:["Memoir readers accept **reconstructed dialogue**: lines that give the sense and manner of what was said, as close as you can remember. Keep it short, keep each person’s way of speaking, and never give people words or opinions they didn’t share. When you aren’t sure of the words, use indirect speech: “She told me something like…”","Most personal essays tell the story in the past tense. The present tense can feel immediate. Either way, keep the story’s tense steady and use the present for reflection about today (“I still have the letters”).","An essay that is all scene feels slow; one that is all summary carries little feeling. Most essays speed up, slow down for a moment, and speed up again."]},
      related:["story-detail-dialogue","showing-telling-figurative","personal-essays","reflection-in-essays"],
      read:[{book:"ecw", where:"Creative Nonfiction, Chapter 7 “Imagery and the Senses”"},{book:"wfs", where:"Chapter 10, Section 10.1 “Narration”"}],
      sources:[{t:"Elements of Creative Writing, 2nd edition (CC BY-NC 4.0)", url:"https://manifold.open.umn.edu/projects/elements-of-creative-writing-2nd-edition"}],
@@ -937,7 +937,7 @@ ICA.addUnit({
       {t:"Showing the most important moment in detail", why:"The most important moment usually needs a scene."},
       {t:"Replacing all the dialogue", why:"A summary can report what people said, but that isn’t its main job."},
       {t:"Ending the essay with a lesson", why:"A lesson at the end would be a tacked-on moral."}]},
-    {id:"w1u12-q10", lesson:"w1u12-l2", level:2, q:"Which detail would do the most work in a scene about a first day at a new school?", options:[
+    {id:"w1u12-q10", lesson:"w1u12-l2", level:2, q:"Which detail would help the most in a scene about a first day at a new school?", options:[
       {t:"The school was big.", why:"“Big” is vague, so readers can’t picture anything in particular."},
       {t:"There were desks, chairs, a board, windows, a clock and a map of the world on the wall.", why:"This is only a list, and nothing in it stands out."},
       {t:"My name was spelled wrong on my desk, and I didn’t dare correct it.", ok:true, why:"This one detail shows how the writer felt without naming the feeling."},
@@ -1051,7 +1051,7 @@ ICA.addUnit({
       {t:"Ask his sister, and remove or change identifying details", ok:true, why:"This is mostly his sister’s story, and it includes private details about two people."},
       {t:"Post it, because it is his family too", why:"It’s partly his story, but the essay makes private facts about other people public."},
       {t:"Add more details, so readers understand", why:"With more private details, the post could do more harm."},
-      {t:"Post it without his own name, but keep theirs", why:"Joon-ho would protect himself this way, but not the other two."}]},
+      {t:"Post it without his own name, but keep the details about them", why:"Joon-ho would protect himself this way, but not the other two."}]},
     {id:"w1u12-q33", lesson:"w1u12-l5", level:2, q:"Why can two honest people remember the same event differently?", options:[
       {t:"One of them must be lying", why:"Both people can be sincere."},
       {t:"Memory works like a video recording, but some people press pause more often", why:"If memory worked like a video, both people would remember the same thing."},

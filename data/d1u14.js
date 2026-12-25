@@ -119,7 +119,7 @@ ICA.addUnit({
       "A better plan would invite five customers in the morning, and test the paper prototype with customers in the afternoon. It would end with a plan for the next loop, not with a winner."
     ]},
     {h:"Loop back in the lab", body:[
-      "Real process means going back. Here you take your starting poster back to the Define phase, using your problem statement.",
+      "A real design process includes going back. Here you take your starting poster back to the Define phase, using your problem statement.",
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u14-l1-s3", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: loop back to Define",
        prompt:"Open your starting poster, save it as “Start”, change it so it answers your problem statement, save it as “Loop 1”, and compare the two.",
@@ -207,7 +207,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Research ===================== */
   {id:"d1u14-l2", title:"Research: places, people and similar designs", minutes:80,
    hook:{q:"Imagine that Ama’s open studios poster is your next small job. How much research is worth doing before you design it?", options:["An hour or two: the place, a few people and a few similar posters","None: research is only for big projects","A full week of surveys and interviews"], answer:0,
-     reveal:"**An hour or two.** A small job still has real people and a real wall. A short look at both saves you from designing the wrong poster well. This lesson shows four quick kinds of research, how to turn what you notice into insights, and how to put your findings on one page."},
+     reveal:"**An hour or two.** A small job still has real people and a real wall. A short look at both saves you from making a nice poster that doesn’t work for that place and those people. This lesson shows four quick kinds of research, how to turn what you notice into insights, and how to put your findings on one page."},
    goals:[
      "Do quick research: at your desk, in the place, with people and with similar designs",
      "Turn observations into insights",
@@ -400,7 +400,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Board A, warm and handmade: a large photo of a clay pot on a wheel, a pattern in brown and cream, a photo of an open wooden door in sun, a close-up of a hand with paint. Colors #8A4B2A (clay), #F2E6D0 (cream), #E8B931 (flag yellow), #2B2B2B. Type: EB Garamond for headings, a humanist sans for small text. Words: warm · handmade · open door. Sentence: “The studios are real workplaces, and visitors are guests.”\nBoard B, bright and playful: a pattern of dots in yellow and blue, a photo of children drawing, a street with bunting. Colors #FFD23F, #3A86FF, #FF6B6B, white. Type: a bold geometric sans and a rounded sans. Words: bright · playful · local. Sentence: “A neighborhood party with art in it.”", label:"Model answer to Your turn 3"},
-      "Both boards fit the brief, in different ways. Showing both to Ama would let her choose: a calm invitation, or a party. That choice is hers to make, and it saves you from designing the wrong poster well."
+      "Both boards fit the brief, in different ways. Showing both to Ama would let her choose: a calm invitation, or a party. That choice is hers to make, and it saves you from making a good poster in the wrong direction."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["One moodboard full of everything you like","Two or three boards, each one clear direction"],["Boards with no words","Add three feeling words and one sentence linking to the brief"],["Copying the best reference","Use boards for feeling; close them while you sketch"],["Using board images in the final design","Use your own images or ones whose license allows it"],["AI images shown as real people or places","Label them, or use real photos taken with permission"]]}
@@ -517,7 +517,7 @@ ICA.addUnit({
       "If two of your panels look almost the same, notice it. Next time, change what leads in one of them. It doesn’t matter if some ideas are weak. The weak ones make the strong ones visible."
     ]},
     {h:"Parallel, not one at a time", body:[
-      "Look at the hook study more closely. In 2010 Steven Dow and colleagues asked 33 people, none of them professional designers, to design a banner ad for a magazine. Everyone made five prototypes and one final ad, in the same time, with the same amount of feedback.",
+      "Look at the banner ad study more closely. In 2010 Steven Dow and colleagues asked 33 people, none of them professional designers, to design a banner ad for a magazine. Everyone made five prototypes and one final ad, in the same time, with the same amount of feedback.",
       {list:[
         "The **serial** group made one prototype, got feedback, made the next, and so on.",
         "The **parallel** group made three prototypes, got feedback on all three, then made two more, then the final ad."
@@ -528,7 +528,7 @@ ICA.addUnit({
     {h:"Narrowing with criteria", body:[
       "Now switch to convergent thinking. Don’t choose by what you like best. Choose by what the brief needs.",
       {ol:["Take three or four **criteria** from the brief and your problem statement. For Ama: *stops a passer-by*, *says free and welcome*, *feels friendly to non-experts*, *works in A4 color*.","Score each idea from 1 to 3 on each criterion.","Keep the two or three highest. Look for a **combination**: the layout of one with the words of another.","Keep the others. A rejected idea is often useful later, or for a different job."]},
-      "Teams often use **[[dot-voting|dot voting]]**: everyone gets a few sticky dots and puts them on the ideas they prefer. It is quick, but people copy the dots already placed, and the loudest taste wins. Vote silently and at the same time, and vote against the criteria, not for favorites."
+      "Teams often use **[[dot-voting|dot voting]]**: everyone gets a few sticky dots and puts them on the ideas they prefer. It is quick, but people copy the dots already placed, and the taste of the loudest people wins. Vote silently and at the same time, and vote against the criteria, not for favorites."
     ]},
     {h:"Score your eight", body:[
       {h:"Your turn 2"},
@@ -992,7 +992,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Goal: What should happen because of the birthday: more visitors, a party, thanking regular customers?\nAudience: Who do you most want to reach: regulars, new people in the area, families?\nMessage: If people remember one thing, what should it be?\nDeliverables: What do you need: a poster, a post, a bookmark, a sign for the window?\nConstraints: What is the date, and when do you need the files? What budget do you have for design and for printing?\nConstraints: Do you have a logo or colors we must use?\nDecisions: Who else needs to approve it?\nSuccess: How will you know it worked: people at the party, sales, comments?\nMost important: the goal question and the deliverables question. “Something for the birthday” could mean one post or ten pieces.", label:"Example answer to Your turn 1"},
-      "Notice that no question asks what “pop” means directly. The goal and audience answers will tell you what kind of energy Leila needs."
+      "Notice that no question asks what “pop” means directly. The goal and audience answers will tell you how lively Leila’s design should be."
     ]},
     {h:"Write the brief back", body:[
       "After the conversation, write a short summary and send it to the client. Ask them to confirm it. This written summary prevents most later arguments.",
@@ -1318,7 +1318,7 @@ ICA.addUnit({
       {list:[
         "**Go back** when a change makes things worse, or a client says, “Actually, I preferred the second one.”",
         "**Compare** two versions side by side, to see what a change really did.",
-        "**Try boldly**, because nothing is lost.",
+        "**Try bold changes**, because nothing is lost.",
         "**Show your process** in a portfolio (Unit 15): clients and employers like to see how a design grew.",
         "**Work with others** without overwriting each other’s work."
       ]}
@@ -1330,7 +1330,7 @@ ICA.addUnit({
         "**Project and item** first, so related files sort together.",
         "**A version number with leading zeros:** v01, v02 … v10. Without the zero, many programs and websites sort v10 before v2.",
         "**The date as YYYY-MM-DD**, the international standard ISO 8601. Dates in this order sort correctly by name. Dates like 09-21-2027 or 21-09-2027 do not, and readers in different countries read them differently.",
-        "**No “final”.** Everything is final until the next change. If you must mark the delivered file, add “delivered” and the date."
+        "**No “final”.** A “final” file is only final until the next change. If you must mark the delivered file, add “delivered” and the date."
       ]},
       {fig:'<svg viewBox="0 0 340 200"><text x="10" y="18" font-weight="bold">Unclear</text><rect class="d-rose" x="6" y="26" width="160" height="164" rx="6" stroke-width="1.5"/><text class="s" x="14" y="50">poster final.png</text><text class="s" x="14" y="72">poster final2.png</text><text class="s" x="14" y="94">poster FINAL new.png</text><text class="s" x="14" y="116">poster v10.png</text><text class="s" x="14" y="138">poster v2.png</text><text class="s" x="14" y="160">poster 21-9.png</text><text x="180" y="18" font-weight="bold">Clear</text><rect class="d-sage" x="176" y="26" width="160" height="164" rx="6" stroke-width="1.5"/><text class="s" x="184" y="50">poster_v01_2027-09-14</text><text class="s" x="184" y="72">poster_v02_2027-09-15</text><text class="s" x="184" y="94">poster_v03_2027-09-21</text><text class="s" x="184" y="116">poster_v04_2027-09-22</text><text class="s" x="184" y="138">poster_v10_2027-10-01</text><text class="s" x="184" y="160">delivered_2027-10-02</text></svg>', alt:"Two lists of file names. Unclear: poster final, poster final2, poster FINAL new, poster v10 listed before poster v2, and poster 21-9. Clear: poster_v01 to v04 and v10 with ISO dates from 2027-09-14 to 2027-10-01, in order, and delivered_2027-10-02.", cap:"Left: you can’t tell the order. Right: the names sort themselves."},
       "Digital Foundations has more on {{file-naming|file naming}}. Spaces work in most systems, but underscores or hyphens avoid problems when files go to websites and printers."
@@ -2059,7 +2059,7 @@ ICA.addUnit({
      builder:[
       "J. P. Guilford separated divergent and convergent thinking in his creativity research from 1950. Alex Osborn’s 1953 brainstorming rules (no judging, quantity, wild ideas, build on others) are useful, but Diehl and Stroebe (1987) found that people working alone, with ideas pooled afterward, produced more ideas than real groups. One reason is **production blocking**: only one person can speak at a time. **Brainwriting**, writing ideas alone before sharing, avoids it.",
       "**Design fixation** (Jansson and Smith, 1991) is getting stuck on an example or first idea: students copied features of an example, even flawed ones. Put references away while sketching.",
-      "To converge, score ideas against criteria from the brief, keep the top two or three, and look for combinations. **Dot voting** is quick, but votes copy each other; vote silently and at the same time."
+      "To converge, score ideas against criteria from the brief, keep the top two or three, and look for combinations. **Dot voting** is quick, but people copy each other’s votes; vote silently and at the same time."
      ],
      pro:[
       "In Dow and colleagues’ 2010 study, 33 people, none of them professional designers, made banner ads. A **parallel** group made three prototypes before getting feedback on all three; a serial group got feedback after each one. With equal time and feedback, the parallel group’s final ads got more clicks and higher expert ratings, their prototypes were more varied, and their self-confidence grew more. The authors suggest that feedback on several ideas feels like feedback on ideas, not on the person.",

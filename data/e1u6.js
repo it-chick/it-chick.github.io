@@ -25,7 +25,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Academic Japanese is hard for everyone", body:[
-      {lead:"If academic Japanese feels slow and heavy to read, you are in good company. Japanese first-year students find it hard too, and many universities run first-year courses on how to read and write it."},
+      {lead:"If academic Japanese feels slow and heavy to read, you are not the only one. Japanese first-year students find it hard too, and many universities run first-year courses on how to read and write it."},
       "In Unit 5 you met the styles and words of academic Japanese ({{academic-japanese}}). These are である style, written words (書き言葉, [[kakikotoba]]) and the many Sino-Japanese words ([[kango|漢語]]) that make texts look dense. This unit is about **reading**. You learn to see what kind of text you have, find the parts you need, follow the argument and put it in your own words.",
       "Much of what you already know about reading in other languages still works. Reading the abstract and conclusion first ([[skimming]]), searching for one fact ([[scanning]]) and reading slowly and closely ([[intensive-reading]]) are the same skills in Japanese. What changes is the vocabulary, the signposts and some habits of structure, and that is what this unit teaches.",
       {key:"You do not need to understand every word. You need to know what kind of text it is, where its main point is, and which words actually block your understanding."}
@@ -92,7 +92,7 @@ ICA.addUnit({
         "The full text of the few papers that matter most."
       ]},
       "Keep a list of Japanese key terms as you go, with their readings and English meanings. The same twenty or thirty words will appear in almost every paper on your topic, and learning them early makes everything after easier.",
-      {key:"Know the type of text, know how it was checked, and read broad before narrow."}
+      {key:"Know the type of text, know how it was checked, and read general texts before specialized ones."}
     ]}
    ],
    try:[
@@ -424,7 +424,7 @@ ICA.addUnit({
       {t:"大学の授業で、学生の発言を成績に含める教員は多い。", why:"This sentence is background. It describes the situation and doesn’t give the writer’s view."},
       {t:"しかし、発言の回数だけで評価すると、考えてから話したい学生が不利になるおそれがある。", why:"This sentence raises the problem that supports the claim. The claim itself is the solution, and it comes after したがって."}
     ]},
-    {id:"e1u6-l3-x7", type:"order", q:"The connectives give this practice paragraph away. Put its sentences in order.", items:[
+    {id:"e1u6-l3-x7", type:"order", q:"The connectives in this practice paragraph show you the order. Put its sentences in order.", items:[
       {t:"近年、多くの大学でレポートの提出が電子化されている。", why:"近年 sets the background, so this sentence opens the paragraph."},
       {t:"たしかに、電子提出には紙を節約できるという利点がある。", why:"With たしかに, the writer admits a good point about the situation. The situation has to be described first."},
       {t:"しかし、画面上だけで読み直すと、誤字を見落としやすいという指摘もある。", why:"しかし turns against the point that the writer has just admitted, so it has to come right after it."},
@@ -452,7 +452,7 @@ ICA.addUnit({
    learn:[
     {h:"Why academic Japanese looks so dense", body:[
       {lead:"Open a Japanese paper and you may see whole lines with hardly any hiragana. That density has a reason, and once you see it, it becomes manageable."},
-      "Academic Japanese uses many Sino-Japanese words ([[kango|漢語]]; see {{kango-and-wago}} in Unit 5). Each kanji carries meaning, so a two- or three-kanji word packs in a lot. Writers also join words into long noun phrases, much as English academic writing uses [[nominalisation]].",
+      "Academic Japanese uses many Sino-Japanese words ([[kango|漢語]]; see {{kango-and-wago}} in Unit 5). Each kanji carries meaning, so a two- or three-kanji word holds a lot of meaning. Writers also join words into long noun phrases, much as English academic writing uses [[nominalisation]].",
       {ex:"地方都市における外国人住民の情報入手に関する調査", label:"A typical paper title"},
       "That title has no verbs at all. Word by word it is: 地方都市 (regional cities) における (in) 外国人住民 (foreign residents) の 情報入手 (obtaining information) に関する (concerning) 調査 (survey): “A survey on how foreign residents in regional cities obtain information.” By the end of this lesson you will be able to take titles like this apart.",
       "Japanese university students learn much of this vocabulary by reading, not from lists, and they look words up too. Strategy matters more than knowing every kanji."
@@ -510,7 +510,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="e1u6a4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="18" text-anchor="middle">Read a title from the end</text><rect class="d-rose" x="110" y="34" width="120" height="40" rx="6" stroke-width="2"/><text x="170" y="59" text-anchor="middle">研究 (head)</text><path class="d-ink" d="M170,100 L170,78" stroke-width="2" marker-end="url(#e1u6a4)"/><rect class="d-gold" x="70" y="102" width="200" height="40" rx="6" stroke-width="2"/><text x="170" y="127" text-anchor="middle">敬語使用に関する</text><path class="d-ink" d="M170,168 L170,146" stroke-width="2" marker-end="url(#e1u6a4)"/><rect class="d-sage" x="50" y="170" width="240" height="40" rx="6" stroke-width="2"/><text x="170" y="195" text-anchor="middle">日本語学習者における</text><text class="s" x="170" y="236" text-anchor="middle">Order in Japanese: bottom → top</text><text class="s" x="170" y="254" text-anchor="middle">Order in English: top → bottom</text><rect class="d-panel" x="20" y="268" width="300" height="50" rx="6" stroke-width="2"/><text x="170" y="289" text-anchor="middle">A study on the use of keigo</text><text x="170" y="307" text-anchor="middle">among learners of Japanese</text></svg>', alt:"The title 日本語学習者における敬語使用に関する研究 broken into three stacked boxes. Top: 研究 (the head noun). Middle: 敬語使用に関する, with an arrow pointing up to 研究. Bottom: 日本語学習者における, with an arrow pointing up to the middle box. Notes: the Japanese order runs bottom to top, the English order top to bottom. The translation: A study on the use of keigo among learners of Japanese.", cap:"日本語学習者における敬語使用に関する研究: start at the head noun, 研究, and work backwards."}
     ]},
     {h:"Tools that help (and their limits)", body:[
-      "Free tools can take much of the pain out of kanji-heavy reading ({{japanese-reading-tools}}):",
+      "Free tools can make kanji-heavy reading much easier ({{japanese-reading-tools}}):",
       {list:[
         "**Online dictionaries.** [[jisho-tool|Jisho.org]] is a free Japanese–English dictionary. You can look up a kanji you can’t type by drawing it or by choosing its parts (radicals). Weblio is free with advertising. It offers Japanese–Japanese (国語辞典) and Japanese–English dictionaries. A Japanese–Japanese definition is good practice once you are ready.",
         "**Pop-up dictionaries for the browser.** Extensions such as 10ten Japanese Reader (formerly Rikaichamp) and Yomitan (the successor to Yomichan) show the reading and meaning of a word when you point at it. Both are free and open source. 10ten works in several browsers, including Firefox, Chrome, Edge and Safari. Yomitan works in Chrome, Firefox and Edge. After installing Yomitan, you add dictionaries to it.",
@@ -845,7 +845,7 @@ ICA.addUnit({
       "Overview first, then abstracts, then full texts for the few papers that matter. Within a paper, read the 要旨, then the purpose at the end of はじめに, then おわりに, then the figures and tables, then 考察, and 方法 only if needed ({{japanese-paper-structure}}). Keep a growing list of key terms with readings."
      ],
      pro:[
-      "**Peer review is a signal, not a verdict.** A peer-reviewed paper can be weak, and a well-argued 紀要 paper can be valuable. Judge the method and evidence ({{critical-appraisal}}), and note what kind of checking the text has had when you decide how much to rest on it.",
+      "**Peer review is a useful sign, not a final judgment.** A peer-reviewed paper can be weak, and a well-argued 紀要 paper can be valuable. Judge the method and evidence ({{critical-appraisal}}), and note what kind of checking the text has had when you decide how much to rely on it.",
       "**Gray literature.** 白書, institutional reports and many 紀要 are {{grey-literature|gray literature}}. They are often the best source for local data and practice, and in some fields (education, social welfare, regional studies) much Japanese research appears first in 紀要. Many fields also publish in English; check whether key Japanese studies have English versions or English abstracts.",
       "**Theses.** 卒業論文 are rarely published. 修士論文 may be held only by the university; 博士論文 are now commonly made available online through university repositories, so search IRDB and CiNii Research for them.",
       "**新書 as sources.** Teachers differ on whether 新書 may be cited in reports. A common approach is to use them for orientation and follow their references back to the original studies. When you do cite one, treat it as one author’s interpretation.",
@@ -1001,10 +1001,10 @@ ICA.addUnit({
      ],
      pro:[
       "**Lexical, not logical.** Which negative prefix a word takes is fixed: 不正確 but 非公式, 無関係, 未完成. Guessing is for comprehension; for writing, use attested words and check a dictionary or corpus.",
-      "**False friends.** 非常勤 (part-time post) is 非 + 常勤, but 非常口 (emergency exit) is 非常 + 口, and 非常に means “very”. If a guess doesn’t fit the context, the split is probably wrong.",
+      "**Misleading splits.** 非常勤 (part-time post) is 非 + 常勤, but 非常口 (emergency exit) is 非常 + 口, and 非常に means “very”. If a guess doesn’t fit the context, the split is probably wrong.",
       "**Readings.** Suffix readings are usually stable (率 is read りつ when it means “rate”), but the same kanji may read differently in other words (引率 いんそつ, 軽率 けいそつ), and some words have two accepted readings (出生率: しゅっしょうりつ, しゅっせいりつ). Follow your field’s usage.",
-      "**Nominal style.** Academic Japanese often turns verbs into nouns (～の増加, ～の検討) and chains them with の and compound particles. Long chains are harder to read; Japanese writing guides themselves advise keeping sentences short. When a phrase resists you, rewrite it as a sentence with a verb: 外国人住民の情報入手 → 外国人住民が情報を入手する.",
-      "**Kanji density as a signal.** Sections dense with 漢語 (方法, 結果) often contain fixed technical terms; sections with more kana (はじめに, 考察) often carry the argument. Budget your dictionary time accordingly."
+      "**Nominal style.** Academic Japanese often turns verbs into nouns (～の増加, ～の検討) and chains them with の and compound particles. Long chains are harder to read; Japanese writing guides themselves advise keeping sentences short. When a phrase is hard to understand, rewrite it as a sentence with a verb: 外国人住民の情報入手 → 外国人住民が情報を入手する.",
+      "**Kanji density as a signal.** Sections dense with 漢語 (方法, 結果) often contain fixed technical terms; sections with more kana (はじめに, 考察) often carry the argument. Plan your dictionary time with this in mind."
      ]
     },
     related:["japanese-reading-tools","kango-and-wago","reading-japanese-papers","noun-phrases-nominalisation"],
@@ -1119,11 +1119,11 @@ ICA.addUnit({
       "Mixing です・ます sentences into a である summary; copying examples word for word; adding your own opinion (～と思う); turning hedges into facts; and losing the author’s claim among details. Check for each one before you hand a summary in."
      ],
      pro:[
-      "**Hedges are content.** Changing ～可能性がある into a statement of fact, or ～という声もある into a general truth, misrepresents the author. Accurate summaries keep the author’s level of certainty ({{hedging-japanese}}).",
+      "**Hedges are part of the meaning.** Changing ～可能性がある into a statement of fact, or ～という声もある into a general truth, misrepresents the author. Accurate summaries keep the author’s level of certainty ({{hedging-japanese}}).",
       "**Own words vs key terms.** You may keep technical terms and names; recombining the author’s sentences with small changes is [[patchwriting]]. Writing with the source closed is the most reliable fix. When exact wording matters, quote it with 「」 and cite ({{quoting-in-japanese}}).",
       "**Order.** A summary usually follows the logic of the original, but you may reorder to put the claim first, especially for a 尾括型 text whose main point comes last.",
       "**Summary plus opinion.** Tasks like 「要約したうえで、意見を述べよ」 are common in Japanese entrance exams and classes. Keep the parts separate, and make the boundary clear: 「以上が筆者の主張である。これに対して、私は…」.",
-      "**AI summaries.** Automatic summaries may drop hedges, invent claims or miss the thread of a long argument. Follow your course’s rules; never submit one as your own ({{japanese-plagiarism-ai}})."
+      "**AI summaries.** Automatic summaries may drop hedges, invent claims or lose track of a long argument. Follow your course’s rules; never submit one as your own ({{japanese-plagiarism-ai}})."
      ]
     },
     related:["japanese-signposts","quote-paraphrase-summary","desu-masu-and-dearu","hedging-japanese","quoting-in-japanese"],

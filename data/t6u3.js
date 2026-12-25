@@ -388,8 +388,8 @@ ICA.addUnit({
                 ["3:00 p.m.", "Staff are told to work on paper"]
               ]
             },
-            "In all, 371 older systems were affected. Staff couldn’t see patients’ records or test results on screen, and many appointments were postponed. The incident officially ended on September 21, two months later. The review found no deaths linked to it. One patient came to moderate harm: a transplant could not go ahead that day. That patient later had a successful transplant.",
-            "The review also looked back. In 2018, a report had said that the outdoor cooling units at St Thomas’ were in a bad position. In March 2022, staff had asked for money to replace old units at Guy’s. The people in the server rooms worked hard that afternoon. The decisions that mattered had come years earlier."
+            "In all, 371 older systems were affected. Staff couldn’t see patients’ records or test results on screen, and many appointments were postponed. The incident officially ended on September 21, two months later. The review found no deaths linked to it. One patient suffered moderate harm: a transplant could not go ahead that day. That patient later had a successful transplant.",
+            "The review also looked back. In 2018, a report had said that the outdoor cooling units at St Thomas’ were in a bad position. In March 2022, staff had asked for money to replace old units at Guy’s. The people in the server rooms worked hard that afternoon. The decisions that mattered had been made years earlier."
           ]
         },
         {
@@ -415,7 +415,7 @@ ICA.addUnit({
               cap:"Each layer covers a different length of time."
             },
             "The batteries are called a **[[it-ups|UPS]]**, short for *uninterruptible power supply*. A UPS isn’t there to run the building all day. It gives the generator time to start, or gives people time to save their work and shut down in order.",
-            "Imagine a small office. Its file server has a UPS that lasts about 15 minutes, and there is no generator. So the plan for a long power cut is to shut the server down politely within those 15 minutes. That is a good plan, if somebody knows about it."
+            "Imagine a small office. Its file server has a UPS that lasts about 15 minutes, and there is no generator. So the plan for a long power cut is to shut the server down properly within those 15 minutes. That is a good plan, if somebody knows about it."
           ]
         },
         {
@@ -796,7 +796,7 @@ ICA.addUnit({
                 "**The center’s:** 2, 4 and 5. Accounts, the content and the sharing settings belong to the customer."
               ]
             },
-            "Number 4 surprises people. The provider keeps the disks healthy, so it stores your deletion as faithfully as it stored your photos. You need your own backup, and Lesson 5 is about that."
+            "Number 4 surprises people. The provider keeps the disks healthy, so it saves your deletion just as carefully as it saved your photos. You need your own backup, and Lesson 5 is about that."
           ]
         },
         {
@@ -862,7 +862,7 @@ ICA.addUnit({
                 ["“The cloud is cheaper”", "Sometimes. Compare the same number of years, with staff time in both columns"],
                 ["“The cloud is a trap”", "For short or jumpy needs, it saves a lot. Plan how to leave"],
                 ["“It’s in the cloud, so it’s backed up”", "The provider protects its machines. Your mistakes are yours"],
-                ["Comparing the first month only", "The large sum for a server and the small monthly rent meet later. Find out when"]
+                ["Comparing the first month only", "Later on, the total cost of renting catches up with the cost of buying. Find out when"]
               ]
             },
             {h:"Key terms"},
@@ -937,7 +937,7 @@ ICA.addUnit({
               t:"Nothing, because she doesn’t pay herself by the hour",
               why:"The owner’s time has a value, even if she doesn’t pay herself. She loses those hours with her customers."
             },
-            {t:"96 hours of her time now stand against $360", ok:true, why:"She spends 2 × 48 = 96 hours on the server and saves $360. That’s less than $4 for each hour of her time."},
+            {t:"Buying saves $360 but takes 96 hours of her time", ok:true, why:"She spends 2 × 48 = 96 hours on the server and saves $360. That’s less than $4 for each hour of her time."},
             {t:"Buying becomes $96 more expensive", why:"The 96 is a number of hours, so you can’t read it as dollars."},
             {t:"Renting becomes impossible, because she has no staff", why:"A rented server needs less of the owner’s time, so it suits her even without staff."}
           ]
@@ -1098,7 +1098,7 @@ ICA.addUnit({
             {h:"Your turn 1"},
             "**Practice case:** a café gets its internet from an office across the street. This is the path of a card payment:",
             {
-              ex:"Two tills → one card reader → one switch → one cable across the street → the router in the office → one internet line → the payment company",
+              ex:"Two cash registers → one card reader → one switch → one cable across the street → the router in the office → one internet line → the payment company",
               label:"The path of a payment",
               mono:true
             },
@@ -1113,7 +1113,7 @@ ICA.addUnit({
         {
           h:"Check Your turn 1",
           body:[
-            "Everything except the tills is a single point of failure. (The payment company probably has spares that you can’t see.) You don’t need two of everything, and you couldn’t pay for it.",
+            "Everything except the cash registers is a single point of failure. (The payment company probably has spares that you can’t see.) You don’t need two of everything, and you couldn’t pay for it.",
             "A good first spare is **a second card reader with its own mobile connection**. It goes around the switch, the cable, the router and the internet line, all at the same time. Compare that with a second cable across the street, which would protect against one problem only. A cash box and a paper list are also spares, and they are almost free.",
             {tip:"Look for one spare that goes around several weak points. It is usually the best value."}
           ]
@@ -1239,7 +1239,7 @@ ICA.addUnit({
             ["A copy of the data in a second region", "An earthquake hits the whole area", "An earthquake can hit every zone in the area, so the copy needs to be far away."],
             [
               "A backup from last week that can’t be changed",
-              "Someone deletes the wrong thing, and every copy follows",
+              "Someone deletes the wrong thing, and every copy deletes it too",
               "If your copies update at once, they repeat your mistakes too. Lesson 5 explains why."
             ]
           ]
@@ -1385,7 +1385,7 @@ ICA.addUnit({
       ],
       learn:[
         {
-          h:"An empty box",
+          h:"The empty backup storage",
           body:[
             {
               lead:"Late in the evening of January 31, 2017, a team at GitLab was fixing a database problem. GitLab stores code and project notes for programmers around the world."
@@ -1394,7 +1394,7 @@ ICA.addUnit({
             "Then the team went to the backups. This is what they found.",
             {
               table:[
-                ["The safety net", "What had happened to it"],
+                ["The backup or copy", "What had happened to it"],
                 ["The daily backup file", "The backup program was the wrong version, so it failed every day. The storage was empty"],
                 ["Warning emails about failures", "The mail system rejected them. Nobody saw one"],
                 ["Copies of the whole disk", "Not switched on for the database servers"],
@@ -1480,7 +1480,7 @@ ICA.addUnit({
               ]
             },
             "Look at the third row. People who attack an organization know about backups, and they try to delete them first. So security agencies advise keeping at least one copy that is disconnected, or stored in a way that nobody can change or delete for a set time.",
-            "The fourth row has cost people a lot. In September 2025, a fire in a government data center in Daejeon, South Korea, destroyed the online drive where civil servants kept their work files. About 191,000 people lost files. Officials said that this type of storage didn’t allow an outside backup. Most other systems had a daily copy in another place, but it still took about three months to bring every service back. The drive failed on lost work. The other systems had a problem with waiting.",
+            "The fourth row has cost people a lot. In September 2025, a fire in a government data center in Daejeon, South Korea, destroyed the online drive where civil servants kept their work files. About 191,000 people lost files. Officials said that this type of storage didn’t allow an outside backup. Most other systems had a daily copy in another place, but it still took about three months to bring every service back. For the drive, the problem was lost work. For the other systems, it was waiting.",
             "After the Strasbourg fire of 2021, a company called Bati Courtage went to court. Its contract with OVHcloud said that the backup was “physically isolated,” but the backup was in the building that burned. In 2023, a court ordered OVHcloud to pay 100,000 euros. In 2025, an appeal court cut this to about 1,800. It said that “isolated” means separate, and that nothing in this contract promised a different site. So don’t guess what a contract means. Ask in which place the copy is."
           ]
         },
@@ -1739,7 +1739,7 @@ ICA.addUnit({
           "The company has one server fewer than before"
         ],
         answer:2,
-        reveal:"**There are servers.** The name describes what the *customer* sees: no server to choose, update or pay for while nothing happens. Many words in this field are named by sales teams. This lesson gives you three questions that work on all of them."
+        reveal:"**There are servers.** The name describes what the *customer* sees: no server to choose, update or pay for while nothing happens. Many words in this field come from sales teams. This lesson gives you three questions that work on all of them."
       },
       goals:[
         "Explain what a container is, why teams use them and who moves them around",
@@ -2163,7 +2163,7 @@ ICA.addUnit({
               ]
             },
             "Look at the pattern. **Something forgotten, something kept, and something sent out.** Most surprises on small cloud bills belong to one of these three.",
-            "The fourth part of the fix is for people. The IT manager isn’t careless. There are 40 people’s problems on that desk, and nothing sent a reminder. If you only say “be more careful,” there will be another test server next year."
+            "The fourth part of the fix is for people. The IT manager isn’t careless. The manager handles the problems of 40 people, and nothing sent a reminder. If you only say “be more careful,” there will be another test server next year."
           ]
         },
         {
@@ -2174,7 +2174,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"A routine that takes one cup of tea",
+          h:"A routine as short as a tea break",
           body:[
             {
               ol:[
@@ -2206,7 +2206,7 @@ ICA.addUnit({
                 "The first two sentences give the main point: how much, and that it is fixed",
                 "I explained each cause in everyday words",
                 "I gave the expected cost from now on",
-                "I said what will be different, in addition to “we’ll be careful”",
+                "I said what will be different, not only “we’ll be careful”",
                 "Nobody is blamed, and nothing is hidden"
               ]
             },
@@ -2503,7 +2503,7 @@ ICA.addUnit({
                 ["After", "Type in the paper notes, oldest first. Check for doubles. Write down what you would change"]
               ]
             },
-            "People can wait surprisingly well if they know what is happening. The worst message is none. The second worst is a promise about something that you don’t control: “It will be back in ten minutes.” Promise the next **update** in its place. You can keep that promise.",
+            "People can wait surprisingly well if they know what is happening. The worst message is none. The second worst is a promise about something that you don’t control: “It will be back in ten minutes.” Instead, promise the next **update**. You can keep that promise.",
             {
               ex:"Online booking isn’t working this morning. The problem is at our booking company, and they are repairing it.\n\nClasses run as normal. If you have booked, please come. To book a new place, write your name and phone number on the list at the front desk.\n\nNext update here at 11:30.",
               label:"Example: a notice for the front desk"
@@ -2937,7 +2937,7 @@ ICA.addUnit({
       id:"t6u3-cp11",
       lesson:"t6u3-l8",
       level:1,
-      q:"In a cinema, the ticket program fails on both tills. The manager’s phone, on mobile data, opens the program without a problem. Where is the fault?",
+      q:"In a cinema, the ticket program fails on both cash registers. The manager’s phone, on mobile data, opens the program without a problem. Where is the fault?",
       options:[
         {t:"At the company that makes the ticket program", why:"If the fault were there, the phone couldn’t open the program either."},
         {t:"In the manager’s account", why:"The manager’s account works on the phone, so there’s no problem with it."},
@@ -2997,7 +2997,7 @@ ICA.addUnit({
         ],
         pro:[
           "Availability figures describe a target over a period. The same 99.9% can be one outage of 43 minutes or 43 outages of one minute, and users feel these very differently. Teams therefore also measure how often failures happen and how long a repair takes.",
-          "The multiplication rules assume independent failures. In July 2022, two data centers of a London hospital group, less than two miles apart, failed on the same hot afternoon. Each was meant to cover for the other. In March 2021, a fire at an OVHcloud site in Strasbourg destroyed one data center and damaged the next. Geography is a shared cause.",
+          "The multiplication rules assume independent failures. In July 2022, two data centers of a London hospital group, less than two miles apart, failed on the same hot afternoon. Each was meant to cover for the other. In March 2021, a fire at an OVHcloud site in Strasbourg destroyed one data center and damaged the next. Location can be a shared cause of failure.",
           "So is software. In October 2025, a fault in the automatic management of DNS records at Amazon Web Services left the address of a database service empty in one region. All zones of that region depended on that address. Zones protect against local physical failures. They don’t protect against a fault in a service that belongs to the whole region.",
           "Zones aren’t defined in the same way by all providers. Ask about distance, power, cooling and network paths, and don’t compare by name.",
           "A second region brings its own questions. A live copy over a long distance is always a little behind, so a sudden failover can lose the last seconds of work. A copy that waits for both regions to confirm loses nothing, but every write becomes slower. Someone must also decide **who** may start a failover, because an unnecessary one can cause an outage. Write that name down before you need it."
@@ -3113,7 +3113,7 @@ ICA.addUnit({
           "Containers share the kernel of the host’s operating system. That makes them light, but the separation between them is weaker than between virtual machines. NIST’s guide to container security (SP 800-190) looks at risks in five parts: images, the registry where images are stored, the orchestrator, the containers and the host. Images need updates, too. An old image brings its old weaknesses back each time it starts.",
           "Orchestration works by comparing the state you asked for with the state it sees, and correcting the difference again and again. This gives self-repair, but it also repeats mistakes quickly. A wrong setting for “four copies” becomes four wrong copies within seconds, so teams test changes and send them out step by step.",
           "Serverless moves the operating system and the scaling to the provider. The customer still answers for the code, its libraries, the permissions of each function and the data. Give every function only the rights that it needs.",
-          "Costs can jump. If a mistake makes a function call itself, or a stranger sends millions of requests, automatic scaling will obey, and so will the bill. Set a maximum number of parallel runs and a [[it-budget-alert|budget alert]].",
+          "Costs can jump. If a mistake makes a function call itself, or a stranger sends millions of requests, automatic scaling will handle all of it, and the bill will grow too. Set a maximum number of parallel runs and a [[it-budget-alert|budget alert]].",
           "Both approaches can tie you to a provider in different ways. Container images follow open standards and move fairly easily. The services around them, such as databases, logins and message queues, often don’t. Functions usually depend on the provider’s own events. Before you build, write down what would have to change if you moved."
         ]
       },
@@ -3153,13 +3153,13 @@ ICA.addUnit({
               ["Fixed fees", "Each month or each user", "Do all these users still work here?"]
             ]
           },
-          "Give everything a label when you create it: an owner, a purpose and an end date. A server called “photo-test, web team, delete June 1” explains itself. A server called “old-2” costs an afternoon.",
+          "Give everything a label when you create it: an owner, a purpose and an end date. A server called “photo-test, web team, delete June 1” explains itself. A server called “old-2” takes an afternoon to figure out.",
           "Don’t delete what you don’t recognize. Look for the creator, ask the team, make a copy, switch it off for a week, and then delete it. Some costs, such as storage, continue while a server is only switched off.",
           "A [[it-budget-alert|budget alert]] informs you. It usually doesn’t stop the spending, and it can arrive hours late. A good first level is a little above a normal month. Add a second one at twice the normal cost, for the day when something is really wrong.",
-          "Look at approval rules, too. If a payment needs approval only above $500, a bill can grow from $90 to $490 and nobody is asked. An alert on **change** finds this. A limit on size doesn’t."
+          "Look at approval rules, too. If a payment needs approval only above $500, a bill can grow from $90 to $490 and nobody is asked. An alert on **change** finds this. A limit on the size of each payment doesn’t."
         ],
         pro:[
-          "Providers offer lower prices if you promise to spend a certain amount, or to use a machine for one or more years. This suits the steady part of your use. Buy the promise only for the level that you never fall below, and rent the rest by the hour. A long promise is also a tie: you pay even if your needs change.",
+          "Providers offer lower prices if you promise to spend a certain amount, or to use a machine for one or more years. This suits the steady part of your use. Buy the promise only for the level that you never fall below, and rent the rest by the hour. A long promise also limits you: you pay even if your needs change.",
           "[[it-egress-fee|Egress fees]] matter in two situations: normal use and leaving. In its final decision of July 31, 2025, the UK’s Competition and Markets Authority found that these fees, together with technical barriers, make it harder to switch or to use several providers. It reported that fewer than 1% of customers change provider each year. The EU’s Data Act ends switching charges from January 12, 2027. Ordinary charges for data during normal use can continue.",
           "Compare the cloud with your own hardware over the same years, and put people’s time in both columns. In October 2024, 37signals reported that its yearly cloud bill had fallen from 3.2 to 1.3 million dollars after it bought servers for about 700,000 dollars. The company had steady needs and an experienced team. Its own report is one case, and it isn’t a rule for others.",
           "The most useful number is often a **unit cost**: what you pay for each booking, student or listener. If the bill doubles while bookings triple, the system has become cheaper to run. If the bill doubles and bookings stay the same, look for the forgotten server."

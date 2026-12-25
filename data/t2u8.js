@@ -293,7 +293,7 @@ ICA.addUnit({
       "`round(number)` rounds to a whole number. `round(number, places)` keeps that many decimal places. The comma here separates two arguments: the number, and how many places.",
       {code:['print(round(3.14159, 2))','print(round(2.5))','print(round(3.5))','print(round(2.675, 2))'].join("\n"), lang:"py", label:"Rounding", pylab:"pl-hello"},
       {ex:"3.14\n2\n4\n2.67", label:"What it prints", mono:true},
-      "If `2` and `2.67` surprised you, you’re in good company. There are two separate reasons:",
+      "If `2` and `2.67` surprised you, you’re not the only one. There are two separate reasons:",
       {ol:[
         "**Halves go to the even neighbor.** For a value exactly halfway, Python picks the even one: `round(2.5)` is 2, `round(3.5)` is 4. This is called **round half to even**. School rounding (“5 always goes up”) pushes every half upward, so a total of thousands of rounded amounts drifts too high. Going to the even neighbor sends half of them up and half down.",
         "**Some “halves” aren’t really halves.** 2.675 is stored in binary as a number very slightly **below** 2.675, so it rounds down to 2.67. This is the binary storage from the section above, not a bug."
@@ -657,10 +657,10 @@ ICA.addUnit({
     ]},
       {id:"t2u8-l3-x8", type:"explain", q:"Explain why indentation matters in Python in a way it doesn’t in many other languages. Use an `if` block as your example.", hint:"What marks which lines belong to an `if` in Python?", model:"In many languages, indentation is only tidiness. In Python, the indentation itself is the grammar. The lines indented under a line ending in a colon form a block. The block ends when the indentation goes back. Take `if temp > 30:` followed by two indented `print` lines and one unindented one. The indented lines run only when the test is True. The last line runs every time. Moving a line in or out changes what the program does. Inconsistent indentation causes an IndentationError. The standard is four spaces.", points:["Says that in Python indentation decides which lines belong to a block", "Mentions the colon at the end of the `if` line", "Uses an example to show indented lines run only when the test is True", "Mentions IndentationError or the four-space standard"]}
    ],
-   apply:{intro:"Write two decision programs and test them at their edges. You can do both in the Python Lab.", tasks:[
-     {t:"A grade chooser", how:["Start with `score = 72` on line 1.","Write one `if`, two `elif`s and an `else`: 80 or more prints `A`, 65 or more prints `B`, 50 or more prints `C`, anything else prints `Not yet`. Put the highest band first.","Test by changing line 1. Expected: 80 → `A`, 79 → `B`, 65 → `B`, 50 → `C`, 49 → `Not yet`.","Now swap the `>= 80` and `>= 50` lines and test 90 again. What does it print, and why?"], write:"Paste your program, your five tests, and what went wrong when the order changed."},
+   apply:{intro:"Write two decision programs and test them with values right at the limits. You can do both in the Python Lab.", tasks:[
+     {t:"A grade chooser", how:["Start with `score = 72` on line 1.","Write one `if`, two `elif`s and an `else`: 80 or more prints `A`, 65 or more prints `B`, 50 or more prints `C`, anything else prints `Not yet`. Check for the highest grade first.","Test by changing line 1. Expected: 80 → `A`, 79 → `B`, 65 → `B`, 50 → `C`, 49 → `Not yet`.","Now swap the `>= 80` and `>= 50` lines and test 90 again. What does it print, and why?"], write:"Paste your program, your five tests, and what went wrong when the order changed."},
      {t:"Free delivery", how:["Make two variables: `total = 35` and `is_member = False`.","Print `Free delivery` when the total is at least 50 **or** the customer is a member. Otherwise print `Delivery costs 4.99`.","Test four cases: 35 and False → `Delivery costs 4.99`; 60 and False → `Free delivery`; 35 and True → `Free delivery`; 50 and False → `Free delivery`."], write:"Paste your program and the four results."}
-   ], proof:"Two working decision programs, each tested on its edges, and a note on what changing the order of tests broke."},
+   ], proof:"Two working decision programs, each tested with values at the limits, and a note on what changing the order of tests broke."},
    read:[
      {book:"atbs", where:"Chapter 2, “if-else and Flow Control” (Boolean values, comparison and Boolean operators, blocks of code, `if`, `else` and `elif`)"},
      {book:"thinkpy", where:"Chapter 5, “Conditionals and Recursion” (the conditional parts; recursion is covered in Unit 9)"}
@@ -714,7 +714,7 @@ ICA.addUnit({
       {list:[
         "`split()` with nothing in the parentheses cuts wherever there are spaces. `split(\",\")` cuts at commas instead.",
         "`len(words)` counts the pieces: 3. (`len()` is short for length.)",
-        "`\"-\".join(words)` glues the pieces together with `-` between them. It looks back to front at first: the glue comes before the dot, and the list goes inside the parentheses."
+        "`\"-\".join(words)` glues the pieces together with `-` between them. It looks backward at first: the glue comes before the dot, and the list goes inside the parentheses."
       ]},
       "`split(\",\")` keeps everything except the commas. So `\"tea, cake\".split(\",\")` gives `['tea', ' cake']`, with a space at the start of the second piece. `split(\", \")`, with a comma and a space, gives `['tea', 'cake']`."
     ]},
@@ -734,7 +734,7 @@ ICA.addUnit({
         "Leave out a number to go to that end: `word[:2]` is `'Py'` and `word[2:]` is `'thon'`.",
         "`word[6]` stops the program with `IndexError: string index out of range`. An **IndexError** means you asked for a position that doesn’t exist: a 6-character string has indexes 0 to 5. Slices are more forgiving: `word[2:99]` gives `'thon'`."
       ]},
-      {tip:"`len(word)` is 6, but the last index is 5. “Length minus one” trips everyone up at first. Drawing the boxes, as above, helps."},
+      {tip:"`len(word)` is 6, but the last index is 5. “Length minus one” confuses everyone at first. Drawing the boxes, as above, helps."},
       {h:"Your turn 2"},
       "Predict each line on paper. Then type the program in the Scratchpad and check:",
       {code:['word = "sunflower"','print(word[0])','print(word[-1])','print(word[0:3])','print(word[3:])','print(len(word))'].join("\n"), lang:"py", label:"Predict, then type this", pylab:"pl-hello"},
@@ -986,7 +986,7 @@ ICA.addUnit({
       "Mei’s 77 is under 80, so the `if` skips her. Change 80 to 75 and run again: now all three names appear."
     ]},
     {h:"Long lines, and a grocery total", body:[
-      "A long dictionary or list doesn’t have to fit on one line. **Inside brackets** (round, square or curly), a statement may continue on the next line. Python knows the statement isn’t finished until the closing bracket. The extra spaces at the start of those continuation lines are free: they only line things up for the reader, and they don’t make a block.",
+      "A long dictionary or list doesn’t have to fit on one line. **Inside brackets** (round, square or curly), a statement may continue on the next line. Python knows the statement isn’t finished until the closing bracket. The extra spaces at the start of those continuation lines don’t matter to Python: they only line things up for the reader, and they don’t make a block.",
       {code:['prices = {"eggs": 2.5, "rice": 1.8,','          "tea": 3.0, "milk": 1.2}','print(len(prices))'].join("\n"), lang:"py", label:"One statement on two lines", pylab:"pl-hello"},
       "This prints `4`. Lines 1 and 2 are one statement: the dictionary isn’t closed until the `}` on line 2.",
       "Now a whole program. It uses a dictionary of prices, a list of what is in the basket, a loop, an `if` inside the loop and an f-string:",
@@ -1328,7 +1328,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Two kinds of error", body:[
-      {lead:"Error messages are Python’s way of telling you exactly what it couldn’t do. Read them, and they do half the work of fixing for you."},
+      {lead:"Error messages are Python’s way of telling you exactly what it couldn’t do. Read them, and they help you a lot with fixing the problem."},
       "You caused your first errors in Lesson 1. There are two kinds:",
       {table:[
         ["","Found while reading","Found while running"],
@@ -1486,7 +1486,7 @@ ICA.addUnit({
       ]},
       "Check the version with `python3 --version` (Windows: `py --version`). Leave the REPL with `exit()` (plain `exit` since Python 3.13).",
       "To run a script, open a [[terminal]] in the folder that holds it and type `python3 hello.py` (Windows: `py hello.py`). Editors do the same when you press Run: **IDLE** comes with python.org’s installers (**Run → Run Module**, F5); **Thonny** is built for beginners and includes its own Python; **VS Code** needs Microsoft’s Python extension.",
-      "Differences between REPL and script trip people up. In the REPL, the value of every expression is echoed, and strings are shown with quotes (`'Hello'`). In a script, bare expressions produce no output; use `print()`, which shows strings without quotes.",
+      "Differences between REPL and script often confuse people. In the REPL, the value of every expression is echoed, and strings are shown with quotes (`'Hello'`). In a script, bare expressions produce no output; use `print()`, which shows strings without quotes.",
       "A new Python version arrives every October (3.14 in 2025, 3.15 in 2026); Python 2 ended in 2020, so ignore tutorials that write `print \"x\"` without parentheses.",
       "**Saving scripts.** Write code in a code editor or a plain-text editor, never a word processor: Word and similar apps add formatting and curly quotes that Python can’t read. Keep your scripts in one folder you can find again, such as a `python-practice` folder in Documents, and give files names without spaces, such as `grocery_total.py`."
      ],
@@ -1670,7 +1670,7 @@ ICA.addUnit({
         ["`unexpected indent`","Remove indentation where no block was opened"],
         ["`unindent does not match any outer indentation level`","Line up with an existing level (4, 8… spaces)"]
       ]},
-      "An `if` inside another `if` (nesting) works, but each level adds four spaces; two or three levels deep is usually a sign to combine conditions with `and`, or to move the logic into a function. `in` makes tidy conditions: `if answer in (\"yes\", \"y\"):`. String comparisons are case-sensitive and go by character codes, so `\"apple\" < \"Banana\"` is False; compare `.lower()` versions to sort or match words. Test the boundaries of every band (49, 50, 51) when you write a chain of `elif`s."
+      "An `if` inside another `if` (nesting) works, but each level adds four spaces; two or three levels deep is usually a sign to combine conditions with `and`, or to move the logic into a function. `in` makes tidy conditions: `if answer in (\"yes\", \"y\"):`. String comparisons are case-sensitive and go by character codes, so `\"apple\" < \"Banana\"` is False; compare `.lower()` versions to sort or match words. Test the boundaries of every range (49, 50, 51) when you write a chain of `elif`s."
      ],
      pro:[
       "`and` and `or` **short-circuit** and return one of their operands, not necessarily a bool: `name or \"guest\"` gives `name` if it’s non-empty, otherwise \"guest\". The right side isn’t evaluated when the left decides the result, so `if items and items[0] > 0:` is safe for empty lists.",
@@ -1696,7 +1696,7 @@ ICA.addUnit({
       "Most loops follow one simple shape: set something up before the loop, update it inside, and use the result after."
      ],
      builder:[
-      "**Running total (accumulator):** start a variable at 0 before the loop, update it inside, use it after. The same shape counts matches, finds the biggest value or builds a new list.",
+      "**Running total (accumulator):** start a variable at 0 before the loop, update it inside, use it after. The same pattern counts matches, finds the biggest value or builds a new list.",
       {table:[
         ["`range(...)`","Gives"],
         ["`range(4)`","0, 1, 2, 3"],
@@ -1712,8 +1712,8 @@ ICA.addUnit({
      pro:[
       "A `for` loop works on any **iterable**: lists, strings, dicts, files (line by line), and lazy objects like `range()` that produce values on demand without building a list. `range(1_000_000_000)` costs almost no memory.",
       "Loops can have an `else` clause, which runs only if the loop finished without `break`; handy for search loops, but surprising to many readers, so comment it.",
-      "Prefer direct iteration (`for item in items`) over `for i in range(len(items))`. Use `zip(a, b)` to walk two lists in step, and comprehensions for building new lists or dicts.",
-      "The Python Lab runs your program away from the page and stops it if it’s still running after 4 seconds, then starts a fresh Python, so an infinite loop there costs nothing. In scripts, a guard such as a maximum number of rounds is cheap insurance when a loop depends on outside data.",
+      "Prefer direct iteration (`for item in items`) over `for i in range(len(items))`. Use `zip(a, b)` to go through two lists side by side, and comprehensions for building new lists or dicts.",
+      "The Python Lab runs your program away from the page and stops it if it’s still running after 4 seconds, then starts a fresh Python, so an infinite loop there costs nothing. In scripts, a guard such as a maximum number of rounds is an easy safety measure when a loop depends on outside data.",
       "Modifying a list while iterating over it skips or repeats items; iterate over a copy or build a new list.",
       "`break` leaves only the innermost loop; to leave nested loops at once, put them in a function and `return`. `enumerate(items, start=1)` numbers items from 1 for display. Loop variables keep their last value after the loop ends, which is occasionally handy and occasionally confusing. For long-running loops, an occasional `print()` of progress shows that the program hasn’t frozen."
      ]
@@ -1737,7 +1737,7 @@ ICA.addUnit({
       {code:['def ticket_total(price, people=1):','    return price * people','','print(ticket_total(8))','print(ticket_total(8, people=3))'].join("\n"), lang:"py"},
       "This prints 8 and 24. `people=1` is a **default**; `people=3` is a **keyword (named) argument**. Positional arguments are matched in order; parameters with defaults go last.",
       "`return` ends the function immediately. Every path through a function should reach a `return` if callers expect a value; otherwise some calls give `None`, which later causes `TypeError: unsupported operand type(s) … 'NoneType'`.",
-      "Variables created inside a function are **local**: they vanish when the call ends and don’t clash with names elsewhere. Pass data in as arguments and send it out with `return`, rather than reaching for outside variables.",
+      "Variables created inside a function are **local**: they vanish when the call ends and don’t clash with names elsewhere. Pass data in as arguments and send it out with `return`, rather than using outside variables.",
       "A function must be defined before the line that calls it runs. Calling with too few or too many arguments raises a TypeError that names the missing parameter.",
       "A function can call other functions, and a well-organized program is often a handful of small functions plus a few lines at the bottom that call them. Name functions with verbs (`calculate_total`, `print_receipt`) and keep each to one job. If you find yourself copying and pasting code, that’s usually a function waiting to be written. Test a new function by calling it with values whose answers you already know, including awkward ones such as 0 or an empty list."
      ],
@@ -1785,7 +1785,7 @@ ICA.addUnit({
       "When an exception is raised while handling another, the traceback shows both, joined by “During handling of the above exception, another exception occurred”; `raise NewError(...) from err` marks the link as deliberate. Python 3.11 added `ExceptionGroup` and notes (`err.add_note()`).",
       "Error messages keep improving: 3.10 added “Did you mean” for names and attributes and better bracket diagnostics; 3.12 added “Did you forget to import”; 3.13 colored tracebacks and warns when your file shadows a standard-library module; 3.14 suggests misspelled keywords (`whille` → `while`). Don’t rely on exact wording in code; match on exception types.",
       "The Python Lab (Pyodide) doesn’t print a full traceback. It reports the exception type, Python’s message, and the line in your program where it happened (the deepest frame in your code), plus a plain-language explanation. To see every frame, run the same code with Python on a computer.",
-      "The `traceback` module formats tracebacks yourself (for logs), and `python3 -X dev` turns on extra runtime checks while developing.",
+      "The `traceback` module lets you format tracebacks yourself (for logs), and `python3 -X dev` turns on extra runtime checks while developing.",
       "`assert condition, \"message\"` raises AssertionError when the condition is False, a cheap way to check your assumptions while developing (Unit 11 uses it for tests)."
      ]
     },
@@ -1812,7 +1812,7 @@ ICA.addUnit({
         ["`statistics`","`mean`, `median`"],
         ["`csv`, `pathlib`","Files and folders (Unit 10)"]
       ]},
-      "`from datetime import date` imports one name, so you write `date.today()`. `import datetime` then needs `datetime.date.today()`. Avoid `from module import *`, which makes it unclear where names come from.",
+      "`from datetime import date` imports one name, so you write `date.today()`. With `import datetime`, you need `datetime.date.today()`. Avoid `from module import *`, which makes it unclear where names come from.",
       "**Don’t name your files after modules.** A file called `random.py` in your project folder is imported instead of the real module, so `random.randint` “doesn’t exist”. Rename your file.",
       "The official list is the Python Standard Library reference at docs.python.org, with a page per module.",
       "Other handy standard modules: `statistics` (`mean`, `median`, `mode`), `pathlib` and `shutil` for files and folders, `csv` and `json` for data files, `time` (`time.sleep(2)` pauses for two seconds) and `secrets` for passwords. To explore a module in the REPL, `import math` then `dir(math)` lists its names, and `help(math.ceil)` shows the documentation for one function (press q to leave the help screen in a terminal). Put imports at the top of the file, one per line, so readers see at a glance what the program relies on. Importing the same module twice is harmless."

@@ -388,7 +388,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "One layout, many cousins",
+     "h": "One layout, many versions",
      "body": [
       {
        "table": [
@@ -424,7 +424,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The last row has a lesson of its own. The F layout was introduced in 1955 and became a national standard. In a small study with twelve computer students in 2019, people typed a text faster with it than with another layout made for Turkish. Yet the same authors had to ask why so few people use it. A layout can fit a language well and still lose against habit, laptops from abroad and what the shop has in stock."
+      "The last row teaches us something, too. The F layout was introduced in 1955 and became a national standard. In a small study with twelve computer students in 2019, people typed a text faster with it than with another layout made for Turkish. Yet the same authors had to ask why so few people use it. A layout can fit a language well and still lose against habit, laptops from abroad and what the shop has in stock."
      ]
     },
     {
@@ -435,7 +435,7 @@ ICA.addUnit({
        "list": [
         "**A [[lang-dead-key|dead key]].** You press the mark first, and nothing happens. It’s waiting. Then you press the letter, and both appear as one.",
         "**A changing key.** On one free keyboard for the languages of Nigeria, you type *a* and then a semicolon, and the *a* becomes *ə*.",
-        "**A long press.** On a phone, you hold the letter, and its relatives appear above your finger.",
+        "**A long press.** On a phone, you hold the letter, and related letters appear above your finger.",
         "**A layout of your own.** Somebody gives these letters real keys."
        ]
       },
@@ -846,7 +846,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The small marks show the tone, the rise or fall of the voice. People usually type without them. That saves time and makes the list longer. So most people type whole words or sentences, because *shi* alone says little, and more sound gives the machine more help.",
+      "The small marks show the tone, the rise or fall of the voice. People usually type without them. That saves time and makes the list longer. So most people type whole words or sentences, because *shi* alone says little, and typing more sounds helps the machine more.",
       "**By shape.** Other methods don’t ask how a character sounds. They ask what it’s made of. In a method called Cangjie, parts of characters are placed on the letter keys. For 是, you press the four keys A, M, Y and O. It takes longer to learn. In return, the list is very short, and you can type a character even if you don’t know its sound in Mandarin.",
       "The historian Thomas Mullaney tells this story in *The Chinese Computer* (2024). It begins with a prototype from 1959 in the United States. Its inventor noticed something useful: a few key presses don’t have to *draw* a character. They can work like an address, and tell the machine where to find it. Today, Mullaney writes, most people who type Chinese use some form of pinyin. In Taiwan, many use *zhuyin*, a set of sound signs that aren’t Latin letters."
      ]
@@ -880,7 +880,7 @@ ICA.addUnit({
       "In a study from 2021, 64 people wrote down 200 Chinese characters that they heard. Characters that are rare, or that people learn late, caused the most trouble. People who spent more time on screens, and less with a pen, had more trouble too.",
       "That sounds simple, but be careful. In 2018, an article in *The China Quarterly* looked at the proof that people usually give for character amnesia, and found much of it unreliable. A study with more than 5,800 pupils in three Chinese cities found that those who typed more with pinyin were weaker readers on average. It can’t show that typing was the *cause*. Children who struggle with reading may also write less by hand.",
       {
-       "key": "Typing by sound practices the sound. If you want to keep the shape in your hand, write by hand sometimes."
+       "key": "Typing by sound practices the sound. If you want your hand to remember the shapes, write by hand sometimes."
       }
      ]
     },
@@ -1376,7 +1376,7 @@ ICA.addUnit({
      "h": "What it learns from you, and what you learn from it",
      "body": [
       "Your phone learns from your messages: names, places, the way you greet your sister. Where does this learning happen? A Google team described one way in 2018. The phone does the training itself, and sends back only what changed in the model, and not the messages. Other keyboards work in other ways. You can look in the settings, turn the learning off, and delete what has been learned.",
-      "The influence also runs in the other direction. In a study from 2023, 1,506 people wrote about whether social media is good for society. Some had a writing helper that had been set up to argue for one side. It showed in their texts. It also showed later, when they were asked for their own opinion.",
+      "The influence also runs in the other direction. In a study from 2023, 1,506 people wrote about whether social media is good for society. Some had a writing helper that had been set up to argue for one side. You could see the helper’s opinion in their texts. It also showed later, when they were asked for their own opinion.",
       "So let the phone offer words, and ask one small question before you tap: *is this what I wanted to say?*"
      ]
     },
@@ -1704,7 +1704,7 @@ ICA.addUnit({
        "lead": "Take a photo of a poster, and try to search it for a word. Without help, you can’t. To the computer, it’s light and dark dots."
       },
       "**Text recognition** turns those dots into characters. The usual short name is **[[lang-ocr|OCR]]**, for *optical character recognition*. For handwriting, people often say HTR, *handwritten text recognition*.",
-      "Some of the first people to profit were blind readers. In 1976, a machine by Ray Kurzweil’s company in the United States was presented to the public. You laid a printed page on it, it recognized the letters in many typefaces, and a computer voice read the page aloud. Today, a phone does this with a menu or a letter.",
+      "Some of the first people to benefit were blind readers. In 1976, a machine by Ray Kurzweil’s company in the United States was presented to the public. You laid a printed page on it, it recognized the letters in many typefaces, and a computer voice read the page aloud. Today, a phone does this with a menu or a letter.",
       "Libraries use OCR for another reason. A shelf of old newspapers can be photographed in a week. Only after recognition can anybody search it for a street, a storm or a grandmother’s name."
      ]
     },
@@ -1724,7 +1724,7 @@ ICA.addUnit({
      "h": "Why handwriting is harder",
      "body": [
       "In print, each *a* in a book looks almost the same. In handwriting, your own *a* changes from line to line. Letters run into each other, words bend at the edge of the page, and someone has written a note across the corner.",
-      "So a program for old handwriting is often trained for one hand or one kind of script. Somebody first types out some pages carefully. The program learns from them, makes a first version of the next pages, and a person corrects it.",
+      "So a program for old handwriting is often trained for one person’s handwriting or one kind of script. Somebody first types out some pages carefully. The program learns from them, makes a first version of the next pages, and a person corrects it.",
       "When you write on a **screen** with a finger, the machine has an easier job. It sees more than the finished shape. It also sees the order and the direction of each stroke. That’s why drawing a Japanese character in a dictionary app works better when you follow the usual stroke order."
      ]
     },
@@ -1773,7 +1773,7 @@ ICA.addUnit({
        ]
       },
       "In 2022, a team built a test for 60 languages that have little digital text, and compared several systems on it. In 2020, Shruti Rijhwani and colleagues worked with scanned books in three endangered languages. General tools did badly, because they had hardly met such texts. The team added a second program that learned to repair typical mistakes from a small number of corrected pages. It lowered the error rate by about a third on average.",
-      "This matters beyond the page. For many languages, the largest collection of texts is on paper: school readers, hymn books, story collections. If machines can read them, they become searchable. Who should decide about their use is another question, and the last unit of this track takes it up."
+      "This matters for whole languages. For many languages, the largest collection of texts is on paper: school readers, hymn books, story collections. If machines can read them, they become searchable. Who should decide about their use is another question, and the last unit of this track discusses it."
      ]
     },
     {
@@ -1811,9 +1811,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "A wrong letter travels",
+     "h": "One wrong letter causes more problems later",
      "body": [
-      "Suppose that a newspaper from 1905 mentions a teacher called *Emma*, and the machine reads *Ernma*. A search for Emma will never find her, and nothing on the screen tells you that something is missing. In 2020, a study on old newspapers and similar sources found that OCR mistakes make all the later steps worse, from search to finding names. Some jobs suffered badly.",
+      "Suppose that a newspaper from 1905 mentions a teacher called *Emma*, and the machine reads *Ernma*. A search for Emma will never find her, and nothing on the screen tells you that something is missing. In 2020, a study on old newspapers and similar sources found that OCR mistakes make all the later steps worse, from search to finding names. Some tasks suffered badly.",
       {
        "list": [
         "**Keep the picture next to the text,** so that readers can compare.",
@@ -1823,7 +1823,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "A text made by a machine is a finding aid. The page is the source."
+       "key": "A text made by a machine helps you find things. The page is the source."
       }
      ]
     },
@@ -2168,7 +2168,7 @@ ICA.addUnit({
        "lead": "Alphabetical order feels like a law of nature. It’s an agreement, and agreements have dates."
       },
       "From 1754, Spanish counted *ch* and *ll* as letters. The Academy’s dictionary gave each of them a section, from 1803 to 1992. In 1994, a congress of the academies from Spain, the Americas and elsewhere decided to keep them as letters, but to *sort* them like two letters. Only in 2010 did they leave the alphabet as well. Since then, it has had 27 letters.",
-      "Somebody who learned to use a dictionary in 1980 had to learn it again. And somebody who looks for *llave* (key) in an older dictionary has to look after *luna* (moon).",
+      "Somebody who learned to use a dictionary in 1980 had to learn it again. And somebody who looks for *llave* (key) in an older dictionary has to look for it after *luna* (moon).",
       "The rules that decide which word comes first are called **[[lang-collation|collation]]**, or simply sort order. Computers need such rules all the time: for your contacts, for a library catalog, for each list with an A–Z button."
      ]
     },
@@ -2267,7 +2267,7 @@ ICA.addUnit({
        "cap": "Normalization turns both into the same form before comparing."
       },
       "The cure is called **[[lang-normalization|normalization]]**. Before a program compares two texts, it brings both into one agreed form. The Unicode standard asks programs to treat the two forms as equal. When a program forgets this step, you search for *café*, you see *café* on the page, and the search says “0 results”.",
-      "For some languages, the problem is larger. In Yorùbá, a vowel can have a dot below and a tone mark above, as in ẹ́. There’s no single character for this letter with both marks, so it always takes at least two. Kólá Túbòsún showed in 2026 how such letters break in books, on websites, on phones and in searches. The paper asks for single characters for four of them. Older studies point the same way. In 2014, researchers sent 30 Yorùbá searches to four search engines, with the marks and without them. The engines didn’t connect the two versions."
+      "For some languages, the problem is larger. In Yorùbá, a vowel can have a dot below and a tone mark above, as in ẹ́. There’s no single character for this letter with both marks, so it always takes at least two. Kólá Túbòsún showed in 2026 how such letters come out wrong in books, on websites, on phones and in searches. That study asks for single characters for four of them. Older studies found similar problems. In 2014, researchers sent 30 Yorùbá searches to four search engines, with the marks and without them. The engines didn’t connect the two versions."
      ]
     },
     {
@@ -2296,7 +2296,7 @@ ICA.addUnit({
       {
        "list": [
         "The Swedish alphabet ends like this: … X, Y, Z, Å, Ä, Ö.",
-        "German sorts Ä with A and Ö with O. It treats Å, a guest from another language, like A."
+        "German sorts Ä with A and Ö with O. It treats Å, a letter from another language, like A."
        ]
       },
       {
@@ -2778,7 +2778,7 @@ ICA.addUnit({
         "**Separate parts only for a reason.** If a list must be sorted, ask: “Under which letter should we file your card?”",
         "**No check for spelling.** Accept marks, spaces, hyphens, apostrophes and one letter. Check only that the field isn’t empty.",
         "**Keep what was typed,** with its capitals and marks, in the database and on the card.",
-        "**A message that takes the blame.** “Our card has room for 40 characters. How would you like us to shorten your name?” sounds very different from “invalid”."
+        "**A message that blames the form, not the person.** “Our card has room for 40 characters. How would you like us to shorten your name?” sounds very different from “invalid”."
        ]
       },
       "Sometimes you do need a name exactly as it is on a passport, for a flight or for an exam. Then say so, and say why.",
@@ -3040,7 +3040,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Test a real box, and mend one.",
+    "intro": "Test a real box, and fix one.",
     "tasks": [
      {
       "t": "Five names, one form",
@@ -3055,7 +3055,7 @@ ICA.addUnit({
       "t": "One better question",
       "how": [
        "Rewrite the name part of that form with as few fields as possible.",
-       "If you know the people who run it, show them your version. Bring one example, and no blame."
+       "If you know the people who run it, show them your version. Bring one example, and don’t blame anyone."
       ],
       "write": "My version: … Why each field is there: …"
      }
@@ -4378,7 +4378,7 @@ ICA.addUnit({
      "**If you choose a search tool for a library or a shop,** test it with real names and titles in your visitors’ languages: with marks, without them, with an ending, and with a small typing mistake. A good tool finds all of them, and shows the exact match first."
     ],
     "pro": [
-     "**The standard.** The Unicode Collation Algorithm (UTS #10, version 18.0.0 of August 2026) compares texts in levels: basic letters, then marks, then capitals. A default table covers all characters, and CLDR adds the changes for each language. *role*, *rôle* and *roles* shows the levels: the extra letter counts for more than the accent.",
+     "**The standard.** The Unicode Collation Algorithm (UTS #10, version 18.0.0 of August 2026) compares texts in levels: basic letters, then marks, then capitals. A default table covers all characters, and CLDR adds the changes for each language. The words *role*, *rôle* and *roles* show the levels: the extra letter counts for more than the accent.",
      "**More than one order.** German has a dictionary order and a phone book order, where *ö* counts as *oe*. The Academy’s Spanish dictionary sorted *ch* and *ll* separately up to its 1992 edition, and CLDR still offers that as a traditional order. A database that upgrades its collation tables has to rebuild its indexes, or it may fail to find entries.",
      "**Four forms.** Normalization has the forms NFC, NFD, NFKC and NFKD. Unicode’s FAQ recommends NFC for general text. NFKC and NFKD also remove other differences and lose information, so they’re for special jobs, such as identifiers.",
      "**The Yorùbá case.** Letters with a dot below and a tone mark have no single-character form, so even NFC keeps them as a sequence, such as U+1EB9 plus U+0301 for ẹ́. Normalization forms are stable by policy: they don’t change for existing text. Túbòsún (2026) argues that this rule stands in the way of a simple repair, and asks for four new characters. A preprint states the author’s case. It isn’t a decision of the Unicode Consortium.",
@@ -4452,7 +4452,7 @@ ICA.addUnit({
        "**One field or more?** Start with one. Split only if a law, an airline or a sorted list needs the parts, and say which part goes where: *family name*, *given names*. Avoid *first* and *last*.",
        "**Which characters?** Accept letters of all scripts that your system can store, with marks, spaces, hyphens and apostrophes.",
        "**Which length?** Allow at least 100 characters. If something must be printed on a small card, let the person decide how to shorten it.",
-       "**What if it’s unusual?** Show a gentle question, such as “Is this right?”, and never a wall."
+       "**What if it’s unusual?** Show a gentle question, such as “Is this right?”, and never block the person."
       ]
      },
      {
@@ -4479,12 +4479,12 @@ ICA.addUnit({
        ]
       ]
      },
-     "**Test it with real shapes of names:** one word, one letter, thirty letters, two family names, an apostrophe, a mark, a script that isn’t yours. Then print a card, send an email and sort the list, because names often break after the form.",
+     "**Test it with real kinds of names:** one word, one letter, thirty letters, two family names, an apostrophe, a mark, a script that isn’t yours. Then print a card, send an email and sort the list, because names often go wrong after they leave the form.",
      "**Don’t repair names automatically.** Changing capitals or removing marks can’t be undone.",
      "For the other parts of a good form, see the lesson *Forms* in the design track."
     ],
     "pro": [
-     "**The W3C article** (2011) is still the usual starting point. It recommends asking whether you need separate fields. It says that you shouldn’t require a family name, and shouldn’t take a single letter for an initial. It also says to keep the capitals as they were typed. It reports that forced fields fill up with entries such as “.”.",
+     "**The W3C article** (2011) is still the usual starting point. It recommends asking whether you need separate fields. It says that you shouldn’t require a family name, and shouldn’t assume that a single letter is an initial. It also says to keep the capitals as they were typed. It reports that forced fields fill up with entries such as “.”.",
      "**Two scripts.** For international services, store the name in its own script and, if it’s needed, a version in Latin letters, each in its own field. Japanese names also need a field for the reading, because the characters don’t show it and lists are sorted by it. The machine-readable lines of a passport hold only A to Z, so a ticket and a passport may differ from the everyday spelling.",
      "**Law, in the EU.** The GDPR asks for accurate data (Article 5) and gives a right to correction (Article 16). In a note of April 2019, the Irish authority weighed the purpose of the data and whether other details identify the person. It also pointed to a European Court of Human Rights decision, *Šiškins and Šiškina v. Latvia* (2001), in which missing marks in certain documents weren’t a violation. In October 2019, the Court of Appeal of Brussels was stricter with a bank (case 2019/AR/1006, in Dutch). As a law firm sums it up, the limits of a computer system were no excuse for writing a customer’s name without its marks. So the result can depend on the country and the purpose. This is general information, not legal advice.",
      "**Rules for new names.** Indonesia’s Regulation 73 of 2022 asks for at least two words and at most 60 characters in new population documents, without digits or punctuation. In May 2022, the authority called the two words a recommendation. In July 2025, it said that officials may refuse names that don’t follow the rules. Other countries keep lists of approved names or letters. Such rules bind the registry. They don’t describe the people who will use your form.",

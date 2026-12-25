@@ -71,7 +71,7 @@ ICA.addUnit({
       ]},
       {tip:"“Value” here doesn’t mean price. It means a shared standard of what is good or important."},
       "Values and beliefs often work together. They also explain many everyday choices.",
-      {ex:"Fatima is offered a well-paid job in another city. She values success at work, which says “take the job”. She also values being close to her family, which says “stay”. Her beliefs matter too. If she believes the higher pay will let her support her parents better, the two values stop pulling against each other, and she takes the job.", label:"Example: values and beliefs behind one decision"},
+      {ex:"Fatima is offered a well-paid job in another city. She values success at work, which says “take the job”. She also values being close to her family, which says “stay”. Her beliefs matter too. If she believes the higher pay will let her support her parents better, the two values stop clashing, and she takes the job.", label:"Example: values and beliefs behind one decision"},
       {h:"What people say and what people do"},
       "Societies don’t always live up to their own values. Sociologists call what a society **says** it values **[[ideal-culture|ideal culture]]**, and what people **actually do** **real culture**. A country may value equal chances for every child, while children’s futures still depend on their parents’ money. The gap is worth studying, because it shows tension and change.",
       {h:"Your turn 2"},
@@ -245,7 +245,7 @@ ICA.addUnit({
       "The answers are on the next card."
     ]},
     {h:"Common mistakes", body:[
-      "**Answer to Your turn 3.** (1) 4 + 1 = 5 people got a sanction: 5 ÷ 25 × 100 = **20%**. (2) 1 ÷ 25 × 100 = **4%**. (3) Most rule-breakers faced nothing, and formal sanctions were rare. Where this norm is kept, it is kept mainly by informal sanctions and by people’s own sense of the rule. (These are practice numbers; a real study would need many more rides.)",
+      "**Answer to Your turn 3.** (1) 4 + 1 = 5 people got a sanction: 5 ÷ 25 × 100 = **20%**. (2) 1 ÷ 25 × 100 = **4%**. (3) Most rule-breakers got no reaction, and formal sanctions were rare. Where this norm is kept, it is kept mainly by informal sanctions and by people’s own sense of the rule. (These are practice numbers; a real study would need many more rides.)",
       {list:[
         "**“Laws are always about right and wrong.”** Some laws carry little moral weight, such as parking rules. Some strong mores are not laws, such as keeping a friend’s secret.",
         "**“Informal means weak.”** Being left out by friends can hurt more than a small fine.",
@@ -346,7 +346,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Culture shock", body:[
-      "**Answer to Your turn 2 (a model).** View A’s strength: it protects against snap, ethnocentric judgments and against outsiders imposing their ways. Its risk: it can leave real harm unchallenged, and it ignores people inside the culture who want change. View B’s strength: it protects individuals wherever they live. Its risk: outsiders may apply the standards without understanding the setting, which can look like cultural imperialism. Many scholars try to combine the two: understand first, then judge with evidence and with the views of people inside the culture.",
+      "**Answer to Your turn 2 (a model).** View A’s strength: it protects against quick, ethnocentric judgments and against outsiders imposing their ways. Its risk: it can leave real harm unchallenged, and it ignores people inside the culture who want change. View B’s strength: it protects individuals wherever they live. Its risk: outsiders may apply the standards without understanding the setting, which can look like cultural imperialism. Many scholars try to combine the two: understand first, then judge with evidence and with the views of people inside the culture.",
       "**[[culture-shock|Culture shock]]** is the confusion and stress of living among unfamiliar norms, for example after moving abroad. The anthropologist Kalervo Oberg described it in a 1960 article. It is often described in four phases:",
       {ol:[
         "**Honeymoon:** excitement and curiosity.",
@@ -826,7 +826,7 @@ ICA.addUnit({
       "**Answer to Your turn 1 (a model).** (1) Teachers began writing letters or numbers to sum up students’ work, and the habit spread. (2) Schools wrote the scale into official rules, report cards and university entry requirements. (3) Today students treat “an A” or “a 7” as a natural measure of ability, though the scale was made by people and differs between countries.",
       "In 1928 the sociologists W. I. Thomas and Dorothy Swaine Thomas wrote: “If men define situations as real, they are real in their consequences.” This is called the **[[thomas-theorem|Thomas theorem]]**. In plain words: people react to what they **believe** a situation is, not only to the facts. And their reactions have real effects.",
       {ex:"A rumor says a bank is about to fail. Even if the bank is healthy, people who believe the rumor rush to take out their money. Banks don’t keep all deposits as cash, so a rush like this can make the bank run out. The definition (“the bank is failing”) produced a real result.", label:"Example: a rush on a bank"},
-      "Not everyone has an equal say in defining a situation. Governments, the media, experts and employers often have more power to make their definition stick. So sociologists ask **whose** definition becomes accepted.",
+      "Not everyone has an equal say in defining a situation. Governments, the media, experts and employers often have more power to get their definition accepted. So sociologists ask **whose** definition becomes accepted.",
       {h:"Your turn 2"},
       "A message spreads in a town: “Sugar will run out next week.” In fact, supplies are normal. In your notes, write: (1) how people define the situation, (2) what they do, and (3) the real consequence. The answers are on the next card."
     ]},
@@ -934,7 +934,7 @@ ICA.addUnit({
       {list:[
         "**[[impression-management|Impression management]]** is the work people do to control how others see them: what they wear, say and show.",
         "The **[[front-stage|front stage]]** is where a person performs for an audience: a server smiling at diners, a student answering in class.",
-        "The **[[back-stage|back stage]]** is where people prepare, relax and drop the act: the kitchen, the staff room, the walk home."
+        "The **[[back-stage|back stage]]** is where people prepare, relax and stop performing: the kitchen, the staff room, the walk home."
       ]},
       {ex:"Lucía works at a restaurant.\nFront stage: she greets diners warmly and apologizes politely when a dish is late.\nProps: a clean apron, a notepad, a menu she knows by heart.\nBack stage: in the kitchen she leans on the counter, complains about her feet, and checks her hair before going back out.", label:"Example: one shift, two stages"},
       "Goffman wasn’t saying people are fake. Performing a role well is a normal part of social life, and it helps interaction run smoothly. His point is that the self we show depends on the audience.",
@@ -1019,14 +1019,14 @@ ICA.addUnit({
         "**For society**, it passes culture on to new members, so that the society continues.",
         "**For the individual**, it builds a **[[self]]**: a person’s own sense of who they are, which grows through contact with other people."
       ]},
-      "How much of who we are comes from our genes, and how much from the people and places around us? This is the **[[nature-nurture|nature versus nurture]]** debate. Today most researchers say the question is badly framed: genes and environment work together, all the time. But different kinds of evidence still show how much early care matters."
+      "How much of who we are comes from our genes, and how much from the people and places around us? This is the **[[nature-nurture|nature versus nurture]]** debate. Today most researchers say this is the wrong way to ask the question: genes and environment work together, all the time. But different kinds of evidence still show how much early care matters."
     ]},
     {h:"What the evidence can and can’t show", body:[
       "Researchers can’t take children away from their families to test this, so the evidence comes from three main sources. They differ a lot in strength.",
       {table:[
         ["Kind of evidence","Example","Strength and limits"],
         ["Rare cases of isolation","“Genie”, found in California in 1970 aged 13 after years shut in a room","She learned many words but never fully mastered grammar. But she also suffered abuse and poor food, so one cause can’t be separated from the others."],
-        ["A randomized study","The Bucharest Early Intervention Project, from 2000","Strong. Children in Romanian institutions were randomly placed either with families or left in usual care, so differences can be put down to the care itself."],
+        ["A randomized study","The Bucharest Early Intervention Project, from 2000","Strong. Children in Romanian institutions were randomly placed either with families or left in usual care, so differences can be explained by the care itself."],
         ["Twin studies","The Minnesota Study of Twins Reared Apart (1990)","Twins raised apart show striking likenesses and real differences. Suggests genes matter for many traits, but samples were small."]
       ]},
       "**Random assignment** is what makes the Bucharest study strong. Half of 136 young children were placed with families by chance, like a coin toss, and the other half stayed in the institutions. Because chance decided, the two groups were alike at the start. Children placed in families did better, especially those placed early.",
@@ -1035,7 +1035,7 @@ ICA.addUnit({
       "In your notes app, write 2 to 3 sentences: Why can the Bucharest study say that **the care itself** made the difference, while Genie’s case can’t? The answer is on the next card."
     ]},
     {h:"Cooley: the looking-glass self", body:[
-      "**Answer to Your turn 1.** In the Bucharest study, chance decided which children went to families, so the two groups were alike in every other way at the start. Any later difference can therefore be put down to the care. In Genie’s case there is one child, and isolation came together with abuse, poor food and possibly other conditions, so no single cause can be picked out.",
+      "**Answer to Your turn 1.** In the Bucharest study, chance decided which children went to families, so the two groups were alike in every other way at the start. Any later difference can therefore be explained by the care. In Genie’s case there is one child, and isolation came together with abuse, poor food and possibly other conditions, so no single cause can be picked out.",
       "Where does the self come from? In 1902 the sociologist Charles Horton Cooley described the **[[looking-glass-self|looking-glass self]]**. (A looking glass is an old word for a mirror.) Other people are our mirror, in three steps:",
       {ol:[
         "We imagine how we **appear** to others.",
@@ -1290,7 +1290,7 @@ ICA.addUnit({
         "An **[[out-group]]** is a group you don’t belong to and may see as “them”, sometimes with rivalry or hostility."
       ]},
       "Favoring your in-group is very common. It can be harmless, like cheering for your town’s team. But it can also feed **[[prejudice]]**: negative attitudes toward a whole group of people. Unit 3 looks at prejudice in detail.",
-      "A **[[reference-group|reference group]]** is a group you use as a standard to judge yourself, whether or not you belong to it. A trainee chef may judge her cooking against famous chefs she has never met. Reference groups can motivate people, and they can also make people feel they never measure up."
+      "A **[[reference-group|reference group]]** is a group you use as a standard to judge yourself, whether or not you belong to it. A trainee chef may judge her cooking against famous chefs she has never met. Reference groups can motivate people, and they can also make people feel they are never good enough."
     ]},
     {h:"Group size: dyads, triads and beyond", body:[
       "The German sociologist Georg Simmel noticed that the size of a group changes what happens inside it:",
@@ -1388,7 +1388,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Conformity: going along with the group", body:[
-      {lead:"Most of us change what we say or do to fit in, at least sometimes. How strong is that pull?"},
+      {lead:"Most of us change what we say or do to fit in, at least sometimes. How strong is that pressure?"},
       "**[[conformity|Conformity]]** is the extent to which people go along with the norms and expectations of a group. In the 1950s the psychologist Solomon Asch tested it with a simple task.",
       {fig:'<svg viewBox="0 0 340 210"><rect class="d-panel" x="6" y="8" width="120" height="170" rx="10" stroke-width="2"/><path class="d-ink" d="M66 40 L66 150" stroke-width="5" fill="none"/><text class="s" x="66" y="198" text-anchor="middle">target line</text><rect class="d-panel" x="146" y="8" width="188" height="170" rx="10" stroke-width="2"/><path class="d-ink" d="M190 70 L190 150" stroke-width="5" fill="none"/><path class="d-ink" d="M240 40 L240 150" stroke-width="5" fill="none"/><path class="d-ink" d="M290 95 L290 150" stroke-width="5" fill="none"/><text x="190" y="170" text-anchor="middle">A</text><text x="240" y="170" text-anchor="middle">B</text><text x="290" y="170" text-anchor="middle">C</text><text class="s" x="240" y="198" text-anchor="middle">which one matches?</text></svg>', alt:"Two cards. The left card shows one target line. The right card shows three lines labeled A, B and C; line B is the same length as the target line, A is shorter and C is much shorter.", cap:"An Asch-style task: which line matches the target? The answer (B) is obvious when people are alone."},
       "Each participant sat with a group of others who seemed to be fellow volunteers. In fact, they were actors who worked with Asch. On some rounds, all the actors gave the same clearly wrong answer, out loud, before the real participant answered.",
@@ -1772,7 +1772,7 @@ ICA.addUnit({
      builder:[
       "OpenStax defines values as the ideals, principles and standards that members of a culture hold in high regard, and beliefs as the tenets or convictions people hold to be true.",
       "**Ideal culture and real culture.** Societies don’t always live up to their stated values. A country may value equal opportunity while children’s life chances still depend on their parents’ wealth; a community may value honesty while tolerating small everyday lies. Sociologists study these gaps because they reveal tension and change.",
-      "**Value conflict.** Values often pull against each other:",
+      "**Value conflict.** Values often clash with each other:",
       {list:[
         "Individual achievement against family obligation (taking a job abroad, or staying to care for parents).",
         "Freedom against security (privacy, or surveillance for safety).",
@@ -1985,7 +1985,7 @@ ICA.addUnit({
       "Classifications like Lenski’s descend from 19th-century evolutionary schemes that ranked societies from “savage” to “civilized”, often to justify colonial rule. Modern sociology rejects that ranking while keeping the useful insight that subsistence technology constrains social organization.",
       "Cautions:",
       {list:[
-        "**Mixed economies.** Most contemporary societies combine farming, industry and services, and many households straddle them through migration and remittances.",
+        "**Mixed economies.** Most contemporary societies combine farming, industry and services, and many households belong to more than one of them through migration and remittances.",
         "**Contemporary foragers are not living fossils.** Groups such as the Hadza or BaMbuti live in the present, trade with neighbors, deal with states and markets, and have histories of their own.",
         "**Unequal timing.** Industrialization came to different regions at different times, often shaped by colonialism and global trade (see {{global-stratification}})."
       ]},
@@ -2015,7 +2015,7 @@ ICA.addUnit({
         "Later generations are born into these institutions and experience them as natural, objective facts."
       ]},
       "The **Thomas theorem** comes from W. I. Thomas and Dorothy Swaine Thomas (1928). People respond to their *definition* of a situation, not to the situation alone." ,
-      "Not everyone gets an equal say in defining situations. Governments, media, experts and employers often have more power to make their definitions stick, which is why sociologists ask *whose* definition becomes accepted.",
+      "Not everyone gets an equal say in defining situations. Governments, media, experts and employers often have more power to get their definitions accepted, which is why sociologists ask *whose* definition becomes accepted.",
       "Robert K. Merton (1948) described the **self-fulfilling prophecy**: a false definition of a situation that triggers behavior making it come true. His example: a rumor that a sound bank is insolvent causes a run that makes it insolvent. Everyday versions include rumors of shortages causing shortages.",
       {ex:"The seven-day week, time zones and the school year feel like natural facts, but each was created by people and differs across history and places. Time zones, for example, were standardized only in the late 19th century, largely for railway schedules. Yet try ignoring them: you will miss trains and meetings. Constructed, and very real.", label:"Example: time is socially organized"}
      ],
@@ -2138,8 +2138,8 @@ ICA.addUnit({
         "**Government policy** shapes roles directly. Sweden’s 480 days of paid parental leave per child, shared between parents, is a well-known example of policy encouraging fathers’ involvement.",
         "**Schools** teach a [[hidden-curriculum|hidden curriculum]] that can reproduce inequality (see {{education}})."
       ]},
-      "Socialization is not one-way. Children and adults interpret, resist and reshape what agents teach, and agents can conflict, which is one engine of social change. Life-course research also stresses that the timing of transitions (leaving school, marriage, retirement) is socially patterned and differs widely between countries and generations.",
-      "Digital media add a new twist: young people are often more skilled with new technologies than their parents, so socialization can run “upwards”, with children teaching older relatives new norms of communication."
+      "Socialization is not one-way. Children and adults interpret, resist and reshape what agents teach, and agents can conflict, which is one cause of social change. Life-course research also stresses that the timing of transitions (leaving school, marriage, retirement) is socially patterned and differs widely between countries and generations.",
+      "Digital media add something new: young people are often more skilled with new technologies than their parents, so socialization can run “upwards”, with children teaching older relatives new norms of communication."
      ]
     },
     related:["socialization","self-development","family","education","media-technology"],
@@ -2182,7 +2182,7 @@ ICA.addUnit({
         "**Cooley and Mead**: criticized for saying little about power, since some people’s views of us carry far more weight than others’, and for under-specifying the “I”."
       ]},
       "Sociologists value these theories less as fixed schedules than as tools for asking how social interaction, institutions and inequality shape the self. Mead’s ideas in particular became the foundation of {{symbolic-interactionism}}.",
-      "Freud and Erikson also matter in the background: Freud stressed early childhood experiences and unconscious processes; Erikson extended development across the life course with eight psychosocial stages, an idea that fits sociology’s view that socialization never ends."
+      "Freud and Erikson are also useful background: Freud stressed early childhood experiences and unconscious processes; Erikson extended development across the life course with eight psychosocial stages, an idea that fits sociology’s view that socialization never ends."
      ]
     },
     related:["george-herbert-mead","socialization","agents-of-socialization","symbolic-interactionism"],
@@ -2346,7 +2346,7 @@ ICA.addUnit({
         "**Pessimism.** Like Weber’s “iron cage”, the argument can underplay human agency."
       ]},
       "The concept is most useful as a lens: when you meet a service or institution, ask where efficiency, calculability, predictability and control are at work, who benefits from them, and who bears their costs (often workers whose tasks become tightly controlled).",
-      "Ritzer has kept revising the book through many editions, extending it to new technologies, which itself shows how the concept is meant to be a living lens rather than a fixed description of one era.",
+      "Ritzer has kept revising the book through many editions, extending it to new technologies, which itself shows how the concept is meant to be a lens that keeps changing rather than a fixed description of one era.",
       "A balanced conclusion: McDonaldized systems deliver real benefits in speed, cost and reliability, and real costs in deskilled work, standardized experiences and frustration when the system fails."
      ]
     },
@@ -2431,7 +2431,7 @@ ICA.addUnit({
         "**Gender.** *Gender Advertisements* (1979) is valued but debated for how far ads reveal real gender relations."
       ]},
       "Legacy: one of the most cited sociologists, Goffman influenced conversation analysis, studies of self-presentation on social media, and research on total institutions and stigma.",
-      "His concepts, such as front stage, stigma and total institution, have passed into everyday language and other fields, from nursing education to user-interface design, which is unusual for a sociologist and a measure of how much he made visible."
+      "His concepts, such as front stage, stigma and total institution, have passed into everyday language and other fields, from nursing education to user-interface design, which is unusual for a sociologist and shows how much he helped people notice."
      ]
     },
     related:["status-roles","social-construction-of-reality","george-herbert-mead","agents-of-socialization","symbolic-interactionism"],
@@ -2910,7 +2910,7 @@ ICA.addUnit({
      {t:"Glocalization", why:"Glocalization means that global things are adapted locally. This example is about a label that shapes what people do."}
    ]},
    {id:"e2u2-q65", lesson:"e2u2-l9", level:3, q:"Why do sociologists ask whose definition of a situation becomes accepted?", options:[
-     {t:"Because some groups, such as governments, have more power to make their definitions stick.", ok:true, why:"Governments, media and employers can spread their definitions widely. The Thomas theorem says definitions have real consequences, so it matters who gets to define a situation."},
+     {t:"Because some groups, such as governments, have more power to get their definitions accepted.", ok:true, why:"Governments, media and employers can spread their definitions widely. The Thomas theorem says definitions have real consequences, so it matters who gets to define a situation."},
      {t:"Because only experts’ definitions have consequences.", why:"Anyone’s definition can have consequences. But some definitions spread more widely because the people behind them have power."},
      {t:"Because definitions never affect what happens.", why:"The Thomas theorem says the opposite. When people define a situation as real, it has real consequences."},
      {t:"Because every person’s definition of a situation is always exactly as influential as anyone else’s.", why:"Power is unequal, so some definitions are much more influential than others."}

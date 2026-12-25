@@ -66,7 +66,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
       {list:["**Content and purpose: 2, Developing.** The main idea is there, but it only comes at the end: “I think you should try it.” There is some support: “the bus takes forty minutes and it’s always full.” Other points stay vague: “it’s cheaper, I think. I don’t know exactly how much.”","**Organization: 1, Not yet.** There is no preview and no signpost for each reason. The talk follows the order of his memories, not an order for the listener. It ends by trailing off: “So… yeah.”"]},
-      "If you gave content a 1, that is close. The test is the quote: a listener can find the main idea, but only at the end. That is the sign of level 2."
+      "If you gave content a 1, that is almost right. Look at the quote: a listener can find the main idea, but only at the end. That is the sign of level 2."
     ]},
     {h:"Part 3: voice and clarity", body:[
       "Can listeners hear and understand every word? This part draws on Units 3 and 4: [[speaking-rate|pace]], pauses, emphasis, [[vocal-variety|vocal variety]] and clear speech.",
@@ -87,7 +87,7 @@ ICA.addUnit({
     ]},
     {h:"Part 6: language", body:[
       "Are the words easy to follow by ear, and right for the setting? This part draws on Unit 1 (register and ethics), Unit 8 ([[oral-style|writing for the ear]]), Unit 9 ([[jargon]]) and Unit 10 (rhetorical devices).",
-      {table:[["Level","What you can hear"],["3 Strong","Sentences are short and sound spoken. Every special term is explained. The level of formality fits the setting. There are a few vivid words or one well-placed device. The words are fair and respectful."],["2 Developing","There are some long, written-style sentences or unexplained terms. The formality slips in places."],["1 Not yet","Listeners lose the thread because of long sentences, unexplained terms or the wrong register."]]},
+      {table:[["Level","What you can hear"],["3 Strong","Sentences are short and sound spoken. Every special term is explained. The level of formality fits the setting. There are a few vivid words or one well-placed device. The words are fair and respectful."],["2 Developing","There are some long, written-style sentences or unexplained terms. The formality slips in places."],["1 Not yet","Listeners can’t follow because of long sentences, unexplained terms or the wrong register."]]},
       "Grammar counts here only when a mistake blocks the meaning. “She go to work at seven” is clear. Don’t lower the level for it."
     ]},
     {h:"Your turn 2: make vague lines checkable", body:[
@@ -106,7 +106,7 @@ ICA.addUnit({
       {tip:"Use the same rubric for every recording in this unit. Then the scores can be compared."}
     ]},
     {h:"Which parts matter most for each task", body:[
-      "All six parts count in every task, but some carry more weight in one task than another.",
+      "All six parts count in every task, but some matter more in one task than in another.",
       {table:[["Task","Parts to watch most"],["Informative talk (lesson 3)","Content, organization, connection"],["Persuasive talk (lesson 4)","Content (evidence), connection, language (fair words)"],["Mock interview (lesson 5)","Content (examples), organization, voice"],["Leading a meeting (lesson 6)","Connection, organization"],["Self-introduction (lesson 8)","Organization, voice, connection"]]}
     ]},
     {h:"Your turn 3: explain one part", body:[
@@ -338,7 +338,7 @@ ICA.addUnit({
       "When you review it, three rubric parts matter most: **content and purpose**, **organization** and **connection**. The other three still count."
     ]},
     {h:"A time budget", body:[
-      "A [[time-budget|time budget]] gives each part of a talk a planned number of seconds. For a talk of 4 to 5 minutes, aim for about four and a half minutes. Then a slow start or a question from the audience won’t push you over.",
+      "A [[time-budget|time budget]] gives each part of a talk a planned number of seconds. For a talk of 4 to 5 minutes, aim for about four and a half minutes. Then a slow start or a question from the audience won’t make you go over time.",
       {fig:'<svg viewBox="0 0 340 226"><text x="12" y="20">Part</text><text x="330" y="20" text-anchor="end">Seconds</text><text x="12" y="48">Opening</text><rect class="d-soft" x="104" y="34" width="92" height="20" rx="4" stroke-width="2"/><text x="330" y="48" text-anchor="end">40</text><text x="12" y="80">Point 1</text><rect class="d-gold" x="104" y="66" width="150" height="20" rx="4" stroke-width="2"/><text x="330" y="80" text-anchor="end">65</text><text x="12" y="112">Point 2</text><rect class="d-gold" x="104" y="98" width="150" height="20" rx="4" stroke-width="2"/><text x="330" y="112" text-anchor="end">65</text><text x="12" y="144">Point 3</text><rect class="d-gold" x="104" y="130" width="150" height="20" rx="4" stroke-width="2"/><text x="330" y="144" text-anchor="end">65</text><text x="12" y="176">Check</text><rect class="d-sage" x="104" y="162" width="35" height="20" rx="4" stroke-width="2"/><text x="330" y="176" text-anchor="end">15</text><text x="12" y="208">Closing</text><rect class="d-rose" x="104" y="194" width="58" height="20" rx="4" stroke-width="2"/><text x="330" y="208" text-anchor="end">25</text></svg>', alt:"A bar chart of a time budget: opening 40 seconds, points 1 to 3 at 65 seconds each, a check of 15 seconds and a closing of 25 seconds, about 275 seconds in all.", cap:"About 4 minutes 35 seconds in all. With two points, give each about 90 seconds."},
       "At about 130 words per minute, that is roughly 600 words. You don’t write those words down. You speak them from short notes."
     ]},
@@ -370,7 +370,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "**Answers to Your turn 2.** Any four of these:",
-      {list:["**Too broad, and no purpose.** Narrow it for these listeners: “To inform library members how to make video calls to family on a smartphone.”","**Too many points.** Six points can’t fit. Choose two or three, such as: start a call, see and hear well, end a call.","**No support.** Add an example, a story or a comparison to each point.","**A flat opening.** Start with attention and a reason to care: “Who here has a grandchild who lives far away?”","**No check.** Add a question, or ask people to try one step on their own phones.","**A weak closing.** Add a summary and a last line with an action.","**The time is double the limit.** A narrower topic with fewer points will fit."]}
+      {list:["**Too broad, and no purpose.** Narrow it for these listeners: “To inform library members how to make video calls to family on a smartphone.”","**Too many points.** Six points can’t fit. Choose two or three, such as: start a call, see and hear well, end a call.","**No support.** Add an example, a story or a comparison to each point.","**A dull opening.** Start with attention and a reason to care: “Who here has a grandchild who lives far away?”","**No check.** Add a question, or ask people to try one step on their own phones.","**A weak closing.** Add a summary and a last line with an action.","**The time is double the limit.** A narrower topic with fewer points will fit."]}
     ]},
     {h:"Rehearse in short sessions", body:[
       "Unit 12 showed that practice spread over several days works better than one long session the night before ([[spaced-practice|spaced practice]], {{rehearsal-that-works}}). A plan for this talk:",
@@ -916,7 +916,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.**",
-      {list:["**Organization: 2, Developing.** The opening question gets attention. But there is no purpose or preview, and the talk jumps from the home server to the cloud with no signposts. The main idea comes last: “the main thing is to have a backup.”","**Connection: 2, Developing.** The opening question links to the listeners’ own lost photos. After that, he talks about his own setup, not what these listeners need, and there is no check.","**Language: 1, Not yet.** “NAS”, “server”, “incremental”, “RAID 1”, “admin panel” and “tiers” are not explained. Most of these listeners would lose the thread."]},
+      {list:["**Organization: 2, Developing.** The opening question gets attention. But there is no purpose or preview, and the talk jumps from the home server to the cloud with no signposts. The main idea comes last: “the main thing is to have a backup.”","**Connection: 2, Developing.** The opening question links to the listeners’ own lost photos. After that, he talks about his own setup, not what these listeners need, and there is no check.","**Language: 1, Not yet.** “NAS”, “server”, “incremental”, “RAID 1”, “admin panel” and “tiers” are not explained. Most of these listeners would not be able to follow."]},
       "If you gave organization a 1, look again at the opening: it does get attention, which is a sign of level 2. The clearest problem is language, so that is where Pedro should start."
     ]},
     {h:"A second listener", body:[
@@ -1046,7 +1046,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Your track portfolio: Units 1 to 7", body:[
-      {lead:"Every unit of this track began and ended with the same short task. Together, those pairs are the backbone of your [[speaking-portfolio|speaking portfolio]]."},
+      {lead:"Every unit of this track began and ended with the same short task. Together, those pairs are the main part of your [[speaking-portfolio|speaking portfolio]]."},
       {table:[["Unit","Starting and final task"],["1 How communication works","A two-minute self-introduction"],["2 Listening well","Summarize a short talk for a friend"],["3 Your voice","Read the garden notice aloud"],["4 Clear speech","Read a short news brief"],["5 Body, face and space","Explain a task or a route"],["6 Conversation","A coffee-break chat"],["7 Difficult conversations","Raise a problem directly"]]}
     ]},
     {h:"Your track portfolio: Units 8 to 14", body:[
@@ -1091,7 +1091,7 @@ ICA.addUnit({
     ]},
     {h:"What change sounds like", body:[
       "Some changes are easy to hear after a few months: a clearer opening, a preview, signposts, a real last line, fewer fillers in key facts, a calmer pace. Others take longer, such as a habit of rushing when nervous, or a voice that drops at the end of sentences.",
-      {list:["**An accent is not something to “fix”.** Unit 4 showed that the goal is to be understood. If your accent sounds the same but every word is clear, that is success.","**Progress is uneven.** One part may jump while another stays the same. That is normal.","**If you hear little change,** check the conditions first: same task, same device, same rubric. Then choose one priority, as in lesson 7, and record again in a month."]},
+      {list:["**An accent is not something to “fix”.** Unit 4 showed that the goal is to be understood. If your accent sounds the same but every word is clear, that is success.","**Progress is uneven.** One part may improve quickly while another stays the same. That is normal.","**If you hear little change,** check the conditions first: same task, same device, same rubric. Then choose one priority, as in lesson 7, and record again in a month."]},
       {key:"Compare yourself with your earlier self, not with anyone else. The question is: is today’s take clearer than the first?"}
     ]},
     {h:"Your turn 3: your portfolio page", body:[
@@ -1200,7 +1200,7 @@ ICA.addUnit({
     ]},
     {h:"Short, spaced and logged", body:[
       "Unit 12 described a review of memory studies by Nicholas Cepeda and colleagues (2006): study spread over time led to better long-term memory than the same study all at once ([[spaced-practice|spaced practice]]). Speaking teachers apply the same idea. Ten or fifteen minutes, three times a week, is easier to keep up than one long session, and it gives you more fresh starts.",
-      "A [[practice-log|practice log]] keeps you honest. One line per session is enough:",
+      "A [[practice-log|practice log]] helps you be honest with yourself. One line per session is enough:",
       {table:[["Day and task","Part","What I heard","Next"],["Mon: two Lab topics, 60 s","Organization","Preview both times; no signpost for point 2","Say “second” out loud"],["Wed: opening of the team update","Voice","Fast start, about 165 words per minute","Breathe, then the first line"]]}
     ]},
     {h:"A four-week plan", body:[

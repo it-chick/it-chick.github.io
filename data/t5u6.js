@@ -1192,7 +1192,7 @@ ICA.addUnit({
                 ["", "Rubber stamp", "Real review"],
                 ["Information", "Sees only the score", "Sees the full case and the reasons"],
                 ["Time", "Seconds for each case", "Enough time to think"],
-                ["Power", "Must explain any “no” to the tool", "Can disagree without trouble"],
+                ["Power", "Must give a reason every time they disagree with the tool", "Can disagree without trouble"],
                 ["The person", "Never hears about it", "Can add facts and be heard"],
                 ["Record", "The tool is almost never overruled", "Some suggestions are changed, and the reasons are written down"]
               ]
@@ -1590,7 +1590,7 @@ ICA.addUnit({
             },
             "The answer sounds expert. A worn bottom bracket can click, but so can a loose pedal, a loose chainring bolt or even a dry seatpost. The tool gave one likely cause as if it were certain. You could sell the customer a part that isn’t needed.",
             "Try another order. First, write down your own three guesses and a quick test for each. Then ask, “Here are my guesses. What else could cause this, and how would I test for it?” Test the cheap causes first. If it is only a loose pedal, one turn of a wrench may fix it.",
-            "You still use the tool this way. But you do the thinking, and the next clicking bike will be easier."
+            "This way, you still use the tool. But you do the thinking, and the next clicking bike will be easier."
           ]
         },
         {

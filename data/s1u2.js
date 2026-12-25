@@ -436,7 +436,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Reading again also raised people’s confidence. They felt ready, and the feeling pointed the wrong way. You met this problem in Unit 1, in *Why easy study can fool you*.",
+      "Reading again also raised people’s confidence. They felt ready, but the feeling was misleading. You met this problem in Unit 1, in *Why easy study can fool you*.",
       "One limit matters. These were students, and the texts were short. A single study like this can’t tell you about every person or every subject. That’s why reviews of many studies are so useful."
      ]
     },
@@ -473,7 +473,7 @@ ICA.addUnit({
      "body": [
       "Researchers still discuss the details. Two simple reasons are useful every day.",
       "**Remembering is practice for remembering.** Think of a path through tall grass. Each time you walk it, the way is easier to find. Reading again is like looking at the path from a window. The comparison has a limit: memory isn’t a field, and a path doesn’t change its shape each time you use it. Memories sometimes do. That’s one reason to check your answer.",
-      "**It shows you the holes.** While you read, everything looks familiar. With the page closed, you find out which part is really yours. Then you can spend your twenty minutes on the two ideas that you missed, and leave the four that you know."
+      "**It shows you the holes.** While you read, everything looks familiar. With the page closed, you find out which parts you really know. Then you can spend your twenty minutes on the two ideas that you missed, and leave the four that you know."
      ]
     },
     {
@@ -529,7 +529,7 @@ ICA.addUnit({
         ],
         [
          "“I couldn’t remember, so it didn’t work.”",
-         "An honest gap followed by the answer is a good round."
+         "If you admit what you don’t know and then check the answer, that’s a good round."
         ],
         [
          "“I looked at the answer and I knew it.”",
@@ -896,7 +896,7 @@ ICA.addUnit({
       "This is where the two methods work together. **Spacing decides *when* you come back. Recall practice decides *what you do* when you’re there.** Four sessions of only reading are weaker than four sessions that start with a closed page.",
       "There’s one uncomfortable side. After a gap, you’ll feel that you’ve forgotten a lot. In one long session, everything gets smoother by the hour. So spacing can feel like the worse plan while it’s doing its job.",
       {
-       "tip": "Start each session with two or three minutes of recall, before you open anything. What did we do last time? The gap pays you back right there."
+       "tip": "Start each session with two or three minutes of recall, before you open anything. What did we do last time? That’s where the gap starts to help you."
       }
      ]
     },
@@ -919,7 +919,7 @@ ICA.addUnit({
         ],
         [
          "Your shifts change every week",
-         "Count sleeps, not dates: “after one sleep, after three, after seven”"
+         "Count how many times you’ve slept, not the dates: “after one sleep, after three, after seven”"
         ],
         [
          "You miss a day",
@@ -1178,7 +1178,7 @@ ICA.addUnit({
       {
        "t": "Five minutes of recall after one sleep, three sleeps and seven sleeps",
        "b": 0,
-       "why": "If you count sleeps, the plan still works when your dates change."
+       "why": "If you count how many times you’ve slept, the plan still works when your dates change."
       }
      ]
     },
@@ -1203,7 +1203,7 @@ ICA.addUnit({
       },
       {
        "t": "Give up on spacing until the shifts become regular",
-       "why": "If your weeks are irregular, you can count “sleeps” instead of using dates."
+       "why": "If your weeks are irregular, you can count how many times you’ve slept instead of using dates."
       }
      ]
     },
@@ -1304,7 +1304,7 @@ ICA.addUnit({
        "alt": "Two rows of nine tiles. The first row shows A A A, B B B, C C C. The second row shows the same letters in mixed order: A C B B A C C A B.",
        "cap": "In a block, you know what’s coming. In a mixed row, you have to look at each one and decide."
       },
-      "In the block, the heading tells you what to do. By the third exercise, your hand works alone. In the mixed row there’s no heading, so you practice two things: *choosing* the method and *using* it.",
+      "In the block, the heading tells you what to do. By the third exercise, you do it without thinking. In the mixed row there’s no heading, so you practice two things: *choosing* the method and *using* it.",
       "Real life rarely has headings. No customer says, “Good morning, this is a problem from Chapter 4.”"
      ]
     },
@@ -1489,7 +1489,7 @@ ICA.addUnit({
         ],
         [
          "“Mixing means switching between study and my phone.”",
-         "That’s an interruption. Mixing stays with the task."
+         "That’s an interruption. When you mix, you keep working on the task."
         ]
        ]
       },
@@ -1896,7 +1896,7 @@ ICA.addUnit({
         "**Checking:** I may remember something wrong. If I never look, I’ll practice the wrong version, because nobody tells me."
        ]
       },
-      "Mark your own answer with three signs: ✓ for a clear reason, ? for a place that was foggy, and ✗ for something wrong. Then look up only the ? and the ✗, and explain that part once more."
+      "Mark your own answer with three signs: ✓ for a clear reason, ? for a place that was unclear, and ✗ for something wrong. Then look up only the ? and the ✗, and explain that part once more."
      ]
     },
     {
@@ -1907,7 +1907,7 @@ ICA.addUnit({
        "ol": [
         "**Check with a source** that you trust: the manual, the textbook, the person who trained you.",
         "**Say how sure you are.** “I think… because…” is easier to correct than “Obviously…”.",
-        "**Know when to stop asking.** Some things are agreements. Why is Tuesday called Tuesday? There’s a history, but you don’t need it to catch the bus. Learn such facts with cards, in Lesson 6."
+        "**Know when to stop asking.** Some things are just what people agreed on. Why is Tuesday called Tuesday? There’s a history, but you don’t need it to catch the bus. Learn such facts with cards, in Lesson 6."
        ]
       },
       "For health, electricity, law and money, your own explanation is a way to learn. It isn’t a replacement for an expert."
@@ -2154,7 +2154,7 @@ ICA.addUnit({
      "points": [
       "Describes steps in order",
       "Uses “because”, “so” or “that’s why” at least once",
-      "Names one place that’s still foggy"
+      "Names one place that’s still unclear"
      ]
     }
    ],
@@ -2167,12 +2167,12 @@ ICA.addUnit({
        "Choose one idea from something that you’re learning, at work or at home.",
        "Explain it for about two minutes to a person, a chair or your phone.",
        "Write down one ? and look it up.",
-       "Explain it again tomorrow. Is the foggy part clearer?"
+       "Explain it again tomorrow. Is the unclear part better now?"
       ],
       "write": "My idea… I got stuck at… I found out that…"
      }
     ],
-    "proof": "Three to five sentences in your own words, with one “because” and one repaired hole."
+    "proof": "Three to five sentences in your own words, with one “because” and one gap that you’ve filled."
    },
    "sources": [
     {
@@ -2256,7 +2256,7 @@ ICA.addUnit({
      "h": "Check Your turn: walk it again",
      "body": [
       "Look away from the list. Start at your first point and walk. What’s there? Go on to the next one. Say all seven, and then check.",
-      "Is one missing? The picture was probably too quiet. A lemon *on* a window is easy to pass by. A lemon that is squirting juice all over the glass isn’t. Change the picture, and walk once more.",
+      "Is one missing? The picture was probably too ordinary. A lemon *on* a window is easy to pass by. A lemon that is squirting juice all over the glass isn’t. Change the picture, and walk once more.",
       "Now try something that’s hard with an ordinary list: say it **backward**, from the bed to the door.",
       "You’ve built a **[[study-memory-palace|memory palace]]**. The old name is the *method of loci*, from the Latin word for places. Why does it help? You already know the order of the rooms, so you don’t have to learn it. Each place then gives you a hint for one thing."
      ]
@@ -2272,11 +2272,11 @@ ICA.addUnit({
     {
      "h": "What memory training can do",
      "body": [
-      "In 2017, Martin Dresler and his colleagues published a study with 23 memory athletes. They also trained people with no such experience, for six weeks. The training used memory tricks, the family that your palace belongs to. Those people became clearly better at remembering lists. Gains could still be seen up to four months later.",
+      "In 2017, Martin Dresler and his colleagues published a study with 23 memory athletes. They also trained people with no such experience, for six weeks. The training used memory tricks, the same kind as your palace. Those people became clearly better at remembering lists. Gains could still be seen up to four months later.",
       "So these skills can be learned. Now the limit: the training was about lists. The study doesn’t show that anyone got better at *understanding* things. And no trick will tell you what a contract means, or why an engine is overheating.",
       "Two picture tricks also got a “low” rating in the review from Lesson 1. One uses a similar-sounding word and a picture to learn a foreign word. The other asks you to imagine what a text describes. They helped sometimes, but not reliably. That’s why this lesson calls them tricks, and recall and spacing *methods*.",
       {
-       "key": "A trick gets things in. Recall and spacing keep them there. Walk through your palace again tomorrow, and next week."
+       "key": "A trick gets things into your memory. Recall and spacing keep them there. Walk through your palace again tomorrow, and next week."
       }
      ]
     },
@@ -2727,8 +2727,8 @@ ICA.addUnit({
      "h": "How to use a card",
      "body": [
       {
-       "fig": "<svg viewBox=\"0 0 340 300\"><defs><marker id=\"s1u2l6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"12\" y=\"14\" width=\"146\" height=\"96\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"85\" y=\"36\" text-anchor=\"middle\">front</text><text  x=\"85\" y=\"56\" text-anchor=\"middle\">What does the</text><text  x=\"85\" y=\"76\" text-anchor=\"middle\">knife do to the</text><text  x=\"85\" y=\"96\" text-anchor=\"middle\">onion’s cells?</text><rect class=\"d-sage\" x=\"182\" y=\"14\" width=\"146\" height=\"96\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"255\" y=\"36\" text-anchor=\"middle\">back</text><text  x=\"255\" y=\"56\" text-anchor=\"middle\">It breaks them,</text><text  x=\"255\" y=\"76\" text-anchor=\"middle\">so two chemicals</text><text  x=\"255\" y=\"96\" text-anchor=\"middle\">can mix.</text><path class=\"d-ink\" d=\"M160 62 H178\" stroke-width=\"2\" marker-end=\"url(#s1u2l6a)\"/><text class=\"s\" x=\"170\" y=\"136\" text-anchor=\"middle\">Answer first. Then turn the card over.</text><rect class=\"d-rose\" x=\"14\" y=\"176\" width=\"96\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"62\" y=\"201\" text-anchor=\"middle\" font-weight=\"700\">Pile 1</text><text class=\"s\" x=\"62\" y=\"221\" text-anchor=\"middle\">tomorrow</text><rect class=\"d-gold\" x=\"122\" y=\"176\" width=\"96\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"201\" text-anchor=\"middle\" font-weight=\"700\">Pile 2</text><text class=\"s\" x=\"170\" y=\"221\" text-anchor=\"middle\">in 3 days</text><rect class=\"d-sage\" x=\"230\" y=\"176\" width=\"96\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"278\" y=\"201\" text-anchor=\"middle\" font-weight=\"700\">Pile 3</text><text class=\"s\" x=\"278\" y=\"221\" text-anchor=\"middle\">in a week</text><path class=\"d-ink\" d=\"M62 172 C80 152 140 152 160 170\" stroke-width=\"2\" fill-opacity=\"0\" marker-end=\"url(#s1u2l6a)\"/><path class=\"d-ink\" d=\"M174 172 C192 152 250 152 272 170\" stroke-width=\"2\" fill-opacity=\"0\" marker-end=\"url(#s1u2l6a)\"/><path class=\"d-ink\" d=\"M278 238 C262 272 84 272 64 240\" stroke-width=\"2\" stroke-dasharray=\"5 4\" fill-opacity=\"0\" marker-end=\"url(#s1u2l6a)\"/><text class=\"s\" x=\"170\" y=\"286\" text-anchor=\"middle\">Right: one pile on. Wrong: back to pile 1.</text></svg>",
-       "alt": "Above: a card with the question ‘What does the knife do to the onion’s cells?’ on the front, and ‘It breaks them, so two chemicals can mix’ on the back. Below: three piles. Pile 1 comes back tomorrow, pile 2 in 3 days, pile 3 in a week. Right answers move one pile on, and wrong ones go back to pile 1.",
+       "fig": "<svg viewBox=\"0 0 340 300\"><defs><marker id=\"s1u2l6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"12\" y=\"14\" width=\"146\" height=\"96\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"85\" y=\"36\" text-anchor=\"middle\">front</text><text  x=\"85\" y=\"56\" text-anchor=\"middle\">What does the</text><text  x=\"85\" y=\"76\" text-anchor=\"middle\">knife do to the</text><text  x=\"85\" y=\"96\" text-anchor=\"middle\">onion’s cells?</text><rect class=\"d-sage\" x=\"182\" y=\"14\" width=\"146\" height=\"96\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"255\" y=\"36\" text-anchor=\"middle\">back</text><text  x=\"255\" y=\"56\" text-anchor=\"middle\">It breaks them,</text><text  x=\"255\" y=\"76\" text-anchor=\"middle\">so two chemicals</text><text  x=\"255\" y=\"96\" text-anchor=\"middle\">can mix.</text><path class=\"d-ink\" d=\"M160 62 H178\" stroke-width=\"2\" marker-end=\"url(#s1u2l6a)\"/><text class=\"s\" x=\"170\" y=\"136\" text-anchor=\"middle\">Answer first. Then turn the card over.</text><rect class=\"d-rose\" x=\"14\" y=\"176\" width=\"96\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"62\" y=\"201\" text-anchor=\"middle\" font-weight=\"700\">Pile 1</text><text class=\"s\" x=\"62\" y=\"221\" text-anchor=\"middle\">tomorrow</text><rect class=\"d-gold\" x=\"122\" y=\"176\" width=\"96\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"201\" text-anchor=\"middle\" font-weight=\"700\">Pile 2</text><text class=\"s\" x=\"170\" y=\"221\" text-anchor=\"middle\">in 3 days</text><rect class=\"d-sage\" x=\"230\" y=\"176\" width=\"96\" height=\"58\" rx=\"8\" stroke-width=\"2\"/><text x=\"278\" y=\"201\" text-anchor=\"middle\" font-weight=\"700\">Pile 3</text><text class=\"s\" x=\"278\" y=\"221\" text-anchor=\"middle\">in a week</text><path class=\"d-ink\" d=\"M62 172 C80 152 140 152 160 170\" stroke-width=\"2\" fill-opacity=\"0\" marker-end=\"url(#s1u2l6a)\"/><path class=\"d-ink\" d=\"M174 172 C192 152 250 152 272 170\" stroke-width=\"2\" fill-opacity=\"0\" marker-end=\"url(#s1u2l6a)\"/><path class=\"d-ink\" d=\"M278 238 C262 272 84 272 64 240\" stroke-width=\"2\" stroke-dasharray=\"5 4\" fill-opacity=\"0\" marker-end=\"url(#s1u2l6a)\"/><text class=\"s\" x=\"170\" y=\"286\" text-anchor=\"middle\">Right: to the next pile. Wrong: back to pile 1.</text></svg>",
+       "alt": "Above: a card with the question ‘What does the knife do to the onion’s cells?’ on the front, and ‘It breaks them, so two chemicals can mix’ on the back. Below: three piles. Pile 1 comes back tomorrow, pile 2 in 3 days, pile 3 in a week. Right answers move to the next pile, and wrong ones go back to pile 1.",
        "cap": "One card and three piles. An old idea that needs only paper."
       },
       {
@@ -2736,7 +2736,7 @@ ICA.addUnit({
         "**Read the question, and answer it first.** Say it aloud, or write a word. No answer in your head yet? Wait a little, and then guess.",
         "**Turn the card over and compare.**",
         "**Be honest.** Right means right *before* you saw it. “I almost had it” goes on the pile for tomorrow.",
-        "**Put the card on its pile.** Right: it moves one pile on. From pile 3, it can come back in a month. Wrong: it goes back to pile 1.",
+        "**Put the card on its pile.** Right: it moves to the next pile. From pile 3, it can come back in a month. Wrong: it goes back to pile 1.",
         "**Shuffle** before the next round, so that the order doesn’t give you the answer."
        ]
       },
@@ -2750,8 +2750,8 @@ ICA.addUnit({
      "h": "Don’t throw a card away too soon",
      "body": [
       "The study in the opening question is by Jeffrey Karpicke and Henry Roediger, from 2008. Its message for card users is simple: getting a word right once is a beginning, not an end. Keep testing it.",
-      "In another study from 2008, Nate Kornell and Robert Bjork let some people drop the cards that they felt they knew. Dropping them had a small cost, but the cost appeared again and again. People tend to say goodbye a little early.",
-      "The first study was done with students, and with words. Still, the advice costs you very little: **don’t drop a card after one good answer. Send it further away.** Let it come back in three days, in a week, in a month. After several right answers with long gaps, it can go into a box called “old friends”."
+      "In another study from 2008, Nate Kornell and Robert Bjork let some people drop the cards that they felt they knew. Dropping them had a small cost, but the cost appeared again and again. People tend to stop practicing a card a little too early.",
+      "The first study was done with students, and with words. Still, the advice costs you very little: **don’t drop a card after one good answer. Give it a longer gap.** Let it come back in three days, in a week, in a month. After several right answers with long gaps, it can go into a box called “old friends”."
      ]
     },
     {
@@ -2820,7 +2820,7 @@ ICA.addUnit({
     {
      "h": "When a card is the wrong tool",
      "body": [
-      "Cards are good for things that you want to have ready: words, signs, amounts, reasons, steps, faces, chords, first lines. They’re weak alone when the goal is something bigger.",
+      "Cards are good for things that you want to have ready: words, signs, amounts, reasons, steps, faces, chords, first lines. On their own, they aren’t enough when the goal is something bigger.",
       {
        "table": [
         [
@@ -2829,7 +2829,7 @@ ICA.addUnit({
         ],
         [
          "Speak a language",
-         "Conversations. Cards give you words, but no one talks in cards."
+         "Conversations. Cards give you words, but people don’t talk one card at a time."
         ],
         [
          "Solve problems",
@@ -2870,7 +2870,7 @@ ICA.addUnit({
         ],
         [
          "“I got it right today, so it’s done.”",
-         "Send it to a later day."
+         "Bring it back on a later day."
         ],
         [
          "“A card must be a fact.”",
@@ -3194,7 +3194,7 @@ ICA.addUnit({
     {
      "h": "Step 1: choose something small and real",
      "body": [
-      "The best topic is one that you’ll use soon. Ten cards are enough for *one corner* of it.",
+      "The best topic is one that you’ll use soon. Ten cards are enough for *one small part* of it.",
       {
        "table": [
         [
@@ -3383,7 +3383,7 @@ ICA.addUnit({
        "ex": "My small topic: ____\nI want to know it because: ____\nMy source: ____\nDay 1, date ____ : make the cards, first round\nDay 2, date ____ : right ___ of 10\nDay 5, date ____ : right ___ of 10\nDay 12, date ____ : right ___ of 10\nDay 14, date ____ : look back, next date ____\nWhen and where: after ____ , at ____\nMy tiny version: ____",
        "label": "My two-week plan"
       },
-      "The numbers are only for you. They often go down on day 5 or day 12, because the gap was longer. That’s the plan at work. If fewer than half are right, put in one extra day."
+      "The numbers are only for you. They often go down on day 5 or day 12, because the gap was longer. That shows that the plan is working. If fewer than half are right, put in one extra day."
      ]
     },
     {
@@ -3477,7 +3477,7 @@ ICA.addUnit({
        "Come back to it several times, with longer and longer gaps."
       ],
       [
-       "I keep taking one form for the other",
+       "I keep confusing one form with the other",
        "Mixing",
        "Mix the two forms, and choose the right one each time."
       ],
@@ -4875,7 +4875,7 @@ ICA.addUnit({
       ]
      },
      "For goals in between, choose a gap in between. You don’t have to be exact.",
-     "**Changing shifts.** Count sleeps, not dates: after one sleep, three sleeps, seven sleeps.",
+     "**Changing shifts.** Count how many times you’ve slept, not the dates: after one sleep, three sleeps, seven sleeps.",
      "**Little time.** If you have five minutes, do only the recall.",
      "**The feeling.** After a gap, you’ll seem to have forgotten a lot. If you can bring most of it back with some effort, the gap is fine. If almost nothing comes back, make it shorter.",
      "**On this site.** A card in the Arcade’s Flashcards that you know comes back after 1, 3, 7, 14, 30, 60 and 120 days."
@@ -5015,7 +5015,7 @@ ICA.addUnit({
      "Ten cards that you use are better than two hundred in a drawer."
     ],
     "builder": [
-     "**Piles.** Pile 1 comes back tomorrow, pile 2 in three days, pile 3 in a week. A right answer moves the card one pile on. A wrong one sends it back to pile 1. With boxes, this is often called the *Leitner system*.",
+     "**Piles.** Pile 1 comes back tomorrow, pile 2 in three days, pile 3 in a week. A right answer moves the card to the next pile. A wrong one sends it back to pile 1. With boxes, this is often called the *Leitner system*.",
      {
       "table": [
        [

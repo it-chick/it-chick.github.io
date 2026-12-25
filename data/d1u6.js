@@ -44,7 +44,7 @@ ICA.addUnit({
     {h:"Your starting article", body:[
       "Before you learn anything new, set one page. In lesson 14 you will do the same task again, and the Design Lab will show the two versions together, with a line you drag to compare them. Don’t study first. Do what feels right to you today.",
       {lab:"design", tool:"poster", task:"d1u6-l1-s0", start:"poster-blank", textLabel:"Your brief", t:"Starting task: set a one-page article",
-       prompt:"Set this short article on an A4 page so that it is comfortable to read. Put every part on the page and decide sizes, spacing and line lengths yourself. Work quickly and don’t polish. Then save.",
+       prompt:"Set this short article on an A4 page so that it is comfortable to read. Put every part on the page and decide sizes, spacing and line lengths yourself. Work quickly and don’t try to make it perfect. Then save.",
        text:"**Starting task: set a one-page article.**\n\nImagine a neighborhood newsletter that needs this practice article on one A4 page. You may copy and paste the words.\n\n**Kicker (a small label above the headline):** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst (a short summary under the headline):** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Your task:** the lab opens a blank A4 page. Add the parts with **＋ Heading** and **＋ Text**, and set them so the page is comfortable to read. A picture is optional.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "In the lab, tap **＋ Text** and paste a paragraph into the **Words** box. The **Size**, **Line height** and **Tracking** sliders are under it. Keep your first version, even if you don’t like it. It shows where you started."
@@ -185,7 +185,7 @@ ICA.addUnit({
       "Small ratios (1.2 or 1.25) suit long documents, apps and phones, where headings shouldn’t take over. Big ratios (1.5 or 1.618) suit posters and title pages, where one line must shout.",
       "The ratios in the Design Lab have names from music, such as “major third” and “perfect fourth”, because music intervals are also ratios. The last one, 1.618, is the **golden ratio**. You may read that it is beautiful because it is “everywhere in nature”. That claim is exaggerated, and studies of whether people prefer it have given mixed results. Here it is one more option: a big ratio for dramatic pages."
     ]},
-    {h:"Spot the sizes that fight", body:[
+    {h:"Spot the sizes that are too similar", body:[
       {h:"Your turn 1"},
       "This flyer for a repair evening uses six text sizes. Critique it, looking only at size.",
       {fig:'<svg viewBox="0 0 340 200"><rect class="d-panel" x="10" y="8" width="320" height="184" rx="4" stroke-width="2"/><rect class="d-inkf" x="26" y="22" width="180" height="16"/><rect class="d-inkf" x="26" y="46" width="160" height="14"/><rect class="d-softf" x="26" y="72" width="170" height="9"/><rect class="d-softf" x="26" y="94" width="180" height="8"/><rect class="d-softf" x="26" y="106" width="180" height="8"/><rect class="d-softf" x="26" y="118" width="120" height="8"/><rect class="d-softf" x="26" y="140" width="150" height="8"/><rect class="d-softf" x="26" y="166" width="130" height="6"/><text class="s" x="222" y="35">title, 24 px</text><text class="s" x="222" y="58">date, 22 px</text><text class="s" x="222" y="81">place, 17 px</text><text class="s" x="222" y="110">paragraph, 16 px</text><text class="s" x="222" y="148">sign-up line, 15 px</text><text class="s" x="222" y="172">small print, 13 px</text></svg>', alt:"A flyer with six lines of text shown as bars, each labeled with its size: title 24 px, date 22 px, place 17 px, a paragraph at 16 px, a sign-up line at 15 px and small print at 13 px. The title and date bars look almost the same, and so do the place, paragraph and sign-up bars.", cap:"A flyer with six sizes, text shown as bars."},
@@ -505,7 +505,7 @@ ICA.addUnit({
     ]},
     {h:"Count a real page", body:[
       {h:"Your turn 2"},
-      "Measure real text. You need two kinds of reading: one printed (a book, magazine or newspaper) and one on a screen (a news site or app on your phone).",
+      "Measure real text. You need two kinds of text: one printed (a book, magazine or newspaper) and one on a screen (a news site or app on your phone).",
       {ol:[
         "On each, choose a paragraph in the main text. Count the characters on three full lines, including spaces and punctuation.",
         "Divide the total by 3 to get the average characters per line.",
@@ -640,16 +640,16 @@ ICA.addUnit({
       "**What you might find in Your turn 1.**",
       {list:[
         "The capitals look best at about **+60 to +120**. Below that, letters like L and T touch their neighbors; above +200, the label breaks into separate letters.",
-        "The paragraph with +100 tracking looks airy at first, but reading slows down: words stop looking like units. At 0, it reads more easily.",
+        "The paragraph with +100 tracking looks open and light at first, but reading slows down: words stop looking like units. At 0, it reads more easily.",
         "The big lowercase word looks a little tighter and stronger at about −10 to −20. Much more, and letters start to touch."
       ]},
       "Your values may differ by a few steps. What matters is the direction: capitals and small labels go up, big headlines go a little down, body text stays at 0."
     ]},
     {h:"Kerning by eye", body:[
-      "In big type, even good fonts can leave pairs that look wrong. Kerning by hand means looking at the **space between letters as an area**, not as a distance. Round letters, straight letters and diagonal letters all hold different amounts of air.",
+      "In big type, even good fonts can leave pairs that look wrong. Kerning by hand means looking at the **space between letters as an area**, not as a distance. Round letters, straight letters and diagonal letters all have different amounts of empty space around them.",
       {list:[
         "**Problem pairs:** diagonals (AV, VA, AW, Ty), overhangs (To, Te, LT, P.), and numbers like the 1 in “2019”.",
-        "**Flip it:** turn the word upside down, or look at it in a mirror. Without the meaning, uneven gaps jump out.",
+        "**Flip it:** turn the word upside down, or look at it in a mirror. Without the meaning, uneven gaps are easy to see.",
         "**Blur it:** squint, or use the lab’s **Squint test**. Gaps that are too big look like holes; letters that are too close look like dark spots."
       ]},
       {fig:'<svg viewBox="0 0 340 150"><text x="10" y="20" font-weight="bold">Uneven</text><g transform="translate(10 72) scale(3)"><text x="0" y="0">L</text><text x="10.5" y="0">A</text><text x="17" y="0">V</text><text x="28" y="0">A</text></g><text x="180" y="20" font-weight="bold">Even</text><g transform="translate(180 72) scale(3)"><text x="0" y="0">L</text><text x="6.8" y="0">A</text><text x="14" y="0">V</text><text x="21.4" y="0">A</text></g><text class="s" x="10" y="112">gaps between L–A and V–A,</text><text class="s" x="10" y="128">but A and V crowd</text><text class="s" x="180" y="112">similar area of space</text><text class="s" x="180" y="128">between every pair</text></svg>', alt:"The word LAVA in capitals, twice. On the left, uneven: big gaps after L and before the last A, while A and V almost touch. On the right, even: every pair of letters has about the same amount of space between it.", cap:"Kerning aims at an even area of space, not equal distances."}
@@ -668,7 +668,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**What usually moves in Your turn 2.**",
       {list:[
-        "**WAVY:** W–A and A–V move much closer, because their diagonals leave triangles of air. V–Y moves closer too.",
+        "**WAVY:** W–A and A–V move much closer, because their diagonals leave triangles of empty space. V–Y moves closer too.",
         "**TOYLAND:** T–O moves closer, because the bar of the T leaves space under it. L–A moves closer too. N–D, with two straight sides facing each other, hardly moves; it may even need a little more space."
       ]},
       "Your first photo, with equal distances, looks uneven, even though every gap was measured. Your second photo looks even, even though the distances are now very different. That is the whole idea of kerning: the eye judges areas, not measurements."
@@ -727,7 +727,7 @@ ICA.addUnit({
       {t:"The line height changes", why:"Tracking only changes the space from left to right, so the line height stays the same."}
     ]},
     {id:"d1u6-l4-x6", after:5, type:"mcq", q:"Why does kerning by eye aim at an even **area** of space instead of equal distances?", options:[
-      {t:"Because round, straight and diagonal letters hold different amounts of air at the same distance", ok:true, why:"If the distances are equal, the word still looks uneven. If the areas of space are even, the word looks even."},
+      {t:"Because round, straight and diagonal letters leave different amounts of empty space at the same distance", ok:true, why:"If the distances are equal, the word still looks uneven. If the areas of space are even, the word looks even."},
       {t:"Because measuring distances between letters needs special software that most designers don’t have", why:"Designers aim for even areas because of how our eyes see, not because of their tools."},
       {t:"Because every pair of letters should touch", why:"Kerning makes the space look even. The letters don’t need to touch."},
       {t:"Because the eye can’t see the space between letters at all", why:"The eye does see that space. It sees areas of light between the letters."}
@@ -801,14 +801,14 @@ ICA.addUnit({
         "**Left** is easy to read in both columns.",
         "**Center** and **Right** make each line start in a new place. Reading feels slow after two or three lines.",
         "**Justify** in the narrow column shows big gaps. Some lines have only two or three words spread across the whole width, and white paths may appear.",
-        "**Justify** at about 65 characters looks much calmer, because each line has more spaces to share the stretch."
+        "**Justify** at about 65 characters looks much calmer, because each line has more spaces to share the extra width."
       ]},
       "The browser in the lab doesn’t break words with hyphens in justified text. Book and magazine apps do, and that helps justified text a lot."
     ]},
     {h:"Justified text, hyphens and rivers", body:[
       "Justified text looks tidy and formal, which is why many books use it. It needs three things to work:",
       {ol:[
-        "**Long enough lines**, so each line has many word spaces to share the stretch.",
+        "**Long enough lines**, so each line has many word spaces to share the extra width.",
         "**[[hyphenation|Hyphenation]]**, so long words can break at the end of a line instead of leaving a gap.",
         "**A careful check** for **[[typographic-river|rivers]]**: gaps between words that line up into white paths down the paragraph."
       ]},
@@ -963,7 +963,7 @@ ICA.addUnit({
         "**Don’t underline for emphasis.** On screens, underlines mean links. Use bold or italic instead.",
         "**Give each style one job.** If gray means “note”, don’t also use gray for subheadings."
       ]},
-      {fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="10" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-inkf" x="20" y="20" width="110" height="9"/><rect class="d-inkf" x="20" y="36" width="96" height="8"/><rect class="d-softf" x="20" y="52" width="128" height="7"/><rect class="d-inkf" x="20" y="66" width="80" height="7"/><rect class="d-softf" x="20" y="80" width="128" height="6"/><rect class="d-softf" x="20" y="92" width="128" height="6"/><rect class="d-panel" x="180" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-inkf" x="190" y="18" width="128" height="18"/><rect class="d-softf" x="190" y="44" width="110" height="8"/><rect class="d-inkf" x="190" y="66" width="70" height="7"/><rect class="d-softf" x="190" y="79" width="128" height="4"/><rect class="d-softf" x="190" y="87" width="128" height="4"/><rect class="d-softf" x="190" y="95" width="100" height="4"/><text x="85" y="138" text-anchor="middle" font-weight="bold">Muddy: small steps</text><text x="255" y="138" text-anchor="middle" font-weight="bold">Clear: big steps</text></svg>', alt:"Two page sketches. The muddy one has five lines of text in nearly the same size and weight, so no level stands out. The clear one has a large heavy headline, a medium summary, a small bold subheading and small body text, each clearly different.", cap:"Small steps look muddy; clear steps show the levels."}
+      {fig:'<svg viewBox="0 0 340 150"><rect class="d-panel" x="10" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-inkf" x="20" y="20" width="110" height="9"/><rect class="d-inkf" x="20" y="36" width="96" height="8"/><rect class="d-softf" x="20" y="52" width="128" height="7"/><rect class="d-inkf" x="20" y="66" width="80" height="7"/><rect class="d-softf" x="20" y="80" width="128" height="6"/><rect class="d-softf" x="20" y="92" width="128" height="6"/><rect class="d-panel" x="180" y="8" width="150" height="110" rx="4" stroke-width="2"/><rect class="d-inkf" x="190" y="18" width="128" height="18"/><rect class="d-softf" x="190" y="44" width="110" height="8"/><rect class="d-inkf" x="190" y="66" width="70" height="7"/><rect class="d-softf" x="190" y="79" width="128" height="4"/><rect class="d-softf" x="190" y="87" width="128" height="4"/><rect class="d-softf" x="190" y="95" width="100" height="4"/><text x="85" y="138" text-anchor="middle" font-weight="bold">Unclear: small steps</text><text x="255" y="138" text-anchor="middle" font-weight="bold">Clear: big steps</text></svg>', alt:"Two page sketches. The unclear one has five lines of text in nearly the same size and weight, so no level stands out. The clear one has a large heavy headline, a medium summary, a small bold subheading and small body text, each clearly different.", cap:"Small steps look unclear; clear steps show the levels."}
     ]},
     {h:"Mark up a real article", body:[
       {h:"Your turn 1"},
@@ -1012,7 +1012,7 @@ ICA.addUnit({
       {h:"Your turn 3"},
       {lab:"design", tool:"poster", task:"d1u6-l6-s2", start:"app-screen", textLabel:"Your brief", t:"Your turn 3: hierarchy on a phone screen",
        prompt:"The lab opens a restaurant booking screen. Give it a clear hierarchy using at most three text sizes. Use weight, color and space for the other differences. Then save.",
-       text:"**Hierarchy on a phone screen.**\n\nThe lab opens a screen for booking a table at a noodle bar.\n\n1. Decide the levels: what must people see first, second and third? (A hint: the restaurant name and the button that books the table matter most.)\n2. Use **at most three text sizes** on the whole screen. Write them down.\n3. Use weight and color for the other differences: for example, bold for the restaurant name, a lighter gray for details. Keep every text color at a contrast of at least 4.5 : 1 (the lab shows it under **Color**). “Reserve” is on a gray pill and starts below 4.5 : 1. A tap on the button selects the pill, so you can change its fill under **Color**. Tap it again, or use **✎ Edit text: “Reserve”**, to change the label.\n4. Use space to group the booking details (date, time, people) together.\n5. Make sure “Reserve” looks clearly more important than “Cancel”. Save.",
+       text:"**Hierarchy on a phone screen.**\n\nThe lab opens a screen for booking a table at a noodle bar.\n\n1. Decide the levels: what must people see first, second and third? (A hint: the restaurant name and the button that books the table matter most.)\n2. Use **at most three text sizes** on the whole screen. Write them down.\n3. Use weight and color for the other differences: for example, bold for the restaurant name, a lighter gray for details. Keep every text color at a contrast of at least 4.5 : 1 (the lab shows it under **Color**). “Reserve” is on a gray pill (a rounded shape) and starts below 4.5 : 1. A tap on the button selects the pill, so you can change its fill under **Color**. Tap it again, or use **✎ Edit text: “Reserve”**, to change the label.\n4. Use space to group the booking details (date, time, people) together.\n5. Make sure “Reserve” looks clearly more important than “Cancel”. Save.",
        rubric:["The screen uses at most three text sizes","The restaurant name and the Reserve button are clearly the most important","Details are lighter or smaller, but every text has at least 4.5 : 1 contrast","Booking details are grouped by space","Reserve looks clearly more important than Cancel","I saved my screen"]},
       "A model is at the start of the next part."
     ]},
@@ -1330,7 +1330,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**What you might find in Your turn 1.**",
       {list:[
-        "Apps made by the phone’s maker usually grow well: lists get taller, and lines wrap.",
+        "Apps made by the phone’s maker usually handle bigger text well: lists get taller, and lines wrap.",
         "Some apps **don’t grow at all**. Their text is fixed, which is hard for readers who need it bigger.",
         "Some apps grow but **break**: labels are cut off with “…”, buttons overlap, or text runs off the screen.",
         "Pictures with text in them never grow. That is one reason WCAG asks for real text instead of images of text."
@@ -1348,7 +1348,7 @@ ICA.addUnit({
       {key:"Design screen type for the reader’s settings, not only for your own screen."}
     ]},
     {h:"Type for small and wide screens", body:[
-      "The same text often appears on a phone and on a computer. Change the setting, not only the size:",
+      "The same text often appears on a phone and on a computer. Change more than the size:",
       {table:[["","Phone","Wide screen"],["Body size","16–18 px","16–20 px"],["Type scale ratio","Small, about 1.2","Bigger, 1.25–1.333"],["Measure","Full width, about 35–45 characters","Limited column, about 60–75"],["Line height","About 1.5","About 1.5, more for long lines"]]},
       "Headings shrink more than body text on phones. A 48 px title that looks fine on a computer breaks into five lines on a phone and pushes the article off the first screen. Using a smaller ratio on phones keeps the order clear without giant headings. Unit 7 shows how whole layouts change between screens."
     ]},
@@ -1626,7 +1626,7 @@ ICA.addUnit({
         "**Emphasis:** these scripts have no tradition of italics. Designers use bold, a different typeface style, or small dots beside the characters.",
         "**Big fonts:** a Japanese or Chinese font needs thousands of characters, so its files are much larger than a Latin font’s. That matters for web fonts."
       ]},
-      "Japanese mixes several scripts in one sentence: kanji (Chinese characters), hiragana, katakana, and often Latin letters and digits. A Japanese font must make them all look like one family. WCAG’s line-length advice from lesson 4 is 80 characters or fewer for most scripts, and 40 or fewer for Chinese, Japanese and Korean, because each character carries more."
+      "Japanese mixes several scripts in one sentence: kanji (Chinese characters), hiragana, katakana, and often Latin letters and digits. A Japanese font must make them all look like one family. WCAG’s line-length advice from lesson 4 is 80 characters or fewer for most scripts, and 40 or fewer for Chinese, Japanese and Korean, because each character carries more information."
     ]},
     {h:"Vertical text and ruby", body:[
       "Chinese, Japanese and Korean can also be written **vertically**. **[[vertical-writing|Vertical writing]]** runs from top to bottom, and the columns go from right to left. It is common in Japanese novels, newspapers and manga, and in many books in Taiwan and Hong Kong. The traditional Mongolian script, used mainly in Inner Mongolia in China and also in Mongolia, is vertical too, but its columns go from left to right.",
@@ -1658,7 +1658,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**What you might notice in Your turn 1.**",
       {list:[
-        "**Japanese:** the meter says that the 45–75 guide is for alphabets. Japanese characters each carry more, so lines hold fewer of them. You may choose a line height of about 1.6–1.8 for Japanese body text.",
+        "**Japanese:** the meter says that the 45–75 guide is for alphabets. Japanese characters each carry more information, so lines hold fewer of them. You may choose a line height of about 1.6–1.8 for Japanese body text.",
         "**Japanese mixed with English:** each Japanese character fills most of a square, so the English small letters look smaller beside it, even at the same size. The numbers are closer in size to the Japanese.",
         "**Hindi:** the headline joins each word. Line heights around 1.6 often feel right, more than for English at the same size.",
         "**Hindi mixed with English:** the tops of the English capitals reach about as high as the headline, but the English small letters look clearly smaller than the Hindi letters."
@@ -1679,7 +1679,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 196"><rect class="d-panel" x="10" y="8" width="320" height="150" rx="6" stroke-width="2"/><text x="24" y="44" font-weight="bold">Welcome</text><text x="316" y="44" text-anchor="end" font-weight="bold">أهلاً وسهلاً</text><path class="d-soft" d="M24 60 H316" stroke-width="1"/><text x="24" y="96" font-weight="bold">ようこそ</text><text x="316" y="96" text-anchor="end" font-weight="bold">स्वागत है</text><path class="d-soft" d="M24 112 H316" stroke-width="1"/><text class="s" x="24" y="140">each script in a font made for it,</text><text class="s" x="24" y="152">balanced in size and weight</text><text class="s" x="170" y="180" text-anchor="middle">English and Japanese flush left; Arabic flush right</text></svg>', alt:"A sign with Welcome in four languages: English and Japanese on the left, Arabic and Hindi on the right, all in the same weight and similar visual size, with thin lines between the rows.", cap:"A welcome sign in English, Arabic, Japanese and Hindi."}
     ]},
     {h:"Respect, not decoration", body:[
-      "A script is how real people read their own language. Treat it as text, not as a costume.",
+      "A script is how real people read their own language. Treat it as text, not as decoration.",
       {list:[
         "**Don’t use fake scripts.** Latin letters dressed up to look “Asian”, “Arabic” or “Indian”, or Cyrillic letters used for their shape (Я for R, Д for A), rely on stereotypes and are hard or impossible to read for people who use those scripts.",
         "**Don’t copy text you can’t read without checking it.** Common real-world errors include Arabic shown with separated letters in reverse order (from software that can’t join them), characters upside down or mirrored, and machine translations that say something different.",
@@ -1703,7 +1703,7 @@ ICA.addUnit({
       "**What you might find in Your turn 2.**",
       {list:[
         "**Packages and instruction sheets** often list many languages one after another, with each script in a different font. Some match well; others mix a strong Latin font with a thin fallback for another script.",
-        "**Signs in transport hubs** often put the local script first and biggest, then one or two others. The best ones match weight and visual size, so no language looks like an afterthought.",
+        "**Signs in transport hubs** often put the local script first and biggest, then one or two others. The best ones match weight and visual size, so no language looks less important.",
         "**Websites** with a language switch sometimes mirror the whole layout for Arabic or Hebrew. Weaker ones only translate the words, so the text is right-aligned inside a left-to-right layout."
       ]},
       "If you found an example with tofu boxes, separated Arabic letters or a line in the wrong direction, you found a real-world typesetting mistake. Those happen when nobody who reads the script checked the design."
@@ -1765,7 +1765,7 @@ ICA.addUnit({
       {t:"B", ok:true, why:"B has a small gap between the two scripts, about a quarter of a character."}
     ]},
     {id:"d1u6-l9-x8", after:8, type:"mcq", q:"A café wants a sign that says “Russian tea” in Latin letters, with the R replaced by Я “to look Russian”. What is the problem?", options:[
-      {t:"Я is a different letter, so Russian readers see nonsense; it plays on a stereotype", ok:true, why:"If you want Russian on the sign, use real Russian text and ask a reader to check it. Plain English is fine too."},
+      {t:"Я is a different letter, so Russian readers see nonsense; it uses a stereotype", ok:true, why:"If you want Russian on the sign, use real Russian text and ask a reader to check it. Plain English is fine too."},
       {t:"There is no problem: it is a common style that stores all over the world use for fun", why:"Many stores do this, but that doesn’t make the sign readable or respectful."},
       {t:"Я is too hard to type", why:"You can type Я easily. The problem is what it means to Russian readers, and whether it’s respectful."},
       {t:"Cyrillic letters can’t be printed", why:"You can print Cyrillic letters like any other script."}
@@ -1996,7 +1996,7 @@ ICA.addUnit({
       "A model plan is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Body: EB Garamond 11.5 pt (its small letters are short, so it needs a little more size), line height 1.4, flush left, a blank line between paragraphs (the Poster Desk has no indent setting).\nLayout: two columns of about 255 pt each (three grid columns), about 55 characters per line.\nScale: ratio 1.25 from 11.5: 14.4, 18, 22.5, 28.1 pt. On the Poster Desk, sizes move in half points, so use 14.5, 18, 22.5 and 28.\nKicker: “NEIGHBORHOOD”, Inter 9 pt bold, capitals, tracking +120, rust color.\nHeadline: EB Garamond 28 pt bold, line height 1.1, broken by meaning: “The library where you borrow / a drill, not a book”.\nStandfirst: EB Garamond 14.5 pt, **Italic** checked, line height 1.3. (Most of the lab’s typefaces have a true italic. Pacifico, Bebas Neue, Comic Relief and the Noto faces don’t, so with those, use a larger size or a gray color instead.)\nByline: Inter 9 pt.\nPull quote: “People come in for a tool and leave with a new neighbor.” EB Garamond 18 pt, **Italic** checked.\nInformation box: Inter 9.5 pt on a pale tint, “Open Tuesday–Saturday, 10 a.m. to 6 p.m.”", label:"Model answer to Your turn 1"},
+      {ex:"Body: EB Garamond 11.5 pt (its small letters are short, so it needs a little more size), line height 1.4, flush left, a blank line between paragraphs (the Poster Desk has no indent setting).\nLayout: two columns of about 255 pt each (three grid columns), about 55 characters per line.\nScale: ratio 1.25 from 11.5: 14.4, 18, 22.5, 28.1 pt. On the Poster Desk, sizes move in half points, so use 14.5, 18, 22.5 and 28.\nKicker: “NEIGHBORHOOD”, Inter 9 pt bold, capitals, tracking +120, rust color.\nHeadline: EB Garamond 28 pt bold, line height 1.1, broken by meaning: “The library where you borrow / a drill, not a book”.\nStandfirst: EB Garamond 14.5 pt, **Italic** checked, line height 1.3. (Most of the lab’s typefaces have a true italic. Pacifico, Bebas Neue, Comic Relief and the Noto fonts don’t, so with those, use a larger size or a gray color instead.)\nByline: Inter 9 pt.\nPull quote: “People come in for a tool and leave with a new neighbor.” EB Garamond 18 pt, **Italic** checked.\nInformation box: Inter 9.5 pt on a pale tint, “Open Tuesday–Saturday, 10 a.m. to 6 p.m.”", label:"Model answer to Your turn 1"},
       "The model uses a serif for reading and a sans serif for small labels: a common pairing from Unit 5. Your plan can be very different and just as good. Check that every number has a reason you can explain."
     ]},
     {h:"Fix a weak type plan", body:[
@@ -2095,7 +2095,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       {lab:"design", tool:"poster", task:"d1u6-l1-s0-after", start:"poster-blank", textLabel:"Your brief", t:"Final task: set a one-page article",
        prompt:"Set the tool library article on an A4 page again, using your type plan and what you learned in this unit. Put every part on the page. Then save, and compare it with your starting version.",
-       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1, with the same practice article. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, check **Italic**. Most typefaces here have a true italic, but Pacifico, Bebas Neue, Comic Relief and the Noto faces stay upright. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
+       text:"**Final task: set a one-page article.**\n\nThis is the same task as in lesson 1, with the same practice article. You may copy and paste the words.\n\n**Kicker:** Neighborhood\n\n**Headline:** The library where you borrow a drill, not a book\n\n**Standfirst:** A tool library in an old store on Mill Road lends ladders, sewing machines and tents to anyone with a membership card.\n\n**Byline:** By Ana Okafor\n\n**Body, four paragraphs:**\nMost of us own tools we use once or twice a year: a ladder for the gutters, a drill for one shelf, a tent for one summer trip. The Mill Road Tool Library asks a simple question. Why should every home buy its own?\n\nMembers pay a small yearly fee, or nothing if money is tight. They can borrow up to three items at a time for one week. Volunteers check every tool when it comes back and fix what they can.\n\nThe library opened two years ago with forty donated tools. Today it has more than six hundred, from pressure washers to pasta makers. On Saturday mornings, volunteers also run a short class for people who have never used a drill.\n\n“People come in for a tool and leave with a new neighbor,” says Leila Haddad, one of the founders. “That was the part we didn’t plan.”\n\n**Information box:** Open Tuesday–Saturday, 10 a.m. to 6 p.m. · 14 Mill Road · Membership $0–$20 a year\n\n**Ideas from this unit:** follow your type plan; set the body first; keep about 45–75 characters per line; use one scale; track capitals a little; break the headline by meaning; check dashes and quotes. The lab’s **Before and after** panel shows your starting version and this one, with a line you drag to compare them.\n\n**Lab tips:** for italic, check **Italic**. Most typefaces here have a true italic, but Pacifico, Bebas Neue, Comic Relief and the Noto fonts stay upright. For a tinted box behind text, add it with **＋ Shape**, then tap **↓ Send backward** until the text shows on top. If a block overlaps the one below it, select the upper block and tap **↧ Make room below**.",
        rubric:["Every part of the article is on my page","The headline is clearly the first thing I notice","The body text is easy to read when I view the page at 100% zoom","Body lines are neither very long nor very short","The kicker, standfirst, byline and information box look different from the body","I saved my page in the lab"]},
       "A model is at the start of the next part."
     ]},
@@ -2106,7 +2106,7 @@ ICA.addUnit({
     ]},
     {h:"Test and compare", body:[
       {h:"Your turn 2"},
-      "Compare your two versions. Open the comparison in the Design Lab and drag the wipe slider, or export both and put them side by side. On a phone, the wipe panel is too small to read body text, so exporting both is easier there.",
+      "Compare your two versions. Open the comparison in the Design Lab and drag the slider, or export both and put them side by side. On a phone, the comparison panel is too small to read body text, so exporting both is easier there.",
       {ol:[
         "**View at 100%.** On a computer, set the zoom to 100%. On a phone, zoom in until the page is its real printed size, or export both pages and print them. Read one paragraph of each.",
         "**Describe** each version: sizes, line lengths, alignment, the number of styles.",
@@ -2364,12 +2364,12 @@ ICA.addUnit({
      ],
      builder:[
       "Design apps measure tracking in thousandths of an em, so +100 is 0.1 times the font size, at any size. Butterick suggests 5–12% extra for capitals and small capitals (+50 to +120), and says lowercase text doesn’t ordinarily need letter spacing. In CSS, the same is `letter-spacing: 0.1em`.",
-      "Fonts contain built-in kerning pairs, applied automatically by most apps. Kern by hand only at large sizes: headlines, logos, signs. Judge the **area** of space between letters, not the distance: diagonals (AV, VA), overhangs (To, LT) and round letters hold different amounts of air. Turning the word upside down or blurring it helps.",
+      "Fonts contain built-in kerning pairs, applied automatically by most apps. Kern by hand only at large sizes: headlines, logos, signs. Judge the **area** of space between letters, not the distance: diagonals (AV, VA), overhangs (To, LT) and round letters have different amounts of empty space around them. Turning the word upside down or blurring it helps.",
       "Word spacing must stay clearly bigger than letter spacing, or words fall apart, especially with wide tracking."
      ],
      pro:[
       "Connected scripts are an exception. Arabic and Devanagari join letters, so letter spacing breaks the joins or the headline; browsers handle it differently. Arabic layout fills lines with kashida and word spacing instead.",
-      "Spacing can help readers. WCAG 1.4.12 asks that pages survive readers setting letter spacing to 0.12 em and word spacing to 0.16 em. Some studies have found that extra letter spacing helped some readers with dyslexia, though other studies suggest the benefit may not be specific to dyslexia.",
+      "Spacing can help readers. WCAG 1.4.12 asks that pages still work when readers set letter spacing to 0.12 em and word spacing to 0.16 em. Some studies have found that extra letter spacing helped some readers with dyslexia, though other studies suggest the benefit may not be specific to dyslexia.",
       "Optical kerning, offered by some apps, calculates spacing from letter shapes; it can help fonts with poor built-in kerning or mixed fonts, but check results by eye."
      ]
     },
@@ -2503,7 +2503,7 @@ ICA.addUnit({
      ],
      builder:[
       "The WCAG 2.2 rules for text are 1.4.3 Contrast (AA: 4.5 : 1, or 3 : 1 for large text), 1.4.4 Resize Text (AA: 200%), 1.4.5 Images of Text (AA), 1.4.10 Reflow (AA: 320 px wide), 1.4.12 Text Spacing (AA) and 1.4.8 Visual Presentation (AAA: short lines, 1.5 spacing and no justification).",
-      "1.4.12 asks that nothing is lost when readers set line height 1.5×, paragraph spacing 2×, letter spacing 0.12× and word spacing 0.16× the font size. W3C says content isn’t required to use these values; it must survive them. Fixed-size boxes are the usual failure.",
+      "1.4.12 asks that nothing is lost when readers set line height 1.5×, paragraph spacing 2×, letter spacing 0.12× and word spacing 0.16× the font size. W3C says content isn’t required to use these values; it must still work with them. Fixed-size boxes are the usual failure.",
       "The British Dyslexia Association’s style guide advises 12–14 pt body text, 1.5 line spacing, left alignment without justification, bold rather than italics or underlining for emphasis, and no capitals for continuous text."
      ],
      pro:[
@@ -2541,7 +2541,7 @@ ICA.addUnit({
   ],
   terms:[
    {id:"body-text", term:"Body text", def:"The main text that people read for a long time, such as the paragraphs of an article. It is set for comfort, not for attention.", codex:"type-size-scale"},
-   {id:"display-type", term:"Display type", def:"Text set big and short to be noticed, such as headlines and signs. It is a job for text, not a kind of font; compare [[display-typeface]] from Unit 5.", codex:"type-size-scale"},
+   {id:"display-type", term:"Display type", def:"Text set big and short to be noticed, such as headlines and signs. The name describes the text’s job, not a kind of font; compare [[display-typeface]] from Unit 5.", codex:"type-size-scale"},
    {id:"type-scale", term:"Type scale", def:"A set of text sizes made by multiplying a body size by one ratio, such as 1.25, so that the sizes on a page relate to each other.", codex:"type-size-scale"},
    {id:"leading", term:"Leading (line spacing)", def:"The distance from one baseline to the next. It is written with the size, as in 10/13, or as a multiple such as 1.3. It is named after the strips of lead in metal type.", codex:"leading-line-spacing"},
    {id:"paragraph-spacing", term:"Paragraph spacing", def:"Extra space between paragraphs, used instead of an indent to show where a new paragraph starts.", codex:"leading-line-spacing"},
@@ -2719,7 +2719,7 @@ ICA.addUnit({
      {t:"0.15 px", why:"0.15 is the value in em. Multiply it by the font size to get 3.6 px."}
    ]},
    {id:"d1u6-q22", lesson:"d1u6-l4", level:3, q:"A designer kerns a big headline by making the distance between every pair of letters exactly the same. Why might it still look uneven?", options:[
-     {t:"Letter shapes hold different amounts of space", ok:true, why:"The eye sees areas of space between letters. It doesn’t measure distances."},
+     {t:"Letter shapes leave different amounts of space", ok:true, why:"The eye sees areas of space between letters. It doesn’t measure distances."},
      {t:"Because equal distances are impossible to set", why:"Design apps can set equal distances. The word still looks uneven."},
      {t:"Because kerning only works on lowercase", why:"You can kern any letters, including capitals."},
      {t:"Because headlines must always be tracked at +200", why:"There’s no rule like this. Big headlines often have slightly tighter tracking."}

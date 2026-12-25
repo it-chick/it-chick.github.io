@@ -314,7 +314,7 @@ ICA.addUnit({
    "id": "h1u9-cp12",
    "lesson": "h1u9-l6",
    "level": 3,
-   "q": "After a wash, a wool hat is tiny, a white T-shirt is gray, and the jeans are fine. The load was warm, with **new** black jeans. How many causes do you need?",
+   "q": "After a wash, a wool hat is tiny, a white T-shirt is gray, and the jeans are fine. The load was warm, with **new** black jeans. How many causes do you need to explain this?",
    "options": [
     {
      "t": "One: the water was too warm for everything in the load",
@@ -468,7 +468,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "These are habits, not laws. A thick cotton sweatshirt is warmer than a thin wool scarf. A sports shirt of polyester can be made with channels that move sweat along. The **thickness** and the **way the cloth is made** count as much as the fiber.",
+      "These are common patterns, not strict rules. A thick cotton sweatshirt is warmer than a thin wool scarf. A sports shirt of polyester can be made with channels that move sweat along. The **thickness** and the **way the cloth is made** count as much as the fiber.",
       {
        "tip": "“Natural” doesn’t mean “better for everything”, and “synthetic” doesn’t mean “bad”. A cotton raincoat soaks up the rain, unless it’s waxed. A polyester bath towel mostly pushes the water around."
       }
@@ -560,7 +560,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Fibers with a home address",
+     "h": "Fibers and the places they come from",
      "body": [
       "People have made wonderful things from what grew nearby.",
       {
@@ -805,7 +805,7 @@ ICA.addUnit({
      "after": 7,
      "type": "explain",
      "q": "A friend says, “I only buy natural fibers, because synthetic is always bad.” Give a kind, useful answer.",
-     "model": "I love natural fibers too, especially cotton on hot nights. But each fiber has its own jobs. My rain jacket is polyester, and a cotton one would soak through. Synthetic clothes also last long and dry fast. On the other side, polyester holds smells, and a hot iron can melt it. So I ask what the thing has to do, and then I read the label.",
+     "model": "I love natural fibers too, especially cotton on hot nights. But each fiber has its own jobs. My rain jacket is polyester, and a cotton one would soak through. Synthetic clothes also last long and dry fast. On the other hand, polyester holds smells, and a hot iron can melt it. So I ask what the thing has to do, and then I read the label.",
      "points": [
       "Agrees with something real in the friend’s view",
       "Names one job where a synthetic fiber helps",
@@ -933,7 +933,7 @@ ICA.addUnit({
         [
          "At a cut edge",
          "Single threads fall out",
-         "The edge may curl, and loops may run"
+         "The edge may curl, and loops may come undone"
         ],
         [
          "Typical things",
@@ -988,7 +988,7 @@ ICA.addUnit({
      "body": [
       "What ruins a sweater is also one of the oldest ways to make cloth. No loom, no needles: only wool, water and strong arms.",
       "In Kyrgyzstan, women make two kinds of felt carpets, **ala-kiyiz** and **shyrdak**. For ala-kiyiz, they lay out a pattern of colored wool. They wet it, roll it up, and press and roll it until the fibers lock. For shyrdak, they cut shapes from felt of different colors and sew them together. In 2012, UNESCO put this art on its list of heritage that needs urgent protection.",
-      "Across Central Asia and Mongolia, felt also covers round tents. It keeps out wind, and it holds in warmth. So if a sweater of yours has felted, you’re in good company. Felt doesn’t fray, so you can cut it with scissors. Coasters, a glasses case or a warm insole are nice second lives."
+      "Across Central Asia and Mongolia, felt also covers round tents. It keeps out wind, and it holds in warmth. So if a sweater of yours has felted, remember that many people love felt. Felt doesn’t fray, so you can cut it with scissors. Coasters, a glasses case or a warm insole are nice new uses for it."
      ]
     },
     {
@@ -1308,13 +1308,13 @@ ICA.addUnit({
      "id": "h1u9-l2-x7",
      "after": 4,
      "type": "explain",
-     "q": "A child asks you, “Why did my wool mittens get so small, and my T-shirt didn’t?” Explain it with a picture from daily life.",
+     "q": "A child asks you, “Why did my wool mittens get so small, and my T-shirt didn’t?” Explain it with a comparison from daily life.",
      "model": "Wool hairs have tiny scales, like the tiles on a roof. When you rub them in warm water, they climb past each other, and the scales stop them from going back. So they hug each other tighter and tighter, and the mittens become small and thick. Your T-shirt is cotton. Cotton has no scales. Its yarn only relaxes a little, like a rubber band that you let go.",
      "points": [
       "Says that wool has scales that work in one direction",
       "Mentions rubbing or movement",
       "Says that cotton only relaxes",
-      "Uses one simple picture"
+      "Uses one simple comparison"
      ],
      "size": "4–6 sentences"
     }
@@ -1399,7 +1399,7 @@ ICA.addUnit({
      "h": "Your clothes hold a small climate",
      "body": [
       {
-       "lead": "Between your shirt and your skin, there’s weather. You can change it."
+       "lead": "Between your shirt and your skin, there’s a tiny climate, warm or cool, damp or dry. You can change it."
       },
       "The desert study asked why people there would wear black.",
       {
@@ -1516,14 +1516,14 @@ ICA.addUnit({
     {
      "h": "The two-minute fit test",
      "body": [
-      "Forget the mirror for a moment, and move. Good clothes disappear while you live your life.",
+      "Forget the mirror for a moment, and move. When clothes are good, you forget that you’re wearing them.",
       {
        "ol": [
-        "**Breathe in deeply.** Does the waistband stay kind?",
+        "**Breathe in deeply.** Does the waistband stay comfortable?",
         "**Reach** up, and then forward, as if you were driving or typing. Does the back pull?",
         "**Sit down** for a minute, in the way that you sit all day. Does anything press or slide?",
         "**Take a big step,** or climb a stair. Can your legs move?",
-        "**Do your own movement:** lift a child, pray, push your wheels, reach a high shelf, play the violin."
+        "**Do your own movement:** lift a child, pray, push your wheelchair, reach a high shelf, play the violin."
        ]
       },
       "Then look at the cloth. It’s telling you something:",
@@ -1562,7 +1562,7 @@ ICA.addUnit({
        "list": [
         "**For work:** Think of the most tiring movement of the day, and fit the clothes to that. Near a stove or a machine, wear close sleeves, and tuck in scarves, cords and long hair.",
         "**For faith and modesty:** Long, covering clothes can be cool. Look for light, loose cloth that isn’t see-through, and hold it up to a window to check. For a headscarf or turban, thin cotton, viscose or cotton voile lets out more heat than thick polyester. A thin cotton cap underneath can stop slipping.",
-        "**For life on wheels:** When you sit all day, pants need more height at the back and less cloth at the front. Seams and back pockets can press on the skin, so smooth is better. Shorter jackets don’t bunch up in the lap.",
+        "**For life in a wheelchair:** When you sit all day, pants need more height at the back and less cloth at the front. Seams and back pockets can press on the skin, so smooth is better. Shorter jackets don’t bunch up in the lap.",
         "**For hands that hurt, or one hand:** Large buttons, a loop on the zipper, hook-and-loop tape or magnets all help. Pull-on styles in a knit are easy, too.",
         "**For sensitive skin:** Turn the shirt inside out, and look for flat seams. Cut out the tag, but write down the care words first."
        ]
@@ -1798,8 +1798,8 @@ ICA.addUnit({
      "id": "h1u9-l3-x6",
      "after": 5,
      "type": "spot",
-     "q": "A shop assistant gives advice. Tap the advice that you’d **leave in the shop**.",
-     "ask": "leave it in the shop",
+     "q": "A shop assistant gives advice. Tap the advice that you’d **ignore**.",
+     "ask": "ignore it",
      "parts": [
       {
        "t": "“Sit down in them before you decide.”",
@@ -1848,7 +1848,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Your most comfortable clothes know a lot about you. Let them talk.",
+    "intro": "Your most comfortable clothes know a lot about you. Let them teach you.",
     "tasks": [
      {
       "t": "My comfort card",
@@ -2070,7 +2070,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Reading between the lines",
+     "h": "What the words really mean",
      "body": [
       "Some words on labels are easy to misread.",
       {
@@ -2201,7 +2201,7 @@ ICA.addUnit({
        "list": [
         "**On bedding, curtains and soft toys:** They have the same signs.",
         "**On a laundromat machine in another country:** Look for numbers, “cold/warm/hot”, or little pictures.",
-        "**In a shop:** Read the label before you buy. A “hand wash only” work shirt will take a lot of evenings."
+        "**In a shop:** Read the label before you buy. A “hand wash only” work shirt will need hand-washing on many evenings."
        ]
       },
       {
@@ -2493,7 +2493,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "Laundry has many homes",
+     "h": "You can do laundry in many places",
      "body": [
       {
        "lead": "The smell of a shirt that has dried in the wind is one of the nicest things you can get for free."
@@ -2509,7 +2509,7 @@ ICA.addUnit({
         "**By dirt:** kitchen cloths and muddy socks apart from the rest."
        ]
       },
-      "Too many piles? Wash everything cool, and keep only new reds and darks apart. Check the pockets, because one paper tissue can snow on a whole load."
+      "Too many piles? Wash everything cool, and keep only new reds and darks apart. Check the pockets, because one paper tissue can leave white bits all over a whole load."
      ]
     },
     {
@@ -2543,7 +2543,7 @@ ICA.addUnit({
         "Let it rest for about ten minutes.",
         "Hold it with both hands when you lift it. Rinse it in clean water of the same temperature until the water stays clear.",
         "Press the water out against the side of the sink. Never twist.",
-        "Lay it on a dry towel, roll both up like a cake, and press.",
+        "Lay it on a dry towel, roll both up like a rolled cake, and press.",
         "Lay it flat, pull it into shape, and let it dry."
        ]
       },
@@ -2592,12 +2592,12 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "What a stain wants",
+     "h": "What each stain needs",
      "body": [
       "Most stains belong to one of four families. The family tells you the first move.",
       {
        "fig": "<svg viewBox=\"0 0 340 300\"><text x=\"170\" y=\"18\" text-anchor=\"middle\" font-weight=\"700\">What was it? Start here.</text><rect class=\"d-rose\" x=\"6\" y=\"30\" width=\"160\" height=\"126\" rx=\"10\" stroke-width=\"2\"/><text x=\"86\" y=\"54\" text-anchor=\"middle\" font-weight=\"700\">Protein</text><text class=\"s\" x=\"86\" y=\"74\" text-anchor=\"middle\">blood, milk, egg,</text><text class=\"s\" x=\"86\" y=\"90\" text-anchor=\"middle\">sweat</text><path class=\"d-soft\" d=\"M36 102H136\" stroke-width=\"1.5\"/><text x=\"86\" y=\"124\" text-anchor=\"middle\">Cool water, then</text><text x=\"86\" y=\"142\" text-anchor=\"middle\">soak</text><rect class=\"d-gold\" x=\"174\" y=\"30\" width=\"160\" height=\"126\" rx=\"10\" stroke-width=\"2\"/><text x=\"254\" y=\"54\" text-anchor=\"middle\" font-weight=\"700\">Oil</text><text class=\"s\" x=\"254\" y=\"74\" text-anchor=\"middle\">butter, sauce,</text><text class=\"s\" x=\"254\" y=\"90\" text-anchor=\"middle\">makeup</text><path class=\"d-soft\" d=\"M204 102H304\" stroke-width=\"1.5\"/><text x=\"254\" y=\"124\" text-anchor=\"middle\">Dish soap on the</text><text x=\"254\" y=\"142\" text-anchor=\"middle\">dry spot</text><rect class=\"d-sage\" x=\"6\" y=\"164\" width=\"160\" height=\"126\" rx=\"10\" stroke-width=\"2\"/><text x=\"86\" y=\"188\" text-anchor=\"middle\" font-weight=\"700\">Tannin</text><text class=\"s\" x=\"86\" y=\"208\" text-anchor=\"middle\">tea, coffee, wine,</text><text class=\"s\" x=\"86\" y=\"224\" text-anchor=\"middle\">fruit</text><path class=\"d-soft\" d=\"M36 236H136\" stroke-width=\"1.5\"/><text x=\"86\" y=\"258\" text-anchor=\"middle\">Rinse, then liquid</text><text x=\"86\" y=\"276\" text-anchor=\"middle\">detergent</text><rect class=\"d-lup\" x=\"174\" y=\"164\" width=\"160\" height=\"126\" rx=\"10\" stroke-width=\"2\"/><text x=\"254\" y=\"188\" text-anchor=\"middle\" font-weight=\"700\">Dye</text><text class=\"s\" x=\"254\" y=\"208\" text-anchor=\"middle\">ink, beet, grass,</text><text class=\"s\" x=\"254\" y=\"224\" text-anchor=\"middle\">another shirt</text><path class=\"d-soft\" d=\"M204 236H304\" stroke-width=\"1.5\"/><text x=\"254\" y=\"258\" text-anchor=\"middle\">Act fast, and</text><text x=\"254\" y=\"276\" text-anchor=\"middle\">keep it wet</text></svg>",
-       "alt": "Four boxes. Protein, such as blood, milk, egg and sweat: cool water, then soak. Oil, such as butter, sauce and makeup: dish soap on the dry spot. Tannin, such as tea, coffee, wine and fruit: rinse, then liquid detergent. Dye, such as ink, beet, grass and another shirt: act fast, and keep it wet.",
+       "alt": "Four boxes. Protein, such as blood, milk, egg and sweat: cool water, then soak. Oil, such as butter, sauce and makeup: dish soap on the dry spot. Tannin, such as tea, coffee, wine and fruit: rinse, then liquid detergent. Dye, such as ink, beet, grass and color from another shirt: act fast, and keep it wet.",
        "cap": "First moves for things that you can wash. For silk, wool and “dry clean only”, blot and ask a cleaner."
       },
       {
@@ -2633,7 +2633,7 @@ ICA.addUnit({
       "Four rules help with every stain:",
       {
        "ol": [
-        "**Soon.** A fresh stain is half gone already.",
+        "**Soon.** A fresh stain is much easier to get out.",
         "**Blot.** Press with a clean cloth. Rubbing pushes the stain in.",
         "**Test** any product on a hidden spot.",
         "**Look before you heat.** If you still see the stain, don’t use a dryer or an iron. Treat it again."
@@ -2971,10 +2971,10 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "One load, one stain, and a small rhythm that suits your home.",
+    "intro": "One load, one stain, and a small routine that suits your home.",
     "tasks": [
      {
-      "t": "One kind load",
+      "t": "One gentle load",
       "how": [
        "Wash one load, or three pieces in the sink.",
        "Change one thing from your usual way: cooler water, less detergent, a shorter program or a looser drum.",
@@ -3034,7 +3034,7 @@ ICA.addUnit({
    "goals": [
     "Follow a garment’s day to find where something went wrong",
     "Name the cause from the clues: fiber, heat, movement, time",
-    "Choose a fair rescue, or a second life",
+    "Choose a fair rescue, or a new use",
     "Set up one small habit that prevents the next mystery"
    ],
    "hook": {
@@ -3045,7 +3045,7 @@ ICA.addUnit({
      "The dye of the cupboard"
     ],
     "answer": 1,
-    "reveal": "**The apple juice.** It dried without a color, so nobody saw it. But sugar and tannins stayed in the cloth. Over the months, they slowly turned brown, like a cut apple. A quick rinse on the day would have ended the story. Some stains arrive late to the party."
+    "reveal": "**The apple juice.** It dried without a color, so nobody saw it. But sugar and tannins stayed in the cloth. Over the months, they slowly turned brown, like a cut apple. A quick rinse on the day would have ended the story. Some stains show up only much later."
    },
    "learn": [
     {
@@ -3058,7 +3058,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 330\"><defs><marker id=\"h1u9l6a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"40\" y=\"6\" width=\"292\" height=\"51\" rx=\"9\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"18\" cy=\"31\" r=\"12\" stroke-width=\"2\"/><text x=\"18\" y=\"35.5\" text-anchor=\"middle\">1</text><text x=\"54\" y=\"27\" text-anchor=\"start\" font-weight=\"700\">Wear</text><text class=\"s\" x=\"54\" y=\"45\" text-anchor=\"start\">What touched it? When?</text><path class=\"d-ink\" d=\"M18 45V81\" stroke-width=\"2\" marker-end=\"url(#h1u9l6a)\"/><rect class=\"d-gold\" x=\"40\" y=\"71\" width=\"292\" height=\"51\" rx=\"9\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"18\" cy=\"96\" r=\"12\" stroke-width=\"2\"/><text x=\"18\" y=\"100.5\" text-anchor=\"middle\">2</text><text x=\"54\" y=\"92\" text-anchor=\"start\" font-weight=\"700\">Sort</text><text class=\"s\" x=\"54\" y=\"110\" text-anchor=\"start\">What was in the same load?</text><path class=\"d-ink\" d=\"M18 110V146\" stroke-width=\"2\" marker-end=\"url(#h1u9l6a)\"/><rect class=\"d-sage\" x=\"40\" y=\"136\" width=\"292\" height=\"51\" rx=\"9\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"18\" cy=\"161\" r=\"12\" stroke-width=\"2\"/><text x=\"18\" y=\"165.5\" text-anchor=\"middle\">3</text><text x=\"54\" y=\"157\" text-anchor=\"start\" font-weight=\"700\">Wash</text><text class=\"s\" x=\"54\" y=\"175\" text-anchor=\"start\">How warm, how rough, how much soap?</text><path class=\"d-ink\" d=\"M18 175V211\" stroke-width=\"2\" marker-end=\"url(#h1u9l6a)\"/><rect class=\"d-rose\" x=\"40\" y=\"201\" width=\"292\" height=\"51\" rx=\"9\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"18\" cy=\"226\" r=\"12\" stroke-width=\"2\"/><text x=\"18\" y=\"230.5\" text-anchor=\"middle\">4</text><text x=\"54\" y=\"222\" text-anchor=\"start\" font-weight=\"700\">Dry</text><text class=\"s\" x=\"54\" y=\"240\" text-anchor=\"start\">How fast? How hot?</text><path class=\"d-ink\" d=\"M18 240V276\" stroke-width=\"2\" marker-end=\"url(#h1u9l6a)\"/><rect class=\"d-panel\" x=\"40\" y=\"266\" width=\"292\" height=\"51\" rx=\"9\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"18\" cy=\"291\" r=\"12\" stroke-width=\"2\"/><text x=\"18\" y=\"295.5\" text-anchor=\"middle\">5</text><text x=\"54\" y=\"287\" text-anchor=\"start\" font-weight=\"700\">Iron and store</text><text class=\"s\" x=\"54\" y=\"305\" text-anchor=\"start\">Did heat or time change a spot?</text></svg>",
        "alt": "Five steps from top to bottom, each with a question. One, wear: what touched it, and when? Two, sort: what was in the same load? Three, wash: how warm, how rough, how much soap? Four, dry: how fast, how hot? Five, iron and store: did heat or time change a spot?",
-       "cap": "Walk the trail from the top. Stop where the story changes."
+       "cap": "Walk the trail from the top. Stop at the step where something changes."
       },
       "You have four kinds of clues:",
       {
@@ -3132,7 +3132,7 @@ ICA.addUnit({
         "**Habit:** What one small change prevents it?"
        ]
       },
-      "You may look at the other lessons. Detectives have notebooks. The table “What a stain wants” and the section “Why wool turns into felt” are good places to start.",
+      "You may look at the other lessons. Detectives have notebooks. The table “What each stain needs” and the section “Why wool turns into felt” are good places to start.",
       {
        "tip": "Say the cause as one sentence with “because”. For example: “The knee is shiny because the iron was too hot for polyester.” If you can’t finish the sentence, look for one more clue."
       }
@@ -3181,7 +3181,7 @@ ICA.addUnit({
         "**Habit:** Hang it up as soon as you get home, even if you wash it later."
        ]
       },
-      "**Case 6: Old sweat and body oil.** The marks were there in spring, but nobody could see them. Time turned them yellow, and the hot iron helped.",
+      "**Case 6: Old sweat and body oil.** The marks were there in spring, but nobody could see them. Time turned them yellow, and the hot iron made it worse.",
       {
        "list": [
         "**Rescue:** Rub liquid detergent into the collar, and wait. Then soak the shirt with enzyme detergent, or with oxygen bleach if the label allows it. Wash it, and look before you iron. You may need two rounds. Leave chlorine bleach out: the gentle products come first.",
@@ -3310,7 +3310,7 @@ ICA.addUnit({
        "why": "The shirt is dry now, so somebody can see the spot for the first time."
       },
       {
-       "t": "Iron: the heat fixes the spot",
+       "t": "Iron: the heat makes the spot permanent",
        "why": "The hot iron sets the spot, so always look at a shirt before you heat it."
       }
      ]
@@ -3419,7 +3419,7 @@ ICA.addUnit({
      "id": "h1u9-l6-x6",
      "after": 6,
      "type": "mcq",
-     "q": "A favorite white shirt has a dye spot that won’t leave after three careful washes. What’s a sensible next step?",
+     "q": "A favorite white shirt has a dye spot that won’t come out after three careful washes. What’s a sensible next step?",
      "options": [
       {
        "t": "Mix all the products that you have",
@@ -3450,7 +3450,7 @@ ICA.addUnit({
       "Names felting, with warmth and rubbing as the cause",
       "Explains the white fluff separately",
       "Is honest that it can’t go back",
-      "Offers a second life or a habit"
+      "Offers a new use or a habit"
      ],
      "size": "4–6 sentences"
     }

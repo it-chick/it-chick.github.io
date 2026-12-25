@@ -72,7 +72,7 @@ ICA.addUnit({
       {table:[
         ["Layout","Why it causes trouble","Instead"],
         ["Two tables side by side on one sheet","Row 4 seems to be one observation, but holds two unrelated records","One table per sheet"],
-        ["A new tab for each day, site or person","The tabs drift apart, and must be combined before any analysis","One table with a `day`, `site` or `person` column"],
+        ["A new tab for each day, site or person","The tabs slowly become different, and must be combined before any analysis","One table with a `day`, `site` or `person` column"],
         ["The header row repeated every 30 rows","The repeated headers are read as records","Freeze the header row instead"],
         ["Two header rows (“week 4” above “date, weight”)","Programs expect one row of names","One header row: `date_4`, `weight_4`, or a `week` column"],
         ["A title, a total or a note inside the data","It is read as a record","Put it on another sheet"]
@@ -254,9 +254,9 @@ ICA.addUnit({
         ["Grows by","Adding rows","Adding columns"],
         ["Watch out for","Many repeated labels","Column names that hide a variable (`jan_mm` holds a month and a unit)"]
       ]},
-      {key:"Store long when in doubt. Show wide when people need to read it."}
+      {key:"If you’re not sure, store data in long format. When people need to read it, show it wide."}
     ]},
-    {h:"Long tables make questions short", body:[
+    {h:"Long tables make formulas simple", body:[
       "In a long table, one SUMIF answers “how much in February?” or “how much at station B?”. In the wide table, “February” is a column name, not a value, so no condition can pick it out. You would need a different formula for each question.",
       {ex:"=SUMIF(B2:B10, \"feb\", C2:C10)   → 101   (62 + 30 + 9)\n=SUMIF(A2:A10, \"C\", C2:C10)     → 41    (12 + 9 + 20)", label:"Example: two questions, one pattern", mono:true},
       {h:"Your turn 2"},
@@ -270,7 +270,7 @@ ICA.addUnit({
         "**By hand (any app, fine for small tables):** stack the values as you did in Your turn 1, then compare the totals.",
         "**Desktop Excel:** Power Query can do it in one step. Select the table and choose **Data → From Table/Range**. Select the station column, then **Transform → Unpivot Other Columns**. Rename the new columns and choose **Close & Load**."
       ]},
-      "Copying by hand is where mistakes creep in. Broman and Woo advise against rearranging existing data by copy and paste when you can avoid it. Always compare a total before and after. In Unit 9 you will reshape with one line of R ({{reshaping-data}}), which also keeps a record of what was done.",
+      "It’s easy to make mistakes when you copy by hand. Broman and Woo advise against rearranging existing data by copy and paste when you can avoid it. Always compare a total before and after. In Unit 9 you will reshape with one line of R ({{reshaping-data}}), which also keeps a record of what was done.",
       {h:"Your turn 3 · needs a computer"},
       "Open your long table from Your turn 1 in a browser or desktop app, and make a pivot table (Apply task 1 gives the steps for each app). Expected: rows A, B and C, one column per month, and the same nine numbers as the wide table. In Google Sheets and LibreOffice the months come out as **feb, jan, mar** (A to Z); the numbers are the same.",
       "**Phone only?** Rebuild one column of the wide table instead. In your long table, type `=SUMIF(B2:B10, \"jan\", C2:C10)`. Expected: **133** (80 + 41 + 12), the total of the wide table’s jan_mm column."
@@ -328,7 +328,7 @@ ICA.addUnit({
    learn:[
     {h:"The first rule: be consistent", body:[
       {lead:"Karl Broman and Kara Woo wrote a well-known paper on organizing spreadsheet data. They call consistency the first rule: whatever you do, do it the same way every time."},
-      "Consistency is cheap when you type and expensive to fix later. Their list, with everyday examples:",
+      "Being consistent is easy while you type, but fixing mistakes later takes a lot of work. Their list, with everyday examples:",
       {list:[
         "**Categories:** one code for each. Not `M`, `male` and `Male`, but one of them, always.",
         "**IDs:** one form. Not `153`, `mouse153` and `mouse-153F` for the same animal.",
@@ -344,7 +344,7 @@ ICA.addUnit({
       "Expected: **5**. (`done` is counted with Done, because COUNTIF ignores capitals.) In C2 type `=COUNTA(A2:A7)`, which counts every filled cell. Expected: **6**. The numbers don’t match, so one entry isn’t an allowed value. Fix A6 to `Waiting`. Expected: C1 becomes **6**, the same as C2. Use your browser’s Back button to return.",
       {lab:"practice", t:"Your turn 1: check that every entry is an allowed value (practice sheet)"}
     ]},
-    {h:"Column names that travel well", body:[
+    {h:"Column names that work everywhere", body:[
       "Column names are read by people and by programs. Programs are fussy. A space can split one name into two. A symbol such as `/` or `(` can mean something in a programming language. A name that starts with a digit isn’t allowed as a plain name in R or Python.",
       {table:[
         ["Good","Also fine","Avoid"],
@@ -399,7 +399,7 @@ ICA.addUnit({
         "**“The computer will know that Male and male are the same.”** Some spreadsheet functions ignore capitals; most analysis programs don’t. Pick one spelling.",
         "**“Spaces in column names are fine; the app shows them.”** The app does. R, Python and databases make you quote such names every time. Use underscores.",
         "**“A note in the cell keeps the explanation close to the value.”** It turns the value into text that calculations skip. Put notes in their own column.",
-        "**“Leaving repeated values blank saves typing.”** It saves seconds and can cost the data. Fill every row."
+        "**“Leaving repeated values blank saves typing.”** It saves seconds, but you can lose data. Fill every row."
       ]}
     ]}
    ],
@@ -421,7 +421,7 @@ ICA.addUnit({
       ["A merged “Site A” cell beside ten rows","A `site` column with “Site A” on each of the ten rows","Now every row has its own site, and it keeps it even when you sort the sheet."],
       ["A cell comment saying “scale B used”","A `scale` column","Most analysis programs can’t see cell comments."]
     ]},
-    {id:"t3u2-l2-x7", after:3, type:"explain", q:"A colleague marks the rows to leave out of an analysis by shading them gray. Explain why an indicator column is a better way to record this decision.", model:"Color is formatting, not data. Formulas and analysis programs can’t read it, it disappears when the file is saved as CSV, and some people can’t see it. So the decision could be lost or ignored by the analysis. A column such as `exclude` (TRUE or FALSE), with an `exclude_reason`, can be filtered, counted and read by R or Python, and survives export. If people still want the gray, conditional formatting can shade rows from that column, so the color shows the data rather than being it.", points:["Says formulas and analysis programs can’t read color", "Says color is lost when saving as CSV (and not everyone can see it)", "Proposes an indicator column such as `exclude`, ideally with a reason", "Mentions that conditional formatting can still show the column as color"]}
+    {id:"t3u2-l2-x7", after:3, type:"explain", q:"A colleague marks the rows to leave out of an analysis by shading them gray. Explain why an indicator column is a better way to record this decision.", model:"Color is formatting, not data. Formulas and analysis programs can’t read it, it disappears when the file is saved as CSV, and some people can’t see it. So the decision could be lost or ignored by the analysis. A column such as `exclude` (TRUE or FALSE), with an `exclude_reason`, can be filtered, counted and read by R or Python, and survives export. If people still want the gray, conditional formatting can shade rows from that column, so the color only shows the data and doesn’t store it.", points:["Says formulas and analysis programs can’t read color", "Says color is lost when saving as CSV (and not everyone can see it)", "Proposes an indicator column such as `exclude`, ideally with a reason", "Mentions that conditional formatting can still show the column as color"]}
    ],
    apply:{intro:"Clean a small donations sheet, then let color come from a column. The second task is easier on a computer.", tasks:[
      {t:"Clean a donations sheet", app:{
@@ -431,7 +431,7 @@ ICA.addUnit({
        ms:["Select A2:E4 of your donations sheet. Choose **Home → Conditional Formatting → New Rule → Use a formula to determine which cells to format**.","Type `=$E2=\"yes\"`, pick a fill color, and click **OK**. Expected: only row 4 is shaded.","Change E4 to `no`. Expected: the shading disappears, because the color comes from the data."],
        google:["Select A2:E4 of your donations sheet. Choose **Format → Conditional formatting**. Under **Format cells if**, choose **Custom formula is**.","Type `=$E2=\"yes\"`, pick a fill color, and click **Done**. Expected: only row 4 is shaded. (On a phone the same menu is under the Format button, **A** with lines; menus vary by version.)","Change E4 to `no`. Expected: the shading disappears, because the color comes from the data."],
        libre:["Select A2:E4 of your donations sheet. Choose **Format → Conditional → Condition**.","Change the first box to **Formula is**, type `$E2=\"yes\"`, choose a style such as **Accent**, and click **OK**. Expected: only row 4 is styled.","Change E4 to `no`. Expected: the styling disappears, because it comes from the data."],
-       apple:["Select the cells in the `estimated` column. In the **Format** sidebar, click **Cell → Conditional Highlighting → Add a Rule → Text → is**.","Type `yes` and pick a style. Numbers highlights the matching cells (not whole rows).","Change the last row to `no`. Expected: the highlight disappears, because it comes from the data."]
+       apple:["Select the cells in the `estimated` column. In the **Format** sidebar, click **Cell → Conditional Highlighting → Add a Rule → Text → is**.","Type `yes` and pick a style. The Numbers app highlights the matching cells (not whole rows).","Change the last row to `no`. Expected: the highlight disappears, because it comes from the data."]
      }}
    ], proof:"A donations sheet with consistent IDs, plain numbers in `weight_kg` (40.5 in total) and an `estimated` column, and shading that follows that column."},
    read:[
@@ -481,7 +481,7 @@ ICA.addUnit({
       "Finally, in E2 type `=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))=\"Lima\"`. Expected: **TRUE**. The cleaned text now matches."
     ]},
     {h:"Other hidden troublemakers, and clean pasting", body:[
-      "Text copied from documents, web pages and emails can bring more characters you can’t see. Data Carpentry’s rule of thumb: treat a text cell like a simple web form that holds only text and spaces.",
+      "Text copied from documents, web pages and emails can bring more characters you can’t see. Data Carpentry’s practical rule: treat a text cell like a simple web form that holds only text and spaces.",
       {list:[
         "**Line breaks inside a cell** (typed with [[kbd:Alt]] + [[kbd:Enter]] in Excel on Windows): in a CSV, a careless program can read one record as two.",
         "**Tabs:** in a tab-separated file, a tab inside a value shifts every column after it.",
@@ -583,7 +583,7 @@ ICA.addUnit({
         ["`0`","5, then 5","41"],
         ["`-999`","5, then 5","−958, with no warning"]
       ]},
-      "COUNT counts numbers; COUNTA counts every filled cell (Digital Foundations Unit 9, lesson “Functions: SUM, AVERAGE, COUNT, MIN and MAX”). Two things stand out. A blank is skipped by AVERAGE but counts as 0 in direct arithmetic, so `=A2+A3` gives a confident wrong answer. And a text code such as NA is at least loud: arithmetic on it fails with #VALUE!.",
+      "COUNT counts numbers; COUNTA counts every filled cell (Digital Foundations Unit 9, lesson “Functions: SUM, AVERAGE, COUNT, MIN and MAX”). Two things stand out. A blank is skipped by AVERAGE but counts as 0 in direct arithmetic, so `=A2+A3` gives a confident wrong answer. And a text code such as NA at least gets your attention: arithmetic on it fails with #VALUE!.",
       {h:"Your turn 2"},
       "Run the experiment yourself. In A1:A5 type the ages 34, 41, (leave A3 empty), 29, 36. Copy them to columns B, C and D. (On a phone: select A1:A5 as in Lesson 2, Your turn 3, then tap the selection and choose **Copy**. Tap B1 and paste. Do the same at C1 and D1.) Then type `NA` in B3, `0` in C3 and `-999` in D3.",
       "In row 7, type `=AVERAGE(A1:A5)` and the same for B, C and D. Expected: **35, 35, 28, −171.8**. In row 8, type `=COUNT(A1:A5)` for each column. Expected: **4, 4, 5, 5**. In row 9, `=COUNTA(A1:A5)`. Expected: **4, 5, 5, 5**. Finally type `=A2+A3` and `=B2+B3`. Expected: **41** with no warning, and **#VALUE!**."
@@ -721,7 +721,7 @@ ICA.addUnit({
         "**The data dictionary:** a separate sheet in the workbook while you work (not on the data sheet), and a separate file such as `households_dictionary.csv` when you share.",
         "**A [[readme|README]] file:** a short plain-text file in the project folder. It says who collected the data, when, where and how, what each file holds, and which version is current."
       ]},
-      {ex:"README.txt\n\nHousehold survey, two villages, January–March 2026.\nCollected by: field team of the community water project.\nFiles:\n  households.csv            one row per household\n  plots.csv                 one row per plot (hh_id links)\n  households_dictionary.csv the columns, units and codes\nMissing values: blank cells (see dictionary).\nDates: YYYY-MM-DD. Encoding: UTF-8.\nVersion: 2026-04-02 (replaces 2026-03-20).", label:"A short README for the practice survey", mono:true},
+      {ex:"README.txt\n\nHousehold survey, two villages, January–March 2026.\nCollected by: field team of the community water project.\nFiles:\n  households.csv            one row per household\n  plots.csv                 one row per plot (linked by hh_id)\n  households_dictionary.csv the columns, units and codes\nMissing values: blank cells (see dictionary).\nDates: YYYY-MM-DD. Encoding: UTF-8.\nVersion: 2026-04-02 (replaces 2026-03-20).", label:"A short README for the practice survey", mono:true},
       {h:"Your turn 3"},
       "In a notes app (or Notepad on a computer), write a README for your households and plots workbook, using the example as a pattern. Check that it has all six parts: **what the data is**, **who collected it and when**, **what each file or sheet holds**, **the missing-value code**, **the date format**, and **a version date**."
     ]},
@@ -913,7 +913,7 @@ ICA.addUnit({
       "Everything else (cleaned, reshaped, summarized) is **made from** the raw data. If you clean the only copy and later find a mistake in the cleaning, you can’t tell what the original said. If the raw file is safe, you can always start again.",
       {fig:'<svg viewBox="0 0 340 330"><defs><marker id="m325" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-gold" x="40" y="10" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Raw: households_raw.xlsx</text><text class="s" x="170" y="56" text-anchor="middle">read-only, backed up, never edited</text><path class="d-ink" d="M170,72 L170,104" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="93">copy</text><rect class="d-lup" x="40" y="108" width="260" height="78" rx="10" stroke-width="2"/><text x="170" y="134" text-anchor="middle">Working copy</text><text class="s" x="170" y="154" text-anchor="middle">clean, check, validate</text><text class="s" x="170" y="172" text-anchor="middle">+ a notes tab listing each step</text><path class="d-ink" d="M170,186 L170,218" stroke-width="2" marker-end="url(#m325)"/><text class="s" x="180" y="207">export</text><rect class="d-sage" x="40" y="222" width="260" height="62" rx="10" stroke-width="2"/><text x="170" y="248" text-anchor="middle">households.csv</text><text class="s" x="170" y="268" text-anchor="middle">+ dictionary + README</text><text class="s" x="170" y="306" text-anchor="middle">Found a mistake? Go back to the raw</text><text class="s" x="170" y="322" text-anchor="middle">file and redo the steps from your notes.</text></svg>', alt:"A flow from top to bottom. A gold box labeled Raw, households_raw.xlsx, read-only, backed up, never edited. An arrow labeled copy leads to a box, Working copy: clean, check, validate, plus a notes tab listing each step. An arrow labeled export leads to a green box, households.csv plus dictionary plus README. A note says: found a mistake? Go back to the raw file and redo the steps from your notes.", cap:"Raw data flows one way. Every file made from it can be rebuilt from the raw file and the notes."},
       "This applies to data you receive, too. A file a colleague sends, a download from a website or an export from a form is raw data for you. Save it untouched before you start.",
-      {key:"Raw data flows one way: from the raw file to a working copy, and from the working copy to an exported file. Never edit backwards."},
+      {key:"Raw data flows one way: from the raw file to a working copy, and from the working copy to an exported file. Never copy changes back into an earlier file."},
       "Of the steps in this lesson, only locking a file needs a computer."
     ]},
     {h:"Protect the original", body:[
@@ -991,7 +991,7 @@ ICA.addUnit({
    learn:[
     {h:"From dictionary to rule", body:[
       {lead:"Your data dictionary (Lesson 7) already says what each column may hold. [[data-validation|Data validation]] makes the spreadsheet check it while people type."},
-      "Digital Foundations Unit 9, lesson “Sort, filter, freeze and validate”, showed a dropdown list. Here are the other rules a dictionary suggests. Data Carpentry’s examples: household members must be a **whole number from 1 to 30** (a typed 90 is probably a slipped 9), and wall type must come **from a list**.",
+      "Digital Foundations Unit 9, lesson “Sort, filter, freeze and validate”, showed a dropdown list. Here are the other rules a dictionary suggests. Data Carpentry’s examples: household members must be a **whole number from 1 to 30** (a typed 90 is probably a 9 with an extra 0 added by mistake), and wall type must come **from a list**.",
       {table:[
         ["Dictionary says","Rule"],
         ["members: whole number, 1–30","Whole number between 1 and 30"],
@@ -1104,7 +1104,7 @@ ICA.addUnit({
         ["CSV","Comma (a semicolon in some countries)","The most widely read; values that contain a comma are wrapped in double quotes"],
         ["[[tsv|TSV]]","Tab","Useful where the comma is the decimal mark (62,5)"]
       ]},
-      "Both hold one table, values only: no formulas, formatting, comments, validation rules or extra sheets. That is why your dictionary and README travel with them."
+      "Both hold one table, values only: no formulas, formatting, comments, validation rules or extra sheets. That is why you send your dictionary and README with them."
     ]},
     {h:"The file holds what the cell shows", body:[
       "A CSV holds **text**. When an app writes one, it turns each value into characters, and the usual choice is the text the cell **shows**. LibreOffice Calc calls this **Save cell content as shown**, and it is on by default. Excel’s CSV export also writes values as they are shown. So the format you chose for the screen becomes the data:",
@@ -1257,7 +1257,7 @@ ICA.addUnit({
   ],
   codex:[
    {id:"tidy-data-principles", title:"Tidy data principles in depth", aka:["variables in columns","observations in rows","one rectangle","long format","wide format","unpivot","observational unit","Data Carpentry spreadsheet rules"], tags:["data","spreadsheets"],
-    summary:"Decide what one row is, give every variable its own column and every fact its own cell, use one rectangle per kind of observation, and store long when in doubt.",
+    summary:"Decide what one row is, give every variable its own column and every fact its own cell, use one rectangle per kind of observation, and if you’re not sure, store data in long format.",
     levels:{
      starter:[
       "A spreadsheet is read by two kinds of reader: people, who understand context, color and position, and programs, which see only the values in cells. Tidy data works for both.",
@@ -1272,7 +1272,7 @@ ICA.addUnit({
       "**Observations.** An observation is one unit at one time. When data exists at two levels (households, and the plots each household farms), Broman and Woo recommend a set of rectangles: one table per kind of observation, each with an ID, linked by that ID. Household facts are written once, not on every plot row.",
       "**One rectangle per sheet.** Avoid tables side by side (a program reads each row as one observation), a tab per day or site (add a column instead), repeated header rows (freeze the header), and two header rows (use names such as `weight_4`, or a long layout).",
       {table:[["Layout","Holds","Grows by"],["Wide","One column per repeated measurement (jan_mm, feb_mm)","Adding columns"],["Long","A column for what varies (month) and one for the value","Adding rows"]]},
-      "**Which is tidy?** It depends on the observation. Long suits filtering, grouping, pivot tables and most charting and analysis tools; wide suits reading and typing a few fixed measurements. Store long when in doubt; a pivot table makes a wide summary on demand ({{pivot-tables}}).",
+      "**Which is tidy?** It depends on the observation. Long suits filtering, grouping, pivot tables and most charting and analysis tools; wide suits reading and typing a few fixed measurements. If you’re not sure, store data in long format; a pivot table makes a wide summary on demand ({{pivot-tables}}).",
       "**Rows after reshaping:** wide to long gives units × measured columns rows (40 households × 4 livestock columns = 160 rows)."
      ],
      pro:[
@@ -1305,11 +1305,11 @@ ICA.addUnit({
       "**Finding variants.** Open the column’s filter list (each distinct value appears once), sort the column so odd entries collect at one end, or count each allowed value with COUNTIF and check the counts add up to the number of rows."
      ],
      pro:[
-      "**Invisible characters.** Line breaks inside cells, tabs, curly quotes, dashes and non-breaking spaces copied from documents and web pages cause trouble downstream: records split in two, columns shift in a TSV, searches for a straight quote miss curly ones. Data Carpentry’s rule of thumb is to treat a text cell like a simple web form containing only text and spaces.",
+      "**Invisible characters.** Line breaks inside cells, tabs, curly quotes, dashes and non-breaking spaces copied from documents and web pages cause trouble later: records split in two, columns shift in a TSV, searches for a straight quote miss curly ones. Data Carpentry’s practical rule is to treat a text cell like a simple web form containing only text and spaces.",
       "**TRIM’s limits.** Excel’s TRIM removes the ordinary space (character 32) at the ends and squeezes repeated spaces, but Microsoft’s help says it doesn’t remove the non-breaking space (character 160). `=TRIM(SUBSTITUTE(A2, CHAR(160), \" \"))` handles both. Other apps’ TRIM functions may differ; test on your data.",
       "**Case sensitivity differs by tool.** COUNTIF, SUMIF and lookups in Excel, Google Sheets and LibreOffice Calc ignore case; `EXACT()` compares exactly. R and Python compare text case-sensitively, and so do many databases (it depends on the database and its settings), so inconsistencies a spreadsheet tolerated reappear as extra categories later.",
       "**Detecting variants at scale.** Filter lists, sorting, a pivot table of counts, or a COUNTIF against a list of allowed values reveal variants. For large messy columns, OpenRefine’s clustering finds near-identical spellings ({{facets-clustering}}).",
-      "**Prevention beats cleaning.** Dropdown lists (validation) remove most spelling variation at entry; a data dictionary fixes the allowed values and the naming style for everyone ({{data-validation-rules}}).",
+      "**Preventing errors is better than cleaning them.** Dropdown lists (validation) remove most spelling variation at entry; a data dictionary fixes the allowed values and the naming style for everyone ({{data-validation-rules}}).",
       "**Consistency across files.** Same column names, same order, same codes and a file-naming pattern (`serum_batch1_2026-01-30.csv`) let batches be combined automatically ({{file-naming}})."
      ]
     },
@@ -1333,13 +1333,13 @@ ICA.addUnit({
       "**Data Carpentry’s verdicts:** 0, never use; blank, best option; NA, good option (R); −999 or 999, avoid; N/A, None, “missing”, “No data”, `-`, `+`, `.`, avoid; NULL, good option for SQL. It follows White and colleagues’ 2013 advice on null values.",
       "**Broman and Woo’s view:** fill every cell, using NA or a hyphen, so a missing value is visibly intended rather than possibly forgotten.",
       "**Why it’s missing.** Refused, don’t know, not asked, lost: these mean different things. Keep the value cell for the value or the missing code, and put the reason in its own column (`income_missing_reason`), as Broman and Woo recommend for notes.",
-      "**Watch for silent blanks.** A blank is skipped by AVERAGE and COUNT, but direct arithmetic such as `=B4-B3` treats it as 0, so a difference calculated from a missing value looks like a real result. Text codes such as NA fail loudly instead (#VALUE!), which is one argument for them.",
+      "**Watch for silent blanks.** A blank is skipped by AVERAGE and COUNT, but direct arithmetic such as `=B4-B3` treats it as 0, so a difference calculated from a missing value looks like a real result. Text codes such as NA give a clear error instead (#VALUE!), which is one argument for them.",
       "**Check before analyzing.** `=COUNTBLANK(range)` counts empty cells, and comparing COUNT with COUNTA shows how many entries in a number column are text. A quick filter on the column shows which codes are actually in use; anything not in the dictionary needs fixing."
      ],
      pro:[
       "**What analysis tools assume.** R: `mean()` returns NA if any value is NA, unless `na.rm = TRUE`; `read.csv()` treats `\"NA\"` as missing by default (`na.strings`), and blank fields in number columns too; readr’s `read_csv()` treats `\"\"` and `\"NA\"` as missing. Python’s pandas treats a default list as missing, including blank, `NA`, `N/A`, `n/a`, `NULL`, `null`, `None`, `NaN` and `#N/A`; in a test for this unit, `na` and `-` were kept as text, which turned a whole number column into text. SQL’s AVG ignores NULLs, much like a spreadsheet ignores blanks.",
-      "So Data Carpentry’s remark that an average including a null is always null is true of R’s `mean()` by default, but not of spreadsheet AVERAGE, pandas’ `mean()` (which skips missing values by default) or SQL AVG. Know your destination.",
-      "**Collisions.** `NA` is also Namibia’s ISO country code and an abbreviation for North America; a missing-value code must never be a legitimate value in any column. Override the reader’s defaults for such columns, or choose another code and document it.",
+      "So Data Carpentry’s remark that an average including a null is always null is true of R’s `mean()` by default, but not of spreadsheet AVERAGE, pandas’ `mean()` (which skips missing values by default) or SQL AVG. Know how the program you’ll use treats missing values.",
+      "**Codes with two meanings.** `NA` is also Namibia’s ISO country code and an abbreviation for North America; a missing-value code must never be a legitimate value in any column. Override the reader’s defaults for such columns, or choose another code and document it.",
       "**Survey codes.** Large surveys often use numeric reason codes (for example 1 = refused). Keep them in a separate reason column, or make sure every user converts them to missing before analysis; numeric codes inside a value column are how −999-style errors happen.",
       "**Missingness is information.** Whether values are missing at random or for a reason (people with high incomes refusing, say) affects what conclusions are safe; Track 4’s survey material and later statistics units return to this ({{survey-design}}).",
       {tip:"Write the missing-value rule in three places: the dictionary, the README, and the code that reads the data."}
@@ -1416,7 +1416,7 @@ ICA.addUnit({
       "Why? If you clean the only copy and later find a mistake (yours or the data’s), you can’t see what the original said. With the raw file safe, you can always start again.",
       {ol:["Save the original and make it read-only.","Back it up, in more than one place.","Make a working copy and do everything there.","Write down each step you take (a notes tab is enough)."]},
       "This applies to data you receive, too: a file sent by a colleague, downloaded from a website or exported from a form is raw data for you. Save it untouched before you start.",
-      {key:"Raw data flows one way: from the raw file to a working copy, and from the working copy to an exported file. Never edit backwards."}
+      {key:"Raw data flows one way: from the raw file to a working copy, and from the working copy to an exported file. Never copy changes back into an earlier file."}
      ],
      builder:[
       "**Write-protect.** On Windows, right-click the file, choose Properties and check Read-only. On a Mac, select the file in Finder, choose File → Get Info and check Locked. In Google Sheets, use **Data → Protect sheets and ranges** for the raw tab, or keep the raw file in a folder only you can edit.",
@@ -1428,7 +1428,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Reproducibility.** A cleaning process that exists only as edits in a spreadsheet can’t be checked or repeated. Data Carpentry’s introduction notes that the drag-and-drop nature of spreadsheets makes steps very hard to replicate; Broman and Woo advise doing rearrangement with code so “you never lose the record of what you did to the data”. Track 3’s Units 3, 8 and 9 build that up: a cleaning log, OpenRefine’s operation history, and R scripts ({{cleaning-log}}).",
-      "**Derived files are disposable.** If every derived file can be rebuilt from the raw data plus documented steps, mistakes are cheap: fix the step and rebuild. This is the same idea as version control for code.",
+      "**Derived files are disposable.** If every derived file can be rebuilt from the raw data plus documented steps, mistakes cost little: fix the step and rebuild. This is the same idea as version control for code.",
       "**Inherited data.** Data Carpentry notes we often receive spreadsheets built by others; treat what you receive as raw, save it untouched, and record its source and date in the README.",
       "**Sensitive raw data.** Raw files may contain names or contact details that later versions remove. Store them under stricter access, and follow the data management plan and ethics approval ({{data-management-plan}}, {{anonymisation}}).",
       "**What counts as raw.** For typed paper forms, the typed file is the first digital raw copy; keep the paper too, if the plan allows, so typing errors can be checked. For data from instruments or online forms, the first export is the raw copy: save it before any app opens and re-saves it, since opening a CSV in a spreadsheet can already change codes and dates."
@@ -1815,7 +1815,7 @@ ICA.addUnit({
      {t:"Delete the original once the clean version is ready, to avoid confusion", why:"Without the original, you can’t check the cleaning or do it again."}
    ]},
    {id:"t3u2-q38", lesson:"t3u2-l5", level:2, q:"Lucía keeps adding formulas and a chart to her raw data file “just for a quick look”. What is the risk?", options:[
-     {t:"Working in the file often makes it likely that a value gets changed by accident", ok:true, why:"Broman and Woo give this reason for keeping calculations out of the raw file. Lucía can make her formulas and charts in a copy."},
+     {t:"The more she works in the file, the more likely she is to change a value by accident", ok:true, why:"Broman and Woo give this reason for keeping calculations out of the raw file. Lucía can make her formulas and charts in a copy."},
      {t:"Formulas and charts in the same file slowly change the raw values that they read from", why:"Formulas and charts only read the values. The risk is that Lucía changes one by accident while she’s working in the file."},
      {t:"Charts make the file too large to open", why:"A chart doesn’t make the file too big. The risk is that she changes something by accident."},
      {t:"Formulas stop working in raw files", why:"Formulas work in a raw file too. The risk is that the data gets changed."}
@@ -1845,7 +1845,7 @@ ICA.addUnit({
      {t:"Emailing the finished file to herself once, at the very end of all the cleaning", why:"This keeps only the final version, so she wouldn’t have the original."}
    ]},
    /* ---- Lesson 10 · Validation rules ---- */
-   {id:"t3u2-q39", lesson:"t3u2-l10", level:2, q:"In desktop Excel, which data validation error style refuses an invalid entry outright?", options:[
+   {id:"t3u2-q39", lesson:"t3u2-l10", level:2, q:"In desktop Excel, which data validation error style refuses an invalid entry completely?", options:[
      {t:"Stop", ok:true, why:"Stop doesn’t allow the entry. Warning asks whether you want to continue, and Information only tells you about the problem."},
      {t:"Warning", why:"With Warning, people can still choose to keep the value."},
      {t:"Information", why:"Information shows a message, but the value is accepted."},

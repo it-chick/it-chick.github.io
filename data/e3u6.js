@@ -100,7 +100,7 @@ ICA.addUnit({
               alt:"Two columns. On the left, the last kana of godan verbs: う, く, ぐ, す, つ, ぬ, ぶ, む, る. Arrows lead to the right column of potential endings: える, ける, げる, せる, てる, ねる, べる, める, れる. Example verbs beside them: かう, かく, およぐ, はなす, まつ, しぬ, あそぶ, よむ, かえる.",
               cap:"Every godan verb follows the same move: the last kana slides from the う row to the え row of the kana table, and る is added."
             },
-            "Say a few pairs aloud: [書]{か}く, 書ける; [読]{よ}む, 読める; [待]{ま}つ, [待]{ま}てる. The rhythm helps the rule stick."
+            "Say a few pairs aloud: [書]{か}く, 書ける; [読]{よ}む, 読める; [待]{ま}つ, [待]{ま}てる. The rhythm helps you remember the rule."
           ]
         },
         {
@@ -937,7 +937,7 @@ ICA.addUnit({
                 ["行こうです", "行きましょう", "The volitional form has no polite version with です. Use ～ましょう."]
               ]
             },
-            "If you still mix up the お row and the え row, that is normal at this stage. The volitional (お row) says what you will do; the potential (え row) says what you can do. Short daily practice sorts them out."
+            "If you still mix up the お row and the え row, that is normal at this stage. The volitional (お row) says what you will do; the potential (え row) says what you can do. Short daily practice will help you keep them apart."
           ]
         },
         {h:"Key words", body:[{terms:["volitional-form"]}]}
@@ -1485,7 +1485,7 @@ ICA.addUnit({
         {
           h:"Overlaps, and もし",
           body:[
-            "Many sentences accept two or three of these with almost no change in meaning. That is a real feature of Japanese, not a gap in your knowledge. The differences that matter show up at the edges: what kind of sentence follows, and which event comes first in time. This lesson teaches と and ば. The next lesson adds たら and なら, and the one after that shows the overlaps and gives you a guide for choosing.",
+            "Many sentences accept two or three of these with almost no change in meaning. That is a real feature of Japanese, not a gap in your knowledge. The differences that matter are in two places: what kind of sentence follows, and which event comes first in time. This lesson teaches と and ば. The next lesson adds たら and なら, and the one after that shows the overlaps and gives you a guide for choosing.",
             "You will often see もし (“if by any chance”) at the start of a conditional sentence. もし doesn’t make a condition by itself. It adds a feeling of “suppose”. It goes most naturally with たら, ば and なら: もし[時間]{じかん}があったら…, “if by any chance you have time…”."
           ]
         },
@@ -1568,7 +1568,7 @@ ICA.addUnit({
           h:"ば: the condition itself",
           body:[
             "**Answers to Your turn 2.** 1 のめば (godan: え row + ば). 2 みれば (ichidan: る → れば). 3 すれば. 4 くれば (read く). 5 やすければ. 6 よければ (いい changes to よ). 7 いかなければ (ない → なければ).",
-            "ば puts the spotlight on the condition: if X is true, Y. It is common for general conditions, for what is needed to get a result, and for advice.",
+            "ば puts the focus on the condition: if X is true, Y. It is common for general conditions, for what is needed to get a result, and for advice.",
             {
               ex:"[薬]{くすり}を[飲]{の}めば、よくなりますよ。\nIf you take the medicine, you’ll get better.\n\n[急]{いそ}げば、[間]{ま}に[合]{あ}います。\nIf you hurry, you’ll make it.\n\n[安]{やす}ければ、[買]{か}います。\nIf it’s cheap, I’ll buy it.\n\nどうすればいいですか。\nWhat should I do? (literally: if I do what, will it be good?)",
               label:"ば"
@@ -1786,7 +1786,7 @@ ICA.addUnit({
           "Every time you pass a station"
         ],
         answer:1,
-        reveal:"**Once you have arrived.** ～たら here means “when” or “once”, not “if”: your friend is sure you will arrive. Japanese doesn’t split “if” and “when” the way English does. Instead it has four forms, と, ば, たら and なら, which overlap a lot but differ at the edges. You met と and ば in the last lesson. This lesson teaches たら and なら, and the next one gives you a guide for choosing."
+        reveal:"**Once you have arrived.** ～たら here means “when” or “once”, not “if”: your friend is sure you will arrive. Japanese doesn’t split “if” and “when” the way English does. Instead it has four forms, と, ば, たら and なら, which overlap a lot but differ in some cases. You met と and ば in the last lesson. This lesson teaches たら and なら, and the next one gives you a guide for choosing."
       },
       goals:[
         "Build the たら and なら forms of verbs, adjectives and nouns",
@@ -2218,7 +2218,7 @@ ICA.addUnit({
                 ["行ったら、ビザを[取]{と}ってください (meaning before going)", "行くなら、ビザを[取]{と}ってください", "When the result must come first, use なら."]
               ]
             },
-            "Conditionals are one of the hardest parts of N4, and even advanced learners hesitate. You don’t have to master every nuance now, and native speakers sometimes choose differently too. Start with たら for everyday speech, add と for machines and directions, and なら for responding to what people say. ば will grow on you through set phrases like どうすればいいですか.",
+            "Conditionals are one of the hardest parts of N4, and even advanced learners hesitate. You don’t have to master every nuance now, and native speakers sometimes choose differently too. Start with たら for everyday speech, add と for machines and directions, and なら for responding to what people say. You’ll slowly get used to ば through set phrases like どうすればいいですか.",
             "The full comparison, with notes for later levels, is in {{conditionals-to-ba-tara-nara}}."
           ]
         },
@@ -2383,7 +2383,7 @@ ICA.addUnit({
         q:"Cheska’s friend gave her a book. Cheska tells you: 「[友達]{ともだち}が[本]{ほん}を___。」 Which verb fills the gap?",
         options:["あげました", "くれました", "もらいました", "やりました"],
         answer:1,
-        reveal:"**くれました.** English has one verb, “give”, but Japanese has two, and the choice depends on direction. When something comes **to** you (or to someone on your side, like your family), the verb is くれる. When it goes away from you, or between other people, it is あげる. もらう (receive) needs a different sentence: [友達]{ともだち}に[本]{ほん}をもらいました. This lesson untangles all three. The next lesson uses them for favors."
+        reveal:"**くれました.** English has one verb, “give”, but Japanese has two, and the choice depends on direction. When something comes **to** you (or to someone on your side, like your family), the verb is くれる. When it goes away from you, or between other people, it is あげる. もらう (receive) needs a different sentence: [友達]{ともだち}に[本]{ほん}をもらいました. This lesson makes all three clear. The next lesson uses them for favors."
       },
       goals:[
         "Choose あげる, くれる or もらう by the direction of the giving, from your point of view",
@@ -2534,7 +2534,7 @@ ICA.addUnit({
                 ["[友達]{ともだち}が[私]{わたし}に[本]{ほん}をもらいました (meaning “I got a book from my friend”)", "[私]{わたし}は[友達]{ともだち}に[本]{ほん}をもらいました", "With もらう, the receiver is the subject."]
               ]
             },
-            "If you mix up くれる and あげる at first, you are in good company: it is one of the most common N4 mistakes. Each time you describe a gift or a favor, ask yourself one question: is it coming to my side? If yes, くれる."
+            "If you mix up くれる and あげる at first, you are not alone: it is one of the most common N4 mistakes. Each time you describe a gift or a favor, ask yourself one question: is it coming to my side? If yes, くれる."
           ]
         },
         {h:"Key words", body:[{terms:["ageru", "kureru", "morau"]}]}
@@ -2691,7 +2691,7 @@ ICA.addUnit({
         {
           h:"Favors: ～てあげる, ～てくれる, ～てもらう",
           body:[
-            {lead:"In the last lesson, あげる, くれる and もらう moved things. Now they move favors."},
+            {lead:"In the last lesson, you used あげる, くれる and もらう for things. Now you will use them for favors."},
             "All three verbs combine with the [[te-form]] to describe favors: doing something for someone, or having someone do something for you. The direction rules stay exactly the same.",
             {
               table:[
@@ -2717,7 +2717,7 @@ ICA.addUnit({
               ex:"[母]{はは}が[弁当]{べんとう}を[作]{つく}ってくれました。\nMy mother made me a packed lunch. (warm: I’m grateful)\n\n母が[弁当]{べんとう}を[作]{つく}りました。\nMy mother made a packed lunch. (a plain fact)",
               label:"Adding gratitude"
             },
-            "When someone does something for you, Japanese speakers usually add ～てくれる or ～てもらう. Leaving it out can sound cool or distant, as if you didn’t notice the kindness."
+            "When someone does something for you, Japanese speakers usually add ～てくれる or ～てもらう. Leaving it out can sound cold or distant, as if you didn’t notice the kindness."
           ]
         },
         {
@@ -2835,7 +2835,7 @@ ICA.addUnit({
                 ["くださります", "くださいます", "くださる has an irregular ます-form."]
               ]
             },
-            "Favors are where Japanese shows feeling. When someone does something for you, add ～てくれる or ～てもらう, and your Japanese will sound warmer right away."
+            "When you talk about favors, Japanese shows your feelings. When someone does something for you, add ～てくれる or ～てもらう, and your Japanese will sound warmer right away."
           ]
         },
         {h:"Key words", body:[
@@ -3231,7 +3231,7 @@ ICA.addUnit({
                 ["[写真]{しゃしん}をとらなくてもいいです (meaning “must not”)", "[写真]{しゃしん}をとってはいけません", "A ban is ～てはいけません."]
               ]
             },
-            "If “must not” and “don’t have to” still blur together, look again at the square: one bans the action, the other only removes the need."
+            "If “must not” and “don’t have to” still seem the same to you, look again at the square: one bans the action, the other only removes the need."
           ]
         },
         {h:"Key words", body:[{terms:["nakereba-naranai", "nakute-mo-ii"]}]}
@@ -4173,7 +4173,7 @@ ICA.addUnit({
           h:"Keep going",
           body:[
             "You have now met all the main grammar of this unit: the potential and volitional forms, plans with つもり, the four conditionals, giving and receiving, must and don’t have to, ～てしまう and ～ておく, guessing, trying and advice. Unit 7 continues with the passive, the causative and ways of saying “it seems”. {{n4-grammar-patterns}} collects the N4 patterns on one page.",
-            "New grammar slips away if you don’t use it, and that is normal. Short, spaced review brings it back, and so does reading: N4 grammar is everywhere in simple stories, messages and signs. Keep up your kanji and vocabulary alongside it in the Kanji Lab.",
+            "It’s easy to forget new grammar if you don’t use it, and that is normal. Short, spaced review brings it back, and so does reading: N4 grammar is everywhere in simple stories, messages and signs. Keep up your kanji and vocabulary alongside it in the Kanji Lab.",
             {lab:"kl-n4", t:"Practice: the N4 kanji, including the verbs in this unit"},
             {lab:"kl-n4-vocab", t:"Practice: N4 vocabulary"},
             "For more free practice, [Irodori](https://www.irodori.jpf.go.jp/en/) (the Japan Foundation) has free textbooks with audio, up to Pre-Intermediate (A2/B1). They are built around everyday situations. [Tae Kim’s Guide to Learning Japanese](https://guidetojapanese.org/learn/grammar) explains each pattern in this unit in its own words."
@@ -4750,7 +4750,7 @@ ICA.addUnit({
         ],
         pro:[
           "**Meaning.** The main verb しまう means “put away, finish”. As a helper it marks completion, and from there the sense of something irreversible and regrettable. Tae Kim presents “unintended action” as the main meaning and “finish completely” as a separate one; most learner grammars present both together, as in this unit.",
-          "**Rough forms.** ～ちまう and ～じまう are even more colloquial contractions of ～てしまう. Tae Kim says they call up the image of a rough, coarse speaker; learners should recognize them, not use them.",
+          "**Rough forms.** ～ちまう and ～じまう are even more colloquial contractions of ～てしまう. Tae Kim says they make people picture a rough, coarse speaker; learners should recognize them, not use them.",
           "**Deliberately not doing.** ～ないでおく means choosing not to do something for now: [彼]{かれ}には[言]{い}わないでおこう (Let’s not tell him yet).",
           "**～ておく, ～てある and ～ている.** ～ておく is the purposeful action (someone does it, for later). ～てある describes the resulting state of a transitive verb’s action, often prepared for later: [窓]{まど}が[開]{あ}けてある (Unit 7, [[te-aru]]). ～ている with an intransitive verb describes a state with no implied doer: [窓]{まど}が[開]{あ}いている. See {{transitive-intransitive}}.",
           "**Spoken sounds.** In fast speech, ～ておく after a verb in で gives ～どく: [読]{よ}んでおく → 読んどく; ～てしまう after で gives ～じゃう: [死]{し}んでしまう → [死]{し}んじゃう."

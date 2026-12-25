@@ -186,7 +186,7 @@ ICA.addUnit({
                 ["✗ 行いた\n✓ 行った", "行く keeps its small っ: 行って, 行った."]
               ]
             },
-            "If several of these catch you, that is completely normal. They are among the most common slips for every learner of Japanese. The cure is short, frequent practice: change five polite sentences to plain every day for a week, and the system will start to feel automatic."
+            "If you make several of these mistakes, that is completely normal. They are among the most common slips for every learner of Japanese. The cure is short, frequent practice: change five polite sentences to plain every day for a week, and the system will start to feel automatic."
           ]
         },
         {h:"Key terms", body:[{terms:["plain-past", "plain-negative-past"]}]}
@@ -287,7 +287,7 @@ ICA.addUnit({
           id:"e3u5-l1-x15",
           after:7,
           type:"match",
-          q:"Match each polite form to its casual partner.",
+          q:"Match each polite form to its casual form.",
           pairs:[
             ["[待]{ま}っています", "[待]{ま}っている", "To make ～ています casual, change います to いる: ～ている."],
             ["[待]{ま}ってください", "[待]{ま}って", "For a casual request, you use the て-form on its own."],
@@ -369,7 +369,7 @@ ICA.addUnit({
         q:"[高]{たか}いです (it’s expensive) is polite. What is its plain form, the one you would say to a close friend?",
         options:["高い", "高いだ", "高かだ", "高くだ"],
         answer:0,
-        reveal:"**高い.** For nouns and な-adjectives, the plain partner of です is だ ([学生]{がくせい}です → 学生だ), so 高いだ is a very natural guess. But an い-adjective can already end a sentence by itself; the です after it only adds politeness. Take it away and you have the plain form. This lesson puts the plain forms of verbs, adjectives and nouns into one system, so that you can switch any sentence between polite and plain."
+        reveal:"**高い.** For nouns and な-adjectives, the plain form of です is だ ([学生]{がくせい}です → 学生だ), so 高いだ is a very natural guess. But an い-adjective can already end a sentence by itself; the です after it only adds politeness. Take it away and you have the plain form. This lesson puts the plain forms of verbs, adjectives and nouns into one system, so that you can switch any sentence between polite and plain."
       },
       goals:[
         "Give the four plain forms of い-adjectives, な-adjectives and nouns, including いい",
@@ -449,7 +449,7 @@ ICA.addUnit({
         {
           h:"Your turn 2",
           body:[
-            "Change each polite form to its plain partner:",
+            "Change each polite form to its plain form:",
             {ol:["[静]{しず}かでした (was quiet)", "きれいじゃありません (isn’t clean)", "雨でした (was rain)", "学生じゃありませんでした (wasn’t a student)", "[暇]{ひま}です (am free)"]},
             "The answers are at the start of the next part."
           ]
@@ -849,7 +849,7 @@ ICA.addUnit({
               label:"An invitation to switch"
             },
             "A good rule while you are learning: **follow the other person**. If a classmate or neighbor of your age speaks plainly to you for a while, you can answer the same way. If they keep using です and ます, stay polite too. Someone senior speaking plainly to you is not an invitation; keep answering politely unless they tell you otherwise.",
-            "During the change, people often mix the two styles. A sentence ends in です, the next in a plain form, and over a few weeks the plain forms take over. This mixing is natural, so don’t worry if your own speech wobbles.",
+            "During the change, people often mix the two styles. A sentence ends in です, the next in a plain form, and over a few weeks the plain forms take over. This mixing is natural, so don’t worry if your own speech is a mix for a while.",
             {tip:"Not sure? You can ask: タメ[口]{ぐち}でもいいですか。 (Is it OK if I speak casually?) Asking politely is itself polite."}
           ]
         },
@@ -921,7 +921,7 @@ ICA.addUnit({
                 "**Plain speech to someone senior** because they spoke plainly to you. Their plain speech reflects their position; your reply should still be polite.",
                 "**Plain endings in an email or message to a teacher or company**, such as 休む。 or 出した。 End with ます and です.",
                 "**Mixing styles in one piece of writing**: a diary or essay that switches between 行った and 行きました looks careless. Pick one.",
-                "**Staying very polite with close friends** long after they have switched. It isn’t rude, but it can feel cold or distant, as if you were keeping them at arm’s length.",
+                "**Staying very polite with close friends** long after they have switched. It isn’t rude, but it can feel cold or distant, as if you didn’t want them to get too close.",
                 "**Copying casual speech from anime and manga.** Characters often speak in exaggerated ways that real people don’t, so learn casual speech from real conversations (Lessons 4 and 5)."
               ]
             },
@@ -957,7 +957,7 @@ ICA.addUnit({
           wrongs:[
             {
               v:"いきますか",
-              why:"いきますか is the polite question. Between close friends of the same age, it sounds distant, as if Kaito were keeping her at arm’s length."
+              why:"いきますか is the polite question. Between close friends of the same age, it sounds distant, as if Kaito didn’t want her to get too close."
             },
             {
               v:"いくか",
@@ -1038,7 +1038,7 @@ ICA.addUnit({
             {
               t:"It can feel a little distant, but it isn’t rude.",
               ok:true,
-              why:"With polite speech, you keep a close friend at arm’s length. Nobody will be offended, but it would feel warmer if you switched to plain."
+              why:"With polite speech, you sound distant to a close friend. Nobody will be offended, but it would feel warmer if you switched to plain."
             },
             {
               t:"It is rude, because you are refusing to be friends.",
@@ -1407,7 +1407,7 @@ ICA.addUnit({
           id:"e3u5-l3-x15",
           after:3,
           type:"match",
-          q:"Match each casual question to its polite partner.",
+          q:"Match each casual question to its polite form.",
           pairs:[
             ["何した？", "何をしましたか。", "The casual question uses the plain past with a rising voice, and を often drops."],
             ["[暇]{ひま}？", "[暇]{ひま}ですか。", "A な-adjective drops だ in a casual question."],
@@ -1865,7 +1865,7 @@ ICA.addUnit({
               alt:"Three steps. Step 1, a sentence: ははが ケーキを つくった (My mother made a cake). Step 2, take the noun out and put it last: ははが つくった ケーキ, a noun phrase with no を and a plain verb; the part ははが つくった describes the noun ケーキ. Step 3, use it like any noun in a new sentence: ははが つくった ケーキは おいしい (The cake my mother made is delicious). English describes after the noun; Japanese before.",
               cap:"A sentence becomes a description when its noun moves to the end."
             },
-            "The recipe in the diagram works for almost every clause. Start with a sentence. Take out the noun you want to describe (with its particle). Put the noun at the end. What is left in front of it is the description."
+            "The method in the diagram works for almost every clause. Start with a sentence. Take out the noun you want to describe (with its particle). Put the noun at the end. What is left in front of it is the description."
           ]
         },
         {
@@ -1986,7 +1986,7 @@ ICA.addUnit({
               ex:"[駅]{えき}の前にある[店]{みせ}で[靴]{くつ}を[買]{か}いました。\nI bought shoes at the store in front of the station.\n\n[日本語]{にほんご}を[教]{おし}えている先生に[会]{あ}いました。\nI met a teacher who teaches Japanese.\n\nあの[赤]{あか}いセーターを[着]{き}ている人はだれですか。\nWho is that person wearing a red sweater?",
               label:"Clause + noun as subject, object and place"
             },
-            "This is a real-life survival skill. When you don’t know a name or a word, describe it: [髪]{かみ}を[乾]{かわ}かす[機械]{きかい} (a machine that dries hair), [昨日]{きのう}[会議]{かいぎ}に来た人 (the person who came to the meeting yesterday). Japanese speakers do this all the time, and it lets a small vocabulary go a long way.",
+            "This is a real-life survival skill. When you don’t know a name or a word, describe it: [髪]{かみ}を[乾]{かわ}かす[機械]{きかい} (a machine that dries hair), [昨日]{きのう}[会議]{かいぎ}に来た人 (the person who came to the meeting yesterday). Japanese speakers do this all the time, and it helps you say a lot with only a few words.",
             "A handful of nouns appear with clauses constantly: 人 (person), もの (thing), [所]{ところ} (place), [時]{とき} (time, when) and こと (matter, thing you do). 子どもの時 means “when I was a child”, and [学生]{がくせい}だった時 means “when I was a student”. Lessons 9 and 10 of this unit build on こと and とき."
           ]
         },
@@ -2331,7 +2331,7 @@ ICA.addUnit({
         {
           h:"～んですが… before a request",
           body:[
-            "A very useful extension is **～んですが…**, which gives background before a request or question. Then your voice trails off politely, and this invites the listener to help:",
+            "A very useful extension is **～んですが…**, which gives background before a request or question. Then you politely leave the sentence unfinished, and this invites the listener to help:",
             {
               ex:"すみません、[駅]{えき}に行きたいんですが…。\nExcuse me, I’d like to get to the station…\n\nこの[漢字]{かんじ}の[読]{よ}み[方]{かた}がわからないんですが…。\nI don’t know how to read this kanji…",
               label:"～んですが…"
@@ -2506,7 +2506,7 @@ ICA.addUnit({
           q:"Your friend Kaito looks pale. Ask him casually, “What’s wrong?” Type the last part in hiragana: 「どうした＿？」",
           answer:"の",
           accept:["の"],
-          hint2:"The casual partner of ～んですか is short.",
+          hint2:"The casual form of ～んですか is short.",
           wrongs:[
             {v:"んですか", why:"んですか is the polite form. With a close friend, you use の and let your voice rise."},
             {v:"か", why:"A bare か after a plain form sounds rough between friends, so use の: どうしたの？"},
@@ -2738,7 +2738,7 @@ ICA.addUnit({
                 ["✗ 行きますと[思]{おも}います\n✓ 行くと[思]{おも}います", "Plain form inside; politeness at the end."]
               ]
             },
-            "Plain forms before と are one of the most useful N4 skills: you will use them every time you pass on a message or share a view. If だ still slips away, say the four だ places from the picture once a day for a week."
+            "Plain forms before と are one of the most useful N4 skills: you will use them every time you pass on a message or share a view. If you still forget だ, say the four だ places from the picture once a day for a week."
           ]
         }
       ],
@@ -3006,7 +3006,7 @@ ICA.addUnit({
             "**Answers to Your turn 1.** 1 すしを食べたことがあります。 2 [富士山]{ふじさん}に[登]{のぼ}ったことがありません。 ([一度]{いちど}も[登]{のぼ}ったことがありません is stronger.) 3 [沖縄]{おきなわ}に行ったことがありますか。 4 [沖縄]{おきなわ}、行ったことある？",
             {
               list:[
-                "**At least once, up to now.** The pattern is about your life experience, not about one particular time. So it doesn’t go with words that pin down one event, such as [昨日]{きのう} or [今朝]{けさ}: ✗ [昨日]{きのう}、すしを食べたことがあります. Just say [昨日]{きのう}、すしを食べました.",
+                "**At least once, up to now.** The pattern is about your life experience, not about one particular time. So it doesn’t go with words that point to one exact time, such as [昨日]{きのう} or [今朝]{けさ}: ✗ [昨日]{きのう}、すしを食べたことがあります. Just say [昨日]{きのう}、すしを食べました.",
                 "**Something a little special.** [沖縄]{おきなわ}に行ったことがあります is a normal thing to say. ✗ パンを食べたことがあります sounds strange, because nearly everyone has eaten bread, unless the context makes it unusual.",
                 "**How many times.** Add [一度]{いちど} or [一回]{いっかい} (once), [二回]{にかい} (twice) or [何度]{なんど}も (many times): [何度]{なんど}も来たことがあります (I’ve been here many times)."
               ]
@@ -3017,7 +3017,7 @@ ICA.addUnit({
         {
           h:"Ever, yet, or sometimes?",
           body:[
-            "English “have” also covers “Have you eaten yet?”. Japanese uses もう～ましたか for that, the partner of まだ～ていません from Unit 3: もう[昼]{ひる}ご[飯]{はん}を食べましたか. If you asked [昼]{ひる}ご[飯]{はん}を食べたことがありますか, you would be asking whether the person has ever, in their whole life, eaten lunch!",
+            "English “have” also covers “Have you eaten yet?”. Japanese uses もう～ましたか for that, the question that goes with まだ～ていません from Unit 3: もう[昼]{ひる}ご[飯]{はん}を食べましたか. If you asked [昼]{ひる}ご[飯]{はん}を食べたことがありますか, you would be asking whether the person has ever, in their whole life, eaten lunch!",
             "Don’t confuse the pattern with the **non-past plain form** (dictionary form or ない-form) + ことがある, which means “there are times when…”: [朝]{あさ}ご[飯]{はん}を食べないことがあります (Sometimes I skip breakfast). Only the た-form talks about experience."
           ]
         },
@@ -3089,7 +3089,7 @@ ICA.addUnit({
             {
               list:[
                 "た-form before ことがあります, never ました;",
-                "no word like [昨日]{きのう} that pins down one event;",
+                "no word like [昨日]{きのう} that points to one exact time;",
                 "every item in the たり list takes たり, and the list ends with します."
               ]
             },
@@ -3605,7 +3605,7 @@ ICA.addUnit({
         q:"How do you say “before going to bed” in Japanese?",
         options:["[寝]{ね}る[前]{まえ}に", "[寝]{ね}た[前]{まえ}に", "[寝]{ね}ての[前]{まえ}に", "[寝]{ね}るの[前]{まえ}に"],
         answer:0,
-        reveal:"**[寝]{ね}る前に.** Before 前 (before), a verb always takes the dictionary form, even in a story about yesterday: [昨日]{きのう}、[寝]{ね}る前に[本]{ほん}を[読]{よ}みました. Its partner [後]{あと} (after) does the opposite and always takes the た-form: [寝]{ね}た後で. This lesson covers both, and compares 後で with ～てから from Unit 3."
+        reveal:"**[寝]{ね}る前に.** Before 前 (before), a verb always takes the dictionary form, even in a story about yesterday: [昨日]{きのう}、[寝]{ね}る前に[本]{ほん}を[読]{よ}みました. The word [後]{あと} (after) does the opposite and always takes the た-form: [寝]{ね}た後で. This lesson covers both, and compares 後で with ～てから from Unit 3."
       },
       goals:[
         "Say “before” with the dictionary form + [前]{まえ}に and with noun + の前に",
@@ -3655,7 +3655,7 @@ ICA.addUnit({
           h:"After: ～後で",
           body:[
             "**Answers to Your turn 1.** 1 [寝]{ね}る前に 2 [授業]{じゅぎょう}の前に 3 [二年前]{にねんまえ}に 4 日本へ来る前に (read くる)",
-            {lead:"後 (after) is the mirror image of 前, with one big difference: the verb before it takes the た-form."},
+            {lead:"後 (after) is the opposite of 前, and there’s one big difference in the grammar: the verb before it takes the た-form."},
             "Here 後 is read あと. You may know it as ご from [午後]{ごご} (afternoon), and with a length of time it is read ご too. The glossary entry is [[ato-de]].",
             {
               table:[
@@ -3989,7 +3989,7 @@ ICA.addUnit({
           h:"In conversation: plans for the evening",
           body:[
             "**Answers to Your turn 2.** 1 [熱]{ねつ}があるので、[早]{はや}く[帰]{かえ}ってもいいですか。 2 [寒]{さむ}いから、[窓]{まど}[閉]{し}めて。 3 電車が[止]{と}まったからです。 4 [危]{あぶ}ないから、だめ！",
-            "Kaito and Rodrigo are sorting out dinner in the kitchen, in casual speech. Then Cheska writes a polite message to Fumiko. Notice which reason word each one uses.",
+            "Kaito and Rodrigo are planning dinner in the kitchen, in casual speech. Then Cheska writes a polite message to Fumiko. Notice which reason word each one uses.",
             {
               ex:"かいと：ロドリゴ、[晩]{ばん}ご[飯]{はん}、何時ごろにする？\nロドリゴ：[七時]{しちじ}はどう？バイトから[帰]{かえ}った[後]{あと}で、シャワーを[浴]{あ}びたいんだ。\nかいと：いいよ。じゃあ、[作]{つく}る[前]{まえ}に、[卵]{たまご}を[買]{か}わなきゃ。\nロドリゴ：[卵]{たまご}は[冷蔵庫]{れいぞうこ}にあるよ。[昨日]{きのう}[買]{か}ったから。\nかいと：そうなんだ。ありがとう。\nKaito: Rodrigo, what time shall we have dinner?\nRodrigo: How about seven? After I get back from work, I want to take a shower.\nKaito: OK. Then before I cook, I need to buy eggs.\nRodrigo: There are eggs in the fridge. I bought some yesterday.\nKaito: Oh, really? Thanks.",
               label:"In the kitchen"
@@ -4423,7 +4423,7 @@ ICA.addUnit({
         pro:[
           "**Names.** Japanese teaching materials call the plain form of a word [普通形]{ふつうけい} and the polite form [丁寧形]{ていねいけい}. The style of a whole text or conversation is [普通体]{ふつうたい} or [丁寧体]{ていねいたい} (also called [常体]{じょうたい} and [敬体]{けいたい}). This track uses “plain form” for the word and “plain style” for the text.",
           "**Two polite negatives.** [高]{たか}くないです and 高くありません are both polite. The ありません forms are traditionally more formal; ～ないです is very common in speech (studies of conversation find it more often than ～ません, especially after adjectives) and widely accepted. The same pair exists for verbs ([食]{た}べないです and 食べません) and nouns ([学生]{がくせい}じゃないです and 学生じゃありません). In formal writing and careful speech, ～ません and ～ありません are the safe choice. All of them share the same plain form.",
-          "**だ, である and nothing.** Written plain style uses だ or, in reports and academic writing, である (学生である). Casual speech often uses neither: 学生？, きれい！, [雨]{あめ}。 In noun-modifying clauses だ changes to な or の, and before ～んです to な, while before と[思]{おも}う it stays. (In formal writing you may also see a noun or な-adjective before と[考]{かんが}える or と[思]{おも}われる without だ, as in [必要]{ひつよう}と[考]{かんが}える; in everyday Japanese, keep だ: 学生だと[思]{おも}う.) Knowing where だ appears, changes or vanishes is most of the battle at N4.",
+          "**だ, である and nothing.** Written plain style uses だ or, in reports and academic writing, である (学生である). Casual speech often uses neither: 学生？, きれい！, [雨]{あめ}。 In noun-modifying clauses だ changes to な or の, and before ～んです to な, while before と[思]{おも}う it stays. (In formal writing you may also see a noun or な-adjective before と[考]{かんが}える or と[思]{おも}われる without だ, as in [必要]{ひつよう}と[考]{かんが}える; in everyday Japanese, keep だ: 学生だと[思]{おも}う.) Knowing where だ appears, changes or vanishes is a very big part of N4.",
           "**じゃない？ as a tag.** With a rising voice, じゃない？ can be a real negative question (“Isn’t it rain?”) or a tag that offers a guess (“It’s rain, isn’t it?”). 雨じゃない？ often means “Looks like rain, doesn’t it?”. Intonation and context decide. To offer a guess about a verb or い-adjective, use ～んじゃない？: 高いんじゃない？ (I think it might be expensive, don’t you?), [来]{こ}ないんじゃない？ (Maybe they won’t come.)",
           "**Why plain forms matter so much.** Nearly every N4 and N3 pattern is built on plain forms: noun-modifying clauses, ～んです, ～と[思]{おも}う, ～でしょう, ～かもしれない, ～そうだ (hearsay), ～らしい and many more. Learners who make the four boxes automatic find the rest of N4 much easier."
         ]
@@ -4594,7 +4594,7 @@ ICA.addUnit({
           "**～という + noun.** Nouns of speech and thought, such as [話]{はなし} (story), ニュース and [意見]{いけん} (opinion), usually take という between the clause and the noun: [明日]{あした}[雨]{あめ}が[降]{ふ}るというニュース (the news that it will rain tomorrow).",
           "**Relative tense.** Tense inside a clause is often relative to the main event rather than to now. Before [前]{まえ} (before) the verb is always non-past, and before [後]{あと} (after) it is always past: [寝]{ね}る前に (before going to bed), [食]{た}べた後で (after eating), even when talking about the past. Before [時]{とき} (when), the choice depends on whether the clause’s action is complete at the time of the main event: [日本]{にほん}へ[行]{い}く時 means on the way or before going, while 日本へ行った時 means once there or after going.",
           "**が and の.** の for the doer (linguists call this the が/の alternation, ガ/ノ[交替]{こうたい}, “ga/no conversion”) is most natural in short clauses where the doer comes right before the verb or adjective. When an object with を comes between the doer and the verb, の sounds wrong to most speakers (✗ あおいさんの本を[買]{か}った[店]{みせ}), so use が: あおいさんが本を[買]{か}った[店]{みせ}. In other long clauses, too, が is clearer.",
-          "**No limit on length, but…** Clauses can nest and grow long, especially in writing. Good writers keep them manageable, and readers handle them by finding each head noun and working outwards."
+          "**No limit on length, but…** Clauses can go inside other clauses and grow long, especially in writing. Good writers keep them manageable, and readers handle them by finding each head noun and working outwards."
         ]
       },
       related:["plain-form-grammar", "i-and-na-adjectives", "particles-wa-ga", "explaining-n-desu"],
@@ -4637,11 +4637,11 @@ ICA.addUnit({
             list:[
               "**Explaining** a situation or giving a reason: [頭]{あたま}が[痛]{いた}いんです.",
               "**Asking for an explanation** of something you noticed: [旅行]{りょこう}に[行]{い}くんですか (seeing a suitcase). Why-questions usually take it: どうして～んですか.",
-              "**Background before a request**, trailing off: [駅]{えき}に行きたいんですが…, この[漢字]{かんじ}の[読]{よ}み[方]{かた}がわからないんですが….",
+              "**Background before a request**, leaving the sentence unfinished: [駅]{えき}に行きたいんですが…, この[漢字]{かんじ}の[読]{よ}み[方]{かた}がわからないんですが….",
               "**Reacting to new information:** そうなんですか (Oh, is that so?), casual そうなんだ."
             ]
           },
-          "～んですが… deserves practice of its own. It states your situation and stops, and the listener fills in the request: すみません、[財布]{さいふ}をなくしたんですが… (Excuse me, I’ve lost my wallet…). At a station, a store counter or an office, it is often the most natural way to start. If you want to finish the sentence, add a request after it: …[駅]{えき}に行きたいんですが、どう行けばいいですか uses an N4 conditional you will meet in Unit 6; until then, the trailing version works well.",
+          "～んですが… deserves practice of its own. It states your situation and stops, and the listener fills in the request: すみません、[財布]{さいふ}をなくしたんですが… (Excuse me, I’ve lost my wallet…). At a station, a store counter or an office, it is often the most natural way to start. If you want to finish the sentence, add a request after it: …[駅]{えき}に行きたいんですが、どう行けばいいですか uses an N4 conditional you will meet in Unit 6; until then, the unfinished version works well.",
           {h:"Overuse"},
           "Without a situation to connect to, ～んです sounds odd, and on every sentence it sounds like constant excuses. Why-questions with ～んですか can feel pressing in delicate moments; [何]{なに}かあったんですか is softer.",
           {h:"Comparing questions"},

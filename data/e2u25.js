@@ -39,7 +39,7 @@ ICA.addUnit({
      "In 45"
     ],
     "answer": 2,
-    "reveal": "**In 45 of the 51.** Bennett Schwartz published this comparison in 1999. But a picture in a language isn’t proof of what people feel. So other researchers went to speakers of a language with no usual name for it. You’ll read what they found in a moment."
+    "reveal": "**In 45 of the 51.** Bennett Schwartz published this comparison in 1999. But an expression in a language isn’t proof of what people feel. So other researchers went to speakers of a language with no usual name for it. You’ll read what they found in a moment."
    },
    "goals": [
     "Define psychology, and tell behavior apart from mental processes",
@@ -129,7 +129,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "What it’s good for: a lever and a wheel",
+     "h": "What it’s good for: airplane handles",
      "body": [
       "Many people think first of a couch and a therapist. That’s one room in a large house. Here’s another room.",
       "During the Second World War, pilots of the United States Army Air Forces made strange errors. Some wanted to move the wing flaps, and moved the landing wheels instead. One easy answer was careless pilots. In 1947, the psychologists Paul Fitts and Richard Jones published an analysis of 460 such errors, collected from pilots themselves. The most common kind was simple: taking one control for another.",
@@ -487,7 +487,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Many rooms, soon after",
+     "h": "Many laboratories, soon after",
      "body": [
       "Students came to Leipzig from many countries and carried the idea home. Others built on teachers elsewhere. Within about forty years, there were laboratories on several continents.",
       {
@@ -892,7 +892,7 @@ ICA.addUnit({
       "In 1935, John Ridley Stroop asked 100 students in Tennessee to name colors as fast as they could. With simple colored squares, 100 items took them about 63 seconds. Then the colors were ink, and the ink formed the *wrong* word: “red” printed in blue. Now it took about 110 seconds.",
       "This is the **[[psych-stroop-effect|Stroop effect]]**, and it has been repeated many hundreds of times. For a practiced reader, reading starts by itself. The word gets in the way, even when you want to ignore it.",
       {
-       "tip": "You don’t need colors to try it. Ask a friend to say “high” in a low voice and “low” in a high voice, in any order. Name the *voice*, not the word. Or count the digits in **4 4** and in **2 2 2**. Your answer has to push past the thing that comes first."
+       "tip": "You don’t need colors to try it. Ask a friend to say “high” in a low voice and “low” in a high voice, in any order. Name the *voice*, not the word. Or count the digits in **4 4** and in **2 2 2**. You have to hold back the answer that comes first."
       }
      ]
     },
@@ -917,7 +917,7 @@ ICA.addUnit({
         "**Too few people.** In 2022, Scott Marek and colleagues used scans from about 50,000 people. They asked how well brain differences between people go together with things like test scores. The links were small, and it took *thousands* of people to find them reliably. A typical study had about 25."
        ]
       },
-      "The third point doesn’t make all small studies useless. Studying a few people very thoroughly, many times, can teach us a lot. But a headline such as “Scientists find the brain area for kindness” needs a cool head."
+      "The third point doesn’t make all small studies useless. Studying a few people very thoroughly, many times, can teach us a lot. But a headline such as “Scientists find the brain area for kindness” should be read calmly and carefully."
      ]
     },
     {
@@ -929,7 +929,7 @@ ICA.addUnit({
        "list": [
         "**We don’t always know.** People are good at saying what they feel. They’re less good at saying *why* they did something.",
         "**We like to look good.** Most people prefer to be seen as fair, tidy and hard-working. Anonymous forms help.",
-        "**Words move.** What’s “often”? Twice a day, or twice a year? A translated question may ask something new.",
+        "**Words change meaning.** What’s “often”? Twice a day, or twice a year? A translated question may ask something new.",
         "**Scales are used in different ways.** Some people hardly ever choose the ends of a scale. In some places that’s simply good manners."
        ]
       },
@@ -937,7 +937,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Several weak lamps make a light",
+     "h": "Several tools are better than one",
      "body": [
       {
        "table": [
@@ -1159,7 +1159,7 @@ ICA.addUnit({
      "pairs": [
       [
        "Half of the people read “often” as “daily”, the others as “monthly”.",
-       "Words move",
+       "Words change meaning",
        "The word “often” means different amounts to different people."
       ],
       [
@@ -1750,7 +1750,7 @@ ICA.addUnit({
         "The **[[psych-amygdala|amygdala]]** (“almond”) helps to notice what matters, danger included."
        ]
       },
-      "The amygdala is often called “the fear center”. That’s too simple. It also reacts to good things and to new things. And in 2013, researchers reported on three people whose amygdala no longer worked on either side. One of them was known for feeling almost no fear in daily life. But when all three breathed air with a lot of carbon dioxide, under medical care, they panicked. So fear doesn’t have just one address."
+      "The amygdala is often called “the fear center”. That’s too simple. It also reacts to good things and to new things. And in 2013, researchers reported on three people whose amygdala no longer worked on either side. One of them was known for feeling almost no fear in daily life. But when all three breathed air with a lot of carbon dioxide, under medical care, they panicked. So fear doesn’t live in just one place."
      ]
     },
     {
@@ -2080,7 +2080,7 @@ ICA.addUnit({
      "There was no difference at all between any of the groups"
     ],
     "answer": 1,
-    "reveal": "**Those who *believed* that they’d received it.** It didn’t matter whether they had. The women who really got testosterone made fairer offers on average. The study appeared in 2010, and it’s a single study of one game, so we shouldn’t build a law on it. But it’s a lovely warning. The stories that we tell about a hormone can act on us too."
+    "reveal": "**Those who *believed* that they’d received it.** It didn’t matter whether they had. The women who really got testosterone made fairer offers on average. The study appeared in 2010, and it’s a single study of one game, so we shouldn’t treat it as a general rule. But it’s a lovely warning. The stories that we tell about a hormone can act on us too."
    },
    "goals": [
     "Explain what a reflex is, and why the hand moves before the pain arrives",
@@ -2206,7 +2206,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The border is soft. Adrenaline, for example, is a hormone when it comes from the adrenal glands. Its close relative noradrenaline is used in both ways.",
+      "The line between them isn’t sharp. Adrenaline, for example, is a hormone when it comes from the adrenal glands. Its close relative noradrenaline is used in both ways.",
       "They also start each other. A baby cries in the next room. The mother’s ears send nerve signals to her brain, the brain releases the hormone oxytocin into her blood, and milk may begin to flow before the baby is even in her arms. Sound, nerve, hormone, body.",
       {
        "key": "Hormones change what we do, and what we do and meet changes our hormones. The arrow goes both ways."
@@ -2224,7 +2224,7 @@ ICA.addUnit({
         "**“Women can’t think clearly at certain times of the month.”** In 2025, researchers put together about a hundred studies on the menstrual cycle and tests of thinking, such as attention, memory and spatial tasks. They found no dependable change in performance. Some people do have pain or strong changes in mood, and they deserve to be taken seriously. That’s a different claim."
        ]
       },
-      "Notice what these stories have in common. They take one chemical, one feeling and one group of people, and tie a ribbon around it."
+      "Notice what these stories have in common. They take one chemical, one feeling and one group of people, and wrap them up as one neat, simple story."
      ]
     },
     {
@@ -2470,7 +2470,7 @@ ICA.addUnit({
       "write": "Over at once… Took some minutes… So I think…"
      },
      {
-      "t": "Untie the ribbon",
+      "t": "Check a neat story",
       "how": [
        "Find one sentence that says “it’s the hormones” or calls something a “hormone of” a feeling.",
        "Ask: which hormone, which people, which study?",
@@ -2544,7 +2544,7 @@ ICA.addUnit({
       },
       "One of the largest changes was in South Korea. On average, women born there in 1896 were the fifth shortest in the world. Women born in 1996 were about 20 centimeters taller, and among the tallest third. That took only about four generations.",
       "Yet height runs in families, and everyone can see it. Studies of twins in many countries agree that genes matter a lot for how tall a person becomes.",
-      "Both facts are true. They sound as if they fight, because we ask the wrong question: *is it genes or surroundings?* The Sociology lesson *Becoming a self* showed why researchers have left that question behind. Here we look at the tool that made it famous: **the twin study**. What does it measure? And what do people wrongly read into it?"
+      "Both facts are true. They seem to disagree, because we ask the wrong question: *is it genes or surroundings?* The Sociology lesson *Becoming a self* showed why researchers have left that question behind. Here we look at the tool that made it famous: **the twin study**. What does it measure? And what do people wrongly read into it?"
      ]
     },
     {
@@ -2648,7 +2648,7 @@ ICA.addUnit({
      "h": "Reading DNA directly",
      "body": [
       "Since the 2000s, researchers can compare DNA itself. At first, many hoped to find “the gene for” depression or intelligence. They tested a few likely genes in small groups, and hundreds of papers followed.",
-      "In 2019, Richard Border’s team checked 18 of the most studied “depression genes” in very large samples. They found no clear support: these genes did no better than genes picked by chance. It was a hard lesson in small studies.",
+      "In 2019, Richard Border’s team checked 18 of the most studied “depression genes” in very large samples. They found no clear support: these genes did no better than genes picked by chance. It was a hard lesson about small studies.",
       "The large studies tell another story: many variants, each with a tiny effect. A 2022 study of education used DNA from about three million people. All the variants together explained 12 to 16% of the differences. Inside families, the link was only about half as strong. So part of it reflects the homes and places that parents and children share. Almost everyone in that study had European ancestry, and such scores work less well for others.",
       "Even identical twins aren’t perfect copies. In Iceland, researchers found an average of about five small early DNA changes that one twin had and the other didn’t. **[[psych-epigenetics|Epigenetic]]** marks, which help to switch genes on and off, can also differ between twins, and more so with age.",
       {
@@ -2932,7 +2932,7 @@ ICA.addUnit({
       "write": "The story said… I’d write…"
      },
      {
-      "t": "Two roads to one habit",
+      "t": "Two possible causes of one habit",
       "how": [
        "Choose one harmless thing that you share with someone who raised you, such as a way of laughing or a love of spicy food.",
        "Write one way in which genes could have a part in it, and one way in which the surroundings could.",
@@ -2941,7 +2941,7 @@ ICA.addUnit({
       "write": "The habit… genes could… surroundings could…"
      }
     ],
-    "proof": "One rewritten sentence about genes, and one habit with two possible roads."
+    "proof": "One rewritten sentence about genes, and one habit with two possible causes."
    },
    "read": [
     {
@@ -3053,14 +3053,14 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Two hands on the switch",
+     "h": "Two processes that work together",
      "body": [
       "Why are you tired at eleven at night, but wide awake at eleven in the morning after a bad night? In 1982, the researcher Alexander Borbély in Zurich described two processes that work together.",
       "**Process 1: [[psych-sleep-pressure|sleep pressure]].** It’s like an hourglass. From the moment you wake up, the need for sleep grows, and sleep turns the glass over again. One of the signals is a substance called **adenosine**, which builds up in the brain while you’re awake. The last lesson of this unit comes back to it, with a cup of coffee.",
-      "**Process 2: the body clock.** A tiny group of cells deep in the brain keeps a daily beat, the **[[psych-circadian-rhythm|circadian rhythm]]**. It holds you up in the evening, when the pressure is already high, and lets you go at night. So after a sleepless night, you may feel *better* at ten in the morning than at five. The pressure didn’t fall. The clock came to help.",
+      "**Process 2: the body clock.** A tiny group of cells deep in the brain keeps a daily beat, the **[[psych-circadian-rhythm|circadian rhythm]]**. It keeps you awake in the evening, when the pressure is already high, and lets you fall asleep at night. So after a sleepless night, you may feel *better* at ten in the morning than at five. The pressure didn’t fall. The clock came to help.",
       "How exact is the clock? In 1999, Charles Czeisler’s team kept 24 people in dim rooms without clocks or sunlight, on days of 20 or 28 hours. Their inner clocks went on at their own speed: about 24 hours and 11 minutes. That small extra has to be corrected every day, and **light** does it. Bright light in the evening moves the clock later. Light in the morning moves it earlier.",
       {
-       "key": "Sleepiness is pressure plus clock. Night workers and travelers feel it when the two don’t agree, and that isn’t a weak character."
+       "key": "Sleepiness is pressure plus clock. Night workers and travelers feel it when the two don’t agree, and that isn’t a sign of a weak character."
       }
      ]
     },
@@ -3100,7 +3100,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The last line is worth a second look. Many books and videos already tell the “brain wash” as a fact. It may turn out to be right in part. For now, it’s a question that laboratories are working on.",
+      "The last line is worth a second look. Many books and videos already say as a fact that sleep washes the brain. It may turn out to be right in part. For now, it’s a question that laboratories are working on.",
       "If sleep is poor for weeks and makes your days hard, or if someone notices that your breathing stops at night, talk to a doctor or nurse. For long-lasting insomnia, European guidelines from 2023 name a talking treatment, **cognitive behavioral therapy for insomnia**, as the first choice for adults. It has good evidence, and it can also be done online."
      ]
     },
@@ -3541,7 +3541,7 @@ ICA.addUnit({
       "The signals leave through the **optic nerve**. Behind the eyes, half of the nerve fibers cross over. After that, everything from the **left half of your view** goes to the right side of the brain, and the other way around. It’s about halves of the view, and not about the left and right eye.",
       "After a stop in the middle of the brain, the signals reach the visual area at the very back of the head. In the late 1950s, David Hubel and Torsten Wiesel found cells there, in cats, that answered only to an edge or a line at a certain angle. One cell “likes” a standing line, another a leaning one. Later areas put such pieces together into shapes, movement and faces. The work earned a Nobel Prize in 1981.",
       "It had a price. The animals were operated on, and in some experiments one eye of a kitten was closed for weeks or months. The results changed medicine: they helped to show why eye problems in babies should be treated early. Today, a committee has to weigh the suffering of the animals before such a study, and many people would refuse it. Both things belong to the story.",
-      "Two eyes give one more present: **depth**. Hold up a finger, and close one eye and then the other. The finger seems to jump. The brain uses this small difference to work out distance. With one eye, people use other clues, such as size, shadow and what covers what."
+      "Two eyes give one more gift: **depth**. Hold up a finger, and close one eye and then the other. The finger seems to jump. The brain uses this small difference to work out distance. With one eye, people use other clues, such as size, shadow and what covers what."
      ]
     },
     {
@@ -3631,7 +3631,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**On a night walk:** wait some minutes without a phone, and the path appears. One bright screen sets your eyes back.",
+        "**On a night walk:** wait some minutes without a phone, and the path appears. One look at a bright screen, and your eyes have to start again.",
         "**In a hearing test:** the clinic plays high and low tones separately, because each has its place in the cochlea.",
         "**On headphones:** many phones can limit the volume. It’s usually in the sound settings."
        ]
@@ -3965,7 +3965,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Taste: a small alphabet",
+     "h": "Taste: only a few basic kinds",
      "body": [
       "Your tongue, and also the roof of your mouth and your throat, have thousands of **taste buds**. Each has cells for the basic tastes: sweet, sour, salty, bitter and umami, the savory one. Whether fat is a sixth taste is still discussed. The cells are replaced every week or two, so a burned tongue recovers.",
       "Why just these? A common explanation is that each one gives useful news. Sweet means energy. Umami is a sign of protein, and salt is something the body needs. Sour can mean unripe or spoiled, and bitter can mean poison. Babies show it already: they usually like sweet and make a face at bitter.",
@@ -3974,7 +3974,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Smell: a big alphabet, and few words",
+     "h": "Smell: a huge range, and few words",
      "body": [
       "High in your nose are cells with **[[psych-olfactory-receptor|smell receptors]]**. Linda Buck and Richard Axel found the genes for them in 1991, and got a Nobel Prize in 2004. People have about 400 working kinds. A smell like coffee contains hundreds of substances. Each fits several receptors, a little like a chord on a piano. How many smells can we tell apart? Nobody knows. A famous number, a trillion, didn’t survive a second look at the mathematics.",
       "Is the human nose bad? In 2017, the researcher John McGann traced this idea to a brain scientist of the 19th century, who had no tests to support it. We’re better than dogs with some substances, and much worse with others.",
@@ -4025,7 +4025,7 @@ ICA.addUnit({
         ],
         [
          "“People have attraction smells, called pheromones, like some animals.”",
-         "Nobody has shown it convincingly for people. The perfume ad is ahead of the evidence."
+         "Nobody has shown it convincingly for people. Perfume ads claim more than the evidence shows."
         ],
         [
          "“There are five senses.”",
@@ -4373,7 +4373,7 @@ ICA.addUnit({
      "body": [
       "In 1976, Harry McGurk and John MacDonald showed people a video. The voice said “ba”. The lips in the picture said “ga”. Many people heard “da”, a sound that was in neither. With closed eyes, they heard “ba” again.",
       "It’s called the **McGurk effect**. People differ a lot: some hear it almost always, others never. Some small studies found it weaker in East Asia. A larger one, with 307 speakers of Mandarin or English, found about the same in both groups.",
-      "The everyday side of it is friendly. In a loud room, seeing a person’s face helps you to understand the words. It helps people who hear well, and it helps people with hearing loss much more. So a face toward the light is good manners.",
+      "The everyday side of it is friendly. In a loud room, seeing a person’s face helps you to understand the words. It helps people who hear well, and it helps people with hearing loss much more. So it’s polite to turn your face toward the light.",
       "The brain also hides its own work from you. Stand in front of a mirror and look at your left eye, then at your right eye, back and forth. You’ll never see your eyes move. Someone next to you sees it easily. During each jump of the eyes, the brain turns the picture down. Without this, the world would shake about three times a second."
      ]
     },
@@ -4450,7 +4450,7 @@ ICA.addUnit({
         "Signal: the same sound for both. Expected: now she has the words. Perceived: clear words, where there was a murmur before."
        ]
       },
-      "In every case the signal was weak. That’s when expectation gets the bigger vote. And in the second case, Ana did the best thing one can do: she went closer."
+      "In every case the signal was weak. That’s when expectation counts for more. And in the second case, Ana did the best thing one can do: she went closer."
      ]
     },
     {
@@ -4794,7 +4794,7 @@ ICA.addUnit({
        "alt": "Two nerve cells, side by side. Left, without caffeine: round adenosine molecules are in the cell’s receptors. The nerve cell slows down and you feel tired. Right, with caffeine: square caffeine molecules are in the receptors and the adenosine stays outside. The signal is blocked, and you feel less tired.",
        "cap": "A simple picture. Caffeine takes the place without giving the signal. Meanwhile, adenosine goes on building up."
       },
-      "The need for sleep goes on growing behind the closed door. When the caffeine is gone, the tiredness arrives. And because caffeine stays in the body for many hours, an afternoon coffee can still disturb the night. How long it stays differs a lot from person to person."
+      "The need for sleep goes on growing while the signal is blocked. When the caffeine is gone, the tiredness arrives. And because caffeine stays in the body for many hours, an afternoon coffee can still disturb the night. How long it stays differs a lot from person to person."
      ]
     },
     {
@@ -4815,7 +4815,7 @@ ICA.addUnit({
         [
          "**Nicotine**",
          "Acts like the messenger acetylcholine at some receptors",
-         "A short lift, and soon the wish for more"
+         "A short boost, and soon the wish for more"
         ],
         [
          "**Alcohol**",
@@ -4834,7 +4834,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Two of these need an extra line. **Alcohol** feels like a lift because it first quiets the brain’s brakes. It can bring sleep faster, but the second half of the night gets worse. In January 2023, the World Health Organization’s office for Europe said that no level of alcohol is safe for health. Alcohol causes at least seven kinds of cancer, and nobody has found an amount below which that risk is gone. How much risk a person accepts is a personal decision.",
+      "Two of these need an extra line. **Alcohol** can make you feel livelier because it first quiets the brain’s brakes. It can bring sleep faster, but the second half of the night gets worse. In January 2023, the World Health Organization’s office for Europe said that no level of alcohol is safe for health. Alcohol causes at least seven kinds of cancer, and nobody has found an amount below which that risk is gone. How much risk a person accepts is a personal decision.",
       "**Opioids** are important medicines, for example after an operation, and for people who are dying. The danger is that they slow breathing. If someone who may have taken something can’t be woken, or breathes slowly or strangely, it’s an emergency: call your local emergency number at once, and stay with the person. A medicine called **naloxone** can reverse the effect of opioids for a time, and in many countries, ordinary people can learn to use it."
      ]
     },
@@ -4861,7 +4861,7 @@ ICA.addUnit({
      "body": [
       "Why does somebody go on, when it no longer feels good? *Neurons: how one cell talks to the next* told you why “pleasure chemical” is a poor name for dopamine. The psychologists Kent Berridge and Terry Robinson found something more interesting. In the brain, **wanting** and **liking** can come apart. Dopamine has more to do with wanting.",
       "Their theory says that using some substances again and again can make the wanting system very sensitive. Then a certain street, a smell or a bad day is enough to start a strong pull, even after years without the substance. The liking may be long gone. The theory has a lot of support, most of all for substances such as cocaine. It’s one part of the picture, and not the whole of it.",
-      "The rest of the picture is a life. Most people who try alcohol or cannabis don’t become dependent. Nicotine holds many more: in studies from English-speaking countries, about two in three people who ever tried a cigarette became daily smokers, at least for a time. What raises the risk?",
+      "The rest of the picture is the person’s whole life. Most people who try alcohol or cannabis don’t become dependent. Nicotine makes many more people dependent: in studies from English-speaking countries, about two in three people who ever tried a cigarette became daily smokers, at least for a time. What raises the risk?",
       {
        "table": [
         [
@@ -4943,7 +4943,7 @@ ICA.addUnit({
         ],
         [
          "“With enough willpower, anyone can stop.”",
-         "Will matters, but it works in a brain that has adapted. Treatment and support raise the chances."
+         "Willpower matters, but it works in a brain that has adapted. Treatment and support raise the chances."
         ],
         [
          "“After one slip, it was all for nothing.”",
@@ -5174,7 +5174,7 @@ ICA.addUnit({
       "write": "It said… I’d write…"
      },
      {
-      "t": "A table where everyone fits",
+      "t": "A meal where everyone feels welcome",
       "how": [
        "Imagine that you invite people to a meal. Some drink alcohol, and some don’t, for reasons that you don’t know.",
        "Plan the drinks so that nobody has to explain anything.",

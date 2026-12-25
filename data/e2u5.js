@@ -275,10 +275,10 @@ ICA.addUnit({
     ]},
     {h:"Situation: a place among other places", body:[
       "The second way is a place’s [[geographic-situation|situation]]: its position in relation to other places, routes and resources. Situation is relative location used to explain why a place grew, or why it declined.",
-      "Singapore, in the hook, has a small site with few resources, but an excellent situation on a main sea route. Istanbul, in Türkiye, grew where land routes between Europe and Asia meet a sea route between the Black Sea and the Mediterranean. Panama’s cities grew beside a canal that links two oceans.",
+      "Singapore, in the opening question, has a small site with few resources, but an excellent situation on a main sea route. Istanbul, in Türkiye, grew where land routes between Europe and Asia meet a sea route between the Black Sea and the Mediterranean. Panama’s cities grew beside a canal that links two oceans.",
       "Situations change when routes change. Timbuktu, in today’s Mali, was a rich trading city for centuries. It was on routes where camel caravans carried salt, gold and books across the Sahara. From the 1400s, European ships began to trade along the West African coast. Much of the trade moved to the sea, and Timbuktu’s situation became less central. A Moroccan army also captured and looted the city in 1591.",
       {h:"Valparaíso: a port that lost its route"},
-      "Valparaíso, in Chile, shows the other side of the Panama Canal. In the 1800s, ships between the Atlantic and the Pacific had to pass the southern tip of South America. Valparaíso was a major stop on that route, and it became one of the most important ports on the Pacific coast of South America.",
+      "Valparaíso, in Chile, shows the other side of the Panama Canal story. In the 1800s, ships between the Atlantic and the Pacific had to pass the southern tip of South America. Valparaíso was a major stop on that route, and it became one of the most important ports on the Pacific coast of South America.",
       {table:[["","Before 1914","After 1914"],["Main sea route between the Atlantic and the Pacific","Around the southern tip of South America","Through the Panama Canal"],["Valparaíso’s situation","On the main route","Far from the main route"],["What happened","Merchants, banks and immigrants came, and the city grew up the hills above the harbor","Shipping and trade declined"]]},
       "Its site did not change: the same bay and the same steep hills. Its situation did. Today it is still a working port, and its historic quarter has been a UNESCO World Heritage Site since 2003.",
       {ex:"**Site of New Orleans:** low, flat, wet land, partly below sea level. Poor for building.\n**Situation of New Orleans:** near the mouth of the Mississippi River, which links much of the interior of the United States to the Gulf of Mexico. Excellent for trade.\n\n**Conclusion:** the city grew, and still matters, because its situation outweighs the problems of its site. The companion textbook uses this same example.", label:"Example: a poor site, a strong situation"},
@@ -392,11 +392,11 @@ ICA.addUnit({
     ]},
     {h:"Perceptual regions: in people’s minds", body:[
       "A [[perceptual-region|perceptual region]] exists because people believe it exists and share a name and an image of it. Its edges are not measured; they depend on who you ask. Perceptual regions are also called **vernacular** regions. “Vernacular” means “in everyday speech”.",
-      {list:["**“The Middle East”**, as in the hook. People and governments include different countries in it.","**“The Outback”** in Australia: the dry, thinly populated interior. Australians agree it exists but not where it starts.","**“The Global South”**: a name for poorer and middle-income countries. Many are in the Southern Hemisphere, but many are north of the equator."]},
+      {list:["**“The Middle East”**, as in the opening question. People and governments include different countries in it.","**“The Outback”** in Australia: the dry, thinly populated interior. Australians agree it exists but not where it starts.","**“The Global South”**: a name for poorer and middle-income countries. Many are in the Southern Hemisphere, but many are north of the equator."]},
       "Perceptual regions come from people’s [[mental-map|mental maps]]: the pictures of places that each person carries in their head. Lesson 10 looks at mental maps more closely.",
       "Many region names also carry a viewpoint. “Middle East” and “Far East” describe places by their distance from Europe. Some writers prefer “West Asia” or “Southwest Asia and North Africa”. Neither choice is simply right or wrong. Geographers note who uses each name, and why.",
       {h:"Where the name “Middle East” came from"},
-      "The name in the hook has a history. Older uses exist, but historians often trace its spread to one magazine article.",
+      "The name in the opening question has a history. Older uses exist, but historians often trace its spread to one magazine article.",
       {table:[["",""],["Who","Alfred Thayer Mahan, a US naval officer who wrote about sea power"],["When and where","In September 1902, in an article titled “The Persian Gulf and International Relations”, in the London magazine *National Review*"],["What he meant","A zone with loose borders between South Asia and West Asia, centered on the Persian Gulf. He wrote that “the Middle East, if I may adopt a term which I have not seen, will some day need its Malta, as well as its Gibraltar”: in other words, naval bases to control it."],["What happened next","Other writers and governments took up the name, and over the 1900s it came to cover more and more countries"]]},
       "So the name began as one writer’s view from the outside, about ships and empires. That is typical of perceptual regions: someone names them for a purpose, and the name spreads.",
       {h:"Your turn 1"},
@@ -474,7 +474,7 @@ ICA.addUnit({
       "Older maps drew the lines over a street map, at their true distances. In central London the stations were crowded together, and at the edges they were far apart.",
       "Beck drew the network as a diagram, based on the order of the stations and where the lines crossed, not on real distances. Lines ran only straight, at right angles or at 45°, and stations were evenly spaced.",
       "His first version, in 1931, was rejected. With encouragement from a former colleague, he kept working, and a refined version was accepted a year later. The first pocket edition came out in January 1933. 750,000 copies were printed, and passengers liked it at once.",
-      "Beck left out true distance on purpose, and the map became easier to read. Metro maps in many cities still follow his idea, as the hook described."
+      "Beck left out true distance on purpose, and the map became easier to read. Metro maps in many cities still follow his idea, as the opening question described."
     ]},
     {h:"Every map is a model", body:[
       {lead:"A map that showed everything would be as large as the world and just as confusing."},
@@ -514,7 +514,7 @@ ICA.addUnit({
       {h:"Mapping Haiti in 2010"},
       "The best-known case came after a powerful earthquake struck Haiti in 2010.",
       {list:["**The problem:** detailed maps of Port-au-Prince, the capital, were scarce, and many buildings and roads had been destroyed.","**What volunteers did:** volunteers around the world used satellite images to trace the roads, buildings and camps for displaced people into OpenStreetMap. Within three weeks, about 600 volunteers had built a base map of Haiti almost from scratch.","**Who used it:** aid organizations, among them United Nations agencies such as OCHA and UNICEF, used the map to plan help. A US search-and-rescue team loaded it onto its GPS units, and the World Bank later supported volunteer mapping missions.","**What came after:** the Humanitarian OpenStreetMap Team sent its first mission to Haiti in March 2010 and became a US nonprofit in August 2010. Today it organizes volunteer mapping for places in need."]},
-      "The Haiti map showed things the older maps left out, such as camps and blocked roads. It is a clear case of who makes a map deciding what appears on it."
+      "The Haiti map showed things the older maps left out, such as camps and blocked roads. It is a clear case of how the people who make a map decide what appears on it."
     ]},
     {h:"Where you’ll see this", body:[
       "You read map models every day, often without noticing.",
@@ -821,7 +821,7 @@ ICA.addUnit({
       "Choropleths work best with **rates or percentages**: values that don’t depend on the size of the area or the number of people. Examples: the percentage of adults who can read, deaths per 1,000 people, or average rainfall. With raw **counts**, a choropleth mainly shows where many people live.",
       {ex:"Two districts report cases of an illness.\n\n- **District A:** 50,000 people, 500 cases.\n- **District B:** 5,000 people, 200 cases.\n\n**Count map:** A has 500 cases and B has 200, so A is shaded darker.\n\n**Rate per 1,000 people:** divide the cases by the population, then multiply by 1,000.\n- A: 500 ÷ 50,000 × 1,000 = **10 per 1,000**\n- B: 200 ÷ 5,000 × 1,000 = **40 per 1,000**\n\n**Rate map:** B is shaded darker. A person in B is four times as likely to be sick.\n\nThe two maps point to opposite districts. Only the rate map answers the question “Where is the risk highest?”", label:"Example: counts or rates?"},
       {fig:"<svg viewBox='0 0 340 300'><text x='170' y='20' text-anchor='middle'>The same data, two choropleths</text><text x='85' y='46' text-anchor='middle'>Counts</text><text x='255' y='46' text-anchor='middle'>Rates per 1,000</text><rect class='d-rose' x='15' y='60' width='140' height='110' stroke-width='2'/><rect class='d-panel' x='15' y='180' width='140' height='60' stroke-width='1.5'/><text x='85' y='112' text-anchor='middle'>A: 500</text><text class='s' x='85' y='132' text-anchor='middle'>HIGH</text><text x='85' y='208' text-anchor='middle'>B: 200</text><text class='s' x='85' y='226' text-anchor='middle'>low</text><rect class='d-panel' x='185' y='60' width='140' height='110' stroke-width='1.5'/><rect class='d-rose' x='185' y='180' width='140' height='60' stroke-width='2'/><text x='255' y='112' text-anchor='middle'>A: 10</text><text class='s' x='255' y='132' text-anchor='middle'>low</text><text x='255' y='208' text-anchor='middle'>B: 40</text><text class='s' x='255' y='226' text-anchor='middle'>HIGH</text><text class='s' x='170' y='266' text-anchor='middle'>A has 50,000 people; B has 5,000.</text><text class='s' x='170' y='286' text-anchor='middle'>Shaded = high. The high district switches.</text></svg>", alt:"Two simple maps of the same two districts. On the left, shaded by counts, the large district A with 500 cases is shaded as high and the small district B with 200 cases is pale. On the right, shaded by rate per 1,000 people, A at 10 is pale and B at 40 is shaded as high. A note says A has 50,000 people and B has 5,000, so the high district switches.", cap:"Shading by counts makes the big district look worst. Shading by rates shows where the risk is highest."},
-      {warn:"A second trap: on a choropleth, large areas with few people catch the eye. A huge, empty desert district gets as much ink as a crowded city of millions. When you read an election or population choropleth, remember that land area is not the same as people."}
+      {warn:"A second trap: on a choropleth, large areas with few people catch the eye. A huge, empty desert district gets as much color as a crowded city of millions. When you read an election or population choropleth, remember that land area is not the same as people."}
     ]},
     {h:"Class breaks and colors", body:[
       "Most choropleths group values into a few **classes**, such as 0–10, 10–20 and 20–40, and give each class a color. Where the class boundaries, or **breaks**, are placed can change the picture a lot. With one set of breaks, a country can look evenly colored; with another, it can look sharply divided.",
@@ -1017,7 +1017,7 @@ ICA.addUnit({
     {h:"Two names for one rock", body:[
       {lead:"In October 2019, tourists climbed Uluru, the great rock in the center of Australia, for the last time. On October 26, 2019, the climb closed for good."},
       "For the Anangu, the Aboriginal people of the area, Uluru is a sacred place. They had long asked visitors not to climb it.",
-      "The date was chosen with care. On October 26, 1985, the Australian government had handed the title to the land back to the Anangu, who then leased it back to the national park.",
+      "The date was chosen with care. On October 26, 1985, the Australian government had given legal ownership of the land back to the Anangu, who then leased it back to the national park.",
       "The rock’s names tell the same story. In 1873, a surveyor, William Gosse, named it Ayers Rock, after Sir Henry Ayers, a leading politician of South Australia. The Anangu name, Uluru, is much older.",
       "Since 1993 the rock has had two official names, and since 2002 the Anangu name has come first: Uluru / Ayers Rock.",
       "Whose name goes on the map, and whose comes first? This lesson is about choices like these, in our heads and on paper."
@@ -1166,7 +1166,7 @@ ICA.addUnit({
     ]},
     {h:"Countries that moved the line", body:[
       "Because the line follows countries’ choices, it has moved.",
-      {list:["**Kiribati**, a country of islands that spread across both sides of 180°, had two dates inside one country. At the end of 1994, its eastern islands moved to the west side of the line: they went straight from Friday, December 30, 1994 to Sunday, January 1, 1995. Kiribati’s Line Islands now use UTC+14, among the first places on Earth to start each day.","**Samoa**, and the territory of Tokelau, moved to the west side of the line at the end of 2011. They wanted to share working days with Australia and New Zealand, their main trading partners. They skipped Friday, December 30, 2011. Their neighbor American Samoa stayed on the east side. That is why, in the hook, the two Samoas have the same clock time but different dates."]},
+      {list:["**Kiribati**, a country of islands that spread across both sides of 180°, had two dates inside one country. At the end of 1994, its eastern islands moved to the west side of the line: they went straight from Friday, December 30, 1994 to Sunday, January 1, 1995. Kiribati’s Line Islands now use UTC+14, among the first places on Earth to start each day.","**Samoa**, and the territory of Tokelau, moved to the west side of the line at the end of 2011. They wanted to share working days with Australia and New Zealand, their main trading partners. They skipped Friday, December 30, 2011. Their neighbor American Samoa stayed on the east side. That is why, in the opening question, the two Samoas have the same clock time but different dates."]},
       "These changes show again that lines on the map are human choices. Even the line that decides the date was moved by governments, for practical and economic reasons."
     ]},
     {h:"Where you’ll see this", body:[
@@ -1861,7 +1861,7 @@ ICA.addUnit({
      {t:"It chose one zone between its east and west", ok:true, why:"Governments choose their country’s time, and they’re allowed to use a half-hour offset."},
      {t:"Because India is exactly on the prime meridian", why:"India is far to the east of the prime meridian."},
      {t:"Because of daylight saving time", why:"India doesn’t use daylight saving time."}]},
-   {id:"e2u5-q65", lesson:"e2u5-l11", level:3, q:"A boat leaves Fiji (west of the date line) on Saturday and sails east across the line. One hour later, what day is it on board, by local reckoning?", options:[
+   {id:"e2u5-q65", lesson:"e2u5-l11", level:3, q:"A boat leaves Fiji (west of the date line) on Saturday and sails east across the line. One hour later, what day is it on board, by the local calendar?", options:[
      {t:"Friday", ok:true, why:"The boat crosses the line going east, so the crew subtracts a day, and Saturday becomes Friday."},
      {t:"Sunday", why:"When you cross going east, the date goes back, not forward."},
      {t:"Still Saturday, without change", why:"The boat crossed the date line, so the date has changed."},
@@ -1899,7 +1899,7 @@ ICA.addUnit({
      {t:"Change its projection to update it", why:"A new projection wouldn’t make the data any newer."}]},
    {id:"e2u5-q72", lesson:"e2u5-l12", level:3, q:"Which reading of a map uses the most ideas from this unit?", options:[
      {t:"“The map is colorful and easy to read.”", why:"This reader only looks at the map’s style."},
-     {t:"“Counts, Mercator, no date, a campaign group: I’ll check it against official rates.”", ok:true, why:"This reader checks the map type, the projection, the date, the maker and the purpose."},
+     {t:"“Counts, Mercator, no date, made by a campaign group: I’ll check it against official rates.”", ok:true, why:"This reader checks the map type, the projection, the date, the maker and the purpose."},
      {t:"“It is on a famous website, so it is right.”", why:"A famous website can still show a map with mistakes."},
      {t:"“The legend is at the bottom, the title is at the top, and the colors look professional, so it is reliable.”", why:"It isn’t important where the legend is, and professional colors don’t make a map reliable."}]}
   ]

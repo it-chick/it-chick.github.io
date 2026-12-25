@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 2,
  "title": "Planning a Course",
  "icon": "🗺️",
- "blurb": "From “I’d like to teach this” to one clear page: a goal that you can check, a proof, a short list of lessons in a sensible order, and a plan that still works when the evening doesn’t.",
+ "blurb": "From “I’d like to teach this” to one clear page: a goal that you can check, a proof, a short list of lessons in a sensible order, and a plan that still works when the evening goes wrong.",
  "goals": [
   "Write a goal that you and your learners can check",
   "Plan backward, from the goal to the proof to the lessons",
@@ -425,7 +425,7 @@ ICA.addUnit({
     {
      "h": "Big enough, small enough",
      "body": [
-      "A course needs one big goal. Each lesson needs a small one that helps to carry it. A practical rule: **one goal for a lesson, two at the most.** If a one-hour lesson has seven goals, it has a list of topics.",
+      "A course needs one big goal. Each lesson needs a small one that helps to reach it. A practical rule: **one goal for a lesson, two at the most.** If a one-hour lesson has seven goals, it doesn’t really have goals, just a list of topics.",
       "For example, here are two goals from the language volunteer:",
       {
        "list": [
@@ -442,7 +442,7 @@ ICA.addUnit({
      "h": "When a goal should stay open",
      "body": [
       "Some of the best things in a class can’t be written down in advance. What will people say after they’ve read the poem? What will the child build with the box? In 1967 the educator Elliot Eisner asked whether fixed goals help teachers or get in their way. For some activities, he wanted a second kind of goal, which leaves people free to explore.",
-      "For these, plan the *meeting* and leave the *result* free. We’ll call it an **[[teach-open-goal|open goal]]**: “Everybody listens to one song from another person’s home, and tells the group what they noticed.” You can check that it happened. You don’t say what people should feel or find.",
+      "For these, plan the *experience* and leave the *result* free. We’ll call it an **[[teach-open-goal|open goal]]**: “Everybody listens to one song from another person’s home, and tells the group what they noticed.” You can check that it happened. You don’t say what people should feel or find.",
       "There’s a second danger. What’s easiest to check isn’t always what matters. “Names ten kinds of flour” is perfectly checkable, and nobody’s bread gets better. So ask one more thing about each goal: **Who will need this, outside the class?**"
      ]
     },
@@ -487,7 +487,7 @@ ICA.addUnit({
         ],
         [
          "“Everybody nodded, so we reached it.”",
-         "Ask for the action. A nod is good manners."
+         "Ask for the action. People often nod just to be polite."
         ],
         [
          "“More goals make a richer course.”",
@@ -495,7 +495,7 @@ ICA.addUnit({
         ],
         [
          "“If I can’t measure it, I shouldn’t teach it.”",
-         "Plan the meeting, and leave the result open."
+         "Plan the experience, and leave the result open."
         ]
        ]
       },
@@ -510,7 +510,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "A goal you can check says what the learner will do, in which situation, and what’s good enough. Point it with care, because it steers attention."
+       "key": "A goal you can check says what the learner will do, in which situation, and what’s good enough. Choose it with care, because it steers attention."
       },
       {
        "h": "Key terms"
@@ -847,13 +847,13 @@ ICA.addUnit({
        ]
       },
       "The middle column isn’t useless. Words, sheets and steps can be good practice on the way. They just can’t tell you that the goal has been reached.",
-      "The last row is about an online course, where you can’t see anybody. A checklist that people use alone is weaker proof than a pair of eyes. It’s much better than counting who pressed Play."
+      "The last row is about an online course, where you can’t see anybody. A checklist that people use alone is weaker proof than a person who’s watching. It’s much better than counting who pressed Play."
      ]
     },
     {
      "h": "Box 3: only the lessons that the proof needs",
      "body": [
-      "Now put your finger on the proof and ask, **“What would someone have to be able to do, to manage this?”** Each answer is a candidate for a lesson. Think of the nurse, with new staff and half an hour between shifts.",
+      "Now look at the proof and ask, **“What would someone have to be able to do, to manage this?”** Each answer is a candidate for a lesson. Think of the nurse, with new staff and half an hour between shifts.",
       {
        "list": [
         "**Proof:** In two minutes, the new colleague hands over a practice patient. The listener can repeat the main risk and the next task.",
@@ -1102,8 +1102,8 @@ ICA.addUnit({
      "q": "Do goal, practice and proof match?",
      "buckets": [
       "All three match",
-      "The practice is off",
-      "The proof is off"
+      "The practice doesn’t match",
+      "The proof doesn’t match"
      ],
      "items": [
       {
@@ -1255,7 +1255,7 @@ ICA.addUnit({
      "h": "A folder of 140 pages",
      "body": [
       "Imagine the folder that new staff get on a hospital ward. It began with ten pages. After each problem, somebody added a page, and nobody ever took one out. Now it has 140 pages. New people carry it home, put it on a shelf, and ask a colleague.",
-      "The nurse who trains them has thirty minutes between shifts. The folder can’t be the course. Something has to go, and each page has a friend who’ll defend it."
+      "The nurse who trains them has thirty minutes between shifts. The folder can’t be the course. Something has to go, and for every page, there’s someone who wants to keep it."
      ]
     },
     {
@@ -1321,15 +1321,15 @@ ICA.addUnit({
         ]
        ]
       },
-      "Look at the last line. A course isn’t a suitcase for facts. A story, a joke, a song at the end can be the reason that people come back. Keep one or two such things, and know why they’re there."
+      "Look at the last line. A course is more than a collection of facts. A story, a joke, a song at the end can be the reason that people come back. Keep one or two such things, and know why they’re there."
      ]
     },
     {
      "h": "Cut with care",
      "body": [
       "**Never cut what keeps people safe,** or what the law asks for. Make it shorter and clearer, and practice it.",
-      "**Look at whose part you’re cutting.** The page about women in the history of a craft, the example from another country, the exercise for left-handed people: when time is short, these often go first. They look like extras only from one side of the room.",
-      "**Give the rest a place to go.** A sheet for later, a link, a second course, a box marked “ask me”. Then “not now” is a promise and not a loss. And say it aloud: “We won’t cover sourdough. Here’s a good book about it.” People are usually glad to know where the edges are."
+      "**Look at whose part you’re cutting.** The page about women in the history of a craft, the example from another country, the exercise for left-handed people: when time is short, these often go first. They look like extras only to people who don’t need them.",
+      "**Give the rest a place to go.** A sheet for later, a link, a second course, a box marked “ask me”. Then “not now” is a promise and not a loss. And say it aloud: “We won’t cover sourdough. Here’s a good book about it.” People are usually glad to know where the course stops."
      ]
     },
     {
@@ -1370,7 +1370,7 @@ ICA.addUnit({
         ],
         [
          "“I’ll keep it all, and talk faster.”",
-         "Your speed changes. Theirs doesn’t."
+         "You can talk faster, but they can’t learn faster."
         ],
         [
          "“Cutting means making it easy.”",
@@ -1380,7 +1380,7 @@ ICA.addUnit({
       },
       "**Where you’ll see this:** in a museum that shows forty objects and keeps thousands in the store, in a good set of instructions, and in a welcome email that people really read.",
       {
-       "key": "Decide what your course leaves out, on purpose. Keep what the proof and people’s safety need, add one or two things for the heart, and give the rest a place to go."
+       "key": "Decide what your course leaves out, on purpose. Keep what the proof and people’s safety need, add one or two things that people will love, and give the rest a place to go."
       },
       {
        "h": "Key terms"
@@ -1734,7 +1734,7 @@ ICA.addUnit({
        "h": "Check Your turn"
       },
       "For the message, a map might have these boxes: *say what is broken and where*, *say since when*, *ask for something politely*, *give a time when you’re at home*. The words for rooms and things are needed first by nearly all of them.",
-      "A small whole could be one line: *“The light in the kitchen is broken. Can you come on Tuesday?”* It’s a complete message that a landlord could answer. The new things are the pattern *“The … in the … is broken”* and the polite question. Days of the week should be old friends by then. If they aren’t, the lesson has three new things, and Tuesday can wait."
+      "A small whole could be one line: *“The light in the kitchen is broken. Can you come on Tuesday?”* It’s a complete message that a landlord could answer. The new things are the pattern *“The … in the … is broken”* and the polite question. Days of the week should be familiar by then. If they aren’t, the lesson has three new things, and Tuesday can wait."
      ]
     },
     {
@@ -1760,7 +1760,7 @@ ICA.addUnit({
         ],
         [
          "“They’ve seen it, so I can build on it.”",
-         "Seen isn’t the same as can. Check with a small task."
+         "Seeing something isn’t the same as being able to do it. Check with a small task."
         ]
        ]
       },
@@ -2196,7 +2196,7 @@ ICA.addUnit({
         "Write one if-then line at the bottom."
        ]
       },
-      "In some schools, teachers have to follow the guide word for word, and a visitor checks. Then the marks can stay in pencil. You’ll still know where the heart of the lesson is."
+      "In some schools, teachers have to follow the guide word for word, and a visitor checks. Then you can make your marks lightly, in pencil. You’ll still know where the heart of the lesson is."
      ]
     },
     {
@@ -2621,7 +2621,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The gears hurt. They’re the engineer’s favorite. But the proof doesn’t need them, and nobody can learn to adjust them from a five-minute page. They go on a sheet called *Maybe the next course*.",
+      "Leaving out the gears hurts. They’re the engineer’s favorite. But the proof doesn’t need them, and nobody can learn to adjust them from a five-minute page. They go on a sheet called *Maybe the next course*.",
       {
        "key": "**Write:** Must (seven at the most)… Could… Not now, and where it goes…"
       }
@@ -2684,7 +2684,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Each lesson takes about half an hour, beside the bicycle, and starts with one question about an earlier lesson. *Making It Stick* explains why such small returns help.",
+      "Each lesson takes about half an hour, beside the bicycle, and starts with one question about an earlier lesson. *Making It Stick* explains why going back a little, again and again, helps.",
       "Two things are written under the table. **“I’m an engineer and not a bicycle mechanic. A mechanic will read lessons 1 to 3 before anybody uses them.”** And: **“For electric bicycles, follow the maker’s manual, or go to a shop.”** Does your subject need such lines?",
       {
        "key": "**Write:** A row for each lesson: name, “you can…”, “you show it by…”."
@@ -2708,7 +2708,7 @@ ICA.addUnit({
        "h": "Check Your turn"
       },
       "The engineer’s first version didn’t pass. Test 1 found a proof that said “watch the video on chains”. Test 2 found that lesson 2 used the word *tube*, which nobody had explained. Test 5 brought the best surprise. The student said, “I’d open number 4 first. I never know what to say in the shop.” So lesson 4 now makes sense by itself, for people who come only for that.",
-      "If your outline has a similar scar or two, it has been tested. If it passed everything at once, ask a stricter friend."
+      "If your outline has a few changes like these, it has been tested. If it passed everything at once, ask a stricter friend."
      ]
     },
     {
@@ -3146,7 +3146,7 @@ ICA.addUnit({
      "why": "The visit still needs a plan. Only the result can stay open."
     },
     {
-     "t": "Test the visitors on ten painters and years, to be on the safe side",
+     "t": "Test the visitors on ten painters and years, just to be sure",
      "why": "Visitors who know more facts don’t have more thoughts of their own."
     }
    ]
@@ -3737,7 +3737,7 @@ ICA.addUnit({
      "why": "With an even more detailed plan, it would be harder for her to change anything."
     },
     {
-     "t": "The plan was a help for reaching the goal, and you may leave it",
+     "t": "The plan was a help for reaching the goal, and you may change it",
      "ok": true,
      "why": "Her plan should help the class to reach the goal. Finishing the plan isn’t the goal."
     },
@@ -4065,7 +4065,7 @@ ICA.addUnit({
       ]
      },
      "**In a big class,** let pairs produce something small that you can collect, such as a drawing made from spoken directions.",
-     "**Online,** give a checklist and a model, so that people can judge their own work. It’s weaker than a pair of eyes, and much stronger than counting views.",
+     "**Online,** give a checklist and a model, so that people can judge their own work. It’s weaker than someone watching, and much stronger than counting views.",
      "**Before you teach,** try the proof yourself, or ask a colleague to. If an expert needs twenty minutes, learners will need far more. If it can be done without the skill, by guessing or copying, change it now.",
      "**With a fixed exam,** treat the exam as one proof and add a small one of your own for what it leaves out."
     ],
@@ -4156,16 +4156,16 @@ ICA.addUnit({
       ]
      },
      "**A useful limit:** for a short course, try no more than seven musts. The number isn’t a finding. It just makes you choose.",
-     "**Ask somebody new.** People who learned the thing last month remember which three facts carried them, and which twenty they never used. Show them your piles.",
+     "**Ask somebody new.** People who learned the thing last month remember which three facts really helped them, and which twenty they never used. Show them your piles.",
      "**Say it aloud.** “We won’t cover sourdough. This book does.” People can then decide whether the course is for them, and nobody waits for a topic that never comes.",
      "**Use the free time for practice.** If you cut two topics and then fill the space with two others, nothing has changed."
     ],
     "pro": [
      "**Why adding wins.** In a set of experiments, Gabrielle Adams and colleagues (2021) found that people looked for additions first, and often missed solutions that removed something. A reminder that removing was allowed helped. The effect is a tendency across tasks. It doesn’t describe every person or every problem.",
      "**Depth and breadth.** Marc Schwartz and colleagues (2009) surveyed more than 8,000 US college science students. Having spent a month or more on at least one major topic in high school went together with better college grades. Covering all major topics did not. The data are correlations from one country, and grades are a narrow measure.",
-     "**Pace.** Lant Pritchett and Amanda Beatty (2015) described curricula that run ahead of pupils in low- and middle-income countries. If teaching keeps the official speed, those who fall behind gain little from further years. They showed the effect with a simulation, so it’s an argument from a model as well as from data. The point is about the match between the teaching and the learners. It isn’t an argument for low hopes.",
+     "**Pace.** Lant Pritchett and Amanda Beatty (2015) described curricula that run ahead of pupils in low- and middle-income countries. If teaching keeps the official speed, those who fall behind gain little from further years. They showed the effect with a simulation, so it’s an argument from a model as well as from data. The point is about the match between the teaching and the learners. It isn’t an argument for expecting less from them.",
      "**Reform is hard.** Slimmer curricula have been tried in many places, and they stay controversial. Who loses hours, which history is dropped, whether books and training arrive in time: these questions decide a lot. A trial of the first pilot year in the Philippines, in 70 schools, found large gains in Grade 2 and mixed ones in Grades 5 and 8. It also found late materials and too little training.",
-     "**Cutting is a choice about voices.** What a course leaves out tells people what counts as knowledge. Let somebody from another background look at your “not now” pile before you close it."
+     "**Cutting is a choice about whose voices are heard.** What a course leaves out tells people what counts as knowledge. Let somebody from another background look at your “not now” pile before you close it."
     ]
    },
    "related": [
@@ -4339,7 +4339,7 @@ ICA.addUnit({
      "**Planning and experience.** Hilda Borko and Carol Livingston (1989) compared three student teachers of mathematics with the three experienced teachers they worked beside. The authors explain the differences by the richer knowledge that experienced teachers carry in their heads. With six people, the study shows a pattern worth looking for, not a law.",
      "**Guides at scale.** Benjamin Piper and colleagues (2018) reviewed teachers’ guides from 19 projects in 13 countries. Programs with guides showed gains of about half a school year. Highly scripted guides were somewhat less effective than simplified ones. In observed lessons in four African countries, teachers changed the plans, and many changes reduced group work. The programs differed in more than their guides, so the comparison between types is suggestive.",
      "**Expected answers.** Toshiakira Fujii (2016) describes how teachers at three Japanese schools plan a lesson together, with great care for the task and the flow of the lesson. Asking which answers may come is a useful way to begin. It’s one tradition among many, and it rests on time that schools set aside. Without that time, a copy of the form alone won’t bring much.",
-     "**Two uses that pull apart.** Plans are also written for inspectors. Such a plan shows that the work was done, and it’s often long. Keep your own page separate, if you can. The one that you teach from has to be readable at a glance.",
+     "**Two uses that don’t fit together well.** Plans are also written for inspectors. Such a plan shows that the work was done, and it’s often long. Keep your own page separate, if you can. The one that you teach from has to be readable at a glance.",
      "**The debate.** Supporters of detailed guides point to teachers with little training, many classes and no paid preparation. Critics fear that scripts turn teachers into readers. Most of the practical question is how much to fix, for whom, and with what support."
     ]
    },
@@ -4376,7 +4376,7 @@ ICA.addUnit({
   {
    "id": "teach-open-goal",
    "term": "Open goal",
-   "def": "A plan for a rich meeting with something, such as a poem or a walk, where the result is left free. Elliot Eisner called it an expressive objective.",
+   "def": "A plan for a rich experience with something, such as a poem or a walk, where the result is left free. Elliot Eisner called it an expressive objective.",
    "codex": "teach-checkable-goal"
   },
   {

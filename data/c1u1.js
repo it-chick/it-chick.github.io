@@ -385,7 +385,7 @@ ICA.addUnit({
        ]
       ]
      },
-     "Two patterns are warning signs. If all your reasons are in the first group, you’re blaming yourself for the weather. If all of them are in the last, you’ve stopped looking.",
+     "Two patterns are warning signs. If all your reasons are in the first group, you’re blaming yourself for things that you can’t control. If all of them are in the last, you’ve stopped looking.",
      "**Ask before you repair.** “Tell me exactly what you did at home” brings more than “Was it clear?” People can describe what they did. They often can’t say what confused them.",
      "**Look for the missing part that isn’t a course.** New staff may know the right way to lift a patient, while the lifting aid is locked away. A second course won’t open the cupboard. This happens often at work, where a course is easier to order than a change.",
      "**Good results need the same care.** A group may do well because of you, because of who signed up, or because the task was easier this year. Ask: what else was different?",
@@ -604,7 +604,7 @@ ICA.addUnit({
      "**Collect common wrong ideas.** For each topic, write the wrong answer that you expect, and the reason why it makes sense. Someone who believes that a hotter place always makes bread rise faster isn’t careless. They’ve taken a true thing too far. Start your explanation there.",
      "**Keep it private.** Never read out results. Collect only what you’ll use, and throw it away when you’re done. Leave out questions about papers, religion, illness and money.",
      "**Don’t turn a start into a label.** The result shows where somebody is today, in this task. Check again after some weeks.",
-     "**Leave time to read the answers.** Ten minutes of tries and no minute to look at them is only a ceremony."
+     "**Leave time to read the answers.** Ten minutes of tries and no minute to look at them is only for show."
     ],
     "pro": [
      "**Level and gain are different questions.** Simonsmeier and colleagues (2022) combined almost 8,800 results from earlier studies. Knowledge before and after learning was strongly linked: people who knew more at the start usually knew more at the end. The link between the starting point and the size of the *gain* was close to zero on average. The results spread widely, so prior knowledge can help, hinder or make no difference. Which one happens depends on the task, the teaching and how well the knowledge fits.",
@@ -763,12 +763,12 @@ ICA.addUnit({
     ],
     "builder": [
      "**Describe before you judge.** Write down what people do and say, and for how long. Leave out words such as *strict*, *modern*, *lazy* and *afraid*. They’re guesses.",
-     "**Look for the hidden parts.** Every method leans on things that nobody mentions.",
+     "**Look for the hidden parts.** Every method depends on things that nobody mentions.",
      {
       "table": [
        [
         "You see",
-        "It may lean on"
+        "It may depend on"
        ],
        [
         "Pairs who talk for an hour",
@@ -1089,7 +1089,7 @@ ICA.addUnit({
    "id": "c1u1-q08",
    "lesson": "c1u1-l2",
    "level": 1,
-   "q": "What did Freire mean by the picture of a bank?",
+   "q": "What did Freire mean by his comparison with a bank?",
    "options": [
     {
      "t": "Lessons about money for adults",
@@ -1629,7 +1629,7 @@ ICA.addUnit({
      "why": "Some customs work well in other places. You need to ask what they’re for and what they need."
     },
     {
-     "t": "Two things in one place aren’t cause and effect",
+     "t": "Two things in one place don’t prove cause and effect",
      "ok": true,
      "why": "The country has clean schools and good results, but many other things there could explain the results."
     }
@@ -1764,7 +1764,7 @@ ICA.addUnit({
       {
        "list": [
         "**It can’t pour knowledge in.** People connect new things to what they already know, so ten people leave the same class with ten slightly different ideas.",
-        "**It can’t finish in one go.** Much of what people can do on Saturday is gone by Wednesday unless they use it. The lessons in *Making It Stick* explain why.",
+        "**It can’t do the whole job in one session.** Much of what people can do on Saturday is gone by Wednesday unless they use it. The lessons in *Making It Stick* explain why.",
         "**It can’t fix everything around it.** Hunger, fear, night shifts and missing glasses need other help.",
         "**It can’t promise.** You can say what the course contains and what people will practice. You can’t say what each person’s life will look like afterward."
        ]
@@ -1835,7 +1835,7 @@ ICA.addUnit({
        "list": [
         "**At work:** a safety course is over, and the machine still has no guard. The missing part isn’t a course.",
         "**At home:** a teenager can’t do the homework at ten at night. The missing part may be sleep.",
-        "**In an ad:** “Speak fluently in 30 days, guaranteed.” Nobody who teaches can sign that."
+        "**In an ad:** “Speak fluently in 30 days, guaranteed.” No teacher can honestly promise that."
        ]
       },
       {
@@ -2155,7 +2155,7 @@ ICA.addUnit({
      "body": [
       "In 1963, about 300 working people in the small town of Angicos, in northeastern Brazil, came together to learn to read. The course became famous as the “forty hours of Angicos”. The method came from **Paulo Freire** (1921–1997).",
       "Freire’s team didn’t begin with the alphabet. They began by listening. Which words matter here? *Wages* was one of them. Fewer than twenty words were enough. A picture started a conversation. Then came the word, cut into syllables, and from the syllables people built new words. The group was called a **[[teach-culture-circle|culture circle]]**, and the teacher was called a coordinator.",
-      "He used a sharp picture for the opposite kind of teaching: a **bank**. The teacher pays knowledge in, and the students are the empty account. Adults, he argued, come with a life full of knowledge.",
+      "He made a strong comparison to describe the opposite kind of teaching: a **bank**. The teacher pays knowledge in, and the students are the empty account. Adults, he argued, come with a life full of knowledge.",
       "Reading was also power. Politicians hoped that new readers would become new voters. After the military took over in 1964, people from the reading campaigns were persecuted, and had to leave the country. How well people could read after the forty hours is hard to check today, because the famous numbers come from Freire himself. The idea has traveled around the world."
      ]
     },
@@ -2604,7 +2604,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "A low start isn’t a low ceiling",
+     "h": "A low start doesn’t mean a low limit",
      "body": [
       "What people already know is called **[[teach-prior-knowledge|prior knowledge]]**. In 2022, Bianca Simonsmeier and her colleagues published a review that combined almost 8,800 results about it. Two findings belong together:",
       {
@@ -2645,8 +2645,8 @@ ICA.addUnit({
         ]
        ]
       },
-      "Who decides what people need? Often somebody else: a boss, a school, a law, you. That’s fine, as long as you check it with the people themselves. A course can be needed and unwanted. Fire safety is a classic.",
-      "What people want isn’t decoration. It tells you which example to begin with. If they came because of flat tires, begin the safety check with a soft tire. Look at the brakes while you’re down there, and say in which lesson the repair will come.",
+      "Who decides what people need? Often somebody else: a boss, a school, a law, you. That’s fine, as long as you check it with the people themselves. A course can be needed and unwanted. Fire safety is a classic example.",
+      "What people want isn’t just a nice extra. It tells you which example to begin with. If they came because of flat tires, begin the safety check with a soft tire. Look at the brakes while you’re down there, and say in which lesson the repair will come.",
       "Sometimes wants and needs pull in different directions. Then say so: “You’ve asked for conversation, and the exam has a writing part. Shall we do one evening of each?”"
      ]
     },
@@ -2698,7 +2698,7 @@ ICA.addUnit({
        "h": "Check Your turn"
       },
       {
-       "ex": "1. Everyone gets the same half page of notes on a patient who doesn’t exist, and marks the three things that the next shift must hear. 2. “What was the hardest thing about handovers where you worked or trained before?” And on a card: “Is there anything that would help you take part? You don’t need to give a reason.” 3. “A good handover says everything.” It’s logical, and it buries the one thing that’s urgent.",
+       "ex": "1. Everyone gets the same half page of notes on a patient who doesn’t exist, and marks the three things that the next shift must hear. 2. “What was the hardest thing about handovers where you worked or trained before?” And on a card: “Is there anything that would help you take part? You don’t need to give a reason.” 3. “A good handover says everything.” It’s logical, and it hides the one thing that’s urgent.",
        "label": "One way to do it"
       },
       "Look at your first line. Will the five answers look *different*? If everyone would write the same thing, the check won’t tell you anything. And did you leave some of the fifteen minutes to read them?"
@@ -3064,7 +3064,7 @@ ICA.addUnit({
         "In many countries, whole classes or schools are sorted by level for years. That’s a bigger and more disputed step, with a risk of lasting labels. See the lesson *Education: what schools teach and how they sort*."
        ]
       },
-      "Put together, they suggest that the grouping isn’t the helpful part. **What helps is teaching that fits afterward.** If every group gets the same page, you’ve only moved the chairs.",
+      "Put together, they suggest that the grouping isn’t the helpful part. **What helps is teaching that fits afterward.** If every group gets the same page, you’ve only changed where people sit.",
       {
        "fig": "<svg viewBox=\"0 0 340 322\"><text x=\"8\" y=\"20\">First half hour: reading a timetable</text><rect class=\"d-ink\" x=\"8\" y=\"34\" width=\"104\" height=\"62\" rx=\"10\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-rose\" cx=\"29\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"29\" y=\"69.5\" text-anchor=\"middle\">A</text><circle class=\"d-rose\" cx=\"60\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"60\" y=\"69.5\" text-anchor=\"middle\">B</text><circle class=\"d-rose\" cx=\"91\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"91\" y=\"69.5\" text-anchor=\"middle\">C</text><rect class=\"d-ink\" x=\"118\" y=\"34\" width=\"104\" height=\"62\" rx=\"10\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-gold\" cx=\"139\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"139\" y=\"69.5\" text-anchor=\"middle\">D</text><circle class=\"d-gold\" cx=\"170\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"170\" y=\"69.5\" text-anchor=\"middle\">E</text><circle class=\"d-gold\" cx=\"201\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"201\" y=\"69.5\" text-anchor=\"middle\">F</text><rect class=\"d-ink\" x=\"228\" y=\"34\" width=\"104\" height=\"62\" rx=\"10\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-sage\" cx=\"264.5\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"264.5\" y=\"69.5\" text-anchor=\"middle\">G</text><circle class=\"d-sage\" cx=\"295.5\" cy=\"65\" r=\"13\" stroke-width=\"2\"/><text x=\"295.5\" y=\"69.5\" text-anchor=\"middle\">H</text><text class=\"s\" x=\"60\" y=\"114\" text-anchor=\"middle\">Reading</text><text class=\"s\" x=\"60\" y=\"130\" text-anchor=\"middle\">numbers</text><text class=\"s\" x=\"170\" y=\"114\" text-anchor=\"middle\">Finding one</text><text class=\"s\" x=\"170\" y=\"130\" text-anchor=\"middle\">bus</text><text class=\"s\" x=\"280\" y=\"114\" text-anchor=\"middle\">Planning a</text><text class=\"s\" x=\"280\" y=\"130\" text-anchor=\"middle\">whole trip</text><path class=\"d-soft\" d=\"M8 150H332\" stroke-width=\"1.5\" stroke-dasharray=\"4 5\"/><text x=\"8\" y=\"180\">Second half hour: talking about food</text><rect class=\"d-ink\" x=\"8\" y=\"194\" width=\"104\" height=\"62\" rx=\"10\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-rose\" cx=\"29\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"29\" y=\"229.5\" text-anchor=\"middle\">A</text><circle class=\"d-gold\" cx=\"60\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"60\" y=\"229.5\" text-anchor=\"middle\">D</text><circle class=\"d-sage\" cx=\"91\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"91\" y=\"229.5\" text-anchor=\"middle\">G</text><rect class=\"d-ink\" x=\"118\" y=\"194\" width=\"104\" height=\"62\" rx=\"10\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-rose\" cx=\"139\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"139\" y=\"229.5\" text-anchor=\"middle\">B</text><circle class=\"d-gold\" cx=\"170\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"170\" y=\"229.5\" text-anchor=\"middle\">E</text><circle class=\"d-sage\" cx=\"201\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"201\" y=\"229.5\" text-anchor=\"middle\">H</text><rect class=\"d-ink\" x=\"228\" y=\"194\" width=\"104\" height=\"62\" rx=\"10\" stroke-width=\"1.5\" fill=\"none\"/><circle class=\"d-rose\" cx=\"264.5\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"264.5\" y=\"229.5\" text-anchor=\"middle\">C</text><circle class=\"d-gold\" cx=\"295.5\" cy=\"225\" r=\"13\" stroke-width=\"2\"/><text x=\"295.5\" y=\"229.5\" text-anchor=\"middle\">F</text><text class=\"s\" x=\"170\" y=\"276\" text-anchor=\"middle\">Mixed on purpose: A can hardly</text><text class=\"s\" x=\"170\" y=\"292\" text-anchor=\"middle\">write, but tells the best stories.</text><text class=\"s\" x=\"170\" y=\"314\" text-anchor=\"middle\">Same people, same evening.</text></svg>",
        "alt": "The same eight people, A to H, in two half hours. In the first, they read a timetable in three groups by what each person needs now: A, B and C read numbers, D, E and F find one bus, G and H plan a whole trip. In the second, they talk about food in mixed groups: A, D and G; B, E and H; C and F.",
@@ -3561,7 +3561,7 @@ ICA.addUnit({
      "body": [
       "In 2016, UNESCO, the education organization of the United Nations, passed on an estimate: as many as four in ten people in the world don’t get teaching in a language that they speak or understand. Think back to the English textbooks in Kenya. The [[we-language-of-instruction|language of instruction]] is a door, and it can be shut.",
       "It has been shut on purpose, too. For more than 150 years, from 1831 on, churches and later the government ran residential schools for Indigenous children in Canada. More than 150,000 First Nations, Inuit and Métis children were sent there. They were separated from their families, and harshly punished for speaking their own languages. Thousands were abused, and thousands are known to have died. The country’s Truth and Reconciliation Commission, which finished its work in 2015, called it *cultural genocide*. Schools in other countries and colonies have punished children for their language as well.",
-      "Nobody who teaches has to repeat that in small ways. In the language volunteer’s group, people may explain a task to each other in any language they share. They may take notes in it, and think in it. The new language grows beside the old one. It doesn’t need the other to be quiet."
+      "No teacher has to repeat that in small ways. In the language volunteer’s group, people may explain a task to each other in any language they share. They may take notes in it, and think in it. The new language grows beside the old one. It doesn’t need the other to be quiet."
      ]
     },
     {

@@ -66,14 +66,14 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
    "Now write a correct list from the notes. Use three headings: **Decisions**, **Actions** and **Open questions**. In each open question, say what is missing.",
    {h:"Check Your turn 2"},
    {ex:"**Decision**\n• No glass jars from Monday, October 19.\n\n**Actions**\n• Kofi: flyers to the printer by Monday, October 12.\n• Priya: September numbers to me by Tuesday, October 20.\n• Me: funding report by Friday, October 30.\n• Priya and Selma: at the door on Saturday, October 17.\n\n**Open questions**\n• Van: Ben, can you ring the garage before Friday, October 9?\n• Third person at the door on October 17: who will ask Daniel?\n• Leaflet in Spanish and Arabic: who could do this?\n• Thursday evenings: not agreed. We need staff. We talk again in November.\n\nPlease reply by Thursday if I have something wrong.", label:"Model list"},
-   "The open questions are now the most useful part. They show where work could stop. The last line matters too: the people named in the list check their own promises.",
+   "The open questions are now the most useful part. They show where the work could get stuck. The last line matters too: the people named in the list check their own promises.",
    {h:"A better request"},
    "You can ask for that shape from the start.",
    {ex:"Use only the notes below. Make three lists: decisions, actions, open questions.\nAn action needs a person who agreed, a task and a date. If one is missing, put the line under open questions and say what is missing.\nKeep words such as “might” and “maybe.” After each item, write the number of the line it comes from.\nAt the end, list any line you didn’t use.", label:"The request, second version"},
    "The line numbers make checking fast. They don’t replace it, because a tool can print a wrong number too. See {{grounded-answers}} for more on working from your own text."]},
   {h:"When the tool also listens", body:[
    "An [[ai-note-taker|AI note-taker]] adds an earlier step: speech becomes text. New errors can enter there.",
-   "One study, presented at a research conference in 2024, tested a well-known speech tool on 13,140 short recordings. About 1.4% of the transcripts contained phrases that nobody had said. Of those, 38% included something harmful, such as invented violence or a false claim about a person. Longer silences went with more invented text. Some speakers had aphasia, a language disorder, and their recordings had slightly more of these errors.",
+   "One study, presented at a research conference in 2024, tested a well-known speech tool on 13,140 short recordings. About 1.4% of the transcripts contained phrases that nobody had said. Of those, 38% included something harmful, such as invented violence or a false claim about a person. Recordings with longer silences had more invented text. Some speakers had aphasia, a language disorder, and their recordings had slightly more of these errors.",
    "When the researchers tried the problem recordings again in December 2023, most of the invented phrases were gone. So tools improve, and the numbers here are already old. The habit stays useful: **for anything important, listen to that part of the recording, or ask the person.**",
    {h:"Agreement comes first"},
    {list:["**Say it in the invitation,** and again at the start: which tool, what it keeps, who gets the notes.","**Offer a real choice.** “We can also take notes by hand” must be a true sentence.","**Check who is in the room,** including names that look like software.","**Turn off automatic emails.** Read the summary first, then send it to the right people.","**Don’t use one at all** when people talk about health, a complaint or someone’s job, unless your workplace has approved it for that."]},
@@ -217,7 +217,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
    {h:"Check Your turn 2"},
    {ex:"Let’s buy from Supplier B, for 1,285 with installation. Its machine is the quietest, it can be here in three days, and it has two years of warranty. It costs 113.50 more than the one from Supplier A, which would also have been a good choice.", label:"Model for B"},
    {ex:"Let’s buy from Supplier A, for 1,171.50 in total. The machine meets all three of our conditions and leaves us some money for new tools. The warranty is only one year, so we take that risk ourselves.", label:"Model for A"},
-   "Both are good decisions. A table can show the difference between two options. It can’t say what a year of warranty is worth to you. The third sentence keeps you honest, because it names what the choice costs."]},
+   "Both are good decisions. A table can show the difference between two options. It can’t say what a year of warranty is worth to you. The third sentence helps you stay honest, because it names what the choice costs."]},
   {h:"Where you’ll see this, mistakes and key words", body:[
    {table:[["Everyday choice","What the headline often leaves out"],
     ["Phone plan","The price after the first months"],
@@ -252,7 +252,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
    {t:"Ask a third time, and take the winner of three", why:"The tool’s answer depends on the order, so asking more often doesn’t tell you what matters to you."}]},
   {id:"t5u5-l2-x5", after:6, type:"mcq", q:"Which request keeps the decision with you?", options:[
    {t:"“Read these four offers and choose the best one for a small school.”", why:"Here the tool picks the criteria and the winner, and you can’t see why."},
-   {t:"“Put these four offers in a table. Write ‘not stated’ where an offer is silent.”", ok:true, why:"The tool puts the facts in order and shows you what’s missing. You’re the one who judges the offers."},
+   {t:"“Put these four offers in a table. Write ‘not stated’ where an offer doesn’t say.”", ok:true, why:"The tool puts the facts in order and shows you what’s missing. You’re the one who judges the offers."},
    {t:"“Rank these four offers from 1 to 4 and give each one a score.”", why:"A score looks exact, but you can’t see what the tool based it on."},
    {t:"“Tell me which offer most schools would take.”", why:"The tool has no data about what most schools take, and your school may need something different."}]},
   {id:"t5u5-l2-x6", after:6, type:"order", q:"Put the steps of a fair comparison in order.", items:[
@@ -324,7 +324,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
     ["Knitting group","The door is locked: the room closes at 5 p.m. on Wednesdays","3"],
     ["Theater group","It has two problems. With the stage, only 25 people fit, and it has 33. The deadline for July was May 15","5 and 2"]]},
    "The missing rule is number 7, about children under 12. It protects children, so it belongs in any version.",
-   "The other two lines have problems as well. “No hot food” leaves out written permission. The last line is now too hard: the notice says **twice in one year**, and not when the library itself closes the room. So an exception that is lost can make a rule softer or stricter than it is."]},
+   "The other two lines have problems as well. “No hot food” leaves out written permission. The last line is now too strict: the notice says **twice in one year**, and not when the library itself closes the room. So an exception that is lost can make a rule softer or stricter than it is."]},
   {h:"The exceptions test", body:[
    {fig:"<svg viewBox='0 0 340 356'><defs><marker id='u5l3a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0 L10 5 L0 10z'/></marker></defs><rect class='d-lup' x='20' y='8' width='300' height='46' rx='8' stroke-width='2'/><text x='170' y='28' text-anchor='middle'>1 Mark every signal word</text><text class='s' x='170' y='45' text-anchor='middle'>unless, except, only, up to, by, within</text><path class='d-ink' d='M170 54 V72' stroke-width='2' fill='none' marker-end='url(#u5l3a)'/><rect class='d-lup' x='20' y='74' width='300' height='46' rx='8' stroke-width='2'/><text x='170' y='94' text-anchor='middle'>2 Find each one in the summary</text><text class='s' x='170' y='111' text-anchor='middle'>Is it there? Does it mean the same?</text><path class='d-ink' d='M170 120 V138' stroke-width='2' fill='none' marker-end='url(#u5l3a)'/><rect class='d-gold' x='20' y='140' width='300' height='62' rx='8' stroke-width='2'/><text x='170' y='160' text-anchor='middle'>3 If it’s missing, ask:</text><text class='s' x='170' y='178' text-anchor='middle'>Without it, could a reader lose money,</text><text class='s' x='170' y='194' text-anchor='middle'>a right, a place or their safety?</text><path class='d-ink' d='M90 202 V240' stroke-width='2' fill='none' marker-end='url(#u5l3a)'/><path class='d-ink' d='M250 202 V240' stroke-width='2' fill='none' marker-end='url(#u5l3a)'/><text class='s' x='100' y='226'>yes</text><text class='s' x='260' y='226'>no</text><rect class='d-rose' x='20' y='242' width='144' height='44' rx='8' stroke-width='2'/><text x='92' y='261' text-anchor='middle'>Put it in, next</text><text x='92' y='278' text-anchor='middle'>to its rule</text><rect class='d-sage' x='176' y='242' width='144' height='44' rx='8' stroke-width='2'/><text x='248' y='261' text-anchor='middle'>Leave it out, and</text><text x='248' y='278' text-anchor='middle'>say there is more</text><path class='d-ink' d='M92 286 V306' stroke-width='2' fill='none' marker-end='url(#u5l3a)'/><path class='d-ink' d='M248 286 V306' stroke-width='2' fill='none' marker-end='url(#u5l3a)'/><rect class='d-panel' x='20' y='308' width='300' height='38' rx='8' stroke-width='2'/><text x='170' y='332' text-anchor='middle'>4 Link to the full rules</text></svg>",
     alt:"Four steps. One: mark every signal word in the original. Two: find each one in the summary and check that it means the same. Three: if it is missing, ask whether a reader could lose money, a right, a place or their safety without it. If yes, put it in next to its rule. If no, leave it out and say there is more. Four: link to the full rules.",
@@ -420,7 +420,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
    "Researchers at three US universities, Cornell, Lehigh and Stanford, tested suggested replies in online chats. They published two experiments in 2023, with 219 and 291 pairs of people.",
    {table:[["Finding","In plain words"],
     ["People with suggestions sent about 10% more messages per minute","Suggestions save time"],
-    ["Positive suggestions led to more positive chats than negative ones did","The style of the tool enters your style"],
+    ["Positive suggestions led to more positive chats than negative ones did","The tool’s style becomes part of your style"],
     ["Partners who really used suggestions were rated as more cooperative and friendly","The help can work"],
     ["Partners who were **suspected** of using them were rated lower","Readers judge what they believe"]]},
    "Know the limits. The people were paid online workers who talked to strangers about one topic from their work. The result about suspicion is a link, not proof of a cause. We don’t know how it works between a teacher and a parent who have met many times.",
@@ -459,8 +459,8 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
     ["“Is the request clear in the first three lines?”","An apology for hurting someone"],
     ["“Give me two shorter versions of this paragraph.”","News that someone will lose a job"],
     ["“List questions the reader may ask.”","Anything with details that the person told you in confidence"]]},
-   "For the right side, ask a person you trust to read your draft. A short, plain message with one clumsy sentence is better than a perfect one that nobody wrote. {{tone-in-messages}} can help you check the tone.",
-   "If you use a tool for the left side, first take out names and private details ({{redacting-for-ai}}). “A student,” “the class” and “amount” are enough."]},
+   "For the jobs in the right column, ask a person you trust to read your draft. A short, plain message with one clumsy sentence is better than a perfect one that nobody wrote. {{tone-in-messages}} can help you check the tone.",
+   "If you use a tool for the jobs in the left column, first take out names and private details ({{redacting-for-ai}}). “A student,” “the class” and “amount” are enough."]},
   {h:"Where you’ll see this, mistakes and key words", body:[
    {list:["**Suggested replies** under a message on your phone. “No problem!” may be wrong if there is a problem.","**“Help me write” buttons** in email. They often begin with a hope that the email finds you well.","**Customer service replies** that repeat your complaint in kind words and don’t answer it. Now you know what is missing: a decision, a fact or a date."]},
    {table:[["Mistake","Better"],
@@ -567,7 +567,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
   {h:"Three tests for any formula", body:[
    {fig:"<svg viewBox='0 0 340 338'><defs><marker id='u5l5a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path class='d-inkf' d='M0 0 L10 5 L0 10z'/></marker></defs><rect class='d-panel' x='20' y='8' width='300' height='34' rx='8' stroke-width='2'/><text x='170' y='30' text-anchor='middle'>A formula, from anyone</text><path class='d-ink' d='M170 42 V60' stroke-width='2' fill='none' marker-end='url(#u5l5a)'/><rect class='d-lup' x='20' y='62' width='300' height='62' rx='8' stroke-width='2'/><text x='170' y='83' text-anchor='middle'>1 Known answers</text><text class='s' x='170' y='100' text-anchor='middle'>Work out a normal row, an unusual row</text><text class='s' x='170' y='116' text-anchor='middle'>and a zero by hand. Do they match?</text><path class='d-ink' d='M170 124 V142' stroke-width='2' fill='none' marker-end='url(#u5l5a)'/><rect class='d-lup' x='20' y='144' width='300' height='62' rx='8' stroke-width='2'/><text x='170' y='165' text-anchor='middle'>2 The last row</text><text class='s' x='170' y='182' text-anchor='middle'>Copy down, then open the last cell.</text><text class='s' x='170' y='198' text-anchor='middle'>Does it point at the right cells?</text><path class='d-ink' d='M170 206 V224' stroke-width='2' fill='none' marker-end='url(#u5l5a)'/><rect class='d-lup' x='20' y='226' width='300' height='62' rx='8' stroke-width='2'/><text x='170' y='247' text-anchor='middle'>3 The total, a second way</text><text class='s' x='170' y='264' text-anchor='middle'>Is it possible? Does it match a rough</text><text class='s' x='170' y='280' text-anchor='middle'>sum, a receipt or last month?</text><path class='d-ink' d='M170 288 V304' stroke-width='2' fill='none' marker-end='url(#u5l5a)'/><rect class='d-sage' x='70' y='306' width='200' height='26' rx='8' stroke-width='2'/><text x='170' y='324' text-anchor='middle'>Now you can use it</text></svg>",
     alt:"Three tests, one after another. One, known answers: work out a normal row, an unusual row and a zero by hand and compare. Two, the last row: copy down and open the last cell to see if it points at the right cells. Three, the total a second way: compare it with a rough sum, a receipt or last month. Then you can use the formula.",
-    cap:"The unusual row does most of the work. Choose one that touches the rule’s limit."},
+    cap:"The unusual row is the most useful test. Choose one that touches the rule’s limit."},
    "An assistant can also do the opposite job: explain a formula that someone else wrote years ago. Give it the formula and the column headings, not the data, and ask what each part does. Then test the explanation. Change one input, and see if the result moves in the way it described.",
    "A total can fool you too. Suppose the sum at the bottom is `=SUM(C2:C5)`. It leaves out Daniel in row 6, and it still gives a tidy number: 45, not 65. The number raises no error message. {{spreadsheet-errors}} covers the errors that a spreadsheet does announce."]},
   {h:"Your turn 2: repair it in the Formula Lab", body:[
@@ -591,7 +591,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
     ["“All equipment” is too big","☐ Three public printers off"],
     ["No place to look","☐ Walk through: children’s room, toilets, both elevators"],
     ["There is no café in this library","Delete it"],
-    ["“Safe environment” is a wish","Delete it"]]},
+    ["“Safe environment” is a hope, not something you can check","Delete it"]]},
    "A good line names one thing, in one place, that you can see. The people who do the job should correct the draft, and then try it for a week. They know where a visitor could still be."]},
   {h:"Where you’ll see this, mistakes and key words", body:[
    {list:["**Formula suggestions** in spreadsheet apps. They appear as soon as you type `=`. Test them in the same way.","**Bills and pay slips.** Work out one line by hand. It takes a minute, and many mistakes are in one line.","**Shared household costs.** Add the total a second way before you ask people for money."]},
@@ -761,7 +761,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
    "Mark each detail: fixed, blank or “only if.”",
    "Write the label: name, owner, date, and “Don’t use when…”",
    "Test it on a case that is very different from the original. Fix what goes wrong.",
-   "Then write the twin that you hope not to need: a two-sentence correction for the same message."],
+   "Then write a second message that you hope you won’t need: a two-sentence correction for the same message."],
    write:"Label… Template with [BLANKS]… My test case, and what it showed… The correction message…"}],
   proof:"A template with a label, tested on a different case, and a short correction message."},
  read:[{book:"wss", where:"Section 5.2 “Mail Merge in Microsoft Word”", note:"One text, many readers: how the blanks are filled from a list."},
@@ -783,7 +783,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
    "One answer said that the vaccine was not required. The department used Google Translate to offer its website in more than 90 languages. In Spanish, the sentence came out as “la vacuna no es necesaria”: the vaccine is not necessary.",
    "A member of the state’s vaccine advisory group raised the problem, and a local newspaper reported it. The department defended the translation. It said that many Spanish speakers would understand the intended meaning. Later, the Spanish page used different words. It said that the vaccine would not be mandatory, and that people were advised to get it.",
    "“Required” often becomes “necessary” in Spanish, so the tool’s choice wasn’t strange. A person who knew the purpose of the page would have asked: what will a reader **do** after this sentence?",
-   "Translation tools help millions of people every day. They open emails, menus and websites that were closed before. This lesson keeps that help, and adds a check where it counts."]},
+   "Translation tools help millions of people every day. With them, people can read emails, menus and websites that they couldn’t read before. This lesson keeps that help, and adds a check where it matters."]},
   {h:"How good is it? It depends on the language", body:[
    "In 2021, researchers published a test of Google Translate. They took 20 common instructions that patients get when they leave a hospital emergency department. Volunteers who spoke both languages judged whether the meaning was kept.",
    {table:[["Language","Meaning kept"],["Spanish","94%"],["Tagalog","90%"],["Korean","82.5%"],["Chinese","81.7%"],["Vietnamese","77.5%"],["Farsi","67.5%"],["Armenian","55%"]]},
@@ -990,7 +990,7 @@ ICA.addUnit({id:"t5u5", track:"t5", n:5, title:"Everyday work with AI", icon:"�
      "Two boxes of tea cost 3 and 4. The second one is twice as big. You can’t compare the prices until you compare the same amount of tea.",
      "Offers work in the same way. One price includes tax and delivery, and another doesn’t. So a fair comparison has four steps:",
      {ol:["Write what you must have, and what would be nice. Do this **before** you look at the options.","Put the facts of every option in one table.","Work out totals for the same thing over the same time.","Remove what fails a must-have, and choose among the rest."]},
-     "An AI tool can help with step 2. It can copy facts from long offers into a table. Ask it to write “not stated” when an offer is silent, and check the cells yourself.",
+     "An AI tool can help with step 2. It can copy facts from long offers into a table. Ask it to write “not stated” when an offer doesn’t say, and check the cells yourself.",
      {key:"Don’t ask “Which is best?” The tool doesn’t know who will live with the choice."}],
     builder:[
      "**Criteria.** Limit the must-haves to a few real tests, such as “under 70 decibels” or “ready by April 5.” Give each one a number or a date if you can. Nice-to-haves help you choose among the options that pass.",

@@ -194,7 +194,7 @@ ICA.addUnit({
      "why": "A phone line changes the sound, but it can’t add words."
     },
     {
-     "t": "A classic line leaves out the higher tones",
+     "t": "A classic phone line leaves out the higher tones",
      "ok": true,
      "why": "The sounds *f* and *s* differ most in the higher tones, so you can’t tell them apart easily without those tones."
     },
@@ -361,7 +361,7 @@ ICA.addUnit({
       },
       "The operator didn’t know a word of Russian. She punched short sentences into cards, spelled in Latin letters. A few seconds later, a printer wrote each one in English. The next morning, the story was on the front page of the *New York Times*.",
       "IBM and Georgetown University had built the system together. It was tiny, and every sentence had to stay inside its 250 words. Leon Dostert, who led the university’s side, was careful. You couldn’t yet put in a Russian book and take out an English one, he said. But in five years, or perhaps in three, machines might translate in important fields.",
-      "It took a good deal longer. Since that day, [[machine-translation]] has been rebuilt almost from zero, twice. Each time, somebody changed the answer to one question: **where does the machine’s knowledge come from?**"
+      "It took much longer. Since that day, [[machine-translation]] has been rebuilt almost from zero, twice. Each time, somebody changed the answer to one question: **where does the machine’s knowledge come from?**"
      ]
     },
     {
@@ -369,11 +369,11 @@ ICA.addUnit({
      "body": [
       "The first answer was: from us. In **[[lang-rule-based-translation|rule-based translation]]**, people give the computer a dictionary and a list of grammar rules.",
       "Try it with one small English word. A dictionary offers two meanings for *light*: brightness, and not heavy. So you write a rule: *after “is”, choose “not heavy”*. It works for “The box is light.” Then somebody types “The best thing in this room is light from the window.” You need a second rule, and soon a third one that says when the first two don’t count.",
-      "There’s a real advantage. When the result is wrong, a person can find the rule and repair it. But a language has more exceptions than any team has afternoons."
+      "There’s a real advantage. When the result is wrong, a person can find the rule and repair it. But a language has so many exceptions that no team has time to write a rule for each one."
      ]
     },
     {
-     "h": "The money stops, and the weather goes on",
+     "h": "The money stops, and weather reports go on",
      "body": [
       "In the United States, the government had paid for most of this work, and it grew impatient. A committee called ALPAC looked at the results. In 1966, it reported that machines were slower than human translators, made more mistakes and cost twice as much. It saw no useful machine translation coming soon.",
       "Critics called the report short-sighted. Still, research in the United States almost stopped for more than ten years. It went on in Canada, France and Germany, among other places. The committee had also given a piece of advice that’s easy to forget: build tools that *help* translators, such as automatic dictionaries. Many translators work with such tools today.",
@@ -816,7 +816,7 @@ ICA.addUnit({
      "“The library is shut every Monday.”"
     ],
     "answer": 1,
-    "reveal": "**The second one, and it’s wrong.** Five of its six words match. The first sentence is right, but it shares only one word with the human version. Counting is fast and useful, and it can’t read. In this lesson, you’ll learn what to add to it."
+    "reveal": "**The second one, and it’s wrong.** Five of its six words match. The first sentence is right, but it shares only one word with the human version. Counting is fast and useful, but it can’t understand what it’s counting. In this lesson, you’ll learn what to add to it."
    },
    "learn": [
     {
@@ -840,7 +840,7 @@ ICA.addUnit({
        "alt": "A human translation says: the library is closed on Monday. Machine A says: the library is open on Monday. Five of its six words match, and only the word open is different. Machine B says: we don’t open on Mondays. Only one of its five words matches, the word on. Below: A wins the count, and sends people to a locked door.",
        "cap": "Counting single words. The full method also counts groups of words, over a whole test set."
       },
-      "So is BLEU useless? No. Over thousands of sentences, small accidents even out. It’s good at one question: *did our system get better or worse since Tuesday, on this test?* It’s bad at yours: *is this sign safe to hang?* And you can’t compare 41 in one language with 41 in another, because words are built differently."
+      "So is BLEU useless? No. Over thousands of sentences, small chance errors balance each other out. It’s good at one question: *did our system get better or worse since Tuesday, on this test?* It’s bad at yours: *is this sign safe to hang?* And you can’t compare 41 in one language with 41 in another, because words are built differently."
      ]
     },
     {
@@ -858,7 +858,7 @@ ICA.addUnit({
         ],
         [
          "Added or missing",
-         "Something new crept in, or something fell out",
+         "Something new was added, or something was lost",
          "“Free” is gone from “free repair evening”"
         ],
         [
@@ -883,7 +883,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The first three can be major. The last two are often minor, but not always. A date in the wrong order is a missed evening."
+      "The first three can be major. The last two are often minor, but not always. If a date is in the wrong order, somebody may miss the evening."
      ]
     },
     {
@@ -955,7 +955,7 @@ ICA.addUnit({
         "Version 1 passes. Correct its three small things, and publish it. Version 2 fails, although it has fewer mistakes. Forty people would arrive without a screwdriver."
        ]
       },
-      "Did you count mistakes, or weigh them? A count says 3 to 1 for version 2. The weights turn it around."
+      "Did you count mistakes, or weigh them? A count says 3 to 1 for version 2. With weights, the result is the opposite."
      ]
     },
     {
@@ -1201,7 +1201,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Try the tester’s eye on a text from your street or your phone. Use something public, never a private message.",
+    "intro": "Look at a text from your street or your phone the way a tester does. Use something public, never a private message.",
     "tasks": [
      {
       "t": "Mark what must survive",
@@ -1290,7 +1290,7 @@ ICA.addUnit({
        "h": "The computer makes a guess"
       },
       "Written English has spaces between words. Speech doesn’t. *The stuffy nose* and *the stuff he knows* are almost the same stream of sound. And *due*, *do* and *dew* can be one and the same.",
-      "So a modern system asks two questions at once. Which words fit this picture of sound? And which words are likely next to each other? After “the book is”, *due* is a better bet than *dew*. The system has learned both from recordings with a written text next to them, often many thousands of hours.",
+      "So a modern system asks two questions at once. Which words fit this picture of sound? And which words are likely next to each other? After “the book is”, *due* is more likely than *dew*. The system has learned both from recordings with a written text next to them, often many thousands of hours.",
       "This second question is a great help, and also a risk. If you say something unusual, such as a rare name or a word from your village, the system may “correct” you to something more common."
      ]
     },
@@ -1350,7 +1350,7 @@ ICA.addUnit({
      "body": [
       "Newer systems have a new kind of mistake. In 2023, Koenecke and another team tested Whisper, a widely used system from OpenAI. Most of its texts were very accurate. But in about 1 of 100 recordings, it had written whole phrases that *nobody had said*. Some of them were violent, or gave false facts about a person.",
       "It happened more often when a recording had long pauses. That hurts people with aphasia, a loss of language after an injury to the brain, because they often need time for the next word. The machine filled the silence with something likely.",
-      "For a shopping list, this is a curiosity. For the notes of a doctor or a court, somebody has to listen again."
+      "For a shopping list, this is only a bit strange. For the notes of a doctor or a court, somebody has to listen again."
      ]
     },
     {
@@ -1471,7 +1471,7 @@ ICA.addUnit({
      "id": "t8u3-l3-x2",
      "after": 1,
      "type": "order",
-     "q": "Put the way of a spoken sentence in order.",
+     "q": "Put the steps that a spoken sentence goes through in order.",
      "items": [
       {
        "t": "The air moves",
@@ -1775,13 +1775,13 @@ ICA.addUnit({
      "body": [
       {
        "list": [
-        "**Reading the screen aloud.** Blind people have used [[screen-reader|screen readers]] for decades. Many set them so fast that a beginner can’t follow. For them, clear beats beautiful.",
-        "**Speaking for somebody who can’t.** A voice bank is one example. A child who types can finally be loud in the playground.",
+        "**Reading the screen aloud.** Blind people have used [[screen-reader|screen readers]] for decades. Many set them so fast that a beginner can’t follow. For them, a clear voice matters more than a beautiful one.",
+        "**Speaking for somebody who can’t.** A voice bank is one example. A child who talks by typing can finally shout in the playground.",
         "**Text for people who’d rather listen:** in a car, with tired eyes, or in a language that they speak better than they read.",
         "**Announcements that change every minute,** such as platform 4 instead of platform 2."
        ]
       },
-      "The library has one too. Its phone line reads out the opening hours in five languages, also at midnight.",
+      "The library uses a machine voice too. Its phone line reads out the opening hours in five languages, also at midnight.",
       "Not everybody is served. A voice exists only where somebody recorded and built one. Unit 4 looks at the languages that are still waiting."
      ]
     },
@@ -2353,7 +2353,7 @@ ICA.addUnit({
        ]
       },
       "For the author evening, the library books a qualified interpreter. Even better, it asks the local Deaf association first: whom do they recommend, and where should the interpreter stand?",
-      "For the opening hours, a short video with a Deaf signer is a good answer. It’s filmed once, paid for and correct, and it can stay for half a year. New technology isn’t always the best tool. Sometimes the best one is a camera and a person who’s asked."
+      "For the opening hours, a short video with a Deaf signer is a good answer. It’s filmed once, paid for and correct, and it can stay for half a year. New technology isn’t always the best tool. Sometimes the best one is a camera and a person who has been asked."
      ]
     },
     {
@@ -2375,7 +2375,7 @@ ICA.addUnit({
         ],
         [
          "“Deaf people are waiting for a machine.”",
-         "Many ask for interpreters, sign language at school, and a say in new tools"
+         "Many ask for interpreters, sign language at school, and the right to help decide about new tools"
         ],
         [
          "“It’s only a video of hands.”",
@@ -3693,7 +3693,7 @@ ICA.addUnit({
       ]
      },
      "**Before you buy or use a system:** Which languages and varieties was it tested with? What’s the error rate for each group? Does it repeat key facts to the speaker? Can people reach a person? Where do the recordings go, and who may listen?",
-     "**Captions.** Automatic captions are a first draft. For somebody who can’t hear the original, a wrong word is all there is. Correct them, or have them written by a person: {{alt-text-and-captions-writing}}."
+     "**Captions.** Automatic captions are a first draft. For somebody who can’t hear the original, a wrong word is all they get. Correct them, or have them written by a person: {{alt-text-and-captions-writing}}."
     ],
     "pro": [
      "**The signal.** Telephone speech is usually sampled 8,000 times a second, which keeps tones up to 4,000 hertz. Microphone speech is often sampled at 16,000. The signal is cut into short overlapping windows, and each window becomes one column of a spectrogram.",

@@ -351,7 +351,7 @@ ICA.addUnit({
      "The short films about letters and numbers"
     ],
     "answer": 0,
-    "reveal": "**The street scenes.** At first, the program kept puppets and real people apart. The children loved the puppets, and the street, the center of the program, left them cold. So the team changed the plan. Some new puppets were added, and puppets and people met on the street. The first real broadcast was in November. Experienced people had made the first plan. Only the children could show what happened."
+    "reveal": "**The street scenes.** At first, the program kept puppets and real people apart. The children loved the puppets, and the street, the center of the program, didn’t interest them. So the team changed the plan. Some new puppets were added, and puppets and people met on the street. The first real broadcast was in November. Experienced people had made the first plan. Only the children could show what happened."
    },
    "learn": [
     {
@@ -415,7 +415,7 @@ ICA.addUnit({
     {
      "h": "When the lesson is live",
      "body": [
-      "The baker can’t test a page, because the lesson is a room full of flour. So the tryout is a small class. Three neighbors come on a Thursday, and the baker teaches only the first part: mixing and folding.",
+      "The baker can’t test a page, because the lesson happens in a room full of flour. So the tryout is a small class. Three neighbors come on a Thursday, and the baker teaches only the first part: mixing and folding.",
       "The baker chooses two moments to watch. *Does every person start folding without asking again? Can each of them say when the dough is ready?* A helper writes down the clock time at each step. Nobody films, and nobody quotes the neighbors later without asking.",
       "The helper’s page has one surprise. The talk about flour took eleven minutes, and all three people washed their hands *before* it. They stood there with wet hands, waiting. On Saturday, the hands go into the dough first, and the flour talk comes while it rests."
      ]
@@ -672,7 +672,7 @@ ICA.addUnit({
        "The person has watched you do it but hasn’t done it alone yet."
       ],
       [
-       "Right on the day, gone by the weekend",
+       "Right on the day, forgotten by the weekend",
        "Ask the question again in a later lesson",
        "The person learned it, but they need to meet it again to remember it."
       ]
@@ -847,7 +847,7 @@ ICA.addUnit({
         "**What will you do with this in the next week?**"
        ]
       },
-      "Ask them when the lesson ends, before the coats are on. Let people answer without a name, in any language that you can get translated. If some don’t write easily, let them tell a helper, record a voice message or put a dot on a picture of the lesson’s steps.",
+      "Ask them when the lesson ends, before people put on their coats. Let people answer without a name, in any language that you can get translated. If some don’t write easily, let them tell a helper, record a voice message or put a dot on a picture of the lesson’s steps.",
       "Then tell the group what you changed. “Three of you were unsure about the second rise, so here’s a picture of it.” People answer the next time because the last answer mattered. For longer forms, see {{question-wording}}."
      ]
     },
@@ -891,7 +891,7 @@ ICA.addUnit({
         ],
         [
          "“One angry comment means that I must change it.”",
-         "Read it, sleep, and see whether anything else points to the same place."
+         "Read it, wait until tomorrow, and see whether anything else points to the same place."
         ],
         [
          "“Numbers are true, and comments are only opinions.”",
@@ -902,7 +902,7 @@ ICA.addUnit({
       {
        "h": "Where you’ll see this"
       },
-      "Museums count where visitors stand still. Libraries look at which shelves are empty. App makers celebrate downloads, although a download isn’t use. The next time a course says “95% satisfied”, ask: satisfied with what, and could they do it a month later?",
+      "Museums count where visitors stand still. Libraries look at which shelves are empty. App makers celebrate downloads, although downloading an app isn’t the same as using it. The next time a course says “95% satisfied”, ask: satisfied with what, and could they do it a month later?",
       {
        "key": "What people did shows the place. What they said gives the reason. What they can do later shows whether you taught it. Change something when at least two of the three point the same way."
       },
@@ -1207,7 +1207,7 @@ ICA.addUnit({
        "table": [
         [
          "How often",
-         "What needs a hand"
+         "What needs doing"
         ],
         [
          "**Every week**",
@@ -1665,7 +1665,7 @@ ICA.addUnit({
        ]
       },
       "All four came in the same week, and all four are right about their own lives. No single price fits everybody who wrote.",
-      "The photo study can’t settle it either. A photo isn’t a course, and people on holiday aren’t people at the end of the month. But it shows something useful: **the way you ask changes who pays, and how much.** So choose the way on purpose."
+      "The photo study can’t settle it either. A photo isn’t a course, and people on vacation don’t spend like people at the end of the month. But it shows something useful: **the way you ask changes who pays, and how much.** So choose the way on purpose."
      ]
     },
     {
@@ -1727,19 +1727,19 @@ ICA.addUnit({
        "ex": "Flour, yeast and salt: 15\nKitchen: 30\nOven, paper, soap: 5\n**One Saturday: 50**\n10 places, but plan for 8 people, because somebody is always sick\n50 ÷ 8 = 6.25, so about **7 each** covers the costs",
        "label": "Use your own money"
       },
-      "Two things are missing here on purpose. The first is the baker’s own time. Teaching for free is a gift, and a gift should be chosen. Write your hours down, even if you put zero beside them.",
-      "The second is a sliding scale. With three prices, 4, 7 and 12, the same Saturday might bring two people at 4, four at 7 and two at 12. That makes 8 + 28 + 24 = **60**. Those who can give more carry those who can’t, and nobody has to explain anything."
+      "Two things are missing here on purpose. The first is the baker’s own time. Teaching for free is a gift, and a gift should be your own choice. Write your hours down, even if you put zero beside them.",
+      "The second is a sliding scale. With three prices, 4, 7 and 12, the same Saturday might bring two people at 4, four at 7 and two at 12. That makes 8 + 28 + 24 = **60**. Those who can give more help pay for those who can’t, and nobody has to explain anything."
      ]
     },
     {
-     "h": "Say it in one breath",
+     "h": "Say it briefly",
      "body": [
       "People get nervous about prices when they have to search for them. Put four things into two or three sentences: **what it costs, what’s included, what happens if you can’t pay, what happens if you can’t come.**",
       {
        "ex": "**Unclear:** “Affordable! Contact me for details. Only 2 places left!!”\n**Clear:** “A morning costs 4, 7 or 12: you choose, and nobody asks why. Flour is included. If you can’t pay this month, write ‘free place’ and come. If you cancel by Thursday, you’ll get your money back.”",
        "label": "Before and after"
       },
-      "“Only 2 places left” is fine if it’s true. False hurry and hidden costs are tricks: see {{deceptive-design}}.",
+      "“Only 2 places left” is fine if it’s true. Rushing people with false claims and hiding costs are tricks: see {{deceptive-design}}.",
       "For donations, say what the money does. “Eight dollars buys the flour for one morning” helps people more than “Support us”. {{fundraising-appeals}} shows how to ask without pressure. And make “no” easy. A learner who gives nothing should get the same lesson and the same smile."
      ]
     },
@@ -1806,7 +1806,7 @@ ICA.addUnit({
       {
        "h": "Where you’ll see this"
       },
-      "Museums with one free evening a week. Concerts with a hat at the door. Language schools where companies pay more than students. Next time, ask who’s paying for the free seat, and what they get for it.",
+      "Museums with one free evening a week. Concerts with a hat for money at the door. Language schools where companies pay more than students. Next time, ask who’s paying for the free seat, and what they get for it.",
       {
        "key": "Somebody always pays, so decide openly who it is. Find the number that covers your costs, keep a way in for people without money, and say it all in plain words."
       },
@@ -2130,7 +2130,7 @@ ICA.addUnit({
     {
      "h": "The first week",
      "body": [
-      "Newcomers decide early whether a place is for them. Researchers tested this on Wikipedia. New editors, chosen by chance, were invited to a friendly corner called the Teahouse, where they could ask anything. Three to four weeks later, about 9 in 100 of the invited people were still editing. Without an invitation, it was 8 in 100. That’s a small difference, and one kind message won’t hold a group together. It’s still a good return on one kind message.",
+      "Newcomers decide early whether a place is for them. Researchers tested this on Wikipedia. New editors, chosen by chance, were invited to a friendly corner called the Teahouse, where they could ask anything. Three to four weeks later, about 9 in 100 of the invited people were still editing. Without an invitation, it was 8 in 100. That’s a small difference, and one kind message won’t hold a group together. It’s still a lot to get from one kind message.",
       "For your group, four small things are enough:",
       {
        "ol": [
@@ -2193,7 +2193,7 @@ ICA.addUnit({
        ]
       },
       "Then share the work. Ask people for one small job with an end: greeting newcomers in March, collecting good questions this month. It’s easier to say yes to “Would you greet the new people in March?” than to “Would anyone like to help?”",
-      "Make somebody your second pair of eyes. It’s good for the group, and it’s the start of a handover."
+      "Ask somebody to help you keep an eye on the group. It’s good for the group, and it’s the start of a handover."
      ]
     },
     {
@@ -2258,7 +2258,7 @@ ICA.addUnit({
         ],
         [
          "“We’re all friends, so we don’t need rules.”",
-         "Friends need them least on good days. Write them on a good day"
+         "Friends need rules most on bad days. Write them on a good day"
         ]
        ]
       },
@@ -2689,9 +2689,9 @@ ICA.addUnit({
      "h": "Open the door a little, then wide",
      "body": [
       "Don’t invite everybody on the first day. Begin with a [[teach-soft-launch|soft launch]]: five to ten people for one week. Ask each of them one thing: “Where did you stop?” Repair. Then tell the others.",
-      "Your invitation needs four facts and no trumpet:",
+      "Your invitation needs four facts and no big promises:",
       {
-       "ex": "“Three free lessons for people who’d like to look after their own bicycle: check it, fix a flat, oil the chain. Each one takes about half an hour, or an evening if the tire fights back. You need a bicycle and a few simple tools. Start here: … If something is wrong or unclear, please tell me. That’s a real help.”",
+       "ex": "“Three free lessons for people who’d like to look after their own bicycle: check it, fix a flat, oil the chain. Each one takes about half an hour, or an evening if the tire is stubborn. You need a bicycle and a few simple tools. Start here: … If something is wrong or unclear, please tell me. That’s a real help.”",
        "label": "The engineer’s invitation"
       },
       "Keep a small [[teach-change-log|change log]] on the first page, with a date and one line for each repair: *January 9: Step 3 has a new drawing, because two people held the brush the wrong way around.*"
@@ -2725,11 +2725,11 @@ ICA.addUnit({
         ],
         [
          "“It isn’t perfect yet.”",
-         "It must be true, safe and usable. The rest can improve in public"
+         "It must be true, safe and usable. You can improve the rest after you publish"
         ],
         [
          "“Someone else has already done it.”",
-         "Not in your words, for your people"
+         "Nobody has done it in your words, for your people"
         ],
         [
          "“Nobody will come.”",
@@ -3576,7 +3576,7 @@ ICA.addUnit({
      "why": "It’s true, but people don’t learn why they should give or how much."
     },
     {
-     "t": "“10 pays for one month online. Any amount helps, and so does none.”",
+     "t": "“10 pays for one month online. Any amount helps, and it’s fine to give nothing.”",
      "ok": true,
      "why": "You know what the money is for, and you’re free to give nothing."
     }
@@ -3918,7 +3918,7 @@ ICA.addUnit({
      "why": "You shouldn’t rely on this, and it isn’t why a date matters."
     },
     {
-     "t": "Nobody can tell whether it still holds, or report what’s wrong",
+     "t": "Nobody can tell whether it’s still true, or report what’s wrong",
      "ok": true,
      "why": "Rules and products change, so a page that was correct can become wrong."
     },
@@ -4412,7 +4412,7 @@ ICA.addUnit({
        "**Greet every new person**, and give them one tiny task.",
        "**Answer the first question within a day or two.** Answer the problem, and the person too.",
        "**Let quiet people read.** Offer them a poll, a partner or a way to ask without a name.",
-       "**Say when you’re there**, and find a second pair of eyes."
+       "**Say when you’re there**, and find a second person who can check messages, too."
       ]
      },
      "If anyone under 18 takes part, no adult writes to them in private. Parents know about the group and can see it.",
@@ -4469,7 +4469,7 @@ ICA.addUnit({
      {
       "h": "When something goes wrong"
      },
-     "Judge the message, never the person. Ask a second pair of eyes before you decide. Then keep, ask for a change, or remove, and give the reason in private: {{tas-moderation-choices}}. For attacks on a member, see {{online-harassment}}. If somebody may be in danger, answer at once, and point to the emergency number or a helpline of their country."
+     "Judge the message, never the person. Ask a second person to look before you decide. Then keep, ask for a change, or remove, and give the reason in private: {{tas-moderation-choices}}. For attacks on a member, see {{online-harassment}}. If somebody may be in danger, answer at once, and point to the emergency number or a helpline of their country."
     ],
     "pro": [
      "**Rules made visible.** Matias (2019) placed announcements of existing rules at the top of discussions in a science group, by chance. It covered 2,190 discussions. Newcomers kept the rules more often, by about 8 percentage points, and their participation rose by 70% on average. The group had about 13 million subscribers and more than 1,000 moderators. In a class of twenty, you may see the same direction. Don’t expect the size.",

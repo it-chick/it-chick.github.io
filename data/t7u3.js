@@ -573,7 +573,7 @@ ICA.addUnit({
      h:"What is a free service worth to you?",
      body:[
       "If nobody pays, how can we know the value? Researchers have tried asking people to **give something up**.",
-      "One study in the journal *PNAS* (2019) offered people money to stop using a service for a month. For Facebook, the middle person in the study wanted about 48 dollars. Search engines were worth far more to people. So “free” services can have a large value that never appears in a country’s economic figures.",
+      "One study in the journal *PNAS* (2019) offered people money to stop using a service for a month. For Facebook, the middle answer in the study was about 48 dollars. Search engines were worth far more to people. So “free” services can have a large value that never appears in a country’s economic figures.",
       "Another study in the *American Economic Review* (2020) paid Facebook users in the US to stop for four weeks before the 2018 election. They gained about an hour a day. They spent more time offline, knew less about the news, moved a little closer together in their opinions on policy, and felt a little better. After the study, many used Facebook less than before.",
       "Put the two together: people can value a service highly **and** feel slightly better without it. Both studies looked mainly at the US and at one company’s service, so they don’t settle the question for everyone."
      ]
@@ -707,7 +707,7 @@ ICA.addUnit({
      id:"t7u3-l2-x4",
      after:5,
      type:"mcq",
-     q:"In the 2019 study, the middle person wanted about 48 dollars to stop using Facebook for a month. What does this show?",
+     q:"In the 2019 study, the middle answer was about 48 dollars to stop using Facebook for a month. What does this show?",
      options:[
       {t:"Facebook earned 48 dollars a month from each of its users", why:"The study measured how much money people wanted, not what the company earned."},
       {t:"A service can be worth something to people even when its price is zero", ok:true, why:"The researchers asked people to give Facebook up, because that shows how much a free service is worth to them."},
@@ -925,9 +925,9 @@ ICA.addUnit({
       {
        list:[
         "**Compared with what?** Time order, a changed ranking and no feed at all are three different comparisons.",
-        "**When?** A feed from 2020 isn’t the feed of 2023. Other researchers pointed out in *Science* in 2024 that Facebook had used special emergency settings around the 2020 election. The ranked feed in that study may have been cleaner than usual, they argued.",
+        "**When?** A feed from 2020 isn’t the feed of 2023. Other researchers pointed out in *Science* in 2024 that Facebook had used special emergency settings around the 2020 election. The ranked feed in that study may have had less unreliable news than usual, they argued.",
         "**What did people keep?** The authors of the X study suggest one reason why going back changed little. The ranked feed had led people to follow new accounts, and they still followed them afterward.",
-        "**Who opened the door?** Work with a company gives rich data, and the company decides what is possible. Work without it is more independent, and it sees less."
+        "**Who gave access?** Work with a company gives rich data, and the company decides what is possible. Work without it is more independent, and it sees less."
        ]
       },
       "A fair summary would be: *feeds clearly change what people see and how long they stay. In some tests they also moved opinions or feelings, usually by a small amount. We know much less about years of use, or about countries outside the US.* More on bubbles, sharing and false news is in {{why-misinformation-spreads}}."
@@ -1852,7 +1852,7 @@ ICA.addUnit({
         ["“Platforms should pay”", "“Platforms shouldn’t pay for links”"],
         [
          "News makes their services more useful, and they earn from the attention",
-         "A link sends readers to the newspaper for free. Nobody pays a map for showing a shop"
+         "A link sends readers to the newspaper for free. Nobody asks a map to pay for showing a shop"
         ],
         [
          "A newspaper alone can’t negotiate with a giant. The law only makes the talks equal",
@@ -1864,7 +1864,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The last question is a serious one for both sides. Money from a platform, from a government or from a rich owner can each create a debt."
+      "The last question is a serious one for both sides. Money from a platform, from a government or from a rich owner can each make a newspaper feel that it owes something."
      ]
     },
     {
@@ -1958,7 +1958,7 @@ ICA.addUnit({
        table:[["Step", "Imagine 1,000 people"], ["They saw it", "1,000"], ["They watched to the end", "300"], ["They believed it", "90"], ["They did something", "6"]]
       },
       "The numbers are practice figures. Six people can still matter if they are voters in a small town, or if each one tells ten others. But “5 million views” in a headline is only the first line of the table.",
-      "This works against panic, and also against pride. A post that you disagree with may have changed very few minds. So may yours."
+      "This is a reason not to panic, and not to feel too proud either. A post that you disagree with may have changed very few minds. So may yours."
      ]
     },
     {
@@ -3297,7 +3297,7 @@ ICA.addUnit({
       list:[
        "The samples are small, and use is self-reported.",
        "Services changed their checks at different times.",
-       "Friends just above the limit are affected as well, so the comparison group isn’t untouched.",
+       "Friends just above the limit are affected as well, so they aren’t a clean group to compare with.",
        "Well-being moves slowly and has many causes."
       ]
      },

@@ -209,7 +209,7 @@ ICA.addUnit({
           body:[
             {lead:"Think of a place where you work, study or meet other people. What would stop if its technology stopped?"},
             "You don’t need to know anything about IT to answer. If you have ever asked, “Is it broken, or is it me?”, you’re ready.",
-            "Now walk through the building in your mind. At the entrance, there may be a door that opens with a card. On the front desk, there is a computer, a phone and a printer. If there is a café, it has a till (a cash register) and a card reader. Somewhere in a cupboard, a box with small green lights connects all of them.",
+            "Now walk through the building in your mind. At the entrance, there may be a door that opens with a card. On the front desk, there is a computer, a phone and a printer. If there is a café, it has a cash register and a card reader. Somewhere in a cupboard, a box with small green lights connects all of them.",
             "Your list may end about here: *computers, printers, Wi-Fi*. So ask a second question. What would people miss if it stopped? The teachers would miss the class lists. The café would miss its supplier’s website. Everybody would miss email.",
             "None of those three is a machine in the room. The list is getting longer, and its most surprising lines are still to come.",
             "Keep your place in mind. You’ll come back to it at the end of every lesson in this unit, and in lesson 7 you’ll draw a map of it."
@@ -224,7 +224,7 @@ ICA.addUnit({
             {
               table:[
                 ["Group", "In the example", "If nobody looks after it"],
-                ["**Devices**", "78: computers, phones, tablets, printers, café tills (cash registers)", "They fail on a busy day, and nobody has a spare."],
+                ["**Devices**", "78: computers, phones, tablets, printers, café cash registers", "They fail on a busy day, and nobody has a spare."],
                 ["**Network and building**", "30: network boxes, two servers (computers that work for other computers) in the basement, nine door readers", "Everything looks fine, but nothing can connect."],
                 ["**Programs and accounts**", "64: 17 programs and online services, 47 accounts", "People can’t sign in, or the wrong people still can."],
                 ["**Contracts and names**", "12: licenses (the right to use a program), support contracts, web addresses", "Something stops on a date that nobody remembered."]
@@ -259,7 +259,7 @@ ICA.addUnit({
             {
               table:[
                 ["What", "Where", "Who depends on it", "Date to remember"],
-                ["Café till 1", "Café", "Café team", "Support contract ends June 30"],
+                ["Café register 1", "Café", "Café team", "Support contract ends June 30"],
                 ["Classroom laptops, 12", "Classroom building, cupboard", "Teachers", "No updates after October"],
                 ["Booking system", "Online", "Front desk, teachers", "Renews September 1"],
                 ["The center’s web address", "Online", "Everybody", "**Renews February 3**"]
@@ -276,7 +276,7 @@ ICA.addUnit({
             {h:"Your turn 1"},
             "Imagine that you visit a café to make its asset list. You write this in your notebook.",
             {
-              ex:"Two tills. One small card reader for payments, rented from a payment company. A tablet on the wall that shows the menu. The staff play music from the manager’s own phone. Everyone signs in to the tills as “cafe.” Food orders go to a supplier’s website, and only the manager has the password.",
+              ex:"Two cash registers. One small card reader for payments, rented from a payment company. A tablet on the wall that shows the menu. The staff play music from the manager’s own phone. Everyone signs in to the registers as “cafe.” Food orders go to a supplier’s website, and only the manager has the password.",
               label:"Example: notes from a café"
             },
             "On paper, make a list with the four columns: *what, where, who depends on it, date or question.* Include at least one line that you can’t touch. Then mark the line that worries you most. A model is at the start of the next part."
@@ -288,15 +288,15 @@ ICA.addUnit({
             {
               table:[
                 ["What", "Where", "Who depends on it", "Date or question"],
-                ["Tills, 2", "Counter", "Café team, customers", "When does support end?"],
+                ["Cash registers, 2", "Counter", "Café team, customers", "When does support end?"],
                 ["Card reader", "Counter, rented", "Anyone who pays by card", "When does the rental end? Who do we call?"],
                 ["Menu tablet", "Wall", "Customers", "Does it still get updates?"],
-                ["Till account “cafe”", "In the tills", "Café team", "Who knows the password?"],
+                ["Register account “cafe”", "In the registers", "Café team", "Who knows the password?"],
                 ["Supplier account", "Supplier’s website", "Café team", "What if the manager is ill?"]
               ]
             },
             "The supplier account is probably the most worrying line. It costs nothing and it isn’t broken. But if the manager is away, the café can’t order food. The manager’s phone doesn’t go on the list, because it is private.",
-            "Did you find other questions? Good. An asset list is finished only for a day. The questions it raises are worth as much as the list."
+            "Did you find other questions? Good. An asset list is never finished for long. The questions it raises are worth as much as the list."
           ]
         },
         {
@@ -531,7 +531,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"t6u1f2\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-panel\" x=\"20\" y=\"8\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\">People</text><text class=\"s\" x=\"170\" y=\"47\" text-anchor=\"middle\">the front desk types a new booking</text><path class=\"d-ink\" d=\"M170 60 V74\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-gold\" x=\"20\" y=\"76\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"98\" text-anchor=\"middle\">Hardware</text><text class=\"s\" x=\"170\" y=\"115\" text-anchor=\"middle\">a laptop and the network carry it</text><path class=\"d-ink\" d=\"M170 128 V142\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-lup\" x=\"20\" y=\"144\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"166\" text-anchor=\"middle\">Software</text><text class=\"s\" x=\"170\" y=\"183\" text-anchor=\"middle\">the booking system checks it and saves it</text><path class=\"d-ink\" d=\"M170 196 V210\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-sage\" x=\"20\" y=\"212\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"234\" text-anchor=\"middle\">Data</text><text class=\"s\" x=\"170\" y=\"251\" text-anchor=\"middle\">14 names, Room 2, 6:00 p.m.</text><path class=\"d-ink\" d=\"M170 264 V278\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f2)\"/><rect class=\"d-rose\" x=\"20\" y=\"280\" width=\"300\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"302\" text-anchor=\"middle\">Process</text><text class=\"s\" x=\"170\" y=\"319\" text-anchor=\"middle\">at 5:00 p.m., somebody prints the list</text><text class=\"s\" x=\"170\" y=\"358\" text-anchor=\"middle\">The teacher has the right list</text></svg>",
               alt:"Five boxes in a chain. People: the front desk types a new booking. Hardware: a laptop and the network carry it. Software: the booking system checks it and saves it. Data: 14 names, Room 2, 6:00 p.m. Process: at 5:00 p.m., somebody prints the list. At the end, the teacher has the right list.",
-              cap:"One weak link is enough. The teacher sees the same empty hands every time."
+              cap:"One weak link is enough. Whichever link is weak, the result for the teacher is the same: no list."
             },
             "Now suppose that you are the teacher, and you have no list at 6:00 p.m. “The system is down,” somebody says. Perhaps. But the same symptom can start in any of the five parts.",
             {
@@ -615,7 +615,7 @@ ICA.addUnit({
             {h:"Where you’ll see this"},
             {
               list:[
-                "**A shop’s “computer problem.”** The price on the shelf and the price at the till differ. Often nobody had the job of changing the label.",
+                "**A shop’s “computer problem.”** The price on the shelf and the price at the cash register differ. Often nobody had the job of changing the label.",
                 "**A new app at work.** Ask who will put the old data in, and who will teach the evening team.",
                 "**Your own phone.** If photos don’t reach your computer, check each link: the cable, the app, the account, the habit.",
                 "**Big public projects in the news.** Look for the words *requirements*, *testing* and *training*."
@@ -813,7 +813,7 @@ ICA.addUnit({
                 ["**Messages and calendar**", "Email, chat, room calendar", "The same almost everywhere"],
                 ["**Files**", "Shared folders online; an old file server in the basement", "A designer’s drawings, a lawyer’s contracts"],
                 ["**Who’s who**", "The work account, one for each person", "A staff card, a student account"],
-                ["**Money**", "The finance program, the café tills", "Payroll, bills, ticket sales"],
+                ["**Money**", "The finance program, the café cash registers", "Payroll, bills, ticket sales"],
                 ["**People**", "The staff list, the volunteer list", "Vacation requests, training records"],
                 ["**Core work**", "The booking system: classes, rooms, bookings", "Patients, grades, stock, flights"],
                 ["**The public side**", "The website", "An online shop, a booking page"],
@@ -948,7 +948,7 @@ ICA.addUnit({
           pairs:[
             ["A public library", "Loans and returns", "A library exists to lend books, so loans and returns come first."],
             ["A dental clinic", "Appointments and patient records", "Without this system, the dentist doesn’t know who is next or what they need."],
-            ["A supermarket", "Prices, stock and tills", "A supermarket can’t sell anything if it doesn’t know the prices."],
+            ["A supermarket", "Prices, stock and cash registers", "A supermarket can’t sell anything if it doesn’t know the prices."],
             ["A bus company", "Routes, buses and drivers", "Every day begins with who drives which bus, and where."],
             ["A language school", "Classes, students and teachers", "Everything else in a language school depends on the class plan."]
           ]
@@ -1178,14 +1178,14 @@ ICA.addUnit({
                 ["The brother", "No", "He has no role here, and the number belongs to the student. Offer to pass on a message."]
               ]
             },
-            "Did you find a third way for the café manager? Often people ask for access when what they need is an answer. A small report is safer than a big door."
+            "Did you find a third way for the café manager? Often people ask for access when what they need is an answer. A small report is safer than wide access."
           ]
         },
         {
           h:"Two kinds of account to handle with care",
           body:[
             "**Administrator accounts.** An [[admin-account|administrator]] can change almost everything. So a careful IT person has two accounts: a normal one for email and documents, and a separate one for IT changes. If a bad link catches you while you read email, the powerful account isn’t the one that is signed in.",
-            "**Shared accounts.** Think of a café where everyone signs in to the tills as “cafe.” That is quick, and it hides three things.",
+            "**Shared accounts.** Think of a café where everyone signs in to the cash registers as “cafe.” That is quick, and it hides three things.",
             {
               list:[
                 "**Who did it.** A refund of $80 was entered on Friday. By whom? The record says “cafe.”",
@@ -1193,7 +1193,7 @@ ICA.addUnit({
                 "**Who to help.** If the account is locked, the whole team is locked out."
               ]
             },
-            "The repair is simple: each person gets a four-digit code for the till. This doesn’t accuse anybody. When a number is odd, the manager can ask the right person, and the others don’t have to feel watched."
+            "The repair is simple: each person gets a four-digit code for the cash register. This doesn’t accuse anybody. When a number is odd, the manager can ask the right person, and the others don’t have to feel watched."
           ]
         },
         {
@@ -1446,7 +1446,7 @@ ICA.addUnit({
             {
               list:[
                 "a work account, with the café folder",
-                "a code for the tills",
+                "a code for the cash registers",
                 "a staff card for the doors",
                 "the password for the café’s social media page",
                 "the phone number that the bakery calls on Mondays"
@@ -1464,7 +1464,7 @@ ICA.addUnit({
                 ["Tell IT and the café team", "Finance manager", "As soon as the date is fixed"],
                 ["Give the bakery a new contact; move files that others need", "The assistant and the café manager", "The week before"],
                 ["Change the password of the social media page", "Café manager", "Friday, after 5:00 p.m."],
-                ["Disable the account and the till code", "IT", "Friday, after 5:00 p.m."],
+                ["Disable the account and the register code", "IT", "Friday, after 5:00 p.m."],
                 ["Cancel the door card, and take it back", "IT, café manager", "Friday, after 5:00 p.m."],
                 ["Look at the list again", "IT", "Monday morning"]
               ]
@@ -1487,7 +1487,7 @@ ICA.addUnit({
                 ["People who have left", "3", "Disable them, after asking the person who keeps the staff list"]
               ]
             },
-            "Look inside the last row before you finish. A leaver’s mailbox may still receive something important, such as the yearly reminder for a web address. Send those messages to a shared mailbox first.",
+            "Look closely at the last row before you finish. A leaver’s mailbox may still receive something important, such as the yearly reminder for a web address. Send those messages to a shared mailbox first.",
             "A check like this may take twenty minutes. The Portuguese hospital could have started the same way: 985 on one list, 296 on the other."
           ]
         },
@@ -1578,8 +1578,8 @@ ICA.addUnit({
           id:"t6u1-l5-x5",
           after:6,
           type:"spot",
-          q:"This is a message about a leaver. Tap the parts that **leave a door open**.",
-          ask:"leaves a door open",
+          q:"This is a message about a leaver. Tap the parts that **leave a way back in**.",
+          ask:"leaves a way back in",
           parts:[
             {t:"Our designer’s last day is Friday, and he finishes at 4:00 p.m.", flag:false, why:"The message gives a clear date and time."},
             " ",
@@ -1698,7 +1698,7 @@ ICA.addUnit({
                 ["**You pay**", "A lot at the start, then for care", "A price at the start, then for care", "A smaller sum every month or year"],
                 ["**Who repairs it**", "You, or the people who built it", "You, with fixes from the maker", "The supplier"],
                 ["**Who decides on changes**", "You", "The maker, but you choose when", "The supplier"],
-                ["**If you stop paying**", "It is still yours", "The version you have usually still works", "The door closes"]
+                ["**If you stop paying**", "It is still yours", "The version you have usually still works", "You lose access"]
               ]
             },
             "A **[[it-subscription|subscription]]** to a finished online program is also called software as a service, or SaaS ({{cloud-service-models}} explains the levels). An online booking system is often one. An old file server in the basement was usually bought. And the third kind? Perhaps a volunteer once built a small program for your club’s festival. It works very well until the volunteer moves away.",
@@ -1791,10 +1791,10 @@ ICA.addUnit({
           h:"The free tool with 60 phone numbers in it",
           body:[
             {
-              ex:"An events manager needs a quick survey about a spring festival. He finds a free tool, signs up with his private email and types in 60 volunteers’ names and phone numbers. It works in ten minutes. He is proud of it, and fairly so.",
+              ex:"An events manager needs a quick survey about a spring festival. He finds a free tool, signs up with his private email and types in 60 volunteers’ names and phone numbers. It works in ten minutes. He is proud of it, and he has a right to be.",
               label:"Example: a quick survey"
             },
-            "Suppose that you notice it by chance. Don’t tell him off. Ask three questions: *Who can see the list? What happens to it when you leave? What does the company do with the numbers?* An honest answer to all three is often “I don’t know.”",
+            "Suppose that you notice it by chance. Don’t scold him. Ask three questions: *Who can see the list? What happens to it when you leave? What does the company do with the numbers?* An honest answer to all three is often “I don’t know.”",
             "Then look for a checked way to do the same job. The organization’s own online office programs may have a survey form. The questions can move there, and the list can be deleted from the free tool. People choose their own tools when the official way is slow or unknown. The best answer is a quick, friendly official way.",
             {h:"Where you’ll see this"},
             {
@@ -1992,7 +1992,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 330\"><defs><marker id=\"t6u1f7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-rose\" x=\"80\" y=\"8\" width=\"180\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"34.5\" text-anchor=\"middle\">Main building internet</text><path class=\"d-ink\" d=\"M120 52 L62 86\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><path class=\"d-ink\" d=\"M170 52 V86\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><path class=\"d-ink\" d=\"M220 52 L278 86\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><rect class=\"d-gold\" x=\"8\" y=\"88\" width=\"104\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"60\" y=\"110\" text-anchor=\"middle\">Office</text><text class=\"s\" x=\"60\" y=\"127\" text-anchor=\"middle\">computers</text><rect class=\"d-gold\" x=\"118\" y=\"88\" width=\"104\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"110\" text-anchor=\"middle\">Café building</text><text class=\"s\" x=\"170\" y=\"127\" text-anchor=\"middle\">café, youth club</text><rect class=\"d-panel\" x=\"228\" y=\"88\" width=\"104\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"280\" y=\"110\" text-anchor=\"middle\">Door list</text><text class=\"s\" x=\"280\" y=\"127\" text-anchor=\"middle\">updates</text><path class=\"d-ink\" d=\"M60 140 V176\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><path class=\"d-ink\" d=\"M170 140 V176\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#t6u1f7)\"/><rect class=\"d-lup\" x=\"8\" y=\"178\" width=\"104\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"60\" y=\"198.5\" text-anchor=\"middle\">Bookings</text><text class=\"s\" x=\"60\" y=\"215.5\" text-anchor=\"middle\">and email,</text><text class=\"s\" x=\"60\" y=\"232.5\" text-anchor=\"middle\">from here</text><rect class=\"d-lup\" x=\"118\" y=\"178\" width=\"104\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"198.5\" text-anchor=\"middle\">Card reader</text><text class=\"s\" x=\"170\" y=\"215.5\" text-anchor=\"middle\">no card</text><text class=\"s\" x=\"170\" y=\"232.5\" text-anchor=\"middle\">payments</text><rect class=\"d-sage\" x=\"228\" y=\"178\" width=\"104\" height=\"66\" rx=\"9\" stroke-width=\"2\"/><text x=\"280\" y=\"198.5\" text-anchor=\"middle\">Doors</text><text class=\"s\" x=\"280\" y=\"215.5\" text-anchor=\"middle\">known cards</text><text class=\"s\" x=\"280\" y=\"232.5\" text-anchor=\"middle\">still work</text><rect class=\"d-sage\" x=\"20\" y=\"268\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"289\" text-anchor=\"middle\">The annex has its own internet line</text><text class=\"s\" x=\"170\" y=\"306\" text-anchor=\"middle\">classes there go on</text></svg>",
               alt:"A map of what depends on the main building’s internet line. The office computers need it to reach the booking system and email. The café building across the street needs it, so the card reader there depends on it too. The door system needs it to send new card lists to the annex, but known cards still open the doors. The annex has its own internet line, so classes there go on.",
-              cap:"The café is across the street, and it uses the main building’s line. The map shows it. The street doesn’t."
+              cap:"The café is across the street, and it uses the main building’s line. You can see this on the map, but not from the street."
             },
             "The map makes a prediction possible. If someone cuts that one line, customers at the café can’t pay by card. Nobody at the café has done anything wrong, and nothing at the café is broken."
           ]
@@ -2045,7 +2045,7 @@ ICA.addUnit({
           h:"Your turn 1: what still works?",
           body:[
             {h:"Your turn 1"},
-            "Back to our practice center. A digger cuts the internet cable at the main building at 11:00 a.m. The electricity is fine. Use the map from this lesson. For each line, write *works* or *doesn’t work*, and why.",
+            "Back to our practice center. A digging machine cuts the internet cable at the main building at 11:00 a.m. The electricity is fine. Use the map from this lesson. For each line, write *works* or *doesn’t work*, and why.",
             {
               ol:[
                 "The café across the street takes a card payment.",
@@ -2070,7 +2070,7 @@ ICA.addUnit({
                 ["Email on the director’s phone", "Works", "The email service is online, and the phone has mobile data."]
               ]
             },
-            "So *“the internet is down”* is true for one building, and only for some of its work. Did you get the first one wrong? You’re in good company, because nobody can see that line from the street. A café like this can keep a sign ready: “Cash only today, sorry!”"
+            "So *“the internet is down”* is true for one building, and only for some of its work. Did you get the first one wrong? Many people would, because nobody can see that line from the street. A café like this can keep a sign ready: “Cash only today, sorry!”"
           ]
         },
         {
@@ -2107,7 +2107,7 @@ ICA.addUnit({
                 ["How long can we manage on paper?", "One day. After that, the risk of mistakes is too high."]
               ]
             },
-            "It isn’t a pretty drawing, and it doesn’t have to be. It found one real problem, and the repair costs an hour."
+            "It isn’t a pretty drawing, and it doesn’t have to be. It found one real problem, and the repair takes an hour."
           ]
         },
         {
@@ -2327,7 +2327,7 @@ ICA.addUnit({
       options:[
         {t:"Showing a new teacher how to use the projector", why:"The teacher needs help, so this is support for one person."},
         {t:"Choosing a new booking system for next year", why:"A new booking system is a change."},
-        {t:"Repairing a till that stopped at lunchtime", why:"The till has already failed, so repairing it is support."},
+        {t:"Repairing a cash register that stopped at lunchtime", why:"The cash register has already failed, so repairing it is support."},
         {t:"Testing the backups before anyone needs them", ok:true, why:"Testing backups is upkeep. It keeps things working before they fail."}
       ]
     },
@@ -2434,10 +2434,10 @@ ICA.addUnit({
       id:"t6u1-q11",
       lesson:"t6u1-l2",
       level:3,
-      q:"After a new till program arrives, a shop’s staff add up sales on paper each evening, “to be safe.” The paper total and the program’s total have differed twice. What should the owner do first?",
+      q:"After a new cash register program arrives, a shop’s staff add up sales on paper each evening, “to be safe.” The paper total and the program’s total have differed twice. What should the owner do first?",
       options:[
         {t:"Stop the paper totals, since the program can’t be wrong", why:"The program could be wrong, or somebody could have typed in a wrong number. The paper totals helped to find the difference."},
-        {t:"Go back to the old till, since the new one has failed", why:"It isn’t clear yet that the program caused the difference."},
+        {t:"Go back to the old cash register, since the new one has failed", why:"It isn’t clear yet that the program caused the difference."},
         {t:"Compare the two days, sale by sale, to find the cause", ok:true, why:"The paper totals are a useful check. If the owner compares each sale, the cause will show up."},
         {t:"Ask the staff to trust new technology more in the future", why:"The staff found a real difference, and trust won’t explain it."}
       ]
@@ -2835,7 +2835,7 @@ ICA.addUnit({
           "An IT department is a caretaker for an organization’s technology and for the information in it. It looks after four groups of things.",
           {
             list:[
-              "**Devices:** computers, phones, printers, tills",
+              "**Devices:** computers, phones, printers, cash registers",
               "**The network and the building:** Wi-Fi, servers, door systems",
               "**Programs and accounts:** what people sign in to",
               "**Contracts and names:** licenses, support contracts, web addresses"
@@ -3106,7 +3106,7 @@ ICA.addUnit({
         pro:[
           "**July 19, 2024.** At 04:09 UTC, CrowdStrike released a content update for its security program on Windows. A fault made the program read memory that it shouldn’t, and Windows crashed. A checking tool had let the file through because of its own fault. The update was taken back at 05:27 UTC. Microsoft estimated that 8.5 million devices were affected, under one percent of Windows machines. The effect was wide because many of them ran critical services.",
           "**Three lessons that are often drawn.** Send updates to a small group first. Let customers choose when they receive some of them. And have a way to repair machines that can’t start, including the keys for encrypted disks, stored somewhere that doesn’t depend on those machines.",
-          "**A shared supplier is a shared dependency.** Two hospitals with nothing else in common can stop at the same minute because they use the same service. Two internet lines in the same cable duct are one line for a digger. Look at the real path, not at the number of contracts.",
+          "**A shared supplier is a shared dependency.** Two hospitals with nothing else in common can stop at the same minute because they use the same service. Two internet lines in the same cable duct can both be cut by one digging machine. Look at the real path, not at the number of contracts.",
           "**The professional vocabulary.** NIST’s guide on contingency planning begins with a *business impact analysis*: which processes matter, how long they can be down and what they need. The *recovery time objective* is how fast a system should be back. The *recovery point objective* is how much recent data you can afford to lose. A list printed at 5:00 p.m. has a recovery point of 5:00 p.m.",
           "**Test the plan.** A fallback that nobody has tried is a guess. One hour on paper, on a calm day, shows which form is missing."
         ]

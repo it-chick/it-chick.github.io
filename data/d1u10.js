@@ -83,7 +83,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Business: the pharmacy near my home.\nTouchpoints: the sign (green cross and the name in white capitals), the paper bag (plain white, the name stamped in blue), the receipt (no logo, name in the printer’s font), the map listing (a photo of the storefront as the profile picture), the website (blue and gray, a different typeface).\nSame: the sign and the bag show the name. Different: the colors (green on the sign, blue on the bag and the website) and the lettering.\nLeast like the others: the website. It looks like a different company.", label:"Example answer"},
-      "This is typical. Most small businesses have one or two touchpoints that were designed, and many that just happened: a receipt from the till, a photo someone chose quickly, a website template. Those accidental touchpoints are where a clear identity helps most."
+      "This is typical. Most small businesses have one or two touchpoints that were designed, and many that just happened: a receipt from the cash register, a photo someone chose quickly, a website template. Those accidental touchpoints are where a clear identity helps most."
     ]},
     {h:"What an identity can and can’t do", body:[
       "An identity is a tool. Here is what it does well, and what it can’t do.",
@@ -105,7 +105,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 2", body:[
-      {ex:"1. Store sign above the door. Long and thin, about 2 m × 50 cm.\n2. Profile picture on map and social apps. A circle, about 1 cm on a phone.\n3. Business card. 3.5 × 2 inches.\n4. Sticker on every repaired bike. A circle, about 4 cm.\n5. Receipt or invoice. The top of an A4 page, or a narrow till roll.\n6. Social posts. Squares, 1080 × 1080 pixels.", label:"Model answer to Your turn 2"},
+      {ex:"1. Store sign above the door. Long and thin, about 2 m × 50 cm.\n2. Profile picture on map and social apps. A circle, about 1 cm on a phone.\n3. Business card. 3.5 × 2 inches.\n4. Sticker on every repaired bike. A circle, about 4 cm.\n5. Receipt or invoice. The top of an A4 page, or a narrow cash register receipt.\n6. Social posts. Squares, 1080 × 1080 pixels.", label:"Model answer to Your turn 2"},
       "Look at the shapes and sizes. The same logo must work on a 2-meter sign and in a 1-centimeter circle, on a wide strip and in a square. That is why designers test logos at many sizes and shapes before they decide. Lesson 4 is about this.",
       "The sticker is a smart idea for a repair shop: every fixed bike becomes a small moving advertisement."
     ]},
@@ -216,7 +216,7 @@ ICA.addUnit({
       "An **abstract mark** is a shape that isn’t a picture of anything: a swoosh, five linked rings, three overlapping circles. The athletic-shoe company’s swoosh was drawn in 1971 by Carolyn Davidson, then a design student. The five Olympic rings were designed by Pierre de Coubertin in 1913.",
       {list:[
         "**Strengths:** a picture or shape is small and fast to recognize, and it works across languages.",
-        "**Risks:** without the name next to it, a symbol means nothing until people have learned it. Famous symbols that stand alone were used with the name for many years first. A pictorial mark can also be too obvious: many plumbers use a tap, many cafés use a cup."
+        "**Risks:** without the name next to it, a symbol means nothing until people have learned it. Famous symbols that stand alone were used with the name for many years first. A pictorial mark can also be too obvious: many plumbers use a faucet, many cafés use a cup."
       ]},
       {tip:"An abstract mark gives you something no one else has, but it needs a story or a lot of repetition. For a small local business, use it with the name."}
     ]},
@@ -345,7 +345,7 @@ ICA.addUnit({
   /* ===================== LESSON 3 · From brief to sketches ===================== */
   {id:"d1u10-l3", title:"From brief to sketches", minutes:80,
    hook:{q:"A designer draws one logo idea, likes it, and polishes it for two days. What is the biggest risk?", options:["The first idea is often the most obvious one, the one rivals had too","Polishing takes too long","There is no risk if the designer likes it"], answer:0,
-     reveal:"**The first idea is often the most obvious one.** If you draw a cup for a café, so did the café across the street. Designers fight this by writing a clear brief, collecting words and links, and then drawing many small sketches fast. The good ideas usually come after the obvious ones are out of the way. This lesson shows the steps."},
+     reveal:"**The first idea is often the most obvious one.** If you draw a cup for a café, the café across the street may have done the same. Designers fight this by writing a clear brief, collecting words and links, and then drawing many small sketches fast. The good ideas usually come after the obvious ones are out of the way. This lesson shows the steps."},
    goals:[
      "Write an identity brief from a conversation with a client",
      "Choose three brand attributes that guide every decision",
@@ -530,7 +530,7 @@ ICA.addUnit({
     {h:"Simple, but not empty", body:[
       "“Make it simple” is the most common advice about logos. It is good advice, but simple doesn’t mean empty.",
       "In 1998 Pamela Henderson and Joseph Cote studied 195 logos and how people responded to them. They reported that the logos people recognized best were very **natural** (they look like something, or use familiar shapes), very **harmonious** (balanced, with parts that fit together), and **moderately elaborate**: not too plain, not too complex. A plain circle is simple, but nobody remembers it as yours.",
-      "The memory study in the hook points the same way. People keep the general shape, the color and maybe one special feature, not the details. In design terms, they remember the [[silhouette|silhouette]]: the outline filled with one color.",
+      "The memory study at the start of this lesson points the same way. People keep the general shape, the color and maybe one special feature, not the details. In design terms, they remember the [[silhouette|silhouette]]: the outline filled with one color.",
       {key:"Aim for one strong idea with a clear silhouette and one feature people can remember. Remove everything else."},
       {warn:"These studies show patterns, not rules. A good logo for a small business also needs time: people learn it by seeing it again and again."}
     ]},
@@ -682,7 +682,7 @@ ICA.addUnit({
       {lead:"Unit 4 taught you to build a palette and to give each color a role. A brand palette uses the same skills, for every touchpoint at once."},
       "A **[[brand-palette|brand palette]]** is the short list of colors a business uses everywhere, each with a job. Most small brands need only four to six colors:",
       {table:[["Role","Job","Practice client: La Ceiba Books"],["Main color","The color people remember","Deep green"],["Accent","Highlights, buttons, small details","Terracotta"],["Light neutral","Backgrounds, paper","Warm paper"],["Dark neutral","Body text","Near-black ink"]]},
-      "These are the [[color-roles|color roles]] from Unit 4. The [[sixty-thirty-ten|60–30–10 idea]] helps here too: lots of neutral, a good amount of the main color, a little accent. A brand that uses its accent everywhere has no accent.",
+      "These are the [[color-roles|color roles]] from Unit 4. The [[sixty-thirty-ten|60–30–10 idea]] helps here too: lots of neutral, a good amount of the main color, a little accent. If a brand uses its accent color everywhere, it’s not an accent anymore.",
       {key:"Few colors, used the same way every time, are easier to recognize than many colors used freely."}
     ]},
     {h:"Choosing the main color", body:[
@@ -854,7 +854,7 @@ ICA.addUnit({
     {h:"A graphic device", body:[
       "A **[[graphic-device|graphic device]]** is a shape, line or pattern taken from the logo and used on its own across the materials: a band of color, a frame, a repeated motif. It lets the brand be recognized even where the logo is not shown, for example on the inside of a bag or the back of a menu.",
       {fig:'<svg viewBox="0 0 340 170"><rect class="d-panel" x="6" y="6" width="150" height="158" rx="6" stroke-width="1.5"/><g class="d-rose" stroke-width="1"><circle cx="26" cy="26" r="6"/><circle cx="50" cy="26" r="6"/><circle cx="74" cy="26" r="6"/><circle cx="98" cy="26" r="6"/><circle cx="122" cy="26" r="6"/><circle cx="38" cy="46" r="6"/><circle cx="62" cy="46" r="6"/><circle cx="86" cy="46" r="6"/><circle cx="110" cy="46" r="6"/><circle cx="134" cy="46" r="6"/></g><text x="81" y="100" text-anchor="middle" font-weight="bold" letter-spacing="2">MENU</text><text x="81" y="124" text-anchor="middle" class="s">Seed band at the top</text><rect class="d-panel" x="184" y="6" width="150" height="158" rx="6" stroke-width="1.5"/><path class="d-rose" d="M200 30 L206 18 L214 28 L222 18 L228 30" stroke-width="2.5" stroke-linejoin="round"/><path class="d-rose" d="M290 140 L296 152 L304 142 L312 152 L318 140" stroke-width="2.5" stroke-linejoin="round"/><text x="259" y="92" text-anchor="middle" font-weight="bold">Gift card</text><text x="259" y="114" text-anchor="middle" class="s">Crown corners</text></svg>', alt:"Two items for Anar Juice Bar. A menu with a band of small seed circles across the top. A gift card with the small crown shape from the logo in two opposite corners.", cap:"Two graphic devices from one logo: the pomegranate’s seeds, and its crown."},
-      "Good devices are simple, flexible and clearly from **this** logo. Don’t use them everywhere: one device on a menu is a signature; ten are wallpaper."
+      "Good devices are simple, flexible and clearly from **this** logo. Don’t use them everywhere: one device on a menu helps people recognize the brand. Ten are just decoration."
     ]},
     {h:"Pictures that match", body:[
       "Photos, illustrations and icons are part of the system too. Decide a few rules so that pictures from different people still look like one brand:",
@@ -1002,8 +1002,8 @@ ICA.addUnit({
      "Make the first half of a one-page brand guide: logo versions, clear space and minimum size"
    ],
    learn:[
-    {h:"Rules that travel", body:[
-      {lead:"An identity is used by many hands: printers, sign makers, staff, friends, volunteers. A guide lets the rules travel without you."},
+    {h:"Rules that others can follow", body:[
+      {lead:"An identity is used by many hands: printers, sign makers, staff, friends, volunteers. With a guide, people can follow the rules when you’re not there."},
       "A **[[brand-guidelines|brand guide]]** (also called brand guidelines, a style guide or a brand book) is a document that explains how to use an identity. Large organizations publish guides of a hundred pages. A small business can start with one page.",
       "Some guides became famous design documents. The **New York City Transit Authority Graphics Standards Manual** of 1970, by Massimo Vignelli and Bob Noorda of the firm Unimark International, set the rules for the subway’s signs: one typeface, a color for each line, and exact layouts. **NASA’s Graphics Standards Manual** of 1976 explained how to use its red, curving “worm” logotype, designed by the firm of Richard Danne and Bruce Blackburn and introduced in 1975, on everything from letterheads to spacecraft. Both were reprinted as books in the 2010s, because designers still study them.",
       "Your guide doesn’t need to be beautiful. It needs to be clear enough that someone who has never met you uses the logo correctly."
@@ -1084,7 +1084,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       "A model: the title and version across the top; the horizontal lockup, the stacked lockup and the submark in a row, each with a short “where to use” line under it; then the clear space and minimum size rules, one per line. The exact settings are in the next part, so you can rebuild it in the lab.",
-      "Notice that the “where to use” lines do as much work as the logos. A printer who has never met Amina can now choose the right version."
+      "Notice that the “where to use” lines are as useful as the logos. A printer who has never met Amina can now choose the right version."
     ]},
     {h:"Rebuild the model", body:[
       {ex:"Page: white A4, sizes in points. Teal #1E5B5B, clay #A8432A, ink #2B2B2B.\nTitle: “Baraka Plants · Brand guide” in Zilla Slab 700, Size 24, Line height 1.20, teal, at X 36, Y 36, Width 360. “Version 1 · April” in Open Sans 400, Size 10, ink, Right alignment, at X 409, Y 44, Width 150.\nHeading “Logo” in Open Sans 700, Size 11, at X 36, Y 84, Width 200.\nHorizontal lockup: Leaf, Size 32, teal, at X 36, Y 110; “baraka” in Zilla Slab 700, Size 20, Line height 1.10, at X 74, Y 106, Width 100; “PLANTS” in Zilla Slab 400, Size 8, Tracking 300, Line height 1.10, clay, at X 75, Y 131, Width 100.\nStacked lockup: Leaf, Size 32, at X 271, Y 104; “baraka” (Center) at X 231, Y 142, Width 112; “PLANTS” (Center) at X 231, Y 167, Width 112.\nSubmark: a teal Circle at X 467, Y 110, Width 56, Height 56, with a white Leaf, Size 28, at X 481, Y 124.\nWhere to use, in Open Sans 400, Size 9, all at Y 196: “Signs, website, receipts” at X 36, Width 160; “Bags, social posts” (Center) at X 211, Width 152; “Profile pictures, stickers” (Center) at X 420, Width 150.", label:"Model answer to Your turn 3, part 1"}
@@ -1184,7 +1184,7 @@ ICA.addUnit({
     {h:"Type in a guide", body:[
       "The type section answers four questions: **which fonts**, **for what**, **at which weights and sizes**, and **where to get them**.",
       {ex:"Headings: Zilla Slab 700. Signs and posters: as large as the space allows.\nText: Open Sans 400; 600 for labels. At least 9 pt in print, 16 px on screens.\nWhere to get them: both are free under the SIL Open Font License, from Google Fonts or the type designers’ own pages.\nIf a program doesn’t have them (an office program, an email): use Georgia for headings and Arial for text, and never a third style.", label:"Example: Baraka Plants’ type section"},
-      "The last line is a **fallback**: what to use when the brand fonts are missing. Without it, people pick whatever font is nearest, and the look drifts. Show each font as a short sample, set in that font, so people can recognize it. A sample like this is called a [[type-specimen|type specimen]]."
+      "The last line is a **fallback**: what to use when the brand fonts are missing. Without it, people pick whatever font is nearest, and the look slowly changes. Show each font as a short sample, set in that font, so people can recognize it. A sample like this is called a [[type-specimen|type specimen]]."
     ]},
     {h:"A misuse sheet you can build", body:[
       "In lesson 7 you saw the common don’ts. In the guide, show two or three of them as pictures, next to one correct version. Choose the mistakes people are most likely to make with **this** logo.",
@@ -1240,7 +1240,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Tester: my neighbor, who has never designed anything.\nSticker: “the leaf in the circle”, found in five seconds. ✓\nMain color code: found, but she read the clay code first because the labels were very small. ✗\nYellow on white: “No, it says never.” ✓\nMinimum size: she found “120 px”, but asked whether that is the whole logo or only the leaf. ✗\nFix: I made the swatch labels bigger (Size 9) and changed the rule to “The horizontal lockup, measured across the leaf and the words: at least 120 px.”", label:"Example answer"},
-      "Two hesitations out of four questions is a normal first result. Every question a tester can’t answer is a question a printer would have guessed."
+      "Two hesitations out of four questions is a normal first result. Every question a tester can’t answer is something a printer would have had to guess."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Color codes with no jobs","Give each color a job, and say which may carry text"],["Naming fonts without samples","Show a short sample set in each font"],["No fallback fonts","Name what to use when the brand fonts are missing"],["Don’ts with no correct version","Show the correct one first, then the don’ts"],["Several mistakes in one don’t","One mistake per panel, each labeled"],["Never testing the guide","Ask someone who didn’t make it to use it"]]}
@@ -1367,7 +1367,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {table:[["Touchpoint","Version and colors","Limit to watch"],["Door sign","Horizontal lockup; deep blue on white","Read from the parking lot: big, no thin tracking"],["Swim caps","Submark (waves); white on blue caps","Printed on a curved, stretchy surface: bold and simple"],["Profile picture","Submark centered","Round crop; tiny size"],["Schedule","Horizontal lockup, small, at the top; blue and black","Often photocopied in black: needs the one-color version"],["Level stickers","Stacked lockup; seasonal wave color","Small and round; children should enjoy it"]]},
-      "Notice how often the **submark** and the **one-color version** appear. These are the versions people forget to design, and the ones real life uses most."
+      "Notice how often the **submark** and the **one-color version** appear. These are the versions people forget to design, and the ones you need most in real life."
     ]},
     {h:"A launch post", body:[
       {h:"Your turn 2"},
@@ -1479,7 +1479,7 @@ ICA.addUnit({
       "Trademark rights are **territorial**. WIPO explains that protection is national or regional: you get it by registering with the trademark office of each country or region where you want it. A **[[trademark-registration|registration]]** in Japan protects a mark in Japan, not in Brazil or Kenya. Some offices cover several countries at once, such as the European Union’s office and two regional offices in Africa. WIPO’s **Madrid System** lets a business file one international application that names many member countries, but protection is still decided country by country.",
       "Registration also covers **specific goods and services**. Applicants list them in **[[trademark-class|classes]]**, using an international system called the **Nice Classification**. It has **45 classes**: 34 for goods and 11 for services. WIPO says about 150 trademark offices use it.",
       {ex:"Class 30 includes bread and pastry, so a bakery’s goods go there.\nClass 43 covers services for providing food and drink, such as cafés.\nClass 12 includes vehicles, such as bicycles.\nSo if a bakery registered “Hoshi” for bread in class 30, that wouldn’t automatically block a bicycle brand called Hoshi in class 12, unless customers would connect them.", label:"Example: classes (checked against the Nice Classification)"},
-      "That is why two unrelated businesses can share a name. In the United States, for example, an airline and a maker of kitchen taps both use the name Delta. Customers don’t think one makes the other.",
+      "That is why two unrelated businesses can share a name. In the United States, for example, an airline and a maker of kitchen faucets both use the name Delta. Customers don’t think one makes the other.",
       {list:[
         "**First to file, or first to use?** In many countries, rights go mainly to whoever registers first. In some countries, such as the United States and the United Kingdom, using a mark in trade also gives some rights, but registration gives much stronger ones.",
         "**How long?** WIPO says registration usually lasts ten years and can be renewed again and again for a fee. The brewery triangle from lesson 1 has been on the UK register since 1876."
@@ -1829,7 +1829,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"1 Logo: horizontal lockup for the sign, cards and receipts; stacked for posts; the chain link in a yellow circle for stickers and the profile picture.\n2 Colors: navy #1F3A5F for text and the logo; signal yellow #F4B942 for shapes only, never text on white (1.77 : 1); warm white #FBF6EE for backgrounds.\n3 Type: Jost 600 for names and headings, Inter for everything else.\n4 Clear space: keep the height of the chain link empty around the logo.\n5 Don’t: stretch the logo, or put it on busy photos.", label:"Model answer to Your turn 2"},
-      "Rule 2 does the most work. “Never text on white” stops the mistake that a volunteer with a yellow brand color makes first."
+      "Rule 2 is the most useful. “Never text on white” stops the mistake that a volunteer with a yellow brand color makes first."
     ]},
     {h:"The last checks", body:[
       {h:"Your turn 3"},
@@ -2031,7 +2031,7 @@ ICA.addUnit({
      pro:[
       "The categories are tools for thinking, not strict boxes. A letter shaped like an object is both a lettermark and a pictorial mark; many brands use a combination mark on signs and only the symbol on apps. Plan these as one system with versions.",
       "Pictorial marks risk the obvious: tools of the trade are used by every rival. Abstract marks give something unique, but they need repetition or a story, which a small business may not be able to afford.",
-      "Emblems need a simplified version for small sizes, embroidery and favicons. Mascots need a drawing guide (poses, expressions, line weight) or they drift with each new illustrator.",
+      "Emblems need a simplified version for small sizes, embroidery and favicons. Mascots need a drawing guide (poses, expressions, line weight) or they slowly change with each new illustrator.",
       "Famous examples, described in words: a flowing red script for a soft drink (wordmark); IBM’s striped letters by Paul Rand (lettermark); an apple with a bite (pictorial); a swoosh by Carolyn Davidson, 1971, and five linked rings by Pierre de Coubertin, 1913 (abstract)."
      ]
     },
@@ -2127,7 +2127,7 @@ ICA.addUnit({
      pro:[
       "**Flexible identities** keep some parts fixed (shape, typeface) and vary others (color, pattern, content) inside written rules. They need more governance, not less.",
       "Most systems break in type, pictures and words, not in the logo. Audit real materials regularly and fix the templates as well as the individual items.",
-      "Build devices from simple parts of the mark: a seed, a vein, a corner. Use them sparingly: one device on a menu is a signature; ten are wallpaper.",
+      "Build devices from simple parts of the mark: a seed, a vein, a corner. Use them sparingly: one device on a menu helps people recognize the brand. Ten are just decoration.",
       "Document the system in a guide (see brand guidelines) and provide templates for the most common jobs."
      ]
     },
@@ -2152,7 +2152,7 @@ ICA.addUnit({
       "Write for non-designers: plain words, a picture for each rule, file names and where to find them. Date the guide and say who decides questions it doesn’t answer.",
       "Rules about **how** a color may be used (“never for text on white”) prevent more errors than codes alone.",
       "Larger guides add grids and layouts, photography and illustration direction, icon sets, motion, accessibility requirements and co-branding rules. Add sections only when real work needs them.",
-      "Keep the guide and the templates in step. When the identity changes, update both and remove old files."
+      "Make sure the guide and the templates always match. When the identity changes, update both and remove old files."
      ]
     },
     related:["identity-systems","logo-scalability","brand-color-type","multi-page-consistency"],

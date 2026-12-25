@@ -1001,7 +1001,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "The studies don’t cancel each other. The places, years, prices and methods were different. In one, a whole area was connected. In the other, single homes were. The first result is also debated. In 2020 the economists Gunther Bensch, Gunnar Gotz and Jörg Peters published a comment on it. They doubted that its method could fully separate the effect of electricity from other differences between the areas. A home with a power line but no money for appliances gets a light bulb and little more. As in the factories, electricity needed company."
+            "The studies don’t cancel each other. The places, years, prices and methods were different. In one, a whole area was connected. In the other, single homes were. The first result is also debated. In 2020 the economists Gunther Bensch, Gunnar Gotz and Jörg Peters published a comment on it. They doubted that its method could fully separate the effect of electricity from other differences between the areas. A home with a power line but no money for appliances gets a light bulb and little more. As in the factories, electricity needed other things too."
           ]
         },
         {
@@ -1579,7 +1579,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 350\"><path class=\"d-sage\" d=\"M4 60 H336 V130 H4z\" stroke-width=\"2\"/><path class=\"d-rose\" d=\"M4 130 H336 V218 H4z\" stroke-width=\"2\"/><path class=\"d-lup\" d=\"M4 218 H336 V300 H4z\" stroke-width=\"2\"/><path class=\"d-gold\" d=\"M10 60 Q56 104 102 60z\" stroke-width=\"2\"/><text class=\"s\" x=\"56\" y=\"50\" text-anchor=\"middle\">pond</text><text class=\"s\" x=\"56\" y=\"118\" text-anchor=\"middle\">germs</text><path class=\"d-ink\" d=\"M150 34 V180\" stroke-width=\"6\" fill=\"none\"/><path class=\"d-ink\" d=\"M264 34 V268\" stroke-width=\"6\" fill=\"none\"/><text class=\"s\" x=\"150\" y=\"24\" text-anchor=\"middle\">shallow well</text><text class=\"s\" x=\"264\" y=\"24\" text-anchor=\"middle\">deep well</text><text class=\"s\" x=\"70\" y=\"166\" text-anchor=\"middle\">arsenic from</text><text class=\"s\" x=\"70\" y=\"183\" text-anchor=\"middle\">the rocks</text><text class=\"s\" x=\"206\" y=\"166\" text-anchor=\"middle\">water</text><text class=\"s\" x=\"206\" y=\"183\" text-anchor=\"middle\">looks clean</text><text class=\"s\" x=\"130\" y=\"252\" text-anchor=\"middle\">little arsenic</text><text class=\"s\" x=\"130\" y=\"269\" text-anchor=\"middle\">in most places</text><text class=\"s\" x=\"170\" y=\"322\" text-anchor=\"middle\">Clear water, no smell, no taste:</text><text class=\"s\" x=\"170\" y=\"339\" text-anchor=\"middle\">only a test shows the difference.</text></svg>",
               alt:"A drawing of the ground in layers. At the top is a pond with germs. A shallow well reaches a middle layer where arsenic comes from the rocks, and its water looks clean. A deep well reaches a lower layer with little arsenic in most places. Text at the bottom says: clear water, no smell, no taste, only a test shows the difference.",
-              cap:"The well solved one problem and reached another that nobody could see."
+              cap:"The well solved one problem and led to another that nobody could see."
             },
             "In 2000 a paper in the *Bulletin of the World Health Organization* called it a public health emergency. Testers later painted safe wells green and unsafe ones red, so that families could move to a safer well nearby. In 2016, Human Rights Watch reported that about 20 million people were still drinking water with too much arsenic."
           ]
@@ -1651,7 +1651,7 @@ ICA.addUnit({
                   "Nobody would build a well or a medicine if every surprise led to punishment",
                   "Those who earn from a product are in the best place to test it and to pay for repairs"
                 ],
-                ["Hindsight is unfair: after the event, every sign looks clear", "If “we didn’t know” is always enough, it pays not to look"],
+                ["Hindsight is unfair: after the event, every sign looks clear", "If “we didn’t know” is always enough, people gain by not looking"],
                 ["Honest makers report problems sooner when they aren’t afraid", "The people who were harmed need help, whoever was at fault"]
               ]
             },
@@ -1678,7 +1678,7 @@ ICA.addUnit({
                 "**Targets at work:** people do what is counted.",
                 "**App updates** that fix one thing and break another.",
                 "**School rules about AI** that push students to hide their use of it.",
-                "**News about a “miracle” solution.** Look for the second circle."
+                "**News about a “miracle” solution.** Look for the second effects."
               ]
             }
           ]

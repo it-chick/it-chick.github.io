@@ -64,10 +64,10 @@ ICA.addUnit({
       "The Council of Europe faced the same question. In 1994 its Parliamentary Assembly wrote that Armenia, Azerbaijan and Georgia could apply “in view of their cultural links with Europe”, if they said clearly that they wished to be part of Europe. Here a country’s own wish was part of the answer. All three joined, in 1999 and 2001.",
       {key:"Nobody measured a map in these cases. Geography opened or closed a door, and politics decided who came through it."}
     ]},
-    {h:"Names that push and names that pull", body:[
+    {h:"Names that others give, and names that people choose", body:[
       "The words for parts of Europe have histories too.",
       "In *Inventing Eastern Europe* (1994), the historian Larry Wolff argued that “Eastern Europe” as one half of the continent was an idea of the 1700s. Travelers and writers from Paris and London described a less “civilized” east, and so made their own west look better. In *Imagining the Balkans* (1997), the Bulgarian-born historian Maria Todorova studied a similar story about the southeast. She showed how “Balkan” became an insult in Western writing. She also argued that the Balkans were not treated as Europe’s opposite, as the Orient was, but as its incomplete self.",
-      "People in the region have answered with names of their own. In an essay of 1983, the Czech writer Milan Kundera wrote that Prague, Warsaw and Budapest belonged to the culture of the West and had been taken from it by Soviet power. He called these places **[[eura-central-europe|Central Europe]]**. The name spread, because it let people describe themselves. It also drew criticism: if *we* are Central, who is left in the East? Some Ukrainian and Balkan writers felt that the door had closed behind the Czechs and Poles.",
+      "People in the region have answered with names of their own. In an essay of 1983, the Czech writer Milan Kundera wrote that Prague, Warsaw and Budapest belonged to the culture of the West and had been taken from it by Soviet power. He called these places **[[eura-central-europe|Central Europe]]**. The name spread, because it let people describe themselves. It also drew criticism: if *we* are Central, who is left in the East? Some Ukrainian and Balkan writers felt that the Czechs and Poles had gotten in and closed the door on everyone else.",
       {ex:"**A sentence from a travel site:** “Prague is one of the prettiest cities in Eastern Europe.”\n\n**What it does.** It uses a Cold War label for a city that is farther west than Vienna. Many Czechs would call the country Central European.\n\n**Three careful choices.** (1) Name the country: “in Czechia”. (2) Use the name that the people there use most: “in Central Europe”. (3) Keep “Eastern Europe” if you need it, and say what you mean: “the former communist states of Eastern Europe”.\n\n**Common mistake:** thinking that one of the names is the neutral, scientific one. Each has a history, so say which you use and why.", label:"Example: choosing a name for a region"}
     ]},
     {h:"A long flight to a football match", body:[
@@ -232,7 +232,7 @@ ICA.addUnit({
     ]},
     {h:"Not everyone was happy", body:[
       "Apple, whose phones used another plug, argued that one required plug would slow down invention. It also said that a sudden change would turn working cables into waste. Consumer groups answered that people had waited long enough. The lawmakers wrote in a way to update the rule, so that a better plug can replace USB-C later.",
-      "In 2023, more than a year before the deadline, Apple changed its new iPhones to USB-C. It didn’t do this only for Europe. This is an example of how EU rules can travel, a pattern described in *Governing technology* (Unit 13).",
+      "In 2023, more than a year before the deadline, Apple changed its new iPhones to USB-C. It didn’t do this only for Europe. This is an example of how EU rules can spread outside the EU, a pattern described in *Governing technology* (Unit 13).",
       "Did the law cut waste? Buyers can now choose a phone without a charger in the box. But the old cables had to go somewhere, and by December 2026 there was still little independent research on the total effect. A careful sentence would be: “The law was designed to cut waste, and it’s too early to say by how much.”"
     ]},
     {h:"Is this democratic enough?", body:[
@@ -246,7 +246,7 @@ ICA.addUnit({
       "Turnout is part of the debate. About 51% of voters took part in the 2024 European elections. Some see this as a sign of weak ties. Others answer that turnout alone can’t show if people accept a system.",
       {key:"Two questions help with any EU rule. Who voted for it? And who could have stopped it?"}
     ]},
-    {h:"Doors for citizens", body:[
+    {h:"How citizens can take part", body:[
       {list:[
         "**Vote** for the European Parliament every five years, and for the national government that has a seat in the Council.",
         "**Comment.** The Commission’s “Have your say” website collects opinions on plans, in any official language.",
@@ -407,11 +407,11 @@ ICA.addUnit({
         ["Türkiye and Georgia","Candidates since 1999 and 2023. Talks with Türkiye are frozen, and Georgia’s haven’t begun."],
         ["Kosovo","Applied in 2022. It isn’t a candidate; five EU members don’t recognize it."]
       ]},
-      "Not everyone wants the door. Norwegians voted no in 1972 and in 1994. On August 29, 2026, Icelanders narrowly rejected a plan to restart talks that had stopped in 2013. Fishing grounds were a large part of the debate, as they had been in Norway and Greenland."
+      "Not everyone wants to join. Norwegians voted no in 1972 and in 1994. On August 29, 2026, Icelanders narrowly rejected a plan to restart talks that had stopped in 2013. Fishing grounds were a large part of the debate, as they had been in Norway and Greenland."
     ]},
     {h:"Does the promise change a country?", body:[
       "Frank Schimmelfennig and Ulrich Sedelmeier (2004) studied the countries that joined in 2004. They found that the EU’s conditions worked best when two things were true. The reward was clear and believable, and the changes didn’t cost leaders too much power.",
-      "The countries that wait today test this idea. When the reward seems far away, leaders have less reason to take risks. The political scientist Florian Bieber (2018) described how some governments in the Western Balkans hold elections but tilt the field against their rivals. He gave two reasons. Earlier reformers hadn’t built strong, independent institutions. And the EU’s power to change countries had become weaker.",
+      "The countries that wait today test this idea. When the reward seems far away, leaders have less reason to take risks. The political scientist Florian Bieber (2018) described how some governments in the Western Balkans hold elections but make the contest unfair for their rivals. He gave two reasons. Earlier reformers hadn’t built strong, independent institutions. And the EU’s power to change countries had become weaker.",
       "So what should the EU do? The main positions in 2026 were these:",
       {list:[
         "**Move faster.** Many governments in the north and east say that delay leaves the neighbors open to pressure from Russia.",
@@ -546,7 +546,7 @@ ICA.addUnit({
   /* ===================== LESSON 4 ===================== */
   {id:"e4u28-l4",
   read: [{book:"osecon", where:"Chapter 29, section 29.4 “Exchange Rate Policies”", note:"See “A Merged Currency”: what a country gives up when it shares its money with others."}], title:"One currency, many budgets", minutes:60,
-   hook:{q:"On January 1, 2026, Bulgaria changed its lev into euros at 1.95583 to 1. Which country had already used exactly that rate for its old money?", options:["Germany","Finland","Croatia","Slovenia"], answer:0, reveal:"**Germany.** In 1999, one euro was fixed at 1.95583 German marks. Bulgaria had tied the lev to the mark, one to one, after its crisis of the 1990s. When the mark became the euro, the lev followed at the same rate. So Bulgaria had shared the euro’s ups and downs for 27 years before it got a seat at the table. This lesson asks what a country gains and gives up when it shares its money."},
+   hook:{q:"On January 1, 2026, Bulgaria changed its lev into euros at 1.95583 to 1. Which country had already used exactly that rate for its old money?", options:["Germany","Finland","Croatia","Slovenia"], answer:0, reveal:"**Germany.** In 1999, one euro was fixed at 1.95583 German marks. Bulgaria had tied the lev to the mark, one to one, after its crisis of the 1990s. When the mark became the euro, the lev followed at the same rate. So Bulgaria had shared the euro’s ups and downs for 27 years before it had a say in the decisions. This lesson asks what a country gains and gives up when it shares its money."},
    goals:[
      "Describe a change of currency from a shopper’s side of the counter",
      "Explain why one interest rate can’t fit 21 economies equally well",
@@ -582,7 +582,7 @@ ICA.addUnit({
         ["Debt up to 60%","In mid-2026 the euro area’s average was about 89%. Greece and Italy each owed about 140%, and Estonia about a quarter."],
         ["Fines for breaking the rules","They’re possible, but governments argue long before it comes to that."]
       ]},
-      "In 2024 the rules were rewritten. Each country now plans its spending for four or five years, or for up to seven if it promises reforms and investment. In 2025 another door was opened. For some years, countries may spend up to 1.5% of GDP more on defense without breaking the rules.",
+      "In 2024 the rules were rewritten. Each country now plans its spending for four or five years, or for up to seven if it promises reforms and investment. In 2025 another exception was added. For some years, countries may spend up to 1.5% of GDP more on defense without breaking the rules.",
       "Germany changed even more. Since 2009 its constitution had limited new federal debt very strictly. In March 2025, a two-thirds majority in parliament loosened that limit for defense. It also created a fund of 500 billion euros for railways, bridges, energy and other public works."
     ]},
     {h:"The night they borrowed together", body:[
@@ -744,13 +744,13 @@ ICA.addUnit({
         ["Liberal","Mostly people with low incomes, with small payments. Others buy private cover","The United Kingdom, Ireland"],
         ["Southern","Good pensions, less help for the young, and a large role for the family","Italy, Spain, Greece"]
       ]},
-      "The types are useful for asking questions, but no country fits one perfectly. Britain’s health service treats everyone, without insurance. Critics pointed out that the first version said little about unpaid care, most of which is done by women. And the countries that joined the EU after 2004 don’t fit easily. Estonia has low taxes and a lean state, and Slovenia has a broad one.",
+      "The types are useful for asking questions, but no country fits one perfectly. Britain’s health service treats everyone, without insurance. Critics pointed out that the first version said little about unpaid care, most of which is done by women. And the countries that joined the EU after 2004 don’t fit easily. Estonia has low taxes and a smaller welfare state, and Slovenia has a larger one.",
       "How large is the difference? In 2024, social benefits made up about 27% of the EU’s GDP. The share ran from about 12% in Ireland to about 32% in Finland and France. Pensions are the largest part nearly everywhere, and health care comes second.",
       {ex:"**The figure:** in 2024, Ireland spent about 12% of its GDP on social benefits, and Finland about 32%.\n\n**A quick conclusion:** “Ireland looks after its people about a third as well.”\n\n**Three checks.**\n\n1. **The bottom of the fraction.** Large foreign companies book profits in Ireland. This makes its GDP very big compared with what people there really earn, so every share of GDP looks small.\n2. **The age of the people.** Ireland has a young population, so it pays fewer pensions.\n3. **What is counted.** The figure shows spending, not results.\n\n**A careful sentence:** “Ireland spends a smaller share of GDP on benefits than Finland, partly because its population is younger and its GDP is unusually large.”", label:"Example: reading a spending figure"}
     ]},
     {h:"Three workers for one pensioner", body:[
       "Europe is getting older. In 2025, the median age in the EU was about 45: half of the people were older and half younger. There were about three people of working age for each person aged 65 or over ({{population-ageing-dependency}} explains how this is counted). Women have far fewer children, on average, than the 2.1 that keep a population the same size.",
-      "The averages hide two maps. Some regions, such as those around Dublin and Stockholm, are growing. Others are getting old and empty: parts of eastern Germany, inland Spain, southern Italy, Latvia and Bulgaria. Young people move to the big cities or abroad. Then the school closes, then the bus stops coming, and the people who stay have a longer way to the doctor.",
+      "The averages hide big differences. Some regions, such as those around Dublin and Stockholm, are growing. Others are getting old and empty: parts of eastern Germany, inland Spain, southern Italy, Latvia and Bulgaria. Young people move to the big cities or abroad. Then the school closes, then the bus stops coming, and the people who stay have a longer way to the doctor.",
       "Governments can ask people to work longer, pay more, have more children, or welcome more workers from abroad. Most do some of each. Here is how four of them have acted.",
       {table:[
         ["Country","What it did","What happened next"],
@@ -941,7 +941,7 @@ ICA.addUnit({
       "Behind the numbers there is a larger question. Since 1949, Europe has depended on the United States. Could it defend itself alone? This goal is often called **[[eura-strategic-autonomy|strategic autonomy]]**, and scholars disagree about it. Hugo Meijer and Stephen Brooks (2021) argued that Europe couldn’t replace the United States soon, because its armies lack key abilities and its governments see different dangers. A year earlier, Barry Posen (2020) had come to a different answer. In his analysis, Europeans were in a better position to defend themselves than many people think.",
       "Others question the goal itself. Peace groups and some economists say that 5% will take money from hospitals and climate work, and that more weapons can make neighbors more afraid. Governments near Russia reply that a war would cost far more."
     ]},
-    {h:"What it means at the kitchen table", body:[
+    {h:"What it means in daily life", body:[
       {list:[
         "**A closed road.** Finland closed all its road crossings to Russia in December 2023. Its government said that Russia was sending migrants to the border on purpose, which Russia denied. In December 2026 they were still closed. Many of Finland’s Russian speakers have parents or grandparents on the other side, and have protested. Lawyers have asked how people can now apply for asylum there.",
         "**A people in four states.** The Sámi live in Norway, Sweden, Finland and Russia. After the Cold War, groups from all four countries came together in the Saami Council. In April 2022, the Council put its work with the member groups in Russia on hold. People lost meetings that had united them for thirty years.",
@@ -1190,7 +1190,7 @@ ICA.addUnit({
       {tip:"The Council of the EU publishes a dated page for each candidate. Use it before you cite a status."}
      ],
      pro:[
-      "**Does conditionality work?** Schimmelfennig and Sedelmeier (2004) found that rules spread when the reward was believable and the cost for governments was low. When either is missing, laws may be passed on paper only. Bieber (2018) described “competitive authoritarianism” in the Western Balkans: elections are held, but the field isn’t level. He pointed to weak institutions and to the EU’s weaker influence.",
+      "**Does conditionality work?** Schimmelfennig and Sedelmeier (2004) found that rules spread when the reward was believable and the cost for governments was low. When either is missing, laws may be passed on paper only. Bieber (2018) described “competitive authoritarianism” in the Western Balkans: elections are held, but the contest isn’t fair. He pointed to weak institutions and to the EU’s weaker influence.",
       "**The reform debate.** Supporters of fast enlargement stress security after 2022. Others want fewer vetoes before the Union grows beyond 30. Proposals for step-by-step entry offer parts of the single market early. Critics fear a permanent waiting room.",
       "**Brexit.** The result was 51.9% to 48.1%, on a turnout of 72%. Hobolt (2016) found strong divisions by education, income and age. Dhingra and Sampson (2022) reviewed studies of the early economic effects, such as higher prices, lower investment and slower growth. Northern Ireland follows some EU rules for goods, so that the land border can stay open (Windsor Framework, 2023).",
       "**Research design.** Compare candidates with similar starting points but different prospects of joining, and check whether change comes before or after a promise. *Case studies, comparison and process tracing* (Unit 3) shows how to choose cases."
@@ -1278,7 +1278,7 @@ ICA.addUnit({
      builder:[
       "**Two promises.** NATO’s Article 5 (1949) says that an armed attack on one is an attack on all, and each ally takes the action that it deems necessary. The EU’s Article 42.7 speaks of help “by all the means in their power”, and respects neutral members and NATO. The first was used after September 11, 2001, the second by France in 2015.",
       "**Money.** By 2026, NATO estimated that nearly all its members spent 2% of GDP or more. In The Hague in 2025 they set a goal of 5% by 2035: 3.5% for armed forces and up to 1.5% for related needs.",
-      "**Neutrality in motion.** In September 2026, Swiss voters rejected a stricter neutrality article. In December 2026, Ireland’s parliament voted to end the rule that larger missions abroad need a UN mandate. The president then asked the Supreme Court to check the law.",
+      "**Changes in neutrality.** In September 2026, Swiss voters rejected a stricter neutrality article. In December 2026, Ireland’s parliament voted to end the rule that larger missions abroad need a UN mandate. The president then asked the Supreme Court to check the law.",
       "**People.** 4.38 million people from Ukraine had temporary protection in the EU in October 2026. Finland’s road border with Russia has been closed since December 2023, which separates families."
      ],
      pro:[

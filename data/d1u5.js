@@ -188,7 +188,7 @@ ICA.addUnit({
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Check your own app’s families", how:["Open a word processor or notes app you use.","Choose its default typeface and look for its styles: which weights and italics does it offer?","Find one typeface in the list that has only one weight. What do you think it was made for?"]},
      {t:"Fix one document", how:["Choose a document or notice you made before, such as a list, a letter or a sign.","Use only one family. Make the most important line heavier or bigger, and the rest regular.","Remove any extra typefaces."]},
-     {t:"Reflect", how:["Which word do you use now for the design, and which for the file?","Where did one family with two or three weights do enough work?"]}
+     {t:"Reflect", how:["Which word do you use now for the design, and which for the file?","Where did one family with two or three weights work well enough?"]}
    ], proof:"A starting type-only poster and a business card in the Design Lab, notes on three typefaces’ weights, and a list of the styles on one package."},
    read:[{book:"gdppf", where:"Chapter 3, Section 3.2 “Visual Elements — Basic Things That Can be Seen”", note:"Optional. In the part on type, look for how italics started as their own category and became part of families."}],
    sources:[
@@ -288,7 +288,7 @@ ICA.addUnit({
     ]},
     {h:"Same size, different size", body:[
       {h:"Your turn 3"},
-      "Prove the hook of this lesson in the Type tester.",
+      "Test this lesson’s opening idea in the Type tester.",
       {lab:"design", tool:"type", task:"d1u5-l2-s2", textLabel:"Your brief", t:"Your turn 3: same size, different size",
        prompt:"In the Type tester, keep the size at 18 px and switch between five typefaces. Put them in order from the one that looks smallest to the one that looks largest, and note the reason using this lesson’s words.",
        text:"**Same size, different size.**\n\n**Steps:**\nFirst, open the **Type tester**. Set **Size** to 18 px and leave the other sliders as they are.\nThen look at the sample text in **EB Garamond**, **Bodoni Moda**, **Jost**, **Inter** and **Atkinson Hyperlegible**, one after another. Don’t change the size.\nNext, put the five in order, from the one that **looks** smallest to the one that **looks** largest.\nFinally, for the smallest and the largest, write one sentence each, using at least one word from this lesson (x-height, counter, aperture, stroke contrast).\n\n**Extra:** type **Il1 O0 rn m** in **Your own text**. In which typeface are these easiest to tell apart?",
@@ -444,7 +444,7 @@ ICA.addUnit({
       "A table of the twelve, with the feature to look for, is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**The twelve typefaces, and what gives each one away.**",
+      "**The twelve typefaces, and how to recognize each one.**",
       {table:[["Typeface","Group: what to look for"],["EB Garamond","Old-style serif: angled stress, small x-height"],["Baskervville","Transitional serif: sharper contrast, upright stress"],["Bodoni Moda","Modern serif: hair-thin lines, heavy stems"],["Zilla Slab","Slab serif: block serifs"],["Jost","Geometric sans: round o, pointed letters"],["Open Sans","Humanist sans: open c and e"],["Inter","Grotesque sans: even, neutral strokes"],["Atkinson Hyperlegible","Sans for legibility: very different I, l and 1 (type Il1 in Your own text)"],["Red Hat Mono","Monospace: wide i, narrow m"],["Pacifico","Script: joined, brush-like letters"],["Bebas Neue","Display: tall narrow capitals only"],["Comic Relief","Casual: hand-drawn, uneven letters"]]},
       "Eight or more right is a strong start. The finer serif groups are the hardest to tell apart. Atkinson Hyperlegible and Comic Relief don’t fit neatly into one group: many typefaces mix features."
     ]},
@@ -549,7 +549,7 @@ ICA.addUnit({
       {t:"It covers only the Latin alphabet", ok:true, why:"ATypI said that the classification no longer fit its global work."},
       {t:"Computers can now classify typefaces automatically", why:"ATypI didn’t give this as a reason."},
       {t:"Serif typefaces are no longer designed", why:"Designers still make serif typefaces, and people use them widely."},
-      {t:"It had too few groups for sans serifs only", why:"The main reason wasn’t the number of groups for sans serifs."}
+      {t:"Its only problem was too few sans serif groups", why:"The main reason wasn’t the number of groups for sans serifs."}
     ]},
     {id:"d1u5-l3-x7", after:8, type:"match", q:"Match each style to its writing system and use.", pairs:[
       ["Mincho","Japanese, often for book text","Mincho has thin horizontal and thick vertical strokes, which come from the brush."],
@@ -558,7 +558,7 @@ ICA.addUnit({
       ["Nastaliq","Persian and Urdu, with sloping lines","In Nastaliq, the words slope down toward the baseline."]
     ]},
     {id:"d1u5-l3-x8", after:14, type:"mcq", q:"A typeface has no serifs but a slight thick and thin in its strokes, like pen writing. Two designers disagree: one says “humanist sans”, the other “it doesn’t fit any group”. What is the best response?", options:[
-      {t:"Describe what you see, because the label matters less", ok:true, why:"The groups are only tools, and many typefaces mix features from several of them."},
+      {t:"Describe what you see, because that matters more than the label", ok:true, why:"The groups are only tools, and many typefaces mix features from several of them."},
       {t:"Look up the one correct group in the official world list", why:"There isn’t a single official system any more."},
       {t:"It must be a serif, because it has contrast", why:"Contrast and serifs are two different things, and this typeface has no serifs."},
       {t:"Stop using it, because typefaces outside a group are badly designed", why:"Many typefaces mix features, and designers often do it on purpose."}
@@ -594,15 +594,15 @@ ICA.addUnit({
     {h:"The brush and the chisel", body:[
       "The Roman capitals we use come from inscriptions in stone. A famous example is the base of Trajan’s Column in Rome, from the year 113. Its capitals have serifs, gentle thick and thin strokes, and careful proportions.",
       "Where did the serifs come from? In 1968 Edward Catich, a priest and sign painter, argued that the letters were first painted on the stone with a flat brush, then carved. The brush made the serifs and the thick and thin. Other historians think the chisel itself explains them. The question isn’t fully settled.",
-      "Romans wrote everyday text with other, quicker hands. Our small letters came much later. Around the year 800, scribes in Charlemagne’s empire developed a clear, round book hand, the **[[carolingian-minuscule|Carolingian minuscule]]**. Most of our lowercase letters still follow its shapes."
+      "Romans wrote everyday text in other, quicker styles of handwriting. Our small letters came much later. Around the year 800, scribes in Charlemagne’s empire developed a clear, round style of handwriting for books, the **[[carolingian-minuscule|Carolingian minuscule]]**. Most of our lowercase letters still follow its shapes."
     ]},
     {h:"The broad pen", body:[
       "For centuries, European scribes wrote with a quill or reed cut to a flat, **[[broad-nib-pen|broad nib]]**. They held it at one angle. When the pen moves along the edge, the line is thin; when it moves across the edge, the line is thick.",
       {fig:'<svg viewBox="0 0 340 190"><g transform="translate(40 30) rotate(-30)"><rect class="d-gold" x="-14" y="-3" width="28" height="6" stroke-width="2"/></g><path class="d-soft" d="M40 30 L20 66" stroke-width="1.5" stroke-dasharray="3 3"/><text class="s" x="60" y="26">pen held</text><text class="s" x="60" y="40">at an angle</text><path class="d-inkf" fill-rule="evenodd" d="M210.2 102 A45.1 50.9 0 1 0 120 102 A45.1 50.9 0 1 0 210.2 102 Z M193.8 88.6 A31.7 41.3 -25 1 0 136.4 115.4 A31.7 41.3 -25 1 0 193.8 88.6 Z"/><path class="d-rose" d="M126 60 L210 160" stroke-width="2" stroke-dasharray="5 4"/><text x="170" y="182" text-anchor="middle" font-weight="bold">Thin where the pen moves along its edge</text><path class="d-ink" d="M254 96 L304 67" stroke-width="3"/><path class="d-ink" d="M262 108 L286 150" stroke-width="12"/><text class="s" x="282" y="56" text-anchor="middle">along the edge: thin</text><text class="s" x="300" y="166" text-anchor="middle">across: thick</text></svg>', alt:"A small flat pen tip drawn at an angle of about 30 degrees. Next to it a large o whose thin parts are at top left and bottom right, with a dashed line through them that leans backward. On the right, a thin line drawn in the same direction as the pen edge, labeled along the edge: thin, and a thick stroke drawn across that direction, labeled across: thick.", cap:"How a broad pen makes angled stress."},
-      "This is why old-style letters have **angled stress**: the thinnest parts of the o are where the pen moved along its edge, at the top left and bottom right, so a line through them leans. The broad pen made two very different book hands:",
+      "This is why old-style letters have **angled stress**: the thinnest parts of the o are where the pen moved along its edge, at the top left and bottom right, so a line through them leans. The broad pen made two very different styles of handwriting for books:",
       {list:[
         "**Blackletter** in northern Europe from about the 1100s: narrow, dark and angular, which saved space on expensive parchment.",
-        "**Humanist** writing in Italy in the 1400s: scholars copied the round Carolingian hand from old manuscripts, thinking it was ancient. It became the model for the first roman type."
+        "**Humanist** writing in Italy in the 1400s: scholars copied the round Carolingian style of writing from old manuscripts, thinking it was ancient. It became the model for the first roman type."
       ]}
     ]},
     {h:"Metal type", body:[
@@ -615,7 +615,7 @@ ICA.addUnit({
     {h:"Sharper tools, sharper letters", body:[
       "In the 1700s, tools and taste changed. Writing masters taught elegant handwriting with a flexible, **[[pointed-pen|pointed pen]]**: press harder and the two halves of the nib spread to make a thick stroke; press lightly for a hairline. Copperplate engraving could cut lines thinner than any punch.",
       {fig:'<svg viewBox="0 0 340 170"><path class="d-inkf" fill-rule="evenodd" d="M112.8 67 A40.4 45.6 0 1 0 32 67 A40.4 45.6 0 1 0 112.8 67 Z M98.1 55 A28.4 37 -25 1 0 46.7 79 A28.4 37 -25 1 0 98.1 55 Z"/><path class="d-inkf" fill-rule="evenodd" d="M301.1 67 A39.6 45.6 0 1 0 222 67 A39.6 45.6 0 1 0 301.1 67 Z M283.1 67 A21.5 41.3 0 1 0 240.1 67 A21.5 41.3 0 1 0 283.1 67 Z"/><path class="d-rose" d="M40 46 L112 118" stroke-width="1.5" stroke-dasharray="4 3"/><path class="d-rose" d="M261.6 40 V120" stroke-width="1.5" stroke-dasharray="4 3"/><text x="72" y="146" text-anchor="middle" font-weight="bold">Broad pen</text><text class="s" x="72" y="162" text-anchor="middle">thickness from the angle</text><text x="262" y="146" text-anchor="middle" font-weight="bold">Pointed pen</text><text class="s" x="262" y="162" text-anchor="middle">thickness from pressure</text></svg>', alt:"Left, an o made with a broad pen: thin parts at top left and bottom right, with a leaning dashed line through them. Right, an o in the pointed-pen style: hair-thin top and bottom, heavy sides, with a vertical dashed line through the thin parts.", cap:"Two pens, two ways of making thick and thin."},
-      "Type followed. John Baskerville in England (1750s) made sharper, more upright letters, printed on smoother paper with blacker ink. Then Firmin Didot in Paris and Giambattista Bodoni in Parma pushed contrast to the limit: upright stress, hair-thin serifs and heavy stems. Those are the transitional and modern serifs from lesson 3."
+      "Type changed in the same way. John Baskerville in England (1750s) made sharper, more upright letters, printed on smoother paper with blacker ink. Then Firmin Didot in Paris and Giambattista Bodoni in Parma pushed contrast to the limit: upright stress, hair-thin serifs and heavy stems. Those are the transitional and modern serifs from lesson 3."
     ]},
     {h:"The two-pencil pen", body:[
       {h:"Your turn 1"},
@@ -683,7 +683,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {fig:'<svg viewBox="0 0 340 150"><g transform="translate(20 14)"><path class="d-soft" d="M0 0 H50 V70 H0 Z M10 0 V70 M20 0 V70 M30 0 V70 M40 0 V70 M0 10 H50 M0 20 H50 M0 30 H50 M0 40 H50 M0 50 H50 M0 60 H50" stroke-width="0.8"/><path class="d-inkf" d="M10 20 H40 V30 H10 Z M40 30 H50 V60 H40 Z M10 40 H40 V50 H10 Z M0 50 H10 V60 H0 Z M10 60 H40 V70 H10 Z"/></g><g transform="translate(100 14)"><path class="d-soft" d="M0 0 H50 V70 H0 Z M10 0 V70 M20 0 V70 M30 0 V70 M40 0 V70 M0 10 H50 M0 20 H50 M0 30 H50 M0 40 H50 M0 50 H50 M0 60 H50" stroke-width="0.8"/><path class="d-inkf" d="M10 20 H40 V30 H10 Z M0 30 H10 V60 H0 Z M40 30 H50 V40 H40 Z M10 40 H50 V50 H10 Z M10 60 H40 V70 H10 Z M40 60 H50 V70 H40 Z" /></g><g transform="translate(180 14)"><path class="d-soft" d="M0 0 H50 V70 H0 Z M10 0 V70 M20 0 V70 M30 0 V70 M40 0 V70 M0 10 H50 M0 20 H50 M0 30 H50 M0 40 H50 M0 50 H50 M0 60 H50" stroke-width="0.8"/><path class="d-inkf" d="M10 20 H50 V30 H10 Z M0 30 H10 V40 H0 Z M10 40 H40 V50 H10 Z M40 50 H50 V60 H40 Z M0 60 H40 V70 H0 Z"/></g><text x="45" y="106" text-anchor="middle" font-weight="bold">a</text><text x="125" y="106" text-anchor="middle" font-weight="bold">e</text><text x="205" y="106" text-anchor="middle" font-weight="bold">s</text><text class="s" x="170" y="132" text-anchor="middle">5 × 7: the curves become steps,</text><text class="s" x="170" y="146" text-anchor="middle">and the openings almost close.</text></svg>', alt:"Three small grids 5 squares wide and 7 tall with the letters a, e and s made of filled squares. The curves are steps, and the gaps inside e and a are only one square wide.", cap:"Model answer to Your turn 3: a, e and s on a 5 × 7 grid."},
-      "**What to notice in Your turn 3.** At 5 × 7, curves become steps, and **e** and **a** fight for space: their counters and apertures shrink to a single square. On the larger grid, curves look smoother and the letters breathe. That is why type for early screens needed open shapes and large x-heights, and why Verdana and Georgia look the way they do."
+      "**What to notice in Your turn 3.** At 5 × 7, curves become steps, and **e** and **a** fight for space: their counters and apertures shrink to a single square. On the larger grid, curves look smoother and the letters have more room. That is why type for early screens needed open shapes and large x-heights, and why Verdana and Georgia look the way they do."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Thinking serifs were added for decoration","They came from tools: brush, chisel and pen"],["Saying Gutenberg invented movable type","He made a new system in Europe; movable type was older in East Asia"],["Assuming “modern” serifs are recent","“Modern” here means the late 1700s"],["Using fake “old” type with no link to a tool","Learn the tool behind a style before you imitate it"],["Thinking screen type no longer matters","Small sizes and low-quality screens still need clear shapes"]]}
@@ -778,7 +778,7 @@ ICA.addUnit({
     {h:"Text faces and display faces", body:[
       "The first question splits most choices in two. A **[[text-typeface|text typeface]]** is made for paragraphs: articles, books, instructions, long web pages. A **[[display-typeface|display typeface]]** is made for a few large words: headlines, posters, signs, logos.",
       {fig:'<svg viewBox="0 0 340 200"><rect class="d-panel" x="8" y="8" width="156" height="156" rx="4" stroke-width="2"/><text transform="translate(18 38) scale(0.75 1.6)" font-weight="bold">WILD GARDENS</text><text transform="translate(18 62) scale(0.75 1.15)" font-weight="bold">PLANTING NATIVE FLOWERS</text><text transform="translate(18 80) scale(0.75 1.15)" font-weight="bold">BRINGS BEES AND BIRDS</text><text transform="translate(18 98) scale(0.75 1.15)" font-weight="bold">BACK TO A GARDEN. START</text><text transform="translate(18 116) scale(0.75 1.15)" font-weight="bold">WITH A SMALL CORNER AND</text><text transform="translate(18 134) scale(0.75 1.15)" font-weight="bold">THREE LOCAL PLANTS.</text><rect class="d-panel" x="176" y="8" width="156" height="156" rx="4" stroke-width="2"/><text transform="translate(186 38) scale(0.75 1.6)" font-weight="bold">WILD GARDENS</text><text x="186" y="62">Planting native flowers</text><text x="186" y="80">brings bees and birds</text><text x="186" y="98">back to a garden. Start</text><text x="186" y="116">with a small corner and</text><text x="186" y="134">three local plants.</text><text x="86" y="184" text-anchor="middle" font-weight="bold">Display for all</text><text x="254" y="184" text-anchor="middle" font-weight="bold">Display + text</text></svg>', alt:"Two small article cards. Left: the headline WILD GARDENS and a whole paragraph are set in tall, narrow bold capitals, which form a dense, hard-to-read block. Right: the same headline in tall capitals, with the paragraph in a normal regular typeface in upper and lower case, which reads easily.", cap:"A display typeface for a few words, a text typeface for reading."},
-      "Good text typefaces are quiet: a fairly large x-height, open apertures, moderate stroke contrast and even spacing. They disappear into the reading. Display typefaces can be extreme: very heavy, very thin, condensed, decorated, all capitals. Those features grab attention at large sizes and tire the eye in long text.",
+      "Good text typefaces are quiet: a fairly large x-height, open apertures, moderate stroke contrast and even spacing. You hardly notice them while you read. Display typefaces can be extreme: very heavy, very thin, condensed, decorated, all capitals. Those features grab attention at large sizes and tire the eye in long text.",
       {tip:"Some families work for both jobs. Inter and Open Sans, for example, are text typefaces whose bold weights also make clear headlines."}
     ]},
     {h:"Medium, size and distance", body:[
@@ -1133,7 +1133,7 @@ ICA.addUnit({
         "**Enough space** between letters, so they don’t touch or merge."
       ]},
       "**Atkinson Hyperlegible** (2019) was designed for the Braille Institute of America with these goals, for readers with low vision. It makes letters that are often confused, such as I and l, clearly different. It is in the Design Lab.",
-      {tip:"Legibility claims can be overstated. In the United States, the Clearview typeface was approved for highway signs in 2004 after tests suggested it was more legible. In 2016 the Federal Highway Administration ended that approval, saying the research no longer justified a new letter style. (Congress ordered the approval back in 2018, for agencies that already used it.) The letters are only one part of what people see."}
+      {tip:"Legibility claims can be overstated. In the United States, the Clearview typeface was approved for highway signs in 2004 after tests suggested it was more legible. In 2016 the Federal Highway Administration ended that approval, saying the research no longer justified a new letter style. (In 2018, Congress ordered that the approval be restored, for agencies that already used it.) The letters are only one part of what people see."}
     ]},
     {h:"What makes text readable", body:[
       "Readability adds the setting and the writing. These usually matter more than the choice between two good typefaces:",
@@ -1228,7 +1228,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Imagine these results from one test:\nAtkinson Hyperlegible: 4.0 m (read from the far end of the room).\nBebas Neue: 3.4 m.\nBodoni Moda: 2.6 m.\nPacifico: 2.1 m.\nWhy: Atkinson has a large x-height and distinct 1 and l. Bebas Neue is bold and tall, but its narrow capitals run together at a distance. Bodoni’s hair-thin lines disappear first. Pacifico’s joined script letters blur into one shape.", label:"Model answer to Your turn 3"},
-      "Your numbers will differ with your screen and your eyes. The **order** is what matters. Sturdy, open letters with distinct shapes travel furthest. This is why wayfinding signs in stations and airports use plain, sturdy sans serifs."
+      "Your numbers will differ with your screen and your eyes. The **order** is what matters. Sturdy, open letters with distinct shapes can be read from furthest away. This is why wayfinding signs in stations and airports use plain, sturdy sans serifs."
     ]},
     {h:"Design for real readers", body:[
       "Put it together:",
@@ -1369,7 +1369,7 @@ ICA.addUnit({
       {list:[
         "**“Chop suey” or “wonton” lettering** imitates brush strokes to suggest Chinese culture. An American type foundry patented an early version in 1883, at a time of strong prejudice against Chinese immigrants in the United States. Many Asian American writers and designers describe it as a stereotype. The historian Paul Shaw notes that it has no real connection to Chinese calligraphy.",
         "**Faux Cyrillic** swaps Latin letters for Russian letters that look similar, such as Я for R and И for N. To people who read Russian, those letters are different sounds, so the words become nonsense.",
-        "Similar clichés exist for “Mexican”, “African”, “Arabic” or “tribal” looks. They reduce many living cultures to one costume."
+        "Similar clichés exist for “Mexican”, “African”, “Arabic” or “tribal” looks. They turn many living cultures into one simple stereotype."
       ]},
       "Respectful alternatives:",
       {list:[
@@ -1601,7 +1601,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Name: “Ama’s Honey” in Pacifico, very large, dark brown on a warm yellow background.\nLine 2: Open Sans 400, medium.\nPrices: Open Sans 700, large, in one line.\n“Taste before you buy!”: Open Sans 400, at the bottom, next to a heart symbol.\nNotes: Pacifico and Open Sans, both under the SIL Open Font License 1.1. The OFL allows any use, including commercial work such as a client’s sign. I would keep the license files with the project in case the printer asks.", label:"Model answer to Your turn 3"},
-      "A script for two words of personality and a humanist sans for the facts is a classic pair (lesson 6). The license check was quick, and it protects you and your client."
+      "A script for two words, to add personality, and a humanist sans for the facts is a classic pair (lesson 6). The license check was quick, and it protects you and your client."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Thinking “free download” means free for any use","Read the license: personal-use fonts can’t be used for client work"],["Assuming a desktop license covers a website or app","Check each kind of use separately"],["Selling or sharing font files without the license","Keep the notice and license with OFL files; never sell them alone"],["Thinking an OFL font makes your poster “open”","Your work stays yours; the OFL covers the font files"]]}
@@ -2328,7 +2328,7 @@ ICA.addUnit({
      pro:[
       "**Mimicry typefaces** dress Latin letters as another script to suggest a culture. “Chop suey” or “wonton” lettering, first sold by an American foundry in 1883, is widely criticized as a stereotype of Chinese culture. Faux Cyrillic swaps letters such as Я for R, which Russian readers read as other sounds.",
       "Respectful practice: start from the client’s own words about their business; use real typefaces for other scripts, ideally designed or checked by readers of that script; consider bilingual typography; ask people from the community.",
-      "Comic Sans shows how reputation follows use: designed by Vincent Connare at Microsoft in 1994 for cartoon speech bubbles, it was later used everywhere, including CERN’s 2012 Higgs boson announcement slides, which drew wide criticism."
+      "Comic Sans shows how a typeface’s reputation depends on how people use it: designed by Vincent Connare at Microsoft in 1994 for cartoon speech bubbles, it was later used everywhere, including CERN’s 2012 Higgs boson announcement slides, which drew wide criticism."
      ]
     },
     related:["choosing-typefaces","legibility-readability"],
@@ -2348,7 +2348,7 @@ ICA.addUnit({
       "Most Google Fonts use the OFL; some use Apache 2.0 or the Ubuntu Font License. Download fonts from the designer, the foundry or a trusted library: some “free fonts” sites re-upload commercial fonts without permission."
      ],
      pro:[
-      "The law differs between countries. In the United States, typeface designs are generally not protected by copyright (the Copyright Office’s Circular 33 says it can’t register a claim to typeface), but font software has often been treated as a protected computer program, though how far that protection goes is still debated. In Germany, typeface designs can be protected if original enough. Licenses work on top of these laws.",
+      "The law differs between countries. In the United States, typeface designs are generally not protected by copyright (the Copyright Office’s Circular 33 says it can’t register copyright for a typeface), but font software has often been treated as a protected computer program, though how far that protection goes is still debated. In Germany, typeface designs can be protected if original enough. Licenses work on top of these laws.",
       "A practical checklist: find the license file (OFL.txt or LICENSE), identify each use, confirm the source, save the license with the project, and ask the foundry if you are unsure. For client work, the client usually needs its own license for commercial fonts.",
       "Creative Commons licenses were made for creative works, not software, which is one reason most open fonts use the OFL. Old metal typefaces may be out of copyright, but each digital revival is new software with its own license."
      ]
@@ -2410,7 +2410,7 @@ ICA.addUnit({
    {id:"script-typeface", term:"Script typeface", def:"A typeface that looks like handwriting or brush lettering, often with joined letters. It is best for a few words.", codex:"typeface-groups"},
    {id:"display-typeface", term:"Display typeface", def:"A typeface made for large sizes, such as headlines, posters and logos, not for paragraphs.", codex:"typeface-groups"},
    {id:"monospace-type", term:"Monospace", def:"A typeface in which every character has the same width, like a typewriter. It is used for code and columns of numbers.", codex:"typeface-groups"},
-   {id:"carolingian-minuscule", term:"Carolingian minuscule", def:"A clear, round book hand from around the year 800. Most of our lowercase letters still follow its shapes.", codex:"type-history-tools"},
+   {id:"carolingian-minuscule", term:"Carolingian minuscule", def:"A clear, round style of handwriting for books, from around the year 800. Most of our lowercase letters still follow its shapes.", codex:"type-history-tools"},
    {id:"broad-nib-pen", term:"Broad-nib pen", def:"A pen with a flat, wide tip. Held at one angle, it makes thick and thin strokes and angled stress.", codex:"type-history-tools"},
    {id:"punchcutting", term:"Punchcutting", def:"Carving each letter, backward, on the end of a steel bar (a punch), the first step in making metal type.", codex:"type-history-tools"},
    {id:"roman-type", term:"Roman type", def:"Upright type based on Italian humanist writing, first used by printers in Venice around 1470. Most text type today is roman.", codex:"type-history-tools"},
@@ -2572,7 +2572,7 @@ ICA.addUnit({
      {t:"Joined letters that flow like handwriting with a brush or pen", why:"This describes a script."}
    ]},
    /* ---- Lesson 4 ---- */
-   {id:"d1u5-q22", lesson:"d1u5-l4", level:1, q:"Most of our lowercase letters follow the shapes of which book hand?", options:[
+   {id:"d1u5-q22", lesson:"d1u5-l4", level:1, q:"Most of our lowercase letters follow the shapes of which style of handwriting?", options:[
      {t:"Blackletter", why:"Blackletter came later and was darker. Our lowercase letters come from an earlier, rounder hand."},
      {t:"Carolingian minuscule, from around 800", ok:true, why:"The humanists used this hand again in the 1400s."},
      {t:"The capital letters carved on Roman stone inscriptions", why:"The letters on those stones are capitals, so they can’t be the source of our lowercase."},

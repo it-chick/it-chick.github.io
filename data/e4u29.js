@@ -33,7 +33,7 @@ ICA.addUnit({
       {table:[
         ["Country","One turning point","As of December 2026"],
         ["Estonia (EU 2004)","People could vote online in local elections from 2005. In the parliamentary election of 2023, for the first time, more people voted online than on paper.","Governments change often, but courts and media have stayed independent."],
-        ["Czech Republic (EU 2004)","The party of the businessman Andrej Babiš was in opposition after the election of 2021. It came first in 2025.","Power has changed hands both ways through elections."],
+        ["Czech Republic (EU 2004)","The party of the businessman Andrej Babiš was in opposition after the election of 2021. It came first in 2025.","Through elections, power has moved from one side to the other and back."],
         ["Poland (EU 2004)","The Law and Justice party (PiS) governed from 2015 to 2023 and changed the courts.","A new majority is trying to undo the changes, and the president often blocks it."],
         ["Hungary (EU 2004)","Viktor Orbán’s party Fidesz won two thirds of the seats in 2010.","It lost in April 2026, after 16 years. Péter Magyar’s Tisza party won more than two thirds, and he has been prime minister since May 9, 2026."],
         ["Romania (EU 2007)","A presidential election was canceled in 2024 and held again in 2025.","The pro-EU candidate Nicușor Dan won the new vote and is president."],
@@ -66,7 +66,7 @@ ICA.addUnit({
       {table:[
         ["The court was right","The court was wrong"],
         ["Hidden money and fake accounts can take a free choice away from voters.","Millions of people had voted, and nobody had shown that the count was false."],
-        ["A court must act before a result becomes final.","The proof came from secret services and was short on detail."],
+        ["A court must act before a result becomes final.","The proof came from secret services and gave few details."],
         ["The vote was held again, and citizens decided.","People who distrust the state now have one more reason."]
       ]},
       "The Venice Commission answered in January 2025. A court may cancel an election, it said, but only in exceptional cases, with clear reasons and evidence that people can examine. Secret intelligence alone isn’t enough. In May 2025, Nicușor Dan, a mathematician and the mayor of Bucharest, won the new election against George Simion, the leader of a nationalist party."
@@ -80,7 +80,7 @@ ICA.addUnit({
         ["Look at the whole region","Hungary and Poland are not a model for everybody. Elsewhere, corruption and the power of rich business owners matter more.","Licia Cianetti, James Dawson and Seán Hanley (2018)"]
       ]},
       "These ideas can be true together. Notice what is missing. None of these scholars says that people in the region are “not ready” for democracy. Estonia, Poland and Hungary had a similar past and took different roads. The past alone can’t explain that.",
-      "Politics isn’t all that people share, either. About every five years, thousands of singers fill one huge stage at Estonia’s Song Celebration in Tallinn. The tradition goes back to 1869.",
+      "People also share more than politics. About every five years, thousands of singers fill one huge stage at Estonia’s Song Celebration in Tallinn. The tradition goes back to 1869.",
       {h:"Your turn"},
       "A new government has just won an election with 52% of the seats. The constitution needs two thirds to be changed. The old government had filled the public broadcaster’s board with its own supporters, by a legal vote, for nine years. The new minister says, “Voters gave us power. We’ll replace the whole board tomorrow by a simple decision.”",
       {ol:[
@@ -211,7 +211,7 @@ ICA.addUnit({
         ["The largest Croat parties","Bosniaks outnumber Croats in the Federation and can choose the Croat member for them. The election law must change."],
         ["Civic parties, Sejdić and Finci","Citizens should be equal first. No office should ask who your parents were."]
       ]},
-      "Lawyers disagree, too. Many welcomed the judgment. Others warned that a court can’t safely remove one stone from an agreement that ended a war."
+      "Lawyers disagree, too. Many welcomed the judgment. Others warned that a court can’t safely change just one part of an agreement that ended a war."
     ]},
     {h:"Kosovo and Serbia: what a document can and can’t settle", body:[
       "After the war of 1998–1999, the UN ran Kosovo under Security Council Resolution 1244. On February 17, 2008, its parliament declared independence. Serbia’s government says that Kosovo is still its province, and that Resolution 1244 protects its borders. Kosovo’s government says that its people were oppressed and driven out, and that they chose their own state.",
@@ -227,7 +227,7 @@ ICA.addUnit({
       "NATO troops have been in Kosovo since 1999. In September 2023, armed Serbs killed a Kosovo police officer in the village of Banjska, and tension rose again. Most days are quieter. In Prishtina, people meet for a macchiato, which many of them will tell you is the best in the world."
     ]},
     {h:"A name, a history and a neighbor", body:[
-      "For about a quarter of a century, Greece objected to its neighbor’s name. Its own northern region is called Macedonia, and it feared a claim to land and to ancient history. In June 2018, the two governments met at Lake Prespa and signed the [[eura-prespa-agreement|Prespa Agreement]]. The country became **North Macedonia**, at home and abroad. In return, Greece accepted that its people may call their language Macedonian. The text says that this language is Slavic and has nothing to do with ancient Greece. Neither side got everything, and both governments paid a price in votes.",
+      "For about a quarter of a century, Greece objected to its neighbor’s name. Its own northern region is called Macedonia, and it feared a claim to land and to ancient history. In June 2018, the two governments met at Lake Prespa and signed the [[eura-prespa-agreement|Prespa Agreement]]. The country became **North Macedonia**, at home and abroad. In return, Greece accepted that its people may call their language Macedonian. The text says that this language is Slavic and has nothing to do with ancient Greece. Neither side got everything, and both governments lost votes because of it.",
       "Then a second neighbor spoke up. Bulgaria’s governments say that Macedonian grew out of Bulgarian, and that Bulgarians in the country need protection in its constitution. Most Macedonians see their language and nation as their own. In 2022, North Macedonia’s parliament accepted a plan that France had proposed. The EU talks would go forward once Bulgarians were named in the constitution (*Joining, waiting and leaving* tells the EU side). The change needs two thirds of parliament, and as of December 2026, it hadn’t been passed. Supporters say that one sentence would open the door to the EU. Opponents ask what will be demanded next.",
       {h:"Your turn"},
       "On November 1, 2024, a concrete roof fell at the railway station in Novi Sad, Serbia. Sixteen people died. The station had just been renovated, although officials said that the roof had not been part of the work. Students stopped lessons and stood in silence for the victims. They asked for the contracts to be published. Aleksandar Vučić’s party had been in government since 2012. It pointed to new roads, factories and jobs, and said that foreign interests stood behind the protests. In September 2026, Vučić resigned as president to lead his party’s campaign. On October 25, a list supported by the students won 140 of 250 seats in parliament, and Vučić’s list won 103. A presidential election was called for December 27, 2026.",
@@ -465,7 +465,7 @@ ICA.addUnit({
     {h:"A courtyard and a cellar", body:[
       "In August 2020, just before the election, two DJs at a public event in Minsk played a song that nobody had ordered: “Changes”, by the Soviet rock singer Viktor Tsoi. They were prosecuted for it. Then someone painted the two of them, arms raised, on a wall between apartment blocks. City workers painted over it. By the next morning, it was back. This happened again and again. Neighbors who had never spoken began to meet there in the evenings, with tea, cakes and concerts. They called their courtyard the Square of Changes.",
       "In Moldova, not far from the capital, Chișinău, there’s another unusual place. In Cricova, about a hundred kilometers of tunnels run under the hills. The tunnels have street signs: Cabernet Street, Pinot Street. Millions of liters of wine rest here at the same cool temperature all year. In 2006 and again in 2013, Russia banned Moldovan wine. In 2006, its officials spoke of a health risk, and many observers saw political pressure. The wine makers had to learn new markets, and they did. Most of their bottles now go elsewhere, and many go to the EU.",
-      "One place shows how a state can close a door. The other shows how a small country can look for another one."
+      "The courtyard shows what a state may try to shut down. The cellar shows how a small country can find new markets when a big one closes its doors."
     ]},
     {h:"Two neighbors side by side", body:[
       {table:[
@@ -506,7 +506,7 @@ ICA.addUnit({
     ]},
     {h:"Transnistria: an ordinary day in an unrecognized place", body:[
       "Between the river Dniester and Ukraine is [[eura-transnistria|Transnistria]], a [[breakaway-state]]. It has its own money, police and stamps. No UN member recognizes it. Russian soldiers have been there since the war of 1992. Russia calls them peacekeepers, and Moldova and the UN General Assembly have asked for them to leave.",
-      "What does this mean on a Tuesday? A nurse in the main city, Tiraspol, may have three passports: a Moldovan one for trips to the EU, a Russian one for a pension and a local one. Her salary is in a money that no bank in Paris will change. Her son’s football team, Sheriff Tiraspol, plays in the Moldovan league. In September 2021, it beat Real Madrid in Madrid. Many local factories sell to the EU, under Moldova’s trade agreement.",
+      "What does this mean on a Tuesday? A nurse in the main city, Tiraspol, may have three passports: a Moldovan one for trips to the EU, a Russian one for a pension and a local one. Her salary is in a currency that no bank in Paris will exchange. Her son’s football team, Sheriff Tiraspol, plays in the Moldovan league. In September 2021, it beat Real Madrid in Madrid. Many local factories sell to the EU, under Moldova’s trade agreement.",
       "For years, the region paid nothing for Russian gas, and life was cheap. On January 1, 2025, the gas stopped. Gazprom said that Moldova had not paid its debts. Moldova’s government disputed the debt and called it pressure. For a month, homes on the left bank were without central heating, and power was cut for hours each day. Families cooked on wood stoves in courtyards. EU money and new deals brought some gas back, but the old model is gone.",
       {h:"Your turn"},
       "A travel video calls Transnistria “a country that doesn’t exist, a Soviet museum where time has stopped”.",
@@ -593,7 +593,7 @@ ICA.addUnit({
   /* ===================== LESSON 5 ===================== */
   {id:"e4u29-l5",
   read: [{book:"alstonhr", where:"Chapter 14, section 14.3 “C. The Accountability of Human Rights NGOs”", note:"Go to “‘Foreign Agent’ Designations”: the European Court’s judgment of 2022 on the Russian law. Legal text, C1 level."}], title:"Russia from the inside", minutes:65,
-   hook:{q:"The train from Moscow to Vladivostok takes about six days and crosses eight time zones. Until August 2018, what time did the station clock in Vladivostok show?", options:["Local time","Moscow time","The time in the middle of the route","Two times, side by side"], answer:1, reveal:"**Moscow time.** A traveler could stand in the evening light of the Pacific coast and read on the wall that it was noon. Every ticket in the country was printed in Moscow time. In 2018, the railway changed to local time. This lesson looks at both clocks: Russia as Moscow sees it, and Russia where people wake up."},
+   hook:{q:"The train from Moscow to Vladivostok takes about six days and crosses eight time zones. Until August 2018, what time did the station clock in Vladivostok show?", options:["Local time","Moscow time","The time in the middle of the route","Two times, side by side"], answer:1, reveal:"**Moscow time.** A traveler could stand in the evening light of the Pacific coast and read on the wall that it was noon. Every ticket in the country was printed in Moscow time. In 2018, the railway changed to local time. This lesson looks at both clocks: Russia as Moscow sees it, and Russia as people live it every day."},
    goals:[
      "Describe Russia as a federation of many peoples and very unequal regions",
      "Compare how power is shared on paper and in practice",
@@ -604,7 +604,7 @@ ICA.addUnit({
     {h:"Tea in a glass, somewhere after Omsk", body:[
       "On long-distance trains in Russia, the conductor brings tea in a glass with a metal holder. People share cucumbers, boiled eggs and long conversations. On the line from Moscow to Vladivostok, passengers can travel together for days: a nurse going home to Buryatia, a soldier, two students, a retired engineer with tomato plants for his *dacha*, his small summer house and garden.",
       "They are citizens of one state, but each knows a different Russia. One of them earns five times as much as another. One speaks a second language with her mother. With strangers, many people keep away from politics.",
-      "*Life in the Soviet bloc, and what came after* tells how the 1990s made and broke fortunes here. *Understanding today’s wars* covers the war that Russia’s government began against Ukraine. This lesson asks how the country works on the inside."
+      "*Life in the Soviet bloc, and what came after* tells how people here made and lost fortunes in the 1990s. *Understanding today’s wars* covers the war that Russia’s government began against Ukraine. This lesson asks how the country works on the inside."
     ]},
     {h:"One federation, many peoples", body:[
       "Russia’s official name is the Russian Federation. Its regions are called [[eura-federal-subject|federal subjects]]. Russian law counts 89. Six of them are Crimea, the city of Sevastopol and four other regions of Ukraine. The UN General Assembly has declared their annexation invalid, so most of the world counts 83.",
@@ -661,7 +661,7 @@ ICA.addUnit({
         ["Dual state","Real laws and institutions exist beside a zone where officials act outside them.","Richard Sakwa (2010)"],
         ["*Sistema*","Informal networks make things work, and they also stop reforms.","Alena Ledeneva (2013)"]
       ]},
-      "Guriev and Ledeneva grew up in the Soviet Union, and Guriev left Russia in 2013. He and Treisman wrote later that since 2022, the state has moved back toward open fear. Theories, too, have a date."
+      "Guriev and Ledeneva grew up in the Soviet Union, and Guriev left Russia in 2013. He and Treisman wrote later that since 2022, the state has moved back toward open fear. So check when a theory was written, too."
     ]},
     {h:"Check Your turn, and common misconceptions", body:[
       {ex:"1. Who asked, and how: by phone or at the door? What exactly was the question? How many people refused to answer?\n2. “Approve” means that somebody says the president is doing his job. It can come from trust, habit, fear or the lack of any other choice. “Love” is the writer’s word.\n3. “In a poll in [month and year], 82% of those who agreed to answer told [name of the pollster] that they approve of the president’s work.”", label:"One possible answer"},
@@ -760,11 +760,11 @@ ICA.addUnit({
       "From the 1980s, women with headscarves were shut out of many universities and public jobs. Supporters of the ban said that it protected women from pressure and the state from religious parties. The women asked why a secular state should choose their clothes. The AK Party ended most of these bans between 2010 and 2014. Its supporters remember this as freedom. Many secular citizens now worry about something else: more religion in schools, and pressure on their own way of life.",
       "A third voice is easily missed. [[eura-alevis|Alevis]] are the country’s largest religious minority. Estimates run from 10 to 25 million people. Their faith has its own prayers, music and gathering houses, the *cemevi*, where men and women take part together. The Diyanet serves Sunni Islam. In 2016, the European Court of Human Rights ruled that the state treated Alevis unequally. In 2022, the government created an office for *cemevis* in the Ministry of Culture and offered to pay some costs. The president called it a democratic reform, and in 2024 the Council of Europe welcomed its effects. Several Alevi groups protested. They want to be recognized as a faith, not as culture."
     ]},
-    {h:"Second argument: who is a citizen like me?", body:[
+    {h:"Second argument: who is an equal citizen?", body:[
       "The treaty of 1923 protected non-Muslim minorities: Armenians, Greeks and Jews. Their communities had once been large. Historians broadly agree that the mass deportation and killing of Armenians from 1915 was genocide, and many states say so; Türkiye’s government rejects the word. The journalist Hrant Dink, an Armenian citizen of Türkiye, spent his life asking both peoples to talk to each other. He was murdered in Istanbul in 2007, and a huge crowd walked behind his coffin.",
       "The treaty did not name the [[eura-kurds|Kurds]], who are Muslims and, by most estimates, 15–20% of the population. For decades, officials denied that they were a separate people. For years, a law banned publishing in Kurdish. The **Kurdish question** is about language, equality and local power.",
       "It became a war in 1984. Officials call it a fight against terrorism. The Kurdistan Workers’ Party, or PKK, first fought for a separate state, and later for autonomy. Türkiye, the United States and the EU list it as a terrorist organization. Tens of thousands of people were killed: soldiers, fighters and many civilians, most of them Kurds. Hundreds of thousands had to leave their villages in the 1990s.",
-      "There were openings, too. A state channel in Kurdish started in 2009, and Kurdish became an elective course in 2012. But elected mayors in Kurdish cities were often replaced by a [[eura-kayyum|*kayyum*]], a trustee chosen by the government. In February 2025, the PKK’s jailed founder, Abdullah Öcalan, asked it to lay down its arms. In May, it announced its end. In August 2026, parliament passed a law on how its members can return to civilian life, by 468 votes to 88. It sets conditions and is not a general amnesty. Many people hope that the weapons are gone for good. Families of dead soldiers ask about justice, and Kurdish politicians say that rights must follow."
+      "There were also some steps forward. A state channel in Kurdish started in 2009, and Kurdish became an elective course in 2012. But elected mayors in Kurdish cities were often replaced by a [[eura-kayyum|*kayyum*]], a trustee chosen by the government. In February 2025, the PKK’s jailed founder, Abdullah Öcalan, asked it to lay down its arms. In May, it announced its end. In August 2026, parliament passed a law on how its members can return to civilian life, by 468 votes to 88. It sets conditions and is not a general amnesty. Many people hope that the weapons are gone for good. Families of dead soldiers ask about justice, and Kurdish politicians say that rights must follow."
     ]},
     {h:"Third argument: how strong should one president be?", body:[
       "On the night of July 15, 2016, part of the army tried to take power. More than 250 people were killed as citizens and police stopped it. The government blamed the followers of the preacher Fethullah Gülen, who denied it. Under a state of emergency, more than 100,000 public workers lost their jobs.",
@@ -903,7 +903,7 @@ ICA.addUnit({
     {h:"A NATO member that buys from Russia", body:[
       "Türkiye joined NATO in 1952 and has one of its largest armies. In 2019, it also received S-400 air defense missiles from Russia. The United States said that these could spy on NATO’s newest plane, the F-35. It removed Türkiye from the F-35 program and later added sanctions. At a NATO summit in Ankara in July 2026, the US president, Donald Trump, said that he would lift them. In December, he said that Türkiye had agreed to give up the missiles. Türkiye had not confirmed this by December 15, and US law asks for several more steps.",
       "During the war in Ukraine, the pattern became even clearer. Türkiye sold drones to Ukraine, supported its borders and closed the Straits to warships. It didn’t join the sanctions against Russia. It bought Russian gas and oil, and a Russian state company is building its first nuclear power plant. In July 2022, Türkiye and the UN helped both sides to agree on safe grain exports. More than 32 million tons left Ukraine’s ports before the deal ended a year later, when Russia withdrew.",
-      "Officials call this an “enterprising and humanitarian” foreign policy. Scholars often say [[strategic-autonomy]]: keeping your hands free by working with rivals at the same time.",
+      "Officials call this an “enterprising and humanitarian” foreign policy. Scholars often say [[strategic-autonomy]]: staying free to choose by working with rivals at the same time.",
       {table:[
         ["What Türkiye gains","What it can cost"],
         ["Everyone needs to talk to Ankara.","Some allies trust it less."],
@@ -1258,7 +1258,7 @@ ICA.addUnit({
      {t:"The Bosniaks", why:"The Bosniaks live mainly in Bosnia and Herzegovina."},
      {t:"The Crimean Tatars", ok:true, why:"Stalin’s government deported the whole people. Many could return only from the late 1980s."},
      {t:"The Alevis", why:"The Alevis are a religious community in Türkiye."}]},
-   {id:"e4u29-cp07", lesson:"e4u29-l4", level:2, q:"A family has Moldovan and Russian passports, uses money that banks abroad won’t change, and watches its local club play in Moldova’s league. Where is its home most likely to be?", options:[
+   {id:"e4u29-cp07", lesson:"e4u29-l4", level:2, q:"A family has Moldovan and Russian passports, uses money that banks abroad won’t exchange, and watches its local club play in Moldova’s league. Where is its home most likely to be?", options:[
      {t:"Gagauzia", why:"People in Gagauzia use the leu, Moldova’s own money."},
      {t:"Minsk", why:"Football clubs from Minsk play in the league of Belarus."},
      {t:"Tiraspol", ok:true, why:"Many people in Transnistria live like this, and Tiraspol is its main city."},

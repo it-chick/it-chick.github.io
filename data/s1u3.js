@@ -38,7 +38,7 @@ ICA.addUnit({
      "Painting a small room"
     ],
     "answer": 1,
-    "reveal": "**Defrosting a freezer.** Read it again with those three words in mind. Now you know which door, why the towels, and what you’re waiting for. No word in the text changed. You simply knew the topic first, and the sentences had something to join."
+    "reveal": "**Defrosting a freezer.** Read it again with those three words in mind. Now you know which door, why the towels, and what you’re waiting for. No word in the text changed. You simply knew the topic first, and the sentences had something to connect to."
    },
    "learn": [
     {
@@ -90,7 +90,7 @@ ICA.addUnit({
       },
       "The best questions are the ones that you care about. Two people can look over the same bus company page with different needs. One asks, “Can I bring a bicycle?” The other asks, “Is there a cheaper ticket for my mother?” They’ll both read with sharper eyes than someone who asks nothing.",
       {
-       "tip": "Two or three questions are plenty. If you write ten, the questions become the homework."
+       "tip": "Two or three questions are plenty. If you write ten, the questions turn into extra work."
       }
      ]
     },
@@ -196,7 +196,7 @@ ICA.addUnit({
        ]
       },
       "The last row matters. When a text is hard, readers often blame themselves. Some texts are hard because the subject is hard, and some because nobody took the time to make them clear.",
-      "Reading tools are for everyone. Bigger letters, more space between lines, a ruler under the line, or a voice that reads to you can all make room for the thinking."
+      "Reading tools are for everyone. Bigger letters, more space between lines, a ruler under the line, or a voice that reads to you can all leave you more energy for thinking."
      ]
     },
     {
@@ -427,7 +427,7 @@ ICA.addUnit({
      "id": "s1u3-l1-x6",
      "after": 7,
      "type": "mcq",
-     "q": "After three readings of a safety rule, a new worker says, “Yes, I follow it now.” Which next step shows best whether they know it?",
+     "q": "After three readings of a safety rule, a new worker says, “Yes, I understand it now.” Which next step shows best whether they know it?",
      "options": [
       {
        "t": "Reading it a fourth time, a little more slowly",
@@ -605,7 +605,7 @@ ICA.addUnit({
     {
      "h": "When your hands need to learn it",
      "body": [
-      "Some videos teach you to **do** something: tie a knot, fold a dumpling, change a tire. Then a spoken sentence isn’t enough. Your hands have to answer.",
+      "Some videos teach you to **do** something: tie a knot, fold a dumpling, change a tire. Then a spoken sentence isn’t enough. Your hands have to do it, too.",
       {
        "ol": [
         "Watch the whole thing once, without copying.",
@@ -804,7 +804,7 @@ ICA.addUnit({
      "q": "You want to learn to tie a knot from a video. Put the steps in order.",
      "items": [
       {
-       "t": "Watch the whole video once, with your hands still",
+       "t": "Watch the whole video once, without touching the rope",
        "why": "If you watch it all first, you know what the finished knot should look like."
       },
       {
@@ -1025,7 +1025,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 236\"><defs><marker id=\"s1u3-l4-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs><rect class=\"d-lup\" x=\"16\" y=\"20\" width=\"86\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"59\" y=\"44\" text-anchor=\"middle\">Roof, rain</text><rect class=\"d-lup\" x=\"196\" y=\"20\" width=\"86\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"239\" y=\"44\" text-anchor=\"middle\">Tank</text><rect class=\"d-sage\" x=\"196\" y=\"116\" width=\"86\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"239\" y=\"140\" text-anchor=\"middle\" font-weight=\"700\">Beds</text><rect class=\"d-gold\" x=\"16\" y=\"116\" width=\"86\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"59\" y=\"140\" text-anchor=\"middle\">Compost</text><path class=\"d-ink\" d=\"M104 39 H190\" stroke-width=\"2\" marker-end=\"url(#s1u3-l4-a)\"/><text class=\"s\" x=\"147\" y=\"31\" text-anchor=\"middle\">fills</text><path class=\"d-ink\" d=\"M239 60 V110\" stroke-width=\"2\" marker-end=\"url(#s1u3-l4-a)\"/><text class=\"s\" x=\"248\" y=\"90\">waters</text><path class=\"d-ink\" d=\"M194 126 H108\" stroke-width=\"2\" marker-end=\"url(#s1u3-l4-a)\"/><text class=\"s\" x=\"149\" y=\"118\" text-anchor=\"middle\">leaves</text><path class=\"d-ink\" d=\"M104 144 H190\" stroke-width=\"2\" marker-end=\"url(#s1u3-l4-a)\"/><text class=\"s\" x=\"149\" y=\"162\" text-anchor=\"middle\">feeds</text><text class=\"s\" x=\"170\" y=\"198\" text-anchor=\"middle\">Compost holds water in the soil,</text><text class=\"s\" x=\"170\" y=\"215\" text-anchor=\"middle\">so the beds need less from the tank.</text></svg>",
        "alt": "A map with four boxes. The roof and rain fill the tank. The tank waters the beds. Leaves from the beds go to the compost. The compost feeds the beds. A note says that compost holds water in the soil, so the beds need less from the tank.",
-       "cap": "A map of the garden. The words on the arrows do half of the work."
+       "cap": "A map of the garden. The words on the arrows are just as important as the boxes."
       },
       "In the second half, the speaker **compares**. A table puts the same question to each plot.",
       {
@@ -2379,7 +2379,7 @@ ICA.addUnit({
      "why": "They read the right answer after their guess, so the guess can help them."
     },
     {
-     "t": "Luck, which has no use for learning",
+     "t": "Luck, which doesn’t help you learn",
      "why": "Because of the guess, they looked for the price when they read the page."
     },
     {

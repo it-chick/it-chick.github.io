@@ -432,7 +432,7 @@ ICA.addUnit({
      "body": [
       "When a tool isn’t used, it’s easy to say that teachers fear change. Cuban asked *why* so few of them used the machines. Look for the plain reasons first. A tool may break or come late. It may not fit the lesson, or it may make a class of fifty harder to teach.",
       "Those are sensible reasons, and any adult who teaches may use them. A “no” can be good judgment.",
-      "Peru’s large laptop program shows the other side of the same coin. Children received computers, but lessons hardly changed, and neither did school results, even ten years later. The full story is in {{tas-technology-fit}}."
+      "Peru’s large laptop program shows the other side of this. Children received computers, but lessons hardly changed, and neither did school results, even ten years later. The full story is in {{tas-technology-fit}}."
      ]
     },
     {
@@ -495,7 +495,7 @@ ICA.addUnit({
         "**In your messages:** a friend sends a video about the tool that will “end school as we know it”."
        ]
       },
-      "Look away for a moment. What did the radio do that a normal broadcast doesn’t? If you can say that in one sentence, you have the center of this lesson.",
+      "Look away for a moment. What did the radio do that a normal broadcast doesn’t? If you can say that in one sentence, you have the main idea of this lesson.",
       {
        "h": "Key terms"
       },
@@ -570,7 +570,7 @@ ICA.addUnit({
      "id": "c1u6-l1-x3",
      "after": 3,
      "type": "mcq",
-     "q": "A company shows that students with its tablets learned more than students with books. The tablet group also had two extra hours a week. What follows?",
+     "q": "A company shows that students with its tablets learned more than students with books. The tablet group also had two extra hours a week. What does that tell you?",
      "options": [
       {
        "t": "Tablets teach better than books, because the tablet group learned more",
@@ -1343,8 +1343,8 @@ ICA.addUnit({
     {
      "h": "Why some numbers come out too big",
      "body": [
-      "Alan Cheung and Robert Slavin compared 645 school studies in 2016. Results looked larger in small studies. They looked about twice as large when the researchers wrote their own test. You met one possible reason in Lesson 1: such a test may fit the lessons like a glove.",
-      "Money matters too. In 2020, Rebecca Wolf and colleagues compared studies ordered by a program’s own developer with **[[teach-independent-study|independent studies]]**. The developers’ results were a good deal larger on average. That doesn’t mean that anybody lied. There are many quiet choices in a study: which schools, which test, which results to print.",
+      "Alan Cheung and Robert Slavin compared 645 school studies in 2016. Results looked larger in small studies. They looked about twice as large when the researchers wrote their own test. You met one possible reason in Lesson 1: such a test may fit the lessons very closely.",
+      "Money matters too. In 2020, Rebecca Wolf and colleagues compared studies ordered by a program’s own developer with **[[teach-independent-study|independent studies]]**. The developers’ results were a good deal larger on average. That doesn’t mean that anybody lied. There are many small choices in a study: which schools, which test, which results to print.",
       "For the same reason, don’t trust one long ranking of all teaching methods by effect size. It mixes short and long studies, easy and hard tests, children and adults."
      ]
     },
@@ -1361,7 +1361,7 @@ ICA.addUnit({
         "**How big was it, and what did it cost** in money and hours?"
        ]
       },
-      "You won’t find all the answers. Three clear ones and an honest “we don’t know” are far better than a page of stars."
+      "You won’t find all the answers. Three clear ones and an honest “we don’t know” are far better than a page full of star ratings."
      ]
     },
     {
@@ -1502,7 +1502,7 @@ ICA.addUnit({
      "id": "c1u6-l3-x3",
      "after": 0,
      "type": "number",
-     "q": "50 people get a tool. The 5 keenest gain 20 points each, and the other 45 gain 2 points each. What’s the average gain of **everybody** who got the tool?",
+     "q": "50 people get a tool. The 5 most eager gain 20 points each, and the other 45 gain 2 points each. What’s the average gain of **everybody** who got the tool?",
      "answer": 3.8,
      "tol": 0.05,
      "unit": "points",
@@ -1516,7 +1516,7 @@ ICA.addUnit({
       {
        "v": 20,
        "tol": 0.1,
-       "why": "20 points is what the five keenest people gained. The other 45 got the tool too."
+       "why": "20 points is what the five most eager people gained. The other 45 got the tool too."
       },
       {
        "v": 190,
@@ -1748,7 +1748,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "On the left, the learning is the price, and the fun is the payment. On the right, you can’t play without using the skill. Try this test on any idea: **if I take away the points, is there still something to play?** If the answer is yes, the game is inside.",
+      "On the left, you do the learning to pay for the fun. On the right, you can’t play without using the skill. Try this test on any idea: **if I take away the points, is there still something to play?** If the answer is yes, the game is inside.",
       "The left side isn’t forbidden. A small prize can help people through something dull and useful. It just doesn’t make the dull thing interesting."
      ]
     },
@@ -1816,7 +1816,7 @@ ICA.addUnit({
     {
      "h": "The trouble with streaks",
      "body": [
-      "“Day 61! Don’t lose it now!” A streak is a good reminder for a small habit. It’s also a glass vase. In 2023, Jackie Silverman and Alixandra Barasch published experiments on streaks in apps. When people saw that their streak was alive, they were more likely to go on. When the screen showed a broken streak, they were *less* likely to go on. That was so even when people had really done the same amount.",
+      "“Day 61! Don’t lose it now!” A streak is a good reminder for a small habit. It’s also as easy to break as a glass vase. In 2023, Jackie Silverman and Alixandra Barasch published experiments on streaks in apps. When people saw that their streak was alive, they were more likely to go on. When the screen showed a broken streak, they were *less* likely to go on. That was so even when people had really done the same amount.",
       "Think about who breaks a streak: the parent with a sick child, the worker with a double shift, the person who keeps a religious day of rest. They didn’t lose any knowledge, and yet the screen says zero.",
       {
        "list": [
@@ -1856,7 +1856,7 @@ ICA.addUnit({
        "ex": "Half of the group are sellers with secret price lists, and half are buyers with 20 coins and a shopping list. Sellers may only *say* the prices. Buyers have to find three things that they can pay for. After five minutes, everybody changes roles and gets a new list.",
        "label": "One way to do it"
       },
-      "No points are needed. If you don’t understand “fourteen”, you can’t shop. A beginner can get a shorter list, and nobody else notices. Your version may look completely different. Ask only whether the skill opens the door."
+      "No points are needed. If you don’t understand “fourteen”, you can’t shop. A beginner can get a shorter list, and nobody else notices. Your version may look completely different. Ask only whether people need the skill to play."
      ]
     },
     {
@@ -2112,7 +2112,7 @@ ICA.addUnit({
      "points": [
       "The skill is needed for every move",
       "There’s something to play, even without points or prizes",
-      "Nobody is shown up in front of the others"
+      "Nobody is embarrassed in front of the others"
      ]
     }
    ],
@@ -2130,7 +2130,7 @@ ICA.addUnit({
       "write": "The skill: … Old version: … New version: … If I take away the prize, … It got boring when …"
      }
     ],
-    "proof": "One activity in which the skill opens the door."
+    "proof": "One activity that people can only do with the skill."
    },
    "sources": [
     {
@@ -2177,7 +2177,7 @@ ICA.addUnit({
      "Nothing extra. There was no program for them"
     ],
     "answer": 2,
-    "reveal": "**Nothing extra.** So the study shows that the whole package helped: more hours, teachers, computers *and* a chatbot. It can’t say how much came from the chatbot. The World Bank team reports this openly. Headlines often don’t. In this lesson, keep one question in your hand: *compared with what?*"
+    "reveal": "**Nothing extra.** So the study shows that the whole package helped: more hours, teachers, computers *and* a chatbot. It can’t say how much came from the chatbot. The World Bank team reports this openly. Headlines often don’t. In this lesson, keep one question in mind: *compared with what?*"
    },
    "learn": [
     {
@@ -2185,7 +2185,7 @@ ICA.addUnit({
      "body": [
       "A machine that teaches one learner at a time is an old dream. Before chatbots, there were **[[teach-tutoring-system|tutoring systems]]**: programs that know one subject well, such as algebra, follow each step of a solution and give hints. In 2016, James Kulik and J. D. Fletcher reviewed 50 careful tests of them. Results were good on average. They were much smaller on general, outside tests than on tests made for the program. You know that pattern from Lesson 3.",
       "You may also hear that one-to-one tutoring moves an average learner to the top 2% of a class. That comes from small studies in the 1980s. The top 2% would be an effect of about 2.0. In 2011, a review by Kurt VanLehn found about 0.8 for human tutors, and about 0.76 for good tutoring systems. So don’t use “the top 2%” as the goal for a machine.",
-      "What’s new is that a chatbot can talk about almost anything. It’s flexible, and it can be wrong with a very friendly face."
+      "What’s new is that a chatbot can talk about almost anything. It’s flexible, and it can be wrong while sounding very friendly."
      ]
     },
     {
@@ -2221,7 +2221,7 @@ ICA.addUnit({
        ]
       },
       "The last study has its own place in *Keeping your skills sharp, and staying current calmly* (Working with AI). Read it next to the others. The same kind of tool helped in one design and harmed in another.",
-      "News keeps coming. A preprint from November 2026 reports a trial at 19 universities. Teachers there designed the AI tools for their own courses, and supervised exam results rose. But the classes changed in other ways too, so nobody can say that it was the AI alone. And a *preprint* hasn’t been checked by other researchers yet, so hold it loosely. By the time you read this, there will be more. The question stays the same."
+      "News keeps coming. A preprint from November 2026 reports a trial at 19 universities. Teachers there designed the AI tools for their own courses, and supervised exam results rose. But the classes changed in other ways too, so nobody can say that it was the AI alone. And a *preprint* hasn’t been checked by other researchers yet, so don’t rely on it too much. By the time you read this, there will be more. The question stays the same."
      ]
     },
     {
@@ -2230,7 +2230,7 @@ ICA.addUnit({
       "The Harvard tutor wasn’t an empty chat window. The team wrote the questions, gave the AI correct solutions step by step, and led students through each problem in order. The version with hints in Türkiye also used what teachers had prepared. From such studies, and from earlier lessons, you can take a short list:",
       {
        "ol": [
-        "**One topic, one task.** The learner works on *your* problem, not on anything under the sun.",
+        "**One topic, one task.** The learner works on *your* problem, not on just anything.",
         "**The learner goes first.** No help before there’s a try on the screen.",
         "**The right answers come from you.** The AI gets your solutions, so it doesn’t have to guess.",
         "**Hints before answers.** One small step at a time.",
@@ -2251,7 +2251,7 @@ ICA.addUnit({
      "body": [
       "For many teachers, the second job is more useful. An AI tool can help *you*, before the lesson, while no learner is near it.",
       "England has tested this. In a trial with 259 science teachers in 68 schools, one half planned lessons with ChatGPT and a short guide, and the other half planned as usual. The first group spent about 31% less time on planning. A panel then compared samples of the lesson materials without knowing which were which, and saw no clear difference in quality. In a later English trial, published in October 2026, primary teachers with a planning tool made for schools reported saving about 49 minutes a week. Yet they used it for only about 7% of their lessons, and less as the weeks went by.",
-      "The limits: teachers reported their own time, and nobody measured what pupils learned. An hour is still an hour, if you use it for a learner, or for sleep.",
+      "The limits: teachers reported their own time, and nobody measured what pupils learned. Still, a saved hour is worth having, whether you use it for a learner or for sleep.",
       {
        "table": [
         [
@@ -2836,7 +2836,7 @@ ICA.addUnit({
         ],
         [
          "“Let’s keep it, just in case.”",
-         "Just in case is how lists get lost. Set a date"
+         "“Just in case” is how lists get lost. Set a date"
         ],
         [
          "“Privacy means that I can’t know my learners.”",
@@ -3349,7 +3349,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Start with what everybody can reach. Weigh your lesson, take out what’s heavy, and keep a voice in it."
+       "key": "Start with what everybody can reach. Weigh your lesson, take out what’s heavy, and keep a human voice in it."
       },
       {
        "h": "Key terms"
@@ -3633,7 +3633,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 330\"><defs><marker id=\"c1u6-l8-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs><rect class=\"d-lup\" x=\"20\" y=\"10\" width=\"210\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"125\" y=\"33\" text-anchor=\"middle\">1 The job, in one sentence</text><rect class=\"d-lup\" x=\"20\" y=\"66\" width=\"210\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"125\" y=\"89\" text-anchor=\"middle\">2 Three to five musts</text><rect class=\"d-lup\" x=\"20\" y=\"122\" width=\"210\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"125\" y=\"145\" text-anchor=\"middle\">3 Candidates</text><rect class=\"d-gold\" x=\"20\" y=\"178\" width=\"210\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"125\" y=\"201\" text-anchor=\"middle\">4 Does it pass every must?</text><rect class=\"d-gold\" x=\"20\" y=\"234\" width=\"210\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"125\" y=\"257\" text-anchor=\"middle\">5 Test with two people</text><rect class=\"d-sage\" x=\"20\" y=\"290\" width=\"210\" height=\"36\" rx=\"8\" stroke-width=\"2\"/><text x=\"125\" y=\"313\" text-anchor=\"middle\">6 Decide, and set a date</text><path class=\"d-ink\" fill=\"none\" d=\"M125 46 V62\" stroke-width=\"2\" marker-end=\"url(#c1u6-l8-a)\"/><path class=\"d-ink\" fill=\"none\" d=\"M125 102 V118\" stroke-width=\"2\" marker-end=\"url(#c1u6-l8-a)\"/><path class=\"d-ink\" fill=\"none\" d=\"M125 158 V174\" stroke-width=\"2\" marker-end=\"url(#c1u6-l8-a)\"/><path class=\"d-ink\" fill=\"none\" d=\"M125 214 V230\" stroke-width=\"2\" marker-end=\"url(#c1u6-l8-a)\"/><path class=\"d-ink\" fill=\"none\" d=\"M125 270 V286\" stroke-width=\"2\" marker-end=\"url(#c1u6-l8-a)\"/><text class=\"s\" x=\"284\" y=\"138\" text-anchor=\"middle\">always with</text><text class=\"s\" x=\"284\" y=\"154\" text-anchor=\"middle\">“no new tool”</text><path class=\"d-ink\" fill=\"none\" d=\"M230 196 H262\" stroke-width=\"2\" marker-end=\"url(#c1u6-l8-a)\"/><text class=\"s\" x=\"298\" y=\"193\" text-anchor=\"middle\">no:</text><text class=\"s\" x=\"298\" y=\"209\" text-anchor=\"middle\">it’s out</text></svg>",
        "alt": "Six boxes from top to bottom. One: the job, in one sentence. Two: three to five musts. Three: candidates, always with no new tool as one of them. Four: does it pass every must? If no, it’s out. Five: test with two people. Six: decide, and set a date.",
-       "cap": "Six steps. The prettiest screenshots come into it only at step 3."
+       "cap": "Six steps. The pretty screenshots don’t matter until step 3."
       }
      ]
     },
@@ -3676,9 +3676,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Step 3: candidates, with an empty chair",
+     "h": "Step 3: candidates, including no new tool",
      "body": [
-      "Find two or three candidates. More than four is a hobby. One of them is always **no new tool**: what you already have, used a little better.",
+      "Find two or three candidates. With more than four, comparing turns into a hobby. One of them is always **no new tool**: what you already have, used a little better.",
       "This candidate has no salesperson, so you must speak for it. It has real strengths. Everybody knows it. It costs nothing to learn, and it won’t be sold to another company in March."
      ]
     },
@@ -5142,7 +5142,7 @@ ICA.addUnit({
      "why": "If you only pick the result you like, you aren’t really looking at the evidence."
     },
     {
-     "t": "Look at how the calls were made, and test its own",
+     "t": "Look at how the calls were made, and test its own calls",
      "ok": true,
      "why": "The details may explain why the results differ. A small test shows what happens in your own project."
     }
@@ -5277,7 +5277,7 @@ ICA.addUnit({
    "id": "c1u6-q48",
    "lesson": "c1u6-l8",
    "level": 3,
-   "q": "A tool did its job well last year. This year, the group is smaller, and only two people use it. What follows from this lesson?",
+   "q": "A tool did its job well last year. This year, the group is smaller, and only two people use it. What would this lesson say?",
    "options": [
     {
      "t": "Keep it, because it has passed the test once",

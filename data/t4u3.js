@@ -61,8 +61,8 @@ ICA.addUnit({
     {h:"Inside each section", body:[
       "**The Introduction** reviews earlier research and argues that something is missing. Its last paragraph usually states the aim, research question or hypothesis. If you remember one sentence from an introduction, make it that one.",
       "**The [[methods-section|Methods]]** section is the recipe. It should let another researcher repeat the study. Look for four things: who was studied (the [[sample]]) and how they were chosen; the design, for example a survey, an [[experiment]], interviews or an analysis of existing records; what was measured, and with which instruments; and how the data were analyzed. Lessons 3 and 6 show what to look for here.",
-      "**The [[results-section|Results]]** section reports what was found, ideally without interpretation. Figures and tables carry much of the weight; the text points to them. Lessons 2 and 5 show how to read them.",
-      "**The [[discussion-section|Discussion]]** interprets. It usually opens by restating the main finding, compares it with other studies, admits the [[study-limitations|limitations]] and ends with implications and ideas for future research. This is where authors are most tempted to stretch, so compare its claims with the Results."
+      "**The [[results-section|Results]]** section reports what was found, ideally without interpretation. Figures and tables show much of the information; the text points to them. Lessons 2 and 5 show how to read them.",
+      "**The [[discussion-section|Discussion]]** interprets. It usually opens by restating the main finding, compares it with other studies, admits the [[study-limitations|limitations]] and ends with implications and ideas for future research. This is where authors are most tempted to claim too much, so compare its claims with the Results."
     ]},
     {h:"Other shapes: humanities, theory and more", body:[
       "Not all scholarship is a report of a study. In history, literature, philosophy, law, religious studies and the arts, an article is usually an **argued essay**. There is rarely a Methods section. Instead the author states a thesis (the main claim) early. Then the author builds a case section by section. The evidence can be archival documents, texts, artworks or legal cases, and the author discusses what other scholars have argued. Section headings are often descriptive or even poetic, and some articles have no abstract at all.",
@@ -168,7 +168,7 @@ ICA.addUnit({
         "**Pass 2 (up to an hour).** Read the paper with care but skip fine detail such as proofs. Look closely at figures and tables, and mark references you want to follow up. Afterwards you should be able to summarize the main point, with supporting evidence, to someone else.",
         "**Pass 3 (several hours for a beginner).** Try to rebuild the work in your head: if you had the same question, how would you have done it? Where does your version differ? This exposes hidden assumptions and weak spots."
       ]},
-      {tip:"Keshav wrote for computer science. The same idea works in any field, but the speeds won’t: a dense economics paper or a paper in your second language can take several times longer. That’s normal, not a failing."}
+      {tip:"Keshav wrote for computer science. The same idea works in any field, but the reading speeds won’t be the same: a dense economics paper or a paper in your second language can take several times longer. That’s normal, not a failing."}
     ]},
     {h:"A practical reading order", body:[
       "For an IMRaD paper, many researchers read in this order during the first two passes:",
@@ -180,7 +180,7 @@ ICA.addUnit({
         "Methods: who, how many, what design, what measures.",
         "Results in full, checking each claim against its table or figure."
       ]},
-      "For a humanities article, the order is gentler. Read the introduction to find the thesis. Skim the headings and the conclusion to see the shape of the argument. Then read it all in order. The argument builds, so jumping around loses the thread.",
+      "For a humanities article, the order is simpler. Read the introduction to find the thesis. Skim the headings and the conclusion to see the shape of the argument. Then read it all in order. The argument builds, so if you jump around, you lose track of it.",
       {tip:"Stuck on jargon? Read a recent review article on the topic first, or the paper’s own introduction, which often defines terms. Keep a personal glossary as you go. If you read in a second language, translation tools can help you understand. But check how key technical terms are translated. For example, ‘significant’ has a technical meaning in statistics (Lesson 4); it doesn’t just mean ‘important’."}
     ]},
     {h:"Reading figures and tables", body:[
@@ -289,7 +289,7 @@ ICA.addUnit({
     {h:"Who was studied?", body:[
       {lead:"Before you look at a single result, find out who the results are about."},
       "Researchers almost never study everyone they are interested in. They study a [[sample]] and use it to learn about a wider [[population-research|population]]. A study of 300 nursing students in two cities is direct evidence about those 300 people; how far it applies to nursing students everywhere depends on how they were chosen.",
-      {table:[["Ask","Why it matters"],["How were people chosen?","A [[random-sample|random sample]] gives everyone a known chance of selection. Volunteers, or whoever was easy to reach, may differ from the population in important ways"],["Who was included and excluded?","Results may not apply to groups that were left out (for example, older people or people with other illnesses)"],["How many took part, and how many dropped out?","Size affects precision (below); people who drop out are often different from those who stay"],["Where and when?","A finding from one country, school system or decade may not travel"]]},
+      {table:[["Ask","Why it matters"],["How were people chosen?","A [[random-sample|random sample]] gives everyone a known chance of selection. Volunteers, or whoever was easy to reach, may differ from the population in important ways"],["Who was included and excluded?","Results may not apply to groups that were left out (for example, older people or people with other illnesses)"],["How many took part, and how many dropped out?","Size affects precision (below); people who drop out are often different from those who stay"],["Where and when?","A finding from one country, school system or decade may not apply somewhere else"]]},
       {warn:"A big sample doesn’t fix a biased one. An online poll with 50,000 self-selected responses can describe a population worse than a well-drawn random sample of 1,000, because the problem is who answered, not how many."}
     ]},
     {h:"The design limits the claims", body:[
@@ -332,7 +332,7 @@ ICA.addUnit({
     ]},
     {h:"Sample size and precision", body:[
       "Look again at the figure. The three studies show why sample size matters.",
-      {table:[["Study","Who","Result","What to make of it"],["A","240 students","4 points (1 to 7)","A moderate effect, estimated with reasonable precision"],["B","40,000 students","0.5 points (0.2 to 0.8)","Very precise, and almost certainly above zero, but tiny on a 100-point test"],["C","20 students","6 points (−5 to 17)","Could be a large benefit, nothing, or slight harm: too small to tell"]]},
+      {table:[["Study","Who","Result","What it tells you"],["A","240 students","4 points (1 to 7)","A moderate effect, estimated with reasonable precision"],["B","40,000 students","0.5 points (0.2 to 0.8)","Very precise, and almost certainly above zero, but tiny on a 100-point test"],["C","20 students","6 points (−5 to 17)","Could be a large benefit, nothing, or slight harm: the study is too small to tell"]]},
       {list:[
         "**Precision grows slowly.** In typical designs, the width of a confidence interval shrinks with the square root of the sample size: four times the people, roughly half the width.",
         "**Small studies** give wide intervals and have low [[statistical-power|power]]. A real effect can easily go undetected. And when a small study does find a statistically significant effect, the estimate tends to be too big. In a small sample, only unusually large estimates reach significance.",
@@ -372,7 +372,7 @@ ICA.addUnit({
     {id:"t4u3-l3-x7", type:"explain", q:"Suppose two studies of a reading app report: B (40,000 students) 0.5 points, 95% CI 0.2 to 0.8; C (20 students) 6 points, 95% CI −5 to 17, on a 100-point test. Explain what each result tells you, and how sample size explains the difference.", size:"3–4 sentences", hint:"Read each one as a size with a range.", model:"Study B is very precise: the effect is almost certainly above zero, but half a point on a 100-point test is too small to matter. Study C’s best estimate is bigger, but its interval runs from slight harm to a large benefit, so it can’t tell us anything either way. The difference comes from sample size: bigger samples give narrower intervals. Huge studies can detect trivial effects, while tiny ones are too imprecise to answer the question.", points:["Says B is precise but the effect is too small to matter", "Says C’s wide interval crosses zero, so it is inconclusive", "Links larger samples to narrower intervals", "Separates the size of an effect from how sure we are about it"]}
    ],
    apply:{intro:"Read the numbers in a real paper. Choose a quantitative open access article (a trial, survey or observational study) in any field.", tasks:[
-     {t:"Describe the sample and how far it can travel.", how:["In the Methods, find how participants were chosen, how many took part, and who was excluded.","Find how many dropped out (often in a flow diagram or the first results table).","Write one sentence on whom the findings most clearly apply to, and one on whom they may not."], write:"How chosen, n, exclusions, dropouts, who the findings apply to and who they may not…"},
+     {t:"Describe the sample and how widely the findings apply.", how:["In the Methods, find how participants were chosen, how many took part, and who was excluded.","Find how many dropped out (often in a flow diagram or the first results table).","Write one sentence on whom the findings most clearly apply to, and one on whom they may not."], write:"How chosen, n, exclusions, dropouts, who the findings apply to and who they may not…"},
      {t:"Find the main effect size and its confidence interval.", how:["In the Results or Abstract, find the main result with its interval.","Write it out in words: “about X, plausibly from Y to Z”.","Decide whether the size would matter in practice, and say why, using the units."], write:"The main result as reported, your plain-words version, and whether the size matters in practice…"},
      {t:"Convert one relative result to an absolute one (if your paper reports risks).", how:["Find the numbers of people with the outcome in each group.","Work out each group’s percentage, then the difference in percentage points, then the relative change.","If your paper has no risks, find a news story that gives only a relative figure (“cuts risk by half”) and note which extra numbers you’d need."], write:"Each group’s risk, the absolute difference, the relative difference…"}
    ], proof:"A short note on one real paper. Say who was studied and whom the results apply to. Write the main effect as a size with a range. Give an absolute and a relative version of a risk (or note what you would need to work them out)."},
@@ -428,7 +428,7 @@ ICA.addUnit({
       {table:[["Study","Result","p","Fair summary"],["A (240)","4 points (1 to 7)","0.01","A moderate benefit, estimated fairly precisely"],["B (40,000)","0.5 points (0.2 to 0.8)","0.001","Very likely above zero, but too small to matter"],["C (20)","6 points (−5 to 17)","about 0.3","Inconclusive: not evidence of ‘no effect’"]]},
       "Study B has the smallest p-value and the least important effect. Study C is ‘not significant’, yet its best estimate is the largest; it simply can’t tell. Judging them by p alone would get both wrong.",
       {ex:"A real example is described by Sullivan and Feinn (2012). A large trial of aspirin to prevent heart attacks had more than 22,000 participants, followed for about five years. It found that aspirin was linked to fewer heart attacks, and the result was highly significant (p < 0.00001). But the effect was very small. The risk difference was under 1 percentage point (Sullivan and Feinn give 0.77%). As a result, many people were advised to take aspirin who would not benefit, yet they were exposed to its side effects. Later studies found even smaller effects, and the recommendation was changed. (This is a lesson about statistics, not medical advice.)", label:"Example (real)"},
-      {key:"A good results sentence gives three things: the size of the effect, its confidence interval, and the exact p-value. The size and interval do most of the work."}
+      {key:"A good results sentence gives three things: the size of the effect, its confidence interval, and the exact p-value. The size and interval tell you the most."}
     ]},
     {h:"Reading p-values in practice", body:[
       {ol:[
@@ -436,7 +436,7 @@ ICA.addUnit({
         "Then read the p-value as one more clue about how well the data fit the null model, not as a verdict.",
         "Ask whether the main outcome was stated in advance, and how many tests were run.",
         "Treat ‘not significant’ as ‘not shown’, not ‘shown not to exist’, unless the interval is narrow around zero.",
-        "Look for other studies. One p-value from one study is rarely the last word."
+        "Look for other studies. One p-value from one study rarely settles a question."
       ]},
       "You’ll also meet other approaches. For example, **Bayesian** statistics does give probabilities for hypotheses. But it needs a stated starting belief (a ‘prior’), and its intervals (credible intervals) mean something different from confidence intervals. When a paper uses them, its Methods section should say so."
     ]}
@@ -487,7 +487,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Practice on real reporting. Use the paper from Lesson 3 or another quantitative open access article.", tasks:[
      {t:"Rewrite a results sentence the careful way.", how:["Find a sentence in the Results or Abstract that reports a p-value.","Rewrite it in plain words with three parts: the size of the effect (with units), its confidence interval, and the exact p-value.","If the paper gives only a p-value or stars, note what’s missing."], write:"The original sentence, your rewrite, and anything missing…"},
-     {t:"Hunt for the classic misreadings in the wild.", how:["Find a news story, press release or blog post that reports a study using words like “significant”, “proved” or “no link”.","Check it against the five misreadings in this lesson.","If you can, open the study itself and see whether the story matches the numbers."], write:"Where you found it, the sentence, which misreading (if any), and what the study actually reported…"},
+     {t:"Hunt for the classic misreadings in real life.", how:["Find a news story, press release or blog post that reports a study using words like “significant”, “proved” or “no link”.","Check it against the five misreadings in this lesson.","If you can, open the study itself and see whether the story matches the numbers."], write:"Where you found it, the sentence, which misreading (if any), and what the study actually reported…"},
      {t:"Count the tests.", how:["In your paper, count roughly how many outcomes or comparisons were tested (tables are the quickest place).","Check whether a primary outcome was named in advance (look for a trial registration number or a phrase such as ‘primary outcome’).","Note how this affects your trust in any single p-value."], write:"Roughly how many tests, whether a primary outcome was pre-specified, and what that means for you…"}
    ], proof:"A careful rewrite of one real results sentence. Also, one example of a p-value misreading from public reporting (or a note that you found none), and a count of how many tests a real paper ran."},
    read:[{book:"bhatt", where:"Chapter 15, “Quantitative Analysis: Inferential Statistics”, section “Basic Concepts”", note:"Read it for the logic of hypothesis testing. A few sentences there use older shorthand, such as describing p < 0.05 as a 5% chance of being wrong to reject the null hypothesis; the ASA statement and this lesson explain why statisticians now word this more carefully."}]
@@ -557,7 +557,7 @@ ICA.addUnit({
         "**⑥ N and R²:** Model 2 used 812 people, not 850, because 38 had no health data. Always check why cases drop out: when models shown side by side use different people, part of any change between them can come from who was left out. [[r-squared|R²]] = 0.09 means the model accounts for about 9% of the variation in minutes walked in these data."
       ]},
       {ex:"Approximate 95% CI = coefficient ± 1.96 × SE\n\nOwns a dog, Model 2:\n12.0 ± 1.96 × 3.2 = 12.0 ± 6.3\n= 5.7 to 18.3 minutes a day\n\n12.0 ÷ 3.2 = 3.75 standard errors from zero,\nwhich is why it has three stars.", label:"Example: from standard error to interval", mono:true},
-      "The **constant** (or intercept) is the predicted outcome when every variable is zero or at its reference category. In Model 2 that is a 0-year-old man in good health without a dog, so it is the line’s anchor, not a finding."
+      "The **constant** (or intercept) is the predicted outcome when every variable is zero or at its reference category. In Model 2 that is a 0-year-old man in good health without a dog, so it only fixes where the line starts and isn’t a finding."
     ]},
     {h:"Categories, controls and adjusted results", body:[
       "**Reference categories.** A categorical variable such as health (good, fair, poor) enters the model as yes-or-no indicators. There is one fewer indicator than the number of categories. The category left out is the [[reference-category|reference category]]. It is shown as “ref.”, a dash, 0 or 1.00, or named in the row label. Each coefficient compares its category with the reference. “Poor −21.0” means people in poor health walked about 21 minutes a day less than people in **good** health of the same age, sex and dog ownership. It does not mean 21 minutes less than average. If you choose a different reference, the numbers change, but the model doesn’t.",
@@ -575,7 +575,7 @@ ICA.addUnit({
         "**Stars aren’t importance.** A tiny effect in a huge sample can get three stars (Lesson 4).",
         "**No stars isn’t no effect.** “Woman 2.0 (2.9)” has an interval of about −3.7 to 7.7 minutes: compatible with no difference, and with a modest one either way.",
         "**Control coefficients aren’t the findings.** The model was built to estimate the dog effect. The coefficients for age or health may themselves be confounded. They may also capture only part of their effect, because other variables in the model lie on the path to walking. Westreich and Greenland (2013) called reading them as effects the **[[table-2-fallacy|Table 2 fallacy]]**.",
-        "**Coefficients on different scales don’t compare directly.** 12.0 for yes/no dog ownership and −0.9 per year of age can only be compared in real units. Ten years of age goes with about 9 minutes.",
+        "**Coefficients on different scales don’t compare directly.** 12.0 for yes/no dog ownership and −0.9 per year of age can only be compared in real units. Ten years of age goes with about 9 minutes less walking.",
         "**R² isn’t a grade.** A low R² is normal for human behavior and doesn’t make a coefficient wrong; a high one doesn’t show cause.",
         "**Association isn’t cause.** Unless the design supports it (Unit 6), a coefficient describes a pattern. Perhaps healthier people get dogs *and* walk more ({{correlation-causation}}).",
         "**Many rows, many tests.** A table with 30 coefficients will show a star or two by chance."
@@ -674,7 +674,7 @@ ICA.addUnit({
       {lead:"Reading critically doesn’t mean looking for reasons to reject a paper. It means deciding, fairly and for stated reasons, how much to trust it and for what."},
       "[[critical-appraisal-term|Critical appraisal]] is a structured judgment of how far you can trust a study, what its results are, and how relevant it is. Compare it with a building survey before you buy a house. The surveyor doesn’t refuse every house with a crack. The surveyor notes which cracks matter, how much, and what they mean for you. Every study has limitations. The question is whether they’re serious enough to change the conclusion you would draw.",
       "Appraisal also depends on your purpose. A small, honest pilot study can be perfectly good for “is this worth investigating?” and useless for “should every hospital do this?”.",
-      "Appraisal has two sides. One is internal: is the study sound on its own terms? The other is external: does it apply to your situation? A flawless trial in one country’s hospitals may not transfer to a very different health system. A modest study done in a setting like yours may tell you more than a perfect one done elsewhere."
+      "Appraisal has two sides. One is internal: is the study itself sound? The other is external: does it apply to your situation? A flawless trial in one country’s hospitals may not transfer to a very different health system. A modest study done in a setting like yours may tell you more than a perfect one done elsewhere."
     ]},
     {h:"The core questions", body:[
       "Different checklists word them differently, but most ask the same things, in roughly the order a paper presents them.",
@@ -727,7 +727,7 @@ ICA.addUnit({
       ]},
       "If an AI tool runs the statistics or draws the charts for you, Data Literacy Unit 9, Lesson 10 shows how to check them ({{checking-ai-data-work}}).",
       {warn:"Think before you upload. A paper’s license, your institution’s rules and a tool’s privacy terms may limit what you can upload. Never upload confidential material, such as a manuscript you’ve been asked to peer-review or unpublished data about people. Policies on AI use in research differ between universities, publishers and funders, and change often; Unit 9 covers them."},
-      {key:"An AI summary is a lead, not evidence. The paper is the evidence, and you are the reader responsible for what you take from it."}
+      {key:"An AI summary is a clue, not evidence. The paper is the evidence, and you are the reader responsible for what you take from it."}
     ]}
    ],
    try:[
@@ -901,10 +901,10 @@ ICA.addUnit({
       "Read the caption first; check axes, units and scales; find n; and find what the error bars show. Standard deviation (spread of individuals), standard error (uncertainty of an average) and confidence intervals are different sizes, and only the caption tells you which you’re looking at. Table footnotes define abbreviations and asterisks.",
       {h:"When you get stuck"},
       "Mark the passage, keep going and come back: later sections often explain earlier ones. Keep a personal glossary of terms. If a whole paper is beyond you for now, read a recent review on the topic first; it will define the vocabulary and show where this paper fits.",
-      "For humanities articles, the equivalent of “reading the figures” is reading the footnotes: they show which sources carry the argument."
+      "For humanities articles, the equivalent of “reading the figures” is reading the footnotes: they show which sources the argument depends on."
      ],
      pro:[
-      "Keshav’s timings are for an experienced reader in computer science; he notes the third pass can take a beginner four or five hours. Dense mathematical, economic or legal papers, and papers in a second language, can take far longer. Budget accordingly and treat slowness as normal.",
+      "Keshav’s timings are for an experienced reader in computer science; he notes the third pass can take a beginner four or five hours. Dense mathematical, economic or legal papers, and papers in a second language, can take far longer. Plan enough time and treat slowness as normal.",
       "Overlap rules for error bars are rough at best. Non-overlapping standard-error bars don’t imply p < 0.05, and overlapping 95% confidence intervals don’t imply p > 0.05 for the difference; Greenland and colleagues (2016) list the latter as a common misinterpretation. For paired or repeated-measures designs, bars on each group can be almost uninformative about the within-person difference. Find the test of the comparison itself.",
       "For a third pass on a quantitative paper, try re-deriving one key number from the tables (a percentage, a difference, a ratio). Discrepancies are common and occasionally important. For a humanities paper, check two or three footnotes against the sources they cite, and ask what evidence would count against the thesis.",
       "When jargon is the obstacle, a recent review article is often the fastest route into a field’s vocabulary and its key debates.",
@@ -960,13 +960,13 @@ ICA.addUnit({
       {h:"Absolute and relative"},
       "A fall in risk from 4% to 3% is 1 percentage point in absolute terms and 25% in relative terms. Both are true; the relative figure sounds bigger. Ask for the absolute numbers.",
       {h:"Intervals and sample size"},
-      "The [[standard-error|standard error]] measures how much an estimate would vary between samples; in large samples a 95% interval is roughly two standard errors either side of the estimate. Interval width shrinks roughly with the square root of the sample size, so halving it takes about four times as many participants. Small studies give wide intervals; very large ones can pin down effects too small to matter.",
+      "The [[standard-error|standard error]] measures how much an estimate would vary between samples; in large samples a 95% interval is roughly two standard errors either side of the estimate. Interval width shrinks roughly with the square root of the sample size, so halving it takes about four times as many participants. Small studies give wide intervals; very large ones can precisely measure effects too small to matter.",
       "A big sample doesn’t cure a biased one: self-selected samples can mislead however large they are.",
       {h:"Who is it about?"},
       "Check how participants were chosen, who was excluded, how many dropped out, and where and when the study took place. Findings apply most clearly to people like those studied; the further your situation is from theirs, the more cautious you should be."
      ],
      pro:[
-      "The correct frequentist reading of a 95% confidence interval: the procedure, applied over many repetitions with all assumptions met, would produce intervals containing the true parameter about 95% of the time; any one computed interval either does or doesn’t (Greenland et al., 2016, item 19). A Bayesian credible interval does carry a direct probability statement, conditional on the prior and model. In practice, values inside a confidence interval are more compatible with the data than values outside, but compatibility shades off gradually rather than stopping at the edges.",
+      "The correct frequentist reading of a 95% confidence interval: the procedure, applied over many repetitions with all assumptions met, would produce intervals containing the true parameter about 95% of the time; any one computed interval either does or doesn’t (Greenland et al., 2016, item 19). A Bayesian credible interval does carry a direct probability statement, conditional on the prior and model. In practice, values inside a confidence interval are more compatible with the data than values outside, but compatibility decreases gradually rather than stopping at the edges.",
       "Intervals assume the model is right: random sampling or assignment, correct handling of clustering (students within schools, patients within hospitals), and no serious measurement or selection bias. Clustered designs analyzed as if individuals were independent produce intervals that are too narrow. Intervals say nothing about bias; a precise estimate can be precisely wrong.",
       "Small studies are often underpowered, and when they do reach significance, their estimates tend to exaggerate the true effect. Large observational datasets give narrow intervals around estimates that may still be confounded. Sullivan and Feinn (2012) note that with a big enough sample a test will almost always find a significant difference unless the true effect is exactly zero, which is why effect sizes must be reported and judged.",
       "For risks, the number needed to treat (1 ÷ absolute risk difference) converts a difference into people: a 1-percentage-point reduction means about 100 people treated for one fewer event."

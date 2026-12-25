@@ -265,7 +265,7 @@ ICA.addUnit({
         ["Credential stuffing","Passwords that leaked from one site are tried on other sites.","A **different** password for every account."],
         ["Phishing","You are tricked into typing your password into a fake page.","A password manager, two-step verification and passkeys (Lessons 4 to 6)."]
       ]},
-      "There is a big difference between the first two rows. A sign-in page lets an attacker try only a few passwords before it slows them down or locks the account. A stolen file has no such limit: the attacker’s computer can test billions of guesses. That is why a password that is safe from a sign-in page may still fall from a stolen file.",
+      "There is a big difference between the first two rows. A sign-in page lets an attacker try only a few passwords before it slows them down or locks the account. A stolen file has no such limit: the attacker’s computer can test billions of guesses. That is why a password that is safe from a sign-in page may still be cracked if it is in a stolen file.",
       "Look at the last two rows too. A password can be long and still fail. If you reuse it, or type it into a fake page, its length doesn’t help.",
       {key:"A strong password is long, unpredictable and used in exactly one place."}
     ]},
@@ -416,7 +416,7 @@ ICA.addUnit({
         ["Built into your phone, computer or browser","Google Password Manager (Android, Chrome); Apple Passwords (iPhone, iPad, Mac); the manager in Microsoft Edge","Free and already there. Works best if most of your devices come from one company."],
         ["Separate apps","Bitwarden, 1Password and others","Work across different browsers and systems, including a mix of Android and Windows. Some are free, some are paid."]
       ]},
-      "“Isn’t putting all my passwords in one place risky?” It is a fair question. Reusing a few passwords is much riskier. Protect the manager well: a strong passphrase used only there, two-step verification on it (Lesson 5), and updates on your devices. A sensible order for moving in: set up the manager, give it a strong passphrase used only there, turn on two-step verification for it, then change your main email password, and after that the rest, money and chat accounts first. The NCSC says saving passwords in your browser is fine on your **own** devices, but never on shared or public computers.",
+      "“Isn’t putting all my passwords in one place risky?” It is a fair question. Reusing a few passwords is much riskier. Protect the manager well: a strong passphrase used only there, two-step verification on it (Lesson 5), and updates on your devices. A sensible order for the switch: set up the manager, give it a strong passphrase used only there, turn on two-step verification for it, then change your main email password, and after that the rest, money and chat accounts first. The NCSC says saving passwords in your browser is fine on your **own** devices, but never on shared or public computers.",
       {warn:"If your email account is also the account that holds your saved passwords (a Google account with Google Password Manager, an Apple Account, or a Microsoft account with Edge), its password opens the safe. Make that one a passphrase of four or five random words **you can remember**, and write it on paper kept safely at home. Don’t let it exist only inside the manager it opens."}
     ]},
     {h:"Find the manager you already have", body:[
@@ -451,7 +451,7 @@ ICA.addUnit({
     ]},
     {h:"Common misconceptions", body:[
       {list:[
-        "**“One really strong password is fine for everything.”** Not if one site leaks it. Separate beats clever.",
+        "**“One really strong password is fine for everything.”** Not if one site leaks it. A separate password is better than a clever one.",
         "**“A password manager is a single point of failure, so it’s worse.”** Reuse is a single point of failure at every site you ever joined. A well-protected manager is safer.",
         "**“If autofill doesn’t work, I’ll type the password myself.”** Stop first. The manager may have stayed quiet because the site is fake.",
         "**“Being in a breach means I was hacked.”** It means the company was breached. Your job is to make sure the stolen password opens nothing else."
@@ -523,7 +523,7 @@ ICA.addUnit({
         ["[[security-key|Security key]]","A small device you plug in or tap against your phone to confirm a sign-in.","Very hard to trick. Keep a second key or another method in case you lose it."]
       ]},
       "A **SIM swap** happens when a criminal persuades your phone company to move your number to their SIM card, often by pretending to be you. Then your calls and text codes go to them. Two defenses: ask your phone company for an account PIN or a “number transfer lock” (the name varies by company), and use an app or a passkey instead of text codes for your most important accounts.",
-      {key:"Any second step beats none. App codes beat text codes. Passkeys and security keys are strongest, because there is no code you could be tricked into giving away (Lesson 6)."}
+      {key:"Any second step is better than none. App codes are better than text codes. Passkeys and security keys are strongest, because there is no code you could be tricked into giving away (Lesson 6)."}
     ]},
     {h:"How many codes are there?", body:[
       "Why can’t an attacker just guess the code? Count the possibilities, the same way you counted words in Lesson 3. Each digit has 10 choices (0 to 9), and choices multiply. Here is a 4-digit code:",
@@ -700,7 +700,7 @@ ICA.addUnit({
        win:["On Windows 10 or 11, open the account’s security settings in your browser and choose **Create a passkey**.","Windows usually offers to save it with **Windows Hello** (face, fingerprint or PIN). Your browser or a separate password manager may offer to save it instead; any of these is fine.","Test it: sign out, then sign in choosing the passkey option. If the site shows a password box first, select **Try another way** and choose your passkey."],
        mac:["In the account’s security settings, choose **Create a passkey** and approve with Touch ID or your Mac password. It is saved in Apple Passwords.","Test it by signing out and back in."],
        chromeos:["In the account’s security settings, choose **Create a passkey**. Chrome saves it in Google Password Manager, or offers to use your phone.","Test it by signing out and back in."],
-       phone:["On a phone you already did this in Your turn 3. To sign in on a computer without saving a passkey there, choose the option to use a phone or tablet and scan the QR code with your phone."]
+       phone:["On a phone, you already did this in Your turn 3. To sign in on a computer without saving a passkey there, choose the option to use a phone or tablet and scan the QR code with your phone."]
      }}
    ], proof:"You can explain a passkey sign-in in three steps, you know the password-box warning sign, and you have created and tested at least one passkey."},
    read:[
@@ -955,7 +955,7 @@ ICA.addUnit({
     ]},
     {id:"t1u3-l4-x9", after:3, type:"explain", q:"Leila gets a text: “Your bank account will be suspended in 24 hours. Verify now:” followed by a link. Explain which pressure tricks it uses and how she should check it safely.", hint:"Name the tricks, then think about the pause-and-check routine.", model:"The text uses authority (it claims to be her bank) and urgency (24 hours, plus a threat of suspension). That feeling of “I must act now” is itself the warning sign. Leila should pause and not use anything in the message: not the link, number or reply. Instead she should check through a route she already trusts, such as opening the bank’s app or calling the number on her card. If there really is a problem, it will still be there in five minutes.", points:["Names authority or urgency as a trick being used", "Says the pressure to act fast is itself a warning sign", "Says not to use the message’s link, number or reply", "Says to check through a trusted route such as the bank’s app or the number on the card"]}
    ],
-   apply:{intro:"Set up the people around you, too.", tasks:[
+   apply:{intro:"Prepare the people around you, too.", tasks:[
      {t:"Agree a check with family or colleagues", how:["Talk with family about cloned-voice and “new number” scams.","Agree that any urgent money request is always checked by calling a known number. Consider a private code word or question, never written in a message.","At work or in a group, agree that any change of bank details or urgent payment is confirmed by phone on a known number."], write:"Who you talked to and what you agreed"}
    ], proof:"You can name the pressure tricks in a real message, find a sender’s real address, and you know where your report button is and who to report to."},
    read:[
@@ -1092,7 +1092,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 10 · Locks, encryption and a lost phone ===================== */
   {id:"t1u3-l10", title:"Locks, encryption and a lost phone", minutes:70,
-   hook:{q:"A thief steals a laptop, takes out its storage drive and plugs it into another computer. What decides whether they can read your files?", options:["Whether the laptop had a screen lock set","Whether the laptop’s storage was encrypted","Whether the laptop was switched off","Which antivirus you had installed"], answer:1, reveal:"**Whether it was encrypted.** A screen lock guards the front door, but taking the drive out walks around it. Device encryption scrambles everything stored, so it can’t be read without your sign-in. On most phones it is already on. This lesson covers locks, encryption and a step-by-step plan for a lost or stolen phone."},
+   hook:{q:"A thief steals a laptop, takes out its storage drive and plugs it into another computer. What decides whether they can read your files?", options:["Whether the laptop had a screen lock set","Whether the laptop’s storage was encrypted","Whether the laptop was switched off","Which antivirus you had installed"], answer:1, reveal:"**Whether it was encrypted.** A screen lock guards the front door, but someone who takes the drive out gets around it. Device encryption scrambles everything stored, so it can’t be read without your sign-in. On most phones it is already on. This lesson covers locks, encryption and a step-by-step plan for a lost or stolen phone."},
    goals:[
      "Choose a strong screen lock and a short auto-lock time",
      "Explain what device encryption does and check that it is on",
@@ -1113,7 +1113,7 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Tap **Try in Python Lab** above the code. Before you run, guess the second number, then press **▶ Run**. You should see:",
       {ex:"10000\n100.0", label:"Expected output", mono:true},
-      "A 4-digit PIN has 10,000 possibilities. A 6-digit PIN has 100 times as many. (Python writes `100.0` because dividing with `/` always gives a decimal number.) Phones also slow down or wipe after many wrong tries, so the extra digits buy a lot of time."
+      "A 4-digit PIN has 10,000 possibilities. A 6-digit PIN has 100 times as many. (Python writes `100.0` because dividing with `/` always gives a decimal number.) Phones also slow down or wipe after many wrong tries, so with the extra digits, guessing takes much longer."
     ]},
     {h:"Device encryption", body:[
       "The second setting is **device encryption**. It scrambles everything stored on the device. Without your sign-in, the data can’t be read, even if someone takes out the storage chip or drive.",
@@ -1126,7 +1126,7 @@ ICA.addUnit({
         ["Chromebook","Automatic","Each user’s data is encrypted."]
       ]},
       "Encryption on a computer comes with a [[recovery-key|recovery key]]: a long code that opens the drive if you forget your password or the computer asks for it after a repair.",
-      {warn:"Encryption works both ways. If you lose your password **and** your recovery key, nobody, including the manufacturer, can open your data. Keep the recovery key somewhere other than the device, and keep backups (see {{rule-321}})."},
+      {warn:"Encryption can also lock you out. If you lose your password **and** your recovery key, nobody, including the manufacturer, can open your data. Keep the recovery key somewhere other than the device, and keep backups (see {{rule-321}})."},
       {h:"Your turn 2"},
       "Check your phone’s lock:",
       {list:[
@@ -1215,7 +1215,7 @@ ICA.addUnit({
       "Your turn 3 **needs a computer**.",
       "[[public-wifi|Public Wi-Fi]] is a wireless network shared by the public. [[https|HTTPS]] is the secure way a browser talks to a website. The padlock in the address bar means the connection is [[encryption|encrypted]]: scrambled so that only your device and the website can read it. Most websites and apps now use it.",
       "On public Wi-Fi, the network owner, or anyone spying on it, can generally see **which sites** you connect to and when. They can’t see the pages you read, what you type or your passwords. The US Federal Trade Commission’s consumer advice says public Wi-Fi is usually safe to use for this reason.",
-      {fig:'<svg viewBox="0 0 340 398"><defs><marker id="t1u3-l5-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="18.9" y="8" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="33" text-anchor="middle">Your device</text><path class="d-ink" d="M103.9,49 L103.9,71" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-gold" x="18.9" y="74" width="170" height="52" rx="10" stroke-width="2"/><text x="103.9" y="96" text-anchor="middle">Café Wi-Fi</text><text class="s" x="103.9" y="115" text-anchor="middle">sees: site name, time</text><path class="d-ink" d="M103.9,127 L103.9,147" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-panel" x="18.9" y="150" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="175" text-anchor="middle">Internet</text><path class="d-ink" d="M103.9,191 L103.9,213" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-sage" x="18.9" y="216" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="241" text-anchor="middle">Website</text><path class="d-rose" d="M194.6,28 H209.7 M209.7,28 V236 M194.6,236 H209.7" stroke-width="3"/><text x="219.1" y="100">HTTPS: pages,</text><text x="219.1" y="118">typing and</text><text x="219.1" y="136">passwords are</text><text x="219.1" y="154">encrypted</text><text x="219.1" y="172">end to end</text><text x="13.2" y="286">With a VPN:</text><rect class="d-soft" x="13.2" y="298" width="188.9" height="46" rx="23" stroke-width="2"/><text class="s" x="107.7" y="317" text-anchor="middle">encrypted tunnel:</text><text class="s" x="107.7" y="334" text-anchor="middle">Wi-Fi sees only “VPN”</text><rect class="d-panel" x="213.4" y="300" width="113.3" height="42" rx="8" stroke-width="2"/><text class="s" x="270.1" y="325" text-anchor="middle">VPN company</text><text class="s" x="170" y="368" text-anchor="middle">The VPN company can now see which sites</text><text class="s" x="170" y="386" text-anchor="middle">you visit instead of the Wi-Fi owner.</text></svg>', alt:"Your device connects through café Wi-Fi and the internet to a website. HTTPS encrypts the content all the way from device to website. The Wi-Fi can see only the site name and time. With a VPN, an encrypted tunnel runs from the device to the VPN company. The Wi-Fi then sees only the VPN, but the VPN company can see which sites you visit.", cap:"HTTPS protects what you send. A VPN also hides where you are going from the local network, and moves that view to the VPN company."},
+      {fig:'<svg viewBox="0 0 340 398"><defs><marker id="t1u3-l5-mk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-lup" x="18.9" y="8" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="33" text-anchor="middle">Your device</text><path class="d-ink" d="M103.9,49 L103.9,71" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-gold" x="18.9" y="74" width="170" height="52" rx="10" stroke-width="2"/><text x="103.9" y="96" text-anchor="middle">Café Wi-Fi</text><text class="s" x="103.9" y="115" text-anchor="middle">sees: site name, time</text><path class="d-ink" d="M103.9,127 L103.9,147" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-panel" x="18.9" y="150" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="175" text-anchor="middle">Internet</text><path class="d-ink" d="M103.9,191 L103.9,213" stroke-width="2" marker-end="url(#t1u3-l5-mk)"/><rect class="d-sage" x="18.9" y="216" width="170" height="40" rx="10" stroke-width="2"/><text x="103.9" y="241" text-anchor="middle">Website</text><path class="d-rose" d="M194.6,28 H209.7 M209.7,28 V236 M194.6,236 H209.7" stroke-width="3"/><text x="219.1" y="100">HTTPS: pages,</text><text x="219.1" y="118">typing and</text><text x="219.1" y="136">passwords are</text><text x="219.1" y="154">encrypted</text><text x="219.1" y="172">end to end</text><text x="13.2" y="286">With a VPN:</text><rect class="d-soft" x="13.2" y="298" width="188.9" height="46" rx="23" stroke-width="2"/><text class="s" x="107.7" y="317" text-anchor="middle">encrypted tunnel:</text><text class="s" x="107.7" y="334" text-anchor="middle">Wi-Fi sees only “VPN”</text><rect class="d-panel" x="213.4" y="300" width="113.3" height="42" rx="8" stroke-width="2"/><text class="s" x="270.1" y="325" text-anchor="middle">VPN company</text><text class="s" x="170" y="368" text-anchor="middle">The VPN company can now see which sites</text><text class="s" x="170" y="386" text-anchor="middle">you visit instead of the Wi-Fi owner.</text></svg>', alt:"Your device connects through café Wi-Fi and the internet to a website. HTTPS encrypts the content all the way from device to website. The Wi-Fi can see only the site name and time. With a VPN, an encrypted tunnel runs from the device to the VPN company. The Wi-Fi then sees only the VPN, but the VPN company can see which sites you visit.", cap:"HTTPS protects what you send. A VPN also hides where you are going from the local network, but then the VPN company can see it instead."},
       {h:"Your turn 1"},
       "Open any website you use, such as your bank or a news site. Tap the icon at the left of the address bar (a padlock, or a small settings icon in newer Chrome). **What to expect:** a message such as **Connection is secure**. On a page without HTTPS, browsers say **Not secure** instead. Don’t type anything private on such a page."
     ]},
@@ -1224,7 +1224,7 @@ ICA.addUnit({
         "**Fake hotspots.** Anyone can name a network “Airport Free WiFi”. A [[fake-hotspot|fake hotspot]] can show a sign-in page asking for personal or card details. Ask staff for the real network name. Be suspicious of a Wi-Fi sign-in page that wants more than an email address or a room number.",
         "**Sites and apps without HTTPS.** These are rare now, but anything sent without encryption can be read on the network. Browsers mark these pages as “Not secure”.",
         "**Sharing on laptops.** Make sure file sharing isn’t open to everyone. On Windows, set any network outside your home to **Public network**, which turns off sharing (Your turn 3 shows how).",
-        "**Phishing still works anywhere.** HTTPS protects the connection, not your judgment. A scam site has a padlock too (Lesson 7)."
+        "**Phishing still works anywhere.** HTTPS protects the connection, but it can’t judge the site for you. A scam site has a padlock too (Lesson 7)."
       ]},
       "A simple alternative on public Wi-Fi is your phone’s own mobile data, or its **hotspot** (sharing your phone’s connection with your laptop).",
       {h:"Your turn 2"},
@@ -1488,8 +1488,8 @@ ICA.addUnit({
      ],
      pro:[
       "Security professionals talk about an **attack surface** (all the ways in) and **threat actors** (who attacks, with what motive and skill). For individuals, the dominant actors are financially motivated criminals running high-volume, low-cost operations. Their economics explain their methods: they favor attacks that scale, like mass phishing, credential stuffing against many services, and exploiting known, already-patched vulnerabilities in devices that haven’t updated.",
-      "Targeted attacks do happen to ordinary people, usually because of their role (someone who pays invoices at work, an administrator of a community group’s accounts) or their circumstances (a public profile, a domestic abuse situation, a high-value crypto wallet). These raise the stakes but use the same building blocks: social engineering, stolen credentials and malware.",
-      "A useful habit is to think in **controls** that break the chain at several points rather than relying on one. Unique passwords limit the damage of a breach; phishing-resistant sign-in (passkeys, security keys) defeats credential theft; updates remove known vulnerabilities; backups make ransomware survivable; and a verification habit (calling back on a known number) defeats most social engineering. This layered idea is often called **defense in depth**.",
+      "Targeted attacks do happen to ordinary people, usually because of their role (someone who pays invoices at work, an administrator of a community group’s accounts) or their circumstances (a public profile, a domestic abuse situation, a high-value crypto wallet). These make the risk higher but use the same building blocks: social engineering, stolen credentials and malware.",
+      "A useful habit is to think in **controls** that break the chain at several points rather than relying on one. Unique passwords limit the damage of a breach; phishing-resistant sign-in (passkeys, security keys) defeats credential theft; updates remove known vulnerabilities; backups let you recover from ransomware; and a verification habit (calling back on a known number) defeats most social engineering. This layered idea is often called **defense in depth**.",
       {tip:"When you read about a new scam or attack, ask which link in the chain it targets. Usually one of the habits you already have still breaks it."}
      ]
     },
@@ -1518,7 +1518,7 @@ ICA.addUnit({
         ["Integrity","Tampering, fake invoices, malware, mistakes","Verifying changes by phone on a known number, version history, updates"],
         ["Availability","Ransomware, theft, broken devices, locked-out accounts","Backups, recovery codes, updates"]
       ]},
-      "Some defenses pull in different directions. Strong sign-in protects confidentiality, but if you lose your only security key and have no recovery codes, it hurts availability: you lock yourself out. Encryption protects confidentiality, but losing the recovery key makes your own data unavailable. Good security balances all three: strong protection **plus** a recovery plan.",
+      "Some defenses work against each other. Strong sign-in protects confidentiality, but if you lose your only security key and have no recovery codes, it hurts availability: you lock yourself out. Encryption protects confidentiality, but losing the recovery key makes your own data unavailable. Good security balances all three: strong protection **plus** a recovery plan.",
       "Modern ransomware often hits two corners at once: it locks files (availability) and threatens to publish copies (confidentiality). That’s why backups alone don’t solve it, and why preventing infection matters too.",
       "Example: Tomás keeps his community group’s membership list in a shared spreadsheet. **Confidentiality**: share it only with named people, not “anyone with the link”. **Integrity**: turn on version history so changes can be seen and undone. **Availability**: keep a backup outside the shared folder. One file, three different protections.",
       "Ask the three questions whenever you set something up, before anything goes wrong."
@@ -1700,7 +1700,7 @@ ICA.addUnit({
         "**Respond:** disconnect the device from networks immediately, don’t plug in backup drives until it’s clean, report it, and restore from backup onto a cleaned or reinstalled system."
       ]},
       {warn:"Paying doesn’t guarantee you get your files back, can mark you as willing to pay, and funds crime. Law enforcement agencies generally advise against paying."},
-      "For home users, the most common real-world version is less dramatic but just as painful: a laptop infected through a fake download or attachment, with all its files and any connected drive or synced folder encrypted. A backup drive that’s unplugged between backups, or a cloud backup with version history, is what saves the day.",
+      "For home users, the most common real-world version is less dramatic but just as painful: a laptop infected through a fake download or attachment, with all its files and any connected drive or synced folder encrypted. A backup drive that’s unplugged between backups, or a cloud backup with version history, is what saves your files.",
       "If it happens, report it: to your employer’s IT team for a work device, or to your national cybercrime reporting service for a personal one."
      ],
      pro:[
@@ -1807,13 +1807,13 @@ ICA.addUnit({
       ]},
       "Autofill helps against phishing: a manager fills passwords only on the exact website they were saved for. If it doesn’t offer to fill on a page that looks like your bank, stop and check the address.",
       {warn:"The UK NCSC says saving passwords in your browser is fine on your own devices, but never on shared or public computers."},
-      "“All eggs in one basket?” The basket is strongly locked and encrypted, and the alternative, reusing passwords, is far riskier. Protect the manager and the devices it runs on, and keep those devices updated.",
-      "Moving in gradually is fine. Each time you sign in to an old account, let the manager generate and save a new unique password. Within a few months most of your accounts will be covered."
+      "“All my passwords in one place?” That place is strongly locked and encrypted, and the alternative, reusing passwords, is far riskier. Protect the manager and the devices it runs on, and keep those devices updated.",
+      "Switching gradually is fine. Each time you sign in to an old account, let the manager generate and save a new unique password. Within a few months most of your accounts will be covered."
      ],
      pro:[
       "Most reputable cloud-syncing managers use **end-to-end encryption**: the vault is encrypted on your device with a key derived from your primary password (using a slow key-derivation function) and sometimes an additional secret key, so the provider stores only ciphertext. A breach of the provider then exposes encrypted vaults, whose safety depends on the strength of each user’s primary password. This is why that one passphrase deserves real length.",
       "Managers built into operating systems tie vault access to the device unlock and the platform account (for example, iCloud Keychain is end-to-end encrypted according to Apple). Separate managers offer cross-platform use, sharing with family or teams, and emergency access features. Offline managers such as KeePassXC keep the vault as a local file you sync yourself.",
-      "Risks to manage: malware on a device can capture what you type or read unlocked data, so device hygiene matters; recovery must be planned, as a forgotten primary password with no recovery option can mean permanent loss; and phishing pages sometimes try to persuade you to copy and paste a password manually when autofill refuses, which is precisely the moment to stop.",
+      "Risks to manage: malware on a device can capture what you type or read unlocked data, so it matters to keep devices clean and updated; recovery must be planned, as a forgotten primary password with no recovery option can mean permanent loss; and phishing pages sometimes try to persuade you to copy and paste a password manually when autofill refuses, which is precisely the moment to stop.",
       {tip:"Keep a separate, offline record of how to recover your password manager. Don’t store the manager’s own recovery code inside the manager."}
      ]
     },
@@ -1939,7 +1939,7 @@ ICA.addUnit({
       "[[https|HTTPS]] (the padlock in your browser) means your connection to a website is [[encryption|encrypted]]: scrambled so only your device and the website can read it. Most sites and apps use it today.",
       "So on [[public-wifi|public Wi-Fi]] in a café or airport, the network owner can generally see which sites you connect to, but not your passwords, messages or the pages you read. The US FTC says using public Wi-Fi is usually safe for this reason.",
       "Remaining risks: fake hotspots with convincing names, sign-in pages asking for more than they should, the rare site without HTTPS, and, as always, phishing.",
-      {key:"The padlock protects the connection, not your judgment. Scam sites have padlocks too."},
+      {key:"The padlock protects the connection, but it can’t judge the site for you. Scam sites have padlocks too."},
       "A good habit is to check the network name with staff before joining, and to avoid entering card details on a Wi-Fi sign-in page."
      ],
      builder:[
@@ -2071,7 +2071,7 @@ ICA.addUnit({
       "Signs an account has been hacked, according to the NCSC, include being unable to sign in, changed security settings, messages or notifications you don’t recognize, sign-ins from strange places or times, and unauthorized payments. Checking your account’s recent activity page is the fastest way to confirm."
      ],
      pro:[
-      "Responders think in phases: **contain** (stop the bleeding: change credentials, revoke sessions, disconnect infected devices), **eradicate** (remove persistence such as mail rules, OAuth app grants, added recovery methods, malware), **recover** (restore access and data) and **learn** (fix the weakness that allowed it).",
+      "Responders think in phases: **contain** (stop the damage from spreading: change credentials, revoke sessions, disconnect infected devices), **eradicate** (remove persistence such as mail rules, OAuth app grants, added recovery methods, malware), **recover** (restore access and data) and **learn** (fix the weakness that allowed it).",
       "Persistence is the commonly missed step. Attackers who take over an email account frequently add forwarding or deletion rules, register their own MFA method or passkey, grant a third-party app access, or change recovery details. Review all of these in the account’s security pages, and look at its recent activity log.",
       "Change passwords from a device you trust. If an infostealer was involved, the infected device may have leaked session cookies and every saved password, so treat all of them as exposed, sign out all sessions, and clean or reinstall the device first.",
       "Keep evidence (screenshots, message headers, transaction references) for your bank and for reports. Watch for follow-up scams: fake “recovery” services and calls claiming to be police or the bank’s fraud team are common after an incident.",

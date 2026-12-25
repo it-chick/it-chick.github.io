@@ -111,9 +111,9 @@ ICA.addUnit({
         ]
        ]
       },
-      "Flours differ. Many drink between 55% and 65% of their weight before they make a normal dough. Whole-grain flour usually wants more. So a recipe gives you a good starting point, and your fingers finish it.",
+      "Flours differ. Many take up between 55% and 65% of their weight in water before they make a normal dough. Whole-grain flour usually needs more. So a recipe gives you a good starting point, and you adjust it by feel.",
       {
-       "tip": "Is the dough stuck to your hands? Wait five minutes before you add flour. Wet flour keeps drinking, and the dough often fixes itself."
+       "tip": "Is the dough stuck to your hands? Wait five minutes before you add flour. Wet flour keeps absorbing water, and the dough often fixes itself."
       }
      ]
     },
@@ -215,7 +215,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Names change from country to country, but the protein number travels well. And plain flour makes good bread too. The loaf is just a little lower and softer.",
+      "Names change from country to country, but the protein number means the same everywhere. And plain flour makes good bread too. The loaf is just a little lower and softer.",
       "This also explains two opposite rules. **Bread:** work the dough. **Cake:** stop mixing when the flour disappears. In a cake, a strong net would make it tough.",
       {
        "h": "When there’s no gluten at all"
@@ -274,7 +274,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Flour plus water makes gluten. Hands and time make it strong. Bread wants a lot of it, cake wants very little, and many great breads need none."
+       "key": "Flour plus water makes gluten. Hands and time make it strong. Bread needs a lot of it, cake needs very little, and many great breads need none."
       },
       {
        "h": "Photo credits"
@@ -629,7 +629,7 @@ ICA.addUnit({
      "h": "Yeast: small, alive and a bit fussy",
      "body": [
       "Yeast is a tiny living fungus. It eats sugars that come from the flour. It gives back carbon dioxide gas, a little alcohol and a lot of flavor. The alcohol mostly leaves in the oven, and the flavor stays.",
-      "Yeast works at the speed of its surroundings:",
+      "How fast yeast works depends on how warm it is:",
       {
        "table": [
         [
@@ -673,7 +673,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Sourdough: a jar with a neighborhood in it",
+     "h": "Sourdough: a jar full of tiny living things",
      "body": [
       "Before packets of yeast, bakers kept a jar. Flour already carries wild yeast. Mix it with water, wait, and feed it with more flour. After several days of feeding you have a **[[life-sourdough-starter|sourdough starter]]**.",
       {
@@ -702,8 +702,8 @@ ICA.addUnit({
      "h": "Soda and powder: two boxes, two rules",
      "body": [
       "**[[life-baking-soda|Baking soda]]** is one pure ingredient, sodium bicarbonate. It needs an **acid** to do its best work. With enough acid it gives twice as much gas as it does without. Yogurt, buttermilk, lemon juice, honey, molasses and natural cocoa all bring acid.",
-      "It starts at once. So bake a soda batter right away, before the bubbles leave without you.",
-      "**[[life-baking-powder|Baking powder]]** is baking soda plus one or two dry acids. It brings its own partner, so it works in a plain batter with milk. Most brands are “double-acting,” which means that they make gas twice.",
+      "It starts at once. So bake a soda batter right away, before the bubbles escape.",
+      "**[[life-baking-powder|Baking powder]]** is baking soda plus one or two dry acids. It brings its own acid, so it works in a plain batter with milk. Most brands are “double-acting,” which means that they make gas twice.",
       {
        "fig": "<svg viewBox=\"0 0 340 236\"><text x=\"170\" y=\"20\" text-anchor=\"middle\" font-weight=\"700\">When baking powder makes its gas</text><rect class=\"d-lup\" x=\"20\" y=\"36\" width=\"45\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><rect class=\"d-rose\" x=\"65\" y=\"36\" width=\"255\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"42\" y=\"63\" text-anchor=\"middle\">15%</text><text x=\"192\" y=\"63\" text-anchor=\"middle\">85%</text><text class=\"s\" x=\"20\" y=\"100\">in the bowl</text><text class=\"s\" x=\"192\" y=\"100\" text-anchor=\"middle\">in the oven, from about 40 °C</text><path class=\"d-ink\" d=\"M20 160 H320\" fill=\"none\" stroke-width=\"2.5\"/><path class=\"d-ink\" d=\"M50 152 V168 M170 152 V168 M260 152 V168\" fill=\"none\" stroke-width=\"2.5\"/><text x=\"50\" y=\"142\" text-anchor=\"middle\">40 °C</text><text x=\"170\" y=\"142\" text-anchor=\"middle\">60 °C</text><text x=\"260\" y=\"142\" text-anchor=\"middle\">75 °C</text><text class=\"s\" x=\"50\" y=\"188\" text-anchor=\"middle\">gas pours</text><text class=\"s\" x=\"50\" y=\"205\" text-anchor=\"middle\">out</text><text class=\"s\" x=\"170\" y=\"188\" text-anchor=\"middle\">the batter</text><text class=\"s\" x=\"170\" y=\"205\" text-anchor=\"middle\">starts to set</text><text class=\"s\" x=\"266\" y=\"188\" text-anchor=\"middle\">the bubbles</text><text class=\"s\" x=\"266\" y=\"205\" text-anchor=\"middle\">are fixed</text><text class=\"s\" x=\"170\" y=\"228\" text-anchor=\"middle\">Gas has to come before the walls set.</text></svg>",
        "alt": "A bar shows that about 15 percent of the gas comes in the bowl and about 85 percent in the oven, from 40 degrees Celsius. Below, a temperature line shows the batter starting to set at 60 degrees and set at about 75.",
@@ -720,7 +720,7 @@ ICA.addUnit({
       {
        "h": "Check Your turn"
       },
-      "Both cups should fizz clearly. If the powder only sighs, buy a new box, and use the old soda or powder to clean the sink. In a list of ingredients you’ll often see sodium bicarbonate with a phosphate, tartaric acid or cream of tartar. Those are the partners."
+      "Both cups should fizz clearly. If the powder barely fizzes, buy a new box, and use the old soda or powder to clean the sink. In a list of ingredients you’ll often see sodium bicarbonate with a phosphate, tartaric acid or cream of tartar. Those are the acids."
      ]
     },
     {
@@ -738,7 +738,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "No oven? You’re in good company",
+     "h": "No oven? Lots of people bake without one",
      "body": [
       "For most of history, most people had no oven at home. A pan, a pot of steam or a hot stone is enough.",
       {
@@ -816,7 +816,7 @@ ICA.addUnit({
         [
          "You used soda in place of powder",
          "There’s no acid in the batter",
-         "Follow the recipe’s box. They aren’t twins"
+         "Follow the recipe’s box. They aren’t the same"
         ],
         [
          "The pancakes are flat",
@@ -1072,7 +1072,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Catch some gas at work. Both tasks are almost free.",
+    "intro": "Watch gas being made. Both tasks are almost free.",
     "tasks": [
      {
       "t": "The balloon test",
@@ -1178,7 +1178,7 @@ ICA.addUnit({
        "alt": "The beaters of a mixer, covered with pale butter and sugar that stick together in soft clumps.",
        "cap": "Better: it holds together, and it’s getting paler. Go on until it looks fluffy and nearly white."
       },
-      "Butter works when your finger leaves a dent in it easily, but it isn’t shiny or oily. Too cold, and it won’t hold air. Melted, and the air has nowhere to stay. A wooden spoon does the job too. It just takes longer: two or three good songs.",
+      "Butter works when your finger leaves a dent in it easily, but it isn’t shiny or oily. Too cold, and it won’t hold air. Melted, and the air has nowhere to stay. A wooden spoon does the job too. It just takes longer: about as long as two or three good songs.",
       {
        "tip": "Oil is always liquid, so it can’t be creamed. Oil cakes rise with baking powder or beaten eggs, and they stay soft for days."
       }
@@ -1198,11 +1198,11 @@ ICA.addUnit({
       },
       "Browning is really two different things. In **caramelization**, sugar alone gets so hot that it turns brown and tastes of caramel. In the **[[life-maillard|Maillard reaction]]**, sugars and proteins react together. That one gives bread crust, cookies, roasted coffee and fried onions their deep flavor.",
       "Both need a hot, fairly dry surface. That’s why a steamed bun stays white, and why the inside of a loaf never turns brown. It’s wet in there, so it can’t get hotter than about 100 °C.",
-      "White and brown sugar can usually trade places. Brown sugar and honey contain more of the sugars that brown easily, so the result is darker and tastes deeper."
+      "White and brown sugar can usually replace each other. Brown sugar and honey contain more of the sugars that brown easily, so the result is darker and tastes deeper."
      ]
     },
     {
-     "h": "Eggs: the quiet organizers",
+     "h": "Eggs: they do many jobs at once",
      "body": [
       "An egg is about three quarters water, plus protein, fat and a natural helper called lecithin. That’s why it can do so much at the same time.",
       {
@@ -1243,7 +1243,7 @@ ICA.addUnit({
        "alt": "A balance. On the left, the builders: flour, egg white and heat. On the right, the softeners: fat, sugar and egg yolk.",
        "cap": "A good cake is a balance. Too many builders, and it’s dry and tough. Too many softeners, and it falls."
       },
-      "The classic British sponge, the **Victoria sponge**, keeps this balance with one line: *the same weight of eggs, butter, sugar and flour.* Two large eggs without their shells weigh about 100 g. So everything else weighs 100 g.",
+      "The classic British sponge, the **Victoria sponge**, keeps this balance with one simple rule: *the same weight of eggs, butter, sugar and flour.* Two large eggs without their shells weigh about 100 g. So everything else weighs 100 g.",
       {
        "table": [
         [
@@ -1329,7 +1329,7 @@ ICA.addUnit({
         ],
         [
          "Melted butter",
-         "A flatter, closer cake, because no air was creamed in"
+         "A flatter, denser cake, because no air was creamed in"
         ],
         [
          "50 g more flour",
@@ -1345,11 +1345,11 @@ ICA.addUnit({
         ]
        ]
       },
-      "Did you get two or more? Then you aren’t following recipes anymore. You’re reading them."
+      "Did you get two or more? Then you aren’t following recipes anymore. You’re starting to understand them."
      ]
     },
     {
-     "h": "Keep these in your pocket",
+     "h": "Quick fixes to remember",
      "body": [
       {
        "h": "Common mistakes"
@@ -1367,7 +1367,7 @@ ICA.addUnit({
          "Cut it into cubes, and wait for 20 minutes"
         ],
         [
-         "The mixture splits after the eggs",
+         "The mixture looks curdled after the eggs",
          "The eggs were cold, or went in too fast",
          "Add a spoon of flour, and beat"
         ],
@@ -1789,7 +1789,7 @@ ICA.addUnit({
         [
          "White sugar",
          "200 g",
-         "Good: sugar doesn’t pack much"
+         "Good: sugar doesn’t press down much"
         ],
         [
          "Brown sugar",
@@ -1852,7 +1852,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The total is more than 100%, and that’s correct. It’s a comparison with the flour, not a pie to share.",
+      "The total is more than 100%, and that’s correct. It’s a comparison with the flour, not parts of one whole.",
       "Now you can judge a bread recipe before you touch the flour. Many simple breads have about 60–70% water, about 2% salt and about 1% instant yeast. Does a recipe ask for 6% salt? Somebody mistyped it.",
       {
        "h": "Your turn"
@@ -1901,7 +1901,7 @@ ICA.addUnit({
        ]
       },
       "Every line gets the same number. The classic mistake is to double four ingredients and forget the fifth. Tick them off with a pencil.",
-      "Three things **don’t** simply follow the factor. A bigger loaf needs more **time** in the oven, but not twice as much. The **temperature** stays the same, or goes a little lower for a big loaf. And the **pan** follows its area: a 23 cm round tin holds about 1.6 times as much batter as an 18 cm tin at the same depth, because (23 ÷ 18)² = 1.63.",
+      "Three things **don’t** simply follow the factor. A bigger loaf needs more **time** in the oven, but not twice as much. The **temperature** stays the same, or goes a little lower for a big loaf. And what a **pan** can hold depends on its area: a 23 cm round tin holds about 1.6 times as much batter as an 18 cm tin at the same depth, because (23 ÷ 18)² = 1.63.",
       {
        "h": "Let a spreadsheet do it"
       },
@@ -1918,16 +1918,16 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "One dough, three kitchens",
+     "h": "One dough, three ways to cook it",
      "body": [
-      "Read a recipe twice before you start: once for the ingredients, and once for the clock. Look for waiting times, and for words such as “soft butter” or “overnight”.",
+      "Read a recipe twice before you start: once for the ingredients, and once for the times. Look for waiting times, and for words such as “soft butter” or “overnight”.",
       "Here’s the dough from the table. You need 5 minutes to mix, about 6 to knead, and then patience.",
       {
        "ol": [
         "Mix the flour, salt and yeast. Add the water, and stir until there’s no dry flour. **For steamed buns, use only 160 g of water**, because a firmer dough keeps its shape.",
         "Knead for about 6 minutes, until it’s smooth and bouncy.",
         "Cover the bowl. Let it rise until doubled, about 1–2 hours at room temperature. If your kitchen is so cool that it needs longer, let it rise in the refrigerator for 8–12 hours instead.",
-        "Press the gas out gently. Now choose your kitchen."
+        "Press the gas out gently. Now choose how to cook it."
        ]
       },
       {
@@ -1972,7 +1972,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "The small print of recipes",
+     "h": "Small details in recipes",
      "body": [
       {
        "table": [
@@ -1998,7 +1998,7 @@ ICA.addUnit({
         ],
         [
          "Fan 160 °C / 180 °C",
-         "A fan oven cooks harder, so it’s set about 20 °C lower"
+         "A fan oven heats more strongly, so it’s set about 20 °C lower"
         ]
        ]
       },
@@ -2337,7 +2337,7 @@ ICA.addUnit({
      "It made no difference, because extra powder does nothing"
     ],
     "answer": 1,
-    "reveal": "**The extra powder is the main suspect.** Too much gas blows the bubbles up until they join and burst. Then there’s nothing left to hold the roof. In baking, more help is often less help."
+    "reveal": "**The extra powder is the main suspect.** Too much gas blows the bubbles up until they join and burst. Then there’s nothing left to hold up the top. In baking, adding more of a helpful thing often makes it worse."
    },
    "learn": [
     {
@@ -2356,7 +2356,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 250\"><path class=\"d-gold\" d=\"M20 96 V52 Q85 22 150 52 V96 Z\" stroke-width=\"2.5\"/><path class=\"d-gold\" d=\"M190 96 V44 Q222 40 236 66 Q255 88 274 66 Q288 40 320 44 V96 Z\" stroke-width=\"2.5\"/><path class=\"d-gold\" d=\"M20 212 V172 Q50 170 60 156 Q85 118 110 156 Q120 170 150 172 V212 Z\" stroke-width=\"2.5\"/><path class=\"d-gold\" d=\"M190 212 V166 Q255 144 320 166 V212 Z\" stroke-width=\"2.5\"/><path class=\"d-rose\" d=\"M196 210 V196 H314 V210 Z\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M78 138 L86 150 L80 160 L90 172\" fill=\"none\" stroke-width=\"2.5\"/><g class=\"d-panel\" stroke-width=\"1.5\"><circle cx=\"50\" cy=\"70\" r=\"4\"/><circle cx=\"80\" cy=\"60\" r=\"4\"/><circle cx=\"112\" cy=\"72\" r=\"4\"/><circle cx=\"66\" cy=\"84\" r=\"4\"/><circle cx=\"98\" cy=\"84\" r=\"4\"/><circle cx=\"208\" cy=\"64\" r=\"8\"/><circle cx=\"224\" cy=\"82\" r=\"6\"/><circle cx=\"302\" cy=\"64\" r=\"8\"/><circle cx=\"286\" cy=\"82\" r=\"6\"/></g><text x=\"85\" y=\"118\" text-anchor=\"middle\">even, a soft dome</text><text x=\"255\" y=\"118\" text-anchor=\"middle\">sunk in the middle</text><text x=\"85\" y=\"235\" text-anchor=\"middle\">a volcano</text><text x=\"255\" y=\"235\" text-anchor=\"middle\">a wet, heavy line</text></svg>",
        "alt": "Four cakes cut in half. One has an even crumb and a soft dome. One has a crater in the middle and big holes at the sides. One has a cracked peak like a volcano. One has a wet, heavy line along the bottom.",
-       "cap": "Cut the cake in half before you decide. The inside is the best witness."
+       "cap": "Cut the cake in half before you decide. The inside gives you the best clues."
       },
       "A cake sinks when the walls are too weak, or not yet set, and the gas has already gone.",
       {
@@ -2387,7 +2387,7 @@ ICA.addUnit({
          "Fill a tin only about two thirds full"
         ],
         [
-         "Flat all over, close crumb",
+         "Flat all over, dense crumb",
          "Old powder, or too little air in the butter",
          "Test the powder, and cream for longer"
         ],
@@ -2792,7 +2792,7 @@ ICA.addUnit({
      "after": 4,
      "type": "explain",
      "q": "A friend writes: “My cake sank again. I’m going to add more baking powder next time.” What do you write back?",
-     "model": "Oh no, but I bet that it still tasted good! Wait with the powder, though. Too much of it can make a cake sink, because the bubbles get too big and burst. How much did you use? For most cakes, about 5 g for each 100 g of flour is enough. And was the middle a bit sticky? Then it only needed more time. Next time, change just one thing, and test the middle with a thin stick.",
+     "model": "Oh no, but I bet that it still tasted good! Don’t add more powder yet, though. Too much of it can make a cake sink, because the bubbles get too big and burst. How much did you use? For most cakes, about 5 g for each 100 g of flour is enough. And was the middle a bit sticky? Then it only needed more time. Next time, change just one thing, and test the middle with a thin stick.",
      "points": [
       "Explains that too much powder can cause sinking",
       "Asks a question or looks for evidence",
@@ -2880,7 +2880,7 @@ ICA.addUnit({
      "How long have you been baking?"
     ],
     "answer": 1,
-    "reveal": "**Amounts, and what was different.** With the weights, you can check the recipe like a map. The one thing that changed often points straight at the cause. Experience is lovely, but numbers don’t mind telling on themselves."
+    "reveal": "**Amounts, and what was different.** With the weights, you can check the recipe like a map. The one thing that changed often points straight at the cause. Experience is lovely, but numbers show the mistakes clearly."
    },
    "learn": [
     {
@@ -4563,7 +4563,7 @@ ICA.addUnit({
    "id": "h1u5-cp12",
    "lesson": "h1u5-l6",
    "level": 3,
-   "q": "A sponge has 250 g flour, 250 g sugar, 250 g butter, 5 eggs (250 g) and 6 g baking powder. It’s flat and close, with no crater. What do you check first?",
+   "q": "A sponge has 250 g flour, 250 g sugar, 250 g butter, 5 eggs (250 g) and 6 g baking powder. It’s flat and dense, with no crater. What do you check first?",
    "options": [
     {
      "t": "The sugar, because 100% is far too much",
@@ -4612,7 +4612,7 @@ ICA.addUnit({
       ]
      },
      {
-      "key": "Bread wants a strong net. Cake wants a weak one, so stop mixing early."
+      "key": "Bread needs a strong net. Cake needs a weak one, so stop mixing early."
      }
     ],
     "builder": [
@@ -4647,7 +4647,7 @@ ICA.addUnit({
      }
     ],
     "pro": [
-     "**Whole grain** drinks more water, and its bran cuts the net. Start 5% wetter, and expect a lower loaf.",
+     "**Whole grain** absorbs more water, and its bran cuts the net. Start 5% wetter, and expect a lower loaf.",
      "**Fat, sugar and a lot of salt** all slow gluten down. Rich doughs need more kneading.",
      "**No gluten:** rice, corn, cassava, teff and buckwheat breads get their shape from starch, eggs, psyllium or xanthan gum. For a guest with celiac disease, use clean tools and labeled ingredients, because traces matter."
     ]
@@ -4702,7 +4702,7 @@ ICA.addUnit({
       ]
      },
      {
-      "key": "Soda and powder aren’t twins. Powder already has its acid inside."
+      "key": "Soda and powder aren’t the same. Powder already has its acid inside."
      }
     ],
     "builder": [
@@ -4940,7 +4940,7 @@ ICA.addUnit({
      "**Rescues:** a crater holds fruit and cream. Dense bread makes toast and breadcrumbs. One big cookie makes bars."
     ],
     "pro": [
-     "**Ovens lie.** Put a thermometer in the middle, and compare it with the dial.",
+     "**Ovens are often wrong.** Put a thermometer in the middle, and compare it with the dial.",
      "**High places:** gas grows faster in thin air, so above about 900 m, use a little less baking powder and a slightly hotter oven.",
      "**Saving a dry dough:** flour × 0.65 is the water that you want. Subtract what’s already in it, and knead in the rest."
     ]

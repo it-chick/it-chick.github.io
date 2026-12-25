@@ -256,8 +256,8 @@ ICA.addUnit({
        ],
        "cap": "A small tune written for this lesson. Your browser makes all the sounds. It takes ten seconds."
       },
-      "What did you notice first? The tapping? The tune on top? Something warm underneath? There’s no wrong answer. People’s ears go to different places.",
-      "Now we’ll take it apart. It has three jobs going on at once.",
+      "What did you notice first? The tapping? The tune on top? Something warm underneath? There’s no wrong answer. Different people notice different things.",
+      "Now we’ll take it apart. It has three parts, and each one does its own job at the same time.",
       {
        "tip": "No sound? Check your volume, and Settings → Sound effects. If you don’t hear well, or it’s a quiet hour, open **In words** under a button. You can also rest your fingertips on the phone’s speaker, or put the phone on a wooden table and feel the table. A few exercises work only by ear. If that isn’t for you, choose any answer and read why."
       }
@@ -1819,7 +1819,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Did the melody seem to change its face? Many people hear the second one as more thoughtful, or a bit cloudy. You may hear it another way, and that’s fine. The point is that layers **color each other**. A melody is never quite alone when something moves under it.",
+      "Did the melody seem to have a different feeling? Many people hear the second one as more thoughtful, or a bit cloudy. You may hear it another way, and that’s fine. The point is that layers **change each other’s sound**. When something moves under a melody, you hear the melody differently.",
       "Layers also come and go. Many songs begin with one or two, and add the others later. Film music does it when a scene grows. The next time that a song suddenly feels bigger, ask yourself: which layer has just come in?"
      ]
     },
@@ -4625,7 +4625,7 @@ ICA.addUnit({
     {
      "h": "The beat goes on, even in silence",
      "body": [
-      "In this one, the drum stops for four beats. **Don’t stop with it.** Keep tapping on your knee, and see if you meet the drum when it comes back.",
+      "In this one, the drum stops for four beats. **Don’t stop with it.** Keep tapping on your knee, and see if you’re still with the drum when it comes back.",
       {
        "hear": [
         {
@@ -4940,7 +4940,7 @@ ICA.addUnit({
       {
        "h": "Check your turn"
       },
-      "Many people sway in threes: down, up, up. In fours, they step: left, right, left, right. If you swayed at all, you’ve got it. Other group sizes, such as five or seven, are at home in many places, for example in dances of Bulgaria and North Macedonia."
+      "Many people sway in threes: down, up, up. In fours, they step: left, right, left, right. If you swayed at all, you’ve got it. Other group sizes, such as five or seven, are common in many places, for example in dances of Bulgaria and North Macedonia."
      ]
     },
     {
@@ -8226,7 +8226,7 @@ ICA.addUnit({
       "alt": "Seven melody notes above eight evenly spaced beats. The last melody note covers two beats.",
       "cap": "One line of “Twinkle”: seven notes, eight beats."
      },
-     "**Groups:** listen for the stronger beats. Threes sway, and fours march. Fives, sevens and others are common in many places.",
+     "**Groups:** listen for the stronger beats. Groups of three make you sway, and groups of four make you march. Fives, sevens and others are common in many places.",
      "**Without sound:** feel a low drum through a table or the speaker, or follow a light."
     ],
     "pro": [

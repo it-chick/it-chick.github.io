@@ -1,7 +1,7 @@
 /* Articulation · Unit 10 · Persuasion and rhetoric */
 ICA.addUnit({
   id:"a1u10", track:"a1", n:10, title:"Persuasion and rhetoric", icon:"⚖️",
-  blurb:"How to change minds honestly, and how to notice when someone is working on yours. You learn the line between persuasion and manipulation, the three appeals from Aristotle, how to meet listeners where they stand, how to build claims with reasons and evidence, Monroe’s motivated sequence, stories and numbers, rhetorical devices, answering objections early and asking for action. Two lessons show the pressure tactics people use on you, and what to say back. The unit ends with a 5-minute persuasive talk, and you record one short pitch at the start and again at the end.",
+  blurb:"How to change minds honestly, and how to notice when someone is trying to change yours. You learn the line between persuasion and manipulation, the three appeals from Aristotle, how to start from where listeners stand, how to build claims with reasons and evidence, Monroe’s motivated sequence, stories and numbers, rhetorical devices, answering objections early and asking for action. Two lessons show the pressure tactics people use on you, and what to say back. The unit ends with a 5-minute persuasive talk, and you record one short pitch at the start and again at the end.",
   goals:[
     "Tell persuasion apart from manipulation, and check your own talk with simple ethical questions",
     "Use ethos, pathos and logos honestly, and build credibility through what you say",
@@ -32,7 +32,7 @@ ICA.addUnit({
       {lead:"This unit is about persuading: asking people to believe something or do something, in a way that respects them."},
       "Before you learn anything new, record how you persuade today. You will do the same task in lesson 12 and compare the two takes. Read the card, then record once, without practicing first.",
       {lab:"speak", task:"a1u10-l1-s0", t:"Starting recording: the repair café", prompt:"In about 60 seconds, persuade your neighbors at a residents’ meeting to vote for a three-month trial of a repair café. Say clearly what you want, give two reasons with facts from the card, answer the worry about noise and strangers, and end with exactly what you want them to do. Use only the facts on the card. Do it once, without practicing first.", seconds:60, textLabel:"Your card", text:"**The Linden Court repair café (a practice proposal)**\n\n**The idea:** a free repair café in the building’s community room, on the first Saturday of each month, 10 a.m. to 1 p.m. Volunteers help people fix small electrical items, clothes, toys and bikes. You learn to fix things with them.\n\n**The trial:** three months, then the residents vote again.\n\n**Cost:** $150 for tools and insurance for the three months, from the residents’ fund, which has $2,400.\n\n**Volunteers so far:** six, including a retired electrician, two people who sew and a bike mechanic.\n\n**From a nearby town:** their repair café fixes about 7 out of 10 items that people bring.\n\n**The worry some neighbors have:** noise and strangers in the building. The community room has its own street door, visitors sign in, and it ends at 1 p.m.\n\n**What you want tonight:** a yes vote for the three-month trial.\n\n**Your task (about 60 seconds):** persuade the meeting.", rubric:["I said clearly what I wanted, near the start","I gave two reasons, each with a fact from the card","I answered the worry about noise and strangers","I ended with one clear request: a yes vote for the trial tonight","I used only facts from the card, with nothing made bigger than it is","It took about 60 seconds (45 to 75)"]},
-      "Play your take once. Check off only the points you can really hear. Then keep it and leave it: you will need it in lesson 12."
+      "Play your take once. Check off only the points you can really hear. Then save it and don’t change it: you will need it in lesson 12."
     ]},
     {h:"What persuasion is", body:[
       {lead:"You persuade people every day: a friend to try a new restaurant, a manager to give you a day off, a child to wear a coat."},
@@ -44,7 +44,7 @@ ICA.addUnit({
     {h:"Persuasion, manipulation and force", body:[
       "The open textbook *Communication in Practice* (Jeremy Rose) starts its persuasion chapter with three ways to stop people from doing something unsafe: put up a barrier, punish them, or persuade them. Only persuasion gets real agreement. He calls it “buy-in”. People who are forced stop as soon as nobody is watching. People who are persuaded keep going.",
       "Philosophers describe a third kind of influence, between persuasion and force. The *Stanford Encyclopedia of Philosophy* says that [[manipulation]] is often described as influence that is “neither coercion nor rational persuasion”.",
-      {table:[["","How it works","The listener’s choice"],["[[persuasion|Persuasion]]","True reasons and honest feelings that the listener can judge","Free. They can weigh it and say no."],["[[manipulation|Manipulation]]","Tricks, hidden pressure, or feelings that have nothing to do with the decision","Looks free, but the choice is bent"],["[[coercion|Coercion]]","Threats or force: “Do it, or else.”","Not free"]]},
+      {table:[["","How it works","The listener’s choice"],["[[persuasion|Persuasion]]","True reasons and honest feelings that the listener can judge","Free. They can weigh it and say no."],["[[manipulation|Manipulation]]","Tricks, hidden pressure, or feelings that have nothing to do with the decision","Looks free, but the choice has been pushed unfairly"],["[[coercion|Coercion]]","Threats or force: “Do it, or else.”","Not free"]]},
       {key:"Persuasion gives people better reasons to choose. Manipulation gets the choice without good reasons."}
     ]},
     {h:"Three signs of manipulation", body:[
@@ -232,7 +232,7 @@ ICA.addUnit({
     {h:"Example: one request, three appeals", body:[
       "Imagine Sione wants his sports club to buy a defibrillator, a machine that can restart a heart, for the clubhouse.",
       {ex:"Ethos: “I’ve been the club’s first-aid volunteer for four years, and I did the defibrillator training last spring.”\nPathos: “Last year, a player at a club across town collapsed during a game. An ambulance took twelve minutes. A bystander with a defibrillator kept him alive.”\nLogos: “The nearest ambulance station is fifteen minutes away. The machine talks you through each step, so any of us could use it. It costs about $1,500: less than we spend on new balls in two seasons.”\nRequest: “I’d like us to vote tonight to buy one.”", label:"Example: Sione’s request"},
-      "Each appeal does a different job. Ethos earns a hearing. Pathos makes the risk real. Logos shows that the request is reasonable. The story fits the request, and the request is specific."
+      "Each appeal does a different job. Ethos gets people to listen. Pathos makes the risk real. Logos shows that the request is reasonable. The story fits the request, and the request is specific."
     ]},
     {h:"Your turn 2: label the appeals", body:[
       {h:"Your turn 2"},
@@ -345,9 +345,9 @@ ICA.addUnit({
     ]},
     {h:"A realistic goal", body:[
       "The authors give three reasons to think in steps: you can picture where your audience is; any move toward your side is a win; and you won’t try the impossible. Moving people from −3 to −2 is progress.",
-      "They also name a [[target-audience|target audience]]: listeners who disagree with you or have no opinion, but who are willing to listen. These are the people your talk is really for. Listeners at −3 may not give you a fair hearing today, and listeners at +3 don’t need persuading.",
+      "They also name a [[target-audience|target audience]]: listeners who disagree with you or have no opinion, but who are willing to listen. These are the people your talk is really for. Listeners at −3 may not listen to you fairly today, and listeners at +3 don’t need persuading.",
       "An older theory explains why big jumps fail. In social judgment theory, from the psychologists Muzafer Sherif and Carl Hovland (1961), each person has a range of positions they find acceptable, a range they are unsure about, and a range they reject. A message inside the [[latitude-of-acceptance|latitude of acceptance]], or close to it, can move them. A message far outside it is likely to be dismissed, however good your facts are.",
-      {key:"Ask for the next step, not the last one."}
+      {key:"Ask for the next step, not for the final goal."}
     ]},
     {h:"Example: one idea, three audiences", body:[
       "Picture a small town where the council will discuss closing Main Street to cars on Sunday mornings. Reasonable people disagree about plans like this. Supporters talk about safe walking, outdoor café tables and less noise. Opponents talk about deliveries, customers who drive, and neighbors who need a car to get around. We use it here only as practice material.",
@@ -422,7 +422,7 @@ ICA.addUnit({
       {t:"Everyone in the room, equally, whether they agree, disagree or have never heard of it", why:"The authors pick out one group as the real focus of the talk."},
       {t:"Listeners who already agree", why:"These listeners don’t need to be persuaded, though they may need something to do."},
       {t:"Listeners who disagree or are unsure, but will listen", ok:true, why:"These listeners haven’t made up their minds against you for good, so your talk can really move them."},
-      {t:"Listeners who strongly oppose you", why:"The authors note that these listeners may not give you a fair hearing today."}]},
+      {t:"Listeners who strongly oppose you", why:"The authors note that these listeners may not listen to you fairly today."}]},
     {id:"a1u10-l3-x4", after:2, type:"mcq", q:"In social judgment theory, what usually happens to a message that falls far inside the range a listener rejects?", options:[
       {t:"It is dismissed, even if the facts are good", ok:true, why:"People tend to reject a message that is too far from what they can accept, even when its facts are good."},
       {t:"It changes their mind more, because it is surprising", why:"The theory predicts the opposite of this."},
@@ -514,10 +514,10 @@ ICA.addUnit({
       "Say the source out loud, briefly: who, what kind of source, and when (Unit 1, lesson 9). For how to say numbers so listeners can follow them, see Unit 9, lesson 5 ({{numbers-out-loud}})."
     ]},
     {h:"Two routes to yes", body:[
-      "The psychologists Richard Petty and John Cacioppo explained the hook study with the [[elaboration-likelihood-model|elaboration likelihood model]] (they set it out fully in 1986). People can respond to a persuasive message in two ways:",
+      "The psychologists Richard Petty and John Cacioppo explained the study from the opening question with the [[elaboration-likelihood-model|elaboration likelihood model]] (they set it out fully in 1986). People can respond to a persuasive message in two ways:",
       {list:["The [[central-route|central route]]: thinking carefully about the arguments. Strong arguments persuade; weak ones don’t, or even push people away.","The [[peripheral-route|peripheral route]]: deciding on quick cues instead of the arguments. The speaker seems like an expert, sounds confident, gives a long list, looks good, or “everyone” agrees."]},
       {fig:'<svg viewBox="0 0 340 230"><defs><marker id="a10e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-panel" x="95" y="8" width="150" height="40" rx="10" stroke-width="2"/><text x="170" y="33" text-anchor="middle">A message</text><text class="s" x="170" y="72" text-anchor="middle">Do they care, and can they follow?</text><path class="d-ink" d="M140 80 L80 116" stroke-width="2" marker-end="url(#a10e)"/><path class="d-ink" d="M200 80 L260 116" stroke-width="2" marker-end="url(#a10e)"/><text class="s" x="92" y="96" text-anchor="end">yes</text><text class="s" x="248" y="96" text-anchor="start">no</text><rect class="d-sage" x="10" y="120" width="150" height="50" rx="10" stroke-width="2"/><text x="85" y="141" text-anchor="middle">Central route</text><text class="s" x="85" y="160" text-anchor="middle">weighs the arguments</text><rect class="d-gold" x="180" y="120" width="150" height="50" rx="10" stroke-width="2"/><text x="255" y="141" text-anchor="middle">Peripheral route</text><text class="s" x="255" y="160" text-anchor="middle">follows quick cues</text><text class="s" x="85" y="194" text-anchor="middle">strong arguments</text><text class="s" x="85" y="210" text-anchor="middle">matter most</text><text class="s" x="255" y="194" text-anchor="middle">expert, confident,</text><text class="s" x="255" y="210" text-anchor="middle">“everyone agrees”</text></svg>', alt:"A message leads to a question: do they care, and can they follow? Yes leads to the central route, which weighs the arguments, where strong arguments matter most. No leads to the peripheral route, which follows quick cues such as an expert, confidence or everyone agreeing.", cap:"Which route people take depends mainly on their motivation and their ability to think about the message."},
-      "In the hook study, 145 students at the University of Missouri heard the exam proposal. When the rule would affect them next year, argument quality decided their attitude. When it would start in ten years, the arguments mattered much less, and a source presented as an expert commission persuaded more than one presented as a high-school class."
+      "In the study from the opening question, 145 students at the University of Missouri heard the exam proposal. When the rule would affect them next year, argument quality decided their attitude. When it would start in ten years, the arguments mattered much less, and a source presented as an expert commission persuaded more than one presented as a high-school class."
     ]},
     {h:"What the two routes mean for you", body:[
       "Which route listeners take depends on **motivation** (does it matter to them?) and **ability** (can they follow it, or are they tired, rushed or confused?). *Communication in Practice* adds a personal factor: some people simply enjoy thinking things through.",
@@ -771,7 +771,7 @@ ICA.addUnit({
       "[[narrative-evidence|Narrative evidence]] answers “What is it like?” [[statistical-evidence|Statistical evidence]] answers “How much? How often?” Unit 9 (lesson 3) used examples to explain; here they help to persuade. Unit 2 (lesson 7) warned listeners that one story can’t show how often something happens ([[anecdotal-evidence]]). A good speaker uses both, so that each covers the other’s weakness."
     ]},
     {h:"The power of one story", body:[
-      "The hook study was published in 2007 in the journal *Organizational Behavior and Human Decision Processes*. In each version of the experiment, participants received five one-dollar bills for filling in a survey, and then a letter from a children’s charity. They could give any part of the money.",
+      "The study about Rokia was published in 2007 in the journal *Organizational Behavior and Human Decision Processes*. In each version of the experiment, participants received five one-dollar bills for filling in a survey, and then a letter from a children’s charity. They could give any part of the money.",
       {table:[["Letter","Average gift (of $5)"],["Rokia’s story, with her photo","$2.38"],["Statistics about food shortages","$1.14"],["Rokia’s story plus the statistics","$1.43"]]},
       "This pattern is called the [[identifiable-victim-effect|identifiable victim effect]]: people often respond more to one named person than to large numbers of unnamed people. In the same paper, when the researchers taught people about this effect, or got them thinking in a calculating way first, gifts to Rokia went down, and gifts for the statistical victims did not go up. In their words, “Insight, in this situation, seems to breed callousness.” In plain words: knowing about the effect made people less kind, not fairer.",
       {tip:"For you as a listener, this is a warning too. One moving story can make a big decision feel obvious. Ask what the numbers say (lesson 11)."}
@@ -1199,7 +1199,7 @@ ICA.addUnit({
     {h:"Agreeing is not acting", body:[
       {lead:"Many talks persuade people and still change nothing. Listeners agree, clap, go home, and forget."},
       "A [[call-to-action|call to action]] asks listeners to do something specific. Unit 8 (lesson 8) showed how to end a talk with one: who does what, and when. Lesson 5 of this unit placed it at the end of Monroe’s motivated sequence. This lesson is about the gap between “I agree” and “I did it”, and how to make it smaller.",
-      "People don’t act for ordinary reasons: they forget, they are busy, they don’t know the next step, or the step looks harder than it is. A good call to action deals with each of these."
+      "When people don’t act, the reasons are usually ordinary: they forget, they are busy, they don’t know the next step, or the step looks harder than it is. A good call to action deals with each of these."
     ]},
     {h:"Make it specific", body:[
       "*Exploring Public Speaking* says that the more concrete the action step, the better. The authors cite research by Daniel O’Keefe: people are more likely to act when they know how easy the action is to reach.",
@@ -1213,7 +1213,7 @@ ICA.addUnit({
     ]},
     {h:"Help people plan", body:[
       "The psychologist Peter Gollwitzer described [[implementation-intention|implementation intentions]]: plans in the form “If (or when) situation X happens, then I will do Y.” They say when, where and how. In 2006, Gollwitzer and Paschal Sheeran combined 94 studies and found a medium-to-large effect on reaching goals.",
-      "The flu study in the hook used the same idea. The reminder letter that asked for a date **and a time** worked best. As a speaker, you can ask listeners to make the plan before they leave:",
+      "The flu study at the start of this lesson used the same idea. The reminder letter that asked for a date **and a time** worked best. As a speaker, you can ask listeners to make the plan before they leave:",
       {ex:"“Take out your phone now and put a reminder for Thursday at 6: ‘Text the code to the city alerts number.’ When the reminder comes, it takes thirty seconds.”\n“Before you leave, write on this card which Saturday you’ll come. When you get home, put it on your fridge.”", label:"Planning prompts"},
       "A plan turns “I should” into “On Thursday at 6, I will.”"
     ]},
@@ -1353,7 +1353,7 @@ ICA.addUnit({
       {key:"A shortcut is a reasonable guess. Persuaders can fake the clue the guess is based on."}
     ]},
     {h:"Social proof in the towel study", body:[
-      "In the hook study, the researchers randomly placed different cards in the rooms of a hotel. The standard card asked guests to help the environment, and about 37% reused their towels. A card saying that most guests at the hotel reused their towels did better. A card saying that most guests who had stayed **in this room** reused theirs did best: about half of guests reused their towels. Later studies in other hotels had mixed results.",
+      "In the towel study, the researchers randomly placed different cards in the rooms of a hotel. The standard card asked guests to help the environment, and about 37% reused their towels. A card saying that most guests at the hotel reused their towels did better. A card saying that most guests who had stayed **in this room** reused theirs did best: about half of guests reused their towels. Later studies in other hotels had mixed results.",
       "The message was honest: it described what guests really did. That is social proof used well. The same shortcut can be faked: fake reviews, bought followers, invented crowds. As a listener, ask two questions: Is it true? And are these people really like me, in my situation?"
     ]},
     {h:"Example: the timeshare evening", body:[
@@ -1385,7 +1385,7 @@ ICA.addUnit({
     ]},
     {h:"Using the principles honestly", body:[
       "As a speaker, you can use every principle without crossing the line from lesson 1, as long as the cue is true and relevant:",
-      {list:["**Social proof:** “Two other teams use this board, and both say it saved time.” (True, and similar people.)","**Authority:** “The city’s engineer checked the plan.” (A real expert in the right field.)","**Reciprocity:** help first, with no strings. Don’t give in order to create a debt.","**Consistency:** remind people of a value they really hold, then show honestly how your idea fits it.","**Scarcity:** say the real deadline or the real number of places. Never invent one."]}
+      {list:["**Social proof:** “Two other teams use this board, and both say it saved time.” (True, and similar people.)","**Authority:** “The city’s engineer checked the plan.” (A real expert in the right field.)","**Reciprocity:** help first, without asking for anything back. Don’t give in order to create a debt.","**Consistency:** remind people of a value they really hold, then show honestly how your idea fits it.","**Scarcity:** say the real deadline or the real number of places. Never invent one."]}
     ]},
     {h:"Your turn 2: questions to ask", body:[
       {h:"Your turn 2"},
@@ -1490,7 +1490,7 @@ ICA.addUnit({
       "The aim is not to suspect everyone. It is to notice the pattern, so that you decide on the facts."
     ]},
     {h:"Foot in the door", body:[
-      "In the [[foot-in-the-door|foot-in-the-door]] technique, a small request comes first, and a bigger one follows. Freedman and Fraser’s 1966 study in the hook showed how strong this can be.",
+      "In the [[foot-in-the-door|foot-in-the-door]] technique, a small request comes first, and a bigger one follows. Freedman and Fraser’s 1966 lawn sign study showed how strong this can be.",
       {table:[["Homeowners who…","Agreed to the big sign"],["Were asked directly","About 17%"],["Had been asked two weeks earlier to put up a small safe-driving sign","About 76%"]]},
       "It works through commitment and consistency (lesson 10): once you have said yes, you see yourself as someone who supports the cause.",
       {ex:"“Can you answer three quick questions about your energy bill?” … “Great. Since you care about saving money, can I book an engineer to visit your home on Thursday?”", label:"Foot in the door on the phone"},
@@ -1635,7 +1635,7 @@ ICA.addUnit({
   /* ===================== LESSON 12 · Practice: a 5-minute persuasive talk ===================== */
   {id:"a1u10-l12", title:"Practice: a 5-minute persuasive talk", minutes:85,
    hook:{q:"You will give a 5-minute talk that asks people to act, using Monroe’s motivated sequence. Which steps should get most of the time?", options:["Attention and action","Need and satisfaction","Visualization","All five steps should get exactly one minute each"], answer:1,
-     reveal:"**Need and satisfaction.** The problem and the solution carry the reasons and the evidence, so they need the most time. The opening, the picture of the future and the request can be short, if they are sharp. In this lesson you plan a 5-minute persuasive talk on one card, record it, review it for honesty as well as strength, and then repeat your starting recording from lesson 1."},
+     reveal:"**Need and satisfaction.** The problem and the solution carry the reasons and the evidence, so they need the most time. The opening, the picture of the future and the request can be short, if they are well made. In this lesson you plan a 5-minute persuasive talk on one card, record it, review it for honesty as well as strength, and then repeat your starting recording from lesson 1."},
    goals:[
      "Plan a 5-minute persuasive talk on one card, using the tools from this unit",
      "Record the talk with evidence, an answered objection and a specific call to action",
@@ -1964,7 +1964,7 @@ ICA.addUnit({
       "In a 2008 hotel study by Noah Goldstein, Robert Cialdini and Vladas Griskevicius, about 37% of guests reused towels with a standard environmental card, and about half did with a card saying most guests in the same room had reused theirs."],
      pro:["Questions that test each cue: Did I agree to a trade? Is this really the same as what I said before? Is it true, and are these people like me? Expert in what, and do they gain? Would I say yes to someone I didn’t like? Would I want it if it weren’t rare? Is “one of us” a reason?",
       "Shortcuts work best when people are tired, rushed, distracted or not very interested: the peripheral route of the elaboration likelihood model. The protection is time and a request for the arguments.",
-      "Used honestly, the principles are fair: real social proof, real experts, real deadlines, help without strings."]},
+      "Used honestly, the principles are fair: real social proof, real experts, real deadlines, help with nothing expected in return."]},
     related:["pressure-tactics","persuasive-arguments","persuasion-ethics"],
     read:[{book:"commprac", where:"Chapter 6 “Persuasion”, Section 6.5 “Dual Processing Models”"}],
     sources:[{t:"Influence at Work, The Science of Persuasion", url:"https://www.influenceatwork.com/6-principles-of-persuasion/"},{t:"Stanford SPARQ, A simple message saves water (hotel towel study)", url:"https://sparq.stanford.edu/solutions/simple-message-saves-water"}], checked:"2026-12"},

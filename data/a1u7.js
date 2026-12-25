@@ -379,7 +379,7 @@ ICA.addUnit({
       "A **fact** is something a camera could record, or a number you can check. Your **story** is what you think the facts mean: your guess about why it happened, and your judgment.",
       {table:[["Ines’s fact","Ines’s story"],["Maya has stayed 24 of the last 30 nights","“She’s basically living here.”"],["The water bill went up by 40%","“They don’t care about money.”"],["Yusuf didn’t ask before the first night","“He thinks my opinion doesn’t matter.”"],["The bathroom is busy from 7:00 to 7:45","“I’m always the one who has to wait.”"]]},
       "Ines’s stories may be partly true. But if she opens with them, Yusuf will argue with the story (“That’s not true, I do care!”), and the facts get lost. Facts are much harder to argue with.",
-      {key:"Lead with the facts. Offer your story as your story: “The way I’ve been seeing it is…”"}
+      {key:"Start with the facts. Offer your story as your story: “The way I’ve been seeing it is…”"}
     ]},
     {h:"Intent, impact and contribution", body:[
       "Stone, Patton and Heen point out two common traps in the “What happened?” conversation.",
@@ -553,7 +553,7 @@ ICA.addUnit({
     ]},
     {h:"Tone matters as much as words", body:[
       "An “I” statement said with a sigh, an eye roll or a sarcastic tone is still an attack. Listeners notice the voice and the face as much as the words. Unit 5 of this track (“Body, face and space”) showed how much nonverbal signals carry.",
-      {list:["**Keep your voice low and steady.** Unit 3 showed that a calm pace and a lower volume help.","**Raise one issue at a time.** Bringing in old complaints (“And last year you…”) turns one problem into a trial.","**Stop after the request.** Then listen. The other person may have information you don’t."]},
+      {list:["**Keep your voice low and steady.** Unit 3 showed that a calm pace and a lower volume help.","**Raise one issue at a time.** Bringing in old complaints (“And last year you…”) makes one problem feel like a court case.","**Stop after the request.** Then listen. The other person may have information you don’t."]},
       {tip:"If sarcasm keeps slipping in, that’s a sign to wait a little, maybe until tomorrow. It doesn’t mean you’re doing it wrong."}
     ]},
     {h:"Your turn 2: rewrite the “you” statements", body:[
@@ -724,7 +724,7 @@ ICA.addUnit({
       "Notice the request: Marco can say no to it, and the speaker doesn’t threaten anything. In Part 2, the speaker doesn’t give up their own point. They show they heard Marco first; the practical talk can come next."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["“I feel that you…” or “I feel ignored”","Name a real feeling: hurt, worried, tired"],["“I’m upset because you…”","“I’m upset because I need…” or “…because I value…”"],["A strategy dressed as a need","Find the need behind it"],["A request with a threat behind it","Make a real request, where “no” is allowed"],["Using the formula word for word","Use the four parts as a checklist, in your own words"]]}
+      {table:[["Mistake","Better"],["“I feel that you…” or “I feel ignored”","Name a real feeling: hurt, worried, tired"],["“I’m upset because you…”","“I’m upset because I need…” or “…because I value…”"],["A strategy that looks like a need","Find the need behind it"],["A request with a threat behind it","Make a real request, where “no” is allowed"],["Using the formula word for word","Use the four parts as a checklist, in your own words"]]}
     ]},
     {h:"Key words", body:[
       {terms:["nonviolent-communication","nvc-observation","pseudo-feeling","universal-need","nvc-request","empathic-guess"]}
@@ -807,7 +807,7 @@ ICA.addUnit({
       {key:"An honest, kind no is often better for both people than a resentful yes."}
     ]},
     {h:"Four ways to answer", body:[
-      {table:[["Style","Wanjiru says…","What happens"],["Passive","“Um… I guess I could, if nobody else can…”","She says yes, and feels resentful"],["Aggressive","“Are you serious? Ask someone else for once.”","The principal feels attacked"],["Passive-aggressive","“Sure, fine.” Then she runs the club half-heartedly","The problem goes underground"],["[[assertive-communication|Assertive]]","“I can’t run the club this year. I’ve started an evening course. I could help train the next person.”","The answer is clear, honest and respectful"]]},
+      {table:[["Style","Wanjiru says…","What happens"],["Passive","“Um… I guess I could, if nobody else can…”","She says yes, and feels resentful"],["Aggressive","“Are you serious? Ask someone else for once.”","The principal feels attacked"],["Passive-aggressive","“Sure, fine.” Then she runs the club half-heartedly","The problem gets hidden"],["[[assertive-communication|Assertive]]","“I can’t run the club this year. I’ve started an evening course. I could help train the next person.”","The answer is clear, honest and respectful"]]},
       "Being assertive means being clear about your own needs while you respect the other person’s. It is the “high on my concerns” side of lesson 2’s grid, said in a way that keeps the relationship."
     ]},
     {h:"“Yes! No. Yes?”", body:[
@@ -1150,7 +1150,7 @@ ICA.addUnit({
       "The question at the end may lead somewhere useful. Perhaps Nia made the slides on a large monitor and didn’t see the problem. That is easy to fix."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["A judgment: “unprofessional”, “lazy”","Describe a behavior and its impact"],["No impact","Say what it changed"],["Feedback months later","Give it soon, while it is still useful"],["Coaching in front of others","Give coaching in private"],["Ten points at once","Choose one or two points"],["Praise only as wrapping for criticism","Praise separately, when it is earned"]]}
+      {table:[["Mistake","Better"],["A judgment: “unprofessional”, “lazy”","Describe a behavior and its impact"],["No impact","Say what it changed"],["Feedback months later","Give it soon, while it is still useful"],["Coaching in front of others","Give coaching in private"],["Ten points at once","Choose one or two points"],["Praise used only to soften criticism","Praise separately, when it is earned"]]}
     ]},
     {h:"Key words", body:[
       {terms:["appreciation-feedback","coaching-feedback","evaluation-feedback","sbi-feedback","feedback-sandwich"]}
@@ -1253,7 +1253,7 @@ ICA.addUnit({
       {ol:["R: it is about who is giving it.","T: the facts seem wrong.","I: one presentation becomes a question about who you are.","R: it is about how it was given.","I: it shakes a long-held picture of yourself (and maybe T too)."]},
       "Reaction 2 is useful information. If the facts are wrong, say so calmly. Reaction 4 is a fair point. It belongs in a separate conversation, after the feedback itself."
     ]},
-    {h:"A wobble, not a verdict", body:[
+    {h:"It shakes you, but it isn’t a verdict", body:[
       "The identity trigger is the hardest. Feedback about one piece of work can feel like a judgment of your whole self. Stone and Heen suggest separating the two: “This email was cold” is about an email, not about you as a person.",
       "Two things help:",
       {list:["**Take time if you need it.** “Thank you. I’d like to think about this and come back to you tomorrow.” This is honest, and it stops you from reacting in the moment.","**Look for the part you can use.** Even unfair feedback often has a small, useful piece in it."]},
@@ -1330,7 +1330,7 @@ ICA.addUnit({
       {t:"“Good point, but that’s not how we do things here.”", b:1, why:"After “but,” the good point no longer matters."}]},
     {id:"a1u7-l9-x7", after:8, type:"mcq", q:"Which request for feedback will probably get the most useful answer?", options:[
       {t:"“Any feedback?”", why:"This is too open, so people often answer, “No, all good.”"},
-      {t:"“Was there a moment in my talk where you lost the thread?”", ok:true, why:"The question is small and specific, so people can easily give an honest answer."},
+      {t:"“Was there a moment in my talk where you got lost?”", ok:true, why:"The question is small and specific, so people can easily give an honest answer."},
       {t:"“I did well, didn’t I?”", why:"This question asks people to agree with you, not to give you feedback."},
       {t:"“Tell me everything I did wrong, from the start to the very end.”", why:"This is too broad, and you may get a very long list."}]},
     {id:"a1u7-l9-x8", after:13, type:"sort", q:"Good practice or a mistake when receiving feedback?", buckets:["Good practice","Mistake"], items:[
@@ -1387,7 +1387,7 @@ ICA.addUnit({
       "The “but” in “I can’t change that, but here’s what I can do” is the kind lesson 9 allows: it follows a limit and leads to an action. It doesn’t cancel an agreement or an apology.",
       "Watch for sarcasm and sighs too. They add fuel even when the words are polite. And try not to defend yourself in the first sentence. Defending can come later, when both people can listen."
     ]},
-    {h:"Your turn 1: cool the words", body:[
+    {h:"Your turn 1: make the words calmer", body:[
       {h:"Your turn 1"},
       "Rewrite each reply so it lowers the heat. Keep the same facts.",
       {ol:["To an angry neighbor: “You’re overreacting. It was only one party.”","To a customer: “That’s not my department.”","To a teenager: “Don’t talk to me in that tone.”","To a colleague: “It’s policy. I can’t do anything.”"]},
@@ -1491,7 +1491,7 @@ ICA.addUnit({
        "If a conversation with someone close often gets heated, agree on a break phrase together at a calm moment.",
        "Afterward, note what you tried and what happened."],
       write:"The moment (short label)… Signs in my body… What I tried… What happened… Our break phrase (if any)…"}],
-    proof:"Fuel phrases rewritten, three breaks planned, and a recorded calm reply to an angry customer."},
+    proof:"Angry phrases rewritten, three breaks planned, and a recorded calm reply to an angry customer."},
    read:[{book:"commprac", where:"Chapter 17 “Conflict”, Section 17.4 “What Exacerbates Conflict” and Section 17.5 “What Helps to Resolve Conflict”", note:"Pride, short-term thinking, attribution and technology make conflict worse; listening and turn-taking help."}]
   },
   /* ===================== LESSON 11 · Practice: plan, record, revise ===================== */
@@ -1691,7 +1691,7 @@ ICA.addUnit({
     read:[{book:"commprac", where:"Chapter 17 “Conflict”, Section 17.5 “What Helps to Resolve Conflict” (the “patching up” phase)"}],
     sources:[{t:"The Ohio State University News: the 6 elements of an effective apology, according to science", url:"https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/"}], checked:"2026-12"},
 
-   {id:"feedback-conversations", title:"Giving and receiving feedback", aka:["SBI","Situation-Behavior-Impact","feedback sandwich","Thanks for the Feedback","feedback triggers","switchtracking"], tags:["work","relationships","speaking"], summary:"Three kinds of feedback, the SBI model, what the research says, and how to receive feedback without being hijacked by triggers.",
+   {id:"feedback-conversations", title:"Giving and receiving feedback", aka:["SBI","Situation-Behavior-Impact","feedback sandwich","Thanks for the Feedback","feedback triggers","switchtracking"], tags:["work","relationships","speaking"], summary:"Three kinds of feedback, the SBI model, what the research says, and how to receive feedback without letting triggers take over.",
     levels:{
      starter:["Feedback is information about how someone’s actions affect results or people. Good feedback is specific: when, what the person did, and what it changed. “In Tuesday’s meeting, the presentation ran 25 minutes over, and two managers left before the pricing slide.”",
       "Receiving feedback well starts with understanding it before deciding whether you agree: ask for an example and for what good would look like.",
@@ -1716,7 +1716,7 @@ ICA.addUnit({
       "Acknowledging a feeling is not agreeing. “You’ve waited an hour and a half, and you’re frustrated” shows you heard, without admitting fault or promising anything.",
       "In a 2007 lab study, Matthew Lieberman and colleagues found that when 30 people chose a word for the emotion on a face, activity in the amygdala went down compared with choosing a name (such as Harry or Sally) to fit the face. It was a lab task, not an argument, but it fits the everyday finding that a calm, accurate label often helps."],
      pro:["A break needs three parts: say you need it, say when you will return, and return. The Gottman Institute advises at least 20 minutes and not more than 24 hours, and recommends calming activities rather than replaying the argument. Leaving in silence is **stonewalling**, one of Gottman’s “Four Horsemen”, and usually makes the other person feel shut out.",
-      "Text escalates easily: it carries less tone, and messages pile up. Rose recommends moving a heated thread to a call or a meeting.",
+      "Arguments escalate easily in text messages: text carries less tone, and messages pile up. Rose recommends moving a heated thread to a call or a meeting.",
       "Only promise what you can deliver; a broken promise makes the next conversation harder. Workplaces that serve the public often have procedures for aggressive behavior. Threats, blocking someone’s way, throwing things, or a pattern of fear at home are safety issues, not communication problems: move away, get help, and contact emergency services if there is danger."]},
     related:["difficult-conversations","i-statements-nvc","empathic-listening"],
     read:[{book:"commprac", where:"Chapter 17 “Conflict”, Sections 17.4 and 17.5"}],
@@ -1750,7 +1750,7 @@ ICA.addUnit({
    {id:"fundamental-attribution-error", term:"Fundamental attribution error", def:"The habit of explaining other people’s behavior by their character and underestimating their situation. A name from Lee Ross (1977).", codex:"i-statements-nvc"},
    {id:"nonviolent-communication", term:"Nonviolent Communication (NVC)", def:"Marshall Rosenberg’s approach to speaking and listening in four parts: observation, feeling, need and request.", codex:"i-statements-nvc"},
    {id:"nvc-observation", term:"Observation (NVC)", def:"What you saw or heard, without a judgment mixed in: “You came in at 9:20,” not “You’re always late.”", codex:"i-statements-nvc"},
-   {id:"pseudo-feeling", term:"Thought dressed as a feeling", def:"A word like “ignored” or “used”, or a sentence starting “I feel that…”, that describes what you think someone did, not what you feel.", codex:"i-statements-nvc"},
+   {id:"pseudo-feeling", term:"Thought that looks like a feeling", def:"A word like “ignored” or “used”, or a sentence starting “I feel that…”, that describes what you think someone did, not what you feel.", codex:"i-statements-nvc"},
    {id:"universal-need", term:"Need (NVC)", def:"Something all people need or value, such as rest, safety, fairness or connection. In NVC, needs are the reason behind feelings.", codex:"i-statements-nvc"},
    {id:"nvc-request", term:"Request (NVC)", def:"A specific, positive, doable ask that leaves the other person free to say no. If a no leads to blame or punishment, it was a demand.", codex:"i-statements-nvc"},
    {id:"empathic-guess", term:"Empathic guess", def:"Guessing out loud what someone feels and needs, as a question they can correct: “Are you frustrated because you want to be included?”", codex:"i-statements-nvc"},
@@ -1901,7 +1901,7 @@ ICA.addUnit({
      {t:"A clear request", ok:true, why:"With a request, the other person knows what they can do."},
      {t:"A joke to lighten the mood", why:"After a joke, your request can sound as if you don’t mean it."},
      {t:"An apology for raising it", why:"You don’t need to apologize for a fair request."}]},
-   {id:"a1u7-q24", lesson:"a1u7-l4", level:2, q:"Which sentence brings in an old complaint and makes one issue into a trial?", options:[
+   {id:"a1u7-q24", lesson:"a1u7-l4", level:2, q:"Which sentence brings in an old complaint and makes one issue feel like a court case?", options:[
      {t:"“When the car came back with an empty tank, I was late for work.”", why:"The speaker talks about one specific problem."},
      {t:"“Could you fill it up when it’s below a quarter?”", why:"This is a clear request."},
      {t:"“And this is just like the time you lost my keys in 2023.”", ok:true, why:"The keys have nothing to do with today’s problem, so the conflict only gets bigger."},
@@ -2043,7 +2043,7 @@ ICA.addUnit({
      {t:"Impact on the team", why:"Stone and Heen don’t name this as one of the three triggers."}]},
    {id:"a1u7-q50", lesson:"a1u7-l9", level:2, q:"A mentor tells Zainab her presentation was “unfocused”. What is the most useful first question?", options:[
      {t:"“Unfocused? Says who?”", why:"This sounds defensive, and Zainab doesn’t learn what her mentor means."},
-     {t:"“Where did you lose the thread, and what would focused look like?”", ok:true, why:"Zainab asks for an example and for what a good presentation would look like."},
+     {t:"“Where did you get lost, and what would focused look like?”", ok:true, why:"Zainab asks for an example and for what a good presentation would look like."},
      {t:"“Okay, I’ll redo all of it.”", why:"Zainab accepts the feedback without understanding it."},
      {t:"“You weren’t really paying attention to the second half, were you?”", why:"Zainab makes the mentor the topic."}]},
    {id:"a1u7-q51", lesson:"a1u7-l9", level:2, q:"Ravi says to his partner, “You left the stove on.” She replies, “You forgot my mother’s birthday!” What should Ravi say next?", options:[

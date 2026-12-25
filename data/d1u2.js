@@ -233,7 +233,7 @@ ICA.addUnit({
      "Use a repeat pattern and a decorative frame without hiding the information"
    ],
    learn:[
-    {h:"Machines, and the people who pushed back", body:[
+    {h:"Machines, and the people who objected", body:[
       {lead:"In the 1800s, factories in Britain and other industrial countries began to make furniture, fabric, wallpaper and books in huge numbers. Goods became cheaper. Many critics said they also became worse."},
       "Factory goods often copied old decoration without care, and the work in many factories was hard and dull. The writer John Ruskin praised the hand-made work of the Middle Ages, when he believed workers took pride and pleasure in what they made.",
       "A group of designers took up these ideas. They wanted everyday objects to be well made, honest about their materials and beautiful, and they wanted work to be satisfying for the people who did it. This became the **[[arts-and-crafts-movement|Arts and Crafts movement]]**. The name comes from the Arts and Crafts Exhibition Society, founded in London in 1887."
@@ -317,7 +317,7 @@ ICA.addUnit({
     ]},
     {h:"What lasted, and a warning", body:[
       "These movements left habits that designers still use: **care in making**, patterns from nature, and the idea that **image and lettering can be designed together**. Many book covers, wine labels and café menus today borrow from them.",
-      "They also show a danger you met in Unit 1: decoration can push information aside. An Art Nouveau poster for a theater could take its time, because people knew the actor. A notice about a changed bus route can’t. Use the style where the mood is part of the job.",
+      "They also show a danger you met in Unit 1: decoration can push information aside. An Art Nouveau poster for a theater could be slow to read, because people knew the actor. A notice about a changed bus route can’t. Use the style where the mood is part of the job.",
       {key:"Borrow the habits (care, nature, image and lettering together), not every curl. Keep the facts easy to read."}
     ]},
     {h:"See the real works", body:[
@@ -549,7 +549,7 @@ ICA.addUnit({
     ]},
     {id:"d1u2-l3-x8", after:13, type:"mcq", q:"What did later critics say about the modernist claim that one style was right for everyone?", options:[
       {t:"That it was correct, so local traditions should be replaced", why:"Critics argued the opposite: one style isn’t right for everyone."},
-      {t:"That it could sideline local traditions, and that no style is neutral", ok:true, why:"Every style carries the values of the people who made it, so it can push other traditions aside."},
+      {t:"That it could push local traditions aside, and that no style is neutral", ok:true, why:"Every style carries the values of the people who made it, so it can push other traditions aside."},
       {t:"That modernism was only about furniture", why:"Modernism was about much more than furniture. It covered posters, books, buildings and other things."},
       {t:"That modernism never really spread beyond Germany and a few other European countries", why:"Modernism did spread widely, especially after 1933."}
     ]}
@@ -871,7 +871,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Top third: a deep blue band. On it, rows of overlapping white circles at 60% opacity, equally spaced, so that petal shapes appear where they overlap.\nMiddle: on plain cream, “Patterns of the World” in a large sans serif, and “A free talk series” below.\nBottom: “Tuesday, October 6 · 7 p.m. · Riverside Library”, then, small: “Pattern inspired by tilework from Fez, Morocco.”", label:"Model answer to Your turn 3"},
-      "The pattern is the mood, and the plain area is for reading. The credit line is short but precise: it names a city and a country, not a whole region or religion."
+      "The pattern creates the mood, and the plain area is for reading. The credit line is short but precise: it names a city and a country, not a whole region or religion."
     ]},
     {h:"See the real works", body:[
       {list:[
@@ -1137,7 +1137,7 @@ ICA.addUnit({
    learn:[
     {h:"Breaking the rules", body:[
       {lead:"By the 1960s, the clean modern style of grids and sans serifs was everywhere: in banks, airlines, governments and big companies. For many young people, it looked like the style of the people in charge."},
-      "Over the next thirty years, three waves of designers pushed back:",
+      "Over the next thirty years, three waves of designers rebelled:",
       {list:["**Psychedelia** in the 1960s: swirling, glowing posters for rock music.","**Punk** in the late 1970s: rough, angry, do-it-yourself graphics.","**Postmodernism** from the 1970s to the 1990s: designers who questioned whether there was one right way to design at all."]},
       "Each wave broke rules on purpose, for a particular audience. That is the main lesson: **breaking rules is a design decision, not an accident.**"
     ]},
@@ -1332,7 +1332,7 @@ ICA.addUnit({
     {h:"Desktop publishing", body:[
       "In 1985, three products came together. The first was Apple’s **LaserWriter** printer. The second was **PostScript**, a language from the company Adobe that describes a page, including outline letters, so a printer can draw it sharply. The third was **PageMaker**, a page-layout program from the company Aldus. Its founder, Paul Brainerd, called this **[[desktop-publishing|desktop publishing]]**: making pages ready for printing on a computer on your desk.",
       "The screen now showed the page as it would print. People called this **[[wysiwyg|WYSIWYG]]**, “what you see is what you get”.",
-      "The effects were huge. Designers could try ten layouts in an hour. Small groups, stores and clubs could make their own newsletters. Many professional designers worried that amateurs would fill the world with badly designed pages, and many did. Others saw new possibilities: *Emigre* magazine, from lesson 7, was made on the Macintosh, and Zuzana Ličko designed typefaces built for its rough screen and printer pixels."
+      "The effects were huge. Designers could try ten layouts in an hour. Small groups, stores and clubs could make their own newsletters. Many professional designers worried that amateurs would fill the world with badly designed pages, and many amateurs did. Others saw new possibilities: *Emigre* magazine, from lesson 7, was made on the Macintosh, and Zuzana Ličko designed typefaces built for its rough screen and printer pixels."
     ]},
     {h:"Chinese type goes digital", body:[
       "For writing systems with many thousands of characters, the move to computers was much harder. A Chinese font needs thousands of characters, at many sizes, and early computers had very little memory.",
@@ -1705,7 +1705,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       "**Three short models for Your turn 2.** Yours will be different.",
       {ex:"Bauhaus: an off-white background. A large red circle at the top right runs off the edge. A thick black vertical bar runs down the left. “city print museum” is in bold lowercase Jost, flush left. A yellow square is beside “open workshop day”. The facts are in one block at the bottom left. Credit: “A study in the style of the Bauhaus”.\n\nArt Nouveau: a cream background. A large ochre circle is behind “City Print Museum” in Bodoni Moda. Two tall green pills stand on each side like stems, tilted a little toward each other, with a long arc over the top if the lab has an arc shape. The facts are in a plain sans serif in the bottom third. Credit: “A study in the style of Art Nouveau”.\n\nPunk: “PRINT” is made of five ransom-note letters in different fonts and boxes. “your own card!” is in Red Hat Mono below. The colors are black, white and pink. The facts are in a white box with black text. Credit: “A study in the style of punk graphics”.", label:"Models"},
-      {fig:'<svg viewBox="0 0 340 200"><rect class="d-panel" x="6" y="8" width="102" height="144" stroke-width="2"/><rect class="d-inkf" x="14" y="16" width="10" height="128"/><circle class="d-rose" cx="92" cy="34" r="26" stroke-width="0"/><rect class="d-gold" x="32" y="74" width="22" height="22" stroke-width="0"/><path class="d-softf" d="M32 104 H96 V112 H32 Z M32 118 H80 V122 H32 Z M32 128 H74 V132 H32 Z"/><rect class="d-panel" x="119" y="8" width="102" height="144" rx="6" stroke-width="2"/><circle class="d-gold" cx="170" cy="56" r="34" stroke-width="0"/><rect class="d-sage" x="126" y="20" width="8" height="84" rx="4" stroke-width="0"/><rect class="d-sage" x="206" y="20" width="8" height="84" rx="4" stroke-width="0"/><path class="d-inkf" d="M140 52 H200 V60 H140 Z"/><path class="d-softf" d="M138 112 H202 V116 H138 Z M146 122 H194 V126 H146 Z M150 132 H190 V136 H150 Z"/><rect class="d-panel" x="232" y="8" width="102" height="144" stroke-width="2"/><rect class="d-inkf" x="240" y="20" width="16" height="22"/><rect class="d-rose" x="258" y="16" width="18" height="26" stroke-width="0"/><rect class="d-gold" x="278" y="22" width="14" height="18" stroke-width="0"/><rect class="d-panel" x="294" y="14" width="18" height="28" stroke-width="1.5"/><rect class="d-inkf" x="314" y="20" width="14" height="22"/><rect class="d-panel" x="240" y="100" width="86" height="44" stroke-width="1.5"/><path class="d-softf" d="M246 110 H318 V114 H246 Z M246 120 H306 V124 H246 Z M246 130 H312 V134 H246 Z"/><text x="57" y="172" text-anchor="middle" font-weight="bold">Bauhaus</text><text x="170" y="172" text-anchor="middle" font-weight="bold">Art Nouveau</text><text x="283" y="172" text-anchor="middle" font-weight="bold">Punk</text><text class="s" x="170" y="192" text-anchor="middle">same facts, three styles</text></svg>', alt:"Three small poster sketches with the same content. Bauhaus: a black bar on the left, a large circle at the top right, a small square and a block of lines. Art Nouveau: a large circle behind a title bar, framed by two tall green stems, with centered lines below. Punk: a row of mismatched letter boxes at the top and a plain box of text lines at the bottom.", cap:"Rough sketches of the three models. In each, the style is clear and the facts have a calm place."},
+      {fig:'<svg viewBox="0 0 340 200"><rect class="d-panel" x="6" y="8" width="102" height="144" stroke-width="2"/><rect class="d-inkf" x="14" y="16" width="10" height="128"/><circle class="d-rose" cx="92" cy="34" r="26" stroke-width="0"/><rect class="d-gold" x="32" y="74" width="22" height="22" stroke-width="0"/><path class="d-softf" d="M32 104 H96 V112 H32 Z M32 118 H80 V122 H32 Z M32 128 H74 V132 H32 Z"/><rect class="d-panel" x="119" y="8" width="102" height="144" rx="6" stroke-width="2"/><circle class="d-gold" cx="170" cy="56" r="34" stroke-width="0"/><rect class="d-sage" x="126" y="20" width="8" height="84" rx="4" stroke-width="0"/><rect class="d-sage" x="206" y="20" width="8" height="84" rx="4" stroke-width="0"/><path class="d-inkf" d="M140 52 H200 V60 H140 Z"/><path class="d-softf" d="M138 112 H202 V116 H138 Z M146 122 H194 V126 H146 Z M150 132 H190 V136 H150 Z"/><rect class="d-panel" x="232" y="8" width="102" height="144" stroke-width="2"/><rect class="d-inkf" x="240" y="20" width="16" height="22"/><rect class="d-rose" x="258" y="16" width="18" height="26" stroke-width="0"/><rect class="d-gold" x="278" y="22" width="14" height="18" stroke-width="0"/><rect class="d-panel" x="294" y="14" width="18" height="28" stroke-width="1.5"/><rect class="d-inkf" x="314" y="20" width="14" height="22"/><rect class="d-panel" x="240" y="100" width="86" height="44" stroke-width="1.5"/><path class="d-softf" d="M246 110 H318 V114 H246 Z M246 120 H306 V124 H246 Z M246 130 H312 V134 H246 Z"/><text x="57" y="172" text-anchor="middle" font-weight="bold">Bauhaus</text><text x="170" y="172" text-anchor="middle" font-weight="bold">Art Nouveau</text><text x="283" y="172" text-anchor="middle" font-weight="bold">Punk</text><text class="s" x="170" y="192" text-anchor="middle">same facts, three styles</text></svg>', alt:"Three small poster sketches with the same content. Bauhaus: a black bar on the left, a large circle at the top right, a small square and a block of lines. Art Nouveau: a large circle behind a title bar, framed by two tall green stems, with centered lines below. Punk: a row of mismatched letter boxes at the top and a plain box of text lines at the bottom.", cap:"Rough sketches of the three models. In each, the style is clear and the facts are in a quiet, plain area."},
       "In each model, at least three features are easy to name, and the facts remain readable."
     ]},
     {h:"Step 3: the talk poster again", body:[
@@ -1889,7 +1889,7 @@ ICA.addUnit({
      ],
      pro:[
       "A common explanation for the different paths of printing in East Asia and Europe is the size of the writing system. A Latin-script printer needs only a few dozen letters and signs, so movable type is efficient. Chinese needs thousands of characters, so woodblocks, which carve a whole page at once, stayed practical for a long time. Korean printers nevertheless cast metal type, and the Korean alphabet, Hangul, was later designed for easy reading.",
-      "Lithography also changed who designed. With relief printing, a skilled cutter turned an artist’s drawing into a block. With lithography, the artist’s own hand reached the paper. That made the poster a place for artists, and led directly to the Art Nouveau posters of the 1890s.",
+      "Lithography also changed who designed. With relief printing, a skilled cutter turned an artist’s drawing into a block. With lithography, what the artist drew was what got printed. That made the poster a place for artists, and led directly to the Art Nouveau posters of the 1890s.",
       "When you read claims about “firsts” in printing, check the source and the wording: “oldest dated”, “oldest surviving” and “first” are different claims."
      ]
     },
@@ -1933,7 +1933,7 @@ ICA.addUnit({
      ],
      pro:[
       "“Bauhaus style” is a later label. The school changed directors and ideas several times, and its teachers disagreed. Its graphic work from the Dessau years is what most people mean by the term.",
-      "Modernists often claimed universality: one rational style for everyone. Critics point out that no style is neutral, and that the claim could sideline local traditions. Tschichold himself later returned to centered, classical layouts for books. A useful position is to treat modernist methods as tools, not as rules.",
+      "Modernists often claimed universality: one rational style for everyone. Critics point out that no style is neutral, and that the claim could push local traditions aside. Tschichold himself later returned to centered, classical layouts for books. A useful position is to treat modernist methods as tools, not as rules.",
       "In practice: asymmetric layouts need a strong focal element and deliberate white space; geometric sans serifs (such as Futura, or Jost in the Design Lab) carry the look; and a limited palette keeps shapes readable."
      ]
     },
@@ -1977,7 +1977,7 @@ ICA.addUnit({
      ],
      pro:[
       "These are living traditions with named contemporary artists, not “timeless” folk art. Some designs carry restrictions: Northwest Coast crests belong to families and clans; some symbols are sacred; royal or ceremonial cloth had rules about who could wear it.",
-      "For practice, learn the system rather than copy a motif: build a star from a circle, design a mark that works in one color at a tiny size, measure a letter in pen-width units. That gives you the tradition’s design intelligence without taking its specific symbols.",
+      "For practice, learn the system rather than copy a motif: build a star from a circle, design a mark that works in one color at a tiny size, measure a letter in pen-width units. That way you learn the tradition’s design ideas without taking its specific symbols.",
       "When you use a script, use real text checked by a reader. Pseudo-scripts and shapes that imitate characters can be nonsense or offensive to people who read them."
      ]
     },
@@ -1996,7 +1996,7 @@ ICA.addUnit({
       "Money and power shaped messages. Shanghai companies wanted their brand on the wall all year. Polish state agencies commissioned artists, and many used that freedom for strange, metaphorical images. Cuban and Mexican posters served political causes; study their design and think critically about their messages. Ghanaian cinema operators needed excitement, so painters made scenes more dramatic than the films."
      ],
      pro:[
-      "These traditions also challenge a European-centered timeline. Shanghai calendar posters and Indian calendar art blended local painting traditions with Western techniques at the same time as Art Nouveau; the Polish School answered both Swiss modernism and socialist realism; the Ghanaian posters reinterpreted Hollywood and Hong Kong films for local audiences.",
+      "These traditions also challenge a European-centered timeline. Shanghai calendar posters and Indian calendar art blended local painting traditions with Western techniques at the same time as Art Nouveau; the Polish School was a reply to both Swiss modernism and socialist realism; the Ghanaian posters reinterpreted Hollywood and Hong Kong films for local audiences.",
       "Collecting has changed their status: once disposable advertising, many now hang in museums and sell at auction. When you cite them, credit the painters and printers by name where known, and avoid presenting them as anonymous “folk” work."
      ]
     },
@@ -2057,9 +2057,9 @@ ICA.addUnit({
       "Today’s work is often a **design system**: shared colors, type, spacing and components used to build many screens. Google’s Noto family (2016) aims to cover the world’s scripts; **variable fonts** (2016) put a range of weights or widths in one file."
      ],
      pro:[
-      "Each technical shift moved design power: desktop publishing let non-specialists lay out pages; the web made designers work with code and unknown screen sizes; design systems turn design decisions into shared, reusable rules.",
+      "Each technical shift changed who had power over design: desktop publishing let non-specialists lay out pages; the web made designers work with code and unknown screen sizes; design systems turn design decisions into shared, reusable rules.",
       "Accessibility is now built into many systems at the component level, following WCAG 2.2 (W3C, October 2023). Representation also became a technical question: Unicode 8.0 (2015) added five emoji skin-tone modifiers.",
-      "Generative image tools (widely available since 2022) are the newest shift. Questions about training data, stereotypes and disclosure belong to the brief as well as to the tool. Unit 8 covers them in detail."
+      "Generative image tools (widely available since 2022) are the newest shift. Questions about training data, stereotypes and disclosure are part of the design job, not only questions about the tool. Unit 8 covers them in detail."
      ]
     },
     related:["css-typography","responsive-design","swiss-style-grid","design-ethics-accessibility", "lang-emoji-process", "lang-unicode"],

@@ -133,7 +133,7 @@ ICA.addUnit({
               ]
             },
             "R also brings a large set of free statistical methods and charts. Universities, public health agencies, government statistics offices, newsrooms and businesses use it.",
-            "To be fair, there is a learning curve. Typing a line takes more effort than tapping a button the first time, and R is strict about spelling and capital letters. This unit goes slowly, and Lesson 5 explains the error messages you will meet.",
+            "To be fair, it takes some time to learn. Typing a line takes more effort than tapping a button the first time, and R is strict about spelling and capital letters. This unit goes slowly, and Lesson 5 explains the error messages you will meet.",
             {
               key:"R is a language and a program for data. Base R already does a lot; packages add more. Code is a written record of every step, so anyone can rerun and check it."
             }
@@ -583,7 +583,7 @@ ICA.addUnit({
         {
           h:"R as a calculator",
           body:[
-            {lead:"The quickest way to get comfortable with R is to give it some sums."},
+            {lead:"The quickest way to get comfortable with R is to give it some math to do."},
             {code:"12.5 * 4\n(59 + 73 + 2) / 3\n2 ^ 10\n2 + 3 * 4\n(2 + 3) * 4", lang:"r", label:"R as a calculator"},
             {ex:"[1] 50\n[1] 44.66667\n[1] 1024\n[1] 14\n[1] 20", label:"Output", mono:true},
             {
@@ -659,7 +659,7 @@ ICA.addUnit({
             {ex:"[1] \"numeric\"\n[1] \"character\"\n[1] \"logical\"\nError: non-numeric argument to binary operator", label:"Output", mono:true},
             "The error message means “one side of `*` isn’t a number”. (A **binary operator** is a symbol with a value on each side, like `*` or `+`.) To turn text digits into a number, use `as.numeric()`: `as.numeric(\"12.5\")` gives the number 12.5. Lesson 5 explains error messages in detail.",
             "TRUE and FALSE are written in capitals and without quotes. `\"TRUE\"` in quotes is just four letters of text.",
-            "In Unit 6 you made vectors (rows of values) with `c()`. A vector holds **one type**. If you mix types, R changes everything to the most flexible one, which is text: `c(1, \"two\", 3)` becomes `\"1\" \"two\" \"3\"`. That is why one stray word in a column of numbers can turn the whole column into text.",
+            "In Unit 6 you made vectors (rows of values) with `c()`. A vector holds **one type**. If you mix types, R changes everything to the most flexible one, which is text: `c(1, \"two\", 3)` becomes `\"1\" \"two\" \"3\"`. That is why a single word in a column of numbers can turn the whole column into text.",
             {h:"Your turn 3"},
             "Type and run these four lines. Before each one, say which type you expect.",
             {code:"class(42)\nclass(\"42\")\nclass(FALSE)\nas.numeric(\"12.5\") * 4", lang:"r", label:"Type this"},
@@ -1051,7 +1051,7 @@ ICA.addUnit({
         "Read the five messages beginners meet most, and fix the line each one points to",
         "Explain why a missing parenthesis stops everything, while a misspelled name stops R partway",
         "Spot mistakes that give a wrong answer with no message at all",
-        "Get help: read the message, check the usual suspects, use help pages, search, and test any suggestion"
+        "Get help: read the message, check the common causes, use help pages, search, and test any suggestion"
       ],
       read:[
         {book:"r4ds", where:"Chapter 2, “Workflow: basics” (section “What’s in a name?”), and Chapter 8, “Workflow: getting help”"}
@@ -1060,7 +1060,7 @@ ICA.addUnit({
         {
           h:"Errors and warnings",
           body:[
-            {lead:"Everyone who writes R sees error messages every day. They look stern, but most of them point straight at the problem."},
+            {lead:"Everyone who writes R sees error messages every day. They look serious, but most of them point straight at the problem."},
             "R gives two kinds of message:",
             {
               list:[
@@ -1181,7 +1181,7 @@ ICA.addUnit({
             {
               ol:[
                 "**Read the message**, and look at the line it names and the line just before it.",
-                "**Check the usual suspects**: spelling, capitals, quotes, commas, parentheses and brackets.",
+                "**Check the common causes**: spelling, capitals, quotes, commas, parentheses and brackets.",
                 "**Run less.** Delete or add `#` in front of later lines, so you can see which line causes the problem. Run often while you write, a few lines at a time.",
                 "**Read the help page** (on a computer or in Posit Cloud): `?mean` opens it in RStudio’s Help tab, and `example(mean)` runs its examples. Help pages don’t open in the Data Lab.",
                 "**Search** for the fixed part of the message, such as `could not find function`, plus the letter R. Leave out your own names. Prefer answers that explain **why**, as well as giving code.",
@@ -2465,7 +2465,7 @@ ICA.addUnit({
           "Yes, if the difference is more than 10 minutes"
         ],
         answer:1,
-        reveal:"**Not necessarily.** Park walks are also the shortest, about 2.3 km on average against 4.7 km for River walks. Total minutes mix up two things: how far and how fast. Minutes per km (the pace) compares like with like. This lesson calculates summaries in R, compares groups with `tapply()` and `aggregate()`, and ends with that fairer comparison."
+        reveal:"**Not necessarily.** Park walks are also the shortest, about 2.3 km on average against 4.7 km for River walks. Total minutes mix up two things: how far and how fast. Minutes per km (the pace) makes a fair comparison. This lesson calculates summaries in R, compares groups with `tapply()` and `aggregate()`, and ends with that fairer comparison."
       },
       goals:[
         "Calculate summaries with `mean()`, `median()`, `sd()`, `var()`, `range()`, `quantile()`, `IQR()` and `summary()`, with `na.rm = TRUE` when values are missing",
@@ -2563,7 +2563,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Compare like with like",
+          h:"Make the comparison fair",
           body:[
             "**Answer to Your turn 3.** `aggregate(km ~ weather, data = walks, FUN = median)`.",
             "Park walks look quickest. But they are also the shortest: the mean distance is 2.325 km for Park, 3.825 for Hill and 4.72 for River (Your turn 2). Less distance means less time, whatever the route. A fairer measure is the **pace**: minutes per km.",
@@ -2666,7 +2666,7 @@ ICA.addUnit({
           id:"t3u7-l5-x8",
           type:"explain",
           q:"In the walking-club data, Park walks have the lowest mean time. Explain why that doesn’t show Park is the quickest route to walk, and what fairer comparison R can make.",
-          model:"Park walks are also the shortest, averaging about 2.3 km against about 3.8 km for Hill and 4.7 km for River, so they take less time partly because there’s less distance. Total minutes mix up length and speed. Dividing minutes by kilometers gives pace, minutes per km, which compares like with like: `walks$pace <- walks$minutes / walks$km`, then `tapply()` by route. By pace, River (12.5) and Park (13.1) are similar and Hill is slowest (17.2). With four or five walks per route, these describe this club only.",
+          model:"Park walks are also the shortest, averaging about 2.3 km against about 3.8 km for Hill and 4.7 km for River, so they take less time partly because there’s less distance. Total minutes mix up length and speed. Dividing minutes by kilometers gives pace, minutes per km, which makes the comparison fair: `walks$pace <- walks$minutes / walks$km`, then `tapply()` by route. By pace, River (12.5) and Park (13.1) are similar and Hill is slowest (17.2). With four or five walks per route, these describe this club only.",
           points:[
             "Says Park walks are shorter, so total time isn’t a fair comparison",
             "Proposes pace (minutes per km)",
@@ -3015,7 +3015,7 @@ ICA.addUnit({
             {
               list:[
                 "The **[[slope]]**, 13.39, is the number to read first: each extra kilometer went with about 13.4 more minutes, on average, in these walks.",
-                "The **[[intercept]]**, 3.15, is the line’s value at 0 km. Nobody walks 0 km, so here it is just where the line starts. Don’t read meaning into it.",
+                "The **[[intercept]]**, 3.15, is the line’s value at 0 km. Nobody walks 0 km, so here it is just where the line starts. It doesn’t tell you anything about real walks.",
                 "`coef(fit)` gives both numbers with more decimals. `coef(fit)[2]` gives the slope alone."
               ]
             },
@@ -3053,7 +3053,7 @@ ICA.addUnit({
               label:"Add these lines"
             },
             {ex:"[1] 0.9996734\n(Intercept)        temp \n  -5.610592    3.214953 ", label:"Expected output (and a chart)", mono:true},
-            "Each extra degree went with about 3.2 more drinks sold, on these six days. The intercept, −5.6, would be the sales at 0 °C, far outside the data, and a negative number of drinks is impossible: another reason not to read meaning into it. Then solve the Lab challenge, which stores a model and its slope.",
+            "Each extra degree went with about 3.2 more drinks sold, on these six days. The intercept, −5.6, would be the sales at 0 °C, far outside the data, and a negative number of drinks is impossible: another reason not to treat it as meaningful. Then solve the Lab challenge, which stores a model and its slope.",
             {lab:"dl-r-lm", t:"Challenge: A straight-line model. Fit lm() and store the slope"}
           ]
         },
@@ -3066,7 +3066,7 @@ ICA.addUnit({
               lang:"r",
               label:"walks.R"
             },
-            "In the Data Lab it runs from top to bottom each time you press ▶ Run. In RStudio, R for Data Science recommends restarting R now and then (**Session → Restart R**) and running the whole script again. If it still works from a clean start, the script holds the analysis, not your memory.",
+            "In the Data Lab it runs from top to bottom each time you press ▶ Run. In RStudio, R for Data Science recommends restarting R now and then (**Session → Restart R**) and running the whole script again. If it still works from a clean start, everything the analysis needs is in the script, not just in your memory.",
             {
               key:"Read, check, summarize, compare fairly, chart, and only then fit a model. `cor()` measures how close points are to a line; `lm()` draws the line and gives its slope. Neither proves cause. Keep every step in a script so anyone can rerun it."
             },
@@ -3471,7 +3471,7 @@ ICA.addUnit({
           "**webR and the Data Lab.** The lab runs base R 4.6. The first R challenge downloads up to 46 MB (saved afterwards). ▶ Run shows output and charts; Check tests your objects, and in most challenges that read a file it repeats the test on a second version of the file with different numbers; Hint, Show an answer and Start again help when stuck. Files are listed above the editor."
         ],
         pro:[
-          "**Clean slate.** R for Data Science recommends telling RStudio not to save and restore your workspace (**Tools → Global Options → General**: uncheck restoring `.RData`, and set saving to Never), then regularly restarting R (**Session → Restart R**) and rerunning your script. If it works from scratch, the script holds the truth, not your memory. The book notes that on RStudio Server closing the browser tab doesn’t end the R session, which makes restarting more important; Posit Cloud also runs RStudio on a server, so the same habit helps there.",
+          "**Clean slate.** R for Data Science recommends telling RStudio not to save and restore your workspace (**Tools → Global Options → General**: uncheck restoring `.RData`, and set saving to Never), then regularly restarting R (**Session → Restart R**) and rerunning your script. If it works from scratch, everything your results need is in the script, not just in your memory. The book notes that on RStudio Server closing the browser tab doesn’t end the R session, which makes restarting more important; Posit Cloud also runs RStudio on a server, so the same habit helps there.",
           "**Where data goes.** Desktop R keeps data on your machine. Posit Cloud stores files on Posit’s servers (each project has up to 20 GB, and a single upload can be up to 500 MB, per its documentation): check your organization’s rules before uploading personal or confidential data. webR runs in your browser, so the Data Lab’s data never leaves your device.",
           "**webR’s limits.** webR is R compiled to WebAssembly with Emscripten, maintained by the r-wasm project. It can load many packages built for it, but not every CRAN package (some need system libraries that don’t exist in a browser), and it is slower than desktop R for heavy work. The Data Lab deliberately offers base R only. The webR project’s own online console is at webr.sh.",
           "**Other front ends.** R also has a plain console (RGui on Windows, R.app on macOS, `R` in a terminal), runs scripts without a window via `Rscript analysis.R`, and works in other editors such as VS Code (with an R extension), Positron (Posit’s newer editor for data science) and Jupyter notebooks. RStudio remains the most common choice in teaching materials, including both of this unit’s main sources.",
@@ -3716,7 +3716,7 @@ ICA.addUnit({
           "Counting: `table(d$answer)` counts each value. `sum(d$age >= 30)` counts rows that pass a test, and `mean(d$answer == \"Yes\")` gives the share (TRUE counts as 1).",
           "Groups: `tapply(d$score, d$group, mean)` gives the mean for each group. Values first, then groups, then the function.",
           "Two variables: `cor(x, y)` gives Pearson’s r; `lm(y ~ x, data = d)` fits a straight line, and its slope says how much y changes per unit of x, on average.",
-          {key:"Compare like with like (rates, not totals), and never read a correlation or slope as proof of cause."}
+          {key:"Make fair comparisons (rates, not totals), and never read a correlation or slope as proof of cause."}
         ],
         builder:[
           {
@@ -3734,7 +3734,7 @@ ICA.addUnit({
           },
           "**NA rules.** `mean`, `median`, `sd`, `sum`, `min`, `max`, `quantile` and `IQR` take `na.rm = TRUE`. `cor()` uses `use = \"complete.obs\"` instead. `table()` drops NA unless `useNA = \"ifany\"`. `aggregate()` with a formula and `lm()` drop incomplete rows automatically, which is convenient but easy to miss: report how many rows were used (`nobs(fit)`).",
           "**sd is the sample version**, dividing by n − 1 (like STDEV.S in spreadsheets). **Quartiles**: `quantile()` defaults to type 7, the same rule as Excel’s QUARTILE.INC and PERCENTILE.INC; textbooks and other programs may differ slightly (Unit 5).",
-          "**Compare like with like.** Before comparing group means, check group sizes (`table(d$g)`) and whether groups differ in how far or how long they were observed, such as distance or time. A rate (minutes per km, visits per day) is often fairer than a total, as the hill-route example in this unit shows.",
+          "**Make fair comparisons.** Before comparing group means, check group sizes (`table(d$g)`) and whether groups differ in how far or how long they were observed, such as distance or time. A rate (minutes per km, visits per day) is often fairer than a total, as the hill-route example in this unit shows.",
           "**Reading lm().** `lm(minutes ~ km, data = walks)` gives an intercept and a slope. The slope is the average change in the outcome per one-unit change in the predictor, within the range of the data. `predict(fit, data.frame(km = 5))` gives the line’s value. `abline(fit)` draws it on a scatterplot."
         ],
         pro:[
@@ -3896,7 +3896,7 @@ ICA.addUnit({
           "**Error messages from packages** follow the same pattern but often add hints (tidyverse functions explain which argument was wrong and why). Read the whole message, including lines starting with `ℹ` or `✖`.",
           "**Asking for help well.** Make a **minimal reproducible example** (a “reprex”): the smallest code and data that still show the problem, with `library()` calls and a small data frame built in the code (`dput(head(d))` prints code that recreates your data). Include the exact message and `sessionInfo()`. Often, making the example reveals the bug. Track 2, Unit 10’s {{asking-for-help}} applies to R as well.",
           "**AI assistants** can explain an error message well, but check what they suggest: they may invent functions or arguments that don’t exist, or packages that aren’t on CRAN. Run the suggestion, read the help page (`?function`), and test the result on data where you know the answer.",
-          "**The Data Lab’s help.** The lab adds plain-language explanations to common errors (including “did you mean” suggestions for misspelled names) and, when you press Check, says which test failed and why. On a computer you get R’s own message only, so learning to read it pays off."
+          "**The Data Lab’s help.** The lab adds plain-language explanations to common errors (including “did you mean” suggestions for misspelled names) and, when you press Check, says which test failed and why. On a computer you get R’s own message only, so learning to read it is worth the effort."
         ]
       },
       related:["r-objects-vectors", "data-frames-r", "reading-tracebacks", "asking-for-help", "py-errors-tracebacks"],
@@ -5039,7 +5039,7 @@ ICA.addUnit({
       q:"A café fits `lm(sales ~ temp)` on days from 14 °C to 31 °C. The intercept is −5.6. What is the best way to read it?",
       options:[
         {
-          t:"It is the line’s value at 0 °C, far outside the data, so don’t read meaning into it",
+          t:"It is the line’s value at 0 °C, far outside the data, so don’t treat it as meaningful",
           ok:true,
           why:"No day in the data was near 0 °C, and a café can’t sell fewer than zero drinks. The intercept only tells you where the line starts."
         },

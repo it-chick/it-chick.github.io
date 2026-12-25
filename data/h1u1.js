@@ -244,7 +244,7 @@ ICA.addUnit({
      "why": "Families have adults in them too, so this isn’t the main problem."
     },
     {
-     "t": "It turns a link into a promise",
+     "t": "It treats a link as a promise",
      "ok": true,
      "why": "The report didn’t show that baking causes happiness, and it says nothing about mixers."
     },
@@ -298,7 +298,7 @@ ICA.addUnit({
      "why": "The alarm protects the people who sleep there, whether the landlord asks or not."
     },
     {
-     "t": "This one protects people, so keep it. Other tips can be fitted",
+     "t": "This one protects people, so keep it. Other tips can be changed to fit",
      "ok": true,
      "why": "A smoke alarm protects people, so the first question on the chart already leads to “keep it.”"
     }
@@ -1255,7 +1255,7 @@ ICA.addUnit({
        "why": "The five parts don’t have to be equal."
       },
       {
-       "t": "“People” is large for now, and simple meals are holding her up",
+       "t": "“People” takes a lot of time for now, and simple meals are supporting her",
        "ok": true,
        "why": "This is a hard season, and the parts are helping each other."
       },
@@ -1416,7 +1416,7 @@ ICA.addUnit({
         "**Sit** to peel, fold or iron. A stool is a fine kitchen tool.",
         "**Gather first.** Bring everything to the table in one trip.",
         "**Slide, don’t lift.** Pull the heavy pot along the counter.",
-        "**Keep things where you use them.** Two cheap cloths in two rooms beat one that travels."
+        "**Keep things where you use them.** It’s better to have two cheap cloths in two rooms than one that you carry around."
        ]
       }
      ]
@@ -1429,12 +1429,12 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 250\"><defs><marker id=\"h1u1l3a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><path class=\"d-ink\" d=\"M40 16 V200 H328\" stroke-width=\"2\"/><path class=\"d-lup\" d=\"M42 192 C80 96 120 62 200 50 C250 43 290 42 324 41\" stroke-width=\"4\" fill-opacity=\"0\"/><circle class=\"d-panel\" cx=\"112\" cy=\"84\" r=\"8\" stroke-width=\"3\"/><path class=\"d-rosel\" d=\"M178 122 L124 91\" stroke-width=\"3\" marker-end=\"url(#h1u1l3a)\"/><text x=\"184\" y=\"124\" text-anchor=\"start\">one missed day:</text><text x=\"184\" y=\"142\" text-anchor=\"start\">keep going</text><text class=\"s\" x=\"50\" y=\"26\" text-anchor=\"start\">feels automatic</text><text class=\"s\" x=\"76\" y=\"186\" text-anchor=\"start\">feels like work</text><text class=\"s\" x=\"184\" y=\"222\" text-anchor=\"middle\">weeks go by</text><text class=\"s\" x=\"184\" y=\"241\" text-anchor=\"middle\">fast at first, then slower, then steady</text></svg>",
        "alt": "A curve that starts low, where the action feels like work. It climbs quickly at first, then more slowly, and then stays steady where it feels automatic. A small circle on the curve marks one missed day, and the curve continues without a drop.",
-       "cap": "The usual shape of a growing habit. The first weeks do the most."
+       "cap": "The usual shape of a growing habit. Most of the progress happens in the first weeks."
       },
-      "The curve climbs quickly at first and then levels off. For the person in the middle it took 66 days. Simple actions, like drinking water, usually settled sooner than harder ones, like exercise.",
+      "The curve climbs quickly at first and then levels off. For the person in the middle it took 66 days. Simple actions, like drinking water, usually became automatic sooner than harder ones, like exercise.",
       "And the famous 21 days? That number is often traced to a book from 1960 by a plastic surgeon. He had noticed that patients needed *at least* about three weeks to get used to a new face. That’s a very different thing from learning to do the dishes after dinner.",
       {
-       "key": "Expect weeks or months, not a magic number. One missed day changes almost nothing. Just meet the next cue."
+       "key": "Expect weeks or months, not a magic number. One missed day changes almost nothing. Just do it at the next cue."
       }
      ]
     },
@@ -1498,11 +1498,11 @@ ICA.addUnit({
         ],
         [
          "You share the job",
-         "Write down who does what, so nobody has to remember for two."
+         "Write down who does what, so one person doesn’t have to remember it all."
         ]
        ]
       },
-      "Occupational therapists have a good word for the third line: **[[life-pacing|pacing]]**. You spread activity and rest over the day, so that one busy morning doesn’t cost you the next two days. If you have a long illness, a health worker can help you find your own balance. With some conditions, pushing through can make things worse."
+      "Occupational therapists have a good word for the third line: **[[life-pacing|pacing]]**. You spread activity and rest over the day, so that one busy morning doesn’t cost you the next two days. If you have a long illness, a health worker can help you find your own balance. With some conditions, forcing yourself to keep going can make things worse."
      ]
     },
     {
@@ -1593,11 +1593,11 @@ ICA.addUnit({
         ],
         [
          "“I’ll change five things at once.”",
-         "Grow one. Add the next when it feels easy."
+         "Start with one. Add the next when it feels easy."
         ],
         [
          "“I’ll rest when it’s finished.”",
-         "Write the rest down first."
+         "Put rest in your plan first."
         ]
        ]
       },
@@ -1901,7 +1901,7 @@ ICA.addUnit({
      "The neighbors weren’t very interested in the food"
     ],
     "answer": 2,
-    "reveal": "**The neighbors weren’t very interested.** They came from many countries, and each had tastes of their own. One woman said that she liked to eat “what she’d ruther”, which means what she’d rather have. The kitchen had good answers. It had forgotten to ask the question."
+    "reveal": "**The neighbors weren’t very interested.** They came from many countries, and each had tastes of their own. One woman said that she liked to eat “what she’d ruther”, which means what she’d rather have. The kitchen had good answers. But it had forgotten to ask people what they wanted."
    },
    "learn": [
     {
@@ -1997,9 +1997,9 @@ ICA.addUnit({
       },
       "For example: “Never mix bleach with other cleaning products.” That isn’t a matter of style. Some mixtures make a poisonous gas, in every kitchen on earth. The same goes for “keep medicine away from small children”, and for a promise in your rental agreement.",
       {
-       "tip": "Not sure which kind of rule you have? Ask what could happen if nobody followed it. If the answer is “someone could get hurt”, keep it and check the details with an official source. If it’s “an aunt might not like it”, you have some room."
+       "tip": "Not sure which kind of rule you have? Ask what could happen if nobody followed it. If the answer is “someone could get hurt”, keep it and check the details with an official source. If it’s “an aunt might not like it”, you have some room to change it."
       },
-      "Rules of faith are a different matter again. For many people they belong to the first group, because they hold up everything else. Only you can say where yours belong."
+      "Rules of faith are a different matter again. For many people they belong to the first group, because everything else depends on them. Only you can say where yours belong."
      ]
     },
     {
@@ -2030,8 +2030,8 @@ ICA.addUnit({
         ]
        ]
       },
-      "Even the week itself changes. In Egypt and Saudi Arabia, the weekend is Friday and Saturday. In 2022, the United Arab Emirates moved its official weekend to Saturday and Sunday. So “a slow Sunday” is somebody else’s busy Sunday.",
-      "None of these is the right pause. They’re invitations. Which one is closest to yours?"
+      "Even the week itself changes. In Egypt and Saudi Arabia, the weekend is Friday and Saturday. In 2022, the United Arab Emirates moved its official weekend to Saturday and Sunday. So one person’s slow Sunday is another person’s busy workday.",
+      "None of these is the right pause. Think of them as ideas to try. Which one is closest to yours?"
      ]
     },
     {
@@ -2181,10 +2181,10 @@ ICA.addUnit({
      "id": "h1u1-l4-x2",
      "after": 3,
      "type": "sort",
-     "q": "Use the first question of the chart. Which rules should stay as they are, and which can be fitted to the person?",
+     "q": "Use the first question of the chart. Which rules should stay as they are, and which can be changed to fit the person?",
      "buckets": [
       "Keep it",
-      "Can be fitted"
+      "Can be changed"
      ],
      "items": [
       {
@@ -2461,7 +2461,7 @@ ICA.addUnit({
         "**H for home jobs.** Cooking, washing, shopping, forms."
        ]
       },
-      "Is a box really two things? Write both letters. Is a box a mystery? Put a question mark. Question marks are useful, because they show where a day slips away."
+      "Is a box really two things? Write both letters. Is a box a mystery? Put a question mark. Question marks are useful, because they show where your time disappears."
      ]
     },
     {
@@ -2506,7 +2506,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "What if you find no R at all? Then you don’t need a better routine. You need less to do, or more hands. Circle one box that could be shared, dropped, paid for or asked for. If nothing can move, that’s worth telling somebody: a relative, a friend, a manager, a social worker."
+      "What if you find no R at all? Then you don’t need a better routine. You need less to do, or more help. Circle one box that could be shared, dropped, paid for or asked for. If nothing can move, that’s worth telling somebody: a relative, a friend, a manager, a social worker."
      ]
     },
     {
@@ -2566,7 +2566,7 @@ ICA.addUnit({
         ],
         [
          "Before and after it",
-         "Rest. Write it in, because it holds up the rest of the day."
+         "Rest. Write it in, because it supports you for the rest of the day."
         ],
         [
          "The remaining hours",
@@ -2636,7 +2636,7 @@ ICA.addUnit({
          "Choose the smallest thing that repeats."
         ],
         [
-         "You make the change alone for everyone",
+         "You change things for everyone without asking",
          "Ask the people who share the box."
         ]
        ]
@@ -2652,7 +2652,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Draw the week you have. Find one spot that pinches. Change one small thing, and look back in two weeks."
+       "key": "Draw the week you have. Find one crowded spot. Change one small thing, and look back in two weeks."
       },
       "The steps are also in {{life-week-map}}. And if your drink has gone cold, make a fresh one. You’ve just drawn a whole week.",
       {
@@ -2852,7 +2852,7 @@ ICA.addUnit({
      "type": "explain",
      "q": "Describe one crowded spot in a week: yours, or the one in the model map. Then suggest one small change, with an anchor and a tiny version.",
      "size": "3–5 sentences",
-     "model": "In the model map, Thursday is crowded, because the pickup and the evening are both care. The change could be a trade: the sister cooks on Thursdays. The anchor is the school gate: “When I’ve picked him up, I’ll send her a message.” In the tiny version, they eat bread, eggs and tomatoes together and nobody cooks much.",
+     "model": "In the model map, Thursday is crowded, because the pickup and the evening are both filled with care. The change could be a trade: the sister cooks on Thursdays. The anchor is the school gate: “When I’ve picked him up, I’ll send her a message.” In the tiny version, they eat bread, eggs and tomatoes together and nobody cooks much.",
      "points": [
       "Points to one clear spot in the week",
       "Suggests a single small change",
@@ -3459,7 +3459,7 @@ ICA.addUnit({
    "id": "h1u1-q23",
    "lesson": "h1u1-l4",
    "level": 3,
-   "q": "A blog says: “Successful people make their bed at once.” A man with asthma has read that bedding should air out first. What fits this lesson best?",
+   "q": "A blog says: “Successful people make their bed right away.” A man with asthma has read that bedding should air out first. What fits this lesson best?",
    "options": [
     {
      "t": "He should follow the blog, because success comes first",
@@ -3941,11 +3941,11 @@ ICA.addUnit({
     "builder": [
      "**Four questions.** Where is it crowded? Where’s the rest? What comes back again and again? Who else could do it?",
      "**Rows by event.** If your hours change, use “after I wake up, before work, work, after work”.",
-     "**Low-energy weeks.** Draw only your best hour, the rest around it, and the help that’s coming.",
+     "**Low-energy weeks.** Draw only your best hour, the time to rest before and after it, and the help that’s coming.",
      "**Small times add up.** Ten minutes saved, six days a week, is about 52 hours in a year."
     ],
     "pro": [
-     "**Compare maps.** In a shared home, two maps side by side show who carries the evenings. Talk about boxes, not about character.",
+     "**Compare maps.** In a shared home, two maps side by side show who does most of the work in the evenings. Talk about boxes, not about what kind of person someone is.",
      "**From map to diary.** A map gives the big shape. For more detail, keep a time diary for a day or two: short time steps, the main activity, and what else you were doing. National time-use surveys work like this.",
      "**Privacy.** A map shows when a home is empty. Leave out names, addresses and those hours if you share it."
     ]

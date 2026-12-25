@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 3,
  "title": "Finding Work",
  "icon": "🔧",
- "blurb": "Find work across a border, check who is allowed to hire you, make your training count, and read an offer with calm eyes before you say yes.",
+ "blurb": "Find work across a border, check who is allowed to hire you, make your training count, and read an offer calmly before you say yes.",
  "goals": [
   "Find jobs abroad and check whether an employer may hire from another country",
   "Find out whether your profession is regulated, and who decides about your training",
@@ -348,7 +348,7 @@ ICA.addUnit({
      "Both the same, because the permit is only the cook’s business"
     ],
     "answer": 1,
-    "reveal": "**Restaurant 2.** In many countries, the employer needs an official yes too, before it can hire someone from abroad. Restaurant 1 may be a lovely place to work. But without that yes, its higher wage is only a number for now. The cook can still write and ask: “Do you plan to apply for approval?”"
+    "reveal": "**Restaurant 2.** In many countries, the employer needs an official yes too, before it can hire someone from abroad. Restaurant 1 may be a lovely place to work. But without that yes, the higher wage doesn’t help the cook yet. The cook can still write and ask: “Do you plan to apply for approval?”"
    },
    "learn": [
     {
@@ -393,7 +393,7 @@ ICA.addUnit({
         ],
         [
          "**People you know there**",
-         "What a workplace is like on a rainy Tuesday",
+         "What a workplace is like on an ordinary day",
          "One person’s luck isn’t a rule. See {{migration-networks}}"
         ],
         [
@@ -454,7 +454,7 @@ ICA.addUnit({
         "**Write down the date** and what you found."
        ]
       },
-      "Step 5 is the strong one. Anyone can copy a real company’s name into a false ad. The real company will usually be glad that you asked.",
+      "Step 5 is the best test. Anyone can copy a real company’s name into a false ad. The real company will usually be glad that you asked.",
       {
        "tip": "Can’t find a list? Write to the immigration office or the country’s embassy: “Does an employer need approval to hire me for this job? Where can I check it?” Their answer in writing is worth more than ten forum posts."
       }
@@ -500,7 +500,7 @@ ICA.addUnit({
      "body": [
       "The online worker has a client in country A and dreams of three months by the sea in country B. No local boss, no local job. So no permission needed?",
       "Often that’s wrong. Many rules look at **where you are** while you work, and some look at who pays you. Canada, for example, has written its answer down. In guidance dated May 2026, a visitor may work online there for a foreign employer, or for clients outside Canada, for up to six months at a time. The person must show that the income comes from outside the country. For a Canadian employer, a work permit is needed before the work starts, with some exceptions.",
-      "That yes is Canada’s yes. Another country may want a special permit, or may not allow it at all. Three questions for the official page:",
+      "That permission is only for Canada. Another country may want a special permit, or may not allow it at all. Three questions for the official page:",
       {
        "list": [
         "May I work **online** with this permit, and not only visit?",
@@ -645,7 +645,7 @@ ICA.addUnit({
     {
      "after": 3,
      "type": "order",
-     "q": "Put the check of an employer in a sensible order.",
+     "q": "Put the steps for checking an employer in a sensible order.",
      "items": [
       {
        "t": "Copy the employer’s exact name from the ad",
@@ -873,7 +873,7 @@ ICA.addUnit({
       {
        "lead": "The nurse can find a vein in bad light, calm a frightened father, and read a chart in seconds. None of that changes at a border."
       },
-      "What changes is the paper. A new country doesn’t know the school, the grades or the exam. So it asks two questions:",
+      "The problem is the papers. A new country doesn’t know the school, the grades or the exam. So it asks two questions:",
       {
        "ol": [
         "**May anyone do this job, or only people with official permission?**",
@@ -996,7 +996,7 @@ ICA.addUnit({
        ]
       },
       "A “partly” often has a simple cause. The papers show 200 hours of practice, but they don’t say on which ward. A letter from the school may solve it. Send work certificates too, if the office accepts them.",
-      "In the meantime, a related job can keep your hands and your language warm. A nurse might work as a care assistant. Check that your permit allows that job. Don’t use the protected title until the regulator says yes, even if a manager calls you “our new nurse”."
+      "In the meantime, a related job can help you keep practicing your skills and your language. A nurse might work as a care assistant. Check that your permit allows that job. Don’t use the protected title until the regulator says yes, even if a manager calls you “our new nurse”."
      ]
     },
     {
@@ -1469,24 +1469,24 @@ ICA.addUnit({
       "How do you find out? Use three sources, and compare them:",
       {
        "ol": [
-        "**The ad itself.** It wins against every general tip.",
+        "**The ad itself.** It’s more important than any general tip.",
         "**A public employment service** in that country. Many publish examples.",
         "**Two recent résumés** from people in your field there, if someone will show you theirs."
        ]
       },
       "For Europe, there’s a free tool from the European Union called **Europass**. You fill in a profile once, and then you choose what goes into each CV. It works in 31 languages. Its tips say: newest first, and fit each CV to the job. An employer may still prefer another form, so read the ad.",
       {
-       "key": "The ad beats the custom. The custom beats your habit."
+       "key": "Follow the ad first, then the local custom, and your own habit last."
       }
      ]
     },
     {
      "h": "Translate the job, not only the title",
      "body": [
-      "Titles travel badly. “Second chef” can mean the person who runs the kitchen on Tuesdays, or the person who peels. So put a small explanation next to the title.",
+      "Job titles often don’t mean the same thing in another country. “Second chef” can mean the person who runs the kitchen on Tuesdays, or the person who peels. So put a small explanation next to the title.",
       {
        "ex": "BEFORE\nSecond chef, Harbor Kitchen\nResponsible for various tasks\n\nAFTER\nSecond chef, Harbor Kitchen (fish restaurant, 60 seats)\n• Cooked fish and sauces for about 90 guests an evening\n• Led two cooks when the head chef was away\n• Ordered fish every day and checked its quality",
-       "label": "Example: the same job, now visible"
+       "label": "Example: the same job, now clear"
       },
       "Do the same with other local things:",
       {
@@ -1729,8 +1729,8 @@ ICA.addUnit({
     {
      "after": 4,
      "type": "spot",
-     "q": "The cook wants to send this first email. Tap what should come out.",
-     "ask": "should come out",
+     "q": "The cook wants to send this first email. Tap what should be removed.",
+     "ask": "should be removed",
      "parts": [
       {
        "t": "I’ve cooked for up to 90 guests an evening.",
@@ -1831,7 +1831,7 @@ ICA.addUnit({
       "write": "Where and when… · Kind of place… · I did… · Result… · Could be confirmed by…"
      },
      {
-      "t": "Make one line travel",
+      "t": "Make one line clear abroad",
       "how": [
        "Choose a title, a grade or a course that a stranger wouldn’t understand.",
        "Rewrite it for a reader in another country.",
@@ -1897,7 +1897,7 @@ ICA.addUnit({
        "alt": "Two drawings. Fair: the employer pays the agency’s fee and pays the worker a full wage; the agency gives the worker a job match. Unfair: the worker pays a fee or deposit to the agency and starts with debt on day one, which makes it harder to say no or leave.",
        "cap": "Follow the money. In fair recruitment, no arrow of money leaves the worker."
       },
-      "This is more than politeness. A worker who starts with a debt can’t easily leave a bad job. The migration lesson “Migrant workers: rights on paper and in practice” shows how many months such a debt can eat."
+      "This is more than politeness. A worker who starts with a debt can’t easily leave a bad job. The migration lesson “Migrant workers: rights on paper and in practice” shows how many months of pay such a debt can take."
      ]
     },
     {
@@ -1970,7 +1970,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "So the honest sentence is: **fair means zero, and the law may allow a little.** Look at the rule in both countries, because the one at home may protect you as well. Check again before you act.",
+      "So the honest sentence is: **fair means the worker pays nothing, but the law may allow a small fee.** Look at the rule in both countries, because the one at home may protect you as well. Check again before you act.",
       {
        "key": "Before you pay any fee, look for three things: an official page that allows it, a clear price in writing, and a receipt. If one of the three is missing, stop."
       }
@@ -2000,7 +2000,7 @@ ICA.addUnit({
     {
      "h": "When the contract changes on the way",
      "body": [
-      "There’s one trick that comes after the yes. You sign a good contract at home. At the airport or on the first day, someone brings another paper: “Just a formality.” The wage is lower, the hours are longer, and the language isn’t yours. This is called **[[abroad-contract-substitution|contract substitution]]**, and the ILO describes it as a form of deception.",
+      "There’s one trick that comes after you say yes. You sign a good contract at home. At the airport or on the first day, someone brings another paper: “Just a formality.” The wage is lower, the hours are longer, and the language isn’t yours. This is called **[[abroad-contract-substitution|contract substitution]]**, and the ILO describes it as a form of deception.",
       {
        "list": [
         "Before you travel, send a photo of the signed contract to someone you trust.",
@@ -2051,7 +2051,7 @@ ICA.addUnit({
      "body": [
       {
        "ol": [
-        "All three: the clinic, the uniform and the flight. “No agency fee” is true only as a phrase.",
+        "All three: the clinic, the uniform and the flight. The words “No agency fee” hide the other costs.",
         "180 + 60 + 700 = **940**.",
         "“Your passport stays safely in our office” and “Please answer today”.",
         "A model: *“Thank you. Please send me your license number and the contract, and confirm that the hotel pays all costs. I keep my own passport. I’ll answer when I’ve read everything.”*"
@@ -2433,7 +2433,7 @@ ICA.addUnit({
        "alt": "A practice offer for a cook with notes. Pay 2,400 units a month: before or after tax? Hours 48 a week over six days: are extra hours paid? Room shared, 500 a month from the pay: how many people, may I live elsewhere? Meals 120 a month from the pay: clear, can I say no? Permit: the hotel applies and pays: good, is it in the contract? Contract 12 months. Missing: sick days, holidays, notice, flight.",
        "cap": "Gold marks are questions. Green marks are good news to confirm."
       },
-      "It’s a normal offer: some lines are clear, some are thin, and four are missing. Nothing here is a reason to run. It’s a reason to write back."
+      "It’s a normal offer: some lines are clear, some say too little, and four are missing. Nothing here is a reason to run. It’s a reason to write back."
      ]
     },
     {
@@ -2480,7 +2480,7 @@ ICA.addUnit({
        "label": "Offer 2, by the hour",
        "mono": true
       },
-      "Offer 1 leaves 100 units more each month. Offer 2 gives back 35 hours, and that’s most of a working week. Which one is better? That depends on the person. The cook has a partner and a seven-year-old, and a shared room for one won’t hold them. Now it’s a real decision, with real numbers."
+      "Offer 1 leaves 100 units more each month. Offer 2 gives you 35 more free hours, and that’s most of a working week. Which one is better? That depends on the person. The cook has a partner and a seven-year-old, and a shared room for one won’t be enough for them. Now it’s a real decision, with real numbers."
      ]
     },
     {
@@ -2516,7 +2516,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "So the same 1,000 dollars stretches very differently. A capital, or your own special needs, can still change the result. One more thing is easy to forget:",
+      "So the same 1,000 dollars buys very different amounts. A capital, or your own special needs, can still change the result. One more thing is easy to forget:",
       {
        "key": "Money that you spend there follows the local prices. Money that you send home follows the exchange rate."
       },
@@ -2904,7 +2904,7 @@ ICA.addUnit({
     "Put a job offer through a ten-point check",
     "Tell an untidy offer from a dangerous one",
     "Write a short answer to each kind of offer",
-    "Keep a blank check for yourself or a friend"
+    "Keep a blank checklist for yourself or a friend"
    ],
    "hook": {
     "q": "Three offers are on the table. One is full of spelling mistakes. One pays much more than the others. One asks for 300 by Friday “to hold the visa”. Which fact alone is the best reason to stop?",
@@ -2921,7 +2921,7 @@ ICA.addUnit({
      "h": "What you’ll make",
      "body": [
       {
-       "lead": "Paper, a pencil, something warm to drink. By the end, you’ll have a one-page check that works for any offer from abroad."
+       "lead": "Paper, a pencil, something warm to drink. By the end, you’ll have a one-page checklist that works for any offer from abroad."
       },
       "It brings together this whole unit: the two doors, the training, the fees and the ten lines. You’ll watch one offer go through it. Then it’s your turn with three more."
      ]
@@ -3178,16 +3178,16 @@ ICA.addUnit({
       {
        "h": "When it’s a friend’s offer"
       },
-      "Your friend is packing for offer B. “That’s a scam!” may close the door. Try: “I’m happy for you. May I run it through my ten points with you? If it’s good, it will still be good on Monday.”"
+      "Your friend is packing for offer B. “That’s a scam!” may make your friend stop listening. Try: “I’m happy for you. May I run it through my ten points with you? If it’s good, it will still be good on Monday.”"
      ]
     },
     {
-     "h": "Your blank check",
+     "h": "Your blank checklist",
      "body": [
       "Copy this into a notebook or a notes app.",
       {
        "ex": "OFFER FROM: ____________  DATE: ________\n 1 Exact name and address      yes / ask / stop\n 2 Allowed to hire from abroad yes / ask / stop\n 3 Confirmed by the employer   yes / ask / stop\n 4 Training: job and permit    yes / ask / stop\n 5 No fee, now or later        yes / ask / stop\n 6 Pay, before or after tax    yes / ask / stop\n 7 Hours, days off, extra      yes / ask / stop\n 8 Housing: where, price, who  yes / ask / stop\n 9 Work permit, my passport    yes / ask / stop\n10 Time to read and ask        yes / ask / stop\nMY NEXT STEP: ____________",
-       "label": "Blank check",
+       "label": "Blank checklist",
        "mono": true
       },
       {
@@ -3446,7 +3446,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "One real check makes the ten points stick.",
+    "intro": "Checking one real ad helps you remember the ten points.",
     "tasks": [
      {
       "t": "Check one real ad",
@@ -3458,15 +3458,15 @@ ICA.addUnit({
       "write": "Yes: … · Ask: … · Stop: … · My next step would be…"
      },
      {
-      "t": "Give the check away",
+      "t": "Give the checklist away",
       "how": [
-       "Copy the blank check for someone who’s looking for work, or for a community board.",
+       "Copy the blank checklist for someone who’s looking for work, or for a community board.",
        "Explain the difference between “ask” and “stop” in your own words."
       ],
       "write": "“Ask” means… · “Stop” means…"
      }
     ],
-    "proof": "One offer with ten marks, or a copy of the check in someone else’s hands."
+    "proof": "One offer with ten marks, or a copy of the checklist in someone else’s hands."
    },
    "sources": [
     {
@@ -4564,7 +4564,7 @@ ICA.addUnit({
      "Keep one full, private list of your jobs, training, dates and results. That’s your [[abroad-master-history|master work history]]. For each job, choose what fits and make a short résumé.",
      "Customs differ. In some countries a photo is normal. In the United States, the office against job discrimination says that employers shouldn’t ask for one.",
      {
-      "key": "The ad beats the custom. The custom beats your habit."
+      "key": "Follow the ad first, then the local custom, and your own habit last."
      }
     ],
     "builder": [

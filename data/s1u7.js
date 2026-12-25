@@ -367,13 +367,13 @@ ICA.addUnit({
       },
       "A list like this is a good sign. It belongs to someone who’s still curious. But each item asks for time, and there may be twenty tired minutes tonight. If five wishes share them, each one gets four minutes.",
       "You can’t compare the items by asking, “Is it good to learn this?” The answer is always yes. A more useful question is, “**Is it good to learn this now?**”",
-      "Now is a small word that does a lot of work. It leaves every wish alive. It only asks which one goes first."
+      "Now is a small but important word. It leaves every wish alive. It only asks which one goes first."
      ]
     },
     {
      "h": "Three questions for one wish",
      "body": [
-      "Take one wish from your own list and hold it up to these three questions.",
+      "Take one wish from your own list and ask these three questions about it.",
       {
        "table": [
         [
@@ -398,14 +398,14 @@ ICA.addUnit({
         ]
        ]
       },
-      "The second question is often the most helpful. “Know Italian” has no picture in it. “Ask my husband’s grandmother about her village, and follow most of the answer” has a kitchen, a voice and a cup of coffee.",
+      "The second question is often the most helpful. “Know Italian” doesn’t give you a picture. “Ask my husband’s grandmother about her village, and follow most of the answer” lets you picture a kitchen, a voice and a cup of coffee.",
       "“Because I’d enjoy it” is a full answer to the first question. You don’t owe anybody a career reason for the guitar."
      ]
     },
     {
      "h": "From a big wish to a first piece",
      "body": [
-      "Big wishes are fine as directions. They’re hard to start on a Tuesday. So cut off one piece that you could finish in a few weeks, and that would be useful even if you stopped there.",
+      "Big wishes are fine as directions. They’re hard to start on an ordinary Tuesday. So cut off one piece that you could finish in a few weeks, and that would be useful even if you stopped there.",
       {
        "table": [
         [
@@ -435,7 +435,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Look at the verbs: *greet, tell, sew, change*. You can see or hear each one. Words such as *know*, *understand* and *get better at* can hide in the fog for years. When you meet one, ask, “What would somebody see me do?”"
+      "Look at the verbs: *greet, tell, sew, change*. You can see or hear each one. Words such as *know*, *understand* and *get better at* can stay unclear for years. When you meet one, ask, “What would somebody see me do?”"
      ]
     },
     {
@@ -449,7 +449,7 @@ ICA.addUnit({
        "cap": "Two questions sort a wish. Nothing is thrown away."
       },
       "Next to each parked wish, write what would bring it back: “when the baby sleeps through the night”, “when I’ve paid for the fridge”, “in May”. Then your mind can stop holding it.",
-      "May you have a second, small thing? Of course. If one is hard and one is light, they can be good company: grammar on weekdays, a song on Sunday. Try not to run two hard ones side by side at first."
+      "May you have a second, small thing? Of course. If one is hard and one is light, they can go well together: grammar on weekdays, a song on Sunday. Try not to run two hard ones side by side at first."
      ]
     },
     {
@@ -461,7 +461,7 @@ ICA.addUnit({
        "list": [
         "**The order.** What do you need first: the part that’s due soonest, or the part that makes the rest easier?",
         "**The level.** Is “good enough to pass” enough for this one? For some subjects it is. For a safety task, aim higher, and ask to be checked.",
-        "**One thread of your own.** Connect it to something you care about. Read the grammar examples from a football report, or practice percentages with your own shopping."
+        "**A link of your own.** Connect it to something you care about. Read the grammar examples from a football report, or practice percentages with your own shopping."
        ]
       },
       "If something is urgent and concerns health, law or money, don’t plan to learn it all alone. Learn enough to ask good questions, and ask someone qualified."
@@ -524,7 +524,7 @@ ICA.addUnit({
     {
      "h": "Keep it, change it or let it go",
      "body": [
-      "A choice isn’t a promise for life. Put a date on it, perhaps in four weeks. On that day, ask what you’ve learned about the thing *and* about the fit.",
+      "A choice isn’t a promise for life. Put a date on it, perhaps in four weeks. On that day, ask what you’ve learned about the thing *and* about whether it suits you.",
       {
        "table": [
         [
@@ -864,7 +864,7 @@ ICA.addUnit({
        "lead": "**From an earlier lesson:** before you read on, look away and say your main thing, and the first piece you’d cut from it. (Lesson 1, *Choosing what to learn, and what to leave for later*.)"
       },
       "You need that first piece now, because “a good course” doesn’t exist by itself. A course is good **for** something. A wonderful book on the history of bread won’t help much if your dough is sticky and the guests arrive at seven.",
-      "So write one line at the top of a page: *I’m looking for something that helps me to ___.* Every book, teacher and video has to answer to that line."
+      "So write one line at the top of a page: *I’m looking for something that helps me to ___.* Every book, teacher and video has to match that line."
      ]
     },
     {
@@ -993,7 +993,7 @@ ICA.addUnit({
        ]
       },
       "Number 6 can save the most money. A certificate can look official and mean nothing to the office that you need. If a school offers diplomas, look for it on the list of your country’s education ministry or official quality body. A missing name isn’t proof of a bad school, but find out why before you pay. For work abroad, ask the authority in *that* country.",
-      "Then compare the price with the free choice. What exactly are you adding? “Someone corrects my letters every week” is a clear reason. “It looks more serious” is an expensive one."
+      "Then compare the price with the free choice. What exactly are you adding? “Someone corrects my letters every week” is a clear reason. “It looks more serious” is a weak reason that can cost a lot."
      ]
     },
     {
@@ -1091,7 +1091,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "A and C make a good pair: videos at home, hands and feedback on the weekend. Each offer had to answer to one line: *I want to do simple repairs in a shop.*",
+      "A and C make a good pair: videos at home, hands and feedback on the weekend. Each offer had to match one line: *I want to do simple repairs in a shop.*",
       {
        "h": "Common mistakes"
       },
@@ -1421,7 +1421,7 @@ ICA.addUnit({
       {
        "lead": "**From an earlier lesson:** in Lesson 2, you tested a source with five questions. Two of them mattered most for learning. Which two? Answer first. You’ll find them again in this lesson."
       },
-      "A course sounds like a big thing, with a building and a bell. Take those away, and four parts are left: somewhere to arrive, an order, something to learn from, and a way to know how it’s going.",
+      "A course sounds like a big thing, with a building and a bell. Take those away, and four parts are left: a place to get to, an order, something to learn from, and a way to know how it’s going.",
       "You can write those on one page. A **[[study-own-course|self-made course]]** can be three weeks long. It can be made of a library book, a cousin and a bag of old zippers.",
       "It also has a large advantage. It can start exactly where you are, and leave out everything that you don’t need."
      ]
@@ -1446,7 +1446,7 @@ ICA.addUnit({
       {
        "table": [
         [
-         "Too foggy",
+         "Too unclear",
          "A finish line"
         ],
         [
@@ -1591,7 +1591,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Look at the checks. They have a color, a taste and a time. None of them says “read about soup”.",
+      "Look at the checks. They mention a color, a taste and a time. None of them says “read about soup”.",
       "Now yours. Could a friend tell whether you’ve reached the finish line? Does every step have a check? Does every material have a step? If something is missing, you’ve just found it early, and cheaply."
      ]
     },
@@ -1638,7 +1638,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Finish line, checks, steps, materials. Choose the book last, and change the plan when a real week asks for it."
+       "key": "Finish line, checks, steps, materials. Choose the book last, and change the plan when your real week needs it."
       },
       "There’s a short version in {{study-own-course}}.",
       {
@@ -1895,7 +1895,7 @@ ICA.addUnit({
      "It’s usually about the same"
     ],
     "answer": 1,
-    "reveal": "**The three who worked alone.** Many studies have found this. One likely reason: while you listen to someone else’s memory, you lose the thread of your own. But the same research has a friendly side too, and you’ll meet it in a moment. It gives us a very good shape for a study meeting."
+    "reveal": "**The three who worked alone.** Many studies have found this. One likely reason: while you listen to someone else’s memory, you lose track of your own. But the same research has a friendly side too, and you’ll meet it in a moment. It gives us a very good plan for a study meeting."
    },
    "learn": [
     {
@@ -1919,14 +1919,14 @@ ICA.addUnit({
       },
       "In part 2, compare your papers. Where they agree, move on. Where they don’t, let each person explain, and then look it up. The book decides, and not the loudest voice.",
       "Good questions for part 2 are short: “How do you know?” “What would happen if…?” “Can you show me with an example?”",
-      "In part 3, everybody answers a few questions without help. Then say one sentence each: “Before next time, I’ll ___.” Go home, or put the kettle on.",
+      "In part 3, everybody answers a few questions without help. Then say one sentence each: “Before next time, I’ll ___.” Go home, or make some tea.",
       "This works for skills too. Each person in a sewing circle tries the buttonhole, then you compare, then each one makes another."
      ]
     },
     {
      "h": "What kind of company do you need?",
      "body": [
-      "Company comes in many forms. Studying alone is a fine choice as well. Some people need quiet, and some have had enough people by evening.",
+      "Company comes in many forms. Studying alone is a fine choice as well. Some people need quiet, and some are tired of people by evening.",
       {
        "table": [
         [
@@ -1978,13 +1978,13 @@ ICA.addUnit({
        "label": "An invitation"
       },
       "Did you find the four things? **What** you’ll work on, **when and where**, **what each person brings**, and **when it ends**. “Four times” is a kind detail. It’s easy to say yes to, and after four meetings you can both choose again.",
-      "Give people a job for the day: one starts with the questions, one looks things up, and one watches the time. Change the jobs every time. The quiet person gets a way in, and the fast one gets practice in waiting."
+      "Give people a job for the day: one starts with the questions, one looks things up, and one watches the time. Change the jobs every time. The quiet person gets a chance to join in, and the fast one gets practice in waiting."
      ]
     },
     {
      "h": "Asking for help",
      "body": [
-      "Being stuck is a normal part of learning. Give it a fair try first. Then ask, before a small knot becomes a big one.",
+      "Being stuck is a normal part of learning. Give it a fair try first. Then ask, before a small problem becomes a big one.",
       "We often guess wrong about how others will feel. In a set of studies published in 2022, people who needed help thought that others would be less willing than they really were. The helpers also felt better about it, and less bothered, than the askers expected. All the people in these studies were adults in the United States. Customs differ, and a big or repeated favor may be another matter.",
       "A clear request has four parts:",
       {
@@ -2109,7 +2109,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**At work:** give people a quiet moment to write ideas down before a meeting begins to talk.",
+        "**At work:** give people a quiet moment to write ideas down before the talking starts at a meeting.",
         "**In a class:** try the exercise before you turn to your neighbor.",
         "**At home:** “Show me how you’d do it” helps a child more than doing it for them."
        ]
@@ -2322,7 +2322,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Try one bit of company this week, in whatever form suits you.",
+    "intro": "Try studying with someone this week, in whatever way suits you.",
     "tasks": [
      {
       "t": "Do one “alone, together, alone” round",
@@ -2442,7 +2442,7 @@ ICA.addUnit({
     {
      "h": "Requests that leave the thinking to you",
      "body": [
-      "Small requests keep you busy. Large ones keep the tool busy.",
+      "With small requests, you do the work. With large ones, the tool does it.",
       {
        "table": [
         [
@@ -2914,7 +2914,7 @@ ICA.addUnit({
     {
      "h": "Plan backward from the date",
      "body": [
-      "Start at the test, and walk back to today. Here’s a plan for four weeks. With two weeks, or ten, stretch or squeeze it.",
+      "Start at the test, and walk back to today. Here’s a plan for four weeks. With two weeks, or ten, make it longer or shorter.",
       {
        "fig": "<svg viewBox=\"0 0 340 276\"><path class=\"d-ink\" d=\"M42 30 V240\" stroke-width=\"2\"/><circle class=\"d-panel\" cx=\"42\" cy=\"31\" r=\"17\" stroke-width=\"2\"/><text x=\"42\" y=\"36\" text-anchor=\"middle\">4</text><circle class=\"d-panel\" cx=\"42\" cy=\"87\" r=\"17\" stroke-width=\"2\"/><text x=\"42\" y=\"92\" text-anchor=\"middle\">3</text><circle class=\"d-panel\" cx=\"42\" cy=\"143\" r=\"17\" stroke-width=\"2\"/><text x=\"42\" y=\"148\" text-anchor=\"middle\">2</text><circle class=\"d-panel\" cx=\"42\" cy=\"199\" r=\"17\" stroke-width=\"2\"/><text x=\"42\" y=\"204\" text-anchor=\"middle\">1</text><circle class=\"d-rose\" cx=\"42\" cy=\"251\" r=\"17\" stroke-width=\"3\"/><text x=\"42\" y=\"256\" text-anchor=\"middle\">0</text><rect class=\"d-gold\" x=\"86\" y=\"8\" width=\"246\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"209\" y=\"28\" text-anchor=\"middle\">First practice test</text><text class=\"s\" x=\"209\" y=\"46\" text-anchor=\"middle\">no clock, mark the gaps</text><rect class=\"d-lup\" x=\"86\" y=\"64\" width=\"246\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"209\" y=\"84\" text-anchor=\"middle\">Work on the gaps</text><text class=\"s\" x=\"209\" y=\"102\" text-anchor=\"middle\">short sessions, mixed topics</text><rect class=\"d-gold\" x=\"86\" y=\"120\" width=\"246\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"209\" y=\"140\" text-anchor=\"middle\">Second practice test</text><text class=\"s\" x=\"209\" y=\"158\" text-anchor=\"middle\">closer to the real thing</text><rect class=\"d-sage\" x=\"86\" y=\"176\" width=\"246\" height=\"46\" rx=\"9\" stroke-width=\"2\"/><text x=\"209\" y=\"196\" text-anchor=\"middle\">Last gaps, then lighter days</text><text class=\"s\" x=\"209\" y=\"214\" text-anchor=\"middle\">pack your things, sleep</text><rect class=\"d-rose\" x=\"86\" y=\"232\" width=\"246\" height=\"38\" rx=\"9\" stroke-width=\"2\"/><text x=\"209\" y=\"256\" text-anchor=\"middle\">The test</text></svg>",
        "alt": "A timeline counting down the weeks before a test. Four weeks before: first practice test, no clock, mark the gaps. Three weeks: work on the gaps, short sessions, mixed topics. Two weeks: second practice test, closer to the real thing. One week: last gaps, then lighter days, pack your things and sleep. Zero: the test.",
@@ -3051,7 +3051,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "In your own plan, is the first practice test really early? Is there something to do *between* the two tests? That’s where the first test pays off."
+      "In your own plan, is the first practice test really early? Is there something to do *between* the two tests? That’s where the first test really helps."
      ]
     },
     {
@@ -3098,7 +3098,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Test yourself early, sort the misses, come closer to the real thing, and treat the result as news."
+       "key": "Test yourself early, sort the misses, come closer to the real thing, and treat the result as information."
       },
       {
        "h": "Key terms"
@@ -3373,7 +3373,7 @@ ICA.addUnit({
      "Neither, because illness ruins any plan"
     ],
     "answer": 1,
-    "reveal": "**The one with 11.** It has room. A missed session can move to an empty day, or shrink to a tiny one. In the other plan, every missed day pushes the next. We can’t say who will learn more, since that depends on what they do. But a plan needs some space, because a life will walk through it."
+    "reveal": "**The one with 11.** It has room. A missed session can move to an empty day, or shrink to a tiny one. In the other plan, every missed day pushes the next. We can’t say who will learn more, since that depends on what they do. But a plan needs some space, because life will get in the way."
    },
    "learn": [
     {
@@ -3392,7 +3392,7 @@ ICA.addUnit({
         [
          "One main thing",
          "Lesson 1",
-         "Something to say no with"
+         "A reason to say no to other things"
         ],
         [
          "A tested source",
@@ -3402,7 +3402,7 @@ ICA.addUnit({
         [
          "Finish line, steps, checks",
          "Lesson 3",
-         "A direction, and a way to see it"
+         "A direction, and a way to see your progress"
         ],
         [
          "Another person, or your own voice",
@@ -3417,7 +3417,7 @@ ICA.addUnit({
         [
          "An early test",
          "Lesson 6",
-         "News, while there’s still time"
+         "Information, while there’s still time"
         ]
        ]
       },
@@ -3477,7 +3477,7 @@ ICA.addUnit({
       },
       "Read it from left to right. In weeks 1, 2 and 4, there’s a gap between the work and the check. The checks are done without looking at the book. The first one is at the end of week 1, on real receipts, when there’s time to change the plan.",
       "Each Wednesday and Saturday session also begins with one question about an *earlier* step. That’s spreading out and recall, from Unit 2, in the smallest possible size.",
-      "Week 3 is the kindest part. The worker already knows that the hotel will be full. So two tiny sessions keep the subject warm, and nobody has to feel behind.",
+      "Week 3 is the kindest part. The worker already knows that the hotel will be full. So two tiny sessions keep the subject fresh in the mind, and nobody has to feel behind.",
       "All together, it’s nine sessions of 20 minutes and two of 5 minutes. The whole month asks for a little over three hours."
      ]
     },
@@ -3510,7 +3510,7 @@ ICA.addUnit({
       "Go through the list with your pencil in your hand.",
       {
        "list": [
-        "**One** main thing has the month. The other wishes are on the parking list.",
+        "**One** main thing gets the month. The other wishes are on the parking list.",
         "The finish line has something that you could show to somebody.",
         "There’s a check in week 1, and it’s done without looking.",
         "At least one week is smaller than the others.",
@@ -3525,9 +3525,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "When the month begins to move",
+     "h": "When the month begins to change",
      "body": [
-      "Things will move. Here are some repairs, so that you don’t have to invent them on a bad evening.",
+      "Things will change. Here are some repairs, so that you don’t have to invent them on a bad evening.",
       {
        "table": [
         [
@@ -3592,7 +3592,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**At work:** a project calendar with no empty days is telling you something.",
+        "**At work:** a project calendar with no empty days is a warning sign.",
         "**At home:** the same page can plan a move, a wedding or a garden.",
         "**In Unit 8:** you’ll use a page like this for a small project of your own."
        ]
@@ -4787,7 +4787,7 @@ ICA.addUnit({
      "why": "The check tests the plan, not you."
     },
     {
-     "t": "To get news while you can still change the plan",
+     "t": "To get information while you can still change the plan",
      "ok": true,
      "why": "You can use what you find out in weeks 2 to 4."
     },
@@ -4981,7 +4981,7 @@ ICA.addUnit({
        ]
       ]
      },
-     "**Certificates.** A self-made course gives you skill, and no paper. If a job or a license needs an official course, use your own small course to prepare for it, or to fill its gaps."
+     "**Certificates.** A self-made course gives you skill, but no certificate. If a job or a license needs an official course, use your own small course to prepare for it, or to fill its gaps."
     ]
    },
    "related": ["teach-backward-planning", 
@@ -5039,7 +5039,7 @@ ICA.addUnit({
        ],
        [
         "Starter",
-        "Opens with questions, and waits for silence to do its work"
+        "Opens with questions, and waits quietly so that people can think"
        ],
        [
         "Checker",
@@ -5051,7 +5051,7 @@ ICA.addUnit({
        ]
       ]
      },
-     "Change the jobs each time. Quiet people get a way in, and quick people get a rest.",
+     "Change the jobs each time. Quiet people get a chance to join in, and quick people get a rest.",
      "**Explain, then ask.** The person who explains must find the gaps in their own understanding. The person who listens can ask, “Why?” and “What if?” Both are working.",
      "**Asking for help** goes better with four parts: what I want to do, what I tried, where I’m stuck, and one small request.",
      "**End kindly.** Fix an end date, such as six meetings. Then people can stop or renew without a difficult talk."
@@ -5228,7 +5228,7 @@ ICA.addUnit({
     ],
     "pro": [
      "A large review of study methods, published in 2013, gave practice testing one of its two highest ratings for usefulness. The evidence covers learners of different ages and many kinds of test. It’s about learning in general, so nobody can promise you a certain score.",
-     "**Match the format, then go beyond it.** Practice in the real format teaches you the rules of the game. Recall from an empty page is harder, and it covers gaps that multiple-choice questions can hide.",
+     "**Match the format, then go beyond it.** Practice in the real format teaches you the rules of the game. Recall from an empty page is harder, and it shows gaps that multiple-choice questions can hide.",
      "**Changing answers.** Many people believe that a first answer should never be changed. Research doesn’t support that rule. Most changes go from wrong to right. A change with a reason is fair. A change from panic is a guess.",
      "**Accommodations.** Many exam bodies offer changes such as extra time, a separate room or large print to people who need them. Rules and deadlines differ, so ask early.",
      "A result measures one day and one set of questions. It’s information for the next plan."

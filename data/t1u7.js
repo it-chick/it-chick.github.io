@@ -439,7 +439,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Phones: battery, heat and charging", body:[
-      "Phones have the same kinds of problems, with phone-sized clues:",
+      "Phones have the same kinds of problems, with their own clues:",
       {table:[
         ["Symptom","Likely causes","What to check"],
         ["Battery drains fast","One app running in the background; weak signal; very bright screen; an old battery","**Settings → Battery**: which apps used the most? On iPhone, **Battery Health** shows how worn the battery is"],
@@ -523,7 +523,7 @@ ICA.addUnit({
         "**Works after restarting the router and modem?** If no device can connect, restart the network boxes in the right order (next section).",
         "**Provider reports an outage?** Use mobile data to check your provider’s status page or app. If there’s an outage, waiting is the fix. If not, contact the provider with your notes."
       ]},
-      {tip:"“Connected, no internet” is a useful clue. Your device reached the router over Wi-Fi, but the router isn’t reaching the internet. Look past the Wi-Fi link: the router, the modem, the provider."},
+      {tip:"“Connected, no internet” is a useful clue. Your device reached the router over Wi-Fi, but the router isn’t reaching the internet. Check the parts after the Wi-Fi link: the router, the modem, the provider."},
       {h:"Your turn 1"},
       "Follow the tree for this case and write each question with its answer, then where the break is. Sione’s laptop can’t open any website. His phone, on the same Wi-Fi, opens them fine.",
       ]},
@@ -793,7 +793,7 @@ ICA.addUnit({
         ["One mailbox","“Mailbox full”, emails bouncing back","Your email account’s storage"]
       ]},
       "Deleting apps from your phone won’t fix a full cloud account, and buying cloud storage won’t fix a full phone. Read the message: it says which one it means. A Google account’s storage is shared between Gmail, Google Drive and Google Photos, so a full Drive can stop email arriving.",
-      "Space often goes to things you don’t notice: videos, photos and videos saved by messaging apps, offline downloads in streaming apps, installers in the Downloads folder, and a Recycle Bin or Trash that hasn’t been emptied. (Codex page: {{recycle-bin}}.)",
+      "Space often goes to things you don’t notice: videos, media saved by messaging apps, offline downloads in streaming apps, installers in the Downloads folder, and a Recycle Bin or Trash that hasn’t been emptied. (Codex page: {{recycle-bin}}.)",
       {warn:"Before you delete photos or videos to make room, check that they’re backed up somewhere else, and that the backup opens (Codex page: {{restore-test}})."},
       {h:"Your turn 2"},
       "Open your phone’s storage page (iPhone: **Settings → General → iPhone Storage**; Android: search Settings for “storage”). Write the space used and the total. Work out the percentage used: used ÷ total × 100. Then do the same for your main cloud account (in its app or on its website).",
@@ -1143,7 +1143,7 @@ ICA.addUnit({
         ["The exact message or code, in quotation marks","`\"0x80070070\"`"],
         ["The product and its version","`Windows 11 update`"],
         ["What you were doing, if there is no code","`camera closes when switching to video Android 15`"],
-        ["The maker’s name, if results are noisy","add the words `Microsoft support` to your search"]
+        ["The maker’s name, if you get too many unrelated results","add the words `Microsoft support` to your search"]
       ]},
       "Remove anything personal before searching: your name, email address, file names and account numbers. They don’t help the search and can end up in places you didn’t intend.",
       {ex:"Too vague: printer not working\nBetter: printer offline Windows 11\nBest: \"Printer in error state\" Windows 11 Wi-Fi printer\n\nThe best search uses the exact status text, the system, and the detail that matters (a Wi-Fi printer, not a USB one).", label:"Example: building a search", mono:true},
@@ -1274,7 +1274,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Tech-support scams", body:[
-      {lead:"Real support doesn’t find you. You find it."},
+      {lead:"Real support won’t contact you first. You contact them."},
       "A [[tech-support-scam|tech-support scam]] is a fraud where criminals pretend to be technical support. They contact you, or trick you into contacting them, and claim your device has a problem. Then they ask for remote access, payment for a fake fix, or both. Common openings include a full-screen browser warning with alarms and a phone number; a call “from Microsoft” or your internet provider; fake support numbers in search ads; and “refund” calls claiming you were overcharged.",
       "Official warnings are clear:",
       {list:[
@@ -1565,7 +1565,7 @@ ICA.addUnit({
       {table:[["Cause","Where to check"],["Startup apps","Windows: **Settings → Apps → Startup** or Task Manager’s **Startup apps** tab. Mac: **System Settings → General → Login Items & Extensions**"],["A busy app","Task Manager or Activity Monitor: select the CPU or Memory column heading (on a Mac, the tab) to put the busiest apps at the top"],["Full storage","Storage settings ({{storage-full}})"],["Heat","Feel the vents; avoid soft surfaces; clean dust carefully"],["Background work after updates","Leave the device on and plugged in for a while"],["Browser overload","Close tabs; remove unused extensions"],["Network","Test speed on another device; Unit 4’s {{bandwidth-latency}}"]]},
       "Turning a startup app off doesn’t uninstall it; it just stops it opening when you sign in. Leave security software alone, and look up unfamiliar names on official sites before switching them off. On a Mac, Apple notes you can hold [[kbd:Shift]] while logging in to skip login items once, which is a quick test.",
       "Phones manage background apps themselves. On phones, the **Battery** screen is the best clue: an app using lots of battery in the background is also using processor time.",
-      {ex:"Clue: the laptop is fine for ten minutes, then crawls while exporting a video, and the fan roars.\nTheory: heat. Test: use it on a desk, not a bed, with the vents clear.\nResult: the export runs at full speed. Prevention: keep it on hard surfaces and clean the vents.", label:"Example"}
+      {ex:"Clue: the laptop is fine for ten minutes, then gets very slow while exporting a video, and the fan roars.\nTheory: heat. Test: use it on a desk, not a bed, with the vents clear.\nResult: the export runs at full speed. Prevention: keep it on hard surfaces and clean the vents.", label:"Example"}
      ],
      pro:[
       {list:["**Thermal throttling:** processors reduce their speed when they get too hot. Laptops on beds, dusty fans and very hot rooms cause it. A device that is fast for a minute and then slows during a long task is the classic pattern.","**Memory pressure:** when RAM is full, the system moves data to storage (swapping or paging), which is far slower. macOS’s Memory Pressure graph and Windows’ committed memory figures show this better than raw usage.","**Storage health:** an old hard disk at 100% “Disk” in Task Manager makes everything wait. A failing drive can also be slow; back up before investigating.","**Battery aging on phones:** some phones manage performance when an aging battery can’t supply peak power. iPhone shows battery health in **Settings → Battery**.","**Malware:** possible but rarer than the causes above. A full scan with the built-in security tool rules it out.","**Measure before and after:** time the startup or a task before a change and after it. Otherwise “it feels faster” may just be a fresh restart."]},
@@ -1589,7 +1589,7 @@ ICA.addUnit({
       {table:[["Where","Fixes"],["Device","Check that airplane mode is off and Wi-Fi is on. Forget and rejoin the network, restart, update, and check the date and time. Use a network reset only as a last resort"],["Wi-Fi signal","Test closer to the router; walls, floors and distance weaken it ({{wifi-mobile-data}})"],["Router and modem","Unplug the router, then the modem. Wait at least 30 seconds. Plug in the modem first and wait for its lights to settle. Then plug in the router and wait a few minutes"],["Provider","Check its status page or app; check cables into the modem; contact support"]]},
       "Microsoft’s Windows 11 advice starts with the quick checks (Wi-Fi on, airplane mode off), then the **Network and Internet troubleshooter** in the **Get Help** app, and ends with **Network reset** (**Settings → Network & internet → Advanced network settings → Network reset**). Microsoft calls network reset the last step: it removes and reinstalls network adapters, and you may need to reinstall VPN software afterwards.",
       "On an iPhone, the equivalent is **Settings → General → Transfer or Reset iPhone → Reset → Reset Network Settings**, which also forgets saved Wi-Fi passwords.",
-      "Another device working on the same network is the strongest single clue, because it clears the router, modem and provider at once.",
+      "Another device working on the same network is the strongest single clue, because it rules out the router, modem and provider at once.",
       "Mobile data is a useful second network for swap tests: if a phone loads a site on mobile data but not on home Wi-Fi, the home network or provider is the suspect."
      ],
      pro:[
@@ -1603,7 +1603,7 @@ ICA.addUnit({
     sources:[{t:"Microsoft Support: Fix Wi-Fi connection issues in Windows", url:"https://support.microsoft.com/en-us/help/10741"}], checked:"2026-11"},
 
    {id:"app-crashes", title:"Apps that crash or freeze", aka:["force quit","not responding","repair app","reset app","clear cache","offload app"], tags:["troubleshooting","apps"],
-    summary:"Force a frozen app to quit, then climb a ladder of fixes from gentle to drastic, knowing what each one deletes.",
+    summary:"Force a frozen app to quit, then try a series of fixes from gentle to drastic, knowing what each one deletes.",
     levels:{
      starter:[
       "A [[crash]] is when an app closes by itself. A [[freeze]] is when it stays on screen but stops responding. With a freeze, wait a minute: it may recover.",
@@ -1616,7 +1616,7 @@ ICA.addUnit({
       "Microsoft’s advice for Windows apps is to try Repair first, and Reset only if Repair isn’t listed or doesn’t help. Older desktop programs may offer **Repair** or **Change** in **Control Panel → Programs → Programs and Features**.",
       "On a Mac, if Finder itself stops responding, Apple says to select Finder in the Force Quit window and click **Relaunch**.",
       "Reinstall only from official sources: the app store or the developer’s own website ({{installing-apps}}).",
-      "Before the drastic rungs, check where the app keeps its data. Mail, cloud notes, cloud photos and most messaging apps sync to an account, so the data returns after you sign in again. Offline games, some note apps and apps that store files locally may not, so export or back them up first."
+      "Before the drastic steps, check where the app keeps its data. Mail, cloud notes, cloud photos and most messaging apps sync to an account, so the data returns after you sign in again. Offline games, some note apps and apps that store files locally may not, so export or back them up first."
      ],
      pro:[
       {list:["**Reproduce and isolate:** does it crash with one file, one account, one setting? A crash on one document suggests that document is damaged; a crash for every user suggests the installation.","**Crash reports:** macOS shows a report you can send to Apple and view in the Console app; Windows records application errors in Reliability Monitor and Event Viewer. The faulting module name in a report can point to a plug-in or driver rather than the app.","**Plug-ins and extensions:** many apps (browsers, office suites, photo editors) have a safe or no-add-ons start option. Use it the same way as system safe mode.","**Corrupt settings:** resetting preferences often fixes crashes without touching documents. Many apps let you reset settings inside the app.","**Version rollbacks:** if an update introduced the crash, check the developer’s known issues page; rolling back may not be possible from official stores, so report it and wait for a fix.","**Report well:** developers need the app version, system version, steps to reproduce and any crash report. Lesson 10’s help request template fits."]},
@@ -1668,7 +1668,7 @@ ICA.addUnit({
       "Clean up in order of size and safety: empty the trash, remove big videos you’ve backed up, clear offline downloads you’ve finished with, then uninstall apps you don’t use. Check the storage screen after each step so you can see what made the difference."
      ],
      pro:[
-      {list:["**System data / Other:** caches, logs, temporary files and app data appear under labels like “System Data”. Some of it shrinks on its own when space runs low; a restart can also release temporary files.","**Free-space headroom:** systems need working space for updates, virtual memory and temporary files. Updates can need several gigabytes free, so keep a comfortable margin rather than running to zero.","**Files-on-demand:** cloud apps can keep files online-only to save space ({{files-on-demand|Online-only files}}). Freeing up space this way doesn’t delete the cloud copy.","**Large-file hunts:** sort a folder by size in File Explorer or Finder to find the biggest files fast.","**Phone photo optimization:** settings such as storing full-resolution originals only in the cloud save device space but depend on the cloud copy, so the cloud quota and backups matter more."]},
+      {list:["**System data / Other:** caches, logs, temporary files and app data appear under labels like “System Data”. Some of it shrinks on its own when space runs low; a restart can also release temporary files.","**Room to work:** systems need working space for updates, virtual memory and temporary files. Updates can need several gigabytes free, so keep a comfortable margin rather than running to zero.","**Files-on-demand:** cloud apps can keep files online-only to save space ({{files-on-demand|Online-only files}}). Freeing up space this way doesn’t delete the cloud copy.","**Finding large files:** sort a folder by size in File Explorer or Finder to find the biggest files fast.","**Phone photo optimization:** settings such as storing full-resolution originals only in the cloud save device space but depend on the cloud copy, so the cloud quota and backups matter more."]},
       "**Mailboxes:** large attachments in old email are a common cause of a full mailbox or account. Search for messages with big attachments and delete or save them elsewhere.",
       "Shared family or team plans pool one quota between several people, so one person’s large backup can fill everyone’s space; the plan’s storage page usually shows who uses what.",
       {tip:"If a device fills up again quickly after cleaning, look for a cause: a messaging app saving every video, an app writing logs, or a backup that keeps growing."}
@@ -1769,7 +1769,7 @@ ICA.addUnit({
      pro:[
       {list:["**USB Power Delivery (USB PD):** chargers and devices negotiate voltage and current. USB PD 3.1 (2021) added Extended Power Range, allowing up to 240 W; cables above 60 W need an electronic marker chip (e-marker) to identify themselves.","**Ports differ too:** one laptop may have USB-C ports with different abilities (only one may charge, or only some carry video). Look for symbols next to ports or check the specification sheet.","**Phone connections:** an Android phone usually starts in charging-only mode; choose File transfer in the USB notification. An iPhone asks whether to trust the computer before sharing data.","**Hubs and docks:** they split one port’s bandwidth and power across many devices. High-resolution displays plus fast drives through one hub can exceed what the port provides.","**Safety:** damaged or very cheap cables and chargers can overheat. Replace frayed cables, and buy chargers from reputable sellers."]},
       "Microsoft’s **Fix USB-C problems in Windows** page explains the notifications Windows shows when a USB-C connection can’t do what you asked (for example, a slow charger or a display that needs a different cable).",
-      "USB-A to USB-C cables are limited by the USB-A end: they can’t use USB Power Delivery, so a laptop usually charges slowly or not at all through one, and their data speed tops out well below the fastest USB-C to USB-C cables (USB-A ports go up to 10 Gbit/s)."
+      "USB-A to USB-C cables are limited by the USB-A end: they can’t use USB Power Delivery, so a laptop usually charges slowly or not at all through one, and their top data speed is well below that of the fastest USB-C to USB-C cables (USB-A ports go up to 10 Gbit/s)."
      ]
     },
     related:["ports-peripherals","peripherals-problems","wont-turn-on"],

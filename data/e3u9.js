@@ -422,7 +422,7 @@ ICA.addUnit({
                 ["～ようになる", "nobody: a change that came about", "come to, become able to", "[泳]{およ}げるようになりました。"]
               ]
             },
-            "The same pair, する and なる, comes back in Lesson 3 with こと (～ことにする, ～ことになる), so learn the idea now: する is something you steer, なる is something that happens."
+            "The same pair, する and なる, comes back in Lesson 3 with こと (～ことにする, ～ことになる), so learn the idea now: する is something you control, なる is something that happens."
           ]
         },
         {
@@ -732,7 +732,7 @@ ICA.addUnit({
             write:"前は…。今は…ようになりました。"
           },
           {
-            t:"Find ように in the wild",
+            t:"Find ように in real life",
             how:[
               "Look at Japanese notices: a station or library website, a product manual, or the rules page of a gym or store.",
               "Copy two examples of ～ようにしてください or ～ないようにしてください and translate them.",
@@ -775,7 +775,7 @@ ICA.addUnit({
             {
               lead:"English “decide” and “it was decided” are easy to tell apart. Japanese does the same job with two tiny verbs after こと: する (do, make) and なる (become)."
             },
-            "You met the pair する and なる in Lesson 2: ～ようにする (you steer) and ～ようになる (it changed). こと works the same way. こと turns a verb into “the matter of doing it”, and then:",
+            "You met the pair する and なる in Lesson 2: ～ようにする (you’re in control) and ～ようになる (it changed). こと works the same way. こと turns a verb into “the matter of doing it”, and then:",
             {
               table:[
                 ["Pattern", "Literal idea", "Meaning"],
@@ -902,7 +902,7 @@ ICA.addUnit({
           body:[
             "**A model answer for Your turn 3.** [寝]{ね}る前は、コーヒーを飲まないことにしています。[週末]{しゅうまつ}は、[必]{かなら}ず[両親]{りょうしん}に電話することにしています。うちのアパートでは、ごみは月曜日と木曜日に出すことになっています。",
             "Check yours. Your own rule uses ～ことにしている, and a rule made by others uses ～ことになっている. The verb before こと is in the dictionary form or the ない-form. A place takes では (うちのアパートでは).",
-            "One more relative to know: with a **noun**, there is no こと. Just put に before する or なる: コーヒーにします (I’ll have coffee), [会議]{かいぎ}は[来週]{らいしゅう}になりました (The meeting has been moved to next week)."
+            "One more related pattern to know: with a **noun**, there is no こと. Just put に before する or なる: コーヒーにします (I’ll have coffee), [会議]{かいぎ}は[来週]{らいしゅう}になりました (The meeting has been moved to next week)."
           ]
         },
         {
@@ -1587,7 +1587,7 @@ ICA.addUnit({
                 ["Past", "～はずだった: was supposed to (but didn’t)", "～べきだった: should have (but didn’t)"]
               ]
             },
-            "Both pasts describe something that didn’t happen. ～はずだった is about a plan or expectation (the parcel was supposed to come); ～べきだった is about what was right (I should have booked earlier). Your own plans use つもり."
+            "Both past forms describe something that didn’t happen. ～はずだった is about a plan or expectation (the parcel was supposed to come); ～べきだった is about what was right (I should have booked earlier). Your own plans use つもり."
           ]
         },
         {
@@ -1796,7 +1796,7 @@ ICA.addUnit({
           "“You’re about to study”"
         ],
         answer:0,
-        reveal:"**It follows.** わけ presents a conclusion that anyone could draw from the facts on the table: two hours a day means fourteen hours a week. It isn’t advice (that would be べき), and it isn’t a guess about something unchecked (that would be はず). This lesson shows the three everyday uses of わけだ and its two negatives, which mean very different things."
+        reveal:"**It follows.** わけ presents a conclusion that anyone could draw from the facts you already have: two hours a day means fourteen hours a week. It isn’t advice (that would be べき), and it isn’t a guess about something unchecked (that would be はず). This lesson shows the three everyday uses of わけだ and its two negatives, which mean very different things."
       },
       goals:[
         "Use ～わけだ to draw a conclusion, to say “no wonder”, and to sum up",
@@ -1807,7 +1807,7 @@ ICA.addUnit({
         {
           h:"～わけ: it follows",
           body:[
-            "[[wake|～わけ]] (sometimes written [訳]{わけ}) means “reason, meaning, the way things are”. As ～わけだ (～わけです), it presents a conclusion that **follows naturally** from facts that are already on the table, facts the listener could connect too.",
+            "[[wake|～わけ]] (sometimes written [訳]{わけ}) means “reason, meaning, the way things are”. As ～わけだ (～わけです), it presents a conclusion that **follows naturally** from facts that are already known, facts the listener could connect too.",
             {
               table:[
                 ["Before わけ", "Form", "Example"],
@@ -1902,7 +1902,7 @@ ICA.addUnit({
           h:"はず or わけ?",
           body:[
             "**Answers to Your turn 2.** 1 わけではありません (a partial denial: some days, not every day). 2 わけがない (ruling it out; はずがない also works). 3 わけではありません (correcting a wrong impression, followed by ただ). 4 わけがない (はずがない also works).",
-            "はず and わけ both reason from facts, so they meet in some sentences. Here is how they differ.",
+            "はず and わけ both reason from facts, so they overlap in some sentences. Here is how they differ.",
             {
               table:[
                 ["", "はず", "わけ"],
@@ -1935,7 +1935,7 @@ ICA.addUnit({
             "**Answers to Your turn 3.** 1 スポーツが[嫌]{きら}いなわけではありません。 2 [彼]{かれ}が知っているわけがありません。 (はずがありません also works; you can leave out [彼]{かれ}が if it is clear.) 3 つまり、[大阪]{おおさか}に[引]{ひ}っ[越]{こ}すわけですか。",
             {
               fig:"<svg viewBox=\"0 0 340 330\"><defs><marker id=\"e3u9a4\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"22\" text-anchor=\"middle\">Facts, conclusions and values</text><rect class=\"d-panel\" x=\"10\" y=\"40\" width=\"104\" height=\"80\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"62\" y=\"66\" text-anchor=\"middle\">what I know</text><text class=\"s\" x=\"62\" y=\"84\" text-anchor=\"middle\">(schedule,</text><text class=\"s\" x=\"62\" y=\"100\" text-anchor=\"middle\">memory)</text><path class=\"d-ink\" d=\"M116 80H150\" stroke-width=\"2\" marker-end=\"url(#e3u9a4)\"/><rect class=\"d-lup\" x=\"154\" y=\"40\" width=\"176\" height=\"80\" rx=\"8\" stroke-width=\"2\"/><text x=\"242\" y=\"68\" text-anchor=\"middle\">はず</text><text class=\"s\" x=\"242\" y=\"88\" text-anchor=\"middle\">an expectation,</text><text class=\"s\" x=\"242\" y=\"104\" text-anchor=\"middle\">not checked yet</text><rect class=\"d-panel\" x=\"10\" y=\"136\" width=\"104\" height=\"80\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"62\" y=\"162\" text-anchor=\"middle\">facts on</text><text class=\"s\" x=\"62\" y=\"180\" text-anchor=\"middle\">the table</text><text class=\"s\" x=\"62\" y=\"196\" text-anchor=\"middle\">(what I see)</text><path class=\"d-ink\" d=\"M116 176H150\" stroke-width=\"2\" marker-end=\"url(#e3u9a4)\"/><rect class=\"d-sage\" x=\"154\" y=\"136\" width=\"176\" height=\"80\" rx=\"8\" stroke-width=\"2\"/><text x=\"242\" y=\"164\" text-anchor=\"middle\">わけ</text><text class=\"s\" x=\"242\" y=\"184\" text-anchor=\"middle\">it follows; that</text><text class=\"s\" x=\"242\" y=\"200\" text-anchor=\"middle\">explains it</text><rect class=\"d-panel\" x=\"10\" y=\"232\" width=\"104\" height=\"80\" rx=\"8\" stroke-width=\"1.5\"/><text class=\"s\" x=\"62\" y=\"262\" text-anchor=\"middle\">what I think</text><text class=\"s\" x=\"62\" y=\"280\" text-anchor=\"middle\">is right</text><path class=\"d-ink\" d=\"M116 272H150\" stroke-width=\"2\" marker-end=\"url(#e3u9a4)\"/><rect class=\"d-gold\" x=\"154\" y=\"232\" width=\"176\" height=\"80\" rx=\"8\" stroke-width=\"2\"/><text x=\"242\" y=\"260\" text-anchor=\"middle\">べき</text><text class=\"s\" x=\"242\" y=\"280\" text-anchor=\"middle\">what ought to</text><text class=\"s\" x=\"242\" y=\"296\" text-anchor=\"middle\">be done</text></svg>",
-              alt:"Three rows. What I know, such as a schedule or memory, leads to はず: an expectation, not checked yet. Facts on the table, what I see, lead to わけ: it follows; that explains it. What I think is right leads to べき: what ought to be done.",
+              alt:"Three rows. What I know, such as a schedule or memory, leads to はず: an expectation, not checked yet. Known facts, what I see, lead to わけ: it follows; that explains it. What I think is right leads to べき: what ought to be done.",
               cap:"はず and わけ both reason from facts: はず looks ahead to something not yet confirmed, わけ makes sense of what is already known. べき is about values, not facts."
             },
             "The three words of Lessons 5 and 6 let you show **how** you know something and **why** you think it, which makes your Japanese sound much more natural."
@@ -2899,10 +2899,10 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Polite and formal relatives",
+          h:"Related polite and formal forms",
           body:[
             "In very polite speech and business emails, について becomes につきまして: [会議]{かいぎ}の[日程]{にってい}につきまして、ご[連絡]{れんらく}いたします (I’m writing regarding the meeting schedule). See {{keigo-system}} for more.",
-            "Notices and reports often use a more formal relative, ～に[関]{かん}して (に[関]{かん}する before a noun): [事故]{じこ}に[関]{かん}して、[説明]{せつめい}がありました (There was an explanation regarding the accident). Unit 10 teaches it."
+            "Notices and reports often use a more formal related form, ～に[関]{かん}して (に[関]{かん}する before a noun): [事故]{じこ}に[関]{かん}して、[説明]{せつめい}がありました (There was an explanation regarding the accident). Unit 10 teaches it."
           ]
         },
         {
@@ -3567,7 +3567,7 @@ ICA.addUnit({
             how:[
               "Read {{n3-grammar-patterns-1}} and cover the example column. Make your own example for each pattern.",
               "Model: ～ために → 日本で[働]{はたら}くために、日本語を勉強しています。",
-              "Then do a short session of the Kanji Lab’s N3 kanji or N3 vocabulary deck. Little and often works better than long sessions."
+              "Then do a short session of the Kanji Lab’s N3 kanji or N3 vocabulary deck. Short, frequent sessions work better than long ones."
             ],
             write:"[今日]{きょう}の[復習]{ふくしゅう}…"
           }
@@ -3873,7 +3873,7 @@ ICA.addUnit({
       title:"Timing: ～ところ and ～たばかり",
       aka:["about to", "in the middle of", "have just", "just did", "～ところ", "～るところ", "～ているところ", "～たところ", "～ところだった", "～たばかり", "～てばかり", "tokoro", "bakari"],
       tags:["japanese", "grammar", "n3"],
-      summary:"Pinning down the moment of an action: ～るところ (about to), ～ているところ (in the middle of), ～たところ (have just), ～ところだった (almost), and ～たばかり (only a short time ago, as the speaker feels it).",
+      summary:"Saying the exact moment of an action: ～るところ (about to), ～ているところ (in the middle of), ～たところ (have just), ～ところだった (almost), and ～たばかり (only a short time ago, as the speaker feels it).",
       levels:{
         starter:[
           "ところ means “place”, but in grammar it can mark a point in time: where you are in an action. The verb form before it chooses the point.",
@@ -3968,7 +3968,7 @@ ICA.addUnit({
             ]
           },
           "**Attaching.** All three work like nouns. はず and わけ take plain forms, な after な-adjectives; nouns take の before はず, but な (or という) before わけ: 休みのはず, 休みなわけ. べき follows only the dictionary form.",
-          "**はず or わけ?** はず predicts something not yet checked. わけ makes sense of facts already on the table, or sums up what someone said (つまり～わけですね). In the “no wonder” use they overlap: どうりで[寒]{さむ}いわけだ / [寒]{さむ}いはずだ.",
+          "**はず or わけ?** はず predicts something not yet checked. わけ makes sense of facts that are already known, or sums up what someone said (つまり～わけですね). In the “no wonder” use they overlap: どうりで[寒]{さむ}いわけだ / [寒]{さむ}いはずだ.",
           "**はずがない or わけがない?** Both mean “no way”, and both are usually natural. わけがない can feel a little more emotional and conversational.",
           "**べき and politeness.** べき states a duty or a principle. Used about people in general, or in opinions (～べきだと思います), it is fine; aimed at a listener, especially a superior, it can sound preachy."
         ],
@@ -4043,7 +4043,7 @@ ICA.addUnit({
         pro:[
           "**Evaluation in cause expressions.** The Japan Foundation’s teaching column on expressing reasons describes おかげで as used for a benefit, often with gratitude, and also for a disadvantage with criticism or sarcasm, which is milder than せいで. せいで always marks a disadvantage and blame, and can be self-critical: [寝]{ね}る前にコーヒーを飲んだせいで、ゆうべは[眠]{ねむ}れなかった. から and ので are the neutral choices.",
           "**More forms.** ～おかげだ and ～せいだ end a sentence: [合格]{ごうかく}できたのは先生のおかげだ. ～せいか and ～おかげか hedge the cause (“perhaps because”). ～のせいにする means “blame it on”.",
-          "**～てほしい and its neighbors.** ～てもらいたい is close in meaning to ～てほしい, and ～ていただきたい is its humble, more polite form, common in announcements: [列]{れつ}に[並]{なら}んでいただきたいと思います. Both ～ないでほしい and ～てほしくない are used for “I don’t want you to”. Tae Kim notes that ～てほしい is not used very often as a request, and points to request forms instead.",
+          "**～てほしい and similar patterns.** ～てもらいたい is close in meaning to ～てほしい, and ～ていただきたい is its humble, more polite form, common in announcements: [列]{れつ}に[並]{なら}んでいただきたいと思います. Both ～ないでほしい and ～てほしくない are used for “I don’t want you to”. Tae Kim notes that ～てほしい is not used very often as a request, and points to request forms instead.",
           "**～ばいいのに and ～たらいいのに.** Both express a wish against reality. About other people they can sound like criticism, so they are best used with close friends or about situations: 駅がもっと近ければいいのに.",
           "**～ば～ほど details.** Tae Kim describes the pattern with verbs and い-adjectives, notes ～たら～ほど as possible for verbs, and says the な-adjective version with なら is rarely seen, although many textbooks teach it alongside ～であればあるほど. With nouns, ～であればあるほど is used: 有名であればあるほど[忙]{いそが}しくなる. ほど alone, for degree (“to the extent that”), is covered in Unit 10 ({{degree-hodo-kurai}})."
         ]
@@ -4168,9 +4168,9 @@ ICA.addUnit({
           "**Using the table.** Cover the example column, read the pattern and its meaning, and make an example of your own. Then check the form in the lesson."
         ],
         pro:[
-          "**Near neighbors.** The pairs that cause most mistakes, and that tests like to check: ために vs ように (deliberate action vs hoped-for result), ようにする vs ようになる (effort vs change), ことにする vs ことになる, たところ vs たばかり (and てばかり), はず vs べき (expectation vs duty), わけがない vs わけではない, おかげで vs せいで, にとって vs に[対]{たい}して, and について vs に[対]{たい}して.",
+          "**Similar pairs.** The pairs that cause most mistakes, and that tests like to check: ために vs ように (deliberate action vs hoped-for result), ようにする vs ようになる (effort vs change), ことにする vs ことになる, たところ vs たばかり (and てばかり), はず vs べき (expectation vs duty), わけがない vs わけではない, おかげで vs せいで, にとって vs に[対]{たい}して, and について vs に[対]{たい}して.",
           "**Real overlaps.** Some choices are open: [上手]{じょうず}になるために／ように, ～たところ／～たばかり for “this very moment”, どうりで～わけだ／～はずだ, ～はずがない／～わけがない, and a few predicates with について or に[対]{たい}して. When native speakers accept both, the choice is about nuance, not right and wrong.",
-          "**Edges of the list.** Because there is no official list, several patterns here (～ように, ～ことにする, ～ことになる, ～ところ, ～はず, ～てほしい) appear at N4 in some textbooks and reference sites, and in the Japan Foundation’s Irodori Pre-Intermediate course. This track teaches them at N3 with fuller contrasts. Don’t worry if your textbook draws the line elsewhere.",
+          "**Borderline patterns.** Because there is no official list, several patterns here (～ように, ～ことにする, ～ことになる, ～ところ, ～はず, ～てほしい) appear at N4 in some textbooks and reference sites, and in the Japan Foundation’s Irodori Pre-Intermediate course. This track teaches them at N3 with fuller contrasts. Don’t worry if your textbook puts them at a different level.",
           "**Practice.** Irodori Pre-Intermediate (free from the Japan Foundation) practices several of these patterns in everyday situations, with audio: ～ことになった (Lesson 1), ～てほしいんですが (Lesson 11), ～ことにする (Lesson 12), にとって (Lesson 14), ～たところだ (Lesson 16) and ～はずだ (Lesson 18). For kanji and vocabulary at this level, the Kanji Lab has N3 decks."
         ]
       },

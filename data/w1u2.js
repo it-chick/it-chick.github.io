@@ -92,7 +92,7 @@ ICA.addUnit({
     ]},
     {h:"Choosing the main character", body:[
       "Many sentences have more than one character. Which one should be the subject? Usually the one the reader cares about most, or the one the whole passage is about.",
-      "In a short passage, try to keep **the same main character** as the subject from sentence to sentence. When the subject jumps around, the reader loses the thread.",
+      "In a short passage, try to keep **the same main character** as the subject from sentence to sentence. When the subject jumps around, the reader gets lost.",
       {ex:"Jumping subjects: “Library cards can be renewed online. The front desk is also able to help. A photo ID will be needed for a new card. Fines are not charged on children’s books.”\n\nOne main character: “You can renew your library card online or at the front desk. For a new card, you need a photo ID. You don’t pay fines on children’s books.”", label:"Before and after"},
       "In the second version, the reader is the character, so every sentence starts with *you*. Using *you* for the reader is also a plain-language rule. The Federal Plain Language Guidelines say: “Use pronouns to speak directly to readers” (Section III.a.2.ii).",
       {tip:"Ideas can be good characters too. In a report about housing, “Rising rents push young families out of the city” is clear: the idea *rising rents* acts, and *push* is the action."},
@@ -352,7 +352,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Find passives in the wild", how:["Look at three official messages: a bill, a sign, an email from a company or a school.","Find one passive in each. Who is the missing doer? Would you keep the passive or change it?"]},
+     {t:"Find passives in real life", how:["Look at three official messages: a bill, a sign, an email from a company or a school.","Find one passive in each. Who is the missing doer? Would you keep the passive or change it?"]},
      {t:"Revise one message before you send it", how:["Before you send your next work or group message, look for passives.","Keep the ones you can explain. Change the others."]},
      {t:"Reflect", how:["Did I hide who was responsible anywhere?","Which passives in my writing did a real job?"]}
    ], proof:"A short update checked in the Writing Lab, decisions about six passives, and one real message you revised."},
@@ -405,7 +405,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"1. “The committee will decide on the budget in June.”\n2. “We failed to send the invoice on time.” Or: “We didn’t send the invoice on time.”\n3. “Please consider the attached proposal.”\n4. “The building manager will inspect the fire alarms on Tuesday.”\n5. “We canceled the trip because the road was closed.” (Or “because the city closed the road,” if you know who closed it.)", label:"Model answers to Your turn 1"},
-      "In sentence 5, there were two hidden verbs and no character at all. You had to add one: *we*, the people who canceled. If you weren’t sure who it was, that is a real finding. In your own writing you can ask."
+      "In sentence 5, there were two hidden verbs and no character at all. You had to add one: *we*, the people who canceled. If you weren’t sure who it was, that tells you something important. In your own writing you can ask."
     ]},
     {h:"When a noun is the better choice", body:[
       "Don’t turn every noun into a verb. Nouns made from verbs are normal English, and sometimes they are the clearest choice.",
@@ -583,7 +583,7 @@ ICA.addUnit({
         "Cutting words just to improve the score can make a text harder: the links between ideas disappear."
       ]},
       "The 1975 formula was fitted on 531 Navy enlisted personnel reading Navy training texts, not on the readers you write for. In 2000, the usability expert Janice Redish argued that formulas ignore the reader, the content and the layout. In her view, testing with real readers tells you much more.",
-      {key:"A readability score is a rough flag for long sentences and long words. It is not a measure of clarity."},
+      {key:"A readability score is a rough warning sign for long sentences and long words. It is not a measure of clarity."},
       "The Writing Lab’s Check tool shows a grade estimate with this warning. Use it to find your longest sentences, then judge each one yourself."
     ]},
     {h:"Split and reorder", body:[
@@ -625,7 +625,7 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       "**What to look for in your chart.**",
       {list:[
-        "**A tall bar** (the lab marks sentences of 25 words or more): read that sentence aloud. If you run out of breath or lose the thread, split it.",
+        "**A tall bar** (the lab marks sentences of 25 words or more): read that sentence aloud. If you run out of breath or forget how it started, split it.",
         "**A flat row** (all bars about the same): join two short sentences that belong together, or split one into a long and a short sentence.",
         "**Many very short bars in a row:** the text may be choppy. Add link words.",
         "**Your key tip:** find its bar. Is it short, and is it near the start or the end of a paragraph?"
@@ -634,7 +634,7 @@ ICA.addUnit({
       "This model’s sentences have 18, 14, 8, 3, 18 and 17 words. The shortest sentence, *Keep your ticket*, is a tip that visitors can easily miss."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["One long sentence that does three jobs","One main idea per sentence"],["Conditions and exceptions before the main idea","Main idea first, then the conditions"],["Only short sentences","Join some with because, but, so, when"],["Every sentence the same length","Mix short, medium and a few longer ones"],["Chasing a better readability score","Use the score as a flag; judge clarity yourself"]]}
+      {table:[["Mistake","Better"],["One long sentence that does three jobs","One main idea per sentence"],["Conditions and exceptions before the main idea","Main idea first, then the conditions"],["Only short sentences","Join some with because, but, so, when"],["Every sentence the same length","Mix short, medium and a few longer ones"],["Chasing a better readability score","Use the score as a warning sign; judge clarity yourself"]]}
     ]},
     {h:"Key words", body:[
       {terms:["sentence-variety","choppy-writing","readability-formula"]},
@@ -715,7 +715,7 @@ ICA.addUnit({
     {h:"The strong end", body:[
       {lead:"The end of a sentence is where readers expect the point."},
       "In speech, English puts its main stress near the end of a sentence. Readers “hear” the same pattern in their heads. Grammar books call this **[[hew-end-focus|end focus]]**. So the end of a sentence is the best place for the news, the surprise or the thing you want remembered.",
-      {fig:'<svg viewBox="0 0 340 190"><path class="d-gold" d="M8 92 L300 44 L300 140 Z" stroke-width="1.5"/><text x="20" y="90">known</text><text x="226" y="96" font-weight="bold">new, important</text><text class="s" x="8" y="168">start: link to what</text><text class="s" x="8" y="184">the reader knows</text><text class="s" x="332" y="168" text-anchor="end">end: news and</text><text class="s" x="332" y="184" text-anchor="end">emphasis</text><text class="s" x="170" y="20" text-anchor="middle">The weight of a sentence grows toward the end.</text></svg>', alt:"A wedge shape that is thin on the left and wide on the right. The thin end is labeled known; the wide end is labeled new, important. Below, the left says start: link to what the reader knows; the right says end: news and emphasis.", cap:"Start light, end strong."},
+      {fig:'<svg viewBox="0 0 340 190"><path class="d-gold" d="M8 92 L300 44 L300 140 Z" stroke-width="1.5"/><text x="20" y="90">known</text><text x="226" y="96" font-weight="bold">new, important</text><text class="s" x="8" y="168">start: link to what</text><text class="s" x="8" y="184">the reader knows</text><text class="s" x="332" y="168" text-anchor="end">end: news and</text><text class="s" x="332" y="184" text-anchor="end">emphasis</text><text class="s" x="170" y="20" text-anchor="middle">The weight of a sentence grows toward the end.</text></svg>', alt:"A wedge shape that is thin on the left and wide on the right. The thin end is labeled known; the wide end is labeled new, important. Below, the left says start: link to what the reader knows; the right says end: news and emphasis.", cap:"Start with what’s known, and end with what’s new and important."},
       {ex:"Weak end: “We have chosen Ana for the job, after a long discussion.”\nStrong end: “After a long discussion, we have given the job to Ana.”\n\nWeak end: “The deadline is Friday, as far as I know.”\nStrong end: “As far as I know, the deadline is Friday.”", label:"Before and after"},
       "In both pairs, the strong version moves the extra phrase to the front. In the first pair, *the job* also moves, so each sentence ends on the news: *Ana*, *Friday*.",
       {tip:"Watch for sentences that end with *etc.*, *and so on*, *if that makes sense*, *in my opinion* or *at this point in time*. Move these phrases or cut them, and end on something that matters."}
@@ -833,7 +833,7 @@ ICA.addUnit({
       "**What you may notice:** your first rewrite may keep the original order and many of its official words. Your second may put the deadline and the fee first and speak to the member as *you*. You may also have fewer passives the second time, and a reason for each one you kept."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Ending on a weak phrase: “…, as far as I know.”","Move it to the front, and end on the news"],["Mixing -ing forms, nouns and to + verb in a list","Give every item the same shape"],["Reading a written text aloud to listeners as it is","Rewrite for the ear: short, signposted, key fact repeated"],["Only reading silently when you check","Read aloud, or let the lab read it to you"],["Treating “no preposition at the end” as a rule","Choose the natural order"]]}
+      {table:[["Mistake","Better"],["Ending on a weak phrase: “…, as far as I know.”","Move it to the front, and end on the news"],["Mixing -ing forms, nouns and to + verb in a list","Give every item the same shape"],["Reading a written text aloud to listeners as it is","Rewrite for the ear: keep it short, say what’s coming, repeat the key fact"],["Only reading silently when you check","Read aloud, or let the lab read it to you"],["Treating “no preposition at the end” as a rule","Choose the natural order"]]}
     ]},
     {h:"Key words", body:[
       {terms:["sentence-rhythm","hew-end-focus","parallel-structure","oral-style"]},
@@ -1072,7 +1072,7 @@ ICA.addUnit({
       "**Readability formulas** estimate difficulty from sentence length and word length only. Rudolf Flesch published the Reading Ease formula in 1948 (*Journal of Applied Psychology* 32(3)). The Flesch–Kincaid Grade Level comes from a 1975 US Navy report by Kincaid, Fishburne, Rogers and Chissom:",
       {ex:"Grade = 0.39 × (words ÷ sentences) + 11.8 × (syllables ÷ words) − 15.59", mono:true},
       "The 1975 formula was fitted on 531 Navy enlisted personnel reading Navy training passages. Formulas can’t see meaning, order, layout, the reader’s background or whether the text is true, and software counts syllables differently. Janice Redish (2000) argued that formulas ignore readers, content and layout, and that testing with real users is better.",
-      "Use a score as a flag for long sentences and long words, not as a measure of clarity. Cutting words to improve a score can remove the links that readers need.",
+      "Use a score as a warning sign for long sentences and long words, not as a measure of clarity. Cutting words to improve a score can remove the links that readers need.",
       "Two school “rules” are myths: you may start a sentence with *And* or *But*, and end one with a preposition (“What are you worried about?”)."
      ]
     },

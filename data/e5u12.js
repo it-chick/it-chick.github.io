@@ -42,7 +42,7 @@ ICA.addUnit({
     ]},
     {h:"Interlanguage", body:[
       "In 1972 the linguist Larry Selinker used the word [[hew-interlanguage|interlanguage]] for a learner’s own system. It is between the first language and English, and it has rules of its own. Those rules change as the learner learns.",
-      "This idea changes how you hear errors. *She buyed a ticket* is not English with random damage. It follows a rule: add *-ed* for the past. The rule is real, and it is the wrong one for this verb. A learner with an interlanguage is a learner who is making progress."
+      "This idea changes how you hear errors. *She buyed a ticket* is not English that is broken in a random way. It follows a rule: add *-ed* for the past. The rule is real, and it is the wrong one for this verb. A learner with an interlanguage is a learner who is making progress."
     ]},
     {h:"Four common causes", body:[
       "Four causes explain most of what you will see. They often appear together, so treat each one as a guess.",
@@ -65,7 +65,7 @@ ICA.addUnit({
         "Choose one cause as your guess and give an explanation for that cause.",
         "Watch the next sentences. If the error stays, try another cause."
       ]},
-      {ex:"Kaito, a first-year undergraduate in information engineering from a small mountain town in Gifu, might write to an exchange student: “Yesterday I made dinner for two friend. Is very delicious.” There are two errors and each has a different guess. *Two friend*: Japanese does not mark plural on the noun, so transfer is a good guess. *Is very delicious*: Japanese often leaves out the subject, so transfer is again likely. (He also needs the past: *It was very delicious*.) *Made* is correct, which shows that Kaito can mark the past. The next step is to check his other sentences before you explain.", label:"Example"}
+      {ex:"Kaito, a first-year undergraduate in information engineering from a small mountain town in Gifu, might write to an exchange student: “Yesterday I made dinner for two friend. Is very delicious.” There are two errors and each needs its own guess. *Two friend*: Japanese does not mark plural on the noun, so transfer is a good guess. *Is very delicious*: Japanese often leaves out the subject, so transfer is again likely. (He also needs the past: *It was very delicious*.) *Made* is correct, which shows that Kaito can mark the past. The next step is to check his other sentences before you explain.", label:"Example"}
     ]},
     {h:"Patterns Japanese speakers often show", body:[
       "These patterns are tendencies. Many Japanese speakers never make them, and speakers of other languages make them too. Russian and Mandarin, for example, also have no articles.",
@@ -73,7 +73,7 @@ ICA.addUnit({
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
       "The last pattern shows how a good habit in one language can mislead in another. In Japanese, *hai* agrees with the form of the question. In English, *yes* agrees with the facts: *Yes, I do* or *No, I don’t*. A learner who answers *Yes* is not confused about the meaning. The learner is using a polite pattern from Japanese. Give a short model, such as *No, I don’t. It’s a bit sticky for me.*, and let the learner try it.",
-      "Sounds work the same way. Japanese has no /l/ and /r/ contrast, so *rice* and *lice* may sound alike to a learner (Unit 2). This is transfer in the ear, and it is not a lack of effort."
+      "Sounds work the same way. Japanese has no /l/ and /r/ contrast, so *rice* and *lice* may sound alike to a learner (Unit 2). This is transfer in listening, and it is not a lack of effort."
     ]},
     {h:"Giving feedback kindly", body:[
       "Name one pattern at a time. A list of ten corrections is hard to use. Say what the learner did well: a learner who writes *buyed* has found a real rule. Explain the pattern in one or two sentences, then ask the learner to try a new sentence.",
@@ -156,7 +156,7 @@ ICA.addUnit({
    learn:[
     {h:"Rule, example, contrast", body:[
       {lead:"A short explanation has three parts: one rule of thumb, one example, one contrast."},
-      "A [[hew-rule-of-thumb|rule of thumb]] is a short statement that is true in most cases and says so. The example shows the rule at work. The contrast shows the nearest wrong or different choice, so the learner sees the edge of the rule. Together they make a short answer.",
+      "A [[hew-rule-of-thumb|rule of thumb]] is a short statement that is true in most cases and says so. The example shows the rule at work. The contrast shows the nearest wrong or different choice, so the learner sees where the rule ends. Together they make a short answer.",
       {table:[["Part","Its job","Example: *for* and *since*"],["Rule of thumb","Gives the pattern","Use *for* with a length of time and *since* with a starting point."],["Example","Shows it in a real sentence","*I’ve lived here for two years.*"],["Contrast","Shows the nearest alternative","*I’ve lived here since 2024.* The time is a point, not a length."]]},
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e5u12b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="14" y="10" width="312" height="70" rx="8" stroke-width="2"/><text x="170" y="34" text-anchor="middle">1 Rule of thumb</text><text class="s" x="170" y="56" text-anchor="middle">for + a length of time</text><text class="s" x="170" y="72" text-anchor="middle">since + a starting point</text><path class="d-ink" d="M170 84V104" stroke-width="2" marker-end="url(#e5u12b)"/><rect class="d-gold" x="14" y="108" width="312" height="70" rx="8" stroke-width="2"/><text x="170" y="132" text-anchor="middle">2 Example</text><text class="s" x="170" y="158" text-anchor="middle">I’ve lived here for two years.</text><path class="d-ink" d="M170 182V202" stroke-width="2" marker-end="url(#e5u12b)"/><rect class="d-lup" x="14" y="206" width="312" height="82" rx="8" stroke-width="2"/><text x="170" y="230" text-anchor="middle">3 Contrast</text><text class="s" x="170" y="254" text-anchor="middle">I’ve lived here since 2024.</text><text class="s" x="170" y="274" text-anchor="middle">A point in time, not a length</text></svg>', alt:"Three boxes joined by arrows. The first, rule of thumb, says for plus a length of time, since plus a starting point. The second, example, says I’ve lived here for two years. The third, contrast, says I’ve lived here since 2024, a point in time and not a length.", cap:"A short explanation in three steps."},
       "Most of the time, three sentences are enough. If the learner needs more, they will ask, and then you can add."
@@ -174,7 +174,7 @@ ICA.addUnit({
     ]},
     {h:"When “it’s usage” is the honest answer", body:[
       "Some questions have no neat rule. Why do we say *in the morning* and *at night*? Why *make a decision* and not *do a decision*? Here, the honest answer is that English speakers say it this way. This is [[hew-usage|usage]]: the way people use words and phrases in practice.",
-      "“It’s usage” should not be a shrug. A good usage answer has four parts.",
+      "“It’s usage” should not just mean “I don’t know”. A good usage answer has four parts.",
       {ol:[
         "Look first for a pattern. If there is a tendency, say it, and say that it is a tendency.",
         "If there is none, say so plainly: “I don’t know a rule that predicts this.”",
@@ -301,7 +301,7 @@ ICA.addUnit({
     {h:"Timelines", body:[
       "A [[hew-timeline|timeline]] is a line that stands for time, with a mark for *now*. It shows when a situation happens and whether it reaches the present. It is the simplest drawing in explaining tenses.",
       {fig:'<svg viewBox="0 0 340 300"><defs><marker id="e5u12c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><text x="170" y="18" text-anchor="middle">I lived in Nara in 2020.</text><path class="d-ink" d="M20 80H320" stroke-width="2" marker-end="url(#e5u12c)"/><rect class="d-gold" x="60" y="62" width="70" height="36" rx="4" stroke-width="2"/><text class="s" x="95" y="85" text-anchor="middle">2020</text><path class="d-ink" d="M230 56V100" stroke-width="3"/><text x="230" y="120" text-anchor="middle">NOW</text><text class="s" x="95" y="120" text-anchor="middle">finished</text><text x="170" y="170" text-anchor="middle">I’ve lived in Nara since 2020.</text><path class="d-ink" d="M20 232H320" stroke-width="2" marker-end="url(#e5u12c)"/><rect class="d-gold" x="60" y="214" width="170" height="36" rx="4" stroke-width="2"/><text class="s" x="145" y="237" text-anchor="middle">since 2020, continuing</text><path class="d-ink" d="M230 208V252" stroke-width="3"/><text x="230" y="272" text-anchor="middle">NOW</text><text class="s" x="95" y="272" text-anchor="middle">starts then</text></svg>', alt:"Two timelines. The first shows a short box labeled 2020 well before the NOW mark, with the label finished, for I lived in Nara in 2020. The second shows a long box that starts at 2020 and reaches the NOW mark, for I’ve lived in Nara since 2020.", cap:"The same place and a different relation to now."},
-      "The picture is a CCQ in disguise: *Does the box touch now?* A timeline is quick, and learners can copy it to their notes.",
+      "The picture is really a CCQ: *Does the box touch now?* A timeline is quick, and learners can copy it to their notes.",
       "Timelines also mislead. They show the **time of the situation**, not the verb form. *My train leaves at six* is a present form for a future time. *If I were you* is about an unreal situation now, not the past, so a timeline cannot show why the verb looks past. Do not draw a line for every form (Unit 7 explained that tense is not time).",
       "When a timeline would hide the point, use a CCQ instead."
     ]},
@@ -483,7 +483,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 ===================== */
   {id:"e5u12-l5", title:"Putting it together: a course review", minutes:60,
-   hook:{q:"Hana writes: “I have visited Nara last year.” Which short explanation is both true and usable?", options:["“Use the past simple with a finished time such as *last year*: *I visited Nara last year*.”","“English has no past tense.”","“The present perfect is only for the recent past.”","“It is just usage.”"], answer:0, reveal:"**The first answer.** It gives a rule of thumb and a corrected sentence. The present perfect connects a time period to the present, so a finished time such as *last year* needs the past simple (Unit 7). The second is false, because English does mark the past in the verb (Unit 7: it is the future that has no tense ending of its own). The third is a false rule, and the fourth hides a real pattern. This lesson puts the whole course to work."},
+   hook:{q:"Hana writes: “I have visited Nara last year.” Which short explanation is both true and usable?", options:["“Use the past simple with a finished time such as *last year*: *I visited Nara last year*.”","“English has no past tense.”","“The present perfect is only for the recent past.”","“It is just usage.”"], answer:0, reveal:"**The first answer.** It gives a rule of thumb and a corrected sentence. The present perfect connects a time period to the present, so a finished time such as *last year* needs the past simple (Unit 7). The second is false, because English does mark the past in the verb (Unit 7: it is the future that has no tense ending of its own). The third is a false rule, and the fourth hides a real pattern. This lesson uses what you learned in the whole course."},
    goals:[
      "Follow one routine from the learner’s sentence to an honest, short answer",
      "Recall the main idea of each unit in the course, with a typical learner question",
@@ -519,7 +519,7 @@ ICA.addUnit({
       {list:[
         "**Keep a question notebook.** Write each why-question you could not answer well, with a short answer after you check.",
         "**Use evidence.** Check a learner dictionary and real examples before you say “always” or “never.”",
-        "**Explain aloud.** Say a three-sentence explanation to a friend. If you stumble, shorten it.",
+        "**Explain aloud.** Say a three-sentence explanation to a friend. If you get stuck, shorten it.",
         "**Listen to more kinds of English.** The English of other regions teaches you about variety.",
         "**Stay kind.** Errors show learning, and your tone teaches as much as your words."
       ]},

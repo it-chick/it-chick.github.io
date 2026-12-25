@@ -105,7 +105,7 @@ ICA.addUnit({
           body:[
             "In 2013, three researchers published a study in the journal *PNAS*. Tens of thousands of volunteers had shared their Facebook “likes” and filled in questionnaires. The researchers built a model that guessed private facts about each person from the likes alone. These included political views, religion and personality.",
             "It didn’t work equally well for everything. Some guesses, such as gender, were right very often. Others, such as personality, were much weaker. And the volunteers weren’t a sample of all people. But the study made a point that still matters: **you can reveal something without ever saying it.** A guess like this is called an [[tas-inferred-data|inferred]] fact.",
-            "This changes an old piece of advice. “Don’t post private things” is still sensible, and Digital Foundations shows you how to check your settings ({{privacy-policies}}). But it can’t protect you completely, because some information is worked out and not given. That’s one reason why many people think rules for the companies and offices that hold the data matter as much as personal care ({{tracking-data-brokers}})."
+            "This changes an old piece of advice. “Don’t post private things” is still sensible, and Digital Foundations shows you how to check your settings ({{privacy-policies}}). But it can’t protect you completely, because some information is guessed about you, even if you never give it. That’s one reason why many people think rules for the companies and offices that hold the data matter as much as personal care ({{tracking-data-brokers}})."
           ]
         },
         {
@@ -411,7 +411,7 @@ ICA.addUnit({
           h:"What the ruling doesn’t say",
           body:[
             "It’s easy to turn a court case into a slogan. “Judge bans online exams” would be wrong. The judge looked at **these** facts: a home, an adult student, short notice, and rules that changed from class to class. Another court could decide differently. Private universities aren’t covered by the same part of the Constitution, and other countries have other laws.",
-            "But one idea travels well. The judge didn’t ask only “Is the goal good?” Almost every goal in this lesson is good. The next questions were “Does this work?” and “Is there a gentler way?”"
+            "But one idea is useful in other places, too. The judge didn’t ask only “Is the goal good?” Almost every goal in this lesson is good. The next questions were “Does this work?” and “Is there a gentler way?”"
           ]
         },
         {
@@ -482,7 +482,7 @@ ICA.addUnit({
               ex:"Cameras will record the locker area during school hours for one term, because twelve phones were stolen there. Only the principal and one other named person can look at the videos, and only after a theft. Videos are deleted after seven days. We’ll tell students and parents before the cameras are switched on, and in June we’ll check whether there were fewer thefts.",
               label:"Model answer"
             },
-            "Compare the two plans. The new one keeps the purpose, and it cuts the place, the time, the people and the days. It also has an end, with a check. You may have added lockers with better locks. That’s a gentler way, and it may be cheaper."
+            "Compare the two plans. The new one keeps the purpose, and it limits the place, the time, the people and the days. It also has an end, with a check. You may have added lockers with better locks. That’s a gentler way, and it may be cheaper."
           ]
         },
         {
@@ -810,7 +810,7 @@ ICA.addUnit({
                 "The police say that 16 is too few for a firm conclusion, and that they are investigating. They also point to independent tests by a national laboratory, which found no statistically significant difference in accuracy between ethnic groups at the setting that they use."
               ]
             },
-            "All three points are fair. Small numbers move easily by chance. But earlier evidence gives a reason to look hard. In 2019, the US standards agency NIST tested many programs from different makers. Many of them made more false matches for some groups than for others, such as people of Asian or African origin. The size of the gap depended on the program, and in some of the most accurate ones it was very small.",
+            "All three points are fair. Small numbers can easily change by chance. But earlier evidence gives a reason to look hard. In 2019, the US standards agency NIST tested many programs from different makers. Many of them made more false matches for some groups than for others, such as people of Asian or African origin. The size of the gap depended on the program, and in some of the most accurate ones it was very small.",
             "So “face recognition is biased” is too simple, and so is “the problem is solved.” Ask **which** program, **which** threshold, and who tested it."
           ]
         },
@@ -1582,7 +1582,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Your turn 1: spot the shortcut",
+          h:"Your turn 1: spot the lazy thinking",
           body:[
             {h:"Your turn 1"},
             "Here is practice text from a report. Imagine that a colleague wrote it for a company that wants to launch an app in several countries:",
@@ -1881,7 +1881,7 @@ ICA.addUnit({
               lead:"Nigeria passed its Data Protection Act in 2023. Within two years, its offices were in a dispute with one of the largest companies in the world."
             },
             "The consumer agency’s complaint was partly about **unequal treatment**. It said that people in Nigeria had been given less choice over how WhatsApp shares data than people in Europe. Meta rejected the findings and appealed. In April 2025, a tribunal upheld the fine.",
-            "The data commission’s case ended in another way. In April 2026, Nigerian news media reported that the 32.8 million dollars had been written off in the settlement. The commission disagreed. It said that the penalty had been reduced, that part had been paid, and that Meta had promised to improve how it handles data. The exact sum wasn’t published. You could call this a sensible deal that changes how a company acts, or a retreat.",
+            "The data commission’s case ended in another way. In April 2026, Nigerian news media reported that the 32.8 million dollars had been canceled in the settlement. The commission disagreed. It said that the penalty had been reduced, that part had been paid, and that Meta had promised to improve how it handles data. The exact sum wasn’t published. You could call this a sensible deal that changes how a company acts, or a retreat.",
             "The story shows three things that this lesson uses again. A law needs an office that enforces it. A fine in the news isn’t always the end. And the protection you get may depend on where you live."
           ]
         },
@@ -1932,7 +1932,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            {tip:"A table like this gets old quickly. Write the date on every comparison you make, and look for the newest state before you rely on it."}
+            {tip:"A table like this gets old quickly. Write the date on every comparison you make, and look for the latest information before you rely on it."}
           ]
         },
         {
@@ -2003,7 +2003,7 @@ ICA.addUnit({
                   "New ideas disappear. A 2022 study of Google’s app store linked the start of the GDPR to the exit of many apps, and to far fewer new ones."
                 ],
                 [
-                  "Leaks and misuse cost people money, time and sometimes safety. These costs don’t appear in a company’s books.",
+                  "Leaks and misuse cost people money, time and sometimes safety. These costs don’t appear in a company’s accounts.",
                   "Consent pop-ups cost everyone time, and few people read them. Protection on paper isn’t protection."
                 ],
                 ["Without a fine, a rule is only a request.", "Rules can be aimed at real harm, such as fraud, and leave harmless uses alone."]
@@ -2355,9 +2355,9 @@ ICA.addUnit({
         {
           h:"What saying no costs",
           body:[
-            "Opting out has a price in time, money and company. If all your friends use one chat app, leaving it means missing invitations. Some scholars say that whole businesses are built on this ([[surveillance-capitalism]]).",
+            "Opting out has a price in time, money and social life. If all your friends use one chat app, leaving it means missing invitations. Some scholars say that whole businesses are built on this ([[surveillance-capitalism]]).",
             {
-              ex:"**Time:** 20 minutes to find the setting. **Money:** the version without ads is 3 a month. **Company:** the football group only uses this app. **What I get:** no tracking of my location. **Decision:** I’ll keep the app and switch off location. I’ll ask the group about another app next season.",
+              ex:"**Time:** 20 minutes to find the setting. **Money:** the version without ads is 3 a month. **Social life:** the football group only uses this app. **What I get:** no tracking of my location. **Decision:** I’ll keep the app and switch off location. I’ll ask the group about another app next season.",
               label:"Example: the price of one “no”"
             },
             "A fair person doesn’t laugh at those who opt out, and doesn’t blame those who don’t. Refusing everything is nearly impossible. Choosing two or three things that matter to you is realistic."
@@ -2571,7 +2571,7 @@ ICA.addUnit({
             t:"Finish your camera policy",
             how:[
               "Use the Writing Lab above, or paper.",
-              "Let the text rest. Then read it as a shop owner, and again as a teenager who meets friends at the station.",
+              "Put the text away for a while. Then read it as a shop owner, and again as a teenager who meets friends at the station.",
               "Change one thing for each of them, if you can do it without losing your main point.",
               "Check it with the list in the lab."
             ],
@@ -2581,7 +2581,7 @@ ICA.addUnit({
             t:"One “no” that is worth it to you",
             how:[
               "Choose one thing that watches you and that you’d like to limit.",
-              "Write its price: time, money, company.",
+              "Write its price: time, money, social life.",
               "Decide: say no, limit it, or keep it on purpose. All three are good answers."
             ]
           }
@@ -2926,7 +2926,7 @@ ICA.addUnit({
         ],
         pro:[
           "Section 702 of the US Foreign Intelligence Surveillance Act lets agencies collect messages of foreigners outside the United States with help from companies. Americans’ messages are collected too when they are in contact with a target. The main dispute is whether officials need a warrant to search the collected data for an American.",
-          "The law behind it expired in June 2026, and collection continued under certifications that had already been approved. In December 2026, both chambers of Congress voted for an extension until June 17, 2027, without a warrant rule. It takes effect only after the release of a court opinion from March 2026 and one more condition. On December 21, 2026, it was waiting for the president’s signature. Check the newest state before you quote this.",
+          "The law behind it expired in June 2026, and collection continued under certifications that had already been approved. In December 2026, both chambers of Congress voted for an extension until June 17, 2027, without a warrant rule. It takes effect only after the release of a court opinion from March 2026 and one more condition. On December 21, 2026, it was waiting for the president’s signature. Check the latest news before you quote this.",
           "Supporters of a warrant rule point to improper searches in the past and to the constitution. Opponents say that the data was already lawfully collected, that delay is dangerous, and that new internal rules have reduced mistakes.",
           "A sunset clause isn’t a guarantee. If lawmakers renew a power each time at the last minute, there is little real review."
         ]
@@ -2978,7 +2978,7 @@ ICA.addUnit({
         pro:[
           "The claim “privacy is universal” has a strong form and a weak form. The strong form says that everyone wants the same things kept private. The evidence doesn’t support it. The weak form says that every society has some rules about access to people and information. Altman’s article of 1977 argued for something like this, from studies of many societies.",
           "Critics warn about the method. A researcher who looks for privacy may give the name to many different customs. Laws built on one person’s consent may also fit badly where a family or community decides together. Māori data sovereignty is one answer: principles from 2018 give the group a say.",
-          "Arora (2019) criticizes a different shortcut: the belief that poor people in the Global South have no time to care about privacy. The belief is convenient for anyone who wants their data.",
+          "Arora (2019) criticizes a different easy assumption: the belief that poor people in the Global South have no time to care about privacy. The belief is convenient for anyone who wants their data.",
           "When you compare, compare groups of the same kind: young office workers in two cities, for example. Differences within a country can be larger than differences between countries."
         ]
       },

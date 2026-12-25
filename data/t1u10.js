@@ -269,7 +269,7 @@ ICA.addUnit({
         "**“More slides means more effort, so the audience will be impressed.”** Audiences remember clear messages, not slide counts.",
         "**“The slides should contain everything, so people can read them later.”** Then you are reading a document aloud. Put the detail in a [[handout]] or a document, and keep the slides for the talk.",
         "**“I’ll work out what I’m saying while I build the slides.”** That produces slides about a topic, not a talk that makes a point. Decide the message first.",
-        "**“Planning is for long talks.”** A two-minute update needs it most: there is no time to wander."
+        "**“Planning is for long talks.”** A two-minute update needs it most: there is no time to go off the subject."
        ]
       },
       {
@@ -498,7 +498,7 @@ ICA.addUnit({
        ]
       },
       {
-       "tip": "“Three to five points” is a common rule of thumb (the textbook uses it for closings), not a law. Fewer, clearer points beat more, rushed ones."
+       "tip": "“Three to five points” is a common rule of thumb (the textbook uses it for closings), not a law. A few clear points are better than many rushed ones."
       }
      ]
     },
@@ -1222,7 +1222,7 @@ ICA.addUnit({
       },
       "The “Slide title” and “Screen readers” rows matter more than they look. A [[screen-reader|screen reader]], as Unit 8 showed, is software that reads the screen aloud. It announces each slide by its title. Microsoft’s accessibility guidance asks for a unique, descriptive title on every slide. A title typed into a loose box doesn’t count.",
       {
-       "ex": "Kenji built 20 slides by deleting the placeholders and drawing his own text boxes, because he liked placing things by hand. His society then asked everyone to switch to the official theme. The colors changed, but every one of his boxes stayed put, in the old font, on top of the new logo. He spent an evening fixing slides by hand.\n\nWith placeholders, the theme change would have taken seconds. In PowerPoint, **Home → Reset** puts a slide’s placeholders back to the layout’s positions and formatting.",
+       "ex": "Kenji built 20 slides by deleting the placeholders and drawing his own text boxes, because he liked placing things by hand. His society then asked everyone to switch to the official theme. The colors changed, but every one of his boxes stayed where it was, in the old font, on top of the new logo. He spent an evening fixing slides by hand.\n\nWith placeholders, the theme change would have taken seconds. In PowerPoint, **Home → Reset** puts a slide’s placeholders back to the layout’s positions and formatting.",
        "label": "Example: why placeholders pay off"
       },
       "To change how a slide is arranged, change its **layout** instead of moving boxes by hand. The text you typed moves into the new layout’s placeholders.",
@@ -1244,7 +1244,7 @@ ICA.addUnit({
       "**Expected result:** every slide title in the deck now uses the new font, although you changed only one slide. If one title didn’t change, it is in a text box you drew, or it was given its own font by hand. Select it and choose **Format → Clear formatting** to let it follow the theme again.",
       "**Phone only?** The phone app can’t open the theme builder. Read the steps and the expected result now, and do them next time you’re at a computer (a library computer is fine). On the phone, swipe through your deck and look at the titles: write down any slide whose title is in a different place, size or font from the others. That slide isn’t following the master, and the computer steps will fix it.",
       {
-       "key": "Decide the shape first. Put design on the master, content in placeholders, and change the layout rather than fighting it."
+       "key": "Decide the shape first. Put design on the master, content in placeholders, and change the layout instead of struggling against it."
       }
      ]
     },
@@ -1522,7 +1522,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 310\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">Contrast ratio: higher is easier to read</text><rect class=\"d-sage\" x=\"10\" y=\"34\" width=\"320\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"24\" y=\"61\">21:1</text><text x=\"96\" y=\"53\">Black on white</text><text class=\"s\" x=\"96\" y=\"70\">the highest possible</text><rect class=\"d-sage\" x=\"10\" y=\"86\" width=\"320\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"24\" y=\"113\">7:1</text><text x=\"96\" y=\"105\">Enhanced level (AAA)</text><text class=\"s\" x=\"96\" y=\"122\">normal-size text</text><rect class=\"d-lup\" x=\"10\" y=\"138\" width=\"320\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"24\" y=\"165\">4.5:1</text><text x=\"96\" y=\"157\">Minimum (AA)</text><text class=\"s\" x=\"96\" y=\"174\">normal-size text</text><rect class=\"d-gold\" x=\"10\" y=\"190\" width=\"320\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"24\" y=\"217\">3:1</text><text x=\"96\" y=\"209\">Minimum (AA): large text</text><text class=\"s\" x=\"96\" y=\"226\">also chart lines, icons, shapes</text><rect class=\"d-rose\" x=\"10\" y=\"242\" width=\"320\" height=\"44\" rx=\"8\" stroke-width=\"2\"/><text x=\"24\" y=\"269\">1:1</text><text x=\"96\" y=\"261\">Same as background</text><text class=\"s\" x=\"96\" y=\"278\">invisible</text><text class=\"s\" x=\"170\" y=\"304\" text-anchor=\"middle\">Large text: at least 18 pt, or 14 pt bold</text></svg>",
        "alt": "A ladder of contrast ratios from highest to lowest. 21 to 1: black on white, the highest possible. 7 to 1: enhanced level AAA for normal-size text. 4.5 to 1: minimum level AA for normal-size text. 3 to 1: minimum AA for large text, and also for chart lines, icons and shapes. 1 to 1: same color as the background, invisible. Note: large text means at least 18 point, or 14 point bold.",
-       "cap": "The WCAG thresholds. Aim well above the minimum for slides: projectors and bright rooms wash colors out."
+       "cap": "The WCAG thresholds. Aim well above the minimum for slides: projectors and bright rooms make colors look pale."
       },
       "The minimums are strict: WCAG says not to round, so 4.47:1 fails 4.5:1. You can’t judge ratios by eye, so use a **contrast checker**, such as WebAIM’s free one on the web. You type in the two colors as [[hex-code|hex codes]]: a # sign and six characters that give the amount of red, green and blue, such as #FFFFFF for white and #000000 for black.",
       {
@@ -1866,7 +1866,7 @@ ICA.addUnit({
      "h": "Does this picture do a job?",
      "body": [
       {
-       "lead": "A good visual shows something words can’t: what a thing looks like, how big one number is next to another, how steps connect. A weak one fills a gap."
+       "lead": "A good visual shows something words can’t: what a thing looks like, how big one number is next to another, how steps connect. A weak one only fills empty space."
       },
       "Before adding any picture, ask: **what would the audience lose if it weren’t there?** If the answer is “nothing”, it is decoration. A little decoration is harmless. But research on [[seductive-details|seductive details]] (interesting but unrelated pictures or stories) has found that they can pull attention away from the main point and reduce what people learn.",
       {
@@ -2237,7 +2237,7 @@ ICA.addUnit({
       {
        "lead": "A spreadsheet chart is built for exploring data. A slide chart is built for making one point in the few seconds the audience looks at it."
       },
-      "So the rule of slide charts is subtraction:",
+      "So the main rule for slide charts is to take things away:",
       {
        "ol": [
         "**Decide the one point.** “Sundays sell the most” is a point; “sales by day” is a topic.",
@@ -2249,8 +2249,8 @@ ICA.addUnit({
       },
       {
        "fig": "<svg viewBox=\"0 0 340 420\"><rect class=\"d-panel\" x=\"6\" y=\"6\" width=\"328\" height=\"196\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"18\" y=\"26\">Before</text><text x=\"150\" y=\"26\" text-anchor=\"middle\">Sales data</text><path class=\"d-soft\" d=\"M30,50 L250,50 M30,80 L250,80 M30,110 L250,110 M30,140 L250,140\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M30,170 L250,170\" stroke-width=\"2\"/><rect class=\"d-lup\" x=\"36\" y=\"122\" width=\"20\" height=\"48\"/><rect class=\"d-lup\" x=\"66\" y=\"126\" width=\"20\" height=\"44\"/><rect class=\"d-lup\" x=\"96\" y=\"124\" width=\"20\" height=\"46\"/><rect class=\"d-lup\" x=\"126\" y=\"120\" width=\"20\" height=\"50\"/><rect class=\"d-lup\" x=\"156\" y=\"106\" width=\"20\" height=\"64\"/><rect class=\"d-lup\" x=\"186\" y=\"94\" width=\"20\" height=\"76\"/><rect class=\"d-lup\" x=\"216\" y=\"58\" width=\"20\" height=\"112\"/><text class=\"s\" x=\"46\" y=\"188\" text-anchor=\"middle\">M</text><text class=\"s\" x=\"76\" y=\"188\" text-anchor=\"middle\">T</text><text class=\"s\" x=\"106\" y=\"188\" text-anchor=\"middle\">W</text><text class=\"s\" x=\"136\" y=\"188\" text-anchor=\"middle\">T</text><text class=\"s\" x=\"166\" y=\"188\" text-anchor=\"middle\">F</text><text class=\"s\" x=\"196\" y=\"188\" text-anchor=\"middle\">S</text><text class=\"s\" x=\"226\" y=\"188\" text-anchor=\"middle\">S</text><rect class=\"d-lup\" x=\"262\" y=\"98\" width=\"12\" height=\"12\"/><text class=\"s\" x=\"280\" y=\"109\">Series 1</text><rect class=\"d-panel\" x=\"6\" y=\"214\" width=\"328\" height=\"200\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"18\" y=\"234\">After</text><text x=\"170\" y=\"254\" text-anchor=\"middle\">Sundays now sell the most</text><path class=\"d-ink\" d=\"M40,380 L304,380\" stroke-width=\"2\"/><rect class=\"d-soft\" x=\"52\" y=\"337\" width=\"24\" height=\"43\" stroke-width=\"2\"/><rect class=\"d-soft\" x=\"88\" y=\"341\" width=\"24\" height=\"39\" stroke-width=\"2\"/><rect class=\"d-soft\" x=\"124\" y=\"339\" width=\"24\" height=\"41\" stroke-width=\"2\"/><rect class=\"d-soft\" x=\"160\" y=\"336\" width=\"24\" height=\"44\" stroke-width=\"2\"/><rect class=\"d-soft\" x=\"196\" y=\"323\" width=\"24\" height=\"57\" stroke-width=\"2\"/><rect class=\"d-soft\" x=\"232\" y=\"312\" width=\"24\" height=\"68\" stroke-width=\"2\"/><rect class=\"d-rose\" x=\"268\" y=\"280\" width=\"24\" height=\"100\" stroke-width=\"3\"/><text class=\"s\" x=\"280\" y=\"273\" text-anchor=\"middle\">140</text><text class=\"s\" x=\"64\" y=\"398\" text-anchor=\"middle\">Mon</text><text class=\"s\" x=\"100\" y=\"398\" text-anchor=\"middle\">Tue</text><text class=\"s\" x=\"136\" y=\"398\" text-anchor=\"middle\">Wed</text><text class=\"s\" x=\"172\" y=\"398\" text-anchor=\"middle\">Thu</text><text class=\"s\" x=\"208\" y=\"398\" text-anchor=\"middle\">Fri</text><text class=\"s\" x=\"244\" y=\"398\" text-anchor=\"middle\">Sat</text><text class=\"s\" x=\"280\" y=\"398\" text-anchor=\"middle\">Sun</text></svg>",
-       "alt": "Two bar charts of the same daily bread sales. Before: titled Sales data, with gridlines, seven bars all in one color, single-letter day labels and a legend saying Series 1. After: headlined Sundays now sell the most, with no gridlines or legend, six muted bars for Monday to Saturday and one highlighted bar for Sunday labeled 140.",
-       "cap": "The same data twice. The second chart makes its point in a glance: a headline, one highlighted bar, a direct label."
+       "alt": "Two bar charts of the same daily bread sales. Before: titled Sales data, with gridlines, seven bars all in one color, single-letter day labels and a legend saying Series 1. After: headlined Sundays now sell the most, with no gridlines or legend, six pale bars for Monday to Saturday and one highlighted bar for Sunday labeled 140.",
+       "cap": "The same data twice. The second chart makes its point at a glance: a headline, one highlighted bar, a direct label."
       },
       "Keep the honesty rules from Unit 6 ({{misleading-numbers}}): bar charts start at zero, scales are labeled, and you don’t hide the data that would spoil your point. A chart that misleads on a slide misleads a whole room at once.",
       {
@@ -2437,8 +2437,8 @@ ICA.addUnit({
      "id": "t1u10-l3-x8",
      "type": "explain",
      "q": "A colleague pastes a busy spreadsheet chart onto a slide: seven bars all the same color, heavy gridlines, a legend saying “Series 1” and the title “Sales data”. Explain how to turn it into a chart that works on a slide.",
-     "hint": "A slide chart has a few seconds to make one point. The rule is subtraction.",
-     "model": "A spreadsheet chart is for exploring data; a slide chart has a few seconds to make one point. So first decide the point, such as “Sundays sell the most”, and write it as the headline instead of “Sales data”. Then subtract: remove the heavy gridlines and the pointless single-series legend. Highlight the bar that matters in a strong color, mute the rest, and label it directly. Keep it honest: the bars still start at zero and the scale is labeled.",
+     "hint": "A slide chart has a few seconds to make one point. The main rule is to take things away.",
+     "model": "A spreadsheet chart is for exploring data; a slide chart has a few seconds to make one point. So first decide the point, such as “Sundays sell the most”, and write it as the headline instead of “Sales data”. Then subtract: remove the heavy gridlines and the pointless single-series legend. Highlight the bar that matters in a strong color, make the rest pale, and label it directly. Keep it honest: the bars still start at zero and the scale is labeled.",
      "points": [
       "Says a slide chart should make one point",
       "Puts the point in the headline",
@@ -2585,7 +2585,7 @@ ICA.addUnit({
        "list": [
         "**Test on the presenting computer**, in the room, with the sound on. Check the volume before the audience arrives.",
         "**Keep clips short**, and say before it starts what to watch for.",
-        "**Have a fallback**: a still picture from the video and one sentence about what it shows."
+        "**Have a backup**: a still picture from the video and one sentence about what it shows."
        ]
       },
       "Google Slides on a computer adds video with **Insert → Video**, from YouTube or from your Google Drive; it plays from the internet in both cases."
@@ -2777,7 +2777,7 @@ ICA.addUnit({
        "google": [
         "Choose **Insert → Video** and pick a YouTube video or a video from your Google Drive.",
         "Play the deck and check the clip starts, with sound and captions (**CC**) on.",
-        "Remember: both kinds play from the internet. Plan a still picture as a fallback if the venue’s connection may fail."
+        "Remember: both kinds play from the internet. Plan a still picture as a backup if the venue’s connection may fail."
        ],
        "ms": [
         "Choose **Insert → Video** and pick a file from your device (embedded) or an online video.",
@@ -2787,7 +2787,7 @@ ICA.addUnit({
        "libre": [
         "Choose **Insert → Audio or Video** and pick a file. LibreOffice links to the file by default in many versions; keep the video in the same folder as the deck.",
         "Play the show and check the clip and its sound.",
-        "Impress has no caption tool: use a video that has captions burned into the picture, or show key words on the slide."
+        "Impress has no caption tool: use a video whose captions are part of the picture, or show key words on the slide."
        ],
        "apple": [
         "Drag a video onto the slide, or use the **Media** button in the toolbar.",
@@ -2843,7 +2843,7 @@ ICA.addUnit({
       {
        "lead": "In Lesson 3 you copied a line from your storyboard into the speaker notes. Now make the notes useful."
       },
-      "Notes work best as **prompts**: the point of the slide, the example you’ll use, a number you might forget, and the words that lead to the next slide. A full word-for-word script tempts you to read, and reading in a flat voice loses a room faster than any bad slide. Many speakers write the opening and the closing in full (those are the moments nerves hit hardest) and use prompts for the rest.",
+      "Notes work best as **prompts**: the point of the slide, the example you’ll use, a number you might forget, and the words that lead to the next slide. A full word-for-word script tempts you to read, and reading in a flat voice makes people stop listening faster than any bad slide. Many speakers write the opening and the closing in full (those are the moments nerves hit hardest) and use prompts for the rest.",
       {
        "ex": "Slide 2 · “We need 6 people”\n• Now: 4 regulars, 2 moving away in spring\n• Story: last Saturday, gate locked by 11\n• Ask: “Who walked past and saw it closed?”\n→ Next: “The good news: it’s only two hours…”\n[2 min]",
        "label": "Example: notes for one slide",
@@ -2856,7 +2856,7 @@ ICA.addUnit({
        "h": "Your turn 1"
       },
       "Open your Practice talk deck. Rewrite the notes on two slides as prompts, in the shape of the example: the point, one example or number, and a “Next:” line. Write your opening slide’s first two sentences in full.",
-      "**Expected result:** each prompt fits on three to five short lines you could read in a glance. Nothing in the notes would embarrass you if the audience read it."
+      "**Expected result:** each prompt fits on three to five short lines you could read at a glance. Nothing in the notes would embarrass you if the audience read it."
      ]
     },
     {
@@ -2898,7 +2898,7 @@ ICA.addUnit({
       "Feeling nervous before speaking is very common, including among experienced speakers. Nerves aren’t a sign you’ll do badly. Some things have reasonable evidence behind them:",
       {
        "list": [
-        "**Prepare and rehearse in realistic conditions.** Practice makes the talk familiar, so less of your attention goes on remembering what comes next. The textbook advises practicing in the same space, with the same technology, where possible.",
+        "**Prepare and rehearse in realistic conditions.** Practice makes the talk familiar, so less of your attention goes to remembering what comes next. The textbook advises practicing in the same space, with the same technology, where possible.",
         "**Know that nerves show less than you think.** Psychologists call this the “illusion of transparency”: we overestimate how visible our feelings are to others. In a 2003 study by Kenneth Savitsky and Thomas Gilovich, speakers who were simply told this gave speeches that observers rated better, and they felt calmer.",
         "**Call the feeling excitement.** A racing heart is the same body response as excitement. In a 2014 study by Alison Wood Brooks, people said “I am excited” or “I am calm” before giving a speech. Observers rated the “excited” speakers as more persuasive and more competent. It is one line of research, but it is free to try.",
         "**Learn your first minute well.** Nerves are strongest at the start; a well-practiced opening gets you moving.",
@@ -2906,7 +2906,7 @@ ICA.addUnit({
        ]
       },
       {
-       "tip": "If fear of speaking is severe, stops you doing things you need to do, or comes with panic attacks, talk to a doctor or counselor. It is common, and there are effective treatments; you don’t have to push through alone."
+       "tip": "If fear of speaking is severe, stops you doing things you need to do, or comes with panic attacks, talk to a doctor or counselor. It is common, and there are effective treatments; you don’t have to deal with it alone."
       },
       {
        "key": "Confidence comes mostly from preparation: notes you can glance at, a talk you have said aloud and timed, and a first minute you know well."
@@ -2985,10 +2985,10 @@ ICA.addUnit({
     {
      "id": "t1u10-l4-x3",
      "type": "sort",
-     "q": "Sort these approaches to nerves: likely to help, or likely to backfire?",
+     "q": "Sort these approaches to nerves: likely to help, or likely to make things worse?",
      "buckets": [
       "Likely to help",
-      "Likely to backfire"
+      "Likely to make things worse"
      ],
      "items": [
       {
@@ -3870,13 +3870,13 @@ ICA.addUnit({
     {
      "h": "Color is never the only signal",
      "body": [
-      "Color vision deficiency (often called color blindness) is common, especially among men. It most often makes reds and greens hard to tell apart. A chart where “on target” is green and “behind” is red, with no other difference, tells them nothing. Neither does a projector that washes colors out, or a black-and-white printout.",
+      "Color vision deficiency (often called color blindness) is common, especially among men. It most often makes reds and greens hard to tell apart. A chart where “on target” is green and “behind” is red, with no other difference, tells them nothing. Neither does a projector that makes colors look pale, or a black-and-white printout.",
       {
        "list": [
         "**Add a second signal**: a label (“behind”), a symbol (✓ ✗), a pattern, a position or bold text.",
         "**Label chart lines and bars directly**, instead of relying on a color legend.",
         "**Make links clear without color**: underline them, and use link text that says where it goes.",
-        "**Test in grayscale.** Microsoft suggests a color filter. On Windows 11: **Settings → Accessibility → Color filters**, turn them on and choose **Grayscale**. On a Mac: **System Settings → Accessibility → Display → Color filters**. If something stops making sense, color was doing all the work."
+        "**Test in grayscale.** Microsoft suggests a color filter. On Windows 11: **Settings → Accessibility → Color filters**, turn them on and choose **Grayscale**. On a Mac: **System Settings → Accessibility → Display → Color filters**. If something stops making sense, color was the only thing carrying the meaning."
        ]
       },
       {
@@ -3989,7 +3989,7 @@ ICA.addUnit({
      "q": "A map slide shows bus routes: the express route is a red line and the local route is a green line, with no other labels. Explain why that is a problem and how to fix it.",
      "size": "2–3 sentences",
      "hint": "Who can’t tell red from green? What about a black-and-white printout?",
-     "model": "Color vision deficiency is common, and it most often makes reds and greens hard to tell apart. Some people can’t tell which route is which. A washed-out projector or a black-and-white printout loses the meaning too. Color should never be the only signal. Add a second one: label each line directly (“Express”, “Local”), make one line dashed, or add symbols. Then check the slide in grayscale.",
+     "model": "Color vision deficiency is common, and it most often makes reds and greens hard to tell apart. Some people can’t tell which route is which. A projector that makes colors pale or a black-and-white printout loses the meaning too. Color should never be the only signal. Add a second one: label each line directly (“Express”, “Local”), make one line dashed, or add symbols. Then check the slide in grayscale.",
      "points": [
       "Says some people can’t tell red from green",
       "Mentions another case where color is lost, such as printing or projection",
@@ -4086,7 +4086,7 @@ ICA.addUnit({
         [
          "Copies",
          "One live copy; everyone sees the latest",
-         "A snapshot; copies multiply and drift apart"
+         "A snapshot; copies multiply and become different"
         ],
         [
          "Control",
@@ -4106,7 +4106,7 @@ ICA.addUnit({
        ]
       },
       {
-       "fig": "<svg viewBox=\"0 0 340 250\"><defs><marker id=\"m10s1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path class=\"d-inkf\" d=\"M0,0 L10,5 L0,10 z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">A link: one live copy</text><rect class=\"d-lup\" x=\"120\" y=\"30\" width=\"100\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"57\" text-anchor=\"middle\">The deck</text><path class=\"d-ink\" d=\"M70,104 L130,76\" stroke-width=\"2\" marker-end=\"url(#m10s1)\"/><path class=\"d-ink\" d=\"M170,104 L170,78\" stroke-width=\"2\" marker-end=\"url(#m10s1)\"/><path class=\"d-ink\" d=\"M270,104 L210,76\" stroke-width=\"2\" marker-end=\"url(#m10s1)\"/><text class=\"s\" x=\"60\" y=\"118\" text-anchor=\"middle\">Ana</text><text class=\"s\" x=\"170\" y=\"118\" text-anchor=\"middle\">Kenji</text><text class=\"s\" x=\"280\" y=\"118\" text-anchor=\"middle\">Mei</text><text x=\"170\" y=\"156\" text-anchor=\"middle\">Files: copies drift apart</text><rect class=\"d-gold\" x=\"10\" y=\"168\" width=\"96\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"58\" y=\"195\" text-anchor=\"middle\">final.pptx</text><rect class=\"d-gold\" x=\"122\" y=\"168\" width=\"96\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"195\" text-anchor=\"middle\">final2.pptx</text><rect class=\"d-rose\" x=\"234\" y=\"168\" width=\"96\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"282\" y=\"195\" text-anchor=\"middle\">final-new.pptx</text><text class=\"s\" x=\"170\" y=\"238\" text-anchor=\"middle\">Which one is current?</text></svg>",
+       "fig": "<svg viewBox=\"0 0 340 250\"><defs><marker id=\"m10s1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path class=\"d-inkf\" d=\"M0,0 L10,5 L0,10 z\"/></marker></defs><text x=\"170\" y=\"18\" text-anchor=\"middle\">A link: one live copy</text><rect class=\"d-lup\" x=\"120\" y=\"30\" width=\"100\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"57\" text-anchor=\"middle\">The deck</text><path class=\"d-ink\" d=\"M70,104 L130,76\" stroke-width=\"2\" marker-end=\"url(#m10s1)\"/><path class=\"d-ink\" d=\"M170,104 L170,78\" stroke-width=\"2\" marker-end=\"url(#m10s1)\"/><path class=\"d-ink\" d=\"M270,104 L210,76\" stroke-width=\"2\" marker-end=\"url(#m10s1)\"/><text class=\"s\" x=\"60\" y=\"118\" text-anchor=\"middle\">Ana</text><text class=\"s\" x=\"170\" y=\"118\" text-anchor=\"middle\">Kenji</text><text class=\"s\" x=\"280\" y=\"118\" text-anchor=\"middle\">Mei</text><text x=\"170\" y=\"156\" text-anchor=\"middle\">Files: copies become different</text><rect class=\"d-gold\" x=\"10\" y=\"168\" width=\"96\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"58\" y=\"195\" text-anchor=\"middle\">final.pptx</text><rect class=\"d-gold\" x=\"122\" y=\"168\" width=\"96\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"195\" text-anchor=\"middle\">final2.pptx</text><rect class=\"d-rose\" x=\"234\" y=\"168\" width=\"96\" height=\"44\" rx=\"6\" stroke-width=\"2\"/><text class=\"s\" x=\"282\" y=\"195\" text-anchor=\"middle\">final-new.pptx</text><text class=\"s\" x=\"170\" y=\"238\" text-anchor=\"middle\">Which one is current?</text></svg>",
        "alt": "Top: a link. Ana, Kenji and Mei each have an arrow pointing to the same single deck, one live copy. Bottom: files. Three copies called final, final2 and final-new, with the question: which one is current?",
        "cap": "A link keeps one copy everyone shares. Attachments multiply."
       },
@@ -4119,7 +4119,7 @@ ICA.addUnit({
     {
      "h": "PDFs and handouts",
      "body": [
-      "A **PDF** is the usual way to share a deck for reading. It opens on almost any device, the layout and fonts stay fixed, and it can’t be changed by accident. But animations, transitions, video and sound don’t survive, and how accessible it is depends on how it was made. Desktop PowerPoint’s PDF options include **Document structure tags for accessibility**, which keep the titles, reading order and alt text a screen reader needs. LibreOffice’s PDF export has a **Universal Accessibility (PDF/UA)** option.",
+      "A **PDF** is the usual way to share a deck for reading. It opens on almost any device, the layout and fonts stay fixed, and it can’t be changed by accident. But animations, transitions, video and sound are lost, and how accessible it is depends on how it was made. Desktop PowerPoint’s PDF options include **Document structure tags for accessibility**, which keep the titles, reading order and alt text a screen reader needs. LibreOffice’s PDF export has a **Universal Accessibility (PDF/UA)** option.",
       "A [[handout]] is a version for people to keep or print: several slides per page, or each slide with its notes or lines for writing. The details you moved off your slides can go here.",
       {
        "table": [
@@ -4773,11 +4773,11 @@ ICA.addUnit({
        "**Know what to leave out.** Detail that doesn’t serve the purpose goes to a handout, an appendix or a backup slide for questions.",
        "**Plan for the format.** Online audiences have more distractions and smaller screens; hybrid talks need someone watching the chat and a plan for remote questions.",
        "**Separate reading decks from talk decks.** A deck that must stand alone (sent around, no speaker) needs full sentences. It is really a document in slide form, and a document or PDF is often the better format.",
-       "**Budget time from the end.** Fix the questions slot and closing first, then fit the content into what remains. When cutting, remove whole points rather than speeding up."
+       "**Plan your time starting from the end.** Fix the questions slot and closing first, then fit the content into what remains. When cutting, remove whole points rather than speeding up."
       ]
      },
      "Check every claim in the message and key points. A talk spreads a false number to a whole room at once, and the audience can’t see your sources unless you show them.",
-     "Short talks need the most discipline. In a three-minute update there is no time to wander, so the main message, one or two points and the call to action are all there is room for."
+     "Short talks need the most discipline. In a three-minute update there is no time to go off the subject, so the main message, one or two points and the call to action are all there is room for."
     ]
    },
    "related": [
@@ -4849,7 +4849,7 @@ ICA.addUnit({
      "**Consistency** comes from the theme: use its fonts and color slots rather than formatting each slide by hand (see {{slide-layouts-masters}}). One or two font families and a small palette are plenty for most decks."
     ],
     "pro": [
-     "**Projectors and rooms.** WCAG thresholds were written for screens viewed up close. Projectors in lit rooms reduce effective contrast, so treat 4.5:1 as a floor and aim well above it. Avoid mid-tone backgrounds and text over busy photos; use a solid band behind text, or darken the image, and check the worst spot.",
+     "**Projectors and rooms.** WCAG thresholds were written for screens viewed up close. Projectors in lit rooms reduce effective contrast, so treat 4.5:1 as the lowest you should accept, and aim well above it. Avoid mid-tone backgrounds and text over busy photos; use a solid band behind text, or darken the image, and check the worst spot.",
      "**Type size is relative.** Point sizes refer to the slide’s own dimensions, which are projected at whatever size the screen is. What matters is the size relative to the slide and the viewing distance. Online viewers may be on phones, which argues for fewer, larger words.",
      {
       "list": [
@@ -5044,7 +5044,7 @@ ICA.addUnit({
        "**AI images.** Label them, and never present a generated image as evidence of a real event."
       ]
      },
-     "**Fallbacks.** For every clip, keep a still image and a one-sentence description ready in case playback fails on the day, and test playback on the presenting computer with the sound on."
+     "**Backups.** For every clip, keep a still image and a one-sentence description ready in case playback fails on the day, and test playback on the presenting computer with the sound on."
     ]
    },
    "related": [
@@ -5203,7 +5203,7 @@ ICA.addUnit({
        "**When to get help.** Fear of public speaking is common. If it is severe or comes with panic attacks, a doctor or counselor can help; cognitive behavioral approaches are widely used and effective for many people."
       ]
      },
-     "Be careful with the evidence. Single studies, such as the reappraisal research, are promising but not guarantees; the firmest advice is the least glamorous: prepare, rehearse aloud, and test the setup.",
+     "Be careful with the evidence. Single studies, such as the reappraisal research, are promising but not guarantees; the most reliable advice is the most ordinary: prepare, rehearse aloud, and test the setup.",
      "**Voice and body.** The textbook lists open body language, eye contact around the room, varied pace and volume, and avoiding filler words. Online, eye contact means looking at the camera when you make a key point. It also suggests arriving well before the start (it says at least thirty minutes) to test the equipment; treat the exact figure as a rule of thumb."
     ]
    },

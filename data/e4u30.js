@@ -129,7 +129,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "None of these groupings is wrong. Each one answers a practical question: which table, which court, which football cup? Trouble starts when a grouping made for one purpose is used to settle another, such as who “really” belongs to Europe.",
+      "None of these groupings is wrong. Each one answers a practical question: which statistics table, which court, which football cup? Trouble starts when a grouping made for one purpose is used to settle another, such as who “really” belongs to Europe.",
       {
        "key": "A region is a tool that somebody made for a purpose. Ask who drew the circle, when, and what for."
       }
@@ -156,7 +156,7 @@ ICA.addUnit({
        "cap": "Union republics, the highest level of Soviet republic, by year of creation. In 1991 these inner lines became state borders."
       },
       "The second box shows how much a name can hide. Russian officials had long called Kazakhs “Kirgiz”, and the Kyrgyz “Kara-Kirgiz”. In 1925, *Kazakh* became the official form.",
-      "A popular story says that Stalin drew crazy lines to divide and rule. Historians who opened the archives tell a more crowded story. Arne Haugen (2003) shows Central Asian communists arguing hard for their own versions of the map. Francine Hirsch, in *Empire of Nations* (2005), follows the experts who counted and classified peoples. Adrienne Edgar, in *Tribal Nation* (2004), shows Turkmen elites helping to shape a Turkmen republic. Moscow still had the last word, in a one-party state. But local people took part, and for their own reasons."
+      "A popular story says that Stalin drew crazy lines to divide and rule. Historians who opened the archives tell a story with many more people in it. Arne Haugen (2003) shows Central Asian communists arguing hard for their own versions of the map. Francine Hirsch, in *Empire of Nations* (2005), follows the experts who counted and classified peoples. Adrienne Edgar, in *Tribal Nation* (2004), shows Turkmen elites helping to shape a Turkmen republic. Moscow still had the last word, in a one-party state. But local people took part, and for their own reasons."
      ]
     },
     {
@@ -181,7 +181,7 @@ ICA.addUnit({
     {
      "h": "Check Your turn, and where you’ll see this",
      "body": [
-      "**One good version:** “This summer I’m going to Kazakhstan and Kyrgyzstan. Many people in Kazakhstan speak both Kazakh and Russian. Kyrgyzstan’s borders go back to the Soviet republics of the 1920s and 1930s, and Central Asian politicians helped to argue over them. If there’s time, I’ll add the South Caucasus.”",
+      "**One good version:** “This summer I’m going to Kazakhstan and Kyrgyzstan. Many people in Kazakhstan speak both Kazakh and Russian. Kyrgyzstan’s borders go back to the Soviet republics of the 1920s and 1930s, and Central Asian politicians took part in the arguments about them. If there’s time, I’ll add the South Caucasus.”",
       {
        "table": [
         [
@@ -531,7 +531,7 @@ ICA.addUnit({
       "On March 31, 2018, an opposition politician named Nikol Pashinyan set out on foot from Gyumri, in northwestern Armenia. The goal was the capital, and a group of supporters went along. The campaign was called “My Step”.",
       "The reason was a job title. Serzh Sargsyan had been president for ten years, the most the constitution allowed. A referendum in 2015 had moved power from the president to the prime minister, and Sargsyan’s party was about to choose its leader as prime minister. Critics saw a third term under a new name.",
       "By the time Sargsyan took office on April 17, students were blocking streets in Yerevan. Six days later the new prime minister resigned. On May 8, parliament elected Pashinyan. Armenians call these weeks the [[eura-velvet-revolution-armenia|Velvet Revolution]]. Dozens of people were hurt in clashes with the police, but the movement itself stayed nonviolent.",
-      "Georgia had its own peaceful change fifteen years earlier. Azerbaijan has had one ruling family since 1993. The three countries share mountains, a Soviet past and many recipes. Their politics went three ways."
+      "Georgia had its own peaceful change fifteen years earlier. Azerbaijan has had one ruling family since 1993. The three countries share mountains, a Soviet past and many recipes. Their politics went three different ways."
      ]
     },
     {
@@ -571,7 +571,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The table is as of December 2026. Each cell hides an argument, so the next three sections open one argument for each country. For a longer comparison, see {{eura-south-caucasus-politics}}."
+      "The table is as of December 2026. There is an argument behind each cell, so the next three sections look at one argument for each country. For a longer comparison, see {{eura-south-caucasus-politics}}."
      ]
     },
     {
@@ -601,7 +601,7 @@ ICA.addUnit({
       "Heydar Aliyev, once the Soviet republic’s party chief, became president in 1993, after war and two failed governments. Ilham Aliyev, the president’s son, followed in 2003. A referendum in 2009 ended the limit on terms. Another, in 2016, made each term seven years and created the post of vice president. The president’s wife, Mehriban Aliyeva, has been first vice president since 2017.",
       "The government’s case is order, growth and victory. Oil and gas paid for roads, a new city center in Baku and a strong army, and the state regained the lands lost in the 1990s. Many citizens feel real pride in that.",
       "Its critics point to the price. The OSCE’s observers said that the election of February 2024 took place in a restricted setting, with critical voices stifled and no real political alternatives. Journalists, including the team of the investigative site Abzas Media, have received long prison sentences. Officials say that the cases concern smuggling and other crimes.",
-      "The economy has a clock running as well. Oil output peaked around 2010. In November 2024, Baku hosted the UN climate conference, COP29, while planning to sell more gas to Europe (Lesson 5)."
+      "Time is a problem for the economy, too. Oil output peaked around 2010. In November 2024, Baku hosted the UN climate conference, COP29, while planning to sell more gas to Europe (Lesson 5)."
      ]
     },
     {
@@ -617,7 +617,7 @@ ICA.addUnit({
      "body": [
       "A friend writes about October 2024: “Georgia’s dictatorship stole the election.” Another replies: “The people chose, end of story.” Write one or two sentences that a careful newspaper could print. Give the official result, the complaint and who made it, and the government’s answer.",
       {
-       "tip": "Verbs do much of the work. “Says”, “reported” and “rejects” show whose claim it is. “Admits” and “claims” already take a side."
+       "tip": "The choice of verb matters a lot. “Says”, “reported” and “rejects” show whose claim it is. “Admits” and “claims” already take a side."
       }
      ]
     },
@@ -1336,7 +1336,7 @@ ICA.addUnit({
      "body": [
       "For decades, autumn in Uzbekistan meant cotton. Teachers, nurses, students and even schoolchildren were sent from towns to pick it by hand. The state set a target for each district, and saying no could cost you a job or a place at university. Local activists took great risks to report it. More than 330 companies abroad promised not to use Uzbek cotton.",
       "Then the practice ended. The International Labour Organization (ILO) had watched the harvest since 2015, together with local activists. In March 2022 it reported that the harvest of 2021 had been free from systematic child labor and forced labor. A coalition of rights groups lifted its call for a boycott in the same month.",
-      "The story has many authors: activists who took risks, foreign buyers, the ILO, and a new president who gave the order. It also has a limit. In 2022, the local groups that had watched the harvests still couldn’t register, and independent unions couldn’t organize. Keep both halves in mind, because most stories in this lesson have two."
+      "Many people made this happen: activists who took risks, foreign buyers, the ILO, and a new president who gave the order. The change also has a limit. In 2022, the local groups that had watched the harvests still couldn’t register, and independent unions couldn’t organize. Keep both halves in mind, because most stories in this lesson have two."
      ]
     },
     {
@@ -1398,10 +1398,10 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "One idea that travels: patronal politics",
+     "h": "One idea that works in many places: patronal politics",
      "body": [
       "Why did one country have three uprisings, and another none? The political scientist Henry Hale offers a tool in *Patronal Politics* (2015). In many societies, people get things done through personal networks: a cousin, a former classmate, a boss. Hale calls politics of this kind [[eura-patronal-politics|patronal]].",
-      "When all the networks line up behind one leader, the system looks solid. When people expect the leader to leave, networks look for the next one, and the pyramid can break.",
+      "When all the networks line up behind one leader, the system looks solid. When people expect the leader to leave, networks look for the next one, and the system can break apart.",
       {
        "ex": "**Kazakhstan, 2019.** Nazarbayev chose the successor early and kept key posts for a time. Most networks stayed in line. In January 2022, that double leadership ended in days.\n\n**Kyrgyzstan, 2005.** Regional business leaders had money of their own. When the government shut some of them out of the election, they mobilized their home districts. Scott Radnitz describes this in *Weapons of the Wealthy* (2010).\n\n**What the idea explains:** timing, and who joins.\n\n**What it doesn’t explain:** why ordinary people were angry. For that, look at prices, jobs, police and dignity.",
        "label": "Example: one idea, two countries"
@@ -1756,7 +1756,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "The river from the side",
+     "h": "A side view of the river",
      "body": [
       {
        "fig": "<svg viewBox=\"0 0 340 392\"><path class=\"d-ink\" d=\"M20 74 L62 18 L98 62 L126 34 L160 92\" fill=\"none\" stroke-width=\"2\"/><text class=\"s\" x=\"166\" y=\"34\">Glaciers and snow in the</text><text class=\"s\" x=\"166\" y=\"51\">Tien Shan store water</text><path class=\"d-ink\" d=\"M90 100 L90 118\" stroke-width=\"2\" marker-end=\"url(#e4u30-l5-a)\"/><rect class=\"d-lup\" x=\"14\" y=\"124\" width=\"312\" height=\"76\" rx=\"8\" stroke-width=\"2\"/><text x=\"26\" y=\"146\">Upstream: Kyrgyzstan</text><text class=\"s\" x=\"26\" y=\"167\">Toktogul lake and dam</text><text class=\"s\" x=\"26\" y=\"187\">wants to release water in WINTER</text><path class=\"d-ink\" d=\"M90 202 L90 220\" stroke-width=\"2\" marker-end=\"url(#e4u30-l5-a)\"/><rect class=\"d-gold\" x=\"14\" y=\"226\" width=\"312\" height=\"76\" rx=\"8\" stroke-width=\"2\"/><text x=\"26\" y=\"248\">Downstream: Uzbekistan, Tajikistan</text><text class=\"s\" x=\"26\" y=\"269\">and southern Kazakhstan: fields</text><text class=\"s\" x=\"26\" y=\"289\">want the water in SUMMER</text><path class=\"d-ink\" d=\"M90 304 L90 322\" stroke-width=\"2\" marker-end=\"url(#e4u30-l5-a)\"/><rect class=\"d-sage\" x=\"14\" y=\"328\" width=\"312\" height=\"54\" rx=\"8\" stroke-width=\"2\"/><text x=\"26\" y=\"350\">The North Aral Sea, Kazakhstan</text><text class=\"s\" x=\"26\" y=\"371\">needs enough left over all year</text><defs><marker id=\"e4u30-l5-a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 z\"/></marker></defs></svg>",
@@ -1766,7 +1766,7 @@ ICA.addUnit({
       "In Soviet times, Moscow solved this with an exchange. Toktogul held water for the summer. In winter, the downstream republics sent coal, gas and oil to Kyrgyzstan. After 1991 the fuel had to be paid for at higher prices, and the water still went down for free. So Kyrgyzstan began to run the dam for its own winter.",
       "In 1998, Kazakhstan, Kyrgyzstan and Uzbekistan signed an agreement to bring back a [[eura-water-energy-exchange|water–energy exchange]], renewed year by year. Tajikistan joined later. Tobias Siegfried and Thomas Bernauer tested it in the journal *Water Resources Research* (2007). They compared the real flow of water with two others: the flow without any agreement, and the flow that would have served everyone best. The result was poor. Performance was low on average, and it changed a lot from year to year.",
       {
-       "key": "Judge an agreement by what flows, and when. A signature shows only what governments hoped."
+       "key": "Judge an agreement by how much water really flows, and when. A signature shows only what governments hoped."
       }
      ]
     },
@@ -1803,7 +1803,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Uzbekistan’s first president once warned that water disputes could lead to war. After 2016 the tone changed, and the new government stopped fighting the project in public. The World Bank helps to pay for it. In 2025, though, two people from Uzbekistan and Turkmenistan complained to the Bank’s Inspection Panel. They said that the effects downstream hadn’t been properly studied. The panel advised an investigation. In November 2025 the Bank’s directors decided against one. So “downstream” is not one voice either.",
+      "Uzbekistan’s first president once warned that water disputes could lead to war. After 2016 the tone changed, and the new government stopped fighting the project in public. The World Bank helps to pay for it. In 2025, though, two people from Uzbekistan and Turkmenistan complained to the Bank’s Inspection Panel. They said that the effects downstream hadn’t been properly studied. The panel advised an investigation. In November 2025 the Bank’s directors decided against one. So the downstream side doesn’t speak with one voice either.",
       "Afghanistan’s case is harder. It has a right to a share, and its people are among the poorest in the region. But it was never part of the water-sharing agreement that the five states made in 1992, and most states don’t recognize the Taliban authorities. Estimates of the loss vary. One model, published in 2026, found that the water left for the regions downstream could fall by about 28 to 43%. The higher figures add the effect of a warmer climate."
      ]
     },
@@ -1811,7 +1811,7 @@ ICA.addUnit({
      "h": "What the law says, and a dam with three owners",
      "body": [
       "Two principles guide most modern law on shared rivers ([[transboundary-water]]). The first is [[eura-equitable-use|equitable and reasonable use]]: each state gets a fair share, which depends on needs, people and nature. The second is the duty not to cause significant harm. Upstream states like to quote the first, and downstream states the second. A good agreement needs both.",
-      "One new plan tries to build the interests into the ownership. **Kambarata-1**, a 1,860-megawatt dam above Toktogul, is planned by Kyrgyzstan, Kazakhstan and Uzbekistan together. Kyrgyzstan would own 34%, and the other two 33% each. If all three pay for it and receive its power, all three have a reason to agree on the timing of the water. As of December 2026, the three governments have not yet signed the main agreement."
+      "One new plan tries to give the states shared interests by sharing the ownership. **Kambarata-1**, a 1,860-megawatt dam above Toktogul, is planned by Kyrgyzstan, Kazakhstan and Uzbekistan together. Kyrgyzstan would own 34%, and the other two 33% each. If all three pay for it and receive its power, all three have a reason to agree on the timing of the water. As of December 2026, the three governments have not yet signed the main agreement."
      ]
     },
     {
@@ -1844,7 +1844,7 @@ ICA.addUnit({
         [
          "Central Asia–China pipeline, since 2009",
          "Gas from Turkmenistan through Uzbekistan and Kazakhstan to China",
-         "One main buyer has a strong hand on the price."
+         "One main buyer has a lot of power over the price."
         ],
         [
          "[[eura-middle-corridor|Middle Corridor]]",
@@ -2253,7 +2253,7 @@ ICA.addUnit({
      "body": [
       "Armenian Christians tell the story of **Mesrop Mashtots**, a monk who created the Armenian alphabet around the year 405. Today its letters are carved, embroidered and drawn as birds and animals. UNESCO put Armenian letter art on its heritage list in 2019.",
       "Georgian has three alphabets, and all are still alive. *Mkhedruli* is used for everyday life. *Asomtavruli* (also called *Mrgvlovani*) and *Nuskhuri* are kept mainly by the Georgian Orthodox Church. UNESCO listed the living culture of the three in 2016.",
-      "Everyday Georgian has no capital letters at the start of a sentence or a name. It does have tall forms, called *mtavruli*, for headlines and signs. Computers couldn’t handle them properly until 2018, when they were added to Unicode, the world’s shared list of characters. Even an old alphabet needs new paperwork.",
+      "Everyday Georgian has no capital letters at the start of a sentence or a name. It does have tall forms, called *mtavruli*, for headlines and signs. Computers couldn’t handle them properly until 2018, when they were added to Unicode, the world’s shared list of characters. Even an old alphabet sometimes needs new technical work.",
       "A script can become a reason to stand up. In the spring of 1978, a draft constitution for Soviet Georgia left out the line that made Georgian the state language. On April 14, thousands of people, many of them students, marched in Tbilisi. The line was put back. Georgians still celebrate April 14 as the Day of the Georgian Language."
      ]
     },
@@ -2269,7 +2269,7 @@ ICA.addUnit({
       "This [[eura-latinization|latinization]] had several aims at once. Teachers hoped that a simpler alphabet would bring literacy. The Communist Party wanted distance from Islam. In those years it was also wary of looking like the old Russian empire, so it did *not* push Cyrillic. Terry Martin tells this story in *The Affirmative Action Empire* (2001).",
       "By the late 1930s the policy had turned around. Moscow now wanted Russian to be easy for everyone to learn, and between about 1938 and 1941 most of the new Latin alphabets became Cyrillic. Few people could object. This was the time of Stalin’s Terror. The Kazakh linguist **Akhmet Baitursynuly** had reformed the Arabic script so that it fitted Kazakh sounds. In December 1937 Baitursynuly was shot. Today Kazakhstan calls this scholar “Teacher of the Nation”.",
       {
-       "key": "Every change opened one door and closed another: to new schoolbooks, and away from a grandparent’s letters."
+       "key": "Every change gave readers new schoolbooks, but took them further from their grandparents’ letters."
       }
      ]
     },
@@ -2767,7 +2767,7 @@ ICA.addUnit({
        "ex": "**1. Name and place.** Kyrgyzstan, officially the Kyrgyz Republic. Independent since 1991. The capital is Bishkek. Neighbors: Kazakhstan, Uzbekistan, Tajikistan, China. Most of the country is high mountains.\n\n**2. People and languages.** About 7.5 million people (July 2026). Almost three in four are Kyrgyz. Uzbeks are the largest minority, mostly in the south, and there are Russians, Dungans, Uyghurs and others. Kyrgyz is the state language, and Russian is also official. In Bishkek you’ll hear both, often in one sentence.\n\n**3. Power.** Presidents lost power after protests in 2005, 2010 and 2020. Sadyr Japarov has led since January 2021. European observers called the parliamentary election of November 2025 efficiently run, but said the setting restricted the campaign. A presidential election is due on January 27, 2027, with nine registered candidates.\n\n**4. Work and money.** Farming, trade, gold mining and services. Many families depend on relatives who work in Russia, so a change in Russian rules is felt in Kyrgyz villages.\n\n**5. Careful here.** In June 2010, violence between Kyrgyz and Uzbeks in and around Osh killed about 470 people. An international inquiry found that most of the victims were Uzbeks and that Kyrgyz losses were heavy too. Parliament later declared the head of the inquiry unwelcome in the country. Don’t ask about it at a first dinner. Listen if someone tells you.\n\n**6. A normal day.** Tea, and round bread that nobody throws away. School, exams, football. The *Manas*, a very long epic poem, which storytellers passed on from memory.\n\n**Read:** Chingiz Aitmatov, *Jamila*, a short love story by the country’s best-known writer.\n\n**What I couldn’t check:** teachers’ pay this year. Ask the school.",
        "label": "A brief written in December 2026"
       },
-      "This brief has about 270 words. It was cut from twice as many. A list of all seven regions went out, and so did the height of the highest peak, because a teacher can look those up in a minute. The words on language stayed, because they change the first week of work.",
+      "This brief has about 270 words. It was cut from twice as many. A list of all seven regions went out, and so did the height of the highest peak, because a teacher can look those up in a minute. The words on language stayed, because they matter from the first week of work.",
       "Notice three more things. The election line reports both strengths and limits. The hardest event has a date, a source and a reaction. And the last line admits a gap."
      ]
     },
@@ -3447,7 +3447,7 @@ ICA.addUnit({
      "**A trap in US English.** “Caucasian” often means “white” there. The usage goes back to a race theory of 1795 that science has rejected. Write “from the Caucasus” for people of the region."
     ],
     "pro": [
-     "**National delimitation.** The union republics of Central Asia were created between 1924 and 1936. Arne Haugen (2003) uses party archives to show Central Asian communists negotiating over territory and categories. Francine Hirsch (2005) follows ethnographers and the census. Adrienne Edgar (2004) shows how a Turkmen national idea was built with, and sometimes against, ties of descent. Together they replace the picture of a single man drawing lines with a process that had many authors and one final authority.",
+     "**National delimitation.** The union republics of Central Asia were created between 1924 and 1936. Arne Haugen (2003) uses party archives to show Central Asian communists negotiating over territory and categories. Francine Hirsch (2005) follows ethnographers and the census. Adrienne Edgar (2004) shows how a Turkmen national idea was built with, and sometimes against, ties of descent. Together they replace the picture of a single man drawing lines with a process in which many people took part and one authority had the last word.",
      "**Regions as classifications.** UN statistics put the South Caucasus in Western Asia. The Council of Europe admitted all three states around 2000. Neither fact settles an argument about identity, because each category was made for a practical purpose. In a paper, name the classification that you use and say why it suits your question.",
      "**Azerbaijan** is also the name of a region in northwestern Iran with a large Azerbaijani-speaking population. Write “the Republic of Azerbaijan” when a reader could confuse the two.",
      "**Disputed places** need a line of their own: who uses which name, and what most states hold. Karabakh is *Qarabağ* in Azerbaijani, and many Armenians say *Artsakh*.",
@@ -3533,7 +3533,7 @@ ICA.addUnit({
      "**Azerbaijan’s argument.** Officials point to order, growth and regained territory. OSCE observers and rights groups point to jailed journalists and elections with no real alternatives."
     ],
     "pro": [
-     "**Explaining the difference.** Three factors appear often in the literature. *Resource income* lets a government fund security and services without broad taxation, which fits Azerbaijan better than its neighbors. *Elite unity* matters: Georgia’s and Armenia’s ruling groups split at decisive moments, and Azerbaijan’s did not. *War* pulls in both directions. Defeat in 2020 didn’t remove Armenia’s government at the ballot box, although many observers expected it to.",
+     "**Explaining the difference.** Three factors appear often in the literature. *Resource income* lets a government fund security and services without broad taxation, which fits Azerbaijan better than its neighbors. *Elite unity* matters: Georgia’s and Armenia’s ruling groups split at decisive moments, and Azerbaijan’s did not. *War* can work both ways. Defeat in 2020 didn’t remove Armenia’s government at the ballot box, although many observers expected it to.",
      "**Classifying regimes.** V-Dem’s 2026 report classes Georgia as an [[electoral-autocracy|electoral autocracy]]. Other indexes use other labels and thresholds. Report the index, the year and the category, and avoid mixing them in one table ({{democracy-indices}}).",
      "**Reading the peace process.** Separate four steps: agreement on a text, initialing, signature and ratification. The Washington meeting of August 2025 reached the second. Azerbaijan links signature to a change in Armenia’s constitution, which would need a referendum. Parliament must call that vote, and in December 2026 the government was six votes short. TRIPP, the planned route to Nakhchivan across southern Armenia, has its own framework between Armenia and the United States.",
      "**Sources.** For elections, pair the national commission with ODIHR. For Georgia and Armenia, independent local media are strong. For Azerbaijan, much independent reporting is produced abroad, because journalists have been imprisoned.",
@@ -3595,7 +3595,7 @@ ICA.addUnit({
      "**Practical obstacles.** Even with a right on paper, return depends on mines, housing, schools, jobs and trust. By October 2026, about 40,500 displaced people had returned to Karabakh and nearby districts, by Azerbaijan’s official count. The plan was 140,000 by the end of that year."
     ],
     "pro": [
-     "**A long “temporary”.** Internal displacement in Georgia has lasted for more than thirty years. A 2026 study based on fieldwork from 2016 to 2023 describes it as a chronic condition. New apartments improved daily life for many families. For some, they also made it clear that return was not coming soon.",
+     "**A long “temporary” situation.** Internal displacement in Georgia has lasted for more than thirty years. A 2026 study based on fieldwork from 2016 to 2023 describes it as a chronic condition. New apartments improved daily life for many families. For some, they also made it clear that return was not coming soon.",
      "**Meaning of home.** Peter Kabachnik, Joanna Regulska and Beth Mitchneck (2010) interviewed 118 displaced Georgians. Many described home as a journey and placed it in the past and in the future. Work on the villages of Kerkenj and Kyzyl-Shafag, which exchanged places by agreement in 1989, adds a different case. Even after a planned, peaceful move, people still spoke with pain about the home they had left.",
      "**Law and settlement.** The peace text initialed by Armenia and Azerbaijan in 2025 would have both states withdraw their international cases. States can end disputes between themselves. Whether this also ends the hopes of individuals is a hard question for lawyers and for negotiators.",
      "**Vocabulary.** Georgia uses “administrative boundary line” and “occupied territories”. The authorities in Sukhumi and Tskhinvali, and Russia, use “state border”. The UN General Assembly has passed repeated resolutions on the right of displaced people to return.",
@@ -3659,18 +3659,18 @@ ICA.addUnit({
     ],
     "builder": [
      "**Change from the top.** After protests and deaths in January 2022, Kazakhstan’s President Tokayev promised reform. A referendum in March 2026 approved a constitution with a one-chamber parliament, the Kurultai, elected for the first time that August. Officials call it modernization. Critics say that power still gathers in one office.",
-     "**Reform and its edges.** Uzbekistan ended the state’s forced labor in cotton. The ILO reported in March 2022 that the harvest of 2021 was free from systematic forced and child labor. In July of the same year, at least 21 people died after protests in Karakalpakstan.",
+     "**Reform and its limits.** Uzbekistan ended the state’s forced labor in cotton. The ILO reported in March 2022 that the harvest of 2021 was free from systematic forced and child labor. In July of the same year, at least 21 people died after protests in Karakalpakstan.",
      "**Change from below.** In Kyrgyzstan, crowds could remove presidents, but each new government gathered power again. Observers called the parliamentary election of November 2025 efficiently run, with a restricted campaign.",
      "**Minorities.** In Tajikistan, a UN expert warned in 2022 about a crackdown on the Pamiri minority. The government described its actions as a fight against crime and terrorism.",
      "**Partners.** Governments balance Russia, China, Türkiye, the EU, the US and one another. Kazakhstan calls this a multi-vector policy."
     ],
     "pro": [
-     "**Patronal politics.** Henry Hale (2015) describes systems in which people pursue power through networks of personal ties. A strong presidency gives every network a reason to join one pyramid. The danger comes when elites expect the leader to leave. The approach predicts cycles, and it warns against reading every uprising as democratization or every calm year as stability.",
+     "**Patronal politics.** Henry Hale (2015) describes systems in which people pursue power through networks of personal ties. A strong presidency gives every network a reason to join one “pyramid” with the leader at the top. The danger comes when elites expect the leader to leave. The approach predicts cycles, and it warns against reading every uprising as democratization or every calm year as stability.",
      "**Independent money.** Scott Radnitz (2010) argues that in Kyrgyzstan, early privatization created local elites with resources outside the state. When they were threatened, they could mobilize the communities that they had supported. In Uzbekistan, fewer elites had such independence.",
      "**What these theories leave open.** They focus on elites. Work on protest, labor migration, gender and religion looks at people who don’t appear in a diagram of networks. A good comparison uses both.",
      "**Evidence.** Data are uneven. Kyrgyzstan and Kazakhstan have the most surveys. Turkmenistan’s official statistics are widely doubted, and few outsiders can check them. State the gap instead of filling it with a guess.",
      {
-      "tip": "For an essay, compare two countries on one question over the same years. Five countries on everything becomes a list."
+      "tip": "For an essay, compare two countries on one question over the same years. If you compare five countries on everything, you only get a list."
      }
     ]
    },
@@ -3922,7 +3922,7 @@ ICA.addUnit({
      "**Read it three times:** as a citizen, as someone from a minority, and as an editor. Change at least one sentence each time."
     ],
     "pro": [
-     "**Selection is a claim.** A brief of 250 words leaves out almost everything, so the choice of topics carries an argument. If every box is about war and presidents, the reader learns that the country is a problem. If every box is about food and mountains, the reader learns that it has no politics. Balance the boxes, and then check the proportions.",
+     "**Your choice of facts makes a claim.** A brief of 250 words leaves out almost everything, so the choice of topics carries an argument. If every box is about war and presidents, the reader learns that the country is a problem. If every box is about food and mountains, the reader learns that it has no politics. Balance the boxes, and then check the proportions.",
      "**Indexes and labels.** A regime label comes from a particular project with its own definitions. Give the project and the year, as in “V-Dem, 2026”. Never average several indexes, because they measure different things ({{democracy-indices}}).",
      "**Surveys.** Ask how people were chosen, in which languages they were interviewed, and whether honest answers were safe. In closed systems, a high level of trust in the leader may partly show caution.",
      "**Sensitive events.** Give the date, the best available range, who counted, and how the parties describe the event. Then stop. A brief is not the place for a verdict.",

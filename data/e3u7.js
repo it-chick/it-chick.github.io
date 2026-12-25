@@ -537,7 +537,7 @@ ICA.addUnit({
         {
           h:"A third job: respect",
           body:[
-            "The same れる and られる endings have a third job: they make verbs **respectful**. [先生]{せんせい}はもう[帰]{かえ}られました means “The teacher has already gone home”, said with respect, not “was returned”. You will meet this in Lesson 14. [来]{こ}られる can do all three jobs: “have someone turn up on you” (suffering passive), “can come” and “come” (respectful).",
+            "The same れる and られる endings have a third job: they make verbs **respectful**. [先生]{せんせい}はもう[帰]{かえ}られました means “The teacher has already gone home”, said with respect, not “was returned”. You will meet this in Lesson 14. [来]{こ}られる can do all three jobs: “have someone show up and cause you trouble” (suffering passive), “can come” and “come” (respectful).",
             "So when you meet ～れる or ～られる, ask three questions. Is there a doer with に, or a thing that happened to someone? Then it is a passive. Does が mark what someone can do? Then it is a potential. Is the subject someone the speaker respects, doing an ordinary action? Then it is respect."
           ]
         },
@@ -1140,7 +1140,7 @@ ICA.addUnit({
             write:"1 … させてください → … させていただけませんか 2 …"
           },
           {
-            t:"Who made you, and who let you?",
+            t:"Who made you do things, and who let you?",
             how:[
               "Think about your childhood, school or a job.",
               "Write two sentences about someone who made others do things, and two about someone who let you do things (～させてくれました).",
@@ -1938,7 +1938,7 @@ ICA.addUnit({
               ex:"[来月]{らいげつ}、[駅前]{えきまえ}に[新]{あたら}しいカフェができるらしいです。\nApparently a new café is opening in front of the station next month.\n\nあおいさんは[今日]{きょう}、[来]{こ}ないらしいです。\nApparently Aoi isn’t coming today.",
               label:"らしい: apparently"
             },
-            "Compare [来]{こ}ないそうです: with そうです you are reporting a message more directly, often from a source you could name. With らしい you are less committed: it’s what people say, or what seems to be the case from what you heard."
+            "Compare [来]{こ}ないそうです: with そうです you are reporting a message more directly, often from a source you could name. With らしい you take less responsibility for it: it’s what people say, or what seems to be the case from what you heard."
           ]
         },
         {
@@ -2176,7 +2176,7 @@ ICA.addUnit({
             write:"Clue… → … ようです / … みたいです"
           },
           {
-            t:"Rumors and real things",
+            t:"Rumors and typical things",
             how:[
               "Write two sentences with らしい meaning “apparently”: things you have heard but can’t check.",
               "Write two with noun + らしい meaning “typical of”: weather, a person, a place.",
@@ -3684,7 +3684,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 204\"><defs><marker id=\"e3u7b1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><text x=\"170\" y=\"20\" text-anchor=\"middle\">Change over time</text><path class=\"d-ink\" d=\"M8 100H332\" stroke-width=\"2\" marker-end=\"url(#e3u7b1)\"/><rect class=\"d-lup\" x=\"14\" y=\"86\" width=\"144\" height=\"28\" rx=\"6\" stroke-width=\"2\"/><text x=\"86\" y=\"105\" text-anchor=\"middle\">なってきた</text><rect class=\"d-sage\" x=\"182\" y=\"86\" width=\"136\" height=\"28\" rx=\"6\" stroke-width=\"2\"/><text x=\"250\" y=\"105\" text-anchor=\"middle\">なっていく</text><path class=\"d-ink\" d=\"M170 68V132\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"60\" text-anchor=\"middle\">now</text><text class=\"s\" x=\"86\" y=\"140\" text-anchor=\"middle\">up to now</text><text class=\"s\" x=\"250\" y=\"140\" text-anchor=\"middle\">from now on</text><text class=\"s\" x=\"86\" y=\"158\" text-anchor=\"middle\">～てくる</text><text class=\"s\" x=\"250\" y=\"158\" text-anchor=\"middle\">～ていく</text><text class=\"s\" x=\"86\" y=\"188\" text-anchor=\"middle\">さむく なってきた</text><text class=\"s\" x=\"250\" y=\"188\" text-anchor=\"middle\">もっと さむく なっていく</text></svg>",
               alt:"A timeline with a mark for now in the middle. Before now: なってきた, up to now, ～てくる, with the example さむく なってきた (it has been getting colder). After now: なっていく, from now on, ～ていく, with the example もっと さむく なっていく (it will get colder and colder).",
-              cap:"Stand at “now”: a change coming toward you takes くる, a change going on ahead of you takes いく."
+              cap:"Imagine you’re standing at “now”: a change coming toward you takes くる, a change that goes on into the future takes いく."
             },
             {
               ex:"だんだん[寒]{さむ}くなってきましたね。\nIt’s been getting colder, hasn’t it?\n\n[日本]{にほん}の[生活]{せいかつ}に、[少]{すこ}しずつ[慣]{な}れてきました。\nI’ve been getting used to life in Japan, little by little.\n\nこれからも、[日本語]{にほんご}の[勉強]{べんきょう}を[続]{つづ}けていきたいです。\nI want to keep on studying Japanese from now on.\n\nあ、[雨]{あめ}が[降]{ふ}ってきました。\nOh, it’s started to rain.",
@@ -3994,7 +3994,7 @@ ICA.addUnit({
           body:[
             "**Answers to Your turn 1.** 1 [駅]{えき}がどこか、分かりません。 2 [試験]{しけん}がいつか、[知]{し}っていますか。 3 何を[買]{か}ったか、[覚]{おぼ}えていません。 4 だれが[来]{く}るか、聞いてみます。 The question goes into the plain form, です disappears, and か closes it.",
             "Common main verbs: 分かる, [知]{し}っている, [覚]{おぼ}えている, [忘]{わす}れる, 聞く, [教]{おし}える, [考]{かんが}える, [決]{き}める. Particles such as を and が after か are usually left out in speech: 何時に[始]{はじ}まるか(を)[知]{し}っていますか.",
-            "Embedded questions are also a polite way to ask, because they leave the listener room: [会議]{かいぎ}が何時か、[教]{おし}えてもらえませんか sounds softer than [会議]{かいぎ}は何時ですか."
+            "Embedded questions are also a polite way to ask, because they put less pressure on the listener: [会議]{かいぎ}が何時か、[教]{おし}えてもらえませんか sounds softer than [会議]{かいぎ}は何時ですか."
           ]
         },
         {
@@ -4085,7 +4085,7 @@ ICA.addUnit({
                 ["どこかどうか分かりません", "どこか分かりません", "With a question word, no どうか."]
               ]
             },
-            "One false friend: どうか on its own, as in どうかよろしくお[願]{ねが}いします, is a different word meaning “please, I beg you”. In ～かどうか it always follows か.",
+            "One trap: どうか on its own, as in どうかよろしくお[願]{ねが}いします, is a different word meaning “please, I beg you”. In ～かどうか it always follows か.",
             "The full reference for this lesson, with notes for later levels, is in {{direction-and-embedded-questions}}."
           ]
         },
@@ -4801,7 +4801,7 @@ ICA.addUnit({
               ex:"[浜田]{はまだ}はただいま[出]{で}かけております。\nMrs. Hamada is out at the moment.\n(said by Aoi at her grandmother’s tea shop, to a supplier on the phone)",
               label:"ウチ・ソト"
             },
-            "Inside the family, Aoi says おばあちゃん, and neighbors call the owner [浜田]{はまだ}さん. To an outside caller on store business, the owner is on Aoi’s side, so the name goes bare and the verb is humble. Schools and universities are looser: there, people usually keep 先生 even when they speak to outsiders. The common traps are collected in {{keigo-mistakes}}."
+            "Inside the family, Aoi says おばあちゃん, and neighbors call the owner [浜田]{はまだ}さん. To an outside caller on store business, the owner is on Aoi’s side, so Aoi uses just the name, with no title, and the verb is humble. Schools and universities are looser: there, people usually keep 先生 even when they speak to outsiders. The common traps are collected in {{keigo-mistakes}}."
           ]
         },
         {
@@ -5370,7 +5370,7 @@ ICA.addUnit({
         ],
         pro:[
           "**Negatives of appearance そう.** For adjectives, ～なさそう ([高]{たか}くなさそう). For verbs, textbooks give ～そうにない or ～そうもない ([雨]{あめ}は[降]{ふ}りそうにない, it doesn’t look like it will rain); in speech you will also hear [降]{ふ}らなそう, the form most guides accept, and, more and more, [降]{ふ}らなさそう.",
-          "**ようだ or らしい?** Both can present an inference. ようだ leans on the speaker’s own observation and judgment; らしい leans on information from outside (what people say, what you read) and sounds more detached. So a doctor examining you would say かぜのようですね, while you would pass on a rumor with らしい. Many sentences allow either.",
+          "**ようだ or らしい?** Both can present an inference. ようだ relies on the speaker’s own observation and judgment; らしい relies on information from outside (what people say, what you read) and sounds more detached. So a doctor examining you would say かぜのようですね, while you would pass on a rumor with らしい. Many sentences allow either.",
           "**みたい in casual speech** covers both: it can report a conclusion from clues and pass on something heard (～みたいよ). In writing, use ようだ or a hearsay pattern.",
           "**Written equivalents.** In reports and academic writing, ～ようである and ～と[考]{かんが}えられる present careful conclusions, and ～とのことだ or ～という reports hearsay. See {{hedging-japanese}} in the Academic Japanese track.",
           "**Other ように.** Don’t confuse these with ～ように meaning “so that” ([忘]{わす}れないように[書]{か}きます) or ～ようにする (make an effort to). Nor with ～っぽい, a casual suffix meaning “-ish, seems”.",
@@ -5440,7 +5440,7 @@ ICA.addUnit({
         ],
         pro:[
           "**Tendencies, not rules.** Verbs in -aru are almost always intransitive (exceptions such as [預]{あず}かる and [教]{おそ}わる take を), and most verbs in ～す are transitive, but -eru can go either way ([変]{か}える is transitive, [消]{き}える intransitive) and some verbs have no partner at all. A few verbs work both ways: [開]{ひら}く (open: [本]{ほん}を[開]{ひら}く, [花]{はな}が[開]{ひら}く), and [終]{お}わる, which is mainly intransitive but also used with を ([授業]{じゅぎょう}を[終]{お}わります); [終]{お}える is the textbook transitive.",
-          "**Responsibility.** Because intransitive verbs describe events without a doer, they are the natural choice for notices and neutral reports (ドアが[閉]{し}まります). When you caused an accident, the transitive verb owns it: お[皿]{さら}を[割]{わ}ってしまいました. Using only the intransitive in an apology can sound evasive.",
+          "**Responsibility.** Because intransitive verbs describe events without a doer, they are the natural choice for notices and neutral reports (ドアが[閉]{し}まります). When you caused an accident, the transitive verb shows that you take responsibility: お[皿]{さら}を[割]{わ}ってしまいました. Using only the intransitive in an apology can sound evasive.",
           "**～てある with を.** Besides the が pattern, you will hear ～をVてある when the speaker focuses on their own preparations (ホテルを[予約]{よやく}してある). Textbooks teach the が pattern first.",
           "**Passives and pairs.** Intransitive verbs can only form the suffering passive ([雨]{あめ}に[降]{ふ}られた). Don’t use the passive of a transitive verb where an intransitive partner exists: ドアが[開]{あ}きました is the natural “the door opened”, while ドアが[開]{あ}けられました stresses that someone opened it.",
           "**Dictionaries** mark each verb: JMdict-based dictionaries such as Jisho.org label verbs “Transitive verb” or “Intransitive verb”. Note that the potential of [入]{はい}る, [入]{はい}れる, is spelled like [入]{い}れる (put in)."
@@ -5553,10 +5553,10 @@ ICA.addUnit({
           "**What they share.** Most of these patterns attach to plain forms or to verb stems, which is why Unit 5’s plain forms matter so much at this level. Nouns and な-adjectives are the usual trouble spots: check whether the pattern wants だ, な, の or nothing."
         ],
         pro:[
-          "**Near neighbors to keep apart.** Passive and potential ([食]{た}べられる), appearance and hearsay (おいしそう and おいしいそう), ～ている and ～てある, ～のに and ～けど, ～ながら (one person) and ～[間]{あいだ} (two people), and respectful and humble verbs. JLPT grammar questions ask you to choose the right form for a gap or to put parts of a sentence in order ({{jlpt-overview}}), so practice choosing between such pairs in context.",
+          "**Similar patterns that are easy to mix up.** Passive and potential ([食]{た}べられる), appearance and hearsay (おいしそう and おいしいそう), ～ている and ～てある, ～のに and ～けど, ～ながら (one person) and ～[間]{あいだ} (two people), and respectful and humble verbs. JLPT grammar questions ask you to choose the right form for a gap or to put parts of a sentence in order ({{jlpt-overview}}), so practice choosing between such pairs in context.",
           "**Form families.** The passive, causative and potential are all built on verb stems in similar ways and all become ichidan verbs: [書]{か}かれる, 書かせる, 書ける. Practicing them side by side, verb by verb, is more efficient than learning them one at a time.",
           "**Particles before のに and し.** Nouns and な-adjectives take な before のに (and ので) but だ before し (and から). It is a small detail that tests like to check.",
-          "**Edges of the list.** Some patterns appear at N4 in one source and at N3 in another, for example the causative-passive, ～らしい meaning “typical of”, and keigo beyond the basic verbs. This track teaches them at N4 at a recognition level. Don’t worry if your textbook draws the line elsewhere.",
+          "**Patterns on the border between levels.** Some patterns appear at N4 in one source and at N3 in another, for example the causative-passive, ～らしい meaning “typical of”, and keigo beyond the basic verbs. This track teaches them at N4 at a recognition level. Don’t worry if your textbook puts them at a different level.",
           "**Next steps.** Unit 8 covers N4 kanji and reading. For listening practice with these patterns, the Japan Foundation’s free Irodori Elementary 2 and Pre-Intermediate books cover the passive, ～ながら, ～し, the causative, ～らしい, ～のに and keigo, each in an everyday situation."
         ]
       },
@@ -5730,7 +5730,7 @@ ICA.addUnit({
           "**くる for things coming at you.** Besides physical movement, ～てくる marks actions and feelings directed at the speaker: [急]{きゅう}に[話]{はな}しかけてきた (suddenly started talking to me), [悲]{かな}しくなってきた (I started to feel sad). This is one way Japanese shows the speaker’s viewpoint without saying [私]{わたし}.",
           "**ていく for disappearing.** ～ていく can describe something moving away out of sight or out of existence: [鳥]{とり}が[飛]{と}んでいった (the bird flew off), [人]{ひと}が[減]{へ}っていく (people keep decreasing).",
           "**Written forms.** In writing, embedded questions often keep the particle: [何]{なに}が[問題]{もんだい}なのかを[考]{かんが}える (consider what the problem is). The explanatory の (～のか, ～のかどうか) is common in both speech and writing and adds a feeling of “what the situation is”.",
-          "**Politeness.** An embedded question softens a request because it asks about the listener’s knowledge rather than demanding an answer: [何時]{なんじ}に[着]{つ}くか[教]{おし}えていただけますか. ～かどうか[分]{わ}かりませんが… is a common cushion before a suggestion: うまくいくかどうか分かりませんが、やってみます (I don’t know whether it will work, but I’ll try).",
+          "**Politeness.** An embedded question softens a request because it asks about the listener’s knowledge rather than demanding an answer: [何時]{なんじ}に[着]{つ}くか[教]{おし}えていただけますか. ～かどうか[分]{わ}かりませんが… is often used to introduce a suggestion gently: うまくいくかどうか分かりませんが、やってみます (I don’t know whether it will work, but I’ll try).",
           "**Next steps.** At N3, change over time continues with ～ようになる (come to do, reach the point where) and ～ようにする (make a point of), in Unit 9 ({{purpose-you-ni-tame-ni}})."
         ]
       },
@@ -6230,7 +6230,7 @@ ICA.addUnit({
       id:"e3u7-q27",
       lesson:"e3u7-l3",
       level:2,
-      q:"Your friend arrives smiling from ear to ear. What do you say?",
+      q:"Your friend arrives with a very big smile. What do you say?",
       options:[
         {t:"[楽]{たの}しそうですね。", ok:true, why:"You judge by your friend’s face, so use the そう for how someone looks."},
         {t:"[楽]{たの}しいそうですね。", why:"[楽]{たの}しいそうですね means “I hear you’re having fun”, and that’s odd to say to your friend’s face."},

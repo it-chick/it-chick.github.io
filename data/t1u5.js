@@ -314,7 +314,7 @@ ICA.addUnit({
         ["**Reject all** or **Necessary only**","Only the cookies the site needs to work"],
         ["**Manage**, **Settings** or **Options**","A list of switches, often with some turned on already. Turn off what you don’t want, then tap **Save** or **Confirm choices**."]
       ]},
-      "Many banners make **Accept all** big and bright, and hide the other choice behind a small link. That design is on purpose. Lesson 10 shows other designs like it. You can take the small link.",
+      "Many banners make **Accept all** big and bright, and hide the other choice behind a small link. That design is on purpose. Lesson 10 shows other designs like it. You can still choose the small link.",
       {h:"Your turn 2"},
       "Most sites also let you change your choice later. Open a news or shopping site you use. Scroll to the very bottom of the page and look for a link such as **Cookie settings**, **Privacy choices** or **Manage cookies**.",
       {ol:[
@@ -350,7 +350,7 @@ ICA.addUnit({
         "**“Safari users can’t be tracked.”** Safari blocks third-party cookies, but fingerprinting, pixels and sign-ins still work.",
         "**“A cookie banner choice lasts forever.”** It is itself stored in a cookie. If you clear cookies, the site asks again."
       ]},
-      {key:"Block third-party cookies if your browser allows them, tap the plain choice on cookie banners, and use private windows to protect yourself from other people at your device."}
+      {key:"Block third-party cookies if your browser allows them, say no to optional cookies on banners, and use private windows to protect yourself from other people at your device."}
     ]}
    ],
    try:[
@@ -1190,7 +1190,7 @@ ICA.addUnit({
         ["Unequal choices","A big bright “Accept all” and a small gray “Manage settings”"]
       ]},
       "Laws are catching up. In the EU, a law called the **Digital Services Act** (Article 25) says online platforms must not design their screens to deceive or manipulate users. It names examples, such as making canceling harder than signing up, and asking again and again for a choice you already made. Regulators elsewhere, including the FTC, have also acted against such designs.",
-      {tip:"When a screen makes you feel rushed, guilty or confused, slow down. That feeling is often the design working. Look for the plain option. If a company makes canceling unreasonably hard, take a screenshot: it helps if you need to complain."}
+      {tip:"When a screen makes you feel rushed, guilty or confused, slow down. That feeling is often the design working. Look for the simple way to say no. If a company makes canceling unreasonably hard, take a screenshot: it helps if you need to complain."}
     ]},
     {h:"Screen-time tools you already have", body:[
       "Every major system has built-in tools to see how you use your device and to add limits. The names change between versions, so if a menu doesn’t match, search the Settings app for “screen time”, “wellbeing” or “focus”.",
@@ -1201,7 +1201,7 @@ ICA.addUnit({
         ["Windows 10 and 11","**Focus** or **Focus assist**, and **Do not disturb**; **Microsoft Family Safety** for families","Quiet times that silence notifications. Family Safety (at account.microsoft.com/family) sets screen-time limits for family members."],
         ["ChromeOS","**Focus** (select the time at the bottom right, then **Focus**); **Google Family Link** for children","A focus timer with Do Not Disturb. Family Link manages children’s accounts."]
       ]},
-      "Often the most useful tool is the plainest: the **notification settings** for each app. Allow notifications from people and things that need you. Switch off the rest, or let them arrive silently.",
+      "Often the most useful tool is the simplest: the **notification settings** for each app. Allow notifications from people and things that need you. Switch off the rest, or let them arrive silently.",
       {h:"Your turn 2"},
       "Pick one app whose notifications you don’t need, such as a shopping app or a game. Turn its notifications off.",
       {ol:[
@@ -1229,7 +1229,7 @@ ICA.addUnit({
         "Or, inside a video app, open its settings and turn **Autoplay** off."
       ]},
       "**Expected:** the app now shows the limit you chose (Android shows a small timer next to it), or the next video no longer starts by itself.",
-      {tip:"If screen use is tangled up with feeling low, anxious or alone, that deserves care in its own right. Talking to someone you trust, or to a health professional, is a strong step."},
+      {tip:"If screen use is connected with feeling low, anxious or alone, that deserves care in its own right. Talking to someone you trust, or to a health professional, is a strong step."},
       {key:"These designs work on everyone. Noticing them isn’t about blaming yourself. It is about putting a few stopping points back in."}
     ]}
    ],
@@ -1539,7 +1539,7 @@ ICA.addUnit({
       "Trackers have adapted: **first-party tracking** via code served from the site’s own domain (or CNAME-cloaked subdomains), **server-side tagging**, **link decoration** (identifiers added to URLs, which some browsers now strip), and **email-based identifiers** created from a hashed email address when you sign in or subscribe. These survive third-party cookie blocking.",
       "**Fingerprinting** uses high-entropy signals: canvas and WebGL rendering differences, audio processing, fonts, screen and time zone, plus the IP address. Browsers counter it by reducing exposed detail, adding noise, or presenting a standardized configuration.",
       "Real-time bidding shares information about the user and page with many bidders in each ad auction, which regulators in Europe have criticized as hard to reconcile with data-protection principles.",
-      {tip:"Practical stack for most people: a browser with strong default protection (or Chrome with third-party cookies blocked), fewer browser extensions, signing out of large accounts when you don’t need them, deleting the mobile advertising ID, and periodic people-search opt-outs."}
+      {tip:"A practical setup for most people: a browser with strong default protection (or Chrome with third-party cookies blocked), fewer browser extensions, signing out of large accounts when you don’t need them, deleting the mobile advertising ID, and periodic people-search opt-outs."}
      ]
     },
     related:["digital-footprint","ad-personalisation","cookies-cache","private-browsing"],
@@ -1773,7 +1773,7 @@ ICA.addUnit({
      ],
      pro:[
       "GDPR Articles 13 and 14 list what a privacy notice must contain: controller identity and contact, DPO contact, purposes and lawful bases, legitimate interests relied on, recipients, international transfers and safeguards, retention periods or criteria, the rights available, the right to withdraw consent, the right to complain to a regulator, whether providing data is required, and any automated decision-making with meaningful information about the logic.",
-      "Layered notices (a short summary linking to detail) and just-in-time notices (explanations at the moment of collection) are encouraged by regulators. A policy that buries key uses in long text may fall short of the transparency principle.",
+      "Layered notices (a short summary linking to detail) and just-in-time notices (explanations at the moment of collection) are encouraged by regulators. A policy that hides important uses in long text may fall short of the transparency principle.",
       "Policies change. Many services notify you of changes by email or banner; the old version is often archived. Comparing versions can reveal new data uses, such as using content to train AI models.",
       {tip:"For a quick comparison of several apps, look at the same three things in each: whether data is sold or shared for advertising, retention, and how to delete your account."},
       "A privacy policy is a statement of practice, not proof. Regulators enforce against policies that misdescribe practices, so inaccurate statements carry legal risk for the company.",
@@ -2006,13 +2006,13 @@ ICA.addUnit({
       "It also lists **autoplay** and **nagging** (repeated requests with “Not now” instead of “No”).",
       "In the EU, Article 25 of the **Digital Services Act** bans online platforms from interfaces that deceive or manipulate users, naming practices such as giving more prominence to certain choices, repeatedly asking for a choice already made, and making canceling harder than subscribing.",
       {tip:"Screenshots of a dark pattern (with the date) help if you complain to the company, a consumer body or a regulator."},
-      "Practical counter-moves: turn off autoplay where the app allows it, switch off non-essential notifications, decide before you open an app what you came for, and pause when a screen makes you feel rushed or guilty. When canceling a subscription, look for the account or billing page on the website as well as in the app."
+      "Practical ways to fight back: turn off autoplay where the app allows it, switch off non-essential notifications, decide before you open an app what you came for, and pause when a screen makes you feel rushed or guilty. When canceling a subscription, look for the account or billing page on the website as well as in the app."
      ],
      pro:[
       "Attention design draws on behavioral research: variable rewards, loss aversion (streaks), social proof (counts of likes and viewers), defaults and friction. Defaults are powerful because many people never change them, which is why regulators focus on default privacy settings and the relative ease of “accept” versus “reject”.",
       "Taxonomies of deceptive design include sneaking (hidden costs, sneak into cart), urgency, misdirection (visual interference, trick questions), social proof, scarcity, obstruction (roach motel, hard cancellation), forced action (forced registration, privacy zuckering) and nagging.",
       "Regulation is spreading across consumer protection (unfair practices), data protection (consent must be freely given; withdrawing as easy as giving), platform regulation (DSA Article 25) and subscription rules in several jurisdictions.",
-      "For individuals, the most practical counters are changes to your setup: turn off autoplay and non-essential notifications, add timers or grayscale, and keep payment details out of apps where impulse purchases are designed in.",
+      "For individuals, the most practical defenses are changes to your setup: turn off autoplay and non-essential notifications, add timers or grayscale, and keep payment details out of apps where impulse purchases are designed in.",
       {tip:"Designers can choose ethical alternatives: clear stopping points, equal-weight choices, honest scarcity, and cancellation as easy as sign-up."},
       "Measurement matters: A/B testing lets companies compare designs on millions of users and keep whichever increases engagement or revenue, which is how manipulative patterns can spread without anyone deciding to manipulate.",
       "For children, many regulators now treat engagement-maximizing features as a specific risk, and some laws set design codes for services likely to be used by children."

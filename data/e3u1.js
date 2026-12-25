@@ -80,7 +80,7 @@ ICA.addUnit({
         body:[
           "The endings written in hiragana after a kanji, like the みます in [飲]{の}みます, are called [[okurigana]]. You will meet them properly in Unit 4.",
           "There are many kanji. The official list for general use ([常用漢字]{じょうようかんじ}, *jōyō kanji*) has 2,136 of them. That is why you start with kana. With hiragana you can already write **any** Japanese word by its sound, even before you know its kanji. Hiragana has 46 basic shapes, plus a few marks and small kana you will meet later in this unit. Children’s books and learner materials do exactly that.",
-          {tip:"Writing a word in hiragana when you don’t know its kanji is normal and correct. Japanese children and adults do it too. As you learn kanji, you will switch common words over."}
+          {tip:"Writing a word in hiragana when you don’t know its kanji is normal and correct. Japanese children and adults do it too. As you learn kanji, you will switch common words over to kanji."}
         ]
       },
       {h:"Label a sentence yourself",
@@ -99,7 +99,7 @@ ICA.addUnit({
           "In 2025 Japan’s government issued a new official romaji standard (Cabinet Notice No. 4 of 2025). It replaced the 1954 rules, which preferred spellings such as *si* and *tu*, with spellings close to Hepburn. It allows long vowels either with a mark (*Ōno*) or doubled (*Oono*), and it writes ん as *n* everywhere. Older signs and books may still use other spellings, so don’t be surprised to see *Tokyo*, *Tōkyō* and *Toukyou*."
         ]
       },
-      {h:"Why to cross the bridge quickly",
+      {h:"Why cross the bridge quickly",
         body:[
           "Romaji is a useful bridge for this first unit, so you will see it next to the kana here. From Unit 2 on, examples drop it. There are good reasons to cross the bridge quickly:",
           {
@@ -699,7 +699,7 @@ ICA.addUnit({
         {t:"Keep your daily Kanji Lab review going",
           how:[
             "Do today’s reviews in the hiragana deck before adding new cards.",
-            "When a look-alike pair catches you (き/さ, さ/ち, ぬ/ね), write the pair and its difference in your notes."
+            "When a look-alike pair confuses you (き/さ, さ/ち, ぬ/ね), write the pair and its difference in your notes."
           ]
         }
       ]
@@ -804,7 +804,7 @@ ICA.addUnit({
       },
       {h:"A memory trick for look-alikes",
         body:[
-          "A mnemonic can carry the difference. For example: ぬ (*nu*) is a bowl of **noo**dles with a loop of noodle at the end; め (*me*) is the same bowl “**me**ssed up” with no loop. Make your own: the sillier, the better you remember it.",
+          "A mnemonic can help you remember the difference. For example: ぬ (*nu*) is a bowl of **noo**dles with a loop of noodle at the end; め (*me*) is the same bowl “**me**ssed up” with no loop. Make your own: the sillier, the better you remember it.",
           "One more print note: り is often printed as one connected shape, but it is handwritten in two strokes. Both are correct.",
           {lab:"kl-hiragana", t:"Practice: the hiragana deck, all 46 basic kana"}
         ]
@@ -1198,7 +1198,7 @@ ICA.addUnit({
           "The answers are at the start of the next part."
         ]
       },
-      {h:"Two patterns that catch everyone: えい and おお",
+      {h:"Two patterns that confuse everyone: えい and おお",
         body:[
           "**Answer to Your turn 2.** 1 おじいさん, 2 ゆうき, 3 ちいさい, 4 くうこう. A long *ū* takes う, and the long *ō* in *kūkō* takes う too, as most long *ō* sounds do.",
           {
@@ -2401,7 +2401,7 @@ ICA.addUnit({
         "**Why spacing works.** A large review by Cepeda and colleagues (2006, *Psychological Bulletin*) found that spacing study sessions improves long-term recall compared with massed study, and that the best gap grows with how long you need to remember. Retrieval practice (recalling before checking) adds to the effect. Leitner-style boxes combine both.",
         "**Mnemonics with care.** Picture mnemonics speed up first learning, but the aim is automatic recognition. Once a kana is fast, let the story fade. Make mnemonics that encode the **distinguishing feature** of look-alikes (the loop of ぬ, the rising stroke of シ), not just the whole shape.",
         "**Production as well as recognition.** Reading cards train recognition. Add writing from memory (cover the chart, write a row) and typing (romaji input) so that you can produce kana too.",
-        "**Reading early.** Reading real words builds the link from shape to sound to meaning, and katakana loanwords give quick wins. [[graded-reader|Graded readers]] and children’s books in hiragana are useful bridges.",
+        "**Reading early.** Reading real words builds the link from shape to sound to meaning, and katakana loanwords bring quick success. [[graded-reader|Graded readers]] and children’s books in hiragana are useful bridges.",
         "**After kana.** Kana open the door to the rest of Japanese: grammar in Unit 2, kanji in Unit 4. Keep kana reviews short and daily until reading them takes no effort at all.",
         "**Speed as the goal.** Knowing a kana is not the same as reading it fluently. A useful check is to read a line of hiragana aloud at speaking pace; any kana that makes you pause deserves extra review."
       ]},

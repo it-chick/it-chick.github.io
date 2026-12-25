@@ -135,7 +135,7 @@ ICA.addUnit({
               ["Typing the code", "Knowing the people who will use it"],
               ["Remembering exact names and symbols", "Deciding what the app must never do"],
               ["Starting from an empty file", "Seeing that something is wrong"],
-              ["Writing a second version of the same thing", "Answering for the result"]
+              ["Writing a second version of the same thing", "Being responsible for the result"]
             ]},
           "The right column needs what you learned in Units 1 to 12. You can’t judge a page if you can’t read it."
         ]},
@@ -163,7 +163,7 @@ ICA.addUnit({
           {ol:[
               "Open the Web Lab’s Blank page. Put the first piece in the **HTML** tab and the second in the **JavaScript** tab. If a tab already has code, choose **Replace**.",
               "In the Preview, add **Drill** and **Ladder**.",
-              "Now stop being polite. Try at least three names that a tired or curious person could type. Include one with an HTML tag around a word.",
+              "Now stop being gentle with the page. Try at least three names that a tired or curious person could type. Include one with an HTML tag around a word.",
               "Write down each name and what the page showed."
             ]},
           "Look at the script too. Which line would you ask about?"
@@ -334,7 +334,7 @@ ICA.addUnit({
               "Does it have to work with no signal?",
               "May it load fonts or scripts from other sites?"
             ]},
-          "For a toy, any answer will do. For the people in a lending list, two of these answers decide who can see their names.",
+          "For a toy, any answer is fine. For the people in a lending list, two of these answers decide who can see their names.",
           "A [[app-ai-brief-term|brief for an AI tool]] is one page that answers the questions you care about. You write it once, before any code. Then you give it to the tool at the start, and you use it yourself in every check."
         ]},
         {h:"Six parts", body:[
@@ -363,7 +363,7 @@ ICA.addUnit({
               ["The rule", "Whom it protects"],
               ["Nothing goes to another address", "The borrowers: their names stay on one phone"],
               ["Typed text is never HTML", "Everyone who opens the list (Lesson 1)"],
-              ["No deleting without asking", "The person with the phone, on a bad day with a cold thumb"]
+              ["No deleting without asking", "The person with the phone, on a bad day when a cold thumb taps the wrong thing"]
             ]},
           "Call it the [[app-ai-never-list|never list]]. It differs from a “not now” list. Photos of the tools are “not now”: a fine idea for later. Sending names to a stranger is “never”.",
           "To write yours, finish this sentence three times: “I would be ashamed if the app…”"
@@ -692,7 +692,7 @@ ICA.addUnit({
     },
     {
       id:"t2u13-l4", title:"Read the change before you accept it", minutes:60,
-      hook:{q:"The tool’s message says: “I added the search field and tidied the page a little to make room for it.” Which part needs the closest look?", options:["“I added”", "“the search field”", "“tidied the page a little”", "“to make room for it”"], answer:2, reveal:"**“tidied the page a little”.** You asked for a search field. Nobody asked for tidying, and the word doesn’t say what was moved or removed. The message is about to become a real case: it is the answer from Round 5."},
+      hook:{q:"The tool’s message says: “I added the search field and tidied the page a little to make room for it.” Which part needs the closest look?", options:["“I added”", "“the search field”", "“tidied the page a little”", "“to make room for it”"], answer:2, reveal:"**“tidied the page a little”.** You asked for a search field. Nobody asked for tidying, and the word doesn’t say what was moved or removed. You’ll see this message again below: it is the answer from Round 5."},
       goals:[
         "Read a diff in an order that shows the biggest risks first",
         "Find a removed feature and a changed test in real changes",
@@ -779,7 +779,7 @@ ICA.addUnit({
               ["Ask", "A line isn’t clear yet", "“What does this line do, and what happens without it?”"],
               ["Refuse", "It breaks the brief, removes something or adds something you didn’t ask for", "What you saw, what the brief says, what to do instead"]
             ]},
-          "You don’t need to be rude or sorry when you refuse. The tool has no feelings. You owe your care to the people who use the app.",
+          "You don’t need to be rude or sorry when you refuse. The tool has no feelings. The people you need to care about are the ones who use the app.",
           "A clear refusal has three parts. Look at the last request again: what happened, which rule it breaks, what to do now."
         ]},
         {h:"Where you’ll see this", body:[
@@ -942,7 +942,7 @@ ICA.addUnit({
         {h:"Everything that worked before", body:[
           "A new feature gets all the attention. So keep a list of the old ones, and go through it after **every** step:",
           {ex:"☐ Add   ☐ Lend   ☐ Return   ☐ Reload\n☐ Download   ☐ Open   ☐ Search", label:"The feature list of our example app", mono:true},
-          "In Round 5, this list had the missing button on it. The diff showed it, and the list would have shown it too. Two nets are better than one.",
+          "In Round 5, this list had the missing button on it. The diff showed it, and the list would have shown it too. Two ways to catch a mistake are better than one.",
           "Programmers call this a [[app-ai-regression-check|regression check]]: a check that a change hasn’t made something worse. Each new feature adds one line to the list. It takes a few minutes, and it is the first thing people stop doing when they are tired."
         ]},
         {h:"Can your tests fail?", body:[
@@ -977,7 +977,7 @@ ICA.addUnit({
         {h:"Where you’ll see this", body:[
           {list:[
               "**On online forms:** a form that refuses your name because of a hyphen was tested by people without one.",
-              "**In calendars:** an event that moves by a day when you travel is a cousin of the date mistake in this lesson.",
+              "**In calendars:** an event that moves by a day when you travel is similar to the date mistake in this lesson.",
               "**In a new kitchen:** try all the old switches after the electrician has added one."
             ]}
         ]},
@@ -1041,7 +1041,7 @@ ICA.addUnit({
           ]},
         {id:"t2u13-l5-x7", after:4, type:"explain", q:"Why should you test old features after adding a new one? Use Round 5 as your example.", size:"3–4 sentences", model:"A change can break something that nobody was thinking about. In Round 5, the search worked and all tests passed, but the download button had disappeared. The tests didn’t cover the page. Only the red lines in the diff or the feature list could show it, so go through the whole list each time.", points:["Says that a change can break old features", "Mentions the missing download button", "Says that the tests didn’t notice"]}
       ],
-      apply:{intro:"Give your app a hard time.", tasks:[
+      apply:{intro:"Try hard to break your app.", tasks:[
           {t:"Write and run a test plan", how:[
               "Make a table with three columns: I do this, it should, it did.",
               "Write six tests or more. Use at least four different strangers, and the three difficult inputs from Lesson 1.",
@@ -1248,10 +1248,10 @@ ICA.addUnit({
       apply:{intro:"Check your own app for things that leave.", tasks:[
           {t:"Do a privacy check", how:[
               "Search all your files for `http`, `fetch`, `<script src=` and `<link`. Write down each address and its reason.",
-              "Search for `key`, `password` and `token`. Is each hit only a label?",
+              "Search for `key`, `password` and `token`. Is each result only a label?",
               "On a computer, open the Network panel, reload and use every feature. On a phone, do the two searches with care.",
               "Look in your folder or repository. Is there a real backup or a real name? Take it out. If it is in a public repository, read Unit 7, Lesson 10 about the history.",
-              "Read the expert table. Does your app, or your plan for version 2, touch one of its lines? Write what you will do instead."
+              "Read the expert table. Does your app, or your plan for version 2, match one of its rows? Write what you will do instead."
             ], write:"Addresses I found, and why… Secrets: none / … Real data: none / … My app needs an expert for…"}
         ], proof:"A short privacy note: every address with a reason, no secrets, no real data, and one sentence about what you won’t build alone."},
       read:[
@@ -1493,7 +1493,7 @@ ICA.addUnit({
               ["8", "Two fixes that didn’t work", "Found the cause and described the fix"]
             ]},
           "Read the right column from top to bottom. Two rounds needed nothing. In the others, someone had to notice a problem and decide what to do. If you found some of them yourself, that person was you.",
-          "Nothing in this column needed fast typing. It needed knowing what `innerHTML` does, what UTC is, and what the brief says."
+          "Nothing in this column needed fast typing. What it needed was to know what `innerHTML` does, what UTC is, and what the brief says."
         ]},
         {h:"The same job in two styles", body:[
           "The hand-built app from Unit 12 and the AI version pass the same feature tests. A backup from one opens in the other. But they aren’t twins. Both of these functions are about the order of the list:",
@@ -1582,7 +1582,7 @@ ICA.addUnit({
           {list:[
               "**With a calculator:** it is faster, and it helps most when you can feel that a result is wrong.",
               "**With translation tools:** the person who knows both languages gets the most out of them.",
-              "**In job talks:** “Did you use AI?” is an easy question if you have a log and can explain your code."
+              "**In job interviews:** “Did you use AI?” is an easy question if you have a log and can explain your code."
             ]}
         ]},
         {h:"Common mistakes", body:[
@@ -1705,9 +1705,9 @@ ICA.addUnit({
           "Many coding agents read a file with standing instructions at the start of each session. The name of the file depends on the tool. Such a file is a good place for “How we work”. Keep it short, because every line takes part of the space that the model can use.",
           {h:"How exact should it be?"},
           {list:[
-              "Fix what is expensive to change later: the shape of the data, the storage key, the languages, the limits.",
+              "Decide early what is expensive to change later: the shape of the data, the storage key, the languages, the limits.",
               "Leave open what you can judge by looking: spacing, words on a button.",
-              "Give examples for rules with borders: the day itself, zero, one, the longest name."
+              "Give examples for rules with limits: the day itself, zero, one, the longest name."
             ]},
           {h:"What a brief can’t replace"},
           "It holds what you know today. Watching one real person use the app will show needs that no brief contained, such as an app that stays open overnight. Add them, with an example.",
@@ -1744,11 +1744,11 @@ ICA.addUnit({
         ], pro:[
           "Tests, linters and reviews find different things. In the sample session written for Unit 13, a removed button caused no error and no failed test, because its function was removed as well and the tests covered only the rules file. Only the diff and a manual feature list could show it.",
           {h:"Changed tests"},
-          "A new test beside the old ones adds a check. A changed expectation moves the goal. Review test files first, and run the **old** tests with the **new** code. If one fails, the brief decides which side is right.",
+          "A new test beside the old ones adds a check. A changed expected answer changes what counts as right. Review test files first, and run the **old** tests with the **new** code. If one fails, the brief decides which side is right.",
           {h:"Size"},
           "Google’s public guide for reviewers and authors asks for small changes, because they are reviewed faster and more thoroughly. With AI tools, writing is so quick that the reading becomes the slow part. So limit the size of a step by what you can read, not by what the tool can write.",
           {h:"A second tool as reviewer"},
-          "Another AI tool can point to problems that you missed. Use it as one more hint. It has no responsibility for the result, and it may share the first tool’s blind spots.",
+          "Another AI tool can point to problems that you missed. Use it as one more hint. It has no responsibility for the result, and it may miss the same things as the first tool.",
           {h:"Commits"},
           "Commit only checked versions, one step each. Then `git diff` always compares with something you trust, and a bad step can be undone by itself."
         ]}, related:["ai-code-review", "git-diff", "app-ai-brief", "app-ai-stranger-test"], sources:[
@@ -1770,8 +1770,8 @@ ICA.addUnit({
           "Keep a list of all features that work: add, lend, return, reload and so on. After every change, go through the whole list. A new feature can break an old one, and you won’t notice if you test only the new part."
         ], builder:[
           "A test plan needs three columns: *I do this*, *it should*, *it did*. Fill in the second one from your brief.",
-          {h:"Borders"},
-          "Mistakes gather at borders. For a due date, test the day before, the day itself and the day after. For a list, test zero items, one item and many.",
+          {h:"Limits"},
+          "Many mistakes happen at the limits of a rule. For a due date, test the day before, the day itself and the day after. For a list, test zero items, one item and many.",
           {h:"Dates"},
           "In JavaScript, `new Date(\"2026-12-24\")` is read as midnight in UTC. West of UTC, that is still December 23. For days on a calendar, build the date from its parts, or compare the texts:",
           {code:"function toLocalDate(due) {\n  const [year, month, day] = due.split(\"-\").map(Number);\n  return new Date(year, month - 1, day);\n}", lang:"js", label:"A day in the person’s own time zone"},
@@ -1780,7 +1780,7 @@ ICA.addUnit({
           {h:"Report"},
           "A useful report has the action, the result, the expected result and the place: “My time zone is UTC−5. I chose December 24, and the list shows Dec 23.”"
         ], pro:[
-          "Automatic tests and a manual list cover different ground. Unit tests check rules quickly and exactly, but they see only the functions they call. A manual list covers the page, the storage and the feeling, but it is slow, and people skip it. For a small app, use both.",
+          "Automatic tests and a manual list find different things. Unit tests check rules quickly and exactly, but they see only the functions they call. A manual list covers the page, the storage and how the app feels, but it is slow, and people skip it. For a small app, use both.",
           {h:"Testing other places and times"},
           "In Chrome’s developer tools, the **Sensors** panel can set another location with its time zone. Testing tools such as Playwright can set the time zone and the clock in code. For the example app of Unit 13, five time zones and three times of day were tested: shortly after midnight, noon, and shortly before midnight.",
           {h:"Time zone facts"},
@@ -1859,7 +1859,7 @@ ICA.addUnit({
           {ol:[
               "Search the code for `http`, `fetch`, `<script src=` and `<link`.",
               "Open the Network panel, and use every feature.",
-              "Write down each address with its reason. No reason, no address."
+              "Write down each address with its reason. If there’s no reason, remove the address."
             ]},
           {h:"Keys"},
           "Everything that a page loads can be read by its visitors. A secret key in page code is a published key. Take it out, cancel it, and make a new one. A feature that needs a secret needs a server.",
@@ -2060,7 +2060,7 @@ ICA.addUnit({
     {id:"t2u13-q28", lesson:"t2u13-l5", level:2, q:"Your habit tracker works in every test. Then a friend taps **Done** twice, quickly, and the day counts double. What does this show?", options:[
         {t:"The friend used the app in a wrong way", why:"People often tap twice, so the app should expect it."},
         {t:"The tests were too old and had to be run again", why:"If you run the same tests again, you’ll get the same result. None of them covers this case."},
-        {t:"Your tests covered only polite use", ok:true, why:"You knew where to tap and how often, but a stranger doesn’t. Your tests need cases like this too."},
+        {t:"Your tests covered only careful use", ok:true, why:"You knew where to tap and how often, but a stranger doesn’t. Your tests need cases like this too."},
         {t:"Counting habits isn’t possible without a server", why:"An app can count habits without a server. It needs a rule: one mark per habit and day."}
       ]},
     {id:"t2u13-q29", lesson:"t2u13-l5", level:3, q:"All tests pass, and the new feature works. You still open an old backup file, return a tool and reload the page. Why?", options:[
@@ -2175,7 +2175,7 @@ ICA.addUnit({
         {t:"A, because work by hand is always worth more", why:"If the goal was to have a timer by tonight, B’s way was a good choice."},
         {t:"B, because half the time means twice the result", why:"The time doesn’t tell you what B will be able to repair next month."},
         {t:"Neither, because a timer is too small to compare", why:"Small projects are good for a comparison, because you can see everything in them."},
-        {t:"It depends on the goal: a tool, or a skill", ok:true, why:"A learned more, and B was faster. But B still has code to read."}
+        {t:"It depends on whether they wanted a tool or a skill", ok:true, why:"A learned more, and B was faster. But B still has code to read."}
       ]},
     {id:"t2u13-q48", lesson:"t2u13-l8", level:3, q:"A study finds that developers who used an AI assistant scored lower on a quiz about a new library. What can you fairly conclude?", options:[
         {t:"Using AI tools makes programmers worse at their job", why:"The study looked at one quiz after one task, not at whole careers."},

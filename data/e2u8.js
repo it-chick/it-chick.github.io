@@ -342,7 +342,7 @@ ICA.addUnit({
       {table:[["When", "What happened"], ["2017", "The driest year in the region since 1933"], ["January 2018", "The city announces Day Zero plans: taps off at about 13.5% dam levels, and 25 liters per person a day at about 200 collection points"], ["February 1, 2018", "Limit of 50 liters per person per day"], ["Mid-2018", "Water saving has already pushed Day Zero back. Winter rains refill the dams, and Day Zero never comes"]]},
       "The WHO and UNICEF report that in **2024**, **2.1 billion** people, about one in four, still had no safely managed drinking water: clean water at home, available when needed. **3.4 billion** had no safely managed toilets and sewage systems. Since 2010 the UN has recognized safe water and sanitation as a [[human-right-to-water|human right]]. Many experts want each river basin managed as one connected system. This is called [[iwrm|integrated water resources management]]."
     ]},
-    {h:"When withdrawals outrun a sea: the Aral Sea", body:[
+    {h:"When withdrawals shrink a sea: the Aral Sea", body:[
       "The Aral Sea, on the border of today’s Kazakhstan and Uzbekistan, was once the fourth-largest lake in the world. In the 1960s, planners in the **Soviet Union** decided to turn the dry plains around it into cotton and other farms. They diverted the two rivers that fed the lake, the Amu Darya and the Syr Darya, into irrigation canals.",
       "The lake shrank year after year. NASA’s satellite images show that by 2014 the eastern part of the South Aral Sea had dried completely. The fishing industry collapsed. Wind blew salty dust, mixed with farm chemicals, off the dry lakebed, and it harmed people’s health and damaged fields.",
       "Responsibility here is clear: it was a central government decision to use the rivers for irrigation. Planners expected the lake to shrink, and they accepted that cost in return for more cotton. After the Soviet Union ended in 1991, the new states inherited the damage. Kazakhstan, with World Bank support, finished the Kok-Aral dam in 2005 to save the northern part. Water levels there rose again and fishing returned.",
@@ -575,7 +575,7 @@ ICA.addUnit({
             "He asked: which crop earns the most from a hectare at each distance? His answer was a set of rings, the **[[von-thunen-model|von Thünen model]]**.",
       {fig:'<svg viewBox="0 0 340 382"><circle class="d-soft" cx="170" cy="150" r="140" stroke-width="2"/><circle class="d-gold" cx="170" cy="150" r="104" stroke-width="2"/><circle class="d-sage" cx="170" cy="150" r="70" stroke-width="2"/><circle class="d-lup" cx="170" cy="150" r="38" stroke-width="2"/><circle class="d-inkf" cx="170" cy="150" r="7"/><text x="170" y="134" text-anchor="middle">1</text><text x="170" y="96" text-anchor="middle">2</text><text x="170" y="64" text-anchor="middle">3</text><text x="170" y="28" text-anchor="middle">4</text><text class="s" x="182" y="155">town</text><text class="s" x="20" y="316">1 Vegetables and dairy: spoil fast</text><text class="s" x="20" y="334">2 Forest: wood is heavy to carry</text><text class="s" x="20" y="352">3 Grain: keeps well, cheaper to carry</text><text class="s" x="20" y="370">4 Grazing: animals walk to market</text></svg>', alt:"Four rings around a central market town. Ring 1, closest: vegetables and dairy, because they spoil fast. Ring 2: forest, because wood is heavy to carry. Ring 3: grain, because it keeps well and costs less to carry. Ring 4, outermost: grazing, because animals walk to market.", cap:"Von Thünen’s rings: the further from the market, the cheaper a product must be to carry."},
       "The logic is a contest for land. Each use can pay a certain amount for a hectare, called its **land rent**. Near town, crops that give a lot of money per hectare but cost a lot to carry win. Further out, cheap-to-carry crops win, because transport eats less of their profit.",
-      {ex:"Land rent per hectare = yield × (price − production cost) − yield × transport cost per tonne per km × distance.\n\n**Vegetables:** yield 10 t, price 300, cost 100, transport 10 per t per km.\n**Wheat:** yield 3 t, price 200, cost 80, transport 2 per t per km.\n(Money is in an imaginary currency.)\n\n**At 15 km from town:**\nVegetables: 10 × 200 − 10 × 10 × 15 = 2,000 − 1,500 = **500**.\nWheat: 3 × 120 − 3 × 2 × 15 = 360 − 90 = **270**.\nVegetables win.\n\n**At 30 km:**\nVegetables: 2,000 − 3,000 = **−1,000** (a loss)\nWheat: 360 − 180 = **180**.\nWheat wins.\n\nVegetables stop paying at 20 km; wheat pays until 60 km. So vegetables take the inner ring and wheat the next.\n\n**Common mistake:** comparing price only. Vegetables sell for more per tonne, but their heavy transport cost per hectare makes them lose further out.", label:"Example: which crop wins at each distance?"}
+      {ex:"Land rent per hectare = yield × (price − production cost) − yield × transport cost per tonne per km × distance.\n\n**Vegetables:** yield 10 t, price 300, cost 100, transport 10 per t per km.\n**Wheat:** yield 3 t, price 200, cost 80, transport 2 per t per km.\n(Money is in an imaginary currency.)\n\n**At 15 km from town:**\nVegetables: 10 × 200 − 10 × 10 × 15 = 2,000 − 1,500 = **500**.\nWheat: 3 × 120 − 3 × 2 × 15 = 360 − 90 = **270**.\nVegetables win.\n\n**At 30 km:**\nVegetables: 2,000 − 3,000 = **−1,000** (a loss)\nWheat: 360 − 180 = **180**.\nWheat wins.\n\nVegetables stop making a profit at 20 km. Wheat makes a profit until 60 km. So vegetables take the inner ring and wheat the next.\n\n**Common mistake:** comparing price only. Vegetables sell for more per tonne, but their heavy transport cost per hectare makes them lose further out.", label:"Example: which crop wins at each distance?"}
     ]},
     {h:"What the model still shows, and its limits", body:[
       "Von Thünen’s world had carts, not refrigerated trucks and container ships. Today, flowers from Kenya and berries from Peru can reach Europe by air in a day. So the rings are much less neat.",
@@ -729,7 +729,7 @@ ICA.addUnit({
     {h:"What next? A debate", body:[
       "Today the question is how to feed a growing population while using less water, land and chemicals. Two broad positions stand out, with many views in between.",
       {table:[["Position","Main argument","Examples they point to"],["Raise yields with new technology","Better seeds, precise fertilizer use and new tools can produce more on less land and spare forests","Drought-tolerant maize in Africa; new rice varieties that survive floods"],["[[agroecology|Agroecology]]","Farming that works with natural processes, such as crop diversity, legumes and local knowledge, cuts costs and harm","Mixed cropping; farmer-led seed systems"]]},
-      "The Alliance for a Green Revolution in Africa (AGRA), founded in 2006, became a focus of this debate. Supporters pointed to new seed companies and higher yields in some places. Critics, including some farmers’ groups, said its own evidence showed limited gains for small farmers and too much reliance on fertilizer. In 2023 the organization changed its name to AGRA, without the full words.",
+      "The Alliance for a Green Revolution in Africa (AGRA), founded in 2006, became a focus of this debate. Supporters pointed to new seed companies and higher yields in some places. Critics, including some farmers’ groups, said its own evidence showed limited gains for small farmers and too much reliance on fertilizer. In 2023 the organization shortened its name to just AGRA.",
       "Ecologists debate a related choice: **land sparing** or **land sharing**. Land sparing means farming some land very intensively, so that other land can stay wild. Land sharing means farming more gently over a larger area, with room for wildlife on the farms themselves. A 2005 study by the ecologist Rhys Green and colleagues helped start this debate. In a 2018 review of the studies so far, the ecologist Ben Phalan found that most species would have larger populations if food were grown on as small an area as possible, though some species do better on wildlife-friendly farms. Critics argue that the model leaves out politics, rural livelihoods and who governs the land; Phalan answers that the model was built to answer a narrower question. So the best choice still depends on the place, the species and the people involved.",
       "Many researchers think both sides have part of the answer. The right mix depends on the place. Two related ideas are [[food-security]], which means having enough safe, healthy food at all times, and [[food-sovereignty]], which means communities deciding how their own food is produced.",
       {key:"The Green Revolution fed hundreds of millions of people, and it also emptied aquifers and narrowed crop diversity. Both facts are part of the record."}
@@ -812,7 +812,7 @@ ICA.addUnit({
       {lead:"On Sunday, April 14, 1935, a huge wall of dust rolled across the southern Great Plains of the United States."},
       "People across the region had to take cover as the “black blizzard” blew through.",
       "The day became known as **Black Sunday**. In his report, a journalist, Robert E. Geiger, called the region “the Dust Bowl”. The name stuck.",
-      "No new kind of disaster had hit the plains. The soil had been plowed, left bare and then hit by drought. This lesson explains how land wears out, and how it can recover."
+      "This wasn’t a new kind of natural disaster. The soil had been plowed, left bare and then hit by drought. This lesson explains how land wears out, and how it can recover."
     ]},
     {h:"When land wears out", body:[
       {lead:"A field that fed a family for generations can, within a few years, grow only a thin crop. Nothing dramatic happened. The soil slowly lost what made it fertile."},
@@ -843,7 +843,7 @@ ICA.addUnit({
     ]},
     {h:"Measuring soil loss", body:[
       "Scientists measure erosion in **tonnes of soil per hectare per year**. To see what that means, compare it with the soil a field holds.",
-      {ex:"A layer of topsoil 1 cm deep over one hectare (10,000 m²) has a volume of 10,000 × 0.01 = 100 m³. Soil of a typical density (about 1.3 tonnes per m³) weighs 100 × 1.3 = **130 tonnes**.\n\nImagine a hillside field that loses **15 tonnes** of soil per hectare each year to erosion. New soil forms at about **1 tonne** per hectare per year.\n\n**Net loss:** 15 − 1 = **14 tonnes** per hectare per year.\n**Years to lose 1 cm:** 130 ÷ 14 ≈ **9.3 years**.\n\nSo in about 30 years, the field loses over 3 cm of its best soil. Rebuilding that would take centuries at the formation rate.\n\n**Common mistake:** ignoring new soil formation, or adding it to the loss. Formation slows the net loss, so subtract it.", label:"Example: how fast is the topsoil going?"},
+      {ex:"A layer of topsoil 1 cm deep over one hectare (10,000 m²) has a volume of 10,000 × 0.01 = 100 m³. Soil of a typical density (about 1.3 tonnes per m³) weighs 100 × 1.3 = **130 tonnes**.\n\nImagine a hillside field that loses **15 tonnes** of soil per hectare each year to erosion. New soil forms at about **1 tonne** per hectare per year.\n\n**Net loss:** 15 − 1 = **14 tonnes** per hectare per year.\n**Years to lose 1 cm:** 130 ÷ 14 ≈ **9.3 years**.\n\nSo in about 30 years, the field loses over 3 cm of its best soil. Rebuilding that would take centuries at the formation rate.\n\n**Common mistake:** ignoring new soil formation, or adding it to the loss. Formation slows the net loss, so subtract it.", label:"Example: how fast is the topsoil disappearing?"},
       "Simple measures can cut erosion sharply. Farmers can build terraces on slopes. They can plow across a hill, not up and down it. They can leave crop remains on the field, plant rows of trees against the wind, and limit grazing on bare land."
     ]},
     {h:"Damage with names and dates", body:[
@@ -866,10 +866,10 @@ ICA.addUnit({
       {h:"Niger’s trees: a closer look"},
       {table:[["", "Farmer-managed natural regeneration in Niger"], ["Who", "Farmers in southern Niger, working with Tony Rinaudo, an Australian agronomist who came to Niger in 1981 with the Christian mission group SIM (Serving in Mission) and has worked for World Vision since 1999"], ["What they did", "Instead of clearing the living tree stumps in their fields, they protected the shoots that grew from them, and pruned them into trees"], ["Why it worked", "The roots were already there, so the trees grew back fast and cheaply. Changes to forestry rules let farmers use the trees they grew"], ["Results", "About 5 million hectares of land in Niger have been restored with this method, with over 200 million trees"], ["Recognition", "Rinaudo received the Right Livelihood Award in 2018"]]},
       "One SDG target (15.3) aims for “land degradation neutrality” by 2030. This means that any new damage to land should be balanced by repair somewhere else.",
-      {key:"Desertification is not sand on the march. It is land wearing out in dry places, through drought and decisions together, and people can reverse it."}
+      {key:"Desertification is not sand moving forward. It is land wearing out in dry places, through drought and decisions together, and people can reverse it."}
     ]},
     {h:"Where you’ll see this", body:[
-      "Land degradation can seem far away, but it reaches screens and skies.",
+      "Land degradation can seem far away, but you can see signs of it on screens and in the sky.",
       {table:[["Where", "What to notice"], ["**Dust in the forecast**", "Dust from the Sahara can travel thousands of kilometers. Some air quality apps show dust forecasts."], ["**Satellite images**", "The EU’s free Copernicus Browser shows recent satellite images of the Earth."], ["**Measuring land**", "Free online tools help countries measure land degradation for SDG target 15.3."], ["**News headlines**", "When a story says “the desert is spreading”, check whether it means sand dunes or the UN’s meaning: land losing its ability to grow plants."]]}
     ]},
     {h:"Common misconceptions", body:[
@@ -1003,7 +1003,7 @@ ICA.addUnit({
       "Indigenous peoples and local communities manage a large share of the world’s forests. Where the law protects their land rights, studies in Latin America and elsewhere often find less forest loss. Results vary by place."
     ]},
     {h:"Where you’ll see this", body:[
-      "Forests reach your shopping basket and your screen.",
+      "Forests are linked to what you buy, and you can see them on your screen.",
       {table:[["Where", "What to notice"], ["**Labels**", "An **FSC** label on paper or wood, or an **RSPO** label on products with palm oil, means the product was certified under that group’s rules. Read what each label does and does not promise."], ["**Ingredient lists**", "Palm oil is in many snacks, soaps and cosmetics. Soy is fed to many farm animals."], ["**Forest maps**", "Global Forest Watch, named above, is free. It shows tree cover loss and recent alerts for any country."], ["**Fire maps**", "Free websites from space agencies show fires detected by satellites around the world."]]}
     ]},
     {h:"Common misconceptions", body:[
@@ -1081,7 +1081,7 @@ ICA.addUnit({
     {h:"Sundays without cars", body:[
       {lead:"In late 1973, on Sundays, the roads of several European countries were almost empty of cars."},
       "Governments limited driving to save fuel. West Germany’s government, for example, passed an energy law on November 19, 1973, and banned driving on the next four Sundays.",
-      "The cause was far away. In October 1973, during a war between Israel and Egypt and Syria, Arab oil-producing countries cut production. They also threatened, and then placed, an embargo on countries that supported Israel, among them the United States and the Netherlands. By 1974, the price of oil had quadrupled.",
+      "The cause was far away. In October 1973, during a war between Israel on one side and Egypt and Syria on the other, Arab oil-producing countries cut production. They also threatened, and then placed, an embargo on countries that supported Israel, among them the United States and the Netherlands. By 1974, the price of oil had quadrupled.",
       "The Netherlands had plenty of natural gas, but its cars and much of its industry ran on imported oil. It was one of the countries that the Arab oil producers placed under the embargo.",
       "The crisis showed how much daily life depends on where energy comes from. It also changed energy choices in many countries, as this lesson will show."
     ]},
@@ -1104,7 +1104,7 @@ ICA.addUnit({
       "Policy and history matter too. After oil prices jumped in 1973, France chose to build many nuclear power stations. Nuclear became its main source of electricity, although France has little uranium of its own. China has the world’s largest fleet of coal power stations. It also adds more wind and solar power each year than any other country.",
       "France’s choice came out of the same 1973 crisis that emptied Europe’s roads on Sundays at the start of this lesson. Its government then decided to build many nuclear power stations, so that France would depend less on imported oil.",
       "Geography also shapes trade in energy. Australia is one of the world’s largest exporters of coal and liquefied natural gas. Japan and South Korea, with few fuels of their own, import most of theirs. Exporting countries face a hard question as the world moves to clean energy: much of their income depends on fuels that others plan to use less. This links to the resource curse debate in Lesson 2.",
-      "So the energy map is a mix of nature’s offer and people’s choices. Two countries with similar resources can make very different choices."
+      "So the energy map is a mix of what nature offers and what people choose. Two countries with similar resources can make very different choices."
     ]},
     {h:"Who has energy, and who doesn’t", body:[
       "Energy use is very unequal. The 2026 *Tracking SDG7* report by the World Bank and partner agencies found that **655 million** people still had no electricity at home. Over **560 million** of them, about 85%, live in **sub-Saharan Africa**. About **2 billion** people cook with polluting fuels such as wood, charcoal, dung or kerosene, which harm health through smoke indoors (Lesson 11).",
@@ -1131,7 +1131,7 @@ ICA.addUnit({
     ]},
     {h:"Where you’ll see this", body:[
       "Energy geography is now visible on phones and bills.",
-      {table:[["Where", "What to notice"], ["**Live energy maps**", "Some free websites and apps show where many countries’ electricity is coming from right now, and how much CO₂ it releases."], ["**Country data**", "Ember publishes free electricity data for many countries."], ["**Your electricity bill**", "In some countries, electricity suppliers must tell customers the mix of sources behind their electricity."], ["**Charging**", "Some phones, cars and home batteries can time charging for hours when the grid uses more low-carbon power."]]}
+      {table:[["Where", "What to notice"], ["**Live energy maps**", "Some free websites and apps show where many countries’ electricity is coming from right now, and how much CO₂ it releases."], ["**Country data**", "Ember publishes free electricity data for many countries."], ["**Your electricity bill**", "In some countries, electricity suppliers must tell customers the mix of sources behind their electricity."], ["**Charging**", "Some phones, cars and home batteries can schedule charging for the times when the grid uses more low-carbon power."]]}
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Renewables now supply a third of all energy.","They supply about a third of electricity; fossil fuels supplied 86% of total energy in 2025."],["Every country could use the same energy mix.","Rivers, rift valleys, coal seams, oil fields and sunshine differ, and so do policies."],["The biggest total emitter is the most responsible in every sense.","Totals, per-person and historical emissions give different rankings."],["Almost everyone has electricity now.","655 million people had none in the 2026 Tracking SDG7 report, most in sub-Saharan Africa."]]}
@@ -1389,7 +1389,7 @@ ICA.addUnit({
       {key:"Pollution has sources that can be measured and decision-makers who can be named. Environmental justice asks why the harm so often falls on those with the least power."}
     ]},
     {h:"Where you’ll see this", body:[
-      "Pollution data is now easy to find, and some of it is in your pocket.",
+      "Pollution data is now easy to find, and you can see some of it on your phone.",
       {table:[["Where", "What to notice"], ["**Air quality in weather apps**", "Many weather apps show an air quality index. Check whether it uses PM2.5 and which agency’s scale."], ["**Open air data**", "Some nonprofits collect air quality measurements from many countries and share them free online."], ["**Satellite pollution maps**", "The EU’s Copernicus program shares free data on air pollutants, measured from space by its Sentinel-5P satellite."], ["**Your old phone**", "Take old electronics to an official e-waste collection point, so that metals can be recovered safely."], ["**Plastic packaging**", "A recycling symbol with a number shows the type of plastic. It does not mean the item will be recycled where you live."]]}
     ]},
     {h:"Common misconceptions", body:[
@@ -1458,7 +1458,7 @@ ICA.addUnit({
     {book:"hgeog", where:"Chapter 13 “Environment and Resources”, section “Pollution”", note:"Read it after this lesson for more on air, water and land pollution."}
    ]
   },
-  {id:"e2u8-l12", title:"People and nature: from determinism to sustainability, and a send-off", minutes:75,
+  {id:"e2u8-l12", title:"People and nature: from determinism to sustainability, and a goodbye", minutes:75,
    hook:{q:"In 1915, a well-known geographer argued that climate decided which peoples would build great civilizations. What happened to this idea?", options:["It is still taught as fact in geography","Geographers largely rejected it","Satellites later proved it right","It was never published"], answer:1, reveal:"**Geographers largely rejected it.** Ellsworth Huntington’s *Civilization and Climate* (1915) is an example of environmental determinism. It ranked peoples by their climate and ignored history and choice. It was used to defend colonial rule. This lesson follows how geographers came to think about people and nature instead, and then closes the Geography primer."},
    goals:[
      "Explain environmental determinism and why geographers rejected it",
@@ -1485,7 +1485,7 @@ ICA.addUnit({
         "**It ignored choice, technology, trade and history.** People in similar environments have built very different ways of life.",
         "**Its evidence was weak.** Many of its “laws” were stories that fitted a few examples."
       ]},
-      "The companion textbook says the idea has been “largely rejected”. That does not mean the environment has no effect. Climate, soils and rivers clearly shape what is easy or hard to do, as every lesson in this unit has shown. Geographers rejected the claim that environment **decides** human life, and especially any claim that it decides a people’s character."
+      "The free textbook that goes with this unit says the idea has been “largely rejected”. That does not mean the environment has no effect. Climate, soils and rivers clearly shape what is easy or hard to do, as every lesson in this unit has shown. Geographers rejected the claim that environment **decides** human life, and especially any claim that it decides a people’s character."
     ]},
     {h:"Possibilism and after", body:[
       "The French geographer Paul Vidal de la Blache (1845–1918) studied how communities developed distinct ways of life in their regions. His approach became known as **[[possibilism]]**, a name the historian Lucien Febvre used in 1922. In this view, nature sets limits and offers possibilities, and people choose among them, guided by culture, knowledge and history.",
@@ -1515,7 +1515,7 @@ ICA.addUnit({
       "The ideas in this lesson are part of what you read and see online every day.",
       {table:[["Where", "What to notice"], ["**“Sustainable” products**", "Ask which meaning of sustainability a claim uses, and what evidence supports it. Some governments now restrict vague claims such as “eco-friendly” unless the company can prove them."], ["**SDG data**", "Free online databases show each country’s progress on the goals in this unit."], ["**Change over time**", "Google Earth’s free time-lapse shows satellite images going back several decades."], ["**Posts and comments**", "When a post explains a country’s poverty by its climate or its people’s “character”, you are reading environmental determinism. Ask what decisions and powers it leaves out."]]}
     ]},
-    {h:"A send-off for the Geography primer", body:[
+    {h:"A goodbye to the Geography primer", body:[
       "This is the last lesson of the Geography primer. Thank you for working through it.",
       "Look at how far you have come. In **Unit 8** you learned to read maps: location, scale, projections, thematic maps and the names and borders that maps show differently. In **Unit 9** you studied climate, landforms and hazards, and why the same earthquake or storm harms some places far more than others. In **Unit 10** you looked at people: population, cities and movement. In this unit you followed resources, water, farms, forests, energy, living things and pollution, and asked who gains, who pays and who decides.",
       "You also practiced a way of looking at the world. Some habits are worth keeping:",
@@ -1528,7 +1528,7 @@ ICA.addUnit({
         "**Look at both sides of a real debate.** State each position the way its supporters would, then check it against the data."
       ]},
       "**Where next?** The **History primer** (Units 12–15 of the Social Science Primers) comes next in this track. It adds the past that shaped every map, border and city you have studied. Later, to see how countries deal with these issues together, go to **International Studies, Units 14–18**: economics for international affairs (Unit 14), the world economy (Unit 15), development (Unit 16), environment and climate (Unit 17) and the SDGs (Unit 18). And if you skipped Sociology (Units 1–4), it looks at the same world from another angle.",
-      "The world can look too big and too complicated to understand. Geography gives you a way in: a place, a map, a number with a date, and a question about why. Keep asking it."
+      "The world can look too big and too complicated to understand. Geography gives you something to start with: a place, a map, a number with a date, and a question about why. Keep asking it."
     ]},
     {h:"Common misconceptions", body:[
       {table:[["Misconception","Closer to the truth"],["Climate decides how people behave.","Geographers rejected this idea. Nature sets limits and gives options, and people choose."],["If environment doesn’t decide, it doesn’t matter.","Climate, soil, water and hazards shape what is easy or hard; possibilism keeps those limits in view."],["Sustainable development has one agreed meaning.","People disagree: weak vs strong sustainability, green growth vs degrowth."],["Explaining a problem means blaming the people who live there.","Political ecology explains problems through decisions, power and pressures, with evidence."]]}
@@ -1774,7 +1774,7 @@ ICA.addUnit({
       "**Energy access.** Gaps are mostly rural. Small solar systems and mini-grids often bring power faster than grid extension."
      ],
      pro:[
-      "**Sharing duties.** The UN climate regime’s principle of [[cbdr-rc]] accepts that duties differ, but not how. Positions draw on historical responsibility, current emissions, equal per-person shares of the remaining carbon budget, and capability to pay. Each uses real data; choosing between them involves values. International Studies, Unit 17 covers how negotiations handle this.",
+      "**Sharing duties.** The UN climate regime’s principle of [[cbdr-rc]] accepts that duties differ, but doesn’t settle how. Positions draw on historical responsibility, current emissions, equal per-person shares of the remaining carbon budget, and capability to pay. Each uses real data; choosing between them involves values. International Studies, Unit 17 covers how negotiations handle this.",
       "**Measurement cautions.** Shares of “energy” depend on the accounting method used to convert electricity from wind, solar, hydro and nuclear into primary-energy terms, so check the source’s method. Emissions can also be counted by production (where they are released) or by consumption (where the goods are used); consumption-based figures move some emissions from exporters to importers.",
       "**Transition geography.** Coal-dependent regions face job losses, which partnerships such as [[jetp]] aim to address. New demand for minerals moves environmental pressure to mining regions (see {{resources-geography}})."
      ]
@@ -1846,7 +1846,7 @@ ICA.addUnit({
       "**Why determinism was rejected.** It ranked peoples and was used to justify racism and colonial rule; it could not explain change in societies under the same climate; it ignored trade, technology and choice; and its evidence was weak. Environment still matters: it shapes what is easy or hard.",
       "**Possibilism in practice.** Dutch polders, the rice terraces of the Philippine Cordillera, qanats in Iran and the Middle East, and Singapore’s water system show people working within and around natural limits. Its weakness is that it can understate real limits and who can afford to overcome them.",
       "**Later approaches.** Cultural ecology studies how societies adapt to environments. Political ecology, for example Blaikie and Brookfield’s *Land Degradation and Society* (1987), explains damage through the pressures and decisions land users face.",
-      "**Using them together.** For one flood, determinism blames the delta; possibilism points to embankments and warnings; political ecology asks who decided where embankments went and why poor families live lowest."
+      "**Using them together.** For one flood, determinism blames the delta; possibilism points to embankments and warnings; political ecology asks who decided where embankments went and why poor families live on the lowest land."
      ],
      pro:[
       "**Debates about sustainability.** [[weak-sustainability|Weak sustainability]] allows natural capital to be replaced by other wealth if total wealth does not fall. [[strong-sustainability|Strong sustainability]] holds that some natural systems are irreplaceable, a view close to [[planetary-boundaries]]. Green growth argues that output can grow while harm falls through technology and rules; degrowth argues rich countries must reduce total production and consumption, and critics reply that this costs jobs and that poorer countries need growth. Each position makes testable claims about real places and data.",

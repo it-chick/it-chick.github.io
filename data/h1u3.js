@@ -367,7 +367,7 @@ ICA.addUnit({
     {
      "h": "Six ways to have a home",
      "body": [
-      "The names change from country to country. The ideas travel well.",
+      "The names change from country to country. The ideas are similar in many places.",
       {
        "table": [
         [
@@ -400,7 +400,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "There are more: a home that comes with a job, a student dormitory, a boat, a religious community, a caravan. If yours isn’t in the table, it still counts."
+      "There are more: a home that comes with a job, a student dormitory, a boat, a religious community, a camper. If yours isn’t in the table, it still counts."
      ]
     },
     {
@@ -650,7 +650,7 @@ ICA.addUnit({
      "id": "h1u3-l1-x4",
      "after": 6,
      "type": "sort",
-     "q": "Imagine a person who uses a wheelchair, works at night, and loves plants. Sort this person’s list by how it would work in a search.",
+     "q": "Imagine a person who uses a wheelchair, works at night, and loves plants. Sort this person’s list into “Must” and “Nice” for the search.",
      "buckets": [
       "Must",
       "Nice"
@@ -716,7 +716,7 @@ ICA.addUnit({
      "model": "I don’t think one is better in general. The room saves money and gives you company, but you’ll share the kitchen and the noise. The studio costs more and gives you quiet and your own rules. What would an ordinary Tuesday look like in each one? If you come home tired and need silence, that matters. If evenings alone feel long, that matters too.",
      "points": [
       "Names something that each home gives",
-      "Names something that each home asks",
+      "Names something that each home asks you to accept",
       "Asks about the friend’s own daily life before choosing"
      ],
      "size": "4–6 sentences"
@@ -792,7 +792,7 @@ ICA.addUnit({
      "The agreement has already renewed for another year"
     ],
     "answer": 2,
-    "reveal": "**It has renewed.** Sixty days before December 31 is November 1, so your letter came 30 days late. In some countries, the law protects tenants from clauses like this one. In others, it stands. Either way, the most important date in an agreement is often not the last one."
+    "reveal": "**It has renewed.** Sixty days before December 31 is November 1, so your letter came 30 days late. In some countries, the law protects tenants from clauses like this one. In others, the clause is valid. Either way, the most important date in an agreement is often not the last one."
    },
    "learn": [
     {
@@ -825,7 +825,7 @@ ICA.addUnit({
         "**How does it end?** Notice, the deposit, and the state of the home."
        ]
       },
-      "An empty space next to a number is a finding too. It tells you what to ask."
+      "An empty space next to a number matters too. It tells you what to ask."
      ]
     },
     {
@@ -868,7 +868,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "The price behind the price",
+     "h": "The costs that the ad doesn’t show",
      "body": [
       "The number in the ad is the start. A **[[life-service-charge|service charge]]** may pay for stairs, an elevator, cleaning, trash or heating. It may also pay for less than you hoped.",
       "Add every regular cost, and you get the real monthly price.",
@@ -904,7 +904,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "That is 240 units more than the ad said. The train pass isn’t in any agreement. It still belongs to the home, because another home would need another pass.",
+      "That is 240 units more than the ad said. The train pass isn’t in any agreement. It’s still part of this home’s cost, because another home would need another pass.",
       {
        "h": "Small words that can cost money"
       },
@@ -952,7 +952,7 @@ ICA.addUnit({
     {
      "h": "Notice: the date to put on your calendar",
      "body": [
-      "The **[[life-notice-period|notice period]]** is the time between telling the landlord and leaving. Many people count from the last day. Count backward instead.",
+      "The **[[life-notice-period|notice period]]** is the time between telling the landlord and leaving. Many people only remember the last day. Count backward from it.",
       {
        "fig": "<svg viewBox=\"0 0 340 196\"><defs><marker id=\"h1u3l2a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><path class=\"d-ink\" d=\"M20 96 H326\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#h1u3l2a)\"/><rect class=\"d-sage\" x=\"22\" y=\"78\" width=\"206\" height=\"36\" rx=\"9\" stroke-width=\"2\"/><rect class=\"d-rose\" x=\"228\" y=\"78\" width=\"80\" height=\"36\" rx=\"9\" stroke-width=\"2\"/><text x=\"125\" y=\"101\" text-anchor=\"middle\">You can still give notice</text><text x=\"268\" y=\"101\" text-anchor=\"middle\">Too late</text><path class=\"d-ink\" d=\"M22 70 V124\" stroke-width=\"2\" fill=\"none\"/><path class=\"d-ink\" d=\"M228 62 V132\" stroke-width=\"2\" fill=\"none\"/><path class=\"d-ink\" d=\"M308 70 V124\" stroke-width=\"2\" fill=\"none\"/><text x=\"24\" y=\"146\" text-anchor=\"start\">Jan 1</text><text class=\"s\" x=\"24\" y=\"163\" text-anchor=\"start\">start</text><text x=\"228\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\">Nov 1</text><text class=\"s\" x=\"228\" y=\"30\" text-anchor=\"middle\">last day for notice</text><text x=\"308\" y=\"146\" text-anchor=\"middle\">Dec 31</text><text class=\"s\" x=\"306\" y=\"163\" text-anchor=\"middle\">last day</text><text class=\"s\" x=\"268\" y=\"184\" text-anchor=\"middle\">60 days</text><path class=\"d-soft\" d=\"M230 170 H306\" stroke-width=\"2\" fill=\"none\"/></svg>",
        "alt": "A timeline of one year. The agreement starts on January 1 and ends on December 31. A green part runs from January 1 to November 1, when notice is still possible. A red part covers the last 60 days, when it is too late.",
@@ -1030,7 +1030,7 @@ ICA.addUnit({
          "Ask for one line in the agreement, or an email."
         ],
         [
-         "Counting notice from the end",
+         "Remembering only the end date",
          "Count backward, and mark the last safe day."
         ],
         [
@@ -1314,7 +1314,7 @@ ICA.addUnit({
        "lead": "The first evening in a new home has its own sound. It echoes. You eat something simple on the floor, and it tastes better than it should."
       },
       "Then you want to take a shower, and there’s no curtain. You want to make tea, and there’s no kettle. Small things, one after the other, all on the same day.",
-      "Moving in costs more than rent, and nearly all of it is due at once. This lesson puts the whole list on one page, so that the first evening can be about the picnic."
+      "Moving in costs more than rent, and nearly all of it is due at once. This lesson puts the whole list on one page, so that the first evening can be about enjoying that meal on the floor."
      ]
     },
     {
@@ -1344,7 +1344,7 @@ ICA.addUnit({
          "No"
         ],
         [
-         "Your own start",
+         "Getting started",
          "Van, connections, basics",
          "No, but the kettle is yours"
         ]
@@ -1525,7 +1525,7 @@ ICA.addUnit({
          "Add all four groups, and then a little extra."
         ],
         [
-         "Spending the deposit in your head",
+         "Spending the deposit before you get it back",
          "It may take weeks to come back. Don’t plan the next move with it."
         ],
         [
@@ -1740,7 +1740,7 @@ ICA.addUnit({
      {
       "t": "Make a first-day list",
       "how": [
-       "Draw four boxes: rent, safety money, fees and gifts, your own start.",
+       "Draw four boxes: rent, safety money, fees and gifts, getting started.",
        "Fill in each box. Look up prices in your area if you can.",
        "Add everything, and mark what can come back.",
        "Circle one cost that you could borrow, share or delay."
@@ -1876,7 +1876,7 @@ ICA.addUnit({
        "alt": "Three bars show the same rent of 1,200 units split in three ways. In equal parts, A, B and C pay 400 each. By room size, A pays 470, B 380 and C 350. By income, A pays 600, B 400 and C 200.",
        "cap": "For the third bar, the friends earn 3,000, 2,000 and 1,000 units a month."
       },
-      "Each way is fair, because each one answers a different question. Equal parts says: *we’re equal members.* Room size says: *pay for the space you use.* Income says: *let it weigh the same on everyone.*",
+      "Each way is fair, because each one answers a different question. Equal parts says: *we’re equal members.* Room size says: *pay for the space you use.* Income says: *let everyone feel it equally.*",
       "Choose together, and say the reason out loud. Many arguments about money are really about which question people had in mind.",
       {
        "h": "A clever trick for different rooms"
@@ -2044,7 +2044,7 @@ ICA.addUnit({
       ],
       [
        "By income",
-       "The rent should weigh about the same on each person",
+       "The rent should feel about the same for each person",
        "If you split by income, people who earn more also pay more."
       ],
       [
@@ -2350,7 +2350,7 @@ ICA.addUnit({
       {
        "warn": "**If you smell gas:** put out flames, and don’t light anything. Don’t touch switches or plugs, because a spark is enough. Don’t ring a doorbell or use a phone inside. Get everyone out, and call the gas emergency line or the fire service **from outside**."
       },
-      "Should you open the windows, or close the gas valve? Official advice differs. Ireland’s gas network says yes to both. Some services in the United States say to leave at once and touch nothing. So go first, and don’t lose time. Read your own gas company’s advice today, while the air is clear.",
+      "Should you open the windows, or close the gas valve? Official advice differs. Ireland’s gas network says yes to both. Some services in the United States say to leave at once and touch nothing. So go first, and don’t lose time. Read your own gas company’s advice today, while everything is calm.",
       "Gas pipes, boilers and wiring in the wall are jobs for a qualified professional. That’s true even if you’re handy.",
       "For electricity, your eyes, ears and nose are good tools.",
       {
@@ -2419,7 +2419,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Small round “button” batteries need a special word. If a child may have swallowed one, get emergency help at once, even if the child seems fine.",
+      "Small round “button” batteries need a special warning. If a child may have swallowed one, get emergency help at once, even if the child seems fine.",
       "A visit counts, too. If a grandchild or an aunt comes for a weekend, walk through the rooms with that person in mind."
      ]
     },
@@ -2914,7 +2914,7 @@ ICA.addUnit({
     {
      "h": "A bump on the head",
      "body": [
-      "Most bumps on the head end with a cool cloth and a story. A few get worse later, so somebody should stay with the person for the first 24 hours.",
+      "Most bumps on the head need only a cool cloth. A few get worse later, so somebody should stay with the person for the first 24 hours.",
       {
        "warn": "**Call the emergency number** after a blow to the head if the person: passed out, even for a moment · is very sleepy or hard to wake · is confused, or can’t remember what happened · vomits more than once · has a seizure · has trouble seeing, speaking, walking or understanding · has clear liquid or blood coming from the ears or nose · has a very bad headache, or one that gets worse · has a numb or weak arm or leg · suddenly behaves in a strange way · fell from more than a meter (3 ft) or five stairs. Call for a baby under one with any bruise, swelling or large cut on the head, too."
       },
@@ -3345,7 +3345,7 @@ ICA.addUnit({
         "**All three:** a monthly cost of no more than 1,200 units"
        ]
       },
-      "Hold each home against the list.",
+      "Check each home against the list.",
       {
        "table": [
         [
@@ -3525,12 +3525,12 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**Any big choice:** musts first, then all of the costs, then the heart",
+        "**Any big choice:** musts first, then all of the costs, then what your heart says",
         "**Two job offers**, with pay, travel time and hours side by side",
         "**Buying a used bicycle or washing machine**, where repairs belong in the price"
        ]
       },
-      "You’ve finished the unit. You can read an agreement, see the price behind a price, share a kitchen, cool a burn, and find two ways out. That’s a lot of quiet power for one front door.",
+      "You’ve finished the unit. You can read an agreement, find the hidden costs, share a kitchen, cool a burn, and find two ways out. That’s a lot of useful skills for one home.",
       {
        "h": "Key terms"
       },
@@ -4315,7 +4315,7 @@ ICA.addUnit({
    "id": "h1u3-q22",
    "lesson": "h1u3-l4",
    "level": 2,
-   "q": "A couple rents a home. One earns 3,000 units, the other 1,000. They want the rent of 800 to weigh the same on both. What does each one pay?",
+   "q": "A couple rents a home. One earns 3,000 units, the other 1,000. They want the rent of 800 to be equally hard for both to pay. What does each one pay?",
    "options": [
     {
      "t": "400 and 400",
@@ -4328,11 +4328,11 @@ ICA.addUnit({
     },
     {
      "t": "500 and 300",
-     "why": "If the rent should weigh the same on both, use their shares of the income: 3 to 1."
+     "why": "If the rent should be equally hard for both to pay, use their shares of the income: 3 to 1."
     },
     {
      "t": "800 and 0",
-     "why": "One person would pay all of the rent, so it wouldn’t weigh the same on both."
+     "why": "One person would pay all of the rent, so it wouldn’t be equally hard for both."
     }
    ]
   },
@@ -4978,7 +4978,7 @@ ICA.addUnit({
    "summary": "What you pay before the first night, what can come back, and how countries handle deposits.",
    "levels": {
     "starter": [
-     "Moving-in money has four parts: rent, safety money, fees and gifts, and your own start (van, connections, basics).",
+     "Moving-in money has four parts: rent, safety money, fees and gifts, and getting started (van, connections, basics).",
      {
       "list": [
        "A **[[life-deposit|deposit]]** can come back.",

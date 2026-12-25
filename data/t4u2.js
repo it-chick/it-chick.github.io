@@ -74,7 +74,7 @@ ICA.addUnit({
     {h:"Precision and recall", body:[
       "Two ideas describe how well a search worked ([[precision-recall|precision and recall]]):",
       {list:[
-        "**Precision**: of the results you got, what share is relevant? High precision means little junk to wade through.",
+        "**Precision**: of the results you got, what share is relevant? High precision means few irrelevant results to go through.",
         "**Recall**: of all the relevant items in the tool, what share did your search find? High recall means little missed."
       ]},
       {fig:'<svg viewBox="0 0 340 250"><text x="170" y="16" text-anchor="middle">Everything in the database</text><rect class="d-panel" x="4" y="26" width="332" height="160" rx="10" stroke-width="2"/><circle class="d-lup" cx="125" cy="105" r="70" stroke-width="2"/><circle class="d-gold" cx="215" cy="105" r="70" stroke-width="2"/><path class="d-sage" d="M170,51.38 A70,70 0 0,1 170,158.62 A70,70 0 0,1 170,51.38 Z" stroke-width="2"/><circle class="d-ink" cx="125" cy="105" r="70" stroke-width="2"/><circle class="d-ink" cx="215" cy="105" r="70" stroke-width="2"/><text x="96" y="101" text-anchor="middle">All</text><text x="96" y="118" text-anchor="middle">relevant</text><text x="246" y="101" text-anchor="middle">Your</text><text x="246" y="118" text-anchor="middle">results</text><text x="170" y="110" text-anchor="middle">both</text><text x="170" y="212" text-anchor="middle">Precision = both ÷ your results</text><text x="170" y="236" text-anchor="middle">Recall = both ÷ all relevant</text></svg>', alt:"Inside a box labeled everything in the database, two overlapping circles: all relevant items, and your results. The overlap is labeled both. Precision equals the overlap divided by your results. Recall equals the overlap divided by all relevant items.", cap:"Precision asks how clean your results are; recall asks how complete they are."},
@@ -379,7 +379,7 @@ ICA.addUnit({
         "Results mix peer-reviewed articles with theses, preprints, slides and course material, without labeling which is which. Judge each one ({{evaluating-sources|as in Track 1}}).",
         "The ranking method isn’t public, and results can change over time, so record the date of every search."
       ]},
-      {key:"Google Scholar is an excellent first stop and a poor only stop. Pair it with a subject database or an open index."}
+      {key:"Google Scholar is an excellent place to start, but it shouldn’t be the only place you search. Pair it with a subject database or an open index."}
     ]},
     {h:"Open indexes", body:[
       "A newer group of free tools publish open records of research that anyone can search and reuse:",
@@ -461,7 +461,7 @@ ICA.addUnit({
       {t:"Complete and fully checked by expert indexers, so he never needs to use another tool", why:"No tool is complete. OpenAlex’s records can be patchy, and Oluwaseun has to judge the quality himself."},
       {t:"Only useful for computer science", why:"OpenAlex covers all fields, so it’s useful far beyond computer science."}
     ]},
-    {id:"t4u2-l3-x8", type:"explain", q:"Why is Google Scholar described as “an excellent first stop and a poor only stop”?", size:"3–4 sentences", hint:"Think about what it does well, and what you can’t see or control in it.", model:"Google Scholar is free, fast and very broad, so it’s a good way to start and to find what a field is talking about. But it doesn’t say which sources it covers, so you can’t tell what’s missing, and it has no truncation or subject headings. It also mixes peer-reviewed articles with theses, preprints and slides without labeling them. So you should pair it with a subject database such as PubMed or ERIC, or an open index, and search at least two places.", points:["Gives a strength (free, fast, broad)", "Says its coverage isn’t published, so gaps can’t be seen", "Names another limit (limited syntax, no subject headings, or an unlabeled mix of sources)", "Recommends pairing it with a subject database or open index"]}
+    {id:"t4u2-l3-x8", type:"explain", q:"Why is Google Scholar described as “an excellent place to start”, but not the only place to search?", size:"3–4 sentences", hint:"Think about what it does well, and what you can’t see or control in it.", model:"Google Scholar is free, fast and very broad, so it’s a good way to start and to find what a field is talking about. But it doesn’t say which sources it covers, so you can’t tell what’s missing, and it has no truncation or subject headings. It also mixes peer-reviewed articles with theses, preprints and slides without labeling them. So you should pair it with a subject database such as PubMed or ERIC, or an open index, and search at least two places.", points:["Gives a strength (free, fast, broad)", "Says its coverage isn’t published, so gaps can’t be seen", "Names another limit (limited syntax, no subject headings, or an unlabeled mix of sources)", "Recommends pairing it with a subject database or open index"]}
    ],
    apply:{intro:"Compare tools on your own question. Everything here is free; a library login, if you have one, adds more.", tasks:[
      {t:"Find a book in libraries near you", how:["Open WorldCat.org in any browser, on a phone or a computer.","Search for a book on your topic (or a classic in your field). Open its record.","Look at the list of libraries that hold it and their distance; change your location if it’s wrong.","Note the nearest library that holds it, and whether you could borrow it or ask your own library to get it."], write:"Book… Nearest library holding it… How I could get it…"},
@@ -543,7 +543,7 @@ ICA.addUnit({
         ["Semantic Scholar","New papers or citations for an author, paper or topic","Click **Create Alert** on the author, paper or topic page"]
       ]},
       "Many journals also offer **table-of-contents alerts**. You get an email or feed when a new issue comes out. You can usually set this up on the journal’s website.",
-      {tip:"Alerts multiply. Give each one a clear name, review them every few months, and consider an email filter that files them in one folder ({{email-rules-filters|email rules and filters}})."}
+      {tip:"It’s easy to end up with a lot of alerts. Give each one a clear name, review them every few months, and consider an email filter that files them in one folder ({{email-rules-filters|email rules and filters}})."}
     ]},
     {h:"Knowing when to stop", body:[
       "Searching could go on forever. Signs you’ve searched enough for most projects:",
@@ -552,7 +552,7 @@ ICA.addUnit({
         "Your known items all turn up, and so do the papers that key reviews cite.",
         "You’ve covered at least two kinds of tool, and your search log shows what you did."
       ]},
-      "Stopping isn’t the same as finishing. Before you write up, rerun your main searches to catch anything published since, and check whether any key paper has been corrected or retracted.",
+      "Even after you stop, the search isn’t completely finished. Before you write up, rerun your main searches to catch anything published since, and check whether any key paper has been corrected or retracted.",
       "Systematic reviews follow stricter rules, set out in advance in a protocol (Unit 5). For everything else, set a time limit, keep your alerts running, and treat the search as something you can update."
     ]}
    ],

@@ -17,7 +17,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 ===================== */
   {id:"e1u5-l1", title:"What academic Japanese is, and how this half works", minutes:45,
-   hook:{q:"At many Japanese universities, who takes a first-year class or workshop on how to write a report (レポート)?", options:["Only international students","Only students who failed a writing test","Many students, including people who grew up speaking Japanese","Nobody: high school already teaches it"], answer:2, reveal:"**Many students, Japanese speakers included.** A university レポート is a new kind of text for almost everyone. Many universities run first-year ([初年次]{しょねんじ}) writing classes and publish free guides, because the style is so different from the [作文]{さくぶん} and [感想文]{かんそうぶん} (essays about your feelings) that students wrote at school. So if academic Japanese feels hard, you are in good company. This lesson explains what academic Japanese is and how this half of the elective works."},
+   hook:{q:"At many Japanese universities, who takes a first-year class or workshop on how to write a report (レポート)?", options:["Only international students","Only students who failed a writing test","Many students, including people who grew up speaking Japanese","Nobody: high school already teaches it"], answer:2, reveal:"**Many students, Japanese speakers included.** A university レポート is a new kind of text for almost everyone. Many universities run first-year ([初年次]{しょねんじ}) writing classes and publish free guides, because the style is so different from the [作文]{さくぶん} and [感想文]{かんそうぶん} (essays about your feelings) that students wrote at school. So if academic Japanese feels hard, you are not alone. This lesson explains what academic Japanese is and how this half of the elective works."},
    goals:[
      "Explain what academic Japanese is and how it differs from everyday spoken Japanese",
      "Name the three layers that change in academic Japanese: sentence style, choice of words and sentence endings",
@@ -31,14 +31,14 @@ ICA.addUnit({
       "Academic Japanese is not a separate language. It uses the same grammar you already know. What changes is the **register**: the level of formality and the kind of words and sentences that suit the situation. Research skills calls this [[academic-register]], and the idea is the same in every language.",
       "Suppose a student survey finds that many students skip breakfast. Compare two ways of reporting it.",
       {table:[["Spoken (to a friend or classmate)","Written (in a report)"],["アンケートしてみたら、[朝]{あさ}ごはん[食]{た}べない[学生]{がくせい}がすごく[多]{おお}かったんです。","アンケート[調査]{ちょうさ}の[結果]{けっか}、[朝食]{ちょうしょく}を[食]{た}べない[学生]{がくせい}が[多]{おお}いことが[明]{あき}らかになった。"]]},
-      "The written version is more than “harder”. It names the method (アンケート調査). It uses a more formal word (朝食 for 朝ごはん). It puts back the particle を that speech often drops. It removes the vague すごく. It ends in the plain written style with ことが明らかになった (“it became clear that…”) instead of the chatty んです."
+      "The written version is not just “harder”. It names the method (アンケート調査). It uses a more formal word (朝食 for 朝ごはん). It puts back the particle を that speech often drops. It removes the vague すごく. It ends in the plain written style with ことが明らかになった (“it became clear that…”) instead of the chatty んです."
     ]},
     {h:"Three layers that change", body:[
       "When Japanese speakers say a text “sounds academic”, they usually mean changes on three layers. This unit teaches one or two layers per lesson.",
       {table:[["Layer","Everyday","Academic","Lesson"],["Sentence style (文体)","です・ます, or casual だよ","である style","2"],["Choice of words","でも、すごく、いっぱい","しかし、[非常]{ひじょう}に、[多]{おお}く","3 and 4"],["Sentence endings","～と[思]{おも}う","～と[考]{かんが}えられる","5"]]},
       "**Sentence style** ([文体]{ぶんたい}, *buntai*) is the choice between the polite です・ます style and the plain である style. Reports and theses are normally written in the plain である style. Lesson 2 shows you when each is used and how to convert between them.",
       "**Choice of words** has two parts. Spoken words such as でも and すごく have written partners such as しかし and 非常に (Lesson 3). And academic writing uses many [[kango|漢語]], words built from kanji with Chinese-origin readings, such as 調査 (*chōsa*, investigation) (Lesson 4).",
-      "**Sentence endings** carry the writer’s certainty. Japanese puts the verb, and with it the verdict, at the end of the sentence. Whether a sentence ends in ～である, ～と考えられる or ～可能性がある tells the reader how sure you are (Lesson 5).",
+      "**Sentence endings** carry the writer’s certainty. Japanese puts the verb, and with it the writer’s judgment, at the end of the sentence. Whether a sentence ends in ～である, ～と考えられる or ～可能性がある tells the reader how sure you are (Lesson 5).",
       {fig:'<svg viewBox="0 0 340 486"><text x="170" y="18" text-anchor="middle">One finding, two registers</text><rect class="d-rose" x="8" y="28" width="324" height="100" rx="8" stroke-width="2"/><text x="20" y="48">話し言葉 (spoken)</text><text x="20" y="72">アンケートしてみたら、</text><text x="20" y="94">朝ごはん食べない学生が</text><text x="20" y="116">すごく多かったんです。</text><rect class="d-panel" x="8" y="136" width="324" height="48" rx="6" stroke-width="1.5"/><text x="20" y="157">してみたら → 調査の結果</text><text class="s" x="20" y="175">casual verb → name the method</text><rect class="d-panel" x="8" y="190" width="324" height="48" rx="6" stroke-width="1.5"/><text x="20" y="211">朝ごはん食べない → 朝食を食べない</text><text class="s" x="20" y="229">everyday word → 漢語; put を back</text><rect class="d-panel" x="8" y="244" width="324" height="48" rx="6" stroke-width="1.5"/><text x="20" y="265">すごく → (removed)</text><text class="s" x="20" y="283">vague intensifier → let the data speak</text><rect class="d-panel" x="8" y="298" width="324" height="66" rx="6" stroke-width="1.5"/><text x="20" y="319">多かったんです →</text><text x="20" y="339">多いことが明らかになった</text><text class="s" x="20" y="357">chatty ending → plain written ending</text><rect class="d-sage" x="8" y="376" width="324" height="100" rx="8" stroke-width="2"/><text x="20" y="396">書き言葉 (written)</text><text x="20" y="420">アンケート調査の結果、</text><text x="20" y="442">朝食を食べない学生が</text><text x="20" y="464">多いことが明らかになった。</text></svg>', alt:"A spoken sentence at the top, a written sentence at the bottom, and four changes between them: してみたら becomes 調査の結果, 朝ごはん食べない becomes 朝食を食べない, すごく is removed, and 多かったんです becomes 多いことが明らかになった.", cap:"The same finding, said to a friend and written in a report. Each change is one of the layers this unit teaches."},
       {key:"Academic Japanese uses the grammar you know. What changes is the sentence style, the choice of words and the sentence endings."}
     ]},
@@ -60,7 +60,7 @@ ICA.addUnit({
       {table:[["Kind","What it is","Examples"],["[[wago|和語]] (*wago*)","Native Japanese words, usually read with kun readings or written in kana","[調]{しら}べる、[増]{ふ}える、[述]{の}べる、ため"],["[[kango|漢語]] (*kango*)","Words of Chinese origin, usually two or more kanji read with on readings","[調査]{ちょうさ}、[増加]{ぞうか}、[分析]{ぶんせき}、[結果]{けっか}"],["[[gairaigo|外来語]] (*gairaigo*)","Loanwords from other languages, mostly written in katakana","データ、アンケート、インタビュー"]]},
       "Here is one sentence that uses all three:",
       {ex:"[本研究]{ほんけんきゅう}では、[留学生]{りゅうがくせい}の[食生活]{しょくせいかつ}を[明]{あき}らかにするため、アンケートのデータを[分析]{ぶんせき}した。\n\n漢語: 本研究、留学生、食生活、分析\n和語: 明らかにする、ため\n外来語: アンケート、データ", label:"One sentence, three kinds of words"},
-      "Academic writing leans on 漢語, because they are compact and precise. But notice that the formal 和語 明らかにする fits naturally in the middle of this academic sentence. Lesson 4 explains why 和語 are not “wrong” in academic writing."
+      "Academic writing uses many 漢語, because they are compact and precise. But notice that the formal 和語 明らかにする fits naturally in the middle of this academic sentence. Lesson 4 explains why 和語 are not “wrong” in academic writing."
     ]},
     {h:"Reading kanji: furigana and yomigana", body:[
       "[[furigana|Furigana]] (振り仮名) are small kana printed next to kanji to show how to read them. In horizontal text they are printed above the kanji, like this: [考察]{こうさつ}. [[yomigana|Yomigana]] (読み仮名) is the general word for a reading written in kana, wherever it appears, for example in parentheses after a word or in a name field on a form: 氏名（よみがな）.",
@@ -185,25 +185,25 @@ ICA.addUnit({
       "Converting from です・ます to である style follows a small set of patterns. The most important thing is to know the type of word before the ending.",
       {table:[["Type","です・ます体","である体"],["Noun","[原因]{げんいん}です","原因である (原因だ)"],["Noun, negative","原因ではありません","原因ではない"],["Noun, past","原因でした","原因であった (原因だった)"],["な-adjective","[重要]{じゅうよう}です","重要である (重要だ)"],["な-adjective, negative","重要ではありません","重要ではない"],["い-adjective","[高]{たか}いです","高い"],["い-adjective, negative","高くありません / 高くないです","高くない"],["い-adjective, past","高かったです","高かった"],["Verb","[減少]{げんしょう}します","減少する"],["Verb, negative","減少しません","減少しない"],["Verb, past","減少しました","減少した"],["Verb, ている","減少しています","減少している"]]},
       "Three patterns cause most mistakes:",
-      {list:["**い-adjectives take nothing.** 高いです → 高い. Not ✗ 高いである, not ✗ 高いだ.","**Verbs take nothing.** 減少します → 減少する. Not ✗ 減少するである.","**である goes after nouns and な-adjectives only.** 重要です → 重要である. Not ✗ 重要だである (that doubles the ending)."]},
+      {list:["**い-adjectives need nothing added.** 高いです → 高い. Not ✗ 高いである, not ✗ 高いだ.","**Verbs need nothing added.** 減少します → 減少する. Not ✗ 減少するである.","**である goes after nouns and な-adjectives only.** 重要です → 重要である. Not ✗ 重要だである (that doubles the ending)."]},
       {warn:"✗ 「この割合は高いである。」 ✗ 「人口は減少しているである。」 Both are common learner errors. If the word before です is an い-adjective or the word before ます is a verb, the plain form alone ends the sentence."}
     ]},
     {h:"Guesses, explanations and questions", body:[
       "A few more endings change in regular ways:",
       {table:[["Meaning","です・ます体","である体"],["Probably (guess)","[影響]{えいきょう}があるでしょう","影響があるであろう (影響があるだろう)"],["Probably, with a noun","原因でしょう","原因であろう (原因だろう)"],["Explanation","～のです / ～んです","～のである"],["Question","～でしょうか","～だろうか / ～であろうか"],["Wish, plan","～たいと思います","～たい, or simply ～する (～たいと思う is plain but sounds personal; Lesson 5)"]]},
       "**であろう** is the written form of だろう. It is common in academic writing and sounds more formal than だろう. Both are correct; Lesson 5 explains when a guess is the right ending.",
-      "**のである** explains or emphasizes: it presents a sentence as the explanation of what came before. It is useful at key moments, but don’t put it on every sentence: a page full of のである sounds heavy and over-insistent.",
+      "**のである** explains or emphasizes: it presents a sentence as the explanation of what came before. It is useful at key moments, but don’t put it on every sentence: a page full of のである sounds heavy and too forceful.",
       "**Questions** in a report are usually questions the writer then answers: 「では、なぜこのような[差]{さ}が[生]{しょう}じたのだろうか。」 (“Why, then, did this difference arise?”). Many academic texts end them with 。 rather than ？.",
       "Forms that speak directly to the reader, such as ～ましょう (“let’s…”) and ～てください (“please…”), don’t belong in a である report. Rewrite them: 「～について考えてみましょう」 becomes 「以下では、～について[検討]{けんとう}する」 (“Below, I examine…”)."
     ]},
     {h:"Keep one style", body:[
       "The most important rule is the simplest: **use one style throughout a text.** Mixing です・ます and である sentences is called 文体の[混在]{こんざい} (mixing styles), and teachers mark it as an error. 公用文作成の考え方 states the same rule for official writing. Within one sentence or one document, use either the plain style or the polite style.",
       {ex:"✗ [若者]{わかもの}の[読書時間]{どくしょじかん}は減少している。その原因の一つとして、スマートフォンの[普及]{ふきゅう}が考えられます。\n\n✓ 若者の読書時間は減少している。その原因の一つとして、スマートフォンの普及が考えられる。", label:"Mixed styles, fixed"},
-      "Mixing usually happens when you write quickly, or when you paste in a sentence from your notes. Before you submit, read only the **ends** of your sentences, one after another. A stray ～ます or ～です stands out.",
+      "Mixing usually happens when you write quickly, or when you paste in a sentence from your notes. Before you submit, read only the **ends** of your sentences, one after another. A leftover ～ます or ～です is easy to spot.",
       {h:"The exception: quotations"},
       "A direct quotation keeps its original words and style. If a student wrote 「課題が多くて、寝る時間がありません」 in a survey, you quote it exactly, です・ます and all, inside 「」. Only your own sentences must keep one style. Unit 7 covers quoting in detail ({{quoting-in-japanese}}).",
       {h:"What about だ and である?"},
-      "だ and である are both plain style, so using both in one report is not the error of mixing です・ます and である. Even so, many guides recommend である for the ends of noun and な-adjective sentences in a report, because it sounds more formal and even. 公用文作成の考え方 also asks official plain-style writing to use the である forms (である・であろう・であった). Choosing である and keeping to it is a safe habit. Follow your teacher if they prefer something else."
+      "だ and である are both plain style, so using both in one report is not the error of mixing です・ます and である. Even so, many guides recommend である for the ends of noun and な-adjective sentences in a report, because it sounds more formal and consistent. 公用文作成の考え方 also asks official plain-style writing to use the である forms (である・であろう・であった). Choosing である and keeping to it is a safe habit. Follow your teacher if they prefer something else."
     ]},
     {h:"A worked conversion", body:[
       "Here is a short paragraph in です・ます style, and the same paragraph converted. Read the endings.",
@@ -212,7 +212,7 @@ ICA.addUnit({
       {terms:["desu-masu-tai","dearu-tai","futsuu-tai"]}
     ]},
     {h:"Why this matters", body:[
-      "Style is the first thing a Japanese teacher notices in a report, often before the content. A report in a steady である style signals that you know the genre; a report that drifts between です and である looks unfinished, even when the ideas are good. Getting the style right is also the easiest win in academic Japanese: the patterns are regular, and you can check them mechanically by reading the endings.",
+      "Style is the first thing a Japanese teacher notices in a report, often before the content. A report in a steady である style signals that you know the genre; a report that switches back and forth between です and である looks unfinished, even when the ideas are good. Style is also the easiest part of academic Japanese to get right: the patterns are regular, and you can check them mechanically by reading the endings.",
       "The same skill works in reverse. When you write an email to a teacher or prepare what you will say in a presentation, you switch to です・ます on purpose. Knowing **why** each style is used (does the text speak to a person?) helps you choose in new situations. Examples are a poster, a summary for a class website or a short reflection.",
       {table:[["Misconception","Closer to the truth"],["The plain style is rude, so reports should be polite.","In writing, である is neutral and impersonal. It addresses ideas to any reader."],["である goes at the end of every sentence.","Only after nouns and な-adjectives. Verbs and い-adjectives end in their plain forms."],["Quotations must be converted to the report’s style.","Direct quotations keep the original words."],["です・ます reports are always wrong.","Some teachers allow or ask for them. Follow the instructions."]]},
       "The Codex entry {{desu-masu-and-dearu}} has the full conversion table for quick reference."
@@ -474,7 +474,7 @@ ICA.addUnit({
       "These are tendencies, not strict rules. Some 和語 are written with kanji (考える), and a few 漢語 are usually written in kana. But the pattern “two kanji, on readings” will help you spot most 漢語.",
       "A [[kanji-compound|kanji compound]] (熟語, *jukugo*) is a word made of two or more kanji. Most 漢語 are kanji compounds, and academic Japanese is full of them: 研究, 方法, 結果, 考察, 分析, 傾向, 要因."
     ]},
-    {h:"Why academic Japanese leans on 漢語", body:[
+    {h:"Why academic Japanese uses so many 漢語", body:[
       "Three reasons explain why reports and 論文 use so many 漢語.",
       "**1. They are compact.** A 漢語 verb is a noun + する. Drop the する and you have a noun, ready to be packed into a longer phrase. This is how Japanese does [[nominalisation]]:",
       {fig:'<svg viewBox="0 0 340 424"><text x="170" y="18" text-anchor="middle">Inside a 漢語 verb</text><rect class="d-soft" x="8" y="30" width="324" height="56" rx="8" stroke-width="2"/><text x="20" y="54">和語: 増える (ふえる)</text><text class="s" x="20" y="74">one kanji, kun reading, kana ending</text><rect class="d-lup" x="40" y="100" width="100" height="70" rx="8" stroke-width="2"/><text x="90" y="132" text-anchor="middle">増</text><text class="s" x="90" y="156" text-anchor="middle">ぞう: increase</text><text x="170" y="140" text-anchor="middle">+</text><rect class="d-lup" x="200" y="100" width="100" height="70" rx="8" stroke-width="2"/><text x="250" y="132" text-anchor="middle">加</text><text class="s" x="250" y="156" text-anchor="middle">か: add</text><text x="170" y="198" text-anchor="middle">= 増加 (ぞうか), on + on</text><rect class="d-sage" x="8" y="214" width="324" height="200" rx="8" stroke-width="2"/><text class="s" x="20" y="236">from verb to compact noun</text><text x="20" y="264">人口が増える</text><text x="20" y="300">→ 人口が増加する</text><text class="s" x="40" y="318">(漢語 + する: a verb)</text><text x="20" y="350">→ 人口の増加</text><text class="s" x="40" y="368">(drop する: a noun)</text><text x="20" y="398">→ 人口増加 (a compound)</text></svg>', alt:"The 和語 verb 増える, read ふえる, compared with the 漢語 増加, made of 増 (ぞう, increase) and 加 (か, add), read with on readings. Below, a chain: 人口が増える, then 人口が増加する (漢語 plus する), then 人口の増加 (a noun), then the compound 人口増加.", cap:"Two kanji with on readings make a 漢語. Add する for a verb; drop it for a noun that packs neatly into longer phrases."},
@@ -601,8 +601,8 @@ ICA.addUnit({
      "Use pointing words (この, その, こうした) clearly in writing, and choose basic connectors (しかし, また, そのため, つまり, たとえば, 一方) by function"
    ],
    learn:[
-    {h:"The verdict comes last", body:[
-      {lead:"In Japanese, the verb comes at the end of the sentence, and so does the writer’s verdict. You can read a whole sentence about a cause and find out only in the last few characters whether the writer is sure, fairly sure or just guessing."},
+    {h:"The writer’s judgment comes last", body:[
+      {lead:"In Japanese, the verb comes at the end of the sentence, and so does the writer’s judgment. You can read a whole sentence about a cause and find out only in the last few characters whether the writer is sure, fairly sure or just guessing."},
       "Compare these three sentences. The first part is identical; only the ending changes.",
       {table:[["Sentence","What the ending says"],["[睡眠不足]{すいみんぶそく}が[成績]{せいせき}に[影響]{えいきょう}している。","It is a fact."],["睡眠不足が成績に影響していると[考]{かんが}えられる。","It is a reasoned interpretation."],["睡眠不足が成績に影響している[可能性]{かのうせい}がある。","It is a possibility."]]},
       "These sentence-final expressions are called [[bunmatsu-hyougen|文末表現]] ([文末表現]{ぶんまつひょうげん}, *bunmatsu hyōgen*). Choosing them well is how academic Japanese does [[hedging]]: showing exactly how strongly you claim something. In English, the same job is done by words such as *may*, *suggest* and *it is likely that*, spread through the sentence ([[stance]]). In Japanese, it is concentrated at the end."
@@ -846,14 +846,14 @@ ICA.addUnit({
      builder:[
       "Converting from です・ます to である depends on the word before the ending:",
       {table:[["Word type","です・ます","である"],["Noun / な-adjective","重要です / 重要ではありません","重要である / 重要ではない"],["Noun, past","原因でした","原因であった"],["い-adjective","高いです / 高くありません","高い / 高くない"],["Verb","減少します / 減少しました","減少する / 減少した"],["Guess","あるでしょう","あるであろう (あるだろう)"],["Explanation","～のです","～のである"],["Question","～でしょうか","～だろうか / ～であろうか"]]},
-      "The most common errors are ✗高いである and ✗減少するである: い-adjectives and verbs take nothing in the plain style. である attaches only to nouns and な-adjectives.",
+      "The most common errors are ✗高いである and ✗減少するである: い-adjectives and verbs need nothing added in the plain style. である attaches only to nouns and な-adjectives.",
       "Direct quotations keep their original style: 「時間がありません」と答えた is fine in a である report.",
       "Some teachers allow です・ます reports, especially short reflections or first-year assignments, and many books for general readers (新書) use です・ます. The assignment instructions decide; if they say nothing, use である and ask.",
       "Forms that speak to the reader, such as ～ましょう and ～てください, don’t belong in a である report. Rewrite them as plain statements of what the text does: 「以下では、～について検討する。」",
-      {tip:"To proofread, read only the last few characters of each sentence, top to bottom. A stray ～ます or ～でした stands out at once."}
+      {tip:"To proofread, read only the last few characters of each sentence, top to bottom. Any leftover ～ます or ～でした is easy to spot."}
      ],
      pro:[
-      "Terminology varies. Style guides and school grammar say 敬体 and 常体; Japanese-language teaching says 丁寧体 (or です・ます体) and 普通体. Within the plain style, writers distinguish だ体 and である体. Both are 常体, so using だ in a である report is not the error of mixing です・ます and である, but many guides recommend である for noun and な-adjective endings in academic writing because it sounds more formal and even.",
+      "Terminology varies. Style guides and school grammar say 敬体 and 常体; Japanese-language teaching says 丁寧体 (or です・ます体) and 普通体. Within the plain style, writers distinguish だ体 and である体. Both are 常体, so using だ in a である report is not the error of mixing です・ます and である, but many guides recommend である for noun and な-adjective endings in academic writing because it sounds more formal and consistent.",
       "公用文作成の考え方 (2022), section Ⅲ-1 文体の選択, gives the official version of the rule: laws, public notices (告示) and directives (訓令) use 常体（である体）; notifications, requests, inquiries and replies addressed to a particular reader use 敬体（です・ます体）; and within one sentence or document, use one or the other.",
       "Some details professionals watch:",
       {list:["**のである** explains or emphasizes. Overused, it sounds heavy and insistent; save it for key points.","**であろう** is the written form of だろう and suits academic hedging; it attaches to verbs and adjectives too (増加するであろう, 高いであろう).","**Forms that address the reader** (～ましょう, ～てください) don’t fit a である report; rewrite them (以下では～について検討する).","**Polite past negatives**: ～ませんでした → ～なかった; ～ではありませんでした → ではなかった. ～なかったです is a casual polite form and not a report ending."]},
@@ -946,7 +946,7 @@ ICA.addUnit({
       "The られる in ～と考えられる and ～と思われる is often described as 自発 (spontaneous): the thought “arises naturally” rather than being the writer’s personal act. That impersonal tone is why these endings are so common in academic Japanese, and also why overusing them can blur responsibility for a claim. Many writers use ～と考える or 本稿では～と主張する for their central claim, and ～と考えられる for interpretations along the way.",
       "Reporting other people’s claims uses different endings, with verbs that show your stance toward the source: ～と述べている, ～と指摘している, ～と主張している. These are covered in Unit 7 ({{quoting-in-japanese}}).",
       "Rhetorical questions such as 「では、なぜこのような差が生じたのだろうか。」 introduce the next step of an argument and are normally answered right away. 「～のではないだろうか」 as a closing claim is common in some humanities and social science writing, but some teachers find it evasive; use it sparingly.",
-      "Fields vary in how strongly they claim. Experimental papers often state results flatly and hedge the discussion; humanities writing may hedge more throughout. Reading recent 論文 in your field is the best guide."
+      "Fields vary in how strongly they claim. Experimental papers often state results directly and hedge the discussion; humanities writing may hedge more throughout. Reading recent 論文 in your field is the best guide."
      ]
     },
     related:["hedging-japanese","desu-masu-and-dearu","academic-japanese"],
@@ -966,7 +966,7 @@ ICA.addUnit({
      ],
      builder:[
       "Two opposite mistakes:",
-      {list:["**Over-claiming**: ✗すべての大学生が朝食をとっていないのである, from a survey of one group. Watch boosters such as 必ず, 絶対に, 間違いなく and 誰もが.","**Over-hedging**: ✗～可能性があるのではないかと考えられるかもしれない. Four softeners hide the claim; one well-chosen ending is enough."]},
+      {list:["**Over-claiming**: ✗すべての大学生が朝食をとっていないのである, from a survey of one group. Watch out for boosters such as 必ず, 絶対に, 間違いなく and 誰もが.","**Over-hedging**: ✗～可能性があるのではないかと考えられるかもしれない. Four softeners hide the claim; one well-chosen ending is enough."]},
       "Suppose you ran a small survey. You might write:",
       {ex:"Fact: 回答者の約7割が、朝食をとらない日があると答えた。\nInterpretation: この結果から、朝食をとらない習慣は、多くの学生にとって珍しくないといえる。\nPossibility: その背景には、深夜のアルバイトがある可能性がある。", label:"Matching endings to evidence"},
       "The same idea appears in English academic writing as hedges and boosters ({{hedging-and-boosting}}); in Japanese the work is concentrated at the sentence end.",

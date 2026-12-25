@@ -26,7 +26,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"The garden club’s problem", body:[
-      {lead:"A community garden starts with one spreadsheet. It works well, until it doesn’t."},
+      {lead:"A community garden starts with one spreadsheet. It works well at first. Then problems start."},
       "Picture a community garden. Members rent plots in three beds (North, South and East) and log every harvest. At first one sheet holds everything: who picked it, the year they joined, their bed, the crop and the weight.",
       {ex:"member | joined | bed   | crop     | kg\nAma    | 2021   | North | beans    | 2.5\nAma    | 2021   | North | tomatoes | 4\nBilal  | 2024   | North | beans    | 1\nChen   | 2019   | South | kale     | 3.5", mono:true, label:"One big sheet (practice data)"},
       "After a season, problems appear. Ama’s joining year and bed are typed again on every harvest she logs. One typo (“Amma”) creates a second Ama. If Ama moves to the South bed, every one of her rows must change. Missing one makes the sheet disagree with itself. And where do you record a new member who hasn’t harvested anything yet? There’s no row for them unless you invent a fake harvest.",
@@ -91,7 +91,7 @@ ICA.addUnit({
       {tip:"A common misconception is that a database is “just a big spreadsheet”. Its real differences are the structure (several linked tables), the rules it checks, and the query language that asks questions without touching the data."}
     ]},
     {h:"Database systems, and where SQLite fits", body:[
-      "The software that stores a database and answers queries is a [[dbms|database management system]] (DBMS). Almost all relational systems understand SQL. The core of SQL is the same everywhere, so what you learn here carries over.",
+      "The software that stores a database and answers queries is a [[dbms|database management system]] (DBMS). Almost all relational systems understand SQL. The core of SQL is the same everywhere, so what you learn here works in other systems too.",
       "Most systems are **client–server**: a server program runs on a computer, often in a data center, and many users and programs connect to it over a network. PostgreSQL, MySQL and MariaDB, Microsoft SQL Server and Oracle Database work this way.",
       "[[sqlite|SQLite]] is different. There is no server. It is a small library built into the app that uses it, and the whole database is one ordinary file. You can copy it, email it or back it up. That’s why it fits inside phones, browsers and desktop apps. SQLite’s documentation lists it in every Android device, iPhone, Mac and Windows 10 machine, and in the Firefox, Chrome and Safari browsers.",
       "SQLite has limits. Its documentation says it allows many readers at the same time but only one writer at a time. A busy website where many people change data at the same moment needs a client–server system.",
@@ -330,7 +330,7 @@ ICA.addUnit({
       "SQLite read `'Kofi'` as the whole text. The rest made no sense to it, so it stopped near the word plot. To put an apostrophe inside SQL text, **type it twice**: `'Kofi''s plot'`.",
       {code:"SELECT 'Kofi''s plot' AS label;", lang:"sql", label:"Two apostrophes make one"},
       {code:"label\nKofi's plot", lang:"txt", label:"Output (1 row)"},
-      "Standard SQL also has **double quotes**, for a different job: they mark the **name** of a table or column, which you need only for awkward names such as `\"plot size\"` (with a space). SQLite bends this rule. If text in double quotes doesn’t match any column, SQLite treats it as text, so `WHERE crop = \"beans\"` works in the Data Lab. PostgreSQL, another common database system, refused the same query in our test: “column \"beans\" does not exist”. Worse, a misspelled column name in double quotes gives no error in SQLite: `SELECT \"crops\" FROM harvests` returned the word crops on every row. SQLite’s own documentation calls this a “misfeature”.",
+      "Standard SQL also has **double quotes**, for a different job: they mark the **name** of a table or column, which you need only for awkward names such as `\"plot size\"` (with a space). SQLite isn’t strict about this rule. If text in double quotes doesn’t match any column, SQLite treats it as text, so `WHERE crop = \"beans\"` works in the Data Lab. PostgreSQL, another common database system, refused the same query in our test: “column \"beans\" does not exist”. Worse, a misspelled column name in double quotes gives no error in SQLite: `SELECT \"crops\" FROM harvests` returned the word crops on every row. SQLite’s own documentation calls this a “misfeature”.",
       {key:"Single quotes for text, always. Double quotes only for names that need them."}
     ]}
    ],
@@ -412,7 +412,7 @@ ICA.addUnit({
       "`OFFSET` skips rows first. `LIMIT 3 OFFSET 3` skips three rows and shows the next three. Websites use this for “page 2” of a list:",
       {code:"SELECT crop, kg FROM harvests\nORDER BY kg DESC\nLIMIT 3 OFFSET 3;", lang:"sql", label:"The 4th to 6th heaviest"},
       {code:"crop      kg\ntomatoes  5.5\ntomatoes  4\nkale      3.5", lang:"txt", label:"Output (3 rows)"},
-      "If two rows tie at the cut-off, which one makes the list is undefined. When ties are possible, add a second sort column, such as `ORDER BY kg DESC, crop`.",
+      "If two rows tie at the cut-off, SQL doesn’t say which one gets into the list. When ties are possible, add a second sort column, such as `ORDER BY kg DESC, crop`.",
       {h:"Your turn 2"},
       "Which were the two heaviest tomato harvests? Type this and run it:",
       {code:"SELECT kg FROM harvests\nWHERE crop = 'tomatoes'\nORDER BY kg DESC\nLIMIT 2;", lang:"sql", label:"Type this"},
@@ -424,7 +424,7 @@ ICA.addUnit({
       "Which crops does the garden grow? `SELECT crop FROM harvests` would show 10 rows with repeats. `DISTINCT` removes repeated rows:",
       {code:"SELECT DISTINCT crop FROM harvests;", lang:"sql", label:"Each crop once"},
       {code:"crop\nbeans\ntomatoes\nkale\nsquash", lang:"txt", label:"Output (4 rows)"},
-      "The crops come in the order SQLite met them, which is not a promise. Add `ORDER BY crop` for A to Z: beans, kale, squash, tomatoes.",
+      "The crops come in the order SQLite found them, but that order isn’t guaranteed. Add `ORDER BY crop` for A to Z: beans, kale, squash, tomatoes.",
       "DISTINCT works on whole rows. `SELECT DISTINCT crop, month` keeps each **pair** once: beans in June and beans in July are two different rows. On the garden data it gives 8 rows."
     ]},
     {h:"AS and calculations", body:[
@@ -639,7 +639,7 @@ ICA.addUnit({
       "NULL also hides from “not equal” tests. Chen has plot 3. You might expect `WHERE plot_id != 3` to return the other five members:",
       {code:"SELECT name FROM members WHERE plot_id != 3;", lang:"sql", label:"Everyone except Chen?"},
       {code:"name\nAma\nBilal\nDana\nFatou", lang:"txt", label:"Output (4 rows)"},
-      {fig:'<svg viewBox="0 0 340 236"><text x="12" y="20">WHERE plot_id != 3, row by row</text><rect class="d-sage" x="12" y="34" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="54">TRUE: kept</text><text x="22" y="74" class="s">Ama (1), Bilal (2), Dana (4), Fatou (5)</text><rect class="d-rose" x="12" y="96" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="116">FALSE: dropped</text><text x="22" y="136" class="s">Chen (3)</text><rect class="d-gold" x="12" y="158" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="178">UNKNOWN: dropped too</text><text x="22" y="198" class="s">Eitan (NULL): is “no value” different from 3?</text><text x="12" y="230" class="s">WHERE keeps only the rows where the test is TRUE.</text></svg>', alt:"The condition plot_id != 3 sorts the six members into three boxes. TRUE, kept: Ama, Bilal, Dana and Fatou. FALSE, dropped: Chen. UNKNOWN, also dropped: Eitan, whose plot_id is NULL.", cap:"A condition can be true, false or unknown. WHERE keeps only the true rows, so NULLs fall out without any warning."},
+      {fig:'<svg viewBox="0 0 340 236"><text x="12" y="20">WHERE plot_id != 3, row by row</text><rect class="d-sage" x="12" y="34" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="54">TRUE: kept</text><text x="22" y="74" class="s">Ama (1), Bilal (2), Dana (4), Fatou (5)</text><rect class="d-rose" x="12" y="96" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="116">FALSE: dropped</text><text x="22" y="136" class="s">Chen (3)</text><rect class="d-gold" x="12" y="158" width="316" height="52" rx="8" stroke-width="1.5"/><text x="22" y="178">UNKNOWN: dropped too</text><text x="22" y="198" class="s">Eitan (NULL): is “no value” different from 3?</text><text x="12" y="230" class="s">WHERE keeps only the rows where the test is TRUE.</text></svg>', alt:"The condition plot_id != 3 sorts the six members into three boxes. TRUE, kept: Ama, Bilal, Dana and Fatou. FALSE, dropped: Chen. UNKNOWN, also dropped: Eitan, whose plot_id is NULL.", cap:"A condition can be true, false or unknown. WHERE keeps only the true rows, so rows with NULL disappear without any warning."},
       "Eitan’s NULL isn’t “not 3”; it’s unknown, so his row is dropped. If you mean “anyone not on plot 3, including people with no plot”, say so: `WHERE plot_id != 3 OR plot_id IS NULL`. `NOT IN (1, 2)` drops NULLs in the same way.",
       {h:"Your turn 2"},
       "Type this query, which adds the extra test, and run it:",
@@ -866,7 +866,7 @@ ICA.addUnit({
       "Per-member summaries use the same idea. This one keeps every member, even anyone with no harvests yet:",
       {code:"SELECT m.name, COUNT(h.id) AS harvests, TOTAL(h.kg) AS kg\nFROM members AS m\nLEFT JOIN harvests AS h ON h.member_id = m.id\nGROUP BY m.id, m.name\nORDER BY kg DESC;", lang:"sql", label:"Harvests and kilograms per member"},
       {code:"name   harvests  kg\nChen   2         11.5\nEitan  1         10.5\nDana   2         9.5\nAma    2         6.5\nFatou  1         5.5\nBilal  2         2.5", lang:"txt", label:"Output (6 rows)"},
-      "`COUNT(h.id)` counts real harvests, so a member with none would show 0. `COUNT(*)` would show 1 for the NULL-filled row. `TOTAL` (Lesson 6) gives 0 instead of NULL. Grouping by `m.id` as well as `m.name` keeps two members who share a name apart. On the garden data every member has at least one harvest. The Data Lab’s second test database includes one who doesn’t, which is why its JOIN challenge catches a left join from members.",
+      "`COUNT(h.id)` counts real harvests, so a member with none would show 0. `COUNT(*)` would show 1 for the NULL-filled row. `TOTAL` (Lesson 6) gives 0 instead of NULL. Grouping by `m.id` as well as `m.name` keeps two members who share a name apart. On the garden data every member has at least one harvest. The Data Lab’s second test database includes one who doesn’t, which is why its JOIN challenge doesn’t accept a left join from members.",
       {h:"Your turn 3"},
       "Type the bed query with two inner joins from the previous card, and run it. Expected: 3 rows.",
       {code:"SELECT p.bed, SUM(h.kg) AS kg\nFROM harvests AS h\nJOIN members AS m ON h.member_id = m.id\nJOIN plots AS p ON m.plot_id = p.id\nGROUP BY p.bed\nORDER BY kg DESC;", lang:"sql", label:"Type this"},
@@ -997,7 +997,7 @@ ICA.addUnit({
         "**Field separator**: a comma here; a semicolon or Tab for other files ([[tsv|TSV]]).",
         "**Encoding**: UTF-8 for nearly all modern files (see [[utf-8]]). The wrong encoding turns accented letters into nonsense."
       ]},
-      "After the import, always check the column types in **Database Structure**. A column of numbers with one stray word can arrive as TEXT, with the sorting problem you saw above. Fix a type with **Modify Table…**, then click Write Changes. The other way, **File → Export → Table(s) as CSV file…** writes a table out, and DB Browser can also export JSON ([[json]]).",
+      "After the import, always check the column types in **Database Structure**. A column of numbers with one stray word can arrive as TEXT, with the sorting problem you saw above. Fix a type with **Modify Table…**, then click Write Changes. In the other direction, **File → Export → Table(s) as CSV file…** writes a table out, and DB Browser can also export JSON ([[json]]).",
       {tip:"No computer today? You already did the important part in the Data Lab: the CREATE TABLE and INSERT lines are what an import produces. On a computer, the import saves you the typing for a file with hundreds of rows."}
     ]}
    ],
@@ -1156,7 +1156,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Same language, different dialects", body:[
-      {lead:"Each database system adds to SQL and bends a few rules. This is its dialect."},
+      {lead:"Each database system adds to SQL and changes a few rules. This is its dialect."},
       "Only the optional Python task **needs a computer**.",
       "The core you’ve learned (SELECT, WHERE, GROUP BY, JOIN) works everywhere. Each system’s version of the details is its [[sql-dialect|dialect]]. Lesson 1 named the common systems: PostgreSQL, MySQL, Microsoft SQL Server and SQLite. These are the differences that surprise people most. The SQLite and PostgreSQL columns were tested for this unit (SQLite 3.54 in the Data Lab, PostgreSQL 16). The last column describes MySQL and SQL Server with their usual settings; we couldn’t test those two.",
       {table:[["Task","SQLite","PostgreSQL","MySQL and SQL Server"],["First 3 rows","LIMIT 3","LIMIT 3, or FETCH FIRST 3 ROWS ONLY","MySQL: LIMIT 3. SQL Server: SELECT TOP 3"],["Is 'Beans' = 'beans'?","No","No","Usually yes (it depends on settings)"],["LIKE and capitals","Ignores case (English letters only)","Case-sensitive; ILIKE ignores case","Depends on settings"],["\"double quotes\"","Text, if no column has that name","Always a name","MySQL: text. SQL Server: a name"]]}
@@ -1205,7 +1205,7 @@ ICA.addUnit({
         "`.fetchall()` collects the result rows, and `print(rows)` shows them."
       ]},
       {ex:"Member name: Chen\n[(3, 2019)]\n\nMember name: x' OR '1'='1\n[]", label:"Two runs (tested with Python 3 on a computer)", mono:true},
-      "With the placeholder, the attack text found nobody, and a real name such as Siobhán O’Neill is found, apostrophe and all. The Python Lab in this app can’t open SQLite files, so this sample **needs a computer** with Python 3 installed.",
+      "With the placeholder, the attack text found nobody, and a real name such as Siobhán O’Neill is found, including the apostrophe. The Python Lab in this app can’t open SQLite files, so this sample **needs a computer** with Python 3 installed.",
       "You won’t write programs like this in the Data Lab, but it’s useful to know for any app you build, and for judging tools you rely on. If you ever find a form that breaks when you type an apostrophe, report it to whoever runs the site."
     ]}
    ],
@@ -1352,7 +1352,7 @@ ICA.addUnit({
       "**Literals.** Double an apostrophe inside text: `'O''Neill'`. SQLite distinguishes integer and text literals (`3` vs `'3'`), and its flexible typing can make mixed-type comparisons surprising, which is one more reason to store numbers as numbers.",
       "**Reading is safe; writing isn’t.** INSERT, UPDATE and DELETE change data. In DB Browser such changes stay pending until Write Changes; in a program they happen inside transactions. Practice them on a copy.",
       "**Keyword names.** SQLite lets many keywords be used as column names when the meaning is clear; other systems don’t. Avoid names like `order`, `group` or `select` for portability.",
-      "**SELECT * in saved work.** It’s ideal for a first look, but name the columns in queries you keep: if someone adds or reorders columns later, a `SELECT *` query silently changes shape, and anything that reads its result by position breaks."
+      "**SELECT * in saved work.** It’s ideal for a first look, but name the columns in queries you keep: if someone adds or reorders columns later, a `SELECT *` query silently returns different columns, and anything that reads its result by position breaks."
      ]},
     related:["sql-filter-sort","sql-aggregates","relational-databases"], read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “The Select Statement”"}],
     sources:[{t:"SQLite: The SELECT statement", url:"https://www.sqlite.org/lang_select.html"},{t:"SQLite: Quirks, Caveats, and Gotchas In SQLite", url:"https://www.sqlite.org/quirks.html"},{t:"Software Carpentry: Databases and SQL (lesson source on GitHub)", url:"https://github.com/swcarpentry/sql-novice-survey"}], checked:"2026-11"},
@@ -1371,7 +1371,7 @@ ICA.addUnit({
       "**AND before OR.** `crop = 'beans' OR crop = 'kale' AND kg > 2` means beans of any weight, or heavy kale. Use parentheses, or IN.",
       "**Case.** In SQLite, `=` on text is exact, so `'Beans'` doesn’t match `beans`; `LIKE` ignores case for the English alphabet’s letters. Store categories consistently and you rarely need tricks.",
       "**Dates as text.** ISO strings (`2026-08`) compare and sort in date order, so `month >= '2026-08'` works.",
-      "**Several sort keys:** `ORDER BY crop, kg DESC` sorts by crop, then by weight within each crop. Add a tie-breaker before LIMIT if ties are possible: which tied row makes the cut is otherwise undefined.",
+      "**Several sort keys:** `ORDER BY crop, kg DESC` sorts by crop, then by weight within each crop. Add a tie-breaker before LIMIT if ties are possible: otherwise it’s undefined which tied row gets into the result.",
       "**Paging:** `LIMIT 10 OFFSET 20` gives rows 21–30.",
       "**Quotes.** Single quotes for text (`'beans'`); an apostrophe inside text is doubled (`'O''Neill'`). Curly quotes from word processors or phone keyboards aren’t quotes to SQL, so retype them. Double quotes are for names in standard SQL, even though SQLite also accepts them around text.",
       "**Example.** “Tomato harvests of at least 5 kg, newest first”: `SELECT kg, month FROM harvests WHERE crop = 'tomatoes' AND kg >= 5 ORDER BY month DESC;` gives 8 kg in 2026-08, then 5.5 kg in 2026-07."
@@ -1379,7 +1379,7 @@ ICA.addUnit({
      pro:[
       "**NULL in filters.** Comparisons with NULL give NULL, and WHERE keeps only true rows. So `plot_id != 3` and `plot_id NOT IN (1, 2)` both drop rows whose plot_id is NULL. Add `OR plot_id IS NULL` when those rows belong in the answer.",
       "**NULL in sorting.** SQLite sorts NULL as smaller than every value (first in ASC, last in DESC); PostgreSQL does the opposite. Both accept `NULLS FIRST` and `NULLS LAST`.",
-      "**LIKE in detail.** SQLite’s LIKE folds case only for ASCII letters (`'æ' LIKE 'Æ'` is false) unless built with ICU; `PRAGMA case_sensitive_like` makes it case-sensitive; `GLOB` is a case-sensitive alternative with Unix-style wildcards. PostgreSQL’s LIKE is case-sensitive and adds `ILIKE`.",
+      "**LIKE in detail.** SQLite’s LIKE ignores case only for ASCII letters (`'æ' LIKE 'Æ'` is false) unless built with ICU; `PRAGMA case_sensitive_like` makes it case-sensitive; `GLOB` is a case-sensitive alternative with Unix-style wildcards. PostgreSQL’s LIKE is case-sensitive and adds `ILIKE`.",
       "**Row-limiting dialects.** `LIMIT n` (SQLite, PostgreSQL, MySQL); `SELECT TOP n` (SQL Server); `FETCH FIRST n ROWS ONLY` (the SQL standard; PostgreSQL yes, SQLite no).",
       "**Collations.** Whether text comparison ignores case depends on the collation. SQLite’s default (BINARY) is exact; `COLLATE NOCASE` ignores case for ASCII letters, per column or per comparison. MySQL and SQL Server usually default to case-insensitive collations.",
       "**Undefined order is real.** SQLite’s documentation states that without ORDER BY the order of rows is undefined, and that rows equal on every ORDER BY expression come back in an undefined order. Query plans can change with indexes or versions, so never rely on the order you happened to see."
@@ -1438,7 +1438,7 @@ ICA.addUnit({
       "**Other join forms.** `RIGHT JOIN` and `FULL OUTER JOIN` arrived in SQLite 3.39.0 (2022). `NATURAL JOIN` matches every column with the same name, which in schemas where every table has `id` means matching the wrong columns: avoid it. `USING (col)` is a shorthand when the key has the same name in both tables.",
       "**Comma joins.** `FROM a, b WHERE a.x = b.y` is an older spelling of an inner join; SQLite treats `,`, `JOIN` and `INNER JOIN` identically. Explicit JOIN … ON keeps matching rules separate from filters.",
       "**Joins in other tools.** The same ideas appear as merges in R (`merge()`, or [[dplyr]]’s `left_join()`) and in Python’s pandas (`merge`), and as relationships in spreadsheet data models. Inner versus left, and fan-out, work identically there.",
-      "**Keys make joins trustworthy.** Declared foreign keys (`REFERENCES`) stop orphans, but SQLite only checks them after `PRAGMA foreign_keys = ON` on each connection."
+      "**Keys make joins trustworthy.** Declared foreign keys (`REFERENCES`) stop orphan rows (rows that point at nothing), but SQLite only checks them after `PRAGMA foreign_keys = ON` on each connection."
      ]},
     related:["sql-aggregates","database-design","lookup-functions"], read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “Joins”"}],
     sources:[{t:"SQLite: The SELECT statement (join processing, LEFT JOIN and ON vs WHERE)", url:"https://www.sqlite.org/lang_select.html"},{t:"Data Carpentry: Data Management with SQL for Social Scientists, episode “Joins” (lesson source on GitHub)", url:"https://github.com/datacarpentry/sql-socialsci"},{t:"Software Carpentry: Databases and SQL, episode “Combining Data” (lesson source on GitHub)", url:"https://github.com/swcarpentry/sql-novice-survey"}], checked:"2026-11"},
@@ -1486,7 +1486,7 @@ ICA.addUnit({
       "**A quick test.** For each column, ask “what is this a fact about?”. If the answer isn’t the thing the table’s rows stand for (a member’s joining year in a harvests table), the column belongs in another table. And ask whether any change would have to be made in more than one row; if so, a fact is stored twice."
      ],
      pro:[
-      "**Normalize for storage, reshape for analysis.** Analysis tools often want one wide (or long) table. A `VIEW` stores the joining query, not the data, so it never goes stale. Data Carpentry’s lesson suggests naming views so they’re recognizable (for example a v prefix).",
+      "**Normalize for storage, reshape for analysis.** Analysis tools often want one wide (or long) table. A `VIEW` stores the joining query, not the data, so it never gets out of date. Data Carpentry’s lesson suggests naming views so they’re recognizable (for example a v prefix).",
       "**When to break the rules.** Data warehouses and published datasets are often deliberately denormalized for speed or convenience; that’s fine when the copy is generated from a normalized source and never edited by hand.",
       "**Keys.** Surrogate keys (meaningless integers) survive name changes; natural keys (a national ID, an ISBN) can change, repeat (two copies of one book share an ISBN) or be sensitive personal data. Composite keys suit linking tables.",
       "**Constraints as documentation.** `CHECK (kg > 0)` or `CHECK (bed IN ('North', 'South', 'East'))` both prevents bad rows and tells the next person what the data may contain. Like validation in a spreadsheet, it’s cheapest to add before data arrives.",
@@ -1741,7 +1741,7 @@ ICA.addUnit({
      {t:"`SELECT name FROM customers FETCH FIRST 5 ROWS ONLY;`", why:"This is standard SQL and works in PostgreSQL, but SQLite rejects it."},
      {t:"`SELECT TOP(5) name FROM customers;`", why:"The parentheses don’t help, because SQLite has no TOP at all."}]},
    {id:"t3u9-q43", lesson:"t3u9-l10", level:2, q:"Why is storing bed in the members table (as well as in plots) poor design?", options:[
-     {t:"The bed describes the plot, so the two copies can drift apart", ok:true, why:"In third normal form, a column depends only on its own table’s key. The bed depends on the plot, so look it up through plot_id."},
+     {t:"The bed describes the plot, so the two copies can stop matching", ok:true, why:"In third normal form, a column depends only on its own table’s key. The bed depends on the plot, so look it up through plot_id."},
      {t:"Text columns aren’t allowed in members", why:"Any table can have text columns. The trouble is that the same fact is stored twice."},
      {t:"Members can’t have more than four columns", why:"A table can have more than four columns, so there’s no such limit."},
      {t:"It makes joins impossible", why:"Joins would still work, but the two copies of the bed could disagree."}]},

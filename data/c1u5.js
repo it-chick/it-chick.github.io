@@ -438,7 +438,7 @@ ICA.addUnit({
      "h": "Take something out, then point",
      "body": [
       "The engineer’s second page has a fun fact: a champion who crossed a continent with one pump. It’s a good story. It’s also what people will talk about afterward, instead of the valve.",
-      "Interesting extras that don’t serve the point are called [[seductive-details|seductive details]]. A 2020 review by NarayanKripa Sundararajan and Olusola Adesope covered 58 studies. On average, people learned **less** when such extras were added. It was worse when the extra stood right next to a useful diagram. Most of the lessons in these studies were very short, so nobody knows the price over a whole course. A warm photo on the cover is probably fine. In the middle of a hard explanation, leave it out.",
+      "Interesting extras that don’t serve the point are called [[seductive-details|seductive details]]. A 2020 review by NarayanKripa Sundararajan and Olusola Adesope covered 58 studies. On average, people learned **less** when such extras were added. It was worse when the extra stood right next to a useful diagram. Most of the lessons in these studies were very short, so nobody knows how much harm they do over a whole course. A warm photo on the cover is probably fine. In the middle of a hard explanation, leave it out.",
       "When the extras are gone, show people where to look: one arrow, one thicker line, one color that means one thing. Add a word as well, because some people don’t see the color, and copies are often black and white. How to talk while you show a picture is in the lesson *Visuals that help an explanation*, in the Articulation track."
      ]
     },
@@ -866,7 +866,7 @@ ICA.addUnit({
         [
          "ask, argue or be calmed",
          "A person",
-         "No recording answers back"
+         "A recording can’t answer you"
         ]
        ]
       },
@@ -896,7 +896,7 @@ ICA.addUnit({
      "h": "Audio that needs no picture",
      "body": [
       "Some people in the evening group clean offices at night, with earphones in. The language volunteer sends them two minutes of sound. It costs little data, and it can be played ten times.",
-      "Writing for one ear has its own rules. Tell people what they’ll be able to do. Keep to one idea. Say a number or a name twice. Never say “as you can see here”. And build in silence: ask something, wait, then answer. Lessons on the radio have worked this way for decades. They’re in Unit 6.",
+      "Writing something that people will only hear has its own rules. Tell people what they’ll be able to do. Keep to one idea. Say a number or a name twice. Never say “as you can see here”. And build in silence: ask something, wait, then answer. Lessons on the radio have worked this way for decades. They’re in Unit 6.",
       {
        "ex": "“Today you’ll learn to say that you’ll be late. Just that.\n\nListen: *I’m running ten minutes late.* Again: *I’m running ten minutes late.*\n\nNow you. Your bus is slow, and you need twenty minutes. What do you say? … (four seconds of silence)\n\n*I’m running twenty minutes late.* Did you say *twenty*?\n\nTonight, send this sentence to a friend, with a real number. That’s all. Goodbye.”",
        "label": "An audio script of about a minute"
@@ -935,7 +935,7 @@ ICA.addUnit({
       },
       "Two clips or four are both fine, if each has one job and a title that people can search for.",
       {
-       "h": "Small files are kind"
+       "h": "Keep files small"
       },
       "Data costs money. Offer a small version, let people download it on free Wi-Fi, and always add a page or a card with the main steps. Speech also needs captions or a transcript. Lesson 4, *Lessons everybody can use*, is about that.",
       {
@@ -1317,7 +1317,7 @@ ICA.addUnit({
         ],
         [
          "Money",
-         "What does this life cost? Does everybody own a car, a printer or a bank account?"
+         "How much money does this life need? Does everybody own a car, a printer or a bank account?"
         ],
         [
          "Home and family",
@@ -1353,7 +1353,7 @@ ICA.addUnit({
      "h": "Unfamiliar can be good",
      "body": [
       "All this doesn’t mean that people should only read about themselves. New places are one of the pleasures of learning. An unfamiliar example needs one short sentence of help: “In this town, you pay when you get off the bus.” Then the reader can think about the real question.",
-      "Be stricter with a test. If someone can’t answer because they’ve never seen a baseball game, the test has measured baseball. Unit 4, on fair tests, says more about that."
+      "Be stricter with a test. If someone can’t answer because they’ve never seen a baseball game, the test has measured what they know about baseball. Unit 4, on fair tests, says more about that."
      ]
     },
     {
@@ -1701,7 +1701,7 @@ ICA.addUnit({
     {
      "h": "One sentence, three people lost",
      "body": [
-      "“As you can see here, please copy this quickly,” says the volunteer, and points at the board. One learner left their glasses on the bus. One has a baby on their arm, so there’s one hand free. One understands everything but reads slowly in this alphabet. All three have lost the thread.",
+      "“As you can see here, please copy this quickly,” says the volunteer, and points at the board. One learner left their glasses on the bus. One has a baby on their arm, so there’s one hand free. One understands everything but reads slowly in this alphabet. All three can’t follow anymore.",
       "Now look along the other five chairs. One person hears well on the left side only. One holds a phone with a cracked screen and very little data. One has worked since five in the morning, and two are simply tired. The next sentence may lose *them*.",
       "Nothing is wrong with these eight people. The problem is in the sentence. A [[teach-barrier|barrier]] is something in the material, the room or the plan that keeps a person out. You can’t change people’s eyes or working hours. You can change the sentence: “I’ll read this aloud. Copy it, or take a photo.”"
      ]
@@ -1722,7 +1722,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Keep the goal, open the way",
+     "h": "Keep the goal, offer more ways",
      "body": [
       "“But if I make it easier, they won’t learn!” It’s a fair worry. The answer is to separate two things: what people should be able to do, and how they get there.",
       "Suppose the goal is *know when to change your gloves*. Reading a page is only the way. Audio, a drawing or a colleague who reads it aloud will do as well. Now suppose the goal is *read the labels on the bottles*. Then reading **is** the goal, and an audio version would take it away. You can still help, with larger letters, more time and fewer labels at first.",
@@ -1860,7 +1860,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "Look for the barrier, not for the fault in a person. Keep the goal, and open the way to it. Correct your captions. Then ask people what helps, because they know."
+       "key": "Look for the barrier, not for the fault in a person. Keep the goal, and offer other ways to reach it. Correct your captions. Then ask people what helps, because they know."
       },
       "More detail: {{teach-lessons-for-everybody}}.",
       {
@@ -2833,7 +2833,7 @@ ICA.addUnit({
      },
      "**Build the bridge.** A familiar example opens the door. It doesn’t carry the idea to a new place by itself. Say how the thing at the market looks on paper, and the other way around.",
      "**Ask with care.** Invite everybody, and let people say no. One person can speak about their street, not for a country.",
-     "**Keep a small store.** When somebody gives you a good example, write it down with their permission and without names. After a few courses, you’ll have two or three for each idea, from different kinds of work and different places."
+     "**Keep a small collection.** When somebody gives you a good example, write it down with their permission and without names. After a few courses, you’ll have two or three for each idea, from different kinds of work and different places."
     ],
     "pro": [
      "**Background knowledge and reading.** In the study by Steffensen, Joag-Dev and Anderson (1979), 39 people from India and the United States read letters about weddings in both countries. They read the familiar one faster, remembered more of it, and sometimes changed the meaning of the other one. A review of 23 studies with schoolchildren by Smith and colleagues (2021) also found that knowledge of a topic affects understanding. How much depends on the text and the reader.",
@@ -3534,7 +3534,7 @@ ICA.addUnit({
    "id": "c1u5-q16",
    "lesson": "c1u5-l3",
    "level": 2,
-   "q": "A course on household budgets always uses a family with two salaries, a car and a garden. Which new example widens the set most?",
+   "q": "A course on household budgets always uses a family with two salaries, a car and a garden. Which new example adds the most variety?",
    "options": [
     {
      "t": "The same family with two cars",

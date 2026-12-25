@@ -77,7 +77,7 @@ ICA.addUnit({
         "Draw six boxes, each about the size of a playing card.",
         "Under the boxes, write these words: **calm, angry, fast, tired, happy, lost**.",
         "In each box, draw **one line** that shows the word. No pictures, faces or letters. Just one line, of any shape and thickness.",
-        "Show the boxes to someone without the words. Can they match three or more? **Alone?** Cover the words, put the page away for an hour or more, then try to match the boxes yourself. Lines you can’t place after a break are the weak ones.",
+        "Show the boxes to someone without the words. Can they match three or more? **Alone?** Cover the words, put the page away for an hour or more, then try to match the boxes yourself. Lines you can’t match after a break are the weak ones.",
         "Photograph the page for your design notebook."
       ]},
       "What you might draw is at the start of the next part."
@@ -98,7 +98,7 @@ ICA.addUnit({
       "When you put simple shapes together, they can stand for real things: a triangle on a square becomes a house, two circles and three lines become a bicycle. This is how icons and pictograms are made. Unit 9 goes further, and the Design Lab’s **＋ Symbol** button gives you a set of ready-made ones."
     ]},
     {h:"Shapes carry feeling", body:[
-      "Go back to the hook of this lesson. Shapes, like lines, carry feelings before anyone reads a word.",
+      "Go back to the question at the start of this lesson. Shapes, like lines, carry feelings before anyone reads a word.",
       {fig:'<svg viewBox="0 0 340 170"><path class="d-rose" d="M80 14 L92 52 L132 40 L104 72 L136 100 L96 98 L86 138 L70 104 L32 122 L54 86 L20 60 L60 56 Z" stroke-width="2.5" stroke-linejoin="miter"/><path class="d-lup" d="M222 40 C236 10 284 14 292 40 C326 42 330 92 302 104 C304 136 252 144 240 120 C208 136 180 110 194 86 C172 70 190 34 222 40 Z" stroke-width="2.5"/><text x="78" y="160" text-anchor="middle" font-weight="bold">Sharp: “kiki”</text><text x="258" y="160" text-anchor="middle" font-weight="bold">Round: “bouba”</text></svg>', alt:"Two made-up shapes. On the left, a spiky star-like shape with sharp points. On the right, a soft cloud-like shape with round bumps. Most people call the spiky one kiki and the round one bouba.", cap:"The two kinds of shape from the bouba/kiki test, drawn for this lesson."},
       "The bouba/kiki effect is a real, well-tested finding, but be careful how far you take it. It tells you that sharp and round shapes **feel different** to most people. It doesn’t give every shape a fixed meaning. A circle is not “always friendly”, and a triangle is not “always dangerous”. Context decides: a red triangle on a road sign says “warning”, while a triangle on a music player’s button says “play”.",
       {key:"Choose sharp or round, geometric or organic, for the feeling the job needs. Then check the result with real people."}
@@ -116,7 +116,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {fig:'<svg viewBox="0 0 340 190"><rect class="d-panel" x="6" y="8" width="160" height="140" rx="4" stroke-width="2"/><path class="d-lup" d="M40 70 H104 V112 A12 12 0 0 1 92 124 H52 A12 12 0 0 1 40 112 Z" stroke-width="2.5"/><path class="d-ink" d="M104 80 C124 80 124 108 104 108" stroke-width="5"/><path class="d-ink" d="M56 58 C50 48 62 42 56 32 M72 58 C66 48 78 42 72 32 M88 58 C82 48 94 42 88 32" stroke-width="3"/><path class="d-ink" d="M28 132 H120" stroke-width="3"/><rect class="d-gold" x="58" y="84" width="28" height="14" stroke-width="1.5"/><rect class="d-panel" x="174" y="8" width="160" height="140" rx="4" stroke-width="2"/><path class="d-inkf" d="M216 70 H280 V112 A12 12 0 0 1 268 124 H228 A12 12 0 0 1 216 112 Z"/><path class="d-ink" d="M280 80 C300 80 300 108 280 108" stroke-width="7"/><path class="d-ink" d="M248 58 C242 48 254 42 248 32" stroke-width="4"/><text x="86" y="170" text-anchor="middle" font-weight="bold">7 shapes</text><text x="254" y="170" text-anchor="middle" font-weight="bold">3 shapes</text></svg>', alt:"Two drawings of a cup of tea. Left: a light cup with a handle, three wavy lines of steam, a label on the cup and a line for the table, seven shapes in all. Right: a solid dark cup, a thick handle and one wavy line of steam, three shapes in all, still clearly a hot drink.", cap:"Model for Your turn 2: a cup of tea in seven shapes and in three."},
-      "**What to notice in Your turn 2.** The second version keeps the shapes that make the thing **recognizable**: for the cup, the body, the handle and one line of steam. The label and the table line were extras. In a bicycle, the two circles do most of the work. In a tree, a circle or a triangle on a thin rectangle is enough.",
+      "**What to notice in Your turn 2.** The second version keeps the shapes that make the thing **recognizable**: for the cup, the body, the handle and one line of steam. The label and the table line were extras. In a bicycle, the two circles matter most. In a tree, a circle or a triangle on a thin rectangle is enough.",
       "This is the start of good icon design: say the most with the fewest shapes. If your 4-shape version was hard to recognize, you probably removed the shape with the strongest outline, such as a handle or a wheel. Put it back and remove a detail instead."
     ]},
     {h:"A night sky poster", body:[
@@ -269,7 +269,7 @@ ICA.addUnit({
         "Along the fold, draw **half a face in profile**: forehead, nose, lips and chin, with the fold as the back of the head.",
         "Cut along your line, through both layers, and unfold. You now have a symmetrical vase shape.",
         "Put it on the dark paper. Look at the vase, then at the dark shapes on each side. Can you see two faces?",
-        "Photograph it. Then make the nose and chin bigger or smaller, and test again. Which version flips most easily?"
+        "Photograph it. Then make the nose and chin bigger or smaller, and test again. In which version is it easiest to switch between the vase and the faces?"
       ]},
       "What to notice is at the start of the next part."
     ]},
@@ -277,8 +277,8 @@ ICA.addUnit({
       "**What to notice in Your turn 2.**",
       {list:[
         "The faces appear in the **dark** paper beside the vase, not in the vase itself. You designed one shape and got two.",
-        "Clear features flip more easily. A strong nose and chin make the faces obvious. A gentle, wavy edge looks only like a vase.",
-        "If the vase is much narrower than the dark sides, the vase becomes the stable figure. When the two areas are similar in size, the picture flips more easily."
+        "With clear features, it’s easier to switch between the two pictures. A strong nose and chin make the faces obvious. A gentle, wavy edge looks only like a vase.",
+        "If the vase is much narrower than the dark sides, the vase becomes the stable figure. When the two areas are similar in size, it’s easier to switch between the two pictures."
       ]},
       "Designers use this in logos and posters to make people look twice. Use it carefully: a reversible figure is a puzzle, and a puzzle is wrong for a fire exit sign."
     ]},
@@ -565,7 +565,7 @@ ICA.addUnit({
       "People’s faces carry a lot of weight. Studies that track where people look, called eye-tracking studies, often find that faces in pictures attract attention quickly. A small photo of a face can balance a much larger area of text.",
       {tip:"These are tendencies, not exact numbers. You judge balance by looking, squinting and testing with people, not with a calculator."}
     ]},
-    {h:"Weigh it with paper", body:[
+    {h:"Feel visual weight with paper", body:[
       {h:"Your turn 1"},
       "Feel visual weight with your hands. You need a sheet of white paper, and scraps of paper in a pale color and in black or a dark color. You can also draw the shapes in ibisPaint X on separate layers and move the layers around.",
       {ol:[
@@ -759,7 +759,7 @@ ICA.addUnit({
     ]},
     {h:"One thing only", body:[
       {h:"Your turn 2"},
-      "Here is a real-style notice that shouts everywhere. On paper, or in a notes app, plan a calmer version with **one** focal point.",
+      "Here is a realistic notice where everything shouts. On paper, or in a notes app, plan a calmer version with **one** focal point.",
       {ex:"PLEASE NOTE!!! (red, bold, underlined)\nTHE PHARMACY WILL BE CLOSED (red, bold)\nON MONDAY, JUNE 1 (bold, italic)\nFOR STAFF TRAINING (bold)\nFOR URGENT MEDICINES (red)\nPLEASE VISIT GREEN STREET PHARMACY, 12 GREEN STREET (bold, underlined)\nTHANK YOU FOR YOUR UNDERSTANDING!!! (red, italic)", label:"The notice now"},
       {ol:[
         "Decide what a passer-by must notice first. Write it down.",
@@ -1044,7 +1044,7 @@ ICA.addUnit({
     ]},
     {h:"Optical alignment", body:[
       "Sometimes measuring is not enough. The eye judges some shapes differently from a ruler. Designers then adjust by eye, which is called **[[optical-alignment|optical alignment]]**.",
-      {fig:'<svg viewBox="0 0 340 214"><path class="d-soft" d="M10 30 H160 M10 90 H160" stroke-width="1" stroke-dasharray="3 3"/><rect class="d-lup" x="24" y="30" width="60" height="60" stroke-width="0"/><circle class="d-lup" cx="124" cy="60" r="30" stroke-width="0"/><path class="d-soft" d="M180 26 H330 M180 94 H330" stroke-width="1" stroke-dasharray="3 3"/><rect class="d-lup" x="194" y="30" width="60" height="60" stroke-width="0"/><circle class="d-lup" cx="294" cy="60" r="33" stroke-width="0"/><text x="85" y="114" text-anchor="middle" font-weight="bold">Measured</text><text class="s" x="85" y="130" text-anchor="middle">circle looks smaller</text><text x="255" y="114" text-anchor="middle" font-weight="bold">Optical</text><text class="s" x="255" y="130" text-anchor="middle">circle a little bigger</text><circle class="d-panel" cx="85" cy="172" r="26" stroke-width="2"/><path class="d-inkf" d="M76 158 L100 172 L76 186 Z"/><circle class="d-panel" cx="255" cy="172" r="26" stroke-width="2"/><path class="d-inkf" d="M249 158 L273 172 L249 186 Z"/><text class="s" x="85" y="210" text-anchor="middle">box centered: looks left</text><text class="s" x="255" y="210" text-anchor="middle">nudged right: looks centered</text></svg>', alt:"Top: a square and a circle of exactly the same height between two dashed lines; the circle looks smaller. Next to them, the circle is made slightly larger so it goes a little past the lines, and the two now look the same size. Bottom: a play triangle centered in a circle by its bounding box looks too far left; the same triangle nudged right looks centered.", cap:"Two classic optical adjustments: round shapes overshoot, and a triangle is nudged toward its point."},
+      {fig:'<svg viewBox="0 0 340 214"><path class="d-soft" d="M10 30 H160 M10 90 H160" stroke-width="1" stroke-dasharray="3 3"/><rect class="d-lup" x="24" y="30" width="60" height="60" stroke-width="0"/><circle class="d-lup" cx="124" cy="60" r="30" stroke-width="0"/><path class="d-soft" d="M180 26 H330 M180 94 H330" stroke-width="1" stroke-dasharray="3 3"/><rect class="d-lup" x="194" y="30" width="60" height="60" stroke-width="0"/><circle class="d-lup" cx="294" cy="60" r="33" stroke-width="0"/><text x="85" y="114" text-anchor="middle" font-weight="bold">Measured</text><text class="s" x="85" y="130" text-anchor="middle">circle looks smaller</text><text x="255" y="114" text-anchor="middle" font-weight="bold">Optical</text><text class="s" x="255" y="130" text-anchor="middle">circle a little bigger</text><circle class="d-panel" cx="85" cy="172" r="26" stroke-width="2"/><path class="d-inkf" d="M76 158 L100 172 L76 186 Z"/><circle class="d-panel" cx="255" cy="172" r="26" stroke-width="2"/><path class="d-inkf" d="M249 158 L273 172 L249 186 Z"/><text class="s" x="85" y="210" text-anchor="middle">box centered: looks left</text><text class="s" x="255" y="210" text-anchor="middle">nudged right: looks centered</text></svg>', alt:"Top: a square and a circle of exactly the same height between two dashed lines; the circle looks smaller. Next to them, the circle is made slightly larger so it goes a little past the lines, and the two now look the same size. Bottom: a play triangle centered in a circle by its bounding box looks too far left; the same triangle nudged right looks centered.", cap:"Two classic optical adjustments: round shapes go a little past the lines, and a triangle is nudged toward its point."},
       "Type designers do this too: round letters like **O** and **S** are drawn a little taller than **H**, so they look the same height. You don’t need to measure these adjustments. Just know that “lined up by the numbers” and “looks lined up” can differ, and trust a careful look at the end."
     ]},
     {h:"Find the edges", body:[
@@ -1251,7 +1251,7 @@ ICA.addUnit({
         "Give photos or drawings one consistent style."
       ]},
       "Then use variety where it helps: different sizes, a different photo, an accent color in one place. **Breaking** a repetition is also a strong way to emphasize something. In a row of gray icons, the one orange icon is noticed at once. Apps use this, usually with a bold label or a bar as well, to show which page you are on.",
-      {key:"Repeat to unify, vary to keep interest, break the pattern once to point."}
+      {key:"Repeat to unify, vary to keep interest, break the pattern once to point at something."}
     ]},
     {h:"Find the system", body:[
       {h:"Your turn 2"},
@@ -1283,7 +1283,7 @@ ICA.addUnit({
       "Seen together, in the version list or in your gallery, the three posts are clearly one family. A follower can recognize the series before reading a word. The changing band color and symbol give variety, and a regular rhythm across the weeks."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Changing fonts, colors and layout on every page","Repeat a few things strictly; vary the rest"],["Repeating everything with no variation","Vary size, image or one accent to keep interest"],["Breaking a repetition by accident","Break it only to point at something"],["Rhythm changes that are too small to notice","Make the steps of a progression or the curve of a flow clear"],["Treating a template as a cage","Use it as a starting point; change content, not the system"]]}
+      {table:[["Mistake","Better"],["Changing fonts, colors and layout on every page","Repeat a few things strictly; vary the rest"],["Repeating everything with no variation","Vary size, image or one accent to keep interest"],["Breaking a repetition by accident","Break it only to point at something"],["Rhythm changes that are too small to notice","Make the steps of a progression or the curve of a flow clear"],["Thinking a template means nothing can ever change","Use it as a starting point; change content, not the system"]]}
     ]},
     {h:"Key words", body:[
       {terms:["design-repetition","visual-rhythm","design-unity","design-variety","design-system"]},
@@ -1444,7 +1444,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Background: pale cream.\nA huge green leaf symbol, about two thirds of the page wide, cut off by the right and top edges.\nLeft side, lower half: “Tiny Plants Fair” in bold, 40 pt, on two lines.\nBelow it, 18 pt: “Cactus, moss, succulents and miniature gardens”.\nBottom left, 12 pt, grouped: “Sunday, May 3 · 10 a.m.–3 p.m.”, “Glasshouse Hall, Botanic Gardens”, “Free entry”.\nOne very small leaf symbol, the size of the small text, next to the date: a tiny joke against the huge leaf.", label:"Model answer to Your turn 3"},
+      {ex:"Background: pale cream.\nA huge green leaf symbol, about two thirds of the page wide, cut off by the right and top edges.\nLeft side, lower half: “Tiny Plants Fair” in bold, 40 pt, on two lines.\nBelow it, 18 pt: “Cactus, moss, succulents and miniature gardens”.\nBottom left, 12 pt, grouped: “Sunday, May 3 · 10 a.m.–3 p.m.”, “Glasshouse Hall, Botanic Gardens”, “Free entry”.\nOne very small leaf symbol, the size of the small text, next to the date: a tiny joke that contrasts with the huge leaf.", label:"Model answer to Your turn 3"},
       "The scale contrast does three jobs. It makes the leaf the focal point. It tells a playful story: a huge leaf for tiny plants. And the cut-off edge makes the leaf feel even bigger. The text uses three sizes from a 1.5 scale (12, 18, 27, 40): 40 for the title, 18 for the subtitle and 12 for the facts. Skipping 27 makes the jump to the title even bigger, so the levels are clear."
     ]},
     {h:"Common mistakes", body:[
@@ -1487,7 +1487,7 @@ ICA.addUnit({
       {t:"Never use any ratio for text sizes", why:"A ratio is helpful because it gives you clear steps between sizes."},
       {t:"Use 1.618 for print and 1.0 for screens", why:"With a ratio of 1.0, every size would be the same."}
     ]},
-    {id:"d1u3-l9-x7", after:8, type:"match", q:"Match each design to what its size and distance call for.", pairs:[
+    {id:"d1u3-l9-x7", after:8, type:"match", q:"Match each design to what its size and distance need.", pairs:[
       ["A billboard seen from a moving car","Very few words, very large","The people in the car are far away and have only a few seconds to read."],
       ["A poster on a bulletin board","A title readable from a few steps away","People walk past a bulletin board a few steps away."],
       ["A phone app icon","One simple shape with no fine detail","The icon is tiny on the screen, so fine details would disappear."],
@@ -1496,7 +1496,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Distance check", how:["Print something you made, or show it on a screen at its real size.","Read it from the distance people will. Change any size that fails."]},
-     {t:"Scale in the wild", how:["Find three designs that use dramatic scale: a huge word, a tiny figure, an object much bigger than life.","Write what story the scale tells."]},
+     {t:"Scale around you", how:["Find three designs that use dramatic scale: a huge word, a tiny figure, an object much bigger than life.","Write what story the scale tells."]},
      {t:"Reflect", how:["Do you tend to make things too similar in size? Where could one big change help?"]}
    ], proof:"Three scale sketches, two calculated size scales, and a tiny plants poster saved in the Design Lab."},
    read:[{book:"gdppf", where:"Chapter 3, Section 3.3 “Compositional Principles — Strategies for Arranging Things Better”", note:"Optional. Read the part “Scale”."}],
@@ -1597,7 +1597,7 @@ ICA.addUnit({
       "Nothing changed size, yet the poster now has three clear groups. Proximity makes the groups, similarity (bold against regular) tells them apart, and the panel (common region) marks the most useful group: when and where. Lesson 6 showed that size builds hierarchy; this task shows how much grouping can do even without it."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Quoting “greater than the sum of its parts” as Koffka’s words","Koffka wrote that the whole is “something else”"],["Using equal gaps everywhere","Small gaps inside groups, big gaps between them"],["Drawing boxes and lines around everything","Use the lightest tool that makes the group clear: often space"],["Leaving out so much of a shape that closure fails","Keep enough of each side for the eye to complete it"],["Confusing Gestalt psychology with Gestalt therapy","They are different fields that share a word"]]}
+      {table:[["Mistake","Better"],["Quoting “greater than the sum of its parts” as Koffka’s words","Koffka wrote that the whole is “something else”"],["Using equal gaps everywhere","Small gaps inside groups, big gaps between them"],["Drawing boxes and lines around everything","Use the simplest tool that makes the group clear: often space"],["Leaving out so much of a shape that closure fails","Keep enough of each side for the eye to complete it"],["Confusing Gestalt psychology with Gestalt therapy","They are different fields that share a word"]]}
     ]},
     {h:"Key words", body:[
       {terms:["gestalt-psychology","gestalt-principles","apparent-movement","pragnanz"]}
@@ -1853,7 +1853,7 @@ ICA.addUnit({
     ]},
     {h:"Step 3: judge three compositions", body:[
       {h:"Your turn 3"},
-      "Judging other people’s versions trains your eye for your own. A bike workshop made three compositions of the same poster: “Fix Your Bike · Free repair workshop · Saturday, 10 a.m. · Green Lane Library”.",
+      "Judging other people’s versions helps you judge your own. A bike workshop made three compositions of the same poster: “Fix Your Bike · Free repair workshop · Saturday, 10 a.m. · Green Lane Library”.",
       {fig:'<svg viewBox="0 0 340 176"><rect class="d-panel" x="6" y="8" width="104" height="140" stroke-width="2"/><rect class="d-inkf" x="30" y="22" width="56" height="8"/><circle class="d-lup" cx="58" cy="66" r="20" stroke-width="3"/><path class="d-softf" d="M34 100 H82 V105 H34 Z M38 112 H78 V117 H38 Z M40 124 H76 V129 H40 Z"/><rect class="d-panel" x="118" y="8" width="104" height="140" stroke-width="2"/><circle class="d-lup" cx="126" cy="64" r="46" stroke-width="6"/><rect class="d-inkf" x="176" y="30" width="38" height="14"/><rect class="d-inkf" x="176" y="50" width="30" height="14"/><path class="d-softf" d="M176 108 H214 V112 H176 Z M176 118 H208 V122 H176 Z M176 128 H212 V132 H176 Z"/><rect class="d-panel" x="230" y="8" width="104" height="140" stroke-width="2"/><path class="d-softf" d="M244 24 H320 V30 H244 Z M248 44 H316 V50 H248 Z M240 64 H324 V70 H240 Z M252 84 H312 V90 H252 Z M246 104 H318 V110 H246 Z M250 124 H314 V130 H250 Z"/><text x="58" y="168" text-anchor="middle" font-weight="bold">A</text><text x="170" y="168" text-anchor="middle" font-weight="bold">B</text><text x="282" y="168" text-anchor="middle" font-weight="bold">C</text></svg>', alt:"Three poster thumbnails. A: a small dark title centered at the top, a wheel shape in the middle, three short centered lines below. B: a huge wheel cut off by the left edge, a bold two-line title on the right, three small lines at the bottom right. C: six gray lines of the same size and weight, centered, with equal gaps.", cap:"Three compositions of a bike workshop poster."},
       {ol:[
         "**Describe** each one in a sentence: what is biggest, and where are the facts?",
@@ -1934,7 +1934,7 @@ ICA.addUnit({
   /* ===================== LESSON 13 · Practice: the night market again ===================== */
   {id:"d1u3-l13", title:"Practice: the night market again", minutes:65,
    hook:{q:"You will compare your lesson 1 poster with a new one. What is the most useful way to compare them?", options:["Describe each, analyze what people see first, then judge against the job","Ask which one looks prettier","Count how many colors and fonts each uses"], answer:0,
-     reveal:"**Describe, analyze, then judge against the job.** Taste and counting tell you little. What matters is whether people walking past notice the poster and find the day, time and place. In this lesson you plan, build and then compare, and you will see how much the unit has changed your eye."},
+     reveal:"**Describe, analyze, then judge against the job.** Taste and counting tell you little. What matters is whether people walking past notice the poster and find the day, time and place. In this lesson you plan, build and then compare, and you will see how much the unit has changed the way you see design."},
    goals:[
      "Plan a poster by ranking facts and sketching thumbnails",
      "Redo your starting night market poster in the Design Lab",
@@ -1945,7 +1945,7 @@ ICA.addUnit({
       {lead:"In lesson 1 you made a night market poster before learning anything. Now you make it again, with the whole unit behind you."},
       "This lesson has three steps. First, plan on paper: rank the facts and sketch. Then build the poster in the Design Lab. Last, compare it with your first version, using the describe, analyze and judge method from Unit 1’s [[design-critique|critique]].",
       "Keep the toolbox table from lesson 12 open beside you. It is a checklist of everything you learned in this unit: point, line and shape, space, value, balance, contrast, hierarchy, alignment and proximity, repetition, scale and grouping.",
-      {tip:"Don’t open your lesson 1 poster yet. Plan the new one with fresh eyes, then compare at the end."}
+      {tip:"Don’t open your lesson 1 poster yet. Plan the new one first, then compare at the end."}
     ]},
     {h:"Plan the poster", body:[
       {h:"Your turn 1"},
@@ -2175,7 +2175,7 @@ ICA.addUnit({
     sources:[{t:"Graphic Design and Print Production Fundamentals, 3.2 Visual Elements (BCcampus)", url:"https://opentextbc.ca/graphicdesign/chapter/3-2-visual-elements-basic-things-that-can-be-seen/"},{t:"Wagemans et al. (2012), A century of Gestalt psychology in visual perception I", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144"}],
     checked:"2026-12"},
    {id:"value-and-texture", title:"Value and texture", aka:["lightness","tone","grayscale test","notan","visual texture","tactile texture"], tags:["design basics","value","accessibility"],
-    summary:"Light and dark as the backbone of readability, and how to use texture without hurting it.",
+    summary:"Light and dark as the basis of readability, and how to use texture without hurting it.",
     levels:{
      starter:[
       "**Value** is how light or dark something is. The difference in value between text and its background, **value contrast**, is the main reason text is readable. Two colors that look very different, such as red and green, can have almost the same value, and then text in one on the other nearly disappears in gray.",
@@ -2784,7 +2784,7 @@ ICA.addUnit({
      {t:"Center all the text in every cell so that the rows look more even", why:"The rows would still be far apart, so people would still read down."}
    ]},
    {id:"d1u3-q60", lesson:"d1u3-l12", level:2, q:"Which statement about Köhler’s idea that the brain works like an electrical field is accurate?", options:[
-     {t:"1950s experiments didn’t support it, but grouping effects hold up", ok:true, why:"The theory failed, but the things that Köhler and others observed are still well supported."},
+     {t:"1950s experiments didn’t support it, but grouping effects are real", ok:true, why:"The theory failed, but the things that Köhler and others observed are still well supported."},
      {t:"It was proved true in the 1950s", why:"The experiments by Lashley and Sperry did not support the theory."},
      {t:"It is the basis of every design rule today", why:"The design principles don’t depend on this theory."},
      {t:"Köhler never worked on perception; he studied only animal learning", why:"Köhler did work on perception. He was one of the founders of Gestalt psychology."}

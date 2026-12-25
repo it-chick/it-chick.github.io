@@ -320,7 +320,7 @@ ICA.addUnit({
       {h:"Conjunctions"},
       "A **coordinating conjunction** joins two things of the same kind: *and, but, or*. It must stand between the two parts. A **subordinating conjunction** introduces a dependent clause: *because, although, if, when, that*. The dependent clause can often move to the front.",
       {ex:"We stayed home because it rained.\nBecause it rained, we stayed home.      (the clause moves: subordinating)\n\nWe stayed home, but it was fun.\nBut it was fun, we stayed home.            (not possible: coordinating)", label:"A test: can the clause move?", mono:true},
-      "This test does not cover every case, but it is a good start. Learners often use a coordinator where English needs a subordinator, or add both: *Although it rained, but we went out.* Choose one. The connecting word is enough."
+      "This test does not cover every case, but it is a good start. Learners often use a coordinator where English needs a subordinator, or add both: *Although it rained, but we went out.* Choose one. One connecting word is enough."
     ]},
     {h:"Auxiliary verbs", body:[
       "Auxiliary verbs are verbs that help a main verb. The list is short: *be, have* and *do*, and the **modal verbs** *can, could, may, might, will, would, shall, should* and *must*. A modal adds an idea such as ability, possibility or obligation. It has no *-s* form (*she can*, not *she cans*) and it is followed by the base verb (*she can swim*).",
@@ -333,7 +333,7 @@ ICA.addUnit({
       "Japanese has no helper like *do*. The negative is part of the verb: *tabenai* (食べない, “do not eat”), and a question is formed with the particle *ka* (か). So English *do*-support is new, and it is normal to forget it when speaking fast."
     ]},
     {h:"Why learners cannot skip them", body:[
-      "A learner can skip many nouns and still be understood. A learner who skips *the*, *of*, *can* and *to* gets a message like a telegram. These words show the shape of the sentence: who does what, what belongs to whom, when, and how sure we are.",
+      "A learner can skip many nouns and still be understood. A learner who skips *the*, *of*, *can* and *to* sounds like an old telegram, with words missing. These words show the shape of the sentence: who does what, what belongs to whom, when, and how sure we are.",
       {list:[
         "**They are weak in speech.** Unit 3 showed that *to* is /tə/ and *of* is /əv/. You cannot easily hear them, so you must learn them from text and from careful listening.",
         "**They have few meanings but many uses.** *To* works in *go to school*, *want to go* and *give it to her*. Learn each use as a pattern.",
@@ -465,7 +465,7 @@ ICA.addUnit({
       {tip:"Some words with *un-* have two readings. *Unlockable* can mean “cannot be locked” (*un-* + *lockable*) or “can be unlocked” (*unlock* + *-able*). The same morphemes can join in two orders, and the order changes the meaning."}
     ]},
     {h:"-ness, -ity and the class and stress of suffixes", body:[
-      "Two suffixes make nouns from adjectives: *-ness* and *-ity*. *Happy* gives *happiness*. *Active* gives *activity*. *-ness* is the more open one. It attaches to almost any adjective, native or borrowed: *kindness, politeness, sadness*. *-ity* is choosier. It goes mostly with adjectives from Latin and French: *possibility, activity, nationality*. For many adjectives, only one is normal in everyday use: *kindness* (not *kindity*), *possibility* (the form *possibleness* is rare).",
+      "Two suffixes make nouns from adjectives: *-ness* and *-ity*. *Happy* gives *happiness*. *Active* gives *activity*. *-ness* is the more open one. It attaches to almost any adjective, native or borrowed: *kindness, politeness, sadness*. *-ity* is more limited. It goes mostly with adjectives from Latin and French: *possibility, activity, nationality*. For many adjectives, only one is normal in everyday use: *kindness* (not *kindity*), *possibility* (the form *possibleness* is rare).",
       "Suffixes also change the class of the base. A few common patterns:",
       {table:[["Suffix","Makes","Examples"],["-er, -or","noun (a person or thing that does it), from a verb","teacher, actor, printer"],["-ment, -tion","noun, from a verb","movement, education"],["-ness, -ity","noun, from an adjective","happiness, activity"],["-ize, -ify, -en","verb, from an adjective or noun","modernize, simplify, widen"],["-ful, -less, -ous, -able, -al","adjective","useful, careless, famous, readable, national"],["-ly","adverb from an adjective, or adjective from a noun","slowly (adverb), friendly (adjective)"],["-y","adjective, from a noun","noisy, sunny, rainy (*y* becomes *i* before *-er*: *noisier*)"]]},
       "Remember Unit 3: some suffixes move the stress and some do not. This is partly predictable from the suffix.",
@@ -557,10 +557,10 @@ ICA.addUnit({
       "In some compounds, the whole word is not a kind of the right-hand word. A *redhead* is a person with red hair, not a kind of head. A *pickpocket* is not a kind of pocket. These are compounds in which the meaning comes from the whole word.",
       {h:"Spelling and stress"},
       "Compounds are written in three ways: one word (*toothbrush*), with a hyphen (*mother-in-law*) or as two words (*ice cream, high school*). Writers and dictionaries do not agree on every one, so the spelling does not define a compound. **Stress** gives a better clue, as you saw in Unit 3: in most noun compounds the first part is stressed. A *ˈgreenhouse* is a compound. A *green ˈhouse* is a phrase.",
-      "The meaning of a compound is not always the sum of its parts. A *butterfly* is not made of butter. A *honeymoon* is not a moon. A new compound is often easy to guess (*smartphone*), but an older one may have lost the link.",
+      "The meaning of a compound is not always the sum of its parts. A *butterfly* is not made of butter. A *honeymoon* is not a moon. A new compound is often easy to guess (*smartphone*), but an older one may have lost the link to its parts.",
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
-      "Compounding is very productive in Japanese. *Hondana* (本棚, “bookshelf”) is *hon* (“book”) + *tana* (“shelf”). The *t* of *tana* becomes *d* inside the compound, a sound change called *rendaku* (連濁). English compounds do not change sounds in this way, but the pattern of putting two nouns together is the same, and the head is on the right in both languages for most compounds."
+      "Japanese makes new compounds very often. *Hondana* (本棚, “bookshelf”) is *hon* (“book”) + *tana* (“shelf”). The *t* of *tana* becomes *d* inside the compound, a sound change called *rendaku* (連濁). English compounds do not change sounds in this way, but the pattern of putting two nouns together is the same, and the head is on the right in both languages for most compounds."
     ]},
     {h:"Conversion: a new class with no change", body:[
       "Sometimes a word moves to a new class with no affix and no change of form. This is **[[hew-conversion|conversion]]** (also called *zero derivation*). The verb *google* comes from the company name. The noun *a must* comes from the modal verb *must*, as in *This book is a must*.",
@@ -592,7 +592,7 @@ ICA.addUnit({
         "**A word that is in a dictionary is not necessarily formal.** Many entries have labels such as *informal*.",
         "**Different dictionaries make different choices.** One may add a word years before another."
       ]},
-      "This connects to Unit 1, Lesson 2. The same evidence drives the entries: a large collection of real text, a dictionary maker who reads the examples, and a decision. If you have a question about a new word, check a free collection of real English, such as COCA, and a current dictionary.",
+      "This connects to Unit 1, Lesson 2. Entries come from the same kind of evidence: a large collection of real text, a dictionary maker who reads the examples, and a decision. If you have a question about a new word, check a free collection of real English, such as COCA, and a current dictionary.",
       {h:"Habits and misconceptions"},
       {list:[
         "**“Clipped words are lazy or wrong.”** Many standard words began as clips (*bus, plane, flu, pub*). Clipping is a normal process.",
@@ -839,7 +839,7 @@ ICA.addUnit({
       "The same morpheme can have different forms, called **allomorphs**. The plural *-s* is /s/ in *cats*, /z/ in *dogs* and /ɪz/ in *buses*. The past *-ed* is /t/ in *walked*, /d/ in *played* and /ɪd/ in *wanted*. The choice depends on the final sound of the base, and speakers apply it to new words.",
       "Not all word formation is adding a piece at the end. *Sing, sang, sung* change a vowel. *Go, went* uses a different form. *Sheep* has the same form in singular and plural. Textbooks call these irregular, suppletive or non-concatenative patterns. English also has rare infixing in informal speech (*abso-bloody-lutely*), where a word is inserted into a longer word.",
       "Productivity measures how freely an affix makes new words. *-ness* and *un-* are highly productive. *-th* (as in *warmth, growth*) is not: speakers rarely make new words with it. Productivity is a matter of degree. Latinate suffixes such as *-ity* tend to attach to Latinate bases, while native suffixes such as *-ness* are more open, and this explains why some adjectives take only one.",
-      "Complex words can have structural ambiguity. *Unlockable* can be *[un-lock]-able* (“able to be unlocked”) or *un-[lockable]* (“not able to be locked”). The Essentials of Linguistics chapter shows how to draw trees to represent these differences. Morpheme boundaries and meanings must be examined together, which is why a list of letters is not enough."
+      "Complex words can have structural ambiguity. *Unlockable* can be *[un-lock]-able* (“able to be unlocked”) or *un-[lockable]* (“not able to be locked”). The Essentials of Linguistics chapter shows how to draw trees to represent these differences. Morpheme boundaries and meanings must be examined together, which is why looking at the letters alone is not enough."
      ]},
     related:["word-classes-english","compounds-conversion-new-words"], read:[{book:"eling", where:"The Morphology chapter, sections “Roots, bases, and affixes,” “Derivational morphology” and “Inflectional morphology”"}],
     sources:[{t:"Essentials of Linguistics, 2nd ed. (eCampusOntario)", url:"https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"},{t:"Cambridge Dictionary", url:"https://dictionary.cambridge.org/"}], checked:"2026-11"},
@@ -1033,7 +1033,7 @@ ICA.addUnit({
    Q("e5u4-q26","e5u4-l3",3,"A learner whose first language has no articles writes “I read book yesterday.” Which explanation is most useful?",2,[
      ["The learner does not know the word *book*.","The learner uses *book* correctly. The problem is the missing article."],
      ["The sentence is correct because the learner’s language has no articles.","This sentence isn’t standard English. You need to say *a book* or *the book*."],
-     ["There is no habit of choosing an article; English needs *a* or *the* here.","In their first language, the learner never has to choose an article. Pointing out this difference helps them notice the choice in English. (Japanese is one language without articles.)"],
+     ["The learner isn’t used to choosing an article; English needs *a* or *the* here.","In their first language, the learner never has to choose an article. Pointing out this difference helps them notice the choice in English. (Japanese is one language without articles.)"],
      ["The learner should use *books* in every sentence.","The plural isn’t always the right choice, and the learner’s problem here is with articles."]]),
    Q("e5u4-q27","e5u4-l3",3,"Ana says: “I will learn every preposition by its meaning, and then I will not make mistakes.” What is the best reply?",3,[
      ["She is right. Every preposition has one meaning.","Most prepositions have several uses."],

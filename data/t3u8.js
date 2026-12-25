@@ -853,7 +853,7 @@ ICA.addUnit({
               alt:"Four boxes stacked vertically, joined by arrows labeled |> then. First: survey (12 rows by 6 columns). Second: filter(group == \"B\") (6 rows by 6 columns). Third: select(id, hours, score) (6 rows by 3 columns). Fourth: arrange(desc(score)) (same 6 rows, highest first).",
               cap:"A pipeline: each step’s result becomes the first argument of the next step."
             },
-            "**One rule trips people up.** The right side of `|>` must be a function **call**, with parentheses, even when nothing goes inside them:",
+            "**People often make mistakes with one rule.** The right side of `|>` must be a function **call**, with parentheses, even when nothing goes inside them:",
             {code:"x <- c(4, 9, 16)\nx |> sum", lang:"r", label:"Base R"},
             {ex:"Error (couldn’t read the code): The pipe operator requires a function call as RHS", label:"What the Data Lab shows", mono:true},
             "RHS means “right-hand side”. R can’t even read the code, so nothing runs. Write `x |> sum()`.",
@@ -1241,7 +1241,7 @@ ICA.addUnit({
             "**Missing values** spread through summaries. If any score is `NA`, `mean(score)` is NA, because R won’t guess the missing number. `na.rm = TRUE` (Unit 8) uses the values you have:",
             {code:"x <- c(61, NA, 70)\nmean(x)\nmean(x, na.rm = TRUE)\nsum(!is.na(x))", lang:"r", label:"Base R"},
             {ex:"[1] NA\n[1] 65.5\n[1] 2", label:"Output", mono:true},
-            "`sum(!is.na(x))` counts the values that are **not** missing: 2 of 3. In dplyr, `n()` counts **rows**, including the row with a missing score. So in a grouped summary, add both: `n = n()` and `n_scored = sum(!is.na(score))`. Then readers can see what each mean rests on.",
+            "`sum(!is.na(x))` counts the values that are **not** missing: 2 of 3. In dplyr, `n()` counts **rows**, including the row with a missing score. So in a grouped summary, add both: `n = n()` and `n_scored = sum(!is.na(score))`. Then readers can see what each mean is based on.",
             {
               table:[
                 ["Job", "dplyr (computer)", "Base R (phone)"],
@@ -1253,7 +1253,7 @@ ICA.addUnit({
               ]
             },
             {
-              key:"Split–apply–combine: split the rows into groups, summarize each one, combine the answers. Always show how many rows (and how many non-missing values) each summary rests on. For shares in a two-way table, decide which total you divide by."
+              key:"Split–apply–combine: split the rows into groups, summarize each one, combine the answers. Always show how many rows (and how many non-missing values) each summary is based on. For shares in a two-way table, decide which total you divide by."
             }
           ]
         }
@@ -1278,7 +1278,7 @@ ICA.addUnit({
           id:"t3u8-l3-x7",
           type:"explain",
           q:"Explain what `survey |> group_by(group) |> summarize(n = n(), mean_score = mean(score))` does, and why including `n = n()` is a good habit.",
-          model:"`group_by()` marks which group each row belongs to. `summarize()` then works group by group. The rows are split into groups A and B. Each group’s rows are boiled down to a count and a mean. The answers are combined into a new table with one row per group: here 6 people with mean 65.3 in A and 6 with mean 69.5 in B. This is split–apply–combine, like a pivot table. `n = n()` shows how many rows each mean rests on, and small groups give the most extreme averages.",
+          model:"`group_by()` marks which group each row belongs to. `summarize()` then works group by group. The rows are split into groups A and B. Each group’s rows are boiled down to a count and a mean. The answers are combined into a new table with one row per group: here 6 people with mean 65.3 in A and 6 with mean 69.5 in B. This is split–apply–combine, like a pivot table. `n = n()` shows how many rows each mean is based on, and small groups give the most extreme averages.",
           points:[
             "Says `group_by()` marks groups and later verbs work within them",
             "Describes split–apply–combine, giving one row per group",
@@ -2329,7 +2329,7 @@ ICA.addUnit({
                 ["`theme_classic()`", "Axis lines, no grid, like many journals"]
               ]
             },
-            "`base_size = 14` makes all the text bigger, a quick win for slides and phone screens. `legend.position = \"bottom\"` moves the legend under the chart, which suits narrow screens. Add `theme()` **after** the complete theme: a complete theme added later resets everything, including your change.",
+            "`base_size = 14` makes all the text bigger, an easy improvement for slides and phone screens. `legend.position = \"bottom\"` moves the legend under the chart, which suits narrow screens. Add `theme()` **after** the complete theme: a complete theme added later resets everything, including your change.",
             "In base R, `par()` sets the look for the charts that follow. `par(cex = 1.3)` makes text and points 1.3 times bigger, and `las = 1` turns the numbers on the y-axis so they read across.",
             {h:"Your turn 3"},
             "In the R scratchpad, keep the `survey <- read.csv(…)` lines at the top and delete everything under them. Then type these two lines and run:",
@@ -2380,7 +2380,7 @@ ICA.addUnit({
               ]
             },
             {
-              key:"Polish is part of honesty: a title that states the point, labels with units, safe colors and a zero baseline for bars. In ggplot2 use `labs()`, a scale, a theme and `ggsave()`; in base R, `main`, `xlab`, `ylab`, `palette.colors()` and `par()`."
+              key:"Finishing a chart well is also part of being honest: a title that states the point, labels with units, safe colors and a zero baseline for bars. In ggplot2 use `labs()`, a scale, a theme and `ggsave()`; in base R, `main`, `xlab`, `ylab`, `palette.colors()` and `par()`."
             }
           ]
         }
@@ -2520,7 +2520,7 @@ ICA.addUnit({
           body:[
             {lead:"A report is reproducible when anyone with the same data and code gets exactly the same results."},
             "Rendering a real report (Apply task 2) **needs a computer** and is optional.",
-            "Here is how a report usually breaks. Numbers are copied by hand from R into a document, and charts are pasted in. Then one data value changes, and nobody is sure which numbers are current. An analysis is **[[reproducible-analysis|reproducible]]** when someone else, or you next year, can take the same data and code and get exactly the same results.",
+            "Here is how a report usually goes wrong. Numbers are copied by hand from R into a document, and charts are pasted in. Then one data value changes, and nobody is sure which numbers are current. An analysis is **[[reproducible-analysis|reproducible]]** when someone else, or you next year, can take the same data and code and get exactly the same results.",
             "**[[quarto|Quarto]]** solves this by keeping the text, the code and the results in one file. It is a free, open-source publishing system from Posit that works with R, Python and Julia. Recent versions of RStudio include it. It replaces R Markdown, which works the same way and which you will still see in older material.",
             "A Quarto document is a plain text file ending `.qmd`. It has three kinds of content:",
             {
@@ -2828,7 +2828,7 @@ ICA.addUnit({
         {
           h:"Silent failures: missing values, joins and translations",
           body:[
-            "Code can pass a tidy test and still fail on real data, often as a **[[silent-failure|silent failure]]**: no error, wrong answer. After each step, check the rows (`nrow()`), the missing values (`colSums(is.na(survey))`) and the ranges (`range()`). Suppose person 5 left their score blank. Nobody did in our practice survey, so the second line below makes it blank on purpose:",
+            "Code can pass a small, neat test and still fail on real data, often as a **[[silent-failure|silent failure]]**: no error, wrong answer. After each step, check the rows (`nrow()`), the missing values (`colSums(is.na(survey))`) and the ranges (`range()`). Suppose person 5 left their score blank. Nobody did in our practice survey, so the second line below makes it blank on purpose:",
             {
               code:"survey$score[survey$id == 5] <- NA\nnrow(survey)\ncolSums(is.na(survey))\nmean(survey$score)\nmean(survey$score, na.omit = TRUE)\nmean(survey$score, na.rm = TRUE)",
               lang:"r",
@@ -2862,7 +2862,7 @@ ICA.addUnit({
               label:"Base R"
             },
             {ex:"[1] 0.4441919\n[1] 0.001894247", label:"Output", mono:true},
-            "Every person improved, by 1 to 3 points, yet the unpaired test gives p ≈ 0.44. Differences *between* people swamp the change. Another classic is `chisq.test()` on percentages. With 20 people per group, 6 versus 12 saying Yes gives p ≈ 0.11 from the counts. But 30% versus 60% typed in as if they were counts gives p ≈ 0.00004. Chi-square needs real counts ({{chi-square-tests}}).",
+            "Every person improved, by 1 to 3 points, yet the unpaired test gives p ≈ 0.44. The differences *between* people are much bigger than the change, so they hide it. Another classic is `chisq.test()` on percentages. With 20 people per group, 6 versus 12 saying Yes gives p ≈ 0.11 from the counts. But 30% versus 60% typed in as if they were counts gives p ≈ 0.00004. Chi-square needs real counts ({{chi-square-tests}}).",
             "**3. Misread p-values.** AI explanations can repeat the misreadings that the American Statistical Association warned about in 2016 ({{statistical-significance-basics}}):",
             {
               table:[
@@ -2924,7 +2924,7 @@ ICA.addUnit({
               alt:"Five steps in a column: 1 read every line, 2 run a tiny known case, 3 run on the real data and check rows, NAs and ranges, 4 cross-check another way, 5 record and disclose. Lines from steps 2, 3 and 4 loop back to step 1. If a check fails, fix the code or the prompt and start again.",
               cap:"A routine for any AI-written analysis code."
             },
-            "Then, before you share any AI-assisted result, check off this list:",
+            "Then, before you share any AI-assisted result, check it against this list:",
             {
               list:[
                 "Every number comes from code I ran, and I can point to the line that made it.",
@@ -2957,7 +2957,7 @@ ICA.addUnit({
               mono:true
             },
             "Then **disclose**. Many journals, universities and courses now have rules on saying how you used AI tools, and some workplaces do too. The ICMJE is a group whose recommendations many medical journals follow. It says journals should ask authors at submission whether and how they used AI. It says a chatbot can’t be an author. It also says the humans are responsible for checking its output. Rules vary, so check yours ({{ai-research-policies}}, [[ai-disclosure]]). One plain sentence is often enough: “An AI assistant (name and version) drafted the R code for Table 1; we tested it on a known case, corrected one error and checked every result.”",
-            {key:"Keep the trail: the prompt, the code, the test and the result. Then anyone, including you next year, can check the work."}
+            {key:"Keep a record: the prompt, the code, the test and the result. Then anyone, including you next year, can check the work."}
           ]
         }
       ],
@@ -3633,7 +3633,7 @@ ICA.addUnit({
         pro:[
           "The **layered grammar** has seven parts: data, mappings, geoms, statistical transformations (stats: `geom_bar()` uses `stat_count()`, `geom_histogram()` uses `stat_bin()`), position adjustments (`position = \"dodge\"`, `\"fill\"`, `\"jitter\"`), coordinate systems (`coord_flip()`, `coord_cartesian()`) and facets. Any chart can be described as a combination of these.",
           "**Zooming vs limits.** `scale_y_continuous(limits = …)` removes data outside the limits *before* computing stats (with a warning about removed rows), which can change boxplots and smooths; `coord_cartesian(ylim = …)` only zooms. Use the second to zoom without changing the data.",
-          "**Saving.** `ggsave(filename, plot, width, height, units = c(\"in\", \"cm\", \"mm\", \"px\"), dpi = 300)` picks the device from the extension (png, pdf, svg via svglite, jpeg, tiff). Without `plot`, it saves the last plot displayed; without size, it uses the current device’s size, so always set it in scripts. PNG pixels = inches × dpi (16 cm at 300 dpi ≈ 1,890 px). Text sizes are in points, so a chart saved small looks to have larger text than one saved large.",
+          "**Saving.** `ggsave(filename, plot, width, height, units = c(\"in\", \"cm\", \"mm\", \"px\"), dpi = 300)` picks the device from the extension (png, pdf, svg via svglite, jpeg, tiff). Without `plot`, it saves the last plot displayed; without size, it uses the current device’s size, so always set it in scripts. PNG pixels = inches × dpi (16 cm at 300 dpi ≈ 1,890 px). Text sizes are in points, so a chart saved small seems to have larger text than one saved large.",
           "**Accessibility.** `labs(alt = …)` stores alt text in the plot object (`get_alt_text()`); in Quarto, set `fig-alt` on the chunk, which is attached to the image. ggplot2 4.0.0 (2025) moved to the S7 object system. `size` for line thickness has been deprecated since 3.4.0 (it still works for lines, with a warning, but 4.0.0 no longer translates it for bar outlines); use `linewidth`."
         ]
       },
@@ -3690,7 +3690,7 @@ ICA.addUnit({
           "Quarto is a command-line program (`quarto render report.qmd`, `quarto preview`), not an R package, so its help is at quarto.org rather than in `?`. RStudio 2022.07 and later bundle it; the `quarto` R package can call it from R (`quarto::quarto_render()`). It also supports Python and Julia (via Jupyter) and projects such as websites and books (*R for Data Science* itself is a Quarto book).",
           "Reproducibility habits beyond the document: keep raw data unchanged and read it with relative paths inside a project folder; set seeds for randomness; record versions (`sessionInfo()`, or renv to lock package versions); keep the project under version control; and render from a clean session before sharing. `cache: true` speeds up slow chunks but can hide stale results when upstream data changes, so clear the cache before a final render.",
           "**Parameters** in the YAML (`params:`) let one report render for different inputs (a region, a year). Cross-references (`@fig-scores` for a chunk labeled `fig-scores`) and citations (a `bibliography:` file and `[@key]`) work across formats.",
-          "Reproducible is not the same as correct, or as *replicable* (getting consistent results from new data). It’s the floor: it makes errors traceable and lets others check your work."
+          "Reproducible is not the same as correct, or as *replicable* (getting consistent results from new data). It’s the minimum: it makes errors traceable and lets others check your work."
         ]
       },
       related:["ggplot2-basics", "tidyverse", "raw-data-raw", "git-basics"],
@@ -3741,7 +3741,7 @@ ICA.addUnit({
           "Check what each mark shows (`geom_col()` on raw rows stacks them into totals), where a bar chart’s axis starts (zero), and whether colors suit the data and readers with color vision deficiency."
         ],
         pro:[
-          "**Why the errors are silent.** Many failures produce no error: R’s `mean()` passes unknown arguments to `...`, so `na.omit = TRUE` is ignored; `prop.table()` without `margin` divides by the grand total; `merge()` defaults to an inner join and multiplies rows when keys repeat; pandas’ `mean()` skips NaN by default while R’s returns NA, so a faithful-looking translation changes the result. Defaults are where translations and AI drafts most often go wrong.",
+          "**Why the errors are silent.** Many failures produce no error: R’s `mean()` passes unknown arguments to `...`, so `na.omit = TRUE` is ignored; `prop.table()` without `margin` divides by the grand total; `merge()` defaults to an inner join and multiplies rows when keys repeat; pandas’ `mean()` skips NaN by default while R’s returns NA, so a translation that looks correct changes the result. Defaults are where translations and AI drafts most often go wrong.",
           "**Evidence on references.** Walters and Wilder (2023, *Scientific Reports*) checked 636 references in 84 short literature reviews written by ChatGPT: 55% of GPT-3.5’s and 18% of GPT-4’s were fabricated, and many real ones contained substantive errors. Tools have changed since, so treat the figures as a snapshot, not a current rate; the check (open the source) is the same.",
           "**Reproducibility.** Model output varies between runs and versions, so the prompt is not the method: the checked code is. Keep the code in a script or Quarto report, record `sessionInfo()` (or `sys.version` and package versions), and keep the AI log beside it.",
           "**Disclosure and responsibility.** The ICMJE says journals should require authors to disclose at submission whether they used AI-assisted technologies, and to describe how (in the cover letter and, where relevant, the manuscript); it says chatbots should not be listed as authors because they can’t take responsibility, and holds humans accountable for checking AI output; COPE takes the same line. Institutions and courses set their own rules. Don’t upload personal or confidential data to tools that aren’t approved for it."
@@ -3787,7 +3787,7 @@ ICA.addUnit({
           {
             list:[
               "Make it small enough to check by hand (3–8 rows).",
-              "Include the traps: unequal group sizes, a missing value, a tie, a value exactly on a boundary (30 when the rule is “30 or over”), a repeated id.",
+              "Include the tricky cases: unequal group sizes, a missing value, a tie, a value exactly on a boundary (30 when the rule is “30 or over”), a repeated id.",
               "Write the expected answer down **before** running the code."
             ]
           },
@@ -3812,7 +3812,7 @@ ICA.addUnit({
           "**Silent failures to know.** In R, unknown arguments to `mean()` disappear into `...`; `d[d$x > 30, ]` adds NA rows when `x` has NAs; `prop.table()` without `margin` uses the grand total; `merge()` is an inner join by default (`all.x = TRUE` keeps unmatched rows) and gives one row per match, so rows multiply when keys repeat. In pandas, `mean()` and `groupby` skip NaN by default, and `value_counts()` drops NaN unless `dropna=False`; `groupby().agg([\"count\", \"size\"])` shows non-missing values beside rows.",
           "**From checks to tests.** A known case you keep is a test. In R, `stopifnot(nrow(m) == nrow(people))` stops a script when an assumption breaks; the testthat package formalizes tests for functions. In Python, `assert` and pytest do the same (Track 2, Unit 11).",
           "**Minimal examples.** The same small data make a reproducible example (“reprex”) when you ask for help: `dput(head(d))` prints code that rebuilds your data, and the reprex package formats code and output for sharing (R for Data Science, “Workflow: getting help”).",
-          "**pandas, step by step.** With one blank score in the survey, `df[\"score\"].mean()` gives 67.545… because pandas skips the missing value, while R’s `mean()` gives NA. `df.groupby(\"group\")[\"score\"].agg([\"mean\", \"count\", \"size\"])` shows, for each group, the mean, the number of non-missing values (`count`) and the number of rows (`size`). Here group A has count 5 and size 6: its mean rests on fewer people than the table suggests.",
+          "**pandas, step by step.** With one blank score in the survey, `df[\"score\"].mean()` gives 67.545… because pandas skips the missing value, while R’s `mean()` gives NA. `df.groupby(\"group\")[\"score\"].agg([\"mean\", \"count\", \"size\"])` shows, for each group, the mean, the number of non-missing values (`count`) and the number of rows (`size`). Here group A has count 5 and size 6: its mean is based on fewer people than the table suggests.",
           {
             code:"import pandas as pd\ndf = pd.read_csv(\"survey.csv\")   # person 5’s score blank\nprint(df[\"score\"].mean())\nprint(df.groupby(\"group\")[\"score\"].agg([\"mean\", \"count\", \"size\"]))",
             lang:"py",
@@ -3863,7 +3863,7 @@ ICA.addUnit({
         ],
         pro:[
           "`merge()` sorts the result by the key unless `sort = FALSE`, and it renames clashing non-key columns with suffixes `.x` and `.y` (dplyr uses the same suffixes). It matches keys exactly, so `1` and `\"1\"` or `\"Mei\"` and `\"Mei \"` don’t match; clean and check key types first.",
-          "dplyr’s joins (1.1.0 and later) warn when both tables have repeated keys (“many-to-many relationship”), and accept `relationship = \"one-to-many\"` or `\"many-to-one\"` to state what you expect, so a broken assumption becomes an error. `unmatched = \"error\"` makes rows without a match an error. `semi_join()` and `anti_join()` keep or drop rows of x by whether they have a match, without adding columns: `anti_join(visits, people, by = join_by(id))` lists orphan visits.",
+          "dplyr’s joins (1.1.0 and later) warn when both tables have repeated keys (“many-to-many relationship”), and accept `relationship = \"one-to-many\"` or `\"many-to-one\"` to state what you expect, so a broken assumption becomes an error. `unmatched = \"error\"` makes rows without a match an error. `semi_join()` and `anti_join()` keep or drop rows of x by whether they have a match, without adding columns: `anti_join(visits, people, by = join_by(id))` lists visits with no matching person.",
           "SQL’s `JOIN … ON` does the same work inside a database (Unit 10)."
         ]
       },

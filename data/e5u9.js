@@ -56,7 +56,7 @@ ICA.addUnit({
       "Most countability is the same in American and British English. A few words differ.",
       {list:[
         "**accommodation.** In British English it is noncount: *Accommodation is expensive in London.* In American English the plural *accommodations* is common (*hotel accommodations*), and people often say *housing* or *a place to stay*.",
-        "**luggage and baggage.** Both are noncount in both varieties. American English uses *luggage* and *baggage* for travel; British English mostly says *luggage* for what you carry and keeps *baggage* for the airline or the idea (*emotional baggage*).",
+        "**luggage and baggage.** Both are noncount in both varieties. American English uses *luggage* and *baggage* for travel; British English mostly says *luggage* for what you carry and keeps *baggage* for the airline or for a figurative meaning (*emotional baggage*).",
         "**mail and post.** American English uses *mail* (noncount). British English uses *post* and *mail* for the same idea.",
         "**jewelry (US) and jewellery (UK); trash (US) and rubbish (UK).** Both pairs are noncount."
       ]},
@@ -65,7 +65,7 @@ ICA.addUnit({
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
       "Japanese nouns do not have a singular and a plural. 犬 (*inu*) can mean one dog or many dogs. To count, Japanese uses **counters** that depend on the shape or type of the thing. *Ippon* (一本) is “one” long thin thing, such as a pen. *Ichimai* (一枚) is “one” flat thing, such as a sheet of paper. *Sansatsu* (三冊) is “three” bound things, such as books. A counter is a little like an English unit noun. So you already know the idea of “counting through a helper word.” English has fewer helpers, and it also marks singular and plural on the noun itself.",
-      "Be kind to yourself about the difference. Japanese 情報 (*jōhō*, “information”) and 家具 (*kagu*, “furniture”) have no plural form. A learner who says *an information* is not careless. The learner has seen *a chair* and *a piece of information*, and the rule needs a little time."
+      "Be kind to yourself about the difference. Japanese 情報 (*jōhō*, “information”) and 家具 (*kagu*, “furniture”) have no plural form. A learner who says *an information* is not careless. The learner has seen *a chair* and *a piece of information*, and the rule takes a little time to learn."
     ]}
    ],
    try:[
@@ -151,7 +151,7 @@ ICA.addUnit({
     ]},
     {h:"Four reasons to use the", body:[
       "Speakers use *the* for four main reasons. Often more than one applies at the same time.",
-      {table:[["Reason","Example","Why the listener can identify it"],["1. Mentioned before","*I bought a hat. The hat was cheap.*","The text told you."],["2. Shared situation","*Can you pass the salt?*","There is one salt on the table, and you can see it."],["3. Unique in the context","*the sun, the moon, the president, the internet*","There is only one in the world, or in our group."],["4. Made specific by more words","*the girl who called, the end of the film*","The extra words point to one thing."]]},
+      {table:[["Reason","Example","Why the listener can identify it"],["1. Mentioned before","*I bought a hat. The hat was cheap.*","The text told you."],["2. Shared situation","*Can you pass the salt?*","There is one salt shaker on the table, and you can see it."],["3. Unique in the context","*the sun, the moon, the president, the internet*","There is only one in the world, or in our group."],["4. Made specific by more words","*the girl who called, the end of the film*","The extra words point to one thing."]]},
       "Reason 2 covers the world of the people talking. *Let’s go to the station* is fine if both speakers know which station is near. *Is the manager in?* means the manager of this place. A newcomer to a group may not yet share the situation, and that is why they may need to ask *Which one?*",
       "Reason 3 depends on the context. *The president* is the president of the company, the club or the country that we are talking about. *The sun* is unique for everyone on Earth. Superlatives and words such as *same, only, first, next* and *last* also make a noun unique: *the best answer, the only reason, the next train*.",
       "There is also a link between things. *We stayed at a hotel. The receptionist was kind. The room was small.* Nobody mentioned the *receptionist* or the *room*, but a hotel has them, so the listener can identify them. Grammarians call this an **associated** or **bridging** use.",
@@ -381,7 +381,7 @@ ICA.addUnit({
       "These four words are about small amounts. The article *a* changes the attitude as well as the number.",
       {table:[["","Count nouns","Noncount nouns"],["Not many / not much (a problem)","*few*, as in *Few people came.*","*little*, as in *There is little hope.*"],["Some (enough, a positive view)","*a few*, as in *A few people came.*","*a little*, as in *Add a little salt.*"],["Very small","*very few*, as in *Very few people came.*","*very little*, as in *There is very little time.*"],["Larger than expected","*quite a few, a good few* (UK)","*quite a lot of, a good deal of*"]]},
       "Compare: *I have a few friends here, so I am not lonely.* and *I have few friends here, so I am lonely.* The number may be the same. The speaker’s feeling is different. *Few* and *little* are formal in many places. In ordinary speech, people often say *not many* and *not much*, or *hardly any*.",
-      "*Quite a few* means a fairly large number, not a small one: *Quite a few people came* means a good turnout. And *only a few* is small: *Only a few came.*",
+      "*Quite a few* means a fairly large number, not a small one: *Quite a few people came* means that many people came. And *only a few* is small: *Only a few came.*",
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
       "Japanese 少し (*sukoshi*, “a little, a few”) is close to *a little* and *a few*: it is neutral or positive. The English words for the negative view, *few* and *little*, are closer to 少ない (*sukunai*, “few, not much”). So 友達が少しいます (*tomodachi ga sukoshi imasu*) is *I have a few friends*, and 友達が少ない (*tomodachi ga sukunai*) is *I have few friends*. ほとんどいません (*hotondo imasen*, “there are hardly any”) is stronger: *I have hardly any friends*. This pair helps many learners.",
@@ -492,10 +492,10 @@ ICA.addUnit({
    learn:[
     {h:"Why articles are hard, and why that is normal", body:[
       {lead:"Many languages, such as Japanese, Mandarin, Korean and Russian, have no articles, and some have no required plural. English asks the speaker to make three small decisions for almost every noun."},
-      "Look at what an English noun phrase needs. For *dog*, the speaker must decide: is it countable (yes), is it one or many (singular or plural), and does the listener know which one (*the* or *a*)? A language without articles, such as Japanese with 犬 (*inu*, “dog”), answers none of these. Context does the work. This is why learners at B1 and above, and even advanced speakers, still miss articles. It is a normal result of a different grammar and not a sign of carelessness.",
+      "Look at what an English noun phrase needs. For *dog*, the speaker must decide: is it countable (yes), is it one or many (singular or plural), and does the listener know which one (*the* or *a*)? A language without articles, such as Japanese with 犬 (*inu*, “dog”), answers none of these. The context shows these things. This is why learners at B1 and above, and even advanced speakers, still miss articles. It is a normal result of a different grammar and not a sign of carelessness.",
       "Speakers of all these languages often report the same difficulty. Speakers of languages with articles, such as French or German, find it easier at the start, but they meet other problems. For example, the article systems do not match exactly.",
       {key:"Languages without articles still track what the listener knows, through context, word order or words like *this* and *that*. English puts the same idea in a small word before the noun."},
-      "Be direct and positive with learners. Article errors almost never stop a listener from understanding. They show most in formal writing and in presentations. So treat them as polish, not as a barrier. A learner who knows *why* a pattern works will improve faster than one who memorizes a long list of rules."
+      "Be direct and positive with learners. Article errors almost never stop a listener from understanding. They show most in formal writing and in presentations. So treat them as a detail to improve, not as a barrier. A learner who knows *why* a pattern works will improve faster than one who memorizes a long list of rules."
     ]},
     {h:"Three questions that help", body:[
       "A rule list is long and has exceptions. Three questions give a learner a method that works for most noun phrases. Ask them in this order.",
@@ -511,7 +511,7 @@ ICA.addUnit({
       "Do not tell a learner that speakers of a language without articles “cannot” learn them. That is false and discouraging. They can, with time, noticing and feedback.",
       {h:"Compared with Japanese"},
       {tip:"This note is optional. Skip it if you prefer."},
-      "A Japanese sentence such as 本を買いました (*Hon o kaimashita*) can mean “I bought a book,” “I bought the book” or “I bought books.” English has to choose. You can say this to a learner directly: “Japanese lets context decide. English asks you to decide.” That is not a criticism of Japanese. It is a map of the difference.",
+      "A Japanese sentence such as 本を買いました (*Hon o kaimashita*) can mean “I bought a book,” “I bought the book” or “I bought books.” English has to choose. You can say this to a learner directly: “Japanese lets context decide. English asks you to decide.” That is not a criticism of Japanese. It just shows where the difference is.",
       "Another helpful link is *sono* (その). 「その本」 (*sono hon*) is “that book,” about a book that was mentioned or is known. It often matches English *the book*. The match is not perfect, because English *the* is also used for things like *the sun*, which Japanese does not mark."
     ]},
     {h:"Short explanations that work", body:[
@@ -594,7 +594,7 @@ ICA.addUnit({
        "Read your explanations aloud. Remove any word that a B1 learner might not know."
      ], write:"Error 1 and my explanation… Error 2… Error 3…"},
      {t:"Edit a short paragraph", how:[
-       "Write a paragraph of five sentences about your day, with the usual care. Leave out the articles on purpose, or ask a friend to write one this way.",
+       "Write a paragraph of five sentences about your day, as carefully as usual. Leave out the articles on purpose, or ask a friend to write one this way.",
        "Apply the three questions to every noun and add the right word.",
        "Check two doubtful phrases in COCA (english-corpora.org) or in a learner’s dictionary, and copy one example line each."
      ], write:"My paragraph before and after… the two checks…"}
@@ -850,7 +850,7 @@ ICA.addUnit({
      ["*The* and *my* are both central determiners, so use one: *my book*.","The student should drop one of them. Another option is an *of* pattern, such as *one of my books*."],
      ["It is correct, but only in formal writing.","*The my book* isn’t standard, not even in formal writing."]]),
    Q("e5u9-q36","e5u9-l4",3,"Sione says: “Few people came, but a few of them stayed to help.” What is the best reading?",0,[
-     ["*Few* sounds disappointed about the turnout; *a few* sounds positive.","Sione changes the attitude by adding *a*. The number of people is small both times."],
+     ["*Few* sounds disappointed about how many came; *a few* sounds positive.","Sione changes the attitude by adding *a*. The number of people is small both times."],
      ["Sione contradicts himself, because *few* and *a few* mean exactly the same.","*Few* and *a few* show different attitudes, so Sione doesn’t contradict himself."],
      ["Both phrases mean that nobody came and nobody stayed.","Neither *few* nor *a few* means zero."],
      ["*Few* is a grammar mistake here; it should be *a few*.","*Few* and *a few* are both standard. *Few* fits here because Sione is disappointed."]]),
@@ -922,7 +922,7 @@ ICA.addUnit({
      pro:[
       "Countability is a property of **senses** of lexical items, and it is partly arbitrary. Collective noncount nouns such as *furniture* and *luggage* are sometimes called **fake mass** or **superordinate** nouns, because they group a set of different count items. The arbitrariness shows across languages: *furniture* is noncount in English but a count noun in many others, and Japanese nouns are not marked for number and are counted with classifiers.",
       "Many analyses treat the noun *coffee* in *two coffees* as a derived count sense, sometimes called the **packaging** or **universal packager** use: a mass noun is turned into a count noun meaning a portion. The reverse, the **universal grinder** use, turns a count noun into a mass noun meaning the stuff: *There is dog all over the road.* These processes are productive but have limits and varied acceptability.",
-      "Determiners test countability and their distribution is not completely clean: *a lot of* and *some* go with both, *much* is restricted to certain contexts (see the quantifiers entry), and *less* with count nouns is common in speech. Evidence from a large, balanced collection of real English shows how often a noun appears with a plural or with *a/an*, which helps to decide borderline cases such as *research* (*researches* is rare) and *accommodation*.",
+      "Determiners test countability and their patterns have some exceptions: *a lot of* and *some* go with both, *much* is restricted to certain contexts (see the quantifiers entry), and *less* with count nouns is common in speech. Evidence from a large, balanced collection of real English shows how often a noun appears with a plural or with *a/an*, which helps to decide borderline cases such as *research* (*researches* is rare) and *accommodation*.",
       "The Semantics chapter of *Essentials of Linguistics* discusses countability in terms of boundedness: count nouns name bounded units, and mass nouns name unbounded stuff. It also says that each noun’s status is stored in the lexicon and that speakers can shift it. Boundedness does not predict every case: *furniture* names bounded items but is noncount."
      ]},
     related:["articles-english","quantifiers-english","word-classes-english"], read:[{book:"eling", where:"The Semantics chapter, section “Countability”"}],

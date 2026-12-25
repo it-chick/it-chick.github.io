@@ -128,7 +128,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Format: Story, 1080 × 1920 px. Margin: 72 px (kept from the square post).\nPicture: the full width of the page, from the top edge down to about y = 860. Pictures may go into the top safe zone, because no words are there.\nTitle “Repair Café”: about 130 px, starting at x = 72, at about y = 920.\nTagline: about 52 px, just under the title.\nDate line, in orange: about 40 px, at about y = 1300.\nNothing below about y = 1500, where the bottom safe zone starts.", label:"Model answer to Your turn 3"},
-      "The story is almost twice as tall as the square, so the layout can breathe. The picture gets a larger area, and the text has room for bigger sizes. The bottom part stays empty because apps cover it. A designer who only stretched the square would have a tall, empty gap in the middle and words under the app’s buttons."
+      "The story is almost twice as tall as the square, so the layout has more room. The picture gets a larger area, and the text has room for bigger sizes. The bottom part stays empty because apps cover it. A designer who only stretched the square would have a tall, empty gap in the middle and words under the app’s buttons."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Designing first and choosing the format at the end","Choose the format from the job, then design in it"],["Text running close to the page edge","Clear margins on every side"],["Changing the format and keeping the old positions","Lay the page out again in the new shape"],["Assuming A4 and Letter are the same","Check both when a design travels between countries"],["Equal margins in a bound book","Narrower inside margins, a wider bottom margin"],["Key words where phone apps put their buttons","Check the safe zones of social formats"]]}
@@ -295,7 +295,7 @@ ICA.addUnit({
       "Every gap is 0, 1, 2 or 3 lines, so the card has a calm rhythm. If you used 1 line between groups instead of 2, check that the groups are still clear: one line is a small step. The exact scale matters less than using the same few steps everywhere."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["The same gap everywhere","Small gaps inside groups, bigger gaps between them"],["A heading floating halfway between two paragraphs","Put it closer to the paragraph it introduces"],["Empty pockets in the middle of a page","Move spare space to the edges or around groups"],["Gaps of many slightly different sizes","Choose four or five steps and use only those"],["Filling every gap with clip art or extra text","Let white space frame the main message"],["Making a schedule airy until the rows fall apart","Dense content still needs space between groups, not everywhere"]]}
+      {table:[["Mistake","Better"],["The same gap everywhere","Small gaps inside groups, bigger gaps between them"],["A heading floating halfway between two paragraphs","Put it closer to the paragraph it introduces"],["Empty pockets in the middle of a page","Move spare space to the edges or around groups"],["Gaps of many slightly different sizes","Choose four or five steps and use only those"],["Filling every gap with clip art or extra text","Let white space frame the main message"],["Adding so much space to a schedule that the rows fall apart","Dense content still needs space between groups, not everywhere"]]}
     ]},
     {h:"Key words", body:[
       {terms:["white-space","macro-white-space","micro-white-space","trapped-white-space","spacing-scale","proximity-principle"]},
@@ -552,7 +552,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Picture: 72, 72, 936 × 456: the top half of the post.\nTitle: “Repair Café”, 110 px, dark green, in row 4.\nTagline: “Bring something broken. Leave with it fixed.”, 46 px, two lines, in row 5.\nRow 6: calendar symbol and “Sunday, June 7” at X 72; clock and “1 to 4 p.m.” at X 392; map pin and “Library hall” at X 712. Symbols 40 px, orange; facts 34 px, orange, weight 600.\nThe bottom margin stays empty.", label:"Model answer to Your turn 2"},
-      "The three facts are easier to scan than one long line with dots between them, because each has its own module and symbol. The picture and the text now share edges, so the post looks built rather than placed. The grid gave you all the positions; you only chose which modules to fill."
+      "The three facts are easier to scan than one long line with dots between them, because each has its own module and symbol. The picture and the text now share edges, so the post looks planned, not just put there. The grid gave you all the positions; you only chose which modules to fill."
     ]},
     {h:"The baseline grid", body:[
       "Columns and modules line up the edges of blocks. A **[[baseline-grid|baseline grid]]** lines up the lines of text themselves. It is a set of horizontal lines, evenly spaced, usually at the [[leading|leading]] of the body text. Every line of body text is placed on one of them.", "In the Design Lab, each line of text fills the band between two blue lines, so the letters are just above a line rather than exactly on it. That is fine: what matters is that the lines of two columns match each other.",
@@ -894,7 +894,7 @@ ICA.addUnit({
       {ol:[
         "**Start with a clear [[entry-point|entry point]]:** one focal point, placed where readers of that script begin or where it stands out most.",
         "**Make the order visible** with size, weight and space: first, second, third.",
-        "**Give scanners stepping stones:** subheadings that start with the key words, short groups, lists.",
+        "**Help people who scan:** subheadings that start with the key words, short groups, lists.",
         "**Put the action where the path ends:** the button, the date, the address. On a long web page, repeat key actions further down.",
         "**Don’t hide the essentials** in places that get little attention in the studies. Examples are a narrow right-hand column on a left-to-right website, or far below the first screen."
       ]},
@@ -910,7 +910,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Before (Squint test): 1 the red 20% OFF badge, 2 the orange ORDER DELIVERY INSTEAD button, 3 the colorful picture.\nAfter:\nBadge: deleted (the offer can go in the details line).\nIcons: gray #777777, 32 px.\nPicture: Pattern colors “Grays only”, so the name and the button carry the color.\n“Order delivery instead”: plain text, 15 px, dark green, centered under the details.\nCancel: moved first to X 20, Y 806, Width 350, centered, so it is under the button and stays visible.\nReserve: pill X 20, Y 740, 350 × 56 px, fill #1D3B3A (the top bar’s green); the word white, bold, 18 px, X 20, Y 756, Width 350: contrast about 12 : 1.\nSquint test after: the green top bar with the name and the gray picture at the top, then Reserve, the only strong color at the bottom. The details fade in the blur, as small text always does; at 100% they read clearly as the second group.", label:"Model answer to Your turn 2"},
-      "The words are almost the same; only the weights changed. Notice that the fix didn’t move Reserve to the top left, where a heatmap might show most attention. On a booking screen, the action belongs at the end of the path, where the decision is made, and it must be the strongest thing there."
+      "The words are almost the same; only how much each part stands out changed. Notice that the fix didn’t move Reserve to the top left, where a heatmap might show most attention. On a booking screen, the action belongs at the end of the path, where the decision is made, and it must be the strongest thing there."
     ]},
     {h:"Mirror a page", body:[
       {h:"Your turn 3"},
@@ -1010,7 +1010,7 @@ ICA.addUnit({
   /* ===================== LESSON 7 · Images and text together ===================== */
   {id:"d1u7-l7", title:"Images and text together", minutes:65,
    hook:{q:"In a 2010 eye-tracking study of websites, which pictures did people mostly ignore?", options:["Decorative stock photos that added no information","Photos of the products being sold","Photos of the real people who worked at the company"], answer:0,
-     reveal:"**Decorative filler.** Jakob Nielsen of the Nielsen Norman Group reported that people looked closely at pictures that carried information, such as products and real staff. They skipped pictures that were only there to decorate. A picture earns its space by saying something. This lesson is about placing pictures and words so they work as a team."},
+     reveal:"**Decorative filler.** Jakob Nielsen of the Nielsen Norman Group reported that people looked closely at pictures that carried information, such as products and real staff. They skipped pictures that were only there to decorate. A picture is only worth the space if it says something. This lesson is about placing pictures and words so they work as a team."},
    goals:[
      "Place pictures on a grid and line up their edges with the text",
      "Write and place captions that stay close to their pictures",
@@ -1272,11 +1272,11 @@ ICA.addUnit({
        prompt:"Start page 2 from your saved Template. Keep the running head, the line and the styles exactly the same. Move the folio to the left corner, because page 2 is a left-hand page, and lay out a new short article in a different arrangement on the same grid. Save.",
        text:"**Page 2 from the template.**\n\n1. When the task opens, use **Start from a saved version…** and choose **Template** from Your turn 2.\n2. Don’t move or restyle the running head or the line.\n3. Change the folio to **2** and move it to the bottom **left** corner: alignment **Left**, X 36. Page 2 is a left-hand page, so its number goes on the outside, on the left.\n4. Replace the headline with “Seed swap at the library” and write a few new sentences in the body.\n5. Change the arrangement, but keep the grid: for example, the picture on the right over 2 columns, and one body column over 4 columns beside it.\n6. Keep the headline, body and caption styles exactly as in the template. Save a version named **Page 2**.",
        rubric:["The running head and the line are in exactly the same place as on page 1","The folio says 2 and is in the bottom left corner","The headline and body use the same styles as page 1","The arrangement is different, but every block is on the 6-column grid","I saved a version named Page 2"]},
-      "To compare the two pages, use the **Before and after** panel that opens by itself in this task: it shows your Template beside page 2. (**Compare with…** lists only the versions saved in this task, so Template isn’t there.) The repeated parts should not move at all when you drag the wipe. A model is at the start of the next part."
+      "To compare the two pages, use the **Before and after** panel that opens by itself in this task: it shows your Template beside page 2. (**Compare with…** lists only the versions saved in this task, so Template isn’t there.) The repeated parts should not move at all when you drag the wipe slider. A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Running head and line: unchanged.\nHeadline: “Seed swap at the library”, Jost 700, 28 pt, X 36, Y 80.\nBody: one column, X 36, Width 345 (4 columns), Open Sans 10/12.\nPicture: X 392.7, Width 166.3 (2 columns), top level with the body.\nCaption: Open Sans 8.5, gray, under the picture, Width 166.3.\nFolio: “2”, Inter 9 bold, left-aligned, X 36, Y 790.", label:"Model answer to Your turn 3"},
-      "In the compare wipe, the running head, the line and the headline’s position stay still, while the content below changes. That is the feeling of a consistent publication: the frame is fixed, and the content moves inside it. In a layout app with master pages, the running head and folio would come from the master automatically, and the number would update by itself."
+      "When you drag the wipe slider, the running head, the line and the headline’s position stay still, while the content below changes. That is the feeling of a consistent publication: the frame is fixed, and the content moves inside it. In a layout app with master pages, the running head and folio would come from the master automatically, and the number would update by itself."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Formatting each heading by hand","Use paragraph styles"],["Page numbers in a different place on some pages","Put them on a master page"],["Odd page numbers on left-hand pages","In left-to-right books, odd pages are on the right"],["Every page with the same layout","Same grid and styles, different arrangements"],["Running heads as big as headlines","Keep them small and quiet"],["No written rules","Write a short spec with exact values"]]}
@@ -1691,7 +1691,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 190"><rect class="d-panel" x="10" y="8" width="140" height="150" stroke-width="2"/><rect class="d-inkf" x="20" y="18" width="100" height="12"/><rect class="d-softf" x="20" y="42" width="56" height="4"/><rect class="d-softf" x="20" y="50" width="56" height="4"/><rect class="d-softf" x="20" y="58" width="56" height="4"/><rect class="d-softf" x="20" y="66" width="56" height="4"/><rect class="d-softf" x="20" y="74" width="56" height="4"/><rect class="d-softf" x="20" y="82" width="56" height="4"/><rect class="d-softf" x="20" y="90" width="56" height="4"/><rect class="d-softf" x="20" y="98" width="56" height="4"/><rect class="d-softf" x="20" y="106" width="56" height="4"/><rect class="d-softf" x="20" y="114" width="56" height="4"/><rect class="d-softf" x="20" y="122" width="56" height="4"/><rect class="d-softf" x="84" y="42" width="56" height="4"/><rect class="d-softf" x="84" y="50" width="56" height="4"/><rect class="d-softf" x="84" y="58" width="56" height="4"/><rect class="d-softf" x="84" y="66" width="56" height="4"/><rect class="d-softf" x="84" y="74" width="56" height="4"/><rect class="d-softf" x="84" y="82" width="56" height="4"/><rect class="d-softf" x="84" y="90" width="56" height="4"/><rect class="d-softf" x="84" y="98" width="56" height="4"/><rect class="d-softf" x="84" y="106" width="56" height="4"/><rect class="d-softf" x="84" y="114" width="56" height="4"/><rect class="d-softf" x="84" y="122" width="56" height="4"/><rect class="d-gold" x="40" y="70" width="80" height="22" stroke-width="1.5"/><rect class="d-panel" x="190" y="8" width="140" height="150" stroke-width="2"/><rect class="d-inkf" x="200" y="18" width="100" height="12"/><rect class="d-softf" x="200" y="42" width="56" height="4"/><rect class="d-softf" x="200" y="50" width="56" height="4"/><rect class="d-softf" x="200" y="58" width="56" height="4"/><rect class="d-softf" x="200" y="66" width="56" height="4"/><rect class="d-softf" x="264" y="42" width="56" height="4"/><rect class="d-softf" x="264" y="50" width="56" height="4"/><rect class="d-softf" x="264" y="58" width="56" height="4"/><rect class="d-rose" x="220" y="76" width="80" height="2" stroke-width="0"/><rect class="d-rose" x="228" y="83" width="64" height="5" stroke-width="0"/><rect class="d-rose" x="236" y="92" width="48" height="5" stroke-width="0"/><rect class="d-rose" x="220" y="102" width="80" height="2" stroke-width="0"/><rect class="d-softf" x="200" y="110" width="56" height="4"/><rect class="d-softf" x="200" y="118" width="56" height="4"/><rect class="d-softf" x="200" y="126" width="56" height="4"/><rect class="d-softf" x="264" y="110" width="56" height="4"/><rect class="d-softf" x="264" y="118" width="56" height="4"/><rect class="d-softf" x="264" y="126" width="56" height="4"/><rect class="d-softf" x="264" y="134" width="56" height="4"/><text class="s" x="80" y="178" text-anchor="middle">A: the quote covers words</text><text class="s" x="260" y="178" text-anchor="middle">B: the text makes room</text></svg>', alt:"Two pages, each with a headline and two text columns. In A, a gold quote box covers several lines of both columns. In B, each column stops above the quote, a two-line quote with a thin line above and below crosses the gap between the columns, and the columns continue under it.", cap:"In B, each column is two blocks, and the quote is between them."}
     ]},
     {h:"Numbers for the break", body:[
-      "Measure from the longer of the two blocks above the quote. One baseline below it is a calm start. If the quote starts much lower, you trap an empty pocket of space above it, as in lesson 2.",
+      "Measure from the longer of the two blocks above the quote. One baseline below it is a good place to start. If the quote starts much lower, you trap an empty pocket of space above it, as in lesson 2.",
       {ex:"Grid: baseline 14, starting at the top margin (Y 48), so the blue lines are at 216, 230, 244 … 300, 314 … 384, 398.\nAbove the quote: paragraph 1 at Y 230 is 5 lines and ends at about Y 300; paragraph 3 is 3 lines and ends at about Y 272. The longer block ends at 300.\nRule above the quote: Y 314, one line below 300.\nPull quote: Y 324, two lines of 20 pt, ending at about Y 374.\nRule below the quote: Y 384.\nBelow the quote: paragraphs 2 and 4 at Y 398, the next blue line.", label:"Example"},
       "The blocks above and below the quote start on blue lines, so the lines of the two columns still match. Only the quote and its two thin rules are off the text grid: that is the break."
     ]},
@@ -1738,7 +1738,7 @@ ICA.addUnit({
       {ol:[
         "Open Your turn 1 in the lab again and fix the two problems you chose.",
         "Save a new version named **Final**.",
-        "Under the saved versions, tap **Compare with…** and choose **Full spread**. Drag the wipe: did your changes do what you wanted?",
+        "Under the saved versions, tap **Compare with…** and choose **Full spread**. Drag the wipe slider: did your changes do what you wanted?",
         "Write two sentences: what you changed, and why."
       ]},
       "A sample answer is at the start of the next part."
@@ -1849,12 +1849,12 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Background: deep blue #1B2A41. Grid: 6 columns, 8 rows, margins 36.\nTop right, the one break: a large Moon symbol, 160 px, yellow #F2B84B, overlapping the top margin and the right edge of column 6.\nName: “Night Market by the River”, Jost 700, 60 pt, line height 1.05, cream #FBF7F0, X 36, starting in row 2, 5 columns wide, on two lines. Contrast about 13.5 : 1.\nWhen and where, starting in row 4: “Friday, August 21” in yellow, Jost 700, 26 pt; “6 p.m. to 11 p.m.” and “Riverside Park, East Gate” in cream, Inter 18 pt, each 6 pt below the line above.\nDetails, starting in row 6: “Street food from 30 stalls” and “Live music and a lantern walk”, Inter 15 pt, cream, 4 columns wide.\nBottom row: “Free entry · Everyone welcome”, Inter 600, 16 pt, yellow, at the bottom margin.\nAll text flush left at X 36.", label:"Model answer to Your turn 2"},
-      "Compare your two versions with the wipe. In the starting version, everything had the same size and the same gaps, centered in the middle of the page. In the final version, the name leads, the date is easy to find, the groups are clear and [[flush-left|flush left]], and the open space is on purpose. Your poster can look completely different from the model; check it against the rubric, not against the model."
+      "Compare your two versions with the wipe slider. In the starting version, everything had the same size and the same gaps, centered in the middle of the page. In the final version, the name leads, the date is easy to find, the groups are clear and [[flush-left|flush left]], and the open space is on purpose. Your poster can look completely different from the model; check it against the rubric, not against the model."
     ]},
     {h:"Compare and test", body:[
       {h:"Your turn 3"},
       {ol:[
-        "Open the compare wipe for the poster and look at both versions at **Fit** and at 100%.",
+        "Open the wipe slider for the poster and look at both versions at **Fit** and at 100%.",
         "Write three things that changed, and name the lesson each idea came from, such as “Lesson 2: gaps between groups”.",
         "Show both versions to one person, side by side, without saying which is newer. Ask: “Which one tells you faster when and where the market is?” Then: “Why?”",
         "Write one thing you would still improve."
@@ -1871,7 +1871,7 @@ ICA.addUnit({
       "Unit 8 is about images: what they do and how to crop and edit them honestly. It also shows where to find images legally and how to describe them for people who can’t see them."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Shrinking the print page onto a phone","A one-column layout with reset sizes"],["Keeping page numbers on screens","Remove them; use headings and a header bar"],["A headline so big that the picture falls off the first screen","Balance the first screen"],["Comparing versions only at Fit zoom","Also look at 100%"],["Telling the reader which version is new","Show both without saying"],["Judging your work against the model","Judge it against the rubric and the job"]]}
+      {table:[["Mistake","Better"],["Shrinking the print page onto a phone","A one-column layout with reset sizes"],["Keeping page numbers on screens","Remove them; use headings and a header bar"],["A headline so big that the picture falls off the first screen","Leave room for the picture on the first screen"],["Comparing versions only at Fit zoom","Also look at 100%"],["Telling the reader which version is new","Show both without saying"],["Judging your work against the model","Judge it against the rubric and the job"]]}
     ]}
    ],
    try:[
@@ -1954,7 +1954,7 @@ ICA.addUnit({
      {t:"Turned elements can’t be printed", why:"Printers can print turned elements without trouble."}
    ]},
    {id:"d1u7-cp06", lesson:"d1u7-l6", level:3, q:"A colleague says: “Eye-tracking proves people read in an F, so let’s lay out our poster as an F.” What is the best reply?", options:[
-     {t:"Explain that the F is a web warning sign", ok:true, why:"The F-pattern comes from web studies. It warns you about a weak page and isn’t meant as a layout."},
+     {t:"Explain that the F is a sign of a weak web page", ok:true, why:"The F-pattern comes from web studies. It warns you about a weak page and isn’t meant as a layout."},
      {t:"Yes, every reader follows an F on every page", why:"The pattern depends on the page, the reader and the task."},
      {t:"No, eye-tracking has never been used to study reading", why:"Researchers have used eye-tracking to study reading for decades."},
      {t:"Use a Z instead, because the Z is proven by research", why:"The Z is a rule of thumb, and research hasn’t proven it."}
@@ -2135,7 +2135,7 @@ ICA.addUnit({
      starter:[
       "Choose pictures that carry information: in a 2010 eye-tracking report, Jakob Nielsen found that people looked at product photos and photos of real staff and ignored decorative stock photos.",
       "Place pictures on the grid, cropped to the shape of their space, and keep each **caption** right next to its picture.",
-      {key:"A picture earns its space by saying something; a caption says what the picture can’t."}
+      {key:"A picture is only worth the space if it says something. A caption says what the picture can’t."}
      ],
      builder:[
       "Text on a picture needs the same contrast as anywhere else: 4.5 : 1 for small text, 3 : 1 for large text. Use a calm area, a solid panel, or a **scrim** (a see-through dark or light layer or fade). Test the busiest spot behind the letters.",
@@ -2165,7 +2165,7 @@ ICA.addUnit({
      ],
      pro:[
       "Write a short spec with exact values: format, margins, grid, running head, folio, headline, body, caption, picture rules. A spec is the seed of a design system.",
-      "Audit sets of pages for drift: page numbers that move, hand-formatted headings, pictures with different corners, slide titles that jump. Each fix is a rule applied through a master, a style or a template."
+      "Audit sets of pages for unplanned changes: page numbers that move, hand-formatted headings, pictures with different corners, slide titles that jump. Each fix is a rule applied through a master, a style or a template."
      ]
     },
     related:["page-format-margins","repetition-rhythm-unity","styles-headings"],
@@ -2336,7 +2336,7 @@ ICA.addUnit({
      {t:"230 pt", why:"You counted 3 gutters before column 3, but there are only 2."},
      {t:"140 pt", why:"You forgot to add the margin."}
    ]},
-   {id:"d1u7-q15", lesson:"d1u7-l3", level:3, q:"Oluwaseun sets an A4 newsletter in three columns of 10-pt body text, about 30 characters per line. Readers say it feels choppy. What should he try?", options:[
+   {id:"d1u7-q15", lesson:"d1u7-l3", level:3, q:"Oluwaseun sets an A4 newsletter in three columns of 10-pt body text, about 30 characters per line. Readers say it feels broken into small pieces. What should he try?", options:[
      {t:"Two columns, about 45–50 characters each", ok:true, why:"With two columns, the lines get a comfortable length."},
      {t:"Four columns, to make the lines even shorter", why:"With shorter lines, the text would feel even choppier."},
      {t:"One column across the whole page", why:"Each line would have about 100 characters, which is too long."},
@@ -2656,7 +2656,7 @@ ICA.addUnit({
      {t:"Remove the headline", why:"The headline tells readers what the story is about."},
      {t:"Ask the reader to look again more carefully", why:"You’re testing what people see at first, so a second look doesn’t help."}
    ]},
-   {id:"d1u7-q73", lesson:"d1u7-l12", level:1, q:"Why compare your Final version with Full spread using the wipe?", options:[
+   {id:"d1u7-q73", lesson:"d1u7-l12", level:1, q:"Why compare your Final version with Full spread using the wipe slider?", options:[
      {t:"To see whether your changes did what you wanted", ok:true, why:"With the wipe, you can see what moved and what changed."},
      {t:"Because the lab won’t save Final without it", why:"You can save without comparing."},
      {t:"To make the page print in better colors", why:"The page stays the same when you compare it."},

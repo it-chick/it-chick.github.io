@@ -5,7 +5,7 @@ ICA.addUnit({
  "n": 1,
  "title": "What Happens When You Learn",
  "icon": "🌱",
- "blurb": "A warm first look at learning itself: what it is, how memory works, why easy study can fool you, and which popular ideas don’t hold up.",
+ "blurb": "A warm first look at learning itself: what it is, how memory works, why easy study can fool you, and which popular ideas aren’t true.",
  "goals": [
   "Say what learning is, and how it differs from doing well today",
   "Make room in your mind when a task is too much at one time",
@@ -425,7 +425,7 @@ ICA.addUnit({
        "alt": "A simple chart with two lines. Line A starts high on the practice day and is low two weeks later. Line B starts lower on the practice day and is higher two weeks later.",
        "cap": "Two kinds of practice, drawn as an idea. A looked better on the day. B left more behind."
       },
-      "So a clumsy evening isn’t a verdict on you. And a smooth evening isn’t a promise. **The honest moment to look is later.** Much of this course grows from that one idea."
+      "So a clumsy evening isn’t a verdict on you. And a smooth evening isn’t a promise. **The best time to check is later.** Much of this course grows from that one idea."
      ]
     },
     {
@@ -469,7 +469,7 @@ ICA.addUnit({
      "body": [
       "It promises plain words, small steps and honest evidence. When many good studies support a method, you’ll hear it. When experts disagree, you’ll hear that too.",
       "It can’t promise that learning will be fast, or always fun. It also can’t give you more hours. What it can do is help the time you have leave more behind.",
-      "This first unit looks at what happens when you learn. The next units turn that into methods: remembering, reading, planning, practicing, and learning with other people. You can go slowly, stop, and come back. Lesson pages are patient."
+      "This first unit looks at what happens when you learn. The next units turn that into methods: remembering, reading, planning, practicing, and learning with other people. You can go slowly, stop, and come back. The lesson pages will wait for you."
      ]
     },
     {
@@ -517,7 +517,7 @@ ICA.addUnit({
         ],
         [
          "“I’m finished with learning. I’m an adult.”",
-         "New jobs, phones, neighbors and recipes say no."
+         "New jobs, phones, neighbors and recipes show that you aren’t finished."
         ],
         [
          "“Good learners don’t struggle.”",
@@ -758,7 +758,7 @@ ICA.addUnit({
      {
       "t": "Choose one thing to learn",
       "how": [
-       "Think of something that would make a normal week easier or happier. Five songs, a phone setting, twenty words, a card game, a stitch, a form at work: anything goes.",
+       "Think of something that would make a normal week easier or happier. Five songs, a phone setting, twenty words, a card game, a stitch, a form at work: anything is fine.",
        "Make it small enough to describe in one sentence.",
        "Write how you’ll know that you’ve learned it. Use the words “without help” and “a week later”."
       ],
@@ -1106,7 +1106,7 @@ ICA.addUnit({
        "why": "The rule is on the card, so you don’t have to keep it in your mind."
       },
       {
-       "t": "Learning on the busiest order of the day",
+       "t": "Learning during the busiest order of the day",
        "b": 1,
        "why": "A busy order brings many new pieces, and the program is new too."
       },
@@ -1637,7 +1637,7 @@ ICA.addUnit({
      "after": 5,
      "type": "spot",
      "q": "A website gives advice about memory. Tap the sentences that this lesson would **question**.",
-     "ask": "needs a question mark",
+     "ask": "should be questioned",
      "parts": [
       {
        "t": "Come back to new material in the first few days.",
@@ -1782,7 +1782,7 @@ ICA.addUnit({
     {
      "h": "The feeling of knowing",
      "body": [
-      "You’re humming along with a song on the radio. You know every word! Then the power goes out in the second verse, and so do you.",
+      "You’re humming along with a song on the radio. You know every word! Then the power goes out in the second verse, and you’re lost.",
       "The song felt known because it was easy to follow. Researchers call this easy, familiar feeling **[[study-fluency|fluency]]**. We’ll also call it the **feeling of knowing**. It tells you, “This is going smoothly.” It’s easy to hear that as, “I’ve learned this.”",
       "The two are often different. Following something and producing it ask your memory for different work:",
       {
@@ -1827,7 +1827,7 @@ ICA.addUnit({
       "In a survey from 2009, researchers asked 177 college students in the United States how they studied. Most said that they read their notes or their book again. Few said that they tested themselves.",
       "That was what they reported about themselves, so we can’t see what they really did. Still, their choice is easy to understand. When you read a page for the second time, it goes faster. The words are old friends. The feeling of knowing grows with every round.",
       "Reading again isn’t useless. If you didn’t *understand* the page, a slow second reading is a sensible thing to do. The trouble starts when the second, third and fourth readings are the whole plan. Then you’ve practiced recognizing the page. Nobody has asked you to do without it.",
-      "And if this is how you’ve always studied, you’re in very good company. For many people, nobody ever explained that there was a choice."
+      "And if this is how you’ve always studied, you’re far from the only one. For many people, nobody ever explained that there was a choice."
      ]
     },
     {
@@ -1872,7 +1872,7 @@ ICA.addUnit({
        ]
       },
       "Before you check, add your number from 1 to 5. Over some weeks you’ll learn how your own feeling behaves. Perhaps you’re usually too sure. Perhaps you know more than you think.",
-      "What you find is information. It isn’t a grade. A gap shows you where the next ten minutes will do the most good. In Unit 2, you’ll see that a check like this also *strengthens* the memory. For now, let it be a mirror."
+      "What you find is information. It isn’t a grade. A gap shows you where the next ten minutes will do the most good. In Unit 2, you’ll see that a check like this also *strengthens* the memory. For now, just use it to see what you know."
      ]
     },
     {
@@ -2233,7 +2233,7 @@ ICA.addUnit({
      "All of them"
     ],
     "answer": 1,
-    "reveal": "**About half: 49%.** There were 242 teachers, and they were *interested* in the brain. That’s the surprising part. Caring about a subject brings you a lot of information about it, and some of that information is wrong. So this lesson isn’t about silly people. It’s about good stories that travel well."
+    "reveal": "**About half: 49%.** There were 242 teachers, and they were *interested* in the brain. That’s the surprising part. Caring about a subject brings you a lot of information about it, and some of that information is wrong. So this lesson isn’t about silly people. It’s about good stories that spread easily."
    },
    "learn": [
     {
@@ -2258,7 +2258,7 @@ ICA.addUnit({
      "h": "Myth 1: learning styles",
      "body": [
       "The idea sounds kind. Some people are “visual”, some are “auditory”, and some learn “by doing”. Find your type, and learn in that way. This claim is called **[[study-learning-styles|learning styles]]**.",
-      "In 2008, four researchers looked at the evidence for it. To support the claim, a study has to show something quite special. “Visual” people must learn *more* from pictures, and “auditory” people must learn *more* from sound. The review found almost no studies that showed this. Not every version of the idea has been tested, so the door isn’t locked. But there’s no good reason to plan your study around a type.",
+      "In 2008, four researchers looked at the evidence for it. To support the claim, a study has to show something quite special. “Visual” people must learn *more* from pictures, and “auditory” people must learn *more* from sound. The review found almost no studies that showed this. Not every version of the idea has been tested, so the question isn’t completely closed. But there’s no good reason to plan your study around a type.",
       {
        "table": [
         [
@@ -2275,7 +2275,7 @@ ICA.addUnit({
         ],
         [
          "Some people need another **format**, for example because they can’t see or hear it.",
-         "That such needs are a “style”. Access is a right, not a taste."
+         "That such needs are a “style”. Access is a right, not a preference."
         ]
        ]
       },
@@ -2298,7 +2298,7 @@ ICA.addUnit({
       "This one can hurt, because there’s something real in it. Many people notice that names come more slowly with the years, or that new things need more repeats. That’s common.",
       "*Slower* is a long way from *too late*, though. In a study from 2014, older adults spent about 16 hours a week, for three months, learning something demanding: quilting or digital photography. Afterward, they had improved on tests of memory for events. It was a small study, and 16 hours a week is a lot. Still, these people learned a real skill late in life, and it did them good.",
       "What about languages? A very large online study from 2018 looked at English grammar in about 670,000 people. The ability to pick up grammar stayed high until about 17, and then went down slowly. This is about reaching the level of someone who grew up with the language. It doesn’t say that adults can’t learn one well. Adults do, all over the world, every day.",
-      "Older learners also bring something to the table: a storeroom full of hooks. A person who has cooked for forty years learns a new dish in a different way from a child. You have more places to hang new things."
+      "Older learners also have something extra: a storeroom full of hooks. A person who has cooked for forty years learns a new dish in a different way from a child. You have more places to hang new things."
      ]
     },
     {
@@ -2670,7 +2670,7 @@ ICA.addUnit({
      "Spreading study over several days"
     ],
     "answer": 0,
-    "reveal": "**Highlighting.** The other two were the only methods with a *high* rating. “Low” here means that the evidence was thin or mixed. It doesn’t mean that your yellow pen has to go. A marker can show you *where* to work later. The work itself is what comes next."
+    "reveal": "**Highlighting.** The other two were the only methods with a *high* rating. “Low” here means that the evidence was weak or mixed. It doesn’t mean that your yellow pen has to go. A marker can show you *where* to work later. The work itself is what comes next."
    },
    "learn": [
     {
@@ -2799,7 +2799,7 @@ ICA.addUnit({
        ]
       },
       "Now tie it to something that already happens in your day. This is an *anchor*. If you’ve met *Time, energy and gentle routines that don’t burn you out*, in Everyday Life, you know the idea. The sentence looks like this: **When I…, I’ll…**",
-      "Then make a tiny version for a bad day. It should be so small that you could do it with a coat on."
+      "Then make a tiny version for a bad day. It should be so small that you could do it even when you’re tired and in a hurry."
      ]
     },
     {
@@ -2837,7 +2837,7 @@ ICA.addUnit({
         "There’s a date to look back, one to three weeks from now."
        ]
       },
-      "If you have two changes, choose the easier one and put the other on the back. If you couldn’t find three times, one is enough.",
+      "If you have two changes, choose the easier one and put the other on the back of the page. If you couldn’t find three times, one is enough.",
       "What if you look back and you didn’t do it? Then you’ve learned something about the *change*. Maybe it was too big, or tied to the wrong moment. Make it smaller, or move it. You haven’t used up your chance."
      ]
     },
@@ -2875,7 +2875,7 @@ ICA.addUnit({
        "list": [
         "**At the end of this track:** you’ll write a one-page guide to how you learn best. Today’s page is its first draft.",
         "**With a child or a friend:** ask “What did you *do* with it?” after “What did you read?”",
-        "**At work:** a training plan with only I’s in it could use one O."
+        "**At work:** a training plan with only I’s in it would be better with one O."
        ]
       },
       {
@@ -3086,7 +3086,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Your page is ready. Now let it meet a real week.",
+    "intro": "Your page is ready. Now try it in a real week.",
     "tasks": [
      {
       "t": "Try your one change",
@@ -3098,7 +3098,7 @@ ICA.addUnit({
       "write": "My change… Dots… What I noticed… I’ll keep it / change it / let it go, because…"
      },
      {
-      "t": "Lend your best method to a new place",
+      "t": "Use your best method in a new place",
       "how": [
        "Look at the line *what already works*.",
        "Use the same method once for something else that you’re learning."
@@ -3718,7 +3718,7 @@ ICA.addUnit({
      "why": "He still wouldn’t have the two missing pages."
     },
     {
-     "t": "This effort goes into the print; find a better copy",
+     "t": "This effort is wasted on the print; find a better copy",
      "ok": true,
      "why": "Effort can be useful, but tiny print and missing pages don’t teach him anything."
     },
@@ -3918,7 +3918,7 @@ ICA.addUnit({
      "why": "The review only gave a rating. It didn’t make a rule for schools."
     },
     {
-     "t": "The evidence that it helps was thin or mixed",
+     "t": "The evidence that it helps was weak or mixed",
      "ok": true,
      "why": "The review found little clear evidence that it helps you learn. A marker can still show you where to work later."
     },
@@ -4078,7 +4078,7 @@ ICA.addUnit({
       ]
      },
      "**How to use the difference.** Judge a method by what’s left after some days. A method that looks slow today may leave more behind, and a fast one may leave less.",
-     "**Four kinds of learning** need different practice: facts, understanding, skills and judgment. A driving test uses all of them. If you only practice facts, the parking won’t follow."
+     "**Four kinds of learning** need different practice: facts, understanding, skills and judgment. A driving test uses all of them. If you only practice facts, you still won’t be able to park."
     ],
     "pro": [
      "**The research.** Soderstrom and Bjork’s review (2015) collects studies in which performance and learning came apart. In some, people improved clearly during practice and kept little. In others, practice showed little progress, but learning had taken place.",
@@ -4260,7 +4260,7 @@ ICA.addUnit({
      "**The research words** are *encoding*, *storage* and *retrieval*.",
      "**Ebbinghaus and the repeat.** In 1880, Hermann Ebbinghaus began to learn rows of meaningless syllables and measured how much time he saved when he relearned them. Murre and Dros repeated the experiment in 2015 with one person, 70 hours of work and waits from 20 minutes to 31 days. The curve was similar, and there was probably a small jump at 24 hours.",
      "**What it can’t give you.** It was one person and material without meaning. Sentences such as “we forget 70% in a day” turn one result into a law. Your curve depends on what you learn, how well you learned it, and how you use it.",
-     "**Seen isn’t stored.** In a study from 1979, adults in the United States drew a very familiar coin badly. Probably they had never taken in the details. In a study from 1993, one minute of looking on purpose at an unfamiliar coin led to better memory than years of seeing a familiar one.",
+     "**Seeing isn’t remembering.** In a study from 1979, adults in the United States drew a very familiar coin badly. Probably they had never taken in the details. In a study from 1993, one minute of looking on purpose at an unfamiliar coin led to better memory than years of seeing a familiar one.",
      "If a change in your memory worries you, talk to a health professional."
     ]
    },

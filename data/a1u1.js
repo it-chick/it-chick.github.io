@@ -232,7 +232,7 @@ ICA.addUnit({
     {h:"Perception and metaperception", body:[
       "[[comm-perception|Perception]] is how you make sense of what you see and hear. Two people at the same meeting can perceive it very differently, because each notices different things and fills the gaps from their own experience.",
       "[[metaperception|Metaperception]] is your idea of **how the other person sees you**. It shapes talk more than people expect. If Tomás thinks Priya sees him as slow, he may avoid asking questions, so he never asks what “soon” means.",
-      {tip:"When a conversation goes oddly, ask yourself two questions. What did they perceive? And what do I think they think of me? Either answer may be wrong, so check it gently."},
+      {tip:"When a conversation feels strange, ask yourself two questions. What did they perceive? And what do I think they think of me? Either answer may be wrong, so check it gently."},
       {h:"Your turn 1"},
       "Read each line from a conversation. In your notes, write **L** if the speaker treats talk as one-way (linear), or **T** if the speaker treats it as two-way (transactional).",
       {ol:[
@@ -267,7 +267,7 @@ ICA.addUnit({
       "**Answers to Your turn 2** (models; yours will be different):",
       {ol:[
         "“Can you come in at 8:30 tomorrow, half an hour early? Does that work for you?”",
-        "“Could you bring drinks for six people and some cups? Let me know what you can bring, so we don’t double up.”",
+        "“Could you bring drinks for six people and some cups? Let me know what you can bring, so we don’t bring the same things twice.”",
         "“The landlord says the repair will be done by Friday afternoon. I’ll check with him on Thursday and tell you.”"
       ]},
       "Each rewrite turns a vague word into a number, a time or a list, and adds a way for the other person to respond."
@@ -487,7 +487,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Every message has an address", body:[
-      {lead:"A letter needs an address. So does a message. If you don’t know who it is for, it is hard to make it land."},
+      {lead:"A letter needs an address. So does a message. If you don’t know who it is for, it is hard to reach them."},
       "[[audience-analysis|Audience analysis]] means thinking about your listeners before and while you speak. Public speakers do it on purpose. Most of us also do it without thinking: you speak one way to a child and another way to your boss.",
       "The goal is not to tell people what they want to hear. It is to tell them the truth in a way **they** can take in. That is a form of respect.",
       {ex:"Fatima, a bus driver, explains a delay three times on one morning.\n\nTo passengers over the speaker: “Sorry, everyone. There’s a road closure ahead, so we’ll take a detour. We’ll be about ten minutes late. Your stops stay the same.”\n\nTo her supervisor by radio: “Route 12, Main Street closed at Fifth. Taking Elm. Estimated ten minutes behind.”\n\nTo a worried child at the front: “The road is closed for a little while, so we’re going a different way. You’ll still get to school, just a bit later.”", label:"Example: one delay, three audiences"},
@@ -559,7 +559,7 @@ ICA.addUnit({
       "Each version takes about 30 seconds, and the facts are the same in both. The child’s version starts from something she can picture and uses short words and a comparison. The adult version skips the picture, uses a few science words (“condenses”, “water vapor”) and adds detail an adult can use."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Preparing the content first and thinking about the audience last","Think about who is listening first. It shapes everything else."],["“Simple” meaning wrong or incomplete","Keep the facts true. Change the words and examples."],["Talking down to experts or over the heads of beginners","Ask what they know, then pitch it there."],["Treating a group fact as a fact about each person","Prepare for the group, then respond to the people in front of you."]]}
+      {table:[["Mistake","Better"],["Preparing the content first and thinking about the audience last","Think about who is listening first. It shapes everything else."],["“Simple” meaning wrong or incomplete","Keep the facts true. Change the words and examples."],["Making it too basic for experts or too hard for beginners","Ask what they know, then speak at that level."],["Treating a group fact as a fact about each person","Prepare for the group, then respond to the people in front of you."]]}
     ]},
     {h:"Key words", body:[
       {terms:["audience-analysis","comm-context"]}
@@ -914,7 +914,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Three layers in every spoken message", body:[
-      {lead:"When you speak, you send at least three streams at once."},
+      {lead:"When you speak, you send at least three kinds of signals at once."},
       {list:[
         "**Verbal:** the words themselves, and the grammar that joins them.",
         "**Voice:** how the words sound, such as pitch, speed, volume, pauses, sighs and laughter. Researchers call this [[paralanguage|paralanguage]].",
@@ -937,7 +937,7 @@ ICA.addUnit({
     ]},
     {h:"Your turn 1", body:[
       "Read the scene. In your notes, write which function (repeating, complementing, accenting, substituting, regulating or contradicting) each numbered signal shows.",
-      {ex:"Arjun is leading a team meeting. (1) He says, “We have three options,” and holds up three fingers. (2) Min-jun starts to speak while Arjun is still talking; Arjun raises his palm slightly and Min-jun waits. (3) Arjun says, “This deadline is **not** going to move,” leaning hard on the word “not”. (4) A colleague asks if everyone agrees, and Min-jun nods without speaking. (5) Arjun says, “I’m totally relaxed about it,” while tapping his pen fast and frowning.", label:"Your turn 1: a team meeting"},
+      {ex:"Arjun is leading a team meeting. (1) He says, “We have three options,” and holds up three fingers. (2) Min-jun starts to speak while Arjun is still talking; Arjun raises his palm slightly and Min-jun waits. (3) Arjun says, “This deadline is **not** going to move,” putting strong stress on the word “not”. (4) A colleague asks if everyone agrees, and Min-jun nods without speaking. (5) Arjun says, “I’m totally relaxed about it,” while tapping his pen fast and frowning.", label:"Your turn 1: a team meeting"},
       "The answers are at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
@@ -953,7 +953,7 @@ ICA.addUnit({
         "“I’m really excited to be here,” read from a page in a monotone.",
         "“Take your time,” said with a sigh."
       ]},
-      "Two fixes help. **Align** the voice with the words: if you say you’re excited, let your pitch rise and your pace lift a little. Or **name the gap**: “Sorry, I sound flat. I’m tired, but I really am glad you asked.” Naming it is honest and often clears the confusion.",
+      "Two fixes help. **Align** the voice with the words: if you say you’re excited, let your pitch rise and speak a little faster. Or **name the gap**: “Sorry, I sound flat. I’m tired, but I really am glad you asked.” Naming it is honest and often clears the confusion.",
       {warn:"Reading people is not lie detection. In 2006 Charles Bond and Bella DePaulo combined the results of 206 research reports, with more than 24,000 people judging truths and lies. On average, people judged correctly about 54% of the time, where pure guessing gives 50%. A frown can mean worry, confusion or a headache. Treat signals as a reason to ask, not as proof."},
       {h:"Your turn 2"},
       "For each line, write in your notes what the listener will probably believe, and one way to fix the clash.",
@@ -1216,7 +1216,7 @@ ICA.addUnit({
    learn:[
     {h:"Why ethics belongs in a speaking course", body:[
       {lead:"Speaking well gives you power: to persuade, to comfort, to lead. Ethics is about using that power fairly."},
-      "[[communication-ethics|Communication ethics]] asks what is right and wrong in how we speak to and about others. In 1999 the National Communication Association (NCA), a US body of communication teachers and researchers, adopted a **Credo for Ethical Communication**. It reaffirmed it, with edits, in 2024. The Credo asks for truthfulness, accuracy and honesty. It also asks speakers to respect other communicators, to support a good climate for talk and to accept responsibility for the effects of what they say.",
+      "[[communication-ethics|Communication ethics]] asks what is right and wrong in how we speak to and about others. In 1999 the National Communication Association (NCA), a US body of communication teachers and researchers, adopted a **Credo for Ethical Communication**. It reaffirmed it, with edits, in 2024. The Credo asks for truthfulness, accuracy and honesty. It also asks speakers to respect other communicators, to help create a good atmosphere for talking and to accept responsibility for the effects of what they say.",
       "This lesson groups them into three questions you can ask before any important conversation:",
       {list:[
         "**Honesty:** Will my listener end up with an accurate picture?",
@@ -1247,10 +1247,10 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       "**Answers to Your turn 1.** There are six problems:",
       {ol:[
-        "“Readers love it… some really nice emails” is an **honesty** problem. It cherry-picks 3 positive emails and hides 15 complaints.",
+        "“Readers love it… some really nice emails” is an **honesty** problem. It picks out only the 3 positive emails and hides 15 complaints.",
         "“Opening rates are basically fine” is an **honesty** problem. The vague phrase hides a fall from 40% to 25%.",
         "“The design team’s fault” is a **responsibility** problem. Marco blames others for his own late text.",
-        "“As usual; you know how slow they are” is a **respect** problem. It puts down colleagues who aren’t there.",
+        "“As usual; you know how slow they are” is a **respect** problem. It insults colleagues who aren’t there.",
         "“I came up with the idea” is a **responsibility** problem. Marco takes credit for Farah’s idea.",
         "“Should double our readers” is an **honesty** problem. It shows false certainty: a hope presented as a fact."
       ]}
@@ -1259,7 +1259,7 @@ ICA.addUnit({
       "Responsible speakers stand behind their words. Three habits matter most in everyday life:",
       {list:[
         "**Credit others out loud.** If an idea, number or quote isn’t yours, say where it came from. Using someone’s ideas as your own is [[plagiarism-term|plagiarism]] in speech as well as in writing.",
-        "**Own your part.** “I sent the text late, so the issue was delayed” is stronger than blaming. It also makes the fix easier.",
+        "**Admit your part.** “I sent the text late, so the issue was delayed” is stronger than blaming. It also makes the fix easier.",
         "**Protect other people’s private information.** Don’t share someone’s health, money, family or personal details without their permission, even in a friendly story."
       ]},
       {ex:"Without credit: “Seventy percent of our customers prefer evening deliveries.”\n\nWith credit: “According to our customer survey in October, which 300 people answered, about 70% prefer evening deliveries.”\n\nCrediting a colleague: “Farah suggested this in last week’s meeting, and I think it’s a strong idea.”", label:"Example: crediting sources out loud"},
@@ -1290,7 +1290,7 @@ ICA.addUnit({
     {h:"Check Your turn 3", body:[
       "**Answer to Your turn 3** (a model; yours will be different):",
       {ex:"“I need to give you an update on the spring fair. The venue booking is two weeks late, and we don’t have a hall yet. That’s on me: the city changed its booking form in January, I didn’t check it, and our first request was rejected. I only found out last Friday. Zainab from the parents’ group has already found two other venues, both free on the same date and both a little cheaper. I’ll visit them on Wednesday and confirm one by Thursday. I’ll send everyone the details by Thursday evening.”", label:"Model honest update"},
-      "It takes about 45 seconds. It is honest: it says the booking is two weeks late and gives the real reason. It is respectful, because it blames no one. It is responsible, because the speaker owns the mistake, credits Zainab and gives a plan with a time. And it is still short."
+      "It takes about 45 seconds. It is honest: it says the booking is two weeks late and gives the real reason. It is respectful, because it blames no one. It is responsible, because the speaker admits the mistake, credits Zainab and gives a plan with a time. And it is still short."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["“Every sentence was true, so I was honest.”","Check the whole picture the listener takes away."],["Hiding bad news until it can’t be hidden","Tell it early, with a plan."],["Presenting others’ ideas or numbers as your own","Credit them out loud: who, what, when."],["Making a source sound more certain than it is","Keep the source’s own level of certainty: “can”, “may”, “about”."]]}
@@ -1333,15 +1333,15 @@ ICA.addUnit({
       {t:"The speaker should use more technical words to sound expert", why:"The speaker’s words aren’t too simple. They sound too certain."}]},
     {id:"a1u1-l9-x8", after:8, type:"order", q:"Put the parts of an honest problem update in a sensible order.", items:[
       {t:"State the problem plainly: “The booking is two weeks late.”", why:"Start with the problem itself, so you don’t hide anything important."},
-      {t:"Give the real reason and own your part: “I didn’t check the new form.”", why:"Then explain what happened. Take responsibility, and don’t blame others."},
+      {t:"Give the real reason and admit your part: “I didn’t check the new form.”", why:"Then explain what happened. Take responsibility, and don’t blame others."},
       {t:"Credit help: “Zainab found two other venues.”", why:"Next, thank the people who helped."},
       {t:"Give the next step and a time: “I’ll confirm by Thursday.”", why:"At the end, say what you’ll do and by when."}]}
    ],
    apply:{intro:"Use the three questions before one real conversation this week. You can come back later to finish your notes. Don’t write other people’s names or private details.", tasks:[
      {t:"Check one message for honesty, respect and responsibility", how:[
        "Choose something you will say soon: an update, a recommendation, a story about other people, a review.",
-       "Before you say it, ask the three questions. Will my listener get an accurate picture? Am I treating everyone with dignity? Am I crediting others and owning my part?",
-       "Change one thing because of your answers: add a missing fact, credit a source, remove a put-down or a private detail."],
+       "Before you say it, ask the three questions. Will my listener get an accurate picture? Am I treating everyone with dignity? Am I crediting others and admitting my part?",
+       "Change one thing because of your answers: add a missing fact, credit a source, remove an insult or a private detail."],
       write:"What I planned to say… · What I changed and why… · How it went…"},
      {t:"Reflect", how:[
        "Would my listener feel misled if they learned everything?",
@@ -1380,7 +1380,7 @@ ICA.addUnit({
     ]},
     {h:"Fillers: keep, cut or pause?", body:[
       "**Fillers** are sounds and words that fill a gap while you think: um, uh, like, you know, so, basically, kind of. Every fluent speaker uses some. In a 2002 study, the psychologists Herbert Clark and Jean Fox Tree argued that “uh” and “um” are real words with a job. They tell the listener that a delay is coming: usually a short one after “uh” and a longer one after “um”.",
-      "So the goal is not zero fillers. It is **fewer, and in the right places**. Too many fillers can make listeners lose the thread or think you are unsure. A silent pause usually does the same job more calmly.",
+      "So the goal is not zero fillers. It is **fewer, and in the right places**. With too many fillers, listeners may find it hard to follow you, or they may think you are unsure. A silent pause usually does the same job more calmly.",
       {table:[["Keep","Cut or replace with a pause"],["An occasional “um” while you search for a word","Fillers at the start of almost every sentence"],["“So,” to start a new part","“Like” or “you know” in the middle of key facts"],["“Well,” before a careful answer","A filler right before your main point, which weakens it"]]},
       {h:"Your turn 1"},
       "Imagine that Daniel opens his self-introduction like this. In your notes, (a) count the fillers, (b) mark the two that do the most damage, and (c) rewrite the opening with pauses (…) in their place.",
@@ -1395,7 +1395,7 @@ ICA.addUnit({
     ]},
     {h:"The unit as a checklist", body:[
       "Every lesson in this unit gives you one question to ask about a talk. Together they make a checklist you can use for any short speech, toast, update or introduction:",
-      {table:[["Lesson","Question"],["1 Parts and noise","Will the main point survive noise? Did I repeat the key detail?"],["2 Shared meaning","Did I use exact words, and check?"],["3 Purpose","What should listeners know, feel or do?"],["4 Audience","Is it pitched for these listeners?"],["5 Channel","Does it suit the channel?"],["6 Register","Is the level of formality right?"],["7 Voice and words","Does my voice match my words?"],["8 Across cultures","Is it clear to listeners from many backgrounds?"],["9 Ethics","Is it honest, respectful and responsible?"]]},
+      {table:[["Lesson","Question"],["1 Parts and noise","Will the main point survive noise? Did I repeat the key detail?"],["2 Shared meaning","Did I use exact words, and check?"],["3 Purpose","What should listeners know, feel or do?"],["4 Audience","Is it at the right level for these listeners?"],["5 Channel","Does it suit the channel?"],["6 Register","Is the level of formality right?"],["7 Voice and words","Does my voice match my words?"],["8 Across cultures","Is it clear to listeners from many backgrounds?"],["9 Ethics","Is it honest, respectful and responsible?"]]},
       "You don’t need all nine every time. For a self-introduction, purpose, audience, register and voice usually matter most."
     ]},
     {h:"Your turn 2: review a model", body:[
@@ -1463,7 +1463,7 @@ ICA.addUnit({
     {id:"a1u1-l10-x4", after:3, type:"spot", q:"Tap the fillers that do the most damage: the ones inside key facts. Leave the harmless ones.", ask:"does the most damage", parts:[{t:"“So,",flag:false,why:"It’s normal to start a new part with “so”, and it does no harm."}," the meeting is on ",{t:"like, Thursday",flag:true,why:"The day is a key fact. With a filler in front of it, listeners can easily miss it or doubt it."}," at ",{t:"um, room, kind of, 14",flag:true,why:"The room number is the most important detail, and the fillers make it hard to hear."},". ",{t:"Well,",flag:false,why:"“Well” is a natural way to start the next sentence."}," bring your laptop.”"]},
     {id:"a1u1-l10-x5", after:4, type:"match", q:"Match each checklist question to the lesson it comes from.", pairs:[
       ["What should listeners know, feel or do?","Purpose","Lesson 3 is about the four purposes: inform, persuade, connect and entertain."],
-      ["Is it pitched for these listeners?","Audience","In Lesson 4, you ask who the listeners are, what they know and how they feel."],
+      ["Is it at the right level for these listeners?","Audience","In Lesson 4, you ask who the listeners are, what they know and how they feel."],
       ["Is the level of formality right?","Register","Lesson 6 is about the scale from casual to formal."],
       ["Does my voice match my words?","Voice and words","In Lesson 7, you learn how to avoid mixed messages."],
       ["Is it honest, respectful and responsible?","Ethics","Lesson 9 is about honesty, respect and responsibility."]]},
@@ -1608,7 +1608,7 @@ ICA.addUnit({
       "Audience analysis continues while you speak: puzzled faces call for an example, and nods mean you can move on."
      ],
      pro:[
-      "Public speaking textbooks traditionally list three general purposes: to inform, persuade and entertain. Ceremonial speaking (toasts, tributes) is often treated as a separate kind. Adding **connect** makes room for the large share of everyday talk whose main work is relational.",
+      "Public speaking textbooks traditionally list three general purposes: to inform, persuade and entertain. Ceremonial speaking (toasts, tributes) is often treated as a separate kind. Adding **connect** makes room for the large share of everyday talk whose main job is to build relationships.",
       "Group information (age, job, language background) can help preparation, but it is a probability, not a description of a person. Use it to make small, checkable adjustments, such as avoiding idioms or showing each step, and stay ready to be wrong. Claims about what a whole group can do or feel are stereotypes, which are often false and sometimes insulting.",
       "A good practical test of a purpose statement: after the talk, could you find out whether you reached it? If not, make it more specific."
      ]
@@ -1675,7 +1675,7 @@ ICA.addUnit({
       {key:"Treat a cultural pattern as a question to check, not a label for a person."}
      ],
      builder:[
-      "Brian Spitzberg describes competence as interacting well with others, which includes being effective and appropriate. In 1984 Spitzberg and William Cupach described three parts: **motivation**, **knowledge** and **skill**. A failure in any one can derail a conversation.",
+      "Brian Spitzberg describes competence as interacting well with others, which includes being effective and appropriate. In 1984 Spitzberg and William Cupach described three parts: **motivation**, **knowledge** and **skill**. A failure in any one can make a conversation fail.",
       "In 1976 the anthropologist Edward T. Hall described more **high-context** styles (meaning carried by the situation and relationship) and more **low-context** styles (meaning carried by explicit words). The idea is widely taught. Peter Cardon’s 2008 review of 224 articles found little solid evidence for the model, including for ranking whole countries this way.",
       "Some practical habits help: say numbers twice, avoid sarcasm and jokes that depend on word play, paraphrase agreements, and offer more than one way to raise concerns."
      ],
@@ -1690,7 +1690,7 @@ ICA.addUnit({
     sources:[{t:"Communication competence (University of Kentucky communication theory notes)", url:"https://www.uky.edu/~drlane/capstone/commcomp.htm"},{t:"Communication in Practice (University of Minnesota Libraries Publishing)", url:"https://open.lib.umn.edu/commpractice/"}],
     checked:"2026-12"},
    {id:"ethical-communication", title:"Ethical communication", aka:["communication ethics","NCA Credo","honesty in speech","oral citation","misleading speech"], tags:["communication","ethics","speaking"],
-    summary:"Speaking with honesty, respect and responsibility: the whole picture accurate, every person treated with dignity, and sources and consequences owned.",
+    summary:"Speaking with honesty, respect and responsibility: the whole picture accurate, every person treated with dignity, and sources credited and consequences accepted.",
     levels:{
      starter:[
       "Ethical speaking asks three questions:",
@@ -1831,7 +1831,7 @@ ICA.addUnit({
      {t:"Instruct, because giving instructions differs from informing", why:"When you give instructions, you’re informing people."},
      {t:"Impress, because speakers want to look good", why:"With this purpose, speakers think about their own image. The lesson warns against that."}]},
    {id:"a1u1-q18", lesson:"a1u1-l3", level:2, q:"A welcome speech both informs (the new person’s role) and connects (we’re glad you’re here). What should the speaker do?", options:[
-     {t:"Choose a lead purpose; let the other support it", ok:true, why:"It’s normal to have more than one purpose. Choose the one that listeners should remember most."},
+     {t:"Choose a main purpose; let the other support it", ok:true, why:"It’s normal to have more than one purpose. Choose the one that listeners should remember most."},
      {t:"Give two separate speeches", why:"Real messages often have mixed purposes, so you don’t need two speeches. Choose one purpose to lead."},
      {t:"Remove the information so the speech is purely friendly", why:"The information about the role can help the new person feel welcome."},
      {t:"Hide the purposes so it sounds natural", why:"People trust you more when your purposes are clear."}]},
@@ -1893,7 +1893,7 @@ ICA.addUnit({
      {t:"Leave a voice message so he has time to think", why:"If he only gets a voice message, he can’t ask any questions."},
      {t:"Mention it briefly in a team meeting", why:"Ines shouldn’t give bad personal news in front of the whole team."}]},
    {id:"a1u1-q30", lesson:"a1u1-l5", level:2, q:"On a phone call, why does the lesson suggest pausing more than face to face?", options:[
-     {t:"Without your face, pauses help them follow and reply", ok:true, why:"On the phone, people can’t see your face. A pause shows them that an idea is finished and that they can speak."},
+     {t:"They can’t see your face, so pauses help them follow and reply", ok:true, why:"On the phone, people can’t see your face. A pause shows them that an idea is finished and that they can speak."},
      {t:"Phone lines carry speech more slowly than real conversation", why:"A phone line isn’t slower. But you can’t see each other on the phone."},
      {t:"Pauses save phone credit", why:"You pause so that people can follow you, not to save money."},
      {t:"Phone calls are always formal", why:"A phone call can be casual too. It depends on the relationship."}]},

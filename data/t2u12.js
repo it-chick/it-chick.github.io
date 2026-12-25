@@ -887,7 +887,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      body:[
       {table:[
         ["Mistake", "Better"],
-        ["Saving age, total or “overdue”", "Save the date or the parts, and work out the rest"],
+        ["Saving age, total or “overdue”", "Save the date or the separate numbers, and work out the rest"],
         ["`new Date(2026, 12, 24)` for December", "`new Date(2026, 11, 24)`. Months count from 0"],
         ["Dates as `24/12/2026`", "`2026-12-24`, which sorts in the right order"],
         ["One long text for everything: `\"Ladder, Aoi, Saturday\"`", "An object with named parts"]
@@ -1228,7 +1228,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
       {ex:"[{\"name\":\"Drill\",\"borrower\":\"\",\"due\":\"\"}]\nstring\nDrill", label:"Console output", mono:true},
       "`typeof` tells you what kind of value something is. The second line shows that it is text now, a string. The last line shows that `JSON.parse` made a real list again."
      ]},
-    {h:"Try, and catch what falls", 
+    {h:"Try, and catch the errors", 
      body:[
       "Saving can fail. The drawer can be full. Some people block storage in their browser settings. Then `setItem` stops with an error, and the rest of the function doesn’t run.",
       "**[[app-try-catch|`try` and `catch`]]** are made for this. JavaScript tries the first block. If something in it stops with an error, it jumps to the second block and goes on from there.",
@@ -1298,7 +1298,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      ]},
     {h:"When the drawer is emptied", 
      body:[
-      "`localStorage` is good for a small app, but it promises little. The list disappears when:",
+      "`localStorage` is good for a small app, but it doesn’t guarantee much. The list disappears when:",
       {table:[
         ["What happens", "What helps"],
         ["Someone deletes the browser’s data", "A backup file"],
@@ -2136,7 +2136,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"Check Your turn 1", 
      body:[
       {ex:"Hi! I made the packing list that we talked about: https://your-username.github.io/packing-list/\nIt shows what is still missing, and it works on the plane too. The list stays on your phone, so please download a backup sometimes. After your next trip, could you tell me what you were still looking for?", label:"Example: a message to the first user"},
-      "The limit is honest: the list is only on one phone. And the question asks about a real moment, not “Do you like it?”. You will get a story, and stories make good plans.",
+      "The limit is honest: the list is only on one phone. And the question asks about a real moment, not “Do you like it?”. You will get a story, and stories help you make good plans.",
       "Is your message longer? Look for sentences about how hard you worked. They are true, but your reader needs the address."
      ]},
     {h:"Version 2 starts with a list", 
@@ -2173,7 +2173,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {h:"What you can do, and what comes next", 
      body:[
       {fig:"<svg viewBox=\"0 0 340 330\"><defs><marker id=\"u12p1\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-lup\" x=\"95\" y=\"8\" width=\"150\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\">Listen</text><text class=\"s\" x=\"170\" y=\"47\" text-anchor=\"middle\">to one person</text><rect class=\"d-gold\" x=\"182\" y=\"100\" width=\"150\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"257\" y=\"122\" text-anchor=\"middle\">Choose one thing</text><text class=\"s\" x=\"257\" y=\"139\" text-anchor=\"middle\">the others wait</text><rect class=\"d-gold\" x=\"182\" y=\"192\" width=\"150\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"257\" y=\"214\" text-anchor=\"middle\">Build and test</text><text class=\"s\" x=\"257\" y=\"231\" text-anchor=\"middle\">start to finish</text><rect class=\"d-sage\" x=\"95\" y=\"272\" width=\"150\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"294\" text-anchor=\"middle\">Publish</text><text class=\"s\" x=\"170\" y=\"311\" text-anchor=\"middle\">say what is new</text><rect class=\"d-rose\" x=\"8\" y=\"146\" width=\"150\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"83\" y=\"168\" text-anchor=\"middle\">Watch</text><text class=\"s\" x=\"83\" y=\"185\" text-anchor=\"middle\">and say nothing</text><path class=\"d-ink\" d=\"M220 60L250 96\" stroke-width=\"2\" marker-end=\"url(#u12p1)\"/><path class=\"d-ink\" d=\"M257 152L257 188\" stroke-width=\"2\" marker-end=\"url(#u12p1)\"/><path class=\"d-ink\" d=\"M250 244L222 270\" stroke-width=\"2\" marker-end=\"url(#u12p1)\"/><path class=\"d-ink\" d=\"M118 270L90 200\" stroke-width=\"2\" marker-end=\"url(#u12p1)\"/><path class=\"d-ink\" d=\"M90 144L118 62\" stroke-width=\"2\" marker-end=\"url(#u12p1)\"/></svg>", 
-       alt:"A circle of five steps: listen to one person in one moment; choose one thing, the others wait; build and test from start to finish; publish and say what is new; watch and say nothing; then listen again.", cap:"Every version goes around once."},
+       alt:"A circle of five steps: listen to one person in one moment; choose one thing, the others wait; build and test from start to finish; publish and say what is new; watch and say nothing; then listen again.", cap:"Every version goes around the circle once."},
       "If you finished **your own** app, you have planned, built, tested and published a small app. That is a real skill, and you may say so. Be exact when you do:",
       {table:[
         ["Fair to say", "Too much"],
@@ -2181,7 +2181,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
         ["I tested it with one person, and on the devices that I name", "It works for everyone, on every device"],
         ["The tool library is a guided project, and the packing list is my own", "I wrote every line without help"]
        ]},
-      "The skill also has edges. The right side of this table is not for you alone.",
+      "This skill also has limits. Don’t build the things on the right side of this table alone.",
       {table:[
         ["You can build this now", "Get help first"],
         ["Lists, logs, trackers and calculators for one person", "Accounts and passwords"],
@@ -2868,7 +2868,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
      {h:"Limits of caches"},
      "The Cache API belongs to the same origin and the same storage limits as other site data. If a browser removes the data of a site, the copies go too. The app then needs a connection once to fill the box again.",
      {h:"When things go wrong"},
-     "A broken service worker can keep people on an old version. To repair it, publish a new `sw.js` at the same address. Don’t delete the file and hope: a worker that is already installed can stay for a while. In your own browser, you can unregister it in the developer tools, or delete the site’s data. Make a backup of your list first."
+     "A broken service worker can keep people on an old version. To repair it, publish a new `sw.js` at the same address. Don’t delete the file and hope that it helps: a worker that is already installed can stay for a while. In your own browser, you can unregister it in the developer tools, or delete the site’s data. Make a backup of your list first."
     ]}, 
    related:["app-browser-storage", "cookies-cache", "https-certificates", "github-pages"], 
    sources:[
@@ -2908,7 +2908,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
        "`tools` is the only place where the data is kept while the page is open.",
        "Typed text reaches the page only through `textContent` and `new Option`, so it is never read as HTML.",
        "The return button uses the tool itself, not its position. The order on the screen is different from the order in `tools`.",
-       "If saving fails, the page still shows the change, and the message says that it wasn’t saved. Coming back to the page then reads the last list that **was** saved."
+       "If saving fails, the page still shows the change, and the message says that it wasn’t saved. When you come back to the page, the app reads the last list that **was** saved."
       ]},
      {h:"Known limits"},
      "It is made for one person and one device. Two visible windows don’t talk to each other. A tool can be lent only as a whole: two drills need two names. And nobody is told when a tool is late, except the person who opens the app."

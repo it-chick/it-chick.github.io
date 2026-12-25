@@ -1229,12 +1229,12 @@ ICA.addUnit({
         {
           h:"～[最中]{さいちゅう}だ, and where 最中 fits",
           body:[
-            "At the end of a sentence, ～[最中]{さいちゅう}だ (～[最中]{さいちゅう}です) says that you are in the thick of something right now, as in the last example.",
+            "At the end of a sentence, ～[最中]{さいちゅう}だ (～[最中]{さいちゅう}です) says that you are in the busiest part of something right now, as in the last example.",
             "[最中]{さいちゅう} is for an **activity** with a busy peak: a meeting, a meal, a shower, a game. It doesn’t suit long states: for “while I was living in Tokyo”, say 東京に住んでいた[間]{あいだ}に or 住んでいたとき, not ✗ 住んでいる[最中]{さいちゅう}に.",
-            {h:"Near neighbors"},
+            {h:"Similar patterns"},
             {
               list:[
-                "**～ているところ** (Unit 9, Lesson 4, {{tokoro-and-bakari}}) also means “in the middle of doing”, but it is calmer: 今、作っているところです (I’m making it now). ～[最中]{さいちゅう}です stresses that you are right in the thick of it.",
+                "**～ているところ** (Unit 9, Lesson 4, {{tokoro-and-bakari}}) also means “in the middle of doing”, but it is calmer: 今、作っているところです (I’m making it now). ～[最中]{さいちゅう}です stresses that you are right in the busiest part of it.",
                 "**～中** after a noun, as in [会議中]{かいぎちゅう}, 食事中 or 工事中 (under construction), is a simple label you see on signs and doors. [最中]{さいちゅう} is stronger and is used in sentences."
               ]
             }
@@ -1257,7 +1257,7 @@ ICA.addUnit({
           h:"What can follow とたん",
           body:[
             "B is something that **happens**, not something you decide to do. So you can’t use とたん for your own planned action, or for a request: ✗ 家に帰ったとたん、シャワーを[浴]{あ}びた sounds wrong, because showering is your choice. Say 家に帰って、すぐシャワーを[浴]{あ}びた. For a request, use ～たら、すぐ: 着いたら、すぐ電話してください.",
-            {h:"Near neighbors"},
+            {h:"Similar patterns"},
             {
               list:[
                 "**[[conditional-tara|～たら]]** (Unit 6, Lesson 6) can report what you found: ドアを開けたら、ねこがいた (when I opened the door, the cat was there). とたん says that something **moved or changed** at that instant.",
@@ -1311,7 +1311,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 352\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">Where the event falls in time</text><text x=\"12\" y=\"48\">～あいだ: all through</text><rect class=\"d-soft\" x=\"40\" y=\"58\" width=\"260\" height=\"14\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-gold\" x=\"40\" y=\"78\" width=\"260\" height=\"14\" rx=\"4\" stroke-width=\"1.5\"/><text class=\"s\" x=\"170\" y=\"108\" text-anchor=\"middle\">the main action fills the period</text><text x=\"12\" y=\"136\">～あいだに: at one point inside</text><rect class=\"d-soft\" x=\"40\" y=\"146\" width=\"260\" height=\"14\" rx=\"4\" stroke-width=\"1.5\"/><circle class=\"d-rose\" cx=\"150\" cy=\"174\" r=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"198\" text-anchor=\"middle\">one event, somewhere in the period</text><text x=\"12\" y=\"226\">～うちに: before it changes</text><rect class=\"d-sage\" x=\"40\" y=\"236\" width=\"170\" height=\"14\" rx=\"4\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M218 236V252\" stroke-width=\"2.5\"/><text class=\"s\" x=\"258\" y=\"248\" text-anchor=\"middle\">change</text><circle class=\"d-rose\" cx=\"130\" cy=\"264\" r=\"8\" stroke-width=\"2\"/><text x=\"12\" y=\"296\">～たびに: every time</text><circle class=\"d-rose\" cx=\"70\" cy=\"312\" r=\"7\" stroke-width=\"2\"/><circle class=\"d-rose\" cx=\"140\" cy=\"312\" r=\"7\" stroke-width=\"2\"/><circle class=\"d-rose\" cx=\"210\" cy=\"312\" r=\"7\" stroke-width=\"2\"/><circle class=\"d-rose\" cx=\"280\" cy=\"312\" r=\"7\" stroke-width=\"2\"/><text class=\"s\" x=\"170\" y=\"340\" text-anchor=\"middle\">the same result each time it happens</text></svg>",
               alt:"Four timelines. あいだ: a background bar with a second bar of the same length beneath it; the main action fills the period. あいだに: a background bar with one dot under it; one event somewhere in the period. うちに: a shorter bar that ends at a vertical line labeled change, with a dot before the line. たびに: four dots in a row; the same result each time it happens.",
-              cap:"Ask: does the main action fill the period, happen once inside it, beat a change, or repeat?"
+              cap:"Ask: does the main action fill the period, happen once inside it, come before a change, or repeat?"
             }
           ]
         },
@@ -1323,7 +1323,7 @@ ICA.addUnit({
                 ["Pattern", "The main event…", "Example"],
                 ["～[間]{あいだ}", "lasts the whole period", "[授業]{じゅぎょう}の[間]{あいだ}、ずっと[寝]{ね}ていた。"],
                 ["～[間]{あいだ}に", "happens once inside it", "[留守]{るす}の[間]{あいだ}に、[荷物]{にもつ}が[届]{とど}いた。"],
-                ["～うちに", "beats a change, or is a change", "[温]{あたた}かいうちに食べて。"]
+                ["～うちに", "happens before a change, or is a change", "[温]{あたた}かいうちに食べて。"]
               ]
             }
           ]
@@ -1335,7 +1335,7 @@ ICA.addUnit({
               table:[
                 ["Pattern", "The main event…", "Example"],
                 ["～たびに", "repeats each time", "この歌を聞くたびに[泣]{な}く。"],
-                ["～[最中]{さいちゅう}に", "cuts into the peak of an activity", "[試合]{しあい}の[最中]{さいちゅう}に雨が[降]{ふ}り出した。"],
+                ["～[最中]{さいちゅう}に", "interrupts the busiest part of an activity", "[試合]{しあい}の[最中]{さいちゅう}に雨が[降]{ふ}り出した。"],
                 ["～たとたん", "comes at once after A, by surprise", "立ったとたん、めまいがした。"],
                 ["～て以来", "has continued since a turning point", "[卒業]{そつぎょう}して以来、会っていない。"]
               ]
@@ -1611,7 +1611,7 @@ ICA.addUnit({
               ex:"この[部屋]{へや}は[狭]{せま}いかわりに、[家賃]{やちん}が安いです。\nThis room is small, but the rent is cheap to make up for it.\n\nこの仕事は[給料]{きゅうりょう}がいいかわりに、[残業]{ざんぎょう}が多いです。\nThis job pays well, but there’s a lot of overtime.\n\nこの町は[不便]{ふべん}なかわりに、[自然]{しぜん}が[豊]{ゆた}かです。\nThis town is inconvenient, but it has plenty of nature.",
               label:"To make up for it"
             },
-            "が or けど would also join these sentences. かわりに adds the idea of a **trade-off**: one side pays for the other. Don’t confuse it with ～わりに (“for…, considering…”), later in this lesson, which measures a result against what you would expect.",
+            "が or けど would also join these sentences. かわりに adds the idea of a **trade-off**: one side makes up for the other. Don’t confuse it with ～わりに (“for…, considering…”), later in this lesson, which measures a result against what you would expect.",
             {tip:"At the start of a sentence, use その代わり: 「[手伝]{てつだ}うよ。その代わり、今度ごはんをおごってね。」 (I’ll help. In return, buy me dinner next time.)"}
           ]
         },
@@ -1907,7 +1907,7 @@ ICA.addUnit({
             {
               list:[
                 "**[[comparison-yori|～より]]** (Unit 3, Lesson 9) is the basic, everyday way to say “more … than”, and it can come right before the adjective: 姉は私より[背]{せ}が高い.",
-                "**～に[比]{くら}べて** usually opens the sentence and frames what follows. It sounds a little more formal and is common in news, reports and descriptions of change ([増]{ふ}えた, [減]{へ}った, 上がった).",
+                "**～に[比]{くら}べて** usually opens the sentence and sets up what follows. It sounds a little more formal and is common in news, reports and descriptions of change ([増]{ふ}えた, [減]{へ}った, 上がった).",
                 "と[比]{くら}べて means the same as に[比]{くら}べて. ～に[比]{くら}べると and ～と[比]{くら}べると are also common."
               ]
             }
@@ -2030,7 +2030,7 @@ ICA.addUnit({
           h:"All four in a review",
           body:[
             "**Answers to Your turn 3.** 1 お[礼]{れい}くらい言いなさい。 2 カレーくらいなら作れます。 (カレーくらい作れます is also correct, but it sounds more like “of course I can make curry!”.) 3 電話くらいしてください。 くらい replaces を; in 2, なら adds “if it’s just that”.",
-            "Reviews and comparisons of products are a natural home for this lesson’s patterns. Here Toby writes about his new phone:",
+            "Reviews and comparisons of products often use this lesson’s patterns. Here Toby writes about his new phone:",
             {
               ex:"新しいスマホは、前の[機種]{きしゅ}に[比]{くら}べてずいぶん[軽]{かる}くなりました。[画面]{がめん}は前ほど大きくありませんが、その代わり、[片手]{かたて}で使いやすいです。[電池]{でんち}は前と同じくらいもちます。カメラは、[友達]{ともだち}に[自慢]{じまん}したいくらいきれいに[撮]{と}れます。\nMy new phone is much lighter than the previous model. The screen isn’t as big as before, but to make up for it, it’s easy to use with one hand. The battery lasts about as long as before. The camera takes pictures so good I want to show them off to my friends.",
               label:"A short review"
@@ -2353,7 +2353,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 268\"><text x=\"170\" y=\"20\" text-anchor=\"middle\">How much did you understand?</text><text x=\"16\" y=\"50\">ぜんぶ わかった</text><rect class=\"d-sage\" x=\"32\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"60\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"88\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"116\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"144\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"172\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"200\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"228\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"256\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"284\" y=\"60\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><text class=\"s\" x=\"170\" y=\"102\" text-anchor=\"middle\">all of it</text><text x=\"16\" y=\"132\">ぜんぶ わかったわけではない</text><rect class=\"d-sage\" x=\"32\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"60\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"88\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"116\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"144\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"172\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"200\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"228\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"256\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"284\" y=\"142\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><text class=\"s\" x=\"170\" y=\"184\" text-anchor=\"middle\">some, not all (part is denied)</text><text x=\"16\" y=\"214\">ぜんぜん わからなかった</text><rect class=\"d-panel\" x=\"32\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"60\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"88\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"116\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"144\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"172\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"200\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"228\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"256\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><rect class=\"d-panel\" x=\"284\" y=\"224\" width=\"24\" height=\"24\" rx=\"4\" stroke-width=\"1.5\"/><text class=\"s\" x=\"170\" y=\"264\" text-anchor=\"middle\">none of it (all is denied)</text></svg>",
               alt:"Three rows of ten squares. ぜんぶ わかった: all ten filled, all of it. ぜんぶ わかったわけではない: six filled and four empty, some but not all, part is denied. ぜんぜん わからなかった: all ten empty, none of it, all is denied.",
-              cap:"～わけではない with [全部]{ぜんぶ} leaves room for “some”."
+              cap:"～わけではない with [全部]{ぜんぶ} means that “some” is still possible."
             }
           ]
         },
@@ -3366,7 +3366,7 @@ ICA.addUnit({
             },
             "Respectful **お～です** describes the other person’s state: [部長]{ぶちょう}がお待ちです (the manager is waiting for you), お急ぎですか (are you in a hurry?), ポイントカードはお持ちですか (do you have a points card?). Like お～になる, it is a regular pattern: お + ます stem + です.",
             {
-              tip:"You don’t need to produce every form. Start by **recognizing** them, and use a few set phrases well. Respect shows more in a careful です・ます than in a shaky special verb."
+              tip:"You don’t need to produce every form. Start by **recognizing** them, and use a few set phrases well. Respect shows more in a careful です・ます than in a special verb you aren’t sure of."
             }
           ]
         },
@@ -3405,7 +3405,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"Store phrases that bend the rules",
+          h:"Store phrases that aren’t strictly correct",
           body:[
             "You will also hear store phrases such as 「こちら、カレーになります」 for 「カレーでございます」 and 「千円からお[預]{あず}かりします」 for 「千円お[預]{あず}かりします」. They are very common, but many people and guides criticize them as “part-time-job keigo” (バイト[敬語]{けいご}). You don’t need to copy them: ～でございます and 千円お[預]{あず}かりします are always safe."
           ]
@@ -3751,7 +3751,7 @@ ICA.addUnit({
           "Change into the slippers by the door"
         ],
         answer:0,
-        reveal:"**Go in with your shoes on.** まま means “as it is, unchanged”: [靴]{くつ}のまま is “just as you are, in your shoes”. In homes you take your shoes off, so many clinics, offices and restaurants put up this sign to tell you that you don’t need to. This lesson starts with ～まま and its untidy cousin ～っぱなし. Then it adds two more ways to describe how something is done: without something else (～ずに), and just as told (～とおりに)."
+        reveal:"**Go in with your shoes on.** まま means “as it is, unchanged”: [靴]{くつ}のまま is “just as you are, in your shoes”. In homes you take your shoes off, so many clinics, offices and restaurants put up this sign to tell you that you don’t need to. This lesson starts with ～まま and a related pattern for things carelessly left, ～っぱなし. Then it adds two more ways to describe how something is done: without something else (～ずに), and just as told (～とおりに)."
       },
       goals:[
         "Describe a state that carries on with ～まま, and a state carelessly left as it is with ～っぱなし",
@@ -3932,7 +3932,7 @@ ICA.addUnit({
           body:[
             "とおり is often written 通り, the same word as 通り (street). Straight after a noun, without の, it becomes **どおり**: [予定]{よてい}どおり (as planned), 時間どおり (on time).",
             "に is often left out, especially in 思ったとおり and after どおり. At the end of a sentence it becomes とおりだ: そのとおりです (That’s exactly right).",
-            "A near neighbor is ～ように: 前にも言ったように (as I said before) also means “as”. ように points back to something; とおり matches it exactly, step by step. For “so that” ([[you-ni]], Unit 9, Lesson 1), only ように works."
+            "A similar pattern is ～ように: 前にも言ったように (as I said before) also means “as”. ように points back to something; とおり matches it exactly, step by step. For “so that” ([[you-ni]], Unit 9, Lesson 1), only ように works."
           ]
         },
         {
@@ -3947,7 +3947,7 @@ ICA.addUnit({
           h:"After a noun: のとおり or どおり",
           body:[
             "**Answers to Your turn 3.** 1 [予定]{よてい}どおり(に) 2 先生が言ったとおり(に) 3 [地図]{ちず}のとおり(に) or [地図]{ちず}どおり(に). After a noun, add の, or join it straight on as どおり.",
-            "Some どおり words are set phrases that you will see every day: [予定]{よてい}どおり (as planned), 時間どおり (on time) and [期待]{きたい}どおり (as hoped). Emails and notices love them: 工事は[予定]{よてい}どおりに終わりました (The work finished as planned)."
+            "Some どおり words are set phrases that you will see every day: [予定]{よてい}どおり (as planned), 時間どおり (on time) and [期待]{きたい}どおり (as hoped). Emails and notices use them a lot: 工事は[予定]{よてい}どおりに終わりました (The work finished as planned)."
           ]
         },
         {
@@ -4556,7 +4556,7 @@ ICA.addUnit({
               ex:"この町は、[港]{みなと}を中心に[発展]{はってん}してきた。\nThis town grew up around its harbor.\n\nこのアプリは、[若]{わか}い人を中心に人気がある。\nThis app is popular, mainly among young people.\n\n[今日]{きょう}の[授業]{じゅぎょう}では、N3の[文法]{ぶんぽう}を中心に[復習]{ふくしゅう}します。\nIn today’s class, we’ll review, focusing mainly on N3 grammar.",
               label:"～を中心に"
             },
-            "Other things are included too: older people may use the app, and the class may review some kanji. を中心に just tells you where the weight is. You will also see N を中心とした N: 駅を中心とした[地域]{ちいき} (the area around the station).",
+            "Other things are included too: older people may use the app, and the class may review some kanji. を中心に just tells you what the main part is. You will also see N を中心とした N: 駅を中心とした[地域]{ちいき} (the area around the station).",
             "Compare [[ni-tsuite|について]] (Unit 9, Lesson 9): について gives the topic you talk or write about; を中心に gives the main part of something wider."
           ]
         },
@@ -4819,7 +4819,7 @@ ICA.addUnit({
             t:"Review the whole unit",
             how:[
               "Open {{n3-grammar-patterns-2}} and cover the example column. Say or write your own example for each pattern.",
-              "Mark any pattern you hesitate over, and go back to its lesson in three days. Forgetting and relearning is how it sticks.",
+              "Mark any pattern you hesitate over, and go back to its lesson in three days. Forgetting and relearning is how you come to remember it.",
               "Open the Kanji Lab and review the N3 kanji and vocabulary decks a little every day this week."
             ]
           }
@@ -5070,7 +5070,7 @@ ICA.addUnit({
           "**としても and として.** A bare noun + としても is として (“as”, Unit 9) + も: 親としても[心配]{しんぱい}だ (as a parent too, I’m worried). The concessive needs だ: 親だとしても. Look for だ, た or a dictionary form before と.",
           "**さえ and すら.** Written Japanese also uses ～すら and ～ですら, an older equivalent of さえ. ～さえ also has a less common “on top of that” use in narrative: 雨が[降]{ふ}り出し、風さえ[吹]{ふ}いてきた (it began to rain, and the wind even started to blow). Learners mostly need “even” and “as long as”.",
           "**さえ～ば and ～ば～ほど.** Both use ば, but they say different things: [練習]{れんしゅう}さえすれば[上手]{じょうず}になる (practice is all it takes) against [練習]{れんしゅう}すればするほど[上手]{じょうず}になる (the more you practice, the better you get; see [[ba-hodo]]).",
-          "**Tests and textbooks.** Questions on these patterns usually hinge on form (でも after nouns, な before だけでなく, すれば after さえ) or on のに against ても with a future or a request. When a sentence could take more than one, a careful question gives a context that leaves only one."
+          "**Tests and textbooks.** Questions on these patterns usually depend on form (でも after nouns, な before だけでなく, すれば after さえ) or on のに against ても with a future or a request. When a sentence could take more than one, a careful question gives a context that leaves only one."
         ]
       },
       related:["n3-grammar-patterns-2", "conditionals-to-ba-tara-nara", "te-form", "n4-grammar-patterns", "compound-particles", "n3-grammar-patterns-1"],
@@ -5137,7 +5137,7 @@ ICA.addUnit({
           "**Readings.** [間]{あいだ} is read あいだ in these patterns; the same kanji is ま in [間]{ま}に[合]{あ}う and かん in [時間]{じかん} and [一週間]{いっしゅうかん}. [最中]{さいちゅう} is also read さなか in literary style (夏の[最中]{さなか}), and もなか is a wafer sweet.",
           "**～うちに with a negative.** ～ないうちに can’t be replaced by a positive ～うちに with the opposite meaning: ✗ [暗]{くら}くなるうちに is wrong for “before it gets dark”. The negative literally means “while it hasn’t yet…”. Note also ～うちに use (2) can take a dictionary form with repeated actions: 何度も会ううちに[仲良]{なかよ}くなった (we became friends as we kept meeting).",
           "**～[間]{あいだ}に and ～うちに.** With a sleeping child, both are natural: [寝]{ね}ている[間]{あいだ}に just places the action; [寝]{ね}ているうちに adds “before they wake”. With fixed periods such as [授業]{じゅぎょう} or 夏休み, ～[間]{あいだ}に is the normal choice. Notices and formal writing also use noun + 中に and ～[期間中]{きかんちゅう} (during the period): [休業期間中]{きゅうぎょうきかんちゅう}.",
-          "**～[最中]{さいちゅう} and ～ているところ.** Both describe an action in progress. ～[最中]{さいちゅう} stresses being in the thick of it and is typical when something interrupts; ～ているところ (Unit 9) is neutral. Signs and messages use the shorter noun + 中: [会議中]{かいぎちゅう}, 工事中, [準備中]{じゅんびちゅう}.",
+          "**～[最中]{さいちゅう} and ～ているところ.** Both describe an action in progress. ～[最中]{さいちゅう} stresses being at the busiest point and is typical when something interrupts; ～ているところ (Unit 9) is neutral. Signs and messages use the shorter noun + 中: [会議中]{かいぎちゅう}, 工事中, [準備中]{じゅんびちゅう}.",
           "**～たびに and ～ごとに.** ～ごとに means “every”, as in 一時間ごとに (every hour), and is about regular intervals, while ～たびに is about each occurrence of an event."
         ]
       },
@@ -5176,14 +5176,14 @@ ICA.addUnit({
               ["at least, just", "✗", "✓"]
             ]
           },
-          "**～に[比]{くら}べて and ～より.** Both compare. ～より is the everyday “than” and can come right before the adjective; ～に[比]{くら}べて frames the comparison and is a little more formal, common with words of change ([増]{ふ}えた, [減]{へ}った). ～と[比]{くら}べて means the same; verbs take の first (行くのに[比]{くら}べて).",
+          "**～に[比]{くら}べて and ～より.** Both compare. ～より is the everyday “than” and can come right before the adjective; ～に[比]{くら}べて sets up the comparison and is a little more formal, common with words of change ([増]{ふ}えた, [減]{へ}った). ～と[比]{くら}べて means the same; verbs take の first (行くのに[比]{くら}べて).",
           "**Nothing is as … as.** B ほど (くらい) ～ものはない or ～人はいない: 家族ほど大切なものはない.",
           "**くらい for the minimum** marks something small or easy: 自分の[部屋]{へや}くらい自分で[掃除]{そうじ}しなさい; 少しくらい[遅]{おく}れても[大丈夫]{だいじょうぶ}. It can sound dismissive, so it fits advice and complaints.",
           "**くらい or ぐらい?** Both are correct and mean the same in these uses."
         ],
         pro:[
           "**Positive ほど.** ほど can appear in positive sentences, but only for degree (～ほど[疲]{つか}れた) or amount (三十人ほど), not for “as … as”. ✗ 姉は母ほど[背]{せ}が高い is not natural Japanese.",
-          "**ほど in fixed phrases.** それほど～ない (not that…), 思ったほど～ない (not as … as I thought) and ～ほどではない (not to the point of) are very common. [驚]{おどろ}くほど (surprisingly) and 死ぬほど (casual: incredibly) are set intensifiers.",
+          "**ほど in fixed phrases.** それほど～ない (not that…), 思ったほど～ない (not as … as I thought) and ～ほどではない (not to the point of) are very common. [驚]{おどろ}くほど (surprisingly) and 死ぬほど (casual: incredibly) are fixed expressions that add emphasis.",
           "**～ば～ほど** (the more…, the more…) is a separate pattern, taught in Unit 9 ([[ba-hodo]]). Don’t read 安ければ安いほど as a comparison with a standard.",
           "**～に[比]{くら}べて in writing.** Reports and news prefer ～に[比]{くら}べて, ～と[比]{くら}べると and the more formal ～に[比]{ひ}して (often listed at N1). In academic Japanese, a phrase like 前年に[比]{くら}べて[増加]{ぞうか}した is typical; see {{written-vs-spoken-japanese}}.",
           "**くらい after こ・そ・あ・ど.** これくらい, それぐらい and どのくらい (how much, how long) are very common in speech. どのくらいかかりますか (How long does it take?) is the everyday question about time and distance.",
@@ -5242,7 +5242,7 @@ ICA.addUnit({
         pro:[
           "**Scope of negation.** [全部]{ぜんぶ}わからなかった is ambiguous in speech between “I understood none of it” and “I didn’t understand all of it”, depending on stress; [全部]{ぜんぶ}わかったわけではない is unambiguous partial negation, and [全然]{ぜんぜん}わからなかった is unambiguous total negation. This is one reason ～わけではない is so common in careful speech and writing.",
           "**Softening.** Because it denies a conclusion rather than a fact, ～わけではない lets speakers disagree or decline without contradicting anyone directly. With a trailing が or けど (～わけではないんですが…), it often introduces a reason or a gentle refusal.",
-          "**というわけではない.** というわけではない can follow nouns and whole clauses, and it adds a little distance. Noun + なわけではない is also heard in speech.",
+          "**というわけではない.** というわけではない can follow nouns and whole clauses, and it sounds a little more indirect. Noun + なわけではない is also heard in speech.",
           "**ことはない: the other reading.** When the sentence describes someone else and gives no advice, ～ことはない can simply mean “it never happens”: [彼]{かれ}が[遅]{おく}れることはない (he is never late). Advice to the listener is the usual reading in conversation.",
           "**In writing.** Reports prefer ～わけではない and ～とは[限]{かぎ}らない (is not necessarily) for careful claims; see {{hedging-japanese}} in the Academic Japanese track. ～ことはない is mostly conversational."
         ]
@@ -5285,7 +5285,7 @@ ICA.addUnit({
           "**っぽい and らしい.** 子どもっぽい criticizes an adult as childish; 子どもらしい praises a child for being just as a child should be ([[rashii]])."
         ],
         pro:[
-          "**Very casual っぽい.** Among younger speakers, っぽい also follows whole plain clauses as a casual “seems”: 雨、[降]{ふ}るっぽい. This is informal and is avoided in polite speech and writing; ようだ, みたい or らしい ({{appearance-sou-you-rashii}}) cover the same ground in standard Japanese.",
+          "**Very casual っぽい.** Among younger speakers, っぽい also follows whole plain clauses as a casual “seems”: 雨、[降]{ふ}るっぽい. This is informal and is avoided in polite speech and writing; ようだ, みたい or らしい ({{appearance-sou-you-rashii}}) do the same job in standard Japanese.",
           "**Readings and meanings.** [怒]{おこ}りっぽい is read おこりっぽい. 水っぽい means watery; [熱]{ねつ}っぽい can mean feverish or, of a person or speech, passionate. 安っぽい (cheap-looking) is critical, unlike 安い.",
           "**～がち with nouns.** Only a few nouns take がち: 病気がち, [曇]{くも}りがち, [留守]{るす}がち (often away from home), [遠慮]{えんりょ}がち (hesitant). [遠慮]{えんりょ}がちに話す shows that がち can also form an adverb with に.",
           "**[気味]{ぎみ} as a separate word.** [気味]{きみ} alone means feeling or sensation, as in [気味]{きみ}が悪い (creepy) and いい[気味]{きみ}だ (serves them right). As a suffix it is always ぎみ, with the sound change (rendaku).",
@@ -5442,7 +5442,7 @@ ICA.addUnit({
         pro:[
           "**～ものだ** has three main uses. (1) What is natural: 人は[間違]{まちが}えるものだ, often with feeling: 時間がたつのは早いものだ. (2) What one should do, by common sense: 話は[最後]{さいご}まで聞くものだ; negative ～ものではない. (3) With the た-form, fond memories of a past habit: よくこの川で[泳]{およ}いだものだ. Casual: もんだ. Compare ～べきだ (Unit 9), the speaker’s own judgment. Don’t confuse it with the casual excuse ～もん (だって知らなかったんだもん).",
           "**～っけ** checks something you half remember. Casual: ～だっけ, ～だったっけ, ～たっけ, ～んだっけ; polite: ～でしたっけ, ～ましたっけ, ～んでしたっけ. It suits conversation with friends, colleagues and teachers, but not customers or formal settings, where a direct polite question is better (お名前をもう一度[伺]{うかが}ってもよろしいでしょうか). In stories, ～たっけ can also look back with nostalgia.",
-          "**Choosing between near neighbors** is the hard part of N3: ～ても or ～のに, ～[間]{あいだ} or ～[間]{あいだ}に, ほど or くらい, っぽい or [気味]{ぎみ}, まま or っぱなし, わりに or にしては. Each lesson has a comparison table; when real overlap exists, the lessons say so, and good test questions give a context that leaves only one answer.",
+          "**Choosing between similar patterns** is the hard part of N3: ～ても or ～のに, ～[間]{あいだ} or ～[間]{あいだ}に, ほど or くらい, っぽい or [気味]{ぎみ}, まま or っぱなし, わりに or にしては. Each lesson has a comparison table; when real overlap exists, the lessons say so, and good test questions give a context that leaves only one answer.",
           "**What comes next.** N2 grammar (in most published lists) adds more formal and written patterns, many built on the ones here: ～にしても, ～ようとも, ～ものの, ～ものなら, ～に[際]{さい}して. The Academic Japanese track (from {{academic-japanese}}) uses many of them."
         ]
       },

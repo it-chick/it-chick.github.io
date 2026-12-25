@@ -419,7 +419,7 @@ ICA.addUnit({
       "When the surface is dry, it can get hotter. Then proteins and sugars in the food react with each other. They make brown color and many new smells. This is the **[[life-maillard|Maillard reaction]]** (say “my-YAR”), named after Camille Maillard, a French doctor and chemist who described it in 1912.",
       {
        "fig": "<svg viewBox=\"0 0 340 330\"><path class=\"d-ink\" d=\"M60 20 V300\" stroke-width=\"3\"/><circle class=\"d-rose\" cx=\"60\" cy=\"50\" r=\"9\" stroke-width=\"2\"/><circle class=\"d-lup\" cx=\"60\" cy=\"146\" r=\"9\" stroke-width=\"2\"/><circle class=\"d-gold\" cx=\"60\" cy=\"204\" r=\"9\" stroke-width=\"2\"/><circle class=\"d-sage\" cx=\"60\" cy=\"290\" r=\"9\" stroke-width=\"2\"/><path class=\"d-soft\" d=\"M50 146 H330\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><text x=\"82\" y=\"46\" font-weight=\"700\">175 °C (350 °F)</text><text class=\"s\" x=\"82\" y=\"63\">Browning is quick. Oil, a hot dry</text><text class=\"s\" x=\"82\" y=\"79\">pan and an oven can get here.</text><text x=\"82\" y=\"136\" font-weight=\"700\">100 °C (212 °F)</text><text class=\"s\" x=\"82\" y=\"164\">Water boils. Wet food stays here.</text><text x=\"82\" y=\"200\" font-weight=\"700\">70 °C (158 °F)</text><text class=\"s\" x=\"82\" y=\"217\">The middle of the food: most</text><text class=\"s\" x=\"82\" y=\"233\">dangerous germs die with time.</text><text x=\"82\" y=\"286\" font-weight=\"700\">5 °C (41 °F)</text><text class=\"s\" x=\"82\" y=\"303\">A cold fridge</text></svg>",
-       "alt": "A vertical line of temperatures. At the bottom, 5 degrees Celsius is a cold fridge. At 70 degrees, the middle of food gets safe with time. At 100 degrees, water boils, and wet food stays there. At 175 degrees, browning is quick.",
+       "alt": "A vertical line of temperatures. At the bottom, 5 degrees Celsius is a cold fridge. At 70 degrees, the middle of food gets safe with time. At 100 degrees, water boils, and wet food doesn’t get hotter than that. At 175 degrees, browning is quick.",
        "cap": "Four useful temperatures. The dashed line is water’s ceiling."
       },
       "It runs quickly at around 175 °C (350 °F). It can happen at lower heat too, but slowly. That’s why the onions needed four hours. Toast, coffee, bread crust and roasted chocolate all get flavor this way.",
@@ -899,7 +899,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "Your nose is half the cook",
+     "h": "Your nose is doing half the work",
      "body": [
       {
        "lead": "Try the candy test now if you can. A raisin, a slice of apple or a sip of juice works too."
@@ -989,7 +989,7 @@ ICA.addUnit({
      "h": "Acid: open the window",
      "body": [
       "Have you ever had a soup that was salty enough, but still heavy and sleepy? It probably wanted acid. A squeeze of lemon works like opening a window in a warm room.",
-      "Every region has its own bright thing. *Fattoush*, a salad known across the Levant, uses sumac and pomegranate molasses. *Ceviche*, a proud dish of Peru, gets its brightness from lime or lemon. Tamarind, green mango, vinegar and yogurt do the same job in other kitchens.",
+      "Every region has its own way to add brightness. *Fattoush*, a salad known across the Levant, uses sumac and pomegranate molasses. *Ceviche*, a proud dish of Peru, gets its brightness from lime or lemon. Tamarind, green mango, vinegar and yogurt do the same job in other kitchens.",
       "Add acid at the end, because long cooking softens its fresh smell. Half a teaspoon is enough for one bowl. Then taste.",
       {
        "warn": "Lime juice turns raw fish firm and white, so it looks cooked. It isn’t. Food agencies warn that a sour marinade can’t reliably kill germs and parasites. Thorough cooking does. For a first *ceviche* at home, cook the fish or shrimp, chill it, and then add the lime."
@@ -1447,7 +1447,7 @@ ICA.addUnit({
        ],
        "note": "Watch one of them once, with empty hands. Then come back to the photos and go slowly."
       },
-      "Many cooks use the **[[life-pinch-grip|pinch grip]]**. It feels odd for a day, and then it feels like steering.",
+      "Many cooks use the **[[life-pinch-grip|pinch grip]]**. It feels odd for a day, and then it feels like you’re steering the knife.",
       {
        "fig": "<svg viewBox=\"0 0 340 255\"><g class=\"mirror\"><image href=\"../shared/photos/h1/u4-pinch.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"255\"/></g></svg>",
        "alt": "A hand on a chef’s knife. The thumb presses one side of the blade, just in front of the handle. The other three fingers wrap around the handle.",
@@ -1505,7 +1505,7 @@ ICA.addUnit({
        "list": [
         "Your knuckles are the part nearest the blade. Every fingernail is tucked behind them.",
         "Your thumb isn’t sticking out.",
-        "The board, your wrist and your shoulder feel quiet.",
+        "The board, your wrist and your shoulder feel still and relaxed.",
         "You could do it at half the speed. Please do. Speed comes by itself."
        ]
       }
@@ -2010,7 +2010,7 @@ ICA.addUnit({
      "body": [
       {
        "fig": "<svg viewBox=\"0 0 340 330\"><defs><marker id=\"h1u4l4a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"20\" y=\"6\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"27\" text-anchor=\"middle\" font-weight=\"700\">1. Soften</text><text class=\"s\" x=\"170\" y=\"45\" text-anchor=\"middle\">onion and friends in fat, low heat</text><path class=\"d-ink\" d=\"M170 56 V69\" stroke-width=\"2\" marker-end=\"url(#h1u4l4a)\"/><rect class=\"d-gold\" x=\"20\" y=\"71\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"92\" text-anchor=\"middle\" font-weight=\"700\">2. Wake up</text><text class=\"s\" x=\"170\" y=\"110\" text-anchor=\"middle\">spices or paste, half a minute</text><path class=\"d-ink\" d=\"M170 121 V134\" stroke-width=\"2\" marker-end=\"url(#h1u4l4a)\"/><rect class=\"d-lup\" x=\"20\" y=\"136\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"157\" text-anchor=\"middle\" font-weight=\"700\">3. Simmer</text><text class=\"s\" x=\"170\" y=\"175\" text-anchor=\"middle\">slow foods and liquid, small bubbles</text><path class=\"d-ink\" d=\"M170 186 V199\" stroke-width=\"2\" marker-end=\"url(#h1u4l4a)\"/><rect class=\"d-lup\" x=\"20\" y=\"201\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"222\" text-anchor=\"middle\" font-weight=\"700\">4. Add the quick ones</text><text class=\"s\" x=\"170\" y=\"240\" text-anchor=\"middle\">peas, leaves, cooked beans, noodles</text><path class=\"d-ink\" d=\"M170 251 V264\" stroke-width=\"2\" marker-end=\"url(#h1u4l4a)\"/><rect class=\"d-sage\" x=\"20\" y=\"266\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"287\" text-anchor=\"middle\" font-weight=\"700\">5. Finish</text><text class=\"s\" x=\"170\" y=\"305\" text-anchor=\"middle\">taste, then acid, herbs, a little oil</text></svg>",
-       "alt": "Five steps from top to bottom. One, soften onion and friends in fat over low heat. Two, wake up spices or paste for half a minute. Three, simmer slow foods and liquid with small bubbles. Four, add quick foods such as peas, leaves, cooked beans or noodles. Five, finish: taste, then add acid, herbs and a little oil.",
+       "alt": "Five steps from top to bottom. One, soften onion and other aromatics in fat over low heat. Two, wake up spices or paste for half a minute. Three, simmer slow foods and liquid with small bubbles. Four, add quick foods such as peas, leaves, cooked beans or noodles. Five, finish: taste, then add acid, herbs and a little oil.",
        "cap": "The pattern of a soup. What you put into each box is up to you."
       },
       "For about four bowls, start with these amounts:",
@@ -2060,7 +2060,7 @@ ICA.addUnit({
     {
      "h": "Fried rice, and the one rule about rice",
      "body": [
-      "Fried rice is a stir-fry with yesterday’s rice. Cold rice is drier, so the grains stay apart. In Korea it’s *bokkeum-bap*, and there are cousins all over Asia and beyond.",
+      "Fried rice is a stir-fry with yesterday’s rice. Cold rice is drier, so the grains stay apart. In Korea it’s *bokkeum-bap*, and there are similar dishes all over Asia and beyond.",
       {
        "fig": "<svg viewBox=\"0 0 340 205\"><g><image href=\"../shared/photos/h1/u4-friedrice.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"205\"/></g></svg>",
        "alt": "Rice in a black pan with small cubes of carrot, zucchini and pink canned meat.",
@@ -2155,7 +2155,7 @@ ICA.addUnit({
       },
       {
        "list": [
-        "**In a cookbook:** cover the amounts with your hand. You’ll see one of these patterns underneath.",
+        "**In a cookbook:** cover the amounts with your hand. What’s left is one of these patterns.",
         "**At a wedding in Uzbekistan:** *palov*, with rice, meat, spices and vegetables. A saying there goes that guests can leave only after palov has been offered.",
         "**In a food court:** most “build your own” counters are grain bowls."
        ]
@@ -2183,7 +2183,7 @@ ICA.addUnit({
          "Add them in the last few minutes"
         ],
         [
-         "The stir-fry is swimming",
+         "The stir-fry is swimming in liquid",
          "Wet food, or too much of it",
          "Dry it, and cook in two batches"
         ],
@@ -2551,7 +2551,7 @@ ICA.addUnit({
     {
      "h": "Faith, ethics and the table",
      "body": [
-      "Many people cook their beliefs into daily life. The table below shows some common patterns. Families and communities differ, so it gives you a start, and the person gives you the answer.",
+      "For many people, their beliefs shape what they cook and eat every day. The table below shows some common patterns. Families and communities differ, so it gives you a start, and the person gives you the answer.",
       {
        "table": [
         [
@@ -2666,7 +2666,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Did you notice the broth? It’s in two answers out of three as a hidden problem. Sauces and stock cubes are the usual suspects.",
+      "Did you notice the broth? It’s in two answers out of three as a hidden problem. Sauces and stock cubes often cause this problem.",
       "Could one pot serve everybody? Yes: chickpeas and mushrooms browned in oil, vegetable broth, coconut milk and lemon. A dish that everyone can share is often easier than three small ones. You’d still ask about other allergies."
      ]
     },
@@ -2696,7 +2696,7 @@ ICA.addUnit({
          "One spoon for each pot, from start to finish."
         ],
         [
-         "Making a show of a guest’s plate",
+         "Drawing attention to a guest’s plate",
          "Serve it like all the others. Tell your guest privately what’s in it."
         ]
        ]
@@ -2851,7 +2851,7 @@ ICA.addUnit({
      "id": "h1u4-l5-x5",
      "after": 4,
      "type": "number",
-     "q": "A swap for 1 cup of buttermilk is 1 tablespoon (15 ml) of lemon juice, plus milk up to 240 ml. You need **480 ml** of buttermilk. How many milliliters of **milk** do you pour in?",
+     "q": "A swap for 1 cup of buttermilk is 1 tablespoon (15 ml) of lemon juice, plus enough milk to make 240 ml in total. You need **480 ml** of buttermilk. How many milliliters of **milk** do you pour in?",
      "answer": 450,
      "tol": 0,
      "unit": "ml",
@@ -3011,7 +3011,7 @@ ICA.addUnit({
       {
        "lead": "Open your fridge, and look at the small boxes. Somewhere in there is tonight’s dinner. It only needs a new job."
       },
-      "You’re in good company. In Britain, the filling of *shepherd’s pie* was once a way to use up roast meat from Sunday. *Fried rice* loves cold rice. *Gallo pinto*, known in both Costa Rica and Nicaragua, brings rice and beans together in one pan.",
+      "Many cooks have done this before you. In Britain, the filling of *shepherd’s pie* was once a way to use up roast meat from Sunday. *Fried rice* loves cold rice. *Gallo pinto*, known in both Costa Rica and Nicaragua, brings rice and beans together in one pan.",
       "None of these dishes tastes like “old food”. They use a simple trick: they change the **texture**. Soft things get crisp, dry things get juicy, and a new sauce ties it all together.",
       "In this lesson, you’ll follow a full plan first. Then you’ll make one yourself, and at the end you’ll write one for your own kitchen."
      ]
@@ -3266,7 +3266,7 @@ ICA.addUnit({
         ],
         [
          "Planning seven perfect dinners",
-         "Plan two or three. Life will change the rest."
+         "Plan two or three. The other days often don’t go as planned."
         ],
         [
          "Buying first, and then looking in the fridge",
@@ -3391,7 +3391,7 @@ ICA.addUnit({
      ],
      "items": [
       {
-       "t": "Lentils cooked yesterday, and in the fridge after one hour",
+       "t": "Lentils cooked yesterday, and put in the fridge after one hour",
        "b": 0,
        "why": "The lentils were cooled in time, and their 48 hours aren’t over yet."
       },

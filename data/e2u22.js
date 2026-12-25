@@ -103,7 +103,7 @@ ICA.addUnit({
      ]},
     {h:"Two cautions about the families", body:[
       {warn:"Words differ between textbooks. “Liberalism” in IR is a theory of world politics. It is not the same thing as a party called “liberal” in any one country. And “neoliberal” in IR means something different from “neoliberal” economic policy. The lessons point out these traps when they come up."},
-      "The families also disagree about **what kind of knowledge** IR can have. Realism and liberalism mostly aim to explain. Constructivism is in the middle. Many critical approaches doubt that a neutral, outside view of politics is possible at all. In their view, the observer is always standing somewhere."
+      "The families also disagree about **what kind of knowledge** IR can have. Realism and liberalism mostly aim to explain. Constructivism is in the middle. Many critical approaches doubt that a neutral, outside view of politics is possible at all. In their view, the observer is always looking from their own position."
      ]},
     {h:"Theories are not ideologies", body:[
       "One more confusion is common. A theory is not the same as a political ideology. An ideology is a program for action, such as a party’s plan for the country. A theory tries to explain or understand.",
@@ -156,7 +156,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 2 · Two test cases ===================== */
   {id:"e2u22-l6", title:"Two test cases, and using lenses well", minutes:85,
-   hook:{q:"In 1985 British scientists reported a deep hole that opened each spring in the ozone layer over Antarctica. How long did governments take to agree on a treaty to cut the chemicals that caused it?", options:["About two years","About ten years","About twenty-five years","They never agreed one"], answer:0, reveal:"**About two years.** The Montreal Protocol was agreed in September 1987. Today every country in the world is a party to it. In this unit it is the second test case, next to the 1962 missile crisis. One case is about war and fear; the other is about cooperation on a slow, invisible danger. A good lens should have something to say about both."},
+   hook:{q:"In 1985 British scientists reported a deep hole that opened each spring in the ozone layer over Antarctica. How long did governments take to agree on a treaty to cut the chemicals that caused it?", options:["About two years","About ten years","About twenty-five years","They never agreed on one"], answer:0, reveal:"**About two years.** The Montreal Protocol was agreed in September 1987. Today every country in the world is a party to it. In this unit it is the second test case, next to the 1962 missile crisis. One case is about war and fear; the other is about cooperation on a slow, invisible danger. A good lens should have something to say about both."},
    goals:[
      "Outline the 1962 missile crisis and the ozone treaty, the two cases this unit uses",
      "Read a timeline and work out the years between events",
@@ -228,7 +228,7 @@ ICA.addUnit({
         ["7","Constructivism","What did the weapons or chemicals mean?"],
         ["8","English School","Which shared rules held?"],
         ["9","Marxist and feminist","Who gained, who decided, who paid?"],
-        ["10","Postcolonial and poststructural","Whose voice was missing, and which words did the work?"],
+        ["10","Postcolonial and poststructural","Whose voice was missing, and which words made the difference?"],
         ["11","Global IR","Who else shaped the outcome?"]
       ]}
      ]},
@@ -491,7 +491,7 @@ ICA.addUnit({
       "The ending also looks realist. Two great powers, each able to destroy the other, made a bargain. The Soviet missiles left Cuba. The US promised not to invade and, in secret, agreed to remove its missiles from Turkey. Deterrence and hard interests, not trust, produced the deal.",
       "**The ozone treaty.** This is a harder case for realism, but realists still have something to say. The most powerful state, the United States, pushed hard for the treaty. Some scholars point out that the leading US maker of CFCs said in 1988 that it would stop making them. US firms were also developing replacement chemicals. So the deal cost the strongest players relatively little. And no country gained a military edge from it, so relative gains hardly mattered.",
       "**What the lens misses.** In 1962 it misses the mistakes and near-accidents. The spy plane shot down on October 27 was downed by Soviet forces in Cuba without a direct order from Moscow. It also misses Cuba’s own fears and goals. In the ozone case it struggles to explain why almost every government, weak and strong, kept to a treaty for decades with no threat of force behind it.",
-      {key:"Realism’s strength is explaining recurring competition and danger. Its blind spots are change, lasting cooperation, ideas and the view from below."}
+      {key:"Realism’s strength is explaining recurring competition and danger. Its blind spots are change, lasting cooperation, ideas and the point of view of people with little power."}
      ]},
     {h:"Key terms", body:[
       {terms:["security-dilemma","balance-of-power","bandwagoning","defensive-realism","offensive-realism","neoclassical-realism"]}
@@ -770,7 +770,7 @@ ICA.addUnit({
       ["Angell, *The Great Illusion* (1910)","Conquest no longer pays in an interdependent economy","Angell argued that war costs an interdependent economy too much for conquest to pay."],
       ["Keohane and Nye (1977)","Many channels between societies and a small role for force","Keohane and Nye used these features to describe an ideal type that they called complex interdependence."],
       ["Keohane, *After Hegemony* (1984)","Institutions help states cooperate by providing information","Keohane’s point about information is the core of neoliberal institutionalism."],
-      ["Doyle (1983)","Liberal states keep a separate peace with each other","Doyle linked this idea, the democratic peace, to Kant."]
+      ["Doyle (1983)","Liberal states stay at peace with each other","Doyle linked this idea, the democratic peace, to Kant."]
     ]},
     {id:"e2u22-l3-x5", after:3, type:"spot", q:"A blog post on the democratic peace. Tap the claims that overstate or misstate the research.", ask:"overstated or wrong", parts:[
       "The democratic peace is a major finding in IR. ",
@@ -879,7 +879,7 @@ ICA.addUnit({
       {table:[
         ["Critics say","Constructivists reply"],
         ["Ideas are hard to measure","Documents, speeches and interviews can show them"],
-        ["Explanations come after the fact","Careful case studies can test them"],
+        ["Explanations come only after the events","Careful case studies can test them"],
         ["It doesn’t say which ideas will win","It explains change that material theories miss"]
       ]},
       {key:"Constructivism asks what shared ideas make possible. The same weapons, chemicals or borders can mean very different things, and meanings can change."}
@@ -1234,7 +1234,7 @@ ICA.addUnit({
     {h:"Both cases through these lenses", body:[
       "**Answer to Your turn 3.** The pairs are peaceful and violent, modern and backward, soldiers who defend and fighters who terrorize, and order and chaos. They make strong action against “them” seem natural and even necessary, before any evidence about the dispute is given.",
       "**October 1962, postcolonial.** In Cuba the event is the October Crisis, yet the island appears in most accounts mainly as a launch site. Cuba had lived under a US right to intervene (the Platt Amendment, 1901–1934), and the US base at Guantánamo remains. Fidel Castro publicly set out conditions of his own, including the return of Guantánamo. But the final deal was made between Washington and Moscow without Cuba.",
-      "**October 1962, poststructural.** Words did work. Kennedy’s team called its naval action a “quarantine”, not a “blockade”, partly because a blockade is an act of war under international law. One word changed how the act could be read.",
+      "**October 1962, poststructural.** Words mattered here, too. Kennedy’s team called its naval action a “quarantine”, not a “blockade”, partly because a blockade is an act of war under international law. One word changed how the act could be read.",
       "**The ozone treaty.** A postcolonial reader notes that the rich countries that had made most CFCs set the first rules. Poorer countries won extra time and money only by pressing for them. A poststructural reader notes how the image of an “ozone hole” made an invisible thinning of gas easy to picture and urgent to fix.",
       "**What these lenses miss.** They push the nuclear balance and the superpowers’ bargaining into the background. That is where realists say the crisis was decided. And none of them alone explains why the ozone treaty worked so well.",
       {key:"Postcolonial lenses ask what empire left behind and whose voice is missing. Race scholars show how racial hierarchy shaped the world order and the field. Poststructural lenses show how words make some actions seem normal."}
@@ -1562,7 +1562,7 @@ ICA.addUnit({
       {list:[
         "It did not foresee the peaceful end of the Cold War (Gaddis, 1992).",
         "It struggles to explain lasting security communities such as the European Union or ASEAN’s record among its members.",
-        "It brackets domestic politics, ideas and identity (neoclassical realism partly answers this).",
+        "It sets aside domestic politics, ideas and identity (neoclassical realism partly answers this).",
         "Feminist critics (Tickner) see a masculine model of the actor; postcolonial critics note its silence on empire.",
         "Assuming threat can be self-fulfilling."
       ]},
@@ -1710,7 +1710,7 @@ ICA.addUnit({
       "Constructivism is better described as a social ontology or approach than a substantive theory: it says ideas and practices constitute actors and interests, but it does not predict which ideas will prevail. Within it, **conventional** constructivists (Wendt, Katzenstein, Finnemore) accept many mainstream methods and often keep states at the center; **critical** constructivists draw closer to post-structuralism and focus on language and power.",
       "Important contributions include Peter Katzenstein’s edited *The Culture of National Security* (1996), Nina Tannenwald’s work on the nuclear taboo, and Acharya’s “norm localization” (2004), which shows how local actors reshape outside norms instead of simply adopting them.",
       "Critiques: ideas are hard to measure independently of the behavior they are said to cause; explanations can be offered after the fact; mainstream versions underplay material power and coercion; and Wendt’s state-centered version is criticized by critical scholars as too close to the mainstream. Constructivists reply with process tracing, discourse analysis and comparative case studies, and argue that only an ideas-based lens can explain why the same material facts (British versus North Korean nuclear weapons, in Wendt’s 1995 example) produce different reactions.",
-      "In the 1962 crisis, a constructivist reading also notes that the event itself changed shared understandings: leaders on both sides spoke afterwards of the need to avoid such confrontations, and the hotline and the Partial Test Ban Treaty (both 1963) can be read as early steps in building new norms of crisis management and restraint. Constructivists therefore see the crisis as both shaped by meanings and productive of new ones."
+      "In the 1962 crisis, a constructivist reading also notes that the event itself changed shared understandings: leaders on both sides spoke afterwards of the need to avoid such confrontations, and the hotline and the Partial Test Ban Treaty (both 1963) can be read as early steps in building new norms of crisis management and restraint. Constructivists therefore see the crisis as shaped by meanings and also as a source of new ones."
      ]
     },
     related:["english-school","realism","liberalism-ir","global-ir","ir-theory"],

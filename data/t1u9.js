@@ -1,7 +1,7 @@
 /* Track 1 · Unit 9 · Spreadsheets from scratch */
 ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon:"📊",
   apps:{ms:"Excel", google:"Google Sheets", libre:"LibreOffice Calc", apple:"Numbers"},
-  blurb:"How a spreadsheet really thinks, from the first tap. You learn what a cell holds, how formulas and references work when you copy them, and the functions people use every day. Then you keep data tidy enough to sort and filter safely, chart it honestly and share it without losing anything. For almost everything, the Formula Lab and the free Google Sheets or Excel app are enough.",
+  blurb:"How a spreadsheet really works, from the first tap. You learn what a cell holds, how formulas and references work when you copy them, and the functions people use every day. Then you keep data tidy enough to sort and filter safely, chart it honestly and share it without losing anything. For almost everything, the Formula Lab and the free Google Sheets or Excel app are enough.",
   goals:[
     "Find your way around a spreadsheet on a phone or a computer: cells, addresses, ranges and the formula bar",
     "Write formulas that follow the order of operations, and use relative, absolute and mixed references so that copies stay correct",
@@ -2701,7 +2701,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       learn:[
         {h:"Start with the question",
           body:[
-            {lead:"A chart is an answer to a question. Pick the question first, and the chart type usually picks itself."},
+            {lead:"A chart is an answer to a question. Pick the question first, and then the chart type is usually easy to choose."},
             {h:"Which chart for which question"},
             "A [[chart]] turns numbers into shapes we can compare at a glance: lengths, heights, positions, angles. Different shapes suit different questions:",
             {
@@ -3524,12 +3524,12 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           "**Editing.** Double-click a cell (or click in the formula bar) to edit its formula; each reference is shown in a color, and the same color outlines the cell it points to. Press [[kbd:Esc]] to cancel an edit, [[kbd:Enter]] to accept it. Watch for a formula you meant to type being stored as text: if the cell shows `=B2*C2` instead of a result, the cell was probably formatted as Text before you typed. Set it to a number format and re-enter the formula."
         ],
         pro:[
-          "**Negation binds tightly.** In Excel’s precedence, negation comes before exponentiation, so `=-3^2` returns 9, not −9 as a math textbook would give (LibreOffice Calc also returns 9). Write `=-(3^2)` when you mean −9, and check your app before relying on either reading.",
+          "**Negation is applied very early.** In Excel’s precedence, negation comes before exponentiation, so `=-3^2` returns 9, not −9 as a math textbook would give (LibreOffice Calc also returns 9). Write `=-(3^2)` when you mean −9, and check your app before relying on either reading.",
           "**Percent is an operator.** `=50%` is 0.5, and `=B2*(1+10%)` adds 10%. A cell formatted as Percent that shows 10% holds 0.1.",
           "**Hard-coded constants** are the most common source of silent errors in shared models: a 0.15 tax rate typed into dozens of formulas becomes wrong in all of them when the rate changes. Professionals keep constants in labeled input cells (or named ranges) and refer to them with absolute references.",
           '**Text versus numbers in arithmetic.** In Excel, `="3"+1` returns 4 because the text can be read as a number, but `="abc"+1` returns #VALUE!. Functions such as SUM skip text in ranges instead of converting it. Relying on automatic conversion makes formulas fragile; store numbers as numbers.',
           "**Auditing.** To see every formula at once: Excel Formulas → Show Formulas; Google Sheets View → Show → Formulas; LibreOffice View → Show Formula. Desktop Excel’s Trace Precedents and Trace Dependents draw arrows between cells (OpenStax Section 10.5 walks through these).",
-          {tip:"Write long formulas in steps across helper columns first, check each step, then combine them if you want to. Readable beats clever."}
+          {tip:"Write long formulas in steps across helper columns first, check each step, then combine them if you want to. A formula that’s easy to read is better than a clever one."}
         ]
       },
       related:["cell-references", "common-functions", "if-function", "spreadsheet-errors"],
@@ -3634,7 +3634,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         pro:[
           '**What counts.** COUNT counts numbers, including dates and times, because they’re numbers underneath. COUNTA counts any non-empty cell, including text, logical values, error values and empty text `""` returned by a formula, which can make a column of formulas look full to COUNTA even when it shows nothing.',
           '**Text in ranges versus text as arguments.** Functions skip text found in a range, but text typed directly as an argument may be converted or cause #VALUE! (for example in Excel, `=SUM("3",1)` returns 4; in LibreOffice Calc the result depends on its text-to-number setting; and in both, `=SUM(B2:B3)` ignores a text “3” in B2). Clean data avoids depending on this.',
-          "**Averages can mislead.** The mean is pulled by extreme values; MEDIAN shows the middle. Averaging averages is also a trap: the average of two class averages isn’t the average of all students unless the classes are the same size. OpenStax Section 10.3 has a short “Spotlight on Ethics” on this.",
+          "**Averages can mislead.** The mean is pulled up or down by extreme values; MEDIAN shows the middle. Averaging averages is also a trap: the average of two class averages isn’t the average of all students unless the classes are the same size. OpenStax Section 10.3 has a short “Spotlight on Ethics” on this.",
           "**Rounding rules.** Excel, Google Sheets and LibreOffice round halves away from zero in ROUND (2.5 → 3, −2.5 → −3). Because of binary floating point, a value that displays as 2.345 may be stored as 2.34499999…, so rounding exactly at a half can surprise you occasionally. Some fields require other methods (such as banker’s rounding); check the rules for money or statistics you report.",
           "**Precision as displayed.** Desktop Excel has an option to permanently round stored values to their displayed format (File → Options → Advanced, “Set precision as displayed”). It changes data irreversibly, so most people should use ROUND in formulas instead."
         ]
@@ -3678,7 +3678,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           "**Common mistakes:** text without quotes (`Pass` gives #NAME?); typographic quotes “ ” pasted from a document instead of straight ones; comparing a number stored as text (the test may be FALSE unexpectedly); and the wrong boundary sign.",
           '**Nesting** puts an IF inside another for more outcomes: `=IF(B2>=80, "A", IF(B2>=65, "B", "C"))`. Order the tests from the most restrictive. Beyond two or three levels, consider a lookup table instead (see {{lookup-functions}}).',
           '**IF with dates.** `TODAY()` returns today’s date and updates every day, so `=IF(C2<TODAY(), "Overdue", "")` flags library books whose due date in C2 has passed and leaves the others blank.',
-          "**Checking an IF.** Fill it down, then look at rows just either side of the boundary (49, 50 and 51 for a passing score of 50). A filter on the result column makes this quick. Most IF mistakes are at the boundary or in the quotes, not in the idea."
+          "**Checking an IF.** Fill it down, then look at rows right around the boundary (49, 50 and 51 for a passing score of 50). A filter on the result column makes this quick. Most IF mistakes are at the boundary or in the quotes, not in the idea."
         ],
         pro:[
           '**IFS and SWITCH.** Excel for Microsoft 365, Excel 2019 and later, Google Sheets and LibreOffice Calc have IFS (a list of test–result pairs) and SWITCH (match one value against several options). Numbers has IFS too. They avoid deep nesting but behave differently from IF when nothing matches: IFS returns #N/A, so end with a catch-all test such as `TRUE, "Other"`.',
@@ -3914,7 +3914,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         ],
         pro:[
           "**Why merged cells hurt.** Apple’s Numbers help states that rows with merged cells can’t be sorted, and filtering may be unavailable until cells are unmerged; Excel refuses to sort ranges with differently sized merged cells. Use Center Across Selection in Excel, or simply left-align a title.",
-          "**Wide versus long.** “Long” (tidy) layout suits analysis; “wide” layout (one column per month) suits reading and some charts. Pivot tables turn long data into wide summaries on demand, so store long and present wide.",
+          "**Wide versus long.** “Long” (tidy) layout suits analysis; “wide” layout (one column per month) suits reading and some charts. Pivot tables turn long data into wide summaries on demand, so store the data in the long layout and show it in the wide one.",
           "**A data dictionary.** On a separate sheet, list each column: name, meaning, unit, allowed values, and how missing values are recorded. It takes little effort and saves a lot of work for the next person (often you).",
           "**Keep raw data raw.** Store the original import untouched; do cleaning in a copy or with formulas in new columns, and note each step. If a mistake is found later, you can redo the cleaning instead of guessing what changed.",
           "**Identifiers.** Give each record a unique ID that never changes. It lets you restore the original order, join tables reliably with lookups, and spot duplicates (COUNTIF(ID column, ID) > 1).",
@@ -4072,7 +4072,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           "**Order and sorting.** Sort bar charts by value unless the categories have a natural order (age bands, months). The ONS bar chart guidance suggests ordering categories logically, typically largest to smallest.",
           "**Same scales for comparisons.** Small multiples (several small charts side by side) need identical axes, or readers will compare shapes that mean different things. Apps choose each axis automatically, so set them by hand.",
           "**Cropped line axes.** If a line chart’s axis doesn’t start at zero, ONS asks for a gap between the start of the axis and the first data point (around a quarter to a third of the chart’s space), so readers don’t mistake the bottom of the chart for zero.",
-          "**Aggregation choices.** A chart of averages hides spread; a chart of totals rewards bigger groups. Consider showing counts alongside percentages, and say what each bar or point represents.",
+          "**Aggregation choices.** A chart of averages hides spread; a chart of totals favors bigger groups. Consider showing counts alongside percentages, and say what each bar or point represents.",
           "**Accessibility.** Give charts a text alternative that states the main finding, rather than only “chart of sales”. Use more than color to separate series, and check contrast. Keep the underlying table available for screen-reader users and for anyone who wants exact values.",
           "**Reproducibility.** Charts linked to tidy data update when the data changes, which is good, but also means a chart in a shared file can silently change. Export a dated image or PDF for reports that must stay fixed."
         ]

@@ -52,7 +52,7 @@ ICA.addUnit({
     ]},
     {h:"Three ways a picture can mean", body:[
       "Small pictures carry meaning in three main ways. Many real signs mix them.",
-      {fig:'<svg viewBox="0 0 340 176"><rect class="d-panel" x="8" y="8" width="100" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="120" y="8" width="100" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="232" y="8" width="100" height="100" rx="6" stroke-width="2"/><rect class="d-inkf" x="26" y="30" width="64" height="50" rx="8"/><rect class="d-panel" x="33" y="38" width="22" height="18" rx="2"/><rect class="d-panel" x="61" y="38" width="22" height="18" rx="2"/><circle class="d-inkf" cx="40" cy="86" r="7"/><circle class="d-inkf" cx="76" cy="86" r="7"/><path class="d-inkf" d="M140 52 H192 V70 A20 20 0 0 1 172 90 H160 A20 20 0 0 1 140 70 Z"/><path class="d-ink" d="M192 58 C206 58 206 76 190 76" stroke-width="5"/><path class="d-ink" d="M156 44 C150 36 162 32 156 24 M174 44 C168 36 180 32 174 24" stroke-width="3" stroke-linecap="round"/><path class="d-ink" d="M254 60 L274 80 L312 36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><text x="58" y="130" text-anchor="middle" font-weight="bold">Pictogram</text><text x="58" y="150" text-anchor="middle" class="s">a bus means bus</text><text x="170" y="130" text-anchor="middle" font-weight="bold">Association</text><text x="170" y="150" text-anchor="middle" class="s">a cup means café</text><text x="282" y="130" text-anchor="middle" font-weight="bold">Agreement</text><text x="282" y="150" text-anchor="middle" class="s">a check means done</text></svg>', alt:"Three panels. Left: a simple bus, labeled pictogram, a bus means bus. Middle: a steaming cup, labeled association, a cup means café. Right: a check mark, labeled agreement, a check means done.", cap:"Three ways to mean. The further right, the more the meaning depends on learning."},
+      {fig:'<svg viewBox="0 0 340 176"><rect class="d-panel" x="8" y="8" width="100" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="120" y="8" width="100" height="100" rx="6" stroke-width="2"/><rect class="d-panel" x="232" y="8" width="100" height="100" rx="6" stroke-width="2"/><rect class="d-inkf" x="26" y="30" width="64" height="50" rx="8"/><rect class="d-panel" x="33" y="38" width="22" height="18" rx="2"/><rect class="d-panel" x="61" y="38" width="22" height="18" rx="2"/><circle class="d-inkf" cx="40" cy="86" r="7"/><circle class="d-inkf" cx="76" cy="86" r="7"/><path class="d-inkf" d="M140 52 H192 V70 A20 20 0 0 1 172 90 H160 A20 20 0 0 1 140 70 Z"/><path class="d-ink" d="M192 58 C206 58 206 76 190 76" stroke-width="5"/><path class="d-ink" d="M156 44 C150 36 162 32 156 24 M174 44 C168 36 180 32 174 24" stroke-width="3" stroke-linecap="round"/><path class="d-ink" d="M254 60 L274 80 L312 36" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><text x="58" y="130" text-anchor="middle" font-weight="bold">Pictogram</text><text x="58" y="150" text-anchor="middle" class="s">a bus means bus</text><text x="170" y="130" text-anchor="middle" font-weight="bold">Association</text><text x="170" y="150" text-anchor="middle" class="s">a cup means café</text><text x="282" y="130" text-anchor="middle" font-weight="bold">Agreement</text><text x="282" y="150" text-anchor="middle" class="s">a check means done</text></svg>', alt:"Three panels. Left: a simple bus, labeled pictogram, a bus means bus. Middle: a steaming cup, labeled association, a cup means café. Right: a check mark, labeled agreement, a check means done.", cap:"Three ways a picture can carry meaning. The further right, the more the meaning depends on learning."},
       {list:[
         "A **[[pictogram|pictogram]]** looks like the thing it means: a bus for a bus stop, a bicycle for bike parking.",
         "A picture by **association** shows something linked to the meaning: a cup for a café, a suitcase for baggage. You have to make a small jump.",
@@ -185,7 +185,7 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Drawing with simple shapes ===================== */
   {id:"d1u9-l2", title:"Drawing with simple shapes", minutes:80,
    hook:{q:"Two café signs show a cup. Cup A is a careful drawing with a pattern, shading and a saucer. Cup B is one solid shape with a handle and two lines of steam. Which will people recognize faster from across a street?", options:["Cup B, the simple solid shape","Cup A, because it has more detail","Both the same, because both show a cup"], answer:0,
-     reveal:"**Cup B.** From far away or at a small size, detail turns into gray noise, but a strong outline survives. Good pictograms keep only the parts that make a thing recognizable. This lesson shows how to find those parts and build them from circles, boxes and lines, on paper, in the Design Lab and in ibisPaint X."},
+     reveal:"**Cup B.** From far away or at a small size, detail turns into a gray blur, but a strong outline survives. Good pictograms keep only the parts that make a thing recognizable. This lesson shows how to find those parts and build them from circles, boxes and lines, on paper, in the Design Lab and in ibisPaint X."},
    goals:[
      "Break an object down into a few geometric shapes",
      "Simplify a drawing step by step and keep the features that make it recognizable",
@@ -670,7 +670,7 @@ ICA.addUnit({
         "**[[decision-point|Decision points]]**: the places where a person must choose a direction, such as an entrance, a junction, a staircase or an elevator. Every decision point on a route needs information.",
         "**[[wayfinding-landmark|Landmarks]]**: things that are easy to see and remember, such as a fountain, a red door or a big tree. People give directions with them (“turn left at the fountain”), so good signs and maps show them too."
       ]},
-      "Good wayfinding is a chain. It starts before people arrive (a website, a map in a message), continues at the entrance, and has a link at every decision point until the destination says “you are here”."
+      "Good wayfinding is a chain. It starts before people arrive (a website, a map in a message), continues at the entrance, and has a link at every decision point until a sign at the destination tells you that you’ve arrived."
     ]},
     {h:"Four kinds of signs", body:[
       {table:[["Kind","Answers","Example"],["Identification","Is this the place?","“Library” over a door"],["[[directional-sign|Directional]]","Which way?","“← Elevators · Café →”"],["Orientation","Where am I, and what is around me?","A map with “You are here”"],["Rules and safety","What must or mustn’t I do?","No smoking; the exit sign"]]},
@@ -682,7 +682,7 @@ ICA.addUnit({
       {list:[
         "**Group places by direction.** All the places to the left together, all to the right together.",
         "**Put each arrow on the side it points.** Left arrows at the left edge of the sign, right arrows at the right edge.",
-        "**An arrow pointing up means straight ahead** in most sign systems. A downward arrow can mean “here” or “straight on”, so many systems avoid it.",
+        "**An arrow pointing up means straight ahead** in most sign systems. A downward arrow can mean “here” or “straight ahead”, so many systems avoid it.",
         "**Keep it short.** A few places per sign, with the nearest or most important first.",
         "**Pictograms plus words.** Lesson 1 showed why."
       ]},
@@ -734,7 +734,7 @@ ICA.addUnit({
     {h:"Check Your turn 2", body:[
       {fig:'<svg viewBox="0 0 340 200"><rect class="d-inkf" x="50" y="6" width="240" height="188" rx="6"/><text x="66" y="48" class="d-panel" stroke-width="0" font-weight="bold">↑</text><circle class="d-panel" cx="104" cy="42" r="9" stroke-width="0"/><text x="122" y="48" class="d-panel" stroke-width="0" font-weight="bold">Stage</text><rect class="d-panel" x="66" y="70" width="208" height="1.5" stroke-width="0"/><rect class="d-panel" x="66" y="142" width="208" height="1.5" stroke-width="0"/><circle class="d-panel" cx="76" cy="92" r="9" stroke-width="0"/><text x="94" y="98" class="d-panel" stroke-width="0" font-weight="bold">Food court</text><circle class="d-panel" cx="76" cy="120" r="9" stroke-width="0"/><text x="94" y="126" class="d-panel" stroke-width="0" font-weight="bold">Information</text><text x="272" y="113" text-anchor="end" class="d-panel" stroke-width="0" font-weight="bold">→</text><text x="66" y="174" class="d-panel" stroke-width="0" font-weight="bold">←</text><circle class="d-panel" cx="104" cy="168" r="9" stroke-width="0"/><text x="122" y="174" class="d-panel" stroke-width="0" font-weight="bold">Bus stop</text></svg>', alt:"A dark sign in three groups divided by thin lines. At the top, an up arrow at the left, a round symbol and Stage. In the middle, Food court and Information, each with a round symbol, and one right arrow at the right edge. At the bottom, a left arrow at the left edge, a round symbol and Bus stop.", cap:"A model layout: straight ahead at the top, right-hand places grouped with their arrow at the right, left-hand place with its arrow at the left."},
       {ex:"Background: #1E2A44. Everything else: #F5F1E8 (contrast 12.67 : 1).\nRow 1: Arrow up (Size 150) at the left, Music note (Size 110), “Stage”, Inter 700, 70 px.\nRows 2–3: Cup and Information (Size 110) with “Food court” and “Information”; one Arrow right (Size 150) at the right edge, centered between the two rows.\nRow 4: Arrow left (Size 150) at the left edge, then Bus (Size 110) and “Bus stop”.\nA thin light Line between the groups.", label:"Model answer to Your turn 2"},
-      "Using one arrow for a group is common: it tells the reader that both places are the same way. If you used two right arrows, that is fine too, as long as they line up at the right edge."
+      "Using one arrow for a group is common: it tells the reader that both places are in the same direction. If you used two right arrows, that is fine too, as long as they line up at the right edge."
     ]},
     {h:"Maps and signs for everyone", body:[
       "Wayfinding is part of accessibility. A route with stairs is no route at all for a person using a wheelchair or pushing a stroller. Good systems:",
@@ -861,7 +861,7 @@ ICA.addUnit({
       {list:[
         "Decoration can help people notice and remember a graphic.",
         "Decoration that **changes how the data looks** (3D, stretched pictures) misleads, so leave it out.",
-        "Decoration that hides data, or makes it hard to read, is a cost, not a gift."
+        "Decoration that hides data, or makes it hard to read, makes the graphic worse, not better."
       ]}
     ]},
     {h:"Truncated axes", body:[
@@ -936,7 +936,7 @@ ICA.addUnit({
       "You may also see that the Check mark looks lighter and smaller than the Wrench and the Leaf, although all three have the same Size. The Check mark is drawn with lines and the others are solid. Lesson 8 is about this kind of mismatch."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["Bars that start above zero","Start bars at zero, or show the numbers as text"],["Scaling a picture by its width","Scale by area, or repeat the picture"],["3D effects on data","Flat shapes"],["No source or date","A source line on the graphic itself"],["A headline bigger than the data","A headline that says what the numbers show"]]}
+      {table:[["Mistake","Better"],["Bars that start above zero","Start bars at zero, or show the numbers as text"],["Scaling a picture by its width","Scale by area, or repeat the picture"],["3D effects on data","Flat shapes"],["No source or date","A source line on the graphic itself"],["A headline that claims more than the data shows","A headline that says what the numbers show"]]}
     ]},
     {h:"Key words", body:[
       {terms:["infographic","chartjunk","lie-factor","baseline","proportional-ink","cherry-picking"]},
@@ -1146,7 +1146,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Count something", how:["Count something small in your week: cups of coffee per day, steps, emails, plants watered.","Show it as an Isotype row on paper, with a key such as “each cup = 1”."]},
-     {t:"Find Isotype’s grandchildren", how:["Look for repeated-symbol charts or icon arrays in news, health flyers or apps.","Do they follow the rules: same size, a key, aligned rows, a visible total?"]},
+     {t:"Find modern versions of Isotype", how:["Look for repeated-symbol charts or icon arrays in news, health flyers or apps.","Do they follow the rules: same size, a key, aligned rows, a visible total?"]},
      {t:"Reflect", how:["Was choosing the key harder than drawing?","Where could an icon array help someone you know understand a number?"]}
    ], proof:"Your Isotype plan with the two keys worked out, a saved Isotype chart in the lab, and a restyled chart sketch."},
    read:[{book:"wilke", where:"Chapter 16, “Visualizing uncertainty” (Section 16.1 “Framing probabilities as frequencies”)", note:"Optional. Shows grids of icons and dots used to show chance."}],
@@ -1210,13 +1210,13 @@ ICA.addUnit({
       "Icon 1 already follows these rules. Redraw the others to match it."
     ]},
     {h:"Same view, same detail, same idea", body:[
-      "Three quieter rules matter as much as the lines:",
+      "Three less obvious rules matter as much as the lines:",
       {list:[
         "**View.** Draw everything flat, from the front or the side. One icon in 3D makes the rest look unfinished.",
         "**Detail.** Keep the number of parts similar. A detailed camera next to a three-line menu icon looks like two sets.",
         "**Metaphors.** Keep the kind of idea the same. If “save” is a down arrow into a tray, then “upload” can be an up arrow out of a tray, not a picture of a cloud with a rocket."
       ]},
-      "Two habits make sets travel better between cultures. Avoid **hand gestures** in icons: a thumbs-up or an OK sign is friendly in some places and rude in others. Avoid **words and letters** inside icons, because they need translating."
+      "Two habits help sets work in more cultures. Avoid **hand gestures** in icons: a thumbs-up or an OK sign is friendly in some places and rude in others. Avoid **words and letters** inside icons, because they need translating."
     ]},
     {h:"A consistent set in the lab", body:[
       {h:"Your turn 2"},
@@ -1252,7 +1252,7 @@ ICA.addUnit({
       "What to check is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Cup on the icon grid, all Thickness 40 with round ends, #1E2A44:\n• sides: two ↕ Lines, Length 200, at X 80, Y 140 and X 280, Y 140\n• bottom: a ↔ Line, Length 240, at X 80, Y 300\n• handle: an Arc, 160 × 80, Angle 90°, at X 260, Y 180; its ends touch the right side\nHouse: two ↕ Lines for the walls, a ↔ Line for the floor, and two Lines turned 45° and −45° for the roof, meeting at the top.\nBell: an Arc for the top, two ↕ Lines for the sides, a ↔ Line for the rim and a small Circle under it.", label:"Model for the lab route"},
+      {ex:"Cup on the icon grid, all Thickness 40 with round ends, #1E2A44:\n• sides: two ↕ Lines, Length 200, at X 80, Y 140 and X 280, Y 140\n• bottom: a ↔ Line, Length 240, at X 80, Y 300\n• handle: an Arc, 160 × 80, Angle 90°, at X 260, Y 180; its ends touch the right side\nHouse: two ↕ Lines for the walls, a ↔ Line for the floor, and two Lines turned 45° and −45° for the roof, meeting at the top.\nBell: an Arc for the top, two ↕ Lines for the sides, a ↔ Line for the rim and a small Circle under it.", label:"Model for the lab version"},
       "**Check your set against the family rules:**",
       {list:["All lines are the same thickness, including small details","All three icons fill about the same space inside the margin; the round bell may go slightly past the line","All line ends are round","All are seen from the front or the side, flat","They have about the same amount of detail"]},
       "A common result: the cup is drawn smaller than the house because it is a “small” object in real life. In an icon set, everything is drawn at the same size, whatever its size in the world."
@@ -1523,7 +1523,7 @@ ICA.addUnit({
       "A model plan is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      {ex:"Message: after looking, a reader knows what they may leave, what they may not leave, to check dates, and that the fridge is cleaned on Fridays.\nIcon set: solid style, one dark color, all the same size. Rule 1 Price tag (the label with the date), rule 2 Warning (no raw meat, fish or eggs), rule 3 Calendar (check the date), rule 4 People (volunteers clean on Fridays), contact Speech bubble. The Calendar has two short upright line pegs at the top, but it is mostly solid, so it fits.\nWeak pictures: the Price tag and the Warning are only loose associations, and lesson 1 showed that a lone Water drop is too open for “cleaning”. So every symbol gets its rule in words right beside it, and the key word of each rule is bold: “sealed and dated”, “No”, “Check the date”, “every Friday”.\nLayout: A4, 6 columns. Title and subtitle across the top. Four numbered rules as rows: a big number, a symbol in column 1, the words in columns 2–6. Contact line at the bottom.\nHierarchy: 1 title, 2 the four symbols and the rule words, 3 the contact line.\nAccessibility: symbols at least 3 : 1, text at least 4.5 : 1. Online: alt text “Community fridge rules” with the four rules as page text.", label:"Model plan"},
+      {ex:"Message: after looking, a reader knows what they may leave, what they may not leave, to check dates, and that the fridge is cleaned on Fridays.\nIcon set: solid style, one dark color, all the same size. Rule 1 Price tag (the label with the date), rule 2 Warning (no raw meat, fish or eggs), rule 3 Calendar (check the date), rule 4 People (volunteers clean on Fridays), contact Speech bubble. The Calendar has two short upright line pegs at the top, but it is mostly solid, so it fits.\nWeak pictures: the Price tag and the Warning are only loose associations, and lesson 1 showed that a lone Water drop could mean too many things to show “cleaning”. So every symbol gets its rule in words right beside it, and the key word of each rule is bold: “sealed and dated”, “No”, “Check the date”, “every Friday”.\nLayout: A4, 6 columns. Title and subtitle across the top. Four numbered rules as rows: a big number, a symbol in column 1, the words in columns 2–6. Contact line at the bottom.\nHierarchy: 1 title, 2 the four symbols and the rule words, 3 the contact line.\nAccessibility: symbols at least 3 : 1, text at least 4.5 : 1. Online: alt text “Community fridge rules” with the four rules as page text.", label:"Model plan"},
       "Notice that the model chooses symbols from the lab’s solid group, so the set looks like one family, and that it admits which pictures are weak and lets the words carry them. A line set would work just as well. The mistake is mixing them. Check whether your starting version does that."
     ]},
     {h:"Make the explainer again", body:[
@@ -1897,7 +1897,7 @@ ICA.addUnit({
       "Then make it, compare it with an earlier version using a wipe or side-by-side view, and test it: show it for ten seconds and ask what the reader remembers. Testers who read the page’s language as a second language are especially useful."
      ],
      pro:[
-      "Real explainers change behavior or they fail. After a new notice goes up, watch whether people follow it: fewer wrong items in the recycling, fewer questions at the desk. Keep a record of each version and what changed, so a team can see which decisions helped.",
+      "A real explainer only works if it changes what people do. After a new notice goes up, watch whether people follow it: fewer wrong items in the recycling, fewer questions at the desk. Keep a record of each version and what changed, so a team can see which decisions helped.",
       "When an available symbol doesn’t quite fit a rule, keep the words and draw a better symbol later in the same style, for example in Inkscape on the set’s grid."
      ]
     },

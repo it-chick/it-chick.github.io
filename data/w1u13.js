@@ -1,7 +1,7 @@
 /* Writing Craft · Unit 13 · Fiction */
 ICA.addUnit({
   id:"w1u13", track:"w1", n:13, title:"Fiction", icon:"📖",
-  blurb:"Fiction is invented, but it has to feel true. In this unit you build stories from the parts that readers follow: a character who wants something, an obstacle, a point of view, a setting seen through someone’s eyes, and dialogue that does work. You read short public-domain stories and tales from many traditions, and you write scenes and very short stories of your own. You start and finish by writing a story from the same first sentence, so you can see what changed.",
+  blurb:"Fiction is invented, but it has to feel true. In this unit you build stories from the parts that readers follow: a character who wants something, an obstacle, a point of view, a setting seen through someone’s eyes, and dialogue that has a job to do. You read short public-domain stories and tales from many traditions, and you write scenes and very short stories of your own. You start and finish by writing a story from the same first sentence, so you can see what changed.",
   goals:[
     "Build a character from a specific want, and show who they are through what they do and say",
     "Turn a want into a plot: obstacles, stakes, a turning point and an ending",
@@ -29,7 +29,7 @@ ICA.addUnit({
   /* ===================== LESSON 1 · Characters who want something ===================== */
   {id:"w1u13-l1", title:"Characters who want something", minutes:65,
    hook:{q:"Here are three possible first lines for a story. Which one makes you most want to read the next line?", options:["Lena was a kind, hardworking nurse who loved her family very much.","Lena had four minutes to find the ring before her sister noticed it was gone.","It was a cold, gray morning in the city, and the streets were quiet."], answer:1,
-     reveal:"**The ring.** The first line tells you about Lena, but nothing is happening. The third line sets a scene, but nobody is in it yet. The second line gives you a person who **wants** something, a problem and a clock. You want to know whether she finds it, and why the ring matters. Most stories start to move at that moment: when a character wants something and can’t simply have it. This lesson starts there."},
+     reveal:"**The ring.** The first line tells you about Lena, but nothing is happening. The third line sets a scene, but nobody is in it yet. The second line gives you a person who **wants** something, a problem and a time limit. You want to know whether she finds it, and why the ring matters. Most stories start to move at that moment: when a character wants something and can’t simply have it. This lesson starts there."},
    goals:["Say what makes a piece of writing a story: a character, a want and a change","Give a character a specific want","Show a character through actions, speech and choices instead of labels","Write characters from many backgrounds as full people, not types"],
    learn:[
     {h:"What a story needs", body:[
@@ -364,7 +364,7 @@ ICA.addUnit({
       "The **[[story-setting|setting]]** is where and when a story happens: the place, the time, the weather, and the social world around the characters. A weak setting is a list of furniture. A strong setting is filtered through the point-of-view character. It shows what **they** notice, because of who they are and what they want.",
       {ex:"The station was large and old. It had a high glass roof, many platforms, a café, a newsstand, benches and a big clock. There were many people.", label:"Before: a list"},
       {ex:"Under the glass roof, the big clock said 6:52. Eight minutes. Aroha checked the board for platform 4, then looked again at the café, where a man in a gray coat was paying for two coffees. Two. She pulled her scarf up over her chin and walked the long way around.", label:"After: through Aroha’s eyes"},
-      "The second version has fewer details, but each one does work. The clock gives a deadline. The two coffees worry Aroha, and they make the reader ask why. The setting becomes part of the conflict.",
+      "The second version has fewer details, but each one does a job. The clock gives a deadline. The two coffees worry Aroha, and they make the reader ask why. The setting becomes part of the conflict.",
       {list:["**Choose details the character would notice.** A chef walking into a restaurant notices different things from a child or a cleaner.","**Use more than sight.** Sounds, smells, temperature and touch make a place feel real. Unit 3 practiced {{precise-concrete-words|concrete words}}.","**Let the setting push on the want.** Rain, a crowd, a closed border, a power cut: a setting can be an obstacle."]},
       {h:"Two public-domain models"},
       "In Kate Chopin’s “The Story of an Hour” (1894), a woman has just heard that her husband is dead. She sits alone by an open window and sees and hears the signs of spring outside: the tops of trees moving, rain in the air, birds, a man selling goods in the street. The world outside the window mirrors the new feeling rising in her. In Virginia Woolf’s “Kew Gardens” (1919), the story keeps returning to one flower bed in Kew Gardens, a large garden in London, on a hot July day. People pass and their talk drifts in and out, and the flower bed itself is the center of the story. Both stories are free to read: the links are in this lesson’s Read tab.",
@@ -391,7 +391,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {list:["**“was worried about the cost”**: Chidi can’t read her mind. Show it: “Behind him, a woman with a baby was counting coins into her palm.”","**“who had slept badly”**: he can’t know that. Show it: “The receptionist rubbed her eyes and typed his name slowly.”","**“a doctor was deciding to go home early”**: Chidi can’t see the back room. Cut it, or let him hear it: “Somewhere in the back, a door banged and someone laughed.”"]},
-      "“Chidi watched the clock above her head” is fine: he can see it. Reading aloud helps here, because each leak sounds like the camera suddenly jumping away from Chidi."
+      "“Chidi watched the clock above her head” is fine: he can see it. Reading aloud helps here, because each detail that he can’t know sounds like the camera suddenly jumping away from Chidi."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Jumping into another character’s thoughts mid-scene","Show what your point-of-view character sees or hears, or change point of view at a break"],["A close-third narrator who knows things the character can’t","Keep to what the character can see, hear, remember or guess"],["Moving between past and present tense by accident","Choose one tense and stay in it, unless you move in time on purpose"],["Setting as a list of objects","A few details the character would notice, from more than one sense"],["Setting that has no effect on the story","Let the place press on the want: a deadline, a crowd, the weather"],["Describing someone else’s home place as “exotic”","Write it the way a local character would see an ordinary day there"]]}
@@ -434,7 +434,7 @@ ICA.addUnit({
       {t:"The apartment had two bedrooms, a kitchen, a bathroom, a living room with a large sofa, and a small balcony with a view of the park.", why:"Anyone could write this list. It doesn’t tell us anything about Nikolai."},
       {t:"His friend secretly hoped Nikolai would like the curtains.", why:"This is what the friend is thinking, so we’ve left Nikolai’s head."},
       {t:"The building had been built in 1962 by a famous architect.", why:"Nikolai probably doesn’t know this, and he wouldn’t notice it. The sentence sounds like a guidebook."}]},
-    {id:"w1u13-l3-x7", after:6, type:"sort", q:"A close-third story follows Thandi, who is late for her sister’s wedding. Sort each setting detail.", buckets:["Does work in the story","Only decoration"], items:[
+    {id:"w1u13-l3-x7", after:6, type:"sort", q:"A close-third story follows Thandi, who is late for her sister’s wedding. Sort each setting detail.", buckets:["Does a job in the story","Only decoration"], items:[
       {t:"Every traffic light on Main Street turned red as she reached it.", b:0, why:"Thandi wants to arrive on time, and the red lights make it harder."},
       {t:"The street had many stores, some red and some white.", b:1, why:"The list of stores has nothing to do with Thandi or with being late."},
       {t:"From the church steps she heard the organ start.", b:0, why:"When she hears the organ, she knows that she’s too late, and so do we."},
@@ -460,7 +460,7 @@ ICA.addUnit({
    sources:[{t:"Kate Chopin, “The Story of an Hour” (1894), University of Virginia, Literature in Context", url:"https://anthology.lib.virginia.edu/work/Chopin/chopin-hour"},{t:"Virginia Woolf, “Kew Gardens” in Monday or Tuesday (1921), Project Gutenberg", url:"https://www.gutenberg.org/ebooks/29220"}]
   },
   /* ===================== LESSON 4 · Dialogue ===================== */
-  {id:"w1u13-l4", title:"Dialogue that sounds real and does work", minutes:65,
+  {id:"w1u13-l4", title:"Dialogue that sounds real and does a job", minutes:65,
    hook:{q:"Which line of dialogue sounds most like a real person speaking?", options:["“Hello, Kofi. I am very well, thank you. How are you today?”","“Kofi! You came. I didn’t think you’d—come in, come in.”","“As you know, Kofi, we have been brothers for thirty years.”"], answer:1,
      reveal:"**“Kofi! You came.”** Real people interrupt themselves, repeat words and leave sentences unfinished. The first line is too complete and too polite for a surprise visit. The third line tells Kofi something he already knows, only so the reader can hear it. Nobody talks like that. Good dialogue keeps the feel of real speech, cuts the boring parts, and gives every line a job. This lesson shows how."},
    goals:["Write dialogue that feels like speech but cuts what is dull","Use “said,” other tags and action beats so readers always know who is speaking","Punctuate dialogue in US style","Use subtext: let characters mean more than they say","Show how people from many places speak, with respect"],
@@ -529,7 +529,7 @@ ICA.addUnit({
     ]},
     {h:"Listen to your dialogue", body:[
       {h:"Your turn 3"},
-      "Dialogue is for the ear. Bring your Your turn 2 scene into the lab’s read-aloud tool, or read it aloud yourself.",
+      "Dialogue is for the ear. Bring your scene from Your turn 2 into the lab’s read-aloud tool, or read it aloud yourself.",
       {lab:"write", tool:"aloud", task:"w1u13-l4-s3", textLabel:"Your brief", t:"Your turn 3: listen to your dialogue",
        prompt:"Bring in your scene from Your turn 2 and listen to it. Mark every line that sounds stiff, too complete or too explained. Rewrite at least three of them.",
        text:"**Listen to your dialogue.**\n\nOn the empty sheet, tap **Bring in a draft** and choose **Your turn 2: a scene in dialogue** (Unit 13 · Lesson 4). Then tap **☆ Save a version**, so you can compare later. Listen once all the way through without stopping.\n\nThen listen again and mark lines where:\n\n- a character says something they both already know;\n- a sentence sounds too complete or too formal for the moment;\n- a character says exactly what they feel;\n- you can’t tell who is speaking.\n\nRewrite at least three lines. Tap **☆ Save a version** again, then **Versions** shows every word you changed.",
@@ -607,7 +607,7 @@ ICA.addUnit({
   /* ===================== LESSON 5 · Very short stories ===================== */
   {id:"w1u13-l5", title:"Very short stories, and your story again", minutes:75,
    hook:{q:"How long does a piece of fiction need to be, to count as a story?", options:["At least 1,000 words; anything shorter is only a sketch","At least three scenes: a start, a middle and an end","Long enough for a character, a want and a change"], answer:2,
-     reveal:"**Long enough for a character, a want and a change.** Storytellers have told very short stories for thousands of years: fables, parables, ghost tales, jokes. Today, many magazines and contests publish stories of 1,000 words or fewer, and some of only 50 or 100. Very short stories are a good place to practice, because every word must work. This lesson shows the tools, and ends with your story from lesson 1, written again."},
+     reveal:"**Long enough for a character, a want and a change.** Storytellers have told very short stories for thousands of years: fables, parables, ghost tales, jokes. Today, many magazines and contests publish stories of 1,000 words or fewer, and some of only 50 or 100. Very short stories are a good place to practice, because every word must matter. This lesson shows the tools, and ends with your story from lesson 1, written again."},
    goals:["Describe very short fiction in several traditions, and how its length is usually defined","Read public-domain very short stories as a writer","Start late, choose a title and write an ending that turns","Revise a story with a fiction checklist, and compare it with your first story"],
    learn:[
     {h:"Small stories, old and new", body:[
@@ -621,14 +621,14 @@ ICA.addUnit({
       "Both of these stories are old enough to be free to read. The links are in this lesson’s Read tab. Read one or both, then come back. Here is what each one teaches.",
       {h:"Kate Chopin, “The Story of an Hour” (1894)"},
       "This story is about 1,000 words long. Louise Mallard, who has heart trouble, learns from her sister that her husband has died in a railroad accident. She cries, then goes up to her room alone and sits by the open window. Slowly she feels something she didn’t expect: freedom. She sees years ahead that will belong to her alone. She comes downstairs almost in triumph. Then the front door opens. Her husband walks in, alive. He was far from the accident. She collapses and dies, and the doctors say it was heart disease, “of joy that kills.”",
-      {list:["**It starts late:** the first lines bring the news. There is no long introduction.","**One afternoon, one house:** the setting is small, and the window does a lot of work.","**The ending turns everything:** the doctors think they know why she died. The reader, who has been inside her mind, understands a different reason."]},
+      {list:["**It starts late:** the first lines bring the news. There is no long introduction.","**One afternoon, one house:** the setting is small, and the window is very important.","**The ending turns everything:** the doctors think they know why she died. The reader, who has been inside her mind, understands a different reason."]},
       {h:"Lafcadio Hearn, “Mujina” (1904)"},
       "This ghost story is only a few pages long. On a dark slope in old Tokyo, a merchant finds a young woman crying by the moat. He tries to help. She keeps her face hidden behind her sleeve, then turns: she has no eyes, no nose, no mouth. He runs until he finds the lantern of a man selling noodles at the roadside, and tells him what he saw. The noodle seller strokes his own face, and it becomes as smooth as an egg. The light goes out.",
       {list:["**A pattern of two:** the same horror happens twice. The second time, the place where the merchant felt safe is not safe.","**The ending stops at the peak:** the light goes out, and Hearn writes almost nothing after that. The reader’s imagination does the rest."]}
     ]},
     {h:"Tools for very short fiction", body:[
       "In a very short story there is no room to warm up. These tools help.",
-      {list:["**Start late.** Begin as close to the turning point as you can. Put the background into small details.","**One scene, few characters.** Use one place, a short time, and one or two people who matter.","**Details that carry history.** “Her ring left a pale line” tells a whole past in six words.","**A title that works.** The title can give the setting, a clue or a second meaning, so the story doesn’t have to.","**A last line that turns.** The ending changes what the reader understood, even a little."]},
+      {list:["**Start late.** Begin as close to the turning point as you can. Put the background into small details.","**One scene, few characters.** Use one place, a short time, and one or two people who matter.","**Details that carry history.** “Her ring left a pale line” tells a whole past in six words.","**A title that helps.** The title can give the setting, a clue or a second meaning, so the story doesn’t have to.","**A last line that turns.** The ending changes what the reader understood, even a little."]},
       {fig:'<svg viewBox="0 0 340 272"><defs><marker id="w13a5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 Z"/></marker></defs><path class="d-ink" d="M30 12 V258" stroke-width="2" marker-end="url(#w13a5)"/><circle class="d-soft" cx="30" cy="22" r="7" stroke-width="2"/><text x="48" y="27">wakes up, eats breakfast</text><circle class="d-soft" cx="30" cy="62" r="7" stroke-width="2"/><text x="48" y="67">takes the bus in the rain</text><circle class="d-soft" cx="30" cy="102" r="7" stroke-width="2"/><text x="48" y="107">walks into the exam hall</text><rect class="d-gold" x="40" y="128" width="294" height="124" rx="10" stroke-width="2"/><circle class="d-lup" cx="30" cy="152" r="8" stroke-width="2"/><text x="56" y="157">the guard asks for her ID</text><circle class="d-lup" cx="30" cy="192" r="8" stroke-width="2"/><text x="56" y="197">the ID is at home</text><circle class="d-lup" cx="30" cy="232" r="8" stroke-width="2"/><text x="56" y="237">a choice</text><text class="s" x="322" y="146" text-anchor="end">start here</text></svg>', alt:"A timeline going down the page. Early events in gray: wakes up, eats breakfast; takes the bus in the rain; walks into the exam hall. Then a highlighted box marked start here holds the last three events: the guard asks for her ID; the ID is at home; a choice.", cap:"Start late. The early events can appear later as small details, or not at all."},
       {h:"Three kinds of ending"},
       {list:["A **closed ending** answers the main question: she gets the job; he doesn’t.","An **[[open-ending|open ending]]** stops before the answer, but after the turn. The reader knows enough to imagine what comes next.","A **[[twist-ending|twist ending]]** reveals something that changes the meaning of what came before."]},
@@ -679,13 +679,13 @@ ICA.addUnit({
     {h:"A 50-word story", body:[
       {h:"Your turn 3"},
       "On paper or in a notes app, write a story of **exactly 50 words**, not counting the title. It still needs a character, a want and a change. Count carefully: the limit forces you to choose every word.",
-      {list:["Start late, at or near the turn.","Use one detail that carries a history.","Give it a title that does work.","Make the last line turn."]},
+      {list:["Start late, at or near the turn.","Use one detail that carries a history.","Give it a title that adds something to the story.","Make the last line turn."]},
       "Two models are at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"**Crumbs**\n\nEvery evening old Grandpa Felipe fed the pigeons in the plaza, and every evening the guard told him to stop. On Tuesday the guard wasn’t there. Felipe waited an hour, crumbs in his fist. On Wednesday he carried two cheese sandwiches to the guardhouse, and one small bag of crumbs.", label:"Model 1 (50 words)"},
       {ex:"**Floor Six**\n\nThe elevator in Block C had been broken for three weeks. Every morning Mrs. Okafor climbed nine floors with her shopping, resting on the sixth. Today a boy from the seventh floor was waiting there with a small folding chair. “For the rest,” he said, and carried her bags home.", label:"Model 2 (50 words)"},
-      {list:["**Each has a want:** Felipe wants to feed the pigeons; Mrs. Okafor wants to get home with her shopping.","**Each has an obstacle and a change:** the guard becomes a friend; a stranger becomes a helper.","**The titles do work:** “Crumbs” points to the last line; “Floor Six” names the place where the turn happens."]},
+      {list:["**Each has a want:** Felipe wants to feed the pigeons; Mrs. Okafor wants to get home with her shopping.","**Each has an obstacle and a change:** the guard becomes a friend; a stranger becomes a helper.","**The titles add something:** “Crumbs” points to the last line; “Floor Six” names the place where the turn happens."]},
       "If your story is 49 or 52 words, keep cutting and adding until it is exactly 50. The last few words you change are often the most important ones."
     ]},
     {h:"Common mistakes", body:[
@@ -725,7 +725,7 @@ ICA.addUnit({
       {t:"The guard calls a name that is almost his father’s.", b:0, why:"The boy hears a name that’s almost his father’s, so the pressure rises. We’re close to the turn now."},
       {t:"The boy’s breakfast that morning, described in full.", b:1, why:"Breakfast is routine, and it happens before the story really starts. Hamid should start later."},
       {t:"The last line: a man with gray hair, holding the same photo.", b:0, why:"The last line is the turn, so it has to stay."}]},
-    {id:"w1u13-l5-x7", after:2, type:"mcq", q:"A very short story is about an old woman who keeps setting a place at the table for her late husband. Which title does the most work?", options:[
+    {id:"w1u13-l5-x7", after:2, type:"mcq", q:"A very short story is about an old woman who keeps setting a place at the table for her late husband. Which title adds the most?", options:[
       {t:"“A Story About an Old Woman”", why:"The title only names the topic. Readers can see that from the story itself."},
       {t:"“Sadness”", why:"*Sadness* is a label for a feeling. It tells readers what they should feel."},
       {t:"“Places for Two”", ok:true, why:"The title points to the most important detail. It also has a second meaning, because the two shared a table and a life."},
@@ -982,7 +982,7 @@ ICA.addUnit({
       {t:"She is an unreliable narrator: her actions show more worry than she admits", ok:true, why:"She says that she isn’t worried, but at 2 a.m. she’s still rewriting her notes. Readers enjoy noticing this gap."},
       {t:"The story has quietly switched to an omniscient point of view, so we now see her from above", why:"The same “I” is still telling the story."},
       {t:"She is a very calm person", why:"A calm person wouldn’t rewrite her notes four times at 2 a.m."}]},
-    {id:"w1u13-q19", lesson:"w1u13-l3", level:2, q:"A story about a hungry boy at a festival. Which setting detail works hardest?", options:[
+    {id:"w1u13-q19", lesson:"w1u13-l3", level:2, q:"A story about a hungry boy at a festival. Which setting detail does the most for the story?", options:[
       {t:"The festival had forty stalls and two stages.", why:"Nobody at the festival would count the stalls, and least of all a hungry boy."},
       {t:"The smell of grilled corn followed him from stall to stall.", ok:true, why:"The boy is hungry, so he notices the smell of food, and it makes him want to eat even more."},
       {t:"The festival was first held a hundred years ago, when the town still had a river port.", why:"The boy doesn’t know this and wouldn’t think about it."},
@@ -1052,7 +1052,7 @@ ICA.addUnit({
       {t:"It explains where the ghosts come from", why:"The story explains almost nothing about the ghosts."},
       {t:"It gives the merchant a happy ending", why:"The merchant is terrified, and then the light goes out."},
       {t:"It introduces a new main character at the end, so the story can continue in a second part", why:"The noodle seller repeats the horror of the first meeting. He isn’t a new main character."}]},
-    {id:"w1u13-q33", lesson:"w1u13-l5", level:2, q:"Which title does the most work for a very short story about a girl waiting for a letter that never comes?", options:[
+    {id:"w1u13-q33", lesson:"w1u13-l5", level:2, q:"Which title adds the most to a very short story about a girl waiting for a letter that never comes?", options:[
       {t:"“A Girl”", why:"*A Girl* could be the title of almost any story."},
       {t:"“Waiting for a Letter That Never Comes”", why:"Readers would already know the ending from the title."},
       {t:"“My Story”", why:"*My Story* doesn’t tell readers anything."},

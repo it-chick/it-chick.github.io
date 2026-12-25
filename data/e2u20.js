@@ -42,7 +42,7 @@ ICA.addUnit({
         "Freedom of expression and its limits",
         "Privacy and surveillance",
         "Corruption and accountability",
-        "States of emergency, and a send-off for the primer"
+        "States of emergency, and a farewell to the primer"
       ]},
       "The lessons compare many countries. Countries make different choices about rights and courts, often for reasons rooted in their history. The aim is to understand those choices, not to rank them."
     ]},
@@ -989,7 +989,7 @@ ICA.addUnit({
     {h:"Affirmative action: a debated tool", body:[
       "**[[affirmative-action|Affirmative action]]** gives extra help or saved places to groups that have faced unfair treatment. It is also called positive action, or reservations in India. Countries use it in very different ways.",
       {list:[
-        "**India:** Article 15(4) of the constitution allows special measures for some groups. They include classes that are behind in social and school terms, and Scheduled Castes and Scheduled Tribes. India reserves a share of places for some of these groups in public universities, government jobs and legislatures.",
+        "**India:** Article 15(4) of the constitution allows special measures for some groups. They include classes that are behind socially and in education, and Scheduled Castes and Scheduled Tribes. India reserves a share of places for some of these groups in public universities, government jobs and legislatures.",
         "**Brazil:** a 2012 law (Law 12,711) reserves at least half of the places at federal universities for students who finished high school in public schools. Within that half, there are shares for poorer families and for Black, mixed-race and Indigenous students. Changes in 2016 and 2023 added people with disabilities and *quilombola* students (from communities founded by people who escaped slavery).",
         "**South Africa:** the Employment Equity Act (1998) applies to larger employers. They must plan how to hire and promote more people from groups held back under apartheid.",
         "**Malaysia:** the [[new-economic-policy|New Economic Policy]] began in 1971. Since then, some rules have favored the Malay and other Indigenous groups, who form the majority.",
@@ -1089,7 +1089,7 @@ ICA.addUnit({
       ]},
       "So, under Article 19, a limit must pass three tests: it is set by law, it serves one of the listed aims, and it is necessary. This is similar to the proportionality test in Lesson 3.",
       "Article 20 adds two things that states **must** ban by law. The first is propaganda for war. The second is “advocacy of national, racial or religious hatred that constitutes incitement to discrimination, hostility or violence.” In plain words: calls to hate a group that push people to harm or exclude it.",
-      "Article 20 sets a high bar. Offensive or shocking speech is not automatically incitement. To help courts and lawmakers, UN experts agreed the **Rabat Plan of Action** in 2012. It proposes six factors to judge whether speech reaches the level of criminal incitement:",
+      "Article 20 sets a high bar. Offensive or shocking speech is not automatically incitement. To help courts and lawmakers, UN experts agreed on the **Rabat Plan of Action** in 2012. It proposes six factors to judge whether speech reaches the level of criminal incitement:",
       {fig:'<svg viewBox="0 0 340 330"><text x="170" y="20" text-anchor="middle">Rabat Plan: six factors for incitement</text><rect class="d-sage" x="14" y="34" width="150" height="80" rx="10" stroke-width="2"/><text x="89" y="62" text-anchor="middle">1. Context</text><text class="s" x="89" y="84" text-anchor="middle">tensions, history,</text><text class="s" x="89" y="100" text-anchor="middle">who is at risk</text><rect class="d-sage" x="176" y="34" width="150" height="80" rx="10" stroke-width="2"/><text x="251" y="62" text-anchor="middle">2. Speaker</text><text class="s" x="251" y="84" text-anchor="middle">their position and</text><text class="s" x="251" y="100" text-anchor="middle">influence</text><rect class="d-lup" x="14" y="126" width="150" height="80" rx="10" stroke-width="2"/><text x="89" y="154" text-anchor="middle">3. Intent</text><text class="s" x="89" y="176" text-anchor="middle">meant to stir up</text><text class="s" x="89" y="192" text-anchor="middle">hatred, not careless</text><rect class="d-lup" x="176" y="126" width="150" height="80" rx="10" stroke-width="2"/><text x="251" y="154" text-anchor="middle">4. Content</text><text class="s" x="251" y="176" text-anchor="middle">what was said,</text><text class="s" x="251" y="192" text-anchor="middle">and its form</text><rect class="d-gold" x="14" y="218" width="150" height="80" rx="10" stroke-width="2"/><text x="89" y="246" text-anchor="middle">5. Extent</text><text class="s" x="89" y="268" text-anchor="middle">how public, how far</text><text class="s" x="89" y="284" text-anchor="middle">it spread</text><rect class="d-rose" x="176" y="218" width="150" height="80" rx="10" stroke-width="2"/><text x="251" y="246" text-anchor="middle">6. Likelihood</text><text class="s" x="251" y="268" text-anchor="middle">a real risk of harm</text><text class="s" x="251" y="284" text-anchor="middle">soon</text><text class="s" x="170" y="320" text-anchor="middle">All six are weighed together.</text></svg>', alt:"Six boxes in a grid. 1. Context: tensions, history, who is at risk. 2. Speaker: their position and influence. 3. Intent: meant to stir up hatred, not careless. 4. Content: what was said and its form. 5. Extent: how public, how far it spread. 6. Likelihood: a real risk of harm soon. A note says all six are weighed together.", cap:"The Rabat Plan’s six factors help separate offensive speech from incitement."}
     ]},
     {h:"Common kinds of limits", body:[
@@ -1358,7 +1358,7 @@ ICA.addUnit({
         "**Records:** court cases, audits and investigations. These measure enforcement as much as corruption: more cases may mean more corruption, or better police."
       ]},
       "The best-known measure is Transparency International’s **Corruption Perceptions Index (CPI)**. The CPI 2025 was published on 10 February 2026. It scores 182 countries and territories from **0 (highly corrupt) to 100 (very clean)**. It measures how much corruption people **believe** there is in the **public sector**. Each score combines at least three of 13 data sources. These are surveys and reports by experts and business people, from bodies such as the World Bank and the World Economic Forum. The global average in the 2025 index was 42.",
-      "Transparency International itself lists what the CPI does **not** measure. The list includes what ordinary citizens go through, tax fraud, and money laundering. It also leaves out corruption in private companies and in the informal economy.",
+      "Transparency International itself lists what the CPI does **not** measure. The list includes the experiences of ordinary citizens, tax fraud, and money laundering. It also leaves out corruption in private companies and in the informal economy.",
       {ex:"An imaginary country, Merala, appears in four CPI-style sources. After rescaling to 0–100, its scores are 38, 45, 41 and 40.\n\n**Step 1. Add the scores:** 38 + 45 + 41 + 40 = 164\n**Step 2. Divide by the number of sources:** 164 ÷ 4 = **41**\n\nNext year Merala scores 43. Has corruption fallen?\n\n**Step 3. Think about uncertainty.** The sources disagree with each other (38 to 45). A change of 2 points can come from one source changing its survey, not from real change. Transparency International publishes a margin of error for each score and advises checking whether a change is statistically significant.\n**Step 4. Remember what is measured.** A higher score means experts and business people **perceive** less public sector corruption. That may or may not match what ordinary citizens experience.\n\n**Common mistake:** treating a small score change, or a change in rank, as proof that corruption rose or fell.", label:"Example: averaging sources and reading a change"},
       {tip:"This unit doesn’t list country scores. If you look them up, write down the year and the source, and look at the score and its margin of error, not only the rank."}
     ]},
@@ -1430,14 +1430,14 @@ ICA.addUnit({
        "Note whether the report says if earlier recommendations were followed."
      ], write:"Report and date… Problem found… Body involved… Recommendation… Follow-up…"}
     ],
-    proof:"A map of three bodies that check power in one country. Who picks their heads, and who they report to. Notes on one dated report."
+    proof:"A map of three bodies that check power in one country. It shows who picks their heads and who they report to. Notes on one dated report."
    },
    read:[
     {book:"ospol", where:"Chapter 10 “Executives, Cabinets, and Bureaucracies”, section 10.7 “What Are the Purpose and Function of Bureaucracies?”, and Chapter 12 “The Media”, section 12.1 “The Media as a Political Institution: Why Does It Matter?”", note:"Background reading: how bureaucracies are organized and why the press matters for accountability. The book has no section on corruption measures."}
    ]
   },
-  /* ===================== LESSON 12 · States of emergency, and a send-off ===================== */
-  {id:"e2u20-l12", title:"States of emergency, and a send-off", minutes:75,
+  /* ===================== LESSON 12 · States of emergency, and a farewell ===================== */
+  {id:"e2u20-l12", title:"States of emergency, and a farewell", minutes:75,
    hook:{q:"South Africa’s constitution sets a time limit on a state of emergency. How long can it last before parliament must vote to extend it?", options:["7 days","21 days","6 months","As long as the president decides"], answer:1, reveal:"**21 days.** After that, the National Assembly must vote to extend it, for up to three months at a time. The first extension needs a majority of members; later ones need at least 60%. Each vote needs a public debate, and courts can review the declaration. Many constitutions limit emergency powers like this. This lesson explains why, and then closes the Political Science primer."},
    goals:[
      "Explain why states use emergency powers and what those powers usually include",
@@ -1487,9 +1487,9 @@ ICA.addUnit({
         "**Normalization:** emergency powers that become ordinary law. France, for example, was under a state of emergency from November 2015, after terrorist attacks in Paris, until November 2017. When it ended, a new law placed some of its powers in ordinary law. Supporters said this kept needed tools with more safeguards; critics said the exception had become permanent."
       ]},
       "The COVID-19 pandemic from 2020 tested these rules worldwide. Many governments declared emergencies or used special health laws to limit movement and gatherings. Some notified the UN of derogations under Article 4; many others did not. Courts in several countries reviewed the measures, and studies compared how well legislatures kept watch. People still debate which measures were necessary and proportionate.",
-      {key:"Emergency powers are a test of the rule of law. The best designs give speed for a short time, then require repeated approval, court review and respect for rights that can never be suspended."}
+      {key:"Emergency powers are a test of the rule of law. The best designs let the government act fast for a short time, then require repeated approval, court review and respect for rights that can never be suspended."}
     ]},
-    {h:"A send-off for the Political Science primer", body:[
+    {h:"A farewell to the Political Science primer", body:[
       "This is the last lesson of the Political Science primer. Thank you for working through it.",
       "Look at how far you have come. In **Unit 20** you asked what politics is. You met power, authority and [[legitimacy]], the state, ideas about society and theories of justice. In **Unit 21** you saw how constitutions divide power. You compared unitary and federal states, parliaments and presidents, and the range from democracy to autocracy. In **Unit 22** you studied elections, parties, polls and protest, and you counted seats with real formulas. In this unit you saw how law limits power. You met rights, courts, legal traditions and fair trials. Then came equality, free speech, privacy, checks on power and emergencies.",
       "You also practiced a way of thinking. Some habits are worth keeping every time you follow politics:",
@@ -1543,7 +1543,7 @@ ICA.addUnit({
       {t:"Judicial review", why:"In judicial review, a court checks a law. The question doesn’t mention a court."},
       {t:"Prior restraint", why:"Prior restraint means that speech is stopped before it’s published. This law is about emergency powers."}
     ]},
-    {id:"e2u20-l12-x6", after:4, type:"explain", q:"Choose two habits from the send-off and explain how you would use them to follow one political news story.", size:"3–5 sentences", model:"I would ask who holds power and who checks it. In a story about a new emergency decree, that means asking whether parliament must approve it and whether courts can review it. I would also read the primary text, such as the decree itself or the constitution’s emergency article on constituteproject.org, instead of relying on a summary. Then I would compare what the decree does with what the constitution allows.", points:["Names two habits from the lesson", "Applies them to a specific kind of story", "Shows a concrete step for each habit", "Stays descriptive rather than taking a political side"]}
+    {id:"e2u20-l12-x6", after:4, type:"explain", q:"Choose two habits from the end of this lesson and explain how you would use them to follow one political news story.", size:"3–5 sentences", model:"I would ask who holds power and who checks it. In a story about a new emergency decree, that means asking whether parliament must approve it and whether courts can review it. I would also read the primary text, such as the decree itself or the constitution’s emergency article on constituteproject.org, instead of relying on a summary. Then I would compare what the decree does with what the constitution allows.", points:["Names two habits from the lesson", "Applies them to a specific kind of story", "Shows a concrete step for each habit", "Stays descriptive rather than taking a political side"]}
    ],
    apply:{
     intro:"Close the primer by reading one more primary text and planning your next steps. This is reading and reflection only.",
@@ -1713,7 +1713,7 @@ ICA.addUnit({
      ],
      pro:[
       {h:"Strong and weak forms"},
-      "Mark Tushnet’s distinction: in **[[strong-form-judicial-review|strong-form review]]** (US, Germany, South Africa), a ruling that a law is unconstitutional has effect. South Africa’s section 172 lets courts suspend a declaration of invalidity so parliament can fix the law. In **[[weak-form-judicial-review|weak-form review]]**, the legislature keeps the last word. Under the UK Human Rights Act 1998, section 4(6), a declaration of incompatibility “does not affect the validity, continuing operation or enforcement” of the law. Canada’s Charter allows strong review, but section 33 lets legislatures override certain rights for five-year periods.",
+      "Mark Tushnet’s distinction: in **[[strong-form-judicial-review|strong-form review]]** (US, Germany, South Africa), a ruling that a law is unconstitutional means that the law can no longer be applied. South Africa’s section 172 lets courts suspend a declaration of invalidity so parliament can fix the law. In **[[weak-form-judicial-review|weak-form review]]**, the legislature keeps the last word. Under the UK Human Rights Act 1998, section 4(6), a declaration of incompatibility “does not affect the validity, continuing operation or enforcement” of the law. Canada’s Charter allows strong review, but section 33 lets legislatures override certain rights for five-year periods.",
       {h:"Access"},
       "Systems differ in who may ask and when: France’s Constitutional Council reviews many laws before they take effect; Germany allows abstract review and individual constitutional complaints; Colombia’s acción de tutela (Article 86) lets anyone ask any judge to protect a fundamental right, with a decision within ten days.",
       {h:"Debate"},
@@ -1847,7 +1847,7 @@ ICA.addUnit({
      pro:[
       {h:"Reading the Corruption Perceptions Index"},
       "The CPI 2025, published on 10 February 2026, scores 182 countries and territories from 0 (highly corrupt) to 100 (very clean); its global average was 42. It measures perceived public sector corruption. Each score combines at least three of 13 data sources: expert and business surveys and assessments from institutions such as the World Bank and the World Economic Forum. Countries with fewer than three sources are left out, which doesn’t mean they are corruption-free.",
-      "By Transparency International’s own account, the CPI doesn’t measure citizens’ direct experience, tax fraud, illicit financial flows, enablers such as lawyers and accountants, money laundering, private sector corruption or informal economies.",
+      "By Transparency International’s own account, the CPI doesn’t measure citizens’ direct experience, tax fraud, illicit financial flows, helpers such as lawyers and accountants who make corruption possible, money laundering, private sector corruption or informal economies.",
       "Each score has a margin of error; small changes may not be statistically significant. Rank changes can reflect other countries’ movements. Complement the CPI with experience surveys (asking people whether they paid a bribe) and with records, remembering that court cases measure enforcement as well as wrongdoing.",
       {h:"Debates"},
       "Scholars debate culture versus institutions as causes, which reforms work, and whether perception indexes reflect international business views more than citizens’ experience. Defenders reply that combining sources reduces bias and draws attention to a hidden problem."
@@ -1864,7 +1864,7 @@ ICA.addUnit({
       "A **[[state-of-emergency|state of emergency]]** is a short-term legal status that gives a government extra powers during a crisis such as a war, disaster or epidemic. Powers may include decrees, curfews and limits on movement or gatherings.",
       "The risk is that leaders keep the extra power after the crisis. So most constitutions set limits: short time periods, votes in parliament to extend, review by courts, and rights that can never be suspended.",
       "The Roman Republic faced the same problem. It could appoint a dictator in a crisis, but only for a fixed time, usually up to six months.",
-      {key:"Good emergency rules give speed for a short time, then require repeated approval."}
+      {key:"Good emergency rules let the government act fast for a short time, then require repeated approval."}
      ],
      builder:[
       {h:"ICCPR Article 4"},
@@ -1878,7 +1878,7 @@ ICA.addUnit({
       "Carl Schmitt wrote in 1922 that the sovereign is the one who decides on the exception. Schmitt later supported the Nazi regime, and his account is often read as a warning. Most constitutional designs since 1945 try to bring the emergency under law: time limits, parliamentary votes with rising thresholds, judicial review, non-derogable rights, bans on amending the constitution or dissolving parliament during emergencies, and sunset clauses.",
       "South Africa’s section 37 also requires a public debate for each extension, allows derogation only as strictly required, and sets detention safeguards, including court review within ten days.",
       {h:"Risks"},
-      "Political scientists worry about **abuse** (emergencies declared to silence opponents or delay elections, a tool of [[democratic-backsliding|democratic backsliding]]) and **normalization** (emergency powers moving into ordinary law). France’s state of emergency lasted from November 2015 to November 2017; a new law then placed some of its powers in ordinary law, which supporters saw as safeguarded continuity and critics as a permanent exception.",
+      "Political scientists worry about **abuse** (emergencies declared to silence opponents or delay elections, a tool of [[democratic-backsliding|democratic backsliding]]) and **normalization** (emergency powers moving into ordinary law). France’s state of emergency lasted from November 2015 to November 2017; a new law then placed some of its powers in ordinary law, which supporters saw as a way to keep needed powers with safeguards, and critics as a permanent exception.",
       "During the COVID-19 pandemic from 2020, many governments used emergency or special health powers. Some notified derogations under Article 4; many did not. Courts and legislatures reviewed measures with very different intensity, and debate continues about which were necessary and proportionate."
      ]
     },
@@ -1904,7 +1904,7 @@ ICA.addUnit({
    {id:"judicial-independence", term:"Judicial independence", def:"Judges’ freedom to decide cases on the law and facts, without pressure from governments, parties or other powerful actors.", codex:"courts-judicial-review"},
    {id:"judicial-review", term:"Judicial review", def:"The power of courts to check whether laws or government actions agree with the constitution or other higher law.", codex:"courts-judicial-review"},
    {id:"constitutional-court", term:"Constitutional court", def:"A special court whose main job is to decide constitutional questions, such as whether a law agrees with the constitution.", codex:"courts-judicial-review"},
-   {id:"strong-form-judicial-review", term:"Strong-form judicial review", def:"Judicial review in which a court’s ruling that a law is unconstitutional has effect: the law can no longer be applied unless the constitution is changed.", codex:"courts-judicial-review"},
+   {id:"strong-form-judicial-review", term:"Strong-form judicial review", def:"Judicial review in which a court’s ruling that a law is unconstitutional means that the law can no longer be applied unless the constitution is changed.", codex:"courts-judicial-review"},
    {id:"weak-form-judicial-review", term:"Weak-form judicial review", def:"Judicial review in which courts can say a law conflicts with rights, but the legislature keeps the final word.", codex:"courts-judicial-review"},
    {id:"common-law", term:"Common law", def:"A legal tradition from England in which judges’ past decisions (precedent) are an important source of law alongside statutes.", codex:"legal-traditions"},
    {id:"civil-law-system", term:"Civil law system", def:"A legal tradition, rooted in Roman law, built on comprehensive written codes. Judges apply the codes, and past decisions guide but rarely bind.", codex:"legal-traditions"},

@@ -6,7 +6,7 @@ ICA.addUnit({
   n:12,
   title:"Reading and listening strategies",
   icon:"🎧",
-  blurb:"The last unit of Japanese Foundations. Long sentences and the writer’s point; connectors and two model texts. Brochures, notices, work emails and stories. Listening for gist and detail, long talks, notes and quick replies. Fillers, soft refusals, casual speech and shadowing. Using machine translation and AI tutors well. Easy news and graded readers. Last, the JLPT N3, a plan after N3, the bridge to Academic Japanese and a send-off.",
+  blurb:"The last unit of Japanese Foundations. Long sentences and the writer’s point; connectors and two model texts. Brochures, notices, work emails and stories. Listening for gist and detail, long talks, notes and quick replies. Fillers, soft refusals, casual speech and shadowing. Using machine translation and AI tutors well. Easy news and graded readers. Last, the JLPT N3, a plan after N3, the bridge to Academic Japanese and a goodbye.",
   goals:[
     "Find the writer’s point in N3 essays and explanations, using sentence skeletons, text shapes, view endings and connectors",
     "Find information in brochures, notices and work emails, write a short notice and reply, and infer what stories leave unsaid",
@@ -128,7 +128,7 @@ ICA.addUnit({
                 ["[双括型]{そうかつがた}", "At the start and again at the end", "Reports and longer essays"]
               ]
             },
-            "The names are built from [頭]{とう} (head), [尾]{び} (tail) and [双]{そう} (both), plus [括]{かつ} (to tie up): where the text ties up its idea. You don’t need to use the names, but you do need the habit they describe.",
+            "The names are built from [頭]{とう} (head), [尾]{び} (tail) and [双]{そう} (both), plus [括]{かつ} (to tie up): where the text sums up its idea. You don’t need to use the names, but you do need the habit they describe.",
             {
               fig:"<svg viewBox=\"0 0 340 396\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Where the point goes</text><text x=\"12\" y=\"46\">頭括型: point first</text><rect class=\"d-gold\" x=\"12\" y=\"56\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"2\"/><text x=\"49\" y=\"81\" text-anchor=\"middle\">Point</text><rect class=\"d-panel\" x=\"92\" y=\"56\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"129\" y=\"81\" text-anchor=\"middle\" class=\"s\">Reason</text><rect class=\"d-panel\" x=\"172\" y=\"56\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"209\" y=\"81\" text-anchor=\"middle\" class=\"s\">Example</text><rect class=\"d-panel\" x=\"252\" y=\"56\" width=\"76\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"290\" y=\"81\" text-anchor=\"middle\" class=\"s\">Detail</text><text x=\"12\" y=\"140\">尾括型: point last</text><rect class=\"d-panel\" x=\"12\" y=\"150\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"49\" y=\"175\" text-anchor=\"middle\" class=\"s\">Topic</text><rect class=\"d-panel\" x=\"92\" y=\"150\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"129\" y=\"175\" text-anchor=\"middle\" class=\"s\">Example</text><rect class=\"d-panel\" x=\"172\" y=\"150\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"209\" y=\"175\" text-anchor=\"middle\" class=\"s\">Reason</text><rect class=\"d-gold\" x=\"252\" y=\"150\" width=\"76\" height=\"40\" rx=\"6\" stroke-width=\"2\"/><text x=\"290\" y=\"175\" text-anchor=\"middle\">Point</text><text x=\"12\" y=\"234\">双括型: point first and last</text><rect class=\"d-gold\" x=\"12\" y=\"244\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"2\"/><text x=\"49\" y=\"269\" text-anchor=\"middle\">Point</text><rect class=\"d-panel\" x=\"92\" y=\"244\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"129\" y=\"269\" text-anchor=\"middle\" class=\"s\">Reason</text><rect class=\"d-panel\" x=\"172\" y=\"244\" width=\"74\" height=\"40\" rx=\"6\" stroke-width=\"1.5\"/><text x=\"209\" y=\"269\" text-anchor=\"middle\" class=\"s\">Example</text><rect class=\"d-gold\" x=\"252\" y=\"244\" width=\"76\" height=\"40\" rx=\"6\" stroke-width=\"2\"/><text x=\"290\" y=\"269\" text-anchor=\"middle\">Point</text><rect class=\"d-sage\" x=\"12\" y=\"310\" width=\"316\" height=\"74\" rx=\"8\" stroke-width=\"1.5\"/><text x=\"24\" y=\"334\">In an essay, read the last</text><text x=\"24\" y=\"354\">paragraph most carefully,</text><text x=\"24\" y=\"374\" class=\"s\">then check the turn after しかし</text></svg>",
               alt:"Three rows of four boxes. 頭括型, point first: Point, Reason, Example, Detail. 尾括型, point last: Topic, Example, Reason, Point. 双括型, point first and last: Point, Reason, Example, Point. A note below says: in an essay, read the last paragraph most carefully, then check the turn after しかし.",
@@ -786,7 +786,7 @@ ICA.addUnit({
             },
             "Strategy check: Hiroyuki-san’s three conditions (time, price, who may join) each removed a class, and a note, not the table, decided the last one. This is typical of information retrieval. The table gives you the candidates, and the notes decide between them.",
             {
-              tip:"Price questions are where the notes bite. Here, [全]{ぜん}[回]{かい}分 tells you the price is for the whole course, not for each session. If it said 1[回]{かい} 1,000円, a four-session class would cost 4,000 yen."
+              tip:"The notes matter most in price questions. Here, [全]{ぜん}[回]{かい}分 tells you the price is for the whole course, not for each session. If it said 1[回]{かい} 1,000円, a four-session class would cost 4,000 yen."
             }
           ]
         },
@@ -1176,7 +1176,7 @@ ICA.addUnit({
                 ["An action", "ビニール[傘]{かさ}も持って家を出るようになった", "She wants to return the umbrella"],
                 ["Speech style", "ぼく, and です・ます to a stranger", "A boy speaking politely to an adult he doesn’t know"],
                 ["Grammar", "走っていってしまった", "He left before she could answer"],
-                ["The ending", "今度は、私の[番]{ばん}ですね", "Kindness passed back: the story comes full circle"]
+                ["The ending", "今度は、私の[番]{ばん}ですね", "Kindness passed back: the story ends the way it began"]
               ]
             },
             {
@@ -1187,7 +1187,7 @@ ICA.addUnit({
         {
           h:"Negatives that don’t mean “no”",
           body:[
-            "Practical texts and stories at N3 like partial and double negatives. Read them slowly: the answer often hangs on one.",
+            "Practical texts and stories at N3 like partial and double negatives. Read them slowly: the answer often depends on one.",
             {
               table:[
                 ["Pattern", "Meaning", "Example"],
@@ -1747,7 +1747,7 @@ ICA.addUnit({
           h:"Long talks: listening for the speaker’s idea",
           body:[
             "In [概要]{がいよう}[理解]{りかい} you hear a talk with no question first. Then you get a question about the whole talk: what the speaker most wants to say, or what the talk is about. Listen for the topic at the start, the turn, and the conclusion.",
-            "Try it now. The next item plays a short radio talk (Transcript 3) once, without the words. Listen to the end before you choose: the words appear after you answer, and the card after that takes the talk apart."
+            "Try it now. The next item plays a short radio talk (Transcript 3) once, without the words. Listen to the end before you choose: the words appear after you answer, and the card after that explains the talk step by step."
           ]
         },
         {
@@ -2160,7 +2160,7 @@ ICA.addUnit({
           body:[
             "In [即時]{そくじ}[応答]{おうとう} (quick response) items, this is exactly what is tested: does the reply fit what the speaker really means? To 「それはちょっと……。」 a natural reply is 「そうですか。じゃあ、また今度。」, not a cheerful 「よかったです。」",
             {
-              warn:"These are tendencies, not codes. Context and tone decide. 「ちょっと……いいよ、行く！」 said with a laugh is a yes. When the meaning matters, a kind line such as 「[無理]{むり}しなくていいですよ。」 (“You don’t have to push yourself.”) makes it easy for the other person to say no clearly."
+              warn:"These are tendencies, not fixed rules. Context and tone decide. 「ちょっと……いいよ、行く！」 said with a laugh is a yes. When the meaning matters, a kind line such as 「[無理]{むり}しなくていいですよ。」 (“You don’t have to push yourself.”) makes it easy for the other person to say no clearly."
             }
           ]
         },
@@ -2386,7 +2386,7 @@ ICA.addUnit({
               list:[
                 "**Gist:** Aoi went to the mountains on her own on Sunday, and the two plan to go together.",
                 "**Sunday:** 山が見たくなっちゃって, [一人]{ひとり}で電車[乗]{の}って行ってきた: she suddenly felt like seeing the mountains and went by train alone. に is dropped after 電車.",
-                "**When:** でも turns again: next week Kaito has a shift at work (バイト入れちゃった), so [再来週]{さらいしゅう}, the week after next.",
+                "**When:** でも changes the plan again: next week Kaito has a shift at work (バイト入れちゃった), so [再来週]{さらいしゅう}, the week after next.",
                 "**Who checks the trains:** Aoi. [調]{しら}べとく is [調]{しら}べておく: I’ll look them up (in advance).",
                 "**Casual forms:** 書いてた, なっちゃって, すっごく (a strong すごく), 行く行く (an eager yes), じゃ (じゃあ), かも."
               ]
@@ -2738,7 +2738,7 @@ ICA.addUnit({
             {
               list:[
                 "**[[back-translation|Back-translation]]** (round-trip translation): translate the tool’s Japanese back into English, if possible with a different tool, and compare it with what you meant. If the meaning changed, something went wrong.",
-                "**A dictionary**: look up the words that carry the weight (verbs, keigo, set phrases, names) in a dictionary such as Jisho.org ([[jisho-tool]]), and read the tags as well as the meaning. Jisho marks [拝見]{はいけん}, for example, as “Humble (kenjougo) language”."
+                "**A dictionary**: look up the words that matter most (verbs, keigo, set phrases, names) in a dictionary such as Jisho.org ([[jisho-tool]]), and read the tags as well as the meaning. Jisho marks [拝見]{はいけん}, for example, as “Humble (kenjougo) language”."
               ]
             },
             {
@@ -3342,7 +3342,7 @@ ICA.addUnit({
             "NHK, Japan’s public broadcaster, runs a news site in easy Japanese for foreign residents and children: [[news-easy|NHKやさしいことばニュース]] (NEWS WEB EASY). It is at [news.web.nhk/news/easy/](https://news.web.nhk/news/easy/). It is free to read, and the page does not ask you to log in ({{reading-news-japanese}}).",
             "Reviews describe furigana over the kanji (which you can switch off), audio of the articles, and short explanations of harder words. Check what the site offers when you visit, as features change.",
             {
-              warn:"Since NHK’s online services became NHK ONE in October 2025, the site shows a confirmation screen. You check a box to confirm you have read a notice, and you choose a use (household, business or school) and a region. NHK says this guidance keeps appearing until its contract check is completed. The notice explains two things. Under Japan’s Broadcast Act, a household without a reception contract that uses NHK ONE needs one. Households that already have a contract pay nothing extra. Read the notice and decide for yourself. Graded readers (below) are a good alternative that needs no screen."
+              warn:"Since NHK’s online services became NHK ONE in October 2025, the site shows a confirmation screen. You check a box to confirm you have read a notice, and you choose a use (household, business or school) and a region. NHK says this guidance keeps appearing until its contract check is completed. The notice explains two things. Under Japan’s Broadcast Act, a household without a reception contract that uses NHK ONE needs one. Households that already have a contract pay nothing extra. Read the notice and decide for yourself. Graded readers (below) are a good alternative that has no confirmation screen."
             },
             "Easy news articles follow a pattern: a headline, a first sentence with the main facts (who, what, where), then details and someone’s comment. Imagine this one appeared today:",
             {
@@ -3597,7 +3597,7 @@ ICA.addUnit({
     },
     {
       id:"e3u12-l5",
-      title:"The JLPT N3, a plan after N3, and a send-off",
+      title:"The JLPT N3, a plan after N3, and a goodbye",
       minutes:60,
       hook:{
         q:"In the JLPT N3, Cheska scores 45 in Language Knowledge, 42 in Reading and 17 in Listening: 104 out of 180, above the passing score of 95. Does she pass?",
@@ -3608,7 +3608,7 @@ ICA.addUnit({
           "No, because Reading is below 45"
         ],
         answer:0,
-        reveal:"**No.** To pass the N3 you need a total of at least 95 **and** at least 19 in each of the three scoring sections. A high total cannot make up for one low section, so 17 in Listening means a fail. It is the most common surprise about JLPT results. This lesson goes through the N3 as it is in 2026, then a plan for after N3, the step into Academic Japanese, and a send-off."
+        reveal:"**No.** To pass the N3 you need a total of at least 95 **and** at least 19 in each of the three scoring sections. A high total cannot make up for one low section, so 17 in Listening means a fail. It is the most common surprise about JLPT results. This lesson goes through the N3 as it is in 2026, then a plan for after N3, the step into Academic Japanese, and a goodbye."
       },
       goals:[
         "Describe the JLPT N3 sections, item types, scoring and passing scores",
@@ -3776,7 +3776,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"A send-off",
+          h:"A goodbye",
           body:[
             "**A model answer for Your turn 3.** ひらがなとカタカナが読めるようになった。[簡単]{かんたん}なメールが書けるようになった。日本語のニュースが少しわかるようになった。友だちと日本語で話すことができる。店で[敬語]{けいご}を聞いても、あまり[困]{こま}らなくなった。 Keep yours, and read them again in six months.",
             "You started this track with あ, い, う. You have now met the kana, more than 600 kanji, the grammar of three JLPT levels, plain and polite speech, and keigo. You have also learned strategies to read and listen to real Japanese.",
@@ -4255,7 +4255,7 @@ ICA.addUnit({
           "**The JLPT N3 Listening section** (40 minutes) has five item types, in this order: [課題]{かだい}[理解]{りかい} (task-based comprehension: what will the person do next), ポイント[理解]{りかい} (comprehension of key points: the question is given first), [概要]{がいよう}[理解]{りかい} (comprehension of general outline: the speaker’s idea from the whole talk), 発話[表現]{ひょうげん} (verbal expressions: what to say in a situation shown in a picture) and [即時]{そくじ}[応答]{おうとう} (quick response: the right reply to a short remark). The section time can vary slightly with the length of the recordings.",
           "**Why plans change in test conversations.** [課題]{かだい}[理解]{りかい} measures whether you can extract what is needed to solve a task and identify the next action, so conversations include options that are raised and dropped. Real planning sounds like this too.",
           "**Register as a clue.** Who speaks casually and who stays polite often tells you who is senior; men’s and women’s speech, and ぼく or 私, can also help you tell speakers apart.",
-          "**Intonation.** A rising voice turns a casual sentence into a question (行く？); a long, falling そうですね…… is usually thinking time. Listen to the tune as well as the words."
+          "**Intonation.** A rising voice turns a casual sentence into a question (行く？); a long, falling そうですね…… is usually thinking time. Listen to the rise and fall of the voice as well as the words."
         ]
       },
       related:["reading-strategies-japanese", "jlpt-n3-overview", "casual-conversation", "natural-japanese-input"],
@@ -4300,7 +4300,7 @@ ICA.addUnit({
         pro:[
           "**From easy news to regular news.** Easy-news articles are rewritten versions of regular news, with shorter sentences and easier words. Reading the same story in both is a strong exercise: the regular version uses more kango and the written style (〜した, 〜とみられる).",
           "**Reading regular news.** On a computer, pop-up reading tools help with kanji ({{japanese-reading-tools}}). Expect the hearsay and source forms above everywhere: news separates what is known from who said it.",
-          "**Alternatives without the screen.** If you prefer not to use NHK ONE, free graded readers (NPO多言語多読) and the reading activities in IRODORI give similar practice. Access conditions can change: check the site itself.",
+          "**Alternatives without the confirmation screen.** If you prefer not to use NHK ONE, free graded readers (NPO多言語多読) and the reading activities in IRODORI give similar practice. Access conditions can change: check the site itself.",
           "**News words worth learning early:** [政府]{せいふ} (government), [発表]{はっぴょう}する (announce), [調査]{ちょうさ} (survey), 〜によると (according to), 〜ということです (it is reported), 〜とみられる (it is thought that). They come back in almost every article.",
           "**Things we could not confirm.** This entry reports the confirmation screen and the reception-contract notice from NHK’s own pages in November 2026; what a visitor outside Japan sees, and which features each article has, may differ."
         ]
@@ -5437,7 +5437,7 @@ ICA.addUnit({
       id:"e3u12-q53",
       lesson:"e3u12-l11",
       level:2,
-      q:"Cheska wants to ask Prof. Ōnishi what she did on the weekend. A chatbot suggests 「あなたは[週末]{しゅうまつ}、何をしましたか。」 What is the problem?",
+      q:"Cheska wants to ask Prof. Ōnishi what the professor did on the weekend. A chatbot suggests 「あなたは[週末]{しゅうまつ}、何をしましたか。」 What is the problem?",
       options:[
         {
           t:"あなた can sound rude to a teacher; use 先生 or no word",

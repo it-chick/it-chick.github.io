@@ -93,7 +93,7 @@ ICA.addUnit({
       "To [[deploy]] a site means to copy its files to the host and make that version the live one. Every time you change something and want the world to see it, you deploy again.",
       {ol:[
         "**Change** files on your device or in an online editor.",
-        "**Upload** them to the host, or to a store that the host watches, such as a GitHub [[repository]] (Lesson 3).",
+        "**Upload** them to the host, or to a storage place that the host watches, such as a GitHub [[repository]] (Lesson 3).",
         "**Build**, if needed. Some tools turn templates or notes into HTML first; that step is called a **build**. Plain HTML, CSS and JavaScript files need no build.",
         "**Publish**: the host swaps the new version in."
       ]},
@@ -202,7 +202,7 @@ ICA.addUnit({
         "**Paid hosting.** MDN says some services cost “a small amount per month (say $5-10)”. You need it for dynamic sites, for business uses that free plans don’t allow, or for more traffic than a free plan allows.",
         "**Extras.** Email at your own domain, form services and visitor statistics often have free plans with paid upgrades."
       ]},
-      {ex:"Rodrigo pays his own way while he studies. He wants a site for his drawings at its own domain.\n\nHosting on GitHub Pages: $0.\nDomain: an offer of $3 for the first year, then $16 a year.\n\nOver three years: 3 + 16 + 16 = $35.\nNot 3 × 3 = $9, which wrongly uses the first-year price every year.", label:"Example", mono:true},
+      {ex:"Rodrigo pays for everything himself while he studies. He wants a site for his drawings at its own domain.\n\nHosting on GitHub Pages: $0.\nDomain: an offer of $3 for the first year, then $16 a year.\n\nOver three years: 3 + 16 + 16 = $35.\nNot 3 × 3 = $9, which wrongly uses the first-year price every year.", label:"Example", mono:true},
       {h:"Your turn 1"},
       "On the Blank page, delete your lines from Lesson 1 in the HTML tab, but keep the heading and paragraph. In the **JavaScript** tab, delete everything and type a script that works out Rodrigo’s cost both ways:",
       {code:'console.log(3 + 16 + 16);\nconsole.log(3 * 3);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
@@ -364,7 +364,7 @@ ICA.addUnit({
         "The file list shows `index.html` beside `README.md`, not inside a folder.",
         "Open `index.html`. The first line is `<!doctype html>` and the last is `</html>`. If GitHub’s editor added extra characters while you typed (some editors add a closing tag for you), open the file again with the pencil button (**Edit**), remove them, and commit."
       ]},
-      {tip:"Commit messages are your site’s diary. “Fix the opening hours” tells you more in a year’s time than “update”. Lesson 10 uses them to undo a mistake."}
+      {tip:"Commit messages are your site’s diary. “Fix the opening hours” tells you more a year from now than “update”. Lesson 10 uses them to undo a mistake."}
     ]},
     {h:"Turn on GitHub Pages", body:[
       {ol:[
@@ -651,7 +651,7 @@ ICA.addUnit({
     ]},
     {h:"A custom 404 page", body:[
       "GitHub Pages shows a plain 404 page of its own when an address doesn’t exist. You can make a friendlier one: create a file named `404.html` at the top level of your publishing source. Visitors who follow an old link or mistype an address then see your page, with a way home.",
-      "There is one catch. Your 404 page is shown **at the wrong address the visitor asked for**, such as `/garden-club/old/menu`. Relative paths are worked out from that wrong address.",
+      "There is one problem to watch for. Your 404 page is shown **at the wrong address the visitor asked for**, such as `/garden-club/old/menu`. Relative paths are worked out from that wrong address.",
       {h:"Your turn 3"},
       "First, on the Blank page, replace your script from Your turn 1 in the **JavaScript** tab with this one. It pretends a visitor asked for an old address that doesn’t exist:",
       {code:'const wrong = "https://your-username.github.io/garden-club/old/menu";\nconsole.log(new URL("style.css", wrong).href);\nconsole.log(new URL("/garden-club/style.css", wrong).href);', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
@@ -680,7 +680,7 @@ ICA.addUnit({
       {t:"Rename `index.html` to `Index.html`", why:"File names are case-sensitive, and Pages looks for `index.html` in lower case. This change would make things worse."},
       {t:"Wait 24 hours for the 404 to clear", why:"Waiting won’t help, because the file really is in the wrong place."}
     ]},
-    {id:"t2u5-l2-x8", type:"explain", after:2, q:"Lin’s new repository holds `Index.html` and `style.css`, and no README. She turns on Pages, but her site’s address shows a 404. Explain the likely cause and the fix.", size:"2–3 sentences", hint:"What exact name does GitHub Pages look for?", model:"GitHub Pages looks for a home page named exactly `index.html`, in lower case, at the top level of the publishing source. File names on a web server are case-sensitive, so `Index.html` is a different name and doesn’t count. With no `index.html` and no README to fall back on, the address shows a 404. The fix is to rename the file to `index.html`: open it, select the pencil, change the name and commit. Then wait for the green check mark and look again in a private tab.", points:["Says Pages looks for a file named exactly `index.html`", "Says file names are case-sensitive, so `Index.html` doesn’t count", "Fixes it by renaming the file to `index.html` on GitHub", "Mentions waiting for the deploy or checking in a private tab"]},
+    {id:"t2u5-l2-x8", type:"explain", after:2, q:"Lin’s new repository holds `Index.html` and `style.css`, and no README. She turns on Pages, but her site’s address shows a 404. Explain the likely cause and the fix.", size:"2–3 sentences", hint:"What exact name does GitHub Pages look for?", model:"GitHub Pages looks for a home page named exactly `index.html`, in lower case, at the top level of the publishing source. File names on a web server are case-sensitive, so `Index.html` is a different name and doesn’t count. With no `index.html` and no README to show instead, the address shows a 404. The fix is to rename the file to `index.html`: open it, select the pencil, change the name and commit. Then wait for the green check mark and look again in a private tab.", points:["Says Pages looks for a file named exactly `index.html`", "Says file names are case-sensitive, so `Index.html` doesn’t count", "Fixes it by renaming the file to `index.html` on GitHub", "Mentions waiting for the deploy or checking in a private tab"]},
     {id:"t2u5-l2-x6", type:"mcq", after:3, q:"Hana’s latest deploy shows a red cross. The log ends with a message that the deployment timed out, and her only change was one line of text. GitHub’s status page shows an incident affecting Pages. What should she do?", options:[
       {t:"Wait for the incident to clear, then re-run the failed job (or commit again)", ok:true, why:"Hana’s files didn’t cause this failure. When GitHub is working again, she can re-run the job or commit a small change to start a fresh deploy."},
       {t:"Delete the repository and start again", why:"The repository is fine. If she deleted it, she’d lose its history and break the address, and she’d gain nothing."},
@@ -736,7 +736,7 @@ ICA.addUnit({
       {list:[
         "**It’s a registration for a period**, often one to ten years. You renew to keep it.",
         "**Compare renewal prices** as well as first-year offers (Lesson 2). MDN says a domain name “usually costs $5-15 per year”.",
-        "**Turn on auto-renew** and keep the account’s email address up to date. Registrars send reminder emails before the date, to the address on file.",
+        "**Turn on auto-renew** and keep the account’s email address up to date. Registrars send reminder emails before the date, to the address they have for you.",
         "**Protect the registrar account** with a strong password and two-factor authentication. Whoever controls that account controls where your name points."
       ]},
       "**If it expires,** the website and any email at that name stop working, at once or after a short while. Many registrars let you renew for some time after the date, sometimes for an extra fee. After that, the name is released, and anyone can register it. Endings for countries (such as `.de` or `.jp`) set their own rules.",
@@ -823,7 +823,7 @@ ICA.addUnit({
       {t:"His site and email stop, but he can likely still renew it", ok:true, why:"Registrars cut off an expired domain at some point before they delete it. For generic domains, there’s usually time to renew after expiry. ICANN describes a 30-day Redemption Grace Period before the domain is released."},
       {t:"Nothing changes; once registered, a domain is his forever", why:"You register a domain for the period you pay for. If you don’t renew it, you lose it."},
       {t:"The domain is immediately registered by someone else", why:"Generic domains go through grace periods first, so Dmitri still has time to act."},
-      {t:"Only the email stops; the website keeps working for good", why:"The website and the email both depend on the domain’s DNS. When the registrar cuts off the expired domain, both stop."}
+      {t:"Only the email stops; the website keeps working permanently", why:"The website and the email both depend on the domain’s DNS. When the registrar cuts off the expired domain, both stop."}
     ]},
     {id:"t2u5-l3-x2", type:"match", after:2, q:"Match each DNS record type with what it does.", pairs:[
       ["A","Points a name to an IPv4 address","For an apex domain, GitHub Pages gives you four IPv4 addresses to use in A records."],
@@ -914,17 +914,17 @@ ICA.addUnit({
       {tip:"Lab scores change a little from one run to the next, because the test conditions change. Don’t chase a number. Read the suggestions under the score and fix the biggest ones."},
       "On a computer, Lighthouse is also built into Chrome and Edge. Open the developer tools ([[kbd:F12]] on Windows 10 or 11; [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]] on a Mac), choose the **Lighthouse** panel and select **Analyze page load**."
     ]},
-    {h:"Images: the usual cause", body:[
+    {h:"Images: the usual cause of slow pages", body:[
       "An image has two sizes. Its **dimensions** are its width and height in pixels. Its **file size** is how many bytes must be downloaded. A camera photo can be thousands of pixels wide and several megabytes (MB). A web page rarely shows a photo wider than about 1,000 to 1,600 pixels.",
       {fig:'<svg viewBox="0 0 340 310"><text x="170" y="20" text-anchor="middle">From the camera: 4000 × 3000</text><rect class="d-soft" x="20" y="30" width="300" height="225" stroke-width="2"/><path class="d-soft" d="M80 30L80 255M140 30L140 255M200 30L200 255M260 30L260 255M20 75L320 75M20 120L320 120M20 165L320 165M20 210L320 210" stroke-width="1"/><rect class="d-rose" x="20" y="30" width="60" height="45" stroke-width="3"/><rect class="d-panel" x="84" y="44" width="116" height="20" stroke-width="0"/><text class="s" x="88" y="58">shown: 800 × 600</text><rect class="d-panel" x="132" y="134" width="136" height="24" stroke-width="0"/><text x="200" y="151" text-anchor="middle">12 million pixels</text><text x="20" y="280">On screen it fills 1 of these 25 boxes:</text><text x="20" y="300">0.48 million pixels, 4% of the photo.</text></svg>', alt:"A large rectangle representing a 4000 by 3000 pixel camera photo, 12 million pixels, divided into a 5 by 5 grid. One small box in the top-left corner, outlined in rose, is labeled shown: 800 by 600. Text below: on screen it fills 1 of these 25 boxes, 0.48 million pixels, 4% of the photo.", cap:"A fifth of the width times a fifth of the height is a twenty-fifth of the pixels."},
       {h:"Your turn 1"},
-      "Check the hook’s answer with JavaScript. On the Blank page, in the **JavaScript** tab, delete everything and type:",
+      "Check the answer to the first question with JavaScript. On the Blank page, in the **JavaScript** tab, delete everything and type:",
       {code:'console.log(4000 * 3000);\nconsole.log(800 * 600);\nconsole.log((800 * 600) / (4000 * 3000));', lang:"js", label:"Type this in the JavaScript tab", weblab:"wl-scratch"},
       "Look at the Console. Expected: `12000000` (the photo’s pixels), `480000` (the pixels shown) and `0.04`, which is 4 in every 100. Now change `800 * 600` to `1600 * 1200` in the last line: a photo saved at twice the shown size. Expected: `0.16`. Even at twice the size, most of the original photo isn’t needed."
     ]},
     {h:"Resize, compress, choose a format", body:[
       {ol:[
-        "**Resize** the photo to about the largest size the page shows it. MDN notes that very few people see any gain beyond twice the shown size, even on sharp screens. So twice the shown size is a sensible most.",
+        "**Resize** the photo to about the largest size the page shows it. MDN notes that very few people see any gain beyond twice the shown size, even on sharp screens. So twice the shown size is a sensible maximum.",
         "**Compress** it: save it at a sensible quality. MDN suggests that a JPEG quality around 75% gives good results. Free tools such as **Squoosh** (`squoosh.app`) work in the browser and show the result next to the original.",
         "**Choose the format** for the kind of picture:"
       ]},
@@ -949,7 +949,7 @@ ICA.addUnit({
       {ol:[
         "Open the Web Lab challenge **Add an image with alt text** (the Practice link below). If you did it in Unit 1 or 2, tap **Start again**.",
         "Under the heading, add the photo `tomatoes.jpg` with alt text that describes it (a basket of red tomatoes). This time also give it `width=\"800\"`, `height=\"600\"` and `loading=\"lazy\"`. Write all of them inside the one `<img>` tag, with a space between them.",
-        "Press **Check**. You should see a ✓. The extra attributes don’t change what is checked, but they are now a habit."
+        "Press **Check**. You should see a ✓. The extra attributes don’t change what is checked, but it’s good to make them a habit now."
       ]},
       {lab:"wl-image", t:"Challenge: Add an image with alt text"}
     ]},
@@ -1117,7 +1117,7 @@ ICA.addUnit({
   /* ===================== LESSON 9 · A first accessibility check ===================== */
   {id:"t2u5-l10", title:"A first accessibility check", minutes:65,
    hook:{q:"A screen reader reads a page aloud. It reaches an image whose HTML is `<img src=\"IMG_2041.jpg\">`, with no alt text. What might the listener hear?", options:["Nothing at all","Something like “image, I M G underscore 2041 dot jpg”","A description of the photo, made by the browser","The page’s title"], answer:1,
-     reveal:"Often the file name, read letter by letter. Without alt text, some screen readers fall back to the file name, which tells the listener nothing. Alt text is one of several small things in your HTML that decide whether everyone can use your site. In this lesson you write them, then check a live site with free tools and your own keyboard."},
+     reveal:"Often the file name, read letter by letter. Without alt text, some screen readers read the file name instead, which tells the listener nothing. Alt text is one of several small things in your HTML that decide whether everyone can use your site. In this lesson you write them, then check a live site with free tools and your own keyboard."},
    goals:[
      "Write useful alt text for photos, decorative images and linked images, and list a page’s alt texts with JavaScript",
      "Put headings in order and write link text that makes sense on its own",
@@ -1255,7 +1255,7 @@ ICA.addUnit({
       {list:[
         "**Small site:** tap through every link yourself once a month.",
         "**Bigger site:** use a link checker. The W3C Link Checker (`validator.w3.org/checklink`) is free and checks a page’s links for you.",
-        "**Fix** a broken link by updating the address, by linking to an archived copy, or by removing the link if the page is gone for good."
+        "**Fix** a broken link by updating the address, by linking to an archived copy, or by removing the link if the page is gone forever."
       ]},
       "**Renaming your own page?** Other sites, search engines and people’s bookmarks may still use the old address. GitHub Pages doesn’t let you set up automatic forwarding on the server. So the kind solution is to leave a small page at the old name that links to the new one:",
       {code:'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>This page has moved · Green Corner Garden</title>\n<link rel="stylesheet" href="style.css">\n</head>\n<body>\n<h1>This page has moved</h1>\n<p>You can find it at <a href="about-us.html">About us</a>.</p>\n</body>\n</html>', lang:"html", label:"about.html, left at the old address"},
@@ -1530,9 +1530,9 @@ ICA.addUnit({
      ],
      pro:[
       "**Kinds of hosting, from least to most control:** website builders (hosted editor, no server access); static hosting and edge platforms (files served from a [[cdn|CDN]], optional serverless functions); shared hosting (a slice of a server, often with PHP and a database, managed by the host); virtual private servers (your own virtual machine: you install and patch everything); dedicated servers. More control means more responsibility for updates and security.",
-      "**Serverless functions** blur the line between static and dynamic sites: Netlify and Cloudflare let a static site call small server-side functions on demand, billed by use. GitHub Pages has no server-side execution at all.",
+      "**Serverless functions** make the difference between static and dynamic sites less clear: Netlify and Cloudflare let a static site call small server-side functions on demand, billed by use. GitHub Pages has no server-side execution at all.",
       "**Usage limits are soft or hard.** GitHub describes its bandwidth and build limits as soft: exceeding them may lead to rate limiting (HTTP 429), an email suggesting a CDN, or a request to move. Netlify’s free plan pauses projects when its credits run out. Cloudflare Pages counts builds and files.",
-      "**Portability.** Keep the site’s source in a repository you control and the domain at a registrar you control. Then changing host is a matter of deploying elsewhere and updating DNS. Avoid features that only one host supports (form handling, redirects syntax, functions) unless they’re worth the lock-in.",
+      "**Portability.** Keep the site’s source in a repository you control and the domain at a registrar you control. Then changing host is a matter of deploying elsewhere and updating DNS. Avoid features that only one host supports (form handling, redirects syntax, functions) unless they’re worth being tied to that host.",
       "**Privacy and logs.** Every host logs requests to some degree. GitHub states that it logs and stores visitors’ IP addresses for Pages sites, for security. Mention your host in your privacy notice if your visitors would expect it."
      ]
     },
@@ -1563,12 +1563,12 @@ ICA.addUnit({
         ["Visitor input","Needs an outside service","Built in"]
       ]},
       "**Static site generators** are a middle path: tools such as Jekyll, Hugo or Eleventy build a whole static site from templates and Markdown **once**, at deploy time, instead of for every visit. GitHub Pages runs Jekyll automatically when you publish from a branch; plain HTML files pass through unchanged.",
-      "**Adding dynamic bits to a static site:** form services for contact forms, embedded comment or booking tools, or (on some hosts) small serverless functions. Each brings its own privacy and reliability considerations.",
+      "**Adding dynamic features to a static site:** form services for contact forms, embedded comment or booking tools, or (on some hosts) small serverless functions. Each brings its own privacy and reliability considerations.",
       {ex:"Mei’s recipe site: every recipe is a page she writes once, and a script scales the ingredient amounts in the visitor’s browser. Static. Her friend Tomás wants members to log in and save favorite recipes to their account. That needs accounts and storage, so either a dynamic platform or an outside login-and-database service.", label:"Example"}
      ],
      pro:[
       "**Where the work happens.** Server-side rendering builds HTML per request. Static generation builds it at deploy time. Client-side rendering ships a mostly empty HTML page plus JavaScript that builds the content in the browser; it can be hosted statically, but search engines and slow devices may struggle with it, so pre-built HTML is usually better for content sites.",
-      "**Security surface.** A static host has no application code of yours handling input, so whole classes of attack (SQL injection, server-side request forgery) don’t apply. Risks remain in what you ship: third-party scripts, client-side code that writes untrusted text into the page (cross-site scripting), and leaked secrets in the repository.",
+      "**Security surface.** A static host has no application code of yours handling input, so whole classes of attack (SQL injection, server-side request forgery) don’t apply. Risks remain in what you publish: third-party scripts, client-side code that writes untrusted text into the page (cross-site scripting), and leaked secrets in the repository.",
       "**Jekyll on GitHub Pages.** When publishing from a branch, Pages runs Jekyll by default. Files and folders starting with an underscore are treated specially and may not be published. To skip Jekyll entirely, add an empty file named `.nojekyll` at the top of the publishing source. For other generators, GitHub recommends a custom GitHub Actions workflow.",
       "**Server languages.** GitHub’s documentation states that Pages does not support server-side languages such as PHP, Ruby or Python. A `.php` file is served as a file, not run.",
       "**Choosing.** Start static unless a feature needs server-side code; you can add a service for that one feature later, without rebuilding everything."
@@ -1749,7 +1749,7 @@ ICA.addUnit({
     ], checked:"2026-12"},
 
    {id:"site-performance", title:"Website speed and images", aka:["web performance","PageSpeed Insights","Lighthouse","Core Web Vitals","LCP","INP","CLS","image compression","lazy loading","WebP","AVIF"], tags:["web","performance"],
-    summary:"Measuring a site’s speed with PageSpeed Insights and Lighthouse, the Core Web Vitals targets, and fixing the usual culprit: oversized images.",
+    summary:"Measuring a site’s speed with PageSpeed Insights and Lighthouse, the Core Web Vitals targets, and fixing the usual cause: oversized images.",
     levels:{
      starter:[
       "Slow pages lose visitors, and they cost people on mobile data real money. The biggest cause on small sites is images that are far bigger than they need to be.",
@@ -1777,7 +1777,7 @@ ICA.addUnit({
       ]}
      ],
      pro:[
-      "**Lab data and field data.** Lighthouse can’t measure INP (no real user interacts), so it reports Total Blocking Time as a lab stand-in. web.dev stresses that only field data captures real experience; lab data is for diagnosis and catching regressions.",
+      "**Lab data and field data.** Lighthouse can’t measure INP (no real user interacts), so it reports Total Blocking Time as a substitute in the lab. web.dev stresses that only field data captures real experience; lab data is for diagnosis and catching regressions.",
       "**Responsive images.** `srcset` with width descriptors plus `sizes` lets the browser pick a file to suit the screen and pixel density; `<picture>` with `<source type>` offers modern formats with a fallback. MDN notes that beyond 2× density few people see a difference, and that high-density screens tolerate stronger compression.",
       "**Priority.** The LCP image should load early: never lazy-load it, and consider `fetchpriority=\"high\"`. Defer non-essential scripts. Each third-party script, font or embed adds requests and can block rendering.",
       "**Caching.** Static hosts set cache headers for you; on GitHub Pages you can’t change them. After a deploy, visitors with cached copies may see old files briefly; renaming changed files (for example `style-v2.css`) forces fresh downloads.",
@@ -1949,7 +1949,7 @@ ICA.addUnit({
         "Is it the domain? Check the renewal, the DNS records, the `CNAME` file and the certificate.",
         "Still stuck? Ask in the Pages category of the GitHub Community discussions, with details."
       ]},
-      "**Content.** A “Last updated” line on pages with time-sensitive facts helps visitors judge freshness. Remove past events or move them to an archive page, so the home page always shows what’s current. Ask a friend to read the site once a year with fresh eyes."
+      "**Content.** A “Last updated” line on pages with time-sensitive facts helps visitors judge freshness. Remove past events or move them to an archive page, so the home page always shows what’s current. Ask a friend to read the site once a year and notice things you’ve stopped seeing."
      ],
      pro:[
       "**Re-running deploys.** From the run’s page: **Re-run jobs → Re-run failed jobs** or **Re-run all jobs**. Re-runs use the original commit and the original actor’s privileges; a run can be re-run up to 50 times, within 30 days. A new commit starts a fresh run instead.",
@@ -1958,7 +1958,7 @@ ICA.addUnit({
       "**Dependencies.** Pin outside scripts to a specific version, prefer self-hosting small libraries, and consider Subresource Integrity (`integrity` attribute) for scripts from a CDN, so a changed file is refused.",
       "**Handover.** For club or community sites, document the setup and add a second trusted owner so the site survives a volunteer leaving. An organization account on GitHub helps here.",
       "**Retiring a site.** Unpublish Pages, then remove DNS records (to prevent takeovers), let the domain lapse or transfer it deliberately, and leave a note where visitors might look.",
-      "**Logs of change.** Clear commit messages turn history into documentation: future you can see why a change was made as well as what changed."
+      "**Logs of change.** Clear commit messages turn history into documentation: later, you can see why a change was made as well as what changed."
      ]
     },
     related:["github-pages","backup","site-privacy-legal","custom-domains"],
@@ -2141,7 +2141,7 @@ ICA.addUnit({
    ]},
    {id:"t2u5-q23", lesson:"t2u5-l3", level:3, q:"Fatima deleted her old portfolio repository last year but left `www` pointing to her GitHub Pages address (`your-username.github.io`, standing for her username). Her domain was never verified. Today a stranger’s page appears at her address. What happened, and what should she do?", options:[
      {t:"A domain takeover: she should verify the domain and fix DNS", ok:true, why:"The old record still sent visitors to GitHub, where no site claimed the name, so a stranger added her domain to their repository. If Fatima verifies the domain, it’s released to her at once, because the other account hasn’t verified it. She should also fix or remove the DNS record."},
-     {t:"Her registrar sold the domain on, and she can’t do anything about it", why:"The domain is still hers. The problem is an old DNS record that points to a site she deleted."},
+     {t:"Her registrar sold the domain to someone else, and she can’t do anything about it", why:"The domain is still hers. The problem is an old DNS record that points to a site she deleted."},
      {t:"Her browser cache is showing someone else’s site", why:"A cache only stores pages that you visited earlier. It can’t show a stranger’s page that she’s never seen."},
      {t:"GitHub moved her site to a new owner after a year", why:"GitHub doesn’t give sites to new owners. Her record still pointed at GitHub, but she had no site there anymore."}
    ]},
@@ -2273,7 +2273,7 @@ ICA.addUnit({
      {t:"Clear her browser cache", why:"Nobody else can see the change either, so her cache isn’t the cause."},
      {t:"Delete the Actions tab", why:"Mei needs the Actions tab, because she can find the reason there."}
    ]},
-   {id:"t2u5-q45", lesson:"t2u5-l5", level:2, q:"Which habit best protects a club’s site when the volunteer who built it moves on?", options:[
+   {id:"t2u5-q45", lesson:"t2u5-l5", level:2, q:"Which habit best protects a club’s site when the volunteer who built it leaves?", options:[
      {t:"A second trusted owner and private notes on the setup", ok:true, why:"The site depends on accounts and settings outside the repository. It keeps running if a second person is an owner too and there’s a private note of the domain, DNS and service logins and the renewal dates."},
      {t:"Keeping all passwords in a file in the public repository", why:"Never put passwords in a repository, whether it’s public or not."},
      {t:"Turning off two-step verification so others can log in", why:"This makes the account less secure. Add other owners, so that nobody has to share a login."},
@@ -2316,7 +2316,7 @@ ICA.addUnit({
       {t:"Pages with `<style>` can’t have photos", why:"A page with `<style>` can have photos too. The two don’t affect each other."}
     ]},
     {id:"t2u5-q52", lesson:"t2u5-l8", level:2, q:"Sione’s site shows the text of his `README.md` instead of his home page. What does that tell him?", options:[
-      {t:"GitHub Pages found no `index.html` at the top level, so it fell back to the README", ok:true, why:"Pages looks for `index.html`, then `index.md`, then `README.md`. Sione should check the home page’s exact name and make sure it isn’t inside a folder."},
+      {t:"GitHub Pages found no `index.html` at the top level, so it showed the README instead", ok:true, why:"Pages looks for `index.html`, then `index.md`, then `README.md`. Sione should check the home page’s exact name and make sure it isn’t inside a folder."},
       {t:"His README is too long", why:"The length of the README doesn’t matter. It appears because Pages didn’t find an `index.html` where it looks."},
       {t:"His site was unpublished", why:"An unpublished site doesn’t show anything from the repository. Visitors can see the README, so the site is live, but it has no home page."},
       {t:"His browser cache is broken", why:"A cache shows an older version of your own page. It doesn’t show a different file."}

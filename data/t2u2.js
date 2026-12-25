@@ -554,7 +554,7 @@ ICA.addUnit({
         ["Element","Use it when","Example"],
         ["`<ul>`","Order doesn’t matter","Ingredients, opening days, features"],
         ["`<ol>`","Order matters","Steps in a recipe, directions, a top 10"],
-        ["`<li>`","Each item, inside either","One ingredient, one step"]
+        ["`<li>`","Each item, in either list","One ingredient, one step"]
       ]},
       "`ul` stands for “unordered list”: the browser shows a bullet point before each item. `ol` is an “ordered list”, and the browser numbers the items for you. `li` is a “list item”.",
       {h:"Your turn 3"},
@@ -727,7 +727,7 @@ ICA.addUnit({
       {list:[
         "**“`<b>` and `<i>` are banned.”** They have specific modern meanings, and they’re fine when that meaning fits. `<strong>` and `<em>` are right more often.",
         "**“`<em>` and `<strong>` are just italics and bold.”** They carry meaning. For a look only, use CSS.",
-        "**“Emphasis makes a warning safe.”** Many screen readers don’t announce emphasis. Put important words first, in plain sight.",
+        "**“Emphasis makes a warning safe.”** Many screen readers don’t announce emphasis. Put important words first, where everyone sees them.",
         "**“I should type quotation marks around a `<q>`.”** The browser adds them, so typed ones appear twice."
       ]}
     ]}
@@ -784,7 +784,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Anatomy of a link", body:[
-      {lead:"Links are what make the web a web. One element does it: `<a>`."},
+      {lead:"Links are what connect pages into a web. One element does it: `<a>`."},
       "The [[anchor]] element, `<a>`, turns its content into a link. The [[href]] attribute (“hypertext reference”) says where the link goes. You wrote one in Unit 1:",
       {code:'<p>See our <a href="menu.html">full menu</a>\n  before you visit.</p>', lang:"html"},
       "Only “full menu” is a link. The words inside `<a>` are the **link text**: the part people see, tap and hear read aloud. Without `href`, an `<a>` isn’t a link at all.",
@@ -1088,7 +1088,7 @@ ICA.addUnit({
         "`<section>`: a part of something bigger, with its own topic. It normally begins with a heading. “Opening hours” and “Find us” on a café page are sections.",
         "`<div>`: no meaning at all. It is a box you use when you need to wrap something for styling or layout, and no meaningful element fits. `<span>` (Lesson 3) is the same idea inside a line of text."
       ]},
-      "A quick test: if you would naturally give it a heading, it is probably a `<section>` or an `<article>`. If it could be printed alone and still make sense, it’s an `<article>`. If neither, a `<div>` is honest. A page built only from `<div>` elements works, but it gives software nothing to work with. Some people call that “div soup”.",
+      "A quick test: if you would naturally give it a heading, it is probably a `<section>` or an `<article>`. If it could be printed alone and still make sense, it’s an `<article>`. If neither, just use a `<div>`. A page built only from `<div>` elements works, but it gives software nothing to work with. Some people call that “div soup”.",
       {h:"Your turn 2"},
       {code:'<main>\n  <h1>Events</h1>\n  <article>\n    <h2>Seed swap</h2>\n    <p>Bring seeds, take seeds.</p>\n  </article>\n  <article>\n    <h2>Pizza night</h2>\n    <p>Bake in the garden oven.</p>\n  </article>\n</main>', lang:"html", label:"Type this in the HTML tab"},
       {ol:[
@@ -1431,7 +1431,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"What a validator can’t check", body:[
-      "A validator checks the rules, not the sense. It can tell that an image has an `alt` attribute. It can’t tell that `alt=\"photo\"` is useless, that link text says “click here”, or that your headings don’t describe their sections. So after validating, go through these checks:",
+      "A validator checks the rules, not the meaning. It can tell that an image has an `alt` attribute. It can’t tell that `alt=\"photo\"` is useless, that link text says “click here”, or that your headings don’t describe their sections. So after validating, go through these checks:",
       {ol:[
         "**Title and language:** a specific `<title>` and the right `lang`.",
         "**Headings:** one `<h1>`, levels in order, and the headings alone work as a table of contents.",
@@ -1662,7 +1662,7 @@ ICA.addUnit({
       {list:["Say what a non-page link does: “Annual report (PDF, 2 MB)”.","Don’t include “link” in link text; screen readers announce it.","Avoid raw URLs as link text.","Write `tel:` numbers in international form: `tel:+442079460123`."]},
       "`target=\"_blank\"` opens a new tab. It breaks the Back button and can disorient screen reader users, so use it rarely, and say “(opens in new tab)” in the link text when you do.",
       {code:'<a href="#hours">Opening hours</a>\n<h2 id="hours">Opening hours</h2>\n<a href="mailto:hello@example.org">Email us</a>', lang:"html"},
-      "Navigation menus are usually a `<nav>` containing a list of links. Keep menu link text short and identical to the destination page’s main heading where possible, so people know they arrived.",
+      "Navigation menus are usually a `<nav>` containing a list of links. Keep menu link text short and identical to the destination page’s main heading where possible, so people know they’re in the right place.",
       "Check links after moving or renaming files: a renamed file breaks every relative link that pointed to it. Unit 5 covers checking a whole site for broken links.",
       "A link to another site must include the scheme. `href=\"example.org/menu\"` without `https://` is read as a relative path on **your** site, so the browser looks for a folder called example.org and the link breaks. Copy addresses from the browser’s address bar to get them exactly right, including capital letters in the path."
      ],
@@ -1702,7 +1702,7 @@ ICA.addUnit({
       "Responsive images: `srcset` and `sizes` offer several resolutions of the same image, and `<picture>` with `<source type=\"image/avif\">` offers alternative formats with a JPEG or PNG fallback in the `<img>`.",
       "MDN’s format guide notes support details: AVIF arrived in Chrome 85, Firefox 93, Safari 16.1 and Edge 121; WebP is supported by current major browsers, though Safari on macOS needs macOS 11 or later. SVG files can contain scripts, so treat SVGs from untrusted sources with care.",
       "Alt and WCAG 2.2: 1.1.1 Non-text Content (level A). Complex images such as charts need a short alt plus a longer description nearby (in text, a table or a linked page). The `title` attribute is not a substitute for alt: it’s shown only on mouse hover and inconsistently announced.",
-      "Copyright applies automatically; no notice is required. MDN calls pointing `src` at someone else’s server without permission “hotlinking”: it uses their bandwidth and leaves your page at their mercy. See {{copyright-basics}} and {{creative-commons}} (which covers TASL attribution).",
+      "Copyright applies automatically; no notice is required. MDN calls pointing `src` at someone else’s server without permission “hotlinking”: it uses their bandwidth and lets them control what your page shows. See {{copyright-basics}} and {{creative-commons}} (which covers TASL attribution).",
       "`loading=\"lazy\"` asks the browser to wait until the reader scrolls near an image before downloading it; avoid it for images at the top of the page, which should appear right away."
      ]
     },
@@ -1723,7 +1723,7 @@ ICA.addUnit({
      builder:[
       {table:[["Element","Use when","Landmark"],["`<article>`","Self-contained: a post, event, card, comment","(none by default)"],["`<section>`","A themed part with a heading","region, if it has an accessible name"],["`<div>`","Only a wrapper for styling or layout","none"],["`<span>`","A wrapper inside a line of text","none"]]},
       "Tests: would you give it a heading? Then `<section>` or `<article>`. Would it make sense on its own, even elsewhere? `<article>`. Neither? `<div>`.",
-      "`<header>` and `<footer>` can also appear inside an `<article>` or `<section>` (for a post’s title and date, say). There they’re ordinary groupings, not page-level landmarks.",
+      "`<header>` and `<footer>` can also appear inside an `<article>` or `<section>` (for example, for a post’s title and date). There they’re ordinary groupings, not page-level landmarks.",
       {code:'<main>\n  <article>\n    <header>\n      <h2>Seed swap on Saturday</h2>\n      <p><time datetime="2026-04-11">April 11</time></p>\n    </header>\n    <p>Bring seeds, take seeds.</p>\n  </article>\n</main>', lang:"html"},
       "Here the `<header>` belongs to the article (its title and date), so it isn’t the page’s banner. One article can have its own header and footer.",
       "Don’t wrap everything in `<section>` either. A section without a heading is usually a sign that a `<div>` (for styling) or no wrapper at all is the better choice.",
@@ -1821,7 +1821,7 @@ ICA.addUnit({
      builder:[
       "How to check each point quickly: read only the headings (do they work as contents?); read only the link texts; tap each label (does it reach its field?); press [[kbd:Tab]] through the page on a computer and watch the focus outline; zoom to 200%.",
       "Free automated tools such as WAVE (WebAIM) or the Lighthouse panel in Chrome’s developer tools find many issues (missing alt, missing labels, low contrast) but can’t judge whether alt text or link text is meaningful. Treat a clean automated report as a start, not a finish.",
-      "Trying a screen reader for a few minutes is eye-opening. All major systems include one: Narrator (Windows), VoiceOver (macOS and iPhone), TalkBack (Android), ChromeVox (ChromeOS). Learn how to turn it off before you start.",
+      "Trying a screen reader for a few minutes teaches you a lot. All major systems include one: Narrator (Windows), VoiceOver (macOS and iPhone), TalkBack (Android), ChromeVox (ChromeOS). Learn how to turn it off before you start.",
       "See Digital Foundations’ {{document-accessibility}}: the same principles apply to documents.",
       "Contrast matters too: WCAG 2.2 asks for a contrast ratio of at least 4.5:1 for normal text and 3:1 for large text (level AA). Unit 3 shows how to check colors.",
       "Repeated menus are tiring to get past on every page. Landmarks and headings let screen reader users skip them; a “Skip to main content” link at the very top (`<a href=\"#main\">`, pointing at an `id` on `<main>`) helps sighted keyboard users too. WCAG 2.2 2.4.1, “Bypass Blocks”, asks for a way to skip blocks that repeat on many pages."
@@ -1849,7 +1849,7 @@ ICA.addUnit({
       "Running the validator often while you learn is a fast way to learn the rules: each message names the problem and the line it’s on."
      ],
      builder:[
-      "Three ways in: **Validate by URI** (a published page), **File Upload**, **Direct Input** (paste the full document, not just the body).",
+      "Three ways to check: **Validate by URI** (a published page), **File Upload**, **Direct Input** (paste the full document, not just the body).",
       "Typical errors: stray or missing end tags, misnested elements, a missing `<title>`, an `<img>` without `alt`, duplicate `id`s, a list inside a list without an `<li>`, unknown attributes, bad `lang` values. It also reports a skipped heading level going down (an `<h2>` followed by an `<h4>`).",
       {tip:"Fix the first error, then re-check. One unclosed element can produce many later messages that vanish once it’s fixed."},
       "Messages come as **Error**, **Warning** or **Info**. Errors break the rules; warnings and info notes are advice. Each message gives the line and column, and a snippet of your code.",

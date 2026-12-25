@@ -32,7 +32,7 @@ ICA.addUnit({
       {lead:"This unit is about speaking at work: meetings, updates, interviews, pitches, online talks, messages and negotiations."},
       "The unit ends with a recorded mock interview. So before you learn anything new, record one interview answer the way you would give it today. You will do the same task in lesson 11 and compare the two takes. Read the card, then record once, without practicing first.",
       {lab:"speak", task:"a1u13-l1-s0", t:"Starting recording: an interview answer", prompt:"Answer the interview question on the card in about 90 seconds. Set the scene briefly, say what you had to do, say what you did yourself, say what happened in the end, and link your answer to the job. Do it once, without practicing first.", seconds:90, textLabel:"Your card", text:"**The practice job:** team coordinator at Brightwell Community Health, a small group of clinics. The job ad asks for “someone who stays calm when plans change and helps a team solve problems.”\n\n**The interviewer asks:** “Tell me about a time when something went wrong in a project or a group activity, and you helped to fix it.”\n\n**Your example can come from anywhere:** work, study, volunteering, a club, a sports team or your family. Don’t use real names.\n\n**Your answer (about 90 seconds):** set the scene briefly · what you had to do · what you did yourself · what happened in the end · why this matters for the job.", rubric:["I set the scene in one or two sentences","I said what I had to do, or what the goal was","I described what I did myself, using “I”","I said what happened in the end","I linked my answer to the job","The answer took about 90 seconds (75 to 105)"]},
-      "Play your take once. Check off only the points you can clearly hear. Then keep it and leave it: you will need it in lesson 11."
+      "Play your take once. Check off only the points you can clearly hear. Then save it and don’t change it: you will need it in lesson 11."
     ]},
     {h:"What meetings are for", body:[
       {lead:"Most work meetings have one of four jobs: to share information, to solve a problem, to make a decision, or to keep a team connected."},
@@ -103,7 +103,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"“On the story hour question: I don’t think families have stopped reading. I think the time is the problem. Since we moved to nine o’clock, attendance has dropped from about thirty children to about twelve. Three parents told us that nine clashes with their children’s swimming lessons. So the problem may be the clock, not the books. The children’s room is free at ten thirty again from next month. Could we move back to ten thirty for two months and count the children each week? Would that work for the Saturday staff schedule?”", label:"Model answer (about 45 seconds)"},
+      {ex:"“On the story hour question: I don’t think families have stopped reading. I think the time is the problem. Since we moved to nine o’clock, attendance has dropped from about thirty children to about twelve. Three parents told us that nine clashes with their children’s swimming lessons. So the problem may be the time, not the books. The children’s room is free at ten thirty again from next month. Could we move back to ten thirty for two months and count the children each week? Would that work for the Saturday staff schedule?”", label:"Model answer (about 45 seconds)"},
       "The model answers the complaint (“families don’t read anymore”) with a fact instead of an argument. Your contribution will be different. Check the five parts: link, point, reason with a fact, proposal, check."
     ]},
     {h:"Common mistakes", body:[
@@ -605,7 +605,7 @@ ICA.addUnit({
     {h:"Why some questions are hard", body:[
       {lead:"Hard interview questions test how you handle something uncomfortable: a weakness, a mistake, a gap, a question you can’t answer."},
       "The interviewer usually wants to see three things: that you are honest, that you know yourself, and that you stay calm. A good answer to a hard question has the same shape almost every time.",
-      {fig:'<svg viewBox="0 0 340 212"><defs><marker id="a13h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-rose" x="40" y="6" width="260" height="44" rx="10" stroke-width="2"/><text x="170" y="33" text-anchor="middle">The hard question</text><path class="d-ink" d="M170 50 L170 64" stroke-width="2" fill="none" marker-end="url(#a13h)"/><rect class="d-soft" x="40" y="66" width="260" height="60" rx="10" stroke-width="2"/><text x="170" y="91" text-anchor="middle">A short, true answer</text><text class="s" x="170" y="112" text-anchor="middle">no excuses, no long story</text><path class="d-ink" d="M170 126 L170 140" stroke-width="2" fill="none" marker-end="url(#a13h)"/><rect class="d-sage" x="40" y="142" width="260" height="60" rx="10" stroke-width="2"/><text x="170" y="167" text-anchor="middle">A bridge to the job</text><text class="s" x="170" y="188" text-anchor="middle">what it means for this role</text></svg>', alt:"Three boxes. The hard question. Then a short, true answer with no excuses. Then a bridge to the job.", cap:"Short, true, then forward."}
+      {fig:'<svg viewBox="0 0 340 212"><defs><marker id="a13h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0 L10 5 L0 10 z"/></marker></defs><rect class="d-rose" x="40" y="6" width="260" height="44" rx="10" stroke-width="2"/><text x="170" y="33" text-anchor="middle">The hard question</text><path class="d-ink" d="M170 50 L170 64" stroke-width="2" fill="none" marker-end="url(#a13h)"/><rect class="d-soft" x="40" y="66" width="260" height="60" rx="10" stroke-width="2"/><text x="170" y="91" text-anchor="middle">A short, true answer</text><text class="s" x="170" y="112" text-anchor="middle">no excuses, no long story</text><path class="d-ink" d="M170 126 L170 140" stroke-width="2" fill="none" marker-end="url(#a13h)"/><rect class="d-sage" x="40" y="142" width="260" height="60" rx="10" stroke-width="2"/><text x="170" y="167" text-anchor="middle">A bridge to the job</text><text class="s" x="170" y="188" text-anchor="middle">what it means for this role</text></svg>', alt:"Three boxes. The hard question. Then a short, true answer with no excuses. Then a bridge to the job.", cap:"Keep it short and true, then move forward."}
     ]},
     {h:"“What is your greatest weakness?”", body:[
       "This question is common in many countries. Three kinds of answer tend to go badly.",
@@ -877,7 +877,7 @@ ICA.addUnit({
   /* ===================== LESSON 7 · Presenting online ===================== */
   {id:"a1u13-l7", title:"Presenting online", minutes:60,
    hook:{q:"Trainers often say that listeners can pay attention for only 10 to 15 minutes, so a talk must change activity at that point. What did a 2016 review of the evidence in *Advances in Physiology Education* conclude?", options:["The 10-to-15-minute limit is well proven in many studies","The limit is closer to 5 minutes online","The original data do not support a fixed 10-to-15-minute limit","Attention never drops at all during a talk"], answer:2,
-     reveal:"**The original data don’t support a fixed limit.** Neil Bradbury looked back at the studies usually cited and found that “the available primary data do not support the concept of a 10- to 15-min attention limit.” Attention varies with the speaker, the topic and the listener. That doesn’t mean you can talk for an hour without a break online. Online, you can’t see the room, and the listener’s email is one click away. So the reason to plan interaction is to stay in touch with your audience, not to beat a clock. This lesson shows how."},
+     reveal:"**The original data don’t support a fixed limit.** Neil Bradbury looked back at the studies usually cited and found that “the available primary data do not support the concept of a 10- to 15-min attention limit.” Attention varies with the speaker, the topic and the listener. That doesn’t mean you can talk for an hour without a break online. Online, you can’t see the room, and the listener’s email is one click away. So the reason to plan interaction is to stay in touch with your audience, not to follow a time limit. This lesson shows how."},
    goals:[
      "Describe what changes when you present online, and prepare for it",
      "Use your voice and face for the camera: energy, the lens, pauses and signposts",
@@ -887,7 +887,7 @@ ICA.addUnit({
    learn:[
     {h:"What changes online", body:[
       {lead:"Online, you lose most of the feedback a room gives you: faces, laughter, people leaning forward or checking their phones."},
-      "Many people turn off their cameras, so you may be speaking to a grid of names. Short delays make jokes and questions land late. Listeners are one click away from their email. And the talk is often recorded.",
+      "Many people turn off their cameras, so you may be speaking to a grid of names. Short delays make jokes and questions arrive late. Listeners are one click away from their email. And the talk is often recorded.",
       "Digital Foundations, Unit 10, covers the technical side: sharing one window, silencing notifications and turning on captions ({{presenting-online}}). This lesson is about how you speak and how you keep people with you. *Exploring Public Speaking* (Appendix C) puts it in one word: energy. A flat voice is a problem in a room. Online, where your voice carries most of the talk, it is worse."
     ]},
     {h:"Before: set up and test", body:[
@@ -1189,7 +1189,7 @@ ICA.addUnit({
       {tip:"To feel more confident, improve your BATNA before you start. Apply for a second job, get another quote, or look at another apartment."}
     ]},
     {h:"Options and fair standards", body:[
-      "When people negotiate over one number, one side’s gain is often the other side’s loss. Adding issues creates room. In a job offer, the issues can include pay, start date, training, remote days, job title and a pay review after six months. Things that are cheap for one side may be worth a lot to the other.",
+      "When people negotiate over one number, one side’s gain is often the other side’s loss. If you add more issues, you have more room to agree. In a job offer, the issues can include pay, start date, training, remote days, job title and a pay review after six months. Things that are cheap for one side may be worth a lot to the other.",
       "Fair standards, which Fisher and Ury call [[objective-criteria|objective criteria]], help you decide without a battle of wills. Examples:",
       {list:["Published pay ranges or salary surveys for similar jobs","Market prices for similar cars or apartments","What was done in similar cases before","An independent expert’s estimate"]},
       {ex:"Instead of: “I want more.”\nTry: “The two salary surveys I looked at put this role between 48 and 54 thousand in this city. Could we look at something in that range?”", label:"Using a fair standard"}
@@ -1303,7 +1303,7 @@ ICA.addUnit({
    learn:[
     {h:"Same team, different habits", body:[
       {lead:"Many teams now include people from different countries, regions, professions and generations. Their habits at work can differ in ways nobody mentions until something goes wrong."},
-      "Culture is one influence among many. Personality, family, profession, the company and past jobs all shape how a person works. So a good rule is: notice patterns, but meet the person.",
+      "Culture is one influence among many. Personality, family, profession, the company and past jobs all shape how a person works. So a good rule is: notice patterns, but get to know each person.",
       "Earlier units covered parts of this. Unit 1 introduced high- and low-context styles ({{communication-competence-cultures}}). Unit 6 covered conversation across cultures ({{conversation-across-cultures}}). Unit 11 covered disagreeing ({{disagreeing-across-cultures}}). World Englishes, Unit 8 (“English as a shared language”) covers English between people with different first languages. This lesson is about working together."
     ]},
     {h:"Erin Meyer’s culture map", body:[
@@ -1346,12 +1346,12 @@ ICA.addUnit({
     {h:"Talk about how you work", body:[
       "The most reliable tool is simple: ask and explain. Unit 6 called talking about how you talk [[meta-talk]]. At work, many teams write a short **working agreement** at the start of a project.",
       {list:["“How do you prefer to get feedback: in writing, on a call, privately?”","“When we say a deadline, do we mean a fixed date or a target?”","“How will we make decisions: together, or will the project lead decide?”","“What should I do if I disagree with something in a meeting?”","“Is it OK to message after work hours, or should it wait?”"]},
-      {tip:"Explain your own habits too: “I’m quite direct when I give feedback. If it ever feels too strong, please tell me.” It helps others read you correctly."}
+      {tip:"Explain your own habits too: “I’m quite direct when I give feedback. If it ever feels too strong, please tell me.” It helps others understand you correctly."}
     ]},
     {h:"English as a shared language", body:[
       "In many mixed teams, English is the shared language, and most people speak it as a second or third language. Everyone, including people who grew up with English, can make it easier.",
-      {list:["Use short sentences and common words.","Avoid idioms and local references: “Let’s touch base” becomes “Let’s talk again.”","Slow down a little, and pause between ideas.","Check understanding without talking down: “Does that make sense, or shall I give an example?”","Write key points down after a call."]},
-      "Adjusting too much can sound like talking down. World Englishes, Unit 8, covers this, called [[we-over-accommodation|over-accommodation]], and how to find the balance ({{we-accommodation-theory}})."
+      {list:["Use short sentences and common words.","Avoid idioms and local references: “Let’s touch base” becomes “Let’s talk again.”","Slow down a little, and pause between ideas.","Check understanding without talking down to people: “Does that make sense, or shall I give an example?”","Write key points down after a call."]},
+      "Adjusting too much can sound like talking down to people. World Englishes, Unit 8, covers this, called [[we-over-accommodation|over-accommodation]], and how to find the balance ({{we-accommodation-theory}})."
     ]},
     {h:"Your turn 2: rewrite for a mixed team", body:[
       {h:"Your turn 2"},
@@ -1378,7 +1378,7 @@ ICA.addUnit({
       "Your opening will be different. Check that you explained your own habit, asked about theirs, and checked at the end."
     ]},
     {h:"Common mistakes", body:[
-      {table:[["Mistake","Better"],["“People from X are always…”","Describe habits: “In my last team, feedback was direct.”"],["Treating one person as their country’s average","Notice patterns, but meet the person"],["Assuming everyone means the same by “deadline”","Say “fixed” or “target”"],["Hearing “yes” as agreement","Ask a follow-up: “What will you do first?”"],["Idioms and fast speech in a mixed team","Short sentences, common words, key points in writing"],["Guessing how others prefer to work","Ask, and explain your own habits"]]}
+      {table:[["Mistake","Better"],["“People from X are always…”","Describe habits: “In my last team, feedback was direct.”"],["Treating one person as their country’s average","Notice patterns, but get to know each person"],["Assuming everyone means the same by “deadline”","Say “fixed” or “target”"],["Hearing “yes” as agreement","Ask a follow-up: “What will you do first?”"],["Idioms and fast speech in a mixed team","Short sentences, common words, key points in writing"],["Guessing how others prefer to work","Ask, and explain your own habits"]]}
     ]},
     {h:"Key words: the map", body:[
       {terms:["culture-map","relative-cultural-position","task-based-trust","relationship-based-trust"]}
@@ -1476,7 +1476,7 @@ ICA.addUnit({
     ]},
     {h:"On the day: small things that help", body:[
       {list:["**Arrive, or log in, ten minutes early.** For video, test sound and camera first ({{on-camera-presence}}).","**Keep a short note card,** but glance at it; don’t read from it.","**Pause before you answer.** A two-second pause looks thoughtful, not slow.","**If you didn’t understand, ask:** “Could you say that again?” or “Do you mean in a work setting?”","**Use your preparation from this unit:** STAR for “tell me about a time,” the weakness shape, a calm reply to unfair questions, and questions for them.","**Afterward,** in many workplaces it is common to send a short thank-you email. Customs vary, and it is rarely a problem to send one."]},
-      "Nerves are normal. Unit 12 covered methods with evidence for managing them ({{speech-anxiety-methods}})."
+      "Nerves are normal. Unit 12 covered methods for managing them that research supports ({{speech-anxiety-methods}})."
     ]},
     {h:"Your turn 2: the mock interview", body:[
       {h:"Your turn 2"},
@@ -1513,7 +1513,7 @@ ICA.addUnit({
     ]},
     {h:"What to keep practicing", body:[
       "Speaking at work is a set of habits, and habits grow with use. Choose one habit from this unit for the next two weeks:",
-      {list:["A meeting note before every meeting (lesson 1)","Main point first in every update and voice message (lessons 3 and 8)","One new STAR story in your story bank each week (lesson 4)","Your pitch, used once a week (lesson 6)","A fixed-or-target word for every deadline you set (lesson 10)"]},
+      {list:["A meeting note before every meeting (lesson 1)","Main point first in every update and voice message (lessons 3 and 8)","One new STAR story in your story bank each week (lesson 4)","Your pitch, used once a week (lesson 6)","Saying “fixed” or “target” for every deadline you set (lesson 10)"]},
       "Unit 14, the capstone, includes a five-question mock interview and a role-played meeting, so you will use these skills again."
     ]},
     {h:"Common mistakes", body:[
@@ -1739,7 +1739,7 @@ ICA.addUnit({
      builder:["A producer (co-host) lets people in, watches the chat, collects questions and handles small problems, so the presenter can keep talking.",
       "In a chat waterfall, everyone types an answer but waits to press Enter until the presenter says “Go,” so the answers appear together and people don’t copy the first one.",
       "When technology fails, say what is happening and keep going: “I’ve lost my slides for a moment. Let me give you the main point.”"],
-     pro:["The often-repeated “10-to-15-minute attention limit” is weakly supported. A 2016 review in *Advances in Physiology Education* concluded that “the available primary data do not support the concept of a 10- to 15-min attention limit.” Plan interaction to stay in touch with listeners you can’t see, not to beat a clock.",
+     pro:["The often-repeated “10-to-15-minute attention limit” is weakly supported. A 2016 review in *Advances in Physiology Education* concluded that “the available primary data do not support the concept of a 10- to 15-min attention limit.” Plan interaction to stay in touch with listeners you can’t see, not to follow a time limit.",
       "*Exploring Public Speaking* (Appendix C) stresses energy online, and notes that some experts suggest standing to present.",
       "For slides, screen sharing and captions, see Digital Foundations, Unit 10 (Presenting online and live captions)."]},
     related:["presenting-online","on-camera-presence","handling-questions"],
@@ -1776,7 +1776,7 @@ ICA.addUnit({
    {id:"working-across-cultures", title:"Working across cultures", aka:["culture map","Erin Meyer","task-based trust","relationship-based trust","linear time","flexible time","working agreement"], tags:["speaking","work","culture"], summary:"Erin Meyer’s eight scales for differences in working styles, why positions on them are relative, and how a team can agree on how it works without stereotypes.",
     levels:{
      starter:["Teams mix people from many places, professions and generations. Their habits about feedback, trust, time and decisions can differ.",
-      "Notice patterns, but meet the person. Describe habits (“In my last team, feedback was direct”), not nationalities.",
+      "Notice patterns, but get to know each person. Describe habits (“In my last team, feedback was direct”), not nationalities.",
       {key:"The most reliable tool is to ask and explain: agree with your team how you will give feedback, set deadlines and make decisions."}],
      builder:["In *The Culture Map* (2014), the business researcher Erin Meyer describes eight scales: communicating (low- to high-context), evaluating (direct to indirect negative feedback), persuading (principles-first to applications-first), leading (egalitarian to hierarchical), deciding (consensual to top-down), trusting (task-based to relationship-based), disagreeing (confrontational to avoiding confrontation) and scheduling (linear to flexible time).",
       "Some practical moves help: say whether a deadline is fixed or a target; leave time at the start of calls for personal talk; say the decision rule; follow a “yes” with “What will you do first?”"],

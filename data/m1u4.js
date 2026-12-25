@@ -942,7 +942,7 @@ ICA.addUnit({
         "done": "That’s **G major**, and it sounds like the first scale, only higher."
        }
       },
-      "Did you meet the surprise near the end? After E you needed a whole step, and F was too close. So G major uses **F♯**. Nobody chose it to be difficult. The pattern asked for it.",
+      "Did you meet the surprise near the end? After E you needed a whole step, and F was too close. So G major uses **F♯**. Nobody chose it to be difficult. The pattern needed it.",
       {
        "hear": [
         {
@@ -2036,7 +2036,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Musicians call A minor the **relative minor** of C major. They’re like two families who share one house, with a different person at the head of the table."
+      "Musicians call A minor the **relative minor** of C major. They’re like two families who share one house, but with a different person in charge."
      ]
     },
     {
@@ -3368,7 +3368,7 @@ ICA.addUnit({
         }
        ]
       },
-      "The words under each button are offers. Yours may be better. Some people think of colors, textures or places. Whatever helps you to know the sound again is right."
+      "The words under each button are only suggestions. Yours may be better. Some people think of colors, textures or places. Whatever helps you to know the sound again is right."
      ]
     },
     {
@@ -7103,7 +7103,7 @@ ICA.addUnit({
    "id": "m1u4-cp05",
    "lesson": "m1u4-l3",
    "level": 2,
-   "q": "In a **natural minor** scale, how does the third note compare with the major scale from the same home?",
+   "q": "In a **natural minor** scale, how does the third note compare with the major scale from the same home note?",
    "options": [
     {
      "t": "It’s a half step higher",

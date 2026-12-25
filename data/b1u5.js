@@ -350,7 +350,7 @@ ICA.addUnit({
      "A trained interpreter, asked for when booking"
     ],
     "answer": 2,
-    "reveal": "**A trained interpreter.** The child may know every word and still be the wrong person. A child can miss a medical term, leave out something frightening, or carry the news alone. Many hospitals can arrange an interpreter if you ask early. The cousin can still come along and hold your coat."
+    "reveal": "**A trained interpreter.** The child may know every word and still be the wrong person. A child can miss a medical term, leave out something frightening, or have to deal with bad news alone. Many hospitals can arrange an interpreter if you ask early. The cousin can still come along and hold your coat."
    },
    "learn": [
     {
@@ -406,7 +406,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 318\"><defs><marker id=\"b1u5l1a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-sage\" x=\"30\" y=\"8\" width=\"280\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\" font-weight=\"700\">1 · They say it</text><text class=\"s\" x=\"170\" y=\"47\" text-anchor=\"middle\">“Come Tuesday, and don’t eat before.”</text><path class=\"d-ink\" d=\"M170 59 V80\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l1a)\"/><rect class=\"d-lup\" x=\"30\" y=\"82\" width=\"280\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"103\" text-anchor=\"middle\" font-weight=\"700\">2 · You say it back</text><text class=\"s\" x=\"170\" y=\"121\" text-anchor=\"middle\">“Tuesday. No breakfast. Is water okay?”</text><path class=\"d-ink\" d=\"M170 133 V154\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l1a)\"/><rect class=\"d-gold\" x=\"30\" y=\"156\" width=\"280\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"177\" text-anchor=\"middle\" font-weight=\"700\">3 · They correct it</text><text class=\"s\" x=\"170\" y=\"195\" text-anchor=\"middle\">“Water is fine. No coffee.”</text><path class=\"d-ink\" d=\"M170 207 V228\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l1a)\"/><rect class=\"d-sage\" x=\"30\" y=\"230\" width=\"280\" height=\"50\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"251\" text-anchor=\"middle\" font-weight=\"700\">4 · It gets written down</text><text class=\"s\" x=\"170\" y=\"269\" text-anchor=\"middle\">day, time, place, what to bring</text><path class=\"d-ink\" d=\"M30 181 H14 V107 H28\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"4 3\" marker-end=\"url(#b1u5l1a)\"/><text class=\"s\" x=\"170\" y=\"304\" text-anchor=\"middle\">Still not sure? Go back to step 2.</text></svg>",
        "alt": "Four steps from top to bottom. One: they say, come Tuesday and don’t eat before. Two: you say it back: Tuesday, no breakfast, is water okay? Three: they correct it: water is fine, no coffee. Four: it gets written down: day, time, place, what to bring. A dashed arrow leads from step three back to step two if you’re still not sure.",
-       "cap": "Step 3 is where the coffee was saved."
+       "cap": "Step 3 is how they found out about the coffee."
       },
       "It works with very little language. Numbers, days and “yes, no” are enough. Learn these five sentences early, in the language of the place:",
       {
@@ -442,13 +442,13 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Tools: good servants, poor witnesses",
+     "h": "Tools: very helpful, but not always right",
      "body": [
       "A translation app is wonderful for a menu, a washing machine or the first look at a letter. It’s weak with names, dates, politeness and legal words. The lesson “Machine translation: what goes wrong and how to check” shows the traps with Japanese examples, and many of them turn up in other languages too.",
       "Three habits for daily life:",
       {
        "ol": [
-        "**Short sentences in.** One idea each, no jokes.",
+        "**Type short sentences.** One idea each, no jokes.",
         "**Check the numbers yourself.** Date, time, amount, and the word “not”.",
         "**Keep private things out.** Don’t paste a passport number, a medical report or someone else’s letter into a free app."
        ]
@@ -459,7 +459,7 @@ ICA.addUnit({
     {
      "h": "Let the errands teach you",
      "body": [
-      "You’re already spending hours in the language. A small loop turns them into lessons:",
+      "You’re already spending hours in the language. A short routine turns them into lessons:",
       {
        "ol": [
         "**Before:** choose one errand, and prepare two sentences and one likely answer.",
@@ -823,7 +823,7 @@ ICA.addUnit({
      "The biggest group of people from home on social media"
     ],
     "answer": 1,
-    "reveal": "**A labor office or a court in the country of work.** A consulate can listen, explain and point to lawyers, but it can’t give orders to a local company. The online group may offer comfort and a good lawyer’s name. Each door opens onto a different room, and this lesson is the floor plan."
+    "reveal": "**A labor office or a court in the country of work.** A consulate can listen, explain and point to lawyers, but it can’t give orders to a local company. The online group may offer comfort and a good lawyer’s name. Each door opens onto a different room, and this lesson shows you which door is which."
    },
    "learn": [
     {
@@ -894,15 +894,15 @@ ICA.addUnit({
      "body": [
       "Many cities have an office or a nonprofit for people who’ve just arrived. They explain school enrollment, clinics, buses, classes and forms. The names vary: *newcomer center, integration office, foreign residents’ desk, one-stop shop*.",
       "No such office near you? Ask at the **library**. Librarians are among the kindest search engines ever built. Schools and clinics often know the local helpers too.",
-      "Good help is usually free, or has a clear small fee. A person in the waiting room who offers to “speed things up” for cash is not a service."
+      "Good help is usually free, or has a clear small fee. A person in the waiting room who offers to “speed things up” for cash isn’t offering a real service."
      ]
     },
     {
      "h": "People from home, and people from here",
      "body": [
       "An evening with people who laugh at the same jokes can carry you through a week. They also know which shop has the right flour. Look for clubs, sports teams, faith groups and hometown associations.",
-      "Build a second circle as well: a neighbor, a colleague, a choir, other parents. The lesson “Adult life: work, friendships and finding your footing” explains why friendship takes many hours, and why hour six is still early.",
-      "One careful word. Trust comes quickly between people who share a language, and most of the time it’s deserved. Someone dishonest can use it too. So the same rules are good for everyone, also for a friend of your cousin: **no original papers, no cash without a receipt, no signature today**."
+      "Build a second circle as well: a neighbor, a colleague, a choir, other parents. The lesson “Adult life: work, friendships and finding your footing” explains why friendship takes many hours, and why six hours together is still only the beginning.",
+      "One warning. Trust comes quickly between people who share a language, and most of the time it’s deserved. Someone dishonest can use it too. So the same rules are good for everyone, also for a friend of your cousin: **no original papers, no cash without a receipt, no signature today**."
      ]
     },
     {
@@ -936,7 +936,7 @@ ICA.addUnit({
      "h": "Check Your turn",
      "body": [
       "A good card has **numbers you’ve looked up on an official page**, not numbers from a forwarded message. It’s on paper as well as on your phone. Someone else has a copy.",
-      "For the nurse, the hardest line is often “one person here”. A model: *“A colleague from the day shift. We have tea on Thursdays.”* It counts from the first tea.",
+      "For the nurse, the hardest line is often “one person here”. A model: *“A colleague from the day shift. We have tea on Thursdays.”* This person counts from the first cup of tea together.",
       "For the online worker, it may be “labor office”. The client is in another country. So there may be two offices to look up, one at each end.",
       {
        "h": "Where you’ll see this"
@@ -1280,7 +1280,7 @@ ICA.addUnit({
        ]
       },
       "Leaving a dangerous place comes before clothes, wages and papers. Those can be dealt with later, with help.",
-      "If that isn’t today, good. Much of what goes wrong at work can be put right, and it’s easier with a few notes.",
+      "If that isn’t today, good. Much of what goes wrong at work can be fixed, and it’s easier with a few notes.",
       "This is general information, not legal advice for your situation. The offices named below can help with that."
      ]
     },
@@ -1313,7 +1313,7 @@ ICA.addUnit({
       },
       "The last row can be **[[abroad-forced-labor|forced labor]]**. The International Labour Organization’s definition has two parts: the person works **under a threat of some penalty**, and **hasn’t freely agreed**, or can’t freely leave.",
       "One sign alone doesn’t prove it. But you don’t have to be sure before you ask for help.",
-      "The threat needn’t be a fist. “I’ll call immigration.” “You still owe the agency.” “Nobody will believe you.” Agreeing to a job at the start doesn’t change this, if the conditions were a lie or the door closed later.",
+      "The threat doesn’t have to be violence. “I’ll call immigration.” “You still owe the agency.” “Nobody will believe you.” Agreeing to a job at the start doesn’t change this, if the conditions were a lie or it became impossible to leave later.",
       "It can happen to a farm worker, a nurse, a cleaner, a fisher or a programmer. It says something about the employer, and nothing about how clever you are. “Migrant workers: rights on paper and in practice” explains the wider system."
      ]
     },
@@ -1357,7 +1357,7 @@ ICA.addUnit({
        "label": "Practice message"
       },
       "**Before you report or claim anything, ask two things:** “Will my employer be told, and when?” and “Do you share my details with immigration?” Then you can plan where you’ll sleep and work before the letter arrives.",
-      "**Before you quit, ask what happens to your permission.** Many permissions are tied to one employer, and leaving can start a clock. Sometimes there’s a safer way out. In New Zealand, as it stood in December 2026, a worker whose visa names the employer can report exploitation. With an assessment letter from the employment office, they have one month to apply for a free visa. It lets them work elsewhere for up to six months. Many countries have nothing like it, so ask before you walk away, unless you’re in danger."
+      "**Before you quit, ask what happens to your permission.** Many permissions are tied to one employer, and leaving can start a time limit. Sometimes there’s a safer way out. In New Zealand, as it stood in December 2026, a worker whose visa names the employer can report exploitation. With an assessment letter from the employment office, they have one month to apply for a free visa. It lets them work elsewhere for up to six months. Many countries have nothing like it, so ask before you walk away, unless you’re in danger."
      ]
     },
     {
@@ -1690,7 +1690,7 @@ ICA.addUnit({
     "intro": "Choose the task that suits you. Please leave out real names, numbers and private details here.",
     "tasks": [
      {
-      "t": "Find the clock",
+      "t": "Find the time limit",
       "how": [
        "Choose a country: yours, or one that a friend works in.",
        "On the labor office’s own page, find the time limit for unpaid wages, and who’s covered.",
@@ -1768,7 +1768,7 @@ ICA.addUnit({
       {
        "lead": "Two envelopes. One from the tax office at home, one from the tax office here. Both begin with “Dear taxpayer”, and neither seems to know about the other."
       },
-      "It’s a very normal scene in a life across borders. Most people don’t need to become experts. They need **six good questions and the right desk**.",
+      "It’s a very normal scene in a life across borders. Most people don’t need to become experts. They need **six good questions and the right office**.",
       "“Taxes, payslips and pensions: the shared ideas across countries” explains tax steps, payslips and social insurance. Here we add only one thing: a second country.",
       "This is general information, not tax advice for your situation. Rules and dates change, and the details of a life matter: a house, a marriage, a company. For a real decision, ask the tax office or a qualified adviser."
      ]
@@ -1836,7 +1836,7 @@ ICA.addUnit({
        "label": "For example: years that count together",
        "mono": true
       },
-      "A pays its own part under its own rules. The years aren’t moved into one pot. You may end up with **two small pensions from two offices, starting at two different ages**.",
+      "A pays its own part under its own rules. The years aren’t put together in one account. You may end up with **two small pensions from two offices, starting at two different ages**.",
       "The European Union works much like this for its member countries. Even a period of less than one year isn’t lost there: it’s counted by the countries where you worked longer. The United States had agreements with 31 countries as it stood in December 2026. Romania was the newest, since September 2026. Mexico and the Philippines weren’t on the list, although many people move between them. So never assume. Look for the list."
      ]
     },
@@ -1859,7 +1859,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Your turn: six questions for the desk",
+     "h": "Your turn: six questions for the office",
      "body": [
       "Bring this list to a tax office, a pension office or an adviser. Two offices, one in each country, may have to answer.",
       {
@@ -2228,7 +2228,7 @@ ICA.addUnit({
        "alt": "A timeline from top to bottom. Three months before: read the rental and work notice periods. Two months before: give notice in writing, book, and ask for papers. One month before: school, doctor, pension and tax offices. Last week: photos of the home, meters, keys, goodbyes. Last day: leave before your permission ends. After: last pay, deposit, tax form, then the account.",
        "cap": "The times are a rough guide. Your contracts and offices give the real dates."
       },
-      "One date is stronger than the others: **the last day of your permission to stay**. If the job ends earlier than the permission, ask the immigration office whether the date changes. Overstaying by “only a week” can cause a fine or trouble with later applications. If a flight is canceled or you’re ill, contact the office before the day, and keep the proof.",
+      "One date is more important than the others: **the last day of your permission to stay**. If the job ends earlier than the permission, ask the immigration office whether the date changes. Overstaying by “only a week” can cause a fine or trouble with later applications. If a flight is canceled or you’re ill, contact the office before the day, and keep the proof.",
       "Leaving in a hurry? Then do five things: passport, papers, money, medicine, and one message to a person you trust. The rest can be done from a distance."
      ]
     },
@@ -2268,7 +2268,7 @@ ICA.addUnit({
        "ex": "Dear ___, my last working day is June 26. Could you please confirm the date of my last pay, the number of vacation days left, and the bank account you’ll use? I’d also be grateful for a letter that shows my job title, my dates and my main tasks. I’ll be here until June 29. Thank you for these three years.",
        "label": "Practice message"
       },
-      "A letter that says you were nice is pleasant. A letter that says **what you did** is useful. In another country, a job title may mean nothing. “Cooked for 120 guests a night and trained four people” travels well."
+      "A letter that says you were nice is pleasant. A letter that says **what you did** is useful. In another country, a job title may mean nothing. “Cooked for 120 guests a night and trained four people” is clear anywhere."
      ]
     },
     {
@@ -2319,7 +2319,7 @@ ICA.addUnit({
        ]
       },
       "Which of them will need an official copy, an apostille or a translation? The Papers unit explains these, and they’re often much easier to get before you leave.",
-      "Before you lose the local phone number, **change the login of every account that sends codes to it**. This small thing locks out more people than any lost key."
+      "Before you lose the local phone number, **change the login of every account that sends codes to it**. Forgetting this locks more people out than losing a key does."
      ]
     },
     {
@@ -2327,7 +2327,7 @@ ICA.addUnit({
      "body": [
       "Give the goodbye some time. One last coffee in the usual place, a photo of the ordinary street, a thank-you to the person at the desk who was patient in your first week.",
       "The cook’s child has spent three years here, nearly a third of a life. For the parents it’s “going home”. For the child it’s leaving home. A child can take an address list, a favorite recipe and a fixed day for a video call.",
-      "Then comes the surprise: **home has moved on too**. Friends have new habits, prices have changed, and nobody asks for the second story about the other place. Feeling like a visitor in your own street is common, and it usually softens. “Going back: return migration” looks at what makes settling in again easier or harder.",
+      "Then comes the surprise: **home has changed too**. Friends have new habits, prices have changed, and nobody asks for the second story about the other place. Feeling like a visitor in your own street is common, and it usually softens. “Going back: return migration” looks at what makes settling in again easier or harder.",
       "So treat the return as a move of its own: registering, insurance, school, a doctor, a first month with a reserve. And if the plan changes, moving on again is no failure."
      ]
     },
@@ -2552,7 +2552,7 @@ ICA.addUnit({
      "id": "b1u5-l5-x6",
      "after": 4,
      "type": "mcq",
-     "q": "The online worker’s bank sends login codes to a local phone number. The number ends on Friday. What should happen before Friday?",
+     "q": "The online worker’s bank sends login codes to a local phone number. The number stops working on Friday. What should happen before Friday?",
      "options": [
       {
        "t": "Change the phone number at the bank and other services",
@@ -2582,7 +2582,7 @@ ICA.addUnit({
      "points": [
       "Says that the feeling is common",
       "Compares it with an earlier arrival",
-      "Suggests one small anchor, and leaves the decision open"
+      "Suggests one small thing to hold on to, and leaves the decision open"
      ],
      "size": "4–6 sentences"
     }
@@ -2644,7 +2644,7 @@ ICA.addUnit({
      "A longer list of sights"
     ],
     "answer": 1,
-    "reveal": "**A reserve, and a way out.** The first pay may come weeks after the flight, and a plan can change on any Tuesday. Money for a ticket home isn’t a bad sign. It lets a person say no to a bad job, and it often makes staying easier."
+    "reveal": "**A reserve, and a way out.** The first pay may come weeks after the flight, and a plan can change at any time. Money for a ticket home isn’t a bad sign. It lets a person say no to a bad job, and it often makes staying easier."
    },
    "learn": [
     {
@@ -2664,7 +2664,7 @@ ICA.addUnit({
       "A move has a hundred small tasks. Four of them are gates. If a gate is closed, the hundred others can wait.",
       {
        "fig": "<svg viewBox=\"0 0 340 366\"><defs><marker id=\"b1u5l6a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><text class=\"s\" x=\"289\" y=\"16\" text-anchor=\"middle\">not yet?</text><rect class=\"d-gold\" x=\"8\" y=\"24\" width=\"210\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"113\" y=\"44\" text-anchor=\"middle\" font-weight=\"700\">Gate 1: Permission</text><text class=\"s\" x=\"113\" y=\"61\" text-anchor=\"middle\">in hand, and it fits the plan</text><path class=\"d-ink\" d=\"M219 48 H242\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-rose\" x=\"246\" y=\"28\" width=\"86\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"289\" y=\"52\" text-anchor=\"middle\">wait</text><path class=\"d-ink\" d=\"M113 73 V92\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-gold\" x=\"8\" y=\"94\" width=\"210\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"113\" y=\"114\" text-anchor=\"middle\" font-weight=\"700\">Gate 2: Work</text><text class=\"s\" x=\"113\" y=\"131\" text-anchor=\"middle\">checked offer, or own income</text><path class=\"d-ink\" d=\"M219 118 H242\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-rose\" x=\"246\" y=\"98\" width=\"86\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"289\" y=\"122\" text-anchor=\"middle\">check again</text><path class=\"d-ink\" d=\"M113 143 V162\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-gold\" x=\"8\" y=\"164\" width=\"210\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"113\" y=\"184\" text-anchor=\"middle\" font-weight=\"700\">Gate 3: Money</text><text class=\"s\" x=\"113\" y=\"201\" text-anchor=\"middle\">start costs plus a reserve</text><path class=\"d-ink\" d=\"M219 188 H242\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-rose\" x=\"246\" y=\"168\" width=\"86\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"289\" y=\"192\" text-anchor=\"middle\">save longer</text><path class=\"d-ink\" d=\"M113 213 V232\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-gold\" x=\"8\" y=\"234\" width=\"210\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"113\" y=\"254\" text-anchor=\"middle\" font-weight=\"700\">Gate 4: Way out</text><text class=\"s\" x=\"113\" y=\"271\" text-anchor=\"middle\">ticket money, papers, a contact</text><path class=\"d-ink\" d=\"M219 258 H242\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-rose\" x=\"246\" y=\"238\" width=\"86\" height=\"40\" rx=\"8\" stroke-width=\"2\"/><text class=\"s\" x=\"289\" y=\"262\" text-anchor=\"middle\">add it</text><path class=\"d-ink\" d=\"M113 283 V302\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u5l6a)\"/><rect class=\"d-sage\" x=\"8\" y=\"304\" width=\"210\" height=\"48\" rx=\"8\" stroke-width=\"2\"/><text x=\"113\" y=\"324\" text-anchor=\"middle\" font-weight=\"700\">Ready to go,</text><text class=\"s\" x=\"113\" y=\"341\" text-anchor=\"middle\">if the person still wants to</text></svg>",
-       "alt": "A path with four gates from top to bottom. Gate one, permission: in hand, and it fits the plan. If not yet: wait. Gate two, work: a checked offer or own income. If not yet: check again. Gate three, money: start costs plus a reserve. If not yet: save longer. Gate four, way out: ticket money, papers and a contact. If not yet: add it. Then: ready to go, if the person still wants to.",
+       "alt": "A path with four gates from top to bottom. Gate one, permission: you have it, and it fits the plan. If not yet: wait. Gate two, work: a checked offer or own income. If not yet: check again. Gate three, money: start costs plus a reserve. If not yet: save longer. Gate four, way out: ticket money, papers and a contact. If not yet: add it. Then: ready to go, if the person still wants to.",
        "cap": "“Not yet” is a useful answer. It tells you what to do next."
       },
       "The usual trap is to walk through them in the wrong order. Someone quits the job, gives up the flat and buys the ticket, all before the permission arrives. After that, every bad offer looks acceptable, because going back has become so expensive."
@@ -2706,7 +2706,7 @@ ICA.addUnit({
         ],
         [
          "**7. Way out**",
-         "Ticket money in a separate account. Copies of all papers with a sister. Reasons to leave: the contract changes, papers are kept, or it’s simply enough"
+         "Ticket money in a separate account. Copies of all papers with a sister. Reasons to leave: the contract changes, papers are kept, or the nurse has simply had enough"
         ]
        ]
       },
@@ -2805,7 +2805,7 @@ ICA.addUnit({
         ],
         [
          "Seeing the way out as bad luck",
-         "See it as part of the ticket"
+         "See it as a normal part of the plan"
         ]
        ]
       },
@@ -2973,7 +2973,7 @@ ICA.addUnit({
      "q": "The nurse is 900 units short. Which ways of closing the gap keep the nurse free to leave a bad job?",
      "buckets": [
       "Keeps freedom",
-      "Creates a tie"
+      "Limits freedom"
      ],
      "items": [
       {

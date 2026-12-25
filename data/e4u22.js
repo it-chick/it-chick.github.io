@@ -1,7 +1,7 @@
 /* International Studies · Migration Studies Unit 4 (e4u22; moved from the Social Science Primers, Dec 2026) · Belonging: integration, transnational lives and diaspora */
 ICA.addUnit({
   id:"e4u22", track:"e4", n:22, title:"Belonging: integration, transnational lives and diaspora", icon:"🏡",
-  blurb:"What happens after people move. How societies and newcomers adjust to each other, and how we measure it. How children of migrants find their way. How people keep lives that span several countries. What makes a diaspora, and why people return. How stories about migration shape opinion, and what the evidence on wages, public money and crime does and doesn’t show. How to research all this ethically. The unit ends with a send-off for the Social Science Primers.",
+  blurb:"What happens after people move. How societies and newcomers adjust to each other, and how we measure it. How children of migrants find their way. How people keep lives that span several countries. What makes a diaspora, and why people return. How stories about migration shape opinion, and what the evidence on wages, public money and crime does and doesn’t show. How to research all this ethically. The unit ends with a goodbye to the Social Science Primers.",
   goals:[
     "Compare the main models of how newcomers and a society adjust to each other, and the debates about each one",
     "Tell integration policies, outcomes and feelings apart, and work out a simple employment gap",
@@ -164,7 +164,7 @@ ICA.addUnit({
     ]},
     {h:"Speeches and policies", body:[
       "Did countries really give multiculturalism up after those speeches? Keith Banting and Will Kymlicka built a **Multiculturalism Policy Index**. It counts actual laws and programs in each country over time.",
-      "Their index suggested that in most Western democracies, multicultural policies held steady or grew between 1980 and 2010. There were a few exceptions, most notably the Netherlands. In their reading, the “retreat” was louder in speeches than in law. They also found that new civic integration rules (later in this lesson) were often added **on top of** existing multicultural programs, not in place of them. Other scholars, such as Christian Joppke, read the same period as a real turn toward civic integration.",
+      "Their index suggested that in most Western democracies, multicultural policies held steady or grew between 1980 and 2010. There were a few exceptions, most notably the Netherlands. In their reading, the “retreat” was stronger in speeches than in law. They also found that new civic integration rules (later in this lesson) were often added **on top of** existing multicultural programs, not in place of them. Other scholars, such as Christian Joppke, read the same period as a real turn toward civic integration.",
       {tip:"To check a claim that a policy was “abandoned”, look for evidence about laws and programs, not only about speeches."}
     ]},
     {h:"Interculturalism: contact around a shared core", body:[
@@ -428,7 +428,7 @@ ICA.addUnit({
       "**Answer to Your turn 2.** A: the melting pot. B: segregation. C: multiculturalism, in Berry’s sense."
     ]},
     {h:"What research finds", body:[
-      "Berry, Jean Phinney, David Sam and Paul Vedder led a large study of young immigrants in 13 countries. It was published in 2006. Young people who were at home in both cultures tended to do best, in mind and in social life. Those who felt lost between cultures, close to marginalization, tended to do worst.",
+      "Berry, Jean Phinney, David Sam and Paul Vedder led a large study of young immigrants in 13 countries. It was published in 2006. Young people who were at home in both cultures tended to do best, both mentally and socially. Those who felt lost between cultures, close to marginalization, tended to do worst.",
       "A [[meta-analysis]] pools the results of many studies on the same question. In 2013 Angela-MinhTu Nguyen and Verónica Benet-Martínez did one that combined dozens of studies. People who felt at home in two cultures tended to cope better.",
       "Acculturation can also be hard. Researchers speak of [[acculturative-stress|acculturative stress]]: the strain of learning new rules, losing familiar support and facing prejudice. Social support, language learning and a welcoming environment tend to ease it."
     ]},
@@ -566,7 +566,7 @@ ICA.addUnit({
       {list:[
         "**How common is decline?** Richard Alba, Victor Nee and others argued that most children of immigrants in the United States were moving up, and that downward paths describe a minority. Herbert Gans had raised the possibility of “second-generation decline” in 1992. The evidence since then has been mixed and varies by group and place.",
         "**Risk of stereotyping.** Critics warn that talk of “downward” paths can sound as if poor neighborhoods or youth cultures are the problem. In their view, the real problems are discrimination, segregation and lack of opportunity. Portes and Zhou themselves placed the causes in structures and reception, not in the young people.",
-        "**Does it travel?** The theory was built on US cities in the 1990s. Researchers elsewhere test whether it fits."
+        "**Does it fit other places?** The theory was built on US cities in the 1990s. Researchers elsewhere test whether it fits."
       ]}
     ]},
     {h:"Same origin, different countries", body:[
@@ -1191,7 +1191,7 @@ ICA.addUnit({
     {h:"Reintegration: settling back in", body:[
       "[[reintegration|Reintegration]] is the process of settling back in: finding work and housing, rebuilding social ties, and sometimes facing stigma. It can be hard:",
       {list:["savings run out","qualifications earned abroad aren’t recognized","family and friends have changed","children raised abroad may not speak the language well","people sent back by force may face debt, shame or danger"]},
-      "Gender matters too. A woman back from domestic work abroad may meet different hopes and judgments than a man back from building work. Some programs offer advice, training or small grants to start a business. Studies differ on how much these help.",
+      "Gender matters too. A woman back from domestic work abroad may face different expectations and judgments than a man back from building work. Some programs offer advice, training or small grants to start a business. Studies differ on how much these help.",
       {h:"Your turn 3"},
       "Imagine that your friend Rosa plans to return home after ten years abroad with her two children. Write 3–5 sentences of advice. Check that your answer:",
       {list:["names at least two reintegration challenges from this lesson","includes one about her children","suggests one source of support","notes that her return may not be final"]},
@@ -1201,7 +1201,7 @@ ICA.addUnit({
       "**Answer to Your turn 3** (a model): “Before you go, check whether your qualifications will be recognized at home, and keep some savings in case finding work takes time. Your children may need help with the language at school, so look for tutoring or a school with support classes. A returnee association or a counseling program can help you rebuild contacts. And keep your ties abroad: many people move again, and that is fine.”"
     ]},
     {h:"Common misconceptions", body:[
-      {table:[["Misconception","Closer to the truth"],["Return means migration failed.","That is one theory’s view. Others see return as a planned success, or as one step in ongoing ties."],["Returnees simply slot back in.","Reintegration can be hard, especially after forced return or many years away."],["“Assisted voluntary” return is always fully voluntary.","Critics ask how free the choice is when the alternative is detention or removal."],["You can only return to a place you have lived.","Ancestral return takes descendants to homelands they have never lived in."]]},
+      {table:[["Misconception","Closer to the truth"],["Return means migration failed.","That is one theory’s view. Others see return as a planned success, or as one step in ongoing ties."],["Returnees simply fit right back in.","Reintegration can be hard, especially after forced return or many years away."],["“Assisted voluntary” return is always fully voluntary.","Critics ask how free the choice is when the alternative is detention or removal."],["You can only return to a place you have lived.","Ancestral return takes descendants to homelands they have never lived in."]]},
     ]},
     {h:"Key ideas", body:[
       {key:"Return has many forms and meanings: failure, success, retirement, innovation, or one step in a life across places. Settling back in takes work, and support helps."}

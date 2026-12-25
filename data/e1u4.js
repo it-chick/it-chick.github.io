@@ -1,7 +1,7 @@
 /* Academic Language · Academic English Unit 4 · Listening and speaking for study */
 ICA.addUnit({
   id:"e1u4", track:"e1", n:4, title:"Listening and speaking for study", icon:"🎤",
-  blurb:"Follow lectures by hearing their signposts and taking fast notes. Take part in seminars with the right phrases at the right strength. Present and answer questions in English. Work on the parts of pronunciation that matter for being understood. Use office hours, World Englishes and free listening resources. The unit ends with a send-off to Academic Japanese.",
+  blurb:"Follow lectures by hearing their signposts and taking fast notes. Take part in seminars with the right phrases at the right strength. Present and answer questions in English. Work on the parts of pronunciation that matter for being understood. Use office hours, World Englishes and free listening resources. The unit ends by introducing Academic Japanese.",
   goals:[
     "Follow a lecture by recognizing its signposts, predicting what comes next and taking fast notes with abbreviations and symbols",
     "Join seminar discussions: take turns, agree, disagree and build on points politely, soften where it helps and ask for clarification",
@@ -370,7 +370,7 @@ ICA.addUnit({
         "**Round numbers when you speak**, and show the exact figure on the slide.",
         "**Say what’s coming**, and say when you’ve finished a part."
       ]},
-      {tip:"Repetition that would feel heavy on paper helps in a talk. Previewing at the start and summing up at the end are not wasted time."}
+      {tip:"Repetition that would feel like too much on paper helps in a talk. Previewing at the start and summing up at the end are not wasted time."}
     ]},
     {h:"A structure the audience can hear", body:[
       "A clear [[presentation-structure|presentation structure]] has an opening, a body in a few parts and an ending, with spoken signposts at every boundary. These are the same kind of signposts you met in lectures, now used by you.",
@@ -433,7 +433,7 @@ ICA.addUnit({
     ]},
     {h:"Confidence and your accent", body:[
       "You don’t need a “native” accent to present well. Audiences at universities and conferences are international, and many listeners use English as an additional language themselves. What helps them most is a clear structure, stressed key words, sensible pauses, a steady pace and good slides. Lesson 4 explains each one.",
-      "If a word won’t come, describe it: “the… the process where cells divide.” Paraphrasing in the moment is a skill, not a failure.",
+      "If you can’t think of a word, describe it: “the… the process where cells divide.” Paraphrasing in the moment is a skill, not a failure.",
       {key:"A clear structure delivered at a calm pace does more for your audience than any particular accent."}
     ]}
    ],
@@ -556,7 +556,7 @@ ICA.addUnit({
       {ex:"In our survey / of two hundred STUdents, / most said they CYCled / when the weather was GOOD, // but in WINter / the numbers fell SHARPly.", label:"A marked-up script: / short pause · // longer pause · CAPITALS main stress", mono:true},
       {list:[
         "Pause where writing would have a comma or period, and between clauses.",
-        "Pause briefly before and after a key point, to frame it.",
+        "Pause briefly before and after a key point, to make it stand out.",
         "Keep grammatical units together: “the / results” and “of / the study” split units that belong together.",
         "Slightly slower with good pauses is clearer than fast without them."
       ]}
@@ -667,7 +667,7 @@ ICA.addUnit({
    learn:[
     {h:"Office hours: what they are and why to go", body:[
       {lead:"[[office-hours|Office hours]] are regular times when a lecturer or teaching assistant is available to talk with students one-to-one or in small groups. Some universities call them student hours, consultation hours or drop-in hours."},
-      "They may be drop-in (just turn up) or by appointment, in an office or online. The course page or syllabus usually says which.",
+      "They may be drop-in (just show up) or by appointment, in an office or online. The course page or syllabus usually says which.",
       "Cornell University’s Learning Strategies Center describes them as a time to get help with course material, to follow up on topics that interest you, and to talk about things such as your studies, internships or graduate school. It adds that most professors don’t require attendance. It also says office hours are not a form of detention or punishment.",
       {list:[
         "**Clarify** something from a lecture or reading.",
@@ -696,12 +696,12 @@ ICA.addUnit({
       {h:"After"},
       "Write down what you agreed and what to do next while it is fresh. If the lecturer promised to send something, a short thank-you email can remind them politely.",
       {h:"How to address a lecturer"},
-      "Forms of address vary by country, institution, field and person. “Professor Kaur”, “Dr Kaur” and “Amrita” can all be normal somewhere, and in some systems “Professor” is a specific senior rank, not a general word for a lecturer. **Follow the lecturer’s lead**: how they introduce themselves, how they sign emails, what the course page uses. If you are unsure, use their title and surname, and let them tell you otherwise.",
+      "Forms of address vary by country, institution, field and person. “Professor Kaur”, “Dr Kaur” and “Amrita” can all be normal somewhere, and in some systems “Professor” is a specific senior rank, not a general word for a lecturer. **Follow the lecturer’s example**: how they introduce themselves, how they sign emails, what the course page uses. If you are unsure, use their title and surname, and let them tell you otherwise.",
       {listen:"e1u4-l5-a1", ex:"Cheska: “Hello, Professor Ōnishi. I’m Cheska, from the Tuesday seminar. Is now a good time?”\nProf. Ōnishi: “Yes, come in. What can I help with?”\nCheska: “I wanted to check the essay question. Does ‘evaluate’ mean I need to give my own judgment?”\nProf. Ōnishi: “Yes. Weigh the evidence and then say which view is stronger, and why.”\nCheska: “So, if I understand correctly, I should end each section with a judgment?”\nProf. Ōnishi: “Exactly.”\nCheska: “Thank you, that’s really helpful.”", label:"Office hours: Cheska, a master’s student from the Philippines, visits Prof. Ōnishi"}
     ]},
     {h:"English as a lingua franca", body:[
       "[[english-as-a-lingua-franca|English as a lingua franca]] (ELF) means English used for communication between people who don’t share a first language. The linguist Barbara Seidlhofer (2011) defined it broadly. For her, it is any use of English among speakers of different first languages, for whom English is the chosen means of communication, and often the only option.",
-      "In international universities, a great deal of spoken English is ELF. Examples are a student from Brazil working with one from Korea, a supervisor from Kenya advising a student from Germany, or a conference panel with five first languages. First-language speakers take part too, but they are not the yardstick.",
+      "In international universities, a great deal of spoken English is ELF. Examples are a student from Brazil working with one from Korea, a supervisor from Kenya advising a student from Germany, or a conference panel with five first languages. First-language speakers take part too, but they are not the standard.",
       "Researchers who study ELF describe successful users as good at **accommodation**, which means adjusting to the people they are talking to. Jenkins argued that native-speaker accents are not necessarily the most intelligible ones in international communication. Fast speech, local idioms (“a ballpark figure”, “touch base”) and jokes that depend on one culture can confuse listeners, whoever is speaking.",
       {list:[
         "**Check and confirm**: “So we meet on Thursday, is that right?”",
@@ -806,10 +806,10 @@ ICA.addUnit({
       ["TED","Short talks with volunteer subtitles in over 100 languages","A volunteer community called TED Translators writes the subtitles for the talks."],
       ["A learner dictionary","UK and US audio and stress marks for each word","Online learner dictionaries let you listen to each word, and they mark the stressed syllable."]
     ]},
-    {id:"e1u4-l5-x8", type:"explain", q:"Explain what “accommodation” means in English as a lingua franca. Then describe what you would do in a project group whose members speak five different first languages, including some first-language English speakers.", size:"3–4 sentences", hint:"Successful lingua franca users adjust to the people they are talking to.", model:"Accommodation means adjusting the way you speak to the people you are talking to, so that everyone understands; in English as a lingua franca, first-language speakers are not the yardstick. In a mixed group I’d use plain words instead of idioms like “touch base”, slow down and pause for names, numbers and deadlines, and check: “So we meet on Thursday, is that right?” If someone looks unsure, I’d rephrase rather than repeat louder, and let people finish even while they search for a word.", points:["Defines accommodation as adjusting to your listeners", "Notes that native speakers are not the standard in ELF, or that everyone needs these strategies", "Gives at least two concrete strategies (plain words, slowing down, checking, rephrasing, letting others finish)"]}
+    {id:"e1u4-l5-x8", type:"explain", q:"Explain what “accommodation” means in English as a lingua franca. Then describe what you would do in a project group whose members speak five different first languages, including some first-language English speakers.", size:"3–4 sentences", hint:"Successful lingua franca users adjust to the people they are talking to.", model:"Accommodation means adjusting the way you speak to the people you are talking to, so that everyone understands; in English as a lingua franca, first-language speakers are not the standard. In a mixed group I’d use plain words instead of idioms like “touch base”, slow down and pause for names, numbers and deadlines, and check: “So we meet on Thursday, is that right?” If someone looks unsure, I’d rephrase rather than repeat louder, and let people finish even while they search for a word.", points:["Defines accommodation as adjusting to your listeners", "Notes that native speakers are not the standard in ELF, or that everyone needs these strategies", "Gives at least two concrete strategies (plain words, slowing down, checking, rephrasing, letting others finish)"]}
    ],
    apply:{intro:"These tasks help you use what you’ve learned in this unit in real study.", tasks:[
-    {t:"Plan an office-hours visit", how:["Choose a course you are taking, or imagine one.","Find out when and how its office hours work.","Write your opening sentence, two or three specific questions and a closing sentence.","If you go, note afterwards what you learned and what to do next."], write:"Course and office-hours details… My opening… My questions… My closing… What happened…"},
+    {t:"Plan an office-hours visit", how:["Choose a course you are taking, or imagine one.","Find out when and how its office hours work.","Write your opening sentence, two or three specific questions and a closing sentence.","If you go, note afterward what you learned and what to do next."], write:"Course and office-hours details… My opening… My questions… My closing… What happened…"},
     {t:"Listen across Englishes", how:["Find two talks or lectures by speakers from different parts of the world (TED makes this easy).","Listen to five minutes of each with the transcript.","Note what made each speaker easy to follow: structure, pace, pauses, stress, signposts."], write:"Speaker 1 and what helped… Speaker 2 and what helped… One habit I want to copy…"},
     {t:"Build a four-week listening plan", how:["Pick two resources from this lesson that suit your field.","Plan three short sessions a week (15–30 minutes), each with a task: notes, shadowing or a signpost hunt.","Put the sessions in your calendar, and check them off."], write:"Resources… My weekly plan… Week 1–4 check marks and notes…"},
     {t:"Look back and look ahead", how:["List the three most useful things you learned in Academic English.","Write one thing you’ll keep practicing.","If you plan to study in Japanese, write one question you hope Academic Japanese will answer."], write:"Three useful things… What I’ll keep practicing… My question for Academic Japanese…"}
@@ -909,7 +909,7 @@ ICA.addUnit({
       "Before: read the title, module guide and slides; skim the reading; list key terms and check how they sound in a learner dictionary with audio. During: use each signpost to predict what kind of content comes next.",
       {h:"Fast notes"},
       "Keep names, numbers and technical terms exact; turn linking words into symbols; use your own short forms with a key. Tidy notes within a day (see {{note-making}}).",
-      {tip:"When you lose the thread, don’t stop: write “?” or the recording time, skip a line, and listen for the next signpost to find your place again."}
+      {tip:"When you get lost, don’t stop: write “?” or the recording time, skip a line, and listen for the next signpost to find your place again."}
      ],
      pro:[
       "**Spoken vs written academic English.** Lectures contain more repetition, restarts, asides and discourse markers than written texts. Much of this is not noise: it does the organizing work that headings and paragraphs do on the page. Listeners who treat “so”, “right” and “now” as filler miss boundary signals.",
@@ -952,7 +952,7 @@ ICA.addUnit({
       {h:"Softening and clarification"},
       "[[softening|Softening]] uses modal verbs (might, could), tentative openings (I wonder if…), questions instead of statements and small qualifiers. One or two softeners is enough. [[clarification-request|Clarification requests]] ask to repeat (“Sorry, I didn’t catch that”), explain (“What do you mean by…?”) or confirm (“So are you saying…?”).",
       {h:"Preparing"},
-      "Before a seminar, do the reading, then write two or three points and one question, each with its first sentence ready. Speaking in the first ten minutes is often easiest. If a fast discussion leaves no gaps, use a bridge back to an earlier point (“Can I go back to what Priya said?”), the chat, or a word with the tutor afterwards."
+      "Before a seminar, do the reading, then write two or three points and one question, each with its first sentence ready. Speaking in the first ten minutes is often easiest. If a fast discussion leaves no gaps, use a bridge back to an earlier point (“Can I go back to what Priya said?”), the chat, or a word with the tutor afterward."
      ],
      pro:[
       "**Timing across languages.** Stivers and colleagues (2009, *PNAS*) measured response times to yes/no questions in ten languages from around the world. Speakers in all of them avoided both overlap and long silence; the average gap differed between languages by roughly a quarter of a second either side of the overall average (Japanese among the shortest, Danish among the longest). The finding supports a shared basic system with modest cultural variation, but in a fast seminar even small timing differences can make it hard to find a gap.",
@@ -1009,7 +1009,7 @@ ICA.addUnit({
       "**Percent vs percentage points.** A rate moving from 20% to 30% is a 10-percentage-point rise and a 50% relative increase. Ambiguous phrasing (“rose by 10%”) is common in media and talks; state which you mean.",
       "**“Data” agreement.** Both “the data show” and “the data shows” occur in academic English; many style guides and fields prefer the plural. Consistency matters more than the choice.",
       "**Q&A strategies.** Clarifying questions avoid answering the wrong question and buy processing time; formulaic time-buyers (“That’s an interesting point…”) are used by all speakers. Honest uncertainty, with an offer to follow up, protects credibility better than a confident guess. Deferring long or off-topic questions to after the session is acceptable when done politely.",
-      "**Openings.** Apologizing for one’s English is common among speakers of English as an additional language but rarely helps; it frames the talk around deficiency. Brief self-correction during the talk is normal in every language.",
+      "**Openings.** Apologizing for one’s English is common among speakers of English as an additional language but rarely helps; it draws attention to what you lack. Brief self-correction during the talk is normal in every language.",
       "**Numbers.** Pairs like fifteen and fifty are easily confused in noisy rooms; show numbers on slides or spell them out (“one-five”)."
      ]
     },
@@ -1099,7 +1099,7 @@ ICA.addUnit({
       "**Forms of address.** Norms vary by country, institution, discipline, generation and person: “Professor” may be a general courtesy title in some places and a specific senior rank in others; first names are standard in some departments and unusual in others. The reliable rule is to follow the person’s own usage (introductions, email signatures, course pages) and, when unsure, to use title plus surname until invited otherwise. Title plus first name (“Dr Anna”) is usual in some regions and unusual in others, which is one more reason to follow the person’s own usage.",
       "**Making the most of a short meeting.** Instructors often answer questions with questions and ask to see your reasoning, to locate the difficulty. Expect this. Going before deadlines, not the day before, gives time to act on the advice.",
       "**Boundaries.** Lecturers may limit how much draft feedback they give, to be fair to all students; follow course rules on drafts and on what help is allowed for assessed work.",
-      "**Online office hours.** Video meetings may use a waiting room; arrive on time, have questions and files ready, and keep the camera choice to what the course expects (see {{video-meetings}})."
+      "**Online office hours.** Video meetings may use a waiting room; arrive on time, have questions and files ready, and turn your camera on or off as the course expects (see {{video-meetings}})."
      ]
     },
     related:["academic-emails","seminar-discussion","supervision","video-meetings"],

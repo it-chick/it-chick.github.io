@@ -510,7 +510,7 @@ ICA.addUnit({
     {
      "h": "Tempo in words",
      "body": [
-      "You may not want to think in numbers. Nor did musicians for a very long time.",
+      "You may not want to think in numbers. Musicians didn’t either, for a very long time.",
       "Long before apps, composers wrote a word at the top of the page. In Western classical music, many of these words are Italian, and you’ll still see them today.",
       {
        "table": [
@@ -1578,7 +1578,7 @@ ICA.addUnit({
         "Bar 4: one tap, then wait for four beats."
        ]
       },
-      "If bar 2 was the hard one, you’re in good company. After a long note, many people come in too soon. Say “1, 2” before you move on."
+      "If bar 2 was the hard one, you’re not the only one. After a long note, many people come in too soon. Say “1, 2” before you move on."
      ]
     },
     {
@@ -1879,7 +1879,7 @@ ICA.addUnit({
      "id": "m1u2-l2-x5",
      "after": 4,
      "type": "mcq",
-     "q": "A quarter note is missing its partner. Which single note lasts as long as **two quarter notes**?",
+     "q": "Think of two quarter notes together. Which single note lasts as long as **two quarter notes**?",
      "options": [
       {
        "t": "A half note",
@@ -2034,7 +2034,7 @@ ICA.addUnit({
    },
    "learn": [
     {
-     "h": "Listen for the hole",
+     "h": "Listen for the gap",
      "body": [
       {
        "lead": "Listen, and clap along if you like. Something happens on beat 4."
@@ -4699,7 +4699,7 @@ ICA.addUnit({
        "bpm": 80,
        "cap": "Three clicks to count in. One tap for each note, and only one in the last bar."
       },
-      "A waltz is one dance of many in three. Three beats are at home in lullabies, hymns, folk songs and dances all over the world."
+      "A waltz is one dance of many in three. You’ll find three beats in lullabies, hymns, folk songs and dances all over the world."
      ]
     },
     {
@@ -4716,7 +4716,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Same notes, new home",
+     "h": "Same notes, new groups",
      "body": [
       "What does a time signature change, if the notes stay the same? Try it with twelve quarter notes. First in threes, then in fours.",
       {
@@ -6372,7 +6372,7 @@ ICA.addUnit({
        "bpm": 72,
        "cap": "Three taps in each bar. If counting gets in your way, just say “long, long, short”."
       },
-      "You may hear this pattern in the bass, in a drum, in handclaps or in the left hand of a piano. Most people who play it learned it by ear and by dancing, not from a page. The page is only one door into it."
+      "You may hear this pattern in the bass, in a drum, in handclaps or in the left hand of a piano. Most people who play it learned it by ear and by dancing, not from a page. The page is only one way to learn it."
      ]
     },
     {
@@ -6821,7 +6821,7 @@ ICA.addUnit({
     "intro": "Off-beat notes are all around you. Catch one.",
     "tasks": [
      {
-      "t": "Be the beat, then leave it",
+      "t": "Tap on the beat, then between",
       "how": [
        "Play a song you like. Tap the beat with your foot for a minute.",
        "Keep the foot going. Now clap softly only on the “ands”.",
@@ -6982,7 +6982,7 @@ ICA.addUnit({
     {
      "h": "Piece 3: the hard bar",
      "body": [
-      "Bar 7 starts with a dotted quarter note. Beat 2 passes in silence, and the eighth note comes on the “and”: “1, (2) **and** 3, 4.” Bar 8 is a friend: three taps, and hold.",
+      "Bar 7 starts with a dotted quarter note. Beat 2 passes in silence, and the eighth note comes on the “and”: “1, (2) **and** 3, 4.” Bar 8 is easy: three taps, and hold.",
       {
        "score": "M:4/4\nL:1/4\nK:C clef=perc stafflines=1\n\"_1\"B3/ \"_&\"B/ \"_3\"B \"_4\"B|\"_1\"B \"_2\"B \"_3\"B2|]",
        "alt": "Bar 1: a dotted quarter note, an eighth note, two quarter notes. Bar 2: two quarter notes, a half note. The counts are under the notes.",
@@ -6994,7 +6994,7 @@ ICA.addUnit({
        "bpm": 63,
        "cap": "Slower than before, on purpose. Foot on 2, hand on “and”."
       },
-      "Why start with the hard bar, and not wait until it comes? Because each run from the beginning gives you six bars that you already know, and only one that you don’t. Ten minutes later, you’ve practiced the wrong thing. Go straight to the place that needs you.",
+      "Why start with the hard bar, and not wait until it comes? Because each run from the beginning gives you six bars that you already know, and only one that you don’t. Ten minutes later, you’ve practiced the wrong thing. Go straight to the place that needs practice.",
       {
        "tip": "Stuck? Make it smaller. Tap only beats 1 and 2 of bar 7, again and again: “1, (2) and. 1, (2) and.” Then add 3 and 4."
       }
@@ -7321,7 +7321,7 @@ ICA.addUnit({
      "id": "m1u2-l7-x3",
      "after": 4,
      "type": "mcq",
-     "q": "Listen: four clicks, and then one bar from our rhythm or a close relative. Which one is it?",
+     "q": "Listen: four clicks, and then one bar from our rhythm or a very similar one. Which one is it?",
      "fixed": true,
      "hear": [
       {

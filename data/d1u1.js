@@ -544,7 +544,7 @@ ICA.addUnit({
         "**Purpose has three aims.** Ask: “Which matters most for this poster: sign-ups, awareness or values?”",
         "**Audience is “everyone”.** Ask: “Who do you most want in the new studio? Where will they see the poster?”",
         "**The main message is six messages.** Ask: “If people remember one thing, what should it be? The opening offer?”",
-        "**Constraints contradict each other.** A very big logo, lots of white space and 24 class times can’t all fit on one poster. Ask: “Could the class times go on a website or a QR code, so the poster can breathe?”",
+        "**Constraints contradict each other.** A very big logo, lots of white space and 24 class times can’t all fit on one poster. Ask: “Could the class times go on a website or a QR code, so the poster isn’t so crowded?”",
         "**Deliverables are vague.** Ask: “What size? Printed or digital? How many?”",
         "**No success measure and no single approver.** Ask: “How will we know it worked? Who gives the final yes?”"
       ]},
@@ -619,7 +619,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
      {t:"Write a brief for a real job", how:["Choose a small design you need: a notice, an invitation, a post, a sign.","Write a brief with the eight parts. Keep it to half a page.","If someone else asked for it, send them your three most important questions."]},
-     {t:"Read a design backwards", how:["Find a flyer or post you think works well.","Guess its brief: purpose, audience, main message, deliverable and one constraint."]},
+     {t:"Guess the brief behind a design", how:["Find a flyer or post you think works well.","Guess its brief: purpose, audience, main message, deliverable and one constraint."]},
      {t:"Reflect", how:["Which part of the brief was hardest to fill in?","Did a constraint make any decision easier?"]}
    ], proof:"A brief for Ines’s bakery with your questions, a list of problems in the yoga studio brief, a square post in the Design Lab, and one brief for a real job."},
    read:[{book:"gdppf", where:"Chapter 2 “Design Process”, Section 2.4 “Research”", note:"Optional. Read the part “A Problem Well-stated is Half-solved” on stating the design problem clearly."}]
@@ -690,7 +690,7 @@ ICA.addUnit({
     ]},
     {h:"Test, revise, test again", body:[
       {ex:"**Test:** three people, five seconds each. All three remember “a toaster”. Only one remembers that it is free. Nobody remembers the date.\n\n**Revise, version 2:** “FREE REPAIR CAFÉ” is larger, and the date and place move up, in bold. The photo shrinks a little and shows three objects: a lamp, a shirt and a toaster.\n\n**Test again:** two people out of two remember “free repairs, first Saturday”. He prints it.", label:"Example: Tomás’s second round"},
-      "Tomás didn’t need a better idea. He needed to see what strangers noticed. The test showed him that the photo was winning against the message."
+      "Tomás didn’t need a better idea. He needed to see what strangers noticed. The test showed him that people noticed the photo more than the message."
     ]},
     {h:"Name the steps", body:[
       {h:"Your turn 1"},
@@ -712,7 +712,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       "**What to look for in Your turn 2.** Compare their answers with your main message and your facts.",
-      {table:[["What they said","What it usually means"],["The main message, in their own words","The biggest text is doing its job"],["A picture or decoration, but not the event","Something is louder than the message"],["“I didn’t see a date”","The facts are too small, too scattered or too low"],["“I don’t know what to do”","The call to action is missing or hidden"]]},
+      {table:[["What they said","What it usually means"],["The main message, in their own words","The biggest text is doing its job"],["A picture or decoration, but not the event","Something stands out more than the message"],["“I didn’t see a date”","The facts are too small, too scattered or too low"],["“I don’t know what to do”","The call to action is missing or hidden"]]},
       "Most first flyers fail the five-second test in some way. That is normal, and it is the point of testing. You will fix your flyer in lesson 10."
     ]},
     {h:"Two versions", body:[
@@ -725,7 +725,7 @@ ICA.addUnit({
       "Compare the two versions. Can you say in one sentence what changed and why? A model is at the start of the next part."
     ]},
     {h:"Check Your turn 3", body:[
-      {ex:"Version 1: the event name was in the middle at medium size; a large decorative shape filled the top third.\nTest: my partner remembered “a blue circle” and “something on Saturday”.\nBiggest problem: the shape is louder than the event name.\nVersion 2: the event name moved to the top and doubled in size; the shape became smaller, behind the date.\nResult: in the step-back test, I read the event name first.", label:"Model answer to Your turn 3"},
+      {ex:"Version 1: the event name was in the middle at medium size; a large decorative shape filled the top third.\nTest: my partner remembered “a blue circle” and “something on Saturday”.\nBiggest problem: the shape stands out more than the event name.\nVersion 2: the event name moved to the top and doubled in size; the shape became smaller, behind the date.\nResult: in the step-back test, I read the event name first.", label:"Model answer to Your turn 3"},
       "One change, one reason, one result. If your version 2 changed many things, that is fine for a real job, but try one change at a time while you learn. It teaches you which changes matter most."
     ]},
     {h:"Common mistakes", body:[
@@ -764,7 +764,7 @@ ICA.addUnit({
     ]},
     {id:"d1u1-l5-x5", after:3, type:"mcq", q:"You run a five-second test. The person says: “It had a big orange flower… I don’t know what it was for.” What does this tell you?", options:[
       {t:"The test failed, so you should test with someone else", why:"The test worked, because it showed you a real problem."},
-      {t:"The flower is louder than the main message", ok:true, why:"This person remembered the decoration but not the message, so the message needs more weight."},
+      {t:"The flower stands out more than the main message", ok:true, why:"This person remembered the decoration but not the message, so the message needs more weight."},
       {t:"Your design needs more flowers so it looks friendlier", why:"Even more flowers would make the message harder to find."},
       {t:"The person didn’t look carefully enough, so ignore what they said", why:"Real viewers only look for a few seconds, so you have to design for them and not for careful readers."}
     ]},
@@ -782,7 +782,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own life this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Five-second tests in the wild", how:["Look at three posters or notices for five seconds each, then look away.","Write what you remember. Did you get each main message?"]},
+     {t:"Five-second tests in real life", how:["Look at three posters or notices for five seconds each, then look away.","Write what you remember. Did you get each main message?"]},
      {t:"One loop on a real piece", how:["Take a notice, slide or post you made before, at work or at home.","Test it on one person for five seconds. Fix the biggest problem. Save both versions."]},
      {t:"Reflect", how:["Which step of the loop do you usually skip?","What did a tester notice that you didn’t?"]}
    ], proof:"Amina’s notes in order, the answers from a five-second test of your starting flyer, and two saved versions in the Design Lab."},
@@ -844,7 +844,7 @@ ICA.addUnit({
         "**Don’t erase.** If a line goes wrong, leave it and keep going. Thumbnails are allowed to be messy.",
         "**Label with words** whenever a drawing would take more than a few seconds."
       ]},
-      {tip:"Practice for one minute a day: draw a box, then fill it with a headline zigzag, an image X and three text lines. After a week, your hand will be faster than your doubts."}
+      {tip:"Practice for one minute a day: draw a box, then fill it with a headline zigzag, an image X and three text lines. After a week, you’ll start drawing before you have time to doubt yourself."}
     ]},
     {h:"Six thumbnails in six minutes", body:[
       {h:"Your turn 1"},
@@ -1065,7 +1065,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Describe: All the text is the same size and the same font. It is centered, in one long column, from the top to the bottom of the page. There are no pictures or shapes. The background is white.\nAnalyze: Nothing comes first, so I read from the top like a letter. The event name is the first line, but it looks the same as the details. It seems to say “information”, not “come to this”.\nJudge: For people walking past, it doesn’t work: they won’t stop to read a column of equal text. The biggest problem is that the event name doesn’t stand out.\nFix: I made the event name about three times larger and bold, and left space around it.", label:"Model answer to Your turn 3"},
-      "One change made a real difference. That is a useful lesson in itself: the biggest problem is often only one decision away."
+      "One change made a real difference. That is a useful lesson in itself: the biggest problem often needs only one decision to fix it."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Starting with “I like it” or “I don’t like it”","Describe first, then analyze, then judge"],["Judging by your own taste","Judge against the brief and the audience"],["Giving orders: “Make it blue”","Give reasons and suggest with a question"],["Listing twenty problems","Name what works, then the one or two biggest problems"],["Defending your design while people speak","Listen, write it down, decide later"]]}
@@ -1397,7 +1397,7 @@ ICA.addUnit({
     ]},
     {h:"Credit on the page", body:[
       {h:"Your turn 3"},
-      {lab:"design", tool:"poster", task:"d1u1-l9-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: credit where it’s due",
+      {lab:"design", tool:"poster", task:"d1u1-l9-s1", start:"poster-blank", textLabel:"Your brief", t:"Your turn 3: add the photo credit",
        prompt:"Make a small poster for a free photo walk that uses one CC BY photo. Use an image placeholder for the photo. Add a correct, readable credit line that doesn’t compete with the message.",
        text:"**Free photo walk.**\n\nImagine that the Riverside Library runs a free photo walk for beginners.\n\n**When:** Saturday, August 9, 10 a.m. to noon.\n**Where:** meet at the library’s front door.\n**Bring:** any phone or camera.\n\n**The photo:** Say that you chose “Old bridge in fog” by Mei Lin, from Wikimedia Commons, license CC BY 4.0. Use an image placeholder in the lab where the photo would go.\n\nThe credit must be on the poster.",
        rubric:["The main message (free photo walk) is clearly first","The photo placeholder supports the message","The credit line has title, author, source and license","The credit is small but readable, close to the photo or at the bottom","The credit doesn’t compete with the main message"]},
@@ -1519,7 +1519,7 @@ ICA.addUnit({
       "If you answered no to one of these, make one more thumbnail that fixes it. It takes a minute."
     ]},
     {h:"Five starter habits", body:[
-      "Later units explain type, color and layout in depth. For now, these five habits will take your flyer a long way:",
+      "Later units explain type, color and layout in depth. For now, these five habits will make your flyer much better:",
       {ol:[
         "**One main message, biggest.** Often two or three times the size of the details.",
         "**Group the facts.** Date, time and place together, as one block.",

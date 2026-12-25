@@ -163,7 +163,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Offensive realism: as much power as possible", body:[
-      {lead:"Offensive and defensive realists share a starting point. They reach opposite advice."},
+      {lead:"Offensive and defensive realists share a starting point. They give opposite advice."},
       "{{john-mearsheimer|John Mearsheimer}} set out [[offensive-realism|offensive realism]] in *The Tragedy of Great Power Politics* (2001; updated 2014). It rests on five assumptions:",
       {ol:["Great powers are the main actors, in an anarchic system.","All have some military power to attack.","None can be certain of the others’ intentions.","Survival is their main goal.","They are rational: they think about how to survive."]},
       "From these he concludes that great powers try to maximize **relative power**: their power compared with others. If you can never be sure what others intend, the safest course is to be stronger than they are.",
@@ -230,7 +230,7 @@ ICA.addUnit({
       {t:"A distant great power should let local states balance first and step in only if they fail.", b:0, why:"This strategy is called offshore balancing. Together with buck-passing, it’s part of Mearsheimer’s offensive realism."},
       {t:"Since intentions can never be known for certain, maximizing relative power is the safest bet.", b:0, why:"Both branches accept that intentions are uncertain. Only offensive realists conclude from this that states should maximize their power."}
     ]},
-    {id:"e4u2-l1-x8", after:1, type:"explain", q:"Offensive and defensive realists share the same starting assumptions, yet reach opposite advice for a great power. Explain how each gets from those assumptions to its conclusion, and how Jack Snyder explains why great powers overexpand anyway.", size:"3–5 sentences", hint:"One branch reasons from uncertainty about intentions; the other from how other states react.", model:"Both start from anarchy, uncertainty about others’ intentions and survival as the main goal. Mearsheimer reasons that no state can be sure what others intend, so the safest course is to maximize relative power. Oceans make global hegemony impossible, so great powers seek regional hegemony and try to stop rivals gaining it elsewhere. Defensive realists reason from how others react: expansion usually backfires because others unite against it, so a state should seek enough power, not the most. Snyder explains overexpansion by groups at home that gain from it and the strategic myths they spread.", points:["Names the shared assumptions, such as anarchy, uncertainty about intentions and survival", "Explains Mearsheimer’s reasoning: maximize relative power and seek regional hegemony", "Explains the defensive realists’ reasoning: expansion backfires because others unite against it", "Gives Snyder’s explanation of overexpansion: groups at home and strategic myths"]},
+    {id:"e4u2-l1-x8", after:1, type:"explain", q:"Offensive and defensive realists share the same starting assumptions, yet give opposite advice for a great power. Explain how each gets from those assumptions to its conclusion, and how Jack Snyder explains why great powers overexpand anyway.", size:"3–5 sentences", hint:"One branch reasons from uncertainty about intentions; the other from how other states react.", model:"Both start from anarchy, uncertainty about others’ intentions and survival as the main goal. Mearsheimer reasons that no state can be sure what others intend, so the safest course is to maximize relative power. Oceans make global hegemony impossible, so great powers seek regional hegemony and try to stop rivals gaining it elsewhere. Defensive realists reason from how others react: expansion usually backfires because others unite against it, so a state should seek enough power, not the most. Snyder explains overexpansion by groups at home that gain from it and the strategic myths they spread.", points:["Names the shared assumptions, such as anarchy, uncertainty about intentions and survival", "Explains Mearsheimer’s reasoning: maximize relative power and seek regional hegemony", "Explains the defensive realists’ reasoning: expansion backfires because others unite against it", "Gives Snyder’s explanation of overexpansion: groups at home and strategic myths"]},
     {id:"e4u2-l1-x4", after:2, type:"mcq", q:"An analyst is convinced that a rival government is building up its army mainly because it feels insecure. Which policy does Jervis’s spiral model suggest, and what is its risk?", options:[
       {t:"Reassurance; but if the rival is aggressive, it may invite more demands", ok:true, why:"In the spiral model, the problem is insecurity, so the model suggests reassurance and arms-control offers. Jervis stressed that you pay a price if you pick the wrong model, in either direction."},
       {t:"Firm deterrence and clear threats; if the analyst is wrong, nothing is lost", why:"The deterrence model would give this advice, and it isn’t free of risk. If the rival is insecure, threats feed the spiral."},
@@ -404,8 +404,8 @@ ICA.addUnit({
       {h:"Your turn 1"},
       "Practice case: at climate talks, Minister Okafor tells the other side: “My coalition partners will leave the government if I accept a coal ban before 2040.” In your notes, write (a) the two levels she is bargaining at, and (b) how her statement could help her get a better deal. The answer is at the start of the next part."
     ]},
-    {h:"Interdependence cuts both ways", body:[
-      "**Answer to Your turn 1.** (a) Level one: the other governments at the talks. Level two: her coalition partners at home. (b) By showing that her hands are tied at home, she can push the others to offer more, for example a later date or help with the cost.",
+    {h:"Interdependence has two sides", body:[
+      "**Answer to Your turn 1.** (a) Level one: the other governments at the talks. Level two: her coalition partners at home. (b) By showing that she has little freedom at home, she can push the others to offer more, for example a later date or help with the cost.",
       "Robert Keohane and Joseph Nye (1977) described [[complex-interdependence|complex interdependence]]: relations with many channels between societies, no fixed ranking of issues, and little role for military force. They separated two kinds of dependence. **Sensitivity** is how quickly and how much one country is affected by changes in another. **Vulnerability** is how costly it would be to break the tie and find other options.",
       "Interdependence is a source of **power** as well as restraint. Albert Hirschman made this case in 1945. A large economy can gain influence over small partners that depend on it more than it depends on them.",
       {h:"Your turn 2"},
@@ -518,7 +518,7 @@ ICA.addUnit({
       "Zeev Maoz and Bruce Russett (1993) tested two explanations. In the **norms** explanation, democracies settle quarrels at home by compromise, and they expect other democracies to do the same abroad. In the **institutions** explanation, leaders who face elections, parliaments and a free press find a costly war hard to start. Maoz and Russett found support for both, and more for the norms account.",
       "Russett and John Oneal’s *Triangulating Peace* (2001) widened the claim into a “Kantian peace” with three legs:",
       {fig:'<svg viewBox="0 0 340 300"><polygon class="d-soft" points="170,52 50,236 290,236" fill="none" stroke-width="2"/><rect class="d-lup" x="95" y="12" width="150" height="54" rx="8" stroke-width="2"/><text x="170" y="36" text-anchor="middle">Democracy</text><text class="s" x="170" y="55" text-anchor="middle">shared norms, voters</text><rect class="d-gold" x="6" y="210" width="150" height="54" rx="8" stroke-width="2"/><text x="81" y="234" text-anchor="middle">Interdependence</text><text class="s" x="81" y="253" text-anchor="middle">trade and investment</text><rect class="d-sage" x="184" y="210" width="150" height="54" rx="8" stroke-width="2"/><text x="259" y="234" text-anchor="middle">International</text><text class="s" x="259" y="253" text-anchor="middle">organizations</text><text x="170" y="150" text-anchor="middle">Less likely</text><text x="170" y="168" text-anchor="middle">to fight</text><text class="s" x="170" y="290" text-anchor="middle">Russett and Oneal: each leg adds to peace.</text></svg>', alt:"A triangle with three corners: democracy (shared norms and voters), interdependence (trade and investment) and international organizations. In the middle: less likely to fight. A note says Russett and Oneal argued each leg adds to peace.", cap:"The “Kantian tripod” of *Triangulating Peace* (2001), named after Kant’s three conditions for peace."},
-      "John Owen (1994) added a twist. In his view, the peace holds only when democracies **see** each other as liberal. How each side sees the other matters as much as how it is governed."
+      "John Owen (1994) added another condition. In his view, the peace holds only when democracies **see** each other as liberal. How each side sees the other matters as much as how it is governed."
     ]},
     {h:"Five lines of criticism", body:[
       "Five critiques come up in almost every seminar:",
@@ -663,7 +663,7 @@ ICA.addUnit({
     ]},
     {h:"Three common mistakes", body:[
       {list:[
-        "**“Constructivism means anything goes.”** Shared expectations are hard to change once they are held at the third degree.",
+        "**“Constructivism means anything can change easily.”** Shared expectations are hard to change once they are held at the third degree.",
         "**“Constructivists ignore power.”** Critical constructivists put power at the center: whose identities win, and why.",
         "**“Constructivism is a theory of world politics.”** It is better called an approach. It says ideas matter, but not which ideas or what they will lead to. Wendt’s cultures of anarchy are one theory built with it."
       ]},
@@ -844,7 +844,7 @@ ICA.addUnit({
     {h:"Order without a government", body:[
       {lead:"Realists see anarchy and expect competition. Liberals see interdependence and expect cooperation. The English School sees something in between: a society of states."},
       "The name comes from a group of scholars who worked in Britain from the 1950s on, though many were not English. Its best-known book is {{hedley-bull|Hedley Bull}}’s *The Anarchical Society* (1977). In Bull’s account, an [[international-society|international society]] exists when states see themselves as bound by common rules and share common institutions.",
-      "Bull argued that international society serves some basic goals. It preserves the society of states itself and the independence of each state. It keeps peace as the normal condition. And, like all social life, it limits violence, makes promises count and keeps possessions stable.",
+      "Bull argued that international society serves some basic goals. It preserves the society of states itself and the independence of each state. It keeps peace as the normal condition. And, like all social life, it limits violence, helps make sure promises are kept and keeps possessions stable.",
       "For Bull, five **institutions** keep this order going. Here “institution” means a lasting practice, not an organization with a building:",
       {list:[
         "**The balance of power**: no state becomes strong enough to dominate the rest.",
@@ -1119,7 +1119,7 @@ ICA.addUnit({
     {h:"Green theory", body:[
       "Green theory asks what world politics looks like if the planet’s limits are taken seriously (see {{green-theory-ir}}). Robyn Eckersley’s *The Green State* (2004) argued that states, though part of the problem, can be reformed into [[green-state|green states]]. Such states would practice **ecological democracy**: giving a voice to everyone affected by environmental harm, including people abroad and future generations.",
       "More radical green thinkers question economic growth and even the sovereign state itself. They argue that problems such as climate change cross every border, so a system of separate states can’t solve them.",
-      "Pacific voices bring the stakes home. For low-lying atoll states, rising seas raise questions about territory and even statehood. In 2023, Pacific Islands Forum leaders adopted a declaration on the continuity of statehood in the face of climate-related sea-level rise. It says a state continues to exist even if its land is lost. Critics call green theory utopian, or say it underrates what states can achieve through ordinary cooperation.",
+      "Pacific voices show how serious this is. For low-lying atoll states, rising seas raise questions about territory and even statehood. In 2023, Pacific Islands Forum leaders adopted a declaration on the continuity of statehood in the face of climate-related sea-level rise. It says a state continues to exist even if its land is lost. Critics call green theory utopian, or say it underrates what states can achieve through ordinary cooperation.",
       {h:"Your turn 3"},
       "Practice case: Atoll State’s land may be under water within a century. It asks other states to agree that its sea zones and its statehood will continue anyway. In your notes, write 3–5 sentences comparing how a green theorist and a realist would read this request. Use this checklist:",
       {list:["What the green theorist sees (who bears the harm, and who caused it)","What the green theorist proposes","What the realist sees (power and interest)","What the realist expects other states to do","One sentence on what each reading misses"]},
@@ -1336,7 +1336,7 @@ ICA.addUnit({
         ["Feminist","Who absorbed the costs in households and informal work","The international bargaining"],
         ["Postcolonial and Global IR","Memories of outside control; regional action such as Malaysia’s controls","Divisions within the region"]
       ]},
-      "Even critics who were not radical joined in. The trade economist Jagdish Bhagwati (“The Capital Myth”, 1998) attacked the push for free flows of money across borders. Economists still debate whether the IMF’s conditions and Malaysia’s controls helped or hurt. The point is not to crown a winner, but to see that each lens asks a different question."
+      "Even critics who were not radical joined in. The trade economist Jagdish Bhagwati (“The Capital Myth”, 1998) attacked the push for free flows of money across borders. Economists still debate whether the IMF’s conditions and Malaysia’s controls helped or hurt. The point is not to choose a winner, but to see that each lens asks a different question."
     ]},
     {h:"Practice: compare two lenses", body:[
       {h:"Your turn 2"},
@@ -1351,7 +1351,7 @@ ICA.addUnit({
     ]},
     {h:"Four rules for a framework", body:[
       {ol:[
-        "**Choose for the puzzle**, not for fashion. A theory earns its place if it explains your puzzle and a rival would explain it differently.",
+        "**Choose for the puzzle**, not for fashion. A theory is worth using if it explains your puzzle and a rival would explain it differently.",
         "**State expectations.** What should you observe if the theory is right, and what would count against it?",
         "**Operationalize.** Turn each concept into an **indicator**, something you can observe. State your [[scope-conditions|scope conditions]]: where and when the argument is meant to hold.",
         "**Return to theory in the conclusion.** What did your case show about the theories?"
@@ -1502,7 +1502,7 @@ ICA.addUnit({
       "Students use Carr to analyze how powerful states describe international orders: who calls the current rules “neutral”, and who benefits from that description."
      ],
      pro:[
-      "Carr is a contested figure. Some scholars read him as a realist in the Morgenthau mold; others, as a critical thinker whose analysis of the harmony of interests anticipates Robert Cox’s question of whom theory serves. His view that morality and power are intertwined has been read as relativist by some critics.",
+      "Carr is a contested figure. Some scholars read him as a realist like Morgenthau; others, as a critical thinker whose analysis of the harmony of interests anticipates Robert Cox’s question of whom theory serves. His view that morality and power are intertwined has been read as relativist by some critics.",
       "His politics are part of the debate. He favored economic planning, took a positive though not uncritical view of the Soviet economy, and supported appeasement in the late 1930s, not out of admiration for Nazism but partly because he believed Germany had been treated harshly at Versailles; events soon proved him wrong about Germany. For the second edition (1946) he changed or deleted a few passages, and scholars still debate how far he distanced himself from his 1939 position.",
       "He was also skeptical of nationalism and of self-determination as a basis for world order, views shaped by his work on minority questions at the Peace Conference.",
       "Historians of the discipline note that the “idealists” he attacked were a varied group, partly constructed by his polemic (see Peter Wilson’s 1998 critique of the “first great debate”). Reading Carr closely is therefore also a lesson in how the field tells its own history."
@@ -1684,7 +1684,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Extensions:** the Paris School (Didier Bigo) studies the routine practices of security professionals rather than speeches; Thierry Balzacq (2005) stressed audience and context. Buzan and Wæver’s *Regions and Powers* (2003) linked securitization to regional security complexes.",
-      "**Critiques:** Lene Hansen (2000) showed that a speech-centered model silences those who cannot speak publicly; Claire Wilkinson (2007) asked whether a model built on European democracies travels to non-democratic or non-Western settings; others ask what counts as audience acceptance and whether analysts are themselves securitizing when they label threats.",
+      "**Critiques:** Lene Hansen (2000) showed that a speech-centered model silences those who cannot speak publicly; Claire Wilkinson (2007) asked whether a model built on European democracies works in non-democratic or non-Western settings; others ask what counts as audience acceptance and whether analysts are themselves securitizing when they label threats.",
       "**In Asia,** scholars applied it to non-traditional security such as disease, drugs and migration (Caballero-Anthony, Emmers and Acharya, eds, *Non-Traditional Security in Asia*, 2006). In a research project, the theory gives clear parts to look for in documents, but you must decide in advance what evidence will count as acceptance."
      ]
     },
@@ -1707,7 +1707,7 @@ ICA.addUnit({
      ],
      pro:[
       "Bull is usually read as a pluralist who worried that intervention in the name of shared values could undermine order, though his later writing, including lectures on justice in international relations (1984), showed growing sympathy for solidarist concerns.",
-      "Critiques: the English School’s methods are loose and historical; its picture of “expansion” looks out from Europe and treats conquest as the spread of a society; and it can present an unequal order as a society of equals. Later English School scholars (Buzan’s 2004 work on primary institutions and world society; Suzuki on China and Japan, 2009) responded by studying non-European orders and the hierarchy within international society.",
+      "Critiques: the English School’s methods are loose and historical; its picture of “expansion” sees the world from Europe and treats conquest as the spread of a society; and it can present an unequal order as a society of equals. Later English School scholars (Buzan’s 2004 work on primary institutions and world society; Suzuki on China and Japan, 2009) responded by studying non-European orders and the hierarchy within international society.",
       "Bull also debated method: in 1966 he defended a “classical approach” based on history, law and philosophy against the behavioralist push for measurement."
      ]
     },
@@ -1731,7 +1731,7 @@ ICA.addUnit({
      ],
      pro:[
       "Cox’s work founded the “neo-Gramscian” school of international political economy, developed by scholars such as Stephen Gill. It shaped critical security studies and debates about the spread of market-oriented policy after the 1970s.",
-      "Critiques: the approach is clearer about what it opposes than what it proposes; its concept of hegemony can seem to explain everything and so nothing; and empirical tests are hard to design. Some critics also ask whether the problem-solving versus critical distinction is too sharp, since much research does both.",
+      "Critiques: the approach is clearer about what it opposes than what it proposes; its concept of hegemony can seem so broad that it explains nothing; and empirical tests are hard to design. Some critics also ask whether the problem-solving versus critical distinction is too sharp, since much research does both.",
       "In seminars, Cox’s line is often quoted without its context. He did not dismiss problem-solving theory; he valued its precision within limits and warned only against forgetting its assumptions."
      ]
     },
@@ -1748,7 +1748,7 @@ ICA.addUnit({
       {key:"Post-structuralists ask how “truths” about world politics are produced, and whom they serve."}
      ],
      builder:[
-      "**Key works:** Richard Ashley, “The Poverty of Neorealism” (1984); James Der Derian and Michael Shapiro, eds, *International/Intertextual Relations* (1989); David Campbell, *Writing Security* (1992), on how US foreign policy wrote American identity through dangers; R. B. J. Walker, *Inside/Outside* (1993), on the line between order inside states and anarchy outside; Lene Hansen, *Security as Practice* (2006), a method of discourse analysis applied to Western debates on the Bosnian war.",
+      "**Key works:** Richard Ashley, “The Poverty of Neorealism” (1984); James Der Derian and Michael Shapiro, eds, *International/Intertextual Relations* (1989); David Campbell, *Writing Security* (1992), on how US foreign policy built American identity by naming dangers; R. B. J. Walker, *Inside/Outside* (1993), on the line between order inside states and anarchy outside; Lene Hansen, *Security as Practice* (2006), a method of discourse analysis applied to Western debates on the Bosnian war.",
       "Influences come from philosophers such as Michel Foucault (power and knowledge) and Jacques Derrida (how meanings rest on oppositions such as inside/outside or civilized/barbaric)."
      ],
      pro:[
@@ -2160,7 +2160,7 @@ ICA.addUnit({
      {t:"Because war removes the need for diplomacy between states", why:"Bull listed both war and diplomacy as institutions, and he saw them working together."}
    ]},
    {id:"e4u2-q64", lesson:"e4u2-l10", level:1, q:"In Bull’s account, which of these is one of the basic goals of all social life that international society also serves?", options:[
-     {t:"Making promises count", ok:true, why:"Bull listed three goals of all social life: limiting violence, keeping promises and stable possession."},
+     {t:"Making sure promises are kept", ok:true, why:"Bull listed three goals of all social life: limiting violence, keeping promises and stable possession."},
      {t:"Making one state the ruler of all others", why:"Bull’s goals include keeping states independent, so this would be the opposite."},
      {t:"Ending all trade between states", why:"Trade isn’t among Bull’s basic goals, and neither is ending it."},
      {t:"Abolishing diplomacy", why:"Diplomacy is one of Bull’s institutions, so international society doesn’t want to abolish it."}

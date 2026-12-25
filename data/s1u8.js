@@ -175,7 +175,7 @@ ICA.addUnit({
      "why": "You need only one line with these four short parts."
     },
     {
-     "t": "Only the best result, to keep your spirits up",
+     "t": "Only the best result, so that you stay cheerful",
      "why": "If you write down only your best result, you can’t see later what stayed."
     },
     {
@@ -324,7 +324,7 @@ ICA.addUnit({
      "why": "The guide still helps, because it has his notes on time, size and hard days."
     },
     {
-     "t": "Keep what’s about him, and choose the method for the tire",
+     "t": "Keep the parts about how he learns, and choose the method for the tire",
      "ok": true,
      "why": "The method depends on the task. The guide helps him to fit it into his life."
     },
@@ -488,7 +488,7 @@ ICA.addUnit({
        "label": "Example 2, doing: one useful knot"
       },
       "Look at the goals. Each one says **what you’ll do**, **how many will be right** and **on which day**. “Know more about the world” feels nice, but on Day 14 you couldn’t tell whether you’d got there.",
-      "Why 10 of 12, and not all? A goal with a little room lets you learn from the misses. If one mistake would be dangerous in your project, such as a safety step at work, use all of them, and learn it with a person who’s trained in it."
+      "Why 10 of 12, and not all? A goal that allows a few mistakes lets you learn from the misses. If one mistake would be dangerous in your project, such as a safety step at work, use all of them, and learn it with a person who’s trained in it."
      ]
     },
     {
@@ -503,7 +503,7 @@ ICA.addUnit({
         "Write the number, the date and one line about what happened."
        ]
       },
-      "Zero is a very good starting number. It leaves the most room. And a wrong guess isn’t a bad start: you saw in *Ask before you read, and say it after* that guessing first, and then seeing the answer, can help memory.",
+      "Zero is a very good starting number. It leaves the most room to improve. And a wrong guess isn’t a bad start: you saw in *Ask before you read, and say it after* that guessing first, and then seeing the answer, can help memory.",
       {
        "table": [
         [
@@ -534,7 +534,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Your turn: cut three wishes down to size",
+     "h": "Your turn: make three wishes smaller",
      "body": [
       "Practice on somebody else’s wishes first. Turn each one into a small thing with a goal. Say what you’d do, how many should be right, and when.",
       {
@@ -764,7 +764,7 @@ ICA.addUnit({
      "id": "s1u8-l1-x6",
      "after": 1,
      "type": "match",
-     "q": "Match each life with the version of the project that fits it best.",
+     "q": "Match each situation with the version of the project that fits it best.",
      "pairs": [
       [
        "Most evenings are free, and there’s plenty of energy",
@@ -871,7 +871,7 @@ ICA.addUnit({
      "A list of five good reasons to learn this"
     ],
     "answer": 1,
-    "reveal": "**The kettle.** The line names a moment that comes anyway, and one small action. You met these if-then plans in Unit 4, *Why we put things off, and how to make starting easier*. Good reasons help you choose a project. The kettle helps you start on a Tuesday."
+    "reveal": "**The kettle.** The line names a moment that comes anyway, and one small action. You met these if-then plans in Unit 4, *Why we put things off, and how to make starting easier*. Good reasons help you choose a project. The kettle helps you start on an ordinary, busy day."
    },
    "learn": [
     {
@@ -1798,7 +1798,7 @@ ICA.addUnit({
        "Cold try first. Write the number.",
        "Look, fix, and add a little that’s new.",
        "Close everything, try once more, and write your next change.",
-       "Stop there. The free days belong to the method."
+       "Stop there. The free days are part of the method."
       ],
       "write": "Day 2: … of … . Wrong: … . Next: …\nDay 3: … of … . Wrong: … . Next: …\nDay 5: … of … . Wrong: … . Next: …\nDay 8: … of … . Wrong: … . Next: …\nDay 10: … of … . Wrong: … . Next: …"
      },
@@ -1853,7 +1853,7 @@ ICA.addUnit({
      "Day 14 was a bad day, so the test should be done again tomorrow"
     ],
     "answer": 1,
-    "reveal": "**Trust the 10.** On Day 10 the last session was only two days old. Day 14 shows what’s there after a rest. Losing a little is normal. And look at the other end: on Day 1 there were 4."
+    "reveal": "**Trust the 10.** On Day 10 the last session was only two days old. Day 14 shows what’s there after a rest. Losing a little is normal. And look back at the start: on Day 1 there were 4."
    },
    "learn": [
     {
@@ -2012,7 +2012,7 @@ ICA.addUnit({
         ],
         [
          "One quick look at the notes before the check",
-         "Go in cold. Two misses are more useful than two borrowed points"
+         "Go in cold. Two misses are more useful than two points that you got by peeking"
         ],
         [
          "“I knew that one!” after seeing the answer",
@@ -2155,7 +2155,7 @@ ICA.addUnit({
        "why": "This reading forgets that they started with only 1 step."
       },
       {
-       "t": "They did better than Day 1, and there’s a bit to go",
+       "t": "They did better than Day 1, and there’s still a bit more to do",
        "ok": true,
        "why": "Both parts are true, and it’s clear what the next step is."
       },
@@ -2404,7 +2404,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "And date your guide. You’ll change, and so will your days. It’s a page in pencil."
+      "And date your guide. You’ll change, and so will your days. Think of it as written in pencil, so that you can change it."
      ]
     },
     {
@@ -2415,7 +2415,7 @@ ICA.addUnit({
        "ex": "**How I learn best, so far** (January, after two small projects)\n\n**1 What I did.** 12 capitals: from 4 to 10. One knot: from 0 of 5 to 4 of 5\n**2 What helps me remember.** I answer before I look. Two or three new things at a time. Pairs that look alike go side by side\n**3 What helps me do things.** I practice the hard part alone and say the steps aloud. Then I try it in a second place\n**4 When and where.** Short sessions, after something that happens anyway: the kettle, my shoes\n**5 What gets in the way.** Too many new cards at once. Looking “only quickly” before I try\n**6 On a hard day.** Four cards, or one small loop. It counts\n**7 I think, but I’m not sure.** Evenings may suit me better than mornings. Next time I’ll try both\n**8 Next.** Oman and Fiji, on paper by the kettle. Both projects again in a month. Then: the names of eight trees on my street",
        "label": "Example: the finished page"
       },
-      "Line 7 is the most curious one. It turns a feeling into a small experiment."
+      "Line 7 is the most interesting one. It turns a feeling into a small experiment."
      ]
     },
     {
@@ -2435,7 +2435,7 @@ ICA.addUnit({
         400
        ],
        "t": "How I learn best, so far",
-       "textLabel": "Your brief",
+       "textLabel": "Your instructions",
        "prompt": "Write a one-page guide to how you learn best, so far. Use what you saw in your own log, and mark what you’re not sure about.",
        "text": "**Write one page to yourself, for the next time you want to learn something.** Leave out private things, such as health details or other people’s names.\n\n**1** What I did: from … to …\n\n**2** What helps me remember, and how I know\n\n**3** What helps me do things, and how I know\n\n**4** When and where it works\n\n**5** What gets in the way\n\n**6** What I do on a hard day\n\n**7** What I think, but am not sure about\n\n**8** What comes next\n\nLeave out a line if your project doesn’t have it. Three good lines are a guide, too.",
        "rubric": [
@@ -2478,7 +2478,7 @@ ICA.addUnit({
     {
      "h": "What happens to your small thing now?",
      "body": [
-      "It has earned a visit now and then. Do a cold try in about a month, and another one after a few more months. Or simply use it: name the capital when a country is in the news, and tie up the tomatoes.",
+      "It’s worth coming back to now and then. Do a cold try in about a month, and another one after a few more months. Or simply use it: name the capital when a country is in the news, and tie up the tomatoes.",
       "Do you want to let it go? You may. The guide stays with you.",
       "Here’s what you can bring to the next thing, one idea from each unit:",
       {
@@ -3161,7 +3161,7 @@ ICA.addUnit({
      "why": "You could show the log to a teacher, but you don’t keep it for that reason."
     },
     {
-     "t": "Counting mistakes, so that you make fewer of them out of worry",
+     "t": "Counting mistakes, so that you worry and make fewer of them",
      "why": "An error log should inform you. It shouldn’t make you worry."
     },
     {
@@ -3504,7 +3504,7 @@ ICA.addUnit({
    "id": "s1u8-q28",
    "lesson": "s1u8-l5",
    "level": 2,
-   "q": "From Unit 7: you’re learning to write letters in English, and use an AI chatbot. Which way keeps the learning with you?",
+   "q": "From Unit 7: you’re learning to write letters in English, and use an AI chatbot. Which way makes sure that you’re the one who learns?",
    "options": [
     {
      "t": "Write a letter yourself, then ask what two things to improve",

@@ -228,7 +228,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Lateral reading and SIFT ===================== */
   {id:"t1u6-l2", title:"Checking fast: lateral reading and SIFT", minutes:75,
-   hook:{q:"In a Stanford study, professional fact-checkers, history professors and university students each judged unfamiliar websites. Who was most often fooled by good design and official-sounding names?", options:["The fact-checkers","The historians and the students","Nobody: experts spot fake sites easily","Only the students"], answer:1, reveal:"**The historians and the students.** They read each site carefully from top to bottom, and good design, logos and `.org` addresses won them over. The fact-checkers left the page almost at once to see what other sources said about it. This lesson teaches that move, [[lateral-reading|lateral reading]], and four quick steps called SIFT."},
+   hook:{q:"In a Stanford study, professional fact-checkers, history professors and university students each judged unfamiliar websites. Who was most often fooled by good design and official-sounding names?", options:["The fact-checkers","The historians and the students","Nobody: experts spot fake sites easily","Only the students"], answer:1, reveal:"**The historians and the students.** They read each site carefully from top to bottom, and good design, logos and `.org` addresses convinced them. The fact-checkers left the page almost at once to see what other sources said about it. This lesson teaches that move, [[lateral-reading|lateral reading]], and four quick steps called SIFT."},
    goals:[
      "Explain why fact-checkers judge a source by leaving it, not by studying it",
      "Read laterally, and scan a page of search results before you open one",
@@ -240,7 +240,7 @@ ICA.addUnit({
       "In 2017 researchers at Stanford University in the US watched three groups judge unfamiliar websites. There were **10 professional fact-checkers** from news organizations and **10 historians** who teach at universities. There were also **25 university students**.",
       "The historians and students mostly read **vertically**: they stayed on the site, scrolled down, read its About page and judged it by how it looked and what it said about itself. Good design, official-sounding names, logos, references to research and `.org` addresses often fooled them.",
       "The fact-checkers did something different. Almost as soon as they arrived on an unfamiliar site, they **left it**. They opened new tabs and searched for what *other* sources said about the organization behind it. They reached better-supported answers in much less time.",
-      {key:"You can’t tell whether a source is trustworthy by looking only at the source. Anyone can build a good-looking website and write a glowing About page. What others say about it is much harder to fake."}
+      {key:"You can’t tell whether a source is trustworthy by looking only at the source. Anyone can build a good-looking website and write an About page full of praise. What others say about it is much harder to fake."}
     ]},
     {h:"Lateral reading", body:[
       "[[lateral-reading|Lateral reading]] means leaving a page to check it: you read *across* other tabs instead of *down* the page. Think of a stranger who offers you a business deal. You wouldn’t judge them only by the résumé they wrote about themselves. You’d ask people who know them.",
@@ -333,7 +333,7 @@ ICA.addUnit({
       {t:"He searches the claim and checks what news sites and the government say", why:"The third step is Find better coverage. Look for reliable reports about the claim."},
       {t:"He finds the actual law or announcement it refers to", why:"The last step is Trace to the original. Check if the original says the same thing as the post."}
     ]},
-    {id:"t1u6-l2-x8", after:4, type:"explain", q:"Explain why professional fact-checkers leave an unfamiliar website almost at once to judge it. Why don’t they study the site closely?", hint:"What can anyone make look good? What is harder to fake?", model:"Anyone can build a good-looking website and write a glowing About page, so a site’s design and what it says about itself tell you little. In the Stanford study, historians and students who read vertically, staying on the site, were often fooled. The fact-checkers read laterally. They opened new tabs and searched for what other, independent sources said about the organization behind the site. What others say is much harder to fake than a site’s own description. The fact-checkers reached better-supported answers in much less time.", points:["Says a site’s look and About page are easy to fake", "Describes lateral reading: leaving to see what others say about the source", "Says outside views are harder to fake", "Mentions that people who read vertically were often fooled (the Stanford study)"]}
+    {id:"t1u6-l2-x8", after:4, type:"explain", q:"Explain why professional fact-checkers leave an unfamiliar website almost at once to judge it. Why don’t they study the site closely?", hint:"What can anyone make look good? What is harder to fake?", model:"Anyone can build a good-looking website and write an About page full of praise, so a site’s design and what it says about itself tell you little. In the Stanford study, historians and students who read vertically, staying on the site, were often fooled. The fact-checkers read laterally. They opened new tabs and searched for what other, independent sources said about the organization behind the site. What others say is much harder to fake than a site’s own description. The fact-checkers reached better-supported answers in much less time.", points:["Says a site’s look and About page are easy to fake", "Describes lateral reading: leaving to see what others say about the source", "Says outside views are harder to fake", "Mentions that people who read vertically were often fooled (the Stanford study)"]}
    ],
    apply:{intro:"Practice the moves on real things in your own feeds. Don’t share or comment on anything while you practice.", tasks:[
      {t:"Read one source laterally", how:["Find a website, account or organization you don’t know in your feed, your search results or a forwarded message.","Open a new tab and search for its name. Add `funding`, `who runs` or `Wikipedia` if useful.","Scan the first page of results before tapping anything. Pick two independent sources.","Write one sentence: who is behind it, and would you trust it on this topic?"], write:"The source… What independent sources say… My verdict…"},
@@ -376,7 +376,7 @@ ICA.addUnit({
       "[[wikipedia|Wikipedia]] is a free encyclopedia that anyone can edit. Many people were taught never to use it. Fact-checkers use it all the time, but in a specific way: as a quick starting point, especially to find out **who is behind** an organization, a publication or a person.",
       "Its rules help. Its **verifiability** rule says that readers must be able to check every fact in a published, reliable source. Articles also aim to be neutral. On popular topics, vandalism (deliberate damage to a page) and errors are usually fixed quickly, though not always.",
       {list:[
-        "**Use it to get your bearings**: what is this organization, who pays for it, has it been in the news?",
+        "**Use it to get a first picture**: what is this organization, who pays for it, has it been in the news?",
         "**Follow the references** at the bottom to the original sources. In serious work, cite those, not Wikipedia.",
         "**Look for warning boxes** at the top (“This article needs additional citations”) and “citation needed” notes in the text.",
         "**On disputed topics, look at the discussion and the history.** The **Talk** page shows what editors disagree about. On the phone website it is usually a tab or link next to the article’s title. If you can’t see it, scroll to the bottom of the page and switch to **Desktop** view, where **Talk** is a tab at the top. The **history** lists every change, with dates.",
@@ -578,7 +578,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Why your eyes aren’t enough", body:[
-      {lead:"AI tools now make pictures, voices and videos that look and sound real. Staring harder isn’t the answer."},
+      {lead:"AI tools now make pictures, voices and videos that look and sound real. Looking harder at them isn’t the answer."},
       "[[generative-ai|Generative AI]] tools create new pictures, video, audio and text from a short description that you type. Early AI pictures had obvious mistakes: extra fingers, messy text, earrings that don’t match, backgrounds that melt. Many guides still teach people to look for these.",
       "The trouble is that the tools keep improving, and those mistakes are much rarer now. A glitch can show that a picture is made or edited. **Finding no glitch proves nothing.** Real photos also have odd details, such as blur, strange reflections, or blocky patches when a picture is saved at low quality.",
       "What about **AI detectors**, websites that guess whether something was made by AI? In 2024 the US National Institute of Standards and Technology (NIST), a government science agency, reviewed the research. It found that detectors can make **many mistakes**, especially with pictures from AI tools they weren’t built for, or pictures that were shrunk or saved again. It also found that detectors for writing have wrongly flagged text by people writing in their second language as AI. A detector score is one weak clue, not a verdict.",
@@ -590,7 +590,7 @@ ICA.addUnit({
         ["Independent coverage of the same event","Strong evidence of what really happened."],
         ["Content Credentials, when present","Useful information about origin and edits (see below)."]
       ]},
-      {key:"Don’t try to out-stare the machine. Use the same moves as for any claim: find the source, find better coverage, trace it to the original."}
+      {key:"Don’t try to beat the machine by staring harder. Use the same moves as for any claim: find the source, find better coverage, trace it to the original."}
     ]},
     {h:"Deepfakes and voice clones", body:[
       "A [[deepfake-video|deepfake]] is video, audio or a picture made or changed with AI to show a real person doing or saying something they didn’t. A [[voice-clone|voice clone]] copies someone’s voice from a short recording. They are used in several ways:",
@@ -598,7 +598,7 @@ ICA.addUnit({
         "**Scams**: a call that sounds like a relative in trouble, or a video of a famous person “recommending” an investment. (The Codex entry {{social-engineering}} explains how scammers trick people.)",
         "**Harassment**: fake intimate pictures of real people. This is abuse, and it is illegal in a growing number of countries.",
         "**Deception about public events**: fake clips of officials, public figures or news presenters.",
-        "**Doubt about real recordings**: once fakes are common, people can wave away real evidence as “probably AI”. Researchers call this the **liar’s dividend**: liars gain because people can no longer trust real recordings."
+        "**Doubt about real recordings**: once fakes are common, people can dismiss real evidence as “probably AI”. Researchers call this the **liar’s dividend**: liars gain because people can no longer trust real recordings."
       ]},
       "The defense is the same as for any scam: **check through a channel you already trust**. The US Federal Trade Commission, which protects consumers, advises people who get a “family emergency” call to question the emergency. Call the person, or another family member, on a number you know is theirs. For a clip of a public figure, check their official accounts and reliable news before believing or sharing it.",
       {tip:"An urgent request for money, codes or secrecy is the warning sign, however real the voice or face seems."},
@@ -803,8 +803,8 @@ ICA.addUnit({
         ["[[secondary-source|Secondary]]","Describes or explains primary sources","A news report about a study, a review of many studies, a history book, a documentary"],
         ["Tertiary","Summarizes many secondary sources","Encyclopedias (including Wikipedia), textbooks, fact sheets, guides"]
       ]},
-      {fig:'<svg viewBox="0 0 340 250"><defs><marker id="t1u6l9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="40" y="8" width="260" height="56" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Primary: the study itself</text><text class="s" x="170" y="51" text-anchor="middle">check the key claim here</text><path class="d-ink" d="M170 64 L170 88" stroke-width="2" marker-end="url(#t1u6l9a)"/><rect class="d-gold" x="40" y="92" width="260" height="56" rx="10" stroke-width="2"/><text x="170" y="115" text-anchor="middle">Secondary: a news report</text><text class="s" x="170" y="135" text-anchor="middle">explains what it means</text><path class="d-ink" d="M170 148 L170 172" stroke-width="2" marker-end="url(#t1u6l9a)"/><rect class="d-lup" x="40" y="176" width="260" height="56" rx="10" stroke-width="2"/><text x="170" y="199" text-anchor="middle">Tertiary: an encyclopedia</text><text class="s" x="170" y="219" text-anchor="middle">get your bearings here</text></svg>', alt:"Three boxes, one above the other. Primary: the study itself, where you check the key claim. An arrow down to Secondary: a news report, which explains what it means. An arrow down to Tertiary: an encyclopedia, where you get your bearings.", cap:"Each step away from the original loses some detail. Start at the bottom to understand; go to the top to check."},
-      "None of these is always “best”. Each has a job. **Tertiary** sources help you get your bearings: the basic facts and the main names. **Good secondary** sources explain what primary sources mean. A careful review of many studies is often more reliable than any single study. **Primary** sources let you check that a claim matches the original.",
+      {fig:'<svg viewBox="0 0 340 250"><defs><marker id="t1u6l9a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="40" y="8" width="260" height="56" rx="10" stroke-width="2"/><text x="170" y="31" text-anchor="middle">Primary: the study itself</text><text class="s" x="170" y="51" text-anchor="middle">check the key claim here</text><path class="d-ink" d="M170 64 L170 88" stroke-width="2" marker-end="url(#t1u6l9a)"/><rect class="d-gold" x="40" y="92" width="260" height="56" rx="10" stroke-width="2"/><text x="170" y="115" text-anchor="middle">Secondary: a news report</text><text class="s" x="170" y="135" text-anchor="middle">explains what it means</text><path class="d-ink" d="M170 148 L170 172" stroke-width="2" marker-end="url(#t1u6l9a)"/><rect class="d-lup" x="40" y="176" width="260" height="56" rx="10" stroke-width="2"/><text x="170" y="199" text-anchor="middle">Tertiary: an encyclopedia</text><text class="s" x="170" y="219" text-anchor="middle">get a first picture here</text></svg>', alt:"Three boxes, one above the other. Primary: the study itself, where you check the key claim. An arrow down to Secondary: a news report, which explains what it means. An arrow down to Tertiary: an encyclopedia, where you get a first picture.", cap:"Each step away from the original loses some detail. Start at the bottom to understand; go to the top to check."},
+      "None of these is always “best”. Each has a job. **Tertiary** sources help you get a first picture: the basic facts and the main names. **Good secondary** sources explain what primary sources mean. A careful review of many studies is often more reliable than any single study. **Primary** sources let you check that a claim matches the original.",
       {key:"Use tertiary and secondary sources to understand. Go to the primary source to check the key claim. That’s SIFT’s “Trace to the original” in practice."},
       {h:"Your turn 1"},
       "Lesson 2 described a 2018 MIT study of true and false stories. Find the primary source. Search for its title in quotation marks: `\"The spread of true and false news online\"`. Write down: which journal published it, in which month and year, and the names of the three authors. The answer comes right after the next question."
@@ -836,7 +836,7 @@ ICA.addUnit({
         "The reviewers check the methods, the reasoning and the evidence. They recommend publishing, changing or rejecting it.",
         "The process often takes many months."
       ]},
-      "Peer review is a quality check, not a truth stamp. Reviewed work can still be wrong, and other researchers keep testing it. Results become reliable when other teams repeat them.",
+      "Peer review is a quality check, not proof that something is true. Reviewed work can still be wrong, and other researchers keep testing it. Results become reliable when other teams repeat them.",
       {list:[
         "A [[preprint]] is a paper posted publicly **before** peer review. Preprints let research spread quickly, but nobody has checked them yet. News stories sometimes report them as if they had been checked.",
         "Now and then a journal **withdraws** a paper after serious errors are found. It should no longer be trusted, but it may still be shared.",
@@ -1338,7 +1338,7 @@ ICA.addUnit({
         "**Know when to stop.** Lateral reading should be quick. If you can’t find anything about a source, that absence is itself informative for a claim that matters."
       ]},
       "Studies of classroom programs based on these methods, including a 2022 randomized field study in US high-school classes, have reported significant improvements in students’ ability to judge the credibility of online sources. Like any habit, the skill improves with practice.",
-      {tip:"A quick tell for advocacy and front groups: a neutral-sounding name (“Council”, “Institute”, “Alliance”) plus little independent coverage of who funds it."}
+      {tip:"A quick warning sign of advocacy and front groups: a neutral-sounding name (“Council”, “Institute”, “Alliance”) plus little independent coverage of who funds it."}
      ]
     },
     related:["sift-method","using-wikipedia","evaluating-sources","url-anatomy"],
@@ -1367,18 +1367,18 @@ ICA.addUnit({
         ["Stop","Notice emotion and urgency. Ask what you actually need to know. Also “stop” if you’re lost in a long search, and refocus."],
         ["Investigate","Search the source’s name in a new tab; check an encyclopedia entry, news coverage, credentials."],
         ["Find better coverage","Search the claim itself; look for reputable news, official bodies, expert consensus, fact-checks."],
-        ["Trace","Follow links upstream; find the full quote, the original study, the first upload of a photo."]
+        ["Trace","Follow links back toward the source; find the full quote, the original study, the first upload of a photo."]
       ]},
       {ex:"Claim: “A new law bans dogs from all parks from next month.”\nStop: surprising and emotional, so check.\nInvestigate: the post is from a page created last week.\nFind: no news coverage; the council’s website lists a proposal to require dogs on leashes in two parks.\nTrace: the original is a council consultation document.\nVerdict: misleading; a limited proposal described as a total ban.", label:"Example: checking a practice claim"},
       "Each move is quick. The point is to spend your limited attention where it counts.",
       "Match the effort to the stakes. For a casual meme, Stop and a quick Find may be enough. For something you’ll cite, rely on or act on (a health decision, a donation, a big purchase), use all four moves."
      ],
      pro:[
-      "SIFT deliberately emphasizes **context over close reading**. Rather than evaluating a piece of content in isolation, it asks how it fits in the wider information environment: who produced it, what the consensus is, and where it came from. That matches how professional fact-checkers work, and it scales: you can apply it to a tweet, a video, a statistic or an AI answer.",
+      "SIFT deliberately emphasizes **context over close reading**. Rather than evaluating a piece of content in isolation, it asks how it fits in the wider information environment: who produced it, what the consensus is, and where it came from. That matches how professional fact-checkers work, and it works for many kinds of content: you can apply it to a tweet, a video, a statistic or an AI answer.",
       "Some finer points from Caulfield’s writing and practice:",
       {list:[
         "**“Find better coverage” often beats “investigate”.** If the claim is significant, you may not care about this source at all; find the best source on the claim and read that instead.",
-        "**Trace carefully with quotes.** Search a distinctive phrase in quotation marks; quotes drift in wording and attribution as they spread.",
+        "**Trace carefully with quotes.** Search a distinctive phrase in quotation marks; the wording of a quote, and the name attached to it, often change as it spreads.",
         "**Know your purpose.** Checking whether to share a meme needs less than checking a source for a report.",
         "**Expect “partly true”.** Many claims mix accurate and misleading elements; your verdict can say so."
       ]},
@@ -1421,7 +1421,7 @@ ICA.addUnit({
         "**Verdict scales differ** between organizations (true or false, ratings, “missing context”). Read the explanation as well as the label.",
         "**Speed and depth**: a fact-check can lag behind a viral claim by hours or days.",
         "**Reach**: corrections typically reach fewer people than the original claim.",
-        "**Trust**: fact-checkers are criticized by people across the spectrum; the defense is transparency of sources and methods, which lets readers verify independently."
+        "**Trust**: fact-checkers are criticized by people with all kinds of political views; the defense is transparency of sources and methods, which lets readers verify independently."
       ]},
       "The IFCN’s assessment process includes external review and an advisory board vote; applicants pay an application fee, with hardship waivers available. Signatory status signals commitment to the code; it doesn’t certify that every individual check is right.",
       "When two fact-checkers disagree, compare their sources and the exact wording of the claim each checked: they’re often checking slightly different versions.",
@@ -1457,7 +1457,7 @@ ICA.addUnit({
         "Follow the references for any claim that matters; cite those sources, not Wikipedia, in serious work.",
         "On disputed topics, open the **Talk** page (editors’ discussion) and the page history (recent changes). On a computer, the history is the **View history** tab. On the phone website, scroll to the bottom of the article and tap the line that starts **Last edited**."
       ]},
-      "OpenStax’s *Workplace Software and Skills* notes that using Wikipedia as a primary research source is generally frowned upon. That matches the advice here: it’s tertiary, a map to sources rather than a source of final authority.",
+      "OpenStax’s *Workplace Software and Skills* notes that using Wikipedia as a primary research source is generally discouraged. That matches the advice here: it’s tertiary, a map to sources rather than a source of final authority.",
       "For lateral reading about an organization, the most useful parts of an article are often the sections on history, funding, leadership and reception or controversies. A short article with few references, or one that reads like an ad, is itself a clue that little independent coverage exists. Wikipedia also exists in many languages; each edition is written separately, so coverage and quality differ between them.",
       "Remember that Wikipedia is a tertiary source: excellent for orientation, not a substitute for the evidence it cites."
      ],
@@ -1471,7 +1471,7 @@ ICA.addUnit({
         "**Article assessment**: some articles are rated by editors (for example, “Good article” or “Featured article” badges) after review."
       ]},
       "For lateral reading, Wikipedia is especially useful for organizations: articles often have sections on funding, history, positions and controversies, each with citations you can check.",
-      "Be aware of circular sourcing: a news article may have copied an unsourced Wikipedia claim, which Wikipedia then cites as its source. If several sources share identical wording, trace further upstream.",
+      "Be aware of circular sourcing: a news article may have copied an unsourced Wikipedia claim, which Wikipedia then cites as its source. If several sources share identical wording, trace it further back.",
       {tip:"Other language editions can be useful for local topics, and may cite local sources unavailable in English."},
       "Comparisons of Wikipedia with other reference works have reached different conclusions depending on the topic and method. The safest summary is that quality is uneven, so judge each article by its sourcing rather than by Wikipedia’s reputation in general."
      ]
@@ -1637,7 +1637,7 @@ ICA.addUnit({
         ["Sponsored","Sponsored, paid post, partner content, “in association with”, advertisement, promoted"]
       ]},
       "Other places to look: the section name in the address (`/opinion/`, `/sponsored/`), a different font or background color, a disclosure line at the top or bottom, or the author being described as a “partner” or “contributor”.",
-      "**Press releases** are an organization’s own announcement. News sites sometimes reprint them with few changes. If several outlets share identical sentences, trace them upstream: you may find the press release.",
+      "**Press releases** are an organization’s own announcement. News sites sometimes reprint them with few changes. If several outlets share identical sentences, trace them back: you may find the press release.",
       "**Syndication** means the same article appears on many sites. Check the original publisher, which may be more or less reliable than the site you’re reading.",
       "A quick routine for any article: (1) find the label; (2) find the author and read laterally about them if they’re unfamiliar; (3) check whether claims are attributed to named sources; (4) look for links to primary documents; (5) ask what the piece wants from you. Reputable outlets publish their editorial standards and corrections policies, which explain how they keep news, opinion and advertising apart. Influencer posts can be ads too; disclosure rules and enforcement differ between countries."
      ],
@@ -1698,7 +1698,7 @@ ICA.addUnit({
       ]},
       "Search indexes differ, and coverage is uneven across countries and languages, so results from one tool are never complete. TinEye states that it does not save the images people search with; other services have their own policies, so avoid uploading private images.",
       "For video, sequences are often reused across events. Search several frames, especially distinctive ones, and check audio separately: audio can be added to unrelated footage.",
-      "Caulfield’s textbook also suggests filtering search results by time and place to find the original, and treating viral content as something to trace upstream rather than judge on sight.",
+      "Caulfield’s textbook also suggests filtering search results by time and place to find the original, and treating viral content as something to trace back to its source rather than judge on sight.",
       {tip:"Search the image description plus `fact check`: recycled hoax images are often already debunked."},
       "Web archives, such as the Internet Archive’s Wayback Machine, can show what a page looked like when an image was first posted, even if the page has since changed or been deleted. Caulfield’s textbook has a chapter on using it to check page changes."
      ]
@@ -1732,7 +1732,7 @@ ICA.addUnit({
       {list:[
         "Treat credentials as **positive evidence when present**, and their absence as neutral.",
         "Use SIFT on the content’s claims, whatever the technology says.",
-        "For personal requests, verify out of band: call back on a known number; some families and teams agree on a code word."
+        "For personal requests, check in another way: call back on a known number; some families and teams agree on a code word."
       ]},
       {tip:"The US FTC’s advice for family-emergency calls: question the emergency and check with the person, or another relative, on a number you know."}
      ]
@@ -1818,7 +1818,7 @@ ICA.addUnit({
       ]},
       "Reading a chart professionally means reading its metadata first: title, units, axis ranges, data source, period, and any notes on method. Then ask what the chart doesn’t show.",
       "These ideas are covered in depth in Track 3 (Data Literacy); for causation in research, see {{correlation-causation}}.",
-      {tip:"Rewrite a statistic in plain words: “Out of every 10,000 people, about 1 more would be affected.” If it no longer sounds dramatic, the original framing was doing the work."},
+      {tip:"Rewrite a statistic in plain words: “Out of every 10,000 people, about 1 more would be affected.” If it no longer sounds dramatic, the drama came only from the way it was presented."},
       "Also watch the denominator: “1,000 cases” means something very different in a town of 50,000 people and a country of 50 million. Rates per 100,000 people make fair comparisons between places of different sizes possible."
      ]
     },
@@ -1857,7 +1857,7 @@ ICA.addUnit({
      pro:[
       "Fact-checkers and educators have learned some lessons about corrections:",
       {list:[
-        "**Lead with the accurate information**, not the myth, so the correct version is what sticks; mention the false claim once, clearly labeled.",
+        "**Lead with the accurate information**, not the myth, so people remember the correct version; mention the false claim once, clearly labeled.",
         "**Explain why the false version is wrong** (for example, “the photo is from 2016, in another country”). An explanation is easier to remember than a bare “false”.",
         "**Mind the format**: forwarding a false image with “FAKE” written above it can still spread the image. A link to a fact-check, or a description, may be better.",
         "**Respect identity**: people resist corrections that feel like attacks on their group. Neutral, specific, non-judgmental language helps."

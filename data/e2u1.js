@@ -181,7 +181,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"People studied society long before sociology", body:[
-      {lead:"Sociology has a birthday in the 1800s, but questions about social life are much older."},
+      {lead:"Sociology as a field began in the 1800s, but questions about social life are much older."},
       "Thinkers in many places wrote about how people live together. Examples include Confucius in China and Plato and Aristotle in ancient Greece. In the 13th century, the Chinese historian Ma Duanlin wrote a history that paid attention to the social forces behind events.",
       "The North African scholar **Ibn Khaldun** (1332–1406) went further. In the first draft of his *Muqaddimah* (late 1370s), he proposed a science of society. His central idea was **ʿasabiyyah**, often translated as group cohesion: the loyalty and solidarity that bind a group together.",
       "Think of a sports team. A team whose players trust each other can beat a team of stronger players who don’t. Ibn Khaldun argued that groups with strong cohesion could win power and found dynasties. Over generations, comfort and luxury weakened that cohesion, and a new group with stronger ties could replace them.",
@@ -366,7 +366,7 @@ ICA.addUnit({
         "**“Durkheim could predict who would die by suicide.”** He explained differences in group rates, not individual acts.",
         "**“Weber ignored money and machines.”** He argued that beliefs mattered too, alongside material conditions.",
         "**“Numbers are scientific and words are not.”** Both kinds of data can be gathered carefully or carelessly.",
-        "**“The founders were all European men.”** Du Bois, Martineau, Addams and others did major work. They were left out of the story, not out of the work."
+        "**“The founders were all European men.”** Du Bois, Martineau, Addams and others did major work. They did the work, but histories left them out."
       ]}
     ]}
    ],
@@ -445,7 +445,7 @@ ICA.addUnit({
       {lead:"A theory helps you notice some things by leaving other things out."},
       "A **[[theory]]** is a proposed explanation of social life that is tested against evidence. For example: “People who move to a new city find work mainly through friends and relatives.” Research can check it.",
       "A **[[paradigm]]** is bigger. It is a broad framework of assumptions and questions that guides which theories researchers build. Sociologists often call the big paradigms **theoretical perspectives**, or simply **lenses**.",
-      "Like maps, the lenses aren’t rivals for one prize. A road map and a subway map are both true. Each answers a different question. This lesson covers two lenses that work at the macro level (Lesson 1): they look at whole societies and large structures. Lesson 5 adds three more."
+      "Like maps, the lenses don’t have to compete with each other. A road map and a subway map are both true. Each answers a different question. This lesson covers two lenses that work at the macro level (Lesson 1): they look at whole societies and large structures. Lesson 5 adds three more."
     ]},
     {h:"Functionalism: what does it do for the whole?", body:[
       "**[[structural-functionalism|Structural functionalism]]**, often just called functionalism, sees society as a structure of connected parts. Each part, such as the family, schools or religion, helps keep the whole society stable. It grew from Spencer’s picture of society as a body (Lesson 2) and from Durkheim’s interest in what holds people together.",
@@ -866,7 +866,7 @@ ICA.addUnit({
         "**Counts or rates?** Bigger places have bigger counts.",
         "**Correlation or cause?** Check time order and third variables.",
         "**How was it measured?** Look for the operational definition (Lesson 6).",
-        "**How far does it reach?** One study of one group can’t prove something about “everyone everywhere”. Claiming that it does is called **overgeneralization**."
+        "**How widely does it apply?** One study of one group can’t prove something about “everyone everywhere”. Claiming that it does is called **overgeneralization**."
       ]},
       {h:"Common misconceptions"},
       {list:[
@@ -906,7 +906,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Practice reading claims about society carefully, with material from everyday life.", tasks:[
-     {t:"Catch a correlation dressed as a cause", how:["Look for a headline or social media post that claims one thing causes another (“coffee drinkers live longer”, “children who play sport earn more”).","Write down the correlation the study actually found.","List at least two possible third variables, and consider whether the cause could run the other way.","Rewrite the headline so it is accurate."], write:"Original headline… What was found… Possible third variables… Reverse causation?… My accurate headline…"},
+     {t:"Catch a correlation presented as a cause", how:["Look for a headline or social media post that claims one thing causes another (“coffee drinkers live longer”, “children who play sport earn more”).","Write down the correlation the study actually found.","List at least two possible third variables, and consider whether the cause could run the other way.","Rewrite the headline so it is accurate."], write:"Original headline… What was found… Possible third variables… Reverse causation?… My accurate headline…"},
      {t:"Turn two counts into rates", how:["Find two places of different sizes in a news story or an official table. Each needs a count of something, such as road accidents or library visits.","Find each place’s population from an official source.","Work out a rate per 1,000 or per 100,000 for each, and say whether the rates tell a different story from the counts."], write:"What was counted… Place 1: count and population… Place 2: count and population… Rates… Same story or different?…"}
    ], proof:"Two things. First, an accurately rewritten headline with possible third variables. Second, two counts turned into rates, with a note on what changed."},
    read:[
@@ -1188,7 +1188,7 @@ ICA.addUnit({
         "With **[[anonymity]]**, even the researcher can’t link answers to a person, because no names or identifying details are collected."
       ]},
       {fig:'<svg viewBox="0 0 340 330"><rect class="d-lup" x="6" y="8" width="160" height="276" rx="12" stroke-width="1.5"/><text x="86" y="32" text-anchor="middle">Confidentiality</text><circle class="d-soft" cx="86" cy="72" r="20" stroke-width="1.5"/><text class="s" x="86" y="77" text-anchor="middle">Joseph</text><text class="s" x="86" y="116" text-anchor="middle">The researcher</text><text class="s" x="86" y="133" text-anchor="middle">knows the name</text><path class="d-ink" d="M86 146 L86 166" stroke-width="2" fill="none"/><rect class="d-panel" x="22" y="172" width="128" height="40" rx="8" stroke-width="1.5"/><text class="s" x="86" y="197" text-anchor="middle">Report: “a nurse”</text><text class="s" x="86" y="240" text-anchor="middle">Name kept secret,</text><text class="s" x="86" y="257" text-anchor="middle">details removed</text><rect class="d-sage" x="174" y="8" width="160" height="276" rx="12" stroke-width="1.5"/><text x="254" y="32" text-anchor="middle">Anonymity</text><circle class="d-soft" cx="254" cy="72" r="20" stroke-width="1.5"/><text class="s" x="254" y="77" text-anchor="middle">?</text><text class="s" x="254" y="116" text-anchor="middle">No name is</text><text class="s" x="254" y="133" text-anchor="middle">ever collected</text><path class="d-ink" d="M254 146 L254 166" stroke-width="2" fill="none"/><rect class="d-panel" x="190" y="172" width="128" height="40" rx="8" stroke-width="1.5"/><text class="s" x="254" y="197" text-anchor="middle">Report: “a nurse”</text><text class="s" x="254" y="240" text-anchor="middle">Nobody, not even</text><text class="s" x="254" y="257" text-anchor="middle">the researcher, knows</text><text class="s" x="170" y="306" text-anchor="middle">Both protect people. Only anonymity</text><text class="s" x="170" y="323" text-anchor="middle">means the name never existed in the data.</text></svg>', alt:"Two panels side by side. Confidentiality: the researcher knows the participant’s name, Joseph, but the report says only “a nurse”, with the name kept secret and details removed. Anonymity: no name is ever collected, shown by a question mark; the report also says “a nurse”, and nobody, not even the researcher, knows who it was.", cap:"Confidentiality and anonymity. Both protect participants; they differ in whether the researcher ever knows who said what."},
-      "Identities can leak in small details. A quote that mentions “the only woman engineer at the town’s water plant” identifies someone, even without a name. Public online posts still belong to people, and searching for a quote word for word can lead back to its author.",
+      "Small details can show who someone is. A quote that mentions “the only woman engineer at the town’s water plant” identifies someone, even without a name. Public online posts still belong to people, and searching for a quote word for word can lead back to its author.",
       "New tools bring new risks. Before you paste interview notes into an online AI chatbot or translation tool, remove names and identifying details, and check what the tool does with what you type. Some tools keep it or use it to train their systems.",
       {h:"Your turn 2"},
       "Rewrite this interview quote so that it protects the speaker’s confidentiality. Keep its meaning. A model is at the start of the next part.",
@@ -1341,7 +1341,7 @@ ICA.addUnit({
         ["Anthropology","Cultures, often through long-term fieldwork"],
         ["Sociology","Groups, institutions, social interaction and inequality"]
       ]},
-      "The boundaries are porous, and many researchers work across them. Sociology’s skills (designing research, analyzing data about groups, understanding cultural difference) are used in social research, government, health, social services, marketing, human resources, journalism, education and law.",
+      "The boundaries aren’t strict, and many researchers work across them. Sociology’s skills (designing research, analyzing data about groups, understanding cultural difference) are used in social research, government, health, social services, marketing, human resources, journalism, education and law.",
       "Sociologists ask questions such as: Why do some neighborhoods have more trust between neighbors than others? How do young people find work in a changing economy? Why do people follow rules nobody wrote down? How does migration change families at both ends of the journey? Each can be studied with evidence, using the methods covered later in this unit."
      ],
      pro:[
@@ -1380,7 +1380,7 @@ ICA.addUnit({
       "Mills wrote *The Sociological Imagination* partly as a critique of his own discipline. He attacked what he called “grand theory” (abstract system-building, with Talcott Parsons as his main target) and “abstracted empiricism” (narrow statistical studies that lost sight of big questions). He wanted sociology to address the major issues of its time in ways ordinary people could use.",
       "The idea overlaps with others: Durkheim’s social facts, the description of sociology as seeing the general in the particular, which textbooks often credit to Peter Berger (*Invitation to Sociology*, 1963), and Norbert Elias’s figuration, which your textbook mentions.",
       "Two cautions matter in practice. First, a pattern describes groups, not individuals; using group patterns to predict or judge one person is a mistake (sometimes called the ecological fallacy). Second, framing a problem as a public issue is itself a social and political process: which troubles become recognized issues depends on who has the power to define them, a theme of {{social-movements}} research.",
-      "The concept travels well across societies, which is one reason it opens introductory courses worldwide.",
+      "The concept works well in many societies, which is one reason it opens introductory courses worldwide.",
       "In teaching, a common exercise is to take a familiar trouble (debt, loneliness, a long commute, exam stress) and trace it outward: to the institutions that shape it, to the groups most affected, and to how it differs across countries and generations. Doing this regularly is what turns the sociological imagination from a definition into a habit."
      ]
     },
@@ -1414,7 +1414,7 @@ ICA.addUnit({
       "A useful way to remember the founders is by the question each one asked. Comte: can society be studied scientifically? Marx: who owns what, and how does that shape conflict? Durkheim: what holds society together? Weber: what do actions mean to the people doing them? Martineau and Du Bois: what does careful observation reveal about inequality? Ibn Khaldun: how does group cohesion relate to power?"
      ],
      pro:[
-      "The word *sociology* first appeared in an unpublished manuscript by Emmanuel-Joseph Sieyès around 1780; Comte’s use in 1838 made it stick. Your textbook also credits Spencer with the first book with “sociology” in its title (1873), but earlier titles exist, such as George Fitzhugh’s *Sociology for the South* (1854), so treat that claim with care.",
+      "The word *sociology* first appeared in an unpublished manuscript by Emmanuel-Joseph Sieyès around 1780; Comte’s use in 1838 made it the lasting name. Your textbook also credits Spencer with the first book with “sociology” in its title (1873), but earlier titles exist, such as George Fitzhugh’s *Sociology for the South* (1854), so treat that claim with care.",
       "The standard “founding fathers” story (Marx, Durkheim, Weber) has been widely criticized as too narrow. Martineau’s methodological work and Du Bois’s empirical research were overlooked largely because of gender and race; the Atlanta Sociological Laboratory that Du Bois led produced systematic studies of Black life in the early 20th century. Jane Addams’s Hull House in Chicago combined research and reform. Outside Europe and North America, scholars point to Ibn Khaldun’s *ʿilm al-ʿumrān* (science of social organization) and to later sociologists in Asia, Africa and Latin America whose work rarely entered the Western canon.",
       "Sociology became an academic discipline at different times in different places. Durkheim built it into French universities from Bordeaux in the 1880s and 1890s and founded the journal *L’Année sociologique* in 1896. In the United States, the American Sociological Society (now the American Sociological Association) was founded in 1905, and the University of Chicago became an early center of empirical research.",
       "Reading the classics today means reading them in context: they addressed industrial Europe and America, sometimes with assumptions about gender, race and empire that later sociologists have challenged."
@@ -1444,7 +1444,7 @@ ICA.addUnit({
       ]},
       "[[macro-level|Macro-level]] analysis looks at large structures (economies, states, education systems). [[micro-level|Micro-level]] analysis looks at specific relationships between individuals or small groups. Your textbook also mentions *grand theories*, which try to explain large-scale relationships and answer fundamental questions about society.",
       "In practice, researchers choose the perspective that fits the question, and often combine several. See {{functionalism}}, {{conflict-theory}}, {{symbolic-interactionism}} and {{feminist-theory}}.",
-      "Each perspective has a typical analogy. Functionalists compare society to a living body; conflict theorists to a competition over a limited pie; symbolic interactionists to a stage, or to a conversation in which meanings are worked out. Analogies help you remember the perspectives, but don’t push them too far: societies aren’t literally bodies or theaters.",
+      "Each perspective has a typical analogy. Functionalists compare society to a living body; conflict theorists to a competition over slices of one limited pie; symbolic interactionists to a stage, or to a conversation in which meanings are worked out. Analogies help you remember the perspectives, but don’t push them too far: societies aren’t literally bodies or theaters.",
       "A quick test when reading research: ask which question the author is asking. That usually tells you which perspective they are using, even if they never name it."
      ],
      pro:[
@@ -1595,7 +1595,7 @@ ICA.addUnit({
         "**Universalism:** early feminist sociology was criticized, often by other feminists, for treating white, middle-class women in wealthy countries as representative of all women. Intersectionality is partly a response.",
         "**Measurement:** each added category splits data into smaller groups, making statistical analysis harder; researchers debate how to choose which categories to include.",
         "**Scope:** some scholars argue the concept is sometimes stretched so far that it loses analytical precision; others see its flexibility as a strength.",
-        "**Global relevance:** scholars from the Global South have questioned how far frameworks developed in the United States travel, and have contributed their own analyses of gender, caste, colonialism and class."
+        "**Global relevance:** scholars from the Global South have questioned how far frameworks developed in the United States apply elsewhere, and have contributed their own analyses of gender, caste, colonialism and class."
       ]},
       "Both perspectives are mainstream in contemporary sociology. Unit 3 covers {{sex-gender}} and {{gender-stratification}} in more depth.",
       "In practice, intersectional research also asks researchers to reflect on their own position and on whose voices their data includes. The approach has influenced how surveys are designed, how organizations check the fairness of their processes, and how policies are evaluated for different groups."
@@ -1726,9 +1726,9 @@ ICA.addUnit({
       {table:[
         ["Type","What the researcher does","Example from the textbook"],
         ["Participant observation","Joins a group’s routine activities","Barbara Ehrenreich worked low-wage jobs for Nickel and Dimed (2001)"],
-        ["Ethnography","Immerses in a whole community’s daily life","Robert and Helen Lynd’s Middletown (1929), on Muncie, Indiana"],
+        ["Ethnography","Takes part in a whole community’s daily life","Robert and Helen Lynd’s Middletown (1929), on Muncie, Indiana"],
         ["Institutional ethnography","Traces how organizations shape everyday experience","Developed by Dorothy E. Smith"],
-        ["Case study","analyzes one case in depth","A single organization, event or person"]
+        ["Case study","Analyzes one case in depth","A single organization, event or person"]
       ]},
       "A key risk is the [[hawthorne-effect|Hawthorne effect]]: people behave differently because they know they’re being observed. It is named after workplace studies at Western Electric’s Hawthorne Works near Chicago in the 1920s and 1930s. Researchers reduce it by staying long enough for people to get used to them.",
       "Field notes are written up systematically, often daily, and later coded for themes.",
@@ -1996,7 +1996,7 @@ ICA.addUnit({
       "Weber wrote that rationalized modern life could become a kind of cage; Talcott Parsons’s 1930 English translation of *The Protestant Ethic* rendered this as the famous “iron cage”. Later scholars have debated the translation and its implications; George Ritzer’s McDonaldization argument applies the idea to fast-food-style organization (see {{mcdonaldization}}).",
       "Critiques:",
       {list:[
-        "**The Protestant Ethic argument:** historians have argued that capitalist practices existed earlier in Catholic regions such as the Italian city-states, and that other factors (trade, institutions, colonial wealth) mattered more. Weber himself said he was tracing one causal strand, not the whole story.",
+        "**The Protestant Ethic argument:** historians have argued that capitalist practices existed earlier in Catholic regions such as the Italian city-states, and that other factors (trade, institutions, colonial wealth) mattered more. Weber himself said he was looking at one cause among several, not the whole story.",
         "**Value neutrality:** many sociologists doubt full value freedom is possible; Weber’s own position was subtler, distinguishing the choice of topic (shaped by values) from the conduct of analysis (which should be impartial)."
       ]},
       "Weber’s legacy runs through interpretive sociology, the study of organizations and bureaucracy, the sociology of religion, political sociology and comparative historical research.",

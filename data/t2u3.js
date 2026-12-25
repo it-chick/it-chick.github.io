@@ -150,7 +150,7 @@ ICA.addUnit({
       {t:"Put a pale yellow band behind the heading", b:1, why:"`background-color` fills the space behind the element."},
       {t:"Put the heading in the middle of the line", b:2, why:"`text-align: center` moves lines of text to the middle."},
       {t:"Make the links in the footer white", b:0, why:"The words in a link are text too, so `color` changes them."},
-      {t:"Make the page behind everything light gray", b:1, why:"If you set a background color on the page’s `body`, it colors everything behind the content."},
+      {t:"Make the background of the whole page light gray", b:1, why:"If you set a background color on the page’s `body`, it colors everything behind the content."},
       {t:"Line the prices up on the right", b:2, why:"`text-align: right` starts lines of text from the right edge."}
     ]}
    ],
@@ -553,7 +553,7 @@ ICA.addUnit({
       "An inline `style` attribute isn’t a selector at all, and it beats any selector in a stylesheet. That’s the main reason Lesson 3 steered you away from inline styles: once a color is set inline, no class or id rule can change it.",
       "Add `!important` after a value, and that one declaration beats all normal declarations. This includes inline styles:",
       {code:".price {\n  color: firebrick !important;\n}", lang:"css", cap:"Every `.price` is now firebrick red, even ones with an inline color or a more specific rule."},
-      "It’s tempting when a style “won’t work”, but it’s a trap. In your own stylesheets, there is only one way to beat an `!important` declaration: another `!important` one that is more specific, or equally specific and later. So each use invites the next. Soon nobody can tell why anything looks the way it does. MDN’s advice is to never use it unless you absolutely have to.",
+      "It’s tempting when a style “won’t work”, but it’s a trap. In your own stylesheets, there is only one way to beat an `!important` declaration: another `!important` one that is more specific, or equally specific and later. So each use leads to another one. Soon nobody can tell why anything looks the way it does. MDN’s advice is to never use it unless you absolutely have to.",
       {h:"Your turn 3"},
       {ol:[
         "On the same Blank page, in the **HTML** tab, add `style=\"color: orange\"` to the paragraph’s opening tag: `<p class=\"note\" id=\"first\" style=\"color: orange\">`.",
@@ -685,7 +685,7 @@ ICA.addUnit({
         "A declaration with a **line through it** lost to another declaration. A line through it **plus a warning icon** means the browser didn’t understand it: a misspelled property or an invalid value.",
         "Values under a heading such as **Inherited from body** came down from a parent.",
         "The **Computed** tab shows the final value of every property. Expand one to see which rule set it.",
-        "You can check declarations off and on, and click any value to edit it. Changes are temporary: reload the page and they’re gone."
+        "You can turn declarations off and on, and click any value to edit it. Changes are temporary: reload the page and they’re gone."
       ]},
       "If your rule isn’t listed at all, the problem is earlier: the selector doesn’t match this element, or the stylesheet isn’t loading.",
       {tip:"Phone browsers don’t include developer tools. On a phone, the Web Lab is your testing ground: change one thing and look at the Preview. In the CSS challenges, the line checker does the job of the warning icon. (Phones can be inspected from a desktop browser over a cable, which is useful later.)"}
@@ -699,7 +699,7 @@ ICA.addUnit({
         "**Is something else winning?** Look for the line through your declaration, then find the rule above it that isn’t crossed out.",
         "**Is the value only inherited?** If a parent sets it, a direct rule on the element (even the browser’s own) beats it."
       ]},
-      "Then fix the cause rather than piling on `!important`: move the rule, adjust the selector, or remove the competing rule.",
+      "Then fix the cause rather than adding more and more `!important`: move the rule, adjust the selector, or remove the competing rule.",
       {tip:"Edited your CSS file but the page looks the same? The browser may be showing a copy from its cache. Reload without the cached copy: [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:R]] (Mac: [[kbd:Cmd]] + [[kbd:Shift]] + [[kbd:R]]) works in most browsers. This is often called a **hard reload**."}
     ]},
     {h:"Common misconceptions", body:[
@@ -756,9 +756,9 @@ ICA.addUnit({
        "Then give one link a class and a color of its own, and check that it wins."
      ], write:"Paste your CSS. Which values were inherited, and which came from a direct rule?"},
      {t:"Inspect a real page with developer tools (needs a computer)", how:{
-       win:["On Windows 10 or 11, open any website in Chrome, Edge or Firefox. Right-click a heading and choose **Inspect** (or press [[kbd:F12]]).","In the **Styles** pane (Firefox: **Rules**), find a declaration with a line through it. Which rule beat it?","Check a declaration’s checkbox off, then on again, and watch the page.","Click a color value, type a new one such as `crimson`, and press [[kbd:Enter]].","Open the **Computed** tab, type `color` in its filter box and expand the result to see which rule set it. Reload the page to undo your changes."],
-       mac:["Chrome, Edge or Firefox: right-click a heading and choose **Inspect** (or press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]]). Safari: first choose **Safari → Settings → Advanced** and turn on **Show features for web developers**, then right-click and choose **Inspect Element**.","In the **Styles** pane (Firefox: **Rules**), find a declaration with a line through it. Which rule beat it?","Check a declaration off and on, then click a color value and type `crimson`.","Open the **Computed** tab and find `color`. Reload the page to undo your changes."],
-       chromeos:["Open any website in Chrome. Right-click (two-finger tap) a heading and choose **Inspect**, or press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]].","In the **Styles** pane, find a declaration with a line through it. Which rule beat it?","Check a declaration off and on, then click a color value and type `crimson`.","Open the **Computed** tab, filter for `color` and expand it. Reload the page to undo."],
+       win:["On Windows 10 or 11, open any website in Chrome, Edge or Firefox. Right-click a heading and choose **Inspect** (or press [[kbd:F12]]).","In the **Styles** pane (Firefox: **Rules**), find a declaration with a line through it. Which rule beat it?","Uncheck a declaration’s checkbox, then check it again, and watch the page.","Click a color value, type a new one such as `crimson`, and press [[kbd:Enter]].","Open the **Computed** tab, type `color` in its filter box and expand the result to see which rule set it. Reload the page to undo your changes."],
+       mac:["Chrome, Edge or Firefox: right-click a heading and choose **Inspect** (or press [[kbd:Cmd]] + [[kbd:Option]] + [[kbd:I]]). Safari: first choose **Safari → Settings → Advanced** and turn on **Show features for web developers**, then right-click and choose **Inspect Element**.","In the **Styles** pane (Firefox: **Rules**), find a declaration with a line through it. Which rule beat it?","Turn a declaration off and on, then click a color value and type `crimson`.","Open the **Computed** tab and find `color`. Reload the page to undo your changes."],
+       chromeos:["Open any website in Chrome. Right-click (two-finger tap) a heading and choose **Inspect**, or press [[kbd:Ctrl]] + [[kbd:Shift]] + [[kbd:I]].","In the **Styles** pane, find a declaration with a line through it. Which rule beat it?","Turn a declaration off and on, then click a color value and type `crimson`.","Open the **Computed** tab, filter for `color` and expand it. Reload the page to undo."],
        phone:["Phone browsers have no built-in developer tools, so this task needs a computer. On a phone, do the first task instead.","Optional, with a computer: you can inspect Chrome on Android from desktop Chrome over USB. Visit `chrome://inspect` on the computer. You can inspect an iPhone’s Safari from Safari on a Mac. First turn on **Web Inspector** in the iPhone’s Safari settings (under **Advanced**)."]
      }, write:"One crossed-out declaration you found, and the rule that beat it."}
    ], proof:"A page whose links follow the text color with `inherit`. If you have a computer: one crossed-out declaration you found in developer tools, and why it lost."},
@@ -987,7 +987,7 @@ ICA.addUnit({
       "Two settings make the biggest difference to how easy a page is to read.",
       "**Line height** is the distance from one line of text to the next. Browsers default to about 1.2 times the font size, which feels cramped for paragraphs. Around 1.5 is much easier to follow, and WCAG success criterion 1.4.8 (level AAA) asks for at least that within paragraphs. Write it **without a unit**: `line-height: 1.5` means 1.5 times each element’s own font size, so headings and small print all get a fitting gap.",
       "**Line length** is how many characters fit on one line. On a wide monitor, a paragraph can stretch to 150 characters or more, and the eye loses its place jumping back to the start of the next line. WCAG 1.4.8 suggests lines no wider than 80 characters. A `max-width` sets the largest width a box may have. Measured in `ch` (the width of the digit 0 in the current font), it keeps lines readable on big screens, and on a phone the text just uses the narrower width:",
-      {code:"body {\n  font-family: Verdana, sans-serif;\n  line-height: 1.5;\n}\n\nmain {\n  max-width: 60ch;\n}\n\nh1 {\n  font-size: 2rem;\n  line-height: 1.2;\n}", lang:"css", weblab:"wl-font", cap:"A calm starting point for a club or café page. Most letters are narrower than a 0, so a `60ch` column holds a few more than 60 characters per line."},
+      {code:"body {\n  font-family: Verdana, sans-serif;\n  line-height: 1.5;\n}\n\nmain {\n  max-width: 60ch;\n}\n\nh1 {\n  font-size: 2rem;\n  line-height: 1.2;\n}", lang:"css", weblab:"wl-font", cap:"A comfortable starting point for a club or café page. Most letters are narrower than a 0, so a `60ch` column holds a few more than 60 characters per line."},
       {tip:"The Web Lab’s preview starts with a few tidy defaults of its own, including a line height of 1.45 and a system font. So in the Lab, line height looks less cramped than on a bare page."},
       {h:"Your turn 4"},
       {ol:[
@@ -1053,7 +1053,7 @@ ICA.addUnit({
      "Calculate how wide a box appears, with and without `box-sizing: border-box`",
      "Explain what the reset rule `*, *::before, *::after` does"
    ],
-   hook:{q:"A box has `width: 200px; padding: 20px; border: 5px solid;` and no other styles. How wide is it on screen, from the outside of one border to the outside of the other?", options:["200 px","225 px","245 px","250 px"], answer:3, reveal:"**250 px.** By default, `width` sets only the content area. Padding (20 px on each side) and border (5 px on each side) are added outside it: 200 + 40 + 10 = 250. It surprises nearly everyone, and it’s behind a lot of “why is my layout too wide?” moments. In this lesson you measure it yourself, and learn the one-line setting most developers use to make it simpler."},
+   hook:{q:"A box has `width: 200px; padding: 20px; border: 5px solid;` and no other styles. How wide is it on screen, from the outside of one border to the outside of the other?", options:["200 px","225 px","245 px","250 px"], answer:3, reveal:"**250 px.** By default, `width` sets only the content area. Padding (20 px on each side) and border (5 px on each side) are added outside it: 200 + 40 + 10 = 250. It surprises nearly everyone, and it causes a lot of “why is my layout too wide?” moments. In this lesson you measure it yourself, and learn the one-line setting most developers use to make it simpler."},
    learn:[
     {h:"Every element is a box", body:[
       {lead:"To the browser, every element on the page is a rectangle. Even a single word in a link has a box around it."},
@@ -1105,7 +1105,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"An easier model: border-box", body:[
-      "That default is called `box-sizing: content-box`. It makes simple sums awkward: if you want a 200 px card with padding, you have to subtract the padding and border yourself. So most developers switch every element to the other model, `border-box`, with one rule at the top of their stylesheet:",
+      "That default is called `box-sizing: content-box`. It makes simple math harder: if you want a 200 px card with padding, you have to subtract the padding and border yourself. So most developers switch every element to the other model, `border-box`, with one rule at the top of their stylesheet:",
       {code:"*,\n*::before,\n*::after {\n  box-sizing: border-box;\n}", lang:"css", cap:"With `border-box`, `width` includes the padding and the border. The `.card` above becomes exactly 200 px wide, and its content shrinks to 150 px to make room."},
       "Read the selector piece by piece. `*` is the universal selector from Lesson 2: every element. `::before` and `::after` are **pseudo-elements**: extra pieces that CSS can add to an element, before or after its content. Including them in this rule is a habit, so that those pieces follow the same model if you ever use them. You don’t need them yet.",
       {fig:'<svg viewBox="0 0 340 236"><text x="10" y="20">content-box (the default)</text><text class="s" x="10" y="38">width: 200px → 250 px on screen</text><rect class="d-inkf" x="20" y="48" width="6" height="40"/><rect class="d-lup" x="26" y="48" width="24" height="40" stroke-width="1"/><rect class="d-sage" x="50" y="48" width="240" height="40" stroke-width="1.5"/><rect class="d-lup" x="290" y="48" width="24" height="40" stroke-width="1"/><rect class="d-inkf" x="314" y="48" width="6" height="40"/><text x="170" y="73" text-anchor="middle">content 200</text><text class="s" x="38" y="104" text-anchor="middle">20</text><text class="s" x="302" y="104" text-anchor="middle">20</text><text x="10" y="138">border-box</text><text class="s" x="10" y="156">width: 200px → 200 px on screen</text><rect class="d-inkf" x="20" y="166" width="6" height="40"/><rect class="d-lup" x="26" y="166" width="24" height="40" stroke-width="1"/><rect class="d-sage" x="50" y="166" width="180" height="40" stroke-width="1.5"/><rect class="d-lup" x="230" y="166" width="24" height="40" stroke-width="1"/><rect class="d-inkf" x="254" y="166" width="6" height="40"/><text x="140" y="191" text-anchor="middle">content 150</text><text class="s" x="38" y="222" text-anchor="middle">20</text><text class="s" x="242" y="222" text-anchor="middle">20</text></svg>', alt:"Two bars drawn to scale. Top, content-box, the default: 5 px border, 20 px padding, 200 px content, 20 px padding, 5 px border, so width 200px shows as 250 px on screen. Bottom, border-box: the same border and padding, but the content shrinks to 150 px so the whole box is exactly 200 px.", cap:"Same CSS, two box-sizing models: `width: 200px; padding: 20px; border: 5px solid`. Dark ends are the border."},
@@ -1159,7 +1159,7 @@ ICA.addUnit({
     ]},
     {id:"t2u3-l4-x9", type:"explain", q:"A box has `width: 300px; padding: 16px; border: 2px solid`. Explain how wide it appears by default, and what `box-sizing: border-box` changes.", after:3, hint:"By default, which layer does `width` set?", model:"By default (`box-sizing: content-box`), `width` sets only the content. Padding and border are added outside it, so the visible width is 300 + 16 + 16 + 2 + 2 = 336 px. Margin isn’t part of that width; it is space outside the border. With `box-sizing: border-box`, `width` includes the padding and the border, so the box is exactly 300 px wide and the content shrinks to 264 px to make room. That makes sizes much easier to plan, which is why many developers set it for every element.", points:["Says by default `width` sets the content only", "Adds padding and border on both sides to get 336 px", "Says with border-box the whole box is 300 px", "Says the content shrinks (to 264 px) to make room"]}
    ],
-   apply:{intro:"Build and measure boxes until the sums feel natural. The second task needs a computer and is optional.", tasks:[
+   apply:{intro:"Build and measure boxes until the math feels natural. The second task needs a computer and is optional.", tasks:[
      {t:"Predict a card’s size", how:["On your Blank page, keep the red ruler from Your turn 2, but set its width to the size you predict.","Give `.card` your own width, padding and border. Before you look, work out how wide it will be on screen, and set the ruler to that number.","Look: do the ruler and the frame end at the same point? Then add `box-sizing: border-box` to the card, predict again, and change the ruler."], write:"Your two predictions and what you saw."},
      {t:"See the box model in developer tools (needs a computer, optional)", how:{
        win:["On Windows 10 or 11, open any page, right-click a paragraph and choose **Inspect**.","In Chrome or Edge, open the **Computed** tab: a diagram at the top shows the element’s margin, border, padding and content sizes. Firefox shows the same diagram in its **Layout** tab.","Hover over elements in the HTML panel: the page highlights content, padding and margin in different colors."],
@@ -1228,7 +1228,7 @@ ICA.addUnit({
     ]},
     {h:"Centering a block", body:[
       "A block fills its container’s width, so there’s nothing to center until you limit its width. Then set the left and right margins to `auto`. The browser shares the leftover space equally between them:",
-      {code:".page {\n  max-width: 20rem;\n  margin: 0 auto;\n}", lang:"css", cap:"On a wide screen, the content is a centered column 20rem (320 px) wide. On a narrower screen, it fills the width, with nothing to scroll sideways."},
+      {code:".page {\n  max-width: 20rem;\n  margin: 0 auto;\n}", lang:"css", cap:"On a wide screen, the content is a centered column 20rem (320 px) wide. On a narrower screen, it fills the width, and you don’t need to scroll sideways."},
       "`margin: 0 auto` is a two-value shorthand from Lesson 8: 0 for the top and bottom, `auto` for the left and right. `max-width` is better than `width` here: `width: 40rem` would force a column wider than a phone’s screen. You’ll also see `margin-inline: auto`, which sets just the left and right margins (more precisely, the start and end of a line, which also suits right-to-left languages).",
       {table:[
         ["To center…","Use"],
@@ -1318,7 +1318,7 @@ ICA.addUnit({
    hook:{q:"A café’s `<nav>` holds three links, styled as blocks, so they are stacked one under another. You want them side by side. Where does the fix go?", options:["On each link","On the `<nav>`, their parent","On the `<body>`","In the HTML: the links must be rewritten"], answer:1, reveal:"**On the `<nav>`, their parent.** Flexbox, the layout tool in this lesson, is switched on in the container. Its direct children then line up in a row. You’ll do exactly this in the first Lab challenge."},
    learn:[
     {h:"From stacked boxes to layouts", body:[
-      {lead:"Left alone, block boxes stack down the page and inline boxes flow along lines of text. That’s called normal flow."},
+      {lead:"If you don’t change anything, block boxes stack down the page and inline boxes flow along lines of text. That’s called normal flow."},
       "Normal flow is a good default, because it’s readable on any screen. But real pages also need things side by side. Think of a row of links, a header with a logo on the left and a menu on the right, or a gallery of photos in columns.",
       "Modern CSS has two layout systems built for this, and every current browser supports both:",
       {list:[
@@ -1375,7 +1375,7 @@ ICA.addUnit({
         "Add `align-items: center;` to the `.header` rule. The white box should shrink to fit its words and move to the middle, level with **Sunrise Café**."
       ]},
       {lab:"wl-flex-align", t:"Web Lab: Spread out and center a row"},
-      {tip:"Easy way to remember: `justify-content` follows the direction items flow (the main axis); `align-items` works across it. In a row, `align-items: center` is how you center things vertically."}
+      {tip:"An easy way to remember it: `justify-content` follows the direction items flow (the main axis); `align-items` works across it. In a row, `align-items: center` is how you center things vertically."}
     ]},
     {h:"Wrapping, sharing and stacking", body:[
       "When there isn’t enough room, flex items squeeze onto one line by default. If they can’t squeeze enough, they stick out and the page scrolls sideways. For a set of tags or buttons, let them wrap onto new lines instead:",
@@ -1994,7 +1994,7 @@ ICA.addUnit({
       "**Grid or flexbox?** Grid is for two-dimensional layouts where things should line up both ways; flexbox is for one row or column of items. They combine well: a grid of cards whose insides use flexbox."
      ],
      pro:[
-      "**`1fr` has a hidden minimum.** `1fr` means `minmax(auto, 1fr)`, so a column won’t shrink below its content’s minimum size; a long URL can blow a column wider than its share. `minmax(0, 1fr)` allows it to shrink (then handle the overflow inside).",
+      "**`1fr` has a hidden minimum.** `1fr` means `minmax(auto, 1fr)`, so a column won’t shrink below its content’s minimum size; a long URL can push a column wider than its share. `minmax(0, 1fr)` allows it to shrink (then handle the overflow inside).",
       "**`min()` in tracks.** `repeat(auto-fit, minmax(min(12rem, 100%), 1fr))` stops the 12rem minimum overflowing containers narrower than 12rem, such as on very small phones or in a sidebar.",
       "**Subgrid.** `grid-template-columns: subgrid` lets a nested grid use its parent’s tracks, so headings and footers in a row of cards line up with each other. It’s supported in all current browsers.",
       "**Source order.** Like flexbox, grid placement can move items visually away from their HTML order. Screen readers and keyboard focus follow the HTML, so keep the reading order meaningful.",
@@ -2064,7 +2064,7 @@ ICA.addUnit({
       "**Linking by condition.** `<link rel=\"stylesheet\" href=\"print.css\" media=\"print\">` applies a file only for printing; the browser still downloads it but at low priority, without blocking rendering.",
       "**Reduced motion.** Wrap large animations in `@media (prefers-reduced-motion: no-preference)` so they only run for people who haven’t asked their system to reduce motion. This supports WCAG 2.3.3 Animation from Interactions (AAA) and avoids discomfort for people with vestibular conditions.",
       "**Container queries** (`@container`) use similar syntax but test a parent container’s size, set up with `container-type: inline-size`.",
-      "**Breakpoints by content.** Device widths change every year, so breakpoints tied to particular phones age badly. Widen the page until the content looks wrong (lines too long, a gallery too sparse) and add a breakpoint there; name them with custom properties or comments so the team uses the same few.",
+      "**Breakpoints by content.** Device widths change every year, so breakpoints tied to particular phones soon become out of date. Widen the page until the content looks wrong (lines too long, a gallery too sparse) and add a breakpoint there; name them with custom properties or comments so the team uses the same few.",
       "**Testing.** Developer tools’ device toolbars emulate widths and touch, but test on at least one real phone too: browser toolbars, on-screen keyboards and text-size settings all affect the space you actually get."
      ]
     },

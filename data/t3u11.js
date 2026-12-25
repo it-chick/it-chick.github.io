@@ -407,7 +407,7 @@ ICA.addUnit({
             {
               key:"The law of large numbers works by **swamping**, not by **correcting**. Nothing pushes the coin to cancel an early run of heads. Later flips are as likely to add to it as to shrink it. The early run is simply diluted by thousands of later flips."
             },
-            "The law is about the long run only. It says nothing about the next flip, and nothing comforting about small samples: 10 flips giving 3 or 7 heads is completely ordinary.",
+            "The law is about the long run only. It says nothing about the next flip, and it doesn’t make small samples reliable: 10 flips giving 3 or 7 heads is completely ordinary.",
             {h:"Your turn 3"},
             "In your 50-flip sheet, type `=SUM(A1:A50)` in C3: the number of heads. In C4 type `=C3-25`: how far the count is from exactly half. Recalculate a few times.",
             {ex:"C3: usually 18 to 32\nC4: usually −7 to +7", label:"Expected result", mono:true},
@@ -973,7 +973,7 @@ ICA.addUnit({
             "The 48 reminded-and-missed appointments are in the reminder row **and** in the missed column. Without the subtraction they would be counted twice.",
             "Two events are [[mutually-exclusive|mutually exclusive]] (also called disjoint) if they can’t happen together, like “attended” and “missed” for one appointment. Then P(A and B) = 0, and the rule becomes a plain sum: P(attended or missed) = 0.892 + 0.108 = 1.",
             {
-              warn:"Adding without subtracting the overlap is a common slip. A quick alarm: if an “or” probability comes out above 1, or larger than it could possibly be, you have counted an overlap twice."
+              warn:"Adding without subtracting the overlap is a common slip. A quick warning sign: if an “or” probability comes out above 1, or larger than it could possibly be, you have counted an overlap twice."
             },
             {h:"Your turn 4"},
             "Go back to your clinic sheet from Your turn 2. If you cleared it, type it again. Work out P(no reminder or missed) in two ways, then compare with the answers on the next card.",
@@ -1260,9 +1260,9 @@ ICA.addUnit({
                 ["Example", "One roll shows 2; the same roll shows 5", "Two separate coin flips both land heads"]
               ]
             },
-            "So two events that each have some chance of happening can’t be both mutually exclusive and independent. If they are mutually exclusive, knowing one happened makes the other impossible. That is as dependent as events get.",
+            "So two events that each have some chance of happening can’t be both mutually exclusive and independent. If they are mutually exclusive, knowing one happened makes the other impossible. Events can’t be more dependent than that.",
             {
-              warn:"Dependence isn’t cause. Reminders may have been sent only to patients whose phone numbers were on file, and those patients could differ in other ways. A hidden factor like that is a [[confounder]]."
+              warn:"Dependence doesn’t prove cause. Reminders may have been sent only to patients whose phone numbers were on file, and those patients could differ in other ways. A hidden factor like that is a [[confounder]]."
             }
           ]
         },
@@ -1406,7 +1406,7 @@ ICA.addUnit({
         intro:"Use conditional chances on the clinic table and on your own life.",
         tasks:[
           {
-            t:"Make the clinic independent",
+            t:"Make the clinic events independent",
             how:[
               "In the Formula Lab practice sheet, type the clinic table with totals as in Lesson 4, Your turn 2 (B2 552, C2 48, B3 340, C3 60, with totals in row 4 and column D).",
               "In F2 type `=C2/D2` for P(missed | reminder) (0.08) and in F3 type `=C3/D3` for P(missed | none) (0.15). In F4 type `=C2/C4` for P(reminder | missed) (0.444).",
@@ -1793,7 +1793,7 @@ ICA.addUnit({
             },
             {h:"Your turn 4"},
             "Type the four lines in the R scratchpad and run them. Check you see −0.0276 and −276. Then change the seed to 8: the total should be −238. Try three seeds of your own. How many of your players ended ahead after 10,000 bets?",
-            "The same square-root pattern runs the other way for **averages**: the average of n independent values has SD σ ÷ √n. Unit 7 calls that the [[standard-error|standard error]], and Lesson 13 of this unit gives you a first look.",
+            "The same square-root pattern works in the opposite direction for **averages**: the average of n independent values has SD σ ÷ √n. Unit 7 calls that the [[standard-error|standard error]], and Lesson 13 of this unit gives you a first look.",
             {
               key:"Totals of many independent repeats are predictable: the expected total grows with n, the SD only with √n. That is why insurers and casinos can plan, and single customers can’t."
             }
@@ -2308,7 +2308,7 @@ ICA.addUnit({
         {
           h:"Center, spread and shape",
           body:[
-            "A binomial count has a simple mean and SD (OpenStax, Section 4.3). They are the expected value and SD from Lessons 6 and 7, worked out once and for all for this case:",
+            "A binomial count has a simple mean and SD (OpenStax, Section 4.3). They are the expected value and SD from Lessons 6 and 7, already worked out for this case:",
             {
               ex:"Mean  μ = n × p\nSD    σ = √( n × p × (1 − p) )\n\nGuessing, n = 10, p = 0.25:\nμ = 2.5 right answers\nσ = √(10 × 0.25 × 0.75)\n  = √1.875 ≈ 1.37",
               label:"Mean and SD",
@@ -2653,7 +2653,7 @@ ICA.addUnit({
         q:"A machine fills bags of rice. Their weights are roughly normal, with mean 1,010 g and standard deviation 6 g. The label says 1,000 g. About what share of bags weigh **less than the label**?",
         options:["About 0.5%", "About 5%", "About 16%", "About 32%"],
         answer:1,
-        reveal:"**About 5% (4.8%).** 1,000 g is 10 g below the mean: 10 ÷ 6 ≈ 1.67 standard deviations. For a normal distribution, about 4.8% of values are more than 1.67 SDs below the mean. The 68–95–99.7 rule from Unit 5 can only bracket this (somewhere between 2.5% and 16%). This lesson shows how to find the exact area with NORM.DIST or pnorm."
+        reveal:"**About 5% (4.8%).** 1,000 g is 10 g below the mean: 10 ÷ 6 ≈ 1.67 standard deviations. For a normal distribution, about 4.8% of values are more than 1.67 SDs below the mean. The 68–95–99.7 rule from Unit 5 can only give a range for this (somewhere between 2.5% and 16%). This lesson shows how to find the exact area with NORM.DIST or pnorm."
       },
       goals:[
         "Explain why probabilities for a continuous variable are areas under a density curve",
@@ -3120,7 +3120,7 @@ ICA.addUnit({
         {
           h:"Counts: the normal approximation",
           body:[
-            {lead:"Lesson 9 said that binomial bars form a bell shape when n is large. Here is how close the bell gets."},
+            {lead:"Lesson 9 said that binomial bars form a bell shape when n is large. Here is how close the bars come to a smooth bell curve."},
             "A binomial count is a **sum** of many 0s and 1s, one per trial. When n is large enough (n × p ≥ 10 and n × (1 − p) ≥ 10, the success–failure condition), its bars trace out a normal curve with mean n × p and SD √(n × p × (1 − p)). For 100 fair coin flips, that is mean 50 and SD 5:",
             {
               fig:"<svg viewBox=\"0 0 340 250\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Heads in 100 fair flips: bars = exact,</text><text x=\"170\" y=\"34\" text-anchor=\"middle\">curve = normal, mean 50, SD 5</text><rect class=\"d-lup\" x=\"27.6\" y=\"188.6\" width=\"7.4\" height=\"1.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"36.8\" y=\"187.5\" width=\"7.4\" height=\"2.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"46\" y=\"185.6\" width=\"7.4\" height=\"4.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"55.3\" y=\"182.7\" width=\"7.4\" height=\"7.3\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"64.5\" y=\"178.4\" width=\"7.4\" height=\"11.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"73.8\" y=\"172.3\" width=\"7.4\" height=\"17.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"83\" y=\"164.1\" width=\"7.4\" height=\"25.9\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"92.3\" y=\"153.6\" width=\"7.4\" height=\"36.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"101.5\" y=\"140.9\" width=\"7.4\" height=\"49.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"110.8\" y=\"126.4\" width=\"7.4\" height=\"63.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"120\" y=\"110.8\" width=\"7.4\" height=\"79.2\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"129.3\" y=\"95.3\" width=\"7.4\" height=\"94.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"138.6\" y=\"81.2\" width=\"7.4\" height=\"108.8\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"147.8\" y=\"69.9\" width=\"7.4\" height=\"120.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"157.1\" y=\"62.5\" width=\"7.4\" height=\"127.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"166.3\" y=\"60\" width=\"7.4\" height=\"130\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"175.6\" y=\"62.5\" width=\"7.4\" height=\"127.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"184.8\" y=\"69.9\" width=\"7.4\" height=\"120.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"194.1\" y=\"81.2\" width=\"7.4\" height=\"108.8\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"203.3\" y=\"95.3\" width=\"7.4\" height=\"94.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"212.6\" y=\"110.8\" width=\"7.4\" height=\"79.2\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"221.8\" y=\"126.4\" width=\"7.4\" height=\"63.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"231.1\" y=\"140.9\" width=\"7.4\" height=\"49.1\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"240.3\" y=\"153.6\" width=\"7.4\" height=\"36.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"249.6\" y=\"164.1\" width=\"7.4\" height=\"25.9\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"258.8\" y=\"172.3\" width=\"7.4\" height=\"17.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"268.1\" y=\"178.4\" width=\"7.4\" height=\"11.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"277.3\" y=\"182.7\" width=\"7.4\" height=\"7.3\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"286.6\" y=\"185.6\" width=\"7.4\" height=\"4.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"295.8\" y=\"187.5\" width=\"7.4\" height=\"2.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"305.1\" y=\"188.6\" width=\"7.4\" height=\"1.4\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M22 189.2 L24.5 189.1 L26.9 188.9 L29.4 188.7 L31.9 188.5 L34.3 188.2 L36.8 187.9 L39.3 187.6 L41.7 187.2 L44.2 186.8 L46.7 186.3 L49.1 185.7 L51.6 185.1 L54.1 184.4 L56.5 183.6 L59 182.7 L61.5 181.7 L63.9 180.6 L66.4 179.4 L68.9 178.1 L71.3 176.6 L73.8 175 L76.3 173.3 L78.7 171.4 L81.2 169.4 L83.7 167.2 L86.1 164.8 L88.6 162.3 L91.1 159.6 L93.5 156.8 L96 153.8 L98.5 150.6 L100.9 147.3 L103.4 143.8 L105.9 140.2 L108.3 136.4 L110.8 132.6 L113.3 128.6 L115.7 124.5 L118.2 120.4 L120.7 116.2 L123.1 112 L125.6 107.8 L128.1 103.6 L130.5 99.4 L133 95.4 L135.5 91.4 L137.9 87.5 L140.4 83.8 L142.9 80.3 L145.3 77 L147.8 73.9 L150.3 71 L152.7 68.4 L155.2 66.2 L157.7 64.2 L160.1 62.6 L162.6 61.3 L165.1 60.4 L167.5 59.9 L170 59.7 L172.5 59.9 L174.9 60.4 L177.4 61.3 L179.9 62.6 L182.3 64.2 L184.8 66.2 L187.3 68.4 L189.7 71 L192.2 73.9 L194.7 77 L197.1 80.3 L199.6 83.8 L202.1 87.5 L204.5 91.4 L207 95.4 L209.5 99.4 L211.9 103.6 L214.4 107.8 L216.9 112 L219.3 116.2 L221.8 120.4 L224.3 124.5 L226.7 128.6 L229.2 132.6 L231.7 136.4 L234.1 140.2 L236.6 143.8 L239.1 147.3 L241.5 150.6 L244 153.8 L246.5 156.8 L248.9 159.6 L251.4 162.3 L253.9 164.8 L256.3 167.2 L258.8 169.4 L261.3 171.4 L263.7 173.3 L266.2 175 L268.7 176.6 L271.1 178.1 L273.6 179.4 L276.1 180.6 L278.5 181.7 L281 182.7 L283.5 183.6 L285.9 184.4 L288.4 185.1 L290.9 185.7 L293.3 186.3 L295.8 186.8 L298.3 187.2 L300.7 187.6 L303.2 187.9 L305.7 188.2 L308.1 188.5 L310.6 188.7 L313.1 188.9 L315.5 189.1 L318 189.2\" fill=\"none\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M22 190 L318 190\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M31.2 190 L31.2 195\" stroke-width=\"1\"/><text class=\"s\" x=\"31.2\" y=\"209\" text-anchor=\"middle\">35</text><path class=\"d-ink\" d=\"M77.5 190 L77.5 195\" stroke-width=\"1\"/><text class=\"s\" x=\"77.5\" y=\"209\" text-anchor=\"middle\">40</text><path class=\"d-ink\" d=\"M123.8 190 L123.8 195\" stroke-width=\"1\"/><text class=\"s\" x=\"123.8\" y=\"209\" text-anchor=\"middle\">45</text><path class=\"d-ink\" d=\"M170 190 L170 195\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"209\" text-anchor=\"middle\">50</text><path class=\"d-ink\" d=\"M216.2 190 L216.2 195\" stroke-width=\"1\"/><text class=\"s\" x=\"216.2\" y=\"209\" text-anchor=\"middle\">55</text><path class=\"d-ink\" d=\"M262.5 190 L262.5 195\" stroke-width=\"1\"/><text class=\"s\" x=\"262.5\" y=\"209\" text-anchor=\"middle\">60</text><path class=\"d-ink\" d=\"M308.8 190 L308.8 195\" stroke-width=\"1\"/><text class=\"s\" x=\"308.8\" y=\"209\" text-anchor=\"middle\">65</text><text class=\"s\" x=\"170\" y=\"230\" text-anchor=\"middle\">number of heads</text></svg>",
@@ -3159,7 +3159,7 @@ ICA.addUnit({
               label:"Example",
               mono:true
             },
-            "A shortfall of 2 g is ordinary for one bag but rare for an average of 25. That is why a sample average can pin down a population mean, and it is the whole idea behind Unit 7.",
+            "A shortfall of 2 g is ordinary for one bag but rare for an average of 25. That is why a sample average can give a close estimate of a population mean, and it is the whole idea behind Unit 7.",
             "The shape gets better too. Averages of many independent values are close to normal **even when single values aren’t**: the average of 50 rolls of a die is bell-shaped, although one roll is flat (each face 1/6). This result is the [[central-limit|central limit theorem]], which Unit 7 builds by simulation.",
             {h:"Your turn 2"},
             "Packages weigh 2 kg on average, with SD 0.6 kg, independently. A van carries 36 of them. Work out both SDs with your calculator, then compare with the answers on the next card.",
@@ -3201,7 +3201,7 @@ ICA.addUnit({
             {h:"Your turn 3"},
             "Type the five lines in the R scratchpad and run them. The histogram appears below the Output. Then change `25` to `4` (bags per average) and run again:",
             {ex:"[1] 3.007515", label:"Expected first line with 4 bags", mono:true},
-            "6 ÷ √4 = 3, and the simulation gives 3.01. The histogram is wider. With 4 bags the average still varies a lot; with 25 it is pinned down.",
+            "6 ÷ √4 = 3, and the simulation gives 3.01. The histogram is wider. With 4 bags the average still varies a lot; with 25 it stays close to the mean.",
             {
               lab:"dl-r-sim",
               t:"Challenge (a preview of Unit 7): Simulate a sampling distribution. Store 1,000 averages of 10 dice rolls and draw their histogram"
@@ -3538,7 +3538,7 @@ ICA.addUnit({
           "**Vocabulary.** A chance process has outcomes; the [[sample-space|sample space]] lists them all; an [[chance-event|event]] is a set of outcomes. With equally likely outcomes, P(event) = outcomes in the event ÷ outcomes in the sample space.",
           "**List outcomes carefully.** Two coins give HH, HT, TH, TT, so one of each has probability 1/2, not 1/3. Two dice have 36 equally likely pairs; a total of 7 has 6 of them (1/6), a total of 12 only one (1/36).",
           "**Three sources of probabilities**: counting equally likely outcomes, [[relative-frequency|relative frequencies]] from past data, and judgment or models (such as forecasts). Judgments can be checked by **calibration**: on all the days a forecaster says 70%, it should rain on about 70%.",
-          "**What the law of large numbers promises.** For a fair coin, about 95% of runs of 100 flips give 40% to 60% heads; runs of 10,000 give 49% to 51%. The share narrows roughly with the square root of the number of tries. But the **count** gap from exactly half tends to grow (about ±10 heads at 100 flips, ±98 at 10,000). Early luck is diluted, not corrected.",
+          "**What the law of large numbers promises.** For a fair coin, about 95% of runs of 100 flips give 40% to 60% heads; runs of 10,000 give 49% to 51%. The range of shares narrows roughly with the square root of the number of tries. But the **count** gap from exactly half tends to grow (about ±10 heads at 100 flips, ±98 at 10,000). Early luck is diluted, not corrected.",
           "**Odds are not probabilities.** Odds of 3 to 1 against mean 1 winning chance in 4, a probability of 0.25. Betting odds also include the bookmaker’s margin.",
           {tip:"Streaks are normal: in 100 fair flips, a run of 6 or more identical results turns up about 81% of the time."}
         ],
@@ -3657,7 +3657,7 @@ ICA.addUnit({
           "**Expected counts.** If A and B were independent, the A-and-B cell would hold about P(A) × P(B) × total cases. In the clinic example, 0.6 × 0.108 × 1,000 = 64.8 reminded-and-missed appointments were expected; 48 were seen. Unit 7’s chi-square test asks whether such a gap is bigger than chance.",
           "**Reversing the condition.** P(missed | reminder) = 0.08 but P(reminder | missed) = 0.44. Confusing the two is the prosecutor’s fallacy (see {{base-rates}}).",
           "**A [[tree-diagram|tree diagram]]** puts conditional probabilities on branches. Multiply along a path for “and”; add the ends of several paths for “or”.",
-          "**Dependence isn’t cause.** Two events can be linked because a third factor drives both (a [[confounder]]).",
+          "**Dependence doesn’t prove cause.** Two events can be linked because a third factor drives both (a [[confounder]]).",
           "**Independence in a process versus in data.** Coin flips are independent by design. In real data, two variables are rarely exactly independent; the useful questions are whether the dependence is big enough to matter, and whether it is bigger than chance alone would produce (a test answers the second)."
         ],
         pro:[
@@ -3838,7 +3838,7 @@ ICA.addUnit({
           "**Sums and averages.** The average of n independent values has SD σ ÷ √n and, by the central limit theorem, is close to normal for large enough n even when single values aren’t ({{central-limit-theorem}}). Normal data give exactly normal averages for any n.",
           "**Normal approximation to the binomial.** With np and n(1 − p) both at least 10, a binomial count is close to N(np, √(np(1 − p))); use k − 0.5 or k + 0.5 as the cut-off for counts.",
           "**Precision.** Spreadsheet and R functions compute these areas to many more digits than printed tables, and also handle extreme tails that tables omit.",
-          "**Inverse limits.** NORM.INV and qnorm need a probability strictly between 0 and 1. Spreadsheets return an error for 0 or 1, and R returns -Inf or Inf, because the normal curve’s tails go on forever."
+          "**Limits of the inverse functions.** NORM.INV and qnorm need a probability strictly between 0 and 1. Spreadsheets return an error for 0 or 1, and R returns -Inf or Inf, because the normal curve’s tails go on forever."
         ]
       },
       related:["distributions", "z-scores", "binomial-model", "central-limit-theorem", "standard-error-ci"],
@@ -3885,13 +3885,13 @@ ICA.addUnit({
           "**A simulation recipe.** (1) Model one trial (a flip, a roll, a guess with p = 0.25). (2) Model one repetition of the whole experiment (10 guesses, then count). (3) Repeat it many times. (4) Summarize: shares, averages, a histogram.",
           "**Useful R pieces.** `sample(x, n, replace = TRUE, prob = …)` draws with given probabilities; `mean(v == \"H\")` is the share of TRUE values; `table(v) / length(v)` gives the share of each value; `rle(v)$lengths` gives the lengths of runs; `rbinom()` and `rnorm()` draw binomial and normal values directly.",
           "**How precise?** A simulated share from N repeats has an SD of about √(p(1 − p) ÷ N): with 10,000 repeats and p near 0.3, about ±0.005. That is why simulated binomial shares in this unit land within about one percentage point of the exact values.",
-          "**Spreadsheets recalculate.** Every edit redraws RAND and RANDBETWEEN values, so totals change under your eyes. To keep one set of results, copy the cells and paste them as values only (Paste special; the exact menu name differs slightly between apps)."
+          "**Spreadsheets recalculate.** Every edit redraws RAND and RANDBETWEEN values, so totals change while you are looking. To keep one set of results, copy the cells and paste them as values only (Paste special; the exact menu name differs slightly between apps)."
         ],
         pro:[
           "**Monte Carlo methods** use simulation for problems with no tidy formula: complicated risks, waiting lines, and many modern statistical methods (bootstrap intervals, permutation tests, Bayesian computation). Unit 7’s shuffling test is one.",
           "**Generators.** R’s default generator is the Mersenne Twister; since R 3.6.0 `sample()` uses a “Rejection” method by default, so very old code can give different results with the same seed. Spreadsheet apps use their own generators and don’t promise reproducibility across apps or versions.",
           "**Checking a simulation.** Compare it with a case you can solve exactly (a fair coin, B(10, 0.25)) before trusting it on a hard one; run it with more repeats and confirm the answer settles; and vary the seed to see the chance wobble.",
-          "**Garbage in.** A simulation that assumes independence, a fixed p or a normal shape inherits every weakness of those assumptions. Simulations are honest about chance variation but say nothing about whether the model matches the world.",
+          "**Bad assumptions, bad results.** A simulation that assumes independence, a fixed p or a normal shape inherits every weakness of those assumptions. Simulations are honest about chance variation but say nothing about whether the model matches the world.",
           "**How many repeats?** Rare events need many. To estimate a 1-in-1,000 chance to within about ±10% of its value, 95% of the time, you need roughly 400,000 repeats, because the standard error √(p(1 − p) ÷ N) must be about 5% of p."
         ]
       },
@@ -5202,7 +5202,7 @@ ICA.addUnit({
       q:"Suppose delivery times have mean 2 days and SD 1.5 days. A normal model says 9% of deliveries take less than 0 days. What does this suggest?",
       options:[
         {
-          t:"A normal model fits badly: the times have a floor at 0 and are probably skewed",
+          t:"A normal model fits badly: the times can’t go below 0 and are probably skewed",
           ok:true,
           why:"A delivery can’t take less than 0 days. When a model predicts impossible values, take it as a warning, and look at a histogram before you use normal areas."
         },

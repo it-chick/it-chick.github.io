@@ -23,7 +23,7 @@ ICA.addUnit({
      "Explain what macroeconomics studies and name its three big measures: output, prices and jobs",
      "Draw and explain a simple circular flow between households and firms",
      "Explain why, for a whole economy, total spending equals total income",
-     "Tell leakages from the circle (such as saving) from injections into it (such as exports)"
+     "Tell apart leakages from the circle (such as saving) and injections into it (such as exports)"
    ],
    learn:[
     {h:"From one shop to the whole economy", body:[
@@ -408,7 +408,7 @@ ICA.addUnit({
       "Total GDP tells you the size of an economy. It is useful for some questions, such as how much tax a government could raise in total, or how large a market is. But a country with many people will usually have a large GDP even if most people are poor.",
       "To compare living standards, economists divide GDP by the number of people. The result is [[gdp-per-capita|GDP per person]], also called GDP per capita (see [[per-capita]]).",
       {ex:"Country A: GDP 800 billion, population 40 million.\nGDP per person = 800,000,000,000 ÷ 40,000,000 = 20,000.\n\nCountry B: GDP 200 billion, population 5 million.\nGDP per person = 200,000,000,000 ÷ 5,000,000 = 40,000.\n\nA’s economy is four times larger, but B produces twice as much per person.", label:"Example: GDP per person (practice figures, one currency)", mono:true},
-      "Growth works the same way. If real GDP grows 3% in a year but the population grows 2%, real GDP per person grows only about 1% (exactly 1.03 ÷ 1.02 − 1 ≈ 0.98%). When a population grows fast, the economy has to grow fast just for the average person to stay level.",
+      "Growth works the same way. If real GDP grows 3% in a year but the population grows 2%, real GDP per person grows only about 1% (exactly 1.03 ÷ 1.02 − 1 ≈ 0.98%). When a population grows fast, the economy has to grow fast just to keep output per person from falling.",
       {h:"Your turn 1"},
       "Suppose one country has real GDP of 3,600 billion pesos and 120 million people. Another has 450 billion pesos and 9 million people. In your notes, work out GDP per person for each, and say which is higher. The answers are at the start of the next part."
     ]},
@@ -510,7 +510,7 @@ ICA.addUnit({
      {t:"An hour of unpaid work", how:[
        "For one day, notice the unpaid work done in a household you know: cooking, cleaning, caring, repairs. Do not record or share anyone’s personal details.",
        "Estimate the total hours.",
-       "Find a paid service that does the same work (a cleaner, a childminder, a cook) and note that GDP would count it if someone were paid."
+       "Find a paid service that does the same work (a cleaner, a babysitter, a cook) and note that GDP would count it if someone were paid."
      ], write:"Unpaid tasks… estimated hours… a paid service that does the same… what this shows about GDP…"}
     ],
     proof:"Two rankings of three countries, by total GDP and by GDP per person, with years. Notes on one day of unpaid work and what GDP leaves out."
@@ -658,7 +658,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** Hours = 10 × 36 = 360. Productivity = 1,800 ÷ 360 = **5 calls per hour**.",
       "For a whole economy, output is real GDP, and input is the total hours worked by everyone in jobs.",
       {ex:"An imaginary economy: real GDP 900 billion pesos.\n50 million workers, each working 1,600 hours a year.\nTotal hours = 50 million × 1,600 = 80 billion hours.\nProductivity = 900 billion ÷ 80 billion = 11.25 pesos of output per hour.", label:"Example: productivity of a whole economy", mono:true},
-      "Why per hour and not per worker? Working hours differ a lot between countries and over time. In some countries many people work part-time; in others the normal working week is long. Output per worker would make long-hours countries look more productive than they are. Output per hour compares like with like.",
+      "Why per hour and not per worker? Working hours differ a lot between countries and over time. In some countries many people work part-time; in others the normal working week is long. Output per worker would make long-hours countries look more productive than they are. Output per hour gives a fair comparison.",
       "Productivity growth is a rate, like GDP growth. If output per hour grows 2% a year, the rule of 70 from Lesson 5 says it doubles in about 35 years. Over a working life, that is the difference between a parent’s and a child’s standard of living.",
       {tip:"Statistics offices and the OECD publish labor productivity as “GDP per hour worked”. When you see a ranking, check whether it is per hour or per worker."}
     ]},
@@ -1030,7 +1030,7 @@ ICA.addUnit({
       {list:[
         "**New technology**: automated machines or software replace some tasks.",
         "**Changes in trade**: an industry moves to another country, or imports replace local production.",
-        "**Changes in what people buy**: demand for some products falls for good.",
+        "**Changes in what people buy**: demand for some products falls permanently.",
         "**Changes in energy use**: for example, coal mines close as countries move to other sources of energy."
       ]},
       "Dmitri is structurally unemployed. His mine is not coming back, even when the economy is strong. Whole towns can be hit when a main employer closes, and people may stay unemployed for years. Some give up looking and leave the labor force, as Lesson 8 showed.",
@@ -1045,7 +1045,7 @@ ICA.addUnit({
       "Sort these four people in your notes: frictional, structural or cyclical? (1) A factory worker laid off during a recession, whose factory plans to rehire when sales recover. (2) A typist whose job disappeared because of speech-recognition software. (3) A graduate who turned down one offer and is waiting for replies to other applications. (4) A shop assistant who moved to a new city to be near family and is looking for work there. The answers are at the start of the next part."
     ]},
     {h:"The natural rate of unemployment", body:[
-      "**Answers to Your turn 1.** (1) **Cyclical**: the job will come back when demand recovers. (2) **Structural**: technology has removed the job for good. (3) **Frictional**: time spent finding a good match. (4) **Frictional**: moving and looking takes time, and jobs exist.",
+      "**Answers to Your turn 1.** (1) **Cyclical**: the job will come back when demand recovers. (2) **Structural**: technology has removed the job permanently. (3) **Frictional**: time spent finding a good match. (4) **Frictional**: moving and looking takes time, and jobs exist.",
       "Frictional and structural unemployment exist even in good times. So economists talk about a [[natural-rate-of-unemployment|natural rate of unemployment]]. This is the rate when there is no cyclical unemployment. In other words, the natural rate is frictional plus structural.",
       {ex:"An imaginary country:\nFrictional unemployment ≈ 2% of the labor force.\nStructural unemployment ≈ 3%.\nNatural rate ≈ 2% + 3% = 5%.\n\nIn a recession, the actual rate is 8%.\nCyclical unemployment ≈ actual − natural = 8% − 5% = 3%.", label:"Example: the parts of unemployment", mono:true},
       {fig:'<svg viewBox="0 0 340 280"><text x="10" y="20">Practice figures: unemployment rate, %</text><line class="d-ink" x1="40" y1="236" x2="320" y2="236" stroke-width="1.5"/><rect class="d-sage" x="70" y="196" width="80" height="40" stroke-width="1.5"/><rect class="d-gold" x="70" y="136" width="80" height="60" stroke-width="1.5"/><text x="110" y="128" text-anchor="middle">5%</text><rect class="d-sage" x="210" y="196" width="80" height="40" stroke-width="1.5"/><rect class="d-gold" x="210" y="136" width="80" height="60" stroke-width="1.5"/><rect class="d-rose" x="210" y="76" width="80" height="60" stroke-width="1.5"/><text x="250" y="68" text-anchor="middle">8%</text><text class="s" x="110" y="256" text-anchor="middle">Normal year</text><text class="s" x="250" y="256" text-anchor="middle">Recession</text><text class="s" x="110" y="221" text-anchor="middle">frictional 2</text><text class="s" x="110" y="171" text-anchor="middle">structural 3</text><text class="s" x="250" y="221" text-anchor="middle">frictional 2</text><text class="s" x="250" y="171" text-anchor="middle">structural 3</text><text class="s" x="250" y="111" text-anchor="middle">cyclical 3</text><text class="s" x="10" y="274">Natural rate = frictional + structural</text></svg>', alt:"Two stacked bars. A normal year: frictional 2% plus structural 3%, total 5%. A recession: frictional 2%, structural 3% and cyclical 3%, total 8%. A note says the natural rate equals frictional plus structural.", cap:"In a recession, cyclical unemployment is added on top of the natural rate."},
@@ -1056,7 +1056,7 @@ ICA.addUnit({
       "Because the causes differ, so do the responses that governments consider:",
       {table:[["Kind","Main cause","Responses often discussed"],["Frictional","Time to find a match","Job websites, employment services, better information"],["Structural","Skills or place do not match jobs","Training, help with moving, education"],["Cyclical","Too little total spending","Supporting spending in recessions (Unit 19)"]]},
       "Many of these responses are debated. **Unemployment benefits** are one example. They support people’s income and give them time to find a job that fits their skills. Some studies find that more generous or longer benefits make people search less, so unemployment lasts a little longer. Other studies find this effect is smaller in recessions, when few jobs exist, and that benefits help keep spending up. Different countries make different choices.",
-      "**Training programs** for structural unemployment have a mixed record too. Some programs help people find new jobs; others have little effect. A review of more than 200 studies by David Card, Jochen Kluve and Andrea Weber (2018) found average effects close to zero in the first year, but larger effects two to three years later, especially for programs that build skills.",
+      "**Training programs** for structural unemployment have had mixed results too. Some programs help people find new jobs; others have little effect. A review of more than 200 studies by David Card, Jochen Kluve and Andrea Weber (2018) found average effects close to zero in the first year, but larger effects two to three years later, especially for programs that build skills.",
       {key:"Frictional unemployment is about time to match, structural about a lasting mismatch, and cyclical about a lack of demand. The right response depends on the cause."}
     ]},
     {h:"Common misconceptions", body:[
@@ -1075,7 +1075,7 @@ ICA.addUnit({
       {t:"A new graduate spends two months applying for engineering jobs", b:0, why:"There are jobs, and the graduate is looking for a first one, so it’s frictional."},
       {t:"Car factory workers are laid off as sales fall in a recession, with plans to rehire", b:2, why:"People buy fewer cars in a downturn, and that causes cyclical unemployment."}
     ]},
-    {id:"e2u15-l9-x2", after:3, type:"mcq", q:"Dmitri’s coal mine has closed for good. Jobs exist in his country, but in other regions and needing different skills. Which response matches his kind of unemployment best?", options:[
+    {id:"e2u15-l9-x2", after:3, type:"mcq", q:"Dmitri’s coal mine has closed permanently. Jobs exist in his country, but in other regions and needing different skills. Which response matches his kind of unemployment best?", options:[
       {t:"Training in new skills and help with moving", ok:true, why:"In structural unemployment, people’s skills or homes don’t match the jobs. Training and help with moving work on that cause."},
       {t:"Lower interest rates to raise total spending", why:"Lower interest rates help against cyclical unemployment. But even with more spending, the mine won’t reopen."},
       {t:"Doing nothing, because his unemployment is frictional and short", why:"Dmitri’s job is gone for good, and he doesn’t have the skills for the jobs that exist. So it’s structural, and it may last a long time."},
@@ -1097,7 +1097,7 @@ ICA.addUnit({
       ["Structural","Training linked to jobs employers need","In structural unemployment, workers’ skills no longer match the jobs, so new skills help."],
       ["Cyclical","Supporting total spending during a recession","More demand brings back the jobs that were lost in the downturn."]
     ]},
-    {id:"e2u15-l9-x6", after:5, type:"explain", q:"Two people lose their jobs in the same month: one at a hotel during a recession, one at a factory replaced by robots. Explain why their unemployment is of different kinds, and why that matters for policy.", size:"3–5 sentences", model:"The hotel worker is cyclically unemployed. The job was lost because total spending fell in the recession. It is likely to come back when tourism recovers. The factory worker is structurally unemployed. Robots have replaced the job for good, so a recovery will not bring it back. This matters because the cures differ. Supporting total spending can help the hotel worker. The factory worker needs new skills or a job in another industry, so training or help with moving fits better.", points:["Identifies the hotel job loss as cyclical", "Identifies the robot job loss as structural", "Explains that only cyclical jobs return with recovery", "Matches each with a different policy response"]}
+    {id:"e2u15-l9-x6", after:5, type:"explain", q:"Two people lose their jobs in the same month: one at a hotel during a recession, one at a factory replaced by robots. Explain why their unemployment is of different kinds, and why that matters for policy.", size:"3–5 sentences", model:"The hotel worker is cyclically unemployed. The job was lost because total spending fell in the recession. It is likely to come back when tourism recovers. The factory worker is structurally unemployed. Robots have replaced the job permanently, so a recovery will not bring it back. This matters because the cures differ. Supporting total spending can help the hotel worker. The factory worker needs new skills or a job in another industry, so training or help with moving fits better.", points:["Identifies the hotel job loss as cyclical", "Identifies the robot job loss as structural", "Explains that only cyclical jobs return with recovery", "Matches each with a different policy response"]}
    ],
    apply:{
     intro:"Look for the kinds of unemployment in a place you know or read about. Do not ask anyone about their own job situation unless they offer to talk.",
@@ -1147,7 +1147,7 @@ ICA.addUnit({
       "**Answer to Your turn 1.** (124.5 − 118.0) ÷ 118.0 × 100 = 6.5 ÷ 118 × 100 ≈ **5.5%**. Note that you divide by 118, not 100, because the index is no longer at its base value.",
       "Because of weights, overall inflation is a weighted average of the price changes of the items:",
       {ex:"Food (weight 30%) rises 10%: 0.30 × 10 = 3.0.\nEnergy (weight 10%) rises 20%: 0.10 × 20 = 2.0.\nEverything else (weight 60%) rises 2%: 0.60 × 2 = 1.2.\nOverall inflation ≈ 3.0 + 2.0 + 1.2 = 6.2%.", label:"Example: a weighted average (practice figures)", mono:true},
-      "The CPI reflects an average household. Poorer households usually spend a larger share of their budget on food and energy. So when food and energy prices jump, their own inflation rate can be much higher than the headline figure. Older people, renters and car owners may also face different rates.",
+      "The CPI reflects an average household. Poorer households usually spend a larger share of their budget on food and energy. So when food and energy prices jump, their own inflation rate can be much higher than the overall figure, often called the headline rate. Older people, renters and car owners may also face different rates.",
       "Many central banks also watch [[core-inflation|core inflation]], which leaves out food and energy because their prices jump up and down a lot. Core inflation shows the slower, underlying trend. But food and energy are real costs for households, so the headline rate matters too."
     ]},
     {h:"Cause 1: too much spending (demand-pull)", body:[
@@ -1156,7 +1156,7 @@ ICA.addUnit({
     ]},
     {h:"Cause 2: rising costs (cost-push)", body:[
       "[[cost-push-inflation|Cost-push inflation]] happens when firms’ costs rise and they pass the higher costs on to customers. Common sources are energy, food, imported materials and, sometimes, wages that rise faster than productivity.",
-      "The oil price shocks of the 1970s are the classic case. According to the OpenStax textbook, Japan had inflation of 23% in 1974, and the United Kingdom nearly 25% in 1975. In 2022, energy prices rose sharply in many countries, and that was the largest single part of euro area inflation that October, as the hook showed.",
+      "The oil price shocks of the 1970s are the classic case. According to the OpenStax textbook, Japan had inflation of 23% in 1974, and the United Kingdom nearly 25% in 1975. In 2022, energy prices rose sharply in many countries, and that was the largest single part of euro area inflation that October, as the opening question showed.",
       "Cost-push inflation is especially hard for policymakers. Higher costs push prices up and production down at the same time. Lesson 11 shows why this creates a hard choice."
     ]},
     {h:"Cause 3: expectations", body:[
@@ -1398,7 +1398,7 @@ ICA.addUnit({
     {h:"Which comparison? Three growth rates", body:[
       "A single quarter of GDP can be described in three ways:",
       {table:[["Rate","Compares","Example"],["Quarter-on-quarter","This quarter with the previous quarter","+0.5%"],["Annualized","The quarter-on-quarter rate as if it continued for a year","about +2.0%"],["Year-on-year","This quarter with the same quarter a year earlier","+1.6%"]]},
-      "An [[annualized-rate|annualized rate]] turns a quarterly change into a yearly pace. Growth of 0.5% a quarter for four quarters gives about 2.0% a year. The United States usually reports GDP growth this way; the euro area and many other places headline the quarter-on-quarter rate; Japan publishes both.",
+      "An [[annualized-rate|annualized rate]] turns a quarterly change into a yearly pace. Growth of 0.5% a quarter for four quarters gives about 2.0% a year. The United States usually reports GDP growth this way; the euro area and many other places mainly report the quarter-on-quarter rate; Japan publishes both.",
       {ex:"Annualized rate = (1 + quarterly rate)⁴ − 1.\nQuarterly growth 0.5%: 1.005 × 1.005 × 1.005 × 1.005 = 1.0202.\nAnnualized ≈ 2.0%.\n\nQuarterly growth 1.2%: 1.012⁴ = 1.0489.\nAnnualized ≈ 4.9%.", label:"Example: annualizing", mono:true},
       "So “the economy grew 2%” in a US report and “the economy grew 0.5%” in a European report can describe the same pace. Always check which rate is meant.",
       "One more trap: **percent** and [[percentage-point|percentage points]]. If unemployment rises from 4% to 5%, it rose by **1 percentage point**, which is a **25%** increase in the rate. Both are true, but a headline can choose the one that sounds bigger."
@@ -1418,7 +1418,7 @@ ICA.addUnit({
         "**Context**: how does the number compare with other countries, earlier years and other measures? For example, read unemployment with participation, or GDP with GDP per person."
       ]},
       {ex:"Imagine this headline: “Economy grows 4%: best result in years!”.\nSource: statistics office flash estimate, released yesterday (may be revised).\nMeasure: real GDP, seasonally adjusted, total (not per person).\nComparison: annualized; the quarter-on-quarter rate was about 1%.\nContext: the previous quarter fell 1.5%, so output is about where it was six months ago.\nVerdict: true but incomplete. The economy is recovering, not booming.", label:"Example: checking a headline"},
-      {key:"Economic numbers are careful estimates, not exact facts. Read the release notes, compare like with like, and expect revisions."}
+      {key:"Economic numbers are careful estimates, not exact facts. Read the release notes, compare only figures that match, and expect revisions."}
     ]},
     {h:"Looking back, and ahead", body:[
       "This unit followed the whole economy. It began with the circular flow of spending and income, and GDP and its limits. Then came growth and productivity, recessions, jobs and prices. Last came a simple model that ties them together. You can now read a GDP, jobs or inflation release and ask the right questions.",
@@ -1792,7 +1792,7 @@ ICA.addUnit({
      ],
      pro:[
       "**Base years and rebasing.** Real series and price indexes use a base or reference year; many countries now chain-link, measuring each year at the previous year’s prices. Rebasing also updates coverage and can change levels sharply: Nigeria’s 2014 rebasing (base year 1990 to 2010) raised measured GDP for 2013 by about 89%, according to the UN Economic Commission for Africa, largely through services such as telecommunications, banking and entertainment.",
-      "**Practice.** Compare like with like: the same vintage, the same adjustment, the same kind of rate and the same base year. Watch for cherry-picked start dates, nominal figures presented as real, and totals presented as per person. Read the release’s methods notes, and check whether a figure is provisional.",
+      "**Practice.** Compare figures that match: the same vintage, the same adjustment, the same kind of rate and the same base year. Watch for cherry-picked start dates, nominal figures presented as real, and totals presented as per person. Read the release’s methods notes, and check whether a figure is provisional.",
       "For international databases and their traps (vintages, fiscal years, exchange-rate conversions), see International Studies, Unit 14."
      ]
     },

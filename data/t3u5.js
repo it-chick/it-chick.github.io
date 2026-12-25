@@ -138,7 +138,7 @@ ICA.addUnit({
        "Check: `=SUM(…)` of your counts equals the number of values you typed."
      ]}, appNote:"If a formula is rejected, check that the quotes are straight (\"), and try `;` instead of `,` between the parts. That is an app setting, not your mistake. Use a spreadsheet app for your own numbers if you can: the Practice sheet is a single sheet, and later lessons clear it. If you only have the Practice sheet, also keep your numbers in a note, so you can type them again.", write:"My variable, my bin width, my counts, and whether they add up"},
      {t:"Draw the table as a histogram (best on a computer; optional)", app:{
-       ms:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels, hold [[kbd:Ctrl]] ([[kbd:Cmd]] on a Mac), and select the counts. Choose **Insert → Insert Column or Bar Chart → Clustered Column**.","Right-click a bar, choose **Format Data Series**, and set **Gap Width** to 0 so the bars touch.","Excel also has a Histogram chart that bins the raw values. It starts its first bin at your smallest value, so for the clinic data with **Bin width** set to 10 you would see bars from 4 to 14, 14 to 24 and so on, with counts 11, 3, 0, 1. Same data, different cut."],
+       ms:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels, hold [[kbd:Ctrl]] ([[kbd:Cmd]] on a Mac), and select the counts. Choose **Insert → Insert Column or Bar Chart → Clustered Column**.","Right-click a bar, choose **Format Data Series**, and set **Gap Width** to 0 so the bars touch.","Excel also has a Histogram chart that bins the raw values. It starts its first bin at your smallest value, so for the clinic data with **Bin width** set to 10 you would see bars from 4 to 14, 14 to 24 and so on, with counts 11, 3, 0, 1. It’s the same data, cut into different bins."],
        google:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels and the counts, then choose **Insert → Chart**. In the Chart editor, set **Chart type** to **Column chart**.","Google Sheets also has a **Histogram chart** type that makes its own bins from the raw values, so its bars may not match your table."],
        libre:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels, hold [[kbd:Ctrl]], and select the counts. Choose **Insert → Chart…**, pick **Column**, and click **Finish**.","To make the bars touch, double-click a bar, open **Options**, and set the spacing to 0."],
        apple:["In B2 to B6 (or as many rows as you have bins), type a label for each bin, such as `0 to 10`, `10 to 20`.","Select the labels and the counts. Tap or click **Chart** in the toolbar and choose a 2D column chart.","If your version offers it, reduce the gap between columns in the chart’s format options."]},
@@ -170,7 +170,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Skew is named after the tail", body:[
-      "The general word for a lack of symmetry is [[skewness]]. The name of the skew is the side the **tail** points to, not the side with the peak. A right-skewed distribution has its peak on the left. This catches many people out, so say “long tail to the right” if it helps.",
+      "The general word for a lack of symmetry is [[skewness]]. The name of the skew is the side the **tail** points to, not the side with the peak. A right-skewed distribution has its peak on the left. This confuses many people, so say “long tail to the right” if it helps.",
       "Left skew is less common, but you will meet it. Another example is the age people die at, in a country where most people live long lives. Most die old, and a few die young, so the long tail points toward low ages: skewed left.",
       {h:"Your turn 1"},
       "Here are three small data sets. For each one, find the mean and the median with a calculator, and look at the values to name the shape. Write down your answers, then compare with the answers on the next card.",
@@ -260,7 +260,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 · Spread ===================== */
   {id:"t3u5-l2", title:"Spread: the range and the standard deviation", minutes:90,
-   hook:{q:"Two classes both have a mean test score of 70. In class A every score is between 68 and 72. In class B the scores go from 40 to 100. You meet one student from each class. Whose score can you guess better?", options:["The student from class A","The student from class B","Both equally well, because the means are the same","Neither, because a mean tells you nothing"], answer:0, reveal:"**The student from class A.** Their score is almost certainly within 2 points of 70. In class B, 70 could be 30 points out. The mean is the same, but the **spread** is very different. This lesson measures spread in two ways: the quick range, and the standard deviation, which most reports use."},
+   hook:{q:"Two classes both have a mean test score of 70. In class A every score is between 68 and 72. In class B the scores go from 40 to 100. You meet one student from each class. Whose score can you guess better?", options:["The student from class A","The student from class B","Both equally well, because the means are the same","Neither, because a mean tells you nothing"], answer:0, reveal:"**The student from class A.** Their score is almost certainly within 2 points of 70. In class B, a guess of 70 could be off by 30 points. The mean is the same, but the **spread** is very different. This lesson measures spread in two ways: the quick range, and the standard deviation, which most reports use."},
    goals:[
      "Calculate the range, and explain why it depends on just two values",
      "Calculate a standard deviation by hand, step by step",
@@ -583,7 +583,7 @@ ICA.addUnit({
        "Work out the IQR (Q3 − Q1) for each method. How big is the difference between the two IQRs?",
        "Pick one of your values and work out its percentile rank with `=COUNTIF(…,\"<=\"&A5)/COUNT(…)`, using the cell that holds it in place of A5. The result is a decimal such as 0.75: multiply by 100 for the percentage, or show the cell as a percent."
      ]}, appNote:"Apple Numbers has QUARTILE (like QUARTILE.INC) but no .EXC version; find the textbook quartiles by hand instead.", write:"Q1, median, Q3 and IQR by each method… One value’s percentile rank…"},
-     {t:"Find a percentile in the wild (optional)", how:["Find a published percentile: a growth chart, a test score report, an income table from a statistics office, or an internet speed test (“faster than 80% of users”).","Write what it means in one plain sentence, including who the comparison group is."], write:"Source… What it means… The comparison group…"}
+     {t:"Find a percentile in real life (optional)", how:["Find a published percentile: a growth chart, a test score report, an income table from a statistics office, or an internet speed test (“faster than 80% of users”).","Write what it means in one plain sentence, including who the comparison group is."], write:"Source… What it means… The comparison group…"}
    ], proof:"Quartiles and the IQR of your own data by two methods, one percentile rank, and (optionally) one real percentile explained in a sentence."},
    read:[
      {book:"ostat", where:"Chapter 2, Section 2.3 “Measures of the Location of the Data”"},
@@ -658,9 +658,9 @@ ICA.addUnit({
       "A boxplot is compact, which makes it excellent for comparing groups side by side (Lesson 9). But it throws information away:",
       {list:[
         "**Shape details.** It can’t show two peaks: a [[bimodal]] data set and a flat one can have the same box.",
-        "**How many values there are.** A boxplot of 6 values looks as solid as one of 6,000. Show the dots too (as in the figure above), or give the number of values."
+        "**How many values there are.** A boxplot of 6 values looks as convincing as one of 6,000. Show the dots too (as in the figure above), or give the number of values."
       ]},
-      "The 1.5 × IQR rule is a screen, not proof. For data from a normal distribution, the fences are about 2.7 SDs from the mean, and about 0.7% of values land beyond them by chance. So a data set of 10,000 normal values will show about 70 “outliers” that are completely ordinary.",
+      "The 1.5 × IQR rule is a first check, not proof. For data from a normal distribution, the fences are about 2.7 SDs from the mean, and about 0.7% of values land beyond them by chance. So a data set of 10,000 normal values will show about 70 “outliers” that are completely ordinary.",
       "You will also meet two styles of boxplot. Some draw the whiskers all the way to the minimum and maximum, with no separate points. Others, like the one in this lesson, stop at the fences. Check which style a chart uses before you read its whiskers as the extremes.",
       {tip:"Recent versions of Excel have a **Box and Whisker** chart (Insert → Insert Statistic Chart). To change its quartile method, right-click the box, choose **Format Data Series**, and look under **Series Options** for **Quartile Calculation**: inclusive or exclusive median. In other apps, draw the boxplot yourself from the five numbers; it is quick on paper."},
       {key:"A boxplot draws the five-number summary and marks values beyond the 1.5 × IQR fences. A point beyond a fence is “worth a look”, not “wrong”. When there are only a few values, show the dots too."}
@@ -957,7 +957,7 @@ ICA.addUnit({
         "**Shape**: A is skewed right by its slow repair; B is roughly symmetric.",
         "**Unusual values**: one repair in A took 21 days. Worth asking why: a missing part, or a fault reported in the wrong district?"
       ]},
-      "Because A has an outlier, medians and IQRs give the fairer picture here (Lesson 7). Comparing SDs (5.1 and 3.8) would suggest A is “more unpredictable”, which is mostly one value talking.",
+      "Because A has an outlier, medians and IQRs give the fairer picture here (Lesson 7). Comparing SDs (5.1 and 3.8) would suggest A is “more unpredictable”, which is mostly the effect of one value.",
       {h:"Your turn 2"},
       "On a new sheet (a spreadsheet app, or the Practice sheet linked below), type `A` in A1 and `B` in B1, and the two districts’ repair times in A2:A13 and B2:B13. (In the Practice sheet, tap **+ Row** once so it reaches row 13.) In D2 type `=MEDIAN(A2:A13)` and in D3 `=STDEV.S(A2:A13)`. In E2 and E3 type the same for column B.",
       {lab:"practice", t:"Your turn 2: medians and SDs of the two districts (practice sheet)"},
@@ -1138,7 +1138,7 @@ ICA.addUnit({
    hook:{q:"Four small data sets each have the same mean of x, the same mean of y, the same SDs, and the same correlation, r = 0.82. Do their scatterplots have to look alike?", options:["Yes: identical summaries mean identical plots","Roughly: they’ll be similar clouds of points","No: they can look completely different","That’s impossible: data sets with the same r must be the same data"], answer:2, reveal:"**No, they can look completely different.** The statistician Francis Anscombe built exactly these four data sets in 1973. One is a loose straight-line cloud, one is a smooth curve, one is a near-perfect line with one stray point, and one is a vertical stack with a single far point. Same numbers, four different stories. This lesson shows what r misses, and why you always plot first."},
    goals:[
      "Show that a strong curve can have r near 0",
-     "Show how one point can make or break r",
+     "Show how one point can completely change r",
      "Explain Anscombe’s quartet, and what r doesn’t tell you",
      "Explain why a correlation, however strong, doesn’t show cause"
    ],
@@ -1152,7 +1152,7 @@ ICA.addUnit({
       {ex:"D2:  0", label:"Expected result", mono:true},
       "Some apps show a tiny number such as 1E-17 instead of 0: a rounding leftover. A plot of these points is a perfect U. So r near 0 means “no straight-line pattern”, not “no relationship”."
     ]},
-    {h:"One point can make or break r", body:[
+    {h:"One point can completely change r", body:[
       "Because r is built from z-scores, which use the mean and the SD, one unusual point can change it a lot.",
       {fig:'<svg viewBox="0 0 340 212"><rect class="d-panel" x="6" y="12" width="156" height="150" stroke-width="1"/><circle class="d-lup" cx="23.7" cy="43.8" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="43.1" cy="102.8" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="62.6" cy="138.2" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="82" cy="150" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="101.4" cy="138.2" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="120.9" cy="102.8" r="4.5" stroke-width="1.5"/><circle class="d-lup" cx="140.3" cy="43.8" r="4.5" stroke-width="1.5"/><text x="84" y="182" text-anchor="middle">Strong curve</text><text class="s" x="84" y="200" text-anchor="middle">r = 0</text><rect class="d-panel" x="176" y="12" width="156" height="150" stroke-width="1"/><circle class="d-rose" cx="194" cy="82.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="214" cy="67.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="234" cy="75" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="254" cy="47.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="274" cy="37.5" r="4.5" stroke-width="1.5"/><circle class="d-rose" cx="294" cy="32.5" r="4.5" stroke-width="1.5"/><circle class="d-gold" cx="314" cy="137.5" r="5.5" stroke-width="2"/><text x="254" y="182" text-anchor="middle">One added point</text><text class="s" x="254" y="200" text-anchor="middle">r: 0.95 → −0.12</text></svg>', alt:"Two small scatterplots. Left: seven points forming a perfect U-shaped curve, labeled strong curve, r = 0. Right: the six practice and score points rising steadily, plus one extra point far to the right and far below the others. It is labeled one added point, r changes from 0.95 to −0.12.", cap:"Two ways r misleads: a strong curve with r = 0, and one point that flips the sign of r."},
       "In the right panel, a seventh learner practiced 7 hours but scored 30. Perhaps they were ill on the test day, or the score was typed wrongly. Adding this one learner changes r from **0.95 to −0.12**. The other six points haven’t changed at all.",
@@ -1616,7 +1616,7 @@ ICA.addUnit({
      {t:"The mean age, about 23, describes a typical attendee well.", why:"When there are two peaks, very few people may be near the mean. It’s better to describe both groups."}
    ]},
    {id:"t3u5-q08", lesson:"t3u5-l6", level:3, q:"In a survey of household sizes, one entry is 47 people; every other entry is between 1 and 9. Lucía checks the original form and finds it is real: a care home was recorded as one household. What should her report do?", options:[
-     {t:"Keep it, describe it separately or say clearly how it was handled, and use summaries that it doesn’t drag", ok:true, why:"The care home is real, so deleting it would hide a true case. It may belong in a separate group. Either way, the report should say what Lucía did, and the median is better for a typical household."},
+     {t:"Keep it, describe it separately or say clearly how it was handled, and use summaries that it doesn’t change much", ok:true, why:"The care home is real, so deleting it would hide a true case. It may belong in a separate group. Either way, the report should say what Lucía did, and the median is better for a typical household."},
      {t:"Delete it without comment, because it would distort the mean", why:"Lucía would be deleting a real value, and her readers wouldn’t know about it."},
      {t:"Replace it with the median household size", why:"47 is the real value. If Lucía invents another one, she only hides the problem."},
      {t:"Keep it and report only the mean household size", why:"The 47 would pull the mean up, so a typical household would look bigger than it is. The median describes it better."}

@@ -495,7 +495,7 @@ ICA.addUnit({
        ]
       },
       "Does that make the German page wrong? No. A rule can stay the same for years. The date only says when somebody last changed the page. An older date means: *confirm this line before you pay for anything.*",
-      "New Zealand gives a good example of the third point. Its rule on remote work covers visitor visas that people **applied for on or after January 27, 2025**. Someone with an earlier visa can’t simply borrow that sentence."
+      "New Zealand gives a good example of the third point. Its rule on remote work covers visitor visas that people **applied for on or after January 27, 2025**. Someone with an earlier visa can’t simply use that rule."
      ]
     },
     {
@@ -564,7 +564,7 @@ ICA.addUnit({
        "label": "A model",
        "mono": true
       },
-      "Did you catch the open question? The notice says *employers*. The online worker has a *client*. It may well be the same thing, but “may well be” isn’t something to fly on. So the online worker asks:",
+      "Did you catch the open question? The notice says *employers*. The online worker has a *client*. It may well be the same thing, but “may well be” isn’t sure enough to book a flight. So the online worker asks:",
       {
        "ex": "Dear Sir or Madam,\n\nYour page “Visitors: what you may do” (updated September 14, 2026) says that visitors may do remote work for employers outside country B. I’m self-employed, and my client is in country A. Does this rule include me? If another permission is needed, which one is it?\n\nThank you.",
        "label": "A short question to the authority"
@@ -894,7 +894,7 @@ ICA.addUnit({
      "No, nowhere: a visitor may never answer a work email"
     ],
     "answer": 1,
-    "reveal": "**It depends on country B.** New Zealand changed its rule: visitor visas that people applied for on or after January 27, 2025 allow remote work for clients or employers abroad. Another country may treat the same laptop in the same café as work that needs its own permission. The coffee tastes the same. The law doesn’t."
+    "reveal": "**It depends on country B.** New Zealand changed its rule: visitor visas that people applied for on or after January 27, 2025 allow remote work for clients or employers abroad. Another country may treat the same laptop in the same café as work that needs its own permission. The coffee tastes the same, but the law is different."
    },
    "learn": [
     {
@@ -944,7 +944,7 @@ ICA.addUnit({
        ]
       },
       "Work permissions come in three common shapes. **Tied**: only for the employer or the job that is named. **Open**: for most employers. **None**: you may stay, but not take a job.",
-      "“Work” can be wider than a payslip. Helping in a friend’s shop, a weekend job, or cooking in exchange for a room can count as work too. New Zealand’s page on remote work, for example, includes free accommodation and food in what it calls gain or reward. So ask before you say yes, even when no money changes hands.",
+      "“Work” can mean more than a paid job. Helping in a friend’s shop, a weekend job, or cooking in exchange for a room can count as work too. New Zealand’s page on remote work, for example, includes free accommodation and food in what it calls gain or reward. So ask before you say yes, even when no money changes hands.",
       {
        "key": "If the permission doesn’t say that you may, don’t guess. Ask."
       }
@@ -953,7 +953,7 @@ ICA.addUnit({
     {
      "h": "The family’s permission is its own permission",
      "body": [
-      "The cook’s partner and child don’t automatically get what the cook gets. A **[[abroad-dependent|dependent]]** is a family member whose permission hangs on somebody else’s. Each person has a card, a date and a list of their own.",
+      "The cook’s partner and child don’t automatically get what the cook gets. A **[[abroad-dependent|dependent]]** is a family member whose permission depends on somebody else’s. Each person has a card, a date and a list of their own.",
       "Two examples, as the official pages stood in December 2026:",
       {
        "table": [
@@ -971,7 +971,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The same family, the same love, two different Mondays. If the plan needs two incomes, this one line can decide whether the plan works.",
+      "It’s the same family, but the two countries have different rules. If the plan needs two incomes, this one line can decide whether the plan works.",
       "Who counts as “family” is a question of its own, and “Going alone, going together, and the people you leave” looks at it. Ask two more things early. What happens to the family’s permission if the couple separates, or if the worker loses the job? And does the child need a separate paper for school?"
      ]
     },
@@ -1001,7 +1001,7 @@ ICA.addUnit({
     {
      "h": "Renewing: early, complete, and in writing",
      "body": [
-      "A **[[abroad-renewal-window|renewal window]]** is the time in which you may ask for more time. It has a first day and a last day. The last day is a cliff edge, so choose your own date well before it.",
+      "A **[[abroad-renewal-window|renewal window]]** is the time in which you may ask for more time. It has a first day and a last day. Missing the last day can be serious, so choose your own date well before it.",
       "Before the window opens, find four answers:",
       {
        "ol": [
@@ -1018,7 +1018,7 @@ ICA.addUnit({
     {
      "h": "When life changes",
      "body": [
-      "Permissions are written for a plan. Life edits plans. These changes often touch a permission:",
+      "Permissions are written for a plan. Life changes plans. These changes often touch a permission:",
       {
        "table": [
         [
@@ -1382,7 +1382,7 @@ ICA.addUnit({
      "That the signature and the seal on it are genuine"
     ],
     "answer": 2,
-    "reveal": "**The signature and the seal are genuine.** That’s all, and it’s a lot. The treaty behind the apostille says that it certifies the signature, the role of the person who signed, and the seal or stamp. It doesn’t check the grades, and it doesn’t open the door to a hospital. For that, the nurse needs recognition, which comes in Unit 3."
+    "reveal": "**The signature and the seal are genuine.** That’s all, and it’s a lot. The treaty behind the apostille says that it certifies the signature, the role of the person who signed, and the seal or stamp. It doesn’t check the grades, and it doesn’t let anyone work in a hospital. For that, the nurse needs recognition, which comes in Unit 3."
    },
    "learn": [
     {
@@ -1428,7 +1428,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "A copy that someone stands behind",
+     "h": "A copy that someone signs for",
      "body": [
       "Anyone can make a copy. A certified copy has a person who looked at both pages and signed for it.",
       "Who may do that depends on the country, and on the office that wants the copy. It may be a notary, for instance, or a public office, so look for the list before you go. As an example, here’s the advice of the United Kingdom’s government website, as it stood in December 2026:",
@@ -1459,7 +1459,7 @@ ICA.addUnit({
         "**Do the names match your passport, letter by letter?**"
        ]
       },
-      "The third one is small and mighty. Suppose a birth certificate says *Aïcha*, the passport says *AICHA*, and the translation says *Aisha*. One person, three spellings, one worried officer. Ask the translator to use the passport spelling and to add a note about the original.",
+      "The third one is small but very important. Suppose a birth certificate says *Aïcha*, the passport says *AICHA*, and the translation says *Aisha*. One person, three spellings, one worried officer. Ask the translator to use the passport spelling and to add a note about the original.",
       "You can use a translation app to understand a document yourself. An office that asks for a certified translation won’t usually accept one from an app. And don’t upload private papers to a free website."
      ]
     },
@@ -1502,7 +1502,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Papers have a season",
+     "h": "Some papers go out of date",
      "body": [
       "A birth certificate from 1994 can be fine. A police certificate from last spring may be too old. The office abroad sets the limit, so look for it.",
       "Chile’s page on extending a temporary residence was very exact in December 2026. The criminal record certificate from the country of origin couldn’t be more than 60 days old. Papers from public offices had 60 days as well, unless the paper itself gives another date. Private papers had 30 days.",
@@ -1840,7 +1840,7 @@ ICA.addUnit({
     "intro": "Make a plan for papers without showing any. You can use the three people from this track, or a friend’s plan. Leave out all numbers and names.",
     "tasks": [
      {
-      "t": "Sort six papers by season",
+      "t": "Sort six papers by how long they last",
       "how": [
        "Choose the nurse, the cook’s family or the online worker.",
        "List six papers this person will probably need.",
@@ -1981,7 +1981,7 @@ ICA.addUnit({
         "**Call or write to the contact in the register,** and ask: “Are you the person who’s writing to me?”"
        ]
       },
-      "Step five catches a clever trick: a true name with a false phone.",
+      "Step five catches a clever trick: a true name with a false phone number.",
       "The nurse tries it. The serious man answers: “Register is only for small agents. I am above.” That’s a short check with a clear result.",
       {
        "tip": "A recruiter finds workers for an employer. That doesn’t make the recruiter an immigration adviser. Who may charge whom for a *job* is a topic of Unit 3."
@@ -2430,7 +2430,7 @@ ICA.addUnit({
      "The child’s passport, valid until January 10, 2028"
     ],
     "answer": 2,
-    "reveal": "**The child’s passport.** Six months after August 25, 2027 is February 25, 2028. The passport ends in January, so it’s about six weeks too short. The marriage certificate looks old, but country B sets no age limit for it. Papers don’t show their problem on the outside. A timeline does."
+    "reveal": "**The child’s passport.** Six months after August 25, 2027 is February 25, 2028. The passport ends in January, so it’s about six weeks too short. The marriage certificate looks old, but country B sets no age limit for it. You can’t see these problems just by looking at the papers. A timeline shows them."
    },
    "learn": [
     {
@@ -2480,7 +2480,7 @@ ICA.addUnit({
        ]
       },
       "Section 5 is the one people forget. The receipt that shows *when* you applied belongs there. So does the answer to your question from the first lesson.",
-      "On the day of travel, the originals go in your hand luggage. A suitcase can take a different holiday from yours."
+      "On the day of travel, the originals go in your hand luggage. A suitcase can end up in a different country from you."
      ]
     },
     {
@@ -2531,9 +2531,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "The digital twin",
+     "h": "The digital copy",
      "body": [
-      "Scan every paper, front and back. Give each file a name that sorts itself: the date, the paper, the person.",
+      "Scan every paper, front and back. Give each file a name that keeps the files in date order: the date, the paper, the person.",
       {
        "ex": "2015-06-13_marriage-certificate_family.pdf\n2027-05-19_police-certificate_cook.pdf\n2027-05-19_police-certificate_partner.pdf\n2027-06-02_application-receipt_family.pdf",
        "label": "File names",
@@ -2567,9 +2567,9 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 408\"><path class=\"d-ink\" d=\"M108 26 V380\" stroke-width=\"2\" fill=\"none\"/><circle class=\"d-gold\" cx=\"108\" cy=\"30\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"35\" text-anchor=\"end\">January</text><text class=\"s\" x=\"126\" y=\"27\">Renew the child’s passport,</text><text class=\"s\" x=\"126\" y=\"44\">order family certificates</text><circle class=\"d-gold\" cx=\"108\" cy=\"80\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"85\" text-anchor=\"end\">March</text><text class=\"s\" x=\"126\" y=\"77\">Choose the translator,</text><text class=\"s\" x=\"126\" y=\"94\">get the signed contract</text><circle class=\"d-lup\" cx=\"108\" cy=\"130\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"135\" text-anchor=\"end\">April 27</text><text class=\"s\" x=\"126\" y=\"135\">The window to apply opens</text><circle class=\"d-rose\" cx=\"108\" cy=\"180\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"185\" text-anchor=\"end\">April 28</text><text class=\"s\" x=\"126\" y=\"177\">Order police certificates</text><text class=\"s\" x=\"126\" y=\"194\">at the latest</text><circle class=\"d-lup\" cx=\"108\" cy=\"230\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"235\" text-anchor=\"end\">May 19</text><text class=\"s\" x=\"126\" y=\"227\">Certificates arrive, then</text><text class=\"s\" x=\"126\" y=\"244\">apostille and translation</text><circle class=\"d-sage\" cx=\"108\" cy=\"280\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"285\" text-anchor=\"end\">June 2</text><text class=\"s\" x=\"126\" y=\"277\">Our own day to apply</text><text class=\"s\" x=\"126\" y=\"294\">4 weeks of spare time</text><circle class=\"d-rose\" cx=\"108\" cy=\"330\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"335\" text-anchor=\"end\">June 30</text><text class=\"s\" x=\"126\" y=\"327\">The last day that can</text><text class=\"s\" x=\"126\" y=\"344\">still work</text><circle class=\"d-sage\" cx=\"108\" cy=\"380\" r=\"8\" stroke-width=\"2\"/><text x=\"92\" y=\"385\" text-anchor=\"end\">August 25</text><text class=\"s\" x=\"126\" y=\"385\">Arrive in country B</text></svg>",
        "alt": "A timeline from top to bottom. January: renew the child’s passport and order family certificates. March: choose the translator and get the signed contract. April 27: the window to apply opens. April 28: order police certificates at the latest. May 19: certificates arrive, then apostille and translation. June 2: the family’s own day to apply, with 4 weeks of spare time. June 30: the last day that can still work. August 25: arrive in country B.",
-       "cap": "The family writes June 2 on the calendar in the kitchen. June 30 is only the edge."
+       "cap": "The family writes June 2 on the calendar in the kitchen. June 30 is the very last possible day."
       },
-      "What if they had ordered the police certificates in January, to be good and early? A certificate from January 25 would be 128 days old on June 2. Too early can also be too late.",
+      "What if they had ordered the police certificates in January, to be good and early? A certificate from January 25 would be 128 days old on June 2. Ordering too early can be as bad as ordering too late.",
       {
        "tip": "Don’t resign from your job, end your rental agreement or buy tickets that can’t be changed before the decision is in the folder. “Up to 8 weeks” is an estimate in most places, not a promise."
       }
@@ -2806,7 +2806,7 @@ ICA.addUnit({
        "why": "With the buffer, you get the day when you really want to apply."
       },
       {
-       "t": "Place the papers that go out of date before that day",
+       "t": "Before that day, place the papers that go out of date",
        "why": "These papers must still be new enough on the day you apply, but they also have to be ready."
       },
       {
@@ -2870,7 +2870,7 @@ ICA.addUnit({
      "after": 6,
      "type": "explain",
      "q": "A friend says: “I’ll just apply two weeks before the flight. My colleague got the visa in ten days!” Use the idea of planning backward in your answer.",
-     "model": "Ten days is great for your colleague, and you might be lucky too. But let’s look at the longest time on the official page. If it says up to eight weeks, two weeks before the flight is a gamble. Start from the flight day and go back eight weeks, then add two or three weeks in case a paper is wrong. That’s your day to apply. Is the ticket changeable? If not, maybe wait with it until the decision is here.",
+     "model": "Ten days is great for your colleague, and you might be lucky too. But let’s look at the longest time on the official page. If it says up to eight weeks, two weeks before the flight is a gamble. Start from the flight day and go back eight weeks, then add two or three weeks in case a paper is wrong. That’s your day to apply. Is the ticket changeable? If not, maybe wait to buy it until the decision is here.",
      "points": [
       "Accepts the colleague’s experience without relying on it",
       "Uses the longest official time",

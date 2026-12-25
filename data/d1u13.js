@@ -125,7 +125,7 @@ ICA.addUnit({
         "**How long:** the time from this keyframe to the next.",
         "**Why:** which of the five jobs the movement does. If you can’t name one, cut the movement."
       ]},
-      {tip:"Sketch storyboards small and fast, like the [[thumbnail-sketch|thumbnail sketches]] from Unit 1. Six rough boxes beat one polished frame."}
+      {tip:"Sketch storyboards small and fast, like the [[thumbnail-sketch|thumbnail sketches]] from Unit 1. Six rough boxes are better than one polished frame."}
     ]},
     {h:"Keyframes in the lab", body:[
       {h:"Your turn 3"},
@@ -407,7 +407,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Timeline: name 0–200 ms, details 100–300 ms, booking lines 200–400 ms. The bars overlap: each block starts before the one above it has finished.\nKey 1 · 0 ms: the three blocks at 0%.\nKey 2 · 200 ms: name 100%, details 50%, booking lines 0%.\nKey 3 · 400 ms: all three at 100%. Name and booking lines #222222 (15.91 : 1), details #595959 (7.00 : 1).\nThe whole stagger takes 400 ms, inside lesson 2’s 100–500 ms.", label:"Model answer to Your turn 2"},
-      "Key 2 is where the principle shows. Three things are at three different stages at the same moment, so the eye follows them in reading order. If all three faded in together, the screen would flash on as one block."
+      "Key 2 is where the principle shows. Three things are at three different stages at the same moment, so the eye follows them in reading order. If all three faded in together, the screen would change all at once, as one block."
     ]},
     {h:"Spot the principles", body:[
       {h:"Your turn 3"},
@@ -1006,7 +1006,7 @@ ICA.addUnit({
       "Both are tiny posters. They need one focal point, a few big words at most, and strong contrast, because they are seen small and fast."
     ]},
     {h:"Design for the smallest size", body:[
-      "In a list on a phone, a thumbnail may be only a few centimeters wide. Details that look rich on a big screen turn into noise.",
+      "In a list on a phone, a thumbnail may be only a few centimeters wide. Details that look rich on a big screen become a messy blur.",
       {fig:'<svg viewBox="0 0 340 190"><rect class="d-panel" x="10" y="10" width="208" height="117" rx="4" stroke-width="1.5"/><circle class="d-rose" cx="70" cy="68" r="34" stroke-width="1.5"/><rect class="d-sage" x="120" y="36" width="80" height="14" stroke-width="0"/><text x="160" y="47" text-anchor="middle" class="s">Fix a wobbly</text><rect class="d-sage" x="120" y="54" width="80" height="14" stroke-width="0"/><text x="160" y="65" text-anchor="middle" class="s">chair in 5 min</text><text x="114" y="150" text-anchor="middle" class="s">How it looks on your computer</text><rect class="d-panel" x="250" y="40" width="72" height="40" rx="2" stroke-width="1.5"/><circle class="d-rose" cx="270" cy="60" r="12" stroke-width="1"/><rect class="d-sage" x="286" y="52" width="30" height="5" stroke-width="0"/><rect class="d-sage" x="286" y="60" width="30" height="5" stroke-width="0"/><text x="286" y="104" text-anchor="middle" class="s">In a phone list</text><text x="170" y="180" text-anchor="middle" class="s">The words become two thin bars. Only shapes survive.</text></svg>', alt:"Left: a large thumbnail with a round subject and two lines of text, Fix a wobbly chair in 5 min, labeled how it looks on your computer. Right: the same thumbnail very small, labeled in a phone list; the words are now just two thin bars.", cap:"At list size, small words become lines. Design so the shapes alone still say something."},
       "The best way to check is a **[[shrink-test|shrink test]]**: look at your design at the size people will see it. Zoom out until it is about as wide as your thumb, or step back from the screen. Ask: what is it about? Can I read the words?",
       {list:[
@@ -1042,7 +1042,7 @@ ICA.addUnit({
       {ex:"Suppose a phone list shows your 1920 px wide thumbnail at 160 px wide.\n1920 ÷ 160 = 12, so everything looks 12 times smaller.\nA heading of 150 px looks about 150 ÷ 12 ≈ 12.5 px tall: the size of small body text.\nA heading of 240 px looks about 20 px tall, which reads easily.", label:"Example: how big the words really look"}
     ]},
     {h:"Honest thumbnails", body:[
-      "Thumbnails decide whether people click, so they invite tricks. A thumbnail that promises more than the content gives is **[[clickbait]]**. It may win one click, then lose people’s trust.",
+      "Thumbnails decide whether people click, so it’s tempting to use tricks. A thumbnail that promises more than the content gives is **[[clickbait]]**. It may win one click, then lose people’s trust.",
       {list:[
         "**Show what is really in it.** If the video shows a chair repair, show that chair, not a dramatic scene that never happens.",
         "**No fake interface.** Fake play buttons, fake notification dots or fake “LIVE” badges are deceptive patterns ({{deceptive-design|deceptive design}}, Unit 12).",
@@ -1070,7 +1070,7 @@ ICA.addUnit({
         "**Change:** the picture and the words, which carry each episode’s own content.",
         "**Leave room** for longer and shorter titles, the way a template plans for its longest headline."
       ]},
-      {fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="20" width="100" height="56" stroke-width="1.5"/><rect class="d-inkf" x="10" y="20" width="44" height="56"/><circle class="d-rose" cx="84" cy="48" r="18" stroke-width="1"/><rect class="d-panel" x="16" y="38" width="32" height="6" stroke-width="0"/><rect class="d-panel" x="16" y="50" width="26" height="6" stroke-width="0"/><rect class="d-panel" x="120" y="20" width="100" height="56" stroke-width="1.5"/><rect class="d-inkf" x="120" y="20" width="44" height="56"/><rect class="d-sage" x="174" y="30" width="38" height="38" stroke-width="1"/><rect class="d-panel" x="126" y="38" width="30" height="6" stroke-width="0"/><rect class="d-panel" x="126" y="50" width="22" height="6" stroke-width="0"/><rect class="d-panel" x="230" y="20" width="100" height="56" stroke-width="1.5"/><rect class="d-inkf" x="230" y="20" width="44" height="56"/><path class="d-gold" d="M290 70 L304 30 L318 70 Z" stroke-width="1"/><rect class="d-panel" x="236" y="38" width="32" height="6" stroke-width="0"/><rect class="d-panel" x="236" y="50" width="28" height="6" stroke-width="0"/><text x="170" y="104" text-anchor="middle" class="s">Same panel, type and place; a new picture each time.</text></svg>', alt:"Three thumbnails in a row. Each has a dark panel on the left with two light lines of text in the same place, and a different picture on the right: a circle, a square and a triangle.", cap:"A series keeps the frame and changes the content."}
+      {fig:'<svg viewBox="0 0 340 120"><rect class="d-panel" x="10" y="20" width="100" height="56" stroke-width="1.5"/><rect class="d-inkf" x="10" y="20" width="44" height="56"/><circle class="d-rose" cx="84" cy="48" r="18" stroke-width="1"/><rect class="d-panel" x="16" y="38" width="32" height="6" stroke-width="0"/><rect class="d-panel" x="16" y="50" width="26" height="6" stroke-width="0"/><rect class="d-panel" x="120" y="20" width="100" height="56" stroke-width="1.5"/><rect class="d-inkf" x="120" y="20" width="44" height="56"/><rect class="d-sage" x="174" y="30" width="38" height="38" stroke-width="1"/><rect class="d-panel" x="126" y="38" width="30" height="6" stroke-width="0"/><rect class="d-panel" x="126" y="50" width="22" height="6" stroke-width="0"/><rect class="d-panel" x="230" y="20" width="100" height="56" stroke-width="1.5"/><rect class="d-inkf" x="230" y="20" width="44" height="56"/><path class="d-gold" d="M290 70 L304 30 L318 70 Z" stroke-width="1"/><rect class="d-panel" x="236" y="38" width="32" height="6" stroke-width="0"/><rect class="d-panel" x="236" y="50" width="28" height="6" stroke-width="0"/><text x="170" y="104" text-anchor="middle" class="s">Same panel, type and place; a new picture each time.</text></svg>', alt:"Three thumbnails in a row. Each has a dark panel on the left with two light lines of text in the same place, and a different picture on the right: a circle, a square and a triangle.", cap:"A series keeps the layout and changes the content."}
     ]},
     {h:"Sketch a series", body:[
       {h:"Your turn 3"},
@@ -1498,7 +1498,7 @@ ICA.addUnit({
    learn:[
     {h:"Everything from this unit", body:[
       {lead:"Here are the main checks from this unit on one page."},
-      {table:[["Lesson","Check"],["1 Why motion","Every movement has a job; plan it as keyframes"],["2 Timing and easing","Interface moves 100–500 ms; ease-out to enter, ease-in to leave"],["3 Principles of animation","Stage one thing at a time; a short stagger"],["4 Kinetic type","One idea per beat; move, then hold; every word on screen ÷ 3, plus 1 second"],["5 Slides","A claim headline and visual evidence; one grid; reveal as you speak"],["6 Social formats","Choose the shape; key words out of the covered areas; adapt, don’t stretch"],["7 Thumbnails","Reads at list size; honest; a series shares a frame"],["8 Short video","Mixed shot sizes; captions in a box, above the bottom band"],["9 Accessibility","No flashing; reduced-motion version; a still version with the whole message"]]},
+      {table:[["Lesson","Check"],["1 Why motion","Every movement has a job; plan it as keyframes"],["2 Timing and easing","Interface moves 100–500 ms; ease-out to enter, ease-in to leave"],["3 Principles of animation","Stage one thing at a time; a short stagger"],["4 Kinetic type","One idea per beat; move, then hold; every word on screen ÷ 3, plus 1 second"],["5 Slides","A claim headline and visual evidence; one grid; reveal as you speak"],["6 Social formats","Choose the shape; key words out of the covered areas; adapt, don’t stretch"],["7 Thumbnails","Reads at list size; honest; a series shares a layout"],["8 Short video","Mixed shot sizes; captions in a box, above the bottom band"],["9 Accessibility","No flashing; reduced-motion version; a still version with the whole message"]]},
       "You don’t need every check for one announcement. Lessons 1, 2, 4, 6 and 9 matter most here."
     ]},
     {h:"Plan the announcement", body:[
@@ -1901,7 +1901,7 @@ ICA.addUnit({
      builder:[
       "Check each platform’s current shape. YouTube’s help page (checked December 2026) asks for 16:9 thumbnails for ordinary videos and 9:16 for Shorts, as JPG or PNG; podcast covers are usually square. Many video sites show the length in a bottom corner, so keep that corner clear.",
       "Thumbnails that promise more than the content gives are clickbait; fake play buttons and badges are deceptive patterns. Faces need the person’s consent.",
-      "A series keeps the frame the same (word position, typeface, colors, a small symbol) and changes the picture and words for each episode."
+      "A series keeps the layout the same (word position, typeface, colors, a small symbol) and changes the picture and words for each episode."
      ],
      pro:[
       "Value contrast and silhouette survive reduction better than color or detail, so test thumbnails in grayscale and at list size. Plan the text area for the longest likely title, as with any template. Keep a short honest hook in the thumbnail and let the title beside it carry the details."

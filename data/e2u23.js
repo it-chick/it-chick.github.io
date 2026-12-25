@@ -225,7 +225,7 @@ ICA.addUnit({
     ]},
     {h:"Who pays, and how much", body:[
       "**Model answer to Your turn 3.** The founders gave the five great powers of 1945 a veto because they would only join if the UN could not act against them. Defenders say the veto keeps the strongest states inside the system and stops the Council from ordering action a great power would fight. Critics say it lets a permanent member block action on crises that involve it or its allies. They also say the permanent seats reflect 1945, not today. Since 2022 the General Assembly meets to debate every veto.",
-      "The UN has several pots of money. The **regular budget** pays for the Secretariat and core work. Each member pays a share set by the General Assembly every three years, called the **scale of assessments**. It is based mainly on each country’s share of world income, with adjustments for poorer countries.",
+      "The UN’s money is divided into several parts. The **regular budget** pays for the Secretariat and core work. Each member pays a share set by the General Assembly every three years, called the **scale of assessments**. It is based mainly on each country’s share of world income, with adjustments for poorer countries.",
       {table:[
         ["Rule in the 2025–2027 scale","Share of the regular budget"],
         ["Highest share allowed (the ceiling), paid by the United States","22%"],
@@ -360,14 +360,14 @@ ICA.addUnit({
     ]},
     {h:"Why climb past step 1?", body:[
       "In a [[free-trade-area|free trade area]], each member keeps its own tariff on goods from outside. So an importer can bring goods in through the member with the lowest outside tariff, then move them on to the others tax-free. Members stop this with **[[rules-of-origin|rules of origin]]**: rules that decide where a product was really made, so only goods made inside the area travel tax-free.",
-      "A [[customs-union|customs union]] solves the problem another way. Members agree on one common tariff on goods from outside, so every door costs the same. But then they must negotiate trade deals with outsiders together. A [[common-market|common market]] adds free movement of services, money and people. A [[monetary-union|monetary union]] adds a shared currency.",
+      "A [[customs-union|customs union]] solves the problem another way. Members agree on one common tariff on goods from outside, so it costs the same to bring goods in through any member. But then they must negotiate trade deals with outsiders together. A [[common-market|common market]] adds free movement of services, money and people. A [[monetary-union|monetary union]] adds a shared currency.",
       {tip:"The steps describe economics, not success. A free trade area that works well is not a “failed” common market. Members choose the depth they want."},
       {h:"Your turn 3"},
       "Practice figures. Countries P and Q have a free trade area but no rules of origin. P charges a 4% tariff on car parts from outside; Q charges 12%. An importer wants to sell US$10,000 of foreign car parts in Q. How much tariff does it save by bringing them in through P? Use a calculator, or the practice sheet. On the sheet, tap **Clear the sheet** first, then tap it again to confirm. In A1 type `=10000*12/100` and tap **Enter**. In A2 type `=10000*4/100`. In A3 type `=A1-A2`. Always start with `=`. Tap **Back to the lesson** to return. The answer is at the start of the next part.",
-      {lab:"practice", t:"Your turn 3: the cheapest door (practice sheet)"}
+      {lab:"practice", t:"Your turn 3: the cheapest way in (practice sheet)"}
     ]},
     {h:"The European Union: pooling sovereignty", body:[
-      "**Answer to Your turn 3.** A1 shows **1200** (the tariff through Q), A2 shows **400** (through P), and A3 shows **800**. The importer saves **US$800** by using P’s door. That lost tax is why free trade areas need rules of origin, and why some members move up to a customs union.",
+      "**Answer to Your turn 3.** A1 shows **1200** (the tariff through Q), A2 shows **400** (through P), and A3 shows **800**. The importer saves **US$800** by bringing the goods in through P. That lost tax is why free trade areas need rules of origin, and why some members move up to a customs union.",
       "Europe’s project began with coal and steel, the raw materials of war. On May 9, 1950, the French foreign minister Robert Schuman proposed putting French and German coal and steel under a shared authority. The aim was to make war between them “materially impossible”. In 1951 six states (Belgium, France, West Germany, Italy, Luxembourg and the Netherlands) created the European Coal and Steel Community.",
       {list:[
         "**1957**: the Treaties of Rome create the European Economic Community.",
@@ -453,7 +453,7 @@ ICA.addUnit({
      "Describe how the AU, ASEAN, Mercosur and the Pacific Islands Forum began, what they aim for and how they decide",
      "Read a short table comparing regional organizations",
      "Explain why regional organizations differ, using history, power, economics and ideas",
-     "Avoid judging every region by the EU’s yardstick"
+     "Avoid judging every region by the EU’s standard"
    ],
    learn:[
     {h:"The African Union: from non-interference to non-indifference", body:[
@@ -514,7 +514,7 @@ ICA.addUnit({
       {table:[
         ["Factor","What it suggests"],
         ["History","States that won freedom from colonial rule more recently tend to guard sovereignty closely (the OAU, ASEAN). Western Europe’s states pooled sovereignty after two terrible wars among themselves."],
-        ["Power","A {{realism|realist}} notes that the US backed European unity during the Cold War. A regional leader also shapes each body, such as France and Germany together, Brazil, Indonesia or Australia."],
+        ["Power","A {{realism|realist}} notes that the US backed European unity during the Cold War. Each body is also shaped by leading countries, such as France and Germany together, Brazil, Indonesia or Australia."],
         ["Economics","A {{liberalism-ir|liberal}} notes that where neighbors already trade a lot with each other, deeper rules pay off more."],
         ["Ideas and identity","A {{constructivism|constructivist}} notes that shared habits and ideas, such as consensus or “ever closer union”, become part of how members see themselves."]
       ]}
@@ -533,7 +533,7 @@ ICA.addUnit({
     {h:"Common misconceptions", body:[
       "**Model answer to Your turn 3.** History matters: Europe in 1950 had just come through two world wars, so its founders tied together the coal and steel used for war. Most Pacific Forum members are small island states spread across a huge ocean. For them, rising seas and stronger storms are the biggest danger, which the 2018 Boe Declaration says. Ideas matter too: Pacific leaders speak of a shared “Blue Pacific” identity built around the ocean. Each region put first the threat its members felt most.",
       {list:[
-        "“**Every region is trying to become the EU.**” Many members deliberately prefer looser designs. Judging other regions by the EU’s yardstick is a form of [[eurocentrism|Eurocentrism]] that {{global-ir|Global IR}} scholars criticize.",
+        "“**Every region is trying to become the EU.**” Many members deliberately prefer looser designs. Judging other regions by the EU’s standard is a form of [[eurocentrism|Eurocentrism]] that {{global-ir|Global IR}} scholars criticize.",
         "“**Regional bodies never deal with members’ internal politics.**” The AU suspends governments after coups, and Mercosur has a democracy clause.",
         "“**Small members have no influence.**” Pacific states, working together, got the General Assembly to ask the ICJ for its climate opinion."
       ]},
@@ -774,11 +774,11 @@ ICA.addUnit({
         ["Critical and postcolonial views","Much international law was made when most of the world was colonized, and it is enforced selectively. Scholars of **Third World Approaches to International Law** (TWAIL), such as Antony Anghie, trace these roots. They also show how newer states used law to win independence and rights."]
       ]},
       {h:"Your turn 2"},
-      "Read two practice quotes. In your notes, write which lens each one uses, and one piece of evidence that each speaker could point to. You can use the speaker’s own example, or the hook at the start of this lesson. The next part tells the full story of the 1986 case. The answers are at the start of the next part.",
+      "Read two practice quotes. In your notes, write which lens each one uses, and one piece of evidence that each speaker could point to. You can use the speaker’s own example, or the quotation at the start of this lesson. The next part tells the full story of the 1986 case. The answers are at the start of the next part.",
       {ex:"Speaker 1: “The ICJ ruled against a superpower in 1986, and the superpower ignored the ruling. Law bends to power.”\nSpeaker 2: “Even governments that break the rules deny they are breaking them. They argue in legal terms because they want to be seen as lawful.”", label:"Your turn 2: two views"}
     ]},
     {h:"Two courts in The Hague", body:[
-      "**Answers to Your turn 2.** Speaker 1: **realism**; evidence: the Nicaragua case below, where the United States did not comply. Speaker 2: **constructivism**; evidence: Henkin’s point that states argue in the law’s terms, or states that deny breaking rules rather than reject the rules.",
+      "**Answers to Your turn 2.** Speaker 1: **realism**; evidence: the Nicaragua case below, where the United States did not comply. Speaker 2: **constructivism**; evidence: the fact that states argue in the law’s terms, or states that deny breaking rules rather than reject the rules.",
       "The two best-known international courts are often confused, partly because both are in The Hague. The main question is **who is on trial**.",
       {fig:'<svg viewBox="0 0 340 340"><rect class="d-lup" x="8" y="8" width="158" height="322" rx="10" stroke-width="2"/><rect class="d-rose" x="174" y="8" width="158" height="322" rx="10" stroke-width="2"/><text x="87" y="34" text-anchor="middle">ICJ</text><text class="s" x="87" y="52" text-anchor="middle">Court of Justice</text><text x="253" y="34" text-anchor="middle">ICC</text><text class="s" x="253" y="52" text-anchor="middle">Criminal Court</text><g class="s"><text x="20" y="84">Judges: states</text><text x="20" y="102">State v. state</text><text x="20" y="134">Part of the UN</text><text x="20" y="152">(set up 1945)</text><text x="20" y="184">Needs both states’</text><text x="20" y="202">consent</text><text x="20" y="234">No prisons:</text><text x="20" y="252">rulings, not</text><text x="20" y="270">sentences</text><text x="20" y="302">Also: advisory</text><text x="20" y="320">opinions</text><text x="186" y="84">Judges: people</text><text x="186" y="102">Prosecutor v. person</text><text x="186" y="134">Independent of the</text><text x="186" y="152">UN (Rome Statute)</text><text x="186" y="184">Four gravest crimes</text><text x="186" y="202">(such as genocide)</text><text x="186" y="234">Can imprison, but</text><text x="186" y="252">relies on states</text><text x="186" y="270">to make arrests</text><text x="186" y="302">Last resort after</text><text x="186" y="320">national courts</text></g></svg>', alt:"Two columns. ICJ: judges states, state against state. Part of the UN since 1945. Needs both states’ consent. Gives rulings, not sentences. Also gives advisory opinions. ICC: judges individuals, with a prosecutor against a person. Independent of the UN under the Rome Statute. Covers the four gravest crimes. Can imprison but relies on states to arrest. Acts only as a last resort after national courts.", cap:"Same city, different jobs: the ICJ settles disputes between states; the ICC tries individuals."},
       {h:"The International Court of Justice (ICJ)"},
@@ -1029,7 +1029,7 @@ ICA.addUnit({
    learn:[
     {h:"When the state is the threat", body:[
       {lead:"Human rights treaties assume a government that is willing to protect its people. What if the government itself is the threat, or cannot stop the killing?"},
-      "In **Rwanda**, over about 100 days from April 1994, hundreds of thousands of people were murdered. Most of them were Tutsi. Moderate Hutu and others who opposed the killing were also murdered. The UN now calls it the 1994 genocide against the Tutsi in Rwanda. As the hook showed, the Security Council cut its small peacekeeping force instead of reinforcing it.",
+      "In **Rwanda**, over about 100 days from April 1994, hundreds of thousands of people were murdered. Most of them were Tutsi. Moderate Hutu and others who opposed the killing were also murdered. The UN now calls it the 1994 genocide against the Tutsi in Rwanda. As the opening question showed, the Security Council cut its small peacekeeping force instead of reinforcing it.",
       "In **Srebrenica**, in Bosnia and Herzegovina, in July 1995, more than 8,000 Bosniak men and boys were killed. Bosnian Serb forces had overrun a town that the UN had declared a “safe area”. International courts later ruled that this was [[genocide]].",
       "Both cases showed the same problem. The UN and its members had information and some presence, but they did not act in time."
     ]},
@@ -1184,7 +1184,7 @@ ICA.addUnit({
         ["**Infant industries** need time to grow before they face world competition (Alexander Hamilton, 1791; Friedrich List, 1841)","Consumers, and firms that use imports, pay higher prices"],
         ["Some industries matter for national security","Other countries retaliate, so exporters lose markets"],
         ["Protects jobs and communities from sudden shocks","Protected firms may stay inefficient"],
-        ["A bargaining chip in negotiations","Can spiral into trade wars that hurt everyone"]
+        ["Can be used to get a better deal in negotiations","Can spiral into trade wars that hurt everyone"]
       ]},
       "The classic warning is the 1930s. The United States raised many tariffs in the Smoot–Hawley Act of 1930. Other countries retaliated, and world trade fell steeply during the Great Depression. Economists still debate how much the tariffs deepened the Depression. But the episode shaped the drive after 1945 to cut trade barriers through shared rules.",
       {h:"Your turn 2"},
@@ -1556,7 +1556,7 @@ ICA.addUnit({
       "Whether aid works is debated:",
       {list:[
         "Some economists argue for **more and better-targeted aid**. They point to strong results from specific programs, such as vaccines or bed nets that prevent malaria.",
-        "Others, including critics from countries that receive aid, argue that aid can **weaken accountability**: governments may answer to donors instead of their own citizens. It can also crowd out local businesses and initiative.",
+        "Others, including critics from countries that receive aid, argue that aid can **weaken accountability**: governments may answer to donors instead of their own citizens. It can also push aside local businesses and initiative.",
         "Most agree that **quality matters as much as quantity**, and that results depend on the place, the sector and how aid is delivered."
       ]},
       "Aid is only one source of money for development. Governments’ own tax revenues are usually the largest. Money sent home by migrant workers, called [[remittances]], is now larger than official aid for many low- and middle-income countries. Lending by China and other countries outside the DAC, and cooperation among developing countries (“South–South cooperation”), have also grown.",
@@ -1790,7 +1790,7 @@ ICA.addUnit({
      pro:[
       "Theories of integration: **neofunctionalism** (Ernst Haas, *The Uniting of Europe*, 1958) emphasizes spillover from one sector to another and the role of supranational actors; **intergovernmentalism** holds that governments remain in control and pool sovereignty only where it serves national interests. Constructivist accounts, such as Amitav Acharya’s work on ASEAN, stress shared norms and identity in building regional communities without strong institutions.",
       "Why designs differ: recent experience of colonial rule makes many governments protective of sovereignty; the distribution of power within a region shapes who leads; deep existing trade makes binding rules more valuable; and norms such as consensus or “ever closer union” become part of members’ identities.",
-      "Membership and rules change. Timor-Leste joined ASEAN in October 2025, Bolivia became a full Mercosur member in 2024, the United Kingdom left the EU in 2020, and Mali, Burkina Faso and Niger left ECOWAS in January 2025. Democracy clauses (Mercosur’s, the AU’s rules on unconstitutional changes of government) show regional bodies taking positions on members’ internal politics. A common analytical error is to treat the EU as the yardstick for all regionalism; Global IR scholars argue that each region should be studied on its own terms.",
+      "Membership and rules change. Timor-Leste joined ASEAN in October 2025, Bolivia became a full Mercosur member in 2024, the United Kingdom left the EU in 2020, and Mali, Burkina Faso and Niger left ECOWAS in January 2025. Democracy clauses (Mercosur’s, the AU’s rules on unconstitutional changes of government) show regional bodies taking positions on members’ internal politics. A common analytical error is to treat the EU as the standard for all regionalism; Global IR scholars argue that each region should be studied on its own terms.",
       "Overlapping memberships complicate the picture: many African states belong to several regional economic communities at once, each with its own trade rules. This is an example of what the economist Jagdish Bhagwati called the “spaghetti bowl” of overlapping trade agreements."
      ]
     },
@@ -1949,7 +1949,7 @@ ICA.addUnit({
       "Three questions organize much of the field. **Trade**: who gains from opening markets and who should be protected (see {{global-trade}}). **Money and finance**: how exchange rates, capital flows and debt crises are managed, and by whom (see {{bretton-woods-institutions}}). **Development**: why income and wellbeing differ so much between countries, and what policies or rules could change that (see {{development-ir}}). [[multinational-corporation|Multinational corporations]], central banks, credit-rating agencies and investors are major actors in all three. Most real governments mix the three views, for example combining open trade in some sectors with protection or industrial policy in others. A useful habit is to ask, for any economic news story, which view the writer assumes."
      ],
      pro:[
-      "The terms are slippery. In IR, “neoliberal” usually means [[neoliberal-institutionalism|neoliberal institutionalism]] (Keohane and others), a theory about cooperation; in economics and public debate, “neoliberalism” usually means market-oriented policies such as privatization and deregulation. Similarly, “structuralism” covers several related traditions, from Latin American structuralist economics to Marxist and world-systems analysis.",
+      "These terms can be confusing. In IR, “neoliberal” usually means [[neoliberal-institutionalism|neoliberal institutionalism]] (Keohane and others), a theory about cooperation; in economics and public debate, “neoliberalism” usually means market-oriented policies such as privatization and deregulation. Similarly, “structuralism” covers several related traditions, from Latin American structuralist economics to Marxist and world-systems analysis.",
       "Modern IPE also studies hegemonic stability (the idea that an open world economy needs a leading power to underpin it), the politics of global finance and currencies, the developmental state (Chalmers Johnson’s 1982 study of Japan and later work on the Republic of Korea), global value chains, and the power of multinational corporations. Feminist IPE examines unpaid and care work and the gendered effects of trade and austerity.",
       "Ha-Joon Chang’s *Kicking Away the Ladder* (2002) argues that today’s rich countries used protection while industrializing and now urge others not to; liberal economists reply that many protected industries failed and that export-oriented openness worked better in East Asia. The evidence is debated, and many economists now take a middle position that context and policy design matter.",
       "Since the 2008 global financial crisis and the trade tensions of the late 2010s and 2020s, debates over industrial policy, supply-chain security and economic sanctions have revived arguments that sound mercantilist, even in countries long associated with economic liberalism."
@@ -2012,7 +2012,7 @@ ICA.addUnit({
       "Much of today’s trade runs through **global value chains**: a product is designed in one country, its parts are made in several others and it is assembled somewhere else, so one phone crosses many borders. That is why tariffs on parts can raise costs for a country’s own manufacturers. Services (tourism, transport, finance, software) and digital trade are a growing share. Alongside the WTO, hundreds of regional and bilateral agreements set trade rules, some reaching far beyond tariffs into investment, labor and environmental standards."
      ],
      pro:[
-      "The Doha Development Round (2001) stalled, largely over agriculture, and the WTO’s negotiating function has since produced narrower deals. Since December 2019 the Appellate Body has been unable to hear appeals because appointments have been blocked, so a panel ruling can be appealed “into the void”; some members use the Multi-Party Interim Appeal Arbitration Arrangement (MPIA) instead.",
+      "The Doha Development Round (2001) stalled, largely over agriculture, and the WTO’s negotiating function has since produced narrower deals. Since December 2019 the Appellate Body has been unable to hear appeals because appointments have been blocked, so a panel ruling can be appealed “into the void”, where it is never decided; some members use the Multi-Party Interim Appeal Arbitration Arrangement (MPIA) instead.",
       "Distribution matters: the Stolper–Samuelson theorem predicts that trade raises returns to a country’s abundant factor and lowers them for its scarce factor, and research on import competition has found concentrated local job losses in affected regions. Economists debate how large and lasting such effects are and what policies (retraining, regional support, social insurance) best address them.",
       "Tariff incidence depends on market conditions; studies of the 2018–2019 US–China tariff rounds found that most of the cost was passed through to buyers in the importing country. Intellectual-property rules (the TRIPS agreement) remain contested; the 2001 Doha Declaration affirmed that they should not prevent members from protecting public health.",
       "Joining the WTO means negotiating accession terms with existing members, which can take many years; Comoros and Timor-Leste joined in 2024. Developing countries receive “special and differential treatment”, such as longer transition periods, although members largely designate themselves as developing, which is itself disputed."
@@ -2211,7 +2211,7 @@ ICA.addUnit({
      {t:"Supranationalism: institutions stand above the states", why:"Supranationalism describes how an organization is designed. It isn’t a theory of why integration happened."}
    ]},
    {id:"e2u23-q15", lesson:"e2u23-l7", level:3, q:"Priya writes: “ASEAN is a failure because it still has no parliament or court like the EU.” What is the strongest criticism of her argument?", options:[
-     {t:"It judges ASEAN by an EU yardstick it never chose", ok:true, why:"ASEAN’s members deliberately chose a consensus design for their own reasons, so it’s fairer to judge ASEAN by its own aims. Treating the EU as the model is a Eurocentric assumption."},
+     {t:"It judges ASEAN by an EU standard it never chose", ok:true, why:"ASEAN’s members deliberately chose a consensus design for their own reasons, so it’s fairer to judge ASEAN by its own aims. Treating the EU as the model is a Eurocentric assumption."},
      {t:"ASEAN does have a directly elected parliament", why:"ASEAN doesn’t have one, so Priya’s facts are fine. The problem is the yardstick she uses."},
      {t:"The EU has no court either", why:"The EU does have a court. It’s called the Court of Justice of the EU."},
      {t:"ASEAN’s secretariat already makes binding laws for members", why:"ASEAN’s secretariat organizes meetings and doesn’t make binding laws. The problem with Priya’s argument is the yardstick she uses."}

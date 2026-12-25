@@ -53,14 +53,14 @@ ICA.addUnit({
         "**Subordinate clause last:** usually no comma. *We stayed in because it rained.* A comma is fine before a clear contrast clause: *We went out, although it rained.*",
         "**Two verbs sharing one subject:** no comma. *We stayed in and watched a movie.* There is only one clause here, so there is nothing to separate."
       ]},
-      "The last rule catches many writers. *We stayed in, and watched a movie* puts a comma in the wrong place, because the second part has no subject of its own."
+      "Many writers make mistakes with the last rule. *We stayed in, and watched a movie* puts a comma in the wrong place, because the second part has no subject of its own."
     ]},
     {h:"Comma splices and run-ons", body:[
       "A **[[hew-comma-splice|comma splice]]** joins two independent clauses with only a comma. *It was late, we went home.* A **[[hew-run-on|run-on sentence]]** (also called a fused sentence) joins them with nothing at all. *It was late we went home.*",
       "The word *run-on* has two uses. Many teachers use it for any very long sentence. The strict meaning, used here, is two clauses fused with no punctuation or conjunction.",
       "Why do these count as errors? A comma is a weak mark. It tells the reader to pause, but it does not tell them that one clause has ended. A reader needs a stronger signal. Five fixes work.",
       {table:[["Fix","Example"],["Use a period","*It was late. We went home.*"],["Use a semicolon","*It was late; we went home.*"],["Add a coordinator after the comma","*It was late, so we went home.*"],["Make one clause subordinate","*Because it was late, we went home.*"],["Use a colon (the second clause explains the first)","*We went home: it was late.*"]]},
-      "Choose by meaning. If the clauses are closely linked, the semicolon is neat. If you want to show a reason or result, add a word that says it. If the ideas are not closely linked, use a period.",
+      "Choose by meaning. If the clauses are closely linked, a semicolon works well. If you want to show a reason or result, add a word that says it. If the ideas are not closely linked, use a period.",
       {h:"This is a written-style rule"},
       "Comma splices are not “wrong English.” People speak in clauses with no commas, and no one can hear a splice. Published writers also use them on purpose. A series of very short parallel clauses (*I came, I saw, I conquered*) is an accepted style. Formal academic and business writing treats the splice as an error, and many readers notice it. So ask a different question: *does this reader expect it?* Toby, who taught English in the Japanese countryside for two years, told his students the same: the sentence is fine when you say it, and in an essay it needs one more mark.",
       {h:"Fragments, and doubled connectors"},
@@ -420,7 +420,7 @@ ICA.addUnit({
     {h:"End focus and end weight", body:[
       "**End focus** is the tendency to put the most important new information at the **end** of a clause. In speech, the main stress usually falls on the last important word (Unit 3 called this sentence stress). *She bought a CAR.* The listener hears the car as the news.",
       "A speaker can move the stress to show a contrast, as in *SHE bought a car (not him).* But the default is the end. This is why *Amara gave the manager a LETTER* sounds normal: the letter is the news.",
-      "**[[hew-end-weight|End weight]]** is a second tendency: **long, heavy phrases go last.** A heavy phrase has many words or a clause inside it. English is happier with a short phrase before a long one.",
+      "**[[hew-end-weight|End weight]]** is a second tendency: **long, heavy phrases go last.** A heavy phrase has many words or a clause inside it. English prefers a short phrase before a long one.",
       {table:[["Heavy phrase too early","Heavy phrase last"],["*She handed the man who had come to repair the roof the keys.*","*She handed the keys to the man who had come to repair the roof.*"],["*That she won the prize surprised everyone.*","*It surprised everyone that she won the prize.*"],["*To check the data twice is important.*","*It is important to check the data twice.*"]]},
       "The last two rows use the dummy subject *it* (see Unit 6). English moves a long clause to the end and puts *it* in the subject position. Writers do this all the time. A long subject makes the reader wait for the verb.",
       {key:"Put the known and the short first. Put the new and the long last."},
@@ -429,7 +429,7 @@ ICA.addUnit({
     {h:"Clefts", body:[
       "A **[[hew-cleft|cleft sentence]]** splits one clause into two parts so that one part gets special focus. English has two main kinds.",
       {table:[["Kind","Pattern","Example"],["it-cleft","*It* + *be* + focus + *who/that* clause","*It was Mei who found the error.*"],["wh-cleft (pseudo-cleft)","*What* clause + *be* + focus","*What I need is a break.*"],["reversed wh-cleft","focus + *be* + *what* clause","*A break is what I need.*"]]},
-      "A cleft does two jobs. It puts the focus on one item, and it takes for granted the rest. *It was Mei who found the error* takes for granted that someone found the error, and it says that the person was Mei. That is why clefts are used to **correct** or **contrast**: *No, it was Mei who found the error, not Kaito.*",
+      "A cleft does two jobs. It puts the focus on one item, and it treats the rest as already known. *It was Mei who found the error* assumes that someone found the error, and it says that the person was Mei. That is why clefts are used to **correct** or **contrast**: *No, it was Mei who found the error, not Kaito.*",
       "A wh-cleft is useful for introducing a new point that you want to put last. *What worried us was the delay.* The listener hears the known frame (*what worried us*) first and the news (*the delay*) last.",
       "Clefts can also focus other parts. *It was in March that the plan changed* focuses the time. *It was the delay that worried us* focuses the thing. Use *who* for people and *that* for others, and *that* for people is also acceptable.",
       "Don't mix up a cleft with the dummy *it* of *It is raining*. In a cleft there is a *who/that* clause, and you can rebuild the plain sentence: *Mei found the error.*",
@@ -486,7 +486,7 @@ ICA.addUnit({
       {v:2, tol:0, why:"You missed one. Sentence 5 is also a cleft, and its focus is the time. You can rebuild *They met in 2019.*"}
     ], hint2:"A cleft has a clause that you can put back into a plain sentence: *It was Mei who found…* gives *Mei found…*"},
     {id:"e5u10-l4-x6", type:"match", q:"Match each sentence to what it does best.", pairs:[
-      ["*It was Kofi who paid the bill.*","Corrects or contrasts: not someone else","The sentence takes for granted that someone paid. It tells you which person it was."],
+      ["*It was Kofi who paid the bill.*","Corrects or contrasts: not someone else","The sentence assumes that someone paid. It tells you which person it was."],
       ["*What we lack is time.*","Gives the known frame first and the news last","The *what* clause sets up what we already know, and *time* is the new information."],
       ["*There is a letter for you on the desk.*","Introduces something new after the verb","*There* fills the subject place, so the new noun can come after the verb."],
       ["*The bridge was repaired by a crew from two nearby towns.*","Keeps the known topic first and the long agent last","The known bridge comes first and the long agent comes last. The passive gives you this order."]
@@ -521,7 +521,7 @@ ICA.addUnit({
     proof:"One marked paragraph with given and new parts. Two examples each of clefts, *there* sentences and passives with plain rewrites. Three heavy sentences with rewrites."
    },
    read:[
-    {book:"eling", where:"The Pragmatics chapter, section “At-issue vs. non-at-issue meaning”", note:"Look for how the book separates the main point of a sentence from information that is taken for granted. A cleft does this, too."}
+    {book:"eling", where:"The Pragmatics chapter, section “At-issue vs. non-at-issue meaning”", note:"Look for how the book separates the main point of a sentence from information that is treated as known. A cleft does this, too."}
    ]
   },
   /* ===================== LESSON 5 ===================== */
@@ -799,7 +799,7 @@ ICA.addUnit({
      starter:[
       "A sentence has **given** information, which the reader already knows, and **new** information, which is the point. English usually puts given first and new last: *Amara bought a bicycle. The bicycle needs a new chain.*",
       "**End focus** means that the new, most important information goes at the end, where the main stress also falls. **End weight** means that long phrases go last: *She handed the keys to the man who had come to repair the roof.*",
-      "**Clefts** give extra focus. *It was Mei who found the error* names the person and takes for granted that someone found the error. *What I need is a break* puts the news last. **There sentences** introduce something new: *There is a problem with the server.* The **passive** can keep the known thing first: *The robot was judged by a panel of three teachers.*",
+      "**Clefts** give extra focus. *It was Mei who found the error* names the person and assumes that someone found the error. *What I need is a break* puts the news last. **There sentences** introduce something new: *There is a problem with the server.* The **passive** can keep the known thing first: *The robot was judged by a panel of three teachers.*",
       "Japanese uses *wa* for known topics and *ga* for new subjects. English uses word order, articles, stress and these structures for the same job.",
       {key:"Put known and short information first. Put new and long information last."}
      ],
@@ -810,7 +810,7 @@ ICA.addUnit({
       "**Japanese.** *Wa* and *ga* mark topic and new subject (*mukashi mukashi … ojiisan to obāsan ga imashita. Ojiisan wa …*). The cleft pattern *no wa … desu* is a close match for the English cleft (*kita no wa Yamada-san desu*)."
      ],
      pro:[
-      "Terms vary between traditions. Some grammars use *theme* and *rheme*, or *topic* and *comment*, or *given* and *new*. They overlap, but they are not the same. *Given* can mean mentioned before, or only known to the hearer. A cleft focuses a part of the sentence and also takes for granted the rest, and in many accounts the content of the *who/that* clause is a presupposition. Because of that, an it-cleft is odd when the presupposition is false: *It was Mei who found the error* is a misleading answer if nobody found it.",
+      "Terms vary between traditions. Some grammars use *theme* and *rheme*, or *topic* and *comment*, or *given* and *new*. They overlap, but they are not the same. *Given* can mean mentioned before, or only known to the hearer. A cleft focuses a part of the sentence and also treats the rest as already known, and in many accounts the content of the *who/that* clause is a presupposition. Because of that, an it-cleft is odd when the presupposition is false: *It was Mei who found the error* is a misleading answer if nobody found it.",
       "Existential *there* sentences show a restriction. The noun after the verb is usually indefinite, and definite nouns are acceptable in some contexts (lists, reminders), so *There is the leftover pasta* is possible as a list item. Because of this, the restriction is better described as a strong tendency about new information than as a hard rule.",
       "End weight is often explained as a processing effect. Readers may parse a long phrase more easily at the end of a clause, because the parser has already identified the verb and its arguments. Extraposition and heavy-phrase shift are common ways to follow it. Writers who break it often produce an awkward center-embedded sentence.",
       "Studies of large collections of real English generally find that subjects are usually short and given, and that new information is more often found after the verb. The pattern is a statistical one, so teach it as a tendency."
@@ -1015,7 +1015,7 @@ ICA.addUnit({
      ["The stress falls on the first word","Stress is a different topic, called end focus, and the main stress falls near the end."]]),
    Q("e5u10-q30","e5u10-l4",1,"What does an it-cleft such as *It was Mei who found the error* do?",1,[
      ["It turns the statement into a polite question","The sentence is still a statement, and it doesn’t ask anything."],
-     ["It focuses one part and takes the rest for granted","The sentence focuses on Mei. It takes for granted that someone found the error."],
+     ["It focuses one part and treats the rest as known","The sentence focuses on Mei. It assumes that someone found the error."],
      ["It moves the event into a different tense","The tense is still the past, as in *Mei found the error*."],
      ["It removes the real subject from the sentence","*Mei* is still in the sentence, as the focus after *was*."]]),
    Q("e5u10-q31","e5u10-l4",2,"Which *there* sentence is the most natural?",3,[

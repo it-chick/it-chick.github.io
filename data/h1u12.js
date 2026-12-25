@@ -132,7 +132,7 @@ ICA.addUnit({
    "id": "h1u12-cp05",
    "lesson": "h1u12-l3",
    "level": 1,
-   "q": "You look at one stitch and see a bump on your side. What was it when it was made, seen from here?",
+   "q": "You look at one stitch and see a bump on your side. Looking from this side, what kind of stitch was made there?",
    "options": [
     {
      "t": "A dropped stitch",
@@ -207,7 +207,7 @@ ICA.addUnit({
    "id": "h1u12-cp08",
    "lesson": "h1u12-l4",
    "level": 3,
-   "q": "The pattern: 24 stitches in 10 cm. You: 22. You keep the same needles, and knit the 192 stitches of a sweater. The plan was 80 cm. What do you get?",
+   "q": "The pattern says 24 stitches in 10 cm. You get 22. You keep the same needles, and knit the 192 stitches of a sweater. The plan was 80 cm. What do you get?",
    "options": [
     {
      "t": "About 74 cm",
@@ -266,7 +266,7 @@ ICA.addUnit({
     {
      "t": "P4, K4",
      "ok": true,
-     "why": "On the wrong side, both meanings turn around. An empty box is a purl, and a dot is a knit."
+     "why": "On the wrong side, both meanings are reversed. An empty box is a purl, and a dot is a knit."
     },
     {
      "t": "K8",
@@ -338,7 +338,7 @@ ICA.addUnit({
     "Explain why knitting needs a needle for every open loop",
     "Choose needles and yarn for a first swatch",
     "Read a needle size in millimeters",
-    "Decide which way round you’ll knit"
+    "Decide which direction you’ll knit in"
    ],
    "hook": {
     "q": "A museum in London has a knitted sock with a blue and white pattern. The museum calls it its earliest example of knitting with two or more needles. Where was it made?",
@@ -464,7 +464,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Choose a kind first yarn",
+     "h": "Choose an easy first yarn",
      "body": [
       "For your first swatch, look for yarn that is **smooth** and **light in color**. You need to see every loop. Fluffy or very dark yarn hides them.",
       "A yarn label tells you nearly everything else. Look for five things: the fiber, the weight number, the needle size, the length in meters, and how to wash it. The length matters more than the grams. A thin yarn gives you far more meters in a 50 g ball than a thick one.",
@@ -517,7 +517,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Which way round will you knit?",
+     "h": "Which direction will you knit in?",
      "body": [
       "Knitting is written for right-handed people, but both hands work. So let’s name the needles by their job. These names stay true when you flip a picture.",
       {
@@ -1121,7 +1121,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "20 in, 20 out. If the number is right, the row is right, even if it looks a little wild."
+       "key": "Start with 20 stitches, end with 20. If the number is right, the row is right, even if it looks a little wild."
       },
       "Does yours have one huge stitch, and one tiny one? Good. That’s what a first swatch looks like. **Leave it on the needle.** In the next lesson, you’ll practice on it, and then you’ll finish its edge.",
       {
@@ -1546,7 +1546,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 356\"><defs><marker id=\"h1u12l3b\" viewBox=\"0 0 10 10\" refX=\"7\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><g class=\"mirror\"><path class=\"hk\" d=\"M70 57 L96 52 H330 V62 H96 Z\"/><path class=\"yn\" d=\"M138 98 C136 62 138 48 150 48 C162 48 164 62 162 98\"/><path class=\"y\" d=\"M203 98 C201 62 203 48 215 48 C227 48 229 62 227 98\"/><path class=\"hk\" d=\"M70 183 L96 178 H330 V188 H96 Z\"/><path class=\"yn\" d=\"M138 224 C136 188 138 174 150 174 C162 174 164 188 162 224\"/><path class=\"y\" d=\"M203 224 C201 188 203 174 215 174 C227 174 229 188 227 224\"/><path class=\"d-rosel\" d=\"M215 162 C200 140 110 138 52 168\" stroke-width=\"3.5\" marker-end=\"url(#h1u12l3b)\"/><path class=\"hk\" d=\"M70 301 L96 296 H330 V306 H96 Z\"/><path class=\"yn\" d=\"M138 342 C136 306 138 292 150 292 C162 292 164 306 162 342\"/><path class=\"y\" d=\"M126 330 C126 314 174 314 174 330 C174 342 126 342 126 330\"/><path class=\"yn\" d=\"M138 318 C136 306 138 292 150 292 C162 292 164 306 162 318\"/></g><text class=\"s\" x=\"14\" y=\"20\" text-anchor=\"start\">1. Two stitches on the working needle</text><text class=\"s\" x=\"150\" y=\"40\" text-anchor=\"middle\">new</text><text class=\"s\" x=\"215\" y=\"40\" text-anchor=\"middle\">old</text><text class=\"s\" x=\"14\" y=\"132\" text-anchor=\"start\">2. Lift the old one over, and off the tip</text><text class=\"s\" x=\"14\" y=\"268\" text-anchor=\"start\">3. One stitch is left</text></svg>",
        "hand": true,
-       "alt": "Three drawings of the working needle. First it holds two loops, an old one and a new one. Then an arrow lifts the old loop over the new one and off the tip. At the end, one loop is on the needle, and the old loop lies around its foot.",
+       "alt": "Three drawings of the working needle. First it holds two loops, an old one and a new one. Then an arrow lifts the old loop over the new one and off the tip. At the end, one loop is on the needle, and the old loop lies around the bottom of it.",
        "cap": "Gold is the newest stitch. Teal is the older one, which gets lifted over."
       },
       {
@@ -1957,7 +1957,7 @@ ICA.addUnit({
        "lead": "Imagine knitting for six weeks. You sew the last seam, pull the sweater on, and there’s room in it for you and a friend."
       },
       "The pattern was right. Your stitches were right too. They just weren’t the **same size** as the designer’s stitches.",
-      "This happens because hands are different. One person holds the yarn firmly, and another lets it run. Both make good fabric. So patterns tell you how big *their* stitches are, and you check yours before you start.",
+      "This happens because hands are different. One person holds the yarn firmly, and another holds it loosely. Both make good fabric. So patterns tell you how big *their* stitches are, and you check yours before you start.",
       "That size is called **[[life-knit-gauge|gauge]]**: the number of stitches, and rows, in a square of 10 cm (4 in). In the UK and some other places, it’s called **tension**."
      ]
     },
@@ -1965,7 +1965,7 @@ ICA.addUnit({
      "h": "How the size grows",
      "body": [
       "On a pattern, gauge looks like this: *20 stitches and 28 rows = 10 cm in stockinette, 4.5 mm needles*.",
-      "The number seems small. But a sweater repeats it many times, so a small difference grows.",
+      "A 10 cm square is small. But a sweater repeats it many times, so a small difference grows.",
       {
        "fig": "<svg viewBox=\"0 0 340 214\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">The same 200 stitches</text><text class=\"s\" x=\"20\" y=\"46\" text-anchor=\"start\">22 stitches in 10 cm</text><rect class=\"d-sage\" x=\"20\" y=\"54\" width=\"236.3\" height=\"26\" rx=\"4\" stroke-width=\"2\"/><text x=\"32\" y=\"72\" text-anchor=\"start\">91 cm</text><text class=\"s\" x=\"20\" y=\"104\" text-anchor=\"start\">20 stitches in 10 cm</text><rect class=\"d-lup\" x=\"20\" y=\"112\" width=\"260\" height=\"26\" rx=\"4\" stroke-width=\"2\"/><text x=\"32\" y=\"130\" text-anchor=\"start\">100 cm</text><text class=\"s\" x=\"20\" y=\"162\" text-anchor=\"start\">18 stitches in 10 cm</text><rect class=\"d-rose\" x=\"20\" y=\"170\" width=\"288.9\" height=\"26\" rx=\"4\" stroke-width=\"2\"/><text x=\"32\" y=\"188\" text-anchor=\"start\">111 cm</text><path class=\"d-ink\" d=\"M280 30V206\" stroke-width=\"1.5\" stroke-dasharray=\"4 4\"/><text class=\"s\" x=\"276\" y=\"210\" text-anchor=\"end\">the plan</text></svg>",
        "alt": "Three bars show the width of the same 200 stitches. With 22 stitches in 10 cm, the width is 91 cm. With 20, it is 100 cm. With 18, it is 111 cm. A dashed line marks the plan at 100 cm.",
@@ -2039,7 +2039,7 @@ ICA.addUnit({
     {
      "h": "When the numbers don’t match",
      "body": [
-      "This is where many people turn the wrong way. Read the rule slowly:",
+      "This is where many people choose the wrong direction. Read the rule slowly:",
       {
        "table": [
         [
@@ -2090,8 +2090,8 @@ ICA.addUnit({
         "25 ÷ 10 × 18 = **45 stitches**."
        ]
       },
-      "Did number 2 come out the wrong way round? Picture it. Many small stitches fit in a small space. To get fewer, make each one bigger, with a bigger needle.",
-      "The Digital Foundations unit *Spreadsheets from scratch* is useful here. One small sheet can do these sums for every project that you ever make.",
+      "Did number 2 come out backward? Picture it. Many small stitches fit in a small space. To get fewer, make each one bigger, with a bigger needle.",
+      "The Digital Foundations unit *Spreadsheets from scratch* is useful here. One small sheet can do this math for every project that you ever make.",
       {
        "h": "Where you’ll see this"
       },
@@ -2122,7 +2122,7 @@ ICA.addUnit({
         ],
         [
          "Stretching the swatch until it fits the number",
-         "The sweater won’t stretch itself for you"
+         "You can’t stretch a whole sweater to fit"
         ],
         [
          "Throwing the swatch away",
@@ -2370,7 +2370,7 @@ ICA.addUnit({
      "h": "A small ladder",
      "body": [
       {
-       "lead": "There’s a tiny silence when you see it: one loop, hanging under the needle, with nothing holding it."
+       "lead": "You stop for a second when you see it: one loop, hanging under the needle, with nothing holding it."
       },
       "Breathe out. This is a **[[life-dropped-stitch|dropped stitch]]**, and it happens to people who have knitted for fifty years.",
       "First, stop it. Put a safety pin, a paper clip or a spare piece of yarn through the loose loop. Now it can’t go any further.",
@@ -2437,7 +2437,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Three sizes of undo",
+     "h": "Three ways to undo",
      "body": [
       {
        "table": [
@@ -2467,7 +2467,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "A pattern is a short letter",
+     "h": "A pattern is a short set of instructions",
      "body": [
       "Patterns look like code, because they save paper. Here are the words that you need this week.",
       {
@@ -2714,7 +2714,7 @@ ICA.addUnit({
      "id": "h1u12-l5-x3",
      "after": 2,
      "type": "match",
-     "q": "Match each mistake with the kindest way to fix it.",
+     "q": "Match each mistake with the easiest way to fix it.",
      "pairs": [
       [
        "Three stitches ago, you purled and wanted to knit",
@@ -3039,7 +3039,7 @@ ICA.addUnit({
       {
        "ol": [
         "**Weave in the ends.** Thread each yarn end into a blunt needle. Take it through the bumps on the wrong side for about 5 to 8 cm (2 to 3 in). Then cut off the rest.",
-        "**Wash and dry it flat.** Smooth the edges into a straight line with your hands. This is blocking, and it makes uneven stitches friendlier.",
+        "**Wash and dry it flat.** Smooth the edges into a straight line with your hands. This is blocking, and it makes uneven stitches look neater.",
         "**Look at it from two meters away.** That’s how everyone else will see it."
        ]
       },
@@ -3112,7 +3112,7 @@ ICA.addUnit({
          "url": "https://www.youtube.com/watch?v=KCXB94JR9m0"
         }
        ],
-       "note": "Both videos show the right-handed way. In the mirror, the movements turn around, and you read the chart from the other side."
+       "note": "Both videos show the right-handed way. In the mirror, the movements are reversed, and you read the chart from the other side."
       }
      ]
     },
@@ -3136,13 +3136,13 @@ ICA.addUnit({
       "**Taquile, Peru.** On this island in Lake Titicaca, women and men both make textiles, every day. The knitted hat with earflaps is called a *chullo*. UNESCO put Taquile’s textile art on its list of living heritage in 2008.",
       {
        "fig": "<svg viewBox=\"0 0 340 199\"><image href=\"../shared/photos/h1/u12-taquile.webp\" x=\"0\" y=\"0\" width=\"340\" height=\"199\"/></svg>",
-       "alt": "Two hands knit a small tube with thin needles. Red and gray yarn comes down from the knitter’s neck. A red hat with white figures lies beside.",
+       "alt": "Two hands knit a small tube with thin needles. Red and gray yarn comes down from the knitter’s neck. A red hat with white figures lies next to them.",
        "cap": "A man knits on Taquile. The yarns run around his neck, which helps to keep an even pull."
       },
       {
        "h": "A good story, and what a museum says"
       },
-      "You may hear that every family in Ireland’s Aran Islands had its own sweater pattern, used to recognize drowned fishermen. It’s a moving story, but there’s no good evidence for it. *The Irish Times* traced it in 2018 to a misread play, *Riders to the Sea* by J. M. Synge. There, a sister recognizes a drowned man by a stocking that she knitted. And in 2008, Anne O’Dowd, a curator at the National Museum of Ireland, dated the sweaters. Islanders began to wear them only in the 1930s and 1940s. The knitters’ skill needs no legend."
+      "You may hear that every family in Ireland’s Aran Islands had its own sweater pattern, used to recognize drowned fishermen. It’s a moving story, but there’s no good evidence for it. *The Irish Times* traced it in 2018 to a misread play, *Riders to the Sea* by J. M. Synge. There, a sister recognizes a drowned man by a stocking that she knitted. And in 2008, Anne O’Dowd, a curator at the National Museum of Ireland, dated the sweaters. Islanders began to wear them only in the 1930s and 1940s. The knitters were very skilled, with or without the legend."
      ]
     },
     {
@@ -3381,7 +3381,7 @@ ICA.addUnit({
       "t": "Make the dishcloth or the scarf",
       "how": [
        "Choose one, and write your plan.",
-       "Tick off the rows on paper, or move a sticky note down the pattern.",
+       "Check off the rows on paper, or move a sticky note down the pattern.",
        "For a small cloth, about 13 cm square, cast on 24 and knit 6 rows. Row A is now K9, P6, K9. Row B is K3, P6, K6, P6, K3. Work A, B four times, then B, A four times, then A, B four times. Knit 6 rows, and bind off.",
        "Weave in the ends, wash it, and let it dry flat."
       ],
@@ -4397,7 +4397,7 @@ ICA.addUnit({
     ],
     "pro": [
      "**English and continental** are two ways to hold the yarn: in the working hand, or in the waiting hand. The stitch is the same.",
-     "**Left-handed knitters** can knit the usual way or the mirror way. In a small 2003 survey by the magazine *Knitty*, about half knitted like right-handers. In the mirror, letters and slanted shapes turn around, and charts are read from the other side."
+     "**Left-handed knitters** can knit the usual way or the mirror way. In a small 2003 survey by the magazine *Knitty*, about half knitted like right-handers. In the mirror, letters and slanted shapes are reversed, and charts are read from the other side."
     ]
    },
    "sources": [
@@ -4418,7 +4418,7 @@ ICA.addUnit({
   },
   {
    "id": "life-knitting-gauge",
-   "title": "Knitting gauge: swatches, sums and needle sizes",
+   "title": "Knitting gauge: swatches, math and needle sizes",
    "aka": [
     "gauge",
     "tension",
@@ -4450,7 +4450,7 @@ ICA.addUnit({
       "table": [
        [
         "You want to know",
-        "The sum"
+        "The calculation"
        ],
        [
         "Gauge",
@@ -4546,7 +4546,7 @@ ICA.addUnit({
        ]
       ]
      },
-     "**Choose the smallest undo:** [[life-tink|tink]] a few stitches, rebuild one column, or pull out whole rows."
+     "**Undo as little as you can:** [[life-tink|tink]] a few stitches, rebuild one column, or pull out whole rows."
     ],
     "pro": [
      "**Check the repeats before you begin.** Take the extra stitches away from the cast-on number, and divide by the length of the repeat. The answer should be a whole number.",

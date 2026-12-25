@@ -123,7 +123,7 @@ ICA.addUnit({
           body:[
             "In 1955, four American scientists asked for money for a summer project. Their proposal used the words “artificial intelligence,” and the meeting took place in 1956 at Dartmouth College. They hoped for a large step forward in one summer. The field has needed much longer than that.",
             "Most systems since then are good at one kind of job. A model that reads X-rays can’t plan your trip. Chatbots cover far more tasks, because so many tasks can be written as text. Still, a chatbot’s one job is to produce text (and, in newer tools, pictures or actions) that fits what came before.",
-            "The word also moves. Finding the fastest way across a city was once a problem for AI researchers. Now it is “the map.” So the label tells you little. The questions in the next section tell you more."
+            "The meaning of the word also changes over time. Finding the fastest way across a city was once a problem for AI researchers. Now we just call it “the map.” So the label tells you little. The questions in the next section tell you more."
           ]
         },
         {
@@ -385,7 +385,7 @@ ICA.addUnit({
             "Think of a booking system for evening classes. Its developer could write this rule for reminders:",
             {ex:"IF a class starts in 24 hours AND the person has not canceled, THEN send a reminder.", label:"Example: a rule in plain words"},
             "You can read the rule, test it, and explain it to a customer. If something goes wrong, you know where to look. That is a real strength.",
-            "Now try to write the rules for “Is there a cat in this photo?” Two ears? Some cats are asleep on them. Fur? So has a rug. People know a cat when they see one, but they can’t write down how they know. Rules stop working where we can’t explain our own knowledge."
+            "Now try to write the rules for “Is there a cat in this photo?” Two ears? Some cats are asleep on them. Fur? So does a rug. People know a cat when they see one, but they can’t write down how they know. Rules stop working where we can’t explain our own knowledge."
           ]
         },
         {
@@ -698,7 +698,7 @@ ICA.addUnit({
               ]
             },
             "The first two are easy. The other two are real disagreements, and nobody is careless. A broken projector is IT’s job, but it stops a room from being used. The page that won’t open may be a computer problem or a closed booking period.",
-            "A vote gives “IT” for the third message and “Rooms” for the fourth. A vote is quick, but it hides the disagreement. The better step is to write a guide: “If a thing is broken, choose IT.” Then label again. Good teams measure how often their labelers agree, because a model can’t learn a line that people can’t draw."
+            "A vote gives “IT” for the third message and “Rooms” for the fourth. A vote is quick, but it hides the disagreement. The better step is to write a guide: “If a thing is broken, choose IT.” Then label again. Good teams measure how often their labelers agree, because a model can’t learn a difference that people can’t agree on."
           ]
         },
         {
@@ -731,7 +731,7 @@ ICA.addUnit({
                 ["Last month", "The model doesn’t know the new prices"]
               ]
             },
-            "When a gap follows a group of people, the result is unfair treatment, even if nobody wanted it. Another unit covers that problem in more depth ([[algorithmic-bias]]). Here, remember the mechanism: few examples, more mistakes."
+            "When a gap affects a whole group of people, the result is unfair treatment, even if nobody wanted it. Another unit covers that problem in more depth ([[algorithmic-bias]]). Here, remember the mechanism: few examples, more mistakes."
           ]
         },
         {
@@ -1266,9 +1266,9 @@ ICA.addUnit({
               lead:"In November 2018, John Zech and five colleagues published a study in the medical journal PLOS Medicine. They worked with about 158,000 chest X-rays from three hospital systems in the United States."
             },
             "A model trained at two of them looked excellent when it was tested there. They used a score where 0.5 is a coin toss and 1.0 is perfect. The model got 0.93. On X-rays from the third hospital, it got 0.82.",
-            "The team looked for the reason. At Mount Sinai in New York, 34% of the X-rays showed pneumonia. In the other large collection, only about 1% did. And a second model, trained only for this question, could tell which of the two an X-ray came from more than 99.9% of the time. Even small metal marks that staff put next to the patient gave it away.",
+            "The team looked for the reason. At Mount Sinai in New York, 34% of the X-rays showed pneumonia. In the other large collection, only about 1% did. And a second model, trained only for this question, could tell which of the two an X-ray came from more than 99.9% of the time. Even small metal marks that staff put next to the patient showed which hospital it was.",
             "So the pictures contained two kinds of clues: signs in the lungs, and signs of the place. If you know only the hospital, you can already make a good guess. That shortcut works well, until you take the model somewhere else. The team couldn’t list every clue that the first model used, but this explanation fits the results.",
-            "Nobody had made a careless mistake. The team’s advice was to test a model in the places where it will be used, because a good score at home isn’t enough."
+            "Nobody had made a careless mistake. The team’s advice was to test a model in the places where it will be used, because a good score where the model was trained isn’t enough."
           ]
         },
         {
@@ -1384,7 +1384,7 @@ ICA.addUnit({
             "So ask about the two kinds of mistakes separately.",
             {
               table:[
-                ["Mistake", "Example", "Who pays?"],
+                ["Mistake", "Example", "Who is harmed?"],
                 ["**False alarm:** it says yes, and the truth is no", "A real email goes to the spam folder", "The person who misses an invitation"],
                 ["**Miss:** it says no, and the truth is yes", "An urgent message waits until Monday", "The person who needed help"]
               ]
@@ -1398,7 +1398,7 @@ ICA.addUnit({
             {
               list:[
                 "**“Our AI is 97% accurate.”** Ask: on which examples, from where, and which mistakes are left?",
-                "**A health app** may have been tested on people very different from you. It can be a reason to see a doctor, never a reason not to.",
+                "**A health app** may have been tested on people very different from you. Its result can be a reason to see a doctor, never a reason not to.",
                 "**A face unlock that fails in winter hats** is meeting examples it never saw.",
                 "**A tool you want to use at work** deserves your own small test. Working with AI shows how ({{testing-an-ai-tool}})."
               ]
@@ -1589,7 +1589,7 @@ ICA.addUnit({
             },
             "The computer was given punched cards. Some were marked on the left side and some on the right. After 50 tries, it could tell the two kinds apart, and nobody had told it how.",
             "The claims were enormous. The New York Times wrote about a navy device that “learns by doing.” Rosenblatt himself called it the first machine able to have an original idea. Then came the disappointment. In 1969, two well-known scientists, Marvin Minsky and Seymour Papert, published a book about what this simple machine could never learn. Interest and money moved away for years.",
-            "Both sides had a point. You are going to see what a perceptron can do, what it can’t do, and what changed."
+            "Both sides were partly right. You are going to see what a perceptron can do, what it can’t do, and what changed."
           ]
         },
         {
@@ -2281,7 +2281,7 @@ ICA.addUnit({
           h:"Why the same question gets different answers",
           body:[
             "At each step, the model has a list of possible next tokens with a chance for each one. The program around it chooses. It could always take the most likely token, but the text may become dull and repeat itself. So most chatbots mix in some chance, like dice with unequal sides.",
-            "A setting that is often called **temperature** controls this. Low means “nearly always take the most likely token.” High means “give the less likely ones a better chance.” Low suits a form. Higher suits a list of names for a cat. A low setting makes answers more *similar* to each other. It doesn’t make them true: our model at its lowest setting says “open” every time."
+            "A setting that is often called **temperature** controls this. Low means “nearly always take the most likely token.” High means “give the less likely ones a better chance.” A low setting is good for filling in a form. A higher one is good for making a list of names for a cat. A low setting makes answers more *similar* to each other. It doesn’t make them true: our model at its lowest setting says “open” every time."
           ]
         },
         {
@@ -2290,7 +2290,7 @@ ICA.addUnit({
             {
               table:[
                 ["Reason", "What happens"],
-                ["**It learned patterns, not a list of facts**", "“Open” fits after “is,” so out it comes"],
+                ["**It learned patterns, not a list of facts**", "“Open” fits after “is,” so the model writes it"],
                 [
                   "**Some facts are rare or missing**",
                   "A famous city appears in thousands of texts. A private birthday may appear once or never, and no pattern can predict it"
@@ -2340,7 +2340,7 @@ ICA.addUnit({
           body:[
             {
               table:[
-                ["Method", "Why it helps", "What is left"],
+                ["Method", "Why it helps", "What can still go wrong"],
                 ["Give the model the document", "The right words are in its context", "It may still mix up two lines"],
                 ["Let it search first", "New and rare facts can enter the context", "It can choose a poor page, or read it wrongly"],
                 ["Train it to say “I don’t know”", "Fewer wild guesses", "It can’t always tell when it should"],
@@ -2357,7 +2357,7 @@ ICA.addUnit({
               list:[
                 "**Names, dates, prices, quotes and web links** are rare facts. Check them first.",
                 "**Ask twice in two new chats.** If a detail changes, it was probably a guess. If it stays the same, that isn’t proof.",
-                "**“According to the attached file…”** gives a better chance than a question with no source, because the words are in the context.",
+                "**“According to the attached file…”** gives you a better chance of a right answer than a question with no source, because the words are in the context.",
                 "**Your phone’s keyboard** shows the same process with three suggestions. Tap the middle one ten times and read the result."
               ]
             }
@@ -2536,7 +2536,7 @@ ICA.addUnit({
             {
               lead:"In March 2022, researchers at OpenAI published a paper about a family of models called InstructGPT. ChatGPT came out later the same year and used closely related methods."
             },
-            "They already had a very large model, GPT-3. It had read an enormous amount of text, but it was hard to use. You asked it something, and it sometimes answered, sometimes wandered away, and sometimes asked more questions.",
+            "They already had a very large model, GPT-3. It had read an enormous amount of text, but it was hard to use. You asked it something, and it sometimes answered, sometimes went off the subject, and sometimes asked more questions.",
             "So they hired about 40 people to show the model what a good answer looks like, and to choose between answers. When people then compared the results, they preferred the small trained model (1.3 billion parameters) to the raw large one (175 billion). When both models were the large size, they preferred the trained one about 85 times out of 100.",
             "The paper is careful about one point. The model learned what *those* people preferred, with instructions written by *that* company. The authors say openly that this isn’t the same as “human values.” Remember that when you read the rest of this lesson."
           ]
@@ -2562,7 +2562,7 @@ ICA.addUnit({
               cap:"Companies use many versions of these steps, but the order is similar."
             },
             "**Step 1: examples.** People write good answers to real requests. The model trains on them, as it trained on web pages. A small, well-chosen set can change its style a great deal. Extra training on a small set is called **[[it-fine-tuning|fine-tuning]]**.",
-            "**Step 2: choices.** Writing answers is slow, but choosing is quick. The model writes several answers, and people rank them. Then a second model learns to predict which answer people would choose. It works like an examiner who has watched many examiners.",
+            "**Step 2: choices.** Writing answers is slow, but choosing is quick. The model writes several answers, and people rank them. Then a second model learns to predict which answer people would choose. It’s like a new examiner who has learned by watching many other examiners.",
             "**Step 3: practice.** The assistant writes new answers, the second model scores them, and the weights move toward higher scores. Nobody has to read every answer. The whole process is often called **[[it-human-feedback|learning from human feedback]]**."
           ]
         },
@@ -2606,7 +2606,7 @@ ICA.addUnit({
           body:[
             "People’s choices are slow to collect, and they disagree. In the 2022 study, two judges made the same choice only about 73 times out of 100. So companies also write their principles down.",
             "In December 2022, researchers at Anthropic described a method in which a model checks and rewrites its own answers with the help of a written list of principles. An AI model, instead of people, then made many of the comparisons about harmful answers. Several companies, OpenAI and Anthropic among them, now publish long documents about how their assistants should behave.",
-            "Such documents are useful for you too. You can read what a company *wants* its assistant to do. But training only makes behavior more likely. It isn’t a lock."
+            "Such documents are useful for you too. You can read what a company *wants* its assistant to do. But training only makes behavior more likely. It doesn’t guarantee it."
           ]
         },
         {
@@ -2638,7 +2638,7 @@ ICA.addUnit({
                 "**Made-up facts became fewer, but they didn’t disappear.** When the models had to work from a given text, the trained one added invented content in 21% of the answers. For the raw model, it was 41%.",
                 "**Harmful language fell by about a quarter**, when the model was told to be respectful.",
                 "**Bias didn’t clearly improve** on the two tests they used.",
-                "**It still obeyed bad assumptions.** Asked a question that contained something false, it often played along."
+                "**It still obeyed bad assumptions.** Asked a question that contained something false, it often answered as if that false thing were true."
               ]
             },
             "Those figures belong to models from 2022, and newer ones are better at many tasks. But the direction is the same: this training changes style and habits more easily than it adds knowledge."
@@ -2651,7 +2651,7 @@ ICA.addUnit({
               list:[
                 "**Thumbs up and thumbs down** under an answer may be used as feedback. Give it for answers that are *right*, even when they aren’t *friendly*.",
                 "**“Which answer do you prefer?”** You are being asked to do the job of the 40 people.",
-                "**The same model in two apps** can sound like two different persons. The system prompts are different.",
+                "**The same model in two apps** can sound like two different people. The system prompts are different.",
                 "**A tool that is very polite and wrong** shows both halves of this lesson at the same time."
               ]
             }
@@ -3410,7 +3410,7 @@ ICA.addUnit({
               ]
             ]
           },
-          "Then look past accuracy. Count false alarms (it said yes, and the truth was no) and misses (it said no, and the truth was yes). If only 2 messages in 100 are urgent, a model that never says “urgent” is 98% accurate and useless.",
+          "Then don’t stop at accuracy. Count false alarms (it said yes, and the truth was no) and misses (it said no, and the truth was yes). If only 2 messages in 100 are urgent, a model that never says “urgent” is 98% accurate and useless.",
           "Decide which mistake is worse before you choose the threshold. A smoke alarm should accept false alarms. A tool that accuses people of theft should not. This is a decision about people, so don’t leave it to the software’s standard setting.",
           "Test again after you put the model into use, and again when something changes: a new camera, a new season, a new group of users."
         ],

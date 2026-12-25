@@ -58,7 +58,7 @@ ICA.addUnit({
       {code:"Riverside Garden Handbook\nGetting a plot\nAnyone who lives in the town can apply for a plot. Plots are given out in March.\nWho can apply\nYou must be 16 or older. Each household can have one plot.\nFees\nA full plot costs $40 a year. A half plot costs $25 a year.\nLooking after your plot\nKeep the paths clear and pull up weeds every week.\nWatering\nUse the rain barrels first. You may use the hose before 9:00 and after 18:00.\nTools\nShared tools are kept in the green shed by the main gate. Please return them clean.", lang:"txt", label:"Practice text"},
       "**Expected result:** 13 lines of plain text, all the same size. Nothing looks like a heading yet. The document saves by itself, so you can close it and come back."
     ]},
-    {h:"Heading levels: an outline in disguise", body:[
+    {h:"Heading levels: a hidden outline", body:[
       "A [[heading-style|heading style]] marks a paragraph as a heading at a certain level. The levels work like the parts of a book. **Heading 1** is for the main sections (like chapters), **Heading 2** for the sections inside them, and **Heading 3** for the parts inside those. Most documents need only two or three levels. The document’s own name gets the **Title** style.",
       {ex:"Title: Riverside Garden Handbook\n  Heading 1: Getting a plot\n    Heading 2: Who can apply\n    Heading 2: Fees\n  Heading 1: Looking after your plot\n    Heading 2: Watering\n    Heading 2: Tools", label:"Example: the practice text as an outline", mono:true},
       "Two rules keep an outline healthy. First, **choose the level by its place in the outline, not by how big you want the text.** If Heading 3 looks too small, change the Heading 3 style; don’t use Heading 1 instead. Second, **don’t skip levels**: a Heading 3 belongs inside a Heading 2, not straight under a Heading 1.",
@@ -84,7 +84,7 @@ ICA.addUnit({
       "**Expected result:** the outline lists the title and six headings, with the four Heading 2 lines indented under their Heading 1. Tapping **Watering** jumps to that section. If a heading is missing, give it a heading style and look again. Some versions leave the title out of the outline; that is normal."
     ]},
     {h:"Change a style once", body:[
-      "The biggest payoff of styles is changing one style and watching every heading follow. Each app does it a little differently:",
+      "The biggest benefit of styles is changing one style and watching every heading follow. Each app does it a little differently:",
       {table:[
         ["App","Change a style for the whole document"],
         ["Google Docs (computer)","Format one Heading 2 the way you want. Then choose **Format → Paragraph styles → Heading 2 → Update ‘Heading 2’ to match**"],
@@ -163,7 +163,7 @@ ICA.addUnit({
     {h:"A table of contents that builds itself", body:[
       {lead:"Your headings from Lesson 1 can do more than fill the outline. They can build a table of contents."},
       "Two of the Your turn tasks need a computer.",
-      "A [[table-of-contents|table of contents]] (TOC) lists the headings, usually with their page numbers. Typing one by hand is a trap: the moment you add a paragraph, the page numbers drift, and nothing warns you. An automatic TOC is built from your heading styles, and each entry is a link you can click.",
+      "A [[table-of-contents|table of contents]] (TOC) lists the headings, usually with their page numbers. Typing one by hand is a trap: the moment you add a paragraph, the page numbers become wrong, and nothing warns you. An automatic TOC is built from your heading styles, and each entry is a link you can click.",
       {table:[
         ["App","Insert a TOC","Update it after changes"],
         ["Google Docs (computer)","**Insert → Page elements → Table of contents** (older versions: **Insert → Table of contents**)","Click the table, then **Refresh** (the circular arrow)"],
@@ -204,7 +204,7 @@ ICA.addUnit({
         ["LibreOffice Writer","**View → Formatting Marks**, or [[kbd:Ctrl]] + [[kbd:F10]]"],
         ["Pages (Mac)","**View → Show Invisibles** (in the menu bar at the top of the screen)"]
       ]},
-      "With marks showing, you’ll often spot the same habits. There may be a row of empty ¶ marks used to push a heading down, spaces typed to indent a line, or tabs pressed again and again to line up columns. Each one breaks as soon as the text changes.",
+      "With marks showing, you’ll often see these habits. There may be a row of empty ¶ marks used to push a heading down, spaces typed to indent a line, or tabs pressed again and again to line up columns. Each one breaks as soon as the text changes.",
       {h:"Your turn 3"},
       "Imagine this is what Mei sees with formatting marks on. On paper or in a notes app, answer two questions. **(a)** How many paragraphs are there, and how many of them are empty? **(b)** Which three habits will break when the text changes?",
       {code:"Opening hours¶\n········Monday to Friday¶\nBread→→→→3.50¶\n¶\n¶\n¶\nMill Lane Bakery↵\nMill Lane 4¶", lang:"txt", label:"Mei’s document with marks on"},
@@ -336,7 +336,7 @@ ICA.addUnit({
     ]},
     {h:"Breaks: let the text flow", body:[
       "Text in a word processor **flows**: add a sentence on page 1 and everything after it moves down, across the page edges, by itself. Good layout works with that flow. Bad layout fights it.",
-      "The classic fight is pressing Enter until a heading reaches the top of the next page. It works until someone adds or removes a line above. Then the heading ends up in the middle of a page, or a blank page appears. A [[page-break|page break]] says “start a new page here”, and stays correct however the text above changes.",
+      "The classic mistake is pressing Enter until a heading reaches the top of the next page. It works until someone adds or removes a line above. Then the heading ends up in the middle of a page, or a blank page appears. A [[page-break|page break]] says “start a new page here”, and stays correct however the text above changes.",
       {table:[
         ["App","Insert a page break"],
         ["Google Docs app (phone)","**+** (Insert) → **Page break**"],
@@ -440,7 +440,7 @@ ICA.addUnit({
     {h:"Why spaces can’t line things up", body:[
       {lead:"Most of what goes wrong with layout comes from one fact: letters have different widths."},
       "Two of the Your turn tasks need a computer.",
-      "Most [[font|fonts]] are **proportional**: an “i” is narrower than an “m”, and the width of a space depends on the font and size. So when you line things up with spaces, they only line up for that exact font, size and screen. Change any of them, or open the file in a different app, and the columns drift.",
+      "Most [[font|fonts]] are **proportional**: an “i” is narrower than an “m”, and the width of a space depends on the font and size. So when you line things up with spaces, they only line up for that exact font, size and screen. Change any of them, or open the file in a different app, and the columns move out of line.",
       {h:"Your turn 1"},
       "At the end of your practice document, type two lines. The first is ten small i’s and a bar: **iiiiiiiiii|**. The second is ten capital M’s and a bar: **MMMMMMMMMM|**. (The bar | is on the symbols page of most phone keyboards. If you can’t find it, use a period.) Each line has 11 characters. If your keyboard turns the first i into a capital I, change it back.",
       "**Expected result:** the second bar is far to the right of the first, although both lines have the same number of characters. That is why typed spaces never line up reliably. Delete the two lines when you’ve seen it."
@@ -477,7 +477,7 @@ ICA.addUnit({
       {warn:"In Word, a new section’s header and footer start out **linked to the previous section** (“Link to Previous”), so editing one edits both. Turn the link off in the new section first if you want it to be different."},
       {h:"Your turn 3 · needs a computer"},
       "Open your practice document at docs.google.com. Click at the start of **Watering** and choose **Insert → Break → Section break (next page)**. Click at the start of **Tools** and insert another one. Click inside **Watering** and choose **Format → Page orientation**. Set **Apply to** to **This section**, choose **Landscape** and click **OK**.",
-      "**Expected result:** the Watering page turns sideways, and the pages before and after it stay portrait. If the menu has no **Page orientation**, use **File → Page setup**, which has the same **Apply to** choice. Undo afterwards if you prefer your document all portrait.",
+      "**Expected result:** the Watering page turns sideways, and the pages before and after it stay portrait. If the menu has no **Page orientation**, use **File → Page setup**, which has the same **Apply to** choice. Undo afterward if you prefer your document all portrait.",
       "**Phone only?** The phone app can only turn the whole document sideways, not one section. Read the steps and the expected result now, and do the task next time you’re at a computer (a library computer is fine)."
     ]},
     {h:"Columns, and choosing the right tool", body:[
@@ -883,7 +883,7 @@ ICA.addUnit({
         "**Explain big changes.** If you rewrite a paragraph, add a comment saying why.",
         "**Separate must-fix from nice-to-have.** For example, start comments with “Must:” or “Optional:”.",
         "**Respect the author’s voice.** Suggest; don’t rewrite everything in your own style.",
-        "**Close the loop.** Authors reply to and resolve comments, so reviewers know they were read."
+        "**Answer your reviewers.** Authors reply to and resolve comments, so reviewers know they were read."
       ]},
       {tip:"In Google Docs and in Word files stored online, typing @ and a person’s name in a comment notifies that person. It’s the polite way to get one person’s attention."},
       {h:"Your turn 4"},
@@ -966,7 +966,7 @@ ICA.addUnit({
     {h:"One shared file, not a pile of copies", body:[
       {lead:"The old way to work together was to email a document, wait for edited copies to come back, and combine them by hand."},
       "Emailed copies cause the same problems every time. Nobody knows which copy is current. Two people edit the same paragraph differently. Someone works for an hour on an old version.",
-      {fig:'<svg viewBox="0 0 340 345"><defs><marker id="m85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="10" width="320" height="160" rx="9" stroke-width="2"/><text x="24" y="34">Emailed copies</text><text class="s" x="318" y="34" text-anchor="end">Which one is current?</text><rect class="d-lup" x="20" y="70" width="96" height="40" rx="6" stroke-width="2"/><text x="68" y="95" text-anchor="middle">plan.docx</text><rect class="d-rose" x="170" y="48" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="68" text-anchor="middle">plan-Ana.docx</text><rect class="d-rose" x="170" y="88" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="108" text-anchor="middle">plan v2 Kenji.docx</text><rect class="d-rose" x="170" y="128" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="148" text-anchor="middle">plan FINAL(2).docx</text><path class="d-ink" d="M117,86 L167,63" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M117,90 L167,103" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M117,94 L167,143" stroke-width="2" fill="none" marker-end="url(#m85)"/><rect class="d-panel" x="10" y="185" width="320" height="150" rx="9" stroke-width="2"/><text x="24" y="209">One shared file</text><text class="s" x="318" y="209" text-anchor="end">history and comments kept</text><rect class="d-sage" x="118" y="245" width="104" height="40" rx="6" stroke-width="2"/><text x="170" y="270" text-anchor="middle">plan (shared)</text><circle class="d-gold" cx="52" cy="265" r="22" stroke-width="2"/><text x="52" y="270" text-anchor="middle">Ana</text><circle class="d-gold" cx="288" cy="265" r="22" stroke-width="2"/><text x="288" y="270" text-anchor="middle">Kenji</text><circle class="d-gold" cx="170" cy="312" r="18" stroke-width="2"/><text x="170" y="317" text-anchor="middle">Mei</text><path class="d-ink" d="M75,265 L115,265" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M265,265 L225,265" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M170,293 L170,289" stroke-width="2" fill="none"/></svg>', alt:"Two panels. Top, Emailed copies: one file, plan.docx, has arrows to three different copies called plan-Ana.docx, plan v2 Kenji.docx and plan FINAL(2).docx, with the question: which one is current? Bottom, One shared file: Ana, Kenji and Mei all connect to a single file, plan (shared). History and comments are kept.", cap:"Copies multiply and drift apart. A shared file stays one file."},
+      {fig:'<svg viewBox="0 0 340 345"><defs><marker id="m85" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><rect class="d-panel" x="10" y="10" width="320" height="160" rx="9" stroke-width="2"/><text x="24" y="34">Emailed copies</text><text class="s" x="318" y="34" text-anchor="end">Which one is current?</text><rect class="d-lup" x="20" y="70" width="96" height="40" rx="6" stroke-width="2"/><text x="68" y="95" text-anchor="middle">plan.docx</text><rect class="d-rose" x="170" y="48" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="68" text-anchor="middle">plan-Ana.docx</text><rect class="d-rose" x="170" y="88" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="108" text-anchor="middle">plan v2 Kenji.docx</text><rect class="d-rose" x="170" y="128" width="150" height="30" rx="6" stroke-width="2"/><text x="245" y="148" text-anchor="middle">plan FINAL(2).docx</text><path class="d-ink" d="M117,86 L167,63" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M117,90 L167,103" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M117,94 L167,143" stroke-width="2" fill="none" marker-end="url(#m85)"/><rect class="d-panel" x="10" y="185" width="320" height="150" rx="9" stroke-width="2"/><text x="24" y="209">One shared file</text><text class="s" x="318" y="209" text-anchor="end">history and comments kept</text><rect class="d-sage" x="118" y="245" width="104" height="40" rx="6" stroke-width="2"/><text x="170" y="270" text-anchor="middle">plan (shared)</text><circle class="d-gold" cx="52" cy="265" r="22" stroke-width="2"/><text x="52" y="270" text-anchor="middle">Ana</text><circle class="d-gold" cx="288" cy="265" r="22" stroke-width="2"/><text x="288" y="270" text-anchor="middle">Kenji</text><circle class="d-gold" cx="170" cy="312" r="18" stroke-width="2"/><text x="170" y="317" text-anchor="middle">Mei</text><path class="d-ink" d="M75,265 L115,265" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M265,265 L225,265" stroke-width="2" fill="none" marker-end="url(#m85)"/><path class="d-ink" d="M170,293 L170,289" stroke-width="2" fill="none"/></svg>', alt:"Two panels. Top, Emailed copies: one file, plan.docx, has arrows to three different copies called plan-Ana.docx, plan v2 Kenji.docx and plan FINAL(2).docx, with the question: which one is current? Bottom, One shared file: Ana, Kenji and Mei all connect to a single file, plan (shared). History and comments are kept.", cap:"Copies multiply and become different. A shared file stays one file."},
       "Google Docs, Word files stored in OneDrive, and Pages documents shared through iCloud let several people edit **the same file** at the same time. Everyone sees the latest text, often with other people’s cursors moving. Comments stay attached to the right words, and the history records everything.",
       "LibreOffice Writer is different: only one person at a time can edit a Writer file, even in [[cloud-storage|cloud storage]]. Others can only read it. So take turns, or use track changes and compare (later in this lesson)."
     ]},
@@ -1033,7 +1033,7 @@ ICA.addUnit({
         ["Date, year-month-day","2026-12-02"],
         ["Whole file name","`2026-12-02 garden handbook v4.docx`"]
       ]},
-      "Yours is fine if it has the date first (year-month-day), says what the document is and which draft, and ends in .docx. Words like “final” don’t help: there is always another final."
+      "Yours is fine if it has the date first (year-month-day), says what the document is and which draft, and ends in .docx. Words like “final” don’t help: you often end up making another “final” one."
     ]},
     {h:"Common misconceptions", body:[
       {list:[
@@ -1172,7 +1172,7 @@ ICA.addUnit({
         ["Google Docs","No built-in checker. Check by hand with the checklist"],
         ["Pages","No built-in checker. Check by hand: Apple’s advice covers heading styles, image descriptions, table header rows and a table of contents"]
       ]},
-      {warn:"A checker can tell that alt text **exists**, not whether it makes sense. “photo” passes. It can’t tell whether your headings describe their sections or whether a chart’s message gets across. Always finish with a human read-through."},
+      {warn:"A checker can tell that alt text **exists**, not whether it makes sense. “photo” passes. It can’t tell whether your headings describe their sections or whether a chart’s message is clear. Always finish with a human read-through."},
       {h:"Your turn 4"},
       "Check your practice document by hand against the checklist. Open the document outline: are all the headings there, in order? Is your table’s first row a header row (you set this in Lesson 5)? Does your photo have alt text (Lesson 6)? Is any text pale? Write down anything you’d still fix.",
       "**Expected result:** if you did the earlier Your turn tasks, the headings, list, table header and alt text pass. Things a phone can’t show, such as the alt text box and whether the header row is pinned, you can check later on a computer."
@@ -1278,7 +1278,7 @@ ICA.addUnit({
         "**Tags**: hidden labels that tell screen readers what is a heading, a list, a table or a picture (with its alt text). A PDF with them is a [[tagged-pdf|tagged PDF]].",
         "**Bookmarks** built from your headings, so readers can jump around, like the outline in Lesson 1."
       ]},
-      "If your document has real structure, a good export carries it over. If it doesn’t, no export setting can add the structure afterwards.",
+      "If your document has real structure, a good export carries it over. If it doesn’t, no export setting can add the structure afterward.",
       {table:[
         ["App","Export a PDF"],
         ["Google Docs app (phone)","**⋮** → **Share & export** → **Send a copy** (or **Save as**) → **PDF**"],
@@ -1414,7 +1414,7 @@ ICA.addUnit({
       {h:"How to make pictures smaller"},
       "Shrink pictures before or after you insert them. Word has **Picture Format → Compress Pictures** (desktop), LibreOffice has **Compress** on a picture’s right-click menu, and Pages has **File → Reduce File Size**. PDF exports often let you choose a lower picture quality too. Google Docs has no compress command, so insert smaller photos to begin with: crop them, or resize them in a photo app first."
     ]},
-    {h:"Mail merge in one picture", body:[
+    {h:"Mail merge in short", body:[
       "**Mail merge** makes many personal copies of one document: letters, certificates, envelopes or labels. It combines two things:",
       {list:[
         "A **data source**: a list with one row per person and one column per detail, usually a spreadsheet table (Unit 9) or a contacts list.",
@@ -1681,8 +1681,8 @@ ICA.addUnit({
       "**What you see is a choice.** Word’s **Display for Review** offers All Markup, Simple Markup, No Markup and Original; Pages offers Markup, Markup Without Deletions and Final. None of these accept or reject anything. Word’s **For Everyone** tracks all users’ edits, **Just Mine** only yours."
      ],
      pro:[
-      {list:["**Filtering:** Word’s **Show Markup → Specific People** lets an author deal with one reviewer at a time; in Google Docs, each suggestion card names its reviewer.","**Locking tracking:** Word can lock Track Changes with a password (**Review → Track Changes → Lock Tracking**, desktop), so reviewers can’t switch it off; a document shared for review may already be locked.","**Formatting changes** can be tracked too, and in long documents create a lot of noise. Word’s Show Markup lets you hide formatting revisions while reviewing text.","**Pages and iCloud:** Apple notes that when a shared document has tracking on, people using Pages for iCloud can only view it, and you must resolve all changes before turning tracking off.","**Hidden data:** comments, tracked changes, document properties and earlier text can all travel with an editable file. Word’s **Inspect Document** (desktop: **File → Info → Check for Issues**) finds and removes them; exporting a clean PDF is another safeguard.","**Compare limits:** compare tools concentrate on text. Check layout details (columns, table widths, picture positions) by eye, and in Google Docs convert Word files to Google Docs before comparing."]},
-      {tip:"Agree on the rules of a review at the start: who edits directly, who only suggests, who decides, and the deadline. Most review chaos is a missing agreement, not a missing feature."},
+      {list:["**Filtering:** Word’s **Show Markup → Specific People** lets an author deal with one reviewer at a time; in Google Docs, each suggestion card names its reviewer.","**Locking tracking:** Word can lock Track Changes with a password (**Review → Track Changes → Lock Tracking**, desktop), so reviewers can’t switch it off; a document shared for review may already be locked.","**Formatting changes** can be tracked too, and in long documents make the page hard to read. Word’s Show Markup lets you hide formatting revisions while reviewing text.","**Pages and iCloud:** Apple notes that when a shared document has tracking on, people using Pages for iCloud can only view it, and you must resolve all changes before turning tracking off.","**Hidden data:** comments, tracked changes, document properties and earlier text can all travel with an editable file. Word’s **Inspect Document** (desktop: **File → Info → Check for Issues**) finds and removes them; exporting a clean PDF is another safeguard.","**Compare limits:** compare tools concentrate on text. Check layout details (columns, table widths, picture positions) by eye, and in Google Docs convert Word files to Google Docs before comparing."]},
+      {tip:"Agree on the rules of a review at the start: who edits directly, who only suggests, who decides, and the deadline. Most confusion in a review comes from not agreeing on the rules, not from a missing feature."},
       "**Who decides:** agree in advance that one person (usually the author or an editor) accepts and rejects, so two people don’t undo each other’s decisions."
      ]
     },

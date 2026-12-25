@@ -68,7 +68,7 @@ ICA.addUnit({
       {lead:"Once you understand something, you need to give it a shape that listeners can follow."},
       "Most clear explanations, from a two-minute answer to a long talk, have four parts:",
       {ol:["**The point.** Answer the listener’s question in one sentence, first. This is a [[point-first|point-first]] opening.","**The steps or the parts,** in an order the listener can follow. Lesson 4 shows how to do this for a process.","**An example.** One concrete case that the listener can picture. Lesson 3 covers examples and analogies.","**A check.** Find out whether the listener understood. Lesson 9 shows how."]},
-      {fig:'<svg viewBox="0 0 340 238"><rect class="d-sage" x="10" y="8" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="30" text-anchor="middle">1 The point</text><text class="s" x="170" y="48" text-anchor="middle">the answer, in one sentence</text><rect class="d-soft" x="10" y="64" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="86" text-anchor="middle">2 Steps or parts</text><text class="s" x="170" y="104" text-anchor="middle">in an order the listener can follow</text><rect class="d-gold" x="10" y="120" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="142" text-anchor="middle">3 An example</text><text class="s" x="170" y="160" text-anchor="middle">one case they can picture</text><rect class="d-rose" x="10" y="176" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="198" text-anchor="middle">4 A check</text><text class="s" x="170" y="216" text-anchor="middle">did it land?</text></svg>', alt:"Four stacked boxes: 1 the point, the answer in one sentence; 2 steps or parts, in an order the listener can follow; 3 an example, one case they can picture; 4 a check, did it land?", cap:"Point, steps or parts, example, check. The same shape works for a quick answer and for a talk."},
+      {fig:'<svg viewBox="0 0 340 238"><rect class="d-sage" x="10" y="8" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="30" text-anchor="middle">1 The point</text><text class="s" x="170" y="48" text-anchor="middle">the answer, in one sentence</text><rect class="d-soft" x="10" y="64" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="86" text-anchor="middle">2 Steps or parts</text><text class="s" x="170" y="104" text-anchor="middle">in an order the listener can follow</text><rect class="d-gold" x="10" y="120" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="142" text-anchor="middle">3 An example</text><text class="s" x="170" y="160" text-anchor="middle">one case they can picture</text><rect class="d-rose" x="10" y="176" width="320" height="48" rx="10" stroke-width="2"/><text x="170" y="198" text-anchor="middle">4 A check</text><text class="s" x="170" y="216" text-anchor="middle">did it land?</text></svg>', alt:"Four stacked boxes: 1 the point, the answer in one sentence; 2 steps or parts, in an order the listener can follow; 3 an example, one case they can picture; 4 a check, did they understand?", cap:"Point, steps or parts, example, check. The same shape works for a quick answer and for a talk."},
       "Unit 8 (“Planning what you say”) showed how to plan a whole talk around one central idea. In a short spoken explanation, the point does the same job. The *Exploring Public Speaking* authors add three standards for any informative speech: be **accurate**, **clear** and **interesting**."
     ]},
     {h:"An example: Kofi’s first try", body:[
@@ -339,7 +339,7 @@ ICA.addUnit({
       "Each row is a relationship that is true on both sides. That is the [[analogy-mapping|mapping]]: the list of parts that match."
     ]},
     {h:"Say the mapping out loud", body:[
-      "In the study in the hook, Mary Gick and Keith Holyoak (1980) gave people a medical problem: how to destroy a tumor with rays that would also harm healthy tissue on the way. Some first read a story about an army that split up and attacked a fortress from many roads at once. The medical problem has the same kind of solution: many weak rays from different sides, meeting at the tumor.",
+      "In the study in the opening question, Mary Gick and Keith Holyoak (1980) gave people a medical problem: how to destroy a tumor with rays that would also harm healthy tissue on the way. Some first read a story about an army that split up and attacked a fortress from many roads at once. The medical problem has the same kind of solution: many weak rays from different sides, meeting at the tumor.",
       "Many people solved it with the story when they were told to use it. Far fewer did when they were not told. The connection was there, but they didn’t see it.",
       "Your listeners are in the same position. So don’t just say “It’s like a pump” and move on. Say which parts match:",
       {ex:"“The heart works like a pump. A pump squeezes and pushes water through pipes. In the same way, the heart muscle squeezes and pushes blood through your blood vessels. And just as a pump has valves so that water can’t flow back, the heart has valves so that blood only goes one way.”", label:"An analogy with its mapping said out loud"},
@@ -481,7 +481,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-rose" x="10" y="8" width="320" height="44" rx="10" stroke-width="2"/><text x="170" y="35" text-anchor="middle">⚠ Warning (before)</text><rect class="d-soft" x="10" y="64" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="88" text-anchor="middle">Step: one action</text><text class="s" x="170" y="108" text-anchor="middle">verb first, number aloud, reason if needed</text><rect class="d-sage" x="10" y="132" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="156" text-anchor="middle">✓ Checkpoint (after)</text><text class="s" x="170" y="176" text-anchor="middle">“You should now see…”</text></svg>', alt:"Three stacked boxes: a warning before the step; the step itself, one action, verb first, numbered aloud, with a reason if needed; a checkpoint after it, you should now see.", cap:"Each step can have a warning before it and a checkpoint after it."}
     ]},
     {h:"Directions: landmarks as well as names", body:[
-      "Directions are the process explanation people give most often. In the study in the hook, Tom and Denis found that landmarks guided walkers better than street names. A street sign can be small or missing; a red post office is hard to miss.",
+      "Directions are the process explanation people give most often. In the study in the opening question, Tom and Denis found that landmarks guided walkers better than street names. A street sign can be small or missing; a red post office is hard to miss.",
       {ex:"“Go up Market Street, turn left on Third, right on Elm, and it’s number 214.”", label:"Before: names only"},
       {ex:"“It’s about ten minutes on foot, with two turns. Leave the station by the exit marked Market Street. Turn left, and walk past a big red post office on your right. At the fountain, turn right. The community center is the third building on your left. It has glass doors and a blue sign. If you reach the park, you’ve gone too far.”", label:"After: overview, landmarks, a checkpoint"},
       "The second version gives the overview first (“ten minutes, two turns”), one landmark for each turn, and a checkpoint for going too far. Use street names as well, if listeners will see them, but add the landmark.",
@@ -590,7 +590,7 @@ ICA.addUnit({
   /* ===================== LESSON 5 · Numbers and data out loud ===================== */
   {id:"a1u9-l5", title:"Numbers and data out loud", minutes:65,
    hook:{q:"A team leader reports on last month’s phone calls. Which version are listeners most likely to remember after hearing it once?", options:["“We answered 2,847 of 3,912 calls.”","“We answered 72.78 percent of calls.”","“We answered about three out of every four calls.”","“We answered 2,847 calls, up 312 from 2,535.”"], answer:2,
-     reveal:"**“About three out of every four.”** A listener can’t go back and reread a number. Round figures, simple fractions and one number at a time are easier to hold. On a page, the exact figures are fine; out loud, they slip away. This lesson shows how to choose, round and frame numbers so that people remember them and know what they mean."},
+     reveal:"**“About three out of every four.”** A listener can’t go back and reread a number. Round figures, simple fractions and one number at a time are easier to hold. On a page, the exact figures are fine; out loud, listeners soon forget them. This lesson shows how to choose, round and frame numbers so that people remember them and know what they mean."},
    goals:[
      "Choose fewer numbers, and round them when the exact figure doesn’t matter",
      "Give every number its unit and time",
@@ -604,19 +604,19 @@ ICA.addUnit({
       "This lesson is about **choosing and framing** numbers. **Saying** them clearly is in Unit 4 (“Clear speech: articulation and diction”), lesson 10: digits in groups, dates, prices and check-backs ({{names-numbers-spelling}}). And reading numbers critically, such as percentages and risks, is in Data Literacy, Unit 1 (“Reading numbers critically”). This lesson links to both and doesn’t repeat them."
     ]},
     {h:"Fewer, rounder numbers", body:[
-      "Use as few numbers as you can, and help each one land:",
+      "Use as few numbers as you can, and help listeners take in each one:",
       {list:["**Use one number per sentence.** Two numbers in one sentence make listeners choose which to remember. The exception is a change or a comparison, where two numbers belong together (see “Changes: from what, to what” below).","**Round when the exact figure doesn’t change the meaning.** 2,847 becomes “almost three thousand”. 72.78 percent becomes “almost three in four”. This is [[spoken-rounding|spoken rounding]].","**Keep the exact figure when it matters:** a medicine dose, a price someone must pay, a deadline, a phone number.","**Say the unit and the time.** “Twelve” means nothing. “Twelve dollars per person, per month” does.","**Say a key number twice, in two forms:** “seventy-three percent: almost three out of four”."]},
       "Round honestly. Use “about”, “almost” or “just over”, so listeners know it is rounded. Don’t round in a way that changes the story: if a vote was 48 percent to 52, “about half” hides the result."
     ]},
     {h:"Make it mean something", body:[
-      "A big number alone is hard to feel. A [[number-anchor|number anchor]] compares it to something the listener already knows.",
+      "A big number alone is hard to imagine. A [[number-anchor|number anchor]] compares it to something the listener already knows.",
       {table:[["Bare number","With an anchor"],["“The new park is four hectares.”","“The new park is almost as big as six soccer fields.”"],["“The budget is two million dollars.”","“The budget is two million dollars: about twenty dollars for each of the 100,000 people in our town.”"],["“The wait was 95 minutes.”","“The wait was about an hour and a half: as long as a feature film.”"]]},
       "Two anchors work almost everywhere: **per person** (“twenty dollars each”) and **everyday time and distance** (“a ten-minute walk”).",
       "Simple frequencies help too. “One in four” is often easier to picture than “25 percent”, because the listener can imagine four people and one of them. Data Literacy, Unit 1, calls this a [[natural-frequency|natural frequency]].",
       {tip:"Check the anchor with arithmetic before you use it. A soccer field is about 0.7 hectares, so four hectares is almost six fields."}
     ]},
     {h:"Changes: from what, to what", body:[
-      "When a number changed, say **where it started**, **where it is now**, and the change in a form listeners can feel.",
+      "When a number changed, say **where it started**, **where it is now**, and the change in a form listeners can picture.",
       {ex:"Weak: “Bus delays went up 25 percent.”\nBetter: “Last year, about 40 buses a week were late. This year, it’s about 50: ten more each week, or a quarter more.”", label:"A change, out loud"},
       "Be careful with changes described only as percentages. “The risk doubled” sounds frightening, but it could mean from 1 in 10,000 to 2 in 10,000. Give the starting point too. The difference between a [[relative-change|relative change]] (“doubled”, “up 25 percent”) and an [[absolute-change|absolute change]] (“ten more buses”) is covered in Data Literacy, Unit 1 ({{absolute-relative-risk}})."
     ]},
@@ -773,7 +773,7 @@ ICA.addUnit({
       "The definition of hand hygiene and the two methods are gone; experienced nurses know them. The change and its reason stay, and the question invites their experience."
     ]},
     {h:"Mixed groups: a layered explanation", body:[
-      "Most real groups are mixed: a team with new and experienced members, a family, a neighborhood meeting. Aiming at the middle often loses both ends. A [[layered-explanation|layered explanation]] works better for a [[mixed-audience|mixed audience]]:",
+      "Most real groups are mixed: a team with new and experienced members, a family, a neighborhood meeting. Aiming at the middle often loses the people at both ends. A [[layered-explanation|layered explanation]] works better for a [[mixed-audience|mixed audience]]:",
       {ol:["**The headline,** in plain words, for everyone. Use one or two sentences.","**The core,** at the level the newest people need, with an example. Keep it short, so experts don’t lose patience.","**The deep layer,** offered, not forced: “For anyone who wants the details, I’ll stay after the meeting”, or a handout, or a link."]},
       {fig:'<svg viewBox="0 0 340 214"><rect class="d-sage" x="10" y="8" width="320" height="56" rx="10" stroke-width="2"/><text x="170" y="32" text-anchor="middle">1 Headline</text><text class="s" x="170" y="52" text-anchor="middle">for everyone, plain words</text><rect class="d-soft" x="30" y="76" width="280" height="56" rx="10" stroke-width="2"/><text x="170" y="100" text-anchor="middle">2 Core</text><text class="s" x="170" y="120" text-anchor="middle">at the newest person’s level, short</text><rect class="d-gold" x="50" y="144" width="240" height="56" rx="10" stroke-width="2"/><text x="170" y="168" text-anchor="middle">3 Deep layer</text><text class="s" x="170" y="188" text-anchor="middle">offered: after, handout, link</text></svg>', alt:"Three stacked boxes, each narrower than the one above: 1 headline, for everyone, in plain words; 2 core, at the newest person’s level, short; 3 deep layer, offered after the talk, in a handout or a link.", cap:"Everyone hears the headline. Fewer people need each deeper layer."},
       "Two more habits help in mixed groups:",
@@ -888,7 +888,7 @@ ICA.addUnit({
       "Mayer and his colleagues have tested many design principles. Three of them matter most when you speak:",
       {list:["**Cut the extras.** People learn more deeply when material that isn’t needed is left out. A funny photo or an interesting side fact can pull attention away from the point. Digital Foundations calls these [[seductive-details|seductive details]]. Mayer calls this the coherence principle.","**Signal what matters.** The [[signaling-principle|signaling principle]]: cues that highlight the important parts help people learn. Point, highlight, circle, or say “Look at the red bar.”","**Don’t put your words on the screen as well.** The [[redundancy-principle|redundancy principle]]: adding on-screen text that repeats your narration doesn’t help people learn more deeply. A few labels are fine; full sentences that you then read aloud are not."]},
       "A fourth point follows from Mayer’s research too: **talk about a picture while people can see it**, not before you show it or after you take it away.",
-      {tip:"If your slide has full sentences, people will read them while you talk, and they will hear less of what you say. Keep the sentences in your mouth and the picture on the screen."},
+      {tip:"If your slide has full sentences, people will read them while you talk, and they will hear less of what you say. Say the sentences, and show only the picture on the screen."},
       "Live captions are a different matter. They help people who are deaf or hard of hearing, and anyone in a noisy room or with a weak connection. If your meeting tool offers captions, turn them on."
     ]},
     {h:"Introduce, show, explain", body:[
@@ -909,7 +909,7 @@ ICA.addUnit({
       "A model is at the start of the next part."
     ]},
     {h:"Check Your turn 1", body:[
-      "**Answer to Your turn 1.** The problems: the photo is an extra with no link to the rule (a seductive detail); the slide repeats his words in full sentences (redundancy); he faces the screen and reads, so nobody sees his face and the slide does the talking.",
+      "**Answer to Your turn 1.** The problems: the photo is an extra with no link to the rule (a seductive detail); the slide repeats his words in full sentences (redundancy); he faces the screen and reads, so nobody sees his face, and the slide delivers the message instead of him.",
       {ex:"Slide: three short labels with small icons: “Book 7 days ahead (was 14)” · “Max 2 bookings” · “Cancel 24 h before”.\n\nSiddharth (facing the members): “Three changes to court bookings from May first. (pause) First, the top line: you can book up to seven days ahead, not fourteen. Second: at most two bookings at a time. And third, the one people forget: if you can’t come, cancel at least a day before. Otherwise, it counts as one of your two.”", label:"Model slide and script"},
       "The slide now has labels, not sentences. Siddharth signals where to look (“the top line”) and explains each change in his own words, facing the room."
     ]},
@@ -1057,7 +1057,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"“OK, let’s move your plant into the bigger pot. At the end, it’ll be a bit lower than the rim, with fresh soil all around. Did you water it earlier? Good, that keeps the soil together. First, hold the plant at the base of the stem, between two fingers, and turn the old pot upside down. Tell me when you’ve got it. (pause) Now tap the edge of the pot on the table until it slides out. (pause) Out? Great. Look at the roots. Are they going round in circles? (pause) Yes? That means the old pot was too small. Loosen them gently with your fingers. (pause) Now put a little soil in the new pot, about two or three centimeters. (pause) Put the plant in. The soil should be about two centimeters below the rim, so there’s room for water. (pause) Fill in around the sides and press lightly. (pause) Last step: water it until a little comes out of the bottom.”", label:"Model answer (about 90 seconds)"},
-      "The pauses do real work: on the phone, they are the only way to know your friend is still with you."
+      "The pauses really matter: on the phone, they are the only way to know your friend is still with you."
     ]},
     {h:"Your turn 3: plan I do, we do, you do", body:[
       {h:"Your turn 3"},
@@ -1283,7 +1283,7 @@ ICA.addUnit({
    ],
    learn:[
     {h:"Questions are part of the explanation", body:[
-      {lead:"Questions show you which part of your explanation didn’t land. They are a second chance to explain it."},
+      {lead:"Questions show you which part of your explanation your listeners didn’t understand. They are a second chance to explain it."},
       "Questions come in many places: after a talk at work, at a parents’ meeting, after you give directions, in a job interview. Academic Language, Unit 4 (“Listening and speaking for study”), covers [[q-and-a|Q&A]] after academic presentations. This lesson covers any explanation, and the moments that make people nervous: the question you can’t answer, and the question that sounds like an attack.",
       "The same skills from earlier lessons help here: the point first (lesson 1), the listener’s level (lessons 2 and 6), an example (lesson 3) and a check (lesson 9)."
     ]},
@@ -1463,7 +1463,7 @@ ICA.addUnit({
       {ex:"“Second, how to borrow. There are four steps. Step one, join: online or at the desk, for twenty dollars a year. Or it’s free if you volunteer three hours a year. Step two, reserve the tool online, or just come in. It’s open Saturdays from ten to two, and Wednesday evenings from five to eight. Step three, pick it up, and get the safety check if it’s a power tool. Step four, bring it back clean within a week. If it’s late, it’s a dollar a day, so put the date in your phone. You can borrow up to three tools at a time, so for a weekend project you could take a drill, a ladder and a garden rake together.”", label:"Model talk, part 2"}
     ]},
     {h:"Model talk: the numbers and the closing", body:[
-      {ex:"“So, a quick check. Imagine you need a ladder next Saturday. What would you do? (pause) Exactly: join if you haven’t, reserve it online, pick it up on Saturday, and bring it back by the next Saturday.\n\nThird, how it’s going. The library has about six hundred members now. Last year, people borrowed tools about three thousand times. That’s around sixty loans a week, or about one every seven minutes while it’s open. So it’s busy, especially on Saturdays. What does that mean for you? If you want a popular tool, like the carpet cleaner, reserve it a few days ahead, so it’s on the shelf when you arrive. And if twenty dollars is a stretch, remember the other way to join: three hours of volunteering a year, and your membership is free. That’s one Saturday morning at the desk.\n\nSo, to sum up: for twenty dollars a year, you can borrow up to three tools for a week, from a library right here in this building. The next time you need a drill for one afternoon, come on a Saturday and borrow one. Thank you.”", label:"Model talk, part 3 (about 4 minutes in all)"},
+      {ex:"“So, a quick check. Imagine you need a ladder next Saturday. What would you do? (pause) Exactly: join if you haven’t, reserve it online, pick it up on Saturday, and bring it back by the next Saturday.\n\nThird, how it’s going. The library has about six hundred members now. Last year, people borrowed tools about three thousand times. That’s around sixty loans a week, or about one every seven minutes while it’s open. So it’s busy, especially on Saturdays. What does that mean for you? If you want a popular tool, like the carpet cleaner, reserve it a few days ahead, so it’s on the shelf when you arrive. And if twenty dollars is hard for you to pay, remember the other way to join: three hours of volunteering a year, and your membership is free. That’s one Saturday morning at the desk.\n\nSo, to sum up: for twenty dollars a year, you can borrow up to three tools for a week, from a library right here in this building. The next time you need a drill for one afternoon, come on a Saturday and borrow one. Thank you.”", label:"Model talk, part 3 (about 4 minutes in all)"},
       "Notice the tools: a level check, the point and why it matters in the first few sentences, an analogy with its limit, an example from a neighbor’s week, numbered steps, one check, rounded numbers with a comparison, and a closing that repeats the point. Your talk will be different. Compare it with the rubric, not with this model."
     ]},
     {h:"Your turn 3: answer the questions", body:[
@@ -1573,7 +1573,7 @@ ICA.addUnit({
      {t:"Nothing; a percentage already gives the size of the change", why:"A percentage alone isn’t enough. Listeners can’t judge the change if they don’t know how high the risk was before."},
      {t:"The starting point and the new level, such as 2 to 3 in 1,000", ok:true, why:"With the actual numbers, listeners can see how big the change really is."},
      {t:"A stronger word, such as “a huge rise”", why:"It sounds more dramatic, but listeners don’t learn anything new."},
-     {t:"The same percentage again, more slowly, so it sinks in", why:"Listeners still don’t know how high the risk was before, even if they hear the percentage twice."}]},
+     {t:"The same percentage again, more slowly, so they remember it", why:"Listeners still don’t know how high the risk was before, even if they hear the percentage twice."}]},
    {id:"a1u9-cp07", lesson:"a1u9-l6", level:2, q:"Comfort explains a new process to a mixed team. Which plan fits lesson 6?", options:[
      {t:"The beginner version, slowly, for everyone, with all the exceptions included", why:"The experts lose patience, and the beginners get lost in all the exceptions."},
      {t:"A plain headline, a short core with an example, and more detail offered after", ok:true, why:"In a layered explanation like this, both the beginners and the experts get what they need."},
@@ -1699,7 +1699,7 @@ ICA.addUnit({
     levels:{
      starter:["People often understand better from words plus a picture than from words alone. The picture can be a sketch, a photo, a map, a chart or an object.",
       "Introduce it, show it, pause, point to one part at a time, explain, and move on.",
-      {key:"Keep the sentences in your mouth and the picture on the screen."}],
+      {key:"Say the sentences, and show only the picture on the screen."}],
      builder:["Richard Mayer’s research on multimedia learning gives several principles. **Multimedia**: words and graphics together beat words alone. **Coherence**: cut material that isn’t needed. **Signaling**: highlight what matters. **Redundancy**: adding on-screen text that repeats your narration doesn’t help people learn more deeply. Talk about a picture while people can see it.",
       "Face the people, not the screen. Low-tech visuals work well: a sketch drawn step by step, an object held still, a handout given before (if people need it) or after (if it would distract)."],
      pro:["On a video call, say what is on the screen, move the pointer slowly and say where it is, zoom in, and stop sharing when you are done.",

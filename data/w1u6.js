@@ -185,7 +185,7 @@ ICA.addUnit({
       ]},
       {h:"Five kinds of words that do no job", body:[
         {table:[["Kind","Before","After"],["[[filler-phrase|Filler phrases]]","due to the fact that · in order to · at this point in time · in the event that","because · to · now · if"],["[[redundant-pair|Redundant pairs]]","each and every · first and foremost · any and all","each · first · any"],["[[redundant-modifier|Redundant modifiers]]","completely finished · past history · advance planning","finished · history · planning"],["[[stacked-hedge|Stacked hedges]]","might possibly perhaps","might"],["[[throat-clearing|Throat-clearing]]","I am writing to let you know that the office is closed","The office is closed"]]},
-        "A redundant pair joins two words that mean the same thing. A redundant modifier adds a word that the next word already includes: “finished” already means complete. In a stacked hedge, one word of doubt is enough. Throat-clearing (Unit 5) warms up before the point."
+        "A redundant pair joins two words that mean the same thing. A redundant modifier adds a word that the next word already includes: “finished” already means complete. In a stacked hedge, one word of doubt is enough. Throat-clearing (Unit 5) is a slow start that delays the point."
       ]},
       {h:"Before and after: one sentence", body:[
         {ex:"I am writing this message in order to let everyone know that, due to the fact that the elevator is currently being repaired at this point in time, it might possibly be necessary for each and every resident to use the stairs until the repairs are completely finished, which is expected to be on Friday.", label:"Before: 55 words"},
@@ -206,7 +206,7 @@ ICA.addUnit({
       {h:"Cut bigger: sentences and paragraphs", body:[
         "After single words, look at whole sentences and paragraphs. These cuts save the most words.",
         {list:["**Repeats.** Cut a sentence that says again what the last one said (“As mentioned above…”).","**The obvious.** Cut a sentence such as “Email is an important way to communicate at work.” The reader already knows it.","**Parts that don’t serve the purpose.** Cut the history of the club from an email about the next meeting."]},
-        "Cutting a sentence you like can be hard. Keep a scraps file: paste what you cut there. You can use it later, and you rarely will.",
+        "Cutting a sentence you like can be hard. Keep a scraps file: paste what you cut there. You can use it later, although you rarely will.",
         "The novelist Stephen King describes a rule in his book *On Writing* (2000). He learned it from an editor’s note early in his career: the second draft is the first draft minus 10%. It is a rough target, not a law. But it makes you look for the weakest parts."
       ]},
       {h:"What not to cut", body:[
@@ -468,7 +468,7 @@ ICA.addUnit({
       ]},
       {h:"Give feedback that helps", body:[
         "When someone asks you for **[[peer-feedback|feedback]]**, answer their questions first. Then:",
-        {list:["**Say what works, exactly.** “The first line tells me what you want” helps more than “Nice!”","**Describe your reading.** “I got lost here.” “I expected the date earlier.” This is **[[reader-response-feedback|reader-response feedback]]**: it tells the writer what happened in a reader’s head, which only a reader can know.","**Suggest a change, if they want it.** “Try moving the request to the start.” This is **[[directive-feedback|directive feedback]]**. Use it when you are sure, and when the writer asked for suggestions.","**Choose two or three points.** Twenty comments bury the important ones.","**Fit the stage.** On an early draft, comment on purpose and order, not commas."]},
+        {list:["**Say what works, exactly.** “The first line tells me what you want” helps more than “Nice!”","**Describe your reading.** “I got lost here.” “I expected the date earlier.” This is **[[reader-response-feedback|reader-response feedback]]**: it tells the writer what happened in a reader’s head, which only a reader can know.","**Suggest a change, if they want it.** “Try moving the request to the start.” This is **[[directive-feedback|directive feedback]]**. Use it when you are sure, and when the writer asked for suggestions.","**Choose two or three points.** Twenty comments bury the important ones.","**Match the stage of the draft.** On an early draft, comment on purpose and order, not commas."]},
         {table:[["Less helpful","More helpful"],["Good!","The first line tells me exactly what you need. Keep it."],["Confusing.","In paragraph 2, I couldn’t tell which meeting you meant."],["Too long.","Paragraphs 3 and 4 say the same thing. I’d keep one."]]},
         "Be kind and honest at the same time by talking about the text, not the person. “This sentence is hard to follow” is about the text. “You write confusingly” is about the person."
       ]},
@@ -750,7 +750,7 @@ ICA.addUnit({
       {h:"Compare your two versions", body:[
         "Your version may be different from the model and still work well. Check it against the rubric, not against the model.",
         "Open your final request in the lab and tap **⇄ Before and after** at the top of the task. **Both texts** shows your two versions, with the word counts and the text checks for both. **Changes marked** shows what you added and cut. Then answer in notes or on paper:",
-        {ol:["Where is the request in each version?","What did you add, cut and move?","If you listened in lesson 3, what did reading aloud catch?","If you wrote a checklist, which line found the most?","If Sam had ten seconds, which version would get a yes? Why?","What will you do differently next time you revise?"]},
+        {ol:["Where is the request in each version?","What did you add, cut and move?","If you listened in lesson 3, what did reading aloud catch?","If you wrote a checklist, which line found the most mistakes?","If Sam had ten seconds, which version would get a yes? Why?","What will you do differently next time you revise?"]},
         "**What you might notice:** your starting version may keep Riley’s order and only soften the words. Your final version may move the request to the top, add the deadline, and cut the apologies. It may end up shorter, even with two reasons added.",
         {h:"Common mistakes"},
         {table:[["Mistake","Better"],["Using AI where your own work is required","Check the rules first, and say how you used it"],["A note that says only “I used AI”","Say what the tool did, and what you did"],["Copying a 2023 format from an old guide","Check the style guide’s current page"],["Listing the tool as the author","In APA, the company is the author; in MLA, there is no author"],["Judging your final version against the model","Check it against the rubric and your first draft"]]}

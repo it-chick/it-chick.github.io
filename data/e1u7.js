@@ -16,7 +16,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 ===================== */
   {id:"e1u7-l1", title:"Reports, questions and claims", minutes:50,
-   hook:{q:"A teacher at a Japanese university sets a 「[期末]{きまつ}レポート」 (end-of-term report). Which of these is the teacher most likely **not** looking for?", options:["A clear question, and an answer to it","Evidence from sources, with citations","Your impressions of the class (「[感想]{かんそう}」)","Writing in である style"], answer:2, reveal:"**Your impressions.** Japanese university writing guides repeat one sentence again and again: 「レポートは[感想文]{かんそうぶん}ではない」 (a report is not an impressions essay). At school, many students write [読書]{どくしょ}[感想文]{かんそうぶん} about books they read, so the first university report often slips into “I learned a lot and was moved”. A report instead answers a question with evidence and reasoning. That surprises Japanese first-year students too, so you are in good company. This lesson shows what a report is, the main kinds, and how to turn a topic into a question and a claim."},
+   hook:{q:"A teacher at a Japanese university sets a 「[期末]{きまつ}レポート」 (end-of-term report). Which of these is the teacher most likely **not** looking for?", options:["A clear question, and an answer to it","Evidence from sources, with citations","Your impressions of the class (「[感想]{かんそう}」)","Writing in である style"], answer:2, reveal:"**Your impressions.** Japanese university writing guides repeat one sentence again and again: 「レポートは[感想文]{かんそうぶん}ではない」 (a report is not an impressions essay). At school, many students write [読書]{どくしょ}[感想文]{かんそうぶん} about books they read, so the first university report often slips into “I learned a lot and was moved”. A report instead answers a question with evidence and reasoning. That surprises Japanese first-year students too, so you are not the only one. This lesson shows what a report is, the main kinds, and how to turn a topic into a question and a claim."},
    goals:[
      "Explain how a レポート differs from a 感想文 and from a reflection sheet",
      "Recognize 説明型, 論証型 and 報告型 tasks from the wording of the assignment",
@@ -64,7 +64,7 @@ ICA.addUnit({
       "Evidence needs care. One friend’s story or your own experience is an example, not proof. A claim like 「若者は本を読まなくなった」 needs a source such as a published survey, and the source needs a citation (Lesson 3)."
     ]},
     {h:"Common slips, and how to avoid them", body:[
-      {list:["**The report is a list of quotations.** Sources should support *your* answer, not replace it. After each source, say what it shows for your question.","**No question, just a topic.** 「SNSについて」 is a title, not a 問い. Without a question, the report wanders.","**The claim appears only at the end, as a surprise.** In reports, say where you are going in the introduction.","**Personal feelings as evidence.** 「私も疲れている」 does not show that students in general are tired.","**Ignoring the conditions.** A brilliant report at twice the 字数 or in the wrong format can lose points."]},
+      {list:["**The report is a list of quotations.** Sources should support *your* answer, not replace it. After each source, say what it shows for your question.","**No question, just a topic.** 「SNSについて」 is a title, not a 問い. Without a question, the report has no direction.","**The claim appears only at the end, as a surprise.** In reports, say where you are going in the introduction.","**Personal feelings as evidence.** 「私も疲れている」 does not show that students in general are tired.","**Ignoring the conditions.** A brilliant report at twice the 字数 or in the wrong format can lose points."]},
       {key:"A レポート answers a question (問い) with a claim (主張) supported by evidence (根拠), in the format the task asks for."}
     ]}
    ],
@@ -159,11 +159,11 @@ ICA.addUnit({
       {lead:"A report is like a guided walk: tell people where you’re going, take them there, then remind them where they’ve been."},
       "Almost every Japanese report has three parts. Formal names are **[序論]{じょろん}** (*joron*, introduction), **[本論]{ほんろん}** (*honron*, main body) and **[結論]{けつろん}** (*ketsuron*, conclusion). Many reports and papers use friendlier headings for the first and last: **[[hajimeni|はじめに]]** (introduction) and **[[owarini|おわりに]]** (closing). The job is the same either way.",
       {fig:'<svg viewBox="0 0 340 360"><text x="170" y="20" text-anchor="middle">The three parts and their jobs</text><rect class="d-lup" x="70" y="34" width="200" height="78" rx="8" stroke-width="2"/><text x="170" y="56" text-anchor="middle">序論 / はじめに</text><text class="s" x="170" y="76" text-anchor="middle">背景 → 問い → 目的</text><text class="s" x="170" y="94" text-anchor="middle">→ 構成の予告</text><rect class="d-sage" x="14" y="124" width="312" height="140" rx="8" stroke-width="2"/><text x="170" y="146" text-anchor="middle">本論</text><text class="s" x="170" y="164" text-anchor="middle">evidence and reasoning, one point per section</text><rect class="d-panel" x="30" y="176" width="88" height="72" rx="4"/><text class="s" x="74" y="208" text-anchor="middle">段落</text><text class="s" x="74" y="226" text-anchor="middle">point 1</text><rect class="d-panel" x="126" y="176" width="88" height="72" rx="4"/><text class="s" x="170" y="208" text-anchor="middle">段落</text><text class="s" x="170" y="226" text-anchor="middle">point 2</text><rect class="d-panel" x="222" y="176" width="88" height="72" rx="4"/><text class="s" x="266" y="208" text-anchor="middle">段落</text><text class="s" x="266" y="226" text-anchor="middle">point 3</text><rect class="d-gold" x="70" y="276" width="200" height="78" rx="8" stroke-width="2"/><text x="170" y="298" text-anchor="middle">結論 / おわりに</text><text class="s" x="170" y="318" text-anchor="middle">まとめ → 主張の再提示</text><text class="s" x="170" y="336" text-anchor="middle">→ 今後の課題</text></svg>', alt:"Three stacked boxes. The narrow top box, 序論 or はじめに, holds background, question, aim and a preview of the structure. The wide middle box, 本論, holds evidence and reasoning in several paragraphs, one point each. The narrow bottom box, 結論 or おわりに, holds a summary, the restated claim and remaining issues.", cap:"The body is the widest part: most of the length goes there."},
-      "How long should each part be? A rough guide many teachers use: the 本論 takes most of the space. The introduction and conclusion are short, often around a tenth each in a short report. It is a rule of thumb, not a rule.",
+      "How long should each part be? A rough guide many teachers use: the 本論 takes most of the space. The introduction and conclusion are short, often around a tenth each in a short report. It helps you plan, but it isn’t a fixed rule.",
       "Longer theses add sections: a review of earlier research ([先行研究]{せんこうけんきゅう}), method, results and 考察. Unit 6 shows that fuller structure in {{japanese-paper-structure}}; a short report is a small version of it."
     ]},
     {h:"Phrases that do the jobs", body:[
-      "Japanese reports use a small set of stock phrases for each job. Using them is not copying; it is what readers expect, and it makes your structure visible.",
+      "Japanese reports use a small set of standard phrases for each job. Using them is not copying; it is what readers expect, and it makes your structure visible.",
       {table:[["Job","Typical phrase"],["Background (背景)","近年、～が注目されている。"],["Question (問い)","では、～はなぜ～のだろうか。"],["Aim (目的)","本レポートの目的は、～を明らかにすることである。"],["Preview (構成の予告)","以下、まず～を整理し、次に～を検討する。"],["Point in the body","第一に、～。第二に、～。"],["Summary (まとめ)","以上、本レポートでは～について検討した。"],["Remaining issues (今後の課題)","今後の課題として、～が挙げられる。"]]},
       "A question in the introduction can end in 「～のだろうか」. It is a rhetorical question that sets up what the report will answer, and it is normal in Japanese academic writing. The answer must come later, in the body and conclusion.",
       {ex:"　近年、大学生のアルバイト時間が長くなっているといわれる。では、長時間のアルバイトは学業にどのような影響を与えるのだろうか。本レポートの目的は、アルバイト時間と学業成績の関係を明らかにすることである。以下、第2節で先行研究を整理し、第3節で公開されている調査データを分析する。", label:"A short はじめに: background, question, aim, preview"},
@@ -206,7 +206,7 @@ ICA.addUnit({
       {t:"本レポートの目的は、アルバイト時間と学業成績の関係を明らかにすることである。", why:"After the question comes the aim (目的), which says what the report will do about it."},
       {t:"以下、第2節で先行研究を整理し、第3節で調査データを分析する。", why:"The preview of the structure (構成の予告) usually ends the introduction and leads into section 2."}
     ]},
-    {id:"e1u7-l2-x2", type:"match", q:"Match each stock phrase to the job it does in a report.", pairs:[
+    {id:"e1u7-l2-x2", type:"match", q:"Match each standard phrase to the job it does in a report.", pairs:[
       ["近年、～が注目されている。","Gives the background","近年 means “in recent years”. Together with 注目されている, it shows the reader why the topic matters now."],
       ["本レポートの目的は、～を明らかにすることである。","States the aim","When you state the aim of a report, 目的は…ことである is the standard sentence frame."],
       ["以下、まず～を整理し、次に～を検討する。","Previews the structure","以下 means “below”, and まず…次に… tells the reader the order of what follows."],
@@ -258,7 +258,7 @@ ICA.addUnit({
        "Write numbered headings: 1. はじめに … おわりに, 参考文献.",
        "Under each body heading, write the one sentence that section must show."
      ], write:"Title… 1. はじめに… 2.… 3.… 4.… 5. おわりに… 参考文献"},
-     {t:"Draft a はじめに with four moves", how:[
+     {t:"Draft a はじめに with four parts", how:[
        "Write one sentence each for 背景, 問い, 目的 and 構成の予告, using the phrases in this lesson as frames.",
        "Join them into one paragraph with a one-character indent and no line breaks inside it.",
        "Check: does the reader know your question and where the report is going after these four sentences?"
@@ -329,7 +329,7 @@ ICA.addUnit({
       {key:"Mark quoted words with 「」 and give the page; report ideas in your own words with the source; choose the reporting verb deliberately; read the original instead of 孫引き."}
     ]},
     {h:"Keep your own voice next to the source", body:[
-      "After citing, say what the source means for your question. That is where your thinking shows, and it is what marks a report out from a collection of quotations.",
+      "After citing, say what the source means for your question. That is where your thinking shows, and it is what makes a report different from a collection of quotations.",
       {table:[["Move","Phrase"],["Agree and build","この指摘は、～という点で重要である。"],["Limit","ただし、この調査は～に限られている。"],["Connect two sources","山田（2020）と佐藤（2021）の結果は、～という点で一致している。"],["Disagree politely","しかし、～を考えると、この主張には検討の余地がある。"]]},
       "Readers should always know who is speaking: the source (～によると, ～と述べている) or you (～と考えられる, ～といえる). Unit 5’s sentence endings ({{sentence-endings-japanese}}) are how you show it."
     ]}
@@ -588,7 +588,7 @@ ICA.addUnit({
       {tip:"Some uses are allowed in many courses, if any are allowed. Examples are looking up a word, checking whether a phrase is 話し言葉, or asking for example sentences that you then check in a dictionary. Some uses are almost never allowed. An example is having the tool write or rewrite paragraphs you submit."}
     ]},
     {h:"The final check: 提出前チェックリスト", body:[
-      "Before you submit, read the whole report once more, ideally the next day and aloud. Japanese first-year students are taught to do this too, and everyone finds something. Check one thing at a time:",
+      "Before you submit, read the whole report once more, ideally the next day and aloud. Japanese first-year students are taught to do this too, and everyone finds something to fix. Check one thing at a time:",
       {table:[["Area","Check"],["Question and claim","Is the 問い clear in the はじめに? Does the conclusion answer it?"],["Paragraphs","Does each paragraph have one topic, with the 中心文 first? Is it indented one character (一字下げ)? Do new lines come only between paragraphs?"],["Style","Is the report in である style throughout ([[dearu-tai|である体]])? Is it free of 話し言葉 ([[hanashikotoba|話し言葉]])? Are there few or no ～と思う endings?"],["Sources","Is every quotation in 「」 with a page? Is every idea cited? Have you avoided 孫引き?"],["References","Does every citation appear in the list, and every entry in the text? Is there one format, in the right order?"],["Notation","Is there one punctuation pair? Are 全角・半角 consistent? Have you fixed typos and kanji conversion errors?"],["Conditions","字数, format, cover or header (授業名, 学籍番号, 氏名), page numbers, file name, deadline"],["Tools","Did you use tools only as allowed, and disclose them if required?"]]},
       "Conversion errors deserve their own check: Japanese input converts kana to kanji, and the wrong kanji (変換ミス, such as 以外 for 意外, or 機会 for 機械) passes every spell-checker. Reading aloud slowly catches many of them. Research Skills and Academic English give general [[proofreading]] advice in {{editing-proofreading}}.",
       {key:"Write by the rules the sheet or course sets, cite everything you take, use tools only as allowed and say so, keep your own voice, and check one thing at a time before you submit."}
@@ -732,7 +732,7 @@ ICA.addUnit({
      {t:"Nothing, as long as the papers are in Japanese", why:"The language doesn’t matter. Kenji has to check that each source exists and says what he reports."}]}
   ],
   codex:[
-   {id:"japanese-report-structure", title:"Japanese reports: kinds, questions and structure", aka:["レポートの書き方","序論・本論・結論","はじめに・おわりに","期末レポート","卒業論文"], tags:["academic Japanese","writing","reports"], summary:"What a レポート is (and how it differs from a 感想文), the three common kinds, reading the task, building a 問い and 主張, and the three-part structure with its stock phrases.",
+   {id:"japanese-report-structure", title:"Japanese reports: kinds, questions and structure", aka:["レポートの書き方","序論・本論・結論","はじめに・おわりに","期末レポート","卒業論文"], tags:["academic Japanese","writing","reports"], summary:"What a レポート is (and how it differs from a 感想文), the three common kinds, reading the task, building a 問い and 主張, and the three-part structure with its standard phrases.",
     levels:{
      starter:[
       "A **レポート** is the most common writing assignment at Japanese universities. It answers a question with evidence and reasoning. It is not a 感想文 (an essay about your impressions), which is what many students write at school, and what many first reports accidentally become.",
@@ -749,8 +749,8 @@ ICA.addUnit({
      ],
      pro:[
       "The 説明型・論証型・報告型 classification is a teaching tool used in many Japanese writing guides and first-year writing courses; the names vary (for example 調査報告型 or 意見論述型), and real tasks often combine types. Lab reports (実験レポート) follow a fixed order close to a paper: 目的・方法・結果・考察, sometimes with 原理 or 結論. Longer theses (卒業論文, 修士論文) add a literature review (先行研究) and a methods section, and are usually organized into chapters (章) and sections (節); see {{japanese-paper-structure}}.",
-      "Proportions are a matter of judgment. A common rule of thumb gives the introduction and conclusion about a tenth each in a short report, with the rest in the body; it is not a fixed rule. What is consistently taught is that the conclusion introduces nothing new except clearly labeled limitations (今後の課題).",
-      "Japanese essays and columns sometimes delay the main point (起承転結 is often cited as a traditional pattern for essays and stories). Academic writing guides in Japan generally advise against it for reports: state the question and the aim in the introduction, and the answer clearly in the conclusion. Learners from writing traditions that build slowly toward a point, and learners from English-medium traditions that state a thesis early, both find this familiar in parts.",
+      "Proportions are a matter of judgment. A common rough guide gives the introduction and conclusion about a tenth each in a short report, with the rest in the body; it is not a fixed rule. What is consistently taught is that the conclusion introduces nothing new except clearly labeled limitations (今後の課題).",
+      "Japanese essays and columns sometimes delay the main point (起承転結 is often cited as a traditional pattern for essays and stories). Academic writing guides in Japan generally advise against it for reports: state the question and the aim in the introduction, and the answer clearly in the conclusion. Learners from writing traditions that build slowly toward a point, and learners from English-medium traditions that state a thesis early, will both find parts of this familiar.",
       "Length rules use characters (字), not words. 「～字以内」 is a maximum; 「～字程度」 is approximate, and teachers differ on how much variation they accept; 「～字以上」 is a minimum. Word processors count spaces and half-width characters in their own ways, so ask what counts if the limit is tight."
      ]},
     related:["japanese-paragraphs","quoting-in-japanese","japanese-paper-structure","academic-writing"],
@@ -767,7 +767,7 @@ ICA.addUnit({
      ],
      builder:[
       {table:[["Part","Example"],["中心文","アルバイトの長時間化は、学習時間の減少につながる可能性がある。"],["支持文","佐藤（2021）の調査では、週20時間以上働く学生は、授業外の学習時間が短かった。"],["支持文","また、深夜のアルバイトは睡眠不足を招くと指摘されている（田中 2019）。"],["Closing","したがって、アルバイトの時間帯にも注目する必要がある。"]]},
-      "(These are practice sources.) Test a paragraph by reading only its first sentence: does it say what the paragraph shows? Then check every other sentence supports that point. A sentence on a different topic goes to another paragraph.",
+      "(These are practice sources.) Test a paragraph by reading only its first sentence: does it say what the paragraph shows? Then check that every other sentence supports that point. A sentence on a different topic goes to another paragraph.",
       "In a word processor, indent by typing one full-width space or by setting a one-character first-line indent. Headings are not indented. Avoid pressing Enter after every sentence, a habit from chat apps that hides the structure.",
       "Link paragraphs with 接続詞 at their start: まず・次に・最後に, 第一に・第二に, さらに・また, 一方・しかし, 以上のように. Avoid spoken openers (でも, だから, sentence-initial なので). A reverse outline (the first sentence of every paragraph, listed) shows whether the argument flows.",
       "Length: no fixed number, but a one-sentence paragraph rarely makes and supports a point, and a paragraph that fills a page usually holds two topics. If you can’t state a paragraph’s point in one sentence, split it."

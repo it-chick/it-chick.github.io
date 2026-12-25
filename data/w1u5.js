@@ -83,7 +83,7 @@ ICA.addUnit({
     ]},
     {h:"Reverse outlines: check the shape you wrote", body:[
       {lead:"An outline plans the shape before you write. A reverse outline checks the shape after you write."},
-      "A **[[reverse-outline|reverse outline]]** is an outline made from a draft. You don’t plan it; you read it off what you wrote. It shows the structure you actually have, which is often different from the one you meant.",
+      "A **[[reverse-outline|reverse outline]]** is an outline made from a draft. You don’t plan it; you work it out from what you wrote. It shows the structure you actually have, which is often different from the one you meant.",
       {ol:["Number the paragraphs of your draft.","For each paragraph, write one short line: what it **says**.","Next to that, write what the paragraph **does** in the whole piece: gives the main point, gives background, gives an example, answers a worry, asks for action.","Read only your lines, from top to bottom. Is the main point early? Do two paragraphs do the same job? Does one paragraph do two jobs? Is anything missing?"]},
     ]},
     {h:"Bilal’s reverse outline", body:[
@@ -187,14 +187,14 @@ ICA.addUnit({
   /* ===================== LESSON 2 · Openings: the point first ===================== */
   {id:"w1u5-l2", title:"Openings: the point first", minutes:65,
    hook:{q:"In a 1997 study of how people read web pages, what share of the test users read a new page word by word?", options:["About 1 in 6","About half","Almost all of them"], answer:0,
-     reveal:"**About 1 in 6.** In Jakob Nielsen’s 1997 study, 16% of the test users read word by word, and 79% always scanned a new page first. The study is old, but later work by the same research group still finds that people scan first and read closely only when a page seems worth it. So the first lines of anything you write carry the most weight."},
+     reveal:"**About 1 in 6.** In Jakob Nielsen’s 1997 study, 16% of the test users read word by word, and 79% always scanned a new page first. The study is old, but later work by the same research group still finds that people scan first and read closely only when a page seems worth it. So the first lines of anything you write matter the most."},
    goals:["Explain why the first lines of a piece matter most","Put the main point at the start of messages, notices and reports","Use the inverted pyramid for news, notices and updates","Choose a fitting opening for other kinds of writing, and cut openings that only warm up"],
    learn:[
     {h:"Readers decide in the first lines", body:[
       {lead:"Most readers look at the first lines and decide: read on, skim, or stop."},
       "In 1997, Jakob Nielsen of the Nielsen Norman Group tested how people read web pages. Of his test users, 79% always scanned a new page, and only 16% read word by word. In the same study, a version of a web page with about half the words scored 58% better for usability than the original. Usability was measured by time, errors, memory and other tests.",
       "Later eye-tracking studies by the same group (Kara Pernice, 2017) found several ways of scanning. One is the **[[f-pattern|F-pattern]]**: two sweeps across the top of the page, then down the left side. It appears most on pages with weak formatting. One fix the group suggests is to put the most important points in the first two paragraphs.",
-      {warn:"**A myth:** “People don’t read online at all.” They do. Pernice’s article also describes the **commitment pattern**, where a reader reads everything. It is less common, and it happens when the reader is highly motivated and interested in the content. Scanning comes first; careful reading comes when the text earns it."},
+      {warn:"**A myth:** “People don’t read online at all.” They do. Pernice’s article also describes the **commitment pattern**, where a reader reads everything. It is less common, and it happens when the reader is highly motivated and interested in the content. Scanning comes first; careful reading comes when the text is worth it."},
       "This is not only about web pages. A colleague with 80 new emails, a neighbor passing a notice in a hallway and a manager opening a report all do the same thing. They read the first lines and decide."
     ]},
     {h:"Put the point first", body:[
@@ -227,7 +227,7 @@ ICA.addUnit({
     {h:"Check Your turn 1", body:[
       {ex:"# Water off on the 14th, from 9 a.m., for about six hours\n\nThe water will be off on the 14th, starting at 9 a.m. Contractors are replacing the main water pipe. The work should take about six hours, but it may take longer if there are problems.\n\n**Please store some water before 9 a.m.**\n\nThe work is part of the building’s maintenance program and follows the recent inspection of the plumbing. If you have questions, please ask at the office. We’re sorry for the trouble.", label:"A model notice"},
       {list:["**The title states the point.** A resident who reads nothing else still knows what, when and how long.","**The first sentence gives the details** the title can’t hold. The reason (a new pipe) comes right after, in a few words.","**The one action is bold**, on its own line, so it stands out.","**The background is last.** The original’s “Any inconvenience … is regretted” became a plain “We’re sorry for the trouble.”"]},
-      "If your title was “Water notice” or “Important information,” look again: those name a topic. A title that states the point does more work."
+      "If your title was “Water notice” or “Important information,” look again: those name a topic. A title that states the point is more useful."
     ]},
     {h:"Openings for other kinds of writing", body:[
       "The point first is right for most practical writing. Other kinds of writing open in other ways, because the reader wants something else.",
@@ -241,7 +241,7 @@ ICA.addUnit({
       "Many first sentences only warm up. They tell the reader that something is coming, without saying what. Editors call this **[[throat-clearing]]**, like the small cough before someone speaks.",
       {table:[["Throat-clearing","Point first"],["I am writing this email to let you know that the meeting has moved.","The meeting has moved to Thursday at 2 p.m."],["As you may know, there have been some changes to parking.","From May 1, visitor parking is behind Building C."],["In today’s busy world, everyone needs a good night’s sleep.","Most adults need seven or more hours of sleep a night."],["Sorry to bother you, I know you are very busy, but I was wondering…","Could you check my budget draft by Friday? It is two pages."]]},
       "A short greeting is not throat-clearing. “Hi Sam, I hope your week is going well” is normal and friendly in many places. Keep it to one line, then give the point.",
-      "Two other openings to avoid in essays: the very large opening (“Since the beginning of time, people have…”) and the dictionary definition (“The dictionary defines *home* as…”). Both delay the point and sound like many other essays."
+      "Two other openings to avoid in essays: the very general opening (“Since the beginning of time, people have…”) and the dictionary definition (“The dictionary defines *home* as…”). Both delay the point and sound like many other essays."
     ]},
     {h:"Three openings", body:[
       {h:"Your turn 2"},
@@ -262,7 +262,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"A. “The parking lot will be closed on Tuesday for repainting.”\n\nB. “Our cooking class for beginners starts on March 3. In six evenings, you learn ten simple dishes.” (The second sentence is new; add it only if it is true.)\n\nC. “Could you look at my budget draft before Friday? It is two pages, and I mainly need a check of the totals.” (The second sentence is new too; add it only if it is true.)", label:"Models"},
-      {list:["**A** keeps only the news. “I am writing this email” and “as you may already be aware” add nothing.","**B** drops the very large opening. If you want something warmer than the date, use a true detail about the class, not a sentence about all of human history.","**C** asks directly and politely. The question form (“Could you…?”) is already polite, so the long apology isn’t needed. A short “Thanks!” at the end is enough."]}
+      {list:["**A** keeps only the news. “I am writing this email” and “as you may already be aware” add nothing.","**B** drops the very general opening. If you want something warmer than the date, use a true detail about the class, not a sentence about all of human history.","**C** asks directly and politely. The question form (“Could you…?”) is already polite, so the long apology isn’t needed. A short “Thanks!” at the end is enough."]}
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Telling the story in the order it happened","Put the news or the request first, then the story"],["A title or subject line that names only a topic (“Update”)","A title that states the point (“Office closed Tuesday”)"],["Warming up before the point (“I am writing to…”)","Start with the point"],["Opening an essay with “Since the beginning of time”","Open with a true, exact detail or scene"],["Thinking point-first means rude","A greeting and a polite question can still come first; the point follows at once"]]}
@@ -539,7 +539,7 @@ ICA.addUnit({
       {list:["**The statement headings give the main points.** A parent who reads only them learns the whole story in five lines.","**The question headings** are friendly and match what readers ask, but they don’t give the answers. They work well on help pages, where readers come with a question.","**Weak headings to avoid:** “Background,” “Reasons,” “Results,” “Families.” They name topics, but say nothing about them.","If your headings mixed questions and statements, choose one kind and change the others. (A label with a colon, such as “Learning: results are mixed,” counts as a statement.)"]}
     ]},
     {h:"Short sections", body:[
-      "The Federal Plain Language Guidelines also say “Write short sections” (Section II.d). A long section with one heading hides its parts. Very short sections, one or two lines each, break the text into crumbs.",
+      "The Federal Plain Language Guidelines also say “Write short sections” (Section II.d). A long section with one heading hides its parts. Very short sections, one or two lines each, break the text into tiny pieces.",
       {list:["**Split a section** when it covers two or more topics, or when readers need only one part of it.","**Merge sections** when two short ones answer the same reader question.","**Keep paragraphs short too.** The UK government’s writing guidance says paragraphs should have no more than five sentences each. Unit 4 says more about paragraph length on screens and on paper."]},
       "The same guidelines advise “Address one person, not a group” (Section II.b). Write “you” for the reader, as if to one person. A section that talks to “all applicants” is harder to use than one that talks to “you.”",
     ]},
@@ -869,7 +869,7 @@ ICA.addUnit({
      levels:{
       starter:["An ending answers the reader’s last question: what happens now? In an email or request, that is the next step: who does what, by when. “Please reply by Wednesday noon so I can order lunch” works; “Let me know your thoughts” often gets nothing.","Avoid four weak endings: repeating the whole message, adding a new topic in the last line, apologizing (“Sorry for the long email!”) and a vague request. A friendly sign-off is fine after the next step.",{key:"End with what happens next."}],
       builder:["Endings depend on the kind of writing. A report ends with the recommendation and the decision needed; instructions with what success looks like and what to do if it fails; a notice with who to ask; a web page with the next action. A personal essay can use an **echo ending**, returning to an image from the opening; a story can end on a moment of change instead of a moral.","Before you send, check the whole shape. Can you state the purpose in one sentence? Is the point in the title and the first lines? Does the middle follow one pattern? Do the headings tell? Are the sections short? Does the ending give the next step? Two quick tests: read only the headings, then read only the first sentence of each section. Either reading should give the main points in order."],
-      pro:["“A conclusion must repeat the introduction” is a school rule, not a general one. Some essay formats and some teachers expect a restatement, and in a long report a short summary helps a reader who has forgotten the start. In a one-page message, a repeat only delays the next step.","A strong call to action names one action, one person and one time, and makes the action easy (a link, a reply option, a time to visit). Several requests at the end compete with each other; if there are several, number them and say which matters most.","For creative writing the rules change: readers often value an ending that trusts them to draw the meaning. Spelling out the moral can flatten a story that already showed it. The shape check above is for practical writing; story and essay shapes need their own questions."]},
+      pro:["“A conclusion must repeat the introduction” is a school rule, not a general one. Some essay formats and some teachers expect a restatement, and in a long report a short summary helps a reader who has forgotten the start. In a one-page message, a repeat only delays the next step.","A strong call to action names one action, one person and one time, and makes the action easy (a link, a reply option, a time to visit). Several requests at the end compete with each other; if there are several, number them and say which matters most.","For creative writing the rules change: readers often value an ending that trusts them to draw the meaning. Spelling out the moral can weaken a story that already showed it. The shape check above is for practical writing; story and essay shapes need their own questions."]},
      related:["point-first-openings","writing-outlines","calls-to-action","speech-closings"],
      read:[{book:"wfs", where:"Chapter 9, Section 9.4 “Writing Introductory and Concluding Paragraphs”"},{book:"govukw", where:"Writing guidelines: “Create a clear structure for your content”"}],
      sources:[{t:"Writing for Success, 9.4 Writing Introductory and Concluding Paragraphs (University of Minnesota Libraries, CC BY-NC-SA 4.0)", url:"https://open.lib.umn.edu/writingforsuccess/"},{t:"Writing to GOV.UK standards: Create a clear structure for your content (OGL v3.0)", url:"https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-structure/"}],
@@ -1042,7 +1042,7 @@ ICA.addUnit({
       {t:"Who does what, by when", ok:true, why:"If the next step is clear, you’re more likely to get an answer."}]},
     {id:"w1u5-q30", lesson:"w1u5-l5", level:1, q:"What is an echo ending?", options:[
       {t:"An ending that repeats the introduction word for word, so readers remember the main point when they finish", why:"An echo ending doesn’t repeat word for word. It goes back to an image or an idea and shows it in a new way."},
-      {t:"An ending that returns to an image from the opening, seen anew", ok:true, why:"The reader comes back to the image from the opening and sees it differently now."},
+      {t:"An ending that returns to an image from the opening, seen in a new way", ok:true, why:"The reader comes back to the image from the opening and sees it differently now."},
       {t:"An ending read aloud twice", why:"The term has nothing to do with reading aloud."},
       {t:"An ending that asks the reader to reply", why:"This describes a call to action."}]},
     {id:"w1u5-q31", lesson:"w1u5-l5", level:2, q:"Instructions for a new washing machine end with “7. Press Start.” What is missing?", options:[

@@ -110,7 +110,7 @@ ICA.addUnit({
            ["Kanji", "Meaning part", "Sound part", "Reading"],
            ["[時]{じ} time", "日 sun, time", "寺 (read じ)", "ジ, as in [時間]{じかん}"],
            ["[聞]{き}く hear", "耳 ear", "門 (read モン)", "モン or ブン"],
-           ["[待]{ま}つ wait (N4)", "彳 going", "寺 (read じ)", "タイ: the sound has drifted"]
+           ["[待]{ま}つ wait (N4)", "彳 going", "寺 (read じ)", "タイ: the sound has changed"]
          ]},
         "Look at the last row. 待 has the same sound part as 時, but its on reading is タイ, not じ. Chinese pronunciation changed over many centuries, so many sound parts no longer match. Use a sound part as a guess, then check the word in a dictionary.",
         "The meaning part, on the other hand, never gives you the reading. 日 is on the left of both 時 (じ) and 明 (bright, read メイ or あか(るい)).",
@@ -341,7 +341,7 @@ ICA.addUnit({
         "How to learn kanji without burning out:",
         {list:[
            "**Learn kanji through words.** [電車]{でんしゃ} (train) teaches you two kanji and a word you can use today.",
-           "**Learn the parts.** Once you know 言, you have a head start on 語, 話 and 読.",
+           "**Learn the parts.** Once you know 言, it’s easier to learn 語, 話 and 読.",
            "**Write each new kanji a few times by hand**, saying a word that uses it. Writing helps memory even if you mostly type.",
            "**Review a little every day.** You will forget some kanji: that is normal and expected. [[spaced-review|Spaced review]], seeing each kanji again just as you start to forget it, fixes this better than long cramming sessions."
          ]},
@@ -765,7 +765,7 @@ ICA.addUnit({
            ["九", "nine", "On キュウ, ク · Kun ここの(つ)", "[九]{ここの}つ nine (things) · [九月]{くがつ} September · [九時]{くじ} nine o’clock"],
            ["十", "ten", "On ジュウ (ジュッ, ジッ) · Kun とお", "[十]{とお} ten (things) · [十月]{じゅうがつ} October · [十分]{じゅっぷん} ten minutes"]
          ]},
-        "七 and 九 also have two readings each when you count: なな or しち, and きゅう or く. Months fix the reading: [七月]{しちがつ}, [九月]{くがつ}. Prices and big numbers usually use なな and きゅう: [七百]{ななひゃく}, [九百]{きゅうひゃく}.",
+        "七 and 九 also have two readings each when you count: なな or しち, and きゅう or く. Month names always use the same reading: [七月]{しちがつ}, [九月]{くがつ}. Prices and big numbers usually use なな and きゅう: [七百]{ななひゃく}, [九百]{きゅうひゃく}.",
         {h:"Your turn 1"},
         "Cover the two tables with your hand. In your notes, write the reading of each word in hiragana: (a) 二つ (b) 四月 (c) 七つ (d) 九月 (e) 十 (ten things). Then uncover the tables and check. The answers are also at the start of the next part."
       ]},
@@ -1033,7 +1033,7 @@ ICA.addUnit({
      {h:"Check Your turn 2", body:["**Answer to Your turn 2.** (a) よじ. (b) くじじゅっぷん (or くじじっぷん). (c) しちじはん (ななじはん is also common in speech)."]},
      {h:"Time words in sets",
       body:[
-        "Time words come in sets, so learn them together. Year is the odd one out: last year is [去年]{きょねん}, and this year has a special reading.",
+        "Time words come in sets, so learn them together. Year is the exception: last year is [去年]{きょねん}, and this year has a special reading.",
         {table:[
            ["", "Last", "This", "Next"],
            ["Week", "[先週]{せんしゅう}", "[今週]{こんしゅう}", "[来週]{らいしゅう}"],
@@ -1235,7 +1235,7 @@ ICA.addUnit({
       ]},
      {h:"Your family and other people’s families",
       body:[
-        "Family words come in two sets, and the choice depends on whose family you mean. This idea of inside and outside (your group and other people’s) runs through Japanese ([[uchi-soto]]).",
+        "Family words come in two sets, and the choice depends on whose family you mean. This idea of inside and outside (your group and other people’s) is important everywhere in Japanese ([[uchi-soto]]).",
         {table:[
            ["", "My own family (talking to others)", "Someone else’s family, or calling your own"],
            ["Father", "[父]{ちち}", "お[父]{とう}さん"],
@@ -1877,7 +1877,7 @@ ICA.addUnit({
    hook:{q:"In English you “meet a friend” with no small word in between. Which particle does Japanese use? 「[友]{とも}だち（　）[会]{あ}います。」",
     options:["に", "を", "で", "が"],
     answer:0,
-    reveal:"**に**: [友]{とも}だちに[会]{あ}います. Many Japanese verbs take a different particle from what English suggests, so it pays to learn each verb together with its particle. This lesson teaches the 11 verb kanji and the particles their verbs need."},
+    reveal:"**に**: [友]{とも}だちに[会]{あ}います. Many Japanese verbs take a different particle from what English suggests, so it’s a good idea to learn each verb together with its particle. This lesson teaches the 11 verb kanji and the particles their verbs need."},
    goals:[
      "Read and write the 11 verb kanji with their okurigana, including the readings of 来る",
      "Learn each verb with the particle it needs: に for meeting and getting on, を for leaving",
@@ -2146,11 +2146,11 @@ ICA.addUnit({
    hook:{q:"「この[時計]{とけい}は[高]{たか}いです。」 means “This watch is expensive.” Which word means the opposite: “This watch is cheap”?",
     options:["[安]{やす}い", "[低]{ひく}い", "[小]{ちい}さい", "[短]{みじか}い"],
     answer:0,
-    reveal:"**[安]{やす}い (やすい).** [高]{たか}い means both “expensive” and “high, tall”, so it has two opposites: [安]{やす}い (cheap) for prices and 低い (low) for height. Words don’t map one-to-one between languages, which is why this lesson teaches words in pairs and groups, not as single translations."},
+    reveal:"**[安]{やす}い (やすい).** [高]{たか}い means both “expensive” and “high, tall”, so it has two opposites: [安]{やす}い (cheap) for prices and 低い (low) for height. Words in two languages don’t match one-to-one, which is why this lesson teaches words in pairs and groups, not as single translations."},
    goals:[
      "Read and write the kanji for describing words (大・小・高・長・白) and things (車・電・本)",
      "Learn adjectives with their opposites, and use 多い correctly",
-     "Grow word families from one kanji, and build vocabulary that sticks"
+     "Grow word families from one kanji, and build vocabulary that you remember"
    ],
    learn:[
      {h:"Big, small and high: 大, 小 and 高",
@@ -2174,7 +2174,7 @@ ICA.addUnit({
       ]},
      {h:"Adjectives in pairs: size, price and length",
       body:[
-        "**Adjectives: learn each one with its opposite.** Notice how the English words don’t line up one-to-one.",
+        "**Adjectives: learn each one with its opposite.** Notice how the English words don’t match one-to-one.",
         {table:[
            ["Word", "Opposite", "Note"],
            ["[大]{おお}きい big", "[小]{ちい}さい small", ""],
@@ -2230,7 +2230,7 @@ ICA.addUnit({
       body:[
         "**Answer to Your turn 2** (a model; yours will be different): 「[毎日]{まいにち}、[電車]{でんしゃ}で[会社]{かいしゃ}に[行]{い}きます。」 「[土曜日]{どようび}は[自転車]{じてんしゃ}で[店]{みせ}へ[行]{い}きます。」 Check yours. で follows the vehicle, に or へ follows the place, and the verb comes last."
       ]},
-     {h:"How to learn words that stick",
+     {h:"How to learn words so you remember them",
       body:[
         "How many words is N5? There is no official list (the last lesson of this unit explains why), and common lists differ. Most contain several hundred words; the N5 words deck in this course’s Kanji Lab has 630. Don’t worry about the exact number: the words in this unit and in Units 2 and 3 are the heart of it.",
         {list:[
@@ -2238,7 +2238,7 @@ ICA.addUnit({
            "**Learn both directions.** Seeing [安]{やす}い and remembering “cheap” is easier than seeing “cheap” and producing [安]{やす}い. Practice both.",
            "**Collect families.** When you learn 電, gather [電気]{でんき}, [電車]{でんしゃ} and [電話]{でんわ}.",
            "**Use pairs and groups**: opposites, family words, the days of the week, [先週]{せんしゅう}・[今週]{こんしゅう}・[来週]{らいしゅう}.",
-           "**Meet words again in reading.** Short texts at your level, such as graded readers (Lesson 12), show words in context and fix them in memory.",
+           "**Meet words again in reading.** Short texts at your level, such as graded readers (Lesson 12), show words in context and help you remember them.",
            "**Review a little every day.** Forgetting is normal; the Kanji Lab brings each word back just as you start to forget it."
          ]},
         {h:"Your turn 3"},
@@ -2730,7 +2730,7 @@ ICA.addUnit({
       ]},
      {h:"Your study plan with the Kanji Lab",
       body:[
-        "Kanji and vocabulary are learned by meeting them again and again over weeks. A small daily habit beats a big weekly session. Here is a plan that works for most people:",
+        "Kanji and vocabulary are learned by meeting them again and again over weeks. A small daily habit is better than a big weekly session. Here is a plan that works for most people:",
         {table:[
            ["When", "What", "How much"],
            ["Every day", "A Kanji Lab session: N5 kanji, then N5 words", "A short session"],
@@ -2752,7 +2752,7 @@ ICA.addUnit({
      {h:"Free reading at your level",
       body:[
         "A [[graded-reader]] is a short book written for learners, with limited kanji and vocabulary. The non-profit group NPO多言語多読 (Tadoku) offers [free graded readers](https://tadoku.org/japanese/en/free-books-en/) that you can read online or download as PDFs. Start at their lowest levels (Level Start and Level 0). The Japan Foundation’s course [IRODORI: Japanese for Life in Japan](https://www.irodori.jpf.go.jp/en/index.html) is free to download, with audio. It covers everyday situations from the Starter (A1) level up. From Lesson 3 of Starter, each lesson has a short [漢字]{かんじ}のことば (Kanji Words) section of everyday kanji.",
-        {key:"Forgetting is part of learning, not a sign of failure. Come back tomorrow, press Again without guilt, and the kanji will stick."},
+        {key:"Forgetting is part of learning, not a sign of failure. Come back tomorrow, press Again without guilt, and you’ll remember the kanji."},
         {h:"Your turn 3"},
         "Write your own daily study plan in three lines. Check that it says:",
         {list:[
@@ -3091,7 +3091,7 @@ ICA.addUnit({
       pro:[
         "The standard set of 214 radicals comes from the Chinese *Kangxi Dictionary* (1716), and most Japanese kanji dictionaries still use it, sometimes with small changes. KANJIDIC2 records each kanji’s “classical” Kangxi radical number.",
         "The radical is not always the most obvious part, and dictionaries occasionally disagree. Two N5 traps: 聞 (hear) is usually filed under 耳 (ear, radical 128), not under the gate 門 that surrounds it, because 耳 carries the meaning; and 今 (now) is filed under 人 (radical 9). By contrast, 間 is filed under 門 (radical 169). When a lookup fails, try another component or search by reading.",
-        "The radical is usually, but not always, the meaning part of a meaning + sound kanji. In 時 the radical 日 is the meaning part and 寺 the [[phonetic-component|sound part]]. Learning the common sound parts helps with on readings later (寺 ジ in 時; 門 モン in 聞 and 問), though many sound parts have drifted.",
+        "The radical is usually, but not always, the meaning part of a meaning + sound kanji. In 時 the radical 日 is the meaning part and 寺 the [[phonetic-component|sound part]]. Learning the common sound parts helps with on readings later (寺 ジ in 時; 門 モン in 聞 and 問), though many sound parts no longer match.",
         "Paper dictionaries have a radical index ([部首索引]{ぶしゅさくいん}): you find the radical by its stroke count, then the kanji by the number of strokes left. Electronic dictionaries make this much faster, but knowing the system helps you use any dictionary, and the radical names help you talk about kanji with teachers and friends.",
         "Component data with stroke order is freely available from KanjiVG (Creative Commons BY-SA 3.0), which many dictionaries and apps use for their stroke-order diagrams."
       ]},
@@ -3211,7 +3211,7 @@ ICA.addUnit({
            ["Verbs with particles", "[友]{とも}だちに[会]{あ}う, [電車]{でんしゃ}に[乗]{の}る, [家]{いえ}を[出]{で}る, [友]{とも}だちを[待]{ま}つ"],
            ["Adjective pairs", "[大]{おお}きい・[小]{ちい}さい, [高]{たか}い・[安]{やす}い / [低]{ひく}い, [暑]{あつ}い・[寒]{さむ}い, [熱]{あつ}い・[冷]{つめ}たい"]
          ]},
-        "Watch the places where English and Japanese don’t line up. [高]{たか}い has two opposites ([安]{やす}い for price, 低い for height). Hot weather is 暑い, but a hot drink is 熱い. 古い (old) is for things, not people. And family words change with whose family it is: 父 for your own father when talking to others, お父さん for someone else’s ([[uchi-soto]]).",
+        "Watch the places where English and Japanese don’t match. [高]{たか}い has two opposites ([安]{やす}い for price, 低い for height). Hot weather is 暑い, but a hot drink is 熱い. 古い (old) is for things, not people. And family words change with whose family it is: 父 for your own father when talking to others, お父さん for someone else’s ([[uchi-soto]]).",
         "**Set phrases** are vocabulary too: greetings and everyday expressions such as おはようございます, いただきます, すみません and よろしくお[願]{ねが}いします. Learn them as whole units, with the situation in which each one is used.",
         "**Katakana words** are often shortened: パソコン (personal computer), コンビニ (convenience store), エアコン (air conditioner). Pronounce them the Japanese way, giving each beat ([[mora]]) its full length, and you will be understood far better than with the English pronunciation.",
         "Learn grammar words such as particles, ～ます forms and adjective forms in Units 2 and 3 ({{masu-verbs}}, {{i-and-na-adjectives}}); this entry is about content words."
@@ -3294,7 +3294,7 @@ ICA.addUnit({
         "The current test dates from the 2010 revision. The JLPT says it uses a scaled score system based on item response theory, so your score is not a simple total of points for correct answers.",
         "The test is run by the Japan Foundation (outside Japan, with local host institutions) and Japan Educational Exchanges and Services (JEES, in Japan). Outside Japan, you apply through the local host institution for your city, listed on jlpt.jp, and applications close well before the test date.",
         "Each level has a can-do self-evaluation list and an official summary of linguistic competence on jlpt.jp; for N4 the summary is “the ability to understand basic Japanese”, and for N3 “the ability to understand Japanese used in everyday situations to a certain degree”. Since the December 2025 test, the score reports of examinees who pass also show a CEFR level as reference information (a pass at N5 is shown as A1, at N4 as A2); it covers only the reading and listening skills the test measures.",
-        "Every scoring part is required: missing one test section means failing, and the Score Report then shows no scores for any section, even those you took. Everyone who sits the test receives a Score Report, and those who pass also receive a Certificate of Proficiency.",
+        "Every scoring part is required: missing one test section means failing, and the Score Report then shows no scores for any section, even those you took. Everyone who takes the test receives a Score Report, and those who pass also receive a Certificate of Proficiency.",
         "Changes are possible: test times have changed before (N4 and N5 from the December 2020 test, N1 Listening from December 2022). Always check the official site, not a blog, before you plan."
       ]},
      related:["n5-kanji", "n5-vocabulary", "reading-n5-texts"],
@@ -3751,7 +3751,7 @@ ICA.addUnit({
     {id:"e3u4-q36",
      lesson:"e3u4-l11",
      level:3,
-     q:"Rodrigo wants N5 vocabulary to stick. Which method best fits this lesson?",
+     q:"Rodrigo wants to remember N5 vocabulary for a long time. Which method best fits this lesson?",
      options:[
        {t:"Learn words in phrases and pairs, and review daily",
         ok:true,

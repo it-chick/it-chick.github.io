@@ -19,7 +19,7 @@ ICA.addUnit({
   /* ───────────── Lesson 1 ───────────── */
   {id:"t4u7-l1", title:"What qualitative research is for", minutes:50,
    goals:["Recognize questions that need qualitative methods","Say what a qualitative study can and can’t claim","Name the main kinds of qualitative data","Explain why the researcher’s position matters"],
-   hook:{q:"A clinic wants to know why many patients miss their follow-up appointments. Which approach is most likely to uncover reasons nobody had thought to ask about?", options:["A survey with a fixed list of ten possible reasons","In-depth conversations with some patients who missed appointments","Counting missed appointments month by month","Testing whether a reminder text reduces missed appointments"], answer:1, reveal:"**In-depth conversations.** A fixed list can only confirm the reasons the clinic already imagined, and counts or tests tell you how much or whether, not why. Open conversations can surface the unexpected: a bus route that changed, fear of a diagnosis, a caregiver’s shift pattern. That ability to discover is what qualitative research is for, and this lesson maps where it fits and where it doesn’t."},
+   hook:{q:"A clinic wants to know why many patients miss their follow-up appointments. Which approach is most likely to uncover reasons nobody had thought to ask about?", options:["A survey with a fixed list of ten possible reasons","In-depth conversations with some patients who missed appointments","Counting missed appointments month by month","Testing whether a reminder text reduces missed appointments"], answer:1, reveal:"**In-depth conversations.** A fixed list can only confirm the reasons the clinic already imagined, and counts or tests tell you how much or whether, not why. Open conversations can reveal the unexpected: a bus route that changed, fear of a diagnosis, a caregiver’s shift pattern. That ability to discover is what qualitative research is for, and this lesson maps where it fits and where it doesn’t."},
    learn:[
     {h:"Questions that need words, not numbers", body:[
       {lead:"Some questions ask “how many?”. Others ask “what is this like, and how does it work for the people involved?”"},
@@ -42,7 +42,7 @@ ICA.addUnit({
       {list:[
         "**“Qualitative means opinion, so it isn’t rigorous.”** Good qualitative research follows systematic procedures and documents them so others can check them. Lesson 5 covers how its quality is judged.",
         "**“Small samples mean the findings are useless.”** The goal isn’t to estimate a percentage but to understand a process in depth. Readers decide whether the findings fit their own setting.",
-        "**“Numbers never appear.”** Researchers sometimes count how many participants mentioned something. That can help, but the counts aren’t the point and shouldn’t be dressed up as population estimates."
+        "**“Numbers never appear.”** Researchers sometimes count how many participants mentioned something. That can help, but the counts aren’t the point and shouldn’t be presented as population estimates."
       ]},
       {tip:"Projects that combine both approaches are called mixed methods. For example, you use interviews to find the issues, and then a survey to measure how common they are. Unit 6 covers research designs, including mixed methods. Its Lesson 3 explains the philosophical positions behind the two approaches ({{research-paradigms}})."}
     ]},
@@ -60,7 +60,7 @@ ICA.addUnit({
       "Many studies combine sources: interviews with teachers plus the school’s policy documents plus a week of classroom observation. Comparing them is one form of [[triangulation|triangulation]], covered in Lesson 5."
     ]},
     {h:"Who takes part, and how many", body:[
-      "Qualitative studies rarely draw random samples. They choose participants **on purpose**, because those people can speak to the question. They may be people who have lived the experience, people in different roles, or cases that differ in a revealing way. This is usually called purposive sampling (Unit 6 covers sampling designs). Imagine a study of how families manage a parent’s dementia. You might deliberately include spouses and adult children, urban and rural families, and families who do and don’t use paid care.",
+      "Qualitative studies rarely draw random samples. They choose participants **on purpose**, because those people know something about the question. They may be people who have lived the experience, people in different roles, or cases that differ in a revealing way. This is usually called purposive sampling (Unit 6 covers sampling designs). Imagine a study of how families manage a parent’s dementia. You might deliberately include spouses and adult children, urban and rural families, and families who do and don’t use paid care.",
       "How many? There is no formula. Hurst’s textbook says there are “no hard-and-fast rules”. The number should be whatever suits the particular study. The book also notes that beginning researchers rarely include more than thirty to fifty people. Many researchers stop recruiting when new interviews stop adding anything new. This idea is called [[data-saturation|saturation]]. Lesson 5 explains it and the debate around it.",
       {warn:"Don’t judge a qualitative study only by its sample size. Ask instead: did the participants suit the question, did the researcher describe them clearly, and are the claims limited to what that group can support?"}
     ]},
@@ -145,7 +145,7 @@ ICA.addUnit({
   /* ───────────── Lesson 2 ───────────── */
   {id:"t4u7-l2", title:"Interviews and focus groups", minutes:55,
    goals:["Choose between structured, semi-structured and unstructured interviews","Write an interview guide with open questions in a sensible order","Use probes to get depth without leading","Handle consent, recording and storage carefully","Know when a focus group fits better than an interview, and how to run one"],
-   hook:{q:"In a semi-structured interview, which of these is often the most useful thing an interviewer can do after an answer that sounds unfinished?", options:["Ask a longer, more detailed question","Stay quiet for a few seconds","Move straight to the next question to save time","Summarize what the person should have said"], answer:1, reveal:"**Stay quiet.** A short, comfortable pause, sometimes called a silent probe, often draws out the most important part of the answer, because people fill silences. It’s one of several ways to follow up without putting words in someone’s mouth. This lesson covers the guide, the probes and the care that make an interview work."},
+   hook:{q:"In a semi-structured interview, which of these is often the most useful thing an interviewer can do after an answer that sounds unfinished?", options:["Ask a longer, more detailed question","Stay quiet for a few seconds","Move straight to the next question to save time","Summarize what the person should have said"], answer:1, reveal:"**Stay quiet.** A short, comfortable pause, sometimes called a silent probe, often draws out the most important part of the answer, because people fill silences. It’s one of several ways to follow up without suggesting an answer to them. This lesson covers the guide, the probes and the care that make an interview work."},
    learn:[
     {h:"Three kinds of interview", body:[
       {lead:"A research interview is a conversation with a purpose. How much you script it depends on what you need to compare and what you need to discover."},
@@ -203,7 +203,7 @@ ICA.addUnit({
         "**Size:** optimally five to eight people; at least four to get real interaction.",
         "**Length:** about 45 to 90 minutes, ending when you said you would.",
         "**More than one group:** at least three, so one group with an unusual dynamic doesn’t mislead you.",
-        "**A light-touch moderator:** citing Lune and Berg, Hurst notes the moderator’s voice should show up in the transcript no more than about 10 percent of the time. The moderator keeps things on topic and makes space for quiet people when one person dominates.",
+        "**A moderator who talks little:** citing Lune and Berg, Hurst notes the moderator’s voice should show up in the transcript no more than about 10 percent of the time. The moderator keeps things on topic and makes space for quiet people when one person dominates.",
         "**A note-taker** can check the recording equipment and note body language and who spoke when, which a transcript misses."
       ]},
       "Groups can be **similar**. These are people with shared experiences, who may speak more freely. Groups can also be **mixed**. These are people with different views. Mixed groups show contrasts, but they can make sensitive topics risky.",
@@ -283,7 +283,7 @@ ICA.addUnit({
   /* ───────────── Lesson 3 ───────────── */
   {id:"t4u7-l3", title:"Observation, fieldnotes and documents", minutes:50,
    goals:["Describe the range of observer roles and their trade-offs","Take jottings and turn them into full fieldnotes","Separate description from reflection in your notes","Explain thick description","Question documents and online material as data"],
-   hook:{q:"Experienced field researchers often advise setting aside time to write up fieldnotes after each visit. Compared with the time spent observing, how much?", options:["About a tenth as long","About half as long","At least as long, and often twice as long","None: they just keep the scribbles they made on the spot"], answer:2, reveal:"**At least as long, often double.** Hurst’s textbook says to plan at least as much writing time as fieldwork time, and notes that many researchers suggest double. Quick scribbles fade fast; the full notes written afterwards are the real data. This lesson shows how to go from scribbles to notes you can analyze."},
+   hook:{q:"Experienced field researchers often advise setting aside time to write up fieldnotes after each visit. Compared with the time spent observing, how much?", options:["About a tenth as long","About half as long","At least as long, and often twice as long","None: they just keep the scribbles they made on the spot"], answer:2, reveal:"**At least as long, often double.** Hurst’s textbook says to plan at least as much writing time as fieldwork time, and notes that many researchers suggest double. You soon forget what quick scribbles mean; the full notes written afterwards are the real data. This lesson shows how to go from scribbles to notes you can analyze."},
    learn:[
     {h:"Watching with a purpose", body:[
       {lead:"Interviews tell you what people say they do. Observation shows you what they actually do, where and with whom."},
@@ -334,7 +334,7 @@ ICA.addUnit({
         "Media and archives: newspapers, broadcasts, advertisements, historical collections (Hurst has chapters on archival research and on [[content-analysis|content analysis]]).",
         "Online material: forums, blogs, reviews, social media posts, websites."
       ]},
-      "Treat every document as a made thing, not a window onto the truth. Ask: who made it, for whom, and why? What did it need to say or avoid saying? What’s missing? A company’s annual report and its staff’s anonymous reviews describe the same workplace for different audiences.",
+      "Remember that someone made every document. It doesn’t simply show you the truth. Ask: who made it, for whom, and why? What did it need to say or avoid saying? What’s missing? A company’s annual report and its staff’s anonymous reviews describe the same workplace for different audiences.",
       {warn:"Public online posts were written for a particular audience, not for your study. Quoting them word for word can let anyone find the author with a search engine. Researchers often paraphrase, ask permission, or avoid quoting identifiable people. Platform rules and ethics guidance vary, so check your institution’s rules."},
       {tip:"Existing data is “nonreactive”: it can’t be changed by your presence. That makes it a good partner for interviews and observation (see [[secondary-data|secondary data]])."}
     ]}
@@ -588,12 +588,12 @@ ICA.addUnit({
     {h:"Writing it up honestly", body:[
       {list:[
         "Use quotes as evidence, labeled with IDs or pseudonyms (P7, “Amina”). Take them from many participants, not only the most eloquent one.",
-        "Be careful with quantity words. “Most participants” may be fine; precise percentages from a small purposive sample invite misreading.",
+        "Be careful with quantity words. “Most participants” may be fine; precise percentages from a small purposive sample are easy to misunderstand.",
         "Show the analytic story as well as quotes: what each theme means and how it answers the question.",
         "Report your approach (which kind of TA), your sampling and stopping decisions, your position, and the limits of your claims.",
         "[[reporting-guideline|Reporting checklists]] such as COREQ (for interview and focus group studies) and SRQR (Standards for Reporting Qualitative Research) are used by many journals, especially in health research. Check what your target journal expects."
       ]},
-      {key:"A trustworthy qualitative study lets readers follow the path from what participants said and did to what the researcher claims, and see who walked that path."}
+      {key:"A trustworthy qualitative study lets readers follow the path from what participants said and did to what the researcher claims, and see who that researcher is."}
     ]}
    ],
    try:[
@@ -779,7 +779,7 @@ ICA.addUnit({
       "Interviews produce accounts shaped by the interaction. Some researchers treat them as reports of experience; others (for example in narrative or discourse approaches) analyze them as performances in which people construct identities for a particular listener. Your analysis should match your view of what interview data are.",
       "**Interviewer effects:** age, gender, ethnicity, professional role and perceived status shape what people say. Matching interviewers to participants can help in some studies and hinder in others (participants may assume an insider already knows). Reflexive notes and reporting this in methods are standard.",
       "**Power and vulnerability:** with participants in less powerful positions, emphasize voluntariness, avoid recruiting through people who control them (such as their managers), and plan for distress: pauses, the option to stop, and information about support.",
-      "**Language and interpreters:** interpreted interviews add a third voice. Brief interpreters about the study and confidentiality, and consider how translation shapes meaning, especially for in vivo coding.",
+      "**Language and interpreters:** interpreted interviews add a third voice. Tell interpreters about the study and confidentiality beforehand, and consider how translation shapes meaning, especially for in vivo coding.",
       "**Elite and expert interviews** (officials, professionals) raise different issues: access, time limits and people speaking on the record for an organization.",
       "Repeat interviews with the same people (longitudinal qualitative research) show how experiences change, but raise questions about ongoing consent and the relationship between researcher and participant.",
       "Whatever the format, the interview is only as good as the preparation behind it and the notes written straight after it."
@@ -806,10 +806,10 @@ ICA.addUnit({
       "**Opening and closing scripts:** include a short opening (purpose, confidentiality, the right to skip or stop, permission to record) and a closing (any final thoughts, thanks, what happens next, how to get in touch). **Practical layout:** large type, space for quick notes, and check boxes for topics already covered so you don’t ask twice when a participant answers early."
      ],
      pro:[
-      "A guide is a living document. In many studies, early interviews reveal topics worth adding, and later guides differ from the first. Keep dated versions and note why you changed them: that is part of your audit trail ({{trustworthiness}}).",
+      "A guide can keep changing. In many studies, early interviews reveal topics worth adding, and later guides differ from the first. Keep dated versions and note why you changed them: that is part of your audit trail ({{trustworthiness}}).",
       "Some designs deliberately vary the guide: grounded theory uses later interviews to test emerging categories (theoretical sampling of questions as well as people). Comparative designs keep core questions fixed so cases can be compared.",
       "Question types beyond the basics include **grand tour** questions (“Walk me through a typical day”), **critical incident** questions (a specific memorable event), **hypothetical** questions (useful but less reliable than reports of actual experience) and **devil’s advocate** questions for contested topics.",
-      "Probes can lead if they import the researcher’s ideas (“Was that because of the manager?”). A useful habit is to probe using the participant’s own words, then compare the transcript with the guide afterwards to see where you steered.",
+      "Probes can lead if they bring in the researcher’s ideas (“Was that because of the manager?”). A useful habit is to probe using the participant’s own words, then compare the transcript with the guide afterwards to see where you steered.",
       "For focus groups, the equivalent document is often called a topic guide or discussion guide, with prompts designed to get participants talking to each other rather than to the moderator.",
       "Finally, keep the guide visible but not dominant: glancing at it is fine, reading it aloud word for word makes a semi-structured interview feel like a questionnaire."
      ]},
@@ -986,7 +986,7 @@ ICA.addUnit({
      ],
      pro:[
       "Lincoln and Guba built these criteria to suit naturalistic inquiry, rejecting the idea that qualitative work should be judged by positivist standards. Guba and Lincoln later added **authenticity** criteria (such as fairness to the range of participants’ views), reflecting concern that the parallel criteria still borrowed too much from quantitative thinking.",
-      "Since then, debate has continued. Some argue for method-specific quality criteria (for example Braun and Clarke’s guidance for reflexive TA) rather than one universal list; others warn against “technique-ism”, where listing member checks and triangulation stands in for actual quality. A study can check every box and still offer shallow analysis.",
+      "Since then, debate has continued. Some argue for method-specific quality criteria (for example Braun and Clarke’s guidance for reflexive TA) rather than one universal list; others warn against “technique-ism”, where listing member checks and triangulation stands in for actual quality. A study can do everything on the list and still offer shallow analysis.",
       "Reporting standards such as COREQ (for interview and focus group studies) and SRQR are widely used, especially in health research. They improve transparency of reporting, not the quality of analysis itself.",
       "Reviewers often ask: does the method fit the question? Are sampling and stopping decisions justified? Is analysis described concretely? Do quotes come from across participants? Are negative cases discussed? Is the researcher’s position acknowledged?",
       "For students, a practical approach is to choose strategies that fit the study, explain why each was used, and be honest about limits (for example, a short project may not allow prolonged engagement).",
@@ -1067,7 +1067,7 @@ ICA.addUnit({
      {t:"Calming talk causes fewer assaults.", why:"Mei can’t measure cause and effect with interviews."},
      {t:"The study proves nothing, because 15 drivers are far too few to support any conclusion.", why:"For an in-depth interview study, 15 can be a reasonable number. The claims just have to fit the sample."}]},
    {id:"t4u7-q03", lesson:"t4u7-l1", level:1, q:"What does “purposive” sampling mean in qualitative research?", options:[
-     {t:"Choosing participants deliberately because they can speak to the research question", ok:true, why:"You choose participants for what they can tell you, not at random."},
+     {t:"Choosing participants deliberately because they know something about the research question", ok:true, why:"You choose participants for what they can tell you, not at random."},
      {t:"Choosing participants completely at random", why:"Choosing people at random is called random sampling, and it’s typical of quantitative surveys."},
      {t:"Interviewing anyone who happens to be nearby", why:"This is convenience sampling. These people are easy to reach, but they weren’t chosen because they’re relevant."},
      {t:"Choosing only people who agree with the researcher", why:"Choosing only people who agree would bias the study. In purposive sampling, you look for relevant perspectives, and often for varied ones."}]},

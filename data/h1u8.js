@@ -261,7 +261,7 @@ ICA.addUnit({
      "why": "The lender doesn’t get a sum or a date."
     },
     {
-     "t": "No message, and 70 units without a word",
+     "t": "No message, just a payment of 70 units",
      "why": "The lender doesn’t know about your plan and may add a late fee."
     }
    ]
@@ -1110,7 +1110,7 @@ ICA.addUnit({
     {
      "h": "Free debt advice",
      "body": [
-      "A debt adviser looks at your list with you, checks which debts are right, and helps you write to lenders. Good advisers are calm and practical. They’ve seen every kind of envelope.",
+      "A debt adviser looks at your list with you, checks which debts are right, and helps you write to lenders. Good advisers are calm and practical. They’ve seen every kind of debt letter.",
       {
        "table": [
         [
@@ -2228,7 +2228,7 @@ ICA.addUnit({
       },
       "Then find three things on the tax office’s website: from which income you must register, when to pay, and what help is free.",
       {
-       "h": "The long memory of a payslip"
+       "h": "Why old payslips still matter"
       },
       "Pension offices count years, and they sometimes need proof from long ago. Keep contracts, payslips and your social insurance number for all your working life. Keep a copy when you move abroad. {{life-investing-ideas}} says more about working in several countries."
      ]
@@ -2583,7 +2583,7 @@ ICA.addUnit({
    "minutes": 60,
    "goals": [
     "Find what your subscriptions cost in a year",
-    "Set a date that beats an automatic renewal",
+    "Set a date that lets you cancel before an automatic renewal",
     "Read a contract with seven questions",
     "Tell apart “I changed my mind” and “it’s broken”",
     "Write a clear cancellation"
@@ -2666,7 +2666,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "When the design pushes back",
+     "h": "When the design works against you",
      "body": [
       "You’ll find the main tricks in the Communication lesson “Pressure tactics and how to answer them”. Here’s how they look around a subscription, and what to do.",
       {
@@ -2711,7 +2711,7 @@ ICA.addUnit({
         "**What happens if something goes wrong** on either side?"
        ]
       },
-      "You may ask for time. “I’d like to read it at home” is a normal sentence. Anything that was promised in words belongs in the contract, or at least in an email.",
+      "You may ask for time. “I’d like to read it at home” is a normal sentence. Anything that was promised out loud belongs in the contract, or at least in an email.",
       {
        "key": "If it isn’t written down, it’s hard to prove. Ask for it in writing."
       },
@@ -3014,8 +3014,8 @@ ICA.addUnit({
      "id": "h1u8-l5-x6",
      "after": 2,
      "type": "spot",
-     "q": "Here’s what happened when someone canceled a subscription. Tap the parts where the design pushed back.",
-     "ask": "is a push",
+     "q": "Here’s what happened when someone canceled a subscription. Tap the parts where the design made it harder to cancel.",
+     "ask": "makes canceling harder",
      "parts": [
       {
        "t": "The account page showed the price and the next payment date.",
@@ -3066,7 +3066,7 @@ ICA.addUnit({
     "intro": "Use your own subscriptions, or practice with the table in this lesson.",
     "tasks": [
      {
-      "t": "A subscription tea",
+      "t": "Check your subscriptions over a cup of tea",
       "how": [
        "Make a drink. Open your payment history, your app store list or your email.",
        "Write each subscription and its price for a year.",
@@ -3671,14 +3671,14 @@ ICA.addUnit({
      "They cost the same"
     ],
     "answer": 0,
-    "reveal": "**Loan A: about 100 units. Loan B: about 170.** The words “on what you still owe” do the work. With A, the interest shrinks as you pay the loan back. With B, you pay for the full 1,000 until the last month, even when you owe only a small part. Today you’ll check this yourself, line by line."
+    "reveal": "**Loan A: about 100 units. Loan B: about 170.** The words “on what you still owe” make the difference. With A, the interest shrinks as you pay the loan back. With B, you pay for the full 1,000 until the last month, even when you owe only a small part. Today you’ll check this yourself, line by line."
    },
    "learn": [
     {
      "h": "What you’ll make",
      "body": [
       {
-       "lead": "A sheet of paper, a pencil, a cup of something. At the end you’ll have two tools: a table that sees through loan offers, and a list that sees through contracts."
+       "lead": "A sheet of paper, a pencil, a cup of something. At the end you’ll have two tools: a table that shows what loan offers really cost, and a list that finds the traps in contracts."
       },
       "You can work with a phone, a computer or paper. The offers and the contract here are practice texts. The calculation is the same one you’d do with real ones."
      ]
@@ -3696,7 +3696,7 @@ ICA.addUnit({
        "label": "Practice text: Loan B",
        "mono": true
       },
-      "Read them once for the feeling: which one looks friendlier? Then read them again with a pencil, and underline three things: what you **receive**, what you **pay each time**, and **how many times**.",
+      "Read them once to get a first impression: which one looks friendlier? Then read them again with a pencil, and underline three things: what you **receive**, what you **pay each time**, and **how many times**.",
       "Did you see it? Loan B is called “1,000”, but only 950 reach your hand. The fee has left before the money arrives."
      ]
     },
@@ -3835,7 +3835,7 @@ ICA.addUnit({
         "For example: “Is 1,000 really the normal price elsewhere?” If another shop sells it for 930, the extra is 150. Other good questions: What happens if I pay late? Can I return the machine?"
        ]
       },
-      "The cheapest offer isn’t always the best one for you. With Loan A, you can pay early and save. With the shop, you can only buy there. The table gives you the price, and you add your life."
+      "The cheapest offer isn’t always the best one for you. With Loan A, you can pay early and save. With the shop, you can only buy there. The table gives you the price, and you add what you know about your own life."
      ]
     },
     {
@@ -3884,12 +3884,12 @@ ICA.addUnit({
        ]
       },
       "Sixty days before March 31, 2028 is **January 31, 2028**. In real life, send it in December and enjoy the holidays.",
-      "Lines 5 and 6 work together: the price may rise, and the door is closed. When you find one trap, read the other lines again with it in mind.",
+      "Lines 5 and 6 work together: the price may rise, and you can’t easily leave. When you find one trap, read the other lines again with it in mind.",
       "Lines 2, 4 and 7 are ordinary rules. Did line 7 make you nervous? It’s good to know, but it only costs you a pair of socks. And in some countries, lines such as 3, 5 or 6 wouldn’t be valid at all. A consumer office can tell you.",
       {
        "h": "Ask for a change"
       },
-      "Many people think a contract is like the weather. But you can ask, and the worst answer is no.",
+      "Many people think a contract is like the weather, something you can’t change. But you can ask, and the worst answer is no.",
       {
        "ex": "Hello,\nI’d like to join, and I have three questions about the contract.\nLine 3: could it continue month by month after the first year?\nLine 5: could you add that I may leave if the price goes up?\nLine 6: what happens if I move away or become ill?\nIf we agree, please write it into the contract. Thank you!",
        "label": "Example: a message before signing"
@@ -3923,7 +3923,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Copy them onto a card, or take a photo. In a shop, with music and a smiling person in front of you, a card remembers better than a head.",
+      "Copy them onto a card, or take a photo. In a shop, with music and a smiling person in front of you, it’s safer to trust a card than your memory.",
       {
        "h": "Where you’ll see this"
       },
@@ -3957,7 +3957,7 @@ ICA.addUnit({
         ],
         [
          "Signing first and asking later",
-         "Ask first. Before you sign, they still want your yes"
+         "Ask first. Before you sign, they still need you to say yes"
         ]
        ]
       },
@@ -5074,7 +5074,7 @@ ICA.addUnit({
    "id": "h1u8-q35",
    "lesson": "h1u8-l6",
    "level": 3,
-   "q": "Your neighbor lost money in a scam. A “fraud lawyer” writes and offers to get it back for 90 units. What’s the wisest reading?",
+   "q": "Your neighbor lost money in a scam. A “fraud lawyer” writes and offers to get it back for 90 units. What’s the wisest way to see this offer?",
    "options": [
     {
      "t": "Lucky timing, so pay quickly",
@@ -5249,7 +5249,7 @@ ICA.addUnit({
    "id": "h1u8-q42",
    "lesson": "h1u8-l7",
    "level": 3,
-   "q": "A course costs 20 units a month for a year. If you leave early, you pay all the remaining months. After 3 months you’re unsure. What does leaving now cost, and staying?",
+   "q": "A course costs 20 units a month for a year. If you leave early, you pay all the remaining months. After 3 months you’re unsure. What does it cost to leave now, and what does it cost to stay?",
    "options": [
     {
      "t": "Leaving costs nothing, staying costs 180",
@@ -5449,7 +5449,7 @@ ICA.addUnit({
     "rights"
    ],
    "checked": "2026-12",
-   "summary": "Seven questions for any contract, how to beat a renewal date, and two rights that people often mix up.",
+   "summary": "Seven questions for any contract, how to cancel before a renewal date, and two rights that people often mix up.",
    "levels": {
     "starter": [
      "Ask: Who? What? How much in total? How long? How do I leave? What can they change? What if something goes wrong?",

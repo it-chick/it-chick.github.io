@@ -201,10 +201,10 @@ ICA.addUnit({
     ]},
     {h:"Concepts, and saying what you mean", body:[
       "Theories are built from [[concept-research|concepts]]. Concepts are abstract ideas such as trust, food security, workload, resilience or digital skills. Some textbooks, including Bhattacherjee’s, call concepts made specially for research **constructs**.",
-      "Concepts are slippery. Ask ten people what “digital skills” means and you’ll get ten answers. So before measuring anything, researchers do **[[conceptualisation|conceptualization]]**: they write down precisely what they mean, usually drawing on earlier studies.",
+      "Concepts can be vague. Ask ten people what “digital skills” means and you’ll get ten answers. So before measuring anything, researchers do **[[conceptualisation|conceptualization]]**: they write down precisely what they mean, usually drawing on earlier studies.",
       "Many concepts have **dimensions**: separate parts that together make up the whole. One researcher might define digital skills as four dimensions: finding information, communicating, staying safe online and creating content. Another might include only the first two. Neither is wrong, but readers need to know which you used, and your results only apply to your definition.",
       {ex:"Concept: job stress (nurses)\nConceptual definition: the strain nurses feel when the demands of their work exceed the resources they have to meet them\nDimensions: workload; lack of control over shifts; conflict with colleagues; emotional demands of patient care", label:"Example: one concept, four dimensions"},
-      {warn:"A common slip is to jump straight from a concept to a survey question. If you skip conceptualization, you may measure only one dimension (say, workload) and then claim to have measured the whole concept (stress)."}
+      {warn:"A common mistake is to jump straight from a concept to a survey question. If you skip conceptualization, you may measure only one dimension (say, workload) and then claim to have measured the whole concept (stress)."}
     ]},
     {h:"From concept to measurement", body:[
       "Next comes **operationalization**. This means deciding exactly how you will observe or measure each concept. The result is an [[operational-definition|operational definition]], which you met in the sociology unit. Each measurable piece is a [[variable]]. The specific question, test, count or observation that you use is an **indicator**.",
@@ -321,7 +321,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 3 (t4u6-l6, placed before t4u6-l3) ===================== */
   {id:"t4u6-l6", title:"Research philosophy: what counts as knowledge", minutes:55,
-   hook:{q:"Imagine two researchers who study why students leave a nursing course in their first year. One surveys 2,000 students and finds which factors predict leaving. The other interviews 15 people who left about what the decision meant to them. Which study is more scientific?", options:["The survey, because it uses numbers","The interviews, because they go deeper","Neither by default: each should be judged by standards that fit what it is trying to know","Neither: only experiments count as science"], answer:2, reveal:"**Neither by default.** The two studies rest on different assumptions about what the social world is like and what would count as knowing about it. Each can be done well or badly, and each should be judged by yardsticks that fit its aims. This lesson names those assumptions, from positivism to pragmatism, and shows how they shape a study from its question to its quality checks."},
+   hook:{q:"Imagine two researchers who study why students leave a nursing course in their first year. One surveys 2,000 students and finds which factors predict leaving. The other interviews 15 people who left about what the decision meant to them. Which study is more scientific?", options:["The survey, because it uses numbers","The interviews, because they go deeper","Neither by default: each should be judged by standards that fit what it is trying to know","Neither: only experiments count as science"], answer:2, reveal:"**Neither by default.** The two studies rest on different assumptions about what the social world is like and what would count as knowing about it. Each can be done well or badly, and each should be judged by standards that fit its aims. This lesson names those assumptions, from positivism to pragmatism, and shows how they shape a study from its question to its quality checks."},
    goals:[
      "Explain ontology, epistemology, methodology, methods and axiology in plain words",
      "Describe positivism and post-positivism, interpretivism and constructivism, critical approaches and pragmatism. Say what each one counts as knowledge",
@@ -330,7 +330,7 @@ ICA.addUnit({
      "Write a short, consistent statement of your own position for a proposal"
    ],
    learn:[
-    {h:"Why philosophy turns up in a methods course", body:[
+    {h:"Why a methods course talks about philosophy", body:[
       {lead:"Every study answers a question its author may never have asked out loud: what would count as knowing the answer?"},
       "Take one topic: why some students leave a nursing course in their first year. Imagine that Amara surveys every first-year student, then checks the college’s records to see who left, and finds which factors predict leaving. Kenji interviews 15 people who left and asks each to tell the story of the decision.",
       "Amara wants factors that hold across many students, measured the same way for everyone. Kenji wants to understand what leaving meant to each person. Neither has made a mistake. They hold different assumptions about what the social world is like and how we can know it. A set of such assumptions is called a research [[paradigm]], a **research philosophy** or, in some textbooks, a **worldview**.",
@@ -340,7 +340,7 @@ ICA.addUnit({
         "**Judging fairly:** a study should be judged by standards that fit what it set out to do.",
         "**Writing proposals:** many programs and funders expect a short statement of your position. For example, the UK’s Economic and Social Research Council expects doctoral training to build an understanding of “alternative epistemological positions”."
       ]},
-      {key:"A research philosophy isn’t a badge. It’s a set of assumptions you make visible, so that your question, design and quality checks fit together."}
+      {key:"A research philosophy isn’t just a label to wear. It’s a set of assumptions you make visible, so that your question, design and quality checks fit together."}
     ]},
     {h:"Ontology and epistemology in plain words", body:[
       "Two long words do most of the work. They ask ordinary questions:",
@@ -416,7 +416,7 @@ ICA.addUnit({
       ]},
       "Every stance also has critics. They say post-positivist research misses what things mean to people. They say interpretive research gives findings that are hard to check or generalize. They say critical research lets values steer the conclusions. They say pragmatism skips the philosophical questions. If you know the criticisms of your own stance, you can answer them in a proposal.",
       {ex:"This study takes an interpretivist position: it treats students’ decisions to leave as shaped by the meanings they give to placements, money and belonging. It therefore asks an open “how” question and uses in-depth interviews with 15 recent leavers. Quality will be judged by credibility and transferability: participants will comment on a summary of the findings, and the setting will be described in enough detail for readers to judge fit. Because the researcher once studied nursing, she will keep a reflexive journal.", label:"Example: a position statement for a proposal"},
-      {warn:"Watch for three common slips. Some writers name a paradigm and never use it again. Some promise to be “completely objective” in an interview study of their own workplace. Some treat their own position as the only scientific one."}
+      {warn:"Watch for three common mistakes. Some writers name a paradigm and never use it again. Some promise to be “completely objective” in an interview study of their own workplace. Some treat their own position as the only scientific one."}
     ]}
    ],
    try:[
@@ -465,7 +465,7 @@ ICA.addUnit({
       {t:"Constructivism: attendance is a construction, so it can’t be measured.", why:"A constructivist doesn’t have to deny that attendance can be counted. This answer would also rule out Tomás’s first question."},
       {t:"Critical theory, which every study of schools must use.", why:"Critical approaches fit questions about power and change. No stance is required for a whole field."}
     ]},
-    {id:"t4u6-l6-x7", type:"sort", q:"Which family of stances does each quality yardstick mainly come from?", buckets:["Post-positivist","Interpretivist","Critical"], items:[
+    {id:"t4u6-l6-x7", type:"sort", q:"Which family of stances does each quality standard mainly come from?", buckets:["Post-positivist","Interpretivist","Critical"], items:[
       {t:"Internal validity: could something other than the cause explain the result?", b:0, why:"Post-positivists check above all whether another cause could explain the result (Lesson 6)."},
       {t:"Statistical generalization from a random sample to a population", b:0, why:"Post-positivists aim to generalize from a probability sample to a population."},
       {t:"Test–retest reliability of a measure", b:0, why:"Test–retest reliability is about measuring consistently, which matters to post-positivists."},
@@ -487,7 +487,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 (t4u6-l3) ===================== */
   {id:"t4u6-l3", title:"Choosing a research design", minutes:60,
-   hook:{q:"In 1854, during a cholera outbreak in London, John Snow compared deaths in households whose water came from two different companies. One took its water from a part of the Thames polluted by sewage; the other had moved its intake upstream. Nobody was assigned to a company by a researcher. What kind of study was this?", options:["A randomized controlled trial","A natural experiment","A case study of one household","A survey of opinions about water"], answer:1, reveal:"It was a **[[natural-experiment|natural experiment]]**. Households in the same streets got different water for reasons unrelated to their health. So the companies’ customers were alike in most other ways, almost as if someone had assigned them. Deaths were far higher among households that had the polluted water. This was strong evidence that cholera spread through water. This lesson is about choosing designs like that: the plan that lets your data answer your question."},
+   hook:{q:"In 1854, during a cholera outbreak in London, John Snow compared deaths in households whose water came from two different companies. One took its water from a part of the Thames polluted by sewage; the other had started taking its water from farther upstream. Nobody was assigned to a company by a researcher. What kind of study was this?", options:["A randomized controlled trial","A natural experiment","A case study of one household","A survey of opinions about water"], answer:1, reveal:"It was a **[[natural-experiment|natural experiment]]**. Households in the same streets got different water for reasons unrelated to their health. So the companies’ customers were alike in most other ways, almost as if someone had assigned them. Deaths were far higher among households that had the polluted water. This was strong evidence that cholera spread through water. This lesson is about choosing designs like that: the plan that lets your data answer your question."},
    goals:[
      "Explain what a research design decides. Explain how quantitative, qualitative and mixed approaches differ",
      "Explain why random assignment makes experiments strong. Explain how quasi-experiments and natural experiments work without it",
@@ -522,7 +522,7 @@ ICA.addUnit({
         "**Cut-off designs (regression discontinuity):** a program is given to everyone just above a threshold (a test score, an income line). People just above and just below the threshold are compared, because they are otherwise very similar.",
         "**[[natural-experiment|Natural experiments]]:** an event or rule creates comparable groups, not the researcher. Examples are Snow’s water companies or a lottery for school places."
       ]},
-      "The main weakness is **selection**: groups may differ before the intervention. The school that chose the reading program may have keener teachers. Good quasi-experiments measure groups beforehand and choose comparisons carefully, but they can never fully rule out differences nobody measured."
+      "The main weakness is **selection**: groups may differ before the intervention. The school that chose the reading program may have more enthusiastic teachers. Good quasi-experiments measure groups beforehand and choose comparisons carefully, but they can never fully rule out differences nobody measured."
     ]},
     {h:"Observing over time: cross-sectional and longitudinal designs", body:[
       "Most research can’t change anything; it observes. The key design choice is **time**:",
@@ -617,7 +617,7 @@ ICA.addUnit({
       {t:"Doing the interviews first.", why:"The order isn’t the problem. Convergent designs collect both strands at the same time."},
       {t:"A hypothesis for the interviews.", why:"Qualitative strands usually work from questions, not hypotheses, so a hypothesis isn’t what’s missing."}
     ]},
-    {id:"t4u6-l3-x8", type:"explain", q:"Why can a randomized experiment support a claim that a program caused an outcome? Comparing people who chose to join the program with people who didn’t is much weaker.", size:"3–4 sentences", hint:"What does chance do to all the other differences between groups?", model:"When chance decides who gets the program, everything else, such as motivation, health or age, is spread evenly between the groups on average, even things nobody measured. So if the groups differ at the end, the program is the most likely cause. When people choose to join, the joiners may already differ, for example by being keener, and that selection could explain the result instead. Researchers can measure and control for some differences, but never ones they didn’t measure.", points:["Says random assignment spreads other differences evenly between groups", "Notes this includes things nobody measured", "Explains selection: people who choose to join may already differ", "Concludes the difference at the end can be put down to the program"]}
+    {id:"t4u6-l3-x8", type:"explain", q:"Why can a randomized experiment support a claim that a program caused an outcome? Comparing people who chose to join the program with people who didn’t is much weaker.", size:"3–4 sentences", hint:"What does chance do to all the other differences between groups?", model:"When chance decides who gets the program, everything else, such as motivation, health or age, is spread evenly between the groups on average, even things nobody measured. So if the groups differ at the end, the program is the most likely cause. When people choose to join, the joiners may already differ, for example by being more eager, and that selection could explain the result instead. Researchers can measure and control for some differences, but never ones they didn’t measure.", points:["Says random assignment spreads other differences evenly between groups", "Notes this includes things nobody measured", "Explains selection: people who choose to join may already differ", "Concludes the difference at the end can be put down to the program"]}
    ],
    apply:{intro:"Use your own research question from Lessons 1 and 2. This is planning on paper; no data collection yet.", tasks:[
      {t:"Design it three ways", how:["Sketch three different designs that could answer your question. For example: a cross-sectional survey, a longitudinal or experimental design, and a qualitative case study.","For each, write one sentence on what it could show and one on what it couldn’t.","Choose the design that fits your question and resources best, and say why."], write:"Design 1… can show… can’t show… Design 2… Design 3… My choice and why…"},
@@ -632,7 +632,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 5 (t4u6-l4) ===================== */
   {id:"t4u6-l4", title:"Sampling: who and how many", minutes:55,
-   hook:{q:"Before the 1936 US presidential election, the magazine *Literary Digest* polled its readers and others on lists it compiled, and received over two million replies. Pollsters such as George Gallup used far smaller samples. Who predicted the winner correctly?", options:["*Literary Digest*, because two million replies is enormous","Both got it right","Gallup and the other small-sample pollsters","Neither: elections can’t be predicted"], answer:2, reveal:"**Gallup and the other small-sample pollsters.** The *Digest* predicted that Alf Landon would beat Franklin Roosevelt; Roosevelt won by a landslide. Its huge sample came from lists and returns that didn’t represent all voters, and size can’t fix a biased way of choosing people. This lesson is about choosing samples well, and then about how many you need."},
+   hook:{q:"Before the 1936 US presidential election, the magazine *Literary Digest* polled its readers and others on lists it compiled, and received over two million replies. Pollsters such as George Gallup used far smaller samples. Who predicted the winner correctly?", options:["*Literary Digest*, because two million replies is enormous","Both got it right","Gallup and the other small-sample pollsters","Neither: elections can’t be predicted"], answer:2, reveal:"**Gallup and the other small-sample pollsters.** The *Digest* predicted that Alf Landon would beat Franklin Roosevelt; Roosevelt won by a landslide. Its huge sample came from lists and replies that didn’t represent all voters, and size can’t fix a biased way of choosing people. This lesson is about choosing samples well, and then about how many you need."},
    goals:[
      "Distinguish the target population, the sampling frame and the sample",
      "Describe simple random, systematic, stratified, cluster and multistage sampling",
@@ -643,7 +643,7 @@ ICA.addUnit({
    learn:[
     {h:"Population, frame and sample", body:[
       {lead:"You taste a spoonful to judge a pot of soup. It works only if you stir first."},
-      "The [[population-research|population]] is everyone (or everything) your question is about: all nurses in a region, all small farms in a district, all news articles about floods in 2025. A [[sample]] is the part you actually study. Sampling is the stirring: how you choose the part decides whether it can stand for the whole.",
+      "The [[population-research|population]] is everyone (or everything) your question is about: all nurses in a region, all small farms in a district, all news articles about floods in 2025. A [[sample]] is the part you actually study. Sampling is the stirring: how you choose the part decides whether it can represent the whole.",
       "Between the two is the **[[sampling-frame|sampling frame]]**. This is the actual list or source that you draw from, such as a staff register, an electoral roll, a list of licensed businesses, or a map of every village. Frames are never perfect. A phone directory misses people without listed numbers. A business register misses informal traders. People who are missing from the frame can never be chosen, whatever method you use. This is **[[coverage-error|coverage error]]**.",
       {ex:"Question: how do street food vendors in one city get their supplies?\nPopulation: all street food vendors in the city\nPossible frame: the city’s license register\nProblem: many vendors trade without a license, so the frame misses them\nFix: map vendors street by street in a sample of neighborhoods and build your own frame", label:"Example"},
       "Sampling choices fall into two families. In **[[probability-sampling|probability sampling]]** every member of the frame has a known, non-zero chance of being chosen, decided by a random process. In **[[non-probability-sampling|non-probability sampling]]** people are chosen some other way, by convenience, judgment or referral."
@@ -700,7 +700,7 @@ ICA.addUnit({
       {warn:"Beware rules of thumb presented as laws, such as “30 participants is always enough”. Numbers like that come from particular statistical situations, not from your study. Explain how you chose your sample size instead."}
     ]},
     {h:"Bias that a bigger sample can’t fix", body:[
-      "A bigger sample shrinks random error, the chance wobble between samples. It does nothing about **bias**: systematic error from the way people were chosen or who replied. The *Literary Digest* had both a huge sample and a biased one.",
+      "A bigger sample shrinks random error, the differences between samples that happen by chance. It does nothing about **bias**: systematic error from the way people were chosen or who replied. The *Literary Digest* had both a huge sample and a biased one.",
       "Common sources of bias:",
       {list:[
         "**Coverage:** the frame misses people (no internet, no fixed address, not on the register).",
@@ -793,7 +793,7 @@ ICA.addUnit({
         ["[[construct-validity|Construct]]","Do the measures and the intervention really capture the concepts we meant?"],
         ["Statistical conclusion","Do the statistics support the claimed relationship (or lack of one), or could chance or the wrong analysis explain it?"]
       ]},
-      "The four can pull against each other. A tightly controlled lab experiment can have high internal validity and low external validity; a large field survey the reverse. Good researchers say which they prioritized and why."
+      "The four can work against each other. A tightly controlled lab experiment can have high internal validity and low external validity; a large field survey the reverse. Good researchers say which they prioritized and why."
     ]},
     {h:"Threats to internal validity", body:[
       "Internal validity is about ruling out other explanations. Methods textbooks list standard threats, so you can check a design against each:",
@@ -815,7 +815,7 @@ ICA.addUnit({
       {list:[
         "**People:** were participants like the people you care about? Results from young adult volunteers may not hold for older adults or children.",
         "**Settings:** a program run by enthusiastic researchers in well-resourced schools may work differently when busy staff run it in every school.",
-        "**Times:** findings about technology use, prices or attitudes can date quickly."
+        "**Times:** findings about technology use, prices or attitudes can get out of date quickly."
       ]},
       "One well-known warning came from Joseph Henrich, Steven Heine and Ara Norenzayan in 2010. Much behavioral science has relied on participants from Western, educated, industrialized, rich and democratic (“WEIRD”) societies. They argued that these people are often unusual compared with the rest of humanity. Three things improve external validity: samples from more places, replications in different settings, and random samples of real populations.",
       {tip:"Statistical generalization (from a random sample to its population) is only one kind. Case studies and qualitative work generalize to **theory**. Qualitative researchers also talk about **transferability**. This means giving enough detail about the setting, so that readers can judge whether the findings fit their own setting."}
@@ -826,7 +826,7 @@ ICA.addUnit({
         ["Check","Question","How it’s done"],
         ["Test–retest reliability","Same result twice, when nothing has changed?","Give the measure to the same people two weeks apart"],
         ["Inter-rater reliability","Do different observers agree?","Two coders rate the same material and agreement is measured"],
-        ["Internal consistency","Do the items of a scale hang together?","Statistics such as Cronbach’s alpha across a scale’s questions"],
+        ["Internal consistency","Do the items of a scale agree with each other?","Statistics such as Cronbach’s alpha across a scale’s questions"],
         ["Face and content validity","Does it look right, and cover every dimension of the concept?","Review by experts and by people like the participants"],
         ["Criterion validity","Does it agree with an established measure, or predict a later outcome?","Compare a short screening question with a full clinical assessment"],
         ["Convergent and discriminant validity","Does it relate to what it should, and not to what it shouldn’t?","A stress scale should correlate with sleep problems, not with height"]
@@ -961,7 +961,7 @@ ICA.addUnit({
    {id:"t4u6-cp08", lesson:"t4u6-l3", level:3, q:"One school chooses to adopt a new math program; a similar nearby school doesn’t. Both are tested before and after the year, and the program school improves more. Which threat to internal validity remains the biggest?", options:[
      {t:"Maturation", why:"Students in both schools get older over the year, so the comparison group takes care of maturation."},
      {t:"Testing", why:"Both schools took the same tests twice, so any practice effect is the same for both groups."},
-     {t:"Selection", ok:true, why:"The school chose the program, so it may have been different from the start (with keener teachers, for example). This quasi-experiment has no random assignment, so it can’t rule that out."},
+     {t:"Selection", ok:true, why:"The school chose the program, so it may have been different from the start (with more enthusiastic teachers, for example). This quasi-experiment has no random assignment, so it can’t rule that out."},
      {t:"Regression to the mean", why:"Regression to the mean matters when a group is picked for its extreme scores. The question doesn’t say the schools were chosen that way."}]},
    {id:"t4u6-cp09", lesson:"t4u6-l4", level:3, q:"A national survey draws 1,000 adults at random. Ravi wants to use it to compare opinion across the country’s 10 regions. What is the main problem?", options:[
      {t:"None: 1,000 people give about ±3 points for every region", why:"The ±3 points apply to the whole sample. Each region has only about 100 people, so its own margin is much wider."},
@@ -977,7 +977,7 @@ ICA.addUnit({
      {t:"Test–retest reliability", why:"For test–retest reliability, the same people would use the same app twice. Here the app is compared with a different, established measure."},
      {t:"Criterion validity", ok:true, why:"The team checks a new measure against an established one (here, the full test). That’s how you test criterion validity."},
      {t:"Inter-rater reliability", why:"Inter-rater reliability is about whether different observers agree when they rate the same material."},
-     {t:"Internal consistency", why:"Internal consistency is about whether the items of one scale hang together. You can check it with Cronbach’s alpha, for example."}]},
+     {t:"Internal consistency", why:"Internal consistency is about whether the items of one scale agree with each other. You can check it with Cronbach’s alpha, for example."}]},
    {id:"t4u6-cp12", lesson:"t4u6-l5", level:3, q:"Aisha’s proposal asks: **“How common is food insecurity among university students in one city?”** She plans 15 in-depth interviews with students she meets at a campus food bank. What is the best revision?", options:[
      {t:"Interview 50 food-bank users instead of 15", why:"A bigger sample from the same place is still biased, because everyone at a food bank is likely to be food insecure."},
      {t:"Keep the plan, because qualitative depth is always better", why:"Depth is valuable, but interviews can’t estimate how common something is. The design has to fit the question."},
@@ -1088,7 +1088,7 @@ ICA.addUnit({
       "Multi-item measures for important constructs reduce the impact of any single poor question. Reusing validated scales aids comparison, but check evidence of validity in your population and language (see {{validity-types}}).",
       "Whether ordinal data such as agreement scales may be treated as interval (averaged) is a long-running debate; many researchers do so for multi-item scales, while others prefer methods designed for ordered categories. State your choice.",
       "W. S. Robinson’s 1950 paper on ecological correlations showed that group-level and individual-level correlations can differ greatly. Multilevel models now let researchers analyze individuals within groups at the same time.",
-      "Concepts don’t always travel between countries and languages. “Household”, “employment” and even “urban” are defined differently by different national statistics offices, so comparative studies harmonize definitions and say how they did it.",
+      "Concepts don’t always keep the same meaning across countries and languages. “Household”, “employment” and even “urban” are defined differently by different national statistics offices, so comparative studies harmonize definitions and say how they did it.",
       "Beyond induction and deduction, many researchers describe **abduction**: starting from a surprising finding and reasoning to the explanation that would best account for it, then testing that explanation. Much qualitative and mixed methods work moves this way."
      ]
     },
@@ -1230,7 +1230,7 @@ ICA.addUnit({
       "Keep two uses of “validity” apart: the validity of a **measure** (does this scale capture stress?) and the validity of a **study’s conclusions** (did the program cause the change?). A valid measure can be used in a weak design, and a strong design can use a poor measure."
      ],
      pro:[
-      "The types trade off. Tight control raises internal validity but can make settings artificial; broad field studies gain external validity but face more confounding. Researchers state priorities and build evidence across several studies with different strengths.",
+      "Gaining one type can mean losing some of another. Tight control raises internal validity but can make settings artificial; broad field studies gain external validity but face more confounding. Researchers state priorities and build evidence across several studies with different strengths.",
       "Henrich, Heine and Norenzayan (2010) argued that much behavioral science relies on participants from Western, educated, industrialized, rich and democratic societies, limiting external validity. Multi-site studies and replications in diverse settings respond to this.",
       "Construct validity applies to interventions too: was the program delivered as designed (fidelity), and did participants receive what researchers think they received?",
       "Modern measurement theory treats validity as an argument built from several kinds of evidence about a particular use of a measure, rather than a fixed property of a test. Cross-cultural use needs translation, back-translation and testing for equivalence.",

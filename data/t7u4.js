@@ -916,7 +916,7 @@ ICA.addUnit({
         {
           h:"Workers as makers and organizers",
           body:[
-            "Data workers aren’t only people to whom things happen. They organize, build tools and start companies.",
+            "Data workers aren’t just passive. They organize, build tools and start companies.",
             {
               list:[
                 "**United States and India:** in 2008, researcher Lilly Irani and others built Turkopticon, a tool that let Mechanical Turk workers warn each other about unfair customers. Volunteers kept it running for ten years.",
@@ -935,7 +935,7 @@ ICA.addUnit({
               table:[
                 ["“These jobs open doors”", "“These jobs aren’t fair”"],
                 ["Many workers choose them because the pay or the conditions are better than in other local jobs", "Having no better choice isn’t the same as a fair deal, when the buyer is one of the richest companies in the world"],
-                ["They bring foreign income, office skills and first jobs to people whom employers often pass over", "The work often leads nowhere. Contracts are short, and one lost customer can end a thousand jobs"],
+                ["They bring foreign income, office skills and first jobs to people whom employers often don’t hire", "The work often leads nowhere. Contracts are short, and one lost customer can end a thousand jobs"],
                 ["If rules in one country raise costs too fast, buyers will move the work elsewhere", "Buyers move the work wherever protection is weakest, so countries need common rules"],
                 ["Good suppliers offer counseling and stable pay, and buyers can choose them", "Workers who review harmful content report lasting harm, and secrecy contracts stop them from talking about it"]
               ]
@@ -1436,7 +1436,7 @@ ICA.addUnit({
                 ["Punish or remove", "It blocks an account", "Fast action against real danger", "A mistake can take away your income at once"]
               ]
             },
-            "The third job deserves a closer look. An [[tas-algorithmic-wage|algorithmic wage]] is pay that a formula sets again and again, using data such as demand, place or a worker’s past choices. The law scholar Veena Dubal has argued that it can lead to different pay for the same work, without anyone knowing. Platforms answer that changing prices bring workers to the places where customers need them."
+            "The third job, setting pay, deserves a closer look. An [[tas-algorithmic-wage|algorithmic wage]] is pay that a formula sets again and again, using data such as demand, place or a worker’s past choices. The law scholar Veena Dubal has argued that it can lead to different pay for the same work, without anyone knowing. Platforms answer that changing prices bring workers to the places where customers need them."
           ]
         },
         {
@@ -1541,7 +1541,7 @@ ICA.addUnit({
                 ["“Tracking at work is illegal” or “always legal”", "It depends on the country, the purpose, the amount of data and the time"],
                 ["“A computer has no opinions, so its score is fair”", "People chose what to measure and what counts as good"],
                 ["“A person clicked OK, so there was human review”", "A real review needs time, information and the power to disagree"],
-                ["“The fine is final because it was in the news”", "Companies can appeal, as in both cases here. Look for the newest state"]
+                ["“The fine is final because it was in the news”", "Companies can appeal, as in both cases here. Look for the latest status"]
               ]
             }
           ]
@@ -1704,7 +1704,7 @@ ICA.addUnit({
                 ["Limits", "It began during the COVID-19 pandemic, and people knew the money would end", "Rural villages, and results after about two years"]
               ]
             },
-            "Neither study was about AI. They matter here because cash is often suggested as an answer to job losses. They also show why “Does cash work?” is too simple. Work for whom, how much, for how long, and compared with what?"
+            "Neither study was about AI. They matter here because cash is often suggested as an answer to job losses. They also show why “Does cash work?” is too simple. For whom does it work, with how much money, for how long, and compared with what?"
           ]
         },
         {
@@ -1730,7 +1730,7 @@ ICA.addUnit({
         {
           h:"Does training work?",
           body:[
-            "“Learn new skills” is the most popular answer to AI. The evidence is more mixed than the speeches.",
+            "“Learn new skills” is the most popular answer to AI. The evidence is more mixed than the speeches suggest.",
             "Three economists, David Card, Jochen Kluve and Andrea Weber, combined more than 200 studies of programs for job seekers. They published the result in 2018. On average, the effects in the first year were close to zero. After two or three years, they were clearly better, above all for programs that built skills.",
             {
               list:[
@@ -2258,7 +2258,7 @@ ICA.addUnit({
         ],
         pro:[
           "Legal tests differ. Some give most weight to control, some to economic dependence, and some to whether the person runs a real business. Contract terms count, but many systems follow the idea of the “primacy of facts,” which the ILO’s Recommendation No. 198 (2006) also supports.",
-          "A third category has supporters and critics. Supporters say that it fits work which is both flexible and dependent. Critics say that companies can use it to move real employees into a weaker group, and that it creates new borders to argue about.",
+          "A third category has supporters and critics. Supporters say that it fits work which is both flexible and dependent. Critics say that companies can use it to move real employees into a weaker group, and that it creates new lines between groups to argue about.",
           "As of December 2026, the picture is moving. The deadline for the EU directive passed on December 2. The European Trade Union Confederation says that only 4 of 27 member states were ready on time. Brazil’s Supreme Federal Court moved its case on app drivers to 2027. New Zealand’s parliament changed the law on contractors in February 2026, after its top court’s ruling, and in August Uber and the drivers’ union agreed on a settlement for older claims. The ILO’s Convention No. 193 attaches basic rights to platform work whatever the status, but only in countries that ratify it.",
           "Evidence on effects is still thin. The questions to test are clear: after a change, what happens to the number of workers, to pay per hour after costs, to prices and to the freedom to choose hours? A 2019 study of Uber drivers found that they placed a high value on flexible hours. One of its authors had worked for the company, and the study used the company’s data."
         ]
@@ -2299,13 +2299,13 @@ ICA.addUnit({
             ]
           },
           "A fair message about a decision names the fact, the reason, the end date, the person who will check and the way to answer. If a person only clicks OK, it isn’t a review. A reviewer needs time, information and the power to say no.",
-          "Be careful with comparisons between people. A driver in a city center and a driver in a village have different roads, customers and waiting times. A ranking that ignores this punishes one of them for the map. The same is true of a nurse with difficult patients or a clerk with complicated cases.",
+          "Be careful with comparisons between people. A driver in a city center and a driver in a village have different roads, customers and waiting times. A ranking that ignores this punishes one of them for where they work. The same is true of a nurse with difficult patients or a clerk with complicated cases.",
           "Rules inside software can change. In 2025, Chinese delivery platforms announced the end of fines for late orders. In a US experiment, more stable shifts in Gap stores went together with higher sales."
         ],
         pro:[
           "Two European cases show where the lines are being drawn. In December 2025, France’s Conseil d’État reviewed a 32-million-euro fine against Amazon France Logistique. It accepted that three measures of speed and pauses could rest on the company’s legitimate interest. It upheld the finding that keeping them all for 31 days broke the rule of [[data-minimization|data minimization]], along with failures in information and security. The fine fell to 15 million euros.",
           "In 2026, the Dutch regulator fined Uber 824,990,000 euros. It found fully automated blocking of drivers’ accounts between 2018 and 2022, against Article 22 of the General Data Protection Regulation ([[gdpr|GDPR]]), and missing information. The regulator says that the violations have stopped. Uber has appealed, so the case isn’t over.",
-          "Read together, the cases say that measuring can be lawful, that hoarding data isn’t, and that a decision with serious effects needs a real person. The EU’s platform work directive and the ILO’s Convention No. 193 add rules on human review.",
+          "Read together, the cases say that measuring can be lawful, that keeping more data than you need isn’t, and that a decision with serious effects needs a real person. The EU’s platform work directive and the ILO’s Convention No. 193 add rules on human review.",
           "On pay, Veena Dubal’s term “algorithmic wage discrimination” (2023) describes individual rates that depend on data about the worker. Economists who defend changing prices point to shorter waiting times and more supply when demand is high. To test either claim, outsiders need data that companies rarely publish. This is why access to data is part of the debate."
         ]
       },

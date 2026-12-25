@@ -292,7 +292,7 @@ ICA.addUnit({
         "done": "Together: **C minor**. Go back and forth between E and E♭ until your ear knows both."
        }
       },
-      "Many people who grew up with Western music hear major as bright and minor as darker or softer. That’s an offer, not a rule. A fast minor dance can be great fun, and a slow major song can break your heart."
+      "Many people who grew up with Western music hear major as bright and minor as darker or softer. That’s a common impression, not a rule. A fast minor dance can be great fun, and a slow major song can break your heart."
      ]
     },
     {
@@ -465,11 +465,11 @@ ICA.addUnit({
         }
        ]
       },
-      "All three are still a C chord. The **set of notes** gives the name, not the order. The lowest note only changes the color a little, and it often saves your hand a long jump.",
+      "All three are still a C chord. The **set of notes** gives the name, not the order. The lowest note only changes the sound a little, and it often saves your hand a long jump.",
       {
        "h": "Where you’ll see this, and common mix-ups"
       },
-      "Chords are under your fingers on a piano, a guitar, a ukulele and an accordion. A choir makes them too, one voice for each note.",
+      "You can play chords with your fingers on a piano, a guitar, a ukulele and an accordion. A choir makes them too, one voice for each note.",
       {
        "table": [
         [
@@ -794,7 +794,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Chords are everywhere. Go and catch two.",
+    "intro": "Chords are everywhere. Go and find two.",
     "tasks": [
      {
       "t": "Major or minor in the wild",
@@ -861,7 +861,7 @@ ICA.addUnit({
      "12"
     ],
     "answer": 0,
-    "reveal": "**Three.** Every note of the tune belongs to one of three chords. The same three can carry a huge number of folk songs, hymns, blues and dance tunes. Today you meet them, and a fourth friend."
+    "reveal": "**Three.** Every note of the tune belongs to one of three chords. The same three are enough for a huge number of folk songs, hymns, blues and dance tunes. Today you meet them, and a fourth friend."
    },
    "learn": [
     {
@@ -1199,7 +1199,7 @@ ICA.addUnit({
         }
        ]
       },
-      "V is called the **[[music-dominant|dominant]]**. After a few chords in C major, it seems to lean forward. One reason: it contains B, and B is only a half step below C. That note is so close to home that you can almost hear the key in the lock.",
+      "V is called the **[[music-dominant|dominant]]**. After a few chords in C major, it seems to lean forward. One reason: it contains B, and B is only a half step below C. That note is so close to home that your ear can hardly wait to get there.",
       {
        "piano": {
         "from": "C4",
@@ -1407,7 +1407,7 @@ ICA.addUnit({
         }
        ]
       },
-      "In the second one, the last chord is A minor, built on note 6. We write it **vi**, in small letters, because it’s minor. It shares two notes with C: C–E–G and A–C–E both have C and E. So your ear gets something like home, with the furniture moved."
+      "In the second one, the last chord is A minor, built on note 6. We write it **vi**, in small letters, because it’s minor. It shares two notes with C: C–E–G and A–C–E both have C and E. So your ear gets something like home, but a little different, as if someone had moved the furniture."
      ]
     },
     {
@@ -1665,7 +1665,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Three times the same little journey, from three different front doors.",
+      "Three times the same little journey, in three different keys.",
       {
        "piano": {
         "from": "C4",
@@ -1749,7 +1749,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Did you forget the F♯ in V? That one slips away quickly. Say the key’s sharps or flats out loud before you build."
+      "Did you forget the F♯ in V? That one is easy to forget. Say the key’s sharps or flats out loud before you build."
      ]
     },
     {
@@ -1776,7 +1776,7 @@ ICA.addUnit({
         ],
         [
          "Ending on V by accident",
-         "Good for a cliffhanger. Go to I if you want to land"
+         "Good for a cliffhanger. Go to I if you want it to sound finished"
         ]
        ]
       },
@@ -2156,7 +2156,7 @@ ICA.addUnit({
       "write": "The song was… The ending felt…"
      },
      {
-      "t": "Front doors",
+      "t": "A new key",
       "how": [
        "Write I, IV, V and vi for D major. It has two sharps: F♯ and C♯.",
        "Check yourself: I is D, IV is G, V is A and vi is Bm."
@@ -2604,7 +2604,7 @@ ICA.addUnit({
         }
        ]
       },
-      "You’ve probably met relatives of all three. A row of chords with a direction is a **[[music-chord-progression|chord progression]]**. People also say “the changes”, or just “the chords”.",
+      "You’ve probably heard patterns like all three. A row of chords with a direction is a **[[music-chord-progression|chord progression]]**. People also say “the changes”, or just “the chords”.",
       "All three are built from the same few ingredients: home, a step away, and a lean back toward home. Patterns 2 and 3 also pass through the one minor chord, Am. Play them again and see if you can catch it going by."
      ]
     },
@@ -2906,9 +2906,9 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "Pattern 3: the same circle, another door",
+     "h": "Pattern 3: the same circle, a different start",
      "body": [
-      "**I – V – vi – IV** goes around like a wheel. You can step on anywhere.",
+      "**I – V – vi – IV** goes around like a wheel. You can start anywhere.",
       {
        "hear": [
         {
@@ -4097,7 +4097,7 @@ ICA.addUnit({
       },
       "Did you arrive at each new name together with the sound? Then you’ve just read a **[[music-chord-chart|chord chart]]**. The straight lines are the [[music-bar|bar]] lines that you know. A chord name lasts until the next name.",
       {
-       "tip": "If you get lost, count out loud: **one**, two, three, four. A little louder on “one”. Each “one” is the start of a new box. When your voice and the high click fall together, you’re back on the road."
+       "tip": "If you get lost, count out loud: **one**, two, three, four. A little louder on “one”. Each “one” is the start of a new box. When your voice and the high click fall together, you’re back in the right place."
       }
      ]
     },
@@ -5399,7 +5399,7 @@ ICA.addUnit({
       {
        "h": "Check your turn"
       },
-      "Eight bars on the page, twelve in your ears. After the first G, you go back to the first C. The second time, you go on to Am. If you got lost, listen for the G: it’s the signpost before each new start."
+      "There are eight bars on the page, but you hear twelve. After the first G, you go back to the first C. The second time, you go on to Am. If you got lost, listen for the G: it’s the signpost before each new start."
      ]
     },
     {
@@ -5797,7 +5797,7 @@ ICA.addUnit({
         "keep": true
        }
       ],
-      "done": "C over E: the same chord, with a new floor."
+      "done": "C over E: the same chord, with a new bottom note."
      },
      "why": "You play the notes C, E and G, with E as the lowest. With chords like this, a bass line can walk step by step."
     },
@@ -5858,7 +5858,7 @@ ICA.addUnit({
        "why": "You know the order and the notes now, so your hands can start."
       },
       {
-       "t": "Bring it up to speed, with a real strumming rhythm",
+       "t": "Play it at full speed, with a real strumming rhythm",
        "why": "You add speed and rhythm last, when nothing in the chart surprises you anymore."
       }
      ]
@@ -7537,7 +7537,7 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "One tune, many coats: variations",
+     "h": "One tune, many versions: variations",
      "body": [
       {
        "hear": [
@@ -7836,7 +7836,7 @@ ICA.addUnit({
         "done": "Now start the first sound again, and answer in the empty beats. Clapping works, too."
        }
       },
-      "You’ll hear this in the singing of many peoples in West and Central Africa. Enslaved Africans kept it alive in the Americas, and it runs through spirituals, work songs, gospel and blues. In a lot of Cuban music, a lead singer trades lines with a chorus. Sailors on the big sailing ships used it, too: one of them sang a line, and everyone hauling the rope came in with the chorus.",
+      "You’ll hear this in the singing of many peoples in West and Central Africa. Enslaved Africans kept it alive in the Americas, and it runs through spirituals, work songs, gospel and blues. In a lot of Cuban music, a lead singer takes turns singing with a chorus. Sailors on the big sailing ships used it, too: one of them sang a line, and everyone hauling the rope came in with the chorus.",
       {
        "h": "Your turn"
       },
@@ -8174,7 +8174,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Listen like a builder: where are the walls, and where are the doors?",
+    "intro": "Listen like a builder, and notice where each part starts and ends.",
     "tasks": [
      {
       "t": "Draw the map of a song",
@@ -8399,11 +8399,11 @@ ICA.addUnit({
            ]
           }
          ],
-         "say": "The melody note rubs against the F and the A of the chord."
+         "say": "The melody note clashes with the F and the A of the chord."
         }
        ]
       },
-      "The second one isn’t forbidden. It has a bit of grit, and composers use that. But for a first try, chords that hold the note feel safer.",
+      "The second one isn’t forbidden. It sounds a bit rough, and composers use that. But for a first try, chords that hold the note feel safer.",
       "This is the whole menu for our four chords:",
       {
        "table": [
@@ -8642,7 +8642,7 @@ ICA.addUnit({
         }
        ]
       },
-      "Clear and friendly, with a firm landing: G to C is V to I. A children’s songbook might well use these chords, and there’s nothing childish about it. When people need to sing together, chords like these hold everybody up.",
+      "Clear and friendly, with a clear ending: G to C is V to I. A children’s songbook might well use these chords, and there’s nothing childish about it. When people need to sing together, chords like these support everybody.",
       "Listen a second time, and follow only the low notes. They have a little tune of their own."
      ]
     },
@@ -8964,7 +8964,7 @@ ICA.addUnit({
         }
        ]
       },
-      "In bar 3, the melody has two Es. The first version puts C under them, and this one puts Am. The melody hasn’t moved, but the light in the room has.",
+      "In bar 3, the melody has two Es. The first version puts C under them, and this one puts Am. The melody is the same, but the mood is different.",
       "Both are right. Many people find the second one more thoughtful. Which one would you sing to a child at bedtime? Which one belongs in a film where somebody looks out of a train window?"
      ]
     },
@@ -9248,7 +9248,7 @@ ICA.addUnit({
     {
      "h": "Three ways to play them",
      "body": [
-      "The same chords (version 1) in three coats:",
+      "The same chords (version 1) played three ways:",
       {
        "hear": [
         {
@@ -9849,7 +9849,7 @@ ICA.addUnit({
         ],
         [
          "Losing the beat while you change chords",
-         "Play only the roots until your feet know the way"
+         "Play only the roots until the changes feel easy"
         ]
        ]
       },
@@ -10214,7 +10214,7 @@ ICA.addUnit({
      "after": 4,
      "type": "explain",
      "q": "Write down your own eight chords for the tune, or use version 2. Then explain **two** of your choices in a few words.",
-     "model": "My chords: C, C, F, C, F, Am, G, C. In bar 3, I used Am under the E because E is in A minor (A–C–E), and I liked the shadow before the end. I finished with G, then C, because V to I sounds finished to me.",
+     "model": "My chords: C, C, F, C, F, Am, G, C. In bar 3, I used Am under the E because E is in A minor (A–C–E), and I liked the darker sound before the end. I finished with G, then C, because V to I sounds finished to me.",
      "points": [
       "It names eight chords, two for each bar.",
       "It says which melody note a chord contains.",
@@ -10223,7 +10223,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "You’ve got a tune, and it’s dressed. Now let it out.",
+    "intro": "You’ve got a tune, and it has its chords. Now play it for real.",
     "tasks": [
      {
       "t": "Your version, start to finish",
@@ -10235,7 +10235,7 @@ ICA.addUnit({
       "write": "| … / … / | … / … / | … / … / | … / … /| I like the place where…"
      },
      {
-      "t": "Ask another pair of ears",
+      "t": "Ask another listener",
       "how": [
        "Play version 1 and version 2 to somebody, or listen to both once more tomorrow.",
        "Which one do they prefer, and why? Don’t say which one is yours."
@@ -11832,8 +11832,8 @@ ICA.addUnit({
     ],
     "pro": [
      "A song that has only verses is called **strophic**. Many hymns and ballads work this way.",
-     "Forms can nest: a blues can also be call and response, with a guitar answering each sung line.",
-     "The 12-bar blues comes from African American musicians in the southern US. Its chords are often played as seventh chords, and the last bar often goes to V to lead back to the top."
+     "Forms can sit inside each other: a blues can also be call and response, with a guitar answering each sung line.",
+     "The 12-bar blues comes from African American musicians in the southern US. Its chords are often played as seventh chords, and the last bar often goes to V to lead back to the beginning."
     ]
    }
   }

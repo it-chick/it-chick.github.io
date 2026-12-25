@@ -30,7 +30,7 @@ ICA.addUnit({
         q:"In a big biology class at a US university, students put folded name cards on their desks. Later, 78% of them said that a teacher of the course knew their name. For how many students was that true?",
         options:["About half", "About three quarters", "Nearly all"],
         answer:0,
-        reveal:"**About half: 53%.** The cards did much of the work. The teachers could read a name and use it, and students felt known. You don’t need a wonderful memory to welcome people. You need a piece of paper and a pen."
+        reveal:"**About half: 53%.** The cards helped a lot. The teachers could read a name and use it, and students felt known. You don’t need a wonderful memory to welcome people. You need a piece of paper and a pen."
       },
       learn:[
         {
@@ -38,7 +38,7 @@ ICA.addUnit({
           body:[
             "Think of the last lesson, course or training that you went to. **What was the very first thing that happened?** Write it down in one line. Don’t write what the lesson was about. Write what happened.",
             "Done? Then look at what this page just did. It gave you something to do in the first seconds. You could do it alone, with what you already had in your head. Nobody had to wait for a projector, a latecomer or a list of names.",
-            "Many people remember something different: a teacher looking for a cable, or ten minutes of “Let me tell you a little about myself.” Those minutes aren’t a crime. But everybody is fresh, everybody is looking at you, and nobody is thinking about the topic yet."
+            "Many people remember something different: a teacher looking for a cable, or ten minutes of “Let me tell you a little about myself.” Those minutes aren’t a terrible thing. But everybody is fresh, everybody is looking at you, and nobody is thinking about the topic yet."
           ]
         },
         {
@@ -54,7 +54,7 @@ ICA.addUnit({
               ]
             },
             "You can do all four in five minutes, because the first two happen at the same time. While people read the task, you greet the next person at the door.",
-            "Does the time really matter? For a World Bank book from 2015, observers visited close to 15,000 classrooms in seven countries of Latin America and the Caribbean. The average teacher lost teaching time worth one whole day a week. Calling names and passing out papers were part of it. So were thin preparation and time away from the room. Teachers didn’t choose all of that. A register can be required by law, and seventy children don’t sit down in ten seconds. But a task that starts by itself gives you some of those minutes back."
+            "Does the time really matter? For a World Bank book from 2015, observers visited close to 15,000 classrooms in seven countries of Latin America and the Caribbean. The average teacher lost teaching time worth one whole day a week. Calling names and passing out papers were part of it. So were thin preparation and time away from the room. Teachers didn’t choose all of that. Taking attendance can be required by law, and seventy children don’t sit down in ten seconds. But a task that starts by itself gives you some of those minutes back."
           ]
         },
         {
@@ -88,7 +88,7 @@ ICA.addUnit({
               ]
             },
             "Two of these ask for something from last time. That’s recall practice, and it helps people remember ({{study-recall-practice}}). It also shows you, before you begin, what has stayed and what hasn’t.",
-            "The task helps with latecomers, too. They can join quietly, because the first minutes don’t hold the only copy of something important. So never put a safety rule or a change of room there."
+            "The task helps with latecomers, too. They can join quietly, because nothing important is said only in the first minutes. So never put a safety rule or a change of room there."
           ]
         },
         {
@@ -254,7 +254,7 @@ ICA.addUnit({
           id:"c1u3-l1-x5",
           after:1,
           type:"number",
-          q:"An evening course meets once a week for 12 weeks. Each time, 9 minutes pass before anybody does anything. With a starter task, it’s only 2 minutes. How many minutes does the group win over the whole course?",
+          q:"An evening course meets once a week for 12 weeks. Each time, 9 minutes pass before anybody does anything. With a starter task, it’s only 2 minutes. How many minutes does the group gain over the whole course?",
           answer:84,
           tol:0.5,
           unit:"minutes",
@@ -357,7 +357,7 @@ ICA.addUnit({
         q:"At a US university, three medical experts were filmed while they taught an emergency operation that opens the airway. Researchers compared their words with a full list of the steps. How many of the actions did they leave out, on average?",
         options:["Almost none", "About one in ten", "About half"],
         answer:2,
-        reveal:"**About half: 51%.** Of the decisions along the way, they left out even more. It was a very small study, but earlier ones point the same way. These experts weren’t careless. When you know a skill well, some of the steps run by themselves, so you don’t say them. It can happen to a good cook, driver or teacher. This lesson has a few ways to find the missing steps, and to help without taking over."
+        reveal:"**About half: 51%.** Of the decisions along the way, they left out even more. It was a very small study, but earlier ones point the same way. These experts weren’t careless. When you know a skill well, some of the steps become automatic, so you don’t say them. It can happen to a good cook, driver or teacher. This lesson has a few ways to find the missing steps, and to help without taking over."
       },
       learn:[
         {
@@ -372,14 +372,14 @@ ICA.addUnit({
           h:"Help that goes up and down",
           body:[
             "How much help is right? In 1978, Wood and two colleagues tested four ways of teaching such a building task to 32 children of three and four. They expected the best results from a tutor who follows the child, and most of the results agreed. After a failure, that tutor gives a little more help. After a success, a little less. We’ll call it **[[teach-fitted-help|fitted help]]**. Researchers say *contingent* support.",
-            "For that, you need more than two settings. Many of us have only “nothing” and “Let me do it for you.” So write a **[[teach-help-ladder|help ladder]]** before the lesson, from the smallest help to the largest.",
+            "For that, you need more than two levels of help. Many of us have only “nothing” and “Let me do it for you.” So write a **[[teach-help-ladder|help ladder]]** before the lesson, from the smallest help to the largest.",
             {
               fig:"<svg viewBox=\"0 0 340 312\"><defs><marker id=\"c1u3-l2-ar\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10 Z\"/></marker></defs><text class=\"s\" x=\"170\" y=\"18\" text-anchor=\"middle\">least help</text><rect class=\"d-sage\" x=\"72\" y=\"30\" width=\"196\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"54\" text-anchor=\"middle\">Wait and watch</text><rect class=\"d-sage\" x=\"72\" y=\"80\" width=\"196\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"104\" text-anchor=\"middle\">Ask: “What comes next?”</text><rect class=\"d-lup\" x=\"72\" y=\"130\" width=\"196\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"154\" text-anchor=\"middle\">Point to the place</text><rect class=\"d-gold\" x=\"72\" y=\"180\" width=\"196\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"204\" text-anchor=\"middle\">Say the next step</text><rect class=\"d-rose\" x=\"72\" y=\"230\" width=\"196\" height=\"38\" rx=\"8\" stroke-width=\"2\"/><text x=\"170\" y=\"254\" text-anchor=\"middle\">Do that step together</text><text class=\"s\" x=\"170\" y=\"288\" text-anchor=\"middle\">most help</text><path class=\"d-ink\" fill=\"none\" d=\"M34 96 L34 206\" stroke-width=\"2\" marker-end=\"url(#c1u3-l2-ar)\"/><path class=\"d-ink\" fill=\"none\" d=\"M306 206 L306 96\" stroke-width=\"2\" marker-end=\"url(#c1u3-l2-ar)\"/><text class=\"s\" x=\"34\" y=\"66\" text-anchor=\"middle\">Still</text><text class=\"s\" x=\"34\" y=\"82\" text-anchor=\"middle\">stuck?</text><text class=\"s\" x=\"34\" y=\"228\" text-anchor=\"middle\">One</text><text class=\"s\" x=\"34\" y=\"244\" text-anchor=\"middle\">down</text><text class=\"s\" x=\"306\" y=\"228\" text-anchor=\"middle\">It</text><text class=\"s\" x=\"306\" y=\"244\" text-anchor=\"middle\">worked?</text><text class=\"s\" x=\"306\" y=\"66\" text-anchor=\"middle\">One</text><text class=\"s\" x=\"306\" y=\"82\" text-anchor=\"middle\">up</text></svg>",
               alt:"Five boxes from top to bottom, from least help to most help. Wait and watch. Ask: what comes next? Point to the place. Say the next step. Do that step together. An arrow on the left goes down: still stuck, one down. An arrow on the right goes up: it worked, one up.",
               cap:"A help ladder. Start near the top, and move one box at a time."
             },
             "The ladder works without speech, too. A deaf learner may want your hand to point. A blind learner may ask you to put the tool in the right place and then let go. Ask before you touch anybody’s hands.",
-            "There’s a price. Fitted help needs time to look first, and that’s hard with forty people. In 2015, Janneke van de Pol and colleagues reported on 30 teachers and 768 students who worked in small groups. Closely fitted help paid off when groups had long periods to work on their own. When help came often and those periods were short, *less* fitted help did better. So don’t hover. Let people work, then look for those who are stuck in the same place, and help them together."
+            "There’s a price. Fitted help needs time to look first, and that’s hard with forty people. In 2015, Janneke van de Pol and colleagues reported on 30 teachers and 768 students who worked in small groups. Closely fitted help paid off when groups had long periods to work on their own. When help came often and those periods were short, *less* fitted help did better. So don’t watch over people all the time. Let people work, then look for those who are stuck in the same place, and help them together."
           ]
         },
         {
@@ -652,7 +652,7 @@ ICA.addUnit({
         intro:"Teach one small thing with your hands or on a screen. A person at your kitchen table is enough. If nobody’s there, write the plan.",
         tasks:[
           {
-            t:"Show it, and then disappear",
+            t:"Show it, and then step back",
             how:[
               "Choose something that takes under five minutes, such as folding a letter or saving a file.",
               "Write a help ladder with five steps.",
@@ -742,7 +742,7 @@ ICA.addUnit({
               table:[
                 ["Way", "It sounds like", "Good for", "Take care"],
                 ["Volunteers", "“Who’d like to start?”", "Opinions, personal stories", "The same three people"],
-                ["Cold call", "“Amina, what do you think?”", "Keeping everybody ready", "Fear, if a mistake feels expensive"],
+                ["Cold call", "“Amina, what do you think?”", "Keeping everybody ready", "Fear, if mistakes feel serious"],
                 [
                   "Warm call",
                   "“Write one idea. In a minute, I’ll ask two of you to read yours.”",
@@ -757,7 +757,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "A **[[teach-cold-call|cold call]]** goes to someone who hasn’t volunteered. The study in our opening question, by Elise Dallimore and her colleagues, speaks for it. But in 2018, Katelyn Cooper and two colleagues reported on interviews with 52 students in large science classes. Clicker questions and group work made some people more anxious and others less. Being picked in public only made them more anxious. The main reason was the fear of being judged.",
+            "A **[[teach-cold-call|cold call]]** goes to someone who hasn’t volunteered. The study in our opening question, by Elise Dallimore and her colleagues, supports it. But in 2018, Katelyn Cooper and two colleagues reported on interviews with 52 students in large science classes. Clicker questions and group work made some people more anxious and others less. Being picked in public only made them more anxious. The main reason was the fear of being judged.",
             "Both can be true. Much depends on what happens after a mistake. That’s why the **[[teach-warm-call|warm call]]** is such a useful middle way: people get time, a note or a talk with a neighbor first. They also know what’s coming.",
             "Three rules make any call kinder. Tell the group early that you’ll invite people by name, and why. Let anybody say “Come back to me,” and then do come back. And never use a question to catch somebody who isn’t listening. That turns every later question into a trap."
           ]
@@ -830,7 +830,7 @@ ICA.addUnit({
                 ["Easy to think", "What helps instead"],
                 [
                   "“Silence means that my question was bad.”",
-                  "Silence often means that people are thinking. Count before you save them."
+                  "Silence often means that people are thinking. Count silently before you step in."
                 ],
                 [
                   "“Asking many questions makes a lively lesson.”",
@@ -838,7 +838,7 @@ ICA.addUnit({
                 ],
                 [
                   "“I shouldn’t call on shy people at all.”",
-                  "Invite them, with time and a note first. Never being asked is a message, too."
+                  "Invite them, with time and a note first. If you never ask them, that sends a message, too."
                 ],
                 ["“If one person says it, they’ve got it.”", "One person has got it. Look at the others."]
               ]
@@ -1097,7 +1097,7 @@ ICA.addUnit({
                 "**Everybody:** a few pairs report. Ask for what the *other* person said, or for the point that they couldn’t agree on."
               ]
             },
-            "Don’t skip the first step. Without it, the faster person speaks and the other one nods. With it, both arrive with something in their hands.",
+            "Don’t skip the first step. Without it, the faster person speaks and the other one nods. With it, both arrive with something to say.",
             "The students in our opening question also answered alone first. The last person in an odd number joins a pair and makes it three. That isn’t a punishment, so don’t announce it like one."
           ]
         },
@@ -1186,7 +1186,7 @@ ICA.addUnit({
                 ["“Talking means learning.”", "Look at what they make, and ask any member to explain it."],
                 [
                   "“Strong people should always help weak ones.”",
-                  "Sometimes. They also need work that stretches them, and nobody wants to be “the weak one” every week."
+                  "Sometimes. They also need work that challenges them, and nobody wants to be “the weak one” every week."
                 ],
                 [
                   "“The groups are busy, so I can check my messages.”",
@@ -1322,7 +1322,7 @@ ICA.addUnit({
               "The group gets a true reason to listen."
             ],
             [
-              "“I was taught that it’s rude to push forward.”",
+              "“I was taught that it’s rude to draw attention to yourself.”",
               "A fixed round in which each person has a turn",
               "With a fixed round, nobody has to push."
             ]
@@ -1445,7 +1445,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"A call without hands",
+          h:"Online, you see fewer signs",
           body:[
             "In a room, you see pens stop, eyebrows go up, someone turn to a neighbor. Online, most of that is gone. You talk, and nothing comes back. So you have to *build in* the signs that a room gives you for free.",
             "After each short part, let everybody do one small thing. You don’t need a magic number of minutes. You need a rule: **never explain two new things in a row without an action between them.**",
@@ -1491,7 +1491,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"When the line is thin",
+          h:"When the connection is weak",
           body:[
             "Imagine that a third of your group joins from a phone, on a bus or behind a thin wall. That’s ordinary life in much of the world. Plan for them from the start.",
             {
@@ -1527,7 +1527,7 @@ ICA.addUnit({
                 ["“I’ll do my normal lesson in front of a camera.”", "Keep the goal, and plan the actions again."],
                 ["“Camera off means that nobody’s listening.”", "Ask for a word, a vote or a line in the chat."],
                 ["“I need more tools.”", "Chat, voice and one shared page are enough. Learn those well."],
-                ["“If I talk faster, I’ll get everything in.”", "Cut something. Sound delays and tired eyes need air."]
+                ["“If I talk faster, I’ll get everything in.”", "Cut something. Sound delays and tired eyes need extra time."]
               ]
             },
             {h:"Where you’ll see this"},
@@ -1795,7 +1795,7 @@ ICA.addUnit({
                 ["Early finishers are chatting", "It’s too easy for them", "“Now make one that’s harder for the others.”"],
                 [
                   "Yawns, slow pens",
-                  "It’s late, hot or hungry work",
+                  "It’s late or hot, or people are hungry",
                   "Ask. Open a window. Stand up, or stretch where you are"
                 ],
                 [
@@ -1805,7 +1805,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "Attention comes and goes in everybody. You may have read that people can listen for only ten minutes. There’s little behind that number. When Neil Bradbury reviewed the studies in 2016, the largest differences were between one teacher and another."
+            "Attention comes and goes in everybody. You may have read that people can listen for only ten minutes. There’s little evidence for that number. When Neil Bradbury reviewed the studies in 2016, the largest differences were between one teacher and another."
           ]
         },
         {
@@ -1841,7 +1841,7 @@ ICA.addUnit({
         {
           h:"Three tasks in your pocket",
           body:[
-            "A **[[teach-pocket-task|pocket task]]** needs no paper, no power and no preparation. It fits nearly any topic. Learn three by heart, and a dead projector becomes a small thing.",
+            "A **[[teach-pocket-task|pocket task]]** needs no paper, no power and no preparation. It fits nearly any topic. Learn three by heart, and a dead projector becomes a small problem.",
             {
               table:[
                 ["Pocket task", "What you say", "Why it’s useful"],
@@ -1903,7 +1903,7 @@ ICA.addUnit({
         {
           h:"Five minutes afterward",
           body:[
-            "On the way home, a bad lesson gets bigger with every bus stop. Give it five minutes on paper, and then close the book:",
+            "On the way home, a bad lesson gets bigger with every bus stop. Give it five minutes on paper, and then let it go:",
             {
               ex:"**What I saw:** Seven of nine drew the chain on the wrong side.\n**What I think happened:** My drawing showed the bicycle from the left. They looked at theirs from the right.\n**Next time, I’ll…** ask everybody to touch the chain first.",
               label:"Three lines"
@@ -2045,7 +2045,7 @@ ICA.addUnit({
             },
             {t:"The number is right, and science has settled it", why:"A review from 2016 found that the studies don’t support it."},
             {
-              t:"It’s wrong to change the activity, because people lose the thread",
+              t:"It’s wrong to change the activity, because people stop following",
               why:"In the chemistry study, students reported fewer lapses during and after a change."
             },
             {
@@ -2294,7 +2294,7 @@ ICA.addUnit({
           "**Cold calls.** Dallimore, Hertenstein and Platt (2013) compared classes with many and with few cold calls. Where cold calls were frequent, more students volunteered, and their number and comfort grew over time. Cooper, Downing and Brownell (2018) interviewed 52 students in large science classes. For them, cold calls only raised anxiety, mostly through the fear of being judged. The studies ask different questions, and both describe college students.",
           "**Everybody answers.** Randolph (2007) combined 18 studies of response cards. They went with better tests and quizzes, more participation and less off-task behavior than hand-raising. An update (Marsh and colleagues, 2023) added 15 studies and agreed.",
           "**Talk that builds.** Howe and colleagues (2019) filmed two lessons in each of 72 classes, with students aged ten and eleven. Building on others’ ideas and questioning them went with better results, but only where students took part a lot. It’s a correlation.",
-          "**The practical sum:** who thinks matters more than who speaks, and the way that mistakes are treated decides whether people dare."
+          "**In short:** who thinks matters more than who speaks, and the way that mistakes are treated decides whether people dare."
         ]
       },
       related:["touch-time-silence", "checking-understanding", "teach-pairs-groups"],
@@ -2434,7 +2434,7 @@ ICA.addUnit({
         pro:[
           "**Compared with other ways.** Martin and colleagues (2021) combined 19 studies of live online lessons. For learning, they came out somewhat better than online courses without live meetings. Compared with teaching in a room, there was no clear difference. The studies differed a lot.",
           "**A strong design.** Gortazar, Hupkau and Roldán-Monés (2024) tested free math tutoring in Spain. Qualified math teachers met two students at a time by video, three times a week for eight weeks. Chance decided who got a place. Test scores rose by about a quarter of a standard deviation, and math grades rose, too. The program had tiny groups and paid professionals, so the result can’t be carried over to large webinars.",
-          "**Cameras.** Shockley and colleagues (2021) followed 103 employees for four weeks. With cameras on, people were more tired, and tiredness went with less voice and engagement. The effect was stronger for women and newer staff. Castelli and Sarvary (2021) asked 276 Cornell students for their reasons. Appearance came first (41%), then people in the background (26%) and a weak connection (22%). They recommend that teachers encourage cameras without requiring them, and get people to do something in class.",
+          "**Cameras.** Shockley and colleagues (2021) followed 103 employees for four weeks. With cameras on, people were more tired, and tiredness went with less speaking up and engagement. The effect was stronger for women and newer staff. Castelli and Sarvary (2021) asked 276 Cornell students for their reasons. Appearance came first (41%), then people in the background (26%) and a weak connection (22%). They recommend that teachers encourage cameras without requiring them, and get people to do something in class.",
           "**What this means for a plan.** The program and the group size matter more than the software. Before you add a tool, ask what people will do with it, and whether it works on an old phone."
         ]
       },
@@ -2622,7 +2622,7 @@ ICA.addUnit({
       id:"c1u3-q04",
       lesson:"c1u3-l1",
       level:2,
-      q:"In the door-greeting study, students worked more and disturbed less. What did the study **not** show?",
+      q:"In the door-greeting study, students worked more and disturbed the lesson less. What did the study **not** show?",
       options:[
         {t:"That the students learned more", ok:true, why:"The researchers counted behavior. They didn’t test learning."},
         {t:"That the teachers could learn the routine", why:"The teachers did learn the routine, and they used it in class."},
@@ -2733,7 +2733,7 @@ ICA.addUnit({
       level:2,
       q:"In week 3, the engineer takes away the picture guide, and most people fail. What’s the best next move?",
       options:[
-        {t:"Leave it away, because fading must go on", why:"The plan is there to help the learners, so it can wait."},
+        {t:"Leave it out, because fading must go on", why:"The plan is there to help the learners, so it can wait."},
         {
           t:"Bring it back, and hide only one part of it",
           ok:true,
@@ -2891,7 +2891,7 @@ ICA.addUnit({
       q:"A trainer with fifty people has no cards, no paper and no internet. She wants to know whether the group can spot an unsafe ladder. What works best?",
       options:[
         {
-          t:"Describe three ladders, and all show 1, 2 or 3 fingers",
+          t:"Describe three ladders, and everybody shows 1, 2 or 3 fingers",
           ok:true,
           why:"She sees fifty answers at once, and nobody can copy in time."
         },
@@ -2960,7 +2960,7 @@ ICA.addUnit({
           why:"The groups don’t have a real task, so more time doesn’t help."
         },
         {
-          t:"Threes plan one lunch; each holds one fact sheet",
+          t:"Groups of three plan one lunch. Each person holds one fact sheet",
           ok:true,
           why:"The group has to produce something, and every person is needed for it."
         },
@@ -2972,7 +2972,7 @@ ICA.addUnit({
       id:"c1u3-q23",
       lesson:"c1u3-l4",
       level:3,
-      q:"A quiet learner has just solved a problem that stopped the whole group. What fits the idea of working against status best?",
+      q:"A quiet learner has just solved a problem that stopped the whole group. What fits the idea of working against unequal status best?",
       options:[
         {
           t:"Say nothing, because attention would embarrass a quiet person",
@@ -3256,7 +3256,7 @@ ICA.addUnit({
       id:"c1u3-cp02",
       lesson:"c1u3-l1",
       level:2,
-      q:"A class arrives over ten minutes. Which starter fits best?",
+      q:"It takes ten minutes for the whole class to arrive. Which starter fits best?",
       options:[
         {
           t:"A film that begins as soon as the first five people are in their seats",

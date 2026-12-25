@@ -213,7 +213,7 @@ ICA.addUnit({
     ]},
     {h:"Balance: drawbacks and who it suits", body:[
       "A **[[balanced-review|balanced review]]** gives the good and the bad, in proportion to how much each matters. It doesn’t have to be half good and half bad. A great product with one small drawback gets a mostly positive review, with the drawback named.",
-      {list:["**Name at least one real drawback.** Almost everything has one. It shows readers that you looked carefully.","**Say who it suits, and who it doesn’t.** “Too loud for working, great for a group dinner” helps two kinds of reader at once.","**Separate the thing from bad luck.** If the delivery was late, that may be the delivery company, not the product. Say so.","**Say what you didn’t test.** “We didn’t try the vegetarian menu.” Readers then know where your review stops.","**For books and films, don’t give away the ending.** Say what kind of story it is and who will enjoy it."]},
+      {list:["**Name at least one real drawback.** Almost everything has one. It shows readers that you looked carefully.","**Say who it suits, and who it doesn’t.** “Too loud for working, great for a group dinner” helps two kinds of reader at once.","**Separate the thing from bad luck.** If the delivery was late, that may be the delivery company, not the product. Say so.","**Say what you didn’t test.** “We didn’t try the vegetarian menu.” Readers then know what your review doesn’t cover.","**For books and films, don’t give away the ending.** Say what kind of story it is and who will enjoy it."]},
       {ex:"Before: The headphones are terrible. One star.\nAfter: They are comfortable for long calls, and the battery lasts all day. But the sound is thin for music. If music matters most to you, I’d give them two stars.", label:"A one-sided review made balanced"}
     ]},
     {h:"Write a review", body:[
@@ -391,7 +391,7 @@ ICA.addUnit({
       {list:["**Attack the plan, not the people.** Don’t call opponents stupid, selfish or corrupt.","**Don’t guess motives.** “They only care about money” is a claim about people’s minds that you can’t show.","**Watch for [[loaded-language|loaded language]].** Words like “destroy,” “insane” or “disaster” make readers react before they think.","**Say “I.”** It is fine in an opinion piece. “I think” is often unnecessary, because the whole piece is your view, but “In my experience as a bus driver…” adds credibility."]},
       {table:[["Loaded or unfair","Firm and fair"],["The council wants to destroy our street.","The plan would remove all 12 trees on the street."],["Only lazy drivers want this.","The plan helps drivers, but it costs people who walk and wait for buses."],["This insane plan must be stopped.","The council should reject this plan."]]}
     ]},
-    {h:"Cool a hot paragraph", body:[
+    {h:"Make an angry paragraph calmer", body:[
       {h:"Your turn 2"},
       "Use paper or a notes app. Here is a paragraph from a practice letter about Harbor Road, and the facts behind it.",
       {ex:"Anyone who supports this parking plan obviously hates trees and only cares about their cars. The council has been bought by the store owners. Destroying our beautiful street for a few lazy drivers is insane.", label:"The paragraph"},
@@ -401,7 +401,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Store owners say their customers can’t find parking, and that is a real problem for small businesses. But the plan would remove 12 trees that are about 40 years old, two of which shade the street’s only bus stop, to gain 20 spaces. The garage two minutes away is often half empty on weekdays. Better signs to the garage would help the stores without losing the trees.", label:"A model rewrite"},
-      {list:["**The store owners’ point is stated fairly** and called real.","**The facts carry the force:** 12 trees, 40 years, the bus stop, 20 spaces.","**The motives and insults are gone.** No one is said to hate trees or to be bought.","**It ends with a solution**, which is harder to dismiss than an attack."]}
+      {list:["**The store owners’ point is stated fairly** and called real.","**The facts make the argument strong:** 12 trees, 40 years, the bus stop, 20 spaces.","**The motives and insults are gone.** No one is said to hate trees or to be bought.","**It ends with a solution**, which is harder to dismiss than an attack."]}
     ]},
     {h:"Read an opinion piece closely", body:[
       {h:"Your turn 3"},
@@ -474,7 +474,7 @@ ICA.addUnit({
       {t:"Steelman a view you disagree with", how:["Choose a view you disagree with.","Write its strongest argument in two sentences, so that someone who holds it would agree.","Write your answer in two sentences."]},
       {t:"Reflect", how:["Was it hard to state the other side fairly? Why?","Did stating it change your own view at all?"]}
      ],
-     proof:"A letter to the editor in the Writing Lab, a cooled-down paragraph about the parking plan, and notes on one real opinion piece."},
+     proof:"A letter to the editor in the Writing Lab, a calmer paragraph about the parking plan, and notes on one real opinion piece."},
    read:[
     {book:"wwm", where:"Part “Writing to Persuade”", note:"Arguments for a public audience, with claims, evidence and counterarguments."},
     {book:"commprac", where:"Chapter 7 “Logic & Reasoning”, Section 7.4 “Rebuttal: How to Respond to Opposing Arguments”", note:"Optional. How to answer the other side."}
@@ -868,7 +868,7 @@ ICA.addUnit({
      levels:{
       starter:["A **letter to the editor** is a short reply from a reader, often answering a recent article. An **op-ed** is a longer guest opinion article. An editorial is the publication’s own opinion.","Make one claim, and state it in the first two or three sentences. Open with a **news hook**: the recent article, vote or event that makes your letter timely.",{key:"One claim, a reason to publish it now, and evidence readers can check."}],
       builder:["Letters are often about 150 to 300 words and op-eds about 600 to 900, but each publication sets its own rules. Many ask for your name, town and contact details, and some ask about AI use.","A common op-ed shape is: the hook and the claim; the strongest reason, with evidence; another reason; the other side, stated fairly; your answer; and what readers can do.","Name sources in the sentence (print has no links), give numbers a size readers can feel (“about 1.5% of the budget”), use a personal story as one piece of evidence, not the only one, and avoid cherry-picking."],
-      pro:["State the other side as a **steelman**, not a straw man, and answer it with a concession and a rebuttal. In Daniel O’Keefe’s 1999 review, on topics other than advertising, messages that raised and answered the other side were more persuasive than one-sided ones; messages that raised it without answering were less persuasive.","Keep the tone firm and fair: criticize the plan, not people; don’t guess motives; avoid loaded words. Editors usually write the headline, so a fair letter can still appear under a sharp one.","The same skills work for comments to a council, posts on community sites and messages to elected representatives."]},
+      pro:["State the other side as a **steelman**, not a straw man, and answer it with a concession and a rebuttal. In Daniel O’Keefe’s 1999 review, on topics other than advertising, messages that raised and answered the other side were more persuasive than one-sided ones; messages that raised it without answering were less persuasive.","Keep the tone firm and fair: criticize the plan, not people; don’t guess motives; avoid loaded words. Editors usually write the headline, so a fair letter can still appear under a harsh one.","The same skills work for comments to a council, posts on community sites and messages to elected representatives."]},
      related:["persuasive-writing","answering-objections","building-an-argument","fallacies-in-speech","news-opinion-sponsored"],
      read:[{book:"wwm", where:"Part “Writing to Persuade”"},{book:"commprac", where:"Chapter 7 “Logic & Reasoning”, Section 7.4 “Rebuttal: How to Respond to Opposing Arguments”"}],
      sources:[{t:"Excelsior Online Writing Lab: Argument & Critical Thinking (CC BY-NC 4.0)", url:"https://owl.excelsior.edu/argument-and-critical-thinking/"},{t:"Write What Matters (Idaho, CC BY-NC-SA 4.0)", url:"https://idaho.pressbooks.pub/write/"}],

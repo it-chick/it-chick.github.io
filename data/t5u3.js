@@ -208,7 +208,7 @@ ICA.addUnit({
         "Say who answers for an AI-assisted message, and why it can’t be the tool",
         "Find the promises in a draft before you send it",
         "Give every step of a shared task to a named person",
-        "Correct a mistake in words that own it"
+        "Correct a mistake in words that take responsibility"
       ],
       hook:{
         q:"An airline’s website chatbot tells a customer that it’s possible to ask for a discount after buying a ticket. Another page on the same website says it isn’t. The customer follows the chatbot, and the airline refuses to pay. In 2024, a Canadian tribunal had to decide. What did it say?",
@@ -326,16 +326,16 @@ ICA.addUnit({
               ex:"Dear [parent’s name], thank you for asking. If you tell us at least 24 hours before the class, we can offer one make-up class each term, if there is space. We’re sorry that we can’t give refunds for missed classes. Please call or write to the office as early as you can. [Your name], School Office",
               label:"A model reply"
             },
-            "The model is less sweet than the AI draft, and it is true. It also ends with your own name. Signing with a real name tells the parent who to ask. It is also a reminder to read the text once more."
+            "The model is not as friendly as the AI draft, and it is true. It also ends with your own name. Signing with a real name tells the parent who to ask. It is also a reminder to read the text once more."
           ]
         },
         {
           h:"When a mistake gets out",
           body:[
-            "Sooner or later, something wrong will leave your desk. The first words matter. Compare these.",
+            "Sooner or later, you will send something that is wrong. The first words matter. Compare these.",
             {
               table:[
-                ["Hides the person", "Owns the mistake"],
+                ["Hides the person", "Takes responsibility"],
                 ["“The system generated an incorrect date.”", "“I sent you the wrong date.”"],
                 ["“Our AI assistant made an error.”", "“We gave you wrong information, and we’re sorry.”"],
                 ["“There was some confusion about the price.”", "“The price in our message was wrong. This is the right one.”"]
@@ -353,7 +353,7 @@ ICA.addUnit({
               ex:"Our notice about the Repair Afternoon on February 6 said that parking is free. That was wrong, and I’m sorry: the parking lot costs money on Saturdays. The number 4 bus stops outside the library, and there is a free bicycle rack at the door. If you have questions, call me at the front desk. [Your name]",
               label:"A model correction"
             },
-            "Did yours give the right fact in plain words, offer something useful, and avoid blaming the software? Then it does the job.",
+            "Did yours give the right fact in plain words, offer something useful, and avoid blaming the software? Then it works.",
             {h:"Where you’ll see this"},
             {
               list:[
@@ -458,7 +458,7 @@ ICA.addUnit({
           id:"t5u3-l1-x4",
           after:6,
           type:"mcq",
-          q:"A clinic sent patients the wrong opening hours. Which first sentence owns the mistake?",
+          q:"A clinic sent patients the wrong opening hours. Which first sentence takes responsibility?",
           options:[
             {
               t:"“Due to a technical issue, some information may have been incorrect.”",
@@ -478,7 +478,7 @@ ICA.addUnit({
           type:"explain",
           q:"A coworker says, “If the AI gets it wrong, that’s the AI company’s problem.” Explain why that doesn’t work for a message you send to a customer.",
           model:"The customer got the message from us, not from the AI company, and acted because they trusted us. The tool only produced a draft. One of us read it, or should have, and chose to send it. That was the moment to stop the mistake. The tool can’t apologize or pay money back, so the customer will come to us. The company that makes the tool may have duties too, but that is a separate question.",
-          points:["Says the reader trusted the sender", "Says a person chose to send it", "Says the tool can’t put things right"],
+          points:["Says the reader trusted the sender", "Says a person chose to send it", "Says the tool can’t fix the problem"],
           size:"3–4 sentences"
         }
       ],
@@ -543,7 +543,7 @@ ICA.addUnit({
       },
       learn:[
         {
-          h:"The cheese number that almost made the big game",
+          h:"The cheese number that almost appeared at the big game",
           body:[
             {
               lead:"In early 2025, Google made 50 short ads for the Super Bowl, the biggest American football game of the year. Each one showed a small business from a different US state."
@@ -983,7 +983,7 @@ ICA.addUnit({
                 ["You find nothing", "Cut the claim, or say openly that you couldn’t confirm it"]
               ]
             },
-            "Check sources that people give you, too. A coworker’s list may come from an AI tool, and they may not think to tell you. Lawyers have learned this in public: in June 2025, the High Court in London gave a judgment about court documents that named cases which did not exist. Ask, “Did you open these?” before you put your name under them.",
+            "Check sources that people give you, too. A coworker’s list may come from an AI tool, and they may not think to tell you. Some lawyers have made this mistake in public: in June 2025, the High Court in London gave a judgment about court documents that named cases which did not exist. Ask, “Did you open these?” before you put your name under them.",
             {h:"Your turn 2"},
             "Go back to the library’s book list. A visitor asks for *Mending Together* by name, because it was on an old draft of the poster. Write what you would say, in two or three sentences.",
             {
@@ -1130,7 +1130,7 @@ ICA.addUnit({
             write:"Source 1… exists? details? says this? right one? decision… Source 2…"
           },
           {
-            t:"Follow one quote home",
+            t:"Trace one quote back to its source",
             how:[
               "Choose a famous quote that you like.",
               "Search for a few of its words in quotation marks. Look for the book, speech or letter it came from, not a page of quotes.",
@@ -1179,7 +1179,7 @@ ICA.addUnit({
         q:"Researchers asked AI tools to summarize scientific papers. Some of the requests told the tools to stay accurate and avoid mistakes. What happened to those summaries, compared with a simple request?",
         options:["They had more claims that were too broad", "There was no difference", "They had fewer claims that were too broad"],
         answer:0,
-        reveal:"**More.** In that study, asking for accuracy went with about twice the odds of a claim that was too broad. The researchers don’t know why. For us, the lesson is practical: you can’t order accuracy in the request. You have to compare the summary with the original."
+        reveal:"**More.** In that study, asking for accuracy was linked with about twice the odds of a claim that was too broad. The researchers don’t know why. For us, the lesson is practical: asking for accuracy in your request isn’t enough. You have to compare the summary with the original."
       },
       learn:[
         {
@@ -2423,7 +2423,7 @@ ICA.addUnit({
       id:"t5u3-q24",
       lesson:"t5u3-l4",
       level:3,
-      q:"In the 2025 study by Peters and Chin-Yee, asking tools to be accurate went with **more** claims that were too broad. What is a fair conclusion for daily work?",
+      q:"In the 2025 study by Peters and Chin-Yee, asking tools to be accurate was linked with **more** claims that were too broad. What is a fair conclusion for daily work?",
       options:[
         {
           t:"Never ask an AI tool for accuracy, because it always makes things worse",
@@ -2523,7 +2523,7 @@ ICA.addUnit({
         {t:"“Then a mistake is due soon, so we should stop using this tool for our work now.”", why:"The next answer isn’t more likely to be wrong just because fifty were right."},
         {t:"“Let’s check only when the answer looks strange to one of us.”", why:"Wrong answers often look normal, so you’d miss them if you only checked the strange ones."},
         {
-          t:"“That is when we stop looking. Let’s keep checking the claims that cost most.”",
+          t:"“That is when people stop checking carefully. Let’s keep checking the claims that cost most.”",
           ok:true,
           why:"The radiologists also began to trust the system after its first right answers. Keep checking what matters most."
         }

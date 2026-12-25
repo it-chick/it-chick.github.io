@@ -129,7 +129,7 @@ ICA.addUnit({
         "**Tone:** would you be comfortable if this email were forwarded?"
       ]},
       "A useful habit: **add the recipients last**. Then a half-written email can’t be sent by accident.",
-      "Many apps also offer [[undo-send]]: a short delay before the email really leaves, with an **Undo** button. Gmail lets you choose 5 to 30 seconds; Outlook on the web and the new Outlook for Windows let you choose a delay too (Microsoft says up to 30 seconds in current versions); Apple Mail offers 10, 20 or 30. Thunderbird has no built-in Undo Send. Once the delay is over, the email has gone.",
+      "Many apps also offer [[undo-send]]: a short delay before the email really leaves, with an **Undo** button. Gmail lets you choose 5 to 30 seconds; Outlook on the web and the new Outlook for Windows let you choose a delay too (Microsoft says up to 30 seconds in current versions); Apple Mail offers 10, 20 or 30. Thunderbird has no built-in Undo Send. Once the delay is over, the email is gone.",
       "Outlook also has **recall**, which tries to remove a sent email from the reader’s inbox. It works only between Microsoft 365 work or school accounts in the same organization, and only before the email is opened. Personal accounts can’t use it. Don’t rely on it.",
       {h:"Common misconceptions"},
       {list:[
@@ -332,7 +332,7 @@ ICA.addUnit({
      "Start fresh with a huge inbox without losing anything"
    ],
    learn:[
-    {h:"A big inbox isn’t a failing", body:[
+    {h:"A big inbox isn’t a failure", body:[
       {lead:"If your inbox has 4,000 unread emails, you are not bad at email. You are receiving more than anyone can read."},
       "One Apply task needs a computer, and it is optional.",
       "An inbox is a to-do list that other people write for you. Newsletters, receipts, notifications from apps, group emails and real requests all arrive in the same place. The aim isn’t an empty inbox. It is simpler: **don’t miss the emails that matter, and don’t spend your day on the ones that don’t.**",
@@ -359,7 +359,7 @@ ICA.addUnit({
     ]},
     {h:"Folders, labels, stars and flags", body:[
       "A **folder** is like a drawer: an email is in one folder at a time. A **label** is like a sticky note: one email can carry several, such as “Garden” and “Receipts”, and appear under both. Gmail uses labels. Outlook, Apple Mail and Thunderbird use folders, and offer categories or tags that work like labels. See [[label-folder]] for more.",
-      "Keep the number small: a handful you use beats forty you never open. Many people find three are enough: **Action** (I need to do something), **Waiting** (someone else needs to reply) and **Reference** (keep, but nothing to do). Everything else gets archived and found by search.",
+      "Keep the number small: a few that you use are better than forty that you never open. Many people find three are enough: **Action** (I need to do something), **Waiting** (someone else needs to reply) and **Reference** (keep, but nothing to do). Everything else gets archived and found by search.",
       "You can also mark one email that needs you. Gmail uses a [[star|star]]: tap the star next to the email, and it appears under **Starred**. Outlook and Apple Mail use a **flag**, which works the same way. A star or flag is a quick “come back to this”. Remove it when you are done.",
       {h:"Your turn 2"},
       "Pick one email that still needs you to do something. Star it (Gmail: tap the ☆ next to it) or flag it (Outlook: open it, tap **⋯ → Flag**; iPhone Mail: swipe left on it and tap **Flag**). Then open your starred or flagged emails: in Gmail, **☰ → Starred**; in Outlook, the **Flagged** filter at the top of the inbox; in iPhone Mail, the **Flagged** mailbox (if it isn’t in your Mailboxes list, tap **Edit** there and turn it on). Write down how many starred or flagged emails you have."
@@ -395,7 +395,7 @@ ICA.addUnit({
       "If a search returned nothing, check the spelling of the name, and try part of the address instead (`from:amazon` rather than the full address). If `larger:10M` found big old emails you no longer need, deleting them frees storage. In a Google account, Gmail shares storage with Google Drive and Google Photos."
     ]},
     {h:"Starting again with a huge inbox", body:[
-      "If your inbox is far beyond rescue, you can make a fresh start without losing anything. Archive everything older than a month. It is still there and searchable. Then deal with new mail as it arrives. Anyone with something important will write again.",
+      "If your inbox is much too full to ever sort out, you can make a fresh start without losing anything. Archive everything older than a month. It is still there and searchable. Then deal with new mail as it arrives. Anyone with something important will write again.",
       "In Gmail this **needs a computer** (a library or borrowed computer works, because the change is saved in your account):",
       {ol:[
         "Search for `in:inbox older_than:30d`.",
@@ -495,8 +495,8 @@ ICA.addUnit({
         ["Block","One sender you never want to hear from","Their future emails go to Spam or Trash. It doesn’t unsubscribe you"]
       ]},
       "Use the email app’s own **Unsubscribe** button. Gmail and Outlook often show it at the top of a newsletter, next to the sender’s name, in the app and on a computer. This is safer than a link inside a suspicious email. Gmail on a computer also has a **Manage subscriptions** page (under **More** on the left), which lists senders who email you often.",
-      "Don’t mark a newsletter you signed up for as spam because it’s quicker. Unsubscribing works better: it tells the sender to stop, instead of teaching the filter that ordinary mail is junk.",
-      {h:"The Spam folder works both ways"},
+      "Don’t mark a newsletter you signed up for as spam just because it’s quicker. Unsubscribing works better: it tells the sender to stop, instead of teaching the filter that ordinary mail is junk.",
+      {h:"Real mail can end up in Spam too"},
       "Spam filters sometimes catch real mail too: a reply from a new contact, a booking confirmation, a password reset. Look in **Spam** (or **Junk**) now and then. If you find a real email, open it and choose **Not spam** (Gmail) or **Not junk** (Outlook). The email returns to your inbox, and the filter learns. Gmail deletes spam automatically after 30 days, so check before then.",
       {h:"Your turn 2"},
       "Open your Spam or Junk folder. In the Gmail app: **☰ → Spam**. In the Outlook app: open the folder list and tap **Junk Email**. In iPhone Mail: **Mailboxes → Junk**. Look at the newest 20 messages. Write down how many are real mail you wanted. If you find one, mark it **Not spam** (or **Not junk**)."
@@ -537,7 +537,7 @@ ICA.addUnit({
       "To **snooze** an email is to hide it until a time you choose, when it comes back to the top of your inbox. Gmail and Outlook offer it in the email’s **⋮** or **⋯** menu, on a phone and a computer. The “two minutes” is a popular rule of thumb, not a law: adjust it to your work. The point is to stop re-reading the same emails.",
       {h:"Common misconceptions"},
       {list:[
-        "**“Marking newsletters as spam is the fastest way to unsubscribe.”** It hides the mail but doesn’t ask the sender to stop, and it teaches the spam filter wrongly.",
+        "**“Marking newsletters as spam is the fastest way to unsubscribe.”** It hides the mail but doesn’t ask the sender to stop, and it teaches the spam filter the wrong thing.",
         "**“Nothing real ever goes to Spam.”** Real mail is sometimes caught. Check the folder now and then.",
         "**“A filter deletes mail.”** Only if you choose a delete action. Labels and folders keep everything."
       ]}
@@ -655,7 +655,7 @@ ICA.addUnit({
       ]},
       "Good invitation habits:",
       {list:[
-        "**A clear title** that works in a crowded week: “Garden committee: December budget” rather than “Meeting”.",
+        "**A clear title** that people understand right away, even in a busy week: “Garden committee: December budget” rather than “Meeting”.",
         "**The video link or address in the event**, plus a short description of what it is for (Lesson 7 shows how to write an agenda).",
         "**Answer every invitation you receive**, even with No. Organizers plan rooms, food and agendas around the replies.",
         "**For a repeating invitation**, check whether you are answering one event or the whole series."
@@ -1026,7 +1026,7 @@ ICA.addUnit({
    learn:[
     {h:"One shared copy, not five attachments", body:[
       {lead:"Mei emails a draft plan to three people. By Friday she has four versions, with different changes, and an afternoon of combining them ahead."},
-      "When a file is emailed as an attachment, each person gets their own copy. Their changes happen in separate copies that drift apart. Someone has to combine them by hand, hoping nothing is lost. Names like `plan_v3_Kenji-edits_FINAL2.docx` are the sign.",
+      "When a file is emailed as an attachment, each person gets their own copy. Their changes happen in separate copies that drift apart. Someone has to combine them by hand, hoping nothing is lost. Names like `plan_v3_Kenji-edits_FINAL2.docx` are a sign of this.",
       "A [[cloud-editor]] works differently. It is an app that edits a file stored online, such as Google Docs, Sheets and Slides; Word, Excel and PowerPoint with OneDrive; or Pages, Numbers and Keynote with iCloud. There is **one copy** of the file. Everyone opens the same copy, sees each other’s changes within seconds, and the app keeps a history of every version.",
       {fig:'<svg viewBox="0 0 340 402"><defs><marker id="m114" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="d-inkf" d="M0,0 L10,5 L0,10 z"/></marker></defs><text x="170" y="22" text-anchor="middle">Emailed attachments</text><rect class="d-panel" x="95" y="32" width="150" height="34" rx="8" stroke-width="2"/><text class="s" x="170" y="54" text-anchor="middle">Mei’s plan.docx</text><path class="d-ink" d="M140,67 L62,92" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M170,67 L170,92" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M200,67 L278,92" stroke-width="2" marker-end="url(#m114)"/><rect class="d-gold" x="10" y="94" width="100" height="40" rx="8" stroke-width="2"/><text class="s" x="60" y="118" text-anchor="middle">Kenji’s copy</text><rect class="d-gold" x="120" y="94" width="100" height="40" rx="8" stroke-width="2"/><text class="s" x="170" y="118" text-anchor="middle">Ana’s copy</text><rect class="d-gold" x="230" y="94" width="100" height="40" rx="8" stroke-width="2"/><text class="s" x="280" y="118" text-anchor="middle">Tomás’s copy</text><path class="d-ink" d="M62,135 L140,160" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M170,135 L170,160" stroke-width="2" marker-end="url(#m114)"/><path class="d-ink" d="M278,135 L200,160" stroke-width="2" marker-end="url(#m114)"/><rect class="d-rose" x="45" y="162" width="250" height="40" rx="8" stroke-width="2"/><text class="s" x="170" y="186" text-anchor="middle">Mei combines 4 versions by hand</text><text x="170" y="240" text-anchor="middle">One shared copy</text><rect class="d-lup" x="10" y="252" width="100" height="36" rx="8" stroke-width="2"/><text class="s" x="60" y="275" text-anchor="middle">Kenji</text><rect class="d-lup" x="120" y="252" width="100" height="36" rx="8" stroke-width="2"/><text class="s" x="170" y="275" text-anchor="middle">Ana</text><rect class="d-lup" x="230" y="252" width="100" height="36" rx="8" stroke-width="2"/><text class="s" x="280" y="275" text-anchor="middle">Tomás</text><path class="d-ink" d="M60,289 L130,318" stroke-width="2" marker-end="url(#m114)" marker-start="url(#m114)"/><path class="d-ink" d="M170,289 L170,318" stroke-width="2" marker-end="url(#m114)" marker-start="url(#m114)"/><path class="d-ink" d="M280,289 L210,318" stroke-width="2" marker-end="url(#m114)" marker-start="url(#m114)"/><rect class="d-sage" x="45" y="320" width="250" height="72" rx="8" stroke-width="2"/><text x="170" y="343" text-anchor="middle">Plan (in the cloud)</text><text class="s" x="170" y="362" text-anchor="middle">one copy, everyone edits it</text><text class="s" x="170" y="380" text-anchor="middle">every version kept in history</text></svg>', alt:"Top: emailed attachments. Mei’s plan.docx is sent to Kenji, Ana and Tomás, making three separate copies; arrows bring them back to a box saying Mei combines 4 versions by hand. Bottom: one shared copy. Kenji, Ana and Tomás each have two-way arrows to a single Plan in the cloud: one copy, everyone edits it, every version kept in history.", cap:"Attachments multiply copies. A share link points everyone at the same one."},
       "Attachments still have their place: a final PDF for a client, a signed form, a file for someone who can’t use your cloud service (Lesson 2). For anything still being worked on, share the file instead."
@@ -1040,7 +1040,7 @@ ICA.addUnit({
         ["Pages, Numbers, Keynote (iCloud)","View only","No separate role","Can make changes"]
       ]},
       "Choose the **lowest role that does the job**. A reviewer who should only comment doesn’t need Editor. Someone who only needs to read the final version needs Viewer. Sometimes the lowest role is **no access**: someone outside your group who only wants to see the finished result doesn’t need your working document. Send them a PDF of the final version instead.",
-      "LibreOffice Writer has no sharing of its own. To work together on a Writer file, save it in a folder that a cloud service keeps in step with the internet (OneDrive, Google Drive or iCloud Drive) and share it from that service. Only one person should edit the file at a time. Or send a copy and ask reviewers to record their changes (Lesson 9).",
+      "LibreOffice Writer has no sharing of its own. To work together on a Writer file, save it in a folder that a cloud service keeps up to date online (OneDrive, Google Drive or iCloud Drive) and share it from that service. Only one person should edit the file at a time. Or send a copy and ask reviewers to record their changes (Lesson 9).",
       {h:"Your turn 1"},
       "In the Google Docs app (or the Word app), create a new document called “Test: sharing”. Type one sentence in it. Then open the share screen: in Google Docs, tap the **Share** icon (a person with a +) at the top, or **⋮ → Share & export → Share**; in Word, tap the **Share** icon. Find the list of roles, and write down the names your app uses. Don’t add anyone yet."
     ]},
@@ -1139,7 +1139,7 @@ ICA.addUnit({
       {t:"`Document (3).docx`", b:1, why:"The app chose this name, and it doesn’t tell you what’s in the file."},
       {t:"`2026_grant-application_city-arts-fund.docx`", b:0, why:"The name has the year, the topic and the organization that gives the money. You know what’s in it without opening it."}
     ]},
-      {id:"t1u11-l4-x8", after:7, type:"explain", q:"Explain why, for a plan that is still being worked on, sharing one cloud copy is better than emailing it as an attachment.", size:"2–3 sentences", hint:"Think of Mei, who emailed a draft to three people and ended up with four versions.", model:"An attachment gives every person their own copy. Their changes happen in separate copies that drift apart, and someone has to combine them by hand, hoping nothing is lost; names like `plan_v3_Kenji-edits_FINAL2.docx` are the sign. With a share link, everyone opens the same single copy in the cloud, sees each other’s changes within seconds, and the app keeps a history of every version. Attachments still suit finished things, such as a final PDF.", points:["Says attachments create separate copies that drift apart", "Says someone must combine the copies by hand", "Says a shared link means everyone works on one copy", "Mentions seeing changes quickly or version history"]}
+      {id:"t1u11-l4-x8", after:7, type:"explain", q:"Explain why, for a plan that is still being worked on, sharing one cloud copy is better than emailing it as an attachment.", size:"2–3 sentences", hint:"Think of Mei, who emailed a draft to three people and ended up with four versions.", model:"An attachment gives every person their own copy. Their changes happen in separate copies that drift apart, and someone has to combine them by hand, hoping nothing is lost; names like `plan_v3_Kenji-edits_FINAL2.docx` are a sign of this. With a share link, everyone opens the same single copy in the cloud, sees each other’s changes within seconds, and the app keeps a history of every version. Attachments still suit finished things, such as a final PDF.", points:["Says attachments create separate copies that drift apart", "Says someone must combine the copies by hand", "Says a shared link means everyone works on one copy", "Mentions seeing changes quickly or version history"]}
    ],
    apply:{intro:"Use a test document with nothing private in it. Word is free with a Microsoft account, Google Docs with a Google account, and Pages on Apple devices. Choose your app with the buttons below.", tasks:[
      {t:"Share a document with one person for comments only (needs a second address or a friend who agrees)", app:{
@@ -1436,10 +1436,10 @@ ICA.addUnit({
         ["Hey, got a sec?","Hi Kenji, could you approve the 2027 budget (link)? I’ll send it on Monday at 09:00 London time. If it looks fine, a 👍 is enough."],
         ["Did anyone do the thing for Saturday?","Has anyone booked the van for the food collection on Saturday, January 9? If not, I’ll book it on Thursday."]
       ]},
-      "Check yours: each rewrite has the ask, the context or a link, and a deadline, so the reader can answer in one go. The second one also says what happens if nobody answers."
+      "Check yours: each rewrite has the ask, the context or a link, and a deadline, so the reader can answer in one reply. The second one also says what happens if nobody answers."
     ]},
     {h:"Scheduling a message", body:[
-      "If you write late in the evening, your message may wake someone’s phone at midnight. Many tools let you write now and send later. This [[scheduled-send]] holds the message until the time you choose.",
+      "If you write late in the evening, your message may make someone’s phone buzz at midnight. Many tools let you write now and send later. This [[scheduled-send]] holds the message until the time you choose.",
       {list:[
         "**Gmail app:** while writing, tap **⋮ → Schedule send** and choose a time. Scheduled emails wait in the **Scheduled** folder until then.",
         "**Outlook:** on a computer, open the arrow next to **Send** and choose **Schedule send**. Some versions of the phone app offer it too.",
@@ -1476,7 +1476,7 @@ ICA.addUnit({
       {list:[
         "**“A green dot means they should reply now.”** Status is a hint, not a promise; replying later is normal.",
         "**“Do not disturb blocks people from writing to me.”** Messages still arrive; only the alerts are silenced.",
-        "**“Asynchronous means slow.”** A complete message answered once is often faster than a quick “Hi?” that needs three rounds."
+        "**“Asynchronous means slow.”** A complete message answered once is often faster than a quick “Hi?” that takes three rounds of messages."
       ]}
     ]}
    ],
@@ -1624,7 +1624,7 @@ ICA.addUnit({
      ],
      pro:[
       "Undo Send is a **delay**, not a recall: the message is held by your provider and only sent when the timer ends. Once delivered, it can’t be pulled back from another provider’s server. Outlook’s **recall** works only when sender and recipient are both on Microsoft 365 work or school accounts in the same organization, and only if the message hasn’t been opened; Microsoft states personal accounts (Outlook.com, Gmail, Hotmail) can’t use it.",
-      "Data-protection regulators treat misdirected email as a common cause of personal-data breaches. The UK ICO suggests organizations consider technical measures such as turning off address autocomplete, alerts that warn senders when they use the Cc field, and a send delay to catch errors. Individuals can copy the cheapest one: **add recipients last**.",
+      "Data-protection regulators treat misdirected email as a common cause of personal-data breaches. The UK ICO suggests organizations consider technical measures such as turning off address autocomplete, alerts that warn senders when they use the Cc field, and a send delay to catch errors. Individuals can use the cheapest one: **add recipients last**.",
       "For readers using a second language or translation tools, plain-language practice helps everyone: one idea per sentence, active voice, concrete verbs, and numbers and dates in unambiguous formats (ISO 8601 such as 2026-11-12, or the month written out). Avoid ALL CAPS, which reads as shouting and is harder to read.",
       "Emails at work are records. They can be disclosed in disputes or data-access requests (Unit 5: {{data-protection-laws}}), forwarded without your knowledge, and archived for years. Write as if the person discussed might one day read it.",
       {tip:"For anything heated, write the draft, don’t send it, and suggest a call. Text strips out tone; a short conversation often resolves what ten emails make worse."}
@@ -1678,10 +1678,10 @@ ICA.addUnit({
       {table:[["Choose","When","Watch out for"],["Attachment","Final documents; the reader must keep their own copy; the reader can’t use your cloud service","Copies drift apart if anyone edits; size limits; old versions circulating"],["PDF attachment","You want it to look the same everywhere and not be edited easily","Not suitable for collaboration"],["Share link (specific people)","Work in progress; private material","People you forgot to add can’t open it; they may need an account"],["Share link (anyone with the link)","Public, non-sensitive material such as a flyer","Works for anyone it is forwarded to"]]},
       "Mention attachments in the text (“I’ve attached…”); many apps warn you if you mention one and forget to attach it. Name files so the reader understands them (`2026-11-05_garden-schedule.pdf`). If you send a link, say what it is and what you need (“Comment on section 2 by Friday”).",
       "Email providers limit attachment sizes, and some apps offer to upload a large file and send a link instead. When a reader outside your organization can’t open your link, a PDF export is often the simplest fallback.",
-      "**A quick decision test:** Will anyone change this file after today? If yes, share a link. Does the reader need to keep their own copy, whatever happens to your account? If yes, attach it (often as a PDF). Is anything in it private? Then share with named people only, never an anyone-link."
+      "**A quick decision test:** Will anyone change this file after today? If yes, share a link. Does the reader need to keep their own copy, whatever happens to your account? If yes, attach it (often as a PDF). Is anything in it private? Then share with named people only, never a link that anyone can open."
      ],
      pro:[
-      "Attachments are the most common way malware arrives by email, which is why many organizations block certain file types and why unexpected attachments, even from known senders, deserve suspicion (Unit 3: {{phishing}}). Links have the mirror risk: a fake “shared document” notification leading to a look-alike sign-in page is a common phishing pattern. If a share notification is unexpected, open the service directly rather than clicking.",
+      "Attachments are the most common way malware arrives by email, which is why many organizations block certain file types and why unexpected attachments, even from known senders, deserve suspicion (Unit 3: {{phishing}}). Links have a similar risk: a fake “shared document” notification leading to a look-alike sign-in page is a common phishing pattern. If a share notification is unexpected, open the service directly rather than clicking.",
       "Links keep control with the owner: you can change permissions, revoke access, and see the current version. Attachments give up control permanently once sent. A sent attachment can be forwarded, edited and kept indefinitely, and there is no way to withdraw it. For confidential material, a named-people link (with expiry, where your plan supports it) is usually safer than an attachment, because access can be withdrawn and is tied to the recipient’s sign-in.",
       "A link also depends on the owner’s account. If the owner leaves an organization or deletes their account, links can break (see {{shared-file-workflow}}). For records that must survive, such as signed agreements, store a final copy (often PDF, or PDF/A for archiving) in the recipient’s own system.",
       {tip:"For external partners, agree once on how you’ll exchange files (a shared folder both sides can reach, or PDFs by email) rather than deciding per email."}
@@ -1697,7 +1697,7 @@ ICA.addUnit({
      starter:[
       "A big inbox isn’t a failing: it’s a to-do list other people write. The goal is to not miss what matters.",
       {list:["**Archive** finished emails: they leave the inbox but stay searchable. **Delete** only what you’ll never need.","**Keep few folders or labels**, for example Action, Waiting and Reference.","**Search** instead of sorting: most apps can find an email by sender, words or date in seconds.","**Unsubscribe** from lists you no longer read, and **report spam** you never asked for.","**Decide once:** do it, defer it, delegate it or drop it."]},
-      "If the inbox is far beyond rescue, archive everything older than a month. Nothing is lost, and you start fresh.",
+      "If the inbox is much too full to ever sort out, archive everything older than a month. Nothing is lost, and you start fresh.",
       {key:"The inbox is for things that still need you. Everything else can be archived and found again."}
      ],
      builder:[
@@ -1710,7 +1710,7 @@ ICA.addUnit({
      ],
      pro:[
       "Labels and folders model email differently. A folder is a single location; a label is metadata, so one message can belong to several views. Gmail’s Inbox is itself a label, which is why archiving simply removes it. With IMAP, other email apps show Gmail labels as folders, and one email with two labels may appear in two folders (but is stored once).",
-      "Search scales better than filing because the cost of filing is paid on every email, while the cost of searching is paid only for the few you need again. Combining operators (`from:landlord has:attachment after:2026/01/01`) narrows results quickly. Note Gmail’s caveat: negative operators match individual messages first, so excluded terms can still appear in returned conversations.",
+      "As your mail grows, search works better than filing because the cost of filing is paid on every email, while the cost of searching is paid only for the few you need again. Combining operators (`from:landlord has:attachment after:2026/01/01`) narrows results quickly. Note Gmail’s caveat: negative operators match individual messages first, so excluded terms can still appear in returned conversations.",
       "The “decide once” routine draws on popular productivity methods (the two-minute rule comes from David Allen’s *Getting Things Done*). Treat the thresholds as adjustable; the principle is avoiding repeated re-reading.",
       "Storage matters too: in Google accounts, Gmail shares storage with Drive and Photos. `larger:10M` and `older_than:` find the emails worth deleting when space runs short.",
       "Thunderbird’s archive options can file messages into yearly or monthly subfolders, either on the mail server or in local folders; Mozilla notes that local archives help you stay under the server’s storage quota.",
@@ -1771,7 +1771,7 @@ ICA.addUnit({
       "Calendars store events with a time zone (internally in UTC) and display them in each viewer’s zone, so the organizer’s zone setting matters: an event created in the wrong zone shows at the wrong time for everyone. Google notes that events far in the past or future may not reflect daylight-saving rule changes. See {{time-zones}}.",
       "Calendar spam is a real attack: some calendars add invitations automatically, so scammers send events with links (“Invoice overdue”). Most calendars let you limit automatic adding to known senders; don’t click links in unexpected invitations.",
       "Privacy: shared calendars can reveal more than intended (patient names in titles, home addresses, travel). OpenStax’s *Workplace Software and Skills* recommends adjusting calendar privacy so others see only your availability where appropriate. Use private events for personal appointments on a work calendar.",
-      "Meeting cost is real: a one-hour meeting with eight people consumes eight hours of work. Practices that help: default to shorter meetings, publish an agenda with the invitation, invite only decision-makers and contributors (others get notes), and cancel recurring meetings that no longer earn their place. The agenda doubles as a test: if you can’t write one, the meeting probably isn’t ready.",
+      "Meeting cost is real: a one-hour meeting with eight people consumes eight hours of work. Practices that help: default to shorter meetings, publish an agenda with the invitation, invite only decision-makers and contributors (others get notes), and cancel recurring meetings that are no longer worth the time. The agenda is also a test: if you can’t write one, the meeting probably isn’t ready.",
       {tip:"For groups outside one organization, a simple poll of three or four options is often faster than everyone sharing calendars."}
      ]
     },
@@ -1823,10 +1823,10 @@ ICA.addUnit({
       "Zoom’s shortcuts work when Zoom is the active window; some can be made global (working even when Zoom isn’t in front) in its keyboard-shortcut settings. Teams sets your status to Do not disturb while you share your screen by default.",
       "**Before an important call:** check the link and time zone in the invitation; test the microphone, speakers and camera in the app’s preview; close apps that might pop up notifications; plug in your laptop; and have a phone number or chat ready in case the connection fails. If you’ll present, open the file you’ll share in its own window.",
       "**Captions:** Google Meet turns captions on with [[kbd:C]]; Teams and Zoom have captions or CC buttons, sometimes under More. Automatic captions make mistakes with names and jargon, so spell out key terms in the chat.",
-      "**Etiquette that travels well:** join a minute early, mute in larger calls, use the raise-hand button or chat to take turns, say your name before speaking on audio, and keep side conversations out of the main chat. OpenStax’s *Workplace Software and Skills* adds: check your connection and software beforehand, verify meeting links, use meeting passwords and review security settings."
+      "**Etiquette that works almost everywhere:** join a minute early, mute in larger calls, use the raise-hand button or chat to take turns, say your name before speaking on audio, and keep side conversations out of the main chat. OpenStax’s *Workplace Software and Skills* adds: check your connection and software beforehand, verify meeting links, use meeting passwords and review security settings."
      ],
      pro:[
-      "**Recording and transcription** capture personal data: voices, faces, names, opinions. OpenStax advises avoiding recording in most business settings without the express approval of all parties, warns that some tools can record silently with no indicator, and notes that recording laws vary by location. Some jurisdictions require all parties to consent to recording a conversation; others require only one. Workplace policies (and data-protection law where it applies) add rules on storage, access and deletion. AI note-takers and automatic transcripts are recordings in all but name.",
+      "**Recording and transcription** capture personal data: voices, faces, names, opinions. OpenStax advises avoiding recording in most business settings without the express approval of all parties, warns that some tools can record silently with no indicator, and notes that recording laws vary by location. Some jurisdictions require all parties to consent to recording a conversation; others require only one. Workplace policies (and data-protection law where it applies) add rules on storage, access and deletion. AI note-takers and automatic transcripts are really recordings too.",
       "Good practice: announce recording in the invitation, state purpose, storage location, who can access it and the deletion date; offer a way to participate without being recorded (camera off, contribute in writing); start the recording only after asking; and stop it for sensitive discussion.",
       "**Accessibility:** live captions are machine-generated and make mistakes with names, accents and jargon; for formal events consider human captioning (CART) or sign-language interpretation, and share slides beforehand. Describe what you’re showing when you share a screen (“I’m on the second tab, the totals column”).",
       "**Security:** use waiting rooms or lobbies for public events, restrict screen sharing to hosts in large meetings, and don’t post meeting links publicly unless the event is public.",
@@ -1854,10 +1854,10 @@ ICA.addUnit({
       "**Suggesting in each app:** Google Docs: Editing menu (top right) → Suggesting (phone app: ⋮ → Suggest changes). Word for the web: mode menu → Reviewing. LibreOffice Writer: Edit → Track Changes → Record. Pages on Mac: Edit → Track Changes. Anyone with edit access (often the author; it doesn’t have to be the owner) can accept or reject suggestions. Unit 8 explains reviewing in depth: {{track-changes-comments}}."
      ],
      pro:[
-      "Ownership determines lifecycle. In consumer services a file’s survival is tied to one person’s account: their storage quota, their account security, their decision to delete. Groups that depend on files (charities, clubs, families) should hold them in a group-controlled location, with at least two people able to administer it and the credentials kept in a password manager with two-step verification.",
+      "Who owns a file affects how long it lasts. In consumer services a file’s survival is tied to one person’s account: their storage quota, their account security, their decision to delete. Groups that depend on files (charities, clubs, families) should hold them in a group-controlled location, with at least two people able to administer it and the credentials kept in a password manager with two-step verification.",
       "Version history is not a backup: it is kept in the same account and service as the file, and retention is limited. It also preserves deleted content: earlier drafts, removed names or figures remain visible to anyone with edit access. Before sharing externally, share a fresh copy or a PDF.",
       "Concurrency: cloud editors merge simultaneous edits in near real time, but files synced to a desktop folder and opened in desktop apps can produce conflict copies when two people edit offline. Office desktop apps support co-authoring on OneDrive or SharePoint files; LibreOffice does not co-author files stored this way, so agree on locking or turn-taking.",
-      "Governance in organizations: apply least privilege, review external sharing regularly, prefer named-person sharing over anyone-links for personal data, and include “transfer files and links” in every leaver checklist.",
+      "Governance in organizations: apply least privilege, review external sharing regularly, prefer named-person sharing over links that anyone can open for personal data, and include “transfer files and links” in every checklist for people who are leaving.",
       {tip:"When a project ends, tidy up: remove people who no longer need access, set links back to restricted, and move the final version to its long-term home."}
      ]
     },
@@ -1910,12 +1910,12 @@ ICA.addUnit({
       {table:[["Tool","Notification setting"],["Slack","Pause notifications; notification schedule (Preferences, Working hours, Allow notifications)"],["Microsoft Teams","Status Do not disturb, with a Duration"],["Google Chat","Status Do not disturb"],["Phone","Focus (iPhone) or Do Not Disturb (Android), with exceptions for a few callers"]]},
       "Many tools can schedule a message for the reader’s morning, a courtesy when you work late.",
       {ex:"Hard to answer: “Hi Mei, are you there?”\nEasy to answer: “Hi Mei, can you check the price in row 12 of the order sheet (link)? I need to order by 15:00 UTC Thursday. If it’s right, a 👍 is enough.”", label:"Rewriting a message for asynchronous work"},
-      "When a chat conversation goes round in circles, move it: a short call for the disagreement, then a line in the shared document recording the decision."
+      "When a chat conversation keeps going over the same points, move it: a short call for the disagreement, then a line in the shared document recording the decision."
      ],
      pro:[
-      "Synchronous tools (calls, meetings, instant chat) favor people in the same time zone and with uninterrupted schedules. Asynchronous defaults widen participation: across zones, for carers and part-time staff, and for people who process information better in writing or in a second language. The cost is latency, which good message design minimizes.",
+      "Synchronous tools (calls, meetings, instant chat) favor people in the same time zone and with uninterrupted schedules. Asynchronous defaults widen participation: across zones, for carers and part-time staff, and for people who process information better in writing or in a second language. The cost is delay, which good message design minimizes.",
       "Status indicators are weak signals. Presence based on activity (keyboard, calendar) can mislead in both directions, and treating a green dot as availability on demand undermines focus time. Some organizations and jurisdictions have adopted “right to disconnect” policies or laws limiting expectations of out-of-hours contact; check what applies to your workplace.",
-      "Decision records prevent re-litigation: record decisions with date, owner and rationale in a durable place (a decisions log in the shared drive), and link to it from chat. Free chat plans with limited history make this essential.",
+      "Decision records stop people from reopening old arguments: record decisions with date, owner and rationale in a durable place (a decisions log in the shared drive), and link to it from chat. Free chat plans with limited history make this essential.",
       "Measure what matters: if people regularly miss information, ask where they expected to find it, and move it there, rather than adding more notifications.",
       "Inclusive norms: write in plain language, avoid culture-specific idioms, rotate meeting times across zones, caption calls, and share agendas and materials in advance so people can prepare in their own time.",
       {tip:"Review the team agreement after a month or two. Norms that don’t fit real work get ignored; norms that are revisited get followed."}
@@ -1929,10 +1929,10 @@ ICA.addUnit({
    {id:"email-client", term:"Email client", def:"The app or website you use to read and write email, such as Outlook, Gmail, Thunderbird or Apple Mail. Your messages are stored by your email provider, so several clients can show the same inbox.", codex:"email-writing"},
    {id:"subject-line", term:"Subject line", def:"The short title of an email, shown in the inbox. A good one names the topic and the action needed, so the reader knows what it is before opening it.", codex:"email-writing"},
    {id:"signature", term:"Email signature", def:"A short block added automatically to the end of your emails: your name, role or group, and one or two ways to reach you.", codex:"email-writing"},
-   {id:"undo-send", term:"Undo Send", def:"A setting that holds an email for a few seconds after you press Send, with a button to cancel it. Once the delay ends, the email has gone.", codex:"email-writing"},
+   {id:"undo-send", term:"Undo Send", def:"A setting that holds an email for a few seconds after you press Send, with a button to cancel it. Once the delay ends, the email is gone.", codex:"email-writing"},
    {id:"cc", term:"Cc (carbon copy)", def:"The address line for people who should be kept informed but don’t need to act. Every recipient can see who was copied.", codex:"to-cc-bcc"},
    {id:"bcc", term:"Bcc (blind carbon copy)", def:"The address line for people who get a copy without the other recipients seeing their address. Used to protect privacy when emailing groups.", codex:"to-cc-bcc"},
-   {id:"reply-all", term:"Reply All", def:"Answering the sender and everyone in the To and Cc lines (not Bcc). Right when everyone needs your answer; noise when only the sender does.", codex:"to-cc-bcc"},
+   {id:"reply-all", term:"Reply All", def:"Answering the sender and everyone in the To and Cc lines (not Bcc). Right when everyone needs your answer; just clutter when only the sender does.", codex:"to-cc-bcc"},
    {id:"forward", term:"Forward", def:"Sending an email you received, including the thread below it, on to someone new. Read the whole thread first.", codex:"to-cc-bcc"},
    {id:"mailing-list", term:"Mailing list", def:"A service or group address that sends one message to many subscribers, each getting their own copy, often with an unsubscribe link. Safer than a long Bcc list for large or sensitive groups.", codex:"to-cc-bcc"},
    {id:"attachment", term:"Attachment", def:"A file sent inside an email. Every recipient gets their own separate copy, unlike a share link, which points everyone to one copy.", codex:"email-attachments-links"},
@@ -2063,7 +2063,7 @@ ICA.addUnit({
      {t:"Unsubscribe, using the app’s button or the store’s link", ok:true, why:"You signed up for these emails, so the fair thing is to unsubscribe with the app’s button or the store’s link. Reputable senders then stop."},
      {t:"Report every email as phishing", why:"The store isn’t trying to trick you. It’s sending marketing that you agreed to, and phishing reports are for fraud."},
      {t:"Reply to each email asking them to stop sending offers", why:"Often nobody reads the replies to these emails. The store gives you an unsubscribe link for this."},
-     {t:"Delete them one by one forever", why:"You could do this, but it takes time every week. When you unsubscribe, the emails stop coming."}
+     {t:"Keep deleting them one by one", why:"You could do this, but it takes time every week. When you unsubscribe, the emails stop coming."}
    ]},
    {id:"t1u11-q14", lesson:"t1u11-l7", level:1, q:"What is an email filter (or rule)?", options:[
      {t:"An automatic action for new emails that match a condition", ok:true, why:"You tell the app once what to do, and it follows your instruction by itself. For example: if an email is from a newsletter, label it and skip the inbox."},

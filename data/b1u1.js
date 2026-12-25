@@ -494,7 +494,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 366\"><defs><marker id=\"b1u1l1a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-panel\" x=\"20\" y=\"8\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"29\" text-anchor=\"middle\" font-weight=\"700\">Name the reason</text><text class=\"s\" x=\"170\" y=\"47\" text-anchor=\"middle\">one thing you want on a normal day</text><path class=\"d-ink\" d=\"M170 59 V78\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l1a)\"/><rect class=\"d-lup\" x=\"20\" y=\"80\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"101\" text-anchor=\"middle\" font-weight=\"700\">Test it</text><text class=\"s\" x=\"170\" y=\"119\" text-anchor=\"middle\">Is it there? Is it nearer? What’s the price?</text><path class=\"d-ink\" d=\"M170 131 V150\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l1a)\"/><rect class=\"d-gold\" x=\"20\" y=\"152\" width=\"300\" height=\"50\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"173\" text-anchor=\"middle\" font-weight=\"700\">Choose for now</text><text class=\"s\" x=\"170\" y=\"191\" text-anchor=\"middle\">with a review date in the calendar</text><path class=\"d-ink\" d=\"M61 203 V236\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l1a)\"/><path class=\"d-ink\" d=\"M170 203 V236\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l1a)\"/><path class=\"d-ink\" d=\"M279 203 V236\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l1a)\"/><rect class=\"d-sage\" x=\"10\" y=\"238\" width=\"102\" height=\"80\" rx=\"9\" stroke-width=\"2\"/><text x=\"61\" y=\"260\" text-anchor=\"middle\" font-weight=\"700\">Go</text><text class=\"s\" x=\"61\" y=\"281\" text-anchor=\"middle\">prepare, with</text><text class=\"s\" x=\"61\" y=\"299\" text-anchor=\"middle\">a stop line</text><rect class=\"d-soft\" x=\"119\" y=\"238\" width=\"102\" height=\"80\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"260\" text-anchor=\"middle\" font-weight=\"700\">Not yet</text><text class=\"s\" x=\"170\" y=\"281\" text-anchor=\"middle\">one small</text><text class=\"s\" x=\"170\" y=\"299\" text-anchor=\"middle\">trial step</text><rect class=\"d-sage\" x=\"228\" y=\"238\" width=\"102\" height=\"80\" rx=\"9\" stroke-width=\"2\"/><text x=\"279\" y=\"260\" text-anchor=\"middle\" font-weight=\"700\">Stay</text><text class=\"s\" x=\"279\" y=\"281\" text-anchor=\"middle\">on purpose,</text><text class=\"s\" x=\"279\" y=\"299\" text-anchor=\"middle\">with a plan</text><text x=\"170\" y=\"350\" text-anchor=\"middle\" font-weight=\"700\">All three are finished decisions.</text></svg>",
        "alt": "A path with three steps from top to bottom: name the reason, test it, and choose for now with a review date. Three arrows lead to three boxes: go, with preparation and a stop line; not yet, with one small trial step; and stay, on purpose and with a plan. Below: all three are finished decisions.",
-       "cap": "The path has three good ends."
+       "cap": "There are three good endings."
       },
       {
        "list": [
@@ -919,7 +919,7 @@ ICA.addUnit({
        "mono": true,
        "label": "The number that matters"
       },
-      "Three things make it honest. Use the pay **after** tax and social insurance. Use costs from the **same** place, not from home. And add the costs that only a mover has: flights, money for family, language classes, renewing a permit."
+      "Three things make this number accurate. Use the pay **after** tax and social insurance. Use costs from the **same** place, not from home. And add the costs that only a mover has: flights, money for family, language classes, renewing a permit."
      ]
     },
     {
@@ -1030,7 +1030,7 @@ ICA.addUnit({
        ]
       },
       "The labor ministry’s website often answers the first four. Look for a page for foreign workers. The lesson “Migrant workers: rights on paper and in practice” explains the treaties behind them.",
-      "One rule can weigh more than ten nice photos. If you lose your permission together with your job, it’s harder to say no to a bad boss."
+      "One rule can matter more than ten nice photos. If you lose your permission together with your job, it’s harder to say no to a bad boss."
      ]
     },
     {
@@ -1071,7 +1071,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Are the stories from abroad always too rosy? No. In a 2007 World Bank paper, researchers asked people in Tonga who’d applied to move to New Zealand what they’d earn there. On average, their guesses were **too low**, by about 40%. Part of the reason was that they thought a lot about people who’d had bad luck. The researchers also think that relatives abroad may have made their pay sound smaller, so that nobody would ask for more money.",
+      "Are the stories from abroad always too positive? No. In a 2007 World Bank paper, researchers asked people in Tonga who’d applied to move to New Zealand what they’d earn there. On average, their guesses were **too low**, by about 40%. Part of the reason was that they thought a lot about people who’d had bad luck. The researchers also think that relatives abroad may have made their pay sound smaller, so that nobody would ask for more money.",
       "So ask at least three people. Choose them from different rows of the table, and write down the date. The Digital Foundations lesson “Judging sources and evidence” shows how to compare sources."
      ]
     },
@@ -1454,7 +1454,7 @@ ICA.addUnit({
          "You have a right, but it takes time, money or courage to use it."
         ],
         [
-         "**It’s silent, or against you**",
+         "**It says nothing, or it’s against you**",
          "Many people are kind, but nothing protects you on a bad day.",
          "The risk is real. Get advice before you decide."
         ]
@@ -1513,7 +1513,7 @@ ICA.addUnit({
     {
      "h": "Three rules that can decide the whole plan",
      "body": [
-      "Some rules are heavier than others. Look at these early, because they can end a plan or change it.",
+      "Some rules matter more than others. Look at these early, because they can end a plan or change it.",
       {
        "h": "1. Is it a crime there?"
       },
@@ -1551,7 +1551,7 @@ ICA.addUnit({
     {
      "h": "Find people whose walk is like yours",
      "body": [
-      "Laws are on official pages. The practice is in people’s heads. Three groups can help:",
+      "Laws are on official pages. To learn what really happens, ask people. Three groups can help:",
       {
        "list": [
         "**People like you who live there:** a disabled people’s organization, a mosque, church, temple or humanist group, a women’s group, an association of people from your region.",
@@ -1559,7 +1559,7 @@ ICA.addUnit({
         "**People who came and left:** they can say what they’d need in order to stay."
        ]
       },
-      "Two questions open almost every door:",
+      "Two questions work with almost anyone:",
       {
        "ex": "“What do you wish you’d known in the first month?”\n“If something unfair happens to someone like us, where do they go, and does it help?”",
        "label": "Two questions to borrow"
@@ -1571,7 +1571,7 @@ ICA.addUnit({
      "h": "How much is enough?",
      "body": [
       "No place is perfect. Home may not be easy either, and for some people it’s the harder place. So the question isn’t “Is it fair there?” It’s this: **“Could I have a good ordinary week there, and would somebody be on my side on a bad day?”**",
-      "Only the person who’ll live there can answer. Nobody owes the world bravery. Turning down a place that isn’t safe for you is a good decision. So is going, with open eyes, for something that you can’t have at home.",
+      "Only the person who’ll live there can answer. Nobody has to prove that they’re brave. Turning down a place that isn’t safe for you is a good decision. So is going, knowing the risks, for something that you can’t have at home.",
       "If you’re the friend or the employer, please don’t say, “Oh, I’m sure it’ll be fine.” Say, “I don’t know what it’s like for you. Shall we find somebody who does?”"
      ]
     },
@@ -1670,7 +1670,7 @@ ICA.addUnit({
        "why": "The sentence says what employers must not do, so it’s a rule."
       },
       {
-       "t": "“Landlords often say that the flat has just gone.”",
+       "t": "“Landlords often say that the apartment is already taken.”",
        "b": 1,
        "why": "People hear this sentence when they’re really looking for a home."
       },
@@ -1781,7 +1781,7 @@ ICA.addUnit({
       },
       " ",
       {
-       "t": "If it’s dangerous, I’ll leave the box on the visa form wrong.",
+       "t": "If it’s dangerous, I’ll put a false answer on the visa form.",
        "flag": true,
        "why": "A false answer on a form can bring serious trouble. Get advice first."
       }
@@ -1921,7 +1921,7 @@ ICA.addUnit({
       {
        "lead": "The cook’s family has a big sheet of paper on the kitchen table. The seven-year-old has drawn a cat on it."
       },
-      "There are four common ways to move. None of them is the brave one. They fit different lives.",
+      "There are four common ways to move. None of them is braver than the others. They fit different lives.",
       {
        "table": [
         [
@@ -1932,7 +1932,7 @@ ICA.addUnit({
         [
          "**Alone**",
          "You decide quickly, and you need less money.",
-         "Every form, and every flu, is yours alone."
+         "You handle every form, and every flu, alone."
         ],
         [
          "**Together**",
@@ -1951,7 +1951,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "“Family” means whoever it means to you: a partner, a child, a grandmother, a friend of many years, a brother who needs you. The office may use a much smaller word."
+      "“Family” means whoever it means to you: a partner, a child, a grandmother, a friend of many years, a brother who needs you. The office may count far fewer people."
      ]
     },
     {
@@ -1993,13 +1993,13 @@ ICA.addUnit({
      ]
     },
     {
-     "h": "The second suitcase",
+     "h": "The other person’s plan",
      "body": [
       "Often one person has the job offer, and the other has “and I’ll find something”. That needs a plan of its own.",
       "Ask what an ordinary Tuesday would look like for the partner who has no contract. Who will they talk to before six in the evening? May they work, and would their training count? Is there a language class, a team, a temple, a garden?",
       "And ask about money. If only one person earns, both should know the account, the papers and the emergency money. It’s safer for both.",
       {
-       "ex": "“I’m happy for you, and I’m scared of the first winter. Can we put my plan on the paper too, in the same size as yours?”",
+       "ex": "“I’m happy for you, and I’m scared of the first winter. Can we put my plan on the paper too, with as much space as yours?”",
        "label": "A sentence for the kitchen table"
       },
       "If a partner says, “I’ll keep your papers for you,” or won’t let you have money of your own, take that seriously. It can be a sign of control. {{life-safe-at-home}} shows where to find help. Read it on a device that they can’t see."
@@ -2008,7 +2008,7 @@ ICA.addUnit({
     {
      "h": "When a child comes along",
      "body": [
-      "Tell a child early, in small and true pieces. A seven-year-old doesn’t need the visa category. They need to know who picks them up, where the cat will be, and that it isn’t their fault.",
+      "Tell a child early, honestly, a little at a time. A seven-year-old doesn’t need the visa category. They need to know who picks them up, where the cat will be, and that it isn’t their fault.",
       {
        "list": [
         "**Let them choose something real:** the color of the blanket, which ten books go in the bag.",
@@ -2060,7 +2060,7 @@ ICA.addUnit({
     {
      "h": "The people who stay",
      "body": [
-      "Leaving isn’t the same as not caring. But love needs a timetable when there are 9,000 kilometers in between. Make a **[[abroad-distance-plan|distance plan]]** with them, on one page:",
+      "Leaving isn’t the same as not caring. But love needs a schedule when there are 9,000 kilometers in between. Make a **[[abroad-distance-plan|distance plan]]** with them, on one page:",
       {
        "table": [
         [
@@ -2085,7 +2085,7 @@ ICA.addUnit({
         ],
         [
          "**Visits**",
-         "The first one has a month, even if it has no ticket yet."
+         "Choose a month for the first visit, even before you have a ticket."
         ]
        ]
       },
@@ -2138,8 +2138,8 @@ ICA.addUnit({
       {
        "list": [
         "**A training year in another city:** the same page works for couples and friends.",
-        "**A parent who moves to your town:** now you’re the one who knows the bus.",
-        "**Seasonal work, the sea or the army:** many families are experts at distance. Ask them how they do it."
+        "**A parent who moves to your town:** now you’re the one who knows how the buses work.",
+        "**Seasonal work, work at sea or the army:** many families are experts at distance. Ask them how they do it."
        ]
       }
      ]
@@ -2159,7 +2159,7 @@ ICA.addUnit({
         ],
         [
          "Telling the child last, “so they don’t worry”",
-         "Children notice. Tell them early, in small pieces."
+         "Children notice. Tell them early, a little at a time."
         ],
         [
          "“We’ll call often!”",
@@ -2476,11 +2476,11 @@ ICA.addUnit({
       {
        "lead": "One page, one person, two places. By the end, you’ll have something that you can lay on a table and talk about."
       },
-      "You’ve met all of the parts in this unit. Now they get an order:",
+      "You’ve met all of the parts in this unit. Now you put them in order:",
       {
        "fig": "<svg viewBox=\"0 0 340 352\"><defs><marker id=\"b1u1l5a\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><rect class=\"d-panel\" x=\"10\" y=\"8\" width=\"320\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"30\" text-anchor=\"middle\" font-weight=\"700\">1. One person</text><text class=\"s\" x=\"170\" y=\"49\" text-anchor=\"middle\">Who is it for? What is a good week for them?</text><path class=\"d-ink\" d=\"M170 61 V76\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l5a)\"/><rect class=\"d-rose\" x=\"26\" y=\"78\" width=\"288\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"100\" text-anchor=\"middle\" font-weight=\"700\">2. Must-haves</text><text class=\"s\" x=\"170\" y=\"119\" text-anchor=\"middle\">yes, no, or not known yet</text><path class=\"d-ink\" d=\"M170 131 V146\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l5a)\"/><rect class=\"d-gold\" x=\"42\" y=\"148\" width=\"256\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"170\" text-anchor=\"middle\" font-weight=\"700\">3. Money left</text><text class=\"s\" x=\"170\" y=\"189\" text-anchor=\"middle\">pay after tax, minus costs there</text><path class=\"d-ink\" d=\"M170 201 V216\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l5a)\"/><rect class=\"d-lup\" x=\"58\" y=\"218\" width=\"224\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"240\" text-anchor=\"middle\" font-weight=\"700\">4. What matters</text><text class=\"s\" x=\"170\" y=\"259\" text-anchor=\"middle\">in words, not in points</text><path class=\"d-ink\" d=\"M170 271 V286\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#b1u1l5a)\"/><rect class=\"d-sage\" x=\"74\" y=\"288\" width=\"192\" height=\"52\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"310\" text-anchor=\"middle\" font-weight=\"700\">5. Decide for now</text><text class=\"s\" x=\"170\" y=\"329\" text-anchor=\"middle\">with a review date</text></svg>",
        "alt": "Five steps from top to bottom, each box a little narrower than the last: 1, one person, and what a good week is for them. 2, must-haves: yes, no, or not known yet. 3, money left: pay after tax minus costs there. 4, what matters, in words and not in points. 5, decide for now, with a review date.",
-       "cap": "The page gets narrower on the way down. A closed door in step 2 saves you the rest."
+       "cap": "The page gets narrower on the way down. A closed door in step 2 saves you the rest of the work."
       },
       "Why one person? “Which country is best?” has no answer. “Which of these two fits the nurse this year?” does."
      ]
@@ -2609,7 +2609,7 @@ ICA.addUnit({
        "ex": "**For now:** I’ll prepare for country A, because the course is there and nothing important is open.\n**What I give up:** higher pay on paper, and a new language.\n**What would change my mind:** if country B confirms a place on the children’s ward, in writing, with no costs for me.\n**Review date:** January 15.",
        "label": "The nurse’s decision"
       },
-      "Look at what the page did. Country B pays 900 units more, and leaves 50 less. And both open doors are on the same side."
+      "Look at what the page did. Country B pays 900 units more, and leaves 50 less. And both open questions are about country B."
      ]
     },
     {
@@ -3828,7 +3828,7 @@ ICA.addUnit({
     ],
     "pro": [
      "The World Bank’s [[abroad-price-level|price level index]] sets the world average at 100. For 2021, it ranged from 31 (Syrian Arab Republic) to 194 (Bermuda). It’s an estimate for a whole economy, so it can’t replace local rents. The method is in {{ppp-vs-market-rates}}.",
-     "Stories can be too gloomy as well as too rosy. In one World Bank paper, people in Tonga who’d applied to move to New Zealand **under**estimated what they’d earn. One possible reason: relatives abroad may play down their pay."
+     "Stories can be too negative as well as too positive. In one World Bank paper, people in Tonga who’d applied to move to New Zealand **under**estimated what they’d earn. One possible reason: relatives abroad may make their pay sound smaller."
     ]
    },
    "related": [

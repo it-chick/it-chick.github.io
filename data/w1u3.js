@@ -215,7 +215,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Subject: Team meeting moved to Thursday at 2 p.m.\n\nHi everyone,\n\nThe conference room is booked for a training session next week, so we need to move our weekly team meeting.\n\nThe meeting will be on Thursday at 2:00 p.m., not Tuesday at 10:00 a.m. We will also meet in a different room: the small room on the third floor, at the end of the hallway next to the kitchen.\n\nPlease reply to let me know if you can come at the new time. If you have any questions, just ask.\n\nThanks,\nDana", label:"A model answer to Your turn 1"},
-      "**What changed.** *In order to inform you* went. *Due to the fact that* became *so*. *It will be necessary for us to make a change* became *we need to move*. *It has been decided* went, because nobody needs to know how the decision was made. *Each and every one of you* became *everyone*, and *do not hesitate to contact me* became *just ask*. The model has fewer than 100 words. Every fact is still there.",
+      "**What changed.** *In order to inform you* is gone. *Due to the fact that* became *so*. *It will be necessary for us to make a change* became *we need to move*. *It has been decided* is gone, because nobody needs to know how the decision was made. *Each and every one of you* became *everyone*, and *do not hesitate to contact me* became *just ask*. The model has fewer than 100 words. Every fact is still there.",
       "Your version may keep a little more. That’s fine if it stays easy to read. If you run Check on the model, it marks *just* in “just ask” as filler. Here *just* is on purpose: it makes the offer sound easy and friendly. Check’s marks are guesses, so you decide."
     ]},
     {h:"Jargon: who is reading?", body:[
@@ -317,7 +317,7 @@ ICA.addUnit({
     ]}
    ],
    apply:{intro:"Use this lesson in your own writing this week. You can do it at any time and come back to the lesson later.", tasks:[
-     {t:"Plain-word pass", how:["Choose a message, form or notice you need to write this week.","Look for the words in this lesson’s swap table, and for stock phrases such as *please do not hesitate to*.","Swap each one for a plain word, or cut it. Keep the polite conventions.","Don’t paste private or work-confidential text into online tools."]},
+     {t:"Plain-word check", how:["Choose a message, form or notice you need to write this week.","Look for the words in this lesson’s swap table, and for stock phrases such as *please do not hesitate to*.","Swap each one for a plain word, or cut it. Keep the polite conventions.","Don’t paste private or work-confidential text into online tools."]},
      {t:"Explain your jargon", how:["Write down five words from your job, studies or hobby that outsiders might not know.","For each, decide: swap, define or skip?","Write a one-sentence plain definition for the two that outsiders need most."]},
      {t:"Reflect", how:["Which formal word or stock phrase do I use most?","Did any swap change the meaning? If so, did I keep the longer word?","Which cliché did I replace with a fact?"]}
    ], proof:"A plain-word version of Dana’s email, a jargon-free IT message, and a cliché-free newsletter paragraph."},
@@ -661,7 +661,7 @@ ICA.addUnit({
    learn:[
     {h:"Words that include", body:[
       {lead:"**[[inclusive-language|Inclusive language]]** is wording that doesn’t leave out, label or talk down to groups of people."},
-      "It isn’t a list of banned words. It is the same skill as the rest of this unit: choosing the word that is **accurate** for this reader. “Dear Sir” is inaccurate if the reader is a woman. “The elderly” lumps a 65-year-old marathon runner together with a 95-year-old in a care home. Inclusive language is often just more precise language.",
+      "It isn’t a list of banned words. It is the same skill as the rest of this unit: choosing the word that is **accurate** for this reader. “Dear Sir” is inaccurate if the reader is a woman. “The elderly” puts a 65-year-old marathon runner in the same group as a 95-year-old in a care home. Inclusive language is often just more precise language.",
       "Four habits cover most situations:",
       {ol:[
         "**Mention a trait only when it matters.** Age, gender, disability, religion, nationality or skin color rarely matter in a story about a pharmacist who won an award.",
@@ -694,7 +694,7 @@ ICA.addUnit({
       {table:[["Adds pity or blame","Neutral"],["is confined to a wheelchair","uses a wheelchair"],["suffers from asthma","has asthma"],["a victim of a stroke","a person who had a stroke"],["the elderly","older adults, people over 75"],["normal people (meaning not disabled)","people without disabilities, nondisabled people"]]},
       "Many style guides, including APA’s, prefer *older adults* to *the elderly* or *seniors*. Better still, give the real age range when you know it.",
       {h:"Background and language"},
-      "Mention nationality, ethnicity or religion only when it matters to the point. Capitalize the names of peoples, languages and religions: *Korean*, *Indigenous*, *Arabic*, *Hindu*. In a job ad, *native English speaker* usually stands in for a skill. Name the skill instead: *excellent written English*. That is more precise, and it doesn’t shut out people who learned English later and use it very well."
+      "Mention nationality, ethnicity or religion only when it matters to the point. Capitalize the names of peoples, languages and religions: *Korean*, *Indigenous*, *Arabic*, *Hindu*. In a job ad, *native English speaker* is usually a way of asking for a skill. Name the skill instead: *excellent written English*. That is more precise, and it doesn’t shut out people who learned English later and use it very well."
     ]},
     {h:"Clear as well as kind", body:[
       "Inclusive writing should still be clear. Two problems are common when writers try too hard:",
@@ -713,7 +713,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Sales associate wanted for our busy phone store\n\nYou will help customers choose phones and plans, in the store and by phone.\n\nYou need:\n- excellent spoken English\n- at least one year of experience in sales or customer service\n- a neat appearance (we provide a uniform)\n\nWe welcome applicants of all ages and backgrounds, including people returning to work after a break. You will join a friendly team of six.", label:"A model answer to Your turn 1"},
-      "**What changed.** *Young* and *energetic* went: age isn’t a skill. *Salesman* and *he* became *sales associate* and *you*. *Native English speaker* became the real skill, *excellent spoken English*. *Housewives … need not apply* became an open welcome to people returning to work. *Great guys* became *a friendly team of six*, which is also more precise. The model also adds what the job is, so the right people can recognize themselves."
+      "**What changed.** *Young* and *energetic* are gone: age isn’t a skill. *Salesman* and *he* became *sales associate* and *you*. *Native English speaker* became the real skill, *excellent spoken English*. *Housewives … need not apply* became an open welcome to people returning to work. *Great guys* became *a friendly team of six*, which is also more precise. The model also adds what the job is, so the right people can recognize themselves."
     ]},
     {h:"Your final revision", body:[
       "Now go back to the café review from lesson 1. Before you write, read the checklist. It collects one question from each lesson of this unit.",

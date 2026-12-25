@@ -480,7 +480,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 3", body:[
       {ex:"Every lost part is the key information: the new day, the time, what to bring and the phone number. The listener now knows something changed, but not what. Three fixes help: take a breath before the last part of each sentence, so there is air for it; keep the energy up to the last word, as if it were the start of a new sentence; and slow down for numbers. Repeating the phone number at the end also helps.", label:"Model answer to Your turn 3"},
-      "A good habit: imagine an arrow that carries each sentence all the way to the listener. The period is where the arrow lands, not where it falls."
+      "A good habit: imagine an arrow that carries each sentence all the way to the listener. The period is where the arrow reaches the listener, not where it drops to the ground."
     ]},
     {h:"Common mistakes", body:[
       {table:[["Mistake","Better"],["Judging your volume by how it sounds to you","Ask a listener at the back; your voice sounds louder to you"],["Pushing from the throat to be loud","Use breath, an open mouth and clear consonants"],["Shouting into a microphone","Let the microphone work; use a normal, energetic voice"],["Fading at the end of sentences","Breathe before the last part; keep energy to the last word"],["Using one volume everywhere","Adjust to the room, the noise and the channel"]]},
@@ -819,7 +819,7 @@ ICA.addUnit({
       {table:[["Kind","Where","Typical length"],["Between ideas","At periods, between sections, before a list","Short to medium"],["For emphasis","Just before or just after the key point","Medium to long"],["For thinking","When you need the next word or idea","As long as you need, if silent"]]},
       "An [[emphatic-pause|emphatic pause]] is the most powerful. Compare these two versions of the same line:",
       {ex:"Version A: “We tested the new design with forty users and thirty-eight of them preferred it so we’re going ahead.”\n\nVersion B: “We tested the new design with forty users. | And thirty-eight of them | preferred it. || So we’re going ahead.”", label:"Example: the same words, with and without pauses"},
-      "In Version B, a short pause (|) separates the setup from the result, and a longer pause (||) lets “thirty-eight… preferred it” land before the decision. Nothing about the words changed."
+      "In Version B, a short pause (|) separates the setup from the result, and a longer pause (||) lets “thirty-eight… preferred it” land, so listeners can take it in before the decision. Nothing about the words changed."
     ]},
     {h:"Mark the pauses", body:[
       {h:"Your turn 1"},
@@ -829,7 +829,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 1", body:[
       {ex:"Last year | our clinic missed four hundred appointments. || Four hundred people | waited weeks for a visit, | and then didn’t come. || We asked them why. | The most common answer was simple. || They forgot. || Today I want to show you | the reminder system | that cut missed appointments by half.", label:"Model answer to Your turn 1"},
-      "The emphatic pause in the model is before “They forgot.” The setup (“The most common answer was simple”) makes listeners wait, and the pause makes the answer hit harder. A pause after “by half” would also work, to let the result land before you continue."
+      "The emphatic pause in the model is before “They forgot.” The setup (“The most common answer was simple”) makes listeners wait, and the pause makes the answer stronger. A pause after “by half” would also work, to give listeners time to take in the result before you continue."
     ]},
     {h:"Fillers: what they are", body:[
       "A [[filled-pause|filler]] is a sound or word that fills a pause: “um”, “uh”, “er”, and words like “like”, “you know”, “so”, “basically”. *Exploring Public Speaking* calls them vocalized pauses: we fill the gap with sound so it doesn’t look as if we have stopped.",
@@ -910,7 +910,7 @@ ICA.addUnit({
       {t:"Record again and compare the two takes", why:"At the end, compare the two takes to see whether anything has changed."}]},
     {id:"a1u3-l7-x7", after:1, type:"mcq", q:"In “We tested it with forty users. | And thirty-eight of them | preferred it. || So we’re going ahead.”, what does the long pause (||) do?", options:[
       {t:"It shows the speaker forgot the next line and needed time to remember it", why:"The speaker planned this pause, so that people have time to think about the result."},
-      {t:"It lets the key result land before the decision", ok:true, why:"A pause like this is called emphatic. Listeners take in the result before they hear what it means."},
+      {t:"It lets listeners take in the key result before the decision", ok:true, why:"A pause like this is called emphatic. Listeners take in the result before they hear what it means."},
       {t:"It is a filler", why:"A filler is a sound like “um,” and this pause is silent."},
       {t:"It has no effect on listeners", why:"Pauses change what listeners notice and remember."}]}
    ],
@@ -965,7 +965,7 @@ ICA.addUnit({
       "The pattern: stress the word that is **new** or that **contrasts** with what the other person said. Words both people already know (“the meeting”, “a table”, “the report”) stay light.",
       "A correction with “not” works the same way: in “at seven, not eight”, the two contrasting words (“seven”, “eight”) carry the stress, and “not” stays light. Stress “not” itself only when yes or no is the whole point: “Please do **not** open this door.”"
     ]},
-    {h:"When everything is stressed, nothing is", body:[
+    {h:"When everything is stressed, nothing stands out", body:[
       "Some speakers, especially when nervous or trying to sound energetic, stress almost every word. Others stress the last word of every sentence, whatever it is. Both habits hide the real key words.",
       {ex:"Over-stressed: “We REALLY NEED EVERYONE to SEND their REPORTS by FRIDAY because the AUDIT STARTS on MONDAY.”\n\nBetter: “We need everyone to send their reports by **Friday**, | because the audit starts on **Monday**.”", label:"Example: too much emphasis"},
       "A useful guide: **one main stress per phrase**. In a talk, mark one key word in each phrase or sentence before you practice. *Communication in Practice* suggests a similar exercise: choose a few words in each sentence that you will “hammer” before you read a paragraph aloud."
@@ -1070,7 +1070,7 @@ ICA.addUnit({
       "*Communication in Practice* sums it up simply: monotony is lack of variation, so the solution is to increase the variation of your voice. The skill is choosing where."
     ]},
     {h:"When to turn each dial", body:[
-      {table:[["Dial","Lesson","Turn it up for…","Turn it down for…"],["Volume","4","A call to action, excitement","A secret, a sad moment, a close aside"],["Pitch","5","Surprise, questions, energy","A serious point, a firm finish"],["Pace","6","A familiar story, light parts","Key facts, numbers, the main point"],["Pause","7","Before a key point","A light, familiar part that should keep moving"],["Emphasis","8","New and contrasting words","Known and grammar words"]]}
+      {table:[["Dial","Lesson","Turn it up for…","Turn it down for…"],["Volume","4","A call to action, excitement","A secret, a sad moment, a private side comment"],["Pitch","5","Surprise, questions, energy","A serious point, a firm finish"],["Pace","6","A familiar story, light parts","Key facts, numbers, the main point"],["Pause","7","Before a key point","A light, familiar part that should keep moving"],["Emphasis","8","New and contrasting words","Known and grammar words"]]}
     ]},
     {h:"Variety follows the meaning", body:[
       {ex:"Ines tells her team about a hard week:\n\n(Normal pace, middle volume) “On Monday, the server went down.\n(Faster, lighter) We tried the usual fixes: restart, check the cables, call support.\n(Slower, lower) Nothing worked.\n(Pause) ||\n(Higher, warmer) Then Bao, who joined us three weeks ago, asked one question:\n(Slow, clear) ‘Has anyone checked the power supply?’\n(Pause, then a smile in the voice) || Nobody had.”", label:"Example: a story with variety"},
@@ -1246,7 +1246,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Take 1 (laptop on the table, kitchen): my voice sounded thin and far away, and I could hear the fridge and an echo. Take 2 (earbuds microphone) sounded closer and warmer, with no echo, and the fridge almost disappeared. With the phone right in front of my mouth, “budget” popped, so slightly to the side works better.", label:"Model notes on Your turn 2"},
-      "The closer microphone will probably win clearly. If you hear no difference, your room may already be quiet and soft, which is good news."
+      "The closer microphone will probably sound clearly better. If you hear no difference, your room may already be quiet and soft, which is good news."
     ]},
     {h:"Plan your setup", body:[
       {h:"Your turn 3"},

@@ -19,7 +19,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · What counts as deviance ===================== */
   {id:"e2u3-l1", title:"What counts as deviance", minutes:95,
-   hook:{q:"A man talks loudly on his phone. Is that deviant?", options:["Yes, always: it is rude","No, never: it breaks no law","It depends on where he is and who is around","Only if the police are called"], answer:2, reveal:"**It depends.** On a busy street, nobody notices. In a library or at a funeral, people stare. Sociologists say that [[deviance]] is not a quality of the act itself. It depends on the norms of the place, the time and the people watching. This lesson shows how to tell deviance from crime, and how groups keep people in line."},
+   hook:{q:"A man talks loudly on his phone. Is that deviant?", options:["Yes, always: it is rude","No, never: it breaks no law","It depends on where he is and who is around","Only if the police are called"], answer:2, reveal:"**It depends.** On a busy street, nobody notices. In a library or at a funeral, people stare. Sociologists say that [[deviance]] is not a quality of the act itself. It depends on the norms of the place, the time and the people watching. This lesson shows how to tell deviance from crime, and how groups get people to follow their rules."},
    goals:[
      "Explain why the same act can be deviant in one setting and normal in another",
      "Tell deviance from crime",
@@ -33,7 +33,7 @@ ICA.addUnit({
       "**[[deviance|Deviance]]** is breaking a norm. It can be small, like wearing pajamas to a job interview. It can be serious, like stealing from a neighbor. The textbook uses William Graham Sumner’s three kinds of norm (1906) to show this range.",
       "Deviance is **relative**. The same act can be normal in one setting and deviant in another. Three things change the reaction:",
       {list:[
-        "**The place.** Eating with your hands is polite in many homes in South Asia and East Africa. In a formal restaurant in Paris, it would draw looks.",
+        "**The place.** Eating with your hands is polite in many homes in South Asia and East Africa. In a formal restaurant in Paris, people would stare.",
         "**The time.** Tattoos were once a mark of outsiders in many countries. Today many teachers and doctors have them.",
         "**The audience.** Swearing among close friends may be fine. The same words in a job interview are not."
       ]},
@@ -90,7 +90,7 @@ ICA.addUnit({
         "**Phones at the dinner table** were unknown thirty years ago. Families now argue about new norms for them.",
         "**Men caring for babies** in public was unusual in many societies a few generations ago. It is now common in many places."
       ]},
-      "Who moves the line? Sometimes laws change first and habits follow. Sometimes habits change first and laws follow later. The sociologist Howard Becker (1963) used the term **moral entrepreneurs** for people and groups who campaign to create a new rule, such as a health campaign against smoking.",
+      "Who changes what counts as deviant? Sometimes laws change first and habits follow. Sometimes habits change first and laws follow later. The sociologist Howard Becker (1963) used the term **moral entrepreneurs** for people and groups who campaign to create a new rule, such as a health campaign against smoking.",
       {h:"Your turn 3"},
       "Write 3 to 5 sentences in your notes app about one norm that has changed in your society. If you can’t think of one, use smoking indoors. A model answer follows in the next part.",
       {list:[
@@ -112,7 +112,7 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"e2u3-l1-x7", after:0, type:"mcq", q:"In one country, a man wearing a sarong to an office is unremarkable; in another, the same outfit draws stares and a word from a manager. What does this best show?", options:[
+    {id:"e2u3-l1-x7", after:0, type:"mcq", q:"In one country, a man wearing a sarong to an office is unremarkable; in another, the same outfit draws stares and a comment from a manager. What does this best show?", options:[
       {t:"Deviance depends on the norms of a society and setting.", ok:true, why:"The man wears the same outfit in both countries, but the norms and the people watching are different, so the reaction is different too. Deviance doesn’t lie in the act itself. That is what sociologists mean when they say deviance is relative."},
       {t:"Wearing a sarong to an office is a crime in the second country.", why:"The story doesn’t say that he broke a law. A stare and a word from a manager are sanctions for breaking an informal workplace norm, and deviance is much wider than crime."},
       {t:"People in the second country are less tolerant by nature.", why:"Sociology looks for social explanations. People react this way because they learned norms about office dress, not because of their nature."},
@@ -222,7 +222,7 @@ ICA.addUnit({
         "**Involvement**: being busy with ordinary activities, such as sport or work.",
         "**Belief**: thinking the rules are right."
       ]},
-      "The textbook files control theory under symbolic interactionism. Other books put it elsewhere. Focus on its question: what holds people back?",
+      "The textbook puts control theory under symbolic interactionism. Other books put it elsewhere. Focus on its question: what holds people back?",
       {h:"Your turn 3"},
       "Apply all three lenses to one case. In your notes app, write 3 to 5 sentences. A model answer follows.",
       {ex:"Imagine a city where graffiti appears on trains. Most of it is done by young people from two low-income districts. Fines for graffiti are high. Fines for companies that break safety rules on the same trains are low.", label:"Your turn 3: the case"},
@@ -258,7 +258,7 @@ ICA.addUnit({
       {t:"Merton’s ritualism", why:"Ritualism is a response to strain, where someone gives up the goal but still follows the rules. It doesn’t tell us anything about districts."},
       {t:"The power elite", why:"Mills’s idea of the power elite is about who shapes the rules at the top of society, not about crime in one district."}
     ]},
-    {id:"e2u3-l6-x3", after:4, type:"mcq", q:"Compare two cases: a store worker steals 500 dollars from the till and goes to prison. A company underpays its workers by 500,000 dollars in total and pays a fine. Which lens asks most directly why the two cases are treated so differently?", options:[
+    {id:"e2u3-l6-x3", after:4, type:"mcq", q:"Compare two cases: a store worker steals 500 dollars from the cash register and goes to prison. A company underpays its workers by 500,000 dollars in total and pays a fine. Which lens asks most directly why the two cases are treated so differently?", options:[
       {t:"Conflict theory", ok:true, why:"Conflict theorists ask whose acts become crimes and whose crimes are punished hardest. Sutherland raised the same question about white-collar crime."},
       {t:"Control theory", why:"Control theory asks why people follow rules. It doesn’t focus on unequal punishment."},
       {t:"Strain theory", why:"Strain theory explains why people might break rules to reach a goal. It doesn’t ask why punishments differ."},
@@ -301,9 +301,9 @@ ICA.addUnit({
         "**[[primary-deviance|Primary deviance]]**: a rule-breaking act that doesn’t change how the person sees themselves or how others treat them. Ana’s theft is primary deviance.",
         "**[[secondary-deviance|Secondary deviance]]**: deviance that follows when a label sticks and the person begins to see themselves through it. “I’m the thief anyway, so why not?”"
       ]},
-      {fig:'<svg viewBox="0 0 340 406"><defs><marker id="e2u3-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="8" y="8" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="30" text-anchor="middle">1 Primary deviance</text><text class="s" x="116" y="49" text-anchor="middle">one act, self-image unchanged</text><path class="d-ink" d="M116 62 L116 84" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-gold" x="8" y="86" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="108" text-anchor="middle">2 Others react</text><text class="s" x="116" y="127" text-anchor="middle">a label: “troublemaker”</text><path class="d-ink" d="M116 140 L116 162" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-rose" x="8" y="164" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="186" text-anchor="middle">3 Stigma</text><text class="s" x="116" y="205" text-anchor="middle">fewer chances, new company</text><path class="d-ink" d="M116 218 L116 240" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-lup" x="8" y="242" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="264" text-anchor="middle">4 Self-concept shifts</text><text class="s" x="116" y="283" text-anchor="middle">“maybe that is who I am”</text><path class="d-ink" d="M116 296 L116 318" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-rose" x="8" y="320" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="342" text-anchor="middle">5 Secondary deviance</text><text class="s" x="116" y="361" text-anchor="middle">acts that fit the label</text><path class="d-ink" d="M226 346 L252 346 L252 112 L228 112" fill="none" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#e2u3-l1-a)"/><text class="s" x="260" y="214">the</text><text class="s" x="260" y="230">label is</text><text class="s" x="260" y="246">confirmed</text><text class="s" x="170" y="396" text-anchor="middle">the loop can be broken at any step</text></svg>', alt:"Five boxes stacked top to bottom. Primary deviance leads others to react with a label. The label brings stigma and fewer opportunities. The person’s self-concept shifts, and secondary deviance follows. A dashed arrow runs from secondary deviance back up to the label, which it seems to confirm.", cap:"Labeling theory: a reaction to one act can start a loop that produces more of the behavior it condemns."},
+      {fig:'<svg viewBox="0 0 340 406"><defs><marker id="e2u3-l1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="d-inkf" d="M0 0L10 5L0 10z"/></marker></defs><rect class="d-sage" x="8" y="8" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="30" text-anchor="middle">1 Primary deviance</text><text class="s" x="116" y="49" text-anchor="middle">one act, self-image unchanged</text><path class="d-ink" d="M116 62 L116 84" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-gold" x="8" y="86" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="108" text-anchor="middle">2 Others react</text><text class="s" x="116" y="127" text-anchor="middle">a label: “troublemaker”</text><path class="d-ink" d="M116 140 L116 162" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-rose" x="8" y="164" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="186" text-anchor="middle">3 Stigma</text><text class="s" x="116" y="205" text-anchor="middle">fewer chances, new friends</text><path class="d-ink" d="M116 218 L116 240" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-lup" x="8" y="242" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="264" text-anchor="middle">4 Self-concept shifts</text><text class="s" x="116" y="283" text-anchor="middle">“maybe that is who I am”</text><path class="d-ink" d="M116 296 L116 318" stroke-width="2" marker-end="url(#e2u3-l1-a)"/><rect class="d-rose" x="8" y="320" width="216" height="52" rx="10" stroke-width="2"/><text x="116" y="342" text-anchor="middle">5 Secondary deviance</text><text class="s" x="116" y="361" text-anchor="middle">acts that fit the label</text><path class="d-ink" d="M226 346 L252 346 L252 112 L228 112" fill="none" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#e2u3-l1-a)"/><text class="s" x="260" y="214">the</text><text class="s" x="260" y="230">label is</text><text class="s" x="260" y="246">confirmed</text><text class="s" x="170" y="396" text-anchor="middle">the loop can be broken at any step</text></svg>', alt:"Five boxes stacked top to bottom. Primary deviance leads others to react with a label. The label brings stigma and fewer opportunities. The person’s self-concept shifts, and secondary deviance follows. A dashed arrow runs from secondary deviance back up to the label, which it seems to confirm.", cap:"Labeling theory: a reaction to one act can start a loop that produces more of the behavior it condemns."},
       {h:"Your turn 1"},
-      "Imagine Chen, a teenager, and read his story. In your notes app, write the step numbers that show (a) primary deviance, (b) the label, (c) closed doors and new company, and (d) secondary deviance. The answers are at the start of the next part.",
+      "Imagine Chen, a teenager, and read his story. In your notes app, write the step numbers that show (a) primary deviance, (b) the label, (c) lost chances and new friends, and (d) secondary deviance. The answers are at the start of the next part.",
       {ol:[
         "At 15, Chen sprays a tag on a wall once.",
         "He still sees himself as an ordinary student.",
@@ -314,7 +314,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"Stigma and master status", body:[
-      "**Answer to Your turn 1.** (a) Steps 1 and 2: one act, self-image unchanged. (b) Step 3. (c) Steps 4 and 5: some doors close and new company opens. (d) Step 6: he accepts the label, and more deviance follows.",
+      "**Answer to Your turn 1.** (a) Steps 1 and 2: one act, self-image unchanged. (b) Step 3. (c) Steps 4 and 5: he loses some chances and makes new friends. (d) Step 6: he accepts the label, and more deviance follows.",
       "Erving Goffman (1963) called a mark of disgrace a **[[stigma]]**. A stigma spoils a person’s identity in others’ eyes. A criminal record is a strong stigma. So is a label such as “addict”.",
       "A stigma can become a **[[master-status|master status]]**, a term from Unit 2. That is a status that overshadows all the others. Someone may be a parent, a skilled welder and a good neighbor. Once they are known as an “ex-prisoner”, many people see only that.",
       {ex:"Imagine Marta, who left prison two years ago. She has applied for 40 jobs. Each form asks: “Do you have a criminal record?” She answers honestly and gets no interviews.\n\nHer record has become a master status. Employers see “ex-prisoner” before “experienced cook”. Labeling theorists worry that this makes it harder to live without crime.", label:"Example: a record as master status"},
@@ -348,7 +348,7 @@ ICA.addUnit({
       ]}
     ]},
     {h:"What labeling theory can and can’t explain", body:[
-      "**Answer to Your turn 3 (a model; yours will differ).** A risk score gives a person a public label, such as “high risk”. Judges, police or employers may then treat that person with more suspicion, which can close doors, as labeling theory predicts. If the score was built from records shaped by where police patrolled, it may carry old patterns into new decisions. On the other side, supporters say a clear score can be more consistent than one judge’s opinion.",
+      "**Answer to Your turn 3 (a model; yours will differ).** A risk score gives a person a public label, such as “high risk”. Judges, police or employers may then treat that person with more suspicion, which can take away chances, as labeling theory predicts. If the score was built from records shaped by where police patrolled, it may carry old patterns into new decisions. On the other side, supporters say a clear score can be more consistent than one judge’s opinion.",
       "Labeling theory has support. A large review of studies (Petrosino and colleagues, 2010) found that sending young people formally through the justice system, instead of releasing them or diverting them to a program, didn’t reduce later offending. On most measures, it seemed to increase it.",
       "It also has limits:",
       {list:[
@@ -356,14 +356,14 @@ ICA.addUnit({
         "Some people who are labeled stop breaking rules. A label doesn’t decide everything.",
         "Some acts cause serious harm whatever the reaction. Victims’ experience is real; it is more than a label."
       ]},
-      {key:"Labeling theory: a public label can close doors and change self-image, which can lead to more of the behavior it condemns. It explains what happens after the first act, not why the first act happened."}
+      {key:"Labeling theory: a public label can take away chances and change self-image, which can lead to more of the behavior it condemns. It explains what happens after the first act, not why the first act happened."}
     ]}
    ],
    try:[
     {id:"e2u3-l1-x4", after:1, type:"order", q:"Put the labeling process in order, from the first act to secondary deviance.", items:[
       {t:"A young person breaks a rule once (primary deviance).", why:"The process starts with one act, which hasn’t yet changed how the person sees themselves."},
       {t:"Others react and apply a label such as “troublemaker”.", why:"Labeling theory says that the turning point is how others react, not the act itself."},
-      {t:"The label brings stigma: some doors close and some people keep their distance.", why:"Once someone has the label, stigma follows. It changes which opportunities they get and who spends time with them."},
+      {t:"The label brings stigma: some chances are lost and some people keep their distance.", why:"Once someone has the label, stigma follows. It changes which opportunities they get and who spends time with them."},
       {t:"The person begins to accept the label as part of who they are.", why:"The person’s self-concept shifts in response to how others treat them."},
       {t:"Further rule-breaking follows that fits the new identity (secondary deviance).", why:"Secondary deviance comes last because it follows from the identity the person has adopted. It then seems to confirm the original label."}
     ]},
@@ -387,7 +387,7 @@ ICA.addUnit({
       {t:"The patrols failed, because crime went up.", why:"Recorded crime may rise just because police find more offenses. That doesn’t show that real crime rose."},
       {t:"Records are useless, so nothing can be learned.", why:"This goes too far. Records are useful when you check them against other sources, such as victim surveys."}
     ]},
-    {id:"e2u3-l1-x8", after:4, type:"explain", q:"A 14-year-old is caught shoplifting once. Using labeling theory, explain how this could lead to more deviance, and why the reaction may matter more than the first act.", size:"3–4 sentences", model:"Labeling theory, from Edwin Lemert, separates primary from secondary deviance. The first theft may be primary deviance: the teenager still sees themselves as an ordinary student. Then the school, police or neighbors may label them a ‘thief’. Others may treat them with suspicion and close doors, and the teenager may start to see themselves that way. That is secondary deviance. The label can become a master status that overshadows everything else. So the reaction can start a loop that produces more of the behavior it condemns.", points:["Describes the first act as primary deviance that leaves self-image unchanged", "Explains how a label changes how others treat the person", "Explains how the label can change the person’s self-image (secondary deviance)", "Mentions master status or the loop that produces more deviance"]}
+    {id:"e2u3-l1-x8", after:4, type:"explain", q:"A 14-year-old is caught shoplifting once. Using labeling theory, explain how this could lead to more deviance, and why the reaction may matter more than the first act.", size:"3–4 sentences", model:"Labeling theory, from Edwin Lemert, separates primary from secondary deviance. The first theft may be primary deviance: the teenager still sees themselves as an ordinary student. Then the school, police or neighbors may label them a ‘thief’. Others may treat them with suspicion and give them fewer chances, and the teenager may start to see themselves that way. That is secondary deviance. The label can become a master status that overshadows everything else. So the reaction can start a loop that produces more of the behavior it condemns.", points:["Describes the first act as primary deviance that leaves self-image unchanged", "Explains how a label changes how others treat the person", "Explains how the label can change the person’s self-image (secondary deviance)", "Mentions master status or the loop that produces more deviance"]}
    ],
    apply:{intro:"Look at how labels work around you. Describe patterns, not individual people, and keep personal notes private.", tasks:[
      {t:"Notice labels in the news", how:["Read three news stories about crime or courts.","Write down every label used for the people involved: “thug”, “offender”, “mother of two”, “ex-convict” and so on.","For each label, ask: does it put the act first or the person first?"], write:"The labels you found, where, and whether each puts the person or the act first…"},
@@ -557,7 +557,7 @@ ICA.addUnit({
       "**[[wealth|Wealth]]** is the value of everything you own, minus everything you owe, at one moment. It is also called **net worth**. Think of the water already in the bath.",
       {ex:"Amara’s household owns:\napartment 180,000 · savings 8,000 · car 12,000\nAssets: 180,000 + 8,000 + 12,000 = 200,000\n\nIt owes:\nmortgage 150,000 · student loan 20,000\nDebts: 150,000 + 20,000 = 170,000\n\nWealth = assets − debts = 200,000 − 170,000 = 30,000\n\nAmara’s salary of 40,000 a year is income. It is not part of the calculation.", label:"Example: net worth", mono:true},
       "Wealth can be **negative**: someone who owes more than they own has negative net worth. Many young people with student loans start adult life this way.",
-      "Wealth divides people more deeply than income. It cushions shocks, it can earn more income, and it can be inherited. An OECD study (2018) looked at a range of rich countries. On average, the richest 10% of households held **52%** of all household wealth. The least wealthy 60% held a little over 12%. Wealth was about twice as concentrated as income.",
+      "Wealth divides people more deeply than income. It protects people from sudden problems, it can earn more income, and it can be inherited. An OECD study (2018) looked at a range of rich countries. On average, the richest 10% of households held **52%** of all household wealth. The least wealthy 60% held a little over 12%. Wealth was about twice as concentrated as income.",
       {h:"Your turn 1"},
       "Work out the wealth of two imaginary people in your notes app. The answers are at the start of the next part.",
       {ol:[
@@ -1325,7 +1325,7 @@ ICA.addUnit({
       {t:"Race, class and gender combine to shape a Black working-class woman’s experience at work.", b:1, why:"Intersection theory focuses on overlapping systems of power. As the lesson said, of these three lenses it is closest to conflict theory, even though the textbook gives it its own heading."},
       {t:"Racial symbols, more than race itself, shape how people treat each other.", b:2, why:"Interactionists focus on symbols and what they mean to people."}
     ]},
-    {id:"e2u3-l4-x7", after:6, type:"explain", q:"A friend says, ‘If race isn’t biological, it can’t really matter.’ Explain why sociologists say race is socially constructed and also has real effects.", size:"3–4 sentences", model:"Sociologists call race a social construction because societies create the categories, usually from visible features, and give them meaning. The categories aren’t biological boxes. Any two people share about 99.9% of their DNA. There is more variation within groups than between them. The categories also differ between countries and change over time. But constructed doesn’t mean unreal. People and institutions act on these categories. So race shapes real outcomes through prejudice, discrimination and systemic racism. These can produce unequal effects even when no one intends harm.", points:["Explains that societies create racial categories and give them meaning", "Gives evidence that the categories aren’t biological, such as shared DNA or differences between countries", "Explains that people and institutions act on the categories", "Names a real effect, such as discrimination or systemic racism"]}
+    {id:"e2u3-l4-x7", after:6, type:"explain", q:"A friend says, ‘If race isn’t biological, it can’t really matter.’ Explain why sociologists say race is socially constructed and also has real effects.", size:"3–4 sentences", model:"Sociologists call race a social construction because societies create the categories, usually from visible features, and give them meaning. The categories aren’t fixed biological groups. Any two people share about 99.9% of their DNA. There is more variation within groups than between them. The categories also differ between countries and change over time. But constructed doesn’t mean unreal. People and institutions act on these categories. So race shapes real outcomes through prejudice, discrimination and systemic racism. These can produce unequal effects even when no one intends harm.", points:["Explains that societies create racial categories and give them meaning", "Gives evidence that the categories aren’t biological, such as shared DNA or differences between countries", "Explains that people and institutions act on the categories", "Names a real effect, such as discrimination or systemic racism"]}
    ],
    apply:{intro:"Look at how groups are shown and treated around you. Describe patterns, not individual people. Some notes are private.", tasks:[
      {t:"Who appears, in which roles?", how:["Choose one hour of television, a set of 20 ads, or a news website’s front page.","For each person shown in a main role, note the role (expert, criminal, victim, hero, background). Note their ethnic or racial presentation only where the content clearly signals it.","Count the patterns. Are some groups mostly in certain roles?","Remember the limits. You are studying how people are shown, not guessing anyone’s real identity."], write:"The source, a simple tally of roles by group, and the patterns you noticed…"},
@@ -1612,7 +1612,7 @@ ICA.addUnit({
   checkpoint:["e2u3-q02","e2u3-q05","e2u3-q08","e2u3-q11","e2u3-q14","e2u3-q17","e2u3-q21","e2u3-q24","e2u3-q30","e2u3-q33","e2u3-q38","e2u3-q42"],
   cpBank:[
    {id:"e2u3-cp01", lesson:"e2u3-l1", level:1, q:"Which of these would be **deviant but not a crime** in most countries?", options:[
-     {t:"Taking money from the till at work", why:"Taking money from the till is theft. It breaks a formal law that the state can punish, so it’s a crime as well as deviant."},
+     {t:"Taking money from the cash register at work", why:"Taking money from the cash register is theft. It breaks a formal law that the state can punish, so it’s a crime as well as deviant."},
      {t:"Driving to work without a license", why:"Driving without a license breaks a law and can be punished by the state, so it is a crime."},
      {t:"Wearing pajamas to a job interview", ok:true, why:"Pajamas at an interview break a strong informal norm and would draw stares, but no law forbids them. Deviance is wider than crime."},
      {t:"Selling fake concert tickets online", why:"Selling fake tickets is fraud. It breaks a formal law that the state can punish, so it’s a crime."}]},
@@ -1692,7 +1692,7 @@ ICA.addUnit({
       ]},
       "Crime is a subset of deviance. Some crimes are barely seen as deviant (minor traffic offenses in some places); much deviance is not criminal.",
       "Deviance is studied with three classic lenses (see {{theories-of-deviance}}): what deviance does for society, who gets to define it, and how people learn it and get labeled. Societies respond through {{social-control}}: sanctions, formal and informal.",
-      "Why it matters: debates about what should be banned, tolerated or encouraged are debates about where to draw the line of deviance. Knowing that lines are social helps you ask who drew them and why.",
+      "Why it matters: debates about what should be banned, tolerated or encouraged are debates about what should count as deviant. Knowing that these limits are social helps you ask who set them and why.",
       "Definitions shift over time in both directions. Over the 20th and 21st centuries many countries decriminalized acts once treated as crimes, such as same-sex relationships, while creating new offenses or stronger norms against behavior that was once widely tolerated, such as drunk driving or online harassment. Each shift came from changes in values, evidence, campaigning and law."
      ],
      pro:[
@@ -1806,7 +1806,7 @@ ICA.addUnit({
       "Formal social control is carried out by institutions with written rules: schools, employers, sports bodies, professional associations and the state. For crime, most countries have three linked parts: **policing**, **courts** and **corrections** (prisons, probation and community sentences), though their organization differs. The textbook describes the US system, where there is no single national police force and federal and state courts run in parallel.",
       "Informal and formal control work together. A workplace’s formal anti-harassment policy matters, but so do whether colleagues laugh at or challenge a sexist joke.",
       "The goal of social control is **social order**: predictable patterns that let people coordinate their lives. Sociologists also ask whose order is being kept, and whether controls are applied equally.",
-      "Social control now operates online as well. Platform rules, content removal and account bans are formal sanctions written in terms of service; likes, ratings, public criticism and “pile-ons” are informal ones. The same four-box framework still applies, though online sanctions can reach far more people and last longer than a frown in a street."
+      "Social control now operates online as well. Platform rules, content removal and account bans are formal sanctions written in terms of service; likes, ratings, public criticism and “pile-ons” are informal ones. The same four-box framework still applies, though online sanctions can reach far more people and last longer than a frown in the street."
      ],
      pro:[
       "Michel Foucault’s *Discipline and Punish* (1975) argued that modern societies shifted from public, bodily punishment toward **surveillance** and self-discipline, using the image of the panopticon, a prison where inmates can always be watched and so learn to watch themselves. Researchers apply the idea to workplaces, schools and digital platforms.",
@@ -1954,7 +1954,7 @@ ICA.addUnit({
       "Intergenerational mobility is often measured by the **intergenerational earnings elasticity** (how much of a parent’s income advantage, in percentage terms, carries to the child) or by **rank–rank** correlations and transition matrices (the chance that a child born in the bottom fifth reaches the top fifth). Each measure has strengths and data demands; long-run administrative data have transformed the field.",
       "Educational mobility has risen in many countries as schooling expanded, yet the **value** of credentials can fall as they become common (credential inflation), so occupational and income mobility may not follow.",
       "Mobility differs by gender, race, migration status and region; national averages can hide very different chances within a country.",
-      {warn:"Be careful with “rags to riches” examples in media: they are newsworthy because they are rare."},
+      {warn:"Be careful with media stories of people who went from very poor to very rich: they are newsworthy because they are rare."},
       "Policies studied for their effects on mobility include early childhood education, school funding and admissions rules, access to higher education, housing and neighborhood policies, and taxes on inheritance. Findings differ between countries and are debated, partly because effects take a generation to appear.",
       "Fear of downward mobility, for oneself or one’s children, is also studied as a driver of political attitudes and of intensive investment in children’s education.",
       "Mobility studies of women were long neglected because early research classified families by the father’s occupation only."
@@ -1979,7 +1979,7 @@ ICA.addUnit({
       "Different measures can tell different stories, so good reports say exactly which one they used."
      ],
      builder:[
-      "The **Lorenz curve** plots the cumulative share of income held by the poorest x% of people. With perfect equality it is a straight diagonal line; the more it sags below the line, the more unequal the society. The Gini coefficient is the area between the line of equality and the curve, divided by the whole area under the line of equality.",
+      "The **Lorenz curve** plots the cumulative share of income held by the poorest x% of people. With perfect equality it is a straight diagonal line; the more it bends below the line, the more unequal the society. The Gini coefficient is the area between the line of equality and the curve, divided by the whole area under the line of equality.",
       "An OECD study (2018) found that across the OECD countries it covered, the wealthiest 10% of households held on average **52%** of total household wealth, while the least wealthy 60% held a little over 12%, and wealth concentration was about **twice** the level of income inequality.",
       {table:[
         ["Poverty measure","Line","Example"],
@@ -2067,7 +2067,7 @@ ICA.addUnit({
      pro:[
       "The textbook also uses a **symbolic interactionist** lens on global inequality through Leslie Chang’s *Factory Girls* (2008), which follows young migrant women working in factories in Dongguan, China, showing how people experience global production in daily life.",
       "Later work moved beyond the three classics: the **developmental state** literature studied how governments in East Asia directed industrialization; **institutional** approaches stress property rights, governance and state capacity; **global value chain** research traces where value is captured along a product’s journey; and **post-development** critics question whether “development” as defined by rich countries is the right goal at all.",
-      "Each theory has a policy echo: modernization fed aid and investment programs; dependency ideas (and Prebisch’s structuralism before them) fed import-substituting industrialization in Latin America in the mid-20th century, with mixed results; world-systems and value-chain thinking inform debates on trade rules, debt and corporate responsibility.",
+      "Each theory has influenced policy: modernization shaped aid and investment programs; dependency ideas (and Prebisch’s structuralism before them) encouraged import-substituting industrialization in Latin America in the mid-20th century, with mixed results; world-systems and value-chain thinking inform debates on trade rules, debt and corporate responsibility.",
       {tip:"For any country, test each theory against its actual history: colonial past, trade structure, state policies and position in production chains."},
       "Empirical tests of all three theories are hard because countries differ in so many ways at once. Researchers use comparative historical case studies, cross-national statistics and trade data, and increasingly firm-level supply-chain data. Most now accept that internal factors (institutions, policies, conflict) and external ones (colonial legacies, trade, finance) both matter."
      ]
@@ -2354,7 +2354,7 @@ ICA.addUnit({
       "*How to Observe Morals and Manners* is an early book on social research method. It warns travelers against generalizing from a few individuals and tells them to study institutions and records (religion, domestic life, ideas of liberty, progress) as evidence of a society’s morals.",
       "The textbook highlights her systematic international comparisons of social institutions and her analysis of economics, class, religion, suicide, government and women’s rights. She was an abolitionist and a campaigner for women’s education and rights.",
       "Sociologists today cite her as an early practitioner of comparative, institution-focused research and of what we would now call the gap between stated values and real practice.",
-      "In *Society in America* she tested the country against its own founding principles. She noted that a nation which declared all people equal held millions in slavery and denied women political rights, and she criticized conditions for workers. Her method of judging a society by its own stated ideals remains a standard move in sociology."
+      "In *Society in America* she tested the country against its own founding principles. She noted that a nation which declared all people equal held millions in slavery and denied women political rights, and she criticized conditions for workers. Her method of judging a society by its own stated ideals is still common in sociology."
      ],
      pro:[
       "Martineau was widely read in her time as a journalist and popular writer, but, like many women intellectuals, she was largely left out of the discipline’s founding story. Feminist sociologists from the 1970s onward argued for including her among the founders, alongside Comte, Marx, Durkheim and Weber.",
@@ -2532,7 +2532,7 @@ ICA.addUnit({
    ]},
    /* ---- Labels and stigma (e2u3-l7) ---- */
    {id:"e2u3-q06", lesson:"e2u3-l7", level:2, q:"At 19, Ravi is convicted of a minor theft. Afterwards, employers turn him down and old friends avoid him. He starts spending time with others who steal, begins to think “I’m a criminal now”, and steals again. According to labeling theory, his later thefts are best described as:", options:[
-     {t:"Secondary deviance", ok:true, why:"The label stuck to Ravi, doors closed and his self-image changed. When deviance follows from a label that the person has accepted, it’s secondary deviance."},
+     {t:"Secondary deviance", ok:true, why:"The label stuck to Ravi, he lost chances and his self-image changed. When deviance follows from a label that the person has accepted, it’s secondary deviance."},
      {t:"Primary deviance", why:"Ravi’s first theft was primary deviance, because the label hadn’t yet changed how he saw himself."},
      {t:"Anomie", why:"Anomie means that a whole society lacks guiding norms. It isn’t one person’s response to a label."},
      {t:"Ritualism", why:"Ritualism is Merton’s term for giving up the goals but keeping the rules. Ravi is breaking rules."}

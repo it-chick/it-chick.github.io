@@ -529,7 +529,7 @@ ICA.addUnit({
               ]
             },
             {
-              warn: "Nearly isn’t exactly. Worked out exactly for the help desk, about 1.4% of means of 30 fall more than 1.96 SE below 4, and 3.4% more than 1.96 SE above it. A perfect bell would give 2.5% on each side. The more skewed or outlier-prone the population, the bigger the samples must be before their means look normal."
+              warn: "“Nearly” doesn’t mean “exactly”. Worked out exactly for the help desk, about 1.4% of means of 30 fall more than 1.96 SE below 4, and 3.4% more than 1.96 SE above it. A perfect bell would give 2.5% on each side. The more skewed or outlier-prone the population, the bigger the samples must be before their means look normal."
             }
           ]
         },
@@ -940,7 +940,7 @@ ICA.addUnit({
             {
               key: "A confidence interval = estimate ± (a multiplier) × (standard error). The multiplier sets the confidence level; the standard error carries the sample’s precision."
             },
-            "There is one catch. We used s, not σ, and with a small sample s itself is uncertain. The interval needs to be a little wider to make up for it."
+            "There is one problem. We used s, not σ, and with a small sample s itself is uncertain. The interval needs to be a little wider to make up for it."
           ]
         },
         {
@@ -1003,7 +1003,7 @@ ICA.addUnit({
               label: "Example",
               mono: true
             },
-            "Reading it: the batch’s true mean weight is plausibly anywhere from about 491.8 g to 499.2 g. Every value in that range is below 500 g. That hints that the batch is running light. (Lesson 7 turns that hint into a test.)",
+            "Reading it: the batch’s true mean weight is plausibly anywhere from about 491.8 g to 499.2 g. Every value in that range is below 500 g. That hints that the batch is too light on average. (Lesson 7 turns that hint into a test.)",
             {
               h: "Your turn 3"
             },
@@ -1334,7 +1334,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "The 99% interval *does* include 500 g. More confidence costs width. The only way to be both more confident and more precise is more data, or less noisy data.",
+            "The 99% interval *does* include 500 g. To be more confident, you have to accept a wider interval. The only way to be both more confident and more precise is more data, or less noisy data.",
             {
               tip: "Report the confidence level with the interval (“95% CI 491.8 to 499.2 g”). Without it, readers can’t tell how much the range is worth."
             },
@@ -2270,7 +2270,7 @@ ICA.addUnit({
               label: "Example (practice data)",
               mono: true
             },
-            "Why such a big difference? People differ from each other by more than 20 words per minute (38 to 60 before), but each person changed by only a few. Pairing removes the person-to-person differences and tests the changes directly: it is a one-sample t-test on the changes, with H₀ “the mean change is 0”. Ignoring the pairing buries a clear improvement in noise.",
+            "Why such a big difference? People differ from each other by more than 20 words per minute (38 to 60 before), but each person changed by only a few. Pairing removes the person-to-person differences and tests the changes directly: it is a one-sample t-test on the changes, with H₀ “the mean change is 0”. If you ignore the pairing, the noise hides a clear improvement.",
             {
               h: "Your turn 2"
             },
@@ -3018,7 +3018,7 @@ ICA.addUnit({
             {
               list: [
                 "**Slope (4.2):** in these data, each extra hour of practice per week goes with a score about 4.2 points higher, on average. It has units: points per hour. Measure practice in minutes and the slope becomes 0.07 points per minute, though nothing real has changed.",
-                "**Intercept (47.47):** the predicted score at 0 hours. Nobody in the data practiced less than 1 hour, so treat it as the line’s anchor point, not a finding about people who never practice.",
+                "**Intercept (47.47):** the predicted score at 0 hours. Nobody in the data practiced less than 1 hour, so treat it as the line’s starting point, not a finding about people who never practice.",
                 "**Prediction:** for 3.5 hours, ŷ = 47.47 + 4.2 × 3.5 = 62.2 points. Predictions inside the range of the data (here 1 to 6 hours) are the trustworthy kind. `=FORECAST(3.5,B1:B6,A1:A6)` gives the same number."
               ]
             },
@@ -3127,7 +3127,7 @@ ICA.addUnit({
             {
               key: "A slope describes how y changes *with* x in the data. Whether changing x would change y is a question about study design, not about the line."
             },
-            "These learners weren’t assigned their practice hours. Keener learners may practice more *and* learn faster in other ways: a [[confounder]]. To claim that practice causes higher scores, you would want [[random-assignment|random assignment]] or a careful design that rules out other explanations ({{correlation-causation}})."
+            "These learners weren’t assigned their practice hours. More motivated learners may practice more *and* learn faster in other ways: a [[confounder]]. To claim that practice causes higher scores, you would want [[random-assignment|random assignment]] or a careful design that rules out other explanations ({{correlation-causation}})."
           ]
         }
       ],
@@ -3229,7 +3229,7 @@ ICA.addUnit({
             {
               t: "“So making a learner practice one more hour will raise their score by 4.2 points.”",
               flag: true,
-              why: "This sentence reads the slope as a cause. Nobody assigned the practice hours, so keener learners may differ in other ways too."
+              why: "This sentence reads the slope as a cause. Nobody assigned the practice hours, so more motivated learners may differ in other ways too."
             },
             "\n",
             {
@@ -3380,7 +3380,7 @@ ICA.addUnit({
               label: "Answers",
               mono: true
             },
-            "Each test had only a 5% false-alarm rate, yet 47% of the “discoveries” were false. Wrong ideas were common and power was low, so false alarms made up a big share of the hits.",
+            "Each test had only a 5% false-alarm rate, yet 47% of the “discoveries” were false. Wrong ideas were common and power was low, so false alarms made up a big share of the significant results.",
             "A simulation shows how p-values behave. We ran 10,000 imaginary studies comparing two groups of 20 people with **no real difference**, and 10,000 with a real, medium difference: half an SD, called Cohen’s d = 0.5 (see [[effect-size|effect size]]).",
             {
               fig: "<svg viewBox=\"0 0 340 362\"><text x=\"8\" y=\"40\">No real effect</text><text class=\"s\" x=\"332\" y=\"40\" text-anchor=\"end\">5.1% below 0.05</text><rect class=\"d-rose\" x=\"20\" y=\"136.3\" width=\"15\" height=\"13.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"35\" y=\"136.6\" width=\"15\" height=\"13.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"50\" y=\"135.9\" width=\"15\" height=\"14.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"65\" y=\"136.3\" width=\"15\" height=\"13.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"80\" y=\"136.3\" width=\"15\" height=\"13.7\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"95\" y=\"136.6\" width=\"15\" height=\"13.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"110\" y=\"136.7\" width=\"15\" height=\"13.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"125\" y=\"135.9\" width=\"15\" height=\"14.1\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"140\" y=\"137.8\" width=\"15\" height=\"12.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"155\" y=\"137\" width=\"15\" height=\"13\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"170\" y=\"136.2\" width=\"15\" height=\"13.8\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"185\" y=\"136.8\" width=\"15\" height=\"13.2\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"200\" y=\"136.6\" width=\"15\" height=\"13.4\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"215\" y=\"137.4\" width=\"15\" height=\"12.6\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"230\" y=\"136.5\" width=\"15\" height=\"13.5\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"245\" y=\"137.1\" width=\"15\" height=\"12.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"260\" y=\"136.7\" width=\"15\" height=\"13.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"275\" y=\"137.1\" width=\"15\" height=\"12.9\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"290\" y=\"136.7\" width=\"15\" height=\"13.3\" stroke-width=\"1\"/><rect class=\"d-sage\" x=\"305\" y=\"136.8\" width=\"15\" height=\"13.2\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M20 150 L320 150\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M20 150 L20 154\" stroke-width=\"1\"/><text class=\"s\" x=\"20\" y=\"167\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M95 150 L95 154\" stroke-width=\"1\"/><text class=\"s\" x=\"95\" y=\"167\" text-anchor=\"middle\">0.2</text><path class=\"d-ink\" d=\"M170 150 L170 154\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"167\" text-anchor=\"middle\">0.5</text><path class=\"d-ink\" d=\"M245 150 L245 154\" stroke-width=\"1\"/><text class=\"s\" x=\"245\" y=\"167\" text-anchor=\"middle\">0.8</text><path class=\"d-ink\" d=\"M320 150 L320 154\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"167\" text-anchor=\"middle\">1</text><text x=\"8\" y=\"200\">Real effect, d = 0.5</text><text class=\"s\" x=\"332\" y=\"200\" text-anchor=\"end\">33.5% below 0.05</text><rect class=\"d-rose\" x=\"20\" y=\"220.6\" width=\"15\" height=\"89.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"35\" y=\"277\" width=\"15\" height=\"33\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"50\" y=\"287.3\" width=\"15\" height=\"22.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"65\" y=\"292.2\" width=\"15\" height=\"17.8\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"80\" y=\"296.4\" width=\"15\" height=\"13.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"95\" y=\"298.1\" width=\"15\" height=\"11.9\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"110\" y=\"300.4\" width=\"15\" height=\"9.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"125\" y=\"301.5\" width=\"15\" height=\"8.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"140\" y=\"302\" width=\"15\" height=\"8\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"155\" y=\"303.6\" width=\"15\" height=\"6.4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"170\" y=\"304.3\" width=\"15\" height=\"5.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"185\" y=\"304.3\" width=\"15\" height=\"5.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"200\" y=\"305.3\" width=\"15\" height=\"4.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"215\" y=\"305.4\" width=\"15\" height=\"4.6\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"230\" y=\"305.3\" width=\"15\" height=\"4.7\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"245\" y=\"305.5\" width=\"15\" height=\"4.5\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"260\" y=\"305.8\" width=\"15\" height=\"4.2\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"275\" y=\"306\" width=\"15\" height=\"4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"290\" y=\"306\" width=\"15\" height=\"4\" stroke-width=\"1\"/><rect class=\"d-lup\" x=\"305\" y=\"306.4\" width=\"15\" height=\"3.6\" stroke-width=\"1\"/><path class=\"d-ink\" d=\"M20 310 L320 310\" stroke-width=\"1.5\"/><path class=\"d-ink\" d=\"M20 310 L20 314\" stroke-width=\"1\"/><text class=\"s\" x=\"20\" y=\"327\" text-anchor=\"middle\">0</text><path class=\"d-ink\" d=\"M95 310 L95 314\" stroke-width=\"1\"/><text class=\"s\" x=\"95\" y=\"327\" text-anchor=\"middle\">0.2</text><path class=\"d-ink\" d=\"M170 310 L170 314\" stroke-width=\"1\"/><text class=\"s\" x=\"170\" y=\"327\" text-anchor=\"middle\">0.5</text><path class=\"d-ink\" d=\"M245 310 L245 314\" stroke-width=\"1\"/><text class=\"s\" x=\"245\" y=\"327\" text-anchor=\"middle\">0.8</text><path class=\"d-ink\" d=\"M320 310 L320 314\" stroke-width=\"1\"/><text class=\"s\" x=\"320\" y=\"327\" text-anchor=\"middle\">1</text><text class=\"s\" x=\"170\" y=\"352\" text-anchor=\"middle\">p-value (shaded: below 0.05)</text></svg>",
@@ -3484,7 +3484,7 @@ ICA.addUnit({
         {
           h: "Low power exaggerates",
           body: [
-            "Underpowered studies don’t only miss effects. When they *do* reach significance, they tend to overstate the effect. In a small, noisy study, only unusually large estimates cross the line.",
+            "Underpowered studies don’t only miss effects. When they *do* reach significance, they tend to overstate the effect. In a small, noisy study, only unusually large estimates are significant.",
             {
               ex: "True effect in every simulated study: d = 0.5\n\n20 per group: 33.5% significant;\n  average estimated difference among those:\n  0.83 SD\n64 per group: 80.3% significant;\n  average estimated difference among those:\n  0.56 SD",
               label: "Simulation (10,000 studies each)",
@@ -3695,7 +3695,7 @@ ICA.addUnit({
           "100%"
         ],
         answer: 2,
-        reveal: "**About 64%.** Each test has a 95% chance of (correctly) not being significant, so all 20 stay quiet with probability 0.95²⁰ ≈ 0.36, if the tests are independent. That leaves about a 64% chance of at least one false alarm. This lesson shows how to correct for running many tests."
+        reveal: "**About 64%.** Each test has a 95% chance of (correctly) not being significant, so the chance that none of the 20 is significant is 0.95²⁰ ≈ 0.36, if the tests are independent. That leaves about a 64% chance of at least one false alarm. This lesson shows how to correct for running many tests."
       },
       goals: [
         "Work out the chance of at least one false alarm across many tests",
@@ -3748,7 +3748,7 @@ ICA.addUnit({
                 ]
               ]
             },
-            "This probability, across a set of tests, is the [[family-wise-error-rate|family-wise error rate]] (FWER). Multiple testing creeps in without notice. A study may have many outcomes, many subgroups (“it worked for women over 50”) or many time points. Or someone tries many ways of analyzing the same data until one gives p < 0.05. That last habit is [[p-hacking]] ({{questionable-research-practices}}).",
+            "This probability, across a set of tests, is the [[family-wise-error-rate|family-wise error rate]] (FWER). It’s easy to run many tests without noticing. A study may have many outcomes, many subgroups (“it worked for women over 50”) or many time points. Or someone tries many ways of analyzing the same data until one gives p < 0.05. That last habit is [[p-hacking]] ({{questionable-research-practices}}).",
             {
               h: "Your turn 1"
             },
@@ -4501,7 +4501,7 @@ ICA.addUnit({
         pro: [
           "**Versions.** The classical (Lindeberg–Lévy) CLT covers independent, identically distributed values with finite variance; the Lindeberg and Lyapunov versions relax “identically distributed”; other versions handle weakly dependent sequences. All are limit statements: they say what happens as n → ∞, not how good the approximation is at a given n.",
           "**How fast?** The Berry–Esseen theorem bounds the error of the normal approximation by a constant times E|X − μ|³ ÷ (σ³√n): the error shrinks like 1/√n and is larger for skewed populations. For exponential data, the skewness of x̄ is 2 ÷ √n: 0.89 at n = 5 and still 0.37 at n = 30, which is why means of 30 still fall outside μ ± 1.96 SE unevenly: about 1.4% below and 3.4% above, worked out exactly, instead of 2.5% each. A t-interval, which also estimates σ from the same skewed data, is lopsided the other way: in simulation about 6.6% of 95% intervals from 30 exponential values lie wholly below μ and 0.7% wholly above.",
-          "**When it fails.** If the variance is infinite, as for the Cauchy distribution, the mean of n values has the same spread as a single value and never settles. Heavy-tailed real data (insurance claims, city sizes, file sizes) can need very large n before x̄ behaves.",
+          "**When it fails.** If the variance is infinite, as for the Cauchy distribution, the mean of n values has the same spread as a single value and never settles. Heavy-tailed real data (insurance claims, city sizes, file sizes) can need very large n before the distribution of x̄ is close to normal.",
           "**Finite populations.** When n is a sizeable share of a population of size N, multiply the standard error by √((N − n) ÷ (N − 1)) (the finite population correction, mentioned in OpenIntro Section 5.1).",
           "**Why t, not z.** The CLT concerns x̄ with known σ. Replacing σ by s adds extra variability that matters for small n; for normal data, (x̄ − μ) ÷ (s ÷ √n) follows a t distribution exactly, and for other data approximately ({{standard-error-ci}})."
         ]
@@ -4734,7 +4734,7 @@ ICA.addUnit({
         "inference",
         "spreadsheets"
       ],
-      summary: "Which t-test fits which design, how each is calculated, the software defaults that trip people up, and the conditions behind them.",
+      summary: "Which t-test fits which design, how each is calculated, the software defaults that often cause mistakes, and the conditions behind them.",
       levels: {
         starter: [
           "A [[t-test]] asks whether a mean, or a difference between means, is bigger than chance alone would easily produce. It divides the difference by its [[standard-error|standard error]] and compares the result, t, with a [[t-distribution|t distribution]].",
@@ -5082,7 +5082,7 @@ ICA.addUnit({
           "**Šidák and dependence.** Šidák’s threshold 1 − (1 − α)^(1/m) (0.00256 for 20 tests) is exact for independent tests and barely differs from Bonferroni’s 0.0025. R’s `p.adjust` documentation notes that Hochberg’s and Hommel’s methods are valid for independent or non-negatively associated tests, while Holm (like Bonferroni) is valid under arbitrary assumptions. Benjamini and Yekutieli (2001) proved that BH controls the FDR for independent tests and under a form of positive dependence (“positive regression dependency”); their BY variant works under any dependence, at a cost in power.",
           "**FDR versus FWER.** FWER control bounds the chance of *any* false alarm; FDR control bounds the expected *share* of false alarms among discoveries. With thousands of tests (genomics, A/B testing at scale) FWER control is so strict it finds almost nothing, so FDR is the norm.",
           "**What α doesn’t give you.** The share of significant results that are false depends on the prior share of true hypotheses and on power, as with screening tests ({{base-rates}}). Low power and long-shot hypotheses together can make most “discoveries” false.",
-          "**Forking paths.** Multiplicity also hides in analysis choices: which covariates, which outliers to drop, which subgroup, when to stop collecting data. Corrections can’t count tests nobody reports. Preregistration ([[preregistration]]), a named primary outcome and full reporting are the real remedies ({{questionable-research-practices}}).",
+          "**Forking paths (many possible choices).** Multiplicity also hides in analysis choices: which covariates, which outliers to drop, which subgroup, when to stop collecting data. Corrections can’t count tests nobody reports. Preregistration ([[preregistration]]), a named primary outcome and full reporting are the real remedies ({{questionable-research-practices}}).",
           "**Observed power** computed from a study’s own estimate is a one-to-one function of its p-value and adds no information; plan power from the smallest effect that would matter."
         ]
       },

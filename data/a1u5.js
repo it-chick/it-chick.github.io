@@ -223,7 +223,7 @@ ICA.addUnit({
         "Look at the speaker most of the time while you listen, with short breaks.",
         "When you speak, look away to think if you need to, then look back for the key point.",
         "If direct eye contact is hard for you, look at the area around the eyes or the face. Most listeners can’t tell the difference at a normal distance.",
-        "Put your phone face down. Eyes on a screen read as “I’m not listening”."
+        "Put your phone face down. Eyes on a screen tell people “I’m not listening”."
       ]},
       {ex:"Before: Mateo is telling his manager about a delay. He looks at the table the whole time, then glances up after his last word. His manager isn’t sure he has finished.\n\nAfter: Mateo looks at the table while he thinks of the first sentence. He looks up for “The order will be two days late,” looks away to remember the reason, and looks back for “I’ve already told the client.” His manager can see which parts matter and when he is done.", label:"Example: Mateo’s update"},
       {h:"Your turn 1"},
@@ -354,7 +354,7 @@ ICA.addUnit({
      reveal:"**No.** A 2019 review by Lisa Feldman Barrett and four colleagues reports a 2016 study by Carlos Crivelli and colleagues. In that study, people in the Trobriand Islands (Papua New Guinea) read this face as a sign that someone is about to attack. The review also found that people don’t move their faces in one fixed way for each feeling. Many people do read this face as fear, so it isn’t random. But faces depend on the person, the situation and the culture. This lesson shows what that means when you speak and listen."},
    goals:[
      "Describe what the face does in conversation besides showing feelings",
-     "Explain why a facial expression is not a reliable readout of a feeling",
+     "Explain why a facial expression doesn’t reliably show a feeling",
      "Use display rules to choose a face that fits the message and the setting",
      "Make your face and voice match when you welcome, thank or give bad news"
    ],
@@ -385,7 +385,7 @@ ICA.addUnit({
         "In a job interview, many people show less nervousness than they feel."
       ]},
       "For speakers, display rules mean: **choose a face that fits the message and the setting.** Smiling through bad news looks careless. A stony face during a welcome looks cold.",
-      "Your relaxed face also sends a message. Some people’s [[neutral-face|neutral face]] looks serious or tired to others, even when they feel fine. On a stage or a small video window, a neutral face can read as bored. A little more expression (a slight smile, raised eyebrows on key words) usually helps."
+      "Your relaxed face also sends a message. Some people’s [[neutral-face|neutral face]] looks serious or tired to others, even when they feel fine. On a stage or a small video window, a neutral face can look bored. A little more expression (a slight smile, raised eyebrows on key words) usually helps."
     ]},
     {h:"Choose a face that fits", body:[
       {h:"Your turn 1"},
@@ -605,7 +605,7 @@ ICA.addUnit({
     {id:"a1u5-l4-x4", after:4, type:"mcq", q:"Ama will give a talk to a group from many countries. Which advice from this lesson fits best?", options:[
       {t:"Use as many emblems as possible, because they are quick and save time for questions", why:"Emblems can mean different things to different people."},
       {t:"Avoid all gestures, to be safe", why:"Without gestures, Ama would lose the help that illustrators give her listeners."},
-      {t:"Use illustrators, say the words, point with an open hand", ok:true, why:"People from different countries understand illustrators more easily than emblems, and it’s safer to point with an open hand."},
+      {t:"Use illustrators, say the words too, point with an open hand", ok:true, why:"People from different countries understand illustrators more easily than emblems, and it’s safer to point with an open hand."},
       {t:"Use the ring “OK” sign to show agreement", why:"This sign means different things in different places, and in some of them it’s an insult."}]},
     {id:"a1u5-l4-x5", after:5, type:"sort", q:"Which habits help when gesturing to a group, and which cause problems?", buckets:["Helps","Causes problems"], items:[
       {t:"Starting with hands loosely at your sides", b:0, why:"When your hands start from a rest position, people can clearly see each gesture begin and end."},
@@ -702,7 +702,7 @@ ICA.addUnit({
       "Moving can help a talk, if it has a reason. [[purposeful-movement|Purposeful movement]] means you move to show the structure of what you say, then stand still to say it.",
       {list:[
         "**Move on transitions.** Take two or three steps to a new spot as you start a new point (“Second…”). The move tells the audience a new part is starting.",
-        "**Stand still for key sentences.** Your most important line lands better when your body is quiet.",
+        "**Stand still for key sentences.** Your most important line has more effect when your body is quiet.",
         "**Move toward the audience** for a personal story or for questions. Moving closer can feel more direct and friendly.",
         "**Don’t pace.** Walking back and forth without a reason pulls eyes to your feet and away from your words.",
         "**Don’t block the screen.** Stand to the side of slides, not in the light of the projector."
@@ -1005,7 +1005,7 @@ ICA.addUnit({
       {warn:"A gap has many causes. People who speak English as a second language, people who think before they speak, and people on a call with a delay may all leave longer gaps. Don’t read every pause as “no”. Use it as a reason to make saying no easy, or to give more time."}
     ]},
     {h:"Silence as a tool", body:[
-      "Silence is not empty. It gives people time to think, and it gives your words time to land.",
+      "Silence is not empty. It gives people time to think, and time to take in your words.",
       "In classroom research from the 1970s, Mary Budd Rowe found that teachers usually waited less than one second for an answer after asking a question. When teachers learned to wait about three seconds, students gave much longer answers with more reasoning. This pause is called [[wait-time|wait time]].",
       {list:[
         "**After you ask a question** in a meeting or a class, wait. Count to five silently before you rephrase or answer it yourself.",
@@ -1341,7 +1341,7 @@ ICA.addUnit({
       {list:[
         "**Check, then hide self-view.** Use your own picture to check framing and light. Then, if your app lets you, hide it. Jeremy Bailenson (2021) suggested that seeing yourself all day works like a constant mirror and may add to video call tiredness.",
         "**Show you are listening.** In a small window, small nods are easy to miss. Nod a little more clearly, and react with your face, especially when you are muted.",
-        "**Add a little expression.** A neutral face can read as bored on video (lesson 3). A slight smile and raised eyebrows on key words help.",
+        "**Add a little expression.** A neutral face can look bored on video (lesson 3). A slight smile and raised eyebrows on key words help.",
         "**Keep notes near the lens,** not on the desk, so your eyes don’t drop."
       ]}
     ]},
@@ -1640,7 +1640,7 @@ ICA.addUnit({
     read:[{book:"eps", where:"Chapter 11 “Delivery”, Section 11.5 “What to Do When Delivering Your Speech” (“Eye Contact”)"}],
     sources:[{t:"Binetti et al. (2016), Pupil dilation as an index of preferred mutual gaze duration (Royal Society Open Science)", url:"https://doaj.org/article/0dbe0065c464421bb0d6af650eca08ac"},{t:"Akechi et al. (2013), Attention to eye contact in the West and East (PLoS ONE)", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC3596353/"},{t:"Global Deception Research Team (2006), A world of lies", url:"https://pmc.ncbi.nlm.nih.gov/articles/PMC2957901/"}],
     checked:"2026-12"},
-   {id:"facial-expression", title:"Facial expression", aka:["faces","smiles","display rules","Duchenne smile","resting face"], tags:["nonverbal","emotion","speaking"], summary:"What the face does in talk, why a face isn’t a reliable readout of feelings, display rules, and choosing a face that fits the message.",
+   {id:"facial-expression", title:"Facial expression", aka:["faces","smiles","display rules","Duchenne smile","resting face"], tags:["nonverbal","emotion","speaking"], summary:"What the face does in talk, why a face doesn’t reliably show feelings, display rules, and choosing a face that fits the message.",
     levels:{
      starter:["Your face gives feedback, shows understanding or confusion, marks key words and shows politeness. It sometimes shows feelings, but not in one fixed way.","Choose a face that fits the message: warm for a welcome, calm and serious for bad news. On video or a stage, add a little expression, because a relaxed face can look bored.",{key:"A frown can mean anger, concentration, confusion or sun in the eyes. Use the situation, and ask."}],
      builder:["**Display rules** (a term from Paul Ekman and Wallace Friesen) are social rules about which feelings to show, to whom and how strongly. Jobs, families, settings and cultures all have them.","The **Duchenne smile**, which crinkles the eyes, was long seen as the “real” smile. Krumhuber and Manstead (2009) found many people can make it on purpose.","The Many Smiles Collaboration (2022), with 3,878 people in 19 countries, found that smiling on purpose made people a little happier. The effect was small."],
@@ -1652,7 +1652,7 @@ ICA.addUnit({
    {id:"gestures-speaking", title:"Gestures when speaking", aka:["hand gestures","emblems","illustrators","beat gestures","talking with your hands"], tags:["nonverbal","speaking","presentations"], summary:"Why gestures help speakers and listeners, four kinds of gesture, which ones change meaning between places, and how to use them in a talk.",
     levels:{
      starter:["Gestures help **you** find words, and help **listeners** understand. They work best for size, shape, direction, movement, order and contrast.","Start from rest (hands loose at your sides or lightly together), gesture with the key word, then return to rest. Say the facts in words too.",{key:"Let your hands help you speak; let your words carry the facts."}],
-     builder:[{table:[["Kind","Example"],["Emblem","A wave, a thumbs-up"],["Illustrator","Hands apart for “this long”"],["Beat","A small movement on stressed words"],["Self-touch","Rubbing your neck when nervous"]]},"Emblems are learned, so they differ: counting on fingers, calling someone over, the ring “OK” sign. With an international group, rely on illustrators, point with an open hand, and say the words."],
+     builder:[{table:[["Kind","Example"],["Emblem","A wave, a thumbs-up"],["Illustrator","Hands apart for “this long”"],["Beat","A small movement on stressed words"],["Self-touch","Rubbing your neck when nervous"]]},"Emblems are learned, so they differ: counting on fingers, calling someone over, the ring “OK” sign. With an international group, rely on illustrators, point with an open hand, and say the words too."],
      pro:["Rauscher, Krauss and Chen (1996) found that stopping speakers from gesturing made their speech about space less fluent, with more “um” and “uh” in the middle of phrases; other speech was unaffected. Iverson and Goldin-Meadow (1998) found that people blind from birth gesture when they speak.","Hostetter’s 2011 meta-analysis of 63 samples found a moderate benefit of gestures for listeners’ understanding, larger when gestures showed actions and when they added information not in the speech."]},
     related:["posture-and-movement","facial-expression"],
     read:[{book:"commprac", where:"Chapter 12 “Nonverbal Communication”, Section 12.5 “Eight Forms of Nonverbal Communication”"}],
@@ -1824,7 +1824,7 @@ ICA.addUnit({
      {t:"No change, because faces never affect feelings", why:"The test did find an effect, but it was small."}]},
    {id:"a1u5-q17", lesson:"a1u5-l3", level:3, q:"An app claims to tell a job candidate’s feelings from a short video of their face. What is the main problem with this claim?", options:[
      {t:"Video cameras can’t show faces clearly enough to judge", why:"Cameras show faces well. The hard part is to know what a face means."},
-     {t:"A face alone isn’t a reliable readout of feelings", ok:true, why:"The same face can mean different things in different situations."},
+     {t:"A face alone doesn’t reliably show feelings", ok:true, why:"The same face can mean different things in different situations."},
      {t:"Candidates always smile in interviews, whatever they feel", why:"Candidates don’t always smile, and a smile can mean many things anyway."},
      {t:"Faces hardly move at all during job interviews", why:"Faces do move during interviews, but it’s hard to know what the movements mean."}]},
    {id:"a1u5-q18", lesson:"a1u5-l3", level:2, q:"Colleagues think Pita looks bored when he presents on video, though he enjoys it. What should he try?", options:[
@@ -1855,7 +1855,7 @@ ICA.addUnit({
      {t:"Gestures should be below the waist", why:"The usual advice is to gesture between your waist and your shoulders."}]},
    {id:"a1u5-q23", lesson:"a1u5-l4", level:3, q:"Aiko explains a machine to colleagues in several countries. Which plan follows the lesson best?", options:[
      {t:"Use many emblems to save words", why:"Emblems may mean different things to different people."},
-     {t:"Illustrators, facts in words, an open-hand point", ok:true, why:"People in different countries understand illustrators more easily, and the words make everything exact."},
+     {t:"Illustrators, facts in words, pointing with an open hand", ok:true, why:"People in different countries understand illustrators more easily, and the words make everything exact."},
      {t:"Keep her hands in her pockets to avoid offense", why:"Without gestures, Aiko would lose the help they give."},
      {t:"Count steps on her fingers without saying the numbers, to keep it simple", why:"People count on their fingers in different ways, so Aiko should also say the numbers."}]},
    {id:"a1u5-q24", lesson:"a1u5-l4", level:2, q:"When should a gesture start?", options:[
@@ -1907,7 +1907,7 @@ ICA.addUnit({
      {t:"Public", why:"The public zone is for speaking to a group."}]},
    {id:"a1u5-q33", lesson:"a1u5-l6", level:3, q:"At a party, Kaveh keeps stepping closer and his new acquaintance keeps stepping back. What should Kaveh do?", options:[
      {t:"Keep following so the conversation stays friendly", why:"If Kaveh follows, the other person will feel even more uncomfortable."},
-     {t:"Stay put and let them set the distance", ok:true, why:"If Kaveh lets the other person lead, he respects what feels comfortable to them."},
+     {t:"Stay where you are and let them set the distance", ok:true, why:"If Kaveh lets the other person lead, he respects what feels comfortable to them."},
      {t:"Ask where they are from to explain the difference", why:"If Kaveh guesses at a cultural reason, he may end up with a stereotype. It’s better to just adjust."},
      {t:"End the conversation", why:"Kaveh doesn’t have to end the conversation. A small adjustment solves the problem."}]},
    {id:"a1u5-q34", lesson:"a1u5-l6", level:2, q:"A study found that average comfortable distances with strangers differ between countries. How should you use a finding like this when you meet someone new?", options:[

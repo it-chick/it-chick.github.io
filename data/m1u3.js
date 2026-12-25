@@ -4536,7 +4536,7 @@ ICA.addUnit({
            "F4"
           ],
           "name": false,
-          "hint": "There’s no black key here. It’s the white one next door.",
+          "hint": "There’s no black key here. It’s the white key right next to this one.",
           "yes": "It’s F. So E♯ is the same key as F!"
          }
         ],
@@ -5003,7 +5003,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Try the black keys as a place to play, and before you worry about their names.",
+    "intro": "Try the black keys as a place to play, before you worry about their names.",
     "tasks": [
      {
       "t": "Play only black keys",
@@ -5515,7 +5515,7 @@ ICA.addUnit({
         "tuneDone": "**Four bars.** And that’s also the end of the piece, so you’ve already learned eight of the twelve bars."
        }
       },
-      "If the join feels bumpy, play only the last note of phrase 1 and the first note of phrase 2. G, F. G, F. It’s one small step down.",
+      "If the change between them feels bumpy, play only the last note of phrase 1 and the first note of phrase 2. G, F. G, F. It’s one small step down.",
       "Many people hear phrase 1 as a question and phrase 2 as an answer. Do you?"
      ]
     },
@@ -7247,7 +7247,7 @@ ICA.addUnit({
    "id": "m1u3-q36",
    "lesson": "m1u3-l6",
    "level": 3,
-   "q": "A tune goes **A, then the black key just below it, then G**. Which name fits the falling line best?",
+   "q": "A tune goes **A, then the black key just below it, then G**. Which name fits best as the tune goes down?",
    "options": [
     {
      "t": "G♯",

@@ -42,7 +42,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"How this unit is organized",
          body:[
-            "This first lesson is about how to learn a large set. Lessons 2 to 16 then bring the 370 kanji in meaning groups, with the words N3 builds from them. That is 21 to 29 kanji per lesson, more than anyone remembers in one sitting, and you are not meant to. Read a lesson to meet its kanji and words; the Kanji Lab then brings them back at about 10 a day until they stay.",
+            "This first lesson is about how to learn a large set. Lessons 2 to 16 then bring the 370 kanji in meaning groups, with the words N3 builds from them. That is 21 to 29 kanji per lesson, more than anyone remembers in one sitting, and you are not meant to. Read a lesson to meet its kanji and words; the Kanji Lab then brings them back at about 10 a day until you remember them.",
             {table:[
                 ["Lessons", "What they cover"],
                 ["2–4", "People, the body and health, feelings"],
@@ -70,13 +70,13 @@ ICA.addUnit({id:"e3u11",
          body:[
             {list:[
                 "**A little every day.** Ten new kanji a day, plus the reviews the Kanji Lab gives you, beats 70 on a Sunday. This is [[spaced-review]]: each card comes back after a longer gap, and each review makes the memory last longer.",
-                "**A story for the hard ones.** For a kanji that will not stay, make a short [[kanji-mnemonic|memory story]] from its parts: 忙 is 忄 (heart) and 亡 (lost), “so busy I lost my heart”. A story like this is a memory aid, not the history of the kanji, and it only has to work for you."
+                "**A story for the hard ones.** For a kanji that you keep forgetting, make a short [[kanji-mnemonic|memory story]] from its parts: 忙 is 忄 (heart) and 亡 (lost), “so busy I lost my heart”. A story like this is a memory aid, not the history of the kanji, and it only has to work for you."
               ]},
-            {key:"Words, parts, families, a little every day, and a story for the few that won’t stay: that is the whole method."}
+            {key:"Words, parts, families, a little every day, and a story for the few you keep forgetting: that is the whole method."}
           ]},
         {h:"Ten a day with the Kanji Lab",
          body:[
-            "At the Kanji Lab’s default of 10 new cards a day, the N3 kanji deck takes 37 days to introduce every card. The reviews continue after that: a card you know comes back after 1, 3, 7, 14, 30, 60 and then 120 days, so the reviews get shorter as the cards settle. Forgetting is normal and expected: a card you miss simply comes back sooner.",
+            "At the Kanji Lab’s default of 10 new cards a day, the N3 kanji deck takes 37 days to introduce every card. The reviews continue after that: a card you know comes back after 1, 3, 7, 14, 30, 60 and then 120 days, so the reviews get shorter as you learn the cards. Forgetting is normal and expected: a card you miss simply comes back sooner.",
             {lab:"kl-n3", t:"Practice: start the N3 kanji deck (10 new kanji a day)"},
             {h:"Your turn 1"},
             "Work it out on paper. (a) At 5 new kanji a day, on which day do you meet the last of the 370? (b) At 20 a day? (c) Which pace fits your week, and why? The answers are at the start of the next part."
@@ -1331,7 +1331,7 @@ ICA.addUnit({id:"e3u11",
          body:["**Answers to Your turn 1.** (a) ねだん, a price: 値 is ね here, a kun reading. (b) さいふ, a wallet: 財 is サイ here, not ザイ. (c) しゅうにゅう, income. (d) けいざい, the economy. (a) and (b) are the tricky ones: learn them with the word."]},
         {h:"Four words for “cost”",
          body:[
-            "Japanese has four common endings for what something costs. They overlap, and habit decides more than rules, so learn them as whole words. The table gives the usual pattern.",
+            "Japanese has four common endings for what something costs. They overlap, and the choice depends more on custom than on rules, so learn them as whole words. The table gives the usual pattern.",
             {table:[
                 ["Ending", "Usually for", "Words"],
                 ["〜料", "a fee for a service or for using something", "入場料 entrance fee · [授]{じゅ}[業]{ぎょう}[料]{りょう} tuition · 送料 postage · [無]{む}[料]{りょう} free"],
@@ -1514,7 +1514,7 @@ ICA.addUnit({id:"e3u11",
            how:["Write a three- or four-sentence notice for a club, a class or a workplace (real or imaginary): a meeting has moved, or an event needs people.", "Use at least four words from this lesson or the email: [変]{へん}[更]{こう}, [参]{さん}[加]{か}, [連]{れん}[絡]{らく}, [資]{し}[料]{りょう}, [説]{せつ}[明]{めい}…", "Model: 「[皆]{みな}さん、土曜日の[練]{れん}[習]{しゅう}は、雨のため日曜日に[変]{へん}[更]{こう}になりました。[参]{さん}[加]{か}できない人は、金曜日までに[連]{れん}[絡]{らく}してください。よろしくお[願]{ねが}いします。」", "Check yours. Start with [皆]{みな}さん and end with よろしくお[願]{ねが}いします. Use に with [変]{へん}[更]{こう}になる, and までに for a deadline."],
            write:"[件]{けん}[名]{めい}： … [皆]{みな}さん …"},
           {t:"Your monthly costs",
-           how:["List five things you pay for each month, with the right ending: [家]{や}[賃]{ちん}, 電気代, [交]{こう}[通]{つう}[費]{ひ}, [食]{しょく}[費]{ひ}, スマホ代…", "Check each word in a dictionary: the ending is decided by habit, not by a rule."],
+           how:["List five things you pay for each month, with the right ending: [家]{や}[賃]{ちん}, 電気代, [交]{こう}[通]{つう}[費]{ひ}, [食]{しょく}[費]{ひ}, スマホ代…", "Check each word in a dictionary: the ending is decided by custom, not by a rule."],
            write:"1 … 2 … 3 … 4 … 5 …"}
         ],
        proof:"A notice of your own, and five monthly costs with the right endings."},
@@ -1841,7 +1841,7 @@ ICA.addUnit({id:"e3u11",
                 ["当", "hit; right, this (one)", "On トウ · Kun あ(たり), あ(たる), あ(て)", "[本]{ほん}[当]{とう} true, real · [当]{あ}たり[前]{まえ} natural, obvious"],
                 ["然", "so, in that way (in words)", "On ゼン, ネン", "[自]{し}[然]{ぜん} nature; natural · [天]{てん}[然]{ねん} natural (not made by people)"]
               ]},
-            "[当]{あ}たり[前]{まえ} is “natural, obvious”, and [当]{とう}[然]{ぜん} (of course) is its kango cousin. [本]{ほん}[当]{とう} (true) uses 当 too."
+            "[当]{あ}たり[前]{まえ} is “natural, obvious”, and [当]{とう}[然]{ぜん} (of course) is a related kango. [本]{ほん}[当]{とう} (true) uses 当 too."
           ]},
         {h:"Truth and existence: 実, 在, 存 and 現",
          body:[
@@ -2112,7 +2112,7 @@ ICA.addUnit({id:"e3u11",
           ]},
         {h:"Read the hand verbs",
          body:[
-            "[取]{と}る (take) is one of the busiest verbs in Japanese. Notice that 取 has no 扌: its hand is 又, on the right. [受]{う}ける is receiving, and also taking an exam: 試験を[受]{う}ける.",
+            "[取]{と}る (take) is one of the most used verbs in Japanese. Notice that 取 has no 扌: its hand is 又, on the right. [受]{う}ける is receiving, and also taking an exam: 試験を[受]{う}ける.",
             {h:"Your turn 1"},
             "Write the reading of each word and say what it means: (a) 押す (b) 引く (c) 探す (d) 受験. Write your answers before you tap any ▶: the recordings are for checking yourself afterwards. The full answers are at the start of the next part."
           ]},
@@ -2671,7 +2671,7 @@ ICA.addUnit({id:"e3u11",
                 ["〜れる / 〜る", "[割]{わ}れる break · [折]{お}れる snap · [破]{やぶ}れる tear", "[割]{わ}る break · [折]{お}る snap, fold · [破]{やぶ}る tear"],
                 ["other", "[落]{お}ちる fall · [消]{き}える go out", "[落]{お}とす drop · [消]{け}す turn off"]
               ]},
-            {warn:"The pattern helps you guess, but it is not a rule you can build from: [割]{わ}れる pairs with [割]{わ}る, while [倒]{たお}れる pairs with [倒]{たお}す. Learn each pair as two words, with a sentence for each."},
+            {warn:"The pattern helps you guess, but it is not a reliable rule: [割]{わ}れる pairs with [割]{わ}る, while [倒]{たお}れる pairs with [倒]{たお}す. Learn each pair as two words, with a sentence for each."},
             {h:"Your turn 3"},
             "Choose the verb and the particle: (a) The glass broke. コップ（が／を）（割れた／割った）。 (b) I turned off the light. 電気（が／を）（消えた／消した）。 The answers are at the start of the next part."
           ]},
@@ -2874,7 +2874,7 @@ ICA.addUnit({id:"e3u11",
             "Four kanji come in front of a word to make its opposite. They are the most useful [[word-formation-kanji|word-building kanji]] at N3, and each has its own meaning:",
             {fig:"<svg viewBox=\"0 0 340 300\"><text x=\"170\" y=\"18\" text-anchor=\"middle\">Four ways to say “not”</text><rect class=\"d-lup\" x=\"8\" y=\"30\" width=\"158\" height=\"120\" rx=\"8\" stroke-width=\"1.5\"/><rect class=\"d-sage\" x=\"174\" y=\"30\" width=\"158\" height=\"120\" rx=\"8\" stroke-width=\"1.5\"/><rect class=\"d-gold\" x=\"8\" y=\"160\" width=\"158\" height=\"120\" rx=\"8\" stroke-width=\"1.5\"/><rect class=\"d-rose\" x=\"174\" y=\"160\" width=\"158\" height=\"120\" rx=\"8\" stroke-width=\"1.5\"/><text transform=\"translate(40 80) scale(2.2)\" text-anchor=\"middle\">不</text><text x=\"70\" y=\"62\">フ, ブ</text><text class=\"s\" x=\"70\" y=\"80\">not, un-</text><text x=\"20\" y=\"112\">不便 · 不安</text><text class=\"s\" x=\"20\" y=\"136\">the most common</text><text transform=\"translate(206 80) scale(2.2)\" text-anchor=\"middle\">無</text><text x=\"236\" y=\"62\">ム, ブ</text><text class=\"s\" x=\"236\" y=\"80\">without, no</text><text x=\"186\" y=\"112\">無料 · 無理</text><text class=\"s\" x=\"186\" y=\"136\">there is none</text><text transform=\"translate(40 210) scale(2.2)\" text-anchor=\"middle\">未</text><text x=\"70\" y=\"192\">ミ</text><text class=\"s\" x=\"70\" y=\"210\">not yet</text><text x=\"20\" y=\"242\">未来 · 未定</text><text class=\"s\" x=\"20\" y=\"266\">but maybe later</text><text transform=\"translate(206 210) scale(2.2)\" text-anchor=\"middle\">非</text><text x=\"236\" y=\"192\">ヒ</text><text class=\"s\" x=\"236\" y=\"210\">non-, not as it</text><text class=\"s\" x=\"236\" y=\"226\">should be</text><text x=\"186\" y=\"248\">非常識</text><text class=\"s\" x=\"186\" y=\"268\">a judgment</text></svg>",
              alt:"Four boxes. 不, read フ or ブ: not, un-; 不便, 不安; the most common. 無, read ム or ブ: without, no; 無料, 無理; there is none. 未, read ミ: not yet; 未来, 未定; but maybe later. 非, read ヒ: non-, not as it should be; 非常識; a judgment.",
-             cap:"Each word takes one prefix by habit: you can say [不]{ふ}[便]{べん} but not 無便. Learn the whole word."}
+             cap:"Each word takes one prefix by custom: you can say [不]{ふ}[便]{べん} but not 無便. Learn the whole word."}
           ]},
         {h:"Words with 不 and 無",
          body:[
@@ -2892,7 +2892,7 @@ ICA.addUnit({id:"e3u11",
                 ["[未]{み}", "not yet", "[未]{み}[来]{らい} the future · [未]{み}[定]{てい} not decided yet · [未]{み}[完]{かん}[成]{せい} unfinished · [未]{み}[成]{せい}[年]{ねん} a minor, not yet an adult · [未]{み}[満]{まん} under, less than"],
                 ["[非]{ひ}", "non-, un-, not as it should be", "[非]{ひ}[常]{じょう} emergency · [非]{ひ}[常]{じょう}[口]{ぐち} emergency exit · [非]{ひ}[常]{じょう}[識]{しき} lacking common sense · [非]{ひ}[公]{こう}[式]{しき} unofficial"]
               ]},
-            {list:["**未** says it hasn’t happened yet but may: [未]{み}[定]{てい} promises a decision later, and a [未]{み}[成]{せい}[年]{ねん} will be an adult one day.", "**非** often judges: [非]{ひ}[常]{じょう}[識]{しき} is behavior against common sense. It also sorts things: a [非]{ひ}[公]{こう}[式]{しき} event is not an official one. [非]{ひ}[常]{じょう}に (very) comes from [非]{ひ}[常]{じょう}, “not usual”."]}
+            {list:["**未** says it hasn’t happened yet but may: [未]{み}[定]{てい} means a decision will come later, and a [未]{み}[成]{せい}[年]{ねん} will be an adult one day.", "**非** often judges: [非]{ひ}[常]{じょう}[識]{しき} is behavior against common sense. It can also just say what type something is: a [非]{ひ}[公]{こう}[式]{しき} event is not an official one. [非]{ひ}[常]{じょう}に (very) comes from [非]{ひ}[常]{じょう}, “not usual”."]}
           ]},
         {h:"Under 20, or 20 and under",
          body:[
@@ -2901,7 +2901,7 @@ ICA.addUnit({id:"e3u11",
             "Which prefix does each word take: 不, 無, 未 or 非? (a) ＿料 (free) (b) ＿安 (anxiety) (c) ＿来 (the future) (d) ＿[常]{じょう}[口]{ぐち} (emergency exit). The answers are at the start of the next part."
           ]},
         {h:"Check Your turn 1",
-         body:["**Answers to Your turn 1.** (a) 無: [無]{む}[料]{りょう}. (b) 不: 不安. (c) 未: [未]{み}[来]{らい}. (d) 非: [非]{ひ}[常]{じょう}[口]{ぐち}. Each word takes one prefix by habit: learn the whole word."]},
+         body:["**Answers to Your turn 1.** (a) 無: [無]{む}[料]{りょう}. (b) 不: 不安. (c) 未: [未]{み}[来]{らい}. (d) 非: [非]{ひ}[常]{じょう}[口]{ぐち}. Each word takes one prefix by custom: learn the whole word."]},
         {h:"Suffixes: 〜的, 〜性, 〜化 and 〜感",
          body:[
             "Four kanji go at the end of a kango and change its job. They work like English -ic, -ity and -ization.",
@@ -2971,7 +2971,7 @@ ICA.addUnit({id:"e3u11",
                 ["最", "most", "On サイ · Kun もっと(も)", "[最]{さい}[初]{しょ} the first, the beginning · [最]{もっと}も most"],
                 ["適", "suitable", "On テキ", "[適]{てき}[切]{せつ} appropriate · [適]{てき}[当]{とう} suitable; careless, half-hearted (in speech)"]
               ]},
-            "[適]{てき}[当]{とう} has two faces: in writing it means “suitable”, but in conversation it usually means “careless, half-hearted”: [適]{てき}[当]{とう}に答えた, I answered without thinking."
+            "[適]{てき}[当]{とう} has two meanings: in writing it means “suitable”, but in conversation it usually means “careless, half-hearted”: [適]{てき}[当]{とう}に答えた, I answered without thinking."
           ]},
         {h:"Fixing, alike and different: 直, 似 and 違",
          body:[
@@ -3444,7 +3444,7 @@ ICA.addUnit({id:"e3u11",
                 ["馬", "horse", "On バ · Kun うま", "[馬]{うま} horse"],
                 ["猫", "cat", "Kun ねこ", "[猫]{ねこ} cat · [子]{こ}[猫]{ねこ} kitten"]
               ]},
-            "[地]{ち}[球]{きゅう} (the Earth) is “ground ball”."
+            "[地]{ち}[球]{きゅう} (the Earth) is literally “ground ball”."
           ]},
         {h:"Flowing, deep and quiet: 流, 深 and 静",
          body:[
@@ -3999,7 +3999,7 @@ ICA.addUnit({id:"e3u11",
          body:["**Answers to Your turn 2.** (a) [原]{げん}[因]{いん}: the cause of an accident. (b) [理]{り}[由]{ゆう}: a person’s reason for quitting."]},
         {h:"Your N3 plan with the Kanji Lab",
          body:[
-            "You now have the whole N3 set in front of you. The challenge is not understanding it; it is keeping it. A plan you can keep on a busy day beats a perfect plan you drop after a week.",
+            "You now have the whole N3 set in front of you. The hard part is not understanding it. It’s remembering it. A plan you can keep on a busy day beats a perfect plan you drop after a week.",
             {table:[
                 ["Deck", "Cards", "At 10 new a day", "At 20 new a day"],
                 ["N3 kanji", "370", "37 days", "19 days"],
@@ -4010,7 +4010,7 @@ ICA.addUnit({id:"e3u11",
         {h:"When you miss a few days",
          body:[
             "Missed a few days? Don’t restart. Do your reviews first, keep the new cards at 5 a day for a week, and the backlog clears. Forgetting and relearning is part of how memory works; every review that brings a kanji back makes it last longer.",
-            {key:"Kanji stick when you meet them again and again, in the Lab and in real Japanese. Ten a day, every day, and you will know all 370 in a little over a month, with reviews to keep them."},
+            {key:"You remember kanji when you meet them again and again, in the Lab and in real Japanese. Ten a day, every day, and you will know all 370 in a little over a month, with reviews to help you remember them."},
             {h:"Your turn 3"},
             "Write your plan in three lines: (a) your daily time for reviews, (b) how many new N3 kanji a day, (c) the date you will add the N3 words deck. The answers are at the start of the next part."
           ]},
@@ -4379,7 +4379,7 @@ ICA.addUnit({id:"e3u11",
           "Meaning-part families are just as useful. At N3, 亻 (person) has 21 kanji, 辶 (moving) 19, 氵 (water) and 忄 or 心 (heart) 15 each, 宀 (roof) 15 and 扌 (hand) 12. A part page in your notebook (the part, its name, its hint and its kanji with one word each) is a good way to review a whole family at once.",
           "**How to build a family page:** write the shared part at the top; add each kanji with its on reading and one word; mark the exceptions in another color. Add new members as you meet them at N2."
         ],
-       pro:["**Phono-semantic compounds.** Kanji made of a meaning part and a sound part are called [形]{けい}[声]{せい}[文]{も}[字]{じ}, phono-semantic compounds. They are by far the largest group of Chinese characters, far more than pictographs such as 山 or 木. The sound part came from the Chinese reading of the time, so it predicts the Japanese on reading, which was borrowed from Chinese, and not the kun reading, which is native Japanese.", "**Why families break.** Sounds have changed over many centuries in both Chinese and Japanese, and many characters have been simplified, which can hide or change a shared part. So families keep a common core but drift: 皮 gives ヒ in [疲]{ひ} and [彼]{ひ}, but ハ in [破]{は}. Some on readings also vary inside one kanji: 情 is ジョウ in most words ([感]{かん}[情]{じょう}) and セイ in a few (with a sound change in 風[情]{ぜい}, charm, atmosphere), 静 is セイ ([冷]{れい}[静]{せい}) and sometimes ジョウ.", "**Meaning parts drift too.** 違 has 辶 (moving) although [違]{ちが}う means “be different”, and 才 is filed under 手 in dictionaries although it shows no hand. Dictionaries file a kanji under one radical, which is usually but not always its meaning part.", "**In practice:** use the family to guess, use the dictionary or the Kanji Lab to confirm, and remember the exceptions as exceptions. Even an imperfect hint makes a kanji easier to remember than no hint at all."]},
+       pro:["**Phono-semantic compounds.** Kanji made of a meaning part and a sound part are called [形]{けい}[声]{せい}[文]{も}[字]{じ}, phono-semantic compounds. They are by far the largest group of Chinese characters, far more than pictographs such as 山 or 木. The sound part came from the Chinese reading of the time, so it predicts the Japanese on reading, which was borrowed from Chinese, and not the kun reading, which is native Japanese.", "**Why families break.** Sounds have changed over many centuries in both Chinese and Japanese, and many characters have been simplified, which can hide or change a shared part. So kanji in a family still have a lot in common, but their readings can differ: 皮 gives ヒ in [疲]{ひ} and [彼]{ひ}, but ハ in [破]{は}. Some on readings also vary inside one kanji: 情 is ジョウ in most words ([感]{かん}[情]{じょう}) and セイ in a few (with a sound change in 風[情]{ぜい}, charm, atmosphere), 静 is セイ ([冷]{れい}[静]{せい}) and sometimes ジョウ.", "**Meaning parts don’t always fit either.** 違 has 辶 (moving) although [違]{ちが}う means “be different”, and 才 is filed under 手 in dictionaries although it shows no hand. Dictionaries file a kanji under one radical, which is usually but not always its meaning part.", "**In practice:** use the family to guess, use the dictionary or the Kanji Lab to confirm, and remember the exceptions as exceptions. Even an imperfect hint makes a kanji easier to remember than no hint at all."]},
      related:["kanji-by-component", "n3-kanji", "n3-kanji-strategies", "radicals"],
      sources:[
         {t:"Chinese character classification (Wikipedia)",
@@ -4449,7 +4449,7 @@ ICA.addUnit({id:"e3u11",
           "**The suffixes:** 〜的 makes a な-adjective ([積]{せっ}[極]{きょく}的な), 〜[性]{せい} a quality ([可]{か}[能]{のう}[性]{せい}), 〜[化]{か} a change, often with する (国[際]{さい}[化]{か}する), and 〜[感]{かん} a sense of something (安心[感]{かん}).",
           "**With する:** many kango that name an action become verbs with する ([参]{さん}[加]{か}する, [連]{れん}[絡]{らく}する). Kango that name a thing or a quality do not ([権]{けん}[利]{り}, [状]{じょう}[態]{たい}). Dictionaries mark the する nouns ([[sahen-doushi]])."
         ],
-       pro:["**Which prefix?** The four negative prefixes are not interchangeable, and each word has its own by convention. Some bases take two prefixes with different meanings: [未]{み}[定]{てい} (not decided yet) and 不[定]{てい}[期]{き} (irregular, not on a fixed schedule). A few words with 不 are read ブ (不気味, eerie), and 無 is ブ in [無]{ぶ}事.", "**Suffixes have limits.** 〜的 attaches mainly to kango nouns, and only some combinations are established words; an invented 〜的 word can sound odd or comic, and the casual [私]{わたし}[的]{てき}には (as for me) is slang. 〜[化]{か} words are common in the news for social trends: 少子[化]{か} (falling birth rate), 高[齢]{れい}[化]{か} (aging population).", "**Reading new kango.** For a new two-kanji word, try the most common on reading of each kanji, then check: on readings change at the join (sound changes such as [失]{しっ}[敗]{ぱい}, 一[杯]{ぱい}), and some words use a less common reading ([無]{ぶ}事, [留]{る}[守]{す}).", "**Register.** Kango are the backbone of written Japanese. Overusing them in conversation sounds stiff; using wago in a formal report sounds too casual. At N3, read the kango and speak with the wago; the Academic Japanese track ({{kango-and-wago}}) teaches when to write which."]},
+       pro:["**Which prefix?** The four negative prefixes are not interchangeable, and each word has its own by convention. Some bases take two prefixes with different meanings: [未]{み}[定]{てい} (not decided yet) and 不[定]{てい}[期]{き} (irregular, not on a fixed schedule). A few words with 不 are read ブ (不気味, eerie), and 無 is ブ in [無]{ぶ}事.", "**Suffixes have limits.** 〜的 attaches mainly to kango nouns, and only some combinations are established words; an invented 〜的 word can sound odd or comic, and the casual [私]{わたし}[的]{てき}には (as for me) is slang. 〜[化]{か} words are common in the news for social trends: 少子[化]{か} (falling birth rate), 高[齢]{れい}[化]{か} (aging population).", "**Reading new kango.** For a new two-kanji word, try the most common on reading of each kanji, then check: on readings change at the join (sound changes such as [失]{しっ}[敗]{ぱい}, 一[杯]{ぱい}), and some words use a less common reading ([無]{ぶ}事, [留]{る}[守]{す}).", "**Register.** Written Japanese depends heavily on kango. Overusing them in conversation sounds stiff; using wago in a formal report sounds too casual. At N3, read the kango and speak with the wago; the Academic Japanese track ({{kango-and-wago}}) teaches when to write which."]},
      related:["kango-and-wago", "n3-vocabulary", "reading-kanji-compounds", "n3-kanji"],
      sources:[
         {t:"JLPT: N1–N5 level summary (jlpt.jp; offline since late November 2026)", url:"https://www.jlpt.jp/e/about/levelsummary.html"},
@@ -4484,7 +4484,7 @@ ICA.addUnit({id:"e3u11",
             ]},
           "Most words go with only a few verbs: ぐっすり goes with [眠]{ねむ}る and [寝]{ね}る, ばったり with 会う. That is why it pays to learn each one in a sentence."
         ],
-       pro:["**Terms.** Linguists call these words ideophones or mimetics. Some Japanese books divide them into four: [擬]{ぎ}[声]{せい}[語]{ご} (sounds of living things), [擬]{ぎ}[音]{おん}[語]{ご} (sounds of objects), [擬]{ぎ}[態]{たい}[語]{ご} (states and manners) and [擬]{ぎ}[情]{じょう}[語]{ご} (feelings). Many books use only two: [擬]{ぎ}[音]{おん}[語]{ご} (or [擬]{ぎ}[声]{せい}[語]{ご}) for sounds and [擬]{ぎ}[態]{たい}[語]{ご} for everything else. JMdict tags these words “on-mim” (onomatopoeic or mimetic).", "**Sound and meaning.** Within the system, form carries meaning. Voiced initial consonants often feel heavier or rougher: ころころ is something small rolling, ごろごろ something big. A small っ adds emphasis or suddenness: ぴたり and ぴったり.", "**Spelling.** Both hiragana and katakana are used. Katakana is common for sounds and for emphasis, hiragana for manners and feelings, but the choice is a writer’s style and both spellings of most words appear in dictionaries.", "**One word, several meanings.** ゴロゴロ is thunder, a large thing rolling, and lazing about; ぺこぺこ is very hungry, bowing again and again, and denting. The verb and the context choose the meaning."]},
+       pro:["**Terms.** Linguists call these words ideophones or mimetics. Some Japanese books divide them into four: [擬]{ぎ}[声]{せい}[語]{ご} (sounds of living things), [擬]{ぎ}[音]{おん}[語]{ご} (sounds of objects), [擬]{ぎ}[態]{たい}[語]{ご} (states and manners) and [擬]{ぎ}[情]{じょう}[語]{ご} (feelings). Many books use only two: [擬]{ぎ}[音]{おん}[語]{ご} (or [擬]{ぎ}[声]{せい}[語]{ご}) for sounds and [擬]{ぎ}[態]{たい}[語]{ご} for everything else. JMdict tags these words “on-mim” (onomatopoeic or mimetic).", "**Sound and meaning.** Within the system, a word’s sound and shape say something about its meaning. Voiced initial consonants often feel heavier or rougher: ころころ is something small rolling, ごろごろ something big. A small っ adds emphasis or suddenness: ぴたり and ぴったり.", "**Spelling.** Both hiragana and katakana are used. Katakana is common for sounds and for emphasis, hiragana for manners and feelings, but the choice is a writer’s style and both spellings of most words appear in dictionaries.", "**One word, several meanings.** ゴロゴロ is thunder, a large thing rolling, and lazing about; ぺこぺこ is very hungry, bowing again and again, and denting. The verb and the context choose the meaning."]},
      related:["n3-vocabulary", "kango-for-n3"],
      sources:[
         {t:"Japanese sound symbolism (Wikipedia)", url:"https://en.wikipedia.org/wiki/Japanese_sound_symbolism"},
@@ -4509,8 +4509,8 @@ ICA.addUnit({id:"e3u11",
           "For the few kanji that refuse to stay, make a short [[kanji-mnemonic|memory story]] from their parts. And expect to forget: forgetting is how memory works, and each time a review brings a kanji back, it stays a little longer. A short session every day is enough.",
           {key:"Patterns, words and a little every day."}
         ],
-       builder:["**A week with the Kanji Lab.** Each day: reviews first (they are what keep old kanji), then 10 new cards. Once a week, read a short real text and collect five new words with N3 kanji. At 10 a day, the 370 N3 kanji take 37 days to introduce; the reviews keep going and get shorter as cards settle.", "**Write a little, too.** You do not need to write every kanji from memory at N3 (the JLPT asks you to recognize the right kanji, not to write it by hand), but writing a new kanji a few times, in the right stroke order, helps you see its parts.", "**Memory stories** work best when they use the real parts and a vivid image: 困 is a tree (木) stuck in a box; 忘 is a heart (心) that is lost (亡): forget; 鳴 is a bird (鳥) with a mouth (口): to cry. They are memory aids, not the history of the kanji, so keep them short and drop them once the kanji is familiar.", "**When you forget:** that is normal. A card you miss comes back sooner, and each time you relearn it, it lasts longer. If you miss several days, do the reviews first and cut new cards to 5 a day until you have caught up."],
-       pro:["**Why spacing works.** Reviewing material at growing intervals gives better long-term retention than the same amount of study massed together; this “spacing effect” is one of the best-replicated findings in memory research (see Cepeda et al., 2006, a review of hundreds of studies). Card systems such as the Kanji Lab’s bring each card back after growing gaps (in the Lab, 1, 3, 7, 14, 30, 60 and 120 days).", "**Recall first, then check.** Many memory studies find that trying to recall an answer before you see it (the “testing effect”) helps long-term memory more than simply reading the material again. That is why the Lab asks first and shows the full card afterwards.", "**Interference.** Similar items learned together can blur (未 and 末, 識 and 職). Two fixes: learn the pair deliberately with a contrast (“short line on top: not yet”), and tie each one to a different word you know well.", "**Readings at scale.** Do not try to learn every reading in a dictionary. Learn the main readings through words, and add a reading when you meet it in a word. The Kanji Lab shows the readings found in common words, most used first, for that reason."]},
+       builder:["**A week with the Kanji Lab.** Each day: reviews first (they are what keep old kanji), then 10 new cards. Once a week, read a short real text and collect five new words with N3 kanji. At 10 a day, the 370 N3 kanji take 37 days to introduce; the reviews keep going and get shorter as you learn the cards.", "**Write a little, too.** You do not need to write every kanji from memory at N3 (the JLPT asks you to recognize the right kanji, not to write it by hand), but writing a new kanji a few times, in the right stroke order, helps you see its parts.", "**Memory stories** work best when they use the real parts and a vivid image: 困 is a tree (木) stuck in a box; 忘 is a heart (心) that is lost (亡): forget; 鳴 is a bird (鳥) with a mouth (口): to cry. They are memory aids, not the history of the kanji, so keep them short and drop them once the kanji is familiar.", "**When you forget:** that is normal. A card you miss comes back sooner, and each time you relearn it, it lasts longer. If you miss several days, do the reviews first and cut new cards to 5 a day until you have caught up."],
+       pro:["**Why spacing works.** Reviewing material at growing intervals gives better long-term retention than the same amount of study massed together; this “spacing effect” is one of the best-replicated findings in memory research (see Cepeda et al., 2006, a review of hundreds of studies). Card systems such as the Kanji Lab’s bring each card back after growing gaps (in the Lab, 1, 3, 7, 14, 30, 60 and 120 days).", "**Recall first, then check.** Many memory studies find that trying to recall an answer before you see it (the “testing effect”) helps long-term memory more than simply reading the material again. That is why the Lab asks first and shows the full card afterwards.", "**Interference.** Similar items learned together can get mixed up in your memory (未 and 末, 識 and 職). Two fixes: learn the pair deliberately with a contrast (“short line on top: not yet”), and tie each one to a different word you know well.", "**Learning many readings.** Do not try to learn every reading in a dictionary. Learn the main readings through words, and add a reading when you meet it in a word. The Kanji Lab shows the readings found in common words, most used first, for that reason."]},
      related:["n3-kanji", "kanji-families-n3", "n4-study-plan", "kanji-by-component"],
      sources:[
         {t:"Cepeda et al. (2006), “Distributed practice in verbal recall tasks”, Psychological Bulletin 132(3) (PubMed)",

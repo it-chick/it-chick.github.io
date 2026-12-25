@@ -811,7 +811,7 @@ ICA.addUnit({
                 "**1,265 hours:** February is missing, and the text doesn’t say so.",
                 "**More than 1,300 parcels:** the real total is 1,256.",
                 "**Grew every month:** February was lower than January.",
-                "**What was difficult?** The third question has no answer. The van has disappeared."
+                "**What was difficult?** The third question has no answer. The broken van isn’t mentioned at all."
               ]
             },
             "The US standards agency NIST calls confident, false content like this *confabulation*. Five problems are now mixed together in three smooth sentences. Finding them is harder than writing the report."
@@ -1787,7 +1787,7 @@ ICA.addUnit({
         {
           h:"What a tool can’t bring",
           body:[
-            "A tool can write the case against your idea, but nobody stands behind the words. The psychologist Charlan Nemeth has studied disagreement in groups for decades. In a 2018 interview, Nemeth says that someone with a real disagreement makes others think more than someone who only plays the part.",
+            "A tool can write the case against your idea, but no real person believes those words. The psychologist Charlan Nemeth has studied disagreement in groups for decades. In a 2018 interview, Nemeth says that someone with a real disagreement makes others think more than someone who only pretends to disagree.",
             "So use the tool to prepare, and then find a person who sees it differently. Ask someone who knows the situation or who will feel the result. And keep names and private details about volunteers, patients or coworkers out of the chat.",
             {
               tip:"In a group, ask everyone to write their own ideas before anyone opens a tool. This is close to [[brainwriting]], and it protects the variety that a shared tool can reduce."
@@ -2545,7 +2545,7 @@ ICA.addUnit({
         pro:[
           "**What examples contribute.** Min and others (EMNLP 2022) tested 12 models on classification and multiple-choice tasks. Replacing the correct answers in the examples with random ones hardly reduced performance. The set of possible answers, the kind of input and the layout mattered more. Yoo and others (2022) looked again and found that the effect of correct answers changes with the setup, including the size of the model. So correct examples are still the right choice, and results on these tasks may not apply to long free text.",
           "**Advice from makers, as of December 2026.** Google’s Gemini guide recommends including examples, keeping their format consistent, and avoiding too many, because answers can follow them too closely. Anthropic’s Claude guide suggests three to five relevant and varied examples. Both are written mainly for developers.",
-          "**Bias through selection.** Examples are a small sample, and a sample can lean one way. If every sample complaint ends in a refund, or every sample of a “good application” comes from one kind of person, the results may lean the same way. For decisions about people, this is a serious risk and not a question of style.",
+          "**Bias through selection.** Examples are a small sample, and a sample can favor one side. If every sample complaint ends in a refund, or every sample of a “good application” comes from one kind of person, the results may favor the same side. For decisions about people, this is a serious risk and not a question of style.",
           "**Maintenance.** Saved examples get old. Put a date on them, and check prices, names and rules when you use them again. {{ai-reusable-templates}} covers requests that a team uses many times."
         ]
       },
@@ -2663,7 +2663,7 @@ ICA.addUnit({
           "**Variety.** Meincke, Nave and Terwiesch (Nature Human Behaviour, 2025) looked at ideas from five experiments. In 37 of 45 comparisons, groups that used ChatGPT had clearly less varied ideas. In a task to invent a toy, 94% of the ideas made with ChatGPT shared concepts, and all of the ideas made without it were different.",
           "**Quality for one person.** In Doshi and Hauser (Science Advances, 2024), 293 people wrote eight-sentence stories. With up to five AI ideas, readers rated the stories about 8% higher for novelty and 9% higher for usefulness. Writers who had scored lower on a creativity test gained most. The stories became more alike. The writers couldn’t discuss their ideas with the tool, so this wasn’t a full conversation.",
           "**Order.** Qin and others (CHI 2025) compared 60 people. Those who wrote at least three ideas before using the tool had ideas less similar to the tool’s, and felt more ownership. The difference in the number of ideas could be chance, and the variety of ideas didn’t clearly differ. The task was short and had only two topics.",
-          "**Real disagreement.** The psychologist Charlan Nemeth argues, after decades of research, that a person with a real disagreement makes a group think more than someone who plays the part. A tool that writes “the other side” is closer to playing the part. Use it to prepare for a conversation with people who see things differently.",
+          "**Real disagreement.** The psychologist Charlan Nemeth argues, after decades of research, that a person with a real disagreement makes a group think more than someone who only pretends to disagree. A tool that writes “the other side” is closer to pretending. Use it to prepare for a conversation with people who see things differently.",
           "Models also tend to agree with the user: see {{ai-sycophancy}}."
         ]
       },

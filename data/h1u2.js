@@ -465,7 +465,7 @@ ICA.addUnit({
     {
      "h": "Quiet: soft things and kind habits",
      "body": [
-      "WHO’s office for Europe says that good sleep needs a bedroom with less than **30 decibels** of noise at night. That’s about as loud as a whisper. Many city bedrooms are louder, so don’t worry about the exact number. Just make your room a bit softer.",
+      "WHO’s office for Europe says that good sleep needs a bedroom with less than **30 decibels** of noise at night. That’s about as loud as a whisper. Many city bedrooms are louder, so don’t worry about the exact number. Just make your room a bit quieter.",
       {
        "list": [
         "**Close the gaps.** Sound comes in where air comes in. A cloth strip around a loose window or a rolled towel at the door can help.",
@@ -856,7 +856,7 @@ ICA.addUnit({
        "lead": "Think of the thing that you bump into most often at home. A chair? A laundry rack? The corner of the bed?"
       },
       "That bump is useful. It shows you a place where your body wants to go and something is in the way.",
-      "People all over the world live well in one room, and they’ve found lovely answers. In Mongolia, a nomadic family’s round home, the **ger**, folds up and travels with them, so everything in it has to earn its place. In Japan, many people fold up a futon in the morning and put it in a closet, so the bedroom becomes a living room. In parts of southern Mexico, a hammock hangs from two hooks at night, and by day it’s rolled away.",
+      "People all over the world live well in one room, and they’ve found lovely answers. In Mongolia, a nomadic family’s round home, the **ger**, folds up and travels with them, so everything in it has to be really useful. In Japan, many people fold up a futon in the morning and put it in a closet, so the bedroom becomes a living room. In parts of southern Mexico, a hammock hangs from two hooks at night, and by day it’s rolled away.",
       "What do these homes share? The room changes with the day, and everything has a place to go back to. You can borrow both ideas, even if your room is a rented box with one odd corner."
      ]
     },
@@ -934,7 +934,7 @@ ICA.addUnit({
         "**One home for keys.** A bowl or a hook by the door. You’ll thank yourself tomorrow morning."
        ]
       },
-      "Do you have more things than places? You don’t have to become a person with four white cups. Keep what you use, and what you love. If something is neither, it may be happier with somebody else."
+      "Do you have more things than places? You don’t have to become a minimalist with only four white cups. Keep what you use, and what you love. If something is neither, it may be happier with somebody else."
      ]
     },
     {
@@ -1253,7 +1253,7 @@ ICA.addUnit({
      "after": 3,
      "type": "explain",
      "q": "Choose one thing at home that never seems to be in its place. Explain why it wanders, and where its home should be.",
-     "model": "My scissors are always on the kitchen table. Their place is in a drawer in the bedroom, but I open packages in the kitchen, so nobody walks back. I’ll hang them on a small hook next to the kitchen door. That’s where I use them, and it’s at hand height.",
+     "model": "My scissors are always on the kitchen table. Their place is in a drawer in the bedroom, but I open packages in the kitchen, so nobody takes them back there. I’ll hang them on a small hook next to the kitchen door. That’s where I use them, and it’s at hand height.",
      "points": [
       "Names where the thing really gets used",
       "Explains why its present home doesn’t work",
@@ -1327,7 +1327,7 @@ ICA.addUnit({
      "No, because together they can make a poisonous gas"
     ],
     "answer": 2,
-    "reveal": "**No, not even a little.** Bleach and an acid such as vinegar can make chlorine gas, which hurts the eyes and lungs. Many people have never been told. In a survey of 502 adults in the United States in May 2020, 39 percent had done at least one risky thing with cleaners or disinfectants. So if this surprised you, you’re in very good company. By the end of this lesson, you’ll know all the pairs to keep apart."
+    "reveal": "**No, not even a little.** Bleach and an acid such as vinegar can make chlorine gas, which hurts the eyes and lungs. Many people have never been told. In a survey of 502 adults in the United States in May 2020, 39 percent had done at least one risky thing with cleaners or disinfectants. So if this surprised you, you’re far from alone. By the end of this lesson, you’ll know all the pairs to keep apart."
    },
    "learn": [
     {
@@ -1338,7 +1338,7 @@ ICA.addUnit({
       },
       "She filled a sink with a bleach mix, vinegar and hot water, and put everything in to soak. Soon it was hard to breathe, and she was taken to a hospital.",
       "The US health agency CDC told her story in a report. From January to March 2020, poison centers in the country had 45,550 calls about cleaners and disinfectants. That was about 20 percent more than the year before. Two ordinary bottles can do this to a careful person. (And cleaners never belong on food.)",
-      "So here’s the calm version. **Most of your home needs only soap, water and a cloth.** Stronger products have their moments. They work best one at a time."
+      "So here’s the calm version. **Most of your home needs only soap, water and a cloth.** Stronger products are sometimes useful. They work best one at a time."
      ]
     },
     {
@@ -1407,7 +1407,7 @@ ICA.addUnit({
     {
      "h": "The bottles that must never meet",
      "body": [
-      "Learn this picture once, and you’re set for life.",
+      "Learn this picture once, and you’ll know it for life.",
       {
        "fig": "<svg viewBox=\"0 0 340 312\"><rect class=\"d-rose\" x=\"8\" y=\"118\" width=\"100\" height=\"64\" rx=\"4\" stroke-width=\"2\"/><text x=\"58\" y=\"146\" text-anchor=\"middle\" font-weight=\"700\">Bleach</text><text class=\"s\" x=\"58\" y=\"164\" text-anchor=\"middle\">never with…</text><rect class=\"d-panel\" x=\"186\" y=\"8\" width=\"146\" height=\"46\" rx=\"4\" stroke-width=\"2\"/><text x=\"259\" y=\"28\" text-anchor=\"middle\" font-weight=\"700\">Ammonia</text><text class=\"s\" x=\"259\" y=\"45\" text-anchor=\"middle\">some glass cleaners</text><path class=\"d-rosel\" d=\"M108 150 L182 31\" stroke-width=\"3\" fill=\"none\"/><rect class=\"d-panel\" x=\"186\" y=\"66\" width=\"146\" height=\"46\" rx=\"4\" stroke-width=\"2\"/><text x=\"259\" y=\"86\" text-anchor=\"middle\" font-weight=\"700\">Acids</text><text class=\"s\" x=\"259\" y=\"103\" text-anchor=\"middle\">vinegar, descaler</text><path class=\"d-rosel\" d=\"M108 150 L182 89\" stroke-width=\"3\" fill=\"none\"/><rect class=\"d-panel\" x=\"186\" y=\"124\" width=\"146\" height=\"46\" rx=\"4\" stroke-width=\"2\"/><text x=\"259\" y=\"144\" text-anchor=\"middle\" font-weight=\"700\">Alcohol</text><text class=\"s\" x=\"259\" y=\"161\" text-anchor=\"middle\">rubbing alcohol</text><path class=\"d-rosel\" d=\"M108 150 L182 147\" stroke-width=\"3\" fill=\"none\"/><rect class=\"d-panel\" x=\"186\" y=\"182\" width=\"146\" height=\"46\" rx=\"4\" stroke-width=\"2\"/><text x=\"259\" y=\"202\" text-anchor=\"middle\" font-weight=\"700\">Other cleaners</text><text class=\"s\" x=\"259\" y=\"219\" text-anchor=\"middle\">toilet, drain, oven</text><path class=\"d-rosel\" d=\"M108 150 L182 205\" stroke-width=\"3\" fill=\"none\"/><rect class=\"d-sage\" x=\"8\" y=\"246\" width=\"324\" height=\"56\" rx=\"4\" stroke-width=\"2\"/><text x=\"170\" y=\"270\" text-anchor=\"middle\" font-weight=\"700\">Bleach mixes with water only.</text><text class=\"s\" x=\"170\" y=\"289\" text-anchor=\"middle\">Use the amount on the label.</text></svg>",
        "alt": "Bleach is on the left. Red lines connect it to four things that it must never be mixed with: ammonia, found in some glass cleaners; acids, such as vinegar and descaler; alcohol, such as rubbing alcohol; and other cleaners for toilets, drains or ovens. Below: bleach mixes with water only.",
@@ -1450,7 +1450,7 @@ ICA.addUnit({
     {
      "h": "If something goes wrong",
      "body": [
-      "You may never need this. Read it once anyway, and it’ll be there.",
+      "You may never need this. Read it once anyway, and you’ll remember it if you ever need it.",
       {
        "ol": [
         "**Strong smell, stinging eyes or coughing?** Leave the room at once and get to fresh air. Take other people and pets with you.",
@@ -1778,7 +1778,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "Ten calm breaths, one shelf. You’re only reading labels today.",
+    "intro": "You only need one shelf and ten calm breaths. You’re only reading labels today.",
     "tasks": [
      {
       "t": "Meet your bottles",
@@ -1934,7 +1934,7 @@ ICA.addUnit({
         "Take a photo, and look again in two weeks."
        ]
       },
-      "What about bleach? EPA doesn’t recommend it as a routine part of mold cleanup. Soap, elbow grease and a dry wall do the main work. If you buy a mold spray, use only that product, and follow the label. Many of them contain bleach, so the rules from the last lesson count here too.",
+      "What about bleach? EPA doesn’t recommend it as a routine part of mold cleanup. Soap, some scrubbing and a dry wall do the main work. If you buy a mold spray, use only that product, and follow the label. Many of them contain bleach, so the rules from the last lesson count here too.",
       "Things that soak up water, such as ceiling tiles, carpet or a soft mattress, may have to go. Mold grows deep inside, and wiping can’t reach it."
      ]
     },
@@ -2351,7 +2351,7 @@ ICA.addUnit({
      "About 11,000 liters, many bathtubs"
     ],
     "answer": 2,
-    "reveal": "**About 11,000 liters.** The US Environmental Protection Agency says that one drip per second can waste more than 3,000 US gallons a year. Small things add up, in both directions. A repair that takes one evening can save a small swimming pool."
+    "reveal": "**About 11,000 liters.** The US Environmental Protection Agency says that one drip per second can waste more than 3,000 US gallons a year. Small things add up, both when you waste water and when you save it. A repair that takes one evening can save enough water for a small swimming pool."
    },
    "learn": [
     {
@@ -2372,7 +2372,7 @@ ICA.addUnit({
         "**Do you rent?** Ask first. Many repairs are the owner’s job, and the owner should pay for them. A loose cupboard screw is usually fine to tighten.",
         "**Take a photo.** It shows how things looked before you started.",
         "**Know how to stop the water.** Look for a small handle or screw under the sink and beside the toilet. This is a **[[life-shutoff-valve|shutoff valve]]**. There’s also a main one for the whole home. Usually you turn it clockwise to close it.",
-        "**Put a towel and a bowl under your work.** Close the drain, or small screws will visit the sea.",
+        "**Put a towel and a bowl under your work.** Close the drain, or small screws will fall in and end up in the sea.",
         "**Change one thing, then test.**"
        ]
       },
@@ -2388,7 +2388,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 194\"><rect class=\"d-panel\" x=\"6\" y=\"8\" width=\"100\" height=\"120\" rx=\"6\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"42\" y=\"18\" width=\"56\" height=\"100\" rx=\"2\" stroke-width=\"2\"/><rect class=\"d-panel\" x=\"42\" y=\"58\" width=\"42\" height=\"20\" rx=\"2\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M24 68 H68\" stroke-width=\"6\" fill=\"none\"/><path class=\"d-ink\" d=\"M24 58 V78\" stroke-width=\"5\" fill=\"none\"/><text x=\"56\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">1</text><text class=\"s\" x=\"56\" y=\"166\" text-anchor=\"middle\">the hole is</text><text class=\"s\" x=\"56\" y=\"182\" text-anchor=\"middle\">too wide</text><rect class=\"d-panel\" x=\"120\" y=\"8\" width=\"100\" height=\"120\" rx=\"6\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"156\" y=\"18\" width=\"56\" height=\"100\" rx=\"2\" stroke-width=\"2\"/><rect class=\"d-panel\" x=\"156\" y=\"58\" width=\"42\" height=\"20\" rx=\"2\" stroke-width=\"2\"/><path class=\"d-rosel\" d=\"M150 62 H196\" stroke-width=\"4\" fill=\"none\"/><path class=\"d-rosel\" d=\"M150 68 H196\" stroke-width=\"4\" fill=\"none\"/><path class=\"d-rosel\" d=\"M150 74 H196\" stroke-width=\"4\" fill=\"none\"/><text x=\"170\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">2</text><text class=\"s\" x=\"170\" y=\"166\" text-anchor=\"middle\">fill it with</text><text class=\"s\" x=\"170\" y=\"182\" text-anchor=\"middle\">wood and glue</text><rect class=\"d-panel\" x=\"234\" y=\"8\" width=\"100\" height=\"120\" rx=\"6\" stroke-width=\"2\"/><rect class=\"d-gold\" x=\"270\" y=\"18\" width=\"56\" height=\"100\" rx=\"2\" stroke-width=\"2\"/><rect class=\"d-rose\" x=\"270\" y=\"58\" width=\"42\" height=\"20\" rx=\"2\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M262 68 H306\" stroke-width=\"6\" fill=\"none\"/><path class=\"d-ink\" d=\"M262 58 V78\" stroke-width=\"5\" fill=\"none\"/><text x=\"284\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\">3</text><text class=\"s\" x=\"284\" y=\"166\" text-anchor=\"middle\">now the screw</text><text class=\"s\" x=\"284\" y=\"182\" text-anchor=\"middle\">can hold</text></svg>",
        "alt": "Three steps, seen from the side. One: a screw in a hole that is too wide for it. Two: thin sticks of wood with glue fill the hole. Three: the screw goes into the new wood and holds.",
-       "cap": "New wood in an old hole. The screw needs something to bite."
+       "cap": "New wood in an old hole. The screw needs something to hold on to."
       },
       {
        "ol": [
@@ -2413,7 +2413,7 @@ ICA.addUnit({
       {
        "fig": "<svg viewBox=\"0 0 340 262\"><defs><marker id=\"h1u2l5a\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-rosef\" d=\"M0 0 L10 5 L0 10z\"/></marker></defs><path class=\"d-panel\" d=\"M40 60 H300 L276 150 H190 V168 H150 V150 H64 Z\" stroke-width=\"2\"/><path class=\"d-lup\" d=\"M50 98 H290 L276 150 H64 Z\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M150 150 V200 M190 150 V200\" stroke-width=\"2\" fill=\"none\"/><rect class=\"d-gold\" x=\"150\" y=\"196\" width=\"40\" height=\"18\" rx=\"4\" stroke-width=\"2\"/><path class=\"d-rose\" d=\"M134 150 C134 118 206 118 206 150 Z\" stroke-width=\"2\"/><path class=\"d-ink\" d=\"M170 122 V22\" stroke-width=\"6\" fill=\"none\"/><path class=\"d-rosel\" d=\"M206 30 V68\" stroke-width=\"3.5\" fill=\"none\" marker-end=\"url(#h1u2l5a)\"/><path class=\"d-rosel\" d=\"M224 68 V30\" stroke-width=\"3.5\" fill=\"none\" marker-end=\"url(#h1u2l5a)\"/><rect class=\"d-sage\" x=\"262\" y=\"74\" width=\"24\" height=\"14\" rx=\"3\" stroke-width=\"2\"/><text class=\"s\" x=\"236\" y=\"48\">push and pull</text><text class=\"s\" x=\"66\" y=\"116\">water covers</text><text class=\"s\" x=\"66\" y=\"132\">the cup</text><text class=\"s\" x=\"204\" y=\"210\">the clog</text><text class=\"s\" x=\"170\" y=\"238\" text-anchor=\"middle\">Wet cloth in the overflow hole (green):</text><text class=\"s\" x=\"170\" y=\"254\" text-anchor=\"middle\">now the pressure goes to the clog.</text></svg>",
        "alt": "A sink from the side. A plunger stands over the drain, and water covers its rubber cup. Arrows show push and pull. A cloth blocks the small overflow hole near the top of the sink. The clog is in the pipe below.",
-       "cap": "The water carries your push down to the clog. Air would only squash."
+       "cap": "The water carries your push down to the clog. Air would only get squashed."
       },
       {
        "ol": [
@@ -2428,12 +2428,12 @@ ICA.addUnit({
       {
        "warn": "**Never use a plunger after a chemical drain cleaner.** The liquid can splash into your eyes. Tell the plumber too, if you’ve used one. And never put a second cleaner on top of the first."
       },
-      "If three rounds don’t help, or if other drains gurgle at the same time, stop. The clog is deeper, and it may not even be yours. In an apartment building, tell the owner.",
+      "If three rounds don’t help, or if other drains gurgle at the same time, stop. The clog is deeper, and it may not even be in your own pipes. In an apartment building, tell the owner.",
       "Use a different plunger for the toilet, and keep it there. There’s a longer guide here too: [How to clear a clogged sink drain](https://www.thisoldhouse.com/plumbing/how-to-clear-a-clogged-sink-drain), from This Old House."
      ]
     },
     {
-     "h": "Repair 3: does the toilet whisper?",
+     "h": "Repair 3: does the toilet leak quietly?",
      "body": [
       "Some toilets leak from the tank into the bowl, day and night, without a sound. This test finds out. It works for toilets with a water tank.",
       {
@@ -2461,7 +2461,7 @@ ICA.addUnit({
     {
      "h": "The stop list",
      "body": [
-      "Some jobs are never practice. If you see one of these, stopping is the most important part of the repair.",
+      "Some jobs are never for practice. If you see one of these, stopping is the most important part of the repair.",
       {
        "table": [
         [
@@ -2494,7 +2494,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "For gas, countries give slightly different advice. Some say to open doors and windows, and to turn off the gas if it’s safe. Others say not to stop for the windows or the meter. So get out, call from outside, and follow your local gas company’s advice. Look it up today, while everything smells of dinner.",
+      "For gas, countries give slightly different advice. Some say to open doors and windows, and to turn off the gas if it’s safe. Others say not to stop for the windows or the meter. So get out, call from outside, and follow your local gas company’s advice. Look it up today, while all is well and the only smell is dinner.",
       "**Leave all wiring and all gas work to licensed people.** In many countries that’s also the law.",
       "**Old buildings need one more question: what’s in this wall?** Old paint can contain lead. Old boards, tiles and pipe covers can contain asbestos. The dust is the danger. So don’t drill, sand or break old material until someone who knows has checked it."
      ]
@@ -2541,7 +2541,7 @@ ICA.addUnit({
         [
          "D",
          "Fix it",
-         "Snug the screw. If it spins, use the toothpick trick"
+         "Tighten the screw. If it spins, use the toothpick trick"
         ]
        ]
       },
@@ -3051,7 +3051,7 @@ ICA.addUnit({
         ],
         [
          "**Full of things that can’t move**",
-         "Work with time instead: a tray, a folding table, a bed that becomes a sofa"
+         "Use the same space at different times: a tray, a folding table, a bed that becomes a sofa"
         ]
        ]
       },
@@ -4365,7 +4365,7 @@ ICA.addUnit({
     ],
     "pro": [
      "**Draw a [[life-floor-plan|floor plan]].** Let 2 cm be 1 meter. Mark the door’s swing, the window, the sockets and the radiators. Then move paper furniture.",
-     "**Use time as space.** A bed becomes a sofa, and a desk becomes a table, if the change takes only one or two moves.",
+     "**Use one space at different times.** A bed becomes a sofa, and a desk becomes a table, if the change takes only one or two moves.",
      "**Test in the real room.** Move one piece, and live with it for two days."
     ]
    }

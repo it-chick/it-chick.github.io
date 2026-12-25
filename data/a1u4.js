@@ -854,7 +854,7 @@ ICA.addUnit({
     ]},
     {h:"Check Your turn 2", body:[
       {ex:"Take 1: I paused in the right places, but “nine” and “five” had the same strength, so the contrast didn’t come through. Take 2: I made NINE long and high, and FIVE lower and shorter after “not”. It sounded like a real correction.", label:"Model notes on Your turn 2"},
-      "In a contrast, the first focus (NINE) often carries the most weight, and the second (FIVE) is a little lower. Lesson 8 shows how the pitch moves at the ends of groups."
+      "In a contrast, the first focus (NINE) is often the strongest, and the second (FIVE) is a little lower. Lesson 8 shows how the pitch moves at the ends of groups."
     ]},
     {h:"Your turn 3: move the focus", body:[
       {h:"Your turn 3"},
@@ -1217,7 +1217,7 @@ ICA.addUnit({
    ],
    apply:{intro:"Listen to and use endings in real life this week. You can do this at any time and come back to the lesson later.",
     tasks:[
-     {t:"Endings in the wild", how:[
+     {t:"Endings in real life", how:[
        "Listen to one news reader, podcast host or colleague for a while. Notice where their pitch falls.",
        "In one real situation, give a list (a shopping list, steps, items for a meeting) with a clear fall on the last item.",
        "Ask one choice question with a fall on the last option, and notice whether the answer is a choice."],
@@ -1261,7 +1261,7 @@ ICA.addUnit({
         "**Step 3, quick:** say it a little faster than normal. Repeat three times.",
         "**If a sound goes wrong, step down** one level and repeat until it is correct again."
       ]},
-      "Most people stop at step 2 for real use. Step 3 is a stretch: it makes normal speed feel easier afterward."
+      "Most people stop at step 2 for real use. Step 3 is an extra challenge: it makes normal speed feel easier afterward."
     ]},
     {h:"Tongue twisters as targets", body:[
       "A [[tongue-twister|tongue twister]] is a phrase built to make similar sounds hard to keep apart. Use them as targets for one skill, not as a race:",
@@ -1382,7 +1382,7 @@ ICA.addUnit({
   /* ===================== LESSON 10 · Names, numbers, dates and spelling ===================== */
   {id:"a1u4-l10", title:"Names, numbers, dates and spelling", minutes:60,
    hook:{q:"A colleague in the United States writes a meeting date as 04/05. How will many colleagues in the UK, India or Australia read it?", options:["April 5","May 4","April 2005","May 2004"], answer:1,
-     reveal:"**May 4.** In the US, the month usually comes first (04/05 means April 5). In many other countries, the day comes first (04/05 means 4 May). The same problem happens in speech when people say dates as numbers. The safe habit is simple: say the month’s name. This lesson is about the details where messages most often break: names, numbers, dates, spellings and addresses."},
+     reveal:"**May 4.** In the US, the month usually comes first (04/05 means April 5). In many other countries, the day comes first (04/05 means 4 May). The same problem happens in speech when people say dates as numbers. The safe habit is simple: say the month’s name. This lesson is about the details where messages most often go wrong: names, numbers, dates, spellings and addresses."},
    goals:[
      "Say names so that listeners can catch and remember them",
      "Group and confirm numbers, prices, dates and times",
@@ -1390,7 +1390,7 @@ ICA.addUnit({
      "Say email addresses clearly, and use check-backs to confirm details"
    ],
    learn:[
-    {h:"Details are where messages break", body:[
+    {h:"Details are where messages go wrong", body:[
       {lead:"Listeners can guess most words from context. They can’t guess a name or a number."},
       "In lesson 2, every lost detail in the clinic message was a name, a number or a date. These details are unpredictable: “Thursday” could be any day, “0187” could be any digits. So they need three things: **time** (slow down), **shape** (group them) and a **check** (confirm them).",
       {tip:"All names, numbers and addresses in this lesson are for practice. Use them, not your own. If you want to practice your own name, say it aloud; you don’t need to record or type it anywhere."}

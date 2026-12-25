@@ -439,12 +439,12 @@ ICA.addUnit({
         [
          "Fiber",
          "What it’s like",
-         "Think twice when…"
+         "Be careful when…"
         ],
         [
          "Cotton",
          "Takes up water, strong, doesn’t melt",
-         "You want a stretchy hat: cotton has little spring"
+         "You want a stretchy hat: cotton doesn’t stretch much"
         ],
         [
          "Acrylic",
@@ -453,7 +453,7 @@ ICA.addUnit({
         ],
         [
          "Wool",
-         "Warm and springy, kind to uneven stitches",
+         "Warm and stretchy, kind to uneven stitches",
          "It will go in a hot wash: it can shrink and turn to felt"
         ],
         [
@@ -467,7 +467,7 @@ ICA.addUnit({
       {
        "warn": "Anything for hot pans needs to be cotton or wool, with no acrylic or polyester in it. It also has to be thick, without holes. Lacy stitches let the heat through."
       },
-      "There are many more fibers, such as alpaca, from the animals of the Andes, and mohair, from goats. They’re lovely, and fluffy. Fluff hides the stitches, so let them wait for a few weeks."
+      "There are many more fibers, such as alpaca, from the animals of the Andes, and mohair, from goats. They’re lovely, and fluffy. Fluff hides the stitches, so save them for a few weeks from now."
      ]
     },
     {
@@ -490,7 +490,7 @@ ICA.addUnit({
         ],
         [
          "2 Hook",
-         "A size to try first, not an order"
+         "A size to try first, not a rule"
         ],
         [
          "3 Weight and length",
@@ -951,7 +951,7 @@ ICA.addUnit({
      "h": "Two hands, two jobs",
      "body": [
       {
-       "lead": "Your first minutes with a hook feel like brushing your teeth with the other hand. Everything is slow, and your fingers have opinions."
+       "lead": "Your first minutes with a hook feel like brushing your teeth with the other hand. Everything is slow, and your fingers don’t do what you tell them."
       },
       "It gets easier, because each hand has one clear job.",
       {
@@ -1424,7 +1424,7 @@ ICA.addUnit({
     }
    ],
    "apply": {
-    "intro": "A little practice for your hands. Two songs are enough.",
+    "intro": "A little practice for your hands. The length of two songs is enough.",
     "tasks": [
      {
       "t": "Find your path",
@@ -2317,7 +2317,7 @@ ICA.addUnit({
       },
       "Say it while you work: *over, in, out, three. Over, two. Over, one.*",
       {
-       "h": "And the neighbors"
+       "h": "And two similar stitches"
       },
       {
        "table": [
@@ -3501,7 +3501,7 @@ ICA.addUnit({
          "url": "https://www.youtube.com/watch?v=RolXbAXzxqY"
         }
        ],
-       "note": "These two are about reading, so they work for both hands."
+       "note": "These two are about reading, so they’re the same for left-handed and right-handed people."
       }
      ]
     },
@@ -3548,7 +3548,7 @@ ICA.addUnit({
        "h": "Do I have enough yarn?"
       },
       "Weigh a swatch on a kitchen scale. Suppose that a swatch of 8 × 6 cm weighs 5 g. That’s 48 square centimeters. The cloth has 20 × 20 = 400.",
-      "400 ÷ 48 is about 8.3. So the cloth needs about 8.3 × 5 g = **42 g**. Add a little for the ends. A 50 g ball is enough, just.",
+      "400 ÷ 48 is about 8.3. So the cloth needs about 8.3 × 5 g = **42 g**. Add a little for the ends. A 50 g ball is just enough.",
       {
        "h": "Your turn 2"
       },
@@ -3601,7 +3601,7 @@ ICA.addUnit({
        ]
       },
       {
-       "key": "You came to this unit with a loop. You’re leaving with a language. Make something small, and give it to someone, or keep it. You’ve earned a coaster."
+       "key": "You started this unit with one loop. Now you can read a whole new language. Make something small, and give it to someone, or keep it. You’ve earned a coaster."
       },
       {
        "h": "Key terms"
@@ -4090,7 +4090,7 @@ ICA.addUnit({
    "id": "h1u11-q10",
    "lesson": "h1u11-l1",
    "level": 2,
-   "q": "Two balls both weigh 100 g. Ball A has 400 m, and ball B has 100 m. What follows?",
+   "q": "Two balls both weigh 100 g. Ball A has 400 m, and ball B has 100 m. What does that tell you?",
    "options": [
     {
      "t": "A is the thinner yarn",

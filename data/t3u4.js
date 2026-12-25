@@ -79,7 +79,7 @@ ICA.addUnit({
     {h:"Sort the bars, unless the order means something", body:[
       "Wilke’s chapter on amounts gives three habits for bar charts:",
       {list:[
-        "**Sort unordered categories by value.** Cake types, towns and charities have no natural order. Alphabetical order makes a jagged skyline. Sorted bars show the ranking at a glance.",
+        "**Sort unordered categories by value.** Cake types, towns and charities have no natural order. Alphabetical order makes the bars jump up and down in length. Sorted bars show the ranking at a glance.",
         "**Keep natural orders.** Months, age bands and survey answers (disagree → agree) already have an order. Sorting them by value would scramble it.",
         "**Turn bars sideways for long labels.** Horizontal bars let names like “Community health center” fit on one line instead of tilting."
       ]},
@@ -413,7 +413,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 4 · Lines, scatterplots and small multiples ===================== */
   {id:"t3u4-l8", title:"Lines, scatterplots and small multiples", minutes:80,
-   hook:{q:"A guess before you start. A line chart joins the average rents of five towns, which are listed along the bottom in alphabetical order. The line rises from left to right. What does the rise tell you?", options:["Rents are going up over time","Nothing useful about rents","The towns on the right are bigger","The data must be wrong"], answer:1, reveal:"**Nothing useful.** A line says “these points come in an order, and values change between them”. Alphabetical order is not a real order for towns, so the rise is an accident of spelling. This lesson is about charts for relationships and change: scatterplots, line charts, and small multiples for many groups. It ends with a way to choose a chart, starting from your question."},
+   hook:{q:"A guess before you start. A line chart joins the average rents of five towns, which are listed along the bottom in alphabetical order. The line rises from left to right. What does the rise tell you?", options:["Rents are going up over time","Nothing useful about rents","The towns on the right are bigger","The data must be wrong"], answer:1, reveal:"**Nothing useful.** A line says “these points come in an order, and values change between them”. Alphabetical order is not a real order for towns, so the rise only comes from how the names are spelled. This lesson is about charts for relationships and change: scatterplots, line charts, and small multiples for many groups. It ends with a way to choose a chart, starting from your question."},
    goals:[
      "Use a scatterplot to see whether two quantities go together",
      "Join points with a line only when their order means something",
@@ -481,7 +481,7 @@ ICA.addUnit({
         "**“Any points can be joined with a line.”** Only when the order along the bottom means something, such as time.",
         "**“Dots that rise together prove cause.”** They show that two things go together. Something else may drive both.",
         "**“Each panel should fill its own box.”** Panels with different axes can’t be compared. Use one shared axis.",
-        "**“More data in one chart is more informative.”** Past a point, readers can’t follow it. Split it into small multiples or several charts."
+        "**“More data in one chart is more informative.”** After a certain point, readers can’t follow it. Split it into small multiples or several charts."
       ]}
     ]}
    ],
@@ -564,13 +564,13 @@ ICA.addUnit({
       "Proportional ink doesn’t stop you showing a small change. If the change is the story, chart the change: one bar of +350, starting at zero. Wilke charts the change in median income between two years this way, with bars going down from zero for decreases. Every bar is honest, because what it measures is the change."
     ]},
     {h:"Dot plots can start near the data", body:[
-      "Sometimes the differences are the point, and bars from zero bury them. In Wilke’s example of life expectancy, the bars are long and nearly identical, so the eye drifts to the middle of the bars instead of their ends.",
+      "Sometimes the differences are the point, and bars from zero hide them. In Wilke’s example of life expectancy, the bars are long and nearly identical, so the eye drifts to the middle of the bars instead of their ends.",
       "A [[dot-plot|dot plot]] shows each value by position only. No length claims to be the value, so the axis can start near the data.",
       {fig:'<svg viewBox="0 0 340 402"><text x="170" y="18" text-anchor="middle">Buses on time, % (practice data)</text><text class="s" x="170" y="40" text-anchor="middle">Bars from 0: the differences vanish</text><text class="s" x="72" y="65" text-anchor="end">Route A</text><rect class="d-lup" x="78" y="52" width="223.2" height="15" stroke-width="1.2"/><text class="s" x="72" y="87" text-anchor="end">Route B</text><rect class="d-lup" x="78" y="74" width="218.4" height="15" stroke-width="1.2"/><text class="s" x="72" y="109" text-anchor="end">Route C</text><rect class="d-lup" x="78" y="96" width="211.2" height="15" stroke-width="1.2"/><text class="s" x="72" y="131" text-anchor="end">Route D</text><rect class="d-lup" x="78" y="118" width="206.4" height="15" stroke-width="1.2"/><text class="s" x="72" y="153" text-anchor="end">Route E</text><rect class="d-lup" x="78" y="140" width="201.6" height="15" stroke-width="1.2"/><text class="s" x="72" y="175" text-anchor="end">Route F</text><rect class="d-lup" x="78" y="162" width="194.4" height="15" stroke-width="1.2"/><path class="d-ink" d="M78,48 L78,186 L318,186" fill="none" stroke-width="1.5"/><text class="s" x="78" y="201" text-anchor="middle">0</text><text class="s" x="198" y="201" text-anchor="middle">50</text><text class="s" x="318" y="201" text-anchor="middle">100</text><text class="s" x="170" y="230" text-anchor="middle">Dots on 80–95: the ranking is clear</text><path class="d-soft" d="M78,238 L78,374" stroke-width="1"/><path class="d-soft" d="M158,238 L158,374" stroke-width="1"/><path class="d-soft" d="M238,238 L238,374" stroke-width="1"/><path class="d-soft" d="M318,238 L318,374" stroke-width="1"/><text class="s" x="72" y="255" text-anchor="end">Route A</text><circle class="d-lup" cx="286" cy="251" r="6" stroke-width="2"/><text class="s" x="296" y="255">93</text><text class="s" x="72" y="277" text-anchor="end">Route B</text><circle class="d-lup" cx="254" cy="273" r="6" stroke-width="2"/><text class="s" x="264" y="277">91</text><text class="s" x="72" y="299" text-anchor="end">Route C</text><circle class="d-lup" cx="206" cy="295" r="6" stroke-width="2"/><text class="s" x="216" y="299">88</text><text class="s" x="72" y="321" text-anchor="end">Route D</text><circle class="d-lup" cx="174" cy="317" r="6" stroke-width="2"/><text class="s" x="184" y="321">86</text><text class="s" x="72" y="343" text-anchor="end">Route E</text><circle class="d-lup" cx="142" cy="339" r="6" stroke-width="2"/><text class="s" x="132" y="343" text-anchor="end">84</text><text class="s" x="72" y="365" text-anchor="end">Route F</text><circle class="d-lup" cx="94" cy="361" r="6" stroke-width="2"/><text class="s" x="104" y="365">81</text><path class="d-ink" d="M78,376 L318,376" stroke-width="1.5"/><text class="s" x="78" y="391" text-anchor="middle">80</text><text class="s" x="158" y="391" text-anchor="middle">85</text><text class="s" x="238" y="391" text-anchor="middle">90</text><text class="s" x="318" y="391" text-anchor="middle">95</text></svg>', alt:"Two charts of the share of buses on time on six routes (practice data): A 93%, B 91%, C 88%, D 86%, E 84%, F 81%. In the top chart, bars from 0 to 100 look almost the same length. In the bottom chart, dots on an axis from 80 to 95 spread out and the ranking is clear.", cap:"Same six numbers. The dot plot’s axis starts at 80 and says so."},
       {list:[
         "**Sort the categories by value**, as with bars.",
         "**Label the axis start clearly.** Readers should see at a glance that it starts at 80, not 0.",
-        "**Don’t sneak the bars back.** A thick stick from the axis to each dot brings length back as a claim about the value. If you draw sticks, start them at zero."
+        "**Don’t bring the bars back by accident.** A thick stick from the axis to each dot makes readers judge the value by length again. If you draw sticks, start them at zero."
       ]},
       {h:"Your turn 3"},
       "Press **Clear** in the Scratchpad and type this dot plot of the bus routes. The second line prints the axis labels: two spaces, then 80, 85, 90 and 95 with 8 spaces between each pair. Don’t type the four spaces at the start of the last two lines: the Lab adds them after the colon at the end of the `for` line.",
@@ -589,9 +589,9 @@ ICA.addUnit({
         ["How big is the change compared with the total?","Include zero, or chart the percentage change"],
         ["Is this small wobble important?","Add context: a longer period, a target line or the usual range"]
       ]},
-      "One thing breaks the permission to zoom: shading. Wilke shows a share price that fell by about $15 and looked like a collapse. The axis started at $110, and the area under the line was shaded. The shading turned the line into an area, and an area must start at zero. Drop the fill, or use a wider range.",
+      "One thing means you can’t zoom in: shading. Wilke shows a share price that fell by about $15 and looked like a collapse. The axis started at $110, and the area under the line was shaded. The shading turned the line into an area, and an area must start at zero. Drop the fill, or use a wider range.",
       "The UK Government Analysis Function’s chart guidance agrees. It calls breaking the axis of a bar chart “problematic” and suggests a different chart instead. Breaking a line chart’s axis is acceptable when necessary, if the break is obvious and the text mentions it.",
-      {tip:"Whatever range you choose, say it: “Note: the axis starts at 36 °C.” Honest zooming is labeled zooming."},
+      {tip:"Whatever range you choose, say it: “Note: the axis starts at 36 °C.” If you zoom in honestly, you label it."},
       {h:"Your app chooses an axis for you"},
       "Spreadsheet apps choose the axis range from the data. When all the values are large and close, some apps start a bar chart’s axis above zero by themselves. Check the lowest number on the value axis every time. On a computer, every major app lets you type the minimum yourself (the steps are in the Apply task). The phone apps have fewer axis settings."
     ]},
@@ -674,7 +674,7 @@ ICA.addUnit({
       "This program draws the doubling membership from the figure as text bars on a linear scale. Each `#` stands for 100 members:",
       {code:['members = [50, 100, 200, 400, 800, 1600, 3200]','for m in members:','    print(str(m).rjust(4), "#" * (m // 100))'].join("\n"), lang:"py", label:"linear.py", pylab:"pl-hello"},
       {ex:"  50 \n 100 #\n 200 ##\n 400 ####\n 800 ########\n1600 ################\n3200 ################################", label:"What it prints", mono:true},
-      "The early months almost vanish, and the last bar shoots off. That is the curve in the figure, turned on its side.",
+      "The early months almost vanish, and the last bar is suddenly very long. That is the curve in the figure, turned on its side.",
       {h:"Your turn 2"},
       "Tap **Try in Python Lab** above `linear.py`. Now make it a log scale. Add `import math` as a new first line. Then change the last line so that the bar uses the number of doublings instead of the number of members:",
       {code:'    print(str(m).rjust(4), "#" * round(math.log2(m / 50) * 4))', lang:"py", label:"The new last line"},
@@ -1035,7 +1035,7 @@ ICA.addUnit({
         ["Bar axis not at zero","Exaggerates differences","Start at 0, or use dots (Lesson 5)"],
         ["Circles or icons scaled by width","Doubling looks like ×4","Scale the area, or use bars"],
         ["3D and perspective","Front parts look bigger","Flat 2D"],
-        ["A chosen start or end date","A blip becomes “the trend”","Show the full period, or explain"],
+        ["A chosen start or end date","One short change looks like “the trend”","Show the full period, or explain"],
         ["Running totals","Always rise, hiding slowdowns","Show each period’s value"],
         ["Totals on a map","Big populations dominate","Map rates per person"],
         ["Different scales in side-by-side panels","Small changes look as big as large ones","Shared axes (Lesson 4)"],
@@ -1180,10 +1180,10 @@ ICA.addUnit({
       {h:"Answer to Your turn 2"},
       {ex:"A: 17 to 23\nB: 22 to 28\nDifference: 0.76 to 9.24", label:"Expected output", mono:true},
       "The ranges overlap, from 22 to 23. Yet the range for the difference, about 0.8 to 9.2, doesn’t include 0. So the data suggest a real difference, even though the bars overlap. Overlap is a poor test.",
-      "Experts read error bars quickly, but many readers take them as hard walls: “the true value can’t be outside”. For general readers, Wilke suggests other displays:",
+      "Experts read error bars quickly, but many readers see them as strict limits: “the true value can’t be outside”. For general readers, Wilke suggests other displays:",
       {list:[
         "**[[frequency-framing|Frequency framing]]**: show a chance as counts, such as 13 filled squares out of 100 for a 13% chance.",
-        "**Graded error bars**: several confidence levels at once, darker for the narrower ones. The range then reads as “more and less likely”, not as a wall.",
+        "**Graded error bars**: several confidence levels at once, darker for the narrower ones. The range then reads as “more and less likely”, not as a strict limit.",
         "**Words with the numbers**: “between 6.6 and 7.4 hours, most likely around 7”.",
         "**Animations online**: one equally likely result after another, so readers see the outcome change."
       ]},
@@ -1200,7 +1200,7 @@ ICA.addUnit({
         "**“Error bars show the lowest and highest values.”** They usually show an SD, an SE or a confidence interval, and the label should say which.",
         "**“SD and SE are the same thing.”** SD describes individuals; SE describes how precisely the average is known. The SD bar is √n times as long.",
         "**“A bigger sample shrinks the spread of the data.”** It shrinks the SE and the confidence interval, not the SD.",
-        "**“Showing uncertainty makes a chart look weak.”** It tells readers how much weight the numbers can bear."
+        "**“Showing uncertainty makes a chart look weak.”** It tells readers how much they can trust the numbers."
       ]}
     ]}
    ],
@@ -1268,7 +1268,7 @@ ICA.addUnit({
       {fig:'<svg viewBox="0 0 340 318"><text x="10" y="20">Visits bounced back after the summer</text><text x="10" y="37">closure and ended the year at a high</text><text class="s" x="10" y="56">Library visits per month, thousands, 2025</text><path class="d-soft" d="M36,250 L290,250" stroke-width="1"/><text class="s" x="30" y="254" text-anchor="end">0</text><path class="d-soft" d="M36,207.5 L290,207.5" stroke-width="1"/><text class="s" x="30" y="211.5" text-anchor="end">2</text><path class="d-soft" d="M36,165 L290,165" stroke-width="1"/><text class="s" x="30" y="169" text-anchor="end">4</text><path class="d-soft" d="M36,122.5 L290,122.5" stroke-width="1"/><text class="s" x="30" y="126.5" text-anchor="end">6</text><path class="d-soft" d="M36,80 L290,80" stroke-width="1"/><text class="s" x="30" y="84" text-anchor="end">8</text><rect class="d-gold" x="145.5" y="74" width="35.1" height="176" stroke-width="0" fill-opacity="0.8"/><text class="s" x="188" y="88">Closed for</text><text class="s" x="188" y="102">repairs</text><path class="d-lup" d="M36,160.8 L59.1,156.5 L82.2,152.2 L105.3,154.4 L128.4,148 L151.5,188.4 L174.5,216 L197.6,145.9 L220.7,135.2 L243.8,131 L266.9,126.8 L290,120.4" fill-opacity="0" stroke-width="2.5"/><circle class="d-lup" cx="290" cy="120.4" r="5" stroke-width="2.5"/><text x="299" y="124.4">6.1</text><path class="d-ink" d="M36,250 L296,250" stroke-width="1.5"/><text class="s" x="36" y="266" text-anchor="middle">J</text><text class="s" x="59.1" y="266" text-anchor="middle">F</text><text class="s" x="82.2" y="266" text-anchor="middle">M</text><text class="s" x="105.3" y="266" text-anchor="middle">A</text><text class="s" x="128.4" y="266" text-anchor="middle">M</text><text class="s" x="151.5" y="266" text-anchor="middle">J</text><text class="s" x="174.5" y="266" text-anchor="middle">J</text><text class="s" x="197.6" y="266" text-anchor="middle">A</text><text class="s" x="220.7" y="266" text-anchor="middle">S</text><text class="s" x="243.8" y="266" text-anchor="middle">O</text><text class="s" x="266.9" y="266" text-anchor="middle">N</text><text class="s" x="290" y="266" text-anchor="middle">D</text><text class="s" x="10" y="292">Source: practice data for this lesson.</text><text class="s" x="10" y="307">The library was shut from June 9 to July 20.</text></svg>', alt:"Annotated line chart. Title: Visits bounced back after the summer closure and ended the year at a high. Subtitle: Library visits per month, thousands, 2025. Practice values from January to December: 4.2, 4.4, 4.6, 4.5, 4.8, 2.9, 1.6, 4.9, 5.4, 5.6, 5.8 and 6.1. June and July are shaded and labeled Closed for repairs. The December point is labeled 6.1. A note gives the source and the closure dates, June 9 to July 20.", cap:"A statement title, a subtitle, one shaded annotation, one labeled point and a source note."},
       {list:[
         "**Annotate one to three things**, not everything. Every extra note competes with the others.",
-        "**Put the note next to what it explains**, with a short line if needed, so the eye doesn’t travel.",
+        "**Put the note next to what it explains**, with a short line if needed, so readers don’t have to look for it.",
         "**Label reference lines**: “Target: 90%”, “National average”.",
         "**Keep annotations as accurate as the data.** A shaded “closed” period needs the real dates."
       ]},
@@ -1295,7 +1295,7 @@ ICA.addUnit({
       {code:'chart("Central fixed more bikes than any other workshop", "Bike repairs in March 2026, four workshops", repairs, "practice data")', lang:"py", label:"A new last line"},
       "Run it. Expected: your two titles on the first two lines, then the same bars and source.",
       {h:"Your turn 2"},
-      "Write your own statement title for the same data, one that is true of the chart. Is Central’s number more than Market’s three times over? Check before you write it: 950 ÷ 300 ≈ 3.2. So “Central fixed more than three times as many bikes as Market” is true. Run your version and read it as a busy reader would.",
+      "Write your own statement title for the same data, one that is true of the chart. Is Central’s number more than three times Market’s? Check before you write it: 950 ÷ 300 ≈ 3.2. So “Central fixed more than three times as many bikes as Market” is true. Run your version and read it as a busy reader would.",
       {h:"Your turn 3"},
       "Now add an annotation: a note next to the biggest bar. This version of `chart.py` builds each bar as a line of text first, so it can add a note to it. It also has the title from Your turn 1. Changing the indented lines yourself is awkward on a phone, so tap **Try in Python Lab** above it instead of typing:",
       {code:['def chart(title, subtitle, data, source):','    print(title)','    print(subtitle)','    for name in data:','        line = name.ljust(8) + " " + "#" * (data[name] // 50) + " " + str(data[name])','        if data[name] == max(data.values()):','            line = line + " <- busiest"','        print(line)','    print("Source:", source)','','repairs = {"Central": 950, "Harbor": 620, "Hill": 480, "Market": 300}','chart("Central fixed more bikes than any other workshop", "Bike repairs in March 2026, four workshops", repairs, "practice data")'].join("\n"), lang:"py", label:"chart2.py", pylab:"pl-hello"},
@@ -1431,7 +1431,7 @@ ICA.addUnit({
         ["RAWGraphs","Free and open source; runs in your browser without sending your data away","Fewer reading aids built in"],
         ["Python or R","Free, and reproducible: the chart is rebuilt from code","Takes learning; Units 8 and 9 of this track teach R"]
       ]},
-      "Wilke’s chapter on software makes points that outlast any product. Prefer tools that make figures reproducible. Separate exploring (quick, rough charts for yourself) from presenting (careful charts for others). And the best tool is the one that lets you make the figures you need.",
+      "Wilke’s chapter on software makes points that are true for any product. Prefer tools that make figures reproducible. Separate exploring (quick, rough charts for yourself) from presenting (careful charts for others). And the best tool is the one that lets you make the figures you need.",
       {warn:"Uploading data to an online tool shares it with that company. Don’t upload personal or confidential data unless you are allowed to. A spreadsheet on your own device, or a tool that works only in your browser, is safer for sensitive data."}
     ]},
     {h:"A final checklist", body:[
@@ -1571,7 +1571,7 @@ ICA.addUnit({
       "Habits for amounts: sort unordered categories by value; keep natural orders (months, age bands); use horizontal bars for long labels; prefer grouped bars to compare within groups, stacked bars when totals matter (only the bottom segment is on the baseline). For many values, a heatmap shows broad patterns.",
       "For distributions, the bin width changes the picture: too narrow is spiky, too wide hides features. Always try several.",
       "For proportions, Wilke’s comparison: pies show parts of one whole and simple fractions well, and look fine for very small datasets; side-by-side bars are best for comparing parts or many parts; stacked bars suit many wholes or time series. UK government guidance limits pies to five categories or fewer (and value labels to pies of four or fewer).",
-      "Two checks before you settle: does the chart answer the question in a sentence a reader could repeat, and would a different family (say, a dot plot instead of bars, or small multiples instead of one crowded chart) answer it faster? If a simple table answers it better, use the table.",
+      "Two checks before you decide on a chart: does the chart answer the question in a sentence a reader could repeat, and would a different family (say, a dot plot instead of bars, or small multiples instead of one crowded chart) answer it faster? If a simple table answers it better, use the table.",
       "For change, only join points with a line when the horizontal axis is ordered (time, dose, age). With many groups, use [[small-multiples|small multiples]] with shared axes, arranged in a meaningful order."
      ],
      pro:[
@@ -1727,7 +1727,7 @@ ICA.addUnit({
      ],
      builder:[
       "SE = SD ÷ √n; a 95% [[confidence-interval|confidence interval]] for a mean is about mean ± 2 SE (more precisely ± 1.96 SE for large samples, a little more for small ones via the t distribution). SD describes individuals; SE and intervals describe the mean’s precision and shrink as samples grow.",
-      "Wilke’s rule: whenever you use error bars, specify what quantity and confidence level they represent. Graded error bars (several levels at once) make readers less likely to treat an interval as a hard wall that the true value can’t cross.",
+      "Wilke’s rule: whenever you use error bars, specify what quantity and confidence level they represent. Graded error bars (several levels at once) make readers less likely to treat an interval as a strict limit that the true value can’t cross.",
       "Don’t judge differences by overlap. Two independent means of 10 and 13, each with SE 1, have overlapping 95% intervals (8.0–12.0 and 11.0–15.0), yet the difference’s interval, 3 ± 1.96 × √2 ≈ 0.2 to 5.8, excludes 0.",
       "Displays for lay audiences, in Wilke’s Chapter 16: frequency framing (waffle grids of outcomes), quantile dotplots (a distribution drawn as a small number of dots), graded error bars, and animated hypothetical outcome plots.",
       "Labeling in practice: “Error bars show 95% confidence intervals; n = 25 per group.” If you show SD bars, say “± 1 standard deviation (spread of individuals)”. For polls, give the margin of error and the sample size in the note.",
@@ -1780,7 +1780,7 @@ ICA.addUnit({
      {t:"Government Analysis Function: Data visualization: charts", url:"https://analysisfunction.civilservice.gov.uk/policy-store/data-visualisation-charts/"}
     ], checked:"2026-11"},
    {id:"chart-tools", title:"Tools for making charts", aka:["Datawrapper","Flourish","RAWGraphs","chart software","free chart tools"], tags:["charts","tools","software"],
-    summary:"Spreadsheets cover most charts; free online tools such as Datawrapper, Flourish and RAWGraphs add polish, accessibility checks or unusual chart types, each with free-plan limits and privacy trade-offs.",
+    summary:"Spreadsheets cover most charts; free online tools such as Datawrapper, Flourish and RAWGraphs add a more finished look, accessibility checks or unusual chart types, each with free-plan limits and privacy trade-offs.",
     levels:{
      starter:[
       "Most charts in this unit can be made in a spreadsheet: Excel, Google Sheets, LibreOffice Calc or Numbers. Free online tools can make cleaner, interactive charts quickly:",
@@ -1801,7 +1801,7 @@ ICA.addUnit({
       "Spreadsheet strengths: quick, linked to the data, available offline. Weaknesses: small multiples and direct labels are manual."
      ],
      pro:[
-      "Wilke’s Chapter 28 frames tool choice around reproducibility and repeatability (can you regenerate the figure when the data change?), the split between exploration and presentation, and separating content from design (themes or styles applied consistently). Code-based tools (R’s ggplot2, Python’s plotting libraries) score best on reproducibility; Units 8–9 teach R.",
+      "Wilke’s Chapter 28 bases the choice of tool on reproducibility and repeatability (can you regenerate the figure when the data change?), the split between exploration and presentation, and separating content from design (themes or styles applied consistently). Code-based tools (R’s ggplot2, Python’s plotting libraries) score best on reproducibility; Units 8–9 teach R.",
       "For organizations: check data-protection rules before uploading to a hosted service; prefer local or browser-only processing for personal data; record the tool, version and settings with published charts; and keep the data and code (or the tool’s project file) with the chart.",
       "Exports matter for reuse: vector formats (SVG, PDF) stay sharp at any size and can be edited in drawing apps; bitmaps (PNG) are fine for screens. Wilke’s Chapter 27 explains the difference. Check which formats each tool’s free plan allows; Datawrapper’s free plan, for instance, exports PNG only.",
       "Exploration versus presentation: for exploring, speed matters more than polish, so use whatever lets you try many views quickly. For presentation, consistency and accuracy matter: apply one style to every chart in a report, set axes deliberately, and keep a record of how each chart was made so it can be checked or updated.",

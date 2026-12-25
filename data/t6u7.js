@@ -352,7 +352,7 @@ ICA.addUnit({
                 ["**One person**, with small effects", "Low", "Medium"]
               ]
             },
-            "This is a simple version, and each team has its own. Some things break the table. A risk to someone’s safety goes first, even if only one person is affected. So does a possible security problem, such as “I typed my password into a strange page.” It looks small, and it can become very big in an hour.",
+            "This is a simple version, and each team has its own. Some things don’t fit the table. A risk to someone’s safety goes first, even if only one person is affected. So does a possible security problem, such as “I typed my password into a strange page.” It looks small, and it can become very big in an hour.",
             "Two things are **not** in the table: the person’s job title, and the number of exclamation marks. The director’s screen is a low priority. If the director can’t open a contract that must be signed at 10:00, that is different, because the deadline is real."
           ]
         },
@@ -403,7 +403,7 @@ ICA.addUnit({
                 ["Supplier", "The company that makes the center’s booking system", "Faults inside the supplier’s own product"]
               ]
             },
-            "Passing a ticket to the next line is called [[escalation]], and lesson 5 is about doing it well. Big companies may have many teams behind each line. In a small shop, all three lines may be one person with a phone.",
+            "Passing a ticket to the next line is called [[escalation]], and lesson 5 is about doing it well. Big companies may have many teams behind each line. In a small organization, all three lines may be one person with a phone.",
             "Some organizations now put a chatbot in front of the first line. It can answer common questions at any hour. It needs a clear way to reach a person, because the unusual problems are the ones that it can’t solve."
           ]
         },
@@ -433,7 +433,7 @@ ICA.addUnit({
               ex:"“Oh no, stripes. I want to get that right, and I’ll forget it if I don’t write it down. Could you send it to the help desk with a photo of a badge? Then my manager can see it too, if I’m out.”",
               label:"Example: a kind way to ask for a ticket"
             },
-            "This gives a reason, and the reason is about helping your coworker. “You have to submit a ticket” is also true, but it sounds like a closed door."
+            "This gives a reason, and the reason is about helping your coworker. “You have to submit a ticket” is also true, but it sounds like you’re refusing to help."
           ]
         },
         {
@@ -1187,7 +1187,7 @@ ICA.addUnit({
             {
               table:[
                 ["Where", "The question"],
-                ["Your phone has no signal", "“Does the person next to me have signal, on the same company?”"],
+                ["Your phone has no signal", "“Does the person next to me have signal, with the same phone company?”"],
                 ["A child has a stomachache", "“Who else ate it?”"],
                 ["The bank app shows an error", "“Does it fail on Wi-Fi *and* on mobile data?”"],
                 ["A recipe fails this time", "“What was different from last time?”"]
@@ -1383,7 +1383,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"IT’s impressive X-rays",
+          h:"IT has its own “impressive” words",
           body:[
             "These words are normal in an IT office. Look at what another person may hear.",
             {
@@ -1544,7 +1544,7 @@ ICA.addUnit({
           ]
         },
         {
-          h:"If you are the one who doesn’t follow",
+          h:"If you are the one who doesn’t understand",
           body:[
             "You have a right to an explanation that you can use. These sentences are polite, and they work with doctors, banks and mechanics too:",
             {
@@ -1914,11 +1914,11 @@ ICA.addUnit({
               textLabel:"Your notes",
               t:"Your turn 2: the café’s card reader",
               prompt:"Write a handover to your manager about the café’s card reader. Your manager should be able to start without calling the café. Include each result, what wasn’t tried, and what was promised.",
-              text:"**Practice case: your notes**\n\nSince 11:40, card reader shows NO CONNECTION. Both tills.\n\nCafé manager takes cash. Lunch starts at 12:30, about 60 customers.\n\nWi-Fi for guests works. The café manager’s own phone works.\n\nRestarted reader 1: same message.\n\nMoved reader 1 to the other till’s cable: same.\n\nDidn’t touch the gray network box on the wall. Its label says “ask the IT manager.”\n\nCalled the payment company: no known problems today.\n\nTold the café manager: news by 12:10.",
+              text:"**Practice case: your notes**\n\nSince 11:40, card reader shows NO CONNECTION. Both cash registers.\n\nCafé manager takes cash. Lunch starts at 12:30, about 60 customers.\n\nWi-Fi for guests works. The café manager’s own phone works.\n\nRestarted reader 1: same message.\n\nMoved reader 1 to the other cash register’s cable: same.\n\nDidn’t touch the gray network box on the wall. Its label says “ask the IT manager.”\n\nCalled the payment company: no known problems today.\n\nTold the café manager: news by 12:10.",
               rubric:[
                 "The first sentence says what is wrong and who is affected",
                 "Each test has a result",
-                "It says that both tills have the problem, and that the guest Wi-Fi works",
+                "It says that both cash registers have the problem, and that the guest Wi-Fi works",
                 "It says what you didn’t touch, and why",
                 "It gives the workaround, the lunch deadline and the promise to the café manager"
               ]
@@ -1929,10 +1929,10 @@ ICA.addUnit({
           h:"Check Your turn 2",
           body:[
             {
-              ex:"“The café can’t take card payments: both tills have shown NO CONNECTION since 11:40. The guest Wi-Fi works there. I restarted reader 1 and moved it to the other till’s cable, with the same message each time. The payment company says that it has no problems today. I haven’t touched the gray network box, because the label says to ask you. The café manager is taking cash as a workaround. Lunch starts at 12:30 with about 60 customers, and I promised news by 12:10. Can you look at the box now?”",
+              ex:"“The café can’t take card payments: both cash registers have shown NO CONNECTION since 11:40. The guest Wi-Fi works there. I restarted reader 1 and moved it to the other cash register’s cable, with the same message each time. The payment company says that it has no problems today. I haven’t touched the gray network box, because the label says to ask you. The café manager is taking cash as a workaround. Lunch starts at 12:30 with about 60 customers, and I promised news by 12:10. Can you look at the box now?”",
               label:"Model answer"
             },
-            "Your manager can see the suspect: something that both tills share and the guest Wi-Fi doesn’t. Good notes often do that."
+            "Your manager can see the suspect: something that both cash registers share and the guest Wi-Fi doesn’t. Good notes often do that."
           ]
         },
         {
@@ -2199,7 +2199,7 @@ ICA.addUnit({
               alt:"An access log with four lines for one staff record. Monday 9:12, finance changed the address, ticket 0231. Tuesday 14:05, the help desk repaired the account, ticket 0240. Tuesday 21:47, front desk 2, viewed only, no ticket. Thursday 10:30, finance viewed the contract date, ticket 0252. A note says that the line with no ticket needs a question: what was this for?",
               cap:"A sample log. A log like this protects the person in the record, and it protects honest staff too."
             },
-            "At the help desk, you’ll be glad of the log. If someone asks why you opened that account, the ticket number answers for you."
+            "At the help desk, you’ll be glad to have the log. If someone asks why you opened that account, the ticket number answers for you."
           ]
         },
         {
@@ -2214,7 +2214,7 @@ ICA.addUnit({
                 "**Look only where the problem is.** You need the file’s size, and you don’t need to read it.",
                 "**Let the person type their own password.** Turn your head, or your camera. Never ask for it.",
                 "**Finish clearly.** “I’ve disconnected. You should see that the session has ended.”",
-                "**Keep the story to yourself.** Not at lunch, and not without the name either. In a small team, everyone can guess."
+                "**Keep the story to yourself.** Don’t tell it at lunch, even without the name. In a small team, everyone can guess."
               ]
             },
             "The first three take ten seconds, and they show respect."
@@ -2344,7 +2344,7 @@ ICA.addUnit({
               table:[
                 ["Mistake", "Better"],
                 ["“The system let me in, so it must be allowed”", "The system checks your account. You check your reason"],
-                ["“I only looked. I didn’t change anything”", "Looking is already a use of someone’s private life"],
+                ["“I only looked. I didn’t change anything”", "Just looking already uses someone’s private information"],
                 ["Keeping a private list of passwords, “to help people faster”", "Nobody else should hold them. Reset and let them choose"],
                 ["Skipping the check for a voice that you know", "Voices can be copied. Call back"]
               ]
@@ -2496,7 +2496,7 @@ ICA.addUnit({
           type:"explain",
           q:"A coworker is annoyed: “You’ve known me for a year. Why must you call me back before you reset my password?” Explain the reason kindly.",
           size:"3–4 sentences",
-          model:"You’re right, and I do recognize your voice. But a voice can be copied, and people who steal accounts often pretend to be a coworker in a hurry. If I make an exception for you, someone could use your name to get one. I call everyone back, the director too, and it takes about a minute.",
+          model:"You’re right, and I do recognize your voice. But a voice can be copied, and people who steal accounts often pretend to be a coworker in a hurry. If I make an exception for you, someone could use your name to get the same exception. I call everyone back, the director too, and it takes about a minute.",
           points:[
             "Accepts that the coworker is annoyed",
             "Explains that a voice or a name isn’t proof",
@@ -2652,7 +2652,7 @@ ICA.addUnit({
             {
               fig:"<svg viewBox=\"0 0 340 372\"><defs><marker id=\"t6f-u7l7\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"5\" markerHeight=\"5\" orient=\"auto\"><path class=\"d-inkf\" d=\"M0 0L10 5L0 10z\"/></marker></defs><rect class=\"d-gold\" x=\"85\" y=\"8\" width=\"170\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"26\" text-anchor=\"middle\">Help desk</text><text class=\"s\" x=\"170\" y=\"43\" text-anchor=\"middle\">people + problems</text><path class=\"d-ink\" d=\"M110 54 L84 92\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><path class=\"d-ink\" d=\"M230 54 L256 92\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><rect class=\"d-lup\" x=\"8\" y=\"96\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"86\" y=\"121\" text-anchor=\"middle\">Networks, servers</text><text class=\"s\" x=\"86\" y=\"138\" text-anchor=\"middle\">from Units 2 and 3</text><rect class=\"d-lup\" x=\"176\" y=\"96\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"254\" y=\"121\" text-anchor=\"middle\">Security</text><text class=\"s\" x=\"254\" y=\"138\" text-anchor=\"middle\">from Unit 5</text><path class=\"d-ink\" d=\"M170 54 L170 164 L86 164 L86 174\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><path class=\"d-ink\" d=\"M170 54 L170 164 L254 164 L254 174\" fill=\"none\" stroke-width=\"2\" marker-end=\"url(#t6f-u7l7)\"/><rect class=\"d-sage\" x=\"8\" y=\"178\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"86\" y=\"203\" text-anchor=\"middle\">Software: building,</text><text x=\"86\" y=\"220\" text-anchor=\"middle\">testing, planning</text><rect class=\"d-sage\" x=\"176\" y=\"178\" width=\"156\" height=\"58\" rx=\"9\" stroke-width=\"2\"/><text x=\"254\" y=\"203\" text-anchor=\"middle\">Training, writing,</text><text x=\"254\" y=\"220\" text-anchor=\"middle\">leading a team</text><rect class=\"d-soft\" x=\"8\" y=\"262\" width=\"324\" height=\"44\" rx=\"9\" stroke-width=\"2\"/><text x=\"170\" y=\"288.5\" text-anchor=\"middle\">Many people stay in support, and like it</text><text class=\"s\" x=\"170\" y=\"330\" text-anchor=\"middle\">People also start in any of these boxes,</text><text class=\"s\" x=\"170\" y=\"348\" text-anchor=\"middle\">or come to them from a different job.</text></svg>",
               alt:"A map of paths from the help desk. Arrows lead from help desk, people and problems, to four boxes: networks and servers; security; software, building, testing and planning; and training, writing and leading a team. A box below says that many people stay in support, and like it. People also start in any of these boxes, or come from a different job.",
-              cap:"Common moves, and not steps on a ladder. Help desk work is a job, not a waiting room."
+              cap:"Common moves, and not steps on a ladder. Help desk work is a real job, not just a place to wait for another one."
             },
             "The US bureau names security, network administration and software development as possible next steps from support."
           ]
@@ -2695,7 +2695,7 @@ ICA.addUnit({
               ]
             },
             "In the EU, about 69% of ICT specialists had completed higher education, such as a degree, in 2025. So about 31% hadn’t. The US bureau says that requirements for support jobs vary, and that some people start with a high school diploma and certificates. So a degree is common, and it isn’t the only way.",
-            "Your earlier work counts too. A waiter has handled angry customers at full speed. A nurse can explain hard things to frightened people."
+            "Your earlier work counts too. A waiter has handled angry customers while very busy. A nurse can explain hard things to frightened people."
           ]
         },
         {
@@ -2753,7 +2753,7 @@ ICA.addUnit({
               prompt:"Write your order (for example 3, 1, 5…). Then write a first reply to each ticket, in two to four sentences. Answer the feeling once, ask or say one useful thing, and tell the person what happens next.",
               text:"**1 · The events coordinator (in a hurry)**\n\n“Badge printer eats paper!!! Need 40 volunteer badges by NOON. Help!!”\n\n**2 · A finance worker (frightened)**\n\n“I think I’ve done something stupid. A page asked for my email password and I typed it. The page looks wrong now. I’m so sorry.”\n\n**3 · A teacher (annoyed)**\n\n“Projector in room 2, again. Third time I’ve written. Does anyone read these? My class is at 6:00 tonight.”\n\n**4 · The director (polite and vague)**\n\n“My computer seems a bit slow. No rush at all. Thank you.”\n\n**5 · A volunteer (embarrassed, from a private address)**\n\n“Sorry to bother you, I know you’re busy with important things. I forgot my password. Silly old me. I need the visitor list tomorrow.”",
               rubric:[
-                "The order follows impact and urgency, not volume",
+                "The order follows impact and urgency, not how loud the message is",
                 "Each reply says what happens next, and when",
                 "The teacher’s reply takes “third time” seriously",
                 "The finance worker’s reply has no blame and acts at once",
@@ -2770,7 +2770,7 @@ ICA.addUnit({
           body:[
             "One good order is **2, 1, 3, 5, 4**. A stolen password can’t wait. The badges have the next deadline, then the teacher’s class at 6:00, then the volunteer’s list for tomorrow. The director said that there’s no rush.",
             {
-              ex:"“Let’s get those forty badges ready by noon. Please don’t pull the paper out, because small pieces can stay inside. I’ll be with you by 9:30. If the printer won’t work by 10:30, we’ll print them in another building.”",
+              ex:"“Let’s get those forty badges ready by noon. Please don’t pull the paper out, because small pieces can stay inside. I’ll be with you by 9:30. If the printer still isn’t working at 10:30, we’ll print them in another building.”",
               label:"Model reply 1: the events coordinator, in a hurry"
             },
             {
@@ -3699,7 +3699,7 @@ ICA.addUnit({
               "**Service request:** someone needs something normal, such as access, equipment or advice."
             ]
           },
-          "Two questions decide who goes first. How many people are affected? How soon will waiting cause harm? A broken till with a line of customers comes before a director’s second screen.",
+          "Two questions decide who goes first. How many people are affected? How soon will waiting cause harm? A broken cash register with a line of customers comes before a director’s second screen.",
           "If you are the person asking, give the facts, answer questions quickly, and test the repair before the ticket is closed.",
           {key:"Record it, sort it, solve it or pass it on, and check with the person."}
         ],
@@ -3718,8 +3718,8 @@ ICA.addUnit({
           "A help desk also sees patterns that nobody else can see. Several similar tickets from one building on one morning suggest one shared cause."
         ],
         pro:[
-          "Many IT teams use words from ITIL, a widely used set of practices for running IT services. In ITIL’s language, an **incident** is an unplanned interruption or drop in quality, and the goal is to restore the service quickly. A **service request** is a normal, low-risk and repeatable need. A **problem** is a cause, or a possible cause, of one or more incidents. The three have different clocks: an incident can be closed with a workaround, while the problem stays open until the cause is removed.",
-          "The border isn’t sharp. The University of Wisconsin–Madison’s guide for its own staff uses the password reset as an example: it is a routine request, and for a person who can’t sign in it is also a loss of service. Its ticket tool treats it by the form that is used. Your tool may do it differently.",
+          "Many IT teams use words from ITIL, a widely used set of practices for running IT services. In ITIL’s language, an **incident** is an unplanned interruption or drop in quality, and the goal is to restore the service quickly. A **service request** is a normal, low-risk and repeatable need. A **problem** is a cause, or a possible cause, of one or more incidents. The three can end at different times: an incident can be closed with a workaround, while the problem stays open until the cause is removed.",
+          "The line between them isn’t always clear. The University of Wisconsin–Madison’s guide for its own staff uses the password reset as an example: it is a routine request, and for a person who can’t sign in it is also a loss of service. Its ticket tool treats it by the form that is used. Your tool may do it differently.",
           "Be careful with numbers. If a team is judged by how quickly it closes tickets, tickets will be closed quickly, and some faults will return every week. Useful measures include how many tickets are reopened, how often the same fault returns, and whether people say that they could work again.",
           "Automated first lines, such as chatbots, take over some common questions. The US Bureau of Labor Statistics names them as one reason why it expects fewer user support jobs in 2035 than in 2025. The work that remains for people is likely to contain more unusual problems, so an easy way to reach a person matters."
         ]

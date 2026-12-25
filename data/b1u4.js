@@ -8,7 +8,7 @@ ICA.addUnit({
  "blurb": "From the last suitcase to the first doctor’s visit: arrive rested, register in the right order, find a home and an account without losing money, and keep your medicine and your health cover safe.",
  "goals": [
   "Pack and plan so that a lost bag or a late pay doesn’t stop you",
-  "Put registrations in an order that works, and find the deadline behind the deadline",
+  "Put registrations in an order that works, and find the real deadline, which may be earlier",
   "Check a home from far away before any money leaves",
   "Open an account when nobody in the country knows you yet",
   "Bring medicine lawfully, and close the gap before health cover starts"
@@ -144,7 +144,7 @@ ICA.addUnit({
      "why": "A tour doesn’t prove who owns the home. You still need to confirm the person."
     },
     {
-     "t": "You can ask for something to happen now",
+     "t": "You can ask them to do something right now",
      "ok": true,
      "why": "For example, you can ask the landlord to open a window or to walk in from the street."
     },
@@ -165,7 +165,7 @@ ICA.addUnit({
      "why": "The bridge costs only half of the 900 that would be at risk."
     },
     {
-     "t": "It pays for seeing the flat before 900 leaves",
+     "t": "It pays for seeing the flat before you send 900",
      "ok": true,
      "why": "You know that you’ll pay 450. If the flat is a scam, you don’t lose the 900."
     },
@@ -319,7 +319,7 @@ ICA.addUnit({
      "why": "You may still be able to use some of the appointments."
     },
     {
-     "t": "See which real deadline breaks, and tell that person",
+     "t": "See which real deadline you’d miss, and tell that person",
      "ok": true,
      "why": "Often only one of the four has a problem, so you don’t have to change everything."
     },
@@ -454,7 +454,7 @@ ICA.addUnit({
        "cap": "Days 1 to 3 are for sleep, a phone and a date. Contracts can wait until you’re rested."
       },
       "Save the local emergency number on day 1. The lesson “Small emergencies” has a card that you can copy.",
-      "Is a deadline very short, or did you arrive before a holiday when the offices close? Then the first visit comes earlier. The official page wins over any list, also this one.",
+      "Is a deadline very short, or did you arrive before a holiday when the offices close? Then the first visit comes earlier. Trust the official page more than any list, including this one.",
       "And do one thing only because it’s nice. Walk around one corner. Buy the fruit that you can’t name. Homesickness may arrive on day 2, or in week 6, or never. The lesson “Meeting other cultures” explains why it often comes in waves."
      ]
     },
@@ -757,7 +757,7 @@ ICA.addUnit({
       "write": "Day 1… Day 2… Day 3… First deadline… I took away…"
      }
     ],
-    "proof": "Three boxes that pass the test, and three days with room to sleep."
+    "proof": "Three boxes that pass the test, and three days with time to sleep."
    },
    "sources": [
     {
@@ -1313,7 +1313,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The 560 units are the price of seeing the flat before 1,200 units leave. If a bridge is too expensive, shorten it, share a room, or ask who has a spare bed: a colleague, a faith community, a student union.",
+      "The 560 units are the price of seeing the flat before you send 1,200 units. If a bridge is too expensive, shorten it, share a room, or ask who has a spare bed: a colleague, a faith community, a student union.",
       "One check before you book: can you use this address to register? The lesson before this one shows why that matters."
      ]
     },
@@ -1331,7 +1331,7 @@ ICA.addUnit({
       {
        "key": "In both stories, the photos are beautiful and the answers are fast. So beauty and speed tell you nothing. Look at who can confirm the story."
       },
-      "{{phishing}} explains the pressure behind such messages, and {{life-money-scams}} follows the money."
+      "{{phishing}} explains the pressure behind such messages, and {{life-money-scams}} shows where the money goes."
      ]
     },
     {
@@ -1355,7 +1355,7 @@ ICA.addUnit({
     {
      "h": "What you send, and when",
      "body": [
-      "Two things travel from you to them: your papers and your money. Both should travel late.",
+      "Two things travel from you to them: your papers and your money. Send both as late as you can.",
       {
        "table": [
         [
@@ -1757,7 +1757,7 @@ ICA.addUnit({
        "lead": "At home, the woman at the counter knew your mother. Here, the screen asks for a history that you don’t have, and the cursor blinks politely."
       },
       "You aren’t starting from zero as a person. You’re only new to one computer system. This lesson helps the system to see you.",
-      "How cards, wallets, fees and transfers work is in the lesson “Banks, cards, digital wallets, and talking about money with other people”. Here we only open the door."
+      "How cards, wallets, fees and transfers work is in the lesson “Banks, cards, digital wallets, and talking about money with other people”. Here we only help you get started."
      ]
     },
     {
@@ -1836,7 +1836,7 @@ ICA.addUnit({
        "label": "At the counter"
       },
       {
-       "tip": "Say the exact name of the account in the local language. Write it on a card. A person at the counter may first offer the product with the highest fee, and the name brings you back."
+       "tip": "Say the exact name of the account in the local language. Write it on a card. A person at the counter may first offer the product with the highest fee, and the name helps you get back to the account you want."
       }
      ]
     },
@@ -1845,7 +1845,7 @@ ICA.addUnit({
      "body": [
       {
        "ol": [
-        "**Ask which kind of no it is.** “Is a paper missing, or have you refused the account?” Many a no is only a “not yet”.",
+        "**Ask which kind of no it is.** “Is a paper missing, or have you refused the account?” Often a no only means “not yet”.",
         "**Ask for it in writing,** with the reason and the way to complain.",
         "**Bring the missing paper,** or ask what else they accept.",
         "**Try another branch or bank.** Colleagues and newcomer groups know which ones have opened accounts for people like you.",
@@ -1858,7 +1858,7 @@ ICA.addUnit({
     {
      "h": "The weeks in between",
      "body": [
-      "The account needs days or weeks. Your pay date doesn’t care. Build a small bridge.",
+      "The account needs days or weeks. Your pay date won’t wait. Build a small bridge.",
       {
        "list": [
         "**Tell the employer early.** Ask how they pay people who’ve just arrived, and what the last day is for giving an account number.",
@@ -2228,7 +2228,7 @@ ICA.addUnit({
      "h": "The small white box",
      "body": [
       {
-       "lead": "It’s the most ordinary thing in your bathroom. You take one with your coffee and think about the weather. At a border, the same box can become a question."
+       "lead": "It’s the most ordinary thing in your bathroom. You take one with your coffee and think about the weather. At a border, the same box can lead to questions."
       },
       "This lesson has two parts. First: who will look after you, and who pays? Then: how does your medicine travel with you?",
       "It’s general information, not medical advice. Your own doctor, a pharmacist and the health authority of the new country can answer for you.",
@@ -2354,7 +2354,7 @@ ICA.addUnit({
       },
       "Ask your old clinic for the most important reports. For children, the vaccination record often opens the school, too.",
       "In the new place, find out four things in the first week, while you’re well: the emergency number, a doctor or clinic that takes new patients, a pharmacy that’s open late, and where to get an interpreter. In some countries, a pharmacy is the first stop for small things. In others, you need a family doctor before you can see a specialist.",
-      "Your mind moves with you as well. If you see someone for your mental health, ask how the care can continue, and plan the first meeting **before** you need it. [Find A Helpline](https://findahelpline.com/) lists lines by country.",
+      "Think about your mental health as well. If you see someone for your mental health, ask how the care can continue, and plan the first meeting **before** you need it. [Find A Helpline](https://findahelpline.com/) lists lines by country.",
       "In an emergency, call or go. Sort out papers and payment afterward. A person without papers may worry about being reported. Local health groups and migrant centers know what’s safe where you are."
      ]
     },
@@ -2692,7 +2692,7 @@ ICA.addUnit({
    "goals": [
     "Turn a pile of rules into one calendar",
     "Count backward from the day that matters",
-    "Find the deadline behind the deadline",
+    "Find the real deadline, which may be earlier than the legal one",
     "Change the plan when one step is late"
    ],
    "hook": {
@@ -2778,7 +2778,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Do you see it? Five tasks wait for one paper, and that paper waits for the contract. So the flat isn’t one task among many. It holds the whole month."
+      "Do you see it? Five tasks wait for one paper, and that paper waits for the contract. So the flat isn’t one task among many. The whole month depends on it."
      ]
     },
     {
@@ -2932,7 +2932,7 @@ ICA.addUnit({
         ],
         [
          "No free days",
-         "Something will be late. Give it a place."
+         "Something will be late. Leave time for it."
         ],
         [
          "Keeping a delay to yourself",
@@ -2950,7 +2950,7 @@ ICA.addUnit({
         "**A friend’s arrival,** when you can send them this calendar"
        ]
       },
-      "You’ve finished the unit. You can land with the right bag, follow the papers in order, test a home from far away, ask for an account, and travel with your medicine. The month will still surprise you, and now it has room to.",
+      "You’ve finished the unit. You can land with the right bag, follow the papers in order, test a home from far away, ask for an account, and travel with your medicine. The month will still surprise you, and now your plan has room for that.",
       {
        "h": "Key terms"
       },
@@ -3016,7 +3016,7 @@ ICA.addUnit({
        "why": "The bank takes 8 days. The question asks for a day in the plan."
       }
      ],
-     "hint2": "Start at day 25 and walk backward."
+     "hint2": "Start at day 25 and count backward."
     },
     {
      "id": "b1u4-l6-x3",
@@ -3761,7 +3761,7 @@ ICA.addUnit({
      "why": "You may have to pay tax, but the other danger is much bigger."
     },
     {
-     "t": "You’d answer for money that may come from a crime",
+     "t": "You’d be responsible for money that may come from a crime",
      "ok": true,
      "why": "The account has your name on it, so people would think that you’re responsible for the money."
     },
@@ -4259,7 +4259,7 @@ ICA.addUnit({
     "home",
     "safety"
    ],
-   "summary": "A short first stay, four checks from far away, and money that leaves last.",
+   "summary": "A short first stay, four checks from far away, and sending money last.",
    "levels": {
     "starter": [
      "Plan two homes: a short **[[abroad-bridge-stay|bridge stay]]** first, and a longer home that you sign for after you’ve seen it.",
