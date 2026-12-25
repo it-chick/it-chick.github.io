@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · What borders do ===================== */
-  {id:"e4u21-l1", title:"What borders do: leaving, returning and entering", minutes:70,
+  {id:"e4u21-l1", title:"Leaving, returning and entering", minutes:70,
    hook:{q:"Under human rights law, which of these rights does every person have?", options:["To leave any country, including their own","To enter and live in any country they choose","To get a visa from any country they apply to","To live in a neighboring country without permission"], answer:0, reveal:"**The right to leave.** The Universal Declaration of Human Rights says everyone may leave any country and return to their own. But no treaty gives a general right to **enter** someone else’s country. Whether you may go there is, in most cases, up to that country. This lesson explains that puzzle, why states control entry, and where the checks happen."},
    goals:[
      "Explain what a border is and why controlling entry is tied to sovereignty",
@@ -392,7 +392,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · Becoming a citizen later ===================== */
-  {id:"e4u21-l7", title:"Becoming a citizen later: naturalization, dual citizenship and denizens", minutes:70,
+  {id:"e4u21-l7", title:"Naturalization and dual citizenship", minutes:70,
    hook:{q:"Imagine Ana and Ravi. They have both lived legally in the same country for six years, with good jobs and the local language. Ana becomes a citizen; Ravi decides not to apply. What is the most likely reason?", options:["Ravi’s first country would take away his citizenship if he naturalized","Ravi has lived there too long to apply","Only people born in the country can apply","Citizenship is given by lottery"], answer:0, reveal:"**Probably his first country’s rules.** Some countries take away citizenship from people who become citizens elsewhere, and some new countries ask applicants to give up their first citizenship. Ravi may prefer to keep the citizenship he was born with and stay a permanent resident. This lesson explains how adults become citizens, why some hold two citizenships, and the position of long-term residents who never become citizens."},
    goals:[
      "Describe typical naturalization requirements, and check a simple residence rule with numbers",
@@ -527,7 +527,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Who is a refugee ===================== */
-  {id:"e4u21-l3", title:"Who is a refugee: the 1951 Convention and wider definitions", minutes:70,
+  {id:"e4u21-l3", title:"Who is a refugee?", minutes:70,
    hook:{q:"When the Refugee Convention was adopted in 1951, which refugees could it cover?", options:["Anyone in the world fleeing persecution, at any time","Only people uprooted by events before 1951","Only refugees living in UN camps","Only people fleeing one named country"], answer:1, reveal:"**Only people displaced by events before 1951, and states could choose to limit it to Europe.** The Convention was written for the millions uprooted by the Second World War. As new refugee situations arose in Africa, Asia and elsewhere, those limits made less and less sense, and the 1967 Protocol removed them. This lesson applies the refugee definition to cases and shows how Africa, Latin America and Europe built their own rules on top."},
    goals:[
      "Explain why the refugee regime was created and how the 1967 Protocol changed the 1951 Convention",
@@ -924,7 +924,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · After protection ===================== */
-  {id:"e4u21-l9", title:"After protection: durable solutions and the Global Compact on Refugees", minutes:70,
+  {id:"e4u21-l9", title:"What comes after protection", minutes:70,
    hook:{q:"UNHCR said that more than 2.9 million refugees needed resettlement to a third country in 2025. About how many left for resettlement with UNHCR’s help that year?", options:["About 37,000","About 1 million","About 2.9 million","None at all"], answer:0, reveal:"**About 37,000.** UNHCR reported that resettlement departures fell from more than 116,000 in 2024 to about 37,000 in 2025, because some destination countries paused admissions. Resettlement reaches only a small share of the people who need it. This lesson looks at all three long-term solutions for refugees, and at the 2018 agreement meant to share the work more fairly."},
    goals:[
      "Describe the three durable solutions and the complementary pathways",
@@ -1041,7 +1041,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Borders as security ===================== */
-  {id:"e4u21-l10", title:"Borders as security: externalization and detention", minutes:70,
+  {id:"e4u21-l10", title:"Borders as security", minutes:70,
    hook:{q:"A government pays a neighboring country to stop boats leaving its coast. What do migration researchers call this kind of policy?", options:["Externalization","Naturalization","Resettlement","Free movement"], answer:0, reveal:"**Externalization**: a state acting beyond its own borders to prevent or manage arrivals. It is one of the most debated policies in migration today, together with immigration detention. This lesson shows how borders came to be talked about as a security issue, what these two policies are, and the main arguments and evidence on each side."},
    goals:[
      "Explain border securitization, and spot security framing in a text",
@@ -1179,7 +1179,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Migrant workers ===================== */
-  {id:"e4u21-l5", title:"Migrant workers: rights on paper and in practice", minutes:70,
+  {id:"e4u21-l5", title:"Migrant workers’ rights", minutes:70,
    hook:{q:"The UN Migrant Workers Convention (1990) has 60 states parties. Which kind of country are most of them?", options:["Countries that people mainly leave (countries of origin)","The main destination countries in Western Europe and North America","The Gulf states","Every member of the European Union"], answer:0, reveal:"**Mostly countries of origin**, such as Mexico, the Philippines and Ghana. None of the main destination countries in Western Europe, North America or the Gulf has ratified it. This lesson looks at the agreements that cover migrant workers, why so few destination countries join, and how sponsorship systems tie workers to employers."},
    goals:[
      "Describe the Global Compact for Migration (2018): what it is, how it was adopted and what it is not",

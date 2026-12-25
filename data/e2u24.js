@@ -546,7 +546,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Why talks fail: the bargaining puzzle and civil wars ===================== */
-  {id:"e2u24-l8", title:"Why talks fail: the bargaining puzzle and civil wars", minutes:85,
+  {id:"e2u24-l8", title:"Why talks fail", minutes:85,
    hook:{q:"War destroys lives and wealth on both sides. In a famous 1995 article, the political scientist James Fearon started from this fact and asked a simple question. Which one?", options:["Why do soldiers obey orders?","If war is so costly, why don’t the sides agree on a deal instead?","Which kind of army usually wins?","Do democracies win more wars than dictatorships?"], answer:1, reveal:"**If war is so costly, why don’t the sides agree on a deal instead?** Fearon showed that there is almost always a deal both sides should prefer to fighting. So when war happens, something has stopped them from finding or trusting that deal. This lesson works through his answer with numbers, then asks why civil wars start."},
    goals:[
      "Work out a bargaining range from each side’s expected result and the cost of war",

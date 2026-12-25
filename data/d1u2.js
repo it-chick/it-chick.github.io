@@ -759,7 +759,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Traditions around the world I: letters, pattern and symbol ===================== */
-  {id:"d1u2-l5", title:"Traditions around the world: letters, pattern and symbol", minutes:80,
+  {id:"d1u2-l5", title:"Design traditions around the world", minutes:80,
    hook:{q:"In 2007, two physicists published a paper in the journal *Science* about tile patterns on buildings in the Islamic world. What did they suggest?", options:["The patterns were copied from European pattern books","Some 15th-century patterns come close to a kind of mathematical pattern that Western science described only in the 1970s","The patterns were made by machines","The patterns have no repeating structure at all"], answer:1,
      reveal:"**They suggested that some 15th-century patterns come close to “quasi-crystalline” patterns**, which Western mathematicians and scientists described in the 1970s and 1980s. Peter Lu and Paul Steinhardt argued that, by about 1200, craftsmen built patterns from a small set of decorated tiles. Many design traditions are older and more complex than people expect. This lesson visits several of them."},
    goals:[

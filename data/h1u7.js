@@ -345,7 +345,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u7-l1",
-   "title": "Where your money goes: a simple way to keep track",
+   "title": "Where your money goes",
    "minutes": 50,
    "goals": [
     "Tell apart money in, money out and money that only moved",
@@ -1953,7 +1953,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u7-l4",
-   "title": "Emergency funds and saving for joyful goals",
+   "title": "Emergency funds and saving for goals",
    "minutes": 60,
    "goals": [
     "Set a first emergency target from your own last surprise",
@@ -2481,7 +2481,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u7-l5",
-   "title": "Saving for later: what investing and pensions are for",
+   "title": "Investing and pensions",
    "minutes": 60,
    "goals": [
     "Explain what inflation does to money in a tin",
@@ -3016,7 +3016,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u7-l6",
-   "title": "Banks, cards, digital wallets, and talking about money with other people",
+   "title": "Banks, cards and digital wallets",
    "minutes": 65,
    "goals": [
     "Choose a tool for a payment by asking about cost, safety and access",
@@ -3594,7 +3594,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u7-l7",
-   "title": "Hands-on: build a working monthly budget in the Formula Lab",
+   "title": "Hands-on: Build a monthly budget",
    "minutes": 65,
    "goals": [
     "Set up a monthly budget with a plan and a real column",

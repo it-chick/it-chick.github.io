@@ -602,7 +602,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"t4u1-l5", title:"Judging authority: predatory journals and retractions", minutes:55,
+  {id:"t4u1-l5", title:"Predatory journals and retractions", minutes:55,
    hook:{q:"In 1998 a respected medical journal, The Lancet, published a small study that was later used to claim a link between the MMR vaccine and autism. How long was it before the journal fully retracted it?", options:["About a month","About two years","About twelve years","It was never retracted"], answer:2, reveal:"**About twelve years.** The Lancet retracted the paper in February 2010, days after the UK’s General Medical Council found that the lead author had acted dishonestly and breached ethics rules. By then the claim had spread widely. Peer review in a famous journal didn’t stop it, and retraction didn’t erase it. This lesson shows how to judge authority, spot predatory journals and check whether a paper still stands."},
    goals:[
      "Explain why authority depends on the community and the question (the ACRL frame “Authority Is Constructed and Contextual”)",

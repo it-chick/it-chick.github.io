@@ -338,7 +338,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "s1u8-l1",
-   "title": "Choose something small, and record what you can do today",
+   "title": "Record what you can do today",
    "minutes": 45,
    "goals": [
     "Explain why this project has days without practice in it",
@@ -363,7 +363,7 @@ ICA.addUnit({
       {
        "lead": "This project takes about two weeks, and most of those days ask nothing of you."
       },
-      "There’s a reason for that. In Unit 2, *Spread it out: why four short sessions beat one long one*, you saw that short sessions with gaps usually beat one long session. The evidence for that is strong. Here you’ll use it for something of your own.",
+      "There’s a reason for that. In Unit 2, *Spread it out*, you saw that short sessions with gaps usually beat one long session. The evidence for that is strong. Here you’ll use it for something of your own.",
       {
        "fig": "<svg viewBox=\"0 0 340 134\"><rect class=\"d-gold\" x=\"16\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"37\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">1</text><text class=\"s\" x=\"37\" y=\"51\" text-anchor=\"middle\">start</text><rect class=\"d-sage\" x=\"60\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"81\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">2</text><text class=\"s\" x=\"81\" y=\"51\" text-anchor=\"middle\">learn</text><rect class=\"d-sage\" x=\"104\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"125\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">3</text><text class=\"s\" x=\"125\" y=\"51\" text-anchor=\"middle\">learn</text><rect class=\"d-panel\" x=\"148\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"169\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">4</text><text class=\"s\" x=\"169\" y=\"51\" text-anchor=\"middle\">free</text><rect class=\"d-sage\" x=\"192\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"213\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">5</text><text class=\"s\" x=\"213\" y=\"51\" text-anchor=\"middle\">learn</text><rect class=\"d-panel\" x=\"236\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"257\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">6</text><text class=\"s\" x=\"257\" y=\"51\" text-anchor=\"middle\">free</text><rect class=\"d-panel\" x=\"280\" y=\"8\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"301\" y=\"31\" text-anchor=\"middle\" font-weight=\"700\">7</text><text class=\"s\" x=\"301\" y=\"51\" text-anchor=\"middle\">free</text><rect class=\"d-sage\" x=\"16\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"37\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">8</text><text class=\"s\" x=\"37\" y=\"113\" text-anchor=\"middle\">learn</text><rect class=\"d-panel\" x=\"60\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"81\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">9</text><text class=\"s\" x=\"81\" y=\"113\" text-anchor=\"middle\">free</text><rect class=\"d-sage\" x=\"104\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"125\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">10</text><text class=\"s\" x=\"125\" y=\"113\" text-anchor=\"middle\">learn</text><rect class=\"d-lup\" x=\"148\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"169\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">11</text><text class=\"s\" x=\"169\" y=\"113\" text-anchor=\"middle\">wait</text><rect class=\"d-lup\" x=\"192\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"213\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">12</text><text class=\"s\" x=\"213\" y=\"113\" text-anchor=\"middle\">wait</text><rect class=\"d-lup\" x=\"236\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"257\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">13</text><text class=\"s\" x=\"257\" y=\"113\" text-anchor=\"middle\">wait</text><rect class=\"d-rose\" x=\"280\" y=\"70\" width=\"42\" height=\"56\" rx=\"5\" stroke-width=\"2\"/><text x=\"301\" y=\"93\" text-anchor=\"middle\" font-weight=\"700\">14</text><text class=\"s\" x=\"301\" y=\"113\" text-anchor=\"middle\">check</text></svg>",
        "alt": "A calendar of 14 days. Day 1: start. Days 2, 3, 5, 8 and 10: learn. Days 4, 6, 7 and 9: free. Days 11, 12 and 13: wait. Day 14: check.",
@@ -871,7 +871,7 @@ ICA.addUnit({
      "A list of five good reasons to learn this"
     ],
     "answer": 1,
-    "reveal": "**The kettle.** The line names a moment that comes anyway, and one action. You met these if-then plans in Unit 4, *Why we put things off, and how to make starting easier*. Good reasons help you choose a project. The kettle helps you start on an ordinary, busy day."
+    "reveal": "**The kettle.** The line names a moment that comes anyway, and one action. You met these if-then plans in Unit 4, *Why we put things off*. Good reasons help you choose a project. The kettle helps you start on an ordinary, busy day."
    },
    "learn": [
     {
@@ -1837,7 +1837,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u8-l4",
-   "title": "Wait, then test yourself honestly",
+   "title": "Wait, then test yourself",
    "minutes": 45,
    "goals": [
     "Use the quiet days well, by leaving your project alone",
@@ -2299,7 +2299,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u8-l5",
-   "title": "Look back, and write a one-page guide to how you learn best",
+   "title": "Look back, and write your own guide",
    "minutes": 50,
    "goals": [
     "Find what helped you in your own log",

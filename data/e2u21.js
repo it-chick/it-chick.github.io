@@ -91,7 +91,7 @@ ICA.addUnit({
         "Nations, nationalism and self-determination",
         "Anarchy: order without a world government ({{anarchy-ir}})",
         "The many actors besides states ({{non-state-actors}})",
-        "Levels of analysis: three ways to explain one event ({{levels-of-analysis}})",
+        "Levels of analysis ({{levels-of-analysis}})",
         "Three lessons of history, from empires to today ({{modern-international-system}})"
       ]},
       "Unit 25 then adds the big theories. Unit 26 covers organizations, law and the world economy. Unit 27 covers war, peace and shared problems."
@@ -166,7 +166,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Where the field came from ===================== */
-  {id:"e2u21-l6", title:"Where the field came from, and who its story leaves out", minutes:90,
+  {id:"e2u21-l6", title:"Where the field came from", minutes:90,
    hook:{q:"The word “international” is younger than you might think. Roughly when was it invented?", options:["In ancient Rome","In the 1300s","In the 1780s","In 1945, with the United Nations"], answer:2, reveal:"**In the 1780s.** The English philosopher Jeremy Bentham coined “international” in a book written in 1780 and published in 1789. He needed a word for law *between* nations. People had been thinking about war, trade and diplomacy between political communities for thousands of years; they just used other words. This lesson tells the usual story of how the field began, and then what that story leaves out."},
    goals:[
      "Tell the standard story of IR’s founding at Aberystwyth in 1919, and say what was new then",
@@ -988,7 +988,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Levels of analysis ===================== */
-  {id:"e2u21-l4", title:"Levels of analysis: three ways to explain one event", minutes:90,
+  {id:"e2u21-l4", title:"Levels of analysis", minutes:90,
    hook:{q:"In 1959 the political scientist Kenneth Waltz asked a simple question: where should we look for the causes of war? What was his answer?", options:["Only in human nature","Only in what kind of government a country has","Only in the international system","In all three, which he called three “images”, while stressing that the system makes war possible"], answer:3, reveal:"**All three.** In *Man, the State, and War* (1959) Waltz sorted explanations of war into three “images”: human nature and individuals, the inner make-up of states, and the international system. He argued the third matters most for understanding why war is always *possible*: with no authority above states, nothing stops it. This lesson turns his images into a tool you can use on any event, from a war to a treaty."},
    goals:[
      "Explain what levels of analysis are and why IR uses them",

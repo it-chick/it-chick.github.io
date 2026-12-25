@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · Macroeconomics and the circular flow ===================== */
-  {id:"e2u15-l1", title:"The whole economy: macroeconomics and the circular flow", minutes:70,
+  {id:"e2u15-l1", title:"Macroeconomics and the circular flow", minutes:70,
    hook:{q:"In one year, the households, firms and government of an imaginary country spend 500 billion pesos on new goods and services made in that country. Roughly how much income do people in that country earn from making them?", options:["Much less, because shops keep most of the money","About 500 billion pesos","Much more, because each peso is spent many times","Nobody can know"], answer:1, reveal:"**About 500 billion pesos.** Every peso spent on something new is a peso of income for someone: wages for workers, profits for owners, rent, or taxes for the government. So, for the whole economy, spending and income are two views of the same total. This lesson draws that idea as a circle of money and goods, the starting point of all macroeconomics."},
    goals:[
      "Explain what macroeconomics studies and name its three big measures: output, prices and jobs",
@@ -276,7 +276,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Nominal and real ===================== */
-  {id:"e2u15-l3", title:"Taking out prices: nominal GDP, real GDP and growth rates", minutes:80,
+  {id:"e2u15-l3", title:"Nominal GDP, real GDP and growth", minutes:80,
    hook:{q:"In one year, a country’s GDP measured in its own money rises from 100 billion to 110 billion. Over the same year, the prices of everything it produces rise by 10%. By how much did the amount of goods and services produced grow?", options:["By 10%","By about 20%","By about 0%","It fell by 10%"], answer:2, reveal:"**By about 0%.** The whole 10% rise in measured GDP came from higher prices. The country made about the same amount of goods and services as before. To see real changes in production, economists take out the effect of prices. This lesson shows how, with a base year and a simple growth formula."},
    goals:[
      "Explain the difference between nominal GDP (current prices) and real GDP (base-year prices)",
@@ -637,7 +637,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 · Productivity ===================== */
-  {id:"e2u15-l6", title:"Productivity: output per hour, and why it matters", minutes:75,
+  {id:"e2u15-l6", title:"Productivity", minutes:75,
    hook:{q:"In one bakery, 4 workers make 400 loaves in an 8-hour day. In another, 5 workers make 600 loaves in an 8-hour day. Which bakery produces more per hour of work?", options:["The first bakery","The second bakery","They are the same","You can’t tell without prices"], answer:1, reveal:"**The second bakery.** The first uses 4 × 8 = 32 hours to make 400 loaves: 12.5 loaves an hour. The second uses 5 × 8 = 40 hours to make 600 loaves: 15 loaves an hour. Output per hour of work is called labor productivity. This lesson shows why it is the main reason living standards rise over time."},
    goals:[
      "Define labor productivity and calculate it for a firm and for a whole economy",
@@ -1004,7 +1004,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Kinds of unemployment ===================== */
-  {id:"e2u15-l9", title:"Why people are unemployed: frictional, structural and cyclical", minutes:75,
+  {id:"e2u15-l9", title:"Why people are unemployed", minutes:75,
    hook:{q:"Even in boom years, when many firms say they cannot find enough workers, is a country’s unemployment rate ever zero?", options:["Yes, it often reaches zero in booms","No: some people are always between jobs or have the wrong skills for the jobs on offer","Only in very small countries","Only when wages are very high"], answer:1, reveal:"**No.** Even in a strong economy, people leave jobs, move to new cities and finish school, and finding the right job takes time. Some people’s skills no longer match the jobs that exist. So some unemployment remains even in good times. This lesson sorts unemployment into kinds by cause, because each kind needs a different response."},
    goals:[
      "Explain the three kinds of unemployment, with an example of each",
@@ -1119,7 +1119,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Inflation ===================== */
-  {id:"e2u15-l10", title:"Inflation: how it is measured, why it happens, who wins and loses", minutes:85,
+  {id:"e2u15-l10", title:"Inflation: causes, winners and losers", minutes:85,
    hook:{q:"In October 2022, yearly inflation in the euro area reached 10.6%. Which group of items added the most to that figure?", options:["Clothing and shoes","Energy, such as gas, electricity and fuel","Restaurants and hotels","Phones and computers"], answer:1, reveal:"**Energy.** Eurostat’s figures showed energy adding about 4.4 percentage points of the 10.6%, more than any other group. Food, alcohol and tobacco added about 2.7 points. Energy prices had jumped after Russia’s full-scale invasion of Ukraine in February 2022. A jump in the price of one key input can push up prices across the economy. This lesson explains how inflation is measured, what causes it, and who gains and loses."},
    goals:[
      "Explain inflation, and calculate it from a consumer price index",
@@ -1244,7 +1244,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · AD/AS and the Phillips curve ===================== */
-  {id:"e2u15-l11", title:"The whole picture: aggregate demand, aggregate supply and the Phillips curve", minutes:85,
+  {id:"e2u15-l11", title:"Aggregate demand and supply", minutes:85,
    hook:{q:"In the 1970s, many countries had high inflation and high unemployment at the same time. Many economists had thought this was unlikely. What name was given to this mix?", options:["Stagflation","Deflation","Hyperinflation","Disinflation"], answer:0, reveal:"**Stagflation**: a stagnant (slow or shrinking) economy together with inflation. Before the 1970s, many economists believed that lower unemployment came with higher inflation, and the reverse. The 1970s did not fit that simple picture. This lesson builds a simple model of the whole economy that explains both patterns, and outlines the debate it started."},
    goals:[
      "Describe aggregate demand and aggregate supply in words, and what their meeting point shows",
@@ -1367,7 +1367,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · Reading economic news and data ===================== */
-  {id:"e2u15-l12", title:"Reading economic news and data releases critically", minutes:80,
+  {id:"e2u15-l12", title:"Reading economic news critically", minutes:80,
    hook:{q:"On October 31, 2022, Eurostat’s first (“flash”) estimate put euro area inflation for October at 10.7%. On November 17, its final figure was 10.6%. What most likely happened?", options:["A mistake that Eurostat had to hide","The estimate was revised as more price data arrived","The two figures were for different countries","Inflation fell during November"], answer:1, reveal:"**The estimate was revised.** A flash estimate comes out fast, before all the data are in. Later figures use more complete data, so they can change. This is normal and open: statistics offices publish when and why they revise. This lesson shows how to read economic numbers with care: revisions, seasonal adjustment, base years and the comparisons that news reports choose."},
    goals:[
      "Explain why economic data are first estimates that are later revised, and cite the release you use",

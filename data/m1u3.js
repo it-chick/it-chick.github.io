@@ -655,7 +655,7 @@ ICA.addUnit({
   },
   {
    "id": "m1u3-l2",
-   "title": "Names of the notes: A to G, do-re-mi and other countries",
+   "title": "Names of the notes",
    "minutes": 45,
    "goals": [
     "Name every white key, and find it",
@@ -2242,7 +2242,7 @@ ICA.addUnit({
   },
   {
    "id": "m1u3-l4",
-   "title": "Lines, spaces and small patterns",
+   "title": "Lines, spaces and patterns",
    "minutes": 50,
    "goals": [
     "Hear and see the difference between a step and a skip",

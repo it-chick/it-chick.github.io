@@ -159,7 +159,7 @@ ICA.addUnit({
       "COUNTIF can count how many times each ID appears. Put this in the first empty column of row 2, then fill it down:",
       {ex:"=COUNTIF($A$2:$A$500, A2)", label:"A duplicate check for IDs in column A", mono:true},
       {list:[
-        "`$A$2:$A$500` is the whole ID column. The `$` signs lock it, so it stays the same when you fill the formula down. (Digital Foundations Unit 9, lesson “Copying formulas: relative and absolute references”.)",
+        "`$A$2:$A$500` is the whole ID column. The `$` signs lock it, so it stays the same when you fill the formula down. (Digital Foundations Unit 9, lesson “Copying formulas”.)",
         "`A2` is this row’s ID. It has no `$`, so it becomes A3, A4 … in the rows below.",
         "The result is how many times this row’s ID appears in the whole column. **1** is good. Anything above 1 is a duplicate."
       ]},

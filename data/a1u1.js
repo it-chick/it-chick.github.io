@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · What happens when we communicate ===================== */
-  {id:"a1u1-l1", title:"What happens when we communicate: sender, message, receiver, context and noise", minutes:50,
+  {id:"a1u1-l1", title:"What happens when we communicate", minutes:50,
    hook:{q:"You explain a plan to a colleague. She nods and says “Got it.” The next day she does something different. Where could the message have gone wrong?", options:["Only in the way you spoke: your words were unclear","Only in the way she listened: her mind was elsewhere","At almost any point along the way","Nowhere: she understood you, then simply forgot"], answer:2, reveal:"**Almost anywhere.** A message passes through several parts: the person speaking, the words, the way it travels, the place and moment, and the person listening. Each part can add trouble. This lesson names the parts, so that next time you can see where a message is likely to break, and fix it before it does."},
    goals:[
      "Use the Speaking Lab to record yourself, play the take back and check it against a short list",
@@ -197,7 +197,7 @@ ICA.addUnit({
          {book:"eps", where:"Chapter 1 “The Basics of Public Speaking”, section “Understanding the Process of Public Speaking”", note:"Optional. The parts of the process as they apply to giving a talk."}]
   },
   /* ===================== LESSON 2 · Meaning is made together ===================== */
-  {id:"a1u1-l2", title:"Meaning is made together: the transactional model", minutes:45,
+  {id:"a1u1-l2", title:"How people make meaning together", minutes:45,
    hook:{q:"Your manager writes: “Can you send me the report soon?” When does she expect it?", options:["Within the hour","By the end of today","Sometime this week","You can’t tell from the words alone"], answer:3, reveal:"**You can’t tell from the words alone.** “Soon” means ten minutes to one person and three days to another. The meaning depends on the relationship, the workplace, earlier conversations and her tone. This lesson shows why meaning is built by both people, and how one short question can save a day of confusion."},
    goals:[
      "Compare the linear, interactive and transactional models of communication",
@@ -345,7 +345,7 @@ ICA.addUnit({
          {book:"eps", where:"Chapter 1 “The Basics of Public Speaking”, section “Understanding the Process of Public Speaking”", note:"Optional. Models of communication applied to speaking in public."}]
   },
   /* ===================== LESSON 3 · Purpose ===================== */
-  {id:"a1u1-l3", title:"Why are you speaking? Inform, persuade, connect, entertain", minutes:45,
+  {id:"a1u1-l3", title:"Why are you speaking?", minutes:45,
    hook:{q:"Your team is moving to a new office next month. You have two minutes at the start of a meeting. What should you decide first?", options:["Your opening joke","How many facts to include","What you want people to know, feel or do when you finish","Whether to use slides"], answer:2, reveal:"**What you want people to know, feel or do when you finish.** That is your purpose. Once it is clear, the other choices get easier: which facts to keep, whether a joke fits, how to end. Without it, even a well-delivered talk can leave people unsure why you spoke. This lesson gives you four common purposes and a one-sentence test you can use before any conversation or talk."},
    goals:[
      "Name four common purposes for speaking: to inform, to persuade, to connect and to entertain",
@@ -615,7 +615,7 @@ ICA.addUnit({
          {book:"eps", where:"Chapter 2 “Audience Analysis and Listening”, sections “The Importance of Audience Analysis” and “Contextual Factors of Audience Analysis”", note:"Optional."}]
   },
   /* ===================== LESSON 5 · Channels ===================== */
-  {id:"a1u1-l5", title:"Choosing the channel: face to face, phone, video, voice message, stage", minutes:45,
+  {id:"a1u1-l5", title:"Choosing the right channel", minutes:45,
    hook:{q:"You need to tell a friend you can’t come to her wedding after all. Which channel is usually the kindest?", options:["A short text message","An email with all the reasons","A call or, if possible, a conversation in person","A voice message left late at night"], answer:2, reveal:"**A call or a conversation in person.** Bad news, strong feelings and anything that might be misunderstood travel best on a channel with a voice, quick replies and room for questions. A text is fast but carries no tone. This lesson compares the channels you speak through every day and gives you a simple way to choose."},
    goals:[
      "Compare channels by how many cues they carry, how fast feedback comes and whether they leave a record",
@@ -758,7 +758,7 @@ ICA.addUnit({
          {book:"eps", where:"Appendix C “Public Speaking Online”", note:"Optional. Practical advice for speaking to a camera."}]
   },
   /* ===================== LESSON 6 · Register and switching ===================== */
-  {id:"a1u1-l6", title:"Formal, casual and in between: register and switching", minutes:45,
+  {id:"a1u1-l6", title:"Formal and casual language", minutes:45,
    hook:{q:"Which of these is the “correct” way to ask someone to wait?", options:["“Hang on a sec.”","“Could you wait a moment, please?”","“I would be grateful if you could kindly wait.”","It depends on who you are talking to and where"], answer:3, reveal:"**It depends.** All three are good English. “Hang on a sec” is right with a friend, and odd at a job interview. “I would be grateful if you could kindly wait” is fine in a formal letter and strange at a family dinner. Choosing the level that fits the moment is called choosing your register. Speakers switch register many times a day, often without noticing. This lesson helps you choose a register that fits the moment."},
    goals:[
      "Explain what register is, and why no single register is “correct”",
@@ -904,7 +904,7 @@ ICA.addUnit({
          {book:"uefap", where:"Speaking section", note:"Optional. Practice with formal and informal spoken English for study."}]
   },
   /* ===================== LESSON 7 · Verbal and nonverbal ===================== */
-  {id:"a1u1-l7", title:"Words, voice and body: when they agree and when they clash", minutes:45,
+  {id:"a1u1-l7", title:"Words, voice and body", minutes:45,
    hook:{q:"You may have heard that “only 7% of communication is words; 38% is tone of voice and 55% is body language.” Is that true?", options:["Yes: a large study proved it","Yes, but only for public speeches to large audiences","No: it comes from small studies about feelings","No: words carry 93%, not 7%"], answer:2, reveal:"**No.** The numbers come from two small 1967 experiments by the psychologist Albert Mehrabian, about how people judge liking from single words, tones and faces. Mehrabian himself says the figures don’t apply unless people are talking about their feelings or attitudes. Words carry most of the content. Voice and body carry a lot of feeling, and they matter most when they clash with the words. That is what this lesson is about."},
    goals:[
      "Tell apart three layers of a message: words (verbal), voice (paralanguage) and body (nonverbal)",
@@ -1205,7 +1205,7 @@ ICA.addUnit({
          {book:"eps", where:"Appendix A “Cultural Diversity in Public Speaking”", note:"Optional."}]
   },
   /* ===================== LESSON 9 · Ethics ===================== */
-  {id:"a1u1-l9", title:"Speaking ethically: honesty, respect and responsibility", minutes:45,
+  {id:"a1u1-l9", title:"Speaking ethically", minutes:45,
    hook:{q:"Your project is two weeks behind. Your manager asks how it’s going. Every sentence you could say is technically true. Which answer is ethical?", options:["“The team is working really hard!” (true, but it avoids the delay)","“We’ve finished the design phase.” (true, but it leaves out that testing is late)","“We’re two weeks behind. Here’s why, and here’s my plan to catch up.”","Any of them: true sentences can’t be dishonest"], answer:2, reveal:"**The third.** The first two are true sentences that leave a false picture. That is misleading, even without a lie. Ethical speaking means the whole picture your listener takes away must be accurate. True sentences are not enough. This lesson looks at three parts of ethics in speech: honesty, respect and responsibility."},
    goals:[
      "Explain three parts of ethical speaking: honesty, respect and responsibility",
@@ -1353,7 +1353,7 @@ ICA.addUnit({
          {book:"susso", where:"Chapter 2 “Ethics Matters: Understanding the Ethics of Public Speaking”, Section 2.2 “Ethics in Public Speaking”", note:"Optional. A speaker’s duties to be truthful, to avoid plagiarism, to respect the audience and to take responsibility for what is said."}]
   },
   /* ===================== LESSON 10 · Listening to yourself ===================== */
-  {id:"a1u1-l10", title:"Listening to yourself: review, re-record and compare", minutes:50,
+  {id:"a1u1-l10", title:"Reviewing your own recordings", minutes:50,
    hook:{q:"You play back a recording of yourself. What is the most useful thing to listen for first?", options:["Every small mistake","Your accent","Whether a listener would understand your main point","How many times you said “um”"], answer:2, reveal:"**Whether your main point would come through.** Small slips, an accent and a few “ums” matter far less than people think. If a listener would know who you are and what you want, the talk works, and you can polish the rest later. This lesson gives you a simple way to review your own recordings. Then you record your self-introduction again and compare it with the one from lesson 1."},
    goals:[
      "Review a recording in three listens: as a listener, with the rubric, and for one change",

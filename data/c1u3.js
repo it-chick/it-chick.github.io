@@ -1056,7 +1056,7 @@ ICA.addUnit({
     {
       id:"c1u3-l4",
       read: [{book:"teachtog", where:"Chapter 9, section 9.6 “Pair Programming”", note:"Two people, two roles, and regular changes. It was made for programming, but you can use the idea for other work."}, {book:"teachtog", where:"Chapter 9, section 9.8 “Sticky Notes”", note:"The part “To Distribute Attention” shows a simple way to include quiet people."}],
-      title:"Pairs, groups and quiet people",
+      title:"Pairs and groups",
       minutes:55,
       goals:[
         "Run a pair task in three short steps",

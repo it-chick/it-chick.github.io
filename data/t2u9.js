@@ -2025,7 +2025,7 @@ ICA.addUnit({
   },
   {
    id:"t2u9-l11",
-   title:"Tidying a folder, and running scripts from the command line",
+   title:"Tidying a folder with a script",
    minutes:80,
    hook:{
     q:"A script starts with `DRY_RUN = \"--go\" not in sys.argv`. You start it with `python3 tidy.py`, typing nothing after the name. Does it move files?",

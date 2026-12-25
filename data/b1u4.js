@@ -333,7 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "b1u4-l1",
-   "title": "The last week before you go, and the first three days",
+   "title": "Your last week, and your first three days",
    "minutes": 50,
    "goals": [
     "Sort your things by what would happen if a bag got lost",
@@ -359,7 +359,7 @@ ICA.addUnit({
        "lead": "A suitcase is open on the floor. On the table are papers, a phone charger, a jar of your aunt’s spice mix and a child’s drawing. Everything wants to come."
       },
       "This week feels full, because two lives are happening at the same time. You’re closing one home and opening another. So make the week smaller. You only need three things to be right: **your papers, your money for the first weeks, and one safe place to sleep**. A forgotten sweater can be bought.",
-      "Your document folder is the work of an earlier lesson, “Hands-on: Build a document folder and a timeline”. Here you decide where the folder travels, and what you do when you step out at the other end.",
+      "Your document folder is the work of an earlier lesson, “Hands-on: Your document folder and timeline”. Here you decide where the folder travels, and what you do when you step out at the other end.",
       "This unit gives general information. For your own case, ask the office, a registered adviser or a health professional."
      ]
     },
@@ -776,7 +776,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u4-l2",
-   "title": "Registering: address, tax, insurance, phone, and why the order matters",
+   "title": "Registering, and why the order matters",
    "minutes": 50,
    "goals": [
     "Name the usual registrations, and say what each one opens",
@@ -1256,7 +1256,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u4-l3",
-   "title": "Finding a home from far away without losing your money",
+   "title": "Finding a home from far away",
    "minutes": 55,
    "goals": [
     "Plan two homes: a short first one, and a longer one",
@@ -1283,7 +1283,7 @@ ICA.addUnit({
        "lead": "On your screen, the sun falls on a wooden floor. There’s a plant, a blue kettle, a window with a tree. You can already see your books on that shelf."
       },
       "This is the moment to be a little careful, because you’re in love. People who look for a home from far away have less time, less local knowledge and nobody to send. People who run scams know that.",
-      "You can read about rental agreements, hidden costs and photos on moving day in the lessons “Reading a rental agreement and spotting hidden costs” and “The true cost of moving in”. This lesson is about the distance."
+      "You can read about rental agreements, hidden costs and photos on moving day in the lessons “Rental agreements and hidden costs” and “The true cost of moving in”. This lesson is about the distance."
      ]
     },
     {
@@ -1731,7 +1731,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u4-l4",
-   "title": "Opening an account when you have no history in the country",
+   "title": "Opening a bank account as a newcomer",
    "minutes": 50,
    "goals": [
     "Say what a bank needs to know, and why it asks",
@@ -1757,7 +1757,7 @@ ICA.addUnit({
        "lead": "At home, the woman at the counter knew your mother. Here, the screen asks for a history that you don’t have, and the cursor blinks politely."
       },
       "You aren’t starting from zero as a person. You’re only new to one computer system. This lesson helps the system to see you.",
-      "How cards, wallets, fees and transfers work is in the lesson “Banks, cards, digital wallets, and talking about money with other people”. Here we only help you get started."
+      "How cards, wallets, fees and transfers work is in the lesson “Banks, cards and digital wallets”. Here we only help you get started."
      ]
     },
     {
@@ -2687,7 +2687,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u4-l6",
-   "title": "Hands-on: Put one newcomer’s first month in order",
+   "title": "Hands-on: Plan a newcomer’s first month",
    "minutes": 60,
    "goals": [
     "Turn a pile of rules into one calendar",

@@ -254,7 +254,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e5u12-l3", title:"Checking understanding: concept-checking questions", minutes:55,
+  {id:"e5u12-l3", title:"Checking understanding", minutes:55,
    hook:{q:"You just explained *I used to play the piano*. Which question best checks that the learner understood the meaning?", options:["“Do you understand?”","“Do I play the piano now?”","“Can you say *used to* ten times?”","“What is the grammar name of *used to*?”"], answer:1, reveal:"**“Do I play the piano now?”** The answer (*no*) shows that the learner understands that *used to* talks about a past state that has ended. “Do you understand?” gets a polite *yes* from almost everyone. This lesson shows how to write short questions about meaning, and how to draw a timeline when a picture helps."},
    goals:[
      "Explain why “Do you understand?” does not check understanding",

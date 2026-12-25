@@ -156,7 +156,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u11-l2", title:"The UN human rights machinery and regional systems", minutes:60,
+  {id:"e4u11-l2", title:"The UN and regional human rights systems", minutes:60,
    hook:{q:"In 2025, budget shortfalls hit the UN human rights system. What happened to the Human Rights Committee, the body that monitors the International Covenant on Civil and Political Rights?", options:["It was abolished","It merged with the Human Rights Council","It canceled a scheduled session for the first time in its history","It moved from Geneva to New York"], answer:2, reveal:"**It canceled its fall session for the first time.** According to the High Commissioner, the UN’s liquidity crisis meant that treaty body meeting time was cut by about 30% in 2025. He also reported that reviews of dozens of states were postponed. The machinery you meet in this lesson is real, but it depends on money, time and states’ cooperation, and all three are contested."},
    goals:[
      "Distinguish Charter-based from treaty-based UN human rights bodies and say what each produces",
@@ -429,7 +429,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u11-l4", title:"Universalism and its critics; rights beyond the state", minutes:65,
+  {id:"e4u11-l4", title:"Universalism and its critics", minutes:65,
    hook:{q:"In 1993, Asian governments meeting in Bangkok adopted a declaration on human rights. At the same time, a large group of Asia-Pacific NGOs adopted their own declaration in Bangkok. What did the NGOs’ declaration stress?", options:["That human rights are a Western idea Asia should reject","That universal human rights are rooted in many cultures, including Asian ones","That only economic rights matter","That NGOs should replace governments"], answer:1, reveal:"**That universal human rights are rooted in many cultures.** The NGOs’ Bangkok Declaration argued that culture should not be used to justify violations. The governments’ declaration accepted universality but stressed national and regional particularities and non-interference. The universalism debate was never simply “Asia versus the West”: it ran through every society. This lesson maps the positions."},
    goals:[
      "Distinguish strong and weak forms of cultural relativism. Explain Donnelly’s relative universality and An-Na’im’s cross-cultural legitimacy",

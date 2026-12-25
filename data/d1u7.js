@@ -1804,7 +1804,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Practice: the phone version, and the poster again ===================== */
-  {id:"d1u7-l11", title:"Practice: the phone version, and the poster again", minutes:70,
+  {id:"d1u7-l11", title:"Practice: The phone version", minutes:70,
    hook:{q:"The street trees feature will also appear on the magazine’s website. What should happen to the two columns, the page numbers and the pull quote on a phone?", options:["One column; no page numbers; the quote placed between paragraphs","Keep the A4 page and let readers zoom in","Two narrower columns, with page numbers at the bottom"], answer:0,
      reveal:"**One column, no page numbers, the quote between paragraphs.** A phone version keeps the content and changes the arrangement. In this lesson you make the first screen of the phone version, then lay out the night market poster again and compare it with your first try from lesson 1."},
    goals:[

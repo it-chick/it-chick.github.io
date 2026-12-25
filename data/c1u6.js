@@ -335,7 +335,7 @@ ICA.addUnit({
   {
    "id": "c1u6-l1",
    "read": [{"book":"teachtog", "where":"Chapter 11, section 11.1 “MOOCs”", "note":"What was promised about big online courses, and what happened. Written in 2019."}],
-   "title": "Big promises: radio, television, computers and online courses",
+   "title": "From radio to online courses",
    "minutes": 50,
    "goals": [
     "Describe what four older technologies promised, and what happened",
@@ -1695,7 +1695,7 @@ ICA.addUnit({
   {
    "id": "c1u6-l4",
    "read": [{"book":"psych2e", "where":"Chapter 10, section 10.1 “Motivation”", "note":"What rewards can do to the joy of doing something. Read as far as “Theories About Motivation”."}],
-   "title": "Points, streaks and stories: when games help learning",
+   "title": "When games help learning",
    "minutes": 50,
    "goals": [
     "Tell apart a game that contains the skill and a game that only pays for it",
@@ -2220,7 +2220,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The last study has its own place in *Keeping your skills sharp, and staying current calmly* (Working with AI). Read it next to the others. The same kind of tool helped in one design and harmed in another.",
+      "The last study has its own place in *Keeping your skills sharp* (Working with AI). Read it next to the others. The same kind of tool helped in one design and harmed in another.",
       "News keeps coming. A preprint from November 2026 reports a trial at 19 universities. Teachers there designed the AI tools for their own courses, and supervised exam results rose. But the classes changed in other ways too, so nobody can say that it was the AI alone. And a *preprint* hasn’t been checked by other researchers yet, so don’t rely on it too much. By the time you read this, there will be more. The question stays the same."
      ]
     },

@@ -332,7 +332,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u2-l1",
-   "title": "What makes a home healthy: light, fresh air, warmth and quiet",
+   "title": "What makes a home healthy",
    "minutes": 50,
    "goals": [
     "Check a room for light, fresh air, warmth and quiet with your own senses",
@@ -830,7 +830,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u2-l2",
-   "title": "Arranging a small space for comfort, flow and storage",
+   "title": "Arranging a small space",
    "minutes": 50,
    "goals": [
     "Find the paths that you walk in a room, and clear them",
@@ -1311,7 +1311,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u2-l3",
-   "title": "Cleaning that works, and the products you should never mix",
+   "title": "Cleaning, and products you should never mix",
    "minutes": 55,
    "goals": [
     "Choose soap, a mild acid or a disinfectant for the job in front of you",
@@ -1833,7 +1833,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u2-l4",
-   "title": "Damp, mold, pests and gentle weekly care",
+   "title": "Damp, mold, pests and weekly care",
    "minutes": 60,
    "goals": [
     "Tell damp from the air apart from a leak",
@@ -2856,7 +2856,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u2-l6",
-   "title": "Hands-on: redesign one cramped room for light, flow and calm",
+   "title": "Hands-on: Redesign a cramped room",
    "minutes": 70,
    "goals": [
     "Draw a simple floor plan to scale",

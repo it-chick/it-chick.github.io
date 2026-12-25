@@ -906,7 +906,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u3-l4",
-   "title": "Which notes fit? Look at the shape of the material",
+   "title": "Which kind of notes fits?",
    "minutes": 45,
    "goals": [
     "Recognize the shape of what you’re learning: steps, facts, links or a comparison",
@@ -1380,7 +1380,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u3-l5",
-   "title": "From notes to questions: notes you will use again",
+   "title": "From notes to questions",
    "minutes": 45,
    "goals": [
     "Decide which notes deserve a question",
@@ -1842,7 +1842,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u3-l6",
-   "title": "Hands-on: Turn one page into notes, questions and a five-sentence summary",
+   "title": "Hands-on: Turn one page into notes",
    "minutes": 55,
    "goals": [
     "Take one page through all the steps of this unit",

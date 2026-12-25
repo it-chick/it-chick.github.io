@@ -796,7 +796,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u1-l2",
-   "title": "Attention and working memory: a very small desk",
+   "title": "Attention and working memory",
    "minutes": 50,
    "goals": [
     "Explain working memory with the picture of a small desk, and say where the picture stops working",
@@ -1748,7 +1748,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u1-l4",
-   "title": "Why easy study can fool you: “I know this” and really knowing it",
+   "title": "Why easy study can fool you",
    "minutes": 50,
    "goals": [
     "Explain the feeling of knowing, and why it can mislead you",
@@ -2217,7 +2217,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u1-l5",
-   "title": "Learning myths: learning styles, left and right brains, and “too old to learn”",
+   "title": "Learning myths",
    "minutes": 50,
    "goals": [
     "Explain three popular learning myths, and the true part inside each one",
@@ -2654,7 +2654,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u1-l6",
-   "title": "Hands-on: Look at how you study now, and choose one thing to change",
+   "title": "Hands-on: Look at how you study now",
    "minutes": 45,
    "goals": [
     "Describe how you learn at the moment, with three real examples",
@@ -2798,7 +2798,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Now tie it to something that already happens in your day. This is an *anchor*. If you’ve met *Time, energy and gentle routines that don’t burn you out*, in Everyday Life, you know the idea. The sentence looks like this: **When I…, I’ll…**",
+      "Now tie it to something that already happens in your day. This is an *anchor*. If you’ve met *Time, energy and routines*, in Everyday Life, you know the idea. The sentence looks like this: **When I…, I’ll…**",
       "Then make a tiny version for a bad day. It should be so small that you could do it even when you’re tired and in a hurry."
      ]
     },

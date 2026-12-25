@@ -1419,7 +1419,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"MDN Web Docs: Storage quotas and eviction criteria", url:"https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria"},
     {t:"WebKit blog (March 24, 2020): Full Third-Party Cookie Blocking and More, on the seven-day limit", url:"https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/"}
    ]},
-  {id:"t2u12-l7", title:"When people type the unexpected: checks and kind error messages", minutes:80, 
+  {id:"t2u12-l7", title:"When people type the unexpected", minutes:80, 
    hook:{q:"Joseph Tartaro bought a car license plate with the word NULL on it. In programming, `null` means “nothing here”. What arrived in the mail?", 
     options:["Nothing, ever", "A thank-you card", "Fines for other people’s cars", "A new job"], answer:2, 
     reveal:"**Fines for other people’s cars**, about $12,000 in total, according to reports from 2019. Tickets with no plate number seem to have been saved as “NULL”, and then they were matched to this car. The program couldn’t tell a word from nothing at all. In this lesson your app learns to look carefully at what comes in."}, 
@@ -1643,7 +1643,7 @@ ICA.addUnit({id:"t2u12", track:"t2", n:12, title:"Build a small app yourself", i
     {t:"W3C, Understanding WCAG 2.2, 3.3.3 Error Suggestion", url:"https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion"},
     {t:"MDN Web Docs: Blob.text()", url:"https://developer.mozilla.org/en-US/docs/Web/API/Blob/text"}
    ]},
-  {id:"t2u12-l8", title:"Make it feel like an app: phone screens, an icon, and working offline", minutes:85, 
+  {id:"t2u12-l8", title:"Make it feel like an app", minutes:85, 
    hook:{q:"You open a website once, and then you switch on airplane mode. Can the page still open?", 
     options:[
      "No, a website always needs a connection",

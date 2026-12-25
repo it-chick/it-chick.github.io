@@ -461,7 +461,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l8",
-      title:"Even, and not only: ～さえ, ～だけでなく and ～ばかりか",
+      title:"～さえ, ～だけでなく and ～ばかりか",
       minutes:55,
       read:[
         {book:"taekim", where:"Advanced Topics, “The minimum expectation”, section “Using 「（で）さえ」 to describe the minimum requirement”"},
@@ -806,7 +806,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l2",
-      title:"While it lasts: ～うちに and ～あいだ・～あいだに",
+      title:"～うちに and ～あいだ・～あいだに",
       minutes:55,
       read:[
         {book:"irodori", where:"Pre-Intermediate, Lesson 7 “I hope I can become friends with many people.” (V-ているうちに、～)", note:"With audio."},
@@ -1171,7 +1171,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l9",
-      title:"Every time, the moment, ever since: ～たびに, ～さいちゅうに, ～たとたん and ～ていらい",
+      title:"～たびに, ～さいちゅうに, ～たとたん, ～ていらい",
       minutes:60,
       read:[
         {
@@ -1546,7 +1546,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l3",
-      title:"Instead of, and for its price: ～かわりに, ～わりに and ～にしては",
+      title:"～かわりに, ～わりに and ～にしては",
       minutes:55,
       read:[
         {
@@ -1862,7 +1862,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l10",
-      title:"Compared with, and how much: ～にくらべて, ～ほど and ～くらい",
+      title:"～にくらべて, ～ほど and ～くらい",
       minutes:60,
       read:[
         {
@@ -2277,7 +2277,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l4",
-      title:"Not exactly, and no need: ～わけではない and ～ことはない",
+      title:"～わけではない and ～ことはない",
       minutes:55,
       read:[
         {
@@ -2631,7 +2631,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l11",
-      title:"That’s how it is, and what was it again?: ～ものだ and ～っけ",
+      title:"～ものだ and ～っけ",
       minutes:55,
       read:[{book:"irodori", where:"Pre-Intermediate, Lesson 1 “What is futsal again?” (Nでしたっけ？)", note:"With audio of ～っけ in a real conversation."}],
       hook:{
@@ -2983,7 +2983,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l5",
-      title:"Tendencies and signs: ～っぽい, ～がち and ～ぎみ",
+      title:"～っぽい, ～がち and ～ぎみ",
       minutes:50,
       read:[
         {
@@ -3303,7 +3303,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l12",
-      title:"Keigo in real life: stores, phone calls and visitors",
+      title:"Keigo in stores and on the phone",
       minutes:60,
       read:[
         {
@@ -3735,7 +3735,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l6",
-      title:"As it is, left on, without, just as: ～まま, ～っぱなし, ～ずに and ～とおりに",
+      title:"～まま, ～っぱなし, ～ずに, ～とおりに",
       minutes:60,
       read:[
         {book:"taekim", where:"Special Expressions, “Expressing a lack of change” (「まま」 and 「っぱなし」)"},
@@ -4150,7 +4150,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l13",
-      title:"Pretend, no choice, and I’m sure: ～ふりをする, ～しかない, ～にちがいない and ～にきまっている",
+      title:"～ふりをする, ～しかない, ～にちがいない",
       minutes:55,
       read:[
         {book:"taekim", where:"Special Expressions, “Expressing Amounts”, section on 「しか」 (“Indication that there’s nothing else”)"},
@@ -4476,7 +4476,7 @@ ICA.addUnit({
     },
     {
       id:"e3u10-l7",
-      title:"While you’re at it, over a span, centered on, concerning: ～ついでに, ～から～にかけて, ～をちゅうしんに and ～にかんして",
+      title:"～ついでに, ～にかけて, ～にかんして",
       minutes:55,
       read:[
         {

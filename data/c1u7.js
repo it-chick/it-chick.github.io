@@ -1172,7 +1172,7 @@ ICA.addUnit({
   {
    "id": "c1u7-l3",
    "read": [{"book":"teachtog", "where":"Chapter 6, section 6.3 “Maintainability”", "note":"What makes a lesson easy to keep up to date, also for somebody else."}],
-   "title": "Time, costs and staying power: running a small online project",
+   "title": "Running an online project",
    "minutes": 55,
    "goals": [
     "List the work that a course needs after its first day",
@@ -1753,7 +1753,7 @@ ICA.addUnit({
         "**My employer or organization:** May I teach for money beside my job? Who owns the materials?",
         "**The room:** Does the owner allow paid events? Who pays if somebody gets hurt?",
         "**Payment service:** What does it take from each payment, and when will I get the money?",
-        "**Materials by others:** A license with “NonCommercial” may not fit a paid course. Look again at “Free materials: finding, mixing and sharing them legally” in Unit 5."
+        "**Materials by others:** A license with “NonCommercial” may not fit a paid course. Look again at “Finding and sharing free materials” in Unit 5."
        ]
       },
       "Keep a simple list from the first day: date, amount, what for. It’s boring for one minute and useful for years."

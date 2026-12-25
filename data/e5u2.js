@@ -23,7 +23,7 @@ ICA.addUnit({
   "lessons": [
     {
       "id": "e5u2-l1",
-      "title": "Letters are not sounds: why English needs the IPA",
+      "title": "Why English needs the IPA",
       "minutes": 50,
       "hook": {"q":"How many separate sounds are in the word *knight*?","options":["Six, one for each letter","Five","Four","Three"],"answer":3,"reveal":"**Three.** The word is /naɪt/: the sound /n/, then the vowel sound /aɪ/, then /t/. The *k* is silent. The letters *igh* together make one vowel sound. Spelling and sound are two different systems in English. This lesson shows why, and introduces the alphabet that fixes the problem: the International Phonetic Alphabet."},
       "goals": ["Explain why English spelling is a poor guide to pronunciation, with examples of one letter with many sounds and one sound with many spellings", "Count the sounds in a word, not the letters, and say what a phoneme is", "Say what the IPA is and read the symbols in this course, in both General American (GA) and Southern British (SSBE) transcriptions", "Write simple English words in IPA"],

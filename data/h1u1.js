@@ -333,7 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u1-l1",
-   "title": "What home economics really is: the science of daily well-being",
+   "title": "What home economics really is",
    "minutes": 50,
    "goals": [
     "Say what home economics studies, in your own words",
@@ -834,7 +834,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u1-l2",
-   "title": "Five parts of a steady life: home, food, money, making and people",
+   "title": "Five parts of everyday life",
    "minutes": 50,
    "goals": [
     "Name the five parts, and say what each one gives you",
@@ -1323,7 +1323,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u1-l3",
-   "title": "Time, energy and gentle routines that don’t burn you out",
+   "title": "Time, energy and routines",
    "minutes": 55,
    "goals": [
     "Explain how a time diary works, and what it can show",
@@ -1885,7 +1885,7 @@ ICA.addUnit({
   {
    "id": "h1u1-l4",
    "read": [{"book":"soc", "where":"Chapter 3, section 3.2 “Elements of Culture”", "note":"See “Values and Beliefs” and “Norms”. Many examples are from the United States."}],
-   "title": "Values before rules: fitting skills to your culture, budget and season of life",
+   "title": "Values before rules",
    "minutes": 50,
    "goals": [
     "Tell a value, a rule and a habit apart",
@@ -2391,7 +2391,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u1-l5",
-   "title": "Hands-on: map your week, and make one small thing easier or cozier",
+   "title": "Hands-on: Map your week",
    "minutes": 60,
    "goals": [
     "Draw a week on one page, with your own rows and letters",

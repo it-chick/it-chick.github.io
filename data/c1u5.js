@@ -2140,7 +2140,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u5-l5",
-   "title": "Free materials: finding, mixing and sharing them legally",
+   "title": "Finding and sharing free materials",
    "minutes": 60,
    "goals": [
     "Tell materials that are free to look at from materials that are free to change",

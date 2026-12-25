@@ -256,7 +256,7 @@ ICA.addUnit({
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “The Select Statement” (sections “Simple SQL queries using the Select statement” and “The WHERE clause”)"},{book:"swc", where:"Databases and SQL → “Selecting Data” and “Filtering”", note:"Software Carpentry’s SQL lesson, at swcarpentry.github.io/sql-novice-survey."}]
   },
   /* ===================== LESSON 3 · Combining conditions (new id t3u9-l6) ===================== */
-  {id:"t3u9-l6", title:"Combining conditions: AND, OR, IN, BETWEEN, LIKE", minutes:85,
+  {id:"t3u9-l6", title:"AND, OR, IN, BETWEEN and LIKE", minutes:85,
    hook:{q:"In our practice garden, Fatou wants the beans and kale harvests over 2 kg. She writes `WHERE crop = 'beans' OR crop = 'kale' AND kg > 2`. Does she get what she wanted?", options:["Yes, exactly those harvests","No: she also gets beans that weigh 2 kg or less","No: she gets only kale","No: SQLite stops with an error"], answer:1, reveal:"**No.** SQL works out `AND` before `OR`, just as multiplication comes before addition. So it reads her condition as “beans of any weight, or kale over 2 kg”, and the 1 kg beans slip in. Parentheses fix it. This lesson shows how to join conditions with AND, OR and NOT, three useful shortcuts (IN, BETWEEN and LIKE), and how to write text that contains an apostrophe."},
    goals:[
      "Join conditions with `AND`, `OR` and `NOT`, and use parentheses to control the order",
@@ -370,7 +370,7 @@ ICA.addUnit({
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “The Select Statement” (section “Using more complex logical expressions in the WHERE clause”)"},{book:"swc", where:"Databases and SQL → “Filtering”"}]
   },
   /* ===================== LESSON 4 · Sorting and the top few (new id t3u9-l7) ===================== */
-  {id:"t3u9-l7", title:"Sorting and the top few: ORDER BY, LIMIT, DISTINCT", minutes:85,
+  {id:"t3u9-l7", title:"ORDER BY, LIMIT and DISTINCT", minutes:85,
    hook:{q:"You run `SELECT crop, kg FROM harvests LIMIT 3;` on our practice garden database. Which three harvests are you guaranteed to get?", options:["The three heaviest","The three lightest","The first three that were typed in","None in particular: without ORDER BY the order isn’t guaranteed"], answer:3, reveal:"**None in particular.** `LIMIT 3` keeps the first three rows of the result, but without `ORDER BY` a database may return rows in any order. SQLite’s documentation says the order is “undefined”. On this small table you’ll probably see the first three rows typed in, but nothing promises that. This lesson shows how to sort, how to keep the top few, how to list each value once, and how to name and calculate result columns."},
    goals:[
      "Sort a result with `ORDER BY`, `ASC` and `DESC`, using a second column to break ties",
@@ -491,7 +491,7 @@ ICA.addUnit({
    read:[{book:"dcss", where:"Data Management with SQL for Social Scientists → “The Select Statement” (section “Sorting results”)"},{book:"swc", where:"Databases and SQL → “Sorting and Removing Duplicates” and “Calculating New Values”"}]
   },
   /* ===================== LESSON 5 · Counting and grouping ===================== */
-  {id:"t3u9-l3", title:"Counting and grouping: COUNT, SUM, GROUP BY, HAVING", minutes:85,
+  {id:"t3u9-l3", title:"COUNT, SUM, GROUP BY and HAVING", minutes:85,
    hook:{q:"In our practice garden database, the harvests table has 10 rows and four different crops. How many rows does `SELECT crop, SUM(kg) FROM harvests GROUP BY crop;` return?", options:["1","4","10","An error: SUM needs a WHERE"], answer:1, reveal:"**4.** `GROUP BY crop` puts the rows into one group per crop, and `SUM(kg)` adds up the weights inside each group. Four crops, four rows. This lesson shows how to summarize a whole table, how to summarize each group, and how to keep only the groups you want."},
    goals:[
      "Summarize a whole table with `COUNT`, `SUM`, `AVG`, `MIN` and `MAX`",

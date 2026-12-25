@@ -27,7 +27,7 @@ ICA.addUnit({
   lessons:[
     {
       id:"e3u7-l1",
-      title:"The passive (1): building it, and things done to people",
+      title:"The passive (1)",
       minutes:55,
       read:[
         {
@@ -410,7 +410,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l8",
-      title:"The passive (2): notices, creators and the “suffering” passive",
+      title:"The passive (2)",
       minutes:55,
       read:[{book:"taekim", where:"Chapter 5, section 5.1 “Causative and Passive Verbs”", note:"Read the parts on the passive and its polite use. It doesn’t cover the “suffering” passive."}, 
         {
@@ -1485,7 +1485,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l3",
-      title:"Looks like, and I hear: ～そう and ～そうだ",
+      title:"～そう and ～そうだ",
       minutes:55,
       read:[
         {book:"taekim", where:"Special Expressions, “Similarity or hearsay”: the sections on ～そう and ～そうだ"},
@@ -1845,7 +1845,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l10",
-      title:"It seems, and apparently: ～ようだ, ～みたい and ～らしい",
+      title:"～ようだ, ～みたい and ～らしい",
       minutes:55,
       read:[
         {
@@ -2191,7 +2191,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l4",
-      title:"Doing and happening: transitive and intransitive pairs",
+      title:"Transitive and intransitive pairs",
       minutes:55,
       read:[
         {book:"taekim", where:"Basic Grammar, “Transitive and Intransitive Verbs” (with the section “Pay attention to particles!”)"},
@@ -2599,7 +2599,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l11",
-      title:"Done on purpose: ～てある, ～ている and ～ておく",
+      title:"～てある, ～ている and ～ておく",
       minutes:50,
       read:[
         {book:"taekim", where:"Essential Grammar, “Other uses of the te-form”, section “Using 「～てある」 for resultant states”"},
@@ -2921,7 +2921,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l6",
-      title:"Too much, easy and hard: ～すぎる, ～やすい and ～にくい",
+      title:"～すぎる, ～やすい and ～にくい",
       minutes:50,
       read:[
         {
@@ -3253,7 +3253,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l13",
-      title:"How to, and what others want: ～かた and ～たがる",
+      title:"～かた and ～たがる",
       minutes:50,
       read:[
         {book:"taekim", where:"“Using 「方」 and 「よる」”, section “Using 「方」 to express a way to do something”"},
@@ -3923,7 +3923,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l14",
-      title:"Questions inside sentences: ～か and ～かどうか",
+      title:"Questions inside sentences",
       minutes:50,
       read:[
         {
@@ -4234,7 +4234,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l5",
-      title:"Joining ideas: ～ながら, ～のに and ～し",
+      title:"～ながら, ～のに and ～し",
       minutes:55,
       read:[
         {book:"taekim", where:"Special Expressions, “Time-specific actions”, section “Using 「ながら」 for two concurrent actions”"},
@@ -4607,7 +4607,7 @@ ICA.addUnit({
     },
     {
       id:"e3u7-l12",
-      title:"Polite speech basics: respectful and humble verbs",
+      title:"Respectful and humble verbs",
       minutes:55,
       read:[
         {book:"taekim", where:"Special Expressions, “Honorific and Humble Forms”", note:"Tables of the special verbs and the お～になる and お～する patterns."},

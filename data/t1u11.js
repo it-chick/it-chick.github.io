@@ -193,7 +193,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 (id l6) · Who gets your email ===================== */
-  {id:"t1u11-l6", title:"Who gets your email: To, Cc, Bcc, replies and files", minutes:75,
+  {id:"t1u11-l6", title:"To, Cc, Bcc and replies", minutes:75,
    hook:{q:"Fatima emails 40 parents about a school trip. Everyone can now see everyone’s address, and replies go to all 40. Which address line should she have used?", options:["To","Cc","Bcc","Subject"], answer:2, reveal:"**Bcc.** Addresses in the Bcc line are hidden from the other recipients. This lesson explains the three address lines, what Reply, Reply All and Forward do, and when to attach a file or send a link instead."},
    goals:[
      "Choose To, Cc or Bcc for real situations",
@@ -1156,7 +1156,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 (id l10) · Editing together ===================== */
-  {id:"t1u11-l10", title:"Editing together: suggestions, history and owners", minutes:80,
+  {id:"t1u11-l10", title:"Editing together", minutes:80,
    hook:{q:"You delete an awkward old figure from a shared document, then give a new colleague Editor access. Could they still find the old figure?", options:["No: deleted text is gone for good","Yes, possibly, through the document’s version history","Only if they ask the cloud company for it","Only if you had printed the document"], answer:1, reveal:"**Yes, possibly.** Cloud editors keep a history of versions, and editors can often look back through it. That same history is also your safety net. This lesson covers comments, suggestions, version history and who owns a shared file."},
    apps:{ms:"Word + OneDrive", google:"Google Docs + Drive", libre:"LibreOffice Writer", apple:"Pages + iCloud"},
    goals:[

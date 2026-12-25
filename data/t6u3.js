@@ -1728,7 +1728,7 @@ ICA.addUnit({
     },
     {
       id:"t6u3-l6",
-      title:"Containers, serverless and other confusing words",
+      title:"Containers and serverless",
       minutes:55,
       hook:{
         q:"A company says that its photo app is “serverless.” What does that mean?",

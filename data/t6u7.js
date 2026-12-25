@@ -1748,7 +1748,7 @@ ICA.addUnit({
     },
     {
       id:"t6u7-l5",
-      title:"Documenting the fix, and knowing when to escalate",
+      title:"Documenting the fix, and when to escalate",
       minutes:60,
       hook:{
         q:"In a village in Wales, the internet slowed down or stopped every morning at 7:00. It went on for about 18 months, and new cables didn’t help. What was the cause?",
@@ -2130,7 +2130,7 @@ ICA.addUnit({
     },
     {
       id:"t6u7-l6",
-      title:"Working honestly with other people’s data",
+      title:"Working with other people’s data",
       minutes:60,
       hook:{
         q:"In 2023, the US government reported that 23 security guards at one hospital had looked at medical records without a work reason. How did they get into the records?",

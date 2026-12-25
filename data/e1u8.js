@@ -513,7 +513,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e1u8-l4", title:"Using keigo well: common mistakes and ウチ・ソト", minutes:55,
+  {id:"e1u8-l4", title:"Common keigo mistakes, and ウチ・ソト", minutes:55,
    hook:{q:"Which of these is a [二重敬語]{にじゅうけいご} (double keigo) that most guides advise against?", options:["おっしゃる","おっしゃられる","いらっしゃる","ご[覧]{らん}になる"], answer:1, reveal:"**おっしゃられる.** おっしゃる is already [尊敬語]{そんけいご}; adding the [尊敬語]{そんけいご} ending 〜れる on top makes the same kind of keigo twice in one word. You hear it often, which is exactly why guides warn about it. This lesson covers the most common keigo mistakes, the few double forms that are accepted by custom, when 〜させていただく fits, set phrases that teachers notice, and ウチ・ソト."},
    goals:[
      "Spot and fix keigo used in the wrong direction",

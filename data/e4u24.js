@@ -160,7 +160,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u24-l2", title:"China’s foreign policy: from low profile to major-country diplomacy", minutes:65,
+  {id:"e4u24-l2", title:"China’s foreign policy", minutes:65,
    hook:{q:"Xi Jinping first proposed what became the Belt and Road Initiative in a speech in which country?", options:["Kazakhstan","Pakistan","Indonesia","Greece"], answer:0, reveal:"**Kazakhstan.** In September 2013, at a university in Astana, Xi proposed a “Silk Road Economic Belt”. A month later, in Indonesia’s parliament, he proposed a “21st-Century Maritime Silk Road”. Together they became the Belt and Road Initiative. Pakistan and Greece later hosted flagship projects, an economic corridor and a port. This lesson follows China’s foreign policy from Mao to Xi and the scholarly argument about what its rise means."},
    goals:[
      "Trace China’s foreign-policy formulations from the 1950s to 2025, with dates and terms in pinyin",
@@ -437,7 +437,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u24-l4", title:"Taiwan, the status question, and Mongolia in brief", minutes:65,
+  {id:"e4u24-l4", title:"Taiwan and Mongolia", minutes:65,
    hook:{q:"UN General Assembly resolution 2758 (1971) decided who represents China at the United Nations. How many times does its text mention Taiwan?", options:["Never","Once","Twice","Five times"], answer:0, reveal:"**Never.** The resolution restored “all its rights” to the People’s Republic of China. It recognized its government’s representatives as “the only legitimate representatives of China to the United Nations”. And it expelled “the representatives of Chiang Kai-shek”. What that silence means is disputed. Beijing says the resolution settled the question of Taiwan. Taipei and some other governments say it did not address Taiwan’s status. This lesson reads the key documents word by word."},
    goals:[
      "Outline Taiwan’s history from Indigenous peoples to democratization, with dates",
@@ -560,7 +560,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u24-l5", title:"Regional order, institutions and the politics of memory", minutes:65,
+  {id:"e4u24-l5", title:"Regional order and the politics of memory", minutes:65,
    hook:{q:"China, Japan and South Korea agreed to hold a three-way leaders’ summit every year. In how many years after 2012 has it actually met?", options:["Every year","About eight","Four","None"], answer:2, reveal:"**Four:** 2015, 2018, 2019 and 2024. The three economies are tightly linked, yet the summit keeps stalling over territory, security and the past. That gap between economic ties and political distance is the puzzle of this lesson. What kind of regional order does East Asia have? What do its institutions do? And why does memory weigh so heavily?"},
    goals:[
      "Compare balance-of-power, hierarchy and institutional pictures of the East Asian order. Say what evidence each one predicts",

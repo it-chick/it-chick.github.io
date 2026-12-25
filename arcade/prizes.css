@@ -177,3 +177,5 @@
 .pz-tile canvas.skin{width:100%;height:auto;aspect-ratio:4/3;image-rendering:pixelated;border:0;border-radius:5px}
 .pz-tabs #t-pal{grid-column:span 2}
 @media (min-width:700px){.pz-tabs{grid-template-columns:repeat(8,minmax(0,1fr))}.pz-tabs #t-pal{grid-column:auto}}
+/* "With Strawberry": which system color brings this skin; plain letters, the names are long */
+#p-skin .pz-own{font:600 12.5px/1.25 var(--body,inherit);text-transform:none;letter-spacing:0;text-wrap:balance}

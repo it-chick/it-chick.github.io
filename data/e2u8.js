@@ -414,7 +414,7 @@ ICA.addUnit({
     {book:"hgeog", where:"Chapter 13 “Environment and Resources”, section “Preservation of Natural Resources”", note:"Read it for the textbook’s view of protecting water and other resources."}
    ]
   },
-  {id:"e2u8-l4", title:"Shared rivers: upstream, downstream and agreements", minutes:60,
+  {id:"e2u8-l4", title:"Shared rivers", minutes:60,
    hook:{q:"Many rivers, lakes and underground water stores cross borders. According to UN-Water, how many countries share at least one of them with another country?", options:["About 30","About 85","153","All 193 UN members"], answer:2, reveal:"**153.** UN-Water counts 286 shared river and lake basins and 592 shared aquifer systems. Together they carry about 60% of the world’s freshwater flow. So most countries depend on water that crosses a border. This lesson looks at what upstream and downstream countries want, and how they make agreements."},
    goals:[
      "Explain what a river basin is and why so much fresh water crosses borders",
@@ -535,7 +535,7 @@ ICA.addUnit({
     {book:"hgeog", where:"Chapter 8 “Political Geography”", note:"Background reading on borders and how countries share space; it helps explain why basins and borders rarely match."}
    ]
   },
-  {id:"e2u8-l5", title:"Farming and land use: from subsistence to commercial", minutes:65,
+  {id:"e2u8-l5", title:"Farming and land use", minutes:65,
    hook:{q:"In 1826, a German landowner drew rings of land use around an imaginary market town. What did he put in the ring next to the town?", options:["Wheat fields","Forest for firewood","Vegetables and milk","Cattle ranches"], answer:2, reveal:"**Vegetables and milk.** Johann Heinrich von Thünen reasoned that food that spoils fast, or is heavy to carry, must be grown close to buyers. The second ring was a surprise: forest, because firewood was heavy and every town needed it. This lesson explains his model, what it still shows, and how farming differs around the world."},
    goals:[
      "Describe how much of the world’s land is farmed and how it is used",
@@ -1458,7 +1458,7 @@ ICA.addUnit({
     {book:"hgeog", where:"Chapter 13 “Environment and Resources”, section “Pollution”", note:"Read it after this lesson for more on air, water and land pollution."}
    ]
   },
-  {id:"e2u8-l12", title:"People and nature: from determinism to sustainability, and a goodbye", minutes:75,
+  {id:"e2u8-l12", title:"People and nature", minutes:75,
    hook:{q:"In 1915, a well-known geographer argued that climate decided which peoples would build great civilizations. What happened to this idea?", options:["It is still taught as fact in geography","Geographers largely rejected it","Satellites later proved it right","It was never published"], answer:1, reveal:"**Geographers largely rejected it.** Ellsworth Huntington’s *Civilization and Climate* (1915) is an example of environmental determinism. It ranked peoples by their climate and ignored history and choice. It was used to defend colonial rule. This lesson follows how geographers came to think about people and nature instead, and then closes the Geography primer."},
    goals:[
      "Explain environmental determinism and why geographers rejected it",

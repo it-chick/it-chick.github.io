@@ -377,7 +377,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · Households and risk ===================== */
-  {id:"e4u20-l7", title:"Households and risk: the new economics of labor migration", minutes:65,
+  {id:"e4u20-l7", title:"The new economics of labor migration", minutes:65,
    hook:{q:"A farming family earns enough to live on in a normal year. According to an influential 1985 theory, why might they still send one member to work in a city far away?", options:["Because the person who leaves always earns more than the whole family put together","To spread risk: if the harvest fails, money from the city keeps the family going","Because the theory says everyone in a village wants to leave","Because the government orders them to"], answer:1, reveal:"**To spread risk.** Oded Stark and David Bloom set out the “new economics of labor migration” (1985). It treats the household, not the individual, as the decision-maker. Think of a farmer planting several crops. In the same way, a family can place members in different jobs and places, so a bad harvest doesn’t ruin everyone. This lesson explains the idea, and what it adds to the wage-gap view of Lesson 3."},
    goals:[
      "Explain why the new economics of labor migration (NELM) treats the household as the decision-maker",
@@ -473,7 +473,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Labor demand and the world economy ===================== */
-  {id:"e4u20-l8", title:"Jobs and history: employers’ demand and the world economy", minutes:80,
+  {id:"e4u20-l8", title:"Employers’ demand and the world economy", minutes:80,
    hook:{q:"West Germany recruited “guest workers” from abroad from 1955 and stopped in 1973. Many people expected the workers to go home. What happened to the number of foreign residents in the following years?", options:["It fell sharply as the workers left","It stayed high, and later grew as families joined them","It fell to almost zero","It doubled within a year"], answer:1, reveal:"**It stayed high, and later grew.** Many workers stayed, and their families joined them. “Temporary” workers often settle. This lesson looks at two views that start from the destination and from history: employers’ demand for workers, and the unequal world economy."},
    goals:[
      "Explain Piore’s dual labor market theory and why rich economies recruit migrant workers",
@@ -601,7 +601,7 @@ ICA.addUnit({
   },
 
   /* ===================== LESSON 6 · Networks ===================== */
-  {id:"e4u20-l3", title:"Who you know: networks, chains and migration systems", minutes:70,
+  {id:"e4u20-l3", title:"Networks, chains and migration systems", minutes:70,
    hook:{q:"In the 1980s researchers found that people from one Mexican town often worked in the same US city, and even in the same trade. What explains this best?", options:["Wages were higher in that city than anywhere else","Personal ties to earlier migrants from the same town","A government sent each town to a different city","It was chance"], answer:1, reveal:"**Personal ties.** Earlier migrants passed on news of jobs, lent money for the journey and offered a place to stay. Each move made the next one easier, so people from one town ended up in the same places. This lesson explains these networks, how migration can feed itself, its limits, and how whole regions become linked."},
    goals:[
      "Explain what migration networks are and the kinds of help they carry",
@@ -731,7 +731,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · Aspirations and capabilities ===================== */
-  {id:"e4u20-l9", title:"Wanting and being able: aspirations and capabilities", minutes:75,
+  {id:"e4u20-l9", title:"Aspirations and capabilities", minutes:75,
    hook:{q:"In Gallup’s 2023 world survey, about 16% of adults said they would like to move to another country permanently if they could. That is over 900 million people. Roughly how many international migrants are there in total (UN DESA, mid-2024), counting children and people who moved long ago?", options:["About 30 million","About 304 million","About 900 million","About 2 billion"], answer:1, reveal:"**About 304 million**, or 3.7% of the world’s people (UN DESA, International Migrant Stock 2024). The 900 million figure is Gallup World Poll’s estimate from its 2023 surveys (published 2024). The comparison is rough: a wish to move today against everyone already living abroad. But the point is clear: far more people wish to move than actually do. Lesson 6 showed that who you know matters. This lesson looks at the gap between what people want and what they are able to do."},
    goals:[
      "Explain de Haas’s aspirations–capabilities framework",
@@ -1287,7 +1287,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · Trafficking and smuggling ===================== */
-  {id:"e4u20-l12", title:"Trafficking and smuggling, and every lens together", minutes:65,
+  {id:"e4u20-l12", title:"Trafficking and smuggling", minutes:65,
    hook:{q:"A man pays someone to help him cross a border without papers. On arrival he is free to go wherever he likes. Under the international definitions, what has the helper done?", options:["Human trafficking","Migrant smuggling","Nothing illegal","Both trafficking and smuggling"], answer:1, reveal:"**Migrant smuggling.** Arranging someone’s illegal entry into a country for money is smuggling. It becomes trafficking only if people are exploited, for example held and forced to work. This lesson explains the legal difference, and then brings all the lenses of this unit together."},
    goals:[
      "Break a case into the three elements of trafficking: act, means and purpose",

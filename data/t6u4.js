@@ -2185,7 +2185,7 @@ ICA.addUnit({
     },
     {
       id:"t6u4-l8",
-      title:"How a language model writes, and why it makes things up",
+      title:"How a language model writes",
       minutes:65,
       hook:{
         q:"A tiny language model learns from eight short notices. One of them says, “The health room is closed on Monday.” You start a sentence with “The health room is…” What will the model most likely write next?",
@@ -2515,7 +2515,7 @@ ICA.addUnit({
     },
     {
       id:"t6u4-l9",
-      title:"From a model to an assistant: examples, feedback and rules",
+      title:"From a model to an assistant",
       minutes:60,
       hook:{
         q:"In 2022, people compared answers from two models. One had 175 billion parameters. The other had 1.3 billion, but it had also been trained with people’s feedback. Which answers did they prefer?",

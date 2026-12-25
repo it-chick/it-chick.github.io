@@ -340,7 +340,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u13-l1",
-   "title": "Many kinds of family and household around the world",
+   "title": "Families and households around the world",
    "minutes": 50,
    "goals": [
     "Tell a household and a family apart",
@@ -459,7 +459,7 @@ ICA.addUnit({
         "Draw a small arrow toward you where help comes in, and away from you where you give it. Many lines will have both."
        ]
       },
-      "You decide who belongs on the map. Not every relative is safe or good to you, and nobody gets a place only because of a surname. If your first ring is nearly empty at the moment, that’s useful to know too. The lesson “Adult life: work, friendships and finding your footing” has ways to fill it."
+      "You decide who belongs on the map. Not every relative is safe or good to you, and nobody gets a place only because of a surname. If your first ring is nearly empty at the moment, that’s useful to know too. The lesson “Adult life, work and friendships” has ways to fill it."
      ]
     },
     {
@@ -856,7 +856,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u13-l2",
-   "title": "Babies and young children: attachment, play and what little ones need",
+   "title": "Babies and young children",
    "minutes": 65,
    "goals": [
     "Explain attachment in plain words, and what its critics add",
@@ -1376,7 +1376,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u13-l3",
-   "title": "School age and the teenage years: identity, independence and changing brains",
+   "title": "School age and the teenage years",
    "minutes": 60,
    "goals": [
     "Hand a real task to a child, one step at a time",
@@ -1884,7 +1884,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u13-l4",
-   "title": "Adult life: work, friendships and finding your footing",
+   "title": "Adult life, work and friendships",
    "minutes": 55,
    "goals": [
     "Notice the “social clock”, and decide how much it may say",
@@ -2366,7 +2366,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u13-l5",
-   "title": "Growing older well: health, purpose and fair treatment",
+   "title": "Growing older well",
    "minutes": 60,
    "goals": [
     "Explain healthy aging as what a person can do, in a place that helps",
@@ -3415,7 +3415,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u13-l7",
-   "title": "Hands-on: Match real needs to life stages, and question the stereotypes",
+   "title": "Hands-on: Match needs to life stages",
    "minutes": 50,
    "goals": [
     "Match everyday needs with people of different ages",

@@ -41,7 +41,7 @@ ICA.addUnit({
     {h:"Designs that move", body:[
       {lead:"A poster stays still. A phone screen, a slide show, a social post and a video all change over time. Time becomes one more design material, like color or space."},
       "Earlier units taught you hierarchy, color, type, layout and screens. All of that still counts when things move. This unit adds what changes: order, speed and duration. It also covers the formats where moving designs appear most.",
-      {ol:["Why motion","Timing and easing","The principles of animation","Kinetic type: words that move","Slides that support a speaker","Social media formats and safe zones","Thumbnails and covers","Short video: framing and captions","Motion and accessibility","Practice: plan the announcement and make its frames","Practice: make it move and test it"]},
+      {ol:["Why motion","Timing and easing","The principles of animation","Kinetic type: words that move","Slides that support a speaker","Social media formats and safe zones","Thumbnails and covers","Short video: framing and captions","Motion and accessibility","Practice: An animated announcement","Practice: make it move and test it"]},
       "The Design Lab makes still pictures. So you plan motion the way animators do: as a series of **frames**, saved one by one. For real animation, you will use the frame-by-frame tools in **ibisPaint X**, the track’s drawing app, or a free computer app."
     ]},
     {h:"Your starting announcement", body:[
@@ -1309,7 +1309,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Motion and accessibility ===================== */
-  {id:"d1u13-l8", title:"Motion and accessibility: reduced motion and flashing", minutes:65,
+  {id:"d1u13-l8", title:"Motion and accessibility", minutes:65,
    hook:{q:"A web page has a big background that zooms and slides as you scroll. For a few people, what can it cause?", options:["Dizziness, nausea or a headache","Nothing worse than mild boredom","Faster reading"], answer:0,
      reveal:"**Dizziness, nausea or a headache.** For people with vestibular disorders, large on-screen movement can bring on real physical symptoms. Flashing can be even more serious: it can trigger seizures. Accessibility rules for motion are short and clear, and this lesson shows how to follow them while still using motion well."},
    goals:[
@@ -1487,7 +1487,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Practice: an animated announcement ===================== */
-  {id:"d1u13-l9", title:"Practice: plan the announcement and make its frames", minutes:75,
+  {id:"d1u13-l9", title:"Practice: An animated announcement", minutes:75,
    hook:{q:"You are about to plan the Repair Café announcement again. What should you decide before you make any frame?", options:["The message, the beats and the frame that holds it all","Which effect looks the most exciting","The music"], answer:0,
      reveal:"**The message, the beats and the last frame.** Motion is the last layer. First you decide what people must know, in what order, and which frame carries all of it. In this lesson you plan the announcement from lesson 1 again, make its frames and compare them with your first try. In lesson 11 you make it move."},
    goals:[

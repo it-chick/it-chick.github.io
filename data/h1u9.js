@@ -339,7 +339,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u9-l1",
-   "title": "Natural and synthetic fibers: cotton, wool, linen, silk and polyester",
+   "title": "Natural and synthetic fibers",
    "minutes": 55,
    "goals": [
     "Name five common fibers, and say where each one comes from",
@@ -424,7 +424,7 @@ ICA.addUnit({
        "list": [
         "**Cotton** is a flat, twisted ribbon. It drinks water and feels soft.",
         "**Linen** fibers are long, strong and stiff. They feel cool and crisp, and they wrinkle if you only look at them.",
-        "**Wool** is wavy, so it holds a lot of still air. That’s what keeps you warm. It also has tiny scales, and they’ll matter in the lesson “Woven or knitted? Why some clothes stretch or shrink”.",
+        "**Wool** is wavy, so it holds a lot of still air. That’s what keeps you warm. It also has tiny scales, and they’ll matter in the lesson “Why some clothes stretch or shrink”.",
         "**Silk** is one very long, smooth thread from a cocoon. Light slides off it, so it shines.",
         "**Polyester** is smooth, and it hardly takes in any water. So it dries fast, and it holds its shape."
        ]
@@ -869,7 +869,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u9-l2",
-   "title": "Woven or knitted? Why some clothes stretch or shrink",
+   "title": "Why some clothes stretch or shrink",
    "minutes": 55,
    "goals": [
     "Tell a woven fabric from a knitted one by looking and pulling",
@@ -1376,7 +1376,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u9-l3",
-   "title": "Dressing for weather and comfort, and how clothes should fit",
+   "title": "Dressing for the weather, and good fit",
    "minutes": 60,
    "goals": [
     "Choose clothes for hot, humid, dusty and cold weather",
@@ -2473,7 +2473,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u9-l5",
-   "title": "Washing, hang-drying, pressing and everyday stains",
+   "title": "Washing, drying, pressing and stains",
    "minutes": 65,
    "goals": [
     "Wash a load by machine, in a laundromat or in a sink",

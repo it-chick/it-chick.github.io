@@ -24,7 +24,7 @@ ICA.addUnit({
   checkpoint:["w1u12-q04","w1u12-q11","w1u12-q18","w1u12-q25","w1u12-q32"],
   lessons:[
   /* ===================== LESSON 1 · True stories, small subjects ===================== */
-  {id:"w1u12-l1", title:"True stories, small subjects", minutes:70,
+  {id:"w1u12-l1", title:"True stories from everyday life", minutes:70,
    hook:{q:"Imagine that Femi wants to write a personal essay about his grandmother. Which plan gives him the best start?", options:["Her whole life, from childhood to old age, in about 800 words, with the main events in order","One afternoon when she taught him to bargain at the market","A list of her best qualities, kind, strong, funny and wise, with an example of each"], answer:1,
      reveal:"**One afternoon at the market.** A whole life in 800 words can only be a summary, and a summary moves too fast for readers to feel anything. A list of qualities tells readers what to think without showing them. One moment lets Femi slow down, show his grandmother in action, and think about why it still matters. This lesson shows how to find moments like that."},
    goals:["Explain what a personal essay is, and how it differs from a diary, an autobiography and a memoir","Name the two parts of a personal essay: what happened and what it means","Turn a big topic into one moment","Write an essay question that gives you something to explore"],

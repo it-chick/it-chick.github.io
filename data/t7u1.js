@@ -912,7 +912,7 @@ ICA.addUnit({
     },
     {
       id:"t7u1-l3",
-      title:"What earlier inventions changed: print, electricity and the telephone",
+      title:"Print, electricity and the telephone",
       minutes:60,
       goals:[
         "Describe how print, electricity and the telephone spread, and who changed them",

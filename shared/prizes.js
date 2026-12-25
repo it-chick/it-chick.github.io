@@ -132,11 +132,26 @@ P.FX = [
 P.DEVICE = [
   {id: "d-lilac", slot: "dcolor", name: "Lilac", price: 0, dv: "#9a85cf", ds: "#7e69b6", dk: "#3d3456", dp: "#2b2440"},
   {id: "d-mint", slot: "dcolor", name: "Mint", price: 100, dv: "#8fd3b6", ds: "#6bb597", dk: "#2d5a4a", dp: "#1f4236"},
-  {id: "d-peach", slot: "dcolor", name: "Peach", price: 100, dv: "#f3ad8e", ds: "#d98a6a", dk: "#6b3a2a", dp: "#4a2418"},
+  {id: "d-peach", slot: "dcolor", name: "Pastel pink", price: 100, dv: "#f3cbd1", ds: "#d9a5ae", dk: "#7a4a56", dp: "#6a3f4a", a: ["#fffaf2", "#e4d3cc"], b: ["#b98fd0", "#946bb0"]},
+  {id: "d-green", slot: "dcolor", name: "Leaf green", price: 100, dv: "#5fae4a", ds: "#458a35", dk: "#214a1c", dp: "#183615", a: ["#f5f0dc", "#d8cfae"]},
   {id: "d-teal", slot: "dcolor", name: "Teal", price: 100, dv: "#3f9a9b", ds: "#2f7879", dk: "#163f40", dp: "#0f2d2e"},
-  {id: "d-sunny", slot: "dcolor", name: "Sunny yellow", price: 100, dv: "#f2c94c", ds: "#d3a92c", dk: "#5c4515", dp: "#3f2f0c"},
-  {id: "d-wood", slot: "dcolor", name: "Wood", price: 100, dv: "#b47c4a", ds: "#8f5c32", dk: "#4a2e1a", dp: "#33200f", grain: true},
+  {id: "d-cobalt", slot: "dcolor", name: "Cobalt blue", price: 100, dv: "#2f5fd0", ds: "#2347a4", dk: "#12275e", dp: "#0d1c46", a: ["#ff8a5c", "#e0653a"]},
   {id: "d-midnight", slot: "dcolor", name: "Midnight", price: 100, dv: "#3a4170", ds: "#2a3058", dk: "#12142a", dp: "#0c0e1e"},
+  {id: "d-red", slot: "dcolor", name: "Ruby red", price: 100, dv: "#d63a3f", ds: "#ab272e", dk: "#561218", dp: "#3d0c11", a: ["#fff1dc", "#e2c9a4"], b: ["#ffd65c", "#e0ac34"]},
+  {id: "d-orange", slot: "dcolor", name: "Orange", price: 100, dv: "#f28a34", ds: "#cc6a1c", dk: "#63300c", dp: "#472208", a: ["#fff1dc", "#e2c9a4"], b: ["#5fb8b4", "#3f9290"]},
+  {id: "d-sunny", slot: "dcolor", name: "Sunny yellow", price: 100, dv: "#f2c94c", ds: "#d3a92c", dk: "#5c4515", dp: "#3f2f0c"},
+  {id: "d-gold", slot: "dcolor", name: "Gold", price: 100, dv: "#d2a94e", ds: "#a67f2c", dk: "#4f3a10", dp: "#3a2a0a", a: ["#fff6dc", "#e3cf9c"], b: ["#a8553c", "#843c28"], pat: "linear-gradient(105deg,rgba(255,250,220,0) 12%,rgba(255,250,220,.55) 26%,rgba(255,250,220,0) 40%,rgba(120,80,10,.16) 60%,rgba(255,250,220,.38) 78%,rgba(255,250,220,0) 92%)"},
+  {id: "d-white", slot: "dcolor", name: "Cloud white", price: 100, dv: "#f1efe9", ds: "#cfcbc0", dk: "#6c6a72", dp: "#4b4a54", a: ["#6fa8dc", "#4a83ba"], b: ["#f6968c", "#d8716a"]},
+  {id: "d-grey", slot: "dcolor", name: "Classic grey", price: 100, dv: "#b9b8b4", ds: "#93928f", dk: "#4a4a58", dp: "#2a2a34", a: ["#b0305c", "#8a2046"], b: ["#b0305c", "#8a2046"]},
+  {id: "d-black", slot: "dcolor", name: "Jet black", price: 100, dv: "#34343b", ds: "#212127", dk: "#0c0c10", dp: "#111116", a: ["#e0484a", "#b52f33"], b: ["#5fae4a", "#458a35"], rim: "rgba(255,255,255,.2)"},
+  {id: "d-wood", slot: "dcolor", name: "Wood", price: 100, group: 1, dv: "#b47c4a", ds: "#8f5c32", dk: "#4a2e1a", dp: "#33200f", grain: true},
+  {id: "d-clear", slot: "dcolor", name: "See-through purple", price: 100, group: 1, dv: "#9a5fd0", ds: "#6f3fa4", dk: "#2f1a4e", dp: "#e9defa", a: ["#e9defa", "#c0a8e0"], b: ["#e9defa", "#c0a8e0"], rim: "rgba(255,255,255,.3)", pat: "linear-gradient(rgba(38,110,96,.6),rgba(38,110,96,.6)) 4% 84%/15% 9% no-repeat,linear-gradient(rgba(38,110,96,.6),rgba(38,110,96,.6)) 95% 15%/16% 9% no-repeat,linear-gradient(rgba(40,24,70,.5),rgba(40,24,70,.5)) 6% 15%/9% 8% no-repeat,linear-gradient(rgba(40,24,70,.5),rgba(40,24,70,.5)) 94% 87%/8% 8% no-repeat,repeating-linear-gradient(0deg,rgba(255,214,92,.5) 0 1px,transparent 1px 7px) 0 50%/13% 38% no-repeat,repeating-linear-gradient(0deg,rgba(255,214,92,.5) 0 1px,transparent 1px 7px) 100% 50%/12% 38% no-repeat,linear-gradient(120deg,rgba(255,255,255,.34) 0 14%,rgba(255,255,255,0) 15% 52%,rgba(255,255,255,.2) 53% 60%,rgba(255,255,255,0) 61%)"},
+  {id: "d-duo", slot: "dcolor", name: "Red and blue", price: 100, group: 1, dv: "#e8534a", ds: "#8a4a7a", dk: "#33333c", dp: "#26262e", a: ["#fff6e6", "#d8ccb4"], b: ["#ffd65c", "#e0ac34"], pat: "linear-gradient(90deg,rgba(0,0,0,0) 50%,#2f9ad6 50%)"},
+  {id: "d-berry", slot: "dcolor", name: "Strawberry", price: 100, group: 1, dv: "#ee5a68", ds: "#c43e50", dk: "#2f6a3a", dp: "#2f6a3a", a: ["#fff1dc", "#e2c9a4"], b: ["#8ccb74", "#5fa24c"], pat: "radial-gradient(ellipse 1.5px 2.6px at 50% 50%,#ffe9b0 92%,transparent) 0 0/19px 17px,radial-gradient(ellipse 1.5px 2.6px at 50% 50%,#ffe9b0 92%,transparent) 9.5px 8.5px/19px 17px"},
+  {id: "d-cow", slot: "dcolor", name: "Cow print", price: 100, group: 1, dv: "#f7f1e6", ds: "#d5cabb", dk: "#3b2b26", dp: "#3b2b26", a: ["#f6a8b4", "#d98494"], b: ["#f6a8b4", "#d98494"], pat: "radial-gradient(ellipse 15% 17% at 9% 13%,#3b2b26 97%,transparent),radial-gradient(ellipse 9% 12% at 19% 22%,#3b2b26 97%,transparent),radial-gradient(ellipse 12% 15% at 90% 88%,#3b2b26 97%,transparent),radial-gradient(ellipse 9% 10% at 78% 92%,#3b2b26 97%,transparent),radial-gradient(ellipse 10% 10% at 70% 6%,#3b2b26 97%,transparent),radial-gradient(ellipse 7% 11% at 97% 32%,#3b2b26 97%,transparent),radial-gradient(ellipse 10% 9% at 27% 93%,#3b2b26 97%,transparent),radial-gradient(ellipse 5% 9% at 3% 66%,#3b2b26 97%,transparent)"},
+  {id: "d-splash", slot: "dcolor", name: "Paint splash", price: 100, group: 1, dv: "#3cc4b4", ds: "#25998c", dk: "#26263a", dp: "#26263a", a: ["#ffd65c", "#e0ac34"], b: ["#ff6fa8", "#d84a84"], pat: "radial-gradient(circle at 12% 18%,#ff6fa8 0 8%,transparent 8.6%),radial-gradient(circle at 21% 9%,#ff6fa8 0 3%,transparent 3.6%),radial-gradient(circle at 5% 40%,#ff6fa8 0 2.4%,transparent 3.0%),radial-gradient(circle at 88% 82%,#ff6fa8 0 9%,transparent 9.6%),radial-gradient(circle at 76% 91%,#ff6fa8 0 3.4%,transparent 4.0%),radial-gradient(circle at 16% 86%,#ffd65c 0 8%,transparent 8.6%),radial-gradient(circle at 27% 94%,#ffd65c 0 3%,transparent 3.6%),radial-gradient(circle at 86% 12%,#ffd65c 0 6.4%,transparent 7.0%),radial-gradient(circle at 75% 6%,#ffd65c 0 2.6%,transparent 3.2%),radial-gradient(circle at 97% 40%,#ffd65c 0 3%,transparent 3.6%)"},
+  {id: "d-galaxy", slot: "dcolor", name: "Galaxy", price: 100, group: 1, dv: "#2c2560", ds: "#1b1642", dk: "#0c0920", dp: "#0f0b26", a: ["#f28ac8", "#c85e9e"], b: ["#7cd8e8", "#4aa8bc"], rim: "rgba(255,255,255,.2)", pat: "radial-gradient(circle 1px at 50% 50%,#fff 90%,transparent) 4px 5px/27px 23px,radial-gradient(circle .8px at 50% 50%,#ffe9a0 90%,transparent) 15px 13px/31px 29px,radial-gradient(circle .7px at 50% 50%,#bfe8ff 90%,transparent) 9px 2px/17px 19px,radial-gradient(ellipse 36% 46% at 14% 78%,rgba(214,92,190,.75),transparent),radial-gradient(ellipse 38% 48% at 88% 18%,rgba(74,150,226,.75),transparent)"},
+  {id: "d-candy", slot: "dcolor", name: "Candy stripes", price: 100, group: 1, dv: "#fbd3e2", ds: "#e0a8c0", dk: "#8a5a86", dp: "#8a5a86", a: ["#7cc8e8", "#54a2c4"], b: ["#ffd65c", "#e0ac34"], pat: "repeating-linear-gradient(115deg,#ffb8d2 0 9px,#ffe3a8 9px 18px,#bfe8c4 18px 27px,#b8dcf8 27px 36px,#d8c4f4 36px 45px)"},
   {id: "ds-classic", slot: "dstyle", name: "Classic handheld", price: 0, style: "classic"},
   {id: "ds-cabinet", slot: "dstyle", name: "Mini arcade cabinet", price: 100, style: "cabinet"},
   {id: "ds-flip", slot: "dstyle", name: "Flip handheld", price: 100, style: "flip"},
@@ -160,12 +175,27 @@ P.PLACES = [{id: "house", name: "IT CHICK Academy", price: 1000}];
    separately. h, s, l: the purples of the evening look (P.TINT) turned to this hue; gold, cream and the games keep their colors. */
 P.SKINS = [
   {id: "skin-evening", dev: "d-lilac", name: "Farm evening"},
-  {id: "skin-forest", dev: "d-mint", name: "Fern forest", h: 152, s: .92, l: .92},
-  {id: "skin-blossom", dev: "d-peach", name: "Cherry blossom", h: 334, s: .95, l: 1.04},
-  {id: "skin-sea", dev: "d-teal", name: "Under the sea", h: 184, s: 1.2, l: .92},
+  {id: "skin-pond", dev: "d-mint", name: "Lily pond", h: 164, s: 0.8, l: 1},
+  {id: "skin-blossom", dev: "d-peach", name: "Cherry blossom", h: 334, s: 0.95, l: 1.04},
+  {id: "skin-forest", dev: "d-green", name: "Fern forest", h: 118, s: 0.8, l: 0.84},
+  {id: "skin-sea", dev: "d-teal", name: "Under the sea", h: 184, s: 1.2, l: 0.92},
+  {id: "skin-city", dev: "d-cobalt", name: "City lights", h: 220, s: 1.7, l: 1},
+  {id: "skin-snow", dev: "d-midnight", name: "Snowy night", h: 226, s: 1.05, l: 0.9},
+  {id: "skin-lantern", dev: "d-red", name: "Lantern festival", h: 354, s: 1.35, l: 0.92},
+  {id: "skin-desert", dev: "d-orange", name: "Desert sunset", h: 14, s: 1.5, l: 0.92},
   {id: "skin-sunny", dev: "d-sunny", name: "Sunny farm", h: 208, s: 1.2, l: 1.12},
-  {id: "skin-autumn", dev: "d-wood", name: "Autumn woods", h: 20, s: .95, l: .98},
-  {id: "skin-snow", dev: "d-midnight", name: "Snowy night", h: 226, s: 1.05, l: .9}
+  {id: "skin-honey", dev: "d-gold", name: "Honey garden", h: 38, s: 1.35, l: 0.82},
+  {id: "skin-clouds", dev: "d-white", name: "Above the clouds", h: 214, s: 0.75, l: 1.3},
+  {id: "skin-rain", dev: "d-grey", name: "Rainy day", h: 222, s: 0.3, l: 1.12},
+  {id: "skin-castle", dev: "d-black", name: "Moonlight castle", h: 250, s: 0.22, l: 0.72},
+  {id: "skin-autumn", dev: "d-wood", name: "Autumn woods", h: 20, s: 0.95, l: 0.98},
+  {id: "skin-crystal", dev: "d-clear", name: "Crystal cave", h: 276, s: 1.45, l: 1.05},
+  {id: "skin-fireworks", dev: "d-duo", name: "Fireworks", h: 238, s: 1.25, l: 0.95},
+  {id: "skin-berry", dev: "d-berry", name: "Strawberry field", h: 346, s: 1.3, l: 1.06},
+  {id: "skin-pasture", dev: "d-cow", name: "Cow pasture", h: 96, s: 0.7, l: 0.82},
+  {id: "skin-neon", dev: "d-splash", name: "Neon beach", h: 300, s: 1.3, l: 0.98},
+  {id: "skin-space", dev: "d-galaxy", name: "Outer space", h: 256, s: 1.5, l: 0.85},
+  {id: "skin-candy", dev: "d-candy", name: "Candy hills", h: 318, s: 0.85, l: 1.15}
 ];
 P.TINT = "0c0918 120e24 17132b 1c1636 211a3d 2a2250 2f2657 2d2450 3a2f63 372c60 4b3f7a 564889 5d4f92 6b5fa0 7c6db4 8f7cc4 a596d4 c3b6e6 cfc3e6 e6dcf4 2a1a38 241a3c".split(" ");
 var BY = {};
@@ -221,6 +251,7 @@ function fill(s){
   if (!okFor(s.wear.fx, "fx")) s.wear.fx = null;
   if (!okFor(s.wear.dcolor, "device", "dcolor")) s.wear.dcolor = DEF.dcolor;
   if (!okFor(s.wear.dstyle, "device", "dstyle")) s.wear.dstyle = DEF.dstyle;
+  if (s.wear.skin === "skin-forest" && !s.own["d-green"] && s.own["d-mint"]) s.wear.skin = "skin-pond";   /* 26 Dec 2026: the forest moved from mint to leaf green */
   if (!(BY[s.wear.skin] && BY[s.wear.skin].kind === "skin" && s.own[BY[s.wear.skin].dev])) s.wear.skin = DEF.skin;
   if (!Array.isArray(s.log)) s.log = [];
   /* Dec 2026: play tokens (saves from before have none: no earned tokens, the 3 free ones arrive today, the gift not given yet) */
@@ -506,6 +537,8 @@ P.paintDevice = function(el, colorId, styleId){
   el.setAttribute("data-dstyle", s.style);
   el.setAttribute("data-dcolor", c.id.slice(2));
   el.style.setProperty("--dv", c.dv); el.style.setProperty("--ds", c.ds); el.style.setProperty("--dk", c.dk); el.style.setProperty("--dp", c.dp);
+  /* a pattern over the body, buttons in other colors, a light rim for dark bodies */
+  [["--grain", c.pat], ["--rim", c.rim], ["--btnA", c.a && c.a[0]], ["--btnA2", c.a && c.a[1]], ["--btnB", c.b && c.b[0]], ["--btnB2", c.b && c.b[1]]].forEach(function(v){ if (v[1]) el.style.setProperty(v[0], v[1]); else el.style.removeProperty(v[0]); });
 };
 
 /* ---------- drawing (canvas; nothing here runs unless a page asks) ---------- */

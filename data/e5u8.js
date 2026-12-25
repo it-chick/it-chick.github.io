@@ -152,7 +152,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e5u8-l2", title:"Strength and politeness: must, have to, should, had better, might", minutes:55,
+  {id:"e5u8-l2", title:"Must, have to, should, had better, might", minutes:55,
    hook:{q:"A manager says to a colleague of equal rank: *You’d better check the figures.* How does it probably sound?", options:["Like a friendly, gentle suggestion","Like a warning that something bad may follow","Like a polite question","Like a request for permission"], answer:1, reveal:"**Like a warning.** *Had better* gives advice, and it also suggests an unpleasant result if the advice is ignored. Said to a colleague, it can sound bossy or even like a threat. *You should check the figures* or *You might want to check the figures* is softer. This lesson compares the common words of advice and duty."},
    goals:[
      "Place must, have to, need to, should, had better and might on a scale of strength",
@@ -539,7 +539,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e5u8-l5", title:"Voice and responsibility: when the doer disappears", minutes:55,
+  {id:"e5u8-l5", title:"When the doer disappears", minutes:55,
    hook:{q:"A news report says: *The files were deleted.* What does the sentence tell you?", options:["That someone deleted the files, and it says who did it","That the files were deleted, with no word on who did it","That the files deleted themselves, with no one involved","That the writer does not know English grammar well"], answer:1, reveal:"**That the files were deleted, with no word on who did it.** The sentence is true and complete in grammar. The doer is left out, and the reader cannot tell if the writer does not know, does not care or prefers not to say. This lesson looks at how English removes the doer, when that is natural, and when a reader should ask “by whom?”"},
    goals:[
      "Name five ways English can leave the doer out of a sentence",

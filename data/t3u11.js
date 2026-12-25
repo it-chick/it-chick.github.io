@@ -578,7 +578,7 @@ ICA.addUnit({
     },
     {
       id:"t3u11-l7",
-      title:"First steps in R: flipping coins in the Data Lab",
+      title:"First steps in R",
       minutes:100,
       hook:{
         q:"Two people run the same coin-flipping program, and both start it with the same **seed** number. What happens?",
@@ -839,7 +839,7 @@ ICA.addUnit({
     },
     {
       id:"t3u11-l2",
-      title:"Not and or: two-way tables and the addition rule",
+      title:"Two-way tables and the addition rule",
       minutes:85,
       hook:{
         q:"In a group, 60% like tea and 50% like coffee. What share like **tea or coffee** (or both)?",
@@ -1096,7 +1096,7 @@ ICA.addUnit({
     },
     {
       id:"t3u11-l8",
-      title:"Given and and: conditional chances, trees and independence",
+      title:"Conditional chances and trees",
       minutes:100,
       hook:{
         q:"Two events **can’t happen together**: a booked appointment is either attended or missed, never both. Are two events like that independent of each other?",
@@ -2898,7 +2898,7 @@ ICA.addUnit({
     },
     {
       id:"t3u11-l12",
-      title:"Percentiles, targets and when a normal model fits",
+      title:"Percentiles, and when a normal model fits",
       minutes:100,
       hook:{
         q:"Rice bags have SD 6 g. The company wants **at most 1%** of bags under the 1,000 g label. Roughly where should the machine’s mean be?",

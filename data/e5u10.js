@@ -18,7 +18,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e5u10-l1", title:"Coordination, subordination and the comma splice", minutes:55,
+  {id:"e5u10-l1", title:"Coordination and subordination", minutes:55,
    hook:{q:"Is this a correct sentence in formal writing? *It was late, we went home.*", options:["Yes, a comma can join two clauses","No, it needs a conjunction or other punctuation","Yes, but only in spoken English","No, because it is too short"], answer:1, reveal:"**No: in formal writing it is a comma splice.** Two full clauses are side by side with only a comma between them. Writers fix it with *so* (*It was late, so we went home*), with a period, with a semicolon, or with *because*. Said aloud, the sentence is fine, because speech has no commas. The problem belongs to written style. This lesson shows the two ways to join clauses and the rules that keep your punctuation clear."},
    goals:[
      "Explain the difference between coordination and subordination, and use the movement test",

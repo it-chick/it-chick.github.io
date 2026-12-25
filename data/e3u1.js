@@ -915,7 +915,7 @@ ICA.addUnit({
     ]
   },
   /* ===================== New sounds: ゛, ゜ and small ゃ ゅ ょ ===================== */
-  {id:"e3u1-l3", title:"New sounds: ゛, ゜ and small ゃ ゅ ょ", minutes:55,
+  {id:"e3u1-l3", title:"New sounds: ゛, ゜ and ゃ ゅ ょ", minutes:55,
     hook:{q:"びょういん and びよういん look almost the same: the only difference is the size of one kana, よ. What is the difference in meaning?", answer:1, reveal:"**びょういん** (*byōin*) is a hospital; **びよういん** (*biyōin*) is a beauty salon. A small ょ joins the kana before it into one sound (*byo*), while a full-size よ is a separate beat (*bi-yo*). So the size changes both the rhythm and the word. This lesson covers the two marks that make voiced sounds (が, ば, ぱ…) and the small ゃ, ゅ, ょ that make combined sounds (きゃ, しゅ, ちょ…).",
       options:[
         "None: they are two spellings of the same word",

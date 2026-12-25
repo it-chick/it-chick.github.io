@@ -502,7 +502,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e6u10-l5", title:"Putting it together: a plan for a class, and ten units in one page", minutes:60,
+  {id:"e6u10-l5", title:"A plan for a class", minutes:60,
    hook:{q:"A teacher has one 50-minute lesson each week and a set textbook. She wants to bring in the ideas of this course. Which plan fits best?", options:["Replace the textbook with recordings of many varieties","Add short routines to the existing lessons, and keep the textbook and the exam target","Stop all pronunciation teaching","Teach one new variety every week for speaking"], answer:1, reveal:"**Add short routines.** A teacher works inside a curriculum, a textbook and an exam. A routine of ten or fifteen minutes can add listening, priorities for pronunciation, repair phrases and careful feedback without replacing anything."},
    goals:[
      "Turn the ideas of Lessons 1 to 4 into a short plan for a class in Japan",

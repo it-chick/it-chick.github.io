@@ -334,7 +334,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u4-l1",
-   "title": "How heat changes food: boiling, roasting, sautéing and simmering",
+   "title": "How heat changes food",
    "minutes": 60,
    "goals": [
     "Tell a boil from a simmer by looking at the bubbles",
@@ -879,7 +879,7 @@ ICA.addUnit({
   {
    "id": "h1u4-l2",
    "read": [{"book":"psych2e", "where":"Chapter 5, section 5.5 “The Other Senses”", "note":"Read the first part, on taste and smell."}],
-   "title": "Five flavor levers: salt, fat, acid, heat and aroma",
+   "title": "Salt, fat, acid, heat and aroma",
    "minutes": 60,
    "goals": [
     "Name the five flavor levers and what each one does",
@@ -1384,7 +1384,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u4-l3",
-   "title": "Knife skills and a calm, safe kitchen, even a tiny one",
+   "title": "Knife skills and kitchen safety",
    "minutes": 65,
    "goals": [
     "Set up a board that doesn’t move",
@@ -1926,7 +1926,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u4-l4",
-   "title": "Cooking without a recipe: soups, stir-fries and grain bowls",
+   "title": "Cooking without a recipe",
    "minutes": 65,
    "goals": [
     "Build a soup in five steps from whatever you have",
@@ -2452,7 +2452,7 @@ ICA.addUnit({
   {
    "id": "h1u4-l5",
    "read": [{"book":"oanth", "where":"Chapter 14, section 14.3 “Food and Cultural Identity”", "note":"See “Food Prescriptions and Proscriptions”: why groups eat some foods and avoid others. It gives no advice on allergies."}],
-   "title": "Swapping ingredients for allergies, beliefs or an empty fridge",
+   "title": "Swapping ingredients",
    "minutes": 60,
    "goals": [
     "Find out what job an ingredient does before you replace it",
@@ -2986,7 +2986,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u4-l6",
-   "title": "Hands-on: Turn five leftovers into a real meal plan",
+   "title": "Hands-on: Five leftovers, one meal plan",
    "minutes": 60,
    "goals": [
     "Decide which leftover to use first",

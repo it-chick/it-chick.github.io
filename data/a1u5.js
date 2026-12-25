@@ -177,7 +177,7 @@ ICA.addUnit({
    read:[{book:"commprac", where:"Chapter 12 “Nonverbal Communication”, Section 12.3 “Is ‘Body Language’ a Language?”", note:"The crossed-arms example and why simple “body language” guides are unreliable."}]
   },
   /* ===================== LESSON 2 · Eye contact ===================== */
-  {id:"a1u5-l2", title:"Eye contact: in conversation, in a room, on camera", minutes:60,
+  {id:"a1u5-l2", title:"Eye contact in person and on camera", minutes:60,
    hook:{q:"In a London study, nearly 500 museum visitors watched video clips of a face looking straight at them. On average, how long did they like that eye contact to last?", options:["Less than one second","About three seconds","About ten seconds","As long as possible"], answer:1,
      reveal:"**About three seconds** (3.3 on average). Most people chose between two and five seconds, and nobody chose more than nine. The study, by Nicola Binetti and colleagues (2016), used recorded clips of eight actors, not real conversation, so treat the number as a rough guide. It does show one thing clearly: comfortable eye contact comes in short looks."},
    goals:[

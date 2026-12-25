@@ -387,7 +387,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · Codes, revisions and real money ===================== */
-  {id:"t3u10-l7", title:"Codes, revisions and real money: reading the fine print", minutes:95,
+  {id:"t3u10-l7", title:"Reading the fine print", minutes:95,
    hook:{q:"A survey’s codebook says `-99` means “refused to answer”. Five incomes in the file are 1200, 0, 850, −99 and 1400. What does a plain average of the five give?", options:["862.5","690","670.2","An error message"], answer:2, reveal:"**670.2.** The program can’t read the codebook, so it averages −99 like any other number: (1200 + 0 + 850 − 99 + 1400) ÷ 5 = 3351 ÷ 5 = 670.2. Without the code, the four real incomes average 862.5. This lesson shows how to read a dataset’s small print before you calculate: codes, versions and whether money is nominal or real."},
    goals:[
      "Read a codebook and find how missing values are recorded",

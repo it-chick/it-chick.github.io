@@ -332,7 +332,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u12-l1",
-   "title": "Needles and yarn: what’s different from crochet",
+   "title": "Needles and yarn",
    "minutes": 50,
    "goals": [
     "Explain why knitting needs a needle for every open loop",
@@ -2347,7 +2347,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u12-l5",
-   "title": "Fixing a dropped stitch, and reading a pattern and chart",
+   "title": "Dropped stitches, patterns and charts",
    "minutes": 65,
    "goals": [
     "Catch a dropped stitch with a crochet hook",
@@ -2881,7 +2881,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u12-l6",
-   "title": "Hands-on: a dishcloth or simple scarf, with a look at Nordic colorwork",
+   "title": "Hands-on: A dishcloth or scarf",
    "minutes": 70,
    "goals": [
     "Choose a first project that fits your time and yarn",

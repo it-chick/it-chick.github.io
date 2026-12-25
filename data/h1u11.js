@@ -333,7 +333,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u11-l1",
-   "title": "Yarn, hooks and labels: weights, fibers and hook sizes in millimeters",
+   "title": "Yarn, hooks and labels",
    "minutes": 50,
    "goals": [
     "Read a yarn label, and know which numbers matter",
@@ -928,7 +928,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u11-l2",
-   "title": "Holding the yarn, tension, and why the first swatch is always a little wonky",
+   "title": "Holding the yarn, and tension",
    "minutes": 45,
    "goals": [
     "Hold the hook and the yarn in a way that feels possible",
@@ -2670,7 +2670,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u11-l5",
-   "title": "Working in the round, granny squares and lace traditions from Turkey and the Balkans",
+   "title": "Working in the round, and granny squares",
    "minutes": 70,
    "goals": [
     "Start a round in one of three ways",
@@ -3263,7 +3263,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u11-l6",
-   "title": "Read a simple pattern and chart, and plan a coaster, dishcloth or granny square",
+   "title": "Reading a pattern and chart",
    "minutes": 60,
    "goals": [
     "Read the short code of a written pattern",

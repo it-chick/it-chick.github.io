@@ -15,7 +15,7 @@ ICA.addUnit({
     {book:"eir", where:"Chapter 17 “Managing Global Security Beyond ‘Pax Americana’” (Harvey M. Sapolsky)", note:"Background on the US alliance system that Japan belongs to."}
   ],
   lessons:[
-  {id:"e4u23-l1", title:"Postwar traditions and the schools that argue about them", minutes:60,
+  {id:"e4u23-l1", title:"Schools of postwar foreign policy", minutes:60,
    hook:{q:"During the 1990–91 Gulf crisis Japan paid about 13 billion US dollars toward the US-led coalition. In March 1991 Kuwait placed a full-page advertisement in major US newspapers thanking the countries that had helped it. How did Japan appear in it?", options:["At the top of the list","In the middle of a long list","It was not named at all","It had its own separate thank-you"], answer:2, reveal:"**Japan was not named.** Whatever the reason for the omission, in Tokyo it became a symbol: giving money but sending no people did not seem to earn respect. The episode, often called the “Gulf War trauma”, opened a debate about what kind of international role Japan should play. That debate, and the older traditions it challenged, are the subject of this lesson."},
    goals:[
      "Name the self-restraining principles that grew around the Yoshida Doctrine and explain what each one limited",
@@ -446,7 +446,7 @@ ICA.addUnit({
     {book:"eir", where:"Chapter 17 “Managing Global Security Beyond ‘Pax Americana’” (Harvey M. Sapolsky)", note:"The US perspective on alliances and burden-sharing."}
    ]
   },
-  {id:"e4u23-l4", title:"Japan and its neighbors: China, the Koreas and Russia", minutes:65,
+  {id:"e4u23-l4", title:"Japan and its neighbors", minutes:65,
    hook:{q:"Japan and the Soviet Union ended their state of war and restored diplomatic relations in 1956. When did Japan and Russia sign a peace treaty?", options:["In 1956, at the same time","In 1993, after the Soviet Union ended","In 2018, after a summit in Singapore","They have not signed one"], answer:3, reveal:"**They have not signed one**, as of November 2026. The 1956 Joint Declaration restored relations. But the two sides never agreed on the islands that Japan calls the Northern Territories and Russia the Southern Kurils. In March 2022 Russia announced it would not continue peace treaty talks. Unfinished business from 1945 runs through all of Japan’s relations with its neighbors, alongside dense trade and travel. This lesson takes them one by one, with each government’s position attributed."},
    goals:[
      "Trace Japan–China relations from 1972 to the dispute that began in November 2025. Keep economic interdependence and political tension apart",

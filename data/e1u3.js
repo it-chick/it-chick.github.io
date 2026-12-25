@@ -167,7 +167,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e1u3-l2", title:"Building an argument: claims, evidence and concession", minutes:55,
+  {id:"e1u3-l2", title:"Building an argument", minutes:55,
    hook:{q:"Fatima’s essay argues for one side. Her tutor says: “Add the strongest argument *against* your position.” What will that most likely do, if she answers it well?", options:["Weaken her essay, because it helps the other side","Strengthen her essay, because it shows she has tested her claim","Make no difference to her grade","Force her to change her position"], answer:1, reveal:"**Strengthen it.** Readers of academic writing are trained to look for objections. If you raise the strongest one yourself and answer it fairly, you show that your claim survives a test. Ignoring obvious objections makes an argument look one-sided. This lesson shows how to build claims, evidence and reasoning, and how English signals concession: admitting a point before answering it."},
    goals:[
      "Tell a claim, evidence and reasoning apart in a paragraph, and add the reasoning that links them",
@@ -446,7 +446,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e1u3-l4", title:"Writing in moves: introductions, abstracts and emails", minutes:60,
+  {id:"e1u3-l4", title:"Introductions, abstracts and emails", minutes:60,
    hook:{q:"The linguist John Swales studied many research article introductions in different fields. What did he find?", options:["Every introduction is unique, so there is no pattern to learn","Many follow a similar sequence of three “moves”","Most start by describing the method","Most start with the author’s personal story"], answer:1, reveal:"**Many follow a similar sequence of three moves.** In *Genre Analysis* (1990), Swales described how introductions often establish a research area, show a gap or problem in it, and then announce how the paper fills that gap. He called it the CARS model: “Create a Research Space”. Patterns like this make short but important texts easier to write. This lesson uses the idea of moves for introductions, abstracts and emails to lecturers."},
    goals:[
      "Explain what a rhetorical move is, and why short academic genres have typical moves",

@@ -29,7 +29,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "e2u27-l1",
-   "title": "How children come to understand the world and other minds",
+   "title": "How children understand other minds",
    "minutes": 85,
    "hook": {
     "q": "Nadia puts her keys in a blue bowl and goes out. While she’s away, Omar moves them to a drawer. You ask a child of three: “Where will Nadia look for her keys first?” What do most three-year-olds say?",
@@ -493,7 +493,7 @@ ICA.addUnit({
       },
       "It depends on where you test them. In 2004, Julie Henry and her colleagues put many such studies together. In the laboratory, younger adults did better. At home, in daily life, older adults did better, and by a clear margin.",
       "The kind of job was the same. The winners changed. So “memory” doesn’t simply get worse with age.",
-      "Names are a second example. The tip-of-the-tongue feeling from *What psychology studies, and how it differs from sociology* comes more often as we get older, and yet the word was never gone.",
+      "Names are a second example. The tip-of-the-tongue feeling from *What psychology studies* comes more often as we get older, and yet the word was never gone.",
       "So when somebody says “My memory is getting worse,” two good questions are: **which part of it, and where?**"
      ]
     },
@@ -928,7 +928,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u27-l3",
-   "title": "Personality: what traits can and can’t tell you",
+   "title": "What personality traits can tell you",
    "minutes": 85,
    "hook": {
     "q": "In 1948, students got a written description of their personality after a test. They rated how well it fitted, from 0 to 5. The average was above 4. What did they find out afterward?",
@@ -1031,7 +1031,7 @@ ICA.addUnit({
     {
      "h": "Where does it come from, and can it change?",
      "body": [
-      "Studies of families, twins and adoptees suggest that genetic differences are linked to [[psych-heritability|about 40 percent]] of the differences between people in such traits. That’s a statement about a *group*, not about how much of **you** is inherited. (The lesson *Genes and surroundings: what twins can and can’t tell us* in Unit 5 explains why.) No single “gene for shyness” does the job. Very many genes each play a tiny part.",
+      "Studies of families, twins and adoptees suggest that genetic differences are linked to [[psych-heritability|about 40 percent]] of the differences between people in such traits. That’s a statement about a *group*, not about how much of **you** is inherited. (The lesson *What twins can tell us* in Unit 5 explains why.) No single “gene for shyness” does the job. Very many genes each play a tiny part.",
       "And change? Large reviews of long studies show two things at once. If you’re more outgoing than your classmates at 30, you’ll probably still be so at 50. At the same time, whole groups move. On average, people become calmer through adult life. Many also become a bit more reliable and a bit friendlier, most of all in young adulthood. Can you change if you want to? In 2021, a team from Switzerland and the United States tested a three-month phone program with about 1,500 adults. Those who wanted more of a trait reported a small to medium change, and friends and relatives noticed some of it. It was still there three months later. Nobody knows yet what remains after years."
      ]
     },
@@ -1383,7 +1383,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u27-l4",
-   "title": "Why did they do that? Explaining other people’s behavior",
+   "title": "Why did they do that?",
    "minutes": 85,
    "hook": {
     "q": "A teacher tells a student: “Write a speech **for** higher bus fares. You have no choice.” The student writes a good one. You read it, and you know about the order. What do most readers in such studies think?",
@@ -1815,7 +1815,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u27-l5",
-   "title": "Helping, and the real story of the bystander effect",
+   "title": "The bystander effect",
    "minutes": 85,
    "hook": {
     "q": "Researchers watched security-camera recordings of 219 public arguments and fights in cities in the United Kingdom, the Netherlands and South Africa. In how many did at least one bystander step in to calm things or help?",
@@ -2318,7 +2318,7 @@ ICA.addUnit({
       },
       "Leon Festinger, Stanley Schachter and Kurt Back asked them later: whom do you see most often socially? The answers followed the floor plan. People named the family next door far more often than the family four doors down, though four doors were only a few steps. Those who lived near the stairs and the mailboxes had more friends upstairs.",
       "It isn’t very romantic, is it? Friendship has a lot to do with who’s at the mailbox at eight in the morning.",
-      "But it’s also good news for anyone who has just moved. You don’t have to be charming. You have to be *there*, again and again. (The lesson *Adult life: work, friendships and finding your footing* tells how many hours a friendship may take.)"
+      "But it’s also good news for anyone who has just moved. You don’t have to be charming. You have to be *there*, again and again. (The lesson *Adult life, work and friendships* tells how many hours a friendship may take.)"
      ]
     },
     {
@@ -5006,7 +5006,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u27-l12",
-   "title": "Getting help: kinds of treatment, what evidence shows, and how to support someone",
+   "title": "Getting help, and supporting someone",
    "minutes": 90,
    "quiet": true,
    "hook": {

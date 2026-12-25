@@ -314,7 +314,7 @@ ICA.addUnit({
      {t:"Brynjolfsson, E., Li, D. and Raymond, L. (2025), Generative AI at Work, Quarterly Journal of Economics 140(2): 889–942", url:"https://economics.mit.edu/sites/default/files/2026-11/GenerativeAIatWork_qjae044.pdf"}]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"t5u1-l3", title:"Where it goes wrong: invented facts, math slips and old information", minutes:60,
+  {id:"t5u1-l3", title:"Invented facts and other mistakes", minutes:60,
    hook:{q:"Management consultants had to answer a tricky business question. Without AI, about 84% of them got it right. What happened to the ones who used AI?", options:["About 95% were right","About 84% were right, but faster","Between 60% and 71% were right","Only about 10% were right"], answer:2,
      reveal:"**Between 60% and 71% were right.** On other tasks in the same experiment, AI had made consultants faster and better. On this one it made them faster and wrong more often. Even their wrong answers were better written. This lesson shows four places where AI tools go wrong, and how to notice them in time."},
    goals:[
@@ -564,7 +564,7 @@ ICA.addUnit({
      {t:"TechCrunch (March 28, 2026), report on the published study in Science, with its final figures", url:"https://techcrunch.com/2026/03/28/stanford-study-outlines-dangers-of-asking-ai-chatbots-for-personal-advice/"}]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"t5u1-l5", title:"The right tool: AI, a search, a spreadsheet or a person", minutes:60,
+  {id:"t5u1-l5", title:"Choosing the right tool", minutes:60,
    hook:{q:"In an experiment, people compared cars with either an AI search tool or an ordinary search engine. On one tricky question, 93% of the people with the ordinary search engine were right. How many of the people with the AI tool were right?", options:["98%","93%","75%","47%"], answer:3,
      reveal:"**47%.** The researchers chose that question because the AI tool usually got it wrong. On the easier questions, both groups did equally well, and the AI group needed about half the time. So the tool was a good choice for four questions and a poor one for the fifth. The people didn’t notice the difference. This lesson helps you choose before you start."},
    goals:[

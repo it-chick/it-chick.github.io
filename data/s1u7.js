@@ -340,7 +340,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "s1u7-l1",
-   "title": "Choosing what to learn, and what to leave for later",
+   "title": "Choosing what to learn",
    "minutes": 45,
    "goals": [
     "Say why you want to learn something, and what it would look like on an ordinary day",
@@ -838,7 +838,7 @@ ICA.addUnit({
   {
    "id": "s1u7-l2",
    "read": [{"book":"teachtog", "where":"Chapter 11, section 11.1 “MOOCs”", "note":"What large free online courses do well and badly. The author wrote this around 2019."}],
-   "title": "Finding good teachers, books and courses, free or paid",
+   "title": "Finding good teachers, books and courses",
    "minutes": 50,
    "goals": [
     "Look for free and offline choices first",
@@ -861,7 +861,7 @@ ICA.addUnit({
      "h": "Start with your own first piece",
      "body": [
       {
-       "lead": "**From an earlier lesson:** before you read on, look away and say your main thing, and the first piece you’d cut from it. (Lesson 1, *Choosing what to learn, and what to leave for later*.)"
+       "lead": "**From an earlier lesson:** before you read on, look away and say your main thing, and the first piece you’d cut from it. (Lesson 1, *Choosing what to learn*.)"
       },
       "You need that first piece now, because “a good course” doesn’t exist by itself. A course is good **for** something. A wonderful book on the history of bread won’t help much if your dough is sticky and the guests arrive at seven.",
       "So write one line at the top of a page: *I’m looking for something that helps me to ___.* Every book, teacher and video has to match that line."
@@ -1396,7 +1396,7 @@ ICA.addUnit({
   {
    "id": "s1u7-l3",
    "read": [{"book":"teachtog", "where":"Chapter 6 “A Lesson Design Process”", "note":"The first page is enough. It shows how teachers plan from the end, in more steps than you need for a course of one."}],
-   "title": "Building your own small course",
+   "title": "Building your own course",
    "minutes": 50,
    "goals": [
     "Write a finish line that you can check",
@@ -2365,7 +2365,7 @@ ICA.addUnit({
   {
    "id": "s1u7-l5",
    "read": [{"book":"mtall", "where":"Chapter 9, section 9.3 “Machine translation in language learning”", "note":"Studies on machine translation in language classes: better texts with the tool, but no lasting gain without it. From 2022."}],
-   "title": "Learning with AI without handing over the thinking",
+   "title": "Learning with AI",
    "minutes": 45,
    "goals": [
     "Explain why good practice results with a tool can hide weak learning",
@@ -2399,7 +2399,7 @@ ICA.addUnit({
     {
      "h": "With help, and without it",
      "body": [
-      "That study, by Hamsa Bastani and colleagues, was about one subject, math, and one age group. The details are in *Keeping your skills sharp, and staying current calmly* (Working with AI, Unit 6). For us, one point is enough. It separates two things that are easy to confuse: **how well it goes with help** and **what you can do later without it**.",
+      "That study, by Hamsa Bastani and colleagues, was about one subject, math, and one age group. The details are in *Keeping your skills sharp* (Working with AI, Unit 6). For us, one point is enough. It separates two things that are easy to confuse: **how well it goes with help** and **what you can do later without it**.",
       "Only the second one goes with you to the exam, the shop or the conversation. The same can happen with any strong helper. Think of a helpful uncle who finishes every puzzle for you."
      ]
     },
@@ -2847,7 +2847,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u7-l6",
-   "title": "Tests and exams: preparing, staying steady, and learning from the result",
+   "title": "Tests and exams",
    "minutes": 55,
    "goals": [
     "Take a practice test early, and let the misses plan your next sessions",
@@ -3357,7 +3357,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u7-l7",
-   "title": "Hands-on: Plan one month of learning around a real life",
+   "title": "Hands-on: Plan a month of learning",
    "minutes": 55,
    "goals": [
     "Join the tools of this unit in one page",
@@ -3521,7 +3521,7 @@ ICA.addUnit({
        ]
       },
       "Is one missing? Change that line only. Then count the sessions, and ask, “Would I believe this plan if a tired friend showed it to me?” If not, take two sessions out. You can always add one in week 2.",
-      "For [[study-three-size-week|three sizes of a whole study week]], go to *Build a study week that can shrink* in Unit 4. For routines at home, see *Time, energy and gentle routines that don’t burn you out* (Everyday Life, Unit 1)."
+      "For [[study-three-size-week|three sizes of a whole study week]], go to *Build a study week that can shrink* in Unit 4. For routines at home, see *Time, energy and routines* (Everyday Life, Unit 1)."
      ]
     },
     {

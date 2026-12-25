@@ -547,7 +547,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e5u6-l5", title:"Clause types: main, subordinate, finite and non-finite", minutes:55,
+  {id:"e5u6-l5", title:"Clause types", minutes:55,
    hook:{q:"How many clauses are in this sentence? *Mei said that she wanted to leave early because she was tired.*", options:["One","Two","Three","Four"], answer:3, reveal:"**Four.** The whole sentence is the main clause, built around *said*. Inside it are three more clauses: *that she wanted…*, *to leave early* and *because she was tired*. One of them, *to leave early*, has no tense and no written subject. This lesson sorts clauses in two ways: by whether they can stand alone (main or subordinate), and by whether their verb shows tense (finite or non-finite)."},
    goals:[
      "Say what a clause is, and count the clauses in a sentence",

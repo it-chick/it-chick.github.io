@@ -2101,7 +2101,7 @@ ICA.addUnit({
   {
    "id": "c1u1-l2",
    "read": [{"book":"lifespan", "where":"Chapter 7, section 7.4 “Contexts: School and Learning Diversity in Middle Childhood”", "note":"For this lesson, read “Theoretical Approaches to Education” and “Formal Schooling”. Most examples come from schools in the United States."}],
-   "title": "Big ideas about learning, and the classrooms they built",
+   "title": "Big ideas about learning",
    "minutes": 55,
    "goals": [
     "Read a room: what does it expect people to do?",
@@ -2163,7 +2163,7 @@ ICA.addUnit({
      "h": "Small steps, and a helper beside you",
      "body": [
       "In the 1950s, the American psychologist B. F. Skinner made teaching machines popular. The machine showed one small question. The student gave an answer, saw at once whether it was right, and moved on at their own speed. His idea came from {{psych-consequences|research on rewards and habits}}: small steps, quick answers, lots of success. You can find that idea in many apps.",
-      "The Soviet psychologist Lev Vygotsky looked at something that a machine of that time couldn’t do: the help of another person, just beyond what you can do alone. You’ll find him in the lesson *How children come to understand the world and other minds*.",
+      "The Soviet psychologist Lev Vygotsky looked at something that a machine of that time couldn’t do: the help of another person, just beyond what you can do alone. You’ll find him in the lesson *How children understand other minds*.",
       {
        "table": [
         [
@@ -2563,7 +2563,7 @@ ICA.addUnit({
   {
    "id": "c1u1-l3",
    "read": [{"book":"teachtog", "where":"Chapter 9, section 9.4 “Assess Prior Knowledge”", "note":"Short: why it’s better to ask about tasks than to ask people to rate themselves. Researchers still argue about the effect in the chart."}, {"book":"carpteach", "where":"Chapter 2, section 2.3 “Identifying Your Target Audience”", "note":"How to describe the people you teach: what they know, what they want and what problem they have."}],
-   "title": "Who is in the room? Finding out what people know, need and want",
+   "title": "Who are your learners?",
    "minutes": 55,
    "goals": [
     "Explain why nodding and self-ratings tell you little",

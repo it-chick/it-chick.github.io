@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u12-l1", title:"Rethinking security: traditional, critical and human", minutes:60,
+  {id:"e4u12-l1", title:"Rethinking security", minutes:60,
    hook:{q:"In December 2021 the UN Security Council voted on a draft resolution that would have treated climate change as a risk to international peace and security. What happened?", options:["It was adopted unanimously by all 15 members","It was vetoed by Russia, with India also voting against","It was withdrawn before any vote","It was adopted, but only with China’s support"], answer:1, reveal:"**Russia vetoed it, India voted against and China abstained**, while 12 members voted in favor. Supporters argued that climate change multiplies threats such as hunger and displacement. Opponents argued that the Council was the wrong body and that framing climate as security could justify outside interference. That is an ongoing argument about what “security” covers and who decides, which is what this lesson is about."},
    goals:[
      "Use Baldwin’s questions to pin down what any security claim means",
@@ -323,7 +323,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u12-l3", title:"Peacekeeping and peacebuilding: evidence and critics", minutes:60,
+  {id:"e4u12-l3", title:"Peacekeeping and peacebuilding", minutes:60,
    hook:{q:"UN Security Council resolution 1325 on Women, Peace and Security (2000) was adopted while one country held the Council presidency. That country had pushed for it. Which country was it?", options:["Namibia","The United States","France","Japan"], answer:0, reveal:"**Namibia**, which held the presidency in October 2000 and had hosted a meeting in Windhoek that May on women in peace operations. Bangladesh, as a Council member, had also championed the issue, alongside women’s organizations worldwide. The Women, Peace and Security agenda began with strong Global South leadership. This lesson covers how peace operations have changed, what the evidence says about whether they work, the critics of the “liberal peace”, and Women, Peace and Security."},
    goals:[
      "Describe the generations of peace operations and give an example of each",
@@ -466,7 +466,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u12-l4", title:"Weapons and arms control: from the NPT to autonomous weapons", minutes:65,
+  {id:"e4u12-l4", title:"Weapons and arms control", minutes:65,
    hook:{q:"The NPT’s parties review the treaty every five years. By May 2026, how many review conferences in a row had ended without an agreed final document?", options:["None: they always agree","One","Two","Three"], answer:3, reveal:"**Three**: 2015, 2022 and 2026. The 2026 conference in New York was presided over by Vietnam’s ambassador Do Hung Viet. It ended on May 22 without a consensus document, after disputes that included the United States and Iran. The treaty remains in force with almost every state in the world as a party. But its parties increasingly disagree about how to carry it out. This lesson explains the nuclear regime, the ban treaty, conventional arms treaties, autonomous weapons talks and counter-terrorism, as of November 2026."},
    goals:[
      "Explain the NPT’s three pillars and the record of its review conferences, including 2026",

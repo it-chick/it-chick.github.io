@@ -557,7 +557,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u5-l2",
-   "title": "What makes it rise: yeast, sourdough, baking powder, baking soda and steam",
+   "title": "What makes it rise",
    "minutes": 60,
    "goals": [
     "Name five things that make dough and batter rise",
@@ -1133,7 +1133,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u5-l3",
-   "title": "Fat, sugar and eggs: structure, tenderness and browning",
+   "title": "Fat, sugar and eggs",
    "minutes": 60,
    "goals": [
     "Say what fat, sugar and eggs each do in a cake",
@@ -1678,7 +1678,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u5-l4",
-   "title": "Grams or cups? Measuring, and reading a baking recipe",
+   "title": "Grams or cups?",
    "minutes": 65,
    "goals": [
     "Weigh ingredients, and convert cups to grams with care",
@@ -2321,7 +2321,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u5-l5",
-   "title": "Why cakes sink, cookies spread and bread turns dense",
+   "title": "Why cakes sink and bread turns dense",
    "minutes": 55,
    "goals": [
     "Look at a baking mishap, and name the most likely causes",
@@ -2864,7 +2864,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u5-l6",
-   "title": "Hands-on: diagnose three baking mishaps and fix the recipe",
+   "title": "Hands-on: Fix three baking mishaps",
    "minutes": 60,
    "goals": [
     "Follow five steps from a clue to a cause",

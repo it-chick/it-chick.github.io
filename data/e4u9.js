@@ -167,7 +167,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u9-l2", title:"IOs as actors: authority, autonomy and pathologies", minutes:60,
+  {id:"e4u9-l2", title:"International organizations as actors", minutes:60,
    hook:{q:"Major decisions at the IMF, such as changing its Articles or its quotas, need 85% of the votes. Why can the United States block them on its own?", options:["The Articles give the host country of the headquarters a formal veto","It holds about 16.5% of the votes, so the rest cannot reach 85% without it","Every one of the 191 members has a veto on major decisions","It is the largest borrower from the Fund"], answer:1, reveal:"**About 16.5% of the votes.** Votes at the IMF follow each member’s quota, which broadly reflects its economic size. With the US holding more than 15%, everyone else together cannot reach 85%. No formal veto is written anywhere: it comes from arithmetic and design. This lesson asks a different question too: once states have designed an IO, can its staff shape the world in ways states never planned?"},
    goals:[
      "Explain Barnett and Finnemore’s view of IOs as bureaucracies with authority of their own",

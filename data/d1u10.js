@@ -1162,7 +1162,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 (id l11) · Finishing the brand guide ===================== */
-  {id:"d1u10-l11", title:"Finishing the brand guide: colors, type and don’ts", minutes:65,
+  {id:"d1u10-l11", title:"Finishing the brand guide", minutes:65,
    hook:{q:"Imagine that Baraka Plants’ guide lists its colors: “teal #1E5B5B, marigold #F2C14E”. A volunteer prints the opening hours in marigold on a white poster, and nobody can read them. Did she break the guide?", options:["No: the guide gave codes but never said how each color may be used","Yes: she should have known that yellow is hard to read","No: any brand color may be used for anything"], answer:0,
      reveal:"**No.** She followed the guide; the guide was incomplete. Codes say **which** colors, but not **how** to use them. Marigold on white is only 1.68 : 1, far below the 4.5 : 1 that small text needs. A good guide adds a short job for each color, and says which ones may carry text. This lesson finishes the guide you started: colors with jobs, type, and a sheet of don’ts."},
    goals:[

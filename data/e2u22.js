@@ -680,7 +680,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 · Gains and the democratic peace ===================== */
-  {id:"e2u22-l8", title:"Gains, the democratic peace and liberalism’s critics", minutes:85,
+  {id:"e2u22-l8", title:"The democratic peace, and liberalism’s critics", minutes:85,
    hook:{q:"Researchers have searched two centuries of records for wars between established democracies. What have they found?", options:["None, or almost none, and the few possible cases are disputed","About twenty clear wars","About a hundred wars","More wars than between other kinds of state"], answer:0, reveal:"**None, or almost none.** The few possible cases depend on how you define “democracy” and “war”. This pattern, the democratic peace, is liberalism’s most famous claim about evidence. This lesson tests it, along with a realist objection to cooperation: what if a deal helps a rival more than it helps you?"},
    goals:[
      "Calculate and compare absolute and relative gains",
@@ -1180,7 +1180,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Empire, race and language ===================== */
-  {id:"e2u22-l10", title:"Empire, race and language: postcolonial and poststructural lenses", minutes:90,
+  {id:"e2u22-l10", title:"Postcolonial and poststructural lenses", minutes:90,
    hook:{q:"At the 1919 Paris Peace Conference, Japan asked to add a statement on racial equality to the founding rules of the League of Nations. Its final, softer version asked for “the equality of nations and just treatment of their nationals”. What happened?", options:["It was adopted with no objections","Most members of the drafting committee voted for it, but it was not adopted","No one voted for it","Japan withdrew it before any vote"], answer:1, reveal:"**Most of the committee voted for it, but it was not adopted.** Eleven of the 17 members present voted yes, and no one voted no. But the chair, US President Woodrow Wilson, ruled that such a clause needed everyone’s agreement, and the British and US delegations had not voted for it. The episode shows that race was part of world politics when the modern field of IR began. This lesson looks at three lenses that ask about empire, race and the power of words."},
    goals:[
      "Explain postcolonial critiques of IR, including Said’s idea of Orientalism",

@@ -18,7 +18,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u16-l1", title:"What “development” means: growth, freedom and measurement", minutes:60,
+  {id:"e4u16-l1", title:"What “development” means", minutes:60,
    hook:{q:"In June 2025 the World Bank’s count of people in extreme poverty in 2022 rose from about 713 million to about 838 million, without anyone’s life changing. Why?", options:["A famine struck several countries in 2025","The World Bank adopted new price data and raised its poverty line from $2.15 to $3.00 a day","Population growth was revised sharply upward","Several countries stopped sending data"], answer:1, reveal:"**The measuring stick changed.** New 2021 price comparisons and updated national poverty lines in the poorest countries moved the international line from $2.15 to $3.00 a day. About 125 million more people fell below it for the same year. Measures are not neutral windows on reality: they embody choices about what development is. This lesson looks at those choices, from GDP to capabilities."},
    goals:[
      "Distinguish economic growth from development, and say what GDP and GNI measure and miss",
@@ -165,7 +165,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u16-l2", title:"Theories of development: modernization, dependency and beyond", minutes:60,
+  {id:"e4u16-l2", title:"Theories of development", minutes:60,
    hook:{q:"In 1969 the Brazilian sociologist Fernando Henrique Cardoso co-wrote one of the classics of dependency theory. What did he go on to become?", options:["President of Brazil, from 1995 to 2002","Managing Director of the IMF","UN Secretary-General","President of the World Bank"], answer:0, reveal:"**President of Brazil (1995–2002)**, after serving as finance minister while the Real Plan, which stabilized the currency in 1994, was prepared. His governments privatized several state firms and opened the economy. People still argue over how far that departed from his earlier analysis, which had always said that growth was possible inside dependency. Theories of development are practical too: their authors have run ministries, banks and countries. This lesson maps the main theories and their critics."},
    goals:[
      "Explain how “development” became a global project after 1945",

@@ -177,7 +177,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u15-l2", title:"Trade: comparative advantage, the WTO and the new tariff politics", minutes:65,
+  {id:"e4u15-l2", title:"Trade, the WTO and tariff politics", minutes:65,
    hook:{q:"The WTO’s Appellate Body, its “supreme court” for trade disputes, is meant to have seven members. How many did it have in 2026?", options:["Seven","Five","Three","None"], answer:3, reveal:"**None.** Since December 2019 the United States has blocked new appointments, so the Body cannot hear appeals, and its last member’s term ended in 2020. A losing party can appeal a panel ruling “into the void” and the case stops there. About sixty members use a stand-in arrangement instead. This lesson explains how the trade regime was built, why it is in trouble, and what has grown up around it."},
    goals:[
      "Show with an example why both countries can gain from trade, and who inside each country can lose",
@@ -341,7 +341,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u15-l3", title:"Money and finance: the dollar, the IMF and financial crises", minutes:65,
+  {id:"e4u15-l3", title:"The dollar, the IMF and financial crises", minutes:65,
    hook:{q:"In April 2025, on one side of what share of all foreign-exchange trades in the world was the US dollar?", options:["About 25%","About 50%","About 70%","About 90%"], answer:3, reveal:"**About 89%**, according to the Bank for International Settlements’ survey of April 2025, when foreign-exchange trading reached 9.6 trillion dollars a day. A trader swapping Thai baht for Brazilian reais usually goes through dollars. That is one reason why debates about “de-dollarization” are harder to settle than headlines suggest. This lesson explains how the money system works, who manages its crises and what the evidence on the dollar shows."},
    goals:[
      "Explain how the Bretton Woods monetary system worked, why it broke down and what replaced it",

@@ -170,7 +170,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u4-l2", title:"Modern Japan’s arc, from Meiji to the Occupation", minutes:50,
+  {id:"e4u4-l2", title:"Japan from Meiji to the Occupation", minutes:50,
    hook:{q:"Japan’s Constitution came into force in 1947. How many times has it been amended since then?", options:["Never","Twice","Nine times","Twenty-seven times"], answer:0, reveal:"**Never.** As of November 2026, not one word of the 1947 Constitution has been changed. That makes it one of the oldest unamended national constitutions in the world. Amendment needs two-thirds of all members of both houses of the Diet and then a majority in a national referendum. No amendment has yet passed that test. Its most debated clause, Article 9, renounces war. This lesson tells, briefly, how Japan got from the Meiji state of 1868 to that constitution."},
    goals:[
      "Use Japan’s era names and the main periods of modern Japanese history",
@@ -449,7 +449,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u4-l4", title:"Economy and society: miracle, bubble, aging and diversity", minutes:60,
+  {id:"e4u4-l4", title:"Japan’s economy and society", minutes:60,
    hook:{q:"In Japan’s 2025 census, roughly what share of the population was aged 65 or over?", options:["About 1 in 10","About 1 in 5","About 3 in 10","About half"], answer:2, reveal:"**About 3 in 10: 29.4%, a record high.** Children under 15 were only 10.9%, a record low. The census, taken on October 1, 2025, counted 122.97 million people, 2.5% fewer than in 2020. The same census counted 3.84 million foreign residents, almost 40% more than five years before. Aging, shrinking and growing more diverse at once: this lesson looks at how Japan got here, starting with the economy."},
    goals:[
      "Compare the main explanations of Japan’s postwar economic “miracle”, including the developmental-state argument and its critics",

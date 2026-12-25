@@ -422,7 +422,7 @@ ICA.addUnit({
    read:[{book:"commprac", where:"Chapter 1 “What is Communication?”, Section 1.3 “Perception and Metaperception”", note:"How we guess what others think of us. This connects to the liking gap."}]
   },
   /* ===================== LESSON 3 · Small talk ===================== */
-  {id:"a1u6-l3", title:"Small talk that goes somewhere", minutes:40,
+  {id:"a1u6-l3", title:"Small talk", minutes:40,
    hook:{q:"Two neighbors meet on the stairs. One says, “Cold again today!” What is the main job of this sentence?", options:["To share a weather report","To show friendliness and open a short connection","To complain about the building","To test the other person’s English"], answer:1,
      reveal:"**To show friendliness.** Both neighbors already know it is cold. In 1923 the anthropologist Bronisław Malinowski described talk like this as “phatic communion”: talk whose main job is to create a feeling of connection, not to pass on facts. Small talk is that kind of talk. This lesson shows how to do it well and how to move from it to a real conversation."},
    goals:[
@@ -1230,7 +1230,7 @@ ICA.addUnit({
    read:[{book:"eling", where:"Chapter 8 “Pragmatics”, Section 8.5 “The Cooperative Principle”", note:"Why listeners expect each turn to be relevant to the last, which is one reason sudden topic changes puzzle people."}]
   },
   /* ===================== LESSON 8 · Groups ===================== */
-  {id:"a1u6-l8", title:"Group conversations: joining in and including others", minutes:40,
+  {id:"a1u6-l8", title:"Joining a group conversation", minutes:40,
    hook:{q:"Researchers watched people chatting in groups at social gatherings. What was the usual upper limit on the number of people in one conversation?", options:["About four","About eight","About twelve","There was no limit"], answer:0,
      reveal:"**About four.** Robin Dunbar, Neil Duncan and Daniel Nettle (1995) observed freely forming conversation groups and found an upper limit of about four people in one conversation. Larger groups tended to split into smaller ones. They linked this limit to how speech is produced and heard. So at a table of seven, expect two conversations. This lesson shows how to join a group, and how to make sure nobody is left out."},
    goals:[

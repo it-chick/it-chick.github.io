@@ -160,7 +160,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Unequal treaties and Japan’s rise ===================== */
-  {id:"e4u1-l6", title:"Unequal treaties, a ranked world and Japan’s rise, 1842–1905", minutes:90,
+  {id:"e4u1-l6", title:"Unequal treaties and Japan’s rise, 1842–1905", minutes:90,
    hook:{q:"Japan signed treaties in 1858 that fixed its import taxes at low rates chosen with foreign powers. In which year did Japan win back full control of its own import taxes?", options:["1868","1889","1911","1945"], answer:2, reveal:"**1911, more than fifty years later.** Japan won back its courts in 1899 and its import taxes (tariffs) in 1911. China waited even longer: its last unequal treaties with Britain and the United States ended only in 1943. This lesson explains how treaties ranked states around 1900, and how Japan and Siam (today’s Thailand) escaped that ranking."},
    goals:[
      "Explain how unequal treaties limited China’s and Japan’s control over their own courts and trade",
@@ -319,7 +319,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · The First World War and the Paris peace ===================== */
-  {id:"e4u1-l2", title:"The First World War and the Paris peace, 1914–1923", minutes:85,
+  {id:"e4u1-l2", title:"The First World War, 1914–1923", minutes:85,
    hook:{q:"At the 1919 peace conference, Japan proposed adding a statement of racial equality to the founding document of the League of Nations. What happened?", options:["It was adopted unanimously","Most delegates on the commission voted for it, but the chair ruled that it needed unanimity, so it was left out","Japan withdrew it before any vote","It was adopted but never applied"], answer:1, reveal:"**A majority voted for it, and it was still left out.** On April 11, 1919, 11 of the 17 delegates present on the League of Nations Commission voted for Japan’s amendment. The chair, US president Woodrow Wilson, ruled that such an important change needed unanimity. The British Empire delegation, pressed by Australia, strongly opposed it. This lesson follows the First World War and the peace that came out of Paris, and asks how that peace looked from Europe and from Asia."},
    goals:[
      "Explain how the First World War began and why historians still argue about responsibility",
@@ -462,7 +462,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · The League and the road to war ===================== */
-  {id:"e4u1-l7", title:"The League of Nations and the road to war, 1920–1939", minutes:85,
+  {id:"e4u1-l7", title:"The League of Nations, 1920–1939", minutes:85,
    hook:{q:"Which great power never joined the League of Nations, even though its own president had proposed it?", options:["Britain","France","The United States","Japan"], answer:2, reveal:"**The United States.** President Woodrow Wilson made the League part of the peace treaties, but the US Senate never approved them. So the country with the largest economy stayed outside the world’s first organization for keeping peace. This lesson asks how the League was meant to work, what it achieved, and why it could not stop the slide into a second world war."},
    goals:[
      "Explain how collective security was meant to work, and how it differs from an alliance",
@@ -587,7 +587,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · The Second World War ===================== */
-  {id:"e4u1-l8", title:"The Second World War in Europe and the Asia-Pacific, 1937–1945", minutes:85,
+  {id:"e4u1-l8", title:"The Second World War, 1937–1945", minutes:85,
    hook:{q:"For people in China, in which year did full-scale war with Japan begin?", options:["1931","1937","1939","1941"], answer:1, reveal:"**1937.** Japan had occupied Manchuria in 1931, and full-scale war followed a clash near Beijing in July 1937. That is two years before Germany invaded Poland, the usual European start date of 1939. For the United States, the war began in December 1941. So “when did the Second World War begin?” has more than one answer. This lesson follows the war in Europe and in the Asia-Pacific, and shows how to write about its most painful and disputed events."},
    goals:[
      "Explain why the war has different start dates and names in different regions",
@@ -719,7 +719,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 · The Cold War begins ===================== */
-  {id:"e4u1-l3", title:"The Cold War begins: blocs, bombs and historians, 1945–1963", minutes:85,
+  {id:"e4u1-l3", title:"The Cold War begins, 1945–1963", minutes:85,
    hook:{q:"How many countries had tested nuclear weapons by the end of 1964?", options:["One","Two","Five","Nine"], answer:2, reveal:"**Five:** the United States (1945), the Soviet Union (1949), Britain (1952), France (1960) and China (1964). In under twenty years, a weapon that could destroy a city spread to five states. This lesson explains how the wartime allies became rivals, how each side tried to stop the other, and how nuclear weapons changed the way states thought about war."},
    goals:[
      "Explain how the wartime alliance split into two rival blocs between 1945 and 1955",
@@ -865,7 +865,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · The Cold War in Asia ===================== */
-  {id:"e4u1-l9", title:"The Cold War in Asia: revolution, Korea and Vietnam", minutes:85,
+  {id:"e4u1-l9", title:"The Cold War in Asia", minutes:85,
    hook:{q:"Did the Korean War ever formally end?", options:["Yes, with a peace treaty in 1953","Yes, with a UN agreement in 1991","No: the fighting stopped with an armistice in 1953, and no peace treaty has been signed","Yes, with a treaty signed in 2018"], answer:2, reveal:"**No.** The armistice signed at Panmunjom on July 27, 1953, stopped the fighting and created the Demilitarized Zone. But it is a military ceasefire, not a peace treaty. As of December 2026 no peace treaty has been signed. The leaders of the two Koreas pledged in 2018 to work toward one. This lesson shows that in Asia the Cold War was not cold at all."},
    goals:[
      "Explain the Chinese revolution, the Korean War and the wars in Vietnam as both Cold War and local conflicts",
@@ -991,7 +991,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Détente and the end of the Cold War ===================== */
-  {id:"e4u1-l10", title:"Détente and the end of the Cold War, 1960–1991", minutes:85,
+  {id:"e4u1-l10", title:"The end of the Cold War, 1960–1991", minutes:85,
    hook:{q:"In which year did a US president first visit the People’s Republic of China?", options:["1949","1972","1979","1989"], answer:1, reveal:"**1972.** Richard Nixon flew to Beijing in February 1972, after more than twenty years in which the two governments had no formal relations and had fought each other in Korea. It became possible because China and the Soviet Union, once allies, had become enemies. This lesson follows how the two-sided Cold War became a triangle, how tension eased and rose again, and why it ended so differently in Europe and in East Asia."},
    goals:[
      "Explain the Sino-Soviet split and how it turned a two-sided contest into a triangle",
@@ -1119,7 +1119,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Decolonization: paths to independence ===================== */
-  {id:"e4u1-l4", title:"Decolonization: paths to independence, 1945–1975", minutes:85,
+  {id:"e4u1-l4", title:"Decolonization, 1945–1975", minutes:85,
    hook:{q:"In 1960 alone, how many African states became independent?", options:["3","7","17","30"], answer:2, reveal:"**Seventeen.** That is why 1960 is called the “Year of Africa”. Nigeria, Senegal, Madagascar and the Congo were among them. In one lifetime, most of the world’s colonies became states. This lesson compares how they did it: some negotiated, some fought long wars, and some were divided."},
    goals:[
      "Calculate how fast the number of states grew as colonies became independent",
@@ -1249,7 +1249,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · The Third World project ===================== */
-  {id:"e4u1-l11", title:"The Third World project: from Bandung to a new economic order", minutes:85,
+  {id:"e4u1-l11", title:"The Third World project", minutes:85,
    hook:{q:"Where does the term “Third World” come from?", options:["A UN report of 1945","A French demographer’s 1952 article comparing poorer countries to the “Third Estate” of the French Revolution","A speech by Mao Zedong in 1949","A World Bank classification of the 1970s"], answer:1, reveal:"**A French demographer, in 1952.** Alfred Sauvy wrote that the “Third World” was ignored and exploited, like the Third Estate (the common people) of France in 1789. And like the Third Estate, he wrote, it wanted to become something. The term began as a hopeful, even defiant idea. Only later did it come to mean “poor”. This lesson follows how the new states tried to change the world order together."},
    goals:[
      "Explain where the term “Third World” came from and how its meaning changed",
@@ -1382,7 +1382,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · After 1991 ===================== */
-  {id:"e4u1-l5", title:"After 1991: one superpower, big ideas and globalization", minutes:85,
+  {id:"e4u1-l5", title:"One superpower: the world after 1991", minutes:85,
    hook:{q:"In which year did China join the World Trade Organization?", options:["1995","2001","2008","2015"], answer:1, reveal:"**2001**, in December, three months after the attacks of September 11. Joining tied China into world trade rules, and within a decade it became the world’s largest exporter. The 1990s and early 2000s were the high point of globalization and of US power. This lesson looks at that period, the big ideas people used to describe it, and the arguments about who gained."},
    goals:[
      "Explain the “unipolar moment” and present the debate about NATO enlargement without taking sides",
@@ -1512,7 +1512,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · 2001–2026 and the order debate ===================== */
-  {id:"e4u1-l12", title:"From 9/11 to the debate about world order, 2001–2026", minutes:90,
+  {id:"e4u1-l12", title:"From 9/11 to today, 2001–2026", minutes:90,
    hook:{q:"In 2010 China’s economy became the world’s second largest, measured at market exchange rates. Which country did it overtake?", options:["Germany","Japan","The United Kingdom","India"], answer:1, reveal:"**Japan.** Japan had been the world’s second-largest economy since the late 1960s. China passing it in 2010 became a symbol of power shifting toward Asia. (Measured by purchasing power, which adjusts for local prices, the ranking looks different again. That is why careful writers always say how GDP was measured.) This lesson covers the world since 2001 and the debate about where its order is heading, as it stands in December 2026."},
    goals:[
      "Describe 9/11, the wars that followed and the debate about the label “war on terror”",

@@ -190,7 +190,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u13-l2", title:"Clubs and minilateralism: G7, G20, BRICS and the Quad", minutes:60,
+  {id:"e4u13-l2", title:"G7, G20, BRICS and the Quad", minutes:60,
    hook:{q:"Which of these groupings has a permanent secretariat with its own international staff?", options:["The G7","The G20","BRICS","The OECD"], answer:3, reveal:"**The OECD.** The G7, the G20 and BRICS have no permanent secretariat. Each year one member holds the presidency or chair, hosts the meetings and runs the agenda with officials called sherpas, then hands over. The OECD, by contrast, is a treaty-based organization with a large secretariat in Paris. That difference, informal club versus formal organization, is the heart of this lesson."},
    goals:[
      "Define multilateralism and minilateralism. Place groupings on a scale from bilateral to universal",
@@ -333,7 +333,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u13-l3", title:"Global health governance: the WHO, partnerships and the Pandemic Agreement", minutes:65,
+  {id:"e4u13-l3", title:"Global health governance", minutes:65,
    hook:{q:"The World Health Assembly adopted the WHO Pandemic Agreement in May 2025. As of November 2026, how many countries had signed it?", options:["None: it is not yet open for signature","About 60, enough for it to enter into force","124, the number that voted for it in committee","All 194 WHO member states"], answer:0, reveal:"**None.** The Agreement can open for signature only after a separate annex on sharing pathogens and their benefits is adopted. As of November 2026 governments were still negotiating that annex. Adopting a treaty text, opening it for signature, ratifying it and bringing it into force are separate steps. This lesson explains why the annex is so hard, and how global health is governed in the meantime."},
    goals:[
      "Map the main actors in global health beyond the WHO and explain why the field is called crowded",
@@ -481,7 +481,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u13-l4", title:"Governing technology: the internet, cyberspace and AI", minutes:65,
+  {id:"e4u13-l4", title:"Governing the internet and AI", minutes:65,
    hook:{q:"Who coordinates the internet’s top-level domain names, such as .jp, .br, .ke and .com?", options:["The ITU, a UN specialized agency","ICANN, a non-profit with a multistakeholder model","The US Department of Commerce","Each country separately, with no global coordination"], answer:1, reveal:"**ICANN**, the Internet Corporation for Assigned Names and Numbers, a non-profit founded in California in 1998. Until 2016 it worked under a contract with the US government. Since then it has been accountable to a global community of businesses, technical experts, civil society and others. In that community, governments advise but do not control. Some governments would prefer an intergovernmental body such as the ITU to play a bigger role. That disagreement, multistakeholder versus state-led, runs through this lesson, from the internet to AI."},
    goals:[
      "Describe the layers of internet governance and the bodies that run them",
@@ -650,7 +650,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u13-l5", title:"The future of multilateralism, and how to argue about it", minutes:65,
+  {id:"e4u13-l5", title:"The future of multilateralism", minutes:65,
    hook:{q:"In September 2024 world leaders at the UN adopted the Pact for the Future. How was it adopted?", options:["By a unanimous recorded vote of all 193 members","Without a vote, after members set aside a proposed amendment by 143 votes to 7","It failed when a permanent member of the Security Council used its veto","By a simple majority, with most of the Global South voting against"], answer:1, reveal:"**Without a vote, after an amendment was set aside.** Russia proposed an amendment that would have weakened the text. By 143 votes to 7, with 15 abstentions, members decided not to take it up. They then adopted the Pact without a vote. (The veto exists only in the Security Council.) Supporters hailed proof that multilateralism still works; critics called the text vague. Both readings are part of this lesson’s debate."},
    goals:[
      "Summarize the main positions on whether global governance is in crisis, transition or renewal. Link them to Unit 1’s debate on world order",

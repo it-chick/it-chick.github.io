@@ -310,7 +310,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Active listening ===================== */
-  {id:"a1u2-l3", title:"Active listening: showing you’re with the speaker", minutes:65,
+  {id:"a1u2-l3", title:"Active listening", minutes:65,
    hook:{q:"The psychologist Carl Rogers and Richard Farson wrote a short paper called “Active Listening” in 1957. What did they say a listener should listen for?", options:["Mistakes in the speaker’s facts","The speaker’s total meaning: the content and the feeling under it","Only the words, so as to stay objective","The best moment to give advice"], answer:1, reveal:"**Total meaning.** Rogers and Farson asked listeners to hear the content *and* the feeling or attitude under it. They also asked them to respond to feelings when they matter most, and to notice all cues, such as hesitation and tone. They wrote for managers at work, not for therapists. That is why the skill is useful at home, at work and with friends."},
    goals:[
      "Describe active listening as Rogers and Farson did: listen for total meaning, respond to feelings and note all cues",
@@ -875,7 +875,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · Critical listening ===================== */
-  {id:"a1u2-l7", title:"Critical listening: claims, evidence and what’s missing", minutes:65,
+  {id:"a1u2-l7", title:"Critical listening", minutes:65,
    hook:{q:"An ad on the radio says: “Up to 50% of users saw results in just two weeks.” What does this sentence actually promise?", options:["Half of all users saw results in two weeks","At least half of users saw results","At most half, and maybe far fewer","Every user saw some result"], answer:2, reveal:"**At most half, maybe far fewer.** “Up to 50%” sets a ceiling, not a floor. It is true if 50% saw results, and also if 3% did. And “results” is not defined. This lesson trains you to hear what a speaker claims, what they offer as support, and what they leave out."},
    goals:[
      "Separate a speaker’s claims from their evidence",

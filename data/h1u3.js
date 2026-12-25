@@ -334,7 +334,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u3-l1",
-   "title": "Renting, owning, share houses and other ways adults live around the world",
+   "title": "Renting, owning and other ways to live",
    "minutes": 50,
    "goals": [
     "Describe six common ways to have a home, and who decides what in each one",
@@ -426,7 +426,7 @@ ICA.addUnit({
       {
        "key": "The same word can mean different things. Before you compare “renting” or “owning” in two countries, ask what you may do, for how long, and what happens when you leave."
       },
-      "Our lesson *Inside cities: models, suburbs, informal settlements and gentrification* looks at why homes and prices form such patterns."
+      "Our lesson *Inside cities* looks at why homes and prices form such patterns."
      ]
     },
     {
@@ -776,7 +776,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u3-l2",
-   "title": "Reading a rental agreement and spotting hidden costs",
+   "title": "Rental agreements and hidden costs",
    "minutes": 65,
    "goals": [
     "Find the eight things that every rental agreement should answer",
@@ -1788,7 +1788,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u3-l4",
-   "title": "Sharing a home fairly: chores, quiet hours and shared costs",
+   "title": "Sharing a home fairly",
    "minutes": 55,
    "goals": [
     "Explain why everyone in a home can feel that they do the most",
@@ -2234,7 +2234,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u3-l5",
-   "title": "A safe home for every age and ability: fire, gas, electricity and an emergency kit",
+   "title": "A safe home, and an emergency kit",
    "minutes": 65,
    "goals": [
     "Place and test smoke and carbon monoxide alarms",
@@ -2773,7 +2773,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u3-l6",
-   "title": "Small emergencies: first aid for cuts, burns and falls, and when to call for help",
+   "title": "First aid for cuts, burns and falls",
    "minutes": 60,
    "goals": [
     "Do the first three steps for a cut, a burn and a fall",
@@ -3270,7 +3270,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u3-l7",
-   "title": "Hands-on: Compare three homes for one household, and write a fair house agreement",
+   "title": "Hands-on: Compare three homes",
    "minutes": 70,
    "goals": [
     "Compare three homes with musts, monthly costs and first-year costs",

@@ -2639,7 +2639,7 @@ ICA.addUnit({
   },
   {
    "id": "m1u6-l4",
-   "title": "Many rhythms at once: West Africa and across the Atlantic",
+   "title": "Many rhythms at once",
    "minutes": 55,
    "goals": [
     "Hear several rhythms at the same time, and follow one of them",
@@ -4530,7 +4530,7 @@ ICA.addUnit({
   },
   {
    "id": "m1u6-l5",
-   "title": "Gongs and other tunings: gamelan in Java and Bali",
+   "title": "Gamelan in Java and Bali",
    "minutes": 50,
    "goals": [
     "Hear a cycle that ends, rather than begins, on the big gong",

@@ -139,7 +139,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e6u8-l2", title:"What helps people understand each other: the Lingua Franca Core", minutes:55,
+  {id:"e6u8-l2", title:"The Lingua Franca Core", minutes:55,
    hook:{q:"In Jenkins’ (2000) proposal, which change is more likely to make a word hard to understand for a listener from another country? Saying *think* with an *s* sound at the start, or leaving the *s* out of *snow* so that it sounds like *no*?", options:["Saying *think* with an *s* sound","Leaving the *s* out of *snow*","Both are equally likely to cause trouble","Neither can ever cause trouble"], answer:1, reveal:"**Leaving the *s* out of *snow*.** In Jenkins’ account, a changed *th* sound seldom stopped understanding between additional-language speakers, because listeners often work out *think* from context. Consonants at the start of a word, especially in clusters, carry a lot of information. Her account is a proposal, and other researchers have questioned parts of it (see below)."},
    goals:[
      "Explain why understanding depends on the listener, and why Jenkins studied talk between speakers of other languages",
@@ -257,7 +257,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e6u8-l3", title:"Accommodation: making talk easier for both sides", minutes:55,
+  {id:"e6u8-l3", title:"Accommodation", minutes:55,
    hook:{q:"You say to a partner who uses English as an additional language, “That’s a piece of cake.” The partner looks confused. What is the best next step?", options:["Say it again, but louder","Say “It is easy,” and go on","Say “You don’t know that idiom?”","Tell your partner to study more idioms"], answer:1, reveal:"**Say “It is easy,” and go on.** You rephrase in plain words, and you do not blame your partner. This is an act of accommodation: you change your speech so that your listener can follow. Your partner can also help by asking, “What does that mean?” Both sides share the work."},
    goals:[
      "Define convergence, divergence and maintenance, and name the main source (Giles)",

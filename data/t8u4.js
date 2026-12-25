@@ -334,7 +334,7 @@ ICA.addUnit({
   {
    "id": "t8u4-l1",
    "read": [{"book":"mtall", "where":"Chapter 6, section 6.5 “Diversity”", "note":"Which languages get good translation systems, and who builds them. The numbers are from about 2021."}],
-   "title": "Languages with a lot of data, and languages with little",
+   "title": "Languages with a lot of data, or little",
    "minutes": 55,
    "goals": [
     "Explain what “data” means for a language, with four examples",
@@ -1176,7 +1176,7 @@ ICA.addUnit({
   {
    "id": "t8u4-l3",
    "read": [{"book":"eling", "where":"Chapter 9, section 9.1 “Preserving Mohawk”", "note":"A Mohawk teacher explains why a language has to be spoken in the street as well as at home."}, {"book":"eling", "where":"Chapter 9, section 9.8 “Reclaiming Hul’q’umi’num’”", "note":"A learner of Hul’q’umi’num’ in British Columbia, Canada, talks about the work, the feelings and the people behind it."}],
-   "title": "Small languages online: dictionaries, recordings and communities",
+   "title": "Small languages online",
    "minutes": 55,
    "goals": [
     "Describe how a community brought its language back from old documents",
@@ -2084,7 +2084,7 @@ ICA.addUnit({
   {
    "id": "t8u4-l5",
    "read": [{"book":"mtall", "where":"Chapter 4, section 4.5 “Writing for a global audience”", "note":"Why it’s easier to think of readers in other countries from the start than to repair a text later."}],
-   "title": "More than translation: dates, names, colors and jokes in an app",
+   "title": "Dates, names, colors and jokes in an app",
    "minutes": 55,
    "goals": [
     "Explain the difference between translating and localizing",
@@ -2573,7 +2573,7 @@ ICA.addUnit({
   {
    "id": "t8u4-l6",
    "read": [{"book":"mtall", "where":"Chapter 4, section 4.6 “Pre-editing guidelines”", "note":"For step 1: more advice on writing a text that’s easy to translate, with reasons."}],
-   "title": "Final project: prepare one page for readers in another language",
+   "title": "Final project: One page in another language",
    "minutes": 65,
    "goals": [
     "Turn a lively draft into a text that’s ready to be translated",

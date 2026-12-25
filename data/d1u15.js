@@ -960,7 +960,7 @@ ICA.addUnit({
     ], proof:"A saved palette with roles and allowed pairs, a type choice with three sizes, saved Card 1 and Card final versions with an exported PNG, and a mini guide."}
   },
   {
-    id:"d1u15-l5", title:"Project 3: plan and build a screen or social set", minutes:80,
+    id:"d1u15-l5", title:"Project 3: A screen or social set", minutes:80,
     goals:[
       "Choose a route: three social posts or two phone screens",
       "Plan what each piece says, and what stays the same across the set",

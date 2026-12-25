@@ -345,7 +345,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u8-l1",
-   "title": "How interest works, for your savings and against your debt",
+   "title": "How interest works",
    "minutes": 55,
    "goals": [
     "Explain interest as the price of using money for a time",
@@ -450,7 +450,7 @@ ICA.addUnit({
       {
        "key": "To grow a balance by 6%, multiply it by 1.06. Do it once for each period."
       },
-      "Our Economics lesson “Interest rates: simple, compound, nominal and real” goes further, with formulas. You don’t need them today."
+      "Our Economics lesson “Interest rates” goes further, with formulas. You don’t need them today."
      ]
     },
     {
@@ -503,7 +503,7 @@ ICA.addUnit({
        "mono": true
       },
       "The debt grows eight times as fast. On paper, paying the debt with the savings saves about 63 units a year. In real life, a small cushion matters too: without it, the next broken fridge may become a new debt. Many people keep a small emergency fund and send the rest to the debt that costs the most.",
-      "Prices move as well. If savings earn 3% and prices rise by 4%, the balance grows and still buys a little less. You met this in “Saving for later: what investing and pensions are for”."
+      "Prices move as well. If savings earn 3% and prices rise by 4%, the balance grows and still buys a little less. You met this in “Investing and pensions”."
      ]
     },
     {
@@ -881,7 +881,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u8-l2",
-   "title": "Borrowing, credit and practical ways out of debt",
+   "title": "Borrowing, credit and getting out of debt",
    "minutes": 65,
    "goals": [
     "Find the three numbers that show what a loan really costs",
@@ -1484,7 +1484,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u8-l3",
-   "title": "Insurance: what it’s for, and what you may need",
+   "title": "Insurance",
    "minutes": 55,
    "goals": [
     "Explain how many small payments can carry one big loss",
@@ -2034,7 +2034,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u8-l4",
-   "title": "Taxes, payslips and pensions: the shared ideas across countries",
+   "title": "Taxes, payslips and pensions",
    "minutes": 65,
    "goals": [
     "Work out a tax with brackets",
@@ -2170,7 +2170,7 @@ ICA.addUnit({
        ]
       },
       "A few countries, such as the United Arab Emirates, have no tax on wages at all. States also collect money in other ways, for example with a [[value-added-tax|tax inside prices]].",
-      "Which design is fairest? People disagree, and the Economics lesson “Taxes: kinds of tax, who pays and who really bears them” shows why. For your payslip, you only need to know which one you’re in."
+      "Which design is fairest? People disagree, and the Economics lesson “Taxes, and who really pays them” shows why. For your payslip, you only need to know which one you’re in."
      ]
     },
     {
@@ -2579,7 +2579,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u8-l5",
-   "title": "Subscriptions, contracts and your rights as a customer",
+   "title": "Contracts and your rights as a customer",
    "minutes": 60,
    "goals": [
     "Find what your subscriptions cost in a year",
@@ -3655,7 +3655,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u8-l7",
-   "title": "Hands-on: compare two loans, and find three traps in a contract",
+   "title": "Hands-on: Loans and contract traps",
    "minutes": 65,
    "goals": [
     "Compare two loan offers by total cost",

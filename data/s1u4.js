@@ -340,7 +340,7 @@ ICA.addUnit({
   {
    "id": "s1u4-l2",
    "read": [{"book":"colsucc", "where":"Chapter 3, section 3.3 “Procrastination: The Enemy Within”", "note":"Written for college students in the United States."}],
-   "title": "Why we put things off, and how to make starting easier",
+   "title": "Why we put things off",
    "minutes": 50,
    "goals": [
     "Explain why putting off is often about a feeling",
@@ -452,7 +452,7 @@ ICA.addUnit({
     {
      "h": "Choose a moment for the step: the if-then plan",
      "body": [
-      "A small step still needs a moment. An **[[study-if-then-plan|if-then plan]]** joins the two in one sentence: **“If** this happens, **then** I’ll do that.” Some people say *when* in place of *if*. You may have met this idea in the Everyday Life lesson *Time, energy and gentle routines that don’t burn you out*. There, it helped a routine to grow.",
+      "A small step still needs a moment. An **[[study-if-then-plan|if-then plan]]** joins the two in one sentence: **“If** this happens, **then** I’ll do that.” Some people say *when* in place of *if*. You may have met this idea in the Everyday Life lesson *Time, energy and routines*. There, it helped a routine to grow.",
       "Peter Gollwitzer and Paschal Sheeran put together 94 tests of such plans. On average, people who made them were clearly more likely to reach their goals. The tests came from many parts of life, so nobody can promise you the same result. But the plan is free, and it takes one line.",
       "You can write two kinds:",
       {
@@ -1269,7 +1269,7 @@ ICA.addUnit({
   {
    "id": "s1u4-l4",
    "read": [{"book":"psych2e", "where":"Chapter 4, section 4.2 “Sleep and Why We Sleep”", "note":"See “Cognitive Function of Sleep”."}],
-   "title": "Sleep, breaks and movement: the quiet half of learning",
+   "title": "Sleep, breaks and movement",
    "minutes": 45,
    "goals": [
     "Say what sleep does for new memories",
@@ -1739,7 +1739,7 @@ ICA.addUnit({
   {
    "id": "s1u4-l5",
    "read": [{"book":"teachtog", "where":"Chapter 10, section 10.3 “Accessibility”", "note":"Written for teachers. It has the ramp idea from the lesson, and the “spoons” that describe days with little energy."}],
-   "title": "When studying is harder: shift work, caring, illness, stress and brains that work differently",
+   "title": "When studying is harder",
    "minutes": 50,
    "goals": [
     "Ask four questions that fit study to your life",
@@ -1841,7 +1841,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "For the third line, there’s a useful word from occupational therapy: **[[life-pacing|pacing]]**. It means spreading activity and rest, so that one good morning doesn’t cost you the two days after it. The Everyday Life lesson *Time, energy and gentle routines that don’t burn you out* says more about it. With some illnesses, pushing through can make things worse, so ask the people who treat you to help you set the limit.",
+      "For the third line, there’s a useful word from occupational therapy: **[[life-pacing|pacing]]**. It means spreading activity and rest, so that one good morning doesn’t cost you the two days after it. The Everyday Life lesson *Time, energy and routines* says more about it. With some illnesses, pushing through can make things worse, so ask the people who treat you to help you set the limit.",
       "If you care for somebody, notice something else. You’re learning all day long: medicines, forms, how to lift, how to calm someone. It’s real learning, even if no course gives you points for it."
      ]
     },

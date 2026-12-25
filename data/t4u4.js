@@ -435,7 +435,7 @@ ICA.addUnit({
    read:[{book:"owg", where:"Handbook, “MLA Documentation and Format”: “MLA In-Text Citations” and “MLA Works Cited”", note:"This part follows the MLA 8th edition. Write DOIs as https://doi.org/ links, as the 9th edition does."}]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"t4u4-l4", title:"Quoting, paraphrasing, summarizing and plagiarism", minutes:50,
+  {id:"t4u4-l4", title:"Quoting, paraphrasing and plagiarism", minutes:50,
    goals:["Choose between quoting, paraphrasing and summarizing","Quote accurately, with page numbers and signal phrases","Paraphrase without patchwriting","Recognize plagiarism, self-plagiarism and common knowledge","Handle AI-generated text according to the policy you’re under"],
    hook:{q:"You rewrite a paragraph from a book completely in your own words. Do you still need a citation?", options:["No: new words make it yours","Yes: the ideas and information still came from the book","Only if you kept some of the original words","Only if you’re writing for a journal"], answer:1, reveal:"**Yes.** A citation credits ideas and information, too. Changing every word is a good paraphrase, but the thinking is still the author’s. This lesson shows how to use sources in three ways, and where honest mistakes happen most often."},
    learn:[

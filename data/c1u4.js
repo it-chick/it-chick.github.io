@@ -922,7 +922,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u4-l3",
-   "title": "Wrong answers that teach: feedback inside an exercise",
+   "title": "Feedback on wrong answers",
    "minutes": 50,
    "goals": [
     "Read the thought behind a wrong answer",

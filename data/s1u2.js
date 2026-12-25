@@ -812,7 +812,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u2-l2",
-   "title": "Spread it out: why four short sessions beat one long one",
+   "title": "Spread it out",
    "minutes": 45,
    "goals": [
     "Explain why the same study time works better when it’s spread over days",
@@ -939,7 +939,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Tie the session to something that already happens: after the late bus, when the rice is cooking, before the evening prayer. The lesson *Time, energy and gentle routines that don’t burn you out*, in Everyday Life, shows how to do that. It also shows how to plan a tiny version for hard days."
+      "Tie the session to something that already happens: after the late bus, when the rice is cooking, before the evening prayer. The lesson *Time, energy and routines*, in Everyday Life, shows how to do that. It also shows how to plan a tiny version for hard days."
      ]
     },
     {
@@ -1260,7 +1260,7 @@ ICA.addUnit({
   {
    "id": "s1u2-l3",
    "read": [{"book":"teachtog", "where":"Chapter 5, section 5.1 “Six Strategies”", "note":"See “Interleaving”. The book mixes whole topics. The lesson adds a limit: mix things that you could confuse."}],
-   "title": "Mix it up: when switching between topics helps, and when it doesn’t",
+   "title": "Mix it up",
    "minutes": 45,
    "goals": [
     "Explain the difference between mixing and blocks",
@@ -2195,7 +2195,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u2-l5",
-   "title": "Pictures, stories and memory tricks: what they are good for",
+   "title": "Pictures, stories and memory tricks",
    "minutes": 50,
    "goals": [
     "Build a small memory palace and remember a list with it",
@@ -2643,7 +2643,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u2-l6",
-   "title": "Flashcards that work: one idea, a clear question, an honest answer",
+   "title": "Flashcards that work",
    "minutes": 45,
    "goals": [
     "Write a card with one idea and one clear question",
@@ -3126,7 +3126,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u2-l7",
-   "title": "Hands-on: Make ten good cards and a two-week review plan",
+   "title": "Hands-on: Make ten good cards",
    "minutes": 55,
    "goals": [
     "Choose a small topic that you really want to know",

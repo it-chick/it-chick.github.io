@@ -796,7 +796,7 @@ ICA.addUnit({
   {
    "id": "s1u5-l2",
    "read": [{"book":"teachtog", "where":"Chapter 3, section 3.3 “Becoming an Expert”", "note":"Half a page. Its percentages are the first ones, from 2014. The lesson has the corrected ones."}],
-   "title": "Small parts, clear goals: practice with a purpose",
+   "title": "Practice with clear goals",
    "minutes": 50,
    "goals": [
     "Say what makes practice different from simply doing something again",
@@ -2646,7 +2646,7 @@ ICA.addUnit({
   },
   {
    "id": "s1u5-l6",
-   "title": "Hands-on: Design four practice sessions for one small skill",
+   "title": "Hands-on: Design four practice sessions",
    "minutes": 60,
    "goals": [
     "Choose one skill that’s small enough for four short sessions",

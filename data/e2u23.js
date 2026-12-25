@@ -311,7 +311,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Why neighbors organize, and how deeply ===================== */
-  {id:"e2u23-l2", title:"Regional organizations: why neighbors organize, and how deeply", minutes:85,
+  {id:"e2u23-l2", title:"Regional organizations", minutes:85,
    hook:{q:"How many official languages does the European Union work in?", options:["2: English and French","6, the same as the UN","24","1: English"], answer:2, reveal:"**24.** EU laws are published in all of them. Anyone can write to the EU institutions in any of the 24 and get a reply in the same language. That shows how much the EU’s members have built together: shared laws must be readable by everyone they bind. Other regional organizations chose much lighter designs. This lesson explains the choices."},
    goals:[
      "Give the main reasons states form regional organizations",
@@ -734,7 +734,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 · Making the rules stick: compliance and courts ===================== */
-  {id:"e2u23-l8", title:"Making the rules stick: compliance and the courts", minutes:85,
+  {id:"e2u23-l8", title:"Compliance and the courts", minutes:85,
    hook:{q:"Louis Henkin, a leading 20th-century scholar of international law, wrote one sentence about how often states obey it. People still quote it. What did it say?", options:["Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time","International law is not really law, because nobody can enforce it","States obey international law only when a great power is watching","International law is whatever the strongest state says it is"], answer:0, reveal:"**“Almost all nations observe almost all principles of international law and almost all of their obligations almost all of the time.”** It comes from his book *How Nations Behave* (first published in 1968). It is an observation that nobody has measured, and critics point out that the rules broken can be the most important ones. But it captures something easy to miss. Violations make headlines, while everyday compliance (on mail, flights, borders, embassies, the sea) goes unnoticed. This lesson asks why states mostly follow the rules, and what courts can do when they don’t."},
    goals:[
      "Give five reasons states usually comply without a world police",
@@ -869,7 +869,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · Human rights ===================== */
-  {id:"e2u23-l4", title:"Human rights: from a declaration to treaties and courts", minutes:85,
+  {id:"e2u23-l4", title:"Human rights treaties and courts", minutes:85,
    hook:{q:"The first draft of Article 1 of the Universal Declaration of Human Rights began “All men are born free and equal”. One delegate is widely credited with getting it changed to “All human beings”. Who?", options:["Eleanor Roosevelt of the United States","Hansa Mehta of India","René Cassin of France","Charles Malik of Lebanon"], answer:1, reveal:"**Hansa Mehta**, an Indian reformer and campaigner for women’s rights, is widely credited with the change. Eleanor Roosevelt chaired the drafting committee, and Cassin and Malik were key drafters too. People from many traditions shaped the Declaration, including P. C. Chang of China. This lesson follows human rights from that declaration to today’s treaties, UN bodies and regional courts."},
    goals:[
      "Explain what human rights are, and the three duties states have",
@@ -1138,7 +1138,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Trade ===================== */
-  {id:"e2u23-l5", title:"Trade: why countries trade, and the rules they made", minutes:90,
+  {id:"e2u23-l5", title:"Why countries trade", minutes:90,
    hook:{q:"A country puts a 20% tariff on imported shoes. Who actually hands the tariff money to that country’s government?", options:["The government of the country that exported the shoes","The foreign factory that made them","The business in the importing country that brings the shoes in","Nobody: tariffs are only paperwork"], answer:2, reveal:"**The importing business** pays the tariff to its own country’s customs service. Who ends up bearing the cost is a separate question. Importers may pass it on to shoppers as higher prices, or foreign makers may cut their prices to stay competitive. Studies of the 2018–2019 US–China tariff increases found that most of the cost was passed on to buyers in the importing country. This lesson looks at why countries trade, why they sometimes protect themselves, and the rules they made."},
    goals:[
      "Explain comparative advantage with opportunity cost, and its limits",
@@ -1270,7 +1270,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Money and finance ===================== */
-  {id:"e2u23-l10", title:"Money across borders: the IMF, the World Bank and debt crises", minutes:85,
+  {id:"e2u23-l10", title:"The IMF, the World Bank and debt crises", minutes:85,
    hook:{q:"In August 1971 the United States stopped doing something that had held the world’s money system together since the 1940s. What?", options:["Exchanging US dollars held by other governments for gold, at a fixed price","Printing new dollar notes","Paying its share of the UN budget","Trading with Europe"], answer:0, reveal:"**It stopped exchanging dollars for gold.** Under the system agreed at Bretton Woods in 1944, other governments could swap dollars for gold at US$35 an ounce, and other currencies were fixed to the dollar. When the US ended the gold link, the fixed system broke down, and by 1973 the major currencies “floated”. This lesson explains how money moves between countries, and what the IMF and the World Bank do when things go wrong."},
    goals:[
      "Explain what an exchange rate is, and calculate how a falling currency changes import prices",

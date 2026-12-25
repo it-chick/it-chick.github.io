@@ -142,7 +142,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"t4u9-l2", title:"Consent, ethics review and vulnerable participants", minutes:55,
+  {id:"t4u9-l2", title:"Consent and ethics review", minutes:55,
    hook:{q:"Fatima signed a consent form on Monday. On Wednesday, halfway through her interview, she says she would like to stop. What should the researcher do?", options:["Carry on: she signed the form","Stop, thank her, and make clear there is no penalty","Stop only if she gives a good reason","Finish the current section first, then stop"], answer:1, reveal:"**Stop, with no penalty and no reason needed.** A signature records a decision at one moment; it doesn’t lock anyone in. The right to withdraw runs through the whole study. What happens to the answers she has already given depends on what the information sheet promised, which is why that has to be planned in advance. This lesson treats consent as a process, not a form."},
    goals:[
      "List the information people need before they can give informed consent. Explain information, comprehension and voluntariness",
@@ -427,7 +427,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"t4u9-l4", title:"Research integrity: honesty, credit and transparency", minutes:55,
+  {id:"t4u9-l4", title:"Research integrity", minutes:55,
    hook:{q:"A researcher tests 20 different outcomes, none of which is affected by the treatment, each at the usual p < 0.05 threshold. If the tests are independent, roughly how likely is at least one “significant” result by chance alone?", options:["5%","About 25%","About 64%","100%"], answer:2, reveal:"**About 64%.** Each test has a 5% chance of a false alarm, so the chance that all 20 avoid one is 0.95²⁰ ≈ 0.36, leaving about 0.64 for at least one. Report only that one and it looks like a discovery. No one has to invent data for research to mislead; flexible analysis and selective reporting are enough. This lesson covers outright misconduct, these gray-zone practices and the tools that prevent both."},
    goals:[
      "Define fabrication, falsification and plagiarism, and tell misconduct from honest error",

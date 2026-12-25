@@ -146,7 +146,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Small functions ===================== */
-  {id:"t2u10-l6", title:"Small functions, one job each", minutes:60,
+  {id:"t2u10-l6", title:"Functions with one job each", minutes:60,
    hook:{q:"Lucía describes one of her functions like this: “It reads the sign-up list **and** cleans the names **and** prints a report.” What does that sentence suggest?", options:["The function is well designed, because it does a lot","It is probably three functions squeezed into one","It must be very slow","It can’t be tested at all"], answer:1, reveal:"Each “and” marks a separate job. A function with one job is easier to name, to read, to test and to reuse. This lesson shows how to move repeated code into one function, how to split a program into small functions, and how to make changes like these safely, in small steps."},
    goals:[
      "Spot a function that does more than one job, and code that repeats the same idea",
@@ -813,7 +813,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Project files ===================== */
-  {id:"t2u10-l10", title:"Project files: README, .gitignore, secrets and a license", minutes:60,
+  {id:"t2u10-l10", title:"README, .gitignore, secrets and a license", minutes:60,
    hook:{q:"Kofi accidentally commits a file containing a password and pushes it to a public repository. Soon after, he deletes the file and pushes again. Is the password safe now?", options:["Yes: the file is gone","Yes, as long as nobody downloaded the repository before he deleted the file","No: the password is still in the Git history, so he must change the password itself","No, but deleting the whole repository fixes it completely"], answer:2, reveal:"Deleting a file only adds a new commit; the old commit still contains the password, and anyone can look at the history. Automated tools scan public repositories for leaked keys, and copies of the repository may already exist elsewhere. The fix is to **change the secret**. This lesson shows how to keep secrets out of a project in the first place, along with the other files that make a project easy to use and safe to share."},
    goals:[
      "Lay out a small project so that others can find their way around it",
@@ -1051,7 +1051,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Checking AI-written code ===================== */
-  {id:"t2u10-l11", title:"Checking AI-written code: read it, run it, test it", minutes:60,
+  {id:"t2u10-l11", title:"Checking AI-written code", minutes:60,
    hook:{q:"An AI tool gives Ana a function. She runs it once, with one input, and it prints a sensible answer. What does she know now?", options:["The function is correct","The function works for that one input","The function is correct, as long as the AI said so","Nothing at all, because AI code can’t be tested"], answer:1, reveal:"One good run only shows that it worked that one time. The function might still be wrong for other inputs, especially edge cases. This lesson walks through a real-looking AI answer that runs without errors and is still wrong, and shows the four checks that catch it: read it, run it, test it, and make sure you understand it."},
    goals:[
      "Follow a review loop: read, run, test and understand, before you keep any code",
@@ -1155,7 +1155,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Staying safe ===================== */
-  {id:"t2u10-l12", title:"Staying safe: invented packages and coding agents", minutes:50,
+  {id:"t2u10-l12", title:"Invented packages and coding agents", minutes:50,
    hook:{q:"An AI assistant tells Ana to run `pip install` for a package name that turns out not to exist on PyPI. What is the real risk?", options:["None: pip will just show an error","Someone could register that exact name with harmful code, so the next person who follows the same advice installs it","pip will automatically install the closest real package instead","Her computer will refuse to run Python until she reinstalls it"], answer:1, reveal:"An error is the lucky outcome. A 2025 study of code-writing AI models found that they regularly suggest package names that don’t exist, and often repeat the same invented names. Attackers can register those names on PyPI or npm and fill them with harmful code. This lesson covers that risk, and the risk of instructions hidden in files that a coding agent reads."},
    goals:[
      "Explain how an invented package name can become an attack (slopsquatting)",

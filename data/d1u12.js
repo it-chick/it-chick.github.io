@@ -40,7 +40,7 @@ ICA.addUnit({
     {h:"From pages to screens", body:[
       {lead:"Everything you have learned about hierarchy, color, type and layout still counts on a screen. But a screen is also a tool that people use."},
       "Most people now read more on screens than on paper. Many designers spend most of their time on apps and websites. This unit shows what changes when the design can be touched.",
-      {ol:["How screens differ from paper","Buttons and states","Forms","Navigation","Usability heuristics","Layout for phone and desktop","Accessibility in practice","Design systems and components","User testing: plan a small test","User testing: run it and use what you learn","Dark patterns and honest design","From design to code","Practice: redesign one app screen"]},
+      {ol:["How screens differ from paper","Buttons and states","Forms","Navigation","Usability heuristics","Layout for phone and desktop","Accessibility in practice","Design systems and components","User testing: plan a small test","User testing: run it and use what you learn","Dark patterns","From design to code","Practice: redesign one app screen"]},
       "You can do almost everything on a phone, in the Design Lab and on paper. A few optional steps use Penpot, a free design tool in the browser that needs a computer."
     ]},
     {h:"Your starting screen", body:[
@@ -1377,7 +1377,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · User testing: plan ===================== */
-  {id:"d1u12-l8", title:"User testing on a small budget", minutes:70,
+  {id:"d1u12-l8", title:"User testing on a budget", minutes:70,
    hook:{q:"You show your screen to five people and watch them try to book a table. Is that enough to learn anything useful?", options:["Yes: it usually shows many of the biggest problems, if they are the right people","No: you need at least a thousand people","No: only experts can find problems"], answer:0,
      reveal:"**Yes, often.** In 2000 Jakob Nielsen argued that small tests with about five people find most of the biggest problems, and that several small rounds beat one big one. The claim has limits, which this lesson explains. But the main message holds: watching a few real people use your design teaches more than any amount of guessing."},
    goals:[
@@ -1655,7 +1655,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 9 · Dark patterns and honest design ===================== */
   {id:"d1u12-l9",
-  read: [{book:"commprac", where:"Chapter 3, section 3.8 “Context #3: Advertising”", note:"The same question in advertising: legal, but is it honest?"}], title:"Dark patterns and honest design", minutes:70,
+  read: [{book:"commprac", where:"Chapter 3, section 3.8 “Context #3: Advertising”", note:"The same question in advertising: legal, but is it honest?"}], title:"Dark patterns", minutes:70,
    hook:{q:"Under a sign-up box, the link to say no reads: “No thanks, I don’t like saving money.” What is it trying to do?", options:["Make you feel bad for saying no","Explain the offer more clearly","Help people who use screen readers"], answer:0,
      reveal:"**Make you feel bad for saying no.** This trick is called confirmshaming. It is one of many designs that push people into choices they wouldn’t otherwise make. Earlier units showed them from the user’s side. This lesson is from the designer’s side: how visual design is used to deceive, and how to design honest choices instead."},
    goals:[

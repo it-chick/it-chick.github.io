@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · Percent of what? ===================== */
-  {id:"t3u1-l1", title:"Percent of what? Percentages and percentage points", minutes:85,
+  {id:"t3u1-l1", title:"Percent of what?", minutes:85,
    hook:{q:"At a town meeting, 8 of the 20 people volunteered to help. In a city vote, 800,000 of 2 million people voted yes. Which is the bigger percentage?", options:["The town meeting","The city vote","They are the same","You can’t compare them"], answer:2, reveal:"**They are the same: 40%.** 8 ÷ 20 = 0.4 and 800,000 ÷ 2,000,000 = 0.4. A percentage tells you only the size of the slice. So the first question about any percentage is: **40% of what?** This lesson starts there."},
    goals:[
      "Turn a count into a percentage, and move between percents and decimals",
@@ -72,7 +72,7 @@ ICA.addUnit({
         "**Excel app.** Fill down: tap C2 and choose **Copy**. Tap C3, drag the round handle down to C5, then tap **Paste**. Percent: select C2:C5, open the menu with the pencil-and-A icon, then **Home** > **Number Format** > **Percentage**.",
         "**Formula Lab practice sheet.** Tap C2. Choose **Show as** > **Percent**. Then tap **Copy down ↓** three times. Each tap copies the cell one row down."
       ]},
-      "Want more on the `$` signs? See Digital Foundations Unit 9, lesson “Copying formulas: relative and absolute references”.",
+      "Want more on the `$` signs? See Digital Foundations Unit 9, lesson “Copying formulas”.",
       {ex:"B6:  1500\nC2:  0.4\nC3:  0.3\nC4:  0.1\nC5:  0.2", label:"Expected result (as plain numbers)", mono:true},
       "Shown as percentages, C2:C5 read 40%, 30%, 10% and 20%. The four shares add up to 100%, because each amount is a share of the same whole. Keep this spreadsheet open: you use it again in Your turn 3.",
       {lab:"practice", t:"Your turn 2: shares of a budget (practice sheet)"},

@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e1u1-l1", title:"What academic English is, and the texts you will meet", minutes:50,
+  {id:"e1u1-l1", title:"What academic English is", minutes:50,
    hook:{q:"Who grows up speaking academic English as their first language?", options:["Children of university teachers","Everyone raised in an English-speaking country","Nobody: everyone has to learn it","Only people who went to private schools"], answer:2, reveal:"**Nobody.** Academic English is a style of English (a register) used for study and research: long noun phrases, careful claims, special kinds of text such as the research article. People who grew up with English have a head start with everyday words and grammar, but everyone learns the academic style through reading and practice. That is why university writing courses are taken by students with many different first languages, English included. This lesson explains what academic English is, how this elective works and which kinds of text you will read."},
    goals:[
      "Explain what English for Academic Purposes (EAP) is and how academic English differs from everyday English",
@@ -154,7 +154,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e1u1-l2", title:"Skim, scan or read closely: reading with a purpose", minutes:55,
+  {id:"e1u1-l2", title:"Skim, scan or read closely", minutes:55,
    hook:{q:"You have 20 minutes and a list of 12 articles from a library search. What should you do first?", options:["Read the first article carefully from start to finish","Skim the titles and abstracts of all twelve to decide which matter","Translate the first article into your first language","Read the reference lists to see who is cited most"], answer:1, reveal:"**Skim all twelve first.** In 20 minutes you can’t read twelve articles, and careful reading of the first one may waste your time on something you don’t need. Skimming the titles and abstracts lets you choose the two or three that matter, then read those properly. Experienced readers match **how** they read to **why** they are reading. This lesson teaches three ways of reading and how to find your way around an article."},
    goals:[
      "Choose a reading strategy (skimming, scanning or intensive reading) to match your purpose",
@@ -288,7 +288,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e1u1-l3", title:"Academic vocabulary: families, collocations and word lists", minutes:55,
+  {id:"e1u1-l3", title:"Academic vocabulary", minutes:55,
    hook:{q:"The Academic Word List has only 570 word families. In the 3.5-million-word collection of academic texts it was built from, roughly what share of all the words came from those 570 families?", options:["About 1%","About 10%","About 30%","About 60%"], answer:1, reveal:"**About 10%.** Averil Coxhead, who published the list in 2000, found that her 570 families covered 10.0% of the running words in her academic corpus, but only about 1.4% of a collection of fiction. That is roughly one word in ten: a small list with a big effect on academic reading. This lesson explains word families, word lists and collocations, and how to learn words so they stay."},
    goals:[
      "Describe the layers of vocabulary (high-frequency, academic, technical and low-frequency) and why academic vocabulary is worth learning",
@@ -570,7 +570,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e1u1-l5", title:"Notes in your own words, with dictionaries and corpora", minutes:55,
+  {id:"e1u1-l5", title:"Taking notes in your own words", minutes:55,
    hook:{q:"In the Cornell note-taking method, a page has a wide column for notes and a narrow column on the left. What goes in the narrow column?", options:["The date and the lecturer’s name","Questions and cue words, added after the lecture or reading","Exact quotations to copy into your essay","Drawings and diagrams"], answer:1, reveal:"**Questions and cue words, added afterwards.** Walter Pauk developed the method at Cornell University in the 1950s. He described it in his book *How to Study in College* (1962). He advised leaving the cue column empty while you take notes, and filling it in soon afterwards, while the material is fresh. Later you cover the notes and use the cues to test yourself. This lesson covers three note-making methods, how to keep notes in your own words, and the dictionaries and corpora that help you use words correctly."},
    goals:[
      "Explain the difference between copying notes and making notes, and why notes in your own words matter",

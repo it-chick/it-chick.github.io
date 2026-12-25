@@ -454,7 +454,7 @@ ICA.addUnit({
      "h": "Third idea: one network for the whole sentence",
      "body": [
       "Since about 2014, one neural network does the whole job. It’s trained on pairs, like the second idea, but it doesn’t store tables of words. ({{it-neural-networks}} shows how a network learns.) It takes in the full sentence and then writes the translation piece by piece. A method called *attention* lets it look back, at every step, at the parts that matter for the next word. This is **[[lang-neural-translation|neural translation]]**.",
-      "In 2016, Google reported that its new system made 60 percent fewer errors than its old one. That was the company’s own test, with simple sentences, one at a time. In 2017, a design called the *transformer* followed. It was first tried out on translation, from English into German and French. Today it’s also the design behind most chatbots (*How a language model writes, and why it makes things up*).",
+      "In 2016, Google reported that its new system made 60 percent fewer errors than its old one. That was the company’s own test, with simple sentences, one at a time. In 2017, a design called the *transformer* followed. It was first tried out on translation, from English into German and French. Today it’s also the design behind most chatbots (*How a language model writes*).",
       "One network can also serve many languages. In 2024, the journal *Nature* published a single model for 200 of them. On an automatic score, it was 44 percent better on average than earlier models. How such a score works, and what it hides, is the subject of the next lesson.",
       {
        "table": [
@@ -800,7 +800,7 @@ ICA.addUnit({
   {
    "id": "t8u3-l2",
    "read": [{"book":"mtall", "where":"Chapter 3, section 3.2 “Choosing a suitable MT engine for specialized translation purposes”", "note":"How professionals compare systems: scores by people, types of mistakes, and automatic scores such as BLEU. The later part is technical."}],
-   "title": "How good is a translation? Testing it when you don’t know the language",
+   "title": "How good is a translation?",
    "minutes": 55,
    "goals": [
     "Explain what an automatic score such as BLEU counts, and what it can’t see",
@@ -1245,7 +1245,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u3-l3",
-   "title": "How a computer hears you: speech, noise and accents",
+   "title": "How a computer hears you",
    "minutes": 55,
    "goals": [
     "Follow a spoken sentence from the air to the text",
@@ -1694,7 +1694,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u3-l4",
-   "title": "Voices made by machines: uses, and the question of permission",
+   "title": "Voices made by machines",
    "minutes": 50,
    "goals": [
     "Explain in four steps how a text becomes a spoken voice",
@@ -2172,7 +2172,7 @@ ICA.addUnit({
   {
    "id": "t8u3-l5",
    "read": [{"book":"eling", "where":"Chapter 3, section 3.1 “Modality”", "note":"Signed languages as linguists see them, and careful advice on the words “deaf” and “signed languages”."}],
-   "title": "Sign languages and technology: what Deaf communities ask for",
+   "title": "Sign languages and technology",
    "minutes": 55,
    "goals": [
     "Explain why a sign language isn’t a spoken language on the hands",

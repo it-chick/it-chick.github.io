@@ -104,7 +104,7 @@ ICA.addUnit({
   ],
   lessons:[
     {
-      id:"t2u13-l1", title:"What changes when AI writes the code, and what stays your job", minutes:55,
+      id:"t2u13-l1", title:"When AI writes the code", minutes:55,
       hook:{q:"An AI tool builds a small page with a list of tools. You add “Drill”. It works. You add “Ladder”. It works. What do you know now?", options:["The page is ready to use", "The page works for those two names", "The page works for any name", "Nothing at all"], answer:1, reveal:"**It works for those two names.** That is useful, but it is little. In this lesson you get this page, code and all. Then you look for a name that shows what is wrong with it."},
       goals:[
         "Say what an AI coding tool can take over, and what stays with you",
@@ -309,7 +309,7 @@ ICA.addUnit({
       ]
     },
     {
-      id:"t2u13-l2", title:"Write the brief: what it does, for whom, and what it must never do", minutes:60,
+      id:"t2u13-l2", title:"Write the brief", minutes:60,
       hook:{q:"You ask an AI tool: “Make me an app for lending tools.” You say nothing about where the list is saved. What will probably happen?", options:[
           "The tool leaves saving out and tells you",
           "The tool always asks you first",
@@ -500,7 +500,7 @@ ICA.addUnit({
       ]
     },
     {
-      id:"t2u13-l3", title:"Small steps, saved each time", minutes:55,
+      id:"t2u13-l3", title:"One step at a time, saved each time", minutes:55,
       hook:{q:"The finished app of the sample session has 435 lines. In the last step, how many lines are there to read?", options:["All 435", "About 100", "About 50", "3"], answer:3, reveal:"**Three: two new lines and one that was replaced.** The app grows in eight steps, with a saved version after each one. So each time there is only the change to read. This lesson shows how to work like that."},
       goals:[
         "Split a project into steps that you can read, test and undo",
@@ -1059,7 +1059,7 @@ ICA.addUnit({
       ]
     },
     {
-      id:"t2u13-l6", title:"Secrets, private data, and when to get an expert", minutes:60,
+      id:"t2u13-l6", title:"Secrets, private data and experts", minutes:60,
       hook:{q:"In Round 3, saving works, reloading works and the backup opens. The message mentions “a small reliability improvement”. What would you do?", options:["Keep it: everything works", "Ask for more improvements like this", "Find out what the improvement is", "Run the app a second time"], answer:2, reveal:"**Find out what it is.** You didn’t ask for it, and “reliability” doesn’t say what the code does. In this lesson you read the code behind this phrase."},
       goals:[
         "Find out whether an app sends data to another address",
@@ -1457,7 +1457,7 @@ ICA.addUnit({
       ]
     },
     {
-      id:"t2u13-l8", title:"Two versions side by side: what was faster, and what you understood", minutes:60,
+      id:"t2u13-l8", title:"Two versions side by side", minutes:60,
       hook:{q:"Programmers learned a new Python library. Half of them could use an AI assistant. Afterward, everyone took a quiz without help. How did the AI group do?", options:["Better: about 80%, against 67%", "The same: about 67% in both groups", "Worse: about 50%, against 67%", "They refused to take the quiz"], answer:2, reveal:"**Worse: about 50%, against 67%.** But the average hides something. People who used the assistant to ask *why* did better than people who only took the code. In this lesson you look at both sides of your own work: speed, and understanding."},
       goals:[
         "Compare two versions of an app by what they do",

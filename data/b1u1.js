@@ -426,7 +426,7 @@ ICA.addUnit({
         "The timing is wrong: a birth, an illness, an exam."
        ]
       },
-      "Migration researchers count this as a real choice. They have a name for people who could move and choose to stay. The lesson “Wanting and being able: aspirations and capabilities” explains it.",
+      "Migration researchers count this as a real choice. They have a name for people who could move and choose to stay. The lesson “Aspirations and capabilities” explains it.",
       {
        "key": "“I’m staying, because…” is as complete a sentence as “I’m going, because…”."
       }
@@ -833,7 +833,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u1-l2",
-   "title": "Looking past the postcard: daily life, prices, health care and rights",
+   "title": "Daily life, prices, health care and rights",
    "minutes": 60,
    "goals": [
     "Ask about an ordinary week, not about a holiday",
@@ -1029,7 +1029,7 @@ ICA.addUnit({
         "May I **say and write** what I think, also online?"
        ]
       },
-      "The labor ministry’s website often answers the first four. Look for a page for foreign workers. The lesson “Migrant workers: rights on paper and in practice” explains the treaties behind them.",
+      "The labor ministry’s website often answers the first four. Look for a page for foreign workers. The lesson “Migrant workers’ rights” explains the treaties behind them.",
       "One rule can matter more than ten nice photos. If you lose your permission together with your job, it’s harder to say no to a bad boss."
      ]
     },
@@ -1405,7 +1405,7 @@ ICA.addUnit({
    "id": "b1u1-l3",
    "read": [{"book":"robeyns", "where":"Chapter 2, section 2.6 “A3: Conversion factors”", "note":"A short piece of philosophy, C1 level. The bike example shows why the same thing gives two people different freedom."}],
    "quiet": true,
-   "title": "The same country isn’t the same for everyone: race, gender, disability, belief and who you love",
+   "title": "How a country treats different people",
    "minutes": 55,
    "goals": [
     "Look at a right twice: on paper and in practice",
@@ -1526,7 +1526,7 @@ ICA.addUnit({
       {
        "h": "3. Is my family a family there?"
       },
-      "A marriage, an adoption or a partnership can count in one country and not in the next. The lesson “Going alone, going together, and the people you leave” looks at that.",
+      "A marriage, an adoption or a partnership can count in one country and not in the next. The lesson “Going alone, going together” looks at that.",
       "Rules change. Check them again on the official page before you act."
      ]
     },
@@ -1896,7 +1896,7 @@ ICA.addUnit({
   {
    "id": "b1u1-l4",
    "read": [{"book":"imis", "where":"Chapter 8, section 8.3 “Research Topics”", "note":"A research overview, C1 level. Start with “Transnational Families” and “Staying in Touch”."}],
-   "title": "Going alone, going together, and the people you leave",
+   "title": "Going alone, going together",
    "minutes": 60,
    "goals": [
     "Compare four ways to move, without ranking them",
@@ -2090,7 +2090,7 @@ ICA.addUnit({
        ]
       },
       "Ask *them* what they need. A father may not want money. He may want you to laugh about the football with him.",
-      "Missing somebody who’s alive and well is a real loss. “Grief, loss and big changes” in Everyday Life has kind words for it. For sending money, see “Banks, cards, digital wallets, and talking about money with other people”, and for care, “Caring for a child, an aging parent or a partner”."
+      "Missing somebody who’s alive and well is a real loss. “Grief, loss and big changes” in Everyday Life has kind words for it. For sending money, see “Banks, cards and digital wallets”, and for care, “Caring for a child, parent or partner”."
      ]
     },
     {

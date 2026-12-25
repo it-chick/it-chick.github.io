@@ -2450,7 +2450,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u15-l5",
-   "title": "Plan a small craft or mending project and time for care, then reflect",
+   "title": "Plan a craft project and time for care",
    "minutes": 70,
    "hook": {
     "q": "Behind the blue door, they’ll patch a pair of trousers in four short sessions after supper, on Tuesdays only. The first is on Tuesday the 2nd. When should the patch be finished?",

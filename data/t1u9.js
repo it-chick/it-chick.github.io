@@ -481,7 +481,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         }
       ]
     },
-    {id:"t1u9-l7", title:"Copying formulas: relative and absolute references", minutes:105,
+    {id:"t1u9-l7", title:"Copying formulas", minutes:105,
       hook:{
         q:"D2 holds `=B2*C2`. You copy D2 into D3, the cell below. What formula does D3 hold?",
         options:["`=B2*C2`, an exact copy", "`=B3*C3`", "`=C3*D3`", "An error, because D3 is a different cell"],

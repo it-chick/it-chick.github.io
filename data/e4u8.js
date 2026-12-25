@@ -162,7 +162,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u8-l2", title:"Public diplomacy: talking with the world’s publics", minutes:60,
+  {id:"e4u8-l2", title:"Public diplomacy", minutes:60,
    hook:{q:"The modern meaning of “public diplomacy” dates from 1965. Who first applied the term to a government’s information and cultural work abroad?", options:["Joseph Nye, the inventor of soft power","Edmund Gullion, a retired US diplomat","The founders of the BBC World Service","The United Nations Educational, Scientific and Cultural Organization"], answer:1, reveal:"**Edmund Gullion**, a retired American diplomat, in 1965, according to the historian Nicholas Cull. The term gave practitioners a respectable name for work that had often been called propaganda. Soft power came 25 years later. This lesson uses Cull’s map of public diplomacy, the “new public diplomacy” debate, and real cases of broadcasting and exchange."},
    goals:[
      "Explain what public diplomacy is and how it differs from traditional diplomacy and from propaganda",
@@ -609,7 +609,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u8-l5", title:"Does soft power work? Evaluation, comparison and the policy brief", minutes:65,
+  {id:"e4u8-l5", title:"Does soft power work?", minutes:65,
    hook:{q:"A 2021 study used Gallup World Poll interviews held just before and just after 86 visits by leaders of nine countries to 38 host countries. On average, how did host publics’ approval of the visiting leader change?", options:["No measurable change","It rose by about 2 percentage points","It rose by about 20 percentage points","It fell, because visits draw protests"], answer:1, reveal:"**It rose by about 2.3 percentage points**, according to Goldsmith, Horiuchi and Matush (*American Political Science Review*, 2021). In their study, the effect lasted up to about three weeks and was larger when the media covered the visit. A small effect, but a real one, measured carefully. This lesson asks what counts as evidence that soft power works, compares country cases, and shows how to turn analysis into a policy brief."},
    goals:[
      "Explain why soft power is hard to evaluate: outputs, outcomes and impact, and the attribution problem",

@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u7-l1", title:"Media systems compared: models, freedom and ownership", minutes:60,
+  {id:"e4u7-l1", title:"Media systems compared", minutes:60,
    hook:{q:"Reporters Without Borders (RSF) published its 2026 World Press Freedom Index on April 30, 2026. What share of the 180 countries and territories did it place in its two worst categories, “difficult” or “very serious”?", options:["About one in seven","About a third","Just over half","Nearly nine in ten"], answer:2, reveal:"**Just over half (52.2%).** RSF said it was the first time more than half had fallen into those two categories, against 13.7% in 2002. It also said the average score was the lowest in the Index’s 25-year history. Numbers like these shape headlines and diplomacy. So this lesson asks how such indices are built and what they can’t see. It also asks how scholars compare whole media systems instead of ranking them."},
    goals:[
      "Explain what a media system is and why scholars compare them",
@@ -280,7 +280,7 @@ ICA.addUnit({
     {book:"eir", where:"Chapter 2 “Diplomacy” (Stephen McGlinchey)", note:"Background reading: how diplomacy works in public, which helps you see where media pressure enters foreign policy."}
    ]},
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u7-l3", title:"Platforms, protest and the networked public sphere", minutes:60,
+  {id:"e4u7-l3", title:"Platforms and protest", minutes:60,
    hook:{q:"In a large 2020 experiment, researchers worked with consenting Facebook and Instagram users in the United States. They switched some people from the usual algorithm-ranked feed to a simple chronological feed for three months. What happened to their political polarization?", options:["It fell sharply","It rose sharply","No significant change was detected","People quit the platforms entirely"], answer:2, reveal:"**No significant change was detected**, although people spent less time on the platforms and saw different content (Guess and colleagues, *Science*, 2023). The finding doesn’t prove algorithms are harmless: it covers one country, one election and a few months. It shows why claims about platforms need evidence, which is this lesson’s theme, from the public sphere to protest and regulation."},
    goals:[
      "Explain Habermas’s public sphere, its critics, and the idea of a networked public sphere",
@@ -408,7 +408,7 @@ ICA.addUnit({
     {book:"dnr", where:"Executive summary (the findings on social and video networks, news creators and AI chatbots)", note:"Current survey evidence on how people reach news through platforms in 48 markets."}
    ]},
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u7-l4", title:"Information disorder, influence operations and AI", minutes:60,
+  {id:"e4u7-l4", title:"Disinformation, influence operations and AI", minutes:60,
    hook:{q:"In August 2023 Meta removed 7,704 Facebook accounts from a China-based network known as “Spamouflage”, calling it the largest known cross-platform covert influence operation in the world. How much real engagement did Meta find it got?", options:["Millions of genuine shares","Enough to change a national election","Very little: it struggled to reach beyond its own fake accounts","None, because it was stopped before posting"], answer:2, reveal:"**Very little.** Meta reported that the network also posted on more than 50 other platforms and forums. But Meta found that it often failed to reach real audiences; much of its engagement came from its own fake accounts. Size isn’t impact. This lesson asks how researchers tell the two apart, and what fact-checking, prebunking, media literacy and AI rules can do."},
    goals:[
      "Use Wardle and Derakhshan’s framework to analyze information disorder beyond the basics",

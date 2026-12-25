@@ -855,7 +855,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · The production possibilities frontier ===================== */
-  {id:"e2u13-l8", title:"The production possibilities frontier: a society’s menu", minutes:85,
+  {id:"e2u13-l8", title:"The production possibilities frontier", minutes:85,
    hook:{q:"A country’s farms and factories are all working at full capacity. It decides to make more machines. What must happen, at least in the short run?", options:["It must make less of something else","Nothing else needs to change","Prices must fall","It must stop trading"], answer:0, reveal:"**It must make less of something else.** When all workers, land and machines are already in use, the only way to make more of one thing is to move some of them away from another. A simple graph called the production possibilities frontier shows this trade-off for a whole society. This lesson shows how to read it."},
    goals:[
      "Explain what a production possibilities frontier (PPF) shows, and read one from a table or graph",
@@ -974,7 +974,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Models, assumptions, positive and normative ===================== */
-  {id:"e2u13-l9", title:"How economists think: models, assumptions, facts and values", minutes:80,
+  {id:"e2u13-l9", title:"How economists think", minutes:80,
    hook:{q:"A city’s subway map leaves out almost every street, building and tree, and it doesn’t even show distances correctly. Is it a bad map?", options:["Yes, a good map shows everything","No, leaving things out makes it useful for its purpose","Yes, because the distances are wrong","Only if you get lost"], answer:1, reveal:"**No.** A subway map is useful because it leaves things out. It keeps only what travelers need: lines, stations and where to change. Economic models work the same way. They simplify, so that one question can be seen clearly. This lesson explains how models work, what assumptions do, and how to tell statements of fact from statements of value."},
    goals:[
      "Explain what an economic model is and why it simplifies",
@@ -1094,7 +1094,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Evidence: causes and natural experiments ===================== */
-  {id:"e2u13-l10", title:"Testing ideas with evidence: causes, experiments and natural experiments", minutes:85,
+  {id:"e2u13-l10", title:"Testing ideas with evidence", minutes:85,
    hook:{q:"In a group of seaside towns, months with high ice-cream sales also have more drownings. What is the most likely explanation?", options:["Eating ice cream causes drowning","Drownings make people buy ice cream","Hot weather leads to both more ice cream and more swimming","It must be a coincidence, so it means nothing"], answer:2, reveal:"**Hot weather leads to both.** In hot months people buy more ice cream and also swim more, so more people drown. The two numbers move together, but neither causes the other. A third factor causes both. This lesson shows how economists tell a link between two things from a cause, and how they test causes with experiments and “natural experiments”."},
    goals:[
      "Explain why a correlation between two things does not prove that one causes the other",
@@ -1208,7 +1208,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Economic systems ===================== */
-  {id:"e2u13-l11", title:"Economic systems: who decides what, how and for whom?", minutes:80,
+  {id:"e2u13-l11", title:"Economic systems", minutes:80,
    hook:{q:"Which of these countries has a pure free-market economy, with no government role in the economy at all?", options:["The United States","Singapore","Switzerland","None of them: every real economy mixes markets and government"], answer:3, reveal:"**None of them.** Every real economy today is mixed. Even the most market-based countries have governments that print money, enforce contracts, collect taxes, run schools and set rules for safety. And countries with strong governments still use markets and prices. This lesson compares the main ways societies organize their economies, and why almost all of them end up as a mix."},
    goals:[
      "Describe traditional, command and market economies, with the strengths and weaknesses each one is said to have",
@@ -1323,7 +1323,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · A short history of economic ideas ===================== */
-  {id:"e2u13-l12", title:"A short history of economic ideas, and what comes next", minutes:90,
+  {id:"e2u13-l12", title:"A short history of economic ideas", minutes:90,
    hook:{q:"Which economist wrote that we get our dinner thanks to the butcher’s and the baker’s “regard to their own interest”, not their kindness?", options:["Adam Smith","Karl Marx","John Maynard Keynes","Elinor Ostrom"], answer:0, reveal:"**Adam Smith**, in *The Wealth of Nations* (1776). It is one of the most quoted lines in economics. But Smith also wrote a whole book about sympathy and moral feeling, and he argued for public education. Thinkers are often remembered by one idea. This lesson introduces eight economists fairly, with what they argued, the problems of their time, and what their critics say."},
    goals:[
      "Describe the main ideas of eight thinkers, from Adam Smith in 1776 to Elinor Ostrom in 1990",

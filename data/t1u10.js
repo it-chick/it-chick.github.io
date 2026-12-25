@@ -34,7 +34,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "t1u10-l1",
-   "title": "Plan the talk: audience, purpose and one message",
+   "title": "Plan the talk",
    "minutes": 80,
    "hook": {
     "q": "Many weak presentations go wrong at one particular moment. When?",
@@ -3092,7 +3092,7 @@ ICA.addUnit({
   },
   {
    "id": "t1u10-l11",
-   "title": "In the room: screens, presenter view and questions",
+   "title": "Screens, presenter view and questions",
    "minutes": 105,
    "hook": {
     "q": "You connect your laptop to a projector. Both screens show exactly the same picture, so you can’t see your notes. Which setting gives you your notes on the laptop and only the slide on the projector?",

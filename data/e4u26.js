@@ -293,7 +293,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u26-l3", title:"The Pacific islands: regionalism, climate and great powers", minutes:65,
+  {id:"e4u26-l3", title:"The Pacific islands", minutes:65,
    hook:{q:"In 2026 one Pacific Islands Forum member officially changed its name to the form used in its own language. Which one?", options:["Tuvalu","Nauru","Kiribati","Vanuatu"], answer:1, reveal:"**Nauru, now the Republic of Naoero** (said “Now-ero”). Its parliament unanimously approved a constitutional amendment, certified in May 2026, and the government announced the change in July; the UN now lists the country as Naoero. President David Adeang said the change would more faithfully honor the nation’s heritage, language and identity. Names, maps and who draws them are at the heart of Pacific politics. This lesson looks at the region through Pacific eyes. It covers regionalism, climate diplomacy and the great powers’ competition. It ends with the unfinished business of self-determination."},
    goals:[
      "Explain Hau‘ofa’s “sea of islands” and why scale and size are contested in the Pacific",

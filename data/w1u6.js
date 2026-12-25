@@ -685,7 +685,7 @@ ICA.addUnit({
     sources:[{t:"MLA Style Center: Citing generative AI (updated and revised, August 13, 2025)", url:"https://style.mla.org/citing-generative-ai-updated-revised/"}]
   },
   {
-    id:"w1u6-l6", title:"Honest use, and your final revision", minutes:55,
+    id:"w1u6-l6", title:"Using AI fairly, and your final revision", minutes:55,
     goals:["Follow the rules on AI use, and ask when you aren’t sure","Write a short disclosure note that says what a tool did","Cite AI-made content in MLA style, and read an APA reference","Revise the starting request again and compare the two versions"],
     hook:{q:"Priya’s evening course allows AI tools “if students say how they used them.” She used one to suggest a title for her report. What should she do?", options:["Add a short note saying the tool suggested the title","Nothing, because a title is too small to mention","Remove the title and write a new one herself"], answer:0,
       reveal:"**Add a short note.** The rule says to say how she used the tool, and the title is part of her work. One sentence is enough: what the tool did, and what she did. Rules differ between courses, workplaces and publishers, so the first step is always to read them."},

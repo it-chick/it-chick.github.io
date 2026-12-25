@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u10-l1", title:"How international law is made: treaties, custom and beyond", minutes:60,
+  {id:"e4u10-l1", title:"How international law is made", minutes:60,
    hook:{q:"In 1969 the International Court of Justice asked whether West Germany was bound by the “equidistance” rule for dividing the North Sea seabed. It had signed, but not ratified, the 1958 treaty containing the rule. What did the Court decide?", options:["It was bound by the treaty, because it had signed it","It was bound anyway, because the rule had become customary law","It was not bound: the treaty did not apply to it, and the rule had not become custom","It was bound, because the rule was jus cogens"], answer:2, reveal:"**It was not bound.** In the *North Sea Continental Shelf* cases the Court held that signing alone did not bind West Germany. It also held that state practice was not “extensive and virtually uniform” enough, nor backed by a sense of legal obligation, to make equidistance a rule of custom. Those few pages are still the classic statement of how custom is made. This lesson goes deeper than the primer’s list of sources, to show how lawyers actually prove a rule."},
    goals:[
      "Explain the relationship between the sources in Article 38 and why there is (almost) no hierarchy among them",
@@ -159,7 +159,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u10-l2", title:"Why states comply: rival theories and the evidence", minutes:60,
+  {id:"e4u10-l2", title:"Why states follow the law", minutes:60,
    hook:{q:"In 2014 the ICJ ruled that Japan’s whaling program in the Antarctic, JARPA II, was not “for purposes of scientific research”. What did Japan do?", options:["Ignored the judgment and kept hunting under JARPA II","Stopped JARPA II, later designed a new research program, and in 2019 left the International Whaling Commission and ended Antarctic whaling","Asked the Security Council to overturn the judgment","Withdrew from the UN"], answer:1, reveal:"**Japan stopped JARPA II** and announced it would abide by the judgment. It then designed a new program meant to meet the Court’s criteria. Later it withdrew from the International Whaling Convention (effective June 30, 2019), ending whaling in the Antarctic and resuming commercial whaling in its own waters. Was that compliance? With the judgment, yes; with the anti-whaling hopes of the applicants, Australia and New Zealand (which intervened), not really. This lesson is about such puzzles: what compliance means, and why states comply at all."},
    goals:[
      "Distinguish compliance, implementation and effectiveness",
@@ -301,7 +301,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u10-l3", title:"The use of force: the rule, the exceptions and the hard cases", minutes:65,
+  {id:"e4u10-l3", title:"The use of force", minutes:65,
    hook:{q:"The test lawyers still use for self-defense against an attack that has not yet happened comes from an incident in 1837. What was it?", options:["A Japanese warship firing on a British trading post","British forces crossing into the United States to destroy a steamboat, the Caroline, used by rebels from Canada","A French invasion of Algeria","A Russian blockade of a Black Sea port"], answer:1, reveal:"**The Caroline.** British forces crossed the Niagara River into US territory, set the steamboat on fire and sent it over the falls. They did so because it was supplying rebels in Upper Canada. In 1841 the US Secretary of State, Daniel Webster, wrote that such action needed “a necessity of self-defence, instant, overwhelming, leaving no choice of means, and no moment for deliberation.” Britain accepted the standard while arguing it had met it. Nearly two centuries later, governments and courts still argue in those words. This lesson works through the Charter rules on force and the cases that strain them."},
    goals:[
      "State the Charter’s prohibition of force and its two clear exceptions precisely",

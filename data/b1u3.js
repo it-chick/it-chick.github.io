@@ -332,7 +332,7 @@ ICA.addUnit({
  ],
  "lessons": [
   {
-   "title": "Where the jobs are, and who may hire from abroad",
+   "title": "Where the jobs are, and who can hire you",
    "minutes": 55,
    "goals": [
     "Name five places to look for work in another country",
@@ -848,7 +848,7 @@ ICA.addUnit({
    "id": "b1u3-l1"
   },
   {
-   "title": "Will my training count? Recognition and regulated professions",
+   "title": "Will my training count?",
    "minutes": 55,
    "goals": [
     "Explain the difference between a regulated and a non-regulated profession",
@@ -1866,7 +1866,7 @@ ICA.addUnit({
    ]
   },
   {
-   "title": "Fair recruitment: why workers shouldn’t pay for the job",
+   "title": "Why workers shouldn’t pay for the job",
    "minutes": 60,
    "goals": [
     "Explain who should pay for recruitment, and why",
@@ -1897,7 +1897,7 @@ ICA.addUnit({
        "alt": "Two drawings. Fair: the employer pays the agency’s fee and pays the worker a full wage; the agency gives the worker a job match. Unfair: the worker pays a fee or deposit to the agency and starts with debt on day one, which makes it harder to say no or leave.",
        "cap": "Follow the money. In fair recruitment, no arrow of money leaves the worker."
       },
-      "This is more than politeness. A worker who starts with a debt can’t easily leave a bad job. The migration lesson “Migrant workers: rights on paper and in practice” shows how many months of pay such a debt can take."
+      "This is more than politeness. A worker who starts with a debt can’t easily leave a bad job. The migration lesson “Migrant workers’ rights” shows how many months of pay such a debt can take."
      ]
     },
     {
@@ -2347,7 +2347,7 @@ ICA.addUnit({
    "id": "b1u3-l4"
   },
   {
-   "title": "Reading an offer from another country: pay, housing, hours and what the money buys there",
+   "title": "Reading a job offer from another country",
    "minutes": 60,
    "goals": [
     "Find ten important lines in a job offer from abroad",
@@ -2421,7 +2421,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "The lesson “Subscriptions, contracts and your rights as a customer” has seven questions for any contract. They work here too. An empty line isn’t always a trap, so ask about it in tomorrow’s email."
+      "The lesson “Contracts and your rights as a customer” has seven questions for any contract. They work here too. An empty line isn’t always a trap, so ask about it in tomorrow’s email."
      ]
     },
     {
@@ -2898,7 +2898,7 @@ ICA.addUnit({
    ]
   },
   {
-   "title": "Hands-on: Check three job offers, and find the dangerous one",
+   "title": "Hands-on: Check three job offers",
    "minutes": 50,
    "goals": [
     "Put a job offer through a ten-point check",

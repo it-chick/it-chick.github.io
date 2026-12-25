@@ -22,7 +22,7 @@ ICA.addUnit({
   lessons:[
   /* ===================== LESSON 1 · How kanji work: three scripts and four ways to build a kanji ===================== */
   {id:"e3u4-l1",
-   title:"How kanji work: three scripts and four ways to build a kanji",
+   title:"How kanji work",
    minutes:50,
    hook:{q:"How many kanji are on Japan’s official list of kanji for everyday use, the [常用漢字表]{じょうようかんじひょう}?",
     options:["About 80", "About 500", "2,136", "About 50,000"],
@@ -494,7 +494,7 @@ ICA.addUnit({
    read:[{book:"taekim", where:"Grammar Guide › The Writing System › “Kanji” (section “Learning Kanji”)"}]},
   /* ===================== LESSON 3 · On and kun readings, okurigana and special readings ===================== */
   {id:"e3u4-l2",
-   title:"On and kun readings, okurigana and special readings",
+   title:"On and kun readings",
    minutes:60,
    hook:{q:"The same kanji is read いち in [一月]{いちがつ} (January) but ひと in [一]{ひと}つ (one thing). Why?",
     options:[
@@ -1433,7 +1433,7 @@ ICA.addUnit({
    ]},
   /* ===================== LESSON 7 · Kanji for positions, directions and places in town ===================== */
   {id:"e3u4-l9",
-   title:"Kanji for positions, directions and places in town",
+   title:"Kanji for directions and places",
    minutes:55,
    hook:{q:"You arrive at a big station and your friend’s message says 「[北口]{きたぐち}で[会]{あ}いましょう」. Where do you meet?",
     options:["At the north exit", "At the big entrance", "At the north platform", "At the ticket machines"],
@@ -1645,7 +1645,7 @@ ICA.addUnit({
    ]},
   /* ===================== LESSON 8 · Kanji for nature, weather and the days of the week ===================== */
   {id:"e3u4-l10",
-   title:"Kanji for nature, weather and the days of the week",
+   title:"Kanji for nature and weekdays",
    minutes:50,
    hook:{q:"Japanese names the days of the week after the sun, the moon and five elements. Which day is [金曜日]{きんようび}, the metal (gold) day?",
     options:["Friday", "Monday", "Wednesday", "Saturday"],
@@ -2394,7 +2394,7 @@ ICA.addUnit({
    ]},
   /* ===================== LESSON 11 · Reading short N5 texts: signs, messages, notices and emails ===================== */
   {id:"e3u4-l5",
-   title:"Reading short N5 texts: signs, messages, notices and emails",
+   title:"Reading short N5 texts",
    minutes:65,
    hook:{q:"At 3 p.m. you find 「[準備中]{じゅんびちゅう}」 on a restaurant door, and you can see staff inside. Can you go in and eat?",
     options:["Yes: it means “open”", "No: it means the restaurant is not open yet", "Yes, but only for take-out", "No: it means the restaurant has closed for good"],

@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u5-l1", title:"What “culture” means, and why IR turned to it", minutes:60,
+  {id:"e4u5-l1", title:"What “culture” means in IR", minutes:60,
    hook:{q:"In 1952 two American anthropologists, Alfred Kroeber and Clyde Kluckhohn, collected definitions of “culture” from the scholarly literature and sorted them into types. Roughly how many did they collect?", options:["About a dozen","Just under fifty","164","More than a thousand"], answer:2, reveal:"**164.** Their book *Culture: A Critical Review of Concepts and Definitions* (1952) listed definitions ranging from “learned behavior” to “a statistical fiction”. The number is a warning: when two people in a seminar say “culture”, they may mean different things. This lesson sorts out the main meanings. It shows why many scholars now treat culture as practice rather than essence, and explains how culture came back into IR."},
    goals:[
      "Distinguish Raymond Williams’s three modern senses of “culture” and recognize each one in use",
@@ -271,7 +271,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u5-l3", title:"Cultural globalization: one culture, many, or mixtures?", minutes:65,
+  {id:"e4u5-l3", title:"Cultural globalization", minutes:65,
    hook:{q:"Where is the term “Korean Wave” (Hallyu) usually said to have first appeared?", options:["A South Korean government campaign of 2008","A Beijing newspaper in November 1999, describing Chinese audiences’ zeal for Korean dramas and songs","A Japanese TV network’s 2004 advertising slogan","An American music magazine’s review of “Gangnam Style” in 2012"], answer:1, reveal:"**Chinese media, 1999.** The first known use usually cited is in the *Beijing Youth Daily* of November 19, 1999, alongside other phrases such as “Korean heat”. The name for one of the biggest cultural flows of our time seems to have been coined at the receiving end. That small fact challenges the oldest story about cultural globalization, that culture flows one way, from the West to the rest. This lesson compares that story with its rivals."},
    goals:[
      "Compare three accounts of cultural globalization: lasting difference, convergence and hybridization",

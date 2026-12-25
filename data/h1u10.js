@@ -36,7 +36,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u10-l1",
-   "title": "A small, mighty sewing kit",
+   "title": "Your sewing kit",
    "minutes": 50,
    "goals": [
     "Put together a small kit from things that are easy to find",
@@ -582,7 +582,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u10-l2",
-   "title": "Four hand stitches: running stitch, backstitch, slip stitch and blanket stitch",
+   "title": "Four hand stitches",
    "minutes": 65,
    "goals": [
     "Sew an even running stitch",
@@ -1160,7 +1160,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u10-l3",
-   "title": "Everyday rescues: a button, a hem and a split seam",
+   "title": "Fixing buttons, hems and split seams",
    "minutes": 60,
    "goals": [
     "Sew on a button with enough room under it",
@@ -1684,7 +1684,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u10-l4",
-   "title": "Patching, darning and the joy of visible mending, from sashiko to European darning",
+   "title": "Patching, darning and visible mending",
    "minutes": 65,
    "goals": [
     "Put a patch behind a hole, and hold it with rows of running stitch",
@@ -2227,7 +2227,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u10-l5",
-   "title": "Optional: Meeting a sewing machine: parts, threading and a simple pattern",
+   "title": "Optional: Meeting a sewing machine",
    "minutes": 55,
    "goals": [
     "Name the main parts of a sewing machine, and say what they do",
@@ -2759,7 +2759,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u10-l6",
-   "title": "Hands-on: Mend one garment, or plan a pincushion, apron or tote bag",
+   "title": "Hands-on: Mend one garment",
    "minutes": 60,
    "goals": [
     "Look at a garment, and write a short repair plan",

@@ -340,7 +340,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Requests and replies ===================== */
-  {id:"w1u7-l3", title:"Requests that get answers, and replies that help", minutes:60,
+  {id:"w1u7-l3", title:"Requests that get answers", minutes:60,
    hook:{q:"Which request is most likely to get a quick, useful answer?", options:["Any thoughts on the schedule for next month’s shifts at the store?","Can you take the 9 a.m. shift on May 3? Please tell me by Wednesday.","Can you look at the new schedule when you have time and let me know?"], answer:1,
      reveal:"**“Can you take the 9 a.m. shift on May 3? Please tell me by Wednesday.”** The reader knows exactly what you need, can answer yes or no, and knows when. The other two are easy to put off: the first doesn’t say what kind of thoughts are needed, and the third doesn’t say what to report or by when. This lesson shows how to write requests like the second one, and how to reply well when you are the one being asked."},
    goals:["Write a request that says what, who, by when and why","Make a request easy to answer, including easy to say no to","Ask several questions in one email so none gets lost","Reply by answering first, in the order the questions were asked, and send a short holding reply when you need time"],
@@ -488,7 +488,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · Hard messages ===================== */
-  {id:"w1u7-l4", title:"Hard messages: saying no, apologizing and complaining", minutes:70,
+  {id:"w1u7-l4", title:"Saying no, apologizing and complaining", minutes:70,
    hook:{q:"Chen runs a small print shop. He must tell a customer that her order of wedding invitations will be a week late. What does the customer most need from his email?", options:["A long explanation of what went wrong with the supplier","The new date, and what Chen will do to help","Many apologies, so she can see that he feels bad"], answer:1,
      reveal:"**The new date, and what Chen will do to help.** A short explanation and a real apology matter too, but the customer has to plan. Bad news is easier to take when the reader learns early what happens next. Hard messages have more feeling in them than everyday ones, but the same rule applies: say the important thing clearly, then help the reader."},
    goals:["Choose a direct or an indirect order for bad news","Say no in writing clearly and politely","Write an apology that names the mistake, takes responsibility and offers a fix","Write a complaint that states the facts and asks for a specific fix"],

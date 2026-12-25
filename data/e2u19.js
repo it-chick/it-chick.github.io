@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · Free and fair elections ===================== */
-  {id:"e2u19-l1", title:"What elections do, and what makes them free and fair", minutes:70,
+  {id:"e2u19-l1", title:"What makes elections free and fair", minutes:70,
    hook:{q:"Country X holds an election every five years. Several parties are on the ballot. The ruling party has won every election for thirty years, each time with about 90% of the vote. Is Country X a democracy?", options:["Yes: it holds regular elections with several parties","No: one party winning so often proves the elections are fake","We can’t tell yet: it depends on how the elections are run","Yes: 90% shows the people support their government"], answer:2, reveal:"**We can’t tell yet.** Regular elections and several parties are not enough. We need to know whether opposition parties can campaign freely, whether the media can report, whether the vote is secret and whether the votes are counted correctly. A party can also win often because voters really like it. This lesson gives you a checklist for judging an election."},
    goals:[
      "Name four jobs that elections do in a political system",
@@ -239,7 +239,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 5, Section 5.2 “What Limits Voter Participation in the United States?”", note:"Read it after this lesson. It traces voting rights in one country, from property rules to the Voting Rights Act."}]
   },
   /* ===================== LESSON 3 · Electoral systems ===================== */
-  {id:"e2u19-l3", title:"Electoral systems: majority, proportional and mixed", minutes:80,
+  {id:"e2u19-l3", title:"Electoral systems", minutes:80,
    hook:{q:"Party A wins 42% of the votes in a national election. What is the largest share of seats in parliament it could win, without breaking any rules?", options:["42% of the seats, no more","About 50% of the seats","About 70% of the seats, or even more","It depends only on how many people voted"], answer:2, reveal:"**About 70% or more.** Under first past the post, a party can come first by a small margin in many districts. Then it wins most of them, even with well under half the votes. In this lesson’s practice election, 42% of the votes gives 70% of the seats. The rules that turn votes into seats are called the electoral system, and they matter as much as the votes."},
    goals:[
      "Define an electoral system and name its three main families",
@@ -357,7 +357,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 8, Section 8.6 “How Do People Participate in Elections?”", note:"Read the part on electoral districts, plurality and proportional representation after this lesson. Its examples are mostly from the United States."}]
   },
   /* ===================== LESSON 4 · Votes into seats ===================== */
-  {id:"e2u19-l4", title:"Turning votes into seats: D’Hondt, district size and Duverger’s law", minutes:85,
+  {id:"e2u19-l4", title:"Turning votes into seats", minutes:85,
    hook:{q:"A district elects 6 members by proportional representation. Party D wins 10% of the votes. How many seats does it win?", options:["Exactly 0.6 of a seat","1 seat, because 10% of 6 rounds up","It could easily be 0 seats","At least 2 seats, because small parties get a bonus"], answer:2, reveal:"**It could easily be 0.** Seats can’t be split, so every proportional system needs a formula for rounding. With the D’Hondt formula and the votes in this lesson, Party D wins nothing, and the largest party wins half the seats with 42% of the votes. This lesson shows how seats are counted, and how the size of districts and legal thresholds change the result."},
    goals:[
      "Calculate seats step by step with the D’Hondt method",
@@ -465,7 +465,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 8, Section 8.6 “How Do People Participate in Elections?”", note:"Read the part on plurality, proportional representation and Duverger’s Law after this lesson."}]
   },
   /* ===================== LESSON 5 · Boundaries ===================== */
-  {id:"e2u19-l5", title:"Drawing the lines: boundaries and gerrymandering", minutes:70,
+  {id:"e2u19-l5", title:"Boundaries and gerrymandering", minutes:70,
    hook:{q:"A region has 50 voters: 30 support Blue and 20 support Orange. It is split into 5 districts of 10 voters, and each district elects one member. What is the largest number of districts Orange could win?", options:["0","2","3","5"], answer:2, reveal:"**3 of the 5.** Put 20 Blue voters into two all-Blue districts. Spread the other 10 Blue voters thinly across three districts, where Orange has 7, 7 and 6 voters. Orange then wins 3 seats with 40% of the votes. Drawn another way, Blue could win all 5. This lesson explains how boundary drawing changes results, and what countries do about it."},
    goals:[
      "Explain why district boundaries matter in single-member and small-district systems",
@@ -905,7 +905,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 8, Sections 8.1 “What Is an Interest Group?” and 8.2 “What Are the Pros and Cons of Interest Groups?”", note:"Read them after this lesson. Chapter 6, Section 6.4 “Collective Action Problems: The Problem of Incentives” adds more on Olson."}]
   },
   /* ===================== LESSON 9 · Participation and movements ===================== */
-  {id:"e2u19-l9", title:"Beyond voting: participation, protest and social movements", minutes:75,
+  {id:"e2u19-l9", title:"Protest and social movements", minutes:75,
    hook:{q:"Researchers Erica Chenoweth and Maria Stephan studied major campaigns from 1900 to 2006 that tried to remove a government or win independence. How did nonviolent campaigns compare with violent ones?", options:["Violent campaigns succeeded far more often","They succeeded about equally often","Nonviolent campaigns succeeded more than twice as often","Neither kind ever succeeded"], answer:2, reveal:"**Nonviolent campaigns were more than twice as likely to succeed**, according to their book *Why Civil Resistance Works* (2011). Researchers still debate why, and Chenoweth later reported that success became less common in the 2010s. This lesson looks at the many ways people take part in politics beyond voting, including social movements, and at what research says about their effects."},
    goals:[
      "Define political participation and civic engagement, and classify forms of participation",
@@ -1016,7 +1016,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 5, Section 5.3 “How Do Individuals Participate Other Than Voting?”", note:"Read it after this lesson. Chapter 6, Section 6.5 “Resolving Collective Action Problems” adds how groups overcome free riding."}]
   },
   /* ===================== LESSON 10 · Polls ===================== */
-  {id:"e2u19-l10", title:"Public opinion and polls: how they work and why they miss", minutes:85,
+  {id:"e2u19-l10", title:"Public opinion and polls", minutes:85,
    hook:{q:"In 1936, a US magazine predicted a presidential election from more than two million mailed-back ballots. A new pollster, George Gallup, used a much smaller sample. Who predicted the winner correctly?", options:["The magazine: two million replies can’t be wrong","Gallup, with the smaller sample","Both","Neither"], answer:1, reveal:"**Gallup.** The magazine, the *Literary Digest*, predicted the wrong winner. Its huge sample came mostly from lists of car owners, telephone users and its own readers, and only some of them replied. Gallup’s smaller sample was chosen to resemble the voting population. The lesson: **who** is in a sample matters more than **how many**. This lesson explains how polls work, how to read them and why they sometimes miss."},
    goals:[
      "Define public opinion and describe where opinions come from",
@@ -1135,7 +1135,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 5, Sections 5.4 “What Is Public Opinion and Where Does It Come From?” and 5.5 “How Do We Measure Public Opinion?”", note:"Read them after this lesson. Section 5.6 “Why Is Public Opinion Important?” adds why governments pay attention to it."}]
   },
   /* ===================== LESSON 11 · Communication and framing ===================== */
-  {id:"e2u19-l11", title:"Political communication: media, agenda-setting and framing", minutes:75,
+  {id:"e2u19-l11", title:"Media, agenda-setting and framing", minutes:75,
    hook:{q:"In a 1997 experiment, two groups read news about the same planned rally by an extremist group. One story framed it as a free speech issue; the other as a public safety issue. What happened?", options:["Both groups reacted the same way, because the facts were the same","The free speech group was more willing to let the rally go ahead","The public safety group was more willing to let the rally go ahead","Nobody changed their mind about anything"], answer:1, reveal:"**The free speech group was more tolerant of the rally.** Thomas Nelson, Rosalee Clawson and Zoe Oxley found that the same event, described with a different emphasis, changed how people judged it. This is **framing**. This lesson explains how political messages reach people, and how media shape what we think about and how we think about it."},
    goals:[
      "Define political communication and describe the two-step flow of communication",

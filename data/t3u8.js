@@ -36,7 +36,7 @@ ICA.addUnit({
   lessons:[
     {
       id:"t3u8-l1",
-      title:"The tidyverse: keep the rows and columns you need",
+      title:"The tidyverse",
       minutes:110,
       hook:{
         q:"On her laptop, Ana reads `survey.csv` and types `filter(survey, age >= 30)`. R replies: `object 'age' not found`, even though the file has an `age` column. What’s the most likely cause?",
@@ -1076,7 +1076,7 @@ ICA.addUnit({
     },
     {
       id:"t3u8-l3",
-      title:"Groups and counts: group_by(), summarize() and count()",
+      title:"group_by(), summarize() and count()",
       minutes:85,
       hook:{
         q:"You want the mean score for each answer in our practice survey (Yes, No and Unsure). How many rows will the result have?",
@@ -2222,7 +2222,7 @@ ICA.addUnit({
     },
     {
       id:"t3u8-l5",
-      title:"Polished charts: labels, colors, themes and saving",
+      title:"Polished charts",
       minutes:85,
       hook:{
         q:"Two groups on a chart are shown in two colors. Which pair of colors is the riskiest choice?",

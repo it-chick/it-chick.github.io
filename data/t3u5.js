@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · Seeing a distribution ===================== */
-  {id:"t3u5-l1", title:"Seeing a distribution: dot plots and frequency tables", minutes:95,
+  {id:"t3u5-l1", title:"Dot plots and frequency tables", minutes:95,
    hook:{q:"Suppose fifteen patients waited at a walk-in clinic. Their mean wait was 13 minutes. How many of them do you think waited longer than 13 minutes?", options:["About half (7 or 8)","Only 5","All of them","You can’t tell without seeing the values"], answer:3, reveal:"**You can’t tell from the mean alone.** In this lesson’s data, only 5 of the 15 waited longer than 13 minutes, and one person waited 41 minutes. The mean is one number; it hides how the values are spread out. This lesson shows you how to see every value at once: dot plots, frequency tables and histograms."},
    goals:[
      "Say what a distribution is, and draw and read a dot plot",

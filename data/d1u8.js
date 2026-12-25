@@ -275,7 +275,7 @@ ICA.addUnit({
    sources:[{t:"Apple Support: Adjust focus and exposure on iPhone (Camera)", url:"https://support.apple.com/guide/iphone/welcome/ios"}]
   },
   /* ===================== LESSON 4 · Cropping and editing honestly ===================== */
-  {id:"d1u8-l4", title:"Cropping and editing honestly", minutes:75, 
+  {id:"d1u8-l4", title:"Cropping and editing", minutes:75, 
    hook:{q:"A news photographer removes a plastic bag lying on the ground from a photo of a protest, “to make it cleaner”. Would a major news agency accept it?", options:["No: removing anything from a news photo is against their rules", "Yes: a bag doesn’t change the story", "Yes, if the photographer tells the editor"], answer:0, reveal:"**No.** Agencies such as AP and Reuters allow cropping and small changes to brightness and color, but nothing may be added to or removed from a news photo. Even a small removal breaks trust: readers can’t know what else was changed. In this lesson you crop and edit your own photos, and you learn where improving a photo turns into changing what it shows."}, 
    goals:["Crop a photo to focus it, straighten it and fit a layout", "Make basic edits to light and color, in a phone editor or ibisPaint X", "Explain how news agencies separate acceptable editing from manipulation", "Decide which edits are fair for news, ads and personal photos"], 
    learn:[

@@ -297,7 +297,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u27-l3", title:"Latin America and the Caribbean: development, democracy and the pink tide", minutes:60,
+  {id:"e4u27-l3", title:"Latin America and the Caribbean", minutes:60,
    hook:{q:"Who is usually credited with first putting the words “Latin America” into print?", options:["A Chilean writer, in a speech in Paris","A Spanish king, in a royal decree","A US president, in a message to Congress","A Portuguese explorer, in a ship’s log"], answer:0, reveal:"**A Chilean writer in Paris.** Francisco Bilbao used “América latina” in a speech in 1856. The Colombian José María Torres Caicedo used it in a poem the next year. Both wanted the region’s republics to unite against intervention, especially from the United States. The name later also served French ambitions. This lesson follows the region’s own debates: dependency, dictatorship and democracy, populism and the pink tide. It ends with the region’s place between the United States, Europe and Asia."},
    goals:[
      "Link Latin America’s development debates (structuralism, the debt crisis, reform and the commodity boom) to Units 16 and 15",
@@ -423,7 +423,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u27-l4", title:"The Middle East and North Africa: states, oil, uprisings and peace", minutes:65,
+  {id:"e4u27-l4", title:"The Middle East and North Africa", minutes:65,
    hook:{q:"About a fifth of the world’s oil consumption passed through the Strait of Hormuz in 2024. Roughly what share of the crude oil and condensate moving through the strait went to Asian markets?", options:["About a quarter","About half","About two-thirds","About 84 percent"], answer:3, reveal:"**About 84 percent**, according to the US Energy Information Administration; China, India, Japan and South Korea alone took 69 percent. The Gulf’s security is therefore an Asian question as much as a Western one. The disruption of shipping through the strait during the 2026 war involving Iran showed this. This lesson starts with how the region’s states were made. It then covers oil, the Arab uprisings, the Gulf states’ rise, the Israeli–Palestinian conflict and normalization, and Asia’s stake in all of them."},
    goals:[
      "Explain how the post-Ottoman state system was formed and evaluate the “artificial borders” argument",
@@ -547,7 +547,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e4u27-l5", title:"Putting it together: the map of international studies, and how to keep learning", minutes:55,
+  {id:"e4u27-l5", title:"The map of international studies", minutes:55,
    hook:{q:"The UN had 51 founding members in 1945 and has 193 today. From which region did the largest number of the new members come?", options:["Africa","Asia and the Pacific","Europe","Latin America and the Caribbean"], answer:0, reveal:"**Africa.** Only four African states (Egypt, Ethiopia, Liberia and South Africa) were among the founders; today all 54 African states are members. Decolonization (Unit 1) remade the international system and changed who has a seat in global institutions (Units 9–13). It also shaped the development debates (Units 15–18) and the regional studies (Units 23–30) of this track. This final lesson draws those threads together and points to free ways to keep learning."},
    goals:[
      "Describe how the track’s foundations and its four clusters fit together as a field",

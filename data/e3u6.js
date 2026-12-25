@@ -413,7 +413,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l7",
-      title:"Using “can”: particles, ～ことができる and spoken short forms",
+      title:"～ことができる and short “can” forms",
       minutes:55,
       hook:{
         q:"A sign in a museum says: 「[館内]{かんない}では[写真]{しゃしん}をとることができません。」 What does it tell visitors?",
@@ -746,7 +746,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l2",
-      title:"The volitional form: let’s, shall I? and I’ll",
+      title:"The volitional form: “let’s” and “I’ll”",
       minutes:55,
       hook:{
         q:"In a comic, a character alone in his room yawns and says 「よし、[寝]{ね}よう。」 Who is he talking to?",
@@ -1101,7 +1101,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l8",
-      title:"Talking about plans: ～ようとおもう, つもり and よてい",
+      title:"～ようとおもう, つもり and よてい",
       minutes:55,
       hook:{
         q:"Yến says: 「[来年]{らいねん}、[日本語]{にほんご}の[試験]{しけん}を[受]{う}けるつもりです。」 How sure is she about this plan?",
@@ -2377,7 +2377,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l4",
-      title:"Giving and receiving: あげる, くれる and もらう",
+      title:"あげる, くれる and もらう",
       minutes:55,
       hook:{
         q:"Cheska’s friend gave her a book. Cheska tells you: 「[友達]{ともだち}が[本]{ほん}を___。」 Which verb fills the gap?",
@@ -2669,7 +2669,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l11",
-      title:"Favors and polite giving: ～てあげる, ～てくれる and ～てもらう",
+      title:"～てあげる, ～てくれる and ～てもらう",
       minutes:60,
       hook:{
         q:"Toby writes in his diary: 「ふみこさんが[駅]{えき}まで[送]{おく}ってくれました。」 What does くれました add?",
@@ -3039,7 +3039,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l5",
-      title:"Must and don’t have to: ～なければならない and ～なくてもいい",
+      title:"～なければならない and ～なくてもいい",
       minutes:60,
       hook:{
         q:"Your teacher says: 「[明日]{あした}は[学校]{がっこう}に[来]{こ}なくてもいいですよ。」 What does she mean?",
@@ -3403,7 +3403,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l12",
-      title:"Finished, oops, and ready: ～てしまう and ～ておく",
+      title:"～てしまう and ～ておく",
       minutes:55,
       hook:{
         q:"A friend messages you: 「ケーキ、[全部]{ぜんぶ}[食]{た}べちゃった……。」 How does she feel?",
@@ -3703,7 +3703,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l6",
-      title:"Maybe and probably: ～かもしれない and ～でしょう",
+      title:"～かもしれない and ～でしょう",
       minutes:50,
       hook:{
         q:"A weather forecast says: 「[明日]{あした}は[雨]{あめ}でしょう。」 What does it mean?",
@@ -4009,7 +4009,7 @@ ICA.addUnit({
     },
     {
       id:"e3u6-l13",
-      title:"Try it, and you’d better: ～てみる and ～たほうがいい",
+      title:"～てみる and ～たほうがいい",
       minutes:55,
       hook:{
         q:"Megumi is a nurse. Her son Sōta has a cold, and she tells him: 「[今日]{きょう}は[早]{はや}く[寝]{ね}たほうがいいよ。」 What is she saying?",

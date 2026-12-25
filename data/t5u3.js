@@ -1782,7 +1782,7 @@ ICA.addUnit({
     },
     {
       id:"t5u3-l6",
-      title:"When a small mistake is a big problem: health, law and money",
+      title:"Mistakes in health, law and money",
       minutes:60,
       goals:[
         "Recognize a high-stakes question by three signs",

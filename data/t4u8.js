@@ -387,7 +387,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"t4u8-l4", title:"Who answers: samples, nonresponse and the margin of error", minutes:60,
+  {id:"t4u8-l4", title:"Samples and the margin of error", minutes:60,
    hook:{q:"In 1936 the US magazine *The Literary Digest* mailed about 10 million ballots and got 2.4 million back. The replies said Alf Landon would beat President Franklin Roosevelt. What happened?", options:["Landon won narrowly","Landon won easily","Roosevelt won in a landslide","The result was a near tie"], answer:2, reveal:"**Roosevelt won in a landslide.** A huge number of replies didn’t help, because of *who* replied. The names came mostly from telephone directories and car registrations, which in 1936 leaned toward wealthier people, and Landon supporters were more likely to send the ballot back. Those are coverage error and nonresponse bias, the two big ideas of this lesson, along with the margin of error."},
    goals:[
      "Trace the path from population to sampling frame to sample to respondents, and name the error at each step",
@@ -510,7 +510,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"t4u8-l5", title:"Summarizing results honestly", minutes:60,
+  {id:"t4u8-l5", title:"Summarizing results", minutes:60,
    hook:{q:"Nine volunteers report how many hours they helped last month: 2, 3, 3, 4, 5, 5, 5, 6 and 30. What is the mean (the usual “average”)?", options:["4.5 hours","5 hours","7 hours","30 hours"], answer:2, reveal:"**7 hours** (63 ÷ 9). Yet eight of the nine volunteers gave 6 hours or fewer: one very committed person pulls the mean up. The **median**, the middle value, is 5 hours, which describes the typical volunteer much better. Choosing the right summary, and the right denominator for percentages, keeps survey results from misleading people. That’s this lesson."},
    goals:[
      "Organize responses into a tidy table and build a frequency table",

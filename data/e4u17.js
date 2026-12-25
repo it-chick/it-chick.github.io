@@ -19,7 +19,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u17-l1", title:"Ideas: commons, sustainability, the Anthropocene and justice", minutes:60,
+  {id:"e4u17-l1", title:"Sustainability, the Anthropocene and justice", minutes:60,
    hook:{q:"Elinor Ostrom’s *Governing the Commons* (1990) showed that communities can manage shared resources for centuries. Alongside a Swiss Alpine village, which country’s mountain villages did she use as a leading example of long-lasting common land?", options:["Japan","Norway","Peru","Kenya"], answer:0, reveal:"**Japan.** Drawing on Margaret McKean’s research, Ostrom described the villages of Hirano, Nagaike and Yamanoka. Their households shared forests and meadows (*iriai* land) under detailed village rules for generations. Like Törbel in Switzerland, they showed that a commons need not end in tragedy. This lesson starts there, then turns to sustainable development, the Anthropocene, planetary boundaries and environmental justice."},
    goals:[
      "Classify resources by rivalry and excludability. Separate open access from common property",
@@ -159,7 +159,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u17-l2", title:"The climate regime: from Rio to Paris, and the IPCC", minutes:60,
+  {id:"e4u17-l2", title:"From Rio to Paris, and the IPCC", minutes:60,
    hook:{q:"The World Meteorological Organization published a consolidated analysis. In it, which was the first calendar year in which the global average temperature was more than 1.5 °C above the 1850–1900 average?", options:["2016","2020","2024","No year has yet passed 1.5 °C"], answer:2, reveal:"**2024**, at about 1.55 °C (± 0.13 °C), the warmest year on record. But the Paris Agreement’s 1.5 °C goal refers to long-term warming averaged over about two decades. So one hot year does not by itself mean the goal is missed. This lesson explains how the climate regime was built, why its design changed, and how the IPCC turns science into texts governments approve."},
    goals:[
      "Explain the UNFCCC’s objective, principles and annexes, and why the annex “firewall” mattered",
@@ -446,7 +446,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u17-l4", title:"Beyond climate: ozone, biodiversity, oceans and plastics", minutes:60,
+  {id:"e4u17-l4", title:"Ozone, biodiversity, oceans and plastics", minutes:60,
    hook:{q:"The Montreal Protocol was built to protect the ozone layer. Its Kigali Amendment (2016) phases down HFCs, chemicals that do not harm ozone but are powerful greenhouse gases. How much warming by 2100 does the Protocol’s scientific panel estimate Kigali will avoid?", options:["None: it is only an ozone measure","About 0.3–0.5 °C","About 2 °C","About 0.01 °C"], answer:1, reveal:"**About 0.3–0.5 °C**, according to the Montreal Protocol’s Scientific Assessment Panel (2022 assessment, reported by WMO in January 2023). An ozone treaty has become one of the most effective climate measures. This lesson asks why the ozone regime worked so well, and compares it with the regimes for biodiversity, the oceans and plastics."},
    goals:[
      "Explain why the ozone regime succeeded. Use epistemic communities and an interest-based model",

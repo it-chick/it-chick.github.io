@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · Who adapts to whom? ===================== */
-  {id:"e4u22-l1", title:"Who adapts to whom? Assimilation and two-way integration", minutes:60,
+  {id:"e4u22-l1", title:"Assimilation and two-way integration", minutes:60,
    hook:{q:"In 2004 the European Union agreed on principles for the integration of immigrants. The first one calls integration a “two-way process”. Who does that mean must adapt?", options:["Only the newcomers","Both the newcomers and the society","Only the government","Only employers"], answer:1, reveal:"**Both sides.** The principle speaks of “mutual accommodation by all immigrants and residents”. Newcomers adapt, and so do schools, offices, employers and neighbors. That is a big change from the older idea that only newcomers should change. This lesson compares the two ideas and gives you a tool for seeing integration in different areas of life."},
    goals:[
      "Explain what integration and belonging mean, and why “who adapts to whom?” is the main question",
@@ -133,7 +133,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Multiculturalism, interculturalism and civic integration ===================== */
-  {id:"e4u22-l6", title:"Multiculturalism, interculturalism and civic integration", minutes:55,
+  {id:"e4u22-l6", title:"Multiculturalism and interculturalism", minutes:55,
    hook:{q:"Which country was the first in the world to adopt multiculturalism as an official government policy, in 1971?", options:["Canada","Australia","The United Kingdom","Brazil"], answer:0, reveal:"**Canada**, in 1971. Australia followed with its own multicultural policies later in the 1970s. In 1988 Canada turned its policy into law with the Canadian Multiculturalism Act. Other countries chose different paths: some stress contact between groups, some require newcomers to pass tests, and many mix approaches. This lesson compares these models and the debates about each."},
    goals:[
      "Describe four more models of how a society takes in newcomers, with one example of each",
@@ -258,7 +258,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Measuring integration ===================== */
-  {id:"e4u22-l7", title:"Measuring integration, and places that don’t expect settlement", minutes:50,
+  {id:"e4u22-l7", title:"Measuring integration", minutes:50,
    hook:{q:"MIPEX, the Migrant Integration Policy Index, gives countries scores for their integration laws. Which of these can it tell you?", options:["What rights the laws give newcomers","Whether migrants feel at home","Why migrants earn less than others","Whether officials apply the laws fairly"], answer:0, reveal:"**What the laws say.** A policy index scores the rules on paper. It can’t tell you how people feel, why gaps exist, or how the rules are used. Those need other kinds of evidence. This lesson shows three kinds of measures and how to read a simple gap. It also asks why the classic models fit poorly where most migrants are not expected to stay."},
    goals:[
      "Tell measures of integration policies, outcomes and feelings apart, and say what each can’t show",
@@ -513,7 +513,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · The second generation ===================== */
-  {id:"e4u22-l8", title:"The second generation and segmented assimilation", minutes:55,
+  {id:"e4u22-l8", title:"The second generation", minutes:55,
    hook:{q:"A European study compared young adults of Turkish background in cities in several countries. Were their school and job results similar everywhere?", options:["Yes, about the same in every country","No, they differed a lot between countries","They were the same as everyone else’s everywhere","The study found no data"], answer:1, reveal:"**They differed a lot.** Young people with similar family backgrounds did much better in some countries than in others. The researchers linked the differences to how each country’s institutions work, such as schools. This lesson follows the children of migrants, a theory of their different paths, and what changes those paths."},
    goals:[
      "Define the first, 1.5, second and third generations, and explain why the labels need care",
@@ -768,7 +768,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · Critiques and superdiversity ===================== */
-  {id:"e4u22-l9", title:"Is transnationalism new? Critiques, and superdiversity", minutes:55,
+  {id:"e4u22-l9", title:"Transnationalism and superdiversity", minutes:55,
    hook:{q:"Around 1900, before phones and the internet, did immigrants in New York keep close ties with home?", options:["Yes: many sent money home, traveled back and followed politics at home","No: almost all of them cut every tie","Only rich immigrants wrote letters home","Nobody has studied this"], answer:0, reveal:"**Yes.** The sociologist Nancy Foner compared immigrants in New York around 1900 with immigrants today. Many back then sent money, traveled back and followed homeland politics. What changed is how fast and cheap it became. This lesson looks at the main critiques of transnationalism, and at superdiversity, a newer way of describing diverse places."},
    goals:[
      "Explain why some researchers limit “transnational” to regular, lasting activities",
@@ -1263,7 +1263,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Stories about migration ===================== */
-  {id:"e4u22-l5", title:"Stories about migration: opinion, framing and xenophobia", minutes:60,
+  {id:"e4u22-l5", title:"Stories about migration", minutes:60,
    hook:{q:"Economists surveyed thousands of people in six rich countries and asked: “What share of the people living in your country are immigrants?” What did they find?", options:["People greatly overestimated the share","People guessed almost exactly right","People greatly underestimated the share","Most people refused to answer"], answer:0, reveal:"**People guessed far too high** in all six: France, Germany, Italy, Sweden, the United Kingdom and the United States. The study, by Alberto Alesina, Armando Miano and Stefanie Stantcheva, came out in 2023. Our pictures of migration come more from stories than from statistics. This lesson looks at what shapes attitudes, and how stories work."},
    goals:[
      "Sum up what research says about why people feel as they do about migration, including wrong guesses and contact",
@@ -1386,7 +1386,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · The evidence ===================== */
-  {id:"e4u22-l12", title:"What the evidence says: wages, public money and crime", minutes:55,
+  {id:"e4u22-l12", title:"Migration, wages, public money and crime", minutes:55,
    hook:{q:"In 1980, during the Mariel boatlift, Cuban migrants arrived in Miami within a few months. About how many?", options:["About 1,250","About 12,500","About 125,000","About 1.25 million"], answer:2, reveal:"**About 125,000.** Economists have studied what happened to Miami’s wages afterward for more than thirty years, and they still disagree about the answer. This lesson shows how researchers measure effects like this, and what major reviews find about wages, public money and crime."},
    goals:[
      "Describe four research designs used to measure the effects of migration",
@@ -1515,7 +1515,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 13 · Researching migration ethically ===================== */
-  {id:"e4u22-l13", title:"Researching migration ethically, and the end of the primers", minutes:50,
+  {id:"e4u22-l13", title:"Researching migration ethically", minutes:50,
    hook:{q:"A student plans an interview study with migrant workers. Which piece of information would be riskiest to record?", options:["Their favorite food","Each person’s full name written next to their legal status","How many years they have lived in the city","Which languages they speak"], answer:1, reveal:"**A name next to legal status.** If that list leaked, it could lead to arrest, lost work or danger to relatives back home. Migration research can do real good, but it needs extra care. This lesson shows what that care looks like in practice, and ends the Social Science Primers."},
    goals:[
      "Explain why research with migrants needs extra care with risk, consent and data",

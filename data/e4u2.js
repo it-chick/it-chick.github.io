@@ -15,7 +15,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · Realism’s foundations ===================== */
-  {id:"e4u2-l1", title:"Realism’s foundations: Carr, Morgenthau and Waltz", minutes:85,
+  {id:"e4u2-l1", title:"Realism’s foundations", minutes:85,
    hook:{q:"E. H. Carr’s *The Twenty Years’ Crisis* (1939) attacked “utopian” hopes for peace through law and the League of Nations. What did he also say about pure realism?", options:["It is the only scientific way to study politics","It is sterile: sound thought needs hopes and facts","It proves morality has no place in foreign policy","It shows great-power war can never be prevented"], answer:1, reveal:"**It is sterile.** For Carr, realism corrects wishful thinking, but alone it gives people nothing to work toward. Founding texts are often more two-sided than their reputations. This lesson reads three founders of realism closely: Carr, Morgenthau and Waltz."},
    goals:[
      "Explain what realists share and what they argue about",
@@ -152,7 +152,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Offensive and defensive realism ===================== */
-  {id:"e4u2-l6", title:"How much power is enough? Offensive and defensive realism", minutes:90,
+  {id:"e4u2-l6", title:"Offensive and defensive realism", minutes:90,
    hook:{q:"John Mearsheimer argues that no state can become the dominant power of the whole world. What reason does he give?", options:["International law forbids it","Nuclear weapons make all states equal","Oceans make moving armies very hard","Rich countries always lose interest in power"], answer:2, reveal:"**Oceans.** Mearsheimer calls it the “stopping power of water”: it is very hard to send land armies across the sea, so a great power can at best dominate its own region. This lesson follows the argument between offensive and defensive realists, and the trap they both study: the security dilemma."},
    goals:[
      "Explain how Mearsheimer gets from five assumptions to power maximization",
@@ -259,7 +259,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Alliances, rising powers and realism’s critics ===================== */
-  {id:"e4u2-l7", title:"Alliances, rising powers and realism’s critics", minutes:90,
+  {id:"e4u2-l7", title:"Alliances and rising powers", minutes:90,
    hook:{q:"Graham Allison studied 16 cases over 500 years in which a rising power challenged a ruling one. In how many did he find war?", options:["All 16","12","8","2"], answer:1, reveal:"**12 of 16.** Allison called the danger “Thucydides’s Trap”, after the ancient Greek historian. Critics debate which cases belong on the list. This lesson looks at how states choose allies, why some respond slowly to threats, what happens when power shifts, and what critics say about realism."},
    goals:[
      "Use Walt’s four sources of threat to explain an alliance choice",
@@ -592,7 +592,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 · Constructivism in depth ===================== */
-  {id:"e4u2-l3", title:"Constructivism in depth: Wendt and the logics of action", minutes:85,
+  {id:"e4u2-l3", title:"Constructivism in depth", minutes:85,
    hook:{q:"Alexander Wendt’s famous 1992 article has a title that finishes the sentence “Anarchy is what … make of it”. Which word completes it?", options:["great powers","states","scholars","markets"], answer:1, reveal:"**States.** “Anarchy Is What States Make of It” argued that anarchy alone doesn’t decide how states treat each other. What states come to expect of each other does. The title became the best-known slogan of constructivism. This lesson goes beyond the slogan: how constructivism entered the field, what Wendt argued step by step, and how to test it against rival theories."},
    goals:[
      "Retell the “great debates” story behind constructivism, with the reasons historians question it",
@@ -704,7 +704,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · Norms and securitization ===================== */
-  {id:"e4u2-l9", title:"Norms and securitization: how ideas change what states do", minutes:90,
+  {id:"e4u2-l9", title:"Norms and securitization", minutes:90,
    hook:{q:"In 1997 well over a hundred states signed a treaty in Ottawa banning anti-personnel landmines. What happened to the campaign of non-governmental groups behind it?", options:["The UN closed it down the next year","It shared that year’s Nobel Peace Prize","It became a new UN agency for demining","It was banned from the signing ceremony"], answer:1, reveal:"**It shared the 1997 Nobel Peace Prize**, with its coordinator, Jody Williams. Campaigners without armies had changed what states saw as acceptable. Norms can also weaken: five European states left the treaty in 2025–26. This lesson follows how norms spread and fade, and how an issue becomes “security”."},
    goals:[
      "Trace a norm through Finnemore and Sikkink’s life cycle, with the mechanism at each stage",
@@ -939,7 +939,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Theory and power ===================== */
-  {id:"e4u2-l4", title:"Theory and power: Marxism, Critical Theory and post-structuralism", minutes:90,
+  {id:"e4u2-l4", title:"Marxism, Critical Theory and post-structuralism", minutes:90,
    hook:{q:"Robert Cox wrote: “Theory is always for someone and for some purpose.” Before he became a full-time professor in the 1970s, where had he worked for about twenty-five years?", options:["At a large investment bank on Wall Street","At the International Labour Organization","In a national foreign intelligence service","As a war reporter for a major newspaper"], answer:1, reveal:"**At the International Labour Organization**, a UN agency in Geneva, from 1947 until the early 1970s. He saw from the inside whose interests shape an international organization. This lesson covers three approaches that ask how power shapes the world and how we know it: historical materialism, Critical Theory and post-structuralism."},
    goals:[
      "Say what makes an approach “critical”, in both senses of the word",
@@ -1061,7 +1061,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Gender, race, empire and the planet ===================== */
-  {id:"e4u2-l11", title:"Gender, race, empire and the planet: feminist, postcolonial and green IR", minutes:90,
+  {id:"e4u2-l11", title:"Feminist, postcolonial and green IR", minutes:90,
    hook:{q:"In 1989 Cynthia Enloe published a book asking “Where are the women?” in international politics. Its title names three places where she looked. What were they?", options:["Banks, borders and boardrooms","Bananas, beaches and bases","Parliaments, palaces and ports","Farms, factories and families"], answer:1, reveal:"**Bananas, Beaches and Bases.** Enloe looked at women working on banana plantations, in tourism and around military bases. She argued that world politics depends on such work, though most textbooks ignored it. Her motto became “the personal is international”. This lesson covers three approaches that ask who is left out of the usual story: feminist, postcolonial and green IR."},
    goals:[
      "Tell apart liberal, standpoint and post-structural feminist questions",
@@ -1294,7 +1294,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · Theory at work ===================== */
-  {id:"e4u2-l12", title:"Theory at work: one crisis, many lenses, and a theoretical framework", minutes:90,
+  {id:"e4u2-l12", title:"One crisis, many lenses", minutes:90,
    hook:{q:"During the Asian financial crisis, one country proposed an “Asian Monetary Fund” in September 1997 to help the region. The idea was shelved. Which country proposed it?", options:["China","Japan","South Korea","Indonesia"], answer:1, reveal:"**Japan.** The United States and the IMF opposed the plan, and China gave it no clear support, so it was shelved. Each theory in this unit reads that moment differently: as power politics, as institution-building, as a clash of ideas, or as a question of whose interests the rules served. This lesson runs one crisis through every lens, then shows how to turn theories into a framework for your own research."},
    goals:[
      "Read a timeline of the 1997–98 Asian financial crisis and work with its dates",

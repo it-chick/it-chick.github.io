@@ -458,7 +458,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e6u2-l5", title:"English today: media, the internet and other languages", minutes:55,
+  {id:"e6u2-l5", title:"English today", minutes:55,
    hook:{q:"Which of these English words came from Japanese?", options:["tsunami","mansion","salary","weekend"], answer:0, reveal:"**Tsunami** (津波). It came into English from Japanese, along with *karaoke* and *emoji*. *Mansion, salary* and *weekend* are English words. Words move in both directions: English has also given Japanese words such as マンション (*manshon*, an apartment building). Language contact is never one-way."},
    goals:[
      "Describe how US influence, global media and the internet have spread English since 1945",

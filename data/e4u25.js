@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u25-l1", title:"Studying Southeast Asia: a region by construction", minutes:60,
+  {id:"e4u25-l1", title:"Studying Southeast Asia", minutes:60,
    hook:{q:"The name “Southeast Asia” became common in English largely because of…", options:["Ancient Chinese maps of the “Southern Ocean”","An Allied military command set up in 1943","The founding of ASEAN in 1967","The Bandung Conference of 1955"], answer:1, reveal:"**An Allied military command.** Earlier writers had used the phrase now and then. But it spread when the Allies created South East Asia Command in 1943, under Admiral Lord Louis Mountbatten, to fight Japan. Its borders did not even match today’s region. A region named by outsiders for a war is a good place to start asking what “Southeast Asia” really is. That is this lesson’s question."},
    goals:[
      "Describe the region’s diversity and its colonial and wartime pasts without treating any country as typical",
@@ -309,7 +309,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u25-l3", title:"Political economy: growth, value chains and labor", minutes:65,
+  {id:"e4u25-l3", title:"Growth, value chains and labor", minutes:65,
    hook:{q:"Roughly what share of the world’s mined nickel, a key metal for stainless steel and electric-vehicle batteries, came from Indonesia in 2025?", options:["About a tenth","About a quarter","About two-thirds","Almost all of it"], answer:2, reveal:"**About two-thirds.** The US Geological Survey estimates 2.6 million of 3.9 million tonnes in 2025. Before 2014 Indonesia shipped most of its nickel abroad as raw ore; a deliberate policy of keeping processing at home changed that. How governments in the region chose their development paths, and who wins and loses from them, is this lesson’s subject."},
    goals:[
      "Compare the main development paths in Southeast Asia and the debates that explain their differences",

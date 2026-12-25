@@ -360,7 +360,7 @@ ICA.addUnit({
        "lead": "You practice the sentence all the way to the counter. You say it perfectly. Then the person smiles and answers, fast, for twenty seconds."
       },
       "That moment comes to nearly everyone who moves. Speaking is the part you can prepare. The answer is the part you can’t.",
-      "The lesson “Languages: words, listening, speaking and patience” shows how to learn a language, and “Accents and fast speech” trains your ear. This lesson is about something else: **running a life while the language is still growing**. You have a rent, a doctor and a boss now, not in two years.",
+      "The lesson “Learning languages” shows how to learn a language, and “Accents and fast speech” trains your ear. This lesson is about something else: **running a life while the language is still growing**. You have a rent, a doctor and a boss now, not in two years.",
       "The nurse, the cook and the online worker come along again. The nurse knows the medical words and gets lost in the staff room jokes. The cook knows every vegetable and no word for “deposit”. The online worker works in the home language all day, and has hardly started."
      ]
     },
@@ -444,7 +444,7 @@ ICA.addUnit({
     {
      "h": "Tools: very helpful, but not always right",
      "body": [
-      "A translation app is wonderful for a menu, a washing machine or the first look at a letter. It’s weak with names, dates, politeness and legal words. The lesson “Machine translation: what goes wrong and how to check” shows the traps with Japanese examples, and many of them turn up in other languages too.",
+      "A translation app is wonderful for a menu, a washing machine or the first look at a letter. It’s weak with names, dates, politeness and legal words. The lesson “Machine translation” shows the traps with Japanese examples, and many of them turn up in other languages too.",
       "Three habits for daily life:",
       {
        "ol": [
@@ -807,7 +807,7 @@ ICA.addUnit({
   {
    "id": "b1u5-l2",
    "read": [{"book":"pilmpa", "where":"Chapter 10, section 10.3 “C. Consular Relations”", "note":"Half a page of law on what consulates are for. C1 level."}],
-   "title": "Finding support: communities, unions, consulates and newcomer services",
+   "title": "Finding support",
    "minutes": 55,
    "goals": [
     "Match a problem with the right place to ask",
@@ -901,7 +901,7 @@ ICA.addUnit({
      "h": "People from home, and people from here",
      "body": [
       "An evening with people who laugh at the same jokes can carry you through a week. They also know which shop has the right flour. Look for clubs, sports teams, faith groups and hometown associations.",
-      "Build a second circle as well: a neighbor, a colleague, a choir, other parents. The lesson “Adult life: work, friendships and finding your footing” explains why friendship takes many hours, and why six hours together is still only the beginning.",
+      "Build a second circle as well: a neighbor, a colleague, a choir, other parents. The lesson “Adult life, work and friendships” explains why friendship takes many hours, and why six hours together is still only the beginning.",
       "One warning. Trust comes quickly between people who share a language, and most of the time it’s deserved. Someone dishonest can use it too. So the same rules are good for everyone, also for a friend of your cousin: **no original papers, no cash without a receipt, no signature today**."
      ]
     },
@@ -1245,7 +1245,7 @@ ICA.addUnit({
    "id": "b1u5-l3",
    "read": [{"book":"imis", "where":"Chapter 12, section 12.2 “The Relationship Between Irregular Stay and Irregular Work”", "note":"C1 level. It explains why newcomers often have less power at work, and why unions and labor inspectors matter."}],
    "quiet": true,
-   "title": "When work goes wrong: unpaid wages, harassment or a kept passport",
+   "title": "When work goes wrong",
    "minutes": 60,
    "goals": [
     "Tell a payroll mistake from a warning sign",
@@ -1314,7 +1314,7 @@ ICA.addUnit({
       "The last row can be **[[abroad-forced-labor|forced labor]]**. The International Labour Organization’s definition has two parts: the person works **under a threat of some penalty**, and **hasn’t freely agreed**, or can’t freely leave.",
       "One sign alone doesn’t prove it. But you don’t have to be sure before you ask for help.",
       "The threat doesn’t have to be violence. “I’ll call immigration.” “You still owe the agency.” “Nobody will believe you.” Agreeing to a job at the start doesn’t change this, if the conditions were a lie or it became impossible to leave later.",
-      "It can happen to a farm worker, a nurse, a cleaner, a fisher or a programmer. It says something about the employer, and nothing about how clever you are. “Migrant workers: rights on paper and in practice” explains the wider system."
+      "It can happen to a farm worker, a nurse, a cleaner, a fisher or a programmer. It says something about the employer, and nothing about how clever you are. “Migrant workers’ rights” explains the wider system."
      ]
     },
     {
@@ -1743,7 +1743,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u5-l4",
-   "title": "Tax and pensions in two countries: which questions to ask",
+   "title": "Tax and pensions in two countries",
    "minutes": 60,
    "goals": [
     "Explain what tax residence means",
@@ -1769,7 +1769,7 @@ ICA.addUnit({
        "lead": "Two envelopes. One from the tax office at home, one from the tax office here. Both begin with “Dear taxpayer”, and neither seems to know about the other."
       },
       "It’s a very normal scene in a life across borders. Most people don’t need to become experts. They need **six good questions and the right office**.",
-      "“Taxes, payslips and pensions: the shared ideas across countries” explains tax steps, payslips and social insurance. Here we add only one thing: a second country.",
+      "“Taxes, payslips and pensions” explains tax steps, payslips and social insurance. Here we add only one thing: a second country.",
       "This is general information, not tax advice for your situation. Rules and dates change, and the details of a life matter: a house, a marriage, a company. For a real decision, ask the tax office or a qualified adviser."
      ]
     },

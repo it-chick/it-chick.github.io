@@ -2658,7 +2658,7 @@ ICA.addUnit({
     {
       id:"e3u12-l6",
       read: [{book:"mtall", where:"Chapter 2, section 2.7 “The advantages and disadvantages of neural machine translation”", note:"Why a translation can sound good and still be wrong, for example when the subject is left out. The examples are not Japanese."}],
-      title:"Machine translation: what goes wrong and how to check",
+      title:"Machine translation",
       minutes:55,
       hook:{
         q:"Mariya writes in the house group chat: 「イエンさん、[熱]{ねつ}があるんだって。[今日]{きょう}の夕ごはん、いらないって。」 Cheska puts it into a translation app, which says: “Yến apparently has a fever. I don’t need dinner today.” Who doesn’t need dinner?",
@@ -3031,7 +3031,7 @@ ICA.addUnit({
         {
           h:"Leaning on it",
           body:[
-            "**Leaning on it.** If the tool does the thinking, you only practice watching. A large study with math students found that practice with a plain chatbot went very well, and the exam without it went worse. The study is in the Working with AI lesson *Keeping your skills sharp, and staying current calmly*. *Learning with AI without handing over the thinking* (How Learning Works, Unit 7) shows the same habit for any subject.",
+            "**Leaning on it.** If the tool does the thinking, you only practice watching. A large study with math students found that practice with a plain chatbot went very well, and the exam without it went worse. The study is in the Working with AI lesson *Keeping your skills sharp*. *Learning with AI* (How Learning Works, Unit 7) shows the same habit for any subject.",
             {
               warn:"In a voice conversation, a chatbot may understand you even when your pronunciation is off. Being understood is not proof that you said it right. Compare yourself with real recordings, as in shadowing (Lesson 8)."
             }

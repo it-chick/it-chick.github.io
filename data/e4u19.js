@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · Who counts as a migrant ===================== */
-  {id:"e4u19-l1", title:"What migration studies is, and who counts as a migrant", minutes:95,
+  {id:"e4u19-l1", title:"Who counts as a migrant", minutes:95,
    hook:{q:"International migrants live in a country other than the one where they were born. According to the United Nations’ latest estimate (mid-2024), roughly what share of the world’s people were international migrants?", options:["About 1 in 100 (1%)","About 1 in 27 (3.7%)","About 1 in 10 (10%)","About 1 in 4 (25%)"], answer:1, reveal:"**About 1 in 27, or 3.7 percent.** UN DESA estimated 304 million international migrants in mid-2024. That is more people than ever before, yet still a small share of humanity. Most people live in the country where they were born. This lesson explains who counts as a migrant, and why different organizations answer that question differently."},
    goals:[
      "Describe migration studies as a field that uses many subjects, and name the questions each one asks",
@@ -158,7 +158,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Inside a country or across a border ===================== */
-  {id:"e4u19-l6", title:"Inside a country or across a border: one journey, many viewpoints", minutes:75,
+  {id:"e4u19-l6", title:"Migration inside and across borders", minutes:75,
    hook:{q:"Which is larger worldwide: the number of people who moved to another country, or the number who moved to another part of their own country?", options:["People who moved to another country, by far","About the same","People who moved inside their own country, by far","Nobody has tried to estimate it"], answer:2, reveal:"**People who moved inside their own country, by far.** A UN Development Programme report in 2009 estimated about 740 million internal migrants. That is more than twice today’s 304 million international migrants. Moves from village to city or from one region to another are the largest migrations of all. This lesson looks at both kinds of move, and at the words for the places a journey connects."},
    goals:[
      "Tell internal from international migration, and explain why internal migration is larger",
@@ -913,7 +913,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Displaced inside a country, and stateless ===================== */
-  {id:"e4u19-l10", title:"Internally displaced and stateless people, and the numbers", minutes:80,
+  {id:"e4u19-l10", title:"Displaced and stateless people", minutes:80,
    hook:{q:"At the end of 2025, UNHCR estimated that 117.8 million people worldwide had been forced from their homes by persecution, conflict, violence or human rights violations. Where were most of them?", options:["In Europe and North America","In refugee camps run by the UN","Still inside their own country","In countries far from their own"], answer:2, reveal:"**Still inside their own country.** About 68.7 million of them were internally displaced. They had fled their homes but not crossed an international border, so they are not refugees in law. Of those who did cross a border, most stayed in a neighboring country. This lesson explains internal displacement, and people who have no nationality at all. Then it puts all the numbers together."},
    goals:[
      "Define internally displaced people using the 1998 Guiding Principles, and explain why they are not refugees",
@@ -1141,7 +1141,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Sources, gaps and the world in numbers ===================== */
-  {id:"e4u19-l11", title:"Where migration numbers come from, and where they fall short", minutes:80,
+  {id:"e4u19-l11", title:"Where migration numbers come from", minutes:80,
    hook:{q:"Which of these do many countries’ statistics offices find hardest to count?", options:["Babies born each year","Deaths each year","People leaving the country to live abroad","People arriving to live in the country"], answer:2, reveal:"**People leaving.** Arrivals usually need a visa, a residence permit or a registration, so there is a written record of them. People who leave rarely tell anyone: few cancel their registration, and many plan to come back. So emigration is often estimated from the *destination* countries’ data instead. This lesson shows where migration numbers come from, where they fall short, and what the latest global figures say."},
    goals:[
      "Describe censuses, population registers, surveys and administrative data, with a strength and a weakness of each",
@@ -1279,7 +1279,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Early journeys, slavery and indenture ===================== */
-  {id:"e4u19-l5", title:"Migration in history: early journeys, slavery and indenture", minutes:75,
+  {id:"e4u19-l5", title:"Early migration, slavery and indenture", minutes:75,
    hook:{q:"Which of these large land masses was one of the last that people reached and settled?", options:["Australia","The Americas","Aotearoa New Zealand","Japan"], answer:2, reveal:"**Aotearoa New Zealand.** Polynesian voyagers settled it around 1250–1300 CE. People reached Australia at least 50,000 years ago and the Americas at least 15,000 years ago. Humans have always moved. This lesson follows some of the great early journeys. Then it looks at two systems that moved millions of people by force or by contract: the transatlantic slave trade and indentured labor."},
    goals:[
      "Outline early human journeys across Africa, Asia, the Pacific and the Americas, and explain why their dates are ranges",
@@ -1394,7 +1394,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · Mass migration to today ===================== */
-  {id:"e4u19-l12", title:"Mass migration, the end of empires, and today’s regional moves", minutes:85,
+  {id:"e4u19-l12", title:"Migration and the end of empires", minutes:85,
    hook:{q:"Between 1846 and 1940, tens of millions of Europeans crossed the Atlantic. How did long-distance migration from India and southern China in the same years compare?", options:["It was tiny: a few hundred thousand people","About a tenth of the European total","Roughly similar in size","About ten times bigger"], answer:2, reveal:"**Roughly similar in size.** The historian Adam McKeown (2004) estimated about 55–58 million long-distance migrants from Europe, mostly to the Americas. He estimated about 48–52 million from India and southern China, mostly to South-East Asia and around the Indian Ocean. He put another 46–51 million moving into Manchuria, Siberia and Central Asia. The European story is the one most textbooks tell. This lesson tells all three, and follows migration through the end of empires to today."},
    goals:[
      "Describe the age of mass migration (1846–1940) as three great systems, not one, and work out a share from estimated ranges",

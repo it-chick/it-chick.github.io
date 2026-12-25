@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u3-l1", title:"Designing research in IR: puzzles, philosophies and concepts", minutes:55,
+  {id:"e4u3-l1", title:"Designing research in IR", minutes:55,
    hook:{q:"In 1997 the political scientists David Collier and Steven Levitsky surveyed how researchers used the word “democracy” with an adjective attached (“illiberal democracy”, “electoral democracy” and so on). Roughly how many different subtypes did they find?", options:["About 12","About 50","More than 500","Exactly 3, one per region"], answer:2, reveal:"**More than 500.** Their article “Democracy with Adjectives” reported more than 550 of them in the literature. One word, hundreds of meanings: that is why IR research starts by defining its concepts carefully. This lesson shows how. First, though, it turns a topic into a puzzle and asks whether you want to explain or to understand."},
    goals:[
      "Turn an IR topic into a research puzzle, and tell why, how, how-possible, descriptive and normative questions apart",
@@ -453,7 +453,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u3-l4", title:"Numbers in IR: datasets, regression and causation", minutes:60,
+  {id:"e4u3-l4", title:"Datasets, regression and causation", minutes:60,
    hook:{q:"After civil wars, UN peacekeepers are not sent at random. If you simply compare how long peace lasts with and without peacekeepers, what tends to happen, according to Virginia Page Fortna’s 2004 study?", options:["Peacekeeping looks more effective than it really is","Peacekeeping looks less effective than it really is","The comparison is exactly right","Peace always lasts longer without peacekeepers"], answer:1, reveal:"**It looks less effective than it really is.** Fortna found that peacekeepers tend to be sent to the harder cases, where peace is most fragile. A naive comparison mixes the effect of peacekeeping with the difficulty of those cases. Once she took this into account, peacekeeping was associated with a much lower risk of war restarting. Who gets “treated”, and why, is one of the big traps this lesson teaches you to see."},
    goals:[
      "Name the main IR datasets (UCDP, Correlates of War, V-Dem, WDI, UN Comtrade, SIPRI), what they cover and their access terms",

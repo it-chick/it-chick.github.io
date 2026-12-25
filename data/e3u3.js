@@ -742,7 +742,7 @@ ICA.addUnit({
     },
     {
       id:"e3u3-l2",
-      title:"Requests, permission and rules: ～てください, ～てもいいですか, ～てはいけません",
+      title:"～てください, ～てもいいですか, ～てはいけません",
       minutes:55,
       hook:{
         q:"You want a salesclerk to wait a moment. Which is correct?",
@@ -1722,7 +1722,7 @@ ICA.addUnit({
     },
     {
       id:"e3u3-l8",
-      title:"Wants, “please don’t” and reasons: ～たい, ほしい, ～ないでください and から",
+      title:"～たい, ほしい, ～ないでください and から",
       minutes:60,
       hook:{
         q:"How do you say “I want to eat sushi”?",

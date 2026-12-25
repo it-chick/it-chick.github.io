@@ -278,7 +278,7 @@ ICA.addUnit({
     },
     {
       id:"t3u7-l6",
-      title:"R on a computer: RStudio, scripts and Posit Cloud",
+      title:"R on a computer",
       minutes:85,
       hook:{
         q:"In RStudio, you press Enter after typing `mean(c(4, 8, 6)` and the console shows `+` instead of an answer. What does the `+` mean?",

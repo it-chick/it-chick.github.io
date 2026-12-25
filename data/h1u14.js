@@ -334,7 +334,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "h1u14-l1",
-   "title": "Healthy relationships, trust and kind boundaries",
+   "title": "Healthy relationships, trust and boundaries",
    "minutes": 55,
    "goals": [
     "Answer someone’s good news in a way that brings you closer",
@@ -533,7 +533,7 @@ ICA.addUnit({
       {
        "h": "When it isn’t about style"
       },
-      "Some people answer a limit with threats, or make you afraid. That isn’t a different culture or a communication problem. The lesson *Caring for yourself too, and finding help if a home isn’t safe* is about that, and about who can help."
+      "Some people answer a limit with threats, or make you afraid. That isn’t a different culture or a communication problem. The lesson *Caring for yourself, and finding help* is about that, and about who can help."
      ]
     },
     {
@@ -862,7 +862,7 @@ ICA.addUnit({
       "**A one-time problem** has an end. Who picks up the parcel? Which week do we visit? Decide, write it down, and have some tea.",
       "**A [[life-lasting-difference|lasting difference]]** comes from who you are. One person wakes at six and sings. The other needs silence until coffee. One saves, one celebrates. The psychologist John Gottman studied couples for decades. In his research, 69% of their conflicts were of this kind.",
       "That number is a relief. You don’t have to win. You need a routine that both of you can bear: singing in the shower only, or one shelf that may be messy.",
-      "**Fear** is something else. If you’re afraid of how someone will react, better sentences aren’t the answer. The lesson *Caring for yourself too, and finding help if a home isn’t safe* says where to look for support."
+      "**Fear** is something else. If you’re afraid of how someone will react, better sentences aren’t the answer. The lesson *Caring for yourself, and finding help* says where to look for support."
      ]
     },
     {
@@ -936,7 +936,7 @@ ICA.addUnit({
       },
       "When your heart is pounding, stop. Nobody listens well in that state. A [[structured-break|good break]] has three parts: say that you need one, say when you’ll be back, and **come back**.",
       "Without the second and third part, a break can feel like a punishment. “I’m going out” and a closed door leave the other person alone with it. “I’m going out, and I’ll be back at eight to finish this” is a promise.",
-      "The lesson *Calming a heated moment* explains why this helps ({{de-escalation}})."
+      "The lesson *When a conversation gets heated* explains why this helps ({{de-escalation}})."
      ]
     },
     {
@@ -1293,7 +1293,7 @@ ICA.addUnit({
   {
    "id": "h1u14-l3",
    "read": [{"book":"datafem", "where":"Chapter 7, section 7.4 “Crediting Emotional Labor and Care Work”", "note":"See the “Atlas of Caregiving”, a project that made the hidden work of care visible. C1 level."}],
-   "title": "Sharing housework and the invisible work of a home",
+   "title": "Sharing housework",
    "minutes": 60,
    "goals": [
     "Name the four steps of thinking work behind any household job",
@@ -1320,7 +1320,7 @@ ICA.addUnit({
       },
       "Nobody applauds. But last week, somebody squeezed the old tube and thought, *three more days.* They remembered which kind doesn’t burn a child’s tongue. They thought of it again in the shop, between the onions and the rain. Then they put it on the shelf and threw the empty tube away.",
       "A home runs on hundreds of these thoughts. When they work, nothing happens. That’s why they’re so hard to see, and so hard to say thank you for.",
-      "In *Sharing a home fairly: chores, quiet hours and shared costs*, you wrote jobs on small papers. Now we go one step deeper, to the work that never gets written on the paper."
+      "In *Sharing a home fairly*, you wrote jobs on small papers. Now we go one step deeper, to the work that never gets written on the paper."
      ]
     },
     {
@@ -1771,7 +1771,7 @@ ICA.addUnit({
   {
    "id": "h1u14-l4",
    "read": [{"book":"lifespan", "where":"Chapter 14, section 14.4 “Transitions in Caregiving Roles in Middle Adulthood”", "note":"See “The Sandwich Generation”. The numbers and laws are from the United States."}],
-   "title": "Caring for a child, an aging parent or a partner",
+   "title": "Caring for a child, parent or partner",
    "minutes": 65,
    "goals": [
     "Care with someone instead of doing everything for them",
@@ -2259,7 +2259,7 @@ ICA.addUnit({
    "id": "h1u14-l5",
    "quiet": true,
    "exit": true,
-   "title": "Caring for yourself too, and finding help if a home isn’t safe",
+   "title": "Caring for yourself, and finding help",
    "minutes": 50,
    "goals": [
     "Plan small, real rest for yourself",
@@ -2798,7 +2798,7 @@ ICA.addUnit({
   },
   {
    "id": "h1u14-l6",
-   "title": "Map one busy household’s week, and share out the work again",
+   "title": "Hands-on: Share out a week’s work",
    "minutes": 65,
    "goals": [
     "List the work of a home for one week, with the hidden jobs",
@@ -2904,7 +2904,7 @@ ICA.addUnit({
        ]
       },
       "Three of these jobs weren’t on the first version: the check-in, the school messages, and waiting. The teenager noticed them. (“Dad, you answer my school’s emails during *dinner*.”)",
-      "That’s the [[life-mental-load|mental load]] from *Sharing housework and the invisible work of a home*. When you make your own list, ask, “What would go wrong if nobody thought of it?”"
+      "That’s the [[life-mental-load|mental load]] from *Sharing housework*. When you make your own list, ask, “What would go wrong if nobody thought of it?”"
      ]
     },
     {

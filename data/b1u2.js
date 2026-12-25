@@ -334,7 +334,7 @@ ICA.addUnit({
   {
    "id": "b1u2-l1",
    "read": [{"book":"wlsf", "where":"Chapter 33 “Using the Wayback Machine to Check for Page Changes”", "note":"A one-minute how-to for seeing what a page said earlier. Only the page as it is today counts for your application."}],
-   "title": "Finding the official page, and checking that it’s current",
+   "title": "Finding the official page",
    "minutes": 50,
    "goals": [
     "Name who makes a rule, who applies it, and who only repeats it",
@@ -530,7 +530,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "Small words carry a lot: **must** (no choice), **should** (strong advice), **may** (allowed, or possible), **normally** (there are exceptions). If the page isn’t in a language you read well, translate it, and check these words twice. “Machine translation: what goes wrong and how to check” shows how.",
+      "Small words carry a lot: **must** (no choice), **should** (strong advice), **may** (allowed, or possible), **normally** (there are exceptions). If the page isn’t in a language you read well, translate it, and check these words twice. “Machine translation” shows how.",
       {
        "key": "“May my partner work?” became “May the partner of a skilled worker work, once the card is there, if the card doesn’t say no?” The longer question is the one that has an answer."
       }
@@ -878,7 +878,7 @@ ICA.addUnit({
   {
    "id": "b1u2-l2",
    "read": [{"book":"imis", "where":"Chapter 12, section 12.1 “Definitions: What Is Irregular Migration Status?”", "note":"C1 level. The list shows how people can lose a permission without planning to, for example when a job or a course ends."}],
-   "title": "What your permission lets you do: work, study, family, dates and renewals",
+   "title": "What your permission lets you do",
    "minutes": 55,
    "goals": [
     "Ask six questions of any permission before you rely on it",
@@ -972,7 +972,7 @@ ICA.addUnit({
        ]
       },
       "It’s the same family, but the two countries have different rules. If the plan needs two incomes, this one line can decide whether the plan works.",
-      "Who counts as “family” is a question of its own, and “Going alone, going together, and the people you leave” looks at it. Ask two more things early. What happens to the family’s permission if the couple separates, or if the worker loses the job? And does the child need a separate paper for school?"
+      "Who counts as “family” is a question of its own, and “Going alone, going together” looks at it. Ask two more things early. What happens to the family’s permission if the couple separates, or if the worker loses the job? And does the child need a separate paper for school?"
      ]
     },
     {
@@ -1049,7 +1049,7 @@ ICA.addUnit({
       },
       "Ask *before* the change if you can. If it has already happened, ask soon. Most problems are easier to solve in the first week than in the fifth month.",
       "Sometimes a date passes. An employer didn’t file a form, a hospital stay got in the way, or nobody explained the rule. A person without papers still has rights, and there’s often something to try. Speak to a free legal service, a migrant center or a union before you go anywhere or sign anything.",
-      "And some people aren’t choosing a move at all. If going home would put you in danger, that’s a different path with its own protection. Start with UNHCR, the UN’s refugee agency, and read “Who is a refugee: the 1951 Convention and wider definitions”.",
+      "And some people aren’t choosing a move at all. If going home would put you in danger, that’s a different path with its own protection. Start with UNHCR, the UN’s refugee agency, and read “Who is a refugee?”.",
       {
        "h": "Your turn"
       },
@@ -1366,7 +1366,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u2-l3",
-   "title": "Copies, translations, and proof that a document is real",
+   "title": "Copies, translations and proof",
    "minutes": 55,
    "goals": [
     "Say what a certified copy, a certified translation and an apostille each prove",
@@ -1886,7 +1886,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u2-l4",
-   "title": "Agents and advisers: who may help you, and signs of a visa scam",
+   "title": "Agents, advisers and visa scams",
    "minutes": 55,
    "goals": [
     "Decide whether you need paid help at all",
@@ -2414,7 +2414,7 @@ ICA.addUnit({
   },
   {
    "id": "b1u2-l5",
-   "title": "Hands-on: Build a document folder and a timeline",
+   "title": "Hands-on: Your document folder and timeline",
    "minutes": 60,
    "goals": [
     "Sort papers into five sections that you can find under stress",

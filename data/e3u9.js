@@ -30,7 +30,7 @@ ICA.addUnit({
   lessons:[
     {
       id:"e3u9-l1",
-      title:"In order to, and so that: ～ために and ～ように",
+      title:"～ために and ～ように",
       minutes:55,
       read:[
         {
@@ -377,7 +377,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l6",
-      title:"Making an effort and changing: ～ようにする and ～ようになる",
+      title:"～ようにする and ～ようになる",
       minutes:55,
       read:[
         {
@@ -747,7 +747,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l2",
-      title:"Decisions and rules: ～ことにする and ～ことになる",
+      title:"～ことにする and ～ことになる",
       minutes:55,
       read:[
         {book:"taekim", where:"“Using する and なる with the に particle”, section “Using 「なる」 and 「する」 with verbs” (～ことにする, ～ことになる)"},
@@ -1069,7 +1069,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l7",
-      title:"About to, in the middle, just did: ～ところ and ～たばかり",
+      title:"～ところ and ～たばかり",
       minutes:55,
       read:[
         {
@@ -1409,7 +1409,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l3",
-      title:"Two kinds of “should”: ～はず and ～べき",
+      title:"～はず and ～べき",
       minutes:55,
       read:[
         {
@@ -1778,7 +1778,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l8",
-      title:"That explains it: ～わけ, ～わけがない and ～わけではない",
+      title:"～わけ and ～わけがない",
       minutes:50,
       read:[
         {
@@ -2118,7 +2118,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l4",
-      title:"Wishes and hopes: ～てほしい and ～ばいい",
+      title:"～てほしい and ～ばいい",
       minutes:55,
       read:[
         {
@@ -2485,7 +2485,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l9",
-      title:"Thanks to, because of, the more: おかげで, せいで and ～ば～ほど",
+      title:"おかげで, せいで and ～ば～ほど",
       minutes:55,
       read:[
         {
@@ -2839,7 +2839,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l5",
-      title:"Compound particles (1): について and にたいして",
+      title:"について and にたいして",
       minutes:50,
       hook:{
         q:"A neighbor tells Toby: 「[息子]{むすこ}に[対]{たい}して[説明]{せつめい}しました。」 What does she mean?",
@@ -3140,7 +3140,7 @@ ICA.addUnit({
     },
     {
       id:"e3u9-l10",
-      title:"Compound particles (2): として, にとって and によって",
+      title:"として, にとって and によって",
       minutes:60,
       read:[
         {

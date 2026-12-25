@@ -1309,7 +1309,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u26-l4",
-   "title": "When memory is wrong: eyewitnesses and false memories",
+   "title": "False memories and eyewitnesses",
    "minutes": 85,
    "hook": {
     "q": "Many people can tell you exactly where they were when they heard shocking news. Researchers in the United States asked students the day after September 11, 2001, and asked them again weeks or months later. What did they find?",
@@ -2665,7 +2665,7 @@ ICA.addUnit({
      "h": "What words add",
      "body": [
       "Two ideas show what they may mean.",
-      "**Talking yourself through it.** The Soviet psychologist Lev Vygotsky thought that children who talk to themselves are guiding their own work, and that this talk later goes silent. (*How children come to understand the world and other minds*, in the next unit, tells you more.)",
+      "**Talking yourself through it.** The Soviet psychologist Lev Vygotsky thought that children who talk to themselves are guiding their own work, and that this talk later goes silent. (*How children understand other minds*, in the next unit, tells you more.)",
       "**Words as tools for keeping.** The Pirahã, a people of the Brazilian Amazon, have no words for exact numbers in their language. In 2008, Michael Frank and colleagues asked Pirahã adults to match rows of objects. With the objects in view, they matched even large amounts exactly. When they had to remember the amount, their answers became approximate. The team concluded that a number word lets you carry an exact amount through time. In 2012, Caleb Everett and Keren Madora tested Pirahã speakers again. This time, amounts above three were often not matched exactly, even in view. So it’s still open whether number words only store an exact amount or also help people to see it.",
       "This isn’t a lack of ability. A number word is a tool, like a string with knots for counting.",
       "The well-known question of whether each language gives its speakers a different world is part of Sociology: see {{symbols-language}}. In short, the effects are real, small and specific.",
@@ -3002,7 +3002,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u26-l8",
-   "title": "Intelligence: what tests measure, and a history of misuse",
+   "title": "Intelligence tests and their misuse",
    "minutes": 90,
    "goals": [
     "Say why the first intelligence test was made, and what tests ask today",
@@ -3110,7 +3110,7 @@ ICA.addUnit({
      "h": "What about differences between groups?",
      "body": [
       "Average scores of groups sometimes differ. People have claimed that such gaps show an inborn difference. The evidence doesn’t support this conclusion.",
-      "Remember the two pots in the lesson *Genes and surroundings: what twins can and can’t tell us*. The seeds came from one bag, and only the soil was different. In the same way, genes can play a part in differences *within* a group, and still tell you nothing about a gap *between* groups.",
+      "Remember the two pots in the lesson *What twins can tell us*. The seeds came from one bag, and only the soil was different. In the same way, genes can play a part in differences *within* a group, and still tell you nothing about a gap *between* groups.",
       "Groups differ in schooling, income, health, pollution and discrimination, and in how well the test fits their lives. “Race” is a social category, as Sociology explains in {{prejudice-discrimination}}. In 1979, a federal court in California ruled against using IQ tests to put Black children in special classes. The tests had not been shown to be right for that use, the judge found.",
       {
        "key": "Ask three questions of any score: compared with whom, measured how, and used for what?"
@@ -3572,7 +3572,7 @@ ICA.addUnit({
         ]
        ]
       },
-      "A goal gives a direction. For the moment of starting, a different tool helps: the if-then plan in the lesson *Why we put things off, and how to make starting easier*. And if a goal has stopped being yours, you may put it down. That’s a decision too."
+      "A goal gives a direction. For the moment of starting, a different tool helps: the if-then plan in the lesson *Why we put things off*. And if a goal has stopped being yours, you may put it down. That’s a decision too."
      ]
     },
     {

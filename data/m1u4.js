@@ -1630,7 +1630,7 @@ ICA.addUnit({
   },
   {
    "id": "m1u4-l3",
-   "title": "The minor scale (and why “minor means sad” is too simple)",
+   "title": "The minor scale",
    "minutes": 50,
    "goals": [
     "Build a natural minor scale from any note",

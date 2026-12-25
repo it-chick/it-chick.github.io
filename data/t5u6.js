@@ -1502,7 +1502,7 @@ ICA.addUnit({
     },
     {
       id:"t5u6-l5",
-      title:"Keeping your skills sharp, and staying current calmly",
+      title:"Keeping your skills sharp",
       minutes:60,
       hook:{
         q:"Doctors at four centers in Poland began using AI to help them find small growths during bowel examinations. A few months later, researchers looked at the examinations these doctors did without AI. What had happened to the share in which they found a growth?",

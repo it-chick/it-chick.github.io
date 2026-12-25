@@ -440,7 +440,7 @@ ICA.addUnit({
     },
     {
       id: "t3u6-l6",
-      title: "The central limit theorem: shape, conditions and limits",
+      title: "The central limit theorem",
       minutes: 90,
       hook: {
         q: "Waiting times at a help desk are very skewed: most waits are short, a few are very long. You take the average of 30 waits, again and again. What shape do the averages make?",
@@ -1197,7 +1197,7 @@ ICA.addUnit({
     },
     {
       id: "t3u6-l7",
-      title: "Reading confidence intervals: meaning, width and proportions",
+      title: "Reading confidence intervals",
       minutes: 85,
       hook: {
         q: "Twenty research teams each take their own random sample from the same population, and each calculates a 95% confidence interval for the mean. Roughly how many of the 20 intervals would you expect to miss the true mean?",
@@ -1576,7 +1576,7 @@ ICA.addUnit({
     },
     {
       id: "t3u6-l3",
-      title: "Hypothesis tests and p-values: a test by shuffling",
+      title: "Hypothesis tests and p-values",
       minutes: 105,
       hook: {
         q: "24 volunteers are split at random into two groups of 12, and both groups get exactly the same instructions. How often would chance alone make the two groups’ average task times differ by 3.5 minutes or more, if single times range from about 13 to 28 minutes?",
@@ -2190,7 +2190,7 @@ ICA.addUnit({
     },
     {
       id: "t3u6-l9",
-      title: "One-sample and paired t-tests, and one side or two",
+      title: "One-sample and paired t-tests",
       minutes: 95,
       hook: {
         q: "Eight people take a typing test before and after a week of practice. Seven of them got faster, by a few words per minute each. But people differ from each other by more than 20 words per minute. Which comparison shows the improvement best?",

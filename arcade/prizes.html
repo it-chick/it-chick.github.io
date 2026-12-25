@@ -12,18 +12,18 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hf844dcb1e1">
 <link rel="stylesheet" href="../shared/device.css?v=h252e914b33">
-<link rel="stylesheet" href="prizes.css?v=h12883400af">
-<script src="../shared/engine.js?v=h5b7fac20c2"></script>
+<link rel="stylesheet" href="prizes.css?v=heaa1032a49">
+<script src="../shared/engine.js?v=h3d6a7bd4d1"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
 <script src="../shared/chipmusic-styles.js?v=hd8deddb4ed"></script>
-<script src="../shared/arcadefx.js?v=h2cd57dbf5c"></script>
+<script src="../shared/arcadefx.js?v=h35b912b188"></script>
 <script src="clicks.js?v=hd98b90dc2a"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
-<script src="../shared/prizes.js?v=hc2edbd6d1b"></script>
+<script src="../shared/prizes.js?v=h8ab43c47a7"></script>
 <script src="../shared/critters.js?v=h66c6faf01c"></script>
 <script src="../shared/friends.js?v=hfca9cf11e4"></script>
-<script src="skins.js?v=h606d42dd57"></script>
+<script src="skins.js?v=he5c92be279"></script>
 <link rel="stylesheet" href="os.css?v=ha00b0c2827">
 </head>
 <body class="os">
@@ -90,7 +90,8 @@
     <p class="pz-note">Change the game device on your study desk (the home page). It still opens the Arcade. Every color works with every style, and every color comes with an Arcade skin.</p>
     <div class="pz-desk" aria-hidden="true"><span class="console" id="devnow"><span class="dpad"></span><span class="cscreen">▶ PLAY</span><span class="abtn"><i></i><i></i></span></span></div>
     <p class="pz-sr" id="devsay" role="status"></p>
-    <section class="pz-grp" aria-labelledby="g-dcolor"><h2 id="g-dcolor">Color</h2><div class="pz-tiles" id="dcolors"></div></section>
+    <section class="pz-grp" aria-labelledby="g-dcolor"><h2 id="g-dcolor">Colors</h2><div class="pz-tiles" id="dcolors"></div></section>
+    <section class="pz-grp" aria-labelledby="g-dpat"><h2 id="g-dpat">Patterns</h2><div class="pz-tiles" id="dpats"></div></section>
     <section class="pz-grp" aria-labelledby="g-dstyle"><h2 id="g-dstyle">Style</h2><div class="pz-tiles" id="dstyles"></div></section>
   </section>
   <section class="pz-panel" id="p-skin" role="tabpanel" aria-labelledby="t-skin" hidden>
@@ -302,7 +303,7 @@ var GN = {practice: "Practice", today: "Today’s Challenge", blitz: "Blitz", su
 function gameName(k){ var f = String(k).split(".")[0]; return GN[f] || "Arcade game"; }
 function slot(n){ return PZ.DEVICE.filter(function(d){ return d.slot === n; }); }
 function paintAll(){ paintMe(); paintTokens(); paintPlayer(); paintMusic(); paintTiles($("stickers"), PZ.STICKERS); paintTiles($("hats"), PZ.HATS);
-  paintTiles($("colors"), PZ.COLORS); paintTiles($("fxs"), PZ.FX); paintTiles($("dcolors"), slot("dcolor")); paintTiles($("dstyles"), slot("dstyle")); paintTiles($("skins"), PZ.SKINS); paintPals(); fxGo(); }
+  paintTiles($("colors"), PZ.COLORS); paintTiles($("fxs"), PZ.FX); paintTiles($("dcolors"), slot("dcolor").filter(function(d){ return !d.group; })); paintTiles($("dpats"), slot("dcolor").filter(function(d){ return d.group; })); paintTiles($("dstyles"), slot("dstyle")); paintTiles($("skins"), PZ.SKINS); paintPals(); fxGo(); }
 /* no word ever spills out of its button: too wide = a smaller size, never under 9 px, and then on two lines */
 function fit(){ [].forEach.call(document.querySelectorAll(".pz-act,.pz-tabs button,.pz-tile b,.pz-own"), function(b){ if (!b.clientWidth) return; b.style.fontSize = b.style.whiteSpace = ""; var f = parseFloat(getComputedStyle(b).fontSize); while (b.scrollWidth > b.clientWidth && f > 9) b.style.fontSize = (f -= .5) + "px"; if (b.scrollWidth > b.clientWidth) b.style.whiteSpace = "normal"; }); }
 var fitT = 0; function fitSoon(){ if (!fitT) fitT = requestAnimationFrame(function(){ fitT = 0; fit(); }); }
@@ -373,6 +374,6 @@ FR.sync().then(function(n){ if (n) paintPals(); });
 })();
 </script>
 <script src="../shared/gamesystem.js?v=h9bb481003e"></script>
-<script src="os.js?v=h29198d1051"></script>
+<script src="os.js?v=h4ea67f6dde"></script>
 </body>
 </html>

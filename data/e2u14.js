@@ -392,7 +392,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · Shocks step by step ===================== */
-  {id:"e2u14-l4", title:"Shocks step by step: a frost, a tax and a fashion", minutes:80,
+  {id:"e2u14-l4", title:"How prices react to shocks", minutes:80,
    hook:{q:"On 20 July 2021, severe frosts hit coffee farms in Brazil, the world’s largest coffee producer. What happened to the world price of arabica coffee in the following days?", options:["It fell, because buyers drank less coffee","It hardly changed, because other countries grow coffee too","It rose to its highest level in nearly seven years","It rose for one day and then returned to normal"], answer:2, reveal:"**It rose to its highest level in nearly seven years.** Al Jazeera reported on 27 July 2021 that arabica futures had risen about 35% since the end of June. The front-month price was the highest since October 2014. The frost cut the expected harvest: supply shifted left. This lesson gives you a four-step method to predict the effect of any shock like this one, and then applies it to a tax and a fashion."},
    goals:[
      "Use the four-step method to predict how a shock changes the equilibrium price and quantity",
@@ -519,7 +519,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Elasticity ===================== */
-  {id:"e2u14-l5", title:"Elasticity: how strongly people respond to prices", minutes:85,
+  {id:"e2u14-l5", title:"Elasticity", minutes:85,
    hook:{q:"A ferry company raises its fares by 10%. The number of trips sold falls by 3%. What happens to the company’s total fare revenue?", options:["It falls by about 3%","It falls by about 13%","It rises by about 7%","It stays exactly the same"], answer:2, reveal:"**It rises by about 7%.** Each ticket brings in 10% more, and only 3% fewer tickets are sold. New revenue = 1.10 × 0.97 = 1.067 times the old revenue: about 7% more. Passengers responded only weakly to the price, because they had few other ways to cross the water. How strongly buyers respond is called **elasticity**. This lesson shows you how to measure it with percentages, and why it decides what happens to revenue, taxes and prices."},
    goals:[
      "Explain price elasticity of demand in plain words",
@@ -650,7 +650,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 · Price controls: rent control and minimum wages ===================== */
-  {id:"e2u14-l6", title:"Price controls in debate: rent control and minimum wages", minutes:95,
+  {id:"e2u14-l6", title:"Rent control and minimum wages", minutes:95,
    hook:{q:"In February 2020, the German city-state of Berlin froze most rents, in a law meant to last five years. In 2021, Germany’s Federal Constitutional Court declared the law void. On what grounds?", options:["Studies had shown that it caused a housing shortage","Berlin had no power to make it, because federal law already covered rents","Landlords had not been asked their opinion","It broke a European Union rule on prices"], answer:1, reveal:"**Berlin had no power to make the law.** The court’s order was dated 25 March 2021 and published on 15 April 2021. It found that federal rules on rents already covered the subject, so a state could not add its own. The economic debate wasn’t settled in court. A 2022 study by the ifo Institute found that rents of covered apartments grew more slowly, but advertised apartments for rent fell sharply. This lesson looks at the evidence on rent control and minimum wages, on each side."},
    goals:[
      "Use the supply-and-demand model to predict what a price ceiling and a price floor do",
@@ -1169,7 +1169,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Externalities and how to fix them ===================== */
-  {id:"e2u14-l10", title:"Externalities: costs and benefits that fall on others", minutes:90,
+  {id:"e2u14-l10", title:"Externalities", minutes:90,
    hook:{q:"In 1991, Sweden became one of the first countries to tax carbon dioxide from fossil fuels. At about what rate did the tax start, per tonne of CO₂?", options:["25 Swedish kronor","250 Swedish kronor","2,500 Swedish kronor","25,000 Swedish kronor"], answer:1, reveal:"**250 kronor** (about 23 euros) a tonne, according to the Swedish government. In 2026 the rate for coal and natural gas was 1,520 kronor (about 138 euros) a tonne. The idea is old. In 1920 the economist Arthur Pigou argued that a tax can make people pay for the harm their activity does to others. This lesson explains why markets produce too much of some things and too little of others, and the tools used to fix that."},
    goals:[
      "Explain negative and positive externalities with examples",
@@ -1416,7 +1416,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · Information problems and behavioral economics ===================== */
-  {id:"e2u14-l12", title:"Hidden information and real-world choices: from used cars to nudges", minutes:95,
+  {id:"e2u14-l12", title:"Hidden information and nudges", minutes:95,
    hook:{q:"A large US company changed one thing in its retirement savings plan. Before, workers had to sign up to join. After, new workers were enrolled automatically unless they chose to leave. Among recently hired workers, participation was 37% before the change. What was it after?", options:["About 40%","About 55%","About 86%","100%"], answer:2, reveal:"**About 86%.** Brigitte Madrian and Dennis Shea reported this in the *Quarterly Journal of Economics* in 2001. The money, the choices and the rules were the same. Only the **default** changed: what happens if you do nothing. The simple model of a careful chooser who knows everything can’t explain such a large jump. This lesson looks at two ways real markets differ from that model. Often one side knows more than the other. And people don’t always choose as the model assumes."},
    goals:[
      "Explain asymmetric information, adverse selection and moral hazard with examples",

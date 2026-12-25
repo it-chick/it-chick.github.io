@@ -630,7 +630,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Appeals, and honest persuasion ===================== */
-  {id:"w1u10-l5", title:"Appeals for a cause, and honest persuasion", minutes:70,
+  {id:"w1u10-l5", title:"Appeals for a cause", minutes:70,
    hook:{q:"Researchers sent people one of two charity letters. One told the story of a 7-year-old girl. The other gave statistics about millions of people in need. Which letter raised more money?", options:["The statistics about millions","Both raised about the same","The story of one girl"], answer:2,
      reveal:"**The story of one girl.** In a study by Deborah Small, George Loewenstein and Paul Slovic, people gave about twice as much after reading about one girl, Rokia, as after reading the statistics. This power to move people is why appeals for good causes use stories. It is also why those stories must be true and told with respect. This lesson covers both."},
    goals:["Write an appeal for a cause: one story, correct numbers and a clear ask","Tell other people’s stories with consent and respect","Check any persuasive text with five honesty checks","Rewrite the starting message and compare it with your first version"],

@@ -17,7 +17,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e4u14-l1", title:"Markets and prices: supply, demand and what governments do", minutes:60,
+  {id:"e4u14-l1", title:"Markets and prices", minutes:60,
    hook:{q:"Many governments keep fuel prices below what fuel costs to supply. According to the IMF, how much did these **explicit** fossil-fuel subsidies cost worldwide in 2022?", options:["About 13 billion dollars","About 130 billion dollars","About 1.3 trillion dollars","About 13 trillion dollars"], answer:2, reveal:"**About 1.3 trillion dollars**, after more than doubling, according to the IMF’s 2023 update. Counting unpriced pollution as well, the IMF’s wider measure reached about 7 trillion dollars, or 7.1% of world GDP. Holding a price down is one of the most common things governments do, and one of the most debated. This lesson gives you the tools to see what it does: supply, demand and elasticity."},
    goals:[
      "Explain demand, supply and market equilibrium with an example",
@@ -168,7 +168,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e4u14-l2", title:"Measuring an economy: GDP, growth, inflation and jobs", minutes:60,
+  {id:"e4u14-l2", title:"Measuring an economy", minutes:60,
    hook:{q:"Which was the largest economy in the world in 2021?", options:["The United States, by every measure","China, by every measure","It depends on how you convert other currencies into dollars","Japan"], answer:2, reveal:"**It depends on the yardstick.** Converted at market exchange rates, the US economy (about 23.6 trillion dollars) was larger than China’s (about 18.2 trillion). Converted at purchasing power parity, which adjusts for lower prices in China, China’s was larger. It was about 28.8 trillion, or 18.9% of world output, against 15.5% for the United States (World Bank, International Comparison Program 2021). This lesson explains how economies are measured and which yardstick fits which question."},
    goals:[
      "Explain what GDP counts, using value added, and why the production, expenditure and income approaches give the same total",
@@ -311,7 +311,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e4u14-l3", title:"Trade: who gains, who loses, and what tariffs do", minutes:60,
+  {id:"e4u14-l3", title:"Trade and tariffs: who gains, who loses", minutes:60,
    hook:{q:"A country puts a 20% tariff on imported bicycles. Who hands the tariff money to that country’s customs service?", options:["The government of the exporting country","The foreign factory that made the bicycles","The importing firm in the country that set the tariff","Nobody: a tariff is a ban, not a payment"], answer:2, reveal:"**The importer**, a firm or person in the country that set the tariff, pays it at the border. Who bears the cost in the end is a different question: the tax incidence question from Lesson 1. The cost can be passed on to buyers as higher prices. The foreign seller may have to pay it by lowering the price. Or firms may absorb it and earn less profit. This lesson works out what tariffs and quotas really do, after a look at why countries trade at all."},
    goals:[
      "Explain comparative advantage through opportunity cost, and the main theories of why countries trade",
@@ -454,7 +454,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 ===================== */
-  {id:"e4u14-l4", title:"Money across borders: the balance of payments and exchange rates", minutes:65,
+  {id:"e4u14-l4", title:"Balance of payments and exchange rates", minutes:65,
    hook:{q:"Every international transaction is recorded twice in a country’s balance of payments, once as a credit and once as a debit. So what do all its accounts add up to?", options:["The trade deficit","Zero, apart from statistical errors and omissions","The country’s GDP","The central bank’s reserves"], answer:1, reveal:"**Zero**, in principle. Suppose a country buys more from abroad than it sells: a current account deficit. It must pay for the difference by borrowing from foreigners or selling them assets. That shows up on the financial account. In practice the data never balance exactly, so statisticians add a line called net errors and omissions. This is the key to reading deficits. A deficit doesn’t mean that money vanished. It is a choice about borrowing that may be sensible or dangerous."},
    goals:[
      "Read a balance of payments and explain why its accounts sum to zero",

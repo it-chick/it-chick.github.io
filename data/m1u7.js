@@ -1954,7 +1954,7 @@ ICA.addUnit({
   },
   {
    "id": "m1u7-l2",
-   "title": "Four bars: a small idea and a breath",
+   "title": "A melody in four bars",
    "minutes": 50,
    "goals": [
     "Make one idea, and repeat it with a change",

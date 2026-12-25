@@ -404,7 +404,7 @@ ICA.addUnit({
        "alt": "One goal in three boxes. The situation: at home, with dough that they made themselves. The action: a neighbor presses the dough and decides, bake it now or wait. Good enough: the loaf isn’t heavy in the middle, two times out of three.",
        "cap": "The baker’s new goal, taken apart. Read the boxes from top to bottom as one sentence."
       },
-      "If you’ve seen *Building your own small course*, you know these parts from the “finish line” that you wrote for yourself ({{study-own-course}}). Writing for other people adds two questions.",
+      "If you’ve seen *Building your own course*, you know these parts from the “finish line” that you wrote for yourself ({{study-own-course}}). Writing for other people adds two questions.",
       {
        "list": [
         "**Is it their goal too?** A class of newcomers may want to talk with a doctor, while the textbook wants the past tense. Ask first. You may be able to serve both.",
@@ -1261,7 +1261,7 @@ ICA.addUnit({
     {
      "h": "Why cutting is hard",
      "body": [
-      "The study from the first question was led by Gabrielle Adams. You may have met its toy bricks in *Choosing what to learn, and what to leave for later*. For somebody who plans a course, one detail is worth a second look. When people were reminded that removing was allowed, more of them found the simple answer.",
+      "The study from the first question was led by Gabrielle Adams. You may have met its toy bricks in *Choosing what to learn*. For somebody who plans a course, one detail is worth a second look. When people were reminded that removing was allowed, more of them found the simple answer.",
       "It’s a tendency, not a law. The useful part is the reminder. So write it at the top of your plan: **I’m allowed to take things out.**",
       "Teachers have extra reasons to keep everything. We love our subject. We fear the question that we didn’t cover. And we know how much there is, while beginners can’t see what’s missing."
      ]
@@ -1610,7 +1610,7 @@ ICA.addUnit({
   },
   {
    "id": "c1u2-l4",
-   "title": "What comes first? Order, and one new thing at a time",
+   "title": "What comes first?",
    "minutes": 55,
    "goals": [
     "Count the new things in a task, and bring the number down",

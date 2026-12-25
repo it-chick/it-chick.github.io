@@ -29,7 +29,7 @@ ICA.addUnit({
  "lessons": [
   {
    "id": "e2u25-l1",
-   "title": "What psychology studies, and how it differs from sociology",
+   "title": "What psychology studies",
    "minutes": 80,
    "hook": {
     "q": "In English, a word that you know but can’t find is “on the tip of your tongue”. A researcher compared 51 languages. In how many did people use the tongue to describe this feeling?",
@@ -442,7 +442,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u25-l2",
-   "title": "A short history with more than one starting place",
+   "title": "A short history of psychology",
    "minutes": 80,
    "hook": {
     "q": "By 1895, Mary Whiton Calkins had finished everything that Harvard University asked for in a doctorate in psychology. Her professors called her work excellent. What did Harvard do?",
@@ -480,7 +480,7 @@ ICA.addUnit({
        "list": [
         "**South and East Asia:** more than two thousand years ago, Buddhist teachers trained people to observe their own feelings and thoughts moment by moment. Their schools made long, ordered lists of mental states.",
         "**Greece:** Aristotle wrote a whole book about memory, and asked why one memory brings up another.",
-        "**Cairo, early 1000s:** in his *Book of Optics*, Ibn al-Haytham argued that seeing isn’t finished in the eye. We compare, remember and judge, so fast that we don’t notice. You met him in the lesson *Scholarship in the Islamic world, and how knowledge traveled*. Psychologists still study that idea, and the lesson *How the brain fills in what’s missing* comes back to it."
+        "**Cairo, early 1000s:** in his *Book of Optics*, Ibn al-Haytham argued that seeing isn’t finished in the eye. We compare, remember and judge, so fast that we don’t notice. You met him in the lesson *Scholarship in the Islamic world*. Psychologists still study that idea, and the lesson *How the brain fills in what’s missing* comes back to it."
        ]
       },
       "What was new in the 1800s was the attempt to **measure**. In 1850, Hermann von Helmholtz measured how fast a signal runs along a nerve. In 1860, Gustav Fechner published a book on how the strength of a light or a weight is related to the strength of what we feel. Wundt could build on both."
@@ -555,7 +555,7 @@ ICA.addUnit({
      "h": "Who was left out, and what grew from that",
      "body": [
       "For a long time, a small group of people chose the questions. Many women and people of color were refused places, degrees or jobs. In 1920, Francis Cecil Sumner became the first African American to earn a doctorate in psychology in the United States. He then built up the department at Howard University, where many Black psychologists were trained.",
-      "Psychology also did harm. Some psychologists used tests to rank peoples and to support unjust laws. The lesson *Intelligence: what tests measure, and a history of misuse* tells that story.",
+      "Psychology also did harm. Some psychologists used tests to rank peoples and to support unjust laws. The lesson *Intelligence tests and their misuse* tells that story.",
       "In many countries, people learned a psychology that had been made elsewhere, in another language. In the 1970s, **Virgilio Enriquez** in the Philippines asked what a psychology would be like if it began at home. He and his colleagues built it on Filipino words. One is *kapwa*: the self that is shared with others, so that the other person isn’t simply “other”. Work of this kind is often called **[[psych-indigenous-psychology|indigenous psychology]]**. Similar movements grew in India, Taiwan, Mexico and elsewhere."
      ]
     },
@@ -838,7 +838,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u25-l3",
-   "title": "How do you measure a mind? Reaction times, brain scans and questionnaires",
+   "title": "How do you measure a mind?",
    "minutes": 85,
    "hook": {
     "q": "In 2009, researchers put a salmon in a brain scanner, and showed it photos of people. A small spot in its brain seemed to react. What was special about this salmon?",
@@ -2070,7 +2070,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u25-l6",
-   "title": "Nerves and hormones: the body’s two kinds of message",
+   "title": "Nerves and hormones",
    "minutes": 85,
    "hook": {
     "q": "In a study in Zurich, women played a game about sharing money. Some had received a dose of testosterone, others a placebo, which looked the same but had none in it. Who made the **less** fair offers?",
@@ -2278,7 +2278,7 @@ ICA.addUnit({
         "psych-hormone"
        ]
       },
-      "In *Genes and surroundings: what twins can and can’t tell us*, we ask where the differences between people come from."
+      "In *What twins can tell us*, we ask where the differences between people come from."
      ]
     }
    ],
@@ -2516,7 +2516,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u25-l7",
-   "title": "Genes and surroundings: what twins can and can’t tell us",
+   "title": "What twins can tell us",
    "minutes": 85,
    "hook": {
     "q": "In twin studies, most of the differences in adult height within a group, often 70 to 80%, go along with genetic differences. So how much did the average height of South Korean women change over one century?",
@@ -3450,7 +3450,7 @@ ICA.addUnit({
   },
   {
    "id": "e2u25-l9",
-   "title": "Seeing and hearing: from light and sound to a world",
+   "title": "Seeing and hearing",
    "minutes": 90,
    "hook": {
     "q": "On a dark night, you see a very faint star out of the corner of your eye. You turn to look straight at it. What often happens?",
@@ -3477,7 +3477,7 @@ ICA.addUnit({
        "lead": "About a thousand years ago, the scholar Ibn al-Haytham, born in Basra, worked in Cairo on an old question: how do we see?"
       },
       "Some respected thinkers before him had taught that the eye sends out rays, like fingers that touch the world. Ibn al-Haytham looked for tests. When you stare at a very bright light, your eyes hurt, so something seems to come **in**. In a dark room with a small hole, the light of several lamps outside made several spots on the wall. When one lamp was covered, its spot went away. Light traveled in straight lines from things to the wall, and, he argued, to the eye.",
-      "You may know him from *Scholarship in the Islamic world, and how knowledge traveled* and from this unit’s short history. There you also met his second idea: the eye alone doesn’t see, and a quick judgment follows.",
+      "You may know him from *Scholarship in the Islamic world* and from this unit’s short history. There you also met his second idea: the eye alone doesn’t see, and a quick judgment follows.",
       "Here we follow the first part of the road, from the world to the brain. The judgment gets its own lesson: *How the brain fills in what’s missing*."
      ]
     },

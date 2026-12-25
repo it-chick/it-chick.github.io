@@ -363,7 +363,7 @@ ICA.addUnit({
     },
     {
       id:"e3u5-l8",
-      title:"Plain adjectives and nouns, and the plain style in writing",
+      title:"Plain adjectives and nouns",
       minutes:60,
       hook:{
         q:"[高]{たか}いです (it’s expensive) is polite. What is its plain form, the one you would say to a close friend?",
@@ -1521,7 +1521,7 @@ ICA.addUnit({
     },
     {
       id:"e3u5-l9",
-      title:"Shorter casual speech: dropped particles and contractions",
+      title:"Shorter casual speech",
       minutes:60,
       hook:{
         q:"A friend opens the fridge and says: 「あ、ケーキ、もう[食]{た}べちゃった。」 What does 食べちゃった mean?",
@@ -2609,7 +2609,7 @@ ICA.addUnit({
     },
     {
       id:"e3u5-l10",
-      title:"Quoting and opinions: ～という, ～って and ～とおもう",
+      title:"～という, ～って and ～とおもう",
       minutes:55,
       hook:{
         q:"You want to say “I think he’s a student.” Which is correct?",
@@ -2929,7 +2929,7 @@ ICA.addUnit({
     },
     {
       id:"e3u5-l6",
-      title:"Experiences and examples: ～たことがある and ～たり",
+      title:"～たことがある and ～たり",
       minutes:55,
       hook:{
         q:"A friend asks you: 「[富士山]{ふじさん}に[登]{のぼ}ったことがありますか。」 What does she want to know?",
@@ -3599,7 +3599,7 @@ ICA.addUnit({
     },
     {
       id:"e3u5-l7",
-      title:"Before and after: ～まえに, ～あとで and ～てから",
+      title:"～まえに, ～あとで and ～てから",
       minutes:55,
       hook:{
         q:"How do you say “before going to bed” in Japanese?",

@@ -27,7 +27,7 @@ ICA.addUnit({
   checkpoint:["d1u14-q02","d1u14-q08","d1u14-q10","d1u14-q14","d1u14-q20","d1u14-q26","d1u14-q32","d1u14-q38","d1u14-q44","d1u14-q50","d1u14-q56","d1u14-q69"],
   lessons:[
   /* ===================== LESSON 1 · Process models ===================== */
-  {id:"d1u14-l1", title:"Process models: the Double Diamond and design thinking", minutes:70,
+  {id:"d1u14-l1", title:"The Double Diamond and design thinking", minutes:70,
    hook:{q:"A company runs a two-day “design thinking” workshop with sticky notes, then says its new service is “user-centered”. What is most likely missing?", options:["Time with real users, and evidence that the ideas work","More sticky notes in different colors","A longer workshop of four days"], answer:0,
      reveal:"**Real users and evidence.** A process model is a map. A workshop can open up ideas, but it can’t show that the ideas work for the people who will use them. This lesson looks at the two best-known maps of the design process, what they get right, and where people have fairly criticized them."},
    goals:[
@@ -40,7 +40,7 @@ ICA.addUnit({
     {h:"Process, critique and other people", body:[
       {lead:"In Unit 1 you met the design loop and three steps of critique. This unit goes deeper, and adds the other people every designer works with."},
       "Most design is made with and for other people: clients, teammates, users and critics. This unit is about the ways of working that make those meetings useful.",
-      {ol:["Process models: the Double Diamond and design thinking","Research: places, people and similar designs","Moodboards: choosing a direction","Many ideas before one","Giving critique","Receiving feedback","Working with clients and briefs","Presenting your design","Version control for designers","Designing with real users","Practice: plan and run a critique","Practice: the final poster"]},
+      {ol:["The Double Diamond and design thinking","Research: places, people and similar designs","Moodboards: choosing a direction","Many ideas before one","Giving critique","Receiving feedback","Working with clients and briefs","Presenting your design","Version control for designers","Designing with real users","Practice: plan and run a critique","Practice: the final poster"]},
       "Almost everything works on paper and in the Design Lab. You need other people for some tasks. If you work alone, every lesson gives you a way to do it by yourself."
     ]},
     {h:"Your starting poster", body:[

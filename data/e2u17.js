@@ -583,7 +583,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 3, section 3.2 “The Laws of Nature and the Social Contract”", note:"Read it after this lesson. It covers Hobbes, Locke and Rousseau, with a case on applying Locke’s ideas to trade."}]
   },
   /* ===================== LESSON 7 · Consent, obligation and the critics ===================== */
-  {id:"e2u17-l7", title:"Consent, obligation and the critics of the contract", minutes:85,
+  {id:"e2u17-l7", title:"Consent, obligation and critics", minutes:85,
    hook:{q:"The Scottish philosopher David Hume (1748) compared a person who “consents” to their government by staying in the country to someone carried onto a ship while asleep. What was his point?", options:["Staying does not prove agreement, because leaving is so hard","Sailors should obey the captain","Governments are like ships that need one leader","People who travel abroad have no duty to obey"], answer:0, reveal:"**Staying does not prove agreement.** Hume said the sleeper, waking at sea, can only leave by jumping into the ocean. In the same way, most people cannot easily leave their country, so their staying is not real consent. This lesson asks why anyone should obey the law, and looks at the strongest criticisms of the social contract."},
    goals:[
      "Explain the problem of political obligation",
@@ -675,7 +675,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 2, section 2.1 “What Goals Should We Seek in Politics?” (the parts “What Is the Purpose of Government?” and “Non-Western and Feminist Critiques”)", note:"Read it after this lesson. It also discusses Gandhi’s philosophy of nonviolence."}]
   },
   /* ===================== LESSON 8 · Collective action ===================== */
-  {id:"e2u17-l8", title:"Collective action: why groups struggle to act together", minutes:85,
+  {id:"e2u17-l8", title:"Collective action", minutes:85,
    hook:{q:"In 1965 the economist Mancur Olson argued something surprising about groups that share an interest. What was it?", options:["Large groups are often harder to organize than small ones, even when more is at stake","Large groups always win because they have more votes","People never join groups unless forced","Only rich people form interest groups"], answer:0, reveal:"**Large groups are often harder to organize.** In a big group, each person’s effort makes little difference, and each can enjoy the result without helping. In a small group, each member’s share is large and others notice who doesn’t help. This lesson explains the free-rider problem, how groups solve it, and why it matters for states, interest groups and movements."},
    goals:[
      "Explain collective action problems and free riding with an everyday example",
@@ -762,7 +762,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 6, sections 6.4 “Collective Action Problems: The Problem of Incentives” and 6.5 “Resolving Collective Action Problems”", note:"Read it after this lesson. It adds the prisoner’s dilemma and more on Ostrom’s work."}]
   },
   /* ===================== LESSON 9 · Ideologies I ===================== */
-  {id:"e2u17-l9", title:"Ideologies (1): liberalism, conservatism, socialism and social democracy", minutes:90,
+  {id:"e2u17-l9", title:"Ideologies (1): the main families", minutes:90,
    hook:{q:"In the United States, “liberal” usually describes the center-left. In Australia, what kind of party is the Liberal Party?", options:["The main party of the center-right","A small communist party","The main green party","A party with no seats in parliament"], answer:0, reveal:"**The main party of the center-right.** The same word means different things in different countries. In much of Europe and Australia, “liberal” points to free markets and individual freedom. In the United States, it usually points to a larger role for government in reducing inequality. This lesson explains where four major ideologies come from, what each believes, and why labels travel badly."},
    goals:[
      "Define a political ideology and name its three parts",
@@ -862,7 +862,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 3, sections 3.3 “The Development of Varieties of Liberalism”, 3.5 “Contemporary Democratic Liberalism”, 3.6 “Contemporary Ideologies Further to the Political Left” and 3.7 “Contemporary Ideologies Further to the Political Right”", note:"Read it after this lesson. The textbook uses mostly US examples and labels, so remember how labels change between countries."}]
   },
   /* ===================== LESSON 10 · Ideologies II and the left–right scale ===================== */
-  {id:"e2u17-l10", title:"Ideologies (2): more families, and the limits of left and right", minutes:90,
+  {id:"e2u17-l10", title:"Ideologies (2): beyond left and right", minutes:90,
    hook:{q:"Where do the political words “left” and “right” come from?", options:["Where members sat in France’s National Assembly in 1789","The two sides of the British House of Commons in the 1600s","The seating of the first United States Congress","The two hands of a Roman senator’s vote"], answer:0, reveal:"**France, 1789.** During the French Revolution, members of the new National Assembly who supported the king’s power sat on the right of the chair. Those who wanted bigger changes sat on the left. The words spread around the world. This lesson meets four more ideological families, then asks what “left” and “right” mean today, and why one line is never enough."},
    goals:[
      "Describe four more ideologies, each with its best case and main criticisms",
@@ -1048,7 +1048,7 @@ ICA.addUnit({
    read:[{book:"ospol", where:"Chapter 2, section 2.1 “What Goals Should We Seek in Politics?” (the parts “Utilitarianism”, “Libertarianism” and “Rawls’s Theory of Justice”)", note:"Read it after this lesson. It also covers Marxism and non-Western critiques of these theories."}]
   },
   /* ===================== LESSON 12 · How political scientists know things ===================== */
-  {id:"e2u17-l12", title:"How political scientists know things, and what comes next", minutes:90,
+  {id:"e2u17-l12", title:"How political scientists know things", minutes:90,
    hook:{q:"Imagine a study finds that countries with more newspapers per person tend to have less corruption. What can we safely conclude?", options:["Newspapers reduce corruption","The two go together, but something else, such as wealth or education, might explain both","Corruption makes people stop reading newspapers","Nothing at all, because politics can’t be studied with data"], answer:1, reveal:"**They go together, but we don’t yet know why.** Richer, more educated countries may have both more newspapers and less corruption. Or less corruption may let a free press grow. Telling a pattern from a cause is one of the central skills in political science. This last lesson shows how political scientists test claims, then points you to Unit 21."},
    goals:[
      "Tell empirical questions from normative ones, and explain how each is answered",

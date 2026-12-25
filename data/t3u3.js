@@ -635,7 +635,7 @@ ICA.addUnit({
   },
 
   /* ===================== LESSON 7 · Clustering (old id l4) ===================== */
-  {id:"t3u3-l4", title:"Clustering: finding spellings that mean the same thing", minutes:80,
+  {id:"t3u3-l4", title:"Clustering", minutes:80,
    hook:{q:"OpenRefine’s first clustering method turns each value into a simple “key” and groups values with the same key. Which pair does it group together?", options:["“Port Ellis” and “Port Elis”","“Okafor, Amara” and “amara okafor”","“Port Ellis” and “Port-Ellis”","“Kerrow” and “Kerow”"], answer:1, reveal:"**“Okafor, Amara” and “amara okafor”.** The key is made by making every letter small, removing punctuation and sorting the words, so both become `amara okafor`. A typo changes the letters, so it gets a different key. So does the hyphen in “Port-Ellis”: removing it glues the words into `portellis`. Looser methods catch typos, with more risk of wrong matches. This lesson shows how each method works, and why you decide every merge yourself."},
    goals:[
      "Explain what clustering does in OpenRefine, and why every suggested merge needs a human decision",

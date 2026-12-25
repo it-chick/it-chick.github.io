@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 ===================== */
-  {id:"e1u5-l1", title:"What academic Japanese is, and how this half works", minutes:45,
+  {id:"e1u5-l1", title:"What academic Japanese is", minutes:45,
    hook:{q:"At many Japanese universities, who takes a first-year class or workshop on how to write a report (レポート)?", options:["Only international students","Only students who failed a writing test","Many students, including people who grew up speaking Japanese","Nobody: high school already teaches it"], answer:2, reveal:"**Many students, Japanese speakers included.** A university レポート is a new kind of text for almost everyone. Many universities run first-year ([初年次]{しょねんじ}) writing classes and publish free guides, because the style is so different from the [作文]{さくぶん} and [感想文]{かんそうぶん} (essays about your feelings) that students wrote at school. So if academic Japanese feels hard, you are not alone. This lesson explains what academic Japanese is and how this half of the elective works."},
    goals:[
      "Explain what academic Japanese is and how it differs from everyday spoken Japanese",
@@ -155,7 +155,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 ===================== */
-  {id:"e1u5-l2", title:"です・ます体 and である体: choosing and converting", minutes:50,
+  {id:"e1u5-l2", title:"です・ます体 and である体", minutes:50,
    hook:{q:"A student wants to rewrite 「この[割合]{わりあい}は[高]{たか}いです。」 (“This proportion is high.”) in the plain である style for a report. Which version is correct?", options:["この[割合]{わりあい}は[高]{たか}いである。","この[割合]{わりあい}は[高]{たか}い。","この[割合]{わりあい}は[高]{たか}いだ。","この[割合]{わりあい}は[高]{たか}くある。"], answer:1, reveal:"**この割合は高い。** An い-adjective is already a complete plain sentence ending, so you drop です. It’s easy to write 「高いである」 or 「高いだ」, but both are mistakes. である and だ attach to nouns and な-adjectives, not to い-adjectives. This lesson shows when to use each style and how to convert every kind of sentence between them."},
    goals:[
      "Explain the difference between です・ます体 and である体, and what 常体 and 普通体 mean",
@@ -296,7 +296,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 ===================== */
-  {id:"e1u5-l3", title:"書き言葉 and 話し言葉: written words and spoken words", minutes:55,
+  {id:"e1u5-l3", title:"書き言葉 and 話し言葉", minutes:55,
    hook:{q:"Which of these potential forms (“can…”) is fine in a formal report?", options:["[見]{み}れる (can see)","[来]{こ}れる (can come)","[書]{か}ける (can write)","[食]{た}べれる (can eat)"], answer:2, reveal:"**書ける.** 見れる, 来れる and 食べれる are ら抜き言葉: the ら of 見られる, 来られる and 食べられる has been dropped. They are very common in conversation, but formal writing uses the full forms. 書ける is different. 書く belongs to the other verb group, whose normal potential form is ～える (書ける, 読める, 行ける), so nothing is missing. This lesson shows you how to tell them apart, and which other spoken words to change in a report."},
    goals:[
      "Explain the difference between 書き言葉 and 話し言葉, and why it is separate from politeness",
@@ -592,7 +592,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 ===================== */
-  {id:"e1u5-l5", title:"Sentence endings, hedging, pointing words and connectors", minutes:55,
+  {id:"e1u5-l5", title:"Sentence endings and connectors", minutes:55,
    hook:{q:"A student ends a report with 「この[政策]{せいさく}は[失敗]{しっぱい}だったと[思]{おも}う。」 (“I think this policy was a failure.”). What would a teacher most likely suggest?", options:["Make it stronger: 「[本当]{ほんとう}に[失敗]{しっぱい}だったと[強]{つよ}く[思]{おも}う。」","Show the reasons, and end with something like 「～と[考]{かんが}えられる」","Make it polite: 「[失敗]{しっぱい}だったと[思]{おも}います。」","Remove every opinion from the report"], answer:1, reveal:"**Show the reasons and use a more careful ending.** ～と思う sounds like a personal feeling, so the reader asks “why?”. Reports are expected to argue from evidence, and endings such as ～と考えられる present a judgment that follows from reasons. Opinions are allowed; they just need support. This lesson shows how sentence endings signal how sure you are, and how pointing words and connectors hold a text together."},
    goals:[
      "Explain how sentence endings (文末表現) show how certain a writer is",

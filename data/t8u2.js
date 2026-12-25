@@ -766,7 +766,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u2-l2",
-   "title": "Thousands of characters, one small keyboard: how Japanese and Chinese typing works",
+   "title": "How Japanese and Chinese typing works",
    "minutes": 55,
    "goals": [
     "Explain the three steps of an input method: type, choose, confirm",
@@ -1230,7 +1230,7 @@ ICA.addUnit({
   {
    "id": "t8u2-l3",
    "read": [{"book":"eling", "where":"Chapter 1, section 1.8 “How do ChatBots Synthesize Sentences?”", "note":"From Markov’s counting of letters to today’s chatbots, step by step. The last part describes hard working conditions, with disturbing content."}],
-   "title": "The phone that finishes your sentence: prediction and autocorrect",
+   "title": "Prediction and autocorrect",
    "minutes": 50,
    "goals": [
     "Work out which word autocorrect will choose, and why",
@@ -1256,7 +1256,7 @@ ICA.addUnit({
        "lead": "Say this sentence, and stop: “Thank you very …” You’ve already heard the next word."
       },
       "In 1913, the Russian mathematician Andrei Markov took 20,000 letters from Pushkin’s verse novel *Eugene Onegin* and studied them by hand. He wanted to see how the kind of letter that comes next depends on the letters before it. It was the first time that he had tried his theory on a text. In 1951, Claude Shannon, an engineer in the United States, asked people to guess the next letter of an English text, again and again. They were often right. Language is full of patterns, and patterns can be counted.",
-      "**[[lang-word-prediction|Word prediction]]** uses this. It looks at what you’ve written and offers likely next words. The simplest kind only counts pairs. A run of two, three or more words that is counted in this way is called an **[[lang-ngram|n-gram]]**. The *n* stands for the number of words. If you’d like to build such a counter with a pencil, *How a language model writes, and why it makes things up* does it with eight short notices.",
+      "**[[lang-word-prediction|Word prediction]]** uses this. It looks at what you’ve written and offers likely next words. The simplest kind only counts pairs. A run of two, three or more words that is counted in this way is called an **[[lang-ngram|n-gram]]**. The *n* stands for the number of words. If you’d like to build such a counter with a pencil, *How a language model writes* does it with eight short notices.",
       "Counting has a weak side. What’s common gets suggested, what’s suggested gets chosen, and so it becomes even more common. A word that the phone has never seen isn’t offered at all. Phones today use neural networks that look at more words, and at groups of similar words. The basic question is still the same: what usually comes next?",
       {
        "key": "Prediction doesn’t begin with meaning. It begins with counting what usually follows."
@@ -1678,7 +1678,7 @@ ICA.addUnit({
   },
   {
    "id": "t8u2-l4",
-   "title": "From a photo to text: how machines read print and handwriting",
+   "title": "From a photo to text",
    "minutes": 55,
    "goals": [
     "Describe the steps from a photo of a page to text that you can search",
@@ -2142,7 +2142,7 @@ ICA.addUnit({
   {
    "id": "t8u2-l5",
    "read": [{"book":"unicook", "where":"Chapter 3, section 3.9 “Pitfall: Canonical equivalence”", "note":"Three ways to store the letter Å, and how a computer can treat them as one. Fairly technical."}, {"book":"r4ds", "where":"Chapter 14, section 14.6 “Non-English text”", "note":"The parts “Letter variations” and “Locale-dependent functions” show the same problems in the programming language R, with Turkish and Czech."}],
-   "title": "Finding and sorting words: why alphabetical order isn’t simple",
+   "title": "Finding and sorting words",
    "minutes": 55,
    "goals": [
     "Explain why the same words have different orders in different languages",
@@ -2623,7 +2623,7 @@ ICA.addUnit({
   {
    "id": "t8u2-l6",
    "read": [{"book":"eling", "where":"Chapter 2, section 2.4 “The power of names”", "note":"What names mean to people. One example is a letter written as 7, which a government didn’t allow in a name. It mentions Canada’s residential schools."}],
-   "title": "“Please enter a valid name”: forms that don’t fit people",
+   "title": "“Please enter a valid name”",
    "minutes": 50,
    "goals": [
     "Describe five ways in which names differ around the world",

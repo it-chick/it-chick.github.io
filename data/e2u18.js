@@ -16,7 +16,7 @@ ICA.addUnit({
   ],
   lessons:[
   /* ===================== LESSON 1 · What constitutions do ===================== */
-  {id:"e2u18-l1", title:"What constitutions do: the rules about the rules", minutes:75,
+  {id:"e2u18-l1", title:"What constitutions do", minutes:75,
    hook:{q:"One of these countries has no single document called “the constitution”. Which one?", options:["India","The United Kingdom","Japan","South Africa"], answer:1, reveal:"**The United Kingdom.** Its constitution is spread across ordinary laws, court decisions and long-standing habits called conventions. New Zealand and Israel are similar. India, Japan and South Africa each have one main written document. Both kinds do the same basic jobs, and this lesson explains what those jobs are."},
    goals:[
      "Say what Units 20–23 of the Social Science Primers cover, and where this unit fits",
@@ -138,7 +138,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Changing constitutions ===================== */
-  {id:"e2u18-l2", title:"Changing a constitution: amendment and entrenchment", minutes:75,
+  {id:"e2u18-l2", title:"Changing a constitution", minutes:75,
    hook:{q:"Japan’s constitution came into force in 1947. How many times has it been amended since then?", options:["Never","3 times","18 times","More than 50 times"], answer:0, reveal:"**Never.** Changing it needs two-thirds of all members in each house of the Diet and then a majority in a national referendum. That has never happened. India’s constitution, which came into force in 1950, has been amended more than 100 times. This lesson explains why some constitutions change often and others almost never."},
    goals:[
      "Explain why constitutions are usually harder to change than ordinary laws",
@@ -248,7 +248,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Unitary, federal and devolved states ===================== */
-  {id:"e2u18-l3", title:"Unitary, federal and devolved states: dividing power between places", minutes:75,
+  {id:"e2u18-l3", title:"Unitary, federal and devolved states", minutes:75,
    hook:{q:"The Forum of Federations, an international body that studies federal countries, counts roughly 25 of them. About what share of the world’s people live in them?", options:["About 10%","About 25%","About 40%","About 70%"], answer:2, reveal:"**About 40 percent.** Federal countries are a small share of the world’s states, but they include very large ones: India, the United States, Brazil, Mexico, Nigeria and Pakistan, among others. This lesson explains what makes a country federal, and how it differs from a unitary state with regions."},
    goals:[
      "Explain the difference between a unitary state and a federal state",
@@ -475,7 +475,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Parliamentary systems ===================== */
-  {id:"e2u18-l5", title:"Parliamentary systems: how governments form and fall", minutes:80,
+  {id:"e2u18-l5", title:"Parliamentary systems", minutes:80,
    hook:{q:"On 28 March 1979, the United Kingdom’s government lost a vote of no confidence in the House of Commons, and an election followed. By how many votes did it lose?", options:["One vote","Ten votes","Fifty votes","More than a hundred votes"], answer:0, reveal:"**One vote: 311 to 310.** Twenty years later, in April 1999, India’s government also lost a confidence vote in the Lok Sabha by a single vote, 269 to 270. In parliamentary systems, the government needs the legislature’s support every day it stays in office. This lesson explains how that works."},
    goals:[
      "Describe the chain of accountability in a parliamentary system",
@@ -706,7 +706,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · Coalitions and minority governments ===================== */
-  {id:"e2u18-l7", title:"When no party wins: coalitions and minority governments", minutes:80,
+  {id:"e2u18-l7", title:"Coalitions and minority governments", minutes:80,
    hook:{q:"After Belgium’s election in June 2010, no party came close to a majority. How long did it take to form a new government?", options:["About 30 days","About 100 days","About 300 days","About 540 days"], answer:3, reveal:"**About 540 days.** Belgium’s parties needed 541 days to agree on a new government, which took office in December 2011. Meanwhile, the outgoing ministers ran the country as a temporary “caretaker” government. Most formations are much faster, but they all raise the same question: what happens when no party wins a majority? This lesson answers it."},
    goals:[
      "Explain why many parliaments have no single-party majority",
@@ -822,7 +822,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Legislatures ===================== */
-  {id:"e2u18-l8", title:"Legislatures: what they do, and why some have two chambers", minutes:80,
+  {id:"e2u18-l8", title:"Legislatures", minutes:80,
    hook:{q:"The Inter-Parliamentary Union (IPU) counts 189 national parliaments. About how many of them have two chambers?", options:["About 20","About 80","About 130","About 180"], answer:1, reveal:"**About 80.** In December 2026 the IPU listed 82 parliaments with two chambers and 107 with one. Large and federal countries often have two; many small countries have one. This lesson explains what legislatures do, how a bill becomes a law, and why the number of chambers matters."},
    goals:[
      "Describe the main jobs of a legislature, including oversight",
@@ -933,7 +933,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Executives, civil services and local government ===================== */
-  {id:"e2u18-l9", title:"Executives, civil services and local government: who carries out decisions", minutes:80,
+  {id:"e2u18-l9", title:"Who carries out decisions", minutes:80,
    hook:{q:"Imperial China chose many of its officials through written examinations for about 1,300 years. In which year were the exams abolished?", options:["1644","1850","1905","1949"], answer:2, reveal:"**1905.** The exams began under the Sui dynasty around 605 and were abolished in 1905, near the end of the Qing dynasty. They are the oldest large example of choosing officials by merit. Today most countries use some version of the idea. This lesson looks at the people who carry out government decisions, from cabinet ministers to local councils."},
    goals:[
      "Tell the political executive from the permanent civil service",
@@ -1044,7 +1044,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 10 · Regime types ===================== */
-  {id:"e2u18-l10", title:"Regime types: democracy, autocracy and the space between", minutes:80,
+  {id:"e2u18-l10", title:"Democracy, autocracy and in between", minutes:80,
    hook:{q:"The Varieties of Democracy (V-Dem) project sorts every country into one of four regime types. Which of these is NOT one of its four?", options:["Closed autocracy","Electoral autocracy","Military democracy","Liberal democracy"], answer:2, reveal:"**Military democracy** is not one of them. V-Dem’s “Regimes of the World” uses closed autocracy, electoral autocracy, electoral democracy and liberal democracy. Look at the middle two. Many countries hold elections but are not democracies. This lesson shows how political scientists sort regimes. It also shows why the space in the middle matters."},
    goals:[
      "Tell a regime from a government and a state",
@@ -1160,7 +1160,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Democratization, backsliding and measuring democracy ===================== */
-  {id:"e2u18-l11", title:"How regimes change, and how democracy is measured", minutes:85,
+  {id:"e2u18-l11", title:"How regimes change", minutes:85,
    hook:{q:"Freedom House’s yearly report *Freedom in the World* gives each country a score. What is the highest possible score?", options:["10","40","60","100"], answer:3, reveal:"**100.** Up to 40 points come from political rights and up to 60 from civil liberties. Other well-known indices use different scales: the EIU Democracy Index runs from 0 to 10, and V-Dem’s main indices from 0 to 1. Because they measure in different ways, they don’t always agree. This lesson explains how regimes change, and how to read these numbers carefully."},
    goals:[
      "Describe Huntington’s waves of democracy. Give examples of changes in several regions",
@@ -1272,7 +1272,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · Comparing two countries ===================== */
-  {id:"e2u18-l12", title:"Putting it together: comparing two countries’ institutions", minutes:85,
+  {id:"e2u18-l12", title:"Comparing two countries’ institutions", minutes:85,
    hook:{q:"Which single fact tells you the most about whether a legislature can remove a country’s government between elections?", options:["Whether the country has a monarch","Whether the country is federal","Whether the head of government needs the legislature’s confidence","How many chambers the legislature has"], answer:2, reveal:"**Whether the head of government needs the legislature’s confidence.** That is what separates parliamentary from presidential systems. A monarch, federalism or a second chamber can matter for other questions, but not for this one. Each design choice in this unit answers a different question. This lesson brings them together to compare two imaginary countries."},
    goals:[
      "Use a checklist of questions from this unit to describe any country’s institutions",

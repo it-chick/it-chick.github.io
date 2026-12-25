@@ -185,7 +185,7 @@ ICA.addUnit({
   lessons:[
     {
       id:"t5u2-l1",
-      title:"From vague to clear: goal, audience, context and limits",
+      title:"From vague to clear prompts",
       minutes:55,
       hook:{
         q:"In a study from 2002, people read tricky sentences aloud and tried to make the meaning clear with their voice. How often did the listener choose the wrong meaning?",
@@ -475,7 +475,7 @@ ICA.addUnit({
     },
     {
       id:"t5u2-l2",
-      title:"Showing, not just telling: small examples",
+      title:"Prompts with examples",
       minutes:55,
       hook:{
         q:"In 2022, researchers gave AI models a few solved examples before each task. Then they replaced the correct answers in the examples with random ones. What happened to the results?",
@@ -1368,7 +1368,7 @@ ICA.addUnit({
     },
     {
       id:"t5u2-l5",
-      title:"Working in rounds: judge the draft, then steer it",
+      title:"Improving the draft step by step",
       minutes:65,
       hook:{
         q:"Researchers gave AI models the same tasks in two ways: all the details in one message, or a little at a time over several messages. What happened when the details came a little at a time?",

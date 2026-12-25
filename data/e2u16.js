@@ -143,7 +143,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 2 · Banks and money creation ===================== */
-  {id:"e2u16-l2", title:"Banks: deposits, loans and how lending creates money", minutes:75,
+  {id:"e2u16-l2", title:"Banks, and how lending creates money", minutes:75,
    hook:{q:"Imagine a bank lends Amara 500,000 naira to expand her bakery. The money appears in her account the same day. Where did it come from?", options:["From other customers’ savings, which the bank moved into her account","From banknotes stored in the bank’s vault","The bank created it: it wrote a new deposit into her account when it made the loan","From the government’s budget"], answer:2, reveal:"**The bank created it.** When a bank makes a loan, it adds the same amount to the borrower’s account as a new deposit. No one else’s balance goes down. The Bank of England explained this in a well-known 2014 article. This lesson shows how it works with a simple balance sheet, and what stops banks from creating money without limit."},
    goals:[
      "Read a simple bank balance sheet: assets, liabilities and capital",
@@ -260,7 +260,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 3 · Interest rates ===================== */
-  {id:"e2u16-l3", title:"Interest rates: simple, compound, nominal and real", minutes:75,
+  {id:"e2u16-l3", title:"Interest rates", minutes:75,
    hook:{q:"A bank pays 3% interest a year on savings, and prices rise by 7% that year. What happens to the buying power of the saved money?", options:["It grows by 3%","It grows by 10%","It stays the same","It falls by about 4%"], answer:3, reveal:"**It falls by about 4%.** The account grows by 3%, but prices grow by 7%, so the money buys less than before. The 3% is the **nominal** rate; after inflation, the **real** rate is about −4%. This lesson works through simple and compound interest step by step, then nominal and real rates."},
    goals:[
      "Explain what an interest rate is, from the borrower’s and the lender’s side",
@@ -372,7 +372,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 4 · Central banks ===================== */
-  {id:"e2u16-l4", title:"Central banks: what they do and who they answer to", minutes:75,
+  {id:"e2u16-l4", title:"Central banks", minutes:75,
    hook:{q:"In many countries, the government sets taxes and spending, but an unelected central bank sets the key interest rate. Why do many countries arrange it this way?", options:["Because governments are not allowed to understand interest rates","To stop politicians from using cheap money to win elections, which tends to cause inflation later","Because central banks are private companies that own the currency","Because international law requires it"], answer:1, reveal:"**To protect the value of money from short-term political pressure.** Cutting interest rates before an election can feel good at first, but it can lead to higher inflation later. Many countries therefore give an independent central bank a clear goal and let it choose how to reach it. This lesson looks at what central banks do, the goals several of them have, and the debate about how independent they should be."},
    goals:[
      "Describe the main jobs of a central bank, including lender of last resort",
@@ -487,7 +487,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 5 · Monetary policy tools ===================== */
-  {id:"e2u16-l5", title:"Monetary policy: the policy rate, QE and how they reach prices", minutes:80,
+  {id:"e2u16-l5", title:"Monetary policy", minutes:80,
    hook:{q:"A central bank raises its key interest rate today. When does it expect the full effect on inflation?", options:["The same day","Within a week","Usually a year or more later","Never: interest rates don’t affect prices"], answer:2, reveal:"**Usually a year or more later.** A rate change passes step by step through banks, borrowers, firms and prices, and each step takes time. That is why central banks must act on forecasts as well as on today’s inflation. This lesson follows that chain, then looks at what central banks do when rates are already near zero."},
    goals:[
      "Explain what a policy rate is and how a central bank keeps market rates close to it",
@@ -604,7 +604,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 6 · Stocks and bonds ===================== */
-  {id:"e2u16-l6", title:"Financial markets: stocks, bonds and why prices move", minutes:75,
+  {id:"e2u16-l6", title:"Stocks, bonds and why prices move", minutes:75,
    hook:{q:"Interest rates across the economy rise. What usually happens to the prices of bonds that people already own?", options:["They rise","They fall","They stay the same, because the bond’s payments are fixed","They double"], answer:1, reveal:"**They fall.** An old bond pays a fixed amount. When new bonds pay more, nobody will pay the full old price for the old bond, so its price drops until its return matches the new rates. This lesson explains how bonds and stocks work and why their prices move. It explains how these markets work and doesn’t give investment advice."},
    goals:[
      "Explain what a stock and a bond are, and how they differ",
@@ -723,7 +723,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 7 · Financial crises ===================== */
-  {id:"e2u16-l7", title:"Financial crises: bank runs, 2008 and the rules that followed", minutes:80,
+  {id:"e2u16-l7", title:"Financial crises", minutes:80,
    hook:{q:"In March 2023, depositors of Silicon Valley Bank in the United States tried to withdraw more than 40 billion dollars in a single day. What made a run this fast possible?", options:["The bank had no deposits at all","Many depositors could move money in minutes by phone, and news spread fast online","The central bank ordered everyone to withdraw","Banknotes had run out across the country"], answer:1, reveal:"**Fast apps and fast news.** In the past, a bank run meant long lines outside a branch. In 2023, many depositors could move their money with a few taps, and worry spread quickly online. The bank was closed the next day. This lesson explains why runs happen, what went wrong in 2008, and how deposit insurance and capital rules try to prevent crises."},
    goals:[
      "Explain how a bank run works, and the difference between a liquidity problem and a solvency problem",
@@ -842,7 +842,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 8 · Taxes ===================== */
-  {id:"e2u16-l8", title:"Taxes: kinds of tax, who pays and who really bears them", minutes:75,
+  {id:"e2u16-l8", title:"Taxes, and who really pays them", minutes:75,
    hook:{q:"Lin’s salary rises and pushes her into a higher income tax bracket. A friend warns: “Now all your income will be taxed at the higher rate, so you’ll take home less.” Is the friend right, in a typical bracket system?", options:["Yes: crossing a bracket raises the rate on all income","No: only the income above the bracket line is taxed at the higher rate","Yes, but only for one year","It depends on whether she is paid in cash"], answer:1, reveal:"**No.** In a typical bracket system, the higher rate applies only to the part of income above the line. Her take-home pay still rises. This mix-up between the **marginal** rate and the **average** rate is very common. This lesson explains kinds of taxes, progressive and regressive taxes, and who really bears a tax. It explains how taxes work; it doesn’t give tax advice."},
    goals:[
      "Tell direct taxes from indirect taxes, with examples",
@@ -954,7 +954,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 9 · Budgets, deficits and debt ===================== */
-  {id:"e2u16-l9", title:"Government budgets: deficits, debt and the debt-to-GDP ratio", minutes:75,
+  {id:"e2u16-l9", title:"Government budgets, deficits and debt", minutes:75,
    hook:{q:"A government’s budget deficit falls this year, from 6% of GDP to 4%. What happens to its total debt this year?", options:["It falls","It still rises, because a deficit, even a smaller one, adds to the debt","It stays the same","It disappears"], answer:1, reveal:"**It still rises.** A deficit is the amount borrowed in one year; the debt is the total owed from all past years. As long as there is a deficit, the debt grows, just more slowly. This lesson separates these two ideas, the flow and the stock, and shows how to measure debt against the size of the economy."},
    goals:[
      "Read a simple government budget, including its overall and primary balance",
@@ -1205,7 +1205,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 11 · Stabilizers and stimulus ===================== */
-  {id:"e2u16-l11", title:"Fiscal policy in booms and slumps: stabilizers, stimulus and austerity", minutes:80,
+  {id:"e2u16-l11", title:"Fiscal policy in booms and slumps", minutes:80,
    hook:{q:"A recession starts. Without any new law or vote, a government’s deficit grows quickly. Why?", options:["Someone made a mistake in the accounts","Tax revenue falls and spending on benefits rises by themselves when incomes and jobs fall","The central bank orders the government to spend more","Deficits always rise at the start of a year"], answer:1, reveal:"**Taxes fall and benefits rise by themselves.** People earn less, so they pay less income tax and VAT. More people lose jobs, so more claim unemployment benefits. These automatic changes cushion the fall in spending. This lesson looks at these automatic stabilizers, then at deliberate stimulus and the long debate about austerity."},
    goals:[
      "Explain how automatic stabilizers work, with an example",
@@ -1314,7 +1314,7 @@ ICA.addUnit({
    ]
   },
   /* ===================== LESSON 12 · Redistribution, and where next ===================== */
-  {id:"e2u16-l12", title:"Inequality and redistribution, and where to go next", minutes:80,
+  {id:"e2u16-l12", title:"Inequality and redistribution", minutes:80,
    hook:{q:"In 1975 the economist Arthur Okun described moving income from richer to poorer people through taxes and transfers. What did he compare it to?", options:["A sealed pipeline that loses nothing","Carrying water in a leaky bucket","Pouring water from a bigger glass into a smaller one, with no cost","A river that always flows downhill"], answer:1, reveal:"**A leaky bucket.** Okun argued that some income is lost on the way, through running costs and weaker incentives. Society must decide how much loss is worth accepting for more equality. Later research has argued about how big the leaks really are. This lesson looks at the tools governments use to change who gets what, how to measure their effect, and that debate. It ends with a look back at the whole Economics primer and where to go next."},
    goals:[
      "Tell market income from disposable income, and measure how taxes and transfers change the gap between rich and poor",

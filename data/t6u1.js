@@ -1059,7 +1059,7 @@ ICA.addUnit({
     },
     {
       id:"t6u1-l4",
-      title:"Who may do what: accounts, roles and permissions",
+      title:"Accounts, roles and permissions",
       minutes:55,
       goals:[
         "Tell an account, a role and a permission apart",
@@ -1349,7 +1349,7 @@ ICA.addUnit({
     },
     {
       id:"t6u1-l5",
-      title:"Joining, moving and leaving: the life of a work account",
+      title:"The life of a work account",
       minutes:55,
       goals:[
         "Follow a work account from the first day to the last",

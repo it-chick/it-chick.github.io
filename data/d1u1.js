@@ -1135,7 +1135,7 @@ ICA.addUnit({
   },
   /* ===================== LESSON 8 · Honest and accessible from day one ===================== */
   {id:"d1u1-l8",
-  read: [{book:"commprac", where:"Chapter 3, section 3.8 “Context #3: Advertising”", note:"Ways that ads mislead without a false word."}, {book:"mdn", where:"Chapter 9, section 9.1 “What is accessibility?”", note:"Read the parts about the groups of people. Some of the numbers are older than the lesson’s."}], title:"Honest and accessible from day one", minutes:65,
+  read: [{book:"commprac", where:"Chapter 3, section 3.8 “Context #3: Advertising”", note:"Ways that ads mislead without a false word."}, {book:"mdn", where:"Chapter 9, section 9.1 “What is accessibility?”", note:"Read the parts about the groups of people. Some of the numbers are older than the lesson’s."}], title:"Accessible from day one", minutes:65,
    hook:{q:"The World Health Organization estimates how many people in the world experience significant disability. About how many is it?", options:["About 1 in 100","About 1 in 20","About 1 in 6","About 1 in 2"], answer:2,
      reveal:"**About 1 in 6:** an estimated 1.3 billion people, or 16% of the world’s population, according to the WHO. Many more people have trouble seeing or reading a design at some moment: in bright sun, on a small screen, when tired, or in a second language. Designing for them is part of doing the job."},
    goals:[

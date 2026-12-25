@@ -1352,7 +1352,7 @@ ICA.addUnit({
    read:[{book:"commprac", where:"Chapter 4 “Listening”, Section 4.4 “Becoming A Better Listener”", note:"Listening skills for the moment someone gives you feedback."}]
   },
   /* ===================== LESSON 10 · Calming a heated moment ===================== */
-  {id:"a1u7-l10", title:"Calming a heated moment", minutes:55,
+  {id:"a1u7-l10", title:"When a conversation gets heated", minutes:55,
    hook:{q:"Someone is shouting at you about a problem. Which phrase usually makes things worse?", options:["“You’ve been waiting a long time.”","“Calm down.”","“Let me see what I can do.”","“I can hear this is really frustrating.”"], answer:1,
      reveal:"**“Calm down.”** It sounds like you are judging the person’s feelings, and most people get angrier. The other three phrases show that you have heard them, or that you will act. This lesson shows how to lower the heat with your voice, your words and, when needed, a break."},
    goals:[
