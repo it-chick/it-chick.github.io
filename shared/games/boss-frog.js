@@ -51,9 +51,9 @@ root.AdvBoss.add("frog", {title: "The sinking lily pads", types: ["sort", "match
     hull(A, cx - 5, y - 30, 48, 11); A.ob(cx - 6, y - 44, 2, 4, "#8c5c3e"); A.ob(cx - 22, y - 57, 34, 14, "#fff6e0"); A.box(cx - 22, y - 44, 34, 1, "#e6d2a8"); A.ob(cx - 11, y - 54, 5, 7, "#d9644a"); A.ob(cx - 4, y - 54, 5, 7, "#4a7fb5"); A.box(cx - 10, y - 52, 3, 1, "#fff6e0"); A.box(cx - 3, y - 52, 3, 1, "#fff6e0");
     jetty(A, cx, y - 18, y - 2, 18, false); A.ob(cx - 12, y - 22, 2, 24, "#8c5c3e"); A.ob(cx - 18, y - 23, 8, 2, "#8c5c3e"); A.lamp(cx - 17, y - 11);
     pad(A, cx + 23, y - 18, 15, 7, LEAF, 1); pad(A, cx + 34, y - 28, 12, 6, LEAF, 1); flower(A, cx + 34, y - 28); pad(A, cx - 33, y - 20, 13, 6, LEAF, 1); reeds(A, cx - 47, y - 13, 3); }},
-  lines: {hello: "“Ribbit! Welcome to my pond library. Hop from pad to pad and follow my boat.<br><b>Careful: the wrong pads sink!</b>”", go: "Try me!",
-    next: ["“Dry feet! Not bad at all. Next, my pads will play hide-and-seek.”", "“Ribbit! Last round. This time I will help you. I am right... sometimes!”"],
-    lose: "“Blub! That was your last egg. Dry your feet and take three new ones.”", later: "“Come back any time. My pond isn’t going anywhere.”", bye: "“You read before you hop. That makes you the best guest of my library!”"},
+  lines: {hello: "“Ribbit! Welcome to my pond library. Follow my boat, and hop on the lily pad with the right answer.<br><b>Be careful, because the wrong ones sink!</b>”", go: "I’ll be careful!",
+    next: ["“Your feet are still dry! In the next round, my lily pads will dive and come up somewhere else.”", "“In the last round, I’ll sit on a pad and tell you that it’s the right one. But I’m only right about half the time!”"],
+    lose: "“Blub! That was your last egg. Dry your feet, take three new ones, and we’ll try this round again.”", later: "“That’s fine! You can come back to my pond any time.”", bye: "“You’re the best guest my library has ever had, and you didn’t even get my books wet!”"},
   make: function(S, B, H){
   var A = H.A, P = H.P, md = function(t){ return whole(H.md(t)); }, word = function(t){ return whole(H.word(t)); }, taps = 0, clamp = H.clamp, snd = H.snd, PI = Math.PI, G = {}, V = {};
   var ex = null, cards = [], queue = [], solved = [], cur = null, pads = [], sign = null, rev = false, count = 2, both = true, TW = [], hops = 0, dive = null, tip = false, shore = 1, ready = 0, paused = false;
@@ -101,7 +101,7 @@ root.AdvBoss.add("frog", {title: "The sinking lily pads", types: ["sort", "match
   function about(c){ return ex.type === "match" ? "<b>" + md(c.it[0]) + (/[→∴]/.test(c.it[0] + c.it[1]) ? " = " : " → ") + md(c.it[1]) + "</b>" : "<b>" + md(c.it.t) + " → " + md(ex.buckets[c.it.b]) + "</b>"; }
   function why(c){ return ex.type === "match" ? c.it[2] || "" : c.it.why || ""; }
   function yay(c, lvl){ var w = md(why(c)); return (lvl > 1 ? "" : about(c) + "<br>") + (w || (lvl > 1 ? about(c) : "")) + (lvl ? "" : '<span class="fq">' + md(ex.q) + "</span>"); }
-  function ask(){ var n = queue.length + 1, t = B.round === 1 && rev && ex.type === "sort" ? "Which pad belongs in this group?" : B.round === 2 ? "“Trust me! Or don’t.”" : !hops && B.round === 0 ? "Hop on the pad that fits my sign." : "Which pad fits my sign?"; return "<b>" + md(ex.q) + "</b><br>" + t + (hops || solved.length ? " " + (n === 1 ? "Last hop!" : n + " hops to go.") : ""); }
+  function ask(){ var n = queue.length + 1, t = B.round === 1 && rev && ex.type === "sort" ? "Which pad belongs in this group?" : B.round === 2 ? "“I think it’s this one, but I could be wrong!”" : !hops && B.round === 0 ? "Hop on the pad that fits my sign." : "Which pad fits my sign?"; return "<b>" + md(ex.q) + "</b><br>" + t + (hops || solved.length ? " " + (n === 1 ? "Last hop!" : n + " hops to go.") : ""); }
 
   /* ---------- the plan of the picture, from the top: Dewey, the sign on his boat, the pads, the chick on its pad ---------- */
   var TRY = [[0, 0, 17], [0, 1, 17], [1, 0, 17], [1, 1, 17], [0, 2, 12], [1, 2, 12]];   /* small letters, how much the text says after a hop, height of the hull */
@@ -138,7 +138,7 @@ root.AdvBoss.add("frog", {title: "The sinking lily pads", types: ["sort", "match
 
   /* ---------- a round ---------- */
   G.start = function(x, round, again){ var L, W, i, best = null, away = shore > .5; ex = x; TW = []; rings = []; say = null; sign = null; pads = []; solved = []; hops = 0; cur = null; dive = null; me.sad = me.joy = me.drip = -9; dew.oh = -9; paused = false; cards = []; floating = false; queue = [];
-    if (S.rm) root.AdvBoss.DEF.frog.lines.next[0] = "“Dry feet! Not bad at all. Next, I turn my questions around.”";
+    if (S.rm) root.AdvBoss.DEF.frog.lines.next[0] = "“Your feet are still dry! In the next round, I’ll ask my questions the other way around.”";
     /* the ways to ask, the best one first: turned around or not, three pads or two */
     var m = x.type === "match", nat = m && avg(1) > avg(0), O = round === 0 ? [[nat, 2], [!nat, 2]] : round === 1 ? [[!nat, 3], [!nat, 2], [nat, 3], [nat, 2]] : [[nat, 3], [nat, 2], [!nat, 3], [!nat, 2]]; if (!m && round !== 1) O = O.filter(function(q){ return !q[0]; });
     function avg(k){ return x.pairs.reduce(function(a, p){ return a + H.len(p[k]); }, 0); }

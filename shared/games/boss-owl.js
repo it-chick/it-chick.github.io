@@ -39,9 +39,9 @@ function fit(x){ var P = root.AdvPick, W = Math.min(root.innerWidth || 390, 600)
   /* the picker likes match much more, so now and then a page gets a head start (under 1 = "please take this one") */
   return best > fl ? 9 : x.type === "spot" && Math.random() < .15 ? -3 : best > fl - 60 ? 2 : 1; }
 
-var LINES = {hello: "“Hoo! We’re closing, and this desk is a mess. Will you help me tidy up? I’ll turn the lamps off as we go.”", go: "Let’s tidy up!", next: ["", ""],
-  lose: "“No more lamps! Don’t worry. I’ll light them all again, and we’ll do this desk once more.”",
-  later: "“Take your time. I’ll be here. I’m up all night anyway.”", bye: "“You read everything before you decide. I like that! Come back any evening. I’ll leave a lamp on for you.”"};
+var LINES = {hello: "“Hoo! The library is closing, and this desk is a mess. Will you help me tidy up? I’ll turn off the lamps while we work.”", go: "Let’s tidy up!", next: ["", ""],
+  lose: "“That was your last egg, but don’t worry. I’ll turn all the lamps back on, and we’ll start this desk again.”",
+  later: "“That’s fine! I’m awake all night, so you can come back whenever you like.”", bye: "“Thank you, the library has never looked better! Come back any evening. I’ll leave a lamp on for you.”"};
 
 /* the library at the end of the map: the same arched windows, books and green lamps as inside */
 function library(A, CP, cx, y){ var i, j, w, C = ["#c0503c", "#4a7fb5", "#e0a030", "#5e9e58", "#8a5a9e"]; CP.shadow(cx, y, 44, 4);
@@ -72,7 +72,7 @@ root.AdvBoss.add("owl", {title: "Lights out in the library", types: ["match", "s
     + ".adv button.adv-l.ob:focus-visible,.adv button.adv-l.oc:focus-visible{outline:4px solid #8fd0ff;outline-offset:3px;z-index:3}"
     + ".adv .adv-stage .adv-l.orec{margin:0;max-width:none;display:block;padding:8px 12px 10px;background:#fffaf0;font-size:14.5px;line-height:1.28;font-weight:400;animation:none}.adv-l.orec p{margin:0;padding:4px 0;text-wrap:balance}.adv-l.orec p+p{border-top:2px dashed #e0cfa8}.adv-l.orec b{color:#8a3a2a}"
     + ".adv-bub small.oq{display:block;margin-top:5px;font-weight:700;font-size:.88em;line-height:1.32}.otop{position:absolute;left:0;top:0;pointer-events:none;z-index:6}");
-  function lineFor(i){ var m = B.exs[i] && B.exs[i].type === "match"; return i === 1 ? m ? "“Well done! At the next desk the cards stay where they are, and I’ll put out some lamps. I see very well in the dark!”" : "“Well done! At the next desk I’ll put out some lamps while you read. I see very well in the dark!”" : "“You have good eyes! The last desk has old wires. They hold only two lamps at a time.”"; }
+  function lineFor(i){ var m = B.exs[i] && B.exs[i].type === "match"; return i === 1 ? m ? "“Well done! At the next desk, the cards stay on the table after you use them, and I’ll turn off some of the lamps. I forget that not everybody can see in the dark!”" : "“Well done! At the next desk, I’ll turn off some of the lamps while you read. I forget that not everybody can see in the dark!”" : "“You did that so well! The wires at the last desk are very old, so only two lamps can be on at the same time.”"; }
   LINES.next[0] = lineFor(1); LINES.next[1] = lineFor(2);
   S.small(false);
 
@@ -91,11 +91,11 @@ root.AdvBoss.add("owl", {title: "Lights out in the library", types: ["match", "s
   /* t with the end mark m, but never two marks; and a short form of a long text */
   function stop(t, m){ t = String(t).trim(); return /[?!…]["”’)]*$|\.["”’]+$/.test(t) ? t : t.replace(/[.,;:]$/, "") + m; }
   function clip(t){ t = String(t).replace(/[*`]/g, "").trim(); return t.length <= 34 ? t : t.slice(0, 32).replace(/\s+\S*$/, "").replace(/[\s,;:(–-]+$/, "") + "…"; }
-  /* "Fine. Reporting ..." after "Not that line." sounds as if the answer was fine */
+  /* "Fine. Reporting ..." after "That’s not one of the lines." sounds as if the answer was fine */
   function bare(t){ t = String(t || "").replace(/^(Correct|Fine|Exactly right)[.:]\s+/, ""); return t.charAt(0).toUpperCase() + t.slice(1); }
   function q2(){ return both ? '<small class="oq">' + md(ex.q) + "</small>" : ""; }
   function yay(c){ if (!isM) return "That’s one! " + md(c.why || "") + q2(); var p = c.p; return "<b>" + (brief ? md(clip(p[0])) + " → " + md(clip(p[1])) : md(p[0]) + " → " + md(p[1])) + "</b><br>" + md(p[2] || "Yes!") + q2(); }
-  function oops(l, r){ return isM ? (brief ? "That card doesn’t belong to it. " : "“" + md(r.p[1]) + "” doesn’t go with <b>" + md(stop(l.p[0], ".")) + "</b><br>") + md(l.p[2] || "") + q2() : "Not that line. " + md(bare(l.why)) + q2(); }
+  function oops(l, r){ return isM ? (brief ? "That card doesn’t belong to it. " : "“" + md(r.p[1]) + "” doesn’t go with <b>" + md(stop(l.p[0], ".")) + "</b><br>") + md(l.p[2] || "") + q2() : "That’s not one of the lines. " + md(bare(l.why)) + q2(); }
 
   /* ---------- a round ---------- */
   G.start = function(x, round, again){ ex = x; R = round; isM = ex.type === "match"; n = 0; sel = null; lit = []; shelf = []; fly = []; TW = []; recap = null; done = []; off = 0; offAt = []; owl.path = []; owl.home = true; me.sad = me.joy = flick = -9; cards = []; V.free = V.late = false; V.hold = 0; V.say = null; layer();
@@ -104,7 +104,7 @@ root.AdvBoss.add("owl", {title: "Lights out in the library", types: ["match", "s
     /* a small screen has no room for all of them: one book less */
     while (isM && V.over > 0 && P.length > 3){ cards.forEach(function(c){ c.l.off(); }); P.sort(function(a, b){ return H.len(a.p[0]) + H.len(a.p[1]) - H.len(b.p[0]) - H.len(b.p[1]); }); P.pop(); deal(P); }
     total = lampN = isM ? P.length : P.filter(function(q){ return q.flag; }).length; S.ask(asks); V.y = V.y == null || S.rm ? V.ty : V.y; next(); if (!S.rm){ cards.forEach(function(c, k){ c.k = 0; tw(.3, function(u){ c.k = u; }, null, .04 * k); }); snd.card(); snd.flap(); } show(); var ff = document.fonts; if (ff && ff.status === "loading") ff.ready.then(function(){ if (ex === x && B.phase === "play" && cards.length && !fly.length && top && top.isConnected){ sizes(); show(); } }); var d = dlg(); if (d) d.focus({preventScroll: true}); };
-  function tips(k){ var many = k === 1 ? "There is one to find." : "There are " + k + " to find."; return isM ? ["Give the gold book its card. Or tap another book first.", "A dark card? Tap it, and its lamp goes on again.", "First tap: the lamp goes on. Second tap: you choose that card."][R] : ["Tap a line to choose it. " + many, many + " A dark line? Tap it, and its lamp goes on again.", many + " First tap: the lamp goes on. Second tap: “That’s one!”"][R]; }
+  function tips(k){ var many = k === 1 ? "There is one to find." : "There are " + k + " to find."; return isM ? ["Find the card that belongs to the gold book. You can also tap another book first.", "If a card is too dark to read, tap it to turn its lamp back on.", "Tap a card once to light it. Tap it again to choose it."][R] : ["Tap a line to choose it. " + many, many + " If a line is too dark to read, tap it to turn its lamp back on.", many + " Tap a line once to light it. Tap it again to choose it."][R]; }
   function deal(P){ var a, b; cards = []; asks = "<b>" + md(ex.q) + "</b><br>" + tips(P.filter(function(q){ return q.flag; }).length);
     if (isM){ a = H.shuffle(P); b = H.shuffle(P); a.forEach(function(q, k){ mk(q, 0, k); }); b.forEach(function(q, k){ mk(q, 1, k); }); }
     else P.forEach(function(q, k){ mk(q, 1, k); }); sizes(); }
@@ -152,7 +152,7 @@ root.AdvBoss.add("owl", {title: "Lights out in the library", types: ["match", "s
   function judge(c, l){ if (isM ? c.i === l.i : c.flag) right(c, l); else wrong(c, l); }
   /* after every answer the desk takes no taps for a moment: a double tap is one answer */
   function wait(s){ S.busy = true; V.hold = Math.max(V.hold || 0, S.t + s); }
-  function wrong(c, l){ me.sad = S.t + 1.4; flick = S.t; S.after(.12, H.snd.hoot); c.mark = "bad"; c.shake = S.t; if (l) l.shake = S.t; show(); var ok = B.miss(isM ? "“" + c.p[1] + "” doesn’t go with **" + stop(l.p[0], ".") + "** " + (l.p[2] || "") : "Not that line. " + bare(c.why));
+  function wrong(c, l){ me.sad = S.t + 1.4; flick = S.t; S.after(.12, H.snd.hoot); c.mark = "bad"; c.shake = S.t; if (l) l.shake = S.t; show(); var ok = B.miss(isM ? "“" + c.p[1] + "” doesn’t go with **" + stop(l.p[0], ".") + "** " + (l.p[2] || "") : "That’s not one of the lines. " + bare(c.why));
     if (!ok){ off = lampN; sel = null; cards.forEach(function(q){ q.l.el.setAttribute("data-free", ""); }); tw(.4, function(k){ cards.forEach(function(q){ q.k = 1 - k; }); }, function(){ cards.forEach(function(q){ q.l.off(); }); cards = []; calm(); }, .25); return; }   /* no eggs left: all the lamps go out, only the small one on the desk stays on */
     V.say = function(){ S.say(isM ? oops(l, c) : oops(c), "oops", "owl"); }; V.say(); wait(.65); V.free = true; S.after(S.rm ? .05 : .9, function(){ if (c.mark === "bad"){ c.mark = null; show(); } }); }
   function right(c, l){ var last, y = yay(l || c), slot; n++; last = n === total; done.push(l || c); H.snd.good(n - 1); me.joy = S.t; B.face("happy", .9); wait(.65); V.free = false; V.say = function(){ S.say(yay(l || c), "yay", "owl"); }; V.say();

@@ -81,10 +81,10 @@ function fit(x){ var P = root.AdvPick, W = Math.min(root.innerWidth || 390, 600)
   function tall(p){ return p.plain ? 26 : Math.max(44, P.lines(p.t, (Math.min(W - 28, 472) - 48) * .122) * 20 + 12); }
   while (L){ var left = fl - P.sum(L.map(tall)) - 24 - 56; best = Math.min(best, left > 150 ? 1 : left > 84 ? 2 : 9); if (best < 9 || x.type === "spot") break; L = shorter(L, tall); } return best; }
 
-var LINES = {hello: "“Hello! I’m Barnaby. I’m an editor, and I’m always hungry. Whatever doesn’t belong on a page, I eat!”", go: "Let’s eat!",
-  next: ["“Delicious! But now I can’t wait any more. I’ll point, and you say yes or no.”", "“You are strict. I like that! Last page: I won’t tell you how many bites there are.”"],
-  lose: "“Oh dear, I ate the whole page! Let me drink some tea, and we’ll take a new one.”",
-  later: "“All right. I’ll have a little honey while I wait.”", bye: "“Thank you for the lovely pages! A good text is like honey: nothing in it that doesn’t belong.”"};
+var LINES = {hello: "“Hello! I’m Barnaby. I’m an editor, and I’m always hungry. When a line doesn’t belong on a page, I eat it!”", go: "Let’s eat!",
+  next: ["“That was delicious! In the next round, I’ll point at a line and ask if I may eat it. Then you say yes or no.”", "“You’re a very strict editor! In the last round, I won’t tell you how many lines I can eat, so you decide when the page is clean.”"],
+  lose: "“Oh dear, I ate the whole page! I’ll give you three new eggs and a new page, and we’ll try this round again.”",
+  later: "“That’s fine! I’ll eat a little honey until you come back.”", bye: "“Thank you for the lovely pages! I’m so full that I won’t need dinner today.”"};
 var BEG = ["This one? Please?", "Just one bite?", "My tummy says yes!", "It smells so good!", "May I? May I?", "Mmm, this one!", "It looks crunchy!", "I’m so hungry!"], YUM = ["Mmm!", "Yummy!", "So good!", "Delicious!"], AWW = ["Aww. Fair.", "Oh, all right.", "Hmm. You’re right."];
 var NUM = ["no bites", "one bite", "two bites", "three bites", "four bites", "five bites", "six bites"];
 
@@ -179,7 +179,7 @@ root.AdvBoss.add("bear", {title: "The hungry editor", types: ["spot", "sort"], f
   function focus(){ var c = L.filter(function(q){ return !q.plain && !q.st; })[0], e = R === 1 ? null : c ? c.l.el : clean && clean.el; if (e) e.focus({preventScroll: true}); }
   function crumbs(k){ var p = maw(); S.burst(p[0], p[1] + 2, ["#fffaf0", "#e6d2a8", "#c9a877"], k); }
   function home(q, st, k){ q.go = null; q.k = 1; q.st = st; q.l.el.style.visibility = ""; q.l.el.removeAttribute("data-free"); q.l.el.disabled = true; cls(q, k); q.l.el.setAttribute("aria-label", q.l.el.textContent + (st === "ate" ? ". Eaten." : ". Stays on the page.")); }
-  function swallowed(q){ home(q, "ate", "ate"); n++; at.yum = at.right = S.t; crumbs(12); says(H.some(YUM, 1)[0], 1.5); snd.mmm(); H.snd.good(n - 1); tell("yay", q, "<b>“Mmm!”</b> " + md(q.why || "That was a bite for me.")); B.face("happy", 1.3); onward(q); }
+  function swallowed(q){ home(q, "ate", "ate"); n++; at.yum = at.right = S.t; crumbs(12); says(H.some(YUM, 1)[0], 1.5); snd.mmm(); H.snd.good(n - 1); tell("yay", q, "<b>“Mmm!”</b> " + md(q.why || "I should have eaten that line.")); B.face("happy", 1.3); onward(q); }
   function giveBack(q){ var last; mouth = null; at.bad = S.t; snd.plop(); q.l.el.style.visibility = ""; var p = maw(); for (var i = 0; i < 7; i++) drops.push({x: p[0], y: p[1], vx: -40 + i * 13, vy: -30 - (i * 7 % 4) * 9, l: .7});
     var t = ex.type === "sort" ? "**“That’s not on my menu.”** " : "**“Too good to eat!”** ", again = R === 1, ok = B.miss("**" + plain(q) + "**\n" + t + q.why, under()); if (ok) tell("oops", q, md(t + q.why) + (again ? " <b>I’ll ask again.</b>" : "")); if (!ok) return away();
     says(ex.type === "sort" ? "Not for me!" : "Too good to eat!", 1.8); cls(q, "up wet"); fly(q, .32, function(){ return [S.W / 2, q.ty]; }, 1, 12, function(){ home(q, "wet", "wet now"); H.snd.step(); S.after(again ? .8 : 1.6, function(){ if (q.st !== "wet") return; if (again && B.phase === "play") later(q); else cls(q, "wet"); }); onward(q, again); }); }

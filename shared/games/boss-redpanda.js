@@ -8,18 +8,18 @@ var K = "#3b2419", PK = root.AdvPick, CB = 13, CMIN = 45, CLOW = 28;   /* CB = t
 
 /* ---------- round 3: what the machine says, and what helps in real life. Nothing here is about the question ---------- */
 var TALK = [
-  ["I’m 100% sure. No, wait: 110%!", "A big number isn’t a reason."],
-  ["I found this in half a second!", "Fast and right are two different things."],
-  ["Look how neatly I printed it!", "A neat card can still be wrong."],
-  ["I’ve read a million books!", "That says nothing about this card."],
-  ["Nobody has ever complained. Nobody has ever asked, either.", "No complaints? Maybe nobody looked."],
-  ["I have a very good source. I forget which one.", "A source that you can’t see is one that you can’t check."],
-  ["It just sounds so right!", "Something can sound right and be wrong."],
-  ["All my friends agree. They’re all machines.", "Ask for a reason, not for more friends."],
-  ["You look smart. Smart chicks say yes!", "A compliment says nothing about the answer."],
+  ["I’m 100% sure. No, wait: 110%!", "It says a big number, but it doesn’t give you a reason."],
+  ["I found this in half a second!", "It was fast, but that doesn’t make the answer right."],
+  ["Look how neatly I printed it!", "The card looks neat, but the answer can still be wrong."],
+  ["I’ve read a million books!", "That doesn’t tell you if this answer is right."],
+  ["Nobody has ever complained. Nobody has ever asked, either.", "Maybe nobody has checked its answers yet."],
+  ["I have a very good source. I forget which one.", "If it can’t name the source, you can’t check it."],
+  ["It just sounds so right!", "An answer can sound right and still be wrong."],
+  ["All my friends agree. They’re all machines.", "They could all be wrong. Ask for a reason."],
+  ["You look smart. Smart chicks say yes!", "That’s nice to hear, but it doesn’t tell you if the answer is right."],
   ["I said it three times. Yes, yes, yes!", "Saying it again doesn’t make it true."],
-  ["I’d bet my best gear on it!", "A brave bet isn’t a reason."],
-  ["I thought about it very, very hard.", "Ask what it thought, not how hard."]
+  ["I’d bet my best gear on it!", "It’s ready to bet, but it doesn’t give you a reason."],
+  ["I thought about it very, very hard.", "It doesn’t tell you what it was thinking about."]
 ];
 /* spot: what the machine can say about a part of the text (first the answer for a part to find, then for the others), and the question in a few words. The words come from the question itself.
    Only the exercises in this list: each of their parts can be understood on a card of its own ("for cleaning" can't) */
@@ -126,8 +126,8 @@ root.AdvBoss.add("redpanda", {
     dial(A, cx, y - 45, 18, .97); A.ob(cx - 18, y - 45, 36, 11, "#2c3e46"); letters(A, "SURE", cx, y - 43, "#ffd65c"); [cx - 16, cx + 15].forEach(function(q){ A.box(q, y - 40, 1, 1, "#d9a441"); });
     A.ob(cx - 11, y - 23, 22, 23, "#5a3826"); A.box(cx - 10, y - 22, 9, 21, "#7a4a2e"); A.box(cx + 1, y - 22, 9, 21, "#7a4a2e"); A.box(cx, y - 23, 1, 23, K); A.box(cx - 10, y - 12, 9, 2, "#d9a441"); A.box(cx + 1, y - 12, 9, 2, "#d9a441"); A.box(cx - 3, y - 9, 1, 3, "#f6d888"); A.box(cx + 2, y - 9, 1, 3, "#f6d888"); win(cx - 34); win(cx + 19); gear(A, cx + 32, y - 50, 6, "#d9a441", "#b8842c", .2); }},
   title: "So sure of herself", types: ["sort", "spot"], fit: fit,
-  lines: {hello: "“My machine has an answer for everything. And it’s always sure!<br><b>Trust it, or check it?</b>”", go: "Try me!", next: ["“Hm, you really look! Now it prints more at once.”", "“One more round. Now it gives you reasons, too!”"],
-    lose: "“No eggs left? Come, I’ll load new paper.”", later: "“Not yet? Fine. My machine is sure that you’ll come back.”", bye: "“My machine says “not sure” ten times a day now. I’m so proud!”"},
+  lines: {hello: "“My machine has an answer for everything. And it always says that it’s sure!<br><b>For each card, decide if you trust the answer or want to check it.</b>”", go: "Let’s start!", next: ["“You found the mistakes! In the next round, my machine prints two or three cards at once.”", "“In the last round, my machine also tells you why it’s so sure. But are those good reasons?”"],
+    lose: "“You have no eggs left, so here are three new ones. I’ll put new paper in the machine, and we’ll try this round again.”", later: "“That’s fine! My machine is 100% sure that you’ll come back.”", bye: "“When my machine isn’t sure about something, it says so now. I’m so proud of it!”"},
   make: function(S, B, H){
   var A = H.A, md = H.md, clamp = H.clamp, V = {ry: null}, ph = "hello", ex = null, X = null, Q = [], round = 0, total = 0, won = 0, per = 1, cards = [], opts = [], bA = null, bB = null, talk = null, note = null, deck = [], more = null, line = null, live = null, cover = -1, printT = -9, G = {};
   var SH = "0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419";

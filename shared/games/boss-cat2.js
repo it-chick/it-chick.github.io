@@ -81,9 +81,9 @@ root.AdvBoss.add("cat2", {
     n = Math.min(w, 500) - 16; d = Math.max(guess(P, longestOf(A, 1)[0], n, true) + cardsHigh(P, C, n, true), guess(P, longestOf(C, 1)[0], n, true) + cardsHigh(P, longestOf(A, m ? 5 : 3), n, true)) + 30; tw = w - (w < 375 && low ? 26 : 130);
     s = Math.max(low ? 96 : 112, (low ? 27 : 34) + 22 * Math.max(Math.ceil((why + 18) / (tw / 8)), 1 + P.lines(x.q, tw / 8.6)));
     s = h - 64 - s - 16 - d; return s < (low ? 142 : 126) || low && w < 360 && x.id === "d1u12-l4-x2" ? 9 : s < 190 ? 2 : 1; },
-  lines: {hello: "“Mrrow. I’m Inky. What a lovely poster! So bright!<br><b>I’m going to walk all over it.</b>”", go: "Not the poster!",
-    next: ["“Hm. You put all the colors back. Your cards look warm. Next time, I’ll lie down on them.”", "“Purrr. Not bad at all. But what if I walk over it again, just when you’re done?”"],
-    lose: "“All the paint is on the floor. How did that happen? Wait, I’ll bring three new pots.”", later: "“Take your time. I’ll be on the poster. Asleep.”", bye: "“We made real art together. I signed it. With all four paws.”"},
+  lines: {hello: "“Mrrow. I’m Inky, and I like your poster very much.<br><b>That’s why I’m going to walk all over it.</b>”", go: "Not the poster!",
+    next: ["“Hm, you put all the colors back. In the next round, I’ll lie down on one of your cards, because they look warm.”", "“Purrr, that looks good. In the last round, I may walk over the poster again just when you think you’re done.”"],
+    lose: "“All the paint is on the floor. I don’t know how that happened. I’ll bring you three new eggs, and we’ll try this round again.”", later: "“That’s fine. I’ll sleep on the poster until you come back.”", bye: "“We made a beautiful poster together, so I signed it with all four paws.”"},
   make: function(S, B, H){
   var A = H.A, P = H.P, md = H.md, clamp = H.clamp, box = A.box, ob = A.ob, disc = A.disc, PI = Math.PI, G = {};
   var ex = null, R = 0, match = true, base = [], queue = [], solved = [], cur = null, rev = false, opts = [], note = null, board = null, cover = null, TW = [], n = 0, V = {ys: null, cov: 0, lev: 2, gone: true}, top = null, told = false, drop = null;
@@ -104,7 +104,7 @@ root.AdvBoss.add("cat2", {
   function rightFor(q, o, r){ return match ? r ? o.p[1] === q.b : o.t === q.b : r ? o.i === q.i : o.g === q.g || (q.also || []).indexOf(o.g) > -1; }
   function cardsFor(q, r){ if (match) return ex.pairs.map(function(p){ return {t: p[r ? 0 : 1], p: p}; }).filter(function(o, i, L){ return L.every(function(z, j){ return j >= i || z.t !== o.t; }); }); if (!r) return ex.buckets.map(function(t, g){ return {t: t, g: g}; });
     return [{t: q.a, i: q.i}].concat(H.shuffle(ex.items.map(function(it, i){ return {t: it.t, i: i, it: it}; }).filter(function(o){ return o.it.b !== q.g && (o.it.also || []).indexOf(q.g) < 0; })).slice(0, 2)); }
-  function line(){ return rev ? match ? "“Now the other way around! Which card belongs to the note?”" : "“Now I ask the other way around!”" : R === 1 ? "“I’m on a card. Tap me, and I’ll move.”" : "Which card belongs to the note?"; }
+  function line(){ return rev ? match ? "“Now I’m asking the other way around! Which card belongs to the note?”" : "“Now I’m asking the other way around!”" : R === 1 ? "“I’m lying on a card. If you need it, tap me and I’ll move.”" : "Which card belongs to the note?"; }
   function asks(){ return "<b>" + md(ex.q) + "</b><br>" + line(); }
   function under(){ return '<small class="ckt">' + md(ex.q) + "</small>"; }
   function yayT(q, l){ var p = "<b>" + md(q.a) + " → " + md(q.b) + "</b>"; return (l > 1 || !q.why ? p + (q.why ? "<br>" : "") : "<b>" + md(q.a) + ":</b> ") + md(q.why || "") + (l > 0 ? under() : ""); }
@@ -182,7 +182,7 @@ root.AdvBoss.add("cat2", {
   /* round 3: once more over the poster. The two questions come back from the other side; what went wrong before comes first */
   function twist(last){ var L = solved.slice(), ids; L.forEach(function(q){ q.w = (q.bad || 0) * 2 - (q === last ? 1 : 0) + Math.random(); }); L = L.sort(function(a, b){ return b.w - a.w; }).slice(0, 2); ids = [].concat.apply([], L.map(function(q){ return q.ar; })); solved = solved.filter(function(q){ return L.indexOf(q) < 0; }); queue = L; me.joy = -9; me.sad = S.t;
     /* what he says comes with the last explanation. Too long for the cards? Then the new question takes its place when they arrive */
-    var text = yayT(last, 0) + "<br><b>“Oh, is it dry already?”</b> Two areas are gray again! Now it goes the other way around."; S.say(text, "yay"); song.meow(); note.el.innerHTML = "<span>“Just one more little walk.”</span>"; opts.forEach(function(o){ o.l.off(); }); opts = [];
+    var text = yayT(last, 0) + "<br><b>“Oh, is it dry already?”</b> Two parts of the poster are gray again! You’ll get those two questions once more, but the other way around."; S.say(text, "yay"); song.meow(); note.el.innerHTML = "<span>“Just one more little walk.”</span>"; opts.forEach(function(o){ o.l.off(); }); opts = [];
     stroll(ids, function(){ rev = true; cur = queue[0]; V.key = ""; S.q = asks(); if (covers([text]) > V.cov + 1) S.say(S.q); show(); goals(); put(); if (S.rm) jumpTo(); at(); var w = S.g.canvas.closest(".adv"); if (w && (!document.activeElement || document.activeElement === document.body)) w.focus({preventScroll: true}); S.busy = false; }); }
 
   /* ---------- a mistake: he looks at you, and a pot goes over the edge ---------- */

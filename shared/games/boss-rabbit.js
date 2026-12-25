@@ -46,9 +46,9 @@ function mound(A, cx, y, t, low){ var i, w, dy = low || 0, H0 = 40, W0 = 46; fun
   /* the round door */ A.disc(cx, y - 14, 15, 15, K); A.disc(cx, y - 14, 14, 14, "#d9a441"); A.disc(cx, y - 14, 12, 12, K); A.disc(cx, y - 14, 11, 11, "#3f8f86"); for (i = -8; i <= 8; i += 4) A.box(cx + i, y - 14 - (Math.abs(i) > 7 ? 7 : 9), 1, Math.abs(i) > 7 ? 14 : 19, "#33766f"); A.disc(cx, y - 17, 4, 4, K); A.disc(cx, y - 17, 3, 3, "#ffe07a"); A.box(cx, y - 20, 1, 7, K); A.box(cx - 3, y - 17, 7, 1, K); A.disc(cx + 7, y - 11, 1, 1, "#ffd65c"); A.box(cx - 16, y - 1, 33, 2, K); A.box(cx - 15, y - 2, 31, 2, "#cbb794");
   /* the brass sign over it */ A.ob(cx - 13, y - 38, 26, 8, "#e8bc5c"); A.box(cx - 13, y - 38, 26, 1, "#fbe3a0"); [[-10, 3], [-6, 2], [-3, 3], [1, 2], [4, 3], [8, 2]].forEach(function(q){ A.box(cx + q[0], y - 35, q[1], 2, "#7a5420"); }); }
 
-var LINES = {hello: "“Tick, tick, tack! I’m Clover, and I run the underground mail. But last night, <b>all my signs turned into nonsense!</b>”", go: "I can help!",
-  next: ["“You did it! But now my lanterns flicker. And in the dark, <b>my tunnels love to change places!</b>”", ""],
-  lose: "“Deep breath! We’ll sort the mail again, together.”", later: "“No hurry! The mail and I will wait for you.”", bye: "“Every message got home today, and so did I. Come by for a carrot!”"};
+var LINES = {hello: "“Tick, tick, tack! I’m Clover, and I run the underground mail. But last night, <b>all my signs broke, and now I don’t know where the messages go!</b>”", go: "I can help!",
+  next: ["“You did it! In the next round, my lanterns will go out sometimes, <b>and the tunnels change places in the dark.</b>”", ""],
+  lose: "“That was your last egg, but I have three new ones. We’ll sort this mail again together.”", later: "“That’s fine! The mail and I will be here when you come back.”", bye: "“Every message arrived today, and I even got home in time for dinner. Come and have a carrot with me!”"};
 
 root.AdvBoss.add("rabbit", {title: "The garbled burrow", types: ["match", "sort"],
   land: {h: 80, draw: function(A, CP, cx, y){ CP.shadow(cx, y, 47, 4); mound(A, cx, y, null); }},
@@ -62,7 +62,7 @@ root.AdvBoss.add("rabbit", {title: "The garbled burrow", types: ["match", "sort"
   var A = H.A, P = H.P, md = H.md, clamp = H.clamp, G = {}, box = A.box, ob = A.ob, disc = A.disc;
   var ex = null, D = null, R = 0, N = [], queue = [], cur = null, msg = null, done = [], n = 0, total = 0, blind = false, clues = false, asks = "", TW = [], V = {}, cam = {sy: null, ty: 0}, dk = 0, key = -9, last = null, seenN = 0, drag = null, sw = 0, hop = {q: null, t: 0, i: -1}, wide = 0, dust = [];
   /* round 3 has two different tricks: she says which one it is */
-  LINES.next[1] = B.exs[2].type === "match" ? "“Even in the dark! Last round: <b>one sign at a time will break.</b> If no other tunnel fits, it must be that one!”" : "“Even in the dark! Last round: <b>all the signs are broken.</b> But each tunnel has one old message. That’s your clue!”";
+  LINES.next[1] = B.exs[2].type === "match" ? "“You can even do it in the dark! In the last round, <b>one sign is always broken.</b> If none of the other tunnels fits, the message belongs in the broken one.”" : "“You can even do it in the dark! In the last round, <b>all the signs are broken.</b> Look at the old message in each tunnel to find out what belongs there.”";
   H.css("rabbit", ".adv .adv-l.rt{display:block;background:none;box-shadow:none;margin:0;padding:3px;min-height:0;max-width:none}.adv .adv-l.rt:active{box-shadow:none}.adv button.adv-l.rt{animation:none}" +
     ".rt .rs,.rt .rp{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-wrap:balance;overflow-wrap:anywhere}" +
     ".rt .rs{position:relative;overflow:hidden;padding:5px 9px 8px;background:#fff6e0;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 0 0 3px #e0ac48,inset 0 -5px 0 #b8842c;transition:background .15s,color .15s}" +
@@ -154,7 +154,7 @@ root.AdvBoss.add("rabbit", {title: "The garbled burrow", types: ["match", "sort"
     if (clues){ N.forEach(function(q){ for (var i = 0; i < mail.length; i++) if (mail[i].b === q.b && !mail[i].also.length){ q.clue = mail.splice(i, 1)[0]; break; } }); mail = mail.slice(0, 5); }
     /* the same tunnel not three times in a row, if it can be helped */ for (t = 0; t < 40 && mail.some(function(m, i){ return i > 1 && m.b === mail[i - 1].b && m.b === mail[i - 2].b; }); t++) mail = H.shuffle(mail);
     queue = mail; total = mail.length; 
-    asks = "<b>" + md(ex.q) + "</b><br>" + (clues ? "The signs say, in some order: " + H.shuffle(D.signs).map(function(s){ return "<b>" + md(s) + "</b>"; }).join("&nbsp;· ") : blind ? "One sign is broken. Tap the right tunnel." : "Tap the tunnel for this message.");
+    asks = "<b>" + md(ex.q) + "</b><br>" + (clues ? "These are the names on the broken signs: " + H.shuffle(D.signs).map(function(s){ return "<b>" + md(s) + "</b>"; }).join("&nbsp;· ") : blind ? "One sign is broken. Tap the right tunnel." : "Tap the tunnel for this message.");
     N.forEach(function(q){ q.l = S.lab("", "rt", function(){ tap(q); }); }); S.ask(asks); S.busy = true;
     B.phase === "play" && play(); order(); if (clues) S.after(.2, next); else { cur = queue[0]; var br = blind ? rebreak() : null; S.after(.15, function(){ snd.flip(); N.forEach(function(q){ if (q !== br) dig(q, true, .5); }); S.after(.4, next); }); } };
   /* which sign is broken for the message that comes now: any of them, by pure chance every time. So a broken sign says nothing, and only reading the others helps */

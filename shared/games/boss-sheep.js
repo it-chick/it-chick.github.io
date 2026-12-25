@@ -58,8 +58,8 @@ function apart(a, b){ var u = a.id.split("-")[0], p = a.id.slice(u.length + 1), 
 /* the second ball for round 3, best from an exercise that is not in this game yet */
 function partner(x, all){ if (!x || x.type !== "order") return null; var L = Object.keys(SEEN).map(function(k){ return SEEN[k]; }).filter(function(o){ return apart(x, o); }), nu = L.filter(function(o){ return all.every(function(e){ return e.id !== o.id; }); }); L = nu.length ? nu : L; return L[Math.floor(Math.random() * L.length)] || null; }
 
-var LINES = {hello: "“Baa! I closed my eyes for one minute, and now my wool is all over the room. Will you help me wind it up?”", go: "Let’s wind!", next: ["", ""],
-  lose: "“Never mind. Wool is patient, and so am I. Let’s shake it out and start again.”", later: "“That’s fine. I’ll make some tea. The wool isn’t going anywhere.”", bye: "“Look, we match! There was just enough wool for two scarves.”"};
+var LINES = {hello: "“Baa! I fell asleep for a minute, and now my wool is all over the room. Will you help me wind it up in the right order?”", go: "I’ll help!", next: ["", ""],
+  lose: "“That was your last egg, but I have three new ones. Let’s untangle the wool and try this round again.”", later: "“That’s fine! I’ll make some tea until you come back.”", bye: "“Look, we match! There was just enough wool for two scarves.”"};
 
 root.AdvBoss.add("sheep", {title: "The unraveled wool", types: ["order", "match"],
   /* her cottage at the end of the map: stone, a warm window, smoke, and wool on the fence */
@@ -83,9 +83,9 @@ root.AdvBoss.add("sheep", {title: "The unraveled wool", types: ["order", "match"
   var at = {tug: -9, wind: -9, right: -9, knot: -9, cat: -9, end: 0, row: -9}, knot = null, spin = 0, shown = 0, CAT = Math.random() < .5 ? "cat0" : "cat1", catName = H.name(CAT);
   var two = partner(B.exs[2], B.exs);
   function floor0(){ return S.floor() - 7; }
-  function rule(){ return mode === "tangle" ? "Pull the next step of either ball." : mode === "match" ? (R === 1 ? "You get every tag back!" : "Which tag makes the pair?") : back ? "Backward now: pull the <b>last</b> step first!" : R === 0 ? "Pull the first step first!" : "The first step first, please!"; }
-  LINES.next[0] = B.exs[1].type === "order" ? "“So neat! Oh no, " + catName + " found the ball and rolled it the wrong way. Now we have to go from the last step back to the first!”" : "“So neat! Oh no, here comes " + catName + ". This cat loves tags, and brings back every one that you pull.”";
-  LINES.next[1] = two ? "“Beautiful! And now the last tangle. It’s two balls of wool, all mixed up. Each one has its own steps.”" : "“Beautiful! One more, please. I’m saving this wool for something special.”";
+  function rule(){ return mode === "tangle" ? "Pull the next step of either ball." : mode === "match" ? (R === 1 ? "You get every tag back, so check them all!" : "Which tag makes the pair?") : back ? "Backward now: pull the <b>last</b> step first!" : R === 0 ? "Pull the first step first!" : "The first step first, please!"; }
+  LINES.next[0] = B.exs[1].type === "order" ? "“So neat! Oh no, " + catName + " found the ball and rolled it the wrong way. In the next round, we have to start with the last step and go back to the first one!”" : "“So neat! Oh no, here comes " + catName + ". In the next round, this cat brings back every tag that you pull, so you can’t just take the one that’s left.”";
+  LINES.next[1] = two ? "“That’s beautiful! In the last round, two balls of wool are tangled together. Each one has its own question and its own steps.”" : "“That’s beautiful! Will you help me with one more? I want to make something special with this wool.”";
 
   /* ---------- the looks of tags, rows and cards ---------- */
   var L1 = "12px 0,12px 3px,9px 3px,9px 6px,6px 6px,6px 9px,3px 9px,3px 12px,0 12px,0 calc(100% - 12px),3px calc(100% - 12px),3px calc(100% - 9px),6px calc(100% - 9px),6px calc(100% - 6px),9px calc(100% - 6px),9px calc(100% - 3px),12px calc(100% - 3px),12px 100%,", LP = "polygon(" + L1 + "100% 100%,100% 0)", RP = "polygon(" + L1.replace(/(\d+px|0|calc\([^)]*\)|100%) (\d+px|0|calc\([^)]*\)|100%),/g, function(a, x, y){ return (x === "0" ? "100%" : "calc(100% - " + x + ")") + " " + y + ","; }) + "0 100%,0 0)";

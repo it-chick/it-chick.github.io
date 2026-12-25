@@ -14,9 +14,9 @@ root.AdvBoss.add("hen", {title: "The wandering nests", types: ["sort"],
     R = P.room(x); W = Math.min(root.innerWidth || 390, 600); cols = nb === 2 ? 2 : nb === 3 && W >= 520 ? 3 : 2; rows = Math.ceil(nb / cols); w = Math.min(W / cols - 8, 260);
     s = Math.max.apply(null, x.buckets.map(function(t){ return P.tall(t, w); })); n = Math.max.apply(null, x.items.map(function(i){ return P.tall(i.t, w); })); e = Math.max.apply(null, x.items.map(function(i){ return P.tall(i.t, W - 20); }));
     return P.full((rows * (s + n + 31 * z) + e + 38 * z) / R.h * (rows > 1 ? 1.02 : .86));   /* .86: measured on every exercise of the course, the texts need less room than the guess */ },
-  lines: {hello: "“Cluck! Welcome to my henhouse. Every egg here has its place.<br><b>But my nests love to wander around!</b>”", go: "Try me!",
-    next: ["“Very tidy! But did you really need the signs?”", "“Cluck! You know what belongs together. Last round: no signs at all!”"],
-    lose: "“Cluck, cluck! That was your last egg. Here are three new ones.”", later: "“No hurry! My eggs will wait for you.”", bye: "“My henhouse has never been so tidy. Come and see me any time!”"},
+  lines: {hello: "“Cluck! Welcome to my henhouse. Every egg here belongs in one of my nests.<br><b>But the nests like to change places, so read the signs carefully!</b>”", go: "I’m ready!",
+    next: ["“That looks so tidy, thank you! In the next round, I’ll turn the signs around once every nest has an egg in it.”", "“You know my nests very well! In the last round, you can’t read the signs at all. I’ll put one egg in each nest to help you.”"],
+    lose: "“Cluck! That was your last egg, but here are three new ones. Let’s try this round again.”", later: "“That’s fine! My eggs will still be here when you come back.”", bye: "“My henhouse has never been so tidy. Come and see me any time!”"},
   make: function(S, B, H){
   var A = H.A, K = H.K, P = H.P, md = H.md, clamp = H.clamp, snd = H.snd, PI = Math.PI, G = {};
   var ex = null, V = {}, N = [], out = [], queue = [], cur = null, total = 0, n = 0, nb = 0, turned = false, TW = [], pend = 0, asks = "", tip = "", both = true;
@@ -130,7 +130,7 @@ root.AdvBoss.add("hen", {title: "The wandering nests", types: ["sort"],
   function yay(it){ var w = it.why ? md(it.why) : "Yes!", t = both || H.len(it.t) + H.len(it.why || "") > 100 ? "" : "<b>" + md(it.t) + "</b><br>"; return t + w + (both ? "<br><b>" + md(ex.q) + "</b>" : ""); }
   /* nobody sees them move with reduced motion, so she says it */
   function moved(){ return S.rm && !V.mum ? "<br>“Cluck! My nests have changed places.”" : ""; }
-  function oops(it){ return ["Not this nest. " + md(it.why || ""), both ? "<b>" + md(ex.q) + "</b>" : ""]; }
+  function oops(it){ return ["That’s not the right nest. " + md(it.why || ""), both ? "<b>" + md(ex.q) + "</b>" : ""]; }
 
   /* ---------- the push ---------- */
   function tap(q, from){ if (!cur || !cur.home || S.busy || B.phase !== "play") return; S.busy = true; cur.home = false; me.push = S.t; if (cur.l){ cur.l.cls("hword gone"); cur.l.el.style.zIndex = ""; } var c = cur, x0 = c.x, y0 = c.y, a0 = c.a, s = V.slots[q.s], x1 = q.x, y1 = q.y + 7, side = x1 < x0 - 4 ? -1 : x1 > x0 + 4 ? 1 : (Math.random() < .5 ? -1 : 1), cx = (x0 + x1) / 2 + side * 20, cy = (y0 + y1) / 2 + 6, turns = Math.max(1, Math.round((Math.abs(x1 - x0) + Math.abs(y1 - y0)) / 48)) * 2 * PI * side;

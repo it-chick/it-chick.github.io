@@ -69,11 +69,11 @@ function big(A, ch, x, y, s){ var G = ABC[ch], h = 8, w = G[0].length, i, j; x =
   for (j = 0; j < h; j++) for (i = 0; i < w; i++) if (G[j][i] === "#"){ A.box(x + i * s, y + j * s, s, s, j < 3 ? "#fffcf0" : j < 6 ? "#ffe3dc" : "#f9c4ba"); if (!(j + 1 < h && G[j + 1][i] === "#")) A.box(x + i * s, y + j * s + s - 1, s, 1, "#e08f86"); } }
 
 var CHANGED = "<br><b>“Mooo!” The signs have changed places.</b>";
-var LOSTLINE = "“Lovely! But some calls get lost on the way.<br>If a call isn’t for any of these hills, ring <u>my</u> bell!”";
-var LINES = {hello: "“Mooo-rning! I’m Daisy. Calls come over my hills all day long.<br><b>Can you ring the right bell for each one?</b>”", go: "I’m listening!",
+var LOSTLINE = "“That was lovely! In the last round, some calls don’t belong to any of these hills. When you hear one of those, ring <u>my</u> bell instead.”";
+var LINES = {hello: "“Mooo-rning! I’m Daisy. All day long, I hear calls from the hills.<br><b>Can you ring the bell that answers each one?</b>”", go: "I’ll try!",
   next: ["", LOSTLINE],
-  lose: "“Oh, the hills are quiet now. Take a deep breath of fresh air. We’ll start this one again.”", later: "“No hurry! The hills aren’t going anywhere, and neither am I.”",
-  bye: "“Every bell has its own sound, and I love them all. Come and listen with me any time!”"};
+  lose: "“That was your last egg, but I have three new ones. Take a deep breath of fresh air, and we’ll start this round again.”", later: "“That’s fine! I’ll be here on the hill when you come back.”",
+  bye: "“Now I can tell all the bells apart, even with my eyes closed. Come and listen with me any time!”"};
 
 root.AdvBoss.add("cow", {
   land: {h: 80, draw: function(A, CP, cx, y){ var i; CP.shadow(cx, y + 1, 50, 5); for (i = -50; i <= 50; i++){ var h = Math.round(11 * Math.sqrt(1 - i * i / 2601)); A.box(cx + i, y - h - 1, 1, h + 3, K); } for (i = -49; i <= 49; i++){ h = Math.round(11 * Math.sqrt(1 - i * i / 2501)); A.box(cx + i, y - h, 1, h + 1, "#8cc66e"); A.box(cx + i, y - h, 1, Math.min(2, h), "#b4e08e"); A.box(cx + i, y - 1, 1, 2, "#6aa858"); }
@@ -93,7 +93,7 @@ root.AdvBoss.add("cow", {
   var ex = null, R = 0, HL = [], SG = [], queue = [], spare = [], cur = null, n = 0, total = 0, done = [], none = null, top = null, lv = 0, tune = [], asks = "", note = null, extra = [];
   var cow = {x: 0, tx: 0, hop: -9, moo: -9, ring: -9, glad: -9}, me = {x: 0, tx: 0, hop: -9, joy: -9, sad: -9}, wind = -9, idle = 1;
   var CAST = H.cast(5, {wide: 25, tall: 23, not: ["cow", "goose", "cat2", "hstoat", "squirrel"], cameo: true});
-  LINES.next[0] = "“You have good ears! Now I’ll sing along.<br>" + (B.exs[1].type === "match" ? "My moo blows the signs around, and a call can come twice!”" : "But my moo is strong. It blows the signs to other bells!”"); if (!strays(B.exs[2], B.exs).length) LINES.next[1] = "“Lovely! One more round, and I’ll sing again. Hold on to your hat!”"; else LINES.next[1] = LOSTLINE;
+  LINES.next[0] = "“You have good ears! In the next round, I’ll sing along.<br>" + (B.exs[1].type === "match" ? "My moo is so loud that it blows the signs to other bells, and you may hear the same call twice!”" : "My moo is so loud that it blows the signs to other bells!”"); if (!strays(B.exs[2], B.exs).length) LINES.next[1] = "“That was lovely! In the last round, I’ll sing even more, so hold on to your hat!”"; else LINES.next[1] = LOSTLINE;
 
   H.css("cow", ".adv .adv-l.cs,.adv .adv-l.cc,.adv .adv-l.cn{margin:0;max-width:none;will-change:auto}.adv .adv-l.cs{min-height:44px;padding:4px 10px 8px;overflow-wrap:break-word}.adv button.adv-l.cs,.adv button.adv-l.cn{animation:none}.adv button.adv-l.cs:focus-visible,.adv button.adv-l.cn:focus-visible{outline-offset:2px;z-index:2}" +
     ".adv-l.cs .cx{display:block;font-style:normal;font-weight:400;font-size:.86em;line-height:1.25;border-top:2px dotted #8c5c3e;margin-top:4px;padding-top:3px;align-self:stretch}" +
@@ -130,8 +130,8 @@ root.AdvBoss.add("cow", {
   function yay(c, l){ l = l == null ? lv : l; var w = c.why ? " " + md(c.why) : ""; if (c.lost) return l > 1 ? "No hill for this one! " + full(c) : "“Right, that’s not for my hills!” " + full(c) + (/[.!?”]\*?$/.test(c.b || c.a) ? "" : ".") + (l ? "" : w); return (l > 1 ? isMatch() ? "<b>" + md(name(c.k)) + ":</b>" + w : w || "Yes!" : full(c) + (isMatch() ? "." : "<br>") + w).replace(/([.!?”])\.( |$)/, "$1$2") + q(l); }
   function full(c){ return "<b>" + md(c.a) + (c.b ? ":" : "") + "</b>" + (c.b ? " " + md(c.b) : ""); }
   /* [the course's md text, more html]: the referee runs the first one through md() */
-  function oops(c, k, l){ l = l == null ? lv : l; if (c.lost) return ["**No hill has the answer to this call" + (l > 1 ? "." : ":") + "** " + (l > 1 ? "" : "“" + c.t + (/[.!?”]\*?$/.test(c.t) ? "" : ".") + "” ") + "It got lost, so **Daisy’s own bell** was the right one.", q(l).slice(4)]; return [(k < 0 ? "**This one has a hill:** " : "**Not the bell** for “" + name(k) + "”" + (l > 1 ? ". " : ": ")) + (l > 1 && k >= 0 ? "" : "“" + c.t + (/[.!?”]\*?$/.test(c.t) ? "" : ".") + "” ") + (c.why && !c.lost ? c.why : ""), q(l).slice(4)]; }
-  function tip(){ return R === 2 && none ? "“Is it for a hill, or for me?”" : R === 1 ? "“Which bell is it now?”" : "“Which bell answers the call?”"; }
+  function oops(c, k, l){ l = l == null ? lv : l; if (c.lost) return ["**No hill has the answer to this call" + (l > 1 ? "." : ":") + "** " + (l > 1 ? "" : "“" + c.t + (/[.!?”]\*?$/.test(c.t) ? "" : ".") + "” ") + "It’s a lost call, so you should ring **Daisy’s own bell**.", q(l).slice(4)]; return [(k < 0 ? "**This one has a hill:** " : "**Not the bell** for “" + name(k) + "”" + (l > 1 ? ". " : ": ")) + (l > 1 && k >= 0 ? "" : "“" + c.t + (/[.!?”]\*?$/.test(c.t) ? "" : ".") + "” ") + (c.why && !c.lost ? c.why : ""), q(l).slice(4)]; }
+  function tip(){ return R === 2 && none ? "“Does this call belong to a hill, or should you ring my bell?”" : R === 1 ? "“Which bell is it now?”" : "“Which bell answers the call?”"; }
 
   /* ---------- where everything is ---------- */
   function hill(i){ return HL[i] || (HL[i] = {i: i, y: S.H + 60, ty: S.H + 60, ring: -9, hop: -9, bloom: [], x: 0, who: CAST[i % CAST.length]}); }

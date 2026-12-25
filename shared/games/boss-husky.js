@@ -56,10 +56,10 @@ function stageMap(A, CP, cx, y){ var i, d = y - 12, e = d - 33; CP.shadow(cx, y,
   [-46, 45].forEach(function(p){ A.box(cx + p, e - 1, 1, 5, K); A.ob(cx + p - 2, e + 4, 5, 6, "#ffe07a"); A.box(cx + p - 1, e + 5, 2, 2, "#fffcf0"); });
   heap(A, cx - 34, y + 1, 9, 5, 1); }
 
-var LINES = {hello: "“Hi, I’m Frost! I’m giving a talk today, and I won’t howl. Not once! Will you help me with my cards?”", go: "I’ll help!",
-  next: ["“Only one howl! That’s a record. But the wind is getting stronger now, so hold on to your cards.”", "“OK, that was a bit more howling. Last one! And at the end, I’ll ask you a question.”"],
-  lose: "“Oh no, my cards are all over the snow! Let’s pick them up and try again.”",
-  later: "“No problem! I’ll practice being quiet. Aw... aw... no. Shh.”", bye: "“You kept my talk together, and you stayed for the howling. That’s a true friend.”"};
+var LINES = {hello: "“Hi, I’m Frost! I’m giving a talk today, and I promise that I won’t howl this time. Will you help me put my cards in the right place?”", go: "I’ll help!",
+  next: ["“I only howled once! In the next round, the wind is stronger, so it will also mix up the cards that are still open.”", "“OK, I howled a little more than I wanted to. In the last round, I’ll ask you a question about the cards at the end.”"],
+  lose: "“Oh no, my cards are all over the snow! I’ll give you three new eggs, and we’ll try this round again.”",
+  later: "“That’s fine! I’ll practice being quiet until you come back. Aw... aw... no, I can do this!”", bye: "“You helped me finish my talk, and you didn’t even mind the howling. Thank you, my friend!”"};
 
 /* measured in px: all the cards, the head of the board and the smallest stage have to fit above the text */
 function fit(x){ var P = root.AdvPick, w = Math.min(root.innerWidth || 390, 600), h = root.innerHeight || 780, sm = w < 360, low = h < 641, m = x.type === "match", n = m ? x.pairs.length : x.items.length, q, s, cw = Math.min(w, 500) - 62;
@@ -98,7 +98,7 @@ root.AdvBoss.add("husky", {land: {h: 72, draw: stageMap}, title: "The big howl",
   /* ---------- a finished card: brush the snow off, or read about it again ---------- */
   function about(j){ var p = its[seq[j]]; return "<b>Card " + (j + 1) + ": " + md(isOrder ? p.t : p[0]) + (isOrder ? "" : " → " + md(p[1])) + "</b>"; }
   function peek(f){ if (f.snow > -9){ snow(f, false); snd.brush(); S.burst(f.x, f.y, ["#ffffff", "#dbe8f5", "#a9c6e2"], 18); return; } var w = isOrder ? its[f.i].why : its[f.i][2]; H.snd.tap(); if (w) S.say("<b>Card " + (f.j + 1) + ".</b> " + md(w) + under()); }
-  function snow(f, on){ f.snow = on ? S.t : -9; f.l.el.classList.toggle("snow", on); if (on) f.l.el.setAttribute("aria-label", "Card " + (f.j + 1) + " is under the snow. Brush it off."); else f.l.el.removeAttribute("aria-label"); }
+  function snow(f, on){ f.snow = on ? S.t : -9; f.l.el.classList.toggle("snow", on); if (on) f.l.el.setAttribute("aria-label", "Card " + (f.j + 1) + " is under the snow. Tap it to brush the snow off."); else f.l.el.removeAttribute("aria-label"); }
   function tapDrift(){ var L = [], j; snd.brush(); for (j = 0; j < drift.n; j++) L.push(about(j)); S.say(L.join("<br>")); if (floor0() - least() < LOW()) S.say(about(drift.n - 1)); }
   function bury(f){ f.l.off(); if (!drift){ drift = {n: 0, x: 0, y: 0, k: 1, r: 0}; drift.l = S.lab("Card 1", "ft", tapDrift); drift.x = f.x; drift.y = f.y; } drift.n = f.j + 1; drift.l.el.textContent = drift.n > 1 ? "Cards 1–" + drift.n : "Card 1"; drift.l.el.setAttribute("aria-label", drift.l.el.textContent + ", under the snow. Read again."); size(drift); }
 

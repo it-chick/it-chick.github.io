@@ -189,6 +189,16 @@ AFX.MUGI["pairen.relaxed"] = 4301; AFX.MUGI["pairen.timed"] = 16901; AFX.MUGI["p
 AFX.MUGI["partner.relaxed"] = 6101; AFX.MUGI["partner.timed"] = 18761; AFX.MUGI["partner.endless"] = 99999;
 /* Preposition Pop: the same rules and scores */
 AFX.MUGI["prep.relaxed"] = 3401; AFX.MUGI["prep"] = 10501; AFX.MUGI["prep.endless"] = 99999;
+/* the language games in arcade/langgames.js (moved here from arcade/index.html, 25 Dec 2026): the most a round can score, plus 1; no end = 99999 */
+(function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({
+  "sprint.relaxed": 471,    /* 20 × (15 + 2 a streak step, max +10) = 470 */
+  "sprint.endless": 99999,
+  "match.relaxed": 271,     /* 15 × (10 + 2 a streak step, max +10) = 270 */
+  "match.timed": 513,       /* 20 × (10 + streak + whole seconds left on the bar, 9 down to 6) = 512 */
+  "rain.relaxed": 1086,     /* 25 × (20 + 3 a streak step, max +30) = 1,085 */
+  "rain.timed": 3676,       /* 90 s at a strong human pace, 1.2 s a catch = 75 caught × about 49: 3,675 */
+  rain: 99999, build: 1034, /* 8 × 100 + (240 - 7 s, the game's own waits) = 1,033 */
+  listen: 1001, echo: 801});  /* 10 × 100; 8 × 100 */
 /* Kana Keys (Dec 2026 rebuild, arcade/kanakeys.js): Normal 20 words × (100 + up to 100 quick) + 20 a streak step (max +200):
    4,000 + 2,900 = 6,900. Time Attack: 90 s of typing at a strong human pace, 3 s a word = 30 words, each 100 + 50 quick
    (half the hint time left), + the streak (2,900 for the first 20 + 200 × 10): 4,500 + 4,900 = 9,400. Endless has no end.

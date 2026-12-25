@@ -47,9 +47,9 @@ root.AdvBoss.add("otter", {title: "Keep the raft level", types: ["sort"], fit: f
     [[-49, 0], [-34, 0]].forEach(function(q){ A.ob(cx + q[0], y - 13, 8, 8, "#c08a5c"); A.box(cx + q[0], y - 13, 8, 1, "#e6b888"); A.box(cx + q[0] + 2, y - 11, 4, 4, "#fff6e0"); }); A.box(cx - 23, y - 5, 3, 1, "#f2dfb4");
     /* the crane */
     A.ob(cx - 38, y - 38, 2, 32, "#4a7fb5"); A.ob(cx - 48, y - 40, 24, 3, "#5b93c6"); A.box(cx - 48, y - 40, 24, 1, "#a6cdee"); A.box(cx - 45, y - 37, 1, 13, K); A.box(cx - 46, y - 24, 3, 2, "#e0a030"); g.restore(); }},
-  lines: {hello: "“Hello! This raft floats level when every crate is on its own side.<br><b>But the sea and I love to play.</b>”", go: "Try me!",
-    next: ["“Both sides on board! But I loaded the next raft alone, in the dark.”", "“Level again! Now a big wave is coming. Hold on to the names!”"],
-    lose: "“Splash! That was your last egg. I found three new ones for you.”", later: "“Take your time. I’ll just float here.”", bye: "“One side alone tips over. You always listen to both!”"},
+  lines: {hello: "“Hello! My raft only stays level when every crate is on the right side.<br><b>Can you help me load it?</b>”", go: "I’ll help!",
+    next: ["“Everything is on board! I loaded the next raft by myself in the dark, so some crates are on the wrong side. Can you find them?”", "“The raft is level again! In the last round, seaweed covers the names of the two sides. Look at the crates that are already there to find out which side is which.”"],
+    lose: "“Splash! That was your last egg, but I found three new ones for you. Let’s try this round again.”", later: "“That’s fine! I’ll float here until you come back.”", bye: "“You put every crate on the right side, and now my raft floats perfectly. Come and float with me any time!”"},
   make: function(S, B, H){
   var A = H.A, P = H.P, md = H.md, clamp = H.clamp, snd = H.snd, PI = Math.PI, G = {}, V = {}, E = null;
   var ex = null, rnd = 0, sides = [], recs = [], pool = [], rest = [], ask = null, cur = null, placed = 0, goal = 0, left = 0, covered = false, none = null, both = true, probe = null, TW = [], lastFloor = -1, said = "", again3 = 0;
@@ -94,18 +94,18 @@ root.AdvBoss.add("otter", {title: "Keep the raft level", types: ["sort"], fit: f
 
   /* ---------- what the text says ---------- */
   function q(){ return '<span class="oq">' + md(ex.q) + "</span>"; }
-  function job(){ return '<span class="oa">' + (rnd === 0 ? ask ? "Which crate belongs on the <b>" + where(ask) + "</b> side?" : "" : rnd === 1 ? left === goal ? "Tap a crate that is on the <b>wrong</b> side." : "Still leaning! Which one is on the wrong side?" : "Which side is this crate for?" + (ex.buckets.length > 2 ? " Or neither?" : "")) + "</span>"; }
-  function job2(){ return !V.tight ? job() : rnd === 1 ? '<span class="oa"><b>Still leaning! Which one is wrong?</b></span>' : ""; }   /* the smallest phones: a short form. A tap on the text brings back all of it */
+  function job(){ return '<span class="oa">' + (rnd === 0 ? ask ? "Which crate belongs on the <b>" + where(ask) + "</b> side?" : "" : rnd === 1 ? left === goal ? "Tap a crate that is on the <b>wrong</b> side." : "The raft is still leaning. Which other crate is on the wrong side?" : "Which side is this crate for?" + (ex.buckets.length > 2 ? " Or neither?" : "")) + "</span>"; }
+  function job2(){ return !V.tight ? job() : rnd === 1 ? '<span class="oa"><b>Which other crate is on the wrong side?</b></span>' : ""; }   /* the smallest phones: a short form. A tap on the text brings back all of it */
   /* round 3: the names that are under the seaweed. With more than two groups it is two of them */
-  function names(){ if (rnd !== 2) return ""; var two = ex.buckets.length < 3; return '<span class="oa">' + (V.mum ? "" : "Under the seaweed: " + (two ? "" : "two of these: ")) + ex.buckets.map(function(b){ return "<b>" + md(b) + "</b>"; }).join(two ? " and " : ", ") + ".</span>"; }
+  function names(){ if (rnd !== 2) return ""; var two = ex.buckets.length < 3; return '<span class="oa">' + (V.mum ? "" : "The names under the seaweed are " + (two ? "" : "two of these: ")) + ex.buckets.map(function(b){ return "<b>" + md(b) + "</b>"; }).join(two ? " and " : ", ") + ".</span>"; }
   function asks(){ return q() + (V.tight && rnd === 2 ? "" : job()) + names(); }
   function yay(it){ return (it.why ? md(it.why) : "Yes!") + (both ? q() : "") + (S.rm && again3 ? '<span class="oa">“Whee! I turned the raft around.”</span>' : ""); }
   /* after a mistake: [the reason as plain text (the referee formats it), more as html] */
   function quote(it){ return ": " + (/^[“"]/.test(it.t) ? it.t : "“" + it.t + "”") + (/[.!?][”"]?$/.test(it.t) ? " " : ". "); }
   /* a long text in short: enough to know which crate it was */
   function brief(it){ var t = String(it.t).replace(/\[([^\]]+)\]\{[^}]+\}/g, "$1").replace(/[*`]/g, "").replace(/^[“"]|[”"]$/g, ""), w; if (t.length <= 38) return quote(it); w = t.slice(0, 32).replace(/\s+\S*$/, "").replace(/[,;:.]$/, ""); return ": “" + w + " ...” "; }
-  function oops(it){ var w = it.why || "", t = V.tight; return [(rnd === 1 ? t ? "The pink one was right. " : "This one is right where it is" + quote(it) : "Not for this side" + (rnd === 2 && !t ? quote(it) : brief(it))) + w,
-    (rnd === 1 ? '<span class="oa"><b>' + (t ? "Everything slid around! Which one is wrong now?" : "Whoa, now everything slid around! Look again.") + "</b></span>" : "") + (both ? q() : "")]; }
+  function oops(it){ var w = it.why || "", t = V.tight; return [(rnd === 1 ? t ? "The pink crate was already on the right side. " : "This crate is already on the right side" + quote(it) : "This crate doesn’t belong on this side" + (rnd === 2 && !t ? quote(it) : brief(it))) + w,
+    (rnd === 1 ? '<span class="oa"><b>' + (t ? "The crates have moved! Which one is wrong now?" : "Oh no, now all the crates have moved! Look at them again.") + "</b></span>" : "") + (both ? q() : "")]; }
   function sorry(it){ var o = oops(it); return md(o[0]) + (o[1] ? "<br>" + o[1] : ""); }
   function covers(L){ var w = S.g.canvas.closest(".adv"), b = w.querySelector(".adv-bub"), c = b.cloneNode(true), m = 0; c.removeAttribute("aria-live"); c.className = "adv-bub"; c.style.cssText = "position:absolute;left:0;right:0;bottom:0;visibility:hidden"; w.querySelector(".adv-wrap").appendChild(c); L.forEach(function(h){ c.querySelector("p").innerHTML = h; m = Math.max(m, c.offsetHeight); }); c.remove(); return Math.max(0, m - w.querySelector(".adv-say").offsetHeight) / S.z + 9; }   /* 9: the board with her name */
 
@@ -255,7 +255,7 @@ root.AdvBoss.add("otter", {title: "Keep the raft level", types: ["sort"], fit: f
   function choose(s){ if (!live() || rnd !== 2 || !cur) return; var c = cur, kb = keyb(), ok = s ? fits(c.it, s.b) : !right(c); S.busy = true; me.hop = S.t; again3 = 0;
     function onward(){ cur = pool.shift() || null; if (cur){ recs.push(cur); cur.x = S.W / 2; cur.y = S.H + 30; } }
     if (!s && ok){ c.out = true; c.fly = true; placed++; good(c); snd.dash(); rest.push(c); var x0 = c.x, y0 = c.y; tw(.35, function(k){ c.x = mix(x0, S.W - 24, k); c.y = mix(y0, V.py + 2, k); if (c.l) c.l.el.style.scale = 1 - .72 * k; }, function(){ done(c); strip(c); next3(); }); return; }
-    if (!s){ var o = oops(c.it); o[0] = "This one has a side on the raft" + quote(c.it) + (c.it.why || ""); me.sad = S.t + 1.6; B.face("oops", 1.6); if (c.l) c.l.shake(); if (!B.miss(o[0], o[1])){ lost(); return; } later(); return; }
+    if (!s){ var o = oops(c.it); o[0] = "This crate does belong on the raft" + quote(c.it) + (c.it.why || ""); me.sad = S.t + 1.6; B.face("oops", 1.6); if (c.l) c.l.shake(); if (!B.miss(o[0], o[1])){ lost(); return; } later(); return; }
     carry(c, s, true, function(){ if (ok){ c.side = s; c.wet = false; recs.splice(recs.indexOf(c), 1); recs.push(c); done(c); placed++; good(c); next3(); return; }
       var o = oops(c.it); me.sad = S.t + 1.6; B.face("oops", 1.6); var more = B.miss(o[0], o[1]); if (c.l) c.l.cls("ocr no"); tw(.18, null, function(){ overboard(c, s, function(){ if (!more){ done(c); lost(); return; } later(); }); }); });
     /* a wrong one waits until another crate has been loaded, if there is one */

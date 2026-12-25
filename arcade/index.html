@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=h0e57898549">
 <script src="../shared/catalog.js?v=h7299ce9e36"></script>
-<script src="../shared/engine.js?v=h9a26a48f6f"></script>
+<script src="../shared/engine.js?v=he79bd609fc"></script>
 <script src="../shared/icons.js?v=had9941e4d2"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf9848f8c26"></script>
@@ -30,7 +30,7 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=h86a89d2234"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
-<script src="../shared/arcadefx.js?v=h35fbf1aaa5"></script>
+<script src="../shared/arcadefx.js?v=h5a7bf4e1d5"></script>
 <script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="prizes.css?v=1">
@@ -473,29 +473,12 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 .bcell .bi{font-size:2.1em;line-height:1}
 .bcell .bi img{width:1.25em;height:1.25em;object-fit:contain;display:block}
 .bcust .row{gap:8px}
-body.bbOpen{overflow:hidden}
-.bbuild{position:fixed;inset:0;z-index:60;background:rgba(10,8,20,.72);overflow-y:auto;padding:calc(16px + env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
-.bb-in{max-width:560px;margin:0 auto;background:var(--panel);color:var(--ink);border:3px solid var(--line);border-radius:16px;padding:18px 16px;display:grid;gap:12px}
-.bb-in h2{font-family:Silkscreen,monospace;font-size:1.15rem;text-align:center;letter-spacing:.04em;margin:0}
-.bb-note,.bb-l{margin:0;font-size:.9rem;color:var(--soft)}
-.bb-f{display:grid;gap:4px;font-weight:700;font-size:.92rem}
-.bb-in input:not([type=file]){font:inherit;font-weight:400;min-height:44px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-width:0;width:100%}
-.bbrow{display:grid;grid-template-columns:52px 1fr 40px;gap:8px;align-items:start;padding:8px;border:2px solid var(--line);border-radius:12px}
-.bbpic{width:52px;height:52px;border:2px dashed var(--line);border-radius:10px;display:grid;place-items:center;font-size:1.7rem;overflow:hidden}
-.bbpic img{width:44px;height:44px;object-fit:contain}
-.bbcol{display:grid;gap:6px;min-width:0}
-.bbline{display:grid;grid-template-columns:1fr auto;gap:6px}
-.bbph,.bbrm{font:inherit;min-height:44px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 10px;cursor:pointer}
-.bbrm{min-width:40px;padding:0}
-.bb-err{color:var(--bad,#c62828);font-weight:700;margin:0;min-height:1em}
-.bb-foot{justify-content:flex-end;gap:8px}
 .bcell .bj{font-size:clamp(.8em,3.6vw,1.25em);font-weight:800;line-height:1.2;white-space:nowrap;letter-spacing:-.02em}
 .bcell .be{font-size:.72em;color:var(--soft)}
 .bcell.lit{background:var(--goldTint);border-color:var(--gold);box-shadow:0 0 0 2px color-mix(in srgb,var(--gold) 35%,transparent)}
 .bpop{animation:fx-bpop .28s ease}@keyframes fx-bpop{38%{transform:scale(1.12)}}
 .bswap{animation:fx-bswap .4s ease}@keyframes fx-bswap{from{opacity:0;transform:translateY(6px) scale(.97)}}
 .bmugi{text-align:center;margin-top:10px}.bmugi img{width:84px;height:84px;image-rendering:pixelated}
-.bbounce{animation:fx-bb .25s ease-out}@keyframes fx-bb{25%{transform:translateY(-8px) scale(1.08)}}
 .bvn{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:28px!important;gap:8px;background:color-mix(in srgb,var(--bg) 88%,transparent);transition:opacity .4s;padding:10px;z-index:2}
 .bvn.hide{opacity:0;pointer-events:none}
 .bvn>img{width:110px;height:110px;image-rendering:pixelated}
@@ -624,8 +607,6 @@ function progress(){ return cur.s === "play" && cur.alive && cur.answered > 0 &&
 function render(s){
   stopGame(); window.scrollTo(0, 0);
   if (!s || s.s === "home") return home();
-  if (GAMES[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return withData(function(){ setup(s.g); }); }
-  if (G2[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return withData2(G2[s.g].data, function(){ setup2(s.g); }); }
   if (LSET[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return setupL(s.g); }
   replace({s:"home"}); home();
 }
@@ -1307,16 +1288,16 @@ function langTiles(){
       card("spell","Spelling Keys","spell","Type the missing word","c1",{href:"spelling.html"})+
       card("pairen","Pair Up","pairen","Words that mean the same","c4",{href:"pairs-en.html"})+
       card("partner","Word Partners","partner","make, do or take?","c5",{href:"partners.html"});
-  return card("rain","Kana Rain","rain","Catch the kana","c1")+
+  return card("rain","Kana Rain","rain","Catch the kana","c1",{href:"lang.html#rain"})+
       card("type","Kana Keys","type","Type readings","c3",{href:"keys.html"})+
-      card("sprint","Word Sprint","sprint","Word to meaning","c5")+
-      card("match","Kanji Match","match","Kanji to reading","c2")+
+      card("sprint","Word Sprint","sprint","Word to meaning","c5",{href:"lang.html#sprint"})+
+      card("match","Kanji Match","match","Kanji to reading","c2",{href:"lang.html#match"})+
       card("pairs","Pair Up","pairs","Kanji pairs","c4",{href:"pairs.html"})+
       card("pop","Particle Pop","pop",'<span lang="ja">は・が・を…</span>',"c6",{href:"pop.html"})+
-      card("build","Sentence Builder","build","Put the tiles in order","c1")+
-      card("listen","Listening Booth","listen","Hear it, pick it","c3")+
-      card("echo","Echo Booth","echo","Say it back","c5")+
-      card("beat","Beat Challenge",null,"Talk on the beat","c2")+
+      card("build","Sentence Builder","build","Put the tiles in order","c1",{href:"lang.html#build"})+
+      card("listen","Listening Booth","listen","Hear it, pick it","c3",{href:"lang.html#listen"})+
+      card("echo","Echo Booth","echo","Say it back","c5",{href:"lang.html#echo"})+
+      card("beat","Beat Challenge",null,"Talk on the beat","c2",{href:"lang.html#beat"})+
       card("lab","Kanji Lab",null,"Kanji you missed","c4",{href:"../labs/kanji.html?from=arcade", row:'Daily<span aria-hidden="true"> ▶</span>'});
 }
 function setLang(l){ var st = ICA.load(); if (st.settings.lang === l) return; st.settings.lang = l; ICA.save();
@@ -1502,13 +1483,7 @@ var MODES = {
    run might beat her") count a strong human pace, not instant answers, so her first rung is in reach. */
 (function(M){ for (var k in M) AFX.MUGI[k] = M[k]; })({
   "survival.std":4901,      /* 20 × (100 + 20 a streak step, max +200) = 4,900 */
-  "sprint.relaxed":471,     /* 20 × (15 + 2 a streak step, max +10) = 470 */
-  "sprint.endless":99999,   /* no end */
-  "match.relaxed":271,      /* 15 × (10 + 2 a streak step, max +10) = 270 */
-  "match.timed":513,        /* 20 × (10 + streak + whole seconds left on the bar, 9 down to 6) = 512 */
-  "pairs.relaxed":601,      /* 6 pairs × 100, no slips = 600 */
-  "rain.relaxed":1086,      /* 25 × (20 + 3 a streak step, max +30) = 1,085 */
-  "rain.timed":3676});      /* 90 s at a strong human pace, 1.2 s a catch = 75 caught × about 49: 3,675 */
+  "pairs.relaxed":601      /* 6 pairs × 100, no slips = 600 */});
 /* Kana Keys' boards (type, type.timed, type.endless) are set in shared/arcadefx.js with the game's own scoring */
 function modeOf(g){ var M = MODES[g]; if (!M) return null; var a = ICA.load().arcade, m = a.modes && a.modes[g]; return M.list.some(function(x){ return x[0] === m; }) ? m : M.def; }
 function modeRow(g){ var m = modeOf(g); return MODES[g].list.filter(function(x){ return x[0] === m; })[0]; }
@@ -1572,9 +1547,7 @@ function launch(g, again){
     /* the run starts now: Today's Challenge uses its free start for the day, or a token (shared/prizes.js) */
     if (g === "today" && PZ && PZ.startChallenge && !PZ.startChallenge()){ outOfTokens(g); return; }
     var gm = document.getElementById("gm"); playOn();
-    if (GAMES[g]){ var j = jp(), p = JG.pool(GAMES[g].kind, j.level, j); ({sprint:sprint, match:match, pairs:pairs})[g](gm, p, j.level); }
-    else if (G2[g]) ({rain:rain, pop:pop, build:build, listen:listen, type:typeGame, beat:beat, echo:echoGame})[g](gm);
-    else ({practice:practice, survival:survival, cards:flashcards, today:todayGame})[g](gm); };
+    ({practice:practice, survival:survival, cards:flashcards, today:todayGame})[g](gm); };
   var go = function(){ if (!cur.alive) return;
     if (g === "cards" || g === "beat" || g === "echo") return run();          // Flashcards stays calm; Beat Challenge brings its own song
     AFX.musicStart(SONG[g] || "drive");
@@ -1803,27 +1776,6 @@ function withData(cb){
 }
 function juice(el, cls){ if (AFX.reduced) return; if (!el) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
 function floatTxt(stage, t){ var f = document.createElement("span"); f.className = "float"; f.textContent = t; stage.appendChild(f); setTimeout(function(){ if (f.parentNode) f.parentNode.removeChild(f); }, 900); }
-var LV = {N5:"N5", N4:"N4", N3:"N3", missed:"My missed ones"};
-var GAMES = {sprint:{name:"Word Sprint", kind:"vocab"}, match:{name:"Kanji Match", kind:"kanji"}, pairs:{name:"Pair Up", kind:"kanji"}};
-function setup(g){
-  stopGame(); var G = GAMES[g], j = jp(); setTitle(G.name);
-  cur = {s:"setup", g:g, hs:history.state};
-  var nMiss = JG.pool(G.kind, "missed", j).length;
-  if (j.level === "missed" && nMiss < 4){ j.level = "N5"; ICA.save(); }
-  app.innerHTML = '<div class="stack">'+gbar(G.name, false)+brkCard()+
-    '<div class="gc '+ACC[g]+'" style="pointer-events:none;box-shadow:none" aria-hidden="true"><span class="art" style="height:96px;border:0">'+art(g)+'</span></div>'+
-    '<div class="card stack setup"><div class="sg"><b id="lvl-l">Level</b><div class="segs" role="group" aria-labelledby="lvl-l">'+JG.LEVELS.map(function(l){
-      var dis = l === "missed" && nMiss < 4;
-      return '<button data-lv="'+l+'" aria-pressed="'+(j.level === l ? "true" : "false")+'"'+(dis ? " disabled" : "")+'>'+esc(LV[l])+(l === "missed" ? " ("+nMiss+")" : "")+'</button>'; }).join("")+'</div>'+
-    (nMiss < 4 ? '<p class="small muted" style="margin:0">“My missed ones” unlocks once you have missed 4 or more.</p>' : '')+'</div>'+
-    roundUI(g)+(g === "match" ? '<div class="sg"><b id="dir-l">Direction</b><div class="segs" role="group" aria-labelledby="dir-l">'+[["kr","Kanji to reading"],["rk","Reading to kanji"],["mix","Mixed"]].map(function(d){ return '<button data-dir="'+d[0]+'" aria-pressed="'+((j.dir||"kr") === d[0] ? "true" : "false")+'">'+d[1]+'</button>'; }).join("")+'</div></div>' : '')+
-    '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
-  app.querySelector(".segs").onclick = function(e){ var t = e.target.closest("[data-lv]"); if (!t || t.disabled) return; j.level = t.getAttribute("data-lv"); ICA.save(); ICA.$$("[data-lv]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); };
-  ICA.$$("[data-dir]").forEach(function(t){ t.onclick = function(){ j.dir = t.getAttribute("data-dir"); ICA.save(); ICA.$$("[data-dir]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
-  bindRound(g); var st = document.getElementById("start"); st.focus();
-  st.onclick = function(){ var p = JG.pool(G.kind, j.level, j); if (p.length < 4){ ICA.toast("Not enough cards at this level yet."); return; } launch(g); };
-  retroSetup(g);
-}
 function choiceHTML(q){
   return '<div class="choices" role="group" aria-label="Answers">'+q.opts.map(function(o, i){ return '<button type="button" class="choice'+(q.dir === "rk" ? " kj" : "")+'" data-o="'+i+'"><span class="k" aria-hidden="true">'+(i+1)+'</span><span'+(q.ja ? ' lang="ja"' : '')+'>'+esc(o.t)+'</span></button>'; }).join("")+'</div>';
 }
@@ -1853,149 +1805,9 @@ function unmiss(key, btn){
   btn.disabled = true; btn.textContent = "Removed"; btn.closest(".mrow").classList.add("gone");
   var n = document.getElementById("labnote"); if (n && !Object.keys(snaps).length) n.hidden = true;
 }
-function jpEnd(g, score, unit, sub, missed, level, stars, lowerBetter){
-  stopTimer(); finish(g);
-  results({key:g, title:GAMES[g].name+" · "+LV[level]+modeTag(g), end:cur.end, score:score, sub:sub, grade:AFX.gradeStars(stars, missed.length), noBoard: level === "missed", perfect: !missed.length,
-    note: (level === "missed" ? '<p class="small">Practice rounds on “My missed ones” don’t go on the board.</p>' : '')+
-      (missed.length ? '<p class="small" id="labnote">'+missed.length+' card'+(missed.length === 1 ? "" : "s")+' sent to the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a>: '+(missed.length === 1 ? "it’s" : "they’re")+' due now, so '+(missed.length === 1 ? "it comes" : "they come")+' up in your next Lab session.</p>' : ''),
-    review: jpMissList(missed, "Worth another look")});
-}
 function hudJP(left){ return '<div class="hud">'+left+'<span class="combo" id="cb"></span><span>Score <span id="sc">0</span></span></div>'; }
 function showCombo(n){ var c = document.getElementById("cb"); if (!c) return; c.textContent = n >= 2 ? (c.closest(".scn") ? "Streak "+n : "Streak: "+n+" in a row") : ""; if (n >= 2) juice(c, "hot"); }
 
-/* ---------- Word Sprint ---------- */
-function sprint(gm, pool, level){
-  var mode = modeOf("sprint"), timed = mode === "timed", endless = mode === "endless", N = 20,
-      deck = ICA.shuffle(pool), i = 0, score = 0, streak = 0, bestStreak = 0, right = 0, seen = 0, lives = 3, missed = [], left = 60, t0;
-  gm.innerHTML = '<div class="stack">'+hudJP(timed ? timerHTML(60) : endless ? '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>' : posHTML("Word", "Word", N))+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
-  function over(){ var acc = seen ? right/seen : 0;
-    jpEnd("sprint", score, "pts", (timed ? right+" of "+seen+" right" : endless ? right+" right before 3 misses" : right+" of "+N+" right")+" · longest streak "+bestStreak, missed, level,
-      timed ? (right >= 20 && acc >= .9 ? 3 : right >= 10 && acc >= .7 ? 2 : right ? 1 : 0) : endless ? (right >= 40 ? 3 : right >= 20 ? 2 : right ? 1 : 0) : (acc >= .9 ? 3 : acc >= .7 ? 2 : right ? 1 : 0)); }
-  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
-    if (left <= 0) over(); }, 1000);
-  else timerId = 1;   // marks the round running
-  function next(){
-    var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
-    if (i >= deck.length){ deck = deck.concat(ICA.shuffle(pool)); }
-    var it = deck[i++], q = JG.wordQ(it);
-    if (!timed && !endless) document.getElementById("pos").textContent = i;
-    stg.innerHTML = '<div class="qtext">What does this word mean?</div><div class="glyph" lang="ja">'+esc(q.prompt)+'</div>'+(q.sub ? '<div class="qsub" lang="ja">'+esc(q.sub)+'</div>' : '');
-    ch.innerHTML = choiceHTML(q); t0 = Date.now();
-    bindChoices(ch, q, function(ok, k){
-      if (!timerId) return; seen++;
-      var el = ICA.$$(".choice", ch)[k];
-      if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var quick = Date.now() - t0 < 2000, pts = 10 + Math.min(streak-1, 5)*2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "+"+pts+(quick ? " speed bonus" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
-      else { hit(false, el, streak); streak = 0; recordMiss(missed, it);
-        if (endless){ lives--; setEggs(lives); } }
-      AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      setTimeout(function(){ if (!timerId || !cur.alive) return; if ((endless && lives <= 0) || (!timed && !endless && seen >= N)) over(); else next(); }, ok ? 420 : 1000);
-    });
-  }
-  next();
-}
-
-/* ---------- Kanji Match ---------- */
-function match(gm, pool, level){
-  var j = jp(), deck = ICA.shuffle(pool), i = 0, score = 0, streak = 0, bestStreak = 0, lives = 3, right = 0, missed = [], BAR = 9000, tId = null, barT = BAR, deadline = 0, remain = null, to = null;
-  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  /* Relaxed: 15 questions, no bar, no hearts. Beat the clock: 20 questions with the bar and hearts. Endless: the bar until the hearts run out. */
-  var mode = modeOf("match"), bar = mode !== "relaxed", cap = mode === "relaxed" ? 15 : mode === "timed" ? 20 : 0;
-  gm.innerHTML = '<div class="stack">'+hudJP((bar ? '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>' : '')+(cap ? posHTML("Q", "Question", cap) : ''))+'<div class="stage" id="stg"></div><div id="ch"></div></div>';
-  timerId = 1; // marks the game running
-  function stopBar(){ if (tId){ clearTimeout(tId); tId = null; } remain = null; }
-  cur.stop = stopBar;
-  /* the clock bar pauses while a dialog (help, quit?) is open */
-  function arm(ms){
-    var sp = document.getElementById("sp");
-    if (paused){ remain = ms; if (sp && !reduce){ sp.style.transition = "none"; sp.style.transform = "scaleX("+(ms/barT)+")"; } return; }
-    remain = null; deadline = Date.now() + ms;
-    if (sp && !reduce){ sp.style.transition = "transform "+ms+"ms linear"; sp.style.transform = "scaleX(0)"; }
-    tId = setTimeout(function(){ tId = null; if (timerId && document.getElementById("stg") && to) to(); }, ms);
-  }
-  cur.pause = function(){ if (!tId) return; clearTimeout(tId); tId = null; var ms = Math.max(0, deadline - Date.now()); arm(ms); };
-  cur.resume = function(){ if (remain != null) arm(remain); };
-  function end(){ stopBar(); timerId = null; cur.end = lives <= 0 ? "Game over" : "Stage clear!"; jpEnd("match", score, "pts", (cap ? right+" of "+i+" right" : right+" right")+" · longest streak "+bestStreak, missed, level,
-    mode === "relaxed" ? (right >= 14 ? 3 : right >= 10 ? 2 : right ? 1 : 0) : mode === "timed" ? (right >= 19 ? 3 : right >= 13 ? 2 : right ? 1 : 0) : (right >= 25 ? 3 : right >= 12 ? 2 : right ? 1 : 0)); }
-  function next(){
-    var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
-    if (i >= deck.length) deck = deck.concat(ICA.shuffle(pool));
-    var it = deck[i++], dir = j.dir === "mix" ? (Math.random() < .5 ? "kr" : "rk") : (j.dir || "kr"), q = JG.kanjiQ(it, dir);
-    if (cap) document.getElementById("pos").textContent = i;
-    barT = Math.max(4500, BAR - streak*150);   // a streak speeds the bar up, to a limit
-    stg.innerHTML = '<div class="qtext">'+(dir === "kr" ? (q.readType === "on" ? "Pick an on reading (katakana)" : "Pick a kun reading (hiragana)") : "Which kanji has this reading?")+'</div><div class="glyph'+(dir === "rk" ? " rd" : "")+'" lang="ja">'+esc(q.prompt)+'</div>'+(bar ? '<div class="tbar" aria-hidden="true"><i id="sp"></i></div>' : '');
-    ch.innerHTML = choiceHTML(q);
-    var sp = document.getElementById("sp");
-    if (sp && !reduce){ sp.style.transition = "none"; sp.style.transform = "scaleX(1)"; void sp.offsetWidth; }
-    to = bindChoices(ch, q, function(ok, k){
-      var left = !bar ? 0 : remain != null ? remain : Math.max(0, deadline - Date.now());
-      stopBar(); if (!timerId) return;
-      var el = k >= 0 ? ICA.$$(".choice", ch)[k] : null;
-      if (ok){ right++; streak++; bestStreak = Math.max(bestStreak, streak); var bank = Math.floor(left/1000), pts = 10 + Math.min(streak-1, 5)*2 + bank; score += pts; hit(true, el, streak, "+"+pts+(bank ? " · "+bank+" s left" : "")); if (level === "missed"){ JG.cleared(ICA.load(), it.key); ICA.save(); } }
-      else { hit(false, el, streak); streak = 0; recordMiss(missed, it); if (bar){ lives--; setEggs(lives); } }
-      AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      setTimeout(function(){ if (!timerId) return; if (lives <= 0 || (cap && i >= cap)) end(); else next(); }, ok ? 480 : 1300);
-    });
-    if (bar) arm(barT);
-  }
-  next();
-}
-
-/* ---------- Pair Up ---------- */
-function pairs(gm, pool, level){
-  var run = 0, board = JG.board(pool, 6), cards = [], sel = null, found = 0, slips = 0, missed = [], start = Date.now(), pausedAt = 0;
-  if (board.length < 4){ ICA.toast("Not enough different kanji here yet."); stopGame(); goBack(); return; }
-  board.forEach(function(p, n){ cards.push({n:n, k:true, t:p.it.c}); cards.push({n:n, k:false, t:p.r}); });
-  cards = ICA.shuffle(cards);
-  var timed = modeOf("pairs") === "timed";   /* Relaxed: no stopwatch; 100 points a pair, 25 off for each slip */
-  gm.innerHTML = '<div class="stack"><div class="hud">'+(timed ? '<span><span class="sr-only">Seconds: </span><span class="timer" id="tm">0 s</span></span>' : '')+'<span>Pairs <span id="pf">0</span> of '+board.length+'</span><span>Mistakes <span id="sl">0</span></span></div>'+
-    '<p class="small muted">Tap a kanji, then its reading.</p><div class="pairs" id="pb">'+cards.map(function(c, i){ return '<button type="button" class="pc '+(c.k ? "kc" : "rc")+'" data-c="'+i+'" lang="ja" aria-label="'+(c.k ? "Kanji " : "Reading ")+esc(c.t)+'">'+esc(c.t)+'</button>'; }).join("")+'</div></div>';
-  cur.pause = function(){ pausedAt = Date.now(); };
-  cur.resume = function(){ if (pausedAt){ start += Date.now() - pausedAt; pausedAt = 0; } };
-  timerId = timed ? setInterval(function(){ if (paused) return; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = Math.round((Date.now()-start)/1000)+" s"; }, 1000) : 1;
-  var pb = document.getElementById("pb");
-  pb.addEventListener("click", function(e){
-    if (!cur.alive) return;
-    var b = e.target.closest(".pc"); if (!b || b.classList.contains("done")) return;
-    var c = cards[+b.getAttribute("data-c")];
-    if (!sel || sel.c.k === c.k){ if (sel) sel.b.classList.remove("sel"); if (sel && sel.b === b){ sel = null; return; } sel = {b:b, c:c}; b.classList.add("sel"); beep("tap"); return; }
-    var a = sel; sel = null; a.b.classList.remove("sel"); cur.answered++;
-    if (a.c.n === c.n){ run++; hit(true, b, run, null); [a.b, b].forEach(function(x){ x.classList.add("done"); x.disabled = true; }); found++; document.getElementById("pf").textContent = found;
-      if (found === board.length){ var secs = Math.max(1, Math.round((Date.now()-start)/1000)), sl = board.length+" pairs · "+slips+" mistake"+(slips === 1 ? "" : "s"); stopTimer(); cur.alive = false;
-        setTimeout(function(){ if (timed) jpEnd("pairs", secs, "s", sl, missed, level, slips <= 1 && secs <= 40 ? 3 : slips <= 3 && secs <= 80 ? 2 : 1, true);
-          else jpEnd("pairs", Math.max(0, board.length*100 - slips*25), "pts", sl, missed, level, slips <= 1 ? 3 : slips <= 3 ? 2 : 1); }, 300); }
-      var nx = pb.querySelector(".pc:not(.done)"); if (nx && document.activeElement && document.activeElement.disabled) nx.focus();
-    } else {
-      hit(false, b, run); run = 0; slips++; document.getElementById("sl").textContent = slips;
-      var kc = a.c.k ? a.c : c; recordMiss(missed, board[kc.n].it);
-      [a.b, b].forEach(function(x){ x.classList.add("no"); juice(x, "jg-shake"); setTimeout(function(){ x.classList.remove("no"); }, 600); });
-    }
-  });
-}
-
-/* ===================== Pass 26 (Nov 2026): more games =====================
-   Japanese: Kana Rain, Particle Pop, Sentence Builder, Listening Booth. Every track: Boss Battle, Track Mix.
-   Data: lab-kanji.js (kana), data/jp-drills.js (JPD), data/jp-listen.js (JPL), loaded on first use. */
-var G2 = {
-  rain:   {name:"Kana Rain", levels:[["h","Hiragana"],["k","Katakana"],["hk","Both"]], def:"h", data:"kanji"},
-  pop:    {name:"Particle Pop", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"drills"},
-  build:  {name:"Sentence Builder", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"drills"},
-  listen: {name:"Listening Booth", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"listen"}
-};
-LNAME.rain = "Kana Rain"; LNAME.pop = "Particle Pop"; LNAME.build = "Sentence Builder"; LNAME.listen = "Listening Booth";
-ACC.rain = "a2"; ACC.pop = "a1"; ACC.build = "a4"; ACC.listen = "a3";
-HOW.rain = ["Kana fall from the sky. Tap the right reading.", "<b>Normal:</b> 25 kana, and they wait at the bottom. <b>Time Attack:</b> 90 seconds; a kana that lands counts as a miss. <b>Endless:</b> a kana that lands costs one of your <b>3 eggs</b>.", "They fall a little faster as you go, up to a top speed. Right answers in a row build a streak."];
-HOW.pop = ["A sentence is missing one particle. Pop the bubble that fits.", "<b>Normal:</b> 15 sentences, no time limit. <b>Time Attack:</b> as many as you can in 60 seconds. Quick answers and streaks score more.", "The explanations for anything you missed wait at the end."];
-HOW.build = ["Read the English, then tap the Japanese tiles in order to build the sentence. Tap a placed tile to take it back.", "Right first time scores most. A second try is fine; after that Mugi shows you the answer.", "Japanese word order can bend a little: any natural order counts."];
-HOW.listen = ["You’ll hear a line from the Japanese lessons. Which one was it?", "Tap <b>Play again</b> as often as you like, but answering on the first listen scores most.", "10 lines a round."];
-/* Mugi: the most a round can score, plus 1. rain = Kana Rain Endless (no end). pop = Particle Pop Time Attack: 60 s, 0.52 s
-   between answers = 116 right: 3,524. build: 8 × 100 + (240 - 7 s, the game's own waits) = 1,033. listen: 10 × 100. */
-AFX.MUGI.rain = 99999; /* Particle Pop: its own retro game now, its numbers in shared/arcadefx.js */ AFX.MUGI.build = 1034; AFX.MUGI.listen = 1001;
-ART.rain = '<g class="idle"><text x="26" y="18" font-size="15" class="A" lang="ja">あ</text></g><text x="54" y="34" font-size="17" class="A" lang="ja">カ</text><g class="mv"><text x="80" y="22" font-size="14" class="A" lang="ja">さ</text></g><path d="M10 62 H110" class="S" style="stroke:var(--soft)"/><path d="M38 44 v6 M70 48 v6 M96 40 v6" class="S" style="stroke-width:2;stroke-dasharray:2 3"/>';
-ART.pop = '<circle cx="34" cy="38" r="17" class="O"/><text x="34" y="39" text-anchor="middle" dominant-baseline="central" font-size="17" class="A" lang="ja">は</text><g class="mv"><circle cx="70" cy="30" r="15" class="A"/><text x="70" y="31" text-anchor="middle" dominant-baseline="central" font-size="15" class="P" lang="ja">が</text></g><circle cx="98" cy="46" r="11" class="O"/><text x="98" y="47" text-anchor="middle" dominant-baseline="central" font-size="11" class="A" lang="ja">を</text><path d="M84 12 l3 -6 M90 16 l6 -3" class="S idle"/>';
-ART.build = '<rect x="6" y="40" width="36" height="18" rx="4" class="A"/><rect x="46" y="40" width="18" height="18" rx="4" class="A"/><g class="mv"><rect x="66" y="12" width="46" height="18" rx="4" class="O"/><text x="89" y="21" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="A" lang="ja">がくせい</text></g><rect x="68" y="40" width="46" height="18" rx="4" class="O" style="stroke-dasharray:4 3"/><text x="24" y="49" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="P" lang="ja">わたし</text><text x="55" y="49" text-anchor="middle" dominant-baseline="central" font-size="7" style="font-size:8.5px" class="P" lang="ja">は</text>';
-ART.listen = '<g class="mv"><path d="M30 40 V30 a18 18 0 0 1 36 0 V40" class="S" style="stroke-width:5"/><rect x="24" y="36" width="12" height="20" rx="4" class="A"/><rect x="60" y="36" width="12" height="20" rx="4" class="A"/></g><path d="M84 26 q8 10 0 20 M92 20 q14 16 0 32" class="S idle"/>';
-
-/* Mugi reacts in the HUD of every game: cheers a streak, winces at a miss */
 var hit0 = hit;
 hit = function(ok, el, streak, pts){ hit0(ok, el, streak, pts); react(ok ? (streak >= 3 ? "yay" : "hello") : "oops"); };
 function react(mood){ var m = document.getElementById("mg"); if (!m) return; m.src = "../shared/mascot/pixel/mugi-px-" + mood + ".webp"; juice(m, "jg-pulse"); clearTimeout(react.t); react.t = setTimeout(function(){ var n = document.getElementById("mg"); if (n) n.src = "../shared/mascot/pixel/mugi-px-hello.webp"; }, 1400); }
@@ -2004,19 +1816,6 @@ var hudL0 = hudL; hudL = function(left){ return hudL0(left).replace('<span class
 var hudJP0 = hudJP; hudJP = function(left){ return hudJP0(left).replace('<span class="combo"', MGI + '<span class="combo"'); };
 
 /* ---------- data on first use ---------- */
-var loaded2 = {};
-function withData2(kind, cb){
-  if (kind === "kanji") return withData(cb);
-  if (kind === "none") return cb();
-  var f = kind === "drills" ? "jp-drills.js" : "jp-listen.js", ok = kind === "drills" ? function(){ return !!window.JPD; } : function(){ return !!window.JPL; };
-  if (ok()) return cb();
-  app.innerHTML = '<p class="muted">Loading…</p>';
-  var sc = document.createElement("script"); sc.src = "../data/" + f + "?v=" + ICA.version;
-  sc.onload = function(){ cb(); };
-  sc.onerror = function(){ app.innerHTML = '<div class="stack">'+gbar("Japanese", null)+'<div class="card stack"><p>The game didn’t load. Check your connection and try again.</p><div class="row"><button class="btn" data-back>Back to the Arcade</button></div></div></div>'; };
-  document.head.appendChild(sc);
-}
-function lv2(g){ var j = jp(); j.lv2 = j.lv2 || {}; return j.lv2[g] || G2[g].def; }
 /* ---------- the retro title screen (Dec 17 2026): retroSetup(g) turns a game's setup page (.gc picture + .card.setup with
    its choices and #start) into the title menu: the choices stay the same elements, with the same handlers, moved onto the
    Options screen; START presses the game's own Start. Short choices share a line; a course or unit list gets its own. */
@@ -2068,173 +1867,6 @@ function rtFarm(c){
     if (SP.chick) worn(x, SP.chick, c.width - 30, 0);
   } catch(e){}
 }
-function setup2(g){
-  stopGame(); var G = G2[g], j = jp(); setTitle(G.name); cur = {s:"setup", g:g, hs:history.state};
-  if (g === "beat"){ G.levels = beatLevels(); if (!G.levels.some(function(l){ return l[0] === lv2(g); })){ j.lv2 = j.lv2 || {}; j.lv2.beat = G.def; } }
-  app.innerHTML = '<div class="stack">'+gbar(G.name, false)+brkCard()+
-    '<div class="gc '+ACC[g]+'" style="pointer-events:none;box-shadow:none" aria-hidden="true"><span class="art" style="height:96px;border:0">'+art(g)+'</span></div>'+
-    '<div class="card stack setup"><div class="sg"><b id="lvl-l">'+(G.lvLabel || (g === "rain" ? "Script" : "Level"))+'</b><div class="segs" role="group" aria-labelledby="lvl-l">'+G.levels.map(function(l){
-      return '<button data-lv2="'+l[0]+'" aria-pressed="'+(lv2(g) === l[0])+'">'+esc(l[1])+'</button>'; }).join("")+'</div></div>'+(g === "beat" ? beatCustRow() : '')+roundUI(g)+
-    (G.speeds ? '<div class="sg"><b id="sp-l">Speed</b><div class="segs" role="group" aria-labelledby="sp-l">'+G.speeds.map(function(v){ return '<button data-sp2="'+v+'" aria-pressed="'+(sp2(g) === v)+'">'+v+'×</button>'; }).join("")+'</div></div>' : '')+
-    (G.modes ? '<div class="sg"><b id="md-l">Mode</b><div class="segs" role="group" aria-labelledby="md-l">'+G.modes.map(function(m){ return '<button data-md2="'+m[0]+'" aria-pressed="'+(md2(g) === m[0])+'">'+esc(m[1])+'</button>'; }).join("")+'</div></div>' : '')+
-    '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
-  ICA.$$("[data-lv2]").forEach(function(t){ t.onclick = function(){ j.lv2 = j.lv2 || {}; j.lv2[g] = t.getAttribute("data-lv2"); ICA.save(); ICA.$$("[data-lv2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
-  ICA.$$("[data-sp2]").forEach(function(t){ t.onclick = function(){ j.sp2 = j.sp2 || {}; j.sp2[g] = parseFloat(t.getAttribute("data-sp2")); ICA.save(); ICA.$$("[data-sp2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
-  ICA.$$("[data-md2]").forEach(function(t){ t.onclick = function(){ j.md2 = j.md2 || {}; j.md2[g] = t.getAttribute("data-md2"); ICA.save(); ICA.$$("[data-md2]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); }; });
-  bindRound(g); var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
-  if (g === "beat") bindBeatCust();
-  retroSetup(g);
-}
-function end2(g, score, sub, right, seen, review){
-  stopTimer(); finish(g);
-  results({key:g, end:cur.end, title:LNAME[g] + (G2[g] ? " · " + (G2[g].levels.filter(function(l){ return l[0] === lv2(g); })[0] || [0, ""])[1] : "") + modeTag(g), score:score, sub:sub, grade:AFX.grade(right, seen, 5), review:review || "", perfect: seen > 0 && right === seen});
-}
-function revList(title, rows){ return rows.length ? '<h2>'+title+'</h2><div class="missed">'+rows.join("")+'</div>' : '<p>No misses! <span aria-hidden="true">🎉</span></p>'; }
-
-/* ---------- Kana Rain ---------- */
-function kanaPool(set){ var out = []; KL.decks.forEach(function(dk){ if (dk.kind === "kana" && set.indexOf(dk.set) > -1) dk.items.forEach(function(it){ out.push(it); }); }); return out; }
-function rain(gm){
-  /* Relaxed: 25 kana that wait at the bottom. Beat the clock: 90 seconds, a landing is a miss. Endless: three hearts.
-     The fall speeds up a little with each catch, to a top speed (it no longer speeds up forever). */
-  var mode = modeOf("rain"), relaxed = mode === "relaxed", timed = mode === "timed", N = 25, left = 90, MINF = relaxed ? 4000 : timed ? 3000 : 2800;
-  var pool = kanaPool(lv2("rain")), score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], fall = 6500, raf = null, t0 = 0, held = 0, it = null, q = null, done = false, over = false;
-  gm.innerHTML = '<div class="stack">'+hudJP(relaxed ? posHTML("Kana", "Kana", N) : timed ? timerHTML(90) : '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>')+'<div class="rainf" id="rf" data-nosay><span class="drop" id="dp" lang="ja"><span class="dk" id="dk"></span></span><div class="ground"></div></div><div id="ch"></div></div>';
-  timerId = 1;
-  cur.stop = function(){ if (raf) cancelAnimationFrame(raf); raf = null; };
-  cur.pause = function(){ held = performance.now(); };
-  cur.resume = function(){ if (held){ t0 += performance.now() - held; held = 0; } };
-  function end(){ if (over) return; over = true; cur.stop(); stopTimer();
-    end2("rain", score, right + " caught · " + (seen - right) + " missed" + (timed ? " in 90 seconds" : ""), right, seen, revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.6em">'+esc(m.q)+'</span> = <b>'+esc(m.ro)+'</b></span></div>'; }))); }
-  if (timed) timerId = setInterval(function(){ if (paused || over) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
-    if (left <= 0) end(); }, 1000);
-  function frame(now){
-    if (!cur.alive) return; raf = requestAnimationFrame(frame); if (paused || done) return;
-    var p = Math.min(1, (now - t0) / fall), dp = document.getElementById("dp"); if (!dp) return;
-    dp.style.transform = "translate(-50%," + (p * 230) + "px)";
-    if (p >= 1 && to && !relaxed) to();   // in Relaxed the kana waits on the ground
-  }
-  var to = null;
-  function next(){
-    if (!timerId || over) return; done = false;
-    if (relaxed) document.getElementById("pos").textContent = seen + 1;
-    it = pool[Math.floor(Math.random() * pool.length)];
-    var opts = [it], tries = 0;
-    while (opts.length < 4 && tries++ < 200){ var c = pool[Math.floor(Math.random() * pool.length)]; if (opts.every(function(o){ return o.ro !== c.ro && o.q !== c.q; }) && (c.grp === it.grp || tries > 60)) opts.push(c); }
-    opts = ICA.shuffle(opts); q = {opts: opts.map(function(o){ return {t:o.ro, ok:o === it}; })};
-    var dp = document.getElementById("dp"), dk = document.getElementById("dk"); dp.style.transition = "none"; dp.style.opacity = "0"; dp.style.transform = "translate(-50%,0)"; dk.textContent = it.q; dk.classList.remove("splash"); void dp.offsetWidth; dp.style.transition = "opacity .25s"; dp.style.opacity = "1";
-    document.getElementById("ch").innerHTML = choiceHTML(q);
-    to = bindChoices(document.getElementById("ch"), q, function(ok, k){
-      if (over) return;
-      done = true; seen++; var el = k >= 0 ? ICA.$$(".choice", document.getElementById("ch"))[k] : document.getElementById("dp");
-      if (ok){ right++; streak++; var p = 10 + Math.min(streak - 1, 10) * 3 + Math.max(0, Math.round((1 - (performance.now() - t0) / fall) * 10)); score += p; hit(true, el, streak, "+" + p); fall = Math.max(MINF, fall * 0.98); juice(document.getElementById("dk"), "splash"); }
-      else { hit(false, el, streak); streak = 0; if (missed.indexOf(it) < 0) missed.push(it); if (!relaxed && !timed){ lives--; setEggs(lives); } }
-      AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      var dq = document.getElementById("dp"); if (dq){ dq.style.transition = "opacity " + (ok ? ".3s" : ".5s") + " " + (ok ? ".08s" : ".5s"); dq.style.opacity = "0"; }
-      setTimeout(function(){ if (!cur.alive || over) return; if (lives <= 0 || (relaxed && seen >= N)) end(); else { t0 = performance.now(); next(); } }, ok ? 380 : 1100);
-    });
-    t0 = performance.now();
-  }
-  next(); raf = requestAnimationFrame(frame);
-}
-
-/* ---------- Particle Pop ---------- */
-function blankHTML(ja, fill){ return md(ja).replace("（　）", '<span class="blank'+(fill ? " filled" : "")+'">'+(fill ? esc(fill) : "?")+'</span>'); }
-function pop(gm){
-  var timed = modeOf("pop") === "timed", N = 15;
-  var lv = lv2("pop"), deck = ICA.shuffle((window.JPD.particles || []).filter(function(p){ return p.lv === lv; })), i = 0, score = 0, streak = 0, right = 0, seen = 0, missed = [], left = 60, t1;
-  gm.innerHTML = '<div class="stack">'+hudJP(timed ? timerHTML(60) : posHTML("No.", "Sentence", N))+'<div class="stage" id="stg" data-nosay></div><div id="ch"></div></div>';
-  function over(){ end2("pop", score, right + " of " + seen + " right" + (timed ? " in 60 seconds" : ""), right, seen, revList("Worth another look", missed.map(function(p){ return '<div class="card"><span lang="ja">'+blankHTML(p.ja, p.ok)+'</span><span class="small muted">'+esc(p.en)+'</span><span class="small">'+md(p.why)+'</span></div>'; }))); }
-  if (timed) timerId = setInterval(function(){ if (paused) return; left--; var t = document.getElementById("tm"); if (!t){ stopTimer(); return; } t.textContent = left; t.classList.toggle("low", left <= 10); if (left <= 5 && left > 0) beep("tick");
-    if (left <= 0) over(); }, 1000);
-  else timerId = 1;   // marks the round running
-  function next(){
-    var stg = document.getElementById("stg"), ch = document.getElementById("ch"); if (!stg || !ch || !timerId) return;
-    if (i >= deck.length){ deck = deck.concat(ICA.shuffle(deck.slice())); }
-    if (!timed) document.getElementById("pos").textContent = i + 1;
-    var p = deck[i++], q = {opts: ICA.shuffle(p.opts.slice()).map(function(o){ return {t:o, ok:o === p.ok}; }), ja:true};
-    stg.innerHTML = '<div class="qtext">Pop the particle that fits</div><div class="psent" lang="ja">'+blankHTML(p.ja)+'</div><div class="qsub small">'+esc(p.en)+'</div>';
-    ch.innerHTML = choiceHTML(q).replace(/class="choice"/g, 'class="choice bub"'); t1 = Date.now();
-    bindChoices(ch, q, function(ok, k){
-      if (!timerId) return; seen++; var el = ICA.$$(".choice", ch)[k];
-      stg.querySelector(".psent").innerHTML = blankHTML(p.ja, p.ok);
-      if (ok){ right++; streak++; var quick = Date.now() - t1 < 2500, pts = 10 + Math.min(streak - 1, 8) * 2 + (quick ? 5 : 0); score += pts; hit(true, el, streak, "Pop! +" + pts); if (el) el.classList.add("popped"); }
-      else { hit(false, el, streak); streak = 0; if (missed.indexOf(p) < 0) missed.push(p); }
-      AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      setTimeout(function(){ if (!timerId || !cur.alive) return; if (!timed && seen >= N) over(); else next(); }, ok ? 520 : 1500);
-    });
-  }
-  next();
-}
-
-/* ---------- Sentence Builder ---------- */
-function build(gm){
-  var lv = lv2("build"), deck = ICA.shuffle((window.JPD.builder || []).filter(function(b){ return b.lv === lv; })).slice(0, 8), i = 0, score = 0, first = 0, missed = [], start = Date.now(), pausedAt = 0;
-  gm.innerHTML = '<div class="stack">'+hudJP(posHTML("No.", "Sentence", deck.length))+'<div class="stage" id="stg"></div><div class="bline" id="bl" role="group" aria-label="Your sentence"></div><div class="btiles" id="bt"></div><div id="nav"></div></div>';
-  timerId = 1; cur.pause = function(){ pausedAt = Date.now(); }; cur.resume = function(){ if (pausedAt){ start += Date.now() - pausedAt; pausedAt = 0; } };
-  var b, placed, tries;
-  function valid(order){ return b.orders.some(function(o){ return o.join() === order.join(); }); }
-  function next(){
-    if (i >= deck.length){ timerId = null; var secs = Math.round((Date.now() - start) / 1000); score += Math.max(0, 240 - secs) ; end2("build", score, first + " of " + deck.length + " right first time · " + secs + " s", first, deck.length, revList("Worth another look", missed.map(function(m){ return '<div class="card"><span lang="ja" style="font-size:1.15em">'+m.orders[0].map(function(k){ return md(m.tiles[k]); }).join(" ")+'</span><span class="small muted">'+esc(m.en)+'</span>'+(m.why ? '<span class="small">'+md(m.why)+'</span>' : '')+'</div>'; }))); return; }
-    b = deck[i]; placed = []; tries = 0; document.getElementById("pos").textContent = i + 1; document.getElementById("nav").innerHTML = "";
-    var order = b.tiles.map(function(_, k){ return k; }), guard = 0; do { order = ICA.shuffle(order); } while (valid(order) && guard++ < 20);
-    document.getElementById("stg").innerHTML = '<div class="qtext">Build this in Japanese</div><div class="ben">'+esc(b.en)+'</div>';
-    document.getElementById("bt").innerHTML = order.map(function(k){ return '<button type="button" class="btile" data-t="'+k+'" lang="ja">'+md(b.tiles[k])+'</button>'; }).join("");
-    document.getElementById("bl").innerHTML = '<span class="small muted">Tap the tiles in order</span>';
-  }
-  function draw(){
-    var bl = document.getElementById("bl"); bl.innerHTML = placed.length ? placed.map(function(k){ return '<button type="button" class="btile on" data-back-t="'+k+'" lang="ja">'+md(b.tiles[k])+'</button>'; }).join("") : '<span class="small muted">Tap the tiles in order</span>';
-    ICA.$$("#bt .btile").forEach(function(t){ t.hidden = placed.indexOf(+t.getAttribute("data-t")) > -1; });
-    if (placed.length === b.tiles.length) check();
-  }
-  function check(){
-    cur.answered++; var ok = valid(placed), bl = document.getElementById("bl");
-    if (ok){ var pts = tries ? 50 : 100; score += pts; if (!tries) first++; hit(true, bl, tries ? 1 : first, "+" + pts); bl.classList.add("good"); AFX.roll(document.getElementById("sc"), score, String);
-      setTimeout(function(){ bl.classList.remove("good"); i++; next(); }, 900); return; }
-    tries++; hit(false, bl, 0); juice(bl, "jg-shake");
-    if (tries >= 2){ if (missed.indexOf(b) < 0) missed.push(b); placed = b.orders[0].slice(); var h = placed.map(function(k){ return '<span class="btile on show" lang="ja">'+md(b.tiles[k])+'</span>'; }).join("");
-      setTimeout(function(){ bl.innerHTML = h; ICA.$$("#bt .btile").forEach(function(t){ t.hidden = true; }); document.getElementById("nav").innerHTML = '<div class="lessonnav"><span class="small">'+(b.why ? md(b.why) : "")+'</span><button class="btn primary" id="nx">Next<span aria-hidden="true"> →</span></button></div>'; var nb = document.getElementById("nx"); nb.focus(); nb.onclick = function(){ i++; next(); }; }, 500); }
-    else setTimeout(function(){ placed = []; draw(); ICA.toast("Not quite! One more try."); }, 600);
-  }
-  gm.addEventListener("click", function(e){ if (!cur.alive || cur.g !== "build") return; var t = e.target.closest("[data-t]"), u = e.target.closest("[data-back-t]");
-    if (t && placed.length < b.tiles.length){ beep("tap"); placed.push(+t.getAttribute("data-t")); draw(); }
-    else if (u && placed.length < b.tiles.length){ var k = +u.getAttribute("data-back-t"); placed = placed.filter(function(x){ return x !== k; }); beep("flip"); draw(); } });
-  next();
-}
-
-/* ---------- Listening Booth ---------- */
-function listen(gm){
-  var lv = lv2("listen"), all = (window.JPL || []).filter(function(x){ return x[2] === lv; }), rounds = ICA.shuffle(all.slice()).slice(0, 10), i = 0, score = 0, right = 0, streak = 0, plays = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+hudJP(posHTML("No.", "Line", rounds.length))+'<div class="stage" id="stg"><div class="qtext">What did you hear?</div><button type="button" class="btn primary booth" id="pl"><span aria-hidden="true">▶ </span>Play</button></div><div id="ch"></div></div>';
-  timerId = 1;
-  function play(){ var b = document.getElementById("pl"); if (!b) return; plays++; if (ICA.say("ja", rounds[i][0], b) === false) ICA.toast("That clip isn’t available offline."); b.innerHTML = '<span aria-hidden="true">▶ </span>Play again'; }
-  document.getElementById("pl").onclick = play;
-  function next(){
-    if (i >= rounds.length){ timerId = null; end2("listen", score, right + " of " + rounds.length + " heard right", right, rounds.length, revList("Listen again", missed.map(function(m){ return '<div class="card mrow"><span lang="ja">'+esc(m[0])+'</span><button class="btn small" data-relisten="'+esc(m[0])+'" aria-label="Listen again"><span aria-hidden="true">▶</span></button></div>'; }))); return; }
-    var x = rounds[i], near = lookalikes(x, all);
-    var q = {opts: ICA.shuffle([x].concat(near.slice(0, 3))).map(function(y){ return {t:y[0], ok:y === x}; }), ja:true};
-    document.getElementById("pos").textContent = i + 1; plays = 0; document.getElementById("pl").innerHTML = '<span aria-hidden="true">▶ </span>Play';
-    var ch = document.getElementById("ch"); ch.innerHTML = choiceHTML(q).replace('class="choices"', 'class="choices one"');
-    setTimeout(play, 350);
-    bindChoices(ch, q, function(ok, k){
-      var el = ICA.$$(".choice", ch)[k];
-      if (ok){ right++; streak++; var pts = plays <= 1 ? 100 : 70; score += pts; hit(true, el, streak, "+" + pts); } else { hit(false, el, streak); streak = 0; missed.push(x); }
-      AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      setTimeout(function(){ if (!cur.alive) return; i++; next(); }, ok ? 700 : 1600);
-    });
-  }
-  next();
-}
-
-function bigrams(t){ t = t.replace(/[、。！？\s]/g, ""); var b = {}; for (var k = 0; k < t.length - 1; k++) b[t.substr(k, 2)] = 1; for (var c = 0; c < t.length; c++) b[t[c]] = (b[t[c]] || 0) + .25; return b; }
-function lookalikes(x, all){   // the lines most like x: shared characters and pairs, close length, ideally the same unit
-  var bx = bigrams(x[0]), lx = x[0].length;
-  var sx = echoNorm(echoReading(x[3], x[0]));
-  return all.filter(function(y){ return y[0] !== x[0] && echoNorm(echoReading(y[3], y[0])) !== sx; }).map(function(y){ var by = bigrams(y[0]), sc = 0, n = 0;
-      for (var k in by){ n++; if (bx[k]) sc += Math.min(bx[k], by[k]); }
-      sc = sc / Math.max(1, Math.sqrt(n * Object.keys(bx).length)) - Math.abs(y[0].length - lx) * .03 + (y[1] === x[1] ? .08 : 0) + Math.random() * .04;
-      return [sc, y]; })
-    .sort(function(a, b){ return b[0] - a[0]; }).slice(0, 3).map(function(p){ return p[1]; });
-}
 /* ---------- the badge shelf: Boss Battle is gone since 24 Dec 2026 (owner), the badges that learners won stay ---------- */
 var CREATURE = ["Hedgehog"];
 var SKIP = /^(the|a|an|what|how|why|and|of|in|to|for|your|from|with|on|at|is|it|its|n\d)$/i;
@@ -2255,470 +1887,6 @@ function bossSVG(u, mood){ var c = bossOf(u).critter, k = c + (mood === "hit" ? 
 /* ===================== Pass 27 (Nov 2026): Kana Keys =====================
    See a word (or hear it), type its reading. Romaji turns into kana as you type, the way a Japanese IME does;
    a Japanese keyboard works too. Words: Kanji Lab vocab (every word has a clip). */
-G2.type = {name:"Kana Keys", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"kanji", modes:[["see","See it"],["hear","Hear it"]], mdef:"see"};
-LNAME.type = "Kana Keys"; ACC.type = "a1";   /* the old in-hub game; the Arcade card now opens arcade/keys.html (Dec 2026), and its Mugi scores are in arcadefx.js */
-HOW.type = ["<b>See it:</b> a word appears in kanji. Type how it’s read. <b>Hear it:</b> listen, then type what you heard.", "Type in romaji (<b>ka</b> → か, <b>shi</b> → し, <b>nn</b> → ん, <b>-</b> → ー) or with a Japanese keyboard. The word clears the moment it’s right.", "After 6 seconds the reading fades in to help, for fewer points. A wrong check costs nothing the first time; the second counts as a miss.", "<b>Normal:</b> 20 words, no clock, and a miss costs one of your <b>three eggs</b>. <b>Time Attack:</b> as many words as you can in 90 seconds."];
-ART.type = '<rect x="8" y="34" width="22" height="20" rx="4" class="O"/><rect x="34" y="34" width="22" height="20" rx="4" class="O"/><g class="mv"><rect x="60" y="30" width="24" height="24" rx="4" class="A"/><text x="72" y="43" text-anchor="middle" dominant-baseline="central" style="font-size:13px" class="P" lang="ja">か</text></g><rect x="88" y="34" width="22" height="20" rx="4" class="O"/><text x="19" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">K</text><text x="45" y="44" text-anchor="middle" dominant-baseline="central" style="font-size:9px" class="A">A</text><path d="M18 22 h60" class="S idle" style="stroke-dasharray:3 4"/>';
-function md2(g){ var j = jp(); j.md2 = j.md2 || {}; return j.md2[g] || G2[g].mdef; }
-
-/* romaji → hiragana. live: a trailing n / nn / lone consonant stays as letters until the next key decides it */
-var RK = (function(){
-  var t = {a:"あ",i:"い",u:"う",e:"え",o:"お"}, V = "aiueo";
-  function row(c, ks){ for (var i = 0; i < 5; i++) if (ks[i]) t[c + V[i]] = ks[i]; }
-  row("k","かきくけこ"); row("g","がぎぐげご"); row("s","さしすせそ"); row("z","ざじずぜぞ"); row("t","たちつてと"); row("d","だぢづでど");
-  row("n","なにぬねの"); row("h","はひふへほ"); row("b","ばびぶべぼ"); row("p","ぱぴぷぺぽ"); row("m","まみむめも"); row("r","らりるれろ");
-  t.ya = "や"; t.yu = "ゆ"; t.yo = "よ"; t.ye = "いぇ"; t.wa = "わ"; t.wo = "を"; t.wi = "うぃ"; t.we = "うぇ";
-  t.shi = "し"; t.chi = "ち"; t.tsu = "つ"; t.fu = "ふ"; t.ji = "じ"; t.vu = "ゔ";
-  [["la","ぁ"],["li","ぃ"],["lu","ぅ"],["le","ぇ"],["lo","ぉ"],["lya","ゃ"],["lyu","ゅ"],["lyo","ょ"],["ltu","っ"],["ltsu","っ"],["lwa","ゎ"]].forEach(function(p){ t[p[0]] = p[1]; t["x" + p[0].slice(1)] = p[1]; });
-  var Y = {a:"ゃ",u:"ゅ",o:"ょ"};
-  [["ky","き"],["gy","ぎ"],["sy","し"],["sh","し"],["zy","じ"],["jy","じ"],["j","じ"],["ty","ち"],["cy","ち"],["ch","ち"],["dy","ぢ"],["ny","に"],["hy","ひ"],["by","び"],["py","ぴ"],["my","み"],["ry","り"]].forEach(function(p){
-    for (var v in Y) t[p[0] + v] = p[1] + Y[v]; });
-  t.she = "しぇ"; t.che = "ちぇ"; t.je = "じぇ"; t.jye = "じぇ";
-  [["f","ふ"],["v","ゔ"],["ts","つ"]].forEach(function(p){ t[p[0]+"a"] = p[1]+"ぁ"; t[p[0]+"i"] = p[1]+"ぃ"; t[p[0]+"e"] = p[1]+"ぇ"; t[p[0]+"o"] = p[1]+"ぉ"; });
-  t.thi = "てぃ"; t.dhi = "でぃ"; t.twu = "とぅ"; t.dwu = "どぅ"; t["-"] = "ー"; t.nn = "ん"; t["n'"] = "ん"; t.xn = "ん";
-  var CONS = "bcdfghjklmpqrstvwxz";
-  function conv(s, live){
-    s = s.toLowerCase(); var out = "", i = 0;
-    while (i < s.length){
-      var c = s[i];
-      if (!/[a-z'\-]/.test(c)){ out += c; i++; continue; }
-      if (c === "n"){
-        var n1 = s[i+1], n2 = s[i+2];
-        if (n1 === undefined){ out += live ? "n" : "ん"; i++; continue; }
-        if (n1 === "n"){ if (n2 === undefined && live){ out += "nn"; i += 2; continue; } if (n2 && /[aiueoy]/.test(n2)){ out += "ん"; i++; continue; } out += "ん"; i += 2; continue; }
-        if (n1 === "'"){ out += "ん"; i += 2; continue; }
-        if (!/[aiueoy]/.test(n1)){ out += "ん"; i++; continue; }
-      }
-      if (CONS.indexOf(c) > -1 && s[i+1] === c){ out += "っ"; i++; continue; }
-      if (c === "t" && s[i+1] === "c" && s[i+2] === "h"){ out += "っ"; i++; continue; }   // matcha
-      var hit = null;
-      for (var L = 4; L >= 1; L--){ var k = s.substr(i, L); if (k.length === L && t[k]){ hit = k; break; } }
-      if (hit){ out += t[hit]; i += hit.length; continue; }
-      if (live && i >= s.length - 3 && Object.keys(t).some(function(k){ return k.indexOf(s.slice(i)) === 0; })){ out += s.slice(i); break; }   // still being typed
-      out += c; i++;
-    }
-    return out;
-  }
-  var vow = {}; Object.keys(t).forEach(function(k){ var v = k.slice(-1); if (V.indexOf(v) > -1) vow[t[k].slice(-1)] = v; });
-  ["ゃ","ゅ","ょ"].forEach(function(k, n){ vow[k] = "auo"[n]; });
-  function hira(s){ return s.replace(/[ァ-ヶ]/g, function(ch){ return String.fromCharCode(ch.charCodeAt(0) - 0x60); }).replace(/ヴ/g, "ゔ"); }
-  /* compare readings: katakana = hiragana, ー = the vowel before it (コーヒー = こおひい), and づ/ぢ = ず/じ (same sound; the IME spelling du/di is easy to miss) */
-  function norm(s){ s = hira(s).replace(/\s+/g, "").replace(/づ/g, "ず").replace(/ぢ/g, "じ"); var o = ""; for (var i = 0; i < s.length; i++){ var ch = s[i]; if (ch === "ー" && o){ o += t[vow[o.slice(-1)]] || "ー"; } else o += ch; } return o; }
-  return {conv:conv, norm:norm};
-})();
-
-function typeGame(gm){
-  /* Relaxed: 20 words, no time limit, three hearts. Beat the clock: as many words as you can in 90 seconds (no hearts). */
-  var timed = modeOf("type") === "timed", T = 90, tl = T;
-  var lv = lv2("type"), mode = md2("type"), deck = ICA.shuffle(window.KLAB.vocab.filter(function(v){ return v.l === lv && v.r.length <= 8; })).slice(0, timed ? 400 : 20),
-      i = 0, score = 0, streak = 0, right = 0, seen = 0, lives = 3, missed = [], w = null, el = 0, hintAt = 6, tries = 0, done = false, lock = false;
-  gm.innerHTML = '<div class="stack">'+hudJP(timed ? timerHTML(T)+posHTML("Word", "Word") : '<span class="hearts" id="hp">'+eggsHTML(3)+'</span>'+posHTML("Word", "Word", deck.length))+
-    '<div class="stage kstage" id="stg" data-nosay><div class="qtext" id="kq"></div><div class="kword" id="kw" lang="ja"></div><div class="qsub small" id="km"></div>'+
-      '<div class="khint" id="kh" lang="ja" aria-live="polite"></div>'+(timed ? '<div class="kbar" aria-hidden="true"><i id="kb"></i></div>' : '')+'</div>'+
-    '<div class="kin"><input id="ki" type="text" lang="ja" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" aria-label="Type the reading" placeholder="type in romaji or kana"></div>'+
-    '<div class="row kbtns"><button class="btn" id="kgive">Show me</button><button class="btn primary" id="kchk">Check<span aria-hidden="true"> ⏎</span></button></div>'+
-    '<p class="small muted ktip">ka → か · shi → し · nn → ん · - → ー · double a consonant for っ (kitte → きって)</p></div>';
-  var inp = document.getElementById("ki"), kb = document.getElementById("kb");
-  function hearts(){ setEggs(lives); }
-  function clipKey(x){ var k = x.w + "|" + x.r, ix = ICA.audioIndex(); return ix.ja && ix.ja[k] ? k : x.w; }   /* 月|がつ, not the つき clip */
-  function play(){ var b = document.getElementById("kpl"); if (ICA.say("ja", clipKey(w), b) === false) ICA.toast("That clip isn’t available offline."); }
-  function next(){
-    if (!cur.alive) return;
-    if (i >= deck.length || lives <= 0 || (timed && tl <= 0)) return over();
-    w = deck[i]; el = 0; tries = 0; done = false; lock = false;
-    document.getElementById("pos").textContent = i + 1;
-    document.getElementById("kq").textContent = mode === "hear" ? "Type what you hear" : "Type how it’s read";
-    var kw = document.getElementById("kw");
-    if (mode === "hear"){ kw.innerHTML = '<button class="btn booth" id="kpl"><span aria-hidden="true">▶ </span>Play again</button>'; document.getElementById("kpl").onclick = function(){ play(); inp.focus(); }; play(); }
-    else kw.textContent = w.w;
-    document.getElementById("km").textContent = w.m[0].split(";")[0];
-    var kh = document.getElementById("kh"); kh.textContent = ""; kh.className = "khint";
-    inp.value = ""; inp.className = ""; inp.disabled = false; inp.focus();
-  }
-  function clue(){ var kh = document.getElementById("kh"); if (kh && !kh.textContent){ kh.textContent = w.r; kh.className = "khint on"; } }
-  var ended = false;
-  timerId = setInterval(function(){
-    if (paused || !cur.alive || ended) return;
-    if (timed){ tl = Math.max(0, tl - 0.1); kb.style.width = (tl / T * 100) + "%"; kb.className = tl < 10 ? "low" : "";
-      var tm = document.getElementById("tm"), sec = Math.ceil(tl - 1e-9); if (tm && tm.textContent !== String(sec)){ tm.textContent = sec; tm.classList.toggle("low", sec <= 10); if (sec <= 5 && sec > 0) beep("tick"); }
-      if (tl <= 0){ lock = true; done = true; return over(); } }
-    if (done) return; el += 0.1;
-    if (el >= hintAt) clue();
-  }, 100);
-  function good(){
-    done = true; lock = true; seen++; right++; streak++; cur.answered++;
-    var quick = el < hintAt, p = (quick ? 10 + Math.round((1 - el / hintAt) * 10) : 4) + Math.min(streak - 1, 10) * 2;
-    score += p; inp.value = w.r; inp.className = "ok"; hit(true, inp, streak, "+" + p); AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-    var kh = document.getElementById("kh"); kh.textContent = w.r; kh.className = "khint on got";
-    if (mode === "see") play();
-    i++; setTimeout(next, mode === "see" ? 1100 : 650);
-  }
-  function miss(timeout){
-    if (done) return;
-    if (!timeout && tries === 0){ tries++; juice(inp, "jg-shake"); clue(); ICA.toast("Not quite! The reading is shown above now. Try again."); inp.focus(); return; }
-    done = true; lock = true; seen++; streak = 0; if (!timed){ lives--; hearts(); } cur.answered++;
-    if (missed.indexOf(w) < 0) missed.push(w);
-    hit(false, inp, 0); showCombo(0); inp.className = "bad"; inp.value = w.r; inp.disabled = true;
-    var kh = document.getElementById("kh"); kh.textContent = w.r; kh.className = "khint on";
-    play();
-    i++; setTimeout(next, 1700);
-  }
-  function check(final){
-    if (lock || !w) return;
-    var v = inp.value.trim(); if (!v) return;
-    var mine = RK.norm(RK.conv(v, false)), want = RK.norm(w.r);
-    /* kinnyoubi: keyboards differ on nn + y/vowel (きんようび vs きんにょうび), so either counts */
-    var alt = mine.replace(/んに([ゃゅょ])/g, function(m, y){ return "ん" + {"ゃ":"や","ゅ":"ゆ","ょ":"よ"}[y]; }).replace(/ん([なにぬねの])/g, function(m, k){ return "ん" + "あいうえお"["なにぬねの".indexOf(k)]; });
-    /* other real readings count too (開く ひらく, 月 つき, 人 ひと): the card shows only the kanji; 実は typed as heard (じつわ) too */
-    var cands = [want].concat((w.ar || []).map(RK.norm)), wa = function(x){ return x.replace(/わ$/, "は"); };
-    if (cands.some(function(c){ return c === mine || c === alt || c === wa(mine); }) || v === w.w) return good();
-    if (final) miss(false);
-  }
-  var nnShown = false;
-  inp.addEventListener("input", function(e){
-    if (lock) return;
-    /* same as the lesson boxes: a final "nn" shows ん at once; a vowel or y after it brings the n back (みんな) */
-    if (!e.isComposing && /[a-zA-Z\-']/.test(inp.value)){ var raw = inp.value; if (nnShown && /ん[aiueoy][a-z]*$/i.test(raw)) raw = raw.replace(/ん([aiueoy][a-z]*)$/i, "nn$1"); nnShown = false; var c = RK.conv(raw, true); if (/nn$/i.test(c)){ c = c.slice(0, -2) + "ん"; nnShown = true; } if (c !== inp.value) inp.value = c; }
-    if (!e.isComposing) check(false);
-  });
-  inp.addEventListener("compositionend", function(){ check(false); });
-  inp.addEventListener("keydown", function(e){ if (e.key === "Enter" && !e.isComposing && e.keyCode !== 229){ e.preventDefault(); check(true); } });
-  document.getElementById("kchk").onclick = function(){ check(true); inp.focus(); };
-  document.getElementById("kgive").onclick = function(){ if (lock) return; tries = 1; miss(false); };
-  function over(){
-    if (ended) return; ended = true; stopTimer(); if (!timed) cur.end = lives <= 0 ? "Game over" : "Stage clear!";
-    end2("type", score, right + " of " + seen + " typed right" + (timed ? " in " + T + " seconds" : lives <= 0 ? " · out of eggs" : ""), right, seen,
-      revList("Worth another look", missed.map(function(m){ return '<div class="card mrow"><span><span lang="ja" style="font-size:1.4em">'+esc(m.w)+'</span> · <b lang="ja">'+esc(m.r)+'</b> <span class="small muted">'+esc(m.m[0].split(";")[0])+'</span></span><button class="iconbtn" data-relisten="'+esc(clipKey(m))+'" aria-label="Listen">🔊</button></div>'; })));
-  }
-  cur.stop = function(){ done = true; };
-  next();
-}
-
-/* ---------- Beat Challenge: say each word on the beat ----------
-   Timings: the owner's Audacity labels from her original version. Song: an original made for this timing by
-   tools/make_beat_song.py (arcade/beat_challenge.mp3); each "say" hit lands on her labelled beats.
-   Everything runs off the song's own clock (audio.currentTime), so it stays in sync at any speed. */
-var BEAT = {
-  introFadeOut: 2.496584,
-  setFadeIn: [2.808657, 8.045562, 13.277910, 18.537594, 23.781332, 29.020514],
-  beatTimes: [
-    5.41459, 5.745011, 6.067769, 6.399148, 6.723822, 7.049454, 7.379396, 7.702761,
-    10.658849, 10.98927, 11.312029, 11.643407, 11.968081, 12.293713, 12.623655, 12.94702,
-    15.906567, 16.236988, 16.559747, 16.891125, 17.215799, 17.541431, 17.871373, 18.194738,
-    21.153768, 21.484189, 21.806947, 22.138326, 22.463, 22.788632, 23.118574, 23.441939,
-    26.397594, 26.728014, 27.050773, 27.382152, 27.706826, 28.032458, 28.3624, 28.685764,
-    31.63795, 31.96837, 32.291129, 32.622508, 32.947182, 33.272814, 33.602756, 33.92612],
-  outroTime: 34.266065, per: 8
-};
-var BSETS = {
-  num:["🔢 Numbers", [["1️⃣","いち","one"],["2️⃣","に","two"],["3️⃣","さん","three"],["4️⃣","よん","four"],["5️⃣","ご","five"],["6️⃣","ろく","six"],["7️⃣","なな","seven"],["8️⃣","はち","eight"],["9️⃣","きゅう","nine"],["🔟","じゅう","ten"]]],
-  col:["🌈 Colors", [["🔴","あか","red"],["🔵","あお","blue"],["🟡","きいろ","yellow"],["🟢","みどり","green"],["⚪","しろ","white"],["⚫","くろ","black"],["🟤","ちゃいろ","brown"],["🟣","むらさき","purple"],["🟠","オレンジ","orange"],["🌸","ピンク","pink"]]],
-  ani:["🐾 Animals", [["🐱","ねこ","cat"],["🐶","いぬ","dog"],["🐦","とり","bird"],["🐟","さかな","fish"],["🐰","うさぎ","rabbit"],["🐻","くま","bear"],["🐴","うま","horse"],["🐷","ぶた","pig"],["🐵","さる","monkey"],["🐘","ぞう","elephant"]]],
-  food:["🍙 Food", [["🍣","すし","sushi"],["🍜","ラーメン","ramen"],["🍞","パン","bread"],["🍚","ごはん","rice"],["🍎","りんご","apple"],["🍊","みかん","mandarin"],["🥚","たまご","egg"],["🍰","ケーキ","cake"],["🍵","おちゃ","tea"],["💧","みず","water"]]],
-  wx:["⛅ Weather", [["☀️","はれ","sunny"],["🌧️","あめ","rain"],["☁️","くもり","cloudy"],["❄️","ゆき","snow"],["💨","かぜ","wind"],["🥵","あつい","hot"],["🥶","さむい","cold"],["⛈️","かみなり","thunder"]]],
-  body:["✋ Body", [["👁️","め","eye"],["👂","みみ","ear"],["👃","はな","nose"],["👄","くち","mouth"],["✋","て","hand"],["🦶","あし","foot"],["🦷","は","tooth"],["💪","うで","arm"]]],
-  town:["🏙️ Around town", [["🏠","いえ","house"],["🏫","がっこう","school"],["🚉","えき","station"],["🏥","びょういん","hospital"],["🏦","ぎんこう","bank"],["🏪","コンビニ","konbini"],["🏞️","こうえん","park"],["🚌","バス","bus"],["🚃","でんしゃ","train"],["📚","としょかん","library"]]]
-};
-/* ---------- Beat Challenge: your own word sets (like Hero's Proof's "Create Custom Set") ----------
-   Kept in the learner's own store (jp().beatCustom), so they come along with Drive sync. Each set: {id:"c-…", name,
-   icon, words:[[picture, Japanese, English], …]}; a picture is an emoji or a small photo (resized to 80 px). */
-var BEAT_MAXSETS = 12, BEAT_MAXWORDS = 30;
-function beatCustom(){ var j = jp(); if (!Array.isArray(j.beatCustom)) j.beatCustom = []; return j.beatCustom; }
-function beatSet(k){ if (BSETS[k]) return BSETS[k]; var c = beatCustom().filter(function(x){ return x.id === k; })[0]; return c ? [(c.icon || "⭐") + " " + c.name, c.words] : BSETS.num; }
-function beatLevels(){ return Object.keys(BSETS).map(function(k){ return [k, BSETS[k][0]]; }).concat(beatCustom().map(function(x){ return [x.id, (x.icon || "⭐") + " " + x.name]; })); }
-function beatPic(p){ p = String(p || ""); return /^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+\/=]+$/.test(p) ? '<img src="' + p + '" alt="">' : esc(p); }
-function beatCustRow(){
-  return '<div class="sg bcust"><b id="bcl">Your own sets</b><div class="segs" role="group" aria-labelledby="bcl"><button type="button" id="bnew">＋ Make a set</button>' +
-    '<button type="button" id="bedit" hidden>✏️ Edit set</button><button type="button" id="bdel" hidden>🗑 Delete set</button></div></div>';
-}
-function bindBeatCust(){
-  var nw = document.getElementById("bnew"), ed = document.getElementById("bedit"), dl = document.getElementById("bdel"), armed = 0;
-  if (!nw) return;
-  function sync(){ var k = lv2("beat"), mine = /^c-/.test(k) && beatCustom().some(function(x){ return x.id === k; }); ed.hidden = dl.hidden = !mine; dl.textContent = "🗑 Delete set"; armed = 0; }
-  sync();
-  ICA.$$("[data-lv2]").forEach(function(t){ t.addEventListener("click", function(){ setTimeout(sync, 0); }); });
-  nw.onclick = function(){ if (beatCustom().length >= BEAT_MAXSETS) { ICA.toast("You have " + BEAT_MAXSETS + " sets, the most there is room for. Delete one to make another."); return; } beatBuilder(null); };
-  ed.onclick = function(){ var k = lv2("beat"); beatBuilder(beatCustom().filter(function(x){ return x.id === k; })[0] || null); };
-  dl.onclick = function(){
-    if (!armed){ armed = Date.now(); dl.textContent = "Tap again to delete"; setTimeout(function(){ if (armed && Date.now() - armed >= 3900) sync(); }, 4000); return; }
-    var k = lv2("beat"), j = jp(); j.beatCustom = beatCustom().filter(function(x){ return x.id !== k; }); j.lv2 = j.lv2 || {}; j.lv2.beat = "num"; ICA.save(); setup2("beat");
-  };
-}
-function beatShrink(file, cb){
-  var fr = new FileReader();
-  fr.onload = function(){ var im = new Image(); im.onload = function(){
-      var m = 80, w = im.width, h = im.height, k = Math.min(1, m / Math.max(w, h)), cv = document.createElement("canvas");
-      cv.width = Math.max(1, Math.round(w*k)); cv.height = Math.max(1, Math.round(h*k)); cv.getContext("2d").drawImage(im, 0, 0, cv.width, cv.height);
-      var u = cv.toDataURL("image/webp", .82); if (!/^data:image\/webp/.test(u)) u = cv.toDataURL("image/jpeg", .85); cb(u); };
-    im.onerror = function(){ cb(null); }; im.src = fr.result; };
-  fr.onerror = function(){ cb(null); }; fr.readAsDataURL(file);
-}
-function beatBuilder(edit){
-  var back = document.activeElement, ov = document.createElement("div");
-  ov.className = "bbuild"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-labelledby", "bbh");
-  ov.innerHTML = '<div class="bb-in"><h2 id="bbh">' + (edit ? "EDIT YOUR SET" : "MAKE A WORD SET") + '</h2>' +
-    '<p class="bb-note">Your sets are saved with your progress on this device, and in Drive if you sync.</p>' +
-    '<label class="bb-f">Set name<input id="bbname" maxlength="24" autocomplete="off"></label>' +
-    '<label class="bb-f">Icon (one emoji, if you like)<input id="bbicon" maxlength="4" autocomplete="off" placeholder="⭐"></label>' +
-    '<p class="bb-l">Words: a picture (an emoji or a photo), the Japanese and the English</p><div id="bbrows"></div>' +
-    '<button type="button" class="btn" id="bbadd">＋ Add a word</button><p class="bb-err" id="bberr" role="alert"></p>' +
-    '<div class="row bb-foot"><button type="button" class="btn" id="bbcancel">Cancel</button><button type="button" class="btn primary" id="bbsave">' + (edit ? "Save changes" : "Save set") + '</button></div></div>';
-  document.body.appendChild(ov); document.body.classList.add("bbOpen");
-  var rows = ov.querySelector("#bbrows"), err = ov.querySelector("#bberr");
-  ov.querySelector("#bbname").value = edit ? edit.name : ""; ov.querySelector("#bbicon").value = edit && edit.icon !== "⭐" ? edit.icon : "";
-  function addRow(w){
-    if (rows.children.length >= BEAT_MAXWORDS){ err.textContent = "A set can have up to " + BEAT_MAXWORDS + " words."; return; }
-    w = w || ["", "", ""]; var r = document.createElement("div"); r.className = "bbrow"; r._pic = /^data:image\//.test(w[0]) ? w[0] : "";
-    r.innerHTML = '<span class="bbpic" aria-hidden="true"></span><div class="bbcol"><div class="bbline"><input class="bbe" maxlength="4" placeholder="Emoji" aria-label="Picture: an emoji">' +
-      '<button type="button" class="bbph">📷 Photo</button><input type="file" accept="image/*" hidden></div>' +
-      '<input class="bbj" lang="ja" maxlength="20" placeholder="日本語" aria-label="Japanese"><input class="bben" maxlength="24" placeholder="English" aria-label="English"></div>' +
-      '<button type="button" class="bbrm" aria-label="Remove this word">✕</button>';
-    rows.appendChild(r);
-    var e = r.querySelector(".bbe"), pic = r.querySelector(".bbpic"), f = r.querySelector("input[type=file]");
-    e.value = r._pic ? "" : w[0]; r.querySelector(".bbj").value = w[1]; r.querySelector(".bben").value = w[2];
-    function paint(){ pic.innerHTML = r._pic ? beatPic(r._pic) : (esc(e.value) || "🖼️"); }
-    paint(); e.oninput = function(){ if (e.value) r._pic = ""; paint(); };
-    r.querySelector(".bbph").onclick = function(){ f.click(); };
-    f.onchange = function(){ var fl = f.files[0]; if (!fl) return; beatShrink(fl, function(u){ if (u){ r._pic = u; e.value = ""; paint(); } else err.textContent = "That picture couldn’t be read. Try another one."; }); f.value = ""; };
-    r.querySelector(".bbrm").onclick = function(){ r.remove(); };
-  }
-  (edit ? edit.words : [0, 0, 0, 0]).forEach(function(w){ addRow(w || null); });
-  function close(){ ov.remove(); document.body.classList.remove("bbOpen"); if (back && back.focus) back.focus({preventScroll: true}); }
-  ov.querySelector("#bbadd").onclick = function(){ addRow(null); var l = rows.lastElementChild; if (l) l.querySelector(".bbe").focus(); };
-  ov.querySelector("#bbcancel").onclick = close;
-  ov.addEventListener("keydown", function(ev){ if (ev.key === "Escape"){ ev.preventDefault(); close(); } });
-  ov.querySelector("#bbsave").onclick = function(){
-    var name = ov.querySelector("#bbname").value.trim(), icon = ov.querySelector("#bbicon").value.trim() || "⭐", words = [];
-    ICA.$$(".bbrow", ov).forEach(function(r){ var p = r._pic || r.querySelector(".bbe").value.trim(), jw = r.querySelector(".bbj").value.trim(), ew = r.querySelector(".bben").value.trim(); if (jw || ew) words.push([p, jw, ew]); });
-    if (!name){ err.textContent = "Give your set a name."; ov.querySelector("#bbname").focus(); return; }
-    if (words.length < 2){ err.textContent = "Add at least two words, each with its Japanese or English."; return; }
-    var j = jp(), list = beatCustom(), set = {id: edit ? edit.id : "c-" + Date.now().toString(36), name: name, icon: icon, words: words};
-    if (edit) list[list.map(function(x){ return x.id; }).indexOf(edit.id)] = set; else list.push(set);
-    j.lv2 = j.lv2 || {}; j.lv2.beat = set.id; ICA.save();
-    try { localStorage.setItem("itchick-academy-v1", JSON.stringify(ICA.load())); } catch(e2){ err.textContent = "There isn’t room to save that. Try fewer or smaller photos."; if (!edit) list.pop(); return; }
-    close(); setup2("beat"); ICA.toast("Saved “" + name + "”.");
-  };
-  ov.querySelector("#bbname").focus();
-}
-G2.beat = {name:"Beat Challenge", lvLabel:"Word set", levels:Object.keys(BSETS).map(function(k){ return [k, BSETS[k][0]]; }), def:"num", data:"none",
-  modes:[["read","Read it"],["recall","Recall it"]], mdef:"read", speeds:[0.75, 0.9, 1, 1.1, 1.25]};
-LNAME.beat = "Beat Challenge"; ACC.beat = "a3";
-HOW.beat = ["Eight pictures, one beat each. Say each word out loud <b>right on the beat</b>, as it lights up.", "<b>Read it</b> shows the Japanese. <b>Recall it</b> shows only the picture and the English, so the Japanese comes from you.", "Six rounds of eight, then you can go again. Slow it down until it feels easy, then speed it up."];
-ART.beat = '<g class="mv"><ellipse cx="50" cy="44" rx="26" ry="9" class="A"/><path d="M24 44 V54 a26 9 0 0 0 52 0 V44" class="O"/><path d="M30 26 L44 40 M72 24 L58 40" class="S" style="stroke-width:3"/></g><g class="idle"><path d="M92 18 v18 a4 4 0 1 1 -3 -4 M92 18 l10 -3 v15 a4 4 0 1 1 -3 -4" class="S" style="stroke-width:2.2"/></g>';
-function sp2(g){ var j = jp(); j.sp2 = j.sp2 || {}; return j.sp2[g] || 1; }
-var beatAudio = null;
-function beat(gm){
-  var set = beatSet(lv2("beat"))[1], recall = md2("beat") === "recall", speed = sp2("beat"), R = BEAT.setFadeIn.length, rounds = [], raf = null, shown = -2, lit = -1, ended = false;
-  for (var r = 0; r < R; r++){ var row = [], prev = -1; for (var b = 0; b < BEAT.per; b++){ var k, g = 0; do { k = Math.floor(Math.random() * set.length); } while (k === prev && ++g < 8); prev = k; row.push(set[k]); } rounds.push(row); }
-  gm.innerHTML = '<div class="stack beatg" data-nosay><div class="hud"><span>Round <b id="brn">1</b> of '+R+'</span><span>'+speed+'×</span></div>'+
-    '<div class="bgrid" id="bg"></div>'+
-    '<div class="bvn" id="bvn"><img src="../shared/mascot/pixel/mugi-px-hello.webp" alt=""><div class="bsay"><b>Mugi</b><p id="bvt">Eight pictures a round. When a card lights up, that’s your cue: say it out loud!</p><p lang="ja" class="small" id="bvj">カードが光ったら、声に出して言ってみよう！</p><p class="small muted bcue" id="bcue">♪ Counting you in… ♪</p><div class="row" id="bbt" hidden><button class="btn primary" data-again="beat">▶ Play again</button><button class="btn" data-back>Change set</button><button class="btn" data-home>Done</button></div></div></div></div>';
-  var a = beatAudio || (beatAudio = new Audio("beat_challenge.mp3"));
-  a.preservesPitch = a.mozPreservesPitch = a.webkitPreservesPitch = true;
-  a.pause(); a.currentTime = 0; a.playbackRate = speed; a.volume = Math.max(0, Math.min(1, AFX.musicVol())); a.muted = !soundOn();
-  if (!soundOn()) ICA.toast("Sound is off. Turn it on (🔊) to hear the beat.");
-  a.onerror = function(){ ICA.toast("The beat track didn’t load. Check your connection."); };
-  var bg = document.getElementById("bg"), vn = document.getElementById("bvn");
-  function render(r){
-    bg.innerHTML = rounds[r].map(function(w){ return '<div class="bcell"><span class="bi" aria-hidden="true">'+beatPic(w[0])+'</span>'+(recall ? '' : '<span class="bj" lang="ja">'+esc(w[1])+'</span>')+'<span class="be">'+esc(w[2])+'</span></div>'; }).join("");
-    document.getElementById("brn").textContent = r + 1; juice(bg, "bswap");
-  }
-  function frame(){
-    if (!cur.alive) return; raf = requestAnimationFrame(frame); if (paused || ended) return;
-    var t = a.currentTime;
-    if (t >= BEAT.outroTime || a.ended){ return outro(); }
-    if (t < BEAT.introFadeOut) return;
-    vn.classList.add("hide");
-    var r = -1; for (var i = 0; i < R; i++) if (t >= BEAT.setFadeIn[i]) r = i;
-    if (r < 0) return;
-    if (r !== shown){ shown = r; lit = -1; render(r); bg.classList.add("on"); }
-    var n = 0, base = r * BEAT.per; for (var b = 0; b < BEAT.per; b++) if (BEAT.beatTimes[base + b] <= t) n = b + 1;
-    var cells = bg.children; for (var c = 0; c < cells.length; c++) cells[c].classList.toggle("lit", c < n);
-    if (n - 1 !== lit && n > 0){ lit = n - 1; juice(cells[lit], "bpop"); }
-  }
-  function outro(){
-    ended = true; vn.querySelector("img").src = "../shared/mascot/pixel/mugi-px-yay.webp";
-    document.getElementById("bvt").textContent = "All done! Did your mouth keep up with the beat?";
-    document.getElementById("bvj").textContent = "おつかれさま！ビートについていけた？";
-    document.getElementById("bcue").hidden = true; document.getElementById("bbt").hidden = false;
-    vn.classList.remove("hide"); bg.classList.remove("on"); playOff();
-    var pa = vn.querySelector("[data-again]"); if (pa) pa.focus();
-    var st = ICA.load().arcade; st.beatPlays = (st.beatPlays || 0) + 1; ICA.save();
-  }
-  cur.stop = function(){ if (raf) cancelAnimationFrame(raf); raf = null; a.pause(); };
-  cur.pause = function(){ a.pause(); };
-  cur.resume = function(){ if (!ended) a.play().catch(function(){}); };
-  timerId = 1;
-  a.play().catch(function(){ ICA.toast("Tap the screen to start the beat."); gm.addEventListener("click", function once(){ gm.removeEventListener("click", once); a.play().catch(function(){}); }); });
-  raf = requestAnimationFrame(frame);
-}
-
-/* ---------- Echo Booth: hear a line, say it back (Pass 28, from the owner's Hero's Proof Speaking Quest) ----------
-   Speech check: the browser's speech recognition (ja-JP) where it exists. The mic is never held open while it listens
-   (Android Chrome and iPads need it free); a recording takes the mic, then lets it go at once. Without speech
-   recognition: record yourself, compare with the recording (Kinako, the Japanese lesson voice), and mark it yourself. Recordings never leave the device. */
-G2.echo = {name:"Echo Booth", levels:[["N5","N5"],["N4","N4"],["N3","N3"]], def:"N5", data:"listen", modes:[["show","Words shown"],["hide","Ears only"]], mdef:"show"};
-LNAME.echo = "Echo Booth"; ACC.echo = "a2"; AFX.MUGI.echo = 801;   /* 8 lines × 100 is the most a round can score, plus 1 */
-HOW.echo = ["Listen to a line, then say it back. Copying a voice straight after hearing it (shadowing) trains your ear and your mouth together.",
-  "Tap <b>🎤 Say it</b> and speak: Mugi says what she heard and how close it was. Or tap <b>⏺ Record</b> to hear yourself next to the recording.",
-  "<b>Ears only</b> hides the words until you’ve tried. Your recordings stay on your device; the speech check uses your browser’s own speech service.",
-  "8 lines a round. First-try matches score most."];
-ART.echo = '<g class="mv"><rect x="40" y="10" width="20" height="32" rx="10" class="A"/><path d="M32 32 a18 18 0 0 0 36 0 M50 50 v10 M40 60 h20" class="S" style="stroke-width:3"/></g><path d="M76 24 q6 8 0 16 M84 18 q12 14 0 28" class="S idle"/><path d="M24 24 q-6 8 0 16 M16 18 q-12 14 0 28" class="S idle"/>';
-var ECHO_SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
-/* Android Chrome and iPads can't record and recognize at once (the owner's Speaking Quest found this): there, Say it only checks */
-var ECHO_SHARE = !/Android/i.test(navigator.userAgent) && !(navigator.maxTouchPoints > 1 && /Macintosh|iPad/.test(navigator.userAgent));
-function echoNum(n){ n = +n; if (!n) return "零"; var d = "一二三四五六七八九", out = "", u = [["千",1000],["百",100],["十",10]]; u.forEach(function(x){ var q = Math.floor(n / x[1]); if (q){ out += (q > 1 ? d[q-1] : "") + x[0]; n -= q * x[1]; } }); return out + (n ? d[n-1] : ""); }
-var ECHO_V = {"あ":"あかさたなはまやらわがざだばぱゃ","い":"いきしちにひみりぎじぢびぴ","う":"うくすつぬふむゆるぐずづぶぷゅ","え":"えけせてねへめれげぜでべぺ","お":"おこそとのほもよろをごぞどぼぽょ"};
-function echoNorm(s){
-  s = String(s || "").replace(/\[([^\]]*)\]\{[^}]*\}/g, "$1").replace(/[0-9０-９]+/g, function(m){ m = m.replace(/[０-９]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); }); return m.length < 5 ? echoNum(m) : m; })
-    .replace(/[\s、。！？!?,.「」『』・…〜～]/g, "").replace(/[ァ-ヶ]/g, function(c){ return String.fromCharCode(c.charCodeAt(0) - 0x60); });
-  /* ー = the vowel before it, so コーヒー and こおひい match */
-  return s.replace(/ー/g, function(m, i){ var p = s[i-1] || ""; for (var v in ECHO_V) if (ECHO_V[v].indexOf(p) > -1) return v; return ""; });
-}
-function echoReading(furi, t){ return furi ? furi.replace(/\[[^\]]*\]\{([^}]*)\}/g, "$1") : t; }
-function echoSim(a, b){   /* 2·LCS / (|a|+|b|): 1 = identical */
-  a = echoNorm(a); b = echoNorm(b); if (!a || !b) return 0;
-  var p = new Array(b.length + 1).fill(0), i, j;
-  for (i = 1; i <= a.length; i++){ var prev = 0; for (j = 1; j <= b.length; j++){ var tmp = p[j]; p[j] = a[i-1] === b[j-1] ? prev + 1 : Math.max(p[j], p[j-1]); prev = tmp; } }
-  return 2 * p[b.length] / (a.length + b.length);
-}
-function echoGame(gm){
-  var lv = lv2("echo"), hide = md2("echo") === "hide",
-      pool = (window.JPL || []).filter(function(x){ return x[2] === lv && (x[3] || !/[一-龯]/.test(x[0])) && !/(読み|書き|聞き|聞い|入力し|答え|選び|言い|練習し|確認し)ましょう/.test(x[0]) && echoNorm(x[0]).length <= 26; }),
-      lines = ICA.shuffle(pool.slice()).slice(0, 8), i = 0, score = 0, right = 0, streak = 0, missed = [], tries = 0, done = false,
-      rec = null, stream = null, mine = null, sr = null, srFails = 0, canRec = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
-  gm.innerHTML = '<div class="stack">'+hudJP('<span>Line <span id="pos">1</span>/'+lines.length+'</span>')+
-    '<div class="stage estage" id="stg" data-nosay><div class="qtext" id="eq"></div><div class="eline" id="el" lang="ja"></div><div class="een small" id="een"></div>'+
-      '<div class="row ebtns"><button class="btn" id="elisten"><span aria-hidden="true">▶ </span>Listen</button>'+(ECHO_SR ? '<button class="btn primary" id="esay">🎤 Say it</button>' : '')+(canRec ? '<button class="btn" id="erec">⏺ Record</button>' : '')+'</div>'+
-      '<div class="eout" id="eo" aria-live="polite"></div></div><div class="row enav" id="en"></div></div>';
-  timerId = 1;
-  function line(){ return lines[i]; }
-  function show(reveal){ var x = line(), el = document.getElementById("el"); document.getElementById("een").textContent = x[4] || ""; if (hide && !reveal){ el.innerHTML = '<span class="ehid">🙈 Ears only: listen, then say it</span>'; return; } el.innerHTML = md(x[3] || x[0]); }
-  function out(h){ document.getElementById("eo").innerHTML = h; }
-  function play(){ var b = document.getElementById("elisten"); if (ICA.say("ja", line()[0], b) === false) ICA.toast("That clip isn’t available offline."); }
-  function nav(){
-    var n = document.getElementById("en");
-    n.innerHTML = (done ? '' : '<button class="btn" id="eskip">Skip</button>') + '<button class="btn primary" id="enext"'+(done || tries >= 2 ? '' : ' hidden')+'>'+(i < lines.length - 1 ? 'Next line<span aria-hidden="true"> →</span>' : 'Finish')+'</button>';
-    var s = document.getElementById("eskip"); if (s) s.onclick = function(){ if (!done){ miss(); } next(); };
-    document.getElementById("enext").onclick = function(){ if (!done) miss(); next(); };
-  }
-  function miss(){ streak = 0; showCombo(0); if (missed.indexOf(line()) < 0) missed.push(line()); done = true; }
-  function win(pts, msg){
-    if (done) return; done = true; right++; streak++; score += pts; cur.answered++;
-    hit(true, document.getElementById("el"), streak, "+" + pts); AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-    show(true); out(msg); nav(); bindCmp(); var nx = document.getElementById("enext"); if (nx) nx.focus();
-  }
-  function begin(){
-    if (!cur.alive) return;
-    if (i >= lines.length) return over();
-    tries = 0; done = false; if (mine) URL.revokeObjectURL(mine); mine = null;
-    document.getElementById("pos").textContent = i + 1;
-    document.getElementById("eq").textContent = ECHO_SR ? "Listen, then say it back" : "Listen, say it back, then compare";
-    show(false); out(ECHO_SR ? '' : (canRec ? '<p class="small muted">Tap ⏺ Record, say the line, then compare your voice with the recording.</p>' : '<p class="small muted">Say the line out loud after the recording, then mark how it went.</p>' + selfBtns()));
-    if (!ECHO_SR && !canRec) bindSelf();
-    nav(); setTimeout(play, 250);
-  }
-  function next(){ stopAll(); i++; begin(); }
-  function selfBtns(){ return '<div class="row ebtns"><button class="btn primary" id="eok">⭕ I said it</button><button class="btn" id="eagain">🔁 Once more</button></div>'; }
-  function bindSelf(){
-    var ok = document.getElementById("eok"), ag = document.getElementById("eagain");
-    if (ok) ok.onclick = function(){ win(50, '<p><b>Nice!</b> Say it with Mugi once more if you like.</p>'); };
-    if (ag) ag.onclick = function(){ tries++; play(); nav(); };
-  }
-  /* speech check: the mic must be free while it listens */
-  function say(){
-    var b = document.getElementById("esay"); if (!b || b.classList.contains("rec") || done) return;
-    stopRec(); try { if (ICA.stopAudio) ICA.stopAudio(); } catch(e){}
-    sr = new ECHO_SR(); sr.lang = "ja-JP"; sr.interimResults = false; sr.maxAlternatives = 4;
-    var got = false, err = null, tap = null;
-    if (ECHO_SHARE && canRec) tap = sideRecord();
-    b.classList.add("rec"); b.textContent = "🎤 Listening…";
-    sr.onresult = function(e){ got = true; var alts = [].map.call(e.results[0], function(x){ return x.transcript; }); judge(alts); };
-    sr.onerror = function(e){ err = (e && e.error) || "error"; };
-    sr.onend = function(){ b.classList.remove("rec"); b.textContent = "🎤 Say it"; sr = null; if (tap) tap.stop(); if (!got) fail(err || "no-speech"); };
-    try { sr.start(); } catch(e){ b.classList.remove("rec"); b.textContent = "🎤 Say it"; fail("start-failed"); }
-  }
-  function judge(alts){
-    if (!cur.alive || done) return; srFails = 0;
-    var x = line(), best = 0, heard = alts[0] || "";
-    alts.forEach(function(a){ var s = Math.max(echoSim(a, x[0]), echoSim(a, echoReading(x[3], x[0]))); if (s > best){ best = s; heard = a; } });
-    var pct = Math.round(best * 100), h = '<p class="small">Mugi heard: <span lang="ja" class="eheard">'+esc(heard)+'</span> · '+pct+'% match</p>';
-    tries++;
-    if (best >= .8) return win(tries === 1 ? 100 : 70, '<p><b>Mugi heard it!</b> <span aria-hidden="true">🎉</span></p>' + h + cmpRow());
-    react(best >= .55 ? "think" : "oops");
-    var kanaOnly = !/[一-龯]/.test(x[0]);   /* the recognizer writes kanji, so a kana-only line can score low on perfect speech */
-    out((best >= .55 ? '<p><b>Close!</b> Listen once more and try again.</p>' : '<p><b>Not quite.</b> Listen again, then try.</p>') + h + cmpRow() + (kanaOnly ? '<p class="small muted">Mugi writes what she hears in kanji, so lines in kana can look less close than they really are. If it matched the recording, mark it yourself.</p>' + selfBtns() : '')); show(true); nav(); bindCmp(); if (kanaOnly) bindSelf();
-  }
-  function fail(err){
-    srFails++; tries++;
-    var msg = err === "not-allowed" || err === "service-not-allowed" ? "The microphone is blocked. Allow it for this site in your browser’s settings (the 🔒 by the address), then try again."
-      : err === "network" ? "The speech check needs the internet. Check your connection, or use ⏺ Record to compare by ear."
-      : err === "audio-capture" || err === "aborted" ? "The microphone was busy. Wait a moment and try again."
-      : err === "language-not-supported" ? "This browser can’t check Japanese speech. Use ⏺ Record to compare by ear instead."
-      : "Mugi didn’t catch anything. Get closer to the mic and try again.";
-    out('<p>'+msg+'</p>' + (srFails >= 2 && canRec ? '<p class="small muted">You can also record yourself and mark it yourself.</p>' : '')); nav();
-  }
-  /* recording: take the mic, record, let it go */
-  function record(){
-    var b = document.getElementById("erec"); if (!b) return;
-    if (rec && rec.state === "recording"){ rec.stop(); return; }
-    if (sr) try { sr.abort(); } catch(e){}
-    navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
-      if (!cur.alive){ st.getTracks().forEach(function(t){ t.stop(); }); return; }
-      stream = st; var chunks = [];
-      try { rec = new MediaRecorder(st); } catch(e){ release(); out('<p>Recording isn’t supported in this browser.</p>'); return; }
-      rec.ondataavailable = function(e){ if (e.data.size) chunks.push(e.data); };
-      rec.onstop = function(){
-        release(); b.classList.remove("rec"); b.textContent = "⏺ Record again";
-        if (mine) URL.revokeObjectURL(mine); mine = chunks.length ? URL.createObjectURL(new Blob(chunks, {type: rec.mimeType || "audio/webm"})) : null;
-        if (!mine){ out('<p>Nothing was recorded. Try again.</p>'); return; }
-        out(cmpRow() + (ECHO_SR && !done ? '' : (done ? '' : selfBtns())));
-        bindCmp(); bindSelf(); show(true);
-      };
-      rec.start(); b.classList.add("rec"); b.textContent = "⏹ Stop";
-      var secs = Math.min(10, Math.max(4, 2 + echoNorm(line()[0]).length * 0.32));
-      setTimeout(function(){ if (rec && rec.state === "recording") rec.stop(); }, secs * 1000);
-    }).catch(function(){ out('<p>The microphone is blocked. Allow it for this site in your browser’s settings (the 🔒 by the address), then try again.</p>'); });
-  }
-  /* compare row: the recording and you */
-  function cmpRow(){
-    if (mine) return '<div class="row ebtns ecmp"><button class="btn" data-eorig><span aria-hidden="true">▶ </span>Original</button><button class="btn" data-eyou><span aria-hidden="true">▶ </span>You</button></div>';
-    return canRec && !ECHO_SHARE ? '<p class="small muted">To hear yourself, tap ⏺ Record and say it again: on this device the mic can’t record and check at the same time.</p>' : '';
-  }
-  function bindCmp(){
-    ICA.$$("[data-eorig]", gm).forEach(function(b){ b.onclick = play; });
-    ICA.$$("[data-eyou]", gm).forEach(function(b){ b.onclick = function(){ if (mine){ var a = new Audio(mine); a.play().catch(function(){}); } }; });
-  }
-  /* a quiet side recording while the speech check listens; resolves into `mine` */
-  function sideRecord(){
-    var t = {r:null, st:null, chunks:[], stopped:false};
-    navigator.mediaDevices.getUserMedia({audio:true}).then(function(st){
-      t.st = st; if (t.stopped || !cur.alive){ st.getTracks().forEach(function(k){ k.stop(); }); return; }
-      try { t.r = new MediaRecorder(st); } catch(e){ st.getTracks().forEach(function(k){ k.stop(); }); return; }
-      t.r.ondataavailable = function(e){ if (e.data.size) t.chunks.push(e.data); };
-      t.r.onstop = function(){ st.getTracks().forEach(function(k){ k.stop(); });
-        if (t.chunks.length){ if (mine) URL.revokeObjectURL(mine); mine = URL.createObjectURL(new Blob(t.chunks, {type: t.r.mimeType || "audio/webm"}));
-          var eo = document.getElementById("eo"); if (eo && !eo.querySelector("[data-eyou]") && eo.innerHTML.indexOf("Mugi heard") > -1){ eo.insertAdjacentHTML("beforeend", cmpRow()); bindCmp(); } } };
-      t.r.start();
-    }).catch(function(){});
-    t.stop = function(){ t.stopped = true; setTimeout(function(){ try { if (t.r && t.r.state === "recording") t.r.stop(); else if (t.st) t.st.getTracks().forEach(function(k){ k.stop(); }); } catch(e){} }, 250); };
-    return t;
-  }
-  function release(){ try { if (stream) stream.getTracks().forEach(function(t){ t.stop(); }); } catch(e){} stream = null; }
-  function stopRec(){ try { if (rec && rec.state === "recording") rec.stop(); } catch(e){} }
-  function stopAll(){ if (sr) try { sr.abort(); } catch(e){} sr = null; stopRec(); release(); }
-  document.getElementById("elisten").onclick = play;
-  var sb = document.getElementById("esay"); if (sb) sb.onclick = say;
-  var rb = document.getElementById("erec"); if (rb) rb.onclick = record;
-  cur.stop = function(){ stopAll(); if (mine) URL.revokeObjectURL(mine); };
-  function over(){
-    stopAll(); stopTimer();
-    end2("echo", score, right + " of " + lines.length + " said back", right, lines.length,
-      revList("Worth another try", missed.map(function(m){ return '<div class="card mrow" data-nosay><span lang="ja">'+md(m[3] || m[0])+'</span><button class="iconbtn" data-relisten="'+esc(m[0])+'" aria-label="Listen">🔊</button></div>'; })));
-  }
-  if (!lines.length){ gm.innerHTML = '<p>No lines at this level yet.</p>'; return; }
-  begin();
-}
 
 /* each game has its own tune (shared/arcadefx.js), all built up like the first arcade tune */
 var SONG = {today:"quiz", practice:"quiz", survival:"boss", sprint:"sprint", match:"think", pairs:"think",
@@ -2726,7 +1894,7 @@ var SONG = {today:"quiz", practice:"quiz", survival:"boss", sprint:"sprint", mat
 /* ---------- one click handler for the page ---------- */
 /* the sound, music and readings switches change in place (syncSnd), so focus stays on the button that was pressed */
 function switches(e){
-  if (e.target.closest("[data-snd]")){ setSound(!soundOn()); syncSnd(); beep("tap"); if (beatAudio) beatAudio.muted = !soundOn(); return true; }
+  if (e.target.closest("[data-snd]")){ setSound(!soundOn()); syncSnd(); beep("tap"); return true; }
   if (e.target.closest("[data-mus]")){ setMusic(!musicOn()); syncSnd(); beep("tap"); return true; }
   if (e.target.closest("[data-furi]")){ ICA.load().arcade.furi = !furiOn(); ICA.save(); syncSnd(); beep("tap"); ICA.toast && ICA.toast(furiOn() ? "Readings on" : "Readings off. Tap a word to see its reading."); return true; }
   return false;
@@ -2752,8 +1920,6 @@ app.addEventListener("click", function(e){
   if (e.target.closest("[data-back]")){ if (progress()) confirmQuit(); else { stopGame(); goBack(); } return; }
   if ((t = e.target.closest("[data-again]"))){ launch(t.getAttribute("data-again"), true); return; }
   if ((t = e.target.closest("[data-mode]"))){ var m = t.getAttribute("data-mode");
-    if (GAMES[m]){ push({s:"setup", g:m}); withData(function(){ setup(m); }); return; }
-    if (G2[m]){ push({s:"setup", g:m}); withData2(G2[m].data, function(){ setup2(m); }); return; }
     if (LSET[m]){ push({s:"setup", g:m}); setupL(m); return; }
     launch(m); return; }
   if (e.target.closest("[data-home]")){ goHome(); return; }
@@ -2768,7 +1934,7 @@ ICA.onSheet = function(open){
   if (open){ if (cur.s === "play" && cur.alive && !paused && !openD){ sheetPaused = true; setPaused(true); } }
   else if (sheetPaused){ sheetPaused = false; if (cur.s === "play" && cur.alive) setPaused(false); }
 };
-ICA.onSettings = function(k, v){ if (k === "sound" || k === "vol"){ syncSnd(); if (beatAudio){ beatAudio.muted = !soundOn(); beatAudio.volume = Math.max(0, Math.min(1, AFX.musicVol())); } if (!soundOn()) AFX.musicStop(); AFX.applyVolume(); if (v === "music" && !AFX.musicVol()) AFX.musicStop(); } };
+ICA.onSettings = function(k, v){ if (k === "sound" || k === "vol"){ syncSnd(); if (!soundOn()) AFX.musicStop(); AFX.applyVolume(); if (v === "music" && !AFX.musicVol()) AFX.musicStop(); } };
 /* quiet lessons (grief, an unsafe home): their questions stay in the lesson and never turn up in a game */
 /* the games' questions: the lessons' quizzes (reworded where they lean on their lesson), the lessons' own exercises, and the glossary (WORDS, for Flashcards) */
 var WORDS = [];

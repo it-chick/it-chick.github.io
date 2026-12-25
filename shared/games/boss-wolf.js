@@ -94,9 +94,9 @@ function hut(A, CP, cx, y){ var i, j, w; CP.shadow(cx, y, 42, 4);
   /* the door, right where the path ends */
   A.ob(cx - 6, y - 22, 13, 22, "#5a3826"); A.box(cx - 6, y - 22, 13, 1, "#7a4e34"); A.ob(cx - 3, y - 18, 7, 6, "#ffe07a"); A.box(cx + 4, y - 9, 1, 2, "#ffd65c"); A.disc(cx - 40, y - 1, 6, 3, "#ffffff"); A.box(cx - 44, y + 1, 9, 1, "#d6e3f1"); }
 
-var LINES = {hello: "“Good evening. I’m Bramble, and I have the night shift. The storm took our power. Will you help me start everything again?”", go: "I’m here!",
-  next: ["", ""], lose: "“No problem. I’ll pour us some tea, and then we start again.”",
-  later: "“That’s fine. I’m here all night.”", bye: "“The night shift is much shorter with a friend. There’s always tea for you here.”"};
+var LINES = {hello: "“Good evening. I’m Bramble, and I work here at night. The storm turned off all our machines. Will you help me start them again?”", go: "Of course!",
+  next: ["", ""], lose: "“That was your last egg, but I have three new ones. I’ll pour us some tea, and then we’ll try this round again.”",
+  later: "“That’s fine. I’ll be here all night.”", bye: "“The night feels much shorter when a friend is here. Come back any time, and I’ll make you some tea.”"};
 
 root.AdvBoss.add("wolf", {title: "The night shift", types: ["order", "match"], land: {h: 80, draw: hut},
   fit: function(x){ var s = space(x); return s < ((root.innerHeight || 780) < 641 ? 40 : 84) ? 9 : s < 140 ? 2 : 1; },
@@ -110,8 +110,8 @@ root.AdvBoss.add("wolf", {title: "The night shift", types: ["order", "match"], l
     + ".adv .adv-stage .adv-l.wm small{font-size:14px;line-height:1.2;font-weight:400;margin-bottom:1px}"
     + ".adv .adv-stage .adv-l.wt{background:#fff8e2;color:#2b1a12;font-size:17px;line-height:1.28;padding:4px 20px 8px}.adv.sm .adv-stage .adv-l.wt{font-size:15.5px;padding:3px 16px 6px}.adv-l.wt em{display:block;font:700 13px/1.2 \"Silkscreen\",\"Comic Relief\",sans-serif;font-style:normal;color:#9a4a22;margin:1px 0 2px}.adv .adv-stage .adv-l.wm.mini{font-size:12.5px;line-height:1.12;padding:2px 32px 4px}.adv .adv-stage .adv-l.wm.mini small{display:inline;font-size:12.5px;margin:0 5px 0 0}.adv .adv-stage .adv-l.wm.mini span{display:inline}.adv.flat .adv-stage .adv-l.wm{font-size:14px;line-height:1.15;padding:2px 32px 4px}.adv.flat .adv-stage .adv-l.wt{font-size:14px;padding:1px 16px 4px;min-height:0}.adv.flat .adv-l.wt em{display:none}.adv-bub small.wq{display:block;margin-top:5px;font-weight:700;font-size:.88em;line-height:1.35}");
   var guest = stray(B.exs[2], B.exs);
-  LINES.next[0] = "“Listen to that hum! But the storm isn’t over. The power may fail again in the middle of our work.”";
-  LINES.next[1] = guest ? "“We’re nearly there. One machine in the last rack isn’t ours. Find out which one, and just leave it off.”" : "“We’re nearly there. One more rack. And hold on to your flashlight!”";
+  LINES.next[0] = "“The machines are running again! But the storm isn’t over, so the power may go out again while we work.”";
+  LINES.next[1] = guest ? "“We’re almost done! In the last round, one of the machines isn’t ours. Find out which one it is, and leave it off.”" : "“We’re almost done! There’s one more group of machines. Keep your flashlight ready, because the power may go out again.”";
   S.small(false);
 
   /* ---------- one round ---------- */

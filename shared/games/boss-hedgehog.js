@@ -87,9 +87,9 @@ function room(x, sm, more, drop){ var P = root.AdvPick, w = Math.min(root.innerW
   var q = 1 + String(x.q).split("\n").filter(Boolean).reduce(function(a, t){ return a + P.lines(t, (w - (w < 375 && low ? 26 : 130)) / (low ? 8 : 8.8)); }, 0), box = Math.max(low ? 96 : 112, (low ? 27 : 34) + q * (low ? 21 : 24)), in1 = Math.min(w - 14, 236 * z) - (w < 360 ? 30 : 34) * z;
   return h - 64 - box - 14 - 14 - (m ? 20 + 7 * L.length : 0) - P.sum(L.map(function(t){ return Math.max(44, Math.max(1, Math.ceil(wide(t) / (in1 * (sm ? .125 : .108)))) * (sm ? 20 : 23.4) + (sm ? 15 : 17)) + 6; })); }
 
-var LINES = {hello: "“Hi, I’m Bristle! I write all my notes on logs. Then I got excited, and I rolled right through them. Can you help?”", go: "Let’s fix it!",
-  next: ["", ""], lose: "“Everything is mixed up! No worries, that’s my specialty. Let’s try once more.”",
-  later: "“No hurry. I’ll be here, rolling around.”", bye: "“Look, my logs are still in order! I’ve walked around them all day. Walked!”"};
+var LINES = {hello: "“Hi, I’m Bristle! I write my notes on these logs. But I got excited and rolled right through them, and now they’re all mixed up. Can you help me?”", go: "Let’s fix it!",
+  next: ["", ""], lose: "“Oh no, now everything is mixed up again! Don’t worry, that happens to me all the time. Let’s try this round once more.”",
+  later: "“That’s fine! I’ll roll around a little until you come back.”", bye: "“Look, my logs are still in order! I’ve walked around them all day, and I haven’t rolled once.”"};
 
 root.AdvBoss.add("hedgehog", {title: "Rolled-up code", types: ["order", "match"], lines: LINES,
   land: {h: 62, draw: function(A, CP, cx, y){ CP.shadow(cx + 2, y, 36, 4); burrow(A, cx + 1, y, 33); mush(A, cx + 27, y - 1, "#e0503a"); CP.shadow(cx - 34, y + 3, 18, 3); var t = stump(A, cx - 34, y + 4, 15, 11); laptop(A, cx - 34, t + 1, "wait", 0); [[-14, 3], [16, 4], [-50, 6], [38, 5]].forEach(function(q, i){ leaf(A, cx + q[0], y + q[1], i); }); }},
@@ -101,13 +101,13 @@ root.AdvBoss.add("hedgehog", {title: "Rolled-up code", types: ["order", "match"]
     + ".adv-l.hl>i{position:absolute;left:0;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font:700 15px/1 \"Comic Relief\",sans-serif;font-style:normal;color:#5a3826}.adv-l.hl>em{display:block;font:700 13px/1.2 \"Silkscreen\",\"Comic Relief\",sans-serif;font-style:normal;color:#7a4a2e;margin:0 0 1px}.adv button.adv-l.hl:focus-visible{outline-offset:0;z-index:2}"
     + ".adv .adv-stage .adv-l.hf{margin:0;min-width:0;background:#d9a86c;box-shadow:0 -2px 0 #3b2419,0 2px 0 #3b2419,2px 0 0 #3b2419,-2px 0 0 #3b2419,inset 0 -4px 0 #b8844a,inset 0 3px 0 #efc88e;padding:4px 8px 7px;font-size:15px;line-height:1.12}.adv .adv-stage .adv-l.hf.sel{background:#ffd65c;box-shadow:0 -2px 0 #3b2419,0 2px 0 #3b2419,2px 0 0 #3b2419,-2px 0 0 #3b2419,inset 0 -4px 0 #e0a030,inset 0 3px 0 #fff0b0}.adv-bub small.hq{display:block;margin-top:5px;font-weight:700;font-size:.88em;line-height:1.35}.htop{position:absolute;left:0;top:0;pointer-events:none;z-index:4}");
   var guest = B.exs[2] ? stray(B.exs[2], B.exs) : null; if (guest && [0, 1, 2].every(function(d){ return textsOf(B.exs[2]).length - d < 3 || room(B.exs[2], true, guest.t, d) < 100; })) guest = null;
-  LINES.next[0] = B.exs[1] && B.exs[1].type === "order" ? "“You did it! Next time, I’ll roll through again in the middle. I can’t help it!”" : "“You did it! Next, some logs are broken, and every piece comes back. I’ll roll again, too!”";
-  if (B.exs[0].type === "match" && B.exs[1].type === "match") LINES.next[0] = "“You did it! Next, every piece comes back, so the last one won’t be easy. And I’ll roll again!”";
-  LINES.next[1] = guest ? "“You’re good at this! But now a log from another pile has rolled in. Can you find it?”" : "“You’re good at this! Now I’ll roll after every log. Wheee!”";
+  LINES.next[0] = B.exs[1] && B.exs[1].type === "order" ? "“You did it! In the next round, I’ll probably get excited again and roll through the logs when you’re halfway. Sorry!”" : "“You did it! In the next round, my logs are broken in half, and you find the halves that belong together. You get every piece back after you use it.”";
+  if (B.exs[0].type === "match" && B.exs[1].type === "match") LINES.next[0] = "“You did it! In the next round, you get every piece back after you use it, so you can’t just take the one that’s left. And I’ll roll through again!”";
+  LINES.next[1] = guest ? "“You’re good at this! In the last round, there’s one log too many. It belongs to another question. Can you find it?”" : "“You’re good at this! In the last round, I’ll roll through the logs after every move. Wheee!”";
 
   /* ---------- one round ---------- */
   G.start = function(x, round, again){ ex = x; R = round; isOrder = ex.type === "order"; its = (isOrder ? ex.items : ex.pairs).slice(); total = its.length; n = 0; hand = []; laid = []; gone = []; show = []; cur = joined = null; armed = false; fire = null; miss = 0; drag = null; pile = 0; rolls = 0; at.roll = at.right = at.bad = at.run = at.fire = at.end = -9; layer(); odd = R === 2 ? guest : null; forms = H.shuffle(its.map(function(q, i){ return i; }));
-    var tip = (odd ? "One log goes into the fire!" : R === 2 ? "I’ll roll after every log!" : isOrder ? R ? "What’s next? I’ll roll again!" : "Tap the log that comes first!" : R ? "Every piece comes back!" : "Find the other half of each log!") + "”"; S.ask("<b>" + md(ex.q) + "</b><br>“" + tip);
+    var tip = (odd ? "One log doesn’t belong here. Put it with the firewood!" : R === 2 ? "I’ll mix the logs up after every move!" : isOrder ? R ? "Tap the log that comes first! I’ll mix them up once." : "Tap the log that comes first!" : R ? "You get every piece back, so check them all!" : "Find the other half of each log!") + "”"; S.ask("<b>" + md(ex.q) + "</b><br>“" + tip);
     var P = its.map(function(q, i){ return {i: i, t: isOrder ? q.t : q[1]}; }); if (odd) P.push({i: -1, t: odd.t, odd: true}); deal(P); P.forEach(function(q){ hand.push(log(q.t, q.i, q.odd)); });
     if (odd){ fire = S.lab("<span>Firewood</span>", "hf", tapFire, "Firewood: the place for a log that isn’t part of this"); fire.el.setAttribute("aria-pressed", "false"); }
     if (!isOrder) newCur();
@@ -174,7 +174,7 @@ root.AdvBoss.add("hedgehog", {title: "Rolled-up code", types: ["order", "match"]
 
   /* ---------- hands: tap, drag, keys ---------- */
   function tap(f){ if (hand.indexOf(f) < 0 || drag && drag.on) return; if (armed) toFire(f); else give(f); }
-  function tapFire(){ if (!odd || drag && drag.on) return; if (at.fire > 0){ H.snd.tap(); S.say("Only one log was for the fire. The others all belong together."); return; } if (hand.length === 1){ toFire(hand[0]); return; } arm(!armed); H.snd.tap(); if (armed) S.say("Which log isn’t part of this? Tap it, and it goes to the firewood." + (n < total ? under() : "")); }
+  function tapFire(){ if (!odd || drag && drag.on) return; if (at.fire > 0){ H.snd.tap(); S.say("You’ve already found the log that doesn’t belong here. All the others do."); return; } if (hand.length === 1){ toFire(hand[0]); return; } arm(!armed); H.snd.tap(); if (armed) S.say("Which log doesn’t belong here? Tap it to put it with the firewood." + (n < total ? under() : "")); }
   function arm(on){ armed = on; if (!fire) return; fire.cls("hf" + (on ? " sel" : "")); fire.el.setAttribute("aria-pressed", on ? "true" : "false"); }
   function hands(f){ var e = f.l.el;
     e.addEventListener("pointerdown", function(v){ if (S.busy || S.titled || S.over || drag || v.button || B.phase !== "play" || hand.indexOf(f) < 0) return; drag = {f: f, id: v.pointerId, x: v.clientX, y: v.clientY, fx: f.x, fy: f.y, on: false}; try { e.setPointerCapture(v.pointerId); } catch(x){} });
@@ -190,7 +190,7 @@ root.AdvBoss.add("hedgehog", {title: "Rolled-up code", types: ["order", "match"]
   function refocus(had){ if (had && hand[0]) hand[0].l.el.focus({preventScroll: true}); }
 
   /* the explanation with the question under it. Too long for this phone: without the question, and at last only the short one */
-  function under(){ return '<small class="hq">' + (n >= total && hand.length ? "One log isn’t part of this. Where does it go?" : md(ex.q)) + "</small>"; }
+  function under(){ return '<small class="hq">' + (n >= total && hand.length ? "One log doesn’t belong here. Put it with the firewood." : md(ex.q)) + "</small>"; }
   function fits(){ var low = (root.innerHeight || 780) < 641, L = low ? laid.slice(-1) : laid; if (S.H < 215 && low) L = []; return floor0() - 9 - sum(L) - (cur ? cur.h + V.gap : 0) - (joined ? joined.h : 0) - sum(hand) + (hand.length + L.length + (cur ? 1 : 0)) * (V.pad + Math.max(0, V.gap - 3)) >= LOW; }
   /* the referee writes some texts itself: there, too, short code stays in one piece */
   function nice(){ var D = S.g.canvas.closest(".adv"); if (D) [].forEach.call(D.querySelectorAll(".adv-bub code"), function(c){ if (c.textContent.length < 25){ [].forEach.call(c.querySelectorAll("wbr"), function(w){ w.remove(); }); c.style.whiteSpace = "nowrap"; } }); }
@@ -221,7 +221,7 @@ root.AdvBoss.add("hedgehog", {title: "Rolled-up code", types: ["order", "match"]
   function oops(f, wasFire){ var w = n < total ? isOrder ? its[n] : its[forms[n]] : null, hint = w ? isOrder ? w.why : w[2] : "", a, b, ok, had = f.had; miss++; at.bad = S.t; hand.forEach(function(q){ q.bad = 0; }); f.bad = 1e9; f.k = 1; if (armed) arm(false);
     if (wasFire){ a = "**Not that one!** " + short(f.t) + " belongs here. Find the log that doesn’t fit the question."; b = "**Not that one!** It belongs here."; }
     else if (f.odd){ a = "**Not that one!** " + short(f.t) + " is from another pile: “" + odd.q + "”"; b = "**Not that one!** It’s from another pile."; }
-    else if (n >= total){ a = b = "**That one is fine.** One log isn’t part of this. Give it to the fire."; }
+    else if (n >= total){ a = b = "**That log belongs here.** Look for the one that doesn’t, and put it with the firewood."; }
     else if (miss > 1){ a = (isOrder ? "**Not yet.** Log " + (n + 1) + " is: **" : "**Not that one.** This log needs: **") + (isOrder ? w.t : w[1]) + "**. " + (hint || ""); b = (isOrder ? "Log " + (n + 1) + " is: **" : "This log needs: **") + (isOrder ? w.t : w[1]) + "**."; }
     else if (isOrder){ a = "**Not yet:** " + short(f.t) + " comes later. " + (hint ? "A hint for log " + (n + 1) + ": " + hint : "What has to come first?"); b = "**Not yet.** " + (hint ? "Hint: " + hint : "What comes first?"); }
     else { a = "**Not that one:** " + short(f.t) + " fits another log. " + (hint ? "A hint for this one: " + hint : "Read it once more."); b = "**Not that one.** " + (hint ? "Hint: " + hint : "Read it once more."); }

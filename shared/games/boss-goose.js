@@ -76,9 +76,9 @@ function stray(ex, all){ var M = STRAY[ex.id] || {}, U = root.ICA && root.ICA.un
   function from(L){ var C = []; L.forEach(function(o){ if (o.id === ex.id || !M[o.id]) return; var t = papersOf(o).filter(function(q){ return q.indexOf(M[o.id]) === 0; })[0]; if (t && papersOf(ex).indexOf(t) < 0) C.push({t: t, q: o.q}); }); return C[Math.floor(Math.random() * C.length)] || null; }
   return from(more.filter(function(o){ return all.every(function(e){ return e.id !== o.id; }); })) || from(all); }
 
-var LINES = {hello: "“Honk! I’m Duchess, and this is my desk. Everything here is in perfect order. Are your papers?”", go: "Here they are!",
-  next: ["", ""], lose: "“Everybody, take a deep breath. We’ll pick up the papers and start again.”",
-  later: "“Very well. I’ll wait here and look important.”", bye: "“You came prepared! I almost cried. It would have been a very tidy tear.”"};
+var LINES = {hello: "“Honk! I’m Duchess, and this is my desk. Everything here is in perfect order. Now let’s see if your papers are, too!”", go: "Here they are!",
+  next: ["", ""], lose: "“That was your last egg, but I have three new ones. We’ll pick up the papers and start this round again.”",
+  later: "“Very well! I’ll sit here and look important until you come back.”", bye: "“Your papers were perfect! I was so happy that I almost cried, but I didn’t want to get them wet.”"};
 
 root.AdvBoss.add("goose", {
   /* on the map: her office in the book town (owner, 25 Dec 2026) */
@@ -105,14 +105,14 @@ title: "Papers, please!", types: ["order", "match"],
     + ".adv-l.gs{background:#e4f3d0;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #b4d49a,inset 0 3px 0 #f6fdec;padding:4px 38px 7px}.adv-l.gs>i{position:absolute;left:7px;top:50%;width:24px;height:24px;margin-top:-14px;box-sizing:border-box;border:3px solid #c4402e;border-radius:50%;color:#b03424;font:700 15px/18px \"Comic Relief\",sans-serif;font-style:normal;text-align:center;transform:rotate(-9deg)}.adv.sm .adv-l.gs{padding:3px 34px 6px}.adv.sm .adv-l.gs>i{left:5px}.adv.sm .adv-l.gp{padding:3px 14px 6px}"
     + ".adv-l.gf{background:#e6f1fa;box-shadow:0 -3px 0 #3b2419,0 3px 0 #3b2419,3px 0 0 #3b2419,-3px 0 0 #3b2419,inset 0 -4px 0 #b8d0e4,inset 0 3px 0 #fff;padding:5px 14px 9px}.adv-l.gf em{display:block;font:700 13px/1.2 \"Silkscreen\",\"Comic Relief\",sans-serif;font-style:normal;color:#34608f;margin:1px 0 3px}.adv-l.gf u{display:block;text-decoration:none;align-self:stretch;height:20px;margin:5px 6px 1px;box-sizing:border-box;border:2px dashed #5a86b0;background:#f8fcff;color:#5a86b0;font:700 14px/16px \"Comic Relief\",sans-serif}.adv.sm .adv-l.gf{padding:3px 12px 7px}.adv.sm .adv-l.gf u{display:none}.adv.sm .adv-l.gf em{margin:0}"
     + ".adv .adv-stage .adv-l.gb{margin:0;min-width:0;background:#d9a86c;box-shadow:inset 0 -4px 0 #b8844a,inset 0 3px 0 #efc88e;padding:4px 6px 7px;font-size:15px;line-height:1.12}.adv .adv-stage .adv-l.gb.sel{background:#ffd65c;box-shadow:inset 0 -4px 0 #e0a030,inset 0 3px 0 #fff0b0}.adv-bub small.gq{display:block;margin-top:5px;font-weight:700;font-size:.88em;line-height:1.35}.gtop{position:absolute;left:0;top:0;pointer-events:none;z-index:4}");
-  LINES.next[0] = B.exs[1].type === "order" ? "“Neat! I’m almost impressed. Next, I file every paper away at once. Do you still know where you are?”" : "“Neat! I’m almost impressed. Next, you get every paper back. So the last one won’t be easy!”";
-  var guest = stray(B.exs[2], B.exs); LINES.next[1] = guest ? "“Hm! Very good. But somebody else’s paper has got in between yours. Can you find it?”" : "“Hm! Very good. One more, and it’s my favorite. I ironed it myself.”";
+  LINES.next[0] = B.exs[1].type === "order" ? "“Very neat! In the next round, I’ll put every paper away as soon as I’ve stamped it. You’ll have to remember which step comes next.”" : "“Very neat! In the next round, you get every paper back after I’ve stamped it, so you can’t just hand me the one that’s left.”";
+  var guest = stray(B.exs[2], B.exs); LINES.next[1] = guest ? "“Very good! In the last round, one of your papers belongs to somebody else. Find it, and put it in the lost and found box.”" : "“Very good! There’s one more form, and it’s my favorite. I even ironed it!”";
   S.small(false);
 
   /* ---------- one round ---------- */
   G.start = function(x, round, again){ ex = x; R = round; isOrder = ex.type === "order"; its = isOrder ? ex.items : ex.pairs; total = its.length; n = 0; hand = []; tray = []; old = []; form = null; armed = false; boxL = null; miss = 0; drag = null; desk = null; pile = 0; at.stamp = at.look = at.right = at.honk = at.file = at.box = at.echo = -9; at.end = 0; over = 0; layer();
     S.small(S.W < 180 || S.H < 215); forms = H.shuffle(its.map(function(q, i){ return i; })); odd = R === 2 ? guest : null;
-    var tell = isOrder ? R === 0 ? "The first step first, please!" : "I file each one away. Keep track!" : R === 0 ? "The right paper for each form!" : "You get every paper back!"; if (R === 2) tell = odd ? "One isn’t yours. Use the box!" : isOrder ? "I file each one away. Keep track!" : "The right paper for each form!";
+    var tell = isOrder ? R === 0 ? "The first step first, please!" : "I put each paper away, so remember where you are!" : R === 0 ? "The right paper for each form!" : "You get every paper back!"; if (R === 2) tell = odd ? "One of these isn’t yours. Put it in the box!" : isOrder ? "I put each paper away, so remember where you are!" : "The right paper for each form!";
     S.ask("<b>" + md(ex.q) + "</b><br>“" + tell + "”");
     var P = its.map(function(q, i){ return {i: i, t: isOrder ? q.t : q[1]}; }); if (odd) P.push({i: -1, t: odd.t, odd: true}); deal(P); P.forEach(paper);
     if (odd){ boxL = S.lab("<span>Lost and<br>found</span>", "gb", tapBox, "Lost and found box"); boxL.el.setAttribute("aria-pressed", "false"); }
@@ -179,7 +179,7 @@ title: "Papers, please!", types: ["order", "match"],
   function refocus(had){ if (!had) return; var f = hand[0]; if (f) f.l.el.focus({preventScroll: true}); }
 
   /* the explanation with the question under it. Too long for this phone: without the question, and at last only the short one */
-  function under(){ return '<small class="gq">' + (n >= total && hand.length ? "One paper is left. Where does it go?" : md(ex.q)) + "</small>"; }
+  function under(){ return '<small class="gq">' + (n >= total && hand.length ? "There’s one paper left. Where does it belong?" : md(ex.q)) + "</small>"; }
   function fits(){ var t = trayNow(), last = t[t.length - 1]; return floor0() - (last ? 5 + last.h + V.gap : 0) - (hand.length ? 9 + sum(hand) : 0) >= (tiny() ? LOW : 64); }
   function tell(mood, long, short){ S.say(long + under(), mood); if (!fits()) S.say(long, mood); if (!fits() && short) S.say(short, mood); }
 
