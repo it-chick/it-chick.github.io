@@ -187,9 +187,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l1-x9", after:1, type:"number", q:"How many cells are in the range `A3:C7`?", answer:15, tol:0, unit:"cells",
           why:"Columns A, B and C are 3 columns. Rows 3, 4, 5, 6 and 7 are 5 rows. A range is a rectangle, so multiply: 3 × 5 = **15** cells.",
           wrongs:[
-            {v:8, tol:0, why:"That adds the columns and the rows (3 + 5). A range is a rectangle, so multiply them: 3 × 5 = 15."},
-            {v:12, tol:0, why:"That uses 4 rows (7 − 3). Count both ends: rows 3, 4, 5, 6 and 7 are 5 rows, so 3 × 5 = 15."},
-            {v:10, tol:0, why:"That uses 2 columns (C − A). Count both ends: A, B and C are 3 columns, so 3 × 5 = 15."}
+            {v:8, tol:0, why:"You added the columns and the rows (3 + 5). A range is a rectangle, so multiply them: 3 × 5 = 15."},
+            {v:12, tol:0, why:"You counted 4 rows (7 − 3). Count the first and the last row, too: 3, 4, 5, 6 and 7 are 5 rows, so 3 × 5 = 15."},
+            {v:10, tol:0, why:"You counted 2 columns. Count the first and the last column, too: A, B and C are 3 columns, so 3 × 5 = 15."}
           ],
           hint2:"Count the columns from A to C and the rows from 3 to 7, including both ends. Then multiply."
         },
@@ -207,11 +207,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             ["Workbook", "The whole spreadsheet file", "A workbook is the file. Google Sheets calls it a spreadsheet."],
             ["Worksheet", "One page of the file, shown as a tab", "A workbook can hold several worksheets (sheets), each with its own tab."],
             ["Cell", "One box where a column meets a row", "Each cell holds one value or one formula."],
-            ["Range", "A rectangular block of cells, such as A2:C4", "A range is written as first cell, colon, last cell."],
+            ["Range", "A rectangular block of cells, such as A2:C4", "You write a range with the first cell, a colon and the last cell."],
             [
               "Formula bar",
               "The box that shows what the selected cell really holds",
-              "The cell may show a rounded number or an answer; the formula bar shows the real contents."
+              "A cell may show a rounded number or only the answer. In the formula bar, you see what’s really in it."
             ]
           ]
         },
@@ -403,8 +403,8 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           unit:"",
           why:"The formula adds whatever is in the three cells now: 12 + 30 + 25 = **67**. Nobody has to retype it.",
           wrongs:[
-            {v:60, tol:0, why:"60 was the old total. A formula that points at cells recalculates when a cell changes: 12 + 30 + 25 = 67."},
-            {v:25, tol:0, why:"25 is the new value of B4 alone. B5 adds all three cells: 12 + 30 + 25 = 67."}
+            {v:60, tol:0, why:"60 was the old total. When a cell changes, the formula calculates again: 12 + 30 + 25 = 67."},
+            {v:25, tol:0, why:"25 is only the new value of B4. B5 adds all three cells: 12 + 30 + 25 = 67."}
           ]
         },
         {id:"t1u9-l2-x11", after:1, type:"mcq",
@@ -419,9 +419,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l2-x1", after:2, type:"order",
           q:"Put the steps in the order a spreadsheet uses to calculate `=(10+2)*3-8/4`.",
           items:[
-            {t:"Parentheses: 10 + 2 = 12", why:"Anything in parentheses is calculated first."},
-            {t:"Multiply: 12 × 3 = 36", why:"Multiplication and division come next, working left to right, so 12 × 3 is done before 8 ÷ 4."},
-            {t:"Divide: 8 ÷ 4 = 2", why:"This is still the multiply-and-divide level, and it comes next from the left."},
+            {t:"Parentheses: 10 + 2 = 12", why:"A spreadsheet always starts with the parentheses."},
+            {t:"Multiply: 12 × 3 = 36", why:"Multiplication and division come next, from left to right. So 12 × 3 comes before 8 ÷ 4."},
+            {t:"Divide: 8 ÷ 4 = 2", why:"Division comes in the same step as multiplication. The 8 ÷ 4 is further to the right, so it comes second."},
             {t:"Subtract: 36 − 2 = 34", why:"Addition and subtraction come last. The result is 34."}
           ]
         },
@@ -433,10 +433,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"Division happens before addition, so only C2 is divided: 70 + 80 + 90 ÷ 3 = 70 + 80 + 30 = **180**. The formula she needs is `=(A2+B2+C2)/3`, which gives 80, or simply `=AVERAGE(A2:C2)`.",
           wrongs:[
             {v:80, tol:0,
-              why:"80 is the real average, and what she meant. But without parentheses the app divides only C2 by 3, giving 70 + 80 + 30 = 180."
+              why:"80 is the real average, and that’s what Fatima wanted. But without parentheses, the app divides only C2 by 3: 70 + 80 + 30 = 180."
             },
-            {v:240, tol:0, why:"240 is the sum of all three. The formula does divide something: C2 by 3, so the result is 70 + 80 + 30 = 180."},
-            {v:50, tol:0, why:"That would divide only the first two. The division applies only to the cell right next to it: C2/3."}
+            {v:240, tol:0, why:"240 is the sum of all three scores. But the formula also divides C2 by 3, so the result is 70 + 80 + 30 = 180."},
+            {v:50, tol:0, why:"You divided too much. The app divides only the cell right in front of the slash, and that’s C2: 70 + 80 + 30 = 180."}
           ],
           hint2:"Which part of the formula does the / apply to?"
         },
@@ -445,13 +445,13 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:30,
           tol:0.001,
           unit:"",
-          why:"The parentheses come first: 1 − 0.25 = 0.75. Then 40 × 0.75 = **30**. That is the price after 25% off.",
+          why:"The parentheses come first: 1 − 0.25 = 0.75. Then 40 × 0.75 = **30**, and that’s the price after the discount.",
           wrongs:[
             {v:10, tol:0.001,
               why:"10 is the discount amount, `=B2*B3`. The formula multiplies by (1 − 0.25), which gives the price after the discount: 30."
             },
-            {v:39.75, tol:0.001, why:"That subtracts 0.25 from 40. The formula multiplies 40 by (1 − 0.25) = 0.75, which gives 30."},
-            {v:50, tol:0.001, why:"That adds 25% (40 × 1.25). The formula has a minus sign: 40 × (1 − 0.25) = 30."}
+            {v:39.75, tol:0.001, why:"You subtracted 0.25 from 40. The formula multiplies 40 by (1 − 0.25) = 0.75, and that gives 30."},
+            {v:50, tol:0.001, why:"You added 25% (40 × 1.25). There’s a minus sign in the formula: 40 × (1 − 0.25) = 30."}
           ],
           hint2:"Work out the parentheses first: 1 − 0.25."
         }
@@ -614,11 +614,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"Filling down turns `=B2*(1+D2)` into `=B3*(1+D3)`. D3 is empty, which counts as 0, so C3 = 2.00 × (1 + 0) = **2.00**. No error appears, which is why this mistake is easy to miss. `=B2*(1+$D$2)` would give 2.30.",
           wrongs:[
             {v:2.3, tol:0.001,
-              why:"2.30 is what Mei wanted, and what `$D$2` would give. Without the $ the copy points at D3, which is empty, so the price stays 2.00."
+              why:"2.30 is what Mei wanted, and `$D$2` would give her that. Without the $, the copy uses D3. That cell is empty, so the price stays 2.00."
             },
-            {v:0, tol:0.001, why:"An empty cell counts as 0 inside (1+D3), which makes the part in parentheses 1, not 0. The result is 2.00 × 1 = 2.00."},
+            {v:0, tol:0.001, why:"An empty cell counts as 0. So the part in parentheses is 1 + 0 = 1, and the result is 2.00 × 1 = 2.00."},
             {v:0.3, tol:0.001,
-              why:"That’s just the size of the rise on 2.00. The formula multiplies the price by (1 + rate); with D3 empty the rate is 0."
+              why:"0.30 is only the rise itself. The formula multiplies the price by (1 + rate), and because D3 is empty, the rate is 0."
             }
           ]
         },
@@ -873,9 +873,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           unit:"",
           why:"COUNTA counts every cell that isn’t empty: the five numbers (7, 2, 5, 6, 3) plus the text “sick” = **6**. Only the blank cell is skipped.",
           wrongs:[
-            {v:5, tol:0, why:"5 is what COUNT gives, counting only numbers. COUNTA also counts text, so “sick” is included: 6."},
-            {v:7, tol:0, why:"There are seven cells in B2:B8, but one is empty, and COUNTA skips empty cells: 6."},
-            {v:23, tol:0, why:"23 is the SUM of the hours. COUNTA counts cells; it doesn’t add their values."}
+            {v:5, tol:0, why:"5 is the result of COUNT, because it counts only numbers. COUNTA also counts text, so “sick” is included: 6."},
+            {v:7, tol:0, why:"There are seven cells, but one of them is empty, and COUNTA doesn’t count empty cells: 6."},
+            {v:23, tol:0, why:"23 is the sum of the hours. COUNTA doesn’t add the values. It counts the cells."}
           ]
         },
         {id:"t1u9-l3-x2", after:1, type:"number",
@@ -886,9 +886,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"AVERAGE adds the numbers and divides by how many numbers there are: (7 + 2 + 5 + 6 + 3) ÷ 5 = 23 ÷ 5 = **4.6**. The blank and the text are left out of both the total and the count.",
           wrongs:[
             {v:3.833, tol:0.01,
-              why:"That divides by 6, as if the blank were a 0. AVERAGE skips blank cells. It divides by the 5 cells holding numbers: 4.6."
+              why:"You divided by 6, as if the blank cell were a 0. AVERAGE skips blank cells and divides by the 5 cells with numbers: 4.6."
             },
-            {v:3.286, tol:0.01, why:"That divides by all 7 cells (23 ÷ 7). AVERAGE divides only by the number of cells holding numbers: 5."}
+            {v:3.286, tol:0.01, why:"You divided by all 7 cells (23 ÷ 7). AVERAGE divides only by the number of cells with numbers, and that’s 5."}
           ]
         },
         {id:"t1u9-l3-x8", after:1, type:"explain",
@@ -908,7 +908,7 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             ["AVERAGE", "The total divided by how many numbers there are", "AVERAGE is SUM ÷ COUNT, so blanks and text are left out of both."],
             ["COUNT", "How many cells hold numbers", "COUNT ignores text and blanks."],
             ["COUNTA", "How many cells are not empty", "COUNTA counts numbers, text and anything else that isn’t blank."],
-            ["MAX", "The largest number", "MIN gives the smallest; MAX gives the largest."]
+            ["MAX", "The largest number", "MAX gives you the largest number in the range. MIN gives you the smallest one."]
           ]
         }
       ],
@@ -1045,12 +1045,12 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Kenji types each of these into an empty cell with the usual automatic format. Which ones does the app store as a number (or a date), and which as text?",
           buckets:["A number or a date", "Text"],
           items:[
-            {t:"42", b:0, why:"Plain digits become a number, shown on the right of the cell."},
-            {t:"2026-03-02", b:0, why:"Year-month-day is recognized as a date, which is a number underneath."},
-            {t:"Room 4B", b:1, why:"Letters make it text."},
+            {t:"42", b:0, why:"The app stores plain digits as a number and shows them on the right side of the cell."},
+            {t:"2026-03-02", b:0, why:"The app knows that this is a date. Inside the spreadsheet, a date is also a number."},
+            {t:"Room 4B", b:1, why:"There are letters in it, so the app stores it as text."},
             {t:"'15", b:1, why:"The apostrophe tells the app to store 15 as text. The apostrophe doesn’t show in the cell."},
-            {t:"15 kg", b:1, why:"The letters “kg” make it text, so SUM would skip it. Put the unit in the header instead."},
-            {t:"3.5", b:0, why:"A decimal number. (In a locale with a decimal comma you would type 3,5.)"}
+            {t:"15 kg", b:1, why:"Because of the letters “kg”, the app stores it as text, and SUM would skip it. Put the unit in the header instead."},
+            {t:"3.5", b:0, why:"3.5 is a decimal number. (In some countries, you’d type 3,5.)"}
           ]
         },
         {id:"t1u9-l1-x2", after:2, type:"number",
@@ -1058,12 +1058,12 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:21,
           tol:0,
           unit:"days",
-          why:"Dates are stored as day counts (46083 and 46104 in Excel’s 1900 system), so the subtraction gives 46104 − 46083 = **21** days.",
+          why:"A spreadsheet stores each date as a number (46083 and 46104 in Excel). So the app calculates 46104 − 46083 = **21** days.",
           wrongs:[
             {v:22, tol:0,
-              why:"That counts both the first and the last day. Subtracting dates gives the gap between them: from March 2 to March 23 is 21 days. If you need to count both days, add 1 yourself."
+              why:"You counted the first and the last day. If you subtract dates, you get the days between them: from March 2 to March 23, it’s 21 days. If you need both days, add 1 yourself."
             },
-            {v:20, tol:0, why:"That’s one too few. 23 − 2 = 21 days, and both dates are in March, so no month lengths are involved."}
+            {v:20, tol:0, why:"Your answer is one day too short. Both dates are in March, so you can subtract the days: 23 − 2 = 21."}
           ],
           hint2:"Subtract the day numbers: both dates are in the same month."
         },
@@ -1280,25 +1280,25 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"The formula adds the stored values: 1.26 + 1.26 = 2.52. Shown with one decimal place, 2.52 displays as **2.5**. The display rounds the result; it doesn’t add the rounded displays.",
           wrongs:[
             {v:2.6, tol:0.001,
-              why:"That adds what the cells **show** (1.3 + 1.3). Formulas use the stored values, 1.26 + 1.26 = 2.52, which displays as 2.5."
+              why:"You added the numbers that you see (1.3 + 1.3). The formula uses the stored values: 1.26 + 1.26 = 2.52, and that’s shown as 2.5."
             },
             {v:2.52, tol:0.001,
-              why:"2.52 is the value A3 holds, and the formula bar would show it. But A3 is formatted to one decimal place, so the cell displays 2.5."
+              why:"2.52 is the value that’s stored in A3, and you’d see it in the formula bar. But the cell shows only one decimal place: 2.5."
             }
           ]
         },
         {id:"t1u9-l1-x5", after:0, type:"match",
           q:"Every one of these cells holds the same value, `0.25`. Match each number format with what the cell displays.",
           pairs:[
-            ["Percent, no decimals", "25%", "Percent multiplies the displayed value by 100 and adds a % sign. The stored value is still 0.25."],
+            ["Percent, no decimals", "25%", "The percent format shows the value times 100 with a % sign. The stored value is still 0.25."],
             ["Fraction", "1/4", "A fraction format shows 0.25 as a quarter."],
             [
               "Number, 0 decimal places",
               "0",
-              "0.25 rounded to a whole number is 0 for display, but the cell still holds 0.25, so a formula using it gets 0.25."
+              "Without decimal places, 0.25 is rounded to 0. The cell still holds 0.25, and a formula uses that value."
             ],
             ["Scientific, 2 decimals", "2.50E-01", "Scientific notation shows 2.50 × 10⁻¹, which is 0.25."],
-            ["Number, 2 decimal places", "0.25", "Two decimal places show the value exactly."]
+            ["Number, 2 decimal places", "0.25", "0.25 has two decimal places, so you see the exact value."]
           ]
         },
         {id:"t1u9-l1-x8", after:0, type:"explain",
@@ -1347,19 +1347,19 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           buckets:["Store as a number", "Store as text"],
           items:[
             {t:"Phone numbers, such as 0412 555 019", b:1,
-              why:"A phone number is a label. As a number it would lose its leading zero and its spaces, and adding phone numbers means nothing."
+              why:"You never calculate with phone numbers. If you stored one as a number, it would lose the zero at the beginning and its spaces."
             },
-            {t:"Age in years", b:0, why:"You might average ages or count members over 60, so this is a real quantity."},
+            {t:"Age in years", b:0, why:"You might want to know the average age or how many members are over 60, so store it as a number."},
             {t:"Postal codes, such as 02134", b:1,
-              why:"A postal code is a code. As a number, 02134 becomes 2134, which is a different (or invalid) postal code."
+              why:"If you store 02134 as a number, it becomes 2134. That’s a different postal code, or one that doesn’t exist."
             },
             {t:"Annual fee paid, such as 45.00", b:0,
-              why:"You’ll add up fees and check who paid how much, so it must be a number. A currency format can show the symbol."
+              why:"You’ll want to add up the fees, so store them as numbers. A currency format can show the symbol."
             },
             {t:"Membership card number with 16 digits", b:1,
-              why:"Excel keeps only 15 significant digits, so the 16th would become 0. It’s a label anyway."
+              why:"Excel keeps only 15 digits of a number, so the last digit would become 0. You also never calculate with a card number."
             },
-            {t:"Number of concerts attended", b:0, why:"It is a count you might total or average, so it is a real number."}
+            {t:"Number of concerts attended", b:0, why:"You might want the total or the average of the concerts, so store it as a number."}
           ]
         },
         {id:"t1u9-l1-x6", after:3, type:"spot",
@@ -1559,9 +1559,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         },
         {id:"t1u9-l9-x3", after:2, type:"number", q:"B2 holds 64. What does `=IF(B2>=50, B2*0.1, 0)` show?", answer:6.4, tol:0.001, unit:"", why:"64 ≥ 50 is TRUE, so IF gives its second argument: 64 × 0.1 = **6.4**.",
           wrongs:[
-            {v:0, tol:0.001, why:"0 is the result when the test is FALSE. 64 is at least 50, so the test is TRUE."},
-            {v:64, tol:0.001, why:"The TRUE result is B2*0.1, a calculation, not B2 itself: 64 × 0.1 = 6.4."},
-            {v:5, tol:0.001, why:"That is 50 × 0.1. The formula multiplies B2, which holds 64: 6.4."}
+            {v:0, tol:0.001, why:"You get 0 only if the test is FALSE. But 64 is at least 50, so the test is TRUE."},
+            {v:64, tol:0.001, why:"If the test is TRUE, the formula doesn’t show B2 itself. It calculates B2*0.1: 64 × 0.1 = 6.4."},
+            {v:5, tol:0.001, why:"You calculated 50 × 0.1. The formula uses B2, and that’s 64: 64 × 0.1 = 6.4."}
           ]
         },
         {id:"t1u9-l9-x4", after:3, type:"spot",
@@ -1739,11 +1739,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           answer:5,
           tol:0,
           unit:"",
-          why:"Scores of 50 or more: 70, 50, 88, 50 and 61. That is **5**. Both 50s count, because the criterion is “greater than or equal to”.",
+          why:"The scores of 50 or more are 70, 50, 88, 50 and 61, so the answer is **5**. Both 50s count, because `>=` means “greater than or equal to”.",
           wrongs:[
-            {v:3, tol:0, why:'That leaves out the two scores of exactly 50, as `">50"` would. `">=50"` includes them: 5.'},
-            {v:2, tol:0, why:"2 is the number of scores **under** 50 (45 and 39). The criterion counts 50 or more: 5."},
-            {v:7, tol:0, why:"7 is the number of cells. COUNTIF counts only the ones that meet the criterion: 5."}
+            {v:3, tol:0, why:"You left out the two scores that are exactly 50. The formula says `\">=50\"`, so they count, too: 5."},
+            {v:2, tol:0, why:"2 is the number of scores **under** 50 (45 and 39). The formula counts the scores of 50 or more: 5."},
+            {v:7, tol:0, why:"7 is the number of cells. COUNTIF counts only the cells that match: 5."}
           ]
         },
         {id:"t1u9-l3-x3", after:2, type:"number",
@@ -1754,8 +1754,8 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"SUMIF checks B2:B7 for “Bus” (rows 2, 4 and 6) and adds the matching amounts in C: 12 + 8 + 15 = **35**.",
           wrongs:[
             {v:400, tol:0, why:"400 is the total of every amount. SUMIF adds only the rows where the category is Bus."},
-            {v:3, tol:0, why:"3 is how many Bus rows there are: that is COUNTIF. SUMIF adds their amounts: 35."},
-            {v:20, tol:0, why:"That adds only 12 and 8. The Bus row with 15 also matches: 35."}
+            {v:3, tol:0, why:"3 is the number of Bus rows, and COUNTIF would give you that. SUMIF adds their amounts: 35."},
+            {v:20, tol:0, why:"You added only 12 and 8. There’s one more Bus row with 15, so the total is 35."}
           ]
         },
         {id:"t1u9-l10-x2", after:4, type:"spot",
@@ -2120,11 +2120,11 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
       try:[
         {id:"t1u9-l3-x4", after:0, type:"match", q:"Match each error value with its most likely cause.",
           pairs:[
-            ["`#DIV/0!`", "The formula divides by an empty cell", "Empty cells count as 0, and nothing can be divided by 0."],
-            ["`#NAME?`", "The function name is misspelled, as in =AVERGE(B2:B7)", "The app doesn’t recognize AVERGE as a function or a name."],
-            ["`#VALUE!`", "=B2*C2 where C2 contains the word “none”", "Arithmetic operators can’t multiply text."],
-            ["`#REF!`", "A column the formula used was deleted", "The reference points at something that no longer exists."],
-            ["`#N/A`", "XLOOKUP can’t find the code in the list", "N/A means not available: no matching value was found."]
+            ["`#DIV/0!`", "The formula divides by an empty cell", "An empty cell counts as 0, and you can’t divide by 0."],
+            ["`#NAME?`", "The function name is misspelled, as in =AVERGE(B2:B7)", "The app doesn’t know a function called AVERGE."],
+            ["`#VALUE!`", "=B2*C2 where C2 contains the word “none”", "The app can’t multiply a word."],
+            ["`#REF!`", "A column the formula used was deleted", "The formula looks for a column that isn’t there anymore."],
+            ["`#N/A`", "XLOOKUP can’t find the code in the list", "N/A means “not available”. The app couldn’t find the code in the list."]
           ]
         },
         {id:"t1u9-l12-x1", after:1, type:"mcq",
@@ -2292,20 +2292,20 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Hana is cleaning up her running club’s attendance sheet. Does each feature follow the tidy-data rules, or break one?",
           buckets:["Follows the rules", "Breaks a rule"],
           items:[
-            {t:"One row for each person at each session", b:0, why:"Each row is one record: one person attending one session."},
+            {t:"One row for each person at each session", b:0, why:"Each row is about one person at one session, and that’s how tidy data should be."},
             {t:"A cell saying “5 km, 31 min”", b:1,
-              why:"It puts two values (distance and time) in one cell, with units. Split them into a Km column and a Minutes column."
+              why:"There are two values in one cell, distance and time, and also their units. Make a Km column and a Minutes column."
             },
             {t:"A merged cell “MARCH” spanning the four March columns", b:1,
-              why:"Merged cells block sorting and filtering, and months spread across columns break “one column per variable”. Use a Date column instead."
+              why:"You can’t sort or filter well with merged cells, and the months shouldn’t be spread over several columns. Use a Date column instead."
             },
-            {t:"A Date column holding real dates", b:0, why:"One variable per column, stored as dates, so you can sort and filter by date."},
-            {t:"Members who paid are shaded green", b:1, why:"Color isn’t a value functions can count reliably. Add a Paid column with Yes or No."},
+            {t:"A Date column holding real dates", b:0, why:"The column holds only dates, and they’re stored as real dates. So you can sort and filter by date."},
+            {t:"Members who paid are shaded green", b:1, why:"A formula can’t reliably count colors. Add a Paid column with Yes or No."},
             {t:"A total row in the middle, after the March sessions", b:1,
-              why:"A total isn’t a record. Sorting would move it among the data, and SUM of the column would count it twice."
+              why:"The total isn’t about one person, so it doesn’t belong between the data. If you sort the table, the total moves, and SUM would count everything twice."
             },
             {t:"A single header row with short names: Name, Date, Km, Minutes", b:0,
-              why:"One header row with unique names is exactly what sorting, filters and tables expect."
+              why:"Sorting, filters and tables need exactly this: one header row, and a different name for every column."
             }
           ]
         },
@@ -2316,9 +2316,9 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           unit:"rows",
           why:"Each plot-and-month combination becomes one record: 5 plots × 3 months = **15** rows, each holding one weight.",
           wrongs:[
-            {v:5, tol:0, why:"That’s the number of rows in the original, wide layout. In tidy form each month becomes its own row too: 5 × 3 = 15."},
-            {v:8, tol:0, why:"That adds plots and months (5 + 3). Each plot needs one row per month, so multiply: 15."},
-            {v:3, tol:0, why:"That’s the number of month columns. Each of the 5 plots has a row for each of the 3 months: 15."}
+            {v:5, tol:0, why:"5 is the number of rows in the original table. In the tidy table, every plot has one row for each month: 5 × 3 = 15."},
+            {v:8, tol:0, why:"You added the plots and the months (5 + 3). Every plot needs one row for each month, so multiply: 15."},
+            {v:3, tol:0, why:"3 is the number of months. Each of the 5 plots has a row for each of them: 15."}
           ]
         },
         {id:"t1u9-l4-x8", after:1, type:"explain",
@@ -2538,18 +2538,18 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           items:[
             {
               t:"Add an ID column numbered 1, 2, 3 … so the original order can be restored",
-              why:"First, make a way back. If anything goes wrong, sorting by ID restores the order."
+              why:"First, make sure that you can go back. If something goes wrong, sort by the ID column to get the original order."
             },
             {t:"Click a single cell inside the table (not one whole column)",
-              why:"Next, tell the app which table to sort. A single cell lets it find the whole table; selecting one column risks sorting it alone."
+              why:"If you click one cell, the app finds the whole table. If you select only one column, the app may sort that column alone and mix up your data."
             },
             {t:"Open the sort command (Data → Sort, or the app’s equivalent)",
-              why:"Then open the sort options rather than a one-click sort, so you can set the header and the column."
+              why:"Don’t use the quick sort button. In the sort options, you can choose the header and the column."
             },
             {t:"Check “has header row” and choose Amount, largest to smallest",
-              why:"Marking the header keeps it on top; then choose the column and direction."
+              why:"If the app knows the header row, it stays at the top. Then choose what to sort by."
             },
-            {t:"Check a few rows against the original receipts", why:"Finally, verify. A couple of known records tell you the rows stayed together."}
+            {t:"Check a few rows against the original receipts", why:"At the end, compare a few rows with the receipts. Then you know that every row still belongs together."}
           ]
         },
         {id:"t1u9-l4-x5", after:1, type:"mcq",
@@ -2570,15 +2570,15 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             [
               "When you scroll down a long list, you can’t see which column is which",
               "Freeze the header row",
-              "Freezing keeps the header visible while the rows scroll."
+              "A frozen header row stays at the top while you scroll."
             ],
             [
               "People type “Yes”, “yes ”, “Y” and “yep” in the Paid column",
               "Data validation with a dropdown list",
-              "A dropdown limits entries to the allowed values, so they stay consistent."
+              "With a dropdown list, people can only choose the answers that you allow, so everybody writes the same thing."
             ],
-            ["You want to see only July’s rows for a moment", "A filter", "A filter hides non-matching rows without deleting them."],
-            ["You want the biggest donations at the top", "Sort, largest to smallest", "Sorting reorders whole rows by a column’s values."],
+            ["You want to see only July’s rows for a moment", "A filter", "A filter only hides the other rows. It doesn’t delete them."],
+            ["You want the biggest donations at the top", "Sort, largest to smallest", "When you sort by the amount, every row moves as a whole."],
             [
               "You want total sales for every month in a few clicks",
               "A pivot table",
@@ -2811,15 +2811,15 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
             [
               "Which of five cakes sold the most last month?",
               "Bar chart, sorted by size",
-              "This compares categories, and bars sorted by length make the ranking obvious."
+              "You compare five cakes. If the bars are sorted by length, you see the winner right away."
             ],
-            ["How has the club’s membership changed each month since 2023?", "Line chart", "This is change over time, so put time along the bottom and draw one line."],
-            ["Do people who sleep longer report less stress?", "Scatter chart", "This is a relationship between two measures, with one dot per person."],
-            ["How are the finishing times of 300 runners spread out?", "Histogram", "This is a distribution: each bar counts how many times fall in a range."],
+            ["How has the club’s membership changed each month since 2023?", "Line chart", "You want to see a change over time. Put the time along the bottom and draw one line."],
+            ["Do people who sleep longer report less stress?", "Scatter chart", "You want to see if two things belong together. In a scatter chart, every person is one dot."],
+            ["How are the finishing times of 300 runners spread out?", "Histogram", "You want to see how the times are spread out. Each bar shows how many runners finished in that range."],
             [
               "What share of a small budget goes to each of three costs?",
               "Pie chart or stacked bar",
-              "Parts of one whole, with only a few parts, is where a pie can work."
+              "You want to see the parts of a whole, and there are only three. That’s when a pie chart can work."
             ]
           ]
         },
@@ -2831,10 +2831,10 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           why:"Each bar is drawn from 45 upwards: A is 52 − 45 = 7 units tall, B is 48 − 45 = 3 units tall. 7 ÷ 3 ≈ **2.33**, so A looks more than twice as big. In reality 52 ÷ 48 ≈ 1.08: A is only about 8% bigger.",
           wrongs:[
             {v:1.08, tol:0.02,
-              why:"1.08 is the true ratio (52 ÷ 48). The question asks how it looks: drawn from 45, the bars are 7 and 3 units tall, so A looks 7 ÷ 3 ≈ 2.33 times taller."
+              why:"1.08 is the real ratio (52 ÷ 48). But the axis starts at 45, so the bars are only 7 and 3 units tall: 7 ÷ 3 ≈ 2.33."
             },
-            {v:4, tol:0, why:"4 is the difference between the values (52 − 48), not a ratio. The visible bar heights are 7 and 3: 7 ÷ 3 ≈ 2.33."},
-            {v:1.75, tol:0.02, why:"That divides 7 by 4. Bar B’s visible height is 48 − 45 = 3, so 7 ÷ 3 ≈ 2.33."}
+            {v:4, tol:0, why:"4 is the difference between the values (52 − 48). The question asks how many times taller bar A looks: 7 ÷ 3 ≈ 2.33."},
+            {v:1.75, tol:0.02, why:"You divided 7 by 4. But bar B is 48 − 45 = 3 units tall, so 7 ÷ 3 ≈ 2.33."}
           ],
           hint2:"Bars are drawn from the axis start, not from zero. How tall is each bar above 45?"
         },
@@ -3040,16 +3040,16 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
           q:"Tomás saves his club’s workbook (two sheets, formulas, bold headers, a chart) as a CSV. Which things survive in the CSV, and which are lost?",
           buckets:["Kept in the CSV", "Lost"],
           items:[
-            {t:"The values shown in the current sheet’s cells", b:0, why:"A CSV is exactly that: the values, as text, row by row."},
-            {t:"The formula =SUM(C2:C40)", b:1, why:"Only the formula’s result is saved. Open the CSV and the cell holds a plain number."},
+            {t:"The values shown in the current sheet’s cells", b:0, why:"A CSV file saves the values as text, row by row."},
+            {t:"The formula =SUM(C2:C40)", b:1, why:"The CSV file saves only the result of the formula. When you open it, you find a plain number."},
             {t:"The second sheet", b:1,
-              why:"CSV holds one table. Excel’s help says each CSV format saves only the active sheet; export each sheet separately if you need them."
+              why:"A CSV file holds only one table. Excel saves only the sheet that’s open, so export every sheet separately if you need them all."
             },
-            {t:"Bold headers and colored cells", b:1, why:"A CSV is plain text, so it has no formatting."},
+            {t:"Bold headers and colored cells", b:1, why:"A CSV file is plain text, so it can’t save colors or bold letters."},
             {t:"A name containing a comma, such as “Okafor, Ada”", b:0,
-              why:"It is kept, because the app wraps the value in double quotes so the comma stays inside one cell."
+              why:"The app puts the name in double quotes, so the comma stays inside the cell."
             },
-            {t:"The chart", b:1, why:"Charts are objects in the workbook, not cell values, so they aren’t part of a CSV."}
+            {t:"The chart", b:1, why:"A chart isn’t a value in a cell, so it isn’t saved in a CSV file."}
           ]
         },
         {id:"t1u9-l5-x8", after:1, type:"explain",
@@ -3107,17 +3107,17 @@ ICA.addUnit({id:"t1u9", track:"t1", n:9, title:"Spreadsheets from scratch", icon
         {id:"t1u9-l5-x6", after:3, type:"order",
           q:"Put Amara’s steps for importing a member list CSV, keeping the phone numbers’ leading zeros, in order. They work in any app that can import with column types.",
           items:[
-            {t:"Keep the original CSV untouched and work with a copy", why:"First, protect the source. If anything goes wrong, you can start again."},
+            {t:"Keep the original CSV untouched and work with a copy", why:"First, keep the original safe. If something goes wrong, she can start again."},
             {
               t:"Open a blank sheet and use the app’s import command, not a double-click",
-              why:"Importing, rather than double-clicking, lets her control how each column is read."
+              why:"If she double-clicks the file, the app decides how to read the columns. If she imports it, she can decide."
             },
             {
               t:"Choose the file, and check the separator and the character set (UTF-8)",
-              why:"The app needs to split the columns correctly and read accented letters correctly."
+              why:"The app has to know where a new column starts and how to read letters with accents."
             },
-            {t:"Set the Phone column’s type to Text", why:"Text keeps every character, including leading zeros."},
-            {t:"Finish the import, then check a few phone numbers", why:"Load the data into the sheet, then check that the zeros survived."}
+            {t:"Set the Phone column’s type to Text", why:"If the column is text, the app keeps every digit, and also the zeros at the beginning."},
+            {t:"Finish the import, then check a few phone numbers", why:"At the end, she checks if the zeros at the beginning are still there."}
           ]
         },
         {id:"t1u9-l14-x1", after:4, type:"mcq",

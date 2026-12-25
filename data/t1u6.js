@@ -96,12 +96,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u6-l1-x1", after:0, type:"sort", q:"Sort each case using the two questions: is it false, and is it meant to harm?", buckets:["Misinformation (false, no harm meant)","Disinformation (false, harm meant)","Malinformation (true, used to harm)"], items:[
-      {t:"Kenji shares an old storm warning, believing it’s for today.", b:0, why:"False (it’s out of date), but Kenji is trying to help. That’s misinformation."},
-      {t:"A company invents reviews claiming a rival’s product caught fire.", b:1, why:"Made up on purpose to damage a competitor: false and meant to harm."},
-      {t:"Someone posts a neighbor’s real home address with a call to “visit” them.", b:2, why:"The address is true, but it’s published to frighten. True information used to harm is malinformation."},
-      {t:"Ana forwards a fake “free supermarket voucher” link, hoping to help friends.", b:0, why:"Ana believes it’s real. The scammer who made it spread disinformation, but Ana’s share is misinformation."},
-      {t:"An account edits a real video to make a local official appear to say something they never said, and posts it to stir up anger.", b:1, why:"Edited on purpose to deceive and anger people: disinformation."},
-      {t:"A former partner shares a real private message to humiliate someone.", b:2, why:"The message is real. Using it to hurt someone makes it malinformation."}
+      {t:"Kenji shares an old storm warning, believing it’s for today.", b:0, why:"The warning is out of date, so it’s false. But Kenji only wants to help, so this is misinformation."},
+      {t:"A company invents reviews claiming a rival’s product caught fire.", b:1, why:"The company made up the reviews to hurt its competitor. The information is false and meant to harm, so it’s disinformation."},
+      {t:"Someone posts a neighbor’s real home address with a call to “visit” them.", b:2, why:"The address is true, but the person published it to frighten the neighbor. When true information is used to harm somebody, it’s malinformation."},
+      {t:"Ana forwards a fake “free supermarket voucher” link, hoping to help friends.", b:0, why:"Ana thinks that the voucher is real and wants to help, so this is misinformation. For the scammer who made it, it was disinformation."},
+      {t:"An account edits a real video to make a local official appear to say something they never said, and posts it to stir up anger.", b:1, why:"The person edited the video on purpose to trick people and make them angry, so this is disinformation."},
+      {t:"A former partner shares a real private message to humiliate someone.", b:2, why:"The message is real, but the former partner uses it to hurt somebody. That makes it malinformation."}
     ]},
     {id:"t1u6-l1-x2", after:1, type:"match", q:"Match each example to its type (from Wardle’s seven types).", pairs:[
       ["A humor site’s made-up story about a city replacing buses with camels is shared as real news.","Satire or parody","It was a joke on its original site. It fooled people only after losing that context."],
@@ -112,11 +112,11 @@ ICA.addUnit({
       ["A website invents a scientific study, complete with fake authors, that never happened.","Fabricated content","It is entirely made up, with nothing real underneath."]
     ]},
     {id:"t1u6-l1-x6", after:2, type:"order", q:"Put this satirical post’s journey in order, from joke to misinformation.", items:[
-      {t:"A humor site publishes an obviously made-up story for its readers.", why:"It starts as satire, understood as a joke where it first appeared."},
-      {t:"Someone screenshots it and crops off the site’s name.", why:"The context that showed “joke” is lost."},
-      {t:"The screenshot is posted in a large group without comment.", why:"Now it looks like a news report to people who never saw the original."},
-      {t:"People who believe it share it, worried and angry.", why:"People share a false claim sincerely, so it has become misinformation."},
-      {t:"A fact-checker traces it back to the humor site and publishes the origin.", why:"Tracing it to the original is how the story is finally corrected (Lesson 3 calls this “Trace”)."}
+      {t:"A humor site publishes an obviously made-up story for its readers.", why:"The story starts as a joke, and the readers of the humor site know that."},
+      {t:"Someone screenshots it and crops off the site’s name.", why:"Without the name of the site, nobody can see anymore that it was a joke."},
+      {t:"The screenshot is posted in a large group without comment.", why:"Many people in the group never saw the original, so the story looks like real news to them."},
+      {t:"People who believe it share it, worried and angry.", why:"These people really believe the false story, so it has become misinformation."},
+      {t:"A fact-checker traces it back to the humor site and publishes the origin.", why:"The fact-checker finds the original, and that’s how people learn the truth. (Lesson 3 calls this step “Trace”.)"}
     ]}
    ],
    apply:{intro:"Look at what reaches you with fresh eyes. You don’t need to change anything yet; just notice. Don’t share or comment while you do this.", tasks:[
@@ -203,7 +203,7 @@ ICA.addUnit({
       " ", {t:"Source: my cousin, who is a nurse.", flag:true, why:"A second-hand story isn’t evidence of a cure. There’s no study, no named researcher, nothing to check."},
       "\n", {t:"Posted 2 h ago", flag:false, why:"A time is normal on any post. It tells you nothing about accuracy either way."},
       " · ", {t:"12K shares", flag:false, why:"Popularity isn’t a sign that a post is false (true posts go viral too). But it isn’t evidence of truth either. It measures attention, not accuracy."}
-    ], why:"The useful response is to stop and look for better coverage: has any reliable health source reported this? (Lesson 3.)"},
+    ], why:"Stop first, and then look for better coverage. Has a reliable health source reported this? (You’ll learn how in Lesson 3.)"},
     {id:"t1u6-l1-x7", after:2, type:"mcq", q:"Hana notices she checks claims carefully when they disagree with her views, but rarely when they agree. What is this, and what’s a good habit to fight it?", options:[
       {t:"Confirmation bias; check it as if it said the opposite", ok:true, why:"Confirmation bias lowers our guard for claims we like. The opposite test, and the same checks for both sides, work against it."},
       {t:"A filter bubble; delete her social media accounts", why:"A filter bubble is about what an app shows her. This is about how she treats what she sees, which is confirmation bias. Deleting accounts doesn’t fix that."},
@@ -307,12 +307,12 @@ ICA.addUnit({
       {t:"Trust it, because `.org` sites are always non-profits", why:"Anyone can buy a `.org` address. It isn’t limited to non-profits or reliable organizations."}
     ]},
     {id:"t1u6-l2-x4", after:1, type:"sort", q:"Sort these habits: vertical reading (staying on the site) or lateral reading (checking elsewhere)?", buckets:["Vertical reading","Lateral reading"], items:[
-      {t:"Reading the site’s mission statement", b:0, why:"This is the site describing itself."},
-      {t:"Searching the author’s name in a new tab", b:1, why:"This checks what other sources say about the author."},
-      {t:"Judging the site by its logo and design", b:0, why:"Appearance is on the site itself and easy to make look official."},
-      {t:"Looking up the organization in an encyclopedia", b:1, why:"This is an independent overview, outside the site."},
-      {t:"Counting how many studies the site mentions", b:0, why:"This is still judging from the page itself. A site can choose only the studies that suit it, or describe them wrongly."},
-      {t:"Checking whether news organizations have reported on the group’s funding", b:1, why:"This is independent coverage of who is behind the source."}
+      {t:"Reading the site’s mission statement", b:0, why:"On this page, the site describes itself, so you’re still on the site."},
+      {t:"Searching the author’s name in a new tab", b:1, why:"You leave the site and find out what others say about the author."},
+      {t:"Judging the site by its logo and design", b:0, why:"You’re still on the site when you look at its design. And it’s easy to make a site look official."},
+      {t:"Looking up the organization in an encyclopedia", b:1, why:"An encyclopedia is independent, so you’ve left the site to check it."},
+      {t:"Counting how many studies the site mentions", b:0, why:"You’re still only looking at the page itself. A site can choose only the studies that it likes, or describe them wrongly."},
+      {t:"Checking whether news organizations have reported on the group’s funding", b:1, why:"You leave the site and look for independent reports about who pays for the group."}
     ]},
     {id:"t1u6-l2-x3", after:2, type:"spot", q:"Imagine Lucía searches “Northwind Health Foundation” to find out who’s behind it. Tap the results that are good first taps for that purpose.", ask:"is a good first tap for checking who’s behind it", parts:[
       {t:"Sponsored · northwindhealth.example: Join the movement for natural health!", flag:false, why:"This is an ad paid for by the organization itself. It will tell you only what they want you to hear."},
@@ -320,18 +320,18 @@ ICA.addUnit({
       "\n", {t:"About us | northwindhealth.example", flag:false, why:"This is the organization describing itself. It is useful later, but it’s vertical reading, not an independent view."},
       "\n", {t:"Investigation: Who funds the Northwind Health Foundation? – a national newspaper", flag:true, why:"Independent reporting about the organization is exactly what lateral reading looks for."},
       "\n", {t:"10 SHOCKING facts Northwind doesn’t want you to know – viralbuzz.example", flag:false, why:"This is a clickbait list on an unknown site. It may be as unreliable as the thing you’re checking."}
-    ], why:"Click restraint means scanning all the results first. Then you choose independent, well-known sources about the organization."},
+    ], why:"Click restraint means that you look at all the results before you click. Then you choose independent, well-known sources about the organization."},
     {id:"t1u6-l2-x5", after:3, type:"match", q:"Match each action to the SIFT move it belongs to.", pairs:[
-      ["You notice a strong urge to share a shocking post, and pause.","Stop","Pausing, especially when you feel strong emotion, is the first move."],
-      ["You search who runs the account that posted the claim.","Investigate the source","This move finds out who is behind the content."],
-      ["You search the claim itself and find what health services and news organizations say.","Find better coverage","This move looks past the original source to reliable coverage of the claim."],
-      ["You follow a news article’s quote back to the full speech it came from.","Trace to the original","This move goes back to check the quote’s original context."]
+      ["You notice a strong urge to share a shocking post, and pause.","Stop","The first step is to stop for a moment, especially when a post makes you feel strongly."],
+      ["You search who runs the account that posted the claim.","Investigate the source","In this step, you find out who is behind the post."],
+      ["You search the claim itself and find what health services and news organizations say.","Find better coverage","In this step, you look for reliable reports about the claim itself."],
+      ["You follow a news article’s quote back to the full speech it came from.","Trace to the original","In this step, you go back to the original and check what the person really said."]
     ]},
     {id:"t1u6-l2-x1", after:3, type:"order", q:"Sione sees a post: “A new law bans cash in stores from next month.” Put his checks in SIFT order.", items:[
-      {t:"He notices he feels alarmed, and doesn’t share it yet", why:"Stop: pause first, especially when a post makes you feel something strongly."},
-      {t:"He searches the name of the account that posted it", why:"Investigate the source: who is behind the post?"},
-      {t:"He searches the claim and checks what news sites and the government say", why:"Find better coverage: look past the post to reliable reporting on the claim."},
-      {t:"He finds the actual law or announcement it refers to", why:"Trace to the original: does the original say what the post claims?"}
+      {t:"He notices he feels alarmed, and doesn’t share it yet", why:"The first step is Stop. Pause for a moment, especially when a post makes you feel strongly."},
+      {t:"He searches the name of the account that posted it", why:"The second step is Investigate the source. Find out who is behind the post."},
+      {t:"He searches the claim and checks what news sites and the government say", why:"The third step is Find better coverage. Look for reliable reports about the claim."},
+      {t:"He finds the actual law or announcement it refers to", why:"The last step is Trace to the original. Check if the original says the same thing as the post."}
     ]},
     {id:"t1u6-l2-x8", after:4, type:"explain", q:"Explain why professional fact-checkers leave an unfamiliar website almost at once to judge it. Why don’t they study the site closely?", hint:"What can anyone make look good? What is harder to fake?", model:"Anyone can build a good-looking website and write a glowing About page, so a site’s design and what it says about itself tell you little. In the Stanford study, historians and students who read vertically, staying on the site, were often fooled. The fact-checkers read laterally. They opened new tabs and searched for what other, independent sources said about the organization behind the site. What others say is much harder to fake than a site’s own description. The fact-checkers reached better-supported answers in much less time.", points:["Says a site’s look and About page are easy to fake", "Describes lateral reading: leaving to see what others say about the source", "Says outside views are harder to fake", "Mentions that people who read vertically were often fooled (the Stanford study)"]}
    ],
@@ -443,7 +443,7 @@ ICA.addUnit({
       " · ", {t:"Updated March 15, 2019", flag:true, why:"The update is also old. “Updated” only means the article was changed, not that the story is new."},
       "\n", {t:"Shared by a friend 5 minutes ago", flag:false, why:"The time of the share says when your friend shared it, not when the story happened."},
       " · ", {t:"Banner: “This article is more than a year old”", flag:true, why:"The app is telling him directly that the story is old. Read the label."}
-    ], why:"Old stories shared as new are a common false context. The date of the article matters, not the date of the share."}
+    ], why:"Old stories are often shared as if they were new. Look at the date of the article, not at the date when somebody shared it."}
    ],
    apply:{intro:"Set up the tools you’ll use whenever a claim needs checking.", tasks:[
      {t:"Bookmark two fact-checkers for your region or language", how:["Search for `fact check` plus your country or language.","For each organization you find, read its About page and how it works, then read laterally about it (Lesson 3).","Search for `IFCN signatories` and check whether it is listed as a verified signatory.","Bookmark two you trust."], write:"The two fact-checkers, and why I trust them…"},
@@ -533,7 +533,7 @@ ICA.addUnit({
       " ", {t:"after last night’s storm.", flag:true, why:"This is a claim about cause. The water could come from a burst pipe or a different storm."},
       " ", {t:"Water is up to the car doors.", flag:false, why:"This is what the photo shows, so the photo supports it."},
       " ", {t:"Stay safe, everyone!", flag:false, why:"This is a friendly wish, not a factual claim."}
-    ], why:"The picture proves a scene existed. The caption adds where, when and why, and those are what you need to check."},
+    ], why:"The photo only shows that this scene existed. The caption also tells you where, when and why it happened, and you need to check those claims."},
     {id:"t1u6-l3-x3", after:1, type:"mcq", q:"Tomás searches a photo shared as “today’s wildfire near the coast”. The earliest copy is from six years ago, captioned as a wildfire in another country, on a news agency’s site. What’s the best conclusion?", options:[
       {t:"It’s a real photo shared with a false context", ok:true, why:"The picture is real (a news agency published it), but the time and place in the new caption are wrong. That’s false context."},
       {t:"It’s an AI-generated image", why:"Nothing suggests AI: it appeared on a news agency’s site years ago, before the claimed event."},
@@ -653,12 +653,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u6-l3-x4", after:3, type:"sort", q:"Someone asks: “Is this picture real or AI-generated?” Sort each clue by how much it can tell you.", buckets:["Strong evidence","Weak or no evidence"], items:[
-      {t:"Its Content Credentials show it was created with an AI image generator", b:0, why:"A sealed record that names the AI tool is direct evidence about how it was made."},
-      {t:"The hands and text look normal", b:1, why:"Modern tools often get these right. The absence of glitches proves nothing."},
-      {t:"An online detector says “82% likely human”", b:1, why:"Detectors can make many mistakes, especially on newer tools or pictures saved again."},
-      {t:"The earliest copy is on an artist’s account, captioned “made with an AI image tool”", b:0, why:"Tracing it to the original creator, who says how it was made, is strong evidence."},
-      {t:"The picture has no Content Credentials", b:1, why:"Most pictures have none, and screenshots and many uploads remove them. Absence means unknown."},
-      {t:"Several news organizations published photos of the same scene from different angles", b:0, why:"Coverage from several independent sources is strong evidence that the scene really happened."}
+      {t:"Its Content Credentials show it was created with an AI image generator", b:0, why:"Content Credentials are a protected record. If they name the AI tool, you know how the picture was made."},
+      {t:"The hands and text look normal", b:1, why:"New AI tools often draw hands and text correctly, so this doesn’t tell you anything."},
+      {t:"An online detector says “82% likely human”", b:1, why:"Detectors make many mistakes, especially with newer AI tools or with pictures that were saved again."},
+      {t:"The earliest copy is on an artist’s account, captioned “made with an AI image tool”", b:0, why:"You found the original creator, and the creator says how the picture was made. That’s strong evidence."},
+      {t:"The picture has no Content Credentials", b:1, why:"Most pictures don’t have Content Credentials, and they often disappear when somebody uploads the picture or takes a screenshot. So you simply don’t know."},
+      {t:"Several news organizations published photos of the same scene from different angles", b:0, why:"If several independent sources show the same scene, it probably really happened."}
     ]},
     {id:"t1u6-l3-x6", after:1, type:"mcq", q:"Priya gets a voice message that sounds exactly like her manager, asking her to buy gift cards urgently for a client and keep it quiet. What should she do?", options:[
       {t:"Contact her manager through a channel she already uses", ok:true, why:"She can use their known number, for example, or talk in person, before doing anything. Voices can be cloned from short recordings. Urgency, secrecy and gift cards are classic scam signs."},
@@ -673,10 +673,10 @@ ICA.addUnit({
       {t:"They can’t be removed from a file", why:"This hidden information can be removed altogether; a screenshot often loses it."}
     ]},
     {id:"t1u6-l3-x5", after:3, type:"match", q:"Match each task to the best tool or move.", pairs:[
-      ["Finding the oldest copy TinEye knows of","TinEye, sorted by Oldest","TinEye can sort matches so the oldest copy it found comes first."],
-      ["Checking a video clip’s origin","Screenshot a clear frame and search it","Picture search works on still frames taken from a video."],
-      ["Seeing whether a supported photo records AI edits","Content Credentials, such as Google Photos’ “How this was made”","Credentials, when present, list the origin and edits."],
-      ["Checking a voice message from a relative asking for money","Call them back on a number you already have","Voices can be cloned. A known number is a channel the scammer doesn’t control."]
+      ["Finding the oldest copy TinEye knows of","TinEye, sorted by Oldest","TinEye can show the oldest copy that it knows at the top."],
+      ["Checking a video clip’s origin","Screenshot a clear frame and search it","A video is made of many pictures, so you can search for one of them."],
+      ["Seeing whether a supported photo records AI edits","Content Credentials, such as Google Photos’ “How this was made”","If a photo has Content Credentials, they show where it comes from and how it was edited."],
+      ["Checking a voice message from a relative asking for money","Call them back on a number you already have","AI can copy a voice. If you call a number that you already know, the scammer can’t answer."]
     ]},
     {id:"t1u6-l3-x8", after:4, type:"explain", q:"A friend says she can always spot AI pictures by looking for extra fingers or messy text. Explain why that isn’t reliable, and what works better.", hint:"What happens as the tools improve? What does finding no glitch prove?", model:"Early AI pictures often had obvious mistakes, but the tools keep improving, and those glitches are now much rarer. A glitch can suggest a picture was made or edited, but finding no glitch proves nothing, and real photos have odd details too. Online AI detectors aren’t a fix either: a 2024 NIST review found they can make many mistakes. It works better to treat the picture like any other claim: search with it to find the earliest source and its original caption, look for independent coverage, and trace it to the original.", points:["Says AI tools improve, so glitches are becoming rarer", "Says finding no glitch proves nothing", "Says AI detectors are unreliable", "Suggests finding the source, other coverage or the original instead"]}
    ],
@@ -763,7 +763,7 @@ ICA.addUnit({
       {t:"`sweetener`", why:"This is too general. She will mostly get stores and recipes."}
     ]},
     {id:"t1u6-l4-x2", after:1, type:"match", q:"Match each goal to the search that does it.", pairs:[
-      ["Find pages with this exact quote","`\"the only constant is change\"`","Quotation marks require the exact phrase, which is ideal for checking quotes."],
+      ["Find pages with this exact quote","`\"the only constant is change\"`","With quotation marks, you only find pages with exactly these words. That’s perfect for checking a quote."],
       ["Find jaguar (the animal) pages, not the car","`jaguar habitat -car`","The minus sign leaves out pages that mention the car."],
       ["Find only pages on the World Health Organization’s website","`site:who.int sleep`","`site:` limits results to one website."],
       ["Find reports saved as PDFs","`library usage report filetype:pdf`","`filetype:` limits results to one kind of file."]
@@ -876,12 +876,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u6-l4-x3", after:0, type:"sort", q:"Sort these sources for a question about a new study on sleep and memory.", buckets:["Primary source","Secondary source","Tertiary source"], items:[
-      {t:"The researchers’ published paper with their data", b:0, why:"It is the original evidence itself."},
-      {t:"A newspaper article reporting the study’s findings", b:1, why:"It describes and explains the primary source."},
-      {t:"An encyclopedia entry on sleep", b:2, why:"It summarizes many sources so you can get your bearings."},
-      {t:"A review article comparing 40 sleep studies", b:1, why:"It explains many primary studies, so it is a strong secondary source."},
-      {t:"A recording of the lead researcher’s conference talk", b:0, why:"It is an original record from the researcher at the time."},
-      {t:"An introductory psychology textbook chapter on memory", b:2, why:"Textbooks summarize established knowledge from many sources."}
+      {t:"The researchers’ published paper with their data", b:0, why:"The paper is the original evidence, written by the people who did the study."},
+      {t:"A newspaper article reporting the study’s findings", b:1, why:"The article describes and explains the study, but the journalist didn’t do it."},
+      {t:"An encyclopedia entry on sleep", b:2, why:"An encyclopedia summarizes many sources and gives you a first overview."},
+      {t:"A review article comparing 40 sleep studies", b:1, why:"The review explains and compares 40 primary studies, so it’s a strong secondary source."},
+      {t:"A recording of the lead researcher’s conference talk", b:0, why:"In the recording, the lead researcher talks about the study, so it’s an original record."},
+      {t:"An introductory psychology textbook chapter on memory", b:2, why:"A textbook summarizes what’s already known from many sources."}
     ]},
     {id:"t1u6-l4-x5", after:1, type:"mcq", q:"A video shows a famous heart surgeon confidently explaining how a country’s money will lose its value next year. How should Sione weigh it?", options:[
       {t:"As a view from outside their field; check what economists say", ok:true, why:"Expertise belongs to one field. The surgeon’s medical knowledge doesn’t carry over to predicting the economy, so look for what economists and reliable financial reporting say."},
@@ -902,12 +902,12 @@ ICA.addUnit({
       {t:"Reliable, because it’s new", why:"Newness doesn’t make a finding reliable. Other teams repeating it does."}
     ]},
     {id:"t1u6-l4-x4", after:3, type:"sort", q:"Sort these pieces from a news website.", buckets:["News report","Opinion","Sponsored content"], items:[
-      {t:"“Bridge closed after inspection finds cracks”, with quotes from engineers and the council", b:0, why:"It reports what happened, with named sources."},
-      {t:"“Our city deserves better bridges” in the Comment section", b:1, why:"It argues for a view and is labeled as comment."},
-      {t:"“5 reasons smart homeowners choose Northwind windows”, labeled “Partner content”", b:2, why:"It is paid content from an advertiser, made to look like an article."},
-      {t:"An editorial stating the newspaper’s position on a new law", b:1, why:"Editorials are the publication’s own opinion."},
-      {t:"“In association with a travel company: The hidden beaches you must see”", b:2, why:"“In association with” signals paid or sponsored content."},
-      {t:"“Rainfall in March was the highest since records began, weather service says”", b:0, why:"It reports a fact with its source."}
+      {t:"“Bridge closed after inspection finds cracks”, with quotes from engineers and the council", b:0, why:"The article tells you what happened and says who gave the information."},
+      {t:"“Our city deserves better bridges” in the Comment section", b:1, why:"The writer argues for an opinion, and the text is in the Comment section."},
+      {t:"“5 reasons smart homeowners choose Northwind windows”, labeled “Partner content”", b:2, why:"An advertiser paid for this text. It only looks like an article."},
+      {t:"An editorial stating the newspaper’s position on a new law", b:1, why:"In an editorial, the newspaper gives its own opinion."},
+      {t:"“In association with a travel company: The hidden beaches you must see”", b:2, why:"The words “in association with” tell you that a company paid for this text."},
+      {t:"“Rainfall in March was the highest since records began, weather service says”", b:0, why:"The article reports a fact and says where it comes from."}
     ]},
     {id:"t1u6-l4-x8", after:4, type:"explain", q:"A post says “A new study proves chocolate improves memory!” and links to a news article. Explain why you should go to the study itself, and what you might find there.", hint:"Which is the primary source here? What could a news report or post leave out?", model:"The news article is a secondary source: it describes the study. The study itself is the primary source, and only it lets you check that the claim matches the original. You might find that the study was done in mice rather than people, or was small. You might find that chocolate was only “linked to” better memory rather than causing it, or that the study was a preprint that hadn’t been peer-reviewed yet. Secondary and tertiary sources are good for understanding a topic. But to check the key claim, you trace it to the original.", points:["Identifies the study as the primary source and the article as secondary", "Says the primary source lets you check that the claim matches the original", "Gives an example of something the post might leave out (mice, small study, only linked, not peer-reviewed)", "Says secondary or tertiary sources are for understanding, not for checking the key claim"]}
    ],
@@ -1003,17 +1003,17 @@ ICA.addUnit({
     ]}
    ],
    try:[
-    {id:"t1u6-l5-x1", after:2, type:"number", q:"A country’s unemployment rate goes from 4% to 5%. By how many **percentage points** did it rise?", answer:1, tol:0, unit:"percentage points", why:"Percentage points are the simple difference: 5 − 4 = 1 percentage point.", wrongs:[
+    {id:"t1u6-l5-x1", after:2, type:"number", q:"A country’s unemployment rate goes from 4% to 5%. By how many **percentage points** did it rise?", answer:1, tol:0, unit:"percentage points", why:"For percentage points, you only subtract: 5 − 4 = 1 percentage point.", wrongs:[
       {v:25, tol:0, why:"25 is the **percent change** (1 ÷ 4 × 100). The question asks for percentage points: the simple difference, 1."},
       {v:5, tol:0, why:"5% is the new rate, not the rise. The rise is 5 − 4 = 1 percentage point."},
-      {v:20, tol:0, why:"That divides the change by the new value (1 ÷ 5). Percentage points need no division at all: 5 − 4 = 1."}
+      {v:20, tol:0, why:"You divided the change by the new value (1 ÷ 5). For percentage points, you don’t divide at all: 5 − 4 = 1."}
     ], hint2:"Just subtract the old percentage from the new one."},
     {id:"t1u6-l5-x2", after:2, type:"number", q:"Same change: unemployment goes from 4% to 5%. By what **percent** did the rate increase?", answer:25, tol:0, unit:"%", why:"Percent change = (new − old) ÷ old × 100 = (5 − 4) ÷ 4 × 100 = 25%. In Python: `print((5 - 4) / 4 * 100)` shows `25.0`.", wrongs:[
       {v:1, tol:0, why:"1 is the change in percentage points. Percent change compares it with the starting value: 1 ÷ 4 = 0.25 = 25%."},
-      {v:20, tol:0, why:"That divides by the new value (1 ÷ 5). Percent change divides by the starting value: 1 ÷ 4 = 25%."},
+      {v:20, tol:0, why:"You divided by the new value (1 ÷ 5). For a percent change, divide by the value at the start: 1 ÷ 4 = 25%."},
       {v:125, tol:0, why:"125% would mean the new value is 125% *of* the old one (5 ÷ 4). The increase is 25%."}
     ], hint2:"Divide the change by the starting value, then multiply by 100."},
-    {id:"t1u6-l5-x3", after:3, type:"number", q:"Suppose a headline says a habit “doubles the risk” of a condition. The risk goes from 3 in 10,000 people to 6 in 10,000. How many **extra cases per 10,000 people** is that?", answer:3, tol:0, unit:"extra cases per 10,000", why:"Absolute difference: 6 − 3 = 3 extra cases in every 10,000 people. “Doubles” is the relative change (6 ÷ 3 = 2).", wrongs:[
+    {id:"t1u6-l5-x3", after:3, type:"number", q:"Suppose a headline says a habit “doubles the risk” of a condition. The risk goes from 3 in 10,000 people to 6 in 10,000. How many **extra cases per 10,000 people** is that?", answer:3, tol:0, unit:"extra cases per 10,000", why:"The difference is 6 − 3 = 3 extra cases in every 10,000 people. “Doubles” describes the relative change (6 ÷ 3 = 2).", wrongs:[
       {v:100, tol:0, why:"100% is the relative increase (doubling). The question asks for the absolute number of extra cases: 6 − 3 = 3."},
       {v:2, tol:0, why:"2 is the ratio (“twice the risk”). The number of extra cases is 6 − 3 = 3 per 10,000."},
       {v:6, tol:0, why:"6 is the total with the habit. The *extra* cases are 6 − 3 = 3."}
@@ -1024,7 +1024,7 @@ ICA.addUnit({
       " ", {t:"since January.", flag:true, why:"January is the quietest month, and the post hides that. Choosing the lowest month as the baseline is cherry-picking. A fair comparison would use June last year."},
       " ", {t:"Average daily riders rose from 10,000 to 10,300.", flag:false, why:"This matches the report. Here the numbers themselves are stated correctly."},
       " ", {t:"Source: City transport report, page 4.", flag:false, why:"Naming a source you can check is good practice, and it’s how you could spot the other problems."}
-    ], why:"An honest summary: ridership rose about 3% between January and June; compare with last June for a fair picture."},
+    ], why:"An honest post would say that the number of riders rose by about 3% between January and June. For a fair picture, you’d compare it with last June."},
     {id:"t1u6-l5-x5", after:4, type:"mcq", q:"Suppose a study finds that towns with more cafés have more dentists per person. A headline says: “Coffee shops are creating demand for dentists.” What’s the best response?", options:[
       {t:"It’s a correlation; a third factor such as the town’s wealth or size could drive both", ok:true, why:"Richer, bigger towns tend to have more of many services, cafés and dentists included. The study shows they go together, not that one causes the other."},
       {t:"It must be true, because coffee stains teeth", why:"A believable story isn’t evidence of a cause. The study didn’t test cause."},
@@ -1122,19 +1122,19 @@ ICA.addUnit({
       {t:"Use them only if the chatbot added page numbers", why:"Page numbers can be invented too. Check outside the tool."}
     ]},
     {id:"t1u6-l5-x7", after:1, type:"order", q:"Put these steps for checking an important AI answer in a sensible order.", items:[
-      {t:"Note the specific claims: facts, numbers, quotes and references", why:"First know what needs checking."},
-      {t:"Ask the tool for a source for each of those claims", why:"Once you know the claims, sources for them give you leads to follow."},
-      {t:"Open each source and confirm it exists and says what was claimed", why:"This is the essential step: check outside the tool."},
-      {t:"Read laterally about anything still uncertain and find better coverage", why:"Independent sources settle what the AI’s sources can’t."},
-      {t:"Use only what you’ve confirmed, and cite the real sources", why:"The final answer rests on checked sources, not on the chatbot."}
+      {t:"Note the specific claims: facts, numbers, quotes and references", why:"First, you need to know which claims to check."},
+      {t:"Ask the tool for a source for each of those claims", why:"After you’ve listed the claims, ask for sources. They show you where to look."},
+      {t:"Open each source and confirm it exists and says what was claimed", why:"This is the most important step, because now you check outside the AI tool."},
+      {t:"Read laterally about anything still uncertain and find better coverage", why:"If you still aren’t sure, independent sources can tell you more than the AI’s own sources."},
+      {t:"Use only what you’ve confirmed, and cite the real sources", why:"In the end, your answer is based on sources that you checked, and not on the chatbot."}
     ]},
     {id:"t1u6-l5-x8", after:2, type:"sort", q:"Lucía’s uncle shared a false health claim in the family chat. Sort her possible responses.", buckets:["Likely to help","Likely to backfire"], items:[
-      {t:"Messaging him privately: “I saw this too and looked into it. Here’s what I found.”", b:0, why:"It is private, friendly and about the claim. It lets him change his mind without embarrassment."},
-      {t:"Posting “This is fake news, how could you fall for this?” in the group", b:1, why:"Public shaming tends to make people defensive and dig in."},
-      {t:"Sharing a link to a clear explanation from a reliable health source", b:0, why:"Offering a better source gives him something to check, rather than just a verdict."},
-      {t:"Asking “Where did this come from? I couldn’t find it anywhere else.”", b:0, why:"A real question invites him to check, using SIFT-like thinking."},
-      {t:"Sending ten articles at once with no message", b:1, why:"That is too much and too impersonal, so it’s unlikely to be read."},
-      {t:"Mocking him later in a different chat", b:1, why:"That is unkind, and it doesn’t correct anything."}
+      {t:"Messaging him privately: “I saw this too and looked into it. Here’s what I found.”", b:0, why:"The message is private and friendly, and it’s about the claim. He can change his mind without feeling embarrassed."},
+      {t:"Posting “This is fake news, how could you fall for this?” in the group", b:1, why:"When people feel ashamed in front of others, they often defend themselves and don’t change their mind."},
+      {t:"Sharing a link to a clear explanation from a reliable health source", b:0, why:"A better source gives him something that he can check himself."},
+      {t:"Asking “Where did this come from? I couldn’t find it anywhere else.”", b:0, why:"An honest question invites him to check the claim himself."},
+      {t:"Sending ten articles at once with no message", b:1, why:"Ten articles without a message are too much and not very personal, so he probably won’t read them."},
+      {t:"Mocking him later in a different chat", b:1, why:"Mocking him is unkind, and the false claim stays in the family chat."}
     ]},
     {id:"t1u6-l5-x9", after:2, type:"explain", q:"Explain why an AI chatbot can give a confident answer with a reference that doesn’t exist, and how you should check one.", hint:"What is a large language model trained to do? Does sounding right mean it has been checked?", model:"A chatbot is built on a large language model, which has learned from huge amounts of text to predict which word is likely to come next. Like a very well-read autocomplete, it produces writing that sounds like a correct answer, but that isn’t the same as an answer that has been checked. So it can produce fluent, confident, false content, including references with believable authors and titles. Asking it “Are you sure?” isn’t a check. Instead, search the exact title outside the tool, open the source, and see whether it says what the AI claimed.", points:["Says the model predicts likely next words", "Says sounding right is not the same as being checked", "Names this as hallucination or confabulation, or says references can be invented", "Says to check outside the tool by finding and opening the source"]}
    ],

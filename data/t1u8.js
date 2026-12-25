@@ -110,12 +110,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l1-x1", after:1, type:"sort", q:"Sort each action: does it use a style, or is it done by hand?", buckets:["Uses a style","Done by hand"], items:[
-      {t:"Choosing **Heading 2** for “Fees”", b:0, why:"Heading 2 is a named style. It tells the app this is a second-level heading, so it appears in the outline."},
-      {t:"Selecting a section title and making it 16 pt, bold and green", b:1, why:"This changes only how it looks. The app still treats it as an ordinary paragraph."},
-      {t:"Changing the **Heading 2** style to blue so every Heading 2 updates", b:0, why:"Changing the style itself is the point of styles: one change, applied everywhere the style is used."},
-      {t:"Making one important word bold inside a sentence", b:1, why:"That’s direct formatting. It’s fine for one word of emphasis, but it’s still done by hand."},
-      {t:"Applying the **Title** style to the document’s name", b:0, why:"Title is a built-in style, so the title stays consistent and can be restyled in one step."},
-      {t:"Making every section title bigger, one at a time", b:1, why:"Each change is by hand, so the titles can easily end up different sizes. A heading style does it in one step."}
+      {t:"Choosing **Heading 2** for “Fees”", b:0, why:"Heading 2 is a style. It tells the app that “Fees” is a second-level heading, so it appears in the outline."},
+      {t:"Selecting a section title and making it 16 pt, bold and green", b:1, why:"She only changes how the title looks. For the app, it’s still a normal paragraph."},
+      {t:"Changing the **Heading 2** style to blue so every Heading 2 updates", b:0, why:"When you change a style, every text with this style changes, too. That’s what styles are for."},
+      {t:"Making one important word bold inside a sentence", b:1, why:"You format this one word yourself, without a style. That’s fine for a single word."},
+      {t:"Applying the **Title** style to the document’s name", b:0, why:"Title is one of the app’s own styles, so you can change how the title looks in one step."},
+      {t:"Making every section title bigger, one at a time", b:1, why:"Every title is changed separately, so they can end up in different sizes. With a heading style, you only need one step."}
     ]},
     {id:"t1u8-l1-x7", after:2, type:"mcq", q:"Sione’s report jumps from Heading 1 straight to Heading 3, because Heading 2 “looks too big”. What’s the best fix?", options:[
       {t:"Use Heading 2, and make the Heading 2 style smaller", ok:true, why:"The level follows the outline; the look follows the style. Changing Heading 2 once fixes every Heading 2 and keeps the outline correct."},
@@ -242,11 +242,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l1-x3", after:0, type:"order", q:"Put the steps for making a reliable table of contents in order.", items:[
-      {t:"Apply heading styles (Heading 1, Heading 2…) to every section title", why:"First, because the TOC is built from heading styles. Without them there’s nothing to list."},
-      {t:"Open the outline or navigation pane and check every heading is there at the right level", why:"Second, because the map is a quick test. Missing or misplaced headings are fixed now, before they reach the TOC."},
-      {t:"Insert an automatic table of contents built from those checked headings", why:"Third, the app builds it from the headings you have just checked."},
-      {t:"Keep writing and editing", why:"Fourth, you keep working. Page numbers will drift as you add and remove text, but that’s fine, because the TOC isn’t final yet."},
-      {t:"Update the table of contents just before printing, exporting or sending", why:"Last, because in most apps the TOC only changes when you update it, so you do it at the end."}
+      {t:"Apply heading styles (Heading 1, Heading 2…) to every section title", why:"The table of contents is made from the heading styles. Without them, it would be empty."},
+      {t:"Open the outline or navigation pane and check every heading is there at the right level", why:"The outline shows you quickly if a heading is missing or at the wrong level. Fix that before you make the table of contents."},
+      {t:"Insert an automatic table of contents built from those checked headings", why:"Now the app can make the table of contents from the headings that you’ve checked."},
+      {t:"Keep writing and editing", why:"While you write, the page numbers change. That’s fine, because you’ll update the table at the end."},
+      {t:"Update the table of contents just before printing, exporting or sending", why:"In most apps, the table of contents only changes when you update it, so do this at the very end."}
     ]},
     {id:"t1u8-l1-x6", after:1, type:"mcq", q:"Kenji is writing a numbered list of instructions on his laptop. In step 3 he wants a second line (“Tip: wear gloves.”) without creating a new number. What should he press at the end of the first line?", options:[
       {t:"Shift+Enter, for a line break in the same item", ok:true, why:"A line break starts a new line in the same paragraph, so the list item keeps one number."},
@@ -257,8 +257,8 @@ ICA.addUnit({
     {id:"t1u8-l1-x4", after:2, type:"match", q:"With formatting marks turned on, match each mark to its meaning.", pairs:[
       ["¶","End of a paragraph (Enter)","The pilcrow appears wherever you pressed Enter (Return) and started a new paragraph."],
       ["↵","Line break inside a paragraph (Shift+Enter)","A line break starts a new line but keeps the same paragraph, style and spacing."],
-      ["·","A space","Each dot is one space character, which makes runs of typed spaces easy to spot."],
-      ["→","A tab","Each arrow is one tab. Several in a row often mean someone is lining text up by hand."]
+      ["·","A space","Every dot is one space, so you can quickly see if somebody typed many spaces in a row."],
+      ["→","A tab","Every arrow is one tab. If there are several in a row, somebody probably lined up the text by hand."]
     ]},
     {id:"t1u8-l1-x5", after:3, type:"spot", q:"This is what Tomás sees with formatting marks on. Tap every habit that will break when the text changes.", ask:"will break", mono:true, parts:[
       {t:"Price List¶", flag:false, why:"A title on its own paragraph is fine, especially if it uses the Title style."},
@@ -382,11 +382,11 @@ ICA.addUnit({
       {t:"Tell everyone to print at 90 percent", why:"Shrinking makes everything smaller and still won’t match the page shape. Set the right size instead."},
       {t:"Use landscape orientation so the form fits either size", why:"Orientation doesn’t solve a size mismatch; the page shape still differs."}
     ]},
-    {id:"t1u8-l2-x1", after:1, type:"number", q:"Ana’s document uses A4 paper (210 mm wide) with a left margin of 30 mm and a right margin of 20 mm. How wide, in millimeters, can a picture be before it sticks out into a margin?", answer:160, tol:0, unit:"mm", why:"Text width = paper width − left margin − right margin = 210 − 30 − 20 = 160 mm. A picture wider than that pushes into a margin or gets shrunk.", wrongs:[
-      {v:180, tol:0, why:"That subtracts only one margin (210 − 30). Both the left and right margins come off the width."},
-      {v:190, tol:0, why:"That subtracts only the right margin (210 − 20). Both margins come off the width."},
-      {v:297, tol:0, why:"297 mm is the height of A4, not its width. The question is about width: start from 210 mm."},
-      {v:247, tol:0, why:"That uses the A4 height (297 − 30 − 20). Use the width, 210 mm."}
+    {id:"t1u8-l2-x1", after:1, type:"number", q:"Ana’s document uses A4 paper (210 mm wide) with a left margin of 30 mm and a right margin of 20 mm. How wide, in millimeters, can a picture be before it sticks out into a margin?", answer:160, tol:0, unit:"mm", why:"Subtract both margins from the width of the paper: 210 − 30 − 20 = 160 mm. A wider picture sticks out into the margin, or the app makes it smaller.", wrongs:[
+      {v:180, tol:0, why:"You subtracted only the left margin (210 − 30). Subtract the right margin, too."},
+      {v:190, tol:0, why:"You subtracted only the right margin (210 − 20). Subtract the left margin, too."},
+      {v:297, tol:0, why:"297 mm is the height of A4 paper. The question is about the width, so start with 210 mm."},
+      {v:247, tol:0, why:"You used the height of A4 (297 − 30 − 20). Use the width, 210 mm."}
     ], hint2:"Start with the paper width and take off both side margins."},
     {id:"t1u8-l2-x2", after:2, type:"mcq", q:"Dmitri pressed Enter 14 times to push the heading “Appendix” to the top of a new page. Then he added a paragraph near the start. What happens, and what should he use?", options:[
       {t:"The heading slides down; he should use a page break", ok:true, why:"The heading slides to the middle of the next page, because empty paragraphs move with the text above them. He should delete the empty lines and insert a page break, which always starts a new page."},
@@ -517,26 +517,26 @@ ICA.addUnit({
       {t:"She didn’t type enough spaces", why:"More spaces can’t fix it; the widths still differ between fonts."}
     ]},
     {id:"t1u8-l2-x3", after:2, type:"sort", q:"Which break does each situation need?", buckets:["Page break","Section break"], items:[
-      {t:"Each chapter of a novel should start on a new page", b:0, why:"Only “new page” is needed; all chapters share the same page settings. (Even simpler: set Heading 1 to start on a new page.)"},
-      {t:"One page with a wide table must be landscape in a portrait report", b:1, why:"Orientation is a section setting, so the landscape page needs its own section."},
-      {t:"The appendix should start on a new page", b:0, why:"The settings stay the same and only a new page is needed, so a page break is enough."},
-      {t:"The introduction is numbered i, ii, iii and the main text 1, 2, 3", b:1, why:"Restarting and changing the number style needs a new section."},
-      {t:"Halfway down page 2, the text switches from one column to two", b:1, why:"Columns are a section setting. A continuous section break changes them without starting a new page."},
-      {t:"A cover letter and the form that follows should be on separate pages", b:0, why:"Nothing about the page setup changes, so a page break does it."}
+      {t:"Each chapter of a novel should start on a new page", b:0, why:"All chapters have the same page settings, so a new page is enough. (It’s even easier if you set Heading 1 to start on a new page.)"},
+      {t:"One page with a wide table must be landscape in a portrait report", b:1, why:"Portrait and landscape are section settings, so the landscape page needs its own section."},
+      {t:"The appendix should start on a new page", b:0, why:"The page settings stay the same, so a page break is enough."},
+      {t:"The introduction is numbered i, ii, iii and the main text 1, 2, 3", b:1, why:"If the page numbers start again in a different style, you need a new section."},
+      {t:"Halfway down page 2, the text switches from one column to two", b:1, why:"The number of columns is a section setting. With a continuous section break, the new section starts on the same page."},
+      {t:"A cover letter and the form that follows should be on separate pages", b:0, why:"Both pages have the same settings, so a page break is enough."}
     ]},
     {id:"t1u8-l2-x6", after:2, type:"order", q:"Put the steps for making one landscape page in a portrait document (Google Docs or desktop Word) in order.", items:[
-      {t:"Click just before the wide table", why:"The new section must start where the landscape page begins."},
-      {t:"Insert a next-page section break", why:"This starts a new section (and page) for the table."},
-      {t:"Click just after the table and insert another next-page section break", why:"This ends the landscape section, so the pages after it can go back to portrait."},
-      {t:"Click inside the table’s section and set its orientation to landscape (applying it to this section only)", why:"Orientation is a section setting, so only the middle section turns sideways."},
-      {t:"Check the pages before and after are still portrait, and check headers and page numbers", why:"Check your work. In Word, linked headers and footers may need attention in the new sections."}
+      {t:"Click just before the wide table", why:"The new section has to start where the landscape page starts."},
+      {t:"Insert a next-page section break", why:"With this break, the table gets its own section on a new page."},
+      {t:"Click just after the table and insert another next-page section break", why:"The second break ends the landscape section, so the next pages can be portrait again."},
+      {t:"Click inside the table’s section and set its orientation to landscape (applying it to this section only)", why:"Portrait and landscape are section settings, so only the section with the table turns."},
+      {t:"Check the pages before and after are still portrait, and check headers and page numbers", why:"At the end, check the result. In Word, the headers and footers of the new sections may still be linked to the old ones."}
     ]},
     {id:"t1u8-l2-x4", after:3, type:"match", q:"Match each layout need to the right tool.", pairs:[
-      ["Prices lined up at the right edge with dots leading to them","A right tab stop with dot leaders","One tab per line jumps to the fixed stop, so every price lines up whatever the font."],
-      ["“Page 3 of 8” at the bottom of every page","A page-number field in the footer","The field fills in the right number on each page and updates as pages change."],
-      ["A newsletter where text flows from one column into the next","Columns","Columns let text flow down one column and continue in the next, unlike a table."],
-      ["Opening hours and prices for 12 items, in rows and columns","A table","Information in rows and columns belongs in a table, with a header row."],
-      ["The first line of each paragraph pushed in a little","A paragraph first-line indent","An indent is part of the paragraph format, so it stays right in any font, unlike typed spaces."]
+      ["Prices lined up at the right edge with dots leading to them","A right tab stop with dot leaders","You press Tab once in each line, and the price jumps to the same place every time. This works with any font."],
+      ["“Page 3 of 8” at the bottom of every page","A page-number field in the footer","The field shows the right number on every page and changes by itself when you add pages."],
+      ["A newsletter where text flows from one column into the next","Columns","In columns, the text continues at the top of the next column. In a table, it doesn’t."],
+      ["Opening hours and prices for 12 items, in rows and columns","A table","The information has rows and columns, so it belongs in a table with a header row."],
+      ["The first line of each paragraph pushed in a little","A paragraph first-line indent","The indent is a setting of the paragraph, so it stays the same in every font. Typed spaces don’t."]
     ]}
    ],
    apply:{intro:"Use your practice document or a real one. Section breaks and tab stops need a computer. **Phone only?** Read the steps now and do them next time you’re at a computer, such as a library computer.", tasks:[
@@ -637,23 +637,23 @@ ICA.addUnit({
       {t:"Typed numbers are invisible to printers", why:"Typed numbers print fine. The problem is keeping them right when the list changes."}
     ]},
     {id:"t1u8-l3-x9", after:0, type:"match", q:"Match each need to the list tool that fits.", pairs:[
-      ["Steps that people will refer to as “step 4”","A numbered list","Numbers show order and let people refer to one step."],
-      ["Things to bring to a picnic, in any order","A bulleted list","No order matters, so bullets fit."],
-      ["A detail that belongs under one item","A sub-item (increase the indent)","A sub-item is pushed in under its item and gets its own marker."],
-      ["You typed “1. ” and didn’t want a list","Undo right after it turns into a list","Undoing straight away turns the automatic list back into plain text."]
+      ["Steps that people will refer to as “step 4”","A numbered list","Numbers show the order, and people can talk about one step by its number."],
+      ["Things to bring to a picnic, in any order","A bulleted list","The order doesn’t matter, so you don’t need numbers."],
+      ["A detail that belongs under one item","A sub-item (increase the indent)","A sub-item is indented under the item that it belongs to, and it has its own bullet or number."],
+      ["You typed “1. ” and didn’t want a list","Undo right after it turns into a list","If you undo it right away, the list turns back into normal text."]
     ]},
     {id:"t1u8-l3-x10", after:1, type:"number", q:"Fatima’s table lists 12 volunteers. It has a header row and four columns: name, phone, day and time. How many cells does the table have?", answer:52, tol:0, unit:"cells", why:"There are 12 data rows plus 1 header row, so 13 rows. 13 rows × 4 columns = 52 cells.", wrongs:[
-      {v:48, tol:0, why:"That’s 12 × 4: the data rows only. Add the header row: 13 × 4 = 52."},
-      {v:16, tol:0, why:"That adds 12 and 4. A table has rows × columns cells: 13 × 4 = 52."},
-      {v:17, tol:0, why:"That adds 13 and 4. Multiply rows by columns instead: 13 × 4 = 52."}
+      {v:48, tol:0, why:"You calculated 12 × 4, but the table also has a header row: 13 × 4 = 52."},
+      {v:16, tol:0, why:"You added 12 and 4. Multiply the rows by the columns: 13 × 4 = 52."},
+      {v:17, tol:0, why:"You added 13 and 4. Multiply the rows by the columns: 13 × 4 = 52."}
     ], hint2:"Count the rows first, including the header row, then multiply by the columns."},
     {id:"t1u8-l3-x1", after:2, type:"sort", q:"Should each of these be a table?", buckets:["Yes, a table (data)","No, use something else"], items:[
-      {t:"Twelve volunteers with their phone number, shift day and shift time", b:0, why:"Each row is a volunteer and each column a detail: classic data. Give it a header row."},
-      {t:"A photo on the left and a paragraph about it on the right", b:1, why:"That’s layout. Use image wrapping (or columns) instead, so the reading order stays right."},
-      {t:"A price list of 30 items with size and price", b:0, why:"Items sharing the same details (name, size, price) are data. Use a table, or tab stops for a simple two-column list."},
-      {t:"A two-column résumé with skills down the left side", b:1, why:"That’s visual layout. Screen readers and job-application systems can read table-based résumés out of order. Use headings and lists, or real columns."},
-      {t:"A newsletter with text flowing between two columns", b:1, why:"Text that flows from one column to the next needs columns. Table cells don’t flow into each other."},
-      {t:"Monthly rainfall for each of four garden plots", b:0, why:"Rows (plots) and columns (months) of numbers are data, so use a table with a header row."}
+      {t:"Twelve volunteers with their phone number, shift day and shift time", b:0, why:"Every row is one volunteer, and every column is one detail. That’s what tables are made for. Give the table a header row."},
+      {t:"A photo on the left and a paragraph about it on the right", b:1, why:"The table would only put things next to each other. Use text wrapping or columns, so a screen reader can read everything in the right order."},
+      {t:"A price list of 30 items with size and price", b:0, why:"Every item has the same details (name, size, price), so a table fits. For a simple list with two columns, you can also use tab stops."},
+      {t:"A two-column résumé with skills down the left side", b:1, why:"The table would only be there for the look. Screen readers and programs that sort job applications may read it in the wrong order. Use headings and lists, or real columns."},
+      {t:"A newsletter with text flowing between two columns", b:1, why:"Use columns, because the text has to continue in the next column. It can’t flow from one table cell to the next."},
+      {t:"Monthly rainfall for each of four garden plots", b:0, why:"The plots are the rows and the months are the columns, so a table with a header row fits."}
     ]}
    ],
    apply:{intro:"Add a real list and a data table to your practice document or a real document, and make both work for everyone.", tasks:[
@@ -766,10 +766,10 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l3-x3", after:0, type:"match", q:"Match each wrapping choice with what it does.", pairs:[
-      ["In line with text","The picture is in a line of text and moves with it like a big letter","In-line pictures have no separate anchor; they’re part of the text flow."],
-      ["Square (Wrap text)","Text flows around the sides of the picture","Wrapping fits text beside the picture, which is good for small side pictures."],
-      ["Top and bottom (Break text)","Text stops above the picture and continues below it","The picture gets its own band across the page, which suits figures with captions."],
-      ["Behind text","The picture is under the text, like a watermark","The text is printed over it, so the text can be harder to read. Use it with care."]
+      ["In line with text","The picture is in a line of text and moves with it like a big letter","An in-line picture is part of the text, like a letter, so it moves when the text moves."],
+      ["Square (Wrap text)","Text flows around the sides of the picture","The text goes around the picture. This is good for small pictures at the side."],
+      ["Top and bottom (Break text)","Text stops above the picture and continues below it","No text stands next to the picture. This is good for pictures with a caption."],
+      ["Behind text","The picture is under the text, like a watermark","The text is printed on top of the picture, so it can be hard to read."]
     ]},
     {id:"t1u8-l3-x7", after:0, type:"mcq", q:"In Word, Lucía’s photo keeps jumping to the next page when she edits the paragraph above it. What’s the most likely explanation?", options:[
       {t:"It’s wrapped and anchored to a paragraph that moves", ok:true, why:"The photo is anchored to a paragraph that moves to the next page. A wrapped picture follows its anchor’s paragraph. Moving the anchor, or setting the photo to In Line with Text, fixes it."},
@@ -790,11 +790,11 @@ ICA.addUnit({
       {t:"A sunny day with blue sky, green grass, three people in hats, two in gloves, a wheelbarrow, some wood, a spade, a fence and a shed in the background.", why:"A list of every detail is long and hides the point. Say what it shows and why it’s there."}
     ]},
     {id:"t1u8-l3-x5", after:2, type:"sort", q:"Informative (needs alt text) or decorative (skip it)?", buckets:["Informative","Decorative"], items:[
-      {t:"A chart showing this year’s membership numbers", b:0, why:"It carries information. Give the main message in the alt text and the numbers in the text or a table."},
-      {t:"A thin swirl line between two sections", b:1, why:"It’s purely visual. Mark it as decorative (or leave the description empty) so screen readers skip it."},
-      {t:"A photo of the venue entrance in an event invitation", b:0, why:"It helps people find the place, so describe what matters (for example, the blue door beside the café)."},
-      {t:"A background watercolor wash behind the title", b:1, why:"It is decoration only. Make sure the title text itself is easy to read on it."},
-      {t:"A screenshot of the settings screen in a how-to guide", b:0, why:"It shows the reader what to look for. Describe the key part (which option, where) in the alt text or the steps."}
+      {t:"A chart showing this year’s membership numbers", b:0, why:"The chart tells readers something. Write its main message in the alt text, and put the numbers in the text or in a table."},
+      {t:"A thin swirl line between two sections", b:1, why:"The line is only there to look nice. Mark it as decorative, or leave the description empty, so screen readers skip it."},
+      {t:"A photo of the venue entrance in an event invitation", b:0, why:"The photo helps people find the place. Describe what’s important, such as the blue door next to the café."},
+      {t:"A background watercolor wash behind the title", b:1, why:"The background is only there to look nice. But make sure that people can still read the title."},
+      {t:"A screenshot of the settings screen in a how-to guide", b:0, why:"The screenshot shows readers what to look for. Say in the alt text or in the steps which option it is and where they can find it."}
     ]},
     {id:"t1u8-l3-x8", after:2, type:"explain", q:"In a report, the alt text for a bar chart says only “Image of a chart”. Explain why that isn’t enough, and what good alt text would do instead.", hint:"Who reads alt text, and what do they need to get from the chart?", model:"Alt text is what a screen reader reads out for people who can’t see the picture, so it has to do the picture’s job. “Image of a chart” tells them nothing. Also, “image of” is wasted words, because the screen reader already says that it is an image. Good alt text says what the chart means in this document, in a sentence or two. For example: “Water use peaked in July at about twice the January level.” For a detailed chart, the full numbers can go in a table or the text nearby.", points:["Says screen readers read alt text aloud for people who can’t see the picture", "Says it should give the picture’s meaning or message, not just name it", "Says not to start with “Image of”", "Suggests putting the full data in a table or the text"]}
    ],
@@ -906,12 +906,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l4-x1", after:0, type:"sort", q:"Comment, or tracked change (suggestion)?", buckets:["Comment","Tracked change or suggestion"], items:[
-      {t:"The date says 2025 but should clearly be 2026", b:1, why:"You know the exact fix and it’s small. A tracked change lets the author accept it with one tap."},
-      {t:"You’re not sure whether the budget figure includes tax", b:0, why:"That’s a question only the author can answer, so it’s a comment."},
-      {t:"“recieve” is misspelled", b:1, why:"This is a clear, specific correction, so make it as a tracked change or suggestion."},
-      {t:"You think the whole section on fees might be better near the start", b:0, why:"A big idea about structure is something to discuss first. Comment, and let the author decide."},
-      {t:"A missing word: “the plot be renewed” should be “the plot will be renewed”", b:1, why:"This is a specific small edit, so suggest it."},
-      {t:"The tone of a paragraph seems too harsh for volunteers", b:0, why:"This is a judgment call worth discussing. A comment explains your concern without forcing your wording."}
+      {t:"The date says 2025 but should clearly be 2026", b:1, why:"You know exactly what’s wrong. If you suggest the change, the author can accept it with one tap."},
+      {t:"You’re not sure whether the budget figure includes tax", b:0, why:"Only the author can answer this question, so write a comment."},
+      {t:"“recieve” is misspelled", b:1, why:"The correct spelling is clear, so change it with tracking or as a suggestion."},
+      {t:"You think the whole section on fees might be better near the start", b:0, why:"Talk about a big change first. Write a comment and let the author decide."},
+      {t:"A missing word: “the plot be renewed” should be “the plot will be renewed”", b:1, why:"One small word is missing, so suggest it."},
+      {t:"The tone of a paragraph seems too harsh for volunteers", b:0, why:"The author may see this differently. In a comment, you can explain what bothers you without changing the text."}
     ]},
     {id:"t1u8-l4-x2", after:1, type:"mcq", q:"Tomás finishes reviewing, switches Word to **No Markup** so the document looks clean, and emails it to a client. What’s the risk?", options:[
       {t:"The changes and comments are still in the file", ok:true, why:"The client can display them again. No Markup only changes the view. Deleted text and comments travel with the file. He should accept or reject every change, remove comments, and ideally send a PDF of the clean version."},
@@ -926,11 +926,11 @@ ICA.addUnit({
       {t:"Accept their own suggestion", why:"Accepting suggestions needs edit access, so Mei (an editor) decides."}
     ]},
     {id:"t1u8-l4-x3", after:2, type:"order", q:"Put a review round in a sensible order.", items:[
-      {t:"The author shares the draft, giving reviewers comment (or suggest) access", why:"Reviewers need access, and commenter access lets them comment and suggest without changing the text directly."},
-      {t:"Reviewers add comments and tracked changes or suggestions", why:"With tracking on, every edit is recorded as a proposal."},
-      {t:"The author goes through each change, accepting or rejecting it", why:"Deciding one by one avoids accepting a change that alters meaning or numbers."},
-      {t:"With the edits decided, the author replies to and resolves the remaining comments", why:"Closing the loop shows reviewers their points were considered."},
-      {t:"The author checks with all markup showing that nothing is left, then shares the final", why:"A last check catches any remaining changes or comments before the final goes out."}
+      {t:"The author shares the draft, giving reviewers comment (or suggest) access", why:"The reviewers need access first. With comment access, they can comment and suggest changes, but they can’t change the text itself."},
+      {t:"Reviewers add comments and tracked changes or suggestions", why:"Every change is saved as a suggestion, so the author can see it."},
+      {t:"The author goes through each change, accepting or rejecting it", why:"If the author looks at every change separately, no change to a number or to the meaning slips through."},
+      {t:"With the edits decided, the author replies to and resolves the remaining comments", why:"With an answer, the reviewers see that the author has thought about their comments."},
+      {t:"The author checks with all markup showing that nothing is left, then shares the final", why:"A last look shows if there are still changes or comments in the text."}
     ]},
     {id:"t1u8-l4-x8", after:3, type:"explain", q:"Explain when a reviewer should leave a comment and when they should make a tracked change (a suggestion), and why both leave the author in control.", hint:"One talks about the document; the other changes it.", model:"A comment is a note in the margin that doesn’t change the text. It suits questions, concerns and bigger ideas the author should decide on, such as “Is this the 2025 figure?” A tracked change, or a suggestion in Google Docs, is a real edit, recorded with who made it and when and shown in color. It suits specific wording fixes, such as a typo or a clearer sentence. Either way, nothing is final until the author reads it: they reply to comments and accept or reject each change.", points:["Says a comment is a note that doesn’t change the text", "Says a tracked change is a real edit recorded with who made it", "Matches each to a suitable use (question versus wording fix)", "Says the author accepts or rejects changes and replies to comments"]}
    ],
@@ -1058,10 +1058,10 @@ ICA.addUnit({
       {t:"The file will be deleted if two people open it", why:"Nothing is deleted. The second person just gets a read-only copy or a warning."}
     ]},
     {id:"t1u8-l4-x4", after:3, type:"match", q:"Match each situation with the tool that fits best.", pairs:[
-      ["You want to go back to the document as it was last Tuesday","Version history","History keeps snapshots of the whole document over time, so you can view or restore an older one."],
-      ["A reviewer edited a copy without tracking, and you need to see what changed","Compare documents","Compare marks the differences between two files as tracked changes."],
-      ["You want your proofreader’s edits to wait for your approval","Track changes or suggesting mode","Each edit is recorded as a proposal you accept or reject."],
-      ["You want to ask the treasurer whether a figure is final","A comment","A question goes in a comment; it doesn’t change the text."]
+      ["You want to go back to the document as it was last Tuesday","Version history","The version history keeps older versions of the document, so you can look at one or bring it back."],
+      ["A reviewer edited a copy without tracking, and you need to see what changed","Compare documents","The app compares both files and marks every difference."],
+      ["You want your proofreader’s edits to wait for your approval","Track changes or suggesting mode","Every change waits until you accept or reject it."],
+      ["You want to ask the treasurer whether a figure is final","A comment","Ask the question in a comment. The text doesn’t change."]
     ]},
     {id:"t1u8-l4-x7", after:3, type:"mcq", q:"Hana uses Word for the web with a free account. She has two versions of a file (no tracked changes) and wants to see the differences. What can she do?", options:[
       {t:"Use a Compare tool in desktop Word, Google Docs or LibreOffice", ok:true, why:"Word for the web can’t compare documents. In Google Docs, convert both files and use Tools → Compare documents; in LibreOffice, use Compare Document. Both are free."},
@@ -1316,11 +1316,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u8-l5-x4", after:0, type:"sort", q:"Which format should each go out as?", buckets:["Editable (.docx or .odt, or a shared link)","PDF","PDF/A"], items:[
-      {t:"A draft policy that three committee members will edit", b:0, why:"People need to change it, so send an editable format (or better, share one file)."},
-      {t:"The final event program for people to read and print", b:1, why:"Readers shouldn’t change it, and it must look the same everywhere."},
-      {t:"Signed minutes that the association must keep for many years", b:2, why:"Long-term records are what PDF/A is for: everything needed to display them is inside the file."},
-      {t:"A résumé that a recruiter asked for “in Word format”", b:0, why:"They asked for an editable format; .docx is what they mean."},
-      {t:"A final price list that customers will download and print", b:1, why:"It is a fixed, final document to print, so PDF fits. (For reading on phones only, a web page reflows better.)"}
+      {t:"A draft policy that three committee members will edit", b:0, why:"The committee members have to change the text, so send a file that they can edit. It’s even better if they all work in one shared file."},
+      {t:"The final event program for people to read and print", b:1, why:"Readers only read or print the program, and it should look the same everywhere."},
+      {t:"Signed minutes that the association must keep for many years", b:2, why:"PDF/A is made for storing documents for many years. Everything that’s needed to show them is inside the file."},
+      {t:"A résumé that a recruiter asked for “in Word format”", b:0, why:"The recruiter wants a file that can be edited. “Word format” means .docx."},
+      {t:"A final price list that customers will download and print", b:1, why:"The price list is finished, and people will print it. (If they only read it on their phones, a web page is easier to read.)"}
     ]},
     {id:"t1u8-l10-x1", after:2, type:"mcq", q:"Kofi’s club sends a one-page notice that members will only read on their phones, never print. Which choice is easiest for them to read?", options:[
       {t:"The text in the email itself, or a shared document set to Viewer", ok:true, why:"Both reflow: the lines rewrap to fit a small screen. A PDF of an A4 or Letter page needs zooming and sideways scrolling on a phone."},
@@ -1335,10 +1335,10 @@ ICA.addUnit({
       {t:"She needs the PDF/A version to search it", why:"PDF/A is about long-term storage. It doesn’t turn pictures into text."}
     ]},
     {id:"t1u8-l5-x6", after:3, type:"match", q:"Match each format to its description.", pairs:[
-      [".docx","Word’s editable format, widely accepted","The format most organizations expect for editable documents."],
-      [".odt","OpenDocument Text, the open standard LibreOffice uses by default","An open international standard, readable by many apps."],
-      [".pages","Apple Pages’ own format, which other apps may not open","Export to .docx or PDF before sending to people who don’t use Pages."],
-      ["PDF/A","A PDF for long-term storage, with fonts inside the file","Designed so files still display correctly years from now."]
+      [".docx","Word’s editable format, widely accepted","Most organizations expect a .docx file if they want to edit a document."],
+      [".odt","OpenDocument Text, the open standard LibreOffice uses by default",".odt is an open international standard, and many apps can open it."],
+      [".pages","Apple Pages’ own format, which other apps may not open","If somebody doesn’t use Pages, send them a .docx or a PDF."],
+      ["PDF/A","A PDF for long-term storage, with fonts inside the file","A PDF/A file should still look right many years from now."]
     ]}
    ],
    apply:{intro:"Make a good PDF of your practice document or a real one, and check it.", tasks:[
@@ -1449,23 +1449,23 @@ ICA.addUnit({
       {t:"Count the lines and multiply by ten", why:"Line lengths vary. The app can count exactly."},
       {t:"Export a PDF and look at its file size", why:"File size measures storage, not words."}
     ]},
-    {id:"t1u8-l5-x3", after:2, type:"number", q:"Kenji’s report contains 15 photos of about 3.2 MB each, straight from his phone. Roughly how many megabytes do the photos add to the file?", answer:48, tol:1, unit:"MB", why:"15 × 3.2 MB = 48 MB. That’s why compressing pictures matters: at around 0.3 MB each, the same photos would add only about 4.5 MB.", wrongs:[
-      {v:18.2, tol:0.5, why:"That adds 15 and 3.2 instead of multiplying. Each of the 15 photos adds 3.2 MB."},
-      {v:4.8, tol:0.3, why:"That’s ten times too small: 15 × 3.2 is 48, not 4.8."},
-      {v:480, tol:5, why:"That’s ten times too big: 15 × 3.2 is 48."}
+    {id:"t1u8-l5-x3", after:2, type:"number", q:"Kenji’s report contains 15 photos of about 3.2 MB each, straight from his phone. Roughly how many megabytes do the photos add to the file?", answer:48, tol:1, unit:"MB", why:"15 × 3.2 MB = 48 MB. If you compress the photos to about 0.3 MB each, they add only about 4.5 MB.", wrongs:[
+      {v:18.2, tol:0.5, why:"You added 15 and 3.2. Multiply them, because each of the 15 photos has 3.2 MB."},
+      {v:4.8, tol:0.3, why:"Your answer is ten times too small: 15 × 3.2 is 48, not 4.8."},
+      {v:480, tol:5, why:"Your answer is ten times too big: 15 × 3.2 is 48."}
     ], hint2:"Multiply the number of photos by the size of each one."},
     {id:"t1u8-l11-x2", after:3, type:"order", q:"Put the steps of a mail merge for club membership letters in order.", items:[
-      {t:"Make a spreadsheet with a header row and one row per member", why:"The data source comes first: each row becomes one letter, and the header row names the fields."},
-      {t:"Write the letter as the main document", why:"The main document is the text that every member gets."},
-      {t:"Insert merge fields such as «First name» where each detail goes", why:"The fields mark where each row’s values will appear."},
-      {t:"Preview a few letters, including one with a missing value", why:"Checking a few catches empty fields or odd spacing before you make them all."},
-      {t:"Finish the merge, then print or send", why:"Only now does the app make one letter per row."}
+      {t:"Make a spreadsheet with a header row and one row per member", why:"You need the list first. Every row becomes one letter, and the header row gives the fields their names."},
+      {t:"Write the letter as the main document", why:"The main document has the text that every member gets."},
+      {t:"Insert merge fields such as «First name» where each detail goes", why:"At every field, the app puts in the details from the list."},
+      {t:"Preview a few letters, including one with a missing value", why:"Look at a few letters first. You’ll see if a detail is missing or if there’s a strange gap."},
+      {t:"Finish the merge, then print or send", why:"In this last step, the app makes one letter for every row."}
     ]},
     {id:"t1u8-l11-x3", after:3, type:"sort", q:"Template or mail merge?", buckets:["Template","Mail merge"], items:[
-      {t:"Monthly meeting minutes that should always look the same", b:0, why:"It is one new document each month, written by a person, so a template gives the same styles and layout every time."},
-      {t:"Name badges for 120 people at a conference", b:1, why:"It is the same layout filled with a different name from a list, so use mail merge."},
-      {t:"A standard letterhead for any letter the club writes", b:0, why:"It needs a clean starting copy with the logo and styles, so use a template."},
-      {t:"Renewal letters to 80 plot holders, each with their own plot and date", b:1, why:"It is one letter plus a list with one row per person, so use mail merge."}
+      {t:"Monthly meeting minutes that should always look the same", b:0, why:"Somebody writes new minutes every month. With a template, they always have the same styles and layout."},
+      {t:"Name badges for 120 people at a conference", b:1, why:"All the badges look the same, and only the name changes. The names come from a list, so use mail merge."},
+      {t:"A standard letterhead for any letter the club writes", b:0, why:"Every letter starts with the same logo and styles, so use a template."},
+      {t:"Renewal letters to 80 plot holders, each with their own plot and date", b:1, why:"Everybody gets the same letter with their own details from a list, so use mail merge."}
     ]}
    ],
    apply:{intro:"Set up two time-savers you’ll use again.", tasks:[

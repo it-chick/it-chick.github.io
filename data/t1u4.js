@@ -124,12 +124,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l1-x1", after:1, type:"sort", q:"Sort each item: is it part of the internet itself (the delivery system), or a service that runs over it?", buckets:["The internet itself","A service that uses the internet"], items:[
-      {t:"An undersea fiber-optic cable", b:0, why:"Cables are the physical links that carry packets. They’re part of the delivery system."},
-      {t:"The routers in an ISP’s network", b:0, why:"Routers pass packets between networks. They’re the internet’s junctions."},
+      {t:"An undersea fiber-optic cable", b:0, why:"Packets travel through the cables, so the cables are part of the delivery system."},
+      {t:"The routers in an ISP’s network", b:0, why:"Routers pass packets from one network to the next."},
       {t:"A cell tower", b:0, why:"A cell tower is the first link for mobile data, connecting your phone to the provider’s network."},
-      {t:"The World Wide Web", b:1, why:"The web is one service (pages in a browser) that travels over the internet."},
-      {t:"Email", b:1, why:"Email is a separate service using its own protocols over the same internet."},
-      {t:"A video-call app", b:1, why:"Video calls are a service; their packets travel on the internet like everything else."}
+      {t:"The World Wide Web", b:1, why:"The web is one of many services. Its pages travel over the internet to your browser."},
+      {t:"Email", b:1, why:"Email is a different service from the web, but both use the same internet."},
+      {t:"A video-call app", b:1, why:"A video call is a service. Its packets travel over the internet like all the others."}
     ]},
     {id:"t1u4-l1-x9", after:2, type:"sort", q:"A packet has a header and a payload. Where is each thing kept?", buckets:["Header (the envelope)","Payload (the contents)"], items:[
       {t:"The receiver’s IP address", b:0, why:"Addresses are written in the header, like the address on an envelope."},
@@ -139,13 +139,13 @@ ICA.addUnit({
       {t:"A few words of a chat message", b:1, why:"The words you send are data, so they travel in the payload."}
     ]},
     {id:"t1u4-l1-x4", after:5, type:"number", q:"Lucía sends a **4.5 MB** photo. Each packet carries **1,500 bytes** of it. How many packets are needed? (1 MB = 1,000,000 bytes.)", answer:3000, tol:0, unit:"packets", why:"4.5 MB = 4,500,000 bytes. 4,500,000 ÷ 1,500 = 3,000 packets. In the Python Lab: `print(4500000 / 1500)` shows `3000.0`.", wrongs:[
-      {v:0.003, tol:0.0005, why:"That divides 4.5 by 1,500 without turning megabytes into bytes first. Change to bytes, then divide."},
-      {v:24000, tol:0, why:"That turns bytes into bits (× 8). The packet size is in bytes, so keep everything in bytes."},
-      {v:3, tol:0, why:"That uses 4,500 bytes instead of 4,500,000. 1 MB is one million bytes: count the zeros."},
-      {v:6750000000, tol:1000, why:"That multiplies instead of dividing. You want how many 1,500-byte pieces fit into 4,500,000 bytes."}
+      {v:0.003, tol:0.0005, why:"You divided 4.5 by 1,500, but you didn’t turn megabytes into bytes first."},
+      {v:24000, tol:0, why:"You turned bytes into bits (× 8). The packet size is in bytes, so don’t change the bytes."},
+      {v:3, tol:0, why:"You used 4,500 bytes, but 4.5 MB is 4,500,000 bytes. One megabyte is a million bytes."},
+      {v:6750000000, tol:1000, why:"You multiplied, but you need to divide. The question is how many 1,500-byte pieces fit into 4,500,000 bytes."}
     ], hint2:"Write 4.5 MB as 4500000 bytes, then divide by 1500."},
     {id:"t1u4-l1-x6", after:5, type:"sort", q:"How good is the envelope picture? Sort each statement.", buckets:["Accurate about packets","Misleading about packets"], items:[
-      {t:"Each piece carries a destination address and a return address.", b:0, why:"Every packet header holds the sender’s and receiver’s IP addresses."},
+      {t:"Each piece carries a destination address and a return address.", b:0, why:"The header of every packet has the IP addresses of the sender and the receiver."},
       {t:"Pieces can travel by different routes and arrive out of order.", b:0, why:"Packets can take different paths. The receiver puts them back in order by number."},
       {t:"A lost piece can be requested again from the sender.", b:0, why:"For files and web pages, missing packets are sent again automatically."},
       {t:"Your message travels as one complete item from start to finish.", b:1, why:"Data is split into many packets; it never travels as one whole item."},
@@ -259,17 +259,17 @@ ICA.addUnit({
       "\n6  ", {t:"25 ms  192.0.2.80", flag:false, why:"This is only 1 ms more than hop 5. It is the server."}
     ], why:"Compare each hop with the one before it. The biggest increase shows where the delay is added."},
     {id:"t1u4-l1-x2", after:3, type:"order", q:"Kenji’s phone uploads a photo to his cloud storage. Put the steps in order.", items:[
-      {t:"The phone splits the photo into numbered packets, each addressed to the cloud server.", why:"Data is always split into packets first; each packet gets a header with addresses and a piece number."},
-      {t:"The packets go over Wi-Fi to his home router.", why:"The home router is the first hop out of his home network."},
+      {t:"The phone splits the photo into numbered packets, each addressed to the cloud server.", why:"First, the phone splits the photo into packets. Each packet gets a header with the addresses and a number."},
+      {t:"The packets go over Wi-Fi to his home router.", why:"The packets leave his home network through the router, so they go there first."},
       {t:"The router passes them to his ISP’s network.", why:"The ISP connects his home network to the rest of the internet."},
-      {t:"Routers in other networks forward each packet one step closer, possibly by different routes.", why:"Each router only decides the next hop; packets can take different paths."},
-      {t:"The server in the data center collects the packets, asks again for any missing ones and rebuilds the photo.", why:"Putting the photo back together happens at the destination, using the piece numbers. Missing pieces are sent again."}
+      {t:"Routers in other networks forward each packet one step closer, possibly by different routes.", why:"Each router only decides where the packet goes next, so packets can take different paths."},
+      {t:"The server in the data center collects the packets, asks again for any missing ones and rebuilds the photo.", why:"The server uses the numbers to put the pieces back together. If a piece is missing, it’s sent again."}
     ]},
     {id:"t1u4-l1-x5", after:4, type:"match", q:"Match each part of the internet to its job.", pairs:[
-      ["ISP","Connects your home or phone to the rest of the internet","Your internet service provider is your way in: the home internet or mobile company you pay."],
-      ["Router","Reads each packet’s destination and sends it one step closer","Routers make the forwarding decisions, one hop at a time."],
+      ["ISP","Connects your home or phone to the rest of the internet","Your internet service provider is the home internet or mobile company that you pay."],
+      ["Router","Reads each packet’s destination and sends it one step closer","Every router on the way decides where the packet goes next."],
       ["Undersea cable","Carries data between continents as light in glass fibers","Most traffic between continents crosses the sea floor in fiber-optic cables."],
-      ["Data center","A building full of servers where websites and cloud services run","The cloud is physically made of these buildings."],
+      ["Data center","A building full of servers where websites and cloud services run","When something is “in the cloud”, it’s on a server in one of these buildings."],
       ["Packet","A small, addressed and numbered chunk of data","Everything you send is split into packets and put back together at the destination."]
     ]},
     {id:"t1u4-l1-x7", after:4, type:"mcq", q:"Mei’s photos are “stored in the cloud”. Where are they physically?", options:[
@@ -378,9 +378,9 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l2-x3", after:1, type:"number", q:"Each of the four numbers in an IPv4 address is stored in one byte (8 bits). What is the **highest** value any one of those numbers can be?", answer:255, tol:0, unit:"(highest value)", why:"8 bits give 2⁸ = 256 different values. Counting starts at 0, so they run from 0 to 255. That’s why `192.168.1.256` is impossible.", wrongs:[
-      {v:256, tol:0, why:"256 is how many different values there are. Because counting starts at 0, the highest is 255."},
-      {v:999, tol:0, why:"The numbers are written in ordinary digits, but each is limited by its single byte, not by three digits."},
-      {v:128, tol:0, why:"128 is 2⁷, the value of the highest single bit. All eight bits on gives 128+64+32+16+8+4+2+1 = 255."},
+      {v:256, tol:0, why:"256 is the number of different values. Counting starts at 0, so the highest value is 255."},
+      {v:999, tol:0, why:"Three digits would allow 999, but each number has to fit into one byte."},
+      {v:128, tol:0, why:"128 (2⁷) is the value of the highest bit alone. If all eight bits are on, you get 128+64+32+16+8+4+2+1 = 255."},
       {v:8, tol:0, why:"8 is the number of bits, not the highest value they can store."}
     ], hint2:"How many different patterns can 8 bits make? Then remember counting starts at zero."},
     {id:"t1u4-l2-x2", after:1, type:"mcq", q:"Which of these is an IPv6 address?", options:[
@@ -390,12 +390,12 @@ ICA.addUnit({
       {t:"`192.168.1.256`", why:"This looks like IPv4 but isn’t valid at all: each number must be 0–255, and 256 is too big."}
     ]},
     {id:"t1u4-l2-x1", after:2, type:"sort", q:"Sort these IPv4 addresses: is each in one of the private ranges, or not?", buckets:["Private (only inside a local network)","Not private (could be a public address)"], items:[
-      {t:"`192.168.0.10`", b:0, why:"Anything from 192.168.0.0 to 192.168.255.255 is private. This is a very common home address."},
+      {t:"`192.168.0.10`", b:0, why:"Every address from 192.168.0.0 to 192.168.255.255 is private. Many home networks use this one."},
       {t:"`10.1.2.3`", b:0, why:"The whole 10.x.x.x range is private."},
       {t:"`172.16.5.4`", b:0, why:"172.16.0.0 to 172.31.255.255 is private, and 172.16 is inside it."},
       {t:"`172.31.200.1`", b:0, why:"172.31 is the last block in the private 172.16–172.31 range."},
-      {t:"`172.32.0.1`", b:1, why:"Careful: the private range stops at 172.31. 172.32 is outside it."},
-      {t:"`8.8.8.8`", b:1, why:"This is a well-known public address, reachable from anywhere on the internet."}
+      {t:"`172.32.0.1`", b:1, why:"The private range ends at 172.31, so 172.32 is outside it."},
+      {t:"`8.8.8.8`", b:1, why:"8.8.8.8 is a well-known public address. You can reach it from anywhere on the internet."}
     ]},
     {id:"t1u4-l2-x9", after:3, type:"match", q:"Each person sees their public IP address change. Match each situation to the reason.", pairs:[
       ["Ana’s public address is different the morning after a power outage","Her ISP gave the router a new dynamic address","Many home connections get dynamic public addresses, which can change after a restart."],
@@ -503,12 +503,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l2-x4", after:0, type:"order", q:"Kenji types `library.example.org` for the first time today, and nothing is cached anywhere. Put the DNS lookup in order.", items:[
-      {t:"His device asks its DNS resolver for the address of library.example.org.", why:"Devices don’t do the whole lookup themselves; they ask a resolver."},
-      {t:"The resolver asks a root server, which points it to the servers for .org.", why:"Lookups start at the right-hand end of the name: the root knows who handles each top-level domain."},
-      {t:"The .org servers point the resolver to example.org’s own name servers.", why:"Each level only knows who is responsible for the next part of the name."},
-      {t:"example.org’s name servers reply with the IP address for library.example.org.", why:"The domain owner’s servers hold the actual answer, including any subdomains."},
-      {t:"The resolver gives Kenji’s device the address and caches it for next time.", why:"Caching is why repeat lookups are almost instant."},
-      {t:"His browser connects to that IP address and requests the page.", why:"Only once it has the number can the device start sending packets to the server."}
+      {t:"His device asks its DNS resolver for the address of library.example.org.", why:"His device doesn’t look for the address by itself. It asks a resolver."},
+      {t:"The resolver asks a root server, which points it to the servers for .org.", why:"The lookup starts at the right end of the name. The root servers know who is responsible for each ending, such as .org."},
+      {t:"The .org servers point the resolver to example.org’s own name servers.", why:"The .org servers don’t know the final address. They only know who is responsible for example.org."},
+      {t:"example.org’s name servers reply with the IP address for library.example.org.", why:"The servers of the domain’s owner know the real address, including the addresses of subdomains such as library."},
+      {t:"The resolver gives Kenji’s device the address and caches it for next time.", why:"The device remembers the address, so the next lookup is almost instant."},
+      {t:"His browser connects to that IP address and requests the page.", why:"The device needs the IP address before it can send packets to the server."}
     ]},
     {id:"t1u4-l2-x6", after:3, type:"mcq", q:"Ana’s laptop and phone both show “Server not found” for every website on her home Wi-Fi. A video call she started earlier is still working, and everything loads on her phone when she switches to mobile data. What’s the most likely cause?", options:[
       {t:"Her home connection’s DNS isn’t answering.", ok:true, why:"So new names can’t be looked up. The running call already knew its address, so it continues. New lookups fail on Wi-Fi but work on mobile data, which uses a different resolver. Restarting the router, or waiting for the ISP to fix its resolver, are the usual fixes."},
@@ -530,10 +530,10 @@ ICA.addUnit({
       ".", {t:"jp", flag:true, why:"`.jp` is the country-code TLD for Japan. The top level is always the right-most label."}
     ], why:"Read from the right: the last label is always the top-level domain."},
     {id:"t1u4-l2-x7", after:4, type:"match", q:"Match each top-level domain to the best description.", pairs:[
-      ["`.com`","Generic: open to almost anyone, anywhere","First meant for companies, but today anyone can register one."],
+      ["`.com`","Generic: open to almost anyone, anywhere",".com was first meant for companies, but today anyone can register one."],
       ["`.jp`","Country code for Japan","Two-letter TLDs belong to countries or territories."],
-      ["`.gov`","Restricted to government bodies","Only some organizations can register under it, mainly US government bodies."],
-      ["`.tv`","Country code (Tuvalu) used worldwide by many businesses","Some country codes are popular for their look, so they don’t prove where a site is based."]
+      ["`.gov`","Restricted to government bodies","Only some organizations can register a .gov address, mainly US government bodies."],
+      ["`.tv`","Country code (Tuvalu) used worldwide by many businesses","Many businesses use .tv because it looks like “TV”. So a country code doesn’t always tell you where a site is based."]
     ]}
    ],
    apply:{intro:"Watch DNS answer, and learn what to do when it doesn’t.", tasks:[
@@ -643,18 +643,18 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l3-x1", after:2, type:"match", q:"Match each piece of equipment to its job.", pairs:[
-      ["Modem","Translates between the provider’s line and ordinary network data","It’s the interpreter between your home and the type of line you have."],
-      ["Router","Joins the home network to the internet and directs traffic","It also hands out private addresses to your devices."],
-      ["Wi-Fi access point","Creates the radio signal devices join","It is often built into the router."],
+      ["Modem","Translates between the provider’s line and ordinary network data","The modem translates between your home network and the type of line that comes into your home."],
+      ["Router","Joins the home network to the internet and directs traffic","The router also gives a private address to each of your devices."],
+      ["Wi-Fi access point","Creates the radio signal devices join","In many homes, the access point is part of the router."],
       ["Mesh unit","Works with other units to spread one network across a big home","Mesh units share one name, so devices move between them smoothly."],
-      ["Ethernet cable","Gives the most stable, wired connection","Cables don’t share airwaves or suffer from walls."]
+      ["Ethernet cable","Gives the most stable, wired connection","A cable doesn’t have to share the air with other signals, and walls don’t make it weaker."]
     ]},
     {id:"t1u4-l3-x2", after:1, type:"sort", q:"Sort each statement: is it true of the 2.4 GHz band, or of the higher bands (5 and 6 GHz)?", buckets:["2.4 GHz","Higher bands (5 and 6 GHz)"], items:[
       {t:"Reaches further and passes through walls better", b:0, why:"Lower frequencies travel further and get through obstacles better."},
-      {t:"Shares airspace with microwaves, cordless phones and Bluetooth", b:0, why:"These all use the 2.4 GHz range, so it can get crowded."},
-      {t:"Many smart plugs and cameras can only use this band", b:0, why:"Many smart-home gadgets support only 2.4 GHz, which is why they sometimes fail to join."},
+      {t:"Shares airspace with microwaves, cordless phones and Bluetooth", b:0, why:"Microwaves, cordless phones and Bluetooth all use the 2.4 GHz range, so it can get crowded."},
+      {t:"Many smart plugs and cameras can only use this band", b:0, why:"Many smart devices support only 2.4 GHz. That’s why they sometimes can’t join a 5 GHz network."},
       {t:"Faster when you’re close to the router", b:1, why:"Higher bands carry more data, but over a shorter distance."},
-      {t:"More room, so less crowding from neighbors", b:1, why:"There are more and wider channels at 5 and especially 6 GHz."},
+      {t:"More room, so less crowding from neighbors", b:1, why:"At 5 GHz, and even more at 6 GHz, there are more channels, and they’re wider."},
       {t:"Weakened more by walls and floors", b:1, why:"Higher frequencies are absorbed more by obstacles."}
     ]},
     {id:"t1u4-l3-x8", after:1, type:"explain", q:"Explain why Tariq’s laptop gets faster Wi-Fi on the 5 GHz band next to the router, but a steadier connection on 2.4 GHz two rooms away.", size:"2–3 sentences", hint:"Lower frequency, higher frequency: which travels further, and which carries more data?", model:"Wi-Fi bands trade speed against range. The 5 GHz band carries more data and is less crowded, so it is faster close to the router. But walls and floors weaken it more, and its range is shorter. The 2.4 GHz band is slower and more crowded, but its lower frequency reaches further and passes through walls better. So two rooms away it gives a steadier link.", points:["Says 5 GHz is faster but has shorter range", "Says walls weaken 5 GHz more", "Says 2.4 GHz reaches further and passes through walls better", "Links lower frequency to range and higher frequency to speed"]},
@@ -779,21 +779,21 @@ ICA.addUnit({
       {t:"Her admin password changes to the same new password", why:"The Wi-Fi password and the admin password are separate. Changing one doesn’t change the other."}
     ]},
     {id:"t1u4-l8-x1", after:2, type:"sort", q:"Kenji opens his router’s security list. Sort each name: fine to use, or replace?", buckets:["Fine to use","Replace"], items:[
-      {t:"WPA3 Personal", b:0, why:"This is the current, strongest setting for home Wi-Fi."},
-      {t:"WPA2/WPA3 Personal (transition mode)", b:0, why:"Newer devices use WPA3; older ones can still join with WPA2."},
-      {t:"WPA2 Personal (AES)", b:0, why:"It is older, but still acceptable when nothing better is offered."},
+      {t:"WPA3 Personal", b:0, why:"WPA3 is the newest and strongest setting for home Wi-Fi."},
+      {t:"WPA2/WPA3 Personal (transition mode)", b:0, why:"In this mode, newer devices use WPA3, and older devices can still join with WPA2."},
+      {t:"WPA2 Personal (AES)", b:0, why:"WPA2 with AES is older, but it’s still fine if your router doesn’t have anything better."},
       {t:"WEP", b:1, why:"WEP was broken many years ago, and it can be cracked quickly."},
-      {t:"WPA2 with TKIP", b:1, why:"TKIP is the old, weak method. Use AES or WPA3 instead."},
-      {t:"Open (no password)", b:1, why:"Anyone nearby can join, and nothing is encrypted by the Wi-Fi."}
+      {t:"WPA2 with TKIP", b:1, why:"TKIP is an old and weak method. Use AES or WPA3 instead."},
+      {t:"Open (no password)", b:1, why:"Anybody nearby can join, and the Wi-Fi doesn’t encrypt what you send."}
     ]},
     {id:"t1u4-l3-x3", after:3, type:"sort", q:"Hana is setting up her new router. Which actions improve its security?", buckets:["Improves security","Doesn’t help, or makes it worse"], items:[
-      {t:"Changing the admin password from the default", b:0, why:"Default admin passwords can be public. CISA puts changing it first."},
-      {t:"Choosing WPA3 Personal (or WPA2/WPA3 mixed mode)", b:0, why:"WPA3 is the current, strongest Wi-Fi security; mixed mode lets older devices connect."},
+      {t:"Changing the admin password from the default", b:0, why:"People can often find the default passwords online. CISA says that you should change this password first."},
+      {t:"Choosing WPA3 Personal (or WPA2/WPA3 mixed mode)", b:0, why:"WPA3 is the newest and strongest Wi-Fi security. In mixed mode, older devices can still connect."},
       {t:"Turning on automatic firmware updates", b:0, why:"Updates fix known flaws in the router’s own software."},
-      {t:"Putting her smart bulbs and smart plugs on the guest network", b:0, why:"They only need the internet. If one is attacked, it can’t reach her laptop or phone."},
-      {t:"Choosing WEP so a very old printer can connect", b:1, why:"WEP is broken and easy to crack. Replace or work around the old device instead."},
+      {t:"Putting her smart bulbs and smart plugs on the guest network", b:0, why:"Smart bulbs and plugs only need the internet. If somebody attacks one of them, they can’t reach her laptop or phone from the guest network."},
+      {t:"Choosing WEP so a very old printer can connect", b:1, why:"WEP is easy to crack. She should replace the old printer or connect it another way."},
       {t:"Hiding the network name and relying on that for protection", b:1, why:"Hidden networks can still be found. Apple and the NSA say it adds no real security."},
-      {t:"Leaving remote management switched on in case she needs it", b:1, why:"It lets the router be changed over the internet. CISA and the NSA advise turning it off."}
+      {t:"Leaving remote management switched on in case she needs it", b:1, why:"With remote management on, somebody could change the router over the internet. CISA and the NSA say that you should turn it off."}
     ]},
     {id:"t1u4-l3-x7", after:3, type:"spot", q:"Here is a summary of Sione’s router settings. Tap every setting that should be changed.", ask:"should be changed", parts:[
       "Network name: ", {t:"Sione-Apt-4B", flag:true, why:"CISA advises against personal information in the network name. It tells everyone nearby whose network it is and where."},
@@ -905,24 +905,24 @@ ICA.addUnit({
     ]},
     {id:"t1u4-l4-x1", after:1, type:"order", q:"Mei types `example.org/schedule` and presses Go. Put what happens in order.", items:[
       {t:"The browser finds example.org’s IP address using DNS (or its cache).", why:"Nothing can be sent until the browser knows where the server is."},
-      {t:"It connects to the server and sets up HTTPS encryption.", why:"The secure connection comes before any page content is exchanged."},
+      {t:"It connects to the server and sets up HTTPS encryption.", why:"The browser and the server set up a secure connection before they send any part of the page."},
       {t:"It sends an HTTP request: GET /schedule.", why:"The request asks for one specific page."},
       {t:"The server responds with 200 OK and the page’s HTML.", why:"The status code says it worked; the HTML is the page’s main file."},
-      {t:"The browser requests the images, styles and scripts the HTML mentions.", why:"Each extra file is its own request."},
-      {t:"The browser draws the finished page on screen.", why:"Drawing happens as the files arrive, and finishes once they’re all in."}
+      {t:"The browser requests the images, styles and scripts the HTML mentions.", why:"The browser has to ask for every one of these files separately."},
+      {t:"The browser draws the finished page on screen.", why:"The browser starts to draw while the files arrive. The page is finished when all of them are there."}
     ]},
     {id:"t1u4-l4-x2", after:3, type:"match", q:"Match each HTTP status code to what it means for you.", pairs:[
       ["200","Everything worked: this is the page","200 OK is the normal, successful response."],
-      ["301","The page has moved; your browser follows to the new address","This is a permanent redirect. You usually don’t notice it."],
-      ["404","The page doesn’t exist: a broken link or a typo","The server is fine and answered; that particular page isn’t there."],
-      ["403","You’re not allowed to see this","Forbidden: the server understood but refuses, because you don’t have permission to see that page."],
-      ["503","The site is overloaded or under maintenance; try later","A 5xx code is a problem on the server’s side, usually temporary."]
+      ["301","The page has moved; your browser follows to the new address","301 means that the page has moved for good. Your browser follows it by itself, so you usually don’t notice."],
+      ["404","The page doesn’t exist: a broken link or a typo","The server is working and it answered, but it doesn’t have that page."],
+      ["403","You’re not allowed to see this","403 means “Forbidden”. The server understood you, but you don’t have permission to see that page."],
+      ["503","The site is overloaded or under maintenance; try later","A code that starts with 5 means a problem on the server’s side. It usually doesn’t last long."]
     ]},
     {id:"t1u4-l4-x10", after:3, type:"sort", q:"Whose problem is it? Sort each error by where the problem most likely is.", buckets:["The request (address or permission)","The website’s server"], items:[
-      {t:"404 Not Found after Priya clicks a link in an old email", b:0, why:"A 4xx code: the page at that address doesn’t exist. The link is out of date."},
-      {t:"403 Forbidden on a staff-only page Tomás opened by mistake", b:0, why:"A 4xx code: he doesn’t have permission for that page."},
-      {t:"500 Internal Server Error when Ana presses Pay", b:1, why:"A 5xx code: something broke on the store’s server."},
-      {t:"503 Service Unavailable on concert-ticket day", b:1, why:"A 5xx code: the server is overloaded. Waiting and trying again is the fix."}
+      {t:"404 Not Found after Priya clicks a link in an old email", b:0, why:"A code that starts with 4 points to the request. The link in the old email is out of date, so there’s no page at that address."},
+      {t:"403 Forbidden on a staff-only page Tomás opened by mistake", b:0, why:"A code that starts with 4 points to the request. Tomás doesn’t have permission to see that page."},
+      {t:"500 Internal Server Error when Ana presses Pay", b:1, why:"A code that starts with 5 points to the server. Something broke on the store’s server."},
+      {t:"503 Service Unavailable on concert-ticket day", b:1, why:"A code that starts with 5 points to the server. Too many people want tickets at the same time, so wait and try again."}
     ]}
    ],
    apply:{intro:"Watch the web’s requests and responses in your own browser.", tasks:[
@@ -1020,12 +1020,12 @@ ICA.addUnit({
    try:[
     {id:"t1u4-l4-x8", after:0, type:"explain", q:"Explain why clearing your browser’s cookies signs you out of websites.", size:"2–3 sentences", hint:"Does HTTP remember you between requests? Think of a coat-check ticket.", model:"HTTP has no memory. Each request reaches the server on its own, as if from a stranger. To recognize you, a site asks your browser to store a cookie. A cookie is a small piece of text, like a coat-check ticket. Your browser sends it back with every later request to that site. So the server knows it is you and that you are signed in. If you delete the cookies, the browser has no ticket to show. The site then treats you as a stranger: you are signed out and your choices are reset.", points:["Says HTTP has no memory between requests", "Says a cookie is small text the site stores in your browser", "Says the browser sends it back with each request so the site recognizes you", "Says deleting it means the site no longer knows you"]},
     {id:"t1u4-l4-x3", after:1, type:"sort", q:"Where is each thing usually kept: in the browser’s cache, or in a cookie?", buckets:["Cache (copies of files)","Cookie (a small note the site asked to store)"], items:[
-      {t:"A copy of a website’s logo image", b:0, why:"Images are files; the browser keeps copies so it doesn’t need to download them again."},
-      {t:"A copy of a site’s style sheet", b:0, why:"Style sheets are files that rarely change, so they’re cached."},
-      {t:"Proof that Priya is signed in", b:1, why:"Sign-in is remembered by a session cookie the browser sends with each request."},
-      {t:"Tomás’s choice of Spanish as the site language", b:1, why:"Choices are usually stored in a cookie so the server can fit the response to them."},
-      {t:"The items in a shopping cart on a site where Ana hasn’t signed in", b:1, why:"Without an account, a cookie (or similar site storage) links the cart to her browser."},
-      {t:"A copy of a script that makes a menu open", b:0, why:"Scripts are files, cached like images and styles."}
+      {t:"A copy of a website’s logo image", b:0, why:"A logo is a file. The browser keeps a copy, so it doesn’t have to download the logo again."},
+      {t:"A copy of a site’s style sheet", b:0, why:"A style sheet is a file that rarely changes, so the browser keeps a copy of it."},
+      {t:"Proof that Priya is signed in", b:1, why:"The browser sends a small cookie with each request, and that’s how the site knows that Priya is signed in."},
+      {t:"Tomás’s choice of Spanish as the site language", b:1, why:"A cookie remembers his choice, so the server can send him the Spanish version."},
+      {t:"The items in a shopping cart on a site where Ana hasn’t signed in", b:1, why:"Ana hasn’t signed in, so the site uses a cookie or something similar to remember what’s in her cart."},
+      {t:"A copy of a script that makes a menu open", b:0, why:"A script is a file, so the browser keeps a copy of it, just like images and style sheets."}
     ]},
     {id:"t1u4-l4-x4", after:2, type:"mcq", q:"After a store updated its website, Fatima sees a broken layout and the checkout button doesn’t work. Her colleague’s computer shows the site normally. What should she try first?", options:[
       {t:"A hard refresh, then clearing cached files", ok:true, why:"The pattern (broken for her, fine for others, right after an update) suggests her browser is mixing old cached files with the new page. A hard refresh or clearing the cache fetches fresh copies without signing her out."},
@@ -1177,25 +1177,25 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u4-l5-x2", after:0, type:"sort", q:"Is each problem mainly about bandwidth (how much at once) or latency (delay)?", buckets:["Bandwidth","Latency"], items:[
-      {t:"A 4K film drops to blurry quality when everyone at home streams at once", b:0, why:"Several streams share the connection’s capacity; there isn’t enough for all at full quality."},
-      {t:"In a call, people keep talking over each other because replies arrive late", b:1, why:"That’s delay on each round trip: latency."},
-      {t:"A full laptop backup takes all night", b:0, why:"There is a lot of data, so the limit is how much can move per second."},
-      {t:"In an online game, actions happen a moment after you press the button", b:1, why:"Each action must make a round trip to the game server; that delay is latency."},
-      {t:"Sending a 2 GB video to a colleague takes 40 minutes", b:0, why:"This is a large upload, limited by upload bandwidth."},
+      {t:"A 4K film drops to blurry quality when everyone at home streams at once", b:0, why:"All the streams share one connection, and it can’t carry enough for everybody at full quality."},
+      {t:"In a call, people keep talking over each other because replies arrive late", b:1, why:"The words need time to travel there and back, and that delay is called latency."},
+      {t:"A full laptop backup takes all night", b:0, why:"A backup has a lot of data, so it depends on how much the connection can carry per second."},
+      {t:"In an online game, actions happen a moment after you press the button", b:1, why:"Each action has to travel to the game server and back. That delay is latency."},
+      {t:"Sending a 2 GB video to a colleague takes 40 minutes", b:0, why:"A 2 GB video is a large file, so it depends on how much the connection can upload per second."},
       {t:"A connection through a geostationary satellite feels slow when clicking links, even though big downloads are quick", b:1, why:"A geostationary satellite is about 36,000 km up, so every request waits for a long round trip, even when the bandwidth is high."}
     ]},
     {id:"t1u4-l5-x9", after:0, type:"explain", q:"Hana upgraded from a 100 Mbps plan to a 500 Mbps plan, but her online game still feels laggy. Explain why, and what is more likely to help.", hint:"A wider road versus a shorter trip.", model:"There are two kinds of “fast”. Bandwidth is how much data a connection carries per second, like the width of a road, and it is what plans advertise. Latency is the delay for a small piece of data to get there and back, like the length of the trip, measured in milliseconds. A game sends small amounts of data and needs quick replies, so it depends on latency and steady timing (jitter), not bandwidth. A bigger plan widened the road but didn’t shorten the trip. A cable instead of Wi-Fi, or pausing busy uploads, is more likely to help.", points:["Explains bandwidth as how much data per second", "Explains latency as the delay of a round trip", "Says games depend on latency (or jitter), not bandwidth", "Suggests a fix that targets latency, such as using a cable"]},
     {id:"t1u4-l5-x1", after:4, type:"number", q:"Tomás downloads a **2 GB** file on a **50 Mbps** connection. In the best case, how many **seconds** will it take? (Use 1 GB = 1,000 MB.)", answer:320, tol:1, unit:"seconds", why:"2 GB = 2,000 MB. 2,000 MB × 8 = 16,000 megabits. 16,000 ÷ 50 = 320 seconds (5 minutes 20 seconds). In Python: `print(2000 * 8 / 50)` shows `320.0`. Real downloads are usually a little slower.", wrongs:[
-      {v:40, tol:0.5, why:"That divides megabytes by megabits without changing units. Connection speeds are in bits; multiply megabytes by 8 first."},
-      {v:327.68, tol:0.5, why:"That uses 1 GB = 1,024 MB (binary units). The question says 1 GB = 1,000 MB, the decimal units used for downloads."},
+      {v:40, tol:0.5, why:"You divided megabytes by megabits. Connection speeds are in bits, so multiply the megabytes by 8 first."},
+      {v:327.68, tol:0.5, why:"You used 1 GB = 1,024 MB (binary units). The question uses decimal units: 1 GB = 1,000 MB."},
       {v:16000, tol:1, why:"16,000 is the size in megabits. Divide by the speed (50 megabits per second) to get the time."},
-      {v:5.33, tol:0.05, why:"That is the time in minutes. The question asks for seconds: 320."}
+      {v:5.33, tol:0.05, why:"5.33 is the time in minutes. The question asks for seconds, and that’s 320."}
     ], hint2:"Turn gigabytes into megabytes, megabytes into megabits (× 8), then divide by the speed."},
     {id:"t1u4-l5-x4", after:4, type:"number", q:"A one-to-one HD video call uses about 1.2 Mbps in each direction. How many **megabytes** does one hour of the call **download**? (1 byte = 8 bits; 1 hour = 3,600 seconds.)", answer:540, tol:5, unit:"MB", why:"1.2 megabits per second × 3,600 seconds = 4,320 megabits. Divided by 8, that is 540 megabytes. In Python: `print(1.2 * 3600 / 8)`. Uploading your own video uses about the same again, so roughly 1 GB per hour in total, which matters on a mobile data plan.", wrongs:[
-      {v:4320, tol:10, why:"That’s megabits. Divide by 8 to turn bits into bytes."},
-      {v:1080, tol:10, why:"That adds upload and download together. The question asks only for the download side."},
-      {v:72, tol:1, why:"That multiplies by 60 (minutes) instead of 3,600 (seconds). Mbps means megabits per **second**."},
-      {v:9, tol:0.5, why:"That uses 60 (minutes) instead of 3,600 (seconds), then divides by 8: 1.2 × 60 ÷ 8 = 9. Mbps means megabits per second, so use 3,600 seconds."}
+      {v:4320, tol:10, why:"4,320 is the answer in megabits. Divide it by 8 to turn bits into bytes."},
+      {v:1080, tol:10, why:"You added the upload and the download. The question asks only for the download."},
+      {v:72, tol:1, why:"You multiplied by 60 (minutes) instead of 3,600 (seconds). Mbps means megabits per **second**."},
+      {v:9, tol:0.5, why:"You used 60 (minutes) instead of 3,600 (seconds) and then divided by 8: 1.2 × 60 ÷ 8 = 9. Mbps means megabits per second, so use 3,600 seconds."}
     ], hint2:"Multiply megabits per second by seconds to get megabits. Then divide by 8."},
     {id:"t1u4-l5-x8", after:4, type:"mcq", q:"Which of these activities depends **most** on upload speed?", options:[
       {t:"Backing up 500 phone photos to cloud storage", ok:true, why:"Backups send data from your device to the cloud, so upload speed sets the pace."},
@@ -1351,7 +1351,7 @@ ICA.addUnit({
     ]},
     {id:"t1u4-l3-x5", after:3, type:"match", q:"Match each situation to the connection that fits it best.", pairs:[
       ["Listening on wireless headphones","Bluetooth","Bluetooth links two nearby devices directly."],
-      ["Using a laptop on a train with no Wi-Fi","Phone’s personal hotspot","The phone shares its mobile data with the laptop over its own Wi-Fi."],
+      ["Using a laptop on a train with no Wi-Fi","Phone’s personal hotspot","The laptop uses the phone’s mobile data. The phone sends it over its own Wi-Fi."],
       ["Streaming a film on the TV at home","Home Wi-Fi or a cable","Home internet usually has no tight data cap, and is faster and cheaper per gigabyte."],
       ["Following map directions while walking around a city","Mobile data","Mobile data works almost anywhere with coverage. (Downloaded offline maps can also help.)"]
     ]},

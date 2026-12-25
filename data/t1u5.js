@@ -100,20 +100,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l1-x1", after:0, type:"sort", q:"Sort each item into Mei’s active or passive digital footprint.", buckets:["Active (she chose to share it)","Passive (recorded as a side effect)"], items:[
-      {t:"A review she wrote of a local café", b:0, why:"She wrote and published it on purpose: active."},
-      {t:"The time of day she usually opens her banking app", b:1, why:"Recorded automatically as she uses the app: passive."},
-      {t:"Her profile photo on a professional networking site", b:0, why:"She chose to upload it: active."},
-      {t:"The location stored inside a photo she sent by email", b:1, why:"She chose to send the photo, but the hidden location data came along without her choosing it: passive."},
-      {t:"A list of products she looked at but didn’t buy", b:1, why:"Looking isn’t publishing. The store recorded it as a side effect: passive."},
-      {t:"A comment she posted in a parents’ group", b:0, why:"A post she chose to write: active."}
+      {t:"A review she wrote of a local café", b:0, why:"She wrote the review and published it on purpose, so it’s active."},
+      {t:"The time of day she usually opens her banking app", b:1, why:"The app records the time by itself while she uses it, so it’s passive."},
+      {t:"Her profile photo on a professional networking site", b:0, why:"She decided to upload this photo, so it’s active."},
+      {t:"The location stored inside a photo she sent by email", b:1, why:"She sent the photo on purpose, but she didn’t choose to share the location that’s hidden in it. So it’s passive."},
+      {t:"A list of products she looked at but didn’t buy", b:1, why:"She only looked at the products, and the store recorded it. So it’s passive."},
+      {t:"A comment she posted in a parents’ group", b:0, why:"She decided to write this comment, so it’s active."}
     ]},
     {id:"t1u5-l1-x9", after:1, type:"sort", q:"A cooking app holds these facts about Dmitri. Sort each one by where it came from.", buckets:["Provided (he typed or uploaded it)","Observed (recorded as he used the app)","Inferred (worked out by the app)"], items:[
-      {t:"His date of birth, from the sign-up form", b:0, why:"He typed it in himself: provided."},
-      {t:"A photo of his soup that he uploaded", b:0, why:"He chose to upload it: provided."},
-      {t:"He opens the app every evening around 6 pm", b:1, why:"Nobody asked him. The app recorded the times as he used it: observed."},
-      {t:"The 40 recipes he looked at last month", b:1, why:"Viewing is recorded automatically: observed."},
-      {t:"“Probably vegetarian”", b:2, why:"He never said this. The app guessed it from the recipes he viewed: inferred."},
-      {t:"“Likely cooking for a family of four”", b:2, why:"A guess worked out from the portion sizes he chose: inferred. It could be wrong."}
+      {t:"His date of birth, from the sign-up form", b:0, why:"Dmitri typed in his date of birth himself, so he provided it."},
+      {t:"A photo of his soup that he uploaded", b:0, why:"Dmitri uploaded the photo himself, so he provided it."},
+      {t:"He opens the app every evening around 6 pm", b:1, why:"Nobody asked him about this. The app recorded the times while he used it, so it was observed."},
+      {t:"The 40 recipes he looked at last month", b:1, why:"The app automatically records which recipes he looks at, so this was observed."},
+      {t:"“Probably vegetarian”", b:2, why:"Dmitri never said this. The app guessed it from the recipes that he looked at, so it was inferred."},
+      {t:"“Likely cooking for a family of four”", b:2, why:"The app guessed this from the portion sizes that he chose, so it was inferred. The guess could be wrong."}
     ]},
     {id:"t1u5-l1-x6", after:1, type:"spot", q:"This is part of a free flashlight app’s privacy label. Tap the items a flashlight has no real need to collect.", ask:"not needed for a flashlight", parts:[
       "Data collected: ",
@@ -236,10 +236,10 @@ ICA.addUnit({
       {t:"An error, because the page didn’t set the cookie itself", why:"Any page on the same site can read that site’s cookies, whichever page set them."}
     ]},
     {id:"t1u5-l1-x2", after:3, type:"match", q:"Match each tracking technique to how it works.", pairs:[
-      ["Third-party cookie","An ad company’s code on many sites stores an ID in your browser and reads it back on each site","The cookie belongs to the company whose code is on the page, not the site you’re on, so it can link visits across sites."],
-      ["Tracking pixel","A tiny hidden image in an email reports when you open it","Loading the image tells the sender’s server the email was opened, when and on what device."],
-      ["Device fingerprinting","Screen size, fonts, time zone and browser details are combined to recognize your device","Nothing is stored on your device, so clearing cookies doesn’t remove it."],
-      ["Signing in","You give your email address, so the company knows exactly who you are","Once you’re signed in, the company can link your activity on any device to your account."]
+      ["Third-party cookie","An ad company’s code on many sites stores an ID in your browser and reads it back on each site","The cookie belongs to the ad company and not to the site that you’re visiting. That’s how the company can follow you from site to site."],
+      ["Tracking pixel","A tiny hidden image in an email reports when you open it","When your email app loads the image, the sender’s server learns that you opened the email, when you did it and on what device."],
+      ["Device fingerprinting","Screen size, fonts, time zone and browser details are combined to recognize your device","This method doesn’t store anything on your device, so it still works after you delete your cookies."],
+      ["Signing in","You give your email address, so the company knows exactly who you are","After you sign in, the company can connect everything you do to your account, on all your devices."]
     ]},
     {id:"t1u5-l1-x4", after:3, type:"mcq", q:"Kenji clears all his cookies every evening. Next morning, an ad company still recognizes his laptop on a site he has never visited before. Which technique most likely explains this?", options:[
       {t:"Device fingerprinting, which stores nothing on his laptop", ok:true, why:"It combines details his browser shares with every site. Fingerprinting doesn’t rely on stored data, so clearing cookies has no effect on it."},
@@ -248,11 +248,11 @@ ICA.addUnit({
       {t:"The new site simply guessed at random that it was his laptop", why:"Recognition here isn’t a guess. It comes from a technique that links his device across sites."}
     ]},
     {id:"t1u5-l1-x5", after:4, type:"order", q:"Put the steps of behavioral ad targeting in order, from the first visit to the ad.", items:[
-      {t:"Ana reads an article about hiking on a news site", why:"Everything starts with a visit to a site that carries an ad company’s code."},
-      {t:"The ad company’s code on that page records her browser’s ID and the topic", why:"The tracker on the page sees the visit and what it was about."},
-      {t:"She later looks at hiking boots in an online store that uses the same ad company", why:"The same company sees the same ID on another site."},
-      {t:"The company adds “interested in hiking boots” to the profile for that ID", why:"Visits are linked and a guess is made."},
-      {t:"A boot ad appears when she visits a third, unrelated site", why:"The profile is used to choose the ad: this is behavioral targeting."}
+      {t:"Ana reads an article about hiking on a news site", why:"First, Ana visits a site that uses an ad company’s code."},
+      {t:"The ad company’s code on that page records her browser’s ID and the topic", why:"The ad company’s code sees that she visited the page and what the page was about."},
+      {t:"She later looks at hiking boots in an online store that uses the same ad company", why:"The store uses the same ad company, so the company recognizes her ID."},
+      {t:"The company adds “interested in hiking boots” to the profile for that ID", why:"The company connects her two visits and guesses what she’s interested in."},
+      {t:"A boot ad appears when she visits a third, unrelated site", why:"The company uses the profile to choose an ad for her. This is called behavioral targeting."}
     ]},
     {id:"t1u5-l1-x8", after:4, type:"explain", q:"Rahul looks at running shoes on an online store. An hour later, ads for the same shoes appear on a news site and a recipe blog. Explain how that can happen.", hint:"Whose code is on all three sites? What does a third-party cookie let it do?", model:"The store, the news site and the blog all load code from the same ad company, which is a tracker. That company sets a third-party cookie in Rahul’s browser. This is a small piece of text that his browser sends back whenever another page loads the company’s code. So the company recognizes the same browser on all three sites, links the visits into one profile (“interested in running shoes”) and picks the shoe ad to show him. This is part of his passive footprint: he never chose to share it.", points:["Says the same ad or tracking company’s code is on all the sites", "Explains the third-party cookie that lets it recognize the same browser", "Says the visits are linked into a profile used to choose ads"]}
    ],
@@ -367,12 +367,12 @@ ICA.addUnit({
       {t:"Open the article in a private window instead, so the banner doesn’t matter", why:"A private window still accepts cookies while it is open. It only forgets them afterwards, so trackers can still record this visit."}
     ]},
     {id:"t1u5-l2-x2", after:2, type:"sort", q:"Oluwaseun uses Chrome’s Incognito mode on his work laptop. Sort what it does and doesn’t do.", buckets:["Incognito does this","Incognito doesn’t do this"], items:[
-      {t:"Stops Chrome keeping a history of the pages he visits in that window", b:0, why:"When the Incognito session ends, Chrome doesn’t keep the history or site data from it."},
-      {t:"Hides his browsing from his employer’s network", b:1, why:"Google says organizations that manage the network, such as an employer, can still see activity."},
+      {t:"Stops Chrome keeping a history of the pages he visits in that window", b:0, why:"After he closes the Incognito window, Chrome doesn’t keep the history or the site data from it."},
+      {t:"Hides his browsing from his employer’s network", b:1, why:"Google says that an organization that manages the network, such as an employer, can still see what he does."},
       {t:"Blocks third-party cookies by default", b:0, why:"Chrome blocks third-party cookies in Incognito by default."},
-      {t:"Stops the websites he visits from seeing his visit", b:1, why:"Websites still receive his requests and can record them."},
-      {t:"Deletes a file he downloads during the session", b:1, why:"Downloaded files stay on the device until he deletes them."},
-      {t:"Starts signed out of his accounts", b:0, why:"Incognito starts without his cookies, so he isn’t signed in to his accounts automatically."}
+      {t:"Stops the websites he visits from seeing his visit", b:1, why:"The websites still get his requests, so they can record his visit."},
+      {t:"Deletes a file he downloads during the session", b:1, why:"A downloaded file stays on the laptop until he deletes it himself."},
+      {t:"Starts signed out of his accounts", b:0, why:"An Incognito window starts without his cookies, so he isn’t signed in to his accounts."}
     ]},
     {id:"t1u5-l2-x8", after:3, type:"explain", q:"Your cousin uses Incognito mode because he thinks it hides what he does online. Explain what private browsing actually protects him from, and what it doesn’t.", size:"2–3 sentences", hint:"Who else can see your browsing: people on your device, or others along the way?", model:"Private browsing protects you from other people who use the same device. When you close the window, it forgets that session’s history, cookies and site data, and it starts signed out of your accounts. It doesn’t hide your activity from the websites you visit, from your school’s or employer’s network, or from your internet provider. It doesn’t stop fingerprinting or tracking once you sign in. Files you download and bookmarks you save are kept too.", points:["Says it protects against other people using the same device", "Says it forgets history and cookies when the window closes", "Says websites, networks or the internet provider can still see the activity", "Mentions that sign-ins, fingerprinting or downloads still give you away"]}
    ],
@@ -513,12 +513,12 @@ ICA.addUnit({
       {t:"His Microsoft account history is deleted", why:"That’s done separately, in the Microsoft privacy dashboard."}
     ]},
     {id:"t1u5-l2-x9", after:3, type:"sort", q:"Sione wants strangers to see as little as possible, but his friends and family to keep in touch easily. Sort each setting choice.", buckets:["Fits his goal","Shares more than he wants"], items:[
-      {t:"WhatsApp profile photo: My contacts", b:0, why:"People who have his number can see it; strangers can’t."},
-      {t:"Instagram: Private account turned on", b:0, why:"Only followers he accepts can see his posts."},
-      {t:"Phone number shown on his public Facebook profile: Everyone", b:1, why:"Anyone, including scammers, can see and copy it."},
-      {t:"WhatsApp last seen: Everyone", b:1, why:"Strangers who get his number could see when he is online."},
+      {t:"WhatsApp profile photo: My contacts", b:0, why:"WhatsApp only shows the photo to people in his contacts. Strangers can’t see it."},
+      {t:"Instagram: Private account turned on", b:0, why:"Only people that he accepts as followers can see his posts."},
+      {t:"Phone number shown on his public Facebook profile: Everyone", b:1, why:"Anybody can see his number and copy it, and that includes scammers."},
+      {t:"WhatsApp last seen: Everyone", b:1, why:"If a stranger has his number, they can see when he’s online."},
       {t:"Facebook posts: Friends", b:0, why:"Only friends see what he posts."},
-      {t:"Birth date on his public profile: Everyone", b:1, why:"A full birth date helps strangers guess security answers and pretend to be him."}
+      {t:"Birth date on his public profile: Everyone", b:1, why:"With his full birth date, a stranger could guess security answers or pretend to be him."}
     ]},
     {id:"t1u5-l2-x6", after:4, type:"mcq", q:"Fatima has a little time this evening for her privacy. Which job should she do first, and why?", options:[
       {t:"The privacy checkup on her main email account, because it holds the most and can reset her other accounts", ok:true, why:"Right. The main account connects to her phone, searches, maps and photos, and it can reset other passwords. That makes it the biggest single gain."},
@@ -900,17 +900,17 @@ ICA.addUnit({
       {t:"“Could you tell me roughly what kind of information you might have?”", why:"This is too vague. He should ask for a copy of the data itself, plus why it’s used, who got it, how long it’s kept and where it came from."},
       {t:"“I will pay a fee if you send me my data quickly.”", why:"Using your rights is normally free. Offering money isn’t needed, and it doesn’t make the request clearer."}
     ]},
-    {id:"t1u5-l3-x3", after:3, type:"number", q:"Amara sends a GDPR data access request. Within the first month, the company tells her that her request is complex and it is extending the deadline as far as the GDPR allows. How many months from receiving her request does the company have in total?", answer:3, tol:0, unit:"months", why:"The basic deadline is one month. It can be extended by two further months for complex or numerous requests: 1 + 2 = 3 months in total.", wrongs:[
-      {v:1, tol:0, why:"One month is the normal deadline, but the GDPR allows an extension of two further months when the organization explains why within the first month."},
-      {v:2, tol:0, why:"Two months is the length of the extension itself. Add the original month: 1 + 2 = 3."},
-      {v:6, tol:0, why:"There’s no six-month period in the GDPR’s rules on access requests. The maximum is one month plus two."}
+    {id:"t1u5-l3-x3", after:3, type:"number", q:"Amara sends a GDPR data access request. Within the first month, the company tells her that her request is complex and it is extending the deadline as far as the GDPR allows. How many months from receiving her request does the company have in total?", answer:3, tol:0, unit:"months", why:"The normal deadline is one month. The company can extend it by two months if the request is complex or if there are many requests: 1 + 2 = 3 months in total.", wrongs:[
+      {v:1, tol:0, why:"One month is the normal deadline. But the GDPR allows two more months if the company explains the reason within the first month."},
+      {v:2, tol:0, why:"Two months is only the extension. Add the first month, too: 1 + 2 = 3."},
+      {v:6, tol:0, why:"The GDPR doesn’t have a six-month deadline for access requests. The longest time is one month plus two more."}
     ]},
     {id:"t1u5-l3-x6", after:3, type:"order", q:"Put Sione’s data access request in a sensible order.", items:[
-      {t:"Find the privacy contact or Data Protection Officer in the company’s privacy policy", why:"He needs the official contact before anything else, to avoid fakes."},
-      {t:"Send a short request for a copy of his data, the purposes, who got it and how long it’s kept", why:"No special form is needed; a clear email or web form is enough."},
-      {t:"Note the date and keep a copy of what he sent", why:"The one-month clock starts when they receive it, so he needs a record."},
-      {t:"Provide proof of identity if they ask, through their official channel", why:"Organizations may check it’s really him before handing over data. The clock can pause while they check."},
-      {t:"If there’s no reply after the deadline, complain to the data-protection authority", why:"The authority is the next step if the organization ignores the request."}
+      {t:"Find the privacy contact or Data Protection Officer in the company’s privacy policy", why:"First, he needs the official contact, so he doesn’t send his details to a fake one."},
+      {t:"Send a short request for a copy of his data, the purposes, who got it and how long it’s kept", why:"He doesn’t need a special form. A clear email or the company’s web form is enough."},
+      {t:"Note the date and keep a copy of what he sent", why:"The one month starts when the company receives the request, so he should write down the date."},
+      {t:"Provide proof of identity if they ask, through their official channel", why:"A company may check that it’s really him before it sends his data. The deadline can pause during this time."},
+      {t:"If there’s no reply after the deadline, complain to the data-protection authority", why:"If the company doesn’t answer, the data-protection authority can help him."}
     ]}
    ],
    apply:{intro:"Use your right of access on one real service.", tasks:[
@@ -1102,11 +1102,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l4-x1", after:0, type:"match", q:"Match each license to what it lets you do.", pairs:[
-      ["CC BY","Any use, including business use and changed versions, as long as you give credit","CC BY has only the attribution condition."],
-      ["CC BY-SA","Changes allowed, but your changed version must use the same or a compatible license","SA (ShareAlike) is the condition about how changed versions are shared."],
-      ["CC BY-ND","Business use allowed, but only unchanged copies may be shared","ND (NoDerivatives) forbids sharing changed versions; without NC, commercial use is fine."],
-      ["CC BY-NC","Changes allowed, but only for non-commercial purposes","NC limits the purpose; without ND or SA, changed versions are allowed with no license condition on them."],
-      ["CC0","No conditions at all, not even credit (though credit is still kind)","CC0 gives up the creator’s rights as far as the law allows."]
+      ["CC BY","Any use, including business use and changed versions, as long as you give credit","CC BY has only one condition: you have to give credit."],
+      ["CC BY-SA","Changes allowed, but your changed version must use the same or a compatible license","SA means ShareAlike. If you share your changed version, you have to use the same or a compatible license."],
+      ["CC BY-ND","Business use allowed, but only unchanged copies may be shared","ND means NoDerivatives, so you can’t share a changed version. There’s no NC in the name, so business use is fine."],
+      ["CC BY-NC","Changes allowed, but only for non-commercial purposes","NC means that you can’t use it for business. There’s no ND or SA in the name, so you can change it, and you can choose the license for your own changes."],
+      ["CC0","No conditions at all, not even credit (though credit is still kind)","With CC0, creators give up their rights as far as the law allows."]
     ]},
     {id:"t1u5-l4-x2", after:1, type:"mcq", q:"Tomás runs a small bicycle repair business. He finds a perfect photo for his paid advertising flyer, licensed CC BY-NC 4.0. Can he use it under that license?", options:[
       {t:"No: an ad for his business is commercial use", ok:true, why:"NC allows only non-commercial use, and an ad is aimed at making money. He can ask the photographer for separate permission, or find a CC BY or CC0 image."},
@@ -1132,10 +1132,10 @@ ICA.addUnit({
       {t:"free to use", flag:true, why:"This isn’t a license and may mislead others: some CC licenses forbid commercial use or changes."}
     ]},
     {id:"t1u5-l4-x6", after:2, type:"order", q:"Mei crops a photo for her club’s website. The photo’s page says: title “Harbor at dawn”, by Mei Lin, license CC BY 4.0. Put the pieces of her credit in order, to make one correct sentence.", items:[
-      {t:"“Harbor at dawn” (linked to the photo’s page)", why:"T and S: the title comes first, and linking it to the photo’s own page gives the source."},
-      {t:"by Mei Lin,", why:"A: the author, named as on the page."},
-      {t:"cropped from the original,", why:"She changed the photo, so the credit says how, straight after the author."},
-      {t:"is licensed under CC BY 4.0 (linked to the license).", why:"L: the exact license and version end the sentence."}
+      {t:"“Harbor at dawn” (linked to the photo’s page)", why:"A credit starts with the title (T). The link to the photo’s page shows the source (S)."},
+      {t:"by Mei Lin,", why:"Next comes the author (A), with the name that’s on the page."},
+      {t:"cropped from the original,", why:"Mei changed the photo, so the credit says how. This comes right after the author."},
+      {t:"is licensed under CC BY 4.0 (linked to the license).", why:"The license (L) comes at the end, with its exact name and version."}
     ]},
     {id:"t1u5-l4-x8", after:3, type:"explain", q:"Ana finds a photo through a search engine. It has no © symbol, so she plans to use it on her club’s poster and credit the photographer. Explain why that may still not be allowed, and how she could find an image she can use.", hint:"Is copyright automatic? Does giving credit give you permission?", model:"Copyright is automatic, so a photo is protected the moment it is made, with or without a © symbol. Being online doesn’t make it free to reuse. Giving credit is polite, but on its own it isn’t permission. Ana needs a license or a clear exception. A better route is to search a tool with license filters, such as Openverse or Wikimedia Commons, for public-domain or Creative Commons images. She should check the license on the image’s own page, and credit it with TASL: title, author, source and license.", points:["Says copyright is automatic and doesn’t need a © symbol", "Says giving credit is not the same as permission", "Suggests finding public-domain or Creative Commons work and checking its license", "Mentions crediting with TASL (title, author, source, license)"]}
    ],
@@ -1235,19 +1235,19 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u5-l5-x1", after:0, type:"sort", q:"Sort each feature: does it mainly help you stop and choose, or is it mainly designed to keep you going?", buckets:["Helps you stop and choose","Designed to keep you going"], items:[
-      {t:"The next episode starts automatically after a 5-second countdown", b:1, why:"Autoplay makes carrying on the default; stopping requires action."},
-      {t:"An app timer that grays out an app after 30 minutes", b:0, why:"A timer adds a stopping point you chose."},
-      {t:"A feed that loads more posts every time you reach the bottom", b:1, why:"Infinite scroll removes the natural end of the page."},
-      {t:"Bedtime mode that silences notifications at 11 pm", b:0, why:"It protects time you’ve chosen for sleep."},
-      {t:"A red badge showing 47 unread items", b:1, why:"Badges create a feeling of unfinished business that pulls you back."},
-      {t:"A weekly screen-time report", b:0, why:"It gives you information to make your own choices."}
+      {t:"The next episode starts automatically after a 5-second countdown", b:1, why:"With autoplay, you keep watching if you do nothing. You have to do something to stop."},
+      {t:"An app timer that grays out an app after 30 minutes", b:0, why:"You set the timer yourself, and it reminds you to stop."},
+      {t:"A feed that loads more posts every time you reach the bottom", b:1, why:"The page never ends, so there’s no natural moment to stop."},
+      {t:"Bedtime mode that silences notifications at 11 pm", b:0, why:"Bedtime mode keeps your phone quiet during the time that you want to sleep."},
+      {t:"A red badge showing 47 unread items", b:1, why:"A red badge makes you feel that something isn’t finished, so you open the app again."},
+      {t:"A weekly screen-time report", b:0, why:"The report shows you how you use your phone, and then you can decide for yourself."}
     ]},
     {id:"t1u5-l5-x2", after:1, type:"match", q:"Match each dark pattern to an example.", pairs:[
-      ["Confirmshaming","The decline button says “No thanks, I prefer paying full price”","It uses guilt or shame to push you toward the option the company wants."],
-      ["Hard to cancel","Joining takes one click, but leaving needs a phone call in office hours","Making canceling harder than signing up is named in the EU’s Digital Services Act."],
-      ["Hidden costs","A booking fee appears only on the final payment screen","Important information is held back until you’ve already put in effort."],
-      ["Nagging","An app asks for your contacts every day, offering only “Not now”","Repeated requests wear you down; there’s no way to say a final no."],
-      ["False urgency","A “sale ends in 10:00” timer that restarts every time you reload","Fake deadlines push you to decide before you’ve thought it through."]
+      ["Confirmshaming","The decline button says “No thanks, I prefer paying full price”","The button makes you feel guilty or embarrassed, so you choose what the company wants."],
+      ["Hard to cancel","Joining takes one click, but leaving needs a phone call in office hours","The EU’s Digital Services Act names this pattern: it’s harder to cancel than to sign up."],
+      ["Hidden costs","A booking fee appears only on the final payment screen","The company tells you about the fee only at the end, after you’ve already spent time on the booking."],
+      ["Nagging","An app asks for your contacts every day, offering only “Not now”","The app asks again and again until you’re tired of it, and there’s no button for a final no."],
+      ["False urgency","A “sale ends in 10:00” timer that restarts every time you reload","The deadline isn’t real. It’s there to make you decide before you’ve thought about it."]
     ]},
     {id:"t1u5-l5-x5", after:1, type:"spot", q:"Ana tries to cancel a streaming subscription. Tap the parts of this screen that are dark patterns.", ask:"dark patterns", parts:[
       "Cancel your plan? ",

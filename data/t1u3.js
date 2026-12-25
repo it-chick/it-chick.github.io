@@ -117,11 +117,11 @@ ICA.addUnit({
       {t:"She’s safe as long as she never shares her password on social media.", why:"Passwords mostly leak through data breaches and fake sign-in pages, not because people post them."}
     ]},
     {id:"t1u3-l1-x4", after:1, type:"order", q:"Put this attack in the order it happens.", items:[
-      {t:"A forum Oluwaseun used years ago is breached and its password list leaks.", why:"Everything starts with a data breach at a site that isn’t his main account."},
-      {t:"A program tries his email address and that leaked password on many popular sites.", why:"Next comes credential stuffing: automatic tries of leaked pairs on other sites."},
-      {t:"It works on his email account, because he reused the password and had no second check.", why:"Reuse plus no two-step verification is what lets the stuffing succeed."},
-      {t:"The attacker uses “Forgot password?” to take over his other accounts.", why:"With control of the email, password-reset links can be used to open other accounts."},
-      {t:"His contacts get messages from “him” asking for urgent money.", why:"The last stage uses the trust people have in him."}
+      {t:"A forum Oluwaseun used years ago is breached and its password list leaks.", why:"First, criminals break into the forum and copy its passwords. The forum isn’t even one of his important accounts."},
+      {t:"A program tries his email address and that leaked password on many popular sites.", why:"Next, a program automatically tries the leaked email addresses and passwords on other sites. This is called credential stuffing."},
+      {t:"It works on his email account, because he reused the password and had no second check.", why:"The attack works for two reasons: he used the same password again, and he didn’t have two-step verification."},
+      {t:"The attacker uses “Forgot password?” to take over his other accounts.", why:"The attacker controls his email now, so the password-reset links for his other accounts go to the attacker."},
+      {t:"His contacts get messages from “him” asking for urgent money.", why:"At the end, the attacker writes to people who trust him."}
     ]},
     {id:"t1u3-l1-x5", after:2, type:"mcq", q:"Which of these habits appear in CISA’s and the UK NCSC’s basic advice for the public? Choose all that apply.", options:[
       {t:"Use strong passwords, with a password manager to help", ok:true, why:"Both agencies recommend strong, separate passwords and suggest a password manager."},
@@ -216,11 +216,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l1-x2", after:0, type:"match", q:"Match each situation to the threat it shows.", pairs:[
-      ["A text says your parcel is held and links to a page asking for a small fee and your card details.","Phishing","A fake message that tricks you into entering information or paying is phishing."],
-      ["Your files suddenly have strange names and a note demands payment to unlock them.","Ransomware","Locking files and asking for payment is ransomware, a kind of malware."],
-      ["A store you used years ago announces that criminals copied its customer list.","Data breach","Stolen data held by an organization is a data breach. You didn’t do anything wrong, but your details are now out there."],
-      ["Someone signs in to your account using a password that leaked from a different website.","Credential stuffing","Trying leaked email and password pairs on other sites is credential stuffing. It only works because the password was reused."],
-      ["A caller says they’re from your internet provider’s “security team” and asks you to read out a code you just received.","Social engineering","Tricking a person, using authority and urgency, is social engineering. That code is probably the key to your account."]
+      ["A text says your parcel is held and links to a page asking for a small fee and your card details.","Phishing","Phishing means that a fake message tricks you into paying or giving away information."],
+      ["Your files suddenly have strange names and a note demands payment to unlock them.","Ransomware","Ransomware is a kind of malware. It locks your files, and the criminals ask for money."],
+      ["A store you used years ago announces that criminals copied its customer list.","Data breach","When criminals steal data from an organization, it’s called a data breach. You didn’t do anything wrong, but other people may have your details now."],
+      ["Someone signs in to your account using a password that leaked from a different website.","Credential stuffing","Credential stuffing means trying leaked passwords on other sites. It only works when people use the same password again."],
+      ["A caller says they’re from your internet provider’s “security team” and asks you to read out a code you just received.","Social engineering","Social engineering means tricking a person. The caller sounds important and says that it’s urgent. The code is probably the key to your account."]
     ]},
     {id:"t1u3-l1-x6", after:0, type:"mcq", q:"Dmitri uses a Mac and says he doesn’t need to worry about security because “Macs don’t get viruses.” What is the main flaw in that thinking?", options:[
       {t:"Phishing and scams target the person, not the device.", ok:true, why:"Right. They work on any computer or phone. Even a device with no malware can’t stop him typing his password into a fake page or paying a scammer. (Malware for Macs also exists.)"},
@@ -229,12 +229,12 @@ ICA.addUnit({
       {t:"Mac viruses are the only threat he needs to think about.", why:"Phishing, scams, data breaches and reused passwords affect Mac users as much as anyone."}
     ]},
     {id:"t1u3-l1-x3", after:2, type:"sort", q:"Which corner of the CIA triad does each problem damage most directly?", buckets:["Confidentiality (seen by the wrong people)","Integrity (changed or wrong)","Availability (can’t use it)"], items:[
-      {t:"A stranger reads Priya’s private messages after guessing her password.", b:0, why:"Information was seen by someone who shouldn’t see it: confidentiality."},
-      {t:"An email changes the bank account number on a supplier’s invoice before Fatima pays it.", b:1, why:"The information was changed, so it is no longer correct: integrity."},
-      {t:"Ransomware makes a community group’s member list unreadable.", b:2, why:"The group can’t use its own data: availability. (Some ransomware also steals data, which would add confidentiality.)"},
-      {t:"A photo-sharing site leaks users’ private albums.", b:0, why:"Private photos were shown to the wrong people: confidentiality."},
-      {t:"Someone edits a shared recipe so the oven temperature is far too high.", b:1, why:"The content was changed without permission and is now wrong: integrity."},
-      {t:"A stolen laptop held the only copy of Hana’s family history project.", b:2, why:"Hana can no longer use her work: availability. Backups are the defense here."}
+      {t:"A stranger reads Priya’s private messages after guessing her password.", b:0, why:"A stranger saw information that should be private, so confidentiality is damaged."},
+      {t:"An email changes the bank account number on a supplier’s invoice before Fatima pays it.", b:1, why:"Somebody changed the bank account number, so the information isn’t correct anymore. That damages integrity."},
+      {t:"Ransomware makes a community group’s member list unreadable.", b:2, why:"The group can’t use its own list, so availability is damaged. (Some ransomware also steals data, and that would damage confidentiality, too.)"},
+      {t:"A photo-sharing site leaks users’ private albums.", b:0, why:"The wrong people can see private photos, so confidentiality is damaged."},
+      {t:"Someone edits a shared recipe so the oven temperature is far too high.", b:1, why:"Somebody changed the recipe without permission, and now it’s wrong. That damages integrity."},
+      {t:"A stolen laptop held the only copy of Hana’s family history project.", b:2, why:"Hana can’t use her work anymore, so availability is damaged. A backup would have helped her."}
     ]}
    ],
    apply:{intro:"Use the three words on your own accounts.", tasks:[
@@ -355,18 +355,18 @@ ICA.addUnit({
       {t:"`Tomas1990Lisbon`", why:"Name, birth year and city are personal details that can often be found online, and this pattern is common."}
     ]},
     {id:"t1u3-l2-x2", after:1, type:"sort", q:"Sort each rule by what NIST SP 800-63B (2025) says services should do.", buckets:["Recommended","Not recommended"], items:[
-      {t:"Allow passwords of at least 64 characters", b:0, why:"Long limits let people use passphrases and password-manager passwords."},
-      {t:"Check new passwords against lists of breached and common passwords", b:0, why:"Rejecting known-leaked or popular passwords blocks the easiest attacks."},
-      {t:"Force everyone to change their password every 90 days", b:1, why:"Scheduled changes lead to predictable tweaks. Changes should be forced only when there is evidence of a leak."},
-      {t:"Require at least one capital letter, number and symbol", b:1, why:"These rules produce predictable patterns like `Password1!`, and the guidance says services must not use them."},
-      {t:"Let people paste passwords and use password managers", b:0, why:"This makes long, random, separate passwords practical."},
-      {t:"Ask “What was the name of your first pet?” as a security question", b:1, why:"Answers to such questions are often guessable or findable online. The guidance says services must not ask security questions."},
-      {t:"Force a password change when there is evidence it was leaked", b:0, why:"This is the one time a change is required: when the password may be known to someone else."}
+      {t:"Allow passwords of at least 64 characters", b:0, why:"When long passwords are allowed, people can use passphrases and passwords from a password manager."},
+      {t:"Check new passwords against lists of breached and common passwords", b:0, why:"Attackers try leaked and common passwords first, so services shouldn’t accept them."},
+      {t:"Force everyone to change their password every 90 days", b:1, why:"When people have to change their password all the time, they only change a little, and that’s easy to guess. A change should only be required if there’s evidence of a leak."},
+      {t:"Require at least one capital letter, number and symbol", b:1, why:"With these rules, many people choose passwords like `Password1!`, and those are easy to guess. NIST says that services must not use such rules."},
+      {t:"Let people paste passwords and use password managers", b:0, why:"Nobody can remember many long, random passwords. With a password manager, everybody can use them."},
+      {t:"Ask “What was the name of your first pet?” as a security question", b:1, why:"Other people can often guess the answer or find it online. NIST says that services must not ask security questions."},
+      {t:"Force a password change when there is evidence it was leaked", b:0, why:"If somebody else may know the password, it has to be changed. This is the only time when a change is required."}
     ]},
-    {id:"t1u3-l2-x3", after:3, type:"number", q:"A different generator picks words at random from a smaller list of 2,000 words. How many times more possible passphrases are there with **4** words than with **3** words?", answer:2000, tol:0, unit:"times", why:"Each word is a separate choice from 2,000 options. Three words give 2,000 × 2,000 × 2,000 possibilities. A fourth word multiplies that by 2,000 once more. So four words give exactly 2,000 times as many. As in the example with 7,776 words, one extra random word multiplies the attacker’s work by the size of the list.", wrongs:[
-      {v:1.33, tol:0.01, why:"That compares the number of words (4 ÷ 3). But possibilities multiply with each word; they don’t just add up."},
-      {v:8000, tol:0, why:"That multiplies 2,000 by the number of words (4). The extra word multiplies the total by 2,000 once."},
-      {v:2001, tol:0, why:"Close, but possibilities multiply, they don’t add. Every existing combination can be followed by any of the 2,000 words, so it is exactly 2,000 times as many."},
+    {id:"t1u3-l2-x3", after:3, type:"number", q:"A different generator picks words at random from a smaller list of 2,000 words. How many times more possible passphrases are there with **4** words than with **3** words?", answer:2000, tol:0, unit:"times", why:"For each word, there are 2,000 choices. Three words give 2,000 × 2,000 × 2,000 possible passphrases, and a fourth word multiplies that by 2,000 again. So there are exactly 2,000 times as many.", wrongs:[
+      {v:1.33, tol:0.01, why:"You compared the number of words (4 ÷ 3). But each extra word multiplies the number of possible passphrases."},
+      {v:8000, tol:0, why:"You multiplied 2,000 by the number of words (4). The extra word multiplies the total by 2,000 only once."},
+      {v:2001, tol:0, why:"You’re close, but you have to multiply, not add. Any of the 2,000 words can follow each passphrase, so there are exactly 2,000 times as many."},
       {v:7776, tol:0, why:"7,776 is the size of the EFF list. This generator uses a list of 2,000 words, so each extra word multiplies by 2,000."}
     ], hint2:"Write the total for 3 words as 2,000 × 2,000 × 2,000, then add one more word."},
     {id:"t1u3-l2-x8", after:4, type:"mcq", q:"Wen is choosing passphrases. For which account should she use **five** random words rather than three?", options:[
@@ -598,12 +598,12 @@ ICA.addUnit({
       {t:"Call back on the number the caller gives him.", why:"That number may lead straight back to the scammer. Use a number from the card, a statement or the official app."}
     ]},
     {id:"t1u3-l3-x6", after:4, type:"sort", q:"Amara just turned on two-step verification and got 10 recovery codes. Where is it sensible to keep them?", buckets:["Sensible","Not sensible"], items:[
-      {t:"Printed and kept with important papers at home", b:0, why:"They are reachable even if her phone is lost, and not online for anyone to steal."},
-      {t:"In her password manager (they’re for her email, not for the manager itself)", b:0, why:"That is fine, as long as she can open the manager without the account the codes protect."},
-      {t:"Only in a note on the phone she uses for the second step", b:1, why:"If she loses that phone, she loses the codes at the same moment she needs them."},
-      {t:"In a draft email inside the same email account", b:1, why:"She’d need to get into the account to read the codes that are meant to get her into the account."},
-      {t:"On a sticky note on her laptop", b:1, why:"Anyone near the laptop can see them, and they are lost with the laptop."},
-      {t:"In a sealed envelope with a trusted family member", b:0, why:"It is a safe, offline backup she can ask for if she is locked out."}
+      {t:"Printed and kept with important papers at home", b:0, why:"She can still get to the codes if she loses her phone, and nobody can steal them online."},
+      {t:"In her password manager (they’re for her email, not for the manager itself)", b:0, why:"A password manager is fine. She only has to make sure that she can open it without the email account that the codes protect."},
+      {t:"Only in a note on the phone she uses for the second step", b:1, why:"If she loses her phone, she also loses the codes, and that’s exactly when she needs them."},
+      {t:"In a draft email inside the same email account", b:1, why:"The codes are there to get her into her email. But if they’re in a draft, she has to be in her email already to read them."},
+      {t:"On a sticky note on her laptop", b:1, why:"Anybody near the laptop can read the codes. And if the laptop is gone, the codes are gone, too."},
+      {t:"In a sealed envelope with a trusted family member", b:0, why:"The codes aren’t online, and she can ask for the envelope if she can’t sign in."}
     ]}
    ],
    apply:{intro:"Turn on stronger sign-in for your most important account, and make sure you can still get in if you lose your phone.", tasks:[
@@ -687,10 +687,10 @@ ICA.addUnit({
       {t:"She is safe only if she notices the address is wrong.", why:"For the passkey, her device checks the address for her, so she doesn’t have to notice. But if the fake page shows a password box instead, she must notice and stop: that is the warning sign."}
     ]},
     {id:"t1u3-l3-x1", after:2, type:"order", q:"Put these sign-in setups in order from **weakest** to **strongest** against fake websites and account takeover.", items:[
-      {t:"Password only", why:"Weakest: anyone with the password is in."},
-      {t:"Password plus a code sent by text message", why:"Better: a password alone isn’t enough. But text codes can be tricked out of you and are exposed to SIM swaps."},
-      {t:"Password plus a code from an authenticator app", why:"Stronger than text codes because there is no phone number to steal, but the code can still be typed into a fake site."},
-      {t:"A passkey", why:"Strongest here: it is tied to the real website and gives you nothing to type or read out."}
+      {t:"Password only", why:"A password alone is the weakest choice, because anybody who has it can sign in."},
+      {t:"Password plus a code sent by text message", why:"Text codes are better, because a password alone isn’t enough anymore. But somebody can trick you into telling them the code, or take over your phone number (a SIM swap)."},
+      {t:"Password plus a code from an authenticator app", why:"An app is stronger than text messages, because nobody can steal your phone number to get the code. But you can still type the code into a fake site."},
+      {t:"A passkey", why:"A passkey is the strongest choice here. It only works on the real website, and there’s nothing that you could type into a fake one."}
     ]},
     {id:"t1u3-l3-x8", after:2, type:"explain", q:"Explain why a passkey can’t be tricked out of you, while a sign-in code sent by text can.", hint:"Is there anything you could be tricked into typing or reading out? Who checks the website’s address?", model:"A text code is a secret you can see, so a fake website, or a caller pretending to be your bank, can trick you into typing it in or reading it out. A passkey uses a pair of matched keys. The private key stays on your device or in your password manager. The website only holds a public key, which can check an answer but not make one. Each passkey is tied to the exact website it was made for, and your device checks the address. A look-alike site has no passkey to ask for, so there is nothing to give away.", points:["Says a code is a secret you can be tricked into handing over", "Says the private key stays on your device and the site only has a public key", "Says the passkey is tied to the exact site and the device checks the address", "Concludes there is nothing to type or read out"]}
    ],
@@ -806,12 +806,12 @@ ICA.addUnit({
       {t:"`https://secure-pay.example/northwindbank.example`", why:"The bank’s name appears only in the path. The domain is `secure-pay.example`."}
     ]},
     {id:"t1u3-l4-x10", after:3, type:"sort", q:"Read each host name from the right. Is its real domain `northwindbank.example`?", buckets:["The bank’s domain","A different domain"], items:[
-      {t:"`app.northwindbank.example`", b:0, why:"From the right: `example`, then `northwindbank`. `app` is a subdomain the bank chose."},
-      {t:"`northvvindbank.example`", b:1, why:"Two `v` letters stand in for a `w`. It is a look-alike, so a different domain."},
-      {t:"`northwindbank.test`", b:1, why:"The ending is `.test`, not `.example`. A different ending makes a different domain."},
-      {t:"`cards.help.northwindbank.example`", b:0, why:"However many subdomains there are, the end is still `northwindbank.example`."},
-      {t:"`northwindbank.example-secure.example`", b:1, why:"The dash is part of the name `example-secure`. From the right: `example`, then `example-secure`."},
-      {t:"`xn--northwndbank-6ok.example`", b:1, why:"`xn--` shows a coded address that uses letters from another alphabet. It is not the bank’s domain."}
+      {t:"`app.northwindbank.example`", b:0, why:"Read it from the right: first `example`, then `northwindbank`. The `app` in front is a subdomain that the bank chose."},
+      {t:"`northvvindbank.example`", b:1, why:"Somebody wrote two `v` letters that look like a `w`, so this is a different domain."},
+      {t:"`northwindbank.test`", b:1, why:"This address ends in `.test` and not in `.example`, so it’s a different domain."},
+      {t:"`cards.help.northwindbank.example`", b:0, why:"There can be many subdomains in front. The address still ends in `northwindbank.example`."},
+      {t:"`northwindbank.example-secure.example`", b:1, why:"The dash belongs to the name `example-secure`. Read it from the right: first `example`, then `example-secure`. So this isn’t the bank’s domain."},
+      {t:"`xn--northwndbank-6ok.example`", b:1, why:"An address with `xn--` uses letters from another alphabet that can look like normal ones. This isn’t the bank’s domain."}
     ]}
    ],
    apply:{intro:"Make reading addresses a habit before you tap.", tasks:[
@@ -931,14 +931,14 @@ ICA.addUnit({
       ". ", {t:"Pay within 12 hours", flag:true, why:"A short deadline creates urgency so you don’t stop to check."},
       " or it will be returned: ", {t:"parcelpost.redelivery-fee.example/p/88", flag:true, why:"The real domain is `redelivery-fee.example`, not the delivery company’s. “parcelpost” is only a subdomain."},
       ". ", {t:"Reply STOP to opt out.", flag:false, why:"Real marketing texts include this too, so it isn’t a warning sign. (Don’t reply to a suspected scam, though; replying shows your number is active.)"}
-    ], why:"If Mei is expecting a parcel, she can check it on the store’s or courier’s own site or app, not through this link."},
+    ], why:"If Mei is really waiting for a parcel, she can check it on the store’s or the courier’s own site or app. She shouldn’t use this link."},
     {id:"t1u3-l4-x5", after:2, type:"spot", q:"A message arrives in a chat app from an unknown number. Tap the warning signs.", ask:"is a warning sign", parts:[
       {t:"Hi Dad, it’s me!", flag:true, why:"From an unknown number, a greeting that never says who is writing is the usual opening of this scam. Notice that “me” is never named."},
       " ", {t:"I dropped my phone, this is my new number.", flag:true, why:"A “new number” story explains why the message isn’t from the usual contact. It is the opening of a very common family scam."},
       " ", {t:"Can you pay a bill for me today? I’ll pay you back tomorrow.", flag:true, why:"An urgent request for money is the goal."},
       " ", {t:"I can’t talk, the mic is broken.", flag:true, why:"It is an excuse to stop you checking by voice, which would show the scam."},
       " ", {t:"Love you x", flag:false, why:"Affection is normal and also used by scammers, so on its own it proves nothing."}
-    ], why:"The check: call the child on their **old, known** number, or ask a question only they could answer."},
+    ], why:"To check the message, call the child on the **old number that you know**, or ask a question that only the child can answer."},
     {id:"t1u3-l4-x7", after:2, type:"mcq", q:"Ana’s phone rings. It sounds exactly like her nephew: he has been in an accident, is scared, and needs money sent now by gift card. What should she do?", options:[
       {t:"Hang up and call her nephew, or another relative, on a number she already has.", ok:true, why:"Voices can be copied from short clips, so the voice proves nothing. Calling a known number is the check the FTC recommends. The gift-card request is another strong scam sign."},
       {t:"Send the money; the voice is definitely his.", why:"AI tools can copy a voice from a short recording. Urgency and gift cards are classic scam signs."},
@@ -946,12 +946,12 @@ ICA.addUnit({
       {t:"Call back the number that just called her.", why:"Caller ID can be faked, and calling back that number may reach the scammer. Use a number she already has saved."}
     ]},
     {id:"t1u3-l4-x8", after:3, type:"sort", q:"Sort each action: is it a safe way to check a message, or does it rely on the message itself?", buckets:["Safe way to check","Relies on the message (unsafe)"], items:[
-      {t:"Calling the number printed on the back of your bank card", b:0, why:"The number came from your bank before this message existed."},
-      {t:"Calling the phone number given in the text", b:1, why:"If the text is a scam, so is its number."},
-      {t:"Opening the company’s official app yourself", b:0, why:"You chose the route, so the scammer can’t control where it leads."},
-      {t:"Tapping the link to “see if it looks real”", b:1, why:"Fake pages can be perfect copies. Visiting can also lead to a fake sign-in form or harmful download."},
-      {t:"Typing the website address you already know into the browser", b:0, why:"You know where it goes, so it reaches the real site."},
-      {t:"Scanning a QR sticker stuck over a parking meter’s original code", b:1, why:"Stickers can be placed by anyone. Use the payment method printed on the meter or the operator’s official app."}
+      {t:"Calling the number printed on the back of your bank card", b:0, why:"Your bank printed this number on the card, so it can’t come from the scammer."},
+      {t:"Calling the phone number given in the text", b:1, why:"If the text is a scam, the phone number in it belongs to the scammer, too."},
+      {t:"Opening the company’s official app yourself", b:0, why:"You open the app yourself, so the scammer can’t send you somewhere else."},
+      {t:"Tapping the link to “see if it looks real”", b:1, why:"A fake page can look exactly like the real one. It can also ask for your password or download something harmful."},
+      {t:"Typing the website address you already know into the browser", b:0, why:"You already know this address, so it takes you to the real site."},
+      {t:"Scanning a QR sticker stuck over a parking meter’s original code", b:1, why:"Anybody can put a sticker there. Pay the way that’s printed on the meter, or use the operator’s official app."}
     ]},
     {id:"t1u3-l4-x9", after:3, type:"explain", q:"Leila gets a text: “Your bank account will be suspended in 24 hours. Verify now:” followed by a link. Explain which pressure tricks it uses and how she should check it safely.", hint:"Name the tricks, then think about the pause-and-check routine.", model:"The text uses authority (it claims to be her bank) and urgency (24 hours, plus a threat of suspension). That feeling of “I must act now” is itself the warning sign. Leila should pause and not use anything in the message: not the link, number or reply. Instead she should check through a route she already trusts, such as opening the bank’s app or calling the number on her card. If there really is a problem, it will still be there in five minutes.", points:["Names authority or urgency as a trick being used", "Says the pressure to act fast is itself a warning sign", "Says not to use the message’s link, number or reply", "Says to check through a trusted route such as the bank’s app or the number on the card"]}
    ],
@@ -1038,12 +1038,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u3-l5-x7", after:0, type:"sort", q:"Which of these “update” messages are trustworthy, and which are suspicious?", buckets:["Trustworthy","Suspicious"], items:[
-      {t:"Settings → Windows Update shows updates ready to install", b:0, why:"Updates found by the system’s own settings come from the real source."},
-      {t:"A web page says your browser is out of date and offers `update.exe` to download", b:1, why:"Browsers update themselves through their own settings. Download prompts on web pages are a common malware trick."},
-      {t:"Your phone’s official app store lists updates for your installed apps", b:0, why:"App updates from the official store are the normal, safe route."},
-      {t:"An email with an attached “security patch” from IT support you don’t recognize", b:1, why:"Patches aren’t sent as email attachments. Check with your organization’s real IT team another way."},
-      {t:"A text saying “Update your banking app now” with a link", b:1, why:"Update apps from the official store, not through links in texts."},
-      {t:"System Settings → General → Software Update on a Mac shows a macOS update", b:0, why:"That is the Mac’s own built-in update tool."}
+      {t:"Settings → Windows Update shows updates ready to install", b:0, why:"Windows itself found these updates, so they come from Microsoft."},
+      {t:"A web page says your browser is out of date and offers `update.exe` to download", b:1, why:"A browser updates itself in its own settings. When a web page offers you an update, it’s often malware."},
+      {t:"Your phone’s official app store lists updates for your installed apps", b:0, why:"The official store is the normal and safe place to update your apps."},
+      {t:"An email with an attached “security patch” from IT support you don’t recognize", b:1, why:"Security updates don’t come as email attachments. Contact your organization’s real IT team in another way."},
+      {t:"A text saying “Update your banking app now” with a link", b:1, why:"Update your apps in the official store, and not through a link in a text."},
+      {t:"System Settings → General → Software Update on a Mac shows a macOS update", b:0, why:"Software Update is part of the Mac itself, so you can trust it."}
     ]},
     {id:"t1u3-l5-x8", after:1, type:"explain", q:"Your friend keeps tapping “Remind me later” on security updates. Explain why installing them soon matters, and how to make that easy.", hint:"What can attackers learn from a fix once it is published?", model:"Every app and operating system has mistakes, and some are security holes. An update (a patch) fixes a flaw the company has found, like a lock maker sending a replacement part for a lock that opens with a hairpin. Once the fix is published, attackers can study it to work out what the flaw was, then target everyone who hasn’t installed it. So every day of delay leaves a known hole open. Turning on automatic updates and restarting when asked closes it quickly.", points:["Says updates fix security holes (flaws) in software", "Says attackers study a published fix to find the flaw", "Says devices that aren’t updated are the ones they target", "Suggests automatic updates or restarting when asked"]},
     {id:"t1u3-l5-x6", after:2, type:"mcq", q:"While reading a news site, Dmitri’s browser fills with a flashing page: “WARNING! Your computer is infected. Call support now on this number.” What is the best action?", options:[
@@ -1053,10 +1053,10 @@ ICA.addUnit({
       {t:"Turn the computer off and never use that browser again.", why:"That goes too far. Closing the browser removes the page. The browser isn’t infected by a page like this."}
     ]},
     {id:"t1u3-l5-x3", after:2, type:"match", q:"Match each device to where you check its built-in protection.", pairs:[
-      ["A Windows 10 laptop","The Windows Security app, from the Start menu","Windows Security includes Microsoft Defender Antivirus on both Windows 10 and 11."],
+      ["A Windows 10 laptop","The Windows Security app, from the Start menu","The Windows Security app is on Windows 10 and on Windows 11. Microsoft Defender Antivirus is part of it."],
       ["An Android phone","Play Protect, in the Google Play app","Google Play Protect checks apps from Google Play and from other places."],
-      ["A Mac","Nothing to open: keep automatic updates on","Macs check apps before they open and remove known malware by themselves; updates keep that protection current."],
-      ["Any device showing a pop-up “virus warning” in the browser","Close the page; it isn’t your real protection","Real protection warns in its own app or system notifications, never on a web page."]
+      ["A Mac","Nothing to open: keep automatic updates on","A Mac checks apps before it opens them, and it removes known malware by itself. Updates keep this protection current."],
+      ["Any device showing a pop-up “virus warning” in the browser","Close the page; it isn’t your real protection","Real protection warns you in its own app or in a system message. It never warns you on a web page."]
     ]},
     {id:"t1u3-l5-x4", after:3, type:"mcq", q:"Sione installs a free flashlight app. It asks for access to his contacts and his exact location. What should he do?", options:[
       {t:"Deny both, because a flashlight doesn’t need either.", ok:true, why:"Permissions should match what the app does. Contacts and location have nothing to do with a flashlight, so the app may be collecting data. If it won’t work without them, he can uninstall it and pick another."},
@@ -1170,16 +1170,16 @@ ICA.addUnit({
       {t:"No lock, but a strong password on every app", why:"An open phone gives the thief your messages, email codes and password manager prompts. The screen lock comes first."}
     ]},
     {id:"t1u3-l10-x2", after:1, type:"sort", q:"Ifeoma turns on FileVault on her Mac and gets a recovery key. Where is it sensible to keep it?", buckets:["Sensible","Not sensible"], items:[
-      {t:"Printed and kept with her important papers at home", b:0, why:"She can reach it if the Mac won’t open, and it isn’t stored online."},
-      {t:"In her password manager, which she can open on her phone", b:0, why:"That is fine: it is away from the Mac and protected by her primary passphrase."},
-      {t:"Only in a text file on the Mac’s desktop", b:1, why:"If the Mac is locked, the file is locked inside it. The key must be kept away from the device it opens."},
-      {t:"On a sticky note inside the laptop bag", b:1, why:"A thief who takes the bag gets the laptop and the key together."}
+      {t:"Printed and kept with her important papers at home", b:0, why:"She can still get to the key if she can’t open the Mac, and it isn’t stored online."},
+      {t:"In her password manager, which she can open on her phone", b:0, why:"She can open it on her phone, so she doesn’t need the Mac. Her primary passphrase protects it, too."},
+      {t:"Only in a text file on the Mac’s desktop", b:1, why:"If she can’t open the Mac, she can’t open the file either. The key has to be somewhere else."},
+      {t:"On a sticky note inside the laptop bag", b:1, why:"If somebody steals the bag, they get the laptop and the key together."}
     ]},
     {id:"t1u3-l10-x3", after:2, type:"order", q:"Lin’s phone is stolen on the bus. Put her first steps in order.", items:[
-      {t:"Lock or erase the phone from another device using Find My or Find Hub", why:"First stop anyone using the phone itself."},
-      {t:"Call her phone company to block the SIM", why:"Next, stop text codes from reaching the thief."},
-      {t:"Change her main email password from another device", why:"Email resets other accounts, so it comes before the rest."},
-      {t:"Sign the phone out of her other accounts and tell her bank", why:"Finally, remove the phone’s access everywhere else."}
+      {t:"Lock or erase the phone from another device using Find My or Find Hub", why:"First, she makes sure that nobody can use the phone."},
+      {t:"Call her phone company to block the SIM", why:"Next, she blocks the SIM, so the thief can’t get her text codes."},
+      {t:"Change her main email password from another device", why:"Somebody with her email could reset the passwords of her other accounts, so she changes this one first."},
+      {t:"Sign the phone out of her other accounts and tell her bank", why:"At the end, she signs the phone out of everything else, so it can’t open her other accounts."}
     ]}
    ],
    apply:{intro:"Lock and encrypt your devices.", tasks:[
@@ -1252,19 +1252,19 @@ ICA.addUnit({
       {t:"Only his password, but not the site name.", why:"It is the other way round: the site name is visible, but the password is encrypted."}
     ]},
     {id:"t1u3-l11-x1", after:1, type:"sort", q:"Femi joins a hotel’s Wi-Fi and sees a sign-in page. Which requests are normal, and which are warning signs?", buckets:["Normal for Wi-Fi sign-in","Warning sign"], items:[
-      {t:"Your room number and last name", b:0, why:"Hotels often check that you are a guest this way."},
-      {t:"Accept the network’s terms of use", b:0, why:"It is a common, harmless step on public networks."},
-      {t:"Your card number “to confirm you are a guest”", b:1, why:"A Wi-Fi page that wants card details may be a fake hotspot. Ask reception for the real network name."},
-      {t:"Your email password", b:1, why:"No Wi-Fi network needs your email password. This is phishing."},
-      {t:"An access code printed on your key card", b:0, why:"A code the hotel gave you directly is a normal way to join."}
+      {t:"Your room number and last name", b:0, why:"Many hotels check in this way that you’re really a guest."},
+      {t:"Accept the network’s terms of use", b:0, why:"Most public networks ask for this, and it’s harmless."},
+      {t:"Your card number “to confirm you are a guest”", b:1, why:"If a Wi-Fi page wants your card details, it may be a fake network. Ask the reception for the name of the real one."},
+      {t:"Your email password", b:1, why:"No Wi-Fi network needs the password for your email. This page is phishing."},
+      {t:"An access code printed on your key card", b:0, why:"The hotel gave you this code itself, so it’s normal to use it."}
     ]},
     {id:"t1u3-l5-x2", after:2, type:"sort", q:"Sort each statement about VPNs.", buckets:["A VPN does this","A VPN doesn’t do this"], items:[
       {t:"Hides which sites you visit from the local Wi-Fi network", b:0, why:"The local network sees only an encrypted connection to the VPN company."},
-      {t:"Stops you from typing your password into a phishing site", b:1, why:"A VPN protects the route, not your judgment. A fake site works just as well through a VPN."},
-      {t:"Makes you completely anonymous online", b:1, why:"Sites you sign in to still know who you are, and the VPN company can see where your traffic goes."},
+      {t:"Stops you from typing your password into a phishing site", b:1, why:"A VPN only protects your connection. A fake site can still trick you."},
+      {t:"Makes you completely anonymous online", b:1, why:"The sites that you sign in to still know who you are. And the VPN company can see which sites you visit."},
       {t:"Changes the internet address (IP address) that websites see", b:0, why:"Websites see the VPN server’s address instead of yours."},
-      {t:"Protects you from malware in a file you download", b:1, why:"A harmful file arrives just the same through the tunnel. Built-in protection and care about sources help instead."},
-      {t:"Means trusting the VPN company with information about your browsing", b:0, why:"You move the view of your traffic from the Wi-Fi owner or internet provider to the VPN company."}
+      {t:"Protects you from malware in a file you download", b:1, why:"A harmful file can also come through a VPN. The protection on your device helps, and so does downloading only from places you trust."},
+      {t:"Means trusting the VPN company with information about your browsing", b:0, why:"Without a VPN, the Wi-Fi owner or your internet provider can see which sites you visit. With a VPN, the VPN company can see it instead."}
     ]}
    ],
    apply:{intro:"Set up good habits for the next time you are out.", tasks:[
@@ -1372,10 +1372,10 @@ ICA.addUnit({
       {t:"Tell her contacts that recent messages may not be from her", why:"Once the account is secure, limit the harm to people who may get scam messages."}
     ]},
     {id:"t1u3-l12-x2", after:4, type:"match", q:"Match each slip to the best first move.", pairs:[
-      ["Typed card details into a fake parcel page","Call the bank on the number on the card","Speed gives the best chance of blocking the card and stopping payments."],
-      ["Opened an unexpected attachment that asked to “enable content”","Disconnect from the internet and run a full scan","Stop anything harmful from sending data, then check the device."],
-      ["Typed the email password into a fake sign-in page","Sign in on the real site and follow the first-hour plan","Make the stolen password useless before it is used."],
-      ["Got a call offering to recover lost money for a fee","End the call: it is likely the same scammers","Recovery offers after a scam are a common second scam."]
+      ["Typed card details into a fake parcel page","Call the bank on the number on the card","Call as fast as you can. Then the bank can probably still block the card and stop payments."],
+      ["Opened an unexpected attachment that asked to “enable content”","Disconnect from the internet and run a full scan","Without the internet, a harmful program can’t send your data anywhere. Then the scan checks your device."],
+      ["Typed the email password into a fake sign-in page","Sign in on the real site and follow the first-hour plan","Change the password before the criminals can use it."],
+      ["Got a call offering to recover lost money for a fee","End the call: it is likely the same scammers","After a scam, criminals often call again and offer to get your money back. That’s a second scam."]
     ]}
    ],
    apply:{intro:"Leave your accounts clean and your plan ready.", tasks:[

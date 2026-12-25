@@ -130,22 +130,22 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l1-x1", after:1, type:"sort", q:"Sort each part by its **main** job.", buckets:["Input","Processing","Storage","Output"], items:[
-        {t:"Microphone", b:0, why:"It turns your voice into data going into the computer."},
-        {t:"Webcam", b:0, why:"It captures images and sends them in."},
-        {t:"Processor", b:1, why:"It carries out the program’s instructions on the data."},
-        {t:"The laptop’s storage drive", b:2, why:"It keeps files when the power is off, which is storage."},
-        {t:"USB flash drive", b:2, why:"It keeps files you can carry to another computer. It doesn’t calculate or display anything."},
-        {t:"Printer", b:3, why:"It puts results onto paper, which is output."},
-        {t:"Headphones", b:3, why:"Sound comes out of the computer to you."}
+        {t:"Microphone", b:0, why:"The microphone turns your voice into data and sends it into the computer."},
+        {t:"Webcam", b:0, why:"The webcam captures images and sends them into the computer."},
+        {t:"Processor", b:1, why:"The processor carries out the program’s instructions on the data."},
+        {t:"The laptop’s storage drive", b:2, why:"The drive keeps your files even when the power is off."},
+        {t:"USB flash drive", b:2, why:"A flash drive keeps files that you can carry to another computer. It doesn’t calculate or display anything."},
+        {t:"Printer", b:3, why:"The printer puts the computer’s results onto paper."},
+        {t:"Headphones", b:3, why:"The sound goes from the computer to you, so headphones are an output device."}
       ], why:"Each part has a main job. Some parts (a touchscreen, a network connection) do two, but these seven each have one clear job."},
       {id:"t1u1-l1-x2", type:"sort", q:"Hardware or software?", buckets:["Hardware","Software"], items:[
-        {t:"Web browser", b:1, why:"A program: instructions you install and update, with nothing to touch."},
-        {t:"Charging cable", b:0, why:"A physical object."},
-        {t:"Operating system", b:1, why:"The main program that runs the device. It is software even though it comes already installed."},
-        {t:"Wi-Fi chip", b:0, why:"A physical part on the circuit board that sends and receives radio signals."},
-        {t:"Spreadsheet app", b:1, why:"A program you open to work with tables of numbers."},
-        {t:"Battery", b:0, why:"A physical part that stores electrical energy."},
-        {t:"A downloaded game", b:1, why:"Instructions and data on your storage. You can delete and reinstall it."}
+        {t:"Web browser", b:1, why:"A web browser is a program. You can install and update it, but you can’t touch it."},
+        {t:"Charging cable", b:0, why:"You can hold a charging cable in your hand, so it’s hardware."},
+        {t:"Operating system", b:1, why:"The operating system is the main program that runs the device. It’s software, even though it’s already installed when you buy the device."},
+        {t:"Wi-Fi chip", b:0, why:"The Wi-Fi chip is a physical part on the circuit board. It sends and receives radio signals."},
+        {t:"Spreadsheet app", b:1, why:"A spreadsheet app is a program that you open to work with tables of numbers."},
+        {t:"Battery", b:0, why:"The battery is a physical part that stores electrical energy."},
+        {t:"A downloaded game", b:1, why:"A game is made of instructions and data on your storage. You can delete it and install it again."}
       ]},
       {id:"t1u1-l1-x3", after:3, type:"mcq", q:"Which of these are computers? Choose all that apply.", options:[
         {t:"A smartwatch", ok:true, why:"It has a processor, memory, storage and an operating system, and it runs apps."},
@@ -155,11 +155,11 @@ ICA.addUnit({
         {t:"A wind-up mechanical clock", why:"Gears keep time, but there is no program and no data processing. It can’t be programmed to do anything else."}
       ], why:"A computer follows stored instructions to process data. Screens and keyboards are optional."},
       {id:"t1u1-l1-x4", type:"order", q:"Priya sends a voice message to her community group. Put what happens in order.", items:[
-        {t:"She holds the record button and speaks into the microphone", why:"Input comes first: the microphone turns sound into a signal."},
-        {t:"The processor turns the sound into digital data and makes it smaller", why:"Processing: the program converts and shrinks the recording."},
-        {t:"The message is saved in her phone’s storage", why:"Storage: the file is kept so it can be sent and replayed."},
-        {t:"The phone sends it over the network to a server", why:"Output to the network: the data leaves her phone."},
-        {t:"A friend’s phone downloads it and plays it through the speaker", why:"Finally, output to a person, on another computer."}
+        {t:"She holds the record button and speaks into the microphone", why:"Input comes first: the microphone turns the sound of her voice into a signal."},
+        {t:"The processor turns the sound into digital data and makes it smaller", why:"This step is processing: the program converts the recording and makes it smaller."},
+        {t:"The message is saved in her phone’s storage", why:"This step is storage: the file is kept so that it can be sent and played again."},
+        {t:"The phone sends it over the network to a server", why:"This step is output: the data leaves her phone and goes to the network."},
+        {t:"A friend’s phone downloads it and plays it through the speaker", why:"The last step is output again: the friend’s phone turns the data back into sound."}
       ]},
       {id:"t1u1-l1-x5", type:"mcq", q:"Lucía taps “Back up photos to the cloud”. Physically, where do her photos end up?", options:[
         {t:"On storage in servers in the company’s data centers", ok:true, why:"The cloud is other organizations’ computers that you reach over the internet. Her photos are real files on real drives."},
@@ -169,8 +169,8 @@ ICA.addUnit({
       ]},
       {id:"t1u1-l1-x6", type:"match", q:"Match each problem to the job that is most likely failing.", pairs:[
         ["Letters you type don’t appear anywhere","Input","Nothing is getting into the computer. Check the keyboard connection or battery first."],
-        ["“Storage full: can’t save photo”","Storage","The camera and processor work; there is no room left to keep the file."],
-        ["Screen stays black but you hear the start-up sound","Output","The computer is running (you hear it). The picture isn’t reaching you."],
+        ["“Storage full: can’t save photo”","Storage","The camera and the processor still work, but there’s no room left to keep the photo."],
+        ["Screen stays black but you hear the start-up sound","Output","You can hear the computer, so it’s running. Only the picture isn’t reaching you."],
         ["Everything freezes when many apps are open","Processing","The processor and working memory are overloaded by too much running at once."]
       ]},
       {id:"t1u1-l1-x7", type:"explain", q:"Explain to a friend why asking “which of the four jobs is failing?” is a good first step when a device misbehaves. Use one example.", prompt:"Every device does four jobs…", hint:"Name the four jobs, then think about what a black screen with a working start-up sound tells you.", model:"Every device does four jobs. Input brings information in. Processing follows instructions to work on it. Storage keeps it for later. Output gives you the result. If you work out which job is failing, you know where to look first instead of guessing. For example, a laptop’s screen stays black, but you hear the start-up sound. Processing is clearly working, so the problem is output: check the screen, its brightness or the display cable.", points:["Names the four jobs: input, processing, storage, output", "Says it tells you where to look first instead of guessing", "Gives an example and matches it to the right job"]}
@@ -274,17 +274,17 @@ ICA.addUnit({
         {t:"How much mobile data he can use each month", why:"That depends on his phone plan, not on the phone itself."}
       ], why:"In everyday speech people say “memory” for both, but on a spec sheet RAM and storage are different parts."},
       {id:"t1u1-l2-x2", type:"sort", q:"Does each statement describe RAM or storage?", buckets:["RAM","Storage"], items:[
-        {t:"Empties when the power goes off", b:0, why:"RAM is volatile: it needs power to hold data."},
+        {t:"Empties when the power goes off", b:0, why:"RAM needs power to hold data, so it’s empty after the power goes off."},
         {t:"Still has your photos after a restart", b:1, why:"Storage keeps data without power."},
-        {t:"Holds the apps and tabs you have open right now", b:0, why:"Open work is in RAM so the processor can reach it fast."},
+        {t:"Holds the apps and tabs you have open right now", b:0, why:"The things you have open are in RAM, because the processor can reach them quickly there."},
         {t:"Where the operating system is installed", b:1, why:"The OS is kept in storage and loaded into RAM when the device starts."},
-        {t:"Running short makes the device slow when many things are open", b:0, why:"Too little RAM forces the system to juggle, which feels slow."},
-        {t:"Running short gives “can’t install update” messages", b:1, why:"Updates need free space in storage."}
+        {t:"Running short makes the device slow when many things are open", b:0, why:"When there isn’t enough RAM, the system has to keep moving data in and out, and that feels slow."},
+        {t:"Running short gives “can’t install update” messages", b:1, why:"Updates have to be saved on the device, so they need free storage."}
       ]},
-      {id:"t1u1-l2-x9", after:2, type:"number", q:"Priya’s laptop has **8 GB** of RAM. In this example, the operating system uses **3 GB** and her music app uses **1 GB**. Each browser tab uses about **0.5 GB**. About how many tabs can she open before RAM is full?", answer:8, tol:0, unit:"tabs", why:"Room left: 8 − 3 − 1 = 4 GB. Then 4 ÷ 0.5 = **8 tabs**.", wrongs:[
-        {v:16, tol:0, why:"That divides all 8 GB by 0.5. The operating system and the music app need their share first: 8 − 3 − 1 = 4 GB is left."},
-        {v:10, tol:0, why:"That takes away only the operating system (8 − 3 = 5 GB). Take away the music app’s 1 GB too."},
-        {v:2, tol:0, why:"That multiplies 4 by 0.5. To find how many tabs fit, divide the room left by the size of one tab: 4 ÷ 0.5 = 8."}
+      {id:"t1u1-l2-x9", after:2, type:"number", q:"Priya’s laptop has **8 GB** of RAM. In this example, the operating system uses **3 GB** and her music app uses **1 GB**. Each browser tab uses about **0.5 GB**. About how many tabs can she open before RAM is full?", answer:8, tol:0, unit:"tabs", why:"First, find the room that’s left: 8 − 3 − 1 = 4 GB. Then divide it by the size of one tab: 4 ÷ 0.5 = **8 tabs**.", wrongs:[
+        {v:16, tol:0, why:"You divided all 8 GB by 0.5. The operating system and the music app need their share first: 8 − 3 − 1 = 4 GB is left."},
+        {v:10, tol:0, why:"You took away only the operating system (8 − 3 = 5 GB). Take away the music app’s 1 GB, too."},
+        {v:2, tol:0, why:"You multiplied 4 by 0.5. To find how many tabs fit, divide the room left by the size of one tab: 4 ÷ 0.5 = 8."}
       ], hint2:"First take away what the operating system and the music app use. Then divide what is left by 0.5."},
       {id:"t1u1-l2-x4", type:"mcq", q:"Hana’s laptop is very slow during video calls. A built-in tool that shows how busy the laptop is (Task Manager, which Lesson 10 shows you) says **Memory 95% used**. Her storage settings show the drive is only **40% full**. What is most likely to help right away?", options:[
         {t:"Close browser tabs and apps she isn’t using during the call", ok:true, why:"Memory (RAM) is nearly full, so freeing RAM gives the call room to run."},
@@ -386,22 +386,22 @@ ICA.addUnit({
         ["CPU","The cook who follows the recipe","The CPU carries out instructions, one tiny step at a time."],
         ["RAM","The countertop where today’s ingredients are laid out","RAM holds what is in use right now. Like a countertop wiped at the end of the day, it is cleared when the power goes off."],
         ["SSD or hard disk","The pantry that keeps food for later","Storage keeps things even when the power is off, like food kept in the pantry overnight."],
-        ["Motherboard","The corridors and wiring that connect every room","It connects every part so they can pass data and power."],
-        ["Fan and heat pipes","The kitchen’s ventilation","Cooling carries away heat so the processor doesn’t have to slow down."]
+        ["Motherboard","The corridors and wiring that connect every room","The motherboard connects every part, so the parts can pass data and power to each other."],
+        ["Fan and heat pipes","The kitchen’s ventilation","The fan and heat pipes carry heat away, so the processor doesn’t have to slow down."]
       ]},
       {id:"t1u1-l2-x7", type:"sort", q:"SSD or hard disk drive (HDD)?", buckets:["SSD","HDD"], items:[
-        {t:"Stores data on spinning magnetic disks", b:1, why:"That is how a hard disk works, with a moving read arm."},
-        {t:"No moving parts", b:0, why:"An SSD uses flash memory chips."},
-        {t:"Usually cheaper for the same space, so popular for big backup drives", b:1, why:"Hard disks still give the most space for the money."},
+        {t:"Stores data on spinning magnetic disks", b:1, why:"A hard disk keeps data on spinning disks, and a moving arm reads it."},
+        {t:"No moving parts", b:0, why:"An SSD stores data on flash memory chips, so nothing inside it has to move."},
+        {t:"Usually cheaper for the same space, so popular for big backup drives", b:1, why:"You still get the most space for your money with a hard disk."},
         {t:"Makes a laptop start up and open apps much faster", b:0, why:"SSDs are many times faster than hard disks."},
-        {t:"More easily damaged if dropped while running", b:1, why:"The moving arm and spinning disks are sensitive to knocks."},
-        {t:"Same family of technology as a USB stick", b:0, why:"Both use flash memory."}
+        {t:"More easily damaged if dropped while running", b:1, why:"A hard disk has a moving arm and spinning disks, and a knock can damage them."},
+        {t:"Same family of technology as a USB stick", b:0, why:"SSDs and USB sticks both use flash memory."}
       ]},
-      {id:"t1u1-l6-x1", type:"number", q:"Sione’s laptop has a **512 GB** SSD. **64 GB** is free. What percentage of the storage is free?", answer:12.5, tol:0.1, unit:"%", why:"64 ÷ 512 = 0.125. Then 0.125 × 100 = **12.5%**. That is just above a tenth, so it is a good moment to tidy up.", wrongs:[
-        {v:800, tol:1, why:"That divides 512 by 64 and multiplies by 100. Divide the free space by the total: 64 ÷ 512."},
-        {v:0.125, tol:0.001, why:"That is the share as a decimal. Multiply by 100 to turn it into a percentage."},
-        {v:87.5, tol:0.1, why:"That is the share that is **used** (448 of 512). The question asks how much is free."},
-        {v:8, tol:0, why:"That is 512 ÷ 64, which says the total is 8 times the free space. Divide 64 by 512 and multiply by 100 instead."}
+      {id:"t1u1-l6-x1", type:"number", q:"Sione’s laptop has a **512 GB** SSD. **64 GB** is free. What percentage of the storage is free?", answer:12.5, tol:0.1, unit:"%", why:"64 ÷ 512 = 0.125. Then 0.125 × 100 = **12.5%**. Only a little more than a tenth of the storage is free, so this is a good time to tidy up.", wrongs:[
+        {v:800, tol:1, why:"You divided 512 by 64 and multiplied by 100. Divide the free space by the total instead: 64 ÷ 512."},
+        {v:0.125, tol:0.001, why:"0.125 is the right share, but as a decimal. Multiply it by 100 to turn it into a percentage."},
+        {v:87.5, tol:0.1, why:"87.5% is the share that is **used** (448 of 512). The question asks how much is free."},
+        {v:8, tol:0, why:"You divided 512 by 64, which shows that the total is 8 times the free space. Divide 64 by 512 and multiply by 100 instead."}
       ], hint2:"Free ÷ total, then × 100."},
       {id:"t1u1-l6-x2", type:"mcq", q:"Fatima wants a laptop for writing, spreadsheets, video calls and watching movies. A salesperson says she needs a dedicated graphics card. Is that right?", options:[
         {t:"No. Integrated graphics handle these tasks, and a dedicated GPU adds cost, heat and battery drain", ok:true, why:"Integrated graphics are built for everyday work and video. A dedicated GPU helps with games, 3D design and heavy video editing."},
@@ -513,8 +513,8 @@ ICA.addUnit({
       {id:"t1u1-l7-x1", after:1, type:"match", q:"Match each connection to the job it is best known for.", pairs:[
         ["HDMI","Sending picture and sound to a TV or monitor","HDMI carries video and audio to screens and projectors."],
         ["Bluetooth","Connecting wireless headphones that you paired once","Bluetooth is short-range radio for nearby devices."],
-        ["Ethernet","A wired network connection to a router","The cable with a clip plugs into the router for a steady connection."],
-        ["USB-A","A flat USB stick or an older mouse","The flat rectangle plug fits only one way up."],
+        ["Ethernet","A wired network connection to a router","An Ethernet cable has a clip and plugs into the router, so the connection is steady."],
+        ["USB-A","A flat USB stick or an older mouse","USB-A is the flat, rectangular plug that fits only one way up."],
         ["Wi-Fi","Joining a wireless network and the internet","Wi-Fi connects you by radio to a nearby router."]
       ]},
       {id:"t1u1-l2-x6", after:1, type:"mcq", q:"Leo forgets his laptop charger. He plugs his laptop into his small USB-C phone charger instead. The plug fits, but the laptop charges very slowly. What is the most likely reason?", options:[
@@ -633,27 +633,27 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l3-x9", type:"number", q:"What is binary **1010** as an ordinary number?", answer:10, tol:0, unit:"", why:"The places, from the right, are worth 1, 2, 4 and 8. The 1s are in the 8 place and the 2 place: 8 + 2 = **10**.", wrongs:[
-        {v:1010, tol:0, why:"That reads the digits as an ordinary number. In binary, each place is worth twice the place to its right: 8, 4, 2, 1."},
-        {v:5, tol:0, why:"That reads the places from the wrong end (1, 2, 4, 8 from the left). The right-hand place is worth 1."},
-        {v:2, tol:0, why:"That counts the 1s. Add the values of the places that have a 1 instead: 8 + 2."}
+        {v:1010, tol:0, why:"You read the digits as an ordinary number. In binary, each place is worth twice as much as the place to its right: 8, 4, 2, 1."},
+        {v:5, tol:0, why:"You read the places from the wrong end (1, 2, 4, 8 from the left). The place on the right is worth 1."},
+        {v:2, tol:0, why:"You counted the 1s. Add the values of the places that have a 1 instead: 8 + 2."}
       ], hint2:"Write 8, 4, 2, 1 above the four digits, then add the places that have a 1."},
       {id:"t1u1-l3-x11", type:"order", q:"Put these units in order, from the smallest to the biggest.", items:[
-        {t:"bit", why:"The smallest unit: one 0 or 1."},
-        {t:"byte", why:"8 bits."},
-        {t:"kilobyte (kB)", why:"1,000 bytes."},
-        {t:"megabyte (MB)", why:"1,000 kB, or a million bytes."},
-        {t:"gigabyte (GB)", why:"1,000 MB, or a billion bytes."},
-        {t:"terabyte (TB)", why:"1,000 GB, or a trillion bytes."}
+        {t:"bit", why:"A bit is the smallest unit. It’s a single 0 or 1."},
+        {t:"byte", why:"A byte is 8 bits."},
+        {t:"kilobyte (kB)", why:"A kilobyte is 1,000 bytes."},
+        {t:"megabyte (MB)", why:"A megabyte is 1,000 kB, or a million bytes."},
+        {t:"gigabyte (GB)", why:"A gigabyte is 1,000 MB, or a billion bytes."},
+        {t:"terabyte (TB)", why:"A terabyte is 1,000 GB, or a trillion bytes."}
       ]},
       {id:"t1u1-l3-x10", type:"sort", q:"Is each number counting **bits** (small b) or **bytes** (big B)?", buckets:["Bits","Bytes"], items:[
         {t:"“300 Mbps” on an internet plan", b:0, why:"The small b means bits. Internet speeds are sold in bits per second."},
         {t:"“4.2 MB” next to a photo", b:1, why:"The big B means bytes. File sizes are counted in bytes."},
-        {t:"“256 GB” on a phone box", b:1, why:"Storage is measured in bytes: capital B."},
-        {t:"“1 Gbps” fiber plan", b:0, why:"Gbps is gigabits per second: a speed, so bits."},
-        {t:"“12 kB” for a short email", b:1, why:"A file size, so bytes."}
-      ], why:"Look at the letter case: b is bits, B is bytes. Speeds use bits; sizes use bytes."},
-      {id:"t1u1-l3-x1", type:"number", q:"Sione has **64 GB** free on his phone. His photos average **4 MB** each. Using decimal units (1 GB = 1,000 MB), about how many more photos fit?", answer:16000, tol:0, unit:"photos", why:"64 GB = 64 × 1,000 = 64,000 MB. Then 64,000 MB ÷ 4 MB = **16,000 photos**.", wrongs:[
-        {v:16384, tol:0, why:"That uses 1 GB = 1,024 MB. The question asks for decimal units, so use 1,000."},
+        {t:"“256 GB” on a phone box", b:1, why:"Storage is measured in bytes, so the B is a capital letter."},
+        {t:"“1 Gbps” fiber plan", b:0, why:"Gbps means gigabits per second. It’s a speed, so it counts bits."},
+        {t:"“12 kB” for a short email", b:1, why:"12 kB is a file size, and file sizes are counted in bytes."}
+      ], why:"Look at the letter: a small b means bits, and a capital B means bytes. Speeds are given in bits, and sizes are given in bytes."},
+      {id:"t1u1-l3-x1", type:"number", q:"Sione has **64 GB** free on his phone. His photos average **4 MB** each. Using decimal units (1 GB = 1,000 MB), about how many more photos fit?", answer:16000, tol:0, unit:"photos", why:"First, turn gigabytes into megabytes: 64 × 1,000 = 64,000 MB. Then divide by the size of one photo: 64,000 MB ÷ 4 MB = **16,000 photos**.", wrongs:[
+        {v:16384, tol:0, why:"You used 1 GB = 1,024 MB. The question asks for decimal units, so use 1,000."},
         {v:16, tol:0, why:"You divided 64 by 4 without converting GB to MB first. 64 GB is 64,000 MB."},
         {v:128000, tol:0, why:"You multiplied by 8. That converts bytes to bits, which only matters for speeds. Both sizes here are already in bytes."},
         {v:2000, tol:0, why:"You divided by 8. There is no bits-to-bytes step here: both sizes are in bytes."}
@@ -762,14 +762,14 @@ ICA.addUnit({
       ]}
     ],
     try:[
-      {id:"t1u1-l3-x4", type:"number", q:"Mei’s internet plan is **200 Mbps**. What is the fastest a download could possibly show, in **MB/s**?", answer:25, tol:0, unit:"MB/s", why:"Megabits to megabytes: divide by 8. 200 ÷ 8 = **25 MB/s**. Real downloads will usually be a little slower.", wrongs:[
+      {id:"t1u1-l3-x4", type:"number", q:"Mei’s internet plan is **200 Mbps**. What is the fastest a download could possibly show, in **MB/s**?", answer:25, tol:0, unit:"MB/s", why:"To turn megabits into megabytes, divide by 8: 200 ÷ 8 = **25 MB/s**. Real downloads are usually a little slower.", wrongs:[
         {v:200, tol:0, why:"Mbps and MB/s aren’t the same unit. There are 8 bits in a byte, so divide by 8."},
         {v:1600, tol:0, why:"You multiplied by 8. Going from bits to bytes gives a smaller number, because a byte is the bigger unit."}
       ]},
-      {id:"t1u1-l3-x2", after:2, type:"number", q:"Kenji downloads a **3 GB** game update on a **100 Mbps** connection. At best, how many **minutes** will it take? (Use 1 GB = 1,000 MB.)", answer:4, tol:0.05, unit:"minutes", why:"3 GB = 3,000 MB. In bits: 3,000 × 8 = 24,000 megabits. 24,000 ÷ 100 Mbps = 240 seconds = **4 minutes**.", wrongs:[
-        {v:0.5, tol:0.01, why:"That forgets the ×8. 3,000 MB ÷ 100 = 30 seconds treats megabits as megabytes. A byte is 8 bits, so it takes 8 times longer."},
+      {id:"t1u1-l3-x2", after:2, type:"number", q:"Kenji downloads a **3 GB** game update on a **100 Mbps** connection. At best, how many **minutes** will it take? (Use 1 GB = 1,000 MB.)", answer:4, tol:0.05, unit:"minutes", why:"3 GB is 3,000 MB, and 3,000 × 8 = 24,000 megabits. Now divide by the speed: 24,000 ÷ 100 Mbps = 240 seconds, or **4 minutes**.", wrongs:[
+        {v:0.5, tol:0.01, why:"You forgot to multiply by 8. If you calculate 3,000 MB ÷ 100 = 30 seconds, you treat megabits as megabytes. A byte is 8 bits, so the download takes 8 times longer."},
         {v:240, tol:0, why:"240 is right, but in **seconds**. The question asks for minutes: 240 ÷ 60 = 4."},
-        {v:30, tol:0, why:"That is 3,000 ÷ 100 in seconds, without the ×8. Convert megabytes to megabits first."}
+        {v:30, tol:0, why:"You calculated 3,000 ÷ 100, which gives seconds, and you left out the × 8. Turn the megabytes into megabits first."}
       ]},
       {id:"t1u1-l3-x3", type:"number", q:"Dmitri buys a laptop with a **512 GB** SSD (as printed on the box, 512,000,000,000 bytes). Windows shows sizes in binary units (dividing by 1,024 three times) but labels them “GB”. About what total size will Windows show? Give one decimal place. (The shortcut × 0.93 gets you close.)", answer:476.8, tol:0.9, unit:"“GB”", why:"512,000,000,000 ÷ (1,024 × 1,024 × 1,024) = 512,000,000,000 ÷ 1,073,741,824 ≈ **476.8**. The shortcut gives 512 × 0.93 ≈ 476.2, which is close. Windows shows about 476 GB. Nothing is missing: it is the same number of bytes on a different ruler.", wrongs:[
         {v:512, tol:0, why:"That’s the box figure in decimal GB. Windows divides by 1,024 at each step, so the number comes out smaller."},
@@ -783,16 +783,16 @@ ICA.addUnit({
         {t:"Her plan must really be 6 Mbps", why:"6 Mbps would give only about 0.75 MB/s. Her download is much faster than that."}
       ]},
       {id:"t1u1-l3-x6", type:"match", q:"Match each unit to what it means.", pairs:[
-        ["bit","A single 0 or 1","The smallest unit of data: one binary digit."],
+        ["bit","A single 0 or 1","A bit is the smallest unit of data. It’s one binary digit, 0 or 1."],
         ["byte","8 bits","Bits are grouped in eights to make a byte."],
         ["MB (megabyte, decimal)","1,000,000 bytes","Decimal SI prefixes go up by 1,000 at each step."],
-        ["GiB (gibibyte)","1,073,741,824 bytes","A binary prefix: 1,024 × 1,024 × 1,024 bytes."],
-        ["Mbps","Millions of bits per second","A speed, with a lowercase b for bits. Divide by 8 for MB/s."]
+        ["GiB (gibibyte)","1,073,741,824 bytes","“Gi” is a binary prefix, so a gibibyte is 1,024 × 1,024 × 1,024 bytes."],
+        ["Mbps","Millions of bits per second","Mbps is a speed, and the lowercase b means bits. Divide it by 8 to get MB/s."]
       ]},
       {id:"t1u1-l3-x7", type:"sort", q:"Does each size count in steps of **1,000** (decimal) or **1,024** (binary)?", buckets:["Steps of 1,000","Steps of 1,024"], items:[
-        {t:"“1 TB” printed on an external drive’s box", b:0, why:"Drive makers use decimal SI units."},
-        {t:"A size shown as “GiB”", b:1, why:"The “i” marks an IEC binary prefix."},
-        {t:"A file size shown in macOS Finder", b:0, why:"Current macOS counts in decimal, matching the box."},
+        {t:"“1 TB” printed on an external drive’s box", b:0, why:"Companies that make drives use decimal units, so 1 TB is 1,000 GB."},
+        {t:"A size shown as “GiB”", b:1, why:"The “i” in GiB shows that the unit is binary."},
+        {t:"A file size shown in macOS Finder", b:0, why:"Current versions of macOS count in decimal units, so the size matches the one on the box."},
         {t:"A drive size shown in Windows File Explorer", b:1, why:"Windows calculates in binary units, even though it labels them “GB”."},
         {t:"“16 GB” of RAM", b:1, why:"RAM sizes are counted in binary units, so 16 GB of RAM is really 16 GiB."},
         {t:"“MiB” in a Linux disk tool", b:1, why:"MiB is the binary mebibyte, 1,048,576 bytes."}
@@ -912,19 +912,19 @@ ICA.addUnit({
       {id:"t1u1-l4-x1", type:"match", q:"Match each operating system to the devices it typically runs on.", pairs:[
         ["Windows","PCs and laptops from many different makers","Microsoft licenses Windows to many computer makers."],
         ["macOS","Mac computers only","Apple makes macOS for its own computers."],
-        ["ChromeOS","Chromebooks","Google’s browser-centered OS runs on Chromebooks from several makers."],
-        ["iOS","iPhone","Apple’s phone operating system."],
-        ["Android","Phones and tablets from many makers","Google develops Android; makers customize it for their devices."],
+        ["ChromeOS","Chromebooks","ChromeOS is Google’s operating system. It’s built around the browser, and it runs on Chromebooks from several makers."],
+        ["iOS","iPhone","iOS is the operating system that Apple makes for its phones."],
+        ["Android","Phones and tablets from many makers","Google develops Android, and phone makers change it for their own devices."],
         ["Linux","Most web servers, and PCs of people who install it","Linux is free and open source, and very common on servers."]
       ]},
       {id:"t1u1-l4-x2", type:"sort", q:"Is each task done by the **operating system** or by an **app**?", buckets:["Operating system","App"], items:[
-        {t:"Decides which program gets the processor next", b:0, why:"Sharing out the processor is a core OS job."},
-        {t:"Edits a photo’s colors", b:1, why:"That’s the task a photo-editing app exists for."},
-        {t:"Talks to the printer through its driver", b:0, why:"Apps ask the OS to print; the OS uses the driver."},
-        {t:"Keeps track of where each file is stored", b:0, why:"File management is an OS job."},
-        {t:"Plays a podcast episode", b:1, why:"A podcast or audio app does that, using the OS to reach the speakers."},
-        {t:"Checks your password when you sign in to the device", b:0, why:"Managing user accounts and sign-in is an OS job."},
-        {t:"Calculates totals in a budget spreadsheet", b:1, why:"That’s the spreadsheet app’s job."}
+        {t:"Decides which program gets the processor next", b:0, why:"Many programs want to use the processor at the same time, and the operating system decides which one goes next."},
+        {t:"Edits a photo’s colors", b:1, why:"Editing colors is what a photo-editing app is made for."},
+        {t:"Talks to the printer through its driver", b:0, why:"An app asks the operating system to print, and the operating system uses the printer’s driver."},
+        {t:"Keeps track of where each file is stored", b:0, why:"The operating system manages all the files on the device."},
+        {t:"Plays a podcast episode", b:1, why:"A podcast app plays the episode. It only uses the operating system to reach the speakers."},
+        {t:"Checks your password when you sign in to the device", b:0, why:"The operating system manages the user accounts, so it also checks your password."},
+        {t:"Calculates totals in a budget spreadsheet", b:1, why:"The spreadsheet app does the calculating."}
       ]},
       {id:"t1u1-l4-x6", type:"mcq", q:"Dmitri uses an **administrator** account every day. He opens an email attachment that tries to install software for all users. If he had been using a **standard** account, what would most likely happen?", options:[
         {t:"Windows would ask for an administrator password first", ok:true, why:"Standard accounts can’t make system-wide changes without an administrator’s password. An administrator only sees a box with Yes and No buttons, which is easy to click through. The password prompt gives him a real chance to stop."},
@@ -1027,11 +1027,11 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l9-x1", type:"sort", q:"Installed app or web app?", buckets:["Installed app","Web app"], items:[
-        {t:"You open a web address and start typing a document, with nothing to download", b:1, why:"It runs in the browser and loads from a server."},
-        {t:"You tap Get in the App Store, and an icon appears on the Home Screen", b:0, why:"It is downloaded onto the device and runs from its storage."},
+        {t:"You open a web address and start typing a document, with nothing to download", b:1, why:"A web app runs in the browser and loads from a server, so you don’t install anything."},
+        {t:"You tap Get in the App Store, and an icon appears on the Home Screen", b:0, why:"An app from the App Store is downloaded onto the device and runs from its storage."},
         {t:"It keeps working on a plane with no internet", b:0, why:"Installed apps usually work offline. Web apps usually need a connection."},
-        {t:"You always get the newest version, without installing updates", b:1, why:"A web app is updated on the server."},
-        {t:"It uses several hundred MB of your phone’s storage", b:0, why:"Installed apps take storage. A web app uses very little."}
+        {t:"You always get the newest version, without installing updates", b:1, why:"A web app is updated on the server, so you get the newest version each time you open it."},
+        {t:"It uses several hundred MB of your phone’s storage", b:0, why:"An installed app takes up space on your phone. A web app uses very little."}
       ]},
       {id:"t1u1-l4-x3", type:"mcq", q:"Oluwaseun wants a free PDF reader for his Windows laptop. Which is the safest way to get one?", options:[
         {t:"Install it from the Microsoft Store, or from the developer’s official website reached by typing its address", ok:true, why:"Official stores and the developer’s own website are the trusted places. Typing the address yourself avoids look-alike sites."},
@@ -1047,11 +1047,11 @@ ICA.addUnit({
         {t:"Your precise location, all the time", why:"A photo editor has no need to track you all the time."}
       ], why:"For each request ask: does this app need it to do its job?"},
       {id:"t1u1-l4-x5", type:"order", q:"Put these steps for installing a new app safely in order.", items:[
-        {t:"Decide what you need the app to do and check it supports your operating system", why:"Start with the need, so you don’t install something that won’t run."},
-        {t:"Find it in the official app store or on the developer’s official site", why:"Choose a trustworthy source before downloading anything."},
-        {t:"Check the developer name, recent reviews and the permissions it asks for", why:"Look-alike apps exist even in official stores."},
-        {t:"Install it. Answer any administrator prompt only because you started this install", why:"A prompt you expected is fine; an unexpected one is a warning."},
-        {t:"Open it, review its permissions and turn on updates", why:"Reduce permissions to what it needs, and keep it updated."}
+        {t:"Decide what you need the app to do and check it supports your operating system", why:"First, know what you need. Then you won’t install an app that doesn’t run on your device."},
+        {t:"Find it in the official app store or on the developer’s official site", why:"Choose a source that you can trust before you download anything."},
+        {t:"Check the developer name, recent reviews and the permissions it asks for", why:"There are fake apps that look like the real ones, even in official stores."},
+        {t:"Install it. Answer any administrator prompt only because you started this install", why:"If you started the installation, the prompt is fine. If a prompt appears that you didn’t expect, don’t accept it."},
+        {t:"Open it, review its permissions and turn on updates", why:"Turn off the permissions that the app doesn’t need, and keep the app updated."}
       ]}
     ],
     apply:{
@@ -1164,18 +1164,18 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l5-x1", type:"order", q:"Amara’s accounting app has frozen. Put the first-aid steps in a sensible order.", items:[
-        {t:"Wait a minute in case it recovers, and note any message on screen", why:"Apps sometimes catch up, and the message will help later."},
-        {t:"Try to close the app normally", why:"The gentlest option first."},
-        {t:"Force it to close (End task or Force Quit)", why:"If it won’t close normally, end it. Unsaved work in that app may be lost."},
+        {t:"Wait a minute in case it recovers, and note any message on screen", why:"An app sometimes starts working again by itself. If it doesn’t, the message on the screen will help you later."},
+        {t:"Try to close the app normally", why:"Closing the app normally is the safest way, so try that first."},
+        {t:"Force it to close (End task or Force Quit)", why:"If the app won’t close normally, force it to close. You may lose work that you haven’t saved in that app."},
         {t:"Restart the device", why:"If the problem comes back, a restart clears memory and reloads everything."},
-        {t:"Check for updates to the app and the operating system", why:"A known bug may already be fixed."},
-        {t:"Search the exact error message or contact the app’s support", why:"Once the simple fixes are done, look for specific help."}
+        {t:"Check for updates to the app and the operating system", why:"The problem may be a known bug that an update has already fixed."},
+        {t:"Search the exact error message or contact the app’s support", why:"If the simple steps didn’t help, look for help with this exact problem."}
       ]},
       {id:"t1u1-l5-x9", after:3, type:"match", q:"Each device is completely frozen: the screen doesn’t respond. Match it to the right force restart.", pairs:[
-        ["iPhone with Face ID","Volume up, volume down, then hold the side button until the Apple logo","Apple’s force restart is three button steps, with the last one held."],
-        ["Samsung phone","Hold the side key and volume down together","Samsung documents this pair of buttons for a frozen phone."],
-        ["Mac","Hold the power button for up to 10 seconds, then press it again","Apple says to hold it until the Mac turns off."],
-        ["Windows laptop","Hold the power button until it turns off, then press it again","Holding the power button forces it off. Unsaved work is lost."]
+        ["iPhone with Face ID","Volume up, volume down, then hold the side button until the Apple logo","On an iPhone with Face ID, you press three buttons one after the other, and you hold the last one."],
+        ["Samsung phone","Hold the side key and volume down together","Samsung recommends these two buttons for a frozen phone."],
+        ["Mac","Hold the power button for up to 10 seconds, then press it again","Apple says that you should hold the button until the Mac turns off."],
+        ["Windows laptop","Hold the power button until it turns off, then press it again","When you hold the power button, the laptop is forced to turn off. You lose any work that isn’t saved."]
       ]},
       {id:"t1u1-l5-x10", after:3, type:"mcq", q:"Mei’s Android phone was working, but now the screen ignores every touch, and the buttons inside apps do nothing. What should she do first?", options:[
         {t:"Press and hold the power button until the phone restarts", ok:true, why:"A normal restart needs the screen. Holding the power button forces a restart without it. Google says it can take up to about a minute."},
@@ -1317,19 +1317,19 @@ ICA.addUnit({
     ],
     try:[
       {id:"t1u1-l5-x3", type:"sort", q:"Priya needs space on her laptop. Sort each item.", buckets:["Usually safe to remove","Don’t delete (or back up first)"], items:[
-        {t:"Old installer files in Downloads", b:0, why:"Once the app is installed, its installer is usually no longer needed."},
-        {t:"Items already in the Recycle Bin or Trash", b:0, why:"You already chose to delete them. Emptying the bin actually frees the space."},
-        {t:"Apps she hasn’t used for a year", b:0, why:"They can be reinstalled from the official store later if needed."},
-        {t:"The only copy of her family videos", b:1, why:"Back them up (for example to an external drive or cloud storage) before removing them from the laptop."},
+        {t:"Old installer files in Downloads", b:0, why:"After the app is installed, you usually don’t need its installer anymore."},
+        {t:"Items already in the Recycle Bin or Trash", b:0, why:"She has already decided to delete these files. The space is only free after she empties the bin."},
+        {t:"Apps she hasn’t used for a year", b:0, why:"She can install these apps again from the official store if she needs them later."},
+        {t:"The only copy of her family videos", b:1, why:"If she deletes the only copy, the videos are gone. She should first copy them to an external drive or cloud storage."},
         {t:"Unfamiliar files inside the Windows system folder", b:1, why:"System files keep Windows running. Deleting them can stop the computer from starting."},
-        {t:"Duplicate copies of photos already backed up elsewhere", b:0, why:"If a safe copy exists elsewhere, extra duplicates only take space."}
+        {t:"Duplicate copies of photos already backed up elsewhere", b:0, why:"There’s already a safe copy somewhere else, so the duplicates only take up space."}
       ]},
       {id:"t1u1-l5-x4", type:"match", q:"Match each symptom to the best first tool or action.", pairs:[
-        ["Laptop fan roaring and everything slow","Open Task Manager or Activity Monitor and sort by CPU","See what is using the processor before guessing."],
-        ["Phone battery empty by lunchtime","Check the Battery screen in Settings","It shows which apps used the most battery."],
-        ["“Not enough space to install update”","Open Storage settings and free some space","Updates need free storage."],
-        ["An error code appears on screen","Search the exact code in quotes with your system name","The exact code leads to specific, relevant answers."],
-        ["A burning smell from the charger","Unplug it if safe, stop using it and get help","Physical danger: stop first-aid steps and get professional help."]
+        ["Laptop fan roaring and everything slow","Open Task Manager or Activity Monitor and sort by CPU","Don’t guess. First, look at which app is using the processor."],
+        ["Phone battery empty by lunchtime","Check the Battery screen in Settings","The Battery screen shows which apps used the most battery."],
+        ["“Not enough space to install update”","Open Storage settings and free some space","An update has to be saved on the device, so it needs free storage."],
+        ["An error code appears on screen","Search the exact code in quotes with your system name","If you search for the exact code, you find answers about this problem and not about others."],
+        ["A burning smell from the charger","Unplug it if safe, stop using it and get help","A burning smell can mean danger. Stop trying to fix it yourself, and get professional help."]
       ]},
       {id:"t1u1-l5-x5", type:"spot", q:"Kenji sends this message to his workplace help desk. Tap the parts that actually help someone find the problem.", ask:"is a useful detail", parts:[
         {t:"Hi, my computer is broken.", flag:false, why:"Too vague: it doesn’t say what is wrong."},
@@ -1339,7 +1339,7 @@ ICA.addUnit({
         " ",{t:"It’s really annoying.", flag:false, why:"Understandable, but it doesn’t help anyone find the cause."},
         " ",{t:"I have already restarted twice.", flag:true, why:"Saying what you’ve tried saves the helper from repeating it."},
         " ",{t:"Please fix it ASAP!!", flag:false, why:"Urgency is fine to mention, but on its own it gives no information about the problem."}
-      ], why:"Device and system, the exact message, when it started, and what you’ve tried: that is a description someone can act on."},
+      ], why:"A helpful message names the device and its system, gives the exact error message, and says when the problem started and what you’ve already tried."},
       {id:"t1u1-l5-x6", type:"mcq", q:"While browsing, Fumiko sees a full-screen warning: “Your computer is infected! Call Microsoft Support now on this number.” What should she do?", options:[
         {t:"Not call, and close the browser tab or window", ok:true, why:"She can use Task Manager if it won’t close, and run her normal security scan if she’s worried. Microsoft says its error and warning messages never include a phone number. This is a tech support scam page, not a real infection report."},
         {t:"Call the number quickly before the infection spreads", why:"The number connects to scammers who try to get control of her computer or payment. Real Microsoft warnings don’t include phone numbers."},

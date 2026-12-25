@@ -253,11 +253,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u12-l1-x2", after:1, type:"match", q:"A travel-booking form collects these values. Match each one to the data type it should be stored as.", pairs:[
-      ["Number of tickets: 3","Integer","You count tickets in whole numbers and may add them up, so an integer fits."],
-      ["Bag weight: 4.75 kg","Float","A measurement with a decimal part is a float. (Prices are different: careful money code stores whole cents as integers.)"],
-      ["Postal code: 02134","String","A postal code is an identifier, not a quantity. As a string, its leading zero survives, and nobody adds postal codes together."],
-      ["“Send me reminders” checkbox","Boolean","A checkbox is either checked or not: exactly two values, true or false."],
-      ["Seat row: B","Character","A single letter is one character. (Many languages simply use a one-letter string for this.)"]
+      ["Number of tickets: 3","Integer","You can’t buy half a ticket, so the number is always whole. An integer fits."],
+      ["Bag weight: 4.75 kg","Float","4.75 has decimal places, so it’s stored as a float. (Prices are different: many programs store them as whole cents.)"],
+      ["Postal code: 02134","String","You never calculate with a postal code. As a string, it also keeps the zero at the beginning."],
+      ["“Send me reminders” checkbox","Boolean","A checkbox is either checked or not, so there are only two values: true or false."],
+      ["Seat row: B","Character","The seat row is only one letter. (Many languages use a string with one letter for this.)"]
     ]},
     {id:"t1u12-l1-x4", after:0, type:"spot", q:"Tap every value in this Python code that is a **string**.", ask:"is a string", mono:true, parts:[
       "name = ", {t:"\"Mei\"", flag:true, why:"Text inside quotation marks is a string."},
@@ -268,9 +268,9 @@ ICA.addUnit({
       "\nnote = ", {t:"\"7\"", flag:true, why:"Digits inside quotation marks are text. `\"7\" + \"7\"` gives `\"77\"`, not 14."}
     ], why:"In code, quotation marks are what make a value a string, whatever is inside them."},
     {id:"t1u12-l6-x1", after:3, type:"number", q:"Trace this program. What number does it show?\n\n`score = 10`\n`score = score + 5`\n`score = score * 2`\n`print(score)`", answer:30, tol:0, unit:"", why:"After line 1, `score` is 10. Line 2 stores 10 + 5 = 15. Line 3 stores 15 × 2 = 30. Each line works out the right side using the value stored so far.", wrongs:[
-      {v:20, tol:0, why:"That doubles the first value, 10. Line 2 has already changed `score` to 15 before line 3 runs."},
-      {v:15, tol:0, why:"That is the value after line 2. Line 3 then doubles it."},
-      {v:25, tol:0, why:"That adds 5 and then adds 10. Line 3 multiplies by 2: 15 × 2 = 30."}
+      {v:20, tol:0, why:"You doubled the first value, 10. But line 2 has already changed `score` to 15 before line 3 runs."},
+      {v:15, tol:0, why:"15 is the value after line 2. Line 3 then doubles it."},
+      {v:25, tol:0, why:"You added 5 and then 10. But line 3 multiplies by 2: 15 × 2 = 30."}
     ], hint2:"Write down the value of `score` after each line."},
     {id:"t1u12-l6-x2", after:2, type:"mcq", q:"What does `count = count + 1` do?", options:[
       {t:"Works out count + 1 and stores the result back in `count`", ok:true, why:"Right. `=` means store. The right side is worked out first with the old value, then the result replaces it."},
@@ -279,11 +279,11 @@ ICA.addUnit({
       {t:"Nothing, because the line is impossible", why:"It would be impossible in math, but in code `=` is an instruction to store, so it works."}
     ]},
     {id:"t1u12-l6-x3", after:2, type:"sort", q:"Which of these are good names for variables in Python?", buckets:["Good name","Won’t work or is unclear"], items:[
-      {t:"`total_price`", b:0, why:"Clear, with an underscore instead of a space."},
-      {t:"`loans_due`", b:0, why:"Says what the value means."},
-      {t:"`total price`", b:1, why:"Names can’t contain spaces. Python would read this as two separate names."},
-      {t:"`2nd_name`", b:1, why:"Names can’t start with a digit. `second_name` works."},
-      {t:"`x`", b:1, why:"It works, but it says nothing about the value. Six months later, nobody knows what `x` holds."}
+      {t:"`total_price`", b:0, why:"The name is clear, and it uses an underscore because spaces aren’t allowed."},
+      {t:"`loans_due`", b:0, why:"The name tells you what the value means."},
+      {t:"`total price`", b:1, why:"A name can’t have a space in it. Python would read this as two names."},
+      {t:"`2nd_name`", b:1, why:"A name can’t start with a digit, but `second_name` works."},
+      {t:"`x`", b:1, why:"Python accepts this name, but nobody will know later what `x` means."}
     ]}
    ],
    apply:{intro:"Use types and tracing on real things around you.", tasks:[
@@ -379,12 +379,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u12-l1-x3", after:0, type:"order", q:"Put these pseudocode lines in order, so the program counts how many library books are overdue and then shows the count.", items:[
-      {t:"SET overdue TO 0", why:"The counter must start at zero before the loop begins, or the count would be wrong."},
+      {t:"SET overdue TO 0", why:"The counter has to start at zero before the loop begins. Otherwise, the result would be wrong."},
       {t:"FOR EACH book IN the loans list", why:"The loop goes through every book once."},
-      {t:"IF the book’s due date is before today THEN", why:"Inside the loop, a branch asks a yes-or-no question about this one book."},
-      {t:"ADD 1 TO overdue", why:"Only overdue books reach this line, so the count goes up only for them."},
-      {t:"END IF, then END FOR", why:"The branch closes, then the loop closes once every book has been checked."},
-      {t:"DISPLAY overdue", why:"Show the result once, after the loop. Inside the loop it would show a running total for every book."}
+      {t:"IF the book’s due date is before today THEN", why:"For every book, the program asks a yes-or-no question: is the book overdue?"},
+      {t:"ADD 1 TO overdue", why:"The program gets to this line only if the book is overdue, so it counts only those."},
+      {t:"END IF, then END FOR", why:"First, the IF part ends. The loop ends when the program has checked every book."},
+      {t:"DISPLAY overdue", why:"The program shows the result once, after the loop. If this line were inside the loop, you’d see a number for every book."}
     ]},
     {id:"t1u12-l7-x1", after:1, type:"mcq", q:"What does this show?\n\n`temp = 18`\n`if temp > 20:`\n`    print(\"Open the window\")`\n`print(\"Check again later\")`", options:[
       {t:"Only `Check again later`", ok:true, why:"Right. 18 is not greater than 20, so the indented line is skipped. The last line isn’t indented, so it always runs."},
@@ -399,21 +399,21 @@ ICA.addUnit({
       {t:"An IndexError", why:"An IndexError comes only when the position doesn’t exist, such as `colors[3]` here."}
     ]},
     {id:"t1u12-l7-x3", after:3, type:"number", q:"Trace this program. What number does it show?\n\n`nums = [4, 1, 6]`\n`count = 0`\n`for n in nums:`\n`    if n > 3:`\n`        count = count + 1`\n`print(count)`", answer:2, tol:0, unit:"", why:"The loop looks at 4 (more than 3: count becomes 1), then 1 (not more than 3: no change), then 6 (more than 3: count becomes 2). It shows 2.", wrongs:[
-      {v:3, tol:0, why:"That counts every item. The `if` only adds 1 when the number is more than 3, and 1 isn’t."},
-      {v:11, tol:0, why:"That adds the numbers together. This loop counts how many pass the test; it doesn’t total them."},
-      {v:1, tol:0, why:"Check each item: both 4 and 6 are more than 3."}
+      {v:3, tol:0, why:"You counted all the numbers. The `if` adds 1 only when the number is more than 3, and 1 isn’t."},
+      {v:11, tol:0, why:"You added the numbers. But this loop only counts how many of them are more than 3."},
+      {v:1, tol:0, why:"Look at every number again. Both 4 and 6 are more than 3."}
     ], hint2:"Write down `count` after each of the three items."},
     {id:"t1u12-l1-x7", after:4, type:"match", q:"Match each flowchart shape to what it means.", pairs:[
       ["Rounded shape (oval)","Start or end","Every flowchart begins and finishes at a rounded shape."],
-      ["Rectangle","A step or action","Rectangles hold things to do, such as “water the plant”."],
+      ["Rectangle","A step or action","In a rectangle, you write something to do, such as “water the plant”."],
       ["Diamond","A yes-or-no question where the path splits","A diamond has one way in and two ways out, labeled Yes and No."],
-      ["Parallelogram","Input or output","Slanted boxes show data coming in (what someone types) or going out (a displayed result)."],
-      ["An arrow that points back to an earlier step","A loop","Returning to an earlier step repeats part of the process."]
+      ["Parallelogram","Input or output","A parallelogram shows data that comes in (what somebody types) or goes out (a result on the screen)."],
+      ["An arrow that points back to an earlier step","A loop","When the arrow goes back, the program repeats a part."]
     ]},
-    {id:"t1u12-l1-x6", after:4, type:"number", q:"A program checks a community garden’s 4 beds every day for a week. Its outer loop runs once per day; inside it, an inner loop runs once per bed. How many times does the inner step (“check this bed”) run in total?", answer:28, tol:0, unit:"times", why:"The inner loop runs 4 times on each of the 7 days: 7 × 4 = 28. A loop inside a loop multiplies.", wrongs:[
-      {v:11, tol:0, why:"That adds 7 and 4. The inner loop runs completely on every day, so multiply instead."},
-      {v:7, tol:0, why:"That’s how many times the outer loop runs. Each of those runs contains 4 inner steps."},
-      {v:4, tol:0, why:"That’s one day’s checks. The outer loop repeats them on all 7 days."}
+    {id:"t1u12-l1-x6", after:4, type:"number", q:"A program checks a community garden’s 4 beds every day for a week. Its outer loop runs once per day; inside it, an inner loop runs once per bed. How many times does the inner step (“check this bed”) run in total?", answer:28, tol:0, unit:"times", why:"The inner loop runs 4 times on each of the 7 days, so the step runs 7 × 4 = 28 times.", wrongs:[
+      {v:11, tol:0, why:"You added 7 and 4. But the inner loop runs 4 times on every day, so multiply."},
+      {v:7, tol:0, why:"7 is how often the outer loop runs. Each time, the inner step runs 4 times."},
+      {v:4, tol:0, why:"4 is the number of checks on one day. The program does this on all 7 days."}
     ], hint2:"How many checks happen on one day? How many days are there?"}
    ],
    apply:{intro:"Plan on paper, then turn a plan into a program that runs.", tasks:[
@@ -509,19 +509,19 @@ ICA.addUnit({
       {t:"The function was never called", why:"It was called: `double(4)` is the call. That’s why `None` appears and not an error."}
     ]},
     {id:"t1u12-l8-x3", after:2, type:"sort", q:"In `book.title` and `book.renew()`, which is a property and which is a method? Sort these too.", buckets:["Property (a fact)","Method (an action)"], items:[
-      {t:"`book.title`", b:0, why:"No parentheses: it reads a fact stored in the object."},
-      {t:"`book.renew()`", b:1, why:"Parentheses: it calls an action that belongs to the book."},
-      {t:"`member.name`", b:0, why:"A fact about the member, read with a dot and no parentheses."},
-      {t:"`title.upper()`", b:1, why:"A string method: an action that gives back a capital-letter copy."},
-      {t:"`book.due_date`", b:0, why:"A fact stored in the book object."}
+      {t:"`book.title`", b:0, why:"There are no parentheses, so this only reads a fact about the book."},
+      {t:"`book.renew()`", b:1, why:"The parentheses show that something happens here: the book is renewed."},
+      {t:"`member.name`", b:0, why:"This reads a fact about the member. There are no parentheses."},
+      {t:"`title.upper()`", b:1, why:"The parentheses show that something happens here: you get a copy of the text in capital letters."},
+      {t:"`book.due_date`", b:0, why:"This reads a fact about the book. There are no parentheses."}
     ]},
     {id:"t1u12-l8-x4", after:3, type:"match", q:"Match each line from the library app to the building block it is.", pairs:[
-      ["`MAX_LOANS = 10`","A constant","A fixed value, named in capitals, that doesn’t change while the program runs."],
-      ["`loans_now = 3`","A variable","A name whose value changes as members borrow and return books."],
-      ["`titles = [\"Rice and Rain\", \"Tide Tables\"]`","A list (array)","Several values in order under one name, in square brackets."],
-      ["`can_borrow(\"M07\")`","A function call","A name followed by parentheses with an input: it runs the function’s steps."],
-      ["`book.due_date`","A property","A fact stored in an object, read with a dot."],
-      ["`book.renew()`","A method","An action that belongs to an object, called with a dot and parentheses."]
+      ["`MAX_LOANS = 10`","A constant","The value doesn’t change while the program runs, and that’s why the name is in capitals."],
+      ["`loans_now = 3`","A variable","The value changes when a member borrows or returns a book."],
+      ["`titles = [\"Rice and Rain\", \"Tide Tables\"]`","A list (array)","Several values are stored under one name, in a fixed order. The square brackets show that it’s a list."],
+      ["`can_borrow(\"M07\")`","A function call","After the name, there are parentheses with an input. This runs the function."],
+      ["`book.due_date`","A property","This reads a fact about the book object. It has a dot but no parentheses."],
+      ["`book.renew()`","A method","The action belongs to the book object. It has a dot and parentheses."]
     ]},
     {id:"t1u12-l8-x5", after:4, type:"explain", q:"Explain the difference between `print()` and `return` inside a function.", size:"2–3 sentences", hint:"Who receives the value in each case?", model:"`print()` shows a value on the screen for a person to read, and the program can’t use what was shown. `return` hands a value back to the line of code that called the function, so that code can store it, print it or calculate with it. A function without `return` gives back `None`.", points:["Says `print()` shows a value on the screen","Says `return` hands the value back to the code that called the function","Says the returned value can be stored or used again (or that without return you get None)"]}
    ],
@@ -617,20 +617,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u12-l2-x9", after:0, type:"sort", q:"A small online store holds these kinds of data. Which are critical?", buckets:["Critical","Non-critical"], items:[
-      {t:"Customer orders and invoices", b:0, why:"The store can’t work or pay its taxes without them, and they can’t be recreated."},
-      {t:"Customers’ accounts and addresses", b:0, why:"Losing or leaking them harms customers and the business, and brings legal duties."},
-      {t:"Staff payroll records", b:0, why:"Needed to pay people and required by law."},
-      {t:"Copies of web pages saved for speed (a cache)", b:1, why:"They can simply be downloaded again."},
-      {t:"Old drafts of a newsletter that was already sent", b:1, why:"The store can work without them; the final version exists."}
+      {t:"Customer orders and invoices", b:0, why:"Without this data, the store can’t send orders or pay its taxes. And nobody can create it again."},
+      {t:"Customers’ accounts and addresses", b:0, why:"If this data is lost or leaked, it harms the customers and the store. There are also laws about it."},
+      {t:"Staff payroll records", b:0, why:"The store needs these records to pay its people, and the law requires them."},
+      {t:"Copies of web pages saved for speed (a cache)", b:1, why:"The store can just download these pages again."},
+      {t:"Old drafts of a newsletter that was already sent", b:1, why:"The store doesn’t need the drafts, because it has the final version."}
     ]},
     {id:"t1u12-l2-x1", after:1, type:"sort", q:"Sort each example into its data category.", buckets:["Structured","Semi-structured","Unstructured"], items:[
-      {t:"A class register: student ID, name, and present or absent for each date", b:0, why:"Every record has the same fields, so it fits rows and columns: structured."},
-      {t:"A bank statement downloaded as a CSV file", b:0, why:"Date, description, amount and balance on every row: a fixed design, so structured."},
-      {t:"A JSON file of contacts where some have two phone numbers and some have none", b:1, why:"The fields are labeled, but records differ in which fields they have: semi-structured."},
-      {t:"Product records stored as documents, where a shoe has sizes and a fridge has an energy rating", b:1, why:"Each document is labeled, but the fields vary from product to product: semi-structured."},
-      {t:"A voice message from a customer", b:2, why:"Audio has no predefined layout; the meaning is in what was said: unstructured."},
-      {t:"A folder of scanned handwritten letters", b:2, why:"To a computer, a scan is pixels, not fields: unstructured (even though each file carries a little metadata)."},
-      {t:"A video recording of a community meeting", b:2, why:"Video is a classic example of unstructured data."}
+      {t:"A class register: student ID, name, and present or absent for each date", b:0, why:"Every student has the same fields, so the data fits into rows and columns."},
+      {t:"A bank statement downloaded as a CSV file", b:0, why:"Every row has the same fields: date, description, amount and balance."},
+      {t:"A JSON file of contacts where some have two phone numbers and some have none", b:1, why:"The fields have labels, but not every contact has the same ones."},
+      {t:"Product records stored as documents, where a shoe has sizes and a fridge has an energy rating", b:1, why:"The fields have labels, but a shoe has different ones than a fridge."},
+      {t:"A voice message from a customer", b:2, why:"There are no fields in a recording. You have to listen to it to know what it says."},
+      {t:"A folder of scanned handwritten letters", b:2, why:"For a computer, a scan is only a picture. It can’t see any fields in it."},
+      {t:"A video recording of a community meeting", b:2, why:"There are no fields in a video, so a computer can’t easily search it."}
     ]},
     {id:"t1u12-l2-x10", after:2, type:"mcq", q:"A JSON record contains `\"middle_name\": null`. What does that tell you?", options:[
       {t:"The label exists, but no value is stored for it", ok:true, why:"Right. `null` means no value: nobody has recorded a middle name, or the person has none."},
@@ -744,18 +744,18 @@ ICA.addUnit({
       {t:"Someone typed her number wrongly", why:"Even a perfectly typed number disappears when the only row holding it is deleted."},
       {t:"The spreadsheet needs a password", why:"A password controls who can open the file. It doesn’t stop facts being lost when a row is deleted."}
     ]},
-    {id:"t1u12-l2-x6", after:0, type:"number", q:"In a flat file of loans, Ana appears in 14 rows, and each row repeats her address in 3 columns (street, town, postal code). She moves to a new home. How many cells must change to update her address everywhere?", answer:42, tol:0, unit:"cells", why:"14 rows × 3 address cells = 42 cells. In a relational design her address is stored once, in the members table: 3 cells, changed once.", wrongs:[
-      {v:14, tol:0, why:"That counts the rows. Each row holds 3 address cells."},
-      {v:3, tol:0, why:"That’s the answer for a relational design, with one row in the members table. The flat file repeats the address in every loan row."},
-      {v:17, tol:0, why:"That adds 14 and 3. Each of the 14 rows has all 3 cells, so multiply."}
+    {id:"t1u12-l2-x6", after:0, type:"number", q:"In a flat file of loans, Ana appears in 14 rows, and each row repeats her address in 3 columns (street, town, postal code). She moves to a new home. How many cells must change to update her address everywhere?", answer:42, tol:0, unit:"cells", why:"14 rows × 3 address cells = 42 cells. In a relational database, her address would be saved only once, so she’d have to change only 3 cells.", wrongs:[
+      {v:14, tol:0, why:"You counted the rows. Every row has 3 cells with the address."},
+      {v:3, tol:0, why:"3 would be right for a relational database, because the address is saved there only once. In the flat file, it’s in every row."},
+      {v:17, tol:0, why:"You added 14 and 3. All 14 rows have 3 cells each, so multiply."}
     ], hint2:"How many address cells are in one row? How many rows is she in?"},
     {id:"t1u12-l2-x2", after:2, type:"match", q:"Match each database word to its meaning.", pairs:[
       ["Table","Everything about one kind of thing, such as all the members","A table holds one kind of thing; a database usually has several tables."],
-      ["Row (record)","One member, with all their details","Each row is one item of that kind."],
+      ["Row (record)","One member, with all their details","Each row is about one item, such as one member."],
       ["Column (field)","One attribute, such as every member’s email","A column holds the same attribute, with the same data type, for every row."],
-      ["Primary key","A value that identifies exactly one row and never repeats","Such as `member_id`. It must be unique and should never change."],
-      ["Foreign key","A column holding another table’s primary key","It links rows across tables, such as each loan’s `member_id`."],
-      ["Schema","The design: which tables, columns, types, keys and rules exist","The schema is the blueprint; the rows are the data that fills it."]
+      ["Primary key","A value that identifies exactly one row and never repeats","One example is `member_id`. Every member has a different one, and it should never change."],
+      ["Foreign key","A column holding another table’s primary key","A foreign key connects two tables. For example, the `member_id` in a loan shows which member borrowed the book."],
+      ["Schema","The design: which tables, columns, types, keys and rules exist","The schema is the plan for the database. The rows are the data that you put into it."]
     ]},
     {id:"t1u12-l2-x3", after:2, type:"spot", q:"Here are the columns of the library’s **loans** table, with the values from one row. Tap every **foreign key**.", ask:"is a foreign key", mono:true, parts:[
       {t:"loan_id: L1", flag:false, why:"`loan_id` is this table’s own primary key: it identifies one loan. It doesn’t point to another table."},
@@ -765,12 +765,12 @@ ICA.addUnit({
       "\n", {t:"returned: false", flag:false, why:"A Boolean about this loan (has it come back yet?), not a link."}
     ], why:"A foreign key is a column whose values are another table’s primary keys."},
     {id:"t1u12-l2-x7", after:3, type:"sort", q:"Flat file or database? Sort each situation by the better fit.", buckets:["A flat file (spreadsheet or CSV) is fine","A database is the better fit"], items:[
-      {t:"Lucía’s list of the 40 books she owns", b:0, why:"Small, one kind of thing, one person editing: a spreadsheet does the job with no setting up."},
-      {t:"Kenji’s weekly shopping list", b:0, why:"One person, one short list. A database would add work for no benefit."},
-      {t:"A sign-up sheet for 25 people at one event", b:0, why:"One small, short-lived table: a flat file or a form’s spreadsheet is ideal."},
-      {t:"An online store taking orders from thousands of customers at once", b:1, why:"Databases are built for exactly this: many users at the same time and linked data (customers, products, orders)."},
-      {t:"A clinic booking system used by five receptionists at the same time", b:1, why:"Concurrent users mustn’t overwrite each other’s bookings, and patients, staff and appointments all link together."},
-      {t:"A school system linking students, classes, teachers and rooms", b:1, why:"There are several kinds of thing with many links between them. A relational design avoids endless repetition."}
+      {t:"Lucía’s list of the 40 books she owns", b:0, why:"The list is short, it has only books in it, and only Lucía uses it. A spreadsheet is enough."},
+      {t:"Kenji’s weekly shopping list", b:0, why:"Only Kenji uses this short list. A database would only be more work."},
+      {t:"A sign-up sheet for 25 people at one event", b:0, why:"The list is small, and she needs it only for this event. A spreadsheet or a form is enough."},
+      {t:"An online store taking orders from thousands of customers at once", b:1, why:"Many people order at the same time, and customers, products and orders are connected. Databases are made for this."},
+      {t:"A clinic booking system used by five receptionists at the same time", b:1, why:"Five people book at the same time, and they shouldn’t delete each other’s bookings. Patients, staff and appointments are also connected."},
+      {t:"A school system linking students, classes, teachers and rooms", b:1, why:"Students, classes, teachers and rooms are all connected. In a database, you don’t have to write the same information again and again."}
     ]},
     {id:"t1u12-l2-x8", after:2, type:"explain", q:"A library keeps all its loans in one flat table, with each member’s name and phone number repeated on every loan. Explain the trouble this causes and how a relational database fixes it.", hint:"What happens when a member changes their phone number? What links a loan to a member in the database version?", model:"Because the same facts are repeated, they cause trouble. When a member changes her number, every copy must change, and if one is missed the data contradicts itself. If someone deletes a member’s only loan, the library loses that member’s details, and a new member who hasn’t borrowed anything has nowhere to go. A relational database stores each fact once, in the table where it belongs: members, books and loans. Each member has a primary key, such as a member ID, and each loan holds that ID as a foreign key, so one change fixes every loan.", points:["Explains the update problem (copies get out of step)", "Mentions losing facts when rows are deleted, or nowhere to add new members", "Says a relational database stores each fact once in separate tables", "Explains linking with a primary key and a foreign key"]}
    ],
@@ -878,8 +878,8 @@ ICA.addUnit({
       {t:"The number of books published after 2020", why:"Counting would need `COUNT(…)`. This lists the titles themselves."}
     ]},
     {id:"t1u12-l10-x1", after:2, type:"number", q:"A books table has four rows: Salt Roads (year 2019), Rice and Rain (2023), Tide Tables (2021) and Atlas of Small Rivers (2020). What does this query give?\n\n`SELECT COUNT(*) FROM books WHERE year >= 2020;`", answer:3, tol:0, unit:"", why:"`>=` means “greater than or equal to”. 2023, 2021 and 2020 all pass; only 2019 doesn’t. So 3 rows are counted.", wrongs:[
-      {v:2, tol:0, why:"That would be `year > 2020`. With `>=`, the book from 2020 counts too."},
-      {v:4, tol:0, why:"That counts every row. WHERE removes the book from 2019 first."}
+      {v:2, tol:0, why:"2 would be the answer for `year > 2020`. With `>=`, the book from 2020 counts, too."},
+      {v:4, tol:0, why:"You counted all the rows. But WHERE first removes the book from 2019."}
     ], hint2:"Go down the year column and check each year that is 2020 or later."},
     {id:"t1u12-l10-x2", after:3, type:"mcq", q:"Which query shows Kenji Mori’s phone number from the members table?", options:[
       {t:"`SELECT phone FROM members WHERE name = 'Kenji Mori';`", ok:true, why:"Right. FROM picks the table, WHERE keeps Kenji’s row, and SELECT shows only the phone column."},
@@ -888,9 +888,9 @@ ICA.addUnit({
       {t:"`SELECT * FROM phone WHERE members = 'Kenji Mori';`", why:"There is no table called phone. The table is members, and phone is one of its columns."}
     ]},
     {id:"t1u12-l10-x3", after:4, type:"match", q:"Match each job to the kind of database that suits it best.", pairs:[
-      ["Orders and payments, linked to customers and products","Relational database","Linked tables with keys and constraints keep money data consistent."],
-      ["Finding what’s in a signed-in user’s basket, very fast, by a single code","Key-value store","One key gives back one value, which is fast for simple lookups."],
-      ["A catalog where every kind of product has different details","Document database","Each record is a self-contained document, so the fields can differ."]
+      ["Orders and payments, linked to customers and products","Relational database","Money data has to be exact. Linked tables with rules make sure that everything fits together."],
+      ["Finding what’s in a signed-in user’s basket, very fast, by a single code","Key-value store","The store looks for one code and gets one value back, and that’s very fast."],
+      ["A catalog where every kind of product has different details","Document database","Each product is its own document, so every product can have different fields."]
     ]}
    ],
    apply:{intro:"Ask real data some questions, with and without SQL.", tasks:[
@@ -965,23 +965,23 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u12-l3-x3", after:0, type:"order", q:"Hana runs Linux in a virtual-machine app on her Windows laptop, then opens a Linux text editor inside it. Put the layers in order, from the bottom (the physical machine) to the top.", items:[
-      {t:"The laptop’s processor, memory and storage", why:"The physical hardware is the foundation; everything else shares it."},
+      {t:"The laptop’s processor, memory and storage", why:"The hardware is at the bottom, because everything else runs on it."},
       {t:"Windows, the host operating system", why:"Windows runs directly on the hardware."},
-      {t:"The virtual-machine app (a type 2 hypervisor)", why:"A hosted hypervisor runs as an app on top of Windows."},
-      {t:"Linux, the guest operating system", why:"The hypervisor gives Linux a virtual computer to run on."},
-      {t:"The text editor", why:"Apps run on the guest operating system, inside the VM."}
+      {t:"The virtual-machine app (a type 2 hypervisor)", why:"This hypervisor is an app, so it runs on top of Windows."},
+      {t:"Linux, the guest operating system", why:"The hypervisor creates a virtual computer, and Linux runs on it."},
+      {t:"The text editor", why:"The editor is a Linux app, so it runs on Linux inside the virtual machine."}
     ]},
-    {id:"t1u12-l3-x9", after:1, type:"number", q:"Kenji’s laptop has **16 GB** of RAM. He wants Windows, the host, to keep **6 GB** for itself. Each VM he runs needs **4 GB**. How many VMs can he run at the same time?", answer:2, tol:0, unit:"VMs", why:"Memory left: 16 − 6 = 10 GB. 10 ÷ 4 = 2.5, and half a VM can’t run, so 2.", wrongs:[
-      {v:4, tol:0, why:"That divides all 16 GB. The host keeps 6 GB first."},
-      {v:3, tol:0, why:"10 ÷ 4 is 2.5. Rounding up would give the VMs more memory than exists."},
-      {v:2.5, tol:0, why:"Half a VM can’t run. Round down to whole VMs."}
+    {id:"t1u12-l3-x9", after:1, type:"number", q:"Kenji’s laptop has **16 GB** of RAM. He wants Windows, the host, to keep **6 GB** for itself. Each VM he runs needs **4 GB**. How many VMs can he run at the same time?", answer:2, tol:0, unit:"VMs", why:"First, find the memory that’s left: 16 − 6 = 10 GB. Then 10 ÷ 4 = 2.5. He can’t run half a VM, so he can run 2.", wrongs:[
+      {v:4, tol:0, why:"You divided all 16 GB. But Windows keeps 6 GB for itself."},
+      {v:3, tol:0, why:"10 ÷ 4 is 2.5. For three VMs, he’d need more memory than he has."},
+      {v:2.5, tol:0, why:"He can’t run half a VM, so round down."}
     ], hint2:"First take away what the host keeps. Then divide, and round down."},
     {id:"t1u12-l3-x2", after:2, type:"match", q:"Match each virtualization word to its meaning.", pairs:[
       ["Host","The physical computer whose hardware is shared","Everything runs on the host’s real processor, memory and storage."],
       ["Hypervisor","Software that creates virtual machines and shares the hardware between them","Type 1 runs directly on hardware; type 2 runs as an app on an ordinary operating system."],
-      ["Guest OS","The operating system running inside a virtual machine","It can differ from the host’s, such as Linux in a VM on a Windows laptop."],
-      ["Snapshot","A saved copy of a VM’s whole state that you can roll back to","Handy before a risky update: if it goes wrong, return to the snapshot."],
-      ["Container","An app packaged with its libraries, sharing the host’s operating system","Lighter than a VM, because it doesn’t carry its own operating system."]
+      ["Guest OS","The operating system running inside a virtual machine","The guest can be a different system than the host, such as Linux in a VM on a Windows laptop."],
+      ["Snapshot","A saved copy of a VM’s whole state that you can roll back to","Take a snapshot before a risky update. If something goes wrong, you can go back to it."],
+      ["Container","An app packaged with its libraries, sharing the host’s operating system","A container is smaller than a VM, because it doesn’t need its own operating system."]
     ]},
     {id:"t1u12-l3-x6", after:2, type:"mcq", q:"Mei’s team needs to run 50 copies of the same small web app on one server, each starting within a second or two. What fits best, and why?", options:[
       {t:"Containers, because they’re light and quick to start", ok:true, why:"Right. Containers share the host’s operating system, so they use little memory and start fast, and many fit on one server."},
@@ -1085,21 +1085,21 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u12-l3-x1", after:1, type:"sort", q:"Sort each service into its cloud model.", buckets:["IaaS","PaaS","SaaS"], items:[
-      {t:"A webmail service you sign in to in a browser", b:2, why:"A finished app; you manage only your messages and settings: SaaS."},
-      {t:"An online office suite for documents and spreadsheets", b:2, why:"You use the app; the provider runs everything beneath it: SaaS."},
-      {t:"A video-calling service a choir uses for rehearsals", b:2, why:"Ready-made software used as it is: SaaS."},
-      {t:"A platform where a developer uploads her app’s code, and it looks after the servers and scaling", b:1, why:"She manages her app; the provider manages the servers and operating systems: PaaS."},
-      {t:"A managed database service: you design the tables, and the provider keeps the servers updated", b:1, why:"A ready platform for your data, without running the operating system yourself: PaaS."},
-      {t:"Renting virtual machines and installing your own operating system updates", b:0, why:"Raw computing, with the operating system and everything above it yours to manage: IaaS."},
-      {t:"Renting raw storage and network capacity to build your own servers on", b:0, why:"Basic infrastructure building blocks: IaaS."}
+      {t:"A webmail service you sign in to in a browser", b:2, why:"You just use the finished app. You only take care of your messages and settings."},
+      {t:"An online office suite for documents and spreadsheets", b:2, why:"You just use the finished app, and the provider takes care of everything else."},
+      {t:"A video-calling service a choir uses for rehearsals", b:2, why:"The choir uses the finished software as it is."},
+      {t:"A platform where a developer uploads her app’s code, and it looks after the servers and scaling", b:1, why:"The developer takes care of her app. The provider takes care of the servers and operating systems."},
+      {t:"A managed database service: you design the tables, and the provider keeps the servers updated", b:1, why:"You take care of your data. The provider takes care of the operating system."},
+      {t:"Renting virtual machines and installing your own operating system updates", b:0, why:"You only rent the computers. You take care of the operating system and everything on it."},
+      {t:"Renting raw storage and network capacity to build your own servers on", b:0, why:"You rent only the basic parts and build everything else yourself."}
     ]},
     {id:"t1u12-l3-x4", after:2, type:"sort", q:"A small charity uses an online file-sharing service (SaaS). Sort each job: whose is it?", buckets:["The charity’s job","The provider’s job"], items:[
-      {t:"Removing a volunteer’s account when they leave", b:0, why:"Accounts and access always stay with the customer, in every cloud model."},
-      {t:"Turning on two-step verification for staff", b:0, why:"How people sign in is part of accounts and access: the customer’s."},
-      {t:"Choosing which folders are shared with “anyone with the link”", b:0, why:"Configuration is the customer’s. A badly set share is a common cause of cloud leaks."},
-      {t:"Keeping a separate backup of important files", b:0, why:"Your data is always yours. The provider protects its hardware, not against your own deletions."},
-      {t:"Updating the operating systems on the service’s servers", b:1, why:"In SaaS (and PaaS), the provider runs the operating systems."},
-      {t:"Replacing failed drives and keeping the data center powered and cool", b:1, why:"The physical layer is the provider’s in every cloud model."}
+      {t:"Removing a volunteer’s account when they leave", b:0, why:"In every cloud model, the customer decides who has an account."},
+      {t:"Turning on two-step verification for staff", b:0, why:"The customer decides how people sign in."},
+      {t:"Choosing which folders are shared with “anyone with the link”", b:0, why:"The customer chooses the settings. Folders that are shared with too many people are a common reason for leaks."},
+      {t:"Keeping a separate backup of important files", b:0, why:"The provider protects its hardware, but not your files if you delete them by mistake. So you need your own backup."},
+      {t:"Updating the operating systems on the service’s servers", b:1, why:"With SaaS and PaaS, the provider takes care of the operating systems."},
+      {t:"Replacing failed drives and keeping the data center powered and cool", b:1, why:"In every cloud model, the provider takes care of the building and the machines."}
     ]},
     {id:"t1u12-l3-x7", after:2, type:"mcq", q:"Kenji accidentally deletes a folder in his cloud storage (a SaaS service) and empties the trash. Three months later he needs it. What does the shared responsibility model tell him?", options:[
       {t:"His data is his responsibility; without his own backup, it may be gone", ok:true, why:"Right. Providers protect against their hardware failing. Some offer a recovery window, but they don’t promise to keep data you’ve deleted. Unit 2’s 3-2-1 rule covers this."},
@@ -1252,27 +1252,27 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u12-l4-x1", after:1, type:"sort", q:"Sort each idea: a reasonable use of an AI assistant (with checking), or one to avoid?", buckets:["Reasonable, with checking","Don’t use AI for this"], items:[
-      {t:"Drafting a polite reminder to a choir about a rehearsal change", b:0, why:"Low risk, easy to check, no private data: a good use."},
-      {t:"Getting ten title ideas for a community newsletter", b:0, why:"Brainstorming where you choose and edit the result: a good use."},
-      {t:"Asking what a spreadsheet formula does, then testing it on rows you know", b:0, why:"An explanation plus your own test is exactly the right pattern."},
-      {t:"Rewriting your own paragraph in plainer English for a public flyer", b:0, why:"Your own text, a clear goal, and you can check that the meaning survived."},
-      {t:"Pasting a client’s medical notes into a free personal chatbot to summarize them", b:1, why:"That’s someone else’s sensitive personal data in an unapproved tool. Data-protection rules and confidentiality forbid it."},
-      {t:"Writing five-star reviews of your own store under made-up names", b:1, why:"That deceives customers. Fake reviews break consumer-protection rules in many countries, however they’re written."},
-      {t:"Letting an AI tool reject job applicants with no person reviewing them", b:1, why:"Decisions about people need human judgment and accountability. An AI tool can’t carry that responsibility."}
+      {t:"Drafting a polite reminder to a choir about a rehearsal change", b:0, why:"The message is short and easy to check, and there’s nothing private in it."},
+      {t:"Getting ten title ideas for a community newsletter", b:0, why:"The AI gives you ideas, but you choose one and change it if you like."},
+      {t:"Asking what a spreadsheet formula does, then testing it on rows you know", b:0, why:"You get an explanation, and then you test it yourself. That’s a good way to use AI."},
+      {t:"Rewriting your own paragraph in plainer English for a public flyer", b:0, why:"It’s your own text, and you can check if it still means the same."},
+      {t:"Pasting a client’s medical notes into a free personal chatbot to summarize them", b:1, why:"The notes are private and belong to somebody else, and nobody has approved this tool. Data-protection rules don’t allow it."},
+      {t:"Writing five-star reviews of your own store under made-up names", b:1, why:"Fake reviews trick your customers. In many countries, they’re against the law, no matter who writes them."},
+      {t:"Letting an AI tool reject job applicants with no person reviewing them", b:1, why:"A decision like this changes somebody’s life, so a person has to make it and be responsible for it."}
     ]},
     {id:"t1u12-l4-x4", after:2, type:"match", q:"Match each part of this prompt to its job.", pairs:[
-      ["“Write a notice about the library’s new opening hours.”","Goal","It says what the assistant should produce."],
-      ["“From March 1 we open at 10:00, not 9:00, on weekdays.”","Context","The facts the assistant can’t know by itself."],
-      ["“For parents and older residents.”","Audience","Who will read it shapes the words and the tone."],
-      ["“Three short bullet points, under 60 words.”","Format","The shape and length of the answer."],
-      ["“Don’t mention the reason for the change.”","Constraint","Something to leave out or avoid."]
+      ["“Write a notice about the library’s new opening hours.”","Goal","This sentence tells the assistant what to make."],
+      ["“From March 1 we open at 10:00, not 9:00, on weekdays.”","Context","The assistant can’t know these facts, so you have to give them."],
+      ["“For parents and older residents.”","Audience","The words and the tone depend on who will read the text."],
+      ["“Three short bullet points, under 60 words.”","Format","This part says how long the answer should be and what it should look like."],
+      ["“Don’t mention the reason for the change.”","Constraint","This part says what the assistant should leave out."]
     ]},
     {id:"t1u12-l4-x3", after:3, type:"order", q:"Put these steps for using an AI assistant on a work task in a sensible order.", items:[
-      {t:"Check that AI is allowed for this task, and that you’ll be able to check the result", why:"Start with whether to use it at all: the rules first, and whether you can verify what it produces."},
-      {t:"Remove names, numbers and confidential details from what you’ll paste", why:"Protect people’s data before anything leaves your device."},
+      {t:"Check that AI is allowed for this task, and that you’ll be able to check the result", why:"First, check if you’re allowed to use AI for this. Also make sure that you can check the result."},
+      {t:"Remove names, numbers and confidential details from what you’ll paste", why:"Remove private details before you send anything to the tool."},
       {t:"Write the prompt with the goal, context, audience and format", why:"A clear prompt gives a more useful first draft."},
-      {t:"Check facts, numbers and meaning against the source", why:"Treat the output as a draft, and check it outside the tool."},
-      {t:"Edit it into your own words, and disclose the AI help if the rules require it", why:"You’re responsible for what you send. Disclosure goes with the finished piece."}
+      {t:"Check facts, numbers and meaning against the source", why:"The answer is only a draft. Check it with a source outside the tool."},
+      {t:"Edit it into your own words, and disclose the AI help if the rules require it", why:"You’re responsible for what you send. If the rules say so, tell people that AI helped you."}
     ]},
     {id:"t1u12-l4-x5", after:3, type:"mcq", q:"Sione asks an assistant to summarize a 20-page council report. One bullet point says “The council will close the library in March.” He’s about to share the summary with his residents’ group. What should he do first?", options:[
       {t:"Search the report for “library” and read what it actually says", ok:true, why:"Right. Summaries can drop qualifiers or invent points. A quick search of the source checks the claim that matters most before it spreads."},
@@ -1427,19 +1427,19 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u12-l5-x1", after:0, type:"order", q:"Put the journey of Mei’s reservation in order.", items:[
-      {t:"Mei taps Reserve, and the app builds a request with her sign-in token", why:"Everything starts on the front end, on her device."},
-      {t:"DNS finds the service’s address, and the request crosses the internet over HTTPS", why:"The request needs an address (DNS) and travels encrypted, as packets, to the data center."},
-      {t:"The back end checks her token and the library’s rules", why:"The checks happen on the server, which users can’t tamper with."},
-      {t:"The back end queries the database and records the reservation", why:"Only after the rules pass does it record the reservation."},
-      {t:"The back end sends a reply, and the app shows “Reserved”", why:"The response travels back, and the front end displays it."}
+      {t:"Mei taps Reserve, and the app builds a request with her sign-in token", why:"The journey starts on the front end, on Mei’s phone."},
+      {t:"DNS finds the service’s address, and the request crosses the internet over HTTPS", why:"DNS gives the app the address of the server. Then the request travels to the data center in encrypted packets."},
+      {t:"The back end checks her token and the library’s rules", why:"The server does the checks, because nobody can change them there."},
+      {t:"The back end queries the database and records the reservation", why:"The back end saves the reservation only if all the checks were fine."},
+      {t:"The back end sends a reply, and the app shows “Reserved”", why:"The answer travels back to the phone, and the app shows it to her."}
     ]},
     {id:"t1u12-l5-x2", after:1, type:"sort", q:"In the library app, where does each job happen?", buckets:["Front end (on Mei’s phone)","Back end (on the servers)"], items:[
-      {t:"Laying out the catalog screen and its buttons", b:0, why:"What you see and touch is the front end."},
-      {t:"Remembering that Mei prefers dark mode on this phone", b:0, why:"A display setting for one device can be kept on that device."},
-      {t:"Showing “Please choose a date” before the form is sent", b:0, why:"Instant hints run on the device for convenience. (The back end must still check the data.)"},
-      {t:"Checking that Mei’s password is correct", b:1, why:"Passwords are checked on the server; a device can’t be trusted to judge itself."},
-      {t:"Enforcing the limit of 10 loans per member", b:1, why:"The real rules are on the back end, so nobody can get round them by changing the app."},
-      {t:"Writing the new reservation into the database", b:1, why:"Only the back end talks to the shared database."}
+      {t:"Laying out the catalog screen and its buttons", b:0, why:"The front end is everything that you see and touch."},
+      {t:"Remembering that Mei prefers dark mode on this phone", b:0, why:"Dark mode is only for this phone, so the setting can stay on it."},
+      {t:"Showing “Please choose a date” before the form is sent", b:0, why:"The phone can show this hint right away. (The back end still has to check the data.)"},
+      {t:"Checking that Mei’s password is correct", b:1, why:"The server has to check the password. Somebody could change the app on their own phone."},
+      {t:"Enforcing the limit of 10 loans per member", b:1, why:"The back end checks the rules, so nobody can get around them by changing the app."},
+      {t:"Writing the new reservation into the database", b:1, why:"Only the back end can write in the shared database."}
     ]},
     {id:"t1u12-l5-x7", after:1, type:"spot", q:"This is how a food-delivery app handles an order. Tap every step that happens on the **back end**.", ask:"happens on the back end", parts:[
       "Hana scrolls the menu on her phone, ", {t:"which shows the dishes and their photos", flag:false, why:"Displaying the menu is front-end work on her phone, using data the back end sent earlier."},
@@ -1457,11 +1457,11 @@ ICA.addUnit({
       {v:36000, tol:0, why:"Check the zeros: 6,000 × 60 = 360,000."}
     ], hint2:"First work out the queries per minute, then multiply by the minutes in an hour."},
     {id:"t1u12-l5-x3", after:4, type:"match", q:"Match each symptom to the layer most likely to be at fault.", pairs:[
-      ["After an update, the app crashes on Kenji’s phone, but the website works","The front end on his device","One device and one app version: the problem is local."],
-      ["The service shows “503 Service Unavailable” to everyone","The back-end servers","5xx codes mean something failed on the server side (Unit 4, Lesson 7)."],
-      ["Nothing loads on home Wi-Fi, but everything works on mobile data","The home network","Same app, different network: the network is the difference."],
-      ["Your address is wrong both in the app and on the website","The data in the database","Both front ends read the same record, so the stored data is wrong."],
-      ["“You might also like” keeps suggesting books for small children to an adult who never borrows them","The recommendation (AI) feature","Predictions from patterns can be off while the rest of the app works fine."]
+      ["After an update, the app crashes on Kenji’s phone, but the website works","The front end on his device","The website works, and the problem is only on Kenji’s phone. So it’s the app on his device."],
+      ["The service shows “503 Service Unavailable” to everyone","The back-end servers","A code that starts with 5 means that something failed on the server (Unit 4, Lesson 7)."],
+      ["Nothing loads on home Wi-Fi, but everything works on mobile data","The home network","The same app works on a different network, so the home network is the problem."],
+      ["Your address is wrong both in the app and on the website","The data in the database","The app and the website both read the same data, so the data itself is wrong."],
+      ["“You might also like” keeps suggesting books for small children to an adult who never borrows them","The recommendation (AI) feature","The AI guesses from patterns, and its guess can be wrong while the rest of the app works fine."]
     ]},
     {id:"t1u12-l5-x5", after:5, type:"mcq", q:"Tech+ style: which of these is a query language?", options:[
       {t:"SQL", ok:true, why:"Right. SQL (Structured Query Language) asks relational databases for data and changes it."},

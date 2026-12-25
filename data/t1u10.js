@@ -313,22 +313,22 @@ ICA.addUnit({
       [
        "A nurse shows new staff how to use the ward’s booking screen",
        "Instructional",
-       "The audience should be able to do something afterward."
+       "After the talk, the new staff should be able to use the booking screen themselves."
       ],
       [
        "A treasurer reports this year’s income and spending to club members",
        "Informational",
-       "The aim is understanding of facts, not a decision or a new skill."
+       "The members should understand the numbers. They don’t have to decide anything or learn a new skill."
       ],
       [
        "A parent asks the school board to add a pedestrian crossing",
        "Persuasive",
-       "The speaker wants a decision: the board should act."
+       "The parent wants the school board to do something: add the crossing."
       ],
       [
        "A retiring coach thanks the team and encourages them for next season",
        "Inspirational",
-       "The aim is to motivate and move people."
+       "The coach wants to motivate the team."
       ]
      ]
     },
@@ -369,32 +369,32 @@ ICA.addUnit({
       {
        "t": "“Moving the bake sale to Saturday mornings doubled our sales last year, so let’s do it again.”",
        "b": 0,
-       "why": "It makes a claim (Saturday mornings work better) and implies an action. Someone could repeat it in one breath."
+       "why": "The sentence says that Saturday mornings work better and that the club should do this again. Everybody can remember it."
       },
       {
        "t": "“The bake sale”",
        "b": 1,
-       "why": "This names what the talk is about but says nothing about it. What should the audience think or do?"
+       "why": "You learn what the talk is about, but nothing more. What should the audience think or do afterward?"
       },
       {
        "t": "“New patient handover sheet”",
        "b": 1,
-       "why": "A topic. A message would say what changes, for example: “From Monday, use the new sheet for every handover.”"
+       "why": "This is only the topic. A message would say what changes, for example: “From Monday, use the new sheet for every handover.”"
       },
       {
        "t": "“From Monday, every shift handover uses the new one-page sheet.”",
        "b": 0,
-       "why": "Clear, specific and actionable: the audience knows exactly what changes and when."
+       "why": "The audience knows exactly what changes and when."
       },
       {
        "t": "“Some thoughts about our website”",
        "b": 1,
-       "why": "Vague on purpose. The audience can’t tell what you want from them."
+       "why": "The audience can’t tell what the speaker wants from them."
       },
       {
        "t": "“Our website loses most visitors at the payment page, and a shorter form should fix that.”",
        "b": 0,
-       "why": "It states a finding and a recommendation the audience can discuss or approve."
+       "why": "The sentence names a problem and a solution, and the audience can discuss both."
       }
      ],
      "after": 4
@@ -649,22 +649,22 @@ ICA.addUnit({
       [
        "Ana asks her team to choose between two delivery companies.",
        "Option A vs option B → recommendation",
-       "The audience must decide, so lay out the options fairly, then recommend one."
+       "The team has to choose. Show both options fairly, and then recommend one."
       ],
       [
        "Dmitri reports how a six-month project is going.",
        "Past → present → future",
-       "An update naturally runs from what was done, to where things stand, to what comes next."
+       "In an update, you say what’s been done, where the project is now and what comes next."
       ],
       [
        "Mei teaches parents to set up a school app.",
        "Step 1 → step 2 → step 3",
-       "Instructions follow the order people will actually do them in."
+       "The parents should see the steps in the order in which they’ll do them."
       ],
       [
        "Sione asks the council to fix a dangerous crossing.",
        "Problem → cause → solution → next step",
-       "Persuasion works best when the problem is clear before the fix is offered."
+       "The council has to understand the problem first. Then it will listen to the solution."
       ]
      ],
      "after": 1
@@ -676,27 +676,27 @@ ICA.addUnit({
      "items": [
       {
        "t": "Describe the audience and the purpose (what they should do or think afterward)",
-       "why": "Everything else depends on who is listening and what should change."
+       "why": "First, think about who will listen and what should change for them. All the other steps depend on this."
       },
       {
        "t": "Write the main message in one sentence",
-       "why": "The message comes from the purpose. It is the claim the whole talk supports."
+       "why": "When you know the purpose, you can write the message. The whole talk supports this one sentence."
       },
       {
        "t": "Choose three to five key points and an order for them",
-       "why": "The points support the message, so they come after it."
+       "why": "The key points support the message, so you need the message first."
       },
       {
        "t": "Storyboard on paper: one box per slide with a headline, a sketch and what you’ll say",
-       "why": "The structure becomes concrete while it is still quick to change."
+       "why": "On paper, you can see the structure of the talk, and you can still change it quickly."
       },
       {
        "t": "Build the slides in the app",
-       "why": "Only once the story works on paper."
+       "why": "Start the app only when the talk works on paper."
       },
       {
        "t": "Rehearse aloud with a timer, and cut if needed",
-       "why": "Rehearsal shows whether the plan fits the time slot."
+       "why": "When you practice aloud, you see if the talk fits into your time."
       }
      ],
      "after": 4
@@ -708,19 +708,19 @@ ICA.addUnit({
      "answer": 11,
      "tol": 0,
      "unit": "slides",
-     "why": "Talking time is 15 − 4 = 11 minutes. At about one minute per slide, that is about 11 slides at most.",
+     "why": "Tomás can talk for 15 − 4 = 11 minutes. With about one minute per slide, that’s 11 slides at most.",
      "wrongs": [
       {
        "v": 15,
-       "why": "That uses the whole slot and leaves no time for the questions he was asked to allow."
+       "why": "You used all 15 minutes, so there’s no time for the questions."
       },
       {
        "v": 19,
-       "why": "The question time was added instead of subtracted. Questions come out of the slot."
+       "why": "You added the time for questions. Subtract it, because the questions are part of the 15 minutes."
       },
       {
        "v": 44,
-       "why": "That uses fifteen seconds per slide, which the textbook gives only for picture-only slides. For ordinary slides, use about a minute each."
+       "why": "You calculated with 15 seconds per slide. The textbook says that only for slides with nothing but a picture. For normal slides, plan about a minute each."
       }
      ],
      "after": 4
@@ -943,7 +943,7 @@ ICA.addUnit({
       [
        "You need a second slide like slide 3, with small changes",
        "Duplicate the slide",
-       "A copy keeps the layout and text, so you only change what differs."
+       "The copy has the same layout and text, so you only change what’s different."
       ],
       [
        "You just deleted the wrong slide",
@@ -995,12 +995,12 @@ ICA.addUnit({
       {
        "t": "Giving it your audience, purpose and main message, then editing what it writes",
        "b": 0,
-       "why": "The tool works from your plan, and you stay in charge of the final wording."
+       "why": "The tool follows your plan, and you decide how the final text sounds."
       },
       {
        "t": "Asking it to suggest shorter headlines for slides you wrote",
        "b": 0,
-       "why": "A small, checkable job. You can see at once whether each suggestion is better."
+       "why": "This is a small job, and you see right away if a headline is better."
       },
       {
        "t": "Using the statistics it adds without checking where they come from",
@@ -1010,17 +1010,17 @@ ICA.addUnit({
       {
        "t": "Pasting in a colleague’s health details so the slides sound personal",
        "b": 1,
-       "why": "That shares private information with an outside service. Leave personal details out."
+       "why": "You’d give private information to an outside service. Leave personal details out."
       },
       {
        "t": "Checking every name and date it wrote against your own notes",
        "b": 0,
-       "why": "Checking facts is your job whatever tool wrote the first draft."
+       "why": "You’re responsible for the facts, no matter who or what wrote the first draft."
       },
       {
        "t": "Letting it choose the talk’s purpose for you",
        "b": 1,
-       "why": "Only you know the audience and what should change for them. That decides everything else."
+       "why": "Only you know who will listen and what should change for them, and the whole talk depends on that."
       }
      ]
     },
@@ -1325,32 +1325,32 @@ ICA.addUnit({
       {
        "t": "The club’s logo in the bottom corner of every slide",
        "b": 0,
-       "why": "It repeats on every slide, so put it on the master once. Then it can’t drift out of place."
+       "why": "The logo is on every slide, so put it on the master once. Then it’s always in the same place."
       },
       {
        "t": "The font used for all slide titles",
        "b": 0,
-       "why": "A deck-wide style belongs in the master or theme, so every title matches and a later change takes seconds."
+       "why": "All the titles should look the same. If you set the font on the master, you can change it for all of them at once."
       },
       {
        "t": "A photo of this year’s harvest on slide 4",
        "b": 1,
-       "why": "Content that belongs to one slide goes on that slide, ideally in a picture placeholder."
+       "why": "The photo belongs only to slide 4, so add it there, in a picture placeholder if there is one."
       },
       {
        "t": "Slide numbers on every slide",
        "b": 0,
-       "why": "Slide numbers are a master-level element. Most apps add them through the master or a header and footer setting."
+       "why": "The numbers are on every slide. In most apps, you add them on the master or in a setting for headers and footers."
       },
       {
        "t": "The chart of last month’s sign-ups",
        "b": 1,
-       "why": "Specific content for one slide. It doesn’t belong on every slide."
+       "why": "The chart belongs to one slide, so it shouldn’t be on all the others."
       },
       {
        "t": "The background color of the whole deck",
        "b": 0,
-       "why": "A deck-wide setting belongs in the theme or master."
+       "why": "The background is the same for the whole deck, so set it in the theme or the master."
       }
      ],
      "after": 3
@@ -1387,23 +1387,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Choose the slide shape and a theme",
-       "why": "Both affect every slide, so decide them first. In Keynote you choose both on the same screen."
+       "why": "The shape and the theme change every slide, so choose them first. In Keynote, both choices are on the same screen."
       },
       {
        "t": "Adjust the master: fonts, colors, logo, slide numbers",
-       "why": "Deck-wide changes are made once, before slides multiply."
+       "why": "Do this before you have many slides. Then you only have to do it once."
       },
       {
        "t": "Add slides, each with the right layout",
-       "why": "Each new slide starts from a layout with placeholders in place."
+       "why": "With the right layout, the boxes for text and pictures are already there."
       },
       {
        "t": "Type your headlines and add pictures into the placeholders",
-       "why": "Content in placeholders follows the design if it changes later."
+       "why": "If the design changes later, everything in the placeholders changes with it."
       },
       {
        "t": "Play the deck and fix anything that looks wrong",
-       "why": "A final check on the real content catches problems the theme didn’t."
+       "why": "When the real content is there, you see problems that you couldn’t see before."
       }
      ],
      "after": 3
@@ -1695,27 +1695,27 @@ ICA.addUnit({
       {
        "t": "24 pt regular title at 3.4:1",
        "b": 0,
-       "why": "24 pt is large text, which needs at least 3:1. 3.4:1 passes, though more contrast would be kinder on a projector."
+       "why": "24 pt is large text, so it needs at least 3:1. With 3.4:1, it passes. On a projector, more contrast would be even better."
       },
       {
        "t": "16 pt regular body text at 4.0:1",
        "b": 1,
-       "why": "16 pt regular is not large text, so it needs 4.5:1. 4.0:1 fails."
+       "why": "16 pt isn’t large text, so it needs 4.5:1. With 4.0:1, it fails."
       },
       {
        "t": "14 pt bold label at 3.2:1",
        "b": 0,
-       "why": "14 pt bold counts as large text, so the minimum is 3:1. 3.2:1 passes."
+       "why": "Bold text counts as large text from 14 pt, so it needs 3:1. With 3.2:1, it passes."
       },
       {
        "t": "12 pt footnote at 4.47:1",
        "b": 1,
-       "why": "Normal text needs 4.5:1 and WCAG says not to round up. 4.47:1 fails."
+       "why": "Normal text needs 4.5:1, and WCAG doesn’t allow rounding up. With 4.47:1, it fails."
       },
       {
        "t": "20 pt regular text at 2.8:1",
        "b": 1,
-       "why": "20 pt is large text, but even large text needs at least 3:1. 2.8:1 fails."
+       "why": "20 pt is large text, but large text also needs at least 3:1. With 2.8:1, it fails."
       },
       {
        "t": "18 pt regular text at 7.2:1",
@@ -2042,32 +2042,32 @@ ICA.addUnit({
       {
        "t": "A photo he took himself of the river path",
        "b": 0,
-       "why": "He owns the copyright. No permission is needed (people in it are a separate question)."
+       "why": "Sione took the photo himself, so he owns the copyright. (If there are people in it, that’s a different question.)"
       },
       {
        "t": "A Wikimedia Commons photo licensed CC BY 4.0, credited on the slide",
        "b": 0,
-       "why": "CC BY allows reuse for any purpose as long as he credits it, which he does."
+       "why": "With CC BY, he can use the photo for anything if he gives credit, and he does."
       },
       {
        "t": "A photo from a news website’s article",
        "b": 1,
-       "why": "News photos are usually copyrighted and licensed to the publisher. He needs permission or a license."
+       "why": "News photos are usually protected by copyright, so he needs permission or a license."
       },
       {
        "t": "An image from a web search inside his slides app, license unknown",
        "b": 1,
-       "why": "The search doesn’t grant a license. Google’s help says it can’t know whether a use is permitted. He must open the source and check."
+       "why": "The search only finds the picture. It doesn’t tell him if he may use it, and Google’s help says the same. He has to open the original page and check."
       },
       {
        "t": "A close-up photo of a neighbor’s children from a street party",
        "b": 1,
-       "why": "Even if he took it, he should ask the parents before showing identifiable children, especially in a deck he’ll share."
+       "why": "He should ask the parents first, even if he took the photo himself. People could recognize the children, and he’ll share the slides."
       },
       {
        "t": "An image from the app’s built-in stock library, used within the library’s terms",
        "b": 0,
-       "why": "Stock libraries built into apps license their images for use in those apps, within their stated terms."
+       "why": "The library in the app gives you permission to use its pictures there, as long as you follow its rules."
       }
      ],
      "after": 1
@@ -2118,12 +2118,12 @@ ICA.addUnit({
       [
        "A decorative swirl along the edge of every slide",
        "Mark it as decorative",
-       "It carries no meaning, so screen readers should skip it."
+       "The swirl doesn’t tell anybody anything, so screen readers should skip it."
       ],
       [
        "A bar chart showing Sunday sales are highest",
        "State the point and the key numbers",
-       "Listeners need the finding, not a description of colors and bars."
+       "A person who hears the alt text needs to know what the chart shows, and not what color the bars are."
       ],
       [
        "A photo of the team that runs the clinic",
@@ -2138,7 +2138,7 @@ ICA.addUnit({
       [
        "The organization’s logo on the title slide",
        "The organization’s name",
-       "The logo’s job is to identify the organization, so its name is what matters."
+       "A logo shows which organization it is, so its name is enough."
       ]
      ],
      "after": 5
@@ -2412,23 +2412,23 @@ ICA.addUnit({
      "items": [
       {
        "t": "Decide the one point the chart must make",
-       "why": "Everything else, from chart type to highlight, depends on the point."
+       "why": "First, know what the chart should show. The type of chart and everything else depend on this."
       },
       {
        "t": "Choose the simplest chart type that shows it (bars for comparing, a line for change over time)",
-       "why": "The point decides the chart, not the other way around."
+       "why": "Choose a chart that fits your point. Don’t choose the chart first."
       },
       {
        "t": "Remove clutter: extra gridlines, an unneeded legend, needless decimals",
-       "why": "Take away what doesn’t help before adding emphasis."
+       "why": "First, remove everything that doesn’t help. Then you can highlight what’s important."
       },
       {
        "t": "Highlight the key bar or line, label it directly, and write the point as the slide’s headline",
-       "why": "Emphasis on a clean chart makes the point stand out, and the headline says in words what the chart shows."
+       "why": "On a clean chart, the highlighted bar or line is easy to see, and the headline says in words what it means."
       },
       {
        "t": "Add alt text with the finding and the key numbers",
-       "why": "People who can’t see the chart get the same point. It comes last because it describes the finished chart."
+       "why": "With alt text, people who can’t see the chart get the same information. Write it at the end, because it describes the finished chart."
       }
      ],
      "after": 1
@@ -2702,17 +2702,17 @@ ICA.addUnit({
       {
        "v": 1080,
        "tol": 5,
-       "why": "That’s the size in megabits. Divide by 8, because there are 8 bits in a byte."
+       "why": "1,080 is the size in megabits. Divide it by 8, because a byte has 8 bits."
       },
       {
        "v": 18,
        "tol": 1,
-       "why": "That multiplies 3 minutes by 6 without turning minutes into seconds. The rate is per second, so use 180 seconds."
+       "why": "You multiplied 3 minutes by 6, but the speed is per second. Use 180 seconds."
       },
       {
        "v": 2.25,
        "tol": 0.1,
-       "why": "That forgets to convert minutes into seconds (3 × 6 = 18) and then divides by 8. Use 180 seconds."
+       "why": "You didn’t turn the minutes into seconds (3 × 6 = 18), and then you divided by 8. Use 180 seconds."
       }
      ],
      "after": 1
@@ -2947,12 +2947,12 @@ ICA.addUnit({
      "answer": 4.5,
      "tol": 0.05,
      "unit": "minutes",
-     "why": "Talking time is 12 − 2 = 10 minutes. 14 minutes 30 seconds is 14.5 minutes. 14.5 − 10 = 4.5 minutes to cut.",
+     "why": "Lucía can talk for 12 − 2 = 10 minutes. 14 minutes 30 seconds is 14.5 minutes, so she has to cut 14.5 − 10 = 4.5 minutes.",
      "wrongs": [
       {
        "v": 2.5,
        "tol": 0.05,
-       "why": "That compares her run with the whole 12-minute slot and forgets the 2 minutes for questions."
+       "why": "You compared her 14.5 minutes with all 12 minutes, but 2 of those are for questions."
       },
       {
        "v": 4.3,
@@ -2962,7 +2962,7 @@ ICA.addUnit({
       {
        "v": 2.3,
        "tol": 0.05,
-       "why": "Two slips: 30 seconds was read as 0.3 minutes, and the question time was forgotten."
+       "why": "There are two mistakes here. 30 seconds is 0.5 minutes, not 0.3, and you didn’t subtract the time for questions."
       }
      ],
      "after": 1
@@ -2994,37 +2994,37 @@ ICA.addUnit({
       {
        "t": "Rehearsing aloud from start to finish with a timer",
        "b": 0,
-       "why": "Familiarity frees your attention and shows the real timing."
+       "why": "When you know your talk well, you have to think less while you speak. You also see how long it really takes."
       },
       {
        "t": "Skipping rehearsal to stay “fresh”",
        "b": 1,
-       "why": "Without rehearsal you discover the timing and the stumbles in front of the audience."
+       "why": "If you don’t practice, you find out in front of the audience that the talk is too long or that a sentence doesn’t work."
       },
       {
        "t": "Reminding yourself that nerves show much less than they feel",
        "b": 0,
-       "why": "The illusion of transparency is well studied. In one experiment, knowing about it improved speeches."
+       "why": "People think that everybody sees how nervous they are, but that isn’t true. In one experiment, people gave better speeches after they learned this."
       },
       {
        "t": "Telling yourself “I am excited” instead of “calm down”",
        "b": 0,
-       "why": "In Brooks’s 2014 study, this improved how persuasive and competent speakers seemed to observers."
+       "why": "In a study by Brooks (2014), people who did this seemed more convincing and more competent to their listeners."
       },
       {
        "t": "Memorizing the whole talk word for word",
        "b": 1,
-       "why": "A word-for-word script is fragile: one lost sentence can stop you. Prompts let you recover."
+       "why": "If you forget one sentence, you may get stuck. With short notes, you can always continue."
       },
       {
        "t": "Speaking faster when running late",
        "b": 1,
-       "why": "Rushing makes the talk hard to follow and raises the pressure. Cut a point instead."
+       "why": "If you speak faster, it’s harder to follow you, and you get more nervous. Leave out a point instead."
       },
       {
        "t": "Testing the room or the meeting software beforehand",
        "b": 0,
-       "why": "Fewer surprises means fewer reasons to panic. The textbook advises practicing with the same room and technology where possible."
+       "why": "If you’ve tested everything, there’s less that can surprise you. The textbook also says that you should practice in the same room if you can."
       }
      ],
      "after": 3
@@ -3296,7 +3296,7 @@ ICA.addUnit({
       [
        "Speaker notes",
        "Remember examples and numbers without reading the slide",
-       "Prompts appear beside the slide where only you can see them."
+       "Your notes are next to the slide, and only you can see them."
       ],
       [
        "Black screen button",
@@ -3329,7 +3329,7 @@ ICA.addUnit({
       {
        "t": "Turning on offline use, or downloading a PowerPoint copy",
        "b": 0,
-       "why": "Then the deck opens even if the hall’s Wi-Fi fails."
+       "why": "He can open the slides even if the hall’s Wi-Fi doesn’t work."
       },
       {
        "t": "Printed notes in his pocket",
@@ -3339,12 +3339,12 @@ ICA.addUnit({
       {
        "t": "Arriving five minutes before the start",
        "b": 1,
-       "why": "Too late to test the cable, the screen setting and the sound, or to fix a problem."
+       "why": "Five minutes aren’t enough to test the cable, the screen and the sound, or to fix a problem."
       },
       {
        "t": "Relying on the hall’s Wi-Fi because it worked last month",
        "b": 1,
-       "why": "Last month’s Wi-Fi says little about today. A backup that doesn’t need it is safer."
+       "why": "The Wi-Fi worked last month, but it may not work today. He needs a backup that works without Wi-Fi."
       }
      ]
     },
@@ -3903,32 +3903,32 @@ ICA.addUnit({
       {
        "t": "A picture with no alt text at all",
        "b": 0,
-       "why": "Missing alt text is exactly what checkers look for."
+       "why": "The checker looks for pictures without alt text, so it finds this one."
       },
       {
        "t": "A slide with no title",
        "b": 0,
-       "why": "Checkers flag slides without a title, because screen reader users move through a deck by them."
+       "why": "Screen reader users move from title to title, so the checker looks for slides that don’t have one."
       },
       {
        "t": "A table with merged cells",
        "b": 0,
-       "why": "Microsoft says the checker can flag split, merged or nested cells."
+       "why": "Microsoft says that the checker can find split, merged and nested cells."
       },
       {
        "t": "Alt text that describes the wrong part of the picture",
        "b": 1,
-       "why": "The checker sees that alt text exists, but can’t judge whether it’s accurate or useful."
+       "why": "The checker only sees that there’s alt text. It can’t know if the text is right."
       },
       {
        "t": "A chart where red and green are the only difference between two lines",
        "b": 1,
-       "why": "Whether meaning depends on color alone needs human judgment; try a grayscale view."
+       "why": "The checker can’t know what the colors mean. Look at the slide in shades of gray to test it."
       },
       {
        "t": "Automatic captions that misspell people’s names",
        "b": 1,
-       "why": "Only a person can check captions are accurate."
+       "why": "Only a person can hear if the captions are right."
       }
      ],
      "after": 1
@@ -4203,22 +4203,22 @@ ICA.addUnit({
       [
        "Three volunteers will keep editing the slides together this week",
        "A link with edit permission",
-       "One live copy, so everyone works on the latest version."
+       "There’s only one copy, so everybody works on the newest version."
       ],
       [
        "The committee should be able to look but not change anything",
        "A view-only link",
-       "They always see the latest version and can’t edit it."
+       "With this link, the committee always sees the newest version but can’t change it."
       ],
       [
        "The final version must be archived exactly as presented",
        "A PDF",
-       "A PDF fixes the layout and fonts and can’t be accidentally edited."
+       "In a PDF, the layout and the fonts stay the same, and nobody changes it by accident."
       ],
       [
        "People want to take notes on paper during the talk",
        "A printed handout with lines for notes",
-       "Handout layouts put several slides on a page with space to write."
+       "A handout shows several slides on one page and leaves space to write."
       ]
      ],
      "after": 0
@@ -4296,22 +4296,22 @@ ICA.addUnit({
      "answer": 62,
      "tol": 1,
      "unit": "MB",
-     "why": "15 photos × 4 MB = 60 MB. 60 + 2 = 62 MB, well over most email limits. Shrinking the photos would make it much smaller.",
+     "why": "15 photos × 4 MB = 60 MB, and 60 + 2 = 62 MB. Most email services don’t allow files this big. With smaller photos, the file would be much smaller.",
      "wrongs": [
       {
        "v": 60,
        "tol": 0.5,
-       "why": "That counts the photos but forgets the 2 MB of everything else."
+       "why": "You only counted the photos. Add the 2 MB for everything else."
       },
       {
        "v": 21,
        "tol": 1,
-       "why": "That adds 15 + 4 + 2. The 15 photos are 4 MB each, so multiply: 15 × 4."
+       "why": "You added 15 + 4 + 2. Every one of the 15 photos has 4 MB, so multiply: 15 × 4."
       },
       {
        "v": 6,
        "tol": 0.5,
-       "why": "That adds only one photo (4 MB) and the rest (2 MB). There are 15 photos."
+       "why": "You only counted one photo (4 MB) and the rest (2 MB). There are 15 photos."
       }
      ]
     }

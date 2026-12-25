@@ -113,20 +113,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u7-l1-x2", after:0, type:"sort", q:"Sort each statement: is it a symptom (what someone notices) or a root cause (what is really wrong)?", buckets:["Symptom","Root cause"], items:[
-      {t:"“My phone dies by lunchtime.”", b:0, why:"This is what the person notices. The cause could be an old battery, an app running all the time, or a weak signal."},
-      {t:"A video app is stuck running in the background and using the processor all the time.", b:1, why:"This explains why the battery drains and the phone feels warm. It’s a cause you can fix."},
-      {t:"“The printer says it’s offline.”", b:0, why:"This is a message the user sees. Causes include the printer being on a different Wi-Fi network, being switched off, or a stuck print job."},
-      {t:"The printer joined the neighbor’s guest Wi-Fi instead of the home network.", b:1, why:"This explains the “offline” message: the laptop and printer are on different networks."},
-      {t:"“Everything is really slow today.”", b:0, why:"This is a symptom with many possible causes, from a big update downloading to a nearly full drive."},
-      {t:"The USB-C cable only supports slow charging, so the laptop uses power faster than it charges.", b:1, why:"This is a specific cause you can test: swapping the cable would confirm it."}
+      {t:"“My phone dies by lunchtime.”", b:0, why:"The person only notices that the battery is empty. The cause could be an old battery, an app that runs all the time, or a weak signal."},
+      {t:"A video app is stuck running in the background and using the processor all the time.", b:1, why:"The app explains why the battery is empty so fast and why the phone gets warm. It’s a cause that you can fix."},
+      {t:"“The printer says it’s offline.”", b:0, why:"The person only sees the message. The printer could be on a different Wi-Fi network or switched off, or a print job could be stuck."},
+      {t:"The printer joined the neighbor’s guest Wi-Fi instead of the home network.", b:1, why:"The laptop and the printer are on different networks, and that’s the reason for the “offline” message."},
+      {t:"“Everything is really slow today.”", b:0, why:"“Slow” can have many causes, from a big update that’s downloading to a drive that’s almost full."},
+      {t:"The USB-C cable only supports slow charging, so the laptop uses power faster than it charges.", b:1, why:"The cable is one exact cause, and you can test it: use a different cable and see if the laptop charges faster."}
     ]},
     {id:"t1u7-l1-x1", after:1, type:"order", q:"Put the six steps of the troubleshooting method in order.", items:[
       {t:"Identify the problem", why:"First, find out exactly what is happening, where, and what changed. Everything else depends on this."},
-      {t:"Form a theory of the likely cause (question the obvious)", why:"Second, form a guess you can test, starting with the obvious and cheap to check."},
-      {t:"Test the theory", why:"Third, check the guess. If it isn’t confirmed, go back and form a new one."},
-      {t:"Plan the fix and carry it out", why:"Fourth, once the cause is confirmed, plan the fix (and what it might break), then do it."},
+      {t:"Form a theory of the likely cause (question the obvious)", why:"Second, make a guess that you can test. Start with the simple things that are quick to check."},
+      {t:"Test the theory", why:"Third, test your guess. If it was wrong, go back and make a new one."},
+      {t:"Plan the fix and carry it out", why:"Fourth, when you know the cause, plan the fix. Think about what it could break, and then do it."},
       {t:"Verify that everything works, and prevent a repeat", why:"Fifth, check that everything works, not only the original symptom."},
-      {t:"Document what you found and did", why:"Last, record what you found and did, so the next fix is faster."}
+      {t:"Document what you found and did", why:"At the end, write down what you found and did, so you can fix it faster the next time."}
     ]},
     {id:"t1u7-l1-x9", after:2, type:"mcq", q:"Sione’s laptop speakers crackle. Which of these facts tells him the most about the problem’s scope?", options:[
       {t:"The crackle happens in every app, but not through his headphones", ok:true, why:"Scope means how far the problem reaches. “Every app” rules out one app; “not through headphones” points at the speakers or their settings. That is two clues in one fact."},
@@ -236,10 +236,10 @@ ICA.addUnit({
       {t:"Search online for “black screen” and follow the first fix he finds", why:"Without describing the problem first, a random fix may not match his situation and could make it worse."}
     ]},
     {id:"t1u7-l1-x5", after:2, type:"match", q:"Match each swap test with what it tells you when the problem goes away.", pairs:[
-      ["Headphones work fine when plugged into a different phone.","The first phone or its settings are the likely cause","The headphones worked elsewhere, so they aren’t the problem. Look at the first phone’s settings, port or permissions."],
-      ["The laptop charges normally with a friend’s charger and cable.","The original charger or cable is the likely cause","Swapping the power parts fixed it, so the original charger or cable is suspect."],
-      ["A website loads on mobile data but not on home Wi-Fi.","The home network or provider is the likely cause","The device and the website both work; the break is in the home network path."],
-      ["A document opens in a different app but not in the usual one.","The usual app or its settings are the likely cause","The file is readable, so the original app (or its version or settings) is the suspect."]
+      ["Headphones work fine when plugged into a different phone.","The first phone or its settings are the likely cause","The headphones work with another phone, so they aren’t broken. Check the settings, the port and the permissions of the first phone."],
+      ["The laptop charges normally with a friend’s charger and cable.","The original charger or cable is the likely cause","The laptop charges with a different charger and cable, so something is probably wrong with the original ones."],
+      ["A website loads on mobile data but not on home Wi-Fi.","The home network or provider is the likely cause","The device and the website both work, so the problem must be somewhere in the home network."],
+      ["A document opens in a different app but not in the usual one.","The usual app or its settings are the likely cause","Another app can open the file, so the file is fine. The usual app, its version or its settings are probably the problem."]
     ]},
     {id:"t1u7-l1-x4", after:2, type:"mcq", q:"Hana’s laptop wouldn’t connect to Wi-Fi. She updated the Wi-Fi software, turned off a security app, changed a network setting and restarted the router, all at once. Now it works. What’s the main problem with her approach?", options:[
       {t:"She can’t tell which change fixed it", ok:true, why:"Right. Changing one thing at a time tells you the real cause. Now she doesn’t know which of the four changes mattered, so she can’t prevent a repeat, and she may have left changes behind that weren’t needed."},
@@ -248,11 +248,11 @@ ICA.addUnit({
       {t:"Restarting a router can never fix Wi-Fi problems", why:"Restarting the router fixes many connection problems. It may well have been the fix, but she can’t know."}
     ]},
     {id:"t1u7-l1-x6", after:3, type:"order", q:"Lucía’s laptop has no sound from its speakers. Put her troubleshooting in a sensible order.", items:[
-      {t:"Note exactly what happens: no sound from any app, since this morning, after an update installed overnight.", why:"Identify the problem first: the scope (all apps) and the change (an overnight update) are useful clues."},
-      {t:"Check the obvious: volume level, mute key, and which output device is chosen.", why:"Question the obvious before deeper guesses. A changed output device or mute is common and quick to check."},
-      {t:"Test one guess: plug in headphones to see whether sound works through them.", why:"A swap test. If headphones work, the speakers or their settings are suspect; if not, the problem is shared, such as the sound software."},
-      {t:"Apply the fix she planned (for example, removing the overnight update), after checking it won’t delete files.", why:"Only after a test points to a cause does she plan and apply a fix, checking what it might break."},
-      {t:"Play sound in two different apps and restart to check it stays fixed, then write a short note.", why:"Verify and document. Testing more than one app confirms the fix is complete."}
+      {t:"Note exactly what happens: no sound from any app, since this morning, after an update installed overnight.", why:"First, describe the problem. No app has sound, and an update was installed overnight. Both of these are useful clues."},
+      {t:"Check the obvious: volume level, mute key, and which output device is chosen.", why:"Check the simple things before you make complicated guesses. The sound is often just muted or going to a different device."},
+      {t:"Test one guess: plug in headphones to see whether sound works through them.", why:"Lucía uses headphones to test where the problem is. If they work, the speakers or their settings are the problem. If they don’t, it’s something they share, such as the sound software."},
+      {t:"Apply the fix she planned (for example, removing the overnight update), after checking it won’t delete files.", why:"She plans a fix only after a test has shown her the cause, and she checks what the fix might break."},
+      {t:"Play sound in two different apps and restart to check it stays fixed, then write a short note.", why:"At the end, she checks that the fix works and writes it down. She tests two apps to be sure that all the sound is back."}
     ]},
     {id:"t1u7-l1-x8", after:4, type:"explain", q:"Your laptop’s sound has stopped working. Explain why you should change one thing at a time and test after each change, rather than trying several fixes at once.", hint:"If the sound comes back after three changes, which one fixed it?", model:"Each change is a test of one guess about the root cause. Suppose I turn up the volume, swap the headphones and reinstall the sound software all at once, and the sound comes back. I don’t know which change fixed it, so I can’t prevent it or fix it quickly next time. I may also have changed things that didn’t need changing. Changing one thing and testing tells me clearly whether that guess was right. If a change makes no difference, I undo it before the next one.", points:["Says each change tests one guess about the cause", "Says several changes at once hide which one worked", "Mentions undoing a change that made no difference", "Uses an example such as the sound problem"]}
    ],
@@ -358,11 +358,11 @@ ICA.addUnit({
       {t:"Buy a new Mac", why:"Most “won’t turn on” problems have cheap causes. Test those first, and get it checked by a repair shop before replacing it."}
     ]},
     {id:"t1u7-l2-x9", after:0, type:"sort", q:"Sort each description into the kind of “won’t turn on” it shows.", buckets:["No power","Power, but no picture","A failed startup"], items:[
-      {t:"The phone doesn’t vibrate or show anything, even when plugged in for a minute.", b:0, why:"There is no sign of life at all, so start with the power chain and a longer charge."},
-      {t:"The laptop’s keyboard lights up, but the screen stays black.", b:1, why:"The keyboard light shows power is reaching it. Check brightness and the display."},
-      {t:"The desktop’s fan spins, but the monitor says “No signal”.", b:1, why:"The computer runs; the picture isn’t reaching the monitor. Check its cable and input."},
-      {t:"The logo appears, then the laptop restarts and shows the logo again.", b:2, why:"It gets partway through loading and then fails, so this is a startup problem."},
-      {t:"A tablet freezes on a spinning circle every time it starts.", b:2, why:"It has power and a picture, but loading never finishes."}
+      {t:"The phone doesn’t vibrate or show anything, even when plugged in for a minute.", b:0, why:"The phone doesn’t react at all. Check the charger, the cable and the outlet first, and let it charge for longer."},
+      {t:"The laptop’s keyboard lights up, but the screen stays black.", b:1, why:"The keyboard lights up, so the laptop has power. Check the brightness and the screen."},
+      {t:"The desktop’s fan spins, but the monitor says “No signal”.", b:1, why:"The computer is running, but the picture doesn’t reach the monitor. Check the monitor’s cable and input."},
+      {t:"The logo appears, then the laptop restarts and shows the logo again.", b:2, why:"The laptop starts to load and then fails, so the problem is in the startup."},
+      {t:"A tablet freezes on a spinning circle every time it starts.", b:2, why:"The tablet has power and shows a picture, but it never finishes loading."}
     ]},
     {id:"t1u7-l2-x3", after:1, type:"mcq", q:"Oluwaseun’s Windows laptop keeps showing error pop-ups a minute after every sign-in. In safe mode, the pop-ups don’t appear. What does that suggest?", options:[
       {t:"Something that loads at startup is the likely cause", ok:true, why:"Safe mode loads only the essentials. The problem disappearing there points to an extra app, service or driver that normally starts with Windows. Next, he should check startup apps and recently installed software."},
@@ -464,11 +464,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u7-l2-x4", after:0, type:"match", q:"Match each clue to the most likely cause of slowness.", pairs:[
-      ["Slow for several minutes after signing in, then fine","Too many apps set to start automatically","A slow start that settles down points to startup apps. Check the startup list."],
-      ["Fan roaring, bottom of the laptop hot, slows during long video exports","Heat: the device is slowing itself down to cool off","Devices reduce speed when they get too hot. Check the vents and use a hard surface."],
-      ["Only web pages are slow; apps that don’t use the internet are quick","The network, not the computer","If the device is fast offline, the problem is the connection."],
-      ["Storage shows 1 GB free; updates keep failing","Storage almost full","With no free space, temporary files and updates have nowhere to go."],
-      ["Slow for an afternoon right after a major update","Normal background work, such as indexing files","Systems often do background work after a big update. Waiting is usually the fix."]
+      ["Slow for several minutes after signing in, then fine","Too many apps set to start automatically","If the computer is only slow at the beginning, too many apps start by themselves. Check the list of startup apps."],
+      ["Fan roaring, bottom of the laptop hot, slows during long video exports","Heat: the device is slowing itself down to cool off","A device gets slower when it’s too hot. Check that its vents are free, and put it on a hard surface."],
+      ["Only web pages are slow; apps that don’t use the internet are quick","The network, not the computer","The other apps are fast, so the computer is fine and the connection is the problem."],
+      ["Storage shows 1 GB free; updates keep failing","Storage almost full","Updates and temporary files need space, and there’s almost none left."],
+      ["Slow for an afternoon right after a major update","Normal background work, such as indexing files","After a big update, the system still has work to do in the background. You usually only have to wait."]
     ]},
     {id:"t1u7-l7-x1", after:1, type:"mcq", q:"Priya turns off a game launcher in her startup list. What happens to the game launcher?", options:[
       {t:"It stays installed, but no longer opens by itself at sign-in", ok:true, why:"Turning off a startup item only stops it opening automatically. She can still open it herself."},
@@ -477,11 +477,11 @@ ICA.addUnit({
       {t:"It can never be opened again", why:"She can open it any time from the Start menu or app list."}
     ]},
     {id:"t1u7-l7-x2", after:2, type:"sort", q:"Sort each phone problem into its most likely cause.", buckets:["Battery or charging","Background app","Storage"], items:[
-      {t:"The phone charges only when the cable is held at an angle.", b:0, why:"A port full of lint or a damaged cable is the usual cause. Look into the port with a light."},
-      {t:"Battery settings show a weather app used 30% of the battery, but she opened it once.", b:1, why:"The app works in the background. Check its settings or remove it."},
-      {t:"The camera says “not enough storage” and apps open slowly.", b:2, why:"Almost no free space slows the phone and blocks new photos."},
-      {t:"Battery Health on an iPhone shows Maximum Capacity of 71%.", b:0, why:"The battery is worn; a battery replacement is the fix."},
-      {t:"The phone gets warm in a pocket while the screen is off, and a music app shows high battery use.", b:1, why:"An app running in the background explains both the heat and the drain."}
+      {t:"The phone charges only when the cable is held at an angle.", b:0, why:"There’s probably dust in the port, or the cable is damaged. Look into the port with a light."},
+      {t:"Battery settings show a weather app used 30% of the battery, but she opened it once.", b:1, why:"She hardly opened the app, so it must be working in the background. She should check its settings or remove it."},
+      {t:"The camera says “not enough storage” and apps open slowly.", b:2, why:"When there’s almost no free space, the phone gets slow and can’t save new photos."},
+      {t:"Battery Health on an iPhone shows Maximum Capacity of 71%.", b:0, why:"The battery is old and holds only 71% of its original charge. A new battery fixes this."},
+      {t:"The phone gets warm in a pocket while the screen is off, and a music app shows high battery use.", b:1, why:"The music app is running in the background. That explains why the phone is warm and why the battery is empty so fast."}
     ]},
     {id:"t1u7-l7-x3", after:2, type:"mcq", q:"Since yesterday’s update, Mei’s laptop has been slow. Nothing else changed. What should she try first?", options:[
       {t:"Leave it on and plugged in for a few hours, then restart and check for another update", ok:true, why:"Systems often do background work after an update, and makers sometimes release a quick second update to fix the first. If it’s still slow after a day, she can uninstall the update."},
@@ -587,19 +587,19 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u7-l2-x1", after:1, type:"order", q:"Mei’s laptop says “No internet”. Put the questions of the decision tree in the order that rules things out most quickly.", items:[
-      {t:"Is it just one website or app?", why:"First check the scope. If only one service fails, the problem is that service, not the network."},
-      {t:"Do other devices on the same Wi-Fi work?", why:"Next, separate the device from the network. If others work, focus on Mei’s laptop."},
-      {t:"Does it work after restarting the router and modem?", why:"If no device works, restart the network boxes, which fixes many home network faults."},
-      {t:"Does the provider report an outage?", why:"If restarting doesn’t help, check (on mobile data) whether the provider has a fault."},
-      {t:"Contact the provider with notes on what was tested", why:"Last, hand it on with evidence. Your notes save time on the support call."}
+      {t:"Is it just one website or app?", why:"First, find out how big the problem is. If only one site fails, the problem is that site and not the network."},
+      {t:"Do other devices on the same Wi-Fi work?", why:"Next, find out if it’s the laptop or the network. If other devices work, the problem is Mei’s laptop."},
+      {t:"Does it work after restarting the router and modem?", why:"If no device works, restart the router and the modem. That fixes many problems in a home network."},
+      {t:"Does the provider report an outage?", why:"If that doesn’t help, use mobile data to check if the provider has a problem."},
+      {t:"Contact the provider with notes on what was tested", why:"If nothing helped, call the provider. Your notes save time, because you can say what you’ve already tested."}
     ]},
     {id:"t1u7-l2-x2", after:1, type:"sort", q:"Where in the chain is each problem most likely to be?", buckets:["This device","Home network (Wi-Fi, router, modem)","Provider or the website"], items:[
-      {t:"Ana’s phone can’t load anything at home, but her partner’s phone on the same Wi-Fi works fine.", b:0, why:"Another device works on the same network, so the network is fine. Ana’s phone (or its Wi-Fi settings) is the suspect."},
-      {t:"Every device at home shows “connected, no internet”, and restarting the router and modem fixes it.", b:1, why:"All devices failed and restarting the network boxes fixed it, so the home network equipment was the cause."},
-      {t:"One shopping site won’t load on any device, on Wi-Fi or mobile data. Other sites work.", b:2, why:"Only one site fails, everywhere. The site itself is the likely problem."},
-      {t:"No device works, restarting the router doesn’t help, and the provider’s app shows a fault in the area.", b:2, why:"The provider has reported an outage. Waiting for their fix is the answer."},
-      {t:"Dmitri’s laptop works in the living room but loses Wi-Fi in the back bedroom; his phone does too.", b:1, why:"Both devices drop in the same room, so the Wi-Fi signal (router placement or range) is the issue."},
-      {t:"A laptop is in airplane mode after a flight.", b:0, why:"It is a setting on this one device. Turning airplane mode off fixes it."}
+      {t:"Ana’s phone can’t load anything at home, but her partner’s phone on the same Wi-Fi works fine.", b:0, why:"Her partner’s phone works on the same Wi-Fi, so the network is fine. The problem is Ana’s phone or its Wi-Fi settings."},
+      {t:"Every device at home shows “connected, no internet”, and restarting the router and modem fixes it.", b:1, why:"No device worked, and it helped to restart the router and the modem. So the problem was the home network."},
+      {t:"One shopping site won’t load on any device, on Wi-Fi or mobile data. Other sites work.", b:2, why:"Only this one site fails, and it fails on every device. So the problem is probably the site itself."},
+      {t:"No device works, restarting the router doesn’t help, and the provider’s app shows a fault in the area.", b:2, why:"The provider’s app shows the problem. You can only wait until the provider has fixed it."},
+      {t:"Dmitri’s laptop works in the living room but loses Wi-Fi in the back bedroom; his phone does too.", b:1, why:"Both devices lose the connection in the same room, so the Wi-Fi signal doesn’t reach it well."},
+      {t:"A laptop is in airplane mode after a flight.", b:0, why:"Airplane mode is a setting on this one laptop. Turn it off, and the laptop can connect again."}
     ]},
     {id:"t1u7-l2-x5", after:1, type:"mcq", q:"Every device in Fatima’s apartment shows “connected, no internet”. What does “connected” tell her?", options:[
       {t:"The devices reached the router; the problem is further along", ok:true, why:"Right. “Connected” describes the Wi-Fi link to the router. “No internet” means the router isn’t getting through, so the problem is the router, modem or provider. She should power-cycle them, then check for an outage."},
@@ -608,11 +608,11 @@ ICA.addUnit({
       {t:"The Wi-Fi password has been changed", why:"With a wrong password the devices wouldn’t show “connected” at all."}
     ]},
     {id:"t1u7-l2-x6", after:2, type:"order", q:"Put Microsoft’s steps for restarting a modem and router in order.", items:[
-      {t:"Unplug the router’s power cable, then the modem’s.", why:"Both boxes need to be fully off so they start fresh."},
-      {t:"Wait at least 30 seconds.", why:"This gives the equipment time to clear completely."},
-      {t:"Plug the modem back in first and wait for its lights to stop blinking.", why:"The modem connects to the provider. It needs to be ready before the router asks it for a connection."},
-      {t:"Plug the router back in and wait a few minutes.", why:"The router then connects through the ready modem and starts serving your devices."},
-      {t:"Test the connection on one device and note the result.", why:"This is the verify and document step. If it still fails, check for a provider outage next."}
+      {t:"Unplug the router’s power cable, then the modem’s.", why:"Both devices have to be completely off, so they can start fresh."},
+      {t:"Wait at least 30 seconds.", why:"After 30 seconds, the devices have really forgotten everything and can start fresh."},
+      {t:"Plug the modem back in first and wait for its lights to stop blinking.", why:"The modem connects to the provider, and the router needs the modem. So the modem has to be ready first."},
+      {t:"Plug the router back in and wait a few minutes.", why:"Now the router can connect through the modem and bring your devices online."},
+      {t:"Test the connection on one device and note the result.", why:"Always check if the fix worked, and write it down. If the connection still fails, check if the provider has an outage."}
     ]},
     {id:"t1u7-l8-x1", after:3, type:"mcq", q:"Hana’s phone works on Wi-Fi at home but loads nothing on mobile data in town. Airplane mode is off. What should she check next?", options:[
       {t:"That mobile data is switched on and her monthly data isn’t used up", ok:true, why:"Wi-Fi working shows the phone itself is fine. The mobile-data path has its own switch and its own limit, so those are the cheap checks."},
@@ -831,11 +831,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u7-l3-x3", after:0, type:"match", q:"Match each situation to the most likely reason the file won’t open.", pairs:[
-      ["Tomás on Windows receives `budget.numbers` from a colleague who uses a Mac.","An app-specific format his computer has no app for","`.numbers` is the Mac spreadsheet app’s own format. He can ask for an `.xlsx` or PDF copy."],
-      ["A downloaded file is called `report.pdf.crdownload`.","The download didn’t finish","The extra `.crdownload` ending marks an unfinished browser download. Download it again."],
-      ["Every PDF opens in a photo app, which shows an error.","The wrong default app for PDFs","The file is fine; the system is sending it to the wrong app. Change the default for `.pdf`."],
-      ["A shared file shows “You need permission” when Ana opens the link.","She doesn’t have access to it","The owner hasn’t shared it with her account. She asks the owner for access."],
-      ["A file shows “damaged” in every app, and a fresh download opens fine.","The first copy was corrupted","Another copy works, so the first copy was damaged in transfer or storage."]
+      ["Tomás on Windows receives `budget.numbers` from a colleague who uses a Mac.","An app-specific format his computer has no app for","`.numbers` is a file type from a spreadsheet app for the Mac. Tomás can ask for an `.xlsx` or PDF copy."],
+      ["A downloaded file is called `report.pdf.crdownload`.","The download didn’t finish","The ending `.crdownload` shows that the browser didn’t finish the download. Download the file again."],
+      ["Every PDF opens in a photo app, which shows an error.","The wrong default app for PDFs","The files are fine, but the system opens them in the wrong app. Change the default app for `.pdf`."],
+      ["A shared file shows “You need permission” when Ana opens the link.","She doesn’t have access to it","The owner hasn’t shared the file with Ana’s account. She can ask the owner for access."],
+      ["A file shows “damaged” in every app, and a fresh download opens fine.","The first copy was corrupted","The new copy works, so the first one was damaged while it was downloaded or stored."]
     ]},
     {id:"t1u7-l3-x5", after:0, type:"spot", q:"Lucía’s Downloads folder has these files. She isn’t expecting any package deliveries. Tap the ones she shouldn’t open (risky, suspicious or unfinished).", ask:"shouldn’t be opened", mono:true, parts:[
       {t:"vacation-photos.zip (from her sister, as promised)", flag:false, why:"This is a normal compressed folder she was expecting. Extract it to see the photos (Unit 2)."},
@@ -852,12 +852,12 @@ ICA.addUnit({
       {t:"Her cloud storage is full", why:"A full quota stops uploads; it doesn’t create a named duplicate."}
     ]},
     {id:"t1u7-l3-x4", after:3, type:"sort", q:"Which storage is full? Sort each message.", buckets:["The device’s own storage","A cloud account’s quota"], items:[
-      {t:"“Not enough space to download this update. Free up space on your phone.”", b:0, why:"The update needs room on the phone itself, so device storage is full."},
-      {t:"“Your Google storage is full. You may not be able to send or receive email.”", b:1, why:"A Google account’s storage is shared between Gmail, Drive and Photos; this is the cloud quota."},
-      {t:"“Low disk space on Local Disk (C:)”", b:0, why:"C: is the computer’s own drive."},
-      {t:"“iCloud storage is full. Photos and files aren’t uploading.”", b:1, why:"The iCloud account is out of space; deleting apps from the phone won’t fix it."},
-      {t:"“Cannot take photo: there is not enough available storage.”", b:0, why:"New photos are saved on the device first, so the device is full."},
-      {t:"“OneDrive is full. Files can’t sync.”", b:1, why:"The OneDrive account’s quota is used up, so changes can’t upload."}
+      {t:"“Not enough space to download this update. Free up space on your phone.”", b:0, why:"The update has to be saved on the phone, so the phone’s own storage is full."},
+      {t:"“Your Google storage is full. You may not be able to send or receive email.”", b:1, why:"Gmail, Drive and Photos share the storage of one Google account, and that’s full."},
+      {t:"“Low disk space on Local Disk (C:)”", b:0, why:"C: is the drive inside the computer."},
+      {t:"“iCloud storage is full. Photos and files aren’t uploading.”", b:1, why:"The iCloud account is full. It doesn’t help to delete apps from the phone."},
+      {t:"“Cannot take photo: there is not enough available storage.”", b:0, why:"The phone saves new photos in its own storage first, so that’s what is full."},
+      {t:"“OneDrive is full. Files can’t sync.”", b:1, why:"The OneDrive account is full, so it can’t upload any changes."}
     ]}
    ],
    apply:{intro:"Set up your files so the common problems are easy to spot.", tasks:[
@@ -962,24 +962,24 @@ ICA.addUnit({
       {t:"He needs to reset his laptop", why:"That is much too drastic. Freeing the earbuds from the phone is the obvious first test."}
     ]},
     {id:"t1u7-l4-x7", after:1, type:"order", q:"Ana’s Bluetooth speaker shows as “paired” on her laptop but never connects. Put the fix in order.", items:[
-      {t:"Remove the speaker from the laptop’s Bluetooth device list", why:"“Paired but won’t connect” points to a broken stored pairing record, so delete it first."},
-      {t:"Put the speaker into pairing mode, following its manual", why:"It must be ready to be found before the laptop can see it again. Pairing mode usually switches off after a short time, so turn it on just before adding it."},
-      {t:"Add it again on the laptop and connect", why:"A fresh pairing creates a new, working record on both devices."},
-      {t:"Play sound to verify, then note what fixed it", why:"These are the verify and document steps from Lesson 2."}
+      {t:"Remove the speaker from the laptop’s Bluetooth device list", why:"If a speaker is paired but doesn’t connect, the saved pairing is probably broken. Delete it first."},
+      {t:"Put the speaker into pairing mode, following its manual", why:"The laptop can only find the speaker in pairing mode. This mode usually turns off after a short time, so start it just before you add the speaker."},
+      {t:"Add it again on the laptop and connect", why:"A new pairing replaces the broken one on both devices."},
+      {t:"Play sound to verify, then note what fixed it", why:"At the end, check that the sound works, and write down what helped. These are the last two steps from Lesson 2."}
     ]},
     {id:"t1u7-l4-x1", after:2, type:"order", q:"In a browser-based call, nobody can hear Kenji. Put these checks in a sensible order, starting with the quickest and most common.", items:[
-      {t:"Check he isn’t muted in the call or on his headset", why:"Mute is the most common cause and takes seconds to check: question the obvious."},
-      {t:"Check the call’s audio settings use the right microphone", why:"Choosing the wrong input is very common, especially with a headset and a built-in mic."},
-      {t:"Check permissions: the address bar’s microphone icon for the site, then the system’s microphone settings for the browser", why:"Next, permissions. The crossed-out icon in the address bar is the quickest to see; the system setting comes after it."},
-      {t:"Swap in another headset, or try his on another device", why:"If settings all look right, a swap test checks the hardware."}
+      {t:"Check he isn’t muted in the call or on his headset", why:"Kenji is probably just muted. This is the most common reason, and you can check it in a few seconds."},
+      {t:"Check the call’s audio settings use the right microphone", why:"Often, the call uses the wrong microphone, especially when there’s a headset and a built-in one."},
+      {t:"Check permissions: the address bar’s microphone icon for the site, then the system’s microphone settings for the browser", why:"The site and the browser both need permission to use the microphone. The icon in the address bar is quicker to check, so look there first."},
+      {t:"Swap in another headset, or try his on another device", why:"If all the settings are right, test if the headset itself is broken."}
     ]},
     {id:"t1u7-l4-x4", after:2, type:"sort", q:"Lucía’s microphone problem could be in a setting for the whole device or in a setting inside one app or website. Sort each setting.", buckets:["Whole-device (system) setting","Inside one app or website"], items:[
-      {t:"Windows: Settings → Privacy → Microphone → microphone access for this device", b:0, why:"This system switch affects every app on the computer."},
-      {t:"The microphone chosen in a video app’s audio settings", b:1, why:"Each app keeps its own choice of microphone."},
-      {t:"Android’s Microphone access tile in Quick Settings", b:0, why:"It blocks the microphone for every app on the phone."},
-      {t:"A website’s microphone permission in the browser", b:1, why:"This applies only to that website."},
-      {t:"The mute button inside the call", b:1, why:"It mutes you in that call only."},
-      {t:"Mac: System Settings → Sound → Input", b:0, why:"It sets the default input device for the whole Mac."}
+      {t:"Windows: Settings → Privacy → Microphone → microphone access for this device", b:0, why:"This setting belongs to Windows itself, so it changes the microphone for every app."},
+      {t:"The microphone chosen in a video app’s audio settings", b:1, why:"Every app remembers its own microphone."},
+      {t:"Android’s Microphone access tile in Quick Settings", b:0, why:"This tile turns off the microphone for every app on the phone."},
+      {t:"A website’s microphone permission in the browser", b:1, why:"This permission is only for that one website."},
+      {t:"The mute button inside the call", b:1, why:"The mute button only works in this call."},
+      {t:"Mac: System Settings → Sound → Input", b:0, why:"This setting chooses the microphone for the whole Mac."}
     ]},
     {id:"t1u7-l4-x8", after:3, type:"explain", q:"Abebe’s headset microphone works in a voice-recorder app but nobody can hear him in a browser video call. Explain how thinking in a chain helps him find the problem.", hint:"List the links your voice passes through. Which links has the recorder app already proved are working?", model:"His voice passes through a chain: the microphone, the cable or Bluetooth link, the system’s choice of input device, the system’s privacy permission, the browser’s or website’s permission and microphone choice, and the call’s mute button. A break anywhere gives the same symptom: silence. The mic works in another app, so the microphone, the connection and the system’s input choice are probably fine. The break is in the links that belong to the browser and the call. He should check whether the system lets the browser use the microphone, whether the site is allowed, whether the call has the headset chosen, and whether he is muted.", points:["Describes the chain of links from microphone to call", "Says a break in any link gives the same symptom", "Uses the working recorder app to rule out the earlier links", "Points to the browser or call’s own permission, device choice or mute"]}
    ],
@@ -1094,10 +1094,10 @@ ICA.addUnit({
       {t:"Turn off Bluetooth", why:"Bluetooth has nothing to do with a wired monitor connection."}
     ]},
     {id:"t1u7-l4-x3", after:1, type:"match", q:"Match each USB-C problem to the most likely reason.", pairs:[
-      ["A monitor shows “no signal” through a cheap USB-C cable, but works with the cable that came with it.","The cheap cable can’t carry video","Video over USB-C needs every part of the path, cable included, to carry video."],
-      ["Copying photos to an external drive takes far longer than its box promises.","The cable or port is limited to the slow USB 2.0 speed","A faster cable and port fix it."],
-      ["A laptop warns “slow charger connected” with a small phone charger.","The charger doesn’t supply enough watts","Laptops need much more power than phones. The charger’s wattage is too low."],
-      ["An Android phone charges from the computer, but no files appear.","File transfer hasn’t been allowed on the phone","Android starts in charging mode; choose File transfer in the USB notification."]
+      ["A monitor shows “no signal” through a cheap USB-C cable, but works with the cable that came with it.","The cheap cable can’t carry video","Some USB-C cables can’t carry a picture. The cable that came with the monitor can."],
+      ["Copying photos to an external drive takes far longer than its box promises.","The cable or port is limited to the slow USB 2.0 speed","With a faster cable and port, the photos copy much faster."],
+      ["A laptop warns “slow charger connected” with a small phone charger.","The charger doesn’t supply enough watts","A laptop needs much more power than a phone, and this charger doesn’t have enough watts."],
+      ["An Android phone charges from the computer, but no files appear.","File transfer hasn’t been allowed on the phone","An Android phone only charges at first. Tap the USB notification and choose File transfer."]
     ]},
     {id:"t1u7-l4-x6", after:2, type:"mcq", q:"Since this morning, Tomás’s keyboard types `@` when he presses the key that usually gives `\"`, and some other symbols have moved too. Letters are fine. What’s most likely?", options:[
       {t:"The keyboard layout or input language has changed", ok:true, why:"Swapped symbols with correct letters are the usual sign of a different layout (for example, a US layout instead of a UK one). A keyboard shortcut can switch layouts by accident. He can check the language name near the clock on Windows, or the input menu on a Mac."},
@@ -1233,20 +1233,20 @@ ICA.addUnit({
       {t:"`best new phone 2026`", why:"It jumps to replacing the phone. The message says storage is full, which is usually fixable."}
     ]},
     {id:"t1u7-l5-x5", after:1, type:"sort", q:"Hana finds these answers in a forum thread about her error. Sort each one.", buckets:["Reasonable to try","Risky: don’t follow"], items:[
-      {t:"“Restart, run Windows Update, then try again.”", b:0, why:"It is safe and simple, and it often works."},
-      {t:"“Here’s the official support article for this error code, with the steps.”", b:0, why:"It points to a source she can check, written by the maker."},
-      {t:"“Download my free FixPro tool from this link.”", b:1, why:"Unknown software from a stranger’s link is a common malware route."},
-      {t:"“Turn off your antivirus permanently, it causes this.”", b:1, why:"Even if security software is involved, turning protection off for good creates a bigger problem."},
-      {t:"“Check whether it happens in a new user account.”", b:0, why:"This is a swap test that changes nothing permanent and narrows the cause."},
-      {t:"“Paste this long command into an admin prompt” (with no explanation)", b:1, why:"Unexplained commands with administrator rights can change or delete system settings. Find an official explanation first."}
+      {t:"“Restart, run Windows Update, then try again.”", b:0, why:"These steps are safe and simple, and they often help."},
+      {t:"“Here’s the official support article for this error code, with the steps.”", b:0, why:"The article comes from the maker, and Hana can read it and check it herself."},
+      {t:"“Download my free FixPro tool from this link.”", b:1, why:"Malware often comes from links like this, posted by strangers."},
+      {t:"“Turn off your antivirus permanently, it causes this.”", b:1, why:"Even if the antivirus software causes the problem, it’s much more dangerous to turn it off for good."},
+      {t:"“Check whether it happens in a new user account.”", b:0, why:"A new user account doesn’t change anything important, and it shows if the problem is in her own account."},
+      {t:"“Paste this long command into an admin prompt” (with no explanation)", b:1, why:"A command in an admin prompt can change or delete parts of the system. Look for an official explanation first."}
     ]},
     {id:"t1u7-l5-x9", after:2, type:"explain", q:"Explain why a help request that says only “My laptop is broken, please help!” gets a slow answer. What does a request that someone can act on right away contain (and leave out)?", hint:"The helper can’t see your screen. What would they have to ask you first?", model:"The person reading can’t see your screen. A vague request forces them to ask question after question before they can start, which slows everything down. A good request has a one-line summary naming the device and problem. It gives the model, system and versions. It says what you did, expected and saw, and includes the exact error message, with a screenshot. It says when the problem started and what changed, lists what you’ve already tried, and says what you need. It never includes passwords or one-time codes.", points:["Says the helper can’t see your screen, so vague requests need many follow-up questions", "Includes the device and system version and the exact error message", "Includes what changed and what you’ve already tried", "Says never to include passwords or codes"]},
     {id:"t1u7-l5-x7", after:3, type:"match", q:"Match each question a support person asks with the reason they ask it.", pairs:[
-      ["“What model and system version is it?”","Fixes and menus differ between versions","The right answer for one version can be wrong for another."],
-      ["“Can you make it happen while I watch?”","To reproduce it, so a fix can be tested","A problem you can reproduce can be tested before and after a change."],
-      ["“Does it happen in safe mode?”","To see whether something that loads at startup is involved","Safe mode is a swap test that removes extras."],
-      ["“What’s the serial number?”","To check the warranty and exact hardware","Serial numbers identify the specific device and its warranty coverage."],
-      ["“What did you already try?”","To avoid repeating steps and to learn from the results","Your earlier tests are evidence that narrows the cause."]
+      ["“What model and system version is it?”","Fixes and menus differ between versions","A fix that works in one version can be wrong in another."],
+      ["“Can you make it happen while I watch?”","To reproduce it, so a fix can be tested","If the problem happens every time, the support person can check if a fix really works."],
+      ["“Does it happen in safe mode?”","To see whether something that loads at startup is involved","Safe mode starts the device without the extras. If the problem is gone, one of the extras is the cause."],
+      ["“What’s the serial number?”","To check the warranty and exact hardware","The serial number shows exactly which device you have and if it still has a warranty."],
+      ["“What did you already try?”","To avoid repeating steps and to learn from the results","What you’ve already tried helps the support person find the cause faster."]
     ]},
     {id:"t1u7-l5-x8", after:3, type:"mcq", q:"In which situation is letting someone have remote access to your computer reasonable?", options:[
       {t:"You opened a support request on your workplace’s IT website, a technician asks to connect, and you can watch and end the session", ok:true, why:"You started the contact through a channel you know is official, and you stay in control. That’s how safe remote support works."},
@@ -1361,7 +1361,7 @@ ICA.addUnit({
       "\n", {t:"Do not restart or close this window, or your files will be deleted.", flag:true, why:"This is a threat made to stop her from doing the right thing, which is closing the browser."},
       "\n", {t:"Error code: 0x80070005", flag:false, why:"Real error codes look like this, and scammers copy them to seem convincing. A code alone isn’t a sign either way."},
       "\n", {t:"A technician will guide you through the payment of the unlock fee.", flag:true, why:"Payment to “unlock” a device is the scammer’s goal."}
-    ], why:"Close the browser (force quit it if needed), don’t restore the pages, and run a scan with her built-in security app if she’s worried."},
+    ], why:"Mei should close the browser, and force it to close if she has to. She shouldn’t restore the pages. If she’s worried, she can run a scan with the security app on her computer."},
     {id:"t1u7-l5-x2", after:0, type:"spot", q:"Oluwaseun receives this email. He doesn’t recognize the company and doesn’t remember buying any protection plan. Tap the warning signs.", ask:"is a warning sign", parts:[
       "From: ", {t:"Tech Support Billing <billing@pc-careplus-renew.example>", flag:true, why:"It is a company he’s never heard of, on a domain unrelated to any service he uses."},
       "\nSubject: ", {t:"Your 3-year protection plan has renewed: $399.99", flag:true, why:"A large, surprise charge is designed to alarm him into calling. If he never bought it, it’s bait."},
@@ -1370,11 +1370,11 @@ ICA.addUnit({
       " ", {t:"The charge will appear on your statement.", flag:false, why:"A real receipt might say this too. The safe move is to check his actual bank or card statement himself."}
     ], why:"The FTC advises: don’t call the number in the message; check your bank or card account yourself. No matching transaction means it’s a scam."},
     {id:"t1u7-l5-x3", after:1, type:"sort", q:"Twenty minutes ago, Tomás let a caller “from his internet provider” connect to his laptop. Sort each step by where he should do it.", buckets:["On the laptop, after disconnecting it","From another, trusted device"], items:[
-      {t:"Uninstall the remote-access app he was told to install", b:0, why:"Remove their way back in, on the laptop itself, while it is offline."},
-      {t:"Run a full scan with his built-in security software", b:0, why:"Check the laptop for anything else they may have installed."},
-      {t:"Change his important passwords", b:1, why:"The caller may still see what he types on the laptop. Use a device they didn’t touch."},
-      {t:"Check his bank accounts for payments he didn’t make", b:1, why:"Use a trusted device and the bank’s own app or website."},
-      {t:"Report the scam to his country’s official fraud reporting service", b:1, why:"Reporting helps protect others; do it from a trusted device."}
+      {t:"Uninstall the remote-access app he was told to install", b:0, why:"The app is how the caller got in. Tomás should remove it while the laptop is offline."},
+      {t:"Run a full scan with his built-in security software", b:0, why:"The caller may have installed something else, so he should scan the laptop."},
+      {t:"Change his important passwords", b:1, why:"The caller may still see what he types on the laptop, so he should use a device that they never touched."},
+      {t:"Check his bank accounts for payments he didn’t make", b:1, why:"He should use a device that the caller never touched, and the bank’s own app or website."},
+      {t:"Report the scam to his country’s official fraud reporting service", b:1, why:"A report helps to protect other people. He should send it from a device that the caller never touched."}
     ]},
     {id:"t1u7-l5-x6", after:3, type:"mcq", q:"Priya is about to factory reset her Android phone. She has backed it up. What else must she check first?", options:[
       {t:"That she knows her Google Account password", ok:true, why:"The phone will ask for it after the reset. Google says that after a reset you must sign in to your Google Account, and suggests waiting 24 hours after a password change. Without it, she can be locked out of her own phone."},

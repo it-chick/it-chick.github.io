@@ -147,12 +147,12 @@ ICA.addUnit({
       {t:"Hello from Priya", why:"Friendly, but it hides the reason for writing. The subject should carry the topic and the ask."}
     ]},
     {id:"t1u11-l1-x4", after:4, type:"order", q:"Put the parts of Kenji’s email to a new client in the order that works best.", items:[
-      {t:"Subject: Quote for your café website: please choose an option by Nov 20", why:"The subject comes first and already carries the topic, the ask and the deadline."},
-      {t:"Dear Ms. Mensah,", why:"A greeting that matches a first contact: fairly formal, using the name she signs with."},
-      {t:"I’m writing to ask you to choose one of the two website options below.", why:"The first line says why he’s writing and what he needs."},
-      {t:"Option A: four pages, ready in two weeks. Option B: four pages plus online ordering, ready in five weeks.", why:"Only the context she needs to decide, kept short and easy to compare."},
-      {t:"Could you let me know your choice by Friday, November 20?", why:"The ask again, with a clear deadline, near the end."},
-      {t:"Kind regards,\nKenji Watanabe · Web designer · kenji@example.com", why:"A close, his full name and a short signature."}
+      {t:"Subject: Quote for your café website: please choose an option by Nov 20", why:"The client sees the subject first. It already says what the email is about, what Kenji needs and by when."},
+      {t:"Dear Ms. Mensah,", why:"Kenji doesn’t know her yet, so he’s polite and uses the name that she signs with."},
+      {t:"I’m writing to ask you to choose one of the two website options below.", why:"In the first line, he says why he’s writing and what he needs."},
+      {t:"Option A: four pages, ready in two weeks. Option B: four pages plus online ordering, ready in five weeks.", why:"Next, he tells her only what she needs for her decision. The options are short and easy to compare."},
+      {t:"Could you let me know your choice by Friday, November 20?", why:"Near the end, he asks again and gives a clear deadline."},
+      {t:"Kind regards,\nKenji Watanabe · Web designer · kenji@example.com", why:"At the end, there’s a polite closing with his full name and a short signature."}
     ]},
     {id:"t1u11-l1-x7", after:5, type:"mcq", q:"Oluwaseun is writing to a supplier contact in another country for the first time. He doesn’t know their workplace’s habits. What’s the best approach to tone?", options:[
       {t:"Start a little formally, then mirror their style once they reply", ok:true, why:"Be polite, use the name as they write it and keep sentences plain. Then follow the reader’s lead. This works across cultures without guessing."},
@@ -273,12 +273,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l1-x2", after:1, type:"sort", q:"Where should each person go: To, Cc or Bcc?", buckets:["To","Cc","Bcc"], items:[
-      {t:"The supplier you’re asking to fix a wrong delivery", b:0, why:"They must act, so they go in To."},
-      {t:"Your manager, who asked to be kept informed about this supplier", b:1, why:"They need to see it but not act, and it’s fine for the supplier to know they’re informed, so Cc."},
-      {t:"80 volunteers who don’t know each other, getting a schedule update", b:2, why:"Bcc hides their addresses from each other and stops 80-person Reply All chains."},
-      {t:"The two colleagues whose approval you need for a budget", b:0, why:"They each must act (approve), so both go in To."},
-      {t:"A colleague who covers your desk next week and should see the background", b:1, why:"Openly informed, no action needed yet: Cc."},
-      {t:"Parents of a school class receiving a trip reminder", b:2, why:"Many families who may not want their addresses shared. Bcc, or better, the school’s messaging system."}
+      {t:"The supplier you’re asking to fix a wrong delivery", b:0, why:"The supplier has to do something, so they go in To."},
+      {t:"Your manager, who asked to be kept informed about this supplier", b:1, why:"Your manager only needs to know about it. The supplier may see that your manager gets a copy, so Cc is fine."},
+      {t:"80 volunteers who don’t know each other, getting a schedule update", b:2, why:"With Bcc, the volunteers can’t see each other’s addresses, and nobody can reply to all 80 people."},
+      {t:"The two colleagues whose approval you need for a budget", b:0, why:"Both colleagues have to approve the budget, so both go in To."},
+      {t:"A colleague who covers your desk next week and should see the background", b:1, why:"Your colleague should know about it but doesn’t have to do anything yet, so Cc is fine."},
+      {t:"Parents of a school class receiving a trip reminder", b:2, why:"Some families may not want others to see their address. Use Bcc or, even better, the school’s messaging system."}
     ]},
     {id:"t1u11-l1-x5", after:3, type:"mcq", q:"Amara emails the 12 other members of the event team: “Can everyone make Saturday 9:00? I’ll send the result to everyone.” Hana can make it. What should she do?", options:[
       {t:"Tap Reply and tell Amara she can make it", ok:true, why:"Amara is collecting answers and will share the result. The other 11 recipients don’t need Hana’s yes, so Reply keeps their inboxes clear."},
@@ -302,10 +302,10 @@ ICA.addUnit({
       {t:"He can’t reply, because Bcc recipients can only read", why:"Bcc recipients can reply like anyone else. The question is who the reply goes to."}
     ]},
     {id:"t1u11-l1-x6", after:5, type:"match", q:"Match each situation with the best way to send the file.", pairs:[
-      ["A signed rental agreement the landlord must keep","Attach a PDF","It’s final, the landlord needs their own permanent copy, and a PDF opens almost anywhere."],
-      ["A slide deck five classmates will edit together this week","Share a link with edit access","Everyone works on one copy, so nobody merges five versions."],
-      ["A 2 GB video of a family wedding","Share a view-only link","It’s too big to attach, and relatives only need to watch or download it."],
-      ["A draft report a manager should comment on but not change","Share a link with comment access","Comment access lets the manager add notes without editing the text."]
+      ["A signed rental agreement the landlord must keep","Attach a PDF","The agreement is finished, and the landlord needs a copy to keep. Almost everybody can open a PDF."],
+      ["A slide deck five classmates will edit together this week","Share a link with edit access","All five work on the same copy, so nobody has to put five versions together."],
+      ["A 2 GB video of a family wedding","Share a view-only link","The video is too big for an email. Your relatives only want to watch or download it."],
+      ["A draft report a manager should comment on but not change","Share a link with comment access","With comment access, the manager can write notes but can’t change the text."]
     ]}
    ],
    apply:{intro:"Choose your email app with the buttons below. These tasks work on a phone unless a step says otherwise.", tasks:[
@@ -422,7 +422,7 @@ ICA.addUnit({
     ]},
     {id:"t1u11-l2-x2", after:6, type:"match", q:"Match each Gmail search with what it finds.", pairs:[
       ["`from:school has:attachment`","Emails from the school that have attachments","`from:` matches the sender and `has:attachment` keeps only messages with files."],
-      ["`larger:10M`","Emails bigger than 10 MB","Useful for freeing storage: the big ones are usually old attachments."],
+      ["`larger:10M`","Emails bigger than 10 MB","You can find the big emails and free up storage. They’re big because they usually have old attachments."],
       ["`older_than:2y`","Emails more than two years old","`older_than:` counts back from today in days (d), months (m) or years (y)."],
       ["`\"choir rehearsal\" -canceled`","Emails with that exact phrase but without “canceled”","Quotation marks match an exact phrase; a minus sign leaves out a word."],
       ["`in:anywhere invoice`","“Invoice” emails anywhere, including Spam and Trash","Normal searches skip Spam and Trash; `in:anywhere` includes them."]
@@ -545,11 +545,11 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l2-x4", after:1, type:"order", q:"Put the steps for creating a Gmail filter for a club newsletter in order.", items:[
-      {t:"In the search box, open Show search options", why:"Gmail builds filters from a search, so you start with the search options."},
-      {t:"Type the newsletter’s address in From", why:"This is the condition: which emails the filter should match."},
-      {t:"Select Create filter at the bottom of the search window", why:"Once the condition is set, you move on to choosing the actions."},
-      {t:"Check Skip the Inbox and Apply the label “Newsletters”", why:"These are the actions: keep the email, but out of the inbox and labeled."},
-      {t:"Select Create filter to save it", why:"The filter now applies to new matching emails (check the option for existing ones if you want those sorted too)."}
+      {t:"In the search box, open Show search options", why:"In Gmail, a filter starts as a search, so open the search options first."},
+      {t:"Type the newsletter’s address in From", why:"In this step, you tell Gmail which emails you mean."},
+      {t:"Select Create filter at the bottom of the search window", why:"Gmail knows which emails you mean now, so you can choose what should happen to them."},
+      {t:"Check Skip the Inbox and Apply the label “Newsletters”", why:"In this step, you say what should happen: the emails skip the inbox and get a label, but Gmail keeps them."},
+      {t:"Select Create filter to save it", why:"From now on, the filter sorts new emails. If you also want to sort the old ones, check that option."}
     ]},
     {id:"t1u11-l2-x7", after:1, type:"mcq", q:"Sione finds a rule in his email settings, created last week, that forwards every message to an address he doesn’t recognize. He didn’t make it. What should he do?", options:[
       {t:"Delete the rule and secure his account", ok:true, why:"He should delete it, change his email password, turn on two-step verification and check other settings such as forwarding and recovery details. An unknown forwarding rule is a common sign someone else got into the account."},
@@ -558,12 +558,12 @@ ICA.addUnit({
       {t:"Email the unknown address and ask who they are", why:"That alerts a likely attacker and doesn’t secure anything. Secure the account first."}
     ]},
     {id:"t1u11-l2-x1", after:3, type:"sort", q:"What’s the best thing to do with each email?", buckets:["Archive","Unsubscribe","Report spam","Report phishing"], items:[
-      {t:"A delivery confirmation for a package that has already arrived", b:0, why:"Dealt with, but you may need it if something goes wrong. Archive keeps it searchable."},
-      {t:"A weekly newsletter from a bookstore you joined years ago and no longer read", b:1, why:"You signed up, so unsubscribing is the honest fix and stops it at the source."},
-      {t:"An email from a stranger offering cheap watches, sent to thousands of addresses", b:2, why:"Unwanted bulk mail you never asked for: report it as spam so the filter improves for everyone."},
-      {t:"An “account suspended” email from a fake address asking you to sign in through a link", b:3, why:"It’s trying to steal your password, so report it as phishing (not just spam) and don’t click."},
-      {t:"A finished conversation with your landlord agreeing on the repair date", b:0, why:"You might need it later as a record, so archive rather than delete."},
-      {t:"A charity mailing list you joined at an event but don’t want any more", b:1, why:"It’s a real list you joined; unsubscribe through the app’s button or the email’s footer."}
+      {t:"A delivery confirmation for a package that has already arrived", b:0, why:"You don’t need it now, but maybe later if something is wrong with the package. In the archive, you can still find it."},
+      {t:"A weekly newsletter from a bookstore you joined years ago and no longer read", b:1, why:"You joined this list yourself, so it isn’t spam. If you unsubscribe, the emails stop."},
+      {t:"An email from a stranger offering cheap watches, sent to thousands of addresses", b:2, why:"You never asked for this email. If you report it as spam, the filter gets better for everybody."},
+      {t:"An “account suspended” email from a fake address asking you to sign in through a link", b:3, why:"This email wants to steal your password. Report it as phishing and not only as spam, and don’t click the link."},
+      {t:"A finished conversation with your landlord agreeing on the repair date", b:0, why:"You may need the agreement later, so archive the conversation and don’t delete it."},
+      {t:"A charity mailing list you joined at an event but don’t want any more", b:1, why:"You joined this list yourself, so it isn’t spam. Unsubscribe with the button in the app or the link at the end of the email."}
     ]},
     {id:"t1u11-l2-x5", after:5, type:"spot", q:"Kenji is setting up an out-of-office reply that goes to anyone who emails him. Tap the parts he should change.", ask:"should change", parts:[
       {t:"Thanks for your email.", flag:false, why:"A polite, neutral opening."},
@@ -703,12 +703,12 @@ ICA.addUnit({
       {t:"Forward it to friends to ask if it’s real", why:"Forwarding spreads the link. Delete and report it instead."}
     ]},
     {id:"t1u11-l3-x13", after:6, type:"sort", q:"Sort these invitation titles.", buckets:["Clear","Unclear"], items:[
-      {t:"Garden committee: December budget", b:0, why:"Who, what and which month: clear in a crowded week."},
-      {t:"Meeting", b:1, why:"Says nothing about the group or the topic."},
-      {t:"Call with Mei: website quote", b:0, why:"Names the person and the topic."},
-      {t:"Quick chat", b:1, why:"Doesn’t say with whom or about what."},
-      {t:"Book club: choose the next three books", b:0, why:"Names the group and the purpose."},
-      {t:"Important!!!", b:1, why:"Shouting, with no topic."}
+      {t:"Garden committee: December budget", b:0, why:"The title says who’s meeting, what it’s about and which month it is."},
+      {t:"Meeting", b:1, why:"The title doesn’t say who’s meeting or why."},
+      {t:"Call with Mei: website quote", b:0, why:"The title says who you’re calling and what it’s about."},
+      {t:"Quick chat", b:1, why:"The title doesn’t say who you’re talking to or what it’s about."},
+      {t:"Book club: choose the next three books", b:0, why:"The title says which group is meeting and why."},
+      {t:"Important!!!", b:1, why:"The title sounds urgent, but it doesn’t say what the meeting is about."}
     ]}
    ],
    apply:{intro:"Choose your calendar app with the buttons below. Each step says when it needs a computer.", tasks:[
@@ -832,13 +832,13 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l3-x1", after:2, type:"number", q:"Tomás is in Mexico City (UTC−6). He has a call at 08:00 his time. What time is it in UTC? (Give the hour on the 24-hour clock.)", answer:14, tol:0, unit:"(hour, UTC)", why:"Mexico City is 6 hours behind UTC, so add 6 hours to get UTC: 08:00 + 6 hours = 14:00 UTC.", wrongs:[
-      {v:2, tol:0, why:"You took 6 hours away. Mexico City is behind UTC (−6), so UTC is 6 hours later than local time: add the hours."},
-      {v:8, tol:0, why:"That’s Tomás’s local time. UTC is a different clock: add the 6 hours his zone is behind."}
+      {v:2, tol:0, why:"You subtracted 6 hours. Mexico City is 6 hours behind UTC, so it’s later in UTC. Add the 6 hours."},
+      {v:8, tol:0, why:"08:00 is the time in Mexico City. Add 6 hours to get the time in UTC."}
     ]},
     {id:"t1u11-l8-x1", after:2, type:"number", q:"Wanjiru is in Nairobi (UTC+3). She sets a call for 16:00 her time. Her colleague is in São Paulo (UTC−3). Neither place uses daylight saving. What time is the call in São Paulo? (Give the hour on the 24-hour clock.)", answer:10, tol:0, unit:"(hour)", why:"Step 1: Nairobi is 3 hours ahead, so take 3 away: 16:00 − 3 = 13:00 UTC. Step 2: São Paulo is 3 hours behind, so take 3 away: 13:00 − 3 = 10:00.", wrongs:[
-      {v:16, tol:0, why:"That is Nairobi’s time. Convert to UTC first, then to São Paulo."},
-      {v:13, tol:0, why:"That is the UTC time after step 1. Do step 2 as well: São Paulo is 3 hours behind UTC."},
-      {v:22, tol:0, why:"You went the wrong way. São Paulo is behind Nairobi, so its time must be earlier, not later."}
+      {v:16, tol:0, why:"16:00 is the time in Nairobi. Change it to UTC first, and then to São Paulo time."},
+      {v:13, tol:0, why:"13:00 is the time in UTC, so step 1 is right. São Paulo is 3 hours behind UTC, so subtract 3 more hours."},
+      {v:22, tol:0, why:"You went in the wrong direction. São Paulo is behind Nairobi, so it must be earlier there."}
     ]},
     {id:"t1u11-l8-x2", after:2, type:"number", q:"Priya in Mumbai (UTC+5:30) starts a class at 18:00. What time is it in Berlin (UTC+1 in winter)? Type the time as four digits with no colon (for 09:45, type 0945).", answer:1330, tol:0, unit:"(time in Berlin)", why:"Step 1: Mumbai is 5 hours 30 minutes ahead, so take that away: 18:00 − 5:30 = 12:30 UTC. Step 2: Berlin is 1 hour ahead, so add 1: 12:30 + 1:00 = 13:30. Type 1330.", wrongs:[
       {v:1300, tol:0, why:"Close, but India’s offset has 30 extra minutes: 18:00 − 5:30 = 12:30 UTC, then + 1 hour = 13:30."},
@@ -849,7 +849,7 @@ ICA.addUnit({
     {id:"t1u11-l8-x3", after:4, type:"number", q:"Kenji is in New York (UTC−5). He sends a message at 21:00 on Friday. What time is it in Singapore (UTC+8)? Give the hour on the 24-hour clock. (Think about the day too.)", answer:10, tol:0, unit:"(hour, Singapore)", why:"Step 1: New York is 5 hours behind, so add 5: 21:00 + 5 = 26:00. That is 24 or more, so take away 24: 02:00 UTC on Saturday. Step 2: Singapore is 8 hours ahead, so add 8: 02:00 + 8 = 10:00. It is 10:00 on Saturday morning in Singapore.", wrongs:[
       {v:34, tol:0, why:"21 + 5 + 8 = 34 is past 24. Take away 24: 34 − 24 = 10, on the next day."},
       {v:26, tol:0, why:"26:00 isn’t a time on the clock. Take away 24 to get 02:00 UTC on the next day, then add Singapore’s 8 hours."},
-      {v:8, tol:0, why:"You went the wrong way in both steps (21 − 5 − 8 = 8). New York is behind UTC, so add 5, and Singapore is ahead of UTC, so add 8."}
+      {v:8, tol:0, why:"You subtracted in both steps (21 − 5 − 8 = 8). New York is behind UTC, so add 5. Singapore is ahead of UTC, so add 8."}
     ]},
     {id:"t1u11-l3-x2", after:6, type:"number", q:"On Wednesday, October 28, 2026, how many hours ahead of New York is London? (UK clocks went back on Sunday, October 25; US clocks go back on Sunday, November 1.)", answer:4, tol:0, unit:"hours", why:"After October 25, London is back on winter time, UTC+0. New York is still on summer time until November 1, UTC−4. So the gap is 4 hours, not the usual 5.", wrongs:[
       {v:5, tol:0, why:"5 hours is the usual gap, but this week the UK has changed its clocks and the US hasn’t yet, so the gap is 4."},
@@ -976,20 +976,20 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l3-x4", after:0, type:"sort", q:"Does each of these need a meeting, or would something else work better?", buckets:["Meeting","Email, chat or document"], items:[
-      {t:"Telling 20 volunteers the hall’s new opening hours", b:1, why:"Information with nothing to discuss: one clear email (or a channel post) reaches everyone without taking an hour of their time."},
-      {t:"Deciding, with three people who disagree, how to split a smaller budget", b:0, why:"A decision with real disagreement benefits from live discussion."},
-      {t:"Collecting comments from five reviewers on a draft policy", b:1, why:"Comments in a shared document let each reviewer respond when they can, and keep the feedback next to the text."},
-      {t:"Letting a colleague know you’ll be ten minutes late", b:1, why:"A quick chat message or text does the job."},
-      {t:"Giving a team member difficult feedback about missed shifts", b:0, why:"Sensitive conversations go better face to face or on a call, where tone and questions can be handled kindly."},
-      {t:"Welcoming three new members to the team", b:0, why:"Building relationships is one of the good reasons to meet."}
+      {t:"Telling 20 volunteers the hall’s new opening hours", b:1, why:"Nobody has to discuss the new hours. With one clear email or message, you reach everybody without taking an hour of their time."},
+      {t:"Deciding, with three people who disagree, how to split a smaller budget", b:0, why:"Three people disagree, so it’s easier to talk about it together."},
+      {t:"Collecting comments from five reviewers on a draft policy", b:1, why:"In a shared document, everybody can write comments when they have time, and the comments are next to the text."},
+      {t:"Letting a colleague know you’ll be ten minutes late", b:1, why:"A short message is enough."},
+      {t:"Giving a team member difficult feedback about missed shifts", b:0, why:"This is a difficult conversation. In person or on a call, you can be kind, and the other person can ask questions."},
+      {t:"Welcoming three new members to the team", b:0, why:"People get to know each other best when they meet."}
     ]},
     {id:"t1u11-l3-x5", after:4, type:"order", q:"Put Amara’s steps for a useful one-hour planning meeting in order.", items:[
-      {t:"Decide the meeting is needed: there’s a decision to discuss", why:"First check a meeting is the right tool; information-only updates don’t need one."},
-      {t:"Send an invitation with the agenda and what to read beforehand", why:"The agenda lets people prepare and decide whether they need to attend."},
-      {t:"Start on time and confirm the purpose", why:"Repeating the purpose keeps the discussion focused."},
-      {t:"Work through the agenda and agree on decisions", why:"The middle of the meeting is for the discussion and decisions the agenda planned."},
-      {t:"Agree on actions: who does what by when", why:"Decisions without a person and a date tend not to happen."},
-      {t:"Share short notes with decisions and actions afterward", why:"Notes inform people who couldn’t attend and are a record to check later."}
+      {t:"Decide the meeting is needed: there’s a decision to discuss", why:"First, check if you really need a meeting. If you only want to share information, send a message."},
+      {t:"Send an invitation with the agenda and what to read beforehand", why:"With the agenda, people can prepare, and they can decide if they need to come."},
+      {t:"Start on time and confirm the purpose", why:"If everybody knows the purpose, it’s easier to stay on the topic."},
+      {t:"Work through the agenda and agree on decisions", why:"This is the main part: the group discusses each point and decides."},
+      {t:"Agree on actions: who does what by when", why:"If nobody is responsible and there’s no date, usually nothing happens."},
+      {t:"Share short notes with decisions and actions afterward", why:"The notes help people who couldn’t come, and everybody can look things up later."}
     ]},
     {id:"t1u11-l3-x6", after:6, type:"mcq", q:"Kenji is about to share his screen in a call with a client, from his laptop. Which is the best preparation?", options:[
       {t:"Share only the window he needs, close private tabs and use Do Not Disturb", ok:true, why:"Sharing one window limits what’s visible, and Do Not Disturb stops private notifications appearing in front of the client."},
@@ -1119,10 +1119,10 @@ ICA.addUnit({
       {t:"Asking only one person to reply", why:"That avoids the problem by leaving people out, not by giving them a better way to work together."}
     ]},
     {id:"t1u11-l4-x1", after:2, type:"match", q:"Match each person with the role they should get on a Google Doc of a grant application.", pairs:[
-      ["Fatima, who is co-writing the application with you","Editor","She needs to change the text directly, so Editor is the lowest role that works."],
-      ["A board member who should give feedback but not change wording","Commenter","Commenter lets her add comments and suggestions that you accept or reject."],
-      ["A volunteer who wants to follow the draft as it develops, without commenting","Viewer","Reading the live document doesn’t need any more access than Viewer."],
-      ["Someone from another charity who asked “can I see an example?”","No access: send a PDF of the final version","They don’t need access to your working document. A PDF of the final version shares only what you choose."]
+      ["Fatima, who is co-writing the application with you","Editor","Fatima has to change the text herself, and only an Editor can do that."],
+      ["A board member who should give feedback but not change wording","Commenter","As a Commenter, the board member can suggest changes, and you decide if you accept them."],
+      ["A volunteer who wants to follow the draft as it develops, without commenting","Viewer","The volunteer only wants to read, so Viewer is enough."],
+      ["Someone from another charity who asked “can I see an example?”","No access: send a PDF of the final version","This person doesn’t work on your document. With a PDF, you share only what you want to share."]
     ]},
     {id:"t1u11-l4-x6", after:4, type:"spot", q:"Amara is sharing a spreadsheet of volunteers’ names, phone numbers and addresses with two coordinators who update the list. Tap the settings that are wrong for this file.", ask:"wrong for this file", parts:[
       "Share with: ",{t:"Kenji (Editor), Lucía (Editor)", flag:false, why:"Both coordinators keep the list up to date, so Editor fits, and they’re named people."},
@@ -1132,12 +1132,12 @@ ICA.addUnit({
       "\nFile name: ",{t:"2026-11_volunteer-contacts.xlsx", flag:false, why:"A clear, dated name."}
     ]},
     {id:"t1u11-l4-x3", after:6, type:"sort", q:"Sort these names for files in a shared folder.", buckets:["Clear to everyone","Causes confusion"], items:[
-      {t:"`2026-11-04_committee-minutes.docx`", b:0, why:"Date first, year first, then what it is. Anyone can tell what it is, and it sorts by date."},
-      {t:"`minutes FINAL (2).docx`", b:1, why:"“FINAL” and “(2)” are statuses that quickly become untrue, and there’s no date or group name."},
-      {t:"`plan_Kenji-edits.docx`", b:1, why:"A personal copy of the shared plan: it creates the version mess shared editing avoids. Use suggestions instead."},
-      {t:"`2026-12_volunteer-schedule.xlsx`", b:0, why:"Says what it is and which month, without a status word."},
-      {t:"`Document (3).docx`", b:1, why:"The default name tells nobody anything."},
-      {t:"`2026_grant-application_city-arts-fund.docx`", b:0, why:"Year, topic and funder: clear without opening it."}
+      {t:"`2026-11-04_committee-minutes.docx`", b:0, why:"The name starts with the date and says what the file is. The files also sort by date, because the year comes first."},
+      {t:"`minutes FINAL (2).docx`", b:1, why:"“FINAL” is often not true for long, and nobody knows what “(2)” means. The date and the name of the group are missing."},
+      {t:"`plan_Kenji-edits.docx`", b:1, why:"Now there are two versions of the plan. In a shared document, Kenji can suggest his changes, so nobody needs a copy."},
+      {t:"`2026-12_volunteer-schedule.xlsx`", b:0, why:"The name says what the file is and for which month."},
+      {t:"`Document (3).docx`", b:1, why:"The app chose this name, and it doesn’t tell you what’s in the file."},
+      {t:"`2026_grant-application_city-arts-fund.docx`", b:0, why:"The name has the year, the topic and the organization that gives the money. You know what’s in it without opening it."}
     ]},
       {id:"t1u11-l4-x8", after:7, type:"explain", q:"Explain why, for a plan that is still being worked on, sharing one cloud copy is better than emailing it as an attachment.", size:"2–3 sentences", hint:"Think of Mei, who emailed a draft to three people and ended up with four versions.", model:"An attachment gives every person their own copy. Their changes happen in separate copies that drift apart, and someone has to combine them by hand, hoping nothing is lost; names like `plan_v3_Kenji-edits_FINAL2.docx` are the sign. With a share link, everyone opens the same single copy in the cloud, sees each other’s changes within seconds, and the app keeps a history of every version. Attachments still suit finished things, such as a final PDF.", points:["Says attachments create separate copies that drift apart", "Says someone must combine the copies by hand", "Says a shared link means everyone works on one copy", "Mentions seeing changes quickly or version history"]}
    ],
@@ -1252,11 +1252,11 @@ ICA.addUnit({
       {t:"Email a copy and ask for a marked-up version back", why:"That works, but brings back the separate-copies problem. Commenter access keeps everything in one place."}
     ]},
     {id:"t1u11-l4-x5", after:4, type:"order", q:"Someone accidentally deleted half of a shared schedule. Put the safe recovery steps in order.", items:[
-      {t:"Tell collaborators to pause editing for a moment", why:"Stops new changes piling up while you recover the old content."},
-      {t:"Open the file’s version history", why:"Every saved version, with who changed what, is listed there."},
-      {t:"Find the last version before the deletion and preview it", why:"Previewing lets you check it’s the right version before changing anything."},
-      {t:"Restore that version (or copy back only the missing part)", why:"Restoring replaces the current version; copying the missing part keeps any good changes made since."},
-      {t:"Check the schedule and let everyone know it’s fixed", why:"Check the result, then tell people they can continue."}
+      {t:"Tell collaborators to pause editing for a moment", why:"If nobody edits, no new changes are added while you fix the schedule."},
+      {t:"Open the file’s version history", why:"The version history shows all the saved versions and who changed what."},
+      {t:"Find the last version before the deletion and preview it", why:"In the preview, you can check if it’s the right version. Nothing changes yet."},
+      {t:"Restore that version (or copy back only the missing part)", why:"If you restore the old version, it replaces the current one. If you copy only the missing part, you keep the good changes that were made later."},
+      {t:"Check the schedule and let everyone know it’s fixed", why:"Check if everything is back. Then tell the others that they can continue."}
     ]},
     {id:"t1u11-l4-x4", after:6, type:"mcq", q:"Sione is leaving the choir committee. The choir’s music list and accounts spreadsheets are owned by his personal Google account. What should happen before he goes?", options:[
       {t:"He transfers ownership to a member who is staying", ok:true, why:"The next committee member accepts the request, so the files and their links survive if Sione later deletes his account. For personal accounts the new owner must accept and must already have the file shared with them."},
@@ -1367,12 +1367,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u11-l5-x1", after:1, type:"sort", q:"Which tool fits each message best?", buckets:["Chat","Email","Call or meeting","Shared document"], items:[
-      {t:"“Is the community hall unlocked yet?” to a teammate who’s already there", b:0, why:"A quick question inside the team that needs a quick answer: chat."},
-      {t:"A formal complaint to the company that delivered the wrong furniture", b:1, why:"External, formal and you need a record: email."},
-      {t:"Talking through a disagreement about how to spend a grant", b:2, why:"Disagreement and discussion go better live, where tone and questions can be handled."},
-      {t:"The volunteer schedule that changes every month", b:3, why:"Something many people use and update: one shared document that is always current."},
-      {t:"Telling the team you’re running five minutes late", b:0, why:"A short update with no reply needed: chat."},
-      {t:"The running list of decisions the team must be able to find next year", b:3, why:"A lasting list that many people keep and look up belongs in a shared document, not in a scrolling chat or scattered emails."}
+      {t:"“Is the community hall unlocked yet?” to a teammate who’s already there", b:0, why:"You have a short question for a teammate, and you need the answer soon, so use chat."},
+      {t:"A formal complaint to the company that delivered the wrong furniture", b:1, why:"You’re writing to another company, and you need a record of your complaint, so use email."},
+      {t:"Talking through a disagreement about how to spend a grant", b:2, why:"When people disagree, it helps to talk. You hear how something is meant, and you can ask questions."},
+      {t:"The volunteer schedule that changes every month", b:3, why:"Many people use the schedule, and it changes often. In a shared document, everybody always sees the newest version."},
+      {t:"Telling the team you’re running five minutes late", b:0, why:"It’s only a short message, and nobody has to answer, so use chat."},
+      {t:"The running list of decisions the team must be able to find next year", b:3, why:"Many people need this list for a long time. In a chat or in emails, it would be hard to find again."}
     ]},
     {id:"t1u11-l5-x9", after:4, type:"mcq", q:"In a 40-person Slack channel, Kenji needs only Mei to send him a file today. Which message is best?", options:[
       {t:"“@Mei could you send me the van insurance file today?”", ok:true, why:"It notifies only Mei, and says what and by when."},
@@ -1494,11 +1494,11 @@ ICA.addUnit({
       {t:"Post it with @everyone so that someone answers faster", why:"It interrupts the whole team for a question meant for Tomás."}
     ]},
     {id:"t1u11-l5-x3", after:5, type:"match", q:"Match each chat feature with what it’s for.", pairs:[
-      ["Thread","Keeping all replies to one message together","Replying in a thread stops separate conversations getting tangled in the channel."],
-      ["@mention of one person","Notifying a specific person who needs to see or act","It notifies that person even if they don’t watch the channel."],
-      ["@channel or @everyone","Alerting every member about something that affects them all, soon","It interrupts everyone, so it’s for shared news that can’t wait."],
-      ["Status set to Do not disturb","Silencing notifications while you focus or rest","Others can still send messages; you see them when you’re ready."],
-      ["Channel","A shared room for one topic or group, with a readable history","New members can read back and catch up."]
+      ["Thread","Keeping all replies to one message together","If everybody answers in the thread, different conversations in the channel don’t get mixed up."],
+      ["@mention of one person","Notifying a specific person who needs to see or act","The person gets a notification even if they don’t follow the channel."],
+      ["@channel or @everyone","Alerting every member about something that affects them all, soon","Everybody gets a notification, so use it only for news that’s urgent and important for the whole group."],
+      ["Status set to Do not disturb","Silencing notifications while you focus or rest","Others can still write to you. You see the messages when you’re ready."],
+      ["Channel","A shared room for one topic or group, with a readable history","People who join later can read what was written before."]
     ]},
     {id:"t1u11-l5-x7", after:5, type:"mcq", q:"Hana’s team chat sends notifications to her phone late in the evening with questions that aren’t urgent. What is the most effective change?", options:[
       {t:"Set a notification schedule and agree on an emergency route", ok:true, why:"A notification schedule or Do not disturb outside her working hours stops the alerts. Agreeing how the team can reach her in a real emergency means nobody worries that urgent things will be missed."},
@@ -1507,11 +1507,11 @@ ICA.addUnit({
       {t:"Ask everyone to stop using chat", why:"Chat is useful for quick questions; the issue is notifications and expectations, not the tool."}
     ]},
     {id:"t1u11-l5-x6", after:6, type:"order", q:"Put the steps for agreeing team communication norms in a sensible order.", items:[
-      {t:"Notice the problems: missed messages, late replies, too many notifications", why:"Start from real problems, so the agreement solves something."},
-      {t:"Ask the team what works and what doesn’t for them", why:"People work different hours and in different situations; norms made together get followed."},
-      {t:"Write a short agreement: which tool for what, reply times, quiet hours, the urgent route", why:"Writing it down turns unspoken expectations into shared ones."},
-      {t:"Keep it in the shared drive and pin a link in the main channel", why:"New members can find it, and nobody has to remember it."},
-      {t:"Review it after a month or two and adjust", why:"Norms that don’t fit real work get ignored; look at them again."}
+      {t:"Notice the problems: missed messages, late replies, too many notifications", why:"If you start with a real problem, the agreement will really help."},
+      {t:"Ask the team what works and what doesn’t for them", why:"People work at different times and in different ways. They’ll follow the rules if they helped to make them."},
+      {t:"Write a short agreement: which tool for what, reply times, quiet hours, the urgent route", why:"If it’s written down, everybody expects the same things."},
+      {t:"Keep it in the shared drive and pin a link in the main channel", why:"New members can find the agreement, and nobody has to remember all of it."},
+      {t:"Review it after a month or two and adjust", why:"If a rule doesn’t fit your work, people ignore it. So check after a while if you need to change something."}
     ]}
    ],
    apply:{intro:"Use the tools you really use. If you don’t use a team chat tool, the phone tasks still apply.", tasks:[

@@ -81,12 +81,12 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l1-x9", after:1, type:"sort", q:"Lucía’s photo file is called `beach-day.jpg`. Is each item part of the file’s **name**, its **data** or its **metadata**?", buckets:["Name","Data","Metadata"], items:[
-      {t:"beach-day", b:0, why:"These are the words chosen by a person or an app. You can change them by renaming."},
+      {t:"beach-day", b:0, why:"A person or an app chose the words “beach-day”. You can change them by renaming the file."},
       {t:".jpg", b:0, why:"The extension is the last part of the name, after the final dot."},
-      {t:"The colors of the sand and the sea", b:1, why:"That is the content itself: the picture stored as bytes."},
-      {t:"Taken July 12, 2025", b:2, why:"The date is stored alongside the picture. You can see it in the details without opening the image."},
-      {t:"3.1 MB", b:2, why:"Size is information about the file, kept by the system."},
-      {t:"A map pin at the beach", b:2, why:"The location is metadata, recorded by the camera when the photo was taken."}
+      {t:"The colors of the sand and the sea", b:1, why:"The colors belong to the picture itself, which is stored as bytes."},
+      {t:"Taken July 12, 2025", b:2, why:"The date is stored with the picture. You can see it in the details without opening the image."},
+      {t:"3.1 MB", b:2, why:"The size is information about the file, and the system keeps track of it."},
+      {t:"A map pin at the beach", b:2, why:"The camera saved the location when the photo was taken, so it’s information about the photo."}
     ]},
     {id:"t1u2-l1-x5", after:2, type:"mcq", q:"Which of these are metadata about a photo file (not the picture itself)? Choose all that apply.", options:[
       {t:"The date and time it was taken", ok:true, why:"It is stored alongside the picture data. You can see it in the file’s info without opening the image."},
@@ -182,18 +182,18 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l1-x1", after:0, type:"match", q:"Match each extension to what the file is.", pairs:[
-      [".xlsx","A spreadsheet that can keep formulas","The x-formats are Microsoft’s current Office formats; .xlsx is the spreadsheet one, and it stores formulas as well as numbers."],
-      [".csv","A table stored as plain text","CSV means comma-separated values: rows of text with commas between columns. No formulas or colors are saved."],
-      [".pdf","A fixed-layout document that looks the same everywhere","PDF keeps fonts and layout fixed, which is why it’s used for finished documents."],
-      [".heic","A space-saving photo format, the iPhone default","HEIC (HEIF) stores photos in about half the space of JPEG. Some older software can’t open it."],
-      [".png","An image that keeps every pixel exactly","PNG is lossless: good for screenshots and logos where sharp edges matter."]]},
+      [".xlsx","A spreadsheet that can keep formulas","File types that end in x are Microsoft’s current Office formats. The .xlsx format is for spreadsheets, and it stores formulas as well as numbers."],
+      [".csv","A table stored as plain text","CSV means comma-separated values. Each line is a row of text with commas between the columns, so the file can’t save formulas or colors."],
+      [".pdf","A fixed-layout document that looks the same everywhere","A PDF keeps the fonts and the layout as they are, so people use it for finished documents."],
+      [".heic","A space-saving photo format, the iPhone default","A HEIC photo needs only about half the space of a JPEG. Some older software can’t open it."],
+      [".png","An image that keeps every pixel exactly","A PNG doesn’t lose any detail, so it’s good for screenshots and for logos with sharp edges."]]},
     {id:"t1u2-l1-x4", after:2, type:"sort", q:"Send as a PDF, or as an editable file?", buckets:["PDF","Editable file"], items:[
-      {t:"Oluwaseun’s finished résumé for a job application", b:0, why:"It is finished and must look identical on the employer’s screen. PDF keeps the layout fixed."},
-      {t:"A draft report Mei wants her colleague to correct", b:1, why:"The colleague needs to change text and add comments. A PDF makes that awkward."},
-      {t:"A household budget with formulas the family will keep updating", b:1, why:"A PDF freezes formulas into plain numbers. A spreadsheet file keeps them working."},
-      {t:"A flyer going to a print shop", b:0, why:"Print shops want PDF so fonts and layout print exactly as designed."},
-      {t:"A signed invoice for a customer", b:0, why:"It is a finished record that shouldn’t change. PDF is the usual choice."},
-      {t:"A slide deck that three volunteers will each add slides to", b:1, why:"Several people need to edit, so send the editable .pptx or share an online version."}]},
+      {t:"Oluwaseun’s finished résumé for a job application", b:0, why:"The résumé is finished, and it should look the same on the employer’s screen. A PDF keeps the layout fixed."},
+      {t:"A draft report Mei wants her colleague to correct", b:1, why:"Her colleague needs to change the text and add comments, and that’s hard to do in a PDF."},
+      {t:"A household budget with formulas the family will keep updating", b:1, why:"In a PDF, the formulas turn into plain numbers. In a spreadsheet file, they keep working."},
+      {t:"A flyer going to a print shop", b:0, why:"Print shops ask for a PDF, so the fonts and the layout print exactly as you designed them."},
+      {t:"A signed invoice for a customer", b:0, why:"A signed invoice is a finished record that shouldn’t change, so people usually send it as a PDF."},
+      {t:"A slide deck that three volunteers will each add slides to", b:1, why:"All three volunteers need to edit the slides, so send the .pptx file or share an online version."}]},
     {id:"t1u2-l1-x7", after:3, type:"mcq", q:"Priya saves her club’s membership spreadsheet, full of formulas, as `members.csv` and closes it. What happens to the formulas?", options:[
       {t:"They are lost; CSV stores only the values as plain text", ok:true, why:"Right. CSV has no place for formulas, colors or extra sheets. Keep a .xlsx or .ods master copy and export CSV only when someone needs the raw data."},
       {t:"They are kept, because CSV is a spreadsheet format", why:"CSV opens in spreadsheet apps but is plain text. Most apps warn you that some features will be lost."},
@@ -382,23 +382,23 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l2-x1", after:3, type:"order", q:"Put the parts of this Windows path in order, from the top of the tree down to the file.", items:[
-      {t:"C:\\", why:"The drive letter is the root on Windows: every path on that drive starts here."},
-      {t:"Users", why:"The folder that holds every person’s home folder."},
-      {t:"Priya", why:"Priya’s home folder, named after her user account."},
-      {t:"Documents", why:"A standard folder inside her home folder."},
-      {t:"Garden club", why:"A subfolder she made inside Documents."},
-      {t:"minutes.docx", why:"The file itself comes last: it’s the leaf at the end of the route."}]},
+      {t:"C:\\", why:"C: is the drive letter. On Windows, every path on that drive starts there."},
+      {t:"Users", why:"The Users folder holds every person’s home folder."},
+      {t:"Priya", why:"This is Priya’s home folder. It’s named after her user account."},
+      {t:"Documents", why:"Documents is a standard folder inside her home folder."},
+      {t:"Garden club", why:"Garden club is a subfolder that she made inside Documents."},
+      {t:"minutes.docx", why:"The file comes last, because the path ends there."}]},
     {id:"t1u2-l2-x4", after:3, type:"mcq", q:"Which of these is a correctly written Mac path?", options:[
       {t:"`/Users/sione/Pictures/2026/fale.jpg`", ok:true, why:"It starts at the root `/`, uses forward slashes, and runs from Users to the home folder to the file."},
       {t:"`C:\\Users\\sione\\Pictures\\fale.jpg`", why:"That’s a Windows path, with a drive letter and backslashes."},
       {t:"Users > sione > Pictures > fale.jpg", why:"That’s a breadcrumb, the way some apps display a location, not a path a program can use."},
       {t:"`sione/Pictures:fale.jpg`", why:"It doesn’t start at the root and mixes in a colon, which isn’t a folder separator."}]},
     {id:"t1u2-l2-x6", after:2, type:"match", q:"Match each place to what it’s best used for.", pairs:[
-      ["Downloads","A landing spot to sort out regularly","Browsers save here by default; move things on to where they belong."],
-      ["Documents","Organized subfolders for lasting work","It is the standard place for your own files."],
-      ["Desktop","Today’s work only","It is visible all the time, so it quickly becomes cluttered."],
-      ["Home folder","The folder that holds all your personal folders","It is named after your user account, and Documents, Desktop and Downloads are inside it."],
-      ["Photos library (iPhone)","Camera photos, kept inside the Photos app","Photos are kept in the app’s library, not in the Files app, until you save a copy to Files."]]},
+      ["Downloads","A landing spot to sort out regularly","Your browser saves downloaded files here. Move them to the right folder afterward."],
+      ["Documents","Organized subfolders for lasting work","Documents is the usual place for your own files."],
+      ["Desktop","Today’s work only","You see the desktop all the time, and it quickly gets full."],
+      ["Home folder","The folder that holds all your personal folders","Your home folder has the name of your user account. Documents, Desktop and Downloads are inside it."],
+      ["Photos library (iPhone)","Camera photos, kept inside the Photos app","Your photos are in the library of the Photos app. They’re only in the Files app if you save a copy there."]]},
     {id:"t1u2-l2-x8", after:4, type:"explain", q:"A colleague says “the file’s in Documents”, but you can’t find it. Explain why that isn’t enough, and how a path fixes the problem.", size:"2–3 sentences", hint:"How many folders called Documents might you have?", model:"“Documents” is vague, because there may be several folders with that name: one on the computer, one in OneDrive, one on a USB stick. A path is the file’s full address. It lists every folder from the top down to the file itself, in order, with a separator between each. The top is a drive letter such as `C:` on Windows, or `/` on a Mac or Chromebook. A path is like a postal address from country to apartment number. It points to exactly one place, so a person or a program can find it.", points:["Says several folders can share the same name","Says a path lists every folder from the top down to the file","Says a path points to exactly one place (or compares it to a postal address)"]}
    ],
    apply:{
@@ -497,12 +497,12 @@ ICA.addUnit({
       {t:"Only a shortcut was put on the stick", why:"Dragging copies the actual file. A shortcut is only made if you ask for one (for example, holding Alt on Windows)."},
       {t:"The stick now syncs with the laptop automatically", why:"Copying is a one-time action. If Yến edits the laptop copy, the stick copy won’t change."}]},
     {id:"t1u2-l2-x3", after:1, type:"sort", q:"Does each action move the file (one copy, new place) or copy it (original stays)?", buckets:["Moves","Copies"], items:[
-      {t:"Dragging a file into another folder on the same drive", b:0, why:"Same drive, so the default is move."},
-      {t:"Dragging a file onto an external drive", b:1, why:"Different drive, so the default is copy."},
-      {t:"Ctrl + X, then Ctrl + V on Windows", b:0, why:"X is cut: the file leaves its old place when you paste."},
-      {t:"Ctrl + C, then Ctrl + V", b:1, why:"C is copy: the original stays."},
-      {t:"Holding Option while dragging in Finder on a Mac", b:1, why:"Option forces a copy, even within the same drive. A green plus sign appears."},
-      {t:"Cmd + C, then Option + Cmd + V on a Mac", b:0, why:"Adding Option at paste time turns the copy into a move."}]},
+      {t:"Dragging a file into another folder on the same drive", b:0, why:"Both folders are on the same drive, so the computer moves the file."},
+      {t:"Dragging a file onto an external drive", b:1, why:"An external drive is a different drive, so the computer copies the file."},
+      {t:"Ctrl + X, then Ctrl + V on Windows", b:0, why:"Ctrl + X means “cut”, so the file leaves its old place when you paste it."},
+      {t:"Ctrl + C, then Ctrl + V", b:1, why:"Ctrl + C means “copy”, so the original stays where it is."},
+      {t:"Holding Option while dragging in Finder on a Mac", b:1, why:"When you hold Option, the Mac always makes a copy, even on the same drive. You see a green plus sign."},
+      {t:"Cmd + C, then Option + Cmd + V on a Mac", b:0, why:"If you also hold Option when you paste, the Mac moves the file and doesn’t leave a copy."}]},
     {id:"t1u2-l2-x5", after:2, type:"mcq", q:"Dmitri has a shortcut on his desktop to `Budget 2026.xlsx`, which is in Documents. He deletes the shortcut. What happens to the spreadsheet?", options:[
       {t:"Nothing; deleting a shortcut only removes the pointer", ok:true, why:"A shortcut is a signpost, not the file. The spreadsheet is still in Documents."},
       {t:"The spreadsheet goes to the Recycle Bin too", why:"Only the shortcut file goes to the bin. The real file is separate."},
@@ -616,9 +616,9 @@ ICA.addUnit({
       {t:"plan_v2.docx", why:"That’s numeric order, which Windows File Explorer and macOS Finder use. But this site compares one character at a time, so v10, v11 and v12 come first."},
       {t:"plan_v12.docx", why:"After “plan_v1” the next character decides. “0” comes before “1” and “2”, so v10 is first."},
       {t:"plan_v11.docx", why:"v10 comes before v11, because “0” sorts before “1”."}]},
-    {id:"t1u2-l3-x3", after:2, type:"number", q:"A lab will save up to 250 numbered samples, named like `sample_001`. What is the smallest number of digits that keeps every number the same length?", answer:3, tol:0, unit:"digits", why:"The largest number, 250, has three digits, so every number needs three: 001 to 250. Then character-by-character sorting matches numeric order.", wrongs:[
-      {v:2, tol:0, why:"Two digits only reach 99. Sample 100 would have three digits and sort between 10 and 11."},
-      {v:4, tol:0, why:"Four digits (0001) work, but they aren’t the smallest that does. Three are enough for up to 999."},
+    {id:"t1u2-l3-x3", after:2, type:"number", q:"A lab will save up to 250 numbered samples, named like `sample_001`. What is the smallest number of digits that keeps every number the same length?", answer:3, tol:0, unit:"digits", why:"The largest number is 250. It has three digits, so every number needs three, from 001 to 250. Then the computer sorts the files in the right order.", wrongs:[
+      {v:2, tol:0, why:"With two digits, you can only count to 99. Sample 100 would have three digits, so it would be sorted between 10 and 11."},
+      {v:4, tol:0, why:"Four digits (0001) would also work, but the question asks for the smallest number. Three digits are enough for up to 999."},
       {v:250, tol:0, why:"250 is the number of samples, not the number of digits. Count the digits in 250."}], hint2:"Count the digits in the biggest number you’ll need."},
     {id:"t1u2-l3-x1", after:3, type:"spot", q:"This is a shared folder on a community project. Tap the parts of the file names that break good naming practice.", ask:"breaks good naming practice", mono:true, parts:[
       {t:"2026-03-04", flag:false, why:"This is an ISO 8601 date. It is unambiguous and sorts in time order."},"_survey-results_",
@@ -746,22 +746,22 @@ ICA.addUnit({
       {t:"A backup that can never be lost", why:"Providers protect against hardware failure. But you can still lose files by deleting them, through sync mistakes, or by losing access to your account."}]},
     {id:"t1u2-l4-x8", after:2, type:"explain", q:"Wei deletes a large video from his synced cloud folder on his phone to free up space. The next day it has vanished from his laptop too. Explain why, and what he could have done instead.", hint:"What is sync’s whole job? Does it know the difference between an edit and a deletion?", model:"A sync app keeps a local folder on each device identical to the copy in the cloud. When Wei deleted the video on his phone, the app treated that as a change like any other. It removed the cloud copy, and his laptop then removed its copy too. Deletions travel everywhere, just as edits do. To save space on his phone only, he could have used the app’s space-saving option instead of deleting, for example Google Photos’ “Free up space on this device” or making the file online-only.", points:["Says sync keeps every device’s copy identical to the cloud copy","Says deletions sync just like edits","Suggests a space-saving option (Free up space, online-only) instead of deleting"]},
     {id:"t1u2-l4-x2", after:2, type:"sort", q:"Could Mei open each file on her laptop with no internet connection?", buckets:["Yes, works offline","No, needs internet"], items:[
-      {t:"A OneDrive file that is online-only (it shows a blue cloud icon)", b:1, why:"Online-only means only a placeholder is on the laptop. The real file is in the cloud."},
-      {t:"A OneDrive file she set to stay on the device (“Always keep on this device”)", b:0, why:"A full copy is kept on the laptop, shown with a solid green circle and white check mark."},
-      {t:"Her Google Drive files, with a full copy kept on the computer (“Mirror files”)", b:0, why:"Mirroring keeps a full copy on the computer."},
-      {t:"A Google Drive file she has never opened, kept online only (“Stream files”)", b:1, why:"Streamed files are in the cloud until opened or made available offline."},
-      {t:"An iCloud Drive file whose local copy she removed (“Remove Download”)", b:1, why:"Remove Download keeps it in iCloud only, freeing space on the Mac."},
-      {t:"A file saved in her Documents folder that isn’t synced anywhere", b:0, why:"It’s only on the laptop, so it works offline (but has no cloud copy at all)."}]},
+      {t:"A OneDrive file that is online-only (it shows a blue cloud icon)", b:1, why:"Only a placeholder is on the laptop. The real file is in the cloud."},
+      {t:"A OneDrive file she set to stay on the device (“Always keep on this device”)", b:0, why:"The laptop has a full copy. It’s marked with a solid green circle and a white check mark."},
+      {t:"Her Google Drive files, with a full copy kept on the computer (“Mirror files”)", b:0, why:"When files are mirrored, the computer has a full copy of them."},
+      {t:"A Google Drive file she has never opened, kept online only (“Stream files”)", b:1, why:"Streamed files stay in the cloud until you open them or make them available offline."},
+      {t:"An iCloud Drive file whose local copy she removed (“Remove Download”)", b:1, why:"When she chooses Remove Download, the file stays in iCloud but leaves the Mac to free up space."},
+      {t:"A file saved in her Documents folder that isn’t synced anywhere", b:0, why:"This file is only on the laptop, so it works offline. But there’s no copy of it in the cloud."}]},
     {id:"t1u2-l4-x3", after:2, type:"mcq", q:"Tomás’s laptop is nearly full. He deletes a big OneDrive folder that shows blue cloud icons, thinking it will just free space. What happens?", options:[
       {t:"The folder is deleted from OneDrive and every synced device, not just the laptop", ok:true, why:"Deleting a synced item deletes it everywhere. He should restore it from the OneDrive recycle bin quickly, and use “Free up space” next time."},
       {t:"Nothing useful: online-only files take no space, so deleting them only removes placeholders", why:"Deleting a placeholder isn’t a local-only action. Microsoft states it deletes the file from OneDrive on all devices and online."},
       {t:"The files move to the cloud permanently and disappear from the laptop only", why:"That’s what “Free up space” does. Delete is different."},
       {t:"OneDrive refuses to delete online-only files", why:"It allows it; the deletion syncs like any other."}]},
     {id:"t1u2-l4-x6", after:3, type:"number", q:"Oluwaseun has a free Google Account with 15 GB of storage. Gmail uses 3.2 GB and Google Photos uses 9.5 GB. How much is left for Google Drive files?", answer:2.3, tol:0.05, unit:"GB", why:"The 15 GB is shared across Gmail, Drive and Photos: 15 − 3.2 − 9.5 = 2.3 GB.", wrongs:[
-      {v:11.8, tol:0.05, why:"That subtracts only Gmail. Photos uses the same 15 GB too."},
-      {v:5.5, tol:0.05, why:"That subtracts only Photos. Gmail also counts against the same shared space."},
-      {v:15, tol:0.05, why:"Drive doesn’t get its own 15 GB; the allowance is shared across three services."},
-      {v:12.7, tol:0.05, why:"That’s how much is used (3.2 + 9.5). Subtract it from 15 to find what’s left."}]},
+      {v:11.8, tol:0.05, why:"You subtracted only Gmail. Google Photos uses the same 15 GB, too."},
+      {v:5.5, tol:0.05, why:"You subtracted only Google Photos. Gmail uses the same shared space."},
+      {v:15, tol:0.05, why:"Drive doesn’t have its own 15 GB. Gmail, Photos and Drive share the same space."},
+      {v:12.7, tol:0.05, why:"12.7 GB is the space that’s already used (3.2 + 9.5). Subtract it from 15 to find what’s left."}]},
     {id:"t1u2-l4-x7", after:4, type:"mcq", q:"Hana edits `shopping-list.docx` on her laptop on a train with no signal, while her roommate edits the same file at home. When the laptop reconnects, Hana sees two files, one with her laptop’s name added. What happened and what should she do?", options:[
       {t:"A sync conflict; she should merge the two, then delete the extra", ok:true, why:"The app kept both versions rather than silently throwing one away. Comparing and merging by hand is the fix; editing online together avoids it."},
       {t:"A virus copied the file; she should delete both", why:"Duplicates with a device name added are the normal sign of a sync conflict, not malware. Deleting both would lose both people’s work."},
@@ -850,16 +850,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l10-x1", after:0, type:"sort", q:"For each file, should the owner invite named people, or is an “anyone with the link” link fine?", buckets:["Invite named people","An anyone-link is fine"], items:[
-      {t:"A scan of Amara’s passport for a travel agent", b:0, why:"It is an ID document. If the link is forwarded, anyone could open it. Invite the one person who needs it."},
-      {t:"A flyer for the neighborhood clean-up day", b:1, why:"It is meant to be seen widely. Nothing private is inside, so a view-only anyone-link is fine."},
-      {t:"A family’s medical insurance papers for a sister", b:0, why:"It is private and sensitive. Invite the sister’s account, so only she can open it."},
-      {t:"A public reading list for a book club", b:1, why:"It holds nothing private, and the more people find it, the better."},
-      {t:"A spreadsheet of club members’ phone numbers", b:0, why:"It holds other people’s personal details. Invite only the organizers who need it."}]},
+      {t:"A scan of Amara’s passport for a travel agent", b:0, why:"A passport scan is an ID document. If somebody forwards the link, anyone could open it, so invite only the one person who needs it."},
+      {t:"A flyer for the neighborhood clean-up day", b:1, why:"The flyer is for everybody, and there’s nothing private in it. A view-only link is fine."},
+      {t:"A family’s medical insurance papers for a sister", b:0, why:"Insurance papers are private. Invite the sister’s account, so that only she can open them."},
+      {t:"A public reading list for a book club", b:1, why:"There’s nothing private in a reading list, and it’s good if many people find it."},
+      {t:"A spreadsheet of club members’ phone numbers", b:0, why:"The spreadsheet has other people’s personal details in it. Invite only the organizers who need it."}]},
     {id:"t1u2-l4-x4", after:1, type:"match", q:"Match each sharing need to the right permission.", pairs:[
-      ["The final school newsletter for every family","Viewer","They need to read it, not change it."],
-      ["Feedback on a draft from five committee members","Commenter","They can suggest and comment while you keep control of the text."],
-      ["A co-author writing half the report","Editor","They need to change the document itself."],
-      ["A passport scan for one travel agent","Invite that one person only, never an “anyone” link","Sensitive documents go only to named people, with the lowest permission they need."]]},
+      ["The final school newsletter for every family","Viewer","The families only need to read the newsletter. They don’t have to change it."],
+      ["Feedback on a draft from five committee members","Commenter","As commenters, the committee members can make suggestions, but only you can change the text."],
+      ["A co-author writing half the report","Editor","A co-author has to write in the document, so they need to be an editor."],
+      ["A passport scan for one travel agent","Invite that one person only, never an “anyone” link","Invite people by name when a document is private, and give them only the permission that they need."]]},
     {id:"t1u2-l4-x5", after:2, type:"mcq", q:"Ana shares her family’s medical-insurance folder with “Anyone with the link can view” and sends the link to her sister. What is the main risk?", options:[
       {t:"Anyone who gets the link can open the files", ok:true, why:"Through forwarding or a screenshot of the chat, anyone can get the link and open the files without signing in. An anyone-link is like a house key. Inviting her sister by email would limit access to her sister’s account."},
       {t:"Her sister can delete the files", why:"With view permission, nobody using the link can delete or edit. The risk is who can read them."},
@@ -956,16 +956,16 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l5-x1", after:3, type:"sort", q:"Is each one a backup on its own?", buckets:["A backup","Not a backup on its own"], items:[
-      {t:"Time Machine copying a Mac to an external drive", b:0, why:"It is a separate copy, on separate storage, with older versions kept."},
-      {t:"A Documents folder synced to cloud storage, with no other copies", b:1, why:"Sync mirrors deletions and damage. Version history and bins help for a while, but it’s one linked set of copies in one account."},
-      {t:"A second copy of a file in another folder on the same laptop", b:1, why:"It is on the same drive and device, so one theft or failure takes both."},
-      {t:"An iPhone’s iCloud Backup", b:0, why:"It is a separate copy of the phone’s data, stored off the device, that you can restore to a new phone."},
-      {t:"The Recycle Bin", b:1, why:"It’s on the same device and gets emptied. It undoes recent deletions; it doesn’t protect against losing the device."},
-      {t:"File History saving to an external drive", b:0, why:"It is a separate copy on separate storage, with versions you can restore."}]},
-    {id:"t1u2-l5-x4", after:1, type:"number", q:"Fatima deleted a file from Google Drive 26 days ago. Google empties the Drive Trash automatically after 30 days. How many days does she have left to restore it?", answer:4, tol:0, unit:"days", why:"30 − 26 = 4 days. After that it’s gone from Drive for good, so she should restore it today.", wrongs:[
-      {v:26, tol:0, why:"26 is how long ago she deleted it. Subtract it from the 30-day limit."},
+      {t:"Time Machine copying a Mac to an external drive", b:0, why:"Time Machine makes a separate copy on a different drive, and it keeps older versions, too."},
+      {t:"A Documents folder synced to cloud storage, with no other copies", b:1, why:"If you delete or damage a synced file, the same thing happens in the cloud. Version history and the bin help for a while, but everything is still in one account."},
+      {t:"A second copy of a file in another folder on the same laptop", b:1, why:"Both copies are on the same laptop. If it’s stolen or it breaks, both are gone."},
+      {t:"An iPhone’s iCloud Backup", b:0, why:"iCloud Backup keeps a separate copy of the phone’s data outside the phone. You can restore it to a new phone."},
+      {t:"The Recycle Bin", b:1, why:"The Recycle Bin is on the same device, and it gets emptied. It can bring back a file that you just deleted, but it doesn’t help if you lose the device."},
+      {t:"File History saving to an external drive", b:0, why:"File History makes a separate copy on a different drive, and you can restore older versions."}]},
+    {id:"t1u2-l5-x4", after:1, type:"number", q:"Fatima deleted a file from Google Drive 26 days ago. Google empties the Drive Trash automatically after 30 days. How many days does she have left to restore it?", answer:4, tol:0, unit:"days", why:"30 − 26 = 4 days. After that, she can’t get the file back from Drive, so she should restore it today.", wrongs:[
+      {v:26, tol:0, why:"She deleted the file 26 days ago. Subtract that from the 30 days to see how many are left."},
       {v:30, tol:0, why:"The 30 days started when she deleted it, not today."},
-      {v:56, tol:0, why:"That adds the numbers. The time left is the limit minus the time already passed."}]},
+      {v:56, tol:0, why:"You added the numbers. To find the time that’s left, subtract the days that have already passed."}]},
     {id:"t1u2-l5-x3", after:3, type:"mcq", q:"Dmitri keeps his photo collection on his laptop and backs it up weekly to an external drive kept on the same desk. Which part of 3-2-1 is he missing?", options:[
       {t:"An off-site copy, plus a third copy overall", ok:true, why:"He has two copies, both in one place. A fire or burglary could take both. Adding a cloud backup (or a drive kept elsewhere) fixes both gaps at once."},
       {t:"A copy on a separate device from the laptop", why:"He already has one: the external drive is a separate device. What’s missing is a third copy, kept somewhere else."},
@@ -1056,17 +1056,17 @@ ICA.addUnit({
    ],
    try:[
     {id:"t1u2-l5-x6", after:2, type:"match", q:"Match each built-in tool to what it does.", pairs:[
-      ["Time Machine","Backs up a Mac to an external drive, with hourly, daily and weekly versions","It is Apple’s built-in backup for Macs."],
-      ["File History","Copies a Windows PC’s files to an external or network drive, keeping versions","You find it in Control Panel → System and Security."],
-      ["Windows Backup","Syncs main Windows folders and settings to OneDrive","It gives a convenient off-site copy, but it works by sync."],
-      ["iCloud Backup","Backs up an iPhone when charging, on Wi-Fi and locked","It needs enough iCloud storage."],
-      ["Google backup on Android","Backs up apps, contacts, call history, settings and texts","Photos are handled separately by a photo app."]]},
+      ["Time Machine","Backs up a Mac to an external drive, with hourly, daily and weekly versions","Time Machine is the backup tool that Apple builds into every Mac."],
+      ["File History","Copies a Windows PC’s files to an external or network drive, keeping versions","You can find File History in Control Panel → System and Security."],
+      ["Windows Backup","Syncs main Windows folders and settings to OneDrive","Windows Backup saves your files outside your home, which is good. But it works by sync, so deleted files are deleted there, too."],
+      ["iCloud Backup","Backs up an iPhone when charging, on Wi-Fi and locked","iCloud Backup only works if you have enough iCloud storage."],
+      ["Google backup on Android","Backs up apps, contacts, call history, settings and texts","Your photos aren’t part of this backup. A photo app backs them up separately."]]},
     {id:"t1u2-l5-x2", after:3, type:"order", q:"Put the steps of a restore test in a sensible order.", items:[
-      {t:"Choose one or two files you know well", why:"You need files you can recognize, to judge whether the restore is right."},
-      {t:"Find those files in the backup tool and check how recent the newest backup is", why:"You can only look them up once you’ve chosen them. If the newest backup is weeks old, you’ve already found a problem before restoring anything."},
-      {t:"Restore them to a new, separate folder", why:"Restoring to a separate place avoids overwriting the current files."},
-      {t:"Open each restored file and check it’s the right version", why:"A file that exists but won’t open, or is an old version, means the backup isn’t doing its job."},
-      {t:"Note the date and result, then delete the test folder", why:"A record tells you when to test again; deleting the test copy avoids confusion with the real files."}]},
+      {t:"Choose one or two files you know well", why:"Choose files that you know well, so you can tell if they were restored correctly."},
+      {t:"Find those files in the backup tool and check how recent the newest backup is", why:"First choose the files, and then look for them. If the newest backup is weeks old, you’ve already found a problem."},
+      {t:"Restore them to a new, separate folder", why:"If you use a separate folder, you don’t replace the files that you use now."},
+      {t:"Open each restored file and check it’s the right version", why:"If a file won’t open, or if it’s an old version, the backup isn’t working well."},
+      {t:"Note the date and result, then delete the test folder", why:"Your note tells you when to test again. Delete the test copy, so you don’t mix it up with the real files."}]},
     {id:"t1u2-l5-x7", after:3, type:"mcq", q:"Amara has Time Machine set up. Which of these are good evidence that her backup is working? Choose all that apply.", options:[
       {t:"She restored two files to a separate folder and opened them", ok:true, why:"Opening restored files is the real proof."},
       {t:"Time Machine shows a backup from earlier today", ok:true, why:"A recent date shows backups are running. (Combine it with a restore to be sure.)"},
