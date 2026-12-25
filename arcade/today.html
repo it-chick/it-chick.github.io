@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<meta name="robots" content="noindex">
+<title>Today’s Challenge · Arcade · IT CHICK Academy</title>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
+<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
+<link rel="stylesheet" href="retro.css?v=ha4bb02f79e">
+<link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
+<link rel="stylesheet" href="cards.css?v=h57d2c91e10">
+<script src="../shared/catalog.js?v=h72e5391c5f"></script>
+<script src="../shared/engine.js?v=h49cb02acb1"></script>
+<script src="../shared/icons.js?v=hf4cc389c02"></script>
+<script src="../data/tracks.js?v=h1a91b98377"></script>
+<script src="../shared/arcadefx.js?v=hcbf83c6de6"></script>
+<script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
+<script src="../shared/prizes.js?v=hec0716b7f0"></script>
+<script src="../shared/mosaics.js?v=h7327160323"></script>
+<script src="../shared/gamesystem.js?v=hdd7a44ad26"></script>
+<script src="../shared/critters.js?v=hbe2be4b3ad"></script>
+<script src="lesson-scenes.js?v=h9d44dacf21"></script>
+<script src="../shared/advart.js?v=he7c4737057"></script>
+<script src="../shared/advmusic.js?v=hc4aa22be67"></script>
+<script src="retro.js?v=h19671f8dfb"></script>
+<script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
+<script src="../shared/kanjilab.js"></script>
+<script src="../shared/jpgames.js"></script>
+<script src="scenes/today.js"></script>
+<script src="daily.js"></script>
+<script src="study.js?v=hf12cbae3b7"></script>
+<script src="lessonstart.js?v=h12e9875e43"></script>
+<style>
+html,body{background:var(--bg)}
+/* the start screen on the retro shell (lessonstart.js): one cabinet in the middle, nothing beside it, and every text centered */
+.wrap.rg.lsw{max-width:600px}
+.lsw>#cab{grid-column:1 / -1}
+.lsw .rg-scr{background:#2b1a12}
+@media (min-width:600px){.wrap.rg.lsw{max-width:clamp(350px,calc((100vh - 350px) / 1.28 + 40px),600px)}}   /* a laptop shows START without scrolling */
+.lsw .rg-bar .gt{text-align:center}
+.lsw .rg-topts h3,.lsw .rg-topts .rg-thint{text-align:center}
+.lsw .rg-topts select{text-align:center;text-align-last:center}
+.lsw .rg-tgo:disabled{opacity:.55;cursor:default}
+
+/* what to look at again, and the best five, under the screen */
+.lgres{grid-column:1 / -1;text-align:center;justify-items:center}
+.lgres h2{text-align:center}
+.bb-in,.bb-in input{text-align:center}.bb-foot{justify-content:center}.lsw .rg-tchoice button{padding:0 6px}
+.lgres .lgm{display:grid;gap:8px;width:100%}
+.lgres .lgm>div{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:8px 10px;background:var(--rg-scr2);border:1.5px solid var(--rg-line);border-radius:10px}
+.lgres .lgm [lang=ja]{font-size:1.25em}
+.lgres .lgm .btn{min-height:44px}
+.lgres .lgm .gone{opacity:.5}
+.lgres .rg-board{width:min(100%,440px)}
+.lgres .lgm>.mq{display:grid;gap:8px;justify-items:center;padding:12px}
+</style>
+</head>
+<body>
+<div id="lg"></div>
+<noscript><p style="padding:16px">This game needs JavaScript to run.</p></noscript>
+<script>
+"use strict";
+function start(){
+var T = Study, R = Retro, AFX = ArcadeFX, esc = ICA.esc, md = ICA.md, PZ = window.ICAPrizes, JG = window.JPGames, last = null, bad = false, out = false, busy = false, UI, panel, snaps = {}, KEY = "today";
+var set = Daily.set(), C = T.cfg();
+function free(){ return !PZ || !PZ.challengeFree || PZ.challengeFree(); }
+function tokens(){ return PZ && PZ.tokens ? PZ.tokens().total : 1; }
+function miss(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="mq"><b>' + md(q.q) + "</b>" + ICA.exFig(q) + "<span><b>Answer:</b> " + r.map(function(o){ return md(o.t); }).join("; ") + '</span><span class="small">' + md(r[0].why || "") + (q.why ? " " + md(q.why) : "") + "</span>" + (q.hear || q.score || q.tune || q.piano ? "" : ICA.cardBtn(q.id)) + "</div>"; }
+function word(it){ var KL = window.KanjiLab, k = it.kind === "kanji"; return '<div data-k="' + esc(it.key) + '"><span lang="ja">' + esc(k ? it.c : it.w) + "</span><span>" + (k || !it.kanaOnly ? '<span lang="ja" style="font-size:1em">' + esc(k ? KL.readingChoices(it).map(function(r){ return r.r; }).join("、") : it.r) + "</span> · " : "") + esc(KL.meaningText(it)) + '</span><button type="button" class="btn small" data-knew>I knew this</button></div>'; }
+function draw(){ var h = "", r = last && last.r; if (out) h = PZ.outHTML({lead: "Today’s challenge is free once a day. After that, each run costs 1 token.", base: "../", learn: [{href: "lessongames.html", label: "Play a lesson game (free)"}, {href: "practice.html", label: "Practice (free)"}, {href: "cards.html", label: "Review flashcards (free)"}]});
+  else if (last){ h += R.session.card("../"); if (r.missed.length) h += "<h2>Worth another look</h2>" + (r.missed.length > 1 ? '<button type="button" class="btn" data-all>Save all ' + r.missed.length + " as flashcards</button>" : "") + '<div class="lgm" data-nosay>' + r.missed.map(miss).join("") + "</div>";
+    if (r.words.length) h += '<h2>Japanese to look at again</h2><p class="small">These wait in the <a href="../labs/kanji.html?from=arcade">Kanji Lab</a> now. Tapped the wrong one by accident? Tap “I knew this.”</p><div class="lgm">' + r.words.map(word).join("") + "</div>";
+    h += '<div class="rg-board" aria-label="Top five"><h3>TODAY’S CHALLENGE · TOP 5</h3>' + AFX.boardRows(ICA.load(), KEY, last.entry, "../", {name: "Mugi"}) + "</div>"; } panel.innerHTML = h; panel.hidden = !h; }
+function over(r){ var st = ICA.load(), was = AFX.top(st, KEY), top = r.score > 0 && (was == null || r.score > was), days = Daily.done(r.score), all = r.right === r.n, tk, beat = r.score > AFX.mugiScore(st, KEY); R.session.off(); last = {r: r}; if (r.score > 0){ last.entry = AFX.add(st, KEY, r.score); ICA.save(); tk = PZ ? PZ.earn(KEY, r.score, {best: top && was != null, mugi: beat}) : null; }
+  last.big = top && was != null ? "NEW BEST!" : all ? "PERFECT!" : r.right / r.n >= .7 ? "WELL DONE!" : "GOOD TRY!"; last.lines = [AFX.num(r.score) + " points", r.right + " of " + r.n + " right"]; last.say = AFX.num(r.score) + " points, " + r.right + " of " + r.n + " right. " + days + "-day streak."; if (tk) last.tickets = "+" + PZ.tk(tk.n); AFX.sfx(top && was != null ? "best" : all ? "clear" : "combo"); draw(); UI.result(last); UI.focus(); }
+/* the questions of today's set: their units, and the Kanji Lab's words when there are Japanese ones in it */
+function items(cb){ var ids = set.ids, us = {}, jp = ids.some(function(x){ return x.charAt(0) === "j"; }); ids.forEach(function(x){ var u = /^b:([a-z]\d+u\d+)-/.exec(x); if (u && ICA.unitById[u[1]]) us[u[1]] = 1; });
+  ICA.need(Object.keys(us), function(){ var b = ArcadeBank.build(ICA.units.filter(function(u){ return us[u.id] && !u.stub; }), ICA.bank.filter(function(q){ return us[q.unit] && !(ICA.lessons[q.lesson] || {}).quiet; }), window.ARCADE_BANK), by = {}; b.bank.forEach(function(q){ by[q.id] = ICA.bankById[q.id] = q; });
+    function done(){ var J = {}; if (window.KLAB && JG) ["kanji", "vocab"].forEach(function(k){ JG.pool(k, "missed", JG.store(ICA.load())).forEach(function(it){ J[it.key] = it; }); });
+      cb(ids.map(function(x){ var k = x.slice(2), it, q; if (x.charAt(0) === "b") return by[k] ? {q: by[k]} : null; it = J[k]; if (!it) return null; q = it.kind === "kanji" ? JG.kanjiQ(it, "kr") : JG.wordQ(it); q.ask = it.kind === "kanji" ? q.readType === "on" ? "Choose an on reading (katakana)." : "Choose a kun reading (hiragana)." : "What does this word mean?"; return {it: it, q: q}; }).filter(Boolean)); }
+    if (!jp || window.KLAB) return done(); var s = document.createElement("script"); s.src = "../data/lab-kanji.js?v=" + ICA.version; s.onload = function(){ KanjiLab.init(window.KLAB); done(); }; s.onerror = done; document.head.appendChild(s); }); }
+function go(){ if (busy) return; if (!free() && !tokens()){ out = true; last = null; draw(); UI.refresh(); var h = document.getElementById("tk-out-h"); if (h){ h.focus(); h.scrollIntoView({block: "center"}); } return; } busy = true; last = null; out = false;
+  items(function(L){ busy = false; if (!L.length){ bad = true; UI.refresh(); return; } bad = false; if (PZ && PZ.startChallenge && !PZ.startChallenge()){ out = true; draw(); UI.refresh(); return; } draw(); UI.refresh(); snaps = {}; R.session.on(); AdvMusic.stop();
+    T.today(L, {speed: !C.sp, pause: LessonStart.pausing(function(){ return []; }), onQuit: function(){ R.session.off(); UI.refresh(); UI.focus(); }, out: over, word: function(it, ok){ if (ok) JG.cleared(ICA.load(), it.key); else snaps[it.key] = JG.miss(ICA.load(), it.key, Date.now()); ICA.save(); }}); }); }
+function cost(){ return free() ? "Free today" : tokens() ? "1 token (you have " + tokens() + ")" : "Out of tokens"; }
+UI = LessonStart.mount("today", "Today’s Challenge", {result: function(){ return last; }, trouble: function(){ return bad ? ["The questions didn’t load.", "Check your connection."] : null; },
+  card: {id: "go", start: go, label: function(){ return bad ? "Try again" : last ? "Play again" : "Start"; }, note: function(){ var b = AFX.top(ICA.load(), KEY); return last ? last.tickets || "" : b != null ? "Your best: " + AFX.num(b) : ""; }, now: function(){ var f = Daily.info(); return [cost()].concat(f.streak ? [f.streak + "-day streak"] : ["10 questions"]); }, groups: function(){ return [{label: "Speed bonus", quiet: true, cur: C.sp ? "off" : "on", opts: [["on", "On"], ["off", "Off"]], set: function(v){ C.sp = v === "off" ? 1 : 0; ICA.save(); last = null; draw(); UI.refresh(); }}]; }, hint: function(){ return C.sp ? "No SPEED bar: take all the time you like." : set.starter ? "This set gets you started. As you finish lessons, the questions come from them." : ""; }}});
+panel = document.createElement("section"); panel.className = "rg-panel lgres"; panel.hidden = true; document.getElementById("app").insertBefore(panel, UI.panel);
+panel.addEventListener("click", function(e){ var a; if (e.target.closest("[data-brk]")){ R.session.reset(); draw(); } if (e.target.closest("[data-tk-buy]") && PZ.buyTokens()){ out = false; AFX.sfx("best"); draw(); UI.refresh(); UI.focus(); }
+  if ((a = e.target.closest("[data-knew]"))){ var d = a.closest("[data-k]"), k = d.dataset.k; if (snaps[k]) JG.unmiss(ICA.load(), k, snaps[k]); ICA.save(); a.disabled = true; a.textContent = "Okay!"; d.classList.add("gone"); }
+  if (e.target.closest("[data-all]")){ last.r.missed.forEach(function(q){ if (!(q.hear || q.score || q.tune || q.piano)) ICA.saveCard(q.id); }); draw(); var b = panel.querySelector("[data-all]"); if (b){ b.disabled = true; b.textContent = "Saved! They come back tomorrow."; } } });
+UI.refresh();
+}
+/* today's set is made once a day, from every question there is; the Arcade's front page usually made it already */
+function fresh(){ ICA.bank = ICA.bank.filter(function(q){ return !(ICA.lessons[q.lesson] || {}).quiet; }); var B = ArcadeBank.build(ICA.units, ICA.bank, window.ARCADE_BANK); ICA.bank = B.bank; ICA.bank.forEach(function(q){ ICA.bankById[q.id] = q; }); start(); }
+if (Daily.has()) ICA.loadPart("../", ["arcade-bank"], start); else ICA.loadAll("../", function(){ if (window.ARCADE_BANK) return fresh(); var s = document.createElement("script"); s.src = "../data/arcade-bank.js?v=" + ICA.version; s.onload = s.onerror = fresh; document.head.appendChild(s); }, {pixel: true});
+</script>
+</body>
+</html>

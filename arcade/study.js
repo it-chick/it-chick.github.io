@@ -54,28 +54,57 @@ T.open = function(o){
   pz.onclick = function(){ pause(!paused); }; function away(){ if (document.hidden && o.away) pause(true); } document.addEventListener("visibilitychange", away);
   function key(e){ if (document.querySelector("dialog[open]")) return; if (e.key === "Escape"){ e.stopPropagation(); e.preventDefault(); pause(!paused); } else if (e.key === "Tab"){ var f = [].filter.call((pm || el).querySelectorAll("button,input,a[href],[tabindex='0']"), function(b){ return b.offsetParent && !b.disabled; }), i = f.indexOf(document.activeElement); if (!f.length) return; if (e.shiftKey && i <= 0){ e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === f.length - 1 || i < 0)){ e.preventDefault(); f[0].focus(); } } else if (!paused && F.key) F.key(e); }
   document.addEventListener("keydown", key, true); el.focus({preventScroll: true});
-  F.el = el; F.body = $(".std-body"); F.pips = function(h){ $(".adv-pips").innerHTML = '<span class="std-h">' + h + "</span>"; }; F.tell = SC.tell; F.close = close; F.pause = pause; F.dead = function(){ return dead; };
+  F.el = el; F.body = $(".std-body"); F.pips = function(h){ $(".adv-pips").innerHTML = '<span class="std-h">' + h + "</span>"; }; F.tell = SC.tell; F.close = close; F.pause = pause; F.dead = function(){ return dead; }; F.paused = function(){ return paused; };
   F.end = function(won, clean, cb){ $(".std-foot").innerHTML = ""; SC.end(won, function(){ if (!dead){ close(); cb(); } }, clean); };
-  F.foot = function(L){ $(".std-foot").innerHTML = L.map(function(b, i){ return '<button type="button" class="adv-next ' + (b.cls || "") + '" data-i="' + i + '">' + b.t + (b.s ? "<small>" + b.s + "</small>" : "") + "</button>"; }).join(""); [].forEach.call(el.querySelectorAll(".std-foot button"), function(b, i){ b.onclick = L[i].go; }); if (L.length) el.querySelector(".std-foot button" + (L.length > 1 ? ":nth-child(2)" : "")).focus({preventScroll: true}); };
+  F.foot = function(L){ el.classList.toggle("nofoot", !L.length); $(".std-foot").innerHTML = L.map(function(b, i){ return '<button type="button" class="adv-next ' + (b.cls || "") + '" data-i="' + i + '">' + b.t + (b.s ? "<small>" + b.s + "</small>" : "") + "</button>"; }).join(""); [].forEach.call(el.querySelectorAll(".std-foot button"), function(b, i){ b.onclick = L[i].go; }); if (L.length) el.querySelector(".std-foot button" + (L.length > 1 ? ":nth-child(2)" : "")).focus({preventScroll: true}); };
   return F;
 };
 function eggs(n){ return '<span class="eg"><span aria-hidden="true">' + (n > 0 ? new Array(n + 1).join("🥚") : "🍳") + '</span><span class="sr-only">' + n + " eggs left</span></span>"; }
+
+/* ---------- the question screen of Practice and Today's Challenge (owner, 25 Dec 2026: it must look like an arcade game, not like a quiz in a lesson) ----------
+   A sign with the question, chunky answer buttons A to D in four colors (keys 1-4 or A-D). After the answer only the right one and the learner's own stay, and the
+   sign with the reason comes in. o: n (number on the sign), html (put under the question), ja (answers in Japanese), done(ok, button) */
+T.ask = function(F, q, o){ var d = document.createElement("div"), told = false, box = F.el.querySelector(".adv-in"); F.foot([]); F.el.classList.add("arc"); F.body.innerHTML = ""; F.body.scrollTop = 0; F.body.appendChild(d);
+  ICA.exercise(d, ICA.figFields(q, {id: q.id, type: "mcq", q: q.q, options: q.options, why: q.why, fixed: q.fixed}), {quiz: true, onAnswer: function(ok){ if (told || F.dead()) return; told = true; F.key = null; d.classList.add("told", ok ? "yes" : "nope"); B.forEach(function(b){ if (b.classList.contains("right")) b.querySelector(".mk").textContent = "✓"; else if (b.classList.contains("wrong")) b.querySelector(".mk").textContent = "✗"; });
+    var mine = d.querySelector('.opt[aria-checked="true"]') || d.querySelector(".opt.right"), fb = d.querySelector(".fb>b"); if (fb) fb.textContent = ok ? "CORRECT!" : "NOT QUITE"; if (ok){ AFX.jelly(mine); AFX.burst(box, mine, 22); } else AFX.shake(F.body); o.done(ok, mine, box);
+    F.body.scrollTop = 0; setTimeout(function(){ var w = d.querySelector(".fbw"); if (!w || !w.isConnected || d.classList.contains("quick")) return; var a = w.getBoundingClientRect(), b = F.body.getBoundingClientRect(), by = Math.min(a.bottom + 16 - b.bottom, a.top - b.top - 26); if (by > 2) F.body.scrollTo({top: by, behavior: R.reduced() ? "auto" : "smooth"}); }, 420); }});
+  var B = [].slice.call(d.querySelectorAll(".opt")), long = Math.max.apply(null, B.map(function(b){ return b.textContent.trim().replace(/[\u3000-\u9fff]/g, "xx").length; })); d.classList.add("arcq"); if (B.length % 2 === 0) d.classList.add(long <= 14 ? "two" : long <= 46 ? "wide2" : "one");
+  B.forEach(function(b, i){ b.querySelector(".mk").textContent = "ABCDEFGH"[i]; b.style.animationDelay = .08 + i * .06 + "s"; if (o.ja) b.lastChild.lang = "ja"; });
+  var sign = document.createElement("div"), opts = d.querySelector(".opts"); sign.className = "arc-q"; while (d.firstChild && d.firstChild !== opts) sign.appendChild(d.firstChild); d.insertBefore(sign, opts); sign.insertAdjacentHTML("afterbegin", '<span class="arc-t" aria-hidden="true">QUESTION ' + o.n + "</span>"); if (o.html) sign.insertAdjacentHTML("beforeend", o.html);
+  F.key = function(e){ var k = "abcdefgh".indexOf(e.key.toLowerCase()), i = k > -1 ? k : +e.key - 1; if (e.ctrlKey || e.metaKey || e.altKey || e.key.length !== 1 || !(i >= 0) || !B[i] || B[i].disabled) return; e.preventDefault(); B[i].click(); };
+  return d; };
+/* the points in a row, big, every third time */
+function combo(box, n){ if (n >= 3 && n % 3 === 0){ AFX.slam(box, n + " in a row!"); setTimeout(function(){ AFX.sfx("combo"); }, 140); } }
 
 /* ---------- Practice ---------- */
 /* mode: normal (10 questions), eggs (20 questions, 3 eggs), endless (3 eggs, no end). out({score, right, seen, missed, end, key}) */
 T.practice = function(mode, bank, o){
   var egg = mode !== "normal", N = mode === "normal" ? 10 : mode === "eggs" ? 20 : 0, qs = ICA.shuffle(bank.slice()), i = 0, score = 0, right = 0, streak = 0, lives = 3, missed = []; if (N) qs = qs.slice(0, N); var n = N ? qs.length : null;
   var F = T.open({title: "Practice", scene: egg ? "survival" : "practice", d: egg ? {n: n, lives: 3} : {n: n}, music: egg ? "night" : "farm", kind: "practice", pause: o.pause, onQuit: o.onQuit});
-  function hud(){ F.pips((egg ? eggs(lives) : "") + (n ? "<span>" + Math.min(i + 1, n) + "/" + n + "</span>" : "") + "<b>" + AFX.num(score) + "</b>"); }
+  function hud(){ F.pips((egg ? eggs(lives) : "") + (n ? "<span>" + Math.min(i + 1, n) + "/" + n + "</span>" : "") + "<b>" + (egg ? "" : "★ ") + AFX.num(score) + "</b>" + (streak > 1 ? '<span class="cb">x' + streak + "</span>" : "")); }
   function finish(how){ F.end(lives > 0, i > 0 && !missed.length, function(){ o.out({score: score, right: right, seen: right + missed.length, missed: missed, end: how, key: mode === "normal" ? "practice" : mode === "eggs" ? "survival.std" : "survival"}); }); }
-  function next(){ if (F.dead()) return; if (i >= qs.length) return finish(egg ? "STAGE CLEAR!" : ""); var q = qs[i], d = document.createElement("div"), told = false; hud(); F.tell("question", {i: i, n: n, unit: q.unit}); F.foot([]); F.body.innerHTML = ""; F.body.scrollTop = 0; F.body.appendChild(d);
-    ICA.exercise(d, ICA.figFields(q, {id: q.id, type: "mcq", q: q.q, options: q.options, why: q.why, fixed: q.fixed}), {quiz: true, onAnswer: function(ok){ if (told || F.dead()) return; told = true; miss(q, ok); var p = 0;
-      if (ok){ right++; streak++; p = egg ? 100 + 20 * Math.min(streak - 1, 10) : 1; score += p; AFX.sfx("ok", streak); } else { streak = 0; missed.push(q); if (egg) lives--; AFX.sfx("no"); }
-      F.tell(ok ? "right" : "wrong", {streak: streak, pts: p, i: i, n: n, lives: lives}); hud(); var last = egg && lives <= 0 || i + 1 >= qs.length; F.foot([{t: last ? "See my score" : "Next", go: function(){ i++; if (last) finish(lives <= 0 ? "GAME OVER" : egg ? "STAGE CLEAR!" : ""); else next(); }}]); var fb = d.querySelector(".fbw"); if (fb && fb.getBoundingClientRect().bottom > F.body.getBoundingClientRect().bottom) fb.scrollIntoView({block: "nearest", behavior: R.reduced() ? "auto" : "smooth"}); }}); }
+  function next(){ if (F.dead()) return; if (i >= qs.length) return finish(egg ? "STAGE CLEAR!" : ""); var q = qs[i]; hud(); F.tell("question", {i: i, n: n, unit: q.unit});
+    T.ask(F, q, {n: i + 1, done: function(ok, el, box){ miss(q, ok); var p = 0;
+      if (ok){ right++; streak++; p = egg ? 100 + 20 * Math.min(streak - 1, 10) : 1; score += p; AFX.sfx("ok", streak); combo(box, streak); } else { streak = 0; missed.push(q); if (egg) lives--; AFX.sfx("no"); }
+      F.tell(ok ? "right" : "wrong", {streak: streak, pts: p, i: i, n: n, lives: lives}); hud(); var last = egg && lives <= 0 || i + 1 >= qs.length; F.foot([{t: last ? "See my score" : "Next", go: function(){ i++; if (last) finish(lives <= 0 ? "GAME OVER" : egg ? "STAGE CLEAR!" : ""); else next(); }}]); }}); }
   next(); return F;
 };
 /* misses are kept for Today's challenge; a later right answer clears them */
 function miss(q, ok){ var a = A(); a.miss = a.miss || {}; if (ok){ if (a.miss[q.id]){ delete a.miss[q.id]; ICA.save(); } } else { a.miss[q.id] = Date.now(); ICA.save(); } }
+
+/* ---------- Today's Challenge ---------- */
+/* items: [{q}] or [{it, q}] (a Japanese word: q has prompt, sub, ask). A right answer goes on by itself; a wrong one stops and explains.
+   The SPEED bar gives 5 seconds plus time to read. out({score, right, n, best, missed, words}) */
+T.today = function(items, o){ var i = 0, n = items.length, score = 0, right = 0, streak = 0, best = 0, missed = [], words = [], left = 0, full = 1, live = false, last = 0, F = T.open({title: "Today’s Challenge", scene: "today", d: {n: n}, music: "forest", kind: "today", pause: o.pause, onQuit: o.onQuit}), bar = document.createElement("div"), stop, tm;
+  var SPD = o.speed !== false; bar.className = "arc-sp"; bar.hidden = !SPD; bar.setAttribute("aria-hidden", "true"); bar.innerHTML = "<b>SPEED</b><i></i>"; F.el.querySelector(".std-sc").insertAdjacentElement("afterend", bar); F.el.classList.add("arc"); F.foot([]);
+  function hud(){ F.pips("<span>" + Math.min(i + 1, n) + "/" + n + "</span><b>" + AFX.num(score) + "</b>" + (streak > 1 ? '<span class="cb">x' + streak + "</span>" : "")); }
+  function tick(){ if (F.dead()){ clearInterval(tm); if (stop) stop(); return; } var now = Date.now(); if (live && !F.paused()) left = Math.max(0, left - (now - last)); last = now; bar.lastChild.style.width = Math.ceil(left / full * 20) * 5 + "%"; bar.classList.toggle("out", left <= 0); }
+  function next(){ if (F.dead()) return; if (F.paused()) return void setTimeout(next, 200); if (i >= n){ clearInterval(tm); bar.remove(); return F.end(true, !missed.length && !words.length, function(){ o.out({score: score, right: right, n: n, best: best, missed: missed, words: words}); }); }
+    var x = items[i], q = x.q, ex = x.it ? {id: "", q: q.ask, options: q.opts.map(function(p){ return {t: p.t, ok: !!p.ok, why: ""}; })} : q; hud(); F.tell("question", {i: i, n: n, unit: q.unit}); full = left = 5000 + Math.min(20000, 55 * plain(ex.q + ex.options.map(function(p){ return p.t; }).join(" ")).length); live = true; last = Date.now();
+    var d = T.ask(F, ex, {n: i + 1, ja: !!q.ja, html: x.it ? '<div class="arc-g" lang="ja">' + ICA.esc(q.prompt) + (q.sub ? "<small>" + ICA.esc(q.sub) + "</small>" : "") + "</div>" : "", done: function(ok, el, box){ live = false; var fast = SPD && left > 0, p = 0; if (x.it) o.word(x.it, ok); else miss(q, ok);
+      if (ok){ right++; streak++; best = Math.max(best, streak); p = 100 + 25 * Math.min(streak - 1, 8) + (fast ? 50 : 0); score += p; AFX.sfx("ok", streak); if (fast) AFX.pop(box, bar, "Fast! +50"); combo(box, streak); } else { streak = 0; if (x.it) words.push(x.it); else missed.push(q); AFX.sfx("no"); }
+      F.tell(ok ? "right" : "wrong", {streak: streak, pts: p, i: i, n: n, fast: fast}); hud(); if (ok){ d.classList.add("quick"); setTimeout(function(){ i++; next(); }, 1150); } else F.foot([{t: i + 1 >= n ? "See my score" : "Next", go: function(){ i++; next(); }}]); }}); }
+  hud(); last = Date.now(); tm = setInterval(tick, 100); stop = AFX.countdown(F.el.querySelector(".adv-in"), function(){ stop = null; next(); }); return F; };
 
 /* ---------- Flashcards ---------- */
 var M = root.MyCards;

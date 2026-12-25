@@ -5,7 +5,7 @@
    On and off: arcade.music (the Arcade's music button, too) and the game's own sound button; loudness: Music in Settings. */
 (function(root){
 "use strict";
-var HOME = {practice: "farm", cards: "town", chicks: "farm", scale: "farm", swing: "forest", paws: "forest", post: "town", gate: "town", bridge: "harbor", train: "workshop", cave: "night"};
+var HOME = {today: "forest", practice: "farm", cards: "town", chicks: "farm", scale: "farm", swing: "forest", paws: "forest", post: "town", gate: "town", bridge: "harbor", train: "workshop", cave: "night"};
 var held = false, want = null, ready = null, desk = false, M = {HOME: HOME};
 function st(){ try { return root.ICA.load(); } catch(e){ return {}; } }
 function FX(){ return root.ArcadeFX; }
