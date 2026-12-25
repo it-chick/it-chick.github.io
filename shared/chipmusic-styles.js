@@ -461,7 +461,8 @@ S.start = function(ctx, out, id, fadeIn){
 /* stop with a quick fade (fade s, .12 by default), never a click */
 S.stop = function(fade){ if (timer){ clearInterval(timer); timer = null; } cur = null; release(fade == null ? .12 : fade); };
 /* a short crossfade to another tune on the same output (fade s each way, .4 by default); false if nothing is playing */
-S.swap = function(id, fade){ if (!timer || !AC || !SONGS[id]) return false; if (cur && cur.id === id) return true; return S.start(AC, OUT, id, fade == null ? .4 : fade); };
+S.swap = function(id, fade, keep){ if (!timer || !AC || !SONGS[id]) return false; if (cur && cur.id === id) return true; var st = step, nx = next, L = cur && cur.L, ok = S.start(AC, OUT, id, fade == null ? .4 : fade);
+  if (ok && keep && cur.L === L){ step = st; next = Math.max(nx, AC.currentTime + .02); } return ok; };   /* keep: another version of the same tune goes on from the same place */
 S.current = function(){ return cur ? cur.id : null; };
 S.playing = function(){ return !!timer; };
 root.ChipStyles = S;
@@ -474,7 +475,7 @@ if (CM && !CM._styles){
   CM.stop = function(){ S.stop(); stop0(); };
   CM.playing = function(){ return S.playing() || (playing0 ? playing0() : false); };
   /* a crossfade between two "st-…" / mix ids while one plays (Coop Corners' two tunes); false: start it the usual way */
-  CM.swap = function(id, fade){ return S.playing() && !!SONGS[id] && S.swap(id, fade); };
+  CM.swap = function(id, fade, keep){ return S.playing() && !!SONGS[id] && S.swap(id, fade, keep); };
   CM.has = function(id){ return !!SONGS[id] || (has0 ? has0(id) : false); };
   CM._styles = true;
 }

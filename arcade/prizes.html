@@ -13,10 +13,10 @@
 <link rel="stylesheet" href="../shared/style.css?v=h0e57898549">
 <link rel="stylesheet" href="../shared/device.css?v=h252e914b33">
 <link rel="stylesheet" href="prizes.css?v=4">
-<script src="../shared/engine.js?v=hd61284b0a3"></script>
+<script src="../shared/engine.js?v=hb4f09902bb"></script>
 <script src="../shared/icons.js?v=had9941e4d2"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
-<script src="../shared/chipmusic-styles.js?v=h747cfc684a"></script>
+<script src="../shared/chipmusic-styles.js?v=hd8deddb4ed"></script>
 <script src="../shared/arcadefx.js?v=h35fbf1aaa5"></script>
 <script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
 <script src="../shared/prizes.js?v=hfbba0fdf8e"></script>
@@ -137,7 +137,7 @@ var loaded = {};
 function load(src){ return loaded[src] || (loaded[src] = new Promise(function(ok){ var s = document.createElement("script"); s.src = src; s.onload = function(){ ok(true); }; s.onerror = function(){ ok(false); }; document.head.appendChild(s); })); }
 function ready(it){
   var t = tune(it); if (has(t) || !it.src) return Promise.resolve(has(t));
-  return load("retro.js?v=15").then(function(){ return load(it.src); }).then(function(){ return has(t); });
+  return load("retro.js?v=16").then(function(){ return load(it.src); }).then(function(){ return has(t); });
 }
 function tune(it){ return it.song || it.id; }
 function has(id){ return !!((CS && CS.has && CS.has(id)) || (CM && CM.has && CM.has(id))); }

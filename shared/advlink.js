@@ -8,7 +8,7 @@ var ROUNDS = {"e3u3-l1": [["chicks", 2], ["cave", 3]], "e3u3-l6": [["bridge", 6]
 function trackOf(l){ var u = root.ICA.unitById[l.unit]; return u ? u.track : ""; }
 var TXT = {chicks: ["Runaway chicks", "Send each chick to the right pen."], bridge: ["Plank bridge", "Lay the planks in order to cross the river."], paws: ["Paw prints", "Find the signs that someone changed."], cave: ["Dark cave", "Find the pairs with your light."], gate: ["Locked gate", "Tap the kana to spell the word."],
   swing: ["Swing gate", "Swing the gate to send each animal to the right field."], post: ["Parcel post", "Walk around the village and bring each parcel to the right house."], train: ["Farm train", "Put the wagons in order, then pull the whistle."], scale: ["Apple scale", "Load the scale until it shows your answer."]};
-var FILES = ["shared/arcadefx.js?v=1", "shared/chickpix.js?v=1", "shared/critters.js?v=1", "arcade/lesson-scenes.js?v=1", "shared/advart.js?v=1", "shared/adventure.js?v=1"], loaded = null;
+var FILES = ["shared/arcadefx.js?v=1", "shared/chickpix.js?v=1", "shared/critters.js?v=1", "arcade/lesson-scenes.js?v=1", "shared/advart.js?v=1", "shared/advmusic.js?v=1", "shared/adventure.js?v=1"], loaded = null;
 /* games in files of their own; each brings its card picture (ADV_PICS) */
 var OWN = {swing: 1, post: 1, train: 1, scale: 1, map: 1};
 /* bosses with a round of their own (shared/games/boss-<who>.js); the referee is shared/games/boss.js */

@@ -22,7 +22,7 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=h0e57898549">
 <script src="../shared/catalog.js?v=h7299ce9e36"></script>
-<script src="../shared/engine.js?v=hd61284b0a3"></script>
+<script src="../shared/engine.js?v=hb4f09902bb"></script>
 <script src="../shared/icons.js?v=had9941e4d2"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf9848f8c26"></script>
@@ -34,7 +34,7 @@
 <script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="prizes.css?v=1">
-<script src="../shared/mosaics.js?v=hc4a6077430"></script>
+<script src="../shared/mosaics.js?v=h7327160323"></script>
 <script src="../shared/gamesystem.js?v=hdd7a44ad26"></script>
 <script src="../shared/prizes.js?v=hfbba0fdf8e"></script>
 <script src="../shared/critters.js?v=hbe2be4b3ad"></script>
@@ -557,7 +557,7 @@ body.bbOpen{overflow:hidden}
 .rt-sign svg .A{fill:var(--acc)} .rt-sign svg .P{fill:var(--panel)} .rt-sign svg .K{fill:var(--ink)} .rt-sign svg .G{fill:var(--gold)} .rt-sign svg .R{fill:var(--rose)}
 .rt-sign svg .S{fill:none;stroke:var(--acc);stroke-width:3;stroke-linecap:round;stroke-linejoin:round} .rt-sign svg .O{fill:var(--panel);stroke:var(--acc);stroke-width:2.5}
 .rt-farm{display:block;width:calc(100% + 28px);margin:0 -14px;height:40px;image-rendering:pixelated;background:#a9d18e;border-top:3px solid #3b2419}
-.rt-menu{display:grid;justify-items:center;gap:8px;width:100%}
+.rt-menu{display:grid;justify-items:center;gap:11px;width:100%}
 .rt-go{width:min(100%,280px);min-height:54px;border:3px solid #1a0f0a;border-radius:8px;background:#ffd65c;color:#3b2419;font-family:var(--pixel);font-weight:700;font-size:22px;letter-spacing:.14em;cursor:pointer;
   box-shadow:inset 0 -6px 0 #ecaa3e,inset 0 3px 0 #fff0b8,0 4px 0 #1a0f0a;text-transform:uppercase}
 .rt-go:active{transform:translateY(2px);box-shadow:inset 0 -4px 0 #ecaa3e,0 2px 0 #1a0f0a}
@@ -565,6 +565,8 @@ body.bbOpen{overflow:hidden}
 .rt-now span{display:block;white-space:nowrap}
 .rt-best{margin:0;font-family:var(--pixel);font-weight:700;font-size:12px;letter-spacing:.08em;color:#f3a3a8;text-transform:uppercase;text-align:center}
 .rt-best b{color:#ffd65c}
+.rt-best{line-height:1.6}.rt-best span{display:block;white-space:nowrap}
+.rt-row{display:flex;align-items:center;justify-content:center;gap:16px;width:100%}.rt-row .rt-opt{flex:none}
 .rt-opt{min-height:44px;padding:0 14px;border:2px solid #efcd6e;border-radius:8px;background:rgba(43,26,18,.6);color:#efcd6e;font-family:var(--pixel);font-weight:700;font-size:13px;letter-spacing:.08em;cursor:pointer;text-transform:uppercase}
 .rt-opts{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;gap:10px;padding:16px 14px;background:rgba(26,15,10,.97);color:#fbf3e2}
 .rt-opts[hidden]{display:none}
@@ -2025,7 +2027,7 @@ function rtSummary(card){
     if (on) short.push(on.textContent.replace(/^▶\s*/, "").trim());
     else if (tc) long.push("Units: " + tc.textContent.trim());
   });
-  return '<span>' + short.map(esc).join(" · ") + '</span>' + long.map(function(s){ return '<span>' + esc(s) + '</span>'; }).join("");
+  return long.map(function(s){ return '<span>' + esc(s) + '</span>'; }).join("") + '<span>' + short.map(esc).join(" · ") + '</span>';
 }
 function hasScene(g){ return !!(window.LessonScenes && LessonScenes.has(g) && window.ChickPix); }
 /* the sign on a lesson game's start screen shows its scene */
@@ -2038,9 +2040,9 @@ function retroSetup(g){
   var rt = document.createElement("section"); rt.className = "rt"; rt.setAttribute("aria-label", name);
   rt.innerHTML = '<div class="rt-scr"><h2 class="rt-title"><span>' + esc(words.slice(0, cut).join(" ")) + '</span>' + (words.length > 1 ? '<span class="g">' + esc(words.slice(cut).join(" ")) + '</span>' : '') + '</h2>' +
     '<div class="rt-sign' + (hasScene(g) ? ' pst' : '') + '" aria-hidden="true">' + (hasScene(g) ? '' : art(g)) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas>' +
-    '<div class="rt-menu">' + (key ? '<p class="rt-best">Mugi’s best <b>' + AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key)) + '</b>' + (best != null ? ' · Your best <b>' + AFX.fmtHTML(key, best) + '</b>' : '') + '</p>' : '') +
-    '<button type="button" class="rt-go">Start<span aria-hidden="true"> ▶</span></button><p class="rt-now" id="rtnow"></p>' +
-    '<button type="button" class="rt-opt" aria-haspopup="dialog"><span aria-hidden="true">⚙ </span>Options</button></div></div>' +
+    '<div class="rt-menu"><p class="rt-now" id="rtnow"></p><button type="button" class="rt-go">Start<span aria-hidden="true"> ▶</span></button>' +   /* what you are about to play stands right above START (owner, 25 Dec 2026), as in Retro.StartCard */
+    '<div class="rt-row">' + (key ? '<p class="rt-best"><span>Mugi’s best <b>' + AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key)) + '</b></span>' + (best != null ? ' <span>Your best <b>' + AFX.fmtHTML(key, best) + '</b></span>' : '') + '</p>' : '') +
+    '<button type="button" class="rt-opt" aria-haspopup="dialog"><span aria-hidden="true">⚙ </span>Options</button></div></div></div>' +
     '<div class="rt-opts" hidden role="dialog" aria-modal="false" aria-labelledby="rtoh"><h2 id="rtoh">OPTIONS</h2><div class="rt-scroll"></div><button type="button" class="rt-done">Done</button></div>';
   card.parentNode.insertBefore(rt, card);
   var gb = app.querySelector(".gbar"); if (gb) gb.classList.add("inplay");

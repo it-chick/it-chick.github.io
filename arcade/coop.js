@@ -1414,7 +1414,7 @@ function bottomBar(){
 function readDim(){ g.fillStyle = "rgba(26,15,10,.4)"; g.fillRect(0, MY, W, T * 17); }
 function big(t, col, sub, y){ g.fillStyle = "rgba(34,20,14,.9)"; g.fillRect(0, y - 4, W, sub ? 34 : 22); var sc = R.measure(t, 2) > W - 10 ? 1 : 2; R.text(g, t, W / 2, y, col, {align: "center", scale: sc, shadow: P.ink}); if (sub) txt(sub, W / 2, y + 18, P.cream, {align: "center", shadow: P.ink}); }
 /* the title: the logo, a little farm field with the four lettered coops, the chick running and Mochi after her, Mugi */
-var TBX = 20, TBY = 62, TBW = 120, TBH = 100, titleArt = null;
+var TBX = 14, TBY = 68, TBW = 132, TBH = 120, titleArt = null;
 function titleField(){
   var CP = root.ChickPix, c = document.createElement("canvas"); c.width = TBW * AS; c.height = TBH * AS; var q = c.getContext("2d");
   q.fillStyle = "#a9d18e"; q.fillRect(0, 0, c.width, c.height); if (!CP) return c;
@@ -1430,25 +1430,24 @@ function drawTitle(now){
   var t = title.t, play = kindOf() === "play";
   g.fillStyle = P.night; g.fillRect(0, 0, W, H);
   g.fillStyle = P.dot; for (var y = 3; y < H; y += 9) for (var x = 3 + ((y / 9) % 2) * 5; x < W; x += 10) g.fillRect(x, y, 1, 1);
-  R.text(g, "COOP", W / 2, 10, P.cream, {align: "center", scale: 3, shadow: P.ink});
-  R.text(g, "CORNERS", W / 2, 36, P.gold, {align: "center", scale: 2, shadow: P.ink});
+  R.text(g, "COOP", W / 2, 13, P.cream, {align: "center", scale: 3, shadow: P.ink});
+  R.text(g, "CORNERS", W / 2, 40, P.gold, {align: "center", scale: 2, shadow: P.ink});
   if (!titleArt) titleArt = titleField();
   g.fillStyle = P.ink; g.fillRect(TBX - 2, TBY - 2, TBW + 4, TBH + 4); g.fillStyle = "#ecaa3e"; g.fillRect(TBX - 1, TBY - 1, TBW + 2, TBH + 2);
   g.drawImage(titleArt, TBX, TBY, TBW, TBH);
   [[TBX + 2, TBY + 2], [TBX + TBW - 17, TBY + 2], [TBX + 2, TBY + TBH - 18], [TBX + TBW - 17, TBY + TBH - 18]].forEach(function(p, k){ coopAt(p[0], p[1], play ? null : CORE.LETTERS[k], "#fffcf0"); });
   /* grain along the path, the chick pecking her way right, Mochi behind; a yarn ball and a napping Soba at the bottom */
-  var cyc = RM ? .45 : (t % 6) / 6, chx = TBX + 14 + cyc * 96, pyy = TBY + 40;
+  var cyc = RM ? .45 : (t % 6) / 6, chx = TBX + 14 + cyc * 108, pyy = TBY + 40;
   for (var sx = TBX + 14; sx < TBX + TBW - 6; sx += 8) if (sx > chx + 4) grainAt(sx + 1, pyy, .65);
   if (SP.chick) worn(RM || Math.floor(now / 250) % 2 ? SP.chick : SP.step, Math.round(chx) - 8, pyy - 15, 16);
   var gx = Math.round(chx) - 30, cf = RM ? 0 : Math.floor(now / 130) % 4;
   if (gx - 9 >= TBX && SP.cat) g.drawImage(SP.cat[0].right[cf], gx - 9, pyy - 15, 18, 15);
-  if (SP.cat){ g.drawImage(SP.cat[1].nap, TBX + 64, TBY + 76, 18, 9.75); if (!RM && Math.floor(now / 600) % 2) txt("z", TBX + 82, TBY + 68, P.cream, {shadow: P.ink}); }
-  if (SP.yarn) g.drawImage(SP.yarn, TBX + 46, TBY + 78, 8, 8);
-  txt(play ? "Peck every seed," : "Read the question,", W / 2, 170, P.cream, {align: "center"});
-  txt(play ? "dodge the barn cats!" : "run to the right coop!", W / 2, 180, P.cream, {align: "center"});
-  if (SP.mugi) g.drawImage(SP.mugi, 6, 194, 20, 32);
+  if (SP.cat){ g.drawImage(SP.cat[1].nap, TBX + 70, TBY + 92, 18, 9.75); if (!RM && Math.floor(now / 600) % 2) txt("z", TBX + 88, TBY + 84, P.cream, {shadow: P.ink}); }
+  if (SP.yarn) g.drawImage(SP.yarn, TBX + 50, TBY + 94, 8, 8);
+  txt(play ? "Peck every seed," : "Read the question,", W / 2, play || courseOf() ? 203 : 199, P.cream, {align: "center"});
+  txt(play ? "dodge the barn cats!" : "run to the right coop!", W / 2, play || courseOf() ? 215 : 210, P.cream, {align: "center"});
     /* the game type and course show in the menu under the screen (owner, Dec 2026: no repeat here); only a missing lesson is said */
-  if (!play && !courseOf()) txt("FINISH A LESSON FIRST", W / 2 + 6, 227, P.stone3, {align: "center"});
+  if (!play && !courseOf()) txt("FINISH A LESSON FIRST", W / 2, 226, P.stone3, {align: "center"});
 }
 
 /* ---------- the HTML layer over the canvas: question strip, answer signs, reading and answer cards ---------- */

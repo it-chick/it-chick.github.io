@@ -572,12 +572,13 @@ function demoOverlay(){
 }
 /* the title: the logo, and the chick hopping pho · tog · ra · pher with TOG lighting up on its beat */
 function drawTitle(now){
-  g.drawImage(SP.floor, 0, 0);
-  var t = title.t;
+  /* the fence and everything on it stand a little lower than in the game: no empty floor under them */
+  var t = title.t, DY = 24; g.drawImage(SP.floor, 0, 0); g.drawImage(SP.floor, 0, 60, W, H - 60 - DY, 0, 60 + DY, W, H - 60 - DY);
   var ts = meas("SYLLABLE", 3) <= W - 8 ? 3 : 2;
   R.text(g, "SYLLABLE", W / 2, 14, P.cream, {align: "center", scale: ts, shadow: P.ink});
   R.text(g, "STOMP!", W / 2, 40, P.gold, {align: "center", scale: ts, shadow: P.ink});
-  txt("Find the strong syllable!", W / 2, 70, P.cream, {align: "center"});
+  txt("Find the strong syllable!", W / 2, 74, P.cream, {align: "center"});
+  g.save(); g.translate(0, DY);
   var syl = ["pho", "tog", "ra", "pher"], n = 4, cw = crateW(n), spb = .5, L = 8, b = RM ? 1 : (t / spb) % L - 2;
   for (var i = 0; i < n; i++){ var x = Math.round(crateX(i, n)), cwi = Math.round(crateX(i, n) + cw) - x, on = i === 1 && b >= .9 && b < 2.4, y = BY - (on ? 3 : 0);
     g.fillStyle = on ? P.gold2 : P.ink; g.fillRect(x, y, cwi, BH + (on ? 3 : 0)); g.fillStyle = on ? P.gold : P.wood; g.fillRect(x + 1, y + 1, cwi - 2, BH - 2 + (on ? 3 : 0));
@@ -588,7 +589,7 @@ function drawTitle(now){
   if (SP.chick) worn(b >= .9 && b < 1.6 ? SP.wings || SP.chick : SP.chick, Math.round(px - 10), Math.round(BY - 20 - hop));
   if (b >= .9 && b < 2) R.text(g, "phoTOGrapher", W / 2, 96, P.gold, {align: "center", scale: meas("phoTOGrapher", 2) <= W - 6 ? 2 : 1, shadow: P.ink});
   else R.text(g, "photographer", W / 2, 96, P.cream, {align: "center", scale: 2, shadow: P.ink});
-  if (SP.mugi) g.drawImage(SP.mugi, 8, 190);
+  g.restore();
   /* the start card (Retro.StartCard) covers the bottom: mode, how to play, your best and Start */
 }
 

@@ -151,7 +151,7 @@ R.Screen = function(canvas, w, h, opt){
       /* the title menu's strip sits under the screen: leave room for it, but never push a 1x screen under 2x (that halves it) */
       if (R.below) ah = Math.max(ah - R.below, Math.min(ah, 2 * R.REF / dpr));
       /* but never so small it can't be read: at least 80% of the cabinet's width (a short phone scrolls a little instead) */
-      ah = Math.max(ah, .8 * aw * R.REF / w);
+      ah = Math.max(ah, (root.innerHeight < 700 ? .68 : .8) * aw * R.REF / w);   /* a very short phone: a bit smaller, so START is on the screen */
     }
     /* owner, Dec 2026: every game opens at the SAME size. Off play mode, each screen is sized as if it were R.REF rows tall
        (the tallest title scene, Dye Shed's), so all are equally wide; a shorter scene is centered in that box and a taller
@@ -313,11 +313,13 @@ R.clamp = function(v, a, b){ return v < a ? a : v > b ? b : v; };
 R.rng = function(seed){ var s = (seed >>> 0) || 1; return function(){ s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; };
 
 /* Retro.StartCard (Dec 17 2026, owner): the title screen's menu, like a console game's. A slim strip on the bottom of the
-   game screen holds a big START button, your best, the mode (type, course or deck) chosen, and OPTIONS. OPTIONS opens an
+   game screen holds the mode (type, course or deck) chosen, a big START button, your best, and OPTIONS. OPTIONS opens an
    options screen over the game screen: each choice with buttons, what the chosen mode means, and DONE. Tapping the game
    screen itself never starts a game.
    o = {groups: fn -> [{label, opts: [[value, name]], cur, set(value), select: true for a long list}],
-        hint: fn -> what the chosen mode means, note: fn -> e.g. "Your best: 3,100", start: fn, label: "Start" or fn}
+        hint: fn -> what the chosen mode means, note: fn -> e.g. "Your best: 3,100", start: fn, label: "Start" or fn,
+        now: fn -> the lines of gold text above START (instead of the names of the choices),
+        off: fn -> true while START can't be used yet, id: the id of START}   a group may have an id for its list, too
    The game calls card.frame(on) every frame (on = the title is showing), and card.refresh() when a choice changes. */
 R.StartCard = function(scr, cv, o){
   var bar = document.createElement("div"), opt = document.createElement("div"), shown = null, open = false, key = "";
@@ -327,21 +329,21 @@ R.StartCard = function(scr, cv, o){
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;"}[c]; }); }
   function lab(){ return (typeof o.label === "function" ? o.label() : o.label) || "Start"; }
   function nameOf(gr){ var r = gr.opts.filter(function(x){ return x[0] === gr.cur; })[0]; return r ? r[1] : ""; }
-  /* the short choices: on one line with a dot when they fit ("N5 · Normal"), else one per line, so OPTIONS stays beside them */
-  function shortLine(names){
-    /* packed into as few lines as fit ("N5 · See it" / "Time Attack"), never one name split across two */
-    var lines = [];
-    names.forEach(function(n){ var L = lines[lines.length - 1]; if (L && (L.join(" · ") + " · " + n).length <= 15) L.push(n); else lines.push([n]); });
-    return lines.map(function(L){ return '<span class="rg-tl">' + L.map(function(n){ return '<span>' + esc(n) + '</span>'; }).join('<i aria-hidden="true"> · </i>') + '</span>'; }).join("");
+  /* owner, 25 Dec 2026: what you are about to play stands right above START, in every game, and a tap on it opens OPTIONS. All choices on one line with a dot when they fit ("N5 · See it · Normal"),
+     else a course or deck name (a long list) on the first line and the short choices on the second. One name is never split.
+     quiet: a choice shown only on the OPTIONS screen (the language of Mugi's notes) */
+  function details(){
+    if (o.now) return o.now();
+    var gs = (o.groups() || []).filter(function(gr){ return !gr.quiet && nameOf(gr); }), all = gs.map(nameOf).join(" · ");
+    if (all.length <= 26) return [all];
+    return gs.filter(function(gr){ return gr.select; }).map(nameOf).concat(gs.filter(function(gr){ return !gr.select; }).map(nameOf).join(" · ")).filter(Boolean);
   }
-  /* quiet: a choice shown only on the OPTIONS screen (the language of Mugi's notes) */
+  function line(t){ return '<span class="rg-tl">' + t.split(" · ").map(esc).join('<i> · </i>') + '</span>'; }
   function renderBar(){
-    var gs = o.groups() || [], note = o.note ? o.note() : "";
-    bar.innerHTML = (note ? '<p class="rg-tbest">' + esc(note) + '</p>' : '<p class="rg-tbest" aria-hidden="true">&nbsp;</p>') +   /* the line is kept, so START sits in the same place in every game */
-      '<button type="button" class="rg-tgo">' + esc(lab()) + '<span aria-hidden="true"> ▶</span></button>' +
-      /* short choices share a line; a course or deck name (a long list) gets a line of its own, never split in two */
-      '<div class="rg-trow"><p class="rg-tnow">' + shortLine(gs.filter(function(gr){ return !gr.select && !gr.quiet; }).map(nameOf)) +
-        gs.filter(function(gr){ return gr.select; }).map(function(gr){ return '<span class="rg-tl">' + esc(nameOf(gr)) + '</span>'; }).join("") + '</p>' +
+    var note = o.note ? o.note() : "", l = lab();
+    bar.innerHTML = '<button type="button" class="rg-tnow" aria-haspopup="dialog"><span class="sr-only">Change what you play: </span>' + details().map(line).join("") + '</button>' +   /* always as high as two lines, so START sits in the same place in every game */
+      '<button type="button" class="rg-tgo' + (l.length > 10 ? " long" : "") + '"' + (o.id ? ' id="' + o.id + '"' : "") + (o.off && o.off() ? " disabled" : "") + '>' + esc(l) + '<span aria-hidden="true"> ▶</span></button>' +
+      '<div class="rg-trow">' + (note ? '<p class="rg-tbest">' + note.split(": ").map(function(t){ return '<span>' + esc(t) + '</span>'; }).join(" ") + '</p>' : "") +
       '<button type="button" class="rg-topt" aria-haspopup="dialog"><span aria-hidden="true">⚙ </span>Options</button></div>';
   }
   function renderOpts(){
@@ -349,7 +351,7 @@ R.StartCard = function(scr, cv, o){
     gs.forEach(function(gr, gi){
       var id = "rgt-" + gi;
       h += '<div class="rg-tsec"><h3 id="' + id + '">' + esc(gr.label) + '</h3>';
-      if (gr.select) h += '<select data-g="' + gi + '" aria-labelledby="' + id + '">' + gr.opts.map(function(x){ return '<option value="' + esc(x[0]) + '"' + (x[0] === gr.cur ? " selected" : "") + '>' + esc(x[1]) + '</option>'; }).join("") + '</select>';
+      if (gr.select) h += '<select' + (gr.id ? ' id="' + gr.id + '"' : "") + ' data-g="' + gi + '" aria-labelledby="' + id + '">' + gr.opts.map(function(x){ return '<option value="' + esc(x[0]) + '"' + (x[0] === gr.cur ? " selected" : "") + '>' + esc(x[1]) + '</option>'; }).join("") + '</select>';
       else h += '<div class="rg-tchoice" role="group" aria-labelledby="' + id + '">' + gr.opts.map(function(x){ return '<button type="button" data-g="' + gi + '" data-v="' + esc(x[0]) + '" aria-pressed="' + (x[0] === gr.cur) + '">' + esc(x[1]) + '</button>'; }).join("") + '</div>';
       h += '</div>';
     });
@@ -367,7 +369,7 @@ R.StartCard = function(scr, cv, o){
     var b = e.target.closest("button"); if (!b) return;
     R.unlock();
     if (b.classList.contains("rg-tgo")){ o.start(); return; }
-    if (b.classList.contains("rg-topt")){ R.sfx("tick"); setOpen(true); }
+    if (b.classList.contains("rg-topt") || b.classList.contains("rg-tnow")){ R.sfx("tick"); setOpen(true); }
   });
   opt.addEventListener("click", function(e){
     var b = e.target.closest("button"); if (!b) return;
@@ -410,7 +412,7 @@ R.StartCard = function(scr, cv, o){
       if (k !== key){ key = k; bar.style.left = "0px"; bar.style.width = "100%"; bar.style.top = "auto"; bar.style.bottom = "0px";   /* full width, fixed height: the same in every game */
         var vis = {left: r.left, width: r.width, top: Math.max(r.top, s.top), height: Math.min(r.height, s.height - bar.offsetHeight - 6 - Math.max(0, r.top - s.top))}; place(opt, vis, s, true); }
     },
-    isOpen: function(){ return open; },
+    isOpen: function(){ return open; }, open: function(){ if (shown && !open) setOpen(true); },
     focus: function(){ var b = bar.querySelector(".rg-tgo"); if (b) b.focus({preventScroll: true}); }
   };
   return card;
