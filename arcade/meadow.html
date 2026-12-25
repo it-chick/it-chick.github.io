@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#3b2419">
+<meta name="theme-color" content="#120e24">
 <title>Cheep Town · Arcade · IT CHICK Academy</title>
 <meta name="description" content="Cheep Town in the IT CHICK Arcade: the animals you make friends with in the lesson games live here.">
 <link rel="manifest" href="../manifest.webmanifest">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=hcd70b14f03">
 <link rel="stylesheet" href="prizes.css?v=h735b8ca063">
-<script src="../shared/engine.js?v=h9702e033c4"></script>
+<script src="../shared/engine.js?v=h5897aec318"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/arcadefx.js?v=h61b5709bc7"></script>
 <script src="../shared/chickpix.js?v=h21f3bbd73d"></script>
@@ -24,11 +24,10 @@
 <script src="../data/map-units.js?v=h45177af3a0"></script>
 <script src="../shared/worldlist.js?v=h8ce7a708a6"></script>
 <script src="meadowworlds.js?v=hd574e0bb1d"></script>
+<link rel="stylesheet" href="os.css">
 <style>
 .md{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
 .md-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}.md-top .btn{min-height:44px}
-.md h1{margin:0;font-family:var(--pzpx);font-weight:700;text-transform:uppercase;font-size:clamp(22px,6.6vw,30px);text-align:center;color:var(--pzName);line-height:1.1}
-.md-n{margin:-8px 0 0;text-align:center;color:var(--pzSoft)}
 .md-f{position:relative;border:4px solid #3b2419;border-radius:10px;overflow:hidden;background:#98cc7c;box-shadow:0 4px 0 #3b2419}
 .md-f canvas{display:block;width:100%;image-rendering:pixelated;cursor:pointer;touch-action:manipulation}
 .md-say{position:absolute;transform:translate(-50%,-100%);width:max-content;max-width:min(230px,80%);background:#fffdf4;color:#3b2419;border:3px solid #3b2419;border-radius:12px;padding:6px 12px 8px;font-size:15.5px;line-height:1.3;text-align:center;text-wrap:balance;pointer-events:none;z-index:3}
@@ -48,14 +47,17 @@
 .md-empty h2{margin:0;font-family:var(--pzpx);font-weight:700;font-size:1em;text-transform:uppercase;color:#a5492c}.md-empty p{margin:0;line-height:1.4;text-wrap:balance}
 .md-empty a{text-decoration:none}
 .md-who{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}.md-who .pz-act{text-transform:none;font-family:inherit;font-weight:400;font-size:.95em}
+/* the Arcade's evening look (owner, 26 Dec 2026): the town is a window of the system */
+.md .pz-sign{margin:3px 3px 6px}.md .pz-sign h1{text-wrap:balance}
+.md .md-f{border-color:#4b3f7a;box-shadow:0 0 0 3px #0c0918,0 5px 0 3px #0c0918;margin:3px 3px 8px}
+.md-map li .shut,.md-map li .shut.sel{background:repeating-linear-gradient(45deg,#2a2250 0 8px,#241c47 8px 16px);color:#b9abdc;border-color:#4b3f7a}.md-map li .shut.sel{border-color:#ffd65c}
 .md [hidden]{display:none!important}
 </style>
 </head>
-<body>
+<body class="os">
 <main class="wrap md" id="app">
-  <div class="md-top"><a class="btn small" href="./">‹ Back to the Arcade</a><a class="btn small" href="prizes.html#friends">Find new friends</a></div>
-  <h1 id="title">The meadow</h1>
-  <p class="md-n" id="count" role="status"></p>
+  <div class="md-top"><a class="btn small pz-back" href="./">‹ Back to the Arcade</a><a class="btn small pz-back" href="prizes.html#friends">Find new friends</a></div>
+  <header class="pz-sign"><h1 id="title">The meadow</h1><p id="count" role="status"></p></header>
   <nav class="md-nav" id="nav" aria-label="Places" hidden><button type="button" class="pz-act" id="prev"></button><button type="button" class="pz-act" id="map">All places</button><button type="button" class="pz-act" id="next">▶</button></nav>
   <div class="md-f" id="field"><canvas id="c" role="img" aria-label="A meadow with a pond and a path"></canvas>
     <div class="md-say" id="say" hidden><b id="say-n"></b><span id="say-t"></span><span class="row"><button type="button" class="pz-act buy" id="ask" hidden></button><button type="button" class="pz-act" id="mv" hidden>Move</button></span></div>
@@ -68,6 +70,7 @@
 </main>
 <noscript><p style="padding:16px">Cheep Town needs JavaScript to run.</p></noscript>
 <script src="../shared/gamesystem.js?v=h7d89397754"></script>
+<script src="os.js"></script>
 <script src="meadow.js?v=hb21c24aa4e"></script>
 </body>
 </html>

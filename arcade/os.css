@@ -5,6 +5,7 @@ body.os{--pixel:"Silkscreen","JetBrains Mono",ui-monospace,monospace;--night:#17
   --hCream:#211a3d;--hInk:#f6ead2;--hEdge:#0c0918;--hSoft:#cfc3e6;--hInset:#2f2657;--hName:#ffb79a;--hScr:#17132b;
   --pzCream:#211a3d;--pzInk:#f6ead2;--pzEdge:#0c0918;--pzSoft:#cfc3e6;--pzInset:#2f2657;--pzName:#ffd65c;
   background:#17132b;color:var(--ink);color-scheme:dark}
+html:has(body.os){background:#17132b}html:has(body.os) body.os{background:none}   /* pulling the page past its end shows the night, not the cream of the website */
 #os-sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;image-rendering:pixelated;pointer-events:none}
 .os .topbar{background:#120e24;border-bottom:3px solid #3a2f63;backdrop-filter:none;-webkit-backdrop-filter:none}
 .os .topbar .home,.os .topbar .iconbtn{background:#211a3d;border:2px solid #4b3f7a;border-radius:8px;color:#f6ead2}
