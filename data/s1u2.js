@@ -5047,7 +5047,7 @@ ICA.addUnit({
      "**Keep testing.** In a 2008 study, once students knew a foreign word, more studying added nothing to later recall, and more testing helped a lot. So one right answer is a beginning.",
      "**Don’t drop cards early.** Another study from 2008 let people drop the cards that they thought they knew. The cost was small, but it appeared again and again.",
      "**Limits.** The study with foreign words was done with students, and other material may behave differently. Cards train ready answers. They don’t replace conversations, whole problems, work with your hands, or an explanation of how the parts fit together.",
-     "**On this site.** The Arcade’s Flashcards use cards from the lessons that you’ve studied. A card that you know comes back after 1, 3, 7, 14, 30, 60 and 120 days. For your own topics, use paper or any free app."
+     "**On this site.** The Arcade’s Flashcards use cards from the lessons that you’ve studied. A card that you know comes back after 1, 3, 7, 14, 30, 60 and 120 days. For your own topics, make a deck in My Cards there, or use paper or any free app."
     ]
    },
    "related": [

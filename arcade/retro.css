@@ -215,3 +215,4 @@ html.rg-playing .rg-pad{display:block;position:relative;flex:1 1 0;align-self:st
 .noen .rgen{visibility:hidden}.nofuri .rg rt{visibility:hidden}
 /* everything under a start screen (lessonstart.js) is centered */
 .ls-set{grid-column:1 / -1;text-align:center;justify-items:center;gap:14px}.ls-set>div{width:100%}.ls-set h2{text-align:center;margin:0 0 8px}.ls-set .segs,.ls-set .rg-opts{justify-content:center}.ls-set .rg-opts label{text-align:center}.ls-set .intro,.ls-set .rg-keys{max-width:46ch;text-wrap:pretty}.ls-set .rg-drop{max-width:420px;margin:3px auto}
+@media (max-width:359px){.rg-bar .gt{font-size:.68em;letter-spacing:0}}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<meta name="robots" content="noindex">
+<title>Practice · Arcade · IT CHICK Academy</title>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
+<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
+<link rel="stylesheet" href="retro.css?v=h76b300ba0f">
+<link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
+<link rel="stylesheet" href="cards.css?v=h8b1cb81448">
+<script src="../shared/catalog.js?v=h72e5391c5f"></script>
+<script src="../shared/engine.js?v=h65070f421a"></script>
+<script src="../shared/icons.js?v=hf4cc389c02"></script>
+<script src="../data/tracks.js?v=h1a91b98377"></script>
+<script src="../shared/arcadefx.js?v=hcbf83c6de6"></script>
+<script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
+<script src="../shared/prizes.js?v=hec0716b7f0"></script>
+<script src="../shared/mosaics.js?v=h7327160323"></script>
+<script src="../shared/gamesystem.js?v=hdd7a44ad26"></script>
+<script src="../shared/critters.js?v=hbe2be4b3ad"></script>
+<script src="lesson-scenes.js?v=h9d44dacf21"></script>
+<script src="../shared/advart.js?v=he7c4737057"></script>
+<script src="../shared/advmusic.js?v=h54e219ada7"></script>
+<script src="retro.js?v=h19671f8dfb"></script>
+<script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
+<script src="scenes/practice.js?v=h94fc912ce3"></script>
+<script src="scenes/cards.js?v=h6b4835985a"></script>
+<script src="scenes/survival.js?v=h36597e7689"></script>
+<script src="mycards.js?v=h6cc97a565a"></script>
+<script src="study.js?v=hfe1f093c67"></script>
+<script src="lessonstart.js?v=h1c0893c8f9"></script>
+<style>
+html,body{background:var(--bg)}
+/* the start screen on the retro shell (lessonstart.js): one cabinet in the middle, nothing beside it, and every text centered */
+.wrap.rg.lsw{max-width:600px}
+.lsw>#cab{grid-column:1 / -1}
+.lsw .rg-scr{background:#2b1a12}
+@media (min-width:600px){.wrap.rg.lsw{max-width:clamp(350px,calc((100vh - 350px) / 1.28 + 40px),600px)}}   /* a laptop shows START without scrolling */
+.lsw .rg-bar .gt{text-align:center}
+.lsw .rg-topts h3,.lsw .rg-topts .rg-thint{text-align:center}
+.lsw .rg-topts select{text-align:center;text-align-last:center}
+.lsw .rg-tgo:disabled{opacity:.55;cursor:default}
+
+/* what to look at again, and the best five, under the screen */
+.lgres{grid-column:1 / -1;text-align:center;justify-items:center}
+.lgres h2{text-align:center}
+.bb-in,.bb-in input{text-align:center}.bb-foot{justify-content:center}.lsw .rg-tchoice button{padding:0 6px}
+.lgres .lgm{display:grid;gap:8px;width:100%}
+.lgres .lgm>div{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:8px 10px;background:var(--rg-scr2);border:1.5px solid var(--rg-line);border-radius:10px}
+.lgres .lgm [lang=ja]{font-size:1.25em}
+.lgres .lgm .btn{min-height:44px}
+.lgres .lgm .gone{opacity:.5}
+.lgres .rg-board{width:min(100%,440px)}
+.lgres .lgm>.mq{display:grid;gap:8px;justify-items:center;padding:12px}
+</style>
+</head>
+<body>
+<div id="lg"></div>
+<noscript><p style="padding:16px">This game needs JavaScript to run.</p></noscript>
+<script>
+"use strict";
+ICA.loadPart("../", ["arcade-bank"], function(){
+var T = Study, R = Retro, AFX = ArcadeFX, esc = ICA.esc, md = ICA.md, C = T.cfg(), last = null, bad = false, busy = false, UI, panel;
+var MODES = [["normal", "Normal", "10 questions. No time limit."], ["eggs", "Three eggs", "20 questions. Three mistakes and it’s over."], ["endless", "Endless", "Three eggs and no end. How far can you go?"]], BOARD = {normal: "practice", eggs: "survival.std", endless: "survival"};
+if (location.hash === "#eggs" || location.hash === "#endless") C.m = location.hash.slice(1); if (!BOARD[C.m]) C.m = "normal"; T.fix();
+function best(){ return AFX.top(ICA.load(), BOARD[C.m]); }
+function changed(){ last = null; bad = false; draw(); UI.refresh(); }
+function hint(){ return bad === "none" ? "These lessons have no questions for this game. Choose other ones." : bad ? "The questions didn’t load. Check your connection, then try again." : MODES.filter(function(m){ return m[0] === C.m; })[0][2]; }
+function miss(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="mq"><b>' + md(q.q) + "</b>" + ICA.exFig(q) + "<span><b>Answer:</b> " + r.map(function(o){ return md(o.t); }).join("; ") + '</span><span class="small">' + md(r[0].why || "") + (q.why ? " " + md(q.why) : "") + "</span>" + (q.hear || q.score || q.tune || q.piano ? "" : ICA.cardBtn(q.id)) + "</div>"; }
+function draw(){ if (!panel) return; var h = ""; if (last){ h += R.session.card("../"); if (last.r.missed.length) h += "<h2>Worth another look</h2>" + (last.r.missed.length > 1 ? '<button type="button" class="btn" data-all>Save all ' + last.r.missed.length + " as flashcards</button>" : "") + '<div class="lgm" data-nosay>' + last.r.missed.map(miss).join("") + "</div>";
+    h += '<div class="rg-board" aria-label="Top five"><h3>' + (C.m === "normal" ? "PRACTICE" : C.m === "eggs" ? "THREE EGGS" : "ENDLESS") + " · TOP 5</h3>" + AFX.boardRows(ICA.load(), last.r.key, last.entry, "../") + "</div>"; } panel.innerHTML = h; panel.hidden = !h; }
+function over(r){ var st = ICA.load(), was = AFX.top(st, r.key), top = r.score > 0 && (was == null || r.score > was), all = r.seen > 0 && r.right === r.seen, PZ = window.ICAPrizes, tk; R.session.off(); last = {r: r}; if (r.score > 0){ last.entry = AFX.add(st, r.key, r.score); ICA.save(); } tk = PZ && r.score > 0 ? PZ.earn(r.key === "practice" ? "practice" : "survival", r.score, {best: top && was != null}) : null;
+  last.big = top && was != null ? "NEW BEST!" : r.end || (all ? "PERFECT!" : r.right / Math.max(1, r.seen) >= .7 ? "WELL DONE!" : "GOOD TRY!"); last.lines = r.key === "practice" ? [r.right + " of " + r.seen + " right", tk ? "+" + PZ.tk(tk.n) : ""] : [AFX.num(r.score) + " points", r.right + " of " + r.seen + " right"]; last.say = r.right + " of " + r.seen + " right." + (r.key === "practice" ? "" : " " + AFX.num(r.score) + " points."); if (tk) last.tickets = "+" + PZ.tk(tk.n); AFX.sfx(top && was != null ? "best" : all ? "clear" : r.end === "GAME OVER" ? "end" : "combo"); draw(); UI.result(last); UI.focus(); }
+function go(){ if (busy) return; busy = true; last = null; T.load(function(ok, b){ busy = false; if (!b.bank.length){ bad = ok ? "none" : "net"; UI.refresh(); if (ok) UI.options(); return; } bad = false; draw(); UI.refresh(); R.session.on(); AdvMusic.stop(); T.practice(C.m, b.bank, {pause: LessonStart.pausing(function(){ return []; }), onQuit: function(){ R.session.off(); UI.focus(); }, out: over}); }); }
+UI = LessonStart.mount("practice", "Practice", {result: function(){ return last; }, trouble: function(){ return bad === "none" ? ["No questions here.", "Choose other lessons!"] : bad ? ["The questions didn’t load.", "Check your connection."] : null; },
+  card: {id: "go", start: go, label: function(){ return bad === "net" ? "Try again" : last ? "Play again" : "Start"; }, note: function(){ var b = best(); return b != null ? "Your best: " + (C.m === "normal" ? b + "/10" : AFX.num(b)) : ""; }, now: function(){ var n = T.name(); return [n[0], [n[1], MODES.filter(function(m){ return m[0] === C.m; })[0][1]].filter(Boolean).join(" · ")]; },
+    groups: function(){ return [{label: "Mode", cur: C.m, opts: MODES.map(function(m){ return [m[0], m[1]]; }), set: function(v){ C.m = v; ICA.save(); changed(); }}].concat(T.groups(changed)); }, hint: hint}});
+panel = document.createElement("section"); panel.className = "rg-panel lgres"; panel.hidden = true; document.getElementById("app").insertBefore(panel, UI.panel);
+panel.addEventListener("click", function(e){ if (e.target.closest("[data-brk]")){ R.session.reset(); draw(); } var a = e.target.closest("[data-all]"); if (a){ last.r.missed.forEach(function(q){ if (!(q.hear || q.score || q.tune || q.piano)) ICA.saveCard(q.id); }); draw(); var b = panel.querySelector("[data-all]"); if (b){ b.disabled = true; b.textContent = "Saved! They come back tomorrow."; } } });
+UI.refresh();
+});
+</script>
+</body>
+</html>

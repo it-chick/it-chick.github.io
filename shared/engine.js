@@ -5,7 +5,7 @@
 (function(){
 "use strict";
 var ICA = window.ICA = window.ICA || {};
-ICA.version = "v355";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
+ICA.version = "v356";   /* bump when lazy-loaded data changes, so phones fetch the new copy */
 ICA.tracks = {}; ICA.units = []; ICA.unitById = {}; ICA.lessons = {}; ICA.codex = {}; ICA.terms = {}; ICA.bank = []; ICA.bankById = {}; ICA.books = {};
 ICA.base = /\/(quests|arcade|codex|labs|forge|reader)\//.test(location.pathname) ? "../" : "./"; ICA.figs = [];  /* pages in a subfolder link home with ../ */
 /* Voice clips can come from Cloudflare R2 (bucket it-chick-media) instead of this site. MEDIA_ON is the switch: turn it on
@@ -261,6 +261,8 @@ ICA.mergeStores = function(L, R){
   var m = deep(older, newer);
   m.lessons = mergeMap(L.lessons, R.lessons, lessonPick);
   m.cards = mergeMap(L.cards, R.cards, cardPick);
+  ["decks", "mine"].forEach(function(k){ if (L[k] || R[k]) m[k] = mergeMap(L[k], R[k], function(p, q){ return +p.u >= +q.u ? p : q; }); });   /* the learner's own flashcards: the newer copy of each; a deleted one stays deleted */
+  Object.keys(m.cards).forEach(function(k){ var c = /^my:([^~]+)/.exec(k); if (c && (!m.mine || !m.mine[c[1]] || m.mine[c[1]].del)) delete m.cards[k]; });
   var la = L.arcade || {}, ra = R.arcade || {};
   m.arcade = m.arcade || {};
   if (la.boards || ra.boards){ var bk = {}; Object.keys(la.boards || {}).concat(Object.keys(ra.boards || {})).forEach(function(k){ bk[k] = boardMerge((la.boards || {})[k], (ra.boards || {})[k], k); }); m.arcade.boards = bk; }
@@ -478,6 +480,12 @@ ICA.figHTML = function(b, cls){
   return '<figure'+(cls ? ' class="'+cls+'"' : '')+'><button type="button" class="figzoom" data-fig="'+fid+'" aria-label="Enlarge diagram: '+ICA.esc(b.alt||b.cap||"")+'"><span class="figscroll">'+ICA.figSVG(b)+'</span><span class="hint">Tap to enlarge</span></button>'+(b.hand ? ICA.handBtn() : "")+(b.cap?"<figcaption>"+ICA.md(b.cap)+"</figcaption>":"")+"</figure>";
 };
 /* exercise figure (shown between the question and the options); "" when the item has none */
+/* flashcards: "Save as a card" puts a question or a word into the review; it comes back tomorrow. false = it was there already */
+ICA.saveCard = function(id){ var c = ICA.load().cards; if (c[id]) return false; c[id] = {box:1, due:ICA.today() + 86400000}; ICA.save(); return true; };
+ICA.cardBtn = function(id){ var on = !!ICA.load().cards[id]; return '<button type="button" class="btn small" data-savecard="'+ICA.esc(id)+'"'+(on ? " disabled" : "")+'>'+(on ? "In your flashcards" : "Save as a flashcard")+'</button>'; };
+/* the cards that are waiting now: the lessons' and the learner's own */
+ICA.dueCards = function(){ var st = ICA.load(), now = Date.now(); return Object.keys(st.cards).filter(function(k){ var m = /^my:([^~]+)/.exec(k), c = m && (st.mine || {})[m[1]]; return st.cards[k].due <= now && (m ? !!c && !c.del : ICA.hasCard(k) || /^w:|-x\d+$/.test(k)); }).length; };
+document.addEventListener("click", function(e){ var b = e.target.closest && e.target.closest("[data-savecard]"); if (!b || b.disabled) return; e.preventDefault(); ICA.saveCard(b.getAttribute("data-savecard")); b.disabled = true; b.textContent = "Saved! It comes back tomorrow."; });
 ICA.exFig = function(ex){ return (ex && typeof ex.fig === "string" && ex.fig.indexOf("<svg") > -1 ? ICA.figHTML(ex, "exfig") : "") + (ex && window.ICAScore ? (ex.score ? ICAScore.html({score:ex.score, alt:ex.scoreAlt, bpm:ex.bpm, play:!!ex.scorePlay}) : "") + (ex.hear ? ICAScore.hearHTML(ex.hear) : "") : ""); };
 /* An item with a figure whose options are all short labels ("A", "B", "Both", "Layout C"): the options name parts of
    the picture, so they keep the order the writer gave and sit side by side. */
@@ -529,7 +537,7 @@ ICA.showTerm = function(id){
   var t = ICA.terms[id]; if (!t) return;
   var p = document.createElement("div"); p.className = "pop"; p.setAttribute("role","dialog"); p.setAttribute("aria-label", t.term);
   p.innerHTML = '<div class="spread"><span class="t">'+ICA.md(t.term)+'</span><button class="iconbtn" data-closepop aria-label="Close">✕</button></div><div>'+ICA.md(t.def)+'</div>'+
-    (t.codex && ICA.codex[t.codex] ? '<a class="btn small" href="'+ICA.base+'codex/index.html#'+t.codex+'">Open “'+ICA.esc(ICA.codex[t.codex].title)+'” in the Codex</a>' : "");
+    (t.codex && ICA.codex[t.codex] ? '<a class="btn small" href="'+ICA.base+'codex/index.html#'+t.codex+'">Open “'+ICA.esc(ICA.codex[t.codex].title)+'” in the Codex</a>' : "")+(t.def && t.unit ? ICA.cardBtn("w:"+id) : "");
   document.body.appendChild(p);
   var c = p.querySelector("[data-closepop]"); c.focus();
 };
@@ -713,7 +721,7 @@ ICA.settingsSheet = function(o){
         '<div id="restmsg" aria-live="polite"></div><div id="undobox"></div>'+
         '<details class="bktext"><summary class="small">Can’t use a file? Use text instead</summary><div class="stack"><button class="btn small" id="cp">Copy my backup as text</button><label class="small" for="resttext">To restore, paste the text here:</label><textarea id="resttext" rows="3"></textarea><button class="btn small" id="restore">Check this text</button></div></details></div>')+
     grp("off", "Use offline", "Save the site on this device", false, '<div id="offbox"></div>')+
-    grp("erase", "Start over", "Erase your progress", false, '<p class="small muted">Erases your lessons, quiz scores, flashcards, notes, lab progress (including Kanji Lab reviews), courses and settings. Your Arcade tokens and animals stay.</p><div class="two"><button class="btn small danger" id="erase">Erase my progress…</button></div><div id="eraseconfirm"></div>')+
+    grp("erase", "Start over", "Erase your progress", false, '<p class="small muted">Erases your lessons, quiz scores, flashcards (your own decks, too), notes, lab progress (including Kanji Lab reviews), courses and settings. Your Arcade tokens and animals stay.</p><div class="two"><button class="btn small danger" id="erase">Erase my progress…</button></div><div id="eraseconfirm"></div>')+
     '</div><div class="two"><a class="btn small ghost" id="gosetup" href="'+ICA.base+'index.html#setup">Replay the welcome and setup</a></div>', function(sh){
     sh.id = "settingspanel";
     sh.addEventListener("input", function(e){

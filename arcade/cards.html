@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b2419">
+<meta name="robots" content="noindex">
+<title>Flashcards · Arcade · IT CHICK Academy</title>
+<link rel="icon" href="../favicon.ico">
+<link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
+<link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
+<link rel="stylesheet" href="retro.css?v=h76b300ba0f">
+<link rel="stylesheet" href="../shared/adventure.css?v=hfc1b411977">
+<link rel="stylesheet" href="cards.css?v=h8b1cb81448">
+<script src="../shared/catalog.js?v=h72e5391c5f"></script>
+<script src="../shared/engine.js?v=h65070f421a"></script>
+<script src="../shared/icons.js?v=hf4cc389c02"></script>
+<script src="../data/tracks.js?v=h1a91b98377"></script>
+<script src="../shared/arcadefx.js?v=hcbf83c6de6"></script>
+<script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
+<script src="../shared/prizes.js?v=hec0716b7f0"></script>
+<script src="../shared/mosaics.js?v=h7327160323"></script>
+<script src="../shared/gamesystem.js?v=hdd7a44ad26"></script>
+<script src="../shared/critters.js?v=hbe2be4b3ad"></script>
+<script src="lesson-scenes.js?v=h9d44dacf21"></script>
+<script src="../shared/advart.js?v=he7c4737057"></script>
+<script src="../shared/advmusic.js?v=h54e219ada7"></script>
+<script src="retro.js?v=h19671f8dfb"></script>
+<script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
+<script src="scenes/practice.js?v=h94fc912ce3"></script>
+<script src="scenes/cards.js?v=h6b4835985a"></script>
+<script src="scenes/survival.js?v=h36597e7689"></script>
+<script src="mycards.js?v=h6cc97a565a"></script>
+<script src="study.js?v=hfe1f093c67"></script>
+<script src="lessonstart.js?v=h1c0893c8f9"></script>
+<style>
+html,body{background:var(--bg)}
+/* the start screen on the retro shell (lessonstart.js): one cabinet in the middle, nothing beside it, and every text centered */
+.wrap.rg.lsw{max-width:600px}
+.lsw>#cab{grid-column:1 / -1}
+.lsw .rg-scr{background:#2b1a12}
+@media (min-width:600px){.wrap.rg.lsw{max-width:clamp(350px,calc((100vh - 350px) / 1.28 + 40px),600px)}}   /* a laptop shows START without scrolling */
+.lsw .rg-bar .gt{text-align:center}
+.lsw .rg-topts h3,.lsw .rg-topts .rg-thint{text-align:center}
+.lsw .rg-topts select{text-align:center;text-align-last:center}
+.lsw .rg-tgo:disabled{opacity:.55;cursor:default}
+
+/* what to look at again, and the best five, under the screen */
+.lgres{grid-column:1 / -1;text-align:center;justify-items:center}
+.lgres h2{text-align:center}
+.bb-in,.bb-in input{text-align:center}.bb-foot{justify-content:center}.lsw .rg-tchoice button{padding:0 6px}
+.lgres .lgm{display:grid;gap:8px;width:100%}
+.lgres .lgm>div{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:8px 10px;background:var(--rg-scr2);border:1.5px solid var(--rg-line);border-radius:10px}
+.lgres .lgm [lang=ja]{font-size:1.25em}
+.lgres .lgm .btn{min-height:44px}
+.lgres .lgm .gone{opacity:.5}
+.lgres .rg-board{width:min(100%,440px)}
+</style>
+</head>
+<body>
+<div id="lg"></div>
+<noscript><p style="padding:16px">This game needs JavaScript to run.</p></noscript>
+<script>
+"use strict";
+ICA.loadPart("../", ["arcade-bank"], function(){
+var T = Study, M = MyCards, R = Retro, AFX = ArcadeFX, esc = ICA.esc, F = ICA.load().arcade.fcards = ICA.load().arcade.fcards || {}, last = null, bad = false, busy = false, UI, mineP;
+if (["10", "20", "all"].indexOf(F.n) < 0) F.n = "20"; if (["0", "5", "10"].indexOf(F.k) < 0) F.k = "5"; T.fix();
+function s(n, one, many){ return n + " " + (n === 1 ? one : many || one + "s"); }
+/* what: "all", "les" (the lessons' cards) or a deck */
+function what(){ if (F.w !== "les" && !(F.w && M.deck(F.w))) F.w = "all"; return F.w; }
+function count(){ var w = what(), d = w === "les" ? [] : M.due(w === "all" ? null : w), f = w === "les" ? [] : M.fresh(w === "all" ? null : w), l = w === "all" || w === "les" ? T.dueIds() : []; return {mine: d, fresh: f, les: l, due: d.length + l.length}; }
+function changed(){ last = null; bad = false; UI.refresh(); }
+function wait(n){ return n ? s(n, "card") + (n === 1 ? " is waiting" : " are waiting") : "No cards are waiting"; }
+function groups(){ var w = what(), D = M.decks(), L = [{label: "Cards", select: true, cur: w, opts: [["all", "All my cards"], ["les", "Cards from the lessons"]].concat(D.map(function(d){ return [d.id, d.n + " (" + s(M.cards(d.id).length, "card") + ")"]; })), set: function(v){ F.w = v; ICA.save(); changed(); }},
+    {label: "Cards in one go", quiet: true, cur: F.n, opts: [["10", "10"], ["20", "20"], ["all", "All"]], set: function(v){ F.n = v; ICA.save(); changed(); }}, {label: "New cards", quiet: true, cur: F.k, opts: [["0", "None"], ["5", "5"], ["10", "10"]], set: function(v){ F.k = v; ICA.save(); changed(); }}];
+  if ((w === "all" || w === "les") && F.k !== "0") L = L.concat(T.groups(changed).map(function(g){ g.quiet = true; g.label = g.label === "Course" ? "New lesson cards from" : g.label; return g; })); return L; }
+function hint(){ if (bad === "none") return "There’s nothing to review here right now. Make your own cards below, or choose other lessons for new ones."; if (bad) return "The cards didn’t load. Check your connection, then try again."; return F.k === "0" ? "Only the cards that are waiting." : "The cards that are waiting come first, then up to " + F.k + " new ones."; }
+function go(){ if (busy) return; busy = true; last = null; var c = count(), max = F.n === "all" ? 1e6 : +F.n, st = ICA.load().cards, w = what(), seen = {}, old = c.mine.map(function(q){ return {id: q.id, q: q}; }).concat(c.les.map(function(k){ return {id: k}; })).sort(function(a, b){ return st[a.id].due - st[b.id].due; }).filter(function(x){ var k = x.q && x.q.own.id; if (!k) return true; if (seen[k]) return false; return seen[k] = 1; }).slice(0, max), room = Math.max(0, Math.min(+F.k, max - old.length));
+  T.resolve(old.filter(function(x){ return !x.q; }).map(function(x){ return x.id; }), function(L){ var due = ICA.shuffle(old.filter(function(x){ return x.q; }).map(function(x){ return x.q; }).concat(L)), fresh = c.fresh.filter(function(q){ return !seen[q.own.id]; }).slice(0, room); room -= fresh.length;
+    function start(more){ busy = false; var Q = due.concat(ICA.shuffle(fresh.concat(more))); if (!Q.length){ bad = old.length ? "net" : "none"; UI.refresh(); return; } bad = false; UI.refresh(); R.session.on(); AdvMusic.stop(); T.review(Q, due.length, {pause: LessonStart.pausing(function(){ return ["furi"]; }), onQuit: function(){ R.session.off(); changed(); decks(); UI.focus(); }, out: over}); }
+    if (room > 0 && (w === "all" || w === "les")) T.load(function(ok, b){ start(T.fresh(b, room)); }); else start([]); }); }
+function over(r){ R.session.off(); var n = count().due, PZ = window.ICAPrizes, tk = PZ ? PZ.earn("lesson.cards", r.n * 20) : null; last = {big: n ? "GOOD WORK!" : "ALL DONE!", lines: [s(r.n, "card") + " reviewed", n ? s(n, "card") + " still waiting" : "See you tomorrow!"], say: s(r.n, "card") + " reviewed. " + (n ? wait(n) + "." : "All done for today!"), tickets: tk ? "+" + PZ.tk(tk.n) : ""}; AFX.sfx("combo"); decks(); UI.result(last); UI.focus(); }
+UI = LessonStart.mount("cards", "Flashcards", {sw: function(){ return ["furi"]; }, result: function(){ return last; }, trouble: function(){ return bad === "none" ? ["Nothing to review now.", "Make your own cards!"] : bad ? ["The cards didn’t load.", "Check your connection."] : null; },
+  card: {id: "go", start: go, label: function(){ return bad === "net" ? "Try again" : last ? "More cards" : "Start"; }, note: function(){ return last ? last.tickets : ""; }, now: function(){ var c = count(), w = what(), d = M.deck(w); return [wait(c.due), d ? d.n : c.due ? w === "les" ? "Cards from the lessons" : "All my cards" : F.k === "0" ? "Only waiting cards" : "Up to " + F.k + " new ones"]; }, groups: groups, hint: hint}});
+
+/* ---------- my decks ---------- */
+mineP = document.createElement("section"); mineP.className = "rg-panel ls-set dk"; mineP.setAttribute("aria-label", "My cards"); document.getElementById("app").insertBefore(mineP, UI.panel);
+function decks(){ var D = M.decks(); mineP.innerHTML = '<div><h2>MY CARDS</h2><p class="rg-hint">' + (D.length ? "Tap a deck to add cards or change it." : "Make your own flashcards for anything: work words, names, a class, a song. They come back on the same days as the others.") + '</p></div><div class="dk-g">' + D.map(function(d){ var n = M.cards(d.id).length, w = M.due(d.id).length; return '<button type="button" data-deck="' + d.id + '">' + M.face(d, '<div class="fc-w">' + esc(d.n) + "</div>", "mini") + '<span class="cnt">' + s(n, "card") + (w ? " · <b>" + w + " waiting</b>" : "") + "</span></button>"; }).join("") + '<button type="button" class="dk-new" data-new>＋<br>New deck</button></div>'; }
+mineP.addEventListener("click", function(e){ var b = e.target.closest("button"); if (!b) return; R.sfx("tick"); if (b.hasAttribute("data-new")) deckForm(null); else deckView(b.dataset.deck); });
+
+/* ---------- the maker: one sheet, four screens: a deck, its look, a card, a list ---------- */
+var mk = null, dirty = null;
+function sheet(title, html, left, right){ if (!mk){ mk = document.createElement("dialog"); mk.className = "mk"; mk.setAttribute("data-nosay", ""); document.body.appendChild(mk); mk.showModal(); mk.addEventListener("cancel", function(e){ e.preventDefault(); mk.querySelector("[data-l]").click(); }); } mk.setAttribute("aria-label", title); mk.innerHTML = '<div class="mk-top"><button type="button" data-l>' + left[0] + "</button><h2>" + esc(title) + "</h2>" + (right ? '<button type="button" data-r>' + right[0] + "</button>" : "<span></span>") + '</div><div class="mk-b"><div>' + html + "</div></div>"; mk.querySelector("[data-l]").onclick = left[1]; if (right) mk.querySelector("[data-r]").onclick = right[1]; dirty = null; return mk.querySelector(".mk-b>div"); }
+function shut(){ if (mk){ mk.close(); mk.remove(); mk = null; } last = null; decks(); UI.refresh(); }
+function leave(fn){ return function(){ if (!dirty || !dirty()) return fn(); ask("Leave without saving?", "Leave", fn); }; }
+function ask(q, yes, fn){ var d = document.createElement("dialog"); d.className = "rg-dlg"; d.innerHTML = '<h2>' + esc(q) + '</h2><div class="row" style="justify-content:center"><button type="button" class="btn" data-n>Cancel</button><button type="button" class="btn primary" data-y>' + esc(yes) + "</button></div>"; d.style.textAlign = "center"; document.body.appendChild(d); d.showModal(); function off(){ d.close(); d.remove(); } d.querySelector("[data-n]").onclick = off; d.addEventListener("cancel", function(e){ e.preventDefault(); off(); }); d.querySelector("[data-y]").onclick = function(){ off(); fn(); }; }
+/* choosing a look; o is changed in place */
+function looks(o, say){ function g(t, k, L, f){ return "<div><h3>" + t + '</h3><div class="sw" role="group" aria-label="' + t + '">' + L.map(function(x){ return '<button type="button" data-k="' + k + '" data-v="' + x[0] + '" aria-pressed="' + (o[k] === x[0]) + '" aria-label="' + x[1] + '" title="' + x[1] + '"' + (f ? "" : ' class="tx"') + ">" + (f ? f(x) : x[1]) + "</button>"; }).join("") + "</div></div>"; } var C = M.COLORS.filter(function(x){ return x[0] === o.c; })[0];
+  return g("Color", "c", M.COLORS, function(x){ return '<span class="cl" style="background:' + x[2] + ";border-color:" + x[3] + '"></span>'; }) + g("Border", "b", M.BORDERS, function(x){ return x[0] === "none" ? "None" : '<span class="bd b-' + x[0] + '" style="background:' + C[2] + ";--fl:" + C[3] + '"><span class="fc-b"></span></span>'; }) + g("Picture", "m", M.PICS, function(x){ return x[0] === "none" ? "None" : '<span class="px" style="background-image:' + (x[0] === "chick" ? "var(--dd-chick)" : "url(" + M.pixel(x[0]) + ")") + '"></span>'; }) + (o.m === "none" ? "" : g("Where it goes", "p", M.PLACES)); }
+function deckForm(d){ var o = d ? M.look(d) : Object.assign({}, M.DEF, {c: M.COLORS[M.decks().length % 6][0], m: M.PICS[M.decks().length % 13][0]}), name = d ? d.n : "", w = d ? d.w : 0, first = JSON.stringify([o, name, w]);
+  var b = sheet(d ? "Change the deck" : "New deck", "", ["‹ Back", leave(d ? function(){ deckView(d.id); } : shut)], ["Save", save]);
+  function nm(){ return b.querySelector("#dn") ? b.querySelector("#dn").value : name; }
+  function draw(f){ name = nm(); var y = b.parentNode.scrollTop; b.innerHTML = '<div class="prev" aria-hidden="true">' + M.face(o, '<div class="fc-w s1">' + (esc(name) || "My deck") + "</div>") + '</div><label class="f">Name of the deck<input type="text" id="dn" maxlength="40" autocomplete="off" placeholder="Work words"></label>' + looks(o) + '<div><h3>How to ask</h3><div class="sw" role="group" aria-label="How to ask"><button type="button" class="tx" data-w="0" aria-pressed="' + !w + '">Front first</button><button type="button" class="tx" data-w="1" aria-pressed="' + !!w + '">Both ways</button></div><p class="rg-hint">' + (w ? "Each card comes twice: once from the front, once from the back." : "You see the front and think of the back.") + '</p></div><div class="row"><button type="button" class="btn primary" data-save>' + (d ? "Save the deck" : "Make the deck") + "</button></div>" + (d ? '<div class="row"><button type="button" class="btn small" data-del>Delete this deck</button></div>' : "") + '<p class="msg" role="status"></p>'; b.querySelector("#dn").value = name; b.parentNode.scrollTop = y; if (f){ var x = b.querySelector(f); if (x) x.focus({preventScroll: true}); } }
+  function save(){ name = nm().trim(); if (!name){ b.querySelector(".msg").textContent = "Give your deck a name first."; b.querySelector("#dn").focus(); return; } var k = M.saveDeck(Object.assign({id: d && d.id, n: name, w: w}, o)); if (!k){ b.querySelector(".msg").textContent = "You have " + M.MAXDECKS + " decks. Delete one to make a new one."; return; } R.sfx("tick"); deckView(k); }
+  draw(); dirty = function(){ return JSON.stringify([o, nm(), w]) !== first; }; if (!d) b.querySelector("#dn").focus();
+  b.onclick = function(e){ var x = e.target.closest("button"); if (!x) return; if (x.dataset.k){ o[x.dataset.k] = x.dataset.v; draw('[data-k="' + x.dataset.k + '"][data-v="' + x.dataset.v + '"]'); } else if (x.dataset.w){ w = +x.dataset.w; draw('[data-w="' + w + '"]'); } else if (x.hasAttribute("data-save")) save(); else if (x.hasAttribute("data-del")) ask("Delete “" + d.n + "” and its " + s(M.cards(d.id).length, "card") + "?", "Delete", function(){ M.delDeck(d.id); shut(); }); };
+  b.oninput = function(e){ if (e.target.id === "dn") b.querySelector(".prev .fc-w").textContent = e.target.value || "My deck"; }; }
+function deckView(k, say){ var d = M.deck(k), L = M.cards(k); if (!d) return shut(); var b = sheet(d.n, '<div class="prev" style="max-width:220px">' + M.face(d, '<div class="fc-w">' + esc(d.n) + "</div>", "mini") + '</div><div class="row"><button type="button" class="btn primary" data-add>＋ Add a card</button><button type="button" class="btn" data-list>Paste a list</button></div><div class="row"><button type="button" class="btn" data-look>Name and design</button>' + (L.length ? '<button type="button" class="btn" data-play>Review this deck</button>' : "") + '</div><p class="msg good" role="status">' + esc(say || "") + "</p>" + (L.length ? "<h3>" + s(L.length, "card") + '</h3><ul class="cl-l">' + L.map(function(c){ var st = ICA.load().cards["my:" + c.id], n = st ? Math.round((st.due - ICA.today()) / 86400000) : null; return '<li><button type="button" data-card="' + c.id + '"><b>' + (c.pic ? /^data:/.test(c.pic) ? "🖼️ " : esc(M.pic(c.pic)) + " " : "") + esc(c.f) + "</b><span>" + esc(c.b) + "</span><small>" + (n == null ? "New" : n <= 0 ? "Waiting now" : n === 1 ? "Comes back tomorrow" : "Comes back in " + n + " days") + "</small></button></li>"; }).join("") + "</ul>" : '<p>This deck is empty. Add your first card, or paste a whole list at once.</p>'), ["‹ Back", shut]);
+  b.onclick = function(e){ var x = e.target.closest("button"); if (!x) return; R.sfx("tick"); if (x.hasAttribute("data-add")) cardForm(k, null); else if (x.hasAttribute("data-list")) listForm(k); else if (x.hasAttribute("data-look")) deckForm(d); else if (x.dataset.card) cardForm(k, M.card(x.dataset.card)); else if (x.hasAttribute("data-play")){ F.w = k; ICA.save(); shut(); go(); } }; }
+function cardForm(k, c, say){ var d = M.deck(k), o = c && c.ds ? M.look(c.ds) : null, pic = c ? c.pic || "" : "", side = 0, b, first;
+  b = sheet(c ? "Change the card" : "New card", '<div class="prev" aria-hidden="true"></div><div class="row"><button type="button" class="btn small" data-turn>Turn it over</button></div><label class="f">Front<textarea id="cf" rows="2" maxlength="300" placeholder="着る"></textarea></label><label class="f">Back<textarea id="cb" rows="2" maxlength="600" placeholder="to wear"></textarea></label><label class="f"><span>Reading <small>(if you like: small letters with the answer)</small></span><input type="text" id="cr" maxlength="80" autocomplete="off" placeholder="きる"></label><div><h3>Picture <small style="font-weight:400">(if you like)</small></h3><div class="picb"><input type="text" id="ce" maxlength="8" autocomplete="off" placeholder="Emoji" aria-label="An emoji"><button type="button" class="btn" data-ph>Choose a photo</button><button type="button" class="btn small" data-nopic>No picture</button><input type="file" accept="image/*" hidden></div></div><div><h3>Design</h3><div class="sw" role="group" aria-label="Design"><button type="button" class="tx" data-own="0">Like the deck</button><button type="button" class="tx" data-own="1">Its own</button></div></div><div class="lk"></div><p class="msg" role="status">' + esc(say || "") + '</p><div class="row"><button type="button" class="btn primary" data-save>' + (c ? "Save the card" : "Save and add another") + "</button></div>" + (c ? '<div class="row"><button type="button" class="btn small" data-del>Delete this card</button></div>' : ""), ["‹ Back", leave(function(){ deckView(k); })], ["Save", function(){ save(true); }]);
+  function $(q){ return b.querySelector(q); } function val(){ return {id: c && c.id, d: k, f: $("#cf").value, b: $("#cb").value, r: $("#cr").value, pic: pic, ds: o}; }
+  function prev(){ var v = val(), q = {own: v, deck: d, q: v.f.trim() || "Front", a: v.b.trim() || "Back"}; $(".prev").innerHTML = side ? M.back(q) : M.front(q); }
+  function look(f){ $(".lk").innerHTML = o ? '<div style="display:grid;gap:18px">' + looks(o) + "</div>" : ""; [].forEach.call(b.querySelectorAll("[data-own]"), function(x){ x.setAttribute("aria-pressed", String(!!+x.dataset.own === !!o)); }); prev(); if (f){ var x = $(f); if (x) x.focus({preventScroll: true}); } }
+  function save(close){ var v = val(), m = $(".msg"); m.className = "msg"; if (!v.f.trim() || !v.b.trim()){ if (close && !v.f.trim() && !v.b.trim() && !pic) return deckView(k); m.textContent = "Write something on the front and on the back."; $(v.f.trim() ? "#cb" : "#cf").focus(); return; } if (/^data:/.test(pic) && !(c && c.pic === pic) && M.photos() >= M.MAXPHOTOS){ m.textContent = "You have " + M.MAXPHOTOS + " photos on your cards already. Use an emoji for this one."; return; }
+    var id = M.saveCard(v); if (!id){ m.textContent = "You have " + M.MAXCARDS + " cards, and that’s the most this page can keep."; return; } if (!M.saved(id)){ M.delCard(id); m.textContent = "Your device has no room left for this card. Try it without a photo."; return; } AFX.sfx("ok", 1); if (c || close) deckView(k, "Saved!"); else cardForm(k, null, "Saved! Here’s the next one."); }
+  if (c){ $("#cf").value = c.f; $("#cb").value = c.b; $("#cr").value = c.r || ""; } $("#ce").value = /^data:/.test(pic) ? "" : pic; look(); first = JSON.stringify(val()); dirty = function(){ return JSON.stringify(val()) !== first; }; if (say) $(".msg").className = "msg good"; if (!c) $("#cf").focus();
+  b.oninput = function(e){ if (e.target.id === "ce") pic = M.pic(e.target.value.trim()); if (e.target.id === "cb") side = 1; else if (e.target.id === "cf") side = 0; prev(); }; $("input[type=file]").onchange = function(){ var f = this.files[0]; this.value = ""; if (f) M.shrink(f, function(u){ if (u){ pic = u; $("#ce").value = ""; side = 0; prev(); } else { $(".msg").className = "msg"; $(".msg").textContent = "That picture couldn’t be read. Try another one."; } }); };
+  b.onclick = function(e){ var x = e.target.closest("button"); if (!x) return; if (x.hasAttribute("data-turn")){ side = side ? 0 : 1; prev(); } else if (x.hasAttribute("data-ph")) $("input[type=file]").click(); else if (x.hasAttribute("data-nopic")){ pic = ""; $("#ce").value = ""; prev(); } else if (x.dataset.own){ o = +x.dataset.own ? o || M.look(d) : null; look('[data-own="' + x.dataset.own + '"]'); } else if (x.dataset.k){ o[x.dataset.k] = x.dataset.v; look('[data-k="' + x.dataset.k + '"][data-v="' + x.dataset.v + '"]'); } else if (x.hasAttribute("data-save")) save(); else if (x.hasAttribute("data-del")) ask("Delete this card?", "Delete", function(){ M.delCard(c.id); deckView(k, "The card is gone."); }); }; }
+function listForm(k){ var b = sheet("Paste a list", '<p>One card on each line: the front, then an equals sign, a dash or a tab, then the back. You can copy two columns from a spreadsheet, too.</p><label class="f">Your list<textarea class="list" id="tx" placeholder="犬 = dog&#10;猫 = cat = ねこ"></textarea><small>A third part becomes the reading.</small></label><p class="msg" role="status"></p><ul class="cl-l"></ul><div class="row"><button type="button" class="btn primary" data-save disabled>Add the cards</button></div>', ["‹ Back", leave(function(){ deckView(k); })]), P = {cards: [], bad: []}, dup = 0, tx = b.querySelector("#tx"), sv = b.querySelector("[data-save]");
+  dirty = function(){ return !!tx.value.trim(); }; tx.focus(); tx.oninput = function(){ var have = {}; M.cards(k).forEach(function(c){ have[c.f + "\n" + c.b] = 1; }); P = M.parse(tx.value); var n = P.cards.length; P.cards = P.cards.filter(function(c){ var q = c.f + "\n" + c.b; if (have[q]) return false; return have[q] = 1; }); dup = n - P.cards.length; b.querySelector(".msg").textContent = [P.bad.length ? s(P.bad.length, "line has", "lines have") + " no back side: “" + P.bad[0].slice(0, 40) + "”" : "", dup ? s(dup, "card is", "cards are") + " in this deck already." : ""].filter(Boolean).join(" "); b.querySelector(".cl-l").innerHTML = P.cards.slice(0, 50).map(function(c){ return '<li><button type="button" tabindex="-1" disabled style="opacity:1;cursor:default"><b>' + esc(c.f) + "</b><span>" + esc(c.b) + "</span>" + (c.r ? "<small>" + esc(c.r) + "</small>" : "") + "</button></li>"; }).join(""); sv.disabled = !P.cards.length; sv.textContent = P.cards.length ? "Add " + s(P.cards.length, "card") : "Add the cards"; };
+  sv.onclick = function(){ var n = 0, id; P.cards.forEach(function(c){ var x = M.saveCard({d: k, f: c.f, b: c.b, r: c.r}, true); if (x){ n++; id = x; } }); ICA.save(); if (id && !M.saved(id)){ b.querySelector(".msg").textContent = "Your device has no room left for all of these cards."; return; } AFX.sfx("combo"); deckView(k, n < P.cards.length ? "Added " + s(n, "card") + ". That’s the most this page can keep." : "Added " + s(n, "card") + "!"); }; }
+decks(); UI.refresh(); if (location.hash === "#new" || location.hash === "#mine") mineP.scrollIntoView();
+window.CardsPage = {go: go, count: count, deckView: deckView};
+});
+</script>
+</body>
+</html>

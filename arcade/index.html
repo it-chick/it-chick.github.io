@@ -21,8 +21,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="../shared/style.css?v=h37a79152bc">
-<script src="../shared/catalog.js?v=h240913e74a"></script>
-<script src="../shared/engine.js?v=h0cba3c65e0"></script>
+<script src="../shared/catalog.js?v=h72e5391c5f"></script>
+<script src="../shared/engine.js?v=h65070f421a"></script>
 <script src="../shared/icons.js?v=hf4cc389c02"></script>
 <script src="../shared/music.js?v=h744a6a4efa"></script>
 <script src="../shared/score.js?v=hf9848f8c26"></script>
@@ -30,20 +30,17 @@
 <script src="../shared/jpgames.js"></script>
 <script src="../shared/theme.js?v=h86a89d2234"></script>
 <script src="../shared/chipmusic.js?v=hdef1c7fbf1"></script>
-<script src="../shared/arcadefx.js?v=h0a67403ac3"></script>
+<script src="../shared/arcadefx.js?v=hcbf83c6de6"></script>
 <script src="../shared/chickpix.js?v=h8ca7a3ae1e"></script>
 <link rel="stylesheet" href="../shared/fonts.css?v=h5ff7570131">
 <link rel="stylesheet" href="prizes.css?v=ha82675f615">
 <script src="../shared/mosaics.js?v=h7327160323"></script>
 <script src="../shared/gamesystem.js?v=hdd7a44ad26"></script>
-<script src="../shared/prizes.js?v=hfbba0fdf8e"></script>
+<script src="../shared/prizes.js?v=hec0716b7f0"></script>
 <script src="../shared/critters.js?v=hbe2be4b3ad"></script>
 <script src="../shared/arcadebank.js?v=h2d1fa90525"></script>
 <script src="../data/arcade-bank.js?v=h53c8a689e3"></script>
 <script src="lesson-scenes.js?v=h9d44dacf21"></script>
-<script src="scenes/practice.js?v=h94fc912ce3"></script>
-<script src="scenes/cards.js?v=h6b4835985a"></script>
-<script src="scenes/survival.js?v=h36597e7689"></script>
 <style>
 /* ---------- landing (Dec 2026 restyle, owner-approved mockup): farm sign, Mugi's text box, Just for fun, Your lessons, Skill games ---------- */
 .ahead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
@@ -53,12 +50,10 @@
 .arc .sh h2{font-family:var(--pixel);font-weight:700;font-size:1.06em;letter-spacing:0;color:var(--hInk)}
 .arc{display:grid;gap:16px}
 .sh .tagc{margin-right:auto}
-.sh h2 + #topics{margin-left:auto}
 .tagc{font-family:var(--pixel);font-size:.8em;text-transform:uppercase;line-height:1.3;padding:2px 8px;border-radius:999px;border:2px solid}
 .tagc.tg-g{background:#a9d18e;border-color:#3f7a46;color:#1f4a26}
 .tagc.tg-b{background:#cfe7f7;border-color:#5b93c6;color:#1d4a72}
 .sh .gtog{margin-left:auto;min-height:44px;gap:4px}
-#topics{min-height:44px}
 .sh .gtog svg{width:16px;height:16px;transition:transform .15s}
 .sh .gtog[aria-expanded="true"] svg{transform:rotate(180deg)}
 .grp .sh h2 + .small:not(.gtog){margin-right:auto}
@@ -576,25 +571,14 @@ body.nofuri .stage ruby,body.nofuri .card ruby{cursor:help;text-decoration:under
 (function(){
 var esc = ICA.esc, md = ICA.md, app = document.getElementById("app"), bar;
 var BOX_DAYS = [0, 1, 3, 7, 14, 30, 60, 120], DAY = 86400000;   /* 60 and 120 added Nov 2026: long-term review */
-var picked = null, timerId = null, cur = {s:"home"}, paused = false, openD = null;
-var LESSON = ["practice","cards","survival"];
+var timerId = null, cur = {s:"home"}, paused = false, openD = null;
 
 function setTitle(t){ document.title = t === "Arcade" ? "Arcade · IT CHICK Academy" : t + " · Arcade"; bar.querySelector(".title").textContent = t; barCtl(false); }
-function unitsWithQs(){ return ICA.units.filter(function(u){ return ICA.bank.some(function(q){ return q.unit === u.id; }); }); }
-function pool(){ return ICA.bank.filter(function(q){ return picked.indexOf(q.unit) > -1; }); }
-function cards(){ return ICA.load().cards; }
 /* a flashcard shows only words, so questions with a tune or sheet music stay in the other games */
-function cardPool(){ return pool().filter(function(q){ return !q.hear && !q.score && !q.tune && !q.piano; }); }
-function dueList(){ var now = Date.now(), c = cards(); return cardPool().concat(wordCards()).filter(function(q){ return c[q.id] && c[q.id].due <= now; }); }
-function newList(){ var c = cards(); return cardPool().filter(function(q){ return !c[q.id]; }); }
 /* glossary cards: the word on the front, its meaning on the back */
-function wordCards(){ return window.ArcadeBank ? wordPool().map(ArcadeBank.wordCard) : []; }
 /* new cards: half questions, half glossary words, as far as there are enough of each */
-function newCards(n){ var c = cards(), q = ICA.shuffle(newList()), w = ICA.shuffle(wordCards().filter(function(x){ return !c[x.id]; })), a = Math.min(w.length, Math.max(Math.floor(n / 2), n - q.length)); return ICA.shuffle(w.slice(0, a).concat(q.slice(0, n - a))); }
 function stopTimer(){ if (timerId){ clearInterval(timerId); timerId = null; } }
 /* every visit starts with nothing ticked; the choice lasts until the player leaves the Arcade */
-function savedPick(){ return []; }
-function rememberPick(){}
 
 /* ---------- history: every screen is a history entry, so the browser's Back works ---------- */
 function depth(){ return (history.state && history.state.d) || 0; }
@@ -607,7 +591,6 @@ function progress(){ return cur.s === "play" && cur.alive && cur.answered > 0 &&
 function render(s){
   stopGame(); window.scrollTo(0, 0);
   if (!s || s.s === "home") return home();
-  if (LSET[s.g]){ if (s.s !== "setup") replace({s:"setup", g:s.g}); return setupL(s.g); }
   replace({s:"home"}); home();
 }
 var pendingPop = null;
@@ -1232,7 +1215,6 @@ window.addEventListener("resize", function(){ var CP = window.ChickPix; if (!CP)
   drawTiles(); });
 /* a game group's open/closed state, remembered on this device. Japanese starts open for learners of Japanese. */
 function grpOpen(k){ try { var v = localStorage.getItem("itchick-arcade-grp-" + k); if (v) return v === "1"; } catch(e){} return k !== "jp" || (ICA.load().tracks || []).indexOf("e3") > -1 || !(ICA.load().tracks || []).length; }
-function topicsLabel(){ var n = picked.length; return n ? String(n) : "none yet"; }
 /* the player's own best on a board */
 function hiRow(g, id){ var key = boardKey(g), t = AFX.top(ICA.load(), key), ia = id ? ' id="'+id+'"' : '';
   if (t == null) return '<span class="hi"'+ia+'><span class="sr-only">Not played yet</span><span class="nw" aria-hidden="true">New!</span></span>';
@@ -1302,8 +1284,7 @@ function setLang(l){ var st = ICA.load(); if (st.settings.lang === l) return; st
 var LGAMES = [["chicks","Runaway chicks","Sort them"],["swing","Swing gate","Left or right?"],["post","Parcel post","Match, on foot"],["cave","Dark cave","Find the pairs"],["bridge","Plank bridge","Put in order"],["train","Farm train","Arrange, then test"],["paws","Paw prints","Spot the signs"],["scale","Apple scale","Build the number"],["gate","Locked gate","Type the answer"],["any","Surprise me","A little of everything"]];
 function home(){
   stopGame(); cur = {s:"home", hs:{s:"home", d:depth()}}; setTitle("Arcade"); barCtl(true);
-  if (!picked) picked = savedPick();
-  var st = ICA.load(), due = picked.length ? dueList().length : 0, T = todayInfo(), jo = grpOpen("jp");
+  var st = ICA.load(), due = ICA.dueCards(), T = todayInfo(), jo = grpOpen("jp");
   app.innerHTML = '<div class="arc">'+
     brkCard()+
     '<div class="sign"><div class="lamps" aria-hidden="true"><i></i><i></i></div><h1>Mugi’s Arcade</h1><p class="open">Open all day · Learn for free</p><canvas class="fence" id="fence" width="160" height="20" aria-hidden="true"></canvas></div>'+
@@ -1319,12 +1300,11 @@ function home(){
     '<section aria-labelledby="h-les" class="les"><div class="sh"><h2 id="h-les">Your lessons</h2></div>'+
     /* every lesson game has its own tile here (owner, 24 Dec 2026); the games that ask quiz questions come after them, with the units they ask about */
     '<div class="games kgrid lggrid">'+LGAMES.map(function(g, i){ return card("lg-"+g[0], g[1], null, g[2], "c"+(i % 6 + 1), {href:"lessongames.html#"+g[0], row:'Play<span aria-hidden="true"> ▶</span>'}); }).join("")+'</div>'+
-    '<div class="sh quizh"><h3 id="h-quiz">Quiz yourself</h3><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div>'+
+    '<div class="sh quizh"><h3 id="h-quiz">Quiz yourself</h3></div>'+
     '<div class="games kgrid">'+
       card("coop","Coop Corners","coop","Run to the right answer","c6",{href:"coop.html#quiz"})+
-      card("practice","Practice","practice","10 questions, no time limit","c1")+
-      card("cards","Flashcards",null,"Spaced review","c2",{row: due ? due+" due" : "No score"})+
-      card("survival","Survival","survival","3 wrong answers and you’re out","c4")+
+      card("practice","Practice","practice","Questions from your lessons","c1",{href:"practice.html"})+
+      card("cards","Flashcards",null,"Review, or make your own","c2",{href:"cards.html", row: due ? due+" waiting" : 'Play<span aria-hidden="true"> ▶</span>'})+
     '</div></section>'+
     '<section aria-labelledby="h-learn" class="learn"><div class="sh"><h2 id="h-learn">Skill games</h2></div>'+
     '<div class="games lgrid">'+learnCard("color","Dye Shed: Color rules","color","Catch the yarn that fits the design rule.","a3",["st-des","Design"],{href:"color.html#rules", retro:"color", pic:"rules"})+
@@ -1362,56 +1342,12 @@ function closeDlg(r){ if (openD){ var d = openD.el; d.close(r); } }
 function backBtn(label){ return '<button class="btn small bk" data-r="back"><span aria-hidden="true">‹ </span>'+(label || "Back")+'</button>'; }
 function setPaused(b){ paused = b; if (cur.alive && cur.s === "play"){ if (b) playOff(); else playOn(); } if (cur.alive){ if (b && cur.pause) cur.pause(); if (!b && cur.resume) cur.resume(); } }
 
-/* topics: grouped by track, collapsible, All / None per group, remembered */
-function topicsDlg(then){
-  var us = unitsWithQs(), groups = {}, order = [], st = ICA.load();
-  us.forEach(function(u){ if (!groups[u.track]){ groups[u.track] = []; order.push(u.track); } groups[u.track].push(u); });
-  var anyOn = picked.length > 0;
-  /* "3/12" fits the header; a screen reader hears "3 of 12 chosen" */
-  function cntHTML(c, n){ return '<span aria-hidden="true">'+c+'/'+n+'</span><span class="sr-only">'+c+' of '+n+' chosen</span>'; }
-  function cnt(tid){ return groups[tid].filter(function(u){ return picked.indexOf(u.id) > -1; }).length; }
-  /* units the learner has started (any lesson opened or done): one tap ticks them all, for spaced review */
-  var lessonsSt = st.lessons || {}, studied = us.filter(function(u){ return (u.lessons || []).some(function(l){ var s = lessonsSt[l.id]; return s && (s.learn || s.done); }); }).map(function(u){ return u.id; });
-  var body = '<p class="small muted">These games ask questions from the units you check. Coop Corners asks about your finished lessons.</p>'+(studied.length ? '<p><button type="button" class="btn small" data-studied>Select the '+studied.length+' unit'+(studied.length === 1 ? '' : 's')+' I’ve studied</button></p>' : '')+
-    order.map(function(tid, gi){
-      var t = ICA.tracks[tid] || {name:tid, icon:""}, list = groups[tid], open = false;
-      return '<div class="tg"><div class="tgh"><button type="button" class="tog" data-tog="'+tid+'" aria-expanded="'+open+'" aria-controls="up-'+tid+'"><svg class="chev" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M6 3.5 L10.5 8 L6 12.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="ic" aria-hidden="true">'+(t.icon||"")+'</span><span class="tn">'+esc(t.name)+'</span></button>'+
-        '<span class="n" data-cnt="'+tid+'">'+cntHTML(cnt(tid), list.length)+'</span><label class="gall" title="All or none"><input type="checkbox" data-grp="'+tid+'" aria-label="All '+esc(t.name)+' units"></label></div>'+
-        '<div class="unitpick" id="up-'+tid+'"'+(open ? '' : ' hidden')+'>'+list.map(function(u){ return '<label><input type="checkbox" data-unit="'+u.id+'" data-tr="'+tid+'"'+(picked.indexOf(u.id) > -1 ? " checked" : "")+'>'+esc(u.title)+'</label>'; }).join("")+'</div></div>';
-    }).join("");
-  var go = then ? '<button class="btn primary" data-r="start" id="tstart">Start '+esc(LNAME[then])+'</button>' : '<button class="btn primary" data-r="done" id="tstart">Done</button>';
-  var d = dlg(backBtn()+'<h2 id="dlgt">Choose units</h2>', body, '<span class="small muted" id="tsum"></span>'+go, {onClose:function(r){
-    var t = document.getElementById("tcount"); if (t) t.textContent = topicsLabel();
-    if (r === "start" && then && pool().length) setTimeout(function(){ launch(then); }, 0);
-  }, click:function(e){
-    var t = e.target.closest("[data-tog]");
-    if (t){ var on = t.getAttribute("aria-expanded") !== "true"; t.setAttribute("aria-expanded", on); document.getElementById("up-"+t.getAttribute("data-tog")).hidden = !on; }
-  }});
-  /* the group checkbox ticks or clears the whole group (it shows "some" as indeterminate) */
-  function groupAll(tid, all){
-    ICA.$$('[data-tr="'+tid+'"]', d).forEach(function(cb){ cb.checked = all; var id = cb.getAttribute("data-unit"); picked = picked.filter(function(x){ return x !== id; }); if (all) picked.push(id); });
-  }
-  function sync(){
-    order.forEach(function(tid){ var c = cnt(tid), n = groups[tid].length, g = d.querySelector('[data-grp="'+tid+'"]');
-      d.querySelector('[data-cnt="'+tid+'"]').innerHTML = cntHTML(c, n); g.checked = c === n; g.indeterminate = c > 0 && c < n; });
-    rememberPick(); var n = pool().length;
-    d.querySelector("#tsum").textContent = n ? n+" question"+(n === 1 ? "" : "s") : "Select at least one unit";
-    if (then) d.querySelector("#tstart").disabled = !n;
-  }
-  d.addEventListener("click", function(e){ if (!e.target.closest("[data-studied]")) return; picked = studied.slice(); ICA.$$("[data-unit]", d).forEach(function(cb){ cb.checked = picked.indexOf(cb.getAttribute("data-unit")) > -1; }); sync(); });
-  d.addEventListener("change", function(e){ var g = e.target.closest("[data-grp]"); if (g){ groupAll(g.getAttribute("data-grp"), g.checked); sync(); return; }
-    var t = e.target.closest("[data-unit]"); if (!t) return; var id = t.getAttribute("data-unit"); if (t.checked){ if (picked.indexOf(id) < 0) picked.push(id); } else picked = picked.filter(function(x){ return x !== id; }); sync(); });
-  sync();
-}
 
 /* how to play: a short card when a game starts (skippable, "don't show again"); "?" in the game bar reopens it */
-var LNAME = {today:"Today’s Challenge", practice:"Practice", cards:"Flashcards", survival:"Survival", sprint:"Word Sprint", match:"Kanji Match", pairs:"Pair Up"};
+var LNAME = {today:"Today’s Challenge", practice:"Practice", survival:"Practice", sprint:"Word Sprint", match:"Kanji Match", pairs:"Pair Up"};
 var ACC = {today:"a3", practice:"a2", cards:"a4", survival:"a3", sprint:"a1", match:"a2", pairs:"a3"};
 var HOW = {
   today:["10 questions picked for you from your recent lessons, plus questions you got wrong recently.","Answer quickly for a speed bonus. Right answers in a row build a streak.","The same set all day, so you can play it again to beat your score. There’s a new set every day."],
-  practice:["10 questions from the units you chose. No time limit. Each right answer makes a flower bloom.","Tap an answer, read why, then tap <b>Next</b>.","Right answers in a row build a streak."],
-  cards:["The rabbits bring your cards as letters. Think of the answer, then tap <b>Show answer</b>.","Choose how well you knew it: tricky cards come back tomorrow, easy ones days later.","Your choices are saved as you go, so you can stop any time."],
-  survival:["Keep your <b>3 eggs</b> safe in the nest on a windy night. Each wrong answer costs one.","<b>Normal:</b> 20 questions. <b>Endless:</b> keep going until your eggs run out.","Each right answer scores 100, plus a bonus for each right answer in a row.","Read the explanation, then tap <b>Next</b>."],
   sprint:["A Japanese word appears: tap its English meaning.","<b>Normal:</b> 20 words, no time limit. <b>Time Attack:</b> 60 seconds. <b>Endless:</b> keep going until you miss 3.","Right answers in a row build a streak bonus; answering within 2 seconds adds a speed bonus.","Misses go to the Kanji Lab for review."],
   match:["Pick the right match. <b>Normal:</b> 15 questions, no time limit.","<b>Time Attack:</b> 20 questions against a gold timer bar. <b>Endless:</b> the gold timer bar until you run out of eggs.","With the timer bar, any seconds left are added to your score. A streak scores more, but it also makes the bar faster.","With the timer bar you have <b>3 eggs</b>: a miss or running out of time costs one."],
   pairs:["6 kanji and 6 readings are face up.","Tap a kanji, then its reading (or the other way around). Each reading fits only one kanji on the board.","<b>Normal:</b> no time limit; fewer mistakes score more. <b>Time Attack:</b> clear the board quickly with few mistakes to get 3 stars."]
@@ -1484,24 +1420,6 @@ function setMode(g, m){ var a = ICA.load().arcade; a.modes = a.modes || {}; a.mo
 function boardKey(g){ var M = MODES[g]; return M ? M.board[modeOf(g)] : g; }
 function modeTag(g){ return MODES[g] ? " · " + modeRow(g)[1] : ""; }
 /* the "Mode" chips on a game's start screen */
-function roundUI(g){ if (!MODES[g]) return ''; var m = modeOf(g);
-  return '<div class="sg"><b id="rd-l">Mode</b><div class="segs" role="group" aria-labelledby="rd-l">'+MODES[g].list.map(function(x){ return '<button type="button" data-round="'+x[0]+'" aria-pressed="'+(x[0] === m)+'">'+esc(x[1])+'</button>'; }).join("")+'</div>'+
-    '<p class="small muted rhint" id="rdh" aria-live="polite">'+esc(modeRow(g)[2])+'</p></div>'; }
-function bindRound(g){ ICA.$$("[data-round]").forEach(function(t){ t.onclick = function(){ setMode(g, t.getAttribute("data-round")); beep("tap");
-  ICA.$$("[data-round]").forEach(function(x){ x.setAttribute("aria-pressed", x === t ? "true" : "false"); }); var h = document.getElementById("rdh"); if (h) h.textContent = modeRow(g)[2]; }; }); }
-/* Survival gets a small start screen for its rounds */
-var LSET = {survival:1};
-function setupL(g){
-  stopGame(); setTitle(LNAME[g]); cur = {s:"setup", g:g, hs:history.state};
-  if (!picked) picked = savedPick();
-  app.innerHTML = '<div class="stack">'+gbar(LNAME[g], false)+brkCard()+
-    '<div class="gc '+ACC[g]+'" style="pointer-events:none;box-shadow:none" aria-hidden="true"><span class="art" style="height:96px;border:0">'+art(g)+'</span></div>'+
-    '<div class="card stack setup">'+roundUI(g)+'<div class="sg"><b>Questions from</b><div><button class="btn small" id="topics" aria-haspopup="dialog">Units: <span class="tcount" id="tcount">'+topicsLabel()+'</span></button></div></div>'+
-    '<div class="row"><button class="btn primary" id="start">Start</button></div></div></div>';
-  bindRound(g); var st = document.getElementById("start"); st.focus(); st.onclick = function(){ launch(g); };
-  retroSetup(g);
-}
-
 /* ---------- a gentle stop: after about 10 minutes of play in a row, a small card suggests a break (it never blocks) ---------- */
 var BRK = "itchick-arcade-session", brkMem = {t:0, last:0}, playFrom = 0;
 function sessGet(){ try { var v = JSON.parse(sessionStorage.getItem(BRK) || "null"); if (v && typeof v.t === "number") return v; } catch(e){} return brkMem; }
@@ -1523,7 +1441,6 @@ function setEggs(n){ var hp = document.getElementById("hp"); if (hp) hp.innerHTM
 function timerHTML(t){ return '<span><span class="sr-only">Seconds left: </span><span class="timer" id="tm">'+t+'</span></span>'; }
 function gbar(title, quit){ return '<div class="gbar"><button class="btn small bk" data-back><span aria-hidden="true">‹ </span>'+(quit ? "Quit" : "Back")+'</button><span class="gt">'+esc(title)+'</span>'+(quit !== null ? '<button class="iconbtn" data-help aria-label="How to play" aria-haspopup="dialog">?</button>' : '')+sndBtn()+'</div>'; }
 function launch(g, again){
-  if (LESSON.indexOf(g) > -1 && !pool().length){ topicsDlg(g); return; }
   var PZ = window.ICAPrizes;
   if (g === "today" && PZ && PZ.challengeFree && !PZ.challengeFree() && !PZ.tokens().total){ if (history.state && history.state.m){ pendingPop = function(){ launch(g, again); }; history.back(); return; } push({s:"out", g:g}); outOfTokens(g); return; }
   stopGame(); window.scrollTo(0, 0);
@@ -1532,7 +1449,7 @@ function launch(g, again){
   cur = {s:"play", g:g, answered:0, alive:true, hs:history.state || hs};
   snaps = {};
   setTitle(LNAME[g] + modeTag(g));
-  var key = (g === "cards" || g === "beat") ? null : boardKey(g), t = key ? AFX.top(ICA.load(), key) : null;
+  var key = boardKey(g), t = key ? AFX.top(ICA.load(), key) : null;
   app.innerHTML = '<div class="stack">'+gbar(LNAME[g] + modeTag(g), true).replace('class="gbar"', 'class="gbar inplay"')+'<div class="crt" id="scr">'+
     (key ? '<div class="hiline"><span>Mugi’s best <b>'+AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key))+'</b></span>'+(t != null ? '<span>Your best <b>'+AFX.fmtHTML(key, t)+'</b></span>' : '')+'</div>' : '')+
     '<div id="gm"><p class="ready">Get ready!</p></div></div></div>';
@@ -1540,9 +1457,8 @@ function launch(g, again){
     /* the run starts now: Today's Challenge uses its free start for the day, or a token (shared/prizes.js) */
     if (g === "today" && PZ && PZ.startChallenge && !PZ.startChallenge()){ outOfTokens(g); return; }
     var gm = document.getElementById("gm"); playOn();
-    ({practice:practice, survival:survival, cards:flashcards, today:todayGame})[g](gm); };
+    todayGame(gm); };
   var go = function(){ if (!cur.alive) return;
-    if (g === "cards" || g === "beat" || g === "echo") return run();          // Flashcards stays calm; Beat Challenge brings its own song
     AFX.musicStart(SONG[g] || "drive");
     cur.cancel = AFX.countdown(document.getElementById("scr"), function(){ cur.cancel = null; run(); }); };
   if (howSeen(g)) go(); else howDlg(g, true, go);
@@ -1592,7 +1508,7 @@ function ask(box, q, quick, cb){
 function logMiss(q, ok){ var a = ICA.load().arcade; a.miss = a.miss || {}; if (ok){ if (a.miss[q.id]){ delete a.miss[q.id]; ICA.save(); } } else { a.miss[q.id] = Date.now(); ICA.save(); } }
 function review(missed){
   if (!missed.length) return '<p>No misses! <span aria-hidden="true">🎉</span></p>';
-  return '<h2>Worth another look</h2><div class="missed">'+missed.map(function(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="card"><b>'+md(q.q)+'</b>'+ICA.exFig(q)+'<span><b>Answer:</b> '+r.map(function(o){ return md(o.t); }).join("; ")+'</span><span class="small">'+md(r[0].why||"")+(q.why ? " "+md(q.why) : "")+'</span></div>'; }).join("")+'</div>';
+  return '<h2>Worth another look</h2><div class="missed">'+missed.map(function(q){ var r = q.options.filter(function(o){ return o.ok; }); return '<div class="card"><b>'+md(q.q)+'</b>'+ICA.exFig(q)+'<span><b>Answer:</b> '+r.map(function(o){ return md(o.t); }).join("; ")+'</span><span class="small">'+md(r[0].why||"")+(q.why ? " "+md(q.why) : "")+'</span>'+(q.hear || q.score || q.tune || q.piano ? '' : '<div class="row">'+ICA.cardBtn(q.id)+'</div>')+'</div>'; }).join("")+'</div>';
 }
 function endScreen(key, score, sub, missed, right, seen){
   var how = cur.end; stopTimer(); sceneEnd(how !== "Game over", seen > 0 && !missed.length, function(){ finish(key);
@@ -1607,42 +1523,6 @@ function scene(g, d){ if (SC) SC.stop(); var L = window.LessonScenes, scr = docu
 function sceneEnd(won, clean, cb){ var me = cur; var st = document.getElementById("stg"); if (st && st.getBoundingClientRect().top < 0) st.scrollIntoView({block:"center"}); (SC || STG0).end(won, function(){ if (cur === me && cur.alive) cb(); }, clean); }
 var points = function(streak){ return 100 + 20*Math.min(streak - 1, 10); };
 
-/* ---------- practice ---------- */
-function practice(gm){
-  var qs = ICA.shuffle(pool()).slice(0, 10), i = 0, score = 0, streak = 0, missed = [];
-  gm.innerHTML = '<div class="stack">'+sceneTop(hudL(posHTML("Q", "Question", qs.length)))+'<div id="qb"></div><div id="nav"></div></div>'; scene("practice", {n:qs.length});
-  function next(){ SC.tell("question", {i:i, n:qs.length, unit:qs[i].unit});
-    document.getElementById("pos").textContent = i+1; document.getElementById("nav").innerHTML = "";
-    ask(document.getElementById("qb"), qs[i], false, function(ok, el){
-      if (ok){ score++; streak++; hit(true, el, streak, "+1"); } else { hit(false, el, streak); streak = 0; missed.push(qs[i]); }
-      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:1, i:i, n:qs.length});
-      AFX.roll(document.getElementById("sc"), score, String); showCombo(streak);
-      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(i < qs.length-1 ? 'Next<span aria-hidden="true"> →</span>' : "Finish")+'</button></div>'; var b = document.getElementById("nx"); b.focus();
-      b.onclick = function(){ i++; if (i < qs.length) next(); else endScreen("practice", score, score+" of "+qs.length+" right", missed, score, qs.length); }; });
-  }
-  next();
-}
-
-/* ---------- survival ---------- */
-function survival(gm){
-  var endless = modeOf("survival") === "endless", N = 20, qs = ICA.shuffle(pool()), i = 0, score = 0, right = 0, streak = 0, lives = 3, missed = [];
-  gm.innerHTML = '<div class="stack">'+sceneTop(hudL('<span class="hearts" id="hp">'+eggsHTML(3)+'</span>'+(endless ? '' : posHTML("Q", "Question", N))))+'<div id="qb"></div><div id="nav"></div></div>'; scene("survival", {n:endless ? null : N, lives:3});
-  function next(){
-    document.getElementById("nav").innerHTML = "";
-    if (i >= qs.length){ endScreen("survival", score, "You answered every question in this set! "+right+" right.", missed, right, i); return; }
-    SC.tell("question", {i:i, n:endless ? null : N, unit:qs[i].unit}); if (!endless) document.getElementById("pos").textContent = i+1;
-    ask(document.getElementById("qb"), qs[i], false, function(ok, el){
-      if (ok){ right++; streak++; var p = points(streak); score += p; hit(true, el, streak, p); } else { hit(false, el, streak); streak = 0; lives--; missed.push(qs[i]); }
-      SC.tell(ok ? "right" : "wrong", {streak:streak, pts:ok ? points(streak) : 0, i:i, n:endless ? null : N, lives:lives});
-      AFX.roll(document.getElementById("sc"), score, AFX.num); showCombo(streak);
-      setEggs(lives);
-      var last = lives <= 0 || (!endless && i + 1 >= N);
-      document.getElementById("nav").innerHTML = '<div class="lessonnav"><span></span><button class="btn primary" id="nx">'+(last ? "See my score" : 'Next<span aria-hidden="true"> →</span>')+'</button></div>';
-      var b = document.getElementById("nx"); b.focus(); b.onclick = function(){ if (last){ cur.end = lives > 0 ? "Stage clear!" : "Game over"; endScreen("survival", score, lives > 0 ? right+" of "+N+" right · "+lives+" egg"+(lives === 1 ? "" : "s")+" left" : right+" right before the eggs ran out", missed, right, i+1); } else { i++; next(); } };
-    });
-  }
-  next();
-}
 
 /* ---------- Today's Challenge: 10 questions picked from recent lessons and recent misses, the same set all day ---------- */
 function history7(){
@@ -1717,45 +1597,7 @@ function todayGame(gm){
   next();
 }
 
-/* ---------- flashcards (Leitner boxes) ---------- */
-function flashcards(gm){
-  /* a session is 10 cards (due ones first); "Play again" brings the next 10 */
-  var allDue = dueList(), due = ICA.shuffle(allDue).slice(0, 10), fresh = newCards(10 - due.length), queue = due.concat(fresh), done = 0, again = [];
-  if (!queue.length){ gm.innerHTML = '<div class="card stack"><h2>Nothing to review!</h2><p>No cards are due and there are no new cards in the units you chose. Come back tomorrow, or play Practice now.</p><div class="row"><button class="btn primary" data-back>Back to the Arcade</button><button class="btn" id="chtop">Change units</button></div></div>'; document.getElementById("chtop").onclick = function(){ topicsDlg(); }; return; }
-  gm.innerHTML = '<div class="stack">'+sceneTop('<div class="hud"><span>Card <span id="pos">1</span> of <span id="tot">'+queue.length+'</span></span><span class="small">'+due.length+' review · '+fresh.length+' new</span></div>')+'<div class="card flash stack" id="fc"></div></div>'; scene("cards", {n:queue.length, due:due.length});
-  function show(){
-    var q = queue[done]; document.getElementById("pos").textContent = Math.min(done+1, queue.length); document.getElementById("tot").textContent = queue.length;
-    var right = q.options.filter(function(o){ return o.ok; });
-    var fc = document.getElementById("fc"); SC.tell("show", {i:done, n:queue.length, review:!!cards()[q.id]});
-    fc.innerHTML = '<div class="eyebrow">'+(cards()[q.id] ? "Review" : q.from === "word" ? "New word" : "New card")+'</div><div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<p class="small muted">Think of your answer, then reveal it.</p><div class="row"><button class="btn primary" id="rev">Show answer</button></div>';
-    document.getElementById("rev").focus();
-    document.getElementById("rev").onclick = function(){
-      beep("flip"); SC.tell("reveal", {i:done});
-      fc.innerHTML = '<div class="flashq">'+md(q.q)+'</div>'+ICA.exFig(q)+'<div class="fb ok"><b>'+right.map(function(o){ return md(o.t); }).join("; ")+'</b><div>'+md(right[0].why||"")+(q.why ? " "+md(q.why) : "")+'</div></div><div><b>How well did you know it?</b></div><div class="rate"><button class="btn" data-r="0">Again<small> (back tomorrow)</small></button><button class="btn" data-r="1">Good<small> ('+when(q,1)+')</small></button><button class="btn" data-r="2">Easy<small> ('+when(q,2)+')</small></button></div>';
-      ICA.$$("[data-r]", fc).forEach(function(b){ b.onclick = function(){ rate(q, +b.getAttribute("data-r")); }; });
-    };
-  }
-  function when(q, r){ var c = cards()[q.id] || {box:0}, nb = Math.min(BOX_DAYS.length-1, (c.box||0) + r), d = BOX_DAYS[nb]; return d <= 1 ? "back tomorrow" : "back in "+d+" days"; }
-  function rate(q, r){
-    var st = ICA.load(), c = st.cards[q.id] || {box:0};
-    cur.answered++; beep(r === 0 ? "tap" : "ok"); SC.tell("rate", {r:r, i:done, n:queue.length});
-    if (r === 0){ c.box = 1; if (again.indexOf(q) < 0){ again.push(q); queue.push(q); } }
-    else c.box = Math.min(BOX_DAYS.length-1, (c.box||0) + r);
-    c.due = ICA.today() + Math.max(1, BOX_DAYS[c.box])*DAY; c.seen = Date.now();
-    if (r === 0) c.due = ICA.today() + DAY;
-    st.cards[q.id] = c; ICA.save();
-    done++;
-    if (done < queue.length) show();
-    else sceneEnd(true, true, function(){
-      finish("cards"); beep("combo");
-      var learned = Object.keys(st.cards).filter(function(k){ return st.cards[k].box >= 3; }).length;
-      var still = dueList().length;
-      app.innerHTML = '<div class="stack">'+resultsBar("cards")+'<div class="card stack" style="text-align:center;justify-items:center"><div class="eyebrow">Session done!</div><div class="big">'+done+'</div><p>cards reviewed. Tricky ones come back soon, easy ones later.</p><p class="small muted">Cards you know well: '+learned+(still ? ' · Still due today: '+still : '')+'</p><div class="row" style="justify-content:center"><button class="btn primary" data-again="cards">Play again</button><button class="btn" data-home>Done</button></div>'+brkCard()+'</div></div>';
-      var pa = app.querySelector("[data-again]"); if (pa) pa.focus();
-    });
-  }
-  show();
-}
+/* Practice (with Three eggs and Endless) and Flashcards have their own pages since 25 Dec 2026: practice.html, cards.html (study.js, mycards.js) */
 
 /* ================= Japanese games ================= */
 var KL = window.KanjiLab, JG = window.JPGames, jpReady = false, keyFn = null;
@@ -1812,54 +1654,8 @@ var hudJP0 = hudJP; hudJP = function(left){ return hudJP0(left).replace('<span c
 /* ---------- the retro title screen (Dec 17 2026): retroSetup(g) turns a game's setup page (.gc picture + .card.setup with
    its choices and #start) into the title menu: the choices stay the same elements, with the same handlers, moved onto the
    Options screen; START presses the game's own Start. Short choices share a line; a course or unit list gets its own. */
-function rtSummary(card){
-  var short = [], long = [];
-  ICA.$$(".sg", card).forEach(function(sg){
-    var on = sg.querySelector('[aria-pressed="true"]'), tc = sg.querySelector(".tcount"), ck = sg.querySelector('input[type=checkbox]');
-    if (on) short.push(on.textContent.replace(/^▶\s*/, "").trim());
-    else if (tc) long.push("Units: " + tc.textContent.trim());
-  });
-  return long.map(function(s){ return '<span>' + esc(s) + '</span>'; }).join("") + '<span>' + short.map(esc).join(" · ") + '</span>';
-}
-function hasScene(g){ return !!(window.LessonScenes && LessonScenes.has(g) && window.ChickPix); }
 /* the sign on a lesson game's start screen shows its scene */
-function poster(rt, g){ if (!hasScene(g)) return; if (SC) SC.stop(); SC = LessonScenes.mount(rt.querySelector(".rt-sign"), g, {}, {demo:true}); }
-function retroSetup(g){
-  var gc = app.querySelector(".gc"), card = app.querySelector(".card.setup"), st = document.getElementById("start");
-  if (!card || !st) return;
-  var name = String(LNAME[g] || "").split(" · ")[0], words = name.split(" "), cut = Math.ceil(words.length / 2);
-  var key = (g === "cards" || g === "beat") ? null : boardKey(g), best = key ? AFX.top(ICA.load(), key) : null;
-  var rt = document.createElement("section"); rt.className = "rt"; rt.setAttribute("aria-label", name);
-  rt.innerHTML = '<div class="rt-scr"><h2 class="rt-title"><span>' + esc(words.slice(0, cut).join(" ")) + '</span>' + (words.length > 1 ? '<span class="g">' + esc(words.slice(cut).join(" ")) + '</span>' : '') + '</h2>' +
-    '<div class="rt-sign' + (hasScene(g) ? ' pst' : '') + '" aria-hidden="true">' + (hasScene(g) ? '' : art(g)) + '</div><canvas class="rt-farm" aria-hidden="true"></canvas>' +
-    '<div class="rt-menu"><p class="rt-now" id="rtnow"></p><button type="button" class="rt-go">Start<span aria-hidden="true"> ▶</span></button>' +   /* what you are about to play stands right above START (owner, 25 Dec 2026), as in Retro.StartCard */
-    '<div class="rt-row">' + (key ? '<p class="rt-best"><span>Mugi’s best <b>' + AFX.fmtHTML(key, AFX.mugiScore(ICA.load(), key)) + '</b></span>' + (best != null ? ' <span>Your best <b>' + AFX.fmtHTML(key, best) + '</b></span>' : '') + '</p>' : '') +
-    '<button type="button" class="rt-opt" aria-haspopup="dialog"><span aria-hidden="true">⚙ </span>Options</button></div></div></div>' +
-    '<div class="rt-opts" hidden role="dialog" aria-modal="false" aria-labelledby="rtoh"><h2 id="rtoh">OPTIONS</h2><div class="rt-scroll"></div><button type="button" class="rt-done">Done</button></div>';
-  card.parentNode.insertBefore(rt, card);
-  var gb = app.querySelector(".gbar"); if (gb) gb.classList.add("inplay");
-  rt.querySelector(".rt-scroll").appendChild(card);
-  if (gc) gc.remove();
-  var opts = rt.querySelector(".rt-opts"), now = rt.querySelector("#rtnow");
-  function sum(){ now.innerHTML = rtSummary(card); }
-  sum();
-  card.addEventListener("click", function(){ setTimeout(sum, 0); });
-  card.addEventListener("change", function(){ setTimeout(sum, 0); });
-  rt.querySelector(".rt-go").onclick = function(){ st.click(); };
-  rt.querySelector(".rt-opt").onclick = function(){ opts.hidden = false; rt.classList.add("optsOpen"); var f = card.querySelector('[aria-pressed="true"], button, input'); (f || rt.querySelector(".rt-done")).focus({preventScroll: true}); };
-  rt.querySelector(".rt-done").onclick = function(){ opts.hidden = true; rt.classList.remove("optsOpen"); sum(); rt.querySelector(".rt-opt").focus({preventScroll: true}); };
-  opts.addEventListener("keydown", function(e){ if (e.key === "Escape"){ e.preventDefault(); rt.querySelector(".rt-done").click(); } });
-  rt.querySelector(".rt-go").focus({preventScroll: true});
-  rtFarm(rt.querySelector(".rt-farm")); poster(rt, g);
-}
 /* the fence on grass, with the chick (in the hat from the Prize Counter, if one is worn) and Mugi by the posts */
-function rtFarm(c){
-  var CP = window.ChickPix; if (!CP || !c) return;
-  try {
-    drawFence(CP, c); var x = c.getContext("2d"), SP = CP.sprites();
-    if (SP.chick) worn(x, SP.chick, c.width - 30, 0);
-  } catch(e){}
-}
 /* ---------- the badge shelf: Boss Battle is gone since 24 Dec 2026 (owner), the badges that learners won stay ---------- */
 var CREATURE = ["Hedgehog"];
 var SKIP = /^(the|a|an|what|how|why|and|of|in|to|for|your|from|with|on|at|is|it|its|n\d)$/i;
@@ -1903,17 +1699,15 @@ app.addEventListener("click", function(e){
     t.setAttribute("aria-expanded", String(on)); t.querySelector("span").textContent = gk === "jp" ? grpLabel(on) : (on ? "Hide" : "Show"); if (gb) gb.hidden = !on; if (on) drawTiles(); beep("tap"); return; }
   if (e.target.closest("[data-today]")){ startToday(); return; }
   if (e.target.closest("#tk-lgames")){ location.href = "lessongames.html"; return; }
-  if (e.target.closest("#tk-cards")){ launch("cards"); return; }
+  if (e.target.closest("#tk-cards")){ location.href = "cards.html"; return; }
   if (e.target.closest("[data-tk-buy]")){ var PZb = window.ICAPrizes; if (PZb && PZb.buyTokens()){ beep("best"); launch("today", true); } return; }
   if ((t = e.target.closest("[data-brk]"))){ var bs = sessGet(); bs.t = 0; sessPut(bs); var bc = t.closest(".brk"), nx = bc.parentNode.querySelector("[data-again], #start, .today"); bc.parentNode.removeChild(bc); if (nx) nx.focus(); return; }
   if ((t = e.target.closest("[data-unmiss]"))){ unmiss(t.getAttribute("data-unmiss"), t); return; }
   if (e.target.closest("[data-unmissall]")){ ICA.$$("[data-unmiss]").forEach(function(b){ if (!b.disabled) unmiss(b.getAttribute("data-unmiss"), b); }); e.target.closest("[data-unmissall]").disabled = true; return; }
-  if (e.target.closest("#topics")){ topicsDlg(); return; }
   if (e.target.closest("[data-help]")){ howDlg(cur.g, false); return; }
   if (e.target.closest("[data-back]")){ if (progress()) confirmQuit(); else { stopGame(); goBack(); } return; }
   if ((t = e.target.closest("[data-again]"))){ launch(t.getAttribute("data-again"), true); return; }
   if ((t = e.target.closest("[data-mode]"))){ var m = t.getAttribute("data-mode");
-    if (LSET[m]){ push({s:"setup", g:m}); setupL(m); return; }
     launch(m); return; }
   if (e.target.closest("[data-home]")){ goHome(); return; }
   if ((t = e.target.closest("[data-relisten]"))){ ICA.say("ja", t.getAttribute("data-relisten"), t); return; }
@@ -1931,9 +1725,8 @@ ICA.onSettings = function(k, v){ if (k === "sound" || k === "vol"){ syncSnd(); i
 /* quiet lessons (grief, an unsafe home): their questions stay in the lesson and never turn up in a game */
 /* the games' questions: the lessons' quizzes (reworded where they lean on their lesson), the lessons' own exercises, and the glossary (WORDS, for Flashcards) */
 var WORDS = [];
-function wordPool(){ return WORDS.filter(function(w){ return picked.indexOf(w.unit) > -1; }); }
 function gameBank(){ if (!window.ArcadeBank) return; var B = ArcadeBank.build(ICA.units, ICA.bank, window.ARCADE_BANK); ICA.bank = B.bank; WORDS = B.words; ICA.bank.forEach(function(q){ ICA.bankById[q.id] = q; }); }
-ICA.loadAll("../", function(){ ICA.bank = ICA.bank.filter(function(q){ return !(ICA.lessons[q.lesson] || {}).quiet; }); gameBank(); picked = savedPick(); migrateBoards(); applyFuri(); home(); }, {pixel:true});
+ICA.loadAll("../", function(){ ICA.bank = ICA.bank.filter(function(q){ return !(ICA.lessons[q.lesson] || {}).quiet; }); gameBank(); migrateBoards(); applyFuri(); home(); }, {pixel:true});
 })();
 </script>
 </body>
